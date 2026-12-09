@@ -5,7 +5,8 @@
 enum { QT_TIMER = 1, QT_KEY_PRESS = 6, QT_KEY_RELEASE = 7, QT_FOCUS_OUT = 9,
     QT_HIDE = 18, QT_WINDOW_DEACTIVATE = 25, QT_CUSTOM_LEFT = 0x1100236 };
 enum { QT_METAOBJECT_RELOC = 0x2117188, QT_START_TIMER_DELTA = 0x305a,
-    QT_KILL_TIMER_DELTA = 0x3164, OEM_ACTION = 0xfa269 };
+    QT_KILL_TIMER_DELTA = 0x3164, OEM_ACTION = 0xfa269, MCU_INSTANCE_PLT = 0x94284,
+    SOUND_PLAY_PLT = 0x95f4c, KEY_TONE = 0x12, WIDGET_MODULE = 0x54 };
 
 struct KeyActivity {
     void *widget;
@@ -28,6 +29,17 @@ static unsigned milliseconds(void) {
 // The stock Launcher does not import QObject::metaObject, so this relocation resolves to QtCore.
 static unsigned qt_metaobject(void) {
     return *(const unsigned *)(get_activity_base() + QT_METAOBJECT_RELOC);
+}
+
+static void oem_action(void *widget, unsigned id) {
+    ((void (*)(void *, int, int))(get_activity_base() + OEM_ACTION))(widget, (int)id, 1);
+}
+
+// BaseWidget::do_button_click rings this tone through the MCU module on every button click.
+static void key_tone(void *widget) {
+    unsigned module = *(const unsigned *)((const unsigned char *)widget + WIDGET_MODULE);
+    if (!module) module = ((unsigned (*)(void))(get_activity_base() + MCU_INSTANCE_PLT))();
+    ((void (*)(unsigned, int))(get_activity_base() + SOUND_PLAY_PLT))(module, KEY_TONE);
 }
 
 static void cancel_timer(struct KeyActivity *state) {
@@ -89,11 +101,13 @@ int custom_key_event(void *widget, const unsigned char *event) {
             (widget, duration > 0 ? duration : 1, 0); // Qt::PreciseTimer
         if (!state->timer) state->gesture.phase = KEY_IDLE;
     }
+    // The OEM button handler rings the tone first and then runs the action.
+    if (code) key_tone(widget);
     if (code == 4) {
         if (syscall4(10, (long)SPEED_FLAG_PATH, 0, 0, 0) == -2) enable_raw_speed(); // ENOENT
     } else if (code) {
         unsigned oem = code == 1 ? 7 : code == 2 ? 10 : code == 3 ? 20 : code == 5 ? 1 : 3;
-        ((void (*)(void *, int, int))(get_activity_base() + OEM_ACTION))(widget, oem, 1);
+        oem_action(widget, oem);
     }
     return 1;
 }

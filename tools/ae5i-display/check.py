@@ -22,6 +22,9 @@ FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
 VERSION = b'WS.2.04'
 # CarPlay 接收端与 Wi-Fi 设置固件：这些版本的 spsdk 走同一套接口校验。
 CARPLAY_VERSION_FIRST = (b'WS.2.28', b'WS.2.29', b'WS.2.30', b'WS.2.31', b'WS.2.32')
+# Factory default gestures (single information group, double raw speed, long seat unlock, prompt
+# tone) plus the CarPlay diagnostics carried over from WS.2.32.
+GESTURE_VERSION = b'WS.2.33'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
 CARD_FILE = b'/media/flash/userdata/.zeehomb-speed-card\0'
@@ -380,7 +383,7 @@ def requests(server, version=VERSION):
     request(http(b'spd/1'), ok + cors + RESPONSE + b'1\n')
     request(http(b'spd/0'), ok + cors + RESPONSE + b'0\n')
     key = b'\xac\xedZHKEY1'
-    request(key + b'?\n', RESPONSE + b'KEY 000003500800\n')
+    request(key + b'?\n', RESPONSE + b'KEY 114603500800\n')
     request(key + b'112301490800\n', b'')
     request(key + b'112303500399\n', b'')
     request(key + b'117303500800\n', b'')
@@ -553,6 +556,7 @@ def custom_key(activity):
     timer_id = 0
     due = None
     action = []
+    tone = []
     setting = KEY_VALUE + b'G'
     original = 31
     raw_speed = False
@@ -589,6 +593,11 @@ def custom_key(activity):
         arg0, arg1 = (emu.reg_read(reg) for reg in (UC_ARM_REG_R0, UC_ARM_REG_R1))
         if address == ACTIVITY + 0x93750:
             emu.mem_write(arg0 + 15, bytes([original]))
+        elif address == ACTIVITY + 0x94284:
+            emu.reg_write(UC_ARM_REG_R0, STACK + 0x2000)
+        elif address == ACTIVITY + 0x95f4c:
+            assert arg0 == STACK + 0x2000 and arg1 == 0x12
+            tone.append((now, arg1))
         elif address == fake_qt + 0x305a:
             assert arg0 == widget and arg1 > 0 and due is None
             due = now + arg1
@@ -630,20 +639,20 @@ def custom_key(activity):
     emit(499, 1)
     assert not action and due == 500
     emit(500, 1)
-    assert action == [(500, 7)] and due is None
+    assert action == [(500, 7)] and tone == [(500, 0x12)] and due is None
     emit(600, 6)
     emit(640, 7)
     emit(989, 6)
     assert due == 1789 and len(action) == 1
     emit(1040, 7)
-    assert action[-1] == (1040, 10) and len(action) == 2 and due is None
+    assert action[-1] == (1040, 10) and len(action) == 2 and len(tone) == 2 and due is None
     emit(1100, 6)
     emit(1140, 7)
     emit(1200, 6)
     emit(1600, 6, repeat=True)
     emit(2000, 1)
     emit(2050, 7)
-    assert action[-1] == (2000, 20) and len(action) == 3 and due is None
+    assert action[-1] == (2000, 20) and len(action) == 3 and len(tone) == 3 and due is None
     emit(2150, 6)
     emit(2200, 7)
     emit(2250, 9, consumed=False)
@@ -651,7 +660,7 @@ def custom_key(activity):
     setting = b'012301500800O'
     emit(2600, 6, consumed=False)
     emit(2700, 7, consumed=False)
-    assert due is None and len(action) == 3
+    assert due is None and len(action) == 3 and len(tone) == 3
     setting = b'112301500400G'
     emit(3000, 6)
     assert due == 3400
@@ -661,34 +670,147 @@ def custom_key(activity):
     assert action[-1] == (3190, 7) and len(action) == 4 and due == 3590
     emit(3590, 1)
     emit(3600, 7)
-    assert action[-1] == (3590, 20) and len(action) == 5 and due is None
+    assert action[-1] == (3590, 20) and len(action) == 5 and len(tone) == 5 and due is None
     assert not raw_speed
     setting = b'144401500400G'
     emit(3800, 6)
     emit(3840, 7)
     assert not raw_speed
     emit(3990, 1)
-    assert raw_speed
+    assert raw_speed and len(tone) == 6
     emit(4100, 6)
     emit(4140, 7)
     emit(4200, 6)
     emit(4230, 7)
-    assert not raw_speed
+    assert not raw_speed and len(tone) == 7
     emit(4400, 6)
     emit(4800, 1)
     emit(4850, 7)
-    assert raw_speed and len(action) == 5 and due is None
+    assert raw_speed and len(action) == 5 and len(tone) == 8 and due is None
     setting = b'155503500800G'
     emit(5000, 6)
     emit(5040, 7)
     emit(5390, 1)
-    assert action[-1] == (5390, 1)
+    assert action[-1] == (5390, 1) and len(tone) == 9
     setting = b'126003500800G'
     emit(5500, 6)
     emit(5540, 7)
     emit(5700, 6)
     emit(5740, 7)
-    assert action[-1] == (5740, 3)
+    assert action[-1] == (5740, 3) and len(tone) == 10
+
+
+def default_gestures(activity):
+    """Without a stored setting the factory default owns the key: single switches the information
+    group, double toggles the raw speed display, long unlocks the seat, and each one rings the
+    prompt tone."""
+    cpu = arm()
+    load_elf(cpu, activity, ACTIVITY)
+    widget, event, theme = STACK + 0x400, STACK + 0x800, STACK + 0x900
+    sentinel = STACK + 0xb00
+    word(cpu, widget + 0x44, theme)
+    word(cpu, widget + 0x50, STACK + 0xc00)
+    fake_qt = STACK + 0x3000
+    word(cpu, ACTIVITY + 0x2117188, fake_qt + 1)
+    now = 0
+    timer_id = 0
+    due = None
+    action = []
+    tone = []
+    raw_speed = False
+
+    def syscall(emu, _interrupt, _data):
+        call = emu.reg_read(UC_ARM_REG_R7)
+        arg0, arg1 = (emu.reg_read(reg) for reg in (UC_ARM_REG_R0, UC_ARM_REG_R1))
+        nonlocal raw_speed
+        result = 0
+        if call == 5:
+            if emu.mem_read(arg0, len(FLAG)) == FLAG:
+                assert arg1 == 0x80c1 and not raw_speed
+                raw_speed = True
+                result = 13
+            else:
+                assert emu.mem_read(arg0, len(KEY_FILE) + 1) == KEY_FILE + b'\0'
+                result = -2 # ENOENT, so the meter falls back to the factory default
+        elif call == 10:
+            assert emu.mem_read(arg0, len(FLAG)) == FLAG
+            result = 0 if raw_speed else -2
+            raw_speed = False
+        elif call == 263:
+            assert arg0 == 1
+            emu.mem_write(arg1, struct.pack('<II', (now // 1000), (now % 1000) * 1000000))
+        else:
+            assert call == 6
+        emu.reg_write(UC_ARM_REG_R0, result & 0xffffffff)
+
+    def imported(emu, address, _size, _data):
+        nonlocal timer_id, due
+        arg0, arg1 = (emu.reg_read(reg) for reg in (UC_ARM_REG_R0, UC_ARM_REG_R1))
+        if address == fake_qt + 0x305a:
+            assert arg0 == widget and arg1 > 0 and due is None
+            due = now + arg1
+            timer_id += 1
+            emu.reg_write(UC_ARM_REG_R0, timer_id)
+        elif address == fake_qt + 0x3164:
+            assert arg0 == widget and arg1 == timer_id and due is not None
+            due = None
+        elif address == ACTIVITY + 0x94284:
+            # No module pointer in the widget during this test, so the payload falls back to
+            # MCUCOMModule::getInstance().
+            emu.reg_write(UC_ARM_REG_R0, STACK + 0x2000)
+        elif address == ACTIVITY + 0x95f4c:
+            assert arg0 == STACK + 0x2000 and arg1 == 0x12
+            tone.append((now, arg1))
+        elif address == ACTIVITY + 0xfa268:
+            assert arg0 == widget and emu.reg_read(UC_ARM_REG_R2) == 1
+            action.append((now, arg1))
+        else:
+            return
+        emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+
+    cpu.hook_add(UC_HOOK_INTR, syscall)
+    cpu.hook_add(UC_HOOK_CODE, imported)
+    stop_at(cpu, {sentinel, ACTIVITY + 0x16c998})
+
+    def emit(time, event_type):
+        nonlocal now
+        now = time
+        cpu.mem_write(event, bytes(44))
+        word(cpu, event + 8, event_type)
+        word(cpu, event + 12, timer_id)
+        word(cpu, event + 24, 0x1100236)
+        cpu.reg_write(UC_ARM_REG_SP, STACK + 0x100000)
+        cpu.reg_write(UC_ARM_REG_R0, widget)
+        cpu.reg_write(UC_ARM_REG_R1, event)
+        cpu.reg_write(UC_ARM_REG_LR, sentinel + 1)
+        cpu.emu_start(ACTIVITY + 0x16c98d, 0, count=2500)
+        # The factory default owns the key, so the gesture layer consumes every event.
+        assert cpu.reg_read(UC_ARM_REG_PC) == sentinel
+        assert cpu.reg_read(UC_ARM_REG_R0) == 1
+
+    emit(100, 6)
+    emit(150, 7)
+    assert not action and not tone and due == 500
+    emit(500, 1)
+    assert action == [(500, 7)] and tone == [(500, 0x12)] and due is None
+    emit(600, 6)
+    emit(640, 7)
+    emit(700, 6)
+    emit(740, 7)
+    assert raw_speed and len(action) == 1 and tone[-1] == (740, 0x12) and len(tone) == 2
+    emit(900, 6)
+    emit(940, 7)
+    emit(1000, 6)
+    emit(1040, 7)
+    assert not raw_speed and len(action) == 1 and tone[-1] == (1040, 0x12) and len(tone) == 3
+    emit(1200, 6)
+    emit(1240, 7)
+    emit(1300, 6)
+    assert due == 2100
+    emit(2100, 1)
+    assert action[-1] == (2100, 3) and len(action) == 2 and tone[-1] == (2100, 0x12) and due is None
+    emit(2150, 7)
+    assert len(action) == 2 and len(tone) == 4
 
 
 def main():
@@ -700,7 +822,7 @@ def main():
     from firmware import Firmware
     image = bytearray(args.image.read_bytes())
     version = image[0x40:0x80].rstrip(b'\0')
-    assert version in (VERSION, b'WS.2.11', *CARPLAY_VERSION_FIRST)
+    assert version in (VERSION, b'WS.2.11', GESTURE_VERSION, *CARPLAY_VERSION_FIRST)
     image[0x40:0x80] = b'SW.1.01.15'.ljust(64, b'\0')
     firmware = Firmware(image)
     assert firmware.verify(deep=True)['ok']
@@ -710,6 +832,21 @@ def main():
     sdk = SquashFS(io.BytesIO(firmware.payload('spsdk.')))
     assert b'VERSION ' + version in sdk.get('sdkinfo.rc').open().read()
     gd32 = firmware.payload('GD32_APP')
+    if version == GESTURE_VERSION:
+        mcucom = app.get('lib/module/default/libmcucommodule.so').open().read()
+        activity = app.get('lib/activity/default/libdashclustoractivity.so').open().read()
+        for limited, raw, valid, actual, expected in [(230, 230, True, True, 23), (250, 412, True, False, 25),
+                (250, 412, True, True, 41), (250, 65535, True, True, 25), (250, 400, False, True, 25)]:
+            packet = wheel_packet(gd32, limited, raw, valid)
+            assert packet & 0xffff == limited
+            display(mcucom, activity, packet, actual, expected)
+        requests(sdk.get('bin/cfmoto_P2p_server').open().read(), version)
+        card_paint(activity)
+        default_gestures(activity)
+        custom_key(activity)
+        print('GEMINI, wheel speed, default gestures with prompt tone, Wi-Fi settings, '
+              'card paint, timers and custom gestures: PASS')
+        return
     if version in CARPLAY_VERSION_FIRST:
         requests(sdk.get('bin/cfmoto_P2p_server').open().read(), version)
         print('GEMINI, CarPlay diagnostics and Wi-Fi settings: PASS')

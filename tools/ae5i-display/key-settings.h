@@ -6,9 +6,11 @@
 #define KEY_TEMP KEY_PATH ".new"
 #define KEY_SETTING_LENGTH 12
 #define KEY_FILE_LENGTH (KEY_SETTING_LENGTH + 1)
-#define KEY_DEFAULT "000003500800"
+#define KEY_DEFAULT "114603500800"
 
 // ASCII: mode, single, double, long, four-digit double window, four-digit hold threshold.
+// Factory default: single switches the information group, double toggles the raw speed display
+// and long unlocks the seat cushion. key-activity.c rings the prompt tone for every action.
 static unsigned key_number(const unsigned char *text) {
     unsigned value = 0;
     for (int i = 0; i < 4; ++i) {
@@ -43,7 +45,9 @@ static unsigned char load_key_owner(void) {
     if (fd >= 0) syscall4(6, fd, 0, 0, 0);
     if (n == KEY_FILE_LENGTH && (setting[KEY_SETTING_LENGTH] == 'O' || setting[KEY_SETTING_LENGTH] == 'G'))
         return setting[KEY_SETTING_LENGTH];
-    return n >= KEY_SETTING_LENGTH && setting[0] == '1' ? 'G' : 'O';
+    if (n >= KEY_SETTING_LENGTH) return setting[0] == '1' ? 'G' : 'O';
+    // No stored setting: the factory default owns the key, so the gestures work out of the box.
+    return 'G';
 }
 
 #endif

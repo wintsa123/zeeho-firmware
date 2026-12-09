@@ -1,6 +1,6 @@
 # AE5i 固件与仪表模拟器
 
-**WS.2.32** 从归档的 **WS.2.31** 增量打包，撤回启动顺序试跑、启动计数和仪表上的次数显示。固件源自极核 AE5i 原厂仪表 `SW.1.01.15`。
+**WS.2.33** 从归档的 **WS.2.32** 增量打包，把自定义键的出厂默认改为单击切换信息组、双击切换解速／限速表显、长按解锁坐垫，并在每个动作后响一次原厂按键提示音。固件源自极核 AE5i 原厂仪表 `SW.1.01.15`。
 
 | 路径 | 内容 |
 | --- | --- |
@@ -21,6 +21,22 @@ WS.2.21 到 WS.2.31 之间的启动顺序改动和试跑机制已整体撤回。
 [WS.2.32 测试包](images/GEMINI_PACK_WS.2.32.BIN) · [校验报告](images/GEMINI_PACK_WS.2.32.BIN.report.json)
 
 实车烧录 WS.2.31 并确认开机正常后，试跑顺序与启动计数对本车没有用处，WS.2.32 因此直接使用原厂服务顺序。Launcher 仍在 `ro.systemstartup.done` 阶段启动 CarLife 与 CarPlay 服务，投屏库改为只带 CarPlay 诊断的构建。
+
+## WS.2.33 出厂默认手势与提示音
+
+仪表出厂（未保存过自定义键设置）时按这份默认值工作：单击自定义键切换信息组、双击切换解速／限速表显、长按解锁坐垫；没有配置文件时 `load_key_owner()` 返回 `'G'`，按键由手势接管，出厂即可用。每次手势动作触发时先按原厂 `BaseWidget::do_button_click` 的方式调用 `MCUCOMModule::mcucom_tx_soundeffect_play(模块, 0x12)` 响一次按键提示音（音效 18，与原厂标准键同一路），再执行动作；解速开关那一路也响。
+
+已保存过设置的仪表不受影响：文件里显式写了归属位 `O`／`G`，或启用位为 `0` 时仍按文件内容处理；用 `ZHKEY1O`（或 HTTP `key/oem`）可以把某台仪表切回原车按键行为。默认设置串是 `114603500800`（启用位 1、单击 1、双击 4、长按 6、双击窗口 350 ms、长按阈值 800 ms）。
+
+```bash
+python3 tools/ae5i-display/build-gesture-default-ws233.py \
+  images/GEMINI_PACK_WS.2.32.BIN build/GEMINI_PACK_WS.2.33.BIN \
+  --squashfs-bin .runtime/debian/usr/bin
+PYTHONPATH=tools/AE5i-Firmware-Studio/app python3 tools/ae5i-display/check.py \
+  build/GEMINI_PACK_WS.2.33.BIN --studio tools/AE5i-Firmware-Studio/app
+```
+
+[WS.2.33 测试包](images/GEMINI_PACK_WS.2.33.BIN) · [校验报告](images/GEMINI_PACK_WS.2.33.BIN.report.json)
 
 ## WS.2.12 CarLife 热点传输
 
