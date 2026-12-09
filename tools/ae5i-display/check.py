@@ -20,6 +20,8 @@ ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
 VERSION = b'WS.2.04'
+# CarPlay 接收端与 Wi-Fi 设置固件：这些版本的 spsdk 走同一套接口校验。
+CARPLAY_VERSION_FIRST = (b'WS.2.28', b'WS.2.29', b'WS.2.30', b'WS.2.31', b'WS.2.32')
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
 CARD_FILE = b'/media/flash/userdata/.zeehomb-speed-card\0'
@@ -698,7 +700,7 @@ def main():
     from firmware import Firmware
     image = bytearray(args.image.read_bytes())
     version = image[0x40:0x80].rstrip(b'\0')
-    assert version in (VERSION, b'WS.2.11', b'WS.2.28', b'WS.2.29')
+    assert version in (VERSION, b'WS.2.11', *CARPLAY_VERSION_FIRST)
     image[0x40:0x80] = b'SW.1.01.15'.ljust(64, b'\0')
     firmware = Firmware(image)
     assert firmware.verify(deep=True)['ok']
@@ -708,7 +710,7 @@ def main():
     sdk = SquashFS(io.BytesIO(firmware.payload('spsdk.')))
     assert b'VERSION ' + version in sdk.get('sdkinfo.rc').open().read()
     gd32 = firmware.payload('GD32_APP')
-    if version in (b'WS.2.28', b'WS.2.29'):
+    if version in CARPLAY_VERSION_FIRST:
         requests(sdk.get('bin/cfmoto_P2p_server').open().read(), version)
         print('GEMINI, CarPlay diagnostics and Wi-Fi settings: PASS')
         return

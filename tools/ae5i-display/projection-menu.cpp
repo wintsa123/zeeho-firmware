@@ -22,12 +22,6 @@
 #include <QSaveFile>
 #endif
 
-#ifdef AE5_BOOT_TRIAL
-extern "C" int ae5_trial_attempts();
-extern "C" int ae5_trial_pending();
-extern "C" int ae5_trial_confirm();
-#endif
-
 namespace spappframework {
 class ActivityManagerImpl;
 class ModuleManagerImpl;
@@ -337,23 +331,8 @@ protected:
         if (event->type() == QEvent::KeyPress || event->type() == QEvent::KeyRelease) {
             auto *key = static_cast<QKeyEvent *>(event);
             const int action = projection_key(key->key());
-#ifdef AE5_BOOT_TRIAL
-            if (trial_pending && event->type() == QEvent::KeyPress && key->spontaneous() && !key->isAutoRepeat()) {
-                settings_request = key->key() == 0x1100226 && !settings
-                    ? projection::monotonic_ms() : -1;
-            }
-#endif
             if (action && handle_key(*key, action)) return true;
         }
-#ifdef AE5_BOOT_TRIAL
-        if (trial_pending && event->type() == QEvent::Paint && object->inherits("MenuSet")) {
-            if (settings_request >= 0 && projection::monotonic_ms() - settings_request <= 3000)
-                settings = static_cast<QWidget *>(object);
-        } else if (object == settings && event->type() == QEvent::Hide) {
-            settings.clear();
-            settings_request = -1;
-        }
-#endif
         if (event->type() == QEvent::Show &&
             (object->inherits("DashTheme01") || object->inherits("DashTheme04"))) {
             auto *dash = static_cast<QWidget *>(object);
@@ -362,21 +341,7 @@ protected:
                 focus_shortcut(false);
                 if (shortcut) delete shortcut;
                 if (shortcut_details) delete shortcut_details;
-#ifdef AE5_BOOT_TRIAL
-                if (trial_counter) delete trial_counter;
-#endif
                 dashboard = dash;
-#ifdef AE5_BOOT_TRIAL
-                trial_counter = new QLabel(dash);
-                trial_counter->setAttribute(Qt::WA_TransparentForMouseEvents);
-                trial_counter->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
-                trial_counter->setStyleSheet(QStringLiteral("color: white; font-size: 18px"));
-                // The stock RADAR tile occupies (16, 72, 96, 48).
-                trial_counter->setGeometry(122, 72, 112, 48);
-                update_trial_counter();
-                trial_counter->show();
-                trial_counter->raise();
-#endif
                 if (dash->inherits("DashTheme01")) {
                     shortcut = new QWidget(dash);
                     shortcut->setAccessibleName(QString::fromUtf8("手机互联"));
@@ -419,16 +384,6 @@ protected:
     void timerEvent(QTimerEvent *) override {
 #ifdef AE5_CARPLAY_DIAGNOSTICS
         probe_carplay();
-#endif
-#ifdef AE5_BOOT_TRIAL
-        const int64_t now = projection::monotonic_ms();
-        if (trial_pending && settings && settings->isVisible() && now >= next_trial_probe) {
-            next_trial_probe = now + 1000;
-            if (ae5_trial_confirm()) {
-                trial_pending = false;
-                update_trial_counter();
-            }
-        }
 #endif
         if (easyconnect) {
             if (easyconnect_notice) easyconnect_notice->setVisible(easyconnect_waiting());
@@ -475,15 +430,6 @@ protected:
     }
 
 private:
-#ifdef AE5_BOOT_TRIAL
-    void update_trial_counter() {
-        if (!trial_counter) return;
-        const int attempts = ae5_trial_attempts();
-        trial_counter->setText(QString::fromUtf8("重启 %1/3")
-            .arg(attempts >= 0 ? QString::number(attempts) : QStringLiteral("-")));
-    }
-#endif
-
     void focus_shortcut(bool active) {
         if (active == shortcut_selected) return;
         if (dashboard) {
@@ -713,13 +659,6 @@ private:
     QPointer<ProjectionPage> page;
     QHash<int, int64_t> held;
     QTimer back_hold;
-#ifdef AE5_BOOT_TRIAL
-    bool trial_pending = ae5_trial_pending();
-    QPointer<QLabel> trial_counter;
-    QPointer<QWidget> settings;
-    int64_t settings_request = -1;
-    int64_t next_trial_probe = 0;
-#endif
     int64_t back_tap_at = -1;
     bool shortcut_selected = false;
     bool restore_shortcut = false;

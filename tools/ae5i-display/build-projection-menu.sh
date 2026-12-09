@@ -2,7 +2,11 @@
 set -euo pipefail
 
 if [[ $# != 3 && $# != 4 ]]; then
-    echo "Usage: $0 QT5_HEADERS EXTRACTED OUTPUT_DIRECTORY [TRIAL_VERSION | --diagnostics]" >&2
+    echo "Usage: $0 QT5_HEADERS EXTRACTED OUTPUT_DIRECTORY [--diagnostics]" >&2
+    exit 2
+fi
+if [[ $# == 4 && $4 != --diagnostics ]]; then
+    echo "未知选项：$4（只支持 --diagnostics）" >&2
     exit 2
 fi
 
@@ -21,15 +25,6 @@ defines=()
 objects=("$stage/projection-menu.o")
 if [[ $# == 4 ]]; then
     defines=(-DAE5_CARPLAY_DIAGNOSTICS)
-fi
-if [[ $# == 4 && $4 != --diagnostics ]]; then
-    cross="$debian/arm-linux-gnueabihf"
-    PATH="$debian/bin:/usr/bin:/bin" "$debian/bin/arm-linux-gnueabihf-gcc-12" \
-        -std=gnu11 -O2 -Wall -Wextra -Werror -fPIC -fno-stack-protector \
-        "-B$cross/bin/" -isystem "$cross/include" "-DAE5_BOOT_VERSION=\"$4\"" \
-        -c "$project/tools/ae5i-display/startup-trial.c" -o "$stage/startup-trial.o"
-    defines+=(-DAE5_BOOT_TRIAL)
-    objects+=("$stage/startup-trial.o")
 fi
 # Sunplus Qt exports float qreal overloads and uses that layout in QRectF.
 "$debian/bin/arm-linux-gnueabihf-g++-12" -std=c++11 -O2 -Wall -Wextra -fPIC -DQT_COORD_TYPE=float \
