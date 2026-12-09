@@ -1,0 +1,5984 @@
+{
+  "path": "/vol1/1000/project/ae5-firmware/images/GEMINI_PACK..BIN",
+  "version": "SW.1.01.15",
+  "sha256": "a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1",
+  "partitions": [
+    {
+      "name": "uboot2",
+      "table_offset": 3200,
+      "offset": 17408,
+      "relative_offset": 16384,
+      "length": 533504,
+      "flash_offset": 0,
+      "capacity": 1048576,
+      "import_limit": 533504,
+      "flags": 3,
+      "kind": "uImage",
+      "md5": "9f560b4b381027d9a5d3d6814da9cab5",
+      "stored_md5": "9f560b4b381027d9a5d3d6814da9cab5",
+      "sha256": "eebdc6fb8fc3efaf980f28eb95a00175be8940b455568a9610b2faaa9648aba9",
+      "output": "partitions/uboot2.uimg"
+    },
+    {
+      "name": "ecos",
+      "table_offset": 3328,
+      "offset": 550912,
+      "relative_offset": 549888,
+      "length": 2883584,
+      "flash_offset": 1048576,
+      "capacity": 4194304,
+      "import_limit": 2883584,
+      "flags": 0,
+      "kind": "uImage",
+      "md5": "b16cd4bc505d4d2d1763bdcec076b8d9",
+      "stored_md5": "b16cd4bc505d4d2d1763bdcec076b8d9",
+      "sha256": "bc931dc3491e045f72e487ef6abc55ce9a76ad7b3bb715ad1b870361b2bf5163",
+      "output": "partitions/ecos.uimg"
+    },
+    {
+      "name": "kernel",
+      "table_offset": 3456,
+      "offset": 3434496,
+      "relative_offset": 3433472,
+      "length": 4383744,
+      "flash_offset": 5242880,
+      "capacity": 4718592,
+      "import_limit": 4383744,
+      "flags": 0,
+      "kind": "uImage",
+      "md5": "0266da1d7265513809c73e9b33b34be2",
+      "stored_md5": "0266da1d7265513809c73e9b33b34be2",
+      "sha256": "17912508b3c43cfa2aee8283f3f261d1870c2c223ef56719b56c6f1d59fb298f",
+      "output": "partitions/kernel.uimg"
+    },
+    {
+      "name": "rootfs.",
+      "table_offset": 3584,
+      "offset": 7818240,
+      "relative_offset": 7817216,
+      "length": 4284416,
+      "flash_offset": 9961472,
+      "capacity": 4718592,
+      "import_limit": 4284416,
+      "flags": 0,
+      "kind": "SquashFS",
+      "md5": "91b4fe2fb74fc3db1f1fbe2b390d1acd",
+      "stored_md5": "91b4fe2fb74fc3db1f1fbe2b390d1acd",
+      "sha256": "140689adc1b734b46e2a8fba984e435279d451a2d455c1b89faac6717bb236de",
+      "output": "partitions/rootfs.squashfs"
+    },
+    {
+      "name": "opt.",
+      "table_offset": 3712,
+      "offset": 12102656,
+      "relative_offset": 12101632,
+      "length": 0,
+      "flash_offset": 14680064,
+      "capacity": 524288,
+      "import_limit": 0,
+      "flags": 0,
+      "kind": "empty",
+      "md5": "d41d8cd98f00b204e9800998ecf8427e",
+      "stored_md5": "d41d8cd98f00b204e9800998ecf8427e",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "spsdk.",
+      "table_offset": 3840,
+      "offset": 12102656,
+      "relative_offset": 12101632,
+      "length": 42004480,
+      "flash_offset": 15204352,
+      "capacity": 50331648,
+      "import_limit": 42004480,
+      "flags": 0,
+      "kind": "SquashFS",
+      "md5": "a479cfe16772b932ac963114de50d3bb",
+      "stored_md5": "a479cfe16772b932ac963114de50d3bb",
+      "sha256": "97809b371c93fdcd2029809f1677703594b715fe09b6f3ec63baba2795a8c161",
+      "output": "partitions/spsdk.squashfs"
+    },
+    {
+      "name": "spapp.",
+      "table_offset": 3968,
+      "offset": 54107136,
+      "relative_offset": 54106112,
+      "length": 61800448,
+      "flash_offset": 65536000,
+      "capacity": 67108864,
+      "import_limit": 61800448,
+      "flags": 0,
+      "kind": "SquashFS",
+      "md5": "56965fc3404e071c2ecad6fc1ef777d6",
+      "stored_md5": "56965fc3404e071c2ecad6fc1ef777d6",
+      "sha256": "efa0eb5d06a8258cb5a920679000393c567413e1708c355489e6e2a09449415d",
+      "output": "partitions/spapp.squashfs"
+    },
+    {
+      "name": "pq",
+      "table_offset": 4096,
+      "offset": 115907584,
+      "relative_offset": 115906560,
+      "length": 4096,
+      "flash_offset": 149422080,
+      "capacity": 262144,
+      "import_limit": 4096,
+      "flags": 0,
+      "kind": "binary",
+      "md5": "60f3758daf8bb4a6a1612bb6629496f7",
+      "stored_md5": "60f3758daf8bb4a6a1612bb6629496f7",
+      "sha256": "17287d6875fbba03a1bec1e2288c86f7501e0e74260c73586389254a8ee1bdcc",
+      "output": "partitions/pq.bin"
+    },
+    {
+      "name": "tcon",
+      "table_offset": 4224,
+      "offset": 115911680,
+      "relative_offset": 115910656,
+      "length": 46080,
+      "flash_offset": 149684224,
+      "capacity": 262144,
+      "import_limit": 46080,
+      "flags": 0,
+      "kind": "binary",
+      "md5": "a8d9fd9c6794957c909af98bbc3cc85f",
+      "stored_md5": "a8d9fd9c6794957c909af98bbc3cc85f",
+      "sha256": "5fc939af864edaac87eebf7b82f39e371415761b2c2f3a48bfbe377116a3dab3",
+      "output": "partitions/tcon.bin"
+    },
+    {
+      "name": "runtime_cfg",
+      "table_offset": 4352,
+      "offset": 115957760,
+      "relative_offset": 115956736,
+      "length": 15360,
+      "flash_offset": 150208512,
+      "capacity": 1048576,
+      "import_limit": 15360,
+      "flags": 0,
+      "kind": "PART",
+      "md5": "e8708a4b5d79c0083004ea95cecf4791",
+      "stored_md5": "e8708a4b5d79c0083004ea95cecf4791",
+      "sha256": "09e27d5e95cae4d61fa78c4b17e1c8e87e464ae260d447f9993006886aa7b9fa",
+      "output": "partitions/runtime_cfg.part"
+    },
+    {
+      "name": "vi",
+      "table_offset": 4480,
+      "offset": 115973120,
+      "relative_offset": 115972096,
+      "length": 1024,
+      "flash_offset": 151257088,
+      "capacity": 262144,
+      "import_limit": 1024,
+      "flags": 0,
+      "kind": "binary",
+      "md5": "5f00303146210e373210ec003bb8af9b",
+      "stored_md5": "5f00303146210e373210ec003bb8af9b",
+      "sha256": "5f542910d68e6b7ee618322baa146203d6454601ba3cec20e9699e661b315dff",
+      "output": "partitions/vi.bin"
+    },
+    {
+      "name": "isp_logo",
+      "table_offset": 4608,
+      "offset": 115974144,
+      "relative_offset": 115973120,
+      "length": 5531648,
+      "flash_offset": 151519232,
+      "capacity": 9961472,
+      "import_limit": 5531648,
+      "flags": 0,
+      "kind": "PART",
+      "md5": "190c1203f6dd17852c3a44cab905e4fd",
+      "stored_md5": "190c1203f6dd17852c3a44cab905e4fd",
+      "sha256": "bdf16fcb1c759e63802bce7f40f6599815422635dd2694df9096c34ccc4e4434",
+      "output": "partitions/isp_logo.part"
+    },
+    {
+      "name": "pat_logo",
+      "table_offset": 4736,
+      "offset": 121505792,
+      "relative_offset": 121504768,
+      "length": 4916224,
+      "flash_offset": 161742848,
+      "capacity": 12320768,
+      "import_limit": 4916224,
+      "flags": 0,
+      "kind": "PART",
+      "md5": "aeaea5158bfc5c0ca82a8707f629966c",
+      "stored_md5": "aeaea5158bfc5c0ca82a8707f629966c",
+      "sha256": "c8185580e20849196a56c99128fbc37bf4c4bb43e36fc5b07ba89a8de8ea4293",
+      "output": "partitions/pat_logo.part"
+    },
+    {
+      "name": "version_info",
+      "table_offset": 4864,
+      "offset": 126422016,
+      "relative_offset": 126420992,
+      "length": 1024,
+      "flash_offset": 174063616,
+      "capacity": 262144,
+      "import_limit": 1024,
+      "flags": 0,
+      "kind": "binary",
+      "md5": "7c8df80f52fdad9189c457e0b1b9aee6",
+      "stored_md5": "7c8df80f52fdad9189c457e0b1b9aee6",
+      "sha256": "5e995e58b6411cc4e34a12e3ffe25500bb09ab4a9d52cda37714c3ba7cd16bde",
+      "output": "partitions/version_info.bin"
+    },
+    {
+      "name": "anm_logo",
+      "table_offset": 4992,
+      "offset": 126423040,
+      "relative_offset": 126422016,
+      "length": 56320,
+      "flash_offset": 174587904,
+      "capacity": 1048576,
+      "import_limit": 56320,
+      "flags": 0,
+      "kind": "PART",
+      "md5": "6e1b672889c5ac280be609b6259467c1",
+      "stored_md5": "6e1b672889c5ac280be609b6259467c1",
+      "sha256": "4cf164e8bd91b29e38e1f9fee582c36ea6d2455b189271b273e1a2852793e248",
+      "output": "partitions/anm_logo.part"
+    },
+    {
+      "name": "anm_logo1",
+      "table_offset": 5120,
+      "offset": 126479360,
+      "relative_offset": 126478336,
+      "length": 344064,
+      "flash_offset": 175636480,
+      "capacity": 1048576,
+      "import_limit": 344064,
+      "flags": 0,
+      "kind": "PART",
+      "md5": "769d44cc6a875b07a752d10dadb28057",
+      "stored_md5": "769d44cc6a875b07a752d10dadb28057",
+      "sha256": "16445cbe467db831f0086efc5197fafb4c9dfeedffad733f019c486970ac051a",
+      "output": "partitions/anm_logo1.part"
+    },
+    {
+      "name": "anm_logo2",
+      "table_offset": 5248,
+      "offset": 126823424,
+      "relative_offset": 126822400,
+      "length": 228352,
+      "flash_offset": 176685056,
+      "capacity": 1048576,
+      "import_limit": 228352,
+      "flags": 0,
+      "kind": "PART",
+      "md5": "3ac008b921592efa59ca9df9e9a94f3f",
+      "stored_md5": "3ac008b921592efa59ca9df9e9a94f3f",
+      "sha256": "2169c58ee455157b51c026a9b5f039eae50cd3defe7dd0dc4a23aec54212b2fb",
+      "output": "partitions/anm_logo2.part"
+    },
+    {
+      "name": "FLASH_DRIVER",
+      "table_offset": 5376,
+      "offset": 127051776,
+      "relative_offset": 127050752,
+      "length": 4096,
+      "flash_offset": 177733632,
+      "capacity": 1048576,
+      "import_limit": 4096,
+      "flags": 64,
+      "kind": "S-record",
+      "md5": "3c92028560442b96743fac2f6a7aa25c",
+      "stored_md5": "3c92028560442b96743fac2f6a7aa25c",
+      "sha256": "068f1673b2ec95bdbe68b937f0e4ba61f5791b9a0a437513b2c220ee561fda82",
+      "output": "partitions/FLASH_DRIVER.srec"
+    },
+    {
+      "name": "GD32_APP",
+      "table_offset": 5504,
+      "offset": 127055872,
+      "relative_offset": 127054848,
+      "length": 941056,
+      "flash_offset": 178782208,
+      "capacity": 1048576,
+      "import_limit": 941056,
+      "flags": 64,
+      "kind": "S-record",
+      "md5": "300c8e65ef44e06748496f384446a7bf",
+      "stored_md5": "300c8e65ef44e06748496f384446a7bf",
+      "sha256": "328078aa7bb317c7d224902df7af3ab0d3215e2fbbcddcd53121d6f7cad29411",
+      "output": "partitions/GD32_APP.srec"
+    }
+  ],
+  "uimages": [
+    {
+      "offset": 1056,
+      "name": "Init update script",
+      "size": 918,
+      "type": 6,
+      "compression": 0,
+      "header_crc": "c56a7861",
+      "header_crc_actual": "c56a7861",
+      "data_crc": "b222eec9",
+      "data_crc_actual": "b222eec9",
+      "vendor": false,
+      "script": "scripts/init-update.script"
+    },
+    {
+      "offset": 17408,
+      "name": "uboot_gemini_evb0811_1521",
+      "size": 532488,
+      "type": 90,
+      "compression": 0,
+      "header_crc": "c730e930",
+      "header_crc_actual": "7a6d5b64",
+      "data_crc": "2585ac59",
+      "data_crc_actual": "f04b40e7",
+      "vendor": true
+    },
+    {
+      "offset": 550912,
+      "name": "ecos_gemini_disc_0811_1521",
+      "size": 2883296,
+      "type": 1,
+      "compression": 0,
+      "header_crc": "81bb98b0",
+      "header_crc_actual": "81bb98b0",
+      "data_crc": "184a977e",
+      "data_crc_actual": "184a977e",
+      "vendor": false
+    },
+    {
+      "offset": 3434496,
+      "name": "Linux-4.9.217",
+      "size": 4382720,
+      "type": 2,
+      "compression": 0,
+      "header_crc": "78242f77",
+      "header_crc_actual": "78242f77",
+      "data_crc": "43ffedf2",
+      "data_crc_actual": "43ffedf2",
+      "vendor": false
+    },
+    {
+      "offset": 127996928,
+      "name": "main update script",
+      "size": 96851,
+      "type": 6,
+      "compression": 0,
+      "header_crc": "1dafc788",
+      "header_crc_actual": "1dafc788",
+      "data_crc": "b171d4d2",
+      "data_crc_actual": "b171d4d2",
+      "vendor": false,
+      "script": "scripts/main-update.script"
+    }
+  ],
+  "filesystems": {
+    "rootfs": {
+      "entries": 485,
+      "compression": 3,
+      "metadata": "filesystems/rootfs.metadata.json"
+    },
+    "spsdk": {
+      "entries": 852,
+      "compression": 3,
+      "metadata": "filesystems/spsdk.metadata.json"
+    },
+    "spapp": {
+      "entries": 72,
+      "compression": 3,
+      "metadata": "filesystems/spapp.metadata.json"
+    }
+  },
+  "archive_members": {
+    "runtime_cfg": [
+      {
+        "name": "runtime.cfg",
+        "offset": 240,
+        "size": 2539,
+        "sha256": "7b4f797aab9e478a895ad7b4a6bdde1e3d8791a7ac30eeb76c6af7d41f417abb"
+      },
+      {
+        "name": "MP_EXTEN.bin",
+        "offset": 2784,
+        "size": 2560,
+        "sha256": "9549bfd45e3af31dea112b172d1712815817bc752d28cdcda29516fc1bcccba7"
+      },
+      {
+        "name": "ITU_EXTEN.bin",
+        "offset": 5344,
+        "size": 2560,
+        "sha256": "71ffa2a7a007d47860bed8d016792270f3d8aa805c90a804b20287a2ade10003"
+      },
+      {
+        "name": "MP.bin",
+        "offset": 7904,
+        "size": 296,
+        "sha256": "5f4fa61af70e927fb54766120f36aaffa616a881b9971422c2bef73cd6d12b70"
+      },
+      {
+        "name": "ITU.bin",
+        "offset": 8208,
+        "size": 296,
+        "sha256": "1243dd9f7fc741c29a735a412c2fb1c744673fe9dfc533008673c5760410329a"
+      },
+      {
+        "name": "DPS.bin",
+        "offset": 8512,
+        "size": 4260,
+        "sha256": "0f81e8fcced6a818f78fb77cd8d7144df0044f28a812254284fa3f6110f48d78"
+      },
+      {
+        "name": "vendordata.bin",
+        "offset": 12784,
+        "size": 2048,
+        "sha256": "baee8256a002add306d8d78b0032361c2835bf5f134e4b4d7189792129fe2eed"
+      }
+    ],
+    "isp_logo": [
+      {
+        "name": "isp_ok.bin",
+        "offset": 112,
+        "size": 2457632,
+        "sha256": "a2427c96de35bc596850845ea03b7a8c695222e28c4f8d3850c2164726d6995a"
+      },
+      {
+        "name": "isp_begin.bin",
+        "offset": 2457744,
+        "size": 2457632,
+        "sha256": "cd87a0760945439da93c1f4f9f24690f2df9eb0ed9db9798763ab6961b6560aa"
+      },
+      {
+        "name": "isp_failed.bin",
+        "offset": 4915376,
+        "size": 615456,
+        "sha256": "878593a45d16dbbc9649f3b4d1da354ea772ddf64cd12685a02e6f245af43c81"
+      }
+    ],
+    "pat_logo": [
+      {
+        "name": "en_pat_begin.bin",
+        "offset": 80,
+        "size": 2457632,
+        "sha256": "c40852bd5424e3ffab6bc28543c779086300a675e2f7511d63dd7d9b5173c6fc"
+      },
+      {
+        "name": "en_pat_retry.bin",
+        "offset": 2457712,
+        "size": 2457632,
+        "sha256": "c40852bd5424e3ffab6bc28543c779086300a675e2f7511d63dd7d9b5173c6fc"
+      }
+    ],
+    "anm_logo": [
+      {
+        "name": "logo.mkv",
+        "offset": 48,
+        "size": 55900,
+        "sha256": "f9a4c2cb9544bbc49244221f17f0d9d7f85885d50c469bdce14255e1371d56ab"
+      }
+    ],
+    "anm_logo1": [
+      {
+        "name": "logo.mkv",
+        "offset": 112,
+        "size": 65579,
+        "sha256": "7f888530c9291f496086b24572b17a5a1a1b66cd5fa962baa3f0757ea71d07cb"
+      },
+      {
+        "name": "logo1.mkv",
+        "offset": 65696,
+        "size": 65419,
+        "sha256": "e8126bc5cf1405a49c59eb3f77f7d0c10fa7e8fa7bbba09ac082fda61954797c"
+      },
+      {
+        "name": "logo2.mkv",
+        "offset": 131120,
+        "size": 212603,
+        "sha256": "3975a15482f6336e92097a48c6afdbe42f54e51e9e97d3d5f52ddad12e50c0a6"
+      }
+    ],
+    "anm_logo2": [
+      {
+        "name": "logo.mkv",
+        "offset": 48,
+        "size": 228191,
+        "sha256": "70054eb56229e2a5b81526880103892c35e3eca6dc0bc3f4468e172e2c75214a"
+      }
+    ]
+  },
+  "elf_files": [
+    {
+      "path": "filesystems/rootfs/bin/busybox",
+      "sha256": "1d6ce8bd7601fb1b3ffc3cf525cac821811c21c145f14a84eb88968e1d9d50d5",
+      "output": "pseudocode/filesystems/rootfs/bin/busybox.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2591,
+        "decompiled": 2591,
+        "failed": 0,
+        "truncated": 3
+      }
+    },
+    {
+      "path": "filesystems/rootfs/bin/init",
+      "sha256": "e6daafef12f83c564627e955422be7d24e5aa0e4f1f1bdca064ca8b3a24818d8",
+      "output": "pseudocode/filesystems/rootfs/bin/init.c",
+      "status": "reused",
+      "counts": {
+        "functions": 370,
+        "decompiled": 370,
+        "failed": 0,
+        "truncated": 129
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/ld-2.30.so",
+      "sha256": "d9ca928c857c8a6f2a88863743f526c67422b79192aea6cf24e7873c90a8413f",
+      "output": "pseudocode/filesystems/rootfs/lib/ld-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 202,
+        "decompiled": 202,
+        "failed": 0,
+        "truncated": 1
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libBrokenLocale-2.30.so",
+      "sha256": "387de156bda02f4c53dd73d8e517a248c92b82f9ab11fb442010f9eea612a221",
+      "output": "pseudocode/filesystems/rootfs/lib/libBrokenLocale-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 15,
+        "decompiled": 15,
+        "failed": 0,
+        "truncated": 5
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libSegFault.so",
+      "sha256": "f51d4d02b75a1cfe4f4a98fe0d20c1f88809f0197203e7c9485f5b73046ecb35",
+      "output": "pseudocode/filesystems/rootfs/lib/libSegFault.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 53,
+        "decompiled": 53,
+        "failed": 0,
+        "truncated": 24
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libanl-2.30.so",
+      "sha256": "b624dd75604391bb1f37708d19b9fa7567ece775cb1c8eb52779d1454c223980",
+      "output": "pseudocode/filesystems/rootfs/lib/libanl-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 114,
+        "decompiled": 113,
+        "failed": 1,
+        "truncated": 37
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libasan.so.5.0.0",
+      "sha256": "e50ebf498a5bfaac597db28af33bfd6c3ee2e44bde44fc626a06b377a9102636",
+      "output": "pseudocode/filesystems/rootfs/lib/libasan.so.5.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2398,
+        "decompiled": 2397,
+        "failed": 1,
+        "truncated": 66
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libatomic.so.1.2.0",
+      "sha256": "7b62584d28d6e55574b9e848436b0efcfc1878945f16325c59fbf1ee7d692648",
+      "output": "pseudocode/filesystems/rootfs/lib/libatomic.so.1.2.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 121,
+        "decompiled": 121,
+        "failed": 0,
+        "truncated": 8
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libc-2.30.so",
+      "sha256": "2d6f32ad9e0a1e6416db92671f3cc20dd988a446c4119ab87f352aa34fec70e6",
+      "output": "pseudocode/filesystems/rootfs/lib/libc-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2706,
+        "decompiled": 2706,
+        "failed": 0,
+        "truncated": 10
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libcrypt-2.30.so",
+      "sha256": "80e1fc611ceaca25cf9418841c4a23c6b2fbc846257a5c47d22c5e0d0ec9a71f",
+      "output": "pseudocode/filesystems/rootfs/lib/libcrypt-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 124,
+        "decompiled": 124,
+        "failed": 0,
+        "truncated": 32
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libdl-2.30.so",
+      "sha256": "684b49f95b700e96ce6a815f9c457e4c62b7cb57d1ec82d9555b3409a1f94caf",
+      "output": "pseudocode/filesystems/rootfs/lib/libdl-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 61,
+        "decompiled": 61,
+        "failed": 0,
+        "truncated": 21
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libgcc_s.so.1",
+      "sha256": "b05ce8d43cd0453b6e22eeb6dac2e055da667fccf319205e542acaca020dc0a7",
+      "output": "pseudocode/filesystems/rootfs/lib/libgcc_s.so.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1260,
+        "decompiled": 1260,
+        "failed": 0,
+        "truncated": 22
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libgfortran.so.5.0.0",
+      "sha256": "47a827e34496f00454b27a001cdeced69a35f0a07f6a000c357ad56b5c2a7f58",
+      "output": "pseudocode/filesystems/rootfs/lib/libgfortran.so.5.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1865,
+        "decompiled": 1865,
+        "failed": 0,
+        "truncated": 198
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libgomp.so.1.0.0",
+      "sha256": "a3866a6433706791120000090ed0272bb5f4b413f950e4ce3e47d64e348ed0a8",
+      "output": "pseudocode/filesystems/rootfs/lib/libgomp.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 707,
+        "decompiled": 707,
+        "failed": 0,
+        "truncated": 68
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libitm.so.1.0.0",
+      "sha256": "fb2d252cc8725d1e031da6499cb5a1808477b97e2c6090937830f15b38f5620b",
+      "output": "pseudocode/filesystems/rootfs/lib/libitm.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 349,
+        "decompiled": 349,
+        "failed": 0,
+        "truncated": 50
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libm-2.30.so",
+      "sha256": "7fcf273f6413c91405c6c04279cef100d0d122173023d1c316d027dab872c149",
+      "output": "pseudocode/filesystems/rootfs/lib/libm-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 405,
+        "decompiled": 405,
+        "failed": 0,
+        "truncated": 11
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libmemusage.so",
+      "sha256": "0fc885ea889fdfad4165c14c1bf517d23442e5e2086788b06cb9870b849ba713",
+      "output": "pseudocode/filesystems/rootfs/lib/libmemusage.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 69,
+        "decompiled": 69,
+        "failed": 0,
+        "truncated": 26
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libnsl-2.30.so",
+      "sha256": "3db2092a8e6d32403c521e7934ed665f30a29258d92e4c9cfa20c8ea98b07e46",
+      "output": "pseudocode/filesystems/rootfs/lib/libnsl-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 374,
+        "decompiled": 374,
+        "failed": 0,
+        "truncated": 107
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libnss_compat-2.30.so",
+      "sha256": "795c2e37b232eae212cb7082ce448f32e03f743f416591bf17094df5e370c524",
+      "output": "pseudocode/filesystems/rootfs/lib/libnss_compat-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 126,
+        "decompiled": 126,
+        "failed": 0,
+        "truncated": 35
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libnss_db-2.30.so",
+      "sha256": "44e6278deb53dfc46deab5c015159be099bae89774eba1e787a521fb2d0c9f17",
+      "output": "pseudocode/filesystems/rootfs/lib/libnss_db-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 157,
+        "decompiled": 157,
+        "failed": 0,
+        "truncated": 40
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libnss_dns-2.30.so",
+      "sha256": "3e1c018c8c8abdecaeda48fa32c6a8af4a96d060a33b1835dac2ed5c6775274a",
+      "output": "pseudocode/filesystems/rootfs/lib/libnss_dns-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 74,
+        "decompiled": 74,
+        "failed": 0,
+        "truncated": 28
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libnss_files-2.30.so",
+      "sha256": "83f07417e6825778522e8b56f3da32722c7676499d7a5637b53c7aadbbf1edd3",
+      "output": "pseudocode/filesystems/rootfs/lib/libnss_files-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 193,
+        "decompiled": 193,
+        "failed": 0,
+        "truncated": 47
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libnss_hesiod-2.30.so",
+      "sha256": "518ea3b3724d092807685a3f245c7d30a018ef2992c7eb16196fc6fd7f549c66",
+      "output": "pseudocode/filesystems/rootfs/lib/libnss_hesiod-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 96,
+        "decompiled": 96,
+        "failed": 0,
+        "truncated": 31
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libpcprofile.so",
+      "sha256": "7b4b47bd3b2f898f7e06f38eecae2ed3b3291a07ebdf99422cfdf62ac84c7a0e",
+      "output": "pseudocode/filesystems/rootfs/lib/libpcprofile.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 25,
+        "decompiled": 25,
+        "failed": 0,
+        "truncated": 9
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libpthread-2.30.so",
+      "sha256": "0888314e70ff6a4e34b473e4e96fb702b5662df1d7be96e4009c8c9ce6ff6be3",
+      "output": "pseudocode/filesystems/rootfs/lib/libpthread-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 457,
+        "decompiled": 457,
+        "failed": 0,
+        "truncated": 90
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libresolv-2.30.so",
+      "sha256": "0bec7735be5e02f1d419aa1b399995537c9ad2dc6c26f61a75243f00d7be7438",
+      "output": "pseudocode/filesystems/rootfs/lib/libresolv-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 249,
+        "decompiled": 249,
+        "failed": 0,
+        "truncated": 60
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/librt-2.30.so",
+      "sha256": "116f6538e14a1a6b2bc48eb814a89215df44a25c5b1f706af8e4bc70a2f7cd66",
+      "output": "pseudocode/filesystems/rootfs/lib/librt-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 193,
+        "decompiled": 193,
+        "failed": 0,
+        "truncated": 68
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libstdc++.so.6.0.28",
+      "sha256": "ff4a28c5680bc9a4aabc91a273bcc8e8a464b5b80d587d1ad3a2fa3faf8f8cf1",
+      "output": "pseudocode/filesystems/rootfs/lib/libstdc++.so.6.0.28.c",
+      "status": "reused",
+      "counts": {
+        "functions": 5884,
+        "decompiled": 5884,
+        "failed": 0,
+        "truncated": 173
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libthread_db-1.0.so",
+      "sha256": "84a3986b7f067b7fb5f491cca4f848a15a9961a8180215094bb7ceca96489b44",
+      "output": "pseudocode/filesystems/rootfs/lib/libthread_db-1.0.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 94,
+        "decompiled": 94,
+        "failed": 0,
+        "truncated": 19
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libubsan.so.1.0.0",
+      "sha256": "500e21328f6257d004fe475f6befc0d95f2917129bf72db417136178eff1cc5d",
+      "output": "pseudocode/filesystems/rootfs/lib/libubsan.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 749,
+        "decompiled": 749,
+        "failed": 0,
+        "truncated": 80
+      }
+    },
+    {
+      "path": "filesystems/rootfs/lib/libutil-2.30.so",
+      "sha256": "a8bdf95076e9d4074a84c889741850c7aa6a0ff3d4f290ac7e8d49586b75eac2",
+      "output": "pseudocode/filesystems/rootfs/lib/libutil-2.30.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 82,
+        "decompiled": 82,
+        "failed": 0,
+        "truncated": 35
+      }
+    },
+    {
+      "path": "filesystems/rootfs/sbin/adbd",
+      "sha256": "b64546b9b8774309e7835c3f16978f338e5d8f7f5245ae77841f33841c548bfb",
+      "output": "pseudocode/filesystems/rootfs/sbin/adbd.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2470,
+        "decompiled": 2470,
+        "failed": 0,
+        "truncated": 133
+      }
+    },
+    {
+      "path": "filesystems/rootfs/sbin/fw_printenv",
+      "sha256": "5ecfb7ff6714eb7153a3fcc7e44f39e80eb2e0964f4dff8476fbd23fa2ddda22",
+      "output": "pseudocode/filesystems/rootfs/sbin/fw_printenv.c",
+      "status": "reused",
+      "counts": {
+        "functions": 116,
+        "decompiled": 116,
+        "failed": 0,
+        "truncated": 39
+      }
+    },
+    {
+      "path": "filesystems/rootfs/sbin/mount.exfat-fuse",
+      "sha256": "ef3ff9657fe7377e3227b243b5ca70c98eb0c04f659dc27bcd79ccf49f80b3af",
+      "output": "pseudocode/filesystems/rootfs/sbin/mount.exfat-fuse.c",
+      "status": "reused",
+      "counts": {
+        "functions": 197,
+        "decompiled": 197,
+        "failed": 0,
+        "truncated": 52
+      }
+    },
+    {
+      "path": "filesystems/rootfs/usr/bin/unzip",
+      "sha256": "f8df3ea69fe8034e132ec0344b2e28efbabd52965d11f7a8bc5bb7fc846added",
+      "output": "pseudocode/filesystems/rootfs/usr/bin/unzip.c",
+      "status": "reused",
+      "counts": {
+        "functions": 272,
+        "decompiled": 272,
+        "failed": 0,
+        "truncated": 79
+      }
+    },
+    {
+      "path": "filesystems/spapp/bin/Launcher",
+      "sha256": "742cb7fe2dd7f94ee1f91ea8604a304c2f70fa9f05d4f38454fe83d91edbe9ae",
+      "output": "pseudocode/filesystems/spapp/bin/Launcher.c",
+      "status": "reused",
+      "counts": {
+        "functions": 289,
+        "decompiled": 289,
+        "failed": 0,
+        "truncated": 89
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/activity/default/libdashclustoractivity.so",
+      "sha256": "7863a53e7c30405dee7ba671fbb2de17b62bbe58709ebbc45ebebe7cf8a1909b",
+      "output": "pseudocode/filesystems/spapp/lib/activity/default/libdashclustoractivity.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 8618,
+        "decompiled": 8618,
+        "failed": 0,
+        "truncated": 1157
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/activity/libcfeasyconnect.so",
+      "sha256": "7d4a2c87ab55d8afce3b0b09780338a65965f18e8fb091364d91f9860049d403",
+      "output": "pseudocode/filesystems/spapp/lib/activity/libcfeasyconnect.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 3262,
+        "decompiled": 3262,
+        "failed": 0,
+        "truncated": 612
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/libapis.so.1.0.0",
+      "sha256": "a6b11597dfca37781cef3b4fc0b941979a24e9d6bc7adb097c14b7d814f212ad",
+      "output": "pseudocode/filesystems/spapp/lib/libapis.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2105,
+        "decompiled": 2105,
+        "failed": 0,
+        "truncated": 393
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/libappframework.so.1.0.0",
+      "sha256": "08030bd3bb2cf78770847593ec5726ab0bd319f796e5585bcc8df6d440272af1",
+      "output": "pseudocode/filesystems/spapp/lib/libappframework.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1310,
+        "decompiled": 1310,
+        "failed": 0,
+        "truncated": 180
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/libcomviews.so.1.0.0",
+      "sha256": "2bc5775b3b262d499c0c720afcb9b7fede48802da11d581ea746e6c9cf381fe0",
+      "output": "pseudocode/filesystems/spapp/lib/libcomviews.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2038,
+        "decompiled": 2038,
+        "failed": 0,
+        "truncated": 459
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/libcomwidgets.so.1.0.0",
+      "sha256": "ee683ed67e6512293262c157cd4e216b6b7a91a4deb3c52bf9952408bb139efb",
+      "output": "pseudocode/filesystems/spapp/lib/libcomwidgets.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1403,
+        "decompiled": 1403,
+        "failed": 0,
+        "truncated": 320
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/libexesvc.so.1.0.0",
+      "sha256": "2ece33d830b46763221ba253a7e61a55c960bdb768555aead0330a4ad2ec641d",
+      "output": "pseudocode/filesystems/spapp/lib/libexesvc.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 341,
+        "decompiled": 341,
+        "failed": 0,
+        "truncated": 96
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/liblut8res.so.1.0.0",
+      "sha256": "c507d71f78601ebb4dec4ad3e38f245a1cf95b0d91da08db1171701131c809d2",
+      "output": "pseudocode/filesystems/spapp/lib/liblut8res.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 90,
+        "decompiled": 90,
+        "failed": 0,
+        "truncated": 31
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/libsetupviews.so.1.0.0",
+      "sha256": "8a9f8bdda003995baba134f9f674ff1cdec8bb7941505788fbed186bde41ccf9",
+      "output": "pseudocode/filesystems/spapp/lib/libsetupviews.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 3983,
+        "decompiled": 3983,
+        "failed": 0,
+        "truncated": 824
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/libsysset.so.1.0.0",
+      "sha256": "bbab109bfa7f25f509567345ea1915dcdf025461ecbaa1eec3867d0caa6ed83a",
+      "output": "pseudocode/filesystems/spapp/lib/libsysset.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 318,
+        "decompiled": 318,
+        "failed": 0,
+        "truncated": 95
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/module/default/libinfomodule.so",
+      "sha256": "5c48e5b437ef80067add5d272b276eb1453cee812d70e44cb5c23e5c2946461b",
+      "output": "pseudocode/filesystems/spapp/lib/module/default/libinfomodule.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 485,
+        "decompiled": 485,
+        "failed": 0,
+        "truncated": 91
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/module/default/libmcucommodule.so",
+      "sha256": "ea7e5f26677355a8bc9722a7dd443aba13f1d2362812a3150eb39d5fc53f58e2",
+      "output": "pseudocode/filesystems/spapp/lib/module/default/libmcucommodule.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2255,
+        "decompiled": 2255,
+        "failed": 0,
+        "truncated": 270
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/module/default/libnipcmodule.so",
+      "sha256": "1a286136e90f3ebe7c8ab860411ab5438bc3d3c7ae5cb94531e3d709a37022d0",
+      "output": "pseudocode/filesystems/spapp/lib/module/default/libnipcmodule.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 518,
+        "decompiled": 518,
+        "failed": 0,
+        "truncated": 112
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/module/libbluetoothmodule.so",
+      "sha256": "1f61614e8cbbfd39080929cb1c496de568f857562fbe1f7848ecd8d72098a863",
+      "output": "pseudocode/filesystems/spapp/lib/module/libbluetoothmodule.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1442,
+        "decompiled": 1442,
+        "failed": 0,
+        "truncated": 150
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/module/libbt936module.so",
+      "sha256": "a7d8397efe98f73993997fa65e4727cc80fef51e4fa8e07a60bb72bd4a8beaea",
+      "output": "pseudocode/filesystems/spapp/lib/module/libbt936module.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 435,
+        "decompiled": 435,
+        "failed": 0,
+        "truncated": 101
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/module/libdashclustormodule.so",
+      "sha256": "ee98be23d0fa2930e07c402fc15e0162430a813304c12f94e50f0cae1e1fcb4a",
+      "output": "pseudocode/filesystems/spapp/lib/module/libdashclustormodule.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1580,
+        "decompiled": 1580,
+        "failed": 0,
+        "truncated": 254
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/module/libeasyconnectmodule.so",
+      "sha256": "ea9a04b782eae5c3e1d608ba7ee7085e552e2c164c51c5b55d7f055d85ce9a2c",
+      "output": "pseudocode/filesystems/spapp/lib/module/libeasyconnectmodule.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 928,
+        "decompiled": 928,
+        "failed": 0,
+        "truncated": 178
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/module/libotamodule.so",
+      "sha256": "beb2dd53c05d497a9573bd94420a0f007fe7c7fac74c47a67627accaec02a9ae",
+      "output": "pseudocode/filesystems/spapp/lib/module/libotamodule.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 493,
+        "decompiled": 493,
+        "failed": 0,
+        "truncated": 116
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/module/libpowermanagermodule.so",
+      "sha256": "752765ff9e97d0d5d03b3e07c7ef1c85b5b6c1a24c27fa550bb5eb39a84c84ae",
+      "output": "pseudocode/filesystems/spapp/lib/module/libpowermanagermodule.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 278,
+        "decompiled": 278,
+        "failed": 0,
+        "truncated": 82
+      }
+    },
+    {
+      "path": "filesystems/spapp/lib/module/libvehiclesignalmodule.so",
+      "sha256": "a61f742ae43a2b13a978afe3010cd10154cfbbce848ba7df27dead721b83d16e",
+      "output": "pseudocode/filesystems/spapp/lib/module/libvehiclesignalmodule.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1414,
+        "decompiled": 1414,
+        "failed": 0,
+        "truncated": 255
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_ctrl",
+      "sha256": "f0ea2528ed2ec97d4ff6852bec6fbb63fec6cab81062aaa07c91df4033227067",
+      "output": "pseudocode/filesystems/spsdk/bin/as_ctrl.c",
+      "status": "reused",
+      "counts": {
+        "functions": 62,
+        "decompiled": 62,
+        "failed": 0,
+        "truncated": 25
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_eq",
+      "sha256": "23921e3136b3e3ca557da8363ccd7f0229985ccfb050ee5d5afb71798a97fdcb",
+      "output": "pseudocode/filesystems/spsdk/bin/as_eq.c",
+      "status": "reused",
+      "counts": {
+        "functions": 30,
+        "decompiled": 30,
+        "failed": 0,
+        "truncated": 11
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_inputsrc_switch",
+      "sha256": "4fc8502d800dc4850fc67c6ed97356694e829ba9383a129b48a2133a3e4d553b",
+      "output": "pseudocode/filesystems/spsdk/bin/as_inputsrc_switch.c",
+      "status": "reused",
+      "counts": {
+        "functions": 66,
+        "decompiled": 66,
+        "failed": 0,
+        "truncated": 28
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_pctool_server",
+      "sha256": "edcf78b663932825cf119f2346057ba7c2e46e27f106088c4412d29ff77a2eb1",
+      "output": "pseudocode/filesystems/spsdk/bin/as_pctool_server.c",
+      "status": "reused",
+      "counts": {
+        "functions": 159,
+        "decompiled": 159,
+        "failed": 0,
+        "truncated": 53
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_record",
+      "sha256": "27c3fc6787582d2281a4f4ba4bda331f77fe1a8bc785192fed14eed6e15aea82",
+      "output": "pseudocode/filesystems/spsdk/bin/as_record.c",
+      "status": "reused",
+      "counts": {
+        "functions": 87,
+        "decompiled": 87,
+        "failed": 0,
+        "truncated": 36
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_rt",
+      "sha256": "720e8ec16f4cc3355111d4e5e240317dd60e764099f282c4de0f17206ed627e2",
+      "output": "pseudocode/filesystems/spsdk/bin/as_rt.c",
+      "status": "reused",
+      "counts": {
+        "functions": 36,
+        "decompiled": 36,
+        "failed": 0,
+        "truncated": 13
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_server",
+      "sha256": "0e89b531df2dc926d4b902b23e8281557c47ddbabbd8fbe3295bff3480bd416e",
+      "output": "pseudocode/filesystems/spsdk/bin/as_server.c",
+      "status": "reused",
+      "counts": {
+        "functions": 929,
+        "decompiled": 929,
+        "failed": 0,
+        "truncated": 183
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_spaudiorecord",
+      "sha256": "dee7fc5594e03a960c77f4d17d2e3be077849b95de06f4011603cda4723e24f9",
+      "output": "pseudocode/filesystems/spsdk/bin/as_spaudiorecord.c",
+      "status": "reused",
+      "counts": {
+        "functions": 117,
+        "decompiled": 117,
+        "failed": 0,
+        "truncated": 44
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_spaudiosetting",
+      "sha256": "69047fcda5e5f0355ad71b4f6876a856820550a16941f9f5a8f2ccddfb9c6f5c",
+      "output": "pseudocode/filesystems/spsdk/bin/as_spaudiosetting.c",
+      "status": "reused",
+      "counts": {
+        "functions": 115,
+        "decompiled": 115,
+        "failed": 0,
+        "truncated": 49
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_spaudiotrack",
+      "sha256": "1bdae6b098dc9f1e04d9aa91710f6ee172fc400060f34ac3377d612e8c2cda00",
+      "output": "pseudocode/filesystems/spsdk/bin/as_spaudiotrack.c",
+      "status": "reused",
+      "counts": {
+        "functions": 149,
+        "decompiled": 149,
+        "failed": 0,
+        "truncated": 49
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/as_track",
+      "sha256": "024be08efb528800fc4a30e67270f330566e28184aeff7ae544902974eb5f167",
+      "output": "pseudocode/filesystems/spsdk/bin/as_track.c",
+      "status": "reused",
+      "counts": {
+        "functions": 61,
+        "decompiled": 61,
+        "failed": 0,
+        "truncated": 26
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/atrace",
+      "sha256": "b7f36756ee8a109da5f280499bffe514ca14b48d98239cdda10917953f0a168c",
+      "output": "pseudocode/filesystems/spsdk/bin/atrace.c",
+      "status": "reused",
+      "counts": {
+        "functions": 194,
+        "decompiled": 194,
+        "failed": 0,
+        "truncated": 78
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/audioplayer",
+      "sha256": "6de15518796253f443541ed292919b59312ceabcd8a339d3f935f2af324124e9",
+      "output": "pseudocode/filesystems/spsdk/bin/audioplayer.c",
+      "status": "reused",
+      "counts": {
+        "functions": 83,
+        "decompiled": 83,
+        "failed": 0,
+        "truncated": 33
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/bluetooth_server",
+      "sha256": "a972fbc6907a069cf903b32d1afd3c9057afc29c430039e4b350b7d336f1186a",
+      "output": "pseudocode/filesystems/spsdk/bin/bluetooth_server.c",
+      "status": "reused",
+      "counts": {
+        "functions": 92,
+        "decompiled": 92,
+        "failed": 0,
+        "truncated": 40
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/bs_loglevelsetting",
+      "sha256": "afbb82c11a3ae326fe630e12e2c7fd34398a1a78d02b68331fa9885c0e2caa72",
+      "output": "pseudocode/filesystems/spsdk/bin/bs_loglevelsetting.c",
+      "status": "reused",
+      "counts": {
+        "functions": 29,
+        "decompiled": 29,
+        "failed": 0,
+        "truncated": 10
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/bt_init_client",
+      "sha256": "66f3d5d6eec2475bb11d92a3237b56cf3a3288e2b6af2750d5568eb25bf926fc",
+      "output": "pseudocode/filesystems/spsdk/bin/bt_init_client.c",
+      "status": "reused",
+      "counts": {
+        "functions": 82,
+        "decompiled": 82,
+        "failed": 0,
+        "truncated": 23
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/cfmoto_P2p_server",
+      "sha256": "7df5ce55c1ddc611549b749ef62e4203a8b6d5e097e89ae9fe1cd6de5c3d358c",
+      "output": "pseudocode/filesystems/spsdk/bin/cfmoto_P2p_server.c",
+      "status": "reused",
+      "counts": {
+        "functions": 189,
+        "decompiled": 189,
+        "failed": 0,
+        "truncated": 80
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/change_sched",
+      "sha256": "52cd3671de0b53d4ae3f4c18ece513a30ea22a9a4f434adbd3b51e83c30ad055",
+      "output": "pseudocode/filesystems/spsdk/bin/change_sched.c",
+      "status": "reused",
+      "counts": {
+        "functions": 37,
+        "decompiled": 37,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/chipcheck",
+      "sha256": "cb70e5544a00ef08b327b856242ed4e11c2ec2380ff420a84ed9928677c44150",
+      "output": "pseudocode/filesystems/spsdk/bin/chipcheck.c",
+      "status": "reused",
+      "counts": {
+        "functions": 111,
+        "decompiled": 111,
+        "failed": 0,
+        "truncated": 33
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dbus-daemon",
+      "sha256": "2d54e1636b5358402da2c42f554b883687700f7b65567522ed449b873f6f9e13",
+      "output": "pseudocode/filesystems/spsdk/bin/dbus-daemon.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1588,
+        "decompiled": 1588,
+        "failed": 0,
+        "truncated": 156
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dbus-launch",
+      "sha256": "5cacdcc122db2e23880b740d82f2170a2dc8eff8cdcb09cc5246bcecdabfe161",
+      "output": "pseudocode/filesystems/spsdk/bin/dbus-launch.c",
+      "status": "reused",
+      "counts": {
+        "functions": 101,
+        "decompiled": 101,
+        "failed": 0,
+        "truncated": 43
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dbus-monitor",
+      "sha256": "a2cb5ee66a2ff93d3ee64534339e1f94f90b9a4385ab04bd79a655b7b6a46f27",
+      "output": "pseudocode/filesystems/spsdk/bin/dbus-monitor.c",
+      "status": "reused",
+      "counts": {
+        "functions": 97,
+        "decompiled": 97,
+        "failed": 0,
+        "truncated": 43
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dbus-run-session",
+      "sha256": "5234fd918dcc6ab00d58d4196afb56a64deb4211160d9cc000f479cdafdfaea7",
+      "output": "pseudocode/filesystems/spsdk/bin/dbus-run-session.c",
+      "status": "reused",
+      "counts": {
+        "functions": 55,
+        "decompiled": 55,
+        "failed": 0,
+        "truncated": 23
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dbus-send",
+      "sha256": "dd01bab74ee17653c26344e80e8632dbed0f55eafd09549193d523c24c1645cd",
+      "output": "pseudocode/filesystems/spsdk/bin/dbus-send.c",
+      "status": "reused",
+      "counts": {
+        "functions": 136,
+        "decompiled": 136,
+        "failed": 0,
+        "truncated": 60
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dbus-uuidgen",
+      "sha256": "1a0e18b6397650437c7aea1898160d6e17bae9b910907f9f64f377af1316eedf",
+      "output": "pseudocode/filesystems/spsdk/bin/dbus-uuidgen.c",
+      "status": "reused",
+      "counts": {
+        "functions": 45,
+        "decompiled": 45,
+        "failed": 0,
+        "truncated": 18
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/device_control",
+      "sha256": "7e5254d4f81fe2066ffade99fe935533b646e7620eaba85a55bb1acdb8fa2497",
+      "output": "pseudocode/filesystems/spsdk/bin/device_control.c",
+      "status": "reused",
+      "counts": {
+        "functions": 104,
+        "decompiled": 104,
+        "failed": 0,
+        "truncated": 38
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/device_server",
+      "sha256": "4244ea8131ae4c2d5b03b387657b059e0ded54c16aae7b4a842b4915f7670e8e",
+      "output": "pseudocode/filesystems/spsdk/bin/device_server.c",
+      "status": "reused",
+      "counts": {
+        "functions": 914,
+        "decompiled": 914,
+        "failed": 0,
+        "truncated": 255
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfbdump",
+      "sha256": "4773f8520017d953f2151ea4713e7a287cf6dc299d1fce962189e4630b5f5164",
+      "output": "pseudocode/filesystems/spsdk/bin/dfbdump.c",
+      "status": "reused",
+      "counts": {
+        "functions": 104,
+        "decompiled": 104,
+        "failed": 0,
+        "truncated": 41
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfbdumpinput",
+      "sha256": "c3575462cc8f2ce14bcf82198d19ca69efe4d6008ed5bc5fa22715b13784abaa",
+      "output": "pseudocode/filesystems/spsdk/bin/dfbdumpinput.c",
+      "status": "reused",
+      "counts": {
+        "functions": 47,
+        "decompiled": 47,
+        "failed": 0,
+        "truncated": 18
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfbfx",
+      "sha256": "9d295f0e251a7cf7de79d153fc764ebfe11e673b95c51f9bd953413ea0e444f2",
+      "output": "pseudocode/filesystems/spsdk/bin/dfbfx.c",
+      "status": "reused",
+      "counts": {
+        "functions": 52,
+        "decompiled": 52,
+        "failed": 0,
+        "truncated": 19
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfbg",
+      "sha256": "df9023379a957f561f25c6b49932df0e2e76892e4fcabb9eebc543312e3fa671",
+      "output": "pseudocode/filesystems/spsdk/bin/dfbg.c",
+      "status": "reused",
+      "counts": {
+        "functions": 40,
+        "decompiled": 40,
+        "failed": 0,
+        "truncated": 15
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfbinfo",
+      "sha256": "878e7d07368cd1fb013743a9265cc568952b0f644453a4d2d14c1364b1aed258",
+      "output": "pseudocode/filesystems/spsdk/bin/dfbinfo.c",
+      "status": "reused",
+      "counts": {
+        "functions": 43,
+        "decompiled": 43,
+        "failed": 0,
+        "truncated": 17
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfbinput",
+      "sha256": "2eb087888691eaeb0d0d8e45e8194eb6f0e749cd8bd9b3a625a016480534085d",
+      "output": "pseudocode/filesystems/spsdk/bin/dfbinput.c",
+      "status": "reused",
+      "counts": {
+        "functions": 50,
+        "decompiled": 50,
+        "failed": 0,
+        "truncated": 19
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfbinspector",
+      "sha256": "0bce72417606fc7242ef4b6d40abd3668eeaaa5cd99d832408eaa94c5e2f135e",
+      "output": "pseudocode/filesystems/spsdk/bin/dfbinspector.c",
+      "status": "reused",
+      "counts": {
+        "functions": 59,
+        "decompiled": 59,
+        "failed": 0,
+        "truncated": 24
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfblayer",
+      "sha256": "e9c4c1f99f88c51e0080d47f659e2f3e00aa0bb369eb1e4a66e230242e1c6136",
+      "output": "pseudocode/filesystems/spsdk/bin/dfblayer.c",
+      "status": "reused",
+      "counts": {
+        "functions": 52,
+        "decompiled": 52,
+        "failed": 0,
+        "truncated": 19
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfbmaster",
+      "sha256": "8b1a171076a32fe2bf4b17d70b42730215acff9c4b46634ab50679c91dbf23f2",
+      "output": "pseudocode/filesystems/spsdk/bin/dfbmaster.c",
+      "status": "reused",
+      "counts": {
+        "functions": 32,
+        "decompiled": 32,
+        "failed": 0,
+        "truncated": 11
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfbpenmount",
+      "sha256": "39bf396e4c16b9256dcad8d3b0c101c04120df01b4bdeeb9dbfe6f84029d7454",
+      "output": "pseudocode/filesystems/spsdk/bin/dfbpenmount.c",
+      "status": "reused",
+      "counts": {
+        "functions": 52,
+        "decompiled": 52,
+        "failed": 0,
+        "truncated": 21
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dfbscreen",
+      "sha256": "41607b661c80d6b5608c5f6cf71f7fa028b9ef62970e2081de3b4190307243cb",
+      "output": "pseudocode/filesystems/spsdk/bin/dfbscreen.c",
+      "status": "reused",
+      "counts": {
+        "functions": 57,
+        "decompiled": 57,
+        "failed": 0,
+        "truncated": 21
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/discplayer_server",
+      "sha256": "2f528370819cde61fd798961ae017a2ac88b4dd9bd3bba0a4072f14546922ed4",
+      "output": "pseudocode/filesystems/spsdk/bin/discplayer_server.c",
+      "status": "reused",
+      "counts": {
+        "functions": 160,
+        "decompiled": 160,
+        "failed": 0,
+        "truncated": 63
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/djpeg",
+      "sha256": "5003583ba806d3df8c24ce4b763bed1650f67f6829114aae8793affc858b864f",
+      "output": "pseudocode/filesystems/spsdk/bin/djpeg.c",
+      "status": "reused",
+      "counts": {
+        "functions": 110,
+        "decompiled": 110,
+        "failed": 0,
+        "truncated": 38
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dns-sd",
+      "sha256": "1b49107796f1dd9fc494e58b3a7692318400db1235a3b035e87e55c23bf7cdf8",
+      "output": "pseudocode/filesystems/spsdk/bin/dns-sd.c",
+      "status": "reused",
+      "counts": {
+        "functions": 155,
+        "decompiled": 155,
+        "failed": 0,
+        "truncated": 55
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/dumpsys",
+      "sha256": "2482a33be4b4f9a51e793588c959c9c268f6160825993de4b1eb3fb558b9e6ea",
+      "output": "pseudocode/filesystems/spsdk/bin/dumpsys.c",
+      "status": "reused",
+      "counts": {
+        "functions": 76,
+        "decompiled": 76,
+        "failed": 0,
+        "truncated": 29
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/ec_manager_service",
+      "sha256": "0091543f09339a99ad44f7a95befdd8a09ddc4b5d861411cfd0271963a469af4",
+      "output": "pseudocode/filesystems/spsdk/bin/ec_manager_service.c",
+      "status": "reused",
+      "counts": {
+        "functions": 408,
+        "decompiled": 408,
+        "failed": 0,
+        "truncated": 82
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/eggplayer",
+      "sha256": "5a56c348753a46f627815c09052c66b7e1e724ea1bfa92904391492c66647076",
+      "output": "pseudocode/filesystems/spsdk/bin/eggplayer.c",
+      "status": "reused",
+      "counts": {
+        "functions": 93,
+        "decompiled": 93,
+        "failed": 0,
+        "truncated": 40
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/flash_erase",
+      "sha256": "3e8897ebbe5619a0a1c8e1b95bf698447bc7c412b9512e2825b1fdc0e5f7adc5",
+      "output": "pseudocode/filesystems/spsdk/bin/flash_erase.c",
+      "status": "reused",
+      "counts": {
+        "functions": 132,
+        "decompiled": 132,
+        "failed": 0,
+        "truncated": 39
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/flash_lock",
+      "sha256": "ed09df8f2e8da4975d72bee8e3cde0f21b2fbcb5b26fa255226790592230105b",
+      "output": "pseudocode/filesystems/spsdk/bin/flash_lock.c",
+      "status": "reused",
+      "counts": {
+        "functions": 35,
+        "decompiled": 35,
+        "failed": 0,
+        "truncated": 12
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/flash_unlock",
+      "sha256": "b5a6957c554d5a4eb7e308dc8497982c5ca0afacc50c5fac556fcf6fdf6bd176",
+      "output": "pseudocode/filesystems/spsdk/bin/flash_unlock.c",
+      "status": "reused",
+      "counts": {
+        "functions": 35,
+        "decompiled": 35,
+        "failed": 0,
+        "truncated": 12
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/flashcp",
+      "sha256": "8f68be288fe2a67253e730fcf180695103563245e11680846bf4f3912cc32c7b",
+      "output": "pseudocode/filesystems/spsdk/bin/flashcp.c",
+      "status": "reused",
+      "counts": {
+        "functions": 53,
+        "decompiled": 53,
+        "failed": 0,
+        "truncated": 18
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gdbus",
+      "sha256": "4446ee5181d6ee8c4cf120fdf6d8682607d5a7fdfcefb9d035c0cecb507977b8",
+      "output": "pseudocode/filesystems/spsdk/bin/gdbus.c",
+      "status": "reused",
+      "counts": {
+        "functions": 234,
+        "decompiled": 234,
+        "failed": 0,
+        "truncated": 100
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/genl-ctrl-list",
+      "sha256": "890adb44dc0b7945cc7b7bebd9bf2579bec457f999a0cb79950eebf91459c62f",
+      "output": "pseudocode/filesystems/spsdk/bin/genl-ctrl-list.c",
+      "status": "reused",
+      "counts": {
+        "functions": 34,
+        "decompiled": 34,
+        "failed": 0,
+        "truncated": 13
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/getprop",
+      "sha256": "ddaba369caa84709a97e0404e3b2d24c0ba38de53fe09d9807c88532be3f7fda",
+      "output": "pseudocode/filesystems/spsdk/bin/getprop.c",
+      "status": "reused",
+      "counts": {
+        "functions": 42,
+        "decompiled": 42,
+        "failed": 0,
+        "truncated": 15
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gio-querymodules",
+      "sha256": "724e0460cd152b1cbfc6adc1ed4b3107cb9da5998bc4156c65976316c8afee4d",
+      "output": "pseudocode/filesystems/spsdk/bin/gio-querymodules.c",
+      "status": "reused",
+      "counts": {
+        "functions": 66,
+        "decompiled": 66,
+        "failed": 0,
+        "truncated": 29
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/glib-compile-resources",
+      "sha256": "404a7a666158e4a8178c6ee1202913cd17ef779e40c385128b9cb830261b94f7",
+      "output": "pseudocode/filesystems/spsdk/bin/glib-compile-resources.c",
+      "status": "reused",
+      "counts": {
+        "functions": 278,
+        "decompiled": 278,
+        "failed": 0,
+        "truncated": 119
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/glib-compile-schemas",
+      "sha256": "fa1bbbad2dab0db5d7c8dbd12ae9e49e5c8fff4ab352dab10613ff0ad7bf3b61",
+      "output": "pseudocode/filesystems/spsdk/bin/glib-compile-schemas.c",
+      "status": "reused",
+      "counts": {
+        "functions": 326,
+        "decompiled": 326,
+        "failed": 0,
+        "truncated": 119
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/glib-genmarshal",
+      "sha256": "a9f396b59cfbb8976102abe52acae42a47789eaa266cd51514789c3fc64ef1e1",
+      "output": "pseudocode/filesystems/spsdk/bin/glib-genmarshal.c",
+      "status": "reused",
+      "counts": {
+        "functions": 111,
+        "decompiled": 111,
+        "failed": 0,
+        "truncated": 46
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gobject-query",
+      "sha256": "7e30ba4f597237cc92ede19d66981820ca035659f1263b27a06c53a36ce897e3",
+      "output": "pseudocode/filesystems/spsdk/bin/gobject-query.c",
+      "status": "reused",
+      "counts": {
+        "functions": 44,
+        "decompiled": 44,
+        "failed": 0,
+        "truncated": 18
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gocsdk",
+      "sha256": "37a84ae70d966a04165e861d49995ff29e6f07639fc6f497acf3078f95d6e1fd",
+      "output": "pseudocode/filesystems/spsdk/bin/gocsdk.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1873,
+        "decompiled": 1873,
+        "failed": 0,
+        "truncated": 467
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gresource",
+      "sha256": "c463a13d4ae88e16954b65724fadedb38f54e4f61366509152e41bef510b77fe",
+      "output": "pseudocode/filesystems/spsdk/bin/gresource.c",
+      "status": "reused",
+      "counts": {
+        "functions": 85,
+        "decompiled": 85,
+        "failed": 0,
+        "truncated": 36
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gsettings",
+      "sha256": "057616f69c26628ca04607a3bec064e5766cdcb1af6f2dcfc97000bdc848c79e",
+      "output": "pseudocode/filesystems/spsdk/bin/gsettings.c",
+      "status": "reused",
+      "counts": {
+        "functions": 174,
+        "decompiled": 174,
+        "failed": 0,
+        "truncated": 69
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gst-device-monitor-1.0",
+      "sha256": "612e562d42a48a29cd61dc15bf0b07d37768f6910c167252c61718a3e87c15c1",
+      "output": "pseudocode/filesystems/spsdk/bin/gst-device-monitor-1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 139,
+        "decompiled": 139,
+        "failed": 0,
+        "truncated": 64
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gst-discoverer-1.0",
+      "sha256": "d0974f5acc886410214eeee400d12685eaf8de2f5bc9f25461d1ad29031d3e2f",
+      "output": "pseudocode/filesystems/spsdk/bin/gst-discoverer-1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 248,
+        "decompiled": 248,
+        "failed": 0,
+        "truncated": 109
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gst-inspect-1.0",
+      "sha256": "122ae5c791074471c2f8c4c7618089f47ad9cf95cc601163eb33153bf9e3271e",
+      "output": "pseudocode/filesystems/spsdk/bin/gst-inspect-1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 349,
+        "decompiled": 349,
+        "failed": 0,
+        "truncated": 155
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gst-launch-1.0",
+      "sha256": "f53be739a5fbdfe0d9d6f28209be25f14c96b68b3e7168935dcc4fbd4cec252d",
+      "output": "pseudocode/filesystems/spsdk/bin/gst-launch-1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 295,
+        "decompiled": 295,
+        "failed": 0,
+        "truncated": 132
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gst-play-1.0",
+      "sha256": "c0b017a7ed67ea19270726c0894def6cc674cd5cc8729f64b35f49ea1c5de3df",
+      "output": "pseudocode/filesystems/spsdk/bin/gst-play-1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 311,
+        "decompiled": 311,
+        "failed": 0,
+        "truncated": 121
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gst-stats-1.0",
+      "sha256": "d881fa359905ed6c13a6707077c23aaf126219d99c2d1c49a1be1efdc9a6b305",
+      "output": "pseudocode/filesystems/spsdk/bin/gst-stats-1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 177,
+        "decompiled": 177,
+        "failed": 0,
+        "truncated": 67
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gst-typefind-1.0",
+      "sha256": "642787a9e160e6f045c28895d79055bcaba60833c6a9bcd01902764f967636b1",
+      "output": "pseudocode/filesystems/spsdk/bin/gst-typefind-1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 110,
+        "decompiled": 110,
+        "failed": 0,
+        "truncated": 49
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/gtester",
+      "sha256": "524ee646ed5da65240157b2df4a8771691f88aa695e11cf999329dda37d961af",
+      "output": "pseudocode/filesystems/spsdk/bin/gtester.c",
+      "status": "reused",
+      "counts": {
+        "functions": 155,
+        "decompiled": 155,
+        "failed": 0,
+        "truncated": 65
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/haveged",
+      "sha256": "78469c3f10524d9d3f65a7ccab4e75d4ad2b5487ae53ceecfbabddec921c1fc2",
+      "output": "pseudocode/filesystems/spsdk/bin/haveged.c",
+      "status": "reused",
+      "counts": {
+        "functions": 126,
+        "decompiled": 126,
+        "failed": 0,
+        "truncated": 54
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/hostapd",
+      "sha256": "f6a44225bb1ff4867b59edc791d11b8eb5579b15219157b910ed8de090a10cca",
+      "output": "pseudocode/filesystems/spsdk/bin/hostapd.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2879,
+        "decompiled": 2879,
+        "failed": 0,
+        "truncated": 508
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/hostapd_cli",
+      "sha256": "35433b606a74386378607ef4251a1f13f027156863e2de2712520a9650fa72c0",
+      "output": "pseudocode/filesystems/spsdk/bin/hostapd_cli.c",
+      "status": "reused",
+      "counts": {
+        "functions": 266,
+        "decompiled": 266,
+        "failed": 0,
+        "truncated": 83
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/idiag-socket-details",
+      "sha256": "88fe87506b96532d8e555fbe60978c7453c7d1c61631ddff1b9c56d4a492d76d",
+      "output": "pseudocode/filesystems/spsdk/bin/idiag-socket-details.c",
+      "status": "reused",
+      "counts": {
+        "functions": 32,
+        "decompiled": 32,
+        "failed": 0,
+        "truncated": 17
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/inetcat",
+      "sha256": "00505bf2ac662e5af1d0fa24bc2d02fe11f792308c087fc172f1d9fd47feacb2",
+      "output": "pseudocode/filesystems/spsdk/bin/inetcat.c",
+      "status": "reused",
+      "counts": {
+        "functions": 120,
+        "decompiled": 120,
+        "failed": 0,
+        "truncated": 49
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/iproxy",
+      "sha256": "431af0d0d59cc14894bad5d38c518c3b4f54f51c0db85c3e54247e6fd2e54f8f",
+      "output": "pseudocode/filesystems/spsdk/bin/iproxy.c",
+      "status": "reused",
+      "counts": {
+        "functions": 121,
+        "decompiled": 121,
+        "failed": 0,
+        "truncated": 49
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/log_server",
+      "sha256": "e2f9acf76698d4f3150196a96a3c8db310c69c17ef1c02c26677ed7c73bd54d2",
+      "output": "pseudocode/filesystems/spsdk/bin/log_server.c",
+      "status": "reused",
+      "counts": {
+        "functions": 89,
+        "decompiled": 89,
+        "failed": 0,
+        "truncated": 38
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/logcat",
+      "sha256": "b046336b68e507268748e18da55a5b8669003b79b3476acff9cbe52121f3aab3",
+      "output": "pseudocode/filesystems/spsdk/bin/logcat.c",
+      "status": "reused",
+      "counts": {
+        "functions": 113,
+        "decompiled": 113,
+        "failed": 0,
+        "truncated": 49
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/logset",
+      "sha256": "1e40ef06cce932ca030428d585d33527835f928398fc96b64a7e6aad8ee93d72",
+      "output": "pseudocode/filesystems/spsdk/bin/logset.c",
+      "status": "reused",
+      "counts": {
+        "functions": 40,
+        "decompiled": 40,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/mdnsd",
+      "sha256": "ea2963047f03c1b8a159f07bd40f6b7e8bb4c116182e3a2b80b0088edefa1eb7",
+      "output": "pseudocode/filesystems/spsdk/bin/mdnsd.c",
+      "status": "reused",
+      "counts": {
+        "functions": 709,
+        "decompiled": 709,
+        "failed": 0,
+        "truncated": 77
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/mm_cmd",
+      "sha256": "4ad65184d3d84be3ec8b69665ae130fddbc534413485180e28e69c8587469eff",
+      "output": "pseudocode/filesystems/spsdk/bin/mm_cmd.c",
+      "status": "reused",
+      "counts": {
+        "functions": 37,
+        "decompiled": 37,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/mm_daemon",
+      "sha256": "7ff3ab5ead0d21042ffee37a360e02552f29a024259a0fef924502b56d2875aa",
+      "output": "pseudocode/filesystems/spsdk/bin/mm_daemon.c",
+      "status": "reused",
+      "counts": {
+        "functions": 287,
+        "decompiled": 287,
+        "failed": 0,
+        "truncated": 68
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/mtd_debug",
+      "sha256": "509c96481772fa12410b30e92b2087f00f03399382dc36f767ddb5d3dca31af7",
+      "output": "pseudocode/filesystems/spsdk/bin/mtd_debug.c",
+      "status": "reused",
+      "counts": {
+        "functions": 55,
+        "decompiled": 55,
+        "failed": 0,
+        "truncated": 23
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/mtdinfo",
+      "sha256": "c6998926adf46277b4f0b088eac42725f960b44e35c82db479f63fa9d0dc56df",
+      "output": "pseudocode/filesystems/spsdk/bin/mtdinfo.c",
+      "status": "reused",
+      "counts": {
+        "functions": 150,
+        "decompiled": 150,
+        "failed": 0,
+        "truncated": 41
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/mtdpart",
+      "sha256": "56141b27ffefb5d456ebc94c844558f32062f53a4b51d4b2d87c29e540586cd8",
+      "output": "pseudocode/filesystems/spsdk/bin/mtdpart.c",
+      "status": "reused",
+      "counts": {
+        "functions": 47,
+        "decompiled": 47,
+        "failed": 0,
+        "truncated": 18
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nanddump",
+      "sha256": "bdb3758b52a62a026fdd1ac0d8082094367bcfd66ba63499c127173bfd90e285",
+      "output": "pseudocode/filesystems/spsdk/bin/nanddump.c",
+      "status": "reused",
+      "counts": {
+        "functions": 134,
+        "decompiled": 134,
+        "failed": 0,
+        "truncated": 40
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nandtest",
+      "sha256": "1f2b0eda0809b23479c387f344012a5a26dd7f17937dda391e30de0867bdae0d",
+      "output": "pseudocode/filesystems/spsdk/bin/nandtest.c",
+      "status": "reused",
+      "counts": {
+        "functions": 60,
+        "decompiled": 60,
+        "failed": 0,
+        "truncated": 23
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nandwrite",
+      "sha256": "1f940adad25a6a4591ff1f0c836f944961843bb9130c5a2c533078147d60e3a4",
+      "output": "pseudocode/filesystems/spsdk/bin/nandwrite.c",
+      "status": "reused",
+      "counts": {
+        "functions": 130,
+        "decompiled": 130,
+        "failed": 0,
+        "truncated": 38
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/networkmanager",
+      "sha256": "17b9863902276a5215ceab86267fb23b2835b773ca6c37a3cfd759f083d44667",
+      "output": "pseudocode/filesystems/spsdk/bin/networkmanager.c",
+      "status": "reused",
+      "counts": {
+        "functions": 742,
+        "decompiled": 742,
+        "failed": 0,
+        "truncated": 200
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/neweggplayer",
+      "sha256": "c0ad4cecb025755c3dbbabd5b30130bc041a61b76f8028c35e51547ced895b9b",
+      "output": "pseudocode/filesystems/spsdk/bin/neweggplayer.c",
+      "status": "reused",
+      "counts": {
+        "functions": 71,
+        "decompiled": 71,
+        "failed": 0,
+        "truncated": 31
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nf-ct-add",
+      "sha256": "584824338df175efebf7b208167fdfde5c9ac4b6b3c6c22c657501d5dc75d568",
+      "output": "pseudocode/filesystems/spsdk/bin/nf-ct-add.c",
+      "status": "reused",
+      "counts": {
+        "functions": 60,
+        "decompiled": 60,
+        "failed": 0,
+        "truncated": 26
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nf-ct-events",
+      "sha256": "2ddcc8bf7ccf928f14eb0de2a9c7ff9fced8e475b7768d6d6a95c380ec1492ae",
+      "output": "pseudocode/filesystems/spsdk/bin/nf-ct-events.c",
+      "status": "reused",
+      "counts": {
+        "functions": 44,
+        "decompiled": 44,
+        "failed": 0,
+        "truncated": 17
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nf-ct-list",
+      "sha256": "2fe999a3fe2a4942060bb71080fd3752fda7f5c48b37559a7d8c70aad7ea2012",
+      "output": "pseudocode/filesystems/spsdk/bin/nf-ct-list.c",
+      "status": "reused",
+      "counts": {
+        "functions": 60,
+        "decompiled": 60,
+        "failed": 0,
+        "truncated": 26
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nf-exp-add",
+      "sha256": "9e7e288e586b446aa87f487addc0088c5a8ed5a5e9986853758f33be2d1e82cd",
+      "output": "pseudocode/filesystems/spsdk/bin/nf-exp-add.c",
+      "status": "reused",
+      "counts": {
+        "functions": 42,
+        "decompiled": 42,
+        "failed": 0,
+        "truncated": 27
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nf-exp-delete",
+      "sha256": "22f7f514dc9f32e10c3a7e8f796bd5d9d9e32b47d8c3f6daea71adccd5aa0ca1",
+      "output": "pseudocode/filesystems/spsdk/bin/nf-exp-delete.c",
+      "status": "reused",
+      "counts": {
+        "functions": 60,
+        "decompiled": 60,
+        "failed": 0,
+        "truncated": 26
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nf-exp-list",
+      "sha256": "6bc9cfbe41f16cc68861ee0fdd63a66b766a9c4e74fb988e7b2129f21bac110f",
+      "output": "pseudocode/filesystems/spsdk/bin/nf-exp-list.c",
+      "status": "reused",
+      "counts": {
+        "functions": 56,
+        "decompiled": 56,
+        "failed": 0,
+        "truncated": 24
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nf-log",
+      "sha256": "1ac47883369d58c2d5574094372a6a547b044fd7cbcf095cb935bcc0c496afcb",
+      "output": "pseudocode/filesystems/spsdk/bin/nf-log.c",
+      "status": "reused",
+      "counts": {
+        "functions": 67,
+        "decompiled": 67,
+        "failed": 0,
+        "truncated": 29
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nf-monitor",
+      "sha256": "195fcdd2ae9691b0cb1af37cb8374041411ef3d14f1ace658cf5d581b4b3503f",
+      "output": "pseudocode/filesystems/spsdk/bin/nf-monitor.c",
+      "status": "reused",
+      "counts": {
+        "functions": 51,
+        "decompiled": 51,
+        "failed": 0,
+        "truncated": 21
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nf-queue",
+      "sha256": "ada90b282678bd227643b7389fb43610a488065067794928463d0740fc7f9457",
+      "output": "pseudocode/filesystems/spsdk/bin/nf-queue.c",
+      "status": "reused",
+      "counts": {
+        "functions": 73,
+        "decompiled": 73,
+        "failed": 0,
+        "truncated": 32
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nw_control",
+      "sha256": "915df47a4ceccc3b5bb8fe1e907a077b003e9f11c6971d2ab63858e8df592929",
+      "output": "pseudocode/filesystems/spsdk/bin/nw_control.c",
+      "status": "reused",
+      "counts": {
+        "functions": 115,
+        "decompiled": 115,
+        "failed": 0,
+        "truncated": 45
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nw_demo",
+      "sha256": "a9f8ef254aa8b34db3a776eb2b725aeb55bbcc2f2a2518b98f4fe32539daadb0",
+      "output": "pseudocode/filesystems/spsdk/bin/nw_demo.c",
+      "status": "reused",
+      "counts": {
+        "functions": 147,
+        "decompiled": 147,
+        "failed": 0,
+        "truncated": 53
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/nw_utils",
+      "sha256": "5ce1bcac1ab0d570b571801d7ce765ecb2dd404452f547a8b8375b16b5b14424",
+      "output": "pseudocode/filesystems/spsdk/bin/nw_utils.c",
+      "status": "reused",
+      "counts": {
+        "functions": 42,
+        "decompiled": 42,
+        "failed": 0,
+        "truncated": 16
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/pfc_server",
+      "sha256": "4c9ac4a2d44b1ed5b1e51572d768759942b531468cf2c7eb98ac6a2b43c39f85",
+      "output": "pseudocode/filesystems/spsdk/bin/pfc_server.c",
+      "status": "reused",
+      "counts": {
+        "functions": 66,
+        "decompiled": 66,
+        "failed": 0,
+        "truncated": 28
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/plistutil",
+      "sha256": "f3ba393d813658c7287d08ca8c51536ebe611571782258837a9b61eef755c50f",
+      "output": "pseudocode/filesystems/spsdk/bin/plistutil.c",
+      "status": "reused",
+      "counts": {
+        "functions": 73,
+        "decompiled": 73,
+        "failed": 0,
+        "truncated": 32
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/png-fix-itxt",
+      "sha256": "b627cda948df4a540de188a2964978e105f1a68a34fcf2f4e4908fe190e813e8",
+      "output": "pseudocode/filesystems/spsdk/bin/png-fix-itxt.c",
+      "status": "reused",
+      "counts": {
+        "functions": 21,
+        "decompiled": 21,
+        "failed": 0,
+        "truncated": 6
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/pngfix",
+      "sha256": "ce43d7493b45762e3c909793a33fabfb98964fd6c60155c162a153d51cfa04fb",
+      "output": "pseudocode/filesystems/spsdk/bin/pngfix.c",
+      "status": "reused",
+      "counts": {
+        "functions": 148,
+        "decompiled": 148,
+        "failed": 0,
+        "truncated": 52
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/procrank",
+      "sha256": "3d7a79c2bb9c15fa6c5ee740f686830d5ee7acf79f9fa76b209ff6609218b699",
+      "output": "pseudocode/filesystems/spsdk/bin/procrank.c",
+      "status": "reused",
+      "counts": {
+        "functions": 130,
+        "decompiled": 130,
+        "failed": 0,
+        "truncated": 42
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/protoc",
+      "sha256": "4292113a61e7768b327db6f7c20301209664e4562adddc60a19ed4a7c880c0b5",
+      "output": "pseudocode/filesystems/spsdk/bin/protoc.c",
+      "status": "reused",
+      "counts": {
+        "functions": 53,
+        "decompiled": 53,
+        "failed": 0,
+        "truncated": 22
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/ps_server",
+      "sha256": "ba4984f8c45b8c05540d924442076d1b470ccfdbc91382b75261cde7f1f1f8be",
+      "output": "pseudocode/filesystems/spsdk/bin/ps_server.c",
+      "status": "reused",
+      "counts": {
+        "functions": 35,
+        "decompiled": 35,
+        "failed": 0,
+        "truncated": 13
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/rdjpgcom",
+      "sha256": "56af29549af06a7f0fe33b2d015851ded97123642aeaf6af5e0c69f2a7c74d21",
+      "output": "pseudocode/filesystems/spsdk/bin/rdjpgcom.c",
+      "status": "reused",
+      "counts": {
+        "functions": 30,
+        "decompiled": 30,
+        "failed": 0,
+        "truncated": 15
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/resourcemanager",
+      "sha256": "6985dce7a3cb7930dd2d74a807c28d9d7f368db1224b29d8c2e3028976c8dc6b",
+      "output": "pseudocode/filesystems/spsdk/bin/resourcemanager.c",
+      "status": "reused",
+      "counts": {
+        "functions": 886,
+        "decompiled": 886,
+        "failed": 0,
+        "truncated": 155
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/rtwpriv",
+      "sha256": "15e4b5fa57299def37d42de3d18aa22e24f1945ceff1b4798b1e5eaaa59dc17e",
+      "output": "pseudocode/filesystems/spsdk/bin/rtwpriv.c",
+      "status": "reused",
+      "counts": {
+        "functions": 616,
+        "decompiled": 616,
+        "failed": 0,
+        "truncated": 1
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/service",
+      "sha256": "93e9b677de19b5b5a5ec1291047e7897a2ba9a1ced97f5fd242edd2a8bd7fa6b",
+      "output": "pseudocode/filesystems/spsdk/bin/service.c",
+      "status": "reused",
+      "counts": {
+        "functions": 97,
+        "decompiled": 97,
+        "failed": 0,
+        "truncated": 37
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/servicemanager",
+      "sha256": "3253243fba26d3e39aae7ea542d2d60a89e28fb72a6b445e06579df3f056c0de",
+      "output": "pseudocode/filesystems/spsdk/bin/servicemanager.c",
+      "status": "reused",
+      "counts": {
+        "functions": 75,
+        "decompiled": 75,
+        "failed": 0,
+        "truncated": 18
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/setprop",
+      "sha256": "925a84f062c398cccb66d751cc1d13b53e2e999286e77d36940e73ee5c4679bf",
+      "output": "pseudocode/filesystems/spsdk/bin/setprop.c",
+      "status": "reused",
+      "counts": {
+        "functions": 20,
+        "decompiled": 20,
+        "failed": 0,
+        "truncated": 6
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/sp_dpq_toolkit",
+      "sha256": "c3a7dd19c78447ddecef4ff3939f17c03996eb85ebd3d799ab0eeb5d6a7d4b12",
+      "output": "pseudocode/filesystems/spsdk/bin/sp_dpq_toolkit.c",
+      "status": "reused",
+      "counts": {
+        "functions": 58,
+        "decompiled": 58,
+        "failed": 0,
+        "truncated": 23
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/sp_wd_config",
+      "sha256": "4d71f3282beabd012b08ee06aae171e3896b7d72f624aa5909df512448cb348f",
+      "output": "pseudocode/filesystems/spsdk/bin/sp_wd_config.c",
+      "status": "reused",
+      "counts": {
+        "functions": 25,
+        "decompiled": 25,
+        "failed": 0,
+        "truncated": 9
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/sp_wd_usr",
+      "sha256": "d922d2d5cdad024c056f8c49993341ec990cec04df38d6fcdb79ad06450ded22",
+      "output": "pseudocode/filesystems/spsdk/bin/sp_wd_usr.c",
+      "status": "reused",
+      "counts": {
+        "functions": 43,
+        "decompiled": 43,
+        "failed": 0,
+        "truncated": 16
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/speexdec",
+      "sha256": "d3d19c6fe31e9310df4f6204a2009572891a17b89e6131151f0414d936760492",
+      "output": "pseudocode/filesystems/spsdk/bin/speexdec.c",
+      "status": "reused",
+      "counts": {
+        "functions": 143,
+        "decompiled": 143,
+        "failed": 0,
+        "truncated": 60
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/speexenc",
+      "sha256": "0929d3e9b362a64f6c7092ffa7b7a60330e6554730b6820b14a1ab0538c75e35",
+      "output": "pseudocode/filesystems/spsdk/bin/speexenc.c",
+      "status": "reused",
+      "counts": {
+        "functions": 145,
+        "decompiled": 145,
+        "failed": 0,
+        "truncated": 57
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/sys_watchdog",
+      "sha256": "6a47be449654aca231931f3c3e9953b6f25afbc1020d9e23fd1091d0dc6b4387",
+      "output": "pseudocode/filesystems/spsdk/bin/sys_watchdog.c",
+      "status": "reused",
+      "counts": {
+        "functions": 54,
+        "decompiled": 54,
+        "failed": 0,
+        "truncated": 15
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/thermal",
+      "sha256": "34e6e9f491cafa645e657cc3927596b8ae8661452006fc0ac2baedfafac3aa0b",
+      "output": "pseudocode/filesystems/spsdk/bin/thermal.c",
+      "status": "reused",
+      "counts": {
+        "functions": 35,
+        "decompiled": 35,
+        "failed": 0,
+        "truncated": 12
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/timestamp",
+      "sha256": "d310870cdea621e2bf15806243f5f1d58573a0d9c12e73d7e5ff42ff6ac0b79d",
+      "output": "pseudocode/filesystems/spsdk/bin/timestamp.c",
+      "status": "reused",
+      "counts": {
+        "functions": 41,
+        "decompiled": 41,
+        "failed": 0,
+        "truncated": 15
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/tjbench",
+      "sha256": "2e6e2eeb6071e8e4e0a8745e27bc4c660e7a74b87732f67459a5d6b69396a500",
+      "output": "pseudocode/filesystems/spsdk/bin/tjbench.c",
+      "status": "reused",
+      "counts": {
+        "functions": 177,
+        "decompiled": 177,
+        "failed": 0,
+        "truncated": 66
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/trietool-0.2",
+      "sha256": "094e1aca1cc887fc460d1ceae19ff8c80dcdace5eaf5ebca84a43c0938333de8",
+      "output": "pseudocode/filesystems/spsdk/bin/trietool-0.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 91,
+        "decompiled": 91,
+        "failed": 0,
+        "truncated": 36
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/uchardet",
+      "sha256": "c9e22d66f5bf721fd6e879113bbbfb353bb3e14a00dbfc46f250351a17bb4cd8",
+      "output": "pseudocode/filesystems/spsdk/bin/uchardet.c",
+      "status": "reused",
+      "counts": {
+        "functions": 61,
+        "decompiled": 61,
+        "failed": 0,
+        "truncated": 24
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/uirender",
+      "sha256": "b08c75857dcd12d521cf870208936a04c8c2a016469f2066c6f8e8ac42a8f6e0",
+      "output": "pseudocode/filesystems/spsdk/bin/uirender.c",
+      "status": "reused",
+      "counts": {
+        "functions": 74,
+        "decompiled": 74,
+        "failed": 0,
+        "truncated": 33
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/volume_control",
+      "sha256": "8d2bdb19a7a444b5df80b106b8df2e202e8b0d58cc96d208bb6e68ec2fc1dfaa",
+      "output": "pseudocode/filesystems/spsdk/bin/volume_control.c",
+      "status": "reused",
+      "counts": {
+        "functions": 73,
+        "decompiled": 73,
+        "failed": 0,
+        "truncated": 29
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/vs_server",
+      "sha256": "68bf92b0e39f08b6b304b2c820fbd45baaa393f98fbddbb3e994001832dbab74",
+      "output": "pseudocode/filesystems/spsdk/bin/vs_server.c",
+      "status": "reused",
+      "counts": {
+        "functions": 36,
+        "decompiled": 36,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/wpa_cli",
+      "sha256": "0df5dfdf2578096734c938217175f61a2182ba5653c1e8c9fb17861b38d74c7e",
+      "output": "pseudocode/filesystems/spsdk/bin/wpa_cli.c",
+      "status": "reused",
+      "counts": {
+        "functions": 300,
+        "decompiled": 300,
+        "failed": 0,
+        "truncated": 88
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/wpa_supplicant",
+      "sha256": "5679ba03f7a309ecde1a9528178d34ac95be762b01c95e467d8804b3697fcffe",
+      "output": "pseudocode/filesystems/spsdk/bin/wpa_supplicant.c",
+      "status": "reused",
+      "counts": {
+        "functions": 4826,
+        "decompiled": 4826,
+        "failed": 0,
+        "truncated": 566
+      }
+    },
+    {
+      "path": "filesystems/spsdk/bin/xmlwf",
+      "sha256": "5990f9dc10880c0c4e4e0122b929128ee1973b9ee83b5c71ff632909d229b89e",
+      "output": "pseudocode/filesystems/spsdk/bin/xmlwf.c",
+      "status": "reused",
+      "counts": {
+        "functions": 160,
+        "decompiled": 160,
+        "failed": 0,
+        "truncated": 64
+      }
+    },
+    {
+      "path": "filesystems/spsdk/drivers/8733bs.ko",
+      "sha256": "e55393bc0794a8948a40739017698b585077dcb0db311175236d3a8656800113",
+      "output": "pseudocode/filesystems/spsdk/drivers/8733bs.ko.c",
+      "status": "reused",
+      "counts": {
+        "functions": 4858,
+        "decompiled": 4858,
+        "failed": 0,
+        "truncated": 192
+      }
+    },
+    {
+      "path": "filesystems/spsdk/drivers/8821cs.ko",
+      "sha256": "ada32b7a26d1b5f57c97d32a9eb18110c73e31f3a5ed7f6570764c9d01ea115b",
+      "output": "pseudocode/filesystems/spsdk/drivers/8821cs.ko.c",
+      "status": "reused",
+      "counts": {
+        "functions": 4765,
+        "decompiled": 4765,
+        "failed": 0,
+        "truncated": 194
+      }
+    },
+    {
+      "path": "filesystems/spsdk/drivers/cfg80211.ko",
+      "sha256": "e0ed2ceca31a88c9dfc3859361952946214c39697d886761efef7a5d88e035a0",
+      "output": "pseudocode/filesystems/spsdk/drivers/cfg80211.ko.c",
+      "status": "reused",
+      "counts": {
+        "functions": 631,
+        "decompiled": 631,
+        "failed": 0,
+        "truncated": 115
+      }
+    },
+    {
+      "path": "filesystems/spsdk/drivers/ehci-hcd.ko",
+      "sha256": "a3983565e13126e57aa0504338d8ca1d6de685af768fa1b16a0bc1a96f699f1b",
+      "output": "pseudocode/filesystems/spsdk/drivers/ehci-hcd.ko.c",
+      "status": "reused",
+      "counts": {
+        "functions": 211,
+        "decompiled": 211,
+        "failed": 0,
+        "truncated": 100
+      }
+    },
+    {
+      "path": "filesystems/spsdk/drivers/mmc_core.ko",
+      "sha256": "37f5185121eb61d1a6d64e87903f5869398775c271f4a7a932626f4096247b0e",
+      "output": "pseudocode/filesystems/spsdk/drivers/mmc_core.ko.c",
+      "status": "reused",
+      "counts": {
+        "functions": 413,
+        "decompiled": 413,
+        "failed": 0,
+        "truncated": 98
+      }
+    },
+    {
+      "path": "filesystems/spsdk/drivers/ohci-hcd.ko",
+      "sha256": "daeddd02e989279328685aeacdda44fd1e0a30be19bf350599fe73c9e6cdb1c3",
+      "output": "pseudocode/filesystems/spsdk/drivers/ohci-hcd.ko.c",
+      "status": "reused",
+      "counts": {
+        "functions": 150,
+        "decompiled": 150,
+        "failed": 0,
+        "truncated": 86
+      }
+    },
+    {
+      "path": "filesystems/spsdk/drivers/qmi8658.ko",
+      "sha256": "ffbe434de58c05ced8de63032749ea482d41b494dfe0a21869be012c344d566d",
+      "output": "pseudocode/filesystems/spsdk/drivers/qmi8658.ko.c",
+      "status": "reused",
+      "counts": {
+        "functions": 80,
+        "decompiled": 80,
+        "failed": 0,
+        "truncated": 39
+      }
+    },
+    {
+      "path": "filesystems/spsdk/drivers/rcar-taurus-cfcp.ko",
+      "sha256": "edb0b6631e9225f9db9fb826823104c055f23b5f336acfaa81820c99aade2219",
+      "output": "pseudocode/filesystems/spsdk/drivers/rcar-taurus-cfcp.ko.c",
+      "status": "reused",
+      "counts": {
+        "functions": 173,
+        "decompiled": 173,
+        "failed": 0,
+        "truncated": 61
+      }
+    },
+    {
+      "path": "filesystems/spsdk/drivers/spsdc.ko",
+      "sha256": "812165c41f75d6232c27ecd219c406d016a2403cc47ef753c89d7ba1e22d66c5",
+      "output": "pseudocode/filesystems/spsdk/drivers/spsdc.ko.c",
+      "status": "reused",
+      "counts": {
+        "functions": 95,
+        "decompiled": 95,
+        "failed": 0,
+        "truncated": 55
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/BW2231/libbt-ipc.so",
+      "sha256": "8345475ab3b62a715a7fc3fa53ee884baa0067a2e29eb579cb55accdcfa53abc",
+      "output": "pseudocode/filesystems/spsdk/lib/BW2231/libbt-ipc.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 3176,
+        "decompiled": 3175,
+        "failed": 1,
+        "truncated": 149
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/BW2231/libbt_log.so",
+      "sha256": "22b34ee35a5ec3a03df2edfd12810a5bfee1f501966feb8074e1a782cca15e0f",
+      "output": "pseudocode/filesystems/spsdk/lib/BW2231/libbt_log.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 31,
+        "decompiled": 31,
+        "failed": 0,
+        "truncated": 13
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/BW2231/librtkvnd.so",
+      "sha256": "da030de40894a185b4cba876d4c949c0b1bc99243e02616d941e3dfd163e5d4d",
+      "output": "pseudocode/filesystems/spsdk/lib/BW2231/librtkvnd.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 632,
+        "decompiled": 632,
+        "failed": 0,
+        "truncated": 107
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/gfxdrivers/libdirectfb_gal.so",
+      "sha256": "c84650758526fcdc0ee046d2db5a85d17522c640000f7dbf79987cb4a53657d2",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/gfxdrivers/libdirectfb_gal.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 261,
+        "decompiled": 261,
+        "failed": 0,
+        "truncated": 94
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/inputdrivers/libdirectfb_tslib.so",
+      "sha256": "f26488b306200f413440e1b7ab5a6c7f6de0d4d36166ba12e3f0d842e7b42230",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/inputdrivers/libdirectfb_tslib.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 103,
+        "decompiled": 103,
+        "failed": 0,
+        "truncated": 47
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/ICoreResourceManager/libicoreresourcemanager_test.so",
+      "sha256": "142aad5019ff4ddee10a52210eeb8e3e03216ae4daef597e1802eadf9fcdb934",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/ICoreResourceManager/libicoreresourcemanager_test.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 35,
+        "decompiled": 35,
+        "failed": 0,
+        "truncated": 15
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBFont/libidirectfbfont_dgiff.so",
+      "sha256": "44306d0c2e015a187fb8337acdfc466d7a1893c3447abf00a9e22557daa8d289",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBFont/libidirectfbfont_dgiff.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 66,
+        "decompiled": 66,
+        "failed": 0,
+        "truncated": 31
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBFont/libidirectfbfont_ft2.so",
+      "sha256": "811bcafd45eca177f7931cd78a301536e7db8b372a1828f0849f52876b19b290",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBFont/libidirectfbfont_ft2.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 82,
+        "decompiled": 82,
+        "failed": 0,
+        "truncated": 35
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_bmp.so",
+      "sha256": "875b0bd4614e42f5fe61010d9497a10ca703aba56eff36e37ec9c83f942332c2",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_bmp.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 40,
+        "decompiled": 40,
+        "failed": 0,
+        "truncated": 16
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_dfiff.so",
+      "sha256": "9958b2c1abb0483a086ffc5e37707f1c168e69b8575a58a2f9ea0bcd6260da9f",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_dfiff.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 46,
+        "decompiled": 46,
+        "failed": 0,
+        "truncated": 22
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_gif.so",
+      "sha256": "ff69859fcb99ccd5dcd9a6613b73967f4a3def4cd69136cb03c0d78c802324c2",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_gif.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 62,
+        "decompiled": 62,
+        "failed": 0,
+        "truncated": 25
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_jpeg.so",
+      "sha256": "9f369295d5ee1f51822595b1cf1e8aae5699e6980490973f6f5732f5a4824a89",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_jpeg.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 71,
+        "decompiled": 71,
+        "failed": 0,
+        "truncated": 33
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_mpeg2.so",
+      "sha256": "2615e619dbfe095fb4641c60773b8b627ffc2d63014a6b3b2f9d522a814df803",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_mpeg2.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 143,
+        "decompiled": 143,
+        "failed": 0,
+        "truncated": 26
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_png.so",
+      "sha256": "78bff8c253e00050384c74d1a1afc7a112c38bec29f35e328fd7a55a694af0ff",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_png.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 98,
+        "decompiled": 98,
+        "failed": 0,
+        "truncated": 44
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_pnm.so",
+      "sha256": "0eca96be58e162bf371530359a31e5e7878ee3faf24694e3d9cc07df73cdb3e4",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_pnm.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 51,
+        "decompiled": 51,
+        "failed": 0,
+        "truncated": 21
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBVideoProvider/libidirectfbvideoprovider_gif.so",
+      "sha256": "db9314eb91587c9b6d982f02f3a264be90e2e79058d4ac738496b1be722518ad",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBVideoProvider/libidirectfbvideoprovider_gif.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 84,
+        "decompiled": 84,
+        "failed": 0,
+        "truncated": 35
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBVideoProvider/libidirectfbvideoprovider_v4l.so",
+      "sha256": "2c888fac7db72d4542c0a9c09a39965742fff125a935238b8cfc1a340748839d",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBVideoProvider/libidirectfbvideoprovider_v4l.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 103,
+        "decompiled": 103,
+        "failed": 0,
+        "truncated": 47
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBWindows/libidirectfbwindows_default.so",
+      "sha256": "b9905ffc1d38720d47f17f96df32a5d2267e7aec59ef2e70e11c7b27c1e3a1a6",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBWindows/libidirectfbwindows_default.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 35,
+        "decompiled": 35,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IWater/libiwater_default.so",
+      "sha256": "f066123991d2cd6dbb615f4974e6d6973038ff818fb908f98887a7d3ccf348f3",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IWater/libiwater_default.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 109,
+        "decompiled": 109,
+        "failed": 0,
+        "truncated": 29
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_devmem.so",
+      "sha256": "d4d6fd6b0e79aa9ce2539e1bf25c5684532b9a3239de03eeffa2dcdf3f0440e8",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_devmem.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 83,
+        "decompiled": 83,
+        "failed": 0,
+        "truncated": 32
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_dummy.so",
+      "sha256": "d6fb569c8077fa1066c015d24c884e1130ed0d9489f814aabef99a8a65cced85",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_dummy.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 20,
+        "decompiled": 20,
+        "failed": 0,
+        "truncated": 9
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_fbdev.so",
+      "sha256": "f6e1bcf33e481278f162d8bd3218a26acdbd22948c1caebcfc62631ece59cb03",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_fbdev.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 285,
+        "decompiled": 285,
+        "failed": 0,
+        "truncated": 107
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/directfb-1.6-0-pure/wm/libdirectfbwm_default.so",
+      "sha256": "9c91d945bc30dfdb3a0557c4c34308acb39e83f341b36458657bb2e2c99bc770",
+      "output": "pseudocode/filesystems/spsdk/lib/directfb-1.6-0-pure/wm/libdirectfbwm_default.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 199,
+        "decompiled": 199,
+        "failed": 0,
+        "truncated": 78
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/lib4758cca.so",
+      "sha256": "5497851c71e6595a1850f4e4c8ad89d93bdeebdb8ec9213f63a2bd797b366f6e",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/lib4758cca.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 110,
+        "decompiled": 110,
+        "failed": 0,
+        "truncated": 51
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libaep.so",
+      "sha256": "cb5c27328de02894b6e7a79804291e7a7b4756d1950a3cbb42240eff09ba4bf7",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libaep.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 107,
+        "decompiled": 107,
+        "failed": 0,
+        "truncated": 47
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libatalla.so",
+      "sha256": "5a8535d34f65216117e5d76278fe6d8c9a598fdb0884d02cd99678cb8bfd088a",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libatalla.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 107,
+        "decompiled": 107,
+        "failed": 0,
+        "truncated": 49
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libcapi.so",
+      "sha256": "eee2fa9d76373fbf79a7c883c9d56660c517bdddc7549e06e22cdfaff7853753",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libcapi.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 15,
+        "decompiled": 15,
+        "failed": 0,
+        "truncated": 6
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libchil.so",
+      "sha256": "39fbe0e47bc7ec21fdc1e83a8734d67428d17d3ae1dd02db98b23fb871df17ee",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libchil.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 158,
+        "decompiled": 158,
+        "failed": 0,
+        "truncated": 72
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libcswift.so",
+      "sha256": "dc4acce408a6b0130602abd70a438feeb7e1d5267b49b2c8ed9b8059e4f1114a",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libcswift.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 122,
+        "decompiled": 122,
+        "failed": 0,
+        "truncated": 55
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libgmp.so",
+      "sha256": "3c623c8be491f94ef77f136d0250058b0397fd63ba6619ef6cb4ffc3156c13db",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libgmp.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 15,
+        "decompiled": 15,
+        "failed": 0,
+        "truncated": 6
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libgost.so",
+      "sha256": "25af32e2cc76e7d76a993d091c342da098106c6b4df1044b9f1f22337160f9ca",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libgost.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 501,
+        "decompiled": 501,
+        "failed": 0,
+        "truncated": 184
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libnuron.so",
+      "sha256": "63a7547f5eb4c58e0d47af801bb2a815245e823d4c4f9aedcfef8a77e4b2af03",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libnuron.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 92,
+        "decompiled": 92,
+        "failed": 0,
+        "truncated": 41
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libpadlock.so",
+      "sha256": "b259abcbfb97fa57058202e32257fb470700a14a0e2dddcb06cc8a2ae02e5d4f",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libpadlock.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 15,
+        "decompiled": 15,
+        "failed": 0,
+        "truncated": 6
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libsureware.so",
+      "sha256": "1e87f94c9cf6c86341ccfc2a5c25472561ba143a305fa43afaff829e472e8b92",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libsureware.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 157,
+        "decompiled": 157,
+        "failed": 0,
+        "truncated": 71
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines/libubsec.so",
+      "sha256": "47f15edfe3065ffa5aac890026ef8ff639234ea8402ffe922bf9abfa08f35b90",
+      "output": "pseudocode/filesystems/spsdk/lib/engines/libubsec.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 108,
+        "decompiled": 108,
+        "failed": 0,
+        "truncated": 48
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines-1.1/capi.so",
+      "sha256": "f212aa779813dd9ca8a2308336775b8740289f76b58e7da36b15d66dc8c0630c",
+      "output": "pseudocode/filesystems/spsdk/lib/engines-1.1/capi.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 14,
+        "decompiled": 14,
+        "failed": 0,
+        "truncated": 4
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/engines-1.1/padlock.so",
+      "sha256": "f212aa779813dd9ca8a2308336775b8740289f76b58e7da36b15d66dc8c0630c",
+      "output": "pseudocode/filesystems/spsdk/lib/engines-1.1/padlock.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 14,
+        "decompiled": 14,
+        "failed": 0,
+        "truncated": 4
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libCJsonObject.so.1.0.0",
+      "sha256": "54fef6a5cb3484fcd8b590f954c286c67085329afb8b547f273898319c22e799",
+      "output": "pseudocode/filesystems/spsdk/lib/libCJsonObject.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 237,
+        "decompiled": 237,
+        "failed": 0,
+        "truncated": 39
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libECSDK.so",
+      "sha256": "b0708b8d70f296d4d01a911f4962e1eea918114ea506d03a645ac43e19c6e6ee",
+      "output": "pseudocode/filesystems/spsdk/lib/libECSDK.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 13463,
+        "decompiled": 13463,
+        "failed": 0,
+        "truncated": 275
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libECSDKFramework.so",
+      "sha256": "248032265badf432bb675c0a55cc9fe402d57eb7e67efd7a74ae4ee16cc117b3",
+      "output": "pseudocode/filesystems/spsdk/lib/libECSDKFramework.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1989,
+        "decompiled": 1989,
+        "failed": 0,
+        "truncated": 133
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libECSink.so",
+      "sha256": "016cef0b4c2158334ff9c84e2d6ada3c7843a99d205df938520214ae71422dbf",
+      "output": "pseudocode/filesystems/spsdk/lib/libECSink.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2592,
+        "decompiled": 2592,
+        "failed": 0,
+        "truncated": 73
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libGAL.so",
+      "sha256": "b11f241821a60768fe71e3eb17d21f965652378cd7e9e2ef147ec25a60e934b2",
+      "output": "pseudocode/filesystems/spsdk/lib/libGAL.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 898,
+        "decompiled": 898,
+        "failed": 0,
+        "truncated": 83
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libGbtsDriver.so",
+      "sha256": "2c433aec941ae05893d9df9f18e4c9fd12bbffc24b5124df21b537b20f6b8bc4",
+      "output": "pseudocode/filesystems/spsdk/lib/libGbtsDriver.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2334,
+        "decompiled": 2330,
+        "failed": 4,
+        "truncated": 158
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libGbtsTask.so",
+      "sha256": "0b91e9d5c91d2773f14dd6f990539e435494538cbbaabf28243b07b0aeedf92b",
+      "output": "pseudocode/filesystems/spsdk/lib/libGbtsTask.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 19359,
+        "decompiled": 19355,
+        "failed": 4,
+        "truncated": 410
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libHStateMachine.so.2.0.2",
+      "sha256": "6f9b8830c860d85cb7e84a67aea968adb95dfb7e636aeeb82bc21fd86778f08a",
+      "output": "pseudocode/filesystems/spsdk/lib/libHStateMachine.so.2.0.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 453,
+        "decompiled": 453,
+        "failed": 0,
+        "truncated": 62
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libHStateMachine.so.2.0.3",
+      "sha256": "e9c896da69be13147e0972503b3f9bb168f93edcb0df8893f410fec83184868d",
+      "output": "pseudocode/filesystems/spsdk/lib/libHStateMachine.so.2.0.3.c",
+      "status": "reused",
+      "counts": {
+        "functions": 453,
+        "decompiled": 453,
+        "failed": 0,
+        "truncated": 62
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libadriver.so.2.14.4",
+      "sha256": "452bdd461f348b35ea7846b7d53ad5d3bbed0d095057f2338d797c73b1ef737f",
+      "output": "pseudocode/filesystems/spsdk/lib/libadriver.so.2.14.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 593,
+        "decompiled": 593,
+        "failed": 0,
+        "truncated": 79
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libaiot.so",
+      "sha256": "c5a3fe2dd5f6061aa6d7431f7832f49f1dea08d63885fd89dfadb60a94914680",
+      "output": "pseudocode/filesystems/spsdk/lib/libaiot.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1049,
+        "decompiled": 1049,
+        "failed": 0,
+        "truncated": 47
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libalibabacloud-oss-cpp-sdk.so",
+      "sha256": "63d85f2856580c602ead54d61b1dbe429e972243223616715c43a35637a8cd07",
+      "output": "pseudocode/filesystems/spsdk/lib/libalibabacloud-oss-cpp-sdk.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 20026,
+        "decompiled": 20026,
+        "failed": 0,
+        "truncated": 352
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libanmlogo.so",
+      "sha256": "b1388bbebffa9125b62271b2f8c1bfab2657d3b69a9d1b4cdfc93f1358465f99",
+      "output": "pseudocode/filesystems/spsdk/lib/libanmlogo.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 17,
+        "decompiled": 17,
+        "failed": 0,
+        "truncated": 6
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libasclient.so.2.14.4",
+      "sha256": "1fcfc4961812f539c1b141d9773aba3dfd227e74c1cb339e62cd7c6526d11732",
+      "output": "pseudocode/filesystems/spsdk/lib/libasclient.so.2.14.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 772,
+        "decompiled": 772,
+        "failed": 0,
+        "truncated": 106
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libaudio.so.2.14.4",
+      "sha256": "1c18689a51191c0de98fcf68fde5b6e8a57d190fef1ad890d19035c1fab95748",
+      "output": "pseudocode/filesystems/spsdk/lib/libaudio.so.2.14.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 64,
+        "decompiled": 64,
+        "failed": 0,
+        "truncated": 23
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libaudio_converter.so.1.0.1",
+      "sha256": "cf4fdb2da5f34076a8245e5c65c76475d5f4e52037a31e87f91af40fca625ad0",
+      "output": "pseudocode/filesystems/spsdk/lib/libaudio_converter.so.1.0.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 77,
+        "decompiled": 77,
+        "failed": 0,
+        "truncated": 26
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libavcodec.so.56.13.100",
+      "sha256": "d0a0d17a1e227eaac47546a87c19407d223f7c29b0f437f2cd81729df3ece127",
+      "output": "pseudocode/filesystems/spsdk/lib/libavcodec.so.56.13.100.c",
+      "status": "reused",
+      "counts": {
+        "functions": 3655,
+        "decompiled": 3655,
+        "failed": 0,
+        "truncated": 290
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libavfilter.so.5.2.103",
+      "sha256": "ca9525c4e73f64673340a4c6d67d1b68cb340aa7c9f559fbd039f9b51fe5b233",
+      "output": "pseudocode/filesystems/spsdk/lib/libavfilter.so.5.2.103.c",
+      "status": "reused",
+      "counts": {
+        "functions": 949,
+        "decompiled": 949,
+        "failed": 0,
+        "truncated": 274
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libavformat.so.56.15.102",
+      "sha256": "69364faeb3db107fb41e24bf6142048c7155a49660d704d59d3ead1402ad64bc",
+      "output": "pseudocode/filesystems/spsdk/lib/libavformat.so.56.15.102.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1629,
+        "decompiled": 1629,
+        "failed": 0,
+        "truncated": 309
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libavutil.so.54.15.100",
+      "sha256": "67e4701ad9daac62411bfa8f0ae9fa953617e1e2035db54a956b3ab84a7dbe41",
+      "output": "pseudocode/filesystems/spsdk/lib/libavutil.so.54.15.100.c",
+      "status": "reused",
+      "counts": {
+        "functions": 634,
+        "decompiled": 634,
+        "failed": 0,
+        "truncated": 84
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libaws-cpp-sdk-core.so",
+      "sha256": "72367d1f258316efdfbf458974df230f1876ff066d12961f84b41f8c937477a0",
+      "output": "pseudocode/filesystems/spsdk/lib/libaws-cpp-sdk-core.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 36258,
+        "decompiled": 36258,
+        "failed": 0,
+        "truncated": 700
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libaws-cpp-sdk-s3.so",
+      "sha256": "27a01a9b3b87e21c6a52343170bf9ae7c8c03b376b6c39002e85fa872c77f2b2",
+      "output": "pseudocode/filesystems/spsdk/lib/libaws-cpp-sdk-s3.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 21338,
+        "decompiled": 21338,
+        "failed": 0,
+        "truncated": 248
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbinder.so",
+      "sha256": "a4e36ed1d5a8fb760b3119c3e2d54f4ce599766ad9df549a2be641fd99351eae",
+      "output": "pseudocode/filesystems/spsdk/lib/libbinder.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1190,
+        "decompiled": 1190,
+        "failed": 0,
+        "truncated": 126
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libblkid.so.1.1.0",
+      "sha256": "b80ec6d5c1a416b1455928862e522fb9200594ded34c18e4c7059d204f241d87",
+      "output": "pseudocode/filesystems/spsdk/lib/libblkid.so.1.1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 847,
+        "decompiled": 847,
+        "failed": 0,
+        "truncated": 179
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbluetooth_service.so",
+      "sha256": "4e382c837a1305c487315cdf7f80a12450a448822864e3080ac7b9d16aa1ab0f",
+      "output": "pseudocode/filesystems/spsdk/lib/libbluetooth_service.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1474,
+        "decompiled": 1474,
+        "failed": 0,
+        "truncated": 148
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt-ipc.so",
+      "sha256": "d1a97fce8689d35994f6fc7eea4803b1cef6591f2a2acdb29195f71fc9c6298a",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt-ipc.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 528,
+        "decompiled": 528,
+        "failed": 0,
+        "truncated": 69
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt-vendor.so",
+      "sha256": "b764c16a61c513d28239e72a5f1e11b84875531832bedd11d83be45cf94bab1e",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt-vendor.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 575,
+        "decompiled": 575,
+        "failed": 0,
+        "truncated": 99
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt_controller.so",
+      "sha256": "b4470f7a5136a5323bf37b50587c669e3efed2225e28c856301e5175b24355d3",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt_controller.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 33,
+        "decompiled": 33,
+        "failed": 0,
+        "truncated": 12
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt_controller_module.so",
+      "sha256": "a7c2b972152c09cfe6e10f17f2ede661eb14191259e0c01963f8f9af755636b5",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt_controller_module.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 21,
+        "decompiled": 21,
+        "failed": 0,
+        "truncated": 6
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt_extra.so",
+      "sha256": "5b470b1e6486fd60f80ef86fae24a7936a70b4c57e598b8a3cb1c3644a5a35ae",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt_extra.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 334,
+        "decompiled": 334,
+        "failed": 0,
+        "truncated": 47
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt_gsl.so",
+      "sha256": "0e994cb0154912a58089d876ca97993fe92c3f33587acf9f118b986f5a31781f",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt_gsl.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 240,
+        "decompiled": 240,
+        "failed": 0,
+        "truncated": 58
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt_log.so",
+      "sha256": "d939ced0c814b4599a7e4d3b80b7d98d5d7e2cbd38f36058d96ff6d13c938711",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt_log.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 14,
+        "decompiled": 14,
+        "failed": 0,
+        "truncated": 4
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt_pfc.so",
+      "sha256": "9814e58551d2e6943c1e4ab2778bceaa84dbbc68cca78f4a56eb43a248fb8433",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt_pfc.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 77,
+        "decompiled": 77,
+        "failed": 0,
+        "truncated": 31
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt_stack_config.so",
+      "sha256": "0a9847d53687ac151cf3db363ca8769aa24bdb0d22bc274fd07a7c957351dfda",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt_stack_config.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 31,
+        "decompiled": 31,
+        "failed": 0,
+        "truncated": 13
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt_storage.so",
+      "sha256": "180c22cb1e09c1c5aaa58bb3fd74b335b832311d633bb05a0c82819ee0ff37fd",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt_storage.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 59,
+        "decompiled": 59,
+        "failed": 0,
+        "truncated": 21
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt_transport.so",
+      "sha256": "f2e5262e70c9756f0aafd3e491eac9238709f184ce1c484c7bb0b6109c1c6c50",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt_transport.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 66,
+        "decompiled": 66,
+        "failed": 0,
+        "truncated": 19
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libbt_util.so",
+      "sha256": "7a6c8fab31aae594e465df44a4463c3f91907f20c4c2731a8286961a69d02815",
+      "output": "pseudocode/filesystems/spsdk/lib/libbt_util.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 51,
+        "decompiled": 51,
+        "failed": 0,
+        "truncated": 16
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libcmaipchandler.so",
+      "sha256": "991a23c0c942dc94d9abe09071d0bb6b704563ac8042338a80a55b0bf8396e0f",
+      "output": "pseudocode/filesystems/spsdk/lib/libcmaipchandler.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 39,
+        "decompiled": 39,
+        "failed": 0,
+        "truncated": 12
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libcorkscrew.so",
+      "sha256": "8342156c0f5f47783ba0ba7d1a54fb9cca7e2d628d19805d3b04f748345bc47e",
+      "output": "pseudocode/filesystems/spsdk/lib/libcorkscrew.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 155,
+        "decompiled": 155,
+        "failed": 0,
+        "truncated": 43
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libcrypto.so.1.1",
+      "sha256": "f17270f4d02e4ca6d84bb1e2aa4a739cd02f03a019fdadb028ad328c9b891635",
+      "output": "pseudocode/filesystems/spsdk/lib/libcrypto.so.1.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 5521,
+        "decompiled": 5521,
+        "failed": 0,
+        "truncated": 136
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libcurl.so",
+      "sha256": "1e1163c7a718ac8ddc98e851b5ec6aa406fe5c0a09d4e35b4fb6bde0647c941b",
+      "output": "pseudocode/filesystems/spsdk/lib/libcurl.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1621,
+        "decompiled": 1621,
+        "failed": 0,
+        "truncated": 326
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libcurl.so.4",
+      "sha256": "1e1163c7a718ac8ddc98e851b5ec6aa406fe5c0a09d4e35b4fb6bde0647c941b",
+      "output": "pseudocode/filesystems/spsdk/lib/libcurl.so.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1621,
+        "decompiled": 1621,
+        "failed": 0,
+        "truncated": 326
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libcurl.so.4.8.0",
+      "sha256": "1e1163c7a718ac8ddc98e851b5ec6aa406fe5c0a09d4e35b4fb6bde0647c941b",
+      "output": "pseudocode/filesystems/spsdk/lib/libcurl.so.4.8.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1621,
+        "decompiled": 1621,
+        "failed": 0,
+        "truncated": 326
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libcutils.so",
+      "sha256": "ec69f8d3d35fcc1269959dc489f3effa2c54888c98dfeac7de115a206246a151",
+      "output": "pseudocode/filesystems/spsdk/lib/libcutils.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 356,
+        "decompiled": 356,
+        "failed": 0,
+        "truncated": 81
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdatrie.so.1.0.2",
+      "sha256": "615d1f67e78189cef8780bfa6173cf7deebcd3e7a607b927e5502a49012366e6",
+      "output": "pseudocode/filesystems/spsdk/lib/libdatrie.so.1.0.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 116,
+        "decompiled": 116,
+        "failed": 0,
+        "truncated": 17
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdbus-1.so.3.8.12",
+      "sha256": "3c2cffa7bbdc85adcd1b5f0e223a786adfbc6f85879f97e70e207cd550485283",
+      "output": "pseudocode/filesystems/spsdk/lib/libdbus-1.so.3.8.12.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1210,
+        "decompiled": 1210,
+        "failed": 0,
+        "truncated": 112
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdevice_client.so.2.0.6",
+      "sha256": "0c9e257ae77c69f9f443ee11edf550d2337d585e5ba16f3fa5afd78ce47583cc",
+      "output": "pseudocode/filesystems/spsdk/lib/libdevice_client.so.2.0.6.c",
+      "status": "reused",
+      "counts": {
+        "functions": 137,
+        "decompiled": 137,
+        "failed": 0,
+        "truncated": 40
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdevice_common.so.2.0.6",
+      "sha256": "dc3e0c47ea19ca89bf51fd32872b61f935958b5010cdeb74c2bc596c72ad956f",
+      "output": "pseudocode/filesystems/spsdk/lib/libdevice_common.so.2.0.6.c",
+      "status": "reused",
+      "counts": {
+        "functions": 515,
+        "decompiled": 515,
+        "failed": 0,
+        "truncated": 98
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdevice_detector_1_0.so.0.0.0",
+      "sha256": "ab7c50bd032e058dc6262eccfbc476e7502422a7eff3c337ea63811eea803993",
+      "output": "pseudocode/filesystems/spsdk/lib/libdevice_detector_1_0.so.0.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 243,
+        "decompiled": 243,
+        "failed": 0,
+        "truncated": 60
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdevice_detector_2_0.so.0.0.0",
+      "sha256": "d4b78d66072ad675d49b48286e339b0fd9ea916bdcb36dac35ccdd3b619b85f2",
+      "output": "pseudocode/filesystems/spsdk/lib/libdevice_detector_2_0.so.0.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 128,
+        "decompiled": 128,
+        "failed": 0,
+        "truncated": 33
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdevice_manager.so.2.0.6",
+      "sha256": "f1b5c78806633bc6a9074391ff3a82ad4796a8e8fa4b2655a668e74caf1fd8ef",
+      "output": "pseudocode/filesystems/spsdk/lib/libdevice_manager.so.2.0.6.c",
+      "status": "reused",
+      "counts": {
+        "functions": 207,
+        "decompiled": 207,
+        "failed": 0,
+        "truncated": 53
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdirect-1.6.so.0.3.0",
+      "sha256": "5387cca1d159578a1078a389c265da28537590602b4564f9db37e10cfa00c621",
+      "output": "pseudocode/filesystems/spsdk/lib/libdirect-1.6.so.0.3.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 670,
+        "decompiled": 670,
+        "failed": 0,
+        "truncated": 136
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdirectfb-1.6.so.0.3.0",
+      "sha256": "089ff2486cc687a469ab318326450f4d8aed821ffc07bcfbcf7bb1eb53909414",
+      "output": "pseudocode/filesystems/spsdk/lib/libdirectfb-1.6.so.0.3.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2883,
+        "decompiled": 2883,
+        "failed": 0,
+        "truncated": 252
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdisc_ipc.so",
+      "sha256": "83a571fff1c07cd8e0c8983854ca941e6e0e2b811a747ad86c6fa12b3a7338a1",
+      "output": "pseudocode/filesystems/spsdk/lib/libdisc_ipc.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 238,
+        "decompiled": 238,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdiscipchander.so",
+      "sha256": "357eaf4bd8833e93ca328aedb5abc6ef93174c83afc11a62a9c8de59b1dc503f",
+      "output": "pseudocode/filesystems/spsdk/lib/libdiscipchander.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 83,
+        "decompiled": 83,
+        "failed": 0,
+        "truncated": 28
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdiscplayer_service.so",
+      "sha256": "dd463cce63d23d26408765040e12777fc0f2ea69fb6fbe28f63cab8a08e3f8fc",
+      "output": "pseudocode/filesystems/spsdk/lib/libdiscplayer_service.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 975,
+        "decompiled": 975,
+        "failed": 0,
+        "truncated": 284
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdisp_service.so",
+      "sha256": "1937452567f3af3ce6c6dbbd3bdd4bebd8c9495c973f54ef2e9687b16f08ed33",
+      "output": "pseudocode/filesystems/spsdk/lib/libdisp_service.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 514,
+        "decompiled": 514,
+        "failed": 0,
+        "truncated": 145
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdispap.so",
+      "sha256": "868eb91e9d2037cc7d1dadd8832dbb699b116816d599527ddcb14072f9bbcc7e",
+      "output": "pseudocode/filesystems/spsdk/lib/libdispap.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 156,
+        "decompiled": 156,
+        "failed": 0,
+        "truncated": 23
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdns_sd.so.1",
+      "sha256": "4c2b951076cfd473bc11ea0763b3ee63ce502a267a8527e47257086a02a3728b",
+      "output": "pseudocode/filesystems/spsdk/lib/libdns_sd.so.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 124,
+        "decompiled": 124,
+        "failed": 0,
+        "truncated": 28
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libdrv_ipc.so",
+      "sha256": "992794ca5d73237afdf97e8de7ac10ca9eaa31ab254b74667c1f8b7acab6ea29",
+      "output": "pseudocode/filesystems/spsdk/lib/libdrv_ipc.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 81,
+        "decompiled": 81,
+        "failed": 0,
+        "truncated": 25
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libexpat.so.1.6.0",
+      "sha256": "368694c62d4fd2669d49c365cd73878c9604afaff578447b537c8683afe47c31",
+      "output": "pseudocode/filesystems/spsdk/lib/libexpat.so.1.6.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 217,
+        "decompiled": 217,
+        "failed": 0,
+        "truncated": 17
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libfdk-aac.so.2.0.1",
+      "sha256": "a0b13ce1304360d36f28ea9f5157cbc02b13dc484144cc70b54c131e10a437f5",
+      "output": "pseudocode/filesystems/spsdk/lib/libfdk-aac.so.2.0.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1309,
+        "decompiled": 1309,
+        "failed": 0,
+        "truncated": 31
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libfileplayer_service.so",
+      "sha256": "b0aaec7aa38ad61469de33608257cd2c19aceb1469d4aac5c4d8a03e45fd2337",
+      "output": "pseudocode/filesystems/spsdk/lib/libfileplayer_service.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 734,
+        "decompiled": 734,
+        "failed": 0,
+        "truncated": 214
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libfreetype.so.6.11.1",
+      "sha256": "cd53f9b9fba4778f61d81f5813ec1bc47674f9717203b70ecaad24ca6d563a73",
+      "output": "pseudocode/filesystems/spsdk/lib/libfreetype.so.6.11.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1045,
+        "decompiled": 1045,
+        "failed": 0,
+        "truncated": 57
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libfusion-1.6.so.0.3.0",
+      "sha256": "7875e463d45754ee4f934916bba5d6873d2bab372b55b70459f006bfc49e05e2",
+      "output": "pseudocode/filesystems/spsdk/lib/libfusion-1.6.so.0.3.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 308,
+        "decompiled": 308,
+        "failed": 0,
+        "truncated": 55
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libgocdfu.so",
+      "sha256": "8477e054a7975ecfae496559697817b9526b307d821757540fca67b20ba03c0b",
+      "output": "pseudocode/filesystems/spsdk/lib/libgocdfu.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 161,
+        "decompiled": 161,
+        "failed": 0,
+        "truncated": 47
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libgsl.so",
+      "sha256": "d75a6da4b14def248fe670cb52d7fd5ecd92254067cd7f0d9fc1e5535022c2ec",
+      "output": "pseudocode/filesystems/spsdk/lib/libgsl.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 148,
+        "decompiled": 148,
+        "failed": 0,
+        "truncated": 55
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libhal.so",
+      "sha256": "2449520f26082828cc2872d91680d495f78eb7cb41a70f833bd292346c78926b",
+      "output": "pseudocode/filesystems/spsdk/lib/libhal.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 26,
+        "decompiled": 26,
+        "failed": 0,
+        "truncated": 10
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libhavege.so.1.1.0",
+      "sha256": "f95f0a3f3cdf2fbe38ea1a2a727e70161c8aee309b4ba5063993bf3591314369",
+      "output": "pseudocode/filesystems/spsdk/lib/libhavege.so.1.1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 136,
+        "decompiled": 136,
+        "failed": 0,
+        "truncated": 43
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libimobiledevice-1.0.so.6.0.0",
+      "sha256": "bce9b517a0c17e68a7bb8e551077e96d4435ae35bcc92c9b6c673beb5d53c39c",
+      "output": "pseudocode/filesystems/spsdk/lib/libimobiledevice-1.0.so.6.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 811,
+        "decompiled": 811,
+        "failed": 0,
+        "truncated": 181
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libimobiledevice-1.0.so.6.0.1",
+      "sha256": "076c621c349f302607ebb1af343141d98590974153d6ce39cba69ab85141b205",
+      "output": "pseudocode/filesystems/spsdk/lib/libimobiledevice-1.0.so.6.0.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 829,
+        "decompiled": 829,
+        "failed": 0,
+        "truncated": 186
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libimobiledevice.so",
+      "sha256": "0dfc6e77cadd9e58c65f7f13c3b9d09e3b5dff8680d3f5be8736522d16fe4e8c",
+      "output": "pseudocode/filesystems/spsdk/lib/libimobiledevice.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 804,
+        "decompiled": 804,
+        "failed": 0,
+        "truncated": 168
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libjpeg.so.62.2.0",
+      "sha256": "b3f24538e88a050e1165e0aee2221c491f8d11f915a29c634a0d5af4801ff911",
+      "output": "pseudocode/filesystems/spsdk/lib/libjpeg.so.62.2.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 386,
+        "decompiled": 386,
+        "failed": 0,
+        "truncated": 18
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/liblog.so",
+      "sha256": "78deb020e57a2caa4f75461e09912247d2d3ff038557d85606ee83a8c275783c",
+      "output": "pseudocode/filesystems/spsdk/lib/liblog.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 139,
+        "decompiled": 139,
+        "failed": 0,
+        "truncated": 45
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/liblzo2.so",
+      "sha256": "71c031e8d29f5087a43280fcf64f03feb7cbddb6c2a07955184834d65f2dfe2d",
+      "output": "pseudocode/filesystems/spsdk/lib/liblzo2.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 184,
+        "decompiled": 184,
+        "failed": 0,
+        "truncated": 8
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/liblzo2.so.2",
+      "sha256": "71c031e8d29f5087a43280fcf64f03feb7cbddb6c2a07955184834d65f2dfe2d",
+      "output": "pseudocode/filesystems/spsdk/lib/liblzo2.so.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 184,
+        "decompiled": 184,
+        "failed": 0,
+        "truncated": 8
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libmedialibrary.so.2.20.4",
+      "sha256": "48b863e989879f0539176e680169fe811ee2f7db7972bd119fdb9f785932d0da",
+      "output": "pseudocode/filesystems/spsdk/lib/libmedialibrary.so.2.20.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 330,
+        "decompiled": 330,
+        "failed": 0,
+        "truncated": 60
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libmessage_queue.so.2.0.0",
+      "sha256": "185686041af4a3ba76c494ffa4e61dbd638de72ff23c489d75054bc950bd99bd",
+      "output": "pseudocode/filesystems/spsdk/lib/libmessage_queue.so.2.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 88,
+        "decompiled": 88,
+        "failed": 0,
+        "truncated": 33
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libmid_disp.so",
+      "sha256": "534363d389cad65d892599ac971276c93c46b83eb3c1055106da1210836864b7",
+      "output": "pseudocode/filesystems/spsdk/lib/libmid_disp.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 125,
+        "decompiled": 125,
+        "failed": 0,
+        "truncated": 10
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libmodule_bluetooth_service.so",
+      "sha256": "48e37e7ce2962d5f1cbe13f03959362f3a329ac53ec7aa4cd89f4409a9850496",
+      "output": "pseudocode/filesystems/spsdk/lib/libmodule_bluetooth_service.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 610,
+        "decompiled": 610,
+        "failed": 0,
+        "truncated": 393
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libmount.so.1.1.0",
+      "sha256": "03e80e1a00f7ee7946213bacd2452eb42a8b136b90fb8f5d7130349fa8f1fb01",
+      "output": "pseudocode/filesystems/spsdk/lib/libmount.so.1.1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1273,
+        "decompiled": 1273,
+        "failed": 0,
+        "truncated": 216
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libmtdev.so",
+      "sha256": "3ca8d9503989fbb43d7bea74aa5cb1ccb5abf55561c8df3e0d6fe4d414d46d49",
+      "output": "pseudocode/filesystems/spsdk/lib/libmtdev.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 85,
+        "decompiled": 85,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libmtdev.so.1",
+      "sha256": "3ca8d9503989fbb43d7bea74aa5cb1ccb5abf55561c8df3e0d6fe4d414d46d49",
+      "output": "pseudocode/filesystems/spsdk/lib/libmtdev.so.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 85,
+        "decompiled": 85,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libmtdev.so.1.0.0",
+      "sha256": "3ca8d9503989fbb43d7bea74aa5cb1ccb5abf55561c8df3e0d6fe4d414d46d49",
+      "output": "pseudocode/filesystems/spsdk/lib/libmtdev.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 85,
+        "decompiled": 85,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libmxml.so.1.6",
+      "sha256": "537f648a7247faafc32853161221796ad83ff4cda2a2384342ba7cbe9ce80e99",
+      "output": "pseudocode/filesystems/spsdk/lib/libmxml.so.1.6.c",
+      "status": "reused",
+      "counts": {
+        "functions": 200,
+        "decompiled": 200,
+        "failed": 0,
+        "truncated": 35
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnetlink_detector.so.2.0.9",
+      "sha256": "bc1263a6d0ead4f21ad96aaba1f09136d219a24debcdb4fd37b19b0c97daa922",
+      "output": "pseudocode/filesystems/spsdk/lib/libnetlink_detector.so.2.0.9.c",
+      "status": "reused",
+      "counts": {
+        "functions": 250,
+        "decompiled": 250,
+        "failed": 0,
+        "truncated": 71
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnetlink_detector.so.2.1.0",
+      "sha256": "bc1263a6d0ead4f21ad96aaba1f09136d219a24debcdb4fd37b19b0c97daa922",
+      "output": "pseudocode/filesystems/spsdk/lib/libnetlink_detector.so.2.1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 250,
+        "decompiled": 250,
+        "failed": 0,
+        "truncated": 71
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnetwork_client.so.1.1.2",
+      "sha256": "3cb7c522d0b64b4c258a9fe951e6e4df0ca7ca186f73accc1b54564ba566bf90",
+      "output": "pseudocode/filesystems/spsdk/lib/libnetwork_client.so.1.1.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 187,
+        "decompiled": 187,
+        "failed": 0,
+        "truncated": 34
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnetwork_client.so.1.1.3",
+      "sha256": "3cb7c522d0b64b4c258a9fe951e6e4df0ca7ca186f73accc1b54564ba566bf90",
+      "output": "pseudocode/filesystems/spsdk/lib/libnetwork_client.so.1.1.3.c",
+      "status": "reused",
+      "counts": {
+        "functions": 187,
+        "decompiled": 187,
+        "failed": 0,
+        "truncated": 34
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnetwork_common.so.1.1.2",
+      "sha256": "696b0fb66cc522887e262be92a46254cde4bdca27d065edfb98a2000b572e16c",
+      "output": "pseudocode/filesystems/spsdk/lib/libnetwork_common.so.1.1.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 193,
+        "decompiled": 193,
+        "failed": 0,
+        "truncated": 22
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnetwork_common.so.1.1.3",
+      "sha256": "696b0fb66cc522887e262be92a46254cde4bdca27d065edfb98a2000b572e16c",
+      "output": "pseudocode/filesystems/spsdk/lib/libnetwork_common.so.1.1.3.c",
+      "status": "reused",
+      "counts": {
+        "functions": 193,
+        "decompiled": 193,
+        "failed": 0,
+        "truncated": 22
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnetwork_pps.so.1.1.2",
+      "sha256": "8703b6daab7ec858a1d35c3cd382a2dc4c3b6f2711c0e157db3a6415cafc74aa",
+      "output": "pseudocode/filesystems/spsdk/lib/libnetwork_pps.so.1.1.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 187,
+        "decompiled": 187,
+        "failed": 0,
+        "truncated": 48
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnetwork_pps.so.1.1.3",
+      "sha256": "8703b6daab7ec858a1d35c3cd382a2dc4c3b6f2711c0e157db3a6415cafc74aa",
+      "output": "pseudocode/filesystems/spsdk/lib/libnetwork_pps.so.1.1.3.c",
+      "status": "reused",
+      "counts": {
+        "functions": 187,
+        "decompiled": 187,
+        "failed": 0,
+        "truncated": 48
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnetwork_utils.so.1.0.1",
+      "sha256": "e84b87904dc1767aafd5118a40100a44b5cf8c011b98441297980d59e9f1b5b4",
+      "output": "pseudocode/filesystems/spsdk/lib/libnetwork_utils.so.1.0.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 55,
+        "decompiled": 55,
+        "failed": 0,
+        "truncated": 23
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl/cli/cls/basic.so",
+      "sha256": "d1fdfb867afaea03ab88f241a5b70606ec5bffc91ed2ea5d68aaa826669075a1",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl/cli/cls/basic.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 35,
+        "decompiled": 35,
+        "failed": 0,
+        "truncated": 15
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl/cli/cls/cgroup.so",
+      "sha256": "9d33c41de66512b1e91d8b3dd238101a2a26b27e2d84c1f4832efd1f80cb0b11",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl/cli/cls/cgroup.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 27,
+        "decompiled": 27,
+        "failed": 0,
+        "truncated": 11
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl/cli/qdisc/bfifo.so",
+      "sha256": "d3b2ccc1d97c7186877e0d6c3a7de47487898b1151e9c59bf5af2682119ff9c6",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl/cli/qdisc/bfifo.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 27,
+        "decompiled": 26,
+        "failed": 1,
+        "truncated": 11
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl/cli/qdisc/blackhole.so",
+      "sha256": "bc5921a2f8972c171d1d57e3f423773e394aa8e559ecf18a2f70da9a4b03ae18",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl/cli/qdisc/blackhole.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 21,
+        "decompiled": 21,
+        "failed": 0,
+        "truncated": 8
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl/cli/qdisc/fq_codel.so",
+      "sha256": "92d3d9602cae43605e2358e851be97d5589ceb6f9814c851c20fd6160f8ac732",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl/cli/qdisc/fq_codel.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 33,
+        "decompiled": 33,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl/cli/qdisc/hfsc.so",
+      "sha256": "2bdc6060fa21732a3d1744f7b792610f3cdcc77d7b1668945c77e8cd42b83b65",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl/cli/qdisc/hfsc.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 46,
+        "decompiled": 46,
+        "failed": 0,
+        "truncated": 19
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl/cli/qdisc/htb.so",
+      "sha256": "1fecc92eb823c8b58cfd5b767000ff00b12805e9aa2b9d9766e2a4169c79fe47",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl/cli/qdisc/htb.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 45,
+        "decompiled": 45,
+        "failed": 0,
+        "truncated": 19
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl/cli/qdisc/ingress.so",
+      "sha256": "aa8419597a8bdc2b55b8c43dd496ef590129ace4f38262d884263d912e3112a6",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl/cli/qdisc/ingress.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 21,
+        "decompiled": 21,
+        "failed": 0,
+        "truncated": 8
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl/cli/qdisc/pfifo.so",
+      "sha256": "75807b1f5357ddb8acb6f3a02a8f0e66c26522129d385d9a3a43dc0cf4cf038a",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl/cli/qdisc/pfifo.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 25,
+        "decompiled": 25,
+        "failed": 0,
+        "truncated": 10
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl/cli/qdisc/plug.so",
+      "sha256": "756e8ca81f2f64e1f9aa387bc71c86bbb13ef7e23f5c3b6a8814a031bd281082",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl/cli/qdisc/plug.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 31,
+        "decompiled": 31,
+        "failed": 0,
+        "truncated": 13
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl-3.so.200.26.0",
+      "sha256": "62e9ee5e99c2b768fec3e42ae2567b05f6636a88dd0b7f4731751b627ff33337",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl-3.so.200.26.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 638,
+        "decompiled": 638,
+        "failed": 0,
+        "truncated": 69
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl-genl-3.so.200.26.0",
+      "sha256": "4197368a8dbe5316f217f5d169602128c3b077699f206a0a0c6742a77040d74f",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl-genl-3.so.200.26.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 188,
+        "decompiled": 188,
+        "failed": 0,
+        "truncated": 53
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnl-route-3.so.200.26.0",
+      "sha256": "1de00ca88227b880f54acabe0ea1ba21fa991b0b633e4488c11363b05b1b7961",
+      "output": "pseudocode/filesystems/spsdk/lib/libnl-route-3.so.200.26.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2072,
+        "decompiled": 2072,
+        "failed": 0,
+        "truncated": 162
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libnmea.so.0.5.3",
+      "sha256": "252b5da4d707d8bf23f5d843a1b4da3db8ed4a9fb0106604458fc72426e95d7b",
+      "output": "pseudocode/filesystems/spsdk/lib/libnmea.so.0.5.3.c",
+      "status": "reused",
+      "counts": {
+        "functions": 229,
+        "decompiled": 229,
+        "failed": 0,
+        "truncated": 34
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libopus.so.0.5.3",
+      "sha256": "8b3bd96572f066508e1b30d5ace638b8a39a4d1e7b908092c0ba55fa84cbb37c",
+      "output": "pseudocode/filesystems/spsdk/lib/libopus.so.0.5.3.c",
+      "status": "reused",
+      "counts": {
+        "functions": 343,
+        "decompiled": 343,
+        "failed": 0,
+        "truncated": 10
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libpfc_service.so",
+      "sha256": "5f29ff49bac16b613f56ee68cbf114886cb274a72915bc46a80919f641b1ccd5",
+      "output": "pseudocode/filesystems/spsdk/lib/libpfc_service.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 574,
+        "decompiled": 574,
+        "failed": 0,
+        "truncated": 154
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libplayback.so",
+      "sha256": "fad0e2c74f730bd41ddf1311d627fa9ed468864040b4b8d8c5aaa0933036c42d",
+      "output": "pseudocode/filesystems/spsdk/lib/libplayback.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 171,
+        "decompiled": 171,
+        "failed": 0,
+        "truncated": 40
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libplaybackfunction.so",
+      "sha256": "239c76bba8e6673b4e6787524fa997eb35a42268edd8c98baae208afb580750e",
+      "output": "pseudocode/filesystems/spsdk/lib/libplaybackfunction.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 317,
+        "decompiled": 317,
+        "failed": 0,
+        "truncated": 117
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libplaybackservice.so",
+      "sha256": "916698f4f53fd7cbccafe7af7f5482ddeccea2387f70b9497d056b38dcb7f84e",
+      "output": "pseudocode/filesystems/spsdk/lib/libplaybackservice.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 190,
+        "decompiled": 190,
+        "failed": 0,
+        "truncated": 64
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libplist++-2.0.so.3.3.0",
+      "sha256": "26efb4a3cdbdbe2591f9e95234174a8c44425943e50599f2dc0f6a2414899e70",
+      "output": "pseudocode/filesystems/spsdk/lib/libplist++-2.0.so.3.3.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 357,
+        "decompiled": 357,
+        "failed": 0,
+        "truncated": 75
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libplist-2.0.so.3.3.0",
+      "sha256": "5c6827eb38ec0def0d046efaab5ee0e451dc6c6f6735196b1cda8e99d5d69c5a",
+      "output": "pseudocode/filesystems/spsdk/lib/libplist-2.0.so.3.3.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 240,
+        "decompiled": 240,
+        "failed": 0,
+        "truncated": 34
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libplist.so",
+      "sha256": "261af8639643712c8857668906534ed90f500a65f72c8cf14de4d1d81fbd8079",
+      "output": "pseudocode/filesystems/spsdk/lib/libplist.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 281,
+        "decompiled": 281,
+        "failed": 0,
+        "truncated": 31
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libpng16.so.16.2.0",
+      "sha256": "b6dfd55f819111ef3e6ba7fa11a8f254603fba55658316a2f5e7e0d2474c49e5",
+      "output": "pseudocode/filesystems/spsdk/lib/libpng16.so.16.2.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 647,
+        "decompiled": 647,
+        "failed": 0,
+        "truncated": 44
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libpng16.so.16.37.0",
+      "sha256": "8a59b35734790d4f5455b8367cc4bce0e668ef96075c7970f5534ab58fbea136",
+      "output": "pseudocode/filesystems/spsdk/lib/libpng16.so.16.37.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 631,
+        "decompiled": 631,
+        "failed": 0,
+        "truncated": 45
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libpregine.so",
+      "sha256": "b541dcd159be954e3b9dcd9ea8b71a416e79259fa710b47ce44f28a90bf7f0c8",
+      "output": "pseudocode/filesystems/spsdk/lib/libpregine.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 575,
+        "decompiled": 575,
+        "failed": 0,
+        "truncated": 41
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libproperty.so.2.1.0",
+      "sha256": "e32c59ab12bd391c9a10c0395e7034a87d679cb9c0aea52ee9cba9598e8b47af",
+      "output": "pseudocode/filesystems/spsdk/lib/libproperty.so.2.1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 80,
+        "decompiled": 80,
+        "failed": 0,
+        "truncated": 30
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libprotobuf-lite.so.8.0.0",
+      "sha256": "9809d3b501d1cc218bd766fab43a8ee37032bbce678794413af17fc66bfc58db",
+      "output": "pseudocode/filesystems/spsdk/lib/libprotobuf-lite.so.8.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 544,
+        "decompiled": 544,
+        "failed": 0,
+        "truncated": 52
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libprotobuf.so.8.0.0",
+      "sha256": "0540a84069acf176b2336dd35008517cd7a8de4814bb31b92771801e98bcc360",
+      "output": "pseudocode/filesystems/spsdk/lib/libprotobuf.so.8.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2803,
+        "decompiled": 2803,
+        "failed": 0,
+        "truncated": 107
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libprotoc.so.8.0.0",
+      "sha256": "2c74800f19b286b48362a5e272a5f362fb5120b797b96565630420bb7cff140e",
+      "output": "pseudocode/filesystems/spsdk/lib/libprotoc.so.8.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1603,
+        "decompiled": 1603,
+        "failed": 0,
+        "truncated": 236
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libresourcemanager_client.so",
+      "sha256": "e91125b7fb7f477c5c5c931bb2fec716b655587cb13ac667f3246bea64ef0a63",
+      "output": "pseudocode/filesystems/spsdk/lib/libresourcemanager_client.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 622,
+        "decompiled": 622,
+        "failed": 0,
+        "truncated": 111
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libruntimetracking.so",
+      "sha256": "8053456dae085d39e495f81207d420f2e72ac106dac4b5e5705adc8440db3a27",
+      "output": "pseudocode/filesystems/spsdk/lib/libruntimetracking.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 33,
+        "decompiled": 33,
+        "failed": 0,
+        "truncated": 8
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libservice_common.so",
+      "sha256": "b3791b3c9e7aa08f4b204f42961b3e31695051a2d46092efcfcd89ce189678b6",
+      "output": "pseudocode/filesystems/spsdk/lib/libservice_common.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 105,
+        "decompiled": 105,
+        "failed": 0,
+        "truncated": 22
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libservice_framework_1_0.so.0.0.0",
+      "sha256": "32ef3d71bfa0d13319c5f6c32d02d6c211f4b367ac95b2836e5de4966eb093a9",
+      "output": "pseudocode/filesystems/spsdk/lib/libservice_framework_1_0.so.0.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 650,
+        "decompiled": 650,
+        "failed": 0,
+        "truncated": 104
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libservice_framework_2_0.so.1.0.4",
+      "sha256": "2e19de13cd7488ce7b219163361d520067c6e877efbdb3df9eceed19b6a34e95",
+      "output": "pseudocode/filesystems/spsdk/lib/libservice_framework_2_0.so.1.0.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 428,
+        "decompiled": 428,
+        "failed": 0,
+        "truncated": 103
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libservo_atapi.so",
+      "sha256": "0665533e39217d1ae0e0e40699e48fb20623a6c2822732049404b8bf94f0b6b8",
+      "output": "pseudocode/filesystems/spsdk/lib/libservo_atapi.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 73,
+        "decompiled": 73,
+        "failed": 0,
+        "truncated": 14
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspaccessory_manager.so.2.20.4",
+      "sha256": "cc4424c08acab886dc638e387d8e8f0797f0360288b0e0fab336cfd54e5756f6",
+      "output": "pseudocode/filesystems/spsdk/lib/libspaccessory_manager.so.2.20.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 50,
+        "decompiled": 50,
+        "failed": 0,
+        "truncated": 17
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspbluetooth.so",
+      "sha256": "e924c936f5afb9398bb6ae6f2f26f02eb7bd91e7b3de05529fee47a1046d5a74",
+      "output": "pseudocode/filesystems/spsdk/lib/libspbluetooth.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1013,
+        "decompiled": 1013,
+        "failed": 0,
+        "truncated": 99
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspchannel.so.2.20.4",
+      "sha256": "86497437fe8df17aa8091ecb49adfb226898dbbb0e5c5be8a427d29440ddf9a4",
+      "output": "pseudocode/filesystems/spsdk/lib/libspchannel.so.2.20.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 92,
+        "decompiled": 92,
+        "failed": 0,
+        "truncated": 26
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspchardet.so",
+      "sha256": "288ab0bb45c120eb601b5041fcdc589fb52a16cf3ede44ed8299bced3eed140a",
+      "output": "pseudocode/filesystems/spsdk/lib/libspchardet.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 76,
+        "decompiled": 76,
+        "failed": 0,
+        "truncated": 13
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspdovcfg.so",
+      "sha256": "0d7d549ceda634753d32b324fdbf21b6a392a49a36799a4e944218ca6d8dd55a",
+      "output": "pseudocode/filesystems/spsdk/lib/libspdovcfg.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 36,
+        "decompiled": 36,
+        "failed": 0,
+        "truncated": 8
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspeasyconnect.so.2.3.16",
+      "sha256": "a97ec21d73c363a6310b47bf6509e8769e7ef0fac5b266b1bd95435cf09dacbd",
+      "output": "pseudocode/filesystems/spsdk/lib/libspeasyconnect.so.2.3.16.c",
+      "status": "reused",
+      "counts": {
+        "functions": 417,
+        "decompiled": 417,
+        "failed": 0,
+        "truncated": 37
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspfileplayer.so",
+      "sha256": "ebd278781ca7e1b1cf061bccee2b65e8fe30d912b15087e87392b2faca473c18",
+      "output": "pseudocode/filesystems/spsdk/lib/libspfileplayer.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 367,
+        "decompiled": 367,
+        "failed": 0,
+        "truncated": 81
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libsplog.so",
+      "sha256": "9bb5b6691f34db1f8c8fed65bdb86c3bb7b96f5f1222e3db5ea3a55b820ac238",
+      "output": "pseudocode/filesystems/spsdk/lib/libsplog.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 448,
+        "decompiled": 448,
+        "failed": 0,
+        "truncated": 138
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspluspps.so.2.0.2",
+      "sha256": "ba7a312152c47409175bfba44f32c374adc0263253fd8e2f322219560195e09a",
+      "output": "pseudocode/filesystems/spsdk/lib/libspluspps.so.2.0.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 215,
+        "decompiled": 215,
+        "failed": 0,
+        "truncated": 66
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspnetwork_manager.so.1.1.2",
+      "sha256": "85be3f60dcc35f3a315c556adc4f54817ae9255c272c02510844a1134430e9c5",
+      "output": "pseudocode/filesystems/spsdk/lib/libspnetwork_manager.so.1.1.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 154,
+        "decompiled": 154,
+        "failed": 0,
+        "truncated": 46
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspnetwork_manager.so.1.1.3",
+      "sha256": "85be3f60dcc35f3a315c556adc4f54817ae9255c272c02510844a1134430e9c5",
+      "output": "pseudocode/filesystems/spsdk/lib/libspnetwork_manager.so.1.1.3.c",
+      "status": "reused",
+      "counts": {
+        "functions": 154,
+        "decompiled": 154,
+        "failed": 0,
+        "truncated": 46
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspnvm.so",
+      "sha256": "b936fb93f76baa78277a16637c773e1263b06307f3f4ff43f5f5b624ab0bc207",
+      "output": "pseudocode/filesystems/spsdk/lib/libspnvm.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 73,
+        "decompiled": 73,
+        "failed": 0,
+        "truncated": 26
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libsppfc.so",
+      "sha256": "8f07c527f2e7d8f74da8c0bd382e457980ba1c3731d514adc571c5adc5734d5d",
+      "output": "pseudocode/filesystems/spsdk/lib/libsppfc.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 247,
+        "decompiled": 247,
+        "failed": 0,
+        "truncated": 66
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspvendordata.so",
+      "sha256": "3ab4ceb379a8301b2d6e6be9b8606d9af2e021eced242b424c423fa41255f5eb",
+      "output": "pseudocode/filesystems/spsdk/lib/libspvendordata.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 160,
+        "decompiled": 160,
+        "failed": 0,
+        "truncated": 39
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspwifi_manager.so.1.11.3",
+      "sha256": "febcf5192988d1bca693a2ce1626550b8642acdd26e69311d3ccb4aa44d41af9",
+      "output": "pseudocode/filesystems/spsdk/lib/libspwifi_manager.so.1.11.3.c",
+      "status": "reused",
+      "counts": {
+        "functions": 231,
+        "decompiled": 231,
+        "failed": 0,
+        "truncated": 49
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libspwifi_manager.so.1.12.4",
+      "sha256": "2bbe4b92b2fe39d4c5c316e3e22a064e8cc298c0875c029f52b19df3205933a7",
+      "output": "pseudocode/filesystems/spsdk/lib/libspwifi_manager.so.1.12.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 243,
+        "decompiled": 243,
+        "failed": 0,
+        "truncated": 50
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libsqlite3.so.0.8.6",
+      "sha256": "8fee5b8d6914b398d10594c85d39d2c41f0e2d960c014f38814982f3a2fde83f",
+      "output": "pseudocode/filesystems/spsdk/lib/libsqlite3.so.0.8.6.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1523,
+        "decompiled": 1523,
+        "failed": 0,
+        "truncated": 64
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libssl.so.1.1",
+      "sha256": "9ae26c44a36bd7742dcd577937514ea3e17a7f89f76a2179ed6cdcad90660b92",
+      "output": "pseudocode/filesystems/spsdk/lib/libssl.so.1.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1833,
+        "decompiled": 1833,
+        "failed": 0,
+        "truncated": 448
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libsspstubimpl.so.5.3.8",
+      "sha256": "5f3fb916c6b5c43fe51ab36219b553ebc88a89e66a0b03666f2c69dc7f602e6d",
+      "output": "pseudocode/filesystems/spsdk/lib/libsspstubimpl.so.5.3.8.c",
+      "status": "reused",
+      "counts": {
+        "functions": 57,
+        "decompiled": 57,
+        "failed": 0,
+        "truncated": 19
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libswresample.so.1.1.100",
+      "sha256": "e2e8e4df31f55554906e6d4530ba6f9229eb491fdbf1fc489832007b4ca9a0fd",
+      "output": "pseudocode/filesystems/spsdk/lib/libswresample.so.1.1.100.c",
+      "status": "reused",
+      "counts": {
+        "functions": 160,
+        "decompiled": 160,
+        "failed": 0,
+        "truncated": 37
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libswscale.so.3.1.101",
+      "sha256": "14fce0302e26e64a640765bf9c1b412b6eea224414bd805f5d6e8006a043f431",
+      "output": "pseudocode/filesystems/spsdk/lib/libswscale.so.3.1.101.c",
+      "status": "reused",
+      "counts": {
+        "functions": 449,
+        "decompiled": 449,
+        "failed": 0,
+        "truncated": 29
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libtesting-resources.so",
+      "sha256": "4de3632c33ba25065ab21833f5469f85829f8289c9c8516b27c94c627e69bb60",
+      "output": "pseudocode/filesystems/spsdk/lib/libtesting-resources.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 6936,
+        "decompiled": 6936,
+        "failed": 0,
+        "truncated": 218
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libthai.so.0.1.4",
+      "sha256": "369fa4f9134697179816649b248c9e15a582ddd641136543b8509c9f44c271fd",
+      "output": "pseudocode/filesystems/spsdk/lib/libthai.so.0.1.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 152,
+        "decompiled": 152,
+        "failed": 0,
+        "truncated": 28
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libtransport.so.1.0.2",
+      "sha256": "9a3384a470e75720f76871ffffc4c2366098fdc4e9ddca66ea9cf6f75bfdc0df",
+      "output": "pseudocode/filesystems/spsdk/lib/libtransport.so.1.0.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 62,
+        "decompiled": 62,
+        "failed": 0,
+        "truncated": 24
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libts.so.0.7.1",
+      "sha256": "8459f4fc6ee9d59132cf793c43d46ed2378e39be0c7f0836fd07cf4f3bf1d550",
+      "output": "pseudocode/filesystems/spsdk/lib/libts.so.0.7.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 80,
+        "decompiled": 80,
+        "failed": 0,
+        "truncated": 26
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libturbojpeg.so.0.1.0",
+      "sha256": "ead73ac29f3515b8b42b5b163e235fa24ce56e1fc6a3085369313efe9587b06d",
+      "output": "pseudocode/filesystems/spsdk/lib/libturbojpeg.so.0.1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 377,
+        "decompiled": 377,
+        "failed": 0,
+        "truncated": 25
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libuchardet.so.0.0.7",
+      "sha256": "9a85251f0efbd8b2581ed54f8b632fa08f8c357e50b5fd2798d1ba2b3c319cfa",
+      "output": "pseudocode/filesystems/spsdk/lib/libuchardet.so.0.0.7.c",
+      "status": "reused",
+      "counts": {
+        "functions": 156,
+        "decompiled": 156,
+        "failed": 0,
+        "truncated": 13
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libuevent_observer.so.2.0.1",
+      "sha256": "ac544f5595966a74acf6423495ba1c029d848803ee48f62deaf11b668f252610",
+      "output": "pseudocode/filesystems/spsdk/lib/libuevent_observer.so.2.0.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 180,
+        "decompiled": 180,
+        "failed": 0,
+        "truncated": 56
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libusb-1.0.so.0.1.0",
+      "sha256": "4816c48856aa21a21a6ca77931638c01b4228f920988cf9a619f9052812a4f85",
+      "output": "pseudocode/filesystems/spsdk/lib/libusb-1.0.so.0.1.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 353,
+        "decompiled": 353,
+        "failed": 0,
+        "truncated": 73
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libusb_client.so.2.9.0",
+      "sha256": "8de8b326862f990578741a84364e413325f22254347a64648172a7f75d72c31e",
+      "output": "pseudocode/filesystems/spsdk/lib/libusb_client.so.2.9.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 205,
+        "decompiled": 205,
+        "failed": 0,
+        "truncated": 42
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libusb_common.so.2.9.0",
+      "sha256": "610345bd6aac961f1934eac4ba3901e52045cf0c82008db57e18d4a268e16cf1",
+      "output": "pseudocode/filesystems/spsdk/lib/libusb_common.so.2.9.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 888,
+        "decompiled": 888,
+        "failed": 0,
+        "truncated": 98
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libusb_manager.so.2.9.0",
+      "sha256": "f2932bfb455feaa23f4c86988ef596a0a44b42958407b3b34c7370ebf9aa345b",
+      "output": "pseudocode/filesystems/spsdk/lib/libusb_manager.so.2.9.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 299,
+        "decompiled": 299,
+        "failed": 0,
+        "truncated": 41
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libusb_usbdisc_upgrade.so",
+      "sha256": "e33f9a58f004bd76eb5b8c1a38a9b3f3b6a2363319abd0c40f94ccecb2fbd6be",
+      "output": "pseudocode/filesystems/spsdk/lib/libusb_usbdisc_upgrade.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 61,
+        "decompiled": 61,
+        "failed": 0,
+        "truncated": 20
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libusbmuxd-2.0.so.6.0.0",
+      "sha256": "5816c8566074f14b27e94b3a079b759356c5bc31d7fc405df7e06f1c8b7e9871",
+      "output": "pseudocode/filesystems/spsdk/lib/libusbmuxd-2.0.so.6.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 244,
+        "decompiled": 244,
+        "failed": 0,
+        "truncated": 87
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libusbmuxd.so",
+      "sha256": "41ee06e369dcc69391a160ca1a228bc105ce460d87ed1e510b1ac7196a71b94a",
+      "output": "pseudocode/filesystems/spsdk/lib/libusbmuxd.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 185,
+        "decompiled": 185,
+        "failed": 0,
+        "truncated": 58
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libutils.so",
+      "sha256": "8b1fb7408c4f9ba60a5aadd09808052ba40ae52b1cea07ab216d20652c2cc95f",
+      "output": "pseudocode/filesystems/spsdk/lib/libutils.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 724,
+        "decompiled": 724,
+        "failed": 0,
+        "truncated": 100
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libuuid.so.1.3.0",
+      "sha256": "be62ff91c7aad7e3c0762ebc079e19ea8c04664e8bd8a6b353f991d0d288d15a",
+      "output": "pseudocode/filesystems/spsdk/lib/libuuid.so.1.3.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 131,
+        "decompiled": 131,
+        "failed": 0,
+        "truncated": 44
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libvideo.so",
+      "sha256": "bf16e3500ba540740730939871a696091a4c5e3bef74e5797dfb7a46c4dc9791",
+      "output": "pseudocode/filesystems/spsdk/lib/libvideo.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 145,
+        "decompiled": 145,
+        "failed": 0,
+        "truncated": 44
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libvideofunction.so",
+      "sha256": "d0b492935e3f12ade0f97b6ca551cd2bda18dd2840ca3e1b010fd072c175441d",
+      "output": "pseudocode/filesystems/spsdk/lib/libvideofunction.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 232,
+        "decompiled": 232,
+        "failed": 0,
+        "truncated": 52
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libvideoin_service.so",
+      "sha256": "c12692357bc826a3fd233f7920c750353937fdd8153ec7b9385dbda0adc068f4",
+      "output": "pseudocode/filesystems/spsdk/lib/libvideoin_service.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 385,
+        "decompiled": 385,
+        "failed": 0,
+        "truncated": 86
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libvideoservice.so",
+      "sha256": "767b7019d3548cbfc0e33911acf0a11f86256e850ddc3feb444606452bd64878",
+      "output": "pseudocode/filesystems/spsdk/lib/libvideoservice.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 159,
+        "decompiled": 159,
+        "failed": 0,
+        "truncated": 69
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libvolume_client.so.2.4.1",
+      "sha256": "6cb99927476098232644b75df666cdf4860a03adf83b114ac4f211e349872292",
+      "output": "pseudocode/filesystems/spsdk/lib/libvolume_client.so.2.4.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 137,
+        "decompiled": 137,
+        "failed": 0,
+        "truncated": 40
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libvolume_common.so.2.4.1",
+      "sha256": "efafeff9cf11870536f0bad0c0055b1a5d8adeea4e13cc57c7f360fd160891d3",
+      "output": "pseudocode/filesystems/spsdk/lib/libvolume_common.so.2.4.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 496,
+        "decompiled": 496,
+        "failed": 0,
+        "truncated": 96
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libvolume_manager.so.2.4.1",
+      "sha256": "c9a950711dcd994c2a16be7935f1955409e01e6ab6a6dced76fbb460b0fbcc24",
+      "output": "pseudocode/filesystems/spsdk/lib/libvolume_manager.so.2.4.1.c",
+      "status": "reused",
+      "counts": {
+        "functions": 148,
+        "decompiled": 148,
+        "failed": 0,
+        "truncated": 36
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libwapm.so",
+      "sha256": "d0f8399a764649b8d1444e730aa545de278e23cdaeb77f26131dd775c4a2e499",
+      "output": "pseudocode/filesystems/spsdk/lib/libwapm.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1518,
+        "decompiled": 1518,
+        "failed": 0,
+        "truncated": 105
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libwifi_client.so.1.11.3",
+      "sha256": "bed678eacfa293ed95179c191b778a54519885e8ee20c197c0f18eeafa8b521b",
+      "output": "pseudocode/filesystems/spsdk/lib/libwifi_client.so.1.11.3.c",
+      "status": "reused",
+      "counts": {
+        "functions": 219,
+        "decompiled": 219,
+        "failed": 0,
+        "truncated": 36
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libwifi_client.so.1.12.4",
+      "sha256": "692041522a76df563e34ab15e41ed405c1f7ac9b158b0fac7aa38433546b2bec",
+      "output": "pseudocode/filesystems/spsdk/lib/libwifi_client.so.1.12.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 252,
+        "decompiled": 252,
+        "failed": 0,
+        "truncated": 39
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libwifi_common.so.1.11.3",
+      "sha256": "67b71963d486457ce371e4b8314a1ae90871e0b4d21a7e37770838efa1594c2b",
+      "output": "pseudocode/filesystems/spsdk/lib/libwifi_common.so.1.11.3.c",
+      "status": "reused",
+      "counts": {
+        "functions": 250,
+        "decompiled": 250,
+        "failed": 0,
+        "truncated": 33
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libwifi_common.so.1.12.4",
+      "sha256": "3e16c497e0932a487a77790ff9468f66e154000aff9f37397e1cdd0261c519c6",
+      "output": "pseudocode/filesystems/spsdk/lib/libwifi_common.so.1.12.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 254,
+        "decompiled": 254,
+        "failed": 0,
+        "truncated": 33
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libwork_queue.so.2.0.0",
+      "sha256": "30c544c55dda0c72b985aef59443687493c648f6d9b3e58a48cd405ed7ae90b7",
+      "output": "pseudocode/filesystems/spsdk/lib/libwork_queue.so.2.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 126,
+        "decompiled": 126,
+        "failed": 0,
+        "truncated": 39
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libwpa_cli.so",
+      "sha256": "0d5f9c5fd92323d1b6de24fded2a29f103838f9c41bbb0b8a971f506748822f6",
+      "output": "pseudocode/filesystems/spsdk/lib/libwpa_cli.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 410,
+        "decompiled": 410,
+        "failed": 0,
+        "truncated": 89
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libxml2.so.2.7.8",
+      "sha256": "9b9e4da323b1b4cc87d904d178b79eb97e1726b5a6fc3ca96e93bb668e2d4ec9",
+      "output": "pseudocode/filesystems/spsdk/lib/libxml2.so.2.7.8.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2610,
+        "decompiled": 2610,
+        "failed": 0,
+        "truncated": 86
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libxml2.so.2.9.4",
+      "sha256": "9a6a41a3395570ae888db87b65467276a3cee37a5c9c863651bcf30377d4453d",
+      "output": "pseudocode/filesystems/spsdk/lib/libxml2.so.2.9.4.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2725,
+        "decompiled": 2725,
+        "failed": 0,
+        "truncated": 92
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libxosal.so",
+      "sha256": "1b9fb38e55434e79b83a782a94e2d0fd63506d329520d9659ac06b456374b93f",
+      "output": "pseudocode/filesystems/spsdk/lib/libxosal.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 304,
+        "decompiled": 304,
+        "failed": 0,
+        "truncated": 95
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libxrpc.so",
+      "sha256": "b751fd79e429948c38fd4ace41d4c20ac5d059c7b8355057141530b27c398837",
+      "output": "pseudocode/filesystems/spsdk/lib/libxrpc.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 206,
+        "decompiled": 206,
+        "failed": 0,
+        "truncated": 50
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libz.so.1.2.11",
+      "sha256": "04e9e57f714a87aedfa4b6f99e3d1d2d44dfb2bf503caeb134fe5c113dbf65ed",
+      "output": "pseudocode/filesystems/spsdk/lib/libz.so.1.2.11.c",
+      "status": "reused",
+      "counts": {
+        "functions": 188,
+        "decompiled": 188,
+        "failed": 0,
+        "truncated": 20
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/libz.so.1.2.8",
+      "sha256": "6dfac197282a4c4e7f4e2d51d52da9b810b1041aa5328984b03d54cde833b9b0",
+      "output": "pseudocode/filesystems/spsdk/lib/libz.so.1.2.8.c",
+      "status": "reused",
+      "counts": {
+        "functions": 190,
+        "decompiled": 190,
+        "failed": 0,
+        "truncated": 20
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/ts/dejitter.so",
+      "sha256": "7b83f095277db0d6c3f3919c0911a2572c8b930682c54dc2b106dbd83a12a6d0",
+      "output": "pseudocode/filesystems/spsdk/lib/ts/dejitter.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 26,
+        "decompiled": 26,
+        "failed": 0,
+        "truncated": 10
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/ts/input.so",
+      "sha256": "69ff7f517aafcb829ea90d7a43c211783127376eaaee62cc9b86c1678de541bf",
+      "output": "pseudocode/filesystems/spsdk/lib/ts/input.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 39,
+        "decompiled": 39,
+        "failed": 0,
+        "truncated": 15
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/ts/linear.so",
+      "sha256": "029cd155f148adf8a9f7cfd9da8f6450ba64384e7dc5ad0b083472cd84d08891",
+      "output": "pseudocode/filesystems/spsdk/lib/ts/linear.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 43,
+        "decompiled": 43,
+        "failed": 0,
+        "truncated": 17
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/ts/pthres.so",
+      "sha256": "431eaa8a776da43de3ab8526ebb10bf8391fb4a8c8a0e439e42bc00ebba02bf0",
+      "output": "pseudocode/filesystems/spsdk/lib/ts/pthres.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 31,
+        "decompiled": 31,
+        "failed": 0,
+        "truncated": 11
+      }
+    },
+    {
+      "path": "filesystems/spsdk/lib/ts/variance.so",
+      "sha256": "b3b6674508162ce5d56c8c0422b811fccd3c088c93ac887d888e8f8507006a8c",
+      "output": "pseudocode/filesystems/spsdk/lib/ts/variance.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 30,
+        "decompiled": 30,
+        "failed": 0,
+        "truncated": 12
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/lib/libQt5Concurrent.so.5.3.2",
+      "sha256": "74a0d9d9514dca48cc74730b2917a59292873251856f27e08bd0dba648fdaae9",
+      "output": "pseudocode/filesystems/spsdk/qt/lib/libQt5Concurrent.so.5.3.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 124,
+        "decompiled": 124,
+        "failed": 0,
+        "truncated": 42
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/lib/libQt5Core.so.5.3.2",
+      "sha256": "2f1666e5647a963671b5da064ec6ed0635bbb4ca2fd4cea6d180fb91eae6f6ba",
+      "output": "pseudocode/filesystems/spsdk/qt/lib/libQt5Core.so.5.3.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 10564,
+        "decompiled": 10564,
+        "failed": 0,
+        "truncated": 250
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/lib/libQt5DBus.so.5.3.2",
+      "sha256": "d024c878345d837a27cf13e491641c6614b5997a7e880af1f8b7d6f4f13b713c",
+      "output": "pseudocode/filesystems/spsdk/qt/lib/libQt5DBus.so.5.3.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 2114,
+        "decompiled": 2114,
+        "failed": 0,
+        "truncated": 400
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/lib/libQt5Gui.so.5.3.2",
+      "sha256": "b8c94e0b1bc16be0cc85227ec0c5a9f837c2cfd09a9ecdf90cf0ed64f2a140bf",
+      "output": "pseudocode/filesystems/spsdk/qt/lib/libQt5Gui.so.5.3.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 11134,
+        "decompiled": 11132,
+        "failed": 2,
+        "truncated": 725
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/lib/libQt5PrintSupport.so.5.3.2",
+      "sha256": "8b80278e125fe55a131c59ae5f82d198c23675734f25ae0ff5f3856da28320d7",
+      "output": "pseudocode/filesystems/spsdk/qt/lib/libQt5PrintSupport.so.5.3.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 82,
+        "decompiled": 82,
+        "failed": 0,
+        "truncated": 35
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/lib/libQt5Sql.so.5.3.2",
+      "sha256": "11d9088a8e7652ec5ad7c4982aca771ca609eea31f609b1d05dbe0df589de69f",
+      "output": "pseudocode/filesystems/spsdk/qt/lib/libQt5Sql.so.5.3.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1202,
+        "decompiled": 1202,
+        "failed": 0,
+        "truncated": 188
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/lib/libQt5Widgets.so.5.3.2",
+      "sha256": "ed68d961c125e2e2c631db82f1598736919961305dedd2c9a1bacb199f992f7f",
+      "output": "pseudocode/filesystems/spsdk/qt/lib/libQt5Widgets.so.5.3.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 16968,
+        "decompiled": 16968,
+        "failed": 0,
+        "truncated": 1839
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/lib/libQt5Xml.so.5.3.2",
+      "sha256": "6ff639559cc988091f2b7d9d39cef60a1b6fa6ae82afadbfb22ed2a16cf114d2",
+      "output": "pseudocode/filesystems/spsdk/qt/lib/libQt5Xml.so.5.3.2.c",
+      "status": "reused",
+      "counts": {
+        "functions": 1056,
+        "decompiled": 1056,
+        "failed": 0,
+        "truncated": 111
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/lib/libfunnyutil.so.1.0.0",
+      "sha256": "2741114bd02c548a3dd4c93a5330e4c17ef6eda6e951e49333362ead988f8682",
+      "output": "pseudocode/filesystems/spsdk/qt/lib/libfunnyutil.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 577,
+        "decompiled": 577,
+        "failed": 0,
+        "truncated": 127
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/accessible/libqtaccessiblewidgets.so",
+      "sha256": "5c5b8521cf7106357144f53b42318a71004cc6c3834c2819ce180ae123589190",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/accessible/libqtaccessiblewidgets.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 902,
+        "decompiled": 902,
+        "failed": 0,
+        "truncated": 337
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/audio/libqtaudio_magicsound.so.1.0.0",
+      "sha256": "592eee3438ee9631a0d9ee4decba13e87198e3657a62470d5c47fcad360acf66",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/audio/libqtaudio_magicsound.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 503,
+        "decompiled": 503,
+        "failed": 0,
+        "truncated": 139
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/bearer/libqconnmanbearer.so",
+      "sha256": "9412f73563b583b5825fc4173be094a4bee48faff4e814b24ee9090448592574",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/bearer/libqconnmanbearer.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 12,
+        "decompiled": 12,
+        "failed": 0,
+        "truncated": 4
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/bearer/libqgenericbearer.so",
+      "sha256": "ea2c52f86fab77159a39c01385b2cf592beaf5163311b526cf6115340dd58761",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/bearer/libqgenericbearer.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 12,
+        "decompiled": 12,
+        "failed": 0,
+        "truncated": 4
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/bearer/libqnmbearer.so",
+      "sha256": "9bcd68538e21be8454dce7d7457b78abb11536596619114e7d4e6631887eab77",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/bearer/libqnmbearer.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 328,
+        "decompiled": 328,
+        "failed": 0,
+        "truncated": 99
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/generic/libqevdevkeyboardplugin.so",
+      "sha256": "58030cce5503124117bff5b7bdea1707bc7c4dcf061dd7a8bf871de804147c41",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/generic/libqevdevkeyboardplugin.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 235,
+        "decompiled": 235,
+        "failed": 0,
+        "truncated": 92
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/generic/libqevdevmouseplugin.so",
+      "sha256": "2343c311c5c93239c12608958458f1ecb102f0ee5d370c94fe214a60fc1be9f4",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/generic/libqevdevmouseplugin.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 210,
+        "decompiled": 210,
+        "failed": 0,
+        "truncated": 80
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/generic/libqevdevtabletplugin.so",
+      "sha256": "d93a1965655dff8b5775e641869089629fa86c37030fd7ba1721548fd1451b92",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/generic/libqevdevtabletplugin.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 193,
+        "decompiled": 193,
+        "failed": 0,
+        "truncated": 80
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/generic/libqevdevtouchplugin.so",
+      "sha256": "2ed7502c83d76a004d4226ae7af0e91e98906640bfb91cf4bd07872adf9670c0",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/generic/libqevdevtouchplugin.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 273,
+        "decompiled": 273,
+        "failed": 0,
+        "truncated": 106
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/imageformats/libqgif.so",
+      "sha256": "edf27f88e021fde4fa9f7caa1253ca00aba8dc94348ffc515b8ab5bcb33af49a",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/imageformats/libqgif.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 169,
+        "decompiled": 169,
+        "failed": 0,
+        "truncated": 73
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/imageformats/libqico.so",
+      "sha256": "49d42868bd01d2ceb87278c4fd579cc15b2c4dd8add3af7997ed628e0585d521",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/imageformats/libqico.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 191,
+        "decompiled": 191,
+        "failed": 0,
+        "truncated": 82
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/imageformats/libqjpeg.so",
+      "sha256": "48da0adb70dad696b70d90763f09a83fa6389139eddcc14b6175069230fee0c6",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/imageformats/libqjpeg.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 300,
+        "decompiled": 300,
+        "failed": 0,
+        "truncated": 138
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/mediaservice/libprettymediaplayer.so.1.0.0",
+      "sha256": "df7669cd75e3d2037281db507cbca8d3fa2cb28f2d22e94ca7ff9f79b796ca8a",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/mediaservice/libprettymediaplayer.so.1.0.0.c",
+      "status": "reused",
+      "counts": {
+        "functions": 430,
+        "decompiled": 430,
+        "failed": 0,
+        "truncated": 137
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/mediaservice/libqtmedia_audioengine.so",
+      "sha256": "b78fee10b2e99e3f7e155697c09f9c5d210dfe6b848a22cb85f1718ca0428d41",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/mediaservice/libqtmedia_audioengine.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 441,
+        "decompiled": 441,
+        "failed": 0,
+        "truncated": 191
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/platforminputcontexts/libibusplatforminputcontextplugin.so",
+      "sha256": "0e588b3e75a70f03b55c9dcff7fc72dc1ecc457c017ee881729db24633ed87f7",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/platforminputcontexts/libibusplatforminputcontextplugin.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 409,
+        "decompiled": 409,
+        "failed": 0,
+        "truncated": 150
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/platforms/libqdirectfb.so",
+      "sha256": "656930b3d75bfbea5d4fd8dee729fa605a6c0f81345fb5fdcd23182f957c06cc",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/platforms/libqdirectfb.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 897,
+        "decompiled": 897,
+        "failed": 0,
+        "truncated": 385
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/platforms/libqlinuxfb.so",
+      "sha256": "046f2a62b042972dd59ae237bdccb365add9342d46c9d7be507994598754b913",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/platforms/libqlinuxfb.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 925,
+        "decompiled": 925,
+        "failed": 0,
+        "truncated": 384
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/platforms/libqminimal.so",
+      "sha256": "2462f9fd8bc27154b40bc71de0579f622e533cedcc9800363462dfe5eed0c9bd",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/platforms/libqminimal.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 220,
+        "decompiled": 220,
+        "failed": 0,
+        "truncated": 130
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/platforms/libqoffscreen.so",
+      "sha256": "53a130a6cafe4657dbb056b5dc8c875208581fbbada54a80bff213082de7a1be",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/platforms/libqoffscreen.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 780,
+        "decompiled": 780,
+        "failed": 0,
+        "truncated": 336
+      }
+    },
+    {
+      "path": "filesystems/spsdk/qt/plugins/playlistformats/libqtmultimedia_m3u.so",
+      "sha256": "8a50a8bafa10046a7b632e5f414d3275d303393b1684b4f0253e051cde249254",
+      "output": "pseudocode/filesystems/spsdk/qt/plugins/playlistformats/libqtmultimedia_m3u.so.c",
+      "status": "reused",
+      "counts": {
+        "functions": 150,
+        "decompiled": 150,
+        "failed": 0,
+        "truncated": 67
+      }
+    }
+  ],
+  "firmware": {
+    "U-Boot": {
+      "source": "partitions/uboot2.uimg",
+      "sha256": "eebdc6fb8fc3efaf980f28eb95a00175be8940b455568a9610b2faaa9648aba9",
+      "analysis_base": "0x00f00040",
+      "output": "pseudocode/firmware/uboot2.c",
+      "counts": {
+        "functions": 1228,
+        "decompiled": 1227,
+        "failed": 1,
+        "truncated": 0
+      }
+    },
+    "eCos": {
+      "source": "partitions/ecos.uimg",
+      "sha256": "bc931dc3491e045f72e487ef6abc55ce9a76ad7b3bb715ad1b870361b2bf5163",
+      "analysis_base": "0x02d00040",
+      "output": "pseudocode/firmware/ecos.c",
+      "counts": {
+        "functions": 8038,
+        "decompiled": 8022,
+        "failed": 16,
+        "truncated": 32
+      }
+    },
+    "Linux": {
+      "source": "partitions/kernel.uimg",
+      "sha256": "17912508b3c43cfa2aee8283f3f261d1870c2c223ef56719b56c6f1d59fb298f",
+      "analysis_base": "0xc0408000",
+      "output": "pseudocode/firmware/linux-4.9.217.c",
+      "counts": {
+        "functions": 19259,
+        "decompiled": 19259,
+        "failed": 0,
+        "truncated": 126
+      }
+    },
+    "FLASH_DRIVER": {
+      "source": "partitions/FLASH_DRIVER.srec",
+      "sha256": "068f1673b2ec95bdbe68b937f0e4ba61f5791b9a0a437513b2c220ee561fda82",
+      "analysis_base": "0x2000f000",
+      "output": "pseudocode/firmware/FLASH_DRIVER.c",
+      "counts": {
+        "functions": 11,
+        "decompiled": 11,
+        "failed": 0,
+        "truncated": 0
+      }
+    },
+    "GD32_APP": {
+      "source": "partitions/GD32_APP.srec",
+      "sha256": "328078aa7bb317c7d224902df7af3ab0d3215e2fbbcddcd53121d6f7cad29411",
+      "analysis_base": "0x08010000",
+      "output": "pseudocode/firmware/GD32_APP.c",
+      "counts": {
+        "functions": 1474,
+        "decompiled": 1474,
+        "failed": 0,
+        "truncated": 0
+      }
+    }
+  },
+  "shared_components": "../summary.json"
+}

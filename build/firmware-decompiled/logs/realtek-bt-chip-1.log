@@ -1,0 +1,114 @@
+2026-12-03 23:42:10 INFO  (LoggingInitialization) Using log config file: jar:file:/vol1/1000/tools/rea/ghidra-12.2/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-03 23:42:10 INFO  (LoggingInitialization) Using log file: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/logs/realtek-bt-chip-1.log  
+2026-12-03 23:42:10 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-03 23:42:10 INFO  (Preferences) Loading user preferences: /vol2/wintsa/.config/wintsa-ghidra/ghidra_12.2_PUBLIC/preferences  
+2026-12-03 23:42:10 INFO  (ClassSearcher) Searching for classes...  
+2026-12-03 23:42:11 INFO  (ClassSearcher) Class search complete (1021 ms)  
+2026-12-03 23:42:11 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-03 23:42:12 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-03 23:42:12 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-03 23:42:12 INFO  (UnixSystemTrustKeyStoreUtil) Loaded 150 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt  
+2026-12-03 23:42:12 INFO  (DefaultTrustManagerFactory) Loaded 150 trusted CA certificates from the OS trust store.  
+2026-12-03 23:42:12 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-12-03 23:42:13 DEBUG (SleighLanguage) Took 151ms (55ms inside lock) to initialize language /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/MIPS/data/languages/mips32le.slaspec -> /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/MIPS/data/languages/mips32le.sla  
+2026-12-03 23:42:13 INFO  (AnalyzeHeadless) Headless startup complete (3255 ms)  
+2026-12-03 23:42:13 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-12-03 23:42:13 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Swift/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BytePatterns/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FunctionID/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/8051/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PyGhidra/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FileFormats/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/PIC/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/VersionTracking/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PDB/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Base/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/DATA/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Decompiler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/Atmel/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/JVM/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BSim/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts  
+2026-12-03 23:42:13 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-03 23:42:13 INFO  (HeadlessAnalyzer) Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-realtek/realtek-bt-chip-1/native  
+2026-12-03 23:42:13 INFO  (DefaultProject) Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-realtek/realtek-bt-chip-1/native  
+2026-12-03 23:42:13 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-03 23:42:13 INFO  (HeadlessAnalyzer)      project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-realtek/realtek-bt-chip-1/native  
+2026-12-03 23:42:13 INFO  (HeadlessAnalyzer) IMPORTING: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/realtek-bt-chip-1.IMEM.bin  
+2026-12-03 23:42:13 INFO  (ProgramLoader) Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x80111b60")  
+2026-12-03 23:42:13 INFO  (ProgramLoader) Using Loader: Raw Binary  
+2026-12-03 23:42:13 INFO  (ProgramLoader) Using Language/Compiler: MIPS:LE:32:16e:default  
+2026-12-03 23:42:13 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-12-03 23:42:14 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-03 23:42:14 INFO  (HeadlessAnalyzer) REPORT: Execute script: SeedRealtek.java '-'   
+2026-12-03 23:42:14 INFO  (HeadlessAnalyzer) SCRIPT: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/scripts/SeedRealtek.java  
+2026-12-03 23:42:14 ERROR (HeadlessAnalyzer) REPORT SCRIPT ERROR:  java.lang.NullPointerException: Cannot invoke "ghidra.program.model.mem.MemoryBlock.setName(String)" because "image" is null
+	at SeedRealtek.run(SeedRealtek.java:12)
+	at ghidra.app.script.GhidraScript.executeNormal(GhidraScript.java:460)
+	at ghidra.app.script.GhidraScript.doExecute(GhidraScript.java:314)
+	at ghidra.app.script.GhidraScript.execute(GhidraScript.java:290)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScript(HeadlessAnalyzer.java:597)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:949)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1024)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+ 
+2026-12-03 23:42:14 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/realtek-bt-chip-1.IMEM.bin  
+2026-12-03 23:42:14 DEBUG (FidAnalyzer) No FID Libraries apply for language MIPS:LE:32:16e  
+2026-12-03 23:42:14 INFO  (PackedDatabaseCache) Packed database cache: /vol2/wintsa/.cache/wintsa-ghidra/packed-db-cache  
+2026-12-03 23:42:14 DEBUG (PackedDatabaseCache) Using cached packed database: /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-12-03 23:42:14 DEBUG (SleighLanguage) Took 331ms (168ms inside lock) to initialize language /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/x86/data/languages/x86.slaspec -> /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/x86/data/languages/x86.sla  
+2026-12-03 23:42:15 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-12-03 23:42:22 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.302 secs
+    Apply Data Archives                        0.891 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Address Tables                      0.105 secs
+    Create Address Tables - One Time           0.030 secs
+    Create Function                            0.025 secs
+    Data Reference                             0.047 secs
+    Decompiler Switch Analysis                 5.794 secs
+    Demangler GNU                              0.001 secs
+    Disassemble Entry Points                   0.000 secs
+    Embedded Media                             0.010 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.016 secs
+    Function Start Search                      0.020 secs
+    MIPS Constant Reference Analyzer           0.297 secs
+    MIPS Symbol                                0.002 secs
+    MIPS UnAlligned Instruction Fix            0.009 secs
+    Non-Returning Functions - Discovered       0.000 secs
+    Reference                                  0.091 secs
+    Shared Return Calls                        0.012 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.049 secs
+    Subroutine References                      0.131 secs
+    Subroutine References - One Time           0.006 secs
+-----------------------------------------------------
+     Total Time   7 secs
+-----------------------------------------------------
+  
+2026-12-03 23:42:22 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/realtek-bt-chip-1.IMEM.bin  
+2026-12-03 23:42:22 INFO  (HeadlessAnalyzer) REPORT: Execute script: DumpProgramC.java '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code' '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/results/realtek'   
+2026-12-03 23:42:22 INFO  (HeadlessAnalyzer) SCRIPT: /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts/DumpProgramC.java  
+2026-12-03 23:42:22 INFO  (GhidraScript) DumpProgramC.java> DECOMPILED realtek-bt-chip-1.IMEM.bin functions=19 ok=19 failed=0  
+2026-12-03 23:42:22 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/realtek-bt-chip-1.IMEM.bin  
+2026-12-03 23:42:22 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/realtek-bt-chip-1.IMEM.bin  
+2026-12-03 23:42:22 INFO  (LocalFileSystem) /realtek-bt-chip-1.IMEM.bin: file created (wintsa)  
+2026-12-03 23:42:22 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /realtek-bt-chip-1.IMEM.bin (native:/realtek-bt-chip-1.IMEM.bin)  
+2026-12-03 23:42:22 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

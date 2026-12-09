@@ -1,0 +1,6 @@
+source=../../../work/realtek-code/ccv_array_mp_8733b_fw_nic.IMEM.bin
+program=ccv_array_mp_8733b_fw_nic.IMEM.bin
+language=MIPS:LE:32:16e
+functions=550
+decompiled=536
+failed=14

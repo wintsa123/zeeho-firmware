@@ -1,0 +1,6 @@
+source=../../../work/stock-gd32_app.elf
+program=stock-gd32_app.elf
+language=ARM:LE:32:v8
+functions=1474
+decompiled=1474
+failed=0

@@ -1,0 +1,6 @@
+source=../../../work/stock-uboot.elf
+program=stock-uboot.elf
+language=ARM:LE:32:v8
+functions=1228
+decompiled=1227
+failed=1

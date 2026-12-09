@@ -1,0 +1,6 @@
+source=../../../work/kernel-arm-thumb.elf
+program=kernel-arm-thumb.elf
+language=ARM:LE:32:v8
+functions=19259
+decompiled=19259
+failed=0

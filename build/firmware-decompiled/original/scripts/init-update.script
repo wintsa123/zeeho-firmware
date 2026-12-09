@@ -1,0 +1,28 @@
+if test "$isp_if" = usb ; then
+    echo ISP file from USB storage
+elif test "$isp_if" = mmc ; then
+    echo ISP file from SD Card
+elif test "$isp_if" = nvm ; then
+    echo ISP file from NVM
+else
+    echo set to USB device 0 and use memory area start from 0x1000000
+    setenv isp_if usb
+    setenv isp_dev 0
+    setenv isp_ram_addr 0x1000000
+    $isp_if start
+fi
+
+fatinfo $isp_if $isp_dev
+fatls   $isp_if $isp_dev /
+
+setenv isp_size_total 0x7a0d000
+ispsp progress 0x00 0x00
+
+echo Load main update script and run it ...
+setexpr isp_update_file_offset $isp_image_header_offset + 0x7a11000 && setenv isp_update_file_offset 0x${isp_update_file_offset}
+fatload $isp_if $isp_dev $isp_ram_addr $isp_update_file_name 0x17c00 $isp_update_file_offset
+setenv FLASH_DRIVER 0x1000
+setenv GD32_APP 0xe5c00
+setenv FLASH_DRIVER_RAW_DATA 0x5b8
+setenv GD32_APP_RAW_DATA 0x4c940
+md.b $isp_ram_addr 0x0080 && source $isp_ram_addr

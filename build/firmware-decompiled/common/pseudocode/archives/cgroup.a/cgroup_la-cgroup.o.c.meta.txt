@@ -1,0 +1,6 @@
+source=../../../../work/aux-input/archives/cgroup.a/cgroup_la-cgroup.o
+program=cgroup_la-cgroup.o
+language=ARM:LE:32:v8
+functions=6
+decompiled=6
+failed=0

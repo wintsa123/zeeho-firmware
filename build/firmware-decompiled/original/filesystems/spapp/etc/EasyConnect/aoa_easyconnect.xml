@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<property>
+	<AoaFeature>
+		<ManuFacturer value="Sunplus, Inc."/>
+		<Model value="EasyConnect"/>
+		<Description value="EasyConnect"/>
+		<Version value="1.0"/>
+		<Serial value="0000000012345678"/>
+		<Mode value="1"/>
+		<Name value="aoa-econnect%d"/>
+		<PPS value="0"/>
+	</AoaFeature>
+</property>

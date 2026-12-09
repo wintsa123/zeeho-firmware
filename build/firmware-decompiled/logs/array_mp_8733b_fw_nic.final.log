@@ -1,0 +1,163 @@
+2026-12-03 23:46:42 INFO  (LoggingInitialization) Using log config file: jar:file:/vol1/1000/tools/rea/ghidra-12.2/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-03 23:46:42 INFO  (LoggingInitialization) Using log file: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/logs/array_mp_8733b_fw_nic.final.log  
+2026-12-03 23:46:42 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-03 23:46:42 INFO  (Preferences) Loading user preferences: /vol2/wintsa/.config/wintsa-ghidra/ghidra_12.2_PUBLIC/preferences  
+2026-12-03 23:46:42 INFO  (ClassSearcher) Searching for classes...  
+2026-12-03 23:46:43 INFO  (ClassSearcher) Class search complete (910 ms)  
+2026-12-03 23:46:43 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-03 23:46:43 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-03 23:46:43 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-03 23:46:44 INFO  (UnixSystemTrustKeyStoreUtil) Loaded 150 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt  
+2026-12-03 23:46:44 INFO  (DefaultTrustManagerFactory) Loaded 150 trusted CA certificates from the OS trust store.  
+2026-12-03 23:46:44 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-12-03 23:46:44 DEBUG (SleighLanguage) Took 261ms (60ms inside lock) to initialize language /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/MIPS/data/languages/mips32le.slaspec -> /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/MIPS/data/languages/mips32le.sla  
+2026-12-03 23:46:45 INFO  (AnalyzeHeadless) Headless startup complete (2812 ms)  
+2026-12-03 23:46:45 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-12-03 23:46:45 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Swift/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BytePatterns/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FunctionID/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/8051/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PyGhidra/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FileFormats/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/PIC/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/VersionTracking/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PDB/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Base/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/DATA/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Decompiler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/Atmel/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/JVM/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BSim/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts  
+2026-12-03 23:46:45 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-03 23:46:45 INFO  (HeadlessAnalyzer) Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-realtek-final/array_mp_8733b_fw_nic/native  
+2026-12-03 23:46:45 INFO  (DefaultProject) Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-realtek-final/array_mp_8733b_fw_nic/native  
+2026-12-03 23:46:45 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-03 23:46:45 INFO  (HeadlessAnalyzer)      project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-realtek-final/array_mp_8733b_fw_nic/native  
+2026-12-03 23:46:45 INFO  (HeadlessAnalyzer) IMPORTING: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8733b_fw_nic.IMEM.bin  
+2026-12-03 23:46:45 INFO  (ProgramLoader) Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x80040000")  
+2026-12-03 23:46:45 INFO  (ProgramLoader) Using Loader: Raw Binary  
+2026-12-03 23:46:45 INFO  (ProgramLoader) Using Language/Compiler: MIPS:LE:32:16e:default  
+2026-12-03 23:46:45 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-12-03 23:46:45 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-03 23:46:46 INFO  (HeadlessAnalyzer) REPORT: Execute script: SeedRealtek.java 'DMEM;0x80200000;/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8733b_fw_nic.DMEM.bin;0' '0x80040000'   
+2026-12-03 23:46:46 INFO  (HeadlessAnalyzer) SCRIPT: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/scripts/SeedRealtek.java  
+2026-12-03 23:46:48 INFO  (GhidraScript) SeedRealtek.java> Seeded 372 MIPS16 entries  
+2026-12-03 23:46:48 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8733b_fw_nic.IMEM.bin  
+2026-12-03 23:46:48 WARN  (SimpleBlockModel) WARNING: Invalid delay slot instruction found at 8004102c  
+2026-12-03 23:46:48 WARN  (SimpleBlockModel) WARNING: Invalid delay slot instruction found at 8004102c  
+2026-12-03 23:46:48 WARN  (SimpleBlockModel) WARNING: Invalid delay slot instruction found at 8004731c  
+2026-12-03 23:46:48 WARN  (SimpleBlockModel) WARNING: Invalid delay slot instruction found at 8004731c  
+2026-12-03 23:46:48 WARN  (SimpleBlockModel) WARNING: Invalid delay slot instruction found at 8004102c  
+2026-12-03 23:46:48 WARN  (SimpleBlockModel) WARNING: Invalid delay slot instruction found at 8004102c  
+2026-12-03 23:46:48 WARN  (SimpleBlockModel) WARNING: Invalid delay slot instruction found at 8004731c  
+2026-12-03 23:46:48 WARN  (SimpleBlockModel) WARNING: Invalid delay slot instruction found at 8004731c  
+2026-12-03 23:46:49 WARN  (DecompileCallback) Decompiling 8004b2bc: Unable to read bytes at ram:00000550  
+2026-12-03 23:46:49 WARN  (DecompileCallback) Decompiling 80044934, pcode error at 80044b16: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:49 WARN  (DecompileCallback) Decompiling 800429e0, pcode error at 80042a26: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:49 WARN  (DecompileCallback) Decompiling 8005704c, pcode error at 800573d6: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:50 WARN  (DecompileCallback) Decompiling 80057cb0, pcode error at 80057cf2: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:50 WARN  (DecompileCallback) Decompiling 8004cc30, pcode error at 8004ccfc: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:50 WARN  (DecompileCallback) Decompiling 80057884, pcode error at 800578b8: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:50 WARN  (DecompileCallback) Decompiling 80059ae8, pcode error at 80059b58: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:50 WARN  (DecompileCallback) Decompiling 80050850, pcode error at 800508b6: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:50 WARN  (DecompileCallback) Decompiling 80050850, pcode error at 80050952: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:50 WARN  (DecompileCallback) Decompiling 80047e30: Unable to read bytes at ram:00040000  
+2026-12-03 23:46:50 WARN  (DecompileCallback) Decompiling 80058e18, pcode error at 80058f28: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:50 WARN  (DecompileCallback) Decompiling 8004902c, pcode error at 8004904e: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:50 WARN  (DecompileCallback) Decompiling 80049654, pcode error at 80049684: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:51 DEBUG (FidAnalyzer) No FID Libraries apply for language MIPS:LE:32:16e  
+2026-12-03 23:46:51 INFO  (PackedDatabaseCache) Packed database cache: /vol2/wintsa/.cache/wintsa-ghidra/packed-db-cache  
+2026-12-03 23:46:51 DEBUG (PackedDatabaseCache) Using cached packed database: /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-12-03 23:46:51 DEBUG (SleighLanguage) Took 206ms (93ms inside lock) to initialize language /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/x86/data/languages/x86.slaspec -> /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/x86/data/languages/x86.sla  
+2026-12-03 23:46:52 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-12-03 23:46:53 INFO  (FormatStringAnalyzer) No functions detected that make variadic function calls with format strings containing format specifiers  
+2026-12-03 23:46:53 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.229 secs
+    Apply Data Archives                        0.426 secs
+    Call Convention ID                         0.005 secs
+    Call-Fixup Installer                       0.005 secs
+    Create Address Tables                      0.031 secs
+    Create Address Tables - One Time           0.026 secs
+    Create Function                            0.047 secs
+    Data Reference                             0.013 secs
+    Decompiler Switch Analysis                 2.535 secs
+    Demangler GNU                              0.003 secs
+    Disassemble Entry Points                   0.006 secs
+    Embedded Media                             0.011 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.015 secs
+    Function Start Search                      0.019 secs
+    MIPS Constant Reference Analyzer           0.760 secs
+    MIPS Symbol                                0.012 secs
+    MIPS UnAlligned Instruction Fix            0.063 secs
+    Non-Returning Functions - Discovered       0.057 secs
+    Reference                                  0.122 secs
+    Shared Return Calls                        0.042 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.934 secs
+    Subroutine References                      0.055 secs
+    Variadic Function Signature Override       0.037 secs
+-----------------------------------------------------
+     Total Time   5 secs
+-----------------------------------------------------
+  
+2026-12-03 23:46:53 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8733b_fw_nic.IMEM.bin  
+2026-12-03 23:46:53 INFO  (HeadlessAnalyzer) REPORT: Execute script: DumpProgramC.java '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code' '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/results/realtek-final'   
+2026-12-03 23:46:53 INFO  (HeadlessAnalyzer) SCRIPT: /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts/DumpProgramC.java  
+2026-12-03 23:46:54 WARN  (DecompileCallback) Decompiling 80040000, pcode error at 8004000e: Unable to resolve constructor at 8004000e  
+2026-12-03 23:46:54 WARN  (DecompileCallback) Decompiling 800400c8, pcode error at 800400de: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:54 WARN  (DecompileCallback) Decompiling 800429e0, pcode error at 80042a26: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:54 WARN  (DecompileCallback) Decompiling 8004360c, pcode error at 800436be: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:54 WARN  (DecompileCallback) Decompiling 80043d0c, pcode error at 80043d3a: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:54 WARN  (DecompileCallback) Decompiling 80044934, pcode error at 80044b16: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:54 ERROR (SleighInstructionPrototype) Pcode error at 80044c6e: Block does not contain cross-build instruction: 80044c6e -> 80044c72  
+2026-12-03 23:46:54 WARN  (DecompileCallback) Decompiling 80044c08, pcode error at 80044cf2: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:54 WARN  (DecompileCallback) Decompiling 80045158, pcode error at 80045196: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 80045ba0, pcode error at 80045bca: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 80047340, pcode error at 800474b2: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 80047e30: Unable to read bytes at ram:00040000  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 80048488, pcode error at 800484aa: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004902c, pcode error at 8004904e: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 80049654, pcode error at 80049684: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 800497cc, pcode error at 8004982a: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 80049f08, pcode error at 80049fca: Unable to resolve constructor at 80049fca  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004b2bc: Unable to read bytes at ram:00000550  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004b464, pcode error at 8004b4a4: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004b524, pcode error at 8004b558: Unable to resolve constructor at 8004b558  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004b524, pcode error at 8004b704: Unable to resolve constructor at 8004b704  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004c7c4, pcode error at 8004c7d4: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004cb94, pcode error at 8004cc12: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004cc30, pcode error at 8004ccfc: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004cd6c, pcode error at 8004cdfa: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004ce00, pcode error at 8004ce20: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:55 WARN  (DecompileCallback) Decompiling 8004ce48, pcode error at 8004ce5e: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:56 WARN  (DecompileCallback) Decompiling 8004e0a0, pcode error at 8004e0d8: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:56 WARN  (DecompileCallback) Decompiling 8004fcb0, pcode error at 8004fcf6: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:56 WARN  (DecompileCallback) Decompiling 80050850, pcode error at 800508b6: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:56 WARN  (DecompileCallback) Decompiling 80050850, pcode error at 80050952: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 WARN  (DecompileCallback) Decompiling 800564bc, pcode error at 80056522: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 WARN  (DecompileCallback) Decompiling 80057028, pcode error at 80057040: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 WARN  (DecompileCallback) Decompiling 8005704c, pcode error at 800573d6: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 WARN  (DecompileCallback) Decompiling 80057884, pcode error at 800578b8: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 WARN  (DecompileCallback) Decompiling 80057cb0, pcode error at 80057cf2: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 WARN  (DecompileCallback) Decompiling 800584b0, pcode error at 80058682: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 WARN  (DecompileCallback) Decompiling 80058e18, pcode error at 80058f28: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 WARN  (DecompileCallback) Decompiling 80059304, pcode error at 80059322: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 WARN  (DecompileCallback) Decompiling 800598c8, pcode error at 800598da: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 WARN  (DecompileCallback) Decompiling 80059ae8, pcode error at 80059b58: Nested delay slotted instruction not permitted  
+2026-12-03 23:46:57 INFO  (GhidraScript) DumpProgramC.java> DECOMPILED array_mp_8733b_fw_nic.IMEM.bin functions=550 ok=536 failed=14  
+2026-12-03 23:46:57 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8733b_fw_nic.IMEM.bin  
+2026-12-03 23:46:57 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8733b_fw_nic.IMEM.bin  
+2026-12-03 23:46:57 INFO  (LocalFileSystem) /array_mp_8733b_fw_nic.IMEM.bin: file created (wintsa)  
+2026-12-03 23:46:57 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /array_mp_8733b_fw_nic.IMEM.bin (native:/array_mp_8733b_fw_nic.IMEM.bin)  
+2026-12-03 23:46:57 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

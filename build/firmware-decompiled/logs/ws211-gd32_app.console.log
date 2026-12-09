@@ -1,0 +1,110 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/vol1/1000/tools/rea/ghidra-12.2/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/logs/ws211-gd32_app.log (LoggingInitialization)  
+INFO  Loading user preferences: /vol2/wintsa/.config/wintsa-ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (691 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 150 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 150 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1948 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Swift/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BytePatterns/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FunctionID/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PDB/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Base/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/DATA/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Decompiler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/8051/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/Atmel/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/JVM/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PyGhidra/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FileFormats/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BSim/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/PIC/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/VersionTracking/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-ws211-gd32_app/native (HeadlessAnalyzer)  
+INFO  Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-ws211-gd32_app/native (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-ws211-gd32_app/native (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ws211-gd32_app.elf (HeadlessAnalyzer)  
+INFO  Using Loader: Executable and Linking Format (ELF) (ProgramLoader)  
+INFO  Using Language/Compiler: ARM:LE:32:v8:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ws211-gd32_app.elf?MD5=215c495923930dc4e1a20519843b17bf...
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ws211-gd32_app.elf (HeadlessAnalyzer)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /vol2/wintsa/.cache/wintsa-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer            2.276 secs
+    ARM Symbol                                 0.002 secs
+    ASCII Strings                              0.479 secs
+    Apply Data Archives                        0.798 secs
+    Call Convention ID                         0.020 secs
+    Call-Fixup Installer                       0.029 secs
+    Create Address Tables                      0.068 secs
+    Create Address Tables - One Time           0.687 secs
+    Create Function                            0.353 secs
+    DWARF                                      0.002 secs
+    Data Reference                             0.405 secs
+    Decompiler Switch Analysis                10.336 secs
+    Demangler GNU                              0.028 secs
+    Disassemble                                2.034 secs
+    Disassemble Entry Points                   1.322 secs
+    Embedded Media                             0.009 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.042 secs
+    Function Start Pre Search                  0.016 secs
+    Function Start Search                      0.171 secs
+    Function Start Search After Code           0.196 secs
+    Function Start Search After Data           0.147 secs
+    Function Start Search delayed - One Time   0.062 secs
+    Non-Returning Functions - Discovered       0.095 secs
+    Non-Returning Functions - Known            0.001 secs
+    Reference                                  1.055 secs
+    Shared Return Calls                        0.069 secs
+    Source Language Support                    0.001 secs
+    Stack                                      1.114 secs
+    Subroutine References                      0.666 secs
+    Subroutine References - One Time           0.000 secs
+    Variadic Function Signature Override       0.087 secs
+-----------------------------------------------------
+     Total Time   22 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ws211-gd32_app.elf (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpProgramC.java '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work' '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts/DumpProgramC.java (HeadlessAnalyzer)  
+INFO  DumpProgramC.java> DECOMPILED ws211-gd32_app.elf functions=1479 ok=1479 failed=0 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ws211-gd32_app.elf (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ws211-gd32_app.elf (HeadlessAnalyzer)  
+INFO  /ws211-gd32_app.elf: file created (wintsa) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /ws211-gd32_app.elf (native:/ws211-gd32_app.elf) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

@@ -1,0 +1,113 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/vol1/1000/tools/rea/ghidra-12.2/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/logs/array_mp_8821c_fw_spic.log (LoggingInitialization)  
+INFO  Loading user preferences: /vol2/wintsa/.config/wintsa-ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1187 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 150 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 150 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3506 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 96 extension points (47 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Swift/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BytePatterns/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FunctionID/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/8051/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PyGhidra/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FileFormats/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/PIC/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/VersionTracking/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PDB/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Base/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/DATA/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Decompiler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/Atmel/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/JVM/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BSim/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-realtek/array_mp_8821c_fw_spic/native (HeadlessAnalyzer)  
+INFO  Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-realtek/array_mp_8821c_fw_spic/native (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-realtek/array_mp_8821c_fw_spic/native (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8821c_fw_spic.IMEM.bin (HeadlessAnalyzer)  
+INFO  Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x80100000") (ProgramLoader)  
+INFO  Using Loader: Raw Binary (ProgramLoader)  
+INFO  Using Language/Compiler: MIPS:LE:32:16e:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: SeedRealtek.java 'DMEM;0x80200000;/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8821c_fw_spic.DMEM.bin;0,EMEM;0x80030000;/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8821c_fw_spic.EMEM.bin;1'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/scripts/SeedRealtek.java (HeadlessAnalyzer)  
+ERROR REPORT SCRIPT ERROR:  (HeadlessAnalyzer) java.lang.NullPointerException: Cannot invoke "ghidra.program.model.mem.MemoryBlock.setName(String)" because "image" is null
+	at SeedRealtek.run(SeedRealtek.java:12)
+	at ghidra.app.script.GhidraScript.executeNormal(GhidraScript.java:460)
+	at ghidra.app.script.GhidraScript.doExecute(GhidraScript.java:314)
+	at ghidra.app.script.GhidraScript.execute(GhidraScript.java:290)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScript(HeadlessAnalyzer.java:597)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:949)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1024)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+ 
+INFO  ANALYZING all memory and code: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8821c_fw_spic.IMEM.bin (HeadlessAnalyzer)  
+INFO  Packed database cache: /vol2/wintsa/.cache/wintsa-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.216 secs
+    Apply Data Archives                        0.599 secs
+    Create Address Tables                      0.098 secs
+    Create Address Tables - One Time           0.002 secs
+    Create Function                            0.000 secs
+    Data Reference                             0.016 secs
+    Decompiler Switch Analysis                 0.687 secs
+    Demangler GNU                              0.000 secs
+    Disassemble Entry Points                   0.001 secs
+    Embedded Media                             0.010 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.023 secs
+    Function Start Search                      0.062 secs
+    MIPS Constant Reference Analyzer           0.034 secs
+    MIPS Symbol                                0.002 secs
+    MIPS UnAlligned Instruction Fix            0.001 secs
+    Non-Returning Functions - Discovered       0.000 secs
+    Reference                                  0.021 secs
+    Shared Return Calls                        0.002 secs
+    Source Language Support                    0.001 secs
+    Subroutine References                      0.029 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8821c_fw_spic.IMEM.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpProgramC.java '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code' '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/results/realtek'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts/DumpProgramC.java (HeadlessAnalyzer)  
+INFO  DumpProgramC.java> DECOMPILED array_mp_8821c_fw_spic.IMEM.bin functions=0 ok=0 failed=0 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8821c_fw_spic.IMEM.bin (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/realtek-code/array_mp_8821c_fw_spic.IMEM.bin (HeadlessAnalyzer)  
+INFO  /array_mp_8821c_fw_spic.IMEM.bin: file created (wintsa) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /array_mp_8821c_fw_spic.IMEM.bin (native:/array_mp_8821c_fw_spic.IMEM.bin) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

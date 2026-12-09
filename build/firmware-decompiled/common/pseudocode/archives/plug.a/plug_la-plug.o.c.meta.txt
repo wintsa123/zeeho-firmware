@@ -1,0 +1,6 @@
+source=../../../../work/aux-input/archives/plug.a/plug_la-plug.o
+program=plug_la-plug.o
+language=ARM:LE:32:v8
+functions=8
+decompiled=8
+failed=0

@@ -1,0 +1,221 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/vol2/wintsa/sdk/openjdk17/usr/lib/jvm/java-17-openjdk-amd64/lib/security/cacerts -Djavax.net.ssl.trustStoreType=pkcs12 -Djavax.net.ssl.trustStorePassword=changeit
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/vol1/1000/tools/rea/ghidra-12.2/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/logs/ecos.log (LoggingInitialization)  
+INFO  Loading user preferences: /vol2/wintsa/.config/wintsa-ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1106 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 150 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 150 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2662 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 224 extension points (115 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Swift/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BytePatterns/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FunctionID/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/8051/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PyGhidra/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FileFormats/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/PIC/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/VersionTracking/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PDB/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Base/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/DATA/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Decompiler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/Atmel/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/JVM/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BSim/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-ecos/native (HeadlessAnalyzer)  
+INFO  Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-ecos/native (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-ecos/native (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ecos.raw (HeadlessAnalyzer)  
+INFO  Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x02d00040") (ProgramLoader)  
+INFO  Using Loader: Raw Binary (ProgramLoader)  
+INFO  Using Language/Compiler: NDS32:LE:32:default:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: SeedEcos.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/scripts/SeedEcos.java (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ecos.raw (HeadlessAnalyzer)  
+WARN  Decompiling ram:02e326e4, pcode error at ram:02e32ded: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e326e4, pcode error at ram:02e32f01: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e326e4, pcode error at ram:02e36231: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e326e4, pcode error at ram:02e3f497: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e326e4, pcode error at ram:02e33918: Unable to resolve constructor at ram:02e33918 (DecompileCallback)  
+WARN  Decompiling ram:02e42934, pcode error at ram:02e51fa5: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e42934, pcode error at ram:02e429a0: Unable to resolve constructor at ram:02e429a0 (DecompileCallback)  
+WARN  Decompiling ram:02e42934, pcode error at ram:02e5286b: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e42934, pcode error at ram:02e46ae9: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e0652c, pcode error at ram:02e0662d: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e0652c, pcode error at ram:02e06657: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e0652c, pcode error at ram:02e065a1: Invalid instruction address (improperly aligned) (DecompileCallback)  
+INFO  Packed database cache: /vol2/wintsa/.cache/wintsa-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.376 secs
+    Apply Data Archives                        0.602 secs
+    Call-Fixup Installer                       0.044 secs
+    Create Address Tables                      0.448 secs
+    Create Address Tables - One Time           0.478 secs
+    Create Function                            1.588 secs
+    Data Reference                             0.144 secs
+    Decompiler Switch Analysis                17.325 secs
+    Demangler GNU                              0.094 secs
+    Disassemble                                5.716 secs
+    Disassemble Entry Points                   0.000 secs
+    Embedded Media                             0.052 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.017 secs
+    Function Start Search                      0.092 secs
+    NDS32 Constant Reference Analyzer          5.371 secs
+    Non-Returning Functions - Discovered       0.583 secs
+    Reference                                  1.279 secs
+    Shared Return Calls                        0.701 secs
+    Source Language Support                    0.001 secs
+    Stack                                      4.987 secs
+    Subroutine References                      0.579 secs
+    Subroutine References - One Time           0.000 secs
+-----------------------------------------------------
+     Total Time   40 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ecos.raw (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpProgramC.java '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work' '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts/DumpProgramC.java (HeadlessAnalyzer)  
+WARN  Decompiling ram:02d10b50, pcode error at ram:02d10b50: Unable to resolve constructor at ram:02d10b50 (DecompileCallback)  
+WARN  Decompiling ram:02e0652c, pcode error at ram:02e0662d: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e0652c, pcode error at ram:02e06657: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e0652c, pcode error at ram:02e065a1: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e326e4, pcode error at ram:02e32ded: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e326e4, pcode error at ram:02e32f01: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e326e4, pcode error at ram:02e36231: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e326e4, pcode error at ram:02e3f497: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e326e4, pcode error at ram:02e33918: Unable to resolve constructor at ram:02e33918 (DecompileCallback)  
+WARN  Decompiling ram:02e42934, pcode error at ram:02e51fa5: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e42934, pcode error at ram:02e429a0: Unable to resolve constructor at ram:02e429a0 (DecompileCallback)  
+WARN  Decompiling ram:02e42934, pcode error at ram:02e5286b: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02e42934, pcode error at ram:02e46ae9: Invalid instruction address (improperly aligned) (DecompileCallback)  
+WARN  Decompiling ram:02ecd44e, pcode error at ram:02ecd462: Unable to resolve constructor at ram:02ecd462 (DecompileCallback)  
+WARN  Decompiling ram:02ede8ca, pcode error at ram:02ede8d2: Unable to resolve constructor at ram:02ede8d2 (DecompileCallback)  
+WARN  Decompiling ram:02ede9cc, pcode error at ram:02ede916: Unable to resolve constructor at ram:02ede916 (DecompileCallback)  
+WARN  Decompiling ram:02ede9cc, pcode error at ram:02ede896: Unable to resolve constructor at ram:02ede896 (DecompileCallback)  
+WARN  Decompiling ram:02ede9cc, pcode error at ram:02ede91a: Unable to resolve constructor at ram:02ede91a (DecompileCallback)  
+WARN  Decompiling ram:02eea514, pcode error at ram:02eea532: Unable to resolve constructor at ram:02eea532 (DecompileCallback)  
+WARN  Decompiling ram:02eea544, pcode error at ram:02eea562: Unable to resolve constructor at ram:02eea562 (DecompileCallback)  
+WARN  Decompiling ram:02eea574, pcode error at ram:02eea58a: Unable to resolve constructor at ram:02eea58a (DecompileCallback)  
+WARN  Decompiling ram:02eea594, pcode error at ram:02eea5ca: Unable to resolve constructor at ram:02eea5ca (DecompileCallback)  
+WARN  Decompiling ram:02eecea8, pcode error at ram:02eed240: Unable to resolve constructor at ram:02eed240 (DecompileCallback)  
+WARN  Decompiling ram:02eeddb2, pcode error at ram:02eeddce: Unable to resolve constructor at ram:02eeddce (DecompileCallback)  
+WARN  Decompiling ram:02efe5f6, pcode error at ram:02efe60e: Unable to resolve constructor at ram:02efe60e (DecompileCallback)  
+WARN  Decompiling ram:02efe5f6, pcode error at ram:02efe510: Unable to resolve constructor at ram:02efe510 (DecompileCallback)  
+WARN  Decompiling ram:02f17e20, pcode error at ram:02f17e2e: Unable to resolve constructor at ram:02f17e2e (DecompileCallback)  
+WARN  Decompiling ram:02f1bdde, pcode error at ram:02f1bdf6: Unable to resolve constructor at ram:02f1bdf6 (DecompileCallback)  
+WARN  Decompiling ram:02f1bdde, pcode error at ram:02f1beb6: Unable to resolve constructor at ram:02f1beb6 (DecompileCallback)  
+WARN  Decompiling ram:02f1bdde, pcode error at ram:02f1bf76: Unable to resolve constructor at ram:02f1bf76 (DecompileCallback)  
+WARN  Decompiling ram:02f1bdde, pcode error at ram:02f1c036: Unable to resolve constructor at ram:02f1c036 (DecompileCallback)  
+WARN  Decompiling ram:02f1bdde, pcode error at ram:02f1c0f6: Unable to resolve constructor at ram:02f1c0f6 (DecompileCallback)  
+WARN  Decompiling ram:02f1be0e, pcode error at ram:02f1be26: Unable to resolve constructor at ram:02f1be26 (DecompileCallback)  
+WARN  Decompiling ram:02f1be0e, pcode error at ram:02f1bee8: Unable to resolve constructor at ram:02f1bee8 (DecompileCallback)  
+WARN  Decompiling ram:02f1be0e, pcode error at ram:02f1bfa6: Unable to resolve constructor at ram:02f1bfa6 (DecompileCallback)  
+WARN  Decompiling ram:02f1be0e, pcode error at ram:02f1c068: Unable to resolve constructor at ram:02f1c068 (DecompileCallback)  
+WARN  Decompiling ram:02f1be0e, pcode error at ram:02f1c126: Unable to resolve constructor at ram:02f1c126 (DecompileCallback)  
+WARN  Decompiling ram:02f1be3e, pcode error at ram:02f1be56: Unable to resolve constructor at ram:02f1be56 (DecompileCallback)  
+WARN  Decompiling ram:02f1be3e, pcode error at ram:02f1bf22: Unable to resolve constructor at ram:02f1bf22 (DecompileCallback)  
+WARN  Decompiling ram:02f1be3e, pcode error at ram:02f1bfd6: Unable to resolve constructor at ram:02f1bfd6 (DecompileCallback)  
+WARN  Decompiling ram:02f1be3e, pcode error at ram:02f1c0a2: Unable to resolve constructor at ram:02f1c0a2 (DecompileCallback)  
+WARN  Decompiling ram:02f1be3e, pcode error at ram:02f1c156: Unable to resolve constructor at ram:02f1c156 (DecompileCallback)  
+WARN  Decompiling ram:02f1be6e, pcode error at ram:02f1be86: Unable to resolve constructor at ram:02f1be86 (DecompileCallback)  
+WARN  Decompiling ram:02f1be6e, pcode error at ram:02f1bf46: Unable to resolve constructor at ram:02f1bf46 (DecompileCallback)  
+WARN  Decompiling ram:02f1be6e, pcode error at ram:02f1c006: Unable to resolve constructor at ram:02f1c006 (DecompileCallback)  
+WARN  Decompiling ram:02f1be6e, pcode error at ram:02f1c0c6: Unable to resolve constructor at ram:02f1c0c6 (DecompileCallback)  
+WARN  Decompiling ram:02f1be6e, pcode error at ram:02f1c186: Unable to resolve constructor at ram:02f1c186 (DecompileCallback)  
+WARN  Decompiling ram:02f1be9e, pcode error at ram:02f1beb6: Unable to resolve constructor at ram:02f1beb6 (DecompileCallback)  
+WARN  Decompiling ram:02f1be9e, pcode error at ram:02f1bf76: Unable to resolve constructor at ram:02f1bf76 (DecompileCallback)  
+WARN  Decompiling ram:02f1be9e, pcode error at ram:02f1c036: Unable to resolve constructor at ram:02f1c036 (DecompileCallback)  
+WARN  Decompiling ram:02f1be9e, pcode error at ram:02f1c0f6: Unable to resolve constructor at ram:02f1c0f6 (DecompileCallback)  
+WARN  Decompiling ram:02f1be9e, pcode error at ram:02f1c1b6: Unable to resolve constructor at ram:02f1c1b6 (DecompileCallback)  
+WARN  Decompiling ram:02f1cec8, pcode error at ram:02f1ced8: Unable to resolve constructor at ram:02f1ced8 (DecompileCallback)  
+WARN  Decompiling ram:02f1cec8, pcode error at ram:02f1cfd0: Unable to resolve constructor at ram:02f1cfd0 (DecompileCallback)  
+WARN  Decompiling ram:02f2ffba, pcode error at ram:02f2ffd2: Unable to resolve constructor at ram:02f2ffd2 (DecompileCallback)  
+WARN  Decompiling ram:02f2ffba, pcode error at ram:02f3005e: Unable to resolve constructor at ram:02f3005e (DecompileCallback)  
+WARN  Decompiling ram:02f2ffba, pcode error at ram:02f3005a: Unable to resolve constructor at ram:02f3005a (DecompileCallback)  
+WARN  Decompiling ram:02f2ffba, pcode error at ram:02f300f6: Unable to resolve constructor at ram:02f300f6 (DecompileCallback)  
+WARN  Decompiling ram:02f2ffba, pcode error at ram:02f3018e: Unable to resolve constructor at ram:02f3018e (DecompileCallback)  
+WARN  Decompiling ram:02f2ffde, pcode error at ram:02f2fff4: Unable to resolve constructor at ram:02f2fff4 (DecompileCallback)  
+WARN  Decompiling ram:02f2ffde, pcode error at ram:02f30080: Unable to resolve constructor at ram:02f30080 (DecompileCallback)  
+WARN  Decompiling ram:02f30000, pcode error at ram:02f30016: Unable to resolve constructor at ram:02f30016 (DecompileCallback)  
+WARN  Decompiling ram:02f30000, pcode error at ram:02f300ac: Unable to resolve constructor at ram:02f300ac (DecompileCallback)  
+WARN  Decompiling ram:02f30000, pcode error at ram:02f3012c: Unable to resolve constructor at ram:02f3012c (DecompileCallback)  
+WARN  Decompiling ram:02f30000, pcode error at ram:02f301ac: Unable to resolve constructor at ram:02f301ac (DecompileCallback)  
+WARN  Decompiling ram:02f30000, pcode error at ram:02f3016c: Unable to resolve constructor at ram:02f3016c (DecompileCallback)  
+WARN  Decompiling ram:02f30022, pcode error at ram:02f30038: Unable to resolve constructor at ram:02f30038 (DecompileCallback)  
+WARN  Decompiling ram:02f30022, pcode error at ram:02f300ac: Unable to resolve constructor at ram:02f300ac (DecompileCallback)  
+WARN  Decompiling ram:02f30044, pcode error at ram:02f3005a: Unable to resolve constructor at ram:02f3005a (DecompileCallback)  
+WARN  Decompiling ram:02f30044, pcode error at ram:02f300f6: Unable to resolve constructor at ram:02f300f6 (DecompileCallback)  
+WARN  Decompiling ram:02f30044, pcode error at ram:02f3018e: Unable to resolve constructor at ram:02f3018e (DecompileCallback)  
+WARN  Decompiling ram:02f30066, pcode error at ram:02f3007c: Unable to resolve constructor at ram:02f3007c (DecompileCallback)  
+WARN  Decompiling ram:02f30066, pcode error at ram:02f3012c: Unable to resolve constructor at ram:02f3012c (DecompileCallback)  
+WARN  Decompiling ram:02f30066, pcode error at ram:02f301ac: Unable to resolve constructor at ram:02f301ac (DecompileCallback)  
+WARN  Decompiling ram:02f30066, pcode error at ram:02f301d4: Unable to resolve constructor at ram:02f301d4 (DecompileCallback)  
+WARN  Decompiling ram:02f30066, pcode error at ram:02f3027e: Unable to resolve constructor at ram:02f3027e (DecompileCallback)  
+WARN  Decompiling ram:02f43aca, pcode error at ram:02f43ad0: Unable to resolve constructor at ram:02f43ad0 (DecompileCallback)  
+WARN  Decompiling ram:02f48986, pcode error at ram:02f4898c: Unable to resolve constructor at ram:02f4898c (DecompileCallback)  
+WARN  Decompiling ram:02f506fe, pcode error at ram:02f50700: Unable to resolve constructor at ram:02f50700 (DecompileCallback)  
+WARN  Decompiling ram:02f50cce, pcode error at ram:02f50cde: Unable to resolve constructor at ram:02f50cde (DecompileCallback)  
+WARN  Decompiling ram:02f50cce, pcode error at ram:02f50bf2: Unable to resolve constructor at ram:02f50bf2 (DecompileCallback)  
+WARN  Decompiling ram:02f50cce, pcode error at ram:02f50b8a: Unable to resolve constructor at ram:02f50b8a (DecompileCallback)  
+WARN  Decompiling ram:02f5f146, pcode error at ram:02f5f178: Unable to resolve constructor at ram:02f5f178 (DecompileCallback)  
+WARN  Decompiling ram:02f5f146, pcode error at ram:02f5f084: Unable to resolve constructor at ram:02f5f084 (DecompileCallback)  
+WARN  Decompiling ram:02f5f146, pcode error at ram:02f5f1d0: Unable to resolve constructor at ram:02f5f1d0 (DecompileCallback)  
+WARN  Decompiling ram:02f5f146, pcode error at ram:02f5f0ec: Unable to resolve constructor at ram:02f5f0ec (DecompileCallback)  
+WARN  Decompiling ram:02f5f146, pcode error at ram:02f5f036: Unable to resolve constructor at ram:02f5f036 (DecompileCallback)  
+WARN  Decompiling ram:02f6d5ee, pcode error at ram:02f6d5f6: Unable to resolve constructor at ram:02f6d5f6 (DecompileCallback)  
+WARN  Decompiling ram:02f8b41a, pcode error at ram:039eaccc: Could not follow disassembly flow into non-existing memory at ram:039eaccc (DecompileCallback)  
+WARN  Decompiling ram:02f8bc54, pcode error at ram:02f8bc5a: Unable to resolve constructor at ram:02f8bc5a (DecompileCallback)  
+WARN  Decompiling ram:02f90d30, pcode error at ram:02f90d44: Unable to resolve constructor at ram:02f90d44 (DecompileCallback)  
+WARN  Decompiling ram:02f90d30, pcode error at ram:02f90d84: Unable to resolve constructor at ram:02f90d84 (DecompileCallback)  
+WARN  Decompiling ram:02f9a2d8, pcode error at ram:02f9a2e0: Unable to resolve constructor at ram:02f9a2e0 (DecompileCallback)  
+WARN  Decompiling ram:02f9a2d8, pcode error at ram:02f9a334: Unable to resolve constructor at ram:02f9a334 (DecompileCallback)  
+WARN  Decompiling ram:02f9a2d8, pcode error at ram:02f9a3c0: Unable to resolve constructor at ram:02f9a3c0 (DecompileCallback)  
+WARN  Decompiling ram:02f9a2d8, pcode error at ram:02f9a2ac: Unable to resolve constructor at ram:02f9a2ac (DecompileCallback)  
+WARN  Decompiling ram:02f9a2d8, pcode error at ram:02f9a2e4: Unable to resolve constructor at ram:02f9a2e4 (DecompileCallback)  
+WARN  Decompiling ram:02fa5b3c, pcode error at ram:02fa5b70: Unable to resolve constructor at ram:02fa5b70 (DecompileCallback)  
+WARN  Decompiling ram:02fa6e1e, pcode error at ram:02fa6e5a: Unable to resolve constructor at ram:02fa6e5a (DecompileCallback)  
+WARN  Decompiling ram:02fa7162, pcode error at ram:02fa7198: Unable to resolve constructor at ram:02fa7198 (DecompileCallback)  
+WARN  Decompiling ram:02fa8e38, pcode error at ram:02fa8e54: Unable to resolve constructor at ram:02fa8e54 (DecompileCallback)  
+WARN  Decompiling ram:02fa91c6, pcode error at ram:02fa91ea: Unable to resolve constructor at ram:02fa91ea (DecompileCallback)  
+WARN  Decompiling ram:02fa93e4, pcode error at ram:02fa941a: Unable to resolve constructor at ram:02fa941a (DecompileCallback)  
+WARN  Decompiling ram:02fa9d00, pcode error at ram:02fa9d34: Unable to resolve constructor at ram:02fa9d34 (DecompileCallback)  
+WARN  Decompiling ram:02fb02d8, pcode error at ram:02fb0312: Unable to resolve constructor at ram:02fb0312 (DecompileCallback)  
+WARN  Decompiling ram:02fb2c8e, pcode error at ram:02fb2c94: Unable to resolve constructor at ram:02fb2c94 (DecompileCallback)  
+WARN  Decompiling ram:02fb7584, pcode error at ram:02fb75e6: Unable to resolve constructor at ram:02fb75e6 (DecompileCallback)  
+WARN  Decompiling ram:02fb7584, pcode error at ram:02fb74d6: Unable to resolve constructor at ram:02fb74d6 (DecompileCallback)  
+WARN  Decompiling ram:02fb7584, pcode error at ram:02fb74c2: Unable to resolve constructor at ram:02fb74c2 (DecompileCallback)  
+WARN  Decompiling ram:02fb7584, pcode error at ram:02fb749a: Unable to resolve constructor at ram:02fb749a (DecompileCallback)  
+WARN  Decompiling ram:02fb7584, pcode error at ram:02fb7396: Unable to resolve constructor at ram:02fb7396 (DecompileCallback)  
+INFO  DumpProgramC.java> DECOMPILED ecos.raw functions=8038 ok=8022 failed=16 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ecos.raw (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/ecos.raw (HeadlessAnalyzer)  
+INFO  /ecos.raw: file created (wintsa) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /ecos.raw (native:/ecos.raw) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

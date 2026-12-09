@@ -1,0 +1,6 @@
+source=../../../work/stock-flash_driver.elf
+program=stock-flash_driver.elf
+language=ARM:LE:32:v8
+functions=11
+decompiled=11
+failed=0

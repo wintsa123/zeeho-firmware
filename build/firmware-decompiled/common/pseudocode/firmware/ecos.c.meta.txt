@@ -1,0 +1,6 @@
+source=../../../work/ecos.raw
+program=ecos.raw
+language=NDS32:LE:32:default
+functions=8038
+decompiled=8022
+failed=16

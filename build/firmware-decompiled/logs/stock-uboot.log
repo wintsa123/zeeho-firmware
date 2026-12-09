@@ -1,0 +1,175 @@
+2026-12-03 23:22:58 INFO  (LoggingInitialization) Using log config file: jar:file:/vol1/1000/tools/rea/ghidra-12.2/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-03 23:22:58 INFO  (LoggingInitialization) Using log file: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/logs/stock-uboot.log  
+2026-12-03 23:22:58 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-03 23:22:58 INFO  (Preferences) Loading user preferences: /vol2/wintsa/.config/wintsa-ghidra/ghidra_12.2_PUBLIC/preferences  
+2026-12-03 23:22:58 INFO  (ClassSearcher) Searching for classes...  
+2026-12-03 23:22:59 INFO  (ClassSearcher) Class search complete (1021 ms)  
+2026-12-03 23:22:59 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-03 23:22:59 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-03 23:22:59 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-03 23:22:59 INFO  (UnixSystemTrustKeyStoreUtil) Loaded 150 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt  
+2026-12-03 23:22:59 INFO  (DefaultTrustManagerFactory) Loaded 150 trusted CA certificates from the OS trust store.  
+2026-12-03 23:22:59 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-12-03 23:23:00 INFO  (AnalyzeHeadless) Headless startup complete (2194 ms)  
+2026-12-03 23:23:00 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-12-03 23:23:00 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Swift/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BytePatterns/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FunctionID/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PDB/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Base/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/DATA/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Decompiler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/8051/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/Atmel/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/JVM/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PyGhidra/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FileFormats/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BSim/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/PIC/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/VersionTracking/ghidra_scripts  
+2026-12-03 23:23:00 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-03 23:23:00 ERROR (HeadlessAnalyzer) Abort due to Headless analyzer error: Path element starting with '.' is not permitted java.lang.IllegalArgumentException: Path element starting with '.' is not permitted
+	at ghidra.util.NamingUtilities.checkName(NamingUtilities.java:108)
+	at ghidra.framework.protocol.ghidra.GhidraURL.checkValidProjectPath(GhidraURL.java:440)
+	at ghidra.framework.protocol.ghidra.GhidraURL.checkLocalAbsolutePath(GhidraURL.java:421)
+	at ghidra.framework.model.ProjectLocator.<init>(ProjectLocator.java:75)
+	at ghidra.framework.model.ProjectLocator.<init>(ProjectLocator.java:60)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:432)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+ 
+2026-12-03 23:29:48 INFO  (LoggingInitialization) Using log config file: jar:file:/vol1/1000/tools/rea/ghidra-12.2/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-03 23:29:48 INFO  (LoggingInitialization) Using log file: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/logs/stock-uboot.log  
+2026-12-03 23:29:48 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-03 23:29:48 INFO  (Preferences) Loading user preferences: /vol2/wintsa/.config/wintsa-ghidra/ghidra_12.2_PUBLIC/preferences  
+2026-12-03 23:29:48 INFO  (ClassSearcher) Searching for classes...  
+2026-12-03 23:29:49 INFO  (ClassSearcher) Class search complete (836 ms)  
+2026-12-03 23:29:49 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-03 23:29:49 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-03 23:29:49 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-03 23:29:49 INFO  (UnixSystemTrustKeyStoreUtil) Loaded 150 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt  
+2026-12-03 23:29:49 INFO  (DefaultTrustManagerFactory) Loaded 150 trusted CA certificates from the OS trust store.  
+2026-12-03 23:29:50 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-12-03 23:29:50 INFO  (AnalyzeHeadless) Headless startup complete (2101 ms)  
+2026-12-03 23:29:50 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-12-03 23:29:50 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Swift/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BytePatterns/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FunctionID/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PDB/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Base/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/DATA/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Decompiler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/8051/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/Atmel/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/JVM/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/PyGhidra/ghidra_scripts
+    /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/FileFormats/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/BSim/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/PIC/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Debug/Debugger/ghidra_scripts
+    /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/VersionTracking/ghidra_scripts  
+2026-12-03 23:29:50 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-03 23:29:50 INFO  (HeadlessAnalyzer) Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-stock-uboot/native  
+2026-12-03 23:29:50 INFO  (DefaultProject) Creating project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-stock-uboot/native  
+2026-12-03 23:29:50 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-03 23:29:50 INFO  (HeadlessAnalyzer)      project: /vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/project-stock-uboot/native  
+2026-12-03 23:29:51 DEBUG (ElfHeader) Elf symbol table section .symtab linked to string table section .strtab  
+2026-12-03 23:29:51 INFO  (HeadlessAnalyzer) IMPORTING: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/stock-uboot.elf  
+2026-12-03 23:29:52 DEBUG (SleighLanguage) Took 292ms (96ms inside lock) to initialize language /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/ARM/data/languages/ARM8_le.slaspec -> /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/ARM/data/languages/ARM8_le.sla  
+2026-12-03 23:29:52 DEBUG (ElfHeader) Elf symbol table section .symtab linked to string table section .strtab  
+2026-12-03 23:29:52 INFO  (ProgramLoader) Using Loader: Executable and Linking Format (ELF)  
+2026-12-03 23:29:52 INFO  (ProgramLoader) Using Language/Compiler: ARM:LE:32:v8:default  
+2026-12-03 23:29:52 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-12-03 23:29:52 DEBUG (ElfHeader) Elf symbol table section .symtab linked to string table section .strtab  
+2026-12-03 23:29:52 INFO  (ProgramLoader) Additional info:
+Loading file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/stock-uboot.elf?MD5=eb1330455dfab664ab0ff15bce3c2249...
+Error while creating function at 00f00040: Function entryPoint may not be created on defined data
+Error while creating function at 00f00040: Function entryPoint may not be created on defined data
+------------------------------------------------
+
+  
+2026-12-03 23:29:52 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-03 23:29:53 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/stock-uboot.elf  
+2026-12-03 23:29:53 INFO  (DWARFAnalyzer) Unable to find DWARF information, skipping DWARF analysis  
+2026-12-03 23:29:54 WARN  (DecompileCallback) Decompiling 00f083a8, pcode error at 00f0845a: Unable to resolve constructor at 00f0845a  
+2026-12-03 23:29:54 WARN  (DecompileCallback) Decompiling 00f083a8, pcode error at 00f08456: Unable to resolve constructor at 00f08456  
+2026-12-03 23:29:54 WARN  (DecompileCallback) Decompiling 00f083a8, pcode error at 00f08452: Unable to resolve constructor at 00f08452  
+2026-12-03 23:29:54 WARN  (DecompileCallback) Decompiling 00f083a8, pcode error at 00f0844e: Unable to resolve constructor at 00f0844e  
+2026-12-03 23:29:54 WARN  (DecompileCallback) Decompiling 00f083a8, pcode error at 00f0844a: Unable to resolve constructor at 00f0844a  
+2026-12-03 23:30:07 WARN  (DecompileCallback) Decompiling 00f5fca4: Unable to read bytes at ram:00000074  
+2026-12-03 23:30:07 DEBUG (FidAnalyzer) No FID Libraries apply for language ARM:LE:32:v8  
+2026-12-03 23:30:07 INFO  (PackedDatabaseCache) Packed database cache: /vol2/wintsa/.cache/wintsa-ghidra/packed-db-cache  
+2026-12-03 23:30:07 DEBUG (PackedDatabaseCache) Using cached packed database: /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-12-03 23:30:07 DEBUG (SleighLanguage) Took 231ms (105ms inside lock) to initialize language /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/x86/data/languages/x86.slaspec -> /vol1/1000/tools/rea/ghidra-12.2/Ghidra/Processors/x86/data/languages/x86.sla  
+2026-12-03 23:30:07 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-12-03 23:30:16 WARN  (DecompileCallback) Decompiling 00f5ec22: Unable to read bytes at ram:00000074  
+2026-12-03 23:30:23 INFO  (FormatStringAnalyzer) No functions detected that make variadic function calls with format strings containing format specifiers  
+2026-12-03 23:30:23 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ARM Constant Reference Analyzer            3.420 secs
+    ARM Symbol                                 0.001 secs
+    ASCII Strings                              0.715 secs
+    Apply Data Archives                        0.418 secs
+    Call Convention ID                         0.007 secs
+    Call-Fixup Installer                       0.020 secs
+    Create Address Tables                      0.054 secs
+    Create Address Tables - One Time           1.383 secs
+    Create Function                            0.485 secs
+    DWARF                                      0.002 secs
+    Data Reference                             3.186 secs
+    Decompiler Switch Analysis                 9.978 secs
+    Demangler GNU                              0.013 secs
+    Disassemble                                2.031 secs
+    Disassemble Entry Points                   0.497 secs
+    Embedded Media                             0.018 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.025 secs
+    Function Start Pre Search                  0.015 secs
+    Function Start Search                      0.255 secs
+    Function Start Search After Code           0.226 secs
+    Function Start Search After Data           0.311 secs
+    Function Start Search delayed - One Time   0.019 secs
+    Non-Returning Functions - Discovered       0.202 secs
+    Non-Returning Functions - Known            0.000 secs
+    Reference                                  3.834 secs
+    Shared Return Calls                        0.104 secs
+    Source Language Support                    0.001 secs
+    Stack                                      1.966 secs
+    Subroutine References                      0.683 secs
+    Subroutine References - One Time           0.001 secs
+    Variadic Function Signature Override       0.226 secs
+-----------------------------------------------------
+     Total Time   30 secs
+-----------------------------------------------------
+  
+2026-12-03 23:30:23 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/stock-uboot.elf  
+2026-12-03 23:30:23 INFO  (HeadlessAnalyzer) REPORT: Execute script: DumpProgramC.java '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work' '/vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/results'   
+2026-12-03 23:30:23 INFO  (HeadlessAnalyzer) SCRIPT: /vol1/1000/project/ae5-firmware/.runtime/ghidra-scripts/DumpProgramC.java  
+2026-12-03 23:30:24 WARN  (DecompileCallback) Decompiling 00f083a8, pcode error at 00f0845a: Unable to resolve constructor at 00f0845a  
+2026-12-03 23:30:24 WARN  (DecompileCallback) Decompiling 00f083a8, pcode error at 00f08456: Unable to resolve constructor at 00f08456  
+2026-12-03 23:30:24 WARN  (DecompileCallback) Decompiling 00f083a8, pcode error at 00f08452: Unable to resolve constructor at 00f08452  
+2026-12-03 23:30:24 WARN  (DecompileCallback) Decompiling 00f083a8, pcode error at 00f0844e: Unable to resolve constructor at 00f0844e  
+2026-12-03 23:30:24 WARN  (DecompileCallback) Decompiling 00f083a8, pcode error at 00f0844a: Unable to resolve constructor at 00f0844a  
+2026-12-03 23:30:35 INFO  (GhidraScript) DumpProgramC.java> DECOMPILED stock-uboot.elf functions=1228 ok=1227 failed=1  
+2026-12-03 23:30:35 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/stock-uboot.elf  
+2026-12-03 23:30:35 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///vol1/1000/project/ae5-firmware/build/firmware-decompiled/work/stock-uboot.elf  
+2026-12-03 23:30:36 INFO  (LocalFileSystem) /stock-uboot.elf: file created (wintsa)  
+2026-12-03 23:30:36 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /stock-uboot.elf (native:/stock-uboot.elf)  
+2026-12-03 23:30:36 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

@@ -1,0 +1,311 @@
+{
+  "versions": {
+    "original": {
+      "version": "SW.1.01.15",
+      "filename": "GEMINI_PACK..BIN",
+      "nonempty_partitions": 18,
+      "filesystems": 3,
+      "part_members": 17,
+      "elf_paths": 451,
+      "elf_unique_sha256": 440,
+      "elf_counts": {
+        "functions": 367554,
+        "decompiled": 367540,
+        "failed": 14,
+        "truncated": 39305
+      },
+      "firmware": {
+        "U-Boot": {
+          "source": "partitions/uboot2.uimg",
+          "sha256": "eebdc6fb8fc3efaf980f28eb95a00175be8940b455568a9610b2faaa9648aba9",
+          "analysis_base": "0x00f00040",
+          "output": "pseudocode/firmware/uboot2.c",
+          "counts": {
+            "functions": 1228,
+            "decompiled": 1227,
+            "failed": 1,
+            "truncated": 0
+          }
+        },
+        "eCos": {
+          "source": "partitions/ecos.uimg",
+          "sha256": "bc931dc3491e045f72e487ef6abc55ce9a76ad7b3bb715ad1b870361b2bf5163",
+          "analysis_base": "0x02d00040",
+          "output": "pseudocode/firmware/ecos.c",
+          "counts": {
+            "functions": 8038,
+            "decompiled": 8022,
+            "failed": 16,
+            "truncated": 32
+          }
+        },
+        "Linux": {
+          "source": "partitions/kernel.uimg",
+          "sha256": "17912508b3c43cfa2aee8283f3f261d1870c2c223ef56719b56c6f1d59fb298f",
+          "analysis_base": "0xc0408000",
+          "output": "pseudocode/firmware/linux-4.9.217.c",
+          "counts": {
+            "functions": 19259,
+            "decompiled": 19259,
+            "failed": 0,
+            "truncated": 126
+          }
+        },
+        "FLASH_DRIVER": {
+          "source": "partitions/FLASH_DRIVER.srec",
+          "sha256": "068f1673b2ec95bdbe68b937f0e4ba61f5791b9a0a437513b2c220ee561fda82",
+          "analysis_base": "0x2000f000",
+          "output": "pseudocode/firmware/FLASH_DRIVER.c",
+          "counts": {
+            "functions": 11,
+            "decompiled": 11,
+            "failed": 0,
+            "truncated": 0
+          }
+        },
+        "GD32_APP": {
+          "source": "partitions/GD32_APP.srec",
+          "sha256": "328078aa7bb317c7d224902df7af3ab0d3215e2fbbcddcd53121d6f7cad29411",
+          "analysis_base": "0x08010000",
+          "output": "pseudocode/firmware/GD32_APP.c",
+          "counts": {
+            "functions": 1474,
+            "decompiled": 1474,
+            "failed": 0,
+            "truncated": 0
+          }
+        }
+      }
+    },
+    "WS.2.11": {
+      "version": "WS.2.11",
+      "filename": "GEMINI_PACK_WS.2.11.BIN",
+      "nonempty_partitions": 18,
+      "filesystems": 3,
+      "part_members": 17,
+      "elf_paths": 451,
+      "elf_unique_sha256": 440,
+      "elf_counts": {
+        "functions": 367609,
+        "decompiled": 367595,
+        "failed": 14,
+        "truncated": 39305
+      },
+      "firmware": {
+        "U-Boot": {
+          "source": "partitions/uboot2.uimg",
+          "sha256": "eebdc6fb8fc3efaf980f28eb95a00175be8940b455568a9610b2faaa9648aba9",
+          "analysis_base": "0x00f00040",
+          "output": "pseudocode/firmware/uboot2.c",
+          "counts": {
+            "functions": 1228,
+            "decompiled": 1227,
+            "failed": 1,
+            "truncated": 0
+          }
+        },
+        "eCos": {
+          "source": "partitions/ecos.uimg",
+          "sha256": "bc931dc3491e045f72e487ef6abc55ce9a76ad7b3bb715ad1b870361b2bf5163",
+          "analysis_base": "0x02d00040",
+          "output": "pseudocode/firmware/ecos.c",
+          "counts": {
+            "functions": 8038,
+            "decompiled": 8022,
+            "failed": 16,
+            "truncated": 32
+          }
+        },
+        "Linux": {
+          "source": "partitions/kernel.uimg",
+          "sha256": "17912508b3c43cfa2aee8283f3f261d1870c2c223ef56719b56c6f1d59fb298f",
+          "analysis_base": "0xc0408000",
+          "output": "pseudocode/firmware/linux-4.9.217.c",
+          "counts": {
+            "functions": 19259,
+            "decompiled": 19259,
+            "failed": 0,
+            "truncated": 126
+          }
+        },
+        "FLASH_DRIVER": {
+          "source": "partitions/FLASH_DRIVER.srec",
+          "sha256": "068f1673b2ec95bdbe68b937f0e4ba61f5791b9a0a437513b2c220ee561fda82",
+          "analysis_base": "0x2000f000",
+          "output": "pseudocode/firmware/FLASH_DRIVER.c",
+          "counts": {
+            "functions": 11,
+            "decompiled": 11,
+            "failed": 0,
+            "truncated": 0
+          }
+        },
+        "GD32_APP": {
+          "source": "partitions/GD32_APP.srec",
+          "sha256": "b5008918b3dbecaf99c8f6cd8bfa20d01ab2b1c9c680a30b0ebf0714de80a4ce",
+          "analysis_base": "0x08010000",
+          "output": "pseudocode/firmware/GD32_APP.c",
+          "counts": {
+            "functions": 1479,
+            "decompiled": 1479,
+            "failed": 0,
+            "truncated": 0
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "static_libraries": {
+      "count": 10,
+      "counts": {
+        "functions": 104,
+        "decompiled": 104,
+        "failed": 0,
+        "truncated": 13
+      },
+      "items": [
+        {
+          "source": "filesystems/spsdk/lib/libnl/cli/cls/basic.a",
+          "member": "basic_la-basic.o",
+          "sha256": "78359a08c9215205e1ba0e0a65b1897400f0822e87fc102155b9bd3413c6cf5f",
+          "output": "common/pseudocode/archives/basic.a/basic_la-basic.o.c",
+          "counts": {
+            "functions": 10,
+            "decompiled": 10,
+            "failed": 0,
+            "truncated": 8
+          }
+        },
+        {
+          "source": "filesystems/spsdk/lib/libnl/cli/qdisc/bfifo.a",
+          "member": "bfifo_la-bfifo.o",
+          "sha256": "a331d7f8aabe2a6f5d8f2d3ac31572d4e701ab3615c7566bf65ffcecad84d7b8",
+          "output": "common/pseudocode/archives/bfifo.a/bfifo_la-bfifo.o.c",
+          "counts": {
+            "functions": 6,
+            "decompiled": 6,
+            "failed": 0,
+            "truncated": 5
+          }
+        },
+        {
+          "source": "filesystems/spsdk/lib/libnl/cli/qdisc/blackhole.a",
+          "member": "blackhole_la-blackhole.o",
+          "sha256": "3994019f18a84eb9e4280508204dbc91773d3a8f2f056d2c34f9d1347da647f3",
+          "output": "common/pseudocode/archives/blackhole.a/blackhole_la-blackhole.o.c",
+          "counts": {
+            "functions": 2,
+            "decompiled": 2,
+            "failed": 0,
+            "truncated": 0
+          }
+        },
+        {
+          "source": "filesystems/spsdk/lib/libnl/cli/cls/cgroup.a",
+          "member": "cgroup_la-cgroup.o",
+          "sha256": "affeacff63a2a6333f105d9ed6d48103b425aa543889fddcf89479284811ebac",
+          "output": "common/pseudocode/archives/cgroup.a/cgroup_la-cgroup.o.c",
+          "counts": {
+            "functions": 6,
+            "decompiled": 6,
+            "failed": 0,
+            "truncated": 0
+          }
+        },
+        {
+          "source": "filesystems/spsdk/lib/libnl/cli/qdisc/fq_codel.a",
+          "member": "fq_codel_la-fq_codel.o",
+          "sha256": "d173732cc0bfb5149c3a0b8a1020618fe59adc7d518ae3e361d89508ca6940b4",
+          "output": "common/pseudocode/archives/fq_codel.a/fq_codel_la-fq_codel.o.c",
+          "counts": {
+            "functions": 13,
+            "decompiled": 13,
+            "failed": 0,
+            "truncated": 0
+          }
+        },
+        {
+          "source": "filesystems/spsdk/lib/libnl/cli/qdisc/hfsc.a",
+          "member": "hfsc_la-hfsc.o",
+          "sha256": "27737bb895b36ce60011e074d79470993d4a27af3f5ccf76b543d290fbb5dacb",
+          "output": "common/pseudocode/archives/hfsc.a/hfsc_la-hfsc.o.c",
+          "counts": {
+            "functions": 26,
+            "decompiled": 26,
+            "failed": 0,
+            "truncated": 0
+          }
+        },
+        {
+          "source": "filesystems/spsdk/lib/libnl/cli/qdisc/htb.a",
+          "member": "htb_la-htb.o",
+          "sha256": "4071d921ebc497e1035e3dc96353c6faca604ae7744fe8aad9641de75f928c34",
+          "output": "common/pseudocode/archives/htb.a/htb_la-htb.o.c",
+          "counts": {
+            "functions": 26,
+            "decompiled": 26,
+            "failed": 0,
+            "truncated": 0
+          }
+        },
+        {
+          "source": "filesystems/spsdk/lib/libnl/cli/qdisc/ingress.a",
+          "member": "ingress_la-ingress.o",
+          "sha256": "cc7d8847c6c888946d9ee189eaa694504d323ae22554d0359c770816147477f8",
+          "output": "common/pseudocode/archives/ingress.a/ingress_la-ingress.o.c",
+          "counts": {
+            "functions": 2,
+            "decompiled": 2,
+            "failed": 0,
+            "truncated": 0
+          }
+        },
+        {
+          "source": "filesystems/spsdk/lib/libnl/cli/qdisc/pfifo.a",
+          "member": "pfifo_la-pfifo.o",
+          "sha256": "527c58ad27c32f65662a7876b78e67df52dfe7718c67047490c5a850b88c448e",
+          "output": "common/pseudocode/archives/pfifo.a/pfifo_la-pfifo.o.c",
+          "counts": {
+            "functions": 5,
+            "decompiled": 5,
+            "failed": 0,
+            "truncated": 0
+          }
+        },
+        {
+          "source": "filesystems/spsdk/lib/libnl/cli/qdisc/plug.a",
+          "member": "plug_la-plug.o",
+          "sha256": "efd5b0f2bb05e90b8a8010fb09e5b7825510281c7ce8870a2f7f193ab6e42c8b",
+          "output": "common/pseudocode/archives/plug.a/plug_la-plug.o.c",
+          "counts": {
+            "functions": 8,
+            "decompiled": 8,
+            "failed": 0,
+            "truncated": 0
+          }
+        }
+      ]
+    },
+    "aicbt": {
+      "count": 3,
+      "index": "common/wireless/aicbt/manifest.json"
+    },
+    "realtek": {
+      "wifi": 4,
+      "bluetooth": 2,
+      "index": "common/wireless/realtek/manifest.json"
+    }
+  },
+  "notes": {
+    "decompiled": "Ghidra returned a function body. A body may still contain warnings or truncated control flow.",
+    "truncated": "The body contains Ghidra's halt_baddata() or halt_unimplemented() placeholder."
+  },
+  "elf_unique_sha256_across_versions": 446,
+  "diagnostics": {
+    "failed": 80,
+    "truncated": 41659,
+    "output": "function-diagnostics.tsv",
+    "scope": "Each canonical output path is counted once."
+  }
+}

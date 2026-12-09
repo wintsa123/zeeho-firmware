@@ -1,0 +1,6 @@
+source=../../../work/aux-input/bluetooth/aicbt/fw_patch_u03.bin.elf
+program=fw_patch_u03.bin.elf
+language=ARM:LE:32:v8
+functions=232
+decompiled=232
+failed=0

@@ -1,0 +1,6 @@
+source=../../../../work/aux-input/archives/htb.a/htb_la-htb.o
+program=htb_la-htb.o
+language=ARM:LE:32:v8
+functions=26
+decompiled=26
+failed=0
