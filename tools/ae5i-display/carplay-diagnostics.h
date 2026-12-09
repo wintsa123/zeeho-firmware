@@ -1,0 +1,9 @@
+#ifndef AE5_CARPLAY_DIAGNOSTICS_H
+#define AE5_CARPLAY_DIAGNOSTICS_H
+
+#define CARPLAY_DIAGNOSTICS_PATH "/tmp/sp/carplay-diagnostics.log"
+#define CARPLAY_RECEIVER_DIAGNOSTICS_PATH "/tmp/sp/carplay-receiver.log"
+#define CARPLAY_DIAGNOSTICS_RECORDS 64
+#define CARPLAY_DIAGNOSTICS_LIMIT 20000
+
+#endif

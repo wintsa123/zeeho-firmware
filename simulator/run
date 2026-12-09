@@ -1,0 +1,9 @@
+#!/bin/bash
+set -euo pipefail
+project=$(cd -- "$(dirname -- "$0")/.." && pwd)
+program=$project/.runtime/rust-target/debug/ae5i-firmware-rig
+if [[ ! -x "$program" ]]; then
+  printf '%s\n' '请先运行 tools/setup-runtime.sh 构建 AE5i 固件台架。' >&2
+  exit 1
+fi
+exec "$program" "$@"
