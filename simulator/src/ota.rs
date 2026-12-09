@@ -1,9 +1,8 @@
 use crate::rig::{copy_image, runtime, MAX_IMAGE};
 use anyhow::{anyhow, bail, ensure, Context, Result};
-use std::fs::{self, File};
-use std::io::{self, Read, Write};
+use std::fs::File;
+use std::io::{self, Read};
 use std::net::{Shutdown, TcpListener, TcpStream};
-use std::os::unix::fs::FileTypeExt;
 use std::path::{Path, PathBuf};
 use std::sync::{
     atomic::{AtomicBool, Ordering},
@@ -91,37 +90,7 @@ impl OtaServer {
         let stop_worker = stop.clone();
         let active_worker = active.clone();
         let worker = thread::spawn(move || {
-            if let Some(link) = endpoint.lock().unwrap().clone() {
-                let service_start = link.join("p2ptoolserver-start");
-                let requested = link.join("p2ptoolserver-requested");
-                if fs::symlink_metadata(&service_start)
-                    .is_ok_and(|entry| entry.file_type().is_fifo())
-                    && !requested.exists()
-                {
-                    let ap_ready = link.join("ap-ready");
-                    let deadline = Instant::now() + Duration::from_secs(10);
-                    while !ap_ready.exists() && !stop_worker.load(Ordering::Relaxed) {
-                        if Instant::now() >= deadline {
-                            notify("等待仪表热点服务就绪超时 · OTA 接收未启动".into());
-                            return;
-                        }
-                        thread::sleep(Duration::from_millis(50));
-                    }
-                    if stop_worker.load(Ordering::Relaxed) {
-                        return;
-                    }
-                    let result = File::options()
-                        .write(true)
-                        .open(service_start)
-                        .and_then(|mut service| service.write_all(b"1\n"))
-                        .and_then(|()| File::create(requested).map(|_| ()))
-                        .context("启动仪表原厂 10086 服务失败");
-                    if let Err(error) = result {
-                        notify(format!("{error:#}"));
-                        return;
-                    }
-                }
-            }
+            // 仪表的 P2P 与 10086 服务由台架直接提供，这里只做转发。
             while !stop_worker.load(Ordering::Relaxed) {
                 match listener.accept() {
                     Ok((stream, _)) => {

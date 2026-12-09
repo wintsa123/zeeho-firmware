@@ -20,20 +20,9 @@ pub const FRAME_LEN: usize = (WIDTH * HEIGHT * 4) as usize;
 pub const MAX_IMAGE: u64 = 160 * 1024 * 1024;
 pub const PROJECT: &str = concat!(env!("CARGO_MANIFEST_DIR"), "/..");
 const VEHICLE_INFO2: u32 = 0x2170_951d;
-const STOCK_VERSION: &str = "SW.1.01.15";
-const TRIAL_LIMIT: u8 = 3;
-const TRIAL_STATE: &str = "ae5-boot-state";
-const WATCHDOG_TIMEOUT: Duration = Duration::from_secs(8);
 const OTA_WRITE_TIMEOUT: Duration = Duration::from_secs(90);
 
-#[derive(Clone, Copy, PartialEq, Eq)]
-enum TrialConfirmation {
-    Unsupported,
-    PerVersion,
-    PerBoot,
-}
-
-type PreparedImage = (TempDir, String, bool, TrialConfirmation);
+type PreparedImage = (TempDir, String, bool);
 
 pub fn runtime() -> PathBuf {
     Path::new(PROJECT).join(".runtime")
@@ -185,25 +174,14 @@ impl Guest {
         )?;
         let extended_wheel = activity.get(0xe77aa..0xe77b0)
             == Some(&[0x53, 0x4b, 0x7b, 0x44, 0x18, 0x47][..]);
-        let script = prepared.join("filesystems/rootfs/sbin/ae5-boot-profile.sh");
-        let confirmation = match fs::read_to_string(script) {
-            Ok(script) if script.lines().any(|line| line == "confirmation=${AE5_BOOT_CONFIRMATION:-per-boot}") =>
-                TrialConfirmation::PerBoot,
-            Ok(_) => TrialConfirmation::PerVersion,
-            Err(error) if error.kind() == io::ErrorKind::NotFound => TrialConfirmation::Unsupported,
-            Err(error) => return Err(error).context("读取启动配置脚本失败"),
-        };
-        Ok((session, version, extended_wheel, confirmation))
+        Ok((session, version, extended_wheel))
     }
 
     fn launch(
-        (session, version, extended_wheel, confirmation): PreparedImage,
+        (session, version, extended_wheel): PreparedImage,
         slot: &Path,
         profile: u8,
-        trial: bool,
-        startup_profile: StartupProfile,
     ) -> Result<Self> {
-        let supports_startup_profile = confirmation != TrialConfirmation::Unsupported;
         let debian = runtime().join("debian/usr");
         ensure!(
             debian.join("bin/qemu-arm").is_file(),
@@ -233,9 +211,6 @@ impl Guest {
         }
         let cross = debian.join("arm-linux-gnueabihf");
         let mut gcc = Command::new(debian.join("bin/arm-linux-gnueabihf-gcc-12"));
-        if trial {
-            gcc.arg("-DAE5_BOOT_TRIAL");
-        }
         #[cfg(test)]
         let simulate_startup = slot.join("simulate-startup").is_file();
         #[cfg(test)]
@@ -284,11 +259,10 @@ impl Guest {
         File::create(&flash)?;
         let link = shared.join("link");
         fs::create_dir(&link)?;
-        if supports_startup_profile {
-            let path = std::ffi::CString::new(link.join("p2ptoolserver-start").as_os_str().as_bytes())?;
-            if unsafe { libc::mkfifo(path.as_ptr(), 0o600) } != 0 {
-                return Err(io::Error::last_os_error().into());
-            }
+        // OtaServer 与固件通过这个 FIFO 请求启动 P2P 服务，台架另外直接提供该服务。
+        let path = std::ffi::CString::new(link.join("p2ptoolserver-start").as_os_str().as_bytes())?;
+        if unsafe { libc::mkfifo(path.as_ptr(), 0o600) } != 0 {
+            return Err(io::Error::last_os_error().into());
         }
         let checksum = UnixListener::bind(link.join("checksum"))?;
         checksum.set_nonblocking(true)?;
@@ -393,21 +367,6 @@ impl Guest {
             .args(["--ro-bind", "/bin/dash", "/host/sh"]);
         if std::env::var_os("AE5_RIG_TRACE").is_some() {
             guest.args(["--setenv", "QEMU_STRACE", "1"]);
-        }
-        if trial {
-            guest.args(["--setenv", "AE5_BOOT_TRIAL", "1"]);
-        }
-        guest.args(["--setenv", "AE5_STARTUP_PROFILE", startup_profile.as_str()]);
-        if supports_startup_profile {
-            let rc = fs::read_to_string(root.join("init.rc"))?;
-            let action = format!("\non property:ro.ae5.startup_profile={}\n", startup_profile.as_str());
-            let (_, selected) = rc.split_once(&action).context("找不到固件的启动顺序配置")?;
-            let (commands, _) = selected.split_once("\n\n").context("启动顺序配置不完整")?;
-            let sdk_late_start = commands.lines()
-                .find_map(|line| line.strip_prefix("    export SDK_LATE_START "))
-                .context("启动顺序缺少 SDK_LATE_START")?;
-            guest.args(["--setenv", "SDK_LATE_START", sdk_late_start.trim_matches('"')]);
-            fs::write(link.join("startup-actions"), commands)?;
         }
         #[cfg(test)]
         if simulate_startup {
@@ -522,16 +481,13 @@ impl Guest {
         self.ota_write_deadline.is_some_and(|deadline| Instant::now() < deadline)
     }
 
-    fn wait_for_frame(&mut self, trial: bool) -> Result<()> {
+    fn wait_for_frame(&mut self) -> Result<()> {
         let end = Instant::now() + Duration::from_secs(18);
         let mut sample = [0; 100_000];
         while Instant::now() < end {
             ensure!(self.child.try_wait()?.is_none(), "仪表进程已退出");
             self.frame.read_exact_at(&mut sample, 0)?;
-            ensure!(!self.link_path().join("launcher-exited").exists(), "Launcher 已退出");
-            if self.cfcp_path.exists() && sample.iter().step_by(16).any(|&byte| byte != 0)
-                && (!trial || self.trial_healthy())
-            {
+            if self.cfcp_path.exists() && sample.iter().step_by(16).any(|&byte| byte != 0) {
                 thread::sleep(Duration::from_millis(500));
                 ensure!(self.child.try_wait()?.is_none(), "仪表出图后退出");
                 return Ok(());
@@ -543,20 +499,13 @@ impl Guest {
 
     pub fn read_frame(&mut self, output: &mut Vec<u8>) -> Result<()> {
         ensure!(
-            self.child.try_wait()?.is_none() && !self.link_path().join("launcher-exited").exists(),
+            self.child.try_wait()?.is_none(),
             "仪表进程已退出，{}",
             self.log.display()
         );
         output.resize(FRAME_LEN, 0);
         self.frame.read_exact_at(output, 0)?;
         Ok(())
-    }
-
-    fn trial_healthy(&self) -> bool {
-        !self.link_path().join("launcher-exited").exists()
-            && fs::metadata(self.link_path().join("ui-heartbeat"))
-                .and_then(|beat| beat.modified())
-                .is_ok_and(|time| time.elapsed().is_ok_and(|age| age < WATCHDOG_TIMEOUT))
     }
 
     #[cfg(test)]
@@ -636,112 +585,11 @@ impl Drop for Guest {
     }
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub(super) enum StartupProfile {
-    Trial,
-    Stock,
-}
-
-impl StartupProfile {
-    fn as_str(self) -> &'static str {
-        match self {
-            Self::Trial => "trial",
-            Self::Stock => "stock",
-        }
-    }
-
-    fn parse(value: &str) -> Option<Self> {
-        match value {
-            "trial" => Some(Self::Trial),
-            "stock" => Some(Self::Stock),
-            _ => None,
-        }
-    }
-}
-
-#[derive(Clone, Debug, PartialEq, Eq)]
-pub(super) struct Trial {
-    pub(super) candidate_version: String,
-    pub(super) confirmed_version: String,
-    pub(super) attempts: u8,
-    pub(super) profile: StartupProfile,
-}
-
-impl Trial {
-    pub(super) fn parse(record: &str) -> Option<Self> {
-        let fields: Vec<_> = record.split_whitespace().collect();
-        let [candidate_version, confirmed_version, attempts, profile] = fields.as_slice() else {
-            return None;
-        };
-        let valid_version = |version: &str| {
-            !version.is_empty()
-                && version.bytes().all(|byte| byte.is_ascii_alphanumeric() || b"._-".contains(&byte))
-        };
-        let attempts = attempts.parse::<u8>().ok().filter(|value| *value <= TRIAL_LIMIT)?;
-        Some(Self {
-            candidate_version: candidate_version.to_string(),
-            confirmed_version: confirmed_version.to_string(),
-            attempts,
-            profile: StartupProfile::parse(profile)?,
-        })
-        .filter(|state| valid_version(&state.candidate_version) && valid_version(&state.confirmed_version))
-    }
-
-    fn pending(&self) -> bool {
-        self.candidate_version != self.confirmed_version
-    }
-
-    pub(super) fn for_version(version: &str, previous: Option<&Self>) -> Self {
-        match previous {
-            Some(previous) if previous.candidate_version == version => previous.clone(),
-            Some(previous) => Self {
-                candidate_version: version.to_string(),
-                confirmed_version: if previous.confirmed_version == version {
-                    "none".into()
-                } else {
-                    previous.confirmed_version.clone()
-                },
-                attempts: 0,
-                profile: StartupProfile::Trial,
-            },
-            None => Self {
-                candidate_version: version.to_string(),
-                confirmed_version: "none".to_string(),
-                attempts: 0,
-                profile: StartupProfile::Trial,
-            },
-        }
-    }
-
-    pub(super) fn confirm(&mut self) {
-        self.confirmed_version.clone_from(&self.candidate_version);
-        self.attempts = 0;
-    }
-
-    fn prepare_for_boot(&mut self, confirmation: TrialConfirmation) {
-        if confirmation == TrialConfirmation::PerBoot && !self.pending() {
-            self.confirmed_version = "none".into();
-            self.attempts = 0;
-        }
-    }
-
-    fn record(&self) -> String {
-        format!("{} {} {} {}\n", self.candidate_version, self.confirmed_version,
-                self.attempts, self.profile.as_str())
-    }
-}
-
-pub enum TrialEvent {
-    Confirmed,
-    Reset(String),
-}
-
 pub struct Rig {
     volume: PathBuf,
     _lock: File,
     pub guest: Option<Guest>,
     slot: Option<PathBuf>,
-    trial: Option<Trial>,
     pub profile: u8,
 }
 
@@ -763,14 +611,10 @@ impl Rig {
             _lock: lock,
             guest: None,
             slot: None,
-            trial: None,
             profile: 2,
         };
-        rig.migrate_legacy_trial()?;
         if rig.volume.join("active").try_exists()? {
-            let (slot, trial) = rig.active()?;
-            rig.slot = Some(slot);
-            rig.trial = trial.filter(Trial::pending);
+            rig.slot = Some(rig.active()?);
         }
         Ok(rig)
     }
@@ -791,111 +635,27 @@ impl Rig {
         Ok(self.volume.join(tag))
     }
 
-    fn read_trial(&self, slot: &Path) -> Result<Option<Trial>> {
-        match fs::read(slot.join("settings/nvm").join(TRIAL_STATE)) {
-            Ok(record) => Ok(std::str::from_utf8(&record).ok().and_then(Trial::parse)),
-            Err(error) if error.kind() == io::ErrorKind::NotFound => Ok(None),
-            Err(error) => Err(error.into()),
-        }
-    }
-
-    fn save_trial(&self, slot: &Path, trial: &Trial) -> Result<()> {
-        let directory = slot.join("settings/nvm");
-        fs::create_dir_all(&directory)?;
-        let path = directory.join(TRIAL_STATE);
-        let mut state = NamedTempFile::new_in(&directory)?;
-        state.write_all(trial.record().as_bytes())?;
-        state.as_file().sync_all()?;
-        state.persist(&path)?;
-        File::open(&directory)?.sync_all()?;
-        Ok(())
-    }
-
-    fn active(&self) -> Result<(PathBuf, Option<Trial>)> {
+    fn active(&self) -> Result<PathBuf> {
         let record = fs::read_to_string(self.volume.join("active"))?;
         let tags: Vec<_> = record.split_whitespace().collect();
-        match tags.as_slice() {
-            [current] => {
-                let slot = self.slot_path(current)?;
-                ensure!(slot.join("flash.bin").is_file(), "活动固件镜像不存在");
-                let trial = self.read_trial(&slot)?;
-                Ok((slot, trial))
-            }
+        // 旧版试跑记录写成 "原厂槽 候选槽 次数"，取其中的候选槽。
+        let tag = match tags.as_slice() {
+            [current] => *current,
+            [_, candidate, _] => *candidate,
             _ => bail!("虚拟闪存的活动记录无效"),
-        }
+        };
+        let slot = self.slot_path(tag)?;
+        ensure!(slot.join("flash.bin").is_file(), "活动固件镜像不存在");
+        Ok(slot)
     }
 
-    fn save_active(&self, slot: &Path, trial: &Trial) -> Result<()> {
-        self.save_trial(slot, trial)?;
+    fn save_active(&self, slot: &Path) -> Result<()> {
         let mut marker = NamedTempFile::new_in(&self.volume)?;
         writeln!(marker, "{}", slot.file_name().unwrap().to_string_lossy())?;
         marker.as_file().sync_all()?;
         marker.persist(self.volume.join("active"))?;
         File::open(&self.volume)?.sync_all()?;
         Ok(())
-    }
-
-    fn migrate_legacy_trial(&mut self) -> Result<()> {
-        let marker = self.volume.join("active");
-        if !marker.try_exists()? {
-            return Ok(());
-        }
-        let tags: Vec<_> = fs::read_to_string(&marker)?.split_whitespace().map(str::to_owned).collect();
-        let [stock_tag, candidate_tag, attempts_tag] = tags.as_slice() else {
-            return Ok(());
-        };
-        let attempts = attempts_tag.parse::<u8>()?;
-        ensure!(attempts <= TRIAL_LIMIT && stock_tag != candidate_tag, "虚拟闪存的旧试跑记录无效");
-        let stock = self.slot_path(stock_tag)?;
-        let candidate = self.slot_path(candidate_tag)?;
-        let (_, version, _, _) = Guest::prepare(&candidate.join("flash.bin"))
-            .context("校验旧试跑候选镜像失败，保留原双槽记录")?;
-        ensure!(version.starts_with("WS."), "旧试跑候选不是 WS 固件，保留原双槽记录");
-        let trial = Trial {
-            candidate_version: version,
-            confirmed_version: STOCK_VERSION.to_string(),
-            attempts,
-            profile: if attempts == TRIAL_LIMIT { StartupProfile::Stock } else { StartupProfile::Trial },
-        };
-        self.save_active(&candidate, &trial)?;
-        fs::remove_dir_all(stock)?;
-        Ok(())
-    }
-
-    pub fn start_trial(&mut self, image: &Path, show_boot: impl FnOnce(&Path)) -> Result<String> {
-        self.install_image(Some(image), show_boot, true)
-    }
-
-    fn power_on_trial(
-        &mut self,
-        mut trial: Trial,
-        prepared: Option<PreparedImage>,
-        show_boot: impl FnOnce(&Path),
-    ) -> Result<String> {
-        let slot = self.slot.clone().context("缺少活动试跑镜像")?;
-        self.guest.take();
-        if trial.attempts < TRIAL_LIMIT {
-            trial.attempts += 1;
-            trial.profile = StartupProfile::Trial;
-        } else {
-            trial.profile = StartupProfile::Stock;
-        }
-        self.save_trial(&slot, &trial)?;
-        self.trial = Some(trial.clone());
-        let prepared = match prepared {
-            Some(prepared) => prepared,
-            None => Guest::prepare(&slot.join("flash.bin"))?,
-        };
-        ensure!(prepared.1 == trial.candidate_version, "活动镜像版本与试跑记录不一致");
-        let mut guest = Guest::launch(prepared, &slot, self.profile, true, trial.profile)?;
-        show_boot(&guest._session.path().join("image/boot-logo.mkv"));
-        if let Err(error) = guest.wait_for_frame(true) {
-            let _ = fs::copy(&guest.log, self.volume.join("failed-launcher.log"));
-            return Err(error);
-        }
-        let version = guest.version.clone();
-        self.guest = Some(guest);
-        Ok(version)
     }
 
     pub fn key(&mut self, code: u8, pressed: bool) -> Result<()> {
@@ -905,68 +665,15 @@ impl Rig {
         Ok(())
     }
 
-    pub fn poll_trial(&mut self) -> Result<Option<TrialEvent>> {
-        let Some(trial) = self.trial.clone() else { return Ok(None) };
-        let slot = self.slot.as_ref().context("缺少活动试跑镜像")?.clone();
-        if self.read_trial(&slot)?.is_some_and(|state| {
-            state.candidate_version == trial.candidate_version && !state.pending()
-        }) {
-            self.trial = None;
-            return Ok(Some(TrialEvent::Confirmed));
-        }
-        let unhealthy = match &mut self.guest {
-            Some(guest) => !guest.ota_writing()
-                && (!guest.trial_healthy() || guest.child.try_wait()?.is_some()),
-            None => true,
-        };
-        if !unhealthy {
-            return Ok(None);
-        }
-        if let Some(guest) = &self.guest {
-            let _ = fs::copy(&guest.log, self.volume.join("failed-launcher.log"));
-        }
-        self.guest.take();
-        let latest = self.read_trial(&slot)?
-            .filter(|state| state.candidate_version == trial.candidate_version)
-            .unwrap_or(trial);
-        if !latest.pending() {
-            self.trial = None;
-            return Ok(Some(TrialEvent::Confirmed));
-        }
-        let version = self.power_on_trial(latest, None, |_| {})?;
-        Ok(Some(TrialEvent::Reset(version)))
-    }
-
     pub fn shutdown(&mut self) -> Result<()> {
         self.guest.take();
-        if let (Some(slot), Some(_)) = (&self.slot, &self.trial) {
-            let state = self.read_trial(slot)?;
-            if let Some(state) = state.filter(Trial::pending) {
-                self.trial = Some(state);
-            } else {
-                self.trial = None;
-            }
-        }
         Ok(())
-    }
-
-    pub fn trial_pending(&self) -> bool {
-        self.trial.is_some()
     }
 
     pub fn install(
         &mut self,
         image: Option<&Path>,
         show_boot: impl FnOnce(&Path),
-    ) -> Result<String> {
-        self.install_image(image, show_boot, false)
-    }
-
-    fn install_image(
-        &mut self,
-        image: Option<&Path>,
-        show_boot: impl FnOnce(&Path),
-        force_trial: bool,
     ) -> Result<String> {
         let current = if self.volume.join("active").try_exists()? {
             Some(self.active()?)
@@ -981,75 +688,35 @@ impl Rig {
             pending = Some(dir);
             slot
         } else {
-            current.as_ref().map(|(slot, _)| slot.clone()).context("请先选择本地固件 BIN")?
+            current.clone().context("请先选择本地固件 BIN")?
         };
         let prepared = Guest::prepare(&slot.join("flash.bin"))?;
-        let version = prepared.1.clone();
-        ensure!(!force_trial || version.starts_with("WS."), "只支持 WS 候选固件试跑");
-        if let Some((old, _)) = &current {
+        if let Some(old) = &current {
             if old != &slot {
                 Self::copy_settings(old, &slot)?;
             }
         }
         let was_running = self.guest.is_some();
         self.shutdown()?;
-        let previous = match &current {
-            Some((old, _)) => self.read_trial(old)?,
-            None => None,
-        };
-        let mut trial = Trial::for_version(&version, previous.as_ref());
-        let resumed_trial = previous.as_ref().is_some_and(|state| {
-            state.candidate_version == version && state.pending()
-        });
-        trial.prepare_for_boot(prepared.3);
-        let start_trial = trial.pending()
-            && (force_trial || prepared.3 != TrialConfirmation::Unsupported || resumed_trial);
-        if !start_trial {
-            trial.confirm();
-        }
-
-        if start_trial {
-            self.save_active(&slot, &trial)?;
-            if let Some(dir) = pending {
-                let _ = dir.keep();
-            }
-            if let Some(old) = self.slot.replace(slot.clone()).filter(|old| old != &slot) {
-                let _ = fs::remove_dir_all(old);
-            }
-            self.trial = Some(trial.clone());
-            self.power_on_trial(trial, Some(prepared), show_boot)
-        } else {
-            let old_slot = self.slot.clone();
-            match self.boot(prepared, &slot, pending, &trial, show_boot) {
-                Ok(version) => Ok(version),
-                Err(error) => {
-                    if was_running {
-                        if let Some(old) = old_slot {
-                            let restore = Guest::prepare(&old.join("flash.bin"))
-                                .and_then(|prepared| {
-                                    let mut state = self.read_trial(&old)?.unwrap_or_else(|| Trial {
-                                        candidate_version: prepared.1.clone(),
-                                        confirmed_version: prepared.1.clone(),
-                                        attempts: 0,
-                                        profile: StartupProfile::Trial,
-                                    });
-                                    state.prepare_for_boot(prepared.3);
-                                    if state.pending() {
-                                        self.power_on_trial(state, Some(prepared), |_| {})?;
-                                        return Ok(());
-                                    }
-                                    let mut guest = Guest::launch(prepared, &old, self.profile, false, state.profile)?;
-                                    guest.wait_for_frame(false)?;
-                                    self.guest = Some(guest);
-                                    Ok(())
-                                });
-                            if let Err(restore) = restore {
-                                return Err(error.context(format!("恢复原活动镜像失败，{restore:#}")));
-                            }
+        let old_slot = self.slot.clone().filter(|old| old != &slot);
+        match self.boot(prepared, &slot, pending, show_boot) {
+            Ok(version) => Ok(version),
+            Err(error) => {
+                if was_running {
+                    if let Some(old) = old_slot {
+                        let restore = Guest::prepare(&old.join("flash.bin"))
+                            .and_then(|prepared| {
+                                let mut guest = Guest::launch(prepared, &old, self.profile)?;
+                                guest.wait_for_frame()?;
+                                self.guest = Some(guest);
+                                Ok(())
+                            });
+                        if let Err(restore) = restore {
+                            return Err(error.context(format!("恢复原活动镜像失败，{restore:#}")));
                         }
                     }
-                    Err(error)
                 }
+                Err(error)
             }
         }
     }
@@ -1080,12 +747,11 @@ impl Rig {
         prepared: PreparedImage,
         slot: &Path,
         pending: Option<TempDir>,
-        trial: &Trial,
         show_boot: impl FnOnce(&Path),
     ) -> Result<String> {
-        let mut guest = Guest::launch(prepared, slot, self.profile, false, trial.profile)?;
+        let mut guest = Guest::launch(prepared, slot, self.profile)?;
         show_boot(&guest._session.path().join("image/boot-logo.mkv"));
-        if let Err(error) = guest.wait_for_frame(false) {
+        if let Err(error) = guest.wait_for_frame() {
             let log = if pending.is_some() {
                 self.volume.join("failed-launcher.log")
             } else {
@@ -1099,10 +765,9 @@ impl Rig {
         if let Some(dir) = pending {
             let _ = dir.keep();
         }
-        self.save_active(slot, trial)?;
+        self.save_active(slot)?;
         let version = guest.version.clone();
         self.guest = Some(guest);
-        self.trial = None;
         if let Some(old) = self.slot.replace(slot.to_owned()).filter(|old| old != slot) {
             let _ = fs::remove_dir_all(old);
         }

@@ -90,7 +90,8 @@ fn display(link: &Path, cmd: &str) -> Result<String> {
     display_request(&mut stream, cmd)
 }
 
-pub fn check_trial(link: &Path, version: &str) -> Result<()> {
+/// 等待仪表通过 TCP 10086 回读自身固件版本。
+pub fn check_display_version(link: &Path, version: &str) -> Result<()> {
     let mut stream = connect(link, 10086)?;
     let timeout = Some(Duration::from_millis(300));
     stream.set_read_timeout(timeout)?;
@@ -98,7 +99,7 @@ pub fn check_trial(link: &Path, version: &str) -> Result<()> {
     let response = display_request(&mut stream, "ZHSPD1?\n")?;
     let version_prefix = format!("AE5I {version} ");
     ensure!(matches!(response.strip_prefix(&version_prefix), Some("0" | "1")),
-        "10086 未回读候选固件版本");
+        "10086 未回读仪表固件版本");
     Ok(())
 }
 

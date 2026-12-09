@@ -32,7 +32,6 @@ int property_get(const char *key, char *value, const char *fallback)
 {
     if (!strcmp(key, "ro.sdkstep0.start") || !strcmp(key, "ro.sdkstep1.start")) fallback = "1";
     if (!strcmp(key, "init.svc.pfc_server")) fallback = "running";
-    if (!strcmp(key, "ro.ae5.startup_profile")) fallback = getenv("AE5_STARTUP_PROFILE");
 #ifdef AE5_TEST_STARTUP
     if (!strncmp(key, "init.svc.", 9)) fallback = "running";
 #endif
@@ -92,7 +91,7 @@ int property_set(const char *key, const char *value)
     return 0;
 }
 
-#if defined(AE5_TEST_STARTUP) || defined(AE5_BOOT_TRIAL)
+#ifdef AE5_TEST_STARTUP
 // LinuxFB omits the DirectFB FLIP notification that starts the vendor's background stages.
 void _ZN13QBackingStore5flushERK7QRegionP7QWindowRK6QPoint(
     void *store, const void *region, void *window, const void *offset)
@@ -135,59 +134,34 @@ int _ZN13ExeSvcControl18_checkServiceStateER11QStringList(void *control, void *s
 int __system_properties_init(void) { return 0; }
 int __system_property_get(const char *key, char *value) { return property_get(key, value, ""); }
 
-#ifdef AE5_BOOT_TRIAL
-// The ARM Qt 5 QEvent stores its type after the vtable and private data pointers.
-struct qt_event { void *vtable; void *data; uint16_t type; };
-
-_Bool _ZN12QApplication6notifyEP7QObjectP6QEvent(void *app, void *receiver, const struct qt_event *event)
+// Launcher 界面线程出现首帧后标记 ui-heartbeat，并同步标记 ap-ready：
+// OtaServer 只有在热点阶段就绪后才会启动仪表的 10086 服务。
+_Bool _ZN12QApplication6notifyEP7QObjectP6QEvent(void *app, void *receiver, const void *event)
 {
-    _Bool (*notify)(void *, void *, const struct qt_event *) =
+    _Bool (*notify)(void *, void *, const void *) =
         dlsym(RTLD_NEXT, "_ZN12QApplication6notifyEP7QObjectP6QEvent");
     if (getpid() != syscall(SYS_gettid)) return notify(app, receiver, event);
-
-    enum { paint = 12, hide = 18 };
-    const unsigned type = event->type;
-    _Bool settings = 0;
-    if (receiver && (type == paint || type == hide)) {
-        typedef const void *(*meta_object)(void *);
-        // QObject's first virtual method is metaObject(), including for locally loaded activities.
-        meta_object get_meta_object = (*(meta_object **)receiver)[0];
-        const char *(*class_name)(const void *) = dlsym(RTLD_DEFAULT, "_ZNK11QMetaObject9classNameEv");
-        settings = class_name && !strcmp(class_name(get_meta_object(receiver)), "MenuSet");
-    }
     _Bool result = notify(app, receiver, event);
 
     static time_t last_beat;
-#ifdef AE5_BOOT_TRIAL
-    static int launcher_network_started;
-#endif
+    static int network_started;
     struct timespec now;
     if (clock_gettime(CLOCK_MONOTONIC, &now) == 0 && now.tv_sec != last_beat) {
         int fd = open("/sim/link/ui-heartbeat", O_WRONLY | O_CREAT | O_TRUNC | O_CLOEXEC, 0600);
         if (fd >= 0) {
             close(fd);
             last_beat = now.tv_sec;
-#ifdef AE5_BOOT_TRIAL
-            if (!launcher_network_started) {
+            if (!network_started) {
                 fd = open("/sim/link/ap-ready", O_WRONLY | O_CREAT | O_CLOEXEC, 0600);
                 if (fd >= 0) {
                     close(fd);
-                    launcher_network_started = 1;
+                    network_started = 1;
                 }
             }
-#endif
-        }
-    }
-    if (settings) {
-        if (type == hide) unlink("/sim/link/settings-visible");
-        else {
-            int fd = open("/sim/link/settings-visible", O_WRONLY | O_CREAT | O_CLOEXEC, 0600);
-            if (fd >= 0) close(fd);
         }
     }
     return result;
 }
-#endif
 
 // The stock CFCP receiver reads protocol 22 directly, without a Netlink message header.
 int socket(int domain, int type, int protocol)

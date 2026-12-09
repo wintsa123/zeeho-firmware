@@ -1,5 +1,4 @@
 use super::*;
-use crate::rig::{StartupProfile, Trial};
 use std::fs::{self, File};
 use std::io::{BufWriter, Write};
 use std::process::Command as Process;
@@ -641,77 +640,14 @@ fn speed_cap_test_displays_above_25() -> Result<()> {
 }
 
 #[test]
-fn trial_state_rejects_corruption_and_preserves_same_version_attempts() {
-    assert!(Trial::parse("broken state").is_none());
-    assert!(Trial::parse("WS.2.24 none 4 trial").is_none());
-    let state = Trial::parse("WS.2.24 none 3 stock\n").unwrap();
-    assert_eq!(Trial::for_version("WS.2.24", Some(&state)), state);
-    let next = Trial::for_version("WS.2.25", Some(&state));
-    assert_eq!(next.candidate_version, "WS.2.25");
-    assert_eq!(next.confirmed_version, "none");
-    assert_eq!(next.attempts, 0);
-    assert_eq!(next.profile, StartupProfile::Trial);
-    let mut trial = Trial::parse("WS.2.24 none 2 trial\n").unwrap();
-    trial.confirm();
-    assert_eq!(trial.confirmed_version, "WS.2.24");
-    assert_eq!(trial.attempts, 0);
-    assert_eq!(state.attempts, 3);
-}
-
-#[test]
-fn migrates_legacy_trial_to_its_validated_candidate_slot() -> Result<()> {
-    let images = Path::new(PROJECT).join("images");
-    let volume = tempfile::tempdir_in(runtime())?;
-    let stock = volume.path().join("slot-stock");
-    let candidate = volume.path().join("slot-candidate");
-    fs::create_dir_all(&stock)?;
-    fs::create_dir_all(&candidate)?;
-    std::os::unix::fs::symlink(images.join("GEMINI_PACK..BIN"), stock.join("flash.bin"))?;
-    std::os::unix::fs::symlink(images.join("GEMINI_PACK_WS.2.31.BIN"), candidate.join("flash.bin"))?;
-    fs::write(volume.path().join("active"), "slot-stock slot-candidate 2\n")?;
-
-    let rig = Rig::open(volume.path().into())?;
-    assert_eq!(fs::read_to_string(volume.path().join("active"))?, "slot-candidate\n");
-    assert!(!stock.exists());
-    assert_eq!(fs::read_to_string(candidate.join("settings/nvm/ae5-boot-state"))?,
-        "WS.2.31 SW.1.01.15 2 trial\n");
-    assert!(rig.trial_pending());
-    Ok(())
-}
-
-#[test]
-fn keeps_legacy_trial_slots_when_candidate_validation_fails() -> Result<()> {
-    let volume = tempfile::tempdir_in(runtime())?;
-    let stock = volume.path().join("slot-stock");
-    let candidate = volume.path().join("slot-candidate");
-    fs::create_dir_all(&stock)?;
-    fs::create_dir_all(&candidate)?;
-    fs::write(stock.join("flash.bin"), b"factory image")?;
-    fs::write(candidate.join("flash.bin"), b"corrupt candidate")?;
-    let active = "slot-stock slot-candidate 2\n";
-    fs::write(volume.path().join("active"), active)?;
-
-    assert!(Rig::open(volume.path().into()).is_err());
-    assert_eq!(fs::read_to_string(volume.path().join("active"))?, active);
-    assert!(stock.exists() && candidate.exists());
-    Ok(())
-}
-
-fn boot_trial_image() -> PathBuf {
-    std::env::var_os("AE5_BOOT_TRIAL_IMAGE").map(PathBuf::from).unwrap_or_else(|| {
-        Path::new(PROJECT).join("images/GEMINI_PACK_WS.2.31.BIN")
-    })
-}
-
-#[test]
 #[ignore = "requires the bundled QEMU runtime and WS.2.29 BIN"]
 fn carplay_receiver_reports_unconfigured_hardware_mfi_identity() -> Result<()> {
-    let image = std::env::var_os("AE5_BOOT_TRIAL_IMAGE")
+    let image = std::env::var_os("AE5_CARPLAY_IMAGE")
         .map(PathBuf::from)
-        .context("AE5_BOOT_TRIAL_IMAGE must point to WS.2.29")?;
+        .context("AE5_CARPLAY_IMAGE must point to WS.2.29")?;
     let volume = tempfile::tempdir_in(runtime())?;
     let mut rig = Rig::open(volume.path().into())?;
-    assert_eq!(rig.start_trial(&image, |_| {})?, "WS.2.29");
+    assert_eq!(rig.install(Some(&image), |_| {})?, "WS.2.29");
     let link = rig.guest.as_ref().unwrap().link_path().to_path_buf();
     let log = link.join("carplay.log");
     let deadline = std::time::Instant::now() + Duration::from_secs(8);
@@ -722,10 +658,10 @@ fn carplay_receiver_reports_unconfigured_hardware_mfi_identity() -> Result<()> {
     assert!(receiver.contains("carplay service_started"), "{receiver}");
     assert!(receiver.contains("carplay mfi_bus_unconfigured"), "{receiver}");
 
-    File::options().write(true).open(link.join("p2ptoolserver-start"))?.write_all(b"1\n")?;
-    let ready = std::time::Instant::now() + Duration::from_secs(3);
-    while !link.join("p2ptoolserver-requested").exists() && std::time::Instant::now() < ready {
-        thread::sleep(Duration::from_millis(50));
+    // P2P 服务由台架直接提供，这里等待 10086 端口就绪。
+    let ready = std::time::Instant::now() + Duration::from_secs(30);
+    while crate::media::connect(&link, 10086).is_err() && std::time::Instant::now() < ready {
+        thread::sleep(Duration::from_millis(100));
     }
     let mut stream = crate::media::connect(&link, 10086)?;
     stream.write_all(concat!(
@@ -742,151 +678,27 @@ fn carplay_receiver_reports_unconfigured_hardware_mfi_identity() -> Result<()> {
 }
 
 #[test]
-#[ignore = "requires the bundled QEMU runtime and the boot trial BIN"]
-fn boot_trial_confirms_when_settings_page_opens() -> Result<()> {
-    let volume = tempfile::tempdir_in(runtime())?;
-    let image = boot_trial_image();
-    let version = std::env::var("AE5_BOOT_TRIAL_VERSION").unwrap_or_else(|_| "WS.2.31".into());
-    let mut rig = Rig::open(volume.path().into())?;
-    assert_eq!(rig.start_trial(&image, |_| {})?, version);
-    rig.guest.as_mut().unwrap().set_vehicle(Vehicle::default())?;
-    let link = rig.guest.as_ref().unwrap().link_path().to_path_buf();
-    let marker = volume.path().join("active");
-    let active = volume.path().join(fs::read_to_string(&marker)?.trim());
-    let state_path = active.join("settings/nvm/ae5-boot-state");
-    let pending = fs::read_to_string(&state_path)?;
-    assert_eq!(pending, format!("{version} none 1 trial\n"));
-
-    fn press(rig: &mut Rig, key: u8) -> Result<()> {
-        rig.key(key, true)?;
-        thread::sleep(Duration::from_millis(120));
-        rig.key(key, false)?;
-        thread::sleep(Duration::from_millis(250));
-        Ok(())
-    }
-    press(&mut rig, 0xd4)?;
-    assert!(!link.join("settings-visible").exists());
-    thread::sleep(Duration::from_millis(1100));
-    assert!(rig.poll_trial()?.is_none(), "打开其他页面不得确认");
-    press(&mut rig, 0xd5)?;
-    press(&mut rig, 0xd3)?;
-    press(&mut rig, 0xd4)?;
-    save_frame(&mut rig, "boot-trial-settings.ppm")?;
-    anyhow::ensure!(link.join("settings-visible").exists(), "SET 未打开仪表设置页");
-
-    let deadline = std::time::Instant::now() + Duration::from_secs(4);
-    let mut confirmation = None;
-    while std::time::Instant::now() < deadline {
-        confirmation = rig.poll_trial()?;
-        if matches!(confirmation, Some(TrialEvent::Confirmed)) { break; }
-        thread::sleep(Duration::from_millis(100));
-    }
-    anyhow::ensure!(matches!(confirmation, Some(TrialEvent::Confirmed)),
-        "设置页打开后未确认，状态：{}，启动日志：{}",
-        fs::read_to_string(&state_path)?, fs::read_to_string(&rig.guest.as_ref().unwrap().log)?);
-    assert!(!link.join("p2ptoolserver-requested").exists(),
-        "进入设置页确认不得依赖 TCP 10086 服务");
-    let active = volume.path().join(fs::read_to_string(&marker)?.trim());
-    assert_eq!(fs::read_to_string(active.join("settings/nvm/ae5-boot-state"))?,
-        format!("{version} {version} 0 trial\n"));
-    press(&mut rig, 0xd5)?;
-    save_frame(&mut rig, "boot-trial-confirmed.ppm")?;
-    if version == "WS.2.31" {
-        assert_eq!(rig.install(None, |_| {})?, version);
-        assert!(rig.trial_pending());
-        assert_eq!(fs::read_to_string(&state_path)?, format!("{version} none 1 trial\n"));
-        save_frame(&mut rig, "boot-trial-rearmed.ppm")?;
-        assert_eq!(rig.install(None, |_| {})?, version);
-        assert_eq!(fs::read_to_string(&state_path)?, format!("{version} none 2 trial\n"));
-        return rig.shutdown();
-    }
-    rig.shutdown()?;
-    drop(rig);
-    let mut rig = Rig::open(volume.path().into())?;
-    assert_eq!(rig.install(Some(&image), |_| {})?, version);
-    assert!(!rig.trial_pending());
-    println!("打开设置页即可确认试跑，无需热点或 TCP 10086 回读");
-    Ok(())
-}
-
-#[test]
-#[ignore = "requires the bundled QEMU runtime and the boot trial BIN"]
-fn boot_trial_counts_normal_shutdowns_and_fourth_boot_uses_stock() -> Result<()> {
-    let volume = tempfile::tempdir_in(runtime())?;
-    let mut rig = Rig::open(volume.path().into())?;
-    let image = boot_trial_image();
-    let version = std::env::var("AE5_BOOT_TRIAL_VERSION").unwrap_or_else(|_| "WS.2.31".into());
-    let marker = volume.path().join("active");
-    let attempts = || -> Result<String> {
-        let slot = volume.path().join(fs::read_to_string(&marker)?.trim());
-        Ok(fs::read_to_string(slot.join("settings/nvm/ae5-boot-state"))?
-            .split_whitespace().nth(2).unwrap().into())
-    };
-
-    assert_eq!(rig.start_trial(&image, |_| {})?, version);
-    assert_eq!(attempts()?, "1");
-    save_frame(&mut rig, "boot-trial-attempt-1.ppm")?;
-    assert_eq!(rig.install(None, |_| {})?, version);
-    assert_eq!(attempts()?, "2");
-    save_frame(&mut rig, "boot-trial-attempt-2.ppm")?;
-    let guest = rig.guest.as_ref().unwrap();
-    let ignition = std::os::unix::net::UnixDatagram::unbound()?;
-    ignition.connect(guest.link_path().join("cfcp"))?;
-    let mut report = [0u8; 72];
-    report[..4].copy_from_slice(&[72, 0, 68, 0]);
-    report[16..20].copy_from_slice(&0x2140_0030u32.to_le_bytes());
-    report[24] = 1;
-    report[68] = 0x99;
-    ignition.send(&report)?;
-    report[68] = 0x55;
-    ignition.send(&report)?;
-    thread::sleep(Duration::from_millis(300));
-    assert_eq!(attempts()?, "2", "KL15 关机事件不得减少试跑次数");
-
-    assert_eq!(rig.install(None, |_| {})?, version);
-    assert_eq!(attempts()?, "3");
-    save_frame(&mut rig, "boot-trial-attempt-3.ppm")?;
-    rig.shutdown()?;
-    drop(rig);
-
-    let mut rig = Rig::open(volume.path().into())?;
-    assert_eq!(rig.install(None, |_| {})?, version);
-    let link = rig.guest.as_ref().unwrap().link_path().to_path_buf();
-    assert_eq!(fs::read_to_string(link.join("startup-profile"))?, "stock\n");
-    assert_eq!(fs::read_to_string(link.join("startup-actions"))?, concat!(
-        "    start pfc_server\n    start resourcemanager\n    start readbtchip_stock\n",
-        "    start vsserver\n    start asserver\n    mkdir /tmp/sp/media/flash/userdata/MCULog\n",
-        "    export SDK_LATE_START \"init.svc.bluetooth_server;init.svc.asserver;init.svc.vsserver\"\n",
-        "    setprop ro.start.Launcher 1",
-    ));
-    let rc = fs::read_to_string(rig.guest.as_ref().unwrap().firmware_root().join("rootfs/init.rc"))?;
-    assert!(rc.contains("on property:ro.systemstartup.done=1\n    start nwserver\n    start startAp_p2pl\n    start carlifeserver\n"));
-    assert!(rc.contains("service readbtchip_stock /bin/sh /usr/local/bin/read_bt_chip.sh\n"));
-    assert_eq!(attempts()?, "3");
-    save_frame(&mut rig, "boot-trial-stock.ppm")?;
-    println!("KL15 关机保留计数，前三次启动试跑，第四次使用原厂启动顺序");
-    Ok(())
-}
-
-#[test]
 #[ignore = "requires the bundled QEMU runtime and both firmware BINs"]
 fn p2p_ota_reboots_the_guest() -> Result<()> {
     let image = std::env::var_os("AE5_OTA_IMAGE").map(PathBuf::from)
-        .unwrap_or_else(|| Path::new(PROJECT).join("images/GEMINI_PACK_WS.2.31.BIN"));
-    let version = std::env::var("AE5_OTA_VERSION").unwrap_or_else(|_| "WS.2.31".into());
+        .unwrap_or_else(|| Path::new(PROJECT).join("images/GEMINI_PACK_WS.2.32.BIN"));
+    let version = std::env::var("AE5_OTA_VERSION").unwrap_or_else(|_| "WS.2.32".into());
     let stock = Path::new(PROJECT).join("images/GEMINI_PACK..BIN");
     let volume = tempfile::tempdir_in(runtime())?;
     let (engine, events, worker) = Engine::start(Rig::open(volume.path().to_owned())?);
     let (tx, rx) = mpsc::sync_channel(1);
-    engine.install(Some(image), false, false, Some(tx))?;
+    engine.install(Some(image), false, Some(tx))?;
     assert_eq!(rx.recv()??, version);
     let initial_link = engine.endpoint.lock().unwrap().clone().unwrap();
     let server = OtaServer::start(0, engine.endpoint.clone(), |message| println!("{message}"))?;
     let result = (|| -> Result<()> {
-        let deadline = std::time::Instant::now() + Duration::from_secs(10);
-        while !initial_link.join("p2ptoolserver-requested").exists() {
+        // P2P 服务由台架直接提供：等待 10086 端口就绪，同时接受固件的启动请求。
+        let deadline = std::time::Instant::now() + Duration::from_secs(30);
+        while !initial_link.join("p2ptoolserver-requested").exists()
+            && crate::media::connect(&initial_link, 10086).is_err()
+        {
             anyhow::ensure!(std::time::Instant::now() < deadline, "P2P 服务未启动");
-            thread::sleep(Duration::from_millis(100));
+            thread::sleep(Duration::from_millis(200));
         }
         thread::sleep(Duration::from_millis(200));
         let mut stream = crate::media::connect(&initial_link, 10086)?;
@@ -932,54 +744,25 @@ fn native_ota_reboots_the_guest() -> Result<()> {
     let old = root.join("GEMINI_PACK..BIN");
     let ws = std::env::var_os("AE5_OTA_IMAGE")
         .map(PathBuf::from)
-        .unwrap_or_else(|| root.join("GEMINI_PACK_WS.2.31.BIN"));
-    let version = std::env::var("AE5_OTA_VERSION").unwrap_or_else(|_| "WS.2.31".into());
+        .unwrap_or_else(|| root.join("GEMINI_PACK_WS.2.32.BIN"));
+    let version = std::env::var("AE5_OTA_VERSION").unwrap_or_else(|_| "WS.2.32".into());
     let volume = tempfile::tempdir_in(runtime())?;
     let (engine, events, worker) = Engine::start(Rig::open(volume.path().to_owned())?);
     let (tx, rx) = mpsc::sync_channel(1);
-    engine.install(Some(ws.clone()), false, false, Some(tx))?;
+    engine.install(Some(ws.clone()), false, Some(tx))?;
     assert_eq!(rx.recv()??, version);
     let marker = fs::read_to_string(volume.path().join("active"))?;
     let initial_link = engine.endpoint.lock().unwrap().clone().unwrap();
-    let state_path = volume
-        .path()
-        .join(marker.trim())
-        .join("settings/nvm/ae5-boot-state");
-    if let Ok(state) = fs::read_to_string(&state_path) {
-        let fields: Vec<_> = state.split_whitespace().collect();
-        if fields.len() == 4 && fields[0] != fields[1] {
-            let press = |key| {
-                engine.send(super::Command::Key(key, true));
-                thread::sleep(Duration::from_millis(120));
-                engine.send(super::Command::Key(key, false));
-                thread::sleep(Duration::from_millis(250));
-            };
-            press(0xd4);
-            press(0xd5);
-            press(0xd3);
-            if initial_link.join("settings-visible").exists() {
-                press(0xd5);
-            }
-            press(0xd4);
-            let deadline = std::time::Instant::now() + Duration::from_secs(8);
-            loop {
-                let state = fs::read_to_string(&state_path)?;
-                if state.split_whitespace().nth(1) == Some(version.as_str()) {
-                    break;
-                }
-                anyhow::ensure!(
-                    std::time::Instant::now() < deadline,
-                    "OTA 台架用例在原厂设置流程中未确认试跑固件: {state}"
-                );
-                thread::sleep(Duration::from_millis(100));
-            }
-        }
-    }
     let server = OtaServer::start(0, engine.endpoint.clone(), |msg| println!("{msg}"))?;
     let result = (|| -> Result<()> {
+        let ready = std::time::Instant::now() + Duration::from_secs(30);
+        while crate::media::connect(&initial_link, 10086).is_err() {
+            anyhow::ensure!(std::time::Instant::now() < ready, "P2P 服务未启动");
+            thread::sleep(Duration::from_millis(200));
+        }
         assert!(client(server.address.port(), &["--info"])?.contains(&format!("AE5I {version}")));
-        let deadline = std::time::Instant::now() + Duration::from_secs(5);
-        while let Err(error) = crate::media::check_trial(&initial_link, &version) {
+        let deadline = std::time::Instant::now() + Duration::from_secs(30);
+        while let Err(error) = crate::media::check_display_version(&initial_link, &version) {
             anyhow::ensure!(std::time::Instant::now() < deadline, "{error:#}");
             thread::sleep(Duration::from_millis(100));
         }

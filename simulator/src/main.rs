@@ -9,7 +9,7 @@ mod tests;
 use anyhow::{anyhow, bail, Context, Result};
 use gtk::{cairo, gdk, glib, prelude::*};
 use ota::OtaServer;
-use rig::{runtime, Guest, Rig, TrialEvent, Vehicle, FRAME_LEN, HEIGHT, PROJECT, WIDTH};
+use rig::{runtime, Guest, Rig, Vehicle, FRAME_LEN, HEIGHT, PROJECT, WIDTH};
 use std::cell::{Cell, RefCell};
 use std::collections::{HashMap, HashSet};
 use std::fs;
@@ -29,7 +29,6 @@ type InstallReply = mpsc::SyncSender<Result<String>>;
 struct Install {
     image: Option<PathBuf>,
     from_phone: bool,
-    trial: bool,
     reply: Option<InstallReply>,
 }
 
@@ -93,7 +92,6 @@ impl Engine {
         &self,
         image: Option<PathBuf>,
         from_phone: bool,
-        trial: bool,
         reply: Option<InstallReply>,
     ) -> Result<()> {
         if self.busy.swap(true, Ordering::AcqRel) {
@@ -108,7 +106,7 @@ impl Engine {
             (None, false) => "正在从虚拟闪存启动".into(),
         };
         self.emit(Event::Status(status));
-        if self.commands.send(Command::Install(Install { image, from_phone, trial, reply })).is_err() {
+        if self.commands.send(Command::Install(Install { image, from_phone, reply })).is_err() {
             self.busy.store(false, Ordering::Release);
             bail!("台架已关闭");
         }
@@ -182,9 +180,7 @@ impl Engine {
                     if let Ok(version) = &result {
                         *self.version.lock().unwrap() = version.clone();
                         self.emit(Event::Booted(version.clone()));
-                        let message = if rig.trial_pending() {
-                            format!("{version} 待确认 · 驻车时用 SET 打开设置")
-                        } else if job.from_phone {
+                        let message = if job.from_phone {
                             format!("OTA 刷写成功 · {version} 已启动")
                         } else {
                             format!("{version} 已启动")
@@ -225,36 +221,13 @@ impl Engine {
                 match guest.board_requests() {
                     Ok(Some(path)) => {
                         let reply = self.local_install.lock().unwrap().take();
-                        match self.install(Some(path), true, false, reply) {
+                        match self.install(Some(path), true, reply) {
                             Ok(()) => continue,
                             Err(error) => self.emit(Event::Error(error.to_string())),
                         }
                     }
                     Err(error) => self.emit(Event::Error(format!("虚拟闪存请求失败，{error:#}"))),
                     Ok(None) => (),
-                }
-            }
-            if !exited && !self.busy.load(Ordering::Acquire) {
-                match rig.poll_trial() {
-                    Ok(Some(TrialEvent::Confirmed)) => self.emit(Event::Status("候选固件已通过 SET 确认".into())),
-                    Ok(Some(TrialEvent::Reset(version))) => {
-                        *self.endpoint.lock().unwrap() = rig.guest.as_ref().map(|guest| guest.link_path().to_owned());
-                        if let Some(guest) = &mut rig.guest {
-                            if let Err(error) = guest.set_vehicle(vehicle) {
-                                self.emit(Event::Error(format!("写入模拟车况失败，{error:#}")));
-                            }
-                        }
-                        *self.version.lock().unwrap() = version.clone();
-                        self.emit(Event::Booted(version.clone()));
-                        self.emit(Event::RangeAvailable(rig.guest.as_ref().is_some_and(Guest::has_range)));
-                        self.emit(Event::Status(format!("台架看门狗复位 · {version} 已启动")));
-                    }
-                    Ok(None) => (),
-                    Err(error) => {
-                        exited = true;
-                        *self.endpoint.lock().unwrap() = None;
-                        self.emit(Event::Error(format!("试跑状态更新失败，{error:#}")));
-                    }
                 }
             }
             if let Some(guest) = rig.guest.as_mut().filter(|_| !exited) {
@@ -298,11 +271,7 @@ impl Engine {
                 }));
             }
         };
-        let result = if job.trial {
-            job.image.as_deref().context("试跑需要候选固件 BIN").and_then(|image| rig.start_trial(image, show_boot))
-        } else {
-            rig.install(job.image.as_deref(), show_boot)
-        };
+        let result = rig.install(job.image.as_deref(), show_boot);
         if let Some(animation) = animation {
             let _ = animation.join();
         }
@@ -884,7 +853,7 @@ fn display(engine: Engine, events: mpsc::Receiver<Event>, profile: u8, mapping: 
             let result = if via_http {
                 engine.flash_local(image.unwrap())
             } else {
-                engine.install(image, false, false, None)
+                engine.install(image, false, None)
             };
             if let Err(error) = result {
                 show_error(&window, &error.to_string());
@@ -1019,13 +988,10 @@ fn main() -> Result<()> {
     let mut image = None;
     let mut volume = runtime().join("flash");
     let mut profile = 2;
-    let mut trial = false;
     let mut args = std::env::args_os().skip(1);
     while let Some(arg) = args.next() {
         if arg == "--volume" {
             volume = args.next().context("请为 --volume 指定目录")?.into();
-        } else if arg == "--trial" {
-            trial = true;
         } else if arg == "--profile" {
             profile = match args.next().as_deref().and_then(|value| value.to_str()) {
                 Some("25") => 2,
@@ -1033,7 +999,7 @@ fn main() -> Result<()> {
                 _ => bail!("--profile 仅支持 25 或 50"),
             };
         } else if arg == "--help" || arg == "-h" {
-            println!("AE5i 固件台架\n用法：ae5i-firmware-rig [固件.BIN] [--trial] [--volume 虚拟闪存目录] [--profile 25|50]");
+            println!("AE5i 固件台架\n用法：ae5i-firmware-rig [固件.BIN] [--volume 虚拟闪存目录] [--profile 25|50]");
             return Ok(());
         } else if image.is_none() {
             image = Some(PathBuf::from(arg));
@@ -1041,11 +1007,8 @@ fn main() -> Result<()> {
             bail!("只能打开一个固件 BIN");
         }
     }
-    if trial && image.is_none() {
-        bail!("--trial 需要候选固件 BIN");
-    }
     if image.is_none() && !volume.join("active").exists() {
-        image = Some(Path::new(PROJECT).join("images/GEMINI_PACK_WS.2.31.BIN"));
+        image = Some(Path::new(PROJECT).join("images/GEMINI_PACK_WS.2.32.BIN"));
     }
     if std::env::var_os("DISPLAY").is_none()
         && std::env::var_os("WAYLAND_DISPLAY").is_none()
@@ -1062,7 +1025,7 @@ fn main() -> Result<()> {
         server,
         stopping,
     } = display(engine.clone(), events, profile, Rc::new(RefCell::new(load_key_map(&runtime().join("keymap.json")))))?;
-    engine.install(image, false, trial, None)?;
+    engine.install(image, false, None)?;
     gtk::main();
     timer.remove();
     server.borrow_mut().take();
