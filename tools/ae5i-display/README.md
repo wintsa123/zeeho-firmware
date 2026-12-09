@@ -59,21 +59,23 @@ AE5_PROJECTION_RIG_TEST=1 AE5_CARPLAY_SCREEN_TEST="$PWD/build/carplay-screen/car
   projection_page_switches_protocol_and_returns_to_dashboard -- --ignored --nocapture
 ```
 
-## WS.2.27 启动顺序试跑
+## WS.2.32 恢复原厂启动顺序
 
-使用已归档的 WS.2.26 BIN、其解包后的系统库和 Qt 5 头文件构建。下面的 `QT5_HEADERS` 指向包含 `QtCore`、`QtGui` 和 `QtWidgets` 的目录。
+WS.2.21 到 WS.2.31 之间的启动顺序改动和试跑机制已整体撤回：不再有 `ae5-boot-profile.sh` 启动计数脚本，不再有 `ro.ae5.startup_profile` 属性分支，不再有仪表上的启动次数显示。启动顺序、蓝牙芯片探测和 `libexesvc` 恢复为原厂 `SW.1.01.15` 的实现，投屏菜单、CarLife／CarPlay、P2P 和表显改动保留。
+
+使用已归档的 WS.2.31 BIN、其解包后的系统库和 Qt 5 头文件构建。下面的 `QT5_HEADERS` 指向包含 `QtCore`、`QtGui` 和 `QtWidgets` 的目录。投影菜单库用 `--diagnostics` 构建，只包含 CarPlay 诊断，不含试跑钩子。
 
 ```sh
-mkdir -p build/ws227-base
-python3 tools/firmware_image.py images/GEMINI_PACK_WS.2.26.BIN build/ws227-base
+mkdir -p build/ws232-base
+python3 tools/firmware_image.py images/GEMINI_PACK_WS.2.31.BIN build/ws232-base
 tools/ae5i-display/build-projection-menu.sh "$QT5_HEADERS" \
-  build/ws227-base/filesystems build/ws227-projection WS.2.27
-python3 tools/ae5i-display/build-boot-trial-ws227.py \
-  images/GEMINI_PACK_WS.2.26.BIN build/GEMINI_PACK_WS.2.27.BIN \
-  --menu build/ws227-projection/libae5projection.so
+  build/ws232-base/filesystems build/ws232-projection --diagnostics
+python3 tools/ae5i-display/build-stock-startup-ws232.py \
+  images/GEMINI_PACK_WS.2.31.BIN build/GEMINI_PACK_WS.2.32.BIN \
+  --menu build/ws232-projection/libae5projection.so
 ```
 
-构建器运行状态脚本测试，并核对分区完整性、文件权限和版本回执。输出 BIN 和同名校验报告须使用新路径。
+构建器核对分区完整性、文件权限和版本回执，并拒绝仍带试跑钩子的投影库。输出 BIN 和同名校验报告须使用新路径。
 
 ## WS.2.29 CarPlay 接收端与硬件 MFi
 

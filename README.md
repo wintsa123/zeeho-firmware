@@ -1,6 +1,6 @@
 # AE5i 固件与仪表模拟器
 
-**WS.2.27** 启动顺序试跑包从归档的 **WS.2.26** 增量打包。固件源自极核 AE5i 原厂仪表 `SW.1.01.15`。
+**WS.2.32** 从归档的 **WS.2.31** 增量打包，撤回启动顺序试跑、启动计数和仪表上的次数显示。固件源自极核 AE5i 原厂仪表 `SW.1.01.15`。
 
 | 路径 | 内容 |
 | --- | --- |
@@ -14,15 +14,13 @@
 
 归档内含 WS 新增和修改部分的源码。原厂 Launcher、系统库、内核及 MCU 固件以原始二进制保留。
 
-## WS.2.27 启动顺序试跑包
+## WS.2.32 恢复原厂启动顺序
 
-WS.2.27 在 `init.rc` 启动 Launcher 前设置 `ro.ae5.startup_profile=trial|stock`。前三次未确认的启动采用试跑顺序，第四次继续启动同一份 WS.2.27 镜像，采用原厂 SW.1.01.15 的服务顺序和 Launcher 等待项。Launcher 的 `ro.systemstartup.done` 阶段启动热点。正常 KL15 关机不减少试跑次数，物理 SET 打开设置页后即确认试跑。
+WS.2.21 到 WS.2.31 之间的启动顺序改动和试跑机制已整体撤回。WS.2.32 不再写 `ro.ae5.startup_profile`，不再运行 `/sbin/ae5-boot-profile.sh` 启动计数脚本，仪表上也不再显示启动次数。启动脚本、蓝牙芯片探测和 `libexesvc` 恢复为原厂 `SW.1.01.15` 的实现，投屏菜单、CarLife／CarPlay、P2P 和表显改动保留。
 
-[WS.2.31 测试包](images/GEMINI_PACK_WS.2.31.BIN) · [校验报告](images/GEMINI_PACK_WS.2.31.BIN.report.json)
+[WS.2.32 测试包](images/GEMINI_PACK_WS.2.32.BIN) · [校验报告](images/GEMINI_PACK_WS.2.32.BIN.report.json)
 
-物理 SET 打开仪表设置页并完成绘制后，投屏库确认试跑。候选版本、确认版本、次数和启动顺序原子写入 `/media/flash/nvm/ae5-boot-state`。同版本重刷保留记录，新 WS 版本开始新一轮试跑。
-
-WS.2.31 将设置页确认改为清零本轮试跑次数。下一次完整启动重新从 `1/3` 计数。连续三次启动未打开设置页时，第四次使用原厂启动顺序。
+实车烧录 WS.2.31 并确认开机正常后，试跑顺序与启动计数对本车没有用处，WS.2.32 因此直接使用原厂服务顺序。Launcher 仍在 `ro.systemstartup.done` 阶段启动 CarLife 与 CarPlay 服务，投屏库改为只带 CarPlay 诊断的构建。
 
 ## WS.2.12 CarLife 热点传输
 
@@ -70,12 +68,12 @@ cd /vol1/1000/project/ae5-firmware
 
 ```bash
 python3 tools/push_dash.py --host 127.0.0.1 --info
-python3 tools/push_dash.py --host 127.0.0.1 images/GEMINI_PACK_WS.2.31.BIN
+python3 tools/push_dash.py --host 127.0.0.1 images/GEMINI_PACK_WS.2.32.BIN
 CARGO_TARGET_DIR="$PWD/.runtime/rust-target" cargo test --locked \
   --manifest-path simulator/Cargo.toml
 ```
 
-仪表固件处理 OTA 分片、ZIP 校验和安装确认。模拟板卡校验 GEMINI 包后，由 ARM 适配层写入文件支持的虚拟升级分区。Rust 台架保留当前窗口，退出旧 ARM 进程并启动已写入的镜像。常规镜像出图后切换活动槽，启动失败时尝试恢复原活动镜像。试跑镜像通过包校验后即成为活动镜像，以便异常复位时继续从同一镜像启动。
+仪表固件处理 OTA 分片、ZIP 校验和安装确认。模拟板卡校验 GEMINI 包后，由 ARM 适配层写入文件支持的虚拟升级分区。Rust 台架保留当前窗口，退出旧 ARM 进程并启动已写入的镜像。新镜像出图后切换活动槽，启动失败时恢复原活动镜像。
 
 「ZeehoMB 离线推送」里的壁纸 ZIP 走仪表的壁纸接口。动作音效 MP3、表显开关和速度卡设置需要支持这些功能的 WS 固件，已用 WS.2.02 验证固件回执，并核对虚拟用户分区里解包后的壁纸和生成的音效包。
 
@@ -85,26 +83,26 @@ CARGO_TARGET_DIR="$PWD/.runtime/rust-target" cargo test --locked \
 
 桌面版支持与 AE5i `SW.1.01.15` 布局兼容的 GEMINI 包。原厂 U-Boot 和 Linux 4.9.217 针对 Sunplus Gemini 板卡。整机启动、eCos、GD32、CAN 和蓝牙外设需要对应的板级模型。
 
-## 桌面台架试跑与回退
+## 桌面台架刷写与回退
 
 ```bash
-./simulator/run images/GEMINI_PACK_WS.2.31.BIN --trial --volume .runtime/boot-trial
+./simulator/run images/GEMINI_PACK_WS.2.32.BIN --volume .runtime/flash
 ```
 
-候选 BIN 成为唯一活动镜像，试跑状态保存在其 NVM。在主页按「↓」选中设置并按 SET。设置页打开并绘制后即确认试跑，不需要驻车状态或等待热点、TCP `10086` 回读。正常 KL15 关机保留已累计次数，连续三次未确认后，第四次启动使用原厂服务顺序。
+候选 BIN 通过结构校验后成为活动镜像，设置与闪存内容保存在虚拟 NVM。启动失败时台架会把候选的 `launcher.log` 写到虚拟闪存目录的 `failed-launcher.log`，并恢复原活动镜像。
 
-Launcher 退出或界面线程停止响应时，台架会模拟看门狗复位。QEMU 测试验证设置页确认、KL15 关机保留次数及第四次启动的原厂服务顺序。旧双槽记录迁移时先校验候选镜像，再更新活动记录并清理旧原厂槽。
+台架直接提供仪表的 P2P 服务（原厂的启动顺序把该服务交给 init 的属性触发链，台架没有那条链路），并保持 `/sim/link/p2ptoolserver-start` 读端吸收固件与 OTA 服务的启动请求。等待 10086 就绪后再跑 OTA 回归：
 
 ```bash
 CARGO_TARGET_DIR="$PWD/.runtime/rust-target" cargo test --locked \
-  --manifest-path simulator/Cargo.toml boot_trial -- --ignored --test-threads=1 --nocapture
+  --manifest-path simulator/Cargo.toml ota_reboots_the_guest -- --ignored --test-threads=1 --nocapture
 ```
 
-桌面台架使用 QEMU 用户态执行 Launcher，并模拟看门狗和网络。实物台架验收包括原厂 init 服务时序、看门狗复位、正常关机、冷断电、物理 SET、驻车信号、热点和 `10086` 链路。
+桌面台架使用 QEMU 用户态执行 Launcher，并模拟网络。实物台架验收包括原厂 init 服务时序、正常关机、冷断电、物理 SET、驻车信号、热点和 `10086` 链路。
 
 ## WS.2.07 仪表原始报文采样
 
-1. 在仪表台架加载 `images/GEMINI_PACK_WS.2.31.BIN`。使用原有车况控件，或通过「发送原始报文」输入 CFCP 属性 ID 和十六进制负载。
+1. 在仪表台架加载 `images/GEMINI_PACK_WS.2.32.BIN`。使用原有车况控件，或通过「发送原始报文」输入 CFCP 属性 ID 和十六进制负载。
 2. 实车测试时，在同一次仪表开机内先让云盒完成定位，并包含一段静止和一段行驶。每个阶段都把手机连到仪表 Wi-Fi 并分别导出一份，以免后到的同类报文覆盖上一阶段。
 3. 在 Zeehomb 的日志页点击「测试：读取仪表原始报文」。导出 `ae5i-samples-*.txt`，与常规应用日志分开。
 
@@ -127,8 +125,8 @@ CARGO_TARGET_DIR="$PWD/.runtime/rust-target" cargo test --locked \
 
 ```bash
 (cd images && sha256sum -c SHA256SUMS)
-python3 tools/firmware_image.py images/GEMINI_PACK_WS.2.31.BIN --verify-only
-./tools/unpack-ws.py images/GEMINI_PACK_WS.2.31.BIN images/WS.2.31-extracted
+python3 tools/firmware_image.py images/GEMINI_PACK_WS.2.32.BIN --verify-only
+./tools/unpack-ws.py images/GEMINI_PACK_WS.2.32.BIN images/WS.2.32-extracted
 ```
 
 当前机器可用现有 Android NDK 编译补丁。重建器需要临时目录保留标准 Linux 文件权限，这台机器使用 `/dev/shm`。

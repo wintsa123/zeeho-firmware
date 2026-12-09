@@ -16,7 +16,7 @@ def extract(image, output):
     with tempfile.TemporaryDirectory(prefix='.unpack-', dir=output.parent) as temporary:
         tree = Path(temporary) / 'ready'
         tree.mkdir()
-        unpack(image, tree, version_expected=b'WS.2.02', keep_squashfs=True)
+        unpack(image, tree, keep_squashfs=True)
         output.mkdir()
         try:
             os.replace(tree, output)
@@ -26,9 +26,10 @@ def extract(image, output):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='校验并解包 WS.2.02 的三个 Linux 文件系统')
-    parser.add_argument('image', type=Path, nargs='?', default=PROJECT / 'images' / 'GEMINI_PACK_WS.2.02.BIN')
-    parser.add_argument('output', type=Path, nargs='?', default=PROJECT / 'images' / 'WS.2.02')
+    parser = argparse.ArgumentParser(description='校验并解包 WS 固件的三个 Linux 文件系统')
+    parser.add_argument('image', type=Path, nargs='?',
+                        default=PROJECT / 'images' / 'GEMINI_PACK_WS.2.32.BIN')
+    parser.add_argument('output', type=Path, nargs='?', default=PROJECT / 'images' / 'WS.2.32')
     args = parser.parse_args()
     try:
         extract(args.image, args.output)
