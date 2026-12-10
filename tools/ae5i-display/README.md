@@ -62,6 +62,23 @@ AE5_PROJECTION_RIG_TEST=1 AE5_CARPLAY_SCREEN_TEST="$PWD/build/carplay-screen/car
   projection_page_switches_protocol_and_returns_to_dashboard -- --ignored --nocapture
 ```
 
+## WS.2.34 两个表显档都解速
+
+从 `images/GEMINI_PACK_WS.2.33.BIN` 增量生成。WS.2.33 只接管了档值 2（电自，25 km/h）的饱和分支；档值 3（电轻摩，50 km/h）仍在内联的 `cmp r1,#0x32 / movge r1,#0x32`（`0xe7844`）处封顶，而且那条路径根本读不到原始轮速样本。WS.2.34 把 tier 3 的入口 `0xe77be`（`cmp r5,#3` / `ble` / `subs` / `cmp` / `bhi` 五条指令）换成跳板，交给新的 `speed-display-50.S`：
+
+- 标志文件存在且原始样本落在 25.1–299.0 km/h：走原厂换算、不封顶，和档值 2 一致；
+- 否则按原厂档值 3 的映射逐值复现（≤3→0、4–90→/10、91→0、92–100→10、>100→/10 且封 50），再跳回原厂续接。
+
+```sh
+python3 tools/ae5i-display/build-speed-tiers-ws234.py \
+  images/GEMINI_PACK_WS.2.33.BIN build/GEMINI_PACK_WS.2.34.BIN \
+  --squashfs-bin .runtime/debian/usr/bin
+PYTHONPATH=tools/AE5i-Firmware-Studio/app python3 tools/ae5i-display/check.py \
+  build/GEMINI_PACK_WS.2.34.BIN --studio tools/AE5i-Firmware-Studio/app
+```
+
+`build.py` 的 hook 机制现在支持站点离 payload 超过 16 MiB 时自动改用 `ldr/add/bx` + 相对字面量的跳板（`thumb_trampoline()`，按站点对齐选择 10 或 12 字节编码），所以 10 字节的 tier 3 站点也能直接写进 hooks 列表。`check.py` 新增 `speed_tiers()`：对 137 个输入逐值比对原厂档值 3 映射，并覆盖解速用例（412→41、越界 65535→回落 25、样本无效→回落 25、812→81）。
+
 ## WS.2.33 出厂默认手势与提示音
 
 从 `images/GEMINI_PACK_WS.2.32.BIN` 增量生成。自定义键默认设置改为 `114603500800`：单击切换信息组、双击切换解速／限速表显、长按解锁坐垫；配置文件不存在时沿用这份默认值，且 `load_key_owner()` 在缺文件时返回 `'G'`，按键由手势接管。每个手势动作执行后按原厂 `do_button_click` 的方式响一次按键提示音。

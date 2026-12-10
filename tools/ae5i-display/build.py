@@ -38,6 +38,25 @@ def thumb_branch(source, target, link=False):
                        (0xd000 if link else 0x9000) | j1 << 13 | j2 << 11 | (displacement >> 1 & 0x7ff))
 
 
+def thumb_trampoline(source, target, length):
+    """PC-relative jump to target, padded with nops to length bytes.
+
+    Emits ldr[.w] r3,[pc,#imm]; add r3,pc; bx r3; .word target + 1 - <literal address>. A plain
+    branch reaches only 16 MiB, but the injected payload lives in the empty segment gap after the
+    text segment, so the site loads a relative offset and adds the program counter instead.
+    """
+    if source % 4 == 0:
+        code, base = bytes.fromhex('dff804307b441847'), source + 8
+    elif source % 4 == 2:
+        code, base = bytes.fromhex('014b7b441847'), source + 6
+    else:
+        raise ValueError(f'Unaligned trampoline site {source:#x}')
+    if length < len(code) + 4:
+        raise ValueError(f'Trampoline site {source:#x} is too small for {length} bytes')
+    return (code + struct.pack('<i', target + 1 - base)
+            + b'\x00\xbf' * ((length - len(code) - 4) // 2))
+
+
 class Builder:
     def __init__(self, toolchain, scratch, defines=()):
         self.toolchain = toolchain
@@ -189,9 +208,10 @@ class Builder:
             source, expected, entry = hook[:3]
             link = hook[3] if len(hook) == 4 else False
             old = bytes.fromhex(expected)
-            if entry == 'custom_key_event':
-                # ldr.w r3,[pc,#4]; add r3,pc; bx r3; relative Thumb address.
-                write = bytes.fromhex('dff804307b441847') + struct.pack('<i', (entries[entry] | 1) - (source + 8))
+            displacement = entries[entry] - source - 4
+            reachable = -(1 << 24) <= displacement < (1 << 24)
+            if entry == 'custom_key_event' or not reachable:
+                write = thumb_trampoline(source, entries[entry], len(old))
             else:
                 write = thumb_branch(source, entries[entry], link=link) + b'\x00\xbf' * ((len(old) - 4) // 2)
             patch(data, source - text[2], old, write)

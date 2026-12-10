@@ -1,6 +1,6 @@
 # AE5i 固件与仪表模拟器
 
-**WS.2.33** 从归档的 **WS.2.32** 增量打包，把自定义键的出厂默认改为单击切换信息组、双击切换解速／限速表显、长按解锁坐垫，并在每个动作后响一次原厂按键提示音。固件源自极核 AE5i 原厂仪表 `SW.1.01.15`。
+**WS.2.34** 从归档的 **WS.2.33** 增量打包，把表显封顶的**两个档位**都纳入解速：档值 2（电自，25 km/h）与档值 3（电轻摩，50 km/h）。WS.2.33 引入了出厂默认手势与按键提示音（单击切换信息组、双击切换解速／限速表显、长按解锁坐垫，每个动作前响一次原厂按键提示音）。固件源自极核 AE5i 原厂仪表 `SW.1.01.15`。
 
 | 路径 | 内容 |
 | --- | --- |
@@ -37,6 +37,20 @@ PYTHONPATH=tools/AE5i-Firmware-Studio/app python3 tools/ae5i-display/check.py \
 ```
 
 [WS.2.33 测试包](images/GEMINI_PACK_WS.2.33.BIN) · [校验报告](images/GEMINI_PACK_WS.2.33.BIN.report.json)
+
+## WS.2.34 两个表显档都解速
+
+`refresh_speed` 按 ConfigWord 的 `车辆动力` 分档：档值 2（电自）把表显封在 25，档值 3（电轻摩）封在 50，档值 1 上限 299（等于不限速）。WS.2.04…WS.2.33 只接管了档值 2 的饱和分支，所以配置成电轻摩的仪表即使有解速标志也仍停在 50。WS.2.34 把档值 3 的入口也接管：有标志时走原始轮速（最高 299），没标志时逐值复现原厂映射（含原厂 91 刻度显示 0 的边界行为）。
+
+```bash
+python3 tools/ae5i-display/build-speed-tiers-ws234.py \
+  images/GEMINI_PACK_WS.2.33.BIN build/GEMINI_PACK_WS.2.34.BIN \
+  --squashfs-bin .runtime/debian/usr/bin
+PYTHONPATH=tools/AE5i-Firmware-Studio/app python3 tools/ae5i-display/check.py \
+  build/GEMINI_PACK_WS.2.34.BIN --studio tools/AE5i-Firmware-Studio/app
+```
+
+[WS.2.34 测试包](images/GEMINI_PACK_WS.2.34.BIN) · [校验报告](images/GEMINI_PACK_WS.2.34.BIN.report.json)
 
 ## WS.2.12 CarLife 热点传输
 

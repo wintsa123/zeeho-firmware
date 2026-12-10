@@ -25,6 +25,8 @@ CARPLAY_VERSION_FIRST = (b'WS.2.28', b'WS.2.29', b'WS.2.30', b'WS.2.31', b'WS.2.
 # Factory default gestures (single information group, double raw speed, long seat unlock, prompt
 # tone) plus the CarPlay diagnostics carried over from WS.2.32.
 GESTURE_VERSION = b'WS.2.33'
+# WS.2.34 also lifts the tier 3 (电轻摩) clamp, so both display tiers honour the marker file.
+SPEED_TIER_VERSION = b'WS.2.34'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
 CARD_FILE = b'/media/flash/userdata/.zeehomb-speed-card\0'
@@ -700,6 +702,89 @@ def custom_key(activity):
     assert action[-1] == (5740, 3) and len(tone) == 10
 
 
+def tier3_stock(speed):
+    """The stock tier 3 (电轻摩) mapping of refresh_speed (0xe77be-0xe7852), in 0.1 km/h units.
+
+    <=3 -> 0; 4..90 -> /10; 92..100 -> 10; 91 -> 0; above -> /10 clamped at 50.
+    """
+    if speed <= 3:
+        return 0
+    if speed - 4 <= 86:
+        return speed // 10
+    if (speed - 92) & 0xffffffff <= 8: # unsigned compare, so 91 falls through to zero
+        return 10
+    if speed <= 100:
+        return 0
+    return min(speed // 10, 50)
+
+
+def tier3_run(cpu, activity, mcucom, packed, widget, flag, start):
+    """Run the tier 3 branch once, returning (value, register name, stop address)."""
+    cpu.reg_write(UC_ARM_REG_R0, packed)
+    hook = stop_at(cpu, {MCU + 0x36cf2})
+    cpu.emu_start(MCU + 0x36cef, 0, count=100)
+    cpu.hook_del(hook)
+    stops = {ACTIVITY + 0xe77e4: 'r1', ACTIVITY + 0xe7772: 's0'}
+
+    def access(emu, _interrupt, _data):
+        assert emu.reg_read(UC_ARM_REG_R7) == 33
+        assert emu.mem_read(emu.reg_read(UC_ARM_REG_R0), len(FLAG)) == FLAG
+        emu.reg_write(UC_ARM_REG_R0, 0 if flag else 0xffffffff)
+
+    def imported(emu, address, _size, _data):
+        if address == ACTIVITY + 0x94284:
+            emu.reg_write(UC_ARM_REG_R0, STACK + 0x800)
+            emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+        elif address == ACTIVITY + 0x97bc0:
+            assert emu.reg_read(UC_ARM_REG_R2) == TAG
+            emu.reg_write(UC_ARM_REG_PC, MCU + 0x315a5)
+        else:
+            return
+    cpu.hook_add(UC_HOOK_INTR, access)
+    cpu.hook_add(UC_HOOK_CODE, imported)
+    stop_at(cpu, set(stops))
+    cpu.reg_write(UC_ARM_REG_R4, widget)
+    cpu.reg_write(UC_ARM_REG_R5, packed & 0xffff)
+    cpu.emu_start(start + 1, 0, count=400) # Thumb entry at the patched site
+    pc = cpu.reg_read(UC_ARM_REG_PC)
+    if pc not in stops:
+        return None, '?', pc
+    register = stops[pc]
+    value = cpu.reg_read(UC_ARM_REG_S0) if register == 's0' else cpu.reg_read(UC_ARM_REG_R1)
+    return value, register, pc
+
+
+def speed_tiers(mcucom, activity, gd32):
+    """WS.2.34: the tier 3 clamp honours the marker file, and without it the stock mapping is
+    reproduced for every input."""
+    widget = STACK + 0x800
+    for speed in list(range(0, 120)) + [130, 200, 250, 300, 500, 900, 910, 920, 950, 1000, 1010,
+                                        1500, 2000, 2990, 3000, 5000, 65534]:
+        cpu = arm()
+        load_elf(cpu, mcucom, MCU)
+        load_elf(cpu, activity, ACTIVITY)
+        word(cpu, widget + 0x1c0, speed)
+        word(cpu, widget + 0x284, 0)
+        packed = wheel_packet(gd32, speed, 400, True)
+        assert packed & 0xffff == speed
+        value, register, stop = tier3_run(cpu, activity, mcucom, packed, widget, False, ACTIVITY + 0xe77be)
+        assert register == 'r1' and stop == ACTIVITY + 0xe77e4, (speed, register, hex(stop - ACTIVITY))
+        assert value == tier3_stock(speed), (speed, value, tier3_stock(speed))
+    for speed, raw, valid, expected in [(250, 412, True, 41), (250, 65535, True, 25),
+                                        (250, 400, False, 25), (500, 812, True, 81)]:
+        cpu = arm()
+        load_elf(cpu, mcucom, MCU)
+        load_elf(cpu, activity, ACTIVITY)
+        word(cpu, widget + 0x1c0, speed)
+        word(cpu, widget + 0x284, 0)
+        packed = wheel_packet(gd32, speed, raw, valid)
+        value, register, _stop = tier3_run(cpu, activity, mcucom, packed, widget, True, ACTIVITY + 0xe77be)
+        assert value == expected, (speed, raw, valid, value, expected)
+        if expected != tier3_stock(speed):
+            assert register == 's0', (speed, register)  # 越界/无样本时回落到原厂档
+    print('  tier 3 raw speed display (WS.2.34): PASS')
+
+
 def default_gestures(activity):
     """Without a stored setting the factory default owns the key: single switches the information
     group, double toggles the raw speed display, long unlocks the seat, and each one rings the
@@ -822,7 +907,7 @@ def main():
     from firmware import Firmware
     image = bytearray(args.image.read_bytes())
     version = image[0x40:0x80].rstrip(b'\0')
-    assert version in (VERSION, b'WS.2.11', GESTURE_VERSION, *CARPLAY_VERSION_FIRST)
+    assert version in (VERSION, b'WS.2.11', GESTURE_VERSION, SPEED_TIER_VERSION, *CARPLAY_VERSION_FIRST)
     image[0x40:0x80] = b'SW.1.01.15'.ljust(64, b'\0')
     firmware = Firmware(image)
     assert firmware.verify(deep=True)['ok']
@@ -832,7 +917,7 @@ def main():
     sdk = SquashFS(io.BytesIO(firmware.payload('spsdk.')))
     assert b'VERSION ' + version in sdk.get('sdkinfo.rc').open().read()
     gd32 = firmware.payload('GD32_APP')
-    if version == GESTURE_VERSION:
+    if version in (GESTURE_VERSION, SPEED_TIER_VERSION):
         mcucom = app.get('lib/module/default/libmcucommodule.so').open().read()
         activity = app.get('lib/activity/default/libdashclustoractivity.so').open().read()
         for limited, raw, valid, actual, expected in [(230, 230, True, True, 23), (250, 412, True, False, 25),
@@ -843,6 +928,8 @@ def main():
         requests(sdk.get('bin/cfmoto_P2p_server').open().read(), version)
         card_paint(activity)
         default_gestures(activity)
+        if version == SPEED_TIER_VERSION:
+            speed_tiers(mcucom, activity, gd32)
         custom_key(activity)
         print('GEMINI, wheel speed, default gestures with prompt tone, Wi-Fi settings, '
               'card paint, timers and custom gestures: PASS')
