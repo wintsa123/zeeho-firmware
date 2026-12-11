@@ -62,6 +62,125 @@ fn save_frame(rig: &mut Rig, name: &str) -> Result<()> {
 }
 
 #[test]
+#[ignore = "requires the settings firmware and ARM QEMU runtime"]
+fn settings_open_native_wifi_and_offline_ota() -> Result<()> {
+    let image = std::env::var_os("AE5_SETTINGS_IMAGE").map(PathBuf::from)
+        .unwrap_or_else(|| Path::new(PROJECT).join("images/GEMINI_PACK_WS.2.37.BIN"));
+    let version = std::env::var("AE5_SETTINGS_VERSION").unwrap_or_else(|_| "WS.2.37".into());
+    let volume = tempfile::tempdir_in(runtime())?;
+    let mut rig = Rig::open(volume.path().to_owned())?;
+    assert_eq!(rig.install(Some(&image), |_| {})?, version);
+    let requested = rig.guest.as_ref().unwrap().link_path().join("p2ptoolserver-requested");
+    let press = |rig: &mut Rig, code| -> Result<()> {
+        let guest = rig.guest.as_mut().unwrap();
+        guest.key(code, true)?;
+        thread::sleep(Duration::from_millis(120));
+        guest.key(code, false)?;
+        thread::sleep(Duration::from_millis(300));
+        Ok(())
+    };
+    let wait_for_color = |rig: &mut Rig, x: usize, y: usize, rgb: [u8; 3], label: &str| -> Result<()> {
+        let offset = (y * WIDTH as usize + x) * 4;
+        let mut frame = Vec::new();
+        for _ in 0..30 {
+            rig.guest.as_mut().unwrap().read_frame(&mut frame)?;
+            if [frame[offset + 2], frame[offset + 1], frame[offset]] == rgb {
+                return Ok(());
+            }
+            thread::sleep(Duration::from_millis(100));
+        }
+        save_frame(rig, "settings-failure.ppm")?;
+        anyhow::bail!("台架未显示{label}");
+    };
+    let selected = [250, 240, 81];
+
+    thread::sleep(Duration::from_secs(1));
+    press(&mut rig, 0xd3)?;
+    press(&mut rig, 0xd4)?;
+    press(&mut rig, if version == "WS.2.37" { 0xd3 } else { 0xd2 })?;
+    if version == "WS.2.37" {
+        use crate::media::Action;
+        use std::os::fd::AsRawFd;
+
+        let cards = |rig: &Rig, action: Action| action.run(rig.guest.as_ref().unwrap().link_path());
+        press(&mut rig, 0xd4)?;
+        save_frame(&mut rig, "ws237-vehicle-settings.ppm")?;
+        wait_for_color(&mut rig, 30, 159, selected, "车机中的速度卡高亮")?;
+        press(&mut rig, 0xd4)?;
+        save_frame(&mut rig, "ws237-vehicle-settings-toggle.ppm")?;
+        assert_eq!(cards(&rig, Action::CardRead)?, "AE5I WS.2.37 CARD 100 1");
+        press(&mut rig, 0xd4)?;
+        assert_eq!(cards(&rig, Action::CardRead)?, "AE5I WS.2.37 CARD 100 2");
+        press(&mut rig, 0xd4)?;
+        press(&mut rig, 0xd3)?;
+        wait_for_color(&mut rig, 30, 225, selected, "车机中的透明度高亮")?;
+        press(&mut rig, 0xd4)?;
+        press(&mut rig, 0xd3)?;
+        // A phone change to card count during opacity editing must survive the UI save.
+        assert_eq!(cards(&rig, Action::CardCount(2))?, "AE5I WS.2.37 CARD 100 2");
+        press(&mut rig, 0xd4)?;
+        assert_eq!(cards(&rig, Action::CardRead)?, "AE5I WS.2.37 CARD 095 2");
+        press(&mut rig, 0xd2)?;
+        press(&mut rig, 0xd4)?;
+        assert_eq!(cards(&rig, Action::CardRead)?, "AE5I WS.2.37 CARD 095 1");
+        press(&mut rig, 0xd3)?;
+        press(&mut rig, 0xd4)?;
+        press(&mut rig, 0xd3)?;
+        press(&mut rig, 0xd5)?;
+        assert_eq!(cards(&rig, Action::CardRead)?, "AE5I WS.2.37 CARD 095 1");
+        for (opacity, direction) in [(0, 0xd3), (100, 0xd2)] {
+            cards(&rig, Action::CardOpacity(opacity))?;
+            press(&mut rig, 0xd4)?;
+            press(&mut rig, direction)?;
+            press(&mut rig, 0xd4)?;
+            assert_eq!(cards(&rig, Action::CardRead)?, format!("AE5I WS.2.37 CARD {opacity:03} 1"));
+        }
+        cards(&rig, Action::CardOpacity(95))?;
+        press(&mut rig, 0xd2)?;
+        let slot = fs::read_to_string(volume.path().join("active"))?;
+        let card_file = File::open(volume.path().join(slot.trim())
+            .join("settings/userdata/.zeehomb-speed-card"))?;
+        assert_eq!(unsafe { libc::flock(card_file.as_raw_fd(), libc::LOCK_EX | libc::LOCK_NB) }, 0);
+        press(&mut rig, 0xd4)?;
+        assert_eq!(cards(&rig, Action::CardRead)?, "AE5I WS.2.37 CARD 095 1");
+        assert_eq!(unsafe { libc::flock(card_file.as_raw_fd(), libc::LOCK_UN) }, 0);
+        press(&mut rig, 0xd4)?;
+        assert_eq!(cards(&rig, Action::CardRead)?, "AE5I WS.2.37 CARD 095 2");
+        press(&mut rig, 0xd4)?;
+        save_frame(&mut rig, "ws237-vehicle-settings-saved.ppm")?;
+        press(&mut rig, 0xd5)?;
+        press(&mut rig, 0xd4)?;
+        wait_for_color(&mut rig, 30, 159, selected, "再次打开车机的速度卡高亮")?;
+        assert_eq!(cards(&rig, Action::CardRead)?, "AE5I WS.2.37 CARD 095 1");
+        press(&mut rig, 0xd5)?;
+        for _ in 0..4 {
+            press(&mut rig, 0xd3)?;
+        }
+        save_frame(&mut rig, "ws237-settings-order.ppm")?;
+    }
+    wait_for_color(&mut rig, 30, 488, selected, "设置中的 Wi-Fi 高亮")?;
+    press(&mut rig, 0xd4)?;
+    wait_for_color(&mut rig, 776, 324, [255, 255, 255], "原厂 Wi-Fi 图标")?;
+    wait_for_color(&mut rig, 25, 159, selected, "原厂 Wi-Fi 开关")?;
+    press(&mut rig, 0xd5)?;
+    wait_for_color(&mut rig, 30, 488, selected, "返回后的 Wi-Fi 高亮")?;
+    press(&mut rig, if version == "WS.2.37" { 0xd3 } else { 0xd2 })?;
+    press(&mut rig, 0xd4)?;
+    press(&mut rig, 0xd2)?;
+    wait_for_color(&mut rig, 33, 488, selected, "系统中的 OTA 高亮")?;
+    assert!(!requested.exists(), "选中 OTA 菜单项时还不应请求启动升级服务");
+    press(&mut rig, 0xd4)?;
+    wait_for_color(&mut rig, 350, 200, [171, 171, 171], "原厂 OTA Update 窗口")?;
+    assert!(requested.exists(), "SET 应由原厂入口请求 OTA 服务");
+    if version == "WS.2.37" {
+        assert_eq!(rig.install(None, |_| {})?, version);
+        assert_eq!(crate::media::Action::CardRead.run(rig.guest.as_ref().unwrap().link_path())?,
+                   "AE5I WS.2.37 CARD 095 1");
+    }
+    Ok(())
+}
+
+#[test]
 #[ignore = "requires the projection bench image and ARM QEMU runtime"]
 fn projection_page_switches_protocol_and_returns_to_dashboard() -> Result<()> {
     use std::io::{BufRead, BufReader, Read};
@@ -1065,7 +1184,8 @@ fn custom_battery_preserves_mcu_range_reports() -> Result<()> {
     use std::io::Read;
 
     let root = Path::new(PROJECT);
-    let version = "WS.2.11";
+    let version = std::env::var("AE5_BATTERY_TEST_VERSION").unwrap_or_else(|_| "WS.2.11".into());
+    let version = version.as_str();
     let image = std::env::var_os("AE5_BATTERY_TEST_BIN").map(PathBuf::from)
         .unwrap_or_else(|| root.join(format!("images/GEMINI_PACK_{version}.BIN")));
     let volume = tempfile::tempdir_in(runtime())?;
@@ -1187,8 +1307,8 @@ fn custom_battery_preserves_mcu_range_reports() -> Result<()> {
     assert!(range_pixels(&mut rig)? == sixty, "应兼容 WS.2.08 写入的默认标记");
     assert_eq!(settings(&rig, Some(factory))?, factory);
     assert!(!setting.try_exists()?);
-    let old = root.join("images/GEMINI_PACK_WS.2.07.BIN");
-    assert_eq!(rig.install(Some(&old), |_| {})?, "WS.2.07");
+    let old = root.join("images/GEMINI_PACK..BIN");
+    assert_eq!(rig.install(Some(&old), |_| {})?, "SW.1.01.15");
     assert!(settings(&rig, None).is_err());
     drive(&mut rig, 100)?;
     range(&rig, 60)?;

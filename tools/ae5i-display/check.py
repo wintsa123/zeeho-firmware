@@ -26,7 +26,7 @@ CARPLAY_VERSION_FIRST = (b'WS.2.28', b'WS.2.29', b'WS.2.30', b'WS.2.31', b'WS.2.
 # tone) plus the CarPlay diagnostics carried over from WS.2.32.
 GESTURE_VERSION = b'WS.2.33'
 # WS.2.34 also lifts the tier 3 (电轻摩) clamp, so both display tiers honour the marker file.
-SPEED_TIER_VERSION = b'WS.2.34'
+SPEED_TIER_VERSIONS = (b'WS.2.34', b'WS.2.35', b'WS.2.36', b'WS.2.37')
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
 CARD_FILE = b'/media/flash/userdata/.zeehomb-speed-card\0'
@@ -782,7 +782,7 @@ def speed_tiers(mcucom, activity, gd32):
         assert value == expected, (speed, raw, valid, value, expected)
         if expected != tier3_stock(speed):
             assert register == 's0', (speed, register)  # 越界/无样本时回落到原厂档
-    print('  tier 3 raw speed display (WS.2.34): PASS')
+    print('  tier 3 raw speed display: PASS')
 
 
 def default_gestures(activity):
@@ -907,7 +907,7 @@ def main():
     from firmware import Firmware
     image = bytearray(args.image.read_bytes())
     version = image[0x40:0x80].rstrip(b'\0')
-    assert version in (VERSION, b'WS.2.11', GESTURE_VERSION, SPEED_TIER_VERSION, *CARPLAY_VERSION_FIRST)
+    assert version in (VERSION, b'WS.2.11', GESTURE_VERSION, *SPEED_TIER_VERSIONS, *CARPLAY_VERSION_FIRST)
     image[0x40:0x80] = b'SW.1.01.15'.ljust(64, b'\0')
     firmware = Firmware(image)
     assert firmware.verify(deep=True)['ok']
@@ -917,7 +917,7 @@ def main():
     sdk = SquashFS(io.BytesIO(firmware.payload('spsdk.')))
     assert b'VERSION ' + version in sdk.get('sdkinfo.rc').open().read()
     gd32 = firmware.payload('GD32_APP')
-    if version in (GESTURE_VERSION, SPEED_TIER_VERSION):
+    if version in (GESTURE_VERSION, *SPEED_TIER_VERSIONS):
         mcucom = app.get('lib/module/default/libmcucommodule.so').open().read()
         activity = app.get('lib/activity/default/libdashclustoractivity.so').open().read()
         for limited, raw, valid, actual, expected in [(230, 230, True, True, 23), (250, 412, True, False, 25),
@@ -928,8 +928,18 @@ def main():
         requests(sdk.get('bin/cfmoto_P2p_server').open().read(), version)
         card_paint(activity)
         default_gestures(activity)
-        if version == SPEED_TIER_VERSION:
+        if version in SPEED_TIER_VERSIONS:
             speed_tiers(mcucom, activity, gd32)
+        if version == b'WS.2.37':
+            battery_range(gd32)
+            server = sdk.get('bin/cfmoto_P2p_server').open().read()
+            assert b'carplay/log/read' not in server
+            assert server[0x37b4:0x37b8] == bytes.fromhex('07f15c00')
+            assert server[0x37c0:0x37c4] == bytes.fromhex('07f15c01')
+            menu = sdk.get('lib/libae5settings.so').open().read()
+            assert b'AE5VehicleSettings\0' in menu
+            assert '手机互联'.encode() not in menu and b'carplay' not in menu.lower()
+            print('  custom battery capacity, standard/precise range and stock interconnection: PASS')
         custom_key(activity)
         print('GEMINI, wheel speed, default gestures with prompt tone, Wi-Fi settings, '
               'card paint, timers and custom gestures: PASS')

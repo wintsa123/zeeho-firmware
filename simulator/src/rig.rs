@@ -259,11 +259,6 @@ impl Guest {
         File::create(&flash)?;
         let link = shared.join("link");
         fs::create_dir(&link)?;
-        // OtaServer 与固件通过这个 FIFO 请求启动 P2P 服务，台架另外直接提供该服务。
-        let path = std::ffi::CString::new(link.join("p2ptoolserver-start").as_os_str().as_bytes())?;
-        if unsafe { libc::mkfifo(path.as_ptr(), 0o600) } != 0 {
-            return Err(io::Error::last_os_error().into());
-        }
         let checksum = UnixListener::bind(link.join("checksum"))?;
         checksum.set_nonblocking(true)?;
         let cfcp = UnixDatagram::unbound()?;

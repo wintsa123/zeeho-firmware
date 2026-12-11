@@ -5,16 +5,15 @@ run_arm() {
     /host/lib/ld-linux-x86-64.so.2 --library-path /host/lib:/deps/lib/x86_64-linux-gnu \
         /deps/bin/qemu-arm -cpu cortex-a9 -E LD_PRELOAD=/sim/bridge.so -E "LD_LIBRARY_PATH=$guest_libs" "$@"
 }
-# 原厂启动顺序把 P2P 服务交给 init 的属性触发链，台架没有那条链路，
-# 因此在这里直接提供该服务，并保持 FIFO 读端吸收固件与 OtaServer 的启动请求。
-if [ -p /sim/link/p2ptoolserver-start ]; then
-    ( exec 9<>/sim/link/p2ptoolserver-start; /deps/bin/cat <&9 >/dev/null 2>&1 ) &
-fi
+# 台架直接提供原厂 init 通过属性启动的 P2P 服务。
 run_arm /usr/local/bin/cfmoto_P2p_server >/sim/link/p2p.log 2>&1 &
 if [ -x /usr/local/bin/apple_carplay_server ]; then
     run_arm /usr/local/bin/apple_carplay_server >/sim/link/carplay.log 2>&1 &
 fi
 launcher_libs=/sim/bridge.so
+if [ -f /usr/local/lib/libae5settings.so ]; then
+    launcher_libs="$launcher_libs:/usr/local/lib/libae5settings.so"
+fi
 projection=/usr/local/lib/libae5projection.so
 if [ -f "$projection" ]; then
     export AE5_PROJECTION_DIR=/sim/link

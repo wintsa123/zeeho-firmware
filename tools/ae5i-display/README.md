@@ -62,6 +62,71 @@ AE5_PROJECTION_RIG_TEST=1 AE5_CARPLAY_SCREEN_TEST="$PWD/build/carplay-screen/car
   projection_page_switches_protocol_and_returns_to_dashboard -- --ignored --nocapture
 ```
 
+## WS.2.37 原厂互联与车机设置
+
+构建输入为归档原厂 `images/GEMINI_PACK..BIN`，版本 `SW.1.01.15`，SHA-256 为 `a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1`。互联程序、库和服务配置沿用该输入。设置扩展独立编译为 `libae5settings.so`。GD32、MCU 通信库与仪表活动库的补丁和 WS.2.34 对应文件逐字节一致。
+
+设置列表依次为车辆、车机、辅助驾驶、解锁、连接、Wi-Fi、系统。原厂配置决定原有菜单项的显示。车机页面提供两项设置。
+
+- 速度卡选中后按 SET 切换单卡／双卡并保存。
+- 透明度选中后按 SET 进入编辑，上下键每次调节 5%，范围 0–100%。SET 保存，BACK 取消。列表中的 BACK 返回设置。
+
+车机页面与 P2P 接口共用 `.zeehomb-speed-card` 单字节配置及文件锁，保留旧设置。GD32 通过 MCU 通信库接收自定义电池容量，支持普通与精准续航。Wi-Fi 和 OTA 使用原厂页面入口。
+
+```sh
+QT5_HEADERS="$PWD/.runtime/qt-dev/extracted/usr/include/x86_64-linux-gnu/qt5"
+python3 tools/firmware_image.py images/GEMINI_PACK..BIN build/ws237-stock
+tools/ae5i-display/build-projection-menu.sh "$QT5_HEADERS" \
+  build/ws237-stock/filesystems build/ws237-settings --settings-only
+TMPDIR=/dev/shm PYTHONPATH="$PWD/.runtime/python" \
+  python3 tools/ae5i-display/build-ws237-from-sw15.py \
+  images/GEMINI_PACK..BIN build/GEMINI_PACK_WS.2.37.BIN \
+  --menu build/ws237-settings/libae5settings.so
+AE5_SETTINGS_IMAGE="$PWD/build/GEMINI_PACK_WS.2.37.BIN" \
+  AE5_SETTINGS_VERSION=WS.2.37 CARGO_TARGET_DIR="$PWD/.runtime/rust-target" \
+  cargo test --locked --manifest-path simulator/Cargo.toml \
+  settings_open_native_wifi_and_offline_ota -- --ignored --nocapture
+AE5_BATTERY_TEST_BIN="$PWD/build/GEMINI_PACK_WS.2.37.BIN" \
+  AE5_BATTERY_TEST_VERSION=WS.2.37 CARGO_TARGET_DIR="$PWD/.runtime/rust-target" \
+  cargo test --locked --manifest-path simulator/Cargo.toml \
+  custom_battery_preserves_mcu_range_reports -- --ignored --nocapture
+PYTHONPATH="$PWD/.runtime/python:tools/AE5i-Firmware-Studio/app" \
+  python3 tools/ae5i-display/check.py build/GEMINI_PACK_WS.2.37.BIN \
+  --studio tools/AE5i-Firmware-Studio/app
+python3 tools/firmware_image.py build/GEMINI_PACK_WS.2.37.BIN --verify-only
+```
+
+归档包已通过结构校验、指令仿真、菜单按键与持久化、电池设置、原生 OTA 及 P2P OTA 桌面台架回归。关机后的电机状态与原厂互联连接仍需实车验收。
+
+## WS.2.36 原厂基线重建
+
+WS.2.36 直接以 SHA-256 `a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1` 的原厂 `SW.1.01.15` 为输入，重新编译双档表显限速开关、自定义按键和 P2P 设置接口，并从原厂系统库构建 Wi-Fi 与 OTA 菜单入口。不会把 WS.2.34 或 WS.2.35 当作输入。
+
+该历史包还注入了 `libae5projection.so`，因此仍显示自制手机互联入口。GD32 电池容量、续航与 Linux 同步补丁在 WS.2.37 补齐。
+
+「设置 → Wi-Fi」打开原厂 Wi-Fi 页面，退出后回到设置。「设置 → 系统 → OTA Update」调用原厂离线升级入口，与先按住 DOWN 再按住 SET 约 10 秒的组合键相同。
+
+```sh
+QT5_HEADERS="$PWD/.runtime/qt-dev/extracted/usr/include/x86_64-linux-gnu/qt5"
+mkdir -p build/ws236-stock
+python3 tools/firmware_image.py images/GEMINI_PACK..BIN build/ws236-stock
+tools/ae5i-display/build-projection-menu.sh "$QT5_HEADERS" \
+  build/ws236-stock/filesystems build/ws236-menu --diagnostics --settings-menu
+TMPDIR=/dev/shm PYTHONPATH="$PWD/.runtime/python" \
+  python3 tools/ae5i-display/build-ws236-from-sw15.py \
+  images/GEMINI_PACK..BIN images/GEMINI_PACK_WS.2.36.BIN \
+  --menu build/ws236-menu/libae5projection.so
+AE5_SETTINGS_IMAGE="$PWD/images/GEMINI_PACK_WS.2.36.BIN" \
+  CARGO_TARGET_DIR="$PWD/.runtime/rust-target" cargo test --locked \
+  --manifest-path simulator/Cargo.toml settings_open_native_wifi_and_offline_ota \
+  -- --ignored --nocapture
+PYTHONPATH="$PWD/.runtime/python:tools/AE5i-Firmware-Studio/app" \
+  python3 tools/ae5i-display/check.py images/GEMINI_PACK_WS.2.36.BIN \
+  --studio tools/AE5i-Firmware-Studio/app
+```
+
+构建器拒绝非原厂哈希，要求输出和报告都是新路径，并核对每个被改分区中的具体文件。旧版 WS 构建脚本仍作为历史复现工具保留。
+
 ## WS.2.34 两个表显档都解速
 
 从 `images/GEMINI_PACK_WS.2.33.BIN` 增量生成。WS.2.33 只接管了档值 2（电自，25 km/h）的饱和分支；档值 3（电轻摩，50 km/h）仍在内联的 `cmp r1,#0x32 / movge r1,#0x32`（`0xe7844`）处封顶，而且那条路径根本读不到原始轮速样本。WS.2.34 把 tier 3 的入口 `0xe77be`（`cmp r5,#3` / `ble` / `subs` / `cmp` / `bhi` 五条指令）换成跳板，交给新的 `speed-display-50.S`：

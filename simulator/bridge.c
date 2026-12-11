@@ -57,13 +57,6 @@ int property_set(const char *key, const char *value)
             int fd = open(marker, O_WRONLY | O_CREAT | O_CLOEXEC, 0600);
             if (fd >= 0) close(fd);
         }
-        if (!strcmp(key, "ctl.start") && value && !strcmp(value, "p2ptoolserver")) {
-            int fd = open("/sim/link/p2ptoolserver-start", O_WRONLY | O_CLOEXEC);
-            if (fd >= 0) {
-                write(fd, "1\n", 2);
-                close(fd);
-            }
-        }
         return 0;
     }
     if (!strcmp(key, "ro.systemstartup.done") && value && !strcmp(value, "1")) {

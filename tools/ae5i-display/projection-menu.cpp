@@ -11,6 +11,10 @@
 #include <QTimer>
 #include <QWidget>
 
+#ifdef AE5_SETTINGS_MENU
+#include <QTableView>
+#endif
+
 #include <dlfcn.h>
 #include <cstdio>
 #include <fcntl.h>
@@ -304,6 +308,30 @@ public:
         page->enter(true);
     }
 
+#ifdef AE5_SETTINGS_MENU
+    QPointer<QWidget> settings_wifi_page;
+
+    void open_offline_ota() {
+        if (!meter || !meter->isVisible()) return;
+        if (ota_dialog && ota_dialog->isVisible()) {
+            ota_dialog->raise();
+            return;
+        }
+        if (!QMetaObject::invokeMethod(meter, "app_key_ota")) return;
+        const auto &children = meter->children();
+        for (auto it = children.crbegin(); it != children.crend(); ++it) {
+            if ((*it)->inherits("ComDialog")) {
+                auto *dialog = static_cast<QWidget *>(*it);
+                if (dialog->isVisible()) {
+                    ota_dialog = dialog;
+                    dialog->raise();
+                    return;
+                }
+            }
+        }
+    }
+#endif
+
     bool toolbar_key(QWidget *dash, int action, int native_tab) {
         if (dash != dashboard || !shortcut || !shortcut->isVisible()) return false;
         if (page && page->surface->isVisible()) return true;
@@ -328,6 +356,10 @@ public:
 
 protected:
     bool eventFilter(QObject *object, QEvent *event) override {
+#ifdef AE5_SETTINGS_MENU
+        if (event->type() == QEvent::Show && object->inherits("BaseWidget"))
+            meter = static_cast<QWidget *>(object);
+#endif
         if (event->type() == QEvent::KeyPress || event->type() == QEvent::KeyRelease) {
             auto *key = static_cast<QKeyEvent *>(event);
             const int action = projection_key(key->key());
@@ -650,6 +682,10 @@ private:
     }
 
     QPointer<QWidget> dashboard;
+#ifdef AE5_SETTINGS_MENU
+    QPointer<QWidget> meter;
+    QPointer<QWidget> ota_dialog;
+#endif
     QPointer<QWidget> shortcut;
     QPointer<QWidget> shortcut_details;
     QPointer<QWidget> easyconnect;
@@ -728,3 +764,125 @@ extern "C" bool ae5_toolbar_back(QWidget *) asm("_ZN11DashTheme019clickBackEv");
 bool ae5_toolbar_back(QWidget *dash) {
     return dashboard_key(dash, "_ZN11DashTheme019clickBackEv", projection::Left);
 }
+
+#ifdef AE5_SETTINGS_MENU
+class OperatorWidget;
+
+namespace {
+
+using OperatorPtr = QSharedPointer<OperatorWidget>;
+using RightOperator = void (*)(QWidget *, OperatorPtr);
+constexpr char extra_row[] = "ae5SettingsExtraRow";
+
+template<typename Function>
+Function settings_symbol(QWidget *widget, const char *name) {
+    void *library = vendor_library(widget);
+    if (!library) return nullptr;
+    auto function = reinterpret_cast<Function>(dlsym(library, name));
+    dlclose(library);
+    return function;
+}
+
+// SW.1.01.15 stores the native configListItem list at +0x8c and its table at +0x74.
+QTableView *settings_table(QWidget *widget) {
+    return *reinterpret_cast<QTableView **>(reinterpret_cast<char *>(widget) + 0x74);
+}
+
+// Connection forwards its keys to the active native subpage at +0x58.
+QWidget *connection_page(QWidget *widget) {
+    return *reinterpret_cast<QWidget **>(reinterpret_cast<char *>(widget) + 0x58);
+}
+
+bool selected_extra_row(QWidget *widget) {
+    const auto row = widget->property(extra_row);
+    return row.isValid() && settings_table(widget)->currentIndex().row() == row.toInt();
+}
+
+bool append_settings_entry(QWidget *widget, bool wifi) {
+    using EntryConstructor = void (*)(void *, QString, QString, QString, QString, QString,
+                                      int, QString, int, OperatorPtr);
+    auto make = settings_symbol<EntryConstructor>(widget,
+        "_ZN14configListItemC1E7QStringS0_S0_S0_S0_9ITEMSTYLES0_i14QSharedPointerI14OperatorWidgetE");
+    auto append = settings_symbol<void (*)(void *, const void *)>(
+        widget, "_ZN5QListI14configListItemE6appendERKS0_");
+    auto destroy = settings_symbol<void (*)(void *)>(widget, "_ZN14configListItemD1Ev");
+    if (!make || !append || !destroy) return false;
+
+    alignas(void *) unsigned char entry[0x2c];
+    if (wifi) {
+        make(entry, QStringLiteral(":/res/wifi/wifi_04_sel.png"),
+             QStringLiteral(":/res/wifi/wifi_04_nor.png"), QStringLiteral("Wi-Fi"), {},
+             QStringLiteral("MenuSet"), 1, QStringLiteral("Connection"), 1, {});
+    } else {
+        make(entry, {}, {}, QStringLiteral("OTA Update"), {}, {}, 3, {}, 1, {});
+    }
+    append(reinterpret_cast<char *>(widget) + 0x8c, entry);
+    destroy(entry);
+    return true;
+}
+
+}  // namespace
+
+extern "C" void ae5_settings_list(QWidget *, QWidget *) asm("_ZN15FirstBaseWidget12InitListViewEPS_");
+void ae5_settings_list(QWidget *widget, QWidget *parent) {
+    auto original = settings_symbol<void (*)(QWidget *, QWidget *)>(
+        widget, "_ZN15FirstBaseWidget12InitListViewEPS_");
+    if (!original) return;
+    const bool wifi = widget->inherits("MenuSet");
+    const bool appended = (wifi || widget->inherits("SystemSet")) && append_settings_entry(widget, wifi);
+    original(widget, parent);
+    if (appended)
+        widget->setProperty(extra_row, settings_table(widget)->model()->rowCount() - 1);
+}
+
+extern "C" void ae5_system_confirm(QWidget *, OperatorPtr)
+    asm("_ZN9SystemSet13RightOperatorE14QSharedPointerI14OperatorWidgetE");
+void ae5_system_confirm(QWidget *widget, OperatorPtr previous) {
+    if (!selected_extra_row(widget)) {
+        if (auto original = settings_symbol<RightOperator>(
+                widget, "_ZN9SystemSet13RightOperatorE14QSharedPointerI14OperatorWidgetE"))
+            original(widget, previous);
+        return;
+    }
+    if (projection_menu) projection_menu->open_offline_ota();
+}
+
+extern "C" void ae5_settings_confirm(QWidget *, OperatorPtr)
+    asm("_ZN7MenuSet13RightOperatorE14QSharedPointerI14OperatorWidgetE");
+void ae5_settings_confirm(QWidget *widget, OperatorPtr previous) {
+    auto original = settings_symbol<RightOperator>(
+        widget, "_ZN7MenuSet13RightOperatorE14QSharedPointerI14OperatorWidgetE");
+    if (!original) return;
+    const bool wifi = selected_extra_row(widget);
+    original(widget, previous);
+    if (!wifi) return;
+
+    auto menu_instance = settings_symbol<QWidget *(*)(QWidget *)>(
+        widget, "_ZN4Menu11GetInstanceEP7QWidget");
+    auto get_widget = settings_symbol<OperatorPtr (*)(QWidget *, QString)>(
+        widget, "_ZN4Menu9GetWidgetE7QString");
+    auto open_wifi = settings_symbol<void (*)(QWidget *, int)>(
+        widget, "_ZN10Connection21NewSkipConnectionViewEi");
+    if (!menu_instance || !get_widget || !open_wifi) return;
+    const auto connection = get_widget(menu_instance(nullptr), QStringLiteral("Connection"));
+    auto *page = reinterpret_cast<QWidget *>(connection.data());
+    if (page && page->isVisible()) {
+        open_wifi(page, 1);
+        if (projection_menu) projection_menu->settings_wifi_page = connection_page(page);
+    }
+}
+
+extern "C" void ae5_wifi_back(QWidget *, QWidget *) asm("_ZN10Connection12LeftOperatorEP14OperatorWidget");
+void ae5_wifi_back(QWidget *widget, QWidget *previous) {
+    auto original = settings_symbol<void (*)(QWidget *, QWidget *)>(
+        widget, "_ZN10Connection12LeftOperatorEP14OperatorWidget");
+    if (!original) return;
+    const bool shortcut = projection_menu && projection_menu->settings_wifi_page
+        && projection_menu->settings_wifi_page == connection_page(widget);
+    original(widget, previous);
+    if (shortcut && widget->isVisible() && !connection_page(widget)) {
+        projection_menu->settings_wifi_page.clear();
+        original(widget, previous);
+    }
+}
+#endif
