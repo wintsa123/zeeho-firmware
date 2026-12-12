@@ -1,0 +1,108 @@
+// rea decompile_all
+// name: FUN_005cc800
+// address: 0x5cc800
+// body: available
+// range: 0x5cc800-0x5cc9eb inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 2ebea9eafe19e9e92bf5e5fff6eed1c5b2e16c76e349c0bb93818025994ba89a
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Restored owned Program /vol1/1000/tools/rea/checkpoints/f3e60f2707ab512b53b5b3aa50430ac99a2b81361981f7ff63505ed4b4af4592/program-ebad164d-74bc-4bcb-bea8-3115e4b2227a.gzf (SHA-256 dbda3cccc3bf2df660bd08f406b59144044eb93079bcf4a20491fa5875938b84); auto-analysis was not rerun.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+undefined8 FUN_005cc800(AppEaseAnimator *param_1,longlong param_2,long param_3)
+
+{
+  int iVar1;
+  char cVar2;
+  bool bVar3;
+  uint *puVar4;
+  long lVar5;
+  long lVar6;
+  undefined4 *puVar7;
+  uint *puVar8;
+  uint *puVar9;
+  undefined8 uVar10;
+  uint *puVar11;
+  QArrayData *local_8;
+  
+  lVar5 = QThread::currentThread();
+  lVar6 = QObject::thread();
+  if (lVar5 != lVar6) {
+    puVar7 = operator_new(0x28);
+    *puVar7 = 1;
+    *(undefined1 **)(puVar7 + 2) = &LAB_005cca18;
+    *(AppEaseAnimator **)(puVar7 + 4) = param_1;
+    *(longlong *)(puVar7 + 6) = param_2;
+    *(long *)(puVar7 + 8) = param_3;
+    QMetaObject::invokeMethodImpl(param_1,puVar7,2,0);
+    return 1;
+  }
+  QMutex::lock();
+  puVar9 = *(uint **)(param_1 + 0x20);
+  if (1 < *puVar9) {
+                    /* try { // try from 005cc8a8 to 005cc977 has its CatchHandler @ 005cca0c */
+    FUN_005d01a0(param_1 + 0x20);
+    puVar9 = *(uint **)(param_1 + 0x20);
+  }
+  puVar4 = *(uint **)(puVar9 + 4);
+  puVar11 = (uint *)0x0;
+  if (*(uint **)(puVar9 + 4) == (uint *)0x0) {
+LAB_005cc8e8:
+    puVar11 = puVar9 + 2;
+  }
+  else {
+    do {
+      while (puVar8 = puVar4, *(long *)(puVar8 + 6) < param_2) {
+        puVar4 = *(uint **)(puVar8 + 4);
+        if (*(uint **)(puVar8 + 4) == (uint *)0x0) goto LAB_005cc8d8;
+      }
+      puVar4 = *(uint **)(puVar8 + 2);
+      puVar11 = puVar8;
+    } while (*(uint **)(puVar8 + 2) != (uint *)0x0);
+LAB_005cc8d8:
+    if ((puVar11 == (uint *)0x0) || (param_2 < *(long *)(puVar11 + 6))) goto LAB_005cc8e8;
+  }
+  if (1 < *puVar9) {
+    FUN_005d01a0(param_1 + 0x20);
+    puVar9 = *(uint **)(param_1 + 0x20);
+  }
+  if (puVar11 != puVar9 + 2) {
+    if (*(long *)(puVar11 + 0x16) != -1) {
+      uVar10 = FUN_005cd6a8();
+      FUN_005c62e0(uVar10,puVar11 + 0x16,0);
+      App::AppEaseAnimator::state_changed(param_1,param_2,'\0');
+    }
+    if (param_3 != 0) {
+      FUN_005c21b8(param_3);
+    }
+    uVar10 = 1;
+    goto LAB_005cc92c;
+  }
+  if (param_3 != 0) {
+    local_8 = (QArrayData *)&DAT_006d76f0;
+                    /* try { // try from 005cc9a4 to 005cc9a7 has its CatchHandler @ 005cc9ec */
+    FUN_005c2210(param_3,10,&local_8);
+    if (*(int *)local_8 == 0) {
+LAB_005cc9d8:
+      QArrayData::deallocate(local_8,2,8);
+    }
+    else if (*(int *)local_8 != -1) {
+      do {
+        iVar1 = *(int *)local_8;
+        cVar2 = '\x01';
+        bVar3 = (bool)ExclusiveMonitorPass(local_8,0x10);
+        if (bVar3) {
+          *(int *)local_8 = iVar1 + -1;
+          cVar2 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar2 != '\0');
+      if (iVar1 + -1 == 0) goto LAB_005cc9d8;
+    }
+  }
+  uVar10 = 0;
+LAB_005cc92c:
+  QMutex::unlock();
+  return uVar10;
+}
+

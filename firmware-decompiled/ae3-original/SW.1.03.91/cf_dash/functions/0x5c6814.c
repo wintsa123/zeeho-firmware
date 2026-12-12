@@ -1,0 +1,214 @@
+// rea decompile_all
+// name: FUN_005c6814
+// address: 0x5c6814
+// body: available
+// range: 0x5c6814-0x5c6817 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 2ebea9eafe19e9e92bf5e5fff6eed1c5b2e16c76e349c0bb93818025994ba89a
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Restored owned Program /vol1/1000/tools/rea/checkpoints/f3e60f2707ab512b53b5b3aa50430ac99a2b81361981f7ff63505ed4b4af4592/program-ebad164d-74bc-4bcb-bea8-3115e4b2227a.gzf (SHA-256 dbda3cccc3bf2df660bd08f406b59144044eb93079bcf4a20491fa5875938b84); auto-analysis was not rerun.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_005c6814(long param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  code *pcVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  int iVar6;
+  byte bVar7;
+  bool bVar8;
+  int *piVar9;
+  long lVar10;
+  char cVar11;
+  long lVar12;
+  long *plVar13;
+  uint *puVar14;
+  long lVar15;
+  undefined8 auStack_68 [2];
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  code *pcStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined1 auStack_30 [16];
+  code *pcStack_20;
+  int *piStack_10;
+  undefined8 uStack_8;
+  
+  puVar14 = *(uint **)(param_1 + 0x20);
+  if (*(long *)(puVar14 + 4) == 0) {
+    return;
+  }
+  iVar1 = (int)param_2;
+  lVar12 = 0;
+  lVar15 = *(long *)(puVar14 + 4);
+  do {
+    while (*(int *)(lVar15 + 0x18) < iVar1) {
+      lVar15 = *(long *)(lVar15 + 0x10);
+      if (lVar15 == 0) goto LAB_005c6868;
+    }
+    plVar13 = (long *)(lVar15 + 8);
+    lVar12 = lVar15;
+    lVar15 = *plVar13;
+  } while (*plVar13 != 0);
+LAB_005c6868:
+  lVar15 = 0;
+  if (lVar12 == 0) {
+    return;
+  }
+  if (iVar1 < *(int *)(lVar12 + 0x18)) {
+    return;
+  }
+  auStack_68[0] = param_2;
+  if (1 < *puVar14) {
+    FUN_005ca920(param_1 + 0x20);
+    puVar14 = *(uint **)(param_1 + 0x20);
+  }
+  lVar12 = *(long *)(puVar14 + 4);
+  if (*(long *)(puVar14 + 4) != 0) {
+    do {
+      if (*(int *)(lVar12 + 0x18) < iVar1) {
+        lVar10 = *(long *)(lVar12 + 0x10);
+      }
+      else {
+        lVar10 = *(long *)(lVar12 + 8);
+        lVar15 = lVar12;
+      }
+      lVar12 = lVar10;
+    } while (lVar10 != 0);
+    if ((lVar15 != 0) && (*(int *)(lVar15 + 0x18) <= iVar1)) {
+      plVar13 = (long *)(lVar15 + 0x20);
+      goto LAB_005c68f4;
+    }
+  }
+  pcStack_20 = (code *)0x0;
+  piStack_10 = (int *)0x0;
+  uStack_8 = 0;
+  if (1 < *puVar14) {
+    FUN_005ca920(param_1 + 0x20);
+    puVar14 = *(uint **)(param_1 + 0x20);
+  }
+  lVar12 = *(long *)(puVar14 + 4);
+  if (lVar12 == 0) {
+    cVar11 = (char)puVar14 + '\b';
+LAB_005c69ec:
+    lVar15 = QMapDataBase::createNode((int)puVar14,0x58,(QMapNodeBase *)0x8,(bool)cVar11);
+    *(int *)(lVar15 + 0x18) = iVar1;
+    *(undefined8 *)(lVar15 + 0x20) = uStack_38;
+    FUN_005c7cd8(lVar15 + 0x28,auStack_30);
+    *(int **)(lVar15 + 0x48) = piStack_10;
+    *(undefined8 *)(lVar15 + 0x50) = uStack_8;
+    plVar13 = (long *)(lVar15 + 0x20);
+    if (piStack_10 != (int *)0x0) {
+      do {
+        cVar11 = '\x01';
+        bVar8 = (bool)ExclusiveMonitorPass(piStack_10,0x10);
+        if (bVar8) {
+          *piStack_10 = *piStack_10 + 1;
+          cVar11 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar11 != '\0');
+      goto LAB_005c6a40;
+    }
+  }
+  else {
+    iVar6 = *(int *)(lVar12 + 0x18);
+    lVar15 = 0;
+    while( true ) {
+      if (iVar6 < iVar1) {
+        lVar10 = *(long *)(lVar12 + 0x10);
+      }
+      else {
+        lVar10 = *(long *)(lVar12 + 8);
+        lVar15 = lVar12;
+      }
+      if (lVar10 == 0) break;
+      iVar6 = *(int *)(lVar10 + 0x18);
+      lVar12 = lVar10;
+    }
+    cVar11 = (char)lVar12;
+    if ((lVar15 == 0) || (iVar1 < *(int *)(lVar15 + 0x18))) goto LAB_005c69ec;
+    *(undefined8 *)(lVar15 + 0x20) = uStack_38;
+    FUN_005c7cd8(&uStack_58,auStack_30);
+    pcVar2 = *(code **)(lVar15 + 0x38);
+    uVar4 = *(undefined8 *)(lVar15 + 0x40);
+    uVar3 = *(undefined8 *)(lVar15 + 0x28);
+    uVar5 = *(undefined8 *)(lVar15 + 0x30);
+    *(undefined8 *)(lVar15 + 0x28) = uStack_58;
+    *(undefined8 *)(lVar15 + 0x30) = uStack_50;
+    *(code **)(lVar15 + 0x38) = pcStack_48;
+    *(undefined8 *)(lVar15 + 0x40) = uStack_40;
+    uStack_58 = uVar3;
+    uStack_50 = uVar5;
+    pcStack_48 = pcVar2;
+    uStack_40 = uVar4;
+    if (pcVar2 != (code *)0x0) {
+      (*pcVar2)(&uStack_58,&uStack_58,3);
+    }
+    if (piStack_10 != (int *)0x0) {
+      do {
+        cVar11 = '\x01';
+        bVar8 = (bool)ExclusiveMonitorPass(piStack_10,0x10);
+        if (bVar8) {
+          *piStack_10 = *piStack_10 + 1;
+          cVar11 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar11 != '\0');
+    }
+    piVar9 = *(int **)(lVar15 + 0x48);
+    *(int **)(lVar15 + 0x48) = piStack_10;
+    *(undefined8 *)(lVar15 + 0x50) = uStack_8;
+    if (piVar9 != (int *)0x0) {
+      do {
+        iVar1 = *piVar9;
+        cVar11 = '\x01';
+        bVar8 = (bool)ExclusiveMonitorPass(piVar9,0x10);
+        if (bVar8) {
+          *piVar9 = iVar1 + -1;
+          cVar11 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar11 != '\0');
+      if (iVar1 + -1 == 0) {
+        operator_delete(piVar9);
+      }
+    }
+LAB_005c6a40:
+    plVar13 = (long *)(lVar15 + 0x20);
+    if (piStack_10 != (int *)0x0) {
+      do {
+        iVar1 = *piStack_10;
+        cVar11 = '\x01';
+        bVar8 = (bool)ExclusiveMonitorPass(piStack_10,0x10);
+        if (bVar8) {
+          *piStack_10 = iVar1 + -1;
+          cVar11 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar11 != '\0');
+      if ((iVar1 + -1 == 0) && (piStack_10 != (int *)0x0)) {
+        operator_delete(piStack_10);
+      }
+    }
+  }
+  if (pcStack_20 != (code *)0x0) {
+    (*pcStack_20)(auStack_30,auStack_30,3);
+  }
+LAB_005c68f4:
+  if ((((plVar13[5] != 0) && (*(int *)(plVar13[5] + 4) != 0)) && (plVar13[6] != 0)) &&
+     (*plVar13 != 0)) {
+    bVar7 = *(byte *)(*plVar13 + 0x1c);
+    if (plVar13[3] != 0) {
+      uStack_38 = auStack_68[0];
+      (*(code *)plVar13[4])(plVar13 + 1);
+    }
+    if ((bVar7 & 1) != 0) {
+      FUN_005c62e0(param_1,auStack_68,0);
+      return;
+    }
+  }
+  return;
+}
+

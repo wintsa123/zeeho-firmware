@@ -1,0 +1,119 @@
+// rea decompile_all
+// name: FUN_00680134
+// address: 0x680134
+// body: available
+// range: 0x680134-0x680137 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 2ebea9eafe19e9e92bf5e5fff6eed1c5b2e16c76e349c0bb93818025994ba89a
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Restored owned Program /vol1/1000/tools/rea/checkpoints/f3e60f2707ab512b53b5b3aa50430ac99a2b81361981f7ff63505ed4b4af4592/program-ebad164d-74bc-4bcb-bea8-3115e4b2227a.gzf (SHA-256 dbda3cccc3bf2df660bd08f406b59144044eb93079bcf4a20491fa5875938b84); auto-analysis was not rerun.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_00680134(QObject *param_1)
+
+{
+  int iVar1;
+  char cVar2;
+  bool bVar3;
+  undefined4 *puVar4;
+  undefined8 uVar5;
+  Connection aCStack_78 [8];
+  int *piStack_70;
+  QObject *pQStack_68;
+  code *pcStack_60;
+  undefined8 uStack_58;
+  int *piStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  code *pcStack_38;
+  undefined8 uStack_30;
+  int *piStack_28;
+  QObject *pQStack_20;
+  undefined8 uStack_18;
+  code *pcStack_10;
+  undefined8 uStack_8;
+  
+  piStack_70 = (int *)QtSharedPointer::ExternalRefCountData::getAndRef(param_1);
+  uVar5 = *(undefined8 *)(param_1 + 0x60);
+  if (piStack_70 != (int *)0x0) {
+    do {
+      cVar2 = '\x01';
+      bVar3 = (bool)ExclusiveMonitorPass(piStack_70,0x10);
+      if (bVar3) {
+        *piStack_70 = *piStack_70 + 1;
+        cVar2 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar2 != '\0');
+  }
+  piStack_50 = (int *)0x0;
+  uStack_48 = 0;
+  uStack_40 = 0;
+  pcStack_38 = SettingData::isDepartureShutdownChanged;
+  pcStack_60 = SettingData::isDepartureShutdownChanged;
+  uStack_58 = 0;
+  uStack_30 = 0;
+  uStack_18 = 0;
+  pcStack_10 = SettingData::isDepartureShutdownChanged;
+  uStack_8 = 0;
+  pQStack_68 = param_1;
+  piStack_28 = piStack_70;
+  pQStack_20 = param_1;
+  puVar4 = operator_new(0x38);
+  *puVar4 = 1;
+  *(undefined1 **)(puVar4 + 2) = &LAB_00680970;
+  *(int **)(puVar4 + 4) = piStack_28;
+  *(QObject **)(puVar4 + 6) = pQStack_20;
+  *(undefined8 *)(puVar4 + 8) = uStack_18;
+  *(code **)(puVar4 + 10) = pcStack_10;
+  *(undefined8 *)(puVar4 + 0xc) = uStack_8;
+  piStack_28 = (int *)0x0;
+  pQStack_20 = (QObject *)0x0;
+  QObject::connectImpl
+            (aCStack_78,uVar5,&pcStack_60,param_1,0,puVar4,0,0,&SettingData::staticMetaObject);
+  if (piStack_28 != (int *)0x0) {
+    do {
+      iVar1 = *piStack_28;
+      cVar2 = '\x01';
+      bVar3 = (bool)ExclusiveMonitorPass(piStack_28,0x10);
+      if (bVar3) {
+        *piStack_28 = iVar1 + -1;
+        cVar2 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar2 != '\0');
+    if ((iVar1 + -1 == 0) && (piStack_28 != (int *)0x0)) {
+      operator_delete(piStack_28);
+    }
+  }
+  QMetaObject::Connection::~Connection(aCStack_78);
+  if (piStack_50 != (int *)0x0) {
+    do {
+      iVar1 = *piStack_50;
+      cVar2 = '\x01';
+      bVar3 = (bool)ExclusiveMonitorPass(piStack_50,0x10);
+      if (bVar3) {
+        *piStack_50 = iVar1 + -1;
+        cVar2 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar2 != '\0');
+    if ((iVar1 + -1 == 0) && (piStack_50 != (int *)0x0)) {
+      operator_delete(piStack_50);
+    }
+  }
+  if (piStack_70 != (int *)0x0) {
+    do {
+      iVar1 = *piStack_70;
+      cVar2 = '\x01';
+      bVar3 = (bool)ExclusiveMonitorPass(piStack_70,0x10);
+      if (bVar3) {
+        *piStack_70 = iVar1 + -1;
+        cVar2 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar2 != '\0');
+    if ((iVar1 + -1 == 0) && (piStack_70 != (int *)0x0)) {
+      operator_delete(piStack_70);
+    }
+  }
+  return;
+}
+

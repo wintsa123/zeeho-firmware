@@ -1,0 +1,401 @@
+// rea decompile_all
+// name: FUN_005c7fe8
+// address: 0x5c7fe8
+// body: available
+// range: 0x5c7fe8-0x5c854f inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 2ebea9eafe19e9e92bf5e5fff6eed1c5b2e16c76e349c0bb93818025994ba89a
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Restored owned Program /vol1/1000/tools/rea/checkpoints/f3e60f2707ab512b53b5b3aa50430ac99a2b81361981f7ff63505ed4b4af4592/program-ebad164d-74bc-4bcb-bea8-3115e4b2227a.gzf (SHA-256 dbda3cccc3bf2df660bd08f406b59144044eb93079bcf4a20491fa5875938b84); auto-analysis was not rerun.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_005c7fe8(long param_1)
+
+{
+  int iVar1;
+  char cVar2;
+  bool bVar3;
+  int *piVar4;
+  long lVar5;
+  long lVar6;
+  long lVar7;
+  
+  do {
+    piVar4 = *(int **)(param_1 + 0x48);
+    if (piVar4 != (int *)0x0) {
+      do {
+        iVar1 = *piVar4;
+        cVar2 = '\x01';
+        bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+        if (bVar3) {
+          *piVar4 = iVar1 + -1;
+          cVar2 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar2 != '\0');
+      if ((iVar1 + -1 == 0) && (*(void **)(param_1 + 0x48) != (void *)0x0)) {
+        operator_delete(*(void **)(param_1 + 0x48));
+      }
+    }
+    if (*(code **)(param_1 + 0x38) != (code *)0x0) {
+      (**(code **)(param_1 + 0x38))(param_1 + 0x28,param_1 + 0x28,3);
+    }
+    lVar5 = *(long *)(param_1 + 8);
+    if (lVar5 != 0) {
+      piVar4 = *(int **)(lVar5 + 0x48);
+      if (piVar4 != (int *)0x0) {
+        do {
+          iVar1 = *piVar4;
+          cVar2 = '\x01';
+          bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+          if (bVar3) {
+            *piVar4 = iVar1 + -1;
+            cVar2 = ExclusiveMonitorsStatus();
+          }
+        } while (cVar2 != '\0');
+        if ((iVar1 + -1 == 0) && (*(void **)(lVar5 + 0x48) != (void *)0x0)) {
+          operator_delete(*(void **)(lVar5 + 0x48));
+        }
+      }
+      if (*(code **)(lVar5 + 0x38) != (code *)0x0) {
+        (**(code **)(lVar5 + 0x38))(lVar5 + 0x28,lVar5 + 0x28,3);
+      }
+      lVar6 = *(long *)(lVar5 + 8);
+      if (lVar6 == 0) {
+LAB_005c81a4:
+        lVar5 = *(long *)(lVar5 + 0x10);
+      }
+      else {
+        piVar4 = *(int **)(lVar6 + 0x48);
+        if (piVar4 != (int *)0x0) {
+          do {
+            iVar1 = *piVar4;
+            cVar2 = '\x01';
+            bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+            if (bVar3) {
+              *piVar4 = iVar1 + -1;
+              cVar2 = ExclusiveMonitorsStatus();
+            }
+          } while (cVar2 != '\0');
+          if ((iVar1 + -1 == 0) && (*(void **)(lVar6 + 0x48) != (void *)0x0)) {
+            operator_delete(*(void **)(lVar6 + 0x48));
+          }
+        }
+        if (*(code **)(lVar6 + 0x38) != (code *)0x0) {
+          (**(code **)(lVar6 + 0x38))(lVar6 + 0x28,lVar6 + 0x28,3);
+        }
+        lVar7 = *(long *)(lVar6 + 8);
+        if (lVar7 != 0) {
+          piVar4 = *(int **)(lVar7 + 0x48);
+          if (piVar4 != (int *)0x0) {
+            do {
+              iVar1 = *piVar4;
+              cVar2 = '\x01';
+              bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+              if (bVar3) {
+                *piVar4 = iVar1 + -1;
+                cVar2 = ExclusiveMonitorsStatus();
+              }
+            } while (cVar2 != '\0');
+            if ((iVar1 + -1 == 0) && (*(void **)(lVar7 + 0x48) != (void *)0x0)) {
+              operator_delete(*(void **)(lVar7 + 0x48));
+            }
+          }
+          if (*(code **)(lVar7 + 0x38) != (code *)0x0) {
+            (**(code **)(lVar7 + 0x38))(lVar7 + 0x28,lVar7 + 0x28,3);
+          }
+          if (*(long *)(lVar7 + 8) != 0) {
+            FUN_005c7fe8();
+          }
+          if (*(long *)(lVar7 + 0x10) != 0) {
+            FUN_005c7fe8();
+          }
+        }
+        lVar6 = *(long *)(lVar6 + 0x10);
+        if (lVar6 != 0) {
+          piVar4 = *(int **)(lVar6 + 0x48);
+          if (piVar4 != (int *)0x0) {
+            do {
+              iVar1 = *piVar4;
+              cVar2 = '\x01';
+              bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+              if (bVar3) {
+                *piVar4 = iVar1 + -1;
+                cVar2 = ExclusiveMonitorsStatus();
+              }
+            } while (cVar2 != '\0');
+            if ((iVar1 + -1 == 0) && (*(void **)(lVar6 + 0x48) != (void *)0x0)) {
+              operator_delete(*(void **)(lVar6 + 0x48));
+            }
+          }
+          if (*(code **)(lVar6 + 0x38) != (code *)0x0) {
+            (**(code **)(lVar6 + 0x38))(lVar6 + 0x28,lVar6 + 0x28,3);
+          }
+          if (*(long *)(lVar6 + 8) != 0) {
+            FUN_005c7fe8();
+          }
+          if (*(long *)(lVar6 + 0x10) != 0) {
+            FUN_005c7fe8();
+            goto LAB_005c81a4;
+          }
+        }
+        lVar5 = *(long *)(lVar5 + 0x10);
+      }
+      if (lVar5 != 0) {
+        piVar4 = *(int **)(lVar5 + 0x48);
+        if (piVar4 != (int *)0x0) {
+          do {
+            iVar1 = *piVar4;
+            cVar2 = '\x01';
+            bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+            if (bVar3) {
+              *piVar4 = iVar1 + -1;
+              cVar2 = ExclusiveMonitorsStatus();
+            }
+          } while (cVar2 != '\0');
+          if ((iVar1 + -1 == 0) && (*(void **)(lVar5 + 0x48) != (void *)0x0)) {
+            operator_delete(*(void **)(lVar5 + 0x48));
+          }
+        }
+        if (*(code **)(lVar5 + 0x38) != (code *)0x0) {
+          (**(code **)(lVar5 + 0x38))(lVar5 + 0x28,lVar5 + 0x28,3);
+        }
+        lVar6 = *(long *)(lVar5 + 8);
+        if (lVar6 != 0) {
+          piVar4 = *(int **)(lVar6 + 0x48);
+          if (piVar4 != (int *)0x0) {
+            do {
+              iVar1 = *piVar4;
+              cVar2 = '\x01';
+              bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+              if (bVar3) {
+                *piVar4 = iVar1 + -1;
+                cVar2 = ExclusiveMonitorsStatus();
+              }
+            } while (cVar2 != '\0');
+            if ((iVar1 + -1 == 0) && (*(void **)(lVar6 + 0x48) != (void *)0x0)) {
+              operator_delete(*(void **)(lVar6 + 0x48));
+            }
+          }
+          if (*(code **)(lVar6 + 0x38) != (code *)0x0) {
+            (**(code **)(lVar6 + 0x38))(lVar6 + 0x28,lVar6 + 0x28,3);
+          }
+          if (*(long *)(lVar6 + 8) != 0) {
+            FUN_005c7fe8();
+          }
+          if (*(long *)(lVar6 + 0x10) != 0) {
+            FUN_005c7fe8();
+          }
+        }
+        lVar5 = *(long *)(lVar5 + 0x10);
+        if (lVar5 != 0) {
+          piVar4 = *(int **)(lVar5 + 0x48);
+          if (piVar4 != (int *)0x0) {
+            do {
+              iVar1 = *piVar4;
+              cVar2 = '\x01';
+              bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+              if (bVar3) {
+                *piVar4 = iVar1 + -1;
+                cVar2 = ExclusiveMonitorsStatus();
+              }
+            } while (cVar2 != '\0');
+            if ((iVar1 + -1 == 0) && (*(void **)(lVar5 + 0x48) != (void *)0x0)) {
+              operator_delete(*(void **)(lVar5 + 0x48));
+            }
+          }
+          if (*(code **)(lVar5 + 0x38) != (code *)0x0) {
+            (**(code **)(lVar5 + 0x38))(lVar5 + 0x28,lVar5 + 0x28,3);
+          }
+          if (*(long *)(lVar5 + 8) != 0) {
+            FUN_005c7fe8();
+          }
+          if (*(long *)(lVar5 + 0x10) != 0) {
+            FUN_005c7fe8();
+          }
+        }
+      }
+    }
+    lVar5 = *(long *)(param_1 + 0x10);
+    if (lVar5 == 0) {
+      return;
+    }
+    piVar4 = *(int **)(lVar5 + 0x48);
+    if (piVar4 != (int *)0x0) {
+      do {
+        iVar1 = *piVar4;
+        cVar2 = '\x01';
+        bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+        if (bVar3) {
+          *piVar4 = iVar1 + -1;
+          cVar2 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar2 != '\0');
+      if ((iVar1 + -1 == 0) && (*(void **)(lVar5 + 0x48) != (void *)0x0)) {
+        operator_delete(*(void **)(lVar5 + 0x48));
+      }
+    }
+    if (*(code **)(lVar5 + 0x38) != (code *)0x0) {
+      (**(code **)(lVar5 + 0x38))(lVar5 + 0x28,lVar5 + 0x28,3);
+    }
+    lVar6 = *(long *)(lVar5 + 8);
+    if (lVar6 == 0) {
+LAB_005c8414:
+      lVar5 = *(long *)(lVar5 + 0x10);
+    }
+    else {
+      piVar4 = *(int **)(lVar6 + 0x48);
+      if (piVar4 != (int *)0x0) {
+        do {
+          iVar1 = *piVar4;
+          cVar2 = '\x01';
+          bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+          if (bVar3) {
+            *piVar4 = iVar1 + -1;
+            cVar2 = ExclusiveMonitorsStatus();
+          }
+        } while (cVar2 != '\0');
+        if ((iVar1 + -1 == 0) && (*(void **)(lVar6 + 0x48) != (void *)0x0)) {
+          operator_delete(*(void **)(lVar6 + 0x48));
+        }
+      }
+      if (*(code **)(lVar6 + 0x38) != (code *)0x0) {
+        (**(code **)(lVar6 + 0x38))(lVar6 + 0x28,lVar6 + 0x28,3);
+      }
+      lVar7 = *(long *)(lVar6 + 8);
+      if (lVar7 != 0) {
+        piVar4 = *(int **)(lVar7 + 0x48);
+        if (piVar4 != (int *)0x0) {
+          do {
+            iVar1 = *piVar4;
+            cVar2 = '\x01';
+            bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+            if (bVar3) {
+              *piVar4 = iVar1 + -1;
+              cVar2 = ExclusiveMonitorsStatus();
+            }
+          } while (cVar2 != '\0');
+          if ((iVar1 + -1 == 0) && (*(void **)(lVar7 + 0x48) != (void *)0x0)) {
+            operator_delete(*(void **)(lVar7 + 0x48));
+          }
+        }
+        if (*(code **)(lVar7 + 0x38) != (code *)0x0) {
+          (**(code **)(lVar7 + 0x38))(lVar7 + 0x28,lVar7 + 0x28,3);
+        }
+        if (*(long *)(lVar7 + 8) != 0) {
+          FUN_005c7fe8();
+        }
+        if (*(long *)(lVar7 + 0x10) != 0) {
+          FUN_005c7fe8();
+        }
+      }
+      lVar6 = *(long *)(lVar6 + 0x10);
+      if (lVar6 != 0) {
+        piVar4 = *(int **)(lVar6 + 0x48);
+        if (piVar4 != (int *)0x0) {
+          do {
+            iVar1 = *piVar4;
+            cVar2 = '\x01';
+            bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+            if (bVar3) {
+              *piVar4 = iVar1 + -1;
+              cVar2 = ExclusiveMonitorsStatus();
+            }
+          } while (cVar2 != '\0');
+          if ((iVar1 + -1 == 0) && (*(void **)(lVar6 + 0x48) != (void *)0x0)) {
+            operator_delete(*(void **)(lVar6 + 0x48));
+          }
+        }
+        if (*(code **)(lVar6 + 0x38) != (code *)0x0) {
+          (**(code **)(lVar6 + 0x38))(lVar6 + 0x28,lVar6 + 0x28,3);
+        }
+        if (*(long *)(lVar6 + 8) != 0) {
+          FUN_005c7fe8();
+        }
+        if (*(long *)(lVar6 + 0x10) != 0) {
+          FUN_005c7fe8();
+          goto LAB_005c8414;
+        }
+      }
+      lVar5 = *(long *)(lVar5 + 0x10);
+    }
+    if (lVar5 == 0) {
+      return;
+    }
+    piVar4 = *(int **)(lVar5 + 0x48);
+    if (piVar4 != (int *)0x0) {
+      do {
+        iVar1 = *piVar4;
+        cVar2 = '\x01';
+        bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+        if (bVar3) {
+          *piVar4 = iVar1 + -1;
+          cVar2 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar2 != '\0');
+      if ((iVar1 + -1 == 0) && (*(void **)(lVar5 + 0x48) != (void *)0x0)) {
+        operator_delete(*(void **)(lVar5 + 0x48));
+      }
+    }
+    if (*(code **)(lVar5 + 0x38) != (code *)0x0) {
+      (**(code **)(lVar5 + 0x38))(lVar5 + 0x28,lVar5 + 0x28,3);
+    }
+    lVar6 = *(long *)(lVar5 + 8);
+    if (lVar6 != 0) {
+      piVar4 = *(int **)(lVar6 + 0x48);
+      if (piVar4 != (int *)0x0) {
+        do {
+          iVar1 = *piVar4;
+          cVar2 = '\x01';
+          bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+          if (bVar3) {
+            *piVar4 = iVar1 + -1;
+            cVar2 = ExclusiveMonitorsStatus();
+          }
+        } while (cVar2 != '\0');
+        if ((iVar1 + -1 == 0) && (*(void **)(lVar6 + 0x48) != (void *)0x0)) {
+          operator_delete(*(void **)(lVar6 + 0x48));
+        }
+      }
+      if (*(code **)(lVar6 + 0x38) != (code *)0x0) {
+        (**(code **)(lVar6 + 0x38))(lVar6 + 0x28,lVar6 + 0x28,3);
+      }
+      if (*(long *)(lVar6 + 8) != 0) {
+        FUN_005c7fe8();
+      }
+      if (*(long *)(lVar6 + 0x10) != 0) {
+        FUN_005c7fe8();
+      }
+    }
+    lVar5 = *(long *)(lVar5 + 0x10);
+    if (lVar5 == 0) {
+      return;
+    }
+    piVar4 = *(int **)(lVar5 + 0x48);
+    if (piVar4 != (int *)0x0) {
+      do {
+        iVar1 = *piVar4;
+        cVar2 = '\x01';
+        bVar3 = (bool)ExclusiveMonitorPass(piVar4,0x10);
+        if (bVar3) {
+          *piVar4 = iVar1 + -1;
+          cVar2 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar2 != '\0');
+      if ((iVar1 + -1 == 0) && (*(void **)(lVar5 + 0x48) != (void *)0x0)) {
+        operator_delete(*(void **)(lVar5 + 0x48));
+      }
+    }
+    if (*(code **)(lVar5 + 0x38) != (code *)0x0) {
+      (**(code **)(lVar5 + 0x38))(lVar5 + 0x28,lVar5 + 0x28,3);
+    }
+    if (*(long *)(lVar5 + 8) != 0) {
+      FUN_005c7fe8();
+    }
+    param_1 = *(long *)(lVar5 + 0x10);
+    if (param_1 == 0) {
+      return;
+    }
+  } while( true );
+}
+

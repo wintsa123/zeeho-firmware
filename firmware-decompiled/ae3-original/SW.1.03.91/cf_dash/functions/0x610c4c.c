@@ -1,0 +1,217 @@
+// rea decompile_all
+// name: FUN_00610c4c
+// address: 0x610c4c
+// body: available
+// range: 0x610c4c-0x610c4f inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 2ebea9eafe19e9e92bf5e5fff6eed1c5b2e16c76e349c0bb93818025994ba89a
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Restored owned Program /vol1/1000/tools/rea/checkpoints/f3e60f2707ab512b53b5b3aa50430ac99a2b81361981f7ff63505ed4b4af4592/program-ebad164d-74bc-4bcb-bea8-3115e4b2227a.gzf (SHA-256 dbda3cccc3bf2df660bd08f406b59144044eb93079bcf4a20491fa5875938b84); auto-analysis was not rerun.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+/* WARNING: Removing unreachable block (ram,0x00610eac) */
+/* WARNING: Removing unreachable block (ram,0x00610ebc) */
+/* WARNING: Removing unreachable block (ram,0x00610e68) */
+/* WARNING: Removing unreachable block (ram,0x00610e78) */
+
+long * FUN_00610c4c(long *param_1,uint *param_2)
+
+{
+  pthread_rwlock_t *__rwlock;
+  long *plVar1;
+  uint *puVar2;
+  int *piVar3;
+  int iVar4;
+  ulong uVar5;
+  undefined4 uVar6;
+  char cVar7;
+  bool bVar8;
+  ulong uVar9;
+  QArrayData *pQVar10;
+  uint uVar11;
+  int iVar12;
+  uint uVar13;
+  long lVar14;
+  QArrayData *pQVar15;
+  long lVar16;
+  QArrayData *pQVar17;
+  long lVar18;
+  long lVar19;
+  QArrayData *pQVar20;
+  QArrayData *pQVar21;
+  long *plVar22;
+  long *plVar23;
+  QArrayData *pQStack_10;
+  long *plStack_8;
+  
+  uVar13 = *param_2;
+  uVar11 = FUN_0060f2e0(*param_1);
+  _mmi_vlog((double)(float)((double)uVar13 / (double)uVar11),6,"BTMusicPage",0xcd,
+            "getCurrentPosition position %d, duration: %d, progress: %f",uVar13,
+            *(undefined4 *)(*param_1 + 0x44));
+  lVar14 = *param_1;
+  pQStack_10 = *(QArrayData **)(lVar14 + 0x10);
+  uVar6 = *(undefined4 *)(lVar14 + 0x44);
+  if (1 < *(int *)pQStack_10 + 1U) {
+    do {
+      cVar7 = '\x01';
+      bVar8 = (bool)ExclusiveMonitorPass(pQStack_10,0x10);
+      if (bVar8) {
+        *(int *)pQStack_10 = *(int *)pQStack_10 + 1;
+        cVar7 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar7 != '\0');
+  }
+  FUN_0060fb30(lVar14,uVar13,uVar6,&pQStack_10);
+  if (*(int *)pQStack_10 != 0) {
+    if (*(int *)pQStack_10 == -1) goto LAB_00610d08;
+    do {
+      iVar4 = *(int *)pQStack_10;
+      cVar7 = '\x01';
+      bVar8 = (bool)ExclusiveMonitorPass(pQStack_10,0x10);
+      if (bVar8) {
+        *(int *)pQStack_10 = iVar4 + -1;
+        cVar7 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar7 != '\0');
+    if (iVar4 + -1 != 0) goto LAB_00610d08;
+  }
+  QArrayData::deallocate(pQStack_10,2,8);
+LAB_00610d08:
+  mmi::utils::defaultFutureHolder();
+  pQVar10 = pQStack_10;
+  iVar4 = (int)param_1[1];
+  __rwlock = (pthread_rwlock_t *)(pQStack_10 + 8);
+  iVar12 = pthread_rwlock_wrlock(__rwlock);
+  if (iVar12 == 0x23) {
+                    /* WARNING: Subroutine does not return */
+    std::__throw_system_error(0x23);
+  }
+  lVar14 = *(long *)(pQVar10 + 0x40);
+  uVar5 = *(ulong *)(pQVar10 + 0x48);
+  uVar9 = 0;
+  if (uVar5 != 0) {
+    uVar9 = (ulong)(long)iVar4 / uVar5;
+  }
+  lVar19 = (long)iVar4 - uVar9 * uVar5;
+  pQVar21 = *(QArrayData **)(lVar14 + lVar19 * 8);
+  if (pQVar21 != (QArrayData *)0x0) {
+    iVar12 = *(int *)(*(QArrayData **)pQVar21 + 8);
+    pQVar15 = *(QArrayData **)pQVar21;
+    pQVar20 = pQVar21;
+    do {
+      pQVar17 = pQVar15;
+      if (iVar4 == iVar12) {
+        plVar22 = *(long **)pQVar20;
+        lVar16 = *plVar22;
+        if (pQVar21 == pQVar20) {
+          if (lVar16 == 0) {
+            pQVar21 = pQVar20;
+          }
+          else {
+            uVar9 = 0;
+            if (uVar5 != 0) {
+              uVar9 = (ulong)(long)*(int *)(lVar16 + 8) / uVar5;
+            }
+            lVar18 = (long)*(int *)(lVar16 + 8) - uVar9 * uVar5;
+            if (lVar19 == lVar18) goto LAB_00610dc0;
+            *(QArrayData **)(lVar14 + lVar18 * 8) = pQVar20;
+            pQVar21 = *(QArrayData **)(lVar14 + lVar19 * 8);
+          }
+          if (pQVar21 == pQVar10 + 0x50) {
+            *(long *)(pQVar10 + 0x50) = lVar16;
+          }
+          *(undefined8 *)(lVar14 + lVar19 * 8) = 0;
+          lVar16 = *plVar22;
+        }
+        else if (lVar16 != 0) {
+          uVar9 = 0;
+          if (uVar5 != 0) {
+            uVar9 = (ulong)(long)*(int *)(lVar16 + 8) / uVar5;
+          }
+          lVar18 = (long)*(int *)(lVar16 + 8) - uVar9 * uVar5;
+          if (lVar19 != lVar18) {
+            *(QArrayData **)(lVar14 + lVar18 * 8) = pQVar20;
+            lVar16 = *plVar22;
+          }
+        }
+LAB_00610dc0:
+        plVar23 = (long *)plVar22[3];
+        *(long *)pQVar20 = lVar16;
+        if (plVar23 != (long *)0x0) {
+          plVar1 = plVar23 + 1;
+          do {
+            lVar14 = *plVar1;
+            cVar7 = '\x01';
+            bVar8 = (bool)ExclusiveMonitorPass(plVar1,0x10);
+            if (bVar8) {
+              *(int *)plVar1 = (int)lVar14 + -1;
+              cVar7 = ExclusiveMonitorsStatus();
+            }
+          } while (cVar7 != '\0');
+          if ((int)lVar14 == 1) {
+            (**(code **)(*plVar23 + 0x10))(plVar23);
+            piVar3 = (int *)((long)plVar23 + 0xc);
+            do {
+              iVar4 = *piVar3;
+              cVar7 = '\x01';
+              bVar8 = (bool)ExclusiveMonitorPass(piVar3,0x10);
+              if (bVar8) {
+                *piVar3 = iVar4 + -1;
+                cVar7 = ExclusiveMonitorsStatus();
+              }
+            } while (cVar7 != '\0');
+            if (iVar4 == 1) {
+              (**(code **)(*plVar23 + 0x18))(plVar23);
+            }
+          }
+        }
+        operator_delete(plVar22);
+        *(long *)(pQVar10 + 0x58) = *(long *)(pQVar10 + 0x58) + -1;
+        break;
+      }
+      pQVar15 = *(QArrayData **)pQVar17;
+      if (pQVar15 == (QArrayData *)0x0) break;
+      iVar12 = *(int *)(pQVar15 + 8);
+      uVar9 = 0;
+      if (uVar5 != 0) {
+        uVar9 = (ulong)(long)iVar12 / uVar5;
+      }
+      pQVar20 = pQVar17;
+    } while (lVar19 == (long)iVar12 - uVar9 * uVar5);
+  }
+  uVar13 = pthread_rwlock_unlock(__rwlock);
+  plVar22 = (long *)(ulong)uVar13;
+  if (plStack_8 != (long *)0x0) {
+    plVar22 = plStack_8 + 1;
+    do {
+      lVar14 = *plVar22;
+      cVar7 = '\x01';
+      bVar8 = (bool)ExclusiveMonitorPass(plVar22,0x10);
+      if (bVar8) {
+        *(int *)plVar22 = (int)lVar14 + -1;
+        cVar7 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar7 != '\0');
+    if ((int)lVar14 == 1) {
+      (**(code **)(*plStack_8 + 0x10))(plStack_8);
+      puVar2 = (uint *)((long)plStack_8 + 0xc);
+      do {
+        uVar13 = *puVar2;
+        cVar7 = '\x01';
+        bVar8 = (bool)ExclusiveMonitorPass(puVar2,0x10);
+        if (bVar8) {
+          *puVar2 = uVar13 - 1;
+          cVar7 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar7 != '\0');
+      plVar22 = (long *)(ulong)uVar13;
+      if (uVar13 == 1) {
+        plVar22 = (long *)(**(code **)(*plStack_8 + 0x18))(plStack_8);
+      }
+    }
+  }
+  return plVar22;
+}
+

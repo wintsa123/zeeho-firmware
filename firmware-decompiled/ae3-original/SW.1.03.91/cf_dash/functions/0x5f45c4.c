@@ -1,0 +1,178 @@
+// rea decompile_all
+// name: FUN_005f45c4
+// address: 0x5f45c4
+// body: available
+// range: 0x5f45c4-0x5f45c7 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 2ebea9eafe19e9e92bf5e5fff6eed1c5b2e16c76e349c0bb93818025994ba89a
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Restored owned Program /vol1/1000/tools/rea/checkpoints/f3e60f2707ab512b53b5b3aa50430ac99a2b81361981f7ff63505ed4b4af4592/program-ebad164d-74bc-4bcb-bea8-3115e4b2227a.gzf (SHA-256 dbda3cccc3bf2df660bd08f406b59144044eb93079bcf4a20491fa5875938b84); auto-analysis was not rerun.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_005f45c4(undefined8 param_1,QString *param_2)
+
+{
+  int iVar1;
+  QTextStream QVar2;
+  char cVar3;
+  bool bVar4;
+  QTextStream *pQVar5;
+  int iVar6;
+  uint *puStack_40;
+  QTextStream *pQStack_38;
+  QArrayData *pQStack_30;
+  QArrayData *pQStack_28;
+  undefined8 uStack_20;
+  char *pcStack_18;
+  char *pcStack_10;
+  char *pcStack_8;
+  
+  iVar6 = QFontDatabase::addApplicationFont(param_2);
+  uStack_20 = 0x2900000002;
+  pcStack_10 = "loadFontFile";
+  pcStack_18 = "../../CfZeehoDashboard/base/fontpreloader.cpp";
+  pcStack_8 = "default";
+  QMessageLogger::debug();
+  pQVar5 = pQStack_38;
+  QString::fromUtf8_helper("load font:",10);
+  QTextStream::operator<<(pQVar5,(QString *)&pQStack_30);
+  if (*(int *)pQStack_30 == 0) {
+LAB_005f48e0:
+    QArrayData::deallocate(pQStack_30,2,8);
+    QVar2 = pQStack_38[0x20];
+  }
+  else {
+    if (*(int *)pQStack_30 != -1) {
+      do {
+        iVar1 = *(int *)pQStack_30;
+        cVar3 = '\x01';
+        bVar4 = (bool)ExclusiveMonitorPass(pQStack_30,0x10);
+        if (bVar4) {
+          *(int *)pQStack_30 = iVar1 + -1;
+          cVar3 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar3 != '\0');
+      if (iVar1 + -1 == 0) goto LAB_005f48e0;
+    }
+    QVar2 = pQStack_38[0x20];
+  }
+  if (QVar2 != (QTextStream)0x0) {
+    QTextStream::operator<<(pQStack_38,' ');
+  }
+  QDebug::putString((QChar *)&pQStack_38,*(long *)param_2 + *(long *)(*(long *)param_2 + 0x10));
+  if (pQStack_38[0x20] != (QTextStream)0x0) {
+    QTextStream::operator<<(pQStack_38,' ');
+  }
+  pQVar5 = pQStack_38;
+  QString::fromUtf8_helper("fontId",6);
+  QTextStream::operator<<(pQVar5,(QString *)&pQStack_28);
+  if (*(int *)pQStack_28 == 0) {
+LAB_005f4908:
+    QArrayData::deallocate(pQStack_28,2,8);
+    QVar2 = pQStack_38[0x20];
+  }
+  else {
+    if (*(int *)pQStack_28 != -1) {
+      do {
+        iVar1 = *(int *)pQStack_28;
+        cVar3 = '\x01';
+        bVar4 = (bool)ExclusiveMonitorPass(pQStack_28,0x10);
+        if (bVar4) {
+          *(int *)pQStack_28 = iVar1 + -1;
+          cVar3 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar3 != '\0');
+      if (iVar1 + -1 == 0) goto LAB_005f4908;
+    }
+    QVar2 = pQStack_38[0x20];
+  }
+  if (QVar2 != (QTextStream)0x0) {
+    QTextStream::operator<<(pQStack_38,' ');
+  }
+  QTextStream::operator<<(pQStack_38,iVar6);
+  if (pQStack_38[0x20] != (QTextStream)0x0) {
+    QTextStream::operator<<(pQStack_38,' ');
+  }
+  QDebug::~QDebug((QDebug *)&pQStack_38);
+  if (iVar6 == -1) {
+    return;
+  }
+  QFontDatabase::applicationFontFamilies(iVar6);
+  if (puStack_40[3] == puStack_40[2]) goto LAB_005f48b4;
+  uStack_20 = 0x2e00000002;
+  pcStack_18 = "../../CfZeehoDashboard/base/fontpreloader.cpp";
+  pcStack_10 = "loadFontFile";
+  pcStack_8 = "default";
+  QMessageLogger::debug();
+  pQVar5 = pQStack_38;
+  QString::fromUtf8_helper("load font:",10);
+  QTextStream::operator<<(pQVar5,(QString *)&pQStack_30);
+  if (*(int *)pQStack_30 == 0) {
+LAB_005f4958:
+    QArrayData::deallocate(pQStack_30,2,8);
+    QVar2 = pQStack_38[0x20];
+  }
+  else {
+    if (*(int *)pQStack_30 != -1) {
+      do {
+        iVar6 = *(int *)pQStack_30;
+        cVar3 = '\x01';
+        bVar4 = (bool)ExclusiveMonitorPass(pQStack_30,0x10);
+        if (bVar4) {
+          *(int *)pQStack_30 = iVar6 + -1;
+          cVar3 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar3 != '\0');
+      if (iVar6 + -1 == 0) goto LAB_005f4958;
+    }
+    QVar2 = pQStack_38[0x20];
+  }
+  if (QVar2 != (QTextStream)0x0) {
+    QTextStream::operator<<(pQStack_38,' ');
+  }
+  if (1 < *puStack_40) {
+    FUN_005de678(&puStack_40,puStack_40[1]);
+  }
+  QDebug::putString((QChar *)&pQStack_38,
+                    *(long *)(puStack_40 + (long)(int)puStack_40[2] * 2 + 4) +
+                    *(long *)(*(long *)(puStack_40 + (long)(int)puStack_40[2] * 2 + 4) + 0x10));
+  if (pQStack_38[0x20] != (QTextStream)0x0) {
+    QTextStream::operator<<(pQStack_38,' ');
+  }
+  pQVar5 = pQStack_38;
+  QString::fromUtf8_helper("from",4);
+  QTextStream::operator<<(pQVar5,(QString *)&pQStack_28);
+  if (*(int *)pQStack_28 == 0) {
+LAB_005f4980:
+    QArrayData::deallocate(pQStack_28,2,8);
+    QVar2 = pQStack_38[0x20];
+  }
+  else {
+    if (*(int *)pQStack_28 != -1) {
+      do {
+        iVar6 = *(int *)pQStack_28;
+        cVar3 = '\x01';
+        bVar4 = (bool)ExclusiveMonitorPass(pQStack_28,0x10);
+        if (bVar4) {
+          *(int *)pQStack_28 = iVar6 + -1;
+          cVar3 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar3 != '\0');
+      if (iVar6 + -1 == 0) goto LAB_005f4980;
+    }
+    QVar2 = pQStack_38[0x20];
+  }
+  if (QVar2 != (QTextStream)0x0) {
+    QTextStream::operator<<(pQStack_38,' ');
+  }
+  QDebug::putString((QChar *)&pQStack_38,*(long *)param_2 + *(long *)(*(long *)param_2 + 0x10));
+  if (pQStack_38[0x20] != (QTextStream)0x0) {
+    QTextStream::operator<<(pQStack_38,' ');
+  }
+  QDebug::~QDebug((QDebug *)&pQStack_38);
+LAB_005f48b4:
+  FUN_005b74c8(&puStack_40);
+  return;
+}
+
