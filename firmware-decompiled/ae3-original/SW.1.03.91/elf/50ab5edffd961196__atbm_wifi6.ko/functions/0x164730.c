@@ -1,0 +1,286 @@
+// rea decompile_all
+// name: atbm_ladder_txpower_15
+// address: 0x164730
+// body: available
+// range: 0x164730-0x164a7f inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: bb992e77e244518d4205f33d61721a8cdc4b56d388481a2bfa9382dd483a34ab
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void atbm_ladder_txpower_15(long param_1)
+
+{
+  long lVar1;
+  long lVar2;
+  int iVar3;
+  undefined4 uVar4;
+  int iVar5;
+  long lVar6;
+  int iVar7;
+  int iVar8;
+  undefined4 *puVar9;
+  long lVar10;
+  undefined4 *puVar11;
+  int *piVar12;
+  undefined8 local_608;
+  undefined8 uStack_600;
+  undefined4 local_5f8;
+  undefined4 local_5f0;
+  undefined4 uStack_5ec;
+  undefined4 local_5c0;
+  undefined4 uStack_5bc;
+  undefined4 local_5b8;
+  undefined4 uStack_5b4;
+  undefined4 local_5b0;
+  undefined4 uStack_5ac;
+  undefined4 local_5a8;
+  undefined4 uStack_5a4;
+  undefined4 local_590;
+  undefined4 local_560;
+  undefined4 uStack_55c;
+  undefined4 local_558;
+  undefined4 uStack_554;
+  undefined4 local_550;
+  undefined4 local_54c;
+  undefined4 local_548;
+  undefined4 local_544;
+  undefined4 local_540;
+  undefined4 local_53c;
+  undefined4 local_530;
+  undefined4 uStack_52c;
+  undefined4 local_528;
+  undefined4 uStack_524;
+  undefined4 local_520;
+  undefined4 local_51c;
+  undefined4 local_518;
+  undefined4 local_514;
+  undefined4 local_510;
+  undefined4 local_50c;
+  undefined4 local_508;
+  undefined4 local_504;
+  undefined4 local_500;
+  undefined4 local_4fc;
+  undefined4 local_4d0 [12];
+  undefined4 local_4a0;
+  undefined4 local_470;
+  undefined4 uStack_46c;
+  undefined4 local_468;
+  undefined4 uStack_464;
+  undefined4 local_460;
+  undefined4 uStack_45c;
+  undefined4 local_458;
+  undefined4 uStack_454;
+  undefined4 local_450;
+  undefined4 local_44c;
+  undefined4 local_440;
+  undefined4 uStack_43c;
+  undefined4 local_438;
+  undefined4 uStack_434;
+  undefined4 local_430;
+  undefined4 uStack_42c;
+  undefined4 local_428;
+  undefined4 uStack_424;
+  undefined4 local_420;
+  undefined4 uStack_41c;
+  undefined4 local_418;
+  undefined4 uStack_414;
+  undefined4 local_410;
+  undefined4 local_40c;
+  undefined4 local_3e0 [12];
+  undefined4 local_3b0;
+  undefined4 local_380;
+  undefined4 uStack_37c;
+  undefined4 local_378;
+  undefined4 uStack_374;
+  undefined4 local_370;
+  undefined4 uStack_36c;
+  undefined4 local_368;
+  undefined4 uStack_364;
+  undefined4 local_360;
+  undefined4 local_35c;
+  undefined4 local_350;
+  undefined4 uStack_34c;
+  undefined4 local_348;
+  undefined4 uStack_344;
+  undefined4 local_340;
+  undefined4 uStack_33c;
+  undefined4 local_338;
+  undefined4 uStack_334;
+  undefined4 local_330;
+  undefined4 local_32c;
+  undefined4 local_328;
+  undefined4 local_324;
+  undefined4 local_320 [100];
+  undefined4 auStack_190 [32];
+  undefined4 auStack_110 [68];
+  
+  _mcount();
+  local_608 = 0x800000002;
+  uStack_600 = 0xa00000001;
+  local_5f8 = 0xc;
+  memset(local_320,0,400);
+  memset(auStack_190,0,400);
+  memset(&local_5f0,0,0xf0);
+  local_5f0 = 0x17;
+  uStack_5ec = 0x17;
+  local_5b8 = 0x15;
+  uStack_5b4 = 0x15;
+  local_5b0 = 0x15;
+  uStack_5ac = 0x15;
+  local_5c0 = 0x17;
+  uStack_5bc = 0x16;
+  local_560 = 0x17;
+  uStack_55c = 0x15;
+  local_558 = 0x15;
+  uStack_554 = 0x15;
+  local_550 = 0x15;
+  local_54c = 0x15;
+  local_540 = 0x13;
+  local_53c = 0x12;
+  local_530 = 0x17;
+  uStack_52c = 0x15;
+  local_528 = 0x15;
+  uStack_524 = 0x15;
+  local_5a8 = 0x14;
+  uStack_5a4 = 0x14;
+  local_590 = 0x14;
+  local_548 = 0x14;
+  local_544 = 0x14;
+  local_518 = 0x14;
+  local_514 = 0x14;
+  local_520 = 0x15;
+  local_51c = 0x15;
+  local_510 = 0x13;
+  local_50c = 0x12;
+  local_508 = 0x12;
+  local_504 = 0x12;
+  memset(&local_500,0,0xf0);
+  local_500 = 0x17;
+  local_4fc = 0x17;
+  local_4d0[0] = 0x15;
+  local_4d0[1] = 0x13;
+  local_4d0[2] = 0x13;
+  local_4d0[3] = 0x12;
+  local_4d0[4] = 0x12;
+  local_4d0[5] = 0x13;
+  local_4d0[6] = 0x13;
+  local_4d0[7] = 0x12;
+  local_4a0 = 0x11;
+  local_470 = 0x15;
+  uStack_46c = 0x13;
+  local_468 = 0x12;
+  uStack_464 = 0x12;
+  local_460 = 0x13;
+  uStack_45c = 0x13;
+  local_458 = 0x12;
+  uStack_454 = 0x11;
+  local_450 = 0x10;
+  local_44c = 0xf;
+  local_440 = 0x15;
+  uStack_43c = 0x13;
+  local_438 = 0x12;
+  uStack_434 = 0x12;
+  local_430 = 0x13;
+  uStack_42c = 0x13;
+  local_428 = 0x12;
+  uStack_424 = 0x11;
+  local_420 = 0x10;
+  uStack_41c = 0xf;
+  local_418 = 0xf;
+  uStack_414 = 0xf;
+  memset(&local_410,0,0xf0);
+  local_410 = 0x17;
+  local_40c = 0x17;
+  local_3e0[0] = 0x15;
+  local_3e0[1] = 0x13;
+  local_3e0[2] = 0x13;
+  local_3e0[3] = 0x12;
+  local_3e0[4] = 0x12;
+  local_3e0[5] = 0x11;
+  local_3e0[6] = 0x11;
+  local_3e0[7] = 0xf;
+  local_3b0 = 0xe;
+  local_380 = 0x15;
+  uStack_37c = 0x13;
+  iVar7 = 1;
+  local_378 = 0x12;
+  uStack_374 = 0x12;
+  puVar11 = &local_5f0;
+  local_368 = 0xf;
+  uStack_364 = 0xe;
+  local_370 = 0x11;
+  uStack_36c = 0x11;
+  lVar10 = 0;
+  local_350 = 0x15;
+  uStack_34c = 0x13;
+  local_348 = 0x12;
+  uStack_344 = 0x12;
+  local_338 = 0xf;
+  uStack_334 = 0xe;
+  local_340 = 0x11;
+  uStack_33c = 0x11;
+  local_360 = 0xc;
+  local_330 = 0xc;
+  local_328 = 10;
+  local_35c = 9;
+  local_32c = 9;
+  local_324 = 10;
+  iVar3 = *(int *)(param_1 + 0x1440);
+  local_320[0] = 1;
+  iVar8 = 0x18;
+  if (iVar3 == 0x30) {
+    iVar8 = 0x22;
+  }
+  do {
+    if ((iVar3 == 0x30 || (int)lVar10 != 3) &&
+       (iVar5 = *(int *)((long)&local_608 + lVar10 * 4), 0 < iVar5)) {
+      iVar5 = iVar5 + iVar7;
+      puVar9 = puVar11;
+      do {
+        uVar4 = *puVar9;
+        puVar9 = puVar9 + 1;
+        lVar1 = (long)iVar7;
+        lVar6 = (long)iVar8;
+        iVar7 = iVar7 + 1;
+        local_320[lVar1] = uVar4;
+        if (lVar10 != 0) {
+          iVar8 = iVar8 + 1;
+          local_320[lVar6] = uVar4;
+        }
+      } while (iVar7 != iVar5);
+    }
+    lVar10 = lVar10 + 1;
+    puVar11 = puVar11 + 0xc;
+  } while (lVar10 != 5);
+  if (iVar3 == 0x30) {
+    piVar12 = (int *)((long)&local_608 + 4);
+    iVar8 = 0x20;
+    iVar7 = 1;
+    lVar10 = 0;
+    do {
+      iVar3 = *piVar12;
+      lVar1 = lVar10 + 0x30;
+      lVar6 = 0;
+      if (0 < iVar3) {
+        do {
+          iVar5 = (int)lVar6;
+          lVar2 = lVar6 * 4;
+          uVar4 = *(undefined4 *)((long)local_3e0 + lVar6 * 4 + lVar10);
+          lVar6 = lVar6 + 1;
+          auStack_190[iVar7 + iVar5] = *(undefined4 *)((long)local_4d0 + lVar2 + lVar10);
+          auStack_190[iVar8 + iVar5] = uVar4;
+        } while ((int)lVar6 < iVar3);
+        iVar7 = iVar7 + iVar3;
+        iVar8 = iVar3 + iVar8;
+      }
+      piVar12 = piVar12 + 1;
+      lVar10 = lVar1;
+    } while (lVar1 != 0xc0);
+  }
+  atbm_wsm_set_rate_power(param_1,local_320,auStack_190);
+  return;
+}
+

@@ -1,0 +1,87 @@
+// rea decompile_all
+// name: setxid_mark_thread.isra.0
+// address: 0x105dd8
+// body: available
+// range: 0x105dd8-0x105ecb inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: b33813bd4691bc0a87e8b3c673730824baf57bb0a04b6e6cde1a30b79590b157
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; A terminal call in this function targets a callee that Ghidra's Non-Returning Functions - Discovered analyzer inferred cannot return, so Ghidra excluded that call's fall-through from the analyzed body and from the pseudocode and facts derived from it. If the callee returns, code reachable only through that fall-through is missing from this result. To compare, analyze a fresh import with REA_GHIDRA_DISABLED_ANALYZERS='Non-Returning Functions - Discovered'.; Ghidra Listing reports a terminal call at 0x105ec8 to 0x105110 <EXTERNAL>::__libc_fatal (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. Ghidra's Non-Returning Functions - Discovered analyzer bookmarked this callee as a non-returning function it found; the flag is an analysis inference, not an independent verification that the callee cannot return.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void setxid_mark_thread_isra_0(long param_1)
+
+{
+  uint *puVar1;
+  int *piVar2;
+  uint uVar3;
+  uint uVar4;
+  char cVar5;
+  bool bVar6;
+  bool bVar7;
+  int iVar8;
+  undefined8 uVar9;
+  undefined8 uVar10;
+  
+  if (*(int *)(param_1 + 0x41c) == -1) {
+    piVar2 = (int *)(param_1 + 0x41c);
+    do {
+      bVar7 = *piVar2 == -1;
+      if (!bVar7) break;
+      cVar5 = '\x01';
+      bVar6 = (bool)ExclusiveMonitorPass(piVar2,0x10);
+      if (bVar6) {
+        *piVar2 = -2;
+        cVar5 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar5 != '\0');
+    do {
+      if (!bVar7) break;
+      uVar9 = 0x80;
+      uVar10 = 0xfffffffe;
+      CallSupervisor(0);
+      if ((((int *)0xffffffffffffefff < piVar2 && param_1 != -0x141c) && ((int)piVar2 != -0xb)) &&
+         ((int)piVar2 != -4)) goto LAB_00105eb8;
+      bVar7 = *(int *)(param_1 + 0x41c) == -2;
+    } while( true );
+  }
+  puVar1 = (uint *)(param_1 + 0x108);
+  *(undefined4 *)(param_1 + 0x41c) = 0;
+  while (uVar4 = *(uint *)(param_1 + 0x108), (uVar4 >> 4 & 1) == 0) {
+    do {
+      uVar3 = *puVar1;
+      if (uVar3 != uVar4) break;
+      cVar5 = '\x01';
+      bVar7 = (bool)ExclusiveMonitorPass(puVar1,0x10);
+      if (bVar7) {
+        *puVar1 = uVar4 | 0x40;
+        cVar5 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar5 != '\0');
+    if (uVar3 == uVar4) {
+      return;
+    }
+  }
+  if ((uVar4 >> 6 & 1) != 0) {
+    return;
+  }
+  *(undefined4 *)(param_1 + 0x41c) = 1;
+  uVar10 = 1;
+  uVar9 = 0x81;
+  CallSupervisor(0);
+  if (param_1 + 0x41cU < 0xfffffffffffff000 || param_1 == -0x141c) {
+    return;
+  }
+  iVar8 = (int)(param_1 + 0x41cU);
+  if (iVar8 == -0x16) {
+    return;
+  }
+  if (iVar8 == -0xe) {
+    return;
+  }
+LAB_00105eb8:
+                    /* WARNING: Subroutine does not return */
+  __libc_fatal(0x62,"The futex facility returned an unexpected error code.",uVar9,uVar10,0);
+}
+

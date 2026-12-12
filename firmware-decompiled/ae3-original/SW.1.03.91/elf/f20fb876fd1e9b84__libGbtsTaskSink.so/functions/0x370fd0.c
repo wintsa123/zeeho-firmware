@@ -1,0 +1,110 @@
+// rea decompile_all
+// name: CsrBtHidhCmL2caConnectAcceptCfm
+// address: 0x370fd0
+// body: available
+// range: 0x370fd0-0x3712bf inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 5851563db6bf7940ef111a505952fdac7a9ce11b89710e66f604e2dbeaf16531
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0x371070 to 0x242e70 freeSubInst (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.; Ghidra Listing reports a terminal call at 0x3710a4 to 0x244c00 CsrStateEventExceptionWithInfo (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.; Ghidra Listing reports a terminal call at 0x3710e8 to 0x244fb0 CsrBtHidhCsrBtCml2caConnectAcceptReqSend (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void CsrBtHidhCmL2caConnectAcceptCfm(long param_1)
+
+{
+  long lVar1;
+  byte bVar2;
+  char cVar3;
+  long lVar4;
+  long lVar5;
+  
+  lVar5 = *(long *)(param_1 + 0x38);
+  bVar2 = getDeviceIdFromBdAddr(*(undefined8 *)(lVar5 + 0x10),param_1);
+  if (bVar2 == 0xff) {
+    CsrBtCml2caDisconnectReq_struct(*(undefined4 *)(lVar5 + 4),0);
+    CsrBtCmPutMessageDownstream();
+    cVar3 = getDeviceIdFromState(0x11,param_1);
+    if (cVar3 != -1) {
+      CsrBtHidhCsrBtCml2caConnectAcceptReqSend(param_1,cVar3,*(undefined2 *)(lVar5 + 8));
+      return;
+    }
+  }
+  else {
+    lVar4 = (long)(int)(uint)bVar2;
+    CsrBtCmLogicalChannelTypeReq_struct(2,*(undefined8 *)(lVar5 + 0x10),*(undefined4 *)(lVar5 + 4));
+    CsrBtCmMsgTransport();
+    lVar1 = param_1 + lVar4 * 0xb8;
+    if (*(int *)(lVar1 + 0x40) != 0x11) {
+      CsrStateEventExceptionWithInfo
+                (&LAB_005db768,0x104,0xffff8202,(char)*(int *)(lVar1 + 0x40),
+                 "W:/workCode/ChunFeng/Svn_Sink/Profile/jni/profile_managers/hid/host/code/csr_bt_hidh_con.c"
+                 ,0x414);
+      return;
+    }
+    if (*(int *)(lVar5 + 0x18) != 0xc0000) {
+      if (*(short *)(lVar5 + 8) == 0x11) {
+        if (*(char *)(lVar1 + 0xf0) == '\0') {
+          CsrBtHidhConnectAcceptIndSend
+                    (*(undefined2 *)(param_1 + 4),*(undefined2 *)(lVar5 + 0x18),
+                     *(undefined2 *)(lVar5 + 0x1a),bVar2);
+        }
+        else {
+          CsrSchedTimerCancel(*(undefined4 *)(lVar1 + 0xf4),0,0);
+          *(undefined4 *)(lVar1 + 0xf4) = 0;
+          if (*(char *)(lVar1 + 0x46) == '\0') {
+            CsrBtHidhStatusIndSend(*(undefined2 *)(lVar1 + 0x44),1,bVar2,0);
+            CsrBtHidhDisconnectIndSend(*(undefined2 *)(param_1 + 4),0xd,0x1a,bVar2);
+            if (*(code **)(param_1 + 0x20) != (code *)0x0) {
+              (**(code **)(param_1 + 0x20))(bVar2);
+            }
+          }
+          freeSubInst(param_1,bVar2);
+        }
+      }
+LAB_00371058:
+      freeSubInst(param_1,bVar2);
+      return;
+    }
+    if (*(short *)(lVar5 + 8) == 0x11) {
+      if (*(char *)(lVar1 + 0x46) != '\0') {
+        CsrBtCml2caDisconnectReq_struct(*(undefined4 *)(lVar5 + 4),0);
+        CsrBtCmPutMessageDownstream();
+        goto LAB_00371058;
+      }
+      *(undefined4 *)(lVar1 + 0x58) = *(undefined4 *)(lVar5 + 4);
+      *(undefined2 *)(lVar1 + 0x5c) = *(undefined2 *)(lVar5 + 0xc);
+      *(undefined2 *)(lVar1 + 0x5e) = *(undefined2 *)(lVar5 + 0xe);
+    }
+    else {
+      CsrSchedTimerCancel(*(undefined4 *)(lVar1 + 0xf4),0,0);
+      if (*(char *)(lVar1 + 0x46) == '\0') {
+        *(undefined4 *)(lVar1 + 0x90) = *(undefined4 *)(lVar5 + 4);
+        *(undefined2 *)(lVar1 + 0x94) = *(undefined2 *)(lVar5 + 0xc);
+        *(undefined2 *)(lVar1 + 0x96) = *(undefined2 *)(lVar5 + 0xe);
+        if (*(code **)(param_1 + 0x18) != (code *)0x0) {
+          (**(code **)(param_1 + 0x18))(bVar2);
+        }
+        lVar5 = param_1 + lVar4 * 0xb8;
+        lVar1 = param_1 + lVar4 * 0xb8 + 0x40;
+        writeLinkSupervisionTimerValue(*(undefined8 *)(lVar1 + 8),*(undefined2 *)(lVar5 + 0xd6));
+        if (*(char *)(lVar5 + 0xf0) == '\0') {
+          CsrBtHidhConnectAcceptIndSend(*(undefined2 *)(param_1 + 4),0,0x1a,bVar2);
+          CsrBtHidhStatusIndSend(*(undefined2 *)(lVar5 + 0x44),2,bVar2,lVar1);
+        }
+        else {
+          CsrBtHidhStatusIndSend(*(undefined2 *)(param_1 + 4),2,bVar2,0);
+          *(undefined1 *)(lVar5 + 0xf0) = 0;
+        }
+        *(undefined4 *)(param_1 + lVar4 * 0xb8 + 0x40) = 0x15;
+      }
+      else {
+        CsrBtCml2caDisconnectReq_struct(*(undefined4 *)(lVar5 + 4),0);
+        CsrBtCmPutMessageDownstream();
+        *(undefined4 *)(lVar1 + 0x40) = 0x16;
+      }
+    }
+  }
+  return;
+}
+

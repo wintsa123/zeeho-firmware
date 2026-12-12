@@ -1,0 +1,100 @@
+// rea decompile_all
+// name: FUN_001286c8
+// address: 0x1286c8
+// body: available
+// range: 0x1286c8-0x128943 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 21a7dcbc90e5a075b8896a029127b8619d9702036f484a2af8c21ea1ed07ee7d
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+ulong FUN_001286c8(undefined8 *param_1,undefined8 param_2,long param_3,long param_4,long param_5,
+                  char param_6,long *param_7,size_t *param_8)
+
+{
+  short sVar1;
+  short sVar2;
+  short sVar3;
+  undefined2 uVar4;
+  ulong uVar5;
+  long lVar6;
+  undefined2 *__base;
+  long lVar7;
+  int iVar8;
+  undefined2 *puVar9;
+  undefined8 uVar10;
+  uint local_4;
+  
+  uVar10 = *param_1;
+  uVar5 = FUN_00125458(param_2,param_3);
+  local_4 = (uint)uVar5;
+  if (local_4 != 0) {
+    return uVar5;
+  }
+  sVar1 = FUN_00125848(param_2,&local_4);
+  if (local_4 != 0) {
+    return (ulong)local_4;
+  }
+  if (sVar1 + 1 < 0xff0) {
+    iVar8 = 0;
+    while( true ) {
+      if (sVar1 + 1 <= iVar8) {
+        return 1;
+      }
+      lVar6 = FUN_00125c5c(param_2,&local_4);
+      if (((local_4 != 0) || (sVar2 = FUN_00125848(param_2,&local_4), local_4 != 0)) ||
+         (sVar3 = FUN_00125848(param_2,&local_4), local_4 != 0)) goto LAB_00128774;
+      if (lVar6 == param_5) break;
+      iVar8 = iVar8 + 1;
+    }
+    *param_8 = (long)(sVar2 + 1);
+    if ((long)(sVar2 + 1) - 1U < 0xaa7) {
+      uVar5 = FUN_00125458(param_2,param_3 + sVar3);
+      local_4 = (uint)uVar5;
+      if (local_4 != 0) {
+        return uVar5;
+      }
+      __base = (undefined2 *)FUN_00127d8c(uVar10,0x10,0,*param_8,0,&local_4);
+      if (local_4 != 0) {
+        return (ulong)local_4;
+      }
+      lVar6 = 0;
+      puVar9 = __base;
+      do {
+        if ((long)*param_8 <= lVar6) {
+          if (param_6 != '\0') {
+            qsort(__base,*param_8,0x10,(__compar_fn_t)&LAB_00121ec0);
+          }
+          lVar6 = FUN_00127d8c(uVar10,8,0,*param_8,0,&local_4);
+          if (local_4 == 0) {
+            for (lVar7 = 0; lVar7 < (long)*param_8; lVar7 = lVar7 + 1) {
+              *(long *)(lVar6 + lVar7 * 8) = *(long *)(__base + lVar7 * 8 + 4) + param_4;
+            }
+            local_4 = 0;
+            *param_7 = lVar6;
+          }
+LAB_001288f4:
+          FUN_0012660c(uVar10,__base);
+LAB_00128774:
+          return (ulong)local_4;
+        }
+        uVar4 = FUN_00125848(param_2,&local_4);
+        *puVar9 = uVar4;
+        if (((local_4 != 0) || (local_4 = FUN_0012555c(param_2,2), local_4 != 0)) ||
+           ((uVar5 = FUN_00125c5c(param_2,&local_4), local_4 != 0 ||
+            (local_4 = FUN_0012555c(param_2,4), local_4 != 0)))) goto LAB_001288f4;
+        lVar6 = lVar6 + 1;
+        if ((long)uVar5 < 0) {
+          local_4 = 8;
+          goto LAB_001288f4;
+        }
+        *(ulong *)(puVar9 + 4) = uVar5 & 0xffffff;
+        puVar9 = puVar9 + 8;
+      } while( true );
+    }
+  }
+  return 8;
+}
+

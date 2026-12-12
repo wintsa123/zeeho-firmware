@@ -1,0 +1,119 @@
+// rea decompile_all
+// name: rl_old_menu_complete
+// address: 0x121a04
+// body: available
+// range: 0x121a04-0x121cfb inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: a93d0ed4e42e9b3824177b151973920a3d6be6622e96f0d4c961825a09cac26a
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+undefined8 rl_old_menu_complete(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  long lVar2;
+  bool bVar3;
+  char *__s2;
+  code *pcVar4;
+  undefined4 local_4;
+  
+  if (rl_last_func != rl_old_menu_complete) {
+    if (DAT_00153340 != (char *)0x0) {
+      free(DAT_00153340);
+    }
+    if (DAT_00153348 != (void *)0x0) {
+      _rl_free_match_list();
+    }
+    DAT_00153348 = (void *)0x0;
+    DAT_00153350 = 0;
+    DAT_00153354 = 0;
+    rl_readline_state = rl_readline_state | 0x4000;
+    rl_completion_invoking_key = param_2;
+    FUN_0011e96c(0x25);
+    pcVar4 = rl_menu_completion_entry_function;
+    if ((rl_menu_completion_entry_function == (code *)0x0) &&
+       (pcVar4 = rl_completion_entry_function, rl_completion_entry_function == (code *)0x0)) {
+      pcVar4 = rl_filename_completion_function;
+    }
+    local_4 = 0;
+    DAT_00153360 = 0;
+    DAT_00153358 = rl_point;
+    DAT_0015335c = 0;
+    if (rl_point != 0) {
+      DAT_00153360 = _rl_find_completion_word(&local_4,&DAT_0015335c);
+    }
+    DAT_00153364 = rl_point;
+    rl_point = DAT_00153358;
+    DAT_00153340 = (char *)rl_copy_text();
+    DAT_00153348 = (void *)FUN_001213c4(DAT_00153340,DAT_00153364,DAT_00153358,pcVar4,local_4,
+                                        DAT_00153360);
+    if ((DAT_00153348 == (void *)0x0) ||
+       (iVar1 = FUN_0011fcb0(&DAT_00153348,rl_filename_completion_desired), iVar1 == 0)) {
+      rl_ding();
+      if (DAT_00153348 != (void *)0x0) {
+        free(DAT_00153348);
+      }
+      DAT_00153348 = (void *)0x0;
+      if (DAT_00153340 != (char *)0x0) {
+        free(DAT_00153340);
+      }
+      DAT_0015333c = 0;
+      DAT_00153340 = (char *)0x0;
+      rl_readline_state = rl_readline_state & 0xffffffffffffbfff;
+      return 0;
+    }
+    bVar3 = false;
+    DAT_00153350 = 0;
+    rl_readline_state = rl_readline_state & 0xffffffffffffbfff;
+    lVar2 = 0;
+    while (*(long *)((long)DAT_00153348 + (lVar2 + 1) * 8 + -8) != 0) {
+      bVar3 = true;
+      lVar2 = lVar2 + 1;
+    }
+    if (bVar3) {
+      DAT_00153350 = (int)lVar2;
+    }
+    if ((1 < (int)lVar2) && (_rl_complete_show_all != 0)) {
+      FUN_001210a0();
+    }
+  }
+  if ((DAT_00153348 == (void *)0x0) || (DAT_00153350 == 0)) {
+    rl_ding();
+    if (DAT_00153348 != (void *)0x0) {
+      free(DAT_00153348);
+    }
+    DAT_00153348 = (void *)0x0;
+    DAT_0015333c = 0;
+    return 0;
+  }
+  DAT_00153354 = param_1 + DAT_00153354;
+  if (DAT_00153354 < 0) {
+    do {
+      DAT_00153354 = DAT_00153354 + DAT_00153350;
+    } while (DAT_00153354 < 0);
+  }
+  else {
+    iVar1 = 0;
+    if (DAT_00153350 != 0) {
+      iVar1 = DAT_00153354 / DAT_00153350;
+    }
+    DAT_00153354 = DAT_00153354 - iVar1 * DAT_00153350;
+  }
+  if ((DAT_00153354 == 0) && (1 < DAT_00153350)) {
+    rl_ding();
+    FUN_0011ff98(DAT_00153340,DAT_00153364,2,&DAT_00153360);
+  }
+  else {
+    FUN_0011ff98(*(undefined8 *)((long)DAT_00153348 + (long)DAT_00153354 * 8),DAT_00153364,1,
+                 &DAT_00153360);
+    __s2 = *(char **)((long)DAT_00153348 + (long)DAT_00153354 * 8);
+    iVar1 = strcmp(DAT_00153340,__s2);
+    FUN_0011eca4(__s2,DAT_0015335c,DAT_00153360,iVar1);
+  }
+  DAT_0015333c = 1;
+  return 0;
+}
+

@@ -1,0 +1,43 @@
+// rea decompile_all
+// name: FUN_00101c54
+// address: 0x101c54
+// body: available
+// range: 0x101c54-0x101e13 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 0baed385520ef5e27c630718ddc961dfb3f8b8703cebfac884e6d0114573aa21
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+undefined4 FUN_00101c54(void)
+
+{
+  undefined4 uVar1;
+  
+  if (DAT_00114650 == 0) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = (*DAT_00114150)(&DAT_00114650);
+  }
+  if (DAT_00114670 != 0) {
+    (*DAT_00114460)(&DAT_00114670);
+  }
+  free(DAT_00114660);
+  (*DAT_001144d8)(&diagStats);
+  sem_destroy((sem_t *)&DAT_00114678);
+  pthread_mutex_destroy((pthread_mutex_t *)mutAllowOnlyOnce);
+  pthread_cond_destroy((pthread_cond_t *)statsReporterWatch);
+  pthread_mutex_destroy((pthread_mutex_t *)mutStatsReporterWatch);
+  (*DAT_00114558)("imdiag.c",&DAT_00102e89,&DAT_00102e87,&DAT_00114400);
+  (*DAT_00114558)("imdiag.c","netstrm","lmnetstrms",&DAT_00114270);
+  (*DAT_00114558)("imdiag.c","tcps_sess",&DAT_00102ea0,&DAT_00114320);
+  (*DAT_00114558)("imdiag.c","tcpsrv",&DAT_00102ea0,&DAT_00114130);
+  (*DAT_00114558)("imdiag.c","errmsg",0,&DAT_001144a0);
+  (*DAT_00114558)("imdiag.c","datetime",0,&DAT_001145c8);
+  (*DAT_00114558)("imdiag.c",&DAT_00102ec3,0,&DAT_001143a0);
+  (*DAT_00114558)("imdiag.c","statsobj",0,&DAT_001144b8);
+  return uVar1;
+}
+

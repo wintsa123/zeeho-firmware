@@ -1,0 +1,9 @@
+#!/bin/sh
+if [ -d /sys/block/*/$MDEV ] || [ -d /sys/block/$MDEV -a ! -d /sys/block/$MDEV/$MDEV* ]
+then
+    echo "mdev set usb:$MDEV" > /dev/console
+    mkdir -p /tmp/usb
+    /etc/mdev/do_mount /dev/$MDEV /tmp/usb -o defaults,noatime,async,errors=continue
+    sleep 0.5
+    /etc/mdev/usbOTA.sh
+fi

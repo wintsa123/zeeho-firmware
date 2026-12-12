@@ -1,0 +1,75 @@
+// rea decompile_all
+// name: RC2_cfb64_encrypt
+// address: 0x24bffc
+// body: available
+// range: 0x24bffc-0x24c16b inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: a6aea52f62c16ccce6c13779e2843292f2917d19439321d3b7c2fabe698a8002
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void RC2_cfb64_encrypt(uchar *in,uchar *out,long length,RC2_KEY *schedule,uchar *ivec,int *num,
+                      int enc)
+
+{
+  byte *pbVar1;
+  byte bVar2;
+  byte bVar3;
+  uint uVar4;
+  ulong local_10;
+  ulong local_8;
+  
+  pbVar1 = out + length;
+  uVar4 = *num;
+  if (enc == 0) {
+    for (; pbVar1 != out; out = out + 1) {
+      if (uVar4 == 0) {
+        local_10 = (ulong)*(uint *)ivec;
+        local_8 = (ulong)*(uint *)(ivec + 4);
+        RC2_encrypt(&local_10,schedule);
+        *ivec = (uchar)local_10;
+        ivec[1] = (uchar)(local_10 >> 8);
+        ivec[3] = (uchar)(local_10 >> 0x18);
+        ivec[2] = (uchar)(local_10 >> 0x10);
+        ivec[4] = (uchar)local_8;
+        ivec[5] = (uchar)(local_8 >> 8);
+        ivec[6] = (uchar)(local_8 >> 0x10);
+        ivec[7] = (uchar)(local_8 >> 0x18);
+      }
+      bVar2 = *in;
+      bVar3 = ivec[(int)uVar4];
+      ivec[(int)uVar4] = bVar2;
+      *out = bVar2 ^ bVar3;
+      in = in + 1;
+      uVar4 = uVar4 + 1 & 7;
+    }
+  }
+  else {
+    for (; out != pbVar1; out = out + 1) {
+      if (uVar4 == 0) {
+        local_10 = (ulong)*(uint *)ivec;
+        local_8 = (ulong)*(uint *)(ivec + 4);
+        RC2_encrypt(&local_10,schedule);
+        *ivec = (uchar)local_10;
+        ivec[1] = (uchar)(local_10 >> 8);
+        ivec[3] = (uchar)(local_10 >> 0x18);
+        ivec[2] = (uchar)(local_10 >> 0x10);
+        ivec[4] = (uchar)local_8;
+        ivec[5] = (uchar)(local_8 >> 8);
+        ivec[6] = (uchar)(local_8 >> 0x10);
+        ivec[7] = (uchar)(local_8 >> 0x18);
+      }
+      bVar2 = *in;
+      bVar3 = ivec[(int)uVar4];
+      *out = bVar2 ^ bVar3;
+      ivec[(int)uVar4] = bVar2 ^ bVar3;
+      in = in + 1;
+      uVar4 = uVar4 + 1 & 7;
+    }
+  }
+  *num = uVar4;
+  return;
+}
+

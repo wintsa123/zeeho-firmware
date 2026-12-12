@@ -1,0 +1,141 @@
+// rea decompile_all
+// name: FUN_00327860
+// address: 0x327860
+// body: available
+// range: 0x327860-0x327adf inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: ca6f78cc75e28f49a934682883bdab024ac8447c90dfce5ebea0f7e08530eb46
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+int FUN_00327860(long *param_1,uint param_2,uint param_3,int param_4)
+
+{
+  int *piVar1;
+  int iVar2;
+  char cVar3;
+  bool bVar4;
+  int iVar5;
+  undefined8 uVar6;
+  undefined8 *puVar7;
+  long lVar8;
+  undefined4 local_578;
+  undefined4 local_574;
+  uint local_570;
+  uint local_56c;
+  undefined8 local_568 [2];
+  undefined4 local_558;
+  undefined4 local_554;
+  undefined4 local_550;
+  float local_54c;
+  float local_548;
+  undefined4 local_544;
+  float local_540;
+  float local_53c;
+  long local_538 [4];
+  undefined4 local_518;
+  undefined4 local_514;
+  undefined4 local_510;
+  undefined4 local_50c;
+  undefined4 local_508;
+  undefined4 local_504;
+  undefined4 local_500;
+  undefined4 local_4fc;
+  undefined1 local_4f8;
+  undefined1 local_4f7;
+  undefined4 local_4f4;
+  undefined4 local_430;
+  undefined4 local_42c;
+  undefined4 local_428;
+  undefined4 local_424;
+  undefined4 local_420;
+  uint local_414;
+  undefined1 auStack_318 [792];
+  
+  FUN_003352e0(auStack_318,param_1 + 0x19);
+  local_430 = 0;
+  local_42c = 0;
+  local_4f4 = 0xfffffffe;
+  uVar6 = 0;
+  local_428 = 0;
+  local_424 = 0;
+  local_420 = 0;
+  local_508 = 0;
+  local_504 = 0;
+  local_518 = 0;
+  local_514 = 0;
+  local_510 = 0xffff;
+  local_50c = 0xffff;
+  local_500 = 0;
+  local_4fc = 0;
+  local_4f8 = 0;
+  local_4f7 = 0;
+  if (param_4 == 8) {
+    uVar6 = *(undefined8 *)(param_1[(ulong)param_2 * 0xc + 0x28] + (ulong)param_3 * 0x30);
+  }
+  local_570 = *(uint *)((long)param_1 + 0xdc);
+  local_56c = *(uint *)(param_1 + 0x1c);
+  local_548 = (float)local_570;
+  local_54c = (float)local_56c;
+  local_578 = 0;
+  local_558 = 0;
+  local_574 = 0;
+  lVar8 = 0;
+  local_554 = 0;
+  local_550 = 0;
+  local_544 = 0;
+  local_540 = local_548;
+  local_53c = local_54c;
+  FUN_003942c0(local_538,uVar6);
+  local_568[0] = 0;
+  local_568[1] = 0;
+  iVar5 = FUN_003320e0(param_1 + 0xd3,auStack_318,param_1 + 0x19,local_538,param_2,(ulong)param_3,
+                       param_4,&local_578,&local_558,&local_518,*param_1 + 8,0,0,local_568);
+  do {
+    puVar7 = *(undefined8 **)((long)local_568 + lVar8);
+    if (puVar7 != (undefined8 *)0x0) {
+      if (iVar5 == 0) {
+        iVar5 = FUN_00324580(param_1,1,0,puVar7,0,0);
+        puVar7 = *(undefined8 **)((long)local_568 + lVar8);
+      }
+      piVar1 = (int *)(puVar7 + 1);
+      if (puVar7 != (undefined8 *)0x0) {
+        do {
+          iVar2 = *piVar1;
+          cVar3 = '\x01';
+          bVar4 = (bool)ExclusiveMonitorPass(piVar1,0x10);
+          if (bVar4) {
+            *piVar1 = iVar2 + -1;
+            cVar3 = ExclusiveMonitorsStatus();
+          }
+        } while (cVar3 != '\0');
+        if (iVar2 + -1 == 0) {
+          DataMemoryBarrier(3,3);
+          (*(code *)*puVar7)(puVar7);
+        }
+      }
+    }
+    lVar8 = lVar8 + 8;
+  } while (lVar8 != 0x10);
+  if (local_538[0] != 0) {
+    if (iVar5 != 0) {
+      return iVar5;
+    }
+    iVar5 = FUN_00324580(param_1,1,0,local_538[0],0,0);
+    FUN_00331fc0(param_4);
+  }
+  if (iVar5 == 0) {
+    iVar5 = FUN_00327680(param_1,&local_518);
+    if (iVar5 == 0) {
+      if (param_3 != 0) {
+        local_4f7 = 1;
+      }
+      local_414 = param_3;
+      FUN_003339c0(param_1 + 0x1339,&local_518,0);
+    }
+  }
+  return iVar5;
+}
+

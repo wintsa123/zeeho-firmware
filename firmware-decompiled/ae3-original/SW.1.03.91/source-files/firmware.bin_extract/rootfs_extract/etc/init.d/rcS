@@ -1,0 +1,73 @@
+#!/bin/sh
+
+
+# Start all init scripts in /etc/init.d
+# executing them in numerical order.
+#
+ubiblock --create /dev/ubi0_7
+ubiblock --create /dev/ubi0_8
+mount -t squashfs /dev/ubiblock0_7 /app
+mount -t squashfs /dev/ubiblock0_8 /uiresource
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/app/lib/
+export PATH=$PATH:/app/bin/
+#限制coredump文件大小5M，5*1024*1024 / 512 = 10240
+ulimit -c 10240
+
+insmod /lib/modules/4.9.170/mali_kbase.ko
+
+. /etc/qtenv.sh
+
+mount -t ubifs /dev/ubi0_10 /log
+if [ $? -eq 0 ]; then
+        echo "mount /dev/ubi0_10 to /log success" > /dev/console
+        echo "mount /dev/ubi0_10 to /log success" >> /log/messages
+else
+        echo "mount /dev/ubi0_10 to /log failed, format part" > /dev/console
+        mkfs.ubifs -y /dev/ubi0_10
+        mount -t ubifs /dev/ubi0_10 /log
+        if [ $? -eq 0 ]; then
+                echo "retry mount /dev/ubi0_10 to /log success" > /dev/console
+                echo "mount /dev/ubi0_10 to /log failed, format part" >> /log/messages
+                echo "retry mount /dev/ubi0_10 to /log success" >> /log/messages
+        else
+                echo "retry mount /dev/ubi0_10 to /log fail again" > /dev/console
+                echo "retry mount /dev/ubi0_10 to /log fail again" >> /log/messages
+        fi
+fi
+/etc/init.d/S01rsyslogd start
+
+rm -rf /core
+
+#{
+#while [ 1 ]; do
+#cf_middleware
+#echo "!!!!!!!cf_middleware exited, trigger it again !!!!!!!"
+#sleep 5
+#rm -rf /tmp/*mmi_middleware*
+#done
+#} &
+
+#cf_bt &
+#cf_wifi &
+
+#{
+#while [ 1 ]; do
+#dashboard
+#echo "!!!!!!!!!dashboard exited, trigger again !!!!!"
+#sleep 5
+#rm -rf /tmp/*qt_dashboard_mmi*
+#done
+#} &
+
+cat /proc/sunxi_timestamp
+/etc/late_init.sh
+
+######################################################
+
+#add by fengzulun
+#创建coredump存储目录
+mkdir -p /datacache/coredumps
+#设置coredump文件命名规则
+echo "/datacache/coredumps/core.%E.%p.%t" | tee /proc/sys/kernel/core_pattern
+#启动程序执行器
+/app/bin/cf_em -d

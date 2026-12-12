@@ -1,0 +1,83 @@
+// rea decompile_all
+// name: FUN_00dcd704
+// address: 0xdcd704
+// body: available
+// range: 0xdcd704-0xdcd87f inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: ca6f78cc75e28f49a934682883bdab024ac8447c90dfce5ebea0f7e08530eb46
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+bool FUN_00dcd704(long param_1,long param_2,long param_3)
+
+{
+  char cVar1;
+  bool bVar2;
+  long *plVar3;
+  long *plVar4;
+  long lVar5;
+  long lVar6;
+  ulong uVar7;
+  undefined8 uVar8;
+  long local_18;
+  long local_10;
+  long local_8;
+  
+  uVar8 = *(undefined8 *)(param_2 + 0x40);
+  if (param_3 == param_2) {
+    return true;
+  }
+  if (param_3 == *(long *)(param_1 + 0x60)) {
+    return false;
+  }
+  if (param_2 == *(long *)(param_1 + 0x60)) {
+    return true;
+  }
+  plVar3 = (long *)FUN_009b6720(param_1 + 0x68,uVar8);
+  lVar6 = *(long *)(param_1 + 0x68);
+  lVar5 = *(long *)(param_1 + 0x70);
+  if (lVar6 == lVar5) {
+    plVar4 = (long *)(lVar6 + (ulong)*(uint *)(param_1 + 0x7c) * 8);
+    if (plVar3 == plVar4) goto LAB_00dcd870;
+    if (*plVar3 + 2U < 2) goto LAB_00dcd818;
+LAB_00dcd83c:
+    if ((long *)(lVar6 + (ulong)*(uint *)(param_1 + 0x7c) * 8) != plVar3) goto LAB_00dcd78c;
+  }
+  else {
+    plVar4 = (long *)(lVar5 + (ulong)*(uint *)(param_1 + 0x78) * 8);
+    if (plVar3 == plVar4) {
+LAB_00dcd870:
+      plVar4 = plVar3;
+    }
+    else {
+      if (*plVar3 + 2U < 2) {
+LAB_00dcd818:
+        do {
+          plVar3 = plVar3 + 1;
+          if (plVar3 == plVar4) break;
+        } while (*plVar3 + 2U < 2);
+        if (lVar6 == lVar5) goto LAB_00dcd83c;
+      }
+      plVar4 = (long *)(lVar5 + (ulong)*(uint *)(param_1 + 0x78) * 8);
+    }
+    if (plVar4 != plVar3) goto LAB_00dcd78c;
+  }
+  FUN_00dcd510(param_1,uVar8);
+LAB_00dcd78c:
+  uVar7 = 0;
+  local_10 = param_2;
+  cVar1 = FUN_00dca384(param_1 + 0x108,&local_10,&local_8);
+  if (cVar1 != '\0') {
+    uVar7 = *(ulong *)(local_8 + 8);
+  }
+  local_18 = param_3;
+  cVar1 = FUN_00dca384(param_1 + 0x108,&local_18,&local_8);
+  bVar2 = false;
+  if (cVar1 != '\0') {
+    bVar2 = uVar7 < *(ulong *)(local_8 + 8);
+  }
+  return bVar2;
+}
+

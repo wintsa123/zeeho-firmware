@@ -1,0 +1,94 @@
+// rea decompile_all
+// name: FUN_ffffff80085e0af8
+// address: 0xffffff80085e0af8
+// body: available
+// range: 0xffffff80085e0af8-0xffffff80085e0b17 inclusive
+// range: 0xffffff80085e0c40-0xffffff80085e0c43 inclusive
+// non_contiguous: true
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: fec99c5eae15faeec20b3094300552a9e2837d6b8ce4234640e01c4b85ba3d20
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Headerless raw-binary analysis uses the caller-supplied architecture and entry address; file offset 0 is mapped at that address. Headers are not discovered from file bytes.; Little-endian generic Ghidra languages are used for x86, x86_64, arm, arm64, and NMOS 6502; m68k uses the big-endian 68000 default language, which decodes the 68040 superset; 8051 uses the big-endian 16-bit MCS-51 default language with CODE as its default space. Big-endian ARM, the 65C02 and 65816, separate 68020, 68030, CPU32 or ColdFire languages, and the 80251, 80390, MX51 and CIP-51 variants are not offered. ARM M-profile code needs architecture_variant, which names only ARM M profiles.; Static analysis does not emulate reset vectors, memory-mapped I/O, or firmware boot sequences.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+undefined8 FUN_ffffff80085e0af8(void)
+
+{
+  int *piVar1;
+  long lVar2;
+  char cVar3;
+  bool bVar4;
+  long lVar5;
+  code *pcVar6;
+  ulong *puVar7;
+  ulong uVar8;
+  long unaff_x19;
+  long *unaff_x20;
+  long unaff_x21;
+  long *unaff_x22;
+  undefined4 unaff_w23;
+  long unaff_x25;
+  int unaff_w26;
+  long unaff_x27;
+  long unaff_x28;
+  
+  *(undefined4 *)(unaff_x19 + 8) = unaff_w23;
+  *(ushort *)(unaff_x19 + 0x2b8) = (ushort)((uint)unaff_w26 >> 8) | (ushort)(unaff_w26 << 8);
+  if (*(long *)(unaff_x19 + 0x70) != 0) {
+                    /* WARNING: Does not return */
+    pcVar6 = (code *)SoftwareBreakpoint(0x800,0xffffff80085e0c44);
+    (*pcVar6)();
+  }
+  uVar8 = *(ulong *)(unaff_x27 + unaff_x25 * 8);
+  *(ulong *)(unaff_x19 + 0x68) = uVar8;
+  *(long **)(unaff_x19 + 0x70) = unaff_x22;
+  *unaff_x22 = unaff_x19 + 0x68;
+  if ((uVar8 & 1) == 0) {
+    *(long *)(uVar8 + 8) = unaff_x19 + 0x68;
+  }
+  if (unaff_x21 == 0) {
+    FUN_ffffff8008683fb8();
+    FUN_ffffff80084c4120(*(undefined8 *)(unaff_x19 + 0x30),*(undefined8 *)(unaff_x19 + 0x28),1);
+    if (unaff_x20 == (long *)0x0) {
+      return 0;
+    }
+  }
+  else {
+    puVar7 = *(ulong **)(unaff_x21 + 0x70);
+    if (puVar7 != (ulong *)0x0) {
+      uVar8 = *(ulong *)(unaff_x21 + 0x68);
+      *puVar7 = uVar8;
+      if ((uVar8 & 1) == 0) {
+        *(ulong **)(uVar8 + 8) = puVar7;
+      }
+      *(undefined8 *)(unaff_x21 + 0x70) = 0;
+      if (*(int *)(unaff_x21 + 0x80) == 1) {
+                    /* WARNING: Does not return */
+        pcVar6 = (code *)SoftwareBreakpoint(0x800,0xffffff80085e0c5c);
+        (*pcVar6)();
+      }
+      piVar1 = (int *)(unaff_x21 + 0x80);
+      Hint_Prefetch(piVar1,2,0,1);
+      do {
+        cVar3 = '\x01';
+        bVar4 = (bool)ExclusiveMonitorPass(piVar1,0x10);
+        if (bVar4) {
+          *piVar1 = *piVar1 + -1;
+          cVar3 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar3 != '\0');
+    }
+    lVar5 = tpidr_el1;
+    lVar2 = *(long *)(unaff_x28 + 400) + 0x60;
+    *(long *)(lVar2 + lVar5) = *(long *)(lVar2 + lVar5) + 1;
+    FUN_ffffff8008683fb8();
+    FUN_ffffff80084c4120(*(undefined8 *)(unaff_x19 + 0x30),*(undefined8 *)(unaff_x19 + 0x28),1);
+    if (unaff_x20 == (long *)0x0) {
+      FUN_ffffff8008538438();
+      return 0;
+    }
+  }
+  *unaff_x20 = unaff_x21;
+  return 0;
+}
+

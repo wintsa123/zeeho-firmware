@@ -1,0 +1,100 @@
+// rea decompile_all
+// name: FUN_00bfab04
+// address: 0xbfab04
+// body: available
+// range: 0xbfab04-0xbfaca7 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: ca6f78cc75e28f49a934682883bdab024ac8447c90dfce5ebea0f7e08530eb46
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+ulong * FUN_00bfab04(uint *param_1,ulong *param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  ulong uVar3;
+  uint uVar4;
+  uint *puVar5;
+  ulong *puVar6;
+  ulong uVar7;
+  int iVar8;
+  ulong *puVar9;
+  ulong *local_8;
+  
+  puVar5 = param_1 + 2;
+  if ((*param_1 & 1) == 0) {
+    puVar5 = *(uint **)(param_1 + 2);
+    if (param_1[4] != 0) {
+      uVar4 = param_1[4] - 1;
+      goto LAB_00bfab24;
+    }
+    uVar3 = (ulong)*param_1;
+    uVar4 = 0;
+    puVar6 = (ulong *)0x0;
+    iVar8 = (*param_1 >> 1) + 1;
+LAB_00bfab7c:
+    uVar2 = uVar4 * 3;
+  }
+  else {
+    uVar4 = 7;
+LAB_00bfab24:
+    uVar3 = *param_2;
+    uVar2 = uVar4 & ((uint)(uVar3 >> 4) & 0xfffffff ^ (uint)uVar3 >> 9);
+    puVar6 = (ulong *)(puVar5 + (ulong)uVar2 * 10);
+    uVar7 = *(ulong *)(puVar5 + (ulong)uVar2 * 10);
+    if (uVar3 == uVar7) {
+      return puVar6;
+    }
+    if (uVar7 != 0xfffffffffffffff8) {
+      iVar8 = 1;
+      puVar9 = (ulong *)0x0;
+      do {
+        uVar2 = uVar2 + iVar8 & uVar4;
+        if ((puVar9 == (ulong *)0x0) && (uVar7 == 0xfffffffffffffff0)) {
+          puVar9 = puVar6;
+        }
+        iVar8 = iVar8 + 1;
+        puVar6 = (ulong *)(puVar5 + (ulong)uVar2 * 10);
+        uVar7 = *(ulong *)(puVar5 + (ulong)uVar2 * 10);
+        if (uVar3 == uVar7) {
+          return puVar6;
+        }
+      } while (uVar7 != 0xfffffffffffffff8);
+      if (puVar9 != (ulong *)0x0) {
+        puVar6 = puVar9;
+      }
+    }
+    uVar3 = (ulong)*param_1;
+    iVar8 = (*param_1 >> 1) + 1;
+    if ((*param_1 & 1) == 0) {
+      uVar4 = param_1[4];
+      goto LAB_00bfab7c;
+    }
+    uVar2 = 0x18;
+    uVar4 = 8;
+  }
+  uVar1 = uVar4 * 2;
+  if ((uint)(iVar8 * 4) < uVar2) {
+    if (uVar4 >> 3 < (uVar4 - param_1[1]) - iVar8) goto LAB_00bfabb0;
+    uVar1 = uVar4;
+  }
+  FUN_00bfa97c(param_1,uVar1);
+  FUN_00bf9208(param_1,param_2,&local_8);
+  uVar3 = (ulong)*param_1;
+  puVar6 = local_8;
+LAB_00bfabb0:
+  *param_1 = (uint)uVar3 & 1 | ((int)(uVar3 >> 1) + 1) * 2;
+  if (*puVar6 != 0xfffffffffffffff8) {
+    param_1[1] = param_1[1] - 1;
+  }
+  *puVar6 = *param_2;
+  puVar6[1] = 0;
+  puVar6[2] = 0;
+  puVar6[3] = 0;
+  puVar6[4] = 0;
+  return puVar6;
+}
+

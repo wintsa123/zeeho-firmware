@@ -1,0 +1,96 @@
+// rea decompile_all
+// name: FUN_001c2444
+// address: 0x1c2444
+// body: available
+// range: 0x1c2444-0x1c25f3 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 5217b8b19eb93df2e1d0bbd3f83f1a710ca632e1212559251d9427db6fc7665d
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0x1c247c to 0x11a250 <EXTERNAL>::__assert_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+int FUN_001c2444(long param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  float fVar6;
+  float fVar7;
+  
+  if (param_1 == 0) {
+                    /* WARNING: Subroutine does not return */
+    __assert_fail("self != ((void *)0)",
+                  "D:/Code/LATD/Goc/jni/apm/webrtc_src/modules/audio_coding/../../common_audio/../modules/audio_processing/aec/aec_core.c"
+                  ,0x357,"SignalBasedDelayCorrection");
+  }
+  if (*(int *)(param_1 + 0xdc2c) < 0x5dc) {
+    iVar5 = 0;
+  }
+  else {
+    iVar2 = FUN_001dfe00(*(undefined8 *)(param_1 + 0xdc10));
+    if (iVar2 < 0) {
+      iVar5 = 0;
+    }
+    else if (*(int *)(param_1 + 0xdc1c) == iVar2) {
+      iVar5 = 0;
+    }
+    else {
+      fVar6 = (float)FUN_001dfe24(*(undefined8 *)(param_1 + 0xdc10));
+      if (fVar6 <= *(float *)(param_1 + 0xdc28)) {
+        iVar5 = 0;
+      }
+      else {
+        iVar3 = FUN_001dfbfc(*(undefined8 *)(param_1 + 0xdc10));
+        iVar3 = iVar2 - iVar3;
+        iVar1 = *(int *)(param_1 + 0xdc38) * 3;
+        iVar5 = iVar1 + 3;
+        if (-1 < iVar1) {
+          iVar5 = iVar1;
+        }
+        if (iVar3 < 1 || iVar5 >> 2 < iVar3) {
+          iVar4 = FUN_001fa590(*(undefined8 *)(param_1 + 0xd8b0));
+          iVar1 = *(int *)(param_1 + 0xdc24);
+          if (iVar1 < iVar3) {
+            iVar5 = iVar1;
+          }
+          else {
+            iVar5 = 1;
+          }
+          iVar5 = iVar5 - iVar3;
+          iVar1 = iVar1 + -1;
+          if (iVar1 < 1) {
+            iVar1 = 1;
+          }
+          *(int *)(param_1 + 0xdc24) = iVar1;
+          if ((iVar4 - *(int *)(param_1 + 0xd8c4)) + -1 < iVar5) {
+            iVar5 = 0;
+          }
+          else {
+            *(int *)(param_1 + 0xdc1c) = iVar2;
+            *(int *)(param_1 + 0xdc20) = *(int *)(param_1 + 0xdc20) + 1;
+          }
+        }
+        else {
+          iVar5 = 0;
+        }
+      }
+    }
+    if (0 < *(int *)(param_1 + 0xdc20)) {
+      fVar6 = (float)FUN_001dfe24(*(undefined8 *)(param_1 + 0xdc10));
+      if (_FUN_001c25f4 < fVar6) {
+        fVar6 = _FUN_001c25f4;
+      }
+      fVar7 = *(float *)(param_1 + 0xdc28);
+      if (*(float *)(param_1 + 0xdc28) < fVar6) {
+        fVar7 = fVar6;
+      }
+      *(float *)(param_1 + 0xdc28) = fVar7;
+    }
+  }
+  return iVar5;
+}
+

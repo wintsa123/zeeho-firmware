@@ -1,0 +1,171 @@
+// rea decompile_all
+// name: FUN_00402c80
+// address: 0x402c80
+// body: available
+// range: 0x402c80-0x402ff3 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 45fe37d181fbe170daca2036046e0f7534db795f55de05808aa1a140b1d6d6e2
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+undefined8 FUN_00402c80(char *param_1,char *param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  char *pcVar3;
+  size_t sVar4;
+  size_t sVar5;
+  char *pcVar6;
+  int *piVar7;
+  char *pcVar8;
+  char *pcVar9;
+  char *pcVar10;
+  
+  pcVar9 = DAT_00417878 + DAT_00417890;
+  pcVar8 = DAT_00417878;
+  if (*DAT_00417878 == '\0') {
+    if (DAT_00417878 < pcVar9) {
+      do {
+        pcVar8 = pcVar8 + 1;
+        if (*pcVar8 != '\0') goto LAB_00402cd8;
+      } while (pcVar8 != pcVar9);
+    }
+    fwrite("## Error: environment is empty\n",1,0x1f,stderr);
+    return 0xffffffff;
+  }
+LAB_00402cd8:
+  if (pcVar9 <= pcVar8) {
+LAB_00402da8:
+    fwrite("## Error: environment not terminated\n",1,0x25,stderr);
+    piVar7 = __errno_location();
+    *piVar7 = 0x16;
+    return 0xffffffff;
+  }
+  pcVar10 = pcVar8;
+  while (pcVar3 = pcVar10 + 1, pcVar10[1] != '\0') {
+    pcVar10 = pcVar3;
+    if (pcVar3 == pcVar9) goto LAB_00402da8;
+  }
+  if ((param_1 == (char *)0x0) ||
+     (pcVar3 = (char *)thunk_FUN_00401e6c(param_1,pcVar8), pcVar3 == (char *)0x0))
+  goto LAB_00402d04;
+  if ((param_2 == (char *)0x0) || (*param_2 == '\0')) {
+    iVar2 = FUN_00404900(param_1,8);
+    if (iVar2 != 0) {
+      pcVar8 = "Can\'t delete \"%s\"\n";
+      goto LAB_00402f20;
+    }
+  }
+  else {
+    iVar2 = FUN_00404900(param_1,0x20);
+    if (iVar2 != 0) {
+LAB_00402f90:
+      pcVar8 = "Can\'t overwrite \"%s\"\n";
+LAB_00402f20:
+      printf(pcVar8,param_1);
+      piVar7 = __errno_location();
+      *piVar7 = 0x1e;
+      return 0xffffffff;
+    }
+    iVar2 = FUN_00404900(param_1,0x40);
+    if (iVar2 != 0) {
+      pcVar6 = (char *)FUN_00402b20(param_1);
+      pcVar9 = "";
+      if (pcVar6 != (char *)0x0) {
+        pcVar9 = pcVar6;
+      }
+      iVar2 = strcmp(pcVar3,pcVar9);
+      if (iVar2 != 0) goto LAB_00402f90;
+    }
+  }
+  cVar1 = pcVar10[2];
+  pcVar10 = pcVar10 + 2;
+  if (cVar1 == '\0') {
+    *pcVar8 = '\0';
+  }
+  else {
+    while( true ) {
+      while( true ) {
+        *pcVar8 = cVar1;
+        pcVar10 = pcVar10 + 1;
+        if (cVar1 == '\0') break;
+        cVar1 = *pcVar10;
+        pcVar8 = pcVar8 + 1;
+      }
+      cVar1 = *pcVar10;
+      if (cVar1 == '\0') break;
+      pcVar8 = pcVar8 + 1;
+    }
+  }
+  pcVar8[1] = '\0';
+  if (param_2 == (char *)0x0) {
+    return 0;
+  }
+  goto LAB_00402d2c;
+LAB_00402d04:
+  pcVar8 = pcVar10 + 2;
+  if (pcVar10[2] == '\0') goto code_r0x00402d10;
+  goto LAB_00402cd8;
+code_r0x00402d10:
+  if ((param_2 != (char *)0x0) && (*param_2 != '\0')) {
+    iVar2 = FUN_00404900(param_1,0x10);
+    if (iVar2 != 0) {
+      printf("Can\'t create \"%s\"\n",param_1);
+      piVar7 = __errno_location();
+      *piVar7 = 0x1e;
+      return 0xffffffff;
+    }
+LAB_00402d2c:
+    if (*param_2 != '\0') {
+      cVar1 = *DAT_00417878;
+      pcVar8 = DAT_00417878 + DAT_00417890;
+      pcVar9 = DAT_00417878;
+      if (cVar1 == '\0') {
+        if (DAT_00417878 < pcVar8) {
+          do {
+            pcVar9 = pcVar9 + 1;
+            cVar1 = *pcVar9;
+            if (cVar1 != '\0') goto LAB_00402e18;
+          } while (pcVar9 != pcVar8);
+        }
+        fwrite("## Error: environment is empty\n",1,0x1f,stderr);
+        return 0xffffffff;
+      }
+LAB_00402e18:
+      for (; (pcVar10 = pcVar9 + 1, cVar1 != '\0' || (*pcVar10 != '\0')); pcVar9 = pcVar9 + 1) {
+        cVar1 = *pcVar10;
+      }
+      if (DAT_00417878 < pcVar9) {
+        pcVar9 = pcVar9 + 1;
+      }
+      sVar4 = strlen(param_1);
+      sVar5 = strlen(param_2);
+      if ((long)pcVar8 - (long)pcVar9 < (long)((int)sVar5 + (int)sVar4 + 3)) {
+        fprintf(stderr,"Error: environment overflow, \"%s\" deleted\n",param_1);
+        return 0xffffffff;
+      }
+      cVar1 = *param_1;
+      *pcVar9 = cVar1;
+      while (cVar1 != '\0') {
+        param_1 = param_1 + 1;
+        cVar1 = *param_1;
+        pcVar9 = pcVar9 + 1;
+        *pcVar9 = cVar1;
+      }
+      *pcVar9 = '=';
+      do {
+        pcVar8 = pcVar9;
+        cVar1 = *param_2;
+        pcVar9 = pcVar8 + 1;
+        *pcVar9 = cVar1;
+        param_2 = param_2 + 1;
+      } while (cVar1 != '\0');
+      pcVar8[2] = '\0';
+    }
+  }
+  return 0;
+}
+

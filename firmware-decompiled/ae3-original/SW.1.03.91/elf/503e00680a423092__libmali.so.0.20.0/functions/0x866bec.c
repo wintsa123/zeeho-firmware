@@ -1,0 +1,92 @@
+// rea decompile_all
+// name: FUN_00866bec
+// address: 0x866bec
+// body: available
+// range: 0x866bec-0x866d9f inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: ca6f78cc75e28f49a934682883bdab024ac8447c90dfce5ebea0f7e08530eb46
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+undefined1  [16] FUN_00866bec(undefined8 *param_1,long param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  char cVar3;
+  long lVar4;
+  long *plVar5;
+  long lVar6;
+  ulong uVar7;
+  ulong uVar8;
+  long lVar9;
+  ulong uVar10;
+  undefined1 auVar11 [16];
+  char local_20;
+  undefined7 uStack_1f;
+  undefined8 local_18;
+  long local_10;
+  undefined4 local_8;
+  
+  plVar5 = *(long **)(param_2 + 0x20);
+  local_10 = *(long *)(param_2 + 0x40);
+  lVar6 = *plVar5;
+  uVar1 = *(uint *)(plVar5 + 1);
+  uVar8 = (ulong)uVar1;
+  uVar7 = plVar5[1];
+  uVar10 = plVar5[6];
+  lVar9 = plVar5[5];
+  uVar2 = *(uint *)(plVar5 + 6);
+  cVar3 = *(char *)(*(long *)(lVar6 + 0x28) + uVar8 * 0x10);
+  local_18 = *(undefined8 *)(*(long *)(lVar6 + 0x28) + uVar8 * 0x10 + 8);
+  local_20 = cVar3;
+  if (local_10 != 0) {
+    FUN_00ef4498(&local_10,local_10,2);
+  }
+  local_8 = *(undefined4 *)(param_2 + 0x3c);
+  if (cVar3 == '\0') {
+    cVar3 = FUN_00b44b3c(&local_20);
+    if (cVar3 != '\0') goto LAB_00866d08;
+  }
+  else if ((byte)(cVar3 - 0xeU) < 0x69) {
+LAB_00866d08:
+    cVar3 = FUN_007c6358(lVar9);
+    if (cVar3 != '\0') {
+      auVar11._8_8_ = uVar7 & 0xffffffff00000000 | uVar8;
+      auVar11._0_8_ = lVar6;
+      goto LAB_00866d44;
+    }
+  }
+  if (((*(short *)(lVar6 + 0x18) == 0x31) || (*(short *)(lVar9 + 0x18) == 0x31)) ||
+     ((lVar9 == lVar6 && (uVar2 == uVar1)))) {
+    auVar11 = FUN_007e2ee4(*param_1,0,&local_10,CONCAT71(uStack_1f,local_20),local_18,0,0);
+  }
+  else {
+    uVar8 = uVar7 & 0xffffffff00000000 | uVar8;
+    lVar4 = FUN_007d25b8(*param_1,lVar6,uVar8);
+    if (lVar4 != 0) {
+      uVar10 = uVar10 & 0xffffffff00000000 | (ulong)uVar2;
+      lVar4 = FUN_007d25b8(*param_1,lVar9,uVar10);
+      if (lVar4 != 0) {
+        auVar11 = FUN_007e61a4(*param_1,*(undefined2 *)(param_2 + 0x18),&local_10,
+                               CONCAT71(uStack_1f,local_20),local_18,lVar6,lVar9);
+        goto LAB_00866d44;
+      }
+    }
+    cVar3 = FUN_007c8ad4(lVar9,uVar10 & 0xffffffff00000000 | (ulong)uVar2);
+    if (cVar3 == '\0') {
+      lVar6 = 0;
+      uVar8 = 0;
+    }
+    auVar11._8_8_ = uVar8;
+    auVar11._0_8_ = lVar6;
+  }
+LAB_00866d44:
+  if (local_10 != 0) {
+    FUN_00ef1b74(&local_10);
+  }
+  return auVar11;
+}
+

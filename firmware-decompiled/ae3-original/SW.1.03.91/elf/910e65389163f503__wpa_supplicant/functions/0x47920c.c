@@ -1,0 +1,318 @@
+// rea decompile_all
+// name: FUN_0047920c
+// address: 0x47920c
+// body: available
+// range: 0x47920c-0x479afb inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: d8b5a5fa8d61880ad6fda229fedd0e21015de9002decccf07ff4850da9757b3a
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+undefined8 FUN_0047920c(long *param_1,ushort *param_2,ulong param_3,int *param_4)
+
+{
+  long lVar1;
+  ushort *puVar2;
+  byte bVar3;
+  byte bVar4;
+  byte bVar5;
+  ushort uVar6;
+  ushort uVar7;
+  ushort uVar8;
+  int iVar9;
+  uint uVar10;
+  uint uVar11;
+  uint uVar12;
+  uint uVar13;
+  uint uVar14;
+  uint uVar15;
+  uint uVar16;
+  int iVar17;
+  long lVar18;
+  void *__ptr;
+  undefined8 uVar19;
+  code *pcVar20;
+  undefined4 uVar21;
+  ushort uVar22;
+  int iVar23;
+  
+  if (param_4 == (int *)0x0) {
+    if (param_3 < 0x18) {
+      return 0;
+    }
+    iVar17 = 0;
+LAB_0047924c:
+    iVar23 = *(int *)(*param_1 + 0x8b0);
+  }
+  else {
+    if (param_3 < 0x18) {
+      return 0;
+    }
+    iVar23 = *param_4;
+    iVar17 = param_4[3];
+    if (iVar23 == 0) goto LAB_0047924c;
+  }
+  uVar22 = *param_2 >> 4 & 0xf;
+  if (uVar22 == 8) {
+    FUN_00476f5c();
+    return 1;
+  }
+  uVar6 = param_2[8];
+  bVar3 = *(byte *)((long)param_2 + 0x11);
+  uVar7 = param_2[9];
+  bVar4 = *(byte *)((long)param_2 + 0x13);
+  if ((byte)((byte)uVar6 & bVar3 & (byte)uVar7 & bVar4 &
+            (byte)param_2[10] & *(byte *)((long)param_2 + 0x15)) == 0xff) {
+LAB_00479320:
+    if (uVar22 == 4) {
+      FUN_0046f01c(param_1,param_2,param_3,iVar17);
+      return 1;
+    }
+  }
+  else if (((*(uint *)(param_1[2] + 0x4d8) >> 1 & 1) == 0) || (uVar22 != 0xd)) {
+    iVar9 = memcmp(param_2 + 8,(void *)((long)param_1 + 0x1d),6);
+    if (iVar9 != 0) {
+      FUN_004161dc(3,"MGMT: BSSID=%02x:%02x:%02x:%02x:%02x:%02x not our address",(byte)uVar6,bVar3,
+                   (byte)uVar7,bVar4);
+      return 0;
+    }
+    goto LAB_00479320;
+  }
+  uVar6 = param_2[2];
+  bVar3 = *(byte *)((long)param_2 + 5);
+  uVar7 = param_2[3];
+  bVar4 = *(byte *)((long)param_2 + 7);
+  uVar8 = param_2[4];
+  bVar5 = *(byte *)((long)param_2 + 9);
+  if ((((byte)((byte)uVar7 & bVar4 & (byte)uVar6 & bVar3 & (byte)uVar8 & bVar5) != 0xff) ||
+      (uVar22 != 0xd)) && (iVar9 = memcmp(param_2 + 2,(void *)((long)param_1 + 0x1d),6), iVar9 != 0)
+     ) {
+    FUN_00416d54(param_1,param_2 + 5,1,1,"MGMT: DA=%02x:%02x:%02x:%02x:%02x:%02x not our address",
+                 (byte)uVar6,bVar3,(byte)uVar7,bVar4,(byte)uVar8,bVar5);
+    return 0;
+  }
+  if (*(int *)(param_1[1] + 0x78) != 0) {
+    FUN_0046edf8(*param_1,param_2 + 5,iVar17);
+  }
+  switch(uVar22) {
+  case 0:
+    FUN_004161dc(2,"mgmt::assoc_req");
+    uVar19 = 0;
+    break;
+  default:
+    FUN_00416d54(param_1,param_2 + 5,1,1,"unknown mgmt frame subtype %d",uVar22);
+    return 0;
+  case 2:
+    FUN_004161dc(2,"mgmt::reassoc_req");
+    uVar19 = 1;
+    break;
+  case 10:
+    FUN_004161dc(2,"mgmt::disassoc");
+    if (param_3 < 0x1a) {
+      FUN_004161dc(3,"handle_disassoc - too short payload (len=%lu)",param_3);
+      return 1;
+    }
+    uVar10 = (uint)param_2[0xc];
+    FUN_004161dc(2,"disassocation: STA=%02x:%02x:%02x:%02x:%02x:%02x reason_code=%d",
+                 (char)param_2[5],*(undefined1 *)((long)param_2 + 0xb),(char)param_2[6],
+                 *(undefined1 *)((long)param_2 + 0xd),(char)param_2[7],
+                 *(undefined1 *)((long)param_2 + 0xf),uVar10);
+    lVar18 = FUN_00465d5c(param_1,param_2 + 5);
+    if (lVar18 == 0) {
+      FUN_004161dc(3,
+                   "Station %02x:%02x:%02x:%02x:%02x:%02x trying to disassociate, but it is not associated"
+                   ,(char)param_2[5],*(undefined1 *)((long)param_2 + 0xb),(char)param_2[6],
+                   *(undefined1 *)((long)param_2 + 0xd),(char)param_2[7],
+                   *(undefined1 *)((long)param_2 + 0xf),uVar10);
+      return 1;
+    }
+    FUN_00466150(param_1,lVar18,0);
+    *(undefined2 *)(lVar18 + 0x188) = 0xffff;
+    lVar1 = lVar18 + 0x10;
+    *(uint *)(lVar18 + 0x34) = *(uint *)(lVar18 + 0x34) & 0xffff7ffd;
+    FUN_00483724(*(undefined8 *)(lVar18 + 0xc0),2);
+    FUN_00416d54(param_1,lVar1,1,2,"disassociated");
+    *(undefined4 *)(lVar18 + 0x9c) = 1;
+    FUN_00469cd4(*(undefined8 *)(lVar18 + 0x70),0);
+    FUN_004692c8(param_1,lVar18);
+    if (*(int *)(lVar18 + 0x18) != 0) {
+      if (((param_1[0x126] != 0) && (param_1[0x127] != 0)) &&
+         (pcVar20 = *(code **)(param_1[0x126] + 0x2c8), pcVar20 != (code *)0x0)) {
+        (*pcVar20)(param_1[0x127],4,lVar18 + 0x18);
+      }
+    }
+    FUN_00465e10(param_1,lVar18);
+    FUN_00476d90(param_1,lVar1);
+    *(byte *)(lVar18 + 0x62) = *(byte *)(lVar18 + 0x62) & 0xbf;
+    if (*(uint *)(lVar18 + 0x68) < 2) {
+      *(undefined4 *)(lVar18 + 0x68) = 2;
+      FUN_0041bce8(&LAB_0046737c,param_1,lVar18);
+      FUN_0041bba8(1,0,&LAB_0046737c,param_1,lVar18);
+    }
+    FUN_004680a8(param_1,lVar18,param_2[0xc]);
+    if (*(int **)(*param_1 + 0x890) == (int *)0x0) {
+      return 1;
+    }
+    if (**(int **)(*param_1 + 0x890) != 3) {
+      return 1;
+    }
+    *(uint *)(lVar18 + 0x34) = *(uint *)(lVar18 + 0x34) & 0xfffffffe;
+    FUN_00483724(*(undefined8 *)(lVar18 + 0xc0));
+    FUN_00416d54(param_1,lVar1,1,1,"deauthenticated");
+    goto LAB_00479670;
+  case 0xb:
+    FUN_004161dc(2,"mgmt::auth");
+    FUN_0047785c(param_1,param_2,param_3);
+    return 1;
+  case 0xc:
+    FUN_0041654c(param_1[0x129],2,"mgmt::deauth");
+    if (param_3 < 0x1a) {
+      FUN_0041654c(param_1[0x129],2,"handle_deauth - too short payload (len=%lu)",param_3);
+      return 1;
+    }
+    uVar10 = (uint)param_2[0xc];
+    FUN_0041654c(param_1[0x129],2,
+                 "deauthentication: STA=%02x:%02x:%02x:%02x:%02x:%02x reason_code=%d",
+                 (char)param_2[5],*(undefined1 *)((long)param_2 + 0xb),(char)param_2[6],
+                 *(undefined1 *)((long)param_2 + 0xd),(char)param_2[7],
+                 *(undefined1 *)((long)param_2 + 0xf),uVar10);
+    lVar18 = FUN_00465d5c(param_1,param_2 + 5);
+    if (lVar18 == 0) {
+      FUN_0041654c(param_1[0x129],2,
+                   "Station %02x:%02x:%02x:%02x:%02x:%02x trying to deauthenticate, but it is not authenticated"
+                   ,(char)param_2[5],*(undefined1 *)((long)param_2 + 0xb),(char)param_2[6],
+                   *(undefined1 *)((long)param_2 + 0xd),(char)param_2[7],
+                   *(undefined1 *)((long)param_2 + 0xf),uVar10);
+      return 1;
+    }
+    FUN_00466150(param_1,lVar18,0);
+    *(undefined2 *)(lVar18 + 0x188) = 0xffff;
+    *(uint *)(lVar18 + 0x34) = *(uint *)(lVar18 + 0x34) & 0xffff7ffc;
+    FUN_00483724(*(undefined8 *)(lVar18 + 0xc0),3);
+    FUN_00416d54(param_1,lVar18 + 0x10,1,1,"deauthenticated");
+    FUN_00467f04(param_1,lVar18,param_2[0xc]);
+    *(undefined4 *)(lVar18 + 0x9c) = 1;
+    FUN_00469cd4(*(undefined8 *)(lVar18 + 0x70),0);
+LAB_00479670:
+    FUN_00466dc8(param_1,lVar18);
+    return 1;
+  case 0xd:
+    FUN_004161dc(2,"mgmt::action");
+    puVar2 = param_2 + 5;
+    if (param_3 < 0x1b) {
+      FUN_00416d54(param_1,puVar2,1,1,"handle_action - too short payload (len=%lu)",param_3);
+      return 0;
+    }
+    uVar21 = (undefined4)param_3;
+    uVar10 = (uint)*(byte *)((long)param_2 + 9);
+    uVar11 = (uint)(byte)param_2[4];
+    uVar12 = (uint)*(byte *)((long)param_2 + 7);
+    uVar13 = (uint)(byte)param_2[3];
+    uVar14 = (uint)*(byte *)((long)param_2 + 5);
+    uVar15 = (uint)(byte)param_2[2];
+    uVar16 = (uint)*(byte *)((long)param_2 + 0xf);
+    FUN_004161dc(2,
+                 "RX_ACTION category %u action %u sa %02x:%02x:%02x:%02x:%02x:%02x da %02x:%02x:%02x:%02x:%02x:%02x len %d freq %u"
+                 ,(char)param_2[0xc],*(undefined1 *)((long)param_2 + 0x19),(char)param_2[5],
+                 *(undefined1 *)((long)param_2 + 0xb),(char)param_2[6],
+                 *(undefined1 *)((long)param_2 + 0xd),(char)param_2[7],uVar16,uVar15,uVar14,uVar13,
+                 uVar12,uVar11,uVar10,uVar21,iVar23);
+    lVar18 = FUN_00465d5c(param_1,puVar2);
+    bVar3 = (byte)param_2[0xc];
+    if (bVar3 == 4) {
+      if (lVar18 != 0) goto LAB_004798b8;
+    }
+    else {
+      if ((lVar18 == 0) || ((*(uint *)(lVar18 + 0x34) >> 1 & 1) == 0)) {
+        FUN_004161dc(2,
+                     "IEEE 802.11: Ignored Action frame (category=%u) from unassociated STA %02x:%02x:%02x:%02x:%02x:%02x"
+                     ,bVar3,(char)param_2[5],*(undefined1 *)((long)param_2 + 0xb),(char)param_2[6],
+                     *(undefined1 *)((long)param_2 + 0xd),(char)param_2[7],
+                     *(undefined1 *)((long)param_2 + 0xf),uVar16,uVar15,uVar14,uVar13,uVar12,uVar11,
+                     uVar10,uVar21,iVar23);
+        return 0;
+      }
+LAB_004798b8:
+      if ((((*param_2 >> 0xb & 1) != 0) && (*(ushort *)(lVar18 + 0x188) != 0xffff)) &&
+         ((param_2[0xb] == *(ushort *)(lVar18 + 0x188) && (*(char *)(lVar18 + 0x18a) == '\r')))) {
+        FUN_00416d54(param_1,lVar18 + 0x10,1,1,"Drop repeated action frame seq_ctrl=0x%x");
+        return 1;
+      }
+      *(ushort *)(lVar18 + 0x188) = param_2[0xb];
+      *(undefined1 *)(lVar18 + 0x18a) = 0xd;
+      if (bVar3 != 9) {
+        if (9 < bVar3) {
+          if (bVar3 == 0x11) {
+            FUN_00476528(param_1,param_2,param_3);
+            return 1;
+          }
+          if (((bVar3 == 0x7f) && ((code *)param_1[0x151] != (code *)0x0)) &&
+             (iVar17 = (*(code *)param_1[0x151])
+                                 (param_1[0x152],param_2,param_3,*(undefined4 *)(*param_1 + 0x8b0)),
+             iVar17 == 0)) {
+            return 1;
+          }
+          goto LAB_00479930;
+        }
+        if (bVar3 != 4) {
+          if (bVar3 == 5) {
+            FUN_00470944(param_1,param_2,param_3);
+            return 1;
+          }
+          goto LAB_00479930;
+        }
+      }
+    }
+    if (*(char *)((long)param_2 + 0x19) == '\0') {
+      FUN_004719a0(param_1,param_2,param_3);
+      return 1;
+    }
+    if ((code *)param_1[0x14d] != (code *)0x0) {
+      (*(code *)param_1[0x14d])(param_1[0x14e],param_2,param_3,*(undefined4 *)(*param_1 + 0x8b0));
+    }
+    if ((code *)param_1[0x14f] != (code *)0x0) {
+      (*(code *)param_1[0x14f])(param_1[0x150],param_2,param_3,*(undefined4 *)(*param_1 + 0x8b0));
+    }
+    if (param_1[0x14d] != 0) {
+      return 1;
+    }
+    if (param_1[0x14f] != 0) {
+      return 1;
+    }
+LAB_00479930:
+    FUN_00416d54(param_1,puVar2,1,1,"handle_action - unknown action category %d or invalid frame",
+                 (char)param_2[0xc]);
+    if ((param_2[2] & 1) != 0) {
+      return 1;
+    }
+    if ((char)param_2[0xc] < '\0') {
+      return 1;
+    }
+    if ((param_2[5] & 1) != 0) {
+      return 1;
+    }
+    FUN_004161dc(2,"IEEE 802.11: Return unknown Action frame back to sender");
+    __ptr = (void *)FUN_0041b4cc(param_2,param_3);
+    if (__ptr == (void *)0x0) {
+      return 0;
+    }
+    *(undefined4 *)((long)__ptr + 4) = *(undefined4 *)((long)__ptr + 10);
+    *(undefined4 *)((long)__ptr + 6) = *(undefined4 *)((long)__ptr + 0xc);
+    *(undefined4 *)((long)__ptr + 10) = *(undefined4 *)((long)param_1 + 0x1d);
+    *(undefined4 *)((long)__ptr + 0xc) = *(undefined4 *)((long)param_1 + 0x1f);
+    *(undefined4 *)((long)__ptr + 0x10) = *(undefined4 *)((long)param_1 + 0x1d);
+    *(undefined4 *)((long)__ptr + 0x12) = *(undefined4 *)((long)param_1 + 0x1f);
+    *(byte *)((long)__ptr + 0x18) = *(byte *)((long)__ptr + 0x18) | 0x80;
+    iVar17 = FUN_0046de7c(param_1,__ptr,param_3,0);
+    if (iVar17 < 0) {
+      FUN_004161dc(5,"IEEE 802.11: Failed to send Action frame");
+    }
+    free(__ptr);
+    return 1;
+  }
+  FUN_0047819c(param_1,param_2,param_3,uVar19);
+  return 1;
+}
+

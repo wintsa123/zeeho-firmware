@@ -1,0 +1,206 @@
+// rea decompile_all
+// name: FUN_003f01d0
+// address: 0x3f01d0
+// body: available
+// range: 0x3f01d0-0x3f0597 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 6ba3b843d8663c5d9178bbb7f419581aa3b72262ae48cffe927ede76130e68f7
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; A terminal call in this function targets a callee that Ghidra's Non-Returning Functions - Discovered analyzer inferred cannot return, so Ghidra excluded that call's fall-through from the analyzed body and from the pseudocode and facts derived from it. If the callee returns, code reachable only through that fall-through is missing from this result. To compare, analyze a fresh import with REA_GHIDRA_DISABLED_ANALYZERS='Non-Returning Functions - Discovered'.; Ghidra Listing reports a terminal call at 0x3f03d8 to 0x3de62c FUN_003de62c (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. Ghidra's Non-Returning Functions - Discovered analyzer bookmarked this callee as a non-returning function it found; the flag is an analysis inference, not an independent verification that the callee cannot return.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+undefined8 FUN_003f01d0(undefined8 *param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  long lVar3;
+  long lVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  bool bVar8;
+  undefined4 uVar9;
+  int iVar10;
+  long lVar11;
+  long *plVar12;
+  undefined8 uVar13;
+  char *pcVar14;
+  long lVar15;
+  code *pcVar16;
+  ulong uVar17;
+  char cVar18;
+  undefined8 *puVar19;
+  uint uVar20;
+  uint uVar21;
+  uint uVar22;
+  
+  puVar19 = (undefined8 *)*param_1;
+  uVar20 = *(uint *)((long)puVar19 + 0x14);
+  lVar11 = *(long *)*puVar19;
+  lVar3 = ((long *)*puVar19)[1];
+  uVar2 = uVar20 & 8;
+  if ((uVar20 >> 3 & 1) == 0) {
+    uVar22 = uVar20 & 1;
+    if ((uVar20 >> 2 & 1) == 0) {
+      uVar1 = 0;
+      goto LAB_003f0220;
+    }
+    uVar21 = 1;
+    uVar1 = 1;
+    if (*(int *)(param_1 + 4) != 0) goto LAB_003f0220;
+    bVar8 = true;
+  }
+  else {
+    uVar22 = 0;
+    uVar1 = 0;
+LAB_003f0220:
+    uVar21 = uVar1;
+    bVar8 = false;
+  }
+  FUN_003ee154(lVar11,0);
+  uVar5 = *(uint *)((long)puVar19 + 0xc);
+  uVar1 = (*(uint *)((long)puVar19 + 0x14) & 3) + 1;
+  if ((*(uint *)((long)puVar19 + 0x14) & 8) != 0) {
+    uVar1 = 1;
+  }
+  uVar7 = 0;
+  if (uVar1 != 0) {
+    uVar7 = 0x7fffffff / uVar1;
+  }
+  if (uVar7 < uVar5) {
+    pcVar14 = "image row stride too large";
+    plVar12 = (long *)*puVar19;
+  }
+  else {
+    uVar1 = uVar5 * uVar1;
+    if (*(int *)(param_1 + 2) == 0) {
+      *(uint *)(param_1 + 2) = uVar1;
+    }
+    uVar6 = *(uint *)(param_1 + 2);
+    uVar7 = -uVar6;
+    if (-1 < (int)uVar6) {
+      uVar7 = uVar6;
+    }
+    if (uVar7 < uVar1) {
+      pcVar14 = "supplied row stride too small";
+      plVar12 = (long *)*puVar19;
+    }
+    else {
+      uVar17 = (ulong)*(uint *)(puVar19 + 2);
+      if (uVar17 * uVar1 >> 0x20 == 0) {
+        if (uVar2 == 0) {
+          uVar9 = 0x10;
+          if (!bVar8) {
+            uVar9 = 8;
+          }
+          FUN_003ecba0(lVar11,lVar3,uVar5,uVar17,uVar9,(uVar20 & 1) << 2 | uVar20 & 2,0,0,0);
+        }
+        else {
+          if ((param_1[3] == 0) || (uVar1 = *(uint *)((long)puVar19 + 0x1c), uVar1 == 0)) {
+            pcVar14 = "no color-map for color-mapped image";
+            plVar12 = (long *)*puVar19;
+            goto LAB_003f03d4;
+          }
+          if (uVar1 < 0x11) {
+            if (uVar1 < 5) {
+              cVar18 = (2 < uVar1) + '\x01';
+            }
+            else {
+              cVar18 = '\x04';
+            }
+          }
+          else {
+            cVar18 = '\b';
+          }
+          FUN_003ecba0(lVar11,lVar3,uVar5,uVar17,cVar18,3,0,0,0);
+          FUN_003eec08(param_1);
+        }
+        if (bVar8) {
+          FUN_003eca58(lVar11,lVar3,100000);
+          if ((*(uint *)(puVar19 + 3) & 1) == 0) {
+            FUN_003ec5b4(lVar11,lVar3,0x7a26,0x8084,64000,33000,30000,60000,15000,6000);
+          }
+        }
+        else if ((*(uint *)(puVar19 + 3) & 1) == 0) {
+          FUN_003ed374(lVar11,lVar3,0);
+        }
+        else {
+          FUN_003eca58(lVar11,lVar3,0xb18f);
+        }
+        FUN_003ef1fc(lVar11,lVar3);
+        if (bVar8) {
+          FUN_003ee2dc(lVar11);
+        }
+        if ((uVar20 >> 4 & 1) != 0) {
+          if ((uVar2 == 0) && ((uVar20 >> 1 & 1) != 0)) {
+            FUN_003ee2c8(lVar11);
+          }
+          uVar20 = uVar20 & 0xffffffef;
+        }
+        if ((uVar20 >> 5 & 1) != 0) {
+          if ((uVar2 == 0) && ((uVar20 & 1) != 0)) {
+            FUN_003ee450(lVar11);
+          }
+          uVar20 = uVar20 & 0xffffffdf;
+        }
+        if ((uVar2 != 0) && (*(uint *)((long)puVar19 + 0x1c) < 0x11)) {
+          FUN_003ee2fc(lVar11);
+        }
+        if ((uVar20 & 0xfffffff0) == 0) {
+          lVar15 = param_1[1];
+          lVar4 = (long)*(int *)(param_1 + 2) << 1;
+          if (uVar21 == 0) {
+            lVar4 = (long)*(int *)(param_1 + 2);
+          }
+          if (lVar4 < 0) {
+            lVar15 = lVar15 - lVar4 * (ulong)(*(int *)(puVar19 + 2) - 1);
+          }
+          param_1[5] = lVar15;
+          param_1[6] = lVar4;
+          if (((*(uint *)(puVar19 + 3) >> 1 & 1) != 0) && (FUN_003f003c(lVar11,0,0), lVar11 != 0)) {
+            *(undefined4 *)(lVar11 + 0x22c) = 3;
+          }
+          if (((uVar21 & uVar22) == 0) && ((uVar2 != 0 || (*(int *)(param_1 + 4) == 0)))) {
+            lVar4 = param_1[6];
+            lVar15 = param_1[5];
+            for (iVar10 = *(int *)(puVar19 + 2); iVar10 != 0; iVar10 = iVar10 + -1) {
+              FUN_003ef738(lVar11,lVar15);
+              lVar15 = lVar15 + lVar4;
+            }
+          }
+          else {
+            uVar13 = FUN_003dea34(lVar11,lVar3);
+            uVar13 = FUN_003dfaa0(lVar11,uVar13);
+            param_1[7] = uVar13;
+            if (bVar8) {
+              pcVar16 = FUN_003efcfc;
+            }
+            else {
+              pcVar16 = FUN_003efb24;
+            }
+            iVar10 = FUN_003de950(puVar19,pcVar16,param_1);
+            param_1[7] = 0;
+            FUN_003dfbbc(lVar11,uVar13);
+            if (iVar10 == 0) {
+              return 0;
+            }
+          }
+          FUN_003ef4c0(lVar11,lVar3);
+          return 1;
+        }
+        pcVar14 = "png_write_image: unsupported transformation";
+        goto LAB_003f03d8;
+      }
+      plVar12 = (long *)*puVar19;
+      pcVar14 = "memory image too large";
+    }
+  }
+LAB_003f03d4:
+  lVar11 = *plVar12;
+LAB_003f03d8:
+                    /* WARNING: Subroutine does not return */
+  FUN_003de62c(lVar11,pcVar14);
+}
+

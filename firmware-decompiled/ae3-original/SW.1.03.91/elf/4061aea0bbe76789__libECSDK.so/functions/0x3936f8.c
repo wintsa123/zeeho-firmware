@@ -1,0 +1,132 @@
+// rea decompile_all
+// name: std::__cxx11::wostringstream::wostringstream
+// address: 0x3936f8
+// body: available
+// range: 0x3936f8-0x393943 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: e743213d899c523b4eeacccb9458f1de4a14dc928897a62950a738735bb4da9e
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+/* std::__cxx11::wostringstream::wostringstream(std::__cxx11::wostringstream&&) */
+
+void __thiscall
+std::__cxx11::wostringstream::wostringstream(wostringstream *this,wostringstream *param_1)
+
+{
+  ios_base *this_00;
+  wstreambuf *this_01;
+  wostringstream *__s2;
+  ios_base *piVar1;
+  ulong uVar2;
+  undefined4 uVar3;
+  ios_base iVar4;
+  ulong uVar5;
+  undefined8 uVar6;
+  long lVar7;
+  long lVar8;
+  long lVar9;
+  long local_30;
+  long local_28;
+  long local_20;
+  long local_18;
+  long local_10;
+  long local_8;
+  
+  this_00 = (ios_base *)(this + 0x70);
+  ios_base::ios_base(this_00);
+  *(undefined8 *)(this + 0x148) = 0;
+  *(undefined4 *)(this + 0x150) = 0;
+  this[0x154] = (wostringstream)0x0;
+  *(undefined8 *)(this + 0x158) = 0;
+  *(undefined8 *)(this + 0x160) = 0;
+  *(undefined8 *)(this + 0x168) = 0;
+  *(undefined8 *)(this + 0x170) = 0;
+  *(undefined **)this = &DAT_004b2aa8;
+  *(undefined **)(this + 0x70) = &DAT_004b2ad0;
+  piVar1 = (ios_base *)(param_1 + *(long *)(*(long *)param_1 + -0x18));
+  ios_base::_M_move(this_00,piVar1);
+                    /* try { // try from 0039376c to 0039376f has its CatchHandler @ 00393990 */
+  wios::_M_cache_locale((wios *)this_00,(locale *)(this + 0x140));
+  uVar6 = *(undefined8 *)(piVar1 + 0xd8);
+  iVar4 = piVar1[0xe4];
+  uVar3 = *(undefined4 *)(piVar1 + 0xe0);
+  *(undefined8 *)(piVar1 + 0xd8) = 0;
+  this_01 = (wstreambuf *)(this + 8);
+  *(undefined8 *)(this + 0x148) = uVar6;
+  lVar7 = *(long *)(param_1 + 0x10);
+  *(undefined4 *)(this + 0x150) = uVar3;
+  *(ios_base *)(this + 0x154) = iVar4;
+  *(undefined8 *)(this + 0x158) = 0;
+  *(undefined ***)this = &PTR__wostringstream_004b2b18;
+  local_30 = -1;
+  local_28 = -1;
+  local_18 = -1;
+  local_10 = -1;
+  *(undefined ***)(this + 0x70) = &PTR__wostringstream_004b2b40;
+  local_20 = -1;
+  local_8 = -1;
+  lVar9 = *(long *)(param_1 + 0x50);
+  if (lVar7 == 0) {
+    lVar8 = *(long *)(param_1 + 0x28);
+    uVar5 = 0;
+    if (lVar8 == 0) goto LAB_0039384c;
+LAB_00393810:
+    uVar2 = *(ulong *)(param_1 + 0x30);
+    local_18 = lVar8 - lVar9 >> 2;
+    if (uVar5 < uVar2) {
+      uVar5 = uVar2;
+    }
+    local_10 = (long)(uVar2 - lVar8) >> 2;
+    local_8 = *(long *)(param_1 + 0x38) - lVar9 >> 2;
+  }
+  else {
+    uVar5 = *(ulong *)(param_1 + 0x20);
+    lVar8 = *(long *)(param_1 + 0x28);
+    local_30 = lVar7 - lVar9 >> 2;
+    local_28 = *(long *)(param_1 + 0x18) - lVar9 >> 2;
+    local_20 = (long)(uVar5 - lVar9) >> 2;
+    if (lVar8 != 0) goto LAB_00393810;
+  }
+  if (uVar5 != 0) {
+    *(long *)(param_1 + 0x58) = (long)(uVar5 - lVar9) >> 2;
+  }
+LAB_0039384c:
+                    /* try { // try from 00393854 to 00393857 has its CatchHandler @ 00393980 */
+  wstreambuf::wstreambuf(this_01,(wstreambuf *)(param_1 + 8));
+  uVar3 = *(undefined4 *)(param_1 + 0x48);
+  __s2 = param_1 + 0x60;
+  *(undefined ***)(this + 8) = &PTR__wstringbuf_004b2960;
+  *(undefined4 *)(this + 0x48) = uVar3;
+  *(wostringstream **)(this + 0x50) = this + 0x60;
+  if (*(wostringstream **)(param_1 + 0x50) == __s2) {
+    wmemcpy((wchar_t *)(this + 0x60),(wchar_t *)__s2,4);
+  }
+  else {
+    uVar6 = *(undefined8 *)(param_1 + 0x60);
+    *(wostringstream **)(this + 0x50) = *(wostringstream **)(param_1 + 0x50);
+    *(undefined8 *)(this + 0x60) = uVar6;
+  }
+  *(undefined8 *)(this + 0x58) = *(undefined8 *)(param_1 + 0x58);
+  *(wostringstream **)(param_1 + 0x50) = __s2;
+  *(undefined8 *)(param_1 + 0x58) = 0;
+  *(undefined4 *)(param_1 + 0x60) = 0;
+  lVar7 = *(long *)(this + 0x50);
+  if (local_30 != -1) {
+    *(long *)(this + 0x10) = lVar7 + local_30 * 4;
+    *(long *)(this + 0x18) = lVar7 + local_28 * 4;
+    *(long *)(this + 0x20) = lVar7 + local_20 * 4;
+  }
+  if (local_18 != -1) {
+    wstringbuf::_M_pbump
+              ((wstringbuf *)this_01,(wchar_t *)(lVar7 + local_18 * 4),
+               (wchar_t *)(lVar7 + local_8 * 4),local_10);
+  }
+                    /* try { // try from 00393904 to 00393907 has its CatchHandler @ 00393944 */
+  wstringbuf::_M_sync((wstringbuf *)(param_1 + 8),*(wchar_t **)(param_1 + 0x50),0,0);
+  *(wstreambuf **)(this + 0x158) = this_01;
+  return;
+}
+

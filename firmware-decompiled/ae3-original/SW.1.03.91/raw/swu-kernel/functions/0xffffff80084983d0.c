@@ -1,0 +1,291 @@
+// rea decompile_all
+// name: FUN_ffffff80084983d0
+// address: 0xffffff80084983d0
+// body: available
+// range: 0xffffff80084983d0-0xffffff8008498663 inclusive
+// range: 0xffffff8008498668-0xffffff80084986e3 inclusive
+// range: 0xffffff80084986e8-0xffffff800849887b inclusive
+// non_contiguous: true
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: fec99c5eae15faeec20b3094300552a9e2837d6b8ce4234640e01c4b85ba3d20
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Headerless raw-binary analysis uses the caller-supplied architecture and entry address; file offset 0 is mapped at that address. Headers are not discovered from file bytes.; Little-endian generic Ghidra languages are used for x86, x86_64, arm, arm64, and NMOS 6502; m68k uses the big-endian 68000 default language, which decodes the 68040 superset; 8051 uses the big-endian 16-bit MCS-51 default language with CODE as its default space. Big-endian ARM, the 65C02 and 65816, separate 68020, 68030, CPU32 or ColdFire languages, and the 80251, 80390, MX51 and CIP-51 variants are not offered. ARM M-profile code needs architecture_variant, which names only ARM M profiles.; Static analysis does not emulate reset vectors, memory-mapped I/O, or firmware boot sequences.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+ulong FUN_ffffff80084983d0(undefined8 param_1,long param_2,uint param_3,ulong *param_4)
+
+{
+  ulong *puVar1;
+  long lVar2;
+  bool bVar3;
+  long lVar4;
+  ulong uVar5;
+  ulong uVar6;
+  long lVar7;
+  undefined1 auStack_18 [8];
+  undefined8 local_10;
+  undefined8 local_8;
+  
+  FUN_ffffff8008014090();
+  if (param_2 == 0) {
+    return 0xfffffffa;
+  }
+  if (*(int *)(param_2 + 0x3c) != 0) {
+    return 0xffffffea;
+  }
+  if (param_3 == 0x40084149) {
+    lVar7 = sp_el0;
+    bVar3 = (ulong *)0xfffffffffffffff7 < param_4;
+    puVar1 = param_4 + 1;
+    uVar5 = 0;
+    if (!bVar3 || puVar1 == (ulong *)0x0) {
+      uVar5 = *(ulong *)(lVar7 + 8);
+    }
+    if (bVar3) {
+      puVar1 = (ulong *)0xffffffffffffffff;
+    }
+    if ((CARRY8((ulong)puVar1,~uVar5) || CARRY8((long)puVar1 + ~uVar5,(ulong)bVar3)) &&
+        puVar1 != (ulong *)(uVar5 + !bVar3)) {
+      return 0xfffffff2;
+    }
+    puVar1 = param_4;
+    if (((ulong)param_4 & (*(ulong *)(lVar7 + 8) ^ 0xffffffffffffffff)) != 0) {
+      puVar1 = (ulong *)0x0;
+    }
+    uVar6 = *puVar1;
+    bVar3 = (ulong *)0xfffffffffffffff7 < param_4;
+    puVar1 = param_4 + 1;
+    uVar5 = 0;
+    if (!bVar3 || puVar1 == (ulong *)0x0) {
+      uVar5 = *(ulong *)(lVar7 + 8);
+    }
+    if (bVar3) {
+      puVar1 = (ulong *)0xffffffffffffffff;
+    }
+    if ((CARRY8((ulong)puVar1,~uVar5) || CARRY8((long)puVar1 + ~uVar5,(ulong)bVar3)) &&
+        puVar1 != (ulong *)(uVar5 + !bVar3)) {
+      return 0xfffffff2;
+    }
+    puVar1 = param_4;
+    if (((ulong)param_4 & (*(ulong *)(lVar7 + 8) ^ 0xffffffffffffffff)) != 0) {
+      puVar1 = (ulong *)0x0;
+    }
+    *puVar1 = 0;
+    uVar5 = FUN_ffffff8008495078(param_2,uVar6);
+    bVar3 = (ulong *)0xfffffffffffffff7 < param_4;
+    puVar1 = param_4 + 1;
+    uVar6 = 0;
+    if (!bVar3 || puVar1 == (ulong *)0x0) {
+      uVar6 = *(ulong *)(lVar7 + 8);
+    }
+    if (bVar3) {
+      puVar1 = (ulong *)0xffffffffffffffff;
+    }
+    if (!CARRY8((ulong)puVar1,~uVar6) && !CARRY8((long)puVar1 + ~uVar6,(ulong)bVar3) ||
+        puVar1 == (ulong *)(uVar6 + !bVar3)) {
+      if (((ulong)param_4 & (*(ulong *)(lVar7 + 8) ^ 0xffffffffffffffff)) != 0) {
+        param_4 = (ulong *)0x0;
+      }
+      *param_4 = uVar5;
+    }
+  }
+  else {
+    if (param_3 < 0x4008414a) {
+      if (param_3 != 0x40084146) goto LAB_ffffff8008498668;
+      lVar7 = sp_el0;
+      bVar3 = (ulong *)0xfffffffffffffff7 < param_4;
+      puVar1 = param_4 + 1;
+      uVar5 = 0;
+      if (!bVar3 || puVar1 == (ulong *)0x0) {
+        uVar5 = *(ulong *)(lVar7 + 8);
+      }
+      if (bVar3) {
+        puVar1 = (ulong *)0xffffffffffffffff;
+      }
+      if ((CARRY8((ulong)puVar1,~uVar5) || CARRY8((long)puVar1 + ~uVar5,(ulong)bVar3)) &&
+          puVar1 != (ulong *)(uVar5 + !bVar3)) {
+        return 0xfffffff2;
+      }
+      puVar1 = param_4;
+      if (((ulong)param_4 & (*(ulong *)(lVar7 + 8) ^ 0xffffffffffffffff)) != 0) {
+        puVar1 = (ulong *)0x0;
+      }
+      uVar6 = *puVar1;
+      bVar3 = (ulong *)0xfffffffffffffff7 < param_4;
+      puVar1 = param_4 + 1;
+      uVar5 = 0;
+      if (!bVar3 || puVar1 == (ulong *)0x0) {
+        uVar5 = *(ulong *)(lVar7 + 8);
+      }
+      if (bVar3) {
+        puVar1 = (ulong *)0xffffffffffffffff;
+      }
+      if ((CARRY8((ulong)puVar1,~uVar5) || CARRY8((long)puVar1 + ~uVar5,(ulong)bVar3)) &&
+          puVar1 != (ulong *)(uVar5 + !bVar3)) {
+        return 0xfffffff2;
+      }
+      puVar1 = param_4;
+      if (((ulong)param_4 & (*(ulong *)(lVar7 + 8) ^ 0xffffffffffffffff)) != 0) {
+        puVar1 = (ulong *)0x0;
+      }
+      *puVar1 = 0;
+      uVar5 = FUN_ffffff8008494f48(param_2,uVar6);
+      bVar3 = (ulong *)0xfffffffffffffff7 < param_4;
+      puVar1 = param_4 + 1;
+      uVar6 = 0;
+      if (!bVar3 || puVar1 == (ulong *)0x0) {
+        uVar6 = *(ulong *)(lVar7 + 8);
+      }
+      if (bVar3) {
+        puVar1 = (ulong *)0xffffffffffffffff;
+      }
+      if ((CARRY8((ulong)puVar1,~uVar6) || CARRY8((long)puVar1 + ~uVar6,(ulong)bVar3)) &&
+          puVar1 != (ulong *)(uVar6 + !bVar3)) goto LAB_ffffff8008498648;
+      lVar7 = sp_el0;
+      if (((ulong)param_4 & (*(ulong *)(lVar7 + 8) ^ 0xffffffffffffffff)) != 0) {
+        param_4 = (ulong *)0x0;
+      }
+    }
+    else {
+      if (param_3 != 0x40184150) {
+        if (param_3 == 0x40184152) {
+          lVar7 = *(long *)(param_2 + 0x118);
+          if (**(int **)(lVar7 + 0x100) == 0) {
+            return 0xffffffb3;
+          }
+          if (0x80 < *(uint *)(lVar7 + 0x68)) {
+            return 0xffffffea;
+          }
+          lVar2 = sp_el0;
+          bVar3 = (ulong *)0xfffffffffffffff7 < param_4;
+          puVar1 = param_4 + 1;
+          uVar5 = 0;
+          if (!bVar3 || puVar1 == (ulong *)0x0) {
+            uVar5 = *(ulong *)(lVar2 + 8);
+          }
+          if (bVar3) {
+            puVar1 = (ulong *)0xffffffffffffffff;
+          }
+          if ((CARRY8((ulong)puVar1,~uVar5) || CARRY8((long)puVar1 + ~uVar5,(ulong)bVar3)) &&
+              puVar1 != (ulong *)(uVar5 + !bVar3)) {
+            return 0xfffffff2;
+          }
+          puVar1 = param_4;
+          if (((ulong)param_4 & (*(ulong *)(lVar2 + 8) ^ 0xffffffffffffffff)) != 0) {
+            puVar1 = (ulong *)0x0;
+          }
+          *puVar1 = 0;
+          lVar2 = sp_el0;
+          bVar3 = (ulong *)0xffffffffffffffe7 < param_4;
+          puVar1 = param_4 + 3;
+          uVar5 = 0;
+          if (!bVar3 || puVar1 == (ulong *)0x0) {
+            uVar5 = *(ulong *)(lVar2 + 8);
+          }
+          if (bVar3) {
+            puVar1 = (ulong *)0xffffffffffffffff;
+          }
+          if (!((CARRY8((ulong)puVar1,~uVar5) || CARRY8((long)puVar1 + ~uVar5,(ulong)bVar3)) &&
+               puVar1 != (ulong *)(uVar5 + !bVar3))) {
+            lVar4 = FUN_ffffff800826f680(auStack_18,param_4,0x18);
+            if (lVar4 != 0) {
+              return 0xfffffff2;
+            }
+            uVar5 = FUN_ffffff800811eb50(local_10,(ulong)*(uint *)(lVar7 + 0x68) << 3);
+            if (0xfffffffffffff000 < uVar5) {
+              return uVar5 & 0xffffffff;
+            }
+            uVar6 = FUN_ffffff800849e330(param_2,uVar5,local_8);
+            FUN_ffffff8008151e68(uVar5);
+            bVar3 = (ulong *)0xfffffffffffffff7 < param_4;
+            puVar1 = param_4 + 1;
+            uVar5 = 0;
+            if (!bVar3 || puVar1 == (ulong *)0x0) {
+              uVar5 = *(ulong *)(lVar2 + 8);
+            }
+            if (bVar3) {
+              puVar1 = (ulong *)0xffffffffffffffff;
+            }
+            if (!CARRY8((ulong)puVar1,~uVar5) && !CARRY8((long)puVar1 + ~uVar5,(ulong)bVar3) ||
+                puVar1 == (ulong *)(uVar5 + !bVar3)) {
+              if (((ulong)param_4 & (*(ulong *)(lVar2 + 8) ^ 0xffffffffffffffff)) != 0) {
+                param_4 = (ulong *)0x0;
+              }
+              *param_4 = uVar6;
+            }
+            if (0 < (long)uVar6) {
+              uVar6 = 0;
+            }
+            return uVar6;
+          }
+          return 0xfffffff2;
+        }
+LAB_ffffff8008498668:
+        uVar5 = FUN_ffffff80084976a0(param_1,param_2,param_3,param_4);
+        return uVar5;
+      }
+      if (**(int **)(*(long *)(param_2 + 0x118) + 0x100) == 0) {
+        return 0xffffffb3;
+      }
+      lVar7 = sp_el0;
+      bVar3 = (ulong *)0xfffffffffffffff7 < param_4;
+      puVar1 = param_4 + 1;
+      uVar5 = 0;
+      if (!bVar3 || puVar1 == (ulong *)0x0) {
+        uVar5 = *(ulong *)(lVar7 + 8);
+      }
+      if (bVar3) {
+        puVar1 = (ulong *)0xffffffffffffffff;
+      }
+      if ((CARRY8((ulong)puVar1,~uVar5) || CARRY8((long)puVar1 + ~uVar5,(ulong)bVar3)) &&
+          puVar1 != (ulong *)(uVar5 + !bVar3)) {
+        return 0xfffffff2;
+      }
+      puVar1 = param_4;
+      if (((ulong)param_4 & (*(ulong *)(lVar7 + 8) ^ 0xffffffffffffffff)) != 0) {
+        puVar1 = (ulong *)0x0;
+      }
+      *puVar1 = 0;
+      bVar3 = (ulong *)0xffffffffffffffe7 < param_4;
+      puVar1 = param_4 + 3;
+      uVar5 = 0;
+      if (!bVar3 || puVar1 == (ulong *)0x0) {
+        uVar5 = *(ulong *)(lVar7 + 8);
+      }
+      if (bVar3) {
+        puVar1 = (ulong *)0xffffffffffffffff;
+      }
+      if ((CARRY8((ulong)puVar1,~uVar5) || CARRY8((long)puVar1 + ~uVar5,(ulong)bVar3)) &&
+          puVar1 != (ulong *)(uVar5 + !bVar3)) {
+        return 0xfffffff2;
+      }
+      lVar7 = FUN_ffffff800826f680(auStack_18,param_4,0x18);
+      if (lVar7 != 0) {
+        return 0xfffffff2;
+      }
+      uVar5 = FUN_ffffff800849e290(param_2,local_10,local_8);
+      lVar7 = sp_el0;
+      bVar3 = (ulong *)0xfffffffffffffff7 < param_4;
+      puVar1 = param_4 + 1;
+      uVar6 = 0;
+      if (!bVar3 || puVar1 == (ulong *)0x0) {
+        uVar6 = *(ulong *)(lVar7 + 8);
+      }
+      if (bVar3) {
+        puVar1 = (ulong *)0xffffffffffffffff;
+      }
+      if ((CARRY8((ulong)puVar1,~uVar6) || CARRY8((long)puVar1 + ~uVar6,(ulong)bVar3)) &&
+          puVar1 != (ulong *)(uVar6 + !bVar3)) goto LAB_ffffff8008498648;
+      if (((ulong)param_4 & (*(ulong *)(lVar7 + 8) ^ 0xffffffffffffffff)) != 0) {
+        param_4 = (ulong *)0x0;
+      }
+    }
+    *param_4 = uVar5;
+  }
+LAB_ffffff8008498648:
+  if (0 < (long)uVar5) {
+    uVar5 = 0;
+  }
+  return uVar5;
+}
+

@@ -1,0 +1,91 @@
+// rea decompile_all
+// name: FUN_00119368
+// address: 0x119368
+// body: available
+// range: 0x119368-0x119527 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 89e214a17852332178f707372a787447fbadb898312a67b62b5c7e245200f46b
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0x1193a4 to 0x10cc70 <EXTERNAL>::__assert_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+int FUN_00119368(FILE *param_1,long param_2)
+
+{
+  int iVar1;
+  int param7;
+  char *pcVar2;
+  long lVar3;
+  long lVar4;
+  long lVar5;
+  char *param2;
+  char *param3;
+  char *param4;
+  char *param5;
+  uint __line;
+  
+  if (param_2 == 0) {
+    pcVar2 = "fs";
+    __line = 0x1a3;
+  }
+  else {
+    if (param_1 != (FILE *)0x0) {
+      pcVar2 = (char *)mnt_fs_get_comment(param_2);
+      lVar3 = mnt_fs_get_source(param_2);
+      lVar4 = mnt_fs_get_fstype(param_2);
+      lVar5 = mnt_fs_get_options(param_2);
+      if (lVar3 == 0) {
+        param2 = "none";
+      }
+      else {
+        param2 = (char *)FUN_0012b240(lVar3);
+      }
+      mnt_fs_get_target(param_2);
+      param3 = (char *)FUN_0012b240();
+      if (lVar4 == 0) {
+        param4 = "none";
+      }
+      else {
+        param4 = (char *)FUN_0012b240(lVar4);
+      }
+      if (lVar5 == 0) {
+        param5 = "rw";
+      }
+      else {
+        param5 = (char *)FUN_0012b240(lVar5);
+      }
+      if ((param2 == (char *)0x0 || param3 == (char *)0x0) ||
+         (param4 == (char *)0x0 || param5 == (char *)0x0)) {
+        iVar1 = -0xc;
+      }
+      else {
+        if (pcVar2 != (char *)0x0) {
+          fputs(pcVar2,param_1);
+        }
+        iVar1 = mnt_fs_get_freq(param_2);
+        param7 = mnt_fs_get_passno(param_2);
+        iVar1 = fprintf(param_1,"%s %s %s %s %d %d\n",param2,param3,param4,param5,iVar1,param7);
+        if (0 < iVar1) {
+          iVar1 = 0;
+        }
+      }
+      if (lVar3 != 0) {
+        free(param2);
+      }
+      free(param3);
+      if (lVar4 != 0) {
+        free(param4);
+      }
+      if (lVar5 != 0) {
+        free(param5);
+      }
+      return iVar1;
+    }
+    pcVar2 = "f";
+    __line = 0x1a4;
+  }
+                    /* WARNING: Subroutine does not return */
+  __assert_fail(pcVar2,"libmount/src/tab_update.c",__line,"fprintf_mtab_fs");
+}
+

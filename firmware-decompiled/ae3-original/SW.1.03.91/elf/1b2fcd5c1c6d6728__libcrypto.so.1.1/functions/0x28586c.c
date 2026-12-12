@@ -1,0 +1,32 @@
+// rea decompile_all
+// name: i2v_GENERAL_NAMES
+// address: 0x28586c
+// body: available
+// range: 0x28586c-0x2858eb inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: a6aea52f62c16ccce6c13779e2843292f2917d19439321d3b7c2fabe698a8002
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0x2858ac to 0x2674e8 OPENSSL_sk_new_null (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+stack_st_CONF_VALUE *
+i2v_GENERAL_NAMES(X509V3_EXT_METHOD *method,GENERAL_NAMES *gen,stack_st_CONF_VALUE *extlist)
+
+{
+  int iVar1;
+  stack_st_CONF_VALUE *psVar2;
+  GENERAL_NAME *gen_00;
+  int iVar3;
+  
+  for (iVar3 = 0; iVar1 = OPENSSL_sk_num(gen), iVar3 < iVar1; iVar3 = iVar3 + 1) {
+    gen_00 = (GENERAL_NAME *)OPENSSL_sk_value(gen,iVar3);
+    extlist = i2v_GENERAL_NAME(method,gen_00,extlist);
+  }
+  if (extlist == (stack_st_CONF_VALUE *)0x0) {
+    psVar2 = (stack_st_CONF_VALUE *)OPENSSL_sk_new_null();
+    return psVar2;
+  }
+  return extlist;
+}
+

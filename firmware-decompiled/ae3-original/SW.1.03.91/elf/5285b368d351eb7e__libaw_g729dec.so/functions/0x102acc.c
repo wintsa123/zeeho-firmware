@@ -1,0 +1,49 @@
+// rea decompile_all
+// name: FUN_00102acc
+// address: 0x102acc
+// body: available
+// range: 0x102acc-0x102acf inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 8d61cbebe2f5e840f20f85e8fbfb8d8a8d85e231744e28aa9473e07e1e59cb6a
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+undefined8 FUN_00102acc(long param_1,undefined8 param_2,undefined4 *param_3)
+
+{
+  long lVar1;
+  undefined2 uVar2;
+  uint uVar3;
+  int iVar4;
+  undefined8 uVar5;
+  long lVar6;
+  
+  lVar6 = **(long **)(param_1 + 0x10);
+  lVar1 = lVar6 + 0xe8;
+  uVar3 = AudioG729FfshowByte(param_1,lVar1,2);
+  if ((uVar3 < 4) || (iVar4 = AudioG729Ffread(param_1,lVar1,1,10), iVar4 != 10)) {
+    if (*(char *)(*(long *)(param_1 + 0x10) + 0x5c) == '\x01') {
+      uVar5 = 5;
+    }
+    else {
+      uVar5 = 0xfffffffe;
+    }
+  }
+  else {
+    bits2prm_ld8k(lVar1,lVar6 + 0xd2);
+    *(undefined2 *)(lVar6 + 0xd0) = 0;
+    uVar2 = Check_Parity_Pitch(*(undefined2 *)(lVar6 + 0xd6),*(undefined2 *)(lVar6 + 0xd8));
+    *(undefined2 *)(lVar6 + 0xd8) = uVar2;
+    Decod_ld8a(*(undefined8 *)(lVar6 + 0x128),lVar6 + 0xd0,*(undefined8 *)(lVar6 + 200),lVar6 + 0xf2
+               ,lVar6 + 0x11e,0);
+    Post_Filter(*(undefined8 *)(lVar6 + 0x130),*(undefined8 *)(lVar6 + 200),lVar6 + 0xf2,
+                lVar6 + 0x11e);
+    Post_Process(*(undefined8 *)(lVar6 + 0x138),*(undefined8 *)(lVar6 + 200),param_2,0x50);
+    uVar5 = 0;
+    *param_3 = 0xa0;
+  }
+  return uVar5;
+}
+

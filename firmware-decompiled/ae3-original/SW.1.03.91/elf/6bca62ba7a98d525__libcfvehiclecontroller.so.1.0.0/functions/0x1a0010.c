@@ -1,0 +1,163 @@
+// rea decompile_all
+// name: FUN_001a0010
+// address: 0x1a0010
+// body: available
+// range: 0x1a0010-0x1a02d3 inclusive
+// range: 0x1a0300-0x1a031b inclusive
+// non_contiguous: true
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 2ae6e1d0c14cde95a13070b53df0c9dcb6b44b1f9bdc82640159729a664cf088
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0x1a02d0 to 0x182200 <EXTERNAL>::_Unwind_Resume (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+/* WARNING: Removing unreachable block (ram,0x001a0114) */
+
+void FUN_001a0010(undefined8 *param_1,long *param_2)
+
+{
+  _Sp_counted_base<(__gnu_cxx::_Lock_policy)2> *p_Var1;
+  void *pvVar2;
+  void *pvVar3;
+  undefined1 uVar4;
+  char cVar5;
+  bool bVar6;
+  int iVar7;
+  undefined8 uVar8;
+  int iVar9;
+  void *pvVar10;
+  pthread_mutex_t *__mutex;
+  _Sp_counted_base<(__gnu_cxx::_Lock_policy)2> *this;
+  undefined1 local_10;
+  undefined1 uStack_f;
+  undefined6 uStack_e;
+  _Sp_counted_base<(__gnu_cxx::_Lock_policy)2> *local_8;
+  
+  param_1 = (undefined8 *)*param_1;
+  this = (_Sp_counted_base<(__gnu_cxx::_Lock_policy)2> *)param_1[1];
+  if (this != (_Sp_counted_base<(__gnu_cxx::_Lock_policy)2> *)0x0) {
+    p_Var1 = this + 8;
+    iVar7 = *(int *)p_Var1;
+    if (iVar7 != 0) {
+      iVar9 = *(int *)p_Var1;
+      bVar6 = false;
+      if (iVar9 == iVar7) {
+        cVar5 = '\x01';
+        bVar6 = (bool)ExclusiveMonitorPass(p_Var1,0x10);
+        if (bVar6) {
+          *(int *)p_Var1 = iVar7 + 1;
+          cVar5 = ExclusiveMonitorsStatus();
+        }
+        bVar6 = cVar5 == '\0';
+      }
+      while (!bVar6) {
+        if (iVar9 == 0) goto LAB_001a00e0;
+        iVar7 = *(int *)p_Var1;
+        bVar6 = false;
+        if (iVar7 == iVar9) {
+          cVar5 = '\x01';
+          bVar6 = (bool)ExclusiveMonitorPass(p_Var1,0x10);
+          if (bVar6) {
+            *(int *)p_Var1 = iVar9 + 1;
+            cVar5 = ExclusiveMonitorsStatus();
+          }
+          bVar6 = cVar5 == '\0';
+        }
+        iVar9 = iVar7;
+      }
+      if ((*(int *)p_Var1 != 0) &&
+         (__mutex = (pthread_mutex_t *)*param_1, __mutex != (pthread_mutex_t *)0x0)) {
+        if ((undefined1 *)param_2[1] == (undefined1 *)*param_2) {
+                    /* try { // try from 001a01dc to 001a01df has its CatchHandler @ 001a030c */
+          mmi::utils::CFSharedState<mmi::vehicle_controller::SuspInfo>::setError
+                    ((CFSharedState<mmi::vehicle_controller::SuspInfo> *)__mutex,0xffffffa6);
+        }
+        else {
+          uVar4 = *(undefined1 *)*param_2;
+                    /* try { // try from 001a009c to 001a009f has its CatchHandler @ 001a030c */
+          _mmi_vlog(6,"VCManager",199,"getSuspInfo response");
+          iVar7 = pthread_mutex_lock(__mutex);
+          if (iVar7 != 0) {
+                    /* try { // try from 001a0308 to 001a030b has its CatchHandler @ 001a031c */
+            uVar8 = std::__throw_system_error(iVar7);
+                    /* catch() { ... } // from try @ 001a009c with catch @ 001a030c
+                       catch() { ... } // from try @ 001a01dc with catch @ 001a030c */
+LAB_001a02c0:
+            std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release(this);
+                    /* WARNING: Subroutine does not return */
+            _Unwind_Resume(uVar8);
+          }
+          if (*(char *)((long)__mutex + 0x60) == '\0') {
+            if (*(char *)((long)__mutex + 0x62) == '\0') {
+              *(undefined1 *)((long)__mutex + 0x61) = uVar4;
+              *(undefined1 *)((long)__mutex + 0x62) = 1;
+            }
+            else {
+              *(undefined1 *)((long)__mutex + 0x61) = uVar4;
+            }
+            pvVar2 = *(void **)&__mutex[3].__data;
+            pvVar3 = *(void **)((long)__mutex + 0x80);
+            *(undefined1 *)((long)__mutex + 0x60) = 1;
+            __mutex[3].__align = 0;
+            *(undefined8 *)((long)__mutex + 0x80) = 0;
+            *(undefined8 *)((long)__mutex + 0x88) = 0;
+            pthread_mutex_unlock(__mutex);
+                    /* try { // try from 001a0164 to 001a01af has its CatchHandler @ 001a025c */
+            mmi::utils::Condition::notify_all();
+            if (pvVar2 != pvVar3) {
+              pvVar10 = pvVar2;
+              do {
+                uStack_f = *(char *)((long)__mutex + 0x62) != '\0';
+                if ((bool)uStack_f) {
+                  local_10 = *(undefined1 *)((long)__mutex + 0x61);
+                }
+                if (*(long *)((long)pvVar10 + 0x10) == 0) {
+                    /* try { // try from 001a0258 to 001a025b has its CatchHandler @ 001a025c */
+                  uVar8 = std::__throw_bad_function_call();
+                    /* catch() { ... } // from try @ 001a0164 with catch @ 001a025c
+                       catch() { ... } // from try @ 001a0258 with catch @ 001a025c */
+                  for (pvVar10 = pvVar2; pvVar10 != pvVar3; pvVar10 = (void *)((long)pvVar10 + 0x20)
+                      ) {
+                    if (*(code **)((long)pvVar10 + 0x10) != (code *)0x0) {
+                      (**(code **)((long)pvVar10 + 0x10))(pvVar10,pvVar10,3);
+                    }
+                  }
+                  if (pvVar2 != (void *)0x0) {
+                    operator_delete(pvVar2);
+                  }
+                  goto LAB_001a02c0;
+                }
+                (**(code **)((long)pvVar10 + 0x18))(pvVar10,&local_10);
+                pvVar10 = (void *)((long)pvVar10 + 0x20);
+              } while (pvVar3 != pvVar10);
+              pvVar10 = pvVar2;
+              do {
+                if (*(code **)((long)pvVar10 + 0x10) != (code *)0x0) {
+                  (**(code **)((long)pvVar10 + 0x10))(pvVar10,pvVar10,3);
+                }
+                pvVar10 = (void *)((long)pvVar10 + 0x20);
+              } while (pvVar3 != pvVar10);
+            }
+            if (pvVar2 != (void *)0x0) {
+              operator_delete(pvVar2);
+            }
+          }
+          else {
+            pthread_mutex_unlock(__mutex);
+          }
+        }
+      }
+      std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release(this);
+    }
+  }
+LAB_001a00e0:
+  mmi::utils::defaultFutureHolder();
+                    /* try { // try from 001a00f0 to 001a00f3 has its CatchHandler @ 001a02d4 */
+  mmi::utils::FutureHolder::removeFuture
+            ((FutureHolder *)CONCAT62(uStack_e,CONCAT11(uStack_f,local_10)),*(int *)(param_1 + 2));
+  if (local_8 != (_Sp_counted_base<(__gnu_cxx::_Lock_policy)2> *)0x0) {
+    std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release(local_8);
+  }
+  return;
+}
+

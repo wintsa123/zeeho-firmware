@@ -1,0 +1,240 @@
+// rea decompile_all
+// name: FUN_001074b0
+// address: 0x1074b0
+// body: available
+// range: 0x1074b0-0x1078e3 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 5538012e7ab71cfa0e06439c664947f0820c76ffdd2c9ebb9acca36218cc5b5f
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_001074b0(uint *param_1,ulong param_2,uint *param_3,uint *param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  
+  uVar5 = *param_3 + 0xdeadbeef + (int)param_2;
+  if (param_1 == (uint *)0x0) {
+    uVar7 = uVar5;
+    goto switchD_00107510_default;
+  }
+  uVar7 = uVar5 + *param_4;
+  uVar6 = uVar5;
+  if (((ulong)param_1 & 3) == 0) {
+    for (; 0xc < param_2; param_2 = param_2 - 0xc) {
+      uVar7 = uVar7 + param_1[2];
+      uVar6 = (uVar6 + *param_1) - uVar7 ^ (uVar7 >> 0x1c | uVar7 * 0x10);
+      iVar1 = uVar5 + param_1[1] + uVar7;
+      uVar5 = (uVar5 + param_1[1]) - uVar6 ^ (uVar6 >> 0x1a | uVar6 << 6);
+      iVar2 = uVar6 + iVar1;
+      uVar7 = iVar1 - uVar5 ^ (uVar5 >> 0x18 | uVar5 << 8);
+      iVar1 = uVar5 + iVar2;
+      uVar6 = iVar2 - uVar7 ^ (uVar7 >> 0x10 | uVar7 << 0x10);
+      iVar2 = uVar7 + iVar1;
+      uVar5 = iVar1 - uVar6 ^ (uVar6 >> 0xd | uVar6 << 0x13);
+      uVar6 = uVar6 + iVar2;
+      uVar7 = iVar2 - uVar5 ^ (uVar5 >> 0x1c | uVar5 << 4);
+      uVar5 = uVar5 + uVar6;
+      param_1 = param_1 + 3;
+    }
+    param_2 = param_2 - 1;
+    if ((0xb < param_2) || (0xb < (uint)param_2)) goto switchD_00107510_default;
+    uVar3 = *param_1;
+    switch(param_2 & 0xffffffff) {
+    case 0:
+      uVar3 = uVar6 + (uVar3 & 0xff);
+      goto LAB_001075d0;
+    case 1:
+      uVar3 = uVar6 + (uVar3 & 0xffff);
+      goto LAB_001075d0;
+    case 2:
+      uVar3 = uVar3 & 0xffffff;
+      goto LAB_0010766c;
+    case 3:
+      goto switchD_001075b0_caseD_3;
+    case 4:
+      uVar4 = (uint)(byte)param_1[1];
+      goto LAB_001075c8;
+    case 5:
+      uVar4 = (uint)(ushort)param_1[1];
+      goto LAB_001075c8;
+    case 6:
+      uVar4 = param_1[1] & 0xffffff;
+      goto LAB_001075c8;
+    case 7:
+      goto switchD_001075b0_caseD_7;
+    case 8:
+      uVar4 = (uint)(byte)param_1[2];
+      break;
+    case 9:
+      uVar4 = (uint)(ushort)param_1[2];
+      break;
+    case 10:
+      uVar4 = param_1[2] & 0xffffff;
+      break;
+    case 0xb:
+      uVar4 = param_1[2];
+    }
+    uVar7 = uVar7 + uVar4;
+switchD_001075b0_caseD_7:
+    uVar4 = param_1[1];
+LAB_001075c8:
+    uVar5 = uVar5 + uVar4;
+switchD_001075b0_caseD_3:
+    uVar3 = uVar6 + uVar3;
+LAB_001075d0:
+    uVar7 = (uVar5 ^ uVar7) - (uVar5 >> 0x12 | uVar5 << 0xe);
+    uVar6 = (uVar3 ^ uVar7) - (uVar7 >> 0x15 | uVar7 * 0x800);
+    uVar5 = (uVar5 ^ uVar6) - (uVar6 >> 7 | uVar6 * 0x2000000);
+    uVar7 = (uVar7 ^ uVar5) - (uVar5 >> 0x10 | uVar5 * 0x10000);
+    uVar6 = (uVar6 ^ uVar7) - (uVar7 >> 0x1c | uVar7 * 0x10);
+    uVar5 = (uVar5 ^ uVar6) - (uVar6 >> 0x12 | uVar6 * 0x4000);
+    uVar7 = (uVar7 ^ uVar5) - (uVar5 >> 8 | uVar5 * 0x1000000);
+switchD_00107510_default:
+    *param_3 = uVar7;
+    *param_4 = uVar5;
+    return;
+  }
+  if (((ulong)param_1 & 1) != 0) {
+    for (; 0xc < param_2; param_2 = param_2 - 0xc) {
+      iVar1 = (uint)*(byte *)((long)param_1 + 6) * 0x10000 +
+              (uint)*(byte *)((long)param_1 + 5) * 0x100 + (byte)param_1[1] + uVar5 +
+              (uint)*(byte *)((long)param_1 + 7) * 0x1000000;
+      uVar5 = (uint)*(byte *)((long)param_1 + 10) * 0x10000 +
+              (uint)*(byte *)((long)param_1 + 9) * 0x100 + (byte)param_1[2] + uVar7 +
+              (uint)*(byte *)((long)param_1 + 0xb) * 0x1000000;
+      uVar7 = ((uint)*(byte *)((long)param_1 + 3) * 0x1000000 - uVar5) +
+              (uint)*(byte *)((long)param_1 + 2) * 0x10000 +
+              (uint)*(byte *)((long)param_1 + 1) * 0x100 + (byte)*param_1 + uVar6 ^
+              (uVar5 >> 0x1c | uVar5 * 0x10);
+      iVar2 = iVar1 + uVar5;
+      uVar5 = iVar1 - uVar7 ^ (uVar7 >> 0x1a | uVar7 << 6);
+      iVar1 = uVar7 + iVar2;
+      uVar7 = iVar2 - uVar5 ^ (uVar5 >> 0x18 | uVar5 << 8);
+      iVar2 = uVar5 + iVar1;
+      uVar6 = iVar1 - uVar7 ^ (uVar7 >> 0x10 | uVar7 << 0x10);
+      iVar1 = uVar7 + iVar2;
+      uVar5 = iVar2 - uVar6 ^ (uVar6 >> 0xd | uVar6 << 0x13);
+      uVar6 = uVar6 + iVar1;
+      uVar7 = iVar1 - uVar5 ^ (uVar5 >> 0x1c | uVar5 << 4);
+      uVar5 = uVar5 + uVar6;
+      param_1 = param_1 + 3;
+    }
+    if (0xb < param_2 - 1) goto switchD_00107510_default;
+    switch(param_2 - 1 & 0xffffffff) {
+    case 0:
+      break;
+    case 0xb:
+      uVar7 = uVar7 + (uint)*(byte *)((long)param_1 + 0xb) * 0x1000000;
+    case 10:
+      uVar7 = uVar7 + (uint)*(byte *)((long)param_1 + 10) * 0x10000;
+    case 9:
+      uVar7 = uVar7 + (uint)*(byte *)((long)param_1 + 9) * 0x100;
+    case 8:
+      uVar7 = uVar7 + (byte)param_1[2];
+    case 7:
+      uVar5 = uVar5 + (uint)*(byte *)((long)param_1 + 7) * 0x1000000;
+    case 6:
+      uVar5 = uVar5 + (uint)*(byte *)((long)param_1 + 6) * 0x10000;
+    case 5:
+      uVar5 = uVar5 + (uint)*(byte *)((long)param_1 + 5) * 0x100;
+    case 4:
+      uVar5 = uVar5 + (byte)param_1[1];
+    case 3:
+      uVar6 = uVar6 + (uint)*(byte *)((long)param_1 + 3) * 0x1000000;
+    case 2:
+      uVar6 = uVar6 + (uint)*(byte *)((long)param_1 + 2) * 0x10000;
+    case 1:
+      uVar6 = uVar6 + (uint)*(byte *)((long)param_1 + 1) * 0x100;
+      break;
+    default:
+      goto switchD_00107510_default;
+    }
+    goto switchD_00107510_caseD_0;
+  }
+  for (; 0xc < param_2; param_2 = param_2 - 0xc) {
+    iVar1 = (ushort)param_1[1] + uVar5 + (uint)*(ushort *)((long)param_1 + 6) * 0x10000;
+    uVar5 = (ushort)param_1[2] + uVar7 + (uint)*(ushort *)((long)param_1 + 10) * 0x10000;
+    uVar7 = ((uint)*(ushort *)((long)param_1 + 2) * 0x10000 - uVar5) + (ushort)*param_1 + uVar6 ^
+            (uVar5 >> 0x1c | uVar5 * 0x10);
+    iVar2 = iVar1 + uVar5;
+    uVar5 = iVar1 - uVar7 ^ (uVar7 >> 0x1a | uVar7 << 6);
+    iVar1 = uVar7 + iVar2;
+    uVar7 = iVar2 - uVar5 ^ (uVar5 >> 0x18 | uVar5 << 8);
+    iVar2 = uVar5 + iVar1;
+    uVar6 = iVar1 - uVar7 ^ (uVar7 >> 0x10 | uVar7 << 0x10);
+    iVar1 = uVar7 + iVar2;
+    uVar5 = iVar2 - uVar6 ^ (uVar6 >> 0xd | uVar6 << 0x13);
+    uVar6 = uVar6 + iVar1;
+    uVar7 = iVar1 - uVar5 ^ (uVar5 >> 0x1c | uVar5 << 4);
+    uVar5 = uVar5 + uVar6;
+    param_1 = param_1 + 3;
+  }
+  if (0xb < param_2 - 1) goto switchD_00107510_default;
+  switch(param_2 - 1 & 0xffffffff) {
+  case 0:
+    goto switchD_00107510_caseD_0;
+  case 1:
+    goto switchD_00107738_caseD_1;
+  case 2:
+    uVar6 = uVar6 + (uint)*(byte *)((long)param_1 + 2) * 0x10000;
+    goto switchD_00107738_caseD_1;
+  case 3:
+    goto switchD_00107738_caseD_3;
+  case 4:
+    uVar3 = (uint)(byte)param_1[1];
+    goto LAB_00107798;
+  case 5:
+    goto switchD_00107738_caseD_5;
+  case 6:
+    uVar5 = uVar5 + (uint)*(byte *)((long)param_1 + 6) * 0x10000;
+    goto switchD_00107738_caseD_5;
+  case 7:
+    break;
+  case 8:
+    uVar3 = (uint)(byte)param_1[2];
+    goto LAB_0010777c;
+  case 9:
+    goto switchD_00107738_caseD_9;
+  case 10:
+    uVar7 = uVar7 + (uint)*(byte *)((long)param_1 + 10) * 0x10000;
+    goto switchD_00107738_caseD_9;
+  case 0xb:
+    uVar7 = (ushort)param_1[2] + uVar7 + (uint)*(ushort *)((long)param_1 + 10) * 0x10000;
+    break;
+  default:
+    goto switchD_00107510_default;
+  }
+switchD_00107738_caseD_7:
+  uVar5 = (ushort)param_1[1] + uVar5 + (uint)*(ushort *)((long)param_1 + 6) * 0x10000;
+switchD_00107738_caseD_3:
+  uVar3 = (ushort)*param_1 + uVar6 + (uint)*(ushort *)((long)param_1 + 2) * 0x10000;
+  goto LAB_001075d0;
+switchD_00107738_caseD_9:
+  uVar3 = (uint)(ushort)param_1[2];
+LAB_0010777c:
+  uVar7 = uVar7 + uVar3;
+  goto switchD_00107738_caseD_7;
+switchD_00107738_caseD_5:
+  uVar3 = (uint)(ushort)param_1[1];
+LAB_00107798:
+  uVar5 = uVar5 + uVar3;
+  goto switchD_00107738_caseD_3;
+switchD_00107738_caseD_1:
+  uVar3 = (uint)(ushort)*param_1;
+LAB_0010766c:
+  uVar3 = uVar3 + uVar6;
+  goto LAB_001075d0;
+switchD_00107510_caseD_0:
+  uVar3 = (uint)(byte)*param_1;
+  goto LAB_0010766c;
+}
+

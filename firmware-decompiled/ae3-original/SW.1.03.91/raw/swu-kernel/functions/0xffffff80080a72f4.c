@@ -1,0 +1,202 @@
+// rea decompile_all
+// name: FUN_ffffff80080a72f4
+// address: 0xffffff80080a72f4
+// body: available
+// range: 0xffffff80080a72f4-0xffffff80080a72f7 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: fec99c5eae15faeec20b3094300552a9e2837d6b8ce4234640e01c4b85ba3d20
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Headerless raw-binary analysis uses the caller-supplied architecture and entry address; file offset 0 is mapped at that address. Headers are not discovered from file bytes.; Little-endian generic Ghidra languages are used for x86, x86_64, arm, arm64, and NMOS 6502; m68k uses the big-endian 68000 default language, which decodes the 68040 superset; 8051 uses the big-endian 16-bit MCS-51 default language with CODE as its default space. Big-endian ARM, the 65C02 and 65816, separate 68020, 68030, CPU32 or ColdFire languages, and the 80251, 80390, MX51 and CIP-51 variants are not offered. ARM M-profile code needs architecture_variant, which names only ARM M profiles.; Static analysis does not emulate reset vectors, memory-mapped I/O, or firmware boot sequences.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+int FUN_ffffff80080a72f4(undefined8 param_1,uint param_2,undefined8 *param_3,int param_4)
+
+{
+  int *piVar1;
+  char cVar2;
+  bool bVar3;
+  long lVar4;
+  undefined8 uVar5;
+  ulong uVar6;
+  code *pcVar7;
+  int iVar8;
+  int iVar9;
+  int *piVar10;
+  undefined1 *puVar11;
+  undefined1 auStack_b8 [24];
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  undefined8 uStack_70;
+  undefined8 *******pppppppuStack_68;
+  undefined8 *******pppppppuStack_60;
+  undefined8 *******pppppppuStack_58;
+  undefined8 *******pppppppuStack_50;
+  long lStack_48;
+  int *piStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  long alStack_20 [4];
+  
+  FUN_ffffff8008014090();
+  uStack_70 = 0;
+  pppppppuStack_68 = (undefined8 *******)0x0;
+  lVar4 = sp_el0;
+  alStack_20[2] = 0;
+  pppppppuStack_60 = (undefined8 *******)0x0;
+  pppppppuStack_58 = (undefined8 *******)0x0;
+  pppppppuStack_50 = (undefined8 *******)0x0;
+  lStack_48 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  piStack_40 = (int *)0x0;
+  uStack_38 = 0;
+  alStack_20[3] = 0xffffffff;
+  alStack_20[0] = 0;
+  alStack_20[1] = 0;
+  if ((*(long *)(lVar4 + 0x720) == 0) && (iVar8 = FUN_ffffff80080a5b78(), iVar8 != 0)) {
+    return -0xc;
+  }
+  puVar11 = (undefined1 *)0x0;
+  if (param_3 != (undefined8 *)0x0) {
+    puVar11 = auStack_b8;
+    FUN_ffffff80080938e0(puVar11,0,0);
+    uVar5 = sp_el0;
+    FUN_ffffff80080935a8(auStack_b8,uVar5);
+    uStack_a0 = *param_3;
+    uStack_98 = uStack_a0;
+  }
+  lVar4 = sp_el0;
+LAB_ffffff80080a73b4:
+  do {
+    iVar8 = FUN_ffffff80080a5fb0(param_1,param_2 & 1,&uStack_38,1);
+    if (iVar8 != 0) {
+LAB_ffffff80080a74cc:
+      if (iVar8 == -4) {
+        iVar8 = -0x201;
+      }
+      return iVar8;
+    }
+LAB_ffffff80080a73d0:
+    piVar10 = (int *)FUN_ffffff80080a5190(&uStack_38);
+    Hint_Prefetch(piVar10,2,0,1);
+    do {
+      cVar2 = '\x01';
+      bVar3 = (bool)ExclusiveMonitorPass(piVar10,0x10);
+      if (bVar3) {
+        *piVar10 = *piVar10 + 1;
+        cVar2 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar2 != '\0');
+    DataMemoryBarrier(2,3);
+    piVar1 = piVar10 + 1;
+    piStack_40 = piVar1;
+    FUN_ffffff8008683b40(piVar1);
+    iVar8 = FUN_ffffff80080a5a28(param_1,piVar10,&uStack_38,alStack_20,lVar4,0);
+    if (iVar8 == 0) {
+      iVar8 = *(int *)(lVar4 + 0x70);
+      pppppppuStack_68 = &pppppppuStack_68;
+      if (100 < iVar8) {
+        iVar8 = 100;
+      }
+      pppppppuStack_58 = &pppppppuStack_58;
+      uStack_70 = CONCAT44(uStack_70._4_4_,iVar8);
+      pppppppuStack_60 = pppppppuStack_68;
+      pppppppuStack_50 = pppppppuStack_58;
+      FUN_ffffff8008275868(&uStack_70,piVar10 + 2);
+      lStack_48 = lVar4;
+      FUN_ffffff8008683fb8(piVar1);
+      if (alStack_20[0] == 0) {
+                    /* WARNING: Does not return */
+        pcVar7 = (code *)SoftwareBreakpoint(0x800,0xffffff80080a7574);
+        (*pcVar7)();
+      }
+      if (param_4 == 0) {
+        iVar8 = FUN_ffffff8008073140(alStack_20[0] + 0x10,puVar11);
+        FUN_ffffff8008683b40(piStack_40);
+        iVar9 = FUN_ffffff80080a5d70(param_1,&uStack_70,iVar8 == 0);
+        if (iVar9 != 0) goto LAB_ffffff80080a74a8;
+LAB_ffffff80080a74b0:
+        if (iVar8 == 0) goto LAB_ffffff80080a74b4;
+LAB_ffffff80080a7548:
+        uVar6 = sp_el0;
+        if (uVar6 == (*(ulong *)(alStack_20[0] + 0x28) & 0xfffffffffffffffe)) {
+          FUN_ffffff8008682460(alStack_20[0] + 0x10);
+        }
+      }
+      else {
+        iVar8 = FUN_ffffff8008681fc8(alStack_20[0] + 0x10);
+        if (iVar8 == 0) {
+          iVar8 = -0xb;
+          FUN_ffffff8008683b40(piStack_40);
+          iVar9 = FUN_ffffff80080a5d70(param_1,&uStack_70,0);
+          if (iVar9 != 0) goto LAB_ffffff80080a74a8;
+          goto LAB_ffffff80080a7548;
+        }
+        FUN_ffffff8008683b40(piStack_40);
+        iVar9 = FUN_ffffff80080a5d70(param_1,&uStack_70,1);
+        if (iVar9 != 0) {
+LAB_ffffff80080a74a8:
+          if (0 < iVar9) {
+            iVar9 = 0;
+          }
+          iVar8 = iVar9;
+          goto LAB_ffffff80080a74b0;
+        }
+LAB_ffffff80080a74b4:
+        iVar8 = 0;
+      }
+      FUN_ffffff80080a72a8(&uStack_70);
+      goto LAB_ffffff80080a74c0;
+    }
+    if (iVar8 != -0xb) {
+      if (iVar8 == 1) {
+        iVar8 = 0;
+LAB_ffffff80080a75a8:
+        FUN_ffffff8008683fb8(piVar1);
+        Hint_Prefetch(piVar10,2,0,1);
+        do {
+          cVar2 = '\x01';
+          bVar3 = (bool)ExclusiveMonitorPass(piVar10,0x10);
+          if (bVar3) {
+            *piVar10 = *piVar10 + -1;
+            cVar2 = ExclusiveMonitorsStatus();
+          }
+        } while (cVar2 != '\0');
+LAB_ffffff80080a74c0:
+        FUN_ffffff80080a5e78(uStack_30,&uStack_28);
+        goto LAB_ffffff80080a74cc;
+      }
+      if (iVar8 != -0xe) goto LAB_ffffff80080a75a8;
+      FUN_ffffff8008683fb8(piVar1);
+      Hint_Prefetch(piVar10,2,0,1);
+      do {
+        cVar2 = '\x01';
+        bVar3 = (bool)ExclusiveMonitorPass(piVar10,0x10);
+        if (bVar3) {
+          *piVar10 = *piVar10 + -1;
+          cVar2 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar2 != '\0');
+      iVar8 = FUN_ffffff80080a55b0(param_1);
+      if (iVar8 != 0) goto LAB_ffffff80080a74c0;
+      if ((param_2 & 1) != 0) break;
+      goto LAB_ffffff80080a73d0;
+    }
+    FUN_ffffff8008683fb8(piVar1);
+    Hint_Prefetch(piVar10,2,0,1);
+    do {
+      cVar2 = '\x01';
+      bVar3 = (bool)ExclusiveMonitorPass(piVar10,0x10);
+      if (bVar3) {
+        *piVar10 = *piVar10 + -1;
+        cVar2 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar2 != '\0');
+    FUN_ffffff80080a5e78(uStack_30,&uStack_28);
+  } while( true );
+  FUN_ffffff80080a5e78(uStack_30,&uStack_28);
+  goto LAB_ffffff80080a73b4;
+}
+

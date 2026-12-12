@@ -1,0 +1,105 @@
+// rea decompile_all
+// name: FUN_00bcce64
+// address: 0xbcce64
+// body: available
+// range: 0xbcce64-0xbcd07b inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: ca6f78cc75e28f49a934682883bdab024ac8447c90dfce5ebea0f7e08530eb46
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0xbccf54 to 0x209ba0 <EXTERNAL>::abort (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_00bcce64(long param_1)
+
+{
+  long *__dest;
+  undefined4 uVar1;
+  int iVar2;
+  undefined8 uVar3;
+  long *__dest_00;
+  long *plVar4;
+  size_t __n;
+  size_t __n_00;
+  long lVar5;
+  long local_e0;
+  undefined8 uStack_d8;
+  undefined8 local_d0;
+  undefined8 uStack_c8;
+  undefined8 local_c0;
+  undefined8 uStack_b8;
+  undefined8 local_b0;
+  long local_98;
+  long local_90 [10];
+  long local_40 [4];
+  undefined8 local_20;
+  undefined8 uStack_18;
+  undefined8 local_10;
+  long local_8;
+  
+  uVar1 = *(undefined4 *)(param_1 + 0xc);
+  uVar3 = FUN_00bcb930(*(long *)(param_1 + 0x18),
+                       *(long *)(param_1 + 0x18) + (ulong)*(uint *)(param_1 + 0x24) * 8);
+  if (((DAT_013e4788 & 1) == 0) && (iVar2 = __cxa_guard_acquire(&DAT_013e4788), iVar2 != 0)) {
+    DAT_013e4780 = DAT_013faef0;
+    if (DAT_013faef0 == 0) {
+      DAT_013e4780 = -0xae502812aa7333;
+    }
+    __cxa_guard_release(&DAT_013e4788);
+  }
+  __dest = local_90 + 2;
+  local_8 = DAT_013e4780;
+  local_98 = 0;
+  __dest_00 = (long *)FUN_00bccd58(__dest,&local_98,__dest,local_40,uVar1);
+  lVar5 = local_98;
+  local_90[0] = *(long *)(param_1 + 0x28);
+  plVar4 = __dest_00 + 1;
+  if (local_40 < plVar4) {
+    __n_00 = (long)local_40 - (long)__dest_00;
+    memcpy(__dest_00,local_90,__n_00);
+    if (lVar5 == 0) {
+      lVar5 = 0x40;
+      FUN_00a77050(&local_e0,__dest,local_8);
+      local_40[2] = local_d0;
+      local_40[3] = uStack_c8;
+      local_20 = local_c0;
+      uStack_18 = uStack_b8;
+      __n = 8 - __n_00;
+      local_10 = local_b0;
+      plVar4 = (long *)((long)__dest + __n);
+      local_40[0] = local_e0;
+      local_40[1] = uStack_d8;
+      if (local_40 < plVar4) {
+LAB_00bccf54:
+                    /* WARNING: Subroutine does not return */
+        abort();
+      }
+    }
+    else {
+      lVar5 = lVar5 + 0x40;
+      FUN_00722028(local_40,__dest);
+      __n = 8 - __n_00;
+      plVar4 = (long *)((long)__dest + __n);
+      if (local_40 < plVar4) goto LAB_00bccf54;
+    }
+    memcpy(__dest,(void *)((long)local_90 + __n_00),__n);
+    local_90[1] = lVar5;
+  }
+  else {
+    *__dest_00 = local_90[0];
+    local_90[1] = local_98;
+  }
+  plVar4 = (long *)FUN_00bccd58(__dest,local_90 + 1,plVar4,local_40,uVar3);
+  lVar5 = local_90[1];
+  if (local_90[1] == 0) {
+    FUN_00bbcdf0(__dest,(long)plVar4 - (long)__dest,local_8);
+    return;
+  }
+  if ((plVar4 != local_40) && (plVar4 != __dest)) {
+    FUN_00bca124(__dest,plVar4,local_40);
+  }
+  FUN_00722028(local_40,__dest);
+  FUN_00bcb464(local_40,(long)plVar4 + (lVar5 - (long)__dest));
+  return;
+}
+

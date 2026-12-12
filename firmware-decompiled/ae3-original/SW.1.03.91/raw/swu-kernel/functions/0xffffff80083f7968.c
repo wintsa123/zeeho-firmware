@@ -1,0 +1,81 @@
+// rea decompile_all
+// name: FUN_ffffff80083f7968
+// address: 0xffffff80083f7968
+// body: available
+// range: 0xffffff80083f7968-0xffffff80083f7a3b inclusive
+// range: 0xffffff80083f7a40-0xffffff80083f7a5b inclusive
+// range: 0xffffff80083f7a60-0xffffff80083f7a6b inclusive
+// range: 0xffffff80083f7a70-0xffffff80083f7a7b inclusive
+// range: 0xffffff80083f7a80-0xffffff80083f7a8b inclusive
+// range: 0xffffff80083f7a90-0xffffff80083f7a9b inclusive
+// range: 0xffffff80083f7aa0-0xffffff80083f7aab inclusive
+// non_contiguous: true
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: fec99c5eae15faeec20b3094300552a9e2837d6b8ce4234640e01c4b85ba3d20
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Headerless raw-binary analysis uses the caller-supplied architecture and entry address; file offset 0 is mapped at that address. Headers are not discovered from file bytes.; Little-endian generic Ghidra languages are used for x86, x86_64, arm, arm64, and NMOS 6502; m68k uses the big-endian 68000 default language, which decodes the 68040 superset; 8051 uses the big-endian 16-bit MCS-51 default language with CODE as its default space. Big-endian ARM, the 65C02 and 65816, separate 68020, 68030, CPU32 or ColdFire languages, and the 80251, 80390, MX51 and CIP-51 variants are not offered. ARM M-profile code needs architecture_variant, which names only ARM M profiles.; Static analysis does not emulate reset vectors, memory-mapped I/O, or firmware boot sequences.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_ffffff80083f7968(long param_1)
+
+{
+  int iVar1;
+  char *pcVar2;
+  undefined1 *puVar3;
+  char *pcVar4;
+  
+  FUN_ffffff8008014090();
+  if (*(int *)(param_1 + 0x334) == 0) {
+    FUN_ffffff80084df068(*(undefined8 *)(param_1 + 0x410),s_Link_is_Down_ffffff80087cb068);
+    return;
+  }
+  iVar1 = *(int *)(param_1 + 0x324);
+  if (iVar1 == 100) {
+    pcVar2 = s_100Mbps_ffffff80087cafe8;
+  }
+  else if (iVar1 < 0x65) {
+    if (iVar1 == -1) {
+      pcVar2 = s_Unknown_ffffff8008789f48;
+    }
+    else {
+      if (iVar1 != 10) {
+LAB_ffffff80083f79b8:
+        iVar1 = *(int *)(param_1 + 0x328);
+        pcVar2 = s_Unsupported__update_phy_c__ffffff80087cb008;
+        goto joined_r0xffffff80083f7a08;
+      }
+      pcVar2 = s_10Mbps_ffffff80087cafe0;
+    }
+  }
+  else if (iVar1 == 0x9c4) {
+    pcVar2 = s_2_5Gbps_ffffff80087caff8;
+  }
+  else if (iVar1 == 10000) {
+    pcVar2 = s_10Gbps_ffffff80087cb000;
+  }
+  else {
+    if (iVar1 != 1000) goto LAB_ffffff80083f79b8;
+    pcVar2 = s_1Gbps_ffffff80087caff0;
+  }
+  iVar1 = *(int *)(param_1 + 0x328);
+joined_r0xffffff80083f7a08:
+  if (iVar1 == 1) {
+    iVar1 = *(int *)(param_1 + 0x32c);
+    puVar3 = &LAB_ffffff80087cb028;
+  }
+  else {
+    iVar1 = *(int *)(param_1 + 0x32c);
+    puVar3 = &DAT_ffffff80087cb030;
+  }
+  if (iVar1 == 0) {
+    pcVar4 = s_pm_qos_no_power_off_ffffff80087b9298 + 0x10;
+  }
+  else {
+    pcVar4 = s_rx_tx_ffffff80087cb038;
+  }
+  FUN_ffffff80084df068
+            (*(undefined8 *)(param_1 + 0x410),s_Link_is_Up____s__s___flow_contro_ffffff80087cb040,
+             pcVar2,puVar3,pcVar4);
+  return;
+}
+

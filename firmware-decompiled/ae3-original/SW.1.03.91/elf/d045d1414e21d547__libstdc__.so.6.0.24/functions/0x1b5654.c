@@ -1,0 +1,50 @@
+// rea decompile_all
+// name: std::locale::operator==
+// address: 0x1b5654
+// body: available
+// range: 0x1b5654-0x1b5787 inclusive
+// range: 0x1b57c8-0x1b57d3 inclusive
+// non_contiguous: true
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 60bc95ea4ae61cf16ec03d0e6eaaa4d1e93de08940971420616444e957e47456
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+/* std::locale::TEMPNAMEPLACEHOLDERVALUE(std::locale const&) const */
+
+undefined1 __thiscall std::locale::operator==(locale *this,locale *param_1)
+
+{
+  int iVar1;
+  string asStack_48 [32];
+  string asStack_28 [39];
+  undefined1 local_1;
+  
+  if (*(long *)this == *(long *)param_1) {
+    local_1 = 1;
+  }
+  else if (((**(long **)(*(long *)this + 0x20) == 0) || (**(long **)(*(long *)param_1 + 0x20) == 0))
+          || (iVar1 = strcmp((char *)**(undefined8 **)(*(long *)this + 0x20),
+                             (char *)**(undefined8 **)(*(long *)param_1 + 0x20)), iVar1 != 0)) {
+    local_1 = 0;
+  }
+  else if ((*(long *)(*(long *)(*(long *)this + 0x20) + 8) == 0) &&
+          (*(long *)(*(long *)(*(long *)param_1 + 0x20) + 8) == 0)) {
+    local_1 = 1;
+  }
+  else {
+                    /* try { // try from 001b5748 to 001b574b has its CatchHandler @ 001b57b8 */
+    name_abi_cxx11_();
+                    /* try { // try from 001b5758 to 001b575b has its CatchHandler @ 001b579c */
+    name_abi_cxx11_();
+                    /* try { // try from 001b5764 to 001b5767 has its CatchHandler @ 001b5788 */
+    local_1 = FUN_001b6814(asStack_48,asStack_28);
+                    /* try { // try from 001b5774 to 001b5777 has its CatchHandler @ 001b579c */
+    __cxx11::string::~string(asStack_28);
+                    /* try { // try from 001b577c to 001b577f has its CatchHandler @ 001b57b8 */
+    __cxx11::string::~string(asStack_48);
+  }
+  return local_1;
+}
+

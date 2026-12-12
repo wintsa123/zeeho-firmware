@@ -1,0 +1,44 @@
+// rea decompile_all
+// name: AudioAMRD_UTIL_interpol
+// address: 0x10f9d0
+// body: available
+// range: 0x10f9d0-0x10fa63 inclusive
+// range: 0x10fa68-0x10fa7b inclusive
+// non_contiguous: true
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 65b847eb5a7a6a2a6fdabf1f8fdd977ccedd250790d5b645affe0317e830b321
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+ulong AudioAMRD_UTIL_interpol(long param_1,long param_2,short param_3,short param_4,short param_5)
+
+{
+  long lVar1;
+  uint uVar2;
+  int iVar3;
+  short *psVar4;
+  int iVar5;
+  
+  iVar3 = (param_4 + -1) - (int)param_3;
+  if (param_5 * 2 < 1) {
+    return 0;
+  }
+  psVar4 = (short *)(param_1 + (long)param_5 * -2);
+  iVar5 = 0;
+  do {
+    psVar4 = psVar4 + 1;
+    lVar1 = (long)iVar3;
+    iVar3 = (int)(short)(param_4 + (short)iVar3);
+    iVar5 = iVar5 + (int)*(short *)(param_2 + lVar1 * 2) * (int)*psVar4;
+  } while ((short *)(param_1 + (long)param_5 * -2 + 2 + (ulong)(param_5 * 2 - 1) * 2) != psVar4);
+  if (iVar5 + 0x20001fffU < 0x3fffbfff) {
+    return (long)((ulong)(iVar5 + 0x2000) << 0x22) >> 0x30;
+  }
+  uVar2 = 0xffff8000;
+  if (0x1fffa000 < iVar5) {
+    uVar2 = 0x7fff;
+  }
+  return (ulong)uVar2;
+}
+

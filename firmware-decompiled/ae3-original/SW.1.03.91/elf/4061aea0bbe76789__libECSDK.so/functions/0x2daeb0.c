@@ -1,0 +1,198 @@
+// rea decompile_all
+// name: nlohmann::detail::json_sax_dom_parser<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::number_float
+// address: 0x2daeb0
+// body: available
+// range: 0x2daeb0-0x2db193 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: e743213d899c523b4eeacccb9458f1de4a14dc928897a62950a738735bb4da9e
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; A terminal call in this function targets a callee that Ghidra's Non-Returning Functions - Discovered analyzer inferred cannot return, so Ghidra excluded that call's fall-through from the analyzed body and from the pseudocode and facts derived from it. If the callee returns, code reachable only through that fall-through is missing from this result. To compare, analyze a fresh import with REA_GHIDRA_DISABLED_ANALYZERS='Non-Returning Functions - Discovered'.; Ghidra Listing reports a terminal call at 0x2db158 to 0x1e9790 <EXTERNAL>::__assert_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.; Ghidra Listing reports a terminal call at 0x2db188 to 0x1e9790 <EXTERNAL>::__assert_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.; Ghidra Listing reports a terminal call at 0x2db190 to 0x1ea200 std::__throw_bad_alloc (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. Ghidra's Non-Returning Functions - Discovered analyzer bookmarked this callee as a non-returning function it found; the flag is an analysis inference, not an independent verification that the callee cannot return.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+/* nlohmann::detail::json_sax_dom_parser<nlohmann::basic_json<std::map, std::vector,
+   std::__cxx11::string, bool, long, unsigned long, double, std::allocator,
+   nlohmann::adl_serializer> >::number_float(double, std::__cxx11::string const&) */
+
+undefined8
+nlohmann::detail::
+json_sax_dom_parser<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>
+::number_float(double param_1,string *param_2)
+
+{
+  char cVar1;
+  double dVar2;
+  ulong uVar3;
+  basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+  *pbVar4;
+  ulong uVar5;
+  char *pcVar6;
+  basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+  *pbVar7;
+  vector<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>,std::allocator<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>>
+  *this;
+  long lVar8;
+  basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+  *pbVar9;
+  basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+  *pbVar10;
+  basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+  *pbVar11;
+  basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+  *this_00;
+  basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+  local_10 [8];
+  double local_8;
+  
+  local_8 = param_1;
+  if (*(long *)(param_2 + 0x10) == *(long *)(param_2 + 0x18)) {
+    local_10[0] = (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                   )0x7;
+    basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+    ::operator=(*(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                  **)(param_2 + 8),local_10);
+    basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+    ::~basic_json(local_10);
+    return 1;
+  }
+  pcVar6 = *(char **)(*(long *)(param_2 + 0x18) + -8);
+  cVar1 = *pcVar6;
+  if (cVar1 == '\x02') {
+    this = *(vector<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>,std::allocator<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>>
+             **)(pcVar6 + 8);
+    pbVar7 = *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+               **)(this + 8);
+    if (pbVar7 != *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                    **)(this + 0x10)) {
+      if (pbVar7 != (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                     *)0x0) {
+        *pbVar7 = (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                   )0x7;
+        *(double *)(pbVar7 + 8) = param_1;
+      }
+      *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+        **)(this + 8) = pbVar7 + 0x10;
+      return 1;
+    }
+    uVar3 = std::
+            vector<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>,std::allocator<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>>
+            ::_M_check_len(this,1,"vector::_M_realloc_insert");
+    pbVar11 = *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                **)this;
+    lVar8 = (long)pbVar7 - (long)pbVar11;
+    if (uVar3 == 0) {
+      pbVar10 = (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                 *)0x10;
+      pbVar4 = (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                *)0x0;
+      uVar3 = 0;
+    }
+    else {
+      if (0xfffffffffffffff < uVar3) {
+                    /* WARNING: Subroutine does not return */
+        std::__throw_bad_alloc();
+      }
+      uVar3 = uVar3 << 4;
+      pbVar4 = operator_new(uVar3);
+      pbVar11 = *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                  **)this;
+      pbVar10 = pbVar4 + 0x10;
+    }
+    if (pbVar4 + lVar8 !=
+        (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+         *)0x0) {
+      pbVar4[lVar8] =
+           (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+            )0x7;
+      *(double *)(pbVar4 + lVar8 + 8) = param_1;
+    }
+    if (pbVar7 != pbVar11) {
+      pbVar10 = pbVar11;
+      pbVar9 = pbVar4;
+      do {
+        if (pbVar9 != (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                       *)0x0) {
+          basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+          ::basic_json(pbVar9,(basic_json *)pbVar10);
+        }
+        pbVar10 = pbVar10 + 0x10;
+        pbVar9 = pbVar9 + 0x10;
+      } while (pbVar7 != pbVar10);
+      pbVar10 = pbVar4 + ((long)pbVar7 - (long)(pbVar11 + 0x10) & 0xfffffffffffffff0U) + 0x20;
+    }
+    pbVar11 = *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                **)(this + 8);
+    if (pbVar7 != pbVar11) {
+      pbVar9 = pbVar7;
+      this_00 = pbVar10;
+      do {
+        if (this_00 !=
+            (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+             *)0x0) {
+          basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+          ::basic_json(this_00,(basic_json *)pbVar9);
+        }
+        pbVar9 = pbVar9 + 0x10;
+        this_00 = this_00 + 0x10;
+      } while (pbVar11 != pbVar9);
+      uVar5 = (long)pbVar11 - (long)(pbVar7 + 0x10);
+      pbVar11 = *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                  **)(this + 8);
+      pbVar10 = pbVar10 + (uVar5 & 0xfffffffffffffff0) + 0x10;
+    }
+    pbVar7 = *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+               **)this;
+    if (pbVar11 != pbVar7) {
+      do {
+        pbVar9 = pbVar7 + 0x10;
+        basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+        ::~basic_json(pbVar7);
+        pbVar7 = pbVar9;
+      } while (pbVar11 != pbVar9);
+      pbVar7 = *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                 **)this;
+    }
+    if (pbVar7 != (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                   *)0x0) {
+      operator_delete(pbVar7);
+    }
+    *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+      **)this = pbVar4;
+    *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+      **)(this + 8) = pbVar10;
+    *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+      **)(this + 0x10) = pbVar4 + uVar3;
+  }
+  else {
+    if (cVar1 != '\x01') {
+                    /* WARNING: Subroutine does not return */
+      __assert_fail("ref_stack.back()->is_array() or ref_stack.back()->is_object()",
+                    "./src/include/nlohmann/json.hpp",0xe19,
+                    "BasicJsonType* nlohmann::detail::json_sax_dom_parser<BasicJsonType>::handle_value(Value&&) [with Value = double&; BasicJsonType = nlohmann::basic_json<>]"
+                   );
+    }
+    pbVar7 = *(basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+               **)(param_2 + 0x28);
+    if (pbVar7 == (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                   *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      __assert_fail("object_element","./src/include/nlohmann/json.hpp",0xe21,
+                    "BasicJsonType* nlohmann::detail::json_sax_dom_parser<BasicJsonType>::handle_value(Value&&) [with Value = double&; BasicJsonType = nlohmann::basic_json<>]"
+                   );
+    }
+    local_10[0] = (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+                   )0x7;
+    FUN_002d2db0(7,&local_8);
+    local_10[0] = *pbVar7;
+    *pbVar7 = (basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+               )0x7;
+    dVar2 = *(double *)(pbVar7 + 8);
+    *(double *)(pbVar7 + 8) = local_8;
+    local_8 = dVar2;
+    FUN_002d2db0(7);
+    basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>
+    ::~basic_json(local_10);
+  }
+  return 1;
+}
+

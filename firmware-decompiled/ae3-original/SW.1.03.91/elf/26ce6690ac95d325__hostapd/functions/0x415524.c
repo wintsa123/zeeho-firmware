@@ -1,0 +1,68 @@
+// rea decompile_all
+// name: FUN_00415524
+// address: 0x415524
+// body: available
+// range: 0x415524-0x4156bf inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: db07ca75c5245fef133f1932fa6e3a3f8f3f36ed553c6fc9c46cbbacfde0aecb
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0x4156bc to 0x425ee4 FUN_00425ee4 (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_00415524(long param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  void *pvVar3;
+  char *pcVar4;
+  long lVar5;
+  long lVar6;
+  size_t __size;
+  
+  lVar5 = *(long *)(param_1 + 0x990);
+  if (*(byte *)(lVar5 + 0x128) < 3) {
+    cVar1 = *(byte *)(lVar5 + 0x128) + 1;
+  }
+  else {
+    cVar1 = 0 < *(int *)(*(long *)(param_1 + 0x10) + 0x1f0);
+  }
+  *(char *)(lVar5 + 0x128) = cVar1;
+  FUN_00427ff0(2,"IEEE 802.1X: New default WEP key index %d",*(undefined1 *)(lVar5 + 0x128));
+  if (*(long *)(*(long *)(param_1 + 0x10) + 0x1e8) != 0) {
+    lVar6 = *(long *)(param_1 + 0x990);
+    free(*(void **)(lVar6 + 0x120));
+    __size = *(size_t *)(*(long *)(param_1 + 0x10) + 0x1e8);
+    pvVar3 = malloc(__size);
+    *(void **)(lVar6 + 0x120) = pvVar3;
+    if ((pvVar3 == (void *)0x0) || (iVar2 = FUN_0045c8ac(pvVar3,__size), iVar2 != 0)) {
+      FUN_00427ff0(3,"Could not generate random WEP key");
+      free(*(void **)(lVar6 + 0x120));
+      *(undefined8 *)(lVar6 + 0x120) = 0;
+      pcVar4 = "failed to generate a new broadcast key";
+      goto LAB_004155c8;
+    }
+    FUN_004280bc(2,"IEEE 802.1X: New default WEP key",*(undefined8 *)(lVar6 + 0x120),
+                 *(undefined8 *)(*(long *)(param_1 + 0x10) + 0x1e8));
+  }
+  iVar2 = FUN_00414520(*(long *)(param_1 + 0x10),param_1,1,&DAT_0046fc45,
+                       *(undefined1 *)(lVar5 + 0x128),1,0,0,*(undefined8 *)(lVar5 + 0x120),
+                       *(undefined8 *)(*(long *)(param_1 + 0x10) + 0x1e8));
+  if (iVar2 == 0) {
+    FUN_00418634(param_1,&LAB_00414d60,0);
+    iVar2 = *(int *)(*(long *)(param_1 + 0x10) + 500);
+    if (iVar2 < 1) {
+      return;
+    }
+    FUN_00425ee4(iVar2,0,FUN_00415524,param_1,0);
+    return;
+  }
+  pcVar4 = "failed to configure a new broadcast key";
+LAB_004155c8:
+  FUN_00428a48(param_1,0,2,4,pcVar4);
+  free(*(void **)(lVar5 + 0x120));
+  *(undefined8 *)(lVar5 + 0x120) = 0;
+  return;
+}
+
