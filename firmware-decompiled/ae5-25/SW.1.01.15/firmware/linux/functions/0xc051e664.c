@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 import_single_range、blk_rq_map_user_iov 的调用。
+// 功能：功能未能确认；块设备的映射路径（blk_rq_map_user），调用 import_single_range、blk_rq_map_user_iov。
 // 名称：blk_rq_map_user
 // 地址：0xc051e664
 // 组件：Linux

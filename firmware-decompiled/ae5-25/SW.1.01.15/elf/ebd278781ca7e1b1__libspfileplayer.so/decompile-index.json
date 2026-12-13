@@ -858,7 +858,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Open",
       "relative_path": "functions/0x18cf8.c",
       "sha256": "2122c966177053ef1c4c7946304d33108c6d166463d5629920e2031e294578be",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018cfe）"
     },
     {
       "address": "0x18d00",
@@ -868,7 +870,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Play",
       "relative_path": "functions/0x18d00.c",
       "sha256": "cfad6704bcc240d9dd563252b5f549a9f123d00fdd411b04c46cb13704e60d42",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d06）"
     },
     {
       "address": "0x18d08",
@@ -878,7 +882,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Stop",
       "relative_path": "functions/0x18d08.c",
       "sha256": "7e0e8a987a023683462e8c13398ec16551e1699a07a077dd3080972fb27e067b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d0e）"
     },
     {
       "address": "0x18d10",
@@ -888,7 +894,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Pause",
       "relative_path": "functions/0x18d10.c",
       "sha256": "b2dc41c8fe4911ef7e550003244a5fdd7b84ae4474020ff199853112a6867ca0",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d16）"
     },
     {
       "address": "0x18d18",
@@ -898,7 +906,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FastForward",
       "relative_path": "functions/0x18d18.c",
       "sha256": "6ee02faeb89c0aa3b7a752d7980d465b46aeb030fe1434320935a5325e6be813",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d1e）"
     },
     {
       "address": "0x18d20",
@@ -908,7 +918,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FastBackward",
       "relative_path": "functions/0x18d20.c",
       "sha256": "af6a66db78c023eeef72e894e2f144623d5da7a5d95350578574caaef9caaad1",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d26）"
     },
     {
       "address": "0x18d28",
@@ -918,7 +930,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SlowForward",
       "relative_path": "functions/0x18d28.c",
       "sha256": "04d465a2fc1bec28fac2fd3405169d812b11f131109155020d41ab1091f0fc3f",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d2e）"
     },
     {
       "address": "0x18d30",
@@ -928,7 +942,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SlowBackward",
       "relative_path": "functions/0x18d30.c",
       "sha256": "81c367eea86d6c46799f44f76378b4f336e87eab16707776b177c76569ca2bc3",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d36）"
     },
     {
       "address": "0x18d38",
@@ -938,7 +954,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Close",
       "relative_path": "functions/0x18d38.c",
       "sha256": "11e015bb24f802b7dd93b439620368cf28e00b93e9ce4cd7082085f3fba81dcf",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d3e）"
     },
     {
       "address": "0x18d40",
@@ -948,7 +966,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_WaitPEAVDIdle",
       "relative_path": "functions/0x18d40.c",
       "sha256": "c11340aa19b0ed8a4d1ba2003e51728e95ef7e9c0da59114f1a7e884c3ca1608",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d46）"
     },
     {
       "address": "0x18d48",
@@ -958,7 +978,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_WaitPEIdleStop",
       "relative_path": "functions/0x18d48.c",
       "sha256": "33deaa19ff2f269ef80937d5903be811e2e4fe638edd5d29d039cdeb9149bc16",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d4e）"
     },
     {
       "address": "0x18d50",
@@ -968,7 +990,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_PreparePEOpenReady",
       "relative_path": "functions/0x18d50.c",
       "sha256": "42f9245a77bd2ed70d3f7602b9a48d62e6b9dd0330c42619a3e89ff6ecd070bb",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d56）"
     },
     {
       "address": "0x18d58",
@@ -978,7 +1002,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_WaitAVDReady",
       "relative_path": "functions/0x18d58.c",
       "sha256": "6be4f578ac9bf043fe61eac49a1fb16bcf9bbd88cab870cac2723ff45a213527",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d5e）"
     },
     {
       "address": "0x18d60",
@@ -988,7 +1014,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SetMpgAudioOnly",
       "relative_path": "functions/0x18d60.c",
       "sha256": "9d3021ffb5aefd623ccacf096d02e43a81705ba1371bbe9c5dfd37d1a009423f",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d66）"
     },
     {
       "address": "0x18d68",
@@ -998,7 +1026,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Set1SegMediaMode",
       "relative_path": "functions/0x18d68.c",
       "sha256": "38de826fcd0b52bdabeb0f6ec426c962767305e5e4639398a1426f4ce551ee5c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d6e）"
     },
     {
       "address": "0x18d70",
@@ -1008,7 +1038,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_AudEnableWaitI",
       "relative_path": "functions/0x18d70.c",
       "sha256": "8171df4832f95542425b5f46f5ce368dbaeeee3062dd302ca562b4e2cdf9694e",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d76）"
     },
     {
       "address": "0x18d78",
@@ -1018,7 +1050,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Enable1stVideo",
       "relative_path": "functions/0x18d78.c",
       "sha256": "b461135ee2a8cac0abcc97a28a0abd5758e22f0537dca7490859633d826f876a",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d7e）"
     },
     {
       "address": "0x18d80",
@@ -1028,7 +1062,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SetOutputMode",
       "relative_path": "functions/0x18d80.c",
       "sha256": "622c4ba4f110983407683654d2c22a83267185c727c91f561810edce40499d44",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d86）"
     },
     {
       "address": "0x18d88",
@@ -1038,7 +1074,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SetIsSounDataExist",
       "relative_path": "functions/0x18d88.c",
       "sha256": "7f5ec5af2d9403b7a03b01b14947c16bfc99129268fdf07ec2da40d02d1a1b6b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d8e）"
     },
     {
       "address": "0x18d90",
@@ -1048,7 +1086,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_NoMorePlaybackObject",
       "relative_path": "functions/0x18d90.c",
       "sha256": "fb5be7db264b1cd581dfd648e6dfb227657760b65d99c5dc0fb8f655953db8a8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d96）"
     },
     {
       "address": "0x18d98",
@@ -1058,7 +1098,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_NonSeamlessPlaybackObject",
       "relative_path": "functions/0x18d98.c",
       "sha256": "a3139565629497fd26c0edee13465e881f6827b7b8e1e301b8b0e53e79d5b4e0",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018d9e）"
     },
     {
       "address": "0x18da0",
@@ -1068,7 +1110,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetState",
       "relative_path": "functions/0x18da0.c",
       "sha256": "f128875cb7e959bdc760f1039306094b0728aa980fb33022e307c925704f2bee",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018da6）"
     },
     {
       "address": "0x18da8",
@@ -1078,7 +1122,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetTrickModeFactor",
       "relative_path": "functions/0x18da8.c",
       "sha256": "096521c8607fec32171e52b040e4ab5750669c91d02dcc53265d0a62ec7c3b40",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018dae）"
     },
     {
       "address": "0x18db0",
@@ -1088,7 +1134,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_PlaybackTime",
       "relative_path": "functions/0x18db0.c",
       "sha256": "59a2924e5b771f4363bc4c94433c4706be505d51f13207ecdeda935394190f8b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018db8）"
     },
     {
       "address": "0x18dba",
@@ -1098,7 +1146,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetHighPrecisionElapsedTime",
       "relative_path": "functions/0x18dba.c",
       "sha256": "9b8487c4aab81cb27ab47c2fa41521d61941f32b3e5b6eb87ef8923cbc040737",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018dc2）"
     },
     {
       "address": "0x18dc4",
@@ -1108,7 +1158,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_ClearFrameBuffer",
       "relative_path": "functions/0x18dc4.c",
       "sha256": "4d98580abf80d9e571469f1f6dd1f94f2a298317172b30292b0202b62a4c38d1",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018dcc）"
     },
     {
       "address": "0x18dce",
@@ -1118,7 +1170,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetTotalAudioChannel",
       "relative_path": "functions/0x18dce.c",
       "sha256": "5b4400f76dedfa7ad1b7033e281626af02d99bd4c5e9a1c00acc47c7d6a24342",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018dd6）"
     },
     {
       "address": "0x18dd8",
@@ -1128,7 +1182,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetCurAudioChannel",
       "relative_path": "functions/0x18dd8.c",
       "sha256": "c231618249f28c636d9697d6c9799025b0b25e329d01d12c5b49ae46a2919268",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018de0）"
     },
     {
       "address": "0x18de2",
@@ -1138,7 +1194,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SetAudioChannel",
       "relative_path": "functions/0x18de2.c",
       "sha256": "e8006c96c89433c403a2976784febbec85ad03b8137a9ba97107f2ceeb0b9c8e",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018dea）"
     },
     {
       "address": "0x18dec",
@@ -1148,7 +1206,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Set_PrimarySTCPE",
       "relative_path": "functions/0x18dec.c",
       "sha256": "5b087f7cf0cefe0630c0609b65cb98b30be8959306a3eb0702dc5518753c35fd",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018df4）"
     },
     {
       "address": "0x18df6",
@@ -1158,7 +1218,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Set_SecondarySTCPE",
       "relative_path": "functions/0x18df6.c",
       "sha256": "8440ccb27f5f16315c4dd972e8f5b91f3ff8efeae380d08784776694682b3be8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018dfe）"
     },
     {
       "address": "0x18e00",
@@ -1168,7 +1230,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_CurPrimaryPESTC",
       "relative_path": "functions/0x18e00.c",
       "sha256": "2b9d52aec0f3fed05090f43017919e866508f70f0b75fef31ab07192828c3f40",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e08）"
     },
     {
       "address": "0x18e0a",
@@ -1178,7 +1242,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_CurPrimaryPESTCNonBlock",
       "relative_path": "functions/0x18e0a.c",
       "sha256": "342147a34fe81d1015f6628abe3fa44021f63800b59b8c2849791f3bcbee0052",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e12）"
     },
     {
       "address": "0x18e14",
@@ -1188,7 +1254,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_PlayBackBitrate",
       "relative_path": "functions/0x18e14.c",
       "sha256": "76b932a4e4f4df5d8380bc9860614296a216cac60990063fd943629424c61849",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e1c）"
     },
     {
       "address": "0x18e1e",
@@ -1198,7 +1266,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetCurTimeInfo",
       "relative_path": "functions/0x18e1e.c",
       "sha256": "a82350dde4226aec2fa8d40d7e7f1ec9e9b5a12a1c874e2a5c54409d27f517ad",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e26）"
     },
     {
       "address": "0x18e28",
@@ -1208,7 +1278,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SetVideoSrcToDisplay",
       "relative_path": "functions/0x18e28.c",
       "sha256": "847f2472dd2f185fd8ad8008245a5e83c7410307fd205d10b5c7820c519acb30",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e30）"
     },
     {
       "address": "0x18e32",
@@ -1218,7 +1290,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetTrickPlayFlag",
       "relative_path": "functions/0x18e32.c",
       "sha256": "e3401376cf85467c6db4f1e4bb0769e1df5351b38ccc8fa8da676bf000ad8995",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e3a）"
     },
     {
       "address": "0x18e3c",
@@ -1228,7 +1302,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_Set2xFastMute",
       "relative_path": "functions/0x18e3c.c",
       "sha256": "50f1a0853ff44a88ffb2fca1141ec5f286c72ba80ba555c220ff1c3e51379acf",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e44）"
     },
     {
       "address": "0x18e46",
@@ -1238,7 +1314,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileTotalTime",
       "relative_path": "functions/0x18e46.c",
       "sha256": "f3b592eeeac25bc04b42a3825ef07c879d779d5d3d8425c931c976d79bc1995b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e4e）"
     },
     {
       "address": "0x18e50",
@@ -1248,7 +1326,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileVideoAttribute",
       "relative_path": "functions/0x18e50.c",
       "sha256": "4dd1f943fcc23d19d29d7143ca13daf865e9323939d9fe94839d09cc124a4795",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e58）"
     },
     {
       "address": "0x18e5a",
@@ -1258,7 +1338,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenFile",
       "relative_path": "functions/0x18e5a.c",
       "sha256": "b31d6253a36d6979b64fd5ad44bf9312320841f41d9abd4e4ffa742e3e30671f",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e62）"
     },
     {
       "address": "0x18e64",
@@ -1268,7 +1350,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseFile",
       "relative_path": "functions/0x18e64.c",
       "sha256": "f812f41ab60a619e6814ac51851c108bd9264c1b80ad88fb30b79aff08aee9c4",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e6c）"
     },
     {
       "address": "0x18e6e",
@@ -1278,7 +1362,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenRomImage",
       "relative_path": "functions/0x18e6e.c",
       "sha256": "81238c77676859ce884e8b6023c5d88d9df77b4d2d7d04591d5a222a1e8cdefc",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e76）"
     },
     {
       "address": "0x18e78",
@@ -1288,7 +1374,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseRomImage",
       "relative_path": "functions/0x18e78.c",
       "sha256": "923de299b1d36dcf4f42edcc42c7f80d76279ccd7da3fbb3af27eb3eec386e9c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e80）"
     },
     {
       "address": "0x18e82",
@@ -1298,7 +1386,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_MP3_GetID3Info",
       "relative_path": "functions/0x18e82.c",
       "sha256": "305f39ec91547fb8ec9e2e3ad192f9519bd95b5fc0d5e1faca9550fdc329b583",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e8a）"
     },
     {
       "address": "0x18e8c",
@@ -1308,7 +1398,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_MP3_GetID3Pic",
       "relative_path": "functions/0x18e8c.c",
       "sha256": "16f5bd8ad1550dd4198ebc25ca129d97876bcfde36b32fe0d9432bbbb5a05554",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018e9c）"
     },
     {
       "address": "0x18e9e",
@@ -1318,7 +1410,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_MP3_GetLyricInfo",
       "relative_path": "functions/0x18e9e.c",
       "sha256": "f89597fa9a363172d2abaf2cfce7a43d2dc0c9294a06584c55f8f036f331ff12",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018ea6）"
     },
     {
       "address": "0x18ea8",
@@ -1328,7 +1422,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ChangeAudioStream",
       "relative_path": "functions/0x18ea8.c",
       "sha256": "b2f254afdcbe6fcb4129fa5046ae122ffaac579b52908f7e62dd677d4a95e2fc",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018eb0）"
     },
     {
       "address": "0x18eb2",
@@ -1338,7 +1434,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ChangeSupicStream",
       "relative_path": "functions/0x18eb2.c",
       "sha256": "e3d5d7af30353a2371510520ba50ac4f5420cc178f6152e021c64bb50bb4d626",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018eba）"
     },
     {
       "address": "0x18ebc",
@@ -1348,7 +1446,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SupportPreStop",
       "relative_path": "functions/0x18ebc.c",
       "sha256": "63229593faa576fddf821249ddec141f8cb27809b929feca1eb0e7b1177c7503",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018ec4）"
     },
     {
       "address": "0x18ec6",
@@ -1358,7 +1458,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetRepeatABState",
       "relative_path": "functions/0x18ec6.c",
       "sha256": "60a7d91bbc8583acd9fe1898f7bd82d4dc9a6e0569c5b4457354594c678f221d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018ece）"
     },
     {
       "address": "0x18ed0",
@@ -1368,7 +1470,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ResetRepeatABState",
       "relative_path": "functions/0x18ed0.c",
       "sha256": "359f003bf38ebc004121648768dacc1baf3f7fab9ec7548d7f805623c5cc2652",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018ed8）"
     },
     {
       "address": "0x18eda",
@@ -1378,7 +1482,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetTotalAudioNum",
       "relative_path": "functions/0x18eda.c",
       "sha256": "a948caa44da1f4390f8eaa37bb9c31007baf61185ada8c476b039abc64da8b9a",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018ee2）"
     },
     {
       "address": "0x18ee4",
@@ -1388,7 +1494,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetCurrentAudioNum",
       "relative_path": "functions/0x18ee4.c",
       "sha256": "4069abfc5f054cfd9024399699a98268bbcfdbad8a6be05e6a0d04939c4467ec",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018eec）"
     },
     {
       "address": "0x18eee",
@@ -1398,7 +1506,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetTotalSupicNum",
       "relative_path": "functions/0x18eee.c",
       "sha256": "1960292601162b010787e8a68358b5b1805e7fb56ee58ae77d480b203fd7bdfc",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018ef6）"
     },
     {
       "address": "0x18ef8",
@@ -1408,7 +1518,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetCurrentSupicNum",
       "relative_path": "functions/0x18ef8.c",
       "sha256": "bb77c97fc184ca58b201c4ca47f8bd65e975b4a0be29c91f8e45717c91fc663d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f00）"
     },
     {
       "address": "0x18f02",
@@ -1418,7 +1530,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileSubtitleAttribute",
       "relative_path": "functions/0x18f02.c",
       "sha256": "226761ec5a5bd47a426fdd5e51668b4fd6641e6b2b7536c147919117e9e3e837",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f12）"
     },
     {
       "address": "0x18f14",
@@ -1428,7 +1542,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileAudioAttribute",
       "relative_path": "functions/0x18f14.c",
       "sha256": "66d7419bf27e32e0832687fa63a34fab2cbf3218bd30a553eefe84e4aab18973",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f24）"
     },
     {
       "address": "0x18f26",
@@ -1438,7 +1554,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileAVCodecID",
       "relative_path": "functions/0x18f26.c",
       "sha256": "2aba1d3223e1107e6564bfc717cca9f8542dc8779bd4a577173b3c030784003d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f2e）"
     },
     {
       "address": "0x18f30",
@@ -1448,7 +1566,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileTypeID",
       "relative_path": "functions/0x18f30.c",
       "sha256": "7beb187ba2d80b869094343c9198cefe85c9371f2876d2881ae83545b99256c7",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f38）"
     },
     {
       "address": "0x18f3a",
@@ -1458,7 +1578,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSupic_OnOff",
       "relative_path": "functions/0x18f3a.c",
       "sha256": "4cafce1d571db7b9dbde296ee4bbb64def3d01a82ab1c1994033a8644dd25308",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f42）"
     },
     {
       "address": "0x18f44",
@@ -1468,7 +1590,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetSupic_OnOff",
       "relative_path": "functions/0x18f44.c",
       "sha256": "6b3b50505c9c79e50b73e8c7dac72890082b1c019abbd71b7c345d67ce37a9e5",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f4c）"
     },
     {
       "address": "0x18f4e",
@@ -1478,7 +1602,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenMetaDataFile",
       "relative_path": "functions/0x18f4e.c",
       "sha256": "04cfc3785ffa55055595a03c8f5f2d9e87faba87c4f5acb12ae4d7ffc60195f4",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f56）"
     },
     {
       "address": "0x18f58",
@@ -1488,7 +1614,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseMetaDataFile",
       "relative_path": "functions/0x18f58.c",
       "sha256": "516414a3249511241d08f12b65bb2add1cffbc3b470a823c319f77023da3119d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f60）"
     },
     {
       "address": "0x18f62",
@@ -1498,7 +1626,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetResumeSaveAnchor",
       "relative_path": "functions/0x18f62.c",
       "sha256": "9144a5c64fd2aada9e923f1fc103cba0f39cb113e23552dd15ec6a532c5228cb",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f72）"
     },
     {
       "address": "0x18f74",
@@ -1508,7 +1638,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenSubPathFile",
       "relative_path": "functions/0x18f74.c",
       "sha256": "bbe021a94397ece465a0b8521570dd848ac8aa6fafe4394ab2ff9e1cee2ae5b3",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f7c）"
     },
     {
       "address": "0x18f7e",
@@ -1518,7 +1650,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseSubPathFile",
       "relative_path": "functions/0x18f7e.c",
       "sha256": "9b2b598afba1ae2574d876ccf79e5623f0d3d47e9690fa482f89907e4bd57b1b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f86）"
     },
     {
       "address": "0x18f88",
@@ -1528,7 +1662,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubtitleData",
       "relative_path": "functions/0x18f88.c",
       "sha256": "e26a2e8631fdddbc27888b630b3e7f8162ec0bafcaa74ffcecb98c7ebdd91a02",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f90）"
     },
     {
       "address": "0x18f92",
@@ -1538,7 +1674,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSD_FontSize",
       "relative_path": "functions/0x18f92.c",
       "sha256": "a195ce242f416e4c3e979041fa573da1839dfd003265044dca19abc73156ed15",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018f9a）"
     },
     {
       "address": "0x18f9c",
@@ -1548,7 +1686,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSD_FontColor",
       "relative_path": "functions/0x18f9c.c",
       "sha256": "698f3e0cdc3f2963f02d3704a6340b3e096a930da39a96fc48a9ffc64fc8d4a3",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018fa4）"
     },
     {
       "address": "0x18fa6",
@@ -1558,7 +1698,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSD_PosY",
       "relative_path": "functions/0x18fa6.c",
       "sha256": "84f00d7833c4916590d93731bbc5d6c2b1d2041275a45ac8d21f8aad76e8fe0c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018fae）"
     },
     {
       "address": "0x18fb0",
@@ -1568,7 +1710,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSD_CodePage",
       "relative_path": "functions/0x18fb0.c",
       "sha256": "42ceaaa9cb9317ddfa971b3f4f9b269552d042aa372f810a60c6c7651ff5c27b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018fb8）"
     },
     {
       "address": "0x18fba",
@@ -1578,7 +1722,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTTimeShift",
       "relative_path": "functions/0x18fba.c",
       "sha256": "e8a9b1a965110f4f6496673f018d19ed2e479d6206dc23b15b1830ed8e40cf08",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018fc2）"
     },
     {
       "address": "0x18fc4",
@@ -1588,7 +1734,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubPreference",
       "relative_path": "functions/0x18fc4.c",
       "sha256": "949bb535dcd76c12dd293777c4e083ea8670abba3202144b6a71d091fc581de2",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018fcc）"
     },
     {
       "address": "0x18fce",
@@ -1598,7 +1746,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSDLineSpacing",
       "relative_path": "functions/0x18fce.c",
       "sha256": "f09ed250d9a61d782f3b5ddaecd2521ca3db5ce583f161f97952a146797fcf44",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018fd6）"
     },
     {
       "address": "0x18fd8",
@@ -1608,7 +1758,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSDCharSpacing",
       "relative_path": "functions/0x18fd8.c",
       "sha256": "3d30b46d94d9f07aacf616d557767af97cd490594569f5b76d7ea302d56b98a9",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018fe0）"
     },
     {
       "address": "0x18fe2",
@@ -1619,7 +1771,9 @@
       "relative_path": "functions/0x18fe2.c",
       "sha256": "fe298f076726b98af1fc2acdcb62808e00e0e0572e80e6620f331d14b2c4a823",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018ff2）"
     },
     {
       "address": "0x18ff4",
@@ -1629,7 +1783,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetTSPLFileType",
       "relative_path": "functions/0x18ff4.c",
       "sha256": "ecfbee2a5b64697c9dcca73d8a6eb677f6f0c380addbbdd197e041f0cfea5aca",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018ffc）"
     },
     {
       "address": "0x18ffe",
@@ -1639,7 +1795,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ReachTSPLEOF",
       "relative_path": "functions/0x18ffe.c",
       "sha256": "2ad7113cf2fb067d907b9b6a316c80fe812f54bba636c2faf98d7dd209696fac",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019006）"
     },
     {
       "address": "0x19008",
@@ -1649,7 +1807,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SwitchTSPL2Offline",
       "relative_path": "functions/0x19008.c",
       "sha256": "816133d4b7f623766dbdd74e76b010908ec072f3c34dd872012ebb04340c31f8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019010）"
     },
     {
       "address": "0x19012",
@@ -1659,7 +1819,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_DeliverPsiTable",
       "relative_path": "functions/0x19012.c",
       "sha256": "7e9c1d2f69a4d91fcd344dbf029b4bd959b5812804e19e1b152d7e434ef3310c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001901a）"
     },
     {
       "address": "0x1901c",
@@ -1669,7 +1831,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetTsDescCtrl",
       "relative_path": "functions/0x1901c.c",
       "sha256": "574ee4cb7576711240a08d22eef93e68c137db9234741f7e8f1c1a0515e15650",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019024）"
     },
     {
       "address": "0x19026",
@@ -1679,7 +1843,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_DeliverCIInfo",
       "relative_path": "functions/0x19026.c",
       "sha256": "c6e03143812617dc3137131c55000f81c6ff1b23f39c9388828b6eb271b9b96b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001902e）"
     },
     {
       "address": "0x19030",
@@ -1689,7 +1855,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetTSProgamNumber",
       "relative_path": "functions/0x19030.c",
       "sha256": "842b6f217f6508a3cac8d95425b3c9258b7076bf5c0f4e836c700f98ffbd88fe",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019038）"
     },
     {
       "address": "0x1903a",
@@ -1699,7 +1867,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetTSID",
       "relative_path": "functions/0x1903a.c",
       "sha256": "68d97ebc57a823272e4fba594a2546d01d9e3c8b97133feb056b1408b6c52a46",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019042）"
     },
     {
       "address": "0x19044",
@@ -1709,7 +1879,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ReleaseSection",
       "relative_path": "functions/0x19044.c",
       "sha256": "9004ebcade7be854d293679e1a09890b95afc22bb1a1cc473c81a961d234e363",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001904c）"
     },
     {
       "address": "0x1904e",
@@ -1719,7 +1891,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetAudioChangeRet",
       "relative_path": "functions/0x1904e.c",
       "sha256": "e47462627a16a34d43faff5bc89dd4e832256a7a7b546d303b9ce478093aeb16",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019056）"
     },
     {
       "address": "0x19058",
@@ -1729,7 +1903,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetPlaybackMode",
       "relative_path": "functions/0x19058.c",
       "sha256": "d1f1d26dbf98d950f912da19dab15eaee492cc086a6c3c135beeea6b98451eaf",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019060）"
     },
     {
       "address": "0x19062",
@@ -1739,7 +1915,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetPreloadBuffer",
       "relative_path": "functions/0x19062.c",
       "sha256": "04cb5439e2473d9ed4874301c1c1e90e97bb6f1b2b60a83d34d665d879c97af8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019072）"
     },
     {
       "address": "0x19074",
@@ -1749,7 +1927,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_FreePreloadBuffer",
       "relative_path": "functions/0x19074.c",
       "sha256": "5dd5972588aa05ad4744083da7da74a6f48a5245df611159878fc7f4db4c8f4b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001907c）"
     },
     {
       "address": "0x1907e",
@@ -1759,7 +1939,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetCurOffset",
       "relative_path": "functions/0x1907e.c",
       "sha256": "2a5b164b0d6737886e1aac66b0a3fec82b3f0871b4ad5b4085ecc192a1fa6129",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019086）"
     },
     {
       "address": "0x19088",
@@ -1769,7 +1951,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileSize",
       "relative_path": "functions/0x19088.c",
       "sha256": "8924abf7e5b2085f7b77768d86f81977dac49585d453a3e41c2cbe5bb1849de2",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019090）"
     },
     {
       "address": "0x19092",
@@ -1779,7 +1963,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetFilter",
       "relative_path": "functions/0x19092.c",
       "sha256": "0a094d7f4254833040fbb959d934e7494bb17cee915952d9d86bd25fed3be6c9",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000190a2）"
     },
     {
       "address": "0x190a4",
@@ -1789,7 +1975,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ProgramZap",
       "relative_path": "functions/0x190a4.c",
       "sha256": "665a304fbf6938aa4e0fd23a6d16c26cfa8d35f54821c8a98feaf7e3935de8e7",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000190ac）"
     },
     {
       "address": "0x190ae",
@@ -1799,7 +1987,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetTypeFilterList",
       "relative_path": "functions/0x190ae.c",
       "sha256": "48d3252402774f781ed305a217f8ddf4870237a77ac90e794e0de06a36e41c1b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000190be）"
     },
     {
       "address": "0x190c0",
@@ -1809,7 +1999,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_Playback_Size_Info",
       "relative_path": "functions/0x190c0.c",
       "sha256": "ec2094a9c2085a7039079f17d1a46c131a1f96f7aa6c270f2892bb177641b5f5",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000190d0）"
     },
     {
       "address": "0x190d2",
@@ -1819,7 +2011,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_PlaybackStc",
       "relative_path": "functions/0x190d2.c",
       "sha256": "88c7e0792ddc60821974c83caba0e99e49f0ef06df23484f33c0cc6f4c9167db",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000190da）"
     },
     {
       "address": "0x190dc",
@@ -1829,7 +2023,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Goto",
       "relative_path": "functions/0x190dc.c",
       "sha256": "350d134c9994384d540f7654b7f199a90d533260e594d13e4c7dc842ccf5ed61",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000190e4）"
     },
     {
       "address": "0x190e6",
@@ -1839,7 +2035,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_RepeatAB",
       "relative_path": "functions/0x190e6.c",
       "sha256": "d383fc9996a74f245955787e2235b6bd50ac3bfa5f4903afce3138379efd5a9c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000190ee）"
     },
     {
       "address": "0x190f0",
@@ -1850,7 +2048,9 @@
       "relative_path": "functions/0x190f0.c",
       "sha256": "c646bf3bdc8f232b57427ee3ccc9b317623e0bf279a2fcb73a58538971e9f580",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019100）"
     },
     {
       "address": "0x19102",
@@ -1860,7 +2060,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Set_Playback_Mode",
       "relative_path": "functions/0x19102.c",
       "sha256": "737bc8f7f721ae94b361e4e66a01d8af9e38a84642a6b234b83b21a81b918eb9",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001910a）"
     },
     {
       "address": "0x1910c",
@@ -1870,7 +2072,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetSubTOSD_CodePage",
       "relative_path": "functions/0x1910c.c",
       "sha256": "65a1760a7de8369cdb58b33b29de728379ef52533ffcbd3c1412a59c3a012bf4",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019114）"
     },
     {
       "address": "0x19116",
@@ -1880,7 +2084,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetResumeSaveInfo",
       "relative_path": "functions/0x19116.c",
       "sha256": "4159256e1cb2a76e11e02409627483fe315cdc3bd467d549632d307047459e90",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001911e）"
     },
     {
       "address": "0x19120",
@@ -1890,7 +2096,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::TriggerCallbackFunction",
       "relative_path": "functions/0x19120.c",
       "sha256": "be58ea72d25b7b3e3b8cdcc8e824aa0a8eb2e32b8806b6ec27d8bc81ec8183d8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019128）"
     },
     {
       "address": "0x1912a",
@@ -1900,7 +2108,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::GetServerMsg",
       "relative_path": "functions/0x1912a.c",
       "sha256": "42a2f02e74b74d23ae05f506d602b1a4b8094b83e2e0ee8fbaff533942d355a0",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019132）"
     },
     {
       "address": "0x19134",
@@ -1910,7 +2120,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::SetUnitTestFlowOnOff",
       "relative_path": "functions/0x19134.c",
       "sha256": "b2451460db40ff696e3e2e7bbbefdb68ce887625c92af340218f1b8a9595adf6",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001913c）"
     },
     {
       "address": "0x1913e",
@@ -2135,7 +2347,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenFileStream",
       "relative_path": "functions/0x1962c.c",
       "sha256": "e729b0be0b1f8add89d427b677f8b1c667eb85b59365ed04c9c65cb88cc7925a",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019634）"
     },
     {
       "address": "0x19636",
@@ -2145,7 +2359,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_MP3_GetID3Info_EXT",
       "relative_path": "functions/0x19636.c",
       "sha256": "9c1aace8b5d5eaa5998fec0481a54800e630d4da6018bc0711f499dcc902ac7c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001963e）"
     },
     {
       "address": "0x19640",
@@ -2155,7 +2371,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_Debug",
       "relative_path": "functions/0x19640.c",
       "sha256": "69737bcfcd2871ff458059fabf9be365080482980f46df112bed6a878008b780",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019648）"
     },
     {
       "address": "0x1964a",
@@ -2165,7 +2383,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetTSPLPlaybackInfo",
       "relative_path": "functions/0x1964a.c",
       "sha256": "631ac072bd47e0db7689ccd0f20fe69b89ecffb4b1db796a59007152e98f0318",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001965a）"
     },
     {
       "address": "0x1965c",
@@ -2175,7 +2395,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenSubChan",
       "relative_path": "functions/0x1965c.c",
       "sha256": "bb4a2d74a013ea2901466e7238297b94b516881fd7f6004f39129f407e6f958b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001966c）"
     },
     {
       "address": "0x1966e",
@@ -2185,7 +2407,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseSubChan",
       "relative_path": "functions/0x1966e.c",
       "sha256": "7174a8507884e2a692d9c3a6179822bc505abcec2a5b7b674a285a666c6f3163",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019676）"
     },
     {
       "address": "0x19678",
@@ -2195,7 +2419,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenPSIMonitor",
       "relative_path": "functions/0x19678.c",
       "sha256": "4faeac7af6b3cc81296e1ba7eed9040210b06af47cc18a6bbf0e2285e76b146f",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019680）"
     },
     {
       "address": "0x19682",
@@ -2205,7 +2431,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ClosePSIMonitor",
       "relative_path": "functions/0x19682.c",
       "sha256": "fdc6a405440bd224c124b75739ef0f1fb966476d6d3eee4659718cc711c26a38",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001968a）"
     },
     {
       "address": "0x1968c",
@@ -2215,7 +2443,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenTtxChan",
       "relative_path": "functions/0x1968c.c",
       "sha256": "13b355eb47216e5c7dbd1b925cfd11b00870098a06ef8999d5ffb5fe2f5ec505",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001969c）"
     },
     {
       "address": "0x1969e",
@@ -2225,7 +2455,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseTtxChan",
       "relative_path": "functions/0x1969e.c",
       "sha256": "a99176a31c5d52b90e94777085bcd5d24f73f447c4f0c8bf34131a8f6049f328",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000196a6）"
     },
     {
       "address": "0x196a8",
@@ -2235,7 +2467,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetStrmBufUsage",
       "relative_path": "functions/0x196a8.c",
       "sha256": "e936c76464ed52db5c99780f9382c583e1ece0c2fb9c48d6e2a5d96a8da85f0e",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000196b0）"
     },
     {
       "address": "0x196b2",
@@ -2245,7 +2479,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetLoadingProgress",
       "relative_path": "functions/0x196b2.c",
       "sha256": "d6d76a853c0d6828230c2326a7710ec2a14747b8939360dbb3ef11fb70279b4c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000196ba）"
     },
     {
       "address": "0x196bc",
@@ -2255,7 +2491,9 @@
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ADSwitchOnOff",
       "relative_path": "functions/0x196bc.c",
       "sha256": "3a20c0b1af872b0ba9811e7575c301608dc799cad1f29595263117dd10f880a8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000196c4）"
     },
     {
       "address": "0x196c8",
@@ -2612,7 +2850,9 @@
       "relative_path": "functions/0x1a118.c",
       "sha256": "5118c9090b60a1340f8630ef383ca42b0cf768fd485b62b03e2cb6d3d9f57ddc",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001a18a）"
     },
     {
       "address": "0x1a1b0",
@@ -2623,7 +2863,9 @@
       "relative_path": "functions/0x1a1b0.c",
       "sha256": "3b6e553dfea45c953259a178594b58f3c5e7294b41c69fa10d117aaca3e33725",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001a222）"
     },
     {
       "address": "0x1a248",
@@ -2634,7 +2876,9 @@
       "relative_path": "functions/0x1a248.c",
       "sha256": "822a989f82ae85c9d864e3ffc37b0af6b97c05ade60cd4c310b6df8125d21e95",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001a2ce）"
     },
     {
       "address": "0x1a2f4",
@@ -2645,7 +2889,9 @@
       "relative_path": "functions/0x1a2f4.c",
       "sha256": "db77b99e9657adb68ac9958761021e69aac5ab868b92cd4ab4f50e414d715f49",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001a366）"
     },
     {
       "address": "0x1a38c",
@@ -2656,7 +2902,9 @@
       "relative_path": "functions/0x1a38c.c",
       "sha256": "ac559eb8dca81f5db4d7feab7fe497f5ddbe9fdf2d870e20b6ce3d6fb1205e01",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001a408）"
     },
     {
       "address": "0x1a430",
@@ -2667,7 +2915,9 @@
       "relative_path": "functions/0x1a430.c",
       "sha256": "257b358054614140092f90cb3f6492e24ffb3f7a7abd99ed7fbb292f2d77153c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001a4a4）"
     },
     {
       "address": "0x1a540",

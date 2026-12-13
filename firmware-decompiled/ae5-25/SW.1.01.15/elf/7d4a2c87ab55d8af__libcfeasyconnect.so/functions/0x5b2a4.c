@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::setRenderHint、QColor::QColor 的调用。
+// 功能：绘制 DrawSound 的界面内容，涉及位图。
 // 名称：paint
 // 地址：0x5b2a4
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、MCUCOMModule::mcucom_get_vehicle_info2 的调用。
+// 功能：SystemUpgrade RightOperator 中可见取本地化文本、隐藏控件、显示控件。
 // 名称：RightOperator
 // 地址：0x15f014
 // 组件：libdashclustoractivity.so

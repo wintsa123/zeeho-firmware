@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、clk_prepare_lock 的调用。
+// 功能：功能未能确认；时钟框架的生成输出路径（clk_summary_show），调用 seq_puts、clk_prepare_lock、clk_summary_show_subtree。
 // 名称：clk_summary_show
 // 地址：0xc054e084
 // 组件：Linux

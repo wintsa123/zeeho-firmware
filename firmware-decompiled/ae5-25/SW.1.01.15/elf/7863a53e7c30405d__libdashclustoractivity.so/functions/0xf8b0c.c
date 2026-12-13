@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、getPropertyTireisLearn 的调用。
+// 功能：按当前单位格式化蓝牙胎压，分别处理 bar、psi 和原始数值，按车轮选择显示位置。
 // 名称：refreshBleTirePressure
 // 地址：0xf8b0c
 // 组件：libdashclustoractivity.so

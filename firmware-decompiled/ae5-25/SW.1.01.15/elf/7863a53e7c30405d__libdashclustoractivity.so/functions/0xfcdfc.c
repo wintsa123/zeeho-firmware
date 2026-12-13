@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::start、QMessageLogger::debug 的调用。
+// 功能：功能未能确认；仪表主控件 app_key_left 中可见启动定时器。
 // 名称：app_key_left
 // 地址：0xfcdfc
 // 组件：libdashclustoractivity.so

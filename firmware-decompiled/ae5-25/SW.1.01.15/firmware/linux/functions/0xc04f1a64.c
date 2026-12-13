@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_new_obj 的调用。
+// 功能：功能未能确认；YAFFS的创建路径（yaffs_create_fake_dir），调用 yaffs_new_obj。
 // 名称：yaffs_create_fake_dir
 // 地址：0xc04f1a64
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _clear_bit、blk_mq_run_hw_queue 的调用。
+// 功能：功能未能确认；块设备的通知路径（blk_mq_hctx_notify_dead），调用 _clear_bit、blk_mq_run_hw_queue。
 // 名称：blk_mq_hctx_notify_dead
 // 地址：0xc0522260
 // 组件：Linux

@@ -23,9 +23,11 @@
       "block": ".gnu.version_r",
       "mode": "Thumb",
       "relative_path": "functions/0x151fc.c",
-      "sha256": "d934f052a241a505a35c9374b6b303b3805ffec1afbba1a4d8117cd8b04d0966",
+      "sha256": "3a50f21958e309f23865319442f3894b74c23b650efb8d3571220ceafb34f5a8",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "入口落在非执行节 .gnu.version_r，可能是元数据"
     },
     {
       "address": "0x16110",
@@ -2918,7 +2920,9 @@
       "relative_path": "functions/0x16ffc.c",
       "sha256": "28230ed9460d8ee093f252242883996593cbfee2bdff331b9c69c008496620da",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001700a）"
     },
     {
       "address": "0x17020",
@@ -2938,7 +2942,9 @@
       "relative_path": "functions/0x17060.c",
       "sha256": "c2c3337e0e6bf419cd4704476a196438085d8579a71695b93292f4a41d5ef9fd",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "存在坏指令警告，无显式停止"
     },
     {
       "address": "0x1708c",
@@ -7508,7 +7514,9 @@
       "relative_path": "functions/0x36378.c",
       "sha256": "d44af462376f16072df4b022638903ddc158de5752d779e97121cb8d95ec1e17",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000363a8）"
     },
     {
       "address": "0x365f0",
@@ -7518,7 +7526,9 @@
       "relative_path": "functions/0x365f0.c",
       "sha256": "3f697d0d4a41b5ab3b142a38c5ad334e8ffef21f5d440dfdcc8eece7667aee3d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00036630）"
     },
     {
       "address": "0x368ac",
@@ -7541,7 +7551,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x37ae4",
@@ -7555,7 +7565,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x37f10",
@@ -7569,7 +7579,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3990c",
@@ -7581,7 +7591,9 @@
       "sha256": "d489cfe773058931a7f1204c22eb22a21d85347bfe2955eb881fe01879466260",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "存在坏指令警告，无显式停止"
     },
     {
       "address": "0x3bcca",
@@ -7595,7 +7607,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3e8ca",
@@ -7609,7 +7621,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x40000",
@@ -7643,7 +7655,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x40f5c",
@@ -7657,7 +7669,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x412ea",
@@ -7691,7 +7703,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x41942",
@@ -7705,7 +7717,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x42054",
@@ -7719,7 +7731,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x433e0",
@@ -7742,7 +7754,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x45406",
@@ -7766,7 +7778,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x45608",
@@ -7790,7 +7802,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x468fc",
@@ -7804,7 +7816,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x46a1a",
@@ -7828,7 +7840,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x53116",
@@ -7842,7 +7854,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x53a9e",
@@ -7868,7 +7880,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x79294",
@@ -7894,7 +7906,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x798f6",
@@ -7909,7 +7921,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x0007997a）"
     },
     {
       "address": "0x79faa",
@@ -7935,7 +7948,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x7c29e",
@@ -7949,7 +7962,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x7e314",
@@ -7964,7 +7977,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x0007e354）"
     },
     {
       "address": "0x7edba",
@@ -7990,7 +8004,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x85b72",
@@ -8016,7 +8030,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x85dc4",
@@ -8044,7 +8058,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x000866ca）"
     },
     {
       "address": "0x861c2",
@@ -8060,7 +8075,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x000866ca）"
     },
     {
       "address": "0x863d8",
@@ -8087,7 +8103,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x000866ca）"
     },
     {
       "address": "0x867d6",
@@ -8102,7 +8119,7 @@
       "truncated": true,
       "source": "relaxed",
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x886bc",
@@ -8116,7 +8133,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x8909a",
@@ -8131,7 +8148,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x000890d8）"
     },
     {
       "address": "0x8ad88",
@@ -8157,7 +8175,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x8c2dc",
@@ -8171,7 +8189,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x993ae",
@@ -8195,7 +8213,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x99b20",
@@ -8219,7 +8237,9 @@
       "sha256": "a9877f5add7bc9e44c598f98ab16f97db269cd69d33518ab9b09e2288b8dd47b",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "存在坏指令警告，无显式停止"
     },
     {
       "address": "0x9b782",
@@ -8233,7 +8253,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x9b7a4",
@@ -8283,7 +8303,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xa891e",
@@ -8297,7 +8317,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xa8ab4",
@@ -8311,7 +8331,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xa8d32",
@@ -8325,7 +8345,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xa8d7e",
@@ -8339,7 +8359,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xa8eae",
@@ -8352,7 +8372,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "指令边界重叠（0x000a8f00）"
     },
     {
       "address": "0xa9356",
@@ -8366,7 +8387,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xaaaf2",
@@ -8380,7 +8401,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xaab14",
@@ -8442,7 +8463,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xac806",
@@ -8468,7 +8489,9 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000b0012）"
     },
     {
       "address": "0xc330a",
@@ -8482,7 +8505,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xc40d2",
@@ -8568,7 +8591,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xc88a4",
@@ -8594,7 +8617,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xcb080",
@@ -8608,7 +8631,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xcb120",
@@ -8622,7 +8645,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xcb766",
@@ -8636,7 +8659,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xcd080",
@@ -8896,7 +8919,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xcfe40",
@@ -12222,7 +12245,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0xdc720",
@@ -18185,7 +18208,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x104c4c",
@@ -19795,7 +19818,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x116cee",
@@ -20313,7 +20336,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x11a9c2",

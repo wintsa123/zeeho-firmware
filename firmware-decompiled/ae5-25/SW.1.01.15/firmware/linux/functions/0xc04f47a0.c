@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_find_by_name、yaffs_clone_str 的调用。
+// 功能：功能未能确认；YAFFS的创建路径（yaffs_create_obj），调用 yaffs_find_by_name、yaffs_clone_str、yaffs_new_obj。
 // 名称：yaffs_create_obj
 // 地址：0xc04f47a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：调用 QMetaObject::activate 分发 Qt 信号。
+// 功能：由 ecConnectView::qt_metacall（0x188096）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_00187980
 // 地址：0x187980
 // 组件：libdashclustoractivity.so
@@ -13,15 +13,19 @@ void FUN_00187980(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 选择编号 0，后续由公共路径处理。
     case 0:
       iVar1 = 0;
       break;
+    // 选择编号 1，后续由公共路径处理。
     case 1:
       iVar1 = 1;
       break;
+    // 选择编号 2，后续由公共路径处理。
     case 2:
       iVar1 = 2;
       break;
+    // 选择编号 3，后续由公共路径处理。
     case 3:
       iVar1 = 3;
       break;

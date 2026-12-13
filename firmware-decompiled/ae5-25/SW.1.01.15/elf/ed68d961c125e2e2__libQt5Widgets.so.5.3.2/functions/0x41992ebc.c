@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractButton::pressed、QAbstractButton::released 的调用。
+// 功能：由 QAbstractButton::qt_metacall（0x41992fd4）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_41992ebc
 // 地址：0x41992ebc
 // 组件：libQt5Widgets.so.5.3.2
@@ -35,25 +35,33 @@ switchD_41992eca_default:
     return;
   }
   switch(param_3) {
+  // 分派至 pressed。
   case 0:
     QAbstractButton::pressed(param_1);
     return;
+  // 分派至 released。
   case 1:
     QAbstractButton::released(param_1);
     return;
+  // 结束当前分派，不单独调用方法。
   case 2:
     break;
+  // 结束当前分派，不单独调用方法。
   case 3:
     break;
+  // 分派至 toggled。
   case 4:
     QAbstractButton::toggled(SUB41(param_1,0));
     return;
+  // 从参数表取值并调用 setIconSize。
   case 5:
     QAbstractButton::setIconSize(param_1,(QSize *)param_4[1]);
     return;
+  // 转入共享处理分支 LAB_41992f14。
   case 6:
     pQVar4 = *(QObject **)param_4[1];
     goto LAB_41992f14;
+  // 分派至 setDown。
   case 7:
     pQVar4 = (QObject *)0x64;
 LAB_41992f14:
@@ -74,12 +82,15 @@ LAB_41992f14:
     }
     QBasicTimer::start(iVar1 + 0x11c,pQVar4);
     return;
+  // 点击，转交 click。
   case 8:
     QAbstractButton::click();
     return;
+  // 转入共享处理分支 LAB_41869fa0。
   case 9:
     uVar3 = (undefined1)(((*(byte *)(*(int *)(param_1 + 4) + 0x110) ^ 2) & 3) >> 1);
     goto LAB_41869fa0;
+  // 从参数表取值并调用 setChecked。
   case 10:
     uVar3 = *(undefined1 *)param_4[1];
 LAB_41869fa0:

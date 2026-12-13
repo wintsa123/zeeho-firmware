@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkUint8AndEmitSignalInt、checkUint16AndEmitSignalInt 的调用。
+// 功能：处理车辆信息第三组，关联驾驶模式、电机和电池温度、电压、电流及充电时间信号。
 // 名称：mcucom_rx_vehicle_info3_handle
 // 地址：0x47318
 // 组件：libmcucommodule.so

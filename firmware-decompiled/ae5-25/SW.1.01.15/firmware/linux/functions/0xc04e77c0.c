@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_conn_put、kfree 的调用。
+// 功能：功能未能确认；FUSE的释放路径（fuse_dev_free），调用 fuse_conn_put。
 // 名称：fuse_dev_free
 // 地址：0xc04e77c0
 // 组件：Linux

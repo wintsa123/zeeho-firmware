@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_lock_inode、fuse_lookup_name 的调用。
+// 功能：功能未能确认；FUSE的查找路径（fuse_lookup），调用 fuse_lock_inode、fuse_lookup_name、fuse_unlock_inode。
 // 名称：fuse_lookup
 // 地址：0xc04e2650
 // 组件：Linux

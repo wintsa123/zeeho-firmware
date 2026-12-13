@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：功能未能确认；YAFFS的写入路径（yaffs_tags_marshall_write），调用 software_udf、yaffs_pack_tags2、yaffs_pack_tags2_tags_only。
 // 名称：yaffs_tags_marshall_write
 // 地址：0xc04f6ccc
 // 组件：Linux

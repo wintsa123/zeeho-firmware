@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：功能未能确认；蓝牙设备 api_device_bt960init 中可见建立信号连接，间接调用目标待核。
 // 名称：api_device_bt960init
 // 地址：0x394c8
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、clk_prepare_lock 的调用。
+// 功能：功能未能确认；时钟框架的创建路径（__clk_create_clk.part.0），调用 kmem_cache_alloc、clk_prepare_lock、clk_prepare_unlock。
 // 名称：__clk_create_clk.part.0
 // 地址：0xc054e6e0
 // 组件：Linux

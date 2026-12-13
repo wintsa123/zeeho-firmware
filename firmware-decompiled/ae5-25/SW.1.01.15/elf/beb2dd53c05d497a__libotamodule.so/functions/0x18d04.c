@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级服务 slots_apP2pNetlinkEventHandle 中可见向 MCU 提交系统通知。
 // 名称：slots_apP2pNetlinkEventHandle
 // 地址：0x18d04
 // 组件：libotamodule.so

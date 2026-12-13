@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：DialogConnect slot_callprogress 中可见显示控件、启动定时器，间接调用目标待核。
 // 名称：slot_callprogress
 // 地址：0x1362d0
 // 组件：libdashclustoractivity.so

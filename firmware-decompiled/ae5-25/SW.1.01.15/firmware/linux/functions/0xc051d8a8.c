@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：功能未能确认；块设备的分配路径（blk_alloc_flush_queue），调用 kmem_cache_alloc、__kmalloc。
 // 名称：blk_alloc_flush_queue
 // 地址：0xc051d8a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_internal_read_super_constprop_0 的调用。
+// 功能：功能未能确认；YAFFS的读取路径（yaffs_internal_read_super_mtd），调用 yaffs_internal_read_super_constprop_0。
 // 名称：yaffs_internal_read_super_mtd
 // 地址：0xc04f0ac8
 // 组件：Linux

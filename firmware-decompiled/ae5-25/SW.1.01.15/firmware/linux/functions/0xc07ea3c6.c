@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_dir、debugfs_create_file 的调用。
+// 功能：功能未能确认；时钟框架的初始化路径（clk_debug_init），调用 debugfs_create_dir、debugfs_create_file、mutex_lock。
 // 名称：clk_debug_init
 // 地址：0xc07ea3c6
 // 组件：Linux

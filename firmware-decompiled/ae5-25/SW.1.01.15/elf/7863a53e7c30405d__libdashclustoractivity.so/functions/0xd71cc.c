@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 check_FestivalEggs、PGEARobj_showInit 的调用。
+// 功能：平台主题 Animation_Pstart_init 中可见断开信号连接、启动定时器、建立信号连接。
 // 名称：Animation_Pstart_init
 // 地址：0xd71cc
 // 组件：libdashclustoractivity.so

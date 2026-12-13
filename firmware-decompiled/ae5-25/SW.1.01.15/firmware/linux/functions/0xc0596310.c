@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_device 的调用。
+// 功能：功能未能确认；SCSI的注销路径（scsi_unregister），调用 put_device。
 // 名称：scsi_unregister
 // 地址：0xc0596310
 // 组件：Linux

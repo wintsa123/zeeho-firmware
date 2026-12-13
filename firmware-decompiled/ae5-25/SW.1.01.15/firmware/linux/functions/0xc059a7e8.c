@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；SCSI的申请路径（scsi_request_fn），调用 blk_peek_request、sdev_prefix_printk、blk_start_request。
 // 名称：scsi_request_fn
 // 地址：0xc059a7e8
 // 组件：Linux

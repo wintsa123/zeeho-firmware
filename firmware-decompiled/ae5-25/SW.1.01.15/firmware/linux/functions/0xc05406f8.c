@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_find、kstrdup_const 的调用。
+// 功能：功能未能确认；设备资源管理的创建路径（devm_gen_pool_create），调用 devres_find、kstrdup_const、devres_alloc_node。
 // 名称：devm_gen_pool_create
 // 地址：0xc05406f8
 // 组件：Linux

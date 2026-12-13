@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、usb_gadget_remove_driver 的调用。
+// 功能：功能未能确认；USB 设备的注销路径（usb_gadget_unregister_driver），调用 mutex_lock、usb_gadget_remove_driver、check_pending_gadget_drivers。
 // 名称：usb_gadget_unregister_driver
 // 地址：0xc05d303c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_flush_plug_list、__schedule 的调用。
+// 功能：调度前按需提交块设备待处理请求，调用 __schedule 并检查是否需要再次调度。
 // 名称：schedule
 // 地址：0xc06cd028
 // 组件：Linux

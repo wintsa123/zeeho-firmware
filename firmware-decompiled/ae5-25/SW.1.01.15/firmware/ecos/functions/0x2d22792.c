@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d7a9a8。
+// 功能：将 CD 音频 的 Get_DiscElapsedTime 请求转交 FUN_ram_02d7a9a8，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d22792
 // 地址：0x2d22792
 // 组件：eCos

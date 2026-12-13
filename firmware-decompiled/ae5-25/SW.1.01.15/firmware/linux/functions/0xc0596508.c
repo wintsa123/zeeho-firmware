@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 class_unregister、ida_destroy 的调用。
+// 功能：功能未能确认；SCSI的退出路径（scsi_exit_hosts），调用 class_unregister、ida_destroy。
 // 名称：scsi_exit_hosts
 // 地址：0xc0596508
 // 组件：Linux

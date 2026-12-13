@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBasicMutex::isRecursive、QMutex::unlock 的调用。
+// 功能：检查互斥锁类型，等待条件期间临时释放锁，返回前重新加锁。
 // 名称：wait
 // 地址：0x414e2148
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；实时时钟的读取路径（rtc_read_offset），调用 mutex_lock、mutex_unlock。
 // 名称：rtc_read_offset
 // 地址：0xc05ea718
 // 组件：Linux

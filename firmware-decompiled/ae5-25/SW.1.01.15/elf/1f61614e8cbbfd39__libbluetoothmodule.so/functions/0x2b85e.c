@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：功能未能确认；蓝牙模块接口 btPhonesetPlayRingtoneMode 通过 LAB_0002a4dc 间接转交，实际处理方法待核。
 // 名称：btPhonesetPlayRingtoneMode
 // 地址：0x2b85e
 // 组件：libbluetoothmodule.so

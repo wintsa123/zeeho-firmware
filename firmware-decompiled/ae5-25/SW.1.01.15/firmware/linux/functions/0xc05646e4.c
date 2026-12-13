@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；串口的停止路径（uart_stop），调用 __wake_up。
 // 名称：uart_stop
 // 地址：0xc05646e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_disabled、driver_register 的调用。
+// 功能：功能未能确认；USB 设备的注册路径（usb_register_device_driver），调用 usb_disabled、driver_register。
 // 名称：usb_register_device_driver
 // 地址：0xc05c39d4
 // 组件：Linux

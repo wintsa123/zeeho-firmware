@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 easyconnect_service::ECIntegration::stopMirror、ruleTriggerActivity 的调用。
+// 功能：投屏服务 Activate_EasyConnctctrl 中可见停止镜像、通知活动切换、更新投屏状态。
 // 名称：Activate_EasyConnctctrl
 // 地址：0x2ea6c
 // 组件：libeasyconnectmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTime::currentTime、QTime::msecsTo 的调用。
+// 功能：由 CurrentDataInfo::qt_metacall（0x1822a6）转入，按元方法编号分派调用。
 // 名称：FUN_00182258
 // 地址：0x182258
 // 组件：libdashclustoractivity.so
@@ -23,6 +23,7 @@ void FUN_00182258(QWidget *param_1,int param_2,undefined4 param_3,int param_4)
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 调用槽 slot_Loading。
     case 0:
       uVar3 = QTime::currentTime();
       *(undefined4 *)(param_1 + 0xa4) = uVar3;
@@ -92,6 +93,7 @@ void FUN_00182258(QWidget *param_1,int param_2,undefined4 param_3,int param_4)
       }
       QWidget::update();
       return;
+    // 调用槽 slot_MCU_SIGNAL_RIDE_INFO_RECORD。
     case 1:
       iVar6 = **(int **)(param_4 + 8);
       iVar4 = **(int **)(param_4 + 4);
@@ -118,6 +120,7 @@ void FUN_00182258(QWidget *param_1,int param_2,undefined4 param_3,int param_4)
       QDebug::~QDebug(aQStack_30);
       (**(code **)(*(int *)param_1 + 0x140))(param_1,iVar4,iVar6);
       return;
+    // 调用 getNoBindFlag 读取数据。
     case 2:
       iVar4 = **(int **)(param_4 + 4);
       pcStack_24 = (char *)0x1;
@@ -140,6 +143,7 @@ void FUN_00182258(QWidget *param_1,int param_2,undefined4 param_3,int param_4)
         QWidget::update();
       }
       return;
+    // 分派至 updateExpireTimeAndFlag。
     case 3:
       uVar5 = **(uint **)(param_4 + 4);
       pcStack_24 = (char *)0x1;
@@ -164,6 +168,7 @@ void FUN_00182258(QWidget *param_1,int param_2,undefined4 param_3,int param_4)
         QWidget::update();
       }
       return;
+    // 调用槽 slot_setItem1_updata。
     case 4:
       puVar7 = *(undefined4 **)(param_4 + 4);
       CurrentDataInfo::slot_setItem1_updata

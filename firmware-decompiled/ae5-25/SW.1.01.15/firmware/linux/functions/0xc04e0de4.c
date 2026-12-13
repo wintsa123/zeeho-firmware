@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、__wake_up_locked 的调用。
+// 功能：功能未能确认；FUSE的入队路径（fuse_queue_forget），调用 __wake_up_locked、kill_fasync。
 // 名称：fuse_queue_forget
 // 地址：0xc04e0de4
 // 组件：Linux

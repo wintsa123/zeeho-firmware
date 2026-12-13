@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkUint16AndEmitSignalInt、QMessageLogger::debug 的调用。
+// 功能：处理巡航与减震等级，关联信号 MCUCOM_SIGNAL_CRUISE_DEST_SPEED。
 // 名称：mcucom_rx_cruise_shock_level_handle
 // 地址：0x48e84
 // 组件：libmcucommodule.so

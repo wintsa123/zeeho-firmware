@@ -9,7 +9,7 @@
     "external": 823,
     "entries": 3983,
     "functions": 3160,
-    "unconfirmed": 444,
+    "unconfirmed": 439,
     "truncated": 1
   },
   "external_index": "external-symbols.json",
@@ -14749,8 +14749,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x64a92.c",
-      "sha256": "6622c67a6bd60a16830baec38c5b4b6c9616fedf53f8fc901e1cae4f21bacbc3",
-      "unconfirmed": true,
+      "sha256": "875e27d7c46f9f92c6b419e5745cc687c35493c781e7c9e3e5d1ffc0708fa70b",
       "status": "written"
     },
     {
@@ -14813,8 +14812,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x64b22.c",
-      "sha256": "b94b51e01a6a45c3f1fab05ecec772a0a402b731c81bcd5c77ede6dc31ace4b4",
-      "unconfirmed": true,
+      "sha256": "9dca8fa0005ff056d190abde4c07052c6378bc19c72b16088b0ec1e64878f10a",
       "status": "written"
     },
     {
@@ -14834,8 +14832,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x64b50.c",
-      "sha256": "5fc853204c8fbb0bc9e7afc8d6bb7249852e760f39fa21d4b4a223fd641cb440",
-      "unconfirmed": true,
+      "sha256": "41665857f48919539738f5f8c9d9c623f22c59a767dac2ba14eed403b23a29d6",
       "status": "written"
     },
     {
@@ -15160,7 +15157,9 @@
       "relative_path": "functions/0x65300.c",
       "sha256": "def5832217fab67c73f38b3282cd5db91aaff3d7c4916824fdfeef62730dd773",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00065308）"
     },
     {
       "address": "0x6530c",
@@ -15171,7 +15170,9 @@
       "relative_path": "functions/0x6530c.c",
       "sha256": "fff1db163ff7aaa39c92576eb11687d0b21adc5e6ce01e0da4aed4b0439cc213",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00065314）"
     },
     {
       "address": "0x65318",
@@ -15190,8 +15191,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x6533a.c",
-      "sha256": "6fe57a967fb7cdf9f5f3efd7521ad0348f5f74a28019f08fc13fa02f004679e8",
-      "unconfirmed": true,
+      "sha256": "43135b614b50ca5e83bdaa7ece2e2a08df896fe965f04ea5bc20c2a9407ae9d0",
       "status": "written"
     },
     {
@@ -16392,7 +16392,9 @@
       "relative_path": "functions/0x69c88.c",
       "sha256": "7b5428350f11551abae960e7b3932ba0db00e43c1bd3aede85e2dc1355ebb449",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00069c90）"
     },
     {
       "address": "0x69c94",
@@ -16403,7 +16405,9 @@
       "relative_path": "functions/0x69c94.c",
       "sha256": "2e5eabe2071347003af89decf674c671c347a4c10d7623a54410b18a715ee469",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00069c9c）"
     },
     {
       "address": "0x69ca0",
@@ -29709,7 +29713,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xa4894.c",
-      "sha256": "08fc7553b5a5d6af1981383d433a8afb68ee0bcf05945ebc920178674353b018",
+      "sha256": "6a15e4ee04e238b0b8dc67fd3d80e8b414db82e3dac8edbc79ab05f372800d84",
       "status": "written"
     },
     {
@@ -30200,7 +30204,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xa5434.c",
-      "sha256": "521586a18f573219cd5bb17990b7c501941541ed2e9830f0405a2c2b45fff464",
+      "sha256": "8296a13231c1a5d22d6950a93c296e610dcba17e04a867c1893da052e7aac3f0",
       "status": "written"
     },
     {
@@ -30833,8 +30837,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xa6188.c",
-      "sha256": "b3d6eec868ee3913339a5e20988cfd821bddf830d9ebbece2dd548a7fd335213",
-      "unconfirmed": true,
+      "sha256": "9be37204018bcf30c4cd001260236d72cb71a1649a84191001c43b880975eaeb",
       "status": "written"
     },
     {
@@ -31776,7 +31779,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xa771c.c",
-      "sha256": "50504a105b5f912c3c27d5d0143ff9ffe2992aba17a026cd23f8de40ff6fb19f",
+      "sha256": "8b714af5e06b41ec3b1550981a5506466943dd2314fae4911d3e48afe56f6950",
       "status": "written"
     },
     {
@@ -31905,10 +31908,13 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x16ddca.c",
-      "sha256": "d127b0a8947a8be688f335cadbf03c9e1cbd47f52d5f62c44e2722e3012af45e",
+      "sha256": "2d9581fffc4dfd19c99196eb83b04ba3386c2dd24a7f38050a6497927de71990",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "入口落在非执行节 .ARM.extab，可能是元数据",
+      "reason": "入口落在非执行节 .ARM.extab，可能是元数据"
     }
   ]
 }

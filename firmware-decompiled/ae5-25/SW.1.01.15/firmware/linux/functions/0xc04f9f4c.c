@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、__kmalloc 的调用。
+// 功能：功能未能确认；YAFFS的初始化路径（yaffs_summary_init），调用 __udivsi3、__kmalloc、yaffs_summary_deinit。
 // 名称：yaffs_summary_init
 // 地址：0xc04f9f4c
 // 组件：Linux

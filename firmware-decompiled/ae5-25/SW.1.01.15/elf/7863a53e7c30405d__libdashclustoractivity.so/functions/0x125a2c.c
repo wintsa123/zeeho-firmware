@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按行遍历标题数据，在列表范围内查找目标标题对应的行号。
 // 名称：GetTitleRow
 // 地址：0x125a2c
 // 组件：libdashclustoractivity.so

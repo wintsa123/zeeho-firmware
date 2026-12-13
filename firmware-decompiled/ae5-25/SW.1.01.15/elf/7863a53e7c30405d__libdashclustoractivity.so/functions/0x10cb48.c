@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：仪表主控件 slots_theme_chage 中可见隐藏控件、显示控件，间接调用目标待核。
 // 名称：slots_theme_chage
 // 地址：0x10cb48
 // 组件：libdashclustoractivity.so

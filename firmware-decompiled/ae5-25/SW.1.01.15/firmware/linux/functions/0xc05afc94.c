@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_get_device、__memzero 的调用。
+// 功能：功能未能确认；NAND的读取路径（nand_read），调用 nand_get_device、__memzero、nand_do_read_ops。
 // 名称：nand_read
 // 地址：0xc05afc94
 // 组件：Linux

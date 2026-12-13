@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QLabel::setText 的调用。
+// 功能：Connection ReInit 中可见取本地化文本、更新标签文本、显示控件。
 // 名称：ReInit
 // 地址：0x14fb90
 // 组件：libdashclustoractivity.so

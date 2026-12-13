@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：校验蓝牙设备后分派音频回调，在对应分支尝试加锁并更新播放状态。
 // 名称：BTAudioCBK
 // 地址：0x37698
 // 组件：libbluetoothmodule.so

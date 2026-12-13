@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、free_percpu 的调用。
+// 功能：功能未能确认；块设备的释放路径（blk_mq_free_tags），调用 free_percpu。
 // 名称：blk_mq_free_tags
 // 地址：0xc0522e20
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、CustomFunction::sig_MessageCenterUpdate 的调用。
+// 功能：由 CustomFunction::qt_metacall（0x1849b0）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_00184754
 // 地址：0x184754
 // 组件：libdashclustoractivity.so
@@ -40,6 +40,7 @@ void FUN_00184754(CustomFunction *param_1,int param_2,undefined4 param_3,undefin
     return;
   }
   switch(param_3) {
+  // 分发信号 sig_MessageCenterUpdate。
   case 0:
     puVar1 = (undefined4 *)param_4[1];
     local_34 = (RefCount *)*puVar1;
@@ -59,12 +60,15 @@ void FUN_00184754(CustomFunction *param_1,int param_2,undefined4 param_3,undefin
     CustomFunction::sig_MessageCenterUpdate(param_1,&local_34,this,(QString *)&local_38);
     QString::~QString((QString *)&local_38);
     goto LAB_001847e6;
+  // 分发信号 sig_ReUploadSta。
   case 1:
     CustomFunction::sig_ReUploadSta(param_1,*(int *)param_4[1]);
     break;
+  // 从参数表取出多项参数传给 CustomKeyFunctionSet。
   case 2:
     CustomFunction::CustomKeyFunctionSet(param_1,*(int *)param_4[1],*(bool *)param_4[2]);
     break;
+  // 从参数表取出多项参数传给 MessageCenterListen。
   case 3:
     puVar1 = (undefined4 *)param_4[1];
     local_34 = (RefCount *)*puVar1;
@@ -84,14 +88,17 @@ LAB_001847e6:
     QString::~QString(this);
     QString::~QString((QString *)&local_34);
     break;
+  // 调用槽 slot_setItem4_updata。
   case 4:
     puVar1 = (undefined4 *)param_4[1];
     CustomFunction::slot_setItem4_updata
               (param_1,*puVar1,puVar1[1],puVar1[2],puVar1[3],*(undefined2 *)(puVar1 + 4));
     break;
+  // 分派至 VERSION_Reinit。
   case 5:
     CustomFunction::VERSION_Reinit(param_1);
     break;
+  // 调用槽 slot_VERSION_GAUGE。
   case 6:
     std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
               ((vector<unsigned_char,std::allocator<unsigned_char>> *)&local_34,(vector *)param_4[1]
@@ -99,6 +106,7 @@ LAB_001847e6:
     CustomFunction::slot_VERSION_GAUGE
               (param_1,(vector<unsigned_char,std::allocator<unsigned_char>> *)&local_34);
     goto LAB_001848d0;
+  // 调用槽 slot_VERSION_TBOX。
   case 7:
     std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
               ((vector<unsigned_char,std::allocator<unsigned_char>> *)&local_34,(vector *)param_4[1]
@@ -106,6 +114,7 @@ LAB_001847e6:
     CustomFunction::slot_VERSION_TBOX
               (param_1,(vector<unsigned_char,std::allocator<unsigned_char>> *)&local_34);
     goto LAB_001848d0;
+  // 调用槽 slot_VERSION_MOTOR。
   case 8:
     std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
               ((vector<unsigned_char,std::allocator<unsigned_char>> *)&local_34,(vector *)param_4[1]
@@ -113,6 +122,7 @@ LAB_001847e6:
     CustomFunction::slot_VERSION_MOTOR
               (param_1,(vector<unsigned_char,std::allocator<unsigned_char>> *)&local_34);
     goto LAB_001848d0;
+  // 调用槽 slot_VERSION_BCM。
   case 9:
     std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
               ((vector<unsigned_char,std::allocator<unsigned_char>> *)&local_34,(vector *)param_4[1]
@@ -123,22 +133,28 @@ LAB_001848d0:
     std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
               ((_Vector_base<unsigned_char,std::allocator<unsigned_char>> *)&local_34);
     break;
+  // 调用槽 slots_lamp_wificontrol。
   case 10:
     CustomFunction::slots_lamp_wificontrol
               (param_1,(string *)param_4[1],(string *)param_4[2],*(bool *)param_4[3]);
     break;
+  // 从参数表取值并调用 uploadLogProgessUpdate。
   case 0xb:
     CustomFunction::uploadLogProgessUpdate(param_1,*(int *)param_4[1]);
     break;
+  // 调用槽 slots_FestivalEggsIndex。
   case 0xc:
     CustomFunction::slots_FestivalEggsIndex(param_1,*(int *)param_4[1]);
     break;
+  // 调用槽 slots_FestivalEggsTime。
   case 0xd:
     CustomFunction::slots_FestivalEggsTime(param_1);
     break;
+  // 调用槽 slots_CheckTimeout。
   case 0xe:
     CustomFunction::slots_CheckTimeout(param_1);
     break;
+  // 调用槽 slots_FestivalEggsDelete。
   case 0xf:
     CustomFunction::slots_FestivalEggsDelete();
   }

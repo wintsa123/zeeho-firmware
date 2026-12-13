@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_device、try_module_get 的调用。
+// 功能：功能未能确认；SCSI的获取路径（scsi_device_get），调用 get_device、try_module_get、put_device。
 // 名称：scsi_device_get
 // 地址：0xc059543c
 // 组件：Linux

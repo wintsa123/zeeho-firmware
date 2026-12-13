@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_suspend 的调用。
+// 功能：功能未能确认；USB 设备的解绑路径（usb_unbind_device），调用 __pm_runtime_suspend。
 // 名称：usb_unbind_device
 // 地址：0xc05c3cdc
 // 组件：Linux

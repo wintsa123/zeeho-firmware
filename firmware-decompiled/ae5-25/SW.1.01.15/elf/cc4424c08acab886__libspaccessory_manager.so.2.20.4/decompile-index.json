@@ -249,7 +249,9 @@
       "relative_path": "functions/0x11028.c",
       "sha256": "a75eea526c4d00666c329d5109e2cd683041cd4287d02f89254aae081a8576b2",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001102e）"
     },
     {
       "address": "0x11030",
@@ -259,7 +261,9 @@
       "qualified_name": "spaccessorymanager::SPAccessoryManagerImpl::getFeature",
       "relative_path": "functions/0x11030.c",
       "sha256": "a9f44fc6d887d087c7550d22ddba88ff4c93957f42afd3433206ac3cef294df8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00011036）"
     },
     {
       "address": "0x11038",

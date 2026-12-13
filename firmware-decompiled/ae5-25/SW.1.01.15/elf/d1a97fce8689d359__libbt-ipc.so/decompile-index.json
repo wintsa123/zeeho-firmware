@@ -2949,7 +2949,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x1ba0c.c",
       "sha256": "4d9cacef2b8fa7581e472f4542a1a44239cca57eb949894d627653169243a781",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001ba3c）"
     },
     {
       "address": "0x1ba90",
@@ -4436,7 +4438,9 @@
       "relative_path": "functions/0x29478.c",
       "sha256": "b111b53ffb521019e35f4cbc213481ae71537eb843519e682616fb88e153fabc",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000294a8）"
     },
     {
       "address": "0x296fc",

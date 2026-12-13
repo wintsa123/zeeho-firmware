@@ -11,12 +11,12 @@
     "external": 38034,
     "entries": 395740,
     "functions": 357428,
-    "unconfirmed": 164483,
-    "truncated": 565,
+    "unconfirmed": 162074,
+    "truncated": 564,
     "candidates": 3398,
-    "truncated_bodies": 401,
+    "truncated_bodies": 400,
     "truncated_candidates": 203,
-    "flow_warnings": 1947,
+    "flow_warnings": 6240,
     "failed": 165,
     "misidentified": 113,
     "stops_only": 164,
@@ -30,12 +30,12 @@
       "external": 38034,
       "entries": 362987,
       "functions": 324830,
-      "unconfirmed": 136813,
-      "truncated": 350,
+      "unconfirmed": 135252,
+      "truncated": 349,
       "candidates": 3398,
-      "truncated_bodies": 233,
+      "truncated_bodies": 232,
       "truncated_candidates": 203,
-      "flow_warnings": 662,
+      "flow_warnings": 3917,
       "failed": 117,
       "misidentified": 6,
       "stops_only": 117
@@ -68,12 +68,12 @@
       "failed": 24,
       "entries": 30021,
       "functions": 29989,
-      "unconfirmed": 25213,
+      "unconfirmed": 24365,
       "truncated": 85,
       "candidates": 0,
       "truncated_bodies": 62,
       "truncated_candidates": 0,
-      "flow_warnings": 175,
+      "flow_warnings": 506,
       "stops_only": 23,
       "misidentified": 8
     },
@@ -88,22 +88,22 @@
       "candidates": 0,
       "truncated_bodies": 104,
       "truncated_candidates": 0,
-      "flow_warnings": 1079
+      "flow_warnings": 1786
     }
   },
   "comparison": {
-    "identical": 345606,
+    "identical": 345605,
     "external": 38034,
-    "changed": 11740,
+    "changed": 11741,
     "failed": 165,
     "misidentified": 109,
     "legacy": 35,
     "added": 51
   },
   "body_sources": {
-    "fresh": 357257,
+    "fresh": 357256,
     "relaxed": 72,
-    "thumb": 21,
+    "thumb": 22,
     "legacy": 35,
     "section": 31,
     "independent": 3,
@@ -112,14 +112,14 @@
   },
   "diagnostics": {
     "output": "function-diagnostics.tsv",
-    "sha256": "7da93af8e1ab28481c49ebb80a26fa65adf637fa67ebc8554b6dc64c2c348fac",
+    "sha256": "677df33bae5142d1646d215cfb3bd599f9e9c59686867e22341c2f2b4d541ddb",
     "rows": 39856,
     "legacy_results": {
       "truncated": {
         "external": 38947,
-        "truncated": 377,
+        "truncated": 376,
         "failed": 164,
-        "recovered": 93,
+        "recovered": 94,
         "misidentified": 20,
         "partial": 2
       },
@@ -159,7 +159,7 @@
         "input_sha256": "27737bb895b36ce60011e074d79470993d4a27af3f5ccf76b543d290fbb5dacb"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/27737bb895b36ce6__hfsc_la-hfsc.o/decompile-index.json",
-      "index_sha256": "b28b0a9f663910673231b86ade4bce440847b79a4fc832a450a7e74190bb95de",
+      "index_sha256": "d126bd8e2a592862e021e8d1727e55628330cb476b08bc0b0cdd9b0bdcc46536",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/hfsc.a/hfsc_la-hfsc.o.c"
       ],
@@ -270,7 +270,7 @@
         "input_sha256": "4071d921ebc497e1035e3dc96353c6faca604ae7744fe8aad9641de75f928c34"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/4071d921ebc497e1__htb_la-htb.o/decompile-index.json",
-      "index_sha256": "526fb589827465e084c5da16b4bfe125c9f2190107e685e288726f35b44704fe",
+      "index_sha256": "7dc8dd07afcb153ff4fdc0cada87fd8753f2bd68b1c4f4f05f04e9dbbfdca72b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/htb.a/htb_la-htb.o.c"
       ],
@@ -382,7 +382,7 @@
         "input_sha256": "78359a08c9215205e1ba0e0a65b1897400f0822e87fc102155b9bd3413c6cf5f"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/78359a08c9215205__basic_la-basic.o/decompile-index.json",
-      "index_sha256": "3f95fd4edfe38b1f6279b421a582c3b96c67da33a3b3300b4c9eb807b3ec7b2a",
+      "index_sha256": "3ecd18d838b92ee4fc4d362d079e2058b16685a64f014f6f66ec1995794e9dfe",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/basic.a/basic_la-basic.o.c"
       ],
@@ -438,7 +438,7 @@
         "input_sha256": "a331d7f8aabe2a6f5d8f2d3ac31572d4e701ab3615c7566bf65ffcecad84d7b8"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/a331d7f8aabe2a6f__bfifo_la-bfifo.o/decompile-index.json",
-      "index_sha256": "a2ebf024090bcab75ef6ab97f8d7839760aaae2430e81f39f7f25d7db14788e6",
+      "index_sha256": "40cd47bdd2a64ceea6327ee72afe8b61781a33ff97dadf957788b35a7ab68abc",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/bfifo.a/bfifo_la-bfifo.o.c"
       ],
@@ -744,7 +744,7 @@
         "elf_entry": "0x12849"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0091543f09339a99__ec_manager_service/decompile-index.json",
-      "index_sha256": "368829cbd33fe8e3d7d078449de1cc1665a668fa488bdf4e0ccf5bc5394f88c7",
+      "index_sha256": "8452f89db288787e18e593b2f44afeb9fcd42cbfd05dccbeaf373aae88f91795",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/ec_manager_service.c"
       ],
@@ -770,7 +770,7 @@
         "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -826,7 +826,7 @@
         "elf_entry": "0x116fd"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/024be08efb528800__as_track/decompile-index.json",
-      "index_sha256": "9ad4c3fb6342140bd9a082e18b0e66fd74fa988123b2c71b4b712366db5faea8",
+      "index_sha256": "1f0187b90728ea4239793e412fe03224c4f3fd48ab887ee75df7d65463a68bad",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/as_track.c"
       ],
@@ -852,7 +852,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -867,7 +867,7 @@
         "elf_entry": "0x6d0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/029cd155f148adf8__linear.so/decompile-index.json",
-      "index_sha256": "c45b054c7115a6990f306a1c8da2b845b447b6f4e2cc55ac15f8edd085c9e082",
+      "index_sha256": "3e9f97eeeaf77966cf37bd2f52d538ed77f30fbe19b1a0eed84b9cfab7339932",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/ts/linear.so.c"
       ],
@@ -893,7 +893,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -949,7 +949,7 @@
         "elf_entry": "0x9d38"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/046f2a62b042972d__libqlinuxfb.so/decompile-index.json",
-      "index_sha256": "17673742152c5c652da7a8f0b3cc25a0ad9c13a45711e9a47c9dfda460d0a48e",
+      "index_sha256": "beb58d7e94fd4ce91977a5e71f761a161e5c57033d88519bc610cc0f6632d750",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/platforms/libqlinuxfb.so.c"
       ],
@@ -975,7 +975,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -990,7 +990,7 @@
         "elf_entry": "0x42151cb8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/04e9e57f714a87ae__libz.so.1.2.11/decompile-index.json",
-      "index_sha256": "bd14b87fce82286bb88907499754ebbae6d76a3c3c3404445ece51f6a3840347",
+      "index_sha256": "5ada403f1044e9b12435c89579bb686b68c339de6f4a3e5869e0869eb76336de",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libz.so.1.2.11.c"
       ],
@@ -1016,7 +1016,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -1031,7 +1031,7 @@
         "elf_entry": "0x44770"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0540a84069acf176__libprotobuf.so.8.0.0/decompile-index.json",
-      "index_sha256": "218547a7147d4f9ba5d5b883ac53ae956a1791c5fb6a9d0728f5e998d1270bc0",
+      "index_sha256": "3e23b235735498464b19ebc873f8a8bd5023496421c804364b413b5503b14715",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libprotobuf.so.8.0.0.c"
       ],
@@ -1057,7 +1057,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 2
+        "flow_warnings": 50
       }
     },
     {
@@ -1195,7 +1195,7 @@
         "elf_entry": "0x41f978e0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/08030bd3bb2cf787__libappframework.so.1.0.0/decompile-index.json",
-      "index_sha256": "84f204f7a2362544d0ff02e1e651650563f1fa1b395d1c69b5bc57195d28a08b",
+      "index_sha256": "d52245c5d2a48bbe59e69236094da6e27b7b1547f359393b8f8b023811687588",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libappframework.so.1.0.0.c"
       ],
@@ -1211,7 +1211,7 @@
         "external": 180,
         "entries": 1310,
         "functions": 1130,
-        "unconfirmed": 221,
+        "unconfirmed": 218,
         "truncated": 0
       },
       "body_sources": {
@@ -1221,7 +1221,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 20
       }
     },
     {
@@ -1236,7 +1236,7 @@
         "elf_entry": "0x420f4ed5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0888314e70ff6a4e__libpthread-2.30.so/decompile-index.json",
-      "index_sha256": "24d96659cf5e5262e302bb75ef012452491deaf19bc9e16c89de19ce2a6b453b",
+      "index_sha256": "f51dd16dd5adba67c94b2cf6b11625d43399961d8e5ca6a2dcdcf03b813a2322",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libpthread-2.30.so.c"
       ],
@@ -1262,7 +1262,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 7
       }
     },
     {
@@ -1277,7 +1277,7 @@
         "elf_entry": "0x23c00"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/089ff2486cc687a4__libdirectfb-1.6.so.0.3.0/decompile-index.json",
-      "index_sha256": "5610d0f5ed986674191410bbb3fa7c1fd6b34b9a75a722c8d199f17526f1b41d",
+      "index_sha256": "f15e0b01140c29feff154ccbe655800cf1c55660b87232557442801618012636",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdirectfb-1.6.so.0.3.0.c"
       ],
@@ -1303,7 +1303,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 7
+        "flow_warnings": 64
       }
     },
     {
@@ -1318,7 +1318,7 @@
         "elf_entry": "0x927c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0929d3e9b362a64f__speexenc/decompile-index.json",
-      "index_sha256": "c145c65446084171935d7eb390b288e921c781fef38a1ce2e1b4d361e71925ed",
+      "index_sha256": "81737ecf7229d854279c25128666eea46813122990154da473e3bb15fd4ce33a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/speexenc.c"
       ],
@@ -1344,7 +1344,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -1441,7 +1441,7 @@
         "elf_entry": "0xda0c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0b91e9d5c91d2773__libGbtsTask.so/decompile-index.json",
-      "index_sha256": "57dafff7a0e003ec8335bc280815cd5711b2ce27fc51281d3c7b22324b3ac138",
+      "index_sha256": "83b47473569a9169ee48c72ff1b076c9008a46de40411e65a138e9e1468f1074",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsTask.so.c"
       ],
@@ -1475,7 +1475,7 @@
         "candidates": 1686,
         "truncated_bodies": 149,
         "truncated_candidates": 147,
-        "flow_warnings": 60,
+        "flow_warnings": 216,
         "stops_only": 108
       }
     },
@@ -1532,7 +1532,7 @@
         "elf_entry": "0x23b8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0bec7735be5e02f1__libresolv-2.30.so/decompile-index.json",
-      "index_sha256": "42428c3a8004e0d1dc698dc7855fa70c181d8bccfa5062df99bcdb307db762b6",
+      "index_sha256": "6c9c3deba4a6f99ef37d1438931538455dad96b3ffce71e065b5594384d44cae",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libresolv-2.30.so.c"
       ],
@@ -1558,7 +1558,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -1573,7 +1573,7 @@
         "elf_entry": "0x27d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0c9e257ae77c69f9__libdevice_client.so.2.0.6/decompile-index.json",
-      "index_sha256": "ba516fdbc4cd7213a26a7a3cc61c019eb945698afa08cf9a8b28114041913f78",
+      "index_sha256": "6d5d70129d3ff2e019ebc375835a026d939dc353fdcea408cc6d77d6178ab2e5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdevice_client.so.2.0.6.c"
       ],
@@ -1599,7 +1599,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -1696,7 +1696,7 @@
         "elf_entry": "0x11bad"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0df5dfdf25780967__wpa_cli/decompile-index.json",
-      "index_sha256": "7dc807eb560c5f22838358418b27966a06999d5c4257b534ef004f0e7e4b5223",
+      "index_sha256": "bf9eb9c2573538fa564a271294549accca5f0c6e189a44b5958707f9649697d3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/wpa_cli.c"
       ],
@@ -1722,7 +1722,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -1819,7 +1819,7 @@
         "elf_entry": "0x13ce9"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0e89b531df2dc926__as_server/decompile-index.json",
-      "index_sha256": "719e94c195741545fdf767905ef4f3b2b4c6a2b83fbbab9545fd5f7b15d27a91",
+      "index_sha256": "ce03e56178cfd043e1591bdc53914ebca78a1c40bc32681d16a223bca486937c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/as_server.c"
       ],
@@ -1845,7 +1845,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 17
       }
     },
     {
@@ -1942,7 +1942,7 @@
         "elf_entry": "0x8e0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0fc885ea889fdfad__libmemusage.so/decompile-index.json",
-      "index_sha256": "a2324db8162fae4697eea107cf26acec35684a59a913e445cb70102041cefb20",
+      "index_sha256": "68ee32491b36ff27fc7e408396856170dbdd2b9980c623624096116b72479a93",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libmemusage.so.c"
       ],
@@ -1968,7 +1968,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 5
       }
     },
     {
@@ -1983,7 +1983,7 @@
         "elf_entry": "0x422017d0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/116f6538e14a1a6b__librt-2.30.so/decompile-index.json",
-      "index_sha256": "7d38a86982cfda72d713cac354f1f899e81a5a70c993bbf6f200e3dda4487d3f",
+      "index_sha256": "2dd3dd413f81977a5645f720001d7638439cccdad14d40ca0f1b81e47f1452bb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/librt-2.30.so.c"
       ],
@@ -2009,7 +2009,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -2024,7 +2024,7 @@
         "elf_entry": "0xe228"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/11d9088a8e7652ec__libQt5Sql.so.5.3.2/decompile-index.json",
-      "index_sha256": "538357e44ad3d705f8c7dfa5e5628aa6b2f3a3977f70a18ab6ace594f59010aa",
+      "index_sha256": "4c8f7fdc778ade1993ba3478be9838a76b0e87363d8756534769c375382b021e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Sql.so.5.3.2.c"
       ],
@@ -2040,7 +2040,7 @@
         "external": 188,
         "entries": 1202,
         "functions": 1014,
-        "unconfirmed": 417,
+        "unconfirmed": 416,
         "truncated": 0
       },
       "body_sources": {
@@ -2050,7 +2050,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 4
+        "flow_warnings": 26
       }
     },
     {
@@ -2147,7 +2147,7 @@
         "elf_entry": "0x15e0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/14fce0302e26e64a__libswscale.so.3.1.101/decompile-index.json",
-      "index_sha256": "44ba0f09d36f9e75d151aa497b4f9f12c5b210e9ab91f26890f4c3f8f0745a44",
+      "index_sha256": "0a32e9d240f1a9fecd2ea98813c54b88330ef367b40df83173b32a422a3f0949",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libswscale.so.3.1.101.c"
       ],
@@ -2173,7 +2173,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -2188,7 +2188,7 @@
         "elf_entry": "0x8904"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/15e4b5fa57299def__rtwpriv/decompile-index.json",
-      "index_sha256": "a326be14f60aae2643956d2af9118e8e8c7a446b855f1fb4e03c12ab6d8f5a30",
+      "index_sha256": "09fa5500135b8d29476dd04c3b8300ccf139296e209cd727b377b026974b5d6e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/rtwpriv.c"
       ],
@@ -2212,7 +2212,7 @@
         "candidates": 1,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 2
+        "flow_warnings": 4
       }
     },
     {
@@ -2227,7 +2227,7 @@
         "elf_entry": "0x1762d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/17b9863902276a52__networkmanager/decompile-index.json",
-      "index_sha256": "67a3e4c9ab086ac89d789e610c77ca553a37b1bcffba85a6f31d80194a0f8959",
+      "index_sha256": "978be0adaf4bf9ee36a56ed889cb525e488d00e701602ead6986233f9cea1744",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/networkmanager.c"
       ],
@@ -2432,7 +2432,7 @@
         "elf_entry": "0x108f9"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1a0e18b639765043__dbus-uuidgen/decompile-index.json",
-      "index_sha256": "5b3c4573e07d4606042e52b3d5a97da1c5608551cb57ac2c8ae15f0223149a16",
+      "index_sha256": "3df4e39f7b2444fbace019d4a2f9fe03af237b17afb22d17d2fab57985d48f72",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dbus-uuidgen.c"
       ],
@@ -2458,7 +2458,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -2473,7 +2473,7 @@
         "elf_entry": "0x82a0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1a286136e90f3ebe__libnipcmodule.so/decompile-index.json",
-      "index_sha256": "6ce2d54750cd5fa7e116ab9d83bde7e16c47c25f0367fd8974b81a99197cc698",
+      "index_sha256": "2fe1019cc1917e210d48406f0385cdc4a62c87c278db0706800d172765619f87",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/default/libnipcmodule.so.c"
       ],
@@ -2489,7 +2489,7 @@
         "external": 112,
         "entries": 518,
         "functions": 406,
-        "unconfirmed": 112,
+        "unconfirmed": 87,
         "truncated": 0
       },
       "body_sources": {
@@ -2499,7 +2499,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -2678,7 +2678,7 @@
         "elf_entry": "0xd28"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1c18689a51191c0d__libaudio.so.2.14.4/decompile-index.json",
-      "index_sha256": "4991b7ccf6558a38ab9f396ee3fdd4d35e33c2ff9a545071619dc26bbe14aeac",
+      "index_sha256": "20b6163b72cf908085a131480cc783ee037f4f24da1022bf7be8b6ade7e333f3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libaudio.so.2.14.4.c"
       ],
@@ -2704,7 +2704,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 6
       }
     },
     {
@@ -2719,7 +2719,7 @@
         "elf_entry": "0x18f91"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1d6ce8bd7601fb1b__busybox/decompile-index.json",
-      "index_sha256": "ad9f3ec3098160229e70ff2fe920aab0ca9f8ea074f726a02713cd99121efa33",
+      "index_sha256": "4f1a660dfc6b8efe0a3f130da48bdf8ba4b8ef00b302a4a28034cb194ff4db9c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/bin/busybox.c"
       ],
@@ -2743,7 +2743,7 @@
         "candidates": 0,
         "truncated_bodies": 3,
         "truncated_candidates": 0,
-        "flow_warnings": 14
+        "flow_warnings": 20
       }
     },
     {
@@ -2758,7 +2758,7 @@
         "elf_entry": "0x16218"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1de00ca88227b880__libnl-route-3.so.200.26.0/decompile-index.json",
-      "index_sha256": "c5ffd1869029f894cbe2356df41765c9aa5256f9962d9991095c604836d57696",
+      "index_sha256": "bbff9a77e1d7489556d58df95d529cb02bf809807a93b9ca20724ad9b735f039",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl-route-3.so.200.26.0.c"
       ],
@@ -2785,7 +2785,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 7
       }
     },
     {
@@ -2802,7 +2802,7 @@
         "elf_entry": "0x8190"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1e1163c7a718ac8d__libcurl.so/decompile-index.json",
-      "index_sha256": "acc54d2da9ac6d5ee7631071995ae0b743f0a6cd26fadb99eba881dc23845a7e",
+      "index_sha256": "8657b6a652e51ba71be77a8ff43362c98e950e5ff3bcc70f2425ee141e2a98c1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcurl.so.c",
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcurl.so.4.c",
@@ -2830,7 +2830,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 4
+        "flow_warnings": 33
       }
     },
     {
@@ -2927,7 +2927,7 @@
         "elf_entry": "0x10e49"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1f2b0eda0809b234__nandtest/decompile-index.json",
-      "index_sha256": "d9b6333594de057868fe1e5bd7e5a32b70ce293e5f56d3fa76a2f82cc1236b5e",
+      "index_sha256": "6d7245b4413440bc5738686d399329a4da8785c1098d0521ae33d3d2b6e26aa9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/nandtest.c"
       ],
@@ -2953,7 +2953,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -2968,7 +2968,7 @@
         "elf_entry": "0x1af78"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1f61614e8cbbfd39__libbluetoothmodule.so/decompile-index.json",
-      "index_sha256": "c543859b38049b9a1df9a2a6a658f2a2c6e4238255fd492a70e4c8eeb008f845",
+      "index_sha256": "93577a41e3113b516faa94ee34656c06bad81785e87d4082ca06b561f5fd6e55",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libbluetoothmodule.so.c"
       ],
@@ -2984,7 +2984,7 @@
         "external": 150,
         "entries": 1442,
         "functions": 1292,
-        "unconfirmed": 431,
+        "unconfirmed": 306,
         "truncated": 0
       },
       "body_sources": {
@@ -2994,7 +2994,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 18
       }
     },
     {
@@ -3009,7 +3009,7 @@
         "elf_entry": "0x11da5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1f940adad25a6a45__nandwrite/decompile-index.json",
-      "index_sha256": "c10a931dc22519feced4f2155541d61004dba7f7f24b552eecf9b4a101c79ec1",
+      "index_sha256": "ad8506af9c31e7e539c0724afaceaca8688eca251246c9f1ea17270e43a686c2",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/nandwrite.c"
       ],
@@ -3035,7 +3035,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -3050,7 +3050,7 @@
         "elf_entry": "0xd92c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1fcfc4961812f539__libasclient.so.2.14.4/decompile-index.json",
-      "index_sha256": "86c5dde9daae237aca461ddc38c58738a069b07fa642eb15b7e8cfd90972c770",
+      "index_sha256": "a50a111ccab6dbf280d0d6f2441dc37b4516b58833530e0848e55f176d4a185d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libasclient.so.2.14.4.c"
       ],
@@ -3076,7 +3076,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 16
       }
     },
     {
@@ -3091,7 +3091,7 @@
         "elf_entry": "0x71c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1fecc92eb823c8b5__htb.so/decompile-index.json",
-      "index_sha256": "8e432f64ebc5f2a9b1e0096db38803274943b21e4882d80675903d59136cb8ab",
+      "index_sha256": "01fb8e224e794c3c903bd7725fd9259bd79c224fe0d2f72252b8f3f07dd13823",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/qdisc/htb.so.c"
       ],
@@ -3214,7 +3214,7 @@
         "elf_entry": "0x1f18"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2343c311c5c93239__libqevdevmouseplugin.so/decompile-index.json",
-      "index_sha256": "95dfdb2f0872d76477158004e55e6f48020c40c06da0acd9aefe5b3a1054c51d",
+      "index_sha256": "34c568db5d89b96aa4f60212d3d83f30f6825dd555def18f2763a4549d08ae69",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/generic/libqevdevmouseplugin.so.c"
       ],
@@ -3240,7 +3240,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -3296,7 +3296,7 @@
         "elf_entry": "0x3e3c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/239c76bba8e6673b__libplaybackfunction.so/decompile-index.json",
-      "index_sha256": "81e81efd85d3c29d53f39034dc4acc4fa48d0c152a8df6cff169e2ad2424fff5",
+      "index_sha256": "605216683d4f72cdc9e6c9489dd5e18e38fc2ece577c440f2aee6e6d5841e084",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libplaybackfunction.so.c"
       ],
@@ -3322,7 +3322,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -3419,7 +3419,7 @@
         "elf_entry": "0x2e080"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/248032265badf432__libECSDKFramework.so/decompile-index.json",
-      "index_sha256": "3554bd2c78afb3c94bc0c7db0052a8e6d9b1c3e404f8325b1b318fd52a38726a",
+      "index_sha256": "58ff55c6200316ab0416f5e1f7b9993a7b52c0cf6aa939731f7f7fda7c17eac5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libECSDKFramework.so.c"
       ],
@@ -3447,7 +3447,7 @@
         "candidates": 0,
         "truncated_bodies": 3,
         "truncated_candidates": 0,
-        "flow_warnings": 4
+        "flow_warnings": 28
       }
     },
     {
@@ -3503,7 +3503,7 @@
         "elf_entry": "0x2000"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/252b5da4d707d8bf__libnmea.so.0.5.3/decompile-index.json",
-      "index_sha256": "3cf41047e36455d62abd5063eaf881f2e559b495d5c82f4853416fc8498d7c4b",
+      "index_sha256": "6e1f48837743751d24f8e60726f9d1aef3c72a65353667d21641b0ae584c340d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnmea.so.0.5.3.c"
       ],
@@ -3529,7 +3529,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -3585,7 +3585,7 @@
         "elf_entry": "0x1878"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2615e619dbfe095f__libidirectfbimageprovider_mpeg2.so/decompile-index.json",
-      "index_sha256": "3965413ad881f01fad3ceaa4043ad2aa9e99c3b3167292ec96c44eeabeb8580f",
+      "index_sha256": "b206b8fcc1bca423090926f40d91b6c7c38bd068b3cf56c3206eda0d0910e518",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_mpeg2.so.c"
       ],
@@ -3611,7 +3611,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -3626,7 +3626,7 @@
         "elf_entry": "0x2618"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/261af8639643712c__libplist.so/decompile-index.json",
-      "index_sha256": "36a9f080757a8b472512776929d79836f3b0df84a7f6a65c01d28f90a7c749db",
+      "index_sha256": "570076039ca81141c4c810541003bea6fd5515dcae52a273e4ddc6be14198b2f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libplist.so.c"
       ],
@@ -3652,7 +3652,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -3667,7 +3667,7 @@
         "elf_entry": "0x5d20"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/26efb4a3cdbdbe25__libplist++-2.0.so.3.3.0/decompile-index.json",
-      "index_sha256": "898be6983bde88ee3cc6b478612456a663bc7056f3a3f28c6ff68004e139954f",
+      "index_sha256": "419bc502c4f58c359e4c477664caec8f7b840de9720ce469cd4e8a05b13b7a61",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libplist++-2.0.so.3.3.0.c"
       ],
@@ -3693,7 +3693,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -3708,7 +3708,7 @@
         "elf_entry": "0x95e8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2741114bd02c548a__libfunnyutil.so.1.0.0/decompile-index.json",
-      "index_sha256": "5411844ad014055c3dad060093bf963be001eeb081ab40fcda23dc8f9c00ddd4",
+      "index_sha256": "07731853a5a4a030dc4c4e53a8ee31e258ae3e8e5e002629e573787aec9781db",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libfunnyutil.so.1.0.0.c"
       ],
@@ -3724,7 +3724,7 @@
         "external": 127,
         "entries": 577,
         "functions": 450,
-        "unconfirmed": 109,
+        "unconfirmed": 108,
         "truncated": 0
       },
       "body_sources": {
@@ -3873,7 +3873,7 @@
         "elf_entry": "0x605c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2bbe4b92b2fe39d4__libspwifi_manager.so.1.12.4/decompile-index.json",
-      "index_sha256": "8159337740a76bb70bdb4805fca20a67c9bf40b968c45d897368bb696e9e6bc8",
+      "index_sha256": "800c08448d7f70df1ff213ced79063c995262f47ab1f7e586f1e36fffc1ff8b4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspwifi_manager.so.1.12.4.c"
       ],
@@ -3899,7 +3899,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -3914,7 +3914,7 @@
         "elf_entry": "0x41e94708"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2bc5775b3b262d49__libcomviews.so.1.0.0/decompile-index.json",
-      "index_sha256": "fde39580805dab42a86b665b604ed2fb394e62294dfc2277324e23c0ab811f95",
+      "index_sha256": "76433fae34018b8bfa240dc4efa3af5ac0c01689c2e3f95b5d91c4e9fe0ea1ad",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libcomviews.so.1.0.0.c"
       ],
@@ -3930,7 +3930,7 @@
         "external": 459,
         "entries": 2038,
         "functions": 1579,
-        "unconfirmed": 320,
+        "unconfirmed": 317,
         "truncated": 0
       },
       "body_sources": {
@@ -3940,7 +3940,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -3996,7 +3996,7 @@
         "elf_entry": "0x6f98"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2c433aec941ae058__libGbtsDriver.so/decompile-index.json",
-      "index_sha256": "8a0903f6874122cd2be96e18cba4386e2b6c35a7a32fa5305025068e04bd4d9e",
+      "index_sha256": "06d78f2ec36f56b70c7aba31cbc1960ca5e4542d46403655b6a22fbfbaa4483b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsDriver.so.c"
       ],
@@ -4028,7 +4028,7 @@
         "candidates": 1439,
         "truncated_bodies": 54,
         "truncated_candidates": 54,
-        "flow_warnings": 7,
+        "flow_warnings": 15,
         "stops_only": 9
       }
     },
@@ -4044,7 +4044,7 @@
         "elf_entry": "0x25f00"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2c74800f19b286b4__libprotoc.so.8.0.0/decompile-index.json",
-      "index_sha256": "b5d83b4bad24f9f2a8020bcdb035c9a003bfef7fc1f62a4246be054ea4af73d6",
+      "index_sha256": "3e5ac73de3ed213cfbda048c828a8d54399554e3eba2466ba0c6ae4348238fe1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libprotoc.so.8.0.0.c"
       ],
@@ -4070,7 +4070,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 8
       }
     },
     {
@@ -4085,7 +4085,7 @@
         "elf_entry": "0xfb0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2c888fac7db72d45__libidirectfbvideoprovider_v4l.so/decompile-index.json",
-      "index_sha256": "362280e0ff2ed79a0b23ae1c98d1e4cafd17ed1f68cb8f6a314d8453af4a2322",
+      "index_sha256": "589ce1ba1d33d5e0ba7fff22eef6c8f3d40b1f219eb6ecadee769ef2f9f57396",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBVideoProvider/libidirectfbvideoprovider_v4l.so.c"
       ],
@@ -4111,7 +4111,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -4126,7 +4126,7 @@
         "elf_entry": "0x13189"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2d54e1636b535840__dbus-daemon/decompile-index.json",
-      "index_sha256": "6ab572f23c76d5b16022b0288d1778ab5b053cb1b35582bf08d22703379f53cc",
+      "index_sha256": "6904d50578781b2b933e990e21871388644a734f3c8888028fcee7cc3c93b431",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dbus-daemon.c"
       ],
@@ -4152,7 +4152,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 5
+        "flow_warnings": 22
       }
     },
     {
@@ -4167,7 +4167,7 @@
         "elf_entry": "0x41d88c09"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2d6f32ad9e0a1e64__libc-2.30.so/decompile-index.json",
-      "index_sha256": "b7296ed0a491ab8775f73ada2f67d3634b53060de7d729c19e3a30efb6ce7c8e",
+      "index_sha256": "fe09bfaec6e47eed6aacad4f333ba034e3bbd3f812c9f2e8c4403e8cb78a7fe1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libc-2.30.so.c"
       ],
@@ -4186,7 +4186,7 @@
         "external": 6,
         "entries": 2706,
         "functions": 2698,
-        "unconfirmed": 2414,
+        "unconfirmed": 2408,
         "truncated": 2
       },
       "body_sources": {
@@ -4196,7 +4196,7 @@
         "candidates": 0,
         "truncated_bodies": 2,
         "truncated_candidates": 0,
-        "flow_warnings": 9
+        "flow_warnings": 75
       }
     },
     {
@@ -4211,7 +4211,7 @@
         "elf_entry": "0x10959"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2ddcc8bf7ccf928f__nf-ct-events/decompile-index.json",
-      "index_sha256": "f253268a2b2dca49e7742e0cda77ff22e861083b10e798a0332d15cb58ee8582",
+      "index_sha256": "601a6c58b1733c29e09a8053598e9d4f68e3a416c263aed318d42565c5c40eb4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/nf-ct-events.c"
       ],
@@ -4252,7 +4252,7 @@
         "elf_entry": "0x6210"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2e19de13cd7488ce__libservice_framework_2_0.so.1.0.4/decompile-index.json",
-      "index_sha256": "f34338fcfabde8dc5c772650c4ee4d8716114f522b96b8aec9dce7b8470cc7f3",
+      "index_sha256": "bc66fd3f62e6e1fb09df7cc44958c1ce3620183b314b822ec114c1224e851a40",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libservice_framework_2_0.so.1.0.4.c"
       ],
@@ -4278,7 +4278,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 11
       }
     },
     {
@@ -4293,7 +4293,7 @@
         "elf_entry": "0x11e8d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2e6e2eeb6071e8e4__tjbench/decompile-index.json",
-      "index_sha256": "42086118909b1921fdfe550b3e390dea00476156559c341ce3b54dad714264eb",
+      "index_sha256": "e65be6722426126ac755f5ec1b85db83c2087767d5dfec2faba5e700c0c4eebd",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/tjbench.c"
       ],
@@ -4319,7 +4319,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -4375,7 +4375,7 @@
         "elf_entry": "0x421e4e78"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2ece33d830b46763__libexesvc.so.1.0.0/decompile-index.json",
-      "index_sha256": "f6c836b55f13e22858ef0c0a175779c5e9e99ed3244fec095c0868ef35861577",
+      "index_sha256": "b486fc9eb8e27560ec6513b4c8ac1b3b0b353e632f041b203e03ce0262f93ec5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libexesvc.so.1.0.0.c"
       ],
@@ -4391,7 +4391,7 @@
         "external": 96,
         "entries": 341,
         "functions": 245,
-        "unconfirmed": 41,
+        "unconfirmed": 38,
         "truncated": 0
       },
       "body_sources": {
@@ -4457,7 +4457,7 @@
         "elf_entry": "0x414d36a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2f1666e5647a9636__libQt5Core.so.5.3.2/decompile-index.json",
-      "index_sha256": "3f4b532d74d880eb259926a2c78ecd9b091aca1acd03752e3d8e10cc56dad31a",
+      "index_sha256": "c297c956aed3195ea97c20d336df38561af8c295f0b81cbb006e8ff90e3ee575",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Core.so.5.3.2.c"
       ],
@@ -4474,7 +4474,7 @@
         "external": 250,
         "entries": 10564,
         "functions": 10314,
-        "unconfirmed": 5478,
+        "unconfirmed": 5459,
         "truncated": 0
       },
       "body_sources": {
@@ -4484,7 +4484,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 11
+        "flow_warnings": 92
       }
     },
     {
@@ -4622,7 +4622,7 @@
         "elf_entry": "0x10701"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3253243fba26d3e3__servicemanager/decompile-index.json",
-      "index_sha256": "3471b23cdd66165332eb406e17345d2bb235a40926a85be7105202dec2565afb",
+      "index_sha256": "4e36a65f2055f188c07c7f626251b69ae43d2a089a218ae040bb99e2517ad57a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/servicemanager.c"
       ],
@@ -4648,7 +4648,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -4663,7 +4663,7 @@
         "elf_entry": "0x11430"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/32ef3d71bfa0d133__libservice_framework_1_0.so.0.0.0/decompile-index.json",
-      "index_sha256": "05e89634d6964c8be00d3085e09a62a3def53c4ba3dcef9c7bdd182728f82f78",
+      "index_sha256": "fcdb3eac57c7bb63a9ebe1dfbe27f1fd5445ac644f13621bc499adfbdd4bad88",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libservice_framework_1_0.so.0.0.0.c"
       ],
@@ -4689,7 +4689,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -4704,7 +4704,7 @@
         "elf_entry": "0x10625"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/34e6e9f491cafa64__thermal/decompile-index.json",
-      "index_sha256": "54a19e5fec9a10b7246886610a3f75bd9c57a292353f571d625dae7128823bf0",
+      "index_sha256": "7dcd11b9170fedd35557be661b4a8a9cb5de0eb2a0cd27c0650026fd079365e5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/thermal.c"
       ],
@@ -4730,7 +4730,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -4745,7 +4745,7 @@
         "elf_entry": "0x11ac1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/35433b606a743863__hostapd_cli/decompile-index.json",
-      "index_sha256": "d2d8aed6118b4979fd10deff6cd85f21e8a43a1abc51d68389d3363e94724a43",
+      "index_sha256": "a40bf3b0ca4a2b0202d425873f12f5064e71aed8fb11f68edcfaf9c684b23189",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/hostapd_cli.c"
       ],
@@ -4771,7 +4771,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -4827,7 +4827,7 @@
         "elf_entry": "0x2398"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/368694c62d4fd266__libexpat.so.1.6.0/decompile-index.json",
-      "index_sha256": "6995babee3819d8375082cdabb076d4806b6c5c923c5922d2b233f92d20ccfc4",
+      "index_sha256": "f12fb10d3b7e4be86b0c3caf5d309770adf3882d0ff64c2ccfcbac95d6cc6a5c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libexpat.so.1.6.0.c"
       ],
@@ -4853,7 +4853,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 7
       }
     },
     {
@@ -4909,7 +4909,7 @@
         "elf_entry": "0xe441"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/37a84ae70d966a04__gocsdk/decompile-index.json",
-      "index_sha256": "7a99ca21d614060230161cfa6619589fad019c7f216ca2927543c9c963c5e7e1",
+      "index_sha256": "536f84d1c5f9f21dba1a308198222e7c629ea721605e9156c4e5c908f47049ab",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/gocsdk.c"
       ],
@@ -4917,25 +4917,27 @@
       "old_entries": 1873,
       "fresh_entries": 1873,
       "comparison": {
-        "identical": 1407,
-        "external": 466
+        "identical": 1406,
+        "external": 466,
+        "changed": 1
       },
       "function_counts": {
         "written": 1407,
         "external": 466,
         "entries": 1873,
         "functions": 1407,
-        "unconfirmed": 886,
-        "truncated": 1
+        "unconfirmed": 885,
+        "truncated": 0
       },
       "body_sources": {
-        "fresh": 1407
+        "fresh": 1406,
+        "thumb": 1
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 1,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 2
+        "flow_warnings": 10
       }
     },
     {
@@ -5114,7 +5116,7 @@
         "elf_entry": "0x1860"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3ab4ceb379a8301b__libspvendordata.so/decompile-index.json",
-      "index_sha256": "c907a0d176caba3747330daa6cd926a91958261ae48636dc9576dd589b3f82bd",
+      "index_sha256": "ba1be61e7a85fa89bb89d996e7d6d0be647d8b897a080b9f54cd6f5144b45be1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspvendordata.so.c"
       ],
@@ -5140,7 +5142,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -5155,7 +5157,7 @@
         "elf_entry": "0x42015d98"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3c2cffa7bbdc85ad__libdbus-1.so.3.8.12/decompile-index.json",
-      "index_sha256": "a1bae949c1eb6df5211d2f2588bb025c88a43feeb9a751e313b0057d628fd0d2",
+      "index_sha256": "d080bd43feda150a8743f0fc7c0291a555125eb38f16d1fb53b0bd367d9d1835",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdbus-1.so.3.8.12.c"
       ],
@@ -5181,7 +5183,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 5
+        "flow_warnings": 20
       }
     },
     {
@@ -5239,7 +5241,7 @@
         "elf_entry": "0xb80"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3ca8d9503989fbb4__libmtdev.so/decompile-index.json",
-      "index_sha256": "bf3b103fe68100ff80f8db4b6e99b39cb091cd7a6457a2e3e1f6fb6c0ecf4b25",
+      "index_sha256": "10b4fd7fc178f4eaa23be0622387b07b3deb09faa431c305739a35e799559629",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libmtdev.so.c",
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libmtdev.so.1.c",
@@ -5267,7 +5269,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -5325,7 +5327,7 @@
         "elf_entry": "0x10d09"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3d7a79c2bb9c15fa__procrank/decompile-index.json",
-      "index_sha256": "0f781d36cd6616588cdbf418f84115e12af661f19f56e46972ad682257fdf08d",
+      "index_sha256": "f18a9d8a15463445e1266d29ce904a811101b55eeb50a2b5d798142a9bef418b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/procrank.c"
       ],
@@ -5351,7 +5353,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -5366,7 +5368,7 @@
         "elf_entry": "0x2e7c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3db2092a8e6d3240__libnsl-2.30.so/decompile-index.json",
-      "index_sha256": "ddad4105b782f37620ab1bc305f71d8e15454d8405bf1961941c4c35bc6e5fd6",
+      "index_sha256": "0efbf7d6d3b49fca115600f6294fb0c821a30dec6114bcb7fd961cd2015a33c9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libnsl-2.30.so.c"
       ],
@@ -5392,7 +5394,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -5407,7 +5409,7 @@
         "elf_entry": "0x62ec"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3e16c497e0932a48__libwifi_common.so.1.12.4/decompile-index.json",
-      "index_sha256": "89c1bdc3059e454efe0c88ad66cc3c9d289d4d5f3538a92ae98cdcaccccc628b",
+      "index_sha256": "455d0b4d7b33d84ac27059467156d895d71fa64782b216b88d04cf7653f66bb2",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libwifi_common.so.1.12.4.c"
       ],
@@ -5433,7 +5435,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 5
       }
     },
     {
@@ -5489,7 +5491,7 @@
         "elf_entry": "0x113d5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3e8897ebbe5619a0__flash_erase/decompile-index.json",
-      "index_sha256": "35cccc41177c72d3bb2e53be838a334907b26c660881a8e0a5ccbc96a4a2029a",
+      "index_sha256": "0c2edadf5145fa0f00f160dd4abc1bcdc256fc951cdfd94e3110e11b7a7bc918",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/flash_erase.c"
       ],
@@ -5515,7 +5517,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -5530,7 +5532,7 @@
         "elf_entry": "0xa30c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/404a7a666158e4a8__glib-compile-resources/decompile-index.json",
-      "index_sha256": "6ea69733269742dd57df92276cf930a495c5d713a3b101e1e6f55d2b455f45ca",
+      "index_sha256": "93a95c3086140b3cec8b1ba4c3a0dd136c99cbb84d1459336dacad7d0fdd5ed9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/glib-compile-resources.c"
       ],
@@ -5556,7 +5558,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -5694,7 +5696,7 @@
         "elf_entry": "0x18135"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4244ea8131ae4c2d__device_server/decompile-index.json",
-      "index_sha256": "ff90f8e93340c363ef2bdfe456faeb259589753173a0cbf2fb1c9157deffdd44",
+      "index_sha256": "207bfde0742d222854a1115c98bba0d8dcf13aa1c02d9142cdfd1b48fb189aa9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/device_server.c"
       ],
@@ -5720,7 +5722,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -5940,7 +5942,7 @@
         "elf_entry": "0x1370"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/44e6278deb53dfc4__libnss_db-2.30.so/decompile-index.json",
-      "index_sha256": "01d610f36375a98e641a5f63e2b182444dcc88feafa1f20e4819b82b57f6f32d",
+      "index_sha256": "af2a812be5716c0c876e2e0ffcc71e2ac64a27ba53b5b490b3fe05be32e8ccc7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libnss_db-2.30.so.c"
       ],
@@ -5968,7 +5970,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 2
       }
     },
     {
@@ -5983,7 +5985,7 @@
         "elf_entry": "0x87c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/452bdd461f348b35__libadriver.so.2.14.4/decompile-index.json",
-      "index_sha256": "88c80b6856e9a8951325c34f5875459293af3a7938146b685352267b01a42610",
+      "index_sha256": "dadb7016c1ccfb829d286023c3ec376edc0c7e5acdf96f5bd1c153ec9ebfbb77",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libadriver.so.2.14.4.c"
       ],
@@ -6009,7 +6011,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -6024,7 +6026,7 @@
         "elf_entry": "0x1129d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4773f8520017d953__dfbdump/decompile-index.json",
-      "index_sha256": "6301e2bcaa1b6acbbf6a28f6d3ebdc1afbaf8ebbdb9d6ec287dfd88fbd75715f",
+      "index_sha256": "87d6d93aaefbd98b3d5d4a7b583a9226ff39f261d34b77df4e813126b533bded",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dfbdump.c"
       ],
@@ -6050,7 +6052,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -6065,7 +6067,7 @@
         "elf_entry": "0x12250"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/47a827e34496f004__libgfortran.so.5.0.0/decompile-index.json",
-      "index_sha256": "7b3abb074e6309b23a77082c376db5a7d3330104726e5c78e34d36dcfbf48891",
+      "index_sha256": "67825934f2c410def39cdec67aff25ccb13beb89f9d9c188366b35ffde45bdc6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libgfortran.so.5.0.0.c"
       ],
@@ -6091,7 +6093,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 2
+        "flow_warnings": 3
       }
     },
     {
@@ -6147,7 +6149,7 @@
         "elf_entry": "0x2c08"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4816c48856aa21a2__libusb-1.0.so.0.1.0/decompile-index.json",
-      "index_sha256": "91842141c930e127437ba6dd52955044dde2e883d64e4fc2cb9584ea7186b51e",
+      "index_sha256": "1e4afd3a3774bca74eb7330a78a52b95c556d5b9427482fd02dd67c3c631bcd6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libusb-1.0.so.0.1.0.c"
       ],
@@ -6173,7 +6175,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -6188,7 +6190,7 @@
         "elf_entry": "0x6d2c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/48b863e989879f05__libmedialibrary.so.2.20.4/decompile-index.json",
-      "index_sha256": "159049f277a6eb926c370be55d59fa99622df5abcb1e4d4a444c1a46e42dc94e",
+      "index_sha256": "784df93cbcf774556ef15f2d00cad6fe73bfa962f53b4944adba4cef51e66bde",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libmedialibrary.so.2.20.4.c"
       ],
@@ -6214,7 +6216,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -6229,7 +6231,7 @@
         "elf_entry": "0x2cd8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/48da0adb70dad696__libqjpeg.so/decompile-index.json",
-      "index_sha256": "a8f4b576485e5aa19f07e4daec8df28809fd0c193493668c5c5d497fe790d2b6",
+      "index_sha256": "d210facf921ea5cdd65adfa70c293bfaf50515d1429e471745552c52617166dd",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/imageformats/libqjpeg.so.c"
       ],
@@ -6255,7 +6257,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -6393,7 +6395,7 @@
         "elf_entry": "0x1034"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4c2b951076cfd473__libdns_sd.so.1/decompile-index.json",
-      "index_sha256": "98cba33f7d57b90c179f12b940a711b7827d8dcad11bd809399621262cf8e4f5",
+      "index_sha256": "c587aef5855fafd3f02a77a5ac407174fe2d6cae57158085eaead622845341d1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdns_sd.so.1.c"
       ],
@@ -6419,7 +6421,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -6557,7 +6559,7 @@
         "elf_entry": "0x26ff0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4e382c837a1305c4__libbluetooth_service.so/decompile-index.json",
-      "index_sha256": "d9f6e7c52380e21ae571b814e96f88f11f0716df56d1692b0dcc7643b1c877c3",
+      "index_sha256": "0416ea462dbd6e25d7d207af875de23d8884f7ea8357c9dd3c50f0ad45e51a06",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbluetooth_service.so.c"
       ],
@@ -6583,7 +6585,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 16
       }
     },
     {
@@ -6639,7 +6641,7 @@
         "elf_entry": "0x112b5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5003583ba806d3df__djpeg/decompile-index.json",
-      "index_sha256": "33acc786478a336eeee375f73f3414c9d2e14543a1e5ad2af3b7b196c21a21d9",
+      "index_sha256": "3c4b6db02a40969427fcbfdc05438ebfc7c87b0791c401e1f3771c396ef2dcdb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/djpeg.c"
       ],
@@ -6665,7 +6667,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -6680,7 +6682,7 @@
         "elf_entry": "0x46a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/500e21328f6257d0__libubsan.so.1.0.0/decompile-index.json",
-      "index_sha256": "aef72301776c04879aa1457c2a742f86134386a301f81e8ac281024dd63800bf",
+      "index_sha256": "829c17ca7fc1c12527bdca4b7197a142e2280169a736974dda12787d81ff6d52",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libubsan.so.1.0.0.c"
       ],
@@ -6706,7 +6708,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 2
+        "flow_warnings": 5
       }
     },
     {
@@ -7008,7 +7010,7 @@
         "elf_entry": "0x5dc0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5387cca1d159578a__libdirect-1.6.so.0.3.0/decompile-index.json",
-      "index_sha256": "7afbc308ba10a3abf48ca3e76edf86a59928a10c9868063bc40c197f4b395de2",
+      "index_sha256": "05624b37617a255960c623f7996363abd5f724a855026c8c4e0c33a6ca26dbde",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdirect-1.6.so.0.3.0.c"
       ],
@@ -7034,7 +7036,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 7
       }
     },
     {
@@ -7049,7 +7051,7 @@
         "elf_entry": "0x8b50"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/53a130a6cafe4657__libqoffscreen.so/decompile-index.json",
-      "index_sha256": "035ca2254cf41adc2460a1cf7e57465c9078c6272b9eb8fbf8a455f0e62491b2",
+      "index_sha256": "34eebc36142d021c9a9a2975427b7f196590e69fd24b8fe2f2a311fb6c425783",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/platforms/libqoffscreen.so.c"
       ],
@@ -7075,7 +7077,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -7131,7 +7133,7 @@
         "elf_entry": "0x3920"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/54fef6a5cb3484fc__libCJsonObject.so.1.0.0/decompile-index.json",
-      "index_sha256": "3527422b9a22d39af1cb280ea1c1546c587ed85ca1363a15b2552184b2ea4052",
+      "index_sha256": "b0cbc6f60df0dcf1e2cf97022e77f2b8eb8d1dea357a51f947aa4a1ff403f7c5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libCJsonObject.so.1.0.0.c"
       ],
@@ -7213,7 +7215,7 @@
         "elf_entry": "0x1a22d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5679ba03f7a309ec__wpa_supplicant/decompile-index.json",
-      "index_sha256": "f6afb8e5d6a124d81ac0f4d79cbef99955aa56fb9220a02ead88b1c0e16ae2d0",
+      "index_sha256": "8cbc9680fdbbb6f5f87dae835489d5f30589826ad518ab48cf0eee317908c44c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/wpa_supplicant.c"
       ],
@@ -7239,7 +7241,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 68
+        "flow_warnings": 118
       }
     },
     {
@@ -7295,7 +7297,7 @@
         "elf_entry": "0x21ec"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/58030cce55031241__libqevdevkeyboardplugin.so/decompile-index.json",
-      "index_sha256": "f248c5542837fcba867fde66953c2b253df1c0c6914352e673559af110584029",
+      "index_sha256": "9c5ff61319ed09f422eb63067d665b67e12877b5c3b631786777b92bfa2731fa",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/generic/libqevdevkeyboardplugin.so.c"
       ],
@@ -7321,7 +7323,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -7418,7 +7420,7 @@
         "elf_entry": "0x7a40"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/592eee3438ee9631__libqtaudio_magicsound.so.1.0.0/decompile-index.json",
-      "index_sha256": "394d26d0b6c4a1bd6f63080106679efeff9cabc6ff2186ddcc0caf8d2f83b2fc",
+      "index_sha256": "1bcd0e93ff5e4442fab0ba1843e0538b801eaa4c3cb93e09efd6762181294458",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/audio/libqtaudio_magicsound.so.1.0.0.c"
       ],
@@ -7434,7 +7436,7 @@
         "external": 139,
         "entries": 503,
         "functions": 364,
-        "unconfirmed": 72,
+        "unconfirmed": 71,
         "truncated": 0
       },
       "body_sources": {
@@ -7444,7 +7446,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -7500,7 +7502,7 @@
         "elf_entry": "0x117ad"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5a56c348753a46f6__eggplayer/decompile-index.json",
-      "index_sha256": "19af9675788ad7a15262d3038aa59b662dc516e7d4a2bbabcfd59312dc27cf79",
+      "index_sha256": "1289672e45abebf60df5b06659613226b712d5e3710aa89d744f82cc3f9ee17b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/eggplayer.c"
       ],
@@ -7526,7 +7528,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -7582,7 +7584,7 @@
         "elf_entry": "0x4c70"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5b470b1e6486fd60__libbt_extra.so/decompile-index.json",
-      "index_sha256": "db10e5d47b1be29e535b1b20b78efcba17f848574357ae1746dc60a3a2d59bdd",
+      "index_sha256": "eb767227b21c953ebf3cd1c14466eb792935068c29617db6eaead97192a5795f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbt_extra.so.c"
       ],
@@ -7608,7 +7610,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 33
       }
     },
     {
@@ -7623,7 +7625,7 @@
         "elf_entry": "0x42096e5c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5c48e5b437ef8006__libinfomodule.so/decompile-index.json",
-      "index_sha256": "82c556f201e5108e3a0ee0fb720970f3711b6dc1f30a78b2e69aa60a60c4d5a9",
+      "index_sha256": "34f62b28b25a9dbea1689892854aa4846a47a3b29fd25b3f1b636ba65a019fc2",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/default/libinfomodule.so.c"
       ],
@@ -7639,7 +7641,7 @@
         "external": 91,
         "entries": 485,
         "functions": 394,
-        "unconfirmed": 64,
+        "unconfirmed": 48,
         "truncated": 0
       },
       "body_sources": {
@@ -7649,7 +7651,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -7664,7 +7666,7 @@
         "elf_entry": "0xae28"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5c5b8521cf710635__libqtaccessiblewidgets.so/decompile-index.json",
-      "index_sha256": "296a8141a2867113ab4c7a06ed4eac2567d19c5bf29e6b11c8fe9e94648764e1",
+      "index_sha256": "73260abacab876bfa653beade493313ccef086667082beb95eb58a5fa5604534",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/accessible/libqtaccessiblewidgets.so.c"
       ],
@@ -7690,7 +7692,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 2
+        "flow_warnings": 13
       }
     },
     {
@@ -7828,7 +7830,7 @@
         "elf_entry": "0x10dc5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5ecfb7ff6714eb71__fw_printenv/decompile-index.json",
-      "index_sha256": "1a6dbcaec7f150fbec18b3e06d89192799d1be943437648656a896f2cd3eaf25",
+      "index_sha256": "3f675a1b92f177d1f231e5599b43ea848897620bd3c082b4aa12862b247e7bee",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/sbin/fw_printenv.c"
       ],
@@ -7854,7 +7856,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -7951,7 +7953,7 @@
         "elf_entry": "0x18758"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/610345bd6aac961f__libusb_common.so.2.9.0/decompile-index.json",
-      "index_sha256": "6c1934d4be212305ce6288659062a99efed45455072c4e59b4912d657464996f",
+      "index_sha256": "a73261a7ac27e9ac4a571c204ca19e29b921119dbef9891da1055b5aa3f7db5a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libusb_common.so.2.9.0.c"
       ],
@@ -7977,7 +7979,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 45
       }
     },
     {
@@ -8074,7 +8076,7 @@
         "elf_entry": "0x65f8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/62e9ee5e99c2b768__libnl-3.so.200.26.0/decompile-index.json",
-      "index_sha256": "4e5570c8aab40b7270cb93a07f4c4689b816bade93c40a02285945dc246c7502",
+      "index_sha256": "3da613df3414025543e459dbf6af8c99750ee2fcae527be73f4df721fd50215a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl-3.so.200.26.0.c"
       ],
@@ -8100,7 +8102,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 5
+        "flow_warnings": 7
       }
     },
     {
@@ -8238,7 +8240,7 @@
         "elf_entry": "0x9b28"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/656930b3d75bfbea__libqdirectfb.so/decompile-index.json",
-      "index_sha256": "3a2440ee816275fee3a3e78dd87e3dc2fb69382cf84b1a0be50c7fd187f2f4a2",
+      "index_sha256": "9d07b3acb7c5f67a92c066ff9bdb4b9ea84033c95a234e933ed0a2ef184b2b18",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/platforms/libqdirectfb.so.c"
       ],
@@ -8264,7 +8266,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 12
       }
     },
     {
@@ -8320,7 +8322,7 @@
         "elf_entry": "0x61d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/67b71963d486457c__libwifi_common.so.1.11.3/decompile-index.json",
-      "index_sha256": "654a40f524210d7f15fc8c4db41372c887e969a28dda95e4af72acc83ddace2f",
+      "index_sha256": "0d7b82cf4c858dc4690e1df6eea39f82c84cb28c7299428998ee69a0da08e29a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libwifi_common.so.1.11.3.c"
       ],
@@ -8346,7 +8348,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -8361,7 +8363,7 @@
         "elf_entry": "0x7ba0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/67e4701ad9daac62__libavutil.so.54.15.100/decompile-index.json",
-      "index_sha256": "057a6c1cccdbf4b5c0de70c8477ad40bfbbbc96df5c9f3ef83a26ab3d4ca0c29",
+      "index_sha256": "0f385f55ea98c8b0bda4640b99e8c420e8fe53b01ef14d2e82804e1a5eb6caeb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libavutil.so.54.15.100.c"
       ],
@@ -8387,7 +8389,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 7
       }
     },
     {
@@ -8402,7 +8404,7 @@
         "elf_entry": "0x421c0998"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/684b49f95b700e96__libdl-2.30.so/decompile-index.json",
-      "index_sha256": "e40a8cc49670d86b8d50299d18ee3e37e43a9f14cf90ad59256dc0fb883bf697",
+      "index_sha256": "063e5ab723b88a608fff910053dfdbf4c8b00124196db888b53fdcb21d46ef82",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libdl-2.30.so.c"
       ],
@@ -8428,7 +8430,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -8484,7 +8486,7 @@
         "elf_entry": "0x115b1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/69047fcda5e5f035__as_spaudiosetting/decompile-index.json",
-      "index_sha256": "ae43b9240a9e039d2de173338b755e9050e497ac92ce00850672a2df07480e55",
+      "index_sha256": "8e932e0a04a3e478f07544e17f9ec548ef471835d0ad9b0edd94bec31a9476db",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/as_spaudiosetting.c"
       ],
@@ -8510,7 +8512,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -8566,7 +8568,7 @@
         "elf_entry": "0xe8b8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/69364faeb3db107f__libavformat.so.56.15.102/decompile-index.json",
-      "index_sha256": "08fb97f8cc4350d3431155ea4627ba27a155ddb504674c0a8824082154836c01",
+      "index_sha256": "f4ebf2118fcec73ef9c6519b06e3d490a4924a74f6ecbe76f96473973e43b75e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libavformat.so.56.15.102.c"
       ],
@@ -8592,7 +8594,7 @@
         "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 6
+        "flow_warnings": 13
       }
     },
     {
@@ -8608,7 +8610,7 @@
         "elf_entry": "0x4ee0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/696b0fb66cc52288__libnetwork_common.so.1.1.2/decompile-index.json",
-      "index_sha256": "cf04bb3f652028cdc57072dfa762a44aba62586fdeb40fae76b82811cac71b5c",
+      "index_sha256": "e64c241f9d459d870ddeffa909872a0e6fa7312656317868499614a2a16adb53",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnetwork_common.so.1.1.2.c",
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnetwork_common.so.1.1.3.c"
@@ -8635,7 +8637,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -8650,7 +8652,7 @@
         "elf_entry": "0x140e9"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6985dce7a3cb7930__resourcemanager/decompile-index.json",
-      "index_sha256": "7157809293abbc031b8f3ce24644076f2ef22d34eabddaa3185675ed8cfbcc08",
+      "index_sha256": "69a2fd688a299dab1278cd78a09bb4046df75f3a0edeb82a5eb8803f2d469199",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/resourcemanager.c"
       ],
@@ -8676,7 +8678,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -8814,7 +8816,7 @@
         "elf_entry": "0x2798"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6cb9992747609823__libvolume_client.so.2.4.1/decompile-index.json",
-      "index_sha256": "4f7bc06f3abe0b08f671d5b4291b087b956cd0056a0230a3bc8e52ce528d8374",
+      "index_sha256": "61ed8e4490cf826f190e4287955a27f193b6101a47b88bfc7d584d0b1e54aeda",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvolume_client.so.2.4.1.c"
       ],
@@ -8840,7 +8842,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -8855,7 +8857,7 @@
         "elf_entry": "0x113a1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6de15518796253f4__audioplayer/decompile-index.json",
-      "index_sha256": "7f9a1b9fd650ce766879a5b481188446c4e9d4b3ff5cf49be27ee6c9594cf4d8",
+      "index_sha256": "7fb21172fb5ad5a9236648f7d4b089f7c040ca625e8a9e86cbb25e30afc37c27",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/audioplayer.c"
       ],
@@ -8881,7 +8883,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 2
       }
     },
     {
@@ -8896,7 +8898,7 @@
         "elf_entry": "0x1a70"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6dfac197282a4c4e__libz.so.1.2.8/decompile-index.json",
-      "index_sha256": "205e2a0164d438d1dbd8ff630077c5494f49c6c1e93d7dd24b42baa032265daa",
+      "index_sha256": "411da123c5653e74f5544862d1dc5edd399581b4f2802897445b1d0fabcd10e7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libz.so.1.2.8.c"
       ],
@@ -8922,7 +8924,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -8979,7 +8981,7 @@
         "elf_entry": "0xc1c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6ff639559cc98809__libQt5Xml.so.5.3.2/decompile-index.json",
-      "index_sha256": "4e7a5b34aa8ad3a630d02b53a098628923d2b5710166a2cfe2673774a87dfc08",
+      "index_sha256": "37ee9454da7ce12eadba0a17e7d25bf35509cd33a5eaceef1050e05ee1e81b24",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Xml.so.5.3.2.c"
       ],
@@ -9005,7 +9007,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 16
       }
     },
     {
@@ -9104,7 +9106,7 @@
         "elf_entry": "0x3028c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/72367d1f258316ef__libaws-cpp-sdk-core.so/decompile-index.json",
-      "index_sha256": "9fb4d0f28dcf72c200465e6483a3f8b1ec786980c56153cb64e97253fc348cf1",
+      "index_sha256": "4bb534cf586c45b4bce1f3f3536be570364f6dcb8e644eb888083598e825dbd6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libaws-cpp-sdk-core.so.c"
       ],
@@ -9120,7 +9122,7 @@
         "external": 700,
         "entries": 36258,
         "functions": 35558,
-        "unconfirmed": 8656,
+        "unconfirmed": 8655,
         "truncated": 0
       },
       "body_sources": {
@@ -9186,7 +9188,7 @@
         "elf_entry": "0x14869"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/742cb7fe2dd7f94e__Launcher/decompile-index.json",
-      "index_sha256": "051e1094b99c321fa3bab7e265d27f1062ff02efac31f4e34e168d53fc4f4cb0",
+      "index_sha256": "6df10ef224fe6370a214cca76a50373f96a2a9b7bc5d6f5e4d29e141bc2b20b7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/bin/Launcher.c"
       ],
@@ -9202,7 +9204,7 @@
         "external": 89,
         "entries": 289,
         "functions": 200,
-        "unconfirmed": 41,
+        "unconfirmed": 23,
         "truncated": 0
       },
       "body_sources": {
@@ -9227,7 +9229,7 @@
         "elf_entry": "0x1998"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/74a0d9d9514dca48__libQt5Concurrent.so.5.3.2/decompile-index.json",
-      "index_sha256": "68af9fbdea3740557ca468cbc85d91a2e6551cd2661b4ccf862ca9e6457dbb23",
+      "index_sha256": "8540d58955f6a5d4cfdfc015948851e8c1a3df8b1605c852958ca99e3df6c22f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Concurrent.so.5.3.2.c"
       ],
@@ -9253,7 +9255,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -9268,7 +9270,7 @@
         "elf_entry": "0x41dc"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/752765ff9e97d0d5__libpowermanagermodule.so/decompile-index.json",
-      "index_sha256": "edf431054386d5b9cd1217b8c1e59eefe610a172e62f6ca80d796f6368d50884",
+      "index_sha256": "0e2933e35c6061fccf07993fb79584cdee754a424c134c9605a56daf9c2c5012",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libpowermanagermodule.so.c"
       ],
@@ -9284,7 +9286,7 @@
         "external": 82,
         "entries": 278,
         "functions": 196,
-        "unconfirmed": 47,
+        "unconfirmed": 38,
         "truncated": 0
       },
       "body_sources": {
@@ -9294,7 +9296,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -9391,7 +9393,7 @@
         "elf_entry": "0x2e70"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/767b7019d3548cbf__libvideoservice.so/decompile-index.json",
-      "index_sha256": "24c390fe12e9b76a459132a7fe64c6483ca6df4d03a10f3f55a5c1394e01d82e",
+      "index_sha256": "e4727d6b0501534c89cb629c598b298dafcce8011e63898fc0742b7fbd881b78",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvideoservice.so.c"
       ],
@@ -9417,7 +9419,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -9473,7 +9475,7 @@
         "elf_entry": "0x9a8c0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/decompile-index.json",
-      "index_sha256": "2f61a9c9461d5658ac1470388214b2da84a19747b2edc2958e11d3e256b86646",
+      "index_sha256": "bc1c0318c0a98cd62c7d86efeb975435491b80b96202ba5bb4cadd383b9be4d6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/activity/default/libdashclustoractivity.so.c"
       ],
@@ -9489,7 +9491,7 @@
         "external": 1157,
         "entries": 8618,
         "functions": 7461,
-        "unconfirmed": 2142,
+        "unconfirmed": 1476,
         "truncated": 0
       },
       "body_sources": {
@@ -9499,7 +9501,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 88
+        "flow_warnings": 145
       }
     },
     {
@@ -9514,7 +9516,7 @@
         "elf_entry": "0x3540"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/7875e463d45754ee__libfusion-1.6.so.0.3.0/decompile-index.json",
-      "index_sha256": "3ee8195a0944ac0426605a2ca6928d8abca0750aa18b2659d905d8db73b74641",
+      "index_sha256": "880142969c6d15d853bb1d6ea5e461f6bb45e76a2168c16ffa5fed477d4d9c18",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libfusion-1.6.so.0.3.0.c"
       ],
@@ -9540,7 +9542,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -9555,7 +9557,7 @@
         "elf_entry": "0xfa0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/78bff8c253e00050__libidirectfbimageprovider_png.so/decompile-index.json",
-      "index_sha256": "170c24d66235798037a42050abb2d15ae4bdf295e5e773545bcdc183d009aad6",
+      "index_sha256": "5434f7b8500692a40c676173c40b925dbbf649aeb3fb1cd37dbb42572307da70",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_png.so.c"
       ],
@@ -9581,7 +9583,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -9596,7 +9598,7 @@
         "elf_entry": "0x421a12a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/78deb020e57a2caa__liblog.so/decompile-index.json",
-      "index_sha256": "4f829263ee1728d557081c5032a4b673370585b52f283e29d7441b63c24a01ce",
+      "index_sha256": "bc42c5da0f2c0f3ded15e413ff9ee36bce71f620d9feeec08883f5b07accf914",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/liblog.so.c"
       ],
@@ -9622,7 +9624,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -9842,7 +9844,7 @@
         "elf_entry": "0x386d0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/7d4a2c87ab55d8af__libcfeasyconnect.so/decompile-index.json",
-      "index_sha256": "3bb088fc4b63ea116602bafe6e90a4dbba0a3c88a658c0a527b146d0aad9e1a6",
+      "index_sha256": "e9303509f20f88d1162b2d97da71ef1747c55ed7779dd7e4927a82e535e6074c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/activity/libcfeasyconnect.so.c"
       ],
@@ -9858,7 +9860,7 @@
         "external": 612,
         "entries": 3262,
         "functions": 2650,
-        "unconfirmed": 594,
+        "unconfirmed": 368,
         "truncated": 0
       },
       "body_sources": {
@@ -9868,7 +9870,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 19
+        "flow_warnings": 43
       }
     },
     {
@@ -10172,7 +10174,7 @@
         "elf_entry": "0xdd0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/811bcafd45eca177__libidirectfbfont_ft2.so/decompile-index.json",
-      "index_sha256": "21e5c010892990727fe09ff312c7021e6aaf356820ffe040851e02d5f380a389",
+      "index_sha256": "a88feb19ed25a4d5b5dd386c5a9bea3ffb3fdc567462669bb29223b4fdb9eaa5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBFont/libidirectfbfont_ft2.so.c"
       ],
@@ -10198,7 +10200,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -10254,7 +10256,7 @@
         "elf_entry": "0x14e8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8342156c0f5f4778__libcorkscrew.so/decompile-index.json",
-      "index_sha256": "013408727db14c95feeceb08e189da0fb00e67b5f833c7424eb6e3d56ae404f1",
+      "index_sha256": "cb9a8957d97251bedaf63ac2e1d3d8deb794e05812ff00eec72f06cd5195c110",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcorkscrew.so.c"
       ],
@@ -10280,7 +10282,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -10295,7 +10297,7 @@
         "elf_entry": "0x20d60"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8345475ab3b62a71__libbt-ipc.so/decompile-index.json",
-      "index_sha256": "4abea19359baf6abd3ccf6c5281f7f773e9345328b38719656b89894de3e9be3",
+      "index_sha256": "392d40ce464cd4ec9ceaf8ddaf40c287b064395cf3efa56ede4d5b6120dc4664",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/BW2231/libbt-ipc.so.c"
       ],
@@ -10325,7 +10327,7 @@
         "candidates": 272,
         "truncated_bodies": 2,
         "truncated_candidates": 2,
-        "flow_warnings": 3
+        "flow_warnings": 22
       }
     },
     {
@@ -10381,7 +10383,7 @@
         "elf_entry": "0x1a4c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/83f07417e6825778__libnss_files-2.30.so/decompile-index.json",
-      "index_sha256": "50ff0c70a8c68b1c46302e04f17fb632483ae933adfe4384ce4c782092789ce0",
+      "index_sha256": "a8680d8d4d409e428a3562ca12972aff9acffb755e1997e02922fe93026112b8",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libnss_files-2.30.so.c"
       ],
@@ -10422,7 +10424,7 @@
         "elf_entry": "0xa94"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8459f4fc6ee9d591__libts.so.0.7.1/decompile-index.json",
-      "index_sha256": "b336f005c9910cdd4e9346f7ae2e4757f36cd0ccb803d1205a84b464ed2df3dc",
+      "index_sha256": "069f3e76c4f09fe73c2d118a23f4ac5a2bc1c1cfdf18bada3796d960088d2013",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libts.so.0.7.1.c"
       ],
@@ -10448,7 +10450,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -10463,7 +10465,7 @@
         "elf_entry": "0x17b0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8477e054a7975ecf__libgocdfu.so/decompile-index.json",
-      "index_sha256": "7fb5a70c0e26640f489717136e9c094e6f1842ee7a452e6a0856b443135b6605",
+      "index_sha256": "3aded7ae5dcccad2467e9d40bc7169a1101a48c9e7309be01bbbabcd0b790353",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libgocdfu.so.c"
       ],
@@ -10489,7 +10491,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -10504,7 +10506,7 @@
         "elf_entry": "0xf68"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/84a3986b7f067b7f__libthread_db-1.0.so/decompile-index.json",
-      "index_sha256": "a02769322c575dcfd4c1c301637f6022994d8400a45bf99d06fad02be1f8b3e1",
+      "index_sha256": "467fcc81256407f4bfae06dc78158f9b940a6502ad0d3f7819ca50a162e571a4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libthread_db-1.0.so.c"
       ],
@@ -10530,7 +10532,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -10588,7 +10590,7 @@
         "elf_entry": "0x2034"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/86497437fe8df17a__libspchannel.so.2.20.4/decompile-index.json",
-      "index_sha256": "f2ec13caf9afe457c4c51580f1aa0147cc5b7c36e6664ef68dd88ed365cefdce",
+      "index_sha256": "f60ba6e6928321ca93725e5a100ce2ef38bdebfee8a981d231b554a49335333a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspchannel.so.2.20.4.c"
       ],
@@ -10614,7 +10616,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -10629,7 +10631,7 @@
         "elf_entry": "0x36ac"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/868eb91e9d2037cc__libdispap.so/decompile-index.json",
-      "index_sha256": "84dcf62993797d56edfef47c961627ed65b07ff48f976bdf4475447309e5921b",
+      "index_sha256": "5736b9abfdfe8aae4294328bc8f4cd5737936faae2726d191c89ce19d17cd2ff",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdispap.so.c"
       ],
@@ -10655,7 +10657,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 88
       }
     },
     {
@@ -10918,7 +10920,7 @@
         "elf_entry": "0x420548c0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8a59b35734790d4f__libpng16.so.16.37.0/decompile-index.json",
-      "index_sha256": "06c42742605dfa0c727863dc906397e7b2e2f8cace82abd189dd02f619709de1",
+      "index_sha256": "09b514ac2afc552031e26d44960b08bad476f8b372ff6dffdab7791a26ee0006",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libpng16.so.16.37.0.c"
       ],
@@ -10944,7 +10946,7 @@
         "candidates": 0,
         "truncated_bodies": 2,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 13
       }
     },
     {
@@ -10959,7 +10961,7 @@
         "elf_entry": "0x54818"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8a9f8bdda003995b__libsetupviews.so.1.0.0/decompile-index.json",
-      "index_sha256": "339ea7b33342dc078ff77d2735b02731b0573d2aa97f1f0c95d032d38e91a246",
+      "index_sha256": "0a4419efd3ca0743989320de11972928d3ac72fc320362d9080d574735cb4f42",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libsetupviews.so.1.0.0.c"
       ],
@@ -10975,7 +10977,7 @@
         "external": 823,
         "entries": 3983,
         "functions": 3160,
-        "unconfirmed": 444,
+        "unconfirmed": 439,
         "truncated": 1
       },
       "body_sources": {
@@ -10985,7 +10987,7 @@
         "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 5
       }
     },
     {
@@ -11041,7 +11043,7 @@
         "elf_entry": "0xb8f0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8b1fb7408c4f9ba6__libutils.so/decompile-index.json",
-      "index_sha256": "351183eb260ac98658a9b2e6cf7cb1e3322d463da5ac2c91a37425f4b19af3ff",
+      "index_sha256": "9e65dc9a4ec0fb27c5a5d65a8a0619cdbb529e7a90e4665497c5ebf5e421b554",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libutils.so.c"
       ],
@@ -11067,7 +11069,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 10
       }
     },
     {
@@ -11082,7 +11084,7 @@
         "elf_entry": "0x1678"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8b3bd96572f06650__libopus.so.0.5.3/decompile-index.json",
-      "index_sha256": "54092154f1f5d4488abc5560bd72ec84d3b4c336987c1963c5efc2258450dce6",
+      "index_sha256": "9cbc17a108362e14cc189071ecc0f03edfeb0ca420a5debaf2ce7ccd72a72bf8",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libopus.so.0.5.3.c"
       ],
@@ -11108,7 +11110,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -11205,7 +11207,7 @@
         "elf_entry": "0x3e8c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8de8b326862f9905__libusb_client.so.2.9.0/decompile-index.json",
-      "index_sha256": "1ae18e3c9827bbe3a4a4fed26d1628101f0bca3c1dc33168e8aa06f7306a08e2",
+      "index_sha256": "7e4ac4dde650debb5942a76f557fad0fc59db1b970a440ce4c43051758fc66ea",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libusb_client.so.2.9.0.c"
       ],
@@ -11231,7 +11233,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 31
       }
     },
     {
@@ -11246,7 +11248,7 @@
         "elf_entry": "0x583c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8f07c527f2e7d8f7__libsppfc.so/decompile-index.json",
-      "index_sha256": "785f4e33e97b106b7402cf6c97b126a68a1a5fc32bb889a959fa7a6b5ceb1e6c",
+      "index_sha256": "00d9af57f26dc9d238c1ad3b711aec306cab42c013770ad24b8c75cfaed2e6c7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libsppfc.so.c"
       ],
@@ -11272,7 +11274,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 48
       }
     },
     {
@@ -11287,7 +11289,7 @@
         "elf_entry": "0x10d09"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8f68be288fe2a672__flashcp/decompile-index.json",
-      "index_sha256": "264779a7d4e60da99f2d346db94c1c6f7f833e31d5484f5d72499ea54fcf0dce",
+      "index_sha256": "e607370b13ff0986130c9e950b86144766c0ec6093b11373998155a0fd624e16",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/flashcp.c"
       ],
@@ -11313,7 +11315,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -11328,7 +11330,7 @@
         "elf_entry": "0x6bb0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8fee5b8d6914b398__libsqlite3.so.0.8.6/decompile-index.json",
-      "index_sha256": "8a98d14ff8555b19794f6ececd85a01c7100c85d11276087f4e5f3b61d822e49",
+      "index_sha256": "52a1038d931205743ca694e1f79995320b707d737d07d9d286f382f0d2b48401",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libsqlite3.so.0.8.6.c"
       ],
@@ -11358,7 +11360,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 4
+        "flow_warnings": 33
       }
     },
     {
@@ -11414,7 +11416,7 @@
         "elf_entry": "0x35d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/916698f4f53fd7cb__libplaybackservice.so/decompile-index.json",
-      "index_sha256": "ca5cd7d5a723a3646cc598efbcc381052a7a45e16aa707f71e5bc5dca997f067",
+      "index_sha256": "dfa35ddeb83eb5bec2b03847edc9525c3433afa1aa90b085d4ecd31b9521cbdf",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libplaybackservice.so.c"
       ],
@@ -11440,7 +11442,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 27
       }
     },
     {
@@ -11619,7 +11621,7 @@
         "elf_entry": "0xb890"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9809d3b501d1cc21__libprotobuf-lite.so.8.0.0/decompile-index.json",
-      "index_sha256": "b5cdc59b8c24104ca0608a574d3ff3093423dff7fb00b3e63a6be3661d87f433",
+      "index_sha256": "c43e2099a414dad59aa89b5eaf6bf9439d21a4b894e011577dd9aa8ddfd0a164",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libprotobuf-lite.so.8.0.0.c"
       ],
@@ -11645,7 +11647,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 7
       }
     },
     {
@@ -11660,7 +11662,7 @@
         "elf_entry": "0xa10"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9814e58551d2e694__libbt_pfc.so/decompile-index.json",
-      "index_sha256": "c404a90dc464701699feea3cba8105d8a70d030bf7a374e812a127330e11ca49",
+      "index_sha256": "906f434ac03a79cbb6c02921325d4366c30acfab5ceefea44de15662b0be2770",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbt_pfc.so.c"
       ],
@@ -11686,7 +11688,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -11825,7 +11827,7 @@
         "elf_entry": "0x828"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9a3384a470e75720__libtransport.so.1.0.2/decompile-index.json",
-      "index_sha256": "cb9233dbd004a6a5604cb1819d0ccd29ef7cb2f8928061140887f7f78ec59021",
+      "index_sha256": "4301d9ab9b022cd55129873fb730c1fa402afc5ddce34a94ffe47520acf25b18",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libtransport.so.1.0.2.c"
       ],
@@ -11851,7 +11853,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -11866,7 +11868,7 @@
         "elf_entry": "0x1f2c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9a6a41a3395570ae__libxml2.so.2.9.4/decompile-index.json",
-      "index_sha256": "1c5ebcbd368d8d90d169ca45ec7da30de529a63259d91ad13dac7facb0617afb",
+      "index_sha256": "ddac914c5c605980517b22ee83a70cd5d836f45d481d221280ad1ffa01d4662b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libxml2.so.2.9.4.c"
       ],
@@ -11892,7 +11894,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 15
+        "flow_warnings": 24
       }
     },
     {
@@ -11948,7 +11950,7 @@
         "elf_entry": "0x12038"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9ae26c44a36bd774__libssl.so.1.1/decompile-index.json",
-      "index_sha256": "73880cbf2dee736b4544dd9164f393b2b6df38f27fdfddeca5d142bb01707e62",
+      "index_sha256": "61cf3b58af4cb9dba068fbde35a4dfcff77bd8296974326b31ca9c0a04d060f0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libssl.so.1.1.c"
       ],
@@ -11974,7 +11976,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 2
+        "flow_warnings": 13
       }
     },
     {
@@ -11989,7 +11991,7 @@
         "elf_entry": "0x1d6e0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9b9e4da323b1b4cc__libxml2.so.2.7.8/decompile-index.json",
-      "index_sha256": "e517d637916e25e8fcfbd8f1dc1de78ebc1e5b3483ea5fd693ad43ce1718fdf3",
+      "index_sha256": "30eeda098201660cc78bba3cf691685d707c96220b77f3e91fba2632d8ab354f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libxml2.so.2.7.8.c"
       ],
@@ -12015,7 +12017,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 16
+        "flow_warnings": 26
       }
     },
     {
@@ -12112,7 +12114,7 @@
         "elf_entry": "0x19a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9c91d945bc30dfdb__libdirectfbwm_default.so/decompile-index.json",
-      "index_sha256": "5a9175244fa0b3b13d39d22d3e5e42c34ce8f8e17b682e704e9be4e6d2c5f5f7",
+      "index_sha256": "8966490c22a75c32533d2d664c111add8028d23d72318c5e66e96f16f78e40fe",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/wm/libdirectfbwm_default.so.c"
       ],
@@ -12138,7 +12140,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -12153,7 +12155,7 @@
         "elf_entry": "0x11111"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9d295f0e251a7cf7__dfbfx/decompile-index.json",
-      "index_sha256": "d15f1d167716a84d62939a7886c45753eb4ea524021c896a1935523c8554ea26",
+      "index_sha256": "75059c7413c6f2374cb4117759588ee35c87c24049dd0e714ae4af6916358640",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dfbfx.c"
       ],
@@ -12179,7 +12181,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -12317,7 +12319,7 @@
         "elf_entry": "0x2528"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a0b13ce1304360d3__libfdk-aac.so.2.0.1/decompile-index.json",
-      "index_sha256": "4154cb168e3059555bf2a746a0c2bde142fba073b308039e6426c3060a51d27e",
+      "index_sha256": "f475d053c202768defd2cfcb46c36050d72a5052c6aeea09c32643d9004c507b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libfdk-aac.so.2.0.1.c"
       ],
@@ -12343,7 +12345,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -12358,7 +12360,7 @@
         "elf_entry": "0x1125d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a2cb5ee66a2ff93d__dbus-monitor/decompile-index.json",
-      "index_sha256": "95f16e111cd8bab8ca42cf1e5c50088893b6603364cc14b9a42ebf85eb045475",
+      "index_sha256": "57ee39a9d1269a82dea1840415db3731cace4452385a70ab22928ac68bb4ce12",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dbus-monitor.c"
       ],
@@ -12384,7 +12386,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -12399,7 +12401,7 @@
         "elf_entry": "0x7d70"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a3866a6433706791__libgomp.so.1.0.0/decompile-index.json",
-      "index_sha256": "6b19502c6dbb6b0f58a938b20b1923b8f26dd213336a80313f945e1fcc666db2",
+      "index_sha256": "6fb645f47b27c7535780513fea5eb18353bc9979110685e569e111bdca58df69",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libgomp.so.1.0.0.c"
       ],
@@ -12425,7 +12427,7 @@
         "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 5
+        "flow_warnings": 16
       }
     },
     {
@@ -12481,7 +12483,7 @@
         "elf_entry": "0x18a60"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a4e36ed1d5a8fb76__libbinder.so/decompile-index.json",
-      "index_sha256": "ae8c5bfec1dae58449fb702726a10da8c41d21df37742c9e3f46ec76a8f57b8e",
+      "index_sha256": "03bdceb47e16e19a21ce8012fec9cfeae86698f1030329bea791f8f4bd353e44",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbinder.so.c"
       ],
@@ -12507,7 +12509,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -12522,7 +12524,7 @@
         "elf_entry": "0x1c408"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a61f742ae43a2b13__libvehiclesignalmodule.so/decompile-index.json",
-      "index_sha256": "11be9400338bca32f282797eb71bdd23c19ef1453f6381bd067b6d2501ab1d7a",
+      "index_sha256": "b208d173201d6f8805eb75040d3fa2b39c3b4b6aba40e58d2f2c9485a3d49bcd",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libvehiclesignalmodule.so.c"
       ],
@@ -12538,7 +12540,7 @@
         "external": 255,
         "entries": 1414,
         "functions": 1159,
-        "unconfirmed": 268,
+        "unconfirmed": 229,
         "truncated": 0
       },
       "body_sources": {
@@ -12548,7 +12550,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 2
+        "flow_warnings": 17
       }
     },
     {
@@ -12563,7 +12565,7 @@
         "elf_entry": "0x20638"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/decompile-index.json",
-      "index_sha256": "3544c67a7ddc1e26485b02a1322cb0c43dc670bfc3c65b121ef499e3839acc3d",
+      "index_sha256": "f23a5f78404578dd6599be7a82805d16d4c4ebad344e52dd1ba24113816480be",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libapis.so.1.0.0.c"
       ],
@@ -12579,7 +12581,7 @@
         "external": 393,
         "entries": 2105,
         "functions": 1712,
-        "unconfirmed": 269,
+        "unconfirmed": 236,
         "truncated": 0
       },
       "body_sources": {
@@ -12589,7 +12591,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 2
+        "flow_warnings": 12
       }
     },
     {
@@ -12645,7 +12647,7 @@
         "elf_entry": "0x6694"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/decompile-index.json",
-      "index_sha256": "a36ac9ccd31f34949cca3efa1290a4d9e3d9a2deacb3ee0c9f5754bef2fa251b",
+      "index_sha256": "2efd66121f3521c65469981a4c5a3992d4b18735c677985d91cc2a4fc0a34756",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libbt936module.so.c"
       ],
@@ -12661,7 +12663,7 @@
         "external": 101,
         "entries": 435,
         "functions": 334,
-        "unconfirmed": 76,
+        "unconfirmed": 63,
         "truncated": 0
       },
       "body_sources": {
@@ -12671,7 +12673,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -12768,7 +12770,7 @@
         "elf_entry": "0x2be8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a97ec21d73c363a6__libspeasyconnect.so.2.3.16/decompile-index.json",
-      "index_sha256": "74965e3caf1db26d786a8c19079b0b5d4c49919542dbb209a26ddec437616091",
+      "index_sha256": "aa580eea5258e1cb4a5f9a44ac9d20d53de91144b4bb183218aa4b85f6b6d5da",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspeasyconnect.so.2.3.16.c"
       ],
@@ -12794,7 +12796,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -12973,7 +12975,7 @@
         "elf_entry": "0x3134"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ac544f5595966a74__libuevent_observer.so.2.0.1/decompile-index.json",
-      "index_sha256": "d01a18f90cd753d6d929e6d0bc6708526de5211f9a70a1305091e0f33db49284",
+      "index_sha256": "d120baff628d7fa742bd7145558849a375af5af719bd1e6be029ebe50483aa22",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libuevent_observer.so.2.0.1.c"
       ],
@@ -12999,7 +13001,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -13178,7 +13180,7 @@
         "elf_entry": "0x420cf488"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b05ce8d43cd0453b__libgcc_s.so.1/decompile-index.json",
-      "index_sha256": "1b00e4ea633878556d300503ca63f72806b6a30b6fd0728996508facfa3402a1",
+      "index_sha256": "1bdd63539ededed2e2140f221f70e1a9b8994c0a65b3c987835f1aa88c97ab09",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libgcc_s.so.1.c"
       ],
@@ -13204,7 +13206,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -13219,7 +13221,7 @@
         "elf_entry": "0xda098"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/decompile-index.json",
-      "index_sha256": "67f8d945cb41ca316acd2689a00af8bd9d51ca2d7dc6ad6f326bc863de0ecd8e",
+      "index_sha256": "5f99b8e4246c3a1e7729ca94753a5d18a22e5e4f8b126b534e01c48a6dd1431b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libECSDK.so.c"
       ],
@@ -13237,7 +13239,7 @@
         "external": 275,
         "entries": 13463,
         "functions": 13188,
-        "unconfirmed": 5706,
+        "unconfirmed": 5705,
         "truncated": 0
       },
       "body_sources": {
@@ -13248,7 +13250,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 67
+        "flow_warnings": 281
       }
     },
     {
@@ -13263,7 +13265,7 @@
         "elf_entry": "0x1144d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b08c75857dcd12d5__uirender/decompile-index.json",
-      "index_sha256": "da1be7f756d020abef024df0486915ca1fe609e68f96c5748e79cc36087b1d42",
+      "index_sha256": "9993ea7ec05518a2c8ebc453bd01485d13de60b582208fd984ecc73695fe3fa9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/uirender.c"
       ],
@@ -13289,7 +13291,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -13345,7 +13347,7 @@
         "elf_entry": "0x8a78"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b11f241821a60768__libGAL.so/decompile-index.json",
-      "index_sha256": "86f78732dbf2dbfbd84d31c227ea5ad16fa69f4e12afc8636706a56d5ebf5d2d",
+      "index_sha256": "5c1d3a7508fbb0c3ec5afd368d420873747a3c1fd72b513b0b7fdedf36c1e5ac",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGAL.so.c"
       ],
@@ -13371,7 +13373,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -13550,7 +13552,7 @@
         "elf_entry": "0x2aa0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b3f24538e88a050e__libjpeg.so.62.2.0/decompile-index.json",
-      "index_sha256": "1e47c3843d82b16ffe35bf6490b6a2ac368d26ec5dff1e8f3f4820d91bc535dc",
+      "index_sha256": "9c82cf85ea1292eb410afb5301b6a9cf7920a963d6275f58beece97aa90ed4ad",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libjpeg.so.62.2.0.c"
       ],
@@ -13576,7 +13578,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 24
       }
     },
     {
@@ -13799,7 +13801,7 @@
         "elf_entry": "0x126e5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b64546b9b8774309__adbd/decompile-index.json",
-      "index_sha256": "b0f594cab10447b6482b515bbb360a07d59428e15a56da3d4e94249bb8ca0faf",
+      "index_sha256": "c834dda4d60dba53259e1c85a90cd95ad008fdfd7c50097bb65f25a0b7181850",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/sbin/adbd.c"
       ],
@@ -13825,7 +13827,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 10
       }
     },
     {
@@ -13840,7 +13842,7 @@
         "elf_entry": "0x4798"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b6dfd55f819111ef__libpng16.so.16.2.0/decompile-index.json",
-      "index_sha256": "59dc63adb718de8843a9cd35d1487fda1c0fe2c5fe5fe14db23e58b32947c99c",
+      "index_sha256": "53fe1bf797514dc90b85947b5a4ea0deb67ccc2ebe6e1256cfa7473896cddeea",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libpng16.so.16.2.0.c"
       ],
@@ -13866,7 +13868,7 @@
         "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 14
       }
     },
     {
@@ -13881,7 +13883,7 @@
         "elf_entry": "0x3140"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b751fd79e429948c__libxrpc.so/decompile-index.json",
-      "index_sha256": "607a8c07ba30a7481877a02f211aef7e372cdebb0739d46108d845a64273fb74",
+      "index_sha256": "08210e16a6a6fc54e55ef5a062db1fe33823e6d7eb3aa9277b2b3034bd40490d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libxrpc.so.c"
       ],
@@ -13907,7 +13909,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -13922,7 +13924,7 @@
         "elf_entry": "0x5910"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b764c16a61c513d2__libbt-vendor.so/decompile-index.json",
-      "index_sha256": "83e94eda1c6297c5d9c7544b6d89cf7148c6752d72ea56c58f2a4478541627d4",
+      "index_sha256": "706fd2fcc9942eecc41196e4e72551d6085c8192331e6bca1eec66b489ee6a73",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbt-vendor.so.c"
       ],
@@ -13948,7 +13950,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 9
       }
     },
     {
@@ -14086,7 +14088,7 @@
         "elf_entry": "0x41acd2d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b8c94e0b1bc16be0__libQt5Gui.so.5.3.2/decompile-index.json",
-      "index_sha256": "4fdf19c28b1780d2d6822c0b6a713f8391284e4fecad8d923b2989af1032e81c",
+      "index_sha256": "d709f8b88944ee5cef0c8f3a4ea5592bbb04f501f058e80d85729c494669ff95",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Gui.so.5.3.2.c"
       ],
@@ -14114,7 +14116,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 7
+        "flow_warnings": 152
       }
     },
     {
@@ -14293,7 +14295,7 @@
         "elf_entry": "0x42128bc8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/bbab109bfa7f25f5__libsysset.so.1.0.0/decompile-index.json",
-      "index_sha256": "e6459dd56ac498dbd422b14f03d5ca8301ef57a3e6ed183a26b5c9baf7293041",
+      "index_sha256": "f72a234019549b211ba9bb1b2aa85a5d18c0bc2f0deb9872aad8070d6c8dd98d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libsysset.so.1.0.0.c"
       ],
@@ -14309,7 +14311,7 @@
         "external": 95,
         "entries": 318,
         "functions": 223,
-        "unconfirmed": 33,
+        "unconfirmed": 32,
         "truncated": 0
       },
       "body_sources": {
@@ -14335,7 +14337,7 @@
         "elf_entry": "0x5358"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/bc1263a6d0ead4f2__libnetlink_detector.so.2.0.9/decompile-index.json",
-      "index_sha256": "8011c0c6fa3079fccc06b1aa0aa95a8c98453ab89610ff24d3f0d007f6516452",
+      "index_sha256": "3b2c78127c3f26b45ef56f5f1a20396ae800b8e13affb4d5bdab05281351874a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnetlink_detector.so.2.0.9.c",
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnetlink_detector.so.2.1.0.c"
@@ -14362,7 +14364,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -14459,7 +14461,7 @@
         "elf_entry": "0x11945"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/bdb3758b52a62a02__nanddump/decompile-index.json",
-      "index_sha256": "3f744472d3ee6fbcd375c2399ab1c544560b0fa2e070c87e1756d7320b1221f6",
+      "index_sha256": "5c788a3ee7f185b8c3a2d34b12ddd5d6641f9b19707a0a697369bc009032b5c6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/nanddump.c"
       ],
@@ -14485,7 +14487,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -14541,7 +14543,7 @@
         "elf_entry": "0x6df8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/beb2dd53c05d497a__libotamodule.so/decompile-index.json",
-      "index_sha256": "96d59601e12f175f20b8da8196bcc1283c90723b0c2a6b922f24e05b1e3545dc",
+      "index_sha256": "e83fcd3dbc11d9e0d3b6a80f0e4eab056ae1da3dde7e37b78bb4f006244e4f93",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libotamodule.so.c"
       ],
@@ -14557,7 +14559,7 @@
         "external": 116,
         "entries": 493,
         "functions": 377,
-        "unconfirmed": 71,
+        "unconfirmed": 33,
         "truncated": 0
       },
       "body_sources": {
@@ -14567,7 +14569,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 2
       }
     },
     {
@@ -14623,7 +14625,7 @@
         "elf_entry": "0x23d0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/bf16e3500ba54074__libvideo.so/decompile-index.json",
-      "index_sha256": "ed4a7d8351002ade0e27619eca7ffebb454209d5a559f0f1799cac033f9097b3",
+      "index_sha256": "bf0e158816b5fb9fed3aeb9d87510e131490b541f4aa7e963fceafc3f1750c9c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvideo.so.c"
       ],
@@ -14649,7 +14651,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -14664,7 +14666,7 @@
         "elf_entry": "0x113e1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c0ad4cecb025755c__neweggplayer/decompile-index.json",
-      "index_sha256": "3206333dc5eaf4f1618ab21895abcde82c0f2cd7eb8059f61ecc067c035d9069",
+      "index_sha256": "343d33327b68bdc83ffae807128b8cb15c33dcca751949a0ab674757aa35f327",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/neweggplayer.c"
       ],
@@ -14690,7 +14692,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -14705,7 +14707,7 @@
         "elf_entry": "0xa558"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c0b017a7ed67ea19__gst-play-1.0/decompile-index.json",
-      "index_sha256": "fae33f7b85cd92c285a073cc27ee0055e920143f56cc600f4ad8fcf3726d8d3b",
+      "index_sha256": "f9bea7c3ad65ca34872f23cf5e617d3b926c7e26aa6936031c7aac63e74cc0d1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/gst-play-1.0.c"
       ],
@@ -14731,7 +14733,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -14787,7 +14789,7 @@
         "elf_entry": "0x10b95"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c3575462cc8f2ce1__dfbdumpinput/decompile-index.json",
-      "index_sha256": "db5a59300e44301e3ec37094d87e619a2e3f7d3acfe50d01c3f743e55d38e752",
+      "index_sha256": "88c9d33e8f1f14e45e5f31aa50fc0ad0707258208e63b6909367a8b3c1f910db",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dfbdumpinput.c"
       ],
@@ -14813,7 +14815,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -14910,7 +14912,7 @@
         "elf_entry": "0x41031338"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c507d71f78601ebb__liblut8res.so.1.0.0/decompile-index.json",
-      "index_sha256": "87533bc84bbaa8709c0a161ac3e108c123aeef44d5742bda35be5c1193a28937",
+      "index_sha256": "3684c9e65d62beae0f0fbcfb127bf21214e3a54568668859a8054d714ae73a84",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/liblut8res.so.1.0.0.c"
       ],
@@ -14926,7 +14928,7 @@
         "external": 31,
         "entries": 90,
         "functions": 59,
-        "unconfirmed": 10,
+        "unconfirmed": 8,
         "truncated": 0
       },
       "body_sources": {
@@ -14951,7 +14953,7 @@
         "elf_entry": "0xa358"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c5a3fe2dd5f6061a__libaiot.so/decompile-index.json",
-      "index_sha256": "45e5de6c65eae9e271f9a82de230f03b7452cba5bfef57fe522137a60ef7dd12",
+      "index_sha256": "6f81af25e1e171a359e025819a2782d5123680d5df37b66b3844bf2735e6afe9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libaiot.so.c"
       ],
@@ -14977,7 +14979,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 4
+        "flow_warnings": 37
       }
     },
     {
@@ -14992,7 +14994,7 @@
         "elf_entry": "0x11015"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c6998926adf46277__mtdinfo/decompile-index.json",
-      "index_sha256": "c0f03afc5c95fa270e7d4f7ce1d551b95b0a955ac1e6fb6405e1659a4d2fd6ae",
+      "index_sha256": "18676ad8bf2f5f32f1f2f36f1e2e5c1d9a4795c8c925adb3cf4d8fce843a5115",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/mtdinfo.c"
       ],
@@ -15018,7 +15020,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -15033,7 +15035,7 @@
         "elf_entry": "0x2518"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c84650758526fcdc__libdirectfb_gal.so/decompile-index.json",
-      "index_sha256": "e5be9fddd0b897720392e809997cf466e95410f2e97cd412e465d7c2ab2dfdda",
+      "index_sha256": "2914c145b45431ee58fae45e685eca035135fbd029b0e73ac6f7d7a6dba858ec",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/gfxdrivers/libdirectfb_gal.so.c"
       ],
@@ -15059,7 +15061,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -15074,7 +15076,7 @@
         "elf_entry": "0x2f48"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c9a950711dcd994c__libvolume_manager.so.2.4.1/decompile-index.json",
-      "index_sha256": "ff8a5f954d1733fa342c424859ae82066f2a86289f3936ff6e8c361cd1b13b80",
+      "index_sha256": "a43d70365ad2bea157fac7e1b344d123451c472ff202a2c045ca5bee7ed7f770",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvolume_manager.so.2.4.1.c"
       ],
@@ -15100,7 +15102,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 5
       }
     },
     {
@@ -15156,7 +15158,7 @@
         "elf_entry": "0xf3c0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ca9525c4e73f6467__libavfilter.so.5.2.103/decompile-index.json",
-      "index_sha256": "0ca274265df5b0171c06e968b5a8958e2fd67517edf5902c72b6bc998283b87b",
+      "index_sha256": "b309396e970453a1e05091dbc309ada62789a55fcd7b5aacb9dd58fe77145d8a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libavfilter.so.5.2.103.c"
       ],
@@ -15182,7 +15184,7 @@
         "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 6
       }
     },
     {
@@ -15279,7 +15281,7 @@
         "elf_entry": "0xf60"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/cc4424c08acab886__libspaccessory_manager.so.2.20.4/decompile-index.json",
-      "index_sha256": "d44b058aad22bf85591775c35e7f3211c6a4fd30c18448ed31a281d6a58ed0a3",
+      "index_sha256": "1535a00742c277cdf795ac4a3d86625228c2b65ed3e10cb775871fbf45eee71b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspaccessory_manager.so.2.20.4.c"
       ],
@@ -15305,7 +15307,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -15320,7 +15322,7 @@
         "elf_entry": "0x80a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/cd53f9b9fba4778f__libfreetype.so.6.11.1/decompile-index.json",
-      "index_sha256": "fec81d61e858570153221c682a43ea81b79192d1551ae4967426e208325440c4",
+      "index_sha256": "796fdd2230121786568788a947fb945ec0ab5574bfa18901146f983bb40cd8ff",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libfreetype.so.6.11.1.c"
       ],
@@ -15347,7 +15349,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 6
+        "flow_warnings": 40
       }
     },
     {
@@ -15403,7 +15405,7 @@
         "elf_entry": "0x14f8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/cf4fdb2da5f34076__libaudio_converter.so.1.0.1/decompile-index.json",
-      "index_sha256": "c415595e7a08f6f038e795655c12087eb3e8571b96bab4e6b26471718cf19d9b",
+      "index_sha256": "75a93d484ad7ce5f8e96d2d660ad598b90a56aec140439352f036e07b1a7cfbb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libaudio_converter.so.1.0.1.c"
       ],
@@ -15444,7 +15446,7 @@
         "elf_entry": "0x11d00"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d024c878345d837a__libQt5DBus.so.5.3.2/decompile-index.json",
-      "index_sha256": "24cc4c5ea16071c18580479ae1ac36e036896fd2c5dc351e5c295b45caf86505",
+      "index_sha256": "fea5cde8433ed0f57e6610f3bbfba4ff4551a75864c0692e45d2f76818fecd50",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5DBus.so.5.3.2.c"
       ],
@@ -15470,7 +15472,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -15485,7 +15487,7 @@
         "elf_entry": "0xa41c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d0974f5acc886410__gst-discoverer-1.0/decompile-index.json",
-      "index_sha256": "f409d0453a551f3dd7aba1e195cda3170ddf1e90b9dbb4fd43c451fd2ee8b247",
+      "index_sha256": "c1022b274f6fac3c49f2f9b047fceb128f71ce1af14b14f57bf401efb3a5b0e4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/gst-discoverer-1.0.c"
       ],
@@ -15511,7 +15513,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -15526,7 +15528,7 @@
         "elf_entry": "0x1a3a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d0a0d17a1e227eaa__libavcodec.so.56.13.100/decompile-index.json",
-      "index_sha256": "4203ef5c85796a20017f5143b4ab78bb234244b43746df794e59d4b255ef3fd3",
+      "index_sha256": "b2695213769b4841db05aac2ef9454bc1c78288f056d5758c5aa40235e78cb69",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libavcodec.so.56.13.100.c"
       ],
@@ -15554,7 +15556,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 17
+        "flow_warnings": 58
       }
     },
     {
@@ -15610,7 +15612,7 @@
         "elf_entry": "0x16348"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d0f8399a764649b8__libwapm.so/decompile-index.json",
-      "index_sha256": "7af222ab946540534c44903a6b5275a3ff8dd7505abf5971733ce62dc339dd3e",
+      "index_sha256": "37f763b4516014aa28005c2b8a5c4c089a661b3136b360cae869e50f295fdaf1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libwapm.so.c"
       ],
@@ -15636,7 +15638,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 19
       }
     },
     {
@@ -15651,7 +15653,7 @@
         "elf_entry": "0x6020"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d1a97fce8689d359__libbt-ipc.so/decompile-index.json",
-      "index_sha256": "3c34c8fc72b1d58e408e166a89f9f1a783fee1c4bf0e1dffc1f52c9c399f6805",
+      "index_sha256": "b5d5392091414a661b957dac4b71777427e80ac9c8e5cb42466ecae1ea079fd8",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbt-ipc.so.c"
       ],
@@ -15677,7 +15679,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -15733,7 +15735,7 @@
         "elf_entry": "0x10689"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d310870cdea621e2__timestamp/decompile-index.json",
-      "index_sha256": "f1b69b692bdfe5ce52b4f155fa18d6414437066e5d3056f6a1ca4c474bc05221",
+      "index_sha256": "47cadbacff6eee013ac6db1f8a20ff9b2f520b170b029ba72778e01c01b60d76",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/timestamp.c"
       ],
@@ -15759,7 +15761,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -15817,7 +15819,7 @@
         "elf_entry": "0x9358"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d3d19c6fe31e9310__speexdec/decompile-index.json",
-      "index_sha256": "810bdf98826f51a479c016900e1367aae896abc33f4f72889abad3339a6c8ef3",
+      "index_sha256": "4091ad01f7d398829a638c6a345326a5302708206774bfc887d3b0f4fea8c74d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/speexdec.c"
       ],
@@ -15843,7 +15845,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -15858,7 +15860,7 @@
         "elf_entry": "0x2638"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d4b78d66072ad675__libdevice_detector_2_0.so.0.0.0/decompile-index.json",
-      "index_sha256": "1ff9caea97f1ef02f016cf51bf27f1545786bbef931680f96193ac81cb02ded0",
+      "index_sha256": "dc460480e16306be229eac0c998209c5794e441369f162630eac043170a289f6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdevice_detector_2_0.so.0.0.0.c"
       ],
@@ -15884,7 +15886,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -15899,7 +15901,7 @@
         "elf_entry": "0xe98"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d4d6fd6b0e79aa9c__libdirectfb_devmem.so/decompile-index.json",
-      "index_sha256": "b126e8ff7f14f7ef6b2d4a3ea06941114391800d0061ceded39becb619d48c49",
+      "index_sha256": "2b7b8f20a73fda02ca66817821120ee6a80f172e38f406060b2f5bc4b36dfb3f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_devmem.so.c"
       ],
@@ -15925,7 +15927,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -16022,7 +16024,7 @@
         "elf_entry": "0x95d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d881fa359905ed6c__gst-stats-1.0/decompile-index.json",
-      "index_sha256": "31b8e54994bbb1b6ee8ec7eb2a8d1ca608f20d848adddb7daad13744ef6547bc",
+      "index_sha256": "747a8c2af707a058a3237607659382793c22dbbf5cacd774faabb39aa1750fbf",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/gst-stats-1.0.c"
       ],
@@ -16048,7 +16050,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -16186,7 +16188,7 @@
         "elf_entry": "0x41000a00"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d9ca928c857c8a6f__ld-2.30.so/decompile-index.json",
-      "index_sha256": "def76b834ebff9c5014998c259a4eec6195123b74b105f02069f5654afd545b1",
+      "index_sha256": "464f5ceed80ea7583307e87e52997b7c5bd8a39e67ba146aedbe83180e75c920",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/ld-2.30.so.c"
       ],
@@ -16210,7 +16212,7 @@
         "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 5
+        "flow_warnings": 11
       }
     },
     {
@@ -16225,7 +16227,7 @@
         "elf_entry": "0x67b0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/da030de40894a185__librtkvnd.so/decompile-index.json",
-      "index_sha256": "afeec77d2783126264549c6b5bb4619153b800c2a4d02938ff6b8446c1a95923",
+      "index_sha256": "5be2d0845050564801f8aac8c756ff2976520915cb9a81e5373252b46a117cbf",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/BW2231/librtkvnd.so.c"
       ],
@@ -16251,7 +16253,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 8
       }
     },
     {
@@ -16307,7 +16309,7 @@
         "elf_entry": "0xce8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/db9314eb91587c9b__libidirectfbvideoprovider_gif.so/decompile-index.json",
-      "index_sha256": "f83e7707e9d98c102ec3d52df39792c9363dd7cce0afff8df5902a42e59ffdf8",
+      "index_sha256": "6321f87032769b891e39b6e616a1cecf5d2b1c805f0224d81a1677bbe3c6d21b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBVideoProvider/libidirectfbvideoprovider_gif.so.c"
       ],
@@ -16333,7 +16335,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -16348,7 +16350,7 @@
         "elf_entry": "0xd2d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/dc3e0c47ea19ca89__libdevice_common.so.2.0.6/decompile-index.json",
-      "index_sha256": "7a26971b4fa4a70cd3b3778d0e718ac15c99e547387e39b2a8664e0f4c5f61a6",
+      "index_sha256": "bd2535d1c5d0cb1a669beaaaae631f393930be33ff3e67db4686cdba6de4c145",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdevice_common.so.2.0.6.c"
       ],
@@ -16374,7 +16376,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 8
       }
     },
     {
@@ -16430,7 +16432,7 @@
         "elf_entry": "0x11ae1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/dd01bab74ee17653__dbus-send/decompile-index.json",
-      "index_sha256": "d3484f332e3250dd9ebcb962f1b174a46f8bedad9dd3d765f10e7d8901e59df7",
+      "index_sha256": "6d0d8da74ebe263d9544fcd0a6573d7b52744fb4e7d98a91e479825101d24cf9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dbus-send.c"
       ],
@@ -16456,7 +16458,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -16594,7 +16596,7 @@
         "elf_entry": "0x6da0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/df7669cd75e3d203__libprettymediaplayer.so.1.0.0/decompile-index.json",
-      "index_sha256": "9938346d5db7593d1c12892896e72d2bc14597e9c6b1ec7e4f778f85983f994f",
+      "index_sha256": "6426889232c5aa8b2df7d3bc4e1b582c35aab770dcb060c6d9333cc0d1c96404",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/mediaservice/libprettymediaplayer.so.1.0.0.c"
       ],
@@ -16610,7 +16612,7 @@
         "external": 137,
         "entries": 430,
         "functions": 293,
-        "unconfirmed": 50,
+        "unconfirmed": 48,
         "truncated": 0
       },
       "body_sources": {
@@ -16620,7 +16622,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -16676,7 +16678,7 @@
         "elf_entry": "0x0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e0ed2ceca31a88c9__cfg80211.ko/decompile-index.json",
-      "index_sha256": "c999579bfd11c37ea0887df38afa9eae2fd9c437aaf8c6ee7c850006da390d34",
+      "index_sha256": "3cc59be676e191782bdf0f19737abf1248aeeee57d53461508c98914fa751c1c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/drivers/cfg80211.ko.c"
       ],
@@ -16717,7 +16719,7 @@
         "elf_entry": "0x1640"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e2e8e4df31f55554__libswresample.so.1.1.100/decompile-index.json",
-      "index_sha256": "a257c0da0379ea33608156f531ecae455e72a2ead3ffd32f9c93e9541ffd8f7a",
+      "index_sha256": "ab9dbe87a8312f9c521333c909995548886ef63876b0131ca933269e18836448",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libswresample.so.1.1.100.c"
       ],
@@ -16743,7 +16745,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 4
       }
     },
     {
@@ -16881,7 +16883,7 @@
         "elf_entry": "0x1e6c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e50ebf498a5bfaac__libasan.so.5.0.0/decompile-index.json",
-      "index_sha256": "eff43bda5510b4ea505d2a58eaa0c7a95935b9e400e529033cb0f8b622616ed8",
+      "index_sha256": "9c3662091e54a90b9579625e2bbd0882e80b6a246c5822ccd2f075935d012d06",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libasan.so.5.0.0.c"
       ],
@@ -16909,7 +16911,7 @@
         "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 4
+        "flow_warnings": 333
       }
     },
     {
@@ -16924,7 +16926,7 @@
         "elf_entry": "0x0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e55393bc0794a894__8733bs.ko/decompile-index.json",
-      "index_sha256": "880af8809811eb3be3c3faed258e6a84bebf9f59bd0dd2e443d6c946e0d3de18",
+      "index_sha256": "a571a46e09c9e08800ccacdf08353713faaa340dccfd414ec191782984d0e2b0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/drivers/8733bs.ko.c"
       ],
@@ -16950,7 +16952,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -16965,7 +16967,7 @@
         "elf_entry": "0x12779"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e6daafef12f83c56__init/decompile-index.json",
-      "index_sha256": "b1539edff443dc125db9d69f85970ff4cd471867d543a67033085d83ba30cc2b",
+      "index_sha256": "fb687769977a4ece9a322279c08967fb464c54ad368ac3b2514506cc42eea057",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/bin/init.c"
       ],
@@ -16991,7 +16993,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -17047,7 +17049,7 @@
         "elf_entry": "0x10bf4"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e91125b7fb7f477c__libresourcemanager_client.so/decompile-index.json",
-      "index_sha256": "681cf17f3f138a8313f471cb6e44885cc603a8331a9c62ac51f2ead6948828cd",
+      "index_sha256": "533aefd60e4c3967d4a014c8cdc6d0ca2b728f6f45e2f4e799757ac415f61025",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libresourcemanager_client.so.c"
       ],
@@ -17073,7 +17075,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 10
       }
     },
     {
@@ -17088,7 +17090,7 @@
         "elf_entry": "0x1cb54"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e924c936f5afb939__libspbluetooth.so/decompile-index.json",
-      "index_sha256": "585402e213168d03571ef150dbf7e0176e739794a27e0fd7d6e23c94277aaee4",
+      "index_sha256": "3d23885577c381886a66568a958b3110f752d28f8d4f1c3329fc7ecbb1c24636",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspbluetooth.so.c"
       ],
@@ -17114,7 +17116,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 2
+        "flow_warnings": 19
       }
     },
     {
@@ -17129,7 +17131,7 @@
         "elf_entry": "0x11151"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e9c4c1f99f88c51e__dfblayer/decompile-index.json",
-      "index_sha256": "c6e10be962f98f0f125bd0973d9b1c35f55c53949daa9744319c422cc3e8140c",
+      "index_sha256": "05bb16807c928d3dfd6cd097a82db1fe25dd3c6260439d191cd6f354868c8467",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dfblayer.c"
       ],
@@ -17155,7 +17157,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -17211,7 +17213,7 @@
         "elf_entry": "0x11781"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea2963047f03c1b8__mdnsd/decompile-index.json",
-      "index_sha256": "b21340c82205fe2500490b6fc9cf8490e1a3adcda35f7723fe44e265b0ecbbd5",
+      "index_sha256": "2f4b9a8a22b787535d29ce097a08b80236982307fa97deff34e91d3aafd429ef",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/mdnsd.c"
       ],
@@ -17237,7 +17239,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 5
+        "flow_warnings": 10
       }
     },
     {
@@ -17293,7 +17295,7 @@
         "elf_entry": "0x1fda8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/decompile-index.json",
-      "index_sha256": "57a9292ebb203ced03438d538c63fe540f2a442ebcb92bbe55865dabea2322dc",
+      "index_sha256": "a6c37d180720ef9fcbaa7fca44c84d0f349ec6d33bb20dcb69cade3007dde833",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/default/libmcucommodule.so.c"
       ],
@@ -17309,7 +17311,7 @@
         "external": 270,
         "entries": 2255,
         "functions": 1985,
-        "unconfirmed": 420,
+        "unconfirmed": 254,
         "truncated": 0
       },
       "body_sources": {
@@ -17319,7 +17321,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 4
+        "flow_warnings": 7
       }
     },
     {
@@ -17334,7 +17336,7 @@
         "elf_entry": "0x14830"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea9a04b782eae5c3__libeasyconnectmodule.so/decompile-index.json",
-      "index_sha256": "4655bf043f2a5f4eaecc41a1146d3ffb2b4291ce84eae52a4d67210ac85bdbd9",
+      "index_sha256": "697cdaf138050bb68a013c9b8a73e06660ed48b99f19eca3f4d8e6328c40ae77",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libeasyconnectmodule.so.c"
       ],
@@ -17350,7 +17352,7 @@
         "external": 178,
         "entries": 928,
         "functions": 750,
-        "unconfirmed": 119,
+        "unconfirmed": 91,
         "truncated": 0
       },
       "body_sources": {
@@ -17360,7 +17362,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 28
       }
     },
     {
@@ -17375,7 +17377,7 @@
         "elf_entry": "0x1690"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ead73ac29f3515b8__libturbojpeg.so.0.1.0/decompile-index.json",
-      "index_sha256": "d7f685b77f2fde9e37a060e5708691e02813efb8724b1e7d891077b4dcf27ea2",
+      "index_sha256": "fe16a98c753169f3c8efcd352388ec32e484f9bc02353fa95abcadb0c595cde2",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libturbojpeg.so.0.1.0.c"
       ],
@@ -17401,7 +17403,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 17
       }
     },
     {
@@ -17416,7 +17418,7 @@
         "elf_entry": "0x8bf4"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ebd278781ca7e1b1__libspfileplayer.so/decompile-index.json",
-      "index_sha256": "31ccdbf39f787094d0dd8cf9f892b079cf50a9480a9105b8a75b4ad5b6a8fb5c",
+      "index_sha256": "054531abe6c791d34b866ba5261ea1dde45c6fee00e38c4606179f3a6cc45843",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspfileplayer.so.c"
       ],
@@ -17442,7 +17444,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 125
       }
     },
     {
@@ -17457,7 +17459,7 @@
         "elf_entry": "0x42183490"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ec69f8d3d35fcc12__libcutils.so/decompile-index.json",
-      "index_sha256": "1d86cd6804af120c8695f0c60ae4ef298f49ab7b3644a4210903a12481fddf08",
+      "index_sha256": "d4d33be08b23bacdca3c552150906d4d269542ea9bfdbb5ead9e6ddc6d6a75c3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcutils.so.c"
       ],
@@ -17483,7 +17485,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -17539,7 +17541,7 @@
         "elf_entry": "0x4186cec0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ed68d961c125e2e2__libQt5Widgets.so.5.3.2/decompile-index.json",
-      "index_sha256": "da5150f83f39e03fb6a0809f42c78f6d6303686cd31881ba495a73f3d8c622a0",
+      "index_sha256": "14793d89b4aa9f1f6c5686f433dfdf6285d0d52b2d0159472ef3efe1b3212b09",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Widgets.so.5.3.2.c"
       ],
@@ -17555,7 +17557,7 @@
         "external": 1839,
         "entries": 16968,
         "functions": 15129,
-        "unconfirmed": 5863,
+        "unconfirmed": 5858,
         "truncated": 0
       },
       "body_sources": {
@@ -17565,7 +17567,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 21
+        "flow_warnings": 281
       }
     },
     {
@@ -17621,7 +17623,7 @@
         "elf_entry": "0x11349"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/edcf78b663932825__as_pctool_server/decompile-index.json",
-      "index_sha256": "d370892322db10071490b7683cce0292552f5e7ca65dd9e27ae6e8a2bf2675ff",
+      "index_sha256": "967674920542c54a81eaa24166df9f543b037bc41663584c52ac4ec43c84438e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/as_pctool_server.c"
       ],
@@ -17647,7 +17649,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -17703,7 +17705,7 @@
         "elf_entry": "0x41fe6728"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ee683ed67e651229__libcomwidgets.so.1.0.0/decompile-index.json",
-      "index_sha256": "15e94f29d97319ebc7e32b57e491e75628da55359178987c5cbe42979cf1af22",
+      "index_sha256": "5fc16b6e25c9d2e67cd51262b29ece9f4d2fd0b89c100b154abd8d72defc8e2a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libcomwidgets.so.1.0.0.c"
       ],
@@ -17729,7 +17731,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -17744,7 +17746,7 @@
         "elf_entry": "0x17818"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/decompile-index.json",
-      "index_sha256": "6de3f71929881168c998f5536552ae9da47e085be04c351a2ce1d6615f6d559e",
+      "index_sha256": "3fb11e0ec29fea41e341df75cc8c262e14abd15559542911f961728b113b254e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libdashclustormodule.so.c"
       ],
@@ -17760,7 +17762,7 @@
         "external": 254,
         "entries": 1580,
         "functions": 1326,
-        "unconfirmed": 328,
+        "unconfirmed": 224,
         "truncated": 0
       },
       "body_sources": {
@@ -17770,7 +17772,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 5
+        "flow_warnings": 10
       }
     },
     {
@@ -17826,7 +17828,7 @@
         "elf_entry": "0x11481"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ef3ff9657fe7377e__mount.exfat-fuse/decompile-index.json",
-      "index_sha256": "8dea3bb6d03431cc8cf3cc3d3d7f9da89cbda8cf332c78d3205ba045a006f64c",
+      "index_sha256": "584143a9410a0e1963ebfd1ad84a69015f1496219b36506b487a5697b7ec1b28",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/sbin/mount.exfat-fuse.c"
       ],
@@ -17852,7 +17854,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -17867,7 +17869,7 @@
         "elf_entry": "0xc4ac"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/efafeff9cf118705__libvolume_common.so.2.4.1/decompile-index.json",
-      "index_sha256": "9ed19f2aed82d2d8ccedd2c2d62adcd43e7901a3e4b2099d2fd58e4546b90ebf",
+      "index_sha256": "3add7588e2a663333dabd3cc6470835c6893edd8f44762625573585c31431275",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvolume_common.so.2.4.1.c"
       ],
@@ -17893,7 +17895,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 10
       }
     },
     {
@@ -17908,7 +17910,7 @@
         "elf_entry": "0x11a0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f066123991d2cd6d__libiwater_default.so/decompile-index.json",
-      "index_sha256": "9f0059a21d65c8cb37fa6e59fd8c358b4494990bbb2b6d108bd4f4bd6532c425",
+      "index_sha256": "1a58d1e9524479f8ed284bc4d13eb4a48c5e2a164526da370beb833b25af74af",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IWater/libiwater_default.so.c"
       ],
@@ -17934,7 +17936,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 2
       }
     },
     {
@@ -17949,7 +17951,7 @@
         "elf_entry": "0x10e39"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f0ea2528ed2ec97d__as_ctrl/decompile-index.json",
-      "index_sha256": "53305f464d553af2167ae4bda03d714c6533124571fd019e500dbb71a13d663d",
+      "index_sha256": "4d009c3a0ecb95359c3d5145aea321c7ee21c6b346e9e1848271b059010f5116",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/as_ctrl.c"
       ],
@@ -17975,7 +17977,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -17990,7 +17992,7 @@
         "elf_entry": "0x50000"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f17270f4d02e4ca6__libcrypto.so.1.1/decompile-index.json",
-      "index_sha256": "1a880a783fcbd95f84ce76b5f0408eca9b6df60e98e677a614e059fff289dbae",
+      "index_sha256": "018b4ceb79d92be7428d04c9ae6135d471fd069f02e246d5d2aa22239a79927d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcrypto.so.1.1.c"
       ],
@@ -18016,7 +18018,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 66
+        "flow_warnings": 146
       }
     },
     {
@@ -18031,7 +18033,7 @@
         "elf_entry": "0x44e8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f1b5c78806633bc6__libdevice_manager.so.2.0.6/decompile-index.json",
-      "index_sha256": "31e1d2ef5ef557445949f6730e43b5e780f814cfe719545d9af82bf63dd93acb",
+      "index_sha256": "2bb2c4be438308de2568ef857b54996475aa1129f6dd3ac8c02a5a36ff089d09",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdevice_manager.so.2.0.6.c"
       ],
@@ -18057,7 +18059,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -18115,7 +18117,7 @@
         "elf_entry": "0x10b0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f26488b306200f41__libdirectfb_tslib.so/decompile-index.json",
-      "index_sha256": "bee857ba06e32f2362414c47e1eb032b708654a723ef1c9460935570106a6086",
+      "index_sha256": "78e25d733c6f1f705478c751884806ea962b7c8b9303abbf7c43b2764e3abd47",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/inputdrivers/libdirectfb_tslib.so.c"
       ],
@@ -18141,7 +18143,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -18156,7 +18158,7 @@
         "elf_entry": "0x68b4"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f2932bfb455feaa2__libusb_manager.so.2.9.0/decompile-index.json",
-      "index_sha256": "338bc0c531c7921fecdd90d4e4f64a08d6a5f905e39a26dd99c2b4ca8af58f9c",
+      "index_sha256": "a0bfe482b57f1fa7bcbb45f3f2f5e47df58fb912b0f3fe487b1fd985e9d93874",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libusb_manager.so.2.9.0.c"
       ],
@@ -18182,7 +18184,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 32
       }
     },
     {
@@ -18320,7 +18322,7 @@
         "elf_entry": "0xa7d4"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f53be739a5fbdfe0__gst-launch-1.0/decompile-index.json",
-      "index_sha256": "fbba281413ef4bff9b3870ca86fe24704e140be18489c7540aa0dd34cba3dfff",
+      "index_sha256": "69564b833dc4c3eb97281db26c31cfdecfd92b159c0977c45ba913f77cd57bc4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/gst-launch-1.0.c"
       ],
@@ -18346,7 +18348,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -18361,7 +18363,7 @@
         "elf_entry": "0x18f81"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f6a44225bb1ff486__hostapd/decompile-index.json",
-      "index_sha256": "1612f5fa25d0970b815b10e6d2177e094423ba0f7ddec3c0d3f3f500e9be0601",
+      "index_sha256": "9e67d8969cde51707a5c87d6f811c2ebb4700e8eb388150f89e8c14c8aec2363",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/hostapd.c"
       ],
@@ -18387,7 +18389,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 42
+        "flow_warnings": 51
       }
     },
     {
@@ -18402,7 +18404,7 @@
         "elf_entry": "0x2598"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f6e1bcf33e481278__libdirectfb_fbdev.so/decompile-index.json",
-      "index_sha256": "210ebebbebc3335ad109cb657b7d731f122cebb9def2148f97cc547a6528ba1b",
+      "index_sha256": "d4c477b6d0560d107fba51a148db6c0e472871b2071ad27c99dddd2a33716ca9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_fbdev.so.c"
       ],
@@ -18428,7 +18430,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 3
       }
     },
     {
@@ -18443,7 +18445,7 @@
         "elf_entry": "0x115d1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f8df3ea69fe8034e__unzip/decompile-index.json",
-      "index_sha256": "8e9480f4583c206dd91f9b6f1f5d0ca53a6c4813157aa86ead6d7ddc25dc089a",
+      "index_sha256": "d6e83dabb887d408a8c4d3d3989489ae0fa285f4fd9c493342ace40854067cc4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/usr/bin/unzip.c"
       ],
@@ -18469,7 +18471,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 3
+        "flow_warnings": 6
       }
     },
     {
@@ -18484,7 +18486,7 @@
         "elf_entry": "0x1048"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f95f0a3f3cdf2fbe__libhavege.so.1.1.0/decompile-index.json",
-      "index_sha256": "370381373c4f99f2c6fc78fce9d90b46c2e11ebaf321e7ce9a4c6067955d698e",
+      "index_sha256": "f97eeb6723db16968ad75ef5a21df921a2b0915fc90ff596ec9a2c74cc344394",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libhavege.so.1.1.0.c"
       ],
@@ -18510,7 +18512,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -18525,7 +18527,7 @@
         "elf_entry": "0xa2f0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/fa1bbbad2dab0db5__glib-compile-schemas/decompile-index.json",
-      "index_sha256": "8288d49429acf61a3f30605b73f096d32b3c82ea6255a7a7c93acdfc37e72abc",
+      "index_sha256": "fe5bb9d232e12fc3b46cc54706a03b82373765fc4dfa5500b60bc84ffb730828",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/glib-compile-schemas.c"
       ],
@@ -18551,7 +18553,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -18566,7 +18568,7 @@
         "elf_entry": "0x30d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/fad0e2c74f730bd4__libplayback.so/decompile-index.json",
-      "index_sha256": "4fed440febad8aab22b10352fd7ab20a46f5e5098d9cfa475b1c063c71c49a3a",
+      "index_sha256": "837c91fe7433ec6dad6661a86f4a91ae4d86a939bec29ab74b491742a7f00afb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libplayback.so.c"
       ],
@@ -18592,7 +18594,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 17
       }
     },
     {
@@ -18607,7 +18609,7 @@
         "elf_entry": "0x3bf8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/fb2d252cc8725d1e__libitm.so.1.0.0/decompile-index.json",
-      "index_sha256": "c454f3960c6928288d39ebf02e7a205640e3294731d34ca6c1fc5a0d91bfc1bf",
+      "index_sha256": "de98dba3c85dad1360aef76201dbc32da30aa90bfd847690820bf5625eb4b2eb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libitm.so.1.0.0.c"
       ],
@@ -18633,7 +18635,7 @@
         "candidates": 0,
         "truncated_bodies": 2,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 72
       }
     },
     {
@@ -18648,7 +18650,7 @@
         "elf_entry": "0x5b58"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/febcf5192988d1bc__libspwifi_manager.so.1.11.3/decompile-index.json",
-      "index_sha256": "886defbce0b91ccd7843e9bce457d73a792ee363cca3c406c763ab26d5a13b4b",
+      "index_sha256": "62c8813f55190cdea64e9195f44a81bd1b1c948630a94642b240d680cac742d0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspwifi_manager.so.1.11.3.c"
       ],
@@ -18674,7 +18676,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -18689,7 +18691,7 @@
         "elf_entry": "0x41c996e8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ff4a28c5680bc9a4__libstdc++.so.6.0.28/decompile-index.json",
-      "index_sha256": "5829b46755cecf798a1a6bfb515933ab28774eeb58c7ecc3c299d7bbf211e24f",
+      "index_sha256": "08bfe570751cd36fda4462bb487663ff63544bf04f355e7b384316b72f812cca",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libstdc++.so.6.0.28.c"
       ],
@@ -18715,7 +18717,7 @@
         "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 6
+        "flow_warnings": 150
       }
     },
     {
@@ -18825,7 +18827,7 @@
         "input_sha256": "2116da149c7c941608dd13bb0de1642dacfdd057a3bb4256f4cdd228901fe7d2"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/ecos/decompile-index.json",
-      "index_sha256": "55c2f61d1661fa67af9bd439aeaa9cf69fe8db51670a8129b9851c486a32835a",
+      "index_sha256": "6e21ed9a9a21832055f67f32d99032a5752a4d8d2c20d3463131b9cf698d70c3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/ecos.c"
       ],
@@ -18844,7 +18846,7 @@
         "failed": 18,
         "entries": 8041,
         "functions": 8023,
-        "unconfirmed": 7220,
+        "unconfirmed": 7028,
         "truncated": 47
       },
       "raw_recheck": {
@@ -18861,7 +18863,7 @@
         "candidates": 0,
         "truncated_bodies": 30,
         "truncated_candidates": 0,
-        "flow_warnings": 6,
+        "flow_warnings": 21,
         "stops_only": 17
       }
     },
@@ -18942,7 +18944,7 @@
         "input_sha256": "6bf63fbd7485ea1023d34ed7090304278c5ec716a3db674ace2d7fd466f481f7"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/gd32/decompile-index.json",
-      "index_sha256": "dd0dfbe53e16710d58972c07bc4f77c909134df60b01fee91de9e234b532b685",
+      "index_sha256": "a3928406d8e7391eae8c5b2afc98729dc400be3c705254b54a8714fb24e15185",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/GD32_APP.c"
       ],
@@ -18957,7 +18959,7 @@
         "written": 1474,
         "entries": 1474,
         "functions": 1474,
-        "unconfirmed": 1222,
+        "unconfirmed": 598,
         "truncated": 0
       },
       "body_sources": {
@@ -18967,7 +18969,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 3
+        "flow_warnings": 4
       }
     },
     {
@@ -18997,7 +18999,7 @@
         "input_sha256": "e1c7ad9b291a3d20b88cfc6fe839cc1dddb67dbc97c08b8e1b901c108284f50b"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/linux/decompile-index.json",
-      "index_sha256": "fcffe84ba63a76f99b5b9f85eb4b1ac748c196cb0116b6e26d2d64ecfd2a7c6a",
+      "index_sha256": "306654f429c1e62c9a368998e663ac5c25471f5c050e1ab237d576a8435cdcb2",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/linux-4.9.217.c"
       ],
@@ -19018,7 +19020,7 @@
         "failed": 6,
         "entries": 19260,
         "functions": 19246,
-        "unconfirmed": 15637,
+        "unconfirmed": 15608,
         "truncated": 37
       },
       "body_sources": {
@@ -19029,7 +19031,7 @@
         "candidates": 0,
         "truncated_bodies": 31,
         "truncated_candidates": 0,
-        "flow_warnings": 165,
+        "flow_warnings": 475,
         "stops_only": 6
       }
     },
@@ -19067,7 +19069,7 @@
         "input_sha256": "5f8e284344190ac83ffc278dca7af5fcd2021838e548505b6f46fc80afe5a63d"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/uboot/decompile-index.json",
-      "index_sha256": "4418d45cfbf7c337d4667a14ee8855e550a558d11f6902b1b9030880c5a43726",
+      "index_sha256": "91fe492821ddbf2d2566000db51746c16623ee0fea46c30691d152e40af04a0e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/uboot2.c"
       ],
@@ -19083,7 +19085,7 @@
         "written": 1235,
         "entries": 1235,
         "functions": 1235,
-        "unconfirmed": 1125,
+        "unconfirmed": 1122,
         "truncated": 1
       },
       "body_sources": {
@@ -19094,7 +19096,7 @@
         "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 6
       }
     },
     {
@@ -19462,7 +19464,7 @@
         "input_sha256": "28436af858ba1a40df83d78de758f829fe34efeff5f92fde6ca18e0b776e1ceb"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/239889e2ec778333__ccv_array_mp_8733b_fw_nic/decompile-index.json",
-      "index_sha256": "88026716d851be1c6108378f3985190965c17c1642b1d4d322091fc6c4730d8c",
+      "index_sha256": "4356eacfe47d9ccc21542dfbca536aa45aae995cdf49eb9147edf435e5d7aeeb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/ccv_array_mp_8733b_fw_nic.c"
       ],
@@ -19491,7 +19493,7 @@
         "candidates": 0,
         "truncated_bodies": 32,
         "truncated_candidates": 0,
-        "flow_warnings": 280
+        "flow_warnings": 448
       }
     },
     {
@@ -19545,7 +19547,7 @@
         "input_sha256": "e9dff57d0cb99ba2f41af8bd929badedc395bd2db17297a23266f762ef24a7a8"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/43cacbf44d01e42b__array_mp_8733b_fw_nic/decompile-index.json",
-      "index_sha256": "6fd77857813c850fce7680674119114fee0c8e8ac0e367b90115cfb4ecae331e",
+      "index_sha256": "8c6fedcf47a82c60f48d70606b63f845269760ebf53812b61c22be249cbfd3ee",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/array_mp_8733b_fw_nic.c"
       ],
@@ -19574,7 +19576,7 @@
         "candidates": 0,
         "truncated_bodies": 32,
         "truncated_candidates": 0,
-        "flow_warnings": 280
+        "flow_warnings": 448
       }
     },
     {
@@ -19615,7 +19617,7 @@
         "input_sha256": "db71d151f6ca5698e475b8103cdb23ce959e69d6ac3cacea82479fa22bd58d57"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/942f6e8efc1394e3__realtek-bt-chip-1/decompile-index.json",
-      "index_sha256": "d4763bac1f3d68e5805dabd882eb74640f02228e3a9ddee2d274ef3d19b495e7",
+      "index_sha256": "ffc04c0a4b886895ae44fe2f25bcd008eae0f27419049c74978554a7f6de2c57",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/realtek-bt-chip-1.c"
       ],
@@ -19639,7 +19641,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 26
+        "flow_warnings": 62
       }
     },
     {
@@ -19680,7 +19682,7 @@
         "input_sha256": "54cd34e684006908b918b99fc263a0c7fb99cf4e71e068060a61af4a536e3599"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/9c3f9fd7ab0dd1fe__realtek-bt-chip-3/decompile-index.json",
-      "index_sha256": "f9a383c3043b7be16895da8e996653e4394b66049031d1b56051657f3e01c256",
+      "index_sha256": "37ef36e6d97f0187ec5654b43926bf79a0e8e21810e87a3fc8d7f8a72b4e9ff0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/realtek-bt-chip-3.c"
       ],
@@ -19704,7 +19706,7 @@
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 81
+        "flow_warnings": 237
       }
     },
     {
@@ -19768,7 +19770,7 @@
         "input_sha256": "01a8dbcb318bc877c6580e3024db10bbc5819c3fc2de5812a95b2ad7ba12218c"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/bf6fc4ce4a284aa8__array_mp_8821c_fw_spic/decompile-index.json",
-      "index_sha256": "f82f1e15282b7f63dbb8662219519c23383c803519a7d0f85c52bdcea65d8fa4",
+      "index_sha256": "f54eb1c5176f1c3672d2462e9bb53e895d7d026d47a16dd1c2e62a92ee0caf5e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/array_mp_8821c_fw_spic.c"
       ],
@@ -19796,7 +19798,7 @@
         "candidates": 0,
         "truncated_bodies": 10,
         "truncated_candidates": 0,
-        "flow_warnings": 52,
+        "flow_warnings": 107,
         "stops_only": 2
       }
     },
@@ -19861,7 +19863,7 @@
         "input_sha256": "9f1b2a1ee438dcb9b7ada5b16cc8d0f51d3e0a4737bf6cb21c5e17833edfcf6b"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/e9f5168408b6ba80__array_mp_8821c_fw_nic/decompile-index.json",
-      "index_sha256": "f153979f2751869bd928ecf71e02df917c9cf6c6635dc6f14ce2c9927ddc35f3",
+      "index_sha256": "870dbb5ec4dadf17985671250549392804d9b117812c86d1eba4f642606967ec",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/array_mp_8821c_fw_nic.c"
       ],
@@ -19889,7 +19891,7 @@
         "candidates": 0,
         "truncated_bodies": 30,
         "truncated_candidates": 0,
-        "flow_warnings": 360,
+        "flow_warnings": 484,
         "stops_only": 14
       }
     }

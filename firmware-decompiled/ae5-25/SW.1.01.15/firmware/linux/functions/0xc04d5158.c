@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、strlen 的调用。
+// 功能：功能未能确认；SquashFS的获取路径（squashfs_xattr_handler_get），调用 __kmalloc、squashfs_read_metadata。
 // 名称：squashfs_xattr_handler_get
 // 地址：0xc04d5158
 // 组件：Linux

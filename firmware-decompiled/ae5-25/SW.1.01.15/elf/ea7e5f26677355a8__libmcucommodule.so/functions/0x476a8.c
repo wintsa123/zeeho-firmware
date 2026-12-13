@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkInt32AndEmitSignalInt、checkUint8AndEmitSignalInt 的调用。
+// 功能：处理车辆信息第二组，按报文字段分派剩余油量、挡位、自动驻车、剩余里程及电压信号。
 // 名称：mcucom_rx_vehicle_info2_handle
 // 地址：0x476a8
 // 组件：libmcucommodule.so

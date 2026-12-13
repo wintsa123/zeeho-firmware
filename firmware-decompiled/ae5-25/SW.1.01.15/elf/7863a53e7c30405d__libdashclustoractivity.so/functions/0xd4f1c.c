@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractAnimation::stop、QTimer::stop 的调用。
+// 功能：功能未能确认；平台主题 Animation_Pstop_init 中可见停止定时器。
 // 名称：Animation_Pstop_init
 // 地址：0xd4f1c
 // 组件：libdashclustoractivity.so

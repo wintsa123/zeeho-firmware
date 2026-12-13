@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide 的调用。
+// 功能：FnClickDialog handlebarHide 中可见隐藏控件。
 // 名称：handlebarHide
 // 地址：0x7a99e
 // 组件：libcfeasyconnect.so

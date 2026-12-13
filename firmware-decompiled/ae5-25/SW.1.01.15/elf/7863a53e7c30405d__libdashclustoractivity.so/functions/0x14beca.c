@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getHaveNextPage、QWidget::update 的调用。
+// 功能：功能未能确认；SystemInfo DownOperator 中可见请求重绘。
 // 名称：DownOperator
 // 地址：0x14beca
 // 组件：libdashclustoractivity.so

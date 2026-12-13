@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __scsi_iterate_devices、scsi_track_queue_full 的调用。
+// 功能：功能未能确认；SCSI的处理路径（scsi_handle_queue_full），调用 __scsi_iterate_devices、scsi_track_queue_full。
 // 名称：scsi_handle_queue_full
 // 地址：0xc0597040
 // 组件：Linux

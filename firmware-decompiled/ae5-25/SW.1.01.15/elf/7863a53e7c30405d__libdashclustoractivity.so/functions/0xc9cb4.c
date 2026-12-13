@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、ConfigWord::GetInstance 的调用。
+// 功能：DashTheme01 clickUp 中可见启动定时器、停止定时器。
 // 名称：clickUp
 // 地址：0xc9cb4
 // 组件：libdashclustoractivity.so

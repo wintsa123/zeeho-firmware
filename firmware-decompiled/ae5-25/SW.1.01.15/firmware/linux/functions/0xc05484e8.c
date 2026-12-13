@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpio_request_one、gpio_to_desc 的调用。
+// 功能：功能未能确认；GPIO 引脚的申请路径（gpio_request_array），调用 gpio_request_one、gpio_to_desc、gpiod_free。
 // 名称：gpio_request_array
 // 地址：0xc05484e8
 // 组件：Linux

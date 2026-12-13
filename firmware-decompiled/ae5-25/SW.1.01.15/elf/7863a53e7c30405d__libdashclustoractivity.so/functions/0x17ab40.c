@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：估算字母数字编码所需位数，每对字符占 11 位，余下单个字符再加 6 位。
 // 名称：QRinput_estimateBitsModeAn
 // 地址：0x17ab40
 // 组件：libdashclustoractivity.so

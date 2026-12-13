@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；USB 设备的移除路径（usb_remove_hcd），调用 _dev_info、usb_get_dev、sysfs_remove_group。
 // 名称：usb_remove_hcd
 // 地址：0xc05c0528
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：WifiConnect ConnectOTA（升级） 中可见建立信号连接，间接调用目标待核。
 // 名称：ConnectOTA
 // 地址：0x15b898
 // 组件：libdashclustoractivity.so

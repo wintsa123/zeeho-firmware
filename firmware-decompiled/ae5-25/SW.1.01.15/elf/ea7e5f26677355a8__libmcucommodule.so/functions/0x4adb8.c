@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mcucom_signal_RspABS、QMessageLogger::debug 的调用。
+// 功能：处理ABS设置响应，关联信号 mcucom_signal_RspABS。
 // 名称：mcucom_rx_RspABS
 // 地址：0x4adb8
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；块设备的初始化路径（blk_mq_init_tags），调用 kmem_cache_alloc、sbitmap_queue_init_node、free_percpu。
 // 名称：blk_mq_init_tags
 // 地址：0xc0522d74
 // 组件：Linux

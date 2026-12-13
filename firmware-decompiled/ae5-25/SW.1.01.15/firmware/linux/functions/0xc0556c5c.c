@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：功能未能确认；终端的变更路径（tty_change_softcar），调用 down_write、up_write。
 // 名称：tty_change_softcar
 // 地址：0xc0556c5c
 // 组件：Linux

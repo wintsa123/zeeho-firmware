@@ -518,7 +518,9 @@
       "qualified_name": "device::DeviceManager::startup",
       "relative_path": "functions/0x12950.c",
       "sha256": "dc25c86c122c40085946716cb55d18f2360fd36084cc765d1836028850b04d69",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001295a）"
     },
     {
       "address": "0x12960",
@@ -538,7 +540,9 @@
       "qualified_name": "device::DeviceManager::shutdown",
       "relative_path": "functions/0x12974.c",
       "sha256": "8fe835663e51155233a1dccb0c90c3c70cc02b4dced352163c43ff6ab1529337",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001297e）"
     },
     {
       "address": "0x12984",

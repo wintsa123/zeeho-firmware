@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 initcall_blacklisted、printk 的调用。
+// 功能：执行单个内核初始化回调，检查禁用列表并按调试设置记录耗时与结果。
 // 名称：do_one_initcall
 // 地址：0xc0409408
 // 组件：Linux

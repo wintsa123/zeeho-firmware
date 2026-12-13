@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、usb_submit_urb 的调用。
+// 功能：功能未能确认；USB 设备的启动路径（usb_start_wait_urb），调用 __init_waitqueue_head、usb_submit_urb、usb_kill_urb。
 // 名称：usb_start_wait_urb
 // 地址：0xc05c1a70
 // 组件：Linux

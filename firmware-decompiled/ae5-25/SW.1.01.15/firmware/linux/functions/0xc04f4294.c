@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_wr_data_obj 的调用。
+// 功能：功能未能确认；YAFFS的刷新路径（yaffs_flush_file_cache），调用 yaffs_wr_data_obj。
 // 名称：yaffs_flush_file_cache
 // 地址：0xc04f4294
 // 组件：Linux

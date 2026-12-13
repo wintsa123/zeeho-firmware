@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、dev_warn 的调用。
+// 功能：功能未能确认；USB 设备的获取路径（usb_get_configuration），调用 dev_err、dev_warn、__kmalloc。
 // 名称：usb_get_configuration
 // 地址：0xc05c49a0
 // 组件：Linux

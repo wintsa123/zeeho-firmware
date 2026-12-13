@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strcmp 的调用。
+// 功能：功能未能确认；USB 设备的探测路径（usb_gadget_probe_driver），调用 mutex_lock、mutex_unlock、udc_bind_to_driver。
 // 名称：usb_gadget_probe_driver
 // 地址：0xc05d3120
 // 组件：Linux

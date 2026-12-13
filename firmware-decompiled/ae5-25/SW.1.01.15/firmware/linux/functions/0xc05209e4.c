@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_add_timer、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；块设备的启动路径（blk_mq_start_request），调用 blk_add_timer。
 // 名称：blk_mq_start_request
 // 地址：0xc05209e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_check_erased_buf、mmioset 的调用。
+// 功能：功能未能确认；NAND的检查路径（nand_check_erased_ecc_chunk），调用 nand_check_erased_buf。
 // 名称：nand_check_erased_ecc_chunk
 // 地址：0xc05ad9d8
 // 组件：Linux

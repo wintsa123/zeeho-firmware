@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up 的调用。
+// 功能：功能未能确认；实时时钟的处理路径（rtc_handle_legacy_irq），调用 __wake_up、kill_fasync。
 // 名称：rtc_handle_legacy_irq
 // 地址：0xc05ea4bc
 // 组件：Linux

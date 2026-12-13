@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_pm_set_wake_irq、dev_warn 的调用。
+// 功能：功能未能确认；I²C 总线的探测路径（i2c_device_probe），调用 dev_pm_set_wake_irq、dev_warn、dev_pm_domain_attach。
 // 名称：i2c_device_probe
 // 地址：0xc05eb6f0
 // 组件：Linux

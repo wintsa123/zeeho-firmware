@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d4c4d8。
+// 功能：将 光盘接口 的 ChangeServoSpeed 请求转交 FUN_ram_02d4c4d8，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d21696
 // 地址：0x2d21696
 // 组件：eCos

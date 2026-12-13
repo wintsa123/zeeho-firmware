@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、rw_verify_area 的调用。
+// 功能：校验写入范围，在文件系统写入保护区间内调用 __vfs_write。
 // 名称：vfs_write
 // 地址：0xc0492600
 // 组件：Linux

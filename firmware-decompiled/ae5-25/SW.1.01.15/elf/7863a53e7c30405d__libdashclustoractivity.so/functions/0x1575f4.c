@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、DeviceListModel::GetIdByRow 的调用。
+// 功能：功能未能确认；无线设备 ModesubOperator 中可见请求重绘，间接调用目标待核。
 // 名称：ModesubOperator
 // 地址：0x1575f4
 // 组件：libdashclustoractivity.so

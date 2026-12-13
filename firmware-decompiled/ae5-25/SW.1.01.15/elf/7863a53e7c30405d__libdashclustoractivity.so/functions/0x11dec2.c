@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::show、QWidget::hide 的调用。
+// 功能：Music UpdateInfoIcon 中可见显示控件、隐藏控件。
 // 名称：UpdateInfoIcon
 // 地址：0x11dec2
 // 组件：libdashclustoractivity.so

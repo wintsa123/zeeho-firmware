@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：处理累计行程报文，按条件发出总里程、平均油耗、电耗、平均速度和行驶时间信号，长度异常时记录日志。
 // 名称：mcucom_rx_trip_total_ODO
 // 地址：0x58438
 // 组件：libmcucommodule.so

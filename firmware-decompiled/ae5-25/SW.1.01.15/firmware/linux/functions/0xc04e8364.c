@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_ctl_file_conn_get、fuse_conn_put 的调用。
+// 功能：功能未能确认；FUSE的读取路径（fuse_conn_max_background_read），调用 fuse_ctl_file_conn_get、fuse_conn_put、simple_read_from_buffer。
 // 名称：fuse_conn_max_background_read
 // 地址：0xc04e8364
 // 组件：Linux

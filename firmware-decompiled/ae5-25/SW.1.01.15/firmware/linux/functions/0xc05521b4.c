@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_paranoia_check、tty_ldisc_ref_wait 的调用。
+// 功能：功能未能确认；终端的读取路径（tty_read），调用 tty_paranoia_check、tty_ldisc_ref_wait、tty_ldisc_deref。
 // 名称：tty_read
 // 地址：0xc05521b4
 // 组件：Linux

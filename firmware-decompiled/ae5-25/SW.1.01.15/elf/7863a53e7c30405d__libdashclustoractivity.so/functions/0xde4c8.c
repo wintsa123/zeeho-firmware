@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_get_power_on_passwd、QMessageLogger::debug 的调用。
+// 功能：功能未能确认；PasswordULFB70 VertifyPasswd 中可见启动定时器。
 // 名称：VertifyPasswd
 // 地址：0xde4c8
 // 组件：libdashclustoractivity.so

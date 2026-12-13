@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWaitCondition::wait、pthread_attr_init 的调用。
+// 功能：配置线程属性和调度方式，按状态等待上一轮结束后发起线程创建。
 // 名称：start
 // 地址：0x414e18ec
 // 组件：libQt5Core.so.5.3.2

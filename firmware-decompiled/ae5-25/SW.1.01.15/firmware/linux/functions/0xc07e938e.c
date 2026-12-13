@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：功能未能确认；块设备的初始化路径（blk_ioc_init），调用 kmem_cache_create。
 // 名称：blk_ioc_init
 // 地址：0xc07e938e
 // 组件：Linux

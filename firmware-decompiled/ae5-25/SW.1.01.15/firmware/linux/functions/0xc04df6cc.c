@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fuse_request_send、HintPreloadData 的调用。
+// 功能：功能未能确认；FUSE的申请路径（fuse_request_send），调用 __fuse_request_send。
 // 名称：fuse_request_send
 // 地址：0xc04df6cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__kmalloc 的调用。
+// 功能：功能未能确认；YAFFS的分配路径（yaffs_alloc_raw_tnode），调用 software_udf、__kmalloc、kmem_cache_alloc。
 // 名称：yaffs_alloc_raw_tnode
 // 地址：0xc04f7918
 // 组件：Linux

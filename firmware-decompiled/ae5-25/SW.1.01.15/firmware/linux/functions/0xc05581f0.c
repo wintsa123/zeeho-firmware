@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tty_buffer_request_room、__memzero 的调用。
+// 功能：功能未能确认；终端的准备路径（tty_prepare_flip_string），调用 __tty_buffer_request_room、__memzero。
 // 名称：tty_prepare_flip_string
 // 地址：0xc05581f0
 // 组件：Linux

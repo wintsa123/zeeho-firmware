@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_remove、warn_slowpath_null 的调用。
+// 功能：功能未能确认；设备资源管理的移除路径（devm_remove_action），调用 devres_remove、warn_slowpath_null、devres_free。
 // 名称：devm_remove_action
 // 地址：0xc05877f8
 // 组件：Linux

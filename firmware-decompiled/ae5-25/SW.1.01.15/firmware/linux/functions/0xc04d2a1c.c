@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_cache_get、squashfs_cache_put 的调用。
+// 功能：按块读取 SquashFS 元数据，复制或跳过目标字节，在块边界更新偏移并归还缓存引用。
 // 名称：squashfs_read_metadata
 // 地址：0xc04d2a1c
 // 组件：Linux

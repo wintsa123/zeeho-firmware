@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认；虚拟文件系统的加锁路径（vfs_test_lock），调用 posix_test_lock，控制流仍需复核。
 // 名称：vfs_test_lock
 // 地址：0xc04beed8
 // 组件：Linux

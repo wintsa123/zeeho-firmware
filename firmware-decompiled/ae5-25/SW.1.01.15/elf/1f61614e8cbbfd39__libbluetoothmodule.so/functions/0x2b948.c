@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModuleImpl::BTAudioIMPL_getFolderInfo 的调用。
+// 功能：蓝牙模块接口 btAudioGetFolderInfo 调用 BlueToothModuleImpl::BTAudioIMPL_getFolderInfo。
 // 名称：btAudioGetFolderInfo
 // 地址：0x2b948
 // 组件：libbluetoothmodule.so

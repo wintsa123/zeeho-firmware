@@ -736,7 +736,9 @@
       "relative_path": "functions/0x12470.c",
       "sha256": "e9706f2f35d95a2d0cdcf05da328cc9fd7e633283b3eed4705df13bec3ec1bff",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000124a0）"
     },
     {
       "address": "0x126cc",

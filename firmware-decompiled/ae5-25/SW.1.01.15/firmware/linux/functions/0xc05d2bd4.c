@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、sysfs_streq 的调用。
+// 功能：功能未能确认；USB 设备的保存路径（usb_udc_softconn_store），调用 dev_err、sysfs_streq。
 // 名称：usb_udc_softconn_store
 // 地址：0xc05d2bd4
 // 组件：Linux

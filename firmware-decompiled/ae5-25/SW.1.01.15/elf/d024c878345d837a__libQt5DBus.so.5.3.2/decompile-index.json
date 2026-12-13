@@ -7508,7 +7508,9 @@
       "relative_path": "functions/0x24cf4.c",
       "sha256": "dcf879dad6f4675eaa6df364e17fa175669db54411e7b26d982ed67e26c73ee9",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00024d22）"
     },
     {
       "address": "0x24d24",
@@ -16941,7 +16943,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x40eb4.c",
-      "sha256": "944164834a224e86c50fd0119f294af06ba556793deaf4fb451bf3c018ce2c21",
+      "sha256": "bd267b3a16cc245493da147ec68ac480c7eb43e55a3d7e94c087451e6c09b1cf",
       "status": "written"
     },
     {

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按信号强度区间生成显示等级，伪代码出现 2 和 3，布尔返回类型待核。
 // 名称：MapSignalLevel
 // 地址：0x113ce6
 // 组件：libdashclustoractivity.so

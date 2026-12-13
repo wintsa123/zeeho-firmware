@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_add_adapter、mutex_lock 的调用。
+// 功能：功能未能确认；I²C 总线的添加路径（i2c_add_numbered_adapter），调用 i2c_add_adapter、mutex_lock、idr_alloc。
 // 名称：i2c_add_numbered_adapter
 // 地址：0xc05ed140
 // 组件：Linux

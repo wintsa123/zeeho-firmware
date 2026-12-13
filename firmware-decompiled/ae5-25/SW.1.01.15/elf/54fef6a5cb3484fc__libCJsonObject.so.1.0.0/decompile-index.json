@@ -2087,10 +2087,11 @@
       "qualified_name": "std::__cxx11::string::_M_construct<char*>",
       "old_status": "truncated",
       "relative_path": "functions/0x19440.c",
-      "sha256": "cf3a520de42e30a6aae74bfecc1946ff93f347ba0c9105510d7356af28402222",
+      "sha256": "7596dec5add5341057aec2d94ebd1baef85719cdcf33e3cd738966e0ecd6dc46",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0x194b4",
@@ -2099,10 +2100,11 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x194b4.c",
-      "sha256": "a2e34e59bffbd7a12cf67fbaa99850382add09ce51dfb8a7fb35f634f7e41e16",
+      "sha256": "eb0bb199d052bdb83456672f9494afc9624485b6fca997330b51aff86f185fa6",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .fini 按 Thumb 复核，保留停止前的可见路径"
     }
   ]
 }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_erase、__wake_up 的调用。
+// 功能：功能未能确认；FUSE的准备路径（fuse_prepare_release），调用 rb_erase、__wake_up。
 // 名称：fuse_prepare_release
 // 地址：0xc04e3454
 // 组件：Linux

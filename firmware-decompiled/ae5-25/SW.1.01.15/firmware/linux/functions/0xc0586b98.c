@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__kmalloc 的调用。
+// 功能：功能未能确认；平台设备的分配路径（platform_device_alloc），调用 __kmalloc、device_initialize、arch_setup_pdev_archdata。
 // 名称：platform_device_alloc
 // 地址：0xc0586b98
 // 组件：Linux

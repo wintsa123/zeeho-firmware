@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_get_rate 的调用。
+// 功能：功能未能确认；时钟框架的获取路径（clk_get_rate），调用 clk_core_get_rate。
 // 名称：clk_get_rate
 // 地址：0xc054e578
 // 组件：Linux

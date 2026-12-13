@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01 callOut 中可见写入图形文本、取本地化文本、更新图形项可见性，间接调用目标待核。
 // 名称：callOut
 // 地址：0xc84f4
 // 组件：libdashclustoractivity.so

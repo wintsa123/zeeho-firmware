@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、Parklines::paintFinished 的调用。
+// 功能：由 Parklines::qt_metacall（0xa6440）转入，按元方法编号分派调用，支持按信号指针反查编号，包含参数类型查询。
 // 名称：FUN_000a6188
 // 地址：0xa6188
 // 组件：libsetupviews.so.1.0.0
@@ -56,32 +56,41 @@ void FUN_000a6188(Parklines *param_1,int param_2,int param_3,undefined4 *param_4
     return;
   }
   switch(param_3) {
+  // 分派至 paintFinished。
   case 0:
     Parklines::paintFinished(param_1);
     break;
+  // 分派至 streamOn。
   case 1:
     Parklines::streamOn(param_1);
     break;
+  // 分派至 streamOff。
   case 2:
     Parklines::streamOff(param_1);
     break;
+  // 分派至 takeScreen。
   case 3:
     Parklines::takeScreen(param_1);
     break;
+  // 分派至 untakeScreen。
   case 4:
     Parklines::untakeScreen(param_1);
     break;
+  // 从参数表取值并调用 updateParkLineHandle。
   case 5:
     Parklines::updateParkLineHandle(param_1,(QList *)param_4[1]);
     break;
+  // 分派至 lineSave。
   case 6:
     Parklines::lineSave(param_1);
     break;
+  // 从参数表取值并调用 btnPressed。
   case 7:
     local_14 = *(RefCount **)param_4[1];
     QtPrivate::RefCount::ref(local_14);
     Parklines::btnPressed(param_1,(QString *)&local_14);
     goto LAB_000a620c;
+  // 从参数表取值并调用 btnReleased。
   case 8:
     local_14 = *(RefCount **)param_4[1];
     QtPrivate::RefCount::ref(local_14);
@@ -89,6 +98,7 @@ void FUN_000a6188(Parklines *param_1,int param_2,int param_3,undefined4 *param_4
 LAB_000a620c:
     QString::~QString((QString *)&local_14);
     break;
+  // 分派至 startStream。
   case 9:
     Parklines::startStream();
   }

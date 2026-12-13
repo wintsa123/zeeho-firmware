@@ -607,7 +607,9 @@
       "qualified_name": "AudioAppSetting::setLoudness",
       "relative_path": "functions/0x17ce8.c",
       "sha256": "b7b9615228d22b1e63f600e4dd262649d2ce32f20262c2c5d5b03920e014322b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00017cee）"
     },
     {
       "address": "0x17cf0",
@@ -617,7 +619,9 @@
       "qualified_name": "AudioAppSetting::getLoudness",
       "relative_path": "functions/0x17cf0.c",
       "sha256": "42bac598dcae60fda4c93043e3b1f74f91d0826c7d4ce24047c0b417f95cf847",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00017cf6）"
     },
     {
       "address": "0x17d28",
@@ -627,7 +631,9 @@
       "qualified_name": "AudioSourceSetting::setInputMuxPin",
       "relative_path": "functions/0x17d28.c",
       "sha256": "60de4f7f9ef007de748a3a9126437f92b5162e8c0c5545eb9496734e51528b5e",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00017d2e）"
     },
     {
       "address": "0x17d30",
@@ -637,7 +643,9 @@
       "qualified_name": "AudioSourceSetting::getInputMuxPin",
       "relative_path": "functions/0x17d30.c",
       "sha256": "edde241fa2888945a93981c7b23e9ccc31dee9b06942a33d86a534d8c449f806",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00017d36）"
     },
     {
       "address": "0x17d3c",

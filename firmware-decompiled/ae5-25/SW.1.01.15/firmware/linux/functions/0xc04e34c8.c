@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、fuse_prepare_release 的调用。
+// 功能：功能未能确认；FUSE的同步路径（fuse_sync_release），调用 warn_slowpath_null、fuse_prepare_release、fuse_request_send。
 // 名称：fuse_sync_release
 // 地址：0xc04e34c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_valid_tm、mutex_lock_interruptible 的调用。
+// 功能：功能未能确认；实时时钟的设置路径（rtc_set_alarm），调用 rtc_valid_tm、mutex_lock_interruptible、rtc_timer_remove。
 // 名称：rtc_set_alarm
 // 地址：0xc05ea060
 // 组件：Linux

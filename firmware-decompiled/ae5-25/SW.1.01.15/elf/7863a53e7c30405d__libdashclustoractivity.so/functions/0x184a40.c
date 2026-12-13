@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QWidget::update 的调用。
+// 功能：由 ProblemFeedback::qt_metacall（0x184a84）转入，按元方法编号分派调用。
 // 名称：FUN_00184a40
 // 地址：0x184a40
 // 组件：libdashclustoractivity.so
@@ -18,6 +18,7 @@ void FUN_00184a40(ProblemFeedback *param_1,int param_2,undefined4 param_3,int pa
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 递减倒计时，计数不足时停止定时器。
     case 0:
       if (*(int *)(param_1 + 0xb8) < 1) {
         QTimer::stop();
@@ -27,12 +28,15 @@ void FUN_00184a40(ProblemFeedback *param_1,int param_2,undefined4 param_3,int pa
       }
       QWidget::update();
       return;
+    // 调用槽 slots_MoveTimeout。
     case 1:
       ProblemFeedback::slots_MoveTimeout(param_1);
       return;
+    // 分派至 uploadLogProgessUpdate。
     case 2:
       ProblemFeedback::uploadLogProgessUpdate(param_1,**(int **)(param_4 + 4));
       return;
+    // 调用槽 slots_lamp_wificontrol。
     case 3:
       param_1[0xb1] = **(ProblemFeedback **)(param_4 + 0xc);
       uStack_24 = 1;

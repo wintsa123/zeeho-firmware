@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_sysctl_init、cdev_init 的调用。
+// 功能：功能未能确认；终端的初始化路径（tty_init），调用 tty_sysctl_init、cdev_init、cdev_add。
 // 名称：tty_init
 // 地址：0xc07ea556
 // 组件：Linux

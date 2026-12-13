@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_sdev_device、blk_pre_runtime_resume 的调用。
+// 功能：功能未能确认；SCSI的恢复路径（scsi_runtime_resume），调用 scsi_is_sdev_device、blk_pre_runtime_resume、blk_post_runtime_resume。
 // 名称：scsi_runtime_resume
 // 地址：0xc059f824
 // 组件：Linux

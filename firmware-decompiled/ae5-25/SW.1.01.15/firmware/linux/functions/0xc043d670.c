@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；控制台的解锁路径（console_unlock），调用 print_time_part_0、call_console_drivers_constprop_0、console_trylock。
 // 名称：console_unlock
 // 地址：0xc043d670
 // 组件：Linux

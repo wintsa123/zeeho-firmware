@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_time64_to_tm、rtc_class_open 的调用。
+// 功能：功能未能确认；实时时钟的设置路径（rtc_set_ntp_time），调用 rtc_time64_to_tm、rtc_class_open、rtc_set_time。
 // 名称：rtc_set_ntp_time
 // 地址：0xc05e974c
 // 组件：Linux

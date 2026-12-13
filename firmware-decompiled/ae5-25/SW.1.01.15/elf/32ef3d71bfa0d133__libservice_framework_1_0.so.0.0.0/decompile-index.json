@@ -1979,7 +1979,9 @@
       "relative_path": "functions/0x216f4.c",
       "sha256": "d869f3b8707639a4a3175037518d116cad68b5ecca13b8f4dd12be69edfd58de",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000216fc）"
     },
     {
       "address": "0x21700",
@@ -1989,7 +1991,9 @@
       "qualified_name": "accessory::ServiceAnnouncer::startServices",
       "relative_path": "functions/0x21700.c",
       "sha256": "caff1c1b18caae0117103aa7977e6bc63427c2881e31600fc4d5f89f657d4115",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00021708）"
     },
     {
       "address": "0x2170c",
@@ -2373,7 +2377,9 @@
       "qualified_name": "accessory::BnNotifierShell::sendNotify",
       "relative_path": "functions/0x21cd4.c",
       "sha256": "4ed0cdcc58fa339f0951a8d9e8d074344eda6ef4e88dfa9c39fc8cefe5b8f3ad",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00021cdc）"
     },
     {
       "address": "0x21ce0",

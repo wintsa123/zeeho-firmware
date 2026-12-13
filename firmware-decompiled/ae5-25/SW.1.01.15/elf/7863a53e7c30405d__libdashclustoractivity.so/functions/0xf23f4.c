@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::hide、QPixmap::QPixmap 的调用。
+// 功能：基础主题 viewHideABSFaultLight 中可见隐藏图形项。
 // 名称：viewHideABSFaultLight
 // 地址：0xf23f4
 // 组件：libdashclustoractivity.so

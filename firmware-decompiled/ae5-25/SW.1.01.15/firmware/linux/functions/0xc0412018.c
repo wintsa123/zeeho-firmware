@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_warn、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；DMA的分配路径（__dma_alloc），调用 dev_warn、dma_set_coherent_mask、kmem_cache_alloc。
 // 名称：__dma_alloc
 // 地址：0xc0412018
 // 组件：Linux

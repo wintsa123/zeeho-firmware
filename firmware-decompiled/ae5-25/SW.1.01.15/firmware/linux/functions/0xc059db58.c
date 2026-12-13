@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_register 的调用。
+// 功能：功能未能确认；SCSI的注册路径（scsi_register_driver），调用 driver_register。
 // 名称：scsi_register_driver
 // 地址：0xc059db58
 // 组件：Linux

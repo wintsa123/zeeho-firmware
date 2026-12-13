@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_device_register、platform_device_unregister 的调用。
+// 功能：功能未能确认；平台设备的添加路径（platform_add_devices），调用 platform_device_register、platform_device_unregister。
 // 名称：platform_add_devices
 // 地址：0xc0586d1c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查调试流的自动空格标志，启用时追加一个空格并返回当前流。
 // 名称：maybeSpace
 // 地址：0xba574
 // 组件：libdashclustoractivity.so

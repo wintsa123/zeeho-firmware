@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：释放 Qt 元类型实例的存储。
 // 名称：Delete
 // 地址：0x565d8
 // 组件：libapis.so.1.0.0

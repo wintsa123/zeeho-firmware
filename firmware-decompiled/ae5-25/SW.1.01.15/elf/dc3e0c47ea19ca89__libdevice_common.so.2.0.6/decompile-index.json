@@ -1399,7 +1399,9 @@
       "relative_path": "functions/0x1d43c.c",
       "sha256": "d9c10c9dba68ed1e191dbccbbd056911d3fb86f1c5a31099c87033701da8bc31",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001d44a）"
     },
     {
       "address": "0x1d44c",
@@ -1410,7 +1412,9 @@
       "relative_path": "functions/0x1d44c.c",
       "sha256": "226b5611e90464a763ad89dec7a7241d412118a5aed21f04663511f4cc7e415f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001d45a）"
     },
     {
       "address": "0x1d45c",
@@ -2733,7 +2737,9 @@
       "qualified_name": "device::BnDeviceManagerNotifier::onEvent",
       "relative_path": "functions/0x1f1ac.c",
       "sha256": "370829bfb2440c03719d7f0ece3610156c0a3f26be6e961d36338f4cc7859a6e",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001f1b2）"
     },
     {
       "address": "0x1f1b4",
@@ -2744,7 +2750,9 @@
       "relative_path": "functions/0x1f1b4.c",
       "sha256": "8b32f1c1e525907cac8ef5db824a37cd48d89028d2ab1eb83f2a8c04f1f5560f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001f1ba）"
     },
     {
       "address": "0x1f1bc",
@@ -2754,7 +2762,9 @@
       "qualified_name": "device::BnDeviceManagerNotifier::detach",
       "relative_path": "functions/0x1f1bc.c",
       "sha256": "90150f3ecd737cf1ab23865dfbbd94ed2390d110033d6cf5afc464ea6fd5bd81",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001f1c2）"
     },
     {
       "address": "0x1f1c4",
@@ -3638,7 +3648,9 @@
       "qualified_name": "device::DeviceManagerNotifierWapper::onEvent",
       "relative_path": "functions/0x200b8.c",
       "sha256": "eeb5ee1df683889f7628f0e10b631e432d964d8c33fd36a6a2c2f88b70b47aeb",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000200be）"
     },
     {
       "address": "0x200c0",
@@ -3658,7 +3670,9 @@
       "qualified_name": "device::DeviceManagerNotifierWapper::attach",
       "relative_path": "functions/0x200d2.c",
       "sha256": "5b888965055b85b8a99f0dd4641bd3cb453aab7886f0c8ed3edc1c838daa6dd8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000200d8）"
     },
     {
       "address": "0x200da",
@@ -3678,7 +3692,9 @@
       "qualified_name": "device::DeviceManagerNotifierWapper::detach",
       "relative_path": "functions/0x200ec.c",
       "sha256": "22426c5426430751fadcf5d274e2da291523fcb13f41f1ed3da7007dbe3e4cf2",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000200f2）"
     },
     {
       "address": "0x200f4",

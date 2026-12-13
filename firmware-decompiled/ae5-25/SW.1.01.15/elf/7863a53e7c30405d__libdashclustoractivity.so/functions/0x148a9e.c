@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见停止 Qt 定时器的操作。
+// 功能：功能未能确认；ProblemFeedback DownOperatorRelease 中可见停止定时器。
 // 名称：DownOperatorRelease
 // 地址：0x148a9e
 // 组件：libdashclustoractivity.so

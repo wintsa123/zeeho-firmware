@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::setVisible 的调用。
+// 功能：BaseDialog viewShowBSDLWarnLight 中可见更新图形项可见性。
 // 名称：viewShowBSDLWarnLight
 // 地址：0x52c7a
 // 组件：libcfeasyconnect.so

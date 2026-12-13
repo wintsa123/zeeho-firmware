@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_get_TripInfo_total、MCUCOMModule::mcucom_get_TripInfo_1 的调用。
+// 功能：读取累计行程和两组分段行程，刷新车速、电池温度、动力电池故障和多组仪表指示灯状态。
 // 名称：refreshData
 // 地址：0x10b2a4
 // 组件：libdashclustoractivity.so

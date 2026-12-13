@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slots_MoveTimeout、QTimer::start 的调用。
+// 功能：功能未能确认；ProblemFeedback DownOperatorPress 中可见启动定时器。
 // 名称：DownOperatorPress
 // 地址：0x148a56
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、QTimer::stop 的调用。
+// 功能：功能未能确认；仪表主控件 ABS_close_show 中可见停止定时器，间接调用目标待核。
 // 名称：ABS_close_show
 // 地址：0xf76fc
 // 组件：libdashclustoractivity.so

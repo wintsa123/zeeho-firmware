@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：基础主题 viewShowAutoPoweroff（电源） 中可见更新标签文本、显示控件。
 // 名称：viewShowAutoPoweroff
 // 地址：0x60eec
 // 组件：libcfeasyconnect.so

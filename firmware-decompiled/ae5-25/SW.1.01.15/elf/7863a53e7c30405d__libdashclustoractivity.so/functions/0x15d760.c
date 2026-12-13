@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；DownloadUpgrade slot_showDownloadProgress 中可见请求重绘。
 // 名称：slot_showDownloadProgress
 // 地址：0x15d760
 // 组件：libdashclustoractivity.so

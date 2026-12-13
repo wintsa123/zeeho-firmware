@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、put_device 的调用。
+// 功能：功能未能确认；SCSI的释放路径（scsi_target_dev_release），调用 put_device。
 // 名称：scsi_target_dev_release
 // 地址：0xc059b75c
 // 组件：Linux

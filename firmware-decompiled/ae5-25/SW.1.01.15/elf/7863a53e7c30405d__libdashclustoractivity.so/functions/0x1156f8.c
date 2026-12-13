@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见启动 Qt 定时器的操作。
+// 功能：功能未能确认；菜单 SetOperatorFlag 中可见启动定时器。
 // 名称：SetOperatorFlag
 // 地址：0x1156f8
 // 组件：libdashclustoractivity.so

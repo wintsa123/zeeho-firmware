@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、blk_mq_freeze_queue_start 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_mq_queue_reinit_work），调用 mutex_lock、blk_mq_freeze_queue_start、blk_mq_freeze_queue_wait。
 // 名称：blk_mq_queue_reinit_work
 // 地址：0xc0521f44
 // 组件：Linux

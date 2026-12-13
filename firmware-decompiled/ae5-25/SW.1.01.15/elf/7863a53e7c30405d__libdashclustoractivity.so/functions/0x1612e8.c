@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；Upgrade slot_progressUnZIP 中可见请求重绘。
 // 名称：slot_progressUnZIP
 // 地址：0x1612e8
 // 组件：libdashclustoractivity.so

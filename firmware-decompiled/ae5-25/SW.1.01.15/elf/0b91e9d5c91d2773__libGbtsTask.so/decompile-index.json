@@ -32384,10 +32384,11 @@
       "mode": "ARM",
       "old_status": "truncated",
       "relative_path": "functions/0xea0c8.c",
-      "sha256": "0ed687698c2cd09c43f13ce188c08d60f6a6a46600478543f16a26100d373398",
+      "sha256": "938cfc3d318a5df62dd8e995f0ff014e0fc11fda635afee0daf8f18f29caec9b",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .text 按 ARM 复核，保留停止前的可见路径"
     },
     {
       "address": "0xea0cc",
@@ -33240,7 +33241,9 @@
       "relative_path": "functions/0xf00a0.c",
       "sha256": "48f0a7a12f99de3d4a0fdc6868843884e9bc57f748256445ca1f8e4c2dd91903",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f00c6）"
     },
     {
       "address": "0xf00e4",
@@ -34438,7 +34441,9 @@
       "relative_path": "functions/0xf50c8.c",
       "sha256": "db6b95f08e774f8a8481b861bed464a25a51beb835234a988ccd0feb640f4e15",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f50f0）"
     },
     {
       "address": "0xf513c",
@@ -34448,7 +34453,9 @@
       "relative_path": "functions/0xf513c.c",
       "sha256": "f7f1944e9f0a6540ef37bacac147b5b8fc83e470713fc16d5e4a190a62aee572",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5162）"
     },
     {
       "address": "0xf51b0",
@@ -34458,7 +34465,9 @@
       "relative_path": "functions/0xf51b0.c",
       "sha256": "1b82365387543398dc4947c47835a4ae730279325a3d4e0db117f2d0d159c310",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f51e4）"
     },
     {
       "address": "0xf5234",
@@ -34468,7 +34477,9 @@
       "relative_path": "functions/0xf5234.c",
       "sha256": "f5f28e6eefee73ca0407012483146ba651f700557437b8dbbe34dd8a72e1e245",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f525a）"
     },
     {
       "address": "0xf52a8",
@@ -34478,7 +34489,9 @@
       "relative_path": "functions/0xf52a8.c",
       "sha256": "82ee378a3915485da1e02bef17641e02263ac6d84e1432e3a238ebbb0e6d8f4a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f52ce）"
     },
     {
       "address": "0xf531c",
@@ -34488,7 +34501,9 @@
       "relative_path": "functions/0xf531c.c",
       "sha256": "3b35163873d51b4347fa6a19378cee5af2db4b42a5f885417b18d688c0f7e00b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5342）"
     },
     {
       "address": "0xf5390",
@@ -34498,7 +34513,9 @@
       "relative_path": "functions/0xf5390.c",
       "sha256": "b31776dc17131dba9be3f11adc52ac3156c0beece50ed2a2ec8cf9935d6acd4e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f53ba）"
     },
     {
       "address": "0xf5408",
@@ -34508,7 +34525,9 @@
       "relative_path": "functions/0xf5408.c",
       "sha256": "274fa932811f50bc24fbde9b66ab5be67f67bfb2c3ded5ef592c17206e7f8dd7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f542e）"
     },
     {
       "address": "0xf547c",
@@ -34518,7 +34537,9 @@
       "relative_path": "functions/0xf547c.c",
       "sha256": "07df1b2d6e5ae035910c6e6c4d8b5f72c802e659b986b09310fee1dfd07fd695",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f54a2）"
     },
     {
       "address": "0xf54f0",
@@ -34528,7 +34549,9 @@
       "relative_path": "functions/0xf54f0.c",
       "sha256": "d4a0f87e9824d8a7b1f6509c50f59b8dca935cee442532e0fb53656bddf6954e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f551a）"
     },
     {
       "address": "0xf5568",
@@ -34538,7 +34561,9 @@
       "relative_path": "functions/0xf5568.c",
       "sha256": "4335c00c83e2de240a602cddfa6520b45c5f5186cfb7ce0900550183b1cf2afd",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f558e）"
     },
     {
       "address": "0xf55dc",
@@ -34548,7 +34573,9 @@
       "relative_path": "functions/0xf55dc.c",
       "sha256": "04698daf427e8ab3f3b6f5bfce69adb780042dcbec78b77ce5857eadc2191441",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5602）"
     },
     {
       "address": "0xf5650",
@@ -34558,7 +34585,9 @@
       "relative_path": "functions/0xf5650.c",
       "sha256": "72de47aa9eaec12cc4f2cdd30624c3643e864e0abdc87da491beada56a92af22",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f567a）"
     },
     {
       "address": "0xf56c8",
@@ -34568,7 +34597,9 @@
       "relative_path": "functions/0xf56c8.c",
       "sha256": "b0e83799f3f552ad1a8a295503c476d1f744c09c19b83f174de99c2124ae5fcf",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f56ee）"
     },
     {
       "address": "0xf573c",
@@ -34578,7 +34609,9 @@
       "relative_path": "functions/0xf573c.c",
       "sha256": "9405fda51036a12d48bae02335c101b3b33973b6412d5288a22ebc327178818c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5766）"
     },
     {
       "address": "0xf57b4",
@@ -34588,7 +34621,9 @@
       "relative_path": "functions/0xf57b4.c",
       "sha256": "2e957e4c86feaf1d0fd15fdefdfb17e2d4428e461a0b0a34f5342e95ef672f6e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f57da）"
     },
     {
       "address": "0xf5828",
@@ -34598,7 +34633,9 @@
       "relative_path": "functions/0xf5828.c",
       "sha256": "b88e8b08eefbd6bf7786ae0437212eff7d6d9191346922aee11c96ae7e8ff442",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5852）"
     },
     {
       "address": "0xf58a0",
@@ -34608,7 +34645,9 @@
       "relative_path": "functions/0xf58a0.c",
       "sha256": "81b31596ab855d2e090374b3a142d2ee0a3a65b106b430f9cf917f9e02d48e43",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f58c6）"
     },
     {
       "address": "0xf5914",
@@ -34618,7 +34657,9 @@
       "relative_path": "functions/0xf5914.c",
       "sha256": "3a9231bf626e4f110411ad9d5db2538e4af9ff95746d54c2845d69b5e490a4c8",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f593a）"
     },
     {
       "address": "0xf5988",
@@ -34628,7 +34669,9 @@
       "relative_path": "functions/0xf5988.c",
       "sha256": "f319d8e0e0ac26ecb1f0682a7ba463aca74c21239f51df614e0e3208256d50a6",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f59ae）"
     },
     {
       "address": "0xf59fc",
@@ -34638,7 +34681,9 @@
       "relative_path": "functions/0xf59fc.c",
       "sha256": "68fb20704d1686c46d8f86662f8def145604e21abb9bcd19e026ea8570a8875d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5a22）"
     },
     {
       "address": "0xf5a70",
@@ -34648,7 +34693,9 @@
       "relative_path": "functions/0xf5a70.c",
       "sha256": "cd1c503a766c89e27a65181511e8afddfaa8a6b50035ba3951261864fd85941d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5a96）"
     },
     {
       "address": "0xf5ae4",
@@ -34658,7 +34705,9 @@
       "relative_path": "functions/0xf5ae4.c",
       "sha256": "a71e6769b5a479720ab0e4f1f213470d08571dadce6365bfb97de135f6db1c0a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5b0a）"
     },
     {
       "address": "0xf5b58",
@@ -34668,7 +34717,9 @@
       "relative_path": "functions/0xf5b58.c",
       "sha256": "9c85b3fe096debe0b5022c1fb44e499667c6ab89116c9726ee2f9f2c2762adeb",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5b7e）"
     },
     {
       "address": "0xf5bcc",
@@ -34678,7 +34729,9 @@
       "relative_path": "functions/0xf5bcc.c",
       "sha256": "4799a2df042dc7e2361e684a78836fdc411338ace25ffc14c1c4d837e8b4bb70",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5bf2）"
     },
     {
       "address": "0xf5c40",
@@ -34688,7 +34741,9 @@
       "relative_path": "functions/0xf5c40.c",
       "sha256": "c37840bdb7193e23173b2e0effa3bb2ddff9ebcb3c9431af8f9c12cdcf03f5cc",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5c66）"
     },
     {
       "address": "0xf5cb4",
@@ -34698,7 +34753,9 @@
       "relative_path": "functions/0xf5cb4.c",
       "sha256": "3eee1552912a96bdfa1c51812bc3ba60fe19fcf5cd9686fb725b93b4b5009dda",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5cda）"
     },
     {
       "address": "0xf5d28",
@@ -34708,7 +34765,9 @@
       "relative_path": "functions/0xf5d28.c",
       "sha256": "5f2ac2827cc547c4e441bc646724e2c78c00478023709438bec8b17a7541a535",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5d4e）"
     },
     {
       "address": "0xf5d9c",
@@ -34718,7 +34777,9 @@
       "relative_path": "functions/0xf5d9c.c",
       "sha256": "91161bc2ffe74d589618012229cc15d7d3c463b31b651bd3a41dc669efc9d53d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5dc2）"
     },
     {
       "address": "0xf5e10",
@@ -34728,7 +34789,9 @@
       "relative_path": "functions/0xf5e10.c",
       "sha256": "f0b26247b4a50538ad1a0327aedae02cad7e1e8359a739ecbf4524ac142965b7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5e36）"
     },
     {
       "address": "0xf5e84",
@@ -34738,7 +34801,9 @@
       "relative_path": "functions/0xf5e84.c",
       "sha256": "38b71962c9785259f4b20bf293c877b6dacecb0fb116f2d4c1ec52b3c49b8c95",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5eaa）"
     },
     {
       "address": "0xf5ef8",
@@ -34748,7 +34813,9 @@
       "relative_path": "functions/0xf5ef8.c",
       "sha256": "02283693f8ab7758b0a66697647cfcc3e464ff04267c238f2bc37a50953ab572",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5f1e）"
     },
     {
       "address": "0xf5f6c",
@@ -34758,7 +34825,9 @@
       "relative_path": "functions/0xf5f6c.c",
       "sha256": "2ae5128693e4575cfeaafe5a9968cac8db7ae503143f1266139d1e6ab2be0050",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f5f94）"
     },
     {
       "address": "0xf5fe4",
@@ -34768,7 +34837,9 @@
       "relative_path": "functions/0xf5fe4.c",
       "sha256": "8318522c35945dbb38918a213d65e2ecc4c94fa57c6708c32a5162f0abc076e3",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f600c）"
     },
     {
       "address": "0xf605c",
@@ -34778,7 +34849,9 @@
       "relative_path": "functions/0xf605c.c",
       "sha256": "1ffe47fc2004cb2b13fe3a6377cf34d24d783dec5b212c3179455d63657ad966",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6084）"
     },
     {
       "address": "0xf60d4",
@@ -34788,7 +34861,9 @@
       "relative_path": "functions/0xf60d4.c",
       "sha256": "c044d8c12eb4f5f620cdc363c54053c954e1d9f9052580041d0a38b7e602ee39",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f60fc）"
     },
     {
       "address": "0xf614c",
@@ -34798,7 +34873,9 @@
       "relative_path": "functions/0xf614c.c",
       "sha256": "996b92d1d6877462dedf429726f82b9c66a59cd479ee817c21ecd8958c64363a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6174）"
     },
     {
       "address": "0xf61c4",
@@ -34808,7 +34885,9 @@
       "relative_path": "functions/0xf61c4.c",
       "sha256": "5c728445dcaebd0d3069775fcb824eda9b1bac986513bd42a852fb3623835b09",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f61ec）"
     },
     {
       "address": "0xf623c",
@@ -34818,7 +34897,9 @@
       "relative_path": "functions/0xf623c.c",
       "sha256": "5ac902b52d7082d4a0eb47ace96ed2eefe382bd7341bfdbe3db14acb974d7d1d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6264）"
     },
     {
       "address": "0xf62b4",
@@ -34828,7 +34909,9 @@
       "relative_path": "functions/0xf62b4.c",
       "sha256": "34f78eb7f34c2f70dfc14fd1aa0d038ddb9896fa042d065d93deb7b320c3bc17",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f62dc）"
     },
     {
       "address": "0xf632c",
@@ -34838,7 +34921,9 @@
       "relative_path": "functions/0xf632c.c",
       "sha256": "86105975c0e8452ecbfcb320f1bfa3319f95b98d4ee96feca98f247ba0c6a864",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6356）"
     },
     {
       "address": "0xf63a4",
@@ -34848,7 +34933,9 @@
       "relative_path": "functions/0xf63a4.c",
       "sha256": "18c5f21c47c144d9f600bc946012d24bdf07c703fa64b6cf44d99787821b8029",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f63cc）"
     },
     {
       "address": "0xf641c",
@@ -34858,7 +34945,9 @@
       "relative_path": "functions/0xf641c.c",
       "sha256": "21f22c9443671ee86bc8a507b34715710354806f47646153491ada9c3b0d6d5b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6444）"
     },
     {
       "address": "0xf6494",
@@ -34868,7 +34957,9 @@
       "relative_path": "functions/0xf6494.c",
       "sha256": "db8ba9fe55a795534a0b48cb6eccb293e80712e3b42fedbb83040714c85e2cbd",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f64bc）"
     },
     {
       "address": "0xf650c",
@@ -34878,7 +34969,9 @@
       "relative_path": "functions/0xf650c.c",
       "sha256": "ee78ad2367451b9765392e2a720db7cd567e6f505bf93311acf2a239a137d27b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6534）"
     },
     {
       "address": "0xf6584",
@@ -34888,7 +34981,9 @@
       "relative_path": "functions/0xf6584.c",
       "sha256": "5682d420bda59f25594701145e3fc1bb766a0bb015b6774dac933a02bb50565c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f65ac）"
     },
     {
       "address": "0xf65fc",
@@ -34898,7 +34993,9 @@
       "relative_path": "functions/0xf65fc.c",
       "sha256": "7ef03080e3007d3370f3ef9fd2a9f39a9bb62a1cb0bf2175faf61311c41d2696",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6624）"
     },
     {
       "address": "0xf6674",
@@ -34908,7 +35005,9 @@
       "relative_path": "functions/0xf6674.c",
       "sha256": "0f9fba9ed957201cf226339dcc344cc4f624d51e75f48fcab3908a656adabe7a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f669c）"
     },
     {
       "address": "0xf66ec",
@@ -34918,7 +35017,9 @@
       "relative_path": "functions/0xf66ec.c",
       "sha256": "e01961ecd35cee0717780d30ff3f7f2a413fe8d98144c17e47ec475bacb61b21",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6714）"
     },
     {
       "address": "0xf6764",
@@ -34928,7 +35029,9 @@
       "relative_path": "functions/0xf6764.c",
       "sha256": "71fd0e32a27ea16865fb8d8515a71712f941a1d8c39b34336324f86bd0a32629",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f678c）"
     },
     {
       "address": "0xf67dc",
@@ -34938,7 +35041,9 @@
       "relative_path": "functions/0xf67dc.c",
       "sha256": "6b541ae14b37078b5f52dc587f9604b2b1248082e205330c6c7a25785aa3ec20",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6804）"
     },
     {
       "address": "0xf6854",
@@ -34948,7 +35053,9 @@
       "relative_path": "functions/0xf6854.c",
       "sha256": "cd8d8ce2484445624387f210e4e3995c2e93ab2b6944b724be52982f6fb5c8cb",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f687c）"
     },
     {
       "address": "0xf68cc",
@@ -34958,7 +35065,9 @@
       "relative_path": "functions/0xf68cc.c",
       "sha256": "093b53dbf97ee784736204cf61ac01ced81cc7c984bd160e9c90d69360a15f29",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f68f4）"
     },
     {
       "address": "0xf6944",
@@ -34968,7 +35077,9 @@
       "relative_path": "functions/0xf6944.c",
       "sha256": "0d2bfc21c2fccecbcaca97ed29a09502460488ac1d4f6879d57e73aa867bc678",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f696c）"
     },
     {
       "address": "0xf69bc",
@@ -34978,7 +35089,9 @@
       "relative_path": "functions/0xf69bc.c",
       "sha256": "45f43579343751c4bb85b2874d5ef31f02a1a2a63c78b9c99cbb2fd88b7eb063",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f69e4）"
     },
     {
       "address": "0xf6a34",
@@ -34988,7 +35101,9 @@
       "relative_path": "functions/0xf6a34.c",
       "sha256": "75bb6c24496611e5eda663a096893ba184bedf4da337f206ed93e0d7d0f26285",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6a5c）"
     },
     {
       "address": "0xf6aac",
@@ -34998,7 +35113,9 @@
       "relative_path": "functions/0xf6aac.c",
       "sha256": "149fc39d8337c5a6d3a1402bff5b34c32cefbaad7347c3fb68d0af7a6289ae6f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6ad4）"
     },
     {
       "address": "0xf6b24",
@@ -35008,7 +35125,9 @@
       "relative_path": "functions/0xf6b24.c",
       "sha256": "8cf8d42eadb6bb6a7cecd77d52f398d1eefce11338da51bf99ae0f57560be474",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6b4c）"
     },
     {
       "address": "0xf6b9c",
@@ -35018,7 +35137,9 @@
       "relative_path": "functions/0xf6b9c.c",
       "sha256": "f328a43122454412677c03718d65e618bf1b47ebdf67a707d611bf0e1ae55874",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6bc4）"
     },
     {
       "address": "0xf6c14",
@@ -35028,7 +35149,9 @@
       "relative_path": "functions/0xf6c14.c",
       "sha256": "f250e097d94c9644e77ea10f824d8863b06d162e192dfca5b58c6346570eaf36",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6c3c）"
     },
     {
       "address": "0xf6c8c",
@@ -35038,7 +35161,9 @@
       "relative_path": "functions/0xf6c8c.c",
       "sha256": "abb4a9805b57cd7357ff6bea2eb15dd71b6de0c4c5d8ff81a84b94a41b1b3172",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6cb4）"
     },
     {
       "address": "0xf6d04",
@@ -35048,7 +35173,9 @@
       "relative_path": "functions/0xf6d04.c",
       "sha256": "e8f61f25ba1d27c824a6adebd1e62116ea407fafa87d5a377d9d0c74187b7c25",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6d2c）"
     },
     {
       "address": "0xf6d7c",
@@ -35058,7 +35185,9 @@
       "relative_path": "functions/0xf6d7c.c",
       "sha256": "e80694cf204699c73a42f6298c80280a336a93434311ea7bda4d80b401c4b6b4",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6da4）"
     },
     {
       "address": "0xf6df4",
@@ -35068,7 +35197,9 @@
       "relative_path": "functions/0xf6df4.c",
       "sha256": "14672059d7b994670171e8a477e2033d48b553ee56a8b8ea29397743837b6db7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6e1c）"
     },
     {
       "address": "0xf6e6c",
@@ -35078,7 +35209,9 @@
       "relative_path": "functions/0xf6e6c.c",
       "sha256": "f78d46e9b570156b9263cd6a49de7de6f5b91809ba0deb26d6b7efa0053f7399",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6e94）"
     },
     {
       "address": "0xf6ee4",
@@ -35088,7 +35221,9 @@
       "relative_path": "functions/0xf6ee4.c",
       "sha256": "b326db914e49a6dc013110d3bfaa8b1998fd6e777b9a17fa5a9d0cf7cc1407ed",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6f0c）"
     },
     {
       "address": "0xf6f5c",
@@ -35098,7 +35233,9 @@
       "relative_path": "functions/0xf6f5c.c",
       "sha256": "bf60adc4c8e4fd51aab70c6cff59e62b24284a4f17fffa6551bf8271db644899",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6f84）"
     },
     {
       "address": "0xf6fd4",
@@ -35108,7 +35245,9 @@
       "relative_path": "functions/0xf6fd4.c",
       "sha256": "d64bb6577143b43e4a4ec3f056c7e67817408a469ffbcf5d2ac88b0c493b1dcf",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f6ffc）"
     },
     {
       "address": "0xf704c",
@@ -35118,7 +35257,9 @@
       "relative_path": "functions/0xf704c.c",
       "sha256": "4eba42b9b6f1c2d562da1743421de98c34c384bc51d0f3e3fb91a0cbe2002134",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7074）"
     },
     {
       "address": "0xf70c4",
@@ -35128,7 +35269,9 @@
       "relative_path": "functions/0xf70c4.c",
       "sha256": "890cdaab72428ab0694099a4844267728e8b232584dffb030bd4277250489508",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f70ec）"
     },
     {
       "address": "0xf713c",
@@ -35138,7 +35281,9 @@
       "relative_path": "functions/0xf713c.c",
       "sha256": "38b09cd0ca289fc08b4120218f66cc2ffd2e5c2a34964b37ce9e1050f70916bc",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7164）"
     },
     {
       "address": "0xf71b4",
@@ -35148,7 +35293,9 @@
       "relative_path": "functions/0xf71b4.c",
       "sha256": "0af70f4c81a536a4e083e0aa8bf5c969e970180a57af15dd4c11025debcce152",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f71dc）"
     },
     {
       "address": "0xf722c",
@@ -35158,7 +35305,9 @@
       "relative_path": "functions/0xf722c.c",
       "sha256": "5d1cc5c22927fc146b8662211ff0b08c3d380c20e1fc565e534b4e14f3f7bd95",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7254）"
     },
     {
       "address": "0xf72a4",
@@ -35195,7 +35344,9 @@
       "relative_path": "functions/0xf73b0.c",
       "sha256": "0cb1b6ddfd1b9b00410a16da94270f5889c93e8c406192d1822456c2f12be5a6",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f73f0）"
     },
     {
       "address": "0xf746c",
@@ -35205,7 +35356,9 @@
       "relative_path": "functions/0xf746c.c",
       "sha256": "c239acb50a4c6130c458bbff5311175798a023bcc7c9c27b9e84d4c29adb11e0",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7498）"
     },
     {
       "address": "0xf7518",
@@ -35215,7 +35368,9 @@
       "relative_path": "functions/0xf7518.c",
       "sha256": "a54e12a5a1a6b8009f701fee9151956a4adb2de57e1e962d120e53ccb1d32514",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7544）"
     },
     {
       "address": "0xf75c4",
@@ -35225,7 +35380,9 @@
       "relative_path": "functions/0xf75c4.c",
       "sha256": "76fcbb9f3a26f5eddeb64320d80f3c49622700204c7df8b12def4a37b682045a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f75f2）"
     },
     {
       "address": "0xf7640",
@@ -35235,7 +35392,9 @@
       "relative_path": "functions/0xf7640.c",
       "sha256": "2b077f4ac1ff0435c2c8d9d60c9a6d145e7d02fac956026044cd966a268840af",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f767c）"
     },
     {
       "address": "0xf76fc",
@@ -35245,7 +35404,9 @@
       "relative_path": "functions/0xf76fc.c",
       "sha256": "6e95a7555dbc6503bbfd82decfd5e3dba3eb50c531f223b4beb8e228ee5d3eb3",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7722）"
     },
     {
       "address": "0xf7770",
@@ -35255,7 +35416,9 @@
       "relative_path": "functions/0xf7770.c",
       "sha256": "543d153cefb372dd3896c4c585be23550105fed10c630ccf9ddeddf6b1908220",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7796）"
     },
     {
       "address": "0xf77e4",
@@ -35265,7 +35428,9 @@
       "relative_path": "functions/0xf77e4.c",
       "sha256": "78538602b7964c33137a4cec2098f2725b14ee1bb7125121c90d651bd1dc958c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f780e）"
     },
     {
       "address": "0xf785c",
@@ -35275,7 +35440,9 @@
       "relative_path": "functions/0xf785c.c",
       "sha256": "bdc48bada4c21c4ca38dd33ed0048706902c51d02ebccb200306e970bfdb1345",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7882）"
     },
     {
       "address": "0xf78d0",
@@ -35285,7 +35452,9 @@
       "relative_path": "functions/0xf78d0.c",
       "sha256": "d8f41a980e199b4ea24e910a8143156b1eefa84a9183407b8a3f21a7a68b7e30",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f78f6）"
     },
     {
       "address": "0xf7944",
@@ -35295,7 +35464,9 @@
       "relative_path": "functions/0xf7944.c",
       "sha256": "f75d0bba88291adcd85333152f2ce986151c4143e1c3f30c606601a7cd157f2b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f796a）"
     },
     {
       "address": "0xf79b8",
@@ -35305,7 +35476,9 @@
       "relative_path": "functions/0xf79b8.c",
       "sha256": "57cfc02e75b74da664c6f4bfe7585b98a05daddebad97839a92c122e8c0b56ad",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f79fc）"
     },
     {
       "address": "0xf7a4c",
@@ -35315,7 +35488,9 @@
       "relative_path": "functions/0xf7a4c.c",
       "sha256": "891165ad629fcbee8993ce4e8b573e5e652dc751e9b1256086d4f632ad8619d0",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7a90）"
     },
     {
       "address": "0xf7ae0",
@@ -35325,7 +35500,9 @@
       "relative_path": "functions/0xf7ae0.c",
       "sha256": "a837dc3111bb0e89e1e3631d288000a10044724d4991d86548ced7811e992f82",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7b06）"
     },
     {
       "address": "0xf7b54",
@@ -35335,7 +35512,9 @@
       "relative_path": "functions/0xf7b54.c",
       "sha256": "c9c31a4be41503a84f17125d7edb6e02f4d3d72882394b7f8990c71655204717",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7b98）"
     },
     {
       "address": "0xf7be8",
@@ -35345,7 +35524,9 @@
       "relative_path": "functions/0xf7be8.c",
       "sha256": "37325e0802b224fdaedab961c352e5a66de41d02acaa51f5547a4dcf9d13932d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7c2c）"
     },
     {
       "address": "0xf7c7c",
@@ -35355,7 +35536,9 @@
       "relative_path": "functions/0xf7c7c.c",
       "sha256": "99d17fd8a8900da68f437edec423e9487e25904e739e95c2c0371a0c24c75a05",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7ca2）"
     },
     {
       "address": "0xf7cf0",
@@ -37866,7 +38049,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x111690.c",
       "sha256": "24aad3cd0ec6267073858057320537a5b8c08700871b14a24c16d9caeacf16e1",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001117f6）"
     },
     {
       "address": "0x1119e0",
@@ -37893,7 +38078,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x111cc4.c",
       "sha256": "37bc533e93a5779cdff451f3186f1a7f46ba340d88d1fe3404d768a1730ce32b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00111d30）"
     },
     {
       "address": "0x111db0",
@@ -38891,7 +39078,9 @@
       "relative_path": "functions/0x119eac.c",
       "sha256": "5adde8d01d3d3565e03ee2de6156f326f647eb7227cae2a8e53cf07935dbaa1e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00119f22）"
     },
     {
       "address": "0x119f50",
@@ -38901,7 +39090,9 @@
       "relative_path": "functions/0x119f50.c",
       "sha256": "c7c321b7c4d64483f840585dba5e712a22dfd03cd3752d0a1781c8913b241e65",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00119fc2）"
     },
     {
       "address": "0x119ff0",
@@ -38911,7 +39102,9 @@
       "relative_path": "functions/0x119ff0.c",
       "sha256": "a4de59d20f403530606d1f4ec283b8b49ee7e5f9fe58a2fdd54ad114f310fef8",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0011a074）"
     },
     {
       "address": "0x11a118",
@@ -38921,7 +39114,9 @@
       "relative_path": "functions/0x11a118.c",
       "sha256": "830a137e29824557bb57571353c291355c41c0e708cb13e2da8a4ce11d2d88bc",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0011a1a0）"
     },
     {
       "address": "0x11a1d0",
@@ -39246,7 +39441,9 @@
       "relative_path": "functions/0x11cfd0.c",
       "sha256": "e2c3f6d999cdfd808fcbe2ddf7d90d6b4020fac5e3fa23ec1eca5d80912fbf95",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0011d07e）"
     },
     {
       "address": "0x11d2e0",
@@ -39615,7 +39812,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x120274.c",
       "sha256": "87ff30bcc8cbd5d85eb965f534ad3d548dd4ee3b28304bba6b564ab72113e889",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00120330）"
     },
     {
       "address": "0x1204c0",
@@ -39651,7 +39850,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x120960.c",
       "sha256": "f3ec63a44279b5eb4dd08ee20a89fd310ae7de7cb0cb8cddc3674a6490f70cd0",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001209ba）"
     },
     {
       "address": "0x120b28",
@@ -39937,7 +40138,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x122160.c",
       "sha256": "377b157a7cb384b25c7e1d04fdd0a6d022968a03df18d51ea1e1aff903fe90c4",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001291a2、0x00129102）"
     },
     {
       "address": "0x124340",
@@ -40533,7 +40736,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x1290b4.c",
       "sha256": "6003fa831ec8fb9e107c4a48ac2141f5c077f79f75dfb8b3560f80a3a56e5957",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00129102）"
     },
     {
       "address": "0x129124",
@@ -40542,7 +40747,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x129124.c",
       "sha256": "6f9a716c601b29ae2f7dd8316a9315a7ec184709c5875ef9b17c1dd7bfefe926",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001291a2）"
     },
     {
       "address": "0x1291ec",
@@ -40701,7 +40908,8 @@
       "sha256": "9bed29934eed077bebb9c9bed46f492f951739894e0970854c1886aa9093f5dd",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0012af48）"
     },
     {
       "address": "0x12af4c",
@@ -40795,7 +41003,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x12d55c.c",
       "sha256": "4c3a760c3ed1a11e40d7a63a7a8a036a079c6697d8080598bdd884e986b62d15",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f7722）"
     },
     {
       "address": "0x12d684",
@@ -41122,7 +41332,9 @@
       "relative_path": "functions/0x1309b4.c",
       "sha256": "029f1a740bf11c3ed27ee06ea83788eb51bf67a874bb946f3e9a9a30fa632795",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001309e8）"
     },
     {
       "address": "0x130a2c",
@@ -41192,7 +41404,9 @@
       "relative_path": "functions/0x13110c.c",
       "sha256": "b3593943bdf539c3e6a6b4a370efe021e855c39b3071328c515a2f275825ebe0",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0013113e）"
     },
     {
       "address": "0x13127c",
@@ -41232,7 +41446,9 @@
       "relative_path": "functions/0x131898.c",
       "sha256": "5c4fe649d31f3654aed5513ad723a0d28c72318e2f95d81fa4ffc6490000a72e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001318ca）"
     },
     {
       "address": "0x131910",
@@ -41470,7 +41686,9 @@
       "relative_path": "functions/0x1336f4.c",
       "sha256": "4b20dbeed8193a9d0319e0e6f058b03a1667c9d74b5a9804a37d9fa383317dae",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0013371a）"
     },
     {
       "address": "0x13376c",
@@ -41499,7 +41717,9 @@
       "relative_path": "functions/0x13381c.c",
       "sha256": "73eca646d7c30ee54866194b0e703f80960c30324b86e982e8b364d6e027b59b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000f551a）"
     },
     {
       "address": "0x1338ac",
@@ -43002,7 +43222,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x13e4e8.c",
       "sha256": "ef6f5424f11db1bf02c1e4f1c069d85120f199161006a6d52862f096ca837700",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0013e50e）"
     },
     {
       "address": "0x13e51c",
@@ -43305,7 +43527,8 @@
       "sha256": "604ecac5cd785c10b95a7d8ed31dd19adf7d2819caa5c9c76e6474e6c8a6e717",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b83b2）"
     },
     {
       "address": "0x140568",
@@ -44642,7 +44865,9 @@
       "relative_path": "functions/0x1486c0.c",
       "sha256": "74bb2ef6b26dd4919e5b90b10b2eafeceff8558c07816b475b261d40b1401134",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00148832）"
     },
     {
       "address": "0x148870",
@@ -44683,7 +44908,8 @@
       "sha256": "a5a162c59660f451f4f708d00b21ee498387abdc43a0484065f7f4f856ff5353",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00148e3c）"
     },
     {
       "address": "0x148e78",
@@ -44793,7 +45019,9 @@
       "relative_path": "functions/0x149534.c",
       "sha256": "42db7317aa51f9ebf66e624a3762c914d2a07f1e7ebfd523c50908d3b5f72c41",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001495b2）"
     },
     {
       "address": "0x1496c8",
@@ -44853,7 +45081,8 @@
       "sha256": "63c388a719b4ab8f5bbec736641db13c01e5249ec28ecafcc8416d29cb1db001",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00148e3c、0x00148832）"
     },
     {
       "address": "0x149b7c",
@@ -47929,7 +48158,9 @@
       "relative_path": "functions/0x15ae00.c",
       "sha256": "c113521632c1b36edd7a20f21c95cdd110db17ef4b96d27b270887409637b4cf",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0015aec0、0x0015ae6e）"
     },
     {
       "address": "0x15ae04",
@@ -47939,7 +48170,9 @@
       "relative_path": "functions/0x15ae04.c",
       "sha256": "02931366eb8a8fc8951d337980fd8fa47ba100115221cb0cb1e20d661d4b878d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0015aec0、0x0015ae6e）"
     },
     {
       "address": "0x15af50",
@@ -47950,7 +48183,8 @@
       "sha256": "c0960b6866724e3d053a8e36c85536ba6d70b4e4c44f93f04c450b7a25548e95",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0015b01a、0x0015afe2）"
     },
     {
       "address": "0x15b0d8",
@@ -48441,7 +48675,8 @@
       "sha256": "6acdde296955cf9e7bc5bfc5ad6874f79c32b7a3530d8da3928185e80d3e9eb9",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0015d2b8）"
     },
     {
       "address": "0x15d2c8",
@@ -48461,7 +48696,9 @@
       "relative_path": "functions/0x15d32c.c",
       "sha256": "d0d894bbdcc24e3171308005d92511761e84d0c93bc2f7ef48a9faa20bd91f7b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0015d392）"
     },
     {
       "address": "0x15d4cc",
@@ -48511,7 +48748,9 @@
       "relative_path": "functions/0x15dae0.c",
       "sha256": "c29fe8d6df2882b9cd66ff1e05bd5a5f0291b1487bbd5ba0e771ddfad7207942",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0015db5a）"
     },
     {
       "address": "0x15dd64",
@@ -53272,7 +53511,9 @@
       "relative_path": "functions/0x177f08.c",
       "sha256": "df215a94056eb2d3976f7bea678dc0e2e7fe0f448a4136df50875e165958d2c6",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00178042）"
     },
     {
       "address": "0x1780b8",
@@ -53870,7 +54111,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "原分析范围与已核实的 Thumb 入口 0x17aab0 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17aab0.c"
+      "reason": "原分析范围与已核实的 Thumb 入口 0x17aab0 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17aab0.c",
+      "flow_review": "指令边界重叠（0x0017ab0e）"
     },
     {
       "address": "0x17aab0",
@@ -61763,7 +62005,9 @@
       "relative_path": "functions/0x19fa90.c",
       "sha256": "b186a4a4b597f2db095a6439deb8cc8959e7c8f865b9769870770e7660d6e9cf",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0019fae2）"
     },
     {
       "address": "0x19fb78",
@@ -66321,7 +66565,9 @@
       "relative_path": "functions/0x1b0b74.c",
       "sha256": "ba8dea96e0ff48ed21ad48311245d5b73a72aba07ca9978b6d94f1f23f49b283",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001b0bae）"
     },
     {
       "address": "0x1b0cd8",
@@ -67362,7 +67608,9 @@
       "relative_path": "functions/0x1b6820.c",
       "sha256": "ab579a258e1bb9c760f9dde6355a913f66e6e73872e22d9f3eea2734d0420355",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001b6868）"
     },
     {
       "address": "0x1b68a8",
@@ -68742,7 +68990,9 @@
       "relative_path": "functions/0x1bde20.c",
       "sha256": "88bb0a045f04965ed59eafea1a3c3b6a7b0c217912b276a5e485554bc921c224",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001bde78）"
     },
     {
       "address": "0x1bdea0",
@@ -68751,7 +69001,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x1bdea0.c",
       "sha256": "6c1a7b24ac7b26c43f8e573871a4839e376b7aa1813cc73018b3dc6044bf3c90",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x001bdec2）"
     },
     {
       "address": "0x1bded0",
@@ -132655,7 +132907,9 @@
       "relative_path": "functions/0x27d670.c",
       "sha256": "fc90c68f951b793d3b903897c1939f21e4f960d0024daa129dade421c9fad441",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0027d69e）"
     },
     {
       "address": "0x27d6d0",
@@ -138920,7 +139174,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x294c64.c",
       "sha256": "9c9accc804abd35a759f9135bfec816ebe410fdc5aeb3c6c2ae5240f99f934d7",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00294c86）"
     },
     {
       "address": "0x294c94",
@@ -141661,7 +141917,9 @@
       "relative_path": "functions/0x29a61c.c",
       "sha256": "92f9741ff153cea6b0b097de79e167d447fb42b33c94d23310e42c741ccd1d5e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0029a720）"
     },
     {
       "address": "0x29a7c0",
@@ -152397,7 +152655,9 @@
       "relative_path": "functions/0x2b52bc.c",
       "sha256": "569b11c470a69838702c28f853b232fdd7a49156e02e48820e87377f93a5bc69",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002b533a）"
     },
     {
       "address": "0x2b5348",
@@ -152407,7 +152667,9 @@
       "relative_path": "functions/0x2b5348.c",
       "sha256": "0c83712629d2b25f9790ec6a3f888fc87a47aa0c2de754fc646bbf94b193b58a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002b5374）"
     },
     {
       "address": "0x2b538c",
@@ -152467,7 +152729,9 @@
       "relative_path": "functions/0x2b55b8.c",
       "sha256": "4873bc4871e7a80cf0d0a61bef71586da7b82b5b7611b30ece8557945e32a7fd",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002b55e8）"
     },
     {
       "address": "0x2b56e0",
@@ -152936,7 +153200,8 @@
       "sha256": "85f01755e072a1e8aff448298fe83e15a7be49842ec4bf9d64a4f661ca2e2eab",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b6754）"
     },
     {
       "address": "0x2b6798",
@@ -152956,7 +153221,9 @@
       "relative_path": "functions/0x2b6940.c",
       "sha256": "760b4cec5a9f61ce447645a8121adcc528b5b772891512fa500092e7e16ca3de",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002b6816）"
     },
     {
       "address": "0x2b696c",
@@ -153660,7 +153927,8 @@
       "sha256": "c19a2084e3c4a880283390efabfcbfee5fc58f0645144b362973143a25968ec2",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b7f3a）"
     },
     {
       "address": "0x2b7f94",
@@ -153671,7 +153939,8 @@
       "sha256": "f475065ccfb10d94f35a382ea5aabc3b368cbe1e46a334f3cffd00fc29672179",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b7fc2）"
     },
     {
       "address": "0x2b801c",
@@ -153682,7 +153951,8 @@
       "sha256": "ad8a6bdc088f605875e7f9639ac0a04d1ef1b431188d4d1550fd14dc1e48f682",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b804a）"
     },
     {
       "address": "0x2b80a4",
@@ -153693,7 +153963,8 @@
       "sha256": "2d68cca552879b3872b29453b05d0ae6621a527cd21320e36c24bd4a37413fea",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b80d2）"
     },
     {
       "address": "0x2b812c",
@@ -153704,7 +153975,8 @@
       "sha256": "7c9360500e222e18a139b06329d59007db8a8da11b3014610b2ff1e48a2bf293",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b8156）"
     },
     {
       "address": "0x2b81b0",
@@ -153715,7 +153987,8 @@
       "sha256": "2f8c929f72c78919cf8325c95829995931b4ed93c1d8db1e64364250d5c56c0f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b81de）"
     },
     {
       "address": "0x2b8238",
@@ -153726,7 +153999,8 @@
       "sha256": "a7dff44335eb933cbccf31fbf6474257f2cf11d8476109ae494840e6d263e96a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b826a）"
     },
     {
       "address": "0x2b82c4",
@@ -153737,7 +154011,8 @@
       "sha256": "517233a556f0f25e1cdafd977eb8326229f1e5d05d577fe06e751a23c5c6c1a0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b832a）"
     },
     {
       "address": "0x2b8384",
@@ -153748,7 +154023,8 @@
       "sha256": "52e47ada1a99b64e7654d981370e368adbfed61503c9f22b6bf71dee97161111",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b83b2）"
     },
     {
       "address": "0x2b840c",
@@ -153759,7 +154035,8 @@
       "sha256": "096a946f6546bf0be24a6561d2c1530281e3fc7faab75630409e606698246201",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b8442）"
     },
     {
       "address": "0x2b849c",
@@ -153770,7 +154047,8 @@
       "sha256": "47d3e1c6d975ac8fd419573d6999de73b13d7491d97ec05a7539a295e322c616",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b84ca）"
     },
     {
       "address": "0x2b8524",
@@ -153781,7 +154059,8 @@
       "sha256": "0c4fe9b596cb48ffb769313b771732fa3fb01b61c270cb8bc4b626afdb772fae",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b8552）"
     },
     {
       "address": "0x2b85ac",
@@ -153792,7 +154071,8 @@
       "sha256": "aa78d4e562d6f2af918f05470a9c7b1a623d8b34592185556719157d9e8d4d09",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b85d6）"
     },
     {
       "address": "0x2b8630",
@@ -153803,7 +154083,8 @@
       "sha256": "0d55d136d5fc4ce3e9991024c1d9e9c83be05d7fde80f8a4febfb51030908f1e",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x002b865e）"
     },
     {
       "address": "0x2b86b8",
@@ -153832,7 +154113,9 @@
       "relative_path": "functions/0x2b8838.c",
       "sha256": "ba214a7066ee37476fa2f92a015e3172c6f854eefe1c671bb1ed1e23db852d14",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002b8868）"
     },
     {
       "address": "0x2b88ec",
@@ -153852,7 +154135,9 @@
       "relative_path": "functions/0x2b8d78.c",
       "sha256": "c69d2293767244ae553bd4bf080bdaf651b98784f0204df66a3cf79d3823bc8d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002b8da0）"
     },
     {
       "address": "0x2b8dc0",
@@ -153862,7 +154147,9 @@
       "relative_path": "functions/0x2b8dc0.c",
       "sha256": "0689d0c80c370d0f8a449d7f2f09e131e714f14a275cb54ee43c095432931995",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002b8de8）"
     },
     {
       "address": "0x2b8e08",
@@ -153872,7 +154159,9 @@
       "relative_path": "functions/0x2b8e08.c",
       "sha256": "1c2271c54cd23592577b8f09f3bf103a69ddea1976fb419e7058e26bb64d1c39",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002b8e30）"
     },
     {
       "address": "0x2b8e50",
@@ -154807,7 +155096,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x2be474.c",
       "sha256": "74c322f77c17a72cb9f169b221bbc4be91b15fb7a53dd0a6aa062dbfa9e0e06c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002b8e30）"
     },
     {
       "address": "0x2be4f8",
@@ -156612,7 +156903,9 @@
       "relative_path": "functions/0x2c6554.c",
       "sha256": "2bc802685692205e827df4df7211b52caca0a7052fb1fb0692a2fb1d26a56f62",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002c657a）"
     },
     {
       "address": "0x2c6598",
@@ -156632,7 +156925,9 @@
       "relative_path": "functions/0x2c675c.c",
       "sha256": "2d3e58b7b55d10dacf04a3df8002628d0108e880ffa47fe981e89988c8addb34",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002c6782）"
     },
     {
       "address": "0x2c67a0",
@@ -156642,7 +156937,9 @@
       "relative_path": "functions/0x2c67a0.c",
       "sha256": "ca47dcb6e7e9ace09c965e866f018c232b832ae4c00a6b03ba5e2129eebf8aa5",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002c67c6）"
     },
     {
       "address": "0x2c67e4",
@@ -156652,7 +156949,9 @@
       "relative_path": "functions/0x2c67e4.c",
       "sha256": "5278ef49e33c11ee08b37d816dd790917b7e98232ed65863c97e26a34388d772",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002c680a）"
     },
     {
       "address": "0x2c6828",
@@ -156662,7 +156961,9 @@
       "relative_path": "functions/0x2c6828.c",
       "sha256": "4f815c19d6b8ad25029eace3d8728d5438d9b6690f963631d6deab626d90cfd1",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002c684e）"
     },
     {
       "address": "0x2c686c",
@@ -156732,7 +157033,9 @@
       "relative_path": "functions/0x2c7514.c",
       "sha256": "4622138443bc191d970f52a10aaf40657ee31bd44583c8ca3bba9b092e775ad0",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002c684e）"
     },
     {
       "address": "0x2c7790",
@@ -156911,7 +157214,9 @@
       "relative_path": "functions/0x2c82f8.c",
       "sha256": "0df58b54f2d7d1c8d6c43ea03b6c431941791c4a772d05f59ea2245c7d137b89",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x002c684e）"
     },
     {
       "address": "0x2c9ab0",
@@ -160112,10 +160417,11 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x2dde64.c",
-      "sha256": "ce2954dda49b30fe3b6d786597487411fc3d053bcaa149c43cf27d1e18e5e351",
+      "sha256": "1d69307d92737dae6a969f5b99ec54fae1bc5534fcee7e926a1a8c90c8123a43",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0x2dde84",
@@ -163365,7 +163671,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x002ffe80）"
     },
     {
       "address": "0x2feb56",
@@ -163378,7 +163685,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x002ffe80）"
     },
     {
       "address": "0x3030f4",
@@ -163391,7 +163699,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00303696）"
     },
     {
       "address": "0x3038d0",
@@ -163404,7 +163713,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00303908）"
     },
     {
       "address": "0x308046",
@@ -163417,7 +163727,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00308490）"
     },
     {
       "address": "0x30e156",
@@ -163454,7 +163765,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x0030e37e）"
     },
     {
       "address": "0x3110b2",
@@ -163467,7 +163779,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00311128）"
     },
     {
       "address": "0x312582",
@@ -163480,7 +163793,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x003127ae）"
     },
     {
       "address": "0x312b44",
@@ -163493,7 +163807,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00312b66）"
     },
     {
       "address": "0x312bfc",
@@ -163506,7 +163821,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x0031389e）"
     },
     {
       "address": "0x315ff0",
@@ -163531,7 +163847,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x0031642e）"
     },
     {
       "address": "0x3161c2",
@@ -163544,7 +163861,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x0031642e）"
     },
     {
       "address": "0x316f86",
@@ -163557,7 +163875,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x0031714a）"
     },
     {
       "address": "0x318226",
@@ -163570,7 +163889,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x003186aa）"
     },
     {
       "address": "0x318e52",
@@ -163583,7 +163903,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00318e7e）"
     },
     {
       "address": "0x31ed3e",
@@ -163598,7 +163919,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "跳转目标未完全恢复（0x0031ecf6）"
     },
     {
       "address": "0x31ed76",
@@ -163613,7 +163935,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "跳转目标未完全恢复（0x0031ecf6）"
     },
     {
       "address": "0x31ed7a",
@@ -163628,7 +163951,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "跳转目标未完全恢复（0x0031ecf6）"
     },
     {
       "address": "0x31f1ae",
@@ -163641,7 +163965,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x0031f954）"
     },
     {
       "address": "0x321aa2",
@@ -163655,7 +163980,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32330a",
@@ -163702,7 +164027,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00324d68）"
     },
     {
       "address": "0x324cb6",
@@ -163715,7 +164041,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00324d68）"
     },
     {
       "address": "0x324cd2",
@@ -163728,7 +164055,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00324d68）"
     },
     {
       "address": "0x324d98",
@@ -163740,7 +164068,9 @@
       "sha256": "dc2ca637e42eef31706d4b4578155d06aa59e2b0a04f40bee9e8d2bab62f70b5",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按调用表示"
     },
     {
       "address": "0x324d9e",
@@ -163752,7 +164082,9 @@
       "sha256": "999fd9bdab5b1a4fee22794746562e4eeca9ad1c9b50735053714c92420f226d",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按调用表示"
     },
     {
       "address": "0x324da6",
@@ -163764,7 +164096,9 @@
       "sha256": "87f47fc3d511452b442ab9d0b48dbf61bd55e9c07183b4fd8c621652e8f73521",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按调用表示"
     },
     {
       "address": "0x324e1a",
@@ -163776,7 +164110,9 @@
       "sha256": "25c9aec698b9efbc32204744054974b7ecb18df6916783359e6d90cd7e239c3d",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x003251fc）"
     },
     {
       "address": "0x3254d4",
@@ -163813,7 +164149,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00325cd8）"
     },
     {
       "address": "0x325e3c",
@@ -163826,7 +164163,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x0032610a）"
     },
     {
       "address": "0x3261a2",
@@ -163839,7 +164177,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x003261e8）"
     },
     {
       "address": "0x32671a",
@@ -163898,7 +164237,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x00326afa）"
     },
     {
       "address": "0x326e50",
@@ -163931,7 +164271,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32767c",
@@ -163965,7 +164305,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3276ac",
@@ -163999,7 +164339,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327758",
@@ -164013,7 +164353,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327760",
@@ -164037,7 +164377,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3277ac",
@@ -164051,7 +164391,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3277dc",
@@ -164065,7 +164405,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3277f0",
@@ -164089,7 +164429,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327814",
@@ -164123,7 +164463,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327874",
@@ -164147,7 +164487,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3278d4",
@@ -164181,7 +164521,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3278f0",
@@ -164195,7 +164535,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327908",
@@ -164209,7 +164549,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32792c",
@@ -164223,7 +164563,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327934",
@@ -164257,7 +164597,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327958",
@@ -164281,7 +164621,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327968",
@@ -164295,7 +164635,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327984",
@@ -164341,7 +164681,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3279dc",
@@ -164375,7 +164715,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327a04",
@@ -164389,7 +164729,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327a0c",
@@ -164413,7 +164753,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327a24",
@@ -164437,7 +164777,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327a54",
@@ -164461,7 +164801,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327a60",
@@ -164495,7 +164835,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327a90",
@@ -164549,7 +164889,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327ac0",
@@ -164593,7 +164933,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327b2c",
@@ -164617,7 +164957,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327b44",
@@ -164641,7 +164981,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327b60",
@@ -164655,7 +164995,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327b74",
@@ -164679,7 +165019,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327b84",
@@ -164693,7 +165033,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327b8c",
@@ -164717,7 +165057,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327b98",
@@ -164741,7 +165081,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327ba8",
@@ -164755,7 +165095,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327bc8",
@@ -164779,7 +165119,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327bd4",
@@ -164803,7 +165143,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327c34",
@@ -164837,7 +165177,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327c50",
@@ -164851,7 +165191,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327c64",
@@ -164875,7 +165215,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327c70",
@@ -164899,7 +165239,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327c80",
@@ -164913,7 +165253,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327c88",
@@ -164967,7 +165307,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327cf8",
@@ -164981,7 +165321,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327d00",
@@ -165015,7 +165355,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327d24",
@@ -165039,7 +165379,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327d4c",
@@ -165053,7 +165393,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327d54",
@@ -165087,7 +165427,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327d78",
@@ -165131,7 +165471,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327df0",
@@ -165155,7 +165495,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327e20",
@@ -165179,7 +165519,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327e3c",
@@ -165193,7 +165533,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327e5c",
@@ -165217,7 +165557,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327e6c",
@@ -165231,7 +165571,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327e78",
@@ -165245,7 +165585,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327e80",
@@ -165269,7 +165609,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327e90",
@@ -165283,7 +165623,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327ea0",
@@ -165329,7 +165669,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327ee0",
@@ -165363,7 +165703,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327f28",
@@ -165397,7 +165737,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327f68",
@@ -165411,7 +165751,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327f70",
@@ -165435,7 +165775,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327f7c",
@@ -165459,7 +165799,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327fac",
@@ -165483,7 +165823,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327fb8",
@@ -165507,7 +165847,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327fd0",
@@ -165531,7 +165871,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327fe0",
@@ -165545,7 +165885,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x327fe8",
@@ -165569,7 +165909,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32800c",
@@ -165593,7 +165933,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32801c",
@@ -165607,7 +165947,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328048",
@@ -165641,7 +165981,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328060",
@@ -165665,7 +166005,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32806c",
@@ -165699,7 +166039,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3280c0",
@@ -165733,7 +166073,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3280e4",
@@ -165757,7 +166097,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328138",
@@ -165781,7 +166121,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328148",
@@ -165795,7 +166135,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328154",
@@ -165809,7 +166149,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32815c",
@@ -165833,7 +166173,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328168",
@@ -165857,7 +166197,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328174",
@@ -165881,7 +166221,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32819c",
@@ -165895,7 +166235,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3281cc",
@@ -165909,7 +166249,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3281d4",
@@ -165933,7 +166273,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3281e0",
@@ -165957,7 +166297,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328274",
@@ -165971,7 +166311,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32827c",
@@ -165995,7 +166335,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328288",
@@ -166029,7 +166369,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3282ac",
@@ -166073,7 +166413,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3282f8",
@@ -166087,7 +166427,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328324",
@@ -166113,7 +166453,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328360",
@@ -166137,7 +166477,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3283bc",
@@ -166163,7 +166503,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3283e4",
@@ -166197,7 +166537,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328414",
@@ -166221,7 +166561,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32842c",
@@ -166245,7 +166585,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328444",
@@ -166269,7 +166609,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328450",
@@ -166293,7 +166633,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x328468",
@@ -166317,7 +166657,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32849c",
@@ -166331,7 +166671,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x32851a",
@@ -166343,7 +166683,9 @@
       "sha256": "19a96218547976f237639afabc6dc615e01f4690d811d34ab428af7ee3d0f39c",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00328528）"
     },
     {
       "address": "0x3288d8",
@@ -167615,7 +167957,9 @@
       "sha256": "da98ff74c7e169572c0298a789ca93c7bb2628873e01861fb9f7f3a1dafb94f2",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00347b4e）"
     },
     {
       "address": "0x348e26",
@@ -167629,7 +167973,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x349002",
@@ -167643,7 +167987,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x34ae2a",
@@ -167655,7 +167999,9 @@
       "sha256": "74fde1acfd8cc46072e2ca56a7b16226832d9946ee5e7154d61c9007aee352f0",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "存在坏指令警告，无显式停止"
     },
     {
       "address": "0x34d1e8",
@@ -167669,7 +168015,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x34fde8",
@@ -167683,7 +168029,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x351ba8",
@@ -167707,7 +168053,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x35247a",
@@ -167721,7 +168067,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x352808",
@@ -167755,7 +168101,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x352e60",
@@ -167769,7 +168115,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x353572",
@@ -167783,7 +168129,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x356908",
@@ -167797,7 +168143,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x356924",
@@ -167821,7 +168167,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x356b26",
@@ -167845,7 +168191,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x357e1a",
@@ -167859,7 +168205,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x357f38",
@@ -167881,7 +168227,9 @@
       "sha256": "5467e9b9ec5be4c1b578dd80341c0db831f4913c2f8bfc0c3b56566f79bdba88",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x003601e6）"
     },
     {
       "address": "0x360bb0",
@@ -167895,7 +168243,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x364634",
@@ -167909,7 +168257,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x364fbc",
@@ -167935,7 +168283,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x38a7b2",
@@ -167961,7 +168309,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x38ae14",
@@ -167976,7 +168324,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x0038ae98）"
     },
     {
       "address": "0x38b4c8",
@@ -168002,7 +168351,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x38d7bc",
@@ -168016,7 +168365,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x38f832",
@@ -168031,7 +168380,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x0038f872）"
     },
     {
       "address": "0x3902d8",
@@ -168057,7 +168407,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x397090",
@@ -168083,7 +168433,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3972e2",
@@ -168111,7 +168461,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x00397be8）"
     },
     {
       "address": "0x3976e0",
@@ -168127,7 +168478,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x00397be8）"
     },
     {
       "address": "0x3978f6",
@@ -168154,7 +168506,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x00397be8）"
     },
     {
       "address": "0x397cf4",
@@ -168170,7 +168523,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "跳转目标未完全恢复（0x003253c6、0x0031d802）"
     },
     {
       "address": "0x399bda",
@@ -168184,7 +168538,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x39a5b8",
@@ -168199,7 +168553,8 @@
       "truncated": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
+      "flow_review": "指令边界重叠（0x0039a5f6）"
     },
     {
       "address": "0x39c2a6",
@@ -168225,7 +168580,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x39d7fa",
@@ -168239,7 +168594,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3aa8cc",
@@ -168261,7 +168616,9 @@
       "sha256": "9e649238084e35d95551c3b1bf56c96761d78dcf87f867b07d76c0f2ff4a78fc",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "存在坏指令警告，无显式停止"
     },
     {
       "address": "0x3ab03e",
@@ -168285,7 +168642,9 @@
       "sha256": "4e1422c52657b9afec1a77b798b971c5cb81715cd269183e4363cef3c651f59f",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "存在坏指令警告，无显式停止"
     },
     {
       "address": "0x3acca0",
@@ -168299,7 +168658,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3accc2",
@@ -168348,7 +168707,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x002ffe80）"
     },
     {
       "address": "0x3b9e3c",
@@ -168362,7 +168722,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3b9fd2",
@@ -168376,7 +168736,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3ba250",
@@ -168390,7 +168750,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3ba29c",
@@ -168404,7 +168764,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3ba3cc",
@@ -168417,7 +168777,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "指令边界重叠（0x003ba41e）"
     },
     {
       "address": "0x3ba874",
@@ -168431,7 +168792,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3bc010",
@@ -168445,7 +168806,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3bc032",
@@ -168507,7 +168868,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3bdd24",
@@ -168533,7 +168894,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3d55f0",
@@ -168607,7 +168968,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3d9dc2",
@@ -168633,7 +168994,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3dc59e",
@@ -168659,7 +169020,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3dcc84",
@@ -168673,7 +169034,7 @@
       "unconfirmed": true,
       "truncated": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属"
     },
     {
       "address": "0x3de59e",
@@ -168919,7 +169280,9 @@
       "sha256": "f6f5d3244d5a697d30421f7f4be00ba55d013993e93697d8fd6dec76842e8af0",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按调用表示"
     },
     {
       "address": "0x3e135e",
@@ -172221,7 +172584,9 @@
       "sha256": "d4ced77088205f71612335eac86cac718f07d87e9a8a48aa04b0235eb1aff2b4",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按调用表示"
     },
     {
       "address": "0x3edc3e",
@@ -178194,7 +178559,9 @@
       "sha256": "e25003136d96eb2465c124772a36f9b02c2f8eeb834ef94e7ae15f98425cf0e1",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00416166）"
     },
     {
       "address": "0x41616a",
@@ -179790,7 +180157,9 @@
       "sha256": "0d607128d1ee1da812c667164d054ba07541de16c52c9286d9a7fee0727ad13f",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0042820a）"
     },
     {
       "address": "0x42820c",
@@ -180306,7 +180675,9 @@
       "sha256": "28a104643271284b6f3ff7c5052472c45576f2abf44f06d1ed6d912656daec13",
       "unconfirmed": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0042b890）"
     },
     {
       "address": "0x42bee0",

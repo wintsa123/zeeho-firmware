@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::isVisible、QMessageLogger::debug 的调用。
+// 功能：基础主题 viewHideGeneralFaultLight 中可见隐藏图形项。
 // 名称：viewHideGeneralFaultLight
 // 地址：0xf2b48
 // 组件：libdashclustoractivity.so

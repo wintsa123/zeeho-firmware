@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：SysTick 入口，处理系统节拍并调用调度计时例程，需切换时置位 PendSV 请求，随后恢复基础优先级。
 // 名称：entry_0803d734
 // 地址：0x803d734
 // 组件：GD32_APP

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::setVisible、SUB41 的调用。
+// 功能：DashTheme01 toolbarItemHide 中可见更新图形项可见性。
 // 名称：toolbarItemHide
 // 地址：0xbd3d0
 // 组件：libdashclustoractivity.so

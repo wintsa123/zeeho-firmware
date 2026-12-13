@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、MCUCOMModule::mcucom_get_sysState 的调用。
+// 功能：由 ZeehoSet::qt_metacall（0x181f80）转入，按元方法编号分派调用。
 // 名称：FUN_00181f54
 // 地址：0x181f54
 // 组件：libdashclustoractivity.so
@@ -21,14 +21,18 @@ switchD_00181f5a_default:
     return;
   }
   switch(param_3) {
+  // 取参数写入对象偏移 0xac。
   case 0:
     param_1[0xac] = **(FirstBaseWidget **)(param_4 + 4);
     break;
+  // 取参数写入对象偏移 0xad。
   case 1:
     param_1[0xad] = **(FirstBaseWidget **)(param_4 + 4);
     break;
+  // 结束当前分派，不单独调用方法。
   case 2:
     break;
+  // 结束当前分派，不单独调用方法。
   case 3:
     break;
   default:

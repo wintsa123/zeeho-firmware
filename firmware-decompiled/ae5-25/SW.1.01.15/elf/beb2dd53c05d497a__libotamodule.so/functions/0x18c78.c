@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理取消升级请求，转发取消通知并更新升级状态及显示信号。
 // 名称：slots_otaCancelOtaReq
 // 地址：0x18c78
 // 组件：libotamodule.so

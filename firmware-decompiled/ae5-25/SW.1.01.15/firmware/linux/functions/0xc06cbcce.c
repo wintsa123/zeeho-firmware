@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernel_init_freeable、async_synchronize_full 的调用。
+// 功能：等待异步初始化完成，释放初始化内存并尝试启动用户空间初始化程序。
 // 名称：kernel_init
 // 地址：0xc06cbcce
 // 组件：Linux

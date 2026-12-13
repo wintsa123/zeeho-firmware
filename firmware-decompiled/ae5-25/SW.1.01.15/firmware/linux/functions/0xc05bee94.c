@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_hcd_unmap_urb_setup_for_dma、mmiocpy 的调用。
+// 功能：功能未能确认；USB 设备的撤销映射路径（usb_hcd_unmap_urb_for_dma），调用 usb_hcd_unmap_urb_setup_for_dma、hcd_buffer_free。
 // 名称：usb_hcd_unmap_urb_for_dma
 // 地址：0xc05bee94
 // 组件：Linux

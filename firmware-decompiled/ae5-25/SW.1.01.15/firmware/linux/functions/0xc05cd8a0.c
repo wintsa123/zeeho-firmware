@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；USB 设备的挂起路径（usb_stor_suspend），调用 mutex_lock、mutex_unlock。
 // 名称：usb_stor_suspend
 // 地址：0xc05cd8a0
 // 组件：Linux

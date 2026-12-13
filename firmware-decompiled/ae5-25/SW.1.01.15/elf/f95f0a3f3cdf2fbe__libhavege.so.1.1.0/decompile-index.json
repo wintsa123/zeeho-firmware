@@ -909,7 +909,9 @@
       "relative_path": "functions/0x24438.c",
       "sha256": "bce8e1479cb8563d80bec16f22803f0f7b19e9297ceb6c8045c13255c750b59d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00024468）"
     },
     {
       "address": "0x24694",

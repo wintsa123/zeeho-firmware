@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：检查调度挂起计数，在临界区内恢复调度并处理积累的就绪事件。
 // 名称：FUN_0803e688
 // 地址：0x803e688
 // 组件：GD32_APP

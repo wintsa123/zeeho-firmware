@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devm_kmalloc 的调用。
+// 功能：功能未能确认；I²C 总线的分配路径（i2c_mux_alloc），调用 devm_kmalloc。
 // 名称：i2c_mux_alloc
 // 地址：0xc05edcdc
 // 组件：Linux

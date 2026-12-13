@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::repaint、QtPrivate::RefCount::ref 的调用。
+// 功能：SetMessageBox PopMessage 中可见取本地化文本、显示控件，间接调用目标待核。
 // 名称：PopMessage
 // 地址：0x173b4c
 // 组件：libdashclustoractivity.so

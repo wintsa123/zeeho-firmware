@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；apis wallpaperEndMessage 中可见启动定时器。
 // 名称：wallpaperEndMessage
 // 地址：0x4f418
 // 组件：libapis.so.1.0.0

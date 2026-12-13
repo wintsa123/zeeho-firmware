@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、scsi_device_get 的调用。
+// 功能：功能未能确认；SCSI的获取路径（scsi_disk_get），调用 mutex_lock、scsi_device_get、mutex_unlock。
 // 名称：scsi_disk_get
 // 地址：0xc05a0788
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：仪表主控件 app_key_960 中可见显示控件。
 // 名称：app_key_960
 // 地址：0xfd1f4
 // 组件：libdashclustoractivity.so

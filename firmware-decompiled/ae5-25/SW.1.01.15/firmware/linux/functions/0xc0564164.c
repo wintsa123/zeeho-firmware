@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、simple_strtoull 的调用。
+// 功能：功能未能确认；串口的解析路径（uart_parse_earlycon），调用 simple_strtoull。
 // 名称：uart_parse_earlycon
 // 地址：0xc0564164
 // 组件：Linux

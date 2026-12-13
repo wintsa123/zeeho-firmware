@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、warn_slowpath_null 的调用。
+// 功能：功能未能确认；FUSE的复制路径（fuse_copy_page），调用 __memzero、warn_slowpath_null、fuse_copy_fill。
 // 名称：fuse_copy_page
 // 地址：0xc04deec4
 // 组件：Linux

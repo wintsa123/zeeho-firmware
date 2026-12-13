@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar NewBtPhoneImg（蓝牙电话） 中可见隐藏图形项。
 // 名称：NewBtPhoneImg
 // 地址：0x4e6f0
 // 组件：libcfeasyconnect.so

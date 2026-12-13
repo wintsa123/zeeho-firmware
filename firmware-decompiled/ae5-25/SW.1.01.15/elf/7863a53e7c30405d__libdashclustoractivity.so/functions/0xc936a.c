@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、updateToolbarDisplay 的调用。
+// 功能：功能未能确认；DashTheme01 callIdle 中可见停止定时器。
 // 名称：callIdle
 // 地址：0xc936a
 // 组件：libdashclustoractivity.so

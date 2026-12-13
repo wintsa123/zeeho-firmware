@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul、printk 的调用。
+// 功能：功能未能确认；背光的保存路径（backlight_duty_store），调用 simple_strtoul、queue_work_on、hal_pwm_set_duty。
 // 名称：backlight_duty_store
 // 地址：0xc0594b8c
 // 组件：Linux

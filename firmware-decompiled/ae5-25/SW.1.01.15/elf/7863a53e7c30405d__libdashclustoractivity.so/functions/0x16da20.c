@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar NewDriveModeImg（驾驶模式） 中可见显示图形项。
 // 名称：NewDriveModeImg
 // 地址：0x16da20
 // 组件：libdashclustoractivity.so

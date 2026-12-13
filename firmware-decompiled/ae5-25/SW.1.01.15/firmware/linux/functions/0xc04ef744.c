@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kthread_stop 的调用。
+// 功能：功能未能确认；YAFFS的归还路径（yaffs_put_super），调用 kthread_stop、yaffs_gross_lock、yaffs_flush_super。
 // 名称：yaffs_put_super
 // 地址：0xc04ef744
 // 组件：Linux

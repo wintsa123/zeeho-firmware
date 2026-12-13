@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：功能未能确认；YAFFS的读取路径（yaffs_summary_read），调用 software_udf、yaffs_get_temp_buffer、yaffs_rd_chunk_tags_nand。
 // 名称：yaffs_summary_read
 // 地址：0xc04f9fbc
 // 组件：Linux

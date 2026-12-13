@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_dir、debugfs_create_u32 的调用。
+// 功能：功能未能确认；时钟框架的创建路径（clk_debug_create_one），调用 debugfs_create_dir、debugfs_create_u32、debugfs_create_x32。
 // 名称：clk_debug_create_one
 // 地址：0xc054d9c4
 // 组件：Linux

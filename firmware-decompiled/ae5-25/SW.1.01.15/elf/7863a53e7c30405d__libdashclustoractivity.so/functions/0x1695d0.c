@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QLabel::setText 的调用。
+// 功能：WifiFindDevice RightOperator 中可见更新标签文本、请求重绘。
 // 名称：RightOperator
 // 地址：0x1695d0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：释放互斥锁，包含独占访问重试及 QBasicMutex::unlockInternal 路径。
 // 名称：unlock
 // 地址：0x414deb02
 // 组件：libQt5Core.so.5.3.2

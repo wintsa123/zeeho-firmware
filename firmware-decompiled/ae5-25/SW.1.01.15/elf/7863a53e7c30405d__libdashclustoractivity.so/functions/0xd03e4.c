@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setItemFont、QFont 的调用。
+// 功能：平台主题 INFOobj_show 中可见写入图形文本，间接调用目标待核。
 // 名称：INFOobj_show
 // 地址：0xd03e4
 // 组件：libdashclustoractivity.so

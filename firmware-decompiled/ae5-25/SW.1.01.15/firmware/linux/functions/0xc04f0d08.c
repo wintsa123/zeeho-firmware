@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、printk 的调用。
+// 功能：功能未能确认；YAFFS的释放路径（yaffs_free_obj），调用 software_udf、yaffs_free_raw_obj。
 // 名称：yaffs_free_obj
 // 地址：0xc04f0d08
 // 组件：Linux

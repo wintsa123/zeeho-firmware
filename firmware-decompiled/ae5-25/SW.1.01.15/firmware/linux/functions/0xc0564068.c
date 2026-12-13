@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_termios_baud_rate、tty_termios_encode_baud_rate 的调用。
+// 功能：功能未能确认；串口的获取路径（uart_get_baud_rate），调用 tty_termios_baud_rate、tty_termios_encode_baud_rate、warn_slowpath_null。
 // 名称：uart_get_baud_rate
 // 地址：0xc0564068
 // 组件：Linux

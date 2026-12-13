@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractEventDispatcher::instance、QAbstractEventDispatcherPrivate::releaseTimerId 的调用。
+// 功能：检查定时器是否有效，通过事件分发器停表并回收定时器编号。
 // 名称：stop
 // 地址：0x41598fb4
 // 组件：libQt5Core.so.5.3.2

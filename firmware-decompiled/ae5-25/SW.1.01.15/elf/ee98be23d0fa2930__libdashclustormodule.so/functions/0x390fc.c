@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT936Module::Incoming 的调用。
+// 功能：蓝牙设备接口 callIncoming 调用 BT936Module::Incoming。
 // 名称：callIncoming
 // 地址：0x390fc
 // 组件：libdashclustormodule.so

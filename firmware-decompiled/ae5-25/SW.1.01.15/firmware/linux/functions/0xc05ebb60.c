@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、device_property_read_u32_array 的调用。
+// 功能：功能未能确认；I²C 总线的解析路径（i2c_parse_fw_timings），调用 __memzero、device_property_read_u32_array。
 // 名称：i2c_parse_fw_timings
 // 地址：0xc05ebb60
 // 组件：Linux

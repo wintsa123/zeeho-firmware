@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_domain_deactivate_irq 的调用。
+// 功能：功能未能确认；中断管理的关闭路径（irq_shutdown），调用 irq_domain_deactivate_irq。
 // 名称：irq_shutdown
 // 地址：0xc0440bb4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_cache_delete、squashfs_decompressor_destroy 的调用。
+// 功能：功能未能确认；SquashFS的归还路径（squashfs_put_super），调用 squashfs_cache_delete、squashfs_decompressor_destroy。
 // 名称：squashfs_put_super
 // 地址：0xc04d42cc
 // 组件：Linux

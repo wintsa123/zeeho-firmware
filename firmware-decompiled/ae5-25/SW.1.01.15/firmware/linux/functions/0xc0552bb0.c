@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_paranoia_check、tty_lock 的调用。
+// 功能：功能未能确认；终端的释放路径（tty_release），调用 tty_paranoia_check、tty_lock、check_tty_count。
 // 名称：tty_release
 // 地址：0xc0552bb0
 // 组件：Linux

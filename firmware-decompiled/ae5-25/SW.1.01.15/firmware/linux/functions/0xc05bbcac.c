@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_clear_port_feature、_clear_bit 的调用。
+// 功能：功能未能确认；USB 设备的设置路径（usb_hub_set_port_power），调用 usb_clear_port_feature、_clear_bit、set_port_feature。
 // 名称：usb_hub_set_port_power
 // 地址：0xc05bbcac
 // 组件：Linux

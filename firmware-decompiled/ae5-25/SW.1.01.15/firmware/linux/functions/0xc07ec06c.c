@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_dev_info_add_list、scsi_dev_info_list_add_str 的调用。
+// 功能：功能未能确认；SCSI的初始化路径（scsi_init_devinfo），调用 scsi_dev_info_add_list、scsi_dev_info_list_add_str、proc_create_data。
 // 名称：scsi_init_devinfo
 // 地址：0xc07ec06c
 // 组件：Linux

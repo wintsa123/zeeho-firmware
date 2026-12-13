@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__memzero 的调用。
+// 功能：功能未能确认；FUSE的读取路径（fuse_dev_splice_read），调用 __kmalloc、__memzero、fuse_dev_do_read_constprop_0。
 // 名称：fuse_dev_splice_read
 // 地址：0xc04e0bc0
 // 组件：Linux

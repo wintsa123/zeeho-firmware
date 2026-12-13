@@ -2044,7 +2044,9 @@
       "relative_path": "functions/0x10b48.c",
       "sha256": "a72156ea08b8ed968bb24187ddca93000d0cdd78bf239ce2467ac46b37d4c9cc",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00010b7c）"
     },
     {
       "address": "0x10d34",

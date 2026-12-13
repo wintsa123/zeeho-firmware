@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QMessageLogger::debug 的调用。
+// 功能：功能未能确认；RideDataInfo slot_MCUCOM_SIGNAL_APP_BONDING_STATUS 中可见请求重绘。
 // 名称：slot_MCUCOM_SIGNAL_APP_BONDING_STATUS
 // 地址：0x12ce10
 // 组件：libdashclustoractivity.so

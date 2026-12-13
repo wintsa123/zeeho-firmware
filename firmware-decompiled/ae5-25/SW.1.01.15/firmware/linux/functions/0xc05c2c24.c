@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_enable_endpoint 的调用。
+// 功能：功能未能确认；USB 设备的启用路径（usb_enable_interface），调用 usb_enable_endpoint。
 // 名称：usb_enable_interface
 // 地址：0xc05c2c24
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exeLanguage、exeLayout 的调用。
+// 功能：依次读取语言与布局配置，完成显示初始化。
 // 名称：exeDisConfig
 // 地址：0x1552a
 // 组件：Launcher

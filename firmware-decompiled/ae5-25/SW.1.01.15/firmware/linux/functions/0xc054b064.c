@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、module_put 的调用。
+// 功能：功能未能确认；帧缓冲的释放路径（fb_release），调用 mutex_lock、module_put、mutex_unlock。
 // 名称：fb_release
 // 地址：0xc054b064
 // 组件：Linux

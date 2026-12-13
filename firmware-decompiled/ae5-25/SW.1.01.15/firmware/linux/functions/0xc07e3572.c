@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、strchr 的调用。
+// 功能：功能未能确认；控制台的配置路径（console_setup），调用 simple_strtoul、__add_preferred_console_constprop_0。
 // 名称：console_setup
 // 地址：0xc07e3572
 // 组件：Linux

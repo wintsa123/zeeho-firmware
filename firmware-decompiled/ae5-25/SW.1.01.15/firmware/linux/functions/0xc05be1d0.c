@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_register_driver、printk 的调用。
+// 功能：功能未能确认；USB 设备的初始化路径（usb_hub_init），调用 usb_register_driver、kthread_create_on_node、wake_up_process。
 // 名称：usb_hub_init
 // 地址：0xc05be1d0
 // 组件：Linux

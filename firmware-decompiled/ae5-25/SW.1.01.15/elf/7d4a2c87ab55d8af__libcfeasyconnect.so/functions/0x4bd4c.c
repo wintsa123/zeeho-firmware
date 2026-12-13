@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BaseTheme::viewHideCCSLight、QGraphicsItem::hide 的调用。
+// 功能：DashTheme01 viewHideCCSLight 中可见隐藏图形项。
 // 名称：viewHideCCSLight
 // 地址：0x4bd4c
 // 组件：libcfeasyconnect.so

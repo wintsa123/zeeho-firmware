@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理投屏视频资源请求，按资源状态更新占用记录，部分分支通知 SDK 停止镜像。
 // 名称：internalVppRequest
 // 地址：0x2da0c
 // 组件：libeasyconnectmodule.so

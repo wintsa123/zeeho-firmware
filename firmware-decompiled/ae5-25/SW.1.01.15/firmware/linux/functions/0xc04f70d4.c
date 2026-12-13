@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__memzero 的调用。
+// 功能：功能未能确认；YAFFS的写入路径（yaffs_mtd_write），调用 __memzero、mtd_write_oob。
 // 名称：yaffs_mtd_write
 // 地址：0xc04f70d4
 // 组件：Linux

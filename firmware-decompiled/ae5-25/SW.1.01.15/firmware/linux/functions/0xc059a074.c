@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；SCSI的入队路径（scsi_queue_rq），调用 scsi_prep_state_check、get_device、__memzero。
 // 名称：scsi_queue_rq
 // 地址：0xc059a074
 // 组件：Linux

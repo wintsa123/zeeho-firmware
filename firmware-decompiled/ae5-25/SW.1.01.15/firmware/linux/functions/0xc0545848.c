@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、snprintf 的调用。
+// 功能：功能未能确认；设备资源管理的获取路径（devm_get_gpiod_from_child），调用 devres_alloc_node、fwnode_get_named_gpiod、devres_add。
 // 名称：devm_get_gpiod_from_child
 // 地址：0xc0545848
 // 组件：Linux

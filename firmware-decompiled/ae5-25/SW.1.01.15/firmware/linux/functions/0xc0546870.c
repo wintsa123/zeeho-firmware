@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_device 的调用。
+// 功能：功能未能确认；GPIO 引脚的释放路径（gpio_chrdev_release），调用 put_device。
 // 名称：gpio_chrdev_release
 // 地址：0xc0546870
 // 组件：Linux

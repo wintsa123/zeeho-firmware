@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_enter、__blk_mq_alloc_request 的调用。
+// 功能：功能未能确认；块设备的分配路径（blk_mq_alloc_request_hctx），调用 blk_queue_enter、__blk_mq_alloc_request、blk_queue_exit。
 // 名称：blk_mq_alloc_request_hctx
 // 地址：0xc05212bc
 // 组件：Linux

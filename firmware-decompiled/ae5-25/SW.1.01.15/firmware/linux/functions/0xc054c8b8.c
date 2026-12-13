@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、printk 的调用。
+// 功能：功能未能确认；帧缓冲的查找路径（fb_find_mode_cvt），调用 __memzero、__udivsi3、kmem_cache_alloc。
 // 名称：fb_find_mode_cvt
 // 地址：0xc054c8b8
 // 组件：Linux

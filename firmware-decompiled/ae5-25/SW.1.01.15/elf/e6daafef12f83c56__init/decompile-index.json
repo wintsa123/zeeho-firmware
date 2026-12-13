@@ -2336,7 +2336,9 @@
       "relative_path": "functions/0x186d8.c",
       "sha256": "493d198c59213c3e7b870be65536d9d56719de2020cd356c003ade5ff1fc6257",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018718）"
     },
     {
       "address": "0x18994",

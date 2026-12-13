@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_tags_compat_install 的调用。
+// 功能：功能未能确认；YAFFS的初始化路径（yaffs_guts_ll_init），调用 yaffs_tags_compat_install、yaffs_tags_marshall_install、yaffs_init_nand。
 // 名称：yaffs_guts_ll_init
 // 地址：0xc04f4d5c
 // 组件：Linux

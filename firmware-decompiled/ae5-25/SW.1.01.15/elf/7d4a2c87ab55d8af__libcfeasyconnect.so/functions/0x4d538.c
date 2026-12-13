@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardBottomBar NewMaintenceTxt 中可见写入图形文本。
 // 名称：NewMaintenceTxt
 // 地址：0x4d538
 // 组件：libcfeasyconnect.so

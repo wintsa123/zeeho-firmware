@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_sysctl_table 的调用。
+// 功能：功能未能确认；SCSI的初始化路径（scsi_init_sysctl），调用 register_sysctl_table。
 // 名称：scsi_init_sysctl
 // 地址：0xc07ec0ec
 // 组件：Linux

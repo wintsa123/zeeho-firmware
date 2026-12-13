@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：处理胎压告警，关联信号 MCUCOM_SIGNAL_TIRE_WARN。
 // 名称：mcucom_rx_tire_warn
 // 地址：0x5181c
 // 组件：libmcucommodule.so

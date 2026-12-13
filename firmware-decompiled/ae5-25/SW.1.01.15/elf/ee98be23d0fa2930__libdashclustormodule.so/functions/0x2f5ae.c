@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::btIsDiscovering 的调用。
+// 功能：蓝牙电话接口 api_btPhone_isscan 调用 BlueToothModule::btIsDiscovering。
 // 名称：api_btPhone_isscan
 // 地址：0x2f5ae
 // 组件：libdashclustormodule.so

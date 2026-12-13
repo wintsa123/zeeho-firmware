@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：功能未能确认；GPIO 引脚的配置路径（gpio_int_setup），调用 request_threaded_irq。
 // 名称：gpio_int_setup
 // 地址：0xc0549768
 // 组件：Linux

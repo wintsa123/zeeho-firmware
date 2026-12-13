@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、Api_BtPhone::getBtPhoneState 的调用。
+// 功能：DashTheme01 ShowVolume（音量） 中可见显示图形项。
 // 名称：ShowVolume
 // 地址：0x4acdc
 // 组件：libcfeasyconnect.so

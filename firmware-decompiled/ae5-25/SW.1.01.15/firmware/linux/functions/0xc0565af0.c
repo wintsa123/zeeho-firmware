@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__kmalloc 的调用。
+// 功能：功能未能确认；串口的注册路径（uart_register_driver），调用 software_udf、__kmalloc、__tty_alloc_driver。
 // 名称：uart_register_driver
 // 地址：0xc0565af0
 // 组件：Linux

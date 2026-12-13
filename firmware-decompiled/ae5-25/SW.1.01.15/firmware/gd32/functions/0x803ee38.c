@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：功能未能确认；涉及系统控制寄存器，通过 iVar5 + 0x20 间接调用，目标待核；写入控制字 0xe000ed04。
 // 名称：FUN_0803ee38
 // 地址：0x803ee38
 // 组件：GD32_APP

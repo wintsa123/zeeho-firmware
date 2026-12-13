@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：功能未能确认；IpcModule ipc_getMCUComModule_init 中可见建立信号连接，间接调用目标待核。
 // 名称：ipc_getMCUComModule_init
 // 地址：0x19868
 // 组件：libnipcmodule.so

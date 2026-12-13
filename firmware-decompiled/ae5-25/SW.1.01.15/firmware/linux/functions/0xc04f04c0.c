@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_gross_lock、printk 的调用。
+// 功能：功能未能确认；YAFFS的查找路径（yaffs_lookup），调用 yaffs_gross_lock、yaffs_find_by_name、yaffs_get_equivalent_obj。
 // 名称：yaffs_lookup
 // 地址：0xc04f04c0
 // 组件：Linux

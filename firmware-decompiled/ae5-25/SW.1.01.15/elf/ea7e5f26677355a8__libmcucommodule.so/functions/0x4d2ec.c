@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QMessageLogger::debug 的调用。
+// 功能：处理运动相机，关联信号 mcucom_signal_camera_status、mcucom_signal_camera。
 // 名称：mcucom_rx_sportCamera
 // 地址：0x4d2ec
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QMessageLogger::debug 的调用。
+// 功能：处理设置项第6组，关联信号 mcucom_signal_setitem6。
 // 名称：mcucom_rx_setitem6
 // 地址：0x4e04c
 // 组件：libmcucommodule.so

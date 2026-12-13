@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：检查设备是否匹配，按通讯录回调类型处理和保存电话簿数据。
 // 名称：BTPhonebookCBK
 // 地址：0x38578
 // 组件：libbluetoothmodule.so

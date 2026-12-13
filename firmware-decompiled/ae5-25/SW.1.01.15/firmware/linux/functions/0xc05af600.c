@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_ooblayout_get_databytes、mmiocpy 的调用。
+// 功能：功能未能确认；NAND的传输路径（nand_transfer_oob），调用 mtd_ooblayout_get_databytes、software_udf。
 // 名称：nand_transfer_oob
 // 地址：0xc05af600
 // 组件：Linux

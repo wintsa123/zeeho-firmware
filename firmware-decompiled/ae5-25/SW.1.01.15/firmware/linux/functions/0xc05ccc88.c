@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_control_msg、usb_reset_endpoint 的调用。
+// 功能：功能未能确认；USB 设备的清除路径（usb_stor_clear_halt），调用 usb_stor_control_msg、usb_reset_endpoint。
 // 名称：usb_stor_clear_halt
 // 地址：0xc05ccc88
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、put_device 的调用。
+// 功能：功能未能确认；SCSI的归还路径（scsi_disk_put），调用 mutex_lock、put_device、scsi_device_put。
 // 名称：scsi_disk_put
 // 地址：0xc05a07d0
 // 组件：Linux

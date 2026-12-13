@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModuleImpl::BTIMPL_GetState 的调用。
+// 功能：蓝牙模块接口 btGetStateOn 调用 BlueToothModuleImpl::BTIMPL_GetState。
 // 名称：btGetStateOn
 // 地址：0x2b74a
 // 组件：libbluetoothmodule.so

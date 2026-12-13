@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_input_randomness、input_alloc_absinfo 的调用。
+// 功能：功能未能确认；输入设备的处理路径（input_handle_event），调用 add_input_randomness、input_alloc_absinfo、input_pass_values_part_0。
 // 名称：input_handle_event
 // 地址：0xc05e5bb8
 // 组件：Linux

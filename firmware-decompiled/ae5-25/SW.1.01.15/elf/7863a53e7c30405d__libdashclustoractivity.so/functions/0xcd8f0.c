@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariantAnimation::QVariantAnimation、QEasingCurve::QEasingCurve 的调用。
+// 功能：功能未能确认；平台主题 AnimationINTERACTION_Init 中可见建立信号连接。
 // 名称：AnimationINTERACTION_Init
 // 地址：0xcd8f0
 // 组件：libdashclustoractivity.so

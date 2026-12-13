@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、rtc_dev_del_device 的调用。
+// 功能：功能未能确认；实时时钟的注销路径（rtc_device_unregister），调用 mutex_lock、rtc_dev_del_device、rtc_proc_del_device。
 // 名称：rtc_device_unregister
 // 地址：0xc05e9998
 // 组件：Linux

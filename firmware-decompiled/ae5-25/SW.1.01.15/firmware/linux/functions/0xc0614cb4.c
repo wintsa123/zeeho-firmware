@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__memzero 的调用。
+// 功能：功能未能确认；USB 设备的设置路径（usb_specific_test_set_write），调用 __memzero、arm_copy_from_user。
 // 名称：usb_specific_test_set_write
 // 地址：0xc0614cb4
 // 组件：Linux

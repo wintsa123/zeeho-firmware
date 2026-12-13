@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_get_parent_by_index 的调用。
+// 功能：功能未能确认；时钟框架的初始化路径（__clk_init_parent），调用 clk_core_get_parent_by_index。
 // 名称：__clk_init_parent
 // 地址：0xc054dc44
 // 组件：Linux

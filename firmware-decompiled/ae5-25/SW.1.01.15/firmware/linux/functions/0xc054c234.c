@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fb_try_mode、strlen 的调用。
+// 功能：功能未能确认；帧缓冲的查找路径（fb_find_mode），调用 fb_try_mode、simple_strtol、__memzero。
 // 名称：fb_find_mode
 // 地址：0xc054c234
 // 组件：Linux

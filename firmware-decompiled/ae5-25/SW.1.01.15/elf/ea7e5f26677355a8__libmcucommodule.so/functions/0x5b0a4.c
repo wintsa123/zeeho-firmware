@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkUint8AndEmitSignalIntWithBit、checkUint8AndEmitSignalInt 的调用。
+// 功能：处理指示灯与弹窗，关联位域提取与信号 MCUCOM_SIGNAL_SHOW_ACC_DEST_SPEED、MCUCOM_SIGNAL_ACC_FUNCTION_SET_FAILURE_POP_UP、MCUCOM_SIGNAL_ACC_FOLLOW_CAR_DISTANCE_SET_FAILURE_POP_UP。
 // 名称：mcucom_rx_pilotlight_and_pop_handle
 // 地址：0x5b0a4
 // 组件：libmcucommodule.so

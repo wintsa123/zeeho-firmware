@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __register_chrdev、printk 的调用。
+// 功能：功能未能确认；USB 设备的初始化路径（usb_major_init），调用 __register_chrdev。
 // 名称：usb_major_init
 // 地址：0xc05c5f08
 // 组件：Linux

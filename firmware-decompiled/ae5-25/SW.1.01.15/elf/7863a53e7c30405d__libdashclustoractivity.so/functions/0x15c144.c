@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：WifiConnect slot_Version（版本） 中可见启动定时器。
 // 名称：slot_Version
 // 地址：0x15c144
 // 组件：libdashclustoractivity.so

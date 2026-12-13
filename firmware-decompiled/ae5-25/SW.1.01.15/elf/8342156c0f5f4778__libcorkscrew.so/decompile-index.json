@@ -1057,7 +1057,9 @@
       "relative_path": "functions/0x127b0.c",
       "sha256": "bdc3fae7e8b73406d2c4763248947d8c85f37c63c763996c64786c84119e211c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000127e0）"
     },
     {
       "address": "0x12a34",

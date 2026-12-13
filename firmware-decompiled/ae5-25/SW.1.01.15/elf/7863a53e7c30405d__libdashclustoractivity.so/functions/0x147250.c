@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::GetInstance、MCUCOMModule::mcucom_get_weather_festival 的调用。
+// 功能：CustomFunction slots_FestivalEggsTime 中可见停止定时器、启动定时器。
 // 名称：slots_FestivalEggsTime
 // 地址：0x147250
 // 组件：libdashclustoractivity.so

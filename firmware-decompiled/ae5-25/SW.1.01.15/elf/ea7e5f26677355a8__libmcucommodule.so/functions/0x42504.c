@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：MCU 通信 mcucom_tx_car_body_six_axis 中可见提交字节型车辆属性。
 // 名称：mcucom_tx_car_body_six_axis
 // 地址：0x42504
 // 组件：libmcucommodule.so

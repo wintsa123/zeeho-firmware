@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；OTAModulePlugin startup 中可见建立信号连接。
 // 名称：startup
 // 地址：0x18438
 // 组件：libotamodule.so

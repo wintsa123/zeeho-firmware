@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、yaffs_check_gc 的调用。
+// 功能：功能未能确认；YAFFS的更新路径（yaffs_update_oh），调用 builtin_strncpy、yaffs_check_gc、yaffs_check_obj_details_loaded。
 // 名称：yaffs_update_oh
 // 地址：0xc04f3468
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InfoModuleImpl::parserReadyActivity、QtPrivate::QStringList_contains 的调用。
+// 功能：信息服务接口 isActivityReady 调用 InfoModuleImpl::parserReadyActivity。
 // 名称：isActivityReady
 // 地址：0x42097000
 // 组件：libinfomodule.so

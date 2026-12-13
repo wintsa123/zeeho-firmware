@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、enableFIQinterrupts 的调用。
+// 功能：功能未能确认；检查 bVar1；调用方含 0x8048fcc、0x804937e。
 // 名称：FUN_08048fa4
 // 地址：0x8048fa4
 // 组件：GD32_APP

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、combinByteToInt 的调用。
+// 功能：处理蓝牙传感器地址，关联信号 mcucom_signal_bletpmsid。
 // 名称：mcucom_rx_bleSensorAddr
 // 地址：0x4cdcc
 // 组件：libmcucommodule.so

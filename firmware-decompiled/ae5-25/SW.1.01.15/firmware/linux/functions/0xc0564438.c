@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、uart_change_speed 的调用。
+// 功能：功能未能确认；串口的设置路径（uart_set_termios），调用 mutex_lock、uart_change_speed、mutex_unlock。
 // 名称：uart_set_termios
 // 地址：0xc0564438
 // 组件：Linux

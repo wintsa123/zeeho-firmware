@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CfcpControl::getInstance、QMessageLogger::debug 的调用。
+// 功能：电源管理 disconnectSlots 中可见断开信号连接。
 // 名称：disconnectSlots
 // 地址：0x1675c
 // 组件：libpowermanagermodule.so

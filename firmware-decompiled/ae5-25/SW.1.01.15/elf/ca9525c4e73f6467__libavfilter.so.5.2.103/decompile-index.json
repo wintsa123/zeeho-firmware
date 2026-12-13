@@ -2461,10 +2461,13 @@
       "mode": "ARM",
       "old_status": "truncated",
       "relative_path": "functions/0x1f3c0.c",
-      "sha256": "44570d82a6b76d7023b91dc570deaa2ddc610f09bc5765fc818485470d50fb0c",
+      "sha256": "abab979b506caa6641f7686a8c1652d18dac0b93e50d975b5d32edfa30f5940b",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001f3d0）",
+      "reason": "在 .text 按 ARM 复核，保留停止前的可见路径"
     },
     {
       "address": "0x1f710",
@@ -3516,7 +3519,9 @@
       "relative_path": "functions/0x38d58.c",
       "sha256": "b48e76f9180117876b2b7ee2a49816fbb5d010a9e6ddde66f5dba44eca974091",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00038d66）"
     },
     {
       "address": "0x38d9c",
@@ -3666,7 +3671,8 @@
       "sha256": "e48fc6c6bb8f4a61c3af1d695b0554b8b417795c95bb6ace9ed8b821db3c3139",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0003969e、0x000396ba）"
     },
     {
       "address": "0x396f0",
@@ -6620,7 +6626,9 @@
       "relative_path": "functions/0x7cd68.c",
       "sha256": "621423215432b123d915a22640f12f09d3e24c135f341b7ac4e80dbcda665e9b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0007cd98）"
     },
     {
       "address": "0x7cfc4",
@@ -6640,7 +6648,9 @@
       "relative_path": "functions/0x7cfe0.c",
       "sha256": "172ec209d90ecd0adfd96110c5c9c798755cf3a5e0b8772996494fb4d5f5b3b4",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0007d020）"
     },
     {
       "address": "0x7cfe6",
@@ -6650,7 +6660,9 @@
       "relative_path": "functions/0x7cfe6.c",
       "sha256": "c1e96d71cd8e578d83011dde72d0cc244528e7a0f2935ac01027a0a5048335d8",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0007d020）"
     },
     {
       "address": "0x7d274",

@@ -1,4 +1,4 @@
-// 功能：调用 SetupView::viewListChanged 处理状态变化。
+// 功能：由 SetupView::qt_metacall（0xa4a68）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_000a4894
 // 地址：0xa4894
 // 组件：libsetupviews.so.1.0.0
@@ -41,30 +41,38 @@ void FUN_000a4894(SetupView *param_1,int param_2,undefined4 param_3,undefined4 *
     return;
   }
   switch(param_3) {
+  // 从参数表取出多项参数传给 viewListChanged。
   case 0:
     local_2c = *(RefCount **)param_4[1];
     QtPrivate::RefCount::ref(local_2c);
     QVariant::QVariant((QVariant *)&local_28,(QVariant *)param_4[2]);
     SetupView::viewListChanged(param_1,&local_2c,(QVariant *)&local_28,*(undefined4 *)param_4[3]);
     goto LAB_000a4932;
+  // 分派至 exitSetupSig。
   case 1:
     SetupView::exitSetupSig(param_1);
     break;
+  // 分派至 changeLayoutSig。
   case 2:
     SetupView::changeLayoutSig(param_1);
     break;
+  // 分派至 refreshBarSig。
   case 3:
     SetupView::refreshBarSig(param_1);
     break;
+  // 分派至 exitCurViewSig。
   case 4:
     SetupView::exitCurViewSig(param_1);
     break;
+  // 分派至 exitCurViewSlot。
   case 5:
     SetupView::exitCurViewSlot(param_1);
     break;
+  // 分派至 delChildeSetting。
   case 6:
     SetupView::delChildeSetting(param_1);
     break;
+  // 从参数表取出多项参数传给 refreshView4SettingChange。
   case 7:
     local_2c = *(RefCount **)param_4[1];
     QtPrivate::RefCount::ref(local_2c);
@@ -75,6 +83,7 @@ LAB_000a4932:
     QVariant::~QVariant((QVariant *)&local_28);
     QString::~QString((QString *)&local_2c);
     break;
+  // 从参数表取出多项参数传给 setupItemClicked。
   case 8:
     puVar1 = (undefined4 *)param_4[1];
     QVariant::QVariant((QVariant *)&local_28,(QVariant *)param_4[2]);
@@ -82,6 +91,7 @@ LAB_000a4932:
     ;
     QVariant::~QVariant((QVariant *)&local_28);
     break;
+  // 从参数表取出多项参数传给 setupShowCheckedLevel。
   case 9:
     local_28 = *(undefined4 *)param_4[1];
     local_24 = (int *)((undefined4 *)param_4[1])[1];

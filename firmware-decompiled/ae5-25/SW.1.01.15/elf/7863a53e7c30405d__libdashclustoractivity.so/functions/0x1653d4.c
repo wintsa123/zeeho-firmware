@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::update、QTimer::stop 的调用。
+// 功能：CommonMessageBox slot_CircleProcess 中可见请求重绘、停止定时器。
 // 名称：slot_CircleProcess
 // 地址：0x1653d4
 // 组件：libdashclustoractivity.so

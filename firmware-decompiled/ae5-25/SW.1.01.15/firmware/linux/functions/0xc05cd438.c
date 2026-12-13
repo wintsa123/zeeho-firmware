@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、usb_unlink_urb 的调用。
+// 功能：功能未能确认；USB 设备的停止路径（usb_stor_stop_transport），调用 usb_unlink_urb、usb_sg_cancel。
 // 名称：usb_stor_stop_transport
 // 地址：0xc05cd438
 // 组件：Linux

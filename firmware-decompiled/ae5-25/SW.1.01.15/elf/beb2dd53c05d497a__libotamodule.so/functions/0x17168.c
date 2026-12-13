@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、errorUnZIP 的调用。
+// 功能：功能未能确认；升级服务 slots_errorUnZIP 中可见停止定时器。
 // 名称：slots_errorUnZIP
 // 地址：0x17168
 // 组件：libotamodule.so

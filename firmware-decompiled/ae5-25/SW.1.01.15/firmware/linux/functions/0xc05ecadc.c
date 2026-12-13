@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_device、module_put 的调用。
+// 功能：功能未能确认；I²C 总线的归还路径（i2c_put_adapter），调用 put_device、module_put。
 // 名称：i2c_put_adapter
 // 地址：0xc05ecadc
 // 组件：Linux

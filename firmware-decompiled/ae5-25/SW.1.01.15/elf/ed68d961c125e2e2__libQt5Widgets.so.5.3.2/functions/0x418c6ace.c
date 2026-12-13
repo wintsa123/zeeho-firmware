@@ -1,4 +1,4 @@
-// 功能：调用 QCalendarWidget::selectionChanged 处理状态变化。
+// 功能：由 QCalendarWidget::qt_metacall（0x418c7c80）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_418c6ace
 // 地址：0x418c6ace
 // 组件：libQt5Widgets.so.5.3.2
@@ -53,23 +53,29 @@ switchD_418c6ae0_default:
     return;
   }
   switch(param_3) {
+  // 分派至 selectionChanged。
   case 0:
     QCalendarWidget::selectionChanged((QCalendarWidget *)param_1);
     return;
+  // 通过 Qt 元对象激活信号。
   case 1:
     QMetaObject::activate
               (param_1,(QMetaObject *)&QCalendarWidget::staticMetaObject,1,(void **)(local_38 + 10))
     ;
     return;
+  // 转入共享处理分支 LAB_41863eb0。
   case 2:
     goto LAB_41863eb0;
+  // 从参数表取出多项参数传给 currentPageChanged。
   case 3:
     QCalendarWidget::currentPageChanged
               ((QCalendarWidget *)param_1,*(int *)param_4[1],*(int *)param_4[2]);
     return;
+  // 分派至 setSelectedDate。
   case 4:
     QCalendarWidget::setSelectedDate((QDate *)param_1);
     return;
+  // 从参数表取出多项参数传给 selectionChanged。
   case 5:
     piVar7 = (int *)param_4[1];
     piVar9 = (int *)param_4[2];
@@ -106,16 +112,20 @@ switchD_418c6ae0_default:
       }
     }
     return;
+  // 从参数表提取两个整型日历参数。
   case 6:
     iVar1 = *(int *)param_4[2];
     iVar6 = *(int *)param_4[1];
     break;
+  // 从参数表取值并调用 setGridVisible。
   case 7:
     QCalendarWidget::setGridVisible((QCalendarWidget *)param_1,*(bool *)param_4[1]);
     return;
+  // 从参数表取值并调用 setNavigationBarVisible。
   case 8:
     QCalendarWidget::setNavigationBarVisible((QCalendarWidget *)param_1,*(bool *)param_4[1]);
     return;
+  // 分派至 yearShown。
   case 9:
     iVar6 = QCalendarWidget::yearShown((QCalendarWidget *)param_1);
     iVar1 = QCalendarWidget::monthShown((QCalendarWidget *)param_1);
@@ -127,6 +137,7 @@ switchD_418c6ae0_default:
       iVar1 = iVar1 + 1;
     }
     break;
+  // 分派至 yearShown。
   case 10:
     iVar6 = QCalendarWidget::yearShown((QCalendarWidget *)param_1);
     iVar1 = QCalendarWidget::monthShown((QCalendarWidget *)param_1);
@@ -138,35 +149,42 @@ switchD_418c6ae0_default:
       iVar1 = iVar1 + -1;
     }
     break;
+  // 分派至 yearShown。
   case 0xb:
     iVar6 = QCalendarWidget::yearShown((QCalendarWidget *)param_1);
     iVar1 = QCalendarWidget::monthShown((QCalendarWidget *)param_1);
     iVar6 = iVar6 + 1;
     break;
+  // 分派至 yearShown。
   case 0xc:
     iVar6 = QCalendarWidget::yearShown((QCalendarWidget *)param_1);
     iVar1 = QCalendarWidget::monthShown((QCalendarWidget *)param_1);
     iVar6 = iVar6 + -1;
     break;
+  // 分派至 selectedDate。
   case 0xd:
     QCalendarWidget::selectedDate();
     iVar6 = QDate::year();
     iVar1 = QDate::month();
     QCalendarWidget::setCurrentPage((QCalendarWidget *)param_1,iVar6,iVar1);
     return;
+  // 分派至 setCurrentPage。
   case 0xe:
     QDate::currentDate();
     iVar6 = QDate::year();
     iVar1 = QDate::month();
     QCalendarWidget::setCurrentPage((QCalendarWidget *)param_1,iVar6,iVar1);
     return;
+  // 调用 FUN_418c62fc 处理参数表中的数据。
   case 0xf:
     FUN_418c62fc(*(undefined4 *)(param_1 + 4),param_4[1]);
     return;
+  // 转入共享处理分支 LAB_418c6646。
   case 0x10:
     pvVar4 = *(void **)(param_1 + 4);
     cVar8 = '\x01';
     goto LAB_418c6646;
+  // 从参数表取出多项参数传给 selectionChanged。
   case 0x11:
     pvVar4 = *(void **)(param_1 + 4);
     cVar8 = *(char *)param_4[2];
@@ -191,6 +209,7 @@ LAB_418c6646:
       QCalendarWidget::selectionChanged(this);
     }
     return;
+  // 通过 Qt 元对象激活信号。
   case 0x12:
     param_1 = *(QObject **)(*(int *)(param_1 + 4) + 4);
 LAB_41863eb0:
@@ -198,21 +217,25 @@ LAB_41863eb0:
               (param_1,(QMetaObject *)&QCalendarWidget::staticMetaObject,2,(void **)(local_38 + 10))
     ;
     return;
+  // 调用 FUN_418c81a4。
   case 0x13:
     uVar2 = *(undefined4 *)(param_1 + 4);
     FUN_418c81a4(local_38 + 8,uVar2);
     QDate::addMonths((int)&local_20);
     FUN_418c62fc(uVar2,&local_20);
     return;
+  // 调用 FUN_418c81a4。
   case 0x14:
     uVar2 = *(undefined4 *)(param_1 + 4);
     FUN_418c81a4(local_38 + 8,uVar2);
     QDate::addMonths((int)&local_20);
     FUN_418c62fc(uVar2,&local_20);
     return;
+  // 调用 FUN_418c6490。
   case 0x15:
     FUN_418c6490(*(undefined4 *)(param_1 + 4));
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x16:
     iVar5 = *(int *)(param_1 + 4);
     this_00 = *(QWidget **)(iVar5 + 4);
@@ -240,6 +263,7 @@ LAB_41863eb0:
     QAbstractSpinBox::selectAll();
     QWidget::setFocus(*(QWidget **)(iVar5 + 0x130),0);
     return;
+  // 调用 FUN_4186e0ca。
   case 0x17:
     iVar6 = *(int *)(param_1 + 4);
     pQVar14 = *(QString **)(iVar6 + 0x120);

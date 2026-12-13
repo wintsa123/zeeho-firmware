@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_warn 的调用。
+// 功能：功能未能确认；I²C 总线的添加路径（i2c_do_add_adapter.part.0），调用 dev_warn。
 // 名称：i2c_do_add_adapter.part.0
 // 地址：0xc05ecaa8
 // 组件：Linux

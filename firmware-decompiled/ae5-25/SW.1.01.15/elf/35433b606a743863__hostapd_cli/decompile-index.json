@@ -906,7 +906,9 @@
       "relative_path": "functions/0x12478.c",
       "sha256": "054a1abfadc32d84d84bbcbabe5992f35feaefa232f38bae8a4eea8a276e7b77",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012520）"
     },
     {
       "address": "0x12534",

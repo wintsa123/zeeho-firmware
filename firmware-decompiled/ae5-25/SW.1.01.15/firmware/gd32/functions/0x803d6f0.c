@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getProcessStackPointer、InstructionSynchronizationBarrier 的调用。
+// 功能：PendSV 入口，保存任务的 r4 至 r11 及进程栈指针，调用调度例程后读取新的任务栈位置。
 // 名称：entry_0803d6f0
 // 地址：0x803d6f0
 // 组件：GD32_APP

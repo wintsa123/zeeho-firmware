@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、QFont::QFont 的调用。
+// 功能：绘制 HistoryBookDelegate 的界面内容，涉及位图、文本。
 // 名称：paint
 // 地址：0x1234a0
 // 组件：libdashclustoractivity.so

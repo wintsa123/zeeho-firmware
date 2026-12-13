@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、warn_slowpath_null 的调用。
+// 功能：功能未能确认；中断管理的添加路径（__irq_domain_add），调用 __kmalloc、warn_slowpath_null、mutex_lock。
 // 名称：__irq_domain_add
 // 地址：0xc04417f0
 // 组件：Linux

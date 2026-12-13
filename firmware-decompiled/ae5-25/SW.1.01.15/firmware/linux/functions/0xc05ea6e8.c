@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；实时时钟的取消路径（rtc_timer_cancel），调用 mutex_lock、mutex_unlock、rtc_timer_remove。
 // 名称：rtc_timer_cancel
 // 地址：0xc05ea6e8
 // 组件：Linux

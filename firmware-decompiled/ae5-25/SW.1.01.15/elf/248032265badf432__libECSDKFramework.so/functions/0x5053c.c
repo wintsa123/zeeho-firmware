@@ -1,4 +1,4 @@
-// 功能：功能未能确认；遇到未实现或无法解码的指令，控制流截断。
+// 功能：功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。
 // 名称：handleUploadBTCallData
 // 地址：0x5053c
 // 组件：libECSDKFramework.so

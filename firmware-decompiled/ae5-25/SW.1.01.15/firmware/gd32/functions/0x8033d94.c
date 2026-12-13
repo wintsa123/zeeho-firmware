@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_20007cb5 的操作。
+// 功能：功能未能确认；涉及按键回调，日志含“combined down-return button.odo clear”；写入全局状态 0x20007cb5。
 // 名称：FUN_08033d94
 // 地址：0x8033d94
 // 组件：GD32_APP

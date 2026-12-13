@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __scsi_iterate_devices、scsi_change_queue_depth 的调用。
+// 功能：功能未能确认；SCSI的处理路径（scsi_handle_queue_ramp_up），调用 __scsi_iterate_devices、scsi_change_queue_depth。
 // 名称：scsi_handle_queue_ramp_up
 // 地址：0xc0596fc8
 // 组件：Linux

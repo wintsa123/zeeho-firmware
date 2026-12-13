@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：检查蓝牙升级文件，有文件时接入 DFU 进度与完成信号并停止扫描，无文件时进入系统升级路径。
 // 名称：doUpgrade
 // 地址：0x1add4
 // 组件：libotamodule.so

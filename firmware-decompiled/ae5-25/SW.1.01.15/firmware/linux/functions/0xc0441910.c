@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；中断管理的查找路径（irq_find_matching_fwspec），调用 mutex_lock、mutex_unlock。
 // 名称：irq_find_matching_fwspec
 // 地址：0xc0441910
 // 组件：Linux

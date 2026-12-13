@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_init_pool_max、proc_mkdir 的调用。
+// 功能：功能未能确认；USB 设备的初始化路径（usb_init），调用 usb_init_pool_max、proc_mkdir、proc_create_data。
 // 名称：usb_init
 // 地址：0xc07ec5dc
 // 组件：Linux

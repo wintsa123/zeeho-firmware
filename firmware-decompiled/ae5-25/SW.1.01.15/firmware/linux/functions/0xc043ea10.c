@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、irq_modify_status 的调用。
+// 功能：功能未能确认；中断管理的设置路径（irq_set_percpu_devid_partition），调用 kmem_cache_alloc、irq_modify_status。
 // 名称：irq_set_percpu_devid_partition
 // 地址：0xc043ea10
 // 组件：Linux

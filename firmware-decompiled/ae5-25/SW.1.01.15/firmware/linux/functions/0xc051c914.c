@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、printk 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_queue_end_tag），调用 software_udf、_clear_bit。
 // 名称：blk_queue_end_tag
 // 地址：0xc051c914
 // 组件：Linux

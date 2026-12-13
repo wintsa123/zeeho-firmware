@@ -9,7 +9,7 @@
     "external": 255,
     "entries": 1414,
     "functions": 1159,
-    "unconfirmed": 268,
+    "unconfirmed": 229,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -5438,8 +5438,7 @@
       "mode": "Thumb",
       "qualified_name": "std::__throw_bad_weak_ptr",
       "relative_path": "functions/0x2c408.c",
-      "sha256": "453a97d26c5084f9ca0d11ab155301555fd73f1fe40dd8dc1d8c8ed6ebb3a7e4",
-      "unconfirmed": true,
+      "sha256": "ae516f854c3fc9f0f149ca7bdc4374b915aaec1c287ee93ecb541b4f71304ce4",
       "status": "written"
     },
     {
@@ -5448,8 +5447,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c440.c",
-      "sha256": "053ff48ced9bf5780933d5e55098de1d1cb011995fab66570189194246d9b250",
-      "unconfirmed": true,
+      "sha256": "0c2e9b2d166729438958c56fc7076bb93c0ec05d695c233a18d82ff296ceff44",
       "status": "written"
     },
     {
@@ -5458,8 +5456,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c4ec.c",
-      "sha256": "cb9d0d40c596d19e927d3d4163bd3f879328082630895f71d2ff6c57c074f28d",
-      "unconfirmed": true,
+      "sha256": "53e691f67ff2f04f4885d44d266e84f6407c1dda9376428f1d157dfa73247035",
       "status": "written"
     },
     {
@@ -5468,8 +5465,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c5f8.c",
-      "sha256": "c066e68d710bd255a33d0bda32002a1fff1be38956c5cd1a2053992caf03e440",
-      "unconfirmed": true,
+      "sha256": "7ea183f1092326ae148552da2999e154df9b5f3b71b14b9a9612b6eaf293eb4d",
       "status": "written"
     },
     {
@@ -5478,8 +5474,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c630.c",
-      "sha256": "bd388da12299a85bc066e7eddf520baeb52f5663d319621662cfed0f2c4bea73",
-      "unconfirmed": true,
+      "sha256": "1683b310342e1c9c7abd0a1e86da89717e1e6a485beb08206ef92901b8d8e8cc",
       "status": "written"
     },
     {
@@ -5488,8 +5483,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c668.c",
-      "sha256": "eee21db26b402662f0dfd44bae8524a71bf9ddd5ef806dfd734d453c0c43a83c",
-      "unconfirmed": true,
+      "sha256": "af32584ec8cf14e81db3b2890930af0131bae105e0b0377aba5976093805d689",
       "status": "written"
     },
     {
@@ -5498,8 +5492,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c724.c",
-      "sha256": "a6c743f277c024028134c9f575a0414449b9800c228fa0a3c6fcfd6aa0a44ee9",
-      "unconfirmed": true,
+      "sha256": "eb5d7194792471847e9f6086b285752fe6134ebb43e2f84a8cfbd8496fb5ebaf",
       "status": "written"
     },
     {
@@ -5575,8 +5568,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct",
       "relative_path": "functions/0x2c8ae.c",
-      "sha256": "5ae65faae2641ed0824fc2a72ddfbaf890a588e2fd3ad73a8c336e6571e9254f",
-      "unconfirmed": true,
+      "sha256": "bf62532e7ae6012d18411de862532dbed8c6f9c0e6727f0701e9bb22604d3d10",
       "status": "written"
     },
     {
@@ -5710,8 +5702,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete",
       "relative_path": "functions/0x2ca7e.c",
-      "sha256": "a2cc3ac88e75e0930ff7f8e925297cf2b97a45ce3a74933a06f5fbf5cfc742ed",
-      "unconfirmed": true,
+      "sha256": "172855fbd1fe2975f6f6c8fdd740c2654c1f33abe369d87df2cbfe525d0fda4c",
       "status": "written"
     },
     {
@@ -5743,9 +5734,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<VehicleSignalModuleImpl,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2ca9a.c",
-      "sha256": "6309e662ad52cde86c617cd3818ed085d1a2b2a098cf2d6e58dd0c9b7a6768c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47bee690b356682aa0931c451ba0bdcadef54373082455ab02f4d395b3ef8ad3",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002caa2）"
     },
     {
       "address": "0x2caa6",
@@ -5754,9 +5746,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<VehicleSignalModule,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2caa6.c",
-      "sha256": "b365b1ff56ea3fedb5840f1f133ec53f0de7d29bcbe1848eb946e0df824af745",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6884085585a42291e93839c1c489203efbe67471eb63b0dd5a5aff78ea3b884",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002caae）"
     },
     {
       "address": "0x2cab2",
@@ -5825,8 +5818,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Destruct",
       "relative_path": "functions/0x2caf8.c",
-      "sha256": "502c547e75cd5ab5ec202502ef539fd44e036329b175824b7ed3e09d45749e22",
-      "unconfirmed": true,
+      "sha256": "4821950b650f513e79310f19fcec4aab53cd612b03cb28f77fdad391a0658b84",
       "status": "written"
     },
     {
@@ -5856,8 +5848,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create",
       "relative_path": "functions/0x2cb26.c",
-      "sha256": "8faee5b64d7aefde966aebb6cfba0de953419002dacbbd92cb015ec92a890005",
-      "unconfirmed": true,
+      "sha256": "d8b42cf596acf3686cdcf0738dee593453b3ee56b0c52efa3dd8c96f2b63344a",
       "status": "written"
     },
     {
@@ -5877,8 +5868,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x2cbae.c",
-      "sha256": "4d64443313cd1472d089e5fd8f7e198585d02b5af97b8ed59ba6ed82fc8cb359",
-      "unconfirmed": true,
+      "sha256": "891c525a1aa7fb43bb0e962ca66b391088a03f4b82e20d883310bb24644664eb",
       "status": "written"
     },
     {
@@ -5929,8 +5919,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x2cc5c.c",
-      "sha256": "5e7c990951d6ed3350e420d7718be90802204fb399c8228692bca96259e9dcda",
-      "unconfirmed": true,
+      "sha256": "3a8f9956e7a41bf8ce348065b50000b50f540e4443590fc22644fcdd69694c70",
       "status": "written"
     },
     {
@@ -5940,8 +5929,7 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalPlugin::getProperty",
       "relative_path": "functions/0x2cc76.c",
-      "sha256": "b5e777629ccd033324048350b8490e8c646af290711aaa5ba1c167814e643219",
-      "unconfirmed": true,
+      "sha256": "f6a95f3f4d71d4d51a75d24371f410631d6c73010d903306cea18a77784b7479",
       "status": "written"
     },
     {
@@ -5961,8 +5949,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x2ccaa.c",
-      "sha256": "865d6633a066262cf3cc798973d2a8686cf8139b07d158fd91e2bac446b7bac9",
-      "unconfirmed": true,
+      "sha256": "8174c5592d9945f61d828178306a81803c950fc6b10f2c1e6f1297f096231db6",
       "status": "written"
     },
     {
@@ -5972,8 +5959,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x2ccc4.c",
-      "sha256": "ef5ffaee4314ad1b28cbaaf03e339ef02bb3b32d227d3e2cb004b437b279e955",
-      "unconfirmed": true,
+      "sha256": "d75bf452562e3fe44700469b2eba99c2cda2ad9dbdff1ae05a6e3e5e8866165f",
       "status": "written"
     },
     {
@@ -6014,8 +6000,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id",
       "relative_path": "functions/0x2cd54.c",
-      "sha256": "e73a684bd5af36b060b35963ed2d2eee0d43f1fe7749014d2e3a977abc378b73",
-      "unconfirmed": true,
+      "sha256": "0c173f33e5936d7b88bbf9b7492f7dfc8e69531b6e7e69b7829d3f31cabfa871",
       "status": "written"
     },
     {
@@ -6087,8 +6072,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Destruct",
       "relative_path": "functions/0x2ce9c.c",
-      "sha256": "8d63efe496241e57382739cbb9e49c840d58db36dd09a5385e65eabd83d8e36e",
-      "unconfirmed": true,
+      "sha256": "2dba2df16786ae9635f9f8d8fa518899aa99b74d6e91f279f66288ec797face1",
       "status": "written"
     },
     {
@@ -6098,8 +6082,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Delete",
       "relative_path": "functions/0x2cea0.c",
-      "sha256": "962d6b91fb43023b951ec7a4704defe1980702266ae219a1de0b4ca9c582b24f",
-      "unconfirmed": true,
+      "sha256": "4bf6e59eeae7e6b4d66583d12fdfc4ed10668c6bdf2118b7117c19a2cbea9b34",
       "status": "written"
     },
     {
@@ -6119,8 +6102,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Delete",
       "relative_path": "functions/0x2cec6.c",
-      "sha256": "d97fbdc969efa0c77ac63358b7ccff59bdca1daa93e562273a373e3d62b629d3",
-      "unconfirmed": true,
+      "sha256": "ca9b75d85f51dbbb443f4bde5239f6d4250e97a172c1f4ff746cd7f2fc4fec41",
       "status": "written"
     },
     {
@@ -6150,8 +6132,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Construct",
       "relative_path": "functions/0x2cf3c.c",
-      "sha256": "7fe395f3131de9d4163c8e4d29fd6a018dd32e4da7ffba08f113957772e9178a",
-      "unconfirmed": true,
+      "sha256": "14de6827158645a3533f4219488d528805a7c11e72fcde8c24b1a9a81685e2e6",
       "status": "written"
     },
     {
@@ -6161,8 +6142,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Create",
       "relative_path": "functions/0x2cf52.c",
-      "sha256": "5da25fe5b1072dbd33d6ef7708e0a03dbf775c4bff302605ea3797a0d75cab47",
-      "unconfirmed": true,
+      "sha256": "75a07b460c3b949b72aaa9e7927f885480116c12620fe96dfec9cc9799e74a61",
       "status": "written"
     },
     {
@@ -6181,8 +6161,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2d00c.c",
-      "sha256": "f53875fdb2bcaffbde1f75ca0e12f6f951be0c7679c11edd08181f296faa7b63",
-      "unconfirmed": true,
+      "sha256": "a09681196eb3731c3476bc8b3aade73a0a4c9b743d19197801420061ba4f3975",
       "status": "written"
     },
     {
@@ -6222,8 +6201,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2d1dc.c",
-      "sha256": "3e0cc9b4887b87c20c69e68c48af5cd93dcfaa5abd28b737d42da4ed362127f5",
-      "unconfirmed": true,
+      "sha256": "0dc2e451587905cfd87fa150e795c2ac6e2cfe2c76c3d0e23993b790cdf3931a",
       "status": "written"
     },
     {
@@ -6304,9 +6282,9 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalModule::getWakeupSourceName[abi:cxx11]",
       "relative_path": "functions/0x2d3f4.c",
-      "sha256": "b8b6bca4fcbd43ed90fc84dd3155bc67341d6083d4dfcb2d90d7fff8571f63c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69c713091a951bd50a071e476cb4104693541af91f1f3d6509623f70c81b71fa",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2d59c",
@@ -6325,8 +6303,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Construct",
       "relative_path": "functions/0x2d5e8.c",
-      "sha256": "e577b672df91f03e48250e9c61ca9b8518427aa689142a8c4a5181df3e3387cd",
-      "unconfirmed": true,
+      "sha256": "6f3c6dde9137064d954685992c522857cc799ca37394e2045a8b1ef3498b78a7",
       "status": "written"
     },
     {
@@ -6336,8 +6313,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Create",
       "relative_path": "functions/0x2d5fe.c",
-      "sha256": "5e797571fb251da135d9fe9aae2eacf39bcebd6ffc467166a2cf1fc6ac68bafb",
-      "unconfirmed": true,
+      "sha256": "b8fccc1aa9a56b5202f88cb1749085fd3402ee3537c70214e852d86bc3cbe890",
       "status": "written"
     },
     {
@@ -6441,8 +6417,9 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalModule::updateIntVehiclePropValue",
       "relative_path": "functions/0x2db8c.c",
-      "sha256": "7a797e2eb0cfbadfef5775d691d29de6ad0f1e26d2780328c0942ab07e712949",
-      "status": "written"
+      "sha256": "0087cbdc619e2f198c6e8c97e3267ed97b70ec2e5b7b064c0c0c9e8d1cd6cec1",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2eb60",
@@ -6491,9 +6468,9 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalModule::connectSlots",
       "relative_path": "functions/0x2fad8.c",
-      "sha256": "499b41a1567daa2062093f76baeb8f26a5043528e80ed17646320acdac983b85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "131197385db8b59cab2baf91c93656a82f0e390302e61f3df9bfb325d1bd11a6",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2febc",
@@ -6502,9 +6479,9 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalModule::disconnectSlots",
       "relative_path": "functions/0x2febc.c",
-      "sha256": "667fb62f3458bb507df6d39e04627a6aefc8decf6ce2f768551b6fe531183683",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01f3206ee888326671e9636f2a95e356991a5a1acc29ca9eab9081962e05c40c",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x300f4",
@@ -6513,9 +6490,9 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalModule::final",
       "relative_path": "functions/0x300f4.c",
-      "sha256": "dcc416d5fe251f2c8319ae7b401522bfca15027676bc8752832fa741e71d6254",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7d6ce5cd3ba4b9df623b155ddcdb43090efd353f719c3791764bd69447fa2140",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x301a4",
@@ -6597,7 +6574,9 @@
       "relative_path": "functions/0x30448.c",
       "sha256": "10357c29934a4d0ab47fe5f4c534904c555740f58ba83d93136aad4ca6f3f65c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00030462）"
     },
     {
       "address": "0x30464",
@@ -6810,7 +6789,9 @@
       "qualified_name": "std::_Function_handler<void(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&),void(*)(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::_M_invoke",
       "relative_path": "functions/0x30550.c",
       "sha256": "3a8de4ce9342bf74b73e88bc6fd3c9099f00689089dc7bc6f520c8e9a5e46a74",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0003055e）"
     },
     {
       "address": "0x30560",
@@ -7000,10 +6981,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(logctrl::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x3073a.c",
-      "sha256": "fbed182ca251ceffa88c1f09665b83a03c8cac55fc03915ed6ca2f0691f47c62",
-      "unconfirmed": true,
+      "sha256": "2ac98eaa58093b94f09b6cf6b862abff1a1484425eb81485a71cb1d9e1cb5c79",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0003076a）"
     },
     {
       "address": "0x30796",
@@ -7012,10 +6993,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(LogLoadHelper::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x30796.c",
-      "sha256": "f2b3416eccb734b04dee55a874bcbd094f1c8b23a73d4fd1def34914b74fa677",
-      "unconfirmed": true,
+      "sha256": "82ce292956ce94ae9113d17fd38df505b9495929697cdaa0c2ed28005670e5a8",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x000307ca）"
     },
     {
       "address": "0x307f6",
@@ -7025,7 +7006,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::OssClient,std::allocator<AlibabaCloud::OSS::OssClient>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x307f6.c",
       "sha256": "23399f0b154fb38f12955a1ae37fcc6bcea328ccb25c626dc52cc854849fbd2b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000307fc）"
     },
     {
       "address": "0x307fe",
@@ -7035,7 +7018,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<std::fstream,std::allocator<std::fstream>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x307fe.c",
       "sha256": "1952256ed95ca2d762a15125aba03283cd1cf11c8f0a9d2bef42d3f909668593",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00030804）"
     },
     {
       "address": "0x30806",
@@ -7045,7 +7030,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<Aws::S3::S3Client,std::allocator<Aws::S3::S3Client>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x30806.c",
       "sha256": "580a909b1ee78d1fe552af6ee317db72324bde30cf5bb4ae063fba65a0eaaeb0",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0003080c）"
     },
     {
       "address": "0x3080e",
@@ -7055,7 +7042,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<Aws::Utils::Threading::PooledThreadExecutor,std::allocator<Aws::Utils::Threading::PooledThreadExecutor>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x3080e.c",
       "sha256": "8db175f10517b5f9b1d1b5fc06d9fe9a641dfb7c0969942eba1e35c53bff47c1",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00030814）"
     },
     {
       "address": "0x30816",
@@ -7307,7 +7296,9 @@
       "qualified_name": "std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release",
       "relative_path": "functions/0x30d2c.c",
       "sha256": "1110068fcb181d2e9bad53d166d1f594f0484323aa725d6b64fbab6add3be3a7",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00030d88）"
     },
     {
       "address": "0x30da4",
@@ -8248,7 +8239,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandleAsyncContext,std::allocator<Aws::Transfer::TransferHandleAsyncContext>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x34152.c",
       "sha256": "e0dfaae410f1dab3d0239c781a9ab4a7c28773531f711b281f228cf948b42525",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00034158）"
     },
     {
       "address": "0x3415a",
@@ -8258,7 +8251,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<std::iostream,std::allocator<std::iostream>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x3415a.c",
       "sha256": "6c5038eb4833253e258b0942c5a7f7eb2621e6e839fa35202de4e7b6044ee3a1",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00034160）"
     },
     {
       "address": "0x34162",
@@ -8268,7 +8263,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<Aws::Transfer::DownloadDirectoryContext,std::allocator<Aws::Transfer::DownloadDirectoryContext>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x34162.c",
       "sha256": "9a7e4bb3b5d4528a62ef1eda4028e5f35f9ccd5a76c9d0153a4c953162a2d1d6",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00034168）"
     },
     {
       "address": "0x3416c",
@@ -8377,7 +8374,9 @@
       "qualified_name": "Aws::Utils::Threading::Executor::Submit",
       "relative_path": "functions/0x34330.c",
       "sha256": "2a0c52e631309ac13314cd93cad34bbdf7093a3841bc962e0e36fc962bd7c9c1",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00034334）"
     },
     {
       "address": "0x34336",
@@ -8461,7 +8460,9 @@
       "relative_path": "functions/0x345b0.c",
       "sha256": "5be57d287d2706648f5db6b21b888c17abdb9a516d768e89ee971938bde81d9f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000345ce）"
     },
     {
       "address": "0x345d6",
@@ -8646,8 +8647,7 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::TriggerUploadProgressCallback",
       "relative_path": "functions/0x349fc.c",
-      "sha256": "5bcc89db4bdf37ace6e77138191c8ab068765a84d739b9a0557147a18762fd34",
-      "unconfirmed": true,
+      "sha256": "fbc7cb0043722becd05ce75d2c15468e34e43524248f9f02fe51dfe8830005d2",
       "status": "written"
     },
     {
@@ -8657,8 +8657,7 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::TriggerDownloadProgressCallback",
       "relative_path": "functions/0x34a10.c",
-      "sha256": "4804b226ca83d114756ef91f760ffee404d3219d5c3c3f32e6273341b57e8b07",
-      "unconfirmed": true,
+      "sha256": "d221bc27ce216bd12d077334938ac6a4a2c0219b87844dad313fea1cb4b530ff",
       "status": "written"
     },
     {
@@ -8668,8 +8667,7 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::TriggerTransferStatusUpdatedCallback",
       "relative_path": "functions/0x34a24.c",
-      "sha256": "d5bfea4bbe21a827cf763909171e316a2c67d09648a5509cf376a59e0541266c",
-      "unconfirmed": true,
+      "sha256": "88021fd8ed5bfc77785cf29393b1a94bdcd4354d8a23ff5c87128af90d8a123a",
       "status": "written"
     },
     {
@@ -9372,7 +9370,9 @@
       "qualified_name": "std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_weak_release",
       "relative_path": "functions/0x35c7c.c",
       "sha256": "537135f3106251d1921daf2f7e286fd43524f30ef5713bd52fc70c6e44af58e7",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00035caa）"
     },
     {
       "address": "0x35cc0",
@@ -11399,8 +11399,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3ffd0.c",
-      "sha256": "cdf10aa77d0e938cd07a9b6d1af2f5cde9eb9575337334180cc32d91886506b2",
-      "unconfirmed": true,
+      "sha256": "1cb8083f844bed513e76ee7c486193a1e66f5dfb1c74158c03e37364550aba56",
       "status": "written"
     },
     {
@@ -11680,8 +11679,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x40920.c",
-      "sha256": "2ff44687c1452085c8ea65a2e1c25861da10697f0b025a02f599ad01d2acb65b",
-      "unconfirmed": true,
+      "sha256": "d9b9eb61b7d5862d283b8581a0508d16cda64057f13f2862a88b7066777d4130",
       "status": "written"
     },
     {

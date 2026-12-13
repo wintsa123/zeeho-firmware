@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：通过模块管理器取得 EasyConnect 接口并连接手机镜像控制能力信号。
 // 名称：ecModuleInit
 // 地址：0x178d4
 // 组件：libotamodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、tty_kref_put 的调用。
+// 功能：功能未能确认；终端的设置路径（tty_port_tty_set），调用 tty_kref_put、warn_slowpath_null。
 // 名称：tty_port_tty_set
 // 地址：0xc05587e4
 // 组件：Linux

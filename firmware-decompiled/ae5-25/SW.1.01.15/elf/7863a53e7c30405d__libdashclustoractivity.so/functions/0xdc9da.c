@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod、QWidget::update 的调用。
+// 功能：功能未能确认；StateInputMid UpOpt 中可见请求重绘。
 // 名称：UpOpt
 // 地址：0xdc9da
 // 组件：libdashclustoractivity.so

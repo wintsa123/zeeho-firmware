@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_chrdev_region、register_chrdev_region 的调用。
+// 功能：功能未能确认；终端的注册路径（tty_register_driver），调用 alloc_chrdev_region、register_chrdev_region、tty_cdev_add。
 // 名称：tty_register_driver
 // 地址：0xc05526c8
 // 组件：Linux

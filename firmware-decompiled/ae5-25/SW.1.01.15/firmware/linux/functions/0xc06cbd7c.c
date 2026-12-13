@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arch_dynirq_lower_bound、mutex_lock 的调用。
+// 功能：功能未能确认；中断管理的分配路径（__irq_alloc_descs），调用 arch_dynirq_lower_bound、mutex_lock、bitmap_find_next_zero_area_off。
 // 名称：__irq_alloc_descs
 // 地址：0xc06cbd7c
 // 组件：Linux

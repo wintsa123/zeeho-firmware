@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkUint8AndEmitSignalIntWithBit、QMessageLogger::debug 的调用。
+// 功能：处理故障列表，关联位域提取与信号 MCUCOM_SIGNAL_FRONT_TIRE_PRESSURE_SENSOR_FAILURE、MCUCOM_SIGNAL_REAR_TIRE_PRESSURE_SENSOR_FAILURE。
 // 名称：mcucom_rx_fault_list_handle
 // 地址：0x48080
 // 组件：libmcucommodule.so

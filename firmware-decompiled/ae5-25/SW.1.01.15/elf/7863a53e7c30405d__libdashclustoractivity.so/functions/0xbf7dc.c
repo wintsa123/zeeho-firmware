@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：功能未能确认；DashTheme01 ConnectOtaSignal 中可见建立信号连接，间接调用目标待核。
 // 名称：ConnectOtaSignal
 // 地址：0xbf7dc
 // 组件：libdashclustoractivity.so

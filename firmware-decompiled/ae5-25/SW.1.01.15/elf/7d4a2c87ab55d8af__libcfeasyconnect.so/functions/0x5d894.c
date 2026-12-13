@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::hide、QMessageLogger::debug 的调用。
+// 功能：基础主题 viewHideTurnLeftLight 中可见隐藏图形项。
 // 名称：viewHideTurnLeftLight
 // 地址：0x5d894
 // 组件：libcfeasyconnect.so

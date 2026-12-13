@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、driver_register 的调用。
+// 功能：功能未能确认；平台设备的探测路径（__platform_driver_probe），调用 driver_register、driver_unregister。
 // 名称：__platform_driver_probe
 // 地址：0xc0586af8
 // 组件：Linux

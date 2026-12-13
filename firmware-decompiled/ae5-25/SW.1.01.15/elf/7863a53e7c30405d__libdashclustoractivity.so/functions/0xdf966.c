@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见启动 Qt 定时器的操作。
+// 功能：功能未能确认；KeyDelegate app_key_press_down 中可见启动定时器。
 // 名称：app_key_press_down
 // 地址：0xdf966
 // 组件：libdashclustoractivity.so

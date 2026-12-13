@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：功能未能确认；串口的写入路径（uart_write），调用 warn_slowpath_null、__uart_start、__wake_up。
 // 名称：uart_write
 // 地址：0xc0565518
 // 组件：Linux

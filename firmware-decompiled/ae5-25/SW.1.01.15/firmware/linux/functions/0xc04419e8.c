@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_get_irq_data、kfree 的调用。
+// 功能：功能未能确认；中断管理的释放路径（irq_domain_free_irq_data），调用 irq_get_irq_data。
 // 名称：irq_domain_free_irq_data
 // 地址：0xc04419e8
 // 组件：Linux

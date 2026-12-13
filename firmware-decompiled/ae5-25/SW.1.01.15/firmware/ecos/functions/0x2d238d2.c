@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d6edfa。
+// 功能：将 DVD 录像 的 Get_PlaybackStatus 请求转交 FUN_ram_02d6edfa，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d238d2
 // 地址：0x2d238d2
 // 组件：eCos

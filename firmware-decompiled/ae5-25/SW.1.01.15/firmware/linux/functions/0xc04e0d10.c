@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；FUSE的获取路径（fuse_get_req_nofail_nopages），调用 init_wait_entry、prepare_to_wait_event、finish_wait。
 // 名称：fuse_get_req_nofail_nopages
 // 地址：0xc04e0d10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QLabel::setText 的调用。
+// 功能：FnClickDialog changeLanguage（语言） 中可见取本地化文本、更新标签文本。
 // 名称：changeLanguage
 // 地址：0x10e44c
 // 组件：libdashclustoractivity.so

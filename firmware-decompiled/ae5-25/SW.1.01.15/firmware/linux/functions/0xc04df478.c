@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_copy_one、fuse_copy_page 的调用。
+// 功能：功能未能确认；FUSE的复制路径（fuse_copy_args），调用 fuse_copy_one、fuse_copy_page。
 // 名称：fuse_copy_args
 // 地址：0xc04df478
 // 组件：Linux

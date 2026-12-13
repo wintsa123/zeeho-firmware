@@ -135,7 +135,8 @@
       "source": "section",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "flow_review": "跳转目标未完全恢复（0x00010274）"
     },
     {
       "address": "0x10142",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::isVisible、QGraphicsItem::hide 的调用。
+// 功能：基础主题 viewHideTireLight（轮胎） 中可见隐藏图形项。
 // 名称：viewHideTireLight
 // 地址：0xf63a8
 // 组件：libdashclustoractivity.so

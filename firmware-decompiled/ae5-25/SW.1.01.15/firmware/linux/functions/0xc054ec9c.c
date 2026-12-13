@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kstrdup_const 的调用。
+// 功能：功能未能确认；时钟框架的注册路径（clk_register），调用 kmem_cache_alloc、kstrdup_const、__kmalloc。
 // 名称：clk_register
 // 地址：0xc054ec9c
 // 组件：Linux

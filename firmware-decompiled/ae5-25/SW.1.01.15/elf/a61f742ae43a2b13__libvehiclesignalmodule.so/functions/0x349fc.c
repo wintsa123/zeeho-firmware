@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：已设置上传进度回调时，通过函数对象转发当前传输句柄。
 // 名称：TriggerUploadProgressCallback
 // 地址：0x349fc
 // 组件：libvehiclesignalmodule.so

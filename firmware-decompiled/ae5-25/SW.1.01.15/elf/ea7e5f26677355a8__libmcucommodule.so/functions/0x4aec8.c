@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOM_SIGNAL_CAR_DRIVEMODE、QMessageLogger::debug 的调用。
+// 功能：处理驾驶模式响应，关联信号 MCUCOM_SIGNAL_CAR_DRIVEMODE。
 // 名称：mcucom_rx_RspDriveMode
 // 地址：0x4aec8
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、kmem_cache_free 的调用。
+// 功能：功能未能确认；FUSE的申请路径（fuse_request_free），调用 kmem_cache_free。
 // 名称：fuse_request_free
 // 地址：0xc04df770
 // 组件：Linux

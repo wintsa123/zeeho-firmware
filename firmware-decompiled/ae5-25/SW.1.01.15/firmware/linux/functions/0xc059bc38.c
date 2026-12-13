@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、scsi_alloc_target 的调用。
+// 功能：功能未能确认；SCSI的获取路径（scsi_get_host_dev），调用 mutex_lock、scsi_alloc_target、scsi_alloc_sdev。
 // 名称：scsi_get_host_dev
 // 地址：0xc059bc38
 // 组件：Linux

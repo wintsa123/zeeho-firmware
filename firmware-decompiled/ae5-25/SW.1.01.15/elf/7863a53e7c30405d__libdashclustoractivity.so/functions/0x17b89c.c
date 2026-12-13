@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按二维码版本和纠错等级，从总码字数中扣除纠错码字数得到数据容量。
 // 名称：QRspec_getDataLength
 // 地址：0x17b89c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_disable_lock、clk_core_disable_unprepare 的调用。
+// 功能：功能未能确认；时钟框架的设置路径（__clk_set_parent_after），调用 clk_core_disable_lock、clk_core_disable_unprepare。
 // 名称：__clk_set_parent_after
 // 地址：0xc054decc
 // 组件：Linux

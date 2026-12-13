@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QReadWriteLock::unlock 的调用。
+// 功能：等待条件时释放读写锁，结束后按原锁模式重新获取。
 // 名称：wait
 // 地址：0x414e21d8
 // 组件：libQt5Core.so.5.3.2

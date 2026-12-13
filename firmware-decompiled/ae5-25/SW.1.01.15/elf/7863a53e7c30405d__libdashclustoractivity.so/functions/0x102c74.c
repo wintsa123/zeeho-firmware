@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：格式化电池温度文本，处理小数位后通过主题对象方法表偏移 0x1c4 传递显示字符串。
 // 名称：slots_battery_temp
 // 地址：0x102c74
 // 组件：libdashclustoractivity.so

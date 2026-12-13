@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mutex_lock 的调用。
+// 功能：功能未能确认；串口的移除路径（uart_remove_one_port），调用 software_udf、mutex_lock、dev_alert。
 // 名称：uart_remove_one_port
 // 地址：0xc056618c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、getCurrentExceptionNumber 的调用。
+// 功能：读取当前异常编号，检查外部中断优先级是否满足调度器要求。
 // 名称：FUN_0803d850
 // 地址：0x803d850
 // 组件：GD32_APP

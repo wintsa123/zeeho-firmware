@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：功能未能确认；仪表主控件 app_keyEnLong 中可见停止定时器。
 // 名称：app_keyEnLong
 // 地址：0xfe9c0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_ldisc_ref、tty_buffer_flush 的调用。
+// 功能：功能未能确认；终端的刷新路径（tty_ldisc_flush），调用 tty_ldisc_ref、tty_buffer_flush、ldsem_up_read。
 // 名称：tty_ldisc_flush
 // 地址：0xc0557a64
 // 组件：Linux

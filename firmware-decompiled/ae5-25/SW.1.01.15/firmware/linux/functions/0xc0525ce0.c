@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4 的调用。
+// 功能：功能未能确认；SCSI的获取路径（scsi_get_idlun.constprop.0），调用 __put_user_4。
 // 名称：scsi_get_idlun.constprop.0
 // 地址：0xc0525ce0
 // 组件：Linux

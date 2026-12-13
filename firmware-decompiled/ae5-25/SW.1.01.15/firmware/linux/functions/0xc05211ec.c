@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_mq_unfreeze_queue），调用 warn_slowpath_null、percpu_ref_reinit、__wake_up。
 // 名称：blk_mq_unfreeze_queue
 // 地址：0xc05211ec
 // 组件：Linux

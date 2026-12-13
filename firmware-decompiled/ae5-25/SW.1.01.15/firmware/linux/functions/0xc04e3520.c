@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；FUSE的发送路径（fuse_async_req_send），调用 warn_slowpath_null、__fuse_get_request、fuse_request_send_background。
 // 名称：fuse_async_req_send
 // 地址：0xc04e3520
 // 组件：Linux

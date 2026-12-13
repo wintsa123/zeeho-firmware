@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；终端的刷新路径（tty_buffer_flush），调用 mutex_lock、tty_buffer_free、mutex_unlock。
 // 名称：tty_buffer_flush
 // 地址：0xc0558458
 // 组件：Linux

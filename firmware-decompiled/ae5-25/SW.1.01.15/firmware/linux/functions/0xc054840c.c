@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpio_to_desc、gpiod_request 的调用。
+// 功能：将 GPIO 编号转换为描述符并交给 gpiod_request 申请。
 // 名称：gpio_request
 // 地址：0xc054840c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、devres_alloc_node 的调用。
+// 功能：功能未能确认；设备资源管理的获取路径（devm_get_free_pages），调用 __get_free_pages、devres_alloc_node、free_pages。
 // 名称：devm_get_free_pages
 // 地址：0xc05875e8
 // 组件：Linux

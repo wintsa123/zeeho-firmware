@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01 keyClickUp 中可见更新图形项可见性。
 // 名称：keyClickUp
 // 地址：0xc97dc
 // 组件：libdashclustoractivity.so

@@ -9,7 +9,7 @@
     "external": 95,
     "entries": 318,
     "functions": 223,
-    "unconfirmed": 33,
+    "unconfirmed": 32,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1967,8 +1967,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x4212db24.c",
-      "sha256": "c3971bc2f06ae8c2911339194934d55dbdcff456cb79cf3e84c9bea335d61e77",
-      "unconfirmed": true,
+      "sha256": "aaeee3f0f8baf5e2abdc25d84829ba6cfb6cac2fecef70558bf2e5f233c59c3a",
       "status": "written"
     },
     {

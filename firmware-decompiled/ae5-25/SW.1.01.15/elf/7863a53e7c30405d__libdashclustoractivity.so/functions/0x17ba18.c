@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：版本为 7 至 40 时查表返回二维码版本信息，其他输入返回 0。
 // 名称：QRspec_getVersionPattern
 // 地址：0x17ba18
 // 组件：libdashclustoractivity.so

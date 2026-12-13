@@ -321,10 +321,11 @@
       "mode": "ARM",
       "old_status": "truncated",
       "relative_path": "functions/0x114f8.c",
-      "sha256": "bd06cb2d84664450f5921aa2ac0c250cd99527de249ca0b951f0d3a9942779ef",
+      "sha256": "86d439b45e2a6fdddf732f7119c5aa5fbf96cc525057f8de666dc1fc6e2758ae",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .text 按 ARM 复核，保留停止前的可见路径"
     },
     {
       "address": "0x115b8",

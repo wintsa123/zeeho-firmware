@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_completion、disableIRQinterrupts 的调用。
+// 功能：等待线程管理任务完成准备，设置多处理器调度并执行各级初始化回调。
 // 名称：kernel_init_freeable
 // 地址：0xc07de988
 // 组件：Linux

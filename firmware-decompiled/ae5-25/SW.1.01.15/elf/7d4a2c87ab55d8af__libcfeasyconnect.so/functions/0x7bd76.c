@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_sys_CFmoto_Ride、QWidget::hide 的调用。
+// 功能：CFmoto_Ride Get_CFmoto_Ride 中可见隐藏控件。
 // 名称：Get_CFmoto_Ride
 // 地址：0x7bd76
 // 组件：libcfeasyconnect.so

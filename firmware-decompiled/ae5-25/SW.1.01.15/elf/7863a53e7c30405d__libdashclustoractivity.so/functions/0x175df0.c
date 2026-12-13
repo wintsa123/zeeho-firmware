@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_ScreenInterface retranslateUi 中可见取本地化文本、更新标签文本。
 // 名称：retranslateUi
 // 地址：0x175df0
 // 组件：libdashclustoractivity.so

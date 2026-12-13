@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PowerManagerModule::normalBoot、PowerManagerModule::wakeupBoot 的调用。
+// 功能：由 PowerManagerModule::qt_metacall（0x16f98）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_00016c04
 // 地址：0x16c04
 // 组件：libpowermanagermodule.so
@@ -69,38 +69,49 @@ switchD_00016c14_default:
     return;
   }
   switch(param_3) {
+  // 分派至 normalBoot。
   case 0:
     PowerManagerModule::normalBoot(param_1);
     return;
+  // 分派至 wakeupBoot。
   case 1:
     PowerManagerModule::wakeupBoot(param_1);
     return;
+  // 通过 Qt 元对象激活信号。
   case 2:
     QMetaObject::activate
               ((QObject *)param_1,(QMetaObject *)&PowerManagerModule::staticMetaObject,2,
                (void **)0x0);
     return;
+  // 分派至 batteryVoltageLevelUnnormal。
   case 3:
     PowerManagerModule::batteryVoltageLevelUnnormal(param_1);
     return;
+  // 分派至 accOn_batteryVoltageLevelNormal。
   case 4:
     PowerManagerModule::accOn_batteryVoltageLevelNormal(param_1);
     return;
+  // 分派至 doLTEWakeupTask。
   case 5:
     PowerManagerModule::doLTEWakeupTask(param_1);
     return;
+  // 分派至 dochargingTask。
   case 6:
     PowerManagerModule::dochargingTask(param_1);
     return;
+  // 分派至 doWelcomeTask。
   case 7:
     PowerManagerModule::doWelcomeTask(param_1);
     return;
+  // 分派至 doRTCWakeupTask。
   case 8:
     PowerManagerModule::doRTCWakeupTask(param_1);
     return;
+  // 分派至 doMEMSWakeupTask。
   case 9:
     PowerManagerModule::doMEMSWakeupTask(param_1);
     return;
+  // 分派至 defaultStateEnter。
   case 10:
     acStack_90[0] = '\x01';
     acStack_90[1] = '\0';
@@ -118,6 +129,7 @@ switchD_00016c14_default:
     *(undefined4 *)(param_1 + 0x4c) = 0;
     uVar2 = PowerManagerModule::getWakeupSrcCode();
     switch(uVar2) {
+    // 转入共享处理分支 LAB_00015f92。
     case 1:
       acStack_90[0] = '\0';
       acStack_90[1] = '\0';
@@ -129,22 +141,27 @@ switchD_00016c14_default:
       iVar3 = strcmp(acStack_90,"normal");
       if (iVar3 == 0) goto LAB_00015f92;
       break;
+    // 分派至 dochargingTask。
     case 2:
       *(undefined2 *)(param_1 + 0x44) = 0x101;
       PowerManagerModule::dochargingTask(param_1);
       break;
+    // 分派至 doWelcomeTask。
     case 3:
       *(undefined2 *)(param_1 + 0x44) = 0x101;
       PowerManagerModule::doWelcomeTask(param_1);
       break;
+    // 分派至 doMEMSWakeupTask。
     case 4:
       *(undefined2 *)(param_1 + 0x44) = 1;
       PowerManagerModule::doMEMSWakeupTask(param_1);
       break;
+    // 分派至 doRTCWakeupTask。
     case 5:
       *(undefined2 *)(param_1 + 0x44) = 1;
       PowerManagerModule::doRTCWakeupTask(param_1);
       break;
+    // 分派至 doLTEWakeupTask。
     case 6:
       *(undefined2 *)(param_1 + 0x44) = 1;
       PowerManagerModule::doLTEWakeupTask(param_1);
@@ -157,6 +174,7 @@ LAB_00015f92:
     }
     PowerManagerModule::wakeupBoot(param_1);
     return;
+  // 分派至 defaultStateExit。
   case 0xb:
     pcStack_24 = (char *)0x1;
     pcStack_20 = (char *)0x1e5;
@@ -170,6 +188,7 @@ LAB_00015f92:
     QDebug::~QDebug((QDebug *)&uStack_28);
     *(undefined4 *)(param_1 + 0x48) = 0;
     return;
+  // 分派至 runOnStateEnter。
   case 0xc:
     pcStack_24 = (char *)0x1;
     pcStack_20 = (char *)0x1ec;
@@ -185,6 +204,7 @@ LAB_00015f92:
     PowerManagerModule::openScreen();
     PowerManagerModule::openBT();
     return;
+  // 分派至 runOnStateExit。
   case 0xd:
     pcStack_24 = (char *)0x1;
     pcStack_20 = (char *)0x1f6;
@@ -198,8 +218,10 @@ LAB_00015f92:
     QDebug::~QDebug((QDebug *)&uStack_28);
     *(undefined4 *)(param_1 + 0x48) = 1;
     return;
+  // 结束当前分派，不单独调用方法。
   case 0xe:
     break;
+  // 分派至 offStateExit。
   case 0xf:
     pcStack_24 = (char *)0x1;
     pcStack_20 = (char *)0x225;
@@ -214,6 +236,7 @@ LAB_00015f92:
     QTimer::stop();
     *(undefined4 *)(param_1 + 0x48) = 2;
     return;
+  // 从参数表取值并调用 processVehicleSignal。
   case 0x10:
     iVar5 = *(int *)param_4[3];
     iVar3 = *(int *)param_4[1];
@@ -350,6 +373,7 @@ LAB_00015f92:
     }
     QDebug::~QDebug((QDebug *)&uStack_28);
     return;
+  // 分派至 doneLTEWakeupTask。
   case 0x11:
     pcStack_24 = (char *)0x1;
     pcStack_20 = (char *)0x16a;
@@ -368,6 +392,7 @@ LAB_00015f92:
       PowerManagerModule::shutDown(param_1);
     }
     return;
+  // 分派至 doneChargingTask。
   case 0x12:
     pcStack_24 = (char *)0x1;
     pcStack_20 = (char *)0x149;
@@ -386,6 +411,7 @@ LAB_00015f92:
       PowerManagerModule::shutDown(param_1);
     }
     return;
+  // 分派至 doneWelcomeTask。
   case 0x13:
     pcStack_24 = (char *)0x1;
     pcStack_20 = (char *)0x151;
@@ -404,6 +430,7 @@ LAB_00015f92:
       PowerManagerModule::shutDown(param_1);
     }
     return;
+  // 分派至 doneRTCWakeupTask。
   case 0x14:
     pcStack_24 = (char *)0x1;
     pcStack_20 = (char *)0x162;
@@ -422,6 +449,7 @@ LAB_00015f92:
       PowerManagerModule::shutDown(param_1);
     }
     return;
+  // 分派至 doneMEMSWakeupTask。
   case 0x15:
     pcStack_24 = (char *)0x1;
     pcStack_20 = (char *)0x15a;
@@ -440,16 +468,20 @@ LAB_00015f92:
       PowerManagerModule::shutDown(param_1);
     }
     return;
+  // 分派至 shutDown。
   case 0x16:
     PowerManagerModule::shutDown(param_1);
     return;
+  // 分派至 shutDown。
   case 0x17:
     PowerManagerModule::shutDown(param_1);
     QTimer::stop();
     return;
+  // 分派至 closeScreen。
   case 0x18:
     PowerManagerModule::closeScreen();
     return;
+  // 分派至 openScreen。
   case 0x19:
     PowerManagerModule::openScreen();
     return;

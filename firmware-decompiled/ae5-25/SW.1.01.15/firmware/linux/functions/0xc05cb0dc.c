@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mutex_lock 的调用。
+// 功能：功能未能确认；USB 设备的读取路径（usb_device_read），调用 mutex_lock、idr_get_next、usb_device_dump。
 // 名称：usb_device_read
 // 地址：0xc05cb0dc
 // 组件：Linux

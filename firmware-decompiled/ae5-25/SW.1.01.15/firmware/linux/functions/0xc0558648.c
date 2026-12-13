@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、get_zeroed_page 的调用。
+// 功能：功能未能确认；终端的分配路径（tty_port_alloc_xmit_buf），调用 mutex_lock、get_zeroed_page、mutex_unlock。
 // 名称：tty_port_alloc_xmit_buf
 // 地址：0xc0558648
 // 组件：Linux

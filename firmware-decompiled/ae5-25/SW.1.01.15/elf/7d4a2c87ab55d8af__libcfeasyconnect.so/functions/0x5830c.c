@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QPixmap::QPixmap 的调用。
+// 功能：BaseDialog callOutgoing 中可见替换标签图像、更新标签文本、显示控件，间接调用目标待核。
 // 名称：callOutgoing
 // 地址：0x5830c
 // 组件：libcfeasyconnect.so

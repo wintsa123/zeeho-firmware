@@ -1,4 +1,4 @@
-// 功能：调用 DeviceListModel::DataChanged 处理状态变化。
+// 功能：由 WifiDevice::qt_metacall（0x185160）转入，按元方法编号分派调用。
 // 名称：FUN_001850b0
 // 地址：0x1850b0
 // 组件：libdashclustoractivity.so
@@ -41,6 +41,7 @@ switchD_001850ba_default:
     return;
   }
   switch(param_3) {
+  // 处理删除已配对设备的槽调用。
   case 0:
     pcStack_24 = (char *)0x1;
     QMessageLogger::debug();
@@ -67,6 +68,7 @@ switchD_001850ba_default:
     QDebug::~QDebug((QDebug *)&pcStack_28);
     QTimer::singleShot(1000,(QObject *)param_1,"1slot_ClearDevice()");
     return;
+  // 分派至 RemoveUnPairedFailed。
   case 1:
     iVar6 = WifiControl::get_save_wifi_info(*(WifiStaInfo **)(param_1 + 0xbc),(int)(param_1 + 0xc0))
     ;
@@ -122,6 +124,7 @@ switchD_001850ba_default:
       DAT_02135d5c = DAT_02135d5c + -1;
     }
     return;
+  // 调用槽 slot_staConnectSuccess。
   case 2:
     psVar8 = *(string **)(param_4 + 4);
     psVar10 = *(string **)(param_4 + 8);
@@ -384,11 +387,14 @@ LAB_001584b6:
       }
       iVar6 = iVar6 + 1;
     } while( true );
+  // 调用槽 slot_connectFailedTimer。
   case 3:
     WifiDevice::slot_connectFailedTimer(param_1);
     return;
+  // 结束当前分派，不单独调用方法。
   case 4:
     break;
+  // 处理无线网络连接成功通知并读取状态参数。
   case 5:
     iVar9 = **(int **)(param_4 + 4);
     pcStack_2c = (char *)0x1;

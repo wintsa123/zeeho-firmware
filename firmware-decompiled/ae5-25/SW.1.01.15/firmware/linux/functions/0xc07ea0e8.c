@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_chrdev_region、printk 的调用。
+// 功能：功能未能确认；GPIO 引脚的初始化路径（gpio_drv_init），调用 alloc_chrdev_region、kmem_cache_alloc、__class_create。
 // 名称：gpio_drv_init
 // 地址：0xc07ea0e8
 // 组件：Linux

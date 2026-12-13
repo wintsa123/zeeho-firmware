@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：在调度允许时递增系统节拍，处理计数回绕和到期任务，通知调用方是否需要切换。
 // 名称：FUN_0803e594
 // 地址：0x803e594
 // 组件：GD32_APP

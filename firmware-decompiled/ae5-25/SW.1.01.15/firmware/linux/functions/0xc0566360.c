@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tty_insert_flip_char 的调用。
+// 功能：功能未能确认；串口的插入路径（uart_insert_char），调用 __tty_insert_flip_char。
 // 名称：uart_insert_char
 // 地址：0xc0566360
 // 组件：Linux

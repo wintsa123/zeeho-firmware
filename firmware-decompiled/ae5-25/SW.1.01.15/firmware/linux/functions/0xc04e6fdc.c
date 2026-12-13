@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched、warn_slowpath_null 的调用。
+// 功能：功能未能确认；FUSE的释放路径（fuse_free_conn），调用 call_rcu_sched、warn_slowpath_null。
 // 名称：fuse_free_conn
 // 地址：0xc04e6fdc
 // 组件：Linux

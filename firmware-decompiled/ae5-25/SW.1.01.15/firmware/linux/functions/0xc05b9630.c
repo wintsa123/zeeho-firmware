@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_port_feature、dev_warn 的调用。
+// 功能：功能未能确认；USB 设备的设置路径（usb_set_lpm_timeout），调用 set_port_feature、dev_warn。
 // 名称：usb_set_lpm_timeout
 // 地址：0xc05b9630
 // 组件：Linux

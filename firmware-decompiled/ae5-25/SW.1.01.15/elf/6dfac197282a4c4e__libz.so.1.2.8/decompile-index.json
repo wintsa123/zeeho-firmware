@@ -1630,7 +1630,9 @@
       "relative_path": "functions/0x183f0.c",
       "sha256": "9e0de5638ada378fea39ad295f3180894d31f5c05e98ab2907d279f5e84c6950",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018420）"
     },
     {
       "address": "0x1864c",

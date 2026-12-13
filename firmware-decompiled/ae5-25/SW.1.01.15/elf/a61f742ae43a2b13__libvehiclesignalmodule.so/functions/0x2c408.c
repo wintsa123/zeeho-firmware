@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配并抛出 bad_weak_ptr 异常，伪代码的异常类型指针需复核。
 // 名称：__throw_bad_weak_ptr
 // 地址：0x2c408
 // 组件：libvehiclesignalmodule.so

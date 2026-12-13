@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；块设备的设置路径（blk_set_queue_dying），调用 blk_mq_wake_waiters、__blk_queue_next_rl、__wake_up。
 // 名称：blk_set_queue_dying
 // 地址：0xc051a72c
 // 组件：Linux

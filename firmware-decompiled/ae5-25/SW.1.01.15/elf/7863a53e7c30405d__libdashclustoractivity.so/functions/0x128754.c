@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：CurrentDataInfo requestData 中可见请求重绘、启动定时器，间接调用目标待核。
 // 名称：requestData
 // 地址：0x128754
 // 组件：libdashclustoractivity.so

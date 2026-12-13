@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_del 的调用。
+// 功能：功能未能确认；块设备的注销路径（blk_mq_unregister_hctx.part.0），调用 kobject_del。
 // 名称：blk_mq_unregister_hctx.part.0
 // 地址：0xc0523298
 // 组件：Linux

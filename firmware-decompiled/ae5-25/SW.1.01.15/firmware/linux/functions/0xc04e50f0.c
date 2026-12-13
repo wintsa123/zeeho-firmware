@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_lock_owner_id、fuse_request_send 的调用。
+// 功能：功能未能确认；FUSE的发送路径（fuse_send_write），调用 fuse_lock_owner_id、fuse_request_send、fuse_async_req_send。
 // 名称：fuse_send_write
 // 地址：0xc04e50f0
 // 组件：Linux

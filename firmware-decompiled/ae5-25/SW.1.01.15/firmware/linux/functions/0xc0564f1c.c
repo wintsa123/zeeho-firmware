@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；串口的恢复路径（uart_resume_port），调用 mutex_lock、device_find_child、irq_set_irq_wake。
 // 名称：uart_resume_port
 // 地址：0xc0564f1c
 // 组件：Linux

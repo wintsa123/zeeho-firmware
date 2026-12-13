@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slots_MoveTimeout、QTimer::start 的调用。
+// 功能：功能未能确认；ProblemFeedback UpOperatorPress 中可见启动定时器。
 // 名称：UpOperatorPress
 // 地址：0x148a28
 // 组件：libdashclustoractivity.so

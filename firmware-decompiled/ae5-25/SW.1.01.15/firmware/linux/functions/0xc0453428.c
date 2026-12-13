@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、synchronize_sched 的调用。
+// 功能：处理模块初始化及其结束状态，协调通知链和模块引用计数。
 // 名称：do_init_module
 // 地址：0xc0453428
 // 组件：Linux

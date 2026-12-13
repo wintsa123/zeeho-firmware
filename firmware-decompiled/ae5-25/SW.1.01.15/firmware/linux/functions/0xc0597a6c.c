@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_sense_desc_find 的调用。
+// 功能：功能未能确认；SCSI的获取路径（scsi_get_sense_info_fld），调用 scsi_sense_desc_find。
 // 名称：scsi_get_sense_info_fld
 // 地址：0xc0597a6c
 // 组件：Linux

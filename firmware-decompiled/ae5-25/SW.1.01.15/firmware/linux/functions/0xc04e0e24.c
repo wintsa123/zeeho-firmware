@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fuse_get_req、mmiocpy 的调用。
+// 功能：功能未能确认；FUSE的申请路径（fuse_simple_request），调用 __fuse_get_req、fuse_request_send、software_udf。
 // 名称：fuse_simple_request
 // 地址：0xc04e0e24
 // 组件：Linux

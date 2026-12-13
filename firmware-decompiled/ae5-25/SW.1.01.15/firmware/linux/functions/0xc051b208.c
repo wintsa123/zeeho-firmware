@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_queue_enter），调用 init_wait_entry、prepare_to_wait_event、finish_wait。
 // 名称：blk_queue_enter
 // 地址：0xc051b208
 // 组件：Linux

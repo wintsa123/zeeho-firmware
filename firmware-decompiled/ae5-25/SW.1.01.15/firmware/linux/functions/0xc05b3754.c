@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、spi_nand_trigger_and_wait_dma 的调用。
+// 功能：功能未能确认；SPI 总线的读取路径（spi_nand_read_by_dma），调用 spi_nand_trigger_and_wait_dma。
 // 名称：spi_nand_read_by_dma
 // 地址：0xc05b3754
 // 组件：Linux

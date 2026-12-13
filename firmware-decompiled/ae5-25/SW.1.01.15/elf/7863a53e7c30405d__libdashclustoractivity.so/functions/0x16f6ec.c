@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、at 的调用。
+// 功能：功能未能确认；菜单图标 GetStateStr 中可见取本地化文本。
 // 名称：GetStateStr
 // 地址：0x16f6ec
 // 组件：libdashclustoractivity.so

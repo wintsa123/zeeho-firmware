@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、_set_bit 的调用。
+// 功能：功能未能确认；块设备的映射路径（blk_mq_map_swqueue），调用 mutex_lock、_set_bit、mutex_unlock。
 // 名称：blk_mq_map_swqueue
 // 地址：0xc0520e98
 // 组件：Linux

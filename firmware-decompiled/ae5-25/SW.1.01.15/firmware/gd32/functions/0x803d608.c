@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setMainStackPointer 的调用。
+// 功能：功能未能确认；涉及系统控制寄存器，引用 0xe000ed08；检查 bVar1。
 // 名称：FUN_0803d608
 // 地址：0x803d608
 // 组件：GD32_APP

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioport_unmap、devres_destroy 的调用。
+// 功能：功能未能确认；设备资源管理的撤销映射路径（devm_ioport_unmap），调用 ioport_unmap、devres_destroy、warn_slowpath_null。
 // 名称：devm_ioport_unmap
 // 地址：0xc053eb0c
 // 组件：Linux

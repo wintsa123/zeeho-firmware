@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见停止 Qt 定时器、启动 Qt 定时器的操作。
+// 功能：仪表主控件 slots_keyUpLong 中可见停止定时器、启动定时器。
 // 名称：slots_keyUpLong
 // 地址：0x64386
 // 组件：libcfeasyconnect.so

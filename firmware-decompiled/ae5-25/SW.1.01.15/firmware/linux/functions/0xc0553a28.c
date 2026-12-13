@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_write_lock、down_read 的调用。
+// 功能：功能未能确认；终端的发送路径（tty_send_xchar），调用 tty_write_lock、down_read、start_tty。
 // 名称：tty_send_xchar
 // 地址：0xc0553a28
 // 组件：Linux

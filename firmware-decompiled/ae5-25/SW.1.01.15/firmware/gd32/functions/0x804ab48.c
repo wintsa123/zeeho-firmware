@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xb 写入 puVar1 偏移 3 处的操作。
+// 功能：功能未能确认；涉及rand.c，日志含“REENT malloc succeeded”；引用 0x20000610。
 // 名称：FUN_0804ab48
 // 地址：0x804ab48
 // 组件：GD32_APP

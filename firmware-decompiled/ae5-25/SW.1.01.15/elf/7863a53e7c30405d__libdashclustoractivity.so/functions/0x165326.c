@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem4 的调用。
+// 功能：功能未能确认；CommonMessageBox slot_OK 中可见启动定时器。
 // 名称：slot_OK
 // 地址：0x165326
 // 组件：libdashclustoractivity.so

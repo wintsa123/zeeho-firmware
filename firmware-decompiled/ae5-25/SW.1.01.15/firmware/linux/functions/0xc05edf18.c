@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；I²C 总线的添加路径（i2c_mux_add_adapter），调用 dev_err、kmem_cache_alloc、i2c_add_adapter。
 // 名称：i2c_mux_add_adapter
 // 地址：0xc05edf18
 // 组件：Linux

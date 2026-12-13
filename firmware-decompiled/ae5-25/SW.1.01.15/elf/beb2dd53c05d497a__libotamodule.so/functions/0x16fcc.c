@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 progressUnZIP、QTimer::stop 的调用。
+// 功能：升级服务 slots_zipPro 中可见上报解压进度、停止定时器。
 // 名称：slots_zipPro
 // 地址：0x16fcc
 // 组件：libotamodule.so

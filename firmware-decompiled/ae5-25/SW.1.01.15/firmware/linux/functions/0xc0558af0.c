@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_ldisc_flush、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；终端的关闭路径（tty_port_close_end），调用 tty_ldisc_flush、jiffies_to_msecs、msleep_interruptible。
 // 名称：tty_port_close_end
 // 地址：0xc0558af0
 // 组件：Linux

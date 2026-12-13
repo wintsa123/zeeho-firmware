@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、QMessageLogger::debug 的调用。
+// 功能：处理轮胎故障弹窗，关联信号 MCUCOM_SIGNAL_TIRE_FAULT_POPUP。
 // 名称：mcucom_rx_tire_fault_popup
 // 地址：0x49df8
 // 组件：libmcucommodule.so

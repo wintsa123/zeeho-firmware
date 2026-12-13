@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qInstallMessageHandler 的调用。
+// 功能：通过 qInstallMessageHandler 安装 Qt 日志转发器。
 // 名称：installLogcatMessageHandler
 // 地址：0x16788
 // 组件：Launcher

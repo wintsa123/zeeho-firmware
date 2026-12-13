@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、at 的调用。
+// 功能：平台主题 OPTIONobj_showInit 中可见显示图形项、隐藏图形项。
 // 名称：OPTIONobj_showInit
 // 地址：0xd0db0
 // 组件：libdashclustoractivity.so

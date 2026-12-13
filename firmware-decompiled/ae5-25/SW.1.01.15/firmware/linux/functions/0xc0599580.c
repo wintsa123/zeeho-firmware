@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_max_segments、software_udf 的调用。
+// 功能：功能未能确认；SCSI的初始化路径（__scsi_init_queue），调用 blk_queue_max_segments、software_udf、blk_queue_max_hw_sectors。
 // 名称：__scsi_init_queue
 // 地址：0xc0599580
 // 组件：Linux

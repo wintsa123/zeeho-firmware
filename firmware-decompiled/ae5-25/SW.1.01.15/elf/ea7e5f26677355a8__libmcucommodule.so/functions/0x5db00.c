@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QFile::QFile 的调用。
+// 功能：MCU 通信 peridic_task 中可见提交整型车辆属性。
 // 名称：peridic_task
 // 地址：0x5db00
 // 组件：libmcucommodule.so

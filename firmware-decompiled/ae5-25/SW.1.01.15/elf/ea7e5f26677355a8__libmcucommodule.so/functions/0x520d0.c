@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：整理胎压数值并通过 MCUCOM_SIGNAL_TIRE_PRESSURE 通知接收方。
 // 名称：mcucom_rx_tire_pressure
 // 地址：0x520d0
 // 组件：libmcucommodule.so

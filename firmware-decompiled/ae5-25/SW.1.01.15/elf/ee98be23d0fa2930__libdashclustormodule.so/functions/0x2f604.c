@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::btPhoneIsCallProgressing 的调用。
+// 功能：蓝牙电话接口 api_btPhoneIsCallProgressing 调用 BlueToothModule::btPhoneIsCallProgressing。
 // 名称：api_btPhoneIsCallProgressing
 // 地址：0x2f604
 // 组件：libdashclustormodule.so

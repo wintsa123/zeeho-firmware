@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setPageIndex、QTimer::start 的调用。
+// 功能：ProblemFeedback RightLongOperator 中可见启动定时器、请求重绘。
 // 名称：RightLongOperator
 // 地址：0x1493f4
 // 组件：libdashclustoractivity.so

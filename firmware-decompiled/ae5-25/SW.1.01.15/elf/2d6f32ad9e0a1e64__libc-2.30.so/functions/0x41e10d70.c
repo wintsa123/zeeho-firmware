@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：读取指定时钟，优先使用可用的 vDSO 入口并处理失败返回值。
 // 名称：clock_gettime
 // 地址：0x41e10d70
 // 组件：libc-2.30.so

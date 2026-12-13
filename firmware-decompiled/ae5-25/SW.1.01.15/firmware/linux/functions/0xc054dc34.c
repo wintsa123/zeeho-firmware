@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_get_parent_by_index 的调用。
+// 功能：功能未能确认；时钟框架的获取路径（clk_hw_get_parent_by_index），调用 clk_core_get_parent_by_index。
 // 名称：clk_hw_get_parent_by_index
 // 地址：0xc054dc34
 // 组件：Linux

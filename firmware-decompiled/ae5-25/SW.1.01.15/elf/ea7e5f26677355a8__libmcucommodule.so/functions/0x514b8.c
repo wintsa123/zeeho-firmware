@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CfcpControl::setIntVehiclePropValue、QMessageLogger::debug 的调用。
+// 功能：MCU 通信 m_signal_bleTireFrontLost（轮胎） 中可见提交整型车辆属性。
 // 名称：m_signal_bleTireFrontLost
 // 地址：0x514b8
 // 组件：libmcucommodule.so

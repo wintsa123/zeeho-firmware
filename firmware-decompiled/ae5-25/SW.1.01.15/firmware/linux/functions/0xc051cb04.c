@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；块设备的释放路径（blk_free_tags），调用 _find_first_bit_le、software_udf。
 // 名称：blk_free_tags
 // 地址：0xc051cb04
 // 组件：Linux

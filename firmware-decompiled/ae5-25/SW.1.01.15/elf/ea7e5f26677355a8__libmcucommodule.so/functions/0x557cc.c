@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiControl::getInstance、WifiControl::getWifiState 的调用。
+// 功能：MCU 通信 connect_to_wifi 中可见停止定时器、启动定时器。
 // 名称：connect_to_wifi
 // 地址：0x557cc
 // 组件：libmcucommodule.so

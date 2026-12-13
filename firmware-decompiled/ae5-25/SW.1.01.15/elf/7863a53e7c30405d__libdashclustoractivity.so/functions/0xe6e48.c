@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QString::QString 的调用。
+// 功能：BaseDialog callIdle 中可见隐藏控件、更新标签文本。
 // 名称：callIdle
 // 地址：0xe6e48
 // 组件：libdashclustoractivity.so

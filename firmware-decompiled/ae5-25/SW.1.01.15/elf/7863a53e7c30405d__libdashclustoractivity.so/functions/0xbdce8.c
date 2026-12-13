@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::api_getCalltime、QString::right 的调用。
+// 功能：DashTheme01 slot_contactTimerFunc 中可见写入图形文本，间接调用目标待核。
 // 名称：slot_contactTimerFunc
 // 地址：0xbdce8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；输入设备的注销路径（input_unregister_handle），调用 mutex_lock、mutex_unlock、synchronize_sched。
 // 名称：input_unregister_handle
 // 地址：0xc05e4e40
 // 组件：Linux

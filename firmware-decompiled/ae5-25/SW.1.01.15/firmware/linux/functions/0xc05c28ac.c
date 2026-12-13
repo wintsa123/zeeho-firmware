@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_lock_device_for_reset、usb_reset_device 的调用。
+// 功能：功能未能确认；USB 设备的入队路径（__usb_queue_reset_device），调用 usb_lock_device_for_reset、usb_reset_device、mutex_unlock。
 // 名称：__usb_queue_reset_device
 // 地址：0xc05c28ac
 // 组件：Linux

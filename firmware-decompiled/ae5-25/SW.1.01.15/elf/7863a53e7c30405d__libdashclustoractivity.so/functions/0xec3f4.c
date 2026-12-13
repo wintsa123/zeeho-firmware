@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QFont::setPointSize 的调用。
+// 功能：BaseDialog callProgress 中可见隐藏控件、更新标签文本、替换标签图像，间接调用目标待核。
 // 名称：callProgress
 // 地址：0xec3f4
 // 组件：libdashclustoractivity.so

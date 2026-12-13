@@ -1,4 +1,4 @@
-// 功能：调用 QMetaObject::activate 分发 Qt 信号。
+// 功能：由 QInputMethod::qt_metacall（0x41aeaf40）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_41aeacc2
 // 地址：0x41aeacc2
 // 组件：libQt5Gui.so.5.3.2
@@ -43,24 +43,31 @@ switchD_41aeacd0_default:
     return;
   }
   switch(param_3) {
+  // 转入共享处理分支 code_r0x41aea894。
   case 0:
     goto code_r0x41aea894;
+  // 选择编号 1，后续由公共路径处理。
   case 1:
     iVar2 = 1;
     break;
+  // 选择编号 2，后续由公共路径处理。
   case 2:
     iVar2 = 2;
     break;
+  // 选择编号 3，后续由公共路径处理。
   case 3:
     iVar2 = 3;
     break;
+  // 选择编号 4，后续由公共路径处理。
   case 4:
     iVar2 = 4;
     break;
+  // 通过 Qt 元对象激活信号。
   case 5:
     pvStack_10 = (void *)0x0;
     QMetaObject::activate(param_1,(QMetaObject *)&QInputMethod::staticMetaObject,5,&pvStack_10);
     return;
+  // 通过函数指针转发，具体目标待核。
   case 6:
     piVar1 = (int *)FUN_41aea964(*(undefined4 *)(*(int *)(param_1 + 4) + 0x7c));
     if (piVar1 == (int *)0x0) {
@@ -70,6 +77,7 @@ switchD_41aeacd0_default:
                     /* WARNING: Treating indirect jump as call */
     (**(code **)(*piVar1 + 0x50))();
     return;
+  // 通过函数指针转发，具体目标待核。
   case 7:
     piVar1 = (int *)FUN_41aea964(*(undefined4 *)(*(int *)(param_1 + 4) + 0x7c));
     if (piVar1 == (int *)0x0) {
@@ -79,6 +87,7 @@ switchD_41aeacd0_default:
                     /* WARNING: Treating indirect jump as call */
     (**(code **)(*piVar1 + 0x54))();
     return;
+  // 通过函数指针转发，具体目标待核。
   case 8:
     iVar2 = *(int *)param_4[1];
     iVar7 = *(int *)(param_1 + 4);
@@ -97,6 +106,7 @@ switchD_41aeacd0_default:
 code_r0x41aea894:
     iVar2 = 0;
     break;
+  // 通过函数指针转发，具体目标待核。
   case 9:
     piVar1 = (int *)FUN_41aea964(*(undefined4 *)(*(int *)(param_1 + 4) + 0x7c));
     if (piVar1 == (int *)0x0) {
@@ -106,6 +116,7 @@ code_r0x41aea894:
                     /* WARNING: Treating indirect jump as call */
     (**(code **)(*piVar1 + 0x34))();
     return;
+  // 通过函数指针转发，具体目标待核。
   case 10:
     piVar1 = (int *)FUN_41aea964(*(undefined4 *)(*(int *)(param_1 + 4) + 0x7c));
     if (piVar1 == (int *)0x0) {
@@ -115,6 +126,7 @@ code_r0x41aea894:
                     /* WARNING: Treating indirect jump as call */
     (**(code **)(*piVar1 + 0x38))();
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0xb:
     uVar4 = *(undefined4 *)param_4[2];
     uVar3 = *(undefined4 *)param_4[1];

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：功能未能确认；终端的分配路径（__tty_alloc_driver），调用 kmem_cache_alloc、__kmalloc。
 // 名称：__tty_alloc_driver
 // 地址：0xc0552424
 // 组件：Linux

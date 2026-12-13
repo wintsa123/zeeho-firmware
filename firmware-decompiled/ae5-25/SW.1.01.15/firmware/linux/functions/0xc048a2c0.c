@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；DMA的销毁路径（dma_pool_destroy），调用 mutex_lock、mutex_unlock、device_remove_file。
 // 名称：dma_pool_destroy
 // 地址：0xc048a2c0
 // 组件：Linux

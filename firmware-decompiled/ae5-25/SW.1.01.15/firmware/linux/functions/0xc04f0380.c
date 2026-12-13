@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_mknod 的调用。
+// 功能：功能未能确认；YAFFS的创建路径（yaffs_create），调用 yaffs_mknod。
 // 名称：yaffs_create
 // 地址：0xc04f0380
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：MCU 通信 initial 中可见建立信号连接、启动定时器，间接调用目标待核。
 // 名称：initial
 // 地址：0x5cddc
 // 组件：libmcucommodule.so

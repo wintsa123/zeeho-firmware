@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：为下载文件 MD5 校验阶段创建定时器并连接进度回调。
 // 名称：slots_startVerifyDownloadMd5File
 // 地址：0x18794
 // 组件：libotamodule.so

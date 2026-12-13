@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3 的调用。
+// 功能：功能未能确认；串口的获取路径（uart_get_divisor），调用 __udivsi3。
 // 名称：uart_get_divisor
 // 地址：0xc0563f58
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_first_bit_le、input_pass_values_part_0 的调用。
+// 功能：功能未能确认；输入设备的释放路径（input_dev_release_keys.part.0），调用 _find_first_bit_le、input_pass_values_part_0、_find_next_bit_le。
 // 名称：input_dev_release_keys.part.0
 // 地址：0xc05e61a0
 // 组件：Linux

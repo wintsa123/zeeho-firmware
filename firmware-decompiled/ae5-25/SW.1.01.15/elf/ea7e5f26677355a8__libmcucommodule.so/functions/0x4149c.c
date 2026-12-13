@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回音效文件更新的全局状态 g_stUpdateInfo。
 // 名称：mcucom_update_soundEffectFile
 // 地址：0x4149c
 // 组件：libmcucommodule.so

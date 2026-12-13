@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT936Module::Talking 的调用。
+// 功能：蓝牙设备接口 callTalking 调用 BT936Module::Talking。
 // 名称：callTalking
 // 地址：0x39114
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：Widget changeTheme（主题） 中可见隐藏控件、显示控件。
 // 名称：changeTheme
 // 地址：0xbbc44
 // 组件：libdashclustoractivity.so

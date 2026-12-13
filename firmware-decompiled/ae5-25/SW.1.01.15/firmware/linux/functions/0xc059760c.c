@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_eh_prep_cmnd、jiffies_to_msecs 的调用。
+// 功能：功能未能确认；SCSI的发送路径（scsi_send_eh_cmnd），调用 scsi_eh_prep_cmnd、jiffies_to_msecs、wait_for_completion_timeout。
 // 名称：scsi_send_eh_cmnd
 // 地址：0xc059760c
 // 组件：Linux

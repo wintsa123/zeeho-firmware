@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PasswordUL::slot_shortClick、PasswordUL::slot_longClick 的调用。
+// 功能：由 PasswordUL::qt_metacall（0x17e040）转入，按元方法编号分派调用。
 // 名称：FUN_0017df80
 // 地址：0x17df80
 // 组件：libdashclustoractivity.so
@@ -28,18 +28,22 @@ void FUN_0017df80(PasswordUL *param_1,int param_2,undefined4 param_3,int param_4
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 调用槽 slot_shortClick。
     case 0:
       PasswordUL::slot_shortClick(param_1,**(undefined4 **)(param_4 + 4));
       return;
+    // 调用槽 slot_longClick。
     case 1:
       PasswordUL::slot_longClick(param_1,**(undefined4 **)(param_4 + 4));
       return;
+    // 置位界面状态，重新启动定时器并请求重绘。
     case 2:
       param_1[0x210] = (PasswordUL)0x1;
       QTimer::stop();
       QTimer::start(*(int *)(param_1 + 0x20c));
       QWidget::update();
       return;
+    // 分派至 shutDown。
     case 3:
       iVar3 = *(int *)(param_1 + 0x214);
       *(int *)(param_1 + 0x214) = iVar3 + -1;
@@ -50,6 +54,7 @@ void FUN_0017df80(PasswordUL *param_1,int param_2,undefined4 param_3,int param_4
       }
       QWidget::update();
       return;
+    // 调用槽 slot_delayErrorShow。
     case 4:
       lVar5 = StateStop::ReadErrorTime(false);
       QDateTime::currentDateTime();
@@ -88,6 +93,7 @@ void FUN_0017df80(PasswordUL *param_1,int param_2,undefined4 param_3,int param_4
         QWidget::show();
       }
       return;
+    // 调用槽 slot_test。
     case 5:
       MCUCOMModule::mcucom_tx_power_on_passwd
                 (*(undefined4 *)(param_1 + 0x200),*(undefined4 *)(param_1 + 0x1ec),
@@ -141,6 +147,7 @@ void FUN_0017df80(PasswordUL *param_1,int param_2,undefined4 param_3,int param_4
       QDebug::operator<<(pQVar1,((byte)param_1[0x1f0] & 0x1f) >> 4);
       QDebug::~QDebug(aQStack_38);
       return;
+    // 置位对象偏移 0x218 的标志。
     case 6:
       param_1[0x218] = (PasswordUL)0x1;
     }

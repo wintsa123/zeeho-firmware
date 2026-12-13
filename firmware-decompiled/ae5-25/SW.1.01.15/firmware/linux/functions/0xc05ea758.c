@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；实时时钟的设置路径（rtc_set_offset），调用 mutex_lock、mutex_unlock。
 // 名称：rtc_set_offset
 // 地址：0xc05ea758
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、__alloc_pages_nodemask 的调用。
+// 功能：功能未能确认；DMA的分配路径（__dma_alloc_buffer.constprop.0），调用 __alloc_pages_nodemask、split_page、__free_pages。
 // 名称：__dma_alloc_buffer.constprop.0
 // 地址：0xc04127c8
 // 组件：Linux

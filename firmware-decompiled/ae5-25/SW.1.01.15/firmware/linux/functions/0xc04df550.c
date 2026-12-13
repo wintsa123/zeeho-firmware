@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、SCARRY4 的调用。
+// 功能：功能未能确认；FUSE的申请路径（__fuse_request_send），调用 software_udf、queue_request、init_wait_entry。
 // 名称：__fuse_request_send
 // 地址：0xc04df550
 // 组件：Linux

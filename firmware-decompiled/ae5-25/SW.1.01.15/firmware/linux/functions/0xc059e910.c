@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_dev_info_list_find 的调用。
+// 功能：功能未能确认；SCSI的获取路径（scsi_get_device_flags_keyed），调用 scsi_dev_info_list_find。
 // 名称：scsi_get_device_flags_keyed
 // 地址：0xc059e910
 // 组件：Linux

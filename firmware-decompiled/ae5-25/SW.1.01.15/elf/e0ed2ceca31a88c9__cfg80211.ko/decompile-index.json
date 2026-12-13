@@ -2603,10 +2603,11 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x1e890.c",
-      "sha256": "00b86b32763811df25025c94c6fbcc951089e2bc7dcc8ca92e8bc1799cae3344",
+      "sha256": "e41091cb5cc32c9dfa3080a9b99842aac0a87fc474380192a9dbca681e9bc390",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0x1eb9c",
@@ -3311,10 +3312,11 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x242a4.c",
-      "sha256": "f6e74e8cf8310e8d16975882f8d3a450e5e000ec8721ea7065fb588a2da2748a",
+      "sha256": "7da8970c2b0814aed08e83bf71e81d94d0d9061ca0d24a25e989d78e78f27dbf",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0x2461c",

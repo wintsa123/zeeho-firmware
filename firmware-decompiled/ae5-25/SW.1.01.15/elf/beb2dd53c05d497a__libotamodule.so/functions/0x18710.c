@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级服务 slots_transferDataProgress 中可见通知数据传输进度。
 // 名称：slots_transferDataProgress
 // 地址：0x18710
 // 组件：libotamodule.so

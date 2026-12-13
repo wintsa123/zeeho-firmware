@@ -9,7 +9,7 @@
     "external": 612,
     "entries": 3262,
     "functions": 2650,
-    "unconfirmed": 594,
+    "unconfirmed": 368,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -10888,8 +10888,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4886c.c",
-      "sha256": "2b4b22570a84450938bc020634c2f2d3e04fd21a65f6e29e95ef76413ff2e776",
-      "unconfirmed": true,
+      "sha256": "1a383a9198f8d56f4cc570146a3a3a012e6bc07e7525f0b2f514ff8611c374e3",
       "status": "written"
     },
     {
@@ -10898,8 +10897,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x488a4.c",
-      "sha256": "bc0b9361cafcc23d0e381045c76405cd422826c4114ff105dc765fa440cc3b64",
-      "unconfirmed": true,
+      "sha256": "a497380cd5557220610da8814b540ad1a7cd40024b60c157edb50cda4fcac8ca",
       "status": "written"
     },
     {
@@ -10908,8 +10906,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x488dc.c",
-      "sha256": "63cd09e772d4552fd03d9c50afec1a0f0dfa53f604f5b26c1b75d4bc9500444c",
-      "unconfirmed": true,
+      "sha256": "6e9f3a44e6eee8b37fdc50a80d66b6a4fb8717889e29f2c06d7e9a3c852aa967",
       "status": "written"
     },
     {
@@ -10918,8 +10915,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48914.c",
-      "sha256": "23144971ddcff35a630e384c5fd4f314f22b6faf9866568ce1cc644b3bb3e1af",
-      "unconfirmed": true,
+      "sha256": "bf3585716075d22caff133aeea9097d5cb87425b823b7e547343aa72483dc964",
       "status": "written"
     },
     {
@@ -10928,8 +10924,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4894c.c",
-      "sha256": "8bebea1665555deb78bcc916ed75d9334add01a2e3e45f29aa66c37c6ef9f3a5",
-      "unconfirmed": true,
+      "sha256": "be113ae3d195ecf3d5e6f009ee1cc7e56d111e933957f20a719388e7c94cb4fa",
       "status": "written"
     },
     {
@@ -10938,8 +10933,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48984.c",
-      "sha256": "d97f12cefee69d2132fd462c34ba2933310145e43adbe10a3a8ff1c5ccfd56a3",
-      "unconfirmed": true,
+      "sha256": "c8e474719513ac13d21d3fe444dd37bcc419982368aaddf6f410755e6402d806",
       "status": "written"
     },
     {
@@ -10948,8 +10942,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x489bc.c",
-      "sha256": "32a2b0a82deb3bb40faa7cd0f0252244249fda8d96c2b5fad720c5f7ebf65750",
-      "unconfirmed": true,
+      "sha256": "119918534425330c3cc69cc727c7361373d84492ba6027765cb1448c676a0cd3",
       "status": "written"
     },
     {
@@ -10958,8 +10951,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x489f4.c",
-      "sha256": "b0c23748dd67641c2450940d66e9c046a8300a23b2f275f7a44f3827888e4d1d",
-      "unconfirmed": true,
+      "sha256": "2a498e9785c352f9fd5260f006b4e34d681e9ef33dce80ba8b5fdbbcdc0ca928",
       "status": "written"
     },
     {
@@ -10968,8 +10960,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48a2c.c",
-      "sha256": "8223bc943c2d1856fbcfb002bb50f5e8afdb67ca8e8cd6f25a4867accc49906b",
-      "unconfirmed": true,
+      "sha256": "1620ceb1ca1a5e0749a64e7378d0d87396ffd00986f22b7391b9709b12f35e76",
       "status": "written"
     },
     {
@@ -10978,8 +10969,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48a64.c",
-      "sha256": "841c83f37627d03a6b4634b8c29c7e9d560cd567edd278a5f275ca1457547ca3",
-      "unconfirmed": true,
+      "sha256": "eed5c3bbfbdea051839d434addccea2b613011d7e0fdd60e8cfa33cabb9f31df",
       "status": "written"
     },
     {
@@ -10988,8 +10978,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48a9c.c",
-      "sha256": "f7361b159911bc2a74be48ce73a587bfd1349856cb7847a2002ae5fc4ef0f774",
-      "unconfirmed": true,
+      "sha256": "c38f4377309932a3ba597a16563431274eaec0824a77e79d373a700d84513263",
       "status": "written"
     },
     {
@@ -10998,8 +10987,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48ac4.c",
-      "sha256": "6b70284d8b5caf9185fe7c856ae161ff44c255899d3cc1d42ec2814f169a6291",
-      "unconfirmed": true,
+      "sha256": "cd7c958dfaad6b79f23bb0f441585073a136d3ba3d48db4b9227635e28ecea32",
       "status": "written"
     },
     {
@@ -11008,8 +10996,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48aec.c",
-      "sha256": "7fbe41d38f7e6e99557308e6105cc8d9d2c785f943be0b7d4ed475fcc4eae4eb",
-      "unconfirmed": true,
+      "sha256": "79005397a4aeacb1ac4c430b88665cfc021364454c9e8af5cc2a30c10cf2dea0",
       "status": "written"
     },
     {
@@ -11018,8 +11005,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48b24.c",
-      "sha256": "f33adeac336de948bc0315ceecc0ca3171360a8a59c1680e2a0ffd69a1518fb1",
-      "unconfirmed": true,
+      "sha256": "040c65e2e4a977bc7bd389fe5bb67d63c6ecd32e7d83ff8ea4a769bdbd0249b7",
       "status": "written"
     },
     {
@@ -11028,8 +11014,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48b5c.c",
-      "sha256": "899f522c7a7df6aa68618473b42cf3bc66ae4195283bb82703a6641a92399fc4",
-      "unconfirmed": true,
+      "sha256": "fa85207bea20eaec1db49cf8dac339d696dcca1a0588bcaed5e410e3083e2bc2",
       "status": "written"
     },
     {
@@ -11038,8 +11023,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48b94.c",
-      "sha256": "e1acdf1c5427d566d0915207dcfa97feb1ec0c51b1d59ba91c5aebac307fb72c",
-      "unconfirmed": true,
+      "sha256": "1e146335c687d5946f5a967d8069549ec20750e40b4d71566bf66af28f0619da",
       "status": "written"
     },
     {
@@ -11048,8 +11032,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48bcc.c",
-      "sha256": "224c36e9ab3b06372b56c74889463ff0ae823776c8eb3daf672aa2accc2ae6ff",
-      "unconfirmed": true,
+      "sha256": "0aa256945b887aaeb5436b36de5562b91cab17dec9cd5f815af842d924ae5f03",
       "status": "written"
     },
     {
@@ -11058,8 +11041,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48c04.c",
-      "sha256": "745b8fc600117955c59f45c1165ce12d6a4cb3b36637afc33354176aa57413ca",
-      "unconfirmed": true,
+      "sha256": "45a549a8a4ecda4f6653c00166e8b9e064673c78ee6d116f140f9ad68655b948",
       "status": "written"
     },
     {
@@ -11068,8 +11050,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48c3c.c",
-      "sha256": "a2103c822fd6fa5946550a282db742cd4dba2a21d69e9c2719436e9561b5753d",
-      "unconfirmed": true,
+      "sha256": "356efdd4ef1cc0a3c8e7ccf629eaa5831179c5663dde02cef60199a88c11e838",
       "status": "written"
     },
     {
@@ -11078,8 +11059,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48c74.c",
-      "sha256": "97127726cd7f7d3d385c2d96312a5578754016c074bdf69911f78019ddae3373",
-      "unconfirmed": true,
+      "sha256": "21359bfa055d1ad52ba30ff4faff310e630d5920cf760be242aa03ef4b36835b",
       "status": "written"
     },
     {
@@ -11088,8 +11068,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x48cac.c",
-      "sha256": "3ab933a6762d27170eea14d563f6b7175ed7d2549aa474c910e3a1178ee6a398",
-      "unconfirmed": true,
+      "sha256": "0b0da1884fa2bae5d4074242e0bf934c8296d226ae4f437e6f92a60130aa60ae",
       "status": "written"
     },
     {
@@ -11300,9 +11279,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<CfEasyConnectProperty,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x491fa.c",
-      "sha256": "d45db92688c19a10d9c1e430f0f88591b45e2d9300dfb7f17c06eade3fbb7cf3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0db75c43efc782e2283a566e3d74c30916b9af07fe86d11811f9d5380457044",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00049202）"
     },
     {
       "address": "0x49206",
@@ -11311,8 +11291,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x49206.c",
-      "sha256": "7dbabb61e5aa9365f3fe190b23b664c01d10a15d52d0af76704d0c0a126f937f",
-      "unconfirmed": true,
+      "sha256": "4dd7041bcb9d7040098faa61984fd0df1e9d4caa2d39eec76326f1be1b948a9b",
       "status": "written"
     },
     {
@@ -11372,8 +11351,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x4924a.c",
-      "sha256": "069fcf5e3a3f533a1ead4dea94a5f6468f5303d3e6c2061247ee271bafb3d82b",
-      "unconfirmed": true,
+      "sha256": "b8f74a0df64109fe3807ce2142583207b53cf13151b26b99cfe75b5a87264a7f",
       "status": "written"
     },
     {
@@ -11424,8 +11402,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x492cc.c",
-      "sha256": "b72d3545eab620201fa08c31ff571ef004cbf7bf48325434320ebc41ce98a0be",
-      "unconfirmed": true,
+      "sha256": "32244255a0d43bb0ee9619ed9225dd0bb9fba9217e5fe1c0f1289fdbb03d1c75",
       "status": "written"
     },
     {
@@ -11435,8 +11412,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x492e6.c",
-      "sha256": "2f50c2c9a5034ffaeb01ae723e46addb6e58dab2647e41da1e8e487730315180",
-      "unconfirmed": true,
+      "sha256": "113bc1883f60298afd01aca55f47e8dde7c8a0b4afd4afc49c414856378acd97",
       "status": "written"
     },
     {
@@ -11702,8 +11678,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x49d64.c",
-      "sha256": "1f1445313171d7b1c057697a3549a392fee7a729a00e6209e9353480f44efe7c",
-      "unconfirmed": true,
+      "sha256": "479e6e54048f904e0fc94f54df76a9e5bf1b10124c280ce6fd2bfba4e5435d3e",
       "status": "written"
     },
     {
@@ -11944,8 +11919,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x4a53a.c",
-      "sha256": "b656a9a1d3e0e9d8ec5d7aeeb988ea350ef66d83a6357ed428b9f8d82f4bb913",
-      "unconfirmed": true,
+      "sha256": "4a147733fd5163bd86b3bda510f94e46994102e47df89b67e4b048deaaf6c7f1",
       "status": "written"
     },
     {
@@ -12070,7 +12044,8 @@
       "sha256": "4b63148531b06151ee8f96077472dee9b32d9d68642a4d47ce13fbc771d919f5",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0004a8c6）"
     },
     {
       "address": "0x4a8ca",
@@ -12106,9 +12081,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsTextItem,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x4a918.c",
-      "sha256": "f83bf518eeb1e48288bd8d8dda9be4f9511279ba74c62a7a5419fd55adcdb169",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b80e7a6cc546584a3c1a04d5f8dae8dfcd01d6fcb1157e12c07a748d3b320131",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004a920）"
     },
     {
       "address": "0x4a924",
@@ -12117,10 +12093,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DashTheme01::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x4a924.c",
-      "sha256": "3a9cfbddcd6586512ebf93a7b3ffe553048dae470ca71f4183685b0e7e0dd9ff",
-      "unconfirmed": true,
+      "sha256": "6ced30f514fac3f439d23dabea2a7912a94780ff67d8a357a801ee93b07c2a7c",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0004a954）"
     },
     {
       "address": "0x4a980",
@@ -12357,7 +12333,9 @@
       "qualified_name": "DashTheme01::updatePromotionAssist",
       "relative_path": "functions/0x4ac8e.c",
       "sha256": "a99e1f16a3f61064abeb771a0a3832a7956cfafe12381599546b9fe3b0ee771b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004acb2）"
     },
     {
       "address": "0x4acb4",
@@ -12366,8 +12344,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::ShowMusic",
       "relative_path": "functions/0x4acb4.c",
-      "sha256": "d1d27bd5a1c0c68a7e29ba38cad836c6461cacbb56d267bffa48e9620443471e",
-      "unconfirmed": true,
+      "sha256": "663fa12f644fb81d4b1273241da73d7738bf1bb58fadf26b8ceaf239331d99f7",
       "status": "written"
     },
     {
@@ -12377,8 +12354,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::ShowVolume",
       "relative_path": "functions/0x4acdc.c",
-      "sha256": "35c2fadf4dc01ec1c966b386c0ae155060c935c57554b576a62e12dbf69387fb",
-      "unconfirmed": true,
+      "sha256": "2cb3fb92761351077ef7a9ec5e004f83c9f7ac2450af8762d59ca56431cd1067",
       "status": "written"
     },
     {
@@ -12388,8 +12364,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::HideVolume",
       "relative_path": "functions/0x4ad54.c",
-      "sha256": "c828bf88fb3deea68bf44102f77d40a245e68c311588622ecacbca22a1030342",
-      "unconfirmed": true,
+      "sha256": "c6f5c025fb7be5e4f7af0a02a8eaff42ae3334524c9245e9b8eea91eb58586f7",
       "status": "written"
     },
     {
@@ -12419,8 +12394,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::HidePhone",
       "relative_path": "functions/0x4aec8.c",
-      "sha256": "ae639def15dfa28e6e50b4b968c818d911a40eb57b4db0e89a6bf40846f1ab69",
-      "unconfirmed": true,
+      "sha256": "675eef2fcc6141f5f590443d899ebd8d0c5eaa997e495748421fad2503cbc78d",
       "status": "written"
     },
     {
@@ -12430,8 +12404,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::HideMusic",
       "relative_path": "functions/0x4af74.c",
-      "sha256": "070ce693561acd83fc2eb64b41f0fb585014bde4038adf8cef48689c1e201d5d",
-      "unconfirmed": true,
+      "sha256": "6f94a8b8ec52aacd885454dfaf885e83772c261c598422e7aea4268e6397ff08",
       "status": "written"
     },
     {
@@ -12451,8 +12424,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::slot_debugtimer",
       "relative_path": "functions/0x4afd8.c",
-      "sha256": "0275077fe6c42696f17736ebe6415b1ae435c2f7bc97ea46a9bac8ad2ea7e4ef",
-      "unconfirmed": true,
+      "sha256": "39d0c1925ae747f9c373dd6daf82956a901cb1a619450f3d1beb529828d9c4a0",
       "status": "written"
     },
     {
@@ -12462,8 +12434,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::slot_contactTimerFunc",
       "relative_path": "functions/0x4b198.c",
-      "sha256": "ba6480dc74353a16b4b96136f80f6143d77695549a7410eeea0ccf7aa20f7fdd",
-      "unconfirmed": true,
+      "sha256": "5f7f5c0b4cb286ece85ca7f5e36143040fb201e0415eb9bdc867309ed4b396cc",
       "status": "written"
     },
     {
@@ -12473,8 +12444,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::ShowPhone",
       "relative_path": "functions/0x4b1f0.c",
-      "sha256": "94e891b8529fbd142af96bb3af5695437a4d636532165e06ac5f3c518f5d5140",
-      "unconfirmed": true,
+      "sha256": "c8aeee7ff4012ce405777a15c3a235cd4cac8bcff510dd2db883528b209836b6",
       "status": "written"
     },
     {
@@ -12707,8 +12677,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::viewShowCCSLight",
       "relative_path": "functions/0x4bd14.c",
-      "sha256": "bc9466aa542d02d907e3804ce1aff3411983aef87d4aadd490293b2085e05fbe",
-      "unconfirmed": true,
+      "sha256": "e06d9b89ea151825ffebe7e19ddc1b1820b8a3b5e31330d2aa3d801ef605f632",
       "status": "written"
     },
     {
@@ -12718,8 +12687,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::viewHideCCSLight",
       "relative_path": "functions/0x4bd4c.c",
-      "sha256": "162462a46dd269ce6260f091f63f137eb990796400ee5000bedec590f3f9a70a",
-      "unconfirmed": true,
+      "sha256": "5c8a04a63ba2f616958384af1e623f0f3a7a739689871171e88ccec3b9f8c26f",
       "status": "written"
     },
     {
@@ -12739,8 +12707,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::viewShowACCStatusLight",
       "relative_path": "functions/0x4bd94.c",
-      "sha256": "1f637bdeb03131ac1e989d8ba6d89f04d1b72e2a97105401e258d039ea82ce25",
-      "unconfirmed": true,
+      "sha256": "f77c970367db66fbc62775b0455755acf8cb7b08193935388fc195f17a1be97c",
       "status": "written"
     },
     {
@@ -12750,8 +12717,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::viewHideACCStatusLight",
       "relative_path": "functions/0x4bdcc.c",
-      "sha256": "39ee57845236a6b16bba4f1fe59c13dc033046249b1770027952da2820a73eba",
-      "unconfirmed": true,
+      "sha256": "979b88a98613962707779bc4aa0ca9e0eded356b2eb37032ca13bd1de77b6545",
       "status": "written"
     },
     {
@@ -12761,8 +12727,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::slot_updateViewGear",
       "relative_path": "functions/0x4bde8.c",
-      "sha256": "0005591670f45845b10e1b1f042464e0b6ccbd98b2e275803bd567aff1238cb8",
-      "unconfirmed": true,
+      "sha256": "e3156c878d3a6491064cc07de9aca94d55ccba3ee285b56b0d7356903b983b88",
       "status": "written"
     },
     {
@@ -12804,7 +12769,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::callProgress",
       "relative_path": "functions/0x4c3b0.c",
-      "sha256": "c6a4e6119a37bf04baa5e718d626025db455948d0bcbd13607e472f33f377455",
+      "sha256": "fe6664afe222f215bd2398a7306ef328f235222c811e8e5df77489d9b1b562c1",
       "unconfirmed": true,
       "status": "written"
     },
@@ -12815,7 +12780,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::callIdle",
       "relative_path": "functions/0x4c4ac.c",
-      "sha256": "ef3548938b949cd4ded18e09edf2ac0712fc91d9813074001a6ecb592a12f848",
+      "sha256": "8c0044b27cfe785a173354e0bf394f2b600d997601a855d6d8ad064d317a5cb0",
       "unconfirmed": true,
       "status": "written"
     },
@@ -12877,8 +12842,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::NewCCSLight",
       "relative_path": "functions/0x4c90c.c",
-      "sha256": "a9bba9496e7c8c202d029372a7ee869ea8ea74faaa2b1a448d21f9e42608c72e",
-      "unconfirmed": true,
+      "sha256": "a6f28778245046664020d185e278089a49d0e910e2b28b2f5a550a22081ccb91",
       "status": "written"
     },
     {
@@ -12888,8 +12852,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::NewSideStand",
       "relative_path": "functions/0x4ca98.c",
-      "sha256": "50a740a173046a48ca8a43ec527b327557b74c9be232ca481ae7eee6389ed6c9",
-      "unconfirmed": true,
+      "sha256": "619d7dbece02d2896bdf85294609f8c6c5ff23f1d9620f7b50c510d3d0925e66",
       "status": "written"
     },
     {
@@ -12943,7 +12906,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::slot_volumeTimeout",
       "relative_path": "functions/0x4ce10.c",
-      "sha256": "12ca69cf419f24a7a5c5b055762147f57ef94d173c26d34c6f6d7b8969387259",
+      "sha256": "866d675f9d8c256fc6e3b14b234b1aa9983b298d7d8a39c06c74f92c73db1d08",
       "unconfirmed": true,
       "status": "written"
     },
@@ -12954,8 +12917,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::slot_AddVolume",
       "relative_path": "functions/0x4ce8c.c",
-      "sha256": "9cf9d5da4a6c624cded1f718e02b292589494fa4decf753e1ba0427c308829fa",
-      "unconfirmed": true,
+      "sha256": "d1085e2e5c8fbdb03c88a98f807b2989ac878fa79309e88230b8c8fd6590c97c",
       "status": "written"
     },
     {
@@ -12965,8 +12927,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::slot_DecVolume",
       "relative_path": "functions/0x4cf68.c",
-      "sha256": "2ebdbe9b6a4fa8415f9a664dfcdba50ed751b4d0ac56336dba19eb294ee6bc53",
-      "unconfirmed": true,
+      "sha256": "d78cc1861f2063a4c6f839572b22c0bc8416bbb586a8c5897e03c1de2e2e27d0",
       "status": "written"
     },
     {
@@ -13019,8 +12980,7 @@
       "mode": "Thumb",
       "qualified_name": "BoardBottomBar::NewChargeImg",
       "relative_path": "functions/0x4d378.c",
-      "sha256": "93716f0a32ed9a486356bca34e57964c10c17d632f025f8938a9a352d4b4a996",
-      "unconfirmed": true,
+      "sha256": "dc362c6db3a7eaf0555b7c2f470806e19e5a0b59f4bac6efc52d06482306853e",
       "status": "written"
     },
     {
@@ -13030,8 +12990,7 @@
       "mode": "Thumb",
       "qualified_name": "BoardBottomBar::NewMaintenceTxt",
       "relative_path": "functions/0x4d538.c",
-      "sha256": "70337ec9c24501d0e98e88e7557f143ddadb935376fc0d054ace3ae9e953b622",
-      "unconfirmed": true,
+      "sha256": "13565b8a460833414fbe6fa3ee86c785e919638bdeb94569035782e0eeedfece",
       "status": "written"
     },
     {
@@ -13041,8 +13000,7 @@
       "mode": "Thumb",
       "qualified_name": "BoardBottomBar::NewTurtleLight",
       "relative_path": "functions/0x4d714.c",
-      "sha256": "7d57f29b1e8b00cb89d0cbba53d4d9fddb05be5bbd1715b27535556d592f6958",
-      "unconfirmed": true,
+      "sha256": "18afc0c3c06a144dc57c63f605797c6dfcc2ece93f1df6d479fec5da71bf0d45",
       "status": "written"
     },
     {
@@ -13063,8 +13021,7 @@
       "mode": "Thumb",
       "qualified_name": "BoardBottomBar::NewTireLight",
       "relative_path": "functions/0x4d818.c",
-      "sha256": "681bb172f49b5512ffe5b4f31df4273fc17f429c50df5236ad47c39c1004f1bf",
-      "unconfirmed": true,
+      "sha256": "93ea0eac1efda2e78a5c871130688ac751ee909e72d92538b8047ff5036516a8",
       "status": "written"
     },
     {
@@ -13118,8 +13075,7 @@
       "mode": "Thumb",
       "qualified_name": "BoardBottomBar::NewTempTxt",
       "relative_path": "functions/0x4db70.c",
-      "sha256": "d829447c308be2997d751f1d15122525ec70251625a92a2417b46a82805a9f8a",
-      "unconfirmed": true,
+      "sha256": "a6ddd09f64a5f612d8ce0a001730b9d1b013b5e84d2a0202fb2f7d5273dc3d95",
       "status": "written"
     },
     {
@@ -13239,8 +13195,7 @@
       "mode": "Thumb",
       "qualified_name": "BoardTopBar::NewDriveModeImg",
       "relative_path": "functions/0x4e4e8.c",
-      "sha256": "c7046be5ead7e77d640c4aaed662f0f4f31dd585474cb6e54482f8580a256ac8",
-      "unconfirmed": true,
+      "sha256": "9b5f85597476fbece065aab8b095a5708600e5ceccf04bd25387fed0249915ad",
       "status": "written"
     },
     {
@@ -13250,8 +13205,7 @@
       "mode": "Thumb",
       "qualified_name": "BoardTopBar::NewDriveModeTxt",
       "relative_path": "functions/0x4e588.c",
-      "sha256": "adc8080e8b90ec9b5f8c36e7f7fe305ad88a189f4db71dcb2c1b619860fceabb",
-      "unconfirmed": true,
+      "sha256": "b79c6b6189d447f98c041acc1d02365987e931903bd7aa1d6ec6f3d05e0a4249",
       "status": "written"
     },
     {
@@ -13261,8 +13215,7 @@
       "mode": "Thumb",
       "qualified_name": "BoardTopBar::NewBtPhoneImg",
       "relative_path": "functions/0x4e6f0.c",
-      "sha256": "23a20efae9ab6888ce2f7c334136a5f5b735c56db2bbb2060b10679f42c5996d",
-      "unconfirmed": true,
+      "sha256": "4574e2e5b4462f3896a64a3718cb0daeddfcb2b58debff57c0c3624113b33a7c",
       "status": "written"
     },
     {
@@ -13344,8 +13297,7 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01::NewBtItem",
       "relative_path": "functions/0x4eb14.c",
-      "sha256": "e9a59e75c13bc1b4eeb8a85c3023fd1a2e4558120959909eb600275d16cb7ff8",
-      "unconfirmed": true,
+      "sha256": "3a947f62f142d6734bd456e8d8f21c34644d59ee6bfb4920e39684b4342a03a0",
       "status": "written"
     },
     {
@@ -13487,8 +13439,7 @@
       "mode": "Thumb",
       "qualified_name": "BatteryItem::paint",
       "relative_path": "functions/0x4f890.c",
-      "sha256": "f450020263b892fccfdf8dd7e654dbfc0b2d4be940c3b063cbdc71436fe1ac3a",
-      "unconfirmed": true,
+      "sha256": "9bca26541a0e60ae95a2a2626959e9b62be762ea9c94a69d12316391d035858c",
       "status": "written"
     },
     {
@@ -13599,8 +13550,7 @@
       "mode": "Thumb",
       "qualified_name": "ChargeItem::paint",
       "relative_path": "functions/0x4fb60.c",
-      "sha256": "25046a22a92c5b709ef9c265ad03a9d1acf997a2f5504abbece54da13c3ee26c",
-      "unconfirmed": true,
+      "sha256": "bce9ee83420c55a08cc31ac3ca3681282dad1ef7e0e4dd498b5ad783fcbcb700",
       "status": "written"
     },
     {
@@ -13630,8 +13580,7 @@
       "mode": "Thumb",
       "qualified_name": "ChargeItem::SetInfo",
       "relative_path": "functions/0x4fc70.c",
-      "sha256": "a54c1f0c9a0330d348e92f877bf5e8707f5ca569f93637473f4d47accf668e61",
-      "unconfirmed": true,
+      "sha256": "d264e29da8fbe9a2bf02811b7f182b757fceaa87cf9d65915680ed5efd719639",
       "status": "written"
     },
     {
@@ -13681,8 +13630,7 @@
       "mode": "Thumb",
       "qualified_name": "GraphicsText::paint",
       "relative_path": "functions/0x4fec4.c",
-      "sha256": "ba42994344739404f89ee252fe1ae9b9413e64a5ae3a72df54e4377c1fd1bb34",
-      "unconfirmed": true,
+      "sha256": "7368eed57f763241862ea4cc242943d07da8ed93ef0cfc5f0fd98190a54181ba",
       "status": "written"
     },
     {
@@ -13732,8 +13680,7 @@
       "mode": "Thumb",
       "qualified_name": "GraphicsText::SetText",
       "relative_path": "functions/0x50000.c",
-      "sha256": "66834aeb083127f17d74b6c33324290a9dda744ef75786292268e92c72bc085c",
-      "unconfirmed": true,
+      "sha256": "3d09ff178bbe231abed6a4228cd13e1a95e67badf82aaa4555f92aaea67e1847",
       "status": "written"
     },
     {
@@ -14351,8 +14298,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectWidget::refreshEasyConnectView",
       "relative_path": "functions/0x51210.c",
-      "sha256": "47a16f83d0deb31a6bba60f7bc9673c8000861a468b8b0b0702aebffc565477a",
-      "unconfirmed": true,
+      "sha256": "b241ffcbf943e0681961fada6171caa65d9825145ece38e511483649d8befd28",
       "status": "written"
     },
     {
@@ -14488,8 +14434,7 @@
       "mode": "Thumb",
       "qualified_name": "ecAboutView::dialogClicked",
       "relative_path": "functions/0x51b44.c",
-      "sha256": "76615b3189c35a8fccea88521cfec5d9ef5a6bfe612607b718069a76d72fbd01",
-      "unconfirmed": true,
+      "sha256": "466b46fe57874aa9a028b877a2f62821bc4ec2f73e4bc4ade368611ae32cfc5f",
       "status": "written"
     },
     {
@@ -15270,9 +15215,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<GeneralDialog,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x52924.c",
-      "sha256": "0b710ad8b09e9d793d16c24bd93c874dcae776dd9e51b52269e87ff866e41f8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3c33450635c5cf4611cb1ac8ca9327c9f12644b3e983718bf2dbe69d30fcec1",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0005292c）"
     },
     {
       "address": "0x52930",
@@ -15281,9 +15227,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsScene,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x52930.c",
-      "sha256": "8ca7dcf73311ed8200a0b1de3f0362eda498b542ae83e5e4ebc611cc671eca3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6165c78cb26f47dca804c0deb57094a46792c43420472f7a01aa7b32e01109eb",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00052938）"
     },
     {
       "address": "0x5293c",
@@ -15292,9 +15239,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<MyQGraphicsPixmapItem,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x5293c.c",
-      "sha256": "bae1d02b8be41fc555570508bb02afc51b0d004d687ab129633b92f4962e65da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5f449af4fd51a04fdf833004fa0f0197b97e0c7734a593a539bb79f2e4f0fa0",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00052944）"
     },
     {
       "address": "0x52948",
@@ -15303,10 +15251,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BaseDialog::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x52948.c",
-      "sha256": "f2cb9cd31ecdb5d136a5f47ecb5c8ee340b88c160ed2e11479900f95b9550795",
-      "unconfirmed": true,
+      "sha256": "e58d74990ae5f1a26a42def00aa38d75317e82978ceddb431ce6f3999683693d",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00052978）"
     },
     {
       "address": "0x529a4",
@@ -15315,10 +15263,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(int,bool),QtPrivate::List<int,bool>,void>::impl",
       "relative_path": "functions/0x529a4.c",
-      "sha256": "a964f096a32071f2be350949f96d8ca06871803c09ba5ce906702d476afd5e65",
-      "unconfirmed": true,
+      "sha256": "a35ad3b9b03348254d1b2eeb604014369d4085a205a3b0f7851f9e293db82a2a",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x000529dc）"
     },
     {
       "address": "0x52a08",
@@ -15327,10 +15275,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x52a08.c",
-      "sha256": "309253278b17a72f0ddbc8ab9d9379edb4c177214ad5641106ff10fcb9b69788",
-      "unconfirmed": true,
+      "sha256": "263a290a9e88006d2d160d08ac98c21f5124de7addb2adbbad2ddc6008406462",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00052a38）"
     },
     {
       "address": "0x52a64",
@@ -15339,10 +15287,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(int,int,int,int),QtPrivate::List<int,int,int,int>,void>::impl",
       "relative_path": "functions/0x52a64.c",
-      "sha256": "c5dfb3a81bf3e925d2084c65c3728eed5f5bfa398837e188c775e0ac11951bdb",
-      "unconfirmed": true,
+      "sha256": "596be24474aa004f84e47cd84ec8a1bd3a0ae3b9fc70d7fbb468a0760fd17bda",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00052aa6）"
     },
     {
       "address": "0x52ad2",
@@ -15351,10 +15299,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(bool,bool),QtPrivate::List<bool,bool>,void>::impl",
       "relative_path": "functions/0x52ad2.c",
-      "sha256": "a9deaf1160e41f0ee612bb9ac572464e86b3b09e17975cae9c419f5c22ec9dc5",
-      "unconfirmed": true,
+      "sha256": "5d0ad99daa21c493bd7f7e0b9299904edda6bd0434658493f9138c7d1264380c",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00052b0a）"
     },
     {
       "address": "0x52b36",
@@ -15363,10 +15311,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x52b36.c",
-      "sha256": "12d2557740dd86708404d2c597d145776c6396b93b096502555b88eb9fc1b926",
-      "unconfirmed": true,
+      "sha256": "9fe18138d99ccf7e907ce0c70633f89fa56371ea4828280bca582564255afcbb",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00052b6a）"
     },
     {
       "address": "0x52b96",
@@ -15407,8 +15355,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x52bf6.c",
-      "sha256": "f81e41f6c7c4c63f2e82a7e26fd35e82a1c5b66403c22ff23f9bf773c2b2a3ab",
-      "unconfirmed": true,
+      "sha256": "7f9dfb3e98e0926a8502295c8fad500ac81953ff2895bc32282d0d792d248ccd",
       "status": "written"
     },
     {
@@ -15418,8 +15365,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::viewShowFCWWarnLight",
       "relative_path": "functions/0x52c02.c",
-      "sha256": "bafeb8be8debbff7ba2cc76c8e18e590dac2d4a0ee7cc592054206b5282e17c5",
-      "unconfirmed": true,
+      "sha256": "9dd74979d2ce2f233585e476e7b2b105055f7003e3f87fba8198e3623c55211c",
       "status": "written"
     },
     {
@@ -15429,8 +15375,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::viewHideFCWWarnLight",
       "relative_path": "functions/0x52c20.c",
-      "sha256": "7bafefb48aa8f121002c942586aa74879fb5cc13fe1c32a4531d68d93ba730f3",
-      "unconfirmed": true,
+      "sha256": "362309f2695f6c5bf06d43f7d72c5155ce0787015f477b8987fd3179495712f6",
       "status": "written"
     },
     {
@@ -15440,8 +15385,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::viewShowRCWWarnLight",
       "relative_path": "functions/0x52c3e.c",
-      "sha256": "3dd2c80eb81fccb9c932524d641a26561a9de88276819796bedfddaa3e67888b",
-      "unconfirmed": true,
+      "sha256": "217b559b51b994ba12b8ca1096d09009af5c2044ffea9b7ab8fec39efcc50b9c",
       "status": "written"
     },
     {
@@ -15451,8 +15395,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::viewHideRCWWarnLight",
       "relative_path": "functions/0x52c5c.c",
-      "sha256": "11ccd500697972317478b0a9ab00674500ce14a32df58de64e88e4d8ee0401a8",
-      "unconfirmed": true,
+      "sha256": "6b4792f7a5e8cb7e0e86e0afe22e7a1d8449b09e625cce66e51aad3eee59bd9e",
       "status": "written"
     },
     {
@@ -15462,8 +15405,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::viewShowBSDLWarnLight",
       "relative_path": "functions/0x52c7a.c",
-      "sha256": "52a070abdaf48e05ebd049b30c0954259d54114c793cb21c813385e0fcf12d0a",
-      "unconfirmed": true,
+      "sha256": "fa9cbd6ea3dfc7ec5e39ba8a4a9f4107b530603362959b33edd92b9bf53016ca",
       "status": "written"
     },
     {
@@ -15473,8 +15415,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::viewHideBSDLWarnLight",
       "relative_path": "functions/0x52c98.c",
-      "sha256": "755bb8b6770b2d6c328cbed7021502264f36b4655815586a147edd1524865a11",
-      "unconfirmed": true,
+      "sha256": "6170a1337d9cddd94d91f313940deaeae4701db472fed80478f24bd1fb0843f4",
       "status": "written"
     },
     {
@@ -15484,8 +15425,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::viewShowBSDRWarnLight",
       "relative_path": "functions/0x52cb6.c",
-      "sha256": "9a254f77316d0ea1864be218f2917723ee6287e352ca6d4a51195e00baad8e5f",
-      "unconfirmed": true,
+      "sha256": "e6f5ee1d33f627e6f5cda3f0243cd37dd997831b44a899a54e6a40b936c7b0db",
       "status": "written"
     },
     {
@@ -15495,8 +15435,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::viewHideBSDRWarnLight",
       "relative_path": "functions/0x52cd4.c",
-      "sha256": "0aae2e09f68b33955933c17a896f5c47acc9b52f1325fdd9aa2caf0301576614",
-      "unconfirmed": true,
+      "sha256": "1d862cac3685a00c57d0efed4d359554c617553500beefc1c401996b9991a5c5",
       "status": "written"
     },
     {
@@ -15536,8 +15475,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<DIALOG_INFO,true>::Construct",
       "relative_path": "functions/0x52da4.c",
-      "sha256": "e73bb4a015baa380836953608b103fab6b7968bb40bcd16bc28780351ce401a2",
-      "unconfirmed": true,
+      "sha256": "202a14f81c190b4d83cef173e7c18f47466331e4fcb160d262df266ef504fec1",
       "status": "written"
     },
     {
@@ -15547,8 +15485,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<DIALOG_INFO,true>::Create",
       "relative_path": "functions/0x52dd0.c",
-      "sha256": "30357b0e2a3d7755a312c36df9a1a96adf6f20b7ddf1ee8a19647acc19d2e1bb",
-      "unconfirmed": true,
+      "sha256": "34168f7010bc4c7e4d4947317eeab182c7895601bdff91c56e69e0caff05e7c6",
       "status": "written"
     },
     {
@@ -15578,8 +15515,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<DIALOG_INFO,true>::Destruct",
       "relative_path": "functions/0x52e58.c",
-      "sha256": "336121c2ec27fd688ce07a90be72bbef1db156f7466d7acf1e4903ea45cecf68",
-      "unconfirmed": true,
+      "sha256": "9b1e0c200321343a3614db9c45d48605919d0e362052b20e83aa0bb78e9bacda",
       "status": "written"
     },
     {
@@ -15589,8 +15525,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<DIALOG_INFO,true>::Delete",
       "relative_path": "functions/0x52e5c.c",
-      "sha256": "87fcfb7e56d81117240ad141df3b1e9de0f414d45bb6debc81e9dd2a739f20cc",
-      "unconfirmed": true,
+      "sha256": "af68875712f1f08de514a2bc21a79b31b3349a323099ca4c27bbefcbf48eabaa",
       "status": "written"
     },
     {
@@ -15600,8 +15535,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::callIdle",
       "relative_path": "functions/0x52e74.c",
-      "sha256": "ff2a3bc5e1ce9b7d4da3110a2bd5ad44e5f54356ade491f4b8937fa59859da61",
-      "unconfirmed": true,
+      "sha256": "5d4efdd8ddef8be5579ca0ab1ec298a5cd74c5a6bf1571bb673c06bf443334bd",
       "status": "written"
     },
     {
@@ -15631,8 +15565,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BaseDialog::*)(DIALOG_INFO),QtPrivate::List<DIALOG_INFO>,void>::impl",
       "relative_path": "functions/0x52f34.c",
-      "sha256": "0f80159c62a64879326d5cf856571a82da9c7b7dada63daae351acafa2e6fd0f",
-      "unconfirmed": true,
+      "sha256": "d8864b3e2299c774e7faed520962d09ec559e3eff2c8819f0ef6e40c9db156d7",
       "status": "written"
     },
     {
@@ -16047,8 +15980,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::callIncoming",
       "relative_path": "functions/0x581fc.c",
-      "sha256": "ca2fa679840a1452befb03444354ce4c110c7de198a204ffe35e325759a974ca",
-      "unconfirmed": true,
+      "sha256": "8c757559b3b61588df012d5b2acb26ec7e2c7f20e000e3faf222be039adcfed1",
       "status": "written"
     },
     {
@@ -16058,8 +15990,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::callOutgoing",
       "relative_path": "functions/0x5830c.c",
-      "sha256": "78a5b11054df5c358f787f5eb49574fe5b2de57893485b9174f1d139cc9a705a",
-      "unconfirmed": true,
+      "sha256": "785c9e558c4d77ec5b053d7c89e4494cdf39e9597a4ab77e3ddb4775c66bac61",
       "status": "written"
     },
     {
@@ -16069,8 +16000,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseDialog::callProgress",
       "relative_path": "functions/0x58424.c",
-      "sha256": "3a574d7d71edc7bbd890450bfb7da504ad18f427d1ad6abf09d72f9269f7deac",
-      "unconfirmed": true,
+      "sha256": "7eb1a5652038f9c41767c4702fb28832dd012a6e66ccfb6be46c78ef855a754b",
       "status": "written"
     },
     {
@@ -16251,9 +16181,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSOCBackground,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x5987a.c",
-      "sha256": "137f09267a5ef9ea7afacc4a2278482fc7e4f1010f2d48f44ec7fff44fae0361",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d630efd8c21e39476099bda3b8fecb5a792c219f09dfa8d2158340261c3e442a",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00059882）"
     },
     {
       "address": "0x59886",
@@ -16262,9 +16193,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSOCProgressbar,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x59886.c",
-      "sha256": "155638611acce4244ccf674a4f3037d17ec1ec06a13f168adc057301fe0c5de9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be80d981211a9d86a85f0a873c75b002253b5d9f91aa758260bc73fed1384f9d",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0005988e）"
     },
     {
       "address": "0x59892",
@@ -16273,9 +16205,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QLabel,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x59892.c",
-      "sha256": "a2f316c01ac3cd4f33a74c596a04c24adf59d6b28821b0a6c234523ed0279888",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "805e1ed93d22c6d8d685d6d9a135d2733b9d799012ca1ee72ba4e5c15b0889fd",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0005989a）"
     },
     {
       "address": "0x5989e",
@@ -16284,9 +16217,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSound,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x5989e.c",
-      "sha256": "206c5d23a2d0b64a26dce1429c829714e89d176a16ebc3624356215c69e015ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "deeef9b0bb08cd13ce164af61f65e3106023da7f7ca0e7f92f5b197455dabb02",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000598a6）"
     },
     {
       "address": "0x598aa",
@@ -16295,9 +16229,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawRadar,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x598aa.c",
-      "sha256": "7d2259a1582310e21ee3243151da554971a0177829e6451aae67ff078c727e9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6713f045feb18aedf3d343ce22ed2e9ce36260afe3152c62f4171168017593d9",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000598b2）"
     },
     {
       "address": "0x598b6",
@@ -16376,8 +16311,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideTCLight",
       "relative_path": "functions/0x5995e.c",
-      "sha256": "db19d7bb8e9b0ae705c4329f871b67719546be4aac486ab677375bc56f203191",
-      "unconfirmed": true,
+      "sha256": "50e2e5aef6c4bbedd9909751f9a6f11e8449c763200a8ed5738feb32fa56c105",
       "status": "written"
     },
     {
@@ -16397,8 +16331,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowWeatherReport",
       "relative_path": "functions/0x59978.c",
-      "sha256": "1fc5cbd9584c688caa79992a2dabb2db397023fe749ec385255b947f70cdad98",
-      "unconfirmed": true,
+      "sha256": "b34674fa8ce945e5c825699beea6015624fa79f449e18b04e53f63ac307129ae",
       "status": "written"
     },
     {
@@ -16408,8 +16341,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideWeatherReport",
       "relative_path": "functions/0x599b0.c",
-      "sha256": "db986113d51877f0213a8bd40e05e55572c9efd718c0f0c65d6dcaa429787ecc",
-      "unconfirmed": true,
+      "sha256": "e0ca3a964f561d1e538b10ac759f203801600ed1753236d7225ce0535e94535b",
       "status": "written"
     },
     {
@@ -16440,7 +16372,9 @@
       "qualified_name": "BaseTheme::slots_hideSound",
       "relative_path": "functions/0x59a00.c",
       "sha256": "bcd965d3275b316288811d9c8018251af0e95c2c750a84f4cf8485c022728593",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00059a06）"
     },
     {
       "address": "0x59a08",
@@ -16600,8 +16534,7 @@
       "mode": "Thumb",
       "qualified_name": "DrawRadar::paint",
       "relative_path": "functions/0x59d80.c",
-      "sha256": "e904fe519811eb956030687afadb88ff9be17897fb5aac3d3e249af61ea4e193",
-      "unconfirmed": true,
+      "sha256": "cb696d6c9025df4ec80286b73247ed7a58562f4ac792640052826b3e9047bbb0",
       "status": "written"
     },
     {
@@ -16671,8 +16604,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewUpdateTemperature",
       "relative_path": "functions/0x59fb0.c",
-      "sha256": "427fa31be4e7950e19338cda12be535e3f322771c7984a768be4204fdc02e64b",
-      "unconfirmed": true,
+      "sha256": "910c3808d16fd184c8d9d1be40786358a3f89e232bd0faf7e24b79db59a2fa7c",
       "status": "written"
     },
     {
@@ -16842,8 +16774,7 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<MyQGraphicsPixmapItem>::internalSwap",
       "relative_path": "functions/0x5a680.c",
-      "sha256": "e1b39c148bbedcfd4c3727ef2befe5b88579fd081199df9665ffe95d9cd85002",
-      "unconfirmed": true,
+      "sha256": "d3aea5e5b4e4f41d6595f4ab2411b306af83e661a67aca47eb9da2950d2b6a2a",
       "status": "written"
     },
     {
@@ -16853,8 +16784,7 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<QGraphicsTextItem>::internalSwap",
       "relative_path": "functions/0x5a692.c",
-      "sha256": "255a8f7a7e8c5077f8cce94733bc76639645713a653e486d45fa1fedcceff6f3",
-      "unconfirmed": true,
+      "sha256": "4e84a9e8eb93c1ba60c553d3068beda8f772cac3c56465726c7dc2e8a828e446",
       "status": "written"
     },
     {
@@ -16895,8 +16825,7 @@
       "mode": "Thumb",
       "qualified_name": "DrawSOCProgressbar::paint",
       "relative_path": "functions/0x5a998.c",
-      "sha256": "a1b8ec58e322660a98e8ded129dd0e4cd5479ce0aad47fc643dec908823d1ed1",
-      "unconfirmed": true,
+      "sha256": "5a140ee1e35c2e31bb0b365d2802e33dfa89e86c0003a120c1e0d84dc7aff56e",
       "status": "written"
     },
     {
@@ -16937,8 +16866,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowTCCloseLight",
       "relative_path": "functions/0x5aab4.c",
-      "sha256": "8bbcf3e51adaf63c1ff564fd90000ed738bb369c0a504462631162c3139b6b07",
-      "unconfirmed": true,
+      "sha256": "ef39eb495242b72e9c49057a071c398e210b2397e11742d6d396ee0ce579ea8d",
       "status": "written"
     },
     {
@@ -16948,8 +16876,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowTCFlaultLight",
       "relative_path": "functions/0x5ab0c.c",
-      "sha256": "91563d2c0abd1fc8604a58718c70e9e1c06f2f3df02e765f7cfbcffe37f2bc8f",
-      "unconfirmed": true,
+      "sha256": "ba947838be2eb1d6ddf092f1d548cab06b882337800a15bf487b831d6d4237a5",
       "status": "written"
     },
     {
@@ -16959,8 +16886,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowTCOpenLight",
       "relative_path": "functions/0x5ab64.c",
-      "sha256": "651f651f2bfa3336142d4296353d84a88af6f1ae2fac359c117e107123407d29",
-      "unconfirmed": true,
+      "sha256": "4fda78b2f060a5077ab6614159d61895b48e20d6fd1c2afde8b90458f5bba94d",
       "status": "written"
     },
     {
@@ -17080,8 +17006,7 @@
       "mode": "Thumb",
       "qualified_name": "DrawSound::paint",
       "relative_path": "functions/0x5b2a4.c",
-      "sha256": "7ef051be0f8039360a7fc9f880be49262272e01da24d071526ea0afba57839c0",
-      "unconfirmed": true,
+      "sha256": "04da49c69358ccbfad763f3474db5216511bd4872d0551a89a9288d7dc302b6d",
       "status": "written"
     },
     {
@@ -17221,8 +17146,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowSideStandLight",
       "relative_path": "functions/0x5ca94.c",
-      "sha256": "6ab8e24925e8d401ef8531c8efcf9a987686e58540ddd8a7c23d3d35931331eb",
-      "unconfirmed": true,
+      "sha256": "a1191ba0595e4ee431d18612704e2fa9185163fcff5951ca0312cfab5c317278",
       "status": "written"
     },
     {
@@ -17232,8 +17156,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideSideStandLight",
       "relative_path": "functions/0x5cba4.c",
-      "sha256": "0e14799e0ab3d5ed7565b10cb009092a217c25b5db73f61c0b3ff3f3f384ccd2",
-      "unconfirmed": true,
+      "sha256": "8f1d8289b485bc9a0bf6f5bebdb3a10a905dec9013ef81a7a46bbcfc799aaab1",
       "status": "written"
     },
     {
@@ -17243,8 +17166,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowABSCloseLight",
       "relative_path": "functions/0x5ccb4.c",
-      "sha256": "a7a444c7080fa483d44636015810c2f2c4f158bb785383bc230e6017549d2cd4",
-      "unconfirmed": true,
+      "sha256": "86494e4624f9d6899a0076ca809e2c125ca36f0579f6435914a0840ee8c23e24",
       "status": "written"
     },
     {
@@ -17254,8 +17176,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideABSCloseLight",
       "relative_path": "functions/0x5cf60.c",
-      "sha256": "c9a246d5eb43f103b98027b466ea2c82e4963333b364f526235f34b178201d35",
-      "unconfirmed": true,
+      "sha256": "62eac2bbc0bce615cf0f6037fcf641320ba30c8a7a66d51fcd3e79741025ad8a",
       "status": "written"
     },
     {
@@ -17285,8 +17206,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowLimitPowerLight",
       "relative_path": "functions/0x5d350.c",
-      "sha256": "b99900d7f3dbbd4389b40ec693f1abf5c698f7d0260152c6959338edf84bf84e",
-      "unconfirmed": true,
+      "sha256": "68d1c740f4f7933d514b4e4fc7d06caf4ff0a6128f3de7112e819a2b1c86b349",
       "status": "written"
     },
     {
@@ -17296,8 +17216,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideLimitPowerLight",
       "relative_path": "functions/0x5d45c.c",
-      "sha256": "d5469bbfaf5081104af096207c45213585cdbbd1c590fbdb24803847a87d3f57",
-      "unconfirmed": true,
+      "sha256": "e72057aa939a40cb42ae551842b42493ee15a962b584e66254f4818bd2c60508",
       "status": "written"
     },
     {
@@ -17307,8 +17226,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowReadyLight",
       "relative_path": "functions/0x5d568.c",
-      "sha256": "43d82d6b1feccde5ca7269489e7eb3f9b0d2716e06ab6282c0bfa9e5f90c1d78",
-      "unconfirmed": true,
+      "sha256": "6ed83e01d1a187e053873ca65c3f762865d66adf89519afcf968c941649ac08e",
       "status": "written"
     },
     {
@@ -17318,8 +17236,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideReadyLight",
       "relative_path": "functions/0x5d678.c",
-      "sha256": "b2b012f4d133a6dcfddcd62c266fed88472465f087b3b87d559b00fdcadd63fa",
-      "unconfirmed": true,
+      "sha256": "0c0435c34b5a6631d9549cf8b3e7ff95f5322f4217fdb4d159ff78b13b560187",
       "status": "written"
     },
     {
@@ -17329,8 +17246,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowTurnLeftLight",
       "relative_path": "functions/0x5d788.c",
-      "sha256": "38347a2aed6e45ffe3454df9b821c5c9371ae8fb053a2970bcf9cc5a83332880",
-      "unconfirmed": true,
+      "sha256": "15098132aa6bbb036751505971458dc1e56618ccc146f21b0bcf22b2fd5e14d9",
       "status": "written"
     },
     {
@@ -17340,8 +17256,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideTurnLeftLight",
       "relative_path": "functions/0x5d894.c",
-      "sha256": "97560ed623e5e52db0d42b11978317ef70e6b0c6fb5229bfaf0faa1773e1c695",
-      "unconfirmed": true,
+      "sha256": "a0e79adced5bdbe730cfefa17d1735dabebd1504f36889c0777ebe9dda4c8e98",
       "status": "written"
     },
     {
@@ -17351,8 +17266,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowTurnRightLight",
       "relative_path": "functions/0x5d9a0.c",
-      "sha256": "fc928248672597d4d0e85657084fdcde247720a8e02a3469e46c12695d319c71",
-      "unconfirmed": true,
+      "sha256": "829d3f93cb3c2bf494b0e7af92055d59c02eb515e5796828335d95abf5d368a8",
       "status": "written"
     },
     {
@@ -17362,8 +17276,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideTurnRightLight",
       "relative_path": "functions/0x5daac.c",
-      "sha256": "c156857b66e088e7f028f311c210c08009baf69aeac927fc3f48cc35036a7211",
-      "unconfirmed": true,
+      "sha256": "32dd9406969e5deb3e67dde822f21918d9fd5420a29df114d0eadd0efcb5bf98",
       "status": "written"
     },
     {
@@ -17373,8 +17286,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowDiatanceLight",
       "relative_path": "functions/0x5dbb8.c",
-      "sha256": "6d25717b024c5143184c139a90bd66bb8bffe203d12380644b4cb93446a2374d",
-      "unconfirmed": true,
+      "sha256": "6ddc4eb80f5e92784090eb32e18ec76368a417140aec83de69a6895bd04133fe",
       "status": "written"
     },
     {
@@ -17384,8 +17296,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideDiatanceLight",
       "relative_path": "functions/0x5dd20.c",
-      "sha256": "c59495a5799fef897079f74c663f17557cd5a34b1d83f3a43f2ab344fa6cf75e",
-      "unconfirmed": true,
+      "sha256": "2fe0f35737837de3c301419069ab9cda274f9409f1360a88575a327698a246dc",
       "status": "written"
     },
     {
@@ -17395,8 +17306,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowAutoLightLight",
       "relative_path": "functions/0x5decc.c",
-      "sha256": "9f7a0ee0704257ba58b49aeae63e335ef5f8d2e925e0e887aaa33da71f90e3f4",
-      "unconfirmed": true,
+      "sha256": "b5284eb8da7adc32d825cb5e9885c9921678c8e0f6353ecdddd963076d683c2b",
       "status": "written"
     },
     {
@@ -17406,8 +17316,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideAutoLightLight",
       "relative_path": "functions/0x5e040.c",
-      "sha256": "f8266523263ac68d162f9379ed0c30b1fe67861b11a27636cee2b1f2eaa82d6b",
-      "unconfirmed": true,
+      "sha256": "fd1537aa9cdc1936ef4583ddde97cfa256f96ee30b42892577369049c248c85d",
       "status": "written"
     },
     {
@@ -17417,8 +17326,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowBigLightLight",
       "relative_path": "functions/0x5e1b8.c",
-      "sha256": "d920b3e1f1b4d47e535e5dee1d62f0c388f413fa09a9cbd9d56859d6b314a025",
-      "unconfirmed": true,
+      "sha256": "9a77d9c85d536d8dda512f2e24fb510cddcc9a4df6411acaff1b4fd87379e93e",
       "status": "written"
     },
     {
@@ -17428,8 +17336,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideBigLightLight",
       "relative_path": "functions/0x5e338.c",
-      "sha256": "b7ec69f36cad1f041508be30243b22bfe530a1d4055c97c48c17cc1f3b707b6c",
-      "unconfirmed": true,
+      "sha256": "65d0bb16df4bb99edc08830c873b8064e392d571e80e79b16aa6a61f5e9586e4",
       "status": "written"
     },
     {
@@ -17439,8 +17346,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowABSFaultLight",
       "relative_path": "functions/0x5e46c.c",
-      "sha256": "6355dde36895422d3461a74a31ad056850d69eb7e00a2cf935bc6a49310ecc9c",
-      "unconfirmed": true,
+      "sha256": "81a3ba01a99579ad91e844cef6ada1265b7c49af770794be449e3fee5fae3755",
       "status": "written"
     },
     {
@@ -17450,8 +17356,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideABSFaultLight",
       "relative_path": "functions/0x5e5c8.c",
-      "sha256": "230bf4657f67d790329580189f7bf1dc316e41c1e6cc6334879134ff157968db",
-      "unconfirmed": true,
+      "sha256": "acf09b05a3da4e5fc798d03486bcedcfbf3fa82e6b9922b7ae27655f80a9eae8",
       "status": "written"
     },
     {
@@ -17483,8 +17388,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::changeUintToKm",
       "relative_path": "functions/0x5e988.c",
-      "sha256": "a0385139489a4fd3d00263d48fa45fc57678e18c3e316aab9333f97033ed1f21",
-      "unconfirmed": true,
+      "sha256": "05348af39e381b479e35adab54b84bd30e6cb2fc4f6cbde930cae92d3f19759d",
       "status": "written"
     },
     {
@@ -17494,8 +17398,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::changeUintToMile",
       "relative_path": "functions/0x5eac4.c",
-      "sha256": "f9d742dd8768df3a9e45f7ec7ada8aa74c90daaa994ced8a1ea3caf7ee4336e4",
-      "unconfirmed": true,
+      "sha256": "5f9d26eac672b381efb9a0983e0c25852202538ebd07dcd63bc4ec78b753a2d9",
       "status": "written"
     },
     {
@@ -17505,8 +17408,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowGeneralFaultLight",
       "relative_path": "functions/0x5ec00.c",
-      "sha256": "002cf958f01cf1596fdd1271773308fcd126278ce434750cb995e0be98e301a8",
-      "unconfirmed": true,
+      "sha256": "f379499999df4970af076c5528f16241c67e45619425bc9b04e0d7f9b9e2a480",
       "status": "written"
     },
     {
@@ -17516,8 +17418,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideGeneralFaultLight",
       "relative_path": "functions/0x5ed1c.c",
-      "sha256": "85a9484d419f53d5a4f5fbfd8d97918b7bdde1fa76016b79d13bef063fb7845f",
-      "unconfirmed": true,
+      "sha256": "e8871aab9c2b9aae062b92d6c3d5362b098c382e235ba3c0c68d149dfa457dbc",
       "status": "written"
     },
     {
@@ -17593,8 +17494,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowWifiConnect",
       "relative_path": "functions/0x5f438.c",
-      "sha256": "12e426fbe6c1ddb6021dffc0ad94409573b5544e1b0b7d8ac4e488de6f4b1afd",
-      "unconfirmed": true,
+      "sha256": "0ae2fe18bf75fb406d183a419ac0b2cbee6da641cede60746b7338bda70d06e0",
       "status": "written"
     },
     {
@@ -17604,8 +17504,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideWifiConnect",
       "relative_path": "functions/0x5f544.c",
-      "sha256": "f903f8d140cbae12e878f26e2a7e3d9762ff613c16800c00d438b5e62560ba98",
-      "unconfirmed": true,
+      "sha256": "072f4a449e77f868a70ef33c63576f75cb16422b64ffcfe3725eee37160430ad",
       "status": "written"
     },
     {
@@ -17625,8 +17524,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowCCSLight",
       "relative_path": "functions/0x5f850.c",
-      "sha256": "215e2e61edc3fedc3c0b2234c76bab4e033de5bdcb9356d45a603946b60bd26c",
-      "unconfirmed": true,
+      "sha256": "3d508163ab38e58e5038fa39449549e6d328fbd55dfbc8476bfe11b0a121bb78",
       "status": "written"
     },
     {
@@ -17636,8 +17534,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideCCSLight",
       "relative_path": "functions/0x5f9b4.c",
-      "sha256": "ca0e46090c0b2b652480f9f198f175636c06b2368045088568f87b7fac24bf3e",
-      "unconfirmed": true,
+      "sha256": "29695994f736d332d29e1f429dc1550e4c8ae71eb114a45029253f747e25b7b7",
       "status": "written"
     },
     {
@@ -17657,8 +17554,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowDrivingMode",
       "relative_path": "functions/0x5fc80.c",
-      "sha256": "6ebd61ce6a2a89d13efd49dbf73b1f0b291ec663d883757e23cb6ce9d4950a5c",
-      "unconfirmed": true,
+      "sha256": "510327ba8106369a6e4202a001893f2231ea970e05a575856ab3e9a61f2c8e31",
       "status": "written"
     },
     {
@@ -17668,8 +17564,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideDrivingMode",
       "relative_path": "functions/0x5fd78.c",
-      "sha256": "e8e1b334846c3ba7b5676e22e29299df865415be2511b954f567a58ca08f2e0b",
-      "unconfirmed": true,
+      "sha256": "542bc0a18ae5fa8ae813f78bcfeaf682e801cc81c9bd276536bd53c2365383a3",
       "status": "written"
     },
     {
@@ -17712,8 +17607,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowLockDialog",
       "relative_path": "functions/0x60290.c",
-      "sha256": "8004418728002e39ba2e6dcfd72a8cfb26da9fe418f0e13b56caaae3aa2f67bb",
-      "unconfirmed": true,
+      "sha256": "5f69e587755a83f94ad52f04f2174d8fc7715d1eeffdc92d1b0a255eb1b5e79f",
       "status": "written"
     },
     {
@@ -17723,8 +17617,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideLockDialog",
       "relative_path": "functions/0x60c84.c",
-      "sha256": "aa7f0598df1a88269eb3a1f306274fd7c3c45cf6496b28cb627a61635c7b2231",
-      "unconfirmed": true,
+      "sha256": "1174542816337fb8933cbbfff4186726831a9fb470888d6853e73d8c8fd6a88c",
       "status": "written"
     },
     {
@@ -17744,8 +17637,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowAutoPoweroff",
       "relative_path": "functions/0x60eec.c",
-      "sha256": "43fc58b44481f326f2320569538db84fec571284b84c2a18e3f6bccb916ce9d3",
-      "unconfirmed": true,
+      "sha256": "f15f4d96cdd88d00de38527ef3356a9be38d584e48072d5eb7800bf6556e1445",
       "status": "written"
     },
     {
@@ -17755,8 +17647,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideAutoPowerOff",
       "relative_path": "functions/0x610b4.c",
-      "sha256": "c6d9858585d6b141c8e3b665930edb45b3d4b0ca64856d3dde8751131ce61e8f",
-      "unconfirmed": true,
+      "sha256": "3fafae492b6434d08073990c98080c2bd6a62528f651f39c353172bbd1fe468f",
       "status": "written"
     },
     {
@@ -17864,8 +17755,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowACCStatusLight",
       "relative_path": "functions/0x61cdc.c",
-      "sha256": "e5922150219a58da34590855c93053433df8fd3b2717013daa5bdd4cf0198c14",
-      "unconfirmed": true,
+      "sha256": "da7b1c5cf71f1c30c48ddcf9e3513912f2b7c2e3bcff75c8415d65a5aabe26f2",
       "status": "written"
     },
     {
@@ -17875,8 +17765,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideACCStatusLight",
       "relative_path": "functions/0x61df4.c",
-      "sha256": "856f76a903125322c5d1bef31f7e4dd1b38a9b447432cdfa236687c7a2651605",
-      "unconfirmed": true,
+      "sha256": "837f0c035ab96082d860b7f6ec706f33a2deae12aea05e39921a4133d3d5ce51",
       "status": "written"
     },
     {
@@ -17928,8 +17817,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowTireLight",
       "relative_path": "functions/0x62450.c",
-      "sha256": "960316a63262ca27af4ca13eda45ce51b57f0e76af249ec75a901c9fcd7a1d1e",
-      "unconfirmed": true,
+      "sha256": "252250cb21065d4fd560ea34c03f734ba154165b36509316163773e7fe0a7127",
       "status": "written"
     },
     {
@@ -17939,8 +17827,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideTireLight",
       "relative_path": "functions/0x62570.c",
-      "sha256": "bf89b7a30df9932aa91321d17dbd663d31a8991bf2b7c5cbb544bce66e20d235",
-      "unconfirmed": true,
+      "sha256": "d5882b343896edba6502b9691d0fde7ac92e5fe29779a20e4b4d371e272d6b62",
       "status": "written"
     },
     {
@@ -17950,8 +17837,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowLockLight",
       "relative_path": "functions/0x62690.c",
-      "sha256": "3d6291a03413fd701f2c5b030ccbcda7fea5869ec4d46bdd3bb5ed892a9b7af1",
-      "unconfirmed": true,
+      "sha256": "add608b880fa1d33d08a0d3ab8bd7b10ce915a796fda6e2937472f705b8978df",
       "status": "written"
     },
     {
@@ -17961,8 +17847,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideLockLight",
       "relative_path": "functions/0x627a0.c",
-      "sha256": "09b945b8ebbfe2460fcec204d22fd73591126411ed27bdd9b06bc9cb58d8e59e",
-      "unconfirmed": true,
+      "sha256": "b3e63d526c731a895d31b6bde70606b21ad4223bcde2ff2114f48d6ba88becba",
       "status": "written"
     },
     {
@@ -17992,8 +17877,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewShowACCFollowCarDest",
       "relative_path": "functions/0x62ab0.c",
-      "sha256": "a45958284d0f37ef5a86bfe58babe5dcef27fed81d8391616c4f4e08f3d95b90",
-      "unconfirmed": true,
+      "sha256": "c76b7e312dc0e9527391c4024a52bbf8975e789c95af48087b00b5afca7804e9",
       "status": "written"
     },
     {
@@ -18003,8 +17887,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::viewHideACCFollowCarDest",
       "relative_path": "functions/0x62bc0.c",
-      "sha256": "9c55c1ce8c6760536a7463509466c1caaa6cdba5eac5bbe1545bd89a46582fde",
-      "unconfirmed": true,
+      "sha256": "556099a33d72751aab15fdb6e0b8c6c69d143d277533a6648db98ba42e1e5ef8",
       "status": "written"
     },
     {
@@ -18116,8 +17999,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct",
       "relative_path": "functions/0x6350a.c",
-      "sha256": "e4bf1906206199f79dc71772a2047cfe89df9adfda7d1259dea30bb573ee76a6",
-      "unconfirmed": true,
+      "sha256": "53a1164cd41c567c40273d29a696e93b8b2d33748b403504b804939cf98875ff",
       "status": "written"
     },
     {
@@ -18137,8 +18019,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<unsigned_char,true>::Construct",
       "relative_path": "functions/0x6354c.c",
-      "sha256": "46765475383c4101fd41e677dbb4c987b8a7e7a338fc39e4a246dc8e93c27eea",
-      "unconfirmed": true,
+      "sha256": "0076de246bf9e9cb4267b526c9e3ecdde19ff66b3146e580d11487b0c2587cc1",
       "status": "written"
     },
     {
@@ -18158,8 +18039,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt2,true>::Construct",
       "relative_path": "functions/0x63556.c",
-      "sha256": "b74178d4a1796a50c4b03ad2285b63aab1206404d0010ac1a1bcaa675a04c0d7",
-      "unconfirmed": true,
+      "sha256": "ae3584410f1e85a6c25489ba9e269799e82543eada4bf02cdfe2bba37b8842ce",
       "status": "written"
     },
     {
@@ -18179,8 +18059,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt1,true>::Construct",
       "relative_path": "functions/0x63570.c",
-      "sha256": "548df5c6b0f9903329ae033d95c52dbf9bd083be39fce91124ebc6fee40ce7f6",
-      "unconfirmed": true,
+      "sha256": "9b6e6dbe042e235cf4dab31689d0c40c3422586bf0708bed3699edf89945b876",
       "status": "written"
     },
     {
@@ -18200,8 +18079,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStr_IndLight,true>::Construct",
       "relative_path": "functions/0x63586.c",
-      "sha256": "9d960347739c5fe5e435f10f858f00cfe7a285899db65df4357d09e580f47645",
-      "unconfirmed": true,
+      "sha256": "348b638abea4cf2248a9f734eb3d71ebcb2aed81ca446eb89fa5be5ffbc17d03",
       "status": "written"
     },
     {
@@ -18221,8 +18099,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt3,true>::Construct",
       "relative_path": "functions/0x635a0.c",
-      "sha256": "3887a0685a22f933baa794d83bdb0b4bd8e53454e390427b858f54d4b4384aa1",
-      "unconfirmed": true,
+      "sha256": "3d923f6de8043e372eacfeb5796484c8ab14c06de0cd1c409cbdd8ddcb4a1efd",
       "status": "written"
     },
     {
@@ -18336,8 +18213,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<unsigned_char,true>::Create",
       "relative_path": "functions/0x63722.c",
-      "sha256": "46681092d530bb41a5a6716082e419445f66adc5dd07c61d9401bd77bb76f0ad",
-      "unconfirmed": true,
+      "sha256": "da579ccb5e5cd5833e0e8859db1ee86bac2b847650143c2ac612e99e11058d16",
       "status": "written"
     },
     {
@@ -18347,8 +18223,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt2,true>::Create",
       "relative_path": "functions/0x6373c.c",
-      "sha256": "6924023665e1cf99b8cf17be1357addf5507e973a12c5c1241eed00003440f1c",
-      "unconfirmed": true,
+      "sha256": "33d10928f36dffb2aa344796c506b20aab6ec82d7f3f585f617c56aa23b0df56",
       "status": "written"
     },
     {
@@ -18358,8 +18233,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt1,true>::Create",
       "relative_path": "functions/0x6376c.c",
-      "sha256": "345540287e98f6f86fa9c72116216b781d0b987b1d4252ea28786c5f26ba2329",
-      "unconfirmed": true,
+      "sha256": "f5a3a999091d87b619d88737cd90517fe4f56f5fe476722a4829bebae9456f1c",
       "status": "written"
     },
     {
@@ -18369,8 +18243,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStr_IndLight,true>::Create",
       "relative_path": "functions/0x6379e.c",
-      "sha256": "5baab17bbee078ab2e792823b0001513c02c47be02687e6951d45832920ca568",
-      "unconfirmed": true,
+      "sha256": "8b73850063e13cfa6805fd162c83c38525aa19cedc60a42162eb9aa2c60b95b4",
       "status": "written"
     },
     {
@@ -18380,8 +18253,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt3,true>::Create",
       "relative_path": "functions/0x637ce.c",
-      "sha256": "b1a364eb0f22e3ffed6ab74ba908262bc5ee89dd1f1a2119af2d90816926ce17",
-      "unconfirmed": true,
+      "sha256": "7598f7ea4322506af9c77777857c64aecc33ce26874551741cbf3e2f1ebcbaaa",
       "status": "written"
     },
     {
@@ -18411,8 +18283,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete",
       "relative_path": "functions/0x6382a.c",
-      "sha256": "e1dea58a10f080c1f297392469a30bfe8ac61824668f8b905bb3f7ee11e511dc",
-      "unconfirmed": true,
+      "sha256": "bd8925869d137afa77e261d359c09c301f18ae04f4cb11a4e6d9ae9cd2087be0",
       "status": "written"
     },
     {
@@ -18444,8 +18315,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<unsigned_char,true>::Delete",
       "relative_path": "functions/0x63846.c",
-      "sha256": "650bc65a69899637ab5c39636a8da44f04a0dfea84113b50b9fbceb4a896d822",
-      "unconfirmed": true,
+      "sha256": "44d137e613bcc19d57d8015959144376b1c87a99150efc21e1c17e5fcfad408c",
       "status": "written"
     },
     {
@@ -18455,8 +18325,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt2,true>::Delete",
       "relative_path": "functions/0x6384e.c",
-      "sha256": "c5c34517bc7fcb3e821b32a1ac29d2663db883a55a01b6f342f62d215e8258a6",
-      "unconfirmed": true,
+      "sha256": "c25b716ed818c8585233ce52e1bd1379eb6033df85e83ce6d29a995ab25749f5",
       "status": "written"
     },
     {
@@ -18466,8 +18335,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt1,true>::Delete",
       "relative_path": "functions/0x63856.c",
-      "sha256": "1be049c974f3319178fd674fdd484544551d9854725fe753f31a7e40d16f296a",
-      "unconfirmed": true,
+      "sha256": "f33bf4900d7454e59f54ebebbbfcbfb435d35c9ef89e9c61a8c8d40c4119d0d8",
       "status": "written"
     },
     {
@@ -18477,8 +18345,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStr_IndLight,true>::Delete",
       "relative_path": "functions/0x6385e.c",
-      "sha256": "dffd031105e6e54cd36a97622fdb136f051e6138b46d6c6e7427ec135b2e5872",
-      "unconfirmed": true,
+      "sha256": "d3a288404e7c1b4e0627c5c53edb7fbfca8d66165c1a597c0c56a854950672aa",
       "status": "written"
     },
     {
@@ -18488,8 +18355,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt3,true>::Delete",
       "relative_path": "functions/0x63866.c",
-      "sha256": "f67eee7d04510506b1cbcb315022a3a967a8f79a18f8b36ad46da2f3ee5fee13",
-      "unconfirmed": true,
+      "sha256": "d890e56f8aafcda2825b53186c664f84a7fc67ec7816811edd279d669c063a93",
       "status": "written"
     },
     {
@@ -18519,10 +18385,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BaseWidget::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x6389e.c",
-      "sha256": "fa8eb1363bad74ac809634e19b8b9d6efa3d15fc909d00399d5dd0e1094eef84",
-      "unconfirmed": true,
+      "sha256": "12351346cbc394ba25b8dd8174c4c42ca1a5409a832489146e57d6f6030dfd44",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x000638ce）"
     },
     {
       "address": "0x638fa",
@@ -18531,10 +18397,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BaseWidget::*)(bool),QtPrivate::List<bool>,void>::impl",
       "relative_path": "functions/0x638fa.c",
-      "sha256": "1c4c19fb4809d4cae67a40a39a9b9a5cecd24314b2e3930ebfb4f64804b77345",
-      "unconfirmed": true,
+      "sha256": "10c1e46beae0e7d45abdd39c5c5ef17643542e1760b9a36fd804a20e05112f3a",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0006392e）"
     },
     {
       "address": "0x6395a",
@@ -18623,8 +18489,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create",
       "relative_path": "functions/0x639c4.c",
-      "sha256": "9c8a2fff51501c6512e026e10226a56b696e13eb5a7e6c828d521c3fa2efef6b",
-      "unconfirmed": true,
+      "sha256": "a1546e5e464b6960751dd7f28bf70670f145bf2ff44e19758f321473017ff2b5",
       "status": "written"
     },
     {
@@ -18666,9 +18531,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::ABS_close_show",
       "relative_path": "functions/0x63a80.c",
-      "sha256": "f1dc5c9f3e0113db022da54ba286f716a81b697c0ef5274677d97efb43672f13",
+      "sha256": "b02ad35e4f63b794ccb5cef97d39aaeb98b0a3cdb6e078951b6b57dc8f46abb8",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00063aae）"
     },
     {
       "address": "0x63ab0",
@@ -18680,7 +18547,8 @@
       "sha256": "41235de8de00e173b0d28e690c15d023d96911f980aa3d85d04450a5236c827c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00063b22）"
     },
     {
       "address": "0x63c7c",
@@ -18720,8 +18588,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::cfmotoRideShow",
       "relative_path": "functions/0x63f58.c",
-      "sha256": "9dc34a9529ac97c144577c10190bcc99127a50f04d9d2d381b2b240d382ea278",
-      "unconfirmed": true,
+      "sha256": "703b082cbbdda1206105c504c980fec6103eca836b49ce7b66b567938d092d80",
       "status": "written"
     },
     {
@@ -18741,8 +18608,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::appWidgetHide",
       "relative_path": "functions/0x63f64.c",
-      "sha256": "db79ce08982db5c296ad366b08e99206cb98172c758881a635d21c4a62c8d255",
-      "unconfirmed": true,
+      "sha256": "976ed897af412c91a7cbc6269cbf0a267b12cffef55bcc845f0eae4ba073e1ee",
       "status": "written"
     },
     {
@@ -18752,8 +18618,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::button_click_fn",
       "relative_path": "functions/0x63f7c.c",
-      "sha256": "ae2eb6a89d1f3a3e4a8aa3b35c7574d8eb4a6f53b35d9619ece93a710293a0e7",
-      "unconfirmed": true,
+      "sha256": "0ff82e26a3ffb8d39b42b38fa0660734466b8d441dabaa23ddf542113fa2f1fc",
       "status": "written"
     },
     {
@@ -18784,7 +18649,9 @@
       "qualified_name": "BaseWidget::app_phone_level",
       "relative_path": "functions/0x63fd4.c",
       "sha256": "58516f5bfb78f9cdb2137bb170ea471bdc5a3052cd7421e5c825b5af48707da5",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00063fdc）"
     },
     {
       "address": "0x63fde",
@@ -18804,7 +18671,9 @@
       "qualified_name": "BaseWidget::appCallidle",
       "relative_path": "functions/0x63fe0.c",
       "sha256": "98fc5b2017820224a2d4e11dcba8fda0e7b9605a342377c52f8649180f9c04ae",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00063fe8）"
     },
     {
       "address": "0x63fea",
@@ -18814,7 +18683,9 @@
       "qualified_name": "BaseWidget::app_helmet_1_level",
       "relative_path": "functions/0x63fea.c",
       "sha256": "3a887f5d01cfcc83406720871c7b812415717e126aacb946ac00c542ba641fd9",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00063ff2）"
     },
     {
       "address": "0x63ff4",
@@ -18826,7 +18697,8 @@
       "sha256": "0f2364988fec7b6b20ebecac50ded281172f0398141f24bac77a71e33d3ac45b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00064004）"
     },
     {
       "address": "0x64006",
@@ -18836,7 +18708,9 @@
       "qualified_name": "BaseWidget::app_helmet_2_level",
       "relative_path": "functions/0x64006.c",
       "sha256": "a880c2aa6094369e99776a38ea78baf6aa53740fc8bf12cd4b42f02f33bb8731",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0006400e）"
     },
     {
       "address": "0x64010",
@@ -18848,7 +18722,8 @@
       "sha256": "fa202fb14a9899a0f7d7f2a60bbf64e017a7d8afddf9d6b37510aadd693ff652",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00064020）"
     },
     {
       "address": "0x64022",
@@ -18869,7 +18744,9 @@
       "relative_path": "functions/0x6402e.c",
       "sha256": "9f9b8c7b616dd3ba1ad840bf0faf20d64f7e87a14374390e78be2fffe035bbae",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0006404a）"
     },
     {
       "address": "0x6404c",
@@ -18881,7 +18758,8 @@
       "sha256": "6ddc4c0a5279dd1d6843c06849f120f939747afa4644a15506aca8c8f2660cb6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00064070）"
     },
     {
       "address": "0x64086",
@@ -18891,7 +18769,9 @@
       "qualified_name": "BaseWidget::update_rpm_data",
       "relative_path": "functions/0x64086.c",
       "sha256": "d315ac90461ed1623eed00b326af400b6889568d0547be8063905424c3c7f738",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000640fa、0x000640e4）"
     },
     {
       "address": "0x64100",
@@ -18922,7 +18802,9 @@
       "relative_path": "functions/0x641c0.c",
       "sha256": "2a280c2c33f3d2f0fb820f8c84dbe827970c540a9190e665f37694c78890c9bb",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00064230）"
     },
     {
       "address": "0x6424c",
@@ -18944,7 +18826,8 @@
       "sha256": "579c68498426f982adf501a85580d73a407bb84e63a004b482cff1f46b93bb7d",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x000642dc）"
     },
     {
       "address": "0x642de",
@@ -18956,7 +18839,8 @@
       "sha256": "022c2ba6cb38bdad04495318c28d77c14b9c876be34b131eea1072e5ac63ca03",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x000642ee）"
     },
     {
       "address": "0x642f0",
@@ -18966,7 +18850,9 @@
       "qualified_name": "BaseWidget::update_OFF_ROAD_show",
       "relative_path": "functions/0x642f0.c",
       "sha256": "1003b4710d950f132315ea94be98a71c8121f3ac5a0da679825c7b0a24e2845f",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0006433c）"
     },
     {
       "address": "0x64340",
@@ -18976,7 +18862,9 @@
       "qualified_name": "BaseWidget::update_fuel",
       "relative_path": "functions/0x64340.c",
       "sha256": "5b1bb2bf83f1074fcdf098234c241be7090432d18c29b4589c3a6d08649da4e2",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00064376）"
     },
     {
       "address": "0x64382",
@@ -19005,8 +18893,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_keyUpLong",
       "relative_path": "functions/0x64386.c",
-      "sha256": "839cc38a479457a8e248e0102f3b7c35a7c2a626c2ddef775c42b3196c024189",
-      "unconfirmed": true,
+      "sha256": "fb63d8f425add689dfc2d9cb1b10a4aea9772f2ab407f8115f927a9ee63b9153",
       "status": "written"
     },
     {
@@ -19016,8 +18903,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_keyDownLong",
       "relative_path": "functions/0x643b8.c",
-      "sha256": "9d885d02ce014125cbeee66c61cf79dfb93ecefeec2b1d5f6331831c805bc7d2",
-      "unconfirmed": true,
+      "sha256": "6eab9c057d4e148c69d339c51ed47ef74fea693b0b6cf009efd51de40bb45a3c",
       "status": "written"
     },
     {
@@ -19038,7 +18924,9 @@
       "qualified_name": "BaseWidget::slots_auto_light",
       "relative_path": "functions/0x643ee.c",
       "sha256": "e5f754139d3ba2a251550bdb5a8db46f0e4eec900d94f9068a5f1b3448ccea84",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000643f6）"
     },
     {
       "address": "0x643f8",
@@ -19077,8 +18965,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Destruct",
       "relative_path": "functions/0x6446c.c",
-      "sha256": "b72e4b450f967485f1ca7867330edc6d688f0f00f1f9e08deb008a700a6debd5",
-      "unconfirmed": true,
+      "sha256": "c8e5bf7b23cc60818e094b8a1ac09f5fe5d23497bbcc5fb6bf94bd22ef7732e5",
       "status": "written"
     },
     {
@@ -19088,8 +18975,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Delete",
       "relative_path": "functions/0x64470.c",
-      "sha256": "68199b530a9d45cb445482a74f58c0675cd8616d8ea574f0d825b78f9394ed4b",
-      "unconfirmed": true,
+      "sha256": "a2f9f37ec5066e5db742bcda5a275092365e153d1867cc84b674bdadb2e72158",
       "status": "written"
     },
     {
@@ -19284,8 +19170,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BaseWidget::*)(_BTAddr,QString,QString),QtPrivate::List<_BTAddr,QString,QString>,void>::impl",
       "relative_path": "functions/0x655fa.c",
-      "sha256": "e98be6f29a1dead026b960d5eca4a88078ec67adacc44a2364eda09a6f20fb83",
-      "unconfirmed": true,
+      "sha256": "38954162b417409c709735a7d1de386f56fe91d48879bfc3d9f997f1f727ce32",
       "status": "written"
     },
     {
@@ -19316,8 +19201,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id",
       "relative_path": "functions/0x65748.c",
-      "sha256": "f6e689e2cc4c5fb10a3c32db11eb94bf9e424aaa0ab4be3ecde7fd2d4066d405",
-      "unconfirmed": true,
+      "sha256": "48bcf8fb4243d3e2848a768860a1aafd5271728a5801236eb321e651c958832e",
       "status": "written"
     },
     {
@@ -19507,8 +19391,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Destruct",
       "relative_path": "functions/0x665c2.c",
-      "sha256": "ddadf87bc6e94d8d2c0184462f27858c238f1ae5d94d8e0eebb13936721af67b",
-      "unconfirmed": true,
+      "sha256": "a7fabeed357afb1359a37261278c13198d2d12868866d268e7296dbbc481cc1c",
       "status": "written"
     },
     {
@@ -19518,8 +19401,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Delete",
       "relative_path": "functions/0x665c6.c",
-      "sha256": "a0f0e6a72fd1262e6a2aaa58e8edac901623622745110a4b7d5089bd450f7737",
-      "unconfirmed": true,
+      "sha256": "d2b39569bf87f18ca7eb6305d2fd2a067bc1e399dd6c9f3e21e25d828a6a98a4",
       "status": "written"
     },
     {
@@ -19549,8 +19431,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BaseWidget::*)(QList<BtPhoneHistoryRecord>),QtPrivate::List<QList<BtPhoneHistoryRecord>>,void>::impl",
       "relative_path": "functions/0x66688.c",
-      "sha256": "a23c5668d282ec4c5d7633ff4838b0e6ae2cfe7cde56611c02e76b0198375dff",
-      "unconfirmed": true,
+      "sha256": "a96406bd05f6555ced303cd34d07768c1835891355629f36c977636f209e2899",
       "status": "written"
     },
     {
@@ -19599,8 +19480,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x6688c.c",
-      "sha256": "35cfaca2c0ef6e53a6a1fba71c208e8e2acf233c14881f14cc818b8a65de0db4",
-      "unconfirmed": true,
+      "sha256": "bbac6b94ef069c6c01bbfefeff9fcb5b179f3be6f83cc8897f437fb035254f59",
       "status": "written"
     },
     {
@@ -19640,8 +19520,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x66a5c.c",
-      "sha256": "0758e904ff42e99dbbb9744cfea3a8d9f043d3f9d0220866e337f2416e636dfc",
-      "unconfirmed": true,
+      "sha256": "ce5b8ba1ed79138192d613e4d73a1fcbe3cc8b33a383c57e8bd765fdfa4b44fa",
       "status": "written"
     },
     {
@@ -19742,8 +19621,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Construct",
       "relative_path": "functions/0x66f8e.c",
-      "sha256": "58edd7e1254d14f86a7cb7a77ca1a7413a0f5d00e18c677aa4ad59ddd274ba8e",
-      "unconfirmed": true,
+      "sha256": "a1a2e102ebd36ff3017e4836f10823494b803e944d02d6b2b991b1b9189f48cc",
       "status": "written"
     },
     {
@@ -19753,8 +19631,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Create",
       "relative_path": "functions/0x66fa4.c",
-      "sha256": "db26c8226b5a36a4ce77e0fca34b4e3dbb1c55002e6697993f33f74eee663ad6",
-      "unconfirmed": true,
+      "sha256": "743f507753384cecae9cd9a969579e9412b41e19a1ca23e28d9c0bc92d46dc93",
       "status": "written"
     },
     {
@@ -19804,8 +19681,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Construct",
       "relative_path": "functions/0x670ea.c",
-      "sha256": "78b345572efe9f7c779db639f6b17f0495124383e57abcd10aa0fb5e683f875b",
-      "unconfirmed": true,
+      "sha256": "4132f910135f68eb621cbcf11ffd26285a98c23dc0980ce31f8bd443f654d51f",
       "status": "written"
     },
     {
@@ -19815,8 +19691,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Create",
       "relative_path": "functions/0x67100.c",
-      "sha256": "04efdd9533cc269fbd37b887b3edeffe30a32df8b3866b5f08e829d0dff7192d",
-      "unconfirmed": true,
+      "sha256": "20cbd85cdbad3a7191dea7ef7328258187e4ab1fe08f43fb4c58fc610be3cf0f",
       "status": "written"
     },
     {
@@ -19917,8 +19792,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_init_ate",
       "relative_path": "functions/0x68d20.c",
-      "sha256": "cb8f625aa2c525497f4a64e99c74d4a166e1e19fffd0cdf65b3b7c70cdc49072",
-      "unconfirmed": true,
+      "sha256": "3e5f81601fc0dca60f54b5021777196a5faba52f4e360853bc5575c6d20ad140",
       "status": "written"
     },
     {
@@ -19928,8 +19802,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_key_up",
       "relative_path": "functions/0x690b0.c",
-      "sha256": "d29876739dd9c44bc686ce367f3cf465ce4f0b30234a01e28d543e523e36c042",
-      "unconfirmed": true,
+      "sha256": "b36d5dd9621009c72370e1e2ab6dea14fe4713f431bcb2b9514f4bce1ef6fa24",
       "status": "written"
     },
     {
@@ -19939,8 +19812,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_key_down",
       "relative_path": "functions/0x691dc.c",
-      "sha256": "ce735c39e1aae41c646370ca83cc296e8d09a4add6d63e350798a88ac29ccfd4",
-      "unconfirmed": true,
+      "sha256": "755b83b6ced43467c5b7f2664f9f3864bd1bb97c707a8fce19df8f23de94d9e2",
       "status": "written"
     },
     {
@@ -19950,7 +19822,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_key_right",
       "relative_path": "functions/0x69308.c",
-      "sha256": "84ae9a1107c02ac4750e23694cdf555680a50ad309dc0f18ff7c81d0602ea3fd",
+      "sha256": "7431c00e9a4960e0a7141bb04ff753afba529fc277a51252a8661185f411972b",
       "unconfirmed": true,
       "status": "written"
     },
@@ -19961,7 +19833,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_key_left",
       "relative_path": "functions/0x69414.c",
-      "sha256": "4bceadcbc996e36dffd58972e4530431fad498ae97c8a3cfb671407f7f961b2a",
+      "sha256": "2d214d51c009c57b63688ca53e4dae9cf3f90b41400e0360290d36c9e3567ad5",
       "unconfirmed": true,
       "status": "written"
     },
@@ -19983,8 +19855,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_key_ota",
       "relative_path": "functions/0x69610.c",
-      "sha256": "ad72b7f89837bd9b124f8313aa76c06094bb79abf5f2bc34dd09b10e7308eab6",
-      "unconfirmed": true,
+      "sha256": "c86dc3826bfbdf89d25a1cc3e872491b7ee0b8617213d7b164bf2a8afb2dfb7c",
       "status": "written"
     },
     {
@@ -19994,8 +19865,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_key_960",
       "relative_path": "functions/0x69808.c",
-      "sha256": "3bc7295b297823a1827ff422d2d709fdebec1ab2d6ed222ed9608b4c8a612a47",
-      "unconfirmed": true,
+      "sha256": "224e574ee430bea019f76cfa0f1578196f3f0f5fbef26a446e3fb82e51287d92",
       "status": "written"
     },
     {
@@ -20005,8 +19875,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_close_OTA960",
       "relative_path": "functions/0x69b60.c",
-      "sha256": "21c60a92ff3d1d0bb1f0b5ba84492639ee6ef4457b82aacba275c522a29264df",
-      "unconfirmed": true,
+      "sha256": "80312c0abc54d408a2baaee8b40e02d8bc5b97eb84a488d38bc0053df40f0f22",
       "status": "written"
     },
     {
@@ -20027,7 +19896,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_keyUpLong10s",
       "relative_path": "functions/0x69d70.c",
-      "sha256": "4580109e77abfd27b5c95c1c9b0e26e037b625d55453758f1bf1c8067eaa85a3",
+      "sha256": "8b663b1c0341207ef56902faa185da4ffd8304156583fb5426ea459cbb45ee24",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20038,7 +19907,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_keyDoLong10s",
       "relative_path": "functions/0x69e70.c",
-      "sha256": "1182f20020663f0e6479d3bf58d94efa29e6751eb01f255cf501b9fdc4f2cfd9",
+      "sha256": "aa848441f826616ac72d7f59be3a121d5b98af388eec5c3ab7870fce083105da",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20049,7 +19918,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_keyEnLong10s",
       "relative_path": "functions/0x69f70.c",
-      "sha256": "c8d822d3a8c9ef233992181ccea3a4c4fc0aafa2e3aa5932fa32cc0a1aa8c83f",
+      "sha256": "908c66b3c86996d0eda48deb67425c04967b90aa5bd3ea5d445fbb13f84b74c3",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20060,7 +19929,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_keyReLong10s",
       "relative_path": "functions/0x6a07c.c",
-      "sha256": "21032de0cbf498e67f868f0feccd6ae0e310b26f4ba201f126b92db82a90ee97",
+      "sha256": "85d16c38ea548a802631333ed8347a89f4da00a0bf3d963cd22dc576ee1c1fa0",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20071,7 +19940,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_keyFnLong10s",
       "relative_path": "functions/0x6a17c.c",
-      "sha256": "f221b6185d9f5f96a10694224d48f261957d1eddfe20b787680698ba460c0ab8",
+      "sha256": "a04189231e64f19ebe993bead71199b40631e20abc7f8d97693654533f7d4ace",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20092,7 +19961,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::pre_button_click",
       "relative_path": "functions/0x6a640.c",
-      "sha256": "6eab79c79b6ac4a64da48ced422925d5818c986ec4e85b7452045e2c33d7bca1",
+      "sha256": "bcd84032515b7b966c59973200789fa6fa4db8270294c0061af3008278840185",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20157,7 +20026,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_keyEnLong",
       "relative_path": "functions/0x6afd0.c",
-      "sha256": "3fcea3fe5eea8bb9864c952aafd46d451f9879e8f5667f55d582da11b61f3add",
+      "sha256": "de9d3622650b03aebb9d734be01363513ed069a41514f4a83a0e705c3efb2cf6",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20179,7 +20048,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_keyReLong",
       "relative_path": "functions/0x6b23c.c",
-      "sha256": "9fc66b43713861c76949519039da9fd0d463c9a90904ca7e109ae90f3a50b0f7",
+      "sha256": "d08eb964279f144c6f445d492c37bfcd3c310579578087aa34414c126424ee77",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20201,7 +20070,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_keyUpLong",
       "relative_path": "functions/0x6b4a4.c",
-      "sha256": "4aa9ad4886d94300e489179fc0224c098a433fe8777d59417847cbb00e1c3ea6",
+      "sha256": "8a93ff14511bad7219015d35e08acdf6f6866084b462f1d858f8fabc62902164",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20223,7 +20092,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_keyDoLong",
       "relative_path": "functions/0x6b6d0.c",
-      "sha256": "c32584062c7950a37fbd2d7f6f0366ec93874b0d9eb4e74289d83904c707affe",
+      "sha256": "e81c4da1e29cce5b63c8df31aaa29d128ab25ef9e7edefc4c55cf549a6eed80e",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20266,8 +20135,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::refreshTireState",
       "relative_path": "functions/0x6bccc.c",
-      "sha256": "bf2386e050d86c8228abd1bee3d122bfc49fc275b2620e96ac96c3293aa51d3b",
-      "unconfirmed": true,
+      "sha256": "c9cb18aee78bb4e730443cd1c3e6f2f4a1e6144fa3b843d74dc8758b70c202c2",
       "status": "written"
     },
     {
@@ -20495,8 +20363,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::appWidgetShow",
       "relative_path": "functions/0x6e52c.c",
-      "sha256": "06381b85900d286752af7df576408112932d87216b5578b0dbc183b42cdd6299",
-      "unconfirmed": true,
+      "sha256": "5bf86e2d0426f245dcb386bdc8c674b98733fed00182424d508c4e848ecba576",
       "status": "written"
     },
     {
@@ -20977,7 +20844,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_mos_fault",
       "relative_path": "functions/0x72760.c",
-      "sha256": "72ba19ce30e942ae41f3337c6ed8d991b04a16b81f833c7b7d21fb968af700ed",
+      "sha256": "f9fe308a0b877b0166e85ec616e2d741aaebc817542679c5636983b48ea8b558",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20988,7 +20855,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_driver",
       "relative_path": "functions/0x72766.c",
-      "sha256": "d35dee520ec5f5c9ac4fbe45c73efb6087bb20af87d8fa6b833cb173619626b8",
+      "sha256": "c92f8d0615100f48f32096aa41662b01aab4edd0035887034a381e9fd54a8c3e",
       "unconfirmed": true,
       "status": "written"
     },
@@ -20999,7 +20866,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_over_temperature",
       "relative_path": "functions/0x7276c.c",
-      "sha256": "4a6b42bbbd72143364c5c327da6abc4cfaf8b48b8bf413960e128921c171cfd5",
+      "sha256": "241a7f030b1c7590395931f2d3d420fb003b8e1dc8926f4fba374aa8a8f8c9d4",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21010,7 +20877,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_over_voltage",
       "relative_path": "functions/0x72772.c",
-      "sha256": "95e68aa8efafd11062fb1b18c29a47392f0632ae54f6e5bc0073e73beb54ae16",
+      "sha256": "f27f663822d44230b40178c9b2dae413e89a095328ed944549deb71b8e701eeb",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21021,7 +20888,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_under_voltage",
       "relative_path": "functions/0x72778.c",
-      "sha256": "b9356380d7f4b1402148d8000f0519fec5b38f74dfcf4205990854ca7ba33c17",
+      "sha256": "feb3324380242ec147e853ca7b4841c8a81772436701bd04f5ffe638c4ca4334",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21032,7 +20899,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_phase_loss",
       "relative_path": "functions/0x7277e.c",
-      "sha256": "773dd9b6fdda81e31b06cca824c72b2445153f61c6809cb0725fefcad6c9a67b",
+      "sha256": "e5ba7f98676ba35a09d2b690ad6686b2779d127940afcf63d5e753cf75c48630",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21043,7 +20910,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_position_sensor",
       "relative_path": "functions/0x72784.c",
-      "sha256": "50c43cbad7b28e7886dae1c88e130a66bfaa5a0f5d0ae720de5c4f51e00a0ff4",
+      "sha256": "284a602c1f02a70fe2030ddc9957ff6e9bba06e67eb9ae2900fa3ed84837bc5a",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21054,7 +20921,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_stalling",
       "relative_path": "functions/0x7278a.c",
-      "sha256": "d2852d8be14b645379873ce70f966877d8a93c8ba025fb0ca76150626b529293",
+      "sha256": "07efb2d2febad645135ac6023a9a999231c9083aad81295996dcedd80e641e8e",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21065,7 +20932,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_motor_over_temperature",
       "relative_path": "functions/0x72790.c",
-      "sha256": "7f26daadde44b40c66f352a3116c6dd223981bf1a93a64203fbb701d39fa5700",
+      "sha256": "790f6ea6156b644d24c903c7ebcc26cdc24beb0b2acd85c8663d6f6fab0480f9",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21076,7 +20943,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_turn_around",
       "relative_path": "functions/0x72796.c",
-      "sha256": "e289df525b657b7b1ead2857bec7417bf29fdeedf36a3eef0280f7eaffc87e8d",
+      "sha256": "bbbd0f82d9ca67cdae7cab39e83b836507eae2862cb405f107130dec07559d9d",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21087,7 +20954,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_motor_self_study",
       "relative_path": "functions/0x7279c.c",
-      "sha256": "57e1bedfc6cae0f44710205fb23d506a7da496e3b02149571f40fc8b8ad6e79d",
+      "sha256": "b1c2a6e7120266843de758630f3cc6ad7f22b7d0ddc824f3f4d3ef439bc550c4",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21098,7 +20965,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_controller_overcurrent",
       "relative_path": "functions/0x727a2.c",
-      "sha256": "b05c132e29a156242a759a55630d9a8d9100d5278a33d6edbc2dd4bbc2f3d68d",
+      "sha256": "9e02897eb27a914eec3d4b1ffbb7162c79e5bcec722142d6cc968d45690c9fab",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21109,7 +20976,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_motor_over_speed",
       "relative_path": "functions/0x727a8.c",
-      "sha256": "3c1cea7be3a01b05e81deb97cf8be1580ac4b37bfb36f7b09cf52332ed05129f",
+      "sha256": "9ee981383e8f37631af5dac399bae5fc4b2f1f54c653876eb7d7951720358314",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21120,7 +20987,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_poweron_selftest",
       "relative_path": "functions/0x727ae.c",
-      "sha256": "30dc2774e9d7fda36738739f1eb34d7211196877482148cc1ae7fe68d2332560",
+      "sha256": "724725220a775bd8e7f6d1fa3c50764b27dda002d3eee353022781110eaea664",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21131,7 +20998,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_over_temperature_warn",
       "relative_path": "functions/0x727b4.c",
-      "sha256": "8b5eddc41f8e1d2278f611fe6c5248eae35a20728b32eba3ff73e8f919878cc4",
+      "sha256": "56c20df1c5e4283ad419820e94c8698457c93d6853eb4db4bbdec62ec9ec7798",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21142,7 +21009,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_motor_over_temperature_warn",
       "relative_path": "functions/0x727ba.c",
-      "sha256": "4d264c5a59244cdfe44ba441e996b1213775fb8d3a693dd38c98cbfebc85112d",
+      "sha256": "424e74b22d0c9a33c08f7233f15c8a428638e811c1aba8dab871f44558f06316",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21153,7 +21020,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_mcu_mcu_under_voltage_warn",
       "relative_path": "functions/0x727c0.c",
-      "sha256": "cd6338901325250ca7c8ebab30e42d322eab200563425b28e92f09c77c2efb1f",
+      "sha256": "4e1f1dbc345f86b220839a9ed49fe7462a7e8c7af6717e25004068be13682c56",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21296,7 +21163,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_wifi_timeout",
       "relative_path": "functions/0x73a30.c",
-      "sha256": "7836303fa6ddca8bfdb99e4402ac29b47479dbee5a02f7eb9fad29dca62d44d2",
+      "sha256": "abf9ac38e41431ecd4c1b161d0394abc6705299c57b417f2acdd372f91c13ad3",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21351,8 +21218,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lock_error",
       "relative_path": "functions/0x7413c.c",
-      "sha256": "637a99608511e1cb68d71303dc009d7362f2980d015adccb19530e4a292aa8bd",
-      "unconfirmed": true,
+      "sha256": "9bce39c16c1869a13380053cc9f906e1a2476c776ccf2b220e6332f47cd926f9",
       "status": "written"
     },
     {
@@ -21362,8 +21228,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lock_turn_handle",
       "relative_path": "functions/0x742ac.c",
-      "sha256": "67d8abd605665eb26b12fec5b338abd000a6f6ecd92cb24d74f70dc35a88fa80",
-      "unconfirmed": true,
+      "sha256": "1b515be867bcb8132783359363e19062b95f9201ce517418e0965db97ad9105c",
       "status": "written"
     },
     {
@@ -21373,8 +21238,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lock_power_on",
       "relative_path": "functions/0x7441c.c",
-      "sha256": "d04772b6c729fff086f1225bab067a9ffb9a07d86b7bcac8701063abc6a38795",
-      "unconfirmed": true,
+      "sha256": "710f8cb0210703c94ff715ce12dbd8c5efbf8e5d111b58c7c2138b205df76dc7",
       "status": "written"
     },
     {
@@ -21395,7 +21259,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lock_timeout",
       "relative_path": "functions/0x74700.c",
-      "sha256": "c8b248ce48ff78f578c961b6b5accfa824471f9ade02e48fdf4f53013ceb9b7c",
+      "sha256": "3a93ed2e8bbcc1768abd15b0c182b19b97c0ab77ac080b6e43000a996d1f1e2b",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21439,7 +21303,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::ateScreenColor",
       "relative_path": "functions/0x74d5c.c",
-      "sha256": "2806d5ac2b952bb43e2ee6fbcc792c91c9335e9ca5656d1652115b0f86990f2b",
+      "sha256": "520f56f6a88a83b44bd1ed8d6adc7b98a2f57dab774e682b2266427a29deadab",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21450,8 +21314,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::ate_logic_test",
       "relative_path": "functions/0x74e94.c",
-      "sha256": "fc249ed852bba0a0724c690936f48e395ad19d7e30d66c329f8bb5445dec2c7a",
-      "unconfirmed": true,
+      "sha256": "bfcbf0235e730b28d3cf069b337fe7ed46a1799da453e787b53511d8cae90232",
       "status": "written"
     },
     {
@@ -21718,8 +21581,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::bleDeviceIsLearn",
       "relative_path": "functions/0x77498.c",
-      "sha256": "31d232cbc1c5b776ffbf3eca2755f85518088fb19df0db423b9db546ef6f2220",
-      "unconfirmed": true,
+      "sha256": "72926e90ca13bfd3629f49da180a4b25eef405f2f0ab55b029a4e9a780cf06bb",
       "status": "written"
     },
     {
@@ -21781,8 +21643,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_theme_chage",
       "relative_path": "functions/0x79158.c",
-      "sha256": "1c293ccdfd097fe47a0e06194d44f093c0108d0802700b5365c6f8e24a684856",
-      "unconfirmed": true,
+      "sha256": "d67af9e3f484a0ef40c23dda7106cb6c1a54c94c149f10adf3ffd5f6f18b02b1",
       "status": "written"
     },
     {
@@ -21792,8 +21653,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_button_clicked_back",
       "relative_path": "functions/0x792b8.c",
-      "sha256": "bcd928ea6cb4b55de88971f0c6eb7683823efd4c2bec6f941150b1bb75cfc07b",
-      "unconfirmed": true,
+      "sha256": "1c3355bd94ebc610384fdf471fb9ab09d85448c474b436c73525a0c336003b56",
       "status": "written"
     },
     {
@@ -21846,7 +21706,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::keyReleaseEvent",
       "relative_path": "functions/0x7a1d8.c",
-      "sha256": "0b58351640a9d3af47545c89a2d4df430d9f8b5ed6ecd0d5856103a1cec8f232",
+      "sha256": "2c35995649b3fe9d00bd2910ebabe92c5772772c78536339ee6c0e72d3bb3981",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21867,7 +21727,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slot_delayCheckisLearn",
       "relative_path": "functions/0x7a6bc.c",
-      "sha256": "974353f9180f759b30f668804638de426a395963a9aa43d294b20bfd265492e6",
+      "sha256": "d53c3eb99552be45193c52ce2aba613e8b9cf54a9893f2cd8654c02d1e57a146",
       "unconfirmed": true,
       "status": "written"
     },
@@ -21888,10 +21748,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(FnClickDialog::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl",
       "relative_path": "functions/0x7a8c0.c",
-      "sha256": "31a68fe2e4527fe098f343cb96a67f7b142f80a7d65968982852ba0206059d0f",
-      "unconfirmed": true,
+      "sha256": "07961cfd4bf433d1571d7e333608dfe8fab78f485d9b4c1951218873274cef2f",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0007a900）"
     },
     {
       "address": "0x7a92c",
@@ -21950,8 +21810,7 @@
       "mode": "Thumb",
       "qualified_name": "FnClickDialog::handlebarHide",
       "relative_path": "functions/0x7a99e.c",
-      "sha256": "d7f201d3455069a59ad03e584a8077710b74994505b866871796d7c4b1e8f151",
-      "unconfirmed": true,
+      "sha256": "b719e221e747b77f271577a69abeb9e047a1ef5b556c947a463eed535a6d7b9e",
       "status": "written"
     },
     {
@@ -21961,8 +21820,7 @@
       "mode": "Thumb",
       "qualified_name": "FnClickDialog::updataVolumeHide",
       "relative_path": "functions/0x7a9bc.c",
-      "sha256": "6a41603cbd660acb71eb161d5bf7f77d0308c524e73a8fd2946035537bf84c5f",
-      "unconfirmed": true,
+      "sha256": "567e7e93b3c55e8dccdc3d167a1c13ae296c5c65e5ac0cf443bc58a712404f8f",
       "status": "written"
     },
     {
@@ -21972,8 +21830,7 @@
       "mode": "Thumb",
       "qualified_name": "FnClickDialog::autoLightHide",
       "relative_path": "functions/0x7a9d2.c",
-      "sha256": "a2d76256d6e7fcc4e0b73a0e5b2ee89cb465b36c6168a8c6a96704cf1e421aa7",
-      "unconfirmed": true,
+      "sha256": "11cd45eac1e78cc68b110d572b86bc111e8c41c77b54112b3f53bcb819ba4c65",
       "status": "written"
     },
     {
@@ -21994,8 +21851,7 @@
       "mode": "Thumb",
       "qualified_name": "FnClickDialog::changeLanguage",
       "relative_path": "functions/0x7aa58.c",
-      "sha256": "7727793168604d1353fa03e40c06b705198cb98ed279f3f062b54fb742301342",
-      "unconfirmed": true,
+      "sha256": "56e00c3225e3d9cd48c2182f41ff3256505b072c3b4143ca6cd037362c8371f9",
       "status": "written"
     },
     {
@@ -22119,8 +21975,7 @@
       "mode": "Thumb",
       "qualified_name": "FnClickDialog::fn_close_timer",
       "relative_path": "functions/0x7b6ac.c",
-      "sha256": "1fbe113e87a7926e79a10a3bbc8d7f35bc7499f093010ef6a06424d4d5a3a711",
-      "unconfirmed": true,
+      "sha256": "d6375752f6799eb03c77d8f52a7d430aee8ccc6f1d4ee70c02d3714d2a717d8a",
       "status": "written"
     },
     {
@@ -22130,8 +21985,7 @@
       "mode": "Thumb",
       "qualified_name": "FnClickDialog::changeHandlebar",
       "relative_path": "functions/0x7b72c.c",
-      "sha256": "334137fda6af33a4ca3720c03c23214e08bae091e0e7f4851445ed50131485a6",
-      "unconfirmed": true,
+      "sha256": "493db448089d1dce785e183e7f72d255161cacefcf35e433b5f4243d12da4221",
       "status": "written"
     },
     {
@@ -22256,8 +22110,7 @@
       "mode": "Thumb",
       "qualified_name": "CFmoto_Ride::CFmoto_Ride_show",
       "relative_path": "functions/0x7bcfc.c",
-      "sha256": "713b7f07c1500ebdc9913f4161718bacfeb27379065a1b666a25b79d53db91c3",
-      "unconfirmed": true,
+      "sha256": "0db42e65e00cc7c8948ca291944480209c102e70ece788d7fc6b0861bb7474ff",
       "status": "written"
     },
     {
@@ -22267,8 +22120,7 @@
       "mode": "Thumb",
       "qualified_name": "CFmoto_Ride::CFmoto_Ride_hide",
       "relative_path": "functions/0x7bd3e.c",
-      "sha256": "9574bae6f97b5f42c9e2ff32927cabdb35b66212903c607bf40fbfd181df7e63",
-      "unconfirmed": true,
+      "sha256": "0979c9eee82476f9fe86369f0fa2253141a837a391348a5064eca48114734fc2",
       "status": "written"
     },
     {
@@ -22278,8 +22130,7 @@
       "mode": "Thumb",
       "qualified_name": "CFmoto_Ride::Get_CFmoto_Ride",
       "relative_path": "functions/0x7bd76.c",
-      "sha256": "2c79cb0c6804cd9ee44d94e99dc8283488690f0538cc7e4d8b0522eaa44876df",
-      "unconfirmed": true,
+      "sha256": "d63d0b54926642eebfbd0457c20c9b355d657fb8e0f9b79fde96075b900e17ae",
       "status": "written"
     },
     {
@@ -24974,10 +24825,11 @@
       "mode": "Thumb",
       "qualified_name": "DashTheme01DoubleClickDelegate::slot_oneClick",
       "relative_path": "functions/0x80a34.c",
-      "sha256": "6db353b00739b22b84ea94f8e9f4bb9c55e87caaf942fb038f384d5284e13fce",
+      "sha256": "ee92cf82c065fdab9962f5b515b3bb57bdbdb3d31910e196407e7a7ae2d62772",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00080a60）"
     },
     {
       "address": "0x80a70",
@@ -25037,10 +24889,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DashTheme01DoubleClickDelegate::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x80b90.c",
-      "sha256": "682b2ba78920c7171035ec02728e042032a36e83fb3481f6b16f3001d958ed80",
-      "unconfirmed": true,
+      "sha256": "9e877da9c92bcafea985b8126f3e807ca0d8f2a7d34aa7622a2cfea0caddf196",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00080bc0）"
     },
     {
       "address": "0x80bee",
@@ -25598,7 +25450,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x81640.c",
-      "sha256": "bd5c95cfc5bccb4cad940d3e1df83294d9afdadc76b224c8bfd532c3e4bfdd6e",
+      "sha256": "785f645380944fac65b825a976ac9215f225b80156adddd50f5236f49e72d0f4",
       "status": "written"
     },
     {
@@ -25967,8 +25819,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x81e0c.c",
-      "sha256": "4b4feb49556aa1ada4165ae3f309b97c085b266d1a1e37b136a06f5cf774e337",
-      "unconfirmed": true,
+      "sha256": "6b6a5079aa4aa533cbdb99b30199c81187bc313f4c62ca1936701569e9f16b0a",
       "status": "written"
     },
     {
@@ -26100,8 +25951,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<MyQGraphicsPixmapItem>,true>::Construct",
       "relative_path": "functions/0x8203e.c",
-      "sha256": "8435d588cff81a03fd2460b2adab4125c59fa9657d12de9b9d30497469d4b9dc",
-      "unconfirmed": true,
+      "sha256": "79055e43895c5db8635dfdb8ea21ebaa2e9e9911c08822e1831fd56a46835c03",
       "status": "written"
     },
     {
@@ -26111,8 +25961,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<MyQGraphicsPixmapItem>,true>::Create",
       "relative_path": "functions/0x8205e.c",
-      "sha256": "d7097873c2423cc6273ac9e7a59ab53c89d804b7bc43c87be57375f41e919856",
-      "unconfirmed": true,
+      "sha256": "94549f2a3ff0771e172c4cd23b1d6b093ab16b56a4d795af16f1bfa696fef91a",
       "status": "written"
     },
     {
@@ -26122,8 +25971,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<QGraphicsScene>,true>::Construct",
       "relative_path": "functions/0x8208c.c",
-      "sha256": "af42d20d768ef7e0cfd7e49503cf1185548d52720b0c1f97f2a5993a456efe3a",
-      "unconfirmed": true,
+      "sha256": "e4c0b61dd2b8bbd3d02e66b79bbd62965e888d64b6035e48f6394828306e6885",
       "status": "written"
     },
     {
@@ -26133,8 +25981,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<QGraphicsScene>,true>::Create",
       "relative_path": "functions/0x820ac.c",
-      "sha256": "30b2a0ff3e585efab8cefb371641e2b7156829be6a8af520c7a5298b7a5857d8",
-      "unconfirmed": true,
+      "sha256": "0194a1f276891639c99822560ef26459c1c71c4fda38b32ab81232c46fa306a1",
       "status": "written"
     },
     {
@@ -26144,8 +25991,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::SharedPointerMetaTypeIdHelper<QSharedPointer<MyQGraphicsPixmapItem>,true>::qt_metatype_id",
       "relative_path": "functions/0x820dc.c",
-      "sha256": "12295c5425360970df2f12c46914da3cdb9cf243593a29bb2e874046c63e65c7",
-      "unconfirmed": true,
+      "sha256": "2fac34766b97165a9c7089d4c5bfc68318fa7369e567934ea3b49b59af351db7",
       "status": "written"
     },
     {
@@ -26165,8 +26011,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::SharedPointerMetaTypeIdHelper<QSharedPointer<QGraphicsScene>,true>::qt_metatype_id",
       "relative_path": "functions/0x82230.c",
-      "sha256": "84acf75b5508047c987414635326118f5ba85699a059941f2c9330c9077c12f6",
-      "unconfirmed": true,
+      "sha256": "45281f0c69af5766148eadf84d3bfb70b367eead5f9ef98067dd52c3c6dcbcd7",
       "status": "written"
     },
     {
@@ -26196,8 +26041,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<MyQGraphicsPixmapItem>,true>::Delete",
       "relative_path": "functions/0x823a8.c",
-      "sha256": "2bf881d848f6792cf0b92d0f5d3695da37a53f43a73def31d609eb27a26ec8a3",
-      "unconfirmed": true,
+      "sha256": "41d95896cd69bb858f33fc1810708f2c79cd740957e84b42864dc522700ce677",
       "status": "written"
     },
     {
@@ -26207,8 +26051,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<MyQGraphicsPixmapItem>,true>::Destruct",
       "relative_path": "functions/0x823be.c",
-      "sha256": "85dee1e22c120336490585efc96fd82929ed2474d2d35699e816a2f0e6ed4e38",
-      "unconfirmed": true,
+      "sha256": "8e584b59579d559e342b76948ea5a383b384a39a3bb6d277ee2438f01eac767c",
       "status": "written"
     },
     {
@@ -26218,8 +26061,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<QGraphicsScene>,true>::Delete",
       "relative_path": "functions/0x823ca.c",
-      "sha256": "95032c68e5bf7c186265eb169c8664f06944dca95261d1d55a8bdb919ee774d7",
-      "unconfirmed": true,
+      "sha256": "8fed93e2baed525c58126bbd58aa06ad4231bc0b1454aa5c01fb450a92d86f62",
       "status": "written"
     },
     {
@@ -26228,8 +26070,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x823e0.c",
-      "sha256": "a8546c0f51c81026875c0d82342ca5834d4ecbefe7c17fbb8a641ec24a9e6aba",
-      "unconfirmed": true,
+      "sha256": "fc2ec5aff303897f79371013dfd0f6c6f6309b2badc554624d748d62d164aa68",
       "status": "written"
     },
     {
@@ -26239,8 +26080,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<QGraphicsScene>,true>::Destruct",
       "relative_path": "functions/0x82614.c",
-      "sha256": "ce59a9724b91f15613febd17c34a9da208b912898ae5561a62556e392e685ae5",
-      "unconfirmed": true,
+      "sha256": "66c97dad8b0a2964e63df6e4efbb8477b800db00df37a6bf485963d421300536",
       "status": "written"
     },
     {
@@ -26550,7 +26390,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x827c8.c",
       "sha256": "82b0441d5d56149974a560ff5f048415803bdf512d0fa6b7a110b147da998bfd",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00059a06）"
     },
     {
       "address": "0x8287c",
@@ -26738,8 +26580,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x82b40.c",
-      "sha256": "1a783d7b4986f0818f02b7542e081a47a0388ffca6428c141b2e689f068b17f9",
-      "unconfirmed": true,
+      "sha256": "5b7c029b5fe67194938a434614c8b63f39ea7f87a0c9026e5b2e52b47aa9137d",
       "status": "written"
     },
     {

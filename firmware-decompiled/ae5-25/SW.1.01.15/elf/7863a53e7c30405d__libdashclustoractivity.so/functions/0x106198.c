@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：功能未能确认；仪表主控件接口 slots_lamp_mcu_motor_over_speed 通过 LAB_000a421c 间接转交，实际处理方法待核。
 // 名称：slots_lamp_mcu_motor_over_speed
 // 地址：0x106198
 // 组件：libdashclustoractivity.so

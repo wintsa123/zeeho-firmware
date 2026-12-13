@@ -1,4 +1,4 @@
-// 功能：BaseWidget：检查是否具有 SpeedToZear。
+// 功能：当前实现固定返回 1，未见运行时车速判断。
 // 名称：hasSpeedToZear
 // 地址：0x17c7be
 // 组件：libdashclustoractivity.so

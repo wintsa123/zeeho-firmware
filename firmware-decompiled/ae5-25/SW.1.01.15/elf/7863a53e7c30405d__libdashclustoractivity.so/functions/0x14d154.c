@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::getInstance、MCUCOMModule::mcucom_get_VersionInfo 的调用。
+// 功能：重新读取 MCU 版本信息，解析系统版本文本并取得动力电池数据，用于系统信息页刷新。
 // 名称：ReInit
 // 地址：0x14d154
 // 组件：libdashclustoractivity.so

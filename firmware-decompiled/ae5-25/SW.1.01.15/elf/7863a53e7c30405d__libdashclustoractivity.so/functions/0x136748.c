@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getBtPhoneState、QMessageLogger::debug 的调用。
+// 功能：功能未能确认；DialogConnect LeftOperator_TimerSlot 中可见停止定时器。
 // 名称：LeftOperator_TimerSlot
 // 地址：0x136748
 // 组件：libdashclustoractivity.so

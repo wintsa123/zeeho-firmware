@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkUint8AndEmitSignalIntWithBit、QMessageLogger::debug 的调用。
+// 功能：处理车辆控制状态，关联位域提取与信号 MCUCOM_SIGNAL_THROTTLE_RESPONSE_MODE、MCUCOM_SIGNAL_HANDLE_HEATING_MODE。
 // 名称：mcucom_rx_car_control_state_handle
 // 地址：0x53ccc
 // 组件：libmcucommodule.so

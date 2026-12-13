@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::hide、QGraphicsItem::setZValue 的调用。
+// 功能：平台主题 MASKobj_showInit 中可见隐藏图形项。
 // 名称：MASKobj_showInit
 // 地址：0xcd858
 // 组件：libdashclustoractivity.so

@@ -9,7 +9,7 @@
     "external": 91,
     "entries": 485,
     "functions": 394,
-    "unconfirmed": 64,
+    "unconfirmed": 48,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -2205,9 +2205,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<InfoModuleImpl,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x42096f28.c",
-      "sha256": "f7d94747738569052148f4523e79d3d8366f00fe24a5269b8fa3789d2cae3ef8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1dd4dcc7ca96535c2f7094610d292aa188486b179c631ab16dfadc70842bc44c",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x42096f30）"
     },
     {
       "address": "0x42096f34",
@@ -2216,9 +2217,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<InfoModule,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x42096f34.c",
-      "sha256": "d6f92ea8b952019b92b83be6541f88f31563694298e12c8519dc82ffe3e04163",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43dc7d865ec6849395baba202e99c2460a9459f972e50bd808d447098c730fdf",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x42096f3c）"
     },
     {
       "address": "0x42096f40",
@@ -2237,8 +2239,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x42096f62.c",
-      "sha256": "ad95386b7655fd04206c20d509db006f47720cf6be6875f1d0b9a10127dbf2e8",
-      "unconfirmed": true,
+      "sha256": "8c72567fd9179018f8bbc6d8281103bd117c56fb869c17dbc44e1588489ffc6b",
       "status": "written"
     },
     {
@@ -2291,8 +2292,7 @@
       "mode": "Thumb",
       "qualified_name": "InfoModule::isActivityReady",
       "relative_path": "functions/0x42097000.c",
-      "sha256": "81fc57fe24adedd4c2ce631bb8ba7660a275d5d16f1c5165e6937372c1c468eb",
-      "unconfirmed": true,
+      "sha256": "4ca4ad8f1cc2ad7cf7f578d42bb7815208d9902fdf0983112385ea7e265c6379",
       "status": "written"
     },
     {
@@ -2302,8 +2302,7 @@
       "mode": "Thumb",
       "qualified_name": "InfoModule::activityReady",
       "relative_path": "functions/0x4209700a.c",
-      "sha256": "863ed246fe68330bfe561bf42f8d9638717f6fbec313dfb27143e53a17740aad",
-      "unconfirmed": true,
+      "sha256": "83f6f04a78963d8d45125b774090a1d1a2a2bb778524ea4a8ef1402be6720753",
       "status": "written"
     },
     {
@@ -2383,8 +2382,7 @@
       "mode": "Thumb",
       "qualified_name": "InfoModule::changePlayCtrlConnection",
       "relative_path": "functions/0x4209703c.c",
-      "sha256": "657fa75b9372b3889e0ba9692292fcf1d56f0fc60c8e1af46bb7231ca64caedc",
-      "unconfirmed": true,
+      "sha256": "82e27d05311ba05f5ace52a1725cc4cb7aae352fed8c601af8077bec1a6a086a",
       "status": "written"
     },
     {
@@ -2424,8 +2422,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x42097084.c",
-      "sha256": "57c2233f709aedc282cfed31094d693f9480b895e673bbadae7a5034c862cf3a",
-      "unconfirmed": true,
+      "sha256": "1a18f429519b25312f94741d374700b5845dac731359ebc22b3c99a7d475e7f1",
       "status": "written"
     },
     {
@@ -2435,8 +2432,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x4209709e.c",
-      "sha256": "07e152755cab6d4b8c2888c7ea76d9551100cddcd2334f312af3bda76ce6e7a8",
-      "unconfirmed": true,
+      "sha256": "066a1d30914696305c6ff04b52dbb4615bca4f691bceba11d84f30ef8b18bf5c",
       "status": "written"
     },
     {
@@ -2456,8 +2452,7 @@
       "mode": "Thumb",
       "qualified_name": "InfoModulePlugin::getProperty",
       "relative_path": "functions/0x420970d2.c",
-      "sha256": "a50dde0d7137d6cb8a9868559785e91f026775fe9d9e36d40e174f9add0035d1",
-      "unconfirmed": true,
+      "sha256": "16bc4e5c363070d75c23fd41eb082f3acb87396d449a0ca9ba661367190b4710",
       "status": "written"
     },
     {
@@ -2478,8 +2473,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x42097106.c",
-      "sha256": "385ff9b736a831f801e0b2febd7c81c848e21f7850f58535ae308221d0426ff6",
-      "unconfirmed": true,
+      "sha256": "95fbd7652cc2b93fc9419d25c19ea558e1088b66be451f61309c654953718c12",
       "status": "written"
     },
     {
@@ -2489,8 +2483,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x42097120.c",
-      "sha256": "af2e8f46e65ef8076756782bf08471b2710a86e537f9389b66b3f003c4968b1c",
-      "unconfirmed": true,
+      "sha256": "abba69d18cceaf8bc07aec94033a533a358643ec6a8239cd4ffc2080fa1c5ba3",
       "status": "written"
     },
     {
@@ -2685,7 +2678,7 @@
       "mode": "Thumb",
       "qualified_name": "InfoModule::initial",
       "relative_path": "functions/0x4209761c.c",
-      "sha256": "693fed9b6eb844e8475e59c4ff0441a451001959c108d98cb16edb87f754b256",
+      "sha256": "e0dce4d564f70e5918ff83e7347c0eaf84db4afd6c09570b7afbb50686f7b95d",
       "unconfirmed": true,
       "status": "written"
     },
@@ -2696,7 +2689,7 @@
       "mode": "Thumb",
       "qualified_name": "InfoModulePlugin::startup",
       "relative_path": "functions/0x4209778c.c",
-      "sha256": "77c11b361148000af9003524cb0ef8db20dd2765df5d9f1baedfe2182ab21ae0",
+      "sha256": "314e96ce19a9833b8dc6c374bfa3a3f72ccd0361fef40a8db4244ee14f242fdb",
       "unconfirmed": true,
       "status": "written"
     },
@@ -3236,8 +3229,7 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::changePlayCtrlConnection",
       "relative_path": "functions/0x42099dc8.c",
-      "sha256": "51ed9414a14776d53b45e3604866f15ea7e84b465b3cdc88c47e2ecb15d5e7ad",
-      "unconfirmed": true,
+      "sha256": "6aa5f2048a232fcc9be5ef1594bacf122cdd141d34f02dabf54ea25567902f0d",
       "status": "written"
     },
     {
@@ -3312,7 +3304,7 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::moduleInitialized",
       "relative_path": "functions/0x4209a610.c",
-      "sha256": "cae205ba404ec15e989a840d18098b88d44256482af750ed4161fcc6b4a59806",
+      "sha256": "cad132a12cb0ecab86feb893e6bacd8542fec34afcd1ad67c2245282036bea67",
       "unconfirmed": true,
       "status": "written"
     },
@@ -3774,7 +3766,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4209b7ac.c",
-      "sha256": "b4047021ddd41f144bb97db85fc2e9f8f027361b8da6bf0f88b022a7567a0bdc",
+      "sha256": "8ca9567d4742fec2e39b62f766587de6b8ff5be9c0e6ba7b7c293397660f78bd",
       "status": "written"
     },
     {
@@ -3834,8 +3826,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtCallEvent,true>::Construct",
       "relative_path": "functions/0x4209be58.c",
-      "sha256": "1a3fa5bae4b4856e7db65cea936db7776a491ae2af6d975a03c8080babf2f587",
-      "unconfirmed": true,
+      "sha256": "f5923dc551d5e37f4c3d05a389326e4e3c007f1a4663a44db4b059034fabb012",
       "status": "written"
     },
     {
@@ -3845,8 +3836,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtCallEvent,true>::Create",
       "relative_path": "functions/0x4209be60.c",
-      "sha256": "edce78ff115e21193a339f3424a1ad94e89ac28969e0d3a431b85eea21e5d9b5",
-      "unconfirmed": true,
+      "sha256": "edfe22e16a61217c9e084bdf165bc140bf63c69301fb77237982ef31152bf01a",
       "status": "written"
     },
     {
@@ -3856,8 +3846,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtCallEvent,true>::Delete",
       "relative_path": "functions/0x4209be7a.c",
-      "sha256": "481f2eee7f15ffa08174b4f382c25055226ab03debd9a403a76176482c0c16e5",
-      "unconfirmed": true,
+      "sha256": "1e2324674e9a98021441174bd4b459cfe76a3e3402edac98537512dc102ca897",
       "status": "written"
     },
     {
@@ -3957,8 +3946,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtCallEvent>::qt_metatype_id",
       "relative_path": "functions/0x4209bfd8.c",
-      "sha256": "24e17f22b7eced68760bd974c1caf1146c72e9b054b463b11fc873511fdbc657",
-      "unconfirmed": true,
+      "sha256": "f02d8ee419808abcb46a1267af5ce4cd3d8c058bdffc4ab835ba6adcf6096372",
       "status": "written"
     },
     {
@@ -3967,7 +3955,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4209c064.c",
-      "sha256": "0ab56dec130f78ed19b214b0ba42b1df8d1d482b70b970db06ee8239e297bcb2",
+      "sha256": "ecc034a85470f933dcbfb42dff71efc2b08931be48edecf6ac1b3e7ca3a2bcd7",
       "status": "written"
     },
     {

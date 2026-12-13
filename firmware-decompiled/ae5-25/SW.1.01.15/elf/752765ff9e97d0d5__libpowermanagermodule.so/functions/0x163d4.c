@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；电源管理 offStateExit 中可见停止定时器。
 // 名称：offStateExit
 // 地址：0x163d4
 // 组件：libpowermanagermodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_send_eh_cmnd、scsi_decide_disposition 的调用。
+// 功能：功能未能确认；SCSI的获取路径（scsi_eh_get_sense），调用 scsi_send_eh_cmnd、scsi_decide_disposition。
 // 名称：scsi_eh_get_sense
 // 地址：0xc05985f8
 // 组件：Linux

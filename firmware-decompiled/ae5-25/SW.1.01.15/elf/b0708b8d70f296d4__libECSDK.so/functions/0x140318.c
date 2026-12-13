@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配异常对象并抛出 bad_weak_ptr，当前路径不正常返回。
 // 名称：__throw_bad_weak_ptr
 // 地址：0x140318
 // 组件：libECSDK.so

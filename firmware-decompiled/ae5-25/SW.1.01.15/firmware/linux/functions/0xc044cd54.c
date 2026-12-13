@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SEQ_printf、tick_get_device 的调用。
+// 功能：功能未能确认；内核定时器的生成输出路径（timer_list_show），调用 tick_get_device、print_tickdevice、print_cpu。
 // 名称：timer_list_show
 // 地址：0xc044cd54
 // 组件：Linux

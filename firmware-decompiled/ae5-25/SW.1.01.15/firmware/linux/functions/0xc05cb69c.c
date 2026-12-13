@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 功能：功能未能确认；USB 设备的创建路径（usb_hub_create_port_device），调用 kmem_cache_alloc、_set_bit、dev_set_name。
 // 名称：usb_hub_create_port_device
 // 地址：0xc05cb69c
 // 组件：Linux

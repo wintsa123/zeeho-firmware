@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、tty_port_tty_wakeup 的调用。
+// 功能：功能未能确认；串口的处理路径（uart_handle_cts_change），调用 software_udf、tty_port_tty_wakeup。
 // 名称：uart_handle_cts_change
 // 地址：0xc0566470
 // 组件：Linux

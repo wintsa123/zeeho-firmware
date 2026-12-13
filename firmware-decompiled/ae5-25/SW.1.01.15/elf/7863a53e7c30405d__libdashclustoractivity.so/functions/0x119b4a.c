@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTableView::selectRow、QWidget::update 的调用。
+// 功能：功能未能确认；FirstBaseWidget SetSelectRow 中可见请求重绘。
 // 名称：SetSelectRow
 // 地址：0x119b4a
 // 组件：libdashclustoractivity.so

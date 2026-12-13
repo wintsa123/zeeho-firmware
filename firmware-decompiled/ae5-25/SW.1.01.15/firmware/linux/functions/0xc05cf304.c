@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、usb_gadget_probe_driver 的调用。
+// 功能：功能未能确认；USB 设备的探测路径（usb_composite_probe），调用 usb_gadget_probe_driver。
 // 名称：usb_composite_probe
 // 地址：0xc05cf304
 // 组件：Linux

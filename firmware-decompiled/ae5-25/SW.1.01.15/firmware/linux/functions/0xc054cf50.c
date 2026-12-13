@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strcmp 的调用。
+// 功能：功能未能确认；时钟框架的获取路径（clk_get_sys），调用 mutex_lock、__clk_create_clk、__clk_get。
 // 名称：clk_get_sys
 // 地址：0xc054cf50
 // 组件：Linux

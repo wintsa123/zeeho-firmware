@@ -1,4 +1,4 @@
-// 功能：调用 QFunnyPlayerSession::durationChanged 处理状态变化。
+// 功能：由 QFunnyPlayerSession::qt_metacall（0x20354）转入，按元方法编号分派调用，支持按信号指针反查编号，包含参数类型查询。
 // 名称：FUN_0001ffc4
 // 地址：0x1ffc4
 // 组件：libfunnyutil.so.1.0.0
@@ -111,71 +111,91 @@ LAB_00020158:
   }
   bVar4 = SUB41(param_1,0);
   switch(param_3) {
+  // 分派至 durationChanged。
   case 0:
     QFunnyPlayerSession::durationChanged(ZEXT48(param_1));
     break;
+  // 分派至 positionChanged。
   case 1:
     QFunnyPlayerSession::positionChanged(ZEXT48(param_1));
     break;
+  // 从参数表取值并调用 stateChanged。
   case 2:
     QFunnyPlayerSession::stateChanged(param_1,*(undefined4 *)param_4[1]);
     break;
+  // 从参数表取出多项参数传给 metaDataChanged。
   case 3:
     QFunnyPlayerSession::metaDataChanged(param_1,(QString *)param_4[1],(QVariant *)param_4[2]);
     break;
+  // 从参数表取值并调用 metadataChanged。
   case 4:
     QMap<QString,QVariant>::QMap(aQStack_28,(QMap *)param_4[1]);
     QFunnyPlayerSession::metadataChanged(param_1,aQStack_28);
     QMap<QString,QVariant>::~QMap(aQStack_28);
     break;
+  // 从参数表取值并调用 volumeChanged。
   case 5:
     QFunnyPlayerSession::volumeChanged(param_1,*(int *)param_4[1]);
     break;
+  // 分派至 mutedStateChanged。
   case 6:
     QFunnyPlayerSession::mutedStateChanged(bVar4);
     break;
+  // 分派至 audioAvailableChanged。
   case 7:
     QFunnyPlayerSession::audioAvailableChanged(bVar4);
     break;
+  // 分派至 videoAvailableChanged。
   case 8:
     QFunnyPlayerSession::videoAvailableChanged(bVar4);
     break;
+  // 从参数表取值并调用 bufferingProgressChanged。
   case 9:
     QFunnyPlayerSession::bufferingProgressChanged(param_1,*(int *)param_4[1]);
     break;
+  // 从参数表取值并调用 playbackRateChanged。
   case 10:
     QFunnyPlayerSession::playbackRateChanged(param_1,*(float *)param_4[1]);
     break;
+  // 分派至 playbackComplete。
   case 0xb:
     QFunnyPlayerSession::playbackComplete(param_1);
     break;
+  // 分派至 seekableChanged。
   case 0xc:
     QFunnyPlayerSession::seekableChanged(bVar4);
     break;
+  // 错误，转交 error。
   case 0xd:
     QFunnyPlayerSession::error((int)param_1,*(QString **)param_4[1]);
     break;
+  // 从参数表取出多项参数传给 playSessionMessage。
   case 0xe:
     uVar1 = *(undefined4 *)param_4[1];
     QVariant::QVariant(aQStack_38,(QVariant *)param_4[2]);
     QVariant::QVariant((QVariant *)aQStack_28,(QVariant *)param_4[3]);
     QFunnyPlayerSession::playSessionMessage(param_1,uVar1,aQStack_38,(QVariant *)aQStack_28);
     goto LAB_00020136;
+  // 从参数表取出多项参数传给 mediaMessageChanged。
   case 0xf:
     this = (QVariant *)aQStack_28;
     uVar1 = *(undefined4 *)param_4[1];
     QVariant::QVariant(this,(QVariant *)param_4[2]);
     QFunnyPlayerSession::mediaMessageChanged(param_1,uVar1,this);
     goto LAB_0002013c;
+  // 分派至 setVideoOutput。
   case 0x10:
     QFunnyPlayerSession::setVideoOutput((QObject *)param_1);
     break;
+  // 分派至 enableMessageWait。
   case 0x11:
     QFunnyPlayerSession::enableMessageWait();
     break;
+  // 分派至 waitMessageDone。
   case 0x12:
     QFunnyPlayerSession::waitMessageDone();
     break;
+  // 从参数表取出多项参数传给 handleMessage。
   case 0x13:
     uVar1 = *(undefined4 *)param_4[1];
     QVariant::QVariant(aQStack_38,(QVariant *)param_4[2]);

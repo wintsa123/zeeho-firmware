@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、size 的调用。
+// 功能：功能未能确认；RideDataInfo ModeaddOperator 中可见请求重绘。
 // 名称：ModeaddOperator
 // 地址：0x12ca98
 // 组件：libdashclustoractivity.so

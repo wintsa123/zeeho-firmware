@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、tty_buffer_init 的调用。
+// 功能：功能未能确认；终端的初始化路径（tty_port_init），调用 __memzero、tty_buffer_init、__init_waitqueue_head。
 // 名称：tty_port_init
 // 地址：0xc0558574
 // 组件：Linux

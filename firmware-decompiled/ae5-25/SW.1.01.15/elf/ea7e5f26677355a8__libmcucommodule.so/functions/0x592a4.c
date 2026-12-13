@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：MCU 通信 mcucom_tx_power_on_passwd 中可见提交字节型车辆属性。
 // 名称：mcucom_tx_power_on_passwd
 // 地址：0x592a4
 // 组件：libmcucommodule.so

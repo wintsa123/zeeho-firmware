@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；InfoModuleImpl moduleInitialized 中可见建立信号连接，间接调用目标待核。
 // 名称：moduleInitialized
 // 地址：0x4209a610
 // 组件：libinfomodule.so

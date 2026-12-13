@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、usb_get_urb 的调用。
+// 功能：功能未能确认；USB 设备的获取路径（usb_get_from_anchor），调用 usb_get_urb、__usb_unanchor_urb。
 // 名称：usb_get_from_anchor
 // 地址：0xc05c19b8
 // 组件：Linux

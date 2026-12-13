@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__blk_run_queue 的调用。
+// 功能：功能未能确认；块设备的启动路径（blk_start_queue），调用 warn_slowpath_null、__blk_run_queue。
 // 名称：blk_start_queue
 // 地址：0xc0519c90
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mutex_lock 的调用。
+// 功能：功能未能确认；I²C 总线的注册路径（i2c_register_adapter），调用 warn_slowpath_null、mutex_lock、idr_remove。
 // 名称：i2c_register_adapter
 // 地址：0xc05ece4c
 // 组件：Linux

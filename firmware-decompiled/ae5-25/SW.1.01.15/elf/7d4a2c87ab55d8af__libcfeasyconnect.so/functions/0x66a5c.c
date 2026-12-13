@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::registerNormalizedTypedef 的调用。
+// 功能：按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。
 // 名称：qRegisterNormalizedMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x66a5c
 // 组件：libcfeasyconnect.so

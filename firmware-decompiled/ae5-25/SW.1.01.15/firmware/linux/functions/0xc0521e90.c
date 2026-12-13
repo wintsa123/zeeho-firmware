@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_freeze_queue_start、blk_mq_freeze_queue_wait 的调用。
+// 功能：功能未能确认；块设备的更新路径（blk_mq_update_nr_hw_queues），调用 blk_mq_freeze_queue_start、blk_mq_freeze_queue_wait、blk_mq_realloc_hw_ctxs。
 // 名称：blk_mq_update_nr_hw_queues
 // 地址：0xc0521e90
 // 组件：Linux

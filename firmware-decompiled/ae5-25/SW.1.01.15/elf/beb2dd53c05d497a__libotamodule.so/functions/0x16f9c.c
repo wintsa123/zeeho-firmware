@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signal_startVerifyDownloadMd5FileProgress、QTimer::stop 的调用。
+// 功能：每次定时回调增加 15 点下载文件校验显示进度，超过 90 时封顶并停表，进度不代表校验结果。
 // 名称：slots_verifyDownloadMd5FileTimeout
 // 地址：0x16f9c
 // 组件：libotamodule.so

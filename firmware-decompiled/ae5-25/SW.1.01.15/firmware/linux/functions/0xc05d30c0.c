@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kstrdup 的调用。
+// 功能：功能未能确认；USB 设备的获取路径（usb_get_gadget_udc_name），调用 mutex_lock、mutex_unlock。
 // 名称：usb_get_gadget_udc_name
 // 地址：0xc05d30c0
 // 组件：Linux

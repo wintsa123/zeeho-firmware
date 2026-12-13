@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；GPIO 引脚的挂起路径（gpio_suspend），调用 kmem_cache_alloc。
 // 名称：gpio_suspend
 // 地址：0xc05488b8
 // 组件：Linux

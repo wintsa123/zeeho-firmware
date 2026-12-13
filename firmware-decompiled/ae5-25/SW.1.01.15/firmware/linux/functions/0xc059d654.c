@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、cancel_work_sync 的调用。
+// 功能：功能未能确认；SCSI的释放路径（scsi_device_dev_release_usercontext），调用 cancel_work_sync、blk_put_queue、put_device。
 // 名称：scsi_device_dev_release_usercontext
 // 地址：0xc059d654
 // 组件：Linux

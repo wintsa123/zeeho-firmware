@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PDE_DATA、try_module_get 的调用。
+// 功能：功能未能确认；实时时钟的打开路径（rtc_proc_open），调用 try_module_get、single_open、module_put。
 // 名称：rtc_proc_open
 // 地址：0xc05eae84
 // 组件：Linux

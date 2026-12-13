@@ -537,7 +537,9 @@
       "relative_path": "functions/0x122f8.c",
       "sha256": "3fe316ba836591decea7bbfb24f0228c9ba1c81e5ec1f2ab65c2c4cdd92bbf16",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012338）"
     },
     {
       "address": "0x125b4",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、MCUCOMModule::mcucom_get_vehicle_info1 的调用。
+// 功能：FnClickDialog changeHandlebar 中可见显示控件、替换标签图像。
 // 名称：changeHandlebar
 // 地址：0x10f068
 // 组件：libdashclustoractivity.so

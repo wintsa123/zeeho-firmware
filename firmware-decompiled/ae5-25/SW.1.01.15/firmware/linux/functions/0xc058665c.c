@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_simple_get、dev_set_name 的调用。
+// 功能：功能未能确认；平台设备的添加路径（platform_device_add），调用 ida_simple_get、dev_set_name、insert_resource。
 // 名称：platform_device_add
 // 地址：0xc058665c
 // 组件：Linux

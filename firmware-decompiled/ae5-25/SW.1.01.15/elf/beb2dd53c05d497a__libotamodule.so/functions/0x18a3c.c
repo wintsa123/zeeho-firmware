@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：创建升级包校验阶段的进度定时器并连接回调。
 // 名称：slots_startVerifyPackBinFile
 // 地址：0x18a3c
 // 组件：libotamodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d4c584。
+// 功能：将 光盘接口 的 SetCurSupportDiscType 请求转交 FUN_ram_02d4c584，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d216f6
 // 地址：0x2d216f6
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_check_obj_details_loaded、__memzero 的调用。
+// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_obj_name），调用 yaffs_check_obj_details_loaded、__memzero、yaffs_get_temp_buffer。
 // 名称：yaffs_get_obj_name
 // 地址：0xc04f2730
 // 组件：Linux

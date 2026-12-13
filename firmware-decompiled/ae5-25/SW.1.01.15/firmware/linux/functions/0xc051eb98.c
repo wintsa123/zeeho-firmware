@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_split、warn_slowpath_fmt 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_queue_split），调用 bio_split、warn_slowpath_fmt、__aeabi_uidivmod。
 // 名称：blk_queue_split
 // 地址：0xc051eb98
 // 组件：Linux

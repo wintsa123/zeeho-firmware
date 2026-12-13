@@ -8972,7 +8972,9 @@
       "relative_path": "functions/0x2f948.c",
       "sha256": "12c3fc7ad33d8a4a525b43b8e8e89ab696402422ae42636843b653cb2fdcb4d7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002f960）"
     },
     {
       "address": "0x2f970",
@@ -14730,7 +14732,8 @@
       "sha256": "9c32744646e3f6964b4e05016a60e5f8946c214672d5db015436e7752494cd2e",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00043306）"
     },
     {
       "address": "0x43328",
@@ -14750,7 +14753,9 @@
       "relative_path": "functions/0x433d8.c",
       "sha256": "a633e1bf17014d86ed0009ce6e60637dfa3ddf727655b9d256c9ae255c0925bf",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按调用表示"
     },
     {
       "address": "0x43500",
@@ -14760,7 +14765,9 @@
       "relative_path": "functions/0x43500.c",
       "sha256": "9515daf1dd2ab8b475459449c6cbc735f8f4ddbeaba8da8a3f3d39de34eb398c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004352c）"
     },
     {
       "address": "0x4353c",
@@ -17956,7 +17963,9 @@
       "relative_path": "functions/0x4c388.c",
       "sha256": "988787a4444dc391b8dcfa4f009eea332283495feadeb3ce947e97e0d78c9593",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004c422）"
     },
     {
       "address": "0x4c430",
@@ -18509,7 +18518,9 @@
       "relative_path": "functions/0x50020.c",
       "sha256": "9107532be3d314ce4ee847fbd81ec8bf5fae3100c8ef9447300bf1b863507e03",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00050050）"
     },
     {
       "address": "0x5027c",
@@ -18529,7 +18540,9 @@
       "relative_path": "functions/0x50298.c",
       "sha256": "13313388dcd5e9b38354ec780b019f9801cd08e737556f7dfae81d321c8141c4",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000502d8）"
     },
     {
       "address": "0x50854",

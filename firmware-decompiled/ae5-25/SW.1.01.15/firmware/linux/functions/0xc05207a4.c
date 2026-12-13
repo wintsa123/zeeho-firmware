@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_get_tag、__blk_mq_tag_busy 的调用。
+// 功能：功能未能确认；块设备的分配路径（__blk_mq_alloc_request），调用 blk_mq_get_tag、__blk_mq_tag_busy、warn_slowpath_null。
 // 名称：__blk_mq_alloc_request
 // 地址：0xc05207a4
 // 组件：Linux

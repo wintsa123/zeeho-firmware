@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、sbitmap_weight 的调用。
+// 功能：功能未能确认；块设备的生成输出路径（blk_mq_tag_sysfs_show），调用 sbitmap_weight。
 // 名称：blk_mq_tag_sysfs_show
 // 地址：0xc0522e80
 // 组件：Linux

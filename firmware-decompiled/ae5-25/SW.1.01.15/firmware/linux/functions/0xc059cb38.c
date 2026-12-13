@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __scsi_add_device、scsi_device_put 的调用。
+// 功能：功能未能确认；SCSI的添加路径（scsi_add_device），调用 __scsi_add_device、scsi_device_put。
 // 名称：scsi_add_device
 // 地址：0xc059cb38
 // 组件：Linux

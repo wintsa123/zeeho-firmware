@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_ooblayout_set_eccbytes 的调用。
+// 功能：功能未能确认；NAND的写入路径（nand_write_page_swecc），调用 mtd_ooblayout_set_eccbytes。
 // 名称：nand_write_page_swecc
 // 地址：0xc05afce0
 // 组件：Linux

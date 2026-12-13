@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按微型二维码的版本和纠错等级查表，结合边长和纠错开销计算可用数据位数。
 // 名称：MQRspec_getDataLengthBit
 // 地址：0x179ea8
 // 组件：libdashclustoractivity.so

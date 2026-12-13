@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：基础主题记录隐藏后碰撞预警灯的调试日志，当前正文中未见直接控制图形项。
 // 名称：viewHideRCWLight
 // 地址：0xf3164
 // 组件：libdashclustoractivity.so

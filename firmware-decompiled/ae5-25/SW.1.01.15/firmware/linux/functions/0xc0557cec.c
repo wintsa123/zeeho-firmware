@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_lock、tty_ldisc_lock 的调用。
+// 功能：功能未能确认；终端的设置路径（tty_set_ldisc），调用 tty_lock、tty_ldisc_lock、tty_ldisc_reinit。
 // 名称：tty_set_ldisc
 // 地址：0xc0557cec
 // 组件：Linux

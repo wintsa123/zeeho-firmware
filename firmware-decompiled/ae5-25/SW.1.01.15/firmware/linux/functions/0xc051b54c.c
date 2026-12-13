@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；块设备的更新路径（blk_update_nr_requests），调用 set_wb_congested、__blk_queue_next_rl、clear_wb_congested。
 // 名称：blk_update_nr_requests
 // 地址：0xc051b54c
 // 组件：Linux

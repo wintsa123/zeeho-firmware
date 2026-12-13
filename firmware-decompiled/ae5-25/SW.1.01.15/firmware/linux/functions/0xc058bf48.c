@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_alloc_table、software_udf 的调用。
+// 功能：功能未能确认；DMA的获取路径（dma_common_get_sgtable），调用 sg_alloc_table、software_udf。
 // 名称：dma_common_get_sgtable
 // 地址：0xc058bf48
 // 组件：Linux

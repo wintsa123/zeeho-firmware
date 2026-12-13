@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；工作队列的注册路径（workqueue_sysfs_register），调用 warn_slowpath_null、kmem_cache_alloc、dev_set_name。
 // 名称：workqueue_sysfs_register
 // 地址：0xc042dc50
 // 组件：Linux

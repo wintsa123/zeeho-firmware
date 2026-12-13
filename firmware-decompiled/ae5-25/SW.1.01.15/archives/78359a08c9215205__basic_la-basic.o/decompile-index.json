@@ -22,13 +22,13 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x10000.c",
-      "sha256": "a4aa626fe1c85d80011ca5800411609cde1046e4ea0368822952de54afe8233e",
+      "sha256": "b50c504c1424fdd4109a2c95b50184cc38558583e6f3ae3c91e779027e762e6b",
       "unconfirmed": true,
       "truncated": true,
       "source": "section",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息；静态库成员缺少重定位，现有 Thumb 节入口仍截断"
     },
     {
       "address": "0x10038",

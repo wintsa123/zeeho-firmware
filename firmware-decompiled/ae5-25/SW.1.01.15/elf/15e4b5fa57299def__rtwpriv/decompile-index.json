@@ -1294,10 +1294,11 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xe54c.c",
-      "sha256": "99b27f3a4109625703c18db2a0c544bff195f29c76e71b5cde53dbd634cbb453",
+      "sha256": "1495c32b439fdc720145c4d2d4dac72c997010785ba6b6cc4442c160836131ad",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0xe5f4",
@@ -3424,7 +3425,8 @@
       "sha256": "b2ab46a58fca29c91eb2b6a2b12a77bdda080f409a12d6a93f192f55e1f8aa76",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00020776）"
     },
     {
       "address": "0x20778",
@@ -5459,7 +5461,9 @@
       "relative_path": "functions/0x2f5e8.c",
       "sha256": "b4ec4cb03f1b33898767a9d1a3886f09d5fc640ca5cbeb605fa79453553a1870",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00020776）"
     },
     {
       "address": "0x2f630",
@@ -5817,7 +5821,9 @@
       "relative_path": "functions/0x2ff10.c",
       "sha256": "fb763ed6a0669540866b23bbf97b49b4d8b9113d68091d30ad2dd0f0d57522ce",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00030094）"
     },
     {
       "address": "0x300a0",
@@ -6135,7 +6141,8 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认"
+      "reason": "只读数据节候选，归属与模式待确认",
+      "flow_review": "跳转目标未完全恢复（0x000344ec）"
     }
   ]
 }

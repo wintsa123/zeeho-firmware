@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_calc_name_sum_part_0 的调用。
+// 功能：功能未能确认；YAFFS的查找路径（yaffs_find_by_name），调用 yaffs_calc_name_sum_part_0、yaffs_check_obj_details_loaded、software_udf。
 // 名称：yaffs_find_by_name
 // 地址：0xc04f27f0
 // 组件：Linux

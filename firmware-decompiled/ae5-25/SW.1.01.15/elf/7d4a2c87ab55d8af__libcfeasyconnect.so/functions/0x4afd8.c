@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::arg 的调用。
+// 功能：DashTheme01 slot_debugtimer 中可见写入图形文本、显示图形项、隐藏图形项，间接调用目标待核。
 // 名称：slot_debugtimer
 // 地址：0x4afd8
 // 组件：libcfeasyconnect.so

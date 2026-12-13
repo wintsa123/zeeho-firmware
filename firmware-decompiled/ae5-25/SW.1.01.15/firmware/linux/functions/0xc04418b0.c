@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：功能未能确认；中断管理的移除路径（irq_domain_remove），调用 mutex_lock、warn_slowpath_null、mutex_unlock。
 // 名称：irq_domain_remove
 // 地址：0xc04418b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级服务 slots_finishedVerifyDownloadMd5File 中可见停止定时器、发出升级状态信号、通知显示界面。
 // 名称：slots_finishedVerifyDownloadMd5File
 // 地址：0x18890
 // 组件：libotamodule.so

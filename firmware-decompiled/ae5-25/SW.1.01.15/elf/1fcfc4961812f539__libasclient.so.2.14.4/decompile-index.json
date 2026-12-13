@@ -2855,7 +2855,9 @@
       "qualified_name": "AudioAppSetting::setLoudness",
       "relative_path": "functions/0x1fff0.c",
       "sha256": "7df3b76f310b07f3d35b7fc40e6e9b70a0eaa8a034359723c3ec887b125079f4",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001fff6）"
     },
     {
       "address": "0x1fff8",
@@ -2865,7 +2867,9 @@
       "qualified_name": "AudioAppSetting::getLoudness",
       "relative_path": "functions/0x1fff8.c",
       "sha256": "d3389b3185e6eb1e7e13d04e326dc1210f0f556e0ed66b36bec56433f2ba7416",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001fffe）"
     },
     {
       "address": "0x20000",
@@ -4110,7 +4114,9 @@
       "qualified_name": "ClientSink::processMessage",
       "relative_path": "functions/0x24b78.c",
       "sha256": "ed2057c044422cf10e7e71a2cb893d5f6c158b68a5c8a63ff24a37770ea9559a",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00024c54）"
     },
     {
       "address": "0x24d58",
@@ -4182,7 +4188,9 @@
       "qualified_name": "AudioSink::setVolume",
       "relative_path": "functions/0x25364.c",
       "sha256": "7dbdb605d20362153d6988dd1e439f44ed9ceda04c8e59c3455642231dd0e19a",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002536a）"
     },
     {
       "address": "0x2536c",
@@ -4192,7 +4200,9 @@
       "qualified_name": "AudioSink::duck",
       "relative_path": "functions/0x2536c.c",
       "sha256": "81f3a14bb6aae25a22eea05f78158a00bd7320bad8e425b77b97a16c845f7769",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00025372）"
     },
     {
       "address": "0x25374",
@@ -4202,7 +4212,9 @@
       "qualified_name": "AudioSink::unduck",
       "relative_path": "functions/0x25374.c",
       "sha256": "5abfdbf5a5226de8e58ad505033c102f05d9406b60585164a25d0750b31b689b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002537a）"
     },
     {
       "address": "0x2537c",
@@ -4606,7 +4618,9 @@
       "qualified_name": "AudioSourceSetting::setInputMuxPin",
       "relative_path": "functions/0x26f50.c",
       "sha256": "e978afec7c4ebb4748975c116141a7051db315ebff054fe74e5a672f104d28c7",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00026f56）"
     },
     {
       "address": "0x26f58",
@@ -4616,7 +4630,9 @@
       "qualified_name": "AudioSourceSetting::getInputMuxPin",
       "relative_path": "functions/0x26f58.c",
       "sha256": "4745b4ea1602c26bb6dbaa870f4dab3e7c0dc81b3a7d843483565cb80841a152",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00026f5e）"
     },
     {
       "address": "0x26f60",
@@ -5034,7 +5050,9 @@
       "qualified_name": "AudioTrack::setVolume",
       "relative_path": "functions/0x28eac.c",
       "sha256": "9ae66765dc023263a83a94eae5f5ca6182fe793812a3a3107adc23bfbafdd0df",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028eb2）"
     },
     {
       "address": "0x28eb4",
@@ -5044,7 +5062,9 @@
       "qualified_name": "AudioTrack::duck",
       "relative_path": "functions/0x28eb4.c",
       "sha256": "f8e0fe8c4a132d4058377fb706d556cdf4c52b6ebea5cbf16de096d73e1e9b7f",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028eba）"
     },
     {
       "address": "0x28ebc",
@@ -5054,7 +5074,9 @@
       "qualified_name": "AudioTrack::unduck",
       "relative_path": "functions/0x28ebc.c",
       "sha256": "63bb3c7f44ffb26ad3f100c9be7d35a1511a91b378bf620763123de552db6388",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028ec2）"
     },
     {
       "address": "0x28ec4",
@@ -5155,7 +5177,9 @@
       "qualified_name": "ClientVolumeSetting::setMicAnalogGain",
       "relative_path": "functions/0x290d8.c",
       "sha256": "80b22ea22aec16781b56e8518b0131fb8ffae37d11df2857c3bb7e0f6073c3ce",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00029172）"
     },
     {
       "address": "0x29214",
@@ -5607,7 +5631,9 @@
       "qualified_name": "ClientVolumeSetting::setMute",
       "relative_path": "functions/0x2bd5c.c",
       "sha256": "fe0ebedb2a0f98c472bb7101cc8d9d0f482bd193973c7ba89fe85a8a61cd79c4",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002bd66、0x0002bd6e）"
     },
     {
       "address": "0x2bd70",
@@ -5659,7 +5685,9 @@
       "qualified_name": "ClientVolumeSetting::setSecondAudioVolume",
       "relative_path": "functions/0x2c1b8.c",
       "sha256": "65eb89c447ed1f6c6cac6fc96ed0ef8f7f741ba0183bdd7aaf3a95a5cb6fd294",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002c1be）"
     },
     {
       "address": "0x2c1c0",
@@ -5669,7 +5697,9 @@
       "qualified_name": "ClientVolumeSetting::getSecondAudioVolume",
       "relative_path": "functions/0x2c1c0.c",
       "sha256": "32febc35a83db1f7a54872ec01cbf274de9a498877b27d12a0ff1b4afa59d0d7",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002c1c6）"
     },
     {
       "address": "0x2c1c8",
@@ -5860,7 +5890,9 @@
       "relative_path": "functions/0x2cabc.c",
       "sha256": "0a1baee41002991480d395c3b31dce3fb0052600d85aacce4e0c9d3e7467d083",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002cac2）"
     },
     {
       "address": "0x2cac8",

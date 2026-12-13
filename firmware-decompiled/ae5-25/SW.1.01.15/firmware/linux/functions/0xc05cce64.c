@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_sg_init、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；USB 设备的传输路径（usb_stor_bulk_transfer_sglist.part.0），调用 usb_sg_init、usb_sg_cancel、usb_sg_wait。
 // 名称：usb_stor_bulk_transfer_sglist.part.0
 // 地址：0xc05cce64
 // 组件：Linux

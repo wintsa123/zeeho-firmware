@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DisConnectSignal、QTimer::stop 的调用。
+// 功能：功能未能确认；无线设备 CloseWidget 中可见停止定时器。
 // 名称：CloseWidget
 // 地址：0x154818
 // 组件：libdashclustoractivity.so

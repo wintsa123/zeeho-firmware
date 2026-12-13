@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_verify_obj_in_dir、yaffs_verify_dir 的调用。
+// 功能：功能未能确认；YAFFS的移除路径（yaffs_remove_obj_from_dir），调用 yaffs_verify_obj_in_dir、yaffs_verify_dir。
 // 名称：yaffs_remove_obj_from_dir
 // 地址：0xc04f0ccc
 // 组件：Linux

@@ -831,7 +831,9 @@
       "qualified_name": "Callee::transform",
       "relative_path": "functions/0x13544.c",
       "sha256": "b830a9b0ab5e05294cfadb736c751264af45af336fc4948c8baeb5e520cfb236",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00013550）"
     },
     {
       "address": "0x13554",
@@ -1389,7 +1391,9 @@
       "relative_path": "functions/0x1511c.c",
       "sha256": "ff1191149dcda368bac6d2fb1e3ac339e60bc40f1772a7b537463b822cf3717d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015146）"
     },
     {
       "address": "0x15170",

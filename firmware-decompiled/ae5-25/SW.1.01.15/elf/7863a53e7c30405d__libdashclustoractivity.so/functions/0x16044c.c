@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；Upgrade ConnectSignal 中可见建立信号连接，间接调用目标待核。
 // 名称：ConnectSignal
 // 地址：0x16044c
 // 组件：libdashclustoractivity.so

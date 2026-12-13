@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、_Vector_base 的调用。
+// 功能：管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。
 // 名称：impl
 // 地址：0x14c0a8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_destroy、cdev_del 的调用。
+// 功能：功能未能确认；终端的注销路径（tty_unregister_device），调用 device_destroy、cdev_del。
 // 名称：tty_unregister_device
 // 地址：0xc05525a4
 // 组件：Linux

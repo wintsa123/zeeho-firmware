@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、rtc_valid_tm 的调用。
+// 功能：功能未能确认；实时时钟的读取路径（__rtc_read_time），调用 __memzero、rtc_valid_tm。
 // 名称：__rtc_read_time
 // 地址：0xc05e9ad8
 // 组件：Linux

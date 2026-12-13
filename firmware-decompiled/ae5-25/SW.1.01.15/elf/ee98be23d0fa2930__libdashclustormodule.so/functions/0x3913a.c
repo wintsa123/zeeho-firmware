@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT936Module::pause 的调用。
+// 功能：蓝牙设备接口 musicPause 调用 BT936Module::pause。
 // 名称：musicPause
 // 地址：0x3913a
 // 组件：libdashclustormodule.so

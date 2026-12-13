@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_map_kern、bio_copy_kern 的调用。
+// 功能：功能未能确认；块设备的映射路径（blk_rq_map_kern），调用 bio_map_kern、bio_copy_kern、blk_rq_append_bio。
 // 名称：blk_rq_map_kern
 // 地址：0xc051e6a0
 // 组件：Linux

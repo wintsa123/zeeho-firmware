@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：MCU 通信 mcucom_set_rtc_time 中可见提交字节型车辆属性。
 // 名称：mcucom_set_rtc_time
 // 地址：0x53078
 // 组件：libmcucommodule.so

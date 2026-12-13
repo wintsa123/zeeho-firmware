@@ -1973,7 +1973,9 @@
       "relative_path": "functions/0x15a98.c",
       "sha256": "d2673b63059ff21ee85d40e817cc07bdf484a19224df7f322821b02cab291db4",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015ab6）"
     },
     {
       "address": "0x15abc",

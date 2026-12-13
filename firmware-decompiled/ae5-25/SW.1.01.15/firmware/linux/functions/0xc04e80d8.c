@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock 的调用。
+// 功能：功能未能确认；FUSE的解锁路径（fuse_unlock_inode），调用 mutex_unlock。
 // 名称：fuse_unlock_inode
 // 地址：0xc04e80d8
 // 组件：Linux

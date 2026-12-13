@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_chrdev_region、printk 的调用。
+// 功能：功能未能确认；实时时钟的初始化路径（rtc_dev_init），调用 alloc_chrdev_region。
 // 名称：rtc_dev_init
 // 地址：0xc07ece88
 // 组件：Linux

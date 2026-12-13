@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_release、warn_slowpath_null 的调用。
+// 功能：功能未能确认；设备资源管理的归还路径（devm_clk_put），调用 devres_release、warn_slowpath_null。
 // 名称：devm_clk_put
 // 地址：0xc054ced0
 // 组件：Linux

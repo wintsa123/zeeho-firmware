@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QWidget::show 的调用。
+// 功能：菜单 SetCurrentWidgetShow 中可见隐藏控件、显示控件，间接调用目标待核。
 // 名称：SetCurrentWidgetShow
 // 地址：0x1156d4
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、utf8s_to_utf16s 的调用。
+// 功能：功能未能确认；USB 设备的获取路径（usb_gadget_get_string），调用 utf8s_to_utf16s。
 // 名称：usb_gadget_get_string
 // 地址：0xc05ce94c
 // 组件：Linux

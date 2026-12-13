@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、_find_next_bit_le 的调用。
+// 功能：功能未能确认；块设备的入队路径（__blk_mq_run_hw_queue），调用 warn_slowpath_null、_find_next_bit_le、_clear_bit。
 // 名称：__blk_mq_run_hw_queue
 // 地址：0xc052191c
 // 组件：Linux

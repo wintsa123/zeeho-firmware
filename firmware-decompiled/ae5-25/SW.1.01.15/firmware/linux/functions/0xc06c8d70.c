@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、LZCOUNT 的调用。
+// 功能：功能未能确认；DMA的分配路径（dma_noop_alloc），调用 __get_free_pages。
 // 名称：dma_noop_alloc
 // 地址：0xc06c8d70
 // 组件：Linux

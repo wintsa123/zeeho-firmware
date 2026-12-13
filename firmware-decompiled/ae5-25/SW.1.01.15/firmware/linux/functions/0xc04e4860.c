@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages、fuse_file_put 的调用。
+// 功能：功能未能确认；FUSE的释放路径（fuse_writepage_free.constprop.0），调用 __free_pages、fuse_file_put。
 // 名称：fuse_writepage_free.constprop.0
 // 地址：0xc04e4860
 // 组件：Linux

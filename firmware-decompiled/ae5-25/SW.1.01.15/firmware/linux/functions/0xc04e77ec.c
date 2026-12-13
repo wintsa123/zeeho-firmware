@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、fuse_ctl_remove_conn 的调用。
+// 功能：功能未能确认；FUSE的归还路径（fuse_put_super），调用 mutex_lock、fuse_ctl_remove_conn、mutex_unlock。
 // 名称：fuse_put_super
 // 地址：0xc04e77ec
 // 组件：Linux

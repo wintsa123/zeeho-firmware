@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_set_lpm_timeout、usb_set_device_initiated_lpm 的调用。
+// 功能：功能未能确认；USB 设备的禁用路径（usb_disable_link_state），调用 usb_set_lpm_timeout、usb_set_device_initiated_lpm、dev_warn。
 // 名称：usb_disable_link_state
 // 地址：0xc05b9db8
 // 组件：Linux

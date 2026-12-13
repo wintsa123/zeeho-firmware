@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、scsi_kick_queue 的调用。
+// 功能：功能未能确认；SCSI的入队路径（scsi_run_queue），调用 scsi_kick_queue、scsi_device_get、scsi_device_put。
 // 名称：scsi_run_queue
 // 地址：0xc059931c
 // 组件：Linux

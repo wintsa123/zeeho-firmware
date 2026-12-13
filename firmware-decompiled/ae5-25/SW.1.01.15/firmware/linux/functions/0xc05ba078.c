@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_enable_link_state 的调用。
+// 功能：功能未能确认；USB 设备的启用路径（usb_enable_lpm），调用 usb_enable_link_state。
 // 名称：usb_enable_lpm
 // 地址：0xc05ba078
 // 组件：Linux

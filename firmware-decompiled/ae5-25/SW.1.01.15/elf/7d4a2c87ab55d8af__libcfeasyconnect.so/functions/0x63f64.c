@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide 的调用。
+// 功能：仪表主控件 appWidgetHide 中可见隐藏控件。
 // 名称：appWidgetHide
 // 地址：0x63f64
 // 组件：libcfeasyconnect.so

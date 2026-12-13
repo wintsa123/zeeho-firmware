@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；串口的等待路径（uart_wait_modem_status），调用 add_wait_queue、remove_wait_queue、__wake_up。
 // 名称：uart_wait_modem_status
 // 地址：0xc05658e4
 // 组件：Linux

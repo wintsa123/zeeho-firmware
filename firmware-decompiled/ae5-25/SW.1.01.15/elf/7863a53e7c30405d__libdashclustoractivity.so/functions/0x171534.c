@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::save、DrawAmbientLightPixmap 的调用。
+// 功能：菜单图标 DrawTitlePixmap 中可见绘制位图。
 // 名称：DrawTitlePixmap
 // 地址：0x171534
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、sched_clock 的调用。
+// 功能：功能未能确认；块设备的申请路径（blk_dequeue_request），调用 software_udf、sched_clock。
 // 名称：blk_dequeue_request
 // 地址：0xc051bf78
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRectF::toRect、QPainter::drawPixmap 的调用。
+// 功能：绘制 ChargeItem 的界面内容，涉及位图。
 // 名称：paint
 // 地址：0x4fb60
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询 OTA 线程运行状态，按条件请求结束升级服务。
 // 名称：final
 // 地址：0x18e70
 // 组件：libotamodule.so

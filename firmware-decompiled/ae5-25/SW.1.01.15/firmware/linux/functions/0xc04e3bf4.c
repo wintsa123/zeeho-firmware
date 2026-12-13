@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_get_attr_version、fuse_request_send 的调用。
+// 功能：功能未能确认；FUSE的发送路径（fuse_send_readpages），调用 fuse_get_attr_version、fuse_request_send、fuse_readpages_end。
 // 名称：fuse_send_readpages
 // 地址：0xc04e3bf4
 // 组件：Linux

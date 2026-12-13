@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、config_group_init_type_name 的调用。
+// 功能：功能未能确认；USB 设备的准备路径（usb_os_desc_prepare_interf_dir），调用 kmem_cache_alloc、config_group_init_type_name、config_item_set_name。
 // 名称：usb_os_desc_prepare_interf_dir
 // 地址：0xc05d1764
 // 组件：Linux

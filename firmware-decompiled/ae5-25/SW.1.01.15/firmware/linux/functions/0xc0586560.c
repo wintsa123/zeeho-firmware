@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_get_resource_byname 的调用。
+// 功能：功能未能确认；平台设备的获取路径（platform_get_irq_byname），调用 platform_get_resource_byname。
 // 名称：platform_get_irq_byname
 // 地址：0xc0586560
 // 组件：Linux

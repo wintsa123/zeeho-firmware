@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_report_bus_reset、mutex_unlock 的调用。
+// 功能：功能未能确认；USB 设备的复位路径（usb_stor_post_reset），调用 usb_stor_report_bus_reset、mutex_unlock。
 // 名称：usb_stor_post_reset
 // 地址：0xc05cd8ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：断开投屏实现对象与模块之间的 Qt 信号连接。
 // 名称：disconnectSlots
 // 地址：0x25750
 // 组件：libeasyconnectmodule.so

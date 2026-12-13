@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __input_mt_drop_unused、input_mt_report_pointer_emulation 的调用。
+// 功能：功能未能确认；输入设备的同步路径（input_mt_sync_frame），调用 __input_mt_drop_unused、input_mt_report_pointer_emulation。
 // 名称：input_mt_sync_frame
 // 地址：0xc05e7300
 // 组件：Linux

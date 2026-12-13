@@ -951,7 +951,9 @@
       "qualified_name": "service_framework::IPCInt32::serialization",
       "relative_path": "functions/0x16690.c",
       "sha256": "cc67bea9180bac8e0ec7ce79939aa715493691f6a74b6252a2a34c62d04e47f2",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001669a）"
     },
     {
       "address": "0x1669c",
@@ -973,7 +975,9 @@
       "relative_path": "functions/0x166ac.c",
       "sha256": "d5fe1ba78e7adeb1fffc28d85a3ba81b382fba27eac4269ade13da16b038ba5c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000166be）"
     },
     {
       "address": "0x166c0",
@@ -994,7 +998,9 @@
       "qualified_name": "service_framework::IPCBool::serialization",
       "relative_path": "functions/0x166d2.c",
       "sha256": "78dddac27ad6d2ad4eb49156b343e07b54f41ee13aad112b184e191ef084932e",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000166dc）"
     },
     {
       "address": "0x166de",
@@ -1015,7 +1021,9 @@
       "qualified_name": "service_framework::IPCDouble::serialization",
       "relative_path": "functions/0x166f4.c",
       "sha256": "01b76e591771c61b6fee8660ece2b829bb55dbb01b5d3902676f82924db85213",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000166fe）"
     },
     {
       "address": "0x16700",
@@ -1036,7 +1044,9 @@
       "qualified_name": "service_framework::IPCFileDescriptor::serialization",
       "relative_path": "functions/0x16712.c",
       "sha256": "a2460e717d2d66f5324f9fb212a34e63c00ba00200a21a92e06ba01bba5e7442",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001671c）"
     },
     {
       "address": "0x1671e",
@@ -1058,7 +1068,9 @@
       "relative_path": "functions/0x16748.c",
       "sha256": "51350ade5129181f11c0ff51b7b5efe46ba2513279f9be8344c58f060121df7b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001676c）"
     },
     {
       "address": "0x16770",
@@ -1069,7 +1081,9 @@
       "relative_path": "functions/0x16770.c",
       "sha256": "9093ba22808cb47b9790197247563bc24b91139e2466b1bb5c7baa6d1f07025d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00016794）"
     },
     {
       "address": "0x16798",
@@ -1080,7 +1094,9 @@
       "relative_path": "functions/0x16798.c",
       "sha256": "11a0a6446b81b61c969fcc23530c4e7eec351d0d4122dfadf3d6ead5345a2b79",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000167ba）"
     },
     {
       "address": "0x167be",
@@ -1335,7 +1351,9 @@
       "relative_path": "functions/0x16988.c",
       "sha256": "312c56bce58f443bcc0f50a13bc07b895e4212c270f940e8f0450cfff8a97fec",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000169c8）"
     },
     {
       "address": "0x169d8",
@@ -1346,7 +1364,9 @@
       "relative_path": "functions/0x169d8.c",
       "sha256": "331c86247af370beee30a7127f3ef8c7ecfaaeaa891332857fea5e666f501e42",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00016a18）"
     },
     {
       "address": "0x16a28",
@@ -1357,7 +1377,9 @@
       "relative_path": "functions/0x16a28.c",
       "sha256": "33e592eb872181a867e3cf1ad893edb175a7b8d52889931020e509290f3de313",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00016a66）"
     },
     {
       "address": "0x16a78",

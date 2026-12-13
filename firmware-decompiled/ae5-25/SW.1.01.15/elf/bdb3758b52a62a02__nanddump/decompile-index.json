@@ -870,7 +870,9 @@
       "relative_path": "functions/0x14850.c",
       "sha256": "8ffdd2dcd6b26f740d42dc316f3fbac308cdca0c5d2c208fc11f26eb4414b01f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00014880）"
     },
     {
       "address": "0x14ace",
@@ -880,7 +882,9 @@
       "relative_path": "functions/0x14ace.c",
       "sha256": "96f6067bb542442b7fc850034dc817e228c0a87187aa154d972a1869a1b993cd",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00014b08）"
     },
     {
       "address": "0x14d5c",

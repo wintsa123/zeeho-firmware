@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：功能未能确认；中断管理的释放路径（irq_domain_free_irqs_recursive），调用 software_udf。
 // 名称：irq_domain_free_irqs_recursive
 // 地址：0xc0441d40
 // 组件：Linux

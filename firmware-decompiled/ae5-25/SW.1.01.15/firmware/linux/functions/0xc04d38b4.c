@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_read_metadata 的调用。
+// 功能：功能未能确认；SquashFS的获取路径（squashfs_get_id），调用 squashfs_read_metadata。
 // 名称：squashfs_get_id
 // 地址：0xc04d38b4
 // 组件：Linux

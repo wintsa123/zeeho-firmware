@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、ida_simple_get 的调用。
+// 功能：功能未能确认；块设备的分配路径（blk_alloc_queue_node），调用 kmem_cache_alloc、ida_simple_get、bioset_create。
 // 名称：blk_alloc_queue_node
 // 地址：0xc0519eb0
 // 组件：Linux

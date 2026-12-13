@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：蓝牙模块 btDisConnectAllExcept 中可见读取已绑定设备列表、转换蓝牙地址。
 // 名称：btDisConnectAllExcept
 // 地址：0x2ef70
 // 组件：libbluetoothmodule.so

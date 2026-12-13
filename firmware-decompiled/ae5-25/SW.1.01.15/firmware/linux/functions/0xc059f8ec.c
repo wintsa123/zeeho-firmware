@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_resume、__pm_runtime_idle 的调用。
+// 功能：功能未能确认；SCSI的获取路径（scsi_autopm_get_host），调用 __pm_runtime_resume、__pm_runtime_idle。
 // 名称：scsi_autopm_get_host
 // 地址：0xc059f8ec
 // 组件：Linux

@@ -5023,7 +5023,9 @@
       "qualified_name": "android::BpBinder::sendObituary",
       "relative_path": "functions/0x2a01c.c",
       "sha256": "8ae5cb5c0f5c2375b7359906eeea7639d3a7d16fb07dd429f3d2470f0d6a011d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002a084）"
     },
     {
       "address": "0x2a08a",
@@ -8063,7 +8065,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x2e660.c",
       "sha256": "27de953584ba665d5ec943184713002419cdbf19d4b3b081e955d1a1818a071f",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002e67a）"
     },
     {
       "address": "0x2e67c",

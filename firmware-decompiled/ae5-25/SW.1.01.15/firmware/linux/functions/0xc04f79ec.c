@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：功能未能确认；YAFFS的释放路径（yaffs_free_raw_tnode），调用 software_udf。
 // 名称：yaffs_free_raw_tnode
 // 地址：0xc04f79ec
 // 组件：Linux

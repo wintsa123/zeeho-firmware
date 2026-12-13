@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、gpiochip_add_data 的调用。
+// 功能：功能未能确认；设备资源管理的添加路径（devm_gpiochip_add_data），调用 devres_alloc_node、gpiochip_add_data、devres_free。
 // 名称：devm_gpiochip_add_data
 // 地址：0xc0546aec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VehicleSignalModuleImpl::updateElectricPercent、QMetaObject::activate 的调用。
+// 功能：由 VehicleSignalModuleImpl::qt_metacall（0x40be8）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_00040920
 // 地址：0x40920
 // 组件：libvehiclesignalmodule.so
@@ -20,9 +20,11 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 电池电量百分比，转交 updateElectricPercent。
     case 0:
       VehicleSignalModuleImpl::updateElectricPercent(param_1,*(int *)param_4[1]);
       return;
+    // 剩余续航，通过 Qt 元对象发出信号。
     case 1:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -31,9 +33,11 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,1,
                  &puStack_10);
       return;
+    // 当前车速，转交 updateCurrentSpeend。
     case 2:
       VehicleSignalModuleImpl::updateCurrentSpeend(param_1,*(int *)param_4[1]);
       return;
+    // 当前功率，通过 Qt 元对象发出信号。
     case 3:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -42,6 +46,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,3,
                  &puStack_10);
       return;
+    // 平均车速，通过 Qt 元对象发出信号。
     case 4:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -50,6 +55,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,4,
                  &puStack_10);
       return;
+    // 行驶时间，通过 Qt 元对象发出信号。
     case 5:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -58,6 +64,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,5,
                  &puStack_10);
       return;
+    // 行驶距离，通过 Qt 元对象发出信号。
     case 6:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -66,6 +73,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,6,
                  &puStack_10);
       return;
+    // 前轮胎压，通过 Qt 元对象发出信号。
     case 7:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -74,6 +82,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,7,
                  &puStack_10);
       return;
+    // 后轮胎压，通过 Qt 元对象发出信号。
     case 8:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -82,6 +91,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,8,
                  &puStack_10);
       return;
+    // 累计里程，通过 Qt 元对象发出信号。
     case 9:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -90,6 +100,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,9,
                  &puStack_10);
       return;
+    // 温度，通过 Qt 元对象发出信号。
     case 10:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -98,12 +109,15 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,10,
                  &puStack_10);
       return;
+    // 灯光状态，转交 updateLampStatus。
     case 0xb:
       VehicleSignalModuleImpl::updateLampStatus(param_1,(int)*(char *)param_4[1]);
       return;
+    // 告警信息，取出单字节参数后转入公共信号分支。
     case 0xc:
       iVar1 = (int)*(char *)param_4[1];
       break;
+    // 机油，通过 Qt 元对象发出信号。
     case 0xd:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -112,6 +126,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,0xd,
                  &puStack_10);
       return;
+    // 油量，通过 Qt 元对象发出信号。
     case 0xe:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -120,6 +135,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,0xe,
                  &puStack_10);
       return;
+    // 转速，通过 Qt 元对象发出信号。
     case 0xf:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -128,6 +144,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,0xf,
                  &puStack_10);
       return;
+    // 挡位，通过 Qt 元对象发出信号。
     case 0x10:
       uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -136,6 +153,7 @@ void FUN_00040920(VehicleSignalModuleImpl *param_1,int param_2,undefined4 param_
                 ((QObject *)param_1,(QMetaObject *)&VehicleSignalModuleImpl::staticMetaObject,0x10,
                  &puStack_10);
       return;
+    // 更新内部测试数值，发出电量和车速信号，再以随机值触发灯光与告警通知。
     case 0x11:
       if (*(int *)(param_1 + 8) < 1) {
         iVar1 = 100;

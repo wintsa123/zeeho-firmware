@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_count_free_chunks、printk 的调用。
+// 功能：功能未能确认；YAFFS的释放路径（yaffs_verify_free_chunks），调用 yaffs_count_free_chunks。
 // 名称：yaffs_verify_free_chunks
 // 地址：0xc04faacc
 // 组件：Linux

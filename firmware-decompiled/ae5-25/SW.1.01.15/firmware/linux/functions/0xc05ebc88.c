@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、driver_register 的调用。
+// 功能：功能未能确认；I²C 总线的注册路径（i2c_register_driver），调用 warn_slowpath_null、driver_register、i2c_for_each_dev。
 // 名称：i2c_register_driver
 // 地址：0xc05ebc88
 // 组件：Linux

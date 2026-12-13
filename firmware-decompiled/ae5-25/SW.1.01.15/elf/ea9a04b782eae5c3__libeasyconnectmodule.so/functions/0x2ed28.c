@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Entereasyconnect、easyconnect_service::ECIntegration::startMirror 的调用。
+// 功能：投屏服务 OnECStatusMessageHandler 中可见停止镜像、通知活动切换、更新资源占用状态。
 // 名称：OnECStatusMessageHandler
 // 地址：0x2ed28
 // 组件：libeasyconnectmodule.so

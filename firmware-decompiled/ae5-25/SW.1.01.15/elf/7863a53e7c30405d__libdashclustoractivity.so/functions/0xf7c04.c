@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FnClickDialog::FnClickDialog、QWidget::show 的调用。
+// 功能：仪表主控件 button_click_fn 中可见显示控件。
 // 名称：button_click_fn
 // 地址：0xf7c04
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、v7_dma_flush_range 的调用。
+// 功能：功能未能确认；DMA的清除路径（__dma_clear_buffer），调用 __memzero、v7_dma_flush_range。
 // 名称：__dma_clear_buffer
 // 地址：0xc0411f88
 // 组件：Linux

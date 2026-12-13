@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：启动 CFCP 并连接车辆属性回调，将电量、剩余续航、当前车速和功率等变化转发给模块订阅者。
 // 名称：connectSlots
 // 地址：0x2fad8
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、BlueToothModule::IsBtServiceEable 的调用。
+// 功能：检查蓝牙服务可用性，取已绑定设备列表并刷新在线设备状态。
 // 名称：getPairedDevice
 // 地址：0x34aac
 // 组件：libbluetoothmodule.so

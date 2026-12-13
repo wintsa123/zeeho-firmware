@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_prepare_release、fuse_lock_owner_id 的调用。
+// 功能：功能未能确认；FUSE的释放路径（fuse_release_common），调用 fuse_prepare_release、fuse_lock_owner_id、fuse_file_put。
 // 名称：fuse_release_common
 // 地址：0xc04e5068
 // 组件：Linux

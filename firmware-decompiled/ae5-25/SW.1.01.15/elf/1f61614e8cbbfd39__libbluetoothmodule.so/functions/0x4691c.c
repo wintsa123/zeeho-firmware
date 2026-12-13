@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见触发 Qt 信号分发的操作。
+// 功能：由 btServiceaAudioCbk::qt_metacall（0x46cd0）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_0004691c
 // 地址：0x4691c
 // 组件：libbluetoothmodule.so
@@ -13,20 +13,24 @@ void FUN_0004691c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 通过 Qt 元对象激活信号。
     case 0:
       QMetaObject::activate
                 (param_1,(QMetaObject *)&btServiceaAudioCbk::staticMetaObject,0,(void **)0x0);
       return;
+    // 通过 Qt 元对象激活信号。
     case 1:
       pvStack_10 = (void *)0x0;
       QMetaObject::activate
                 (param_1,(QMetaObject *)&btServiceaAudioCbk::staticMetaObject,1,&pvStack_10);
       return;
+    // 通过 Qt 元对象激活信号。
     case 2:
       pvStack_10 = (void *)0x0;
       QMetaObject::activate
                 (param_1,(QMetaObject *)&btServiceaAudioCbk::staticMetaObject,2,&pvStack_10);
       return;
+    // 通过 Qt 元对象激活信号。
     case 3:
       pvStack_10 = (void *)0x0;
       QMetaObject::activate

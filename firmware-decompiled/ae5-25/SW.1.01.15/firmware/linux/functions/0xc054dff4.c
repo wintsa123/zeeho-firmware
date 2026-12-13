@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_get_rate、clk_core_get_accuracy 的调用。
+// 功能：功能未能确认；时钟框架的生成输出路径（clk_summary_show_subtree），调用 clk_core_get_rate、clk_core_get_accuracy、clk_core_get_phase。
 // 名称：clk_summary_show_subtree
 // 地址：0xc054dff4
 // 组件：Linux

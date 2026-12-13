@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、clk_get 的调用。
+// 功能：功能未能确认；设备资源管理的获取路径（devm_clk_get），调用 devres_alloc_node、clk_get、devres_add。
 // 名称：devm_clk_get
 // 地址：0xc054ce80
 // 组件：Linux

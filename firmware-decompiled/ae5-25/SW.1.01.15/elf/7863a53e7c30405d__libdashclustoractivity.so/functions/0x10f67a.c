@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide 的调用。
+// 功能：CFmoto_Ride CFmoto_Ride_hide 中可见隐藏控件。
 // 名称：CFmoto_Ride_hide
 // 地址：0x10f67a
 // 组件：libdashclustoractivity.so

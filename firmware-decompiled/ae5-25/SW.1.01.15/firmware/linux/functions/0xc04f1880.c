@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_get_tnode、yaffs_alloc_raw_obj 的调用。
+// 功能：功能未能确认；YAFFS的新建路径（yaffs_new_obj），调用 yaffs_get_tnode、yaffs_alloc_raw_obj、yaffs_free_raw_tnode。
 // 名称：yaffs_new_obj
 // 地址：0xc04f1880
 // 组件：Linux

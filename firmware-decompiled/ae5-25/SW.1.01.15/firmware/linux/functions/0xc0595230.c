@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_free 的调用。
+// 功能：功能未能确认；SCSI的释放路径（scsi_host_free_command），调用 kmem_cache_free。
 // 名称：scsi_host_free_command
 // 地址：0xc0595230
 // 组件：Linux

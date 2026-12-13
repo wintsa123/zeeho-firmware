@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、round_jiffies_up 的调用。
+// 功能：功能未能确认；块设备的添加路径（blk_add_timer），调用 software_udf、round_jiffies_up、mod_timer。
 // 名称：blk_add_timer
 // 地址：0xc0520050
 // 组件：Linux

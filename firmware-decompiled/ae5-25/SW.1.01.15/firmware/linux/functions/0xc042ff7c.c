@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_create_on_node、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；内核线程的创建路径（kthread_create_on_cpu），调用 kthread_create_on_node。
 // 名称：kthread_create_on_cpu
 // 地址：0xc042ff7c
 // 组件：Linux

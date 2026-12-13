@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_free_obj 的调用。
+// 功能：功能未能确认；YAFFS的处理路径（yaffs_handle_defered_free），调用 yaffs_free_obj。
 // 名称：yaffs_handle_defered_free
 // 地址：0xc04f1b18
 // 组件：Linux

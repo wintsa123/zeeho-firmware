@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、mempool_create_node 的调用。
+// 功能：功能未能确认；块设备的初始化路径（blk_init_rl），调用 __init_waitqueue_head、mempool_create_node。
 // 名称：blk_init_rl
 // 地址：0xc051b090
 // 组件：Linux

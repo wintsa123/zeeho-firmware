@@ -297,7 +297,9 @@
       "relative_path": "functions/0x108f0.c",
       "sha256": "4339d1f5da0b4d368080a93b7376b896ad140ad37530d0c92e4c9f0bd1ec2e39",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00010940）"
     },
     {
       "address": "0x10960",

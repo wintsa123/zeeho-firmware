@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_device_set_state、bsg_unregister_queue 的调用。
+// 功能：功能未能确认；SCSI的移除路径（__scsi_remove_device），调用 scsi_device_set_state、bsg_unregister_queue、device_unregister。
 // 名称：__scsi_remove_device
 // 地址：0xc059df54
 // 组件：Linux

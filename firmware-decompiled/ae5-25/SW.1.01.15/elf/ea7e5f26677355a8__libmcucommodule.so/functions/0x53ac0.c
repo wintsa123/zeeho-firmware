@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkUint8AndEmitSignalIntWithBit、checkUint8AndEmitSignalInt 的调用。
+// 功能：处理天气与节日，关联位域提取与信号 MCUCOM_SIGNAL_WEATHER_TEMPERATURE、MCUCOM_SIGNAL_INTERACT_EGGS、MCUCOM_SIGNAL_LOCATION_EGGS。
 // 名称：mcucom_rx_weather_festival_handle
 // 地址：0x53ac0
 // 组件：libmcucommodule.so

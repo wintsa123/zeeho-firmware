@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：信息服务 changePlayCtrlConnection 中可见断开信号连接、建立信号连接，间接调用目标待核。
 // 名称：changePlayCtrlConnection
 // 地址：0x4209703c
 // 组件：libinfomodule.so

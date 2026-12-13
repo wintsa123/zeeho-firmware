@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QMessageLogger::debug 的调用。
+// 功能：功能未能确认；DashTheme01 ConnectEcModule 中可见建立信号连接，间接调用目标待核。
 // 名称：ConnectEcModule
 // 地址：0xbf188
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 start_kernel 的调用。
+// 功能：在内存映射切换后整理启动数据，将控制权交给 start_kernel。
 // 名称：__mmap_switched
 // 地址：0xc07de2e0
 // 组件：Linux

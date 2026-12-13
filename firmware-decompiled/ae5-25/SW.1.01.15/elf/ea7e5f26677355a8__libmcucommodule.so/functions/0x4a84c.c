@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOM_SIGNAL_KL15_STATE、close 的调用。
+// 功能：处理点火状态，关联信号 MCUCOM_SIGNAL_KL15_STATE。
 // 名称：mcucom_rx_KL15_STATE_handle
 // 地址：0x4a84c
 // 组件：libmcucommodule.so

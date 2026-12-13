@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __irq_get_desc_lock、__irq_put_desc_unlock 的调用。
+// 功能：功能未能确认；中断管理的设置路径（irq_set_msi_desc_off），调用 __irq_get_desc_lock、__irq_put_desc_unlock。
 // 名称：irq_set_msi_desc_off
 // 地址：0xc0440b6c
 // 组件：Linux

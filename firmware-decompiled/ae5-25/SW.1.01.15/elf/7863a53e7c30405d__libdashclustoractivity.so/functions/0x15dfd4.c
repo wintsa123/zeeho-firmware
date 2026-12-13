@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Vertify、QString::QString 的调用。
+// 功能：DownloadUpgrade slot_finishedUnZI 中可见隐藏控件、请求重绘，间接调用目标待核。
 // 名称：slot_finishedUnZI
 // 地址：0x15dfd4
 // 组件：libdashclustoractivity.so

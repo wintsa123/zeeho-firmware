@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：功能未能确认；串口的解析路径（uart_parse_options），调用 simple_strtoul。
 // 名称：uart_parse_options
 // 地址：0xc0564244
 // 组件：Linux

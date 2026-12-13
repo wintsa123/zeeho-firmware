@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper、vector 的调用。
+// 功能：MCU 通信 mcucom_tx_OtaQRCodeUrl（二维码） 中可见提交字节型车辆属性。
 // 名称：mcucom_tx_OtaQRCodeUrl
 // 地址：0x4e9a4
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、scsi_device_get 的调用。
+// 功能：功能未能确认；SCSI的查找路径（scsi_device_lookup），调用 scsi_device_get。
 // 名称：scsi_device_lookup
 // 地址：0xc0595474
 // 组件：Linux

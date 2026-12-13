@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deref、QtSharedPointer::ExternalRefCountData::destroy 的调用。
+// 功能：减少共享引用计数，按计数结果销毁所持对象并处理控制块的释放。
 // 名称：deref
 // 地址：0x164d0
 // 组件：Launcher

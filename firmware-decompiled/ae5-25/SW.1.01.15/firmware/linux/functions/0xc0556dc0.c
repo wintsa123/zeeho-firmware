@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、down_write 的调用。
+// 功能：功能未能确认；终端的设置路径（tty_set_termios），调用 warn_slowpath_null、down_write、tty_ldisc_ref。
 // 名称：tty_set_termios
 // 地址：0xc0556dc0
 // 组件：Linux

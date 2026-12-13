@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTime::currentTime、QTime::msecsTo 的调用。
+// 功能：RideDataInfo slot_Loading 中可见停止定时器、请求重绘。
 // 名称：slot_Loading
 // 地址：0x12dbc0
 // 组件：libdashclustoractivity.so

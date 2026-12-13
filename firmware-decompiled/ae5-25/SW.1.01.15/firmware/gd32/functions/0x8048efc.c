@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getMainStackPointer、getProcessStackPointer 的调用。
+// 功能：BusFault 入口，从异常返回值选择主栈或进程栈，取出保存的 PC 和 LR 并记录故障现场。
 // 名称：entry_08048efc
 // 地址：0x8048efc
 // 组件：GD32_APP

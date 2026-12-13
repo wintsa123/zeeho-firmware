@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：处理第二组分段行程数据，按条件通知里程、油耗、电耗、平均速度和行驶时间变化。
 // 名称：mcucom_rx_trip_2
 // 地址：0x4954c
 // 组件：libmcucommodule.so

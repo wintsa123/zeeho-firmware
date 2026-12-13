@@ -6463,7 +6463,9 @@
       "relative_path": "functions/0x27bcc.c",
       "sha256": "0401bb433c98b5797db80c48b6c17455a4005e61bd48f232a53a412369c1f119",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00027c1e）"
     },
     {
       "address": "0x27c3c",

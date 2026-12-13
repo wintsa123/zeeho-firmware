@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CfcpControl::setIntVehiclePropValue 的调用。
+// 功能：MCU 通信 mcucom_ble_tire_pressure 中可见提交整型车辆属性。
 // 名称：mcucom_ble_tire_pressure
 // 地址：0x41548
 // 组件：libmcucommodule.so

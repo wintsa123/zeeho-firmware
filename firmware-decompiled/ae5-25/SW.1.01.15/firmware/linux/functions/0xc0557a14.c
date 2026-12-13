@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ldsem_down_read、ldsem_up_read 的调用。
+// 功能：功能未能确认；终端的等待路径（tty_ldisc_ref_wait），调用 ldsem_down_read、ldsem_up_read。
 // 名称：tty_ldisc_ref_wait
 // 地址：0xc0557a14
 // 组件：Linux

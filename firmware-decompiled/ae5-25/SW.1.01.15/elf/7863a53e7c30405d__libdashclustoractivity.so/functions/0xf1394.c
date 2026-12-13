@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::show、QMessageLogger::debug 的调用。
+// 功能：基础主题 viewShowReadyLight 中可见显示图形项。
 // 名称：viewShowReadyLight
 // 地址：0xf1394
 // 组件：libdashclustoractivity.so

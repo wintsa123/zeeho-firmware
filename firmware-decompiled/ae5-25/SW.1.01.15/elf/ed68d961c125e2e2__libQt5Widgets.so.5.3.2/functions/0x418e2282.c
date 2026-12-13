@@ -1,4 +1,4 @@
-// 功能：调用 QLineEdit::selectionChanged 处理状态变化。
+// 功能：由 QLineEdit::qt_metacall（0x418e32ac）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_418e2282
 // 地址：0x418e2282
 // 组件：libQt5Widgets.so.5.3.2
@@ -57,34 +57,44 @@ switchD_418e2292_default:
     return;
   }
   switch(param_3) {
+  // 通过 Qt 元对象激活信号。
   case 0:
     QMetaObject::activate
               (param_1,(QMetaObject *)&QLineEdit::staticMetaObject,0,(void **)(auStack_28 + 0x18));
     return;
+  // 结束当前分派，不单独调用方法。
   case 1:
     break;
+  // 转入共享处理分支 LAB_4185e1e0。
   case 2:
     puVar7 = *(undefined4 **)param_4[2];
     uVar3 = *(undefined4 *)param_4[1];
     goto LAB_4185e1e0;
+  // 分派至 returnPressed。
   case 3:
     QLineEdit::returnPressed((QLineEdit *)param_1);
     return;
+  // 分派至 editingFinished。
   case 4:
     QLineEdit::editingFinished((QLineEdit *)param_1);
     return;
+  // 分派至 selectionChanged。
   case 5:
     QLineEdit::selectionChanged((QLineEdit *)param_1);
     return;
+  // 从参数表取值并调用 setText。
   case 6:
     QLineEdit::setText((QLineEdit *)param_1,(QString *)param_4[1]);
     return;
+  // 清除，转交 clear。
   case 7:
     QLineEdit::clear((QLineEdit *)param_1);
     return;
+  // 分派至 selectAll。
   case 8:
     QLineEdit::selectAll((QLineEdit *)param_1);
     return;
+  // 调用 FUN_418e0a02。
   case 9:
     iVar1 = *(int *)(param_1 + 4);
     FUN_418e0a02(iVar1);
@@ -92,6 +102,7 @@ switchD_418e2292_default:
     QWidgetLineControl::internalUndo(this,-1);
     bVar6 = true;
     goto LAB_41860bb0;
+  // 调用 FUN_418e0a02。
   case 10:
     iVar1 = *(int *)(param_1 + 4);
     FUN_418e0a02(iVar1);
@@ -101,6 +112,7 @@ switchD_418e2292_default:
 LAB_41860bb0:
     QWidgetLineControl::finishChange(this,-1,bVar6,true);
     return;
+  // 调用 FUN_418e15f2。
   case 0xb:
     iVar2 = *(int *)(param_1 + 4);
     iVar1 = QWidget::hasFocus(*(QWidget **)(iVar2 + 4));
@@ -122,9 +134,11 @@ LAB_41860bb0:
       }
     }
     return;
+  // 取出私有对象中的 QObject 指针。
   case 0xc:
     param_1 = *(QObject **)(*(int *)(param_1 + 4) + 4);
     break;
+  // 通过 Qt 元对象激活信号。
   case 0xd:
     puVar7 = *(undefined4 **)param_4[2];
     uVar3 = *(undefined4 *)param_4[1];
@@ -137,6 +151,7 @@ LAB_4185e1e0:
     QMetaObject::activate
               (param_1,(QMetaObject *)&QLineEdit::staticMetaObject,2,(void **)(auStack_28 + 0x14));
     return;
+  // 分派至 initStyleOption。
   case 0xe:
     iVar1 = *(int *)(param_1 + 4);
     this_01 = *(QLineEdit **)(iVar1 + 4);
@@ -175,11 +190,13 @@ LAB_4185e1e0:
     local_50 = this_01;
     QAccessible::updateAccessibility((QAccessibleEvent *)&local_58);
     return;
+  // 调用 FUN_418e0d82 处理参数表中的数据。
   case 0xf:
     this_00 = *(QWidget **)(*(int *)(param_1 + 4) + 4);
     FUN_418e0d82(&local_20,*(int *)(param_1 + 4),param_4[1]);
     QWidget::update(this_00,(QRect *)&local_20);
     return;
+  // 调用 FUN_418e1608 处理参数表中的数据。
   case 0x10:
     piVar4 = (int *)param_4[1];
     iVar2 = *(int *)(param_1 + 4);

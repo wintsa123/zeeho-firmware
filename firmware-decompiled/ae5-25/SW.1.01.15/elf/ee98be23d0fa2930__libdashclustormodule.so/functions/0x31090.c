@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：比较电话簿列表的起止迭代器，非空时调用 Qt 内部排序函数和指定比较器。
 // 名称：qSort<QList<BtPhonebookRecord>::iterator,bool(*)(BtPhonebookRecord,BtPhonebookRecord)>
 // 地址：0x31090
 // 组件：libdashclustormodule.so

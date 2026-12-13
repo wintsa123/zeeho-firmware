@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_gross_lock、yaffs_get_symlink_alias 的调用。
+// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_link），调用 yaffs_gross_lock、yaffs_get_symlink_alias、yaffs_gross_unlock。
 // 名称：yaffs_get_link
 // 地址：0xc04efda0
 // 组件：Linux

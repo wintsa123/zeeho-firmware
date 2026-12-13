@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；RideDataInfo slot_MCUCOM_SIGNAL_SERVICE_EXPIRATION_TIMESTAMP 中可见请求重绘。
 // 名称：slot_MCUCOM_SIGNAL_SERVICE_EXPIRATION_TIMESTAMP
 // 地址：0x12d970
 // 组件：libdashclustoractivity.so

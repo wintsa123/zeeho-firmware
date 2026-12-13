@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d604f6。
+// 功能：将 DVD 播放 的 SetValue_InChangePML 请求转交 FUN_ram_02d604f6，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d223cc
 // 地址：0x2d223cc
 // 组件：eCos

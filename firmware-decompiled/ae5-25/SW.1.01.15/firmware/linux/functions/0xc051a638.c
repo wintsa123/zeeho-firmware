@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；块设备的恢复路径（blk_post_runtime_resume），调用 __blk_run_queue、__pm_runtime_suspend。
 // 名称：blk_post_runtime_resume
 // 地址：0xc051a638
 // 组件：Linux

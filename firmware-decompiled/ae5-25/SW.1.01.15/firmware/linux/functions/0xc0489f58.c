@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；DMA的创建路径（dma_pool_create），调用 __aeabi_uidivmod、kmem_cache_alloc、mutex_lock。
 // 名称：dma_pool_create
 // 地址：0xc0489f58
 // 组件：Linux

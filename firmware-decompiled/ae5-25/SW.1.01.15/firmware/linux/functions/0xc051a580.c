@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__kmalloc 的调用。
+// 功能：功能未能确认；块设备的检查路径（blk_check_plugged），调用 software_udf、__kmalloc。
 // 名称：blk_check_plugged
 // 地址：0xc051a580
 // 组件：Linux

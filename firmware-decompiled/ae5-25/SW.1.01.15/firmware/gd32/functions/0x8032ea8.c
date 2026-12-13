@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getMainStackPointer、getProcessStackPointer 的调用。
+// 功能：外部中断 54 入口，选择当前异常栈，检查定时器更新标志并执行周期任务，部分回调按计数分频。
 // 名称：entry_08032ea8
 // 地址：0x8032ea8
 // 组件：GD32_APP

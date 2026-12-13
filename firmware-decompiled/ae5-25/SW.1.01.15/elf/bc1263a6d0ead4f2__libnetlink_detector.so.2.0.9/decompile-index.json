@@ -962,7 +962,9 @@
       "relative_path": "functions/0x15420.c",
       "sha256": "d2a5fe82f14bb3076eff34e4a75ceace034d17a79656917008cebe782582fa2d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001543e）"
     },
     {
       "address": "0x1544c",

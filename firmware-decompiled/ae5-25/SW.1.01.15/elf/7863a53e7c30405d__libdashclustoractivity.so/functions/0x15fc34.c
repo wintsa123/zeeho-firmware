@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QString::fromStdString 的调用。
+// 功能：SystemUpgrade slot_Version（版本） 中可见更新标签文本。
 // 名称：slot_Version
 // 地址：0x15fc34
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_ldisc_open、tty_ldisc_close 的调用。
+// 功能：功能未能确认；终端的配置路径（tty_ldisc_setup），调用 tty_ldisc_open、tty_ldisc_close。
 // 名称：tty_ldisc_setup
 // 地址：0xc0557e98
 // 组件：Linux

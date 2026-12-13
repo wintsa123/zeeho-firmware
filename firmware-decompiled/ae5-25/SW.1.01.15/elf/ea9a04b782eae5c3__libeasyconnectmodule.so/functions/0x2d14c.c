@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：投屏服务 unborrowed 中可见更新资源占用状态。
 // 名称：unborrowed
 // 地址：0x2d14c
 // 组件：libeasyconnectmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QWidget::update 的调用。
+// 功能：WifiConnect slot_otaTimerFunc 中可见停止定时器、请求重绘。
 // 名称：slot_otaTimerFunc
 // 地址：0x158be0
 // 组件：libdashclustoractivity.so

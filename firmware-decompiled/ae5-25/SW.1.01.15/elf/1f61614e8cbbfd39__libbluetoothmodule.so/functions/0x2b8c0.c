@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btPhoneHistoryClean、BlueToothModuleImpl::BTPhonebookIMPL_loadHistoryLogData 的调用。
+// 功能：蓝牙模块接口 btPhonebookLoadHistoryLogData 调用 BlueToothModuleImpl::BTPhonebookIMPL_loadHistoryLogData。
 // 名称：btPhonebookLoadHistoryLogData
 // 地址：0x2b8c0
 // 组件：libbluetoothmodule.so

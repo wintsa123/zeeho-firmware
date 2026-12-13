@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_enable_lock 的调用。
+// 功能：功能未能确认；时钟框架的启用路径（clk_enable），调用 clk_core_enable_lock。
 // 名称：clk_enable
 // 地址：0xc054de04
 // 组件：Linux

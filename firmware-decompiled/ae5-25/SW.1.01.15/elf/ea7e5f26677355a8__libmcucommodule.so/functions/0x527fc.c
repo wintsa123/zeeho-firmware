@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CfcpControl::setIntVehiclePropValue、QMessageLogger::debug 的调用。
+// 功能：MCU 通信 mcucom_set_ABS 中可见提交整型车辆属性。
 // 名称：mcucom_set_ABS
 // 地址：0x527fc
 // 组件：libmcucommodule.so

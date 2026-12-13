@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认；帧缓冲的写入路径（fb_write），调用 __kmalloc、arm_copy_from_user、__memzero，控制流仍需复核。
 // 名称：fb_write
 // 地址：0xc054a934
 // 组件：Linux

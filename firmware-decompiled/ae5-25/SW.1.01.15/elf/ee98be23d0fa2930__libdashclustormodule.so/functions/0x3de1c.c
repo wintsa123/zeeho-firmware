@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromAscii_helper、QString::arg 的调用。
+// 功能：功能未能确认；低功耗蓝牙 adapterDeviceId 中可见停止定时器。
 // 名称：adapterDeviceId
 // 地址：0x3de1c
 // 组件：libdashclustormodule.so

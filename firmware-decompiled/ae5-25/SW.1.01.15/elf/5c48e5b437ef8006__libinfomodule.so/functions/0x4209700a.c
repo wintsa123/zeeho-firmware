@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InfoModuleImpl::activityReady 的调用。
+// 功能：信息服务接口 activityReady 调用 InfoModuleImpl::activityReady。
 // 名称：activityReady
 // 地址：0x4209700a
 // 组件：libinfomodule.so

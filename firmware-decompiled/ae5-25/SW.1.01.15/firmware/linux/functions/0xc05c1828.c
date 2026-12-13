@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__memzero 的调用。
+// 功能：功能未能确认；USB 设备的分配路径（usb_alloc_urb），调用 __kmalloc、__memzero。
 // 名称：usb_alloc_urb
 // 地址：0xc05c1828
 // 组件：Linux

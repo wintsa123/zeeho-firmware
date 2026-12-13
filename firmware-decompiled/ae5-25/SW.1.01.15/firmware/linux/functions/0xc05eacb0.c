@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；实时时钟的读取路径（rtc_dev_read），调用 add_wait_queue、remove_wait_queue、__put_user_4。
 // 名称：rtc_dev_read
 // 地址：0xc05eacb0
 // 组件：Linux

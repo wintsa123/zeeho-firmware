@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：功能未能确认；写入全局状态 0x2000e41c、0x2000e49c；检查 iVar2 == 0。
 // 名称：FUN_0803e8bc
 // 地址：0x803e8bc
 // 组件：GD32_APP

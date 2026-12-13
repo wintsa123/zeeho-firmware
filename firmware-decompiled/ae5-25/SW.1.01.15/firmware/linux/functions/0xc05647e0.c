@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；串口的归还路径（uart_put_char），调用 __wake_up。
 // 名称：uart_put_char
 // 地址：0xc05647e0
 // 组件：Linux

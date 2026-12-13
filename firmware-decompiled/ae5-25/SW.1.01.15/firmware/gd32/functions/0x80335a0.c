@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：功能未能确认；涉及can.c，日志含“mcu reset can for recovery from busoff”；写入全局状态 0x2000760c；可见读取计时值。
 // 名称：FUN_080335a0
 // 地址：0x80335a0
 // 组件：GD32_APP

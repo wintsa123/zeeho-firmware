@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、scsi_init_sgtable 的调用。
+// 功能：功能未能确认；SCSI的初始化路径（scsi_init_io），调用 warn_slowpath_null、scsi_init_sgtable、scsi_release_buffers。
 // 名称：scsi_init_io
 // 地址：0xc0599cd4
 // 组件：Linux

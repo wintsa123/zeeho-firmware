@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QGraphicsItem::setOpacity 的调用。
+// 功能：平台主题 slots_FestivalEggsfinish 中可见停止定时器、显示图形项、启动定时器。
 // 名称：slots_FestivalEggsfinish
 // 地址：0xd5b0c
 // 组件：libdashclustoractivity.so

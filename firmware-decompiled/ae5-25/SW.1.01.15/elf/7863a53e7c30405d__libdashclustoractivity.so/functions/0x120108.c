@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Music slot_btMusicPlay（音乐） 中可见启动定时器、请求重绘。
 // 名称：slot_btMusicPlay
 // 地址：0x120108
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；USB 设备的复位路径（usb_stor_report_bus_reset），调用 scsi_report_bus_reset。
 // 名称：usb_stor_report_bus_reset
 // 地址：0xc05cc9c4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::QPixmap、QGraphicsPixmapItem::setPixmap 的调用。
+// 功能：基础主题 viewShowTCCloseLight 中可见显示图形项。
 // 名称：viewShowTCCloseLight
 // 地址：0x5aab4
 // 组件：libcfeasyconnect.so

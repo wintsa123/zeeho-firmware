@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、mutex_lock 的调用。
+// 功能：功能未能确认；YAFFS的加锁路径（yaffs_gross_lock），调用 mutex_lock。
 // 名称：yaffs_gross_lock
 // 地址：0xc04ee530
 // 组件：Linux

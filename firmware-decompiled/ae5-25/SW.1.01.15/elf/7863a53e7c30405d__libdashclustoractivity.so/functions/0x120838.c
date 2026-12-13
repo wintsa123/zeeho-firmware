@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QCoreApplication::translate 的调用。
+// 功能：Music slot_update 中可见停止定时器、取本地化文本、更新标签文本。
 // 名称：slot_update
 // 地址：0x120838
 // 组件：libdashclustoractivity.so

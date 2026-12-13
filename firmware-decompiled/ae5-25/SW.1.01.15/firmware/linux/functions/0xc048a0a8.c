@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、printk 的调用。
+// 功能：功能未能确认；DMA的释放路径（dma_pool_free），调用 dev_err。
 // 名称：dma_pool_free
 // 地址：0xc048a0a8
 // 组件：Linux

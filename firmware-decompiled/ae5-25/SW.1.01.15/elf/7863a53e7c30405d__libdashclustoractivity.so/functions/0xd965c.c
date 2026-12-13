@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、QString::QString 的调用。
+// 功能：处理壁纸更新，比较当前选择并根据分支加载位图资源，重复选择有单独处理路径。
 // 名称：slots_Wallpaper_update
 // 地址：0xd965c
 // 组件：libdashclustoractivity.so

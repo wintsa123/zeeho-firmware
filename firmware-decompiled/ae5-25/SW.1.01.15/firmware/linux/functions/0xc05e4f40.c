@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_ff_destroy、input_mt_destroy_slots 的调用。
+// 功能：功能未能确认；输入设备的释放路径（input_dev_release），调用 input_ff_destroy、input_mt_destroy_slots、module_put。
 // 名称：input_dev_release
 // 地址：0xc05e4f40
 // 组件：Linux

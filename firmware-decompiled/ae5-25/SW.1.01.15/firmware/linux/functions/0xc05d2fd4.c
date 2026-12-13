@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_uevent 的调用。
+// 功能：功能未能确认；USB 设备的移除路径（usb_gadget_remove_driver），调用 kobject_uevent。
 // 名称：usb_gadget_remove_driver
 // 地址：0xc05d2fd4
 // 组件：Linux

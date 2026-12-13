@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：建立模块就绪、服务启动与定时器的信号连接，在对应分支运行默认活动。
 // 名称：bgStart
 // 地址：0x15c2c
 // 组件：Launcher

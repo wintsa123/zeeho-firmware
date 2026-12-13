@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_tag_update_depth 的调用。
+// 功能：功能未能确认；块设备的更新路径（blk_mq_update_nr_requests），调用 blk_mq_tag_update_depth。
 // 名称：blk_mq_update_nr_requests
 // 地址：0xc0522808
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将当前充电记录缓存复制到调用方缓冲区，输出指针与对象由寄存器传入，原型待核。
 // 名称：mcucom_get_NowChargerData
 // 地址：0x41832
 // 组件：libmcucommodule.so

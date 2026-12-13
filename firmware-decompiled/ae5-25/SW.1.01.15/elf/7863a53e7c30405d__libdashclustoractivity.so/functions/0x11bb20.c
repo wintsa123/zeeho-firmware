@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::ConfigWord、QModelIndex::isValid 的调用。
+// 功能：绘制 ListDelegate 的界面内容，涉及位图、文本、路径。
 // 名称：paint
 // 地址：0x11bb20
 // 组件：libdashclustoractivity.so

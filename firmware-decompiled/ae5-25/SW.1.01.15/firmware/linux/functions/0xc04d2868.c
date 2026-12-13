@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、printk 的调用。
+// 功能：分配并初始化 SquashFS 缓存及每个条目的等待队列。
 // 名称：squashfs_cache_init
 // 地址：0xc04d2868
 // 组件：Linux

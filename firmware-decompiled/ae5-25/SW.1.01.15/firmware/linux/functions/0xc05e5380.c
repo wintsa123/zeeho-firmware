@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __bitmap_subset、printk 的调用。
+// 功能：功能未能确认；输入设备的附加路径（input_attach_handler），调用 __bitmap_subset。
 // 名称：input_attach_handler
 // 地址：0xc05e5380
 // 组件：Linux

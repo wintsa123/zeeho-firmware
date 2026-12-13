@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：功能未能确认；USB 设备的复制路径（usb_copy_descriptors），调用 __kmalloc。
 // 名称：usb_copy_descriptors
 // 地址：0xc05cea54
 // 组件：Linux

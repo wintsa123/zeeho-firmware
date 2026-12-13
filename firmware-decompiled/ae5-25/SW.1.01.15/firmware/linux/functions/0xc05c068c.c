@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；USB 设备的提交路径（usb_hcd_submit_urb），调用 usb_get_urb、usb_hcd_map_urb_for_dma、unmap_urb_for_dma。
 // 名称：usb_hcd_submit_urb
 // 地址：0xc05c068c
 // 组件：Linux

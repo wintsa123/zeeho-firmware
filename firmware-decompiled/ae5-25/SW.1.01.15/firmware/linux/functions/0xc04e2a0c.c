@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__memzero 的调用。
+// 功能：功能未能确认；FUSE的刷新路径（fuse_flush_times），调用 __memzero、fuse_simple_request。
 // 名称：fuse_flush_times
 // 地址：0xc04e2a0c
 // 组件：Linux

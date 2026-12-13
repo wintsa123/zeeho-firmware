@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；SCSI的配置路径（scsi_setup_command_freelist），调用 mutex_lock、kmem_cache_alloc、scsi_free_host_cmd_pool。
 // 名称：scsi_setup_command_freelist
 // 地址：0xc059585c
 // 组件：Linux

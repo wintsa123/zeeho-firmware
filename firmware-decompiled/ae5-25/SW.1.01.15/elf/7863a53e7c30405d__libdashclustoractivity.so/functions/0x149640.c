@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、QString::QString 的调用。
+// 功能：ProblemFeedback LeftOperator 中可见取本地化文本、显示控件、请求重绘。
 // 名称：LeftOperator
 // 地址：0x149640
 // 组件：libdashclustoractivity.so

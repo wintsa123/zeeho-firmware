@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get 的调用。
+// 功能：功能未能确认；内核定时器的启动路径（timer_list_start），调用 ktime_get。
 // 名称：timer_list_start
 // 地址：0xc044c5ec
 // 组件：Linux

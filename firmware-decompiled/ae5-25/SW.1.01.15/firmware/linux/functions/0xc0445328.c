@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__hrtimer_get_next_event 的调用。
+// 功能：功能未能确认；高精度定时器的获取路径（hrtimer_get_next_event），调用 __hrtimer_get_next_event。
 // 名称：hrtimer_get_next_event
 // 地址：0xc0445328
 // 组件：Linux

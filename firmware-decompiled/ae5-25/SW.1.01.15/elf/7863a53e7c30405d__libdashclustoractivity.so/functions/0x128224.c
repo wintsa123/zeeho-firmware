@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QMetaObject::className 的调用。
+// 功能：功能未能确认；CurrentDataInfo ReInit 中可见请求重绘，间接调用目标待核。
 // 名称：ReInit
 // 地址：0x128224
 // 组件：libdashclustoractivity.so

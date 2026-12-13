@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_get_accuracy 的调用。
+// 功能：功能未能确认；时钟框架的获取路径（clk_get_accuracy），调用 clk_core_get_accuracy。
 // 名称：clk_get_accuracy
 // 地址：0xc054e568
 // 组件：Linux

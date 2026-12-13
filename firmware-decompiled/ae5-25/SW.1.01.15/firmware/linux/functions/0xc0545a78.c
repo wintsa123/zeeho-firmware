@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_release、warn_slowpath_null 的调用。
+// 功能：功能未能确认；设备资源管理的归还路径（devm_gpiod_put_array），调用 devres_release、warn_slowpath_null。
 // 名称：devm_gpiod_put_array
 // 地址：0xc0545a78
 // 组件：Linux

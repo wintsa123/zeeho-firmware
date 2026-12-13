@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_get_default_data_interface、printk 的调用。
+// 功能：功能未能确认；NAND的复位路径（nand_reset），调用 nand_get_default_data_interface、nand_setup_data_interface。
 // 名称：nand_reset
 // 地址：0xc05b03b0
 // 组件：Linux

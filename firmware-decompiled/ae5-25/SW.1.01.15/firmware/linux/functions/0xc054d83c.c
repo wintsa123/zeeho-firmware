@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 srcu_notifier_call_chain 的调用。
+// 功能：功能未能确认；时钟框架的通知路径（__clk_notify），调用 srcu_notifier_call_chain。
 // 名称：__clk_notify
 // 地址：0xc054d83c
 // 组件：Linux

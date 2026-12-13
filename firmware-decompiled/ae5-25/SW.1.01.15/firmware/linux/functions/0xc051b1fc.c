@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mempool_destroy 的调用。
+// 功能：功能未能确认；块设备的退出路径（blk_exit_rl），调用 mempool_destroy。
 // 名称：blk_exit_rl
 // 地址：0xc051b1fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d6ed6a。
+// 功能：将 DVD 录像 的 Get_CurrentChapterNum 请求转交 FUN_ram_02d6ed6a，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d235e4
 // 地址：0x2d235e4
 // 组件：eCos

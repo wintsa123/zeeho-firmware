@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、write_bbt 的调用。
+// 功能：功能未能确认；NAND的更新路径（nand_update_bbt），调用 __kmalloc、write_bbt。
 // 名称：nand_update_bbt
 // 地址：0xc05b20d4
 // 组件：Linux

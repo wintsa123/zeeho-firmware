@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_alignment、iov_iter_gap_alignment 的调用。
+// 功能：功能未能确认；块设备的映射路径（blk_rq_map_user_iov），调用 iov_iter_alignment、iov_iter_gap_alignment、bio_copy_user_iov。
 // 名称：blk_rq_map_user_iov
 // 地址：0xc051e518
 // 组件：Linux

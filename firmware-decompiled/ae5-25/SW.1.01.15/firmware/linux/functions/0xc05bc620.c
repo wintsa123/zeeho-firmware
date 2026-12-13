@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、usb_control_msg 的调用。
+// 功能：功能未能确认；USB 设备的挂起路径（usb_port_suspend），调用 mutex_lock、usb_control_msg、usb_disable_usb2_hardware_lpm。
 // 名称：usb_port_suspend
 // 地址：0xc05bc620
 // 组件：Linux

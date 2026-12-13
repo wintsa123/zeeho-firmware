@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_register 的调用。
+// 功能：功能未能确认；平台设备的注册路径（__platform_driver_register），调用 driver_register。
 // 名称：__platform_driver_register
 // 地址：0xc05867d0
 // 组件：Linux

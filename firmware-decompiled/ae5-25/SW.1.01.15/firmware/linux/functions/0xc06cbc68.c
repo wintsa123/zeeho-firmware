@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernel_thread、find_task_by_pid_ns 的调用。
+// 功能：创建内核初始化与线程管理任务，通知就绪后设置启动 CPU 的空闲任务。
 // 名称：rest_init
 // 地址：0xc06cbc68
 // 组件：Linux

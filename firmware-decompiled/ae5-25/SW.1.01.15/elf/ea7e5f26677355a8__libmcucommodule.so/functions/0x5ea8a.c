@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：释放 Qt 元类型实例的存储。
 // 名称：Delete
 // 地址：0x5ea8a
 // 组件：libmcucommodule.so

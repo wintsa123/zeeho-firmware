@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_cond_broadcast 的调用。
+// 功能：在互斥锁保护下调用 pthread_cond_broadcast 唤醒所有等待者。
 // 名称：wakeAll
 // 地址：0x414e20f8
 // 组件：libQt5Core.so.5.3.2

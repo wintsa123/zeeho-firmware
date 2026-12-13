@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOM_SIGNAL_CAR_BRIGHTNESS、QMessageLogger::debug 的调用。
+// 功能：处理亮度设置响应，关联信号 MCUCOM_SIGNAL_CAR_BRIGHTNESS。
 // 名称：mcucom_rx_RspAdjBrighness
 // 地址：0x4af54
 // 组件：libmcucommodule.so

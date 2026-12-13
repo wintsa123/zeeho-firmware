@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qInitResources_images、__aeabi_atexit 的调用。
+// 功能：执行静态对象初始化，调用 __aeabi_atexit 登记退出清理。
 // 名称：_INIT_73
 // 地址：0xb2a7c
 // 组件：libdashclustoractivity.so

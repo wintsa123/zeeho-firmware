@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；菜单 slot_keyUp 中可见启动定时器，间接调用目标待核。
 // 名称：slot_keyUp
 // 地址：0x117090
 // 组件：libdashclustoractivity.so

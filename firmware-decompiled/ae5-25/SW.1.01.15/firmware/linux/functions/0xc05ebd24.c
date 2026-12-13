@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、idr_find_slowpath 的调用。
+// 功能：功能未能确认；I²C 总线的获取路径（i2c_get_adapter），调用 mutex_lock、idr_find_slowpath、try_module_get。
 // 名称：i2c_get_adapter
 // 地址：0xc05ebd24
 // 组件：Linux

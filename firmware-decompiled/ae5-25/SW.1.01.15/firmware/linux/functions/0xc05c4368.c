@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_release_driver、mutex_lock 的调用。
+// 功能：功能未能确认；USB 设备的释放路径（usb_driver_release_interface），调用 device_release_driver、mutex_lock、usb_unbind_interface。
 // 名称：usb_driver_release_interface
 // 地址：0xc05c4368
 // 组件：Linux

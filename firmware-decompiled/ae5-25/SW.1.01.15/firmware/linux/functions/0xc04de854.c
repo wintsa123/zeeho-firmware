@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__init_waitqueue_head 的调用。
+// 功能：功能未能确认；FUSE的申请路径（fuse_request_init），调用 __memzero、__init_waitqueue_head。
 // 名称：fuse_request_init
 // 地址：0xc04de854
 // 组件：Linux

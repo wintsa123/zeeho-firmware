@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：功能未能确认；FUSE的分配路径（fuse_dev_alloc），调用 kmem_cache_alloc、__memzero。
 // 名称：fuse_dev_alloc
 // 地址：0xc04e6ed8
 // 组件：Linux

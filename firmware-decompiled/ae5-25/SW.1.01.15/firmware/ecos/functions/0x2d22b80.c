@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d7aae4。
+// 功能：将 CD 音频 的 RipCancel 请求转交 FUN_ram_02d7aae4，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d22b80
 // 地址：0x2d22b80
 // 组件：eCos

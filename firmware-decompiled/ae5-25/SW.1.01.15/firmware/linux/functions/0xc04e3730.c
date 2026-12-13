@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：功能未能确认；FUSE的读取路径（fuse_short_read），调用 __memzero、warn_slowpath_null、flush_dcache_page。
 // 名称：fuse_short_read
 // 地址：0xc04e3730
 // 组件：Linux

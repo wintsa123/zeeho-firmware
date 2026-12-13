@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验微型二维码的掩码、版本和纠错组合，查表返回格式信息，无效时返回 0。
 // 名称：MQRspec_getFormatInfo
 // 地址：0x179f4c
 // 组件：libdashclustoractivity.so

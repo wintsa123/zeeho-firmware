@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 class_find_device、try_module_get 的调用。
+// 功能：功能未能确认；实时时钟的打开路径（rtc_class_open），调用 class_find_device、try_module_get、put_device。
 // 名称：rtc_class_open
 // 地址：0xc05e9ba0
 // 组件：Linux

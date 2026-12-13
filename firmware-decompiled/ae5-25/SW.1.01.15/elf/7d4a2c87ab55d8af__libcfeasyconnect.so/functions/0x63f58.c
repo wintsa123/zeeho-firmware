@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CFmoto_Ride::get_sys_CFmoto_Ride、QWidget::show 的调用。
+// 功能：仪表主控件 cfmotoRideShow 中可见显示控件。
 // 名称：cfmotoRideShow
 // 地址：0x63f58
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：功能未能确认；块设备的映射路径（blk_mq_map_request），调用 __blk_mq_alloc_request。
 // 名称：blk_mq_map_request
 // 地址：0xc05208c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理主音频资源申请，检查当前占用并按请求类型更新状态，返回本次处理结果。
 // 名称：internalMainAudioRequest
 // 地址：0x2ddfc
 // 组件：libeasyconnectmodule.so

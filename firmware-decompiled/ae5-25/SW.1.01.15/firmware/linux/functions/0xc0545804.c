@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devm_gpiod_get_index 的调用。
+// 功能：功能未能确认；设备资源管理的获取路径（devm_gpiod_get_index_optional），调用 devm_gpiod_get_index。
 // 名称：devm_gpiod_get_index_optional
 // 地址：0xc0545804
 // 组件：Linux

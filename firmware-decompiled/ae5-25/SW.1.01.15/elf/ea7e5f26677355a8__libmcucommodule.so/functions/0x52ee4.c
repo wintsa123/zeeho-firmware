@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_set、QString::QString 的调用。
+// 功能：MCU 通信 mcucom_set_Tbox_update_complate 中可见提交整型车辆属性。
 // 名称：mcucom_set_Tbox_update_complate
 // 地址：0x52ee4
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATETest::ATETest、QObject::connect 的调用。
+// 功能：MCU 通信 mcucom_ATE_Requ_WifiTest（无线网络） 中可见建立信号连接。
 // 名称：mcucom_ATE_Requ_WifiTest
 // 地址：0x4b264
 // 组件：libmcucommodule.so

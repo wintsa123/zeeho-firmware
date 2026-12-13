@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_requeue_request_part_0、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；块设备的添加路径（blk_mq_add_to_requeue_list），调用 blk_mq_requeue_request_part_0。
 // 名称：blk_mq_add_to_requeue_list
 // 地址：0xc0521404
 // 组件：Linux

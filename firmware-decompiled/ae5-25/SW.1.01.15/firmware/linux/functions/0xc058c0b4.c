@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_release_coherent_memory 的调用。
+// 功能：功能未能确认；DMA的释放路径（dma_release_declared_memory），调用 dma_release_coherent_memory。
 // 名称：dma_release_declared_memory
 // 地址：0xc058c0b4
 // 组件：Linux

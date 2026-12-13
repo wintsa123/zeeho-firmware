@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DIALOG_INFO::DIALOG_INFO 的调用。
+// 功能：在调用方提供的存储中构造 Qt 元类型实例。
 // 名称：Construct
 // 地址：0xe6db4
 // 组件：libdashclustoractivity.so

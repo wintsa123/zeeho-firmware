@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、MCUCOMModule::getInstance 的调用。
+// 功能：功能未能确认；StatusDataInfo Init 中可见建立信号连接。
 // 名称：Init
 // 地址：0x1334a0
 // 组件：libdashclustoractivity.so

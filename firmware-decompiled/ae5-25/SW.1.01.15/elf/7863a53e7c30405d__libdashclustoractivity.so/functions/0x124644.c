@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QMessageLogger::debug 的调用。
+// 功能：功能未能确认；CallInfo CycleTimerStop 中可见停止定时器。
 // 名称：CycleTimerStop
 // 地址：0x124644
 // 组件：libdashclustoractivity.so

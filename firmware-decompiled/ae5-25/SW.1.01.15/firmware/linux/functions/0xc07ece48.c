@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __class_create、rtc_dev_init 的调用。
+// 功能：功能未能确认；实时时钟的初始化路径（rtc_init），调用 __class_create、rtc_dev_init。
 // 名称：rtc_init
 // 地址：0xc07ece48
 // 组件：Linux

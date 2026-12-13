@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModuleImpl::BTIMPL_GetLocalAddr 的调用。
+// 功能：蓝牙模块接口 btGetLocalAddress 调用 BlueToothModuleImpl::BTIMPL_GetLocalAddr。
 // 名称：btGetLocalAddress
 // 地址：0x2b73e
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_get_tnode、yaffs_free_raw_tnode 的调用。
+// 功能：功能未能确认；YAFFS的添加路径（yaffs_add_find_tnode_0），调用 yaffs_get_tnode、yaffs_free_raw_tnode。
 // 名称：yaffs_add_find_tnode_0
 // 地址：0xc04f15f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__blk_put_request 的调用。
+// 功能：功能未能确认；块设备的归还路径（blk_put_request），调用 __blk_put_request、blk_mq_free_request。
 // 名称：blk_put_request
 // 地址：0xc051b04c
 // 组件：Linux

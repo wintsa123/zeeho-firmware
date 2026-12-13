@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、DisConnectSignal 的调用。
+// 功能：Connection CloseWidget 中可见隐藏控件。
 // 名称：CloseWidget
 // 地址：0x14f7fc
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、size 的调用。
+// 功能：功能未能确认；RideDataInfo UpOperator 中可见请求重绘。
 // 名称：UpOperator
 // 地址：0x12c798
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QMessageLogger::debug 的调用。
+// 功能：ecAboutView dialogClicked 中可见隐藏控件。
 // 名称：dialogClicked
 // 地址：0x1787f4
 // 组件：libdashclustoractivity.so

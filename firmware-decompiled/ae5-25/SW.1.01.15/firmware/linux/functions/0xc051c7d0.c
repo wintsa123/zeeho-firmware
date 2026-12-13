@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、init_tag_map 的调用。
+// 功能：功能未能确认；块设备的入队路径（__blk_queue_init_tags），调用 kmem_cache_alloc、init_tag_map。
 // 名称：__blk_queue_init_tags
 // 地址：0xc051c7d0
 // 组件：Linux

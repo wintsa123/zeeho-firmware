@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_set_parent_part_0 的调用。
+// 功能：功能未能确认；时钟框架的设置路径（clk_set_parent），调用 clk_core_set_parent_part_0。
 // 名称：clk_set_parent
 // 地址：0xc054eaa4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：调用 QComboBox::currentIndexChanged 处理状态变化。
+// 功能：由 QComboBox::qt_metacall（0x418cd5c8）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_418cbef4
 // 地址：0x418cbef4
 // 组件：libQt5Widgets.so.5.3.2
@@ -39,32 +39,41 @@ void FUN_418cbef4(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 通过 Qt 元对象激活信号。
     case 0:
       QMetaObject::activate
                 (param_1,(QMetaObject *)&QComboBox::staticMetaObject,0,(void **)(aQStack_24 + 0x14))
       ;
       return;
+    // 从参数表取值并调用 activated。
     case 1:
       QComboBox::activated((QComboBox *)param_1,*(int *)param_4[1]);
       return;
+    // 从参数表取值并调用 activated。
     case 2:
       QComboBox::activated((QComboBox *)param_1,(QString *)param_4[1]);
       return;
+    // 从参数表取值并调用 highlighted。
     case 3:
       QComboBox::highlighted((QComboBox *)param_1,*(int *)param_4[1]);
       return;
+    // 从参数表取值并调用 highlighted。
     case 4:
       QComboBox::highlighted((QComboBox *)param_1,(QString *)param_4[1]);
       return;
+    // 从参数表取值并调用 currentIndexChanged。
     case 5:
       QComboBox::currentIndexChanged((QComboBox *)param_1,*(int *)param_4[1]);
       return;
+    // 从参数表取值并调用 currentIndexChanged。
     case 6:
       QComboBox::currentIndexChanged((QComboBox *)param_1,(QString *)param_4[1]);
       return;
+    // 从参数表取值并调用 currentTextChanged。
     case 7:
       QComboBox::currentTextChanged((QComboBox *)param_1,(QString *)param_4[1]);
       return;
+    // 通过函数指针转发，具体目标待核。
     case 8:
       this = (QPersistentModelIndex *)(*(int *)(param_1 + 4) + 0x160);
       piVar10 = *(int **)(*(int *)(param_1 + 4) + 0x100);
@@ -83,6 +92,7 @@ void FUN_418cbef4(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QAccessible::updateAccessibility(aQStack_40);
       FUN_418c0cc0(aQStack_40);
       return;
+    // 调用 FUN_418cda0c。
     case 9:
       if (*(QLineEdit **)(*(int *)(param_1 + 4) + 0x104) != (QLineEdit *)0x0) {
         QLineEdit::clear(*(QLineEdit **)(*(int *)(param_1 + 4) + 0x104));
@@ -95,6 +105,7 @@ void FUN_418cbef4(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QAccessible::updateAccessibility((QAccessibleEvent *)&local_30);
       FUN_418c0cc0((QAccessibleEvent *)&local_30);
       return;
+    // 调用 FUN_418cda0c 处理参数表中的数据。
     case 10:
       pQVar9 = (QString *)param_4[1];
       if (*(QLineEdit **)(*(int *)(param_1 + 4) + 0x104) != (QLineEdit *)0x0) {
@@ -106,12 +117,15 @@ void FUN_418cbef4(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QAccessible::updateAccessibility((QAccessibleEvent *)&local_30);
       FUN_418c0cc0((QAccessibleEvent *)&local_30);
       return;
+    // 从参数表取值并调用 setCurrentIndex。
     case 0xb:
       QComboBox::setCurrentIndex((QComboBox *)param_1,*(int *)param_4[1]);
       return;
+    // 分派至 setCurrentText。
     case 0xc:
       QComboBox::setCurrentText((QString *)param_1);
       return;
+    // 从参数表取值并调用 itemText。
     case 0xd:
       uVar3 = param_4[1];
       iVar4 = *(int *)(param_1 + 4);
@@ -135,6 +149,7 @@ void FUN_418cbef4(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
                          ((QPersistentModelIndex *)(iVar4 + 0x15c));
       FUN_418c9f00(iVar4,pQVar5);
       return;
+    // 从参数表取值并调用 highlighted。
     case 0xe:
       piVar10 = (int *)param_4[1];
       iVar4 = *(int *)(param_1 + 4);
@@ -148,9 +163,11 @@ void FUN_418cbef4(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
         FUN_4186e0ca(pQVar9);
       }
       return;
+    // 调用 FUN_418c9f6c 处理参数表中的数据。
     case 0xf:
       FUN_418c9f6c(*(undefined4 *)(param_1 + 4),param_4[1]);
       return;
+    // 分派至 setCurrentIndex。
     case 0x10:
       iVar7 = *(int *)(param_1 + 4);
       if (*(int *)(iVar7 + 0x104) != 0) {
@@ -182,11 +199,14 @@ void FUN_418cbef4(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
         }
       }
       return;
+    // 转入共享处理分支 switchD_418cbf08_caseD_11。
     case 0x11:
       goto switchD_418cbf08_caseD_11;
+    // 调用 FUN_418ca510。
     case 0x12:
       FUN_418ca510(*(undefined4 *)(param_1 + 4));
       return;
+    // 从参数表取出多项参数传给 itemText。
     case 0x13:
       piVar10 = (int *)param_4[1];
       piVar11 = (int *)param_4[2];
@@ -227,15 +247,18 @@ void FUN_418cbef4(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
         }
       }
       return;
+    // 读取持久模型索引的行号并存入私有对象。
     case 0x14:
       iVar7 = *(int *)(param_1 + 4);
       uVar3 = QPersistentModelIndex::row();
       *(undefined4 *)(iVar7 + 0x168) = uVar3;
       return;
+    // 调用 FUN_418cb75c 处理参数表中的数据。
     case 0x15:
       FUN_418cb75c(*(undefined4 *)(param_1 + 4),param_4[1],*(undefined4 *)param_4[2],
                    *(undefined4 *)param_4[3]);
       return;
+    // 从参数表取值并调用 count。
     case 0x16:
       uVar3 = param_4[1];
       iVar4 = *(int *)(param_1 + 4);
@@ -280,11 +303,13 @@ void FUN_418cbef4(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
         }
       }
       return;
+    // 获取静态空模型并保存模型指针。
     case 0x17:
       iVar7 = *(int *)(param_1 + 4);
       uVar3 = QAbstractItemModelPrivate::staticEmptyModel();
       *(undefined4 *)(iVar7 + 0x100) = uVar3;
       return;
+    // 调用 FUN_4186e0ca。
     case 0x18:
       iVar7 = *(int *)(param_1 + 4);
       pQVar15 = *(QWidget **)(iVar7 + 4);
@@ -360,8 +385,11 @@ switchD_418cbf08_caseD_11:
   if (((int)((uint)*(byte *)(iVar7 + 0x120) << 0x1d) < 0) ||
      (iVar4 = FUN_418ce014(pQVar16,(QString *)&puStack_44,0x18), iVar4 == -1)) {
     switch(*(undefined4 *)(iVar7 + 0x10c)) {
+    // 与下一编号共用处理逻辑。
     case 2:
+    // 与下一编号共用处理逻辑。
     case 4:
+    // 分派至 count。
     case 5:
       iVar4 = QComboBox::count(pQVar16);
       if ((iVar4 != 0) && (iVar4 = QPersistentModelIndex::isValid(), iVar4 != 0)) {
@@ -381,14 +409,17 @@ switchD_418cbf08_caseD_11:
         }
         goto LAB_418cbb34;
       }
+    // 选择编号 0，后续由公共路径处理。
     case 1:
       iVar4 = 0;
       break;
+    // 分派至 count。
     case 3:
       iVar4 = QComboBox::count(pQVar16);
 LAB_418cbb34:
       if (iVar4 < 0) goto switchD_418cbad8_default;
       break;
+    // 分派至 count。
     case 6:
       for (iVar4 = 0; iVar6 = QComboBox::count(pQVar16), iVar4 < iVar6; iVar4 = iVar4 + 1) {
         QString::toLower();

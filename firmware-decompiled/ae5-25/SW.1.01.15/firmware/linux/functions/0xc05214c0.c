@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __blk_mq_tag_idle、__cpuhp_state_remove_instance 的调用。
+// 功能：功能未能确认；块设备的退出路径（blk_mq_exit_hctx.constprop.0），调用 __blk_mq_tag_idle、__cpuhp_state_remove_instance、blk_free_flush_queue。
 // 名称：blk_mq_exit_hctx.constprop.0
 // 地址：0xc05214c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_trylock、mutex_lock_interruptible 的调用。
+// 功能：功能未能确认；终端的写入路径（tty_write_lock），调用 mutex_trylock、mutex_lock_interruptible。
 // 名称：tty_write_lock
 // 地址：0xc055155c
 // 组件：Linux

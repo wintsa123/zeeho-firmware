@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、init_wait_entry 的调用。
+// 功能：功能未能确认；USB 设备的等待路径（usb_wait_anchor_empty_timeout），调用 __msecs_to_jiffies、init_wait_entry、prepare_to_wait_event。
 // 名称：usb_wait_anchor_empty_timeout
 // 地址：0xc05c16f0
 // 组件：Linux

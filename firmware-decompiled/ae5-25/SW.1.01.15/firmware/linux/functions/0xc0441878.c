@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __irq_domain_add 的调用。
+// 功能：功能未能确认；中断管理的创建路径（irq_domain_create_hierarchy），调用 __irq_domain_add。
 // 名称：irq_domain_create_hierarchy
 // 地址：0xc0441878
 // 组件：Linux

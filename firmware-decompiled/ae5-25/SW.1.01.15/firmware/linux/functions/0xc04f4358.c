@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_flush_file_cache、yaffs_load_current_time 的调用。
+// 功能：功能未能确认；YAFFS的刷新路径（yaffs_flush_file），调用 yaffs_flush_file_cache、yaffs_load_current_time、yaffs_update_oh。
 // 名称：yaffs_flush_file
 // 地址：0xc04f4358
 // 组件：Linux

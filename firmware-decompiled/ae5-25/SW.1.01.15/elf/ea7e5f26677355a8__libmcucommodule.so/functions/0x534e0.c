@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CfcpControl::setIntVehiclePropValue、mcucom_rx_online_time_switch_handle 的调用。
+// 功能：MCU 通信 mcucom_set_online_time_switch 中可见提交整型车辆属性。
 // 名称：mcucom_set_online_time_switch
 // 地址：0x534e0
 // 组件：libmcucommodule.so

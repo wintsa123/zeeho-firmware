@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_lookup、fuse_create_open 的调用。
+// 功能：功能未能确认；FUSE的打开路径（fuse_atomic_open），调用 fuse_lookup、fuse_create_open、fuse_mknod。
 // 名称：fuse_atomic_open
 // 地址：0xc04e26f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：进入临界区，按当前权限设置基础优先级并递增嵌套深度，首次进入时检查异常上下文。
 // 名称：FUN_0803d674
 // 地址：0x803d674
 // 组件：GD32_APP

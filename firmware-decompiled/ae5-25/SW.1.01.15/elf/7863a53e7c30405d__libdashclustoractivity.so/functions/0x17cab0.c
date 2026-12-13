@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：伪代码仅将两个输入拼接返回，未见摄像头电量显示操作，返回签名待核。
 // 名称：viewShowCameraBatt
 // 地址：0x17cab0
 // 组件：libdashclustoractivity.so

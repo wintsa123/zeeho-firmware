@@ -1,4 +1,4 @@
-// 功能：功能未能确认；遇到未实现或无法解码的指令，控制流截断。
+// 功能：功能未能确认；proc_readfd_common 附近 0xc04c8a04 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。
 // 名称：proc_readfd_common
 // 地址：0xc04c89a0
 // 组件：Linux

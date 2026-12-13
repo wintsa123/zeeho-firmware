@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d4bbb8。
+// 功能：将 光盘接口 的 Initialize 请求转交 FUN_ram_02d4c2ee，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d21456
 // 地址：0x2d21456
 // 组件：eCos

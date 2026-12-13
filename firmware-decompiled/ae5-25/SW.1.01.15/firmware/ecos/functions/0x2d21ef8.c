@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d603e2。
+// 功能：将 DVD 播放 的 Get_Bitrate 请求转交 FUN_ram_02d603e2，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d21ef8
 // 地址：0x2d21ef8
 // 组件：eCos

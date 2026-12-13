@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；MCU 通信 mcucom_tx_send_internal_version_info_timeout 中可见停止定时器。
 // 名称：mcucom_tx_send_internal_version_info_timeout
 // 地址：0x53a3c
 // 组件：libmcucommodule.so

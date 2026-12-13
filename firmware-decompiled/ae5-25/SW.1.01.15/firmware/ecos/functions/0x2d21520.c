@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d4c1d8。
+// 功能：将 光盘接口 的 DiscStandBy 请求转交 FUN_ram_02d4c1d8，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d21520
 // 地址：0x2d21520
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、is_current_pgrp_orphaned 的调用。
+// 功能：功能未能确认；终端的检查路径（__tty_check_change.part.0），调用 is_current_pgrp_orphaned、kill_pgrp。
 // 名称：__tty_check_change.part.0
 // 地址：0xc0552824
 // 组件：Linux

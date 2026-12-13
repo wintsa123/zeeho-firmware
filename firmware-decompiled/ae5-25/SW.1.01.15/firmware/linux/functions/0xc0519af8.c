@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、sched_clock 的调用。
+// 功能：功能未能确认；块设备的初始化路径（blk_rq_init），调用 __memzero、sched_clock。
 // 名称：blk_rq_init
 // 地址：0xc0519af8
 // 组件：Linux

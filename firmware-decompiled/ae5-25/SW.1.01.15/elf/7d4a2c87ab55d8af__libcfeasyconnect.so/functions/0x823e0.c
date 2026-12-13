@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、BaseDialog::sig_ask_mcu_dialog_state 的调用。
+// 功能：由 BaseDialog::qt_metacall（0x82650）转入，按元方法编号分派调用，支持按信号指针反查编号，包含参数类型查询。
 // 名称：FUN_000823e0
 // 地址：0x823e0
 // 组件：libcfeasyconnect.so
@@ -57,12 +57,15 @@ LAB_0008257a:
     return;
   }
   switch(param_3) {
+  // 分发信号 sig_ask_mcu_dialog_state。
   case 0:
     BaseDialog::sig_ask_mcu_dialog_state((ushort)param_1);
     break;
+  // 分发信号 sig_CustomDialog_ctrl。
   case 1:
     BaseDialog::sig_CustomDialog_ctrl(param_1);
     break;
+  // 分发信号 sig_MessageCenter。
   case 2:
     DIALOG_INFO::DIALOG_INFO((DIALOG_INFO *)&local_34,(DIALOG_INFO *)param_4[1]);
     local_3c = *(RefCount **)param_4[2];
@@ -70,25 +73,32 @@ LAB_0008257a:
     BaseDialog::sig_MessageCenter(param_1,(DIALOG_INFO *)&local_34,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
     goto LAB_0008244e;
+  // 从参数表取值并调用 showFaultDialog。
   case 3:
     DIALOG_INFO::DIALOG_INFO((DIALOG_INFO *)&local_34,(DIALOG_INFO *)param_4[1]);
     BaseDialog::showFaultDialog(param_1,(DIALOG_INFO *)&local_34);
     goto LAB_0008244e;
+  // 分派至 hideFaultDialog。
   case 4:
     BaseDialog::hideFaultDialog(param_1);
     break;
+  // 调用槽 slot_debugtimer。
   case 5:
     BaseDialog::slot_debugtimer(param_1);
     break;
+  // 分派至 initWarnView。
   case 6:
     BaseDialog::initWarnView(param_1);
     break;
+  // 从参数表取值并调用 showWarnView。
   case 7:
     BaseDialog::showWarnView(param_1,*(bool *)param_4[1]);
     break;
+  // 分派至 reCreatWarnView。
   case 8:
     BaseDialog::reCreatWarnView(param_1);
     break;
+  // 从参数表取出多项参数传给 addSenceItem。
   case 9:
     local_3c = *(RefCount **)param_4[1];
     local_38 = ((undefined4 *)param_4[1])[1];
@@ -108,53 +118,67 @@ LAB_0008257a:
               ((QSharedPointer<MyQGraphicsPixmapItem> *)&local_34);
     QSharedPointer<QGraphicsScene>::~QSharedPointer((QSharedPointer<QGraphicsScene> *)&local_3c);
     break;
+  // 通过函数指针转发，具体目标待核。
   case 10:
     pcVar2 = *(code **)(*(int *)param_1 + 0xd4);
     goto LAB_000824e8;
+  // 通过函数指针转发，具体目标待核。
   case 0xb:
     pcVar2 = *(code **)(*(int *)param_1 + 0xd8);
     goto LAB_000824e8;
+  // 通过函数指针转发，具体目标待核。
   case 0xc:
     puVar4 = (undefined4 *)param_4[1];
     pcVar2 = *(code **)(*(int *)param_1 + 0xdc);
     goto LAB_000824fe;
+  // 通过函数指针转发，具体目标待核。
   case 0xd:
     pcVar2 = *(code **)(*(int *)param_1 + 0xe0);
     goto LAB_000824e8;
+  // 通过函数指针转发，具体目标待核。
   case 0xe:
     pcVar2 = *(code **)(*(int *)param_1 + 0xe4);
     goto LAB_000824e8;
+  // 通过函数指针转发，具体目标待核。
   case 0xf:
     puVar4 = (undefined4 *)param_4[1];
     pcVar2 = *(code **)(*(int *)param_1 + 0xe8);
     goto LAB_000824fe;
+  // 通过函数指针转发，具体目标待核。
   case 0x10:
     pcVar2 = *(code **)(*(int *)param_1 + 0xec);
     goto LAB_000824e8;
+  // 通过函数指针转发，具体目标待核。
   case 0x11:
     pcVar2 = *(code **)(*(int *)param_1 + 0xf0);
     goto LAB_000824e8;
+  // 通过函数指针转发，具体目标待核。
   case 0x12:
     puVar4 = (undefined4 *)param_4[1];
     pcVar2 = *(code **)(*(int *)param_1 + 0xf4);
     goto LAB_000824fe;
+  // 通过函数指针转发，具体目标待核。
   case 0x13:
     pcVar2 = *(code **)(*(int *)param_1 + 0xf8);
     goto LAB_000824e8;
+  // 通过函数指针转发，具体目标待核。
   case 0x14:
     pcVar2 = *(code **)(*(int *)param_1 + 0xfc);
 LAB_000824e8:
     (*pcVar2)(param_1);
     break;
+  // 通过函数指针转发，具体目标待核。
   case 0x15:
     puVar4 = (undefined4 *)param_4[1];
     pcVar2 = *(code **)(*(int *)param_1 + 0x100);
 LAB_000824fe:
     (*pcVar2)(param_1,*puVar4);
     break;
+  // 调用槽 slots_sigCustomDialog。
   case 0x16:
     BaseDialog::slots_sigCustomDialog(param_1);
     break;
+  // 从参数表取值并调用 send_MessageCenter。
   case 0x17:
     DIALOG_INFO::DIALOG_INFO((DIALOG_INFO *)&local_34,(DIALOG_INFO *)param_4[1]);
     BaseDialog::send_MessageCenter(param_1,(DIALOG_INFO *)&local_34);

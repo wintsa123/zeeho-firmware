@@ -290,7 +290,9 @@
       "relative_path": "functions/0x11074.c",
       "sha256": "b2628e9773e53b79301c4898db46aaf3d32658cae40ff17aac5b10c5127e5e40",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001107a）"
     },
     {
       "address": "0x11080",
@@ -352,7 +354,9 @@
       "relative_path": "functions/0x11404.c",
       "sha256": "7204b480c85b20528a708fb8875ea07948d224212a619488da8316941e3ca570",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001140a）"
     },
     {
       "address": "0x11410",
@@ -363,7 +367,9 @@
       "relative_path": "functions/0x11410.c",
       "sha256": "7d8dec0e5676440cee246193c16f65787c2fdbd8343f81cca73acf536467250d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00011418）"
     },
     {
       "address": "0x1141c",
@@ -374,7 +380,9 @@
       "relative_path": "functions/0x1141c.c",
       "sha256": "cb231ee7b22a252b14872d6817dabcf300bbe771273e834e81e17b1ab88c599a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00011424）"
     },
     {
       "address": "0x11428",
@@ -385,7 +393,9 @@
       "relative_path": "functions/0x11428.c",
       "sha256": "a86a6b98206636de1ca3d2428e3c4b1f3100307e4fca010af03353f4f35ffbf8",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00011430）"
     },
     {
       "address": "0x11434",
@@ -396,7 +406,9 @@
       "relative_path": "functions/0x11434.c",
       "sha256": "ed9cac831b7468fe07e6dc0511cb4d30a1d86734346a3433bc393202d9bd3662",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001143a）"
     },
     {
       "address": "0x11440",

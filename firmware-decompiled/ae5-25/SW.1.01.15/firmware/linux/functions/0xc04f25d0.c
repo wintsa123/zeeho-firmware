@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_get_temp_buffer、yaffs_rd_chunk_tags_nand 的调用。
+// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_xattrib），调用 yaffs_get_temp_buffer、yaffs_rd_chunk_tags_nand、nval_hasvalues。
 // 名称：yaffs_get_xattrib
 // 地址：0xc04f25d0
 // 组件：Linux

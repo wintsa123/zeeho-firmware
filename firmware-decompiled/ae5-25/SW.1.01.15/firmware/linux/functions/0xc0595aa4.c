@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、scsi_vpd_inquiry 的调用。
+// 功能：功能未能确认；SCSI的附加路径（scsi_attach_vpd），调用 __kmalloc、scsi_vpd_inquiry、mutex_lock。
 // 名称：scsi_attach_vpd
 // 地址：0xc0595aa4
 // 组件：Linux

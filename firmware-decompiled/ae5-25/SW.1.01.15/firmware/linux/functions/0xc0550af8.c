@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、devm_kmalloc 的调用。
+// 功能：功能未能确认；时钟框架的注册路径（clk_register_gpio），调用 kmem_cache_alloc、devm_kmalloc、gpio_request_one。
 // 名称：clk_register_gpio
 // 地址：0xc0550af8
 // 组件：Linux

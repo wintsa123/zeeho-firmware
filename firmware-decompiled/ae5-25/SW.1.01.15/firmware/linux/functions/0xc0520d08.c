@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_init_tags、__kmalloc 的调用。
+// 功能：功能未能确认；块设备的初始化路径（blk_mq_init_rq_map），调用 blk_mq_init_tags、__kmalloc、blk_mq_free_tags。
 // 名称：blk_mq_init_rq_map
 // 地址：0xc0520d08
 // 组件：Linux

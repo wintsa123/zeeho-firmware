@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、__request_resource 的调用。
+// 功能：功能未能确认；设备资源管理的申请路径（devm_request_resource），调用 devres_alloc_node、__request_resource、devres_add。
 // 名称：devm_request_resource
 // 地址：0xc0421c14
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；块设备的申请路径（__blk_complete_request），调用 software_udf、raise_softirq_irqoff。
 // 名称：__blk_complete_request
 // 地址：0xc051ffa8
 // 组件：Linux

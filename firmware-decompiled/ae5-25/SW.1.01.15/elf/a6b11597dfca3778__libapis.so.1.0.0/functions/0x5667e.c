@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiControlPrivate::staScan 的调用。
+// 功能：无线连接接口 staScan 调用 WifiControlPrivate::staScan。
 // 名称：staScan
 // 地址：0x5667e
 // 组件：libapis.so.1.0.0

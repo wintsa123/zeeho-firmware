@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、DataDefault::getDefault 的调用。
+// 功能：蓝牙服务 readdiscoverMode 中可见读取持久化设置。
 // 名称：readdiscoverMode
 // 地址：0x3943c
 // 组件：libbluetoothmodule.so

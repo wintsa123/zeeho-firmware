@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_prepare_enable、clk_core_prepare 的调用。
+// 功能：功能未能确认；时钟框架的变更路径（clk_change_rate），调用 clk_core_prepare_enable、clk_core_prepare、clk_enable_lock。
 // 名称：clk_change_rate
 // 地址：0xc054e3d8
 // 组件：Linux

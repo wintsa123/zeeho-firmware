@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、try_module_get 的调用。
+// 功能：功能未能确认；USB 设备的打开路径（usb_open），调用 down_read、try_module_get、module_put。
 // 名称：usb_open
 // 地址：0xc05c5c24
 // 组件：Linux

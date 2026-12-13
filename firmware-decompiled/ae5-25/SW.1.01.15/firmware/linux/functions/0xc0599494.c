@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_free_table_chained 的调用。
+// 功能：功能未能确认；SCSI的释放路径（scsi_mq_free_sgtables），调用 sg_free_table_chained。
 // 名称：scsi_mq_free_sgtables
 // 地址：0xc0599494
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_resize_file、yaffs_update_oh 的调用。
+// 功能：功能未能确认；YAFFS的设置路径（yaffs_set_attribs），调用 yaffs_resize_file、yaffs_update_oh。
 // 名称：yaffs_set_attribs
 // 地址：0xc04f7860
 // 组件：Linux

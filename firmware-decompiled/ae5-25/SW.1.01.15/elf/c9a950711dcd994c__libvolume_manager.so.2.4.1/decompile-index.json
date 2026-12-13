@@ -499,7 +499,9 @@
       "relative_path": "functions/0x13010.c",
       "sha256": "5f598d87b4486030a4d2f4c91d2294cb3749e76fb00c1389068194a786f2687d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00013016）"
     },
     {
       "address": "0x13018",
@@ -519,7 +521,9 @@
       "qualified_name": "sp_volume::SPVolumeManagerImpl::shutdown",
       "relative_path": "functions/0x1302a.c",
       "sha256": "71c170a48481cea0fadafe2bba27a978cabd433899f2a54ab4e29c8c3e409f61",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00013030）"
     },
     {
       "address": "0x13032",
@@ -539,7 +543,9 @@
       "qualified_name": "sp_volume::SPVolumeManagerImpl::getVolumeCount",
       "relative_path": "functions/0x13044.c",
       "sha256": "1cbaaafaab6e6111a622af8b5711f3748dfedd30f0e769b5ee3d52f379d9310b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001304a）"
     },
     {
       "address": "0x1304c",
@@ -559,7 +565,9 @@
       "qualified_name": "sp_volume::SPVolumeManagerImpl::setConfigFile",
       "relative_path": "functions/0x1305e.c",
       "sha256": "36ac399dbeab99abc74a72b96e0db3d40f72ad0d76facb96fce113084c31c7a3",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00013064）"
     },
     {
       "address": "0x13066",
@@ -683,7 +691,9 @@
       "relative_path": "functions/0x131fc.c",
       "sha256": "c46be010e64ec96ca68ff88a59742e7a4734da154ffb7483ac32baaa21a1bd22",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001324a）"
     },
     {
       "address": "0x13270",

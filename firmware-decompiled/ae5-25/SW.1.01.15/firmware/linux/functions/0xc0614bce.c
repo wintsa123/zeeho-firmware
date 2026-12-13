@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__memzero 的调用。
+// 功能：功能未能确认；USB 设备的设置路径（usb_hub_level_set_show），调用 __memzero、num_to_str、seq_printf。
 // 名称：usb_hub_level_set_show
 // 地址：0xc0614bce
 // 组件：Linux

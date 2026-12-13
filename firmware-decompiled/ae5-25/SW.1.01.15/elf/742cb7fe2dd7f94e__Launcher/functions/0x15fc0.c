@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ActivityManager::runDefaultActivty、spappframework::ModuleManager::self 的调用。
+// 功能：直接启动默认活动并接入模块服务就绪回调。
 // 名称：directStart
 // 地址：0x15fc0
 // 组件：Launcher

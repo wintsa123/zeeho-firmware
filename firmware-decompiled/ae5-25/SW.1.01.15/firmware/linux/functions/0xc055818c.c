@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tty_buffer_request_room、mmiocpy 的调用。
+// 功能：功能未能确认；终端的插入路径（tty_insert_flip_string_flags），调用 __tty_buffer_request_room。
 // 名称：tty_insert_flip_string_flags
 // 地址：0xc055818c
 // 组件：Linux

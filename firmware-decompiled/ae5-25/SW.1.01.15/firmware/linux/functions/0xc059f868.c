@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_sdev_device、blk_pre_runtime_suspend 的调用。
+// 功能：功能未能确认；SCSI的挂起路径（scsi_runtime_suspend），调用 scsi_is_sdev_device、blk_pre_runtime_suspend、blk_post_runtime_suspend。
 // 名称：scsi_runtime_suspend
 // 地址：0xc059f868
 // 组件：Linux

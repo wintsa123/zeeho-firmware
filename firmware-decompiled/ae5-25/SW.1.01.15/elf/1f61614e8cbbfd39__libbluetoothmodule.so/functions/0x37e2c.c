@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：按设备和电话事件分派回调，通知电话信号强度等状态变化。
 // 名称：BTPhoneCBK
 // 地址：0x37e2c
 // 组件：libbluetoothmodule.so

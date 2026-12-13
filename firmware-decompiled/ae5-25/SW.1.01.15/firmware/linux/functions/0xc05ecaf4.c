@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、strlcpy 的调用。
+// 功能：功能未能确认；I²C 总线的新建路径（i2c_new_device），调用 kmem_cache_alloc、dev_err、i2c_check_addr_busy。
 // 名称：i2c_new_device
 // 地址：0xc05ecaf4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QString 的调用。
+// 功能：TimeSetting UpdataTimeStr 中可见取本地化文本、请求重绘。
 // 名称：UpdataTimeStr
 // 地址：0x143aa4
 // 组件：libdashclustoractivity.so

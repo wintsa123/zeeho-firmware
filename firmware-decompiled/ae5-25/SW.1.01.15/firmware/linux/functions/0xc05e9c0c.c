@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_try_to_cancel、__divsi3 的调用。
+// 功能：功能未能确认；实时时钟的更新路径（rtc_update_hrtimer），调用 hrtimer_try_to_cancel、__divsi3、hrtimer_start_range_ns。
 // 名称：rtc_update_hrtimer
 // 地址：0xc05e9c0c
 // 组件：Linux

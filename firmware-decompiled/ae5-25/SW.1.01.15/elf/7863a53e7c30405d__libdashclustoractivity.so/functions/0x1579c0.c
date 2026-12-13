@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、DeviceListModel::GetIdByRow 的调用。
+// 功能：无线设备 ModeaddOperator 中可见显示控件、隐藏控件、请求重绘，间接调用目标待核。
 // 名称：ModeaddOperator
 // 地址：0x1579c0
 // 组件：libdashclustoractivity.so

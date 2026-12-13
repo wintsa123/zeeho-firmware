@@ -2369,7 +2369,9 @@
       "relative_path": "functions/0x1c454.c",
       "sha256": "6bcfd489044ad55f032c97d88eba15e2477701ac555b10fd8446c10e792242de",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001c46a）"
     },
     {
       "address": "0x1c470",
@@ -2826,7 +2828,9 @@
       "relative_path": "functions/0x1d5e8.c",
       "sha256": "437a95fd7b749941c28a550ea9851e6164b74705f9bae951963056e6b6f6bade",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001d626）"
     },
     {
       "address": "0x1d630",
@@ -3024,7 +3028,9 @@
       "relative_path": "functions/0x1ea88.c",
       "sha256": "07083a8692b475e0541c1bcd6cb3366727ed4b4638f084acecf61309ce702f29",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001eace）"
     },
     {
       "address": "0x1eb74",
@@ -3608,7 +3614,9 @@
       "relative_path": "functions/0x21030.c",
       "sha256": "5b88273b64ebe6ba857dc71411d21d43ecc0aece19356310a989f459ea22af5f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00021048）"
     },
     {
       "address": "0x2104c",
@@ -4194,7 +4202,9 @@
       "relative_path": "functions/0x22080.c",
       "sha256": "73c553f184e3f58f9185dc07dcb0f845e805981915a975c3ca567cb606ec7ecf",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000220ae）"
     },
     {
       "address": "0x220b0",
@@ -4216,7 +4226,9 @@
       "relative_path": "functions/0x2210c.c",
       "sha256": "283d44727721861e0e1dcd397229b96a33814afdecbbc67815bb9c31a04270db",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002214c、0x0002215a）"
     },
     {
       "address": "0x2215c",
@@ -4345,7 +4357,9 @@
       "relative_path": "functions/0x22444.c",
       "sha256": "2e3e26f7e75687b34eabc3fd458396b8286c4459380543dfd60a2020ee9b939f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002248c）"
     },
     {
       "address": "0x224ac",

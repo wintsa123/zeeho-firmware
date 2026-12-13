@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：功能未能确认；蓝牙模块接口 btRemoveBond 通过 LAB_0002a4b4 间接转交，实际处理方法待核。
 // 名称：btRemoveBond
 // 地址：0x2b702
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mtd_read_oob 的调用。
+// 功能：功能未能确认；YAFFS的读取路径（yaffs_mtd_read），调用 __memzero、mtd_read_oob。
 // 名称：yaffs_mtd_read
 // 地址：0xc04f6ffc
 // 组件：Linux

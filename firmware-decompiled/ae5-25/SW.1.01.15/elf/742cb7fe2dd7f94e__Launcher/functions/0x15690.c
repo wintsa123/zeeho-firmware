@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QString::QString 的调用。
+// 功能：从设置读取右侧布局选项并转换为布尔值，记录布局状态。
 // 名称：exeLayout
 // 地址：0x15690
 // 组件：Launcher

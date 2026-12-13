@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；USB 设备的保存路径（usb_store_new_id），调用 kmem_cache_alloc、driver_attach。
 // 名称：usb_store_new_id
 // 地址：0xc05c37c0
 // 组件：Linux

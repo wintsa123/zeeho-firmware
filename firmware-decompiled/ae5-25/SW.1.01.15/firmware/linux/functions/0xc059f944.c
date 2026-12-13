@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_remove、blk_mq_freeze_queue 的调用。
+// 功能：功能未能确认；SCSI的释放路径（scsi_disk_release），调用 ida_remove、blk_mq_freeze_queue、blk_mq_unfreeze_queue。
 // 名称：scsi_disk_release
 // 地址：0xc059f944
 // 组件：Linux

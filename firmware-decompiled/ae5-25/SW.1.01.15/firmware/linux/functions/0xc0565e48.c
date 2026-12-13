@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mutex_lock 的调用。
+// 功能：功能未能确认；串口的添加路径（uart_add_one_port），调用 software_udf、mutex_lock、__init_waitqueue_head。
 // 名称：uart_add_one_port
 // 地址：0xc0565e48
 // 组件：Linux

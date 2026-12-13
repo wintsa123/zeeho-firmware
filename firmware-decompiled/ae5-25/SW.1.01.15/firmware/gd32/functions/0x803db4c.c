@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：功能未能确认；涉及系统控制寄存器，写入控制字 0xe000ed04；可见进入临界区、退出临界区。
 // 名称：FUN_0803db4c
 // 地址：0x803db4c
 // 组件：GD32_APP

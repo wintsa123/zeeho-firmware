@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOM_SIGNAL_CAR_LANGUAGE、QMessageLogger::debug 的调用。
+// 功能：比较语言设置与缓存，发生变化时更新对象并发出 MCUCOM_SIGNAL_CAR_LANGUAGE。
 // 名称：mcucom_rx_RspLanguage
 // 地址：0x4aca0
 // 组件：libmcucommodule.so

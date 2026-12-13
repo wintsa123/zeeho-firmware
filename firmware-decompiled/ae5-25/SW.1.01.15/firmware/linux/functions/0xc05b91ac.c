@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_create_sysfs_dev_files、usb_create_sysfs_intf_files 的调用。
+// 功能：功能未能确认；USB 设备的通知路径（usb_bus_notify），调用 usb_create_sysfs_dev_files、usb_create_sysfs_intf_files、usb_remove_sysfs_dev_files。
 // 名称：usb_bus_notify
 // 地址：0xc05b91ac
 // 组件：Linux

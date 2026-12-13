@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d6057e。
+// 功能：将 DVD 播放 的 GetCurPlayBackBitRateKbps 请求转交 FUN_ram_02d6057e，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d22114
 // 地址：0x2d22114
 // 组件：eCos

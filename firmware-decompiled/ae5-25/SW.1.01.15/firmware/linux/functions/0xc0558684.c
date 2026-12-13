@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；终端的关闭路径（tty_port_shutdown），调用 mutex_lock、mutex_unlock。
 // 名称：tty_port_shutdown
 // 地址：0xc0558684
 // 组件：Linux

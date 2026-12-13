@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：基础主题 viewShowDrivingMode 中可见显示图形项。
 // 名称：viewShowDrivingMode
 // 地址：0x5fc80
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、MCUCOMModule::GetInstance 的调用。
+// 功能：功能未能确认；平台主题 slots_FestivalEggsFree 中可见停止定时器。
 // 名称：slots_FestivalEggsFree
 // 地址：0xd5c18
 // 组件：libdashclustoractivity.so

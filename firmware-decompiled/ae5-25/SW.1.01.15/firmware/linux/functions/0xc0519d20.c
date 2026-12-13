@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancel_delayed_work 的调用。
+// 功能：功能未能确认；块设备的停止路径（blk_stop_queue），调用 cancel_delayed_work。
 // 名称：blk_stop_queue
 // 地址：0xc0519d20
 // 组件：Linux

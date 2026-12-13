@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_disable_hotplug、kobject_get 的调用。
+// 功能：功能未能确认；块设备的注册路径（blk_mq_register_dev），调用 blk_mq_disable_hotplug、kobject_get、kobject_add。
 // 名称：blk_mq_register_dev
 // 地址：0xc052333c
 // 组件：Linux

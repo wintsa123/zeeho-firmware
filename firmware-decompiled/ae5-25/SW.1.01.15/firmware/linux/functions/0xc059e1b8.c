@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_create_file、transport_setup_device 的调用。
+// 功能：功能未能确认；SCSI的添加路径（scsi_sysfs_add_host），调用 device_create_file、transport_setup_device、transport_add_device。
 // 名称：scsi_sysfs_add_host
 // 地址：0xc059e1b8
 // 组件：Linux

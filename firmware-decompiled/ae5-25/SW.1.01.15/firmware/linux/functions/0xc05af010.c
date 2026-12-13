@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_check_wp_part_0、nand_fill_oob 的调用。
+// 功能：功能未能确认；NAND的写入路径（nand_do_write_oob），调用 nand_check_wp_part_0、nand_fill_oob。
 // 名称：nand_do_write_oob
 // 地址：0xc05af010
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__irq_set_trigger 的调用。
+// 功能：功能未能确认；中断管理的设置路径（__irq_do_set_handler），调用 warn_slowpath_null、__irq_set_trigger、irq_startup。
 // 名称：__irq_do_set_handler
 // 地址：0xc0440c74
 // 组件：Linux

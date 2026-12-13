@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、sp_tset_lock 的调用。
+// 功能：功能未能确认；GPIO 引脚的设置路径（gpio_set_first），调用 sp_tset_lock、sp_tset_unlock。
 // 名称：gpio_set_first
 // 地址：0xc05485b8
 // 组件：Linux

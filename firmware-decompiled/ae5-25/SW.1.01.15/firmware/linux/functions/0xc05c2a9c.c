@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_intf_ep_devs、device_del 的调用。
+// 功能：功能未能确认；USB 设备的禁用路径（usb_disable_device），调用 remove_intf_ep_devs、device_del、put_device。
 // 名称：usb_disable_device
 // 地址：0xc05c2a9c
 // 组件：Linux

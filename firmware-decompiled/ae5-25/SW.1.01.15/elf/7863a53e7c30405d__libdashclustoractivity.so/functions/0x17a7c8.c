@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：沿下一节点指针遍历二维码链表并返回节点总数。
 // 名称：QRcode_List_size
 // 地址：0x17a7c8
 // 组件：libdashclustoractivity.so

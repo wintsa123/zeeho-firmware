@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_device 的调用。
+// 功能：功能未能确认；SCSI的入队路径（scsi_device_from_queue），调用 get_device。
 // 名称：scsi_device_from_queue
 // 地址：0xc0599670
 // 组件：Linux

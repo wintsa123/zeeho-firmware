@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toLatin1_helper 的调用。
+// 功能：将字符串和结果缓冲区转交给 toLatin1_helper，输出 Latin-1 字节序列。
 // 名称：toLatin1
 // 地址：0x414d38d0
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、uphy_init 的调用。
+// 功能：功能未能确认；USB 设备的初始化路径（usb_delay_init_uphy），调用 uphy_init、platform_device_register、device_create_file。
 // 名称：usb_delay_init_uphy
 // 地址：0xc0614f2c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_read_time、seq_printf 的调用。
+// 功能：功能未能确认；实时时钟的生成输出路径（rtc_proc_show），调用 rtc_read_time、seq_printf、rtc_read_alarm。
 // 名称：rtc_proc_show
 // 地址：0xc05eaec4
 // 组件：Linux

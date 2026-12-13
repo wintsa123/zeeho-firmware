@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QVariant::QVariant 的调用。
+// 功能：功能未能确认；平台主题 AnimationMEDAL_Init 中可见建立信号连接。
 // 名称：AnimationMEDAL_Init
 // 地址：0xcf5d4
 // 组件：libdashclustoractivity.so

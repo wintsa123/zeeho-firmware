@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：功能未能确认；I²C 总线的初始化路径（i2c_init），调用 down_write、up_write、bus_register。
 // 名称：i2c_init
 // 地址：0xc07eceb8
 // 组件：Linux

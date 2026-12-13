@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkUint8AndEmitSignalInt、checkUint8AndEmitSignalIntWithBit 的调用。
+// 功能：处理指示灯状态，关联位域提取与信号 MCUCOM_SIGNAL_LAMP_ABS_off、MCUCOM_SIGNAL_LAMP_ABS_fault、MCUCOM_SIGNAL_LAMP_camera 等。
 // 名称：mcucom_rx_indicator_lamp_handle
 // 地址：0x57204
 // 组件：libmcucommodule.so

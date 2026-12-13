@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_flush_plug_list 的调用。
+// 功能：功能未能确认；块设备的轮询路径（blk_poll），调用 blk_flush_plug_list。
 // 名称：blk_poll
 // 地址：0xc051c648
 // 组件：Linux

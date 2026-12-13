@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：功能未能确认；帧缓冲的生成输出路径（fb_seq_show），调用 seq_printf。
 // 名称：fb_seq_show
 // 地址：0xc054ac5c
 // 组件：Linux

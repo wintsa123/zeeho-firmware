@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、cancel_work_sync 的调用。
+// 功能：功能未能确认；块设备的同步路径（blk_sync_queue），调用 del_timer、cancel_work_sync、cancel_delayed_work_sync。
 // 名称：blk_sync_queue
 // 地址：0xc051a6a4
 // 组件：Linux

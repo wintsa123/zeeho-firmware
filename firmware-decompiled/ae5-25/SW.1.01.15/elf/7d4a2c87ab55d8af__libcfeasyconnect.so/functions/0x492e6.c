@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
+// 功能：向调试文本流写入参数，并按自动空格标志决定是否追加分隔空格。
 // 名称：operator<<
 // 地址：0x492e6
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SystemUpgrade InitWidget 中可见取本地化文本、更新标签文本、请求重绘，间接调用目标待核。
 // 名称：InitWidget
 // 地址：0x15fd28
 // 组件：libdashclustoractivity.so

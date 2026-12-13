@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_MainMenu setupUi 中可见更新标签文本。
 // 名称：setupUi
 // 地址：0x1141ac
 // 组件：libdashclustoractivity.so

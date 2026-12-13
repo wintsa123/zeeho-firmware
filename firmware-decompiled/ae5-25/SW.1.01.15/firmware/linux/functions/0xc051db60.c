@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_congestion_threshold 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_queue_make_request），调用 blk_queue_congestion_threshold。
 // 名称：blk_queue_make_request
 // 地址：0xc051db60
 // 组件：Linux

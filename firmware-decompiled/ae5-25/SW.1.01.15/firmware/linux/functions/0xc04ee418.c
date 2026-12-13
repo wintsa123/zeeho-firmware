@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_flush_file 的调用。
+// 功能：功能未能确认；YAFFS的刷新路径（yaffs_flush_super），调用 yaffs_flush_file、yaffs_update_dirty_dirs、yaffs_flush_whole_cache。
 // 名称：yaffs_flush_super
 // 地址：0xc04ee418
 // 组件：Linux

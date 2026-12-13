@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_resume、HintPreloadData 的调用。
+// 功能：功能未能确认；中断管理的获取路径（irq_chip_pm_get），调用 __pm_runtime_resume。
 // 名称：irq_chip_pm_get
 // 地址：0xc0441104
 // 组件：Linux

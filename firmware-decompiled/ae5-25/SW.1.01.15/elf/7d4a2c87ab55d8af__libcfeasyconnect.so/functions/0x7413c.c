@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：仪表主控件 slots_lock_error 中可见启动定时器、停止定时器，间接调用目标待核。
 // 名称：slots_lock_error
 // 地址：0x7413c
 // 组件：libcfeasyconnect.so

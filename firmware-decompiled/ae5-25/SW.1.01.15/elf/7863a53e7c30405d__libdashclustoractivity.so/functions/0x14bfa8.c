@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QWidget::update 的调用。
+// 功能：功能未能确认；SystemInfo slot_VERSION_MOTOR 中可见请求重绘，间接调用目标待核。
 // 名称：slot_VERSION_MOTOR
 // 地址：0x14bfa8
 // 组件：libdashclustoractivity.so

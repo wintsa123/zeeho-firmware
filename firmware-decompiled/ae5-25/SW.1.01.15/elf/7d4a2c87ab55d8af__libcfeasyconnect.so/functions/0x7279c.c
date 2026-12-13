@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：功能未能确认；仪表主控件接口 slots_lamp_mcu_motor_self_study 通过 LAB_00045fc0 间接转交，实际处理方法待核。
 // 名称：slots_lamp_mcu_motor_self_study
 // 地址：0x7279c
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xattr_permission、xattr_resolve_name 的调用。
+// 功能：功能未能确认；虚拟文件系统的分配路径（vfs_getxattr_alloc），调用 xattr_permission、xattr_resolve_name、__memzero。
 // 名称：vfs_getxattr_alloc
 // 地址：0xc04a9538
 // 组件：Linux

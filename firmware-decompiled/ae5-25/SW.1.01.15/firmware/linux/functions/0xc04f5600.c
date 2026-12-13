@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_do_endian_u32 的调用。
+// 功能：功能未能确认；YAFFS的载入路径（yaffs_oh_size_load），调用 yaffs_do_endian_u32。
 // 名称：yaffs_oh_size_load
 // 地址：0xc04f5600
 // 组件：Linux

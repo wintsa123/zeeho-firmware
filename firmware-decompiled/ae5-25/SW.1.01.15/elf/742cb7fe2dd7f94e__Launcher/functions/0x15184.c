@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::QMessageLogger、QMessageLogger::debug 的调用。
+// 功能：应用显示配置，取得隐式规则、模块和活动管理器实例，创建 SystemStartup 并启动后台流程。
 // 名称：start
 // 地址：0x15184
 // 组件：Launcher

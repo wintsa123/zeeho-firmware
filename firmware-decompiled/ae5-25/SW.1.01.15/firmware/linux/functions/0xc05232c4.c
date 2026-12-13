@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_unregister_hctx_part_0、kobject_put 的调用。
+// 功能：功能未能确认；块设备的注销路径（__blk_mq_unregister_dev），调用 blk_mq_unregister_hctx_part_0、kobject_put、kobject_uevent。
 // 名称：__blk_mq_unregister_dev
 // 地址：0xc05232c4
 // 组件：Linux

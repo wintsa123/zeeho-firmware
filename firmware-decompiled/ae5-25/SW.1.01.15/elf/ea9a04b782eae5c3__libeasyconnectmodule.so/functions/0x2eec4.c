@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：按 SDK 连接状态切换投屏活动状态，在部分分支停止镜像并更新主屏资源，实例为空时记录日志后返回。
 // 名称：OnSdkConnectStatusHandler
 // 地址：0x2eec4
 // 组件：libeasyconnectmodule.so

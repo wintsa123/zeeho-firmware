@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_pm_domain_detach 的调用。
+// 功能：功能未能确认；平台设备的移除路径（platform_drv_remove），调用 dev_pm_domain_detach。
 // 名称：platform_drv_remove
 // 地址：0xc0586804
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_vpd_inquiry 的调用。
+// 功能：功能未能确认；SCSI的获取路径（scsi_get_vpd_page），调用 scsi_vpd_inquiry。
 // 名称：scsi_get_vpd_page
 // 地址：0xc05952f8
 // 组件：Linux

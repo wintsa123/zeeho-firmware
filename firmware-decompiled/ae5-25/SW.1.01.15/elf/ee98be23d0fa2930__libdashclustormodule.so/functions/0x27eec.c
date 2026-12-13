@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将底层文本流交给传入的操作函数，随后返回当前调试流。
 // 名称：operator<<
 // 地址：0x27eec
 // 组件：libdashclustormodule.so

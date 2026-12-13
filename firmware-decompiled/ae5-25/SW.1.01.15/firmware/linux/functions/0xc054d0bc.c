@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_get_sys、clkdev_create 的调用。
+// 功能：功能未能确认；时钟框架的添加路径（clk_add_alias），调用 clk_get_sys、clkdev_create、__clk_put。
 // 名称：clk_add_alias
 // 地址：0xc054d0bc
 // 组件：Linux

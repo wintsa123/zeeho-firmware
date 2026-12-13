@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：根据延时参数把任务移入等待状态，必要时请求 PendSV 进行任务切换。
 // 名称：FUN_0803e770
 // 地址：0x803e770
 // 组件：GD32_APP

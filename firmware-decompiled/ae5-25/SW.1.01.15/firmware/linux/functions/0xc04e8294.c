@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtoul_from_user、capable 的调用。
+// 功能：功能未能确认；FUSE的写入路径（fuse_conn_limit_write.constprop.0），调用 kstrtoul_from_user。
 // 名称：fuse_conn_limit_write.constprop.0
 // 地址：0xc04e8294
 // 组件：Linux

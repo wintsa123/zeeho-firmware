@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、clk_core_enable 的调用。
+// 功能：功能未能确认；时钟框架的启用路径（clk_core_enable），调用 warn_slowpath_null、clk_core_disable。
 // 名称：clk_core_enable
 // 地址：0xc054d780
 // 组件：Linux

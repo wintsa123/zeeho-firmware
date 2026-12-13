@@ -558,7 +558,9 @@
       "relative_path": "functions/0x12160.c",
       "sha256": "8d8b925cc9d92e0d303f9e904fbdab5bfef9d88e72e1a396c46c9c5362083588",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012190）"
     },
     {
       "address": "0x123e4",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_get_device、__memzero 的调用。
+// 功能：功能未能确认；NAND的写入路径（nand_write），调用 nand_get_device、__memzero、nand_do_write_ops。
 // 名称：nand_write
 // 地址：0xc05af5b4
 // 组件：Linux

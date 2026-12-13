@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedType、DataMemoryBarrier 的调用。
+// 功能：按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。
 // 名称：qRegisterMetaType<std::vector<_Pair_List,std::allocator<_Pair_List>>>
 // 地址：0x391ec
 // 组件：libdashclustormodule.so

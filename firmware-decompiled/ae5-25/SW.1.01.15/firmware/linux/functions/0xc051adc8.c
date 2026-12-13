@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；块设备的获取路径（blk_get_request），调用 blk_mq_alloc_request、software_udf、create_task_io_context。
 // 名称：blk_get_request
 // 地址：0xc051adc8
 // 组件：Linux

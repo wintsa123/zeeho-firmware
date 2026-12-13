@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、QTimer::stop 的调用。
+// 功能：功能未能确认；无线连接 slots_refresh_scan 中可见停止定时器，间接调用目标待核。
 // 名称：slots_refresh_scan
 // 地址：0x56d98
 // 组件：libapis.so.1.0.0

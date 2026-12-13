@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、__aeabi_uidivmod 的调用。
+// 功能：功能未能确认；USB 设备的提交路径（usb_submit_urb），调用 warn_slowpath_fmt、__aeabi_uidivmod、sg_next。
 // 名称：usb_submit_urb
 // 地址：0xc05c1250
 // 组件：Linux

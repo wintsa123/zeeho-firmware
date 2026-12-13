@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、strcmp 的调用。
+// 功能：功能未能确认；YAFFS的解析路径（yaffs_parse_options），调用 __memzero。
 // 名称：yaffs_parse_options
 // 地址：0xc04fadb8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：功能未能确认；终端的等待路径（tty_wait_until_sent），调用 init_wait_entry、prepare_to_wait_event、schedule_timeout。
 // 名称：tty_wait_until_sent
 // 地址：0xc0556d10
 // 组件：Linux

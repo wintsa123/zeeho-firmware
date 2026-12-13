@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::getInstance、Connection 的调用。
+// 功能：功能未能确认；弹窗控制 bindMcuModule 中可见启动定时器。
 // 名称：bindMcuModule
 // 地址：0x31fe4
 // 组件：libmcucommodule.so

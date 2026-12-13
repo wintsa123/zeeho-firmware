@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、BleControl::signalFrontWheelInfo 的调用。
+// 功能：由 BleControl::qt_metacall（0x41fb8）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_00041cec
 // 地址：0x41cec
 // 组件：libdashclustormodule.so
@@ -20,62 +20,81 @@ void FUN_00041cec(BleControl *param_1,int param_2,undefined4 param_3,undefined4 
   if (param_2 == 0) {
     bVar1 = SUB41(param_1,0);
     switch(param_3) {
+    // 从参数表取出多项参数传给 signalFrontWheelInfo。
     case 0:
       BleControl::signalFrontWheelInfo
                 ((int)param_1,*(int *)param_4[1],*(int *)param_4[2],*(int *)param_4[3]);
       break;
+    // 从参数表取出多项参数传给 signalRearWheelInfo。
     case 1:
       BleControl::signalRearWheelInfo
                 ((int)param_1,*(int *)param_4[1],*(int *)param_4[2],*(int *)param_4[3]);
       break;
+    // 从参数表取值并调用 isDeviceIdLearn。
     case 2:
       BleControl::isDeviceIdLearn(bVar1,*(bool *)param_4[1]);
       break;
+    // 分派至 signalFrontWheelLoss。
     case 3:
       BleControl::signalFrontWheelLoss(param_1);
       break;
+    // 分派至 signalRearWheelLoss。
     case 4:
       BleControl::signalRearWheelLoss(param_1);
       break;
+    // 从参数表取出多项参数传给 signalAdapterWheelDevice。
     case 5:
       BleControl::signalAdapterWheelDevice(param_1,*(char **)param_4[1],*(char **)param_4[2]);
       break;
+    // 分派至 signalAdapterDeviceFailed。
     case 6:
       BleControl::signalAdapterDeviceFailed(param_1);
       break;
+    // 分派至 signalFrontIsLearn。
     case 7:
       BleControl::signalFrontIsLearn(bVar1);
       break;
+    // 分派至 signalRearIsLearn。
     case 8:
       BleControl::signalRearIsLearn(bVar1);
       break;
+    // 从参数表取值并调用 signalFrontWheelLeakage。
     case 9:
       BleControl::signalFrontWheelLeakage(param_1,*(int *)param_4[1]);
       break;
+    // 从参数表取值并调用 signalRearWheelLeakage。
     case 10:
       BleControl::signalRearWheelLeakage(param_1,*(int *)param_4[1]);
       break;
+    // 分派至 slotFrontWheelLoss。
     case 0xb:
       BleControl::slotFrontWheelLoss(param_1);
       break;
+    // 分派至 slotRearWheelLoss。
     case 0xc:
       BleControl::slotRearWheelLoss(param_1);
       break;
+    // 分派至 slotRestarDiscovery。
     case 0xd:
       BleControl::slotRestarDiscovery(param_1);
       break;
+    // 分派至 slotAdapterTimeout。
     case 0xe:
       BleControl::slotAdapterTimeout(param_1);
       break;
+    // 分派至 slotFrontLeakage。
     case 0xf:
       BleControl::slotFrontLeakage(param_1);
       break;
+    // 分派至 slotRearLeakage。
     case 0x10:
       BleControl::slotRearLeakage(param_1);
       break;
+    // 从参数表取值并调用 adapterDevice。
     case 0x11:
       BleControl::adapterDevice(param_1,*(uchar *)param_4[1]);
       break;
+    // 从参数表取值并调用 slotsDeivceIds。
     case 0x12:
       piVar5 = (int *)param_4[1];
       uVar4 = piVar5[1] - *piVar5;
@@ -103,15 +122,19 @@ void FUN_00041cec(BleControl *param_1,int param_2,undefined4 param_3,undefined4 
         operator_delete(local_1c);
       }
       break;
+    // 从参数表取值并调用 updateSpeed。
     case 0x13:
       BleControl::updateSpeed(param_1,*(int *)param_4[1]);
       break;
+    // 分派至 initSetting。
     case 0x14:
       BleControl::initSetting(param_1);
       break;
+    // 分派至 test1。
     case 0x15:
       BleControl::test1(param_1);
       break;
+    // 分派至 test2。
     case 0x16:
       BleControl::test2(param_1);
     }

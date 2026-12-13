@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_mtd_device 的调用。
+// 功能：功能未能确认；YAFFS的归还路径（yaffs_put_mtd_device），调用 put_mtd_device。
 // 名称：yaffs_put_mtd_device
 // 地址：0xc04f73d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BaseTheme::viewShowCCSLight、QGraphicsItem::show 的调用。
+// 功能：DashTheme01 viewShowCCSLight 中可见显示图形项。
 // 名称：viewShowCCSLight
 // 地址：0x4bd14
 // 组件：libcfeasyconnect.so

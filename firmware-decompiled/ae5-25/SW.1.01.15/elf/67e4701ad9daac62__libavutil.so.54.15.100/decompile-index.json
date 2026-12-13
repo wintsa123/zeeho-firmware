@@ -2840,7 +2840,9 @@
       "mode": "Thumb",
       "relative_path": "functions/0x21990.c",
       "sha256": "ac738bc75781e212e591517593d3faf0d38868c6fb1868c459c54524f20b3b29",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00021994）"
     },
     {
       "address": "0x21998",
@@ -3096,7 +3098,9 @@
       "relative_path": "functions/0x23204.c",
       "sha256": "cd4f52ce61bfa8151d116b71aa4e4871decdfc2295e48f5bcf789b24a2284261",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00023214）"
     },
     {
       "address": "0x23220",
@@ -3702,7 +3706,9 @@
       "relative_path": "functions/0x25d50.c",
       "sha256": "9a3565fc182ff872fb0e977569a3f9495c87ab66ba5f8f0c6f7eab293cdbc661",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00025d56）"
     },
     {
       "address": "0x25d5c",
@@ -3712,7 +3718,9 @@
       "relative_path": "functions/0x25d5c.c",
       "sha256": "84e53676d9d676197b01514aebc3864e91220b6253fa19d4dcc35b2303f688e0",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00025d62）"
     },
     {
       "address": "0x25d68",
@@ -5330,7 +5338,9 @@
       "relative_path": "functions/0x3e158.c",
       "sha256": "0411c039b8f66fd9a1372f20c62b7e0fabeab4435daecd15affed42572796fd4",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0003e188）"
     },
     {
       "address": "0x3e3b4",
@@ -5350,7 +5360,9 @@
       "relative_path": "functions/0x3e3d0.c",
       "sha256": "9b776a15c46237e9abf475f457a7047c854d6777e6d83f5307f918f4ab8b623b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0003e410）"
     },
     {
       "address": "0x3e3d6",
@@ -5360,7 +5372,9 @@
       "relative_path": "functions/0x3e3d6.c",
       "sha256": "ef23dd7d50c5e2678e96dffcb64b1bc1c35c6f677b54bf618e664cba79bf4492",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0003e410）"
     },
     {
       "address": "0x3e664",

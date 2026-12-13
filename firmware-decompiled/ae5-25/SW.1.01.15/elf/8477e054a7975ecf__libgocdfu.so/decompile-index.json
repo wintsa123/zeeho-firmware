@@ -1090,7 +1090,9 @@
       "relative_path": "functions/0x12b60.c",
       "sha256": "d75fc7ddfc37ec9c89fb63a8319e38afb07330949dcda6117f8a8b91beb895de",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012ba0）"
     },
     {
       "address": "0x12e1c",

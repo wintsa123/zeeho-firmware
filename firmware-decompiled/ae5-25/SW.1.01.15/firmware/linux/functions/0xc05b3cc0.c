@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、wait_spi_idle 的调用。
+// 功能：功能未能确认；SPI 总线的复位路径（spi_nand_reset），调用 wait_spi_idle。
 // 名称：spi_nand_reset
 // 地址：0xc05b3cc0
 // 组件：Linux

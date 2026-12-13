@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_find_or_create_by_number、yaffs_add_obj_to_dir 的调用。
+// 功能：功能未能确认；YAFFS的处理路径（yaffs_handle_shadowed_obj），调用 yaffs_find_or_create_by_number、yaffs_add_obj_to_dir。
 // 名称：yaffs_handle_shadowed_obj
 // 地址：0xc04f25fc
 // 组件：Linux

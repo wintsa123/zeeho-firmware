@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、msleep 的调用。
+// 功能：在挂载根文件系统前按配置等待设备探测和根设备就绪。
 // 名称：prepare_namespace
 // 地址：0xc07deed6
 // 组件：Linux

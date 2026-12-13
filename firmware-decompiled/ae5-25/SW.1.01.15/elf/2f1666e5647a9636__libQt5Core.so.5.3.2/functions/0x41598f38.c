@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractEventDispatcher::instance、QMessageLogger::warning 的调用。
+// 功能：按指定计时器类型向事件分发器注册定时器，检查输入并回收旧编号。
 // 名称：start
 // 地址：0x41598f38
 // 组件：libQt5Core.so.5.3.2

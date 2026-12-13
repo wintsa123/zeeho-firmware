@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_ldops、capable 的调用。
+// 功能：功能未能确认；终端的获取路径（tty_ldisc_get.part.0），调用 get_ldops、__request_module、kmem_cache_alloc。
 // 名称：tty_ldisc_get.part.0
 // 地址：0xc0557b7c
 // 组件：Linux

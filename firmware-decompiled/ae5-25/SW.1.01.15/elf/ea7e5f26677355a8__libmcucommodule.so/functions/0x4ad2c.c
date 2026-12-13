@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOM_SIGNAL_CAR_ESS、QMessageLogger::debug 的调用。
+// 功能：处理ESS设置响应，关联信号 MCUCOM_SIGNAL_CAR_ESS。
 // 名称：mcucom_rx_RspESS
 // 地址：0x4ad2c
 // 组件：libmcucommodule.so

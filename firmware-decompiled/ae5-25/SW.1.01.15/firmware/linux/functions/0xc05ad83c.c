@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up 的调用。
+// 功能：功能未能确认；NAND的释放路径（nand_release_device），调用 __wake_up。
 // 名称：nand_release_device
 // 地址：0xc05ad83c
 // 组件：Linux

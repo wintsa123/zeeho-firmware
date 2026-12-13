@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_maxpacket_reset、usb_add_config_only 的调用。
+// 功能：功能未能确认；USB 设备的添加路径（usb_add_config），调用 usb_ep_maxpacket_reset、usb_add_config_only、usb_ep_autoconfig_reset。
 // 名称：usb_add_config
 // 地址：0xc05cf45c
 // 组件：Linux

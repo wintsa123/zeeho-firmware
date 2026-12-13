@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、usb_block_urb 的调用。
+// 功能：功能未能确认；USB 设备的取消路径（usb_sg_cancel），调用 usb_block_urb、usb_unlink_urb、dev_warn。
 // 名称：usb_sg_cancel
 // 地址：0xc05c21d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rational_best_approximation、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；时钟框架的设置路径（clk_fd_set_rate），调用 rational_best_approximation。
 // 名称：clk_fd_set_rate
 // 地址：0xc0550834
 // 组件：Linux

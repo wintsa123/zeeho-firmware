@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_080206f0、FUN_08033e74。
+// 功能：功能未能确认；涉及按键回调，日志含“combined enter-down button.bt update.”；引用 0x20007674。
 // 名称：FUN_08033eb8
 // 地址：0x8033eb8
 // 组件：GD32_APP

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、squashfs_page_actor_init 的调用。
+// 功能：准备页描述和临时内存，调用 squashfs_read_data 读取表格后清理临时资源。
 // 名称：squashfs_read_table
 // 地址：0xc04d2aec
 // 组件：Linux

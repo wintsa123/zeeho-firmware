@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、fb_videomode_to_var 的调用。
+// 功能：功能未能确认；帧缓冲的新建路径（fb_new_modelist），调用 fb_videomode_to_var、fb_set_var、fb_var_to_videomode。
 // 名称：fb_new_modelist
 // 地址：0xc054b1cc
 // 组件：Linux

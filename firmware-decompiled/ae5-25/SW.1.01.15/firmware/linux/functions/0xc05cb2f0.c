@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_hub_to_struct_hub、dev_pm_qos_flags 的调用。
+// 功能：功能未能确认；USB 设备的挂起路径（usb_port_runtime_suspend），调用 usb_hub_to_struct_hub、dev_pm_qos_flags、usb_autopm_get_interface。
 // 名称：usb_port_runtime_suspend
 // 地址：0xc05cb2f0
 // 组件：Linux

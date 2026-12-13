@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_bad_inode、CARRY4 的调用。
+// 功能：功能未能确认；FUSE的写入路径（fuse_perform_write），调用 is_bad_inode、fuse_get_req、iov_iter_fault_in_readable。
 // 名称：fuse_perform_write
 // 地址：0xc04e51a4
 // 组件：Linux

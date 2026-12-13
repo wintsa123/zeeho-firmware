@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_unmerge_group、sysfs_remove_file_from_group 的调用。
+// 功能：功能未能确认；USB 设备的移除路径（usb_remove_sysfs_dev_files），调用 sysfs_unmerge_group、sysfs_remove_file_from_group、device_remove_bin_file。
 // 名称：usb_remove_sysfs_dev_files
 // 地址：0xc05c6e5c
 // 组件：Linux

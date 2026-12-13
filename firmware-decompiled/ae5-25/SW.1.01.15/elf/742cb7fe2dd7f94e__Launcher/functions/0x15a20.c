@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::QMessageLogger、QMessageLogger::debug 的调用。
+// 功能：服务执行完成后断开回调并启动单次定时器，衔接下一阶段。
 // 名称：_exeSvcFinished
 // 地址：0x15a20
 // 组件：Launcher

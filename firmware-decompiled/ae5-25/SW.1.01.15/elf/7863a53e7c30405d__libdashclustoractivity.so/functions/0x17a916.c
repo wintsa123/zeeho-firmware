@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：向非空输出指针分别写入二维码库 API 的主、次和补丁版本 3、3、1。
 // 名称：QRcode_APIVersion
 // 地址：0x17a916
 // 组件：libdashclustoractivity.so

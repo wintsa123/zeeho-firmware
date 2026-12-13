@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get_path、seq_printf 的调用。
+// 功能：功能未能确认；输入设备的生成输出路径（input_devices_seq_show），调用 kobject_get_path、seq_printf、seq_putc。
 // 名称：input_devices_seq_show
 // 地址：0xc05e6ad8
 // 组件：Linux

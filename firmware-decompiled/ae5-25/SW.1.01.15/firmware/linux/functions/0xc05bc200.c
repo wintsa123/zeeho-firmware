@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_set_status、HintPreloadData 的调用。
+// 功能：功能未能确认；USB 设备的新建路径（usb_new_device），调用 __pm_runtime_set_status、__pm_runtime_use_autosuspend、pm_runtime_enable。
 // 名称：usb_new_device
 // 地址：0xc05bc200
 // 组件：Linux

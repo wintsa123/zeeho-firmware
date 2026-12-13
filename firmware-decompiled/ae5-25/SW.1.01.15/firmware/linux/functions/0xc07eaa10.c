@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vc_cons_allocated、con_set_default_unimap 的调用。
+// 功能：功能未能确认；控制台的映射路径（console_map_init），调用 vc_cons_allocated、con_set_default_unimap。
 // 名称：console_map_init
 // 地址：0xc07eaa10
 // 组件：Linux

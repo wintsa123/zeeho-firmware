@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCARRY4、del_timer 的调用。
+// 功能：功能未能确认；内核线程的取消路径（__kthread_cancel_work），调用 del_timer。
 // 名称：__kthread_cancel_work
 // 地址：0xc042fad8
 // 组件：Linux

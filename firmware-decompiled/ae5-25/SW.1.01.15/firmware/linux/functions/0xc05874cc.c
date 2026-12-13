@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、devres_add 的调用。
+// 功能：功能未能确认；设备资源管理的添加路径（devm_add_action），调用 devres_alloc_node、devres_add。
 // 名称：devm_add_action
 // 地址：0xc05874cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bad_weak_ptr::bad_weak_ptr 的调用。
+// 功能：分配异常对象并抛出 bad_weak_ptr，当前路径不正常返回。
 // 名称：__throw_bad_weak_ptr
 // 地址：0x3edf24
 // 组件：libaws-cpp-sdk-core.so

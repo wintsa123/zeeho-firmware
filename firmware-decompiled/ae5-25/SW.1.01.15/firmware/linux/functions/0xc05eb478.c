@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：功能未能确认；I²C 总线的注册路径（i2c_register_board_info），调用 down_write、up_write、kmem_cache_alloc。
 // 名称：i2c_register_board_info
 // 地址：0xc05eb478
 // 组件：Linux

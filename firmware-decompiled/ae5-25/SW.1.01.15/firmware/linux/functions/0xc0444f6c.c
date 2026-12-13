@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__remove_hrtimer 的调用。
+// 功能：功能未能确认；高精度定时器的启动路径（hrtimer_start_range_ns），调用 __remove_hrtimer、timerqueue_add、warn_slowpath_null。
 // 名称：hrtimer_start_range_ns
 // 地址：0xc0444f6c
 // 组件：Linux

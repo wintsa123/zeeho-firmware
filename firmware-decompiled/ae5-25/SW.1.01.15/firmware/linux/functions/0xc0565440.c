@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；串口的获取路径（uart_get_icount），调用 __wake_up。
 // 名称：uart_get_icount
 // 地址：0xc0565440
 // 组件：Linux

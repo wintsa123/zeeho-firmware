@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_rtc_hctosys、proc_create_data 的调用。
+// 功能：功能未能确认；实时时钟的添加路径（rtc_proc_add_device），调用 is_rtc_hctosys、proc_create_data。
 // 名称：rtc_proc_add_device
 // 地址：0xc05eb13c
 // 组件：Linux

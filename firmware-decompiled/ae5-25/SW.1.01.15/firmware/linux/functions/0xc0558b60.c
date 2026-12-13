@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、tty_driver_name 的调用。
+// 功能：功能未能确认；终端的关闭路径（tty_port_close_start.part.0），调用 tty_driver_name、tty_name、tty_driver_flush_buffer。
 // 名称：tty_port_close_start.part.0
 // 地址：0xc0558b60
 // 组件：Linux

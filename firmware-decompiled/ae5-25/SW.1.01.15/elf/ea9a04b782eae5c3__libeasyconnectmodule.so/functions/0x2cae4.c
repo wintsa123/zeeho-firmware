@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理传入的按键及按下状态，在符合条件时调用 ECIntegration::sendBtnEvent 转交事件。
 // 名称：keyDispatch
 // 地址：0x2cae4
 // 组件：libeasyconnectmodule.so

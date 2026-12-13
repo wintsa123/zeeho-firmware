@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、HintPreloadData 的调用。
+// 功能：功能未能确认；终端的加锁路径（tty_lock_interruptible），调用 warn_slowpath_fmt、warn_slowpath_null、mutex_lock_interruptible。
 // 名称：tty_lock_interruptible
 // 地址：0xc0558da0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d60240。
+// 功能：将 DVD 播放 的 Get_ChapterTotalNum 请求转交 FUN_ram_02d60240，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d21aa4
 // 地址：0x2d21aa4
 // 组件：eCos

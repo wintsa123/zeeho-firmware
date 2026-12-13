@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、MCUCOMModule::mcucom_get_tireInfo 的调用。
+// 功能：功能未能确认；仪表主控件 slot_delayCheckisLearn 中可见停止定时器。
 // 名称：slot_delayCheckisLearn
 // 地址：0x7a6bc
 // 组件：libcfeasyconnect.so

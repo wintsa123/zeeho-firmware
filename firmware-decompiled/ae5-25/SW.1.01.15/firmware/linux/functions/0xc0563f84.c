@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；串口的变更路径（uart_change_speed），调用 __uart_start。
 // 名称：uart_change_speed
 // 地址：0xc0563f84
 // 组件：Linux

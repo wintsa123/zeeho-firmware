@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 n_tty_init 的调用。
+// 功能：功能未能确认；控制台的初始化路径（console_init），调用 n_tty_init。
 // 名称：console_init
 // 地址：0xc07ea644
 // 组件：Linux

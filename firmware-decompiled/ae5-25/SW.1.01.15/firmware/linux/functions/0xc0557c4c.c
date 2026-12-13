@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、ldsem_up_write 的调用。
+// 功能：功能未能确认；终端的解锁路径（tty_ldisc_unlock），调用 ldsem_up_write。
 // 名称：tty_ldisc_unlock
 // 地址：0xc0557c4c
 // 组件：Linux

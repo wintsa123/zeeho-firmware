@@ -2001,7 +2001,9 @@
       "relative_path": "functions/0x193f8.c",
       "sha256": "2e49319c4f94b17bcb9fbe36a4e24412eb87dbf7ffd6ba59470a4a88b604b8db",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019438）"
     },
     {
       "address": "0x19454",
@@ -2012,7 +2014,9 @@
       "relative_path": "functions/0x19454.c",
       "sha256": "8202f04aac26084caca4615d9adf5e0375830d3ddcb6b361f4f3caca1fdfba27",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019494）"
     },
     {
       "address": "0x194b0",
@@ -2023,7 +2027,9 @@
       "relative_path": "functions/0x194b0.c",
       "sha256": "aec186df628186a35caa0f998160ae456b30f39a1cc6df9c1534cd9778faafb1",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000194f0）"
     },
     {
       "address": "0x19510",
@@ -2083,7 +2089,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x19612.c",
       "sha256": "2e7a009cf401d7dffd9cd2ae5a05469d3da0b0bca24e3cf0302e7a416fb8817d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019618）"
     },
     {
       "address": "0x1961c",

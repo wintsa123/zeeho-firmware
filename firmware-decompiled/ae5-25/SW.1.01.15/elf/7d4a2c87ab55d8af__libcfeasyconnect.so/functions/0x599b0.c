@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::hide 的调用。
+// 功能：基础主题 viewHideWeatherReport（天气） 中可见隐藏图形项。
 // 名称：viewHideWeatherReport
 // 地址：0x599b0
 // 组件：libcfeasyconnect.so

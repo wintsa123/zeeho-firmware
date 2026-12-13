@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_stop_hw_queue 的调用。
+// 功能：功能未能确认；块设备的停止路径（blk_mq_stop_hw_queues），调用 blk_mq_stop_hw_queue。
 // 名称：blk_mq_stop_hw_queues
 // 地址：0xc0520aa0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_queue_update_dma_alignment），调用 software_udf。
 // 名称：blk_queue_update_dma_alignment
 // 地址：0xc051e0c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::drawPixmap、QPainter::setRenderHint 的调用。
+// 功能：绘制 DrawSOCProgressbar 的界面内容，涉及位图。
 // 名称：paint
 // 地址：0x5a998
 // 组件：libcfeasyconnect.so

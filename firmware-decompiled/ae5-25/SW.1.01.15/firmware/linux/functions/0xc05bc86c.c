@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _test_and_set_bit、__pm_runtime_resume 的调用。
+// 功能：功能未能确认；USB 设备的恢复路径（usb_port_resume），调用 _test_and_set_bit、__pm_runtime_resume、mutex_lock。
 // 名称：usb_port_resume
 // 地址：0xc05bc86c
 // 组件：Linux

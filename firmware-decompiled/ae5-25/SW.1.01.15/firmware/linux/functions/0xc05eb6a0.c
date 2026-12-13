@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_pm_domain_detach、dev_pm_clear_wake_irq 的调用。
+// 功能：功能未能确认；I²C 总线的移除路径（i2c_device_remove），调用 dev_pm_domain_detach、dev_pm_clear_wake_irq。
 // 名称：i2c_device_remove
 // 地址：0xc05eb6a0
 // 组件：Linux

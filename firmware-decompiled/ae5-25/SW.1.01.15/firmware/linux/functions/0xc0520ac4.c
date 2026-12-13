@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、kblockd_schedule_delayed_work_on 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_mq_delay_queue），调用 __msecs_to_jiffies、kblockd_schedule_delayed_work_on。
 // 名称：blk_mq_delay_queue
 // 地址：0xc0520ac4
 // 组件：Linux

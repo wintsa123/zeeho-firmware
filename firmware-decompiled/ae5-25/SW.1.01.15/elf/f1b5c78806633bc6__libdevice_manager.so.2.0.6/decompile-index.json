@@ -719,7 +719,9 @@
       "relative_path": "functions/0x145b0.c",
       "sha256": "f97d0652ea88f73853bb7505368b232020962638c71db8f68c6dff624b8f69c5",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000145b6）"
     },
     {
       "address": "0x145b8",
@@ -739,7 +741,9 @@
       "qualified_name": "sp_device::SPDeviceManagerImpl::shutdown",
       "relative_path": "functions/0x145ca.c",
       "sha256": "fa5a8c5a5eb110c2514ce5b2a0a50243c029a4fc8addb43ee36d30894e681829",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000145d0）"
     },
     {
       "address": "0x145d2",
@@ -924,7 +928,9 @@
       "relative_path": "functions/0x14814.c",
       "sha256": "826c94a2a0a3ba37d16b20402b5a6a3c8da97d1f45335fbfcbbfcf390819480c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00014862）"
     },
     {
       "address": "0x14888",

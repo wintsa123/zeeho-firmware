@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_check_mux_parents、device_for_each_child 的调用。
+// 功能：功能未能确认；I²C 总线的检查路径（i2c_check_addr_busy），调用 i2c_check_mux_parents、device_for_each_child。
 // 名称：i2c_check_addr_busy
 // 地址：0xc05eb8e4
 // 组件：Linux

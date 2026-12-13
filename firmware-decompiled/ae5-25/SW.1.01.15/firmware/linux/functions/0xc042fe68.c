@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；内核线程的停止路径（kthread_stop），调用 __kthread_unpark、wake_up_process、wait_for_completion。
 // 名称：kthread_stop
 // 地址：0xc042fe68
 // 组件：Linux

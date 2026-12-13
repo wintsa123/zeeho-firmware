@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、fb_find_best_mode 的调用。
+// 功能：功能未能确认；帧缓冲的查找路径（fb_find_best_display），调用 __memzero、fb_find_best_mode。
 // 名称：fb_find_best_display
 // 地址：0xc054c184
 // 组件：Linux

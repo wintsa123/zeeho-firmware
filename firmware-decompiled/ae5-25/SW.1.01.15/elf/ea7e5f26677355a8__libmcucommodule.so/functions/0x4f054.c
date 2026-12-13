@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、CfcpControl::setBytesVehiclePropValue 的调用。
+// 功能：MCU 通信 mcucom_tx_setItem1 中可见提交字节型车辆属性。
 // 名称：mcucom_tx_setItem1
 // 地址：0x4f054
 // 组件：libmcucommodule.so

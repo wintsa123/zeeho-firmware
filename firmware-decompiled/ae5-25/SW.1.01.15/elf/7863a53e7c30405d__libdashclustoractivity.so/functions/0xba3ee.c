@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：执行 Qt 元类型实例的析构处理。
 // 名称：Destruct
 // 地址：0xba3ee
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、__get_user_4 的调用。
+// 功能：功能未能确认；SCSI的复位路径（scsi_ioctl_reset），调用 __get_user_4、scsi_autopm_get_host、scsi_get_command。
 // 名称：scsi_ioctl_reset
 // 地址：0xc05970dc
 // 组件：Linux

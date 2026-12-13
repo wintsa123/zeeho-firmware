@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_unregister 的调用。
+// 功能：功能未能确认；USB 设备的移除路径（usb_remove_ep_devs），调用 device_unregister。
 // 名称：usb_remove_ep_devs
 // 地址：0xc05c71ec
 // 组件：Linux

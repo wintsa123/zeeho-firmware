@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CfcpControl::setIntVehiclePropValue、QMessageLogger::debug 的调用。
+// 功能：MCU 通信 mcucom_set_lanuage 中可见提交整型车辆属性。
 // 名称：mcucom_set_lanuage
 // 地址：0x5269c
 // 组件：libmcucommodule.so

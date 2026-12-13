@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、__irq_alloc_descs 的调用。
+// 功能：功能未能确认；中断管理的分配路径（irq_domain_alloc_descs），调用 __aeabi_uidivmod、__irq_alloc_descs。
 // 名称：irq_domain_alloc_descs
 // 地址：0xc0441e64
 // 组件：Linux

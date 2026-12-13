@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _clear_bit 的调用。
+// 功能：功能未能确认；中断管理的禁用路径（irq_percpu_disable），调用 _clear_bit。
 // 名称：irq_percpu_disable
 // 地址：0xc0440e48
 // 组件：Linux

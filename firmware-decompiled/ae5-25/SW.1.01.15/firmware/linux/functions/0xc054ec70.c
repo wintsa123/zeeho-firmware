@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_prepare_lock、clk_prepare_unlock 的调用。
+// 功能：功能未能确认；时钟框架的释放路径（__clk_free_clk），调用 clk_prepare_lock、clk_prepare_unlock。
 // 名称：__clk_free_clk
 // 地址：0xc054ec70
 // 组件：Linux

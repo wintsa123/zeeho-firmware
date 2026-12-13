@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::QWidget、QLabel::QLabel 的调用。
+// 功能：BaseDeviceWidget Init 中可见取本地化文本、更新标签文本。
 // 名称：Init
 // 地址：0x16287c
 // 组件：libdashclustoractivity.so

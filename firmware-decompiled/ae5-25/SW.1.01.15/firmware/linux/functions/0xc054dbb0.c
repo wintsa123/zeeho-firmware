@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clk_lookup_subtree 的调用。
+// 功能：功能未能确认；时钟框架的查找路径（clk_core_lookup），调用 __clk_lookup_subtree。
 // 名称：clk_core_lookup
 // 地址：0xc054dbb0
 // 组件：Linux

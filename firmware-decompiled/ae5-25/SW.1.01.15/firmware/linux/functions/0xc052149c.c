@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__blk_mq_complete_request 的调用。
+// 功能：功能未能确认；块设备的申请路径（blk_mq_complete_request），调用 __blk_mq_complete_request。
 // 名称：blk_mq_complete_request
 // 地址：0xc052149c
 // 组件：Linux

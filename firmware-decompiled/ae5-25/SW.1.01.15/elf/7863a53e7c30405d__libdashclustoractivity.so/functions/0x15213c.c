@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、DeviceListModel::GetIdByRow 的调用。
+// 功能：蓝牙电话 ModeaddOperator 中可见显示控件、隐藏控件。
 // 名称：ModeaddOperator
 // 地址：0x15213c
 // 组件：libdashclustoractivity.so

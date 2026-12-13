@@ -1,4 +1,4 @@
-// 功能：MirrorListener：处理 MirrorInfoChanged 事件。
+// 功能：通过监听对象方法表偏移 0x18 转发镜像视频参数，具体接收方法待核。
 // 名称：onMirrorInfoChanged
 // 地址：0x26afc
 // 组件：libeasyconnectmodule.so

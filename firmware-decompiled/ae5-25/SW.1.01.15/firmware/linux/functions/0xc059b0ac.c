@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __scsi_alloc_queue、blk_queue_prep_rq 的调用。
+// 功能：功能未能确认；SCSI的分配路径（scsi_alloc_queue），调用 __scsi_alloc_queue、blk_queue_prep_rq、blk_queue_unprep_rq。
 // 名称：scsi_alloc_queue
 // 地址：0xc059b0ac
 // 组件：Linux

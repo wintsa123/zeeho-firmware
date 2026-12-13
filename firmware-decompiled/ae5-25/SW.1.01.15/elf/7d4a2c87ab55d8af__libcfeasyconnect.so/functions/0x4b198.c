@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、Api_BtPhone::getBtPhoneState 的调用。
+// 功能：DashTheme01 slot_contactTimerFunc 中可见写入图形文本。
 // 名称：slot_contactTimerFunc
 // 地址：0x4b198
 // 组件：libcfeasyconnect.so

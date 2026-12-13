@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；蓝牙设备搜索 ScanResult 中可见请求重绘，间接调用目标待核。
 // 名称：ScanResult
 // 地址：0x168c50
 // 组件：libdashclustoractivity.so

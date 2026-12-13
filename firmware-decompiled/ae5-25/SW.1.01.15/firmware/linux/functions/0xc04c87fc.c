@@ -1,4 +1,4 @@
-// 功能：功能未能确认；遇到未实现或无法解码的指令，控制流截断。
+// 功能：功能未能确认；tid_fd_revalidate 附近 0xc04c882c 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。
 // 名称：tid_fd_revalidate
 // 地址：0xc04c87fc
 // 组件：Linux

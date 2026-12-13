@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_control_msg、init_wait_entry 的调用。
+// 功能：功能未能确认；USB 设备的复位路径（usb_stor_reset_common.constprop.0），调用 usb_stor_control_msg、init_wait_entry、prepare_to_wait_event。
 // 名称：usb_stor_reset_common.constprop.0
 // 地址：0xc05cd1b8
 // 组件：Linux

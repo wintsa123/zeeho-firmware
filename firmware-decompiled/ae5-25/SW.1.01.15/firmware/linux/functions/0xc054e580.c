@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_calc_new_rates、clk_propagate_rate_change 的调用。
+// 功能：功能未能确认；时钟框架的设置路径（clk_core_set_rate_nolock），调用 clk_calc_new_rates、clk_propagate_rate_change、clk_change_rate。
 // 名称：clk_core_set_rate_nolock
 // 地址：0xc054e580
 // 组件：Linux

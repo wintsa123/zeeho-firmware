@@ -1,4 +1,4 @@
-// 功能：调用 QWindow::screenChanged 处理状态变化。
+// 功能：由 QWindow::qt_metacall（0x41ae63c0）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_41ae5d00
 // 地址：0x41ae5d00
 // 组件：libQt5Gui.so.5.3.2
@@ -93,9 +93,11 @@ void FUN_41ae5d00(QWindow *param_1,int param_2,undefined4 param_3,undefined4 *pa
   }
   puStack_10 = param_4;
   switch(param_3) {
+  // 从参数表取值并调用 screenChanged。
   case 0:
     QWindow::screenChanged(param_1,*(QScreen **)param_4[1]);
     return;
+  // 通过 Qt 元对象激活信号。
   case 1:
     ppuStack_14 = *(undefined ***)param_4[1];
     puStack_10 = (undefined4 *)0x0;
@@ -103,9 +105,11 @@ void FUN_41ae5d00(QWindow *param_1,int param_2,undefined4 param_3,undefined4 *pa
     QMetaObject::activate
               ((QObject *)param_1,(QMetaObject *)&QWindow::staticMetaObject,1,&puStack_10);
     return;
+  // 从参数表取值并调用 windowStateChanged。
   case 2:
     QWindow::windowStateChanged(param_1,*(undefined4 *)param_4[1],param_3,param_4);
     return;
+  // 通过 Qt 元对象激活信号。
   case 3:
     puStack_10 = (undefined4 *)0x0;
     ppuStack_14 = &QWindow::staticMetaObject;
@@ -113,21 +117,27 @@ void FUN_41ae5d00(QWindow *param_1,int param_2,undefined4 param_3,undefined4 *pa
     QMetaObject::activate
               ((QObject *)param_1,(QMetaObject *)&QWindow::staticMetaObject,3,&puStack_10);
     return;
+  // 从参数表取值并调用 xChanged。
   case 4:
     QWindow::xChanged(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 yChanged。
   case 5:
     QWindow::yChanged(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 widthChanged。
   case 6:
     QWindow::widthChanged(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 heightChanged。
   case 7:
     QWindow::heightChanged(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 minimumWidthChanged。
   case 8:
     QWindow::minimumWidthChanged(param_1,*(int *)param_4[1]);
     return;
+  // 通过 Qt 元对象激活信号。
   case 9:
     ppuStack_14 = *(undefined ***)param_4[1];
     puStack_10 = (undefined4 *)0x0;
@@ -135,9 +145,11 @@ void FUN_41ae5d00(QWindow *param_1,int param_2,undefined4 param_3,undefined4 *pa
     QMetaObject::activate
               ((QObject *)param_1,(QMetaObject *)&QWindow::staticMetaObject,9,&puStack_10);
     return;
+  // 从参数表取值并调用 maximumWidthChanged。
   case 10:
     QWindow::maximumWidthChanged(param_1,*(int *)param_4[1]);
     return;
+  // 通过 Qt 元对象激活信号。
   case 0xb:
     ppuStack_14 = *(undefined ***)param_4[1];
     puStack_10 = (undefined4 *)0x0;
@@ -145,9 +157,11 @@ void FUN_41ae5d00(QWindow *param_1,int param_2,undefined4 param_3,undefined4 *pa
     QMetaObject::activate
               ((QObject *)param_1,(QMetaObject *)&QWindow::staticMetaObject,0xb,&puStack_10);
     return;
+  // 分派至 visibleChanged。
   case 0xc:
     QWindow::visibleChanged(SUB41(param_1,0));
     return;
+  // 通过 Qt 元对象激活信号。
   case 0xd:
     ppuStack_14 = *(undefined ***)param_4[1];
     puStack_10 = (undefined4 *)0x0;
@@ -155,9 +169,11 @@ void FUN_41ae5d00(QWindow *param_1,int param_2,undefined4 param_3,undefined4 *pa
     QMetaObject::activate
               ((QObject *)param_1,(QMetaObject *)&QWindow::staticMetaObject,0xd,&puStack_10);
     return;
+  // 分派至 activeChanged。
   case 0xe:
     QWindow::activeChanged(param_1);
     return;
+  // 通过 Qt 元对象激活信号。
   case 0xf:
     ppuStack_14 = *(undefined ***)param_4[1];
     puStack_10 = (undefined4 *)0x0;
@@ -165,6 +181,7 @@ void FUN_41ae5d00(QWindow *param_1,int param_2,undefined4 param_3,undefined4 *pa
     QMetaObject::activate
               ((QObject *)param_1,(QMetaObject *)&QWindow::staticMetaObject,0xf,&puStack_10);
     return;
+  // 通过 Qt 元对象激活信号。
   case 0x10:
     ppuStack_14 = *(undefined ***)param_4[1];
     puStack_10 = (undefined4 *)0x0;
@@ -172,6 +189,7 @@ void FUN_41ae5d00(QWindow *param_1,int param_2,undefined4 param_3,undefined4 *pa
     QMetaObject::activate
               ((QObject *)param_1,(QMetaObject *)&QWindow::staticMetaObject,0x10,&puStack_10);
     return;
+  // 通过 Qt 元对象激活信号。
   case 0x11:
     ppuStack_14 = *(undefined ***)param_4[1];
     puStack_10 = (undefined4 *)0x0;
@@ -179,11 +197,14 @@ void FUN_41ae5d00(QWindow *param_1,int param_2,undefined4 param_3,undefined4 *pa
     QMetaObject::activate
               ((QObject *)param_1,(QMetaObject *)&QWindow::staticMetaObject,0x11,&puStack_10);
     return;
+  // 转入共享处理分支 LAB_41ac58f0。
   case 0x12:
     goto LAB_41ac58f0;
+  // 按字节提取首个窗口参数。
   case 0x13:
     uVar1 = *(undefined1 *)param_4[1];
     break;
+  // 通过函数指针转发，具体目标待核。
   case 0x14:
     iVar5 = (**(code **)(*QGuiApplicationPrivate::platform_integration + 0x44))
                       (QGuiApplicationPrivate::platform_integration,
@@ -193,18 +214,22 @@ void FUN_41ae5d00(QWindow *param_1,int param_2,undefined4 param_3,undefined4 *pa
       goto LAB_41ac6fa4;
     }
     goto LAB_41aca858;
+  // 选用布尔值 false 进入后续处理。
   case 0x15:
     uVar1 = false;
     break;
+  // 分派至 setWindowState。
   case 0x16:
     QWindow::setWindowState(param_1,1,param_3,param_4);
     uVar1 = true;
     break;
+  // 分派至 setWindowState。
   case 0x17:
 LAB_41ac6fa4:
     QWindow::setWindowState(param_1,2);
     uVar1 = true;
     break;
+  // 分派至 setWindowState。
   case 0x18:
 LAB_41aca858:
     QWindow::setWindowState(param_1,4);
@@ -232,11 +257,13 @@ LAB_41ac58f0:
       (**(code **)(**(int **)(iVar4 + 0x4c) + 100))();
     }
     return;
+  // 分派至 setWindowState。
   case 0x19:
 LAB_41acc5ec:
     QWindow::setWindowState(param_1,0);
     uVar1 = true;
     break;
+  // 分派至 close。
   case 0x1a:
     uVar1 = QWindow::close();
     if ((undefined1 *)*param_4 == (undefined1 *)0x0) {
@@ -244,6 +271,7 @@ LAB_41acc5ec:
     }
     *(undefined1 *)*param_4 = uVar1;
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x1b:
     if (*(int **)(*(int *)(param_1 + 4) + 0x4c) == (int *)0x0) {
       return;
@@ -252,6 +280,7 @@ LAB_41acc5ec:
                     /* WARNING: Treating indirect jump as call */
     (**(code **)(**(int **)(*(int *)(param_1 + 4) + 0x4c) + 0x3c))();
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x1c:
     if (*(int **)(*(int *)(param_1 + 4) + 0x4c) == (int *)0x0) {
       return;
@@ -260,33 +289,43 @@ LAB_41acc5ec:
                     /* WARNING: Treating indirect jump as call */
     (**(code **)(**(int **)(*(int *)(param_1 + 4) + 0x4c) + 0x40))();
     return;
+  // 从参数表取值并调用 setTitle。
   case 0x1d:
     QWindow::setTitle(param_1,(QString *)param_4[1]);
     return;
+  // 从参数表取值并调用 setX。
   case 0x1e:
     QWindow::setX(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 setY。
   case 0x1f:
     QWindow::setY(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 setWidth。
   case 0x20:
     QWindow::setWidth(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 setHeight。
   case 0x21:
     QWindow::setHeight(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 setMinimumWidth。
   case 0x22:
     QWindow::setMinimumWidth(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 setMinimumHeight。
   case 0x23:
     QWindow::setMinimumHeight(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 setMaximumWidth。
   case 0x24:
     QWindow::setMaximumWidth(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 setMaximumHeight。
   case 0x25:
     QWindow::setMaximumHeight(param_1,*(int *)param_4[1]);
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x26:
     iVar5 = *(int *)param_4[1];
     iVar4 = *(int *)(param_1 + 4);
@@ -300,6 +339,7 @@ LAB_41acc5ec:
       }
     }
     return;
+  // 从参数表取值并调用 isVisible。
   case 0x27:
     iVar5 = *(int *)(param_1 + 4);
     if (*(int *)(iVar5 + 0xc4) == *(int *)param_4[1]) {
@@ -312,6 +352,7 @@ LAB_41acc5ec:
       }
     }
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x28:
     iVar5 = *(int *)(param_1 + 4);
     piVar3 = *(int **)(iVar5 + 0x4c);

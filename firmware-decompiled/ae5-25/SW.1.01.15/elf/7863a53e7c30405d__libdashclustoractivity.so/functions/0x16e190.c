@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QPixmap::QPixmap 的调用。
+// 功能：DashTheme04 viewShowCCSLight 中可见显示图形项。
 // 名称：viewShowCCSLight
 // 地址：0x16e190
 // 组件：libdashclustoractivity.so

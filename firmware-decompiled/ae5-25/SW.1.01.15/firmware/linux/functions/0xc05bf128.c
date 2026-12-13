@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、mmiocpy 的调用。
+// 功能：功能未能确认；USB 设备的轮询路径（usb_hcd_poll_rh_status），调用 usb_hcd_giveback_urb、mod_timer。
 // 名称：usb_hcd_poll_rh_status
 // 地址：0xc05bf128
 // 组件：Linux

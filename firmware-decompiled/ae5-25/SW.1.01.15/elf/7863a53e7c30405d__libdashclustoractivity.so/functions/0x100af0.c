@@ -1,4 +1,4 @@
-// 功能：BaseWidget：更新 speed_data。
+// 功能：输出车速输入和换算值的调试信息，将原始输入写入对象偏移 0x1c0，供 refresh_speed 读取。
 // 名称：update_speed_data
 // 地址：0x100af0
 // 组件：libdashclustoractivity.so

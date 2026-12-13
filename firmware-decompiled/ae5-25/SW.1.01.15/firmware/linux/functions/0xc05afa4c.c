@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、nand_get_device 的调用。
+// 功能：功能未能确认；NAND的读取路径（nand_read_oob），调用 nand_get_device、nand_transfer_oob、nand_wait_ready。
 // 名称：nand_read_oob
 // 地址：0xc05afa4c
 // 组件：Linux

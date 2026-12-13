@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_free_table_chained、__memzero 的调用。
+// 功能：功能未能确认；SCSI的释放路径（scsi_release_buffers），调用 sg_free_table_chained、__memzero。
 // 名称：scsi_release_buffers
 // 地址：0xc05994d0
 // 组件：Linux

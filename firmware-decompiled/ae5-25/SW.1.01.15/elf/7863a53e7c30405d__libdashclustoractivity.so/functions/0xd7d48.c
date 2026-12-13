@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QMessageLogger::debug 的调用。
+// 功能：延迟更新挡位显示，检查界面可见性，更新车速缓存并调用 refresh_speed 刷新表显。
 // 名称：slot_delayUpdateGear
 // 地址：0xd7d48
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_quirk_error 的调用。
+// 功能：功能未能确认；I²C 总线的传输路径（__i2c_transfer），调用 i2c_quirk_error。
 // 名称：__i2c_transfer
 // 地址：0xc05ec0dc
 // 组件：Linux

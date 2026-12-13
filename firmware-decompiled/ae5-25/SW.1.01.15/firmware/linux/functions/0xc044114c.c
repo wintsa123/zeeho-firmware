@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_idle 的调用。
+// 功能：功能未能确认；中断管理的归还路径（irq_chip_pm_put），调用 __pm_runtime_idle。
 // 名称：irq_chip_pm_put
 // 地址：0xc044114c
 // 组件：Linux

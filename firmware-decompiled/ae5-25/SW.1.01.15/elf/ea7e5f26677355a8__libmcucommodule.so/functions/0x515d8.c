@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、QMessageLogger::debug 的调用。
+// 功能：MCU 通信 mcucom_ble_tire_warn 中可见提交整型车辆属性。
 // 名称：mcucom_ble_tire_warn
 // 地址：0x515d8
 // 组件：libmcucommodule.so

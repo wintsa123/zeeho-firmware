@@ -9,7 +9,7 @@
     "external": 101,
     "entries": 435,
     "functions": 334,
-    "unconfirmed": 76,
+    "unconfirmed": 63,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1808,9 +1808,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<BT936Module,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x16760.c",
-      "sha256": "d779f44d7f8a5b0eafce5857a72629f939a4e791f754ce4b4e8592b863df9ed4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6151425d12510238c936894937204465741a7aac06d6b0fb468936e5ccdd893",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00016768）"
     },
     {
       "address": "0x1676c",
@@ -1840,8 +1841,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x167ae.c",
-      "sha256": "eae26020b8ffaac9035315cec106a59f2414a050f0f3eac18359988b0e5350bd",
-      "unconfirmed": true,
+      "sha256": "8b8909c69307ed3fb36f4125d41f7327528aa8e150f898435415e87ae0b0c166",
       "status": "written"
     },
     {
@@ -1955,8 +1955,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x16914.c",
-      "sha256": "cd16129a6d759c124149c9f31b918623b824914dcdc6a79aa1537677734b597d",
-      "unconfirmed": true,
+      "sha256": "776bebc8e578f457f13c9db68c2cebd9d46038101186485c09e16ac707bfd7d9",
       "status": "written"
     },
     {
@@ -1976,8 +1975,7 @@
       "mode": "Thumb",
       "qualified_name": "BT936Plugin::getProperty",
       "relative_path": "functions/0x1694c.c",
-      "sha256": "f2d1f84767c5274bf2cbd1aaf29741e9e79b5322ec69fec412481f87a763e12c",
-      "unconfirmed": true,
+      "sha256": "b573bf92bec77b6bbbefaa08dc14290d28e2075177bce99c00bec7d42a84145f",
       "status": "written"
     },
     {
@@ -1987,8 +1985,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x16962.c",
-      "sha256": "6ff5c5c3240093968d55bed617d4d7260d3b76b46baf9c95ed71ad1948da11da",
-      "unconfirmed": true,
+      "sha256": "e9f5efccbc83af2ad183e27c30f23e3e7c1e6688a040d4d8cf2d821136f9c9f7",
       "status": "written"
     },
     {
@@ -2009,8 +2006,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x16996.c",
-      "sha256": "e1c8e0b3b8bd7d68df106c4833ecfeadcbcb2c3c32cac559cb28bce51c53308f",
-      "unconfirmed": true,
+      "sha256": "f2794db47ebb136a5ae6adc88379d6407b6caa07ccac48bf25d6b81135941954",
       "status": "written"
     },
     {
@@ -2020,8 +2016,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x169b0.c",
-      "sha256": "2a338cd929c7fe6d0ceb788dc68566421469ff59fe51f6f10498b8730d4bd600",
-      "unconfirmed": true,
+      "sha256": "48a455ef4729b5580c45a105405d63c501f4cf9dab5da1d21834d6bbbce4c41e",
       "status": "written"
     },
     {
@@ -2214,7 +2209,7 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::initial",
       "relative_path": "functions/0x16ce4.c",
-      "sha256": "fce46adc47759c007f8af4279adeb881452d605c97b1427ab2b8121eb02d3aa6",
+      "sha256": "ef805747e29a0d840d0956c2c94f32bf0ff7606617caecba70c2133ad4e0e934",
       "unconfirmed": true,
       "status": "written"
     },
@@ -3232,8 +3227,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<_Pair_List,std::allocator<_Pair_List>>,true>::Destruct",
       "relative_path": "functions/0x1c9d0.c",
-      "sha256": "e40264f19319657cff3dfbffe070fca0f9a57cdf5cc99f9ad4ef645e555fca5b",
-      "unconfirmed": true,
+      "sha256": "9047dbd70e3b3377b816a2bfbd036e72721552dbba079098d6915653061eb4b5",
       "status": "written"
     },
     {
@@ -3262,8 +3256,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<_Pair_List,std::allocator<_Pair_List>>,true>::Construct",
       "relative_path": "functions/0x1ca44.c",
-      "sha256": "cfb1a0120f55bcc440285d08507e41e459e2100baef19f371b58627f843eb2fa",
-      "unconfirmed": true,
+      "sha256": "c041a4f4352e8ba6c7c7e39e94e33c898725a4088abbe93274b09cbf0271662c",
       "status": "written"
     },
     {
@@ -3273,8 +3266,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<_Pair_List,std::allocator<_Pair_List>>,true>::Create",
       "relative_path": "functions/0x1ca5a.c",
-      "sha256": "11b5c6924eef122204f8b3bf8be87e27cd570e3ff8753946b190a1fc836a945f",
-      "unconfirmed": true,
+      "sha256": "0d9a6167dd04bf76e5dc515ee2f160896bac840a09e8e4a24c5c27630b3d4ca3",
       "status": "written"
     },
     {
@@ -3294,8 +3286,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<std::vector<_Pair_List,std::allocator<_Pair_List>>>::qt_metatype_id",
       "relative_path": "functions/0x1cab0.c",
-      "sha256": "1b8de7af1d398cec1b4d27ba70adc8f766e5aa07a2dd9784ef46d36c14967034",
-      "unconfirmed": true,
+      "sha256": "a8dfee41c4f61c8a4d88e93fa73ac045302dffe954e4538d4a31e319f9100841",
       "status": "written"
     },
     {
@@ -3356,8 +3347,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<_Pair_List,std::allocator<_Pair_List>>,true>::Delete",
       "relative_path": "functions/0x1cc68.c",
-      "sha256": "e84d5894cacec562f7b0b6c6b465f62cef67da9115c58d7177865f265d622ab3",
-      "unconfirmed": true,
+      "sha256": "138a73fd578067cbbd6aae9035a462291617793fdd0fae834b983f949047c027",
       "status": "written"
     },
     {
@@ -3366,8 +3356,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1cc80.c",
-      "sha256": "aad79ce393816faa53a421bd9145974aab101447a500b8578705a18874ac9217",
-      "unconfirmed": true,
+      "sha256": "dc94f81b44a56d513e2e134aa2049664ba02b11db49bb56c52eee649be70650c",
       "status": "written"
     },
     {

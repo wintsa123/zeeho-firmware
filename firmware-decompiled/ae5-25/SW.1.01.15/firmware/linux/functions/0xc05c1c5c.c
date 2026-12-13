@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_control_msg 的调用。
+// 功能：功能未能确认；USB 设备的获取路径（usb_get_string），调用 usb_control_msg。
 // 名称：usb_get_string
 // 地址：0xc05c1c5c
 // 组件：Linux

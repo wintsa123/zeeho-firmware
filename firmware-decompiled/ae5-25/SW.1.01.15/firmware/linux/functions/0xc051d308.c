@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、blk_mq_unregister_dev 的调用。
+// 功能：功能未能确认；块设备的注销路径（blk_unregister_queue），调用 warn_slowpath_null、blk_mq_unregister_dev、elv_unregister_queue。
 // 名称：blk_unregister_queue
 // 地址：0xc051d308
 // 组件：Linux

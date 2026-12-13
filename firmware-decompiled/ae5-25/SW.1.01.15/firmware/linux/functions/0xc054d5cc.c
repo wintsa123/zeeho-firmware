@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_prepare、clk_core_unprepare 的调用。
+// 功能：功能未能确认；时钟框架的准备路径（clk_core_prepare），调用 clk_core_unprepare。
 // 名称：clk_core_prepare
 // 地址：0xc054d5cc
 // 组件：Linux

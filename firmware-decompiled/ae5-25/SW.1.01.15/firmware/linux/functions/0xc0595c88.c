@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；SCSI的移除路径（scsi_remove_host），调用 mutex_lock、mutex_unlock、scsi_autopm_get_host。
 // 名称：scsi_remove_host
 // 地址：0xc0595c88
 // 组件：Linux

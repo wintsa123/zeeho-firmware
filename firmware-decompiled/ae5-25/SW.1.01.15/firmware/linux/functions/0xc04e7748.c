@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、address_space_init_once 的调用。
+// 功能：功能未能确认；FUSE的初始化路径（fuse_inode_init_once），调用 __memzero、address_space_init_once。
 // 名称：fuse_inode_init_once
 // 地址：0xc04e7748
 // 组件：Linux

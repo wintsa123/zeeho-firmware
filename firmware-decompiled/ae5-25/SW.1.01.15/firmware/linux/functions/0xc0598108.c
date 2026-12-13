@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、scsi_host_set_state 的调用。
+// 功能：功能未能确认；SCSI的添加路径（scsi_eh_scmd_add），调用 scsi_host_set_state、wake_up_process。
 // 名称：scsi_eh_scmd_add
 // 地址：0xc0598108
 // 组件：Linux

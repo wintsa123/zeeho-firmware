@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；中断管理的释放路径（irq_free_descs），调用 mutex_lock、bitmap_clear、mutex_unlock。
 // 名称：irq_free_descs
 // 地址：0xc043e814
 // 组件：Linux

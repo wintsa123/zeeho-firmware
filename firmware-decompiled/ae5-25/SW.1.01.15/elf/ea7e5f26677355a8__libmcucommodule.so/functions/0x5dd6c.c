@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：MCU 通信 mcucom_ATE_Requ_WifiVersion（版本） 中可见提交字节型车辆属性。
 // 名称：mcucom_ATE_Requ_WifiVersion
 // 地址：0x5dd6c
 // 组件：libmcucommodule.so

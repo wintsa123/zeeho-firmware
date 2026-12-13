@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、getPropertyTireisLearn 的调用。
+// 功能：按温度单位转换和格式化蓝牙轮胎温度，附加单位后提交显示。
 // 名称：refreshBleTireTemperature
 // 地址：0xf8ddc
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：平台主题 slot_checkEggsTimeout 中可见停止定时器、启动定时器，间接调用目标待核。
 // 名称：slot_checkEggsTimeout
 // 地址：0xd8b7c
 // 组件：libdashclustoractivity.so

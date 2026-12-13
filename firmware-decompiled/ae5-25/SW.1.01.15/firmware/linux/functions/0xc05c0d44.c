@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_find_alt_setting、usb_ifnum_to_if 的调用。
+// 功能：功能未能确认；USB 设备的分配路径（usb_hcd_alloc_bandwidth），调用 usb_find_alt_setting、usb_ifnum_to_if、usb_altnum_to_altsetting。
 // 名称：usb_hcd_alloc_bandwidth
 // 地址：0xc05c0d44
 // 组件：Linux

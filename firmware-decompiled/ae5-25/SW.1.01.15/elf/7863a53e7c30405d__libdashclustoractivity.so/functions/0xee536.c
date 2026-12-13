@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：交换两个共享指针的对象地址和引用计数控制块，避免重复增减引用。
 // 名称：internalSwap
 // 地址：0xee536
 // 组件：libdashclustoractivity.so

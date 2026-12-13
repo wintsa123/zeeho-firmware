@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl_internal_command_constprop_0 的调用。
+// 功能：功能未能确认；SCSI的设置路径（scsi_set_medium_removal.part.0），调用 ioctl_internal_command_constprop_0。
 // 名称：scsi_set_medium_removal.part.0
 // 地址：0xc0596638
 // 组件：Linux

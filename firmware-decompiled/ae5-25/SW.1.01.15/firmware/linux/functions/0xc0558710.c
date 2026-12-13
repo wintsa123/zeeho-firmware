@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_buffer_cancel_work、tty_buffer_free_all 的调用。
+// 功能：功能未能确认；终端的销毁路径（tty_port_destroy），调用 tty_buffer_cancel_work、tty_buffer_free_all。
 // 名称：tty_port_destroy
 // 地址：0xc0558710
 // 组件：Linux

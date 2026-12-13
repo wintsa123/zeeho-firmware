@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、mutex_unlock 的调用。
+// 功能：功能未能确认；输入设备的刷新路径（input_flush_device），调用 mutex_lock_interruptible、mutex_unlock。
 // 名称：input_flush_device
 // 地址：0xc05e4d24
 // 组件：Linux

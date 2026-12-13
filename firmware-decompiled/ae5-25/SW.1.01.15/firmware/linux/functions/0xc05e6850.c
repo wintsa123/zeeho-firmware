@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_destroy、warn_slowpath_null 的调用。
+// 功能：功能未能确认；输入设备的注销路径（input_unregister_device），调用 devres_destroy、warn_slowpath_null、__input_unregister_device。
 // 名称：input_unregister_device
 // 地址：0xc05e6850
 // 组件：Linux

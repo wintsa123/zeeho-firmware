@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、fb_mode_is_equal 的调用。
+// 功能：功能未能确认；帧缓冲的添加路径（fb_add_videomode），调用 kmem_cache_alloc、fb_mode_is_equal。
 // 名称：fb_add_videomode
 // 地址：0xc054c7c4
 // 组件：Linux

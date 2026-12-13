@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：功能未能确认；涉及临界区内的共享状态处理，可见进入临界区、退出临界区；检查 param_1 == (int *)0x0。
 // 名称：FUN_0803da5a
 // 地址：0x803da5a
 // 组件：GD32_APP

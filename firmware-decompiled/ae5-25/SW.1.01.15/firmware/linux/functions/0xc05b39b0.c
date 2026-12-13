@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spi_nand_getfeatures、_cond_resched 的调用。
+// 功能：功能未能确认；SPI 总线的等待路径（spi_nand_wait_dev_idle），调用 spi_nand_getfeatures、_cond_resched。
 // 名称：spi_nand_wait_dev_idle
 // 地址：0xc05b39b0
 // 组件：Linux

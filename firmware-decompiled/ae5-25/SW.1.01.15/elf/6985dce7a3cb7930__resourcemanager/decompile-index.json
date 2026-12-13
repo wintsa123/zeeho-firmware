@@ -3667,7 +3667,9 @@
       "relative_path": "functions/0x1a154.c",
       "sha256": "b6573c0cfb763e1d0915ef6f5ad3421e5f5dd25efc6c877f7aac2f4f091372ac",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001a1b6）"
     },
     {
       "address": "0x1a284",
@@ -3927,7 +3929,9 @@
       "qualified_name": "std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release",
       "relative_path": "functions/0x1ab24.c",
       "sha256": "77cfaa3adb98f72cf00adb319cc7414b17058a42e3ba322949dc26aa8186ec0c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001ab80）"
     },
     {
       "address": "0x1ab9c",
@@ -6508,7 +6512,9 @@
       "relative_path": "functions/0x22d20.c",
       "sha256": "b124b0894ad85fe2bd4c900cec1eb5a3fc96d4a153de05e95ec85ff963b08bea",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00022d4e）"
     },
     {
       "address": "0x22d64",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：功能未能确认；内核线程的取消路径（__kthread_cancel_work_sync），调用 warn_slowpath_null、__kthread_cancel_work、kthread_flush_work。
 // 名称：__kthread_cancel_work_sync
 // 地址：0xc042fd7c
 // 组件：Linux

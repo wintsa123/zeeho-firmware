@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::setOpacity、QPixmap::isNull 的调用。
+// 功能：平台主题 EGGSobj_show 中可见显示图形项、隐藏图形项。
 // 名称：EGGSobj_show
 // 地址：0xcd7a8
 // 组件：libdashclustoractivity.so

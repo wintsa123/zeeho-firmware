@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::show、QGraphicsItem::hide 的调用。
+// 功能：基础主题 viewUpdateTemperature 中可见显示图形项、隐藏图形项、写入图形文本，间接调用目标待核。
 // 名称：viewUpdateTemperature
 // 地址：0x59fb0
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：功能未能确认；FUSE的等待路径（fuse_wait_aborted），调用 init_wait_entry、prepare_to_wait_event、finish_wait。
 // 名称：fuse_wait_aborted
 // 地址：0xc04e1048
 // 组件：Linux

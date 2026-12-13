@@ -1,4 +1,4 @@
-// 功能：调用 QAbstractAnimation::stateChanged 处理状态变化。
+// 功能：由 QAbstractAnimation::qt_metacall（0x414d52d0）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_414d4f86
 // 地址：0x414d4f86
 // 组件：libQt5Core.so.5.3.2
@@ -36,16 +36,20 @@ switchD_414d4f94_default:
     return;
   }
   switch(param_3) {
+  // 完成，转交 finished。
   case 0:
     QAbstractAnimation::finished(param_1);
     return;
+  // 分派至 stateChanged。
   case 1:
     QAbstractAnimation::stateChanged
               (param_1,**(undefined4 **)(param_4 + 4),**(undefined4 **)(param_4 + 8));
     return;
+  // 分派至 currentLoopChanged。
   case 2:
     QAbstractAnimation::currentLoopChanged(param_1,**(int **)(param_4 + 4));
     return;
+  // 通过 Qt 元对象激活信号。
   case 3:
     pcStack_14 = (char *)**(undefined4 **)(param_4 + 4);
     pcStack_10 = (char *)0x0;
@@ -54,14 +58,18 @@ switchD_414d4f94_default:
               ((QObject *)param_1,(QMetaObject *)&QAbstractAnimation::staticMetaObject,3,&pcStack_10
               );
     return;
+  // 读取参数表中的动画参数，交给公共路径。
   case 4:
     uVar1 = **(undefined4 **)(param_4 + 4);
     break;
+  // 选择编号 0，后续由公共路径处理。
   case 5:
     uVar1 = 0;
     break;
+  // 转入共享处理分支 QAbstractAnimation_pause。
   case 6:
     goto QAbstractAnimation_pause;
+  // 分派至 resume。
   case 7:
 LAB_414cd9bc:
     uStack_1c = 0;
@@ -82,15 +90,18 @@ LAB_414cd9bc:
                  "QAbstractAnimation::resume: Cannot resume an animation that is not paused");
     }
     return;
+  // 暂停，转交 pause。
   case 8:
     param_4 = *(char **)(param_4 + 4);
     if (*param_4 == '\0') goto LAB_414cd9bc;
 QAbstractAnimation_pause:
     QAbstractAnimation::pause();
     return;
+  // 停止，转交 stop。
   case 9:
     QAbstractAnimation::stop(param_1);
     return;
+  // 分派至 setCurrentTime。
   case 10:
     QAbstractAnimation::setCurrentTime(param_1,**(int **)(param_4 + 4));
     return;

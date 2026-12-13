@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dput、d_invalidate 的调用。
+// 功能：功能未能确认；FUSE的移除路径（fuse_ctl_remove_conn），调用 d_invalidate、drop_nlink。
 // 名称：fuse_ctl_remove_conn
 // 地址：0xc04e83dc
 // 组件：Linux

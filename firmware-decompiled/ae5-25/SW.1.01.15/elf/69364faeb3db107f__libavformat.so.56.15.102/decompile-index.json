@@ -3011,10 +3011,11 @@
       "mode": "ARM",
       "old_status": "truncated",
       "relative_path": "functions/0x1e8b8.c",
-      "sha256": "e86f0d29187c20c9a0a00ef4dfb45e8869402a584ae0ff21726a29cb8eb83a43",
+      "sha256": "c8815490fad53c700213af9865c6d69b14e24398b65a300c63c8ef8fbbfa98e9",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .text 按 ARM 复核，保留停止前的可见路径"
     },
     {
       "address": "0x1ebb0",
@@ -3891,7 +3892,8 @@
       "sha256": "df3891ebff2028be82c39d3c526e61b6de453dd039cf8e4505bdb6fdf96f9f59",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0002d51e）"
     },
     {
       "address": "0x2d530",
@@ -3972,7 +3974,8 @@
       "sha256": "f76e95f300818230597517806a18c74572d1848f48f9ffd513afceab25ec50d6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0002d722）"
     },
     {
       "address": "0x2d72c",
@@ -3983,7 +3986,8 @@
       "sha256": "033858316255f282ae76c9f6f7a6ea761cd4400e215666da5b20bdc0c1f6d3d1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0002d73c）"
     },
     {
       "address": "0x2d788",
@@ -3993,7 +3997,9 @@
       "relative_path": "functions/0x2d788.c",
       "sha256": "e7efaa8091901c3c93765f8f1206a513785db584999bb3807f2f0d0c339ad141",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002d790）"
     },
     {
       "address": "0x2d798",
@@ -4570,7 +4576,9 @@
       "relative_path": "functions/0x2f4ec.c",
       "sha256": "06555b8996d6d73cc7a7b27c37e653efcd6bb623087a445ed241851496e1328c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002f4f2）"
     },
     {
       "address": "0x2f4fc",
@@ -7495,7 +7503,9 @@
       "relative_path": "functions/0x6309c.c",
       "sha256": "595288b3d61df49f5de84c31913001ee49cffc1076bac3fa3b7912932168f403",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000630d0）"
     },
     {
       "address": "0x63138",
@@ -7905,7 +7915,8 @@
       "sha256": "6920fa3929632dacf55a8b2a2f034d4119ff58a357350fb73589713dbb6ba9f8",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00069990）"
     },
     {
       "address": "0x699f0",
@@ -12309,7 +12320,8 @@
       "sha256": "6860d7633765f08d4369540b4ac16cb6ddee51ddef7aa95b8a8a13d91ee00376",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x000a34b6）"
     },
     {
       "address": "0xa34c8",
@@ -12320,7 +12332,8 @@
       "sha256": "2c13fc546b1a1104efd4a031a7f6bbca0516c1d796a03c1e433b3adc6097313d",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x000a34ce）"
     },
     {
       "address": "0xa34e0",
@@ -12500,7 +12513,9 @@
       "relative_path": "functions/0xa4524.c",
       "sha256": "0de82822d52b949ce819abd9e05c22efd51c4191172c9d7428ac365479b71c7e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000a4538）"
     },
     {
       "address": "0xa457c",
@@ -13019,7 +13034,9 @@
       "relative_path": "functions/0xad060.c",
       "sha256": "3adbb8e90c13740d02046a36c15025c368e1925f3d7f8b0de1117d363b554ef7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000ad090）"
     },
     {
       "address": "0xad2bc",
@@ -13039,7 +13056,9 @@
       "relative_path": "functions/0xad2d8.c",
       "sha256": "b24622a57334f80d43d64802605d278deff4cc14ee209856a7875617cc378ec3",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000ad318）"
     },
     {
       "address": "0xad2de",
@@ -13049,7 +13068,9 @@
       "relative_path": "functions/0xad2de.c",
       "sha256": "04186d8b54b9b6dcf5ed5802e1ed6c6c2934c3f28784fe509d14aabb6d527fb7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000ad318）"
     },
     {
       "address": "0xad56c",

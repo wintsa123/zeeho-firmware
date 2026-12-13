@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiod_set_value 的调用。
+// 功能：功能未能确认；时钟框架的启用路径（clk_gpio_gate_enable），调用 gpiod_set_value。
 // 名称：clk_gpio_gate_enable
 // 地址：0xc0550adc
 // 组件：Linux

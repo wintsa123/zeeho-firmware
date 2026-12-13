@@ -44605,7 +44605,9 @@
       "relative_path": "functions/0x110130.c",
       "sha256": "29c9f4009dd7f0039f718f505cfc3b367b9116f4f5c87b42a692b376f6917e5f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "存在坏指令警告，无显式停止"
     },
     {
       "address": "0x1126c6",

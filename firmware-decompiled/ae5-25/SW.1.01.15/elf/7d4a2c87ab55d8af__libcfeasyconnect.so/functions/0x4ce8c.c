@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：DashTheme01 slot_AddVolume（音量） 中可见启动定时器。
 // 名称：slot_AddVolume
 // 地址：0x4ce8c
 // 组件：libcfeasyconnect.so

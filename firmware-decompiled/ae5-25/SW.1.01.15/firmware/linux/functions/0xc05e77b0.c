@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、__kmalloc 的调用。
+// 功能：功能未能确认；输入设备的创建路径（input_ff_create），调用 dev_err、__kmalloc、__mutex_init。
 // 名称：input_ff_create
 // 地址：0xc05e77b0
 // 组件：Linux

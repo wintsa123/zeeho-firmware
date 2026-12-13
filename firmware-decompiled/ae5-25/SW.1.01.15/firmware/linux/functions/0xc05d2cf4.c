@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、device_initialize 的调用。
+// 功能：功能未能确认；USB 设备的添加路径（usb_add_gadget_udc），调用 kmem_cache_alloc、device_initialize、dev_set_name。
 // 名称：usb_add_gadget_udc
 // 地址：0xc05d2cf4
 // 组件：Linux

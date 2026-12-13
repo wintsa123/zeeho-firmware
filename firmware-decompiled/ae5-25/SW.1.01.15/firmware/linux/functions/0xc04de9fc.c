@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、warn_slowpath_null 的调用。
+// 功能：功能未能确认；FUSE的复制路径（fuse_copy_do），调用 warn_slowpath_null。
 // 名称：fuse_copy_do
 // 地址：0xc04de9fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、software_udf 的调用。
+// 功能：功能未能确认；FUSE的轮询路径（fuse_file_poll），调用 software_udf、rb_insert_color、fuse_simple_request。
 // 名称：fuse_file_poll
 // 地址：0xc04e3600
 // 组件：Linux

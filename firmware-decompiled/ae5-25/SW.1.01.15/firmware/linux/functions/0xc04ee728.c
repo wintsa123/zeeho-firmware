@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_gross_lock 的调用。
+// 功能：功能未能确认；YAFFS的同步路径（yaffs_sync_object），调用 yaffs_gross_lock、yaffs_flush_file、yaffs_gross_unlock。
 // 名称：yaffs_sync_object
 // 地址：0xc04ee728
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_calc_checkpt_blocks_required 的调用。
+// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_n_free_chunks），调用 yaffs_calc_checkpt_blocks_required。
 // 名称：yaffs_get_n_free_chunks
 // 地址：0xc04f55b8
 // 组件：Linux

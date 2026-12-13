@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_remove_file 的调用。
+// 功能：功能未能确认；USB 设备的移除路径（usb_remove_sysfs_intf_files），调用 device_remove_file。
 // 名称：usb_remove_sysfs_intf_files
 // 地址：0xc05c6f88
 // 组件：Linux

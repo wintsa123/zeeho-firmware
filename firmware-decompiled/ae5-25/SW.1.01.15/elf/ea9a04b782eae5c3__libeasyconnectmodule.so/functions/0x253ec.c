@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将投屏实现对象的 Qt 信号接到模块接口，包含手机控制镜像能力等通知。
 // 名称：connectSlots
 // 地址：0x253ec
 // 组件：libeasyconnectmodule.so

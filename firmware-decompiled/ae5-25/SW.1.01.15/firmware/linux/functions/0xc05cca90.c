@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_access_xfer_buf 的调用。
+// 功能：功能未能确认；USB 设备的设置路径（usb_stor_set_xfer_buf），调用 usb_stor_access_xfer_buf。
 // 名称：usb_stor_set_xfer_buf
 // 地址：0xc05cca90
 // 组件：Linux

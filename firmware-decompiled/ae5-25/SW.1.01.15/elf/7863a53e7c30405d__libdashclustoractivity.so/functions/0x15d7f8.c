@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：DownloadUpgrade slot_showBT960UpgradeProgress（升级） 中可见请求重绘。
 // 名称：slot_showBT960UpgradeProgress
 // 地址：0x15d7f8
 // 组件：libdashclustoractivity.so

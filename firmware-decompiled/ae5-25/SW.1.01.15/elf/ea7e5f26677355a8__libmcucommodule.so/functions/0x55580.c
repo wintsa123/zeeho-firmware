@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiControl::getWifiState、std::__cxx11::string::_M_dispose 的调用。
+// 功能：功能未能确认；MCU 通信 connect_to_wifi_timeout 中可见停止定时器。
 // 名称：connect_to_wifi_timeout
 // 地址：0x55580
 // 组件：libmcucommodule.so

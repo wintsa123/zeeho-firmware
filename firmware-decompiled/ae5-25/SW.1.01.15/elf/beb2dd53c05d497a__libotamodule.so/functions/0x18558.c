@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：响应升级开始事件，通知 OTA 状态变化，并按条件发出停止镜像和退出投屏界面的信号。
 // 名称：slots_startOta
 // 地址：0x18558
 // 组件：libotamodule.so

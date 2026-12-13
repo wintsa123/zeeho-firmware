@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_split、blk_mq_map_request 的调用。
+// 功能：功能未能确认；块设备的申请路径（blk_mq_make_request），调用 blk_queue_split、blk_mq_map_request、init_request_from_bio。
 // 名称：blk_mq_make_request
 // 地址：0xc052238c
 // 组件：Linux

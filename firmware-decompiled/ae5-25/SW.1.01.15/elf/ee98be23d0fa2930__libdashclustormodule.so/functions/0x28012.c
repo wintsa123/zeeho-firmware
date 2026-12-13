@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：复制仪表模块的共享指针到输出区，控制块存在时增加引用。
 // 名称：getDashClustorModule
 // 地址：0x28012
 // 组件：libdashclustormodule.so

@@ -6821,7 +6821,9 @@
       "qualified_name": "std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_destroy",
       "relative_path": "functions/0x3ecb8.c",
       "sha256": "f36286cf163bbe89ca0fd8932652ba619d5541aee465f2082c06bab7779eaa58",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0003ecbc）"
     },
     {
       "address": "0x3ecc0",
@@ -6864,7 +6866,8 @@
       "sha256": "de5e471466f1278ceea8493029e21f47e60c3e7daa907a69ceb6d85d4e3fd21a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0003ef74、0x0003ef94）"
     },
     {
       "address": "0x3efa8",
@@ -6895,7 +6898,9 @@
       "qualified_name": "ECAsyncEventBase::sendECSDKEvent",
       "relative_path": "functions/0x3f294.c",
       "sha256": "f99c6ce37ff669f2431bdab0ef1c20a76b88a8d7293036f35dcb5efb25c2811a",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0003f298）"
     },
     {
       "address": "0x3f29c",
@@ -6979,7 +6984,8 @@
       "sha256": "d95458d14484f7683f8c1de8eab4088d3ebf22a0194ac3aad961872580977050",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00040110）"
     },
     {
       "address": "0x40114",
@@ -7261,7 +7267,8 @@
       "sha256": "1d7b41e6850abb14e071be4adb102295eac3e3dc6591fc6bd6aa199f7a13b7c1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00041548）"
     },
     {
       "address": "0x4154c",
@@ -7784,7 +7791,9 @@
       "qualified_name": "ECSDKFrameWork::ECCallback::onPhoneAudioStart",
       "relative_path": "functions/0x43068.c",
       "sha256": "e54e1863e06d7e5d21245eb5cbd1ecfb82509cadd4fffa44a0e6ab3a20460411",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004307e）"
     },
     {
       "address": "0x43080",
@@ -7794,7 +7803,9 @@
       "qualified_name": "ECSDKFrameWork::ECCallback::onPhoneAudioData",
       "relative_path": "functions/0x43080.c",
       "sha256": "0913314f4d71f2f8ad91646b312971137212e773394afd201dc9d3f6255b5ee9",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004309e）"
     },
     {
       "address": "0x430a0",
@@ -7804,7 +7815,9 @@
       "qualified_name": "ECSDKFrameWork::ECCallback::onPhoneAudioSetVolume",
       "relative_path": "functions/0x430a0.c",
       "sha256": "378457f18c176db9436c8af0b68ef083371eb179d965c9f18ec937a0e0348240",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000430b6）"
     },
     {
       "address": "0x430b8",
@@ -7814,7 +7827,9 @@
       "qualified_name": "ECSDKFrameWork::ECCallback::onPhoneAudioStop",
       "relative_path": "functions/0x430b8.c",
       "sha256": "1e963900fff968c6dacdc318ae8c3a713975c9748ceb23dd05b07f9cc2f7c2a6",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000430ca）"
     },
     {
       "address": "0x430cc",
@@ -7824,7 +7839,9 @@
       "qualified_name": "ECSDKFrameWork::ECCallback::onPhoneAudioInterrupt",
       "relative_path": "functions/0x430cc.c",
       "sha256": "138911aff3e76f2298486345bf7088d8ae97fec6b9cf905910976e300ce6d21c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000430de）"
     },
     {
       "address": "0x430e0",
@@ -7834,7 +7851,9 @@
       "qualified_name": "ECSDKFrameWork::ECCallback::onStartCarMicRecord",
       "relative_path": "functions/0x430e0.c",
       "sha256": "30aef0e7cb2a831539cce67b456fee72aaa39d4d8df05be634e21b4b2aab747a",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000430f2）"
     },
     {
       "address": "0x430f4",
@@ -7844,7 +7863,9 @@
       "qualified_name": "ECSDKFrameWork::ECCallback::onStopCarMicRecord",
       "relative_path": "functions/0x430f4.c",
       "sha256": "c4d42dd169bb0275c658c809f5f83a5e18666f457d794602ebda285863f4d36f",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00043102）"
     },
     {
       "address": "0x43104",
@@ -9329,7 +9350,9 @@
       "qualified_name": "ECSDKFrameWork::ECSDKAPPManagerImpl::handleStopPhoneVR",
       "relative_path": "functions/0x4c86c.c",
       "sha256": "2b3c545cc9cc554a174c84a487c9a7a6e88cd5b225c1ef4a9f9290e766c1f5c1",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004c88a）"
     },
     {
       "address": "0x4c894",
@@ -9349,7 +9372,9 @@
       "qualified_name": "ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryPageList",
       "relative_path": "functions/0x4ca18.c",
       "sha256": "7013e73bdb2c01c149e5cf9839b2a5caff557713b2339ea20b1e366c26db3adb",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004ca38）"
     },
     {
       "address": "0x4ca44",
@@ -9369,7 +9394,9 @@
       "qualified_name": "ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryWeather",
       "relative_path": "functions/0x4cb70.c",
       "sha256": "9bbeb0742ed33fab354bd3ea7e3f1ad8569291e5960d4b07671932ff69889102",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004cb90）"
     },
     {
       "address": "0x4cb9c",
@@ -9379,7 +9406,9 @@
       "qualified_name": "ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryVRTips",
       "relative_path": "functions/0x4cb9c.c",
       "sha256": "b453771a3e0ca37ccdec699226b8b08a520bd57c3983945c31f027d8da9cdbde",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004cbbc）"
     },
     {
       "address": "0x4cbc8",
@@ -9704,10 +9733,11 @@
       "qualified_name": "ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadBTCallData",
       "old_status": "truncated",
       "relative_path": "functions/0x5053c.c",
-      "sha256": "3d1c97bfd161c0753792c7b5667deb1181da09947c4e36a26f9cfbe47a98bbad",
+      "sha256": "090b20dcf0bd789d6a4bf30c4fb8fa3e0701ff40eebd545e2cac109763cdbe5f",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0x50954",
@@ -9717,10 +9747,13 @@
       "qualified_name": "ECSDKFrameWork::ECSDKAPPManagerImpl::callECSDKEvent",
       "old_status": "truncated",
       "relative_path": "functions/0x50954.c",
-      "sha256": "17745c6a0b5f59348c558f0bf0b1211de2515af8c3cb901da00776f976daf995",
+      "sha256": "de624a357df902496be7c7915f821aa0f14204e556f796b02e3c4f5c89bf0c9b",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0004c88a、0x0004cbbc）",
+      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0x50b2c",
@@ -10021,7 +10054,9 @@
       "relative_path": "functions/0x51594.c",
       "sha256": "ea573f3dadb890ef0bdbda10dbed2e8f526d22481df6175e2acd7986d81cfa5f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0005159c）"
     },
     {
       "address": "0x515a4",
@@ -10032,7 +10067,9 @@
       "relative_path": "functions/0x515a4.c",
       "sha256": "aa960e7bff32df2198d67827a96fae35b1e201d80218c538f89ffbfb107f6d22",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000515ac）"
     },
     {
       "address": "0x515b4",
@@ -10074,7 +10111,9 @@
       "relative_path": "functions/0x51648.c",
       "sha256": "0e2dbdd095079b9643784f64b8d16da469cbd06c0f18441bc5765e2cf15efce6",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0005166a）"
     },
     {
       "address": "0x5168c",
@@ -10540,7 +10579,9 @@
       "qualified_name": "std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::ECSDKAudioManagerImpl::*)(),ECSDKFrameWork::ECSDKAudioManagerImpl*>>>::_M_run",
       "relative_path": "functions/0x53984.c",
       "sha256": "c3af54d3e4ec2dc915387a9013548822aa1e5356278e86dd3d8caadab2d7c824",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000539a0）"
     },
     {
       "address": "0x539a4",
@@ -10909,7 +10950,8 @@
       "sha256": "0d27ca50a8887d80c5489ce41fc5935ace306d3e20c285ab40968be4a3ff1356",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00056834）"
     },
     {
       "address": "0x56838",
@@ -13721,7 +13763,9 @@
       "qualified_name": "ECSDKFrameWork::ECSDKOTAManagerImpl::handleStopOTAUpdate",
       "relative_path": "functions/0x64dd4.c",
       "sha256": "71bfcf5da8a53bf58427279975747ec3fdc3be46d78fc7d007722fdc697b0017",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00064df4）"
     },
     {
       "address": "0x64e00",
@@ -14830,7 +14874,9 @@
       "qualified_name": "ECSDKFrameWork::ICustomDataResponseImpl::onTimeout",
       "relative_path": "functions/0x6af24.c",
       "sha256": "26c62f942c7024cd26b39fc2d4d7f5a33d685e297d667c6d36d1e4520d208ae6",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0006af46）"
     },
     {
       "address": "0x6af50",
@@ -18047,10 +18093,11 @@
       "qualified_name": "Json::valueToString[abi:cxx11]",
       "old_status": "truncated",
       "relative_path": "functions/0x78ebc.c",
-      "sha256": "19bed7c0766839edf757d5723b3756480b1f78cf129221844b02e3967ce94989",
+      "sha256": "0bbfffc589084edc84fb56052c81cfc0232d8c14d412f69f5f9c932f0f14a949",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0x790a4",
@@ -18867,7 +18914,9 @@
       "relative_path": "functions/0x7ce34.c",
       "sha256": "093541d7e16ad6ddf759ab8ee9fc6ee6b56b157b44782e06c9d57551f3c21e80",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0007ce58）"
     },
     {
       "address": "0x7ce88",
@@ -18878,7 +18927,9 @@
       "relative_path": "functions/0x7ce88.c",
       "sha256": "c4860b8ed725e5bb5f49bdee09554682af2d988d924f0256a0ede10b9b630cf2",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0007ce9a）"
     },
     {
       "address": "0x7ce9c",
@@ -18909,7 +18960,9 @@
       "relative_path": "functions/0x7ced0.c",
       "sha256": "3efbebf6597cdb026ae855d84408ffbd2954d5e1b015f79d4c00ff0a1a72823e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0007cf4c）"
     },
     {
       "address": "0x7cfc0",
@@ -18940,7 +18993,9 @@
       "relative_path": "functions/0x7cff4.c",
       "sha256": "fbb65c8985981f34a0505cf10647a991d472e20d3eaaff11a3a8bf64346ab82b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0007d020）"
     },
     {
       "address": "0x7d024",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、wake_up_process 的调用。
+// 功能：功能未能确认；内核线程的创建路径（__kthread_create_on_node），调用 kmem_cache_alloc、wake_up_process、wait_for_completion_killable。
 // 名称：__kthread_create_on_node
 // 地址：0xc042f800
 // 组件：Linux

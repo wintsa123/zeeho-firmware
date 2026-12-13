@@ -307,7 +307,9 @@
       "relative_path": "functions/0x11726.c",
       "sha256": "d1bf264b830761d20b862db6b1954080753a54b52ac53357e0af37f6698f99d6",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00011760）"
     },
     {
       "address": "0x119b4",

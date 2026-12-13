@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、tty_port_tty_wakeup 的调用。
+// 功能：功能未能确认；串口的写入路径（uart_write_wakeup），调用 software_udf、tty_port_tty_wakeup。
 // 名称：uart_write_wakeup
 // 地址：0xc0566ee8
 // 组件：Linux

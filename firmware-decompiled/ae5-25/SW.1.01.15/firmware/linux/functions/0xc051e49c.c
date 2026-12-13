@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __blk_rq_unmap_user、bio_put 的调用。
+// 功能：功能未能确认；块设备的撤销映射路径（blk_rq_unmap_user），调用 __blk_rq_unmap_user、bio_put。
 // 名称：blk_rq_unmap_user
 // 地址：0xc051e49c
 // 组件：Linux

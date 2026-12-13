@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、bitmap_release_region 的调用。
+// 功能：功能未能确认；DMA的释放路径（dma_release_from_coherent），调用 bitmap_release_region。
 // 名称：dma_release_from_coherent
 // 地址：0xc058c274
 // 组件：Linux

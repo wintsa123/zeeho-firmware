@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、btChangeArrayToBtAddr 的调用。
+// 功能：蓝牙模块 btGetLocalPreparationStatus 中可见转换蓝牙地址、读取已绑定设备列表。
 // 名称：btGetLocalPreparationStatus
 // 地址：0x3233c
 // 组件：libbluetoothmodule.so

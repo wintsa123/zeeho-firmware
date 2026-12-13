@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：功能未能确认；通过 uVar6 + 0x20 间接调用，目标待核；写入全局状态 0x2000e4a0、0x2000e4a4；可见读取计时值。
 // 名称：FUN_0803ed88
 // 地址：0x803ed88
 // 组件：GD32_APP

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、register_chrdev_region 的调用。
+// 功能：功能未能确认；I²C 总线的初始化路径（i2c_dev_init），调用 register_chrdev_region、__class_create、bus_register_notifier。
 // 名称：i2c_dev_init
 // 地址：0xc07ecf3c
 // 组件：Linux

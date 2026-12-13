@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：功能未能确认；YAFFS的归还路径（yaffs_put_chunk_in_file），调用 software_udf、yaffs_chunk_del_part_0、yaffs_add_find_tnode_0。
 // 名称：yaffs_put_chunk_in_file
 // 地址：0xc04f208c
 // 组件：Linux

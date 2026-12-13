@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_update_request、add_disk_randomness 的调用。
+// 功能：功能未能确认；块设备的更新路径（blk_update_bidi_request），调用 blk_update_request、add_disk_randomness。
 // 名称：blk_update_bidi_request
 // 地址：0xc051b938
 // 组件：Linux

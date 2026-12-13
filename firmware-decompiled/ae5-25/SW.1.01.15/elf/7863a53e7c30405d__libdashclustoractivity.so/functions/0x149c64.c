@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setPageIndex、uploadLogProgessUpdate 的调用。
+// 功能：功能未能确认；ProblemFeedback ReInit 中可见请求重绘。
 // 名称：ReInit
 // 地址：0x149c64
 // 组件：libdashclustoractivity.so

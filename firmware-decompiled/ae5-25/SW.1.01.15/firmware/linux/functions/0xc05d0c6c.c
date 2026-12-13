@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put 的调用。
+// 功能：功能未能确认；USB 设备的归还路径（usb_put_function_instance），调用 module_put。
 // 名称：usb_put_function_instance
 // 地址：0xc05d0c6c
 // 组件：Linux

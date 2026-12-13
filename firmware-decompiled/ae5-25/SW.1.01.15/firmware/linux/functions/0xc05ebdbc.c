@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __i2c_check_addr_busy_part_0 的调用。
+// 功能：功能未能确认；I²C 总线的检查路径（__i2c_check_addr_busy），调用 __i2c_check_addr_busy_part_0。
 // 名称：__i2c_check_addr_busy
 // 地址：0xc05ebdbc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_port_link_device、tty_register_device_attr 的调用。
+// 功能：功能未能确认；终端的注册路径（tty_port_register_device_attr），调用 tty_port_link_device、tty_register_device_attr。
 // 名称：tty_port_register_device_attr
 // 地址：0xc0558620
 // 组件：Linux

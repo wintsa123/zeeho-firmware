@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get 的调用。
+// 功能：功能未能确认；块设备的获取路径（blk_get_queue），调用 kobject_get。
 // 名称：blk_get_queue
 // 地址：0xc051a09c
 // 组件：Linux

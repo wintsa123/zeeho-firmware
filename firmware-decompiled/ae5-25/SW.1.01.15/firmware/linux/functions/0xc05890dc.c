@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cma_alloc 的调用。
+// 功能：功能未能确认；DMA的分配路径（dma_alloc_from_contiguous），调用 cma_alloc。
 // 名称：dma_alloc_from_contiguous
 // 地址：0xc05890dc
 // 组件：Linux

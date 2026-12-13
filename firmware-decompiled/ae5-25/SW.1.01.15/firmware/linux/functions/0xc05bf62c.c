@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；USB 设备的创建路径（usb_create_shared_hcd），调用 __kmalloc、kmem_cache_alloc、__mutex_init。
 // 名称：usb_create_shared_hcd
 // 地址：0xc05bf62c
 // 组件：Linux

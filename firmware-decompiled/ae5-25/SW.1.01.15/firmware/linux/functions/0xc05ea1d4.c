@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rtc_update_hrtimer 的调用。
+// 功能：功能未能确认；实时时钟的设置路径（rtc_irq_set_freq），调用 rtc_update_hrtimer。
 // 名称：rtc_irq_set_freq
 // 地址：0xc05ea1d4
 // 组件：Linux

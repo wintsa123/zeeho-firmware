@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_calc_checkpt_blocks_required 的调用。
+// 功能：功能未能确认；YAFFS的检查路径（yaffs_check_alloc_available），调用 yaffs_calc_checkpt_blocks_required。
 // 名称：yaffs_check_alloc_available
 // 地址：0xc04f1324
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbitmap_queue_clear、software_udf 的调用。
+// 功能：功能未能确认；块设备的归还路径（blk_mq_put_tag），调用 sbitmap_queue_clear、software_udf。
 // 名称：blk_mq_put_tag
 // 地址：0xc0522cd8
 // 组件：Linux

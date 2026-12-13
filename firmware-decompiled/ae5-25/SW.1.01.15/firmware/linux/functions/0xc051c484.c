@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；块设备的入队路径（blk_queue_bio），调用 blk_queue_split、blk_attempt_plug_merge、elv_merge。
 // 名称：blk_queue_bio
 // 地址：0xc051c484
 // 组件：Linux

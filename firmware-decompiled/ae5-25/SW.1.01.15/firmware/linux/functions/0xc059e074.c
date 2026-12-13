@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_host_device、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；SCSI的移除路径（scsi_remove_target），调用 scsi_is_host_device、warn_slowpath_null、scsi_device_get。
 // 名称：scsi_remove_target
 // 地址：0xc059e074
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blk_rq_timed_out 的调用。
+// 功能：功能未能确认；块设备的申请路径（blk_abort_request），调用 blk_rq_timed_out、blk_mq_rq_timed_out。
 // 名称：blk_abort_request
 // 地址：0xc0520200
 // 组件：Linux

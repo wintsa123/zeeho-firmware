@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；内核线程的刷新路径（kthread_flush_work），调用 __init_waitqueue_head、warn_slowpath_null、kthread_insert_work。
 // 名称：kthread_flush_work
 // 地址：0xc042fcd4
 // 组件：Linux

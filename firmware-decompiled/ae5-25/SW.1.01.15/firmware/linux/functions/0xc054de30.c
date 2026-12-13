@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mutex_unlock 的调用。
+// 功能：功能未能确认；时钟框架的准备路径（clk_prepare_unlock），调用 warn_slowpath_null、mutex_unlock。
 // 名称：clk_prepare_unlock
 // 地址：0xc054de30
 // 组件：Linux

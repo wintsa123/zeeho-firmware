@@ -1,4 +1,4 @@
-// 功能：调用 QGraphicsObject::parentChanged 处理状态变化。
+// 功能：由 QGraphicsObject::qt_metacall（0x4195f228）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_41957f36
 // 地址：0x41957f36
 // 组件：libQt5Widgets.so.5.3.2
@@ -14,42 +14,55 @@ QGraphicsObject * FUN_41957f36(QGraphicsObject *param_1,int param_2,int param_3,
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 分派至 parentChanged。
     case 0:
       pQVar1 = (QGraphicsObject *)QGraphicsObject::parentChanged(param_1);
       return pQVar1;
+    // 分派至 opacityChanged。
     case 1:
       pQVar1 = (QGraphicsObject *)QGraphicsObject::opacityChanged(param_1);
       return pQVar1;
+    // 分派至 visibleChanged。
     case 2:
       pQVar1 = (QGraphicsObject *)QGraphicsObject::visibleChanged(param_1);
       return pQVar1;
+    // 分派至 enabledChanged。
     case 3:
       pQVar1 = (QGraphicsObject *)QGraphicsObject::enabledChanged(param_1);
       return pQVar1;
+    // 分派至 xChanged。
     case 4:
       pQVar1 = (QGraphicsObject *)QGraphicsObject::xChanged(param_1);
       return pQVar1;
+    // 选择编号 5，后续由公共路径处理。
     case 5:
       iVar2 = 5;
       break;
+    // 分派至 zChanged。
     case 6:
       pQVar1 = (QGraphicsObject *)QGraphicsObject::zChanged(param_1);
       return pQVar1;
+    // 分派至 rotationChanged。
     case 7:
       pQVar1 = (QGraphicsObject *)QGraphicsObject::rotationChanged(param_1);
       return pQVar1;
+    // 分派至 scaleChanged。
     case 8:
       pQVar1 = (QGraphicsObject *)QGraphicsObject::scaleChanged(param_1);
       return pQVar1;
+    // 选择编号 9，后续由公共路径处理。
     case 9:
       iVar2 = 9;
       break;
+    // 分派至 widthChanged。
     case 10:
       pQVar1 = (QGraphicsObject *)QGraphicsObject::widthChanged(param_1);
       return pQVar1;
+    // 分派至 heightChanged。
     case 0xb:
       pQVar1 = (QGraphicsObject *)QGraphicsObject::heightChanged(param_1);
       return pQVar1;
+    // 返回对象内偏移 8 处的地址。
     case 0xc:
       return param_1 + 8;
     default:

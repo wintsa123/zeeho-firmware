@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理TBox版本请求，关联信号 MCUCOM_SIGNAL_TBOX_NEWVERSION_EVENT。
 // 名称：mcucom_rx_tbox_newversion_req
 // 地址：0x5230c
 // 组件：libmcucommodule.so

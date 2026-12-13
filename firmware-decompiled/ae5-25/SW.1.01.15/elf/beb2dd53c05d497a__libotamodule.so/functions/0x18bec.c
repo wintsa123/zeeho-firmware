@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理升级过程的无线断开通知，更新 OTA 状态并触发界面显示信号。
 // 名称：slots_otaWifiDisconnectedState
 // 地址：0x18bec
 // 组件：libotamodule.so

@@ -9,7 +9,7 @@
     "external": 178,
     "entries": 928,
     "functions": 750,
-    "unconfirmed": 119,
+    "unconfirmed": 91,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -3217,9 +3217,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<EasyConnectModuleImpl,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2494c.c",
-      "sha256": "c669cfc32086aa0fdb30a6c8d0e079f1a5f6bd049e34e4d96b8a7084433bf9ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b2b5e1967f9732c88a4de612324fdcb82ad702c62287c3f2665a7a9f66b9bcf",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00024954）"
     },
     {
       "address": "0x24958",
@@ -3228,9 +3229,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<SysEvent,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x24958.c",
-      "sha256": "9ba2e156438e6ad364f47da805d9cbb0276d0bb530a0ce8f41247d338c965e54",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a8599d2faf90282c77042e40573c9b25ad88d127d6929260ae8decc3dcc9151",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00024960）"
     },
     {
       "address": "0x24964",
@@ -3239,9 +3241,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<EasyConnectModule,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x24964.c",
-      "sha256": "513b80e1787f16ea905f73b4233f3c4f3f8bcb0fdf012a171d0a2ed7d282a812",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfa52132b192e910c8dc8d62a2d1a0b36de7632352fe35d24d858a210ed18921",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002496c）"
     },
     {
       "address": "0x24970",
@@ -3281,8 +3284,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x249ec.c",
-      "sha256": "d35d497546d0ef06bcd244ce5ba45a766e45553c7cdf5b00c128c36708015201",
-      "unconfirmed": true,
+      "sha256": "096377e2e935ed7891a9bda6950c52ea40fa8526cfb89651f5a7071e24a1a6c6",
       "status": "written"
     },
     {
@@ -3333,8 +3335,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x24a58.c",
-      "sha256": "1196114a032579854b157d5a24e6147224785870bc11fca630d81b2c6ce4c6e5",
-      "unconfirmed": true,
+      "sha256": "a39a93e6dc6031c8f26b70bf3002311b6c759197e75136cfd0b027b60cd54081",
       "status": "written"
     },
     {
@@ -3344,8 +3345,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x24a72.c",
-      "sha256": "5f8f03fed30b867d70817ec531ea8d12e9ae96fca8b7a5800dfb604505a7f04c",
-      "unconfirmed": true,
+      "sha256": "f9be8d6566849072d24d19add75b1fa1e22019cf66b0a2959d09824049fddeda",
       "status": "written"
     },
     {
@@ -3364,8 +3364,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x24b10.c",
-      "sha256": "10b13a5309cd74d01d3191bb9c7b6f3b94fc491993d2ffd20697f1a31e33b193",
-      "unconfirmed": true,
+      "sha256": "d65853c6f54f6982ca05a038125352fa0bd47742fae26ce19c97f7354e1003a1",
       "status": "written"
     },
     {
@@ -3386,8 +3385,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectPlugin::getProperty",
       "relative_path": "functions/0x24b3e.c",
-      "sha256": "fffb4dcde4d05144153d01e9b9db26274d0ef57bf264c8476aa0f2a98a372bf5",
-      "unconfirmed": true,
+      "sha256": "f79615d4c8070bf871042d5bf1938704852f240ea3d8d98c766586cf7181daf4",
       "status": "written"
     },
     {
@@ -3397,8 +3395,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x24b54.c",
-      "sha256": "4cf8c669612d8fb48c85091d402a733a177e21c17387886e2fcfc87d2e7904b3",
-      "unconfirmed": true,
+      "sha256": "1542dab68e2cf6b8e72596c991f064859b99a4b83a4ef7828696c87d1ac32eba",
       "status": "written"
     },
     {
@@ -3408,8 +3405,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x24b6e.c",
-      "sha256": "b5a918d4b2fa9e67f50e3602f516553b080803960d6d6b5e5daffa972930e842",
-      "unconfirmed": true,
+      "sha256": "c09c8fc11f4c425a0039ab6718f99d46a673fca651445668c580c3434216fbc3",
       "status": "written"
     },
     {
@@ -3664,9 +3660,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::connectSlots",
       "relative_path": "functions/0x253ec.c",
-      "sha256": "57cf2291903072089fc59bd729e34a8860deb91c9734f7f945f5ee779801f50e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a87e69d0c8bf25f904b27d33865495735afbe593346e2c9e90c11dff4225bf8",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x256a4",
@@ -3697,9 +3693,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::disconnectSlots",
       "relative_path": "functions/0x25750.c",
-      "sha256": "b923e77f74214e8e80c0ad93d932e024aa4699cea66e855e07abcd0c565f768e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "caed620734cf9be05da54e6e4e0a88a8e6f9d15fef5abd61815a1d2cfd2fc353",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2595c",
@@ -3880,7 +3876,9 @@
       "qualified_name": "SDKListener::onSdkConnectStatus",
       "relative_path": "functions/0x26998.c",
       "sha256": "e39d2e3a134a2912aaae2722b52946d09b86aa63fc248047550fddcef7a2376d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002699e）"
     },
     {
       "address": "0x269a0",
@@ -3941,7 +3939,9 @@
       "relative_path": "functions/0x26af4.c",
       "sha256": "b2ea1d61b2a6270b04c4f14b9936bb8254fdbc1cb2f97a36494bb3d6dc9da8dc",
       "reviewed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00026afa）"
     },
     {
       "address": "0x26afc",
@@ -3950,8 +3950,9 @@
       "mode": "Thumb",
       "qualified_name": "MirrorListener::onMirrorInfoChanged",
       "relative_path": "functions/0x26afc.c",
-      "sha256": "f30c5a7f03cfa2a5d24a7f5c15545120ac20ebc16e1aeb3c81d772748666de1f",
-      "status": "written"
+      "sha256": "4c88d4ee75c7200c58941556233ef34e353e53198ee64b53abcb0f374a4dde3a",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x26b28",
@@ -4268,7 +4269,9 @@
       "qualified_name": "APPListener::onECStatusMessage",
       "relative_path": "functions/0x275aa.c",
       "sha256": "53cf8d5d3c3f390e55c066fec782a5cac0445619b9f9b55c5125e8024fae9849",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000275b0）"
     },
     {
       "address": "0x275b2",
@@ -4278,7 +4281,9 @@
       "qualified_name": "APPListener::onInputCancel",
       "relative_path": "functions/0x275b2.c",
       "sha256": "5ef85bd8385f3afbe9d39ae927c5e8fd7ef4f3d6f6ccb90e8d506ceadd283fca",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000275b8）"
     },
     {
       "address": "0x275ba",
@@ -4288,7 +4293,9 @@
       "qualified_name": "APPListener::onInputSelection",
       "relative_path": "functions/0x275ba.c",
       "sha256": "9a44080270ee6638dad35db59c8757400ebab022880d7924f7f8c8d8d1505e5c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000275c0）"
     },
     {
       "address": "0x275c2",
@@ -4792,7 +4799,8 @@
       "sha256": "c339a17ca7244f2310f72aab1a6445e9f0a8dcb72e31c6a5e1da209f9d6b9571",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x000280da）"
     },
     {
       "address": "0x280dc",
@@ -4802,7 +4810,9 @@
       "qualified_name": "ToolKitListener::onQueryGPS",
       "relative_path": "functions/0x280dc.c",
       "sha256": "80a4859c8193ed67f60dac50d63ad3033e01991e3d0627bd69eadbf25c008ef6",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000280e2）"
     },
     {
       "address": "0x280e4",
@@ -4812,7 +4822,9 @@
       "qualified_name": "ToolKitListener::onBulkDataReceived",
       "relative_path": "functions/0x280e4.c",
       "sha256": "72ed6f98c1f46604a35efda06141dd038c3cea516681b487871506ed02f4bc1b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000280ea）"
     },
     {
       "address": "0x280ec",
@@ -5202,7 +5214,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<SDKListener,std::allocator<SDKListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x284e2.c",
       "sha256": "2c8970b5899701d66c0868f662394ffd8ba6c6a7966c38fb440cfca899588184",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000284e8）"
     },
     {
       "address": "0x284ea",
@@ -5212,7 +5226,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<ToolKitListener,std::allocator<ToolKitListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x284ea.c",
       "sha256": "ff2e55cfa86ecd8d02521208d9b14e205bcfd9572007245f306333e0b0a53e67",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000284f0）"
     },
     {
       "address": "0x284f2",
@@ -5222,7 +5238,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<OTAListener,std::allocator<OTAListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x284f2.c",
       "sha256": "2f3a363fb0a8871bd7938d051369c7ea7d6fc762a704b03f8053fa2ee068f551",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000284f8）"
     },
     {
       "address": "0x284fa",
@@ -5232,7 +5250,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<APPListener,std::allocator<APPListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x284fa.c",
       "sha256": "1084be2e48f05184ee72c125ef4f209d6f1dea7bf243d5eb025c082043260601",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028500）"
     },
     {
       "address": "0x28502",
@@ -5242,7 +5262,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<ECAudioRecoder,std::allocator<ECAudioRecoder>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x28502.c",
       "sha256": "333d9fda61cc4ba0be36fb85fb9ba2b9cbe78a5b4a67a00f779f91852a10a7eb",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028508）"
     },
     {
       "address": "0x2850a",
@@ -5252,7 +5274,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<ECAudioPlayer,std::allocator<ECAudioPlayer>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x2850a.c",
       "sha256": "9ffee5b04e2539acb1c69563e2569647034b7945860f3f527ea1d884fc154c09",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028510）"
     },
     {
       "address": "0x28512",
@@ -5262,7 +5286,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<ECVideoPlayer,std::allocator<ECVideoPlayer>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x28512.c",
       "sha256": "2989f42677387eff4e1b887dc636713c973ce1ba3bc5a2dfafcde72b36425f66",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028518）"
     },
     {
       "address": "0x2851a",
@@ -5272,7 +5298,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<EapDevice,std::allocator<EapDevice>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x2851a.c",
       "sha256": "24bd0fcac7909b8e8b298f867a2eac5835b5b91ee203237e0b3ba216bda87c17",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028520）"
     },
     {
       "address": "0x28522",
@@ -5393,7 +5421,9 @@
       "relative_path": "functions/0x2858c.c",
       "sha256": "174a18ff41d07906bfa37eca7bce060e7907adda08f00df9255c4b00ad45097f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000285c2）"
     },
     {
       "address": "0x285c4",
@@ -5483,7 +5513,9 @@
       "qualified_name": "easyconnect_service::ECIntegration::disableDownloadPhoneAppHud",
       "relative_path": "functions/0x28970.c",
       "sha256": "da19aed93c0089ea9c39abac6e649e569ad17e2cf7c8fcb815d01d759b94d0d3",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028976）"
     },
     {
       "address": "0x28978",
@@ -5608,7 +5640,9 @@
       "qualified_name": "easyconnect_service::ECIntegration::disableDownloadSystemAudio",
       "relative_path": "functions/0x28f28.c",
       "sha256": "25ba7b91f4ef5b531cee54295198cf476559e008a9925879d06b967ae8dc6a54",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028f2e）"
     },
     {
       "address": "0x28f30",
@@ -5618,7 +5652,9 @@
       "qualified_name": "easyconnect_service::ECIntegration::setAudioCacheTime",
       "relative_path": "functions/0x28f30.c",
       "sha256": "dc5c6fea045d0d00e29b88066f4201ee00d7b5b35bd49f7135c35f77e0d216f5",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028f36）"
     },
     {
       "address": "0x28f38",
@@ -5628,7 +5664,9 @@
       "qualified_name": "easyconnect_service::ECIntegration::enableAudioDelay",
       "relative_path": "functions/0x28f38.c",
       "sha256": "2be3dac3d96a0e059bc74fe6800a2d3c62a3373190cff71069fe91945ec04705",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028f40）"
     },
     {
       "address": "0x28f44",
@@ -5658,7 +5696,9 @@
       "qualified_name": "easyconnect_service::ECIntegration::stopOTAUpdate",
       "relative_path": "functions/0x29050.c",
       "sha256": "9008dccbab7cf2ba661c94a0751f38f2da0434d0fbef08f12dd860ff907993f8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00029056）"
     },
     {
       "address": "0x29058",
@@ -6246,7 +6286,9 @@
       "qualified_name": "std::_Sp_counted_ptr<EasyConnectModuleImpl::MainAudioTransferProgramCbk*,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x2ab86.c",
       "sha256": "4a62f78c6fcf8c73d99b8d48596ed6765996328a3c798bafd6f35147ae9f8a97",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002ab8e）"
     },
     {
       "address": "0x2ab92",
@@ -6266,7 +6308,9 @@
       "qualified_name": "std::_Sp_counted_ptr<EasyConnectModuleImpl::ScreenTransferProgramCbk*,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x2ab96.c",
       "sha256": "c4afc46a6d89ebfaa405bf809669bcaeb03b4c0ed1ac3ffbe7c99c4449d68b8f",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002ab9e）"
     },
     {
       "address": "0x2aba2",
@@ -6416,7 +6460,9 @@
       "qualified_name": "std::_Sp_counted_ptr_inplace<ECCallBack,std::allocator<ECCallBack>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x2ac48.c",
       "sha256": "99e4b6153b4b01019e044a2c59456550299ee2c615cb41ac840bb0b038e90172",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002ac4e）"
     },
     {
       "address": "0x2ac50",
@@ -6945,9 +6991,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::keyDispatch",
       "relative_path": "functions/0x2cae4.c",
-      "sha256": "ed2a1ce5a989d41a16ef317ddfb2371db540b2f63ef08f6f71348becff774174",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3bb6b1f06ad8969fd04d1cd27f8a7d4ccaf07f9e2b367a686c46d0e775a9e00",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2cd7c",
@@ -6967,8 +7013,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::MainAudioTransferProgramCbk::unborrowed",
       "relative_path": "functions/0x2cec8.c",
-      "sha256": "651209004920e2f0eb4ec6fdba180c393b8075f7d09c64825caca36a60a28968",
-      "unconfirmed": true,
+      "sha256": "dcf320b25c1b53a176608d19d603082b7d3ba69fdec8db6e6d1f4ac115a6da77",
       "status": "written"
     },
     {
@@ -6978,8 +7023,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::MainAudioTransferProgramCbk::borrowed",
       "relative_path": "functions/0x2cf88.c",
-      "sha256": "c9dbca7022e2eacbc93fa224b13719050795f6733526756dea918d36e3b4f886",
-      "unconfirmed": true,
+      "sha256": "e2230a81046c3170d6fadcbed36a2e835f5a17848d6ff8cc8cba9f70acb955f7",
       "status": "written"
     },
     {
@@ -6989,8 +7033,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::MainAudioTransferProgramCbk::taked",
       "relative_path": "functions/0x2d050.c",
-      "sha256": "fb4936c0c02bf8a5a575ecc12981b4ddb58db5a3e2ecbe33f23ba2e649da872a",
-      "unconfirmed": true,
+      "sha256": "82a4866a55aeaf5983a9dd174e46f77617cdae382943ca6d2a08c1ba7f1b543c",
       "status": "written"
     },
     {
@@ -7000,8 +7043,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::ScreenTransferProgramCbk::unborrowed",
       "relative_path": "functions/0x2d14c.c",
-      "sha256": "618d6bd9debce2981986cc64e7199dfbda6e928f5b8f029c2ea80a2fd096d7b0",
-      "unconfirmed": true,
+      "sha256": "a25b8ee3046a35287e550ca753271ad45204aa5571877050b45a5874b2569116",
       "status": "written"
     },
     {
@@ -7011,8 +7053,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::ScreenTransferProgramCbk::borrowed",
       "relative_path": "functions/0x2d250.c",
-      "sha256": "830fdc927195e53a5d3e606df5cde89612abd0b77cfc3b8d4e9442d4ae623709",
-      "unconfirmed": true,
+      "sha256": "c017e0b34a992f5628efa0b5c04db0bc6ff7065e45d7e486da2658cc3c4ec8f1",
       "status": "written"
     },
     {
@@ -7022,8 +7063,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::ScreenTransferProgramCbk::untaked",
       "relative_path": "functions/0x2d348.c",
-      "sha256": "d99b3976ab78b988fdeb7a2faa19fcf0511db2b17195ceff23e0184f38f360e6",
-      "unconfirmed": true,
+      "sha256": "df6905cb0ca9522d99d3b8b8a9eeaf76dd1b5934651ceff88bb94c1e6eb0932d",
       "status": "written"
     },
     {
@@ -7033,8 +7073,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::ScreenTransferProgramCbk::taked",
       "relative_path": "functions/0x2d44c.c",
-      "sha256": "6e38607539505c9c3bcf79084dc56b3428f78f9cea0a5ff02d051cbf8742328f",
-      "unconfirmed": true,
+      "sha256": "6f7ad61e3252b2adc98b1fe2c3558310eaf9402601faa86977e4e94204d33116",
       "status": "written"
     },
     {
@@ -7054,9 +7093,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::internalVppRequest",
       "relative_path": "functions/0x2da0c.c",
-      "sha256": "8dd20db332776e1cdf14ccdc9938093b3a98173bb208588c819bf1745d513d26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "737860d3d24a7f945b87cd721fd0f6b1a2677bdf51436f5e0bbf573e033bb664",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2ddfc",
@@ -7065,9 +7104,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::internalMainAudioRequest",
       "relative_path": "functions/0x2ddfc.c",
-      "sha256": "35851943921787d989828a3274975762413736a6db720f572588579266fce725",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9c069a383bb6fc41b4f73897e086f86662466b5532c72aebc7657bebc9a399e",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2e1bc",
@@ -7076,8 +7115,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::internalEasyConnectHide",
       "relative_path": "functions/0x2e1bc.c",
-      "sha256": "42e16ebf917a1789a125f1c0d9695e05465ba45026edbdd2ac5b851451dd52dc",
-      "unconfirmed": true,
+      "sha256": "e8586eb2a6fb545f2b50cbff33bbf87c9590c1acb881051976879443787df7f4",
       "status": "written"
     },
     {
@@ -7185,8 +7223,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::Activate_EasyConnctctrl",
       "relative_path": "functions/0x2ea6c.c",
-      "sha256": "35ef9581064e4d328a9568a0ed075d1d4d4c16170bf7965ba6cc655041052fe8",
-      "unconfirmed": true,
+      "sha256": "0ec03e19004edff35111c22f59357dd85cdfeeb45121a15bb0abe5575bdc8d76",
       "status": "written"
     },
     {
@@ -7196,8 +7233,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::Entereasyconnect",
       "relative_path": "functions/0x2eb68.c",
-      "sha256": "9ab1f9341fde39abfbd293dfc1b49fb9ffdbb39c571b2aeb38d396fca85f6afb",
-      "unconfirmed": true,
+      "sha256": "6a56f7ac7ea0d6ccd63a012642b8a248f3412aef068edde0a3002063355e96f0",
       "status": "written"
     },
     {
@@ -7207,8 +7243,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::OnECStatusMessageHandler",
       "relative_path": "functions/0x2ed28.c",
-      "sha256": "358ac2e7ee26bacb655872a8a0f355df6fa41a60a3c339b4c61bf5067bf2b902",
-      "unconfirmed": true,
+      "sha256": "c9e8c81c1d4524c16501851fd92e4176d6b33c34e3bd72a560d06227398fe1d8",
       "status": "written"
     },
     {
@@ -7229,9 +7264,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::OnSdkConnectStatusHandler",
       "relative_path": "functions/0x2eec4.c",
-      "sha256": "c347e8352fe0e7db61ca04175e8861811d214ba9a360e98a3645577e5ace45bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf776101381a21658a870633f787dc208abcb3f7b761a5fb379973ee18da8f8a",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2f090",
@@ -7251,8 +7286,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::OnLicenseAuthFailHandler",
       "relative_path": "functions/0x2f0e0.c",
-      "sha256": "3ad8ded9887174ac2905641580df266b69e9f55eacc1ae247fca71e767b27b30",
-      "unconfirmed": true,
+      "sha256": "ce80bf411b52374b7b2291bee4bbe49c55db77ff223578437834dfe09e442a1f",
       "status": "written"
     },
     {
@@ -7314,7 +7348,7 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::startup",
       "relative_path": "functions/0x2fcb4.c",
-      "sha256": "a1c8e4858887d20518b06de176ec00239fafa7a45dd2c44bc01f1e98df8bbe4b",
+      "sha256": "237b05ac02bd3b9f3bc4bd3a851ed066a3238ec0e8fdf07d1b7bac113d85d702",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7425,7 +7459,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x301cc.c",
-      "sha256": "8ca612d70d9066c3de81d1e8350c476828d55fbf929a83b795b03d79766d1b08",
+      "sha256": "c1863c47d3d8024fa17f82428508369a0a0818f3e4e12c9a4016bcb0ead74c90",
       "status": "written"
     },
     {
@@ -7585,7 +7619,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x30678.c",
-      "sha256": "6ed06067f3df302436f0ad34cb003df3a45d6af6eaa1046359323923b96db6ca",
+      "sha256": "f966a3eb8dc59290a643b30242d00157557338f8b188fc0a69d44bf83bc7972d",
       "status": "written"
     },
     {

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_gross_lock、yaffs_gross_unlock 的调用。
+// 功能：功能未能确认；YAFFS的释放路径（yaffs_release_space），调用 yaffs_gross_lock、yaffs_gross_unlock。
 // 名称：yaffs_release_space
 // 地址：0xc04eec38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：功能未能确认；仪表主控件 slots_wifi_timeout 中可见建立信号连接。
 // 名称：slots_wifi_timeout
 // 地址：0x73a30
 // 组件：libcfeasyconnect.so

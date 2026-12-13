@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_workqueue_key、panic 的调用。
+// 功能：功能未能确认；块设备的初始化路径（blk_dev_init），调用 __alloc_workqueue_key、kmem_cache_create。
 // 名称：blk_dev_init
 // 地址：0xc07e92f8
 // 组件：Linux

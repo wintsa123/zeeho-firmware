@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d6ee56。
+// 功能：将 DVD 录像 的 Get_TitleDuration 请求转交 FUN_ram_02d6ee56，把结果写入请求块偏移 4。
 // 名称：FUN_ram_02d236d4
 // 地址：0x2d236d4
 // 组件：eCos

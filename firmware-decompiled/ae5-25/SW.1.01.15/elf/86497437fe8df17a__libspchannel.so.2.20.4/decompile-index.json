@@ -409,7 +409,9 @@
       "relative_path": "functions/0x12108.c",
       "sha256": "3bca618261d0d96533e4371a707a01e7f1810a30a795fa23a34bc8d2346bab23",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001210e）"
     },
     {
       "address": "0x12110",
@@ -419,7 +421,9 @@
       "qualified_name": "spchannel::SPChannelImpl::write",
       "relative_path": "functions/0x12110.c",
       "sha256": "1330a100562b4dbce3387a35c4ca702bd9073cfc5a43b330b10a69486281de85",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012116）"
     },
     {
       "address": "0x12118",
@@ -429,7 +433,9 @@
       "qualified_name": "spchannel::SPChannelImpl::getChannelId",
       "relative_path": "functions/0x12118.c",
       "sha256": "7af447d5753832db2ce998c7b1f5b757bfee739c140acfa035f8dd6fe841af16",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001211e）"
     },
     {
       "address": "0x12120",

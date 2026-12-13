@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT936Module::getConnMode 的调用。
+// 功能：蓝牙设备接口 get_device_bt960connmode 调用 BT936Module::getConnMode。
 // 名称：get_device_bt960connmode
 // 地址：0x390f0
 // 组件：libdashclustormodule.so

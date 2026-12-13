@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::show、QMessageLogger::debug 的调用。
+// 功能：基础主题 viewShowWifiConnect（无线网络） 中可见显示图形项。
 // 名称：viewShowWifiConnect
 // 地址：0x5f438
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：仪表服务 dashclutorModule_eConnect_init 中可见建立信号连接、启动定时器，间接调用目标待核。
 // 名称：dashclutorModule_eConnect_init
 // 地址：0x282e0
 // 组件：libdashclustormodule.so

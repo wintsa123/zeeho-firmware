@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：MCU 通信 internal_set_SWVersion（版本） 中可见提交字节型车辆属性。
 // 名称：internal_set_SWVersion
 // 地址：0x536b4
 // 组件：libmcucommodule.so

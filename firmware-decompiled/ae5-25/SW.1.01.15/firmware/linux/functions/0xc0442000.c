@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_domain_alloc_irqs_recursive 的调用。
+// 功能：功能未能确认；中断管理的分配路径（irq_domain_alloc_irqs_parent），调用 irq_domain_alloc_irqs_recursive。
 // 名称：irq_domain_alloc_irqs_parent
 // 地址：0xc0442000
 // 组件：Linux

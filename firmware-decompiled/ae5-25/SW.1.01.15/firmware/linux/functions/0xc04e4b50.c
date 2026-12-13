@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_file_alloc、mmioset 的调用。
+// 功能：功能未能确认；FUSE的打开路径（fuse_do_open），调用 fuse_file_alloc、__memzero、fuse_simple_request。
 // 名称：fuse_do_open
 // 地址：0xc04e4b50
 // 组件：Linux

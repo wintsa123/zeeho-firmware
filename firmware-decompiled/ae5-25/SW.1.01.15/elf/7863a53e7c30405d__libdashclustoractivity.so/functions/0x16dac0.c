@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar NewDriveModeTxt（驾驶模式） 中可见显示图形项、写入图形文本。
 // 名称：NewDriveModeTxt
 // 地址：0x16dac0
 // 组件：libdashclustoractivity.so

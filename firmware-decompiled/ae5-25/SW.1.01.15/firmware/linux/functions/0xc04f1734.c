@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_find_tnode_0、yaffs_get_group_base 的调用。
+// 功能：功能未能确认；YAFFS的查找路径（yaffs_find_chunk_in_file），调用 yaffs_find_tnode_0、yaffs_get_group_base、yaffs_find_chunk_in_group。
 // 名称：yaffs_find_chunk_in_file
 // 地址：0xc04f1734
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将指示灯与弹窗缓存复制到调用方缓冲区，输出指针与对象由寄存器传入，原型待核。
 // 名称：mcucom_get_pilotlight_and_pop
 // 地址：0x41800
 // 组件：libmcucommodule.so

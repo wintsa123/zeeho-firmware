@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；串口的刷新路径（uart_flush_chars），调用 __uart_start、__wake_up。
 // 名称：uart_flush_chars
 // 地址：0xc05647dc
 // 组件：Linux

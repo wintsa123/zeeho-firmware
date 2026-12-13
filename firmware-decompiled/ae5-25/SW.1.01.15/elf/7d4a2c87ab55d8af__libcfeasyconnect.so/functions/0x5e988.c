@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QGraphicsTextItem::setPlainText 的调用。
+// 功能：基础主题 changeUintToKm 中可见写入图形文本。
 // 名称：changeUintToKm
 // 地址：0x5e988
 // 组件：libcfeasyconnect.so

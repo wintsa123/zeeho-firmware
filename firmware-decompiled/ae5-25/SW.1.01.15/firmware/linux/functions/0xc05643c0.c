@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；串口的设置路径（uart_set_ldisc），调用 mutex_lock、mutex_unlock。
 // 名称：uart_set_ldisc
 // 地址：0xc05643c0
 // 组件：Linux

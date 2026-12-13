@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、seq_puts 的调用。
+// 功能：功能未能确认；YAFFS的生成输出路径（yaffs_proc_show），调用 builtin_strncpy、seq_puts。
 // 名称：yaffs_proc_show
 // 地址：0xc04ee500
 // 组件：Linux

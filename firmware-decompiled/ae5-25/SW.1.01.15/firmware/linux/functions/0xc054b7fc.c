@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、fb_alloc_cmap_gfp 的调用。
+// 功能：功能未能确认；帧缓冲的设置路径（fb_set_user_cmap），调用 __memzero、fb_alloc_cmap_gfp、arm_copy_from_user。
 // 名称：fb_set_user_cmap
 // 地址：0xc054b7fc
 // 组件：Linux

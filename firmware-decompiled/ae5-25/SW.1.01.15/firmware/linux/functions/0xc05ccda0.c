@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_msg_common、interpret_urb_result 的调用。
+// 功能：功能未能确认；USB 设备的传输路径（usb_stor_ctrl_transfer），调用 usb_stor_msg_common、interpret_urb_result。
 // 名称：usb_stor_ctrl_transfer
 // 地址：0xc05ccda0
 // 组件：Linux

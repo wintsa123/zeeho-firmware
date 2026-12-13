@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 1 << (param_2 & 0x1f) | *(uint *)((param_2 >> 6) + param_1) 写入 *(uint *)((param_2 >> 6) + param_1)。
 // 名称：FUN_08012ef4
 // 地址：0x8012ef4
 // 组件：GD32_APP

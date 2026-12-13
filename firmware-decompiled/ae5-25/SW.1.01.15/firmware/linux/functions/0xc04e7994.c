@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_change_attributes_common、truncate_pagecache 的调用。
+// 功能：功能未能确认；FUSE的变更路径（fuse_change_attributes），调用 fuse_change_attributes_common、truncate_pagecache、invalidate_inode_pages2。
 // 名称：fuse_change_attributes
 // 地址：0xc04e7994
 // 组件：Linux

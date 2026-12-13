@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；时钟框架的设置路径（clk_multiplier_set_rate），调用 __udivsi3。
 // 名称：clk_multiplier_set_rate
 // 地址：0xc054ffc4
 // 组件：Linux

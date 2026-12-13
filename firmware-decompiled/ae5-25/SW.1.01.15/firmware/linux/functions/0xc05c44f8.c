@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rebind_marked_interfaces 的调用。
+// 功能：功能未能确认；USB 设备的恢复路径（usb_resume_complete），调用 rebind_marked_interfaces。
 // 名称：usb_resume_complete
 // 地址：0xc05c44f8
 // 组件：Linux

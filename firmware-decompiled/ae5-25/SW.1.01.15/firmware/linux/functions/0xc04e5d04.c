@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、is_bad_inode 的调用。
+// 功能：功能未能确认；FUSE的写入路径（fuse_direct_write_iter），调用 is_bad_inode、down_write、generic_write_checks。
 // 名称：fuse_direct_write_iter
 // 地址：0xc04e5d04
 // 组件：Linux

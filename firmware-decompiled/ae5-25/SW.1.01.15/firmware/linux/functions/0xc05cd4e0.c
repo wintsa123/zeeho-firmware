@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_lock_device_for_reset、usb_reset_device 的调用。
+// 功能：功能未能确认；USB 设备的复位路径（usb_stor_port_reset），调用 usb_lock_device_for_reset、usb_reset_device、mutex_unlock。
 // 名称：usb_stor_port_reset
 // 地址：0xc05cd4e0
 // 组件：Linux

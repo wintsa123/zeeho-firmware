@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::QMessageLogger、QMessageLogger::debug 的调用。
+// 功能：启动调度 _startupSvcThread 中可见执行服务启动阶段。
 // 名称：_startupSvcThread
 // 地址：0x15954
 // 组件：Launcher

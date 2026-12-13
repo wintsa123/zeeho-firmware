@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_allow_current_process_part_0、fuse_do_getattr 的调用。
+// 功能：功能未能确认；FUSE的设置属性路径（fuse_setattr），调用 fuse_allow_current_process_part_0、fuse_do_getattr、fuse_do_setattr。
 // 名称：fuse_setattr
 // 地址：0xc04e2ec4
 // 组件：Linux

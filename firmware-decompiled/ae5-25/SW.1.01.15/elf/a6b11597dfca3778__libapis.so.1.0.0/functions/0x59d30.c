@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OTAControl::regDevSuccess、OTAControl::regDevFailed 的调用。
+// 功能：由 OTAControl::qt_metacall（0x59fc4）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_00059d30
 // 地址：0x59d30
 // 组件：libapis.so.1.0.0
@@ -70,40 +70,51 @@ void FUN_00059d30(OTAControl *param_1,int param_2,undefined4 param_3,undefined4 
     return;
   }
   switch(param_3) {
+  // 分派至 regDevSuccess。
   case 0:
     OTAControl::regDevSuccess(param_1);
     break;
+  // 分派至 regDevFailed。
   case 1:
     OTAControl::regDevFailed(param_1);
     break;
+  // 下载失败，转交 downloadFailed。
   case 2:
     OTAControl::downloadFailed(param_1);
     break;
+  // 从参数表取值并调用 reportDownloadState。
   case 3:
     OTAControl::reportDownloadState(param_1,*(int *)param_4[1]);
     break;
+  // 从参数表取值并调用 reportVersion。
   case 4:
     OTAControl::reportVersion(param_1,*(char **)param_4[1]);
     break;
+  // 从参数表取值并调用 reportDownloadProgress。
   case 5:
     OTAControl::reportDownloadProgress(param_1,*(int *)param_4[1]);
     break;
+  // 检查更新，转交 checkingUpdate。
   case 6:
     OTAControl::checkingUpdate(param_1);
     break;
+  // 升级信息，转交 updateInfo。
   case 7:
     std::__cxx11::string::string(asStack_28,(string *)param_4[1]);
     OTAControl::updateInfo(param_1,asStack_28);
     goto LAB_00059df6;
+  // 版本更新，转交 updateVersion。
   case 8:
     std::__cxx11::string::string(asStack_28,(string *)param_4[1]);
     OTAControl::updateVersion(param_1,asStack_28);
     goto LAB_00059df6;
+  // 从参数表取出多项参数传给 noRegister。
   case 9:
     uVar1 = *(undefined1 *)param_4[1];
     std::__cxx11::string::string(asStack_28,(string *)param_4[2]);
     OTAControl::noRegister(param_1,uVar1,asStack_28);
     goto LAB_00059df6;
+  // 从参数表取出多项参数传给 noRegisterDevice。
   case 10:
     uVar1 = *(undefined1 *)param_4[1];
     std::__cxx11::string::string(asStack_28,(string *)param_4[2]);
@@ -111,18 +122,23 @@ void FUN_00059d30(OTAControl *param_1,int param_2,undefined4 param_3,undefined4 
 LAB_00059df6:
     std::__cxx11::string::_M_dispose();
     break;
+  // 分派至 ota_startUnZIP。
   case 0xb:
     OTAControl::ota_startUnZIP(param_1);
     break;
+  // 分派至 ota_errorUnZIP。
   case 0xc:
     OTAControl::ota_errorUnZIP(param_1);
     break;
+  // 分派至 ota_finishedUnZIP。
   case 0xd:
     OTAControl::ota_finishedUnZIP(param_1);
     break;
+  // 开始升级，转交 start_upgrade。
   case 0xe:
     OTAControl::start_upgrade(param_1);
     break;
+  // 分派至 reconnect_mqtt_timeout。
   case 0xf:
     OTAControl::reconnect_mqtt_timeout();
   }

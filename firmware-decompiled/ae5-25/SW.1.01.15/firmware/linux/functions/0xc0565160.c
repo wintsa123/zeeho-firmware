@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PDE_DATA、single_open 的调用。
+// 功能：功能未能确认；串口的打开路径（uart_proc_open），调用 single_open。
 // 名称：uart_proc_open
 // 地址：0xc0565160
 // 组件：Linux

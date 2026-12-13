@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod、init_wait_entry 的调用。
+// 功能：查找 SquashFS 缓存项，缺少可用条目或读入未完成时通过等待队列协调。
 // 名称：squashfs_cache_get
 // 地址：0xc04d2684
 // 组件：Linux

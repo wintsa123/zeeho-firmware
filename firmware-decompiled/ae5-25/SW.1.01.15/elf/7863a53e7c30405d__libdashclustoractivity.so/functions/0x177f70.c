@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QObject::deleteLater 的调用。
+// 功能：EasyConnectWidget refreshEasyConnectView 中可见显示控件，间接调用目标待核。
 // 名称：refreshEasyConnectView
 // 地址：0x177f70
 // 组件：libdashclustoractivity.so

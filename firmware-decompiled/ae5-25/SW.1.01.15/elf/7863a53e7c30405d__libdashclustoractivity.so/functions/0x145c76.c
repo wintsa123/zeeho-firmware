@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验字节数组索引，位于范围内时取对应字节。
 // 名称：operator.cast.to.char
 // 地址：0x145c76
 // 组件：libdashclustoractivity.so

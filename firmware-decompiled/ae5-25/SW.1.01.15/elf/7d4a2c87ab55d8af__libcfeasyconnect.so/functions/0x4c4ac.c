@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；DashTheme01 callIdle 中可见停止定时器。
 // 名称：callIdle
 // 地址：0x4c4ac
 // 组件：libcfeasyconnect.so

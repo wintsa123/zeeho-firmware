@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getBtPhoneState、clear 的调用。
+// 功能：功能未能确认；CallInfo ReInit 中可见启动定时器。
 // 名称：ReInit
 // 地址：0x124584
 // 组件：libdashclustoractivity.so

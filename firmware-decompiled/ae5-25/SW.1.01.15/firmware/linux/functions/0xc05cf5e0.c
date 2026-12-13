@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_fmt 的调用。
+// 功能：功能未能确认；USB 设备的配置路径（usb_composite_setup_continue），调用 warn_slowpath_fmt、composite_ep0_queue_constprop_0、composite_setup_complete。
 // 名称：usb_composite_setup_continue
 // 地址：0xc05cf5e0
 // 组件：Linux

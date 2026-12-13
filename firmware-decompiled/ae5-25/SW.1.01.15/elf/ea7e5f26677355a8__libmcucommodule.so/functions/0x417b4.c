@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将开机设置的六字节缓存复制到返回缓冲区，参数由寄存器传递。
 // 名称：mcucom_get_power_on_passwd
 // 地址：0x417b4
 // 组件：libmcucommodule.so

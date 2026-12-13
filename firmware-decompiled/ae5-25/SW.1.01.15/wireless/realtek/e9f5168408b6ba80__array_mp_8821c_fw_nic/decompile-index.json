@@ -139,7 +139,9 @@
       "relative_path": "functions/0x800315c4.c",
       "sha256": "609540d19df98c3924ef998cc69b267704cc513bae572e40fd35231aeb4f422c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x800315d0",
@@ -149,7 +151,8 @@
       "sha256": "58fe495c3b5defc344a4d61f88d69ec5dd170ab4c87d5c647c8d86c51b90d5bf",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800315e2）"
     },
     {
       "address": "0x8003160c",
@@ -158,7 +161,9 @@
       "relative_path": "functions/0x8003160c.c",
       "sha256": "5cedc8f6c4f534a46e42a3b333aa3886332e95b788c16a4f11c4f5e107003521",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80031618",
@@ -168,7 +173,8 @@
       "sha256": "597f00ab287e54428932b1427adcf519310dcf360c24785b1b4cc3234619a67b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80031712）"
     },
     {
       "address": "0x800316c4",
@@ -178,7 +184,8 @@
       "sha256": "db6fd112c7e6d4e38ca11ac8ce01ef09c54d1f2a0938e2223fd58d599a6df57a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80031712）"
     },
     {
       "address": "0x800317d8",
@@ -187,7 +194,9 @@
       "relative_path": "functions/0x800317d8.c",
       "sha256": "35a327278c373538cf67c8faa2190a1b8c482a5d9baed6b2b7c1f8bda1ddce55",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8003186c",
@@ -197,7 +206,8 @@
       "sha256": "9e9853207494606b5636d3f110ac4f2027265dab03f5938f17fb6dfa3b9071ec",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003187c）"
     },
     {
       "address": "0x80031880",
@@ -205,10 +215,11 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80031880.c",
-      "sha256": "b2645de5afcff2cc6290763e595b1910ca7981ad794d0dcc3c74c4c0c660f6f3",
+      "sha256": "5fe4c36cd1d9a97a2be1b191c233e7d24b22b9c4da0f04290cf3057031d4727c",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80031930",
@@ -227,7 +238,8 @@
       "sha256": "f44cc2e7a0b9c00e08cb40aece96db9ec222cbc022302bc426fc60694077bc85",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80031a96、0x80031ac8）"
     },
     {
       "address": "0x80031b80",
@@ -235,10 +247,11 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80031b80.c",
-      "sha256": "b7f4e4b201a4dce5ead64bfd062793b430aa4e5fe1d163721d8e79fbe933226b",
+      "sha256": "3289ae0c433ae2ee91b8924629f024edd8509dcdc8241b8256e473a341d52598",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80031bbc",
@@ -247,7 +260,9 @@
       "relative_path": "functions/0x80031bbc.c",
       "sha256": "a4954e9f462b5a8bc58ff1a0fd2572b4838740b404b20231c280f149fa1ce3b0",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80031c14",
@@ -256,7 +271,9 @@
       "relative_path": "functions/0x80031c14.c",
       "sha256": "1046cf2b206fc350b765898674d83fd3b51789700c6f7198b552e859d51256b0",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80031d70",
@@ -283,7 +300,9 @@
       "relative_path": "functions/0x80032034.c",
       "sha256": "7fb8e39168128d5b65d9c3a0cb721c424828e6fcc18597d49928dc8cdfe91d20",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8003208c",
@@ -293,7 +312,8 @@
       "sha256": "5ff66f041e7794bb20e1567a25af26b18c1eabdb890046d34b279245274ac820",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800320fc）"
     },
     {
       "address": "0x800320f8",
@@ -303,7 +323,8 @@
       "sha256": "4f640780ac67a5c81061e89976e68a2d362e92378035a0a731d5b684eef8522f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800320fc）"
     },
     {
       "address": "0x80032100",
@@ -312,7 +333,9 @@
       "relative_path": "functions/0x80032100.c",
       "sha256": "b5d2a1a3d013d9fc36317de32f01f87f82679c2dae02f319186d09e122b5b118",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x800321c8",
@@ -321,7 +344,9 @@
       "relative_path": "functions/0x800321c8.c",
       "sha256": "cb342d1abd2f7ffb66a72c3f96f9263036a2caeaeb05b4d5095ebc71b0f3eb06",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x800321e8",
@@ -331,7 +356,8 @@
       "sha256": "87bc76d8fc2fb159024ca598ca4280f0975d0221432531387c8aa8456b288e0b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800321fc）"
     },
     {
       "address": "0x80032200",
@@ -341,7 +367,8 @@
       "sha256": "186730ec14131118a13afc5c789ae4aa8022b1f609681a4ef91a88b17abeacef",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80032328）"
     },
     {
       "address": "0x8003228c",
@@ -351,7 +378,8 @@
       "sha256": "6f5c91edeb93edaf21f71e82894413d28bf14f2d588ff383957bc4e3bd316638",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80032328）"
     },
     {
       "address": "0x80032394",
@@ -405,7 +433,9 @@
       "relative_path": "functions/0x80032500.c",
       "sha256": "0db3a2150d8bb05b25f1c67b3b62565a83fd3d9d9e12043a5dd9d0142577fbd5",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80032590",
@@ -415,7 +445,8 @@
       "sha256": "844bf5bdf4cef1dcc9460d1ad7b6d53a2d8923cda3eac4e7843a5afed066a61e",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800326be）"
     },
     {
       "address": "0x800326b8",
@@ -425,7 +456,8 @@
       "sha256": "07ac6d0fdb5bbe9b991f7627fdcdc24d9fc197a53dcf62cfc87511504f5a68c9",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800326be）"
     },
     {
       "address": "0x800328d0",
@@ -435,7 +467,8 @@
       "sha256": "fb4847c9d5a584c432b370414d91ebf684dd89b0628160308b03beff301531e7",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80032906）"
     },
     {
       "address": "0x80032908",
@@ -445,7 +478,8 @@
       "sha256": "f9d276d803189e24deb9131600e8739a3a15d17fdf9924562ce36d9e2ddd3101",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x800329c4、0x800329ee）"
     },
     {
       "address": "0x800329a4",
@@ -455,7 +489,8 @@
       "sha256": "8745cafe63cee95ab2240f210ec37088852af12a4a2c1c9ee0cb8d1100d5d590",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800329ee）"
     },
     {
       "address": "0x800329b8",
@@ -465,7 +500,8 @@
       "sha256": "8a66a5d7d576962e25df21516454d988b4891be1840b1385fb1c071559735878",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800329ee）"
     },
     {
       "address": "0x800329d8",
@@ -475,7 +511,8 @@
       "sha256": "624253ac6b7d11784f5b426c9c2f638c62692b4e8fbf696ba2f3dd28c7ca4a73",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800329ee）"
     },
     {
       "address": "0x800329e8",
@@ -485,7 +522,8 @@
       "sha256": "ada56e36a46d4d362bc559ee2810102737bc441001cac5379af742a05e2a9b0a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800329ee）"
     },
     {
       "address": "0x800329f0",
@@ -494,7 +532,9 @@
       "relative_path": "functions/0x800329f0.c",
       "sha256": "236066fdcafa0c7cbb8766ceb138faa955062b642ab3e233ea5ca81e1bc6390c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x800329f8",
@@ -504,7 +544,8 @@
       "sha256": "df812743d9eaa4252d044b21a50a68779c2231859fe94a15d00b5af2142b8d7a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80032a38）"
     },
     {
       "address": "0x80032a10",
@@ -514,7 +555,8 @@
       "sha256": "1219bc13084aa5652495432b98382e73d22388127ac9974ceb651bfac3d17280",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80032a38）"
     },
     {
       "address": "0x80032a30",
@@ -524,7 +566,8 @@
       "sha256": "087a64734c5a6d14e6a44d78c5ea5c712f02b86977aaf11546e6c513f463a918",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80032a38）"
     },
     {
       "address": "0x80032a3c",
@@ -534,7 +577,8 @@
       "sha256": "b66fad597012fc05206716b6707c23b44f669c29e0d53800858b17209962f3f7",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80032b26）"
     },
     {
       "address": "0x80032ab0",
@@ -544,7 +588,8 @@
       "sha256": "e1a2a437436e607cfe4713f760082bfe136634c8c6d7b39c1df73e6d702d53b6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80032b26）"
     },
     {
       "address": "0x80032bbc",
@@ -554,7 +599,8 @@
       "sha256": "20c252bf7eed4a9057368a4a2d460ced8b533090c2b430dca5fcfe2ca9cbe14b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80032bbc）"
     },
     {
       "address": "0x80032bc0",
@@ -562,11 +608,13 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80032bc0.c",
-      "sha256": "a16e8ef4c29f8d3a91e05cc0436cbcbb4ced4e3e962c091575aeb1cd82f55a8f",
+      "sha256": "b3d690bea56e8b9daced86293947e576eea0b438b1f035d35357936c1b352cff",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠（0x80032cb8）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80032c58",
@@ -574,11 +622,13 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80032c58.c",
-      "sha256": "477b636e0832c517617cba25de9f177e8bf766f7d3db751f1ace859dd6b12b69",
+      "sha256": "b768dd6bd51a95ef62aa0ca17e9b52e66f25f97712a8f01191be245c1d4f32f7",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠（0x80032cb8）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80032cd0",
@@ -586,10 +636,11 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80032cd0.c",
-      "sha256": "4954484a4f942f022ed1ea3b3dafd13814ffdadc85b102247f4f43f48d901741",
+      "sha256": "67fdee2fb4d07896d8db022c873305dac2ea8f4e94b1b5b30e81672aaf62bac3",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80032d28",
@@ -599,7 +650,8 @@
       "sha256": "32cdae4768d0de978bd85cf8c47feefc7a5027cc3d8f538eb3cf77547bb0c496",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80032dd4）"
     },
     {
       "address": "0x80032d34",
@@ -609,7 +661,8 @@
       "sha256": "85b73da474bfa88debb3c98340f5fb42cb45b265bae356b73ad0829a7afa7e13",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80032dd4、0x80032e16）"
     },
     {
       "address": "0x80032d6c",
@@ -619,7 +672,8 @@
       "sha256": "bfbc8ced26cc4bf86130cc5ac8bc7516fbe4c58e0b5c17a37348657fc092f9d0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80032dd4、0x80032e16）"
     },
     {
       "address": "0x80032df0",
@@ -629,7 +683,8 @@
       "sha256": "fd87f99d576f1a2691062c15c456aebb3a35b6b9ab06c50a21583873797c2187",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80032e16）"
     },
     {
       "address": "0x80032e30",
@@ -639,7 +694,8 @@
       "sha256": "82fe6e0d3e0f69f6dc19e731c14a813f5d7792d09ba4001b7cdc92f5d4899814",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80032e7e）"
     },
     {
       "address": "0x80032e5c",
@@ -649,7 +705,8 @@
       "sha256": "668d53f2c2ff419c1fd8f42035f9b35855e1aa2ed81212559e7d1235b68897f0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80032e7e、0x80032e86）"
     },
     {
       "address": "0x80032ed4",
@@ -659,7 +716,8 @@
       "sha256": "fe8e089f5eeb39cdc3b468ce5414124296e395ad4d1d1c87240881894cc7c209",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80033168）"
     },
     {
       "address": "0x80032f18",
@@ -669,7 +727,8 @@
       "sha256": "13d9c53a13047597b159cde12a198bd72ff3914da301761184d7b37daeec1b60",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80033168、0x8003319e）"
     },
     {
       "address": "0x80032f74",
@@ -679,7 +738,8 @@
       "sha256": "8618d8d3ce886f585c9435f9c761636c2b736cda18f98982c6da8acfa589489b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80033168、0x8003319e）"
     },
     {
       "address": "0x80032fa8",
@@ -689,7 +749,8 @@
       "sha256": "78ba5d1492a7ebd2d92e8732d73a30acbc3d6bd5497f1e271ca2717c4411c62a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80033168、0x8003319e）"
     },
     {
       "address": "0x80033008",
@@ -699,7 +760,8 @@
       "sha256": "2e39b793e795627eab49b411bdb0380e7b327bb71a3002d66ddc0defdbb0857c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80033168、0x8003319e）"
     },
     {
       "address": "0x80033064",
@@ -709,7 +771,8 @@
       "sha256": "7e7c685aa03e54316fe27ee8c0fcdc40a7bffbb08373fadb6e63b8eda03575cc",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80033168、0x8003319e）"
     },
     {
       "address": "0x80033128",
@@ -719,7 +782,8 @@
       "sha256": "6b7cc141685e53194f2be47318d0d3e8842be792465bb88960d8eecdeae87fa7",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80033168、0x8003319e）"
     },
     {
       "address": "0x800331cc",
@@ -728,7 +792,9 @@
       "relative_path": "functions/0x800331cc.c",
       "sha256": "98b50ef9047fa75790132e8f24fce872146c35db7a2e8e55afdfff647ae9412d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x800331e8",
@@ -738,7 +804,8 @@
       "sha256": "14ead77d6e7f5adec370ccdd9006616eed72c11cf0923f0af98f35ed28a05fc6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800331ec）"
     },
     {
       "address": "0x800331f0",
@@ -748,7 +815,8 @@
       "sha256": "760246d32e3a9481c25ea77aa3771a140cdd1bd9598c549934e56ea35e1b3312",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80033298、0x800332ae）"
     },
     {
       "address": "0x800332b0",
@@ -758,7 +826,8 @@
       "sha256": "10db38a591e0f07eb4b34b9691018478d0be5e2924f13b75c31d2912bcbe0e14",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003336c）"
     },
     {
       "address": "0x800332f4",
@@ -768,7 +837,8 @@
       "sha256": "ce2c28284b6a1c0b8e9660b5fb39258fb17090f9aee38f7ae3566cdbda7b1f64",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003336c）"
     },
     {
       "address": "0x80033370",
@@ -778,7 +848,8 @@
       "sha256": "551e4770d7079900ac2b45d29573a9aeee0853ac7c409ad774b34cec8916f37e",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003342c）"
     },
     {
       "address": "0x800333a4",
@@ -788,7 +859,8 @@
       "sha256": "a6dbeb35a48c48f343e894fa1162ed8f2abe02967a3961292a7f54e31c403c1d",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003342c）"
     },
     {
       "address": "0x80033430",
@@ -797,7 +869,9 @@
       "relative_path": "functions/0x80033430.c",
       "sha256": "87439318c2895e5ca00024f9d126bf6bc66c94e094204912dab7d176a1840f03",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80033470",
@@ -807,7 +881,8 @@
       "sha256": "623579d7826f805debc347315da6c782aebe8eb3d6a5e955283edf4b1e30caa3",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003357e）"
     },
     {
       "address": "0x800334fc",
@@ -817,7 +892,8 @@
       "sha256": "3ccfd7d14f7cc407245ee0528e67e95c358dccfe66ae9f92254340087a0cf7d5",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003357e）"
     },
     {
       "address": "0x80033650",
@@ -827,7 +903,8 @@
       "sha256": "37a4191d81efb3b5fde47aca4625ec4dec2cbe1ac81a576cd323f1855cdea936",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800336d8）"
     },
     {
       "address": "0x80033758",
@@ -837,7 +914,8 @@
       "sha256": "791f2e24d14a0d70989a537ff2e39322aa316d4a9d671a5a76fcfbd49adbba51",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80033772）"
     },
     {
       "address": "0x8003377c",
@@ -847,7 +925,8 @@
       "sha256": "d79659a0a2b31b124655492d9ff73dc07aa2fbbf560aad9c5ffc969b360d80bc",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8003379c）"
     },
     {
       "address": "0x800337ec",
@@ -857,7 +936,8 @@
       "sha256": "4fed38a73ac058f43eebe13a6f39b46f714d606a2891ca62f4b2e85fddb86ebe",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8003383c）"
     },
     {
       "address": "0x80033818",
@@ -867,7 +947,8 @@
       "sha256": "72dda7475e6dd383f0f6cc4e961d431f722f4d1f6db241a3eaf89d23e0a09293",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80033986）"
     },
     {
       "address": "0x8003389c",
@@ -877,7 +958,8 @@
       "sha256": "1ea6f79bd136a0e777cfae0b787c1fc5e4da818e4a58fae37ff74106357b2ede",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80033986）"
     },
     {
       "address": "0x80033908",
@@ -887,7 +969,8 @@
       "sha256": "c369351b3bab60d9daca76d6311c71f2698af68e2080b74259f5ccc429140a67",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80033986）"
     },
     {
       "address": "0x80033984",
@@ -897,7 +980,8 @@
       "sha256": "90ec1522aed92d3cb1d5728a09213c17dce073cc3930114e400bd09267f6233e",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80033986）"
     },
     {
       "address": "0x800339a8",
@@ -907,7 +991,8 @@
       "sha256": "28b9eace37b7ae095913968bca35685244b68ade4b730db39b5b5df0cb80aac8",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800339a8）"
     },
     {
       "address": "0x800339ac",
@@ -917,7 +1002,8 @@
       "sha256": "7354e3e2860125da4281edd62145cd49de33d309020255e327b92cf6ae2fbf00",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按调用表示，间接跳转按返回表示（0x80033a0a）"
     },
     {
       "address": "0x80033a14",
@@ -927,7 +1013,8 @@
       "sha256": "f5849cdeffa0343d9e7a829d9615f0e02d25a374ea08abf57482451ae48c574f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80033a9c）"
     },
     {
       "address": "0x80033aa0",
@@ -937,7 +1024,8 @@
       "sha256": "71264c0dae8266174c379d02ab063ec2bce859a23037d403caa4f5863fed597b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80033bb2、0x80033bbc）"
     },
     {
       "address": "0x80033b5c",
@@ -947,7 +1035,8 @@
       "sha256": "00c98194b7c5e282fdd4b2fca27cf1cc3126e466cc6453a748ee430b0cbd0bd0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80033bbc）"
     },
     {
       "address": "0x80033bc0",
@@ -957,7 +1046,8 @@
       "sha256": "9a1df8fa65a3ba94753b86176aa64a3e7cfb49de9ad9efb127f0b9ff0c6a5679",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80033c3c）"
     },
     {
       "address": "0x80033c40",
@@ -967,7 +1057,8 @@
       "sha256": "deba3b709040b8b90446bd760b7608014e7751d6b26c87fb6928f845cd017ebc",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80033d16）"
     },
     {
       "address": "0x80033ce8",
@@ -977,7 +1068,8 @@
       "sha256": "a29877645e34192a4a5891eebe55c7261bfc3b2e31f8e5c2a60cf532aada6c00",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80033d16、0x80033d54）"
     },
     {
       "address": "0x80033d58",
@@ -987,7 +1079,8 @@
       "sha256": "4b57fb860562b0879c826e6094be1ad7edba6cc4591dda79c08d644391cc3afd",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80033db4、0x80033e2e）"
     },
     {
       "address": "0x80033eec",
@@ -996,7 +1089,9 @@
       "relative_path": "functions/0x80033eec.c",
       "sha256": "7800bd86e22e72c8ea51b3428cd678d81edc936e2bc1fbbb8788b48d7ad20f91",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80033f48",
@@ -1005,7 +1100,9 @@
       "relative_path": "functions/0x80033f48.c",
       "sha256": "d6f26563a90a6834b90403180d59221f2dcd8c55593d83a1591b09ab657f1c88",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80033fa4",
@@ -1015,7 +1112,8 @@
       "sha256": "024deb2bb47085dc7c711545c83020586f955989558fe4ff37c48aeb1dde8ef1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003411a）"
     },
     {
       "address": "0x8003413c",
@@ -1025,7 +1123,8 @@
       "sha256": "c3b55d5799750e6131c8dd6e80deb6372411b45f9637b3b7571b061c65b8a7b5",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800341ba）"
     },
     {
       "address": "0x80034204",
@@ -1035,7 +1134,8 @@
       "sha256": "c950845c9841f26efc03b5211f962f0721ff8f2e2dfdec579b7d21cdb1f117d1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80034204）"
     },
     {
       "address": "0x80034208",
@@ -1044,7 +1144,9 @@
       "relative_path": "functions/0x80034208.c",
       "sha256": "51885aa407caffaebe91896eea4c9e3f0df60f63cc776b9fba64ff1de952c2c3",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80034238",
@@ -1053,7 +1155,9 @@
       "relative_path": "functions/0x80034238.c",
       "sha256": "06e6cb0f01029e19fc1180be2f8e0550256bf084d2ecfeef4a826e464ca54c48",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x800342a8",
@@ -1063,7 +1167,8 @@
       "sha256": "fe3b2a9ec40dcece37be9a82962fb7b55fd047472532256fff6bc5c50a39ea50",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003431c）"
     },
     {
       "address": "0x80034320",
@@ -1072,7 +1177,9 @@
       "relative_path": "functions/0x80034320.c",
       "sha256": "979553335db23668b21013a4f05df8c2f696e4021a302b8465843af177ab808e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x800343d4",
@@ -1082,7 +1189,8 @@
       "sha256": "a53601b19e83c051e762edcdbaf90001db9917fb93974a7e3f6e7c008fda6178",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800343de）"
     },
     {
       "address": "0x80034470",
@@ -1092,7 +1200,8 @@
       "sha256": "0cf0f3dc010f7102c803dcfb4873b8322ab8a3541cee5f4af658c012a11aef3d",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800344dc）"
     },
     {
       "address": "0x800344e0",
@@ -1101,7 +1210,9 @@
       "relative_path": "functions/0x800344e0.c",
       "sha256": "056f9ffe68a3d91035dac9286af27ba4adb66b9dc98761a542a78a5e4d8b7840",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80034540",
@@ -1111,7 +1222,8 @@
       "sha256": "a4b815227606c30ffbd82c5b56780b1bef01ecb552b4df658ef40d091678bfc1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800345ee）"
     },
     {
       "address": "0x800345f0",
@@ -1120,7 +1232,9 @@
       "relative_path": "functions/0x800345f0.c",
       "sha256": "e07cb00e63d1fdf3996f98d2075da643ae0713d6af060e6c0a08fe658d96c8e4",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x800346fc",
@@ -1130,7 +1244,8 @@
       "sha256": "6fd625b5a3d7452e350a4eef80b1a826e9e522373c98d806f0d312d2bdda0d76",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x800348aa、0x800348b6）"
     },
     {
       "address": "0x80034908",
@@ -1140,7 +1255,8 @@
       "sha256": "96a5663d2a7396030b981bda84d4c5ca9c885f101a6cd20f475329a57deb97de",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80034a22）"
     },
     {
       "address": "0x800349d8",
@@ -1150,7 +1266,8 @@
       "sha256": "87df8cddccf4b3421fa4c7e83ad087baa1120bc6693071c61b5ff2fefc2ceb07",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80034a22）"
     },
     {
       "address": "0x80034a02",
@@ -1160,7 +1277,8 @@
       "sha256": "788a4a0b93a6cdb6ccb419d9ba1f5ce725eed850331e8d066b37be505685dfe4",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80034a22）"
     },
     {
       "address": "0x80034a24",
@@ -1169,7 +1287,9 @@
       "relative_path": "functions/0x80034a24.c",
       "sha256": "13e34c0d56cf8ae72688260ca9e836c7b970d53ae5064e0100bddf3ae35f42e0",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80034acc",
@@ -1179,7 +1299,8 @@
       "sha256": "d24c38f922b40ec334bbeb55013188a0f8bb24f38bec128b1792dbb460a46d19",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80034af8）"
     },
     {
       "address": "0x80034afc",
@@ -1187,10 +1308,13 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80034afc.c",
-      "sha256": "e36e878b7ca21534b0769f914afb7156ede3268c9575ddbb6c002d7d69dd7c4f",
+      "sha256": "89ab14621b1a803dac8ceeed7b07696364b87bfd1cccc83ce5234e64a79cd5fc",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80034c04",
@@ -1200,7 +1324,8 @@
       "sha256": "ee00a2b0235cb25c3a95bd5438c97a783451234ebb5ea4d6081e749ef0357b51",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80034c64）"
     },
     {
       "address": "0x80034c68",
@@ -1209,7 +1334,9 @@
       "relative_path": "functions/0x80034c68.c",
       "sha256": "75ac3cce11240427844826e78d346d04e3edec93506e232305c6fd128a55ec8b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80034ca8",
@@ -1219,7 +1346,8 @@
       "sha256": "a68388b4b816b2faf9f652ed44a6fa7ef04efe1a6b9b3bc71493d2f9fae093d4",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80034cd2）"
     },
     {
       "address": "0x80034cb0",
@@ -1229,7 +1357,8 @@
       "sha256": "fa9d1c1eac0b042f868b8c4dad0869000b58f39207368e21ba27960d1f453ed2",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80034cd2）"
     },
     {
       "address": "0x80034d74",
@@ -1239,7 +1368,8 @@
       "sha256": "ee10451ed757fb49823f97af4850993ba4cdd632fd15e9f92ce8422ff9e73653",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80034dd4）"
     },
     {
       "address": "0x80034dd8",
@@ -1249,7 +1379,8 @@
       "sha256": "804243b3c93583cb69c802bfa3e430239d69f8c31bb9a92aac6d531e3b310eee",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80034dfa）"
     },
     {
       "address": "0x80034e3c",
@@ -1259,7 +1390,8 @@
       "sha256": "b0a8796a8426f0308c2abc7ebe44bf25dba52e51efba1d77599f1e587825eef8",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80034eb2）"
     },
     {
       "address": "0x80034fc4",
@@ -1296,7 +1428,8 @@
       "sha256": "6792142d747368654d6303eed8b4c336279ab0b99959e7d2480e39bbaca9606c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035306）"
     },
     {
       "address": "0x800352e4",
@@ -1315,7 +1448,8 @@
       "sha256": "58c5cdf13cb789eac046e465f6d85095f7c9aa272190f9d482cc8d29b8e31d88",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035306）"
     },
     {
       "address": "0x80035300",
@@ -1325,7 +1459,8 @@
       "sha256": "494485232851ad42bac3558bd4931dac5ec93b1c4c1d26a5d8307d9b3d30c59c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035306）"
     },
     {
       "address": "0x80035368",
@@ -1335,7 +1470,8 @@
       "sha256": "7f262617f6cc6ae2138b7c69c2b1a4005d26132a9d40702cb60dceeeb85e3ff6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80035552、0x8003556a）"
     },
     {
       "address": "0x800355f4",
@@ -1345,7 +1481,8 @@
       "sha256": "3724da6ed5dcfda0607425f99081b3acb43a6f99578df6f50fc4cc7b26ba8544",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035804）"
     },
     {
       "address": "0x80035700",
@@ -1355,7 +1492,8 @@
       "sha256": "04d552d599aa4662d5adcc26784cea1ffdcf2cfa995fe32aed4b40923221dfbd",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035804）"
     },
     {
       "address": "0x8003580c",
@@ -1382,7 +1520,9 @@
       "relative_path": "functions/0x800358b4.c",
       "sha256": "b9edfadafd345b949acb43e7d3eb3840377461581600c28fb54e60f5c2273dd8",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80035924",
@@ -1392,7 +1532,8 @@
       "sha256": "e8962ed63dd03b59db121f6826b04c6bcc68422e3fa19d97e81b1ae1fdd955c9",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035abc）"
     },
     {
       "address": "0x800359b0",
@@ -1402,7 +1543,8 @@
       "sha256": "b33d4836abc094141fb57c474f637f04fc246ce338c52d0ab595967874cbb154",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035abc）"
     },
     {
       "address": "0x800359cc",
@@ -1412,7 +1554,8 @@
       "sha256": "3aa2329e02e78c38188c98258b98f703ab88799983fbef97aa42422ca852f86f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035abc）"
     },
     {
       "address": "0x800359e8",
@@ -1422,7 +1565,8 @@
       "sha256": "9292028c2a1e6ff67d396244c5290cd1ac1d005bc7c1898a33b6370911bf51b9",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035abc）"
     },
     {
       "address": "0x80035a1c",
@@ -1432,7 +1576,8 @@
       "sha256": "d205bfb1c189c10f032ea7d4d572ffa508a613af09bf0a43af377b6b59611cb3",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035abc）"
     },
     {
       "address": "0x80035a38",
@@ -1442,7 +1587,8 @@
       "sha256": "975310f0793f77b8528207364bd1d20492d49fd546c9d562ca65d5ea60a75c7b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035abc）"
     },
     {
       "address": "0x80035a8c",
@@ -1452,7 +1598,8 @@
       "sha256": "3834bb1cc1d68889340cd1d86f2f1207b271d21e3e42d98d60d2fab12dab4ddd",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035abc）"
     },
     {
       "address": "0x80035ac0",
@@ -1462,7 +1609,8 @@
       "sha256": "65ecd728a5d0d96b578ce8cfe7b39cfd935f7e53dd6761c423bd8d647edf97db",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80035af8）"
     },
     {
       "address": "0x80035bf0",
@@ -1490,7 +1638,8 @@
       "sha256": "5f8c5472461a403ed510ccdfb8866a5c646cf70feb338e7253c6411de41a5df8",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035de2）"
     },
     {
       "address": "0x80035d44",
@@ -1509,7 +1658,8 @@
       "sha256": "33ac9e1ffcff67db6115aa777768ae8123ac301df5f74b869f029c9f9a0cad4a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035e7a）"
     },
     {
       "address": "0x80035dfc",
@@ -1519,7 +1669,8 @@
       "sha256": "46238e5f5a593935c3423b016b24430df76c1ba22821063408e733a0741e178d",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80035e7a）"
     },
     {
       "address": "0x80035e7c",
@@ -1536,10 +1687,11 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80035fdc.c",
-      "sha256": "db9d0a18e517c7bc6380e1ca5a7af9f9e4f23faa80e2d219875260d954dbaeda",
+      "sha256": "3425bca95aee677fe542d2661ca41da4cca19cec566660a2b296b6b017a8512f",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80036028",
@@ -1576,7 +1728,8 @@
       "sha256": "6f580dd9daaf7d8651ce67f07d5e8f4931d11df4d1fc00d56554a48dca7f8be3",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80036310）"
     },
     {
       "address": "0x80036234",
@@ -1586,7 +1739,8 @@
       "sha256": "ddf8cc223b6e9077d0e8c7754a9e0e44cf8974fb3dab20c61716ce30e0539e57",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80036310）"
     },
     {
       "address": "0x80036298",
@@ -1596,7 +1750,8 @@
       "sha256": "410f31bfaaac7f17a41b6188d650ae30de82c695a6bd9ccf3be32272de939355",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80036310）"
     },
     {
       "address": "0x80036314",
@@ -1605,7 +1760,9 @@
       "relative_path": "functions/0x80036314.c",
       "sha256": "45d12435fa7b57a0f5ddb84023c9a065d8cd2bd6ca6ba1e6bb388e6b6c6de066",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80036350",
@@ -1614,7 +1771,9 @@
       "relative_path": "functions/0x80036350.c",
       "sha256": "c56e5a934eaaa5cfc7b3398a94620515e40269b8ed523a301a69742583bf04a7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x800363cc",
@@ -1624,7 +1783,8 @@
       "sha256": "f8ccea3d45733e6c027693ec4bb354b6c1c3b3da555b631d8b3552d11e626766",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800364d0）"
     },
     {
       "address": "0x800364d4",
@@ -1634,7 +1794,8 @@
       "sha256": "7e30a66fd7be10a90d7bbe8987b0d73f16f3437bb5718f65fbbde8aa10723c97",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80036502）"
     },
     {
       "address": "0x80036510",
@@ -1643,7 +1804,9 @@
       "relative_path": "functions/0x80036510.c",
       "sha256": "7c99c332bf4e807263e337d404788e938346f44acf53b528246d29b1f33620bd",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80036550",
@@ -1653,7 +1816,8 @@
       "sha256": "69ff20a88505e7cc0dd3dc679d7aac3cf2796900a409af5920f242e6202e8235",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800365b4）"
     },
     {
       "address": "0x80036598",
@@ -1672,7 +1836,8 @@
       "sha256": "f16fd4a9d3e8229d99c67082687b52faddd640e1e5f9cdf7bbf0a366e10c008a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80036716、0x8003673a）"
     },
     {
       "address": "0x8003677c",
@@ -1680,11 +1845,13 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x8003677c.c",
-      "sha256": "08601ecf10e082a94ff0e01557b45ba793975386158557f01b1a2ada9e5b7269",
+      "sha256": "d9f49b366d0e1ad3bda183a3dd7e8117f64286ccc6850e5156481911d08f314f",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x800367de、0x80036848）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x8003684c",
@@ -1694,7 +1861,8 @@
       "sha256": "44359c8153800409ac5d738e288071058997f165760c1d2a5c7b26c49f7b4e1d",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80036974）"
     },
     {
       "address": "0x80036930",
@@ -1704,7 +1872,8 @@
       "sha256": "bf2ac33afbd3e99252131f0296d04a62b7a0bb2a1815ca94eb15dd7dbc14e2fd",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80036974）"
     },
     {
       "address": "0x80036978",
@@ -1714,7 +1883,8 @@
       "sha256": "b7bb867d8a43ebd1911972e5ce7808128108de7780e8d8217f9dbf5b42d50249",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80036a02）"
     },
     {
       "address": "0x80036a50",
@@ -1724,7 +1894,8 @@
       "sha256": "a9820f05e25d7d34c5af756e1d2248671f5ea8998c400bf3d00ed6a49537bacc",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80036aee）"
     },
     {
       "address": "0x80036b38",
@@ -1734,7 +1905,8 @@
       "sha256": "69f6be45bef631fc0451ab175f8245299c6f4e0db6ed84f84ed65ce2b037a258",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80036b90、0x80036bb2）"
     },
     {
       "address": "0x80036bb4",
@@ -1744,7 +1916,8 @@
       "sha256": "4f18a4d7af93c7a24ccfc1bc81565fe20f6c952bcbebcb4c2f7c709965745fbf",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80036bfa）"
     },
     {
       "address": "0x80036c08",
@@ -1754,7 +1927,8 @@
       "sha256": "d8323ec78c06aee7769532944b49a3c30016188c95c626f6076878329235aba4",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80036cfa）"
     },
     {
       "address": "0x80036c14",
@@ -1764,7 +1938,8 @@
       "sha256": "68d1dfd9c7c309e0c253c996d9e008cdc433c83d5c16210861e84223f6a52cd2",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80036cfa、0x80036e7a）"
     },
     {
       "address": "0x80036db8",
@@ -1774,7 +1949,8 @@
       "sha256": "f0a76b6f7b6beeb2cf873cad0a64a67d81cfe7a00776de43bc79671a39da7242",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80036e6e、0x80036e7a）"
     },
     {
       "address": "0x80036e70",
@@ -1784,7 +1960,8 @@
       "sha256": "2f645a6b86d434584af289c394ccc06bcbda06caa897aecf0f1b4fcbe2f27017",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80036ee6、0x80036e7a）"
     },
     {
       "address": "0x80036ee8",
@@ -1793,7 +1970,9 @@
       "relative_path": "functions/0x80036ee8.c",
       "sha256": "de1815cc724a7c1dcb17aa88c0baf1e2c992ac1cec3f6d184103de1b3c558ee1",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80036ef8",
@@ -1803,7 +1982,8 @@
       "sha256": "716a67f15952b3d837018f7f7dadee2bec02107760db6d2c641eb9a55ef9fbd5",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80036f1e）"
     },
     {
       "address": "0x80036f20",
@@ -1812,7 +1992,9 @@
       "relative_path": "functions/0x80036f20.c",
       "sha256": "5de1319902de1726989b29f1c071a7d3cea12e7ad60f0d8dc232e822fcea2c18",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80036f74",
@@ -1822,7 +2004,8 @@
       "sha256": "6d2d46657fc1ad104e0c5a7c4006045c36f12a11fe342eb07fbdfb73a4077b4d",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80036fdc）"
     },
     {
       "address": "0x80036fec",
@@ -1832,7 +2015,8 @@
       "sha256": "f66f3e76015a88179631385344e2cd64c7a337a6d85b83752860fc1dd43221ab",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80037022、0x8003702e）"
     },
     {
       "address": "0x80037074",
@@ -1842,7 +2026,8 @@
       "sha256": "4a9d3db434faa2bb73f6fa596758167d1d4b3a8c81ac3111e16b347c629dd988",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x800370a0）"
     },
     {
       "address": "0x800370cc",
@@ -1850,11 +2035,13 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x800370cc.c",
-      "sha256": "21f3bee90a3421e872753906fcfd30f4be25979f2bbe878b3454e5ffada07761",
+      "sha256": "086da7ef134baaaa5f679992a2da990601b55fa156eab3d1e418357e56f7cfa1",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80037106）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x800371a0",
@@ -1864,7 +2051,8 @@
       "sha256": "74f58e8e85ab1e43a83c1e5fd1de13ec065aa46b453de11492fa7860a32419a0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800371b2）"
     },
     {
       "address": "0x800371f4",
@@ -1873,7 +2061,9 @@
       "relative_path": "functions/0x800371f4.c",
       "sha256": "9df7c84eb6d13c50d3e424e53f52746ed7ce5f03777faf131a71a55dd9e81f7e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80037270",
@@ -1892,7 +2082,8 @@
       "sha256": "764adbc23ce3cd4f6cd94efbd0366c863f68ca024112d31ca9a158640e0c0361",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80037562）"
     },
     {
       "address": "0x8003778c",
@@ -1902,7 +2093,8 @@
       "sha256": "7c97609559eccb21fd0cdfc8528b2e445e9d606006b6bee522f7248d6638b405",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x800377c6、0x800377da）"
     },
     {
       "address": "0x8003781c",
@@ -1921,7 +2113,8 @@
       "sha256": "48d800c93123529308dcc4adb058b67467dd36d526f062f1aeac89ddd907422f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8003798c）"
     },
     {
       "address": "0x800378f4",
@@ -1931,7 +2124,8 @@
       "sha256": "def4097a8fb118dbd01d16765ea9dddf6252f81f69c2e8cc5eadb88772a63c31",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003798c）"
     },
     {
       "address": "0x80037980",
@@ -1941,7 +2135,8 @@
       "sha256": "1bcd6f2c9269e95b5fd148a9ca0ec2ed6b25270c7620a3f1808ef8cb75cc92bc",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003798c）"
     },
     {
       "address": "0x80037998",
@@ -1951,7 +2146,8 @@
       "sha256": "8a42ee66554ed16015c7548ec2a7405ca6b317cb8280fa029847c9e06df24011",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x800379fe、0x80037a2a）"
     },
     {
       "address": "0x80037a94",
@@ -1979,7 +2175,8 @@
       "sha256": "87459c06232f5821e0cfe9b37040373700a259d6153eb6dc5e4771222fc88a38",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80037b5a、0x80037b6e）"
     },
     {
       "address": "0x80037c00",
@@ -1988,7 +2185,9 @@
       "relative_path": "functions/0x80037c00.c",
       "sha256": "bab0a389c5df18bb40bc9f4db04f17235b25912f45099753afecdfd2e21ad641",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80037c50",
@@ -1998,7 +2197,8 @@
       "sha256": "8b19293ce0e9616896678af9652a004d651ff2444aa13485b9baa2220ca1686c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80037da2）"
     },
     {
       "address": "0x80037d04",
@@ -2008,7 +2208,8 @@
       "sha256": "4e86a2e266192e2ad3b31ba244a8096153d35adb4120e97455025d8a0a6306ce",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80037da2）"
     },
     {
       "address": "0x80037d30",
@@ -2018,7 +2219,8 @@
       "sha256": "5e41c8d3e948b37b3c6947fc4f1fe821508bd5eefc3de99e9c417b15a2f50c6c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80037da2）"
     },
     {
       "address": "0x80037dbc",
@@ -2028,7 +2230,8 @@
       "sha256": "781f0c0dac1482dc965d9d952ddfa9c9778dd9d352094b33f60bb6bc52b76b3d",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80037f74、0x80037f80）"
     },
     {
       "address": "0x80037e48",
@@ -2038,7 +2241,8 @@
       "sha256": "e3c2130ade2f7ec4b9f3efed8faef54c07f2114523bd099caa377e6dd3850230",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80037f74、0x80037f80）"
     },
     {
       "address": "0x80037f2c",
@@ -2048,7 +2252,8 @@
       "sha256": "0c234b3c62cbedaa60ddd96ae96270dc6dcea161eee2108b3b4d2598c8628692",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80037f74、0x80037f80）"
     },
     {
       "address": "0x80037f84",
@@ -2056,11 +2261,13 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80037f84.c",
-      "sha256": "71c5249ce016794e87123d85a072a1029e0eb95b3ba84a938b8e5c6890f04813",
+      "sha256": "7652f20d81bb6a4da631038ab31cd59bdf5618aa6201d8b59822a5d2d12c2d0c",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠（0x8003803a）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80038010",
@@ -2068,11 +2275,13 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80038010.c",
-      "sha256": "af2d450b3644d971515decba66434228bbd83adb4dc4d65d5a4a34d3e601e277",
+      "sha256": "d5943d01bf835b42167f6e0a9b42b06e2e99608b84a3dc39bb9c5e155f66ba61",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠（0x8003803a）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x8003806c",
@@ -2080,11 +2289,13 @@
       "block": "EMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x8003806c.c",
-      "sha256": "f2fcdb8be2415e102205c0cde6b213bce039bb12fb756c8c281ec7f194b07fba",
+      "sha256": "04e7f86b6979c67780c1efedc2ff25bfeaaa389d456149ffe6bb5861a11d0248",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠（0x80038094）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x800380d4",
@@ -2094,7 +2305,8 @@
       "sha256": "25f74540f3c56f5a4278d382df1921c7f130660cfd5c6cf6f6cc63bb59dfb6bf",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8003813c）"
     },
     {
       "address": "0x80038358",
@@ -2104,7 +2316,8 @@
       "sha256": "50693be657f671489818bc384381f90081de6968040d4842be5929d479adf2d1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038528、0x80038534）"
     },
     {
       "address": "0x8003837c",
@@ -2114,7 +2327,8 @@
       "sha256": "e40873113d7cfffb548c431223d135b8f3a73f5ebad9861ae3d252c19c9f3fb2",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80038534）"
     },
     {
       "address": "0x8003845c",
@@ -2124,7 +2338,8 @@
       "sha256": "a9ef9c481c0497904aa55a223a8007e4aaac46c905ce19170f28016cc8a10ec1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x800384f4、0x80038534）"
     },
     {
       "address": "0x8003846e",
@@ -2134,7 +2349,8 @@
       "sha256": "f88cff832bc637290f8608a6315dbe19ab5b31c29210a40282cae443cd51cdd4",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x800384f4、0x80038534）"
     },
     {
       "address": "0x80038520",
@@ -2144,7 +2360,8 @@
       "sha256": "4ddf26a9a341a7e940d78e67fbaa2511fd6cbdd9905759a8d537bff25b4f9238",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80038534）"
     },
     {
       "address": "0x80038538",
@@ -2154,7 +2371,8 @@
       "sha256": "6ebd0321721093fde43bc4cb6f3898247128fb6e8bbaecc75e11e16a35e21a63",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8003860a、0x8003871e）"
     },
     {
       "address": "0x80038660",
@@ -2164,7 +2382,8 @@
       "sha256": "82494294635e9225d41a5ddf66f64b6dd76711011e51059a0629557780e8b09a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x800386f4、0x8003871e）"
     },
     {
       "address": "0x800387b0",
@@ -2177,7 +2396,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038804、0x80038bd2）"
     },
     {
       "address": "0x80038b16",
@@ -2187,7 +2407,8 @@
       "sha256": "ed77420bb0eac570c81bbf207960855ce749277583a099b81a9ae7df90861be1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038b3c、0x80038bd2）"
     },
     {
       "address": "0x80038b6c",
@@ -2197,7 +2418,8 @@
       "sha256": "e11b886e3c6570a5b792202c79c7d4f184005f124725c3679f5510854ed901bc",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80038bd2）"
     },
     {
       "address": "0x80038cc8",
@@ -2207,7 +2429,8 @@
       "sha256": "ed1092a80ea9dca1649319661d7c3eefcbdcf8080b9b2ab1faed37300dd5a889",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038cd8、0x80038d6e）"
     },
     {
       "address": "0x80038ce4",
@@ -2217,7 +2440,8 @@
       "sha256": "9f664f9f5343ee8d6c3a66beea8026ab5953c09cac2779829ec1d979a8a5397e",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038d4e、0x80038d6e）"
     },
     {
       "address": "0x80038d70",
@@ -2230,7 +2454,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80038dec）"
     },
     {
       "address": "0x80038d88",
@@ -2243,7 +2468,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038dec、0x800390a8）"
     },
     {
       "address": "0x80038dd8",
@@ -2256,7 +2482,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038dec、0x800390a8）"
     },
     {
       "address": "0x80038dec",
@@ -2278,7 +2505,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038e80、0x800390a8）"
     },
     {
       "address": "0x80038e50",
@@ -2291,7 +2519,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038e80、0x800390a8）"
     },
     {
       "address": "0x80038e54",
@@ -2304,7 +2533,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038e80、0x800390a8）"
     },
     {
       "address": "0x80038e58",
@@ -2317,7 +2547,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038e80、0x800390a8）"
     },
     {
       "address": "0x80038e5c",
@@ -2330,7 +2561,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038e80、0x800390a8）"
     },
     {
       "address": "0x80038e60",
@@ -2388,7 +2620,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038ea6、0x800390a8）"
     },
     {
       "address": "0x80038e8c",
@@ -2401,7 +2634,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038ea6、0x800390a8）"
     },
     {
       "address": "0x80038e90",
@@ -2414,7 +2648,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038ea6、0x800390a8）"
     },
     {
       "address": "0x80038f48",
@@ -2427,7 +2662,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038f92、0x800390a8）"
     },
     {
       "address": "0x80038f60",
@@ -2440,7 +2676,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038f92、0x800390a8）"
     },
     {
       "address": "0x80038f64",
@@ -2453,7 +2690,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80038f92、0x800390a8）"
     },
     {
       "address": "0x80038fd8",
@@ -2472,7 +2710,8 @@
       "sha256": "6461733fc47ff76af9f46641accf2011f6ccc0afca1126562eaba956bc0264c1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800390a8）"
     },
     {
       "address": "0x800390a4",
@@ -2482,7 +2721,8 @@
       "sha256": "5017ca34e08e9b9cbd02fe0e85e0c2a4f941ace08166587aacf2a3a00be6b6d1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800390a8）"
     },
     {
       "address": "0x800390ac",
@@ -2491,7 +2731,9 @@
       "relative_path": "functions/0x800390ac.c",
       "sha256": "080161a345b9cd64109c8d5518ac34038fa5db9ee8f602535be3022a7c3db010",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80039128",
@@ -2528,7 +2770,8 @@
       "sha256": "3fb93a7e5dfd5798d62f644cef4eb4ee2369b74be13ba4caee22f9c6856d9d71",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800392fe）"
     },
     {
       "address": "0x800392e8",
@@ -2538,7 +2781,8 @@
       "sha256": "76f12c034fec4df2e721e831da481f53904775e6b1d8524a62c9b393873ef3a2",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x800392fe）"
     },
     {
       "address": "0x80039348",
@@ -2560,7 +2804,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80039630、0x80039a38）"
     },
     {
       "address": "0x800394d0",
@@ -2573,7 +2818,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80039630、0x80039a38）"
     },
     {
       "address": "0x80039530",
@@ -2583,7 +2829,8 @@
       "sha256": "0f4826b275535fe10871f587890d0f4b77c0bfdd1a7fb288324269580a23c047",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039a38）"
     },
     {
       "address": "0x800398d4",
@@ -2611,7 +2858,8 @@
       "sha256": "eaba3851564b163d56cbf2f67d7f544e376569f6ff154977e45618e9aa15eae7",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039a38）"
     },
     {
       "address": "0x80039988",
@@ -2621,7 +2869,8 @@
       "sha256": "ac292fb7d8f6d199bda12a7ba27f4792382220b469695ab1d74dd0780cf63172",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039a38）"
     },
     {
       "address": "0x80039a18",
@@ -2631,7 +2880,8 @@
       "sha256": "2a14d36c8fc0cb85d2d22af78a220aa9f57175eb1d330183cd8d4915ea22af04",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80039a2c、0x80039a38）"
     },
     {
       "address": "0x80039a2c",
@@ -2650,7 +2900,8 @@
       "sha256": "866a1b5fc4c1b9a17e34279cef4bb6fa338a12e0e9fa21c2b2356a3c7747dd15",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039b3a）"
     },
     {
       "address": "0x80039a50",
@@ -2660,7 +2911,8 @@
       "sha256": "0907ad1c2677c7a208d71924281da26feee05195a7407f952aa94842986b8aaa",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039b3a）"
     },
     {
       "address": "0x80039ab0",
@@ -2670,7 +2922,8 @@
       "sha256": "79efd9b8aa673bee613eeae5a6914b7e3bc8d91064e36a9f466a4197fc2af95f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039b3a）"
     },
     {
       "address": "0x80039adc",
@@ -2680,7 +2933,8 @@
       "sha256": "1133d3ad734087947521a3782fb80e65b4c925b7368a64e0e95dac08dafd5a03",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039b3a）"
     },
     {
       "address": "0x80039afc",
@@ -2690,7 +2944,8 @@
       "sha256": "06646dfe47f5f630dd2dfe153d5f1a5d5e5ccbcf19338569bd822a3a79bc646c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039b3a）"
     },
     {
       "address": "0x80039b0c",
@@ -2700,7 +2955,8 @@
       "sha256": "34c89f24f57c159b600eecbe62cd2e0db00787573772d20a9dd7a23ed03cc116",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039b3a）"
     },
     {
       "address": "0x80039b1c",
@@ -2710,7 +2966,8 @@
       "sha256": "09570e1f46d0148ba1d06f9978312dfbe9278d0c37e5d8e78494ded4c659621e",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039b3a）"
     },
     {
       "address": "0x80039b2c",
@@ -2720,7 +2977,8 @@
       "sha256": "06c00ea5f3dcd64b83bee49b9a9465a563d18b4111927cae3d0c93ce806d1565",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039b3a）"
     },
     {
       "address": "0x80039b50",
@@ -2730,7 +2988,8 @@
       "sha256": "2ce6dc79b09dc95efc92c1cf523f35f8ced49d38384be450108e0c6a8729fd72",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039c00）"
     },
     {
       "address": "0x80039b64",
@@ -2740,7 +2999,8 @@
       "sha256": "19baf525e6e9d46d736a7c25b1cf438e4ee3425646d1730c4f03f523faf44e57",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039c00）"
     },
     {
       "address": "0x80039c04",
@@ -2750,7 +3010,8 @@
       "sha256": "c92fb7ee6b4639470bf728768bb2f145cc5d6d11434fcceb4072d3888fd4a8c7",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039ce0）"
     },
     {
       "address": "0x80039c8c",
@@ -2760,7 +3021,8 @@
       "sha256": "ef11626962a4d34bff140c4b01be72a11101b83582356e8c10f5c562220cae36",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80039cd2、0x80039ce0）"
     },
     {
       "address": "0x80039ce4",
@@ -2770,7 +3032,8 @@
       "sha256": "4106eb1f0e3e9c96cf1592dccbe2591632034994c2754a1b2fd71dd3396b8f2c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039dc6）"
     },
     {
       "address": "0x80039d08",
@@ -2780,7 +3043,8 @@
       "sha256": "d68c5406b2678dfaa61c537994734a3cb0cb5d033f2c3c5afe15bc1d0d340a45",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039dc6）"
     },
     {
       "address": "0x80039df4",
@@ -2799,7 +3063,8 @@
       "sha256": "d034ec8b1b62cbac4592b80afcf87e31d8f8cae3b79e46e95a9a29ac8a15c9c9",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80039e50、0x80039e5e）"
     },
     {
       "address": "0x80039e80",
@@ -2809,7 +3074,8 @@
       "sha256": "f0b18da4d7cadcf2ff685e81f7659a85fd70f9a411dfed0774f1d412700a6c8b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80039f86）"
     },
     {
       "address": "0x80039f88",
@@ -2819,7 +3085,8 @@
       "sha256": "4a4d4a8d0d5fc5304b4a9ecfab125f7e7c2d9c0ab8ccc417708c13245241d450",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80039fb4）"
     },
     {
       "address": "0x80039fd4",
@@ -2829,7 +3096,8 @@
       "sha256": "820f46e0b551147773a919cd5d8a12c53fddea9e8ca328541501666211f48da0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003a38e）"
     },
     {
       "address": "0x8003a020",
@@ -2839,7 +3107,8 @@
       "sha256": "7ca10ba2217160c4d79bdc99f7e31fc855fe62f62980d097ab3642e75d4560f5",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8003a37c、0x8003a38e）"
     },
     {
       "address": "0x8003a224",
@@ -2849,7 +3118,8 @@
       "sha256": "1a0ce3d80e61a7f243dee3c7c7a1da254385affe6101970d5f3c9e93e3ee41c0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8003a37c、0x8003a38e）"
     },
     {
       "address": "0x8003a23c",
@@ -2859,7 +3129,8 @@
       "sha256": "7c1c29755089bdde890750f657787af8718f6a2139170c1332923b0bad37ea47",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8003a37c、0x8003a38e）"
     },
     {
       "address": "0x8003a2ac",
@@ -2869,7 +3140,8 @@
       "sha256": "8559d97ab51f8e318ecf00ebb5130eebfdab1347c3ffd42d5670c0a1d26692f6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8003a37c、0x8003a38e）"
     },
     {
       "address": "0x8003a390",
@@ -2879,7 +3151,8 @@
       "sha256": "6de6047157ab1cb5478f13c5cb0c345a1ae092d2b3d1516eb8fe337445770beb",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8003a3be）"
     },
     {
       "address": "0x8003a470",
@@ -2889,7 +3162,8 @@
       "sha256": "1c77015fd2c4389804478534ba4c3ca8fad979f32c894fd28c5d8f0f514a9671",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003a586）"
     },
     {
       "address": "0x8003a4fc",
@@ -2907,7 +3181,8 @@
       "sha256": "f4a4f547d01667db6e2fe7b45ae687d270646804464c7f237a7e1b04c19a2e51",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003a586）"
     },
     {
       "address": "0x8003a580",
@@ -2917,7 +3192,8 @@
       "sha256": "9398bc048593f8987f1e1dd173e6e10384eba7284902378649bc4b598ba45c07",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003a586）"
     },
     {
       "address": "0x8003a588",
@@ -2927,7 +3203,8 @@
       "sha256": "f1852de09bd37a07f0236d72fcee9eeec093c39c3e9c9c1c78a9be55070d123c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复，间接跳转按返回表示（0x8003a5b8、0x8003a648）"
     },
     {
       "address": "0x8003a78e",
@@ -2962,7 +3239,8 @@
       "sha256": "8622d26a03b5e34aed9d8705fe3a18d86925b922184ed10e1a209ec306e0046b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8003a8ce、0x8003a8e0）"
     },
     {
       "address": "0x8003a8e4",
@@ -2972,7 +3250,8 @@
       "sha256": "b604a42785c8c758956ba00fa883772f0fed49673b299858095246ed729861cb",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8003a926）"
     },
     {
       "address": "0x8003a944",
@@ -2982,7 +3261,8 @@
       "sha256": "f87bfdb8551b1bb648c95ba3ecd34e1516185b0b0a68ae96e95baabc43631fad",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按调用表示（0x8003a95e）"
     },
     {
       "address": "0x8003a9fc",
@@ -2991,7 +3271,9 @@
       "relative_path": "functions/0x8003a9fc.c",
       "sha256": "b9c5f822d994a46a8c3b8a3491a07f71dd507d147423386372563e808302c548",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8003aac0",
@@ -3001,7 +3283,8 @@
       "sha256": "7d705a38e49f9cb4508bb83e7460aa92bc44344b52e2311ed6bc17fbc821a011",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8003ab0c）"
     },
     {
       "address": "0x8003ab54",
@@ -3036,10 +3319,11 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x801000c0.c",
-      "sha256": "1b73c65c326893da8fa6c6e06a2b8f19f70be7fe88ebf554ad2606a8dc3639ae",
+      "sha256": "0850e1fda557efe41a277df9a8c0bf0dcf2563dc460af02e327a27beb6ce48ef",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80100574",
@@ -3047,7 +3331,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x80100574.c",
       "sha256": "4ee2ef9cef13ba00c60b66ed7265ad8d92c339ee729ce76502d75d5b77c13efc",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80100584",
@@ -3055,7 +3341,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x80100584.c",
       "sha256": "a0120f25a2c7257e93fdadf38923853e95799e19d22a06afabc9dadba53a1b46",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80100594",
@@ -3063,7 +3351,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x80100594.c",
       "sha256": "4d8664fc780694f8a2256d39a4e70531c0e1f6d10fb378eeee93a1c99ff3acf8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801005a4",
@@ -3071,7 +3361,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x801005a4.c",
       "sha256": "37d415bdcbb17df4127e599dab4e0666e80ceb4e072b491c3bca5abd96650685",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801005b4",
@@ -3079,7 +3371,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x801005b4.c",
       "sha256": "456a047b61cedf8893dd84c2e824c4579c0f07fd5c7342c1c429ac2560391b45",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801005c4",
@@ -3087,7 +3381,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x801005c4.c",
       "sha256": "f5fdbefba74542f2e216713e0d7795753160d805d3d098d6bea2c5d9aa508b70",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801005ec",
@@ -3096,7 +3392,9 @@
       "relative_path": "functions/0x801005ec.c",
       "sha256": "e36d1340b3fb5a5729b207fe8d1f3bac6650af9a4004874ec1dd51729a5a8c0f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801006d8",
@@ -3104,13 +3402,14 @@
       "block": "IMEM",
       "old_status": "failed",
       "relative_path": "functions/0x801006d8.c",
-      "sha256": "089d19b04b47a57839f38b375bcc7e3508b98c73793e9d9348f85c9156e96384",
+      "sha256": "bfb8ff024d3f1325fcb0da37ebdeb65606c85815432d18ae7b479a51dcc63f60",
       "unconfirmed": true,
       "truncated": true,
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80100bce）"
     },
     {
       "address": "0x80100bec",
@@ -3120,7 +3419,8 @@
       "sha256": "f28ca183ced77a1f1be8e5426e3bc8992b34e871e4b2b726aff02817b93f8c69",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80100c40）"
     },
     {
       "address": "0x80100c60",
@@ -3133,7 +3433,8 @@
       "source": "relaxed",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010126e、0x80101288）"
     },
     {
       "address": "0x8010128c",
@@ -3142,7 +3443,9 @@
       "relative_path": "functions/0x8010128c.c",
       "sha256": "30181b3ea9ccdad7f8f31b036eeda57334ac276f6113e06a32019555e16a2257",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801012d8",
@@ -3152,7 +3455,8 @@
       "sha256": "4e23e6d571e86b03eb0f33334a45e333772fde27c32b05c87e29ef4789f55b76",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80101374）"
     },
     {
       "address": "0x80101418",
@@ -3162,7 +3466,8 @@
       "sha256": "1f3819d6c04a65ec759cc356bb51d73bfce8914bc1d543a4665172521778b7c7",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80101592）"
     },
     {
       "address": "0x801015b4",
@@ -3171,7 +3476,9 @@
       "relative_path": "functions/0x801015b4.c",
       "sha256": "9a6c3fcbce85441d4560a21baf20452a82175a45f178708ae5eaad2fcbb8bc64",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801015e4",
@@ -3189,7 +3496,9 @@
       "relative_path": "functions/0x801015f8.c",
       "sha256": "433caa8594a88c71dcd8ac20495eefe8a5cd398e06b585deb684356339e492d8",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801016f8",
@@ -3199,7 +3508,8 @@
       "sha256": "61d05ace6fb1a62859539c93db2dac249ffc7c59b11c2dfffdf9536b3577e78b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010178a、0x80101868）"
     },
     {
       "address": "0x8010189c",
@@ -3209,7 +3519,8 @@
       "sha256": "0ea7207b29287259792dd6082ea0b911278df946b953455604a4f847cd789859",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x801018c0）"
     },
     {
       "address": "0x801019d0",
@@ -3226,11 +3537,13 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x801019f4.c",
-      "sha256": "749ce948d2448083529a7812793fcd258f33b65f86d2df793a2e7247f444f084",
+      "sha256": "d18da37b2bf19fa24474169d3fda4c1f8a4f92aaf0af21f4c4dac04b2405718e",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80101b96）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80101db0",
@@ -3240,7 +3553,8 @@
       "sha256": "f04ace6e8d338e03ac1371eb270815affa12aa61fddee94ef3048868254a8a59",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80101df8）"
     },
     {
       "address": "0x80101e04",
@@ -3250,7 +3564,8 @@
       "sha256": "ac745f4fad97433f3b661ae706a00ecd8b5120e12a8365de16053789535058a0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按调用表示，间接跳转按返回表示（0x80101e24）"
     },
     {
       "address": "0x80101f20",
@@ -3258,10 +3573,11 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80101f20.c",
-      "sha256": "bb12cc1ee368af8bd4d326c8034d4186b717e6b9426e98b70ad6e3c73da53412",
+      "sha256": "93c550fc3f72877b9dfab2ede23da111038c5a25b87cbc06f66f86afa071df3b",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80102014",
@@ -3280,7 +3596,8 @@
       "sha256": "26ddd123a0ebd51e8124f5c14a3ad87314095f2b29c24232e40f41f97dd7f468",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠（0x80102034）"
     },
     {
       "address": "0x8010215c",
@@ -3299,7 +3616,8 @@
       "sha256": "d198bf42a7ec66f2a123fc6e46c3dfeb1cbdb15fad1aae7f52eb788a569fe2bf",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80102200）"
     },
     {
       "address": "0x801024b8",
@@ -3308,7 +3626,9 @@
       "relative_path": "functions/0x801024b8.c",
       "sha256": "eb8ffac0856a579c4f6c72d23ea6dac7e016e10dd65f00e906dd24bc95c3680c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80102654",
@@ -3318,7 +3638,8 @@
       "sha256": "f8b335a0c335406003ede042738a66baaab07a50644814d115c9ae8a313fb193",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x801026ac）"
     },
     {
       "address": "0x801026fc",
@@ -3328,7 +3649,8 @@
       "sha256": "a88f060fc4d2a5904c19dd40c7655903f3a7b636def6b9858eacf8ff9162df0a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x801028ac、0x801028ce）"
     },
     {
       "address": "0x80102908",
@@ -3337,7 +3659,9 @@
       "relative_path": "functions/0x80102908.c",
       "sha256": "0aa9d6f732da4e255810f5633e66847c7fb474e5ddf3e7325b69304033fc2e24",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801029b8",
@@ -3346,7 +3670,9 @@
       "relative_path": "functions/0x801029b8.c",
       "sha256": "e7013af6f5107cf414f2743663c08f0204f973a8d5ee9789f2b68478209183f5",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80102a10",
@@ -3355,7 +3681,9 @@
       "relative_path": "functions/0x80102a10.c",
       "sha256": "81bc7f48a24b1f7bb09cb864cce407f95fffa4930341c55e91da423a95940e55",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80102ab0",
@@ -3363,11 +3691,13 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80102ab0.c",
-      "sha256": "e8852f901bb5f9ce65577152c3d3fbce54c3372f195bd4a8c8becac70260d173",
+      "sha256": "8c2922ad1447c5710230351644d61a2e84ddadaca060ac12b24c9c3d1cead9b2",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80102bb0、0x80102bba）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80102c58",
@@ -3377,7 +3707,8 @@
       "sha256": "e9db28b6516b0c6f1c903badea903096915b661a5a6d2a68f17da05b708894d7",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80102ccc）"
     },
     {
       "address": "0x80102cd0",
@@ -3387,7 +3718,8 @@
       "sha256": "3093b9ffa2da4ed29fbe520903e51f8a91fe82f037e168eb1b98baba22369eb0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80102ce8）"
     },
     {
       "address": "0x80102d34",
@@ -3397,7 +3729,8 @@
       "sha256": "df534984098b1591ece56067cf930e815b6b86dcdc9879f5ce211e5a95ab4070",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80102d52）"
     },
     {
       "address": "0x80102d6c",
@@ -3407,7 +3740,8 @@
       "sha256": "b03d763def2e35a41abcf09c42a54e289f8a5b841db89504a335c7af2d49cb71",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80102de2、0x80102dee）"
     },
     {
       "address": "0x80102e5c",
@@ -3417,7 +3751,8 @@
       "sha256": "dd54d967368c58a61ae6e68d2bbb1cec3c78719dfecb023c4c18112771259482",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80102e9c）"
     },
     {
       "address": "0x80102e88",
@@ -3427,7 +3762,8 @@
       "sha256": "ccd5e00335451474cf913a736d195ab9ca227545d3fbe819406e1baf5287635b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80102e9c）"
     },
     {
       "address": "0x80102ea0",
@@ -3455,7 +3791,8 @@
       "sha256": "c15bdc4512355dfecd84d7004d2a1e78faa93d45c5c5701392954f02d713237d",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80102f66）"
     },
     {
       "address": "0x80102f74",
@@ -3465,7 +3802,8 @@
       "sha256": "18290d173ddea7efb55737b15a4d7f55d6e7361825868bbec965f05c5f33c592",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80102f9c、0x80102fa6）"
     },
     {
       "address": "0x80102fdc",
@@ -3474,7 +3812,9 @@
       "relative_path": "functions/0x80102fdc.c",
       "sha256": "4d5ddb7dcba2e0153739575f87e17a38f02e8621da57bd9f18b17e25da433281",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80103064",
@@ -3484,7 +3824,8 @@
       "sha256": "039ab29f11f41b95f50548c32d575f1b65f363287791272e9017e5d53d8c57a8",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80103118、0x80103124）"
     },
     {
       "address": "0x80103128",
@@ -3494,7 +3835,8 @@
       "sha256": "fb991dafaffaf92f305107b0a376aa0b49f63baf686dd2f71e984d420b9a9f28",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x801031da）"
     },
     {
       "address": "0x801031cc",
@@ -3504,7 +3846,8 @@
       "sha256": "01032604da174b6a042883f97ffc1a86bac213327c032b08cc7c2301646375af",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x801031da、0x801031e6）"
     },
     {
       "address": "0x801031f0",
@@ -3514,7 +3857,8 @@
       "sha256": "0f71cf43003d5ec6779dd3036bc294113f8624a75046faeeeeaafb13163c8b35",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80103236）"
     },
     {
       "address": "0x80103238",
@@ -3522,10 +3866,11 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80103238.c",
-      "sha256": "cd4b72c8936036993162b1e553a3fea64d5987f2f9cc3f7a8fa49adbba8e7028",
+      "sha256": "1a99eb33eccd24027839a62690075073c78a894bc8eb806bec051a99bdc0d40b",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80103268",
@@ -3534,7 +3879,9 @@
       "relative_path": "functions/0x80103268.c",
       "sha256": "a6f844fc54db37aa249bf8bec5412b6807f96fad86e2fed04a062d46cb3fec24",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801032f4",
@@ -3544,7 +3891,8 @@
       "sha256": "50617c9d8ae70331e5782aa75e0322a5b9369da74f45ba894c5950264dad6ed6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801033a0）"
     },
     {
       "address": "0x801033a4",
@@ -3554,7 +3902,8 @@
       "sha256": "8bd5484364a527a47347cb7e275d030670409178c171873674f04180ebf1a583",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010344a、0x8010346c）"
     },
     {
       "address": "0x80103470",
@@ -3564,7 +3913,8 @@
       "sha256": "47693dfa37f8e0ccb429af69a6409810ea8744557a1f44fb8a4adbb9fe8eb564",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801034f8）"
     },
     {
       "address": "0x801034fc",
@@ -3573,7 +3923,9 @@
       "relative_path": "functions/0x801034fc.c",
       "sha256": "6581596a0144c8906fd26504aee297a2395a5bf6824985d0a6a5e018aacc92ca",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801035b8",
@@ -3582,7 +3934,9 @@
       "relative_path": "functions/0x801035b8.c",
       "sha256": "411aa5d70cabb7729b22c091911edb341833bf004fbcb54c1ebf74831c941adf",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按调用表示，间接跳转按返回表示"
     },
     {
       "address": "0x80103650",
@@ -3592,7 +3946,8 @@
       "sha256": "9174a69273f7e31b9e0f367303b936344db3b53ed1744ca2074926f775994165",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801037b0）"
     },
     {
       "address": "0x80103744",
@@ -3602,7 +3957,8 @@
       "sha256": "b6f38001876a2a33c73ab6581cfde9f1a7b1f98b4b2f3b585c6afd3146b04536",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80103774、0x801037b0）"
     },
     {
       "address": "0x801037b4",
@@ -3612,7 +3968,8 @@
       "sha256": "5208eab478b1d2331c182b34dada9283dac4d264f73f8b634f63149c49124503",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80103816）"
     },
     {
       "address": "0x8010383c",
@@ -3622,7 +3979,8 @@
       "sha256": "2c4d6e684c9230982a2ab517527d7cc64a730d105f2b96b3515ccb11627448b6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80103892、0x8010389a）"
     },
     {
       "address": "0x80103908",
@@ -3632,7 +3990,8 @@
       "sha256": "42c3f8a0b9f1c8586ae81542dbfc25b6851de492c9efd47f3174ed5626fd67bb",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80103980）"
     },
     {
       "address": "0x80103984",
@@ -3642,7 +4001,8 @@
       "sha256": "58b79ac9836df0287bc6d8a0fa52b79120328d326ef3b987687fe1c73a00a2ca",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8010399c）"
     },
     {
       "address": "0x801039a8",
@@ -3652,7 +4012,8 @@
       "sha256": "ed5cfaf87bbaee85b3674721cdc19e58d422b99376014f378dd892496ddfda7f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80103a08）"
     },
     {
       "address": "0x801039ac",
@@ -3662,7 +4023,8 @@
       "sha256": "7f3922b0300be4127448e31b6a0cf11632fafdd31a76a762f5e42f56870dd60f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80103a08、0x80103a12）"
     },
     {
       "address": "0x80103b5c",
@@ -3672,7 +4034,8 @@
       "sha256": "8e77c9fffd27e75c350c4c5d50173a49366410e8b6e015b4b8f3c53333264ed8",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80103ce6）"
     },
     {
       "address": "0x80103e30",
@@ -3680,11 +4043,13 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80103e30.c",
-      "sha256": "d013c18e75ba1b690811ea5f94be0d4faa2e3ef8913f0a71fd80a002f7f4a3c2",
+      "sha256": "726d9cbe3b756bf445f314a603e3f06d83159e7e593edf9099f919bd723e3010",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80103fa0）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80103fa4",
@@ -3693,7 +4058,9 @@
       "relative_path": "functions/0x80103fa4.c",
       "sha256": "dda742831933129d8c9a01f23eb52c9c9af9a81f26cfc564a6fb2b54afea97bb",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按调用表示，间接跳转按返回表示"
     },
     {
       "address": "0x8010411c",
@@ -3703,7 +4070,8 @@
       "sha256": "86cdea31fc11e1fc382aa353fca3743939429374a19c0dadabba83ad97834c98",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80104200）"
     },
     {
       "address": "0x80104204",
@@ -3712,7 +4080,9 @@
       "relative_path": "functions/0x80104204.c",
       "sha256": "70864fededcc9ea11d770ee3ce26cbb546c721b4f2b0a0eaa2f0a708990e48f5",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80104208",
@@ -3722,7 +4092,8 @@
       "sha256": "e8265d326523f95f6671eecf941daf8eb99fb8032bd8249c7b79bd4cc7c87476",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801042ea）"
     },
     {
       "address": "0x801043d4",
@@ -3730,11 +4101,13 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x801043d4.c",
-      "sha256": "37e4bacc5df188d7b36522fef0e791ca2489da5b0cbe26556ac65a6355ce455b",
+      "sha256": "e994bab33769ff232bf42b9988fad132483945246acaf0b200fd2e93c2a9e0cd",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801044c8）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x801044cc",
@@ -3743,7 +4116,9 @@
       "relative_path": "functions/0x801044cc.c",
       "sha256": "0af5f1fc8feeb9ee19dcda4c452dfa8c1f6a08f6330f0f410c8e395976c3d2d9",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801046fc",
@@ -3753,7 +4128,8 @@
       "sha256": "85d67f745fc743ac3bbe21bc70eb546793e8a3613a23823c32749b37884cbb7e",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠（0x801047f8）"
     },
     {
       "address": "0x801048c8",
@@ -3763,7 +4139,8 @@
       "sha256": "1cd8e40590c85481bab04749e0cf3efa6e93024392ee50064adf6845cfea2d53",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80104900）"
     },
     {
       "address": "0x80104a04",
@@ -3773,7 +4150,8 @@
       "sha256": "171dd8ca21947f3112dc08a1100592707750fda7be442a077b4808aff68ce90f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80104a6a、0x80104aca）"
     },
     {
       "address": "0x80104b70",
@@ -3783,7 +4161,8 @@
       "sha256": "30f6644eb0745d82ac3788403272ee430b11c56ead4bff12bcb8e7e9b639834e",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80104bea、0x80104c42）"
     },
     {
       "address": "0x80104c68",
@@ -3810,7 +4189,9 @@
       "relative_path": "functions/0x80104cf0.c",
       "sha256": "0eefc4743f7c44d558cb7779584d14aa0d45438b7980e28be883929d4717a1ac",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80104dd8",
@@ -3820,7 +4201,8 @@
       "sha256": "52ca637d4f6c20e30885ff65e4fba842fd180fe751ccf93c12fe29b3facb5cde",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80104e2e）"
     },
     {
       "address": "0x80104e3c",
@@ -3830,7 +4212,8 @@
       "sha256": "f6267d21ac4675478e6dce8e99caf047ebd2602c05a95f6ce66e168d624a9d00",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80104f74）"
     },
     {
       "address": "0x80104eb4",
@@ -3840,7 +4223,8 @@
       "sha256": "5611bf3b9f4df07023f91dce91905bbe7ff1c393c0a93752fef27407def8a5da",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80104f74）"
     },
     {
       "address": "0x80104f78",
@@ -3850,7 +4234,8 @@
       "sha256": "086967b8bd3d2e840a3dde6911801f7a584f5c3d5dc6a3b823570fadf012147b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80104fc2）"
     },
     {
       "address": "0x80104fdc",
@@ -3867,10 +4252,11 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x8010502c.c",
-      "sha256": "e939ee2fdd6760fb891bd60143524f724f22d53f867f60d1158684aced3898f0",
+      "sha256": "86f58c6afc81ca82ccaa62b5679bbd2d343885a8803cb781fba3a51ff37eb2cd",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80105308",
@@ -3880,7 +4266,8 @@
       "sha256": "bcc3ec4ff904d258003e256182a8facc8292e1a07c9b5890e7a75ca2b48c92d0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠（0x80105332）"
     },
     {
       "address": "0x80105428",
@@ -3888,7 +4275,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x80105428.c",
       "sha256": "614585622102113f53759059340a042d2c8737bb2a28f420fe12f56705ef351c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80105438",
@@ -3897,7 +4286,9 @@
       "relative_path": "functions/0x80105438.c",
       "sha256": "2a2384a6498574f05507a23fd4e5ec360a112817c078dfeb4f6300970be407db",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80105468",
@@ -3906,7 +4297,9 @@
       "relative_path": "functions/0x80105468.c",
       "sha256": "c69b51f9bf8bc62e0cbd0e500a91b37e05b32bd3d806877f7a59ad58197be96a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010553c",
@@ -3916,7 +4309,8 @@
       "sha256": "918ac3ec1a699b06831e481b776759bb584a8e40e626930d7fc51589019276bf",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801056fe）"
     },
     {
       "address": "0x8010556c",
@@ -3926,7 +4320,8 @@
       "sha256": "9d705bfd234f1a793c3837d7a3b0c3f795d20a17273b56f7d5eabd20b205f852",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801056fe）"
     },
     {
       "address": "0x801055f4",
@@ -3936,7 +4331,8 @@
       "sha256": "5cd56a9c640e2b207bfb8a161c2f3fb6e9e1c2452a285d42a770e4b5201123cc",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801056fe）"
     },
     {
       "address": "0x80105800",
@@ -3946,7 +4342,8 @@
       "sha256": "efd0fa45bffb31f4be7405391470a41df4e1f2cde63ec2ce0fadc323ec393ad5",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80105824）"
     },
     {
       "address": "0x80105828",
@@ -3956,7 +4353,8 @@
       "sha256": "4466e72b2b5c508f8d4d289d97dcea4f66066e1bbd31abe7e4613a03d3f6e7d5",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801058c2）"
     },
     {
       "address": "0x801058b4",
@@ -3966,7 +4364,8 @@
       "sha256": "ceddf29d1fc5c29c43a1c00057e67bb5b323ac352cb3695a599f08b37542f7cc",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801058c2）"
     },
     {
       "address": "0x801058ba",
@@ -3976,7 +4375,8 @@
       "sha256": "a1e034d35d0d789fbf581a72bb9dc29519b080adc3d256220e6615c07d66e516",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801058c2）"
     },
     {
       "address": "0x80105924",
@@ -3986,7 +4386,8 @@
       "sha256": "742a6a9a1d3b8731e58dae35355e7e1a2e2bc8da8a78ade6c7302a22f0343d3b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80105948）"
     },
     {
       "address": "0x80105994",
@@ -3995,7 +4396,9 @@
       "relative_path": "functions/0x80105994.c",
       "sha256": "458d72158cf81b207785a49b42b795d28df82e5b8a3695a7dea89299ea109e7c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801059b0",
@@ -4004,7 +4407,9 @@
       "relative_path": "functions/0x801059b0.c",
       "sha256": "8b0d627fa52d1d1cc9e17711902868c86e4a0f67f7f3f457d91c9b51b37f363d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801059cc",
@@ -4013,7 +4418,9 @@
       "relative_path": "functions/0x801059cc.c",
       "sha256": "9e85e9ddb36b7ebe13f42bef2533dcd9bd1b72af0daf9e6cc52afd41ccce6e3f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80105a1c",
@@ -4022,7 +4429,9 @@
       "relative_path": "functions/0x80105a1c.c",
       "sha256": "133e55166424bc4f1b0cbf8935f9438677be867f58c1e9bd334cafcd4d48f6dc",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80105a38",
@@ -4031,7 +4440,9 @@
       "relative_path": "functions/0x80105a38.c",
       "sha256": "c0d2fd67576c04d6703d9ccb8b5acf12b771bcec0c15f6ed484ed0c1ba8cdb02",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80105a70",
@@ -4040,7 +4451,9 @@
       "relative_path": "functions/0x80105a70.c",
       "sha256": "16b78ac14942670ea002aa509daab898182274931ce2d7a3d4251fbfa27d2fc2",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80105a8c",
@@ -4049,7 +4462,9 @@
       "relative_path": "functions/0x80105a8c.c",
       "sha256": "7ce749ab335b5c4a1f0ee61710c6241242939f8bb8f4bd9293a2bd2b11deb516",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按调用表示，间接跳转按返回表示"
     },
     {
       "address": "0x80105bec",
@@ -4059,7 +4474,8 @@
       "sha256": "0b2a51e2cb5ed57e4c5101f9e7cced59443ef7e52d66d79355de1bd9b18ce5dd",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80105bee）"
     },
     {
       "address": "0x80105c10",
@@ -4068,7 +4484,9 @@
       "relative_path": "functions/0x80105c10.c",
       "sha256": "4c4ca2b5fe4cbebeea3d8fd28107d8d88c73581e5141faff34e1fe2c98e976f9",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80105d44",
@@ -4078,7 +4496,8 @@
       "sha256": "c6fdeb3553bf127577d6a8fbdf5bb8dbb38aba0e91150a4acbdd36f2fab3a539",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80105dfa）"
     },
     {
       "address": "0x80105e3c",
@@ -4088,7 +4507,8 @@
       "sha256": "b977391ae621116a515e9eec5d0d85108ad19c3d7137633a951d5d09267c03e3",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80106026）"
     },
     {
       "address": "0x80106018",
@@ -4098,7 +4518,8 @@
       "sha256": "aef93f50ef939f699f564021807ea3259166389f61b6188e9397fa1a0d44aa68",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80106026）"
     },
     {
       "address": "0x801060d8",
@@ -4107,7 +4528,9 @@
       "relative_path": "functions/0x801060d8.c",
       "sha256": "ce7308b8f0584e1f26c6ca3c4515a1bb24449b9060bc2a54c9c8a61451e01d9e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80106140",
@@ -4117,7 +4540,8 @@
       "sha256": "e064b6a96442c717e32418b776e84cccaa78706434a28b1f8d4d61acffd4719a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801061b4）"
     },
     {
       "address": "0x8010615c",
@@ -4127,7 +4551,8 @@
       "sha256": "9ff222edda166abf62a47d30ad5176e9c88c36b85da69e085e0e44b398da3891",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801061b4）"
     },
     {
       "address": "0x801061b8",
@@ -4137,7 +4562,8 @@
       "sha256": "48547de105479d57de6ca8a231ea49ac940056fdd42229b01294f5160e926d5b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80106232）"
     },
     {
       "address": "0x80106298",
@@ -4146,7 +4572,9 @@
       "relative_path": "functions/0x80106298.c",
       "sha256": "673f528af262660425f44570307b6ac1c3d388fd96c8f8901890436183eb4f17",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80106314",
@@ -4156,7 +4584,8 @@
       "sha256": "fb04897f694fc698344816a14b50f1f086c8f297dad5f32ff0602215ef7879a3",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801063b8）"
     },
     {
       "address": "0x801063bc",
@@ -4165,7 +4594,9 @@
       "relative_path": "functions/0x801063bc.c",
       "sha256": "0c0175ad11555d7c0e75ea435505c1177e4c1f961f91e177e5681ce88dc0ee2e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801063cc",
@@ -4175,7 +4606,8 @@
       "sha256": "80ea85241ff33a1cc091e1baf2cb32dec48249981cd1bca3a24eb25cf84ea6ff",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010654e）"
     },
     {
       "address": "0x801064d4",
@@ -4185,7 +4617,8 @@
       "sha256": "5e55f3f49b62ce0d9224e8538c62c99ca9e93f2f557f19760711d48d22ee4eef",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010654e）"
     },
     {
       "address": "0x80106598",
@@ -4194,7 +4627,9 @@
       "relative_path": "functions/0x80106598.c",
       "sha256": "30b8ab0b5d92f0ca99e87d782fc3b60629dc20c55976af779caf3c5f31a91ae3",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801066a4",
@@ -4204,7 +4639,8 @@
       "sha256": "da8f22daa5b7d4dad4f9329d33007745de27b5e1228df1c19e3f0e33aa8cf255",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801066f0）"
     },
     {
       "address": "0x80106728",
@@ -4213,7 +4649,9 @@
       "relative_path": "functions/0x80106728.c",
       "sha256": "5827726c6ac762cc12baddf7a738ff3da7b8213dc364403d53b7991134d87ba5",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010677c",
@@ -4222,7 +4660,9 @@
       "relative_path": "functions/0x8010677c.c",
       "sha256": "fd2916628a777747ae16f2ac9949468711c0cb4958a40923a1ddc261197fc3b2",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80106b38",
@@ -4232,7 +4672,8 @@
       "sha256": "5e51893d14959766abeac948093911e753d080a59ad1fac89167ee609d5da6a3",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80106b8e）"
     },
     {
       "address": "0x80106c14",
@@ -4242,7 +4683,8 @@
       "sha256": "8204278257717631daa318718ca75e1f5c86fa21aec1baf0b22d3dc9ee63e4a5",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80106dac）"
     },
     {
       "address": "0x80106e70",
@@ -4252,7 +4694,8 @@
       "sha256": "1102dc524b6a1a9ad50252bea29f9c31d27d783583b20a84083d39dcb2170815",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80106ef6）"
     },
     {
       "address": "0x80106f20",
@@ -4262,7 +4705,8 @@
       "sha256": "510b242c5dd27b5d18c7c75c3ddb5143637ad2d76cb6c82d7d81391912d9f019",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80106fe2）"
     },
     {
       "address": "0x80106f74",
@@ -4272,7 +4716,8 @@
       "sha256": "062b15966825ff26740c72ef7a9d97dfdfab84062cb1f7f5077034e92d7e3b7e",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80106fe2）"
     },
     {
       "address": "0x80106fe4",
@@ -4282,7 +4727,8 @@
       "sha256": "78289cd19fda6eae4c888309b7b5c174d46aa63f35f337c5d113e395e0e070bb",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80107060）"
     },
     {
       "address": "0x80107070",
@@ -4292,7 +4738,8 @@
       "sha256": "250aae09325bbf410a455c3c5572100e3f91caf9f87be911a1d7c1a81d000157",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010724e、0x8010726e）"
     },
     {
       "address": "0x801071f4",
@@ -4302,7 +4749,8 @@
       "sha256": "644a2f6dae387aac995bb87e266a2050930f7c99c5005f894cd941cc8e3e8ce5",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010724e、0x8010726e）"
     },
     {
       "address": "0x8010735c",
@@ -4312,7 +4760,8 @@
       "sha256": "b4e3b27a75bc67b431e758df8b36a9688bb6c57e2e0338086f7f80252e78c45d",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010753a）"
     },
     {
       "address": "0x8010753c",
@@ -4322,7 +4771,8 @@
       "sha256": "4c52720222b0e6174ea6b0fcc8160b7b4d8f03edcdfe67deb522b8e7fc30300f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x801075b6、0x801075c0）"
     },
     {
       "address": "0x801075c4",
@@ -4332,7 +4782,8 @@
       "sha256": "dc350e50c3e2740aaedc78adff0f5749508242b91a13a34d5e065b015d327eea",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x801076b8、0x801076c2）"
     },
     {
       "address": "0x8010778c",
@@ -4342,7 +4793,8 @@
       "sha256": "810837ad2eec801d0753475051707f1dd8a0e10778f14100e572485d31e01cc1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801077b0）"
     },
     {
       "address": "0x801077b4",
@@ -4352,7 +4804,8 @@
       "sha256": "e48ecc78839f7def119e4dce7669ed408e776859160d80f3dcd4ea2bf5becf69",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80107818）"
     },
     {
       "address": "0x8010781c",
@@ -4362,7 +4815,8 @@
       "sha256": "614c90b5779a8f7431a88e73032ea62d334e22de612f4ede1d9b757e99fc53d0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010785e）"
     },
     {
       "address": "0x801078f4",
@@ -4372,7 +4826,8 @@
       "sha256": "bd2f3b85473d616d0cb6c890cfff034fd1c7b0319749c8bebb6cd457ece895d5",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80107990）"
     },
     {
       "address": "0x80107994",
@@ -4382,7 +4837,8 @@
       "sha256": "cd52592facf12406cf5f60a25786eeef6022631b7535cb62147f617474148041",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80107a12）"
     },
     {
       "address": "0x80107a2c",
@@ -4392,7 +4848,8 @@
       "sha256": "437fafa29ac8d0121d2e6fa094578b0ff2f6555d2e80a488d189978a77633fe6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80107a40）"
     },
     {
       "address": "0x80107a44",
@@ -4401,7 +4858,9 @@
       "relative_path": "functions/0x80107a44.c",
       "sha256": "7f249fd5d126a9b6be2499311e45648687bf26cc104ee819732767def38a0cd9",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80107a94",
@@ -4409,10 +4868,13 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80107a94.c",
-      "sha256": "356520a8a2d364a27a82a47acad15528ace71af40761aa2ff541dd01983123ff",
+      "sha256": "dd4893e47e0de5d33a35aae5c723702708b5f587ef0cb07d3d57091d8e053556",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80107abc",
@@ -4457,7 +4919,9 @@
       "relative_path": "functions/0x80107d04.c",
       "sha256": "06eb4c3fe38af4e18ea51cedbd8c0c4d2086aeb3f147dcacc81c2fae1756f047",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80107da4",
@@ -4476,7 +4940,8 @@
       "sha256": "45c6876ad997935f455a5420b6a9b6eb31a98ee3fe1e3bf03bff4280bd22c393",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80107ebc、0x80107ec6）"
     },
     {
       "address": "0x80107ef4",
@@ -4485,7 +4950,9 @@
       "relative_path": "functions/0x80107ef4.c",
       "sha256": "7bf9912e9788eccd779ee2bafb68d9cdc5822219371cc189abeb38b7159d59eb",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80107fb8",
@@ -4495,7 +4962,8 @@
       "sha256": "dda826e25b3e337471e77d86bff7d9ff95cdb70c55171b7179ff2f8542c31df4",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80108006）"
     },
     {
       "address": "0x8010806c",
@@ -4505,7 +4973,8 @@
       "sha256": "bb679809c3fa8f79fe6c9306f2a43f6b8a7d177f06186d48051d08fb8c8401ec",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x801081c2、0x801081cc）"
     },
     {
       "address": "0x801081d0",
@@ -4515,7 +4984,8 @@
       "sha256": "d58ce7f872752bb9455ef0eed13082ef3a5ea86472e427945f464648a012821f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80108204）"
     },
     {
       "address": "0x8010837c",
@@ -4524,7 +4994,9 @@
       "relative_path": "functions/0x8010837c.c",
       "sha256": "4ee9d7a75415b3762d69d07edb8b60d231f0b4cd498ccc1af49c57dc48aa9f2f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801083c0",
@@ -4534,7 +5006,8 @@
       "sha256": "b009520a8545ce5926376812aec88aeebd637300131d378f9406cb5cc7e7c7da",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010845a）"
     },
     {
       "address": "0x80108880",
@@ -4544,7 +5017,8 @@
       "sha256": "dc51cd2a9b13433dd3849a1843ec1b476e335ba56996627aa1b69d5f15b31954",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801088e2）"
     },
     {
       "address": "0x80108988",
@@ -4553,7 +5027,9 @@
       "relative_path": "functions/0x80108988.c",
       "sha256": "f13e1c964b3cb6ba3d83174df063c626651fb32bbf30ef25f1aa69e550bdb435",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80108bd4",
@@ -4563,7 +5039,8 @@
       "sha256": "69636ae644f35b999c874f1d2cab433f9fd09af4da5bd96491c6922bd43b9285",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80108bec）"
     },
     {
       "address": "0x80108be4",
@@ -4573,7 +5050,8 @@
       "sha256": "cd27810f1e72a0dc7bba1e3c6a9bfad1ac5fdd1e13175ffe88f27d463fd5e24a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80108bec）"
     },
     {
       "address": "0x80108bf0",
@@ -4583,7 +5061,8 @@
       "sha256": "1ec75050e3042f94caf4f946c52980cea9ef24f05b9b8e8e5076ee071871de3a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按调用表示，间接跳转按返回表示（0x80108c26）"
     },
     {
       "address": "0x80108dd8",
@@ -4591,10 +5070,11 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80108dd8.c",
-      "sha256": "4e89352ee801a2cda5ba3c923913b2087cb9d1bd8bd497cee3e856a830fc5a24",
+      "sha256": "b967f7a08ae1f997bbb40f0b319053284732994bc7fbefbeb09e2bbd29ab0dee",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80108f64",
@@ -4604,7 +5084,8 @@
       "sha256": "628ce392f8fcbbafc519c3da064fd3a7c7736ceffd56ece97d7f22f2986c972f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80108fba）"
     },
     {
       "address": "0x80108fd8",
@@ -4614,7 +5095,8 @@
       "sha256": "53bf8cb9d311ca043a049d3fbb54b948567785e1d674026b9c43286dbf6efa70",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80109042）"
     },
     {
       "address": "0x801090a4",
@@ -4624,7 +5106,8 @@
       "sha256": "32ce6241b1891c9c4e2f26337c2639375b81bb32fb500498ce6941bf8af879ef",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80109118）"
     },
     {
       "address": "0x801090ac",
@@ -4634,7 +5117,8 @@
       "sha256": "57e88a804d0e576d655105e5c10abe8571183b38ae59df12f71d99630b0e4f22",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80109118、0x80109124）"
     },
     {
       "address": "0x80109128",
@@ -4643,7 +5127,9 @@
       "relative_path": "functions/0x80109128.c",
       "sha256": "88b7d5ce55ab9b5bd210db062b8ab66dc80c5f90682ea23c4a26a4fabac6cd00",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801091d4",
@@ -4653,7 +5139,8 @@
       "sha256": "b4e287dc32c592d3416b01d67523d232bffae44a1f4a1f8aa2ec8c46557f685f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010933c、0x80109346）"
     },
     {
       "address": "0x80109384",
@@ -4663,7 +5150,8 @@
       "sha256": "99171f9d8f2e7833023eabf0c81c0d71d6c415f1e8064641dee0cc65d08f48cf",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x801094b0、0x801094bc）"
     },
     {
       "address": "0x801093bc",
@@ -4673,7 +5161,8 @@
       "sha256": "75542d7cd2f2b4447438d103a06e295e6b58f605a0b0622222a2d62d2aaaa1a3",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x801094b0、0x801094bc）"
     },
     {
       "address": "0x801094c0",
@@ -4681,7 +5170,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x801094c0.c",
       "sha256": "42e1ddb88400f45df6a972620e2717c1caedd4293730551553f1ea8faddcf2f6",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x801094d0",
@@ -4691,7 +5182,8 @@
       "sha256": "8e936d3d927839a65044823e6ed131be0b6701d655d12457fe398a7cab5aecf9",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80109520、0x8010952c）"
     },
     {
       "address": "0x80109530",
@@ -4701,7 +5193,8 @@
       "sha256": "08c2779b0be35b931c4337999756c1ef13dfde543c42fd530923060c0390c43f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80109602）"
     },
     {
       "address": "0x8010967c",
@@ -4711,7 +5204,8 @@
       "sha256": "2c3420aaabde87d9f608daa9036c19ee92945011acb0b7abab7d6fc14a406419",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801096e4）"
     },
     {
       "address": "0x801096e8",
@@ -4721,7 +5215,8 @@
       "sha256": "2d7baebcd4826ad8b918800200858a38c6ddf5a45e4191c2ba6da33499784494",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80109750）"
     },
     {
       "address": "0x80109754",
@@ -4729,10 +5224,13 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80109754.c",
-      "sha256": "26e99cc2272352c5d3b8aab74bea0208c3267de3b759998abd23a8bca83364c8",
+      "sha256": "dc08546911e709b60e6fb882ab6970be34ca94994ded855f08df1dde84255ae9",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x801097d4",
@@ -4740,10 +5238,13 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x801097d4.c",
-      "sha256": "d9eb7fbfb476f3230310538b99f313d88aa180153945539e1685e2bde30e6f6f",
+      "sha256": "45af7532dbb1a6f85df51fb095e5aa4a48df6b3fcf1b90be8e50f4729b405395",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x80109854",
@@ -4751,10 +5252,13 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x80109854.c",
-      "sha256": "5c425a0409c78d2e80d556798bb0b4b9bf203aad8b292c2db05a0470e2f3d225",
+      "sha256": "e606f8e44851a00ddd8b91dccac1490a5a45c77135a0d611c67dd8a372b311dd",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x801098d4",
@@ -4764,7 +5268,8 @@
       "sha256": "f0d01a6765eb5b8778bffceeeb49e1135c902f75320b6c2b78c4cb70ca297221",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80109954）"
     },
     {
       "address": "0x80109958",
@@ -4774,7 +5279,8 @@
       "sha256": "187d86fb6f9ddd35373e0ef5b7040a5f84f00ce1dab3f9f38604e18d575cb718",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8010996c）"
     },
     {
       "address": "0x80109978",
@@ -4782,7 +5288,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x80109978.c",
       "sha256": "5e9c8ffe9d889e9ec19e46edbbd31a11a47dae105a3e8b3b422fc1e4b488e5fc",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80109988",
@@ -4792,7 +5300,8 @@
       "sha256": "006d76698333c0a16c07c6a19a175940cf701f29574b38cac55917ca8beba0a7",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x801099e8）"
     },
     {
       "address": "0x801099ec",
@@ -4802,7 +5311,8 @@
       "sha256": "b809a25c99202f7cdd02ef04fdfdeb5b9a6cef7f2507aaf3a2d4c56dac23ca49",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80109a0c）"
     },
     {
       "address": "0x80109a18",
@@ -4811,7 +5321,9 @@
       "relative_path": "functions/0x80109a18.c",
       "sha256": "6bd7dc1605bdba26885349814676b9e2576791efb066598ac8c1608043f866c1",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80109a2c",
@@ -4821,7 +5333,8 @@
       "sha256": "d257c9e8109be0e135dde0eb8dd26681ea0c8c999482742adcbd447da18a2f57",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80109a44）"
     },
     {
       "address": "0x80109a3c",
@@ -4831,7 +5344,8 @@
       "sha256": "b636aec815966fc181cd2473fdaf3d03b383775d0909a3bc26bd5eec1883c360",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80109a44、0x80109a4c）"
     },
     {
       "address": "0x80109a4c",
@@ -4841,7 +5355,8 @@
       "sha256": "b73fa72d069e63bb1131c885f2ea63587d10f403cc98590f8dbb51af0357f970",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80109a4c）"
     },
     {
       "address": "0x80109a50",
@@ -4851,7 +5366,8 @@
       "sha256": "3da324e1422caffa90d8bf9ebf3445ca249ad4a2a3017f7e2593c9100067314b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80109aa2、0x80109aac）"
     },
     {
       "address": "0x80109ab0",
@@ -4861,7 +5377,8 @@
       "sha256": "88dc5282530a81b1dcf8c58ef5cbfd98865632788fc1a20d32dfe4e40cb446e8",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80109ad2）"
     },
     {
       "address": "0x80109aec",
@@ -4869,7 +5386,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x80109aec.c",
       "sha256": "002a7190ccee1c2a28b9c8b03bf608bbd40c9f5b367f4b9a0806054e171eb862",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80109afc",
@@ -4877,7 +5396,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x80109afc.c",
       "sha256": "a03f920b80e8c6c984512e3de1a33efcdcdb2b358c85151d051d0ca8fa4734a0",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80109b0c",
@@ -4885,7 +5406,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x80109b0c.c",
       "sha256": "f1092048751863c00898df358840a880bbc0b44edc51a50ed6862da6781df1ff",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80109b1c",
@@ -4893,7 +5416,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x80109b1c.c",
       "sha256": "63415312a260d9c9486cecfab0cca88df9859f0e6b1a111808f2157008920164",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80109b2c",
@@ -4903,7 +5428,8 @@
       "sha256": "3cb975d8e4dbbc869bc101cc223ba370323380db66f4d43d8653e4534262bdb0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x80109b44）"
     },
     {
       "address": "0x80109b3c",
@@ -4913,7 +5439,8 @@
       "sha256": "849e35eb058c095f0e095407b2509d55030a916d843f05567a488bb6dcb17b65",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80109b44、0x80109b4c）"
     },
     {
       "address": "0x80109b50",
@@ -4922,7 +5449,9 @@
       "relative_path": "functions/0x80109b50.c",
       "sha256": "411b5c1a54df2a1a6f16d4d28daa4458fd11fe0d53a51acfb6dde989d88b9d92",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80109b64",
@@ -4932,7 +5461,8 @@
       "sha256": "f6ad93fb18af850e17d251873264ee4587ecb37c0bcf223ba6bdc3f4cf37d236",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80109c7c、0x80109c88）"
     },
     {
       "address": "0x80109c04",
@@ -4942,7 +5472,8 @@
       "sha256": "aee426d9517272389a9b6f7ccdd536469107015bf02e3ff0b3c11bce93754e46",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x80109c7c、0x80109c88）"
     },
     {
       "address": "0x80109c8c",
@@ -4951,7 +5482,9 @@
       "relative_path": "functions/0x80109c8c.c",
       "sha256": "c00b9b379a3e3d03a6d90e7c2dd964bdde7bace8aa542fe940e8f8f017a4f918",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80109d08",
@@ -4961,7 +5494,8 @@
       "sha256": "88d193bd24272eb327e90352ff2be6fcdd3d90ebba2b23e81ca7f9d89c11426b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80109d42）"
     },
     {
       "address": "0x80109dc8",
@@ -4978,7 +5512,9 @@
       "relative_path": "functions/0x80109df4.c",
       "sha256": "038f85c64d94a470f4ab4040e79c94b876bbe1b45294cfc89357dc53264d3537",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x80109e60",
@@ -4988,7 +5524,8 @@
       "sha256": "35c028c0727a2c187458caacbbd8bf18417250ff766a8cdd4ed2d1da2703071c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80109e7c）"
     },
     {
       "address": "0x80109e80",
@@ -4998,7 +5535,8 @@
       "sha256": "b21c823d9ee6f236ca2942d7e777cea831ff4a2354d5d44e72ef091591beae9b",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80109ee6）"
     },
     {
       "address": "0x80109f50",
@@ -5008,7 +5546,8 @@
       "sha256": "57a79cbd23cf060e4e0daa76c687fce0dc8c145c81b05ed459606be433e60e90",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x80109fd2）"
     },
     {
       "address": "0x8010a020",
@@ -5018,7 +5557,8 @@
       "sha256": "0cf660b849ec763bb8153824d0f467c9b50e625987cd7ca5b9dfbae9f1cbe716",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010a0b2）"
     },
     {
       "address": "0x8010a0ec",
@@ -5027,7 +5567,9 @@
       "relative_path": "functions/0x8010a0ec.c",
       "sha256": "d424e3cd96488f66f8584561ea39f9dd9ffe9b9db67dbbdca2b315284b3a4589",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010a270",
@@ -5036,7 +5578,9 @@
       "relative_path": "functions/0x8010a270.c",
       "sha256": "2ca20b2bcb3f5d82589ce6132b2676b4a02c80e3e5fffc9118eb0b60326ae724",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010a2dc",
@@ -5045,7 +5589,9 @@
       "relative_path": "functions/0x8010a2dc.c",
       "sha256": "69f6477f191f44478f53144883ffd133cf617e6e47bcb2709b9a5b2beda25cee",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010a390",
@@ -5073,7 +5619,8 @@
       "sha256": "dc40104bbcc17149601213d1e6d3cb09717b13f3b642c085d7cf9cd27f9f6b89",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010a6de）"
     },
     {
       "address": "0x8010a7f0",
@@ -5083,7 +5630,8 @@
       "sha256": "7a1ce54bfd3440d194181fe82635355a2a87cf5236e361a59623ffe3b758e4b1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010a942）"
     },
     {
       "address": "0x8010a8e4",
@@ -5093,7 +5641,8 @@
       "sha256": "9a32747d4e116f10be63cd8410709f8d21398bcd4324d86c803bcfd798f7ae68",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010a942）"
     },
     {
       "address": "0x8010a928",
@@ -5103,7 +5652,8 @@
       "sha256": "18fb3f5137ef8e337c9860261a380e99f6e1510c462ba9d4b52dbbbe848abe5c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010a942）"
     },
     {
       "address": "0x8010a9fc",
@@ -5113,7 +5663,8 @@
       "sha256": "9ab632ffe26cdcd995dc8fe82b22bbbea5bd8731649806699a64368b462026aa",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010aab2）"
     },
     {
       "address": "0x8010aab4",
@@ -5122,7 +5673,9 @@
       "relative_path": "functions/0x8010aab4.c",
       "sha256": "5373d777d00b5d01a12d9382140c0c999a5b7e98563732652902a87471e1a784",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010aac0",
@@ -5132,7 +5685,8 @@
       "sha256": "05bfb27368879300da39282c0db1bd273daa13a4e641e1dc6a1884a5055dfdc6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010ab50）"
     },
     {
       "address": "0x8010ab54",
@@ -5141,7 +5695,9 @@
       "relative_path": "functions/0x8010ab54.c",
       "sha256": "4c77fd8504e83c041863b7efc00bfa69b7e0a894460a0af5ad8deac7978dbcec",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010abac",
@@ -5151,7 +5707,8 @@
       "sha256": "12ae4910a9daf49997fa6001decee128635d4449e9fd0454634dc6e7725a16d1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010ac9c）"
     },
     {
       "address": "0x8010aca0",
@@ -5161,7 +5718,8 @@
       "sha256": "1637819d1697cf48f26f429a12ecd450fea631c83936e9718334c584f1626f71",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8010adf6）"
     },
     {
       "address": "0x8010ae04",
@@ -5171,7 +5729,8 @@
       "sha256": "00ec4911ec6d1cfd9d9f99684678f74b4c521d4d33c780c8c0c074ed6fdd58c6",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8010ae16）"
     },
     {
       "address": "0x8010b060",
@@ -5181,7 +5740,8 @@
       "sha256": "0e34db643b40ecd4f275b24dbdb6d184859c67c91ac2946ca7fbd49ce6ec1b2f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8010b0a4）"
     },
     {
       "address": "0x8010b0cc",
@@ -5190,7 +5750,9 @@
       "relative_path": "functions/0x8010b0cc.c",
       "sha256": "b1f2183355c5d9fdc278393d637d6469444039351579ff0aca194dfb760e47af",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010b134",
@@ -5199,7 +5761,9 @@
       "relative_path": "functions/0x8010b134.c",
       "sha256": "affc84a60efb4398ccd1e3fe99bd10f14e6efb4aac893a37f6c170ef3d90db84",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010b15c",
@@ -5208,7 +5772,9 @@
       "relative_path": "functions/0x8010b15c.c",
       "sha256": "7410c823a3141682a3fa4e48bfef514aaa2c9421376ea8838a41978f0781719c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010b184",
@@ -5217,7 +5783,9 @@
       "relative_path": "functions/0x8010b184.c",
       "sha256": "5adcfdb09d1d1914abff2ae2cd074e53327f71c720b12b41fc1181b6936af766",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010b1c8",
@@ -5226,7 +5794,9 @@
       "relative_path": "functions/0x8010b1c8.c",
       "sha256": "ba4021d4ec93a73350217fff3cf0d3d376750066c6552494599d916fbe01ed28",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010b200",
@@ -5235,7 +5805,9 @@
       "relative_path": "functions/0x8010b200.c",
       "sha256": "1556e9a704ef073d697129ac03837e41db5d8f9d56692a1a8d30a98732b7fd13",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010b238",
@@ -5244,7 +5816,9 @@
       "relative_path": "functions/0x8010b238.c",
       "sha256": "73be2189905ffcc5f2313611f7ebba4d37440eeea1b8021314fca4b80e1bd11c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010b260",
@@ -5253,7 +5827,9 @@
       "relative_path": "functions/0x8010b260.c",
       "sha256": "98da1f02b6a47a67dae32fcdf4d6ce52b5551fed19ff16750449d6729d5fc440",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010b298",
@@ -5262,7 +5838,9 @@
       "relative_path": "functions/0x8010b298.c",
       "sha256": "6af4129cd91535bbb986347eb21068f00183c59528c0f2b189ada539c82cbd33",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010b3f0",
@@ -5271,7 +5849,9 @@
       "relative_path": "functions/0x8010b3f0.c",
       "sha256": "5661798d4a88d4dbbd5c78ea11da663ab7bbb6f2fe73614c7b6a4593979b4880",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010b508",
@@ -5279,10 +5859,11 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x8010b508.c",
-      "sha256": "bba854c27fab690a1ea8395454a5d6b560ee631b8114584566667632c8a33adb",
+      "sha256": "41e62087eee29b74c706aeea75c80495a225f5e1a329253fcf82d27367dd6dc0",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x8010b5bc",
@@ -5290,10 +5871,11 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x8010b5bc.c",
-      "sha256": "93e8341bbac28c18914f95f76221a4bc4f35084a2e3816af2ad83974d8908ecd",
+      "sha256": "cf814ae9c6b40feb8ea81e9085697820560a0d7fd26ff13d7f81ca843d8323f2",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x8010b750",
@@ -5303,7 +5885,8 @@
       "sha256": "018dcc9e577c9a5265f5624b46d7d0bce69f9d4296c1bab3904a63a3d8f8e295",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010b852、0x8010b870）"
     },
     {
       "address": "0x8010b874",
@@ -5313,7 +5896,8 @@
       "sha256": "158e6c1da26179fd9618d9cf8e89a163fac8505948bde92577f5e43797bf4b07",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8010b8ce）"
     },
     {
       "address": "0x8010b8e4",
@@ -5322,7 +5906,9 @@
       "relative_path": "functions/0x8010b8e4.c",
       "sha256": "0b1e79f89672950589a2f6a45bdb82bc0143d68d1dd4e4f110de67e9d2db2bd8",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010bb88",
@@ -5332,7 +5918,8 @@
       "sha256": "8539df81bfe5418c04e56558c5df103a4154dcfc5dce4df84ac269f2bbcea580",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010bc06）"
     },
     {
       "address": "0x8010bc98",
@@ -5342,7 +5929,8 @@
       "sha256": "5b1803c1c68fdd4f53336a0645475963b3ef92bfe30700360092af08e1368e20",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8010be7a）"
     },
     {
       "address": "0x8010bf1c",
@@ -5352,7 +5940,8 @@
       "sha256": "44be4bb50275a10a94654efb3e6a9ab2f4d3078ed2382748e2c1ce9089c592e1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010bfac）"
     },
     {
       "address": "0x8010bfb0",
@@ -5361,7 +5950,9 @@
       "relative_path": "functions/0x8010bfb0.c",
       "sha256": "7bbe3244a042b2a4e9cfd7b8d1c0571e79cda118105d978a7f90b12320947b59",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010c0a0",
@@ -5371,7 +5962,8 @@
       "sha256": "40c0c732a3f01e3ce49ba79a16e12a384f1a79bb64b4fbd148ea565c676da191",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8010c0d8）"
     },
     {
       "address": "0x8010c148",
@@ -5380,7 +5972,9 @@
       "relative_path": "functions/0x8010c148.c",
       "sha256": "f97b624a039074c3d69a54df923060c27fe348d29ee1b44a1cd55982fae5d6ef",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010c1c0",
@@ -5390,7 +5984,8 @@
       "sha256": "16cf72d8df13370f150f26f93c9e20bbb69c515b419bc71e1e27a1ce33fab338",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010c224）"
     },
     {
       "address": "0x8010c228",
@@ -5399,7 +5994,9 @@
       "relative_path": "functions/0x8010c228.c",
       "sha256": "1cda602397aaf7abdbf0124c8612a9ec74436ded82b109d64fa28f81f37d4187",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010c2a8",
@@ -5426,7 +6023,9 @@
       "relative_path": "functions/0x8010c2d0.c",
       "sha256": "89dec809500fc971c964e94e92626af117efa7d5b77e6c2b43681dbc0453e67e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010c364",
@@ -5435,7 +6034,9 @@
       "relative_path": "functions/0x8010c364.c",
       "sha256": "b25bc80835ece032da787d190bc496f8081be62d7f4473917a51d0bf4c3262f1",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010c430",
@@ -5453,7 +6054,9 @@
       "relative_path": "functions/0x8010c444.c",
       "sha256": "5013cf6396e11deebd82bcad08e7ff52b0cf0ce8fef67f435ef716a0dfe80b89",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010c4fc",
@@ -5463,7 +6066,8 @@
       "sha256": "25a7d256731329d3106fe8e8695c5aa29394310e10ebf1db78e6f7848b445097",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010c56e、0x8010c5a4）"
     },
     {
       "address": "0x8010c7f4",
@@ -5473,7 +6077,8 @@
       "sha256": "623b65cd3c1f9323e243d559f9627fb89ee06559788b5cbb727168576f49dfcb",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010c864、0x8010c86e）"
     },
     {
       "address": "0x8010c914",
@@ -5483,7 +6088,8 @@
       "sha256": "bf9c16b13e0d60372380cfdf53225978bb9044b013280eaf0cd0bdab20cf98eb",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8010c93a）"
     },
     {
       "address": "0x8010c96c",
@@ -5493,7 +6099,8 @@
       "sha256": "57f7e7583d5137df1a6eae698b0bfead141ea33165b72a3d0ee6a5dfb70e8f1c",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010ca7e、0x8010ca86）"
     },
     {
       "address": "0x8010ca98",
@@ -5501,7 +6108,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x8010ca98.c",
       "sha256": "1b55cb75b5833600ed7569787fd7373707cd6b2bc38ade8ab109841e4eb4a1d2",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010caa8",
@@ -5509,7 +6118,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x8010caa8.c",
       "sha256": "1bf1c7085ea7164e995b34ec90ca0db3f3dc7daee334a70b098129aeced366cf",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010cab8",
@@ -5518,7 +6129,9 @@
       "relative_path": "functions/0x8010cab8.c",
       "sha256": "ddc1afd0ad00518558b3b6919569ec7c30db74d3ef6ae53ecd72bee3614f505d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010cc74",
@@ -5527,7 +6140,9 @@
       "relative_path": "functions/0x8010cc74.c",
       "sha256": "f4df817e75d826ff609df4fa079f9f54f84a65c58b4ce8b77cad071cabc1e12f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010ccb0",
@@ -5535,11 +6150,13 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x8010ccb0.c",
-      "sha256": "041d93c88814af8cd78ed2f7231fff068d56d69062b80c761033536c1735e86d",
+      "sha256": "0a9e7460026f4d9a2a8ff3c89c731cc4f13ba8786652735b644b7f105342c54a",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠（0x8010cd00）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x8010cd4c",
@@ -5566,7 +6183,9 @@
       "relative_path": "functions/0x8010cdac.c",
       "sha256": "fa69dcf5a5672247dea36bf038d66f22bc6cbc08d53aa781013b7bfb45948b04",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010cdec",
@@ -5575,7 +6194,9 @@
       "relative_path": "functions/0x8010cdec.c",
       "sha256": "145bd59b8418bc8ed4940b45f13a276f1cae9ed21ff8b981f73ac707b203ca3e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010ce68",
@@ -5584,7 +6205,9 @@
       "relative_path": "functions/0x8010ce68.c",
       "sha256": "0d6d1823e1ed41fd0363b15d200188b225fab10c9d6762b0d31c8f03c8d0f303",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010ceb8",
@@ -5602,7 +6225,9 @@
       "relative_path": "functions/0x8010cecc.c",
       "sha256": "7c2ede0fd50984a4814733df28e377043f1697a7bed26b75fb14c6170201fc71",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按调用表示，间接跳转按返回表示"
     },
     {
       "address": "0x8010d504",
@@ -5610,11 +6235,13 @@
       "block": "IMEM",
       "old_status": "truncated",
       "relative_path": "functions/0x8010d504.c",
-      "sha256": "455f79fa40d4ca26f18224d7b21a85a2bdfd73cccd7f137fb6befd43decfb95d",
+      "sha256": "30d2c9204fa675ceac69bed52330bb0290e58f790e70397a6ece4c42cccb660b",
       "unconfirmed": true,
       "truncated": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010d6a0、0x8010d6fa）",
+      "reason": "按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对"
     },
     {
       "address": "0x8010d70c",
@@ -5622,7 +6249,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x8010d70c.c",
       "sha256": "dc15bf8451925183778935c5a0073daa9c4237bc1a9fd0271d44f1ff3b0919b6",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010d71c",
@@ -5630,7 +6259,9 @@
       "block": "IMEM",
       "relative_path": "functions/0x8010d71c.c",
       "sha256": "f163c5ba545cd76095e2bc335709ef5627ea6dbad444eab5e212adf1fe460bea",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010d72c",
@@ -5640,7 +6271,8 @@
       "sha256": "57b0e2f45a66a55dcac2e4ad3527acac262618b13af11995879f9654df687b07",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，间接跳转按返回表示（0x8010d7ee）"
     },
     {
       "address": "0x8010d968",
@@ -5650,7 +6282,8 @@
       "sha256": "537cc2142b450a5530a558888f0df0192d753101d4a76d600da2ebd43f2063b0",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010d9f2）"
     },
     {
       "address": "0x8010db10",
@@ -5660,7 +6293,8 @@
       "sha256": "161a74da0e799b1628b7eec12a64c9d251fb84dfe29caa49ee9037b9310d13e3",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x8010dbc6）"
     },
     {
       "address": "0x8010dc08",
@@ -5669,7 +6303,9 @@
       "relative_path": "functions/0x8010dc08.c",
       "sha256": "353b7169979f2ce9ace131e4cf6658f5344ccb63304a6c1cb3792bb2afea7f40",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "间接跳转按返回表示"
     },
     {
       "address": "0x8010dc7c",
@@ -5679,7 +6315,8 @@
       "sha256": "ae645e9b82c9744b2f63cde8e93a232b30d1c589b30e27ecbd9a19423ac338fa",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010dd34、0x8010dd40）"
     }
   ]
 }

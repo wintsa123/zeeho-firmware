@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_alloc_absinfo、printk 的调用。
+// 功能：功能未能确认；输入设备的设置路径（input_set_capability），调用 input_alloc_absinfo、dump_stack。
 // 名称：input_set_capability
 // 地址：0xc05e60a8
 // 组件：Linux

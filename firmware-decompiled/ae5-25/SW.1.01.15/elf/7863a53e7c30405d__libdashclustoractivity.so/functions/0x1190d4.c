@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MenuPicInfo::MenuPicInfo、SecondInit 的调用。
+// 功能：菜单接口 Init 调用 MenuPicInfo::MenuPicInfo。
 // 名称：Init
 // 地址：0x1190d4
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_calc_checkpt_blocks_required、yaffs2_find_refresh_block 的调用。
+// 功能：功能未能确认；YAFFS的检查路径（yaffs_check_gc），调用 yaffs_calc_checkpt_blocks_required、yaffs2_find_refresh_block、yaffs_block_ok_for_gc。
 // 名称：yaffs_check_gc
 // 地址：0xc04f2a38
 // 组件：Linux

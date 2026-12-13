@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_nlink、LZCOUNT 的调用。
+// 功能：功能未能确认；FUSE的变更路径（fuse_change_attributes_common），调用 set_nlink。
 // 名称：fuse_change_attributes_common
 // 地址：0xc04e78d4
 // 组件：Linux

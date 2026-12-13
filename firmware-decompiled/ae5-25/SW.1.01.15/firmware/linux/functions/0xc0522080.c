@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blk_mq_run_hw_queue 的调用。
+// 功能：功能未能确认；块设备的启动路径（blk_mq_start_stopped_hw_queues），调用 blk_mq_run_hw_queue。
 // 名称：blk_mq_start_stopped_hw_queues
 // 地址：0xc0522080
 // 组件：Linux

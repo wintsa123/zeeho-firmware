@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、irq_domain_alloc_descs 的调用。
+// 功能：功能未能确认；中断管理的分配路径（__irq_domain_alloc_irqs），调用 warn_slowpath_fmt、irq_domain_alloc_descs、mutex_lock。
 // 名称：__irq_domain_alloc_irqs
 // 地址：0xc0442020
 // 组件：Linux

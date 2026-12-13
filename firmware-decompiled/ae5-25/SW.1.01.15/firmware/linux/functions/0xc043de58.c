@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down、console_unlock 的调用。
+// 功能：功能未能确认；控制台的停止路径（console_stop），调用 console_unlock。
 // 名称：console_stop
 // 地址：0xc043de58
 // 组件：Linux

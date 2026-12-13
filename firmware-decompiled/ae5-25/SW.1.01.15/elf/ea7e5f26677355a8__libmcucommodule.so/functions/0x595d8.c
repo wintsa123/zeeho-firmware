@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：MCU 通信 FBL_Service_PossitiveResp 中可见提交字节型车辆属性。
 // 名称：FBL_Service_PossitiveResp
 // 地址：0x595d8
 // 组件：libmcucommodule.so

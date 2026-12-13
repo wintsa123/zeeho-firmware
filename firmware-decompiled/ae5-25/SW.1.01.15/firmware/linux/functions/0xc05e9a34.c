@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_release、warn_slowpath_null 的调用。
+// 功能：功能未能确认；设备资源管理的注销路径（devm_rtc_device_unregister），调用 devres_release、warn_slowpath_null。
 // 名称：devm_rtc_device_unregister
 // 地址：0xc05e9a34
 // 组件：Linux

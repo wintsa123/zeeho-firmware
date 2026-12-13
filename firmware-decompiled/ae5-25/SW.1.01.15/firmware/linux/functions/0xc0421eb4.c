@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、__request_region 的调用。
+// 功能：功能未能确认；设备资源管理的申请路径（__devm_request_region），调用 devres_alloc_node、__request_region、devres_free。
 // 名称：__devm_request_region
 // 地址：0xc0421eb4
 // 组件：Linux

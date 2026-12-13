@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Upgrade upgradeProcess 中可见显示控件。
 // 名称：upgradeProcess
 // 地址：0x160aec
 // 组件：libdashclustoractivity.so

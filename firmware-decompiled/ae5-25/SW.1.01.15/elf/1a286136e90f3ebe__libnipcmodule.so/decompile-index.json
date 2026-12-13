@@ -9,7 +9,7 @@
     "external": 112,
     "entries": 518,
     "functions": 406,
-    "unconfirmed": 112,
+    "unconfirmed": 87,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -2164,8 +2164,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct",
       "relative_path": "functions/0x1836e.c",
-      "sha256": "15f2bce17e1079593c83287676a96cc0fd15b749208c8583eb3c4bd03574810b",
-      "unconfirmed": true,
+      "sha256": "e9cd4701b82863ac1ce33c2c00ab0ccb5197ec5d774fcf6ddb0af6a3c57cf342",
       "status": "written"
     },
     {
@@ -2259,8 +2258,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete",
       "relative_path": "functions/0x184ee.c",
-      "sha256": "888dfa1ac0dcfd9c3b4ee7ffcb31de932366fd3ade0ba66f7a6e91cc72c8963c",
-      "unconfirmed": true,
+      "sha256": "27c7892d6218f451db618eb59e8ae9d96868ff02eae5553387a14006343b3969",
       "status": "written"
     },
     {
@@ -2332,9 +2330,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<Api_VeData,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x18560.c",
-      "sha256": "26d1e85f92d034447ae8910fd3b78ce8a5cf660ccc2577cad3851026034cf73f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "746d0ea1bb36fc6b50c00a2218864b1e43ea56af43c28b842a42d41ee5868302",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018568）"
     },
     {
       "address": "0x1856c",
@@ -2343,9 +2342,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<IpcModule,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x1856c.c",
-      "sha256": "4d25ae8ddaf87c86a1212a2576e84115c38037bd70f43ba1b6235593cd3831f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c8ccc11abfc7318e573e82d0e6f1a39450b355cf4f1be31596741efcb834ac1f",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00018574）"
     },
     {
       "address": "0x18578",
@@ -2354,8 +2354,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Delete",
       "relative_path": "functions/0x18578.c",
-      "sha256": "8cd84bf36152334d68ea76a49524371c1d850a4f1ea2ba2718c4bd6b4887beff",
-      "unconfirmed": true,
+      "sha256": "4ee9907c475dbd8f9913699db3e908fa6e784e8d7fd14b0d4d2a894c4b6a3363",
       "status": "written"
     },
     {
@@ -2425,8 +2424,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Destruct",
       "relative_path": "functions/0x185da.c",
-      "sha256": "88bde65432248246700dbcf501a55ec35d1803bdf4f0d9dc885aec3c32aacb35",
-      "unconfirmed": true,
+      "sha256": "d3b9609ff0df0829943e5ab218e6d10b7e05e2ed06a48eb6502b0b2261f46476",
       "status": "written"
     },
     {
@@ -2456,8 +2454,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create",
       "relative_path": "functions/0x18608.c",
-      "sha256": "4435a3e62453ead801095732e335bfa5ba464f9f2e15ffd26fedda31c10e839f",
-      "unconfirmed": true,
+      "sha256": "69749cb1438b4ebc253833591bf780939535c6f8da0c0704795e491db885b2d3",
       "status": "written"
     },
     {
@@ -2497,8 +2494,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x186be.c",
-      "sha256": "835a67d93d96a95d4de84ffc19609bac07212e8ed20003749bd835e7e8ed5764",
-      "unconfirmed": true,
+      "sha256": "37bb8c29033d7867a163b49d7e38e7a22c3f5bd0e397d63b9b3e8c1779e1f5c3",
       "status": "written"
     },
     {
@@ -2552,8 +2548,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x18748.c",
-      "sha256": "f117000dfafde56326000f8da4d719b22dd9b67368846995197705420dee6cab",
-      "unconfirmed": true,
+      "sha256": "9ec235f4c95794b44e3ca28b19e6a663abc21d33f2e0711788f316c3fbfc8035",
       "status": "written"
     },
     {
@@ -2604,8 +2599,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Destruct",
       "relative_path": "functions/0x18778.c",
-      "sha256": "0f33eb80821fc09f9ddb91aff9116c30664909063093789c2b5dfb68682f35cc",
-      "unconfirmed": true,
+      "sha256": "8601d96325e10bc6bdadc334229f7db71d9c2a121777e7231a44264c154e8937",
       "status": "written"
     },
     {
@@ -2615,8 +2609,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Delete",
       "relative_path": "functions/0x1877c.c",
-      "sha256": "d73ea29c39aa491f554598627d70bf96625bb01fd2f9ebc77248cd9410911058",
-      "unconfirmed": true,
+      "sha256": "38bde396af76668fe415723a9e6cd236dfc84a469383bfae0ffb13000fd0c265",
       "status": "written"
     },
     {
@@ -2646,8 +2639,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x187e4.c",
-      "sha256": "ecb41b078c02f465b33c5e42fc0f7f8c686aacd3efae3a3d07aad39fb677dfc0",
-      "unconfirmed": true,
+      "sha256": "b93360fac1609833541a965efda2625dae5892712ef3875ff86c39bba66be8c4",
       "status": "written"
     },
     {
@@ -2667,8 +2659,7 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::getProperty",
       "relative_path": "functions/0x1881c.c",
-      "sha256": "8b3e825d5e643318a73ff9b71e993e382325d2ae6f0276b794a96f952b4c9e0c",
-      "unconfirmed": true,
+      "sha256": "c5cf59ed697e01579f8c3f16685657dcc5130513aeaa5c16569a0e9baa623e92",
       "status": "written"
     },
     {
@@ -2678,8 +2669,7 @@
       "mode": "Thumb",
       "qualified_name": "IpcModulePlugin::getProperty",
       "relative_path": "functions/0x18832.c",
-      "sha256": "5feb65891b659e20c385775a0e96de0da00f51bfeb143e19edd9233ea167c314",
-      "unconfirmed": true,
+      "sha256": "6596101e7e87b6ba6af6da1d907e270efe18e907d826d55e765ba9f033cff65a",
       "status": "written"
     },
     {
@@ -2689,8 +2679,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x18848.c",
-      "sha256": "2d98edcb35cb55bf7f9719c0ee4fbf13508a4b082051dcc55bfbd7737eaaa4b2",
-      "unconfirmed": true,
+      "sha256": "47d4303c9910b0f1bccd07df12ddf89ad3748ddac71b27a1931b32d009df7cd2",
       "status": "written"
     },
     {
@@ -2711,8 +2700,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x1887c.c",
-      "sha256": "2b806c94a105eb4c4cc54cc938948457422bbb3a57f6b351d3d88a037bf34085",
-      "unconfirmed": true,
+      "sha256": "767dd4552c37b0fd8d08fb0df79e9727abc97894d0687207b1795817bd6ad4bc",
       "status": "written"
     },
     {
@@ -2722,8 +2710,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x18896.c",
-      "sha256": "28ea968808a8c87ce4ee43b090054ef4b4d64acbca2c4b56ccde79bff19c4ee4",
-      "unconfirmed": true,
+      "sha256": "6bcd054b90a4e9596331519eee9fb0e5c72ee4c039201e5c9edbb002ad82ec06",
       "status": "written"
     },
     {
@@ -2774,8 +2761,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id",
       "relative_path": "functions/0x18950.c",
-      "sha256": "f8760e4ef0d2c47d9b7fae247d360d1ea4326296926e0814cc518004eab95424",
-      "unconfirmed": true,
+      "sha256": "f6724f46dc4e9b72384dc01afdffee93a08e1123fc8f9ab41c8b43eade5d6f28",
       "status": "written"
     },
     {
@@ -2908,8 +2894,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Construct",
       "relative_path": "functions/0x18c7a.c",
-      "sha256": "cd81ddad7542eff9ea49432161091d8f10dec5b42b01bfd69901767ab519f01c",
-      "unconfirmed": true,
+      "sha256": "abbef432a88087b05c2a2e86a9ea24d82cdb9b5b922db39efbbd03bf49892bd4",
       "status": "written"
     },
     {
@@ -2919,8 +2904,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Create",
       "relative_path": "functions/0x18c90.c",
-      "sha256": "bd084c7583597b7e7b356294824d178921c59254417f5e7f1cef7f044a8e0a42",
-      "unconfirmed": true,
+      "sha256": "ea73f6725e542bdce2a6ac19b589181dbcafe814f92d564b202200966a22217a",
       "status": "written"
     },
     {
@@ -2991,8 +2975,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18e54.c",
-      "sha256": "272d9052882783dda5f06130cec50ec6c58a20e35bb3b032c5322a36c9a959c0",
-      "unconfirmed": true,
+      "sha256": "8fa52781db768cc62c1f40cdc0099b761d0b4856d4569972ad7c2ee05eb63c18",
       "status": "written"
     },
     {
@@ -3032,8 +3015,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19024.c",
-      "sha256": "b7313e488dd24d333fc2089a615bd87e26c57c453440d81b474606904e310da4",
-      "unconfirmed": true,
+      "sha256": "9dc1d742556b6ab2382f2bb02a9852503be7de39c6fab8669e86cbb1f3f58336",
       "status": "written"
     },
     {
@@ -3115,8 +3097,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Construct",
       "relative_path": "functions/0x19378.c",
-      "sha256": "0e7098b2e466f33c8595b13600efd5924d575dfcfb3f48820530de1b0a9d0ebb",
-      "unconfirmed": true,
+      "sha256": "66ddc0acecaaa22c06f1b7d9820cf3c4d8fb2c8ef84076756e691afaf90c8c49",
       "status": "written"
     },
     {
@@ -3126,8 +3107,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Create",
       "relative_path": "functions/0x1938e.c",
-      "sha256": "7a1f6ff69d8231d64e3a61116e9195b04adf29ba59f66a5daa6c1ecf6b1b4383",
-      "unconfirmed": true,
+      "sha256": "7ea1f533352f74b4018b9578a5800d4c4cdaca307e917b72e65c2e2c6a3604ad",
       "status": "written"
     },
     {
@@ -3178,7 +3158,7 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_getMCUComModule_init",
       "relative_path": "functions/0x19868.c",
-      "sha256": "5e1c69a246288fdcdc9009249f1b551046dde4d46c613c0791cc3ecb7484a67c",
+      "sha256": "fca7d42afdeee8738c443b29f9869ef27e26ac5a6c327309860ddbf2d4d12d2e",
       "unconfirmed": true,
       "status": "written"
     },
@@ -3189,8 +3169,7 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_init",
       "relative_path": "functions/0x19e20.c",
-      "sha256": "670da0a64712945317c86d1362ebef92ebeebad6146e2f7bc6e0e6dc14c8b921",
-      "unconfirmed": true,
+      "sha256": "ad6b9acb2a28bbc91b508a31285eab5d085ceeac57790cd578ab91954f7aa1d6",
       "status": "written"
     },
     {
@@ -4033,7 +4012,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20994.c",
-      "sha256": "527d4fcc73554d3c4c4d2c69644e0e5f82b4b90dc299bf260a12fc5b661caca6",
+      "sha256": "dae8df92686c0da276705d35d950b21b18c6c46e9c6218087abd6dd3f737232d",
       "status": "written"
     },
     {

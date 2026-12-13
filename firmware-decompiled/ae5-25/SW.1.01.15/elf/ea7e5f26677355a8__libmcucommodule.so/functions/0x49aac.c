@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：处理保养信息，关联信号 MCUCOM_SIGNAL_MAINTANCE_MILAGE、MCUCOM_SIGNAL_MAINTANCE_DAY、MCUCOM_SIGNAL_MAINTANCE_EXPIRE 等。
 // 名称：mcucom_rx_maintance_info
 // 地址：0x49aac
 // 组件：libmcucommodule.so

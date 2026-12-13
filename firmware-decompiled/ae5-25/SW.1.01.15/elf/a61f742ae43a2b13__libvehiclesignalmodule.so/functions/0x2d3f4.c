@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、QString::toUpper 的调用。
+// 功能：将唤醒源枚举转换成 WAKE_SRC 名称，包含 ACC 和电源键等来源。
 // 名称：getWakeupSourceName[abi:cxx11]
 // 地址：0x2d3f4
 // 组件：libvehiclesignalmodule.so

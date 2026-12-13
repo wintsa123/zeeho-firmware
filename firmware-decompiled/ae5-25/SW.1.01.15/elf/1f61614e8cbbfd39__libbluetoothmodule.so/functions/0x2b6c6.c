@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：功能未能确认；蓝牙模块接口 btSetScanModeNone 通过 LAB_00029f90 间接转交，实际处理方法待核。
 // 名称：btSetScanModeNone
 // 地址：0x2b6c6
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：为 Qt 元类型实例创建存储并初始化。
 // 名称：Create
 // 地址：0xf7466
 // 组件：libdashclustoractivity.so

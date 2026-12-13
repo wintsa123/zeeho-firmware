@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_read_metadata 的调用。
+// 功能：功能未能确认；SquashFS的查找路径（squashfs_frag_lookup），调用 squashfs_read_metadata。
 // 名称：squashfs_frag_lookup
 // 地址：0xc04d37fc
 // 组件：Linux

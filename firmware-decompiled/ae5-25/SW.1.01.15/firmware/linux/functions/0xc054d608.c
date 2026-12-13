@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：功能未能确认；时钟框架的启用路径（clk_enable_lock），调用 warn_slowpath_null。
 // 名称：clk_enable_lock
 // 地址：0xc054d608
 // 组件：Linux

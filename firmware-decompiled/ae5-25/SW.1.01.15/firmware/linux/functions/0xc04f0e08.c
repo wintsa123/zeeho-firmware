@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、vmalloc 的调用。
+// 功能：功能未能确认；YAFFS的初始化路径（yaffs_init_blocks），调用 __kmalloc、yaffs_deinit_blocks、__memzero。
 // 名称：yaffs_init_blocks
 // 地址：0xc04f0e08
 // 组件：Linux

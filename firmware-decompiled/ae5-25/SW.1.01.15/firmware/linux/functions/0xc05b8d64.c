@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_destroy_configuration、usb_release_bos_descriptor 的调用。
+// 功能：功能未能确认；USB 设备的释放路径（usb_release_dev），调用 usb_destroy_configuration、usb_release_bos_descriptor、usb_put_hcd。
 // 名称：usb_release_dev
 // 地址：0xc05b8d64
 // 组件：Linux

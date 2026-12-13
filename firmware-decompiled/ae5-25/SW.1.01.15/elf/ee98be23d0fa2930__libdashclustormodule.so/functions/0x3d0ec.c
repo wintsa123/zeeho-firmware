@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；低功耗蓝牙 adapterFrontWheelDevice 中可见启动定时器，间接调用目标待核。
 // 名称：adapterFrontWheelDevice
 // 地址：0x3d0ec
 // 组件：libdashclustormodule.so

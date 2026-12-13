@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__init_rwsem 的调用。
+// 功能：功能未能确认；FUSE的初始化路径（fuse_conn_init），调用 __memzero、__init_rwsem、__init_waitqueue_head。
 // 名称：fuse_conn_init
 // 地址：0xc04e6ddc
 // 组件：Linux

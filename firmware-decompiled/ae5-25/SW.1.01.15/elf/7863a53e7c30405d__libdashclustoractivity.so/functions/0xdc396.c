@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::update 的调用。
+// 功能：功能未能确认；PassNumberSeclect UpdateState 中可见请求重绘。
 // 名称：UpdateState
 // 地址：0xdc396
 // 组件：libdashclustoractivity.so

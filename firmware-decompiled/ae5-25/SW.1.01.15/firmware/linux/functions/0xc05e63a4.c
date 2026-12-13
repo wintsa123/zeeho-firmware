@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var、input_print_bitmap 的调用。
+// 功能：功能未能确认；输入设备的添加路径（input_add_uevent_bm_var），调用 add_uevent_var、input_print_bitmap。
 // 名称：input_add_uevent_bm_var
 // 地址：0xc05e63a4
 // 组件：Linux

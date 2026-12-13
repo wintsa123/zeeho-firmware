@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、usb_function_deactivate 的调用。
+// 功能：功能未能确认；USB 设备的添加路径（usb_add_function），调用 usb_function_deactivate。
 // 名称：usb_add_function
 // 地址：0xc05ceef8
 // 组件：Linux

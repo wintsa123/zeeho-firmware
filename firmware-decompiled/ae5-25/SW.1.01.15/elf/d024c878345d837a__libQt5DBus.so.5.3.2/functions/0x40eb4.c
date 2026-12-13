@@ -1,4 +1,4 @@
-// 功能：调用 QDBusConnectionInterface::serviceOwnerChanged 处理状态变化。
+// 功能：由 QDBusConnectionInterface::qt_metacall（0x411e0）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_00040eb4
 // 地址：0x40eb4
 // 组件：libQt5DBus.so.5.3.2
@@ -100,30 +100,38 @@ LAB_000410cc:
     return;
   }
   switch(param_3) {
+  // 从参数表取值并调用 serviceRegistered。
   case 0:
     QDBusConnectionInterface::serviceRegistered(param_1,(QString *)param_4[1]);
     break;
+  // 从参数表取值并调用 serviceUnregistered。
   case 1:
     QDBusConnectionInterface::serviceUnregistered(param_1,(QString *)param_4[1]);
     break;
+  // 从参数表取出多项参数传给 serviceOwnerChanged。
   case 2:
     QDBusConnectionInterface::serviceOwnerChanged
               (param_1,(QString *)param_4[1],(QString *)param_4[2],(QString *)param_4[3]);
     break;
+  // 从参数表取出多项参数传给 callWithCallbackFailed。
   case 3:
     QDBusConnectionInterface::callWithCallbackFailed
               (param_1,(QDBusError *)param_4[1],(QDBusMessage *)param_4[2]);
     break;
+  // 从参数表取值并调用 NameAcquired。
   case 4:
     QDBusConnectionInterface::NameAcquired(param_1,(QString *)param_4[1]);
     break;
+  // 从参数表取值并调用 NameLost。
   case 5:
     QDBusConnectionInterface::NameLost(param_1,(QString *)param_4[1]);
     break;
+  // 从参数表取出多项参数传给 NameOwnerChanged。
   case 6:
     QDBusConnectionInterface::NameOwnerChanged
               (param_1,(QString *)param_4[1],(QString *)param_4[2],(QString *)param_4[3]);
     break;
+  // 分派至 registeredServiceNames。
   case 7:
     QDBusConnectionInterface::registeredServiceNames();
     if (*param_4 != 0) {
@@ -131,9 +139,11 @@ LAB_000410cc:
     }
     FUN_00022f88(&local_1c);
     goto LAB_00040f40;
+  // 分派至 isServiceRegistered。
   case 8:
     QDBusConnectionInterface::isServiceRegistered(aQStack_2c);
     goto LAB_00040f54;
+  // 分派至 serviceOwner。
   case 9:
     QDBusConnectionInterface::serviceOwner(aQStack_2c);
     pQVar5 = (QDBusError *)*param_4;
@@ -143,6 +153,7 @@ LAB_000410cc:
     }
     FUN_00022f08((QString *)&local_1c);
     goto LAB_00040f40;
+  // 分派至 unregisterService。
   case 10:
     QDBusConnectionInterface::unregisterService(aQStack_2c);
 LAB_00040f54:
@@ -152,10 +163,12 @@ LAB_00040f54:
       pQVar5[0x10] = local_1c._0_1_;
     }
     goto LAB_00040f40;
+  // 转入共享处理分支 LAB_00040fac。
   case 0xb:
     puVar1 = (undefined4 *)param_4[2];
     uVar8 = *(undefined4 *)param_4[3];
     goto LAB_00040fac;
+  // 从参数表取出多项参数传给 registerService。
   case 0xc:
     puVar1 = (undefined4 *)param_4[2];
     uVar8 = 0;
@@ -164,13 +177,16 @@ LAB_00040fac:
 LAB_00040fb0:
     QDBusConnectionInterface::registerService(aQStack_2c,param_1,param_4[1],uVar2,uVar8);
     goto LAB_00040fba;
+  // 转入共享处理分支 LAB_00040fb0。
   case 0xd:
     uVar2 = 0;
     uVar8 = 0;
     goto LAB_00040fb0;
+  // 分派至 servicePid。
   case 0xe:
     QDBusConnectionInterface::servicePid(aQStack_2c);
     goto LAB_00040fba;
+  // 分派至 serviceUid。
   case 0xf:
     QDBusConnectionInterface::serviceUid(aQStack_2c);
 LAB_00040fba:
@@ -180,6 +196,7 @@ LAB_00040fba:
       *(undefined4 *)(pQVar5 + 0x10) = local_1c;
     }
     goto LAB_00040f40;
+  // 分派至 startService。
   case 0x10:
     QDBusConnectionInterface::startService(aQStack_2c);
     if ((QDBusError *)*param_4 != (QDBusError *)0x0) {

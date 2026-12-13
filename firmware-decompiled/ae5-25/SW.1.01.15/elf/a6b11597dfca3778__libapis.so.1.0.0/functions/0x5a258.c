@@ -1,4 +1,4 @@
-// 功能：调用 QMetaObject::activate 分发 Qt 信号。
+// 功能：由 DisplayControl::qt_metacall（0x5a450）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_0005a258
 // 地址：0x5a258
 // 组件：libapis.so.1.0.0
@@ -12,40 +12,52 @@ void FUN_0005a258(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 分派至 fullScreenChanged。
     case 0:
       DisplayControl::fullScreenChanged(SUB41(param_1,0));
       return;
+    // 从参数表取值并调用 videoBrightnessChanged。
     case 1:
       DisplayControl::videoBrightnessChanged((DisplayControl *)param_1,*(int *)param_4[1]);
       return;
+    // 从参数表取值并调用 videoContrastChanged。
     case 2:
       DisplayControl::videoContrastChanged((DisplayControl *)param_1,*(int *)param_4[1]);
       return;
+    // 从参数表取值并调用 videoHueChanged。
     case 3:
       DisplayControl::videoHueChanged((DisplayControl *)param_1,*(int *)param_4[1]);
       return;
+    // 从参数表取值并调用 videoSaturationChanged。
     case 4:
       DisplayControl::videoSaturationChanged((DisplayControl *)param_1,*(int *)param_4[1]);
       return;
+    // 从参数表取值并调用 panelBrightnessChanged。
     case 5:
       DisplayControl::panelBrightnessChanged((DisplayControl *)param_1,*(int *)param_4[1]);
       return;
+    // 从参数表取值并调用 panelContrastChanged。
     case 6:
       DisplayControl::panelContrastChanged((DisplayControl *)param_1,*(int *)param_4[1]);
       return;
+    // 从参数表取值并调用 panelHueChanged。
     case 7:
       DisplayControl::panelHueChanged((DisplayControl *)param_1,*(int *)param_4[1]);
       return;
+    // 从参数表取值并调用 panelSaturationChanged。
     case 8:
       DisplayControl::panelSaturationChanged(*(double *)param_4[1]);
       return;
+    // 通过 Qt 元对象激活信号。
     case 9:
       QMetaObject::activate(param_1,(QMetaObject *)&DisplayControl::staticMetaObject,9,(void **)0x0)
       ;
       return;
+    // 从参数表取值并调用 mainDispModeChanged。
     case 10:
       DisplayControl::mainDispModeChanged((DisplayControl *)param_1,*(undefined4 *)param_4[1]);
       return;
+    // 从参数表取值并调用 secondDispModeChanged。
     case 0xb:
       DisplayControl::secondDispModeChanged((DisplayControl *)param_1,*(undefined4 *)param_4[1]);
       return;

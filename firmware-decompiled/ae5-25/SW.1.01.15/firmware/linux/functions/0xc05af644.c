@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfn_valid、mmiocpy 的调用。
+// 功能：功能未能确认；NAND的读取路径（nand_do_read_ops），调用 pfn_valid、nand_transfer_oob、nand_wait_ready。
 // 名称：nand_do_read_ops
 // 地址：0xc05af644
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_dequeue_request、blk_start_request_part_0 的调用。
+// 功能：功能未能确认；块设备的启动路径（blk_start_request），调用 blk_dequeue_request、blk_start_request_part_0、blk_add_timer。
 // 名称：blk_start_request
 // 地址：0xc051bfd8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；无线设备 slot_testConnect 中可见停止定时器。
 // 名称：slot_testConnect
 // 地址：0x156238
 // 组件：libdashclustoractivity.so

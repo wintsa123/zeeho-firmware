@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QParallelAnimationGroup::QParallelAnimationGroup、QAbstractAnimation::setCurrentTime 的调用。
+// 功能：平台主题 AnimationObj_Creat 中可见显示图形项。
 // 名称：AnimationObj_Creat
 // 地址：0xcd59c
 // 组件：libdashclustoractivity.so

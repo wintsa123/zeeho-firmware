@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、usb_control_msg 的调用。
+// 功能：功能未能确认；USB 设备的获取路径（usb_get_descriptor），调用 __memzero、usb_control_msg。
 // 名称：usb_get_descriptor
 // 地址：0xc05c2304
 // 组件：Linux

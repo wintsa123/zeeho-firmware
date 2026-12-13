@@ -1,4 +1,4 @@
-// 功能：VehicleSignalModule：更新 IntVehiclePropValue。
+// 功能：按整型车辆属性编号分派，将保养里程、分段行程、油耗、电压、唤醒源等转换为持久化属性。
 // 名称：updateIntVehiclePropValue
 // 地址：0x2db8c
 // 组件：libvehiclesignalmodule.so
@@ -40,6 +40,7 @@ VehicleSignalModule::updateIntVehiclePropValue
           return;
         }
         switch(param_1) {
+        // 将保养里程转换为持久化属性值。
         case 0x21400002:
           local_b0 = (char *)0x1;
           local_ac = 0x22d;
@@ -57,6 +58,7 @@ VehicleSignalModule::updateIntVehiclePropValue
           sprintf(__s,"%d",param_3);
           pcVar1 = "persist.vehicle.MaintainOdo";
           break;
+        // 将行程一里程转换为持久化属性值。
         case 0x21400003:
           local_b0 = (char *)0x1;
           local_ac = 0x27b;
@@ -74,6 +76,7 @@ VehicleSignalModule::updateIntVehiclePropValue
           sprintf(__s,"%d",param_3);
           pcVar1 = "persist.Meter.Trip1";
           break;
+        // 将行程二里程转换为持久化属性值。
         case 0x21400004:
           local_b0 = (char *)0x1;
           local_ac = 0x29f;
@@ -93,6 +96,7 @@ VehicleSignalModule::updateIntVehiclePropValue
           break;
         default:
           goto switchD_0002dc1a_caseD_21400005;
+        // 将平均油耗转换为持久化属性值。
         case 0x21400006:
           local_b0 = (char *)0x1;
           local_ac = 0x236;
@@ -110,6 +114,7 @@ VehicleSignalModule::updateIntVehiclePropValue
           sprintf(__s,"%d",param_3);
           pcVar1 = "persist.vehicle.AverageFuel";
           break;
+        // 将瞬时油耗转换为持久化属性值。
         case 0x21400009:
           local_b0 = (char *)0x1;
           local_ac = 0x23f;
@@ -178,6 +183,7 @@ VehicleSignalModule::updateIntVehiclePropValue
     }
     else {
       switch(param_1) {
+      // 将行程一平均油耗转换为持久化属性值。
       case 0x21407059:
         local_b0 = (char *)0x1;
         local_ac = 0x28d;
@@ -197,6 +203,7 @@ VehicleSignalModule::updateIntVehiclePropValue
         break;
       default:
         goto switchD_0002dc1a_caseD_21400005;
+      // 将行程二平均油耗转换为持久化属性值。
       case 0x21407060:
         local_b0 = (char *)0x1;
         local_ac = 0x2b1;
@@ -214,6 +221,7 @@ VehicleSignalModule::updateIntVehiclePropValue
         sprintf(__s,"%d",param_3);
         pcVar1 = "persist.AverageFuel.Trip2";
         break;
+      // 将行程一平均速度转换为持久化属性值。
       case 0x21407061:
         local_b0 = (char *)0x1;
         local_ac = 0x284;
@@ -231,6 +239,7 @@ VehicleSignalModule::updateIntVehiclePropValue
         sprintf(__s,"%d",param_3);
         pcVar1 = "persist.AverageSpeed.Trip1";
         break;
+      // 将行程二平均速度转换为持久化属性值。
       case 0x21407062:
         local_b0 = (char *)0x1;
         local_ac = 0x2a8;
@@ -248,6 +257,7 @@ VehicleSignalModule::updateIntVehiclePropValue
         sprintf(__s,"%d",param_3);
         pcVar1 = "persist.AverageSpeed.Trip2";
         break;
+      // 将行程一驾驶时间转换为持久化属性值。
       case 0x21407063:
         local_b0 = (char *)0x1;
         local_ac = 0x296;
@@ -265,6 +275,7 @@ VehicleSignalModule::updateIntVehiclePropValue
         sprintf(__s,"%d",param_3);
         pcVar1 = "persist.TotalDrivingTime.Trip1";
         break;
+      // 将行程二驾驶时间转换为持久化属性值。
       case 0x21407064:
         local_b0 = (char *)0x1;
         local_ac = 0x2ba;

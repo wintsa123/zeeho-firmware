@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_alloc_queue_node、blk_mq_init_allocated_queue 的调用。
+// 功能：功能未能确认；块设备的初始化路径（blk_mq_init_queue），调用 blk_alloc_queue_node、blk_mq_init_allocated_queue、blk_cleanup_queue。
 // 名称：blk_mq_init_queue
 // 地址：0xc0521e58
 // 组件：Linux

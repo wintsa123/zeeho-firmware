@@ -1900,7 +1900,9 @@
       "relative_path": "functions/0x20d74.c",
       "sha256": "eec8b633c74c758a69f96e0e54d52a647ae6f9c24cc70b4633131c74b0fa69db",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00020d82）"
     },
     {
       "address": "0x20d84",
@@ -1921,7 +1923,9 @@
       "relative_path": "functions/0x20d8c.c",
       "sha256": "d703532d651b18409d84457df9b6afa8f1e32e662d1cbc3bd2bae0e5f7b28ddd",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00020d9a）"
     },
     {
       "address": "0x20d9c",
@@ -1942,7 +1946,9 @@
       "relative_path": "functions/0x20da4.c",
       "sha256": "e887a6eadfffdfd20f2bae9d42ccaabb7c1ff9230ddc7941b5fff92cfa689247",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00020db2）"
     },
     {
       "address": "0x20db4",
@@ -1963,7 +1969,9 @@
       "relative_path": "functions/0x20dbc.c",
       "sha256": "1d87757ad4f8e5bccb8e82f04eabdc5b7091ca6e6f5a7ee7727c439b3346d170",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00020dca）"
     },
     {
       "address": "0x20dcc",
@@ -1984,7 +1992,9 @@
       "relative_path": "functions/0x20dd4.c",
       "sha256": "e95a58aad7ea6a96551b3278992a83e1ceed35878f46a00d9ef98b2cd55be179",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00020de2）"
     },
     {
       "address": "0x20de4",
@@ -2199,7 +2209,9 @@
       "qualified_name": "std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release",
       "relative_path": "functions/0x21618.c",
       "sha256": "530c6c5ed78170e164c38d81a566a84d46ed9e31caeabc4cff19de01e131e52d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00021674）"
     },
     {
       "address": "0x21690",
@@ -2279,7 +2291,9 @@
       "qualified_name": "resourcemanager::ResourceManagerReceiver::disconnected",
       "relative_path": "functions/0x217d6.c",
       "sha256": "c5a0c1dc8c956d71bc634089933f9fde4f9a2ca59e0e1963d7773e3219f613db",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000217dc）"
     },
     {
       "address": "0x217de",
@@ -2329,7 +2343,9 @@
       "qualified_name": "std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x217e6.c",
       "sha256": "8bac491e7d09f5f85da0996946d6b3a827acf574b3fe59b87e1d42574a954e34",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000217ee）"
     },
     {
       "address": "0x217f2",
@@ -2349,7 +2365,9 @@
       "qualified_name": "std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x217f6.c",
       "sha256": "2e99c30453562654937197c0de2b1b64638117ad0101b2a4e1dbbe5a295deb08",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000217fe）"
     },
     {
       "address": "0x21802",
@@ -2369,7 +2387,9 @@
       "qualified_name": "std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x21806.c",
       "sha256": "d874bfe98a35d50046781ab71e1aab899f269ab7e3e92adacec1d4acb79113be",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002180e）"
     },
     {
       "address": "0x21812",

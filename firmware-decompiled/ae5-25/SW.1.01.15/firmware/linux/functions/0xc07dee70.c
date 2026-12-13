@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sys_unlink、sys_mknod 的调用。
+// 功能：创建根设备节点并调用 mount_block_root 挂载块设备根文件系统。
 // 名称：mount_root
 // 地址：0xc07dee70
 // 组件：Linux

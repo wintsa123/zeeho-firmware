@@ -1,4 +1,4 @@
-// 功能：调用 QMetaObject::activate 分发 Qt 信号。
+// 功能：由 KeyDelegate::qt_metacall（0x17e308）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_0017e19c
 // 地址：0x17e19c
 // 组件：libdashclustoractivity.so
@@ -21,6 +21,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 通过 Qt 元对象激活信号。
     case 0:
       pcStack_14 = *(char **)param_4[1];
       ppcStack_c = &pcStack_14;
@@ -28,6 +29,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       pcStack_18 = KeyDelegate::staticMetaObject;
       QMetaObject::activate(param_1,(QMetaObject *)KeyDelegate::staticMetaObject,0,&pvStack_10);
       return;
+    // 通过 Qt 元对象激活信号。
     case 1:
       pcStack_14 = *(char **)param_4[1];
       ppcStack_c = &pcStack_14;
@@ -35,12 +37,15 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       pcStack_18 = KeyDelegate::staticMetaObject;
       QMetaObject::activate(param_1,(QMetaObject *)KeyDelegate::staticMetaObject,1,&pvStack_10);
       return;
+    // 分发信号 signal_3sClick。
     case 2:
       KeyDelegate::signal_3sClick((KeyDelegate *)param_1,*(undefined4 *)param_4[1]);
       return;
+    // 分发信号 signal_10sClick。
     case 3:
       KeyDelegate::signal_10sClick((KeyDelegate *)param_1,*(undefined4 *)param_4[1]);
       return;
+    // 调用槽 slot_timeout_keyUpLong。
     case 4:
       uStack_24 = 1;
       uStack_20 = 0x66;
@@ -57,6 +62,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QTimer::stop();
       KeyDelegate::signal_3sClick((KeyDelegate *)param_1,0);
       return;
+    // 调用槽 slot_timeout_keyDoLong。
     case 5:
       uStack_24 = 1;
       uStack_20 = 0x6c;
@@ -73,6 +79,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QTimer::stop();
       KeyDelegate::signal_3sClick((KeyDelegate *)param_1,1);
       return;
+    // 调用槽 slot_timeout_keyEnLong。
     case 6:
       uStack_24 = 1;
       uStack_20 = 0x73;
@@ -89,6 +96,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QTimer::stop();
       KeyDelegate::signal_3sClick((KeyDelegate *)param_1,3);
       return;
+    // 调用槽 slot_timeout_keyReLong。
     case 7:
       uStack_24 = 1;
       uStack_20 = 0x79;
@@ -105,6 +113,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QTimer::stop();
       KeyDelegate::signal_3sClick((KeyDelegate *)param_1,2);
       return;
+    // 调用槽 slot_timeout_keyFnLong。
     case 8:
       uStack_24 = 1;
       uStack_20 = 0x80;
@@ -121,6 +130,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QTimer::stop();
       KeyDelegate::signal_3sClick((KeyDelegate *)param_1,4);
       return;
+    // 调用槽 slot_timeout_keyUpLong10s。
     case 9:
       uStack_24 = 1;
       uStack_20 = 0x8c;
@@ -137,6 +147,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QTimer::stop();
       KeyDelegate::signal_10sClick((KeyDelegate *)param_1,0);
       return;
+    // 调用槽 slot_timeout_keyDoLong10s。
     case 10:
       uStack_24 = 1;
       uStack_20 = 0x93;
@@ -153,6 +164,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QTimer::stop();
       KeyDelegate::signal_10sClick((KeyDelegate *)param_1,1);
       return;
+    // 调用槽 slot_timeout_keyEnLong10s。
     case 0xb:
       uStack_24 = 1;
       uStack_20 = 0x9a;
@@ -169,6 +181,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QTimer::stop();
       KeyDelegate::signal_10sClick((KeyDelegate *)param_1,3);
       return;
+    // 调用槽 slot_timeout_keyReLong10s。
     case 0xc:
       uStack_24 = 1;
       uStack_20 = 0xa1;
@@ -185,6 +198,7 @@ void FUN_0017e19c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       QTimer::stop();
       KeyDelegate::signal_10sClick((KeyDelegate *)param_1,2);
       return;
+    // 调用槽 slot_timeout_keyFnLong10s。
     case 0xd:
       uStack_24 = 1;
       uStack_20 = 0xa8;

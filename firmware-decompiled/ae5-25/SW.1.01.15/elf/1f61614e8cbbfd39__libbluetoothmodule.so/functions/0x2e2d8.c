@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、DeviceListBluetooth::aaDisconnectAllProfileExceptRfcomm 的调用。
+// 功能：蓝牙模块接口 devicelistview_AADisconnectAllProfileExceptRfcomm 调用 DeviceListBluetooth::aaDisconnectAllProfileExceptRfcomm。
 // 名称：devicelistview_AADisconnectAllProfileExceptRfcomm
 // 地址：0x2e2d8
 // 组件：libbluetoothmodule.so

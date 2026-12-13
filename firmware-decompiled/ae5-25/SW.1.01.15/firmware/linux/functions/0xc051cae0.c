@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_requeue_request 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_queue_invalidate_tags），调用 blk_requeue_request。
 // 名称：blk_queue_invalidate_tags
 // 地址：0xc051cae0
 // 组件：Linux

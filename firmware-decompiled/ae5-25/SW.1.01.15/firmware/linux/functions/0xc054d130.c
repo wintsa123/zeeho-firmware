@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clk_get_hw、clkdev_hw_create 的调用。
+// 功能：功能未能确认；时钟框架的注册路径（clk_register_clkdev），调用 __clk_get_hw、clkdev_hw_create。
 // 名称：clk_register_clkdev
 // 地址：0xc054d130
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_paranoia_check、tty_ldisc_ref_wait 的调用。
+// 功能：功能未能确认；终端的轮询路径（tty_poll），调用 tty_paranoia_check、tty_ldisc_ref_wait、tty_ldisc_deref。
 // 名称：tty_poll
 // 地址：0xc0552164
 // 组件：Linux

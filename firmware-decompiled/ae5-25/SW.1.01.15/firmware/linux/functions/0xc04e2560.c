@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fuse_alloc_forget 的调用。
+// 功能：功能未能确认；FUSE的查找路径（fuse_lookup_name），调用 fuse_alloc_forget、__memzero、fuse_simple_request。
 // 名称：fuse_lookup_name
 // 地址：0xc04e2560
 // 组件：Linux

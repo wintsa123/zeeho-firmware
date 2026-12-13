@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 create_worker 的调用。
+// 功能：功能未能确认；工作队列的准备路径（workqueue_prepare_cpu），调用 create_worker。
 // 名称：workqueue_prepare_cpu
 // 地址：0xc042d6c0
 // 组件：Linux

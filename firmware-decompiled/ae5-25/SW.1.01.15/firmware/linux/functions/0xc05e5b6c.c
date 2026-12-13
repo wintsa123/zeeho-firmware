@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、warn_slowpath_fmt 的调用。
+// 功能：功能未能确认；输入设备的分配路径（input_alloc_absinfo），调用 kmem_cache_alloc、warn_slowpath_fmt。
 // 名称：input_alloc_absinfo
 // 地址：0xc05e5b6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_verify_dir 的调用。
+// 功能：功能未能确认；YAFFS的添加路径（yaffs_add_obj_to_dir），调用 yaffs_verify_dir、yaffs_remove_obj_from_dir、yaffs_verify_obj_in_dir。
 // 名称：yaffs_add_obj_to_dir
 // 地址：0xc04f17c4
 // 组件：Linux

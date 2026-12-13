@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；中断管理的入队路径（irq_work_queue），调用 llist_add_batch、tick_nohz_tick_stopped、arch_irq_work_raise。
 // 名称：irq_work_queue
 // 地址：0xc045e890
 // 组件：Linux

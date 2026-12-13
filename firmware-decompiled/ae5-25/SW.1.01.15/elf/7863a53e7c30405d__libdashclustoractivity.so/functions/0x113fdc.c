@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：根据 lightValueBuf 中相邻的阈值确定背光等级，低端返回 1，高端返回 5。
 // 名称：BlackLight_LightLevel
 // 地址：0x113fdc
 // 组件：libdashclustoractivity.so

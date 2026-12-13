@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_property_read_string、match_string 的调用。
+// 功能：功能未能确认；USB 设备的获取路径（usb_get_dr_mode），调用 device_property_read_string、match_string。
 // 名称：usb_get_dr_mode
 // 地址：0xc05e33d8
 // 组件：Linux

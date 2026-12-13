@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、percpu_ref_switch_to_percpu 的调用。
+// 功能：功能未能确认；块设备的注册路径（blk_register_queue），调用 warn_slowpath_null、percpu_ref_switch_to_percpu、blk_queue_bypass_end。
 // 名称：blk_register_queue
 // 地址：0xc051d24c
 // 组件：Linux

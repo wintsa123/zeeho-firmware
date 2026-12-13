@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QMessageLogger::debug 的调用。
+// 功能：功能未能确认；Rule2 dialogTimeOver 中可见停止定时器。
 // 名称：dialogTimeOver
 // 地址：0x40e0c
 // 组件：libmcucommodule.so

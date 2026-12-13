@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、printk 的调用。
+// 功能：功能未能确认；工作队列的设置路径（workqueue_set_max_active），调用 warn_slowpath_null、mutex_lock、pwq_adjust_max_active。
 // 名称：workqueue_set_max_active
 // 地址：0xc042c978
 // 组件：Linux

@@ -518,7 +518,9 @@
       "qualified_name": "volume::VolumeManager::startup",
       "relative_path": "functions/0x12910.c",
       "sha256": "456a0ca52f42b958206a110c16a762cc76ec80b65035301f50255cbd0d47cb29",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001291a）"
     },
     {
       "address": "0x12920",
@@ -538,7 +540,9 @@
       "qualified_name": "volume::VolumeManager::shutdown",
       "relative_path": "functions/0x12934.c",
       "sha256": "9595e207cd13dae49db7fbf38ce38eefe6a4fe821e68c05bacbf02737e996d06",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001293e）"
     },
     {
       "address": "0x12944",
@@ -558,7 +562,9 @@
       "qualified_name": "volume::VolumeManager::getVolumeCount",
       "relative_path": "functions/0x12958.c",
       "sha256": "d8d4c47cb7059d7f46b11a7485dd73847160f7dbeb4d8f30c5bd55be63b56995",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012962）"
     },
     {
       "address": "0x12968",
@@ -598,7 +604,9 @@
       "qualified_name": "volume::VolumeManager::setConfigFile",
       "relative_path": "functions/0x129a8.c",
       "sha256": "d31df9f10f5db44b18e62d16f75b5316a49a41f1f4869cc5b0f8ffc025784f64",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000129b2）"
     },
     {
       "address": "0x129b8",

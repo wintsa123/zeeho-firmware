@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kthread_flush_worker 的调用。
+// 功能：功能未能确认；内核线程的销毁路径（kthread_destroy_worker），调用 warn_slowpath_null、kthread_flush_worker、kthread_stop。
 // 名称：kthread_destroy_worker
 // 地址：0xc042fee8
 // 组件：Linux

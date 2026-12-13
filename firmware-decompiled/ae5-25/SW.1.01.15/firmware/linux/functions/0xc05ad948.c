@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sw_hweight8、__sw_hweight32 的调用。
+// 功能：功能未能确认；NAND的检查路径（nand_check_erased_buf），调用 __sw_hweight8、__sw_hweight32。
 // 名称：nand_check_erased_buf
 // 地址：0xc05ad948
 // 组件：Linux

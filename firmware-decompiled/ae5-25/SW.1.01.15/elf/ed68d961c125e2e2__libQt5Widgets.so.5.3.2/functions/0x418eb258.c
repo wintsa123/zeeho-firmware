@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMenu::aboutToHide、QMenu::triggered 的调用。
+// 功能：由 QMenu::qt_metacall（0x418ec5dc）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_418eb258
 // 地址：0x418eb258
 // 组件：libQt5Widgets.so.5.3.2
@@ -59,23 +59,30 @@ void FUN_418eb258(QMenu *param_1,int param_2,int param_3,undefined4 *param_4)
     return;
   }
   switch(param_3) {
+  // 结束当前分派，不单独调用方法。
   case 0:
     break;
+  // 分派至 aboutToHide。
   case 1:
     QMenu::aboutToHide(param_1);
     return;
+  // 从参数表取值并调用 triggered。
   case 2:
     QMenu::triggered(param_1,*(QAction **)param_4[1]);
     return;
+  // 转入共享处理分支 LAB_41869138。
   case 3:
     pQVar1 = *(QAction **)param_4[1];
     goto LAB_41869138;
+  // 分派至 internalSetSloppyAction。
   case 4:
     QMenu::internalSetSloppyAction(param_1);
     return;
+  // 分派至 internalDelayedPopup。
   case 5:
     QMenu::internalDelayedPopup(param_1);
     return;
+  // 分派至 triggered。
   case 6:
     iVar4 = *(int *)(param_1 + 4);
     this = *(QMenu **)(iVar4 + 4);
@@ -108,6 +115,7 @@ void FUN_418eb258(QMenu *param_1,int param_2,int param_3,undefined4 *param_4)
       FUN_4186e0e4(&local_28);
     }
     return;
+  // 分派至 hovered。
   case 7:
     iStack_18 = *(int *)(param_1 + 4);
     param_1 = *(QMenu **)(iStack_18 + 4);
@@ -119,9 +127,11 @@ void FUN_418eb258(QMenu *param_1,int param_2,int param_3,undefined4 *param_4)
 LAB_41869138:
     QMenu::hovered(param_1,pQVar1);
     return;
+  // 将私有对象偏移 0x188 的值复制到 0x184。
   case 8:
     *(undefined4 *)(*(int *)(param_1 + 4) + 0x184) = *(undefined4 *)(*(int *)(param_1 + 4) + 0x188);
     return;
+  // 读取私有对象中的菜单指针。
   case 9:
     param_1 = *(QMenu **)(*(int *)(param_1 + 4) + 4);
     break;

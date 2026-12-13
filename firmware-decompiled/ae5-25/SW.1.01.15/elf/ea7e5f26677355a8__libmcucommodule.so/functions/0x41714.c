@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：拆分再合并对象偏移 0x174 处的两个字节，取得运动相机状态记录。
 // 名称：mcucom_get_sport_camera_info
 // 地址：0x41714
 // 组件：libmcucommodule.so

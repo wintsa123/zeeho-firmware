@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、blocking_notifier_call_chain 的调用。
+// 功能：功能未能确认；USB 设备的通知路径（usb_notify_remove_device），调用 mutex_lock、blocking_notifier_call_chain、mutex_unlock。
 // 名称：usb_notify_remove_device
 // 地址：0xc05ca4ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::show、QGraphicsTextItem::setPlainText 的调用。
+// 功能：DashTheme01 ShowMusic（音乐） 中可见显示图形项、写入图形文本。
 // 名称：ShowMusic
 // 地址：0x4acb4
 // 组件：libcfeasyconnect.so

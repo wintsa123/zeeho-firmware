@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mask_irq、printk 的调用。
+// 功能：功能未能确认；中断管理的设置路径（__irq_set_trigger），调用 mask_irq、unmask_irq。
 // 名称：__irq_set_trigger
 // 地址：0xc043f9cc
 // 组件：Linux

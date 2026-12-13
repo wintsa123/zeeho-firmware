@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：功能未能确认；虚拟文件系统的读取路径（vfs_iter_read），调用 software_udf。
 // 名称：vfs_iter_read
 // 地址：0xc0491a58
 // 组件：Linux

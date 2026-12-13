@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_device 的调用。
+// 功能：功能未能确认；平台设备的归还路径（platform_device_put），调用 put_device。
 // 名称：platform_device_put
 // 地址：0xc0586578
 // 组件：Linux

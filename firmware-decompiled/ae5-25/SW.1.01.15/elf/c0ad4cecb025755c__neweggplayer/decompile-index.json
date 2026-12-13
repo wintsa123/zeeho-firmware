@@ -387,7 +387,9 @@
       "qualified_name": "std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release",
       "relative_path": "functions/0x1180c.c",
       "sha256": "bd99a6a067581693b2545b61bc49eec15c3c3fbb3b7b9f4160acd594a6075f9a",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001186a）"
     },
     {
       "address": "0x11884",

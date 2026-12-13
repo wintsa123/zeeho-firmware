@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_idle 的调用。
+// 功能：功能未能确认；USB 设备的归还路径（usb_autopm_put_interface），调用 __pm_runtime_idle。
 // 名称：usb_autopm_put_interface
 // 地址：0xc05c3a64
 // 组件：Linux

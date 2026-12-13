@@ -737,7 +737,9 @@
       "relative_path": "functions/0x13338.c",
       "sha256": "716ca1edc5c5791e5768ac9ec09cd701c20626d68f83349b9985a08369ca8709",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00013368）"
     },
     {
       "address": "0x13594",

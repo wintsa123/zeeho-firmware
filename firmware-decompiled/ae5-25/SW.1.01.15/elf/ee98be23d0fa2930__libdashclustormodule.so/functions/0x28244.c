@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：功能未能确认；仪表服务 dashclustor_init_ipcmodule 中可见建立信号连接，间接调用目标待核。
 // 名称：dashclustor_init_ipcmodule
 // 地址：0x28244
 // 组件：libdashclustormodule.so

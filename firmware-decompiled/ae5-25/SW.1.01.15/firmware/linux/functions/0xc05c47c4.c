@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 autosuspend_check、usb_suspend_both 的调用。
+// 功能：功能未能确认；USB 设备的挂起路径（usb_runtime_suspend），调用 autosuspend_check、usb_suspend_both。
 // 名称：usb_runtime_suspend
 // 地址：0xc05c47c4
 // 组件：Linux

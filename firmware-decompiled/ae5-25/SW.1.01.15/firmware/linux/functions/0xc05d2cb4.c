@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_streq 的调用。
+// 功能：功能未能确认；USB 设备的保存路径（usb_udc_srp_store），调用 sysfs_streq。
 // 名称：usb_udc_srp_store
 // 地址：0xc05d2cb4
 // 组件：Linux

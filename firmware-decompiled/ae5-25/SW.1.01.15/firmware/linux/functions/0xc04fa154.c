@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、yaffs_pack_tags2_tags_only 的调用。
+// 功能：功能未能确认；YAFFS的添加路径（yaffs_summary_add），调用 __aeabi_uidivmod、yaffs_pack_tags2_tags_only、yaffs_summary_write。
 // 名称：yaffs_summary_add
 // 地址：0xc04fa154
 // 组件：Linux

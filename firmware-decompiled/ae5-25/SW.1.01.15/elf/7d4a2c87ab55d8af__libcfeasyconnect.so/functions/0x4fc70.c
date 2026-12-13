@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::detach、QFontMetrics::QFontMetrics 的调用。
+// 功能：ChargeItem SetInfo 中可见绘制位图、绘制文本，间接调用目标待核。
 // 名称：SetInfo
 // 地址：0x4fc70
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：调用 OTAControl::verifyUpdateFile 校验升级文件，按结果处理 MCU 通知或记录失败。
 // 名称：verify
 // 地址：0x1a8dc
 // 组件：libotamodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::show、INFOobj_show 的调用。
+// 功能：平台主题 ACCobj_showInit 中可见显示图形项、隐藏图形项。
 // 名称：ACCobj_showInit
 // 地址：0xd0c02
 // 组件：libdashclustoractivity.so

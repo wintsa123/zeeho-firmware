@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __i2c_transfer 的调用。
+// 功能：处理 I²C 消息传输请求，交给 __i2c_transfer 执行。
 // 名称：i2c_transfer
 // 地址：0xc05ec2a0
 // 组件：Linux

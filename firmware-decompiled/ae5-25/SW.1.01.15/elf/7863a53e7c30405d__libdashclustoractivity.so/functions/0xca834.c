@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01 clickBack 中可见启动定时器、停止定时器。
 // 名称：clickBack
 // 地址：0xca834
 // 组件：libdashclustoractivity.so

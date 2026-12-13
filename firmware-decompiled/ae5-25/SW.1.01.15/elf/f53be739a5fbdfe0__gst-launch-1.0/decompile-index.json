@@ -1602,7 +1602,9 @@
       "relative_path": "functions/0xe3e4.c",
       "sha256": "7ebc605770279754e4edb39378289360ebadb60bbb2926d1f1452fec341a7d65",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0000e418）"
     },
     {
       "address": "0xe5d0",

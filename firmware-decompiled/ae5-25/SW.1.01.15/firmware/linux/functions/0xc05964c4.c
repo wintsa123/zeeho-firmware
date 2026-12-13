@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、dump_stack 的调用。
+// 功能：功能未能确认；SCSI的刷新路径（scsi_flush_work），调用 dev_printk、dump_stack、flush_workqueue。
 // 名称：scsi_flush_work
 // 地址：0xc05964c4
 // 组件：Linux

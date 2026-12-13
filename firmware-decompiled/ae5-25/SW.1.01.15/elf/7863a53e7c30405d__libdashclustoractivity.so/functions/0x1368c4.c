@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 append、QWidget::hide 的调用。
+// 功能：DialogConnect ReInit 中可见隐藏控件、启动定时器，间接调用目标待核。
 // 名称：ReInit
 // 地址：0x1368c4
 // 组件：libdashclustoractivity.so

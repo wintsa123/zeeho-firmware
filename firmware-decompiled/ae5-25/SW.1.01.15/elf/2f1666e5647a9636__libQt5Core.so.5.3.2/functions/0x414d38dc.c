@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toLocal8Bit_helper 的调用。
+// 功能：取得字符数据和长度，调用 toLocal8Bit_helper 按本地编码转换。
 // 名称：toLocal8Bit
 // 地址：0x414d38dc
 // 组件：libQt5Core.so.5.3.2

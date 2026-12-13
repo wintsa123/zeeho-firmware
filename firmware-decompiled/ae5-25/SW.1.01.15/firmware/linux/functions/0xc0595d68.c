@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、scsi_mq_setup_tags 的调用。
+// 功能：功能未能确认；SCSI的添加路径（scsi_add_host_with_dma），调用 dev_printk、scsi_mq_setup_tags、blk_init_tags。
 // 名称：scsi_add_host_with_dma
 // 地址：0xc0595d68
 // 组件：Linux

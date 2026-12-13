@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认；终端的归还路径（tty_port_put），调用 warn_slowpath_null、free_pages、tty_buffer_cancel_work，控制流仍需复核。
 // 名称：tty_port_put
 // 地址：0xc0558724
 // 组件：Linux

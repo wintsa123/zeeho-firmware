@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_find_device、put_device 的调用。
+// 功能：功能未能确认；USB 设备的查找路径（usb_find_interface），调用 bus_find_device、put_device。
 // 名称：usb_find_interface
 // 地址：0xc05b8cb8
 // 组件：Linux

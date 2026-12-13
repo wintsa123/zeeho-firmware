@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_gate_endisable 的调用。
+// 功能：功能未能确认；时钟框架的启用路径（clk_gate_enable），调用 clk_gate_endisable。
 // 名称：clk_gate_enable
 // 地址：0xc054fe48
 // 组件：Linux

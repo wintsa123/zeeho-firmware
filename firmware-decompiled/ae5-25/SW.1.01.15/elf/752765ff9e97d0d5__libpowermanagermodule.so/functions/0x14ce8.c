@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：电源管理 shutDown 中可见提交整型车辆属性。
 // 名称：shutDown
 // 地址：0x14ce8
 // 组件：libpowermanagermodule.so

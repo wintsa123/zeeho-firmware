@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认；DashTheme01DoubleClickDelegate slot_oneClick 中可见停止定时器，间接调用目标待核。
 // 名称：slot_oneClick
 // 地址：0x80a34
 // 组件：libcfeasyconnect.so

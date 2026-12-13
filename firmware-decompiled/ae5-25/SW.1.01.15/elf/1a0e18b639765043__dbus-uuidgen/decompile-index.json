@@ -267,7 +267,9 @@
       "relative_path": "functions/0x109e8.c",
       "sha256": "30b96eea996566b1ecb072410c6123e3d6934ea7ad717cdf7c0eed17cb08acff",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00010a6a）"
     },
     {
       "address": "0x10a7c",

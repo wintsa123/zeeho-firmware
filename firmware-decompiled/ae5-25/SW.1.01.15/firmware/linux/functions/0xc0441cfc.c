@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __irq_alloc_descs、irq_domain_associate 的调用。
+// 功能：功能未能确认；中断管理的创建路径（irq_create_strict_mappings），调用 __irq_alloc_descs、irq_domain_associate。
 // 名称：irq_create_strict_mappings
 // 地址：0xc0441cfc
 // 组件：Linux

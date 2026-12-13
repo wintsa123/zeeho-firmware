@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：投屏服务 internalEasyConnectHide 中可见通知活动切换。
 // 名称：internalEasyConnectHide
 // 地址：0x2e1bc
 // 组件：libeasyconnectmodule.so

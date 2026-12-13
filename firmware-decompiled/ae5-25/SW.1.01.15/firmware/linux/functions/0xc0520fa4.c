@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、blk_mq_sysfs_unregister 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_mq_queue_reinit），调用 warn_slowpath_null、blk_mq_sysfs_unregister、blk_mq_map_swqueue。
 // 名称：blk_mq_queue_reinit
 // 地址：0xc0520fa4
 // 组件：Linux

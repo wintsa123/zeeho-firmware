@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理配置字，关联信号 mcucom_signal_cfgword。
 // 名称：mcucom_rx_cfgwordFun
 // 地址：0x4d4e0
 // 组件：libmcucommodule.so

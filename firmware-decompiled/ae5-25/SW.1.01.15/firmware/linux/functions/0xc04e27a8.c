@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_update_ctime_part_0 的调用。
+// 功能：功能未能确认；FUSE的更新路径（fuse_update_ctime），调用 fuse_update_ctime_part_0。
 // 名称：fuse_update_ctime
 // 地址：0xc04e27a8
 // 组件：Linux

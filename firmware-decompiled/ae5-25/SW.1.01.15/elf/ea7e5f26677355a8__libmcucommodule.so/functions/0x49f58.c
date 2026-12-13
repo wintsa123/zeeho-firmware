@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、MCUCOM_SIGNAL_FAULT_KEY_LOW_BATT 的调用。
+// 功能：处理故障弹窗，关联信号 MCUCOM_SIGNAL_FAULT_KEY_LOW_BATT、MCUCOM_SIGNAL_FAULT_KEY_MISSING、MCUCOM_SIGNAL_FAULT_BCM_FAULT 等。
 // 名称：mcucom_rx_fault_popup
 // 地址：0x49f58
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_device 的调用。
+// 功能：功能未能确认；设备资源管理的释放路径（devm_input_device_release），调用 put_device。
 // 名称：devm_input_device_release
 // 地址：0xc05e52d8
 // 组件：Linux

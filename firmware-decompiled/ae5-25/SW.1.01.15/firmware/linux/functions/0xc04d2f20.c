@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_export_iget 的调用。
+// 功能：功能未能确认；SquashFS的获取路径（squashfs_get_parent），调用 squashfs_export_iget。
 // 名称：squashfs_get_parent
 // 地址：0xc04d2f20
 // 组件：Linux

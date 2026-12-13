@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、clk_prepare_lock 的调用。
+// 功能：功能未能确认；时钟框架的设置路径（clk_set_rate_range），调用 clk_prepare_lock、clk_core_set_rate_nolock、clk_prepare_unlock。
 // 名称：clk_set_rate_range
 // 地址：0xc054e604
 // 组件：Linux

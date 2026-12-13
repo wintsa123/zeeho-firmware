@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：处理胎压传感器电压，关联信号 MCUCOM_SIGNAL_TIRE_VOLTAGE。
 // 名称：mcucom_rx_tire_voltage
 // 地址：0x51e58
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：功能未能确认；内核线程的插入路径（kthread_insert_work_sanity_check），调用 warn_slowpath_null。
 // 名称：kthread_insert_work_sanity_check
 // 地址：0xc042fb1c
 // 组件：Linux

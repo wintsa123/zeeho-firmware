@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、ioport_map 的调用。
+// 功能：功能未能确认；设备资源管理的映射路径（devm_ioport_map），调用 devres_alloc_node、ioport_map、devres_free。
 // 名称：devm_ioport_map
 // 地址：0xc053ea0c
 // 组件：Linux

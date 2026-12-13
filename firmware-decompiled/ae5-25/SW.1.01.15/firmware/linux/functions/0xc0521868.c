@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blk_mq_rq_timed_out 的调用。
+// 功能：功能未能确认；块设备的检查路径（blk_mq_check_expired），调用 blk_mq_rq_timed_out。
 // 名称：blk_mq_check_expired
 // 地址：0xc0521868
 // 组件：Linux

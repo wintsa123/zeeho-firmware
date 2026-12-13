@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；终端的打开路径（tty_port_open），调用 tty_port_tty_set、mutex_lock、mutex_unlock。
 // 名称：tty_port_open
 // 地址：0xc0558a70
 // 组件：Linux

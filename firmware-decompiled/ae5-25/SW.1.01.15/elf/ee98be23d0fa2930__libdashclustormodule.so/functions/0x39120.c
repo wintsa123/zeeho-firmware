@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT936Module::AudioMode 的调用。
+// 功能：蓝牙设备接口 callHandUp 调用 BT936Module::AudioMode。
 // 名称：callHandUp
 // 地址：0x39120
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_unregister 的调用。
+// 功能：功能未能确认；平台设备的注销路径（platform_unregister_drivers），调用 driver_unregister。
 // 名称：platform_unregister_drivers
 // 地址：0xc058688c
 // 组件：Linux

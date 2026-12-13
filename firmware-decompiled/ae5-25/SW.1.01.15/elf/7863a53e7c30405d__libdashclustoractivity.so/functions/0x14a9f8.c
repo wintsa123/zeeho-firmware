@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：功能未能确认；ProblemFeedback RightOperator 中可见请求重绘。
 // 名称：RightOperator
 // 地址：0x14a9f8
 // 组件：libdashclustoractivity.so

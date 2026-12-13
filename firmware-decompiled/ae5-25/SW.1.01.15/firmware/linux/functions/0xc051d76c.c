@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；块设备的插入路径（blk_insert_flush），调用 __blk_end_bidi_request、blk_mq_end_request、software_udf。
 // 名称：blk_insert_flush
 // 地址：0xc051d76c
 // 组件：Linux

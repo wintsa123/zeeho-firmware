@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_trylock、msleep 的调用。
+// 功能：功能未能确认；USB 设备的加锁路径（usb_lock_device_for_reset），调用 mutex_trylock。
 // 名称：usb_lock_device_for_reset
 // 地址：0xc05b9034
 // 组件：Linux

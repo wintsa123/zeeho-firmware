@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::hide 的调用。
+// 功能：DashTheme01 HideVolume（音量） 中可见隐藏图形项。
 // 名称：HideVolume
 // 地址：0x4ad54
 // 组件：libcfeasyconnect.so

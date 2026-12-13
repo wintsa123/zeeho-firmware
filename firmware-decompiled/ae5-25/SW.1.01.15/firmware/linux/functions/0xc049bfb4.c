@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_kernel、filename_lookup 的调用。
+// 功能：功能未能确认；虚拟文件系统的查找路径（vfs_path_lookup），调用 getname_kernel、filename_lookup。
 // 名称：vfs_path_lookup
 // 地址：0xc049bfb4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_disable_endpoint 的调用。
+// 功能：功能未能确认；USB 设备的禁用路径（usb_disable_interface），调用 usb_disable_endpoint。
 // 名称：usb_disable_interface
 // 地址：0xc05c2a6c
 // 组件：Linux

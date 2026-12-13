@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：蓝牙模块 alSetBtAudioPlayControl（音频） 中可见读取已绑定设备列表。
 // 名称：alSetBtAudioPlayControl
 // 地址：0x30b24
 // 组件：libbluetoothmodule.so

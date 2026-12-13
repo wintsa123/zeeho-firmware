@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOM_SIGNAL_TIME_FORMAT、QMessageLogger::debug 的调用。
+// 功能：处理时间格式，关联信号 MCUCOM_SIGNAL_TIME_FORMAT。
 // 名称：mcucom_rx_timeFormat
 // 地址：0x52280
 // 组件：libmcucommodule.so

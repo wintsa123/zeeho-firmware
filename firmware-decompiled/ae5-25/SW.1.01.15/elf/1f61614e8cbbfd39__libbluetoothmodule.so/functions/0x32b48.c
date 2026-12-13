@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、IsBtServiceEable 的调用。
+// 功能：功能未能确认；蓝牙模块 ShowCallRequestInfo_okbtnClicked 中可见建立信号连接。
 // 名称：ShowCallRequestInfo_okbtnClicked
 // 地址：0x32b48
 // 组件：libbluetoothmodule.so

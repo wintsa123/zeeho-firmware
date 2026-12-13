@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：中断上下文中的队列投递，校验队列和参数后进入临界段处理，供 CAN 接收回调调用。
 // 名称：FUN_0803dcb6
 // 地址：0x803dcb6
 // 组件：GD32_APP

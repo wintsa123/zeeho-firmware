@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；终端的归还路径（tty_driver_kref_put），调用 tty_unregister_device、proc_tty_unregister_driver、cdev_del。
 // 名称：tty_driver_kref_put
 // 地址：0xc05525e0
 // 组件：Linux

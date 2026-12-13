@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、MCUCOMModule::getInstance 的调用。
+// 功能：CustomFunction slots_FestivalEggsDelete 中可见停止定时器、向 MCU 提交系统通知。
 // 名称：slots_FestivalEggsDelete
 // 地址：0x147420
 // 组件：libdashclustoractivity.so

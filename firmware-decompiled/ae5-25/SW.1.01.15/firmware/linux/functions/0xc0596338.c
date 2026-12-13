@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_proc_hostdir_rm、destroy_workqueue 的调用。
+// 功能：功能未能确认；SCSI的释放路径（scsi_host_dev_release），调用 scsi_proc_hostdir_rm、destroy_workqueue、kthread_stop。
 // 名称：scsi_host_dev_release
 // 地址：0xc0596338
 // 组件：Linux

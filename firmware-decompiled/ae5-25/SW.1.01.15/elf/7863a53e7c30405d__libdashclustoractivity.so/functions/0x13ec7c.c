@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：SystemSet RightOperator 中可见取本地化文本、显示控件，间接调用目标待核。
 // 名称：RightOperator
 // 地址：0x13ec7c
 // 组件：libdashclustoractivity.so

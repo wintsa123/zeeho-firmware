@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem1、slots_theme_chage 的调用。
+// 功能：仪表主控件接口 slots_button_clicked_back 调用 IpcModule::get_ipc_setItem1。
 // 名称：slots_button_clicked_back
 // 地址：0x10cca8
 // 组件：libdashclustoractivity.so

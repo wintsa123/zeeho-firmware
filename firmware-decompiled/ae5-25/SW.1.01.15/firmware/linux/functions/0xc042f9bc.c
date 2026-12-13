@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：功能未能确认；内核线程的初始化路径（__kthread_init_worker），调用 __memzero。
 // 名称：__kthread_init_worker
 // 地址：0xc042f9bc
 // 组件：Linux

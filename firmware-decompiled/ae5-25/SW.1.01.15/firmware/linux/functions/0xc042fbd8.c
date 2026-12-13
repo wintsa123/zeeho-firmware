@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、kthread_queue_work 的调用。
+// 功能：功能未能确认；内核线程的刷新路径（kthread_flush_worker），调用 __init_waitqueue_head、kthread_queue_work、wait_for_completion。
 // 名称：kthread_flush_worker
 // 地址：0xc042fbd8
 // 组件：Linux

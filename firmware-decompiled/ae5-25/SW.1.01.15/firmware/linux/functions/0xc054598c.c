@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、gpio_request 的调用。
+// 功能：功能未能确认；设备资源管理的申请路径（devm_gpio_request），调用 devres_alloc_node、gpio_request、devres_free。
 // 名称：devm_gpio_request
 // 地址：0xc054598c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_mkdir、proc_create_data 的调用。
+// 功能：功能未能确认；SCSI的初始化路径（scsi_init_procfs），调用 proc_mkdir、proc_create_data、remove_proc_entry。
 // 名称：scsi_init_procfs
 // 地址：0xc07ec110
 // 组件：Linux

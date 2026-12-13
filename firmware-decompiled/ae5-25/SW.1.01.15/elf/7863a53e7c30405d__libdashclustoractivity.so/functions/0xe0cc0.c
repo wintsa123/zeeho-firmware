@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把传入字体赋给充电界面对象偏移 0x34 的字体成员。
 // 名称：getFont
 // 地址：0xe0cc0
 // 组件：libdashclustoractivity.so

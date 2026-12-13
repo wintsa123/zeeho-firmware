@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mutex_init 的调用。
+// 功能：功能未能确认；终端的初始化路径（tty_buffer_init），调用 __mutex_init。
 // 名称：tty_buffer_init
 // 地址：0xc05584d0
 // 组件：Linux

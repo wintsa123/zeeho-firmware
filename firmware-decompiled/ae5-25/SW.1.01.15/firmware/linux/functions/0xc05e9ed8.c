@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timerqueue_del、rtc_ktime_to_tm 的调用。
+// 功能：功能未能确认；实时时钟的移除路径（rtc_timer_remove），调用 timerqueue_del、rtc_ktime_to_tm、__rtc_set_alarm。
 // 名称：rtc_timer_remove
 // 地址：0xc05e9ed8
 // 组件：Linux

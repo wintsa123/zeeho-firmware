@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、apply_wqattrs_prepare 的调用。
+// 功能：功能未能确认；工作队列的设置路径（workqueue_set_unbound_cpumask），调用 mutex_lock、apply_wqattrs_prepare、apply_wqattrs_commit。
 // 名称：workqueue_set_unbound_cpumask
 // 地址：0xc042db0c
 // 组件：Linux

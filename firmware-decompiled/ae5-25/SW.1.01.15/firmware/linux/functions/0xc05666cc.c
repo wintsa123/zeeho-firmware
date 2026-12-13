@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；串口的关闭路径（uart_close），调用 tty_port_close。
 // 名称：uart_close
 // 地址：0xc05666cc
 // 组件：Linux

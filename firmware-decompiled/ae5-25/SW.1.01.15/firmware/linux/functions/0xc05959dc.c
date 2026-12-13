@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_host_free_command、scsi_put_host_cmd_pool 的调用。
+// 功能：功能未能确认；SCSI的销毁路径（scsi_destroy_command_freelist），调用 scsi_host_free_command、scsi_put_host_cmd_pool。
 // 名称：scsi_destroy_command_freelist
 // 地址：0xc05959dc
 // 组件：Linux

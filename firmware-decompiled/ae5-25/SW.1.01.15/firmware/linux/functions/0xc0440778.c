@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc 的调用。
+// 功能：功能未能确认；中断管理的获取路径（irq_get_irq_data），调用 irq_to_desc。
 // 名称：irq_get_irq_data
 // 地址：0xc0440778
 // 组件：Linux

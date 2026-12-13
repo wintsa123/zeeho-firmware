@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages、kfree 的调用。
+// 功能：功能未能确认；块设备的释放路径（blk_mq_free_rq_map），调用 __free_pages、blk_mq_free_tags。
 // 名称：blk_mq_free_rq_map
 // 地址：0xc0520c6c
 // 组件：Linux

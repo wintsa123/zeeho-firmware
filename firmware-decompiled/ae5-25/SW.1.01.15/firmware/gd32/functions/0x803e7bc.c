@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、isCurrentModePrivileged 的调用。
+// 功能：调度未挂起时从就绪位图选取最高优先级并轮转任务，否则记录待切换标志。
 // 名称：FUN_0803e7bc
 // 地址：0x803e7bc
 // 组件：GD32_APP

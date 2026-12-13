@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_puts 的调用。
+// 功能：功能未能确认；FUSE的生成输出路径（fuse_show_options），调用 seq_printf、seq_puts。
 // 名称：fuse_show_options
 // 地址：0xc04e7190
 // 组件：Linux

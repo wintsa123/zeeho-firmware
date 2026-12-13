@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、warn_slowpath_fmt 的调用。
+// 功能：功能未能确认；时钟框架的注册路径（clk_hw_register_composite），调用 kmem_cache_alloc、warn_slowpath_fmt、clk_hw_register。
 // 名称：clk_hw_register_composite
 // 地址：0xc055060c
 // 组件：Linux

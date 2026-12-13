@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetListView::SetListView、ListModel::ListModel 的调用。
+// 功能：FirstBaseWidget InitListView 中可见显示控件，间接调用目标待核。
 // 名称：InitListView
 // 地址：0x11a086
 // 组件：libdashclustoractivity.so

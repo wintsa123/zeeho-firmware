@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_unlock 的调用。
+// 功能：功能未能确认；终端的解锁路径（tty_unlock_slave），调用 tty_unlock。
 // 名称：tty_unlock_slave
 // 地址：0xc0558e38
 // 组件：Linux

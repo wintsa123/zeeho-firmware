@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、irq_find_matching_fwspec 的调用。
+// 功能：功能未能确认；中断管理的创建路径（irq_create_fwspec_mapping），调用 irq_find_matching_fwspec、warn_slowpath_null、irq_find_mapping。
 // 名称：irq_create_fwspec_mapping
 // 地址：0xc0442354
 // 组件：Linux

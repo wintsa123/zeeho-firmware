@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_get_temp_buffer、yaffs_rd_chunk_tags_nand 的调用。
+// 功能：功能未能确认；YAFFS的检查路径（yaffs_check_obj_details_loaded），调用 yaffs_get_temp_buffer、yaffs_rd_chunk_tags_nand、yaffs_do_endian_oh。
 // 名称：yaffs_check_obj_details_loaded
 // 地址：0xc04f1bf4
 // 组件：Linux

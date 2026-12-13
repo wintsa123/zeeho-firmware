@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Upgrade slot_vertifyFailed 中可见隐藏控件、请求重绘。
 // 名称：slot_vertifyFailed
 // 地址：0x1619fc
 // 组件：libdashclustoractivity.so

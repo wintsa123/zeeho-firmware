@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kmem_cache_create 的调用。
+// 功能：功能未能确认；FUSE的初始化路径（fuse_init），调用 kmem_cache_create、register_filesystem、fuse_dev_init。
 // 名称：fuse_init
 // 地址：0xc07e8a04
 // 组件：Linux

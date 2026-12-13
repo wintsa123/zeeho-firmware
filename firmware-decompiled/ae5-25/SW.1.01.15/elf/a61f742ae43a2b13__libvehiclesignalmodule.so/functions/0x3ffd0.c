@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VehicleSignalModule::updateElectricPercent、VehicleSignalModule::updateElectricDistanceRemain 的调用。
+// 功能：由 VehicleSignalModule::qt_metacall（0x40588）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_0003ffd0
 // 地址：0x3ffd0
 // 组件：libvehiclesignalmodule.so
@@ -89,73 +89,94 @@ void FUN_0003ffd0(VehicleSignalModule *param_1,int param_2,undefined4 param_3,un
     return;
   }
   switch(param_3) {
+  // 电池电量百分比，转交 updateElectricPercent。
   case 0:
     VehicleSignalModule::updateElectricPercent(param_1,*(int *)param_4[1]);
     break;
+  // 剩余续航，转交 updateElectricDistanceRemain。
   case 1:
     VehicleSignalModule::updateElectricDistanceRemain(param_1,*(int *)param_4[1]);
     break;
+  // 当前车速，转交 updateCurrentSpeend。
   case 2:
     VehicleSignalModule::updateCurrentSpeend(param_1,*(int *)param_4[1]);
     break;
+  // 当前功率，转交 updateCurrentPower。
   case 3:
     VehicleSignalModule::updateCurrentPower(param_1,*(int *)param_4[1]);
     break;
+  // 平均车速，转交 updateAverageSpeend。
   case 4:
     VehicleSignalModule::updateAverageSpeend(param_1,*(int *)param_4[1]);
     break;
+  // 行驶时间，转交 updateDriveTime。
   case 5:
     VehicleSignalModule::updateDriveTime(param_1,*(int *)param_4[1]);
     break;
+  // 行驶距离，转交 updateDriveDistance。
   case 6:
     VehicleSignalModule::updateDriveDistance(param_1,*(int *)param_4[1]);
     break;
+  // 前轮胎压，转交 updateTirePressureFront。
   case 7:
     VehicleSignalModule::updateTirePressureFront(param_1,*(float *)param_4[1]);
     break;
+  // 后轮胎压，转交 updateTirePressureBack。
   case 8:
     VehicleSignalModule::updateTirePressureBack(param_1,*(float *)param_4[1]);
     break;
+  // 累计里程，转交 updateMileage。
   case 9:
     VehicleSignalModule::updateMileage(param_1,*(float *)param_4[1]);
     break;
+  // 温度，转交 updateTemperapture。
   case 10:
     VehicleSignalModule::updateTemperapture(param_1,*(float *)param_4[1]);
     break;
+  // 灯光状态，转交 updateLampStatus。
   case 0xb:
     VehicleSignalModule::updateLampStatus(param_1,(int)*(char *)param_4[1]);
     break;
+  // 告警信息，转交 updateWarningInfo。
   case 0xc:
     VehicleSignalModule::updateWarningInfo(param_1,(int)*(char *)param_4[1]);
     break;
+  // 机油，转交 updateEngineOil。
   case 0xd:
     VehicleSignalModule::updateEngineOil(param_1,*(float *)param_4[1]);
     break;
+  // 油量，转交 updateOil。
   case 0xe:
     VehicleSignalModule::updateOil(param_1,*(float *)param_4[1]);
     break;
+  // 转速，转交 updateRPM。
   case 0xf:
     VehicleSignalModule::updateRPM(param_1,*(int *)param_4[1]);
     break;
+  // 挡位，转交 updateGear。
   case 0x10:
     VehicleSignalModule::updateGear(param_1,*(float *)param_4[1]);
     break;
+  // 倒挡状态，转交 reverseGear。
   case 0x11:
     uVar6 = VehicleSignalModule::reverseGear(SUB41(param_1,0));
     if ((undefined4 *)*param_4 != (undefined4 *)0x0) {
       *(undefined4 *)*param_4 = uVar6;
     }
     break;
+  // 唤醒源名称，转交 getWakeupSourceName_abi_cxx11_。
   case 0x12:
     VehicleSignalModule::getWakeupSourceName_abi_cxx11_((int)&local_38);
     if ((string *)*param_4 != (string *)0x0) {
       std::__cxx11::string::_M_assign((string *)*param_4);
     }
     goto LAB_00040122;
+  // 整型车辆属性，转交 updateIntVehiclePropValue。
   case 0x13:
     VehicleSignalModule::updateIntVehiclePropValue
               (param_1,*(int *)param_4[1],*(int *)param_4[2],*(int *)param_4[3]);
     break;
+  // 整数向量车辆属性，转交 updateIntVectorVehiclePropValue。
   case 0x14:
     piVar8 = (int *)param_4[4];
     uVar6 = *(undefined4 *)param_4[1];
@@ -185,6 +206,7 @@ LAB_00040170:
     VehicleSignalModule::updateIntVectorVehiclePropValue(param_1,uVar6,uVar7,uVar9,&local_44);
     pvVar1 = local_44;
     goto LAB_000401b0;
+  // 字节数组车辆属性，转交 updateBytesVehiclePropValue。
   case 0x15:
     piVar8 = (int *)param_4[4];
     uVar6 = *(undefined4 *)param_4[1];
@@ -215,6 +237,7 @@ LAB_000401b0:
       operator_delete(pvVar1);
     }
     break;
+  // 字符串车辆属性，转交 updateStringVehiclePropValue。
   case 0x16:
     uVar6 = *(undefined4 *)param_4[1];
     uVar7 = *(undefined4 *)param_4[2];

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_alloc、cdev_add 的调用。
+// 功能：功能未能确认；终端的添加路径（tty_cdev_add），调用 cdev_alloc、cdev_add、kobject_put。
 // 名称：tty_cdev_add
 // 地址：0xc0551760
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kset_find_obj、sysfs_create_file_ns 的调用。
+// 功能：功能未能确认；中断管理的初始化路径（irq_sysfs_init），调用 kset_find_obj、sysfs_create_file_ns。
 // 名称：irq_sysfs_init
 // 地址：0xc07e3768
 // 组件：Linux

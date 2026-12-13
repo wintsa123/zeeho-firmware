@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_autoresume_device、usb_unlocked_disable_lpm 的调用。
+// 功能：功能未能确认；USB 设备的解绑路径（usb_unbind_interface），调用 usb_autoresume_device、usb_unlocked_disable_lpm、usb_disable_interface。
 // 名称：usb_unbind_interface
 // 地址：0xc05c41d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_end_tag、software_udf 的调用。
+// 功能：功能未能确认；块设备的申请路径（blk_finish_request），调用 blk_queue_end_tag、software_udf、laptop_io_completion。
 // 名称：blk_finish_request
 // 地址：0xc051baa8
 // 组件：Linux

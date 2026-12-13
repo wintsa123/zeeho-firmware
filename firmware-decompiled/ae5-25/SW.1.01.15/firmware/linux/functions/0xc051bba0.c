@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、blk_rq_err_bytes 的调用。
+// 功能：功能未能确认；块设备的申请路径（blk_end_request_err），调用 warn_slowpath_null、blk_rq_err_bytes、blk_end_bidi_request。
 // 名称：blk_end_request_err
 // 地址：0xc051bba0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；RideDataInfo RightOperator 中可见请求重绘。
 // 名称：RightOperator
 // 地址：0x12d790
 // 组件：libdashclustoractivity.so

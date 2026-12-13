@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：蓝牙服务 BlueToothModuleImplinit 中可见建立信号连接、启动定时器，间接调用目标待核。
 // 名称：BlueToothModuleImplinit
 // 地址：0x401e8
 // 组件：libbluetoothmodule.so

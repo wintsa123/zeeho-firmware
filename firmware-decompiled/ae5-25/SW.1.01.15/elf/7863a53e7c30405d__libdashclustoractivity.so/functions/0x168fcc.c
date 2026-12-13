@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 功能：蓝牙设备搜索 slot_btDiscover 中可见停止定时器、请求重绘。
 // 名称：slot_btDiscover
 // 地址：0x168fcc
 // 组件：libdashclustoractivity.so

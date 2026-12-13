@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiControl::getInstance、QMessageLogger::debug 的调用。
+// 功能：功能未能确认；ATETest wifiTest 中可见建立信号连接。
 // 名称：wifiTest
 // 地址：0x5ecb4
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_host_alloc_command、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；SCSI的获取路径（scsi_get_command），调用 scsi_host_alloc_command、__memzero、init_timer_key。
 // 名称：scsi_get_command
 // 地址：0xc0595734
 // 组件：Linux

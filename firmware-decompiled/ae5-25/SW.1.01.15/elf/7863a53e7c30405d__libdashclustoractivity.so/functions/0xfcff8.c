@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：仪表主控件 app_key_ota 中可见显示控件，间接调用目标待核。
 // 名称：app_key_ota
 // 地址：0xfcff8
 // 组件：libdashclustoractivity.so

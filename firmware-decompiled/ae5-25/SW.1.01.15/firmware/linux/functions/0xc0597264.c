@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_normalize_sense、sdev_prefix_printk 的调用。
+// 功能：功能未能确认；SCSI的检查路径（scsi_check_sense），调用 scsi_normalize_sense、sdev_prefix_printk、_set_bit。
 // 名称：scsi_check_sense
 // 地址：0xc0597264
 // 组件：Linux

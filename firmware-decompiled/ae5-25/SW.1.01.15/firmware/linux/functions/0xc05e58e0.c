@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_puts 的调用。
+// 功能：功能未能确认；输入设备的生成输出路径（input_handlers_seq_show），调用 seq_printf、seq_puts、seq_putc。
 // 名称：input_handlers_seq_show
 // 地址：0xc05e58e0
 // 组件：Linux

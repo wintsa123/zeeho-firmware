@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::QTimer、Connection 的调用。
+// 功能：升级服务 slots_startUnZIP 中可见启动定时器、上报解压进度。
 // 名称：slots_startUnZIP
 // 地址：0x172f8
 // 组件：libotamodule.so

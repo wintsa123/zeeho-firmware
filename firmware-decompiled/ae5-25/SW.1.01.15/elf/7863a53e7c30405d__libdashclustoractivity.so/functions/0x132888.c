@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；PkwhDataInfo slot_MCUCOM_SIGNAL_INSTANT_ELEC_CONSUME 中可见请求重绘。
 // 名称：slot_MCUCOM_SIGNAL_INSTANT_ELEC_CONSUME
 // 地址：0x132888
 // 组件：libdashclustoractivity.so

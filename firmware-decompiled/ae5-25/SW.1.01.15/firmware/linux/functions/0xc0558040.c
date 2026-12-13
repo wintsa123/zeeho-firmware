@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；终端的加锁路径（tty_buffer_lock_exclusive），调用 mutex_lock。
 // 名称：tty_buffer_lock_exclusive
 // 地址：0xc0558040
 // 组件：Linux

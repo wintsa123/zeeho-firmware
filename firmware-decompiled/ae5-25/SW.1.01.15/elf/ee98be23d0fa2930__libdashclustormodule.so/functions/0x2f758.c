@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedType、qt_metatype_id 的调用。
+// 功能：按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。
 // 名称：qRegisterMetaType<BtServiceEvent>
 // 地址：0x2f758
 // 组件：libdashclustormodule.so

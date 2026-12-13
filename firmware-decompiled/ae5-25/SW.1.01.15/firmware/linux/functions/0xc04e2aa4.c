@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、setattr_prepare 的调用。
+// 功能：功能未能确认；FUSE的设置属性路径（fuse_do_setattr），调用 setattr_prepare、warn_slowpath_null、truncate_pagecache。
 // 名称：fuse_do_setattr
 // 地址：0xc04e2aa4
 // 组件：Linux

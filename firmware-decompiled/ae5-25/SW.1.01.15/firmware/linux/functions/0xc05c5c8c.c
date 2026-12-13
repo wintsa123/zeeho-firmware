@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；USB 设备的注册路径（usb_register_dev），调用 mutex_lock、kmem_cache_alloc、mutex_unlock。
 // 名称：usb_register_dev
 // 地址：0xc05c5c8c
 // 组件：Linux

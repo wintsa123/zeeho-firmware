@@ -1248,7 +1248,9 @@
       "relative_path": "functions/0x12f8e.c",
       "sha256": "fcad4c32900ae6227a94b6a86026ddfca991c755b6b2977acbdde55498efe56f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012fba）"
     },
     {
       "address": "0x12fc0",

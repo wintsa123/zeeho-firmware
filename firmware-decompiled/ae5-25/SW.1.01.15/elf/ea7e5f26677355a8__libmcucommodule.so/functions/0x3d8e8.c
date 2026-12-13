@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_get_fault_popup、QString::QString 的调用。
+// 功能：弹窗控制 slots_maintenanceSoonExpire 中可见读取持久化设置。
 // 名称：slots_maintenanceSoonExpire
 // 地址：0x3d8e8
 // 组件：libmcucommodule.so

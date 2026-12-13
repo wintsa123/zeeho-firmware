@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::currentDateTime、QDateTime::toTime_t 的调用。
+// 功能：功能未能确认；ProblemFeedback uploadLogProgessUpdate 中可见请求重绘。
 // 名称：uploadLogProgessUpdate
 // 地址：0x149a10
 // 组件：libdashclustoractivity.so

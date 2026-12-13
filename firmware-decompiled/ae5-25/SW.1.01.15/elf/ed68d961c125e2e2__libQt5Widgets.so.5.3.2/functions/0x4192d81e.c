@@ -1,4 +1,4 @@
-// 功能：调用 QHeaderView::sectionCountChanged 处理状态变化。
+// 功能：由 QHeaderView::qt_metacall（0x4192eb08）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_4192d81e
 // 地址：0x4192d81e
 // 组件：libQt5Widgets.so.5.3.2
@@ -78,42 +78,55 @@ switchD_4192d832_default:
     return;
   }
   switch(param_3) {
+  // 从参数表取出多项参数传给 sectionMoved。
   case 0:
     QHeaderView::sectionMoved(param_1,*(int *)param_4[1],*(int *)param_4[2],*(int *)param_4[3]);
     return;
+  // 从参数表取出多项参数传给 sectionResized。
   case 1:
     QHeaderView::sectionResized(param_1,*(int *)param_4[1],*(int *)param_4[2],*(int *)param_4[3]);
     return;
+  // 从参数表取值并调用 sectionPressed。
   case 2:
     QHeaderView::sectionPressed(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 sectionClicked。
   case 3:
     QHeaderView::sectionClicked(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 sectionEntered。
   case 4:
     QHeaderView::sectionEntered(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取值并调用 sectionDoubleClicked。
   case 5:
     QHeaderView::sectionDoubleClicked(param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取出多项参数传给 sectionCountChanged。
   case 6:
     QHeaderView::sectionCountChanged(param_1,*(int *)param_4[1],*(int *)param_4[2]);
     return;
+  // 从参数表取值并调用 sectionHandleDoubleClicked。
   case 7:
     QHeaderView::sectionHandleDoubleClicked(param_1,*(int *)param_4[1]);
     return;
+  // 分派至 geometriesChanged。
   case 8:
     QHeaderView::geometriesChanged(param_1);
     return;
+  // 从参数表取出多项参数传给 sortIndicatorChanged。
   case 9:
     QHeaderView::sortIndicatorChanged(param_1,*(undefined4 *)param_4[1],*(undefined4 *)param_4[2]);
     return;
+  // 取出表头事件的整型参数。
   case 10:
     iVar15 = *(int *)param_4[1];
     break;
+  // 从参数表取值并调用 setOffsetToSectionPosition。
   case 0xb:
     QHeaderView::setOffsetToSectionPosition(param_1,*(int *)param_4[1]);
     return;
+  // 分派至 length。
   case 0xc:
     if (*(int *)(*(int *)(param_1 + 4) + 0x2a4) == 1) {
       iVar6 = QAbstractScrollArea::viewport((QAbstractScrollArea *)param_1);
@@ -128,6 +141,7 @@ switchD_4192d832_default:
     iVar15 = QHeaderView::length(param_1);
     iVar15 = iVar15 - ((iVar2 - iVar6) + 1);
     break;
+  // 从参数表取出多项参数传给 count。
   case 0xd:
     iVar15 = *(int *)param_4[3];
     iVar2 = *(int *)param_4[2];
@@ -171,12 +185,15 @@ switchD_4192d832_default:
       QWidget::update(*(QWidget **)(iVar13 + 0x150),(QRect *)&local_30);
     }
     return;
+  // 从参数表取值并调用 updateSection。
   case 0xe:
     QHeaderView::updateSection(param_1,*(int *)param_4[1]);
     return;
+  // 分派至 resizeSections。
   case 0xf:
     QHeaderView::resizeSections(param_1);
     return;
+  // 从参数表取出多项参数传给 isSectionHidden。
   case 0x10:
     uVar3 = param_4[1];
     iVar15 = *(int *)param_4[3];
@@ -270,8 +287,10 @@ switchD_4192d832_default:
       FUN_4192eee0(&local_3c);
     }
     return;
+  // 当前分支直接返回。
   case 0x11:
     return;
+  // 从参数表取出多项参数传给 count。
   case 0x12:
     pQVar7 = (QHeaderView *)param_4[1];
     pQVar5 = *(QHeaderView **)(param_1 + 4);
@@ -386,6 +405,7 @@ LAB_4192d6fa:
     QHeaderView::sectionCountChanged(this_01,(int)local_30,iVar6);
     QWidget::update(*(QWidget **)(pQVar5 + 0x150));
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x13:
     iVar6 = *(int *)(param_1 + 4);
     this_00 = (QPersistentModelIndex *)(iVar6 + 0x1f0);

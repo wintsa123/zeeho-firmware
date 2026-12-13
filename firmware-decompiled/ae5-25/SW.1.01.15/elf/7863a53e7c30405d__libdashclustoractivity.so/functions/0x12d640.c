@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::GetInstance、MCUCOMModule::start_get_ride_info_from_cloud 的调用。
+// 功能：功能未能确认；RideDataInfo requestData 中可见启动定时器，间接调用目标待核。
 // 名称：requestData
 // 地址：0x12d640
 // 组件：libdashclustoractivity.so

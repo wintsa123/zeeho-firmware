@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::update 的调用。
+// 功能：功能未能确认；蓝牙设备搜索 slot_local_bt_name 中可见请求重绘。
 // 名称：slot_local_bt_name
 // 地址：0x1668d0
 // 组件：libdashclustoractivity.so

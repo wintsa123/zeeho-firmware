@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getBTAddr、std::_Rb_tree_decrement 的调用。
+// 功能：功能未能确认；投屏服务 startup 中可见建立信号连接。
 // 名称：startup
 // 地址：0x2fcb4
 // 组件：libeasyconnectmodule.so

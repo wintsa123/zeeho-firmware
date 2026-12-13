@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、queue_work_on 的调用。
+// 功能：功能未能确认；USB 设备的恢复路径（usb_hcd_resume_root_hub），调用 queue_work_on。
 // 名称：usb_hcd_resume_root_hub
 // 地址：0xc05bf338
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rt_mutex_lock 的调用。
+// 功能：功能未能确认；I²C 总线的加锁路径（i2c_mux_lock_bus），调用 rt_mutex_lock。
 // 名称：i2c_mux_lock_bus
 // 地址：0xc05ede24
 // 组件：Linux

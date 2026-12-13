@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：通过字符串键在菜单映射中取得控件槽位，登记操作控件的共享指针。
 // 名称：RegisetWidget
 // 地址：0x1168f4
 // 组件：libdashclustoractivity.so

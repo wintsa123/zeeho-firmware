@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConnectSignal、QList 的调用。
+// 功能：功能未能确认；蓝牙电话 ReInit 中可见请求重绘。
 // 名称：ReInit
 // 地址：0x153568
 // 组件：libdashclustoractivity.so

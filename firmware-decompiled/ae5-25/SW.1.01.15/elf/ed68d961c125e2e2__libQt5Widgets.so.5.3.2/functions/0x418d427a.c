@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDialogButtonBox::clicked、QObject::sender 的调用。
+// 功能：由 QDialogButtonBox::qt_metacall（0x418d4588）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_418d427a
 // 地址：0x418d427a
 // 组件：libQt5Widgets.so.5.3.2
@@ -36,19 +36,24 @@ switchD_418d4286_default:
     return;
   }
   switch(param_3) {
+  // 从参数表取值并调用 clicked。
   case 0:
     QDialogButtonBox::clicked((QDialogButtonBox *)param_1,*(QAbstractButton **)param_4[1]);
     return;
+  // 结束当前分派，不单独调用方法。
   case 1:
     break;
+  // 转入共享处理分支 LAB_4185e108。
   case 2:
 LAB_41861470:
     iVar4 = 2;
     goto LAB_4185e108;
+  // 转入共享处理分支 LAB_4185e108。
   case 3:
 LAB_4186c31c:
     iVar4 = 3;
     goto LAB_4185e108;
+  // 分派至 clicked。
   case 4:
     param_1 = *(QObject **)(*(int *)(param_1 + 4) + 4);
     QObject::sender();
@@ -60,18 +65,24 @@ switchD_418d3938_caseD_2:
     QDialogButtonBox::clicked((QDialogButtonBox *)param_1,pQVar3);
     uVar2 = QDialogButtonBox::buttonRole((QDialogButtonBox *)param_1,pQVar3);
     switch(uVar2) {
+    // 与下一编号共用处理逻辑。
     case 0:
+    // 结束当前分派，不单独调用方法。
     case 5:
       break;
+    // 与下一编号共用处理逻辑。
     case 1:
+    // 转入共享处理分支 LAB_4186c31c。
     case 6:
       goto LAB_4186c31c;
     default:
       goto switchD_418d3938_caseD_2;
+    // 转入共享处理分支 LAB_41861470。
     case 4:
       goto LAB_41861470;
     }
     break;
+  // 分派至 removeButton。
   case 5:
     iVar4 = *(int *)(param_1 + 4);
     this = *(QDialogButtonBox **)(iVar4 + 4);

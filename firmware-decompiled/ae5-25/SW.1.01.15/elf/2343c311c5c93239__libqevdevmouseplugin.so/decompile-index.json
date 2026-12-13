@@ -895,7 +895,9 @@
       "relative_path": "functions/0x12740.c",
       "sha256": "c872953bcb8baac91c7b107a2dcd38ea8f460e92dfaf5d43194c1ad8a30b3641",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012774）"
     },
     {
       "address": "0x12790",

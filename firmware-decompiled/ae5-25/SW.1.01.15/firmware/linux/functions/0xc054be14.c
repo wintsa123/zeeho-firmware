@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_create_file、device_remove_file 的调用。
+// 功能：功能未能确认；帧缓冲的初始化路径（fb_init_device），调用 device_create_file、device_remove_file。
 // 名称：fb_init_device
 // 地址：0xc054be14
 // 组件：Linux

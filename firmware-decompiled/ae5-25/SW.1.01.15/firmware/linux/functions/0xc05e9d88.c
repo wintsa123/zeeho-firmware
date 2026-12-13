@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_valid_tm、rtc_tm_to_time64 的调用。
+// 功能：功能未能确认；实时时钟的设置路径（__rtc_set_alarm），调用 rtc_valid_tm、rtc_tm_to_time64、__rtc_read_time。
 // 名称：__rtc_set_alarm
 // 地址：0xc05e9d88
 // 组件：Linux

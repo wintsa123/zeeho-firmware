@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；串口的生成输出路径（uart_proc_show），调用 seq_printf、mutex_lock、seq_puts。
 // 名称：uart_proc_show
 // 地址：0xc056517c
 // 组件：Linux

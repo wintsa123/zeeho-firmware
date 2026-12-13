@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kthread_insert_work 的调用。
+// 功能：功能未能确认；内核线程的入队路径（__kthread_queue_delayed_work），调用 warn_slowpath_null、kthread_insert_work、kthread_insert_work_sanity_check。
 // 名称：__kthread_queue_delayed_work
 // 地址：0xc04301b4
 // 组件：Linux

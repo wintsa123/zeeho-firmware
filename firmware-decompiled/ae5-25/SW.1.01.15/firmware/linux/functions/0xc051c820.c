@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_tag_map、mmiocpy 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_queue_resize_tags），调用 init_tag_map。
 // 名称：blk_queue_resize_tags
 // 地址：0xc051c820
 // 组件：Linux

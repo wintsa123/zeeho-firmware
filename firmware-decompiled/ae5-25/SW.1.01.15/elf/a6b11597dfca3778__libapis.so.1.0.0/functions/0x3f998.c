@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLatin1_helper、QByteArray::detach 的调用。
+// 功能：功能未能确认；ChecksumVerifyThread run 中可见建立信号连接，间接调用目标待核。
 // 名称：run
 // 地址：0x3f998
 // 组件：libapis.so.1.0.0

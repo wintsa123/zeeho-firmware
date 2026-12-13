@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTableView::selectRow、QWidget::update 的调用。
+// 功能：WifiConnect UpdateDeviceList（设备列表） 中可见请求重绘，间接调用目标待核。
 // 名称：UpdateDeviceList
 // 地址：0x158f5e
 // 组件：libdashclustoractivity.so

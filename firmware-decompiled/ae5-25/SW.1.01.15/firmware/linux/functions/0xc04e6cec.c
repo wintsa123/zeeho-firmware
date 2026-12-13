@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up_sync 的调用。
+// 功能：功能未能确认；FUSE的通知路径（fuse_notify_poll_wakeup），调用 __wake_up_sync。
 // 名称：fuse_notify_poll_wakeup
 // 地址：0xc04e6cec
 // 组件：Linux

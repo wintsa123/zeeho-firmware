@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_check_obj_details_loaded、strnlen 的调用。
+// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_obj_length），调用 yaffs_check_obj_details_loaded。
 // 名称：yaffs_get_obj_length
 // 地址：0xc04f4c48
 // 组件：Linux

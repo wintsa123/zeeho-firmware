@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、alloc_tty_struct 的调用。
+// 功能：功能未能确认；终端的初始化路径（tty_init_dev），调用 try_module_get、alloc_tty_struct、tty_lock。
 // 名称：tty_init_dev
 // 地址：0xc0553c4c
 // 组件：Linux

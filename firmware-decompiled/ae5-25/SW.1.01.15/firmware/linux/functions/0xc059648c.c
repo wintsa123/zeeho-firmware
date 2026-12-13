@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、dump_stack 的调用。
+// 功能：功能未能确认；SCSI的入队路径（scsi_queue_work），调用 dev_printk、dump_stack、queue_work_on。
 // 名称：scsi_queue_work
 // 地址：0xc059648c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_20007cb5 的操作。
+// 功能：功能未能确认；涉及按键回调，日志含“combined return-up button.close mcu and soc beat heart function”；写入全局状态 0x20007cb5。
 // 名称：FUN_08033c28
 // 地址：0x8033c28
 // 组件：GD32_APP

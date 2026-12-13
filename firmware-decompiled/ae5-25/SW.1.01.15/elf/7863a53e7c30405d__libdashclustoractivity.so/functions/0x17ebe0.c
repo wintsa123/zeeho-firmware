@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017e94a。
+// 功能：执行 Qt 元类型实例的析构处理。
 // 名称：Destruct
 // 地址：0x17ebe0
 // 组件：libdashclustoractivity.so

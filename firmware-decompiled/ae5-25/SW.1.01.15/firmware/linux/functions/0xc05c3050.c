@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_warn、__kmalloc 的调用。
+// 功能：功能未能确认；USB 设备的设置路径（usb_set_configuration），调用 dev_warn、__kmalloc、usb_autoresume_device。
 // 名称：usb_set_configuration
 // 地址：0xc05c3050
 // 组件：Linux

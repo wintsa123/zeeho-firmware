@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、QWidget::update 的调用。
+// 功能：功能未能确认；PkwhDataInfo slot_setItem1_updata 中可见请求重绘。
 // 名称：slot_setItem1_updata
 // 地址：0x130780
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configListItem::configListItem 的调用。
+// 功能：为 Qt 元类型实例创建存储并初始化。
 // 名称：Create
 // 地址：0x11bad8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __class_register、printk 的调用。
+// 功能：功能未能确认；输入设备的初始化路径（input_init），调用 __class_register、proc_mkdir、proc_create_data。
 // 名称：input_init
 // 地址：0xc07ecc98
 // 组件：Linux

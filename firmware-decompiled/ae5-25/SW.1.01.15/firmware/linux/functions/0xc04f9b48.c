@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、printk 的调用。
+// 功能：功能未能确认；YAFFS的清除路径（yaffs_clear_chunk_bits），调用 __memzero、software_udf。
 // 名称：yaffs_clear_chunk_bits
 // 地址：0xc04f9b48
 // 组件：Linux

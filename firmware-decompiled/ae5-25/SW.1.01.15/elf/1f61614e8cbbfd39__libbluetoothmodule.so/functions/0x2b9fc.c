@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：功能未能确认；蓝牙模块接口 bleGattResponseToAppResult 通过 LAB_0002ac58 间接转交，实际处理方法待核。
 // 名称：bleGattResponseToAppResult
 // 地址：0x2b9fc
 // 组件：libbluetoothmodule.so

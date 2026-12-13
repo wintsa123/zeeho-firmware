@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdev_prefix_printk 的调用。
+// 功能：功能未能确认；SCSI的检查路径（scsi_prep_state_check），调用 sdev_prefix_printk。
 // 名称：scsi_prep_state_check
 // 地址：0xc0599da4
 // 组件：Linux

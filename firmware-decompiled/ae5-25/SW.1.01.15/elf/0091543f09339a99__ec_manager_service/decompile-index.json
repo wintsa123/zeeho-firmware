@@ -916,10 +916,13 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x12d00.c",
-      "sha256": "d058f6713d4b2cabdecf5991df2f0cbd6c3dee2a5773648ff5fcfdc6646d373a",
+      "sha256": "10dbce7e99fd23af6df330d971ff13b69c1dae9c4fdbb5c894523ef5239ebb89",
       "unconfirmed": true,
       "truncated": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012db8、0x00012dc0）",
+      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0x12e4c",
@@ -3024,7 +3027,9 @@
       "relative_path": "functions/0x17c50.c",
       "sha256": "0501bc2c2b8542024570a7756e2628bb41c8b078826830ae36760de70dd86db7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00017c54）"
     },
     {
       "address": "0x17dac",

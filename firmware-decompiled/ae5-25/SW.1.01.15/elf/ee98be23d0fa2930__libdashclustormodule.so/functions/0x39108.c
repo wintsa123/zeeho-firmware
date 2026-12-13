@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT936Module::Calling 的调用。
+// 功能：蓝牙设备接口 callCalling 调用 BT936Module::Calling。
 // 名称：callCalling
 // 地址：0x39108
 // 组件：libdashclustormodule.so

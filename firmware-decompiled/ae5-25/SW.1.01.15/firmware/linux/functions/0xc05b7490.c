@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：功能未能确认；存储卡的读取路径（mmc_ioctl_cdrom_read_data），调用 __memzero、arm_copy_from_user、__kmalloc。
 // 名称：mmc_ioctl_cdrom_read_data
 // 地址：0xc05b7490
 // 组件：Linux

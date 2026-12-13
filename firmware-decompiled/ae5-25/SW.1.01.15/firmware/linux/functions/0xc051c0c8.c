@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、printk 的调用。
+// 功能：功能未能确认；块设备的申请路径（blk_peek_request），调用 blk_start_request、__blk_end_request_all。
 // 名称：blk_peek_request
 // 地址：0xc051c0c8
 // 组件：Linux

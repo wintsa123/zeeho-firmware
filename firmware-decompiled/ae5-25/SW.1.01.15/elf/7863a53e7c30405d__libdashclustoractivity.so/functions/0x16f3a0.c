@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、QString::QString 的调用。
+// 功能：菜单图标接口 GetTitleStr 调用 ConfigWord::GetInstance。
 // 名称：GetTitleStr
 // 地址：0x16f3a0
 // 组件：libdashclustoractivity.so

@@ -9,7 +9,7 @@
     "external": 700,
     "entries": 36258,
     "functions": 35558,
-    "unconfirmed": 8656,
+    "unconfirmed": 8655,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -288144,8 +288144,7 @@
       "mode": "Thumb",
       "qualified_name": "std::__throw_bad_weak_ptr",
       "relative_path": "functions/0x3edf24.c",
-      "sha256": "ed9876759a5fa7a206225ba2e3a8bc2681d113ea30f3ae90a03272d06c9468ca",
-      "unconfirmed": true,
+      "sha256": "4de874e3942cb268b7ca4d303d35c4548b729e30d2bc10a5f5aeb591f3bebb19",
       "status": "written"
     },
     {

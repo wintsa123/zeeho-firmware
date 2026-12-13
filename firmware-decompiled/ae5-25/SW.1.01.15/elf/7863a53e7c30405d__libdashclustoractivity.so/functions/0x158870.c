@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QWidget::isVisible 的调用。
+// 功能：无线设备 slots_enterWificonnect（无线网络） 中可见显示控件、隐藏控件。
 // 名称：slots_enterWificonnect
 // 地址：0x158870
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_copy_one、fuse_copy_finish 的调用。
+// 功能：功能未能确认；FUSE的写入路径（fuse_dev_do_write），调用 fuse_copy_one、fuse_copy_finish、fuse_notify_poll_wakeup。
 // 名称：fuse_dev_do_write
 // 地址：0xc04dfc24
 // 组件：Linux

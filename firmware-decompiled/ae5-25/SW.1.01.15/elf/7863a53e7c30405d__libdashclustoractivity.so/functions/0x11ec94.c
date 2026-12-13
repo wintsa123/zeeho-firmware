@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、Api_BtPhone::getInstance 的调用。
+// 功能：Music ReInit 中可见隐藏控件，间接调用目标待核。
 // 名称：ReInit
 // 地址：0x11ec94
 // 组件：libdashclustoractivity.so

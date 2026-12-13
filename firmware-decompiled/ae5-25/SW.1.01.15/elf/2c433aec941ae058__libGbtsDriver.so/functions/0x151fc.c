@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_store、coprocessor_load 的调用。
+// 功能：功能未能确认；入口落在非执行节 .gnu.version_r，可能是元数据。
 // 名称：FUN_000151fc
 // 地址：0x151fc
 // 组件：libGbtsDriver.so

@@ -9,7 +9,7 @@
     "external": 139,
     "entries": 503,
     "functions": 364,
-    "unconfirmed": 72,
+    "unconfirmed": 71,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -2060,8 +2060,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x17da8.c",
-      "sha256": "911fb87b723713dd8cc5f3dc1c84f4414416490ca4e85c91978eff169a24cbee",
-      "unconfirmed": true,
+      "sha256": "c73a3db9774801169bd5637a6c9fb6e0fc68fa2a0fdea7ab50dcdff3d7160944",
       "status": "written"
     },
     {
@@ -2592,7 +2591,9 @@
       "relative_path": "functions/0x1903c.c",
       "sha256": "aab6f71f8e60e9dba21ecf9fb41183c90f00acbee1b07a6e3579b6e0cbcd94a7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001904a）"
     },
     {
       "address": "0x19050",
@@ -2695,7 +2696,9 @@
       "qualified_name": "QMagicsoundAudioOutput::reset",
       "relative_path": "functions/0x190fe.c",
       "sha256": "76c56c2c9ffbe879901b3e112cfbf6f0b84688bf2d105bae37c34ca7f0617d6d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019102）"
     },
     {
       "address": "0x19104",
@@ -2977,7 +2980,9 @@
       "qualified_name": "QMagicsoundAudioInput::checkBytesReady",
       "relative_path": "functions/0x19a58.c",
       "sha256": "b4f44f298d2bef91e3d0088f6766c5a239d29b611684116d982635cc13fd224a",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019a66）"
     },
     {
       "address": "0x19a6c",
@@ -3070,7 +3075,9 @@
       "qualified_name": "QMagicsoundAudioInput::reset",
       "relative_path": "functions/0x19afe.c",
       "sha256": "2cd63cb657f58fdf84fe6a11522602e0698a46aeeadccec027c0dea3e53f307b",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00019b02）"
     },
     {
       "address": "0x19b04",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ldsem_down_write、ldsem_up_write 的调用。
+// 功能：功能未能确认；终端的释放路径（tty_ldisc_release），调用 ldsem_down_write、ldsem_up_write、tty_ldisc_kill。
 // 名称：tty_ldisc_release
 // 地址：0xc0557ec4
 // 组件：Linux

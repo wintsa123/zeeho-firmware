@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __irq_get_desc_lock、__irq_do_set_handler 的调用。
+// 功能：功能未能确认；中断管理的设置路径（irq_set_chained_handler_and_data），调用 __irq_get_desc_lock、__irq_do_set_handler、__irq_put_desc_unlock。
 // 名称：irq_set_chained_handler_and_data
 // 地址：0xc0440dc0
 // 组件：Linux

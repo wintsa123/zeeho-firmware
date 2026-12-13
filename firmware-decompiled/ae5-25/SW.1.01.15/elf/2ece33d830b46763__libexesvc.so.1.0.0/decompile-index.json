@@ -9,7 +9,7 @@
     "external": 96,
     "entries": 341,
     "functions": 245,
-    "unconfirmed": 41,
+    "unconfirmed": 38,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1672,8 +1672,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x421e51b4.c",
-      "sha256": "dc11a65cc440330b5cf86d58b8bd8123119edfd2b12be86811739a6528e10c27",
-      "unconfirmed": true,
+      "sha256": "77a2d6616072d6e07d84b5b6056233d7a61a4dfdebb8078c3291ac60a2b9b757",
       "status": "written"
     },
     {
@@ -1800,8 +1799,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x421e52ec.c",
-      "sha256": "73669b28bc797c1c01f00ee99d480e74f0c07215f005ad4dd98eb134abed812f",
-      "unconfirmed": true,
+      "sha256": "7c81c54436dcb8cd08f7117655b5f3586c6221ed35a64783ef740538dbc7a6ca",
       "status": "written"
     },
     {
@@ -1852,8 +1850,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x421e5396.c",
-      "sha256": "c24753605be256be7a3b2bf124a104d99ded3999d5aa4144604e203efeeed127",
-      "unconfirmed": true,
+      "sha256": "899a7ab61ae8f8a3a453b9ff571a0caa79401e3f4434abdc8ce0e5d2f134da18",
       "status": "written"
     },
     {

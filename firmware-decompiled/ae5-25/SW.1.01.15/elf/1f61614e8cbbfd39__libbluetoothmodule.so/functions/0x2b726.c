@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModuleImpl::BTIMPL_SetDenyConnection 的调用。
+// 功能：蓝牙模块接口 btSetDenyConnection 调用 BlueToothModuleImpl::BTIMPL_SetDenyConnection。
 // 名称：btSetDenyConnection
 // 地址：0x2b726
 // 组件：libbluetoothmodule.so

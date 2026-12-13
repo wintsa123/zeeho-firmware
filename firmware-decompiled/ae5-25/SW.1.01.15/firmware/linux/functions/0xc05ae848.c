@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、mtd_ooblayout_find_eccregion 的调用。
+// 功能：功能未能确认；NAND的读取路径（nand_read_subpage），调用 __udivsi3、mtd_ooblayout_find_eccregion、mtd_ooblayout_get_eccbytes。
 // 名称：nand_read_subpage
 // 地址：0xc05ae848
 // 组件：Linux

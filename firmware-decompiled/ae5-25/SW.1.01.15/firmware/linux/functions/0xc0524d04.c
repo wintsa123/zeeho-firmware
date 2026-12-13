@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_remove、__local_bh_enable_ip 的调用。
+// 功能：功能未能确认；块设备的释放路径（blk_free_devt.part.0），调用 idr_remove、__local_bh_enable_ip。
 // 名称：blk_free_devt.part.0
 // 地址：0xc0524d04
 // 组件：Linux

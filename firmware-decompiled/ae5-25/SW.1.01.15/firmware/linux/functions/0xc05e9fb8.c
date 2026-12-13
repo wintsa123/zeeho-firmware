@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、mutex_unlock 的调用。
+// 功能：功能未能确认；实时时钟的更新路径（rtc_update_irq_enable），调用 mutex_lock_interruptible、mutex_unlock、rtc_timer_remove。
 // 名称：rtc_update_irq_enable
 // 地址：0xc05e9fb8
 // 组件：Linux

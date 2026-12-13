@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；YAFFS的初始化路径（yaffs_init_raw_tnodes_and_objs），调用 software_udf、kmem_cache_alloc。
 // 名称：yaffs_init_raw_tnodes_and_objs
 // 地址：0xc04f7b60
 // 组件：Linux

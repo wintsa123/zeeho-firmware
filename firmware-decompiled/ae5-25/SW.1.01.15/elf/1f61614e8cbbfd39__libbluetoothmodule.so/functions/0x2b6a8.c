@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_A2dpsink 的调用。
+// 功能：蓝牙模块接口 btDisConnectProfileA2dp 调用 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_A2dpsink。
 // 名称：btDisConnectProfileA2dp
 // 地址：0x2b6a8
 // 组件：libbluetoothmodule.so

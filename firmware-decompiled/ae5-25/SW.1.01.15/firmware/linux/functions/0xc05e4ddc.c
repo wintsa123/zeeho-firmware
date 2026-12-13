@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、synchronize_sched 的调用。
+// 功能：功能未能确认；输入设备的打开路径（input_open_device），调用 mutex_lock_interruptible、synchronize_sched、mutex_unlock。
 // 名称：input_open_device
 // 地址：0xc05e4ddc
 // 组件：Linux

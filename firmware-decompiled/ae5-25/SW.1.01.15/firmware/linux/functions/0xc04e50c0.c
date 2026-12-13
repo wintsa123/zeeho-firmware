@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write_inode_now、fuse_release_common 的调用。
+// 功能：功能未能确认；FUSE的释放路径（fuse_release），调用 write_inode_now、fuse_release_common。
 // 名称：fuse_release
 // 地址：0xc04e50c0
 // 组件：Linux

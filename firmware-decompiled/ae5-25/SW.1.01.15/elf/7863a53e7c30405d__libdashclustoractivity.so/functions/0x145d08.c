@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::disconnect、QObject::disconnectImpl 的调用。
+// 功能：CustomFunction disconnectUpload 中可见断开信号连接。
 // 名称：disconnectUpload
 // 地址：0x145d08
 // 组件：libdashclustoractivity.so

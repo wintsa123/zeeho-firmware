@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：MCU 通信 mcucom_tx_tire_front_learn 中可见提交整型车辆属性。
 // 名称：mcucom_tx_tire_front_learn
 // 地址：0x51248
 // 组件：libmcucommodule.so

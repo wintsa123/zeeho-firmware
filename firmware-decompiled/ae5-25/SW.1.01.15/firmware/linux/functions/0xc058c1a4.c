@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、bitmap_allocate_region 的调用。
+// 功能：功能未能确认；DMA的标记路径（dma_mark_declared_memory_occupied），调用 bitmap_allocate_region。
 // 名称：dma_mark_declared_memory_occupied
 // 地址：0xc058c1a4
 // 组件：Linux

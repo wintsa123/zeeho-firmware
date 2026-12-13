@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：功能未能确认；USB 设备的添加路径（usb_add_config_only），调用 __memzero。
 // 名称：usb_add_config_only
 // 地址：0xc05cee6c
 // 组件：Linux

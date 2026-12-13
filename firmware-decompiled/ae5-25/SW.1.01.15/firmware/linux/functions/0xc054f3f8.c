@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 divider_get_val、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；时钟框架的设置路径（clk_divider_set_rate），调用 divider_get_val。
 // 名称：clk_divider_set_rate
 // 地址：0xc054f3f8
 // 组件：Linux

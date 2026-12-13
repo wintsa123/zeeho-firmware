@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、input_set_abs_params 的调用。
+// 功能：功能未能确认；输入设备的初始化路径（input_mt_init_slots），调用 __kmalloc、input_set_abs_params、copy_abs。
 // 名称：input_mt_init_slots
 // 地址：0xc05e7338
 // 组件：Linux

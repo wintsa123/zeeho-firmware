@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_wait_queue、schedule 的调用。
+// 功能：功能未能确认；NAND的获取路径（nand_get_device），调用 add_wait_queue、remove_wait_queue。
 // 名称：nand_get_device
 // 地址：0xc05ad7b0
 // 组件：Linux

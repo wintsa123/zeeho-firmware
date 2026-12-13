@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：MCU 通信 mcucom_getBluetoothModule_init（蓝牙） 中可见建立信号连接，间接调用目标待核。
 // 名称：mcucom_getBluetoothModule_init
 // 地址：0x43264
 // 组件：libmcucommodule.so

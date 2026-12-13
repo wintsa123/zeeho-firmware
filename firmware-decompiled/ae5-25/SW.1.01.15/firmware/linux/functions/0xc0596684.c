@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_set_medium_removal_part_0 的调用。
+// 功能：功能未能确认；SCSI的设置路径（scsi_set_medium_removal），调用 scsi_set_medium_removal_part_0。
 // 名称：scsi_set_medium_removal
 // 地址：0xc0596684
 // 组件：Linux

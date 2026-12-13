@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _set_bit 的调用。
+// 功能：功能未能确认；块设备的标记路径（blk_mq_hctx_mark_pending），调用 _set_bit。
 // 名称：blk_mq_hctx_mark_pending
 // 地址：0xc0520b0c
 // 组件：Linux

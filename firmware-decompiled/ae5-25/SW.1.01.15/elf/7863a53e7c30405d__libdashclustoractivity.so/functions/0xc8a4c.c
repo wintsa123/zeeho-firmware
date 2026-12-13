@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01 callOnTheLine 中可见写入图形文本、启动定时器、取本地化文本，间接调用目标待核。
 // 名称：callOnTheLine
 // 地址：0xc8a4c
 // 组件：libdashclustoractivity.so

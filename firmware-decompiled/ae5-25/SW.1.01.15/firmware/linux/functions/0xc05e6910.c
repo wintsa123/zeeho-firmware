@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；输入设备的复位路径（input_reset_device），调用 mutex_lock、_find_first_bit_le、_find_next_bit_le。
 // 名称：input_reset_device
 // 地址：0xc05e6910
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、getWifiMac 的调用。
+// 功能：MCU 通信 mcucom_tx_wifi_mac_addr_timeout 中可见提交字节型车辆属性、停止定时器。
 // 名称：mcucom_tx_wifi_mac_addr_timeout
 // 地址：0x4ee3c
 // 组件：libmcucommodule.so

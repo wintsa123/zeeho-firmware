@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplicationPrivate::checkInstance、QEventLoop::QEventLoop 的调用。
+// 功能：校验应用实例及线程上下文，进入 Qt 主事件循环，退出时处理 aboutToQuit 和待分发事件。
 // 名称：exec
 // 地址：0x4159b91a
 // 组件：libQt5Core.so.5.3.2

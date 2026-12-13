@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem2、IpcModule::get_ipc_setItem3 的调用。
+// 功能：功能未能确认；SetMessageBox ALL_OpenACCmode 中可见启动定时器。
 // 名称：ALL_OpenACCmode
 // 地址：0x174020
 // 组件：libdashclustoractivity.so

@@ -468,7 +468,9 @@
       "qualified_name": "QtConcurrent::ThreadEngineBase::startSingleThreaded",
       "relative_path": "functions/0x11b02.c",
       "sha256": "e8181d6a3924fddf115ecff32bedfc869d5fbc118ba960d579e5dc832b4ab02f",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00011b22）"
     },
     {
       "address": "0x11b24",
@@ -601,7 +603,9 @@
       "relative_path": "functions/0x11c22.c",
       "sha256": "17732f06bd89711753c0f14cb706e602530d03f3b9c2876eba1368c1d1a5d700",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00011c3c）"
     },
     {
       "address": "0x11c40",

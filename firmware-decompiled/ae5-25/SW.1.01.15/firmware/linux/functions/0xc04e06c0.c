@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule、__memzero 的调用。
+// 功能：功能未能确认；FUSE的读取路径（fuse_dev_do_read.constprop.0），调用 __memzero、fuse_copy_one、fuse_copy_finish。
 // 名称：fuse_dev_do_read.constprop.0
 // 地址：0xc04e06c0
 // 组件：Linux

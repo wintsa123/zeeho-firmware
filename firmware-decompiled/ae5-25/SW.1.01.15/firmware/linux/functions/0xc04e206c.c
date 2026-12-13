@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、software_udf 的调用。
+// 功能：功能未能确认；FUSE的创建路径（fuse_create_open），调用 software_udf、fuse_alloc_forget、fuse_file_alloc。
 // 名称：fuse_create_open
 // 地址：0xc04e206c
 // 组件：Linux

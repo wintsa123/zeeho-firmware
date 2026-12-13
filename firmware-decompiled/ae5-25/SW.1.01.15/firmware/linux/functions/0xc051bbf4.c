@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disk_map_sector_rcu、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；块设备的启动路径（blk_account_io_start），调用 disk_map_sector_rcu、part_round_stats。
 // 名称：blk_account_io_start
 // 地址：0xc051bbf4
 // 组件：Linux

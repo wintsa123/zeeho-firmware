@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、__regmap_init 的调用。
+// 功能：功能未能确认；设备资源管理的初始化路径（__devm_regmap_init），调用 devres_alloc_node、__regmap_init、devres_add。
 // 名称：__devm_regmap_init
 // 地址：0xc058d284
 // 组件：Linux

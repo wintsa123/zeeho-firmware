@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、printk 的调用。
+// 功能：功能未能确认；块设备的更新路径（blk_update_request），调用 ___ratelimit、blk_account_io_completion、bio_advance。
 // 名称：blk_update_request
 // 地址：0xc051b704
 // 组件：Linux

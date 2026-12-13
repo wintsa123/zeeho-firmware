@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_send_writepage 的调用。
+// 功能：功能未能确认；FUSE的刷新路径（fuse_flush_writepages），调用 fuse_send_writepage。
 // 名称：fuse_flush_writepages
 // 地址：0xc04e6268
 // 组件：Linux

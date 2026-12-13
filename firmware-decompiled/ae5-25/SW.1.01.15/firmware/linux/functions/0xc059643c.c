@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 class_find_device、get_device 的调用。
+// 功能：功能未能确认；SCSI的查找路径（scsi_host_lookup），调用 class_find_device、get_device、put_device。
 // 名称：scsi_host_lookup
 // 地址：0xc059643c
 // 组件：Linux

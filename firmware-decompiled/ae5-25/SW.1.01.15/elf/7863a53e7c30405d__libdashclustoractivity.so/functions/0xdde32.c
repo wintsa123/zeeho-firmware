@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VertifyFailed、MCUCOMModule::getInstance 的调用。
+// 功能：功能未能确认；PasswordULFB70 slot_VertifyTimeout 中可见停止定时器。
 // 名称：slot_VertifyTimeout
 // 地址：0xdde32
 // 组件：libdashclustoractivity.so

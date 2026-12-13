@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_ooblayout_get_eccbytes 的调用。
+// 功能：功能未能确认；NAND的读取路径（nand_read_page_swecc），调用 mtd_ooblayout_get_eccbytes。
 // 名称：nand_read_page_swecc
 // 地址：0xc05aec40
 // 组件：Linux

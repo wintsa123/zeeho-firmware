@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_paranoia_check、printk 的调用。
+// 功能：功能未能确认；终端的写入路径（tty_write），调用 tty_paranoia_check、tty_ldisc_ref_wait、tty_write_lock。
 // 名称：tty_write
 // 地址：0xc055224c
 // 组件：Linux

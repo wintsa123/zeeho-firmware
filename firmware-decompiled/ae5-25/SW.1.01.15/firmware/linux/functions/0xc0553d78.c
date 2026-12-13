@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；终端的打开路径（tty_open），调用 nonseekable_open、kmem_cache_alloc、get_current_tty。
 // 名称：tty_open
 // 地址：0xc0553d78
 // 组件：Linux

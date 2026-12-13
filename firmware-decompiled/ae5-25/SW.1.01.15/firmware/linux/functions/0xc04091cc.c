@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、arm_notify_die 的调用。
+// 功能：处理指令预取异常，错误分支打印异常信息并调用 arm_notify_die。
 // 名称：do_PrefetchAbort
 // 地址：0xc04091cc
 // 组件：Linux

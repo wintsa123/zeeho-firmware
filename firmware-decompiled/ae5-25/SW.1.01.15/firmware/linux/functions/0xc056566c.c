@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mutex_lock 的调用。
+// 功能：功能未能确认；串口的获取路径（uart_get_info），调用 __memzero、mutex_lock、jiffies_to_msecs。
 // 名称：uart_get_info
 // 地址：0xc056566c
 // 组件：Linux

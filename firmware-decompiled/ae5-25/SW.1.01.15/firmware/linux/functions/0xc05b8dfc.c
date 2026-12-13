@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、usb_get_hcd 的调用。
+// 功能：功能未能确认；USB 设备的分配路径（usb_alloc_dev），调用 kmem_cache_alloc、usb_get_hcd、device_initialize。
 // 名称：usb_alloc_dev
 // 地址：0xc05b8dfc
 // 组件：Linux

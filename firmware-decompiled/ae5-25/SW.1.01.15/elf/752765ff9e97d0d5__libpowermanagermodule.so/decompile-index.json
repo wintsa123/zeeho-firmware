@@ -9,7 +9,7 @@
     "external": 82,
     "entries": 278,
     "functions": 196,
-    "unconfirmed": 47,
+    "unconfirmed": 38,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1167,9 +1167,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<PowerManagerModule,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x142a8.c",
-      "sha256": "af1e9827ad9ddde724f40a316054bbeca8045d61c508796d2fe4787b6a13b1fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf87187ac071d5e227cf51631f8a62b8fc91cb79cb8930d71043286d7e23416e",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000142b0）"
     },
     {
       "address": "0x142b4",
@@ -1188,8 +1189,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x142d8.c",
-      "sha256": "9928487077b27d4a728b9de888cbff0a46e19e13efb9e646cb469f26f553bfd5",
-      "unconfirmed": true,
+      "sha256": "c6f2bc3e7d3afb9dff5f0459e61314721d2f194dd64c21148e5e5df642cf93b9",
       "status": "written"
     },
     {
@@ -1230,8 +1230,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x14338.c",
-      "sha256": "f843eb6b7a20f9e202be1052fda3581a84fd1873e85744ac3ff6bebb7d896648",
-      "unconfirmed": true,
+      "sha256": "bd92a09f2dea09cd61a3d181296e544bdc64c02e9e6a3cdccfdde27bbe2b61a7",
       "status": "written"
     },
     {
@@ -1251,8 +1250,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModulePlugin::getProperty",
       "relative_path": "functions/0x14370.c",
-      "sha256": "48a4d788eade75459a73b81232a81ea7f1dd4be36c55f47275822d9084d78847",
-      "unconfirmed": true,
+      "sha256": "6e4af5f4e40af9d4585426ed51901164a3a140cc7f9af918fc4b54490b72311f",
       "status": "written"
     },
     {
@@ -1262,8 +1260,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x14386.c",
-      "sha256": "412ae945fc26274c8b8273f159f3d67e68d495c7ba2a9811cadb9627a22d995f",
-      "unconfirmed": true,
+      "sha256": "751b89608fbfc516f13630ab7c854f1af971c2f39fb95cd4eaa6aaddee770f85",
       "status": "written"
     },
     {
@@ -1273,8 +1270,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x143a0.c",
-      "sha256": "4bcdc70ab0f26d3e18c7988a966f70e149aba78a5aa1de55ff97015bfeae2736",
-      "unconfirmed": true,
+      "sha256": "ddeb326f2a111d00c195180f8f0835bc9e71631ca8688877cd5fea9bfcea191b",
       "status": "written"
     },
     {
@@ -1478,8 +1474,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::shutDown",
       "relative_path": "functions/0x14ce8.c",
-      "sha256": "35dcc389bc2044c7bab22cf176c9fc8de2573202fbf07b9b1fefae9bf9372c87",
-      "unconfirmed": true,
+      "sha256": "b2826c56880fc21583d719600868e934813e51d1183cac01bdfa5c967cea8340",
       "status": "written"
     },
     {
@@ -1499,7 +1494,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::processVehicleSignal",
       "relative_path": "functions/0x14da0.c",
-      "sha256": "a82e8abbccc2b67a94e974983cf6d972cf6becca321359bd696d3b281bd50cad",
+      "sha256": "43b1510a505c5739c6caca3c2d3cc75bcf3fa3fe2b136120c1b11c720fc8698d",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1680,7 +1675,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::offStateEnter",
       "relative_path": "functions/0x16194.c",
-      "sha256": "b73cc52005fb765a6b83b6ab17760c8a45327bd2c35e31dab315c281b7f9a3ce",
+      "sha256": "150510d88e23dba92585477f28cd8554b8f935c3f5f6fb236af9025ce145643d",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1691,7 +1686,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::offStateExit",
       "relative_path": "functions/0x163d4.c",
-      "sha256": "ab74ea53961dc436f4ff74c0884a489d52681fcebe48de687036e3fd77baf051",
+      "sha256": "82ce67eed9a2cdfa6951ad5ce4a1ba472c5b68c52fbcde49e9b4285bc50fbfbd",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1702,7 +1697,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::connectSlots",
       "relative_path": "functions/0x16450.c",
-      "sha256": "cb3bb116987fc4ff40ca296aeb7c7659e4848c15d8a899f76a93e82ed45b050f",
+      "sha256": "288f5b0e247bd5aa12448b1c853ca4ea76547f64f26ffe54a640355e5b5fc507",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1735,8 +1730,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::disconnectSlots",
       "relative_path": "functions/0x1675c.c",
-      "sha256": "0cb1d36834b890f0f710ebf5f493721542950612ac049224b4143e7f6f26ab78",
-      "unconfirmed": true,
+      "sha256": "6fd3a76ae2b0ac160ca9d5c91ccdf7d26ed2c41e83105fb6fe6c793680106cea",
       "status": "written"
     },
     {
@@ -1798,7 +1792,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::normalBoot",
       "relative_path": "functions/0x16ac4.c",
-      "sha256": "32b70bc5a73208ea353d86578c7faf2d759fb8e9b6611617f8b2086164326426",
+      "sha256": "01a50174e830f25c20c1fabfd46469e389cc67ea4554d4b3cfe37f028ba66df2",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1809,7 +1803,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::wakeupBoot",
       "relative_path": "functions/0x16ae4.c",
-      "sha256": "f5418394bf996cc8c552eac3222661d868bf6bbd3aa8e90b08eab1d346ea1359",
+      "sha256": "e6f745efb6fde7a7c57560aed6a3e256a0476084037bb36083982a2d509e9e1c",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1820,7 +1814,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::accOff",
       "relative_path": "functions/0x16b04.c",
-      "sha256": "026241ba18e487e82bc5c437dfc0db7cf74ed37214fa13cce212abf7e4f9535b",
+      "sha256": "a43a02ddb511296abd294f05bb2de1d3c80b7cc0da3dca4ae393341fc418514d",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1831,7 +1825,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::batteryVoltageLevelUnnormal",
       "relative_path": "functions/0x16b24.c",
-      "sha256": "3b05a3dca8a4085d24649a7a8823c86359914de99766ad76118017ca5db3b2c5",
+      "sha256": "8e6d691ca6aa8530aa369dde3504576543dcc562ea1861fe15cfb8f858539568",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1842,7 +1836,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::accOn_batteryVoltageLevelNormal",
       "relative_path": "functions/0x16b44.c",
-      "sha256": "e7360ef02106b9dd515cc4a345895ec5d5a2d3eddf4fe8d6dea781af7f16e4ca",
+      "sha256": "5b07bdaa3cc489aaddec4f4114fc5372bfafef1ed7dd5d6ea1fd3e43c7590160",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1853,7 +1847,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doLTEWakeupTask",
       "relative_path": "functions/0x16b64.c",
-      "sha256": "273bad08bee37d280024762ccab7ab8ec4201c53e61a3de28832c87f294c462a",
+      "sha256": "06f1a828375170a33ad6804c0e0b5563e4acd3116c0b15dabac47e3a84ec83f1",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1864,7 +1858,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::dochargingTask",
       "relative_path": "functions/0x16b84.c",
-      "sha256": "4c50437bc0684bd4cc2bed4f9ebcd5253dce49ab490dd6b15f67d5c9c191aac2",
+      "sha256": "3a94821785b4c2f7a5768193d9cb5b022421eae56cd5ce85ba28435c0eed8942",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1875,7 +1869,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doWelcomeTask",
       "relative_path": "functions/0x16ba4.c",
-      "sha256": "b5ce24990c2662a4368932b112222757c1bcb3d52a2360536e5f5d7d317e5989",
+      "sha256": "857517b5e5cfa7a6283cba53134df3d457bb2633b3f7bec6980b7a30306fd2f9",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1886,7 +1880,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doRTCWakeupTask",
       "relative_path": "functions/0x16bc4.c",
-      "sha256": "e72d1102959badb3999d7acf798a01b3323ec87dc42768bc06c6517b79d049c9",
+      "sha256": "247acbbfe877cb531a2cbeaa51dd57d7e3994c44fef1c833d1e21c251692d912",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1897,7 +1891,7 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doMEMSWakeupTask",
       "relative_path": "functions/0x16be4.c",
-      "sha256": "73cd1ac8d13727b4c522aec685585d51a65f661610b7e05bbb71fdc76127716b",
+      "sha256": "537b9a10db94f6ea12040fa54388a5f54ac9d0813e2001a0dfe635da0b497266",
       "unconfirmed": true,
       "status": "written"
     },
@@ -1907,8 +1901,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16c04.c",
-      "sha256": "e26f5a4f274c6b5ffce740a51814362e1094cf5b95c65bdd80aaf3e5f7e6ffc0",
-      "unconfirmed": true,
+      "sha256": "2344a4786ecc57add9ba45ea8341aef8df8c3d9a0f89aea825d569283f0e7655",
       "status": "written"
     },
     {

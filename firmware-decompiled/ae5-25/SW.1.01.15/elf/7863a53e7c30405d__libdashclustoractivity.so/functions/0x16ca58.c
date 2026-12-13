@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardBottomBar NewChargeImg（充电） 中可见隐藏图形项、写入图形文本。
 // 名称：NewChargeImg
 // 地址：0x16ca58
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、warn_slowpath_fmt 的调用。
+// 功能：功能未能确认；高精度定时器的初始化路径（__hrtimer_init），调用 __memzero、warn_slowpath_fmt。
 // 名称：__hrtimer_init
 // 地址：0xc0444d88
 // 组件：Linux

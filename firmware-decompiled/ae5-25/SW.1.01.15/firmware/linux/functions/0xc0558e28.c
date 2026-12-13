@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_lock 的调用。
+// 功能：功能未能确认；终端的加锁路径（tty_lock_slave），调用 tty_lock。
 // 名称：tty_lock_slave
 // 地址：0xc0558e28
 // 组件：Linux

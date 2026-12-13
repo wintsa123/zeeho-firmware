@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；电源管理 processVehicleSignal 中可见启动定时器。
 // 名称：processVehicleSignal
 // 地址：0x14da0
 // 组件：libpowermanagermodule.so

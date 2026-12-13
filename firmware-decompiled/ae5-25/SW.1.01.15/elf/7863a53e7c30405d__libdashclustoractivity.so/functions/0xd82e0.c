@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、QSharedPointer 的调用。
+// 功能：功能未能确认；平台主题 NormalSence_ctrl 中可见停止定时器。
 // 名称：NormalSence_ctrl
 // 地址：0xd82e0
 // 组件：libdashclustoractivity.so

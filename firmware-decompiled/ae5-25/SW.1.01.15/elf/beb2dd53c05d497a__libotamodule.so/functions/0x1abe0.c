@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级服务 unlockShutDownState 中可见向 MCU 提交系统通知，间接调用目标待核。
 // 名称：unlockShutDownState
 // 地址：0x1abe0
 // 组件：libotamodule.so

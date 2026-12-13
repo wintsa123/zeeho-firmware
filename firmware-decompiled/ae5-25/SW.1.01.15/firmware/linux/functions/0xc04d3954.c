@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、squashfs_read_metadata 的调用。
+// 功能：功能未能确认；SquashFS的读取路径（squashfs_read_inode），调用 squashfs_read_metadata、squashfs_get_id、set_nlink。
 // 名称：squashfs_read_inode
 // 地址：0xc04d3954
 // 组件：Linux

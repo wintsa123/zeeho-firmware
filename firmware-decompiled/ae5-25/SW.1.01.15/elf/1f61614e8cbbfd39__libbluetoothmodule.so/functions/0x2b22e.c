@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 puVar1 偏移 1 处的操作。
+// 功能：为 Qt 元类型实例创建存储并初始化。
 // 名称：Create
 // 地址：0x2b22e
 // 组件：libbluetoothmodule.so

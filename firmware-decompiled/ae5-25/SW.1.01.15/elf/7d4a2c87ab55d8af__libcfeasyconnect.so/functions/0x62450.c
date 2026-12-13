@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::isVisible、QGraphicsItem::show 的调用。
+// 功能：基础主题 viewShowTireLight（轮胎） 中可见显示图形项。
 // 名称：viewShowTireLight
 // 地址：0x62450
 // 组件：libcfeasyconnect.so

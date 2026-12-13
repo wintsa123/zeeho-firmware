@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QElapsedTimer::start、QElapsedTimer::elapsed 的调用。
+// 功能：用 QElapsedTimer 统计已用时间，在时间预算内循环分派事件。
 // 名称：processEvents
 // 地址：0x41599c9c
 // 组件：libQt5Core.so.5.3.2

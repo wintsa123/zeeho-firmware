@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_set_handler_data、__irq_set_handler 的调用。
+// 功能：功能未能确认；中断管理的释放路径（irq_domain_free_irqs_top），调用 irq_set_handler_data、__irq_set_handler、irq_domain_free_irqs_common。
 // 名称：irq_domain_free_irqs_top
 // 地址：0xc0441f68
 // 组件：Linux

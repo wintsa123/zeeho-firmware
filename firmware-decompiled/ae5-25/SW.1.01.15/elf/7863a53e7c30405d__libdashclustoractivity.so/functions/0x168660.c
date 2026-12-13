@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::api_btPhone_isscan、QMessageLogger::debug 的调用。
+// 功能：功能未能确认；蓝牙设备搜索 StopScan 中可见停止定时器。
 // 名称：StopScan
 // 地址：0x168660
 // 组件：libdashclustoractivity.so

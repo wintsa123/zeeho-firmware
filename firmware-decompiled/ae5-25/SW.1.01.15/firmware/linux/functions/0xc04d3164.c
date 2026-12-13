@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagecache_get_page、squashfs_fill_page 的调用。
+// 功能：功能未能确认；SquashFS的复制路径（squashfs_copy_cache），调用 pagecache_get_page、squashfs_fill_page、unlock_page。
 // 名称：squashfs_copy_cache
 // 地址：0xc04d3164
 // 组件：Linux

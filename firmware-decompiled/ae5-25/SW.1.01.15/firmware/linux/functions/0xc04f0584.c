@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、bdevname 的调用。
+// 功能：功能未能确认；YAFFS的读取路径（yaffs_internal_read_super.constprop.0），调用 __memzero、yaffs_parse_options、get_mtd_device。
 // 名称：yaffs_internal_read_super.constprop.0
 // 地址：0xc04f0584
 // 组件：Linux

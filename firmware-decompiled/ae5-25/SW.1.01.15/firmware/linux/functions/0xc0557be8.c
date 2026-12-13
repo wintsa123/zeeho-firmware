@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up 的调用。
+// 功能：功能未能确认；终端的加锁路径（tty_ldisc_lock），调用 __wake_up、ldsem_down_write。
 // 名称：tty_ldisc_lock
 // 地址：0xc0557be8
 // 组件：Linux

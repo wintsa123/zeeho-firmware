@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_device_unbusy、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；SCSI的入队路径（__scsi_queue_insert），调用 scsi_device_unbusy、blk_requeue_request、kblockd_schedule_work。
 // 名称：__scsi_queue_insert
 // 地址：0xc059a654
 // 组件：Linux

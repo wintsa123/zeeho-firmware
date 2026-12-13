@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：功能未能确认；SCSI的分配路径（scsi_host_alloc），调用 kmem_cache_alloc、__kmalloc、__init_waitqueue_head。
 // 名称：scsi_host_alloc
 // 地址：0xc0595fdc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按字符索引检查字符串边界，在有效范围读取对应的 UTF-16 代码单元。
 // 名称：operator.cast.to.QChar
 // 地址：0xe0c02
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_new_obj 的调用。
+// 功能：功能未能确认；YAFFS的查找路径（yaffs_find_or_create_by_number），调用 yaffs_new_obj。
 // 名称：yaffs_find_or_create_by_number
 // 地址：0xc04f1b70
 // 组件：Linux

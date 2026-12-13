@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、QWidget::update 的调用。
+// 功能：功能未能确认；TimeSetting RightOperator 中可见请求重绘。
 // 名称：RightOperator
 // 地址：0x143a42
 // 组件：libdashclustoractivity.so

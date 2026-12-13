@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、software_udf 的调用。
+// 功能：功能未能确认；SCSI的归还路径（scsi_put_host_cmd_pool），调用 mutex_lock、software_udf、kmem_cache_destroy。
 // 名称：scsi_put_host_cmd_pool
 // 地址：0xc05956c4
 // 组件：Linux

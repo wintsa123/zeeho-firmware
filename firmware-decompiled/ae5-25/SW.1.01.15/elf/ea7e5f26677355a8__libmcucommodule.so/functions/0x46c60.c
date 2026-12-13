@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：解析车辆信息第一组，按条件发出轮速、瞬时电耗、转速和水温信号。
 // 名称：mcucom_rx_vehicle_info1_handle
 // 地址：0x46c60
 // 组件：libmcucommodule.so

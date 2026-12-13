@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：处理实时时钟上报，关联信号 MCUCOM_SIGNAL_DATETIME。
 // 名称：mcucom_rx_RTC_report_handle
 // 地址：0x46814
 // 组件：libmcucommodule.so

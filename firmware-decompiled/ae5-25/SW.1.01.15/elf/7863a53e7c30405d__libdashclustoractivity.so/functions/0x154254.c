@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeviceListDelegate::DeviceListDelegate、DeviceListView::DeviceListView 的调用。
+// 功能：蓝牙电话 InitListView 中可见隐藏控件。
 // 名称：InitListView
 // 地址：0x154254
 // 组件：libdashclustoractivity.so

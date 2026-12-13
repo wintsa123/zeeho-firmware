@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::activate、QMessageLogger::debug 的调用。
+// 功能：由 Upgrade::qt_metacall（0x186008）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_00185cd4
 // 地址：0x185cd4
 // 组件：libdashclustoractivity.so
@@ -24,12 +24,15 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 选择编号 0，后续由公共路径处理。
     case 0:
       iVar4 = 0;
       break;
+    // 选择编号 1，后续由公共路径处理。
     case 1:
       iVar4 = 1;
       break;
+    // 通过 Qt 元对象激活信号。
     case 2:
       uStack_14 = *(char **)param_4[1];
       pcStack_18 = Upgrade::staticMetaObject;
@@ -37,6 +40,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
                 ((QObject *)param_1,(QMetaObject *)Upgrade::staticMetaObject,2,
                  (void **)(aQStack_30 + 0x20));
       return;
+    // 通过 Qt 元对象激活信号。
     case 3:
       uStack_14 = *(char **)param_4[1];
       pcStack_18 = Upgrade::staticMetaObject;
@@ -44,6 +48,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
                 ((QObject *)param_1,(QMetaObject *)Upgrade::staticMetaObject,3,
                  (void **)(aQStack_30 + 0x20));
       return;
+    // 通过 Qt 元对象激活信号。
     case 4:
       uStack_14 = *(char **)param_4[1];
       pcStack_18 = Upgrade::staticMetaObject;
@@ -51,6 +56,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
                 ((QObject *)param_1,(QMetaObject *)Upgrade::staticMetaObject,4,
                  (void **)(aQStack_30 + 0x20));
       return;
+    // 通过 Qt 元对象激活信号。
     case 5:
       uStack_14 = *(char **)param_4[1];
       pcStack_18 = Upgrade::staticMetaObject;
@@ -58,9 +64,11 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
                 ((QObject *)param_1,(QMetaObject *)Upgrade::staticMetaObject,5,
                  (void **)(aQStack_30 + 0x20));
       return;
+    // 选择编号 6，后续由公共路径处理。
     case 6:
       iVar4 = 6;
       break;
+    // 通过 Qt 元对象激活信号。
     case 7:
       uStack_14 = *(char **)param_4[1];
       pcStack_18 = Upgrade::staticMetaObject;
@@ -68,6 +76,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
                 ((QObject *)param_1,(QMetaObject *)Upgrade::staticMetaObject,7,
                  (void **)(aQStack_30 + 0x20));
       return;
+    // 通过 Qt 元对象激活信号。
     case 8:
       uStack_14 = *(char **)param_4[1];
       pcStack_18 = Upgrade::staticMetaObject;
@@ -75,9 +84,11 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
                 ((QObject *)param_1,(QMetaObject *)Upgrade::staticMetaObject,8,
                  (void **)(aQStack_30 + 0x20));
       return;
+    // 选择编号 9，后续由公共路径处理。
     case 9:
       iVar4 = 9;
       break;
+    // 通过 Qt 元对象激活信号。
     case 10:
       uStack_14 = *(char **)param_4[1];
       pcStack_18 = Upgrade::staticMetaObject;
@@ -85,12 +96,15 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
                 ((QObject *)param_1,(QMetaObject *)Upgrade::staticMetaObject,10,
                  (void **)(aQStack_30 + 0x20));
       return;
+    // 选择编号 0xb，后续由公共路径处理。
     case 0xb:
       iVar4 = 0xb;
       break;
+    // 选择编号 0xc，后续由公共路径处理。
     case 0xc:
       iVar4 = 0xc;
       break;
+    // 通过 Qt 元对象激活信号。
     case 0xd:
       uStack_14 = *(char **)param_4[1];
       pcStack_18 = Upgrade::staticMetaObject;
@@ -98,6 +112,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
                 ((QObject *)param_1,(QMetaObject *)Upgrade::staticMetaObject,0xd,
                  (void **)(aQStack_30 + 0x20));
       return;
+    // 通过 Qt 元对象激活信号。
     case 0xe:
       uStack_14 = *(char **)param_4[1];
       pcStack_18 = Upgrade::staticMetaObject;
@@ -105,12 +120,15 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
                 ((QObject *)param_1,(QMetaObject *)Upgrade::staticMetaObject,0xe,
                  (void **)(aQStack_30 + 0x20));
       return;
+    // 选择编号 0xf，后续由公共路径处理。
     case 0xf:
       iVar4 = 0xf;
       break;
+    // 选择编号 0x10，后续由公共路径处理。
     case 0x10:
       iVar4 = 0x10;
       break;
+    // 调用槽 slot_appPhoneDownloadProgress。
     case 0x11:
       iVar3 = *(int *)param_4[1];
       pcStack_24 = (char *)0x1;
@@ -132,6 +150,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QWidget::update();
       }
       return;
+    // 调用槽 slot_appPrepareTransfer。
     case 0x12:
       iVar3 = *(int *)param_4[1];
       pcStack_24 = (char *)0x1;
@@ -160,6 +179,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         }
       }
       return;
+    // 调用槽 slot_transferDataProgress。
     case 0x13:
       iVar3 = *(int *)param_4[1];
       pcStack_24 = (char *)0x1;
@@ -181,6 +201,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QWidget::update();
       }
       return;
+    // 调用槽 slot_transferFinish。
     case 0x14:
       pcStack_24 = (char *)0x1;
       pcStack_20 = (char *)0x1b0;
@@ -201,6 +222,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QWidget::update();
       }
       return;
+    // 调用槽 slot_startVerifyDownloadMd5File。
     case 0x15:
       pcStack_24 = (char *)0x1;
       pcStack_20 = (char *)0x1ba;
@@ -221,6 +243,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QWidget::update();
       }
       return;
+    // 调用槽 slot_startVerifyDownloadMd5FileProgress。
     case 0x16:
       iVar3 = *(int *)param_4[1];
       pcStack_24 = (char *)0x1;
@@ -242,6 +265,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QWidget::update();
       }
       return;
+    // 调用槽 slot_finishedVerifyDownloadMd5File。
     case 0x17:
       iVar3 = *(int *)param_4[1];
       pcStack_24 = (char *)0x1;
@@ -270,6 +294,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         }
       }
       return;
+    // 调用槽 slot_startUnZIP。
     case 0x18:
       pcStack_24 = (char *)0x1;
       pcStack_20 = (char *)0x1dd;
@@ -290,6 +315,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QWidget::update();
       }
       return;
+    // 调用槽 slot_progressUnZIP。
     case 0x19:
       iVar3 = *(int *)param_4[1];
       pcStack_24 = (char *)0x1;
@@ -311,6 +337,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QWidget::update();
       }
       return;
+    // 调用槽 slot_finishedUnZIP。
     case 0x1a:
       pcStack_24 = (char *)0x1;
       pcStack_20 = (char *)0x1f1;
@@ -331,6 +358,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QWidget::update();
       }
       return;
+    // 调用槽 slot_startVerifyPackBinFile。
     case 0x1b:
       pcStack_24 = (char *)0x1;
       pcStack_20 = (char *)0x1fb;
@@ -351,6 +379,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QWidget::update();
       }
       return;
+    // 调用槽 slot_startVerifyPackBinFileProgress。
     case 0x1c:
       iVar3 = *(int *)param_4[1];
       pcStack_24 = (char *)0x1;
@@ -372,6 +401,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QWidget::update();
       }
       return;
+    // 调用槽 slot_finishedVerifyPackBinFile。
     case 0x1d:
       iVar3 = *(int *)param_4[1];
       pcStack_24 = (char *)0x1;
@@ -403,6 +433,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         }
       }
       return;
+    // 调用槽 slot_otaCancelOtaReq。
     case 0x1e:
       pcStack_24 = (char *)0x1;
       pcStack_20 = (char *)0x263;
@@ -422,6 +453,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
                   (*(SystemUpgradeBaseView **)(*(int *)(param_1 + 4) + 8));
       }
       return;
+    // 调用槽 slot_startPhoneAppOta。
     case 0x1f:
       iVar4 = *(int *)param_4[1];
       iStack_2c = 1;
@@ -451,6 +483,7 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QDebug::~QDebug(aQStack_30);
       }
       return;
+    // 调用槽 slot_connectFailed。
     case 0x20:
       pcStack_24 = (char *)0x1;
       pcStack_20 = (char *)0x221;
@@ -493,15 +526,19 @@ void FUN_00185cd4(Upgrade *param_1,int param_2,undefined4 param_3,undefined4 *pa
         }
       }
       return;
+    // 调用槽 slot_transferFailed。
     case 0x21:
       Upgrade::slot_transferFailed(param_1);
       return;
+    // 调用槽 slot_vertifyFailed。
     case 0x22:
       Upgrade::slot_vertifyFailed(param_1);
       return;
+    // 调用槽 slot_conditionFailed。
     case 0x23:
       Upgrade::slot_conditionFailed(param_1);
       return;
+    // 调用槽 slot_timeout。
     case 0x24:
       if (*(float *)(param_1 + 0xb0) < 1.0) {
         fVar1 = *(float *)(param_1 + 0xb0) + 0.02;

@@ -2788,7 +2788,8 @@
       "sha256": "2819e72c6a82e5266cc949a23c79a2eed492acd9e299ec3b6513892ac9ea05ac",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00017e20）"
     },
     {
       "address": "0x17e4c",
@@ -4468,7 +4469,8 @@
       "sha256": "1700f6a1222cd58fea24bf35643c84b93ac9c393f7ea68019801b003036ef9a7",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0001d80c）"
     },
     {
       "address": "0x1d81c",
@@ -4616,7 +4618,8 @@
       "sha256": "37e64a0cba016d64db1a783da85c504cce462f468216a273101eb5ff962ffa81",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0001dcde）"
     },
     {
       "address": "0x1dcf0",
@@ -4637,7 +4640,8 @@
       "sha256": "98302e762eb089c7e3cb57a26eacadaefee3b73cfaf60c744280b7ca17c807f3",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0001dd0c）"
     },
     {
       "address": "0x1dd18",
@@ -4693,7 +4697,9 @@
       "relative_path": "functions/0x1dd84.c",
       "sha256": "85b50724a624bad2156ded07632fbbf44e8c4baef20f43a88439660648a3166a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001dd8c）"
     },
     {
       "address": "0x1dd9c",
@@ -5272,7 +5278,9 @@
       "relative_path": "functions/0x1f6f0.c",
       "sha256": "ff3e5eb7b7912f82b839f4a74dca008ec864b8e099c6f5148ac80f3915122124",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001f750）"
     },
     {
       "address": "0x1f75c",
@@ -5436,7 +5444,8 @@
       "sha256": "bce8ecc9661490dc6c758dbd386ae6df7390d81a6ce704ee559bab38aac7c688",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0001fb3a）"
     },
     {
       "address": "0x1fb9c",

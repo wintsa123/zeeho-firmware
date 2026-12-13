@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：蓝牙模块 btSetDisconnectAndDenyA2dp 中可见读取已绑定设备列表。
 // 名称：btSetDisconnectAndDenyA2dp
 // 地址：0x300e4
 // 组件：libbluetoothmodule.so

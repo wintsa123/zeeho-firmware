@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __irq_get_desc_lock、warn_slowpath_fmt 的调用。
+// 功能：功能未能确认；中断管理的设置路径（irq_set_irq_wake），调用 __irq_get_desc_lock、warn_slowpath_fmt、set_irq_wake_real。
 // 名称：irq_set_irq_wake
 // 地址：0xc043f110
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、DeviceListBluetooth::getPairedDevice 的调用。
+// 功能：蓝牙模块接口 devicelistview_getPairedDevice 调用 DeviceListBluetooth::getPairedDevice。
 // 名称：devicelistview_getPairedDevice
 // 地址：0x2e21c
 // 组件：libbluetoothmodule.so

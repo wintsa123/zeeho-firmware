@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 ABS、eTCS、BSD、RCW、FCW 等指定菜单项检查取值是否越界，范围内或未命中名称时返回 0。
 // 名称：GetCtrlState
 // 地址：0x16f3ec
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、progressUnZIP 的调用。
+// 功能：升级服务 slots_finishedUnZIP 中可见停止定时器、上报解压进度。
 // 名称：slots_finishedUnZIP
 // 地址：0x17184
 // 组件：libotamodule.so

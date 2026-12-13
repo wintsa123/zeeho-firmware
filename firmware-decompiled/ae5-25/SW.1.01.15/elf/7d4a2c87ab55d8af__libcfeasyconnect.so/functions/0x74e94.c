@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QMessageLogger::debug 的调用。
+// 功能：仪表主控件 ate_logic_test 中可见隐藏控件、请求重绘、显示控件。
 // 名称：ate_logic_test
 // 地址：0x74e94
 // 组件：libcfeasyconnect.so

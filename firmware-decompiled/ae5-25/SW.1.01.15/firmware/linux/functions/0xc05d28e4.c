@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_next、software_udf 的调用。
+// 功能：功能未能确认；USB 设备的映射路径（usb_gadget_map_request_by_dev），调用 sg_next、software_udf、dev_err。
 // 名称：usb_gadget_map_request_by_dev
 // 地址：0xc05d28e4
 // 组件：Linux

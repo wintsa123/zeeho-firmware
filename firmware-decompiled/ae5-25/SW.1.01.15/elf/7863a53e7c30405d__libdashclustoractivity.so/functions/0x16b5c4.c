@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::GetInstance、MCUCOMModule::mcucom_get_PowerONandOFFStatus 的调用。
+// 功能：DashTheme04 viewShowChargingLight（充电） 中可见隐藏图形项、显示图形项，间接调用目标待核。
 // 名称：viewShowChargingLight
 // 地址：0x16b5c4
 // 组件：libdashclustoractivity.so

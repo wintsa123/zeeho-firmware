@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inc_nlink、sprintf 的调用。
+// 功能：功能未能确认；FUSE的添加路径（fuse_ctl_add_conn），调用 inc_nlink、fuse_ctl_add_dentry、fuse_ctl_remove_conn。
 // 名称：fuse_ctl_add_conn
 // 地址：0xc04e8434
 // 组件：Linux

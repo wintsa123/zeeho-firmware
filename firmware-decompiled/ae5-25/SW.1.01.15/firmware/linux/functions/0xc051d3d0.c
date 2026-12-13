@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_flush_cur_seq、blk_mq_add_to_requeue_list 的调用。
+// 功能：功能未能确认；块设备的刷新路径（blk_flush_complete_seq），调用 blk_flush_cur_seq、blk_mq_add_to_requeue_list、blk_mq_kick_requeue_list。
 // 名称：blk_flush_complete_seq
 // 地址：0xc051d3d0
 // 组件：Linux

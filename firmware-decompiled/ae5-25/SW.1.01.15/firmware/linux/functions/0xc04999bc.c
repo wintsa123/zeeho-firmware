@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_permission、fsnotify 的调用。
+// 功能：功能未能确认；虚拟文件系统的创建路径（vfs_create），调用 inode_permission。
 // 名称：vfs_create
 // 地址：0xc04999bc
 // 组件：Linux

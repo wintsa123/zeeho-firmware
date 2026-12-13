@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_disable_link_state、usb_enable_lpm 的调用。
+// 功能：功能未能确认；USB 设备的禁用路径（usb_disable_lpm），调用 usb_disable_link_state、usb_enable_lpm。
 // 名称：usb_disable_lpm
 // 地址：0xc05ba138
 // 组件：Linux

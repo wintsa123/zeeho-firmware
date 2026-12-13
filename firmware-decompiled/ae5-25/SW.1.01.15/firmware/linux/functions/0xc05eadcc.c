@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_init 的调用。
+// 功能：功能未能确认；实时时钟的准备路径（rtc_dev_prepare），调用 cdev_init。
 // 名称：rtc_dev_prepare
 // 地址：0xc05eadcc
 // 组件：Linux

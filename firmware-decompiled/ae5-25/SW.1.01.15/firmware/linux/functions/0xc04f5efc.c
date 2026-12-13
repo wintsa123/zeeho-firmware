@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs2_checkpt_flush_buffer、printk 的调用。
+// 功能：功能未能确认；YAFFS的关闭路径（yaffs_checkpt_close），调用 yaffs2_checkpt_flush_buffer。
 // 名称：yaffs_checkpt_close
 // 地址：0xc04f5efc
 // 组件：Linux

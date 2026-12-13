@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：分派蓝牙服务事件，处理服务就绪通知、停止自动连接等状态转换。
 // 名称：BTSrv_ServiceCBK
 // 地址：0x40958
 // 组件：libbluetoothmodule.so

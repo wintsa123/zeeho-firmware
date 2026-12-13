@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Music UpdateWidget 中可见更新标签文本、取本地化文本、请求重绘，间接调用目标待核。
 // 名称：UpdateWidget
 // 地址：0x11f654
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_init_queue、__scsi_init_queue 的调用。
+// 功能：功能未能确认；SCSI的分配路径（scsi_mq_alloc_queue），调用 blk_mq_init_queue、__scsi_init_queue。
 // 名称：scsi_mq_alloc_queue
 // 地址：0xc059b108
 // 组件：Linux

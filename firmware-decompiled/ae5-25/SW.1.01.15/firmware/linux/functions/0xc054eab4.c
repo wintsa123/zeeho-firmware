@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mutex_lock 的调用。
+// 功能：功能未能确认；时钟框架的注销路径（clk_unregister），调用 warn_slowpath_null、mutex_lock、debugfs_remove_recursive。
 // 名称：clk_unregister
 // 地址：0xc054eab4
 // 组件：Linux

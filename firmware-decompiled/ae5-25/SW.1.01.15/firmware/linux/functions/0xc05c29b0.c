@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、usb_get_descriptor 的调用。
+// 功能：功能未能确认；USB 设备的获取路径（usb_get_device_descriptor），调用 kmem_cache_alloc、usb_get_descriptor。
 // 名称：usb_get_device_descriptor
 // 地址：0xc05c29b0
 // 组件：Linux

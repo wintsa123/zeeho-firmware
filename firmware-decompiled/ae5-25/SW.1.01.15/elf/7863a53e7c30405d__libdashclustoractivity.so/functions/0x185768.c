@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::QPixmap、QLabel::setPixmap 的调用。
+// 功能：SystemUpgradeBaseView SelectBgImage 中可见替换标签图像。
 // 名称：SelectBgImage
 // 地址：0x185768
 // 组件：libdashclustoractivity.so

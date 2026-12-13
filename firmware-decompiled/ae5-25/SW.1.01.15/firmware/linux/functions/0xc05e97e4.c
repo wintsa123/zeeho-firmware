@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_simple_get、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；实时时钟的注册路径（rtc_device_register），调用 ida_simple_get、kmem_cache_alloc、ida_simple_remove。
 // 名称：rtc_device_register
 // 地址：0xc05e97e4
 // 组件：Linux

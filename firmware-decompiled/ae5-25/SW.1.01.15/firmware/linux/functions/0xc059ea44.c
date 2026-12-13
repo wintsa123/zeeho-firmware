@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、scsi_is_sdev_device 的调用。
+// 功能：功能未能确认；SCSI的生成输出路径（scsi_seq_show），调用 seq_puts、scsi_is_sdev_device、seq_printf。
 // 名称：scsi_seq_show
 // 地址：0xc059ea44
 // 组件：Linux

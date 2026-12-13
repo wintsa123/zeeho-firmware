@@ -1,4 +1,4 @@
-// 功能：调用 QToolBar::orientationChanged 处理状态变化。
+// 功能：由 QToolBar::qt_metacall（0x419014f0）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_41900cea
 // 地址：0x41900cea
 // 组件：libQt5Widgets.so.5.3.2
@@ -19,6 +19,7 @@ void FUN_41900cea(QToolBar *param_1,int param_2,undefined4 param_3,undefined4 *p
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 通过 Qt 元对象激活信号。
     case 0:
       _uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -26,6 +27,7 @@ void FUN_41900cea(QToolBar *param_1,int param_2,undefined4 param_3,undefined4 *p
       QMetaObject::activate
                 ((QObject *)param_1,(QMetaObject *)&QToolBar::staticMetaObject,0,&pbStack_10);
       return;
+    // 通过 Qt 元对象激活信号。
     case 1:
       pbStack_10 = (byte *)0x0;
       puStack_c = (uint3 *)&bStack_11;
@@ -34,6 +36,7 @@ void FUN_41900cea(QToolBar *param_1,int param_2,undefined4 param_3,undefined4 *p
       QMetaObject::activate
                 ((QObject *)param_1,(QMetaObject *)&QToolBar::staticMetaObject,1,&pbStack_10);
       return;
+    // 通过 Qt 元对象激活信号。
     case 2:
       _uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -41,12 +44,15 @@ void FUN_41900cea(QToolBar *param_1,int param_2,undefined4 param_3,undefined4 *p
       QMetaObject::activate
                 ((QObject *)param_1,(QMetaObject *)&QToolBar::staticMetaObject,2,&pbStack_10);
       return;
+    // 从参数表取值并调用 orientationChanged。
     case 3:
       QToolBar::orientationChanged(param_1,*(undefined4 *)param_4[1]);
       return;
+    // 从参数表取值并调用 iconSizeChanged。
     case 4:
       QToolBar::iconSizeChanged(param_1,(QSize *)param_4[1]);
       return;
+    // 通过 Qt 元对象激活信号。
     case 5:
       _uStack_14 = *(undefined4 *)param_4[1];
       puStack_c = &uStack_14;
@@ -54,6 +60,7 @@ void FUN_41900cea(QToolBar *param_1,int param_2,undefined4 param_3,undefined4 *p
       QMetaObject::activate
                 ((QObject *)param_1,(QMetaObject *)&QToolBar::staticMetaObject,5,&pbStack_10);
       return;
+    // 通过 Qt 元对象激活信号。
     case 6:
       pbStack_10 = (byte *)0x0;
       puStack_c = (uint3 *)&bStack_11;
@@ -62,15 +69,19 @@ void FUN_41900cea(QToolBar *param_1,int param_2,undefined4 param_3,undefined4 *p
       QMetaObject::activate
                 ((QObject *)param_1,(QMetaObject *)&QToolBar::staticMetaObject,6,&pbStack_10);
       return;
+    // 分派至 visibilityChanged。
     case 7:
       QToolBar::visibilityChanged(SUB41(param_1,0));
       return;
+    // 分派至 setIconSize。
     case 8:
       QToolBar::setIconSize((QSize *)param_1);
       return;
+    // 从参数表取值并调用 setToolButtonStyle。
     case 9:
       QToolBar::setToolButtonStyle(param_1,*(undefined4 *)param_4[1]);
       return;
+    // 调用 FUN_418739be 处理参数表中的数据。
     case 10:
       pbStack_10 = (byte *)param_4[1];
       bVar1 = *pbStack_10;
@@ -85,9 +96,11 @@ void FUN_41900cea(QToolBar *param_1,int param_2,undefined4 param_3,undefined4 *p
       }
       QWidget::show(this);
       return;
+    // 调用 FUN_41900cd4 处理参数表中的数据。
     case 0xb:
       FUN_41900cd4(*(undefined4 *)(param_1 + 4),param_4[1]);
       return;
+    // 调用 FUN_419008cc 处理参数表中的数据。
     case 0xc:
       FUN_419008cc(*(undefined4 *)(param_1 + 4),*(undefined4 *)param_4[1]);
       return;

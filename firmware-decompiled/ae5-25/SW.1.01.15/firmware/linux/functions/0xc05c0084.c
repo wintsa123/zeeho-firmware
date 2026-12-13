@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hcd_alloc_coherent、warn_slowpath_fmt 的调用。
+// 功能：功能未能确认；USB 设备的映射路径（usb_hcd_map_urb_for_dma），调用 hcd_alloc_coherent、warn_slowpath_fmt、warn_slowpath_null。
 // 名称：usb_hcd_map_urb_for_dma
 // 地址：0xc05c0084
 // 组件：Linux

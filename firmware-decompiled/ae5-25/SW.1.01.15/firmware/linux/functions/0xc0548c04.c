@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpio_check_first、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；GPIO 引脚的设置路径（gpio_set_master），调用 gpio_check_first。
 // 名称：gpio_set_master
 // 地址：0xc0548c04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_device 的调用。
+// 功能：功能未能确认；I²C 总线的释放路径（i2c_release_client），调用 put_device。
 // 名称：i2c_release_client
 // 地址：0xc05ebd18
 // 组件：Linux

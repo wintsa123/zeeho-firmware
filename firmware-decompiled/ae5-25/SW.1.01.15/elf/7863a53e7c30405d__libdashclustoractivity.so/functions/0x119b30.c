@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::update 的调用。
+// 功能：功能未能确认；FirstBaseWidget UpdateWidget 中可见请求重绘。
 // 名称：UpdateWidget
 // 地址：0x119b30
 // 组件：libdashclustoractivity.so

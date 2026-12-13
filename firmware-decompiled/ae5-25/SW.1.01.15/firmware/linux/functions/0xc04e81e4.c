@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、d_alloc_name 的调用。
+// 功能：功能未能确认；FUSE的添加路径（fuse_ctl_add_dentry），调用 software_udf、d_alloc_name、new_inode。
 // 名称：fuse_ctl_add_dentry
 // 地址：0xc04e81e4
 // 组件：Linux

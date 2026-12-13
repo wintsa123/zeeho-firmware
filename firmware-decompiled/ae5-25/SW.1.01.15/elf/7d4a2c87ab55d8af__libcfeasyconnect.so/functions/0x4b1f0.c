@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：DashTheme01 ShowPhone 中可见显示图形项、隐藏图形项、写入图形文本。
 // 名称：ShowPhone
 // 地址：0x4b1f0
 // 组件：libcfeasyconnect.so

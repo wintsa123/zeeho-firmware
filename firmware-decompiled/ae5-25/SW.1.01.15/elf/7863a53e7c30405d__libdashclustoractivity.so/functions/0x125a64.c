@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：ZeehoSet ShowChildView 中可见显示控件、隐藏控件，间接调用目标待核。
 // 名称：ShowChildView
 // 地址：0x125a64
 // 组件：libdashclustoractivity.so

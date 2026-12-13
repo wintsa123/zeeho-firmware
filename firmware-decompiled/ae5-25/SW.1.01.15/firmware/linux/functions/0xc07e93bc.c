@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open_softirq、__cpuhp_setup_state 的调用。
+// 功能：功能未能确认；块设备的初始化路径（blk_softirq_init），调用 open_softirq、__cpuhp_setup_state。
 // 名称：blk_softirq_init
 // 地址：0xc07e93bc
 // 组件：Linux

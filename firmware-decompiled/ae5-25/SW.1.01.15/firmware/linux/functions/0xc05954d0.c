@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、put_device 的调用。
+// 功能：功能未能确认；SCSI的归还路径（scsi_device_put），调用 module_put、put_device。
 // 名称：scsi_device_put
 // 地址：0xc05954d0
 // 组件：Linux

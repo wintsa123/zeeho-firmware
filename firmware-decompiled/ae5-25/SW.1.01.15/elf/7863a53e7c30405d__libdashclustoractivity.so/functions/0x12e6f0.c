@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：RideDataInfo slot_MCU_SIGNAL_RIDE_INFO_RECORD 中可见停止定时器、请求重绘。
 // 名称：slot_MCU_SIGNAL_RIDE_INFO_RECORD
 // 地址：0x12e6f0
 // 组件：libdashclustoractivity.so

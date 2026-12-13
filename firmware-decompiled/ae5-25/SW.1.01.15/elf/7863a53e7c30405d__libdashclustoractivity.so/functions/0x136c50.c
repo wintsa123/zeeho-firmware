@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::api_getCalltime、QString 的调用。
+// 功能：功能未能确认；DialogConnect slot_callProcessingTimeOut 中可见请求重绘。
 // 名称：slot_callProcessingTimeOut
 // 地址：0x136c50
 // 组件：libdashclustoractivity.so

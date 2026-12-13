@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down、console_unlock 的调用。
+// 功能：功能未能确认；控制台的启动路径（console_start），调用 console_unlock。
 // 名称：console_start
 // 地址：0xc043de88
 // 组件：Linux

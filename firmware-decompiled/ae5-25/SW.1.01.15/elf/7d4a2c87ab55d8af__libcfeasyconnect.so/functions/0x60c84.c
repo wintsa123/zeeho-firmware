@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：基础主题 viewHideLockDialog（对话框） 中可见隐藏控件。
 // 名称：viewHideLockDialog
 // 地址：0x60c84
 // 组件：libcfeasyconnect.so

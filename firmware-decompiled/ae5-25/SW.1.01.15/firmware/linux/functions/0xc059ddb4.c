@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_add、dev_err 的调用。
+// 功能：功能未能确认；SCSI的添加路径（scsi_sysfs_add_sdev），调用 device_add、dev_err、transport_add_device。
 // 名称：scsi_sysfs_add_sdev
 // 地址：0xc059ddb4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、QSharedPointer 的调用。
+// 功能：功能未能确认；PkwhDataInfo RightOperator 中可见请求重绘，间接调用目标待核。
 // 名称：RightOperator
 // 地址：0x1309b4
 // 组件：libdashclustoractivity.so

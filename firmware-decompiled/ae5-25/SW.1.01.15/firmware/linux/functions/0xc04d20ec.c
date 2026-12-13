@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__bread_gfp 的调用。
+// 功能：为 SquashFS 数据读取准备块缓冲和内存，按压缩标记处理读取结果。
 // 名称：squashfs_read_data
 // 地址：0xc04d20ec
 // 组件：Linux

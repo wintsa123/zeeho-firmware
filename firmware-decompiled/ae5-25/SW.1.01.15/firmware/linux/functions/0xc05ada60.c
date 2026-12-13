@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_check_erased_ecc_chunk 的调用。
+// 功能：功能未能确认；NAND的读取路径（nand_read_page_syndrome），调用 nand_check_erased_ecc_chunk。
 // 名称：nand_read_page_syndrome
 // 地址：0xc05ada60
 // 组件：Linux

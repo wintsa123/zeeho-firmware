@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、yaffs_check_chunk_bit 的调用。
+// 功能：功能未能确认；YAFFS的查找路径（yaffs_find_chunk_in_group），调用 __aeabi_uidivmod、yaffs_check_chunk_bit、yaffs_rd_chunk_tags_nand。
 // 名称：yaffs_find_chunk_in_group
 // 地址：0xc04f0c54
 // 组件：Linux

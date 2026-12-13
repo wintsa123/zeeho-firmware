@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_proc_entry 的调用。
+// 功能：功能未能确认；SCSI的退出路径（scsi_exit_procfs），调用 remove_proc_entry。
 // 名称：scsi_exit_procfs
 // 地址：0xc059ef04
 // 组件：Linux

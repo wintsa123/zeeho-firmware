@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_get_phase 的调用。
+// 功能：功能未能确认；时钟框架的获取路径（clk_get_phase），调用 clk_core_get_phase。
 // 名称：clk_get_phase
 // 地址：0xc054e570
 // 组件：Linux

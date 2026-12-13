@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_read_time、mutex_lock_interruptible 的调用。
+// 功能：功能未能确认；实时时钟的读取路径（__rtc_read_alarm），调用 rtc_read_time、mutex_lock_interruptible、mutex_unlock。
 // 名称：__rtc_read_alarm
 // 地址：0xc05ea268
 // 组件：Linux

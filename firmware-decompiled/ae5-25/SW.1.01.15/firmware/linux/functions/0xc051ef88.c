@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_next、warn_slowpath_fmt 的调用。
+// 功能：功能未能确认；块设备的映射路径（blk_rq_map_sg），调用 sg_next、warn_slowpath_fmt、__memzero。
 // 名称：blk_rq_map_sg
 // 地址：0xc051ef88
 // 组件：Linux

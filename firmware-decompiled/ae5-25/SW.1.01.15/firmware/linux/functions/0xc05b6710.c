@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memdup_user、__memzero 的调用。
+// 功能：功能未能确认；存储卡的读取路径（mmc_ioctl_dvd_read_struct），调用 memdup_user、__memzero、kmem_cache_alloc。
 // 名称：mmc_ioctl_dvd_read_struct
 // 地址：0xc05b6710
 // 组件：Linux

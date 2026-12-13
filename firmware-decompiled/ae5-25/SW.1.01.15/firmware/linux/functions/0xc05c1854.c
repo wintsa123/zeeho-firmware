@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；USB 设备的恢复路径（usb_anchor_resume_wakeups），调用 __wake_up。
 // 名称：usb_anchor_resume_wakeups
 // 地址：0xc05c1854
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_cache_string、device_create_file 的调用。
+// 功能：功能未能确认；USB 设备的创建路径（usb_create_sysfs_intf_files），调用 usb_cache_string、device_create_file。
 // 名称：usb_create_sysfs_intf_files
 // 地址：0xc05c6f44
 // 组件：Linux

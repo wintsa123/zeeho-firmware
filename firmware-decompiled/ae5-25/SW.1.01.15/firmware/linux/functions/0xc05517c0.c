@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_chrdev_region、mutex_lock 的调用。
+// 功能：功能未能确认；终端的注销路径（tty_unregister_driver），调用 unregister_chrdev_region、mutex_lock、mutex_unlock。
 // 名称：tty_unregister_driver
 // 地址：0xc05517c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、WifiControlPrivate::enable 的调用。
+// 功能：无线连接接口 enable 调用 WifiControlPrivate::enable。
 // 名称：enable
 // 地址：0x56fa0
 // 组件：libapis.so.1.0.0

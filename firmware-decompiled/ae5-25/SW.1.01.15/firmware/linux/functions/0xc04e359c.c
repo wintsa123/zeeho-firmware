@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_page_dirty_lock、HintPreloadData 的调用。
+// 功能：功能未能确认；FUSE的释放路径（fuse_release_user_pages），调用 set_page_dirty_lock、__put_page。
 // 名称：fuse_release_user_pages
 // 地址：0xc04e359c
 // 组件：Linux

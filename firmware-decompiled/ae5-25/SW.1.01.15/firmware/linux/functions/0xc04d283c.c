@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up 的调用。
+// 功能：归还 SquashFS 缓存项，满足条件时唤醒等待者。
 // 名称：squashfs_cache_put
 // 地址：0xc04d283c
 // 组件：Linux

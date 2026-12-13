@@ -504,7 +504,9 @@
       "relative_path": "functions/0x11b98.c",
       "sha256": "0b3f9b80b0ea0f0ada49bfa046822d3125cf79c7c8d2752c1c0ed64d2a0abd02",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00011bd8）"
     },
     {
       "address": "0x11e54",

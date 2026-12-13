@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、fuse_getxattr 的调用。
+// 功能：功能未能确认；FUSE的获取路径（fuse_get_acl），调用 kmem_cache_alloc、fuse_getxattr、posix_acl_from_xattr。
 // 名称：fuse_get_acl
 // 地址：0xc04e88c8
 // 组件：Linux

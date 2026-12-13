@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide 的调用。
+// 功能：FnClickDialog updataVolumeHide（音量） 中可见隐藏控件。
 // 名称：updataVolumeHide
 // 地址：0x10e3b2
 // 组件：libdashclustoractivity.so

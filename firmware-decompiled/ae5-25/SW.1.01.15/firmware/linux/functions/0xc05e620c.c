@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；输入设备的注销路径（__input_unregister_device），调用 mutex_lock、mutex_unlock、input_dev_release_keys_part_0。
 // 名称：__input_unregister_device
 // 地址：0xc05e620c
 // 组件：Linux

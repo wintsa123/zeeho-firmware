@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_register、__class_register 的调用。
+// 功能：功能未能确认；SCSI的注册路径（scsi_sysfs_register），调用 bus_register、__class_register、bus_unregister。
 // 名称：scsi_sysfs_register
 // 地址：0xc059dd5c
 // 组件：Linux

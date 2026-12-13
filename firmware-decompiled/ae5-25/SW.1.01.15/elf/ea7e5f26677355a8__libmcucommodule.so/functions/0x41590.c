@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按低字节在前的顺序组合三个字节，保留低 24 位数据。
 // 名称：combinByteToTHREEBYTE
 // 地址：0x41590
 // 组件：libmcucommodule.so

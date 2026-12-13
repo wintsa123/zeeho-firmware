@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在调用方提供的存储中构造 Qt 元类型实例。
 // 名称：Construct
 // 地址：0x2b0b4
 // 组件：libbluetoothmodule.so

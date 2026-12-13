@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、setattr_prepare 的调用。
+// 功能：功能未能确认；YAFFS的设置属性路径（yaffs_setattr），调用 setattr_prepare、setattr_copy、truncate_setsize。
 // 名称：yaffs_setattr
 // 地址：0xc04ee5f0
 // 组件：Linux

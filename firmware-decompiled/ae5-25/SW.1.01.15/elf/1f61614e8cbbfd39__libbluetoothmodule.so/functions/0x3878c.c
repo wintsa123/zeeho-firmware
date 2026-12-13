@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。
+// 功能：按设备地址、蓝牙协议和连接状态分派回调，断连时按协议处理电话资源、通讯录和播放器状态。
 // 名称：BTSrv_ConnectionCBK
 // 地址：0x3878c
 // 组件：libbluetoothmodule.so

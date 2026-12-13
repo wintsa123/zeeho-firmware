@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModuleImpl::BTIMPL_GetHidConnectionState 的调用。
+// 功能：蓝牙模块接口 btGetHidConnectionState 调用 BlueToothModuleImpl::BTIMPL_GetHidConnectionState。
 // 名称：btGetHidConnectionState
 // 地址：0x2b720
 // 组件：libbluetoothmodule.so

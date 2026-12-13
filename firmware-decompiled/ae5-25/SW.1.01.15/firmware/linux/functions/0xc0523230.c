@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_add 的调用。
+// 功能：功能未能确认；块设备的注册路径（blk_mq_register_hctx），调用 kobject_add。
 // 名称：blk_mq_register_hctx
 // 地址：0xc0523230
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_jiffies_64、forget_all_cached_acls 的调用。
+// 功能：功能未能确认；FUSE的更新路径（fuse_update_attributes），调用 get_jiffies_64、forget_all_cached_acls、fuse_do_getattr。
 // 名称：fuse_update_attributes
 // 地址：0xc04e27b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取 OTAControl 并连接升级过程的 Qt 事件，建立模块的进度与状态通知路径。
 // 名称：initial
 // 地址：0x17ddc
 // 组件：libotamodule.so

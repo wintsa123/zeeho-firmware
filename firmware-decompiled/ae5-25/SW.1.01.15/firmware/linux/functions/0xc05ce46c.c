@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_control_msg 的调用。
+// 功能：功能未能确认；USB 设备的初始化路径（usb_stor_euscsi_init），调用 usb_stor_control_msg。
 // 名称：usb_stor_euscsi_init
 // 地址：0xc05ce46c
 // 组件：Linux

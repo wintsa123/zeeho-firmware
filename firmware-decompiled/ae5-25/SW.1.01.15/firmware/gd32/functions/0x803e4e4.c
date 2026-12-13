@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：创建空闲任务并检查定时服务任务的创建结果，满足条件后启动调度。
 // 名称：FUN_0803e4e4
 // 地址：0x803e4e4
 // 组件：GD32_APP

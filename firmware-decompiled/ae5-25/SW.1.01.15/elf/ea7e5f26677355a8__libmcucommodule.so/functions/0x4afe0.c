@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：将前后轮温度整理为向量，按条件发出轮胎温度信号并记录两路读数。
 // 名称：mcucom_rx_tire_temp
 // 地址：0x4afe0
 // 组件：libmcucommodule.so

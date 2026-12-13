@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_bad_inode、write_inode_now 的调用。
+// 功能：功能未能确认；FUSE的刷新路径（fuse_flush），调用 is_bad_inode、write_inode_now、down_write。
 // 名称：fuse_flush
 // 地址：0xc04e4f80
 // 组件：Linux

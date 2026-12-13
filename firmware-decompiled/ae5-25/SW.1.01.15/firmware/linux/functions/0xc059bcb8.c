@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_host_device、scsi_device_lookup_by_target 的调用。
+// 功能：功能未能确认；SCSI的探测路径（scsi_probe_and_add_lun），调用 scsi_is_host_device、scsi_device_lookup_by_target、scsi_alloc_sdev。
 // 名称：scsi_probe_and_add_lun
 // 地址：0xc059bcb8
 // 组件：Linux

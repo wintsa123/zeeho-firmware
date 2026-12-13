@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_device_alloc、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；平台设备的注册路径（platform_device_register_full），调用 platform_device_alloc、kmem_cache_alloc、platform_device_add_resources。
 // 名称：platform_device_register_full
 // 地址：0xc0586be4
 // 组件：Linux

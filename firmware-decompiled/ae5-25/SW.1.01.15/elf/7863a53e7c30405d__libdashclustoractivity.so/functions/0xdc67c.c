@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::QTimer、Connection 的调用。
+// 功能：功能未能确认；PasswordUL InitTimer 中可见启动定时器。
 // 名称：InitTimer
 // 地址：0xdc67c
 // 组件：libdashclustoractivity.so

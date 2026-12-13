@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按编码模式和微型二维码版本查表读取长度指示字段的位数。
 // 名称：MQRspec_lengthIndicator
 // 地址：0x179f08
 // 组件：libdashclustoractivity.so

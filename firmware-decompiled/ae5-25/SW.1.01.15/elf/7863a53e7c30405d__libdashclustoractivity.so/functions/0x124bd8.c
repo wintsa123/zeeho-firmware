@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QList 的调用。
+// 功能：CallInfo slot_btphone_finish_history 中可见停止定时器、请求重绘，间接调用目标待核。
 // 名称：slot_btphone_finish_history
 // 地址：0x124bd8
 // 组件：libdashclustoractivity.so

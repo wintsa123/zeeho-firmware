@@ -843,7 +843,9 @@
       "relative_path": "functions/0x13030.c",
       "sha256": "4fc253dd255280f146f50e27b46935b67eaf3103ce81a255c181de6c0653c8a7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00013070）"
     },
     {
       "address": "0x132e0",

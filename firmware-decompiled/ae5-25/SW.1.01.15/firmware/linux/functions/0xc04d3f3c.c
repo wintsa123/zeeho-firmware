@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；SquashFS的查找路径（squashfs_lookup），调用 kmem_cache_alloc、squashfs_read_metadata、d_splice_alias。
 // 名称：squashfs_lookup
 // 地址：0xc04d3f3c
 // 组件：Linux

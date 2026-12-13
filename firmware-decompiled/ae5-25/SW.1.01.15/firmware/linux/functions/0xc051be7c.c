@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、blk_recalc_rq_segments 的调用。
+// 功能：功能未能确认；块设备的插入路径（blk_insert_cloned_request），调用 blk_recalc_rq_segments、blk_account_io_start、blk_mq_insert_request。
 // 名称：blk_insert_cloned_request
 // 地址：0xc051be7c
 // 组件：Linux

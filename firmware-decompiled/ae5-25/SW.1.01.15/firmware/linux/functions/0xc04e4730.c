@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；FUSE的写入路径（fuse_write_file_get.constprop.0），调用 warn_slowpath_null。
 // 名称：fuse_write_file_get.constprop.0
 // 地址：0xc04e4730
 // 组件：Linux

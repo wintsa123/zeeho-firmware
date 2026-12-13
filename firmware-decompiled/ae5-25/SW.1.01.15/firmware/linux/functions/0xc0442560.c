@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PDE_DATA、single_open 的调用。
+// 功能：功能未能确认；中断管理的打开路径（irq_spurious_proc_open），调用 single_open。
 // 名称：irq_spurious_proc_open
 // 地址：0xc0442560
 // 组件：Linux

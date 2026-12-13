@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::hide、QString::QString 的调用。
+// 功能：基础主题 viewHideAutoLightLight 中可见隐藏图形项。
 // 名称：viewHideAutoLightLight
 // 地址：0x5e040
 // 组件：libcfeasyconnect.so

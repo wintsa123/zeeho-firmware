@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、DeviceListBluetooth::disconnectdevice 的调用。
+// 功能：蓝牙模块接口 devcelistview_disconnect 调用 DeviceListBluetooth::disconnectdevice。
 // 名称：devcelistview_disconnect
 // 地址：0x2e294
 // 组件：libbluetoothmodule.so

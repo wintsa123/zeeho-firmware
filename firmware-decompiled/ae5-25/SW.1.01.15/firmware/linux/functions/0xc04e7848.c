@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kfree 的调用。
+// 功能：功能未能确认；FUSE的销毁路径（fuse_destroy_inode），调用 software_udf、call_rcu_sched。
 // 名称：fuse_destroy_inode
 // 地址：0xc04e7848
 // 组件：Linux

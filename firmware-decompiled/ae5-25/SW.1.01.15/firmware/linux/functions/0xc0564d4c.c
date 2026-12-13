@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：功能未能确认；串口的刷新路径（uart_flush_buffer），调用 warn_slowpath_null、__wake_up、tty_port_tty_wakeup。
 // 名称：uart_flush_buffer
 // 地址：0xc0564d4c
 // 组件：Linux

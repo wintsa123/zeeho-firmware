@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 llist_del_first、__kmalloc 的调用。
+// 功能：功能未能确认；终端的申请路径（__tty_buffer_request_room），调用 llist_del_first、__kmalloc。
 // 名称：__tty_buffer_request_room
 // 地址：0xc05580e0
 // 组件：Linux

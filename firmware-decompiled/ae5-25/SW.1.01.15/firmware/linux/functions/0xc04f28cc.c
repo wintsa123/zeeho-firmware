@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：功能未能确认；YAFFS的变更路径（yaffs_change_obj_name），调用 software_udf、yaffs_find_by_name、yaffs_set_obj_name。
 // 名称：yaffs_change_obj_name
 // 地址：0xc04f28cc
 // 组件：Linux

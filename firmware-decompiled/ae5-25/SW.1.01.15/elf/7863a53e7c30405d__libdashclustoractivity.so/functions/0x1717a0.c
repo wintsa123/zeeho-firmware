@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFont::QFont、QString::QString 的调用。
+// 功能：菜单图标 DrawStatePixmap 中可见绘制位图、绘制文本、加载图片。
 // 名称：DrawStatePixmap
 // 地址：0x1717a0
 // 组件：libdashclustoractivity.so

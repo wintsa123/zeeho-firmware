@@ -1,4 +1,4 @@
-// 功能：调用 QFutureWatcherBase::progressValueChanged 处理状态变化。
+// 功能：由 QFutureWatcherBase::qt_metacall（0x415d9a58）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_415d9880
 // 地址：0x415d9880
 // 组件：libQt5Core.so.5.3.2
@@ -61,28 +61,36 @@ switchD_415d9890_default:
     return;
   }
   switch(param_3) {
+  // 选择编号 0，后续由公共路径处理。
   case 0:
     iVar1 = 0;
     break;
+  // 选择编号 1，后续由公共路径处理。
   case 1:
     iVar1 = 1;
     break;
+  // 选择编号 2，后续由公共路径处理。
   case 2:
     iVar1 = 2;
     break;
+  // 选择编号 3，后续由公共路径处理。
   case 3:
     iVar1 = 3;
     break;
+  // 选择编号 4，后续由公共路径处理。
   case 4:
     iVar1 = 4;
     break;
+  // 从参数表取值并调用 resultReadyAt。
   case 5:
     QFutureWatcherBase::resultReadyAt((QFutureWatcherBase *)param_1,*(int *)param_4[1]);
     return;
+  // 从参数表取出多项参数传给 resultsReadyAt。
   case 6:
     QFutureWatcherBase::resultsReadyAt
               ((QFutureWatcherBase *)param_1,*(int *)param_4[1],*(int *)param_4[2]);
     return;
+  // 通过 Qt 元对象激活信号。
   case 7:
     uStack_20 = *(undefined4 *)param_4[2];
     uStack_1c = *(undefined4 *)param_4[1];
@@ -91,27 +99,33 @@ switchD_415d9890_default:
               (param_1,(QMetaObject *)&QFutureWatcherBase::staticMetaObject,7,
                (void **)(auStack_34 + 0x20));
     return;
+  // 从参数表取值并调用 progressValueChanged。
   case 8:
     QFutureWatcherBase::progressValueChanged((QFutureWatcherBase *)param_1,*(int *)param_4[1]);
     return;
+  // 通过 Qt 元对象激活信号。
   case 9:
     pQStack_18 = param_1;
     QMetaObject::activate
               (param_1,(QMetaObject *)&QFutureWatcherBase::staticMetaObject,9,
                (void **)(auStack_34 + 0x24));
     return;
+  // 通过函数指针转发，具体目标待核。
   case 10:
     this = (QFutureInterfaceBase *)(**(code **)(*(int *)param_1 + 0x34))();
     QFutureInterfaceBase::cancel(this);
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0xb:
     cVar2 = *(char *)param_4[1];
     iVar1 = (**(code **)(*(int *)param_1 + 0x34))();
     goto LAB_414cbd4c;
+  // 通过函数指针转发，具体目标待核。
   case 0xc:
     iVar1 = (**(code **)(*(int *)param_1 + 0x34))();
     cVar2 = '\x01';
     goto LAB_414cbd4c;
+  // 通过函数指针转发，具体目标待核。
   case 0xd:
     iVar1 = (**(code **)(*(int *)param_1 + 0x34))();
     cVar2 = '\0';
@@ -133,6 +147,7 @@ LAB_414cbd4c:
     FUN_414de084(auStack_34);
     FUN_414dd1d8(auStack_38);
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0xe:
     iVar1 = (**(code **)(*(int *)param_1 + 0x34))();
     FUN_414de02c(auStack_38,*(int *)(iVar1 + 4) + 8);

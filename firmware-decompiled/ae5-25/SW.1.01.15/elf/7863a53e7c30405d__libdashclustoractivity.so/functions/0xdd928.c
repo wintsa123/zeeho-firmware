@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、WriteErrorTime 的调用。
+// 功能：StateStop slot_SetButtonEnable 中可见停止定时器、请求重绘。
 // 名称：slot_SetButtonEnable
 // 地址：0xdd928
 // 组件：libdashclustoractivity.so

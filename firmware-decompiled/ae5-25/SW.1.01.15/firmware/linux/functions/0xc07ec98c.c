@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_host_template_init、usb_register_driver 的调用。
+// 功能：功能未能确认；USB 设备的初始化路径（usb_storage_driver_init），调用 usb_stor_host_template_init、usb_register_driver。
 // 名称：usb_storage_driver_init
 // 地址：0xc07ec98c
 // 组件：Linux

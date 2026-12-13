@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、btChangeArrayToBtAddr 的调用。
+// 功能：蓝牙模块 btSendHidData 中可见转换蓝牙地址。
 // 名称：btSendHidData
 // 地址：0x2bc26
 // 组件：libbluetoothmodule.so

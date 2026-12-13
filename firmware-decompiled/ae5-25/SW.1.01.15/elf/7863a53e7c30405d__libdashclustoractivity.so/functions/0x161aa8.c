@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；Upgrade slot_finishedVerifyDownloadMd5File 中可见请求重绘。
 // 名称：slot_finishedVerifyDownloadMd5File
 // 地址：0x161aa8
 // 组件：libdashclustoractivity.so

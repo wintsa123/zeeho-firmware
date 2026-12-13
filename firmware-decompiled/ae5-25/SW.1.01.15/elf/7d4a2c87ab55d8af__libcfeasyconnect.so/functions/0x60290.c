@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、QMessageLogger::debug 的调用。
+// 功能：基础主题 viewShowLockDialog（对话框） 中可见替换标签图像、更新标签文本、显示控件，间接调用目标待核。
 // 名称：viewShowLockDialog
 // 地址：0x60290
 // 组件：libcfeasyconnect.so

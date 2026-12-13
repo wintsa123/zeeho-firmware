@@ -1957,7 +1957,9 @@
       "relative_path": "functions/0x14244.c",
       "sha256": "8b5a334c8cf18c5f50b55c229357ebb3f6144d29858603382b7ab2153d5d0f78",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000143ac）"
     },
     {
       "address": "0x14430",
@@ -2006,7 +2008,9 @@
       "relative_path": "functions/0x14b5c.c",
       "sha256": "e11eb941251242157d29851da3379536b5e66ada52bfa74de9906aa47ada3c17",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00014bb8）"
     },
     {
       "address": "0x14c80",
@@ -2026,7 +2030,9 @@
       "relative_path": "functions/0x15524.c",
       "sha256": "e1dc8c3d5dd69ff98439f5690783ce5363c3144c7bdbf0aec180967dfcf695e7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000155f0）"
     },
     {
       "address": "0x156fc",
@@ -3511,7 +3517,9 @@
       "relative_path": "functions/0x1ff18.c",
       "sha256": "314ef36875730d318afd0dcf926667fb012a3f2c8e52bc8f2e5279bf7ff2ab5c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001ff42）"
     },
     {
       "address": "0x1ffc4",
@@ -4504,7 +4512,9 @@
       "relative_path": "functions/0x279ec.c",
       "sha256": "4c97d64dc77e415792071716414a51d2511eb1edc48d2f685b767a05846eff75",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00027a54）"
     },
     {
       "address": "0x27ad4",
@@ -4524,7 +4534,9 @@
       "relative_path": "functions/0x28338.c",
       "sha256": "98237f08a0e60910e8dc1bd20c559b379734355a145849f96eeead1ec303dbca",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002837a）"
     },
     {
       "address": "0x283e4",
@@ -4554,7 +4566,9 @@
       "relative_path": "functions/0x28540.c",
       "sha256": "704ee4a334e654a8ebc68a1e5303c3bfbabcf41ca7c915c3f66071ccc6dffd58",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028592、0x00028580）"
     },
     {
       "address": "0x285b8",
@@ -4594,7 +4608,9 @@
       "relative_path": "functions/0x28754.c",
       "sha256": "b4cd2bb245f36f6ec8a4f79fd7e39e2271b238eee695bf0ebb82b1bc065d901d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028774）"
     },
     {
       "address": "0x287b4",
@@ -4604,7 +4620,9 @@
       "relative_path": "functions/0x287b4.c",
       "sha256": "7c90693861abb32ccf3f6a1bc27afdd786c6e63291a4ab2a951309eafdea623f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000287d4）"
     },
     {
       "address": "0x28830",
@@ -4614,7 +4632,9 @@
       "relative_path": "functions/0x28830.c",
       "sha256": "203e81735b1c47c6f213be047c123b279c33efe0d43effedd8a5a256e3318b01",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00028852）"
     },
     {
       "address": "0x288a0",
@@ -4624,7 +4644,9 @@
       "relative_path": "functions/0x288a0.c",
       "sha256": "2cc93f2ffcf7696d04ec26314be6c73c8198d02d761af58c642ad47fc25aef9a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000288c0）"
     },
     {
       "address": "0x28908",
@@ -4634,7 +4656,9 @@
       "relative_path": "functions/0x28908.c",
       "sha256": "a5f79622920c099308f35a0f1fa03f1ed412783607c30d882992266f3247cad7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002892c）"
     },
     {
       "address": "0x29a64",
@@ -5059,7 +5083,9 @@
       "relative_path": "functions/0x2d3e0.c",
       "sha256": "3497b0db0153a1a77e3fd258240cb872a173ec53254cbdb5b794936b34dd03b2",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002d444）"
     },
     {
       "address": "0x2d59c",
@@ -5069,7 +5095,9 @@
       "relative_path": "functions/0x2d59c.c",
       "sha256": "f6501606678ee4633fd842448b3ca28fd98cc3f84f1aba20f9d79643c0137c64",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002d5ca）"
     },
     {
       "address": "0x2d644",
@@ -5079,7 +5107,9 @@
       "relative_path": "functions/0x2d644.c",
       "sha256": "c106281600ec608bdcd038a3d95c4f06784f3f7c79b284e79e1c0863ef9fc9b1",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002d682）"
     },
     {
       "address": "0x2d68c",
@@ -5917,7 +5947,9 @@
       "relative_path": "functions/0x35ae0.c",
       "sha256": "be973d58afb81cc7464a9bd704fa67053b40858e76202b98fdedbe5108e1ae2f",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00035b1a）"
     },
     {
       "address": "0x35b94",
@@ -5957,7 +5989,9 @@
       "relative_path": "functions/0x35c94.c",
       "sha256": "3843c07d315490a6357318dad82124cc6cf553db0cad4de25fa23d350beb8654",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00035cce）"
     },
     {
       "address": "0x35d4c",

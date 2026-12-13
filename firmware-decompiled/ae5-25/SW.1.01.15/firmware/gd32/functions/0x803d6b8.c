@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setBasePriority 的调用。
+// 功能：退出临界区，递减嵌套深度，最外层退出时按权限恢复基础优先级，计数异常时停留。
 // 名称：FUN_0803d6b8
 // 地址：0x803d6b8
 // 组件：GD32_APP

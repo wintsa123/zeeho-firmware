@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、__memzero 的调用。
+// 功能：功能未能确认；输入设备的注册路径（input_register_device），调用 devres_alloc_node、__memzero、_find_first_bit_le。
 // 名称：input_register_device
 // 地址：0xc05e554c
 // 组件：Linux

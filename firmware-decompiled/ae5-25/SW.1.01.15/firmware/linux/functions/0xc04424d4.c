@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_create_fwspec_mapping 的调用。
+// 功能：功能未能确认；中断管理的创建路径（irq_create_of_mapping），调用 irq_create_fwspec_mapping。
 // 名称：irq_create_of_mapping
 // 地址：0xc04424d4
 // 组件：Linux

@@ -589,7 +589,9 @@
       "qualified_name": "MetaDataService::destroyCallee",
       "relative_path": "functions/0x136ac.c",
       "sha256": "4417bfd349ff70932694535445bc6dd8177fa0009460fd484cd3c4a4c10d3756",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000136b4）"
     },
     {
       "address": "0x136b8",
@@ -690,7 +692,9 @@
       "qualified_name": "PlayerService::destroyCallee",
       "relative_path": "functions/0x1380c.c",
       "sha256": "d0a3681c952dbb992ca420f20e4cd9ae915e84f18a748af8778af5098950e5cf",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00013828）"
     },
     {
       "address": "0x13834",
@@ -853,7 +857,9 @@
       "relative_path": "functions/0x14628.c",
       "sha256": "382efe1ac0c737fd0e714e5d68fa7651b796bbd8f1d25ae81f1b2f6172c2467c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00014634）"
     },
     {
       "address": "0x14674",
@@ -864,7 +870,9 @@
       "relative_path": "functions/0x14674.c",
       "sha256": "b62a305519bf81e87df07374d7c40d37c352c6162f9621577b3c81cd48b0f262",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00014680）"
     },
     {
       "address": "0x146c0",
@@ -875,7 +883,9 @@
       "relative_path": "functions/0x146c0.c",
       "sha256": "77993ed085a4b7ebfdd2f8fa6a67e1c9cdbc2eab8de31d38b90814e983b8a16e",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000146cc）"
     },
     {
       "address": "0x1470c",
@@ -1047,7 +1057,9 @@
       "qualified_name": "playback::SwapPlayer::setSubUrl",
       "relative_path": "functions/0x14f14.c",
       "sha256": "9a45ea9fb55d93e32afbd5da2e04dfe45a1849a29720717ba2f760017bdc5477",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00014f1c）"
     },
     {
       "address": "0x14f60",
@@ -1058,7 +1070,9 @@
       "relative_path": "functions/0x14f60.c",
       "sha256": "1763ebb32152e018df944c0d3118672ca0177dc36cb597a60990a880a85ecabd",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00014f68）"
     },
     {
       "address": "0x14fac",
@@ -1069,7 +1083,9 @@
       "relative_path": "functions/0x14fac.c",
       "sha256": "9c7e38258f812b7ef25b472b3d59c224876596eb6eac4b33314e817c8bb6f31c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00014fb4）"
     },
     {
       "address": "0x14ff8",
@@ -1080,7 +1096,9 @@
       "relative_path": "functions/0x14ff8.c",
       "sha256": "e638e1b8ffd22b3e199633dd4f14beac9a9f25be5d268948a079bb81a208e06b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015000）"
     },
     {
       "address": "0x15044",
@@ -1090,7 +1108,9 @@
       "qualified_name": "playback::SwapPlayer::isSeekable",
       "relative_path": "functions/0x15044.c",
       "sha256": "712d475d1385e292d340000a70120d3df04b4d58ef3b0ea6e4c8c5b618147ad6",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015058）"
     },
     {
       "address": "0x15094",
@@ -1100,7 +1120,9 @@
       "qualified_name": "playback::SwapPlayer::isLive",
       "relative_path": "functions/0x15094.c",
       "sha256": "5a2d96c5d083696c338213d132ee5fb974d1f48fce97bbcdb15d69485517d59d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000150a8）"
     },
     {
       "address": "0x150e4",
@@ -1111,7 +1133,9 @@
       "relative_path": "functions/0x150e4.c",
       "sha256": "9a80c4e6f18df6d085c628fd3444020ab0574b88348770e597a56f1389759c27",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000150ec）"
     },
     {
       "address": "0x15130",
@@ -1122,7 +1146,9 @@
       "relative_path": "functions/0x15130.c",
       "sha256": "42081c232819beeea67a2ba144f83e2f60505e694bbf83d97b26ea705f66e6c0",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015138）"
     },
     {
       "address": "0x1517c",
@@ -1133,7 +1159,9 @@
       "relative_path": "functions/0x1517c.c",
       "sha256": "d5f68942880b62e63c18d096094c5457447e81c4f68ea46692c69436e05c4aa7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015184）"
     },
     {
       "address": "0x151c8",
@@ -1144,7 +1172,9 @@
       "relative_path": "functions/0x151c8.c",
       "sha256": "531c313ae479fe6d369be0bb44b73305eb0ac4616a2f1c1bac1bb6cd3d864476",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000151dc）"
     },
     {
       "address": "0x15218",
@@ -1155,7 +1185,9 @@
       "relative_path": "functions/0x15218.c",
       "sha256": "abe501e0cacea6ca5e77d512633c71fc4caafaffe854ba971609d004471dca21",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015220）"
     },
     {
       "address": "0x15268",
@@ -1166,7 +1198,9 @@
       "relative_path": "functions/0x15268.c",
       "sha256": "028c8b2f95913f5579e73808290205cd4d64dea7a1c40f7b5bd46b5d41e749e1",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015270）"
     },
     {
       "address": "0x152b8",
@@ -1176,7 +1210,9 @@
       "qualified_name": "playback::SwapPlayer::setSpeed",
       "relative_path": "functions/0x152b8.c",
       "sha256": "e5eedc3a70c046302425bf19215befaa04aea401bc0e7c3b434edb3388677d49",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000152c0）"
     },
     {
       "address": "0x15304",
@@ -1186,7 +1222,9 @@
       "qualified_name": "playback::SwapPlayer::getSpeed",
       "relative_path": "functions/0x15304.c",
       "sha256": "fdd52e446cc58652989e7294c05fa190fafd59710400b8f3cfe31cdbdecd1f5c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001530c）"
     },
     {
       "address": "0x15350",
@@ -1196,7 +1234,9 @@
       "qualified_name": "playback::SwapPlayer::setVolume",
       "relative_path": "functions/0x15350.c",
       "sha256": "f0bb754beb71a0e96aa0a32582dc05fe0bd9cc9c4cbb829269272311d6746678",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015358）"
     },
     {
       "address": "0x1539c",
@@ -1206,7 +1246,9 @@
       "qualified_name": "playback::SwapPlayer::getVolume",
       "relative_path": "functions/0x1539c.c",
       "sha256": "f4bf89c0382be8be64aaed07979861b492bb93f39ca9a3c1ef333b9c0cea93fc",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000153a4）"
     },
     {
       "address": "0x153e8",
@@ -1216,7 +1258,9 @@
       "qualified_name": "playback::SwapPlayer::setStream",
       "relative_path": "functions/0x153e8.c",
       "sha256": "0be6f6e3a41ea00a1e3c269d39c4ffbf3b81ab0b0517f5cd88ecd10df89c8a84",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000153f0）"
     },
     {
       "address": "0x15434",
@@ -1226,7 +1270,9 @@
       "qualified_name": "playback::SwapPlayer::getStream",
       "relative_path": "functions/0x15434.c",
       "sha256": "161a0fad9151b2264e2818fc8cbfd956c9d79d7dfa9190a8a751b7c81cd9bd60",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001543c）"
     },
     {
       "address": "0x15480",
@@ -1237,7 +1283,9 @@
       "relative_path": "functions/0x15480.c",
       "sha256": "3c0e57f2dc2c2b04f42eff44f585a13029b0b3759e92940d811fdd8213bbcb13",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015488）"
     },
     {
       "address": "0x154c8",
@@ -1247,7 +1295,9 @@
       "qualified_name": "playback::SwapPlayer::setProperty",
       "relative_path": "functions/0x154c8.c",
       "sha256": "38063804038e7359631d5ee2dbbc19e2306da4d7a1bc5b078a936db0c725ce50",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000154dc）"
     },
     {
       "address": "0x1551c",
@@ -1257,7 +1307,9 @@
       "qualified_name": "playback::SwapPlayer::getProperty",
       "relative_path": "functions/0x1551c.c",
       "sha256": "f84ab4a9ab91e9018a6ed2c13a12cef6b2c444cb5f1b6d12d91cbb05e21d312d",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015530）"
     },
     {
       "address": "0x15570",
@@ -1287,7 +1339,9 @@
       "qualified_name": "playback::SwapPlayer::setUrl",
       "relative_path": "functions/0x156c4.c",
       "sha256": "103c501467c6df53a996a8bec9ce56beca16bc05d53152a315d7f26a84971d63",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00015754）"
     },
     {
       "address": "0x158d4",

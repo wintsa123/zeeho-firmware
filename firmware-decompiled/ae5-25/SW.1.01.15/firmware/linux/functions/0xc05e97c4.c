@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_simple_remove、kfree 的调用。
+// 功能：功能未能确认；实时时钟的释放路径（rtc_device_release），调用 ida_simple_remove。
 // 名称：rtc_device_release
 // 地址：0xc05e97c4
 // 组件：Linux

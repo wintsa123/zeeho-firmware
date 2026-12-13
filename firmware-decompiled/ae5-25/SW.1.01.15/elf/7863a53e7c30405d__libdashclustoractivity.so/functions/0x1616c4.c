@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Upgrade slot_connectFailed 中可见隐藏控件、请求重绘。
 // 名称：slot_connectFailed
 // 地址：0x1616c4
 // 组件：libdashclustoractivity.so

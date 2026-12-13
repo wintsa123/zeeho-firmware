@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_print_bitmap 的调用。
+// 功能：功能未能确认；输入设备的生成输出路径（input_dev_show_cap_abs），调用 input_print_bitmap。
 // 名称：input_dev_show_cap_abs
 // 地址：0xc05e66f0
 // 组件：Linux

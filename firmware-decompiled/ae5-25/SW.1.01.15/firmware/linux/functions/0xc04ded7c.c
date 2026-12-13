@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、fuse_copy_finish 的调用。
+// 功能：功能未能确认；FUSE的复制路径（fuse_copy_fill），调用 fuse_copy_finish、iov_iter_get_pages、software_udf。
 // 名称：fuse_copy_fill
 // 地址：0xc04ded7c
 // 组件：Linux

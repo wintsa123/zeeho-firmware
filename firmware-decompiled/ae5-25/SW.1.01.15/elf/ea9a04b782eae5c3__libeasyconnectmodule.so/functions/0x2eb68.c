@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：投屏服务 Entereasyconnect 中可见读取资源占用状态、通知活动切换、更新投屏状态，间接调用目标待核。
 // 名称：Entereasyconnect
 // 地址：0x2eb68
 // 组件：libeasyconnectmodule.so

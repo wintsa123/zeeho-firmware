@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mod_delayed_work_on 的调用。
+// 功能：功能未能确认；块设备的入队路径（blk_run_queue_async），调用 mod_delayed_work_on。
 // 名称：blk_run_queue_async
 // 地址：0xc0519d38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_autoresume_device 的调用。
+// 功能：功能未能确认；USB 设备的探测路径（usb_probe_device），调用 usb_autoresume_device。
 // 名称：usb_probe_device
 // 地址：0xc05c45dc
 // 组件：Linux

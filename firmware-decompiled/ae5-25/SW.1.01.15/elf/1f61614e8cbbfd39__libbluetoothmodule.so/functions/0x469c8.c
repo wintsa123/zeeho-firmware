@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModuleImpl::sendBleBroadcast、QMessageLogger::debug 的调用。
+// 功能：由 BlueToothModuleImpl::qt_metacall（0x46d54）转入，按元方法编号分派调用。
 // 名称：FUN_000469c8
 // 地址：0x469c8
 // 组件：libbluetoothmodule.so
@@ -20,9 +20,11 @@ void FUN_000469c8(BlueToothModuleImpl *param_1,int param_2,undefined4 param_3,un
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 分派至 sendBleBroadcast。
     case 0:
       uVar2 = BlueToothModuleImpl::sendBleBroadcast(param_1);
       break;
+    // 从参数表取值并调用 lockState。
     case 1:
       DAT_00069de4 = *(int *)param_4[1];
       uStack_24 = 1;
@@ -38,6 +40,7 @@ void FUN_000469c8(BlueToothModuleImpl *param_1,int param_2,undefined4 param_3,un
       QDebug::~QDebug(aQStack_28);
       BlueToothModuleImpl::serviceInit(param_1);
       return;
+    // 从参数表取值并调用 chargerState。
     case 2:
       DAT_00069de8 = *(int *)param_4[1];
       pcStack_1c = (char *)0x1;
@@ -52,6 +55,7 @@ void FUN_000469c8(BlueToothModuleImpl *param_1,int param_2,undefined4 param_3,un
       QDebug::operator<<(pQVar1,DAT_00069de8);
       QDebug::~QDebug((QDebug *)&uStack_20);
       return;
+    // 从参数表取值并调用 downchargerShutdownBluetooth。
     case 3:
       uVar2 = BlueToothModuleImpl::downchargerShutdownBluetooth(param_1,*(int *)param_4[1]);
       break;

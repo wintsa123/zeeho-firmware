@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QTimer::start 的调用。
+// 功能：仪表主控件 app_key_down 中可见停止定时器、启动定时器。
 // 名称：app_key_down
 // 地址：0x691dc
 // 组件：libcfeasyconnect.so

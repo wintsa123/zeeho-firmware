@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；块设备的生成输出路径（blk_mq_hw_sysfs_show），调用 mutex_lock、mutex_unlock。
 // 名称：blk_mq_hw_sysfs_show
 // 地址：0xc0523148
 // 组件：Linux

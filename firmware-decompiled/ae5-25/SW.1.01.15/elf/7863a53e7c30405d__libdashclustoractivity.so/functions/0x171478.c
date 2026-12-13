@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QPixmap::QPixmap 的调用。
+// 功能：菜单图标 DrawAmbientLightPixmap 中可见绘制位图。
 // 名称：DrawAmbientLightPixmap
 // 地址：0x171478
 // 组件：libdashclustoractivity.so

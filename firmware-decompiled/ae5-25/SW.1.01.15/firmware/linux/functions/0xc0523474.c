@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _set_bit 的调用。
+// 功能：功能未能确认；块设备的映射路径（blk_mq_map_queues），调用 _set_bit。
 // 名称：blk_mq_map_queues
 // 地址：0xc0523474
 // 组件：Linux

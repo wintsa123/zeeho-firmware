@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc、memmove 的调用。
+// 功能：由 ATETest::qt_metacall（0x67b08）转入，按元方法编号分派调用。
 // 名称：FUN_000679f0
 // 地址：0x679f0
 // 组件：libmcucommodule.so
@@ -19,6 +19,7 @@ void FUN_000679f0(ATETest *param_1,int param_2,undefined4 param_3,undefined4 *pa
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 从参数表取值并调用 ATE_wifi_selfChkDone。
     case 0:
       piVar2 = (int *)param_4[1];
       uVar1 = piVar2[1] - *piVar2;
@@ -46,6 +47,7 @@ void FUN_000679f0(ATETest *param_1,int param_2,undefined4 param_3,undefined4 *pa
         operator_delete(local_24);
       }
       break;
+    // 从参数表取出多项参数传给 updateNetworks。
     case 1:
       uVar3 = param_4[1];
       QList<WifiControl::WifiStaInfo>::QList
@@ -53,9 +55,11 @@ void FUN_000679f0(ATETest *param_1,int param_2,undefined4 param_3,undefined4 *pa
       ATETest::updateNetworks(param_1,uVar3,(QList<WifiControl::WifiStaInfo> *)&local_24);
       QList<WifiControl::WifiStaInfo>::~QList((QList<WifiControl::WifiStaInfo> *)&local_24);
       break;
+    // 从参数表取出多项参数传给 scanComplete。
     case 2:
       ATETest::scanComplete(param_1,(string *)param_4[1],*(bool *)param_4[2]);
       break;
+    // 从参数表取出多项参数传给 connComplete。
     case 3:
       ATETest::connComplete(param_1,(string *)param_4[1],(string *)param_4[2],*(bool *)param_4[3]);
     }

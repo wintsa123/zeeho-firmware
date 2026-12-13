@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_kernel_time64 的调用。
+// 功能：功能未能确认；YAFFS的载入路径（yaffs_load_current_time），调用 current_kernel_time64。
 // 名称：yaffs_load_current_time
 // 地址：0xc04f781c
 // 组件：Linux

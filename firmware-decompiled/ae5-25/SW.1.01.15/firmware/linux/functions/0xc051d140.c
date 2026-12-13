@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；块设备的释放路径（blk_release_queue），调用 bdi_exit、blkcg_exit_queue、ioc_clear_queue。
 // 名称：blk_release_queue
 // 地址：0xc051d140
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：通过独占访问更新原子值，失败时按循环条件重试，操作为 deref<int>。
 // 名称：deref<int>
 // 地址：0x42097106
 // 组件：libinfomodule.so

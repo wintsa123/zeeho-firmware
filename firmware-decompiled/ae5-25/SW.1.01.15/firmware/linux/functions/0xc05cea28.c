@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc 的调用。
+// 功能：功能未能确认；USB 设备的分配路径（usb_otg_descriptor_alloc），调用 __kmalloc。
 // 名称：usb_otg_descriptor_alloc
 // 地址：0xc05cea28
 // 组件：Linux

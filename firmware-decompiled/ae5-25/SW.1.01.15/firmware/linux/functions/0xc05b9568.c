@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、dev_err 的调用。
+// 功能：功能未能确认；USB 设备的清除路径（usb_hub_clear_tt_buffer），调用 kmem_cache_alloc、dev_err、queue_work_on。
 // 名称：usb_hub_clear_tt_buffer
 // 地址：0xc05b9568
 // 组件：Linux

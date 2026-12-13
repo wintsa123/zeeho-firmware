@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_request_send、fuse_put_request 的调用。
+// 功能：功能未能确认；FUSE的销毁路径（fuse_sb_destroy），调用 fuse_request_send、fuse_put_request、fuse_abort_conn。
 // 名称：fuse_sb_destroy
 // 地址：0xc04e6f50
 // 组件：Linux

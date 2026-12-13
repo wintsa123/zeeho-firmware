@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；块设备的入队路径（blk_queue_bypass_start），调用 __blk_drain_queue、synchronize_sched。
 // 名称：blk_queue_bypass_start
 // 地址：0xc051a6f4
 // 组件：Linux

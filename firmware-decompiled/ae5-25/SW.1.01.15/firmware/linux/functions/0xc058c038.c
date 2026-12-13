@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vm_area、warn_slowpath_fmt 的调用。
+// 功能：功能未能确认；DMA的释放路径（dma_common_free_remap），调用 find_vm_area、warn_slowpath_fmt、unmap_kernel_range。
 // 名称：dma_common_free_remap
 // 地址：0xc058c038
 // 组件：Linux

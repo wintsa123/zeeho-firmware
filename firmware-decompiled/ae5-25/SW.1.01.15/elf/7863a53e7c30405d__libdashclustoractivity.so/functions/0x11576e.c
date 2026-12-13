@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见停止 Qt 定时器的操作。
+// 功能：菜单 slot_setMenu（菜单） 中可见停止定时器，间接调用目标待核。
 // 名称：slot_setMenu
 // 地址：0x11576e
 // 组件：libdashclustoractivity.so

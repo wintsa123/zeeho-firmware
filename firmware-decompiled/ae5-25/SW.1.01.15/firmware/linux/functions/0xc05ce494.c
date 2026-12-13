@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、builtin_strncpy 的调用。
+// 功能：功能未能确认；USB 设备的初始化路径（usb_stor_ucr61s2b_init），调用 __memzero、builtin_strncpy、usb_stor_bulk_transfer_buf。
 // 名称：usb_stor_ucr61s2b_init
 // 地址：0xc05ce494
 // 组件：Linux

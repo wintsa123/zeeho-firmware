@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：由 PkwhDataInfo::qt_metacall（0x1826ba）转入，按元方法编号分派调用。
 // 名称：FUN_00182670
 // 地址：0x182670
 // 组件：libdashclustoractivity.so
@@ -20,6 +20,7 @@ void FUN_00182670(PkwhDataInfo *param_1,int param_2,undefined4 param_3,int param
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 调用槽 slot_MCUCOM_SIGNAL_INSTANT_ELEC_CONSUME。
     case 0:
       iVar2 = **(int **)(param_4 + 4);
       uStack_24 = 1;
@@ -39,6 +40,7 @@ void FUN_00182670(PkwhDataInfo *param_1,int param_2,undefined4 param_3,int param
       QDebug::~QDebug(aQStack_28);
       QWidget::update();
       return;
+    // 调用槽 slot_MCUCOM_SIGNAL_ODO_AVERAGE_POWER_CONSUM。
     case 1:
       iVar2 = **(int **)(param_4 + 4);
       uStack_24 = 1;
@@ -66,6 +68,7 @@ void FUN_00182670(PkwhDataInfo *param_1,int param_2,undefined4 param_3,int param
       *(undefined4 *)(param_1 + 0xb8) = uVar4;
       QWidget::update();
       return;
+    // 调用槽 slot_MCUCOM_SIGNAL_TRIP1_AVERAGE_POWER_CONSUM。
     case 2:
       iVar2 = **(int **)(param_4 + 4);
       uStack_24 = 1;
@@ -93,10 +96,12 @@ void FUN_00182670(PkwhDataInfo *param_1,int param_2,undefined4 param_3,int param
       *(undefined4 *)(param_1 + 0x90) = uVar4;
       QWidget::update();
       return;
+    // 调用槽 slot_setItem1_updata。
     case 3:
       puVar3 = *(undefined4 **)(param_4 + 4);
       PkwhDataInfo::slot_setItem1_updata(param_1,*puVar3,puVar3[1],(uint)*(uint3 *)(puVar3 + 2));
       return;
+    // 从 MCU 模块获取累计平均电耗等信号。
     case 4:
       iVar2 = MCUCOMModule::GetInstance();
       MCUCOMModule::MCUCOM_SIGNAL_ODO_AVERAGE_POWER_CONSUM(iVar2);

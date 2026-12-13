@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_writepage_finish_constprop_0、fuse_writepage_free_constprop_0 的调用。
+// 功能：功能未能确认；FUSE的发送路径（fuse_send_writepage），调用 fuse_writepage_finish_constprop_0、fuse_writepage_free_constprop_0、fuse_put_request。
 // 名称：fuse_send_writepage
 // 地址：0xc04e4898
 // 组件：Linux

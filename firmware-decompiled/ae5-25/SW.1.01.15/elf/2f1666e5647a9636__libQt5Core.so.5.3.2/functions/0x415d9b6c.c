@@ -1,4 +1,4 @@
-// 功能：调用 QMetaObject::activate 分发 Qt 信号。
+// 功能：由 QTimeLine::qt_metacall（0x415d9c98）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_415d9b6c
 // 地址：0x415d9b6c
 // 组件：libQt5Core.so.5.3.2
@@ -22,12 +22,15 @@ void FUN_415d9b6c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
 
   if (param_2 == 0) {
     switch(param_3) {
+    // 从参数表取值并调用 valueChanged。
     case 0:
       QTimeLine::valueChanged(*(undefined4 *)param_4[1],param_1,0);
       return;
+    // 从参数表取值并调用 frameChanged。
     case 1:
       QTimeLine::frameChanged(param_1,*(undefined4 *)param_4[1],0);
       return;
+    // 通过 Qt 元对象激活信号。
     case 2:
       pcStack_14 = *(char **)param_4[1];
       ppcStack_c = &pcStack_14;
@@ -35,9 +38,11 @@ void FUN_415d9b6c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
       ppuStack_18 = &QTimeLine::staticMetaObject;
       QMetaObject::activate(param_1,(QMetaObject *)&QTimeLine::staticMetaObject,2,&pcStack_10);
       return;
+    // 通过 Qt 元对象激活信号。
     case 3:
       QMetaObject::activate(param_1,(QMetaObject *)&QTimeLine::staticMetaObject,3,(void **)0x0);
       return;
+    // 调用 FUN_4151473a。
     case 4:
       iVar3 = *(int *)(param_1 + 4);
       if (*(int *)(iVar3 + 0x74) == 0) {
@@ -70,6 +75,7 @@ void FUN_415d9b6c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QMessageLogger::warning(acStack_24,"QTimeLine::start: already running");
       }
       return;
+    // 分派至 resume。
     case 5:
       iVar3 = *(int *)(param_1 + 4);
       if (*(int *)(iVar3 + 0x74) == 0) {
@@ -90,9 +96,11 @@ void FUN_415d9b6c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
         QMessageLogger::warning(acStack_24 + 8,"QTimeLine::resume: already running");
       }
       return;
+    // 停止，转交 stop。
     case 6:
       QTimeLine::stop((QTimeLine *)param_1);
       return;
+    // 从参数表取值并调用 setPaused。
     case 7:
       iVar6 = *(int *)(param_1 + 4);
       iVar3 = *(int *)(iVar6 + 0x7c);
@@ -129,9 +137,11 @@ void FUN_415d9b6c(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
         FUN_4151473a(iVar6,uVar2);
       }
       return;
+    // 分派至 setCurrentTime。
     case 8:
       QTimeLine::setCurrentTime((int)param_1);
       return;
+    // 分派至 setDirection。
     case 9:
       QTimeLine::setDirection((QTimeLine *)param_1,*(int *)(*(int *)(param_1 + 4) + 0x78) == 0);
       return;

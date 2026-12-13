@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_create_on_node、wake_up_process 的调用。
+// 功能：功能未能确认；YAFFS的启动路径（yaffs_bg_start），调用 kthread_create_on_node、wake_up_process。
 // 名称：yaffs_bg_start
 // 地址：0xc04ee49c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_end_bidi_request、blk_start_request_part_0 的调用。
+// 功能：功能未能确认；块设备的申请路径（blk_end_request_all），调用 blk_end_bidi_request、blk_start_request_part_0。
 // 名称：blk_end_request_all
 // 地址：0xc051bbd0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_flush_times、HintPreloadData 的调用。
+// 功能：功能未能确认；FUSE的写入路径（fuse_write_inode），调用 fuse_flush_times、fuse_file_put。
 // 名称：fuse_write_inode
 // 地址：0xc04e6c50
 // 组件：Linux

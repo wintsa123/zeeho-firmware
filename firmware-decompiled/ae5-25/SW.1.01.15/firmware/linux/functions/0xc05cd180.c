@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_bulk_transfer_buf、usb_stor_bulk_transfer_sglist_part_0 的调用。
+// 功能：功能未能确认；USB 设备的传输路径（usb_stor_bulk_transfer_sg），调用 usb_stor_bulk_transfer_buf、usb_stor_bulk_transfer_sglist_part_0。
 // 名称：usb_stor_bulk_transfer_sg
 // 地址：0xc05cd180
 // 组件：Linux

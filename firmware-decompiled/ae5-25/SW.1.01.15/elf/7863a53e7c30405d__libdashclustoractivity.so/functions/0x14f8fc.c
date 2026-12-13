@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、BtPhone::BtPhone 的调用。
+// 功能：Connection NewSkipConnectionView 中可见显示控件、隐藏控件。
 // 名称：NewSkipConnectionView
 // 地址：0x14f8fc
 // 组件：libdashclustoractivity.so

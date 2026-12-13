@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fb_var_to_videomode、fb_mode_is_equal 的调用。
+// 功能：功能未能确认；帧缓冲的设置路径（fb_set_var），调用 fb_var_to_videomode、fb_mode_is_equal、fb_notifier_call_chain。
 // 名称：fb_set_var
 // 地址：0xc054a080
 // 组件：Linux

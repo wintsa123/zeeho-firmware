@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、usb_hcd_flush_endpoint 的调用。
+// 功能：功能未能确认；USB 设备的挂起路径（usb_suspend_both），调用 dev_err、usb_hcd_flush_endpoint、usb_get_status。
 // 名称：usb_suspend_both
 // 地址：0xc05c3db4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::GetInstance、MCUCOMModule::mcucom_get_vehicle_info1 的调用。
+// 功能：DashTheme04 slot_updateViewGear（挡位） 中可见隐藏图形项、显示图形项、写入图形文本。
 // 名称：slot_updateViewGear
 // 地址：0x16b1a4
 // 组件：libdashclustoractivity.so

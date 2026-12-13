@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StateStop::ReadErrorTime、QDateTime::currentDateTime 的调用。
+// 功能：PasswordUL slot_delayErrorShow 中可见停止定时器、显示控件。
 // 名称：slot_delayErrorShow
 // 地址：0xde2b0
 // 组件：libdashclustoractivity.so

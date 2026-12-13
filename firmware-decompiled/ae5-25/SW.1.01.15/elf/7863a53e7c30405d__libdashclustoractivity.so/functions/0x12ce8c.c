@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、QMessageLogger::debug 的调用。
+// 功能：功能未能确认；RideDataInfo slot_setItem1_updata 中可见请求重绘。
 // 名称：slot_setItem1_updata
 // 地址：0x12ce8c
 // 组件：libdashclustoractivity.so

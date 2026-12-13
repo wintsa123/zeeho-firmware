@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、mtd_block_isbad 的调用。
+// 功能：功能未能确认；YAFFS的检查路径（yaffs_mtd_check_bad），调用 mtd_block_isbad。
 // 名称：yaffs_mtd_check_bad
 // 地址：0xc04f6f6c
 // 组件：Linux

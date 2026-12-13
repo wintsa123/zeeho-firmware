@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_get_irq_data 的调用。
+// 功能：功能未能确认；中断管理的设置路径（irq_domain_set_hwirq_and_chip），调用 irq_get_irq_data。
 // 名称：irq_domain_set_hwirq_and_chip
 // 地址：0xc04419a8
 // 组件：Linux

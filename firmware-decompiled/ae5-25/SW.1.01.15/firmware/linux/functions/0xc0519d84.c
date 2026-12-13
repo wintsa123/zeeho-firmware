@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：功能未能确认；块设备的入队路径（__blk_drain_queue），调用 elv_drain_elevator、blkcg_drain_queue、__blk_run_queue。
 // 名称：__blk_drain_queue
 // 地址：0xc0519d84
 // 组件：Linux

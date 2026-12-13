@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched 的调用。
+// 功能：功能未能确认；控制台的调度路径（console_conditional_schedule），调用 _cond_resched。
 // 名称：console_conditional_schedule
 // 地址：0xc06ce6fc
 // 组件：Linux

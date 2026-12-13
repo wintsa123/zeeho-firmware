@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_gross_lock 的调用。
+// 功能：功能未能确认；YAFFS的写入路径（yaffs_write_end），调用 yaffs_gross_lock、yaffs_wr_file、yaffs_gross_unlock。
 // 名称：yaffs_write_end
 // 地址：0xc04eec54
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOM_SIGNAL_ONLINE_TIME_SWITCH、QMessageLogger::debug 的调用。
+// 功能：处理联网时间开关，关联信号 MCUCOM_SIGNAL_ONLINE_TIME_SWITCH。
 // 名称：mcucom_rx_online_time_switch_handle
 // 地址：0x524fc
 // 组件：libmcucommodule.so

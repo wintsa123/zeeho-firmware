@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fb_dealloc_cmap、__kmalloc 的调用。
+// 功能：功能未能确认；帧缓冲的分配路径（fb_alloc_cmap_gfp），调用 fb_dealloc_cmap、__kmalloc、fb_copy_cmap。
 // 名称：fb_alloc_cmap_gfp
 // 地址：0xc054b624
 // 组件：Linux

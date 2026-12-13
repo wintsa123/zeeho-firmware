@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_for_each_child、i2c_check_mux_parents 的调用。
+// 功能：功能未能确认；I²C 总线的检查路径（i2c_check_mux_parents），调用 device_for_each_child。
 // 名称：i2c_check_mux_parents
 // 地址：0xc05eb88c
 // 组件：Linux

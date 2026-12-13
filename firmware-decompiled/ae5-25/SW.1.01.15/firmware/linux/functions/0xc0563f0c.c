@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3 的调用。
+// 功能：功能未能确认；串口的更新路径（uart_update_timeout），调用 __udivsi3。
 // 名称：uart_update_timeout
 // 地址：0xc0563f0c
 // 组件：Linux

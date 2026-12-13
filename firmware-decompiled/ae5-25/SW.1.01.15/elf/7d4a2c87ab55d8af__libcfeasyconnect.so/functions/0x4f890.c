@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::save、qRound 的调用。
+// 功能：绘制 BatteryItem 的界面内容，涉及位图、矩形。
 // 名称：paint
 // 地址：0x4f890
 // 组件：libcfeasyconnect.so

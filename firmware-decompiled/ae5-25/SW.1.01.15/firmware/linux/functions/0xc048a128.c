@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__kmalloc 的调用。
+// 功能：功能未能确认；DMA的分配路径（dma_pool_alloc），调用 __kmalloc、kmem_cache_alloc、dma_alloc_from_coherent。
 // 名称：dma_pool_alloc
 // 地址：0xc048a128
 // 组件：Linux

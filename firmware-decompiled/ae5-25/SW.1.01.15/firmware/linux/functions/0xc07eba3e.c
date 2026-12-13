@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 early_platform_cleanup、device_register 的调用。
+// 功能：功能未能确认；平台设备的初始化路径（platform_bus_init），调用 early_platform_cleanup、device_register、bus_register。
 // 名称：platform_bus_init
 // 地址：0xc07eba3e
 // 组件：Linux

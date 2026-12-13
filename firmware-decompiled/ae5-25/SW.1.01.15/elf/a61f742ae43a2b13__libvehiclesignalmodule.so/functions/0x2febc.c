@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CfcpControl::getInstance、QMessageLogger::debug 的调用。
+// 功能：停止 CFCP 并断开车辆属性及车辆状态的 Qt 信号连接。
 // 名称：disconnectSlots
 // 地址：0x2febc
 // 组件：libvehiclesignalmodule.so

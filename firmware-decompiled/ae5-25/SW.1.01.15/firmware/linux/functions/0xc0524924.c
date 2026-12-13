@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 class_dev_iter_init、class_dev_iter_next 的调用。
+// 功能：功能未能确认；块设备的查找路径（blk_lookup_devt），调用 class_dev_iter_init、class_dev_iter_next、class_dev_iter_exit。
 // 名称：blk_lookup_devt
 // 地址：0xc0524924
 // 组件：Linux

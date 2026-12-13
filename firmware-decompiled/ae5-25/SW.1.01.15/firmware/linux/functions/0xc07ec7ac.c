@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_chrdev_region、cdev_init 的调用。
+// 功能：功能未能确认；USB 设备的初始化路径（usb_devio_init），调用 register_chrdev_region、cdev_init、cdev_add。
 // 名称：usb_devio_init
 // 地址：0xc07ec7ac
 // 组件：Linux

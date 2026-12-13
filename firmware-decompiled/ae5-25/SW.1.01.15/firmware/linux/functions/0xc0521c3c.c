@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu、blk_mq_sysfs_init 的调用。
+// 功能：功能未能确认；块设备的初始化路径（blk_mq_init_allocated_queue），调用 __alloc_percpu、blk_mq_sysfs_init、kmem_cache_alloc。
 // 名称：blk_mq_init_allocated_queue
 // 地址：0xc0521c3c
 // 组件：Linux

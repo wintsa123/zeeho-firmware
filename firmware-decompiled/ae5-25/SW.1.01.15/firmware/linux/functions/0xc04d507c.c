@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 功能：功能未能确认；SquashFS的创建路径（squashfs_decompressor_create），调用 kmem_cache_alloc、__mutex_init。
 // 名称：squashfs_decompressor_create
 // 地址：0xc04d507c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：蓝牙电话 api_btphone_init 中可见建立信号连接、启动定时器，间接调用目标待核。
 // 名称：api_btphone_init
 // 地址：0x33150
 // 组件：libdashclustormodule.so

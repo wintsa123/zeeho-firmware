@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_hctx_mark_pending、blk_mq_run_hw_queue 的调用。
+// 功能：功能未能确认；块设备的插入路径（blk_mq_insert_requests.constprop.0），调用 blk_mq_hctx_mark_pending、blk_mq_run_hw_queue、software_udf。
 // 名称：blk_mq_insert_requests.constprop.0
 // 地址：0xc05222dc
 // 组件：Linux

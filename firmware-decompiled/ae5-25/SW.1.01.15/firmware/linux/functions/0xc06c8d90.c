@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、sg_next 的调用。
+// 功能：功能未能确认；DMA的映射路径（dma_noop_map_sg），调用 software_udf、sg_next。
 // 名称：dma_noop_map_sg
 // 地址：0xc06c8d90
 // 组件：Linux

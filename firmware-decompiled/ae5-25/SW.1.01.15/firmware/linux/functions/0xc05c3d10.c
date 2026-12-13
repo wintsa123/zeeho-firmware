@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_set_interface、dev_err 的调用。
+// 功能：功能未能确认；USB 设备的恢复路径（usb_resume_interface.constprop.0），调用 usb_set_interface、dev_err。
 // 名称：usb_resume_interface.constprop.0
 // 地址：0xc05c3d10
 // 组件：Linux

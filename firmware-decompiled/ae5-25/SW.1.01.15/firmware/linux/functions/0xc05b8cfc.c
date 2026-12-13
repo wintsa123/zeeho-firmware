@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_device 的调用。
+// 功能：功能未能确认；USB 设备的归还路径（usb_put_intf），调用 put_device。
 // 名称：usb_put_intf
 // 地址：0xc05b8cfc
 // 组件：Linux

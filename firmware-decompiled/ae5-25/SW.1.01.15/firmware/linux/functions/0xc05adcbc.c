@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head 的调用。
+// 功能：功能未能确认；NAND的设置路径（nand_set_defaults），调用 __init_waitqueue_head。
 // 名称：nand_set_defaults
 // 地址：0xc05adcbc
 // 组件：Linux

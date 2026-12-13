@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __handle_domain_irq 的调用。
+// 功能：从中断控制器取得中断信息并调用 __handle_domain_irq 分派给对应的中断域。
 // 名称：gic_handle_irq
 // 地址：0xc0409238
 // 组件：Linux

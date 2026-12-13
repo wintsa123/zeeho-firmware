@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；块设备的释放路径（blk_mq_free_queue），调用 mutex_lock、mutex_unlock、blk_mq_update_tag_set_depth。
 // 名称：blk_mq_free_queue
 // 地址：0xc0522754
 // 组件：Linux

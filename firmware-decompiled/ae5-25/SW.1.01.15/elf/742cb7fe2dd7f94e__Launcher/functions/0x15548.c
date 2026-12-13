@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QString::QString 的调用。
+// 功能：从持久化设置读取语言值并转换为字符串，记录当前选择。
 // 名称：exeLanguage
 // 地址：0x15548
 // 组件：Launcher

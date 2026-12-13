@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kmem_cache_alloc 的调用。
+// 功能：功能未能确认；块设备的分配路径（blk_mq_alloc_tag_set），调用 kmem_cache_alloc、blk_mq_map_queues、__mutex_init。
 // 名称：blk_mq_alloc_tag_set
 // 地址：0xc0520fec
 // 组件：Linux

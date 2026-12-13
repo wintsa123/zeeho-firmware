@@ -1,4 +1,4 @@
-// 功能：调用 QMovie::stateChanged 处理状态变化。
+// 功能：由 QMovie::qt_metacall（0x41afea14）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_41afe778
 // 地址：0x41afe778
 // 组件：libQt5Gui.so.5.3.2
@@ -61,27 +61,35 @@ void FUN_41afe778(QMovie *param_1,int param_2,undefined4 param_3,undefined4 *par
     return;
   }
   switch(param_3) {
+  // 分派至 started。
   case 0:
     QMovie::started(param_1);
     return;
+  // 从参数表取值并调用 resized。
   case 1:
     QMovie::resized(param_1,(QSize *)param_4[1]);
     return;
+  // 从参数表取值并调用 updated。
   case 2:
     QMovie::updated(param_1,(QRect *)param_4[1]);
     return;
+  // 从参数表取值并调用 stateChanged。
   case 3:
     QMovie::stateChanged(param_1,*(undefined4 *)param_4[1],param_3,param_4);
     return;
+  // 错误，转交 error。
   case 4:
     QMovie::error(param_1,*(undefined4 *)param_4[1],param_3,param_4);
     return;
+  // 完成，转交 finished。
   case 5:
     QMovie::finished(param_1);
     return;
+  // 从参数表取值并调用 frameChanged。
   case 6:
     QMovie::frameChanged(param_1,*(int *)param_4[1]);
     return;
+  // 错误，转交 error。
   case 7:
     iVar8 = *(int *)(param_1 + 4);
     if (*(int *)(iVar8 + 0x48) == 0) {
@@ -135,6 +143,7 @@ void FUN_41afe778(QMovie *param_1,int param_2,undefined4 param_3,undefined4 *par
     }
     cVar4 = '\0';
     break;
+  // 分派至 jumpToNextFrame。
   case 8:
     uVar1 = QMovie::jumpToNextFrame(param_1);
     if ((undefined1 *)*param_4 == (undefined1 *)0x0) {
@@ -142,9 +151,11 @@ void FUN_41afe778(QMovie *param_1,int param_2,undefined4 param_3,undefined4 *par
     }
     *(undefined1 *)*param_4 = uVar1;
     return;
+  // 提取单字节播放参数。
   case 9:
     cVar4 = *(char *)param_4[1];
     break;
+  // 分派至 stateChanged。
   case 10:
     iVar8 = *(int *)(param_1 + 4);
     if (*(int *)(iVar8 + 0x48) != 0) {
@@ -154,9 +165,11 @@ void FUN_41afe778(QMovie *param_1,int param_2,undefined4 param_3,undefined4 *par
       *(undefined4 *)(iVar8 + 0x78) = 0;
     }
     return;
+  // 从参数表取值并调用 setSpeed。
   case 0xb:
     QMovie::setSpeed(param_1,*(int *)param_4[1]);
     return;
+  // 调用 FUN_41afe716。
   case 0xc:
     FUN_41afe716(*(undefined4 *)(param_1 + 4),0,param_3,param_4);
     return;

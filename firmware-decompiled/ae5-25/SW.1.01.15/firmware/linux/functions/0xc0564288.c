@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、tty_termios_encode_baud_rate 的调用。
+// 功能：功能未能确认；串口的设置路径（uart_set_options），调用 __memzero、tty_termios_encode_baud_rate。
 // 名称：uart_set_options
 // 地址：0xc0564288
 // 组件：Linux

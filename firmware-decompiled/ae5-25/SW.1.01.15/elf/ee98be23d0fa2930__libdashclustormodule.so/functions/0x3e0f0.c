@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、BleControl::startScan 的调用。
+// 功能：功能未能确认；TTBTGattCbk BTGattCBK 中可见停止定时器。
 // 名称：BTGattCBK
 // 地址：0x3e0f0
 // 组件：libdashclustormodule.so

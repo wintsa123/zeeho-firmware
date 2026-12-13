@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；FUSE的发送路径（fuse_writepages_send），调用 fuse_flush_writepages、end_page_writeback。
 // 名称：fuse_writepages_send
 // 地址：0xc04e65dc
 // 组件：Linux

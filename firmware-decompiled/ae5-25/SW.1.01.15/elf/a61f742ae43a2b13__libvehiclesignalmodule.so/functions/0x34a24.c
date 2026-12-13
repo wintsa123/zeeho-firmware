@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：已设置传输状态回调时，通过函数对象转发当前传输句柄。
 // 名称：TriggerTransferStatusUpdatedCallback
 // 地址：0x34a24
 // 组件：libvehiclesignalmodule.so

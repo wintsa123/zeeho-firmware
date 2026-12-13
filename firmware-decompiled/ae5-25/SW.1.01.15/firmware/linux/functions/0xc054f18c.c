@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、HintPreloadData 的调用。
+// 功能：功能未能确认；时钟框架的获取路径（__clk_get），调用 try_module_get、warn_slowpath_null。
 // 名称：__clk_get
 // 地址：0xc054f18c
 // 组件：Linux

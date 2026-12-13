@@ -689,7 +689,9 @@
       "relative_path": "functions/0x12498.c",
       "sha256": "1dac0937577ced407d64804843da0e9ac7f3ec1aaedbe21b5640b4e94b094136",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000124d8）"
     },
     {
       "address": "0x12754",

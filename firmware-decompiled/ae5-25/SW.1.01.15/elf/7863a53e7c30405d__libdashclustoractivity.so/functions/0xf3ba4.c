@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：基础主题 viewHideDrivingMode 中可见隐藏图形项。
 // 名称：viewHideDrivingMode
 // 地址：0xf3ba4
 // 组件：libdashclustoractivity.so

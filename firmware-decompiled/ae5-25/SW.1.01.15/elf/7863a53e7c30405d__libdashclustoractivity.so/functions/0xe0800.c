@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；KeyDelegate slot_timeout_keyFnLong10s 中可见停止定时器。
 // 名称：slot_timeout_keyFnLong10s
 // 地址：0xe0800
 // 组件：libdashclustoractivity.so

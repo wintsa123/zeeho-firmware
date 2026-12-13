@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_set_nowrite_part_0、fuse_flush_writepages 的调用。
+// 功能：功能未能确认；FUSE的释放路径（fuse_release_nowrite），调用 fuse_set_nowrite_part_0、fuse_flush_writepages。
 // 名称：fuse_release_nowrite
 // 地址：0xc04e29f0
 // 组件：Linux

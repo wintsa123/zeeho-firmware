@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、fuse_set_nowrite_part_0 的调用。
+// 功能：功能未能确认；FUSE的设置路径（fuse_set_nowrite），调用 software_udf、fuse_set_nowrite_part_0、init_wait_entry。
 // 名称：fuse_set_nowrite
 // 地址：0xc04e2990
 // 组件：Linux

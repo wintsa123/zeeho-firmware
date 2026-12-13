@@ -468,7 +468,9 @@
       "relative_path": "functions/0x129d8.c",
       "sha256": "2bebc1584c9aea12eb5949880c6dbd0adc473bc75f655a8019d43fd0b66b75a1",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012a18）"
     },
     {
       "address": "0x12c94",

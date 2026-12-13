@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QString::QString 的调用。
+// 功能：功能未能确认；菜单 slot_BtphoneCallcomming 中可见停止定时器，间接调用目标待核。
 // 名称：slot_BtphoneCallcomming
 // 地址：0x11929c
 // 组件：libdashclustoractivity.so

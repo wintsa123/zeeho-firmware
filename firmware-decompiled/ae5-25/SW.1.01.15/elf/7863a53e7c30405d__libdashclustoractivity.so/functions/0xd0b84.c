@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::hide、QGraphicsItem::show 的调用。
+// 功能：平台主题 DASHobj_showInit 中可见隐藏图形项、显示图形项。
 // 名称：DASHobj_showInit
 // 地址：0xd0b84
 // 组件：libdashclustoractivity.so

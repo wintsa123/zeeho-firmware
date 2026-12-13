@@ -1146,7 +1146,9 @@
       "relative_path": "functions/0x14960.c",
       "sha256": "fde32502b6b62cb6133b65ed3c7cee8ba1562eeeb5067305ea54463cff03c1fa",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00014990）"
     },
     {
       "address": "0x14bbc",

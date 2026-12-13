@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、vector 的调用。
+// 功能：处理胎压传感器匹配，关联信号 MCUCOM_SIGNAL_TIRE_MATCH。
 // 名称：mcucom_rx_tire_match
 // 地址：0x51be0
 // 组件：libmcucommodule.so

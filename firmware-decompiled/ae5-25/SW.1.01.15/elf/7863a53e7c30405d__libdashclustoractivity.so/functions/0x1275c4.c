@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：功能未能确认；CurrentDataInfo testFunc 中可见请求重绘，间接调用目标待核。
 // 名称：testFunc
 // 地址：0x1275c4
 // 组件：libdashclustoractivity.so

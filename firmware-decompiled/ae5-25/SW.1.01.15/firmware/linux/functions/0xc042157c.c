@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__do_softirq 的调用。
+// 功能：功能未能确认；中断管理的退出路径（irq_exit），调用 warn_slowpath_null、__do_softirq、idle_cpu。
 // 名称：irq_exit
 // 地址：0xc042157c
 // 组件：Linux

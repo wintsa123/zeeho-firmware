@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_kernel、do_execve 的调用。
+// 功能：取得用户空间初始化程序路径，交给 do_execve 执行。
 // 名称：run_init_process
 // 地址：0xc0409bf4
 // 组件：Linux

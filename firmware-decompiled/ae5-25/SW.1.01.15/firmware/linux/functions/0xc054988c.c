@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、free_irq 的调用。
+// 功能：功能未能确认；GPIO 引脚的释放路径（gpio_int_free），调用 free_irq。
 // 名称：gpio_int_free
 // 地址：0xc054988c
 // 组件：Linux

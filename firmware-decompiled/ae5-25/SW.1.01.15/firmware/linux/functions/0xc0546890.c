@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_device、nonseekable_open 的调用。
+// 功能：功能未能确认；GPIO 引脚的打开路径（gpio_chrdev_open），调用 get_device、nonseekable_open。
 // 名称：gpio_chrdev_open
 // 地址：0xc0546890
 // 组件：Linux

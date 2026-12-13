@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModuleImpl::BTIMPL_GetBondedDeviceList 的调用。
+// 功能：蓝牙模块接口 btGetBondedDevicelist 调用 BlueToothModuleImpl::BTIMPL_GetBondedDeviceList。
 // 名称：btGetBondedDevicelist
 // 地址：0x2b75e
 // 组件：libbluetoothmodule.so

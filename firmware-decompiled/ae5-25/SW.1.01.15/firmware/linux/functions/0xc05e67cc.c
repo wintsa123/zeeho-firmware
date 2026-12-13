@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、input_attach_handler 的调用。
+// 功能：功能未能确认；输入设备的注册路径（input_register_handler），调用 mutex_lock_interruptible、input_attach_handler、__wake_up。
 // 名称：input_register_handler
 // 地址：0xc05e67cc
 // 组件：Linux

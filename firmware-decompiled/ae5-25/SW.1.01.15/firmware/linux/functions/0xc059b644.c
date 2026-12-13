@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_next、software_udf 的调用。
+// 功能：功能未能确认；SCSI的映射路径（scsi_dma_map），调用 sg_next、software_udf。
 // 名称：scsi_dma_map
 // 地址：0xc059b644
 // 组件：Linux

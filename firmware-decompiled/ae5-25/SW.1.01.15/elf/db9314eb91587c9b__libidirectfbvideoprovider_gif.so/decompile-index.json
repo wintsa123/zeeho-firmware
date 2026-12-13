@@ -487,7 +487,9 @@
       "relative_path": "functions/0x12258.c",
       "sha256": "1c9c01bcdaa3328a4c465a5ea0642d33c5d18a93422816bb29b017271c0c8ee5",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00012288）"
     },
     {
       "address": "0x1278c",

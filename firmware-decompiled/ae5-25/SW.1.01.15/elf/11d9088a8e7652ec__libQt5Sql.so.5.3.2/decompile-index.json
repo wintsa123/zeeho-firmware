@@ -9,7 +9,7 @@
     "external": 188,
     "entries": 1202,
     "functions": 1014,
-    "unconfirmed": 417,
+    "unconfirmed": 416,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -3587,7 +3587,9 @@
       "qualified_name": "QSqlQuery::isNull",
       "relative_path": "functions/0x1e330.c",
       "sha256": "e97e79a83622106c3761a002d8a8a1f4f11678ab6d1f1d6959b4b3b3660b11b4",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e358）"
     },
     {
       "address": "0x1e35e",
@@ -3680,7 +3682,9 @@
       "qualified_name": "QSqlQuery::size",
       "relative_path": "functions/0x1e418.c",
       "sha256": "faf04747e0d9486aa557cc8ba95f23252cf2ea5e3fe3ffeec8d37bb4a97e6b48",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e440）"
     },
     {
       "address": "0x1e448",
@@ -3691,7 +3695,9 @@
       "relative_path": "functions/0x1e448.c",
       "sha256": "000516560f38d66b7b0128eda79c2fc14bb73a1c8cfebff93c9f15d93bd6af5d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e45e）"
     },
     {
       "address": "0x1e466",
@@ -3713,7 +3719,9 @@
       "relative_path": "functions/0x1e46e.c",
       "sha256": "91840d331dd3b4348fc9751c932359485ea0de00049673e716851c5159f9d63a",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e4a0）"
     },
     {
       "address": "0x1e4bc",
@@ -3724,7 +3732,9 @@
       "relative_path": "functions/0x1e4bc.c",
       "sha256": "1fa483e9f9b081117590107fab157282d9dae3dd206ca5de9adcd0df3b3c2f0d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e4da）"
     },
     {
       "address": "0x1e4e0",
@@ -3778,7 +3788,9 @@
       "qualified_name": "QSqlQuery::setForwardOnly",
       "relative_path": "functions/0x1e734.c",
       "sha256": "2a5d214446cc8f9dc5afad713cff6b45e4df83fa0fd088ffe6c3ec2e8cdef5a2",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e73c）"
     },
     {
       "address": "0x1e73e",
@@ -3799,7 +3811,9 @@
       "qualified_name": "QSqlQuery::execBatch",
       "relative_path": "functions/0x1e78a.c",
       "sha256": "febffdffa81c3fa2bd3c8104acc13fd92cd9a8fb492809ea351e573df6e700f9",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e798）"
     },
     {
       "address": "0x1e79a",
@@ -3809,7 +3823,9 @@
       "qualified_name": "QSqlQuery::bindValue",
       "relative_path": "functions/0x1e79a.c",
       "sha256": "41214391c7ae2724b04117c93577412705b75064af6efe88a1cfc5bd1e0bb3df",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e7aa）"
     },
     {
       "address": "0x1e7ac",
@@ -3819,7 +3835,9 @@
       "qualified_name": "QSqlQuery::bindValue",
       "relative_path": "functions/0x1e7ac.c",
       "sha256": "8ba3cf68b27bfe88c46bafda81cfafceaa8fe9a4ce3293ad9cd43220c9a375f5",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e7bc）"
     },
     {
       "address": "0x1e7be",
@@ -3883,7 +3901,9 @@
       "qualified_name": "QSqlQuery::setNumericalPrecisionPolicy",
       "relative_path": "functions/0x1e808.c",
       "sha256": "8bff72fecb9303732f1ab7ca5ee68219cfa9107d20537267e231cbeed324ea18",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e810）"
     },
     {
       "address": "0x1e812",
@@ -3905,7 +3925,9 @@
       "relative_path": "functions/0x1e81a.c",
       "sha256": "d692ffd1d580befd645c47311612add893557a388897d31bf7a595f949a623ca",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001e830）"
     },
     {
       "address": "0x1e834",
@@ -4392,7 +4414,9 @@
       "qualified_name": "QSqlDatabase::close",
       "relative_path": "functions/0x1fa06.c",
       "sha256": "9b49874ab494519a1cd224d53dde47da3feaecfa29b6717a2b7d5efcd5738a58",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001fa0e）"
     },
     {
       "address": "0x1fa10",
@@ -4402,7 +4426,9 @@
       "qualified_name": "QSqlDatabase::isOpen",
       "relative_path": "functions/0x1fa10.c",
       "sha256": "756b03a441afa163d464a6a61e64e513e40fbe053258dd0794726a6352312147",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001fa18）"
     },
     {
       "address": "0x1fa1a",
@@ -4424,7 +4450,9 @@
       "relative_path": "functions/0x1fa22.c",
       "sha256": "7b4e511b7e0630d103b1db5eee008006695584933f70c4c5c75e577efe0d521b",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001fa40）"
     },
     {
       "address": "0x1fa44",
@@ -4435,7 +4463,9 @@
       "relative_path": "functions/0x1fa44.c",
       "sha256": "057e394a188506bdbf392ccbe21276b3929f6247615ab40fedc59c451dc48224",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001fa62）"
     },
     {
       "address": "0x1fa66",
@@ -4446,7 +4476,9 @@
       "relative_path": "functions/0x1fa66.c",
       "sha256": "ffebca6f88221485cc10bb6db5e5a7e8f33835d4c0b8466928550a4b7ce7debc",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0001fa84）"
     },
     {
       "address": "0x1fa88",
@@ -6831,7 +6863,8 @@
       "sha256": "a145087fea1b085c3633ca8cd1b928ba5a1c7d2cf92567b0b7196bb8110c2c2a",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x0002331e）"
     },
     {
       "address": "0x23320",
@@ -6843,7 +6876,8 @@
       "sha256": "ba8bafa1b1d884c1fc0e80d5a4adb887fcd68ec0f2c1ea3b3979f239ec3eccc8",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00023336）"
     },
     {
       "address": "0x23338",
@@ -7721,7 +7755,8 @@
       "sha256": "8fbe6028d9af94b7d5d3f75f2e9757b304b826e07552bf0736a4fc6c7ad79318",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00024d26）"
     },
     {
       "address": "0x24d28",
@@ -7754,7 +7789,8 @@
       "sha256": "c1391b2524f64ac05e702c32fb038ea4fcb5102c78bda5da2817564b7d65f89f",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00024df8）"
     },
     {
       "address": "0x24e38",
@@ -8755,7 +8791,9 @@
       "relative_path": "functions/0x269dc.c",
       "sha256": "7129247836d1ae77f47c71143ec7388bb03ab6e4bbb1d2c07cab5d5dbb5e538d",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000269e6）"
     },
     {
       "address": "0x269ea",
@@ -8798,7 +8836,9 @@
       "relative_path": "functions/0x26a18.c",
       "sha256": "bfd2b459d8c00b805e9e3904bc1adec5494bfe1c78ff2cd2af8538bd356b7c14",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00026a30）"
     },
     {
       "address": "0x26a32",
@@ -8839,7 +8879,9 @@
       "qualified_name": "QSqlTableModel::removeColumns",
       "relative_path": "functions/0x26b5c.c",
       "sha256": "004da1a5f1e9c1cbca75996d6835474166bdb942bfe41b25527a793c756292a4",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00026bb6）"
     },
     {
       "address": "0x26bbc",
@@ -8860,7 +8902,9 @@
       "qualified_name": "QSqlTableModel::setFilter",
       "relative_path": "functions/0x26bd0.c",
       "sha256": "4ff1fbb0f72ff02d3ac121484b588e73b0730b1ae3a4077807c4a56078b7e592",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00026bf4）"
     },
     {
       "address": "0x26bf8",
@@ -9721,7 +9765,9 @@
       "qualified_name": "QSqlRelationalTableModel::removeColumns",
       "relative_path": "functions/0x29fb4.c",
       "sha256": "a2562e87af376cfb2536a0a51ce809afca11869f46a2eb6e2c39eb849028b554",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00026bb6）"
     },
     {
       "address": "0x2a04e",
@@ -10247,9 +10293,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2ad70.c",
-      "sha256": "af9d34d8b60fde8e4447afc6e8aba6b98d4fdf7424e0e38dd372c51a2cfcd458",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8979e622eee65fabb41cf7ac3ebd8850669764317e9ef653b2113d21f310fadc",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002adf0）"
     },
     {
       "address": "0x2ae68",

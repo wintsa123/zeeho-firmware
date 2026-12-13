@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::setVisible 的调用。
+// 功能：BaseDialog viewShowRCWWarnLight 中可见更新图形项可见性。
 // 名称：viewShowRCWWarnLight
 // 地址：0xe6cd4
 // 组件：libdashclustoractivity.so

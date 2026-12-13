@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：功能未能确认；蓝牙模块接口 btGetPbapConnectionState 通过 LAB_000299d0 间接转交，实际处理方法待核。
 // 名称：btGetPbapConnectionState
 // 地址：0x2b714
 // 组件：libbluetoothmodule.so

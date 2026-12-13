@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：功能未能确认；蓝牙模块接口 btPhoneHoldCall 通过 LAB_0002a54c 间接转交，实际处理方法待核。
 // 名称：btPhoneHoldCall
 // 地址：0x2b82e
 // 组件：libbluetoothmodule.so

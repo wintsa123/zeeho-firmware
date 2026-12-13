@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clk_get_hw、clk_unregister 的调用。
+// 功能：功能未能确认；时钟框架的注销路径（clk_unregister_composite），调用 __clk_get_hw、clk_unregister。
 // 名称：clk_unregister_composite
 // 地址：0xc0550814
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_host_device、__kmalloc 的调用。
+// 功能：功能未能确认；SCSI的分配路径（scsi_alloc_sdev），调用 scsi_is_host_device、__kmalloc、__mutex_init。
 // 名称：scsi_alloc_sdev
 // 地址：0xc059b9e4
 // 组件：Linux

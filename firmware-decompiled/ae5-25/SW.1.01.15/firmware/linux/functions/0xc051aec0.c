@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_delete_timer、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；块设备的申请路径（blk_requeue_request），调用 blk_delete_timer、blk_queue_end_tag、blk_start_request_part_0。
 // 名称：blk_requeue_request
 // 地址：0xc051aec0
 // 组件：Linux

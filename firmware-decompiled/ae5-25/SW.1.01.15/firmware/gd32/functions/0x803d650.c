@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、setProcessStackPointer 的调用。
+// 功能：SVC 入口，按权限从当前任务记录设置进程栈指针，执行指令同步并恢复基础优先级。
 // 名称：entry_0803d650
 // 地址：0x803d650
 // 组件：GD32_APP

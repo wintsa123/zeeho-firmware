@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 forget_all_cached_acls、fuse_do_getattr 的调用。
+// 功能：功能未能确认；FUSE的获取属性路径（fuse_perm_getattr），调用 forget_all_cached_acls、fuse_do_getattr。
 // 名称：fuse_perm_getattr
 // 地址：0xc04e1a18
 // 组件：Linux

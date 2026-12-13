@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：功能未能确认；SCSI的撤销映射路径（scsi_dma_unmap），调用 software_udf。
 // 名称：scsi_dma_unmap
 // 地址：0xc059b6c0
 // 组件：Linux

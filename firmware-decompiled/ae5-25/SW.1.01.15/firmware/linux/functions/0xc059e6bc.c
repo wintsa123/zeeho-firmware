@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、printk 的调用。
+// 功能：功能未能确认；SCSI的添加路径（scsi_dev_info_list_add_keyed），调用 kmem_cache_alloc、scsi_strcpy_devinfo、simple_strtoul。
 // 名称：scsi_dev_info_list_add_keyed
 // 地址：0xc059e6bc
 // 组件：Linux

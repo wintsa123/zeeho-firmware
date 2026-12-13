@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 synchronize_sched 的调用。
+// 功能：功能未能确认；输入设备的释放路径（__input_release_device），调用 synchronize_sched。
 // 名称：__input_release_device
 // 地址：0xc05e4e78
 // 组件：Linux

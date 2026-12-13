@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_to_jiffies_part_0 的调用。
+// 功能：功能未能确认；FUSE的变更路径（fuse_change_entry_timeout），调用 time_to_jiffies_part_0。
 // 名称：fuse_change_entry_timeout
 // 地址：0xc04e1258
 // 组件：Linux

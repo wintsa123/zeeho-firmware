@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、proc_create_data 的调用。
+// 功能：功能未能确认；SCSI的添加路径（scsi_proc_host_add），调用 proc_create_data。
 // 名称：scsi_proc_host_add
 // 地址：0xc059ee78
 // 组件：Linux

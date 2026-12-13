@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：功能未能确认；USB 设备的初始化路径（usb_init_urb），调用 __memzero。
 // 名称：usb_init_urb
 // 地址：0xc05c1938
 // 组件：Linux

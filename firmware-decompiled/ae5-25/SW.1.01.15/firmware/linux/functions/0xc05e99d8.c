@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、rtc_device_register 的调用。
+// 功能：功能未能确认；设备资源管理的注册路径（devm_rtc_device_register），调用 devres_alloc_node、rtc_device_register、devres_add。
 // 名称：devm_rtc_device_register
 // 地址：0xc05e99d8
 // 组件：Linux

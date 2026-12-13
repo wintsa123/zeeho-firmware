@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、scsi_host_free_command 的调用。
+// 功能：功能未能确认；SCSI的归还路径（scsi_put_command），调用 scsi_host_free_command、software_udf。
 // 名称：scsi_put_command
 // 地址：0xc05957f8
 // 组件：Linux

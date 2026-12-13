@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pm_runtime_set_autosuspend_delay、__pm_runtime_use_autosuspend 的调用。
+// 功能：功能未能确认；块设备的初始化路径（blk_pm_runtime_init），调用 pm_runtime_set_autosuspend_delay、__pm_runtime_use_autosuspend。
 // 名称：blk_pm_runtime_init
 // 地址：0xc051a5e4
 // 组件：Linux

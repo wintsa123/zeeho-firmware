@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hcd_buffer_free 的调用。
+// 功能：功能未能确认；USB 设备的释放路径（usb_free_coherent），调用 hcd_buffer_free。
 // 名称：usb_free_coherent
 // 地址：0xc05b90c8
 // 组件：Linux

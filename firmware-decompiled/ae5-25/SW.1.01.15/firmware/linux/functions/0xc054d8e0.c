@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clk_notify、clk_propagate_rate_change 的调用。
+// 功能：功能未能确认；时钟框架的变更路径（clk_propagate_rate_change），调用 __clk_notify。
 // 名称：clk_propagate_rate_change
 // 地址：0xc054d8e0
 // 组件：Linux

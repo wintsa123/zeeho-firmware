@@ -8,7 +8,7 @@
     "written": 1235,
     "entries": 1235,
     "functions": 1235,
-    "unconfirmed": 1125,
+    "unconfirmed": 1122,
     "truncated": 1
   },
   "external_index": "external-symbols.json",
@@ -163,9 +163,9 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf00630.c",
-      "sha256": "fd9dc803ecfe3b30273900bf55f74ecd3e8da095153859d1c23c9f728b43bcf3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87c31e093cf25c8eb72ce3d8940cd4e0e2de9c8c99e6a142184b1cf17d5bea7f",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0xf007a8",
@@ -1268,12 +1268,14 @@
       "mode": "ARM",
       "old_status": "failed",
       "relative_path": "functions/0xf083a8.c",
-      "sha256": "be313dc06bb5abc3229c07806bde064f0ae989d9c007ab215b2b1279619553c8",
+      "sha256": "d85fd37feaabe4b1c42a23fb22c8dd71b568924eda96c976b783bf08034d4f4b",
       "unconfirmed": true,
       "truncated": true,
       "source": "relaxed",
       "status": "written",
-      "reason": "提高坏指令阈值后重试"
+      "reason": "提高坏指令阈值后重试；原映射按 ARM 解码截断，强制 Thumb 时跨越分散地址，保留原结果",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00f0845c）"
     },
     {
       "address": "0xf08754",
@@ -1420,7 +1422,9 @@
       "relative_path": "functions/0xf08db8.c",
       "sha256": "934d67f415bda67db64c819e0637f949e3cb78eda7548def297ed63457596573",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00f08ed8）"
     },
     {
       "address": "0xf08dc8",
@@ -1431,7 +1435,8 @@
       "sha256": "fb76872a9cfd66ea3b8b0c5ed7d515d94036576826f9344aa7002534a016a6f1",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00f08ed8）"
     },
     {
       "address": "0xf08f04",
@@ -1735,9 +1740,9 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf0ac50.c",
-      "sha256": "e57f46a371068263339db68bd36e69ffb7b8d06e05ec7796d9e5f9f1dfe22d19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1798ef2bf9846f9463b7cca9b73f42b3f07e86124729f2dc250c89c5d480c95c",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0xf0ad18",
@@ -3741,9 +3746,9 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf1b3f0.c",
-      "sha256": "e60fcc26ad0b28512c19faef5e8c02fa1782ef9979b28205a05c5028866201bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12cc9d38b1ec9848d72aa055dcc84d544e85cc147394fe753846b9fd83e68fcb",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0xf1b55c",
@@ -11964,7 +11969,9 @@
       "relative_path": "functions/0xf58e68.c",
       "sha256": "c9c12aaf8ba7efac8c3845b38fb9dace774432c7c6e5a0304b61476c1c9e7f7c",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00f58e9c）"
     },
     {
       "address": "0xf59054",
@@ -11984,7 +11991,9 @@
       "relative_path": "functions/0xf59074.c",
       "sha256": "d38edfa3ceca3c7850d857c2f7a854139c810f338e3a1065a736438f9130eaeb",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00f590bc）"
     },
     {
       "address": "0xf5907c",
@@ -11994,7 +12003,9 @@
       "relative_path": "functions/0xf5907c.c",
       "sha256": "0fe9df90d049f1e63e81285128c6b9b81f49b3f3c39ef23b02206379dfd125ad",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00f590bc）"
     },
     {
       "address": "0xf59294",

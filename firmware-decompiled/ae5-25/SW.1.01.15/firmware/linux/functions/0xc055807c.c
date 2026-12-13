@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：功能未能确认；终端的调度路径（tty_schedule_flip），调用 queue_work_on。
 // 名称：tty_schedule_flip
 // 地址：0xc055807c
 // 组件：Linux

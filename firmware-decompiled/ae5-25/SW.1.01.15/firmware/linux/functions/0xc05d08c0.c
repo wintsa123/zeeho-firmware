@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、remove_config_constprop_0 的调用。
+// 功能：功能未能确认；USB 设备的移除路径（usb_remove_config），调用 remove_config_constprop_0。
 // 名称：usb_remove_config
 // 地址：0xc05d08c0
 // 组件：Linux

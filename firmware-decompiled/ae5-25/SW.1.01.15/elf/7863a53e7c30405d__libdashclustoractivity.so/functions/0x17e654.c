@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017e5f0。
+// 功能：在调用方提供的存储中构造 Qt 元类型实例。
 // 名称：Construct
 // 地址：0x17e654
 // 组件：libdashclustoractivity.so

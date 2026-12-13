@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 list_sort、software_udf 的调用。
+// 功能：功能未能确认；块设备的刷新路径（blk_mq_flush_plug_list），调用 list_sort、software_udf、blk_mq_insert_requests_constprop_0。
 // 名称：blk_mq_flush_plug_list
 // 地址：0xc0522680
 // 组件：Linux

@@ -9,7 +9,7 @@
     "external": 150,
     "entries": 1442,
     "functions": 1292,
-    "unconfirmed": 431,
+    "unconfirmed": 306,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -5438,8 +5438,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtServiceEvent,true>::Construct",
       "relative_path": "functions/0x2b084.c",
-      "sha256": "4a9833578b5fb9e6c20c337036f2020d0ee869d283d5ed1b9509e1830b7f5988",
-      "unconfirmed": true,
+      "sha256": "0ac7c16f0a663b6d79da64bfcc2ef11661ae7923f00dead047901522e8b6268b",
       "status": "written"
     },
     {
@@ -5459,8 +5458,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtProfileType,true>::Construct",
       "relative_path": "functions/0x2b08e.c",
-      "sha256": "13597813ac91e056809d8412e08d654998a3d06627224dbbd4c1da3ec73a0ce9",
-      "unconfirmed": true,
+      "sha256": "ea1895f1287f6beb22bd06a7c2085c8b72f7ec970e3a1124b3978d8c8057fba5",
       "status": "written"
     },
     {
@@ -5480,8 +5478,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtConnState,true>::Construct",
       "relative_path": "functions/0x2b098.c",
-      "sha256": "915e83ed5a518f2af846d16f8e7e5490294441da7957d03e3d21188782884b4a",
-      "unconfirmed": true,
+      "sha256": "d9a4fd0fd76e4b37e68d43e87ab780ffaaeee27cbef156437b5ba3f915e33c8a",
       "status": "written"
     },
     {
@@ -5501,8 +5498,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_BleGattRemoteDeviceInfo,true>::Construct",
       "relative_path": "functions/0x2b0a2.c",
-      "sha256": "450ba6ccee48e9d1402b053532c1c72f404a129f5b422f2a74a165b70dc312de",
-      "unconfirmed": true,
+      "sha256": "38b923c0224c1d581cc2a5106217cf3fc7e1e29b8496b74efbb18eff99ef8043",
       "status": "written"
     },
     {
@@ -5522,8 +5518,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_BTAddr,true>::Construct",
       "relative_path": "functions/0x2b0b4.c",
-      "sha256": "e291cdb73acda61071a2c760477ddfb684c495349d07eab9a314443da3f26caa",
-      "unconfirmed": true,
+      "sha256": "a278dadf56ad7d69d258dc86deff6b8cbdb1e720a0fe0564e846845a5ffa8ce6",
       "status": "written"
     },
     {
@@ -5624,7 +5619,9 @@
       "qualified_name": "std::_Sp_counted_ptr<BtScreenTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x2b0d2.c",
       "sha256": "ce6217a07996f7cdba307b57ace4fbe9410ac98048b9831650ca1176223119c9",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002b0da）"
     },
     {
       "address": "0x2b0de",
@@ -5644,7 +5641,9 @@
       "qualified_name": "std::_Sp_counted_ptr<BtUiTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x2b0e2.c",
       "sha256": "460ddc7af6c82b6c1881be438bc828f07143e319e1430cf84c4e8e76299e4f64",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002b0ea）"
     },
     {
       "address": "0x2b0ee",
@@ -5664,7 +5663,9 @@
       "qualified_name": "std::_Sp_counted_ptr<BtAudioTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x2b0f2.c",
       "sha256": "338ee7e3b1550e1396149c664d0a862989df4ede10957b786da523c2494be28c",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002b0fa）"
     },
     {
       "address": "0x2b0fe",
@@ -5684,7 +5685,9 @@
       "qualified_name": "std::_Sp_counted_ptr<BtPhoneTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
       "relative_path": "functions/0x2b102.c",
       "sha256": "b2e7993f719e1fa18be6559b5d1c75bc8909c5adac1ae59e076ddfa0a23119e6",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002b10a）"
     },
     {
       "address": "0x2b10e",
@@ -5703,8 +5706,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtProfileType,true>::Delete",
       "relative_path": "functions/0x2b112.c",
-      "sha256": "8f6c42f84289d79b125bab3b5927c61031bd0d5bffe225848bb55c13e8f5d250",
-      "unconfirmed": true,
+      "sha256": "aa2608a2eb23ae78a63448097d9e5ffcf77c86228d4b5fdcc6a97bb58699a4cb",
       "status": "written"
     },
     {
@@ -5714,8 +5716,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtConnState,true>::Delete",
       "relative_path": "functions/0x2b11a.c",
-      "sha256": "e37049ff99656cb8f0873669c7803125e2343fa0f9603c7d5cd97ceccd5d6377",
-      "unconfirmed": true,
+      "sha256": "c69173a31ddd756a7c4dfedba91ed0eb58c434bf582da4522df1962c0eae8edb",
       "status": "written"
     },
     {
@@ -5725,8 +5726,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtServiceEvent,true>::Delete",
       "relative_path": "functions/0x2b122.c",
-      "sha256": "f6348488fd3e77840ebdb69953c87e7368336380b9a9f702d71f92373631d192",
-      "unconfirmed": true,
+      "sha256": "019ad371a0262b5a540add3fd15ae89af4d36873fd06d7f6d08b9d0fe171492c",
       "status": "written"
     },
     {
@@ -5736,8 +5736,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_BleGattRemoteDeviceInfo,true>::Delete",
       "relative_path": "functions/0x2b12a.c",
-      "sha256": "69b207fa6b3290b6031693728bd7f69ba44ee62b8353f3cdf5e4aa72ac01029b",
-      "unconfirmed": true,
+      "sha256": "269a83bc0b0a07ca5bc6924d6e1cdc8dab1a8364953a82fe86655356cc50fbd6",
       "status": "written"
     },
     {
@@ -5747,8 +5746,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_BTAddr,true>::Delete",
       "relative_path": "functions/0x2b132.c",
-      "sha256": "4a234a4b816d9b9db09177f8783ee522d3d19b3ff52bd864300e595385372fde",
-      "unconfirmed": true,
+      "sha256": "0f2724dd9fb590aa07159dff3654be53acc7a068662afcafd055bb74fda0f8b0",
       "status": "written"
     },
     {
@@ -5888,8 +5886,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtProfileType,true>::Create",
       "relative_path": "functions/0x2b1b6.c",
-      "sha256": "7b1688dfb627ee771fe278030d9bf7ff1d829bb4ae75fb009e1b3aef55df7846",
-      "unconfirmed": true,
+      "sha256": "0a5c911ca738e94ad92e38ed32274961bd7546c398388d71dd52376f19108b9e",
       "status": "written"
     },
     {
@@ -5899,8 +5896,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtConnState,true>::Create",
       "relative_path": "functions/0x2b1d0.c",
-      "sha256": "e009b0df6a9271e22305fc2e12695d5158d36012e00fce1c3286fcc5d8f664af",
-      "unconfirmed": true,
+      "sha256": "c01045e4d4bc5aee5ae4f09c9e402c245b626530b6d0491e4d3de9cbf6cfb2ea",
       "status": "written"
     },
     {
@@ -5910,8 +5906,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtServiceEvent,true>::Create",
       "relative_path": "functions/0x2b1ea.c",
-      "sha256": "ae7485667849aad53101536357406c458ce3553ecf410c5293831ba02c8edf77",
-      "unconfirmed": true,
+      "sha256": "9a22bf2ca45282bcb2cd849ce62248ed05f54c7c4ac9c33535578db88bd1b1fc",
       "status": "written"
     },
     {
@@ -5921,8 +5916,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_BleGattRemoteDeviceInfo,true>::Create",
       "relative_path": "functions/0x2b204.c",
-      "sha256": "6ca0b9a2cc48e990ee2a17206b165de843a98f9b84a28880b0e0e3e37063b4fb",
-      "unconfirmed": true,
+      "sha256": "9fad03bcb6d0f0b78e577ee0061442b1216cd8d46601e1d6471b908560e5e745",
       "status": "written"
     },
     {
@@ -5932,8 +5926,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<_BTAddr,true>::Create",
       "relative_path": "functions/0x2b22e.c",
-      "sha256": "c6c022dc7775e2b9ffe3104937316ddb67614f99dd5134842dd6dd19b0330ba4",
-      "unconfirmed": true,
+      "sha256": "5bbe483344039af80a748486d1afafd355484acf1d7c2d714eedc55a2ddaae3b",
       "status": "written"
     },
     {
@@ -5962,9 +5955,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<BlueToothModuleImpl,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2b284.c",
-      "sha256": "2448e0dac16fee5eeb62da4c4c34979d1cc76517ee84590ea8890b7ea7c792fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c4b732508ae468a59750838531d2a5a102a02431f21bcce8b19e8ab41c86308",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002b28c）"
     },
     {
       "address": "0x2b290",
@@ -5973,9 +5967,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<SysEvent,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2b290.c",
-      "sha256": "71b2d07fbe22d7cf15642773510329ce26169fa5ada95347b040eed097aff069",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa6ea327ec6d0dc9d9a797c8ed682a23af18d940d8f676c8a079a03119983157",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002b298）"
     },
     {
       "address": "0x2b29c",
@@ -5984,9 +5979,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<BlueToothModule,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2b29c.c",
-      "sha256": "8837dc0f49d764dd38bb091f24015a5d9f424eeca5c4b0de1ab1d8b0c6e8c53d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45fad00ea4990ef5c9276ffcb5e1b368a524dadf635afb8e6d8140ee1ba18623",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002b2a4）"
     },
     {
       "address": "0x2b2a8",
@@ -5995,9 +5991,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<DeviceListBluetooth,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2b2a8.c",
-      "sha256": "fcebb84a9a0e1edde5ea2f410a082ea4dc87570b35eaf39f4e222e2ddafd4869",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6213ded19181d7476bdc4a8759b25b07436e7c8a1310ab46903e83efbf491ac5",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002b2b0）"
     },
     {
       "address": "0x2b2b4",
@@ -6006,9 +6003,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<BtPhoneModule,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2b2b4.c",
-      "sha256": "b82b32b4d4d50f57371ce73643496280b26beeb9d7517b07154eb9471a9813f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f6ff5aedcbb5d86d1bf464bc808496721a6a6c9372cc543f5c7946cdfd920e8",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x0002b2bc）"
     },
     {
       "address": "0x2b2c0",
@@ -6069,8 +6067,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x2b396.c",
-      "sha256": "5fe2f05147b624b62442498c03b1d67705057a39253955c4ad4e3af60936ae57",
-      "unconfirmed": true,
+      "sha256": "0c0a8e8e034745ebfae1710eca14db600b80b28506ad1c15b09b39df5b6f7947",
       "status": "written"
     },
     {
@@ -6204,7 +6201,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectProfileHfp",
       "relative_path": "functions/0x2b690.c",
-      "sha256": "2edf671a1ac5f723fddc7804e64819b5c72175ce5dd4e047788be1bd4c5f4496",
+      "sha256": "ef501679e1c0ba3dfdc3c2572a20a502b28378abd3a3016d64784789b1ae59a6",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6215,7 +6212,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectProfilePbap",
       "relative_path": "functions/0x2b696.c",
-      "sha256": "815e491957d052dee866a8f0df5bb6f612196e380ff18a3055cdc2ef30bc0d2e",
+      "sha256": "d904c579b160ec2f8ee964b60ae9021c71aab5853f5f16801c59228e2a907ad8",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6226,7 +6223,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectAllByAddr",
       "relative_path": "functions/0x2b69c.c",
-      "sha256": "88775802508d933865e7150150031283139fe9beaf1feb98264cdbb575abb34f",
+      "sha256": "8004445e3546140ae64c909937d4211c883519ae4477e52139bc3ad57c73087d",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6237,7 +6234,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btstartAutoConnectionAddr",
       "relative_path": "functions/0x2b6a2.c",
-      "sha256": "ae08033ccff4a91bc2d39654641aa63c4ef0d12fc3e7dd5d2c9f5a2dfab93607",
+      "sha256": "7abe8b41a888d792288778aa63d14af079f8f7d0a172b299b469cfc287dc8548",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6248,8 +6245,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectProfileA2dp",
       "relative_path": "functions/0x2b6a8.c",
-      "sha256": "87c7c26fc5cd9f2fef87a1495cfc5f642a5131a1453af65a4e42f81b4499fffd",
-      "unconfirmed": true,
+      "sha256": "d590df5cb2c2ac7a5e03be2ac52e4d7dff6de9e922ed87ab7126912edef20583",
       "status": "written"
     },
     {
@@ -6259,7 +6255,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectProfileSpp",
       "relative_path": "functions/0x2b6ae.c",
-      "sha256": "70cd1793ebc5bb323cca8e6398cc1dd5d770f178a7c86d672f4dc89b7cc36bc8",
+      "sha256": "053561a76f1584e57db5ab865881a3ffe45b17995909fa8a05b1f7ca2b16b4da",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6270,7 +6266,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectProfileHid",
       "relative_path": "functions/0x2b6b4.c",
-      "sha256": "30a3380e388ae5660194bfac0dec7f3be7de6880794f2031cac0f0b6e6d5cac6",
+      "sha256": "6fb68455865e388299edcc00eee11220762c283a289edf23959d4d3b42060b76",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6281,7 +6277,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btStartAutoConnection",
       "relative_path": "functions/0x2b6ba.c",
-      "sha256": "134c959e05177db93f001336d16c8b63bc2499a8365f86ebd04d5c3eda1bbe34",
+      "sha256": "a86d69237698b520ecb4c3ab0b4272f6641b72417debf8950a13b9cdeb8b6ce9",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6302,7 +6298,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetScanModeNone",
       "relative_path": "functions/0x2b6c6.c",
-      "sha256": "29b0952c7fe76f6195619a42e8d31673f1ce1a172081e47642309dc970cf3dc6",
+      "sha256": "04b13093d4be4dc47993865bda6c9849a22d5a04d45f7a266792dff6336fa862",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6333,7 +6329,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetScanMode",
       "relative_path": "functions/0x2b6d8.c",
-      "sha256": "74f7595358fd30d0df1d06e5f2dff1200940d20b026c130cc81c88d34e74d16c",
+      "sha256": "efc0ddc8d21960afa2ff7a63cfe16a76c522b3c00914d664f41d5d10ecc7cf54",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6344,7 +6340,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btIsDiscovering",
       "relative_path": "functions/0x2b6de.c",
-      "sha256": "60969c726d1666143b81dc474ae785ba4aaeebd841de2bde57b71f49eec701d5",
+      "sha256": "beb2ac95277bbe970eb41ad1d55baf45a60d3385f9ff3a298300af7b5f837285",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6355,7 +6351,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btCancelDiscovery",
       "relative_path": "functions/0x2b6e4.c",
-      "sha256": "80eb8ae1db0984aae280868c705c1a645135ad4dd5b9e68fb9c3e6673f643f0a",
+      "sha256": "1965e73cf4704b22ba73c2bb1e7e365d65cdb54b09aa99253da7faf0087f69d8",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6366,7 +6362,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btStartDiscovery",
       "relative_path": "functions/0x2b6ea.c",
-      "sha256": "e8b099d0e71b1464226a3abe4eeb664c03733684c36464b51ca3abf33b7abeaf",
+      "sha256": "3cd1fbaedf5fbf61cd50c259713efd393b363ff60194d03c701ae8209992539c",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6377,7 +6373,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::IsBtServiceEable",
       "relative_path": "functions/0x2b6f0.c",
-      "sha256": "525806f33edfeb301bcb8299fc93e7c84829d6f0196e8e9b88fe7643ed8177f1",
+      "sha256": "3309a3fd15054444947fe1a363e6f6beaf9dec8393bf690ef5eb7a88a1522d35",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6388,7 +6384,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btCreateBond",
       "relative_path": "functions/0x2b6f6.c",
-      "sha256": "a97968546236ceae63d9d209fe0d38e8ba7ea52b7a74d7ddd067b9295a0f8a85",
+      "sha256": "7aabcd512f2573052ed5065bee062dfd34cca07b5904841225d83f2e26676e97",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6399,7 +6395,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetRemoteDeviceState",
       "relative_path": "functions/0x2b6fc.c",
-      "sha256": "21a85923b9cc7b1ea5fbcbbee52ebe93ce2f0f10588d977ccffc733dd14bde7a",
+      "sha256": "6ef06abaf7c784823bde1654cc8211f1325d1ae307cd23523a6c7ebb653e51f1",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6410,7 +6406,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btRemoveBond",
       "relative_path": "functions/0x2b702.c",
-      "sha256": "985ae57f1e7309165032527f6f316c4fd72230b17901f9fa2f2fd96e0f021d63",
+      "sha256": "8cf1437444fe1c81480444a026b80bbe71303df30155390d7dc63bad7d4803fb",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6421,7 +6417,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetHfpConnectionState",
       "relative_path": "functions/0x2b708.c",
-      "sha256": "64270670c79576c018515da30442c74bbf1d388e81427e16ce37a2221bd7afda",
+      "sha256": "076688f12f06f779ba194970cc7f2aa9311e3597596e0691e2f98dad72e4decb",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6432,7 +6428,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetA2dpConnectionState",
       "relative_path": "functions/0x2b70e.c",
-      "sha256": "8fd8047066f726c3a3a04341c9a9e0a9b228d3b94b3fda56dbc9efc562f6b837",
+      "sha256": "087648c84b828731e922097257049c368b65794aead8e86677cfa9a816605a9e",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6443,7 +6439,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetPbapConnectionState",
       "relative_path": "functions/0x2b714.c",
-      "sha256": "e005a6b7358f2e9fef3229d287970c1f47fa42dad3475a5d7e31256c2e32c9fd",
+      "sha256": "48f74d17fafc3d768d31f5fde2ecb5a13236361fb114340b61949a1838161b87",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6454,7 +6450,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetSppConnectionState",
       "relative_path": "functions/0x2b71a.c",
-      "sha256": "c547d3f3fb3281f537afb30fb7524d35b774fc5f12ff75e44ecda8dc352a30df",
+      "sha256": "bdea33be294c195a67ef78e8653a97eeb589a74b4cf46bf222f370351838047d",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6465,8 +6461,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetHidConnectionState",
       "relative_path": "functions/0x2b720.c",
-      "sha256": "01ed77edef031e60c4b2c9bb5cf96a0ffc833560fc7a281195821b2be7d9db0c",
-      "unconfirmed": true,
+      "sha256": "5b71c7314ac0d9a7d93acfcbc34e15cfa0a278e9227f8714f8b32a19244b14f6",
       "status": "written"
     },
     {
@@ -6476,8 +6471,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetDenyConnection",
       "relative_path": "functions/0x2b726.c",
-      "sha256": "ac0db8752df482ee7fab1cf3bc1122920a6efa0921243d0fa85e8412fe367317",
-      "unconfirmed": true,
+      "sha256": "20cd9ddd57fb8b4947b99e7f514e8afa08ca515d74f689df8d3ca8d3be5bb7dc",
       "status": "written"
     },
     {
@@ -6497,7 +6491,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::BTSrv_setPairingConfirmation",
       "relative_path": "functions/0x2b732.c",
-      "sha256": "11cf1cc66da43dcfe35a58dcf53affd36ca49bc5c9ef600141486572b37ee82b",
+      "sha256": "cf77de84f3db9d1ca726fd6973e53978d8a77885713d58f48402c67ff8a3d745",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6518,8 +6512,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetLocalAddress",
       "relative_path": "functions/0x2b73e.c",
-      "sha256": "cc9745642c1f27db00330dade2bf630bdce63184964d0637ec9258a0c68edf4d",
-      "unconfirmed": true,
+      "sha256": "038f35365c77040151b029f0511fd2cfdf38eb29534d3778e5173bbf53c43aed",
       "status": "written"
     },
     {
@@ -6529,7 +6522,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetVersion",
       "relative_path": "functions/0x2b744.c",
-      "sha256": "7db29126f2175cf29a9226536e6d7a6539996383223ef3c5e76bfb61f3ee2f1f",
+      "sha256": "eb4122d30e7341d65ed63e5f916db047671211d38ba6f61abfc694d8a985a761",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6540,8 +6533,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetStateOn",
       "relative_path": "functions/0x2b74a.c",
-      "sha256": "17328a88221793ad1580127b75d7a3da3e2a7d029b67c4a80f440a8b91e48da5",
-      "unconfirmed": true,
+      "sha256": "73a1255a24efdd13d6bf3fc27abc07488ba4057ce899a0b6d05d340672ab3ece",
       "status": "written"
     },
     {
@@ -6551,8 +6543,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetBondedDevicelist",
       "relative_path": "functions/0x2b75e.c",
-      "sha256": "622303eaed41c980aec44ba7b94ebda1d734b3bb88b3804d9283e455ae9324ec",
-      "unconfirmed": true,
+      "sha256": "276aa221c8dbc52b4e0a12c195236d62cd1bf97ba43902d2598666e96c3b8882",
       "status": "written"
     },
     {
@@ -6573,7 +6564,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetServiceEnable",
       "relative_path": "functions/0x2b770.c",
-      "sha256": "6ecdea78d15f7837fc41bb9d019d919cd0a941d1cb12c92896e4bf721e25cf77",
+      "sha256": "1267a9ec6d044d90036807af4e35cad3619d33391d7f8cc0956b9a2a38ac6c15",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6584,7 +6575,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetServiceDisable",
       "relative_path": "functions/0x2b776.c",
-      "sha256": "704c66972871558b6dfd836820c0a5ddc011291df462ed0776a9254dcf90ae52",
+      "sha256": "a773dd06621183fa2fdbf05a080036483671d44950e72d43e69602c2381e6c03",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6625,7 +6616,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisallowAudioDsp",
       "relative_path": "functions/0x2b78e.c",
-      "sha256": "1d3fcbcdd92c8a76053a99bf059a54b9d0dc85b59e8f5eb7477a1ee1075ffb9d",
+      "sha256": "08a4b3b7f610936032d23ec8af3d8d233c62d2578400586c3f00c7abb9e9a3e5",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6636,7 +6627,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAllowHfpDsp",
       "relative_path": "functions/0x2b794.c",
-      "sha256": "831261fb68665fc6215514fb26a15224737d76cd2d428107a8338025f9a7446a",
+      "sha256": "fd383c0ef020233f111bf2751e9e53965375c0439eb81457c2d0b6327f75fd9c",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6647,7 +6638,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisallowHfpDsp",
       "relative_path": "functions/0x2b79a.c",
-      "sha256": "34986f20d1259b6fef9450c413a431ccb0b05b72d69d11306c4c8400945fde84",
+      "sha256": "aec510a24d58de048798a7f4223efe36d3c8576bc033da6aa2df5f0a27e06256",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6658,7 +6649,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetDeviceUuid",
       "relative_path": "functions/0x2b7a0.c",
-      "sha256": "b8ec5c72b03885759d669f3b924bd1dfb041f9fdd041e46d55f44b01238c4a27",
+      "sha256": "454fdd08602d45401d324ccaa9c9d737b7fa4025814d215463df1faabf575857",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6680,7 +6671,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btUnregHidDescriptor",
       "relative_path": "functions/0x2b7c6.c",
-      "sha256": "563a0ecf7d92a0de1da88ba8af0b297f0e8ec0f83b78c80ae405182c7094fd4b",
+      "sha256": "53a023f079fbb82b1779cc36e1123b94798c7139348aa32cf9729c85e53b2f1d",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6691,7 +6682,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btRegSpHidDescriptor",
       "relative_path": "functions/0x2b7cc.c",
-      "sha256": "d1e7deea109d2514ed64a81d7bdfedb57e3b020e8764a3970905933119a537cf",
+      "sha256": "3ed7c4a53f25de253f05e4717dc8ca94554bac7fb4fb18384506ab4740911c5c",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6702,7 +6693,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneIsCallProgressing",
       "relative_path": "functions/0x2b7d4.c",
-      "sha256": "1c40592ffd39d30febc418e3f1693d67a5df3a95d79dafa0b2c4f0c4337c3078",
+      "sha256": "5aa2c22237886c0ee3a4c135e9d7a6c37a29374c5a6200a2aec3bced38abce1b",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6713,7 +6704,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneIsPhonebookDownloading",
       "relative_path": "functions/0x2b7da.c",
-      "sha256": "d5b6eb2eb9986b3dd9e87353eeb50066127ab702de447bcf0d629e166e9ccaaa",
+      "sha256": "7f889dc1f3068a4ee854c9a2c3d78323624fc3879edc53dca056d8b0515422da",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6724,7 +6715,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneIsHistoryDownloading",
       "relative_path": "functions/0x2b7e0.c",
-      "sha256": "cc1ed81f8fab897fa016268fa1485c22f0e0c010a5ec5741be091be2fbe59925",
+      "sha256": "6985d10c72d366f1b3088f213d0b64dddaf16d5bbd217fa939f6bbca346bab99",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6735,7 +6726,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetIncomingCallPhone",
       "relative_path": "functions/0x2b7e6.c",
-      "sha256": "248d8bee38ac4032d30a9db001797e247771af9c2a3bbfee6f70d7b70892ad0a",
+      "sha256": "2c1d8a5bc243b305e4045e45be43f7cdc83a16f1c8e8df5f1e27de83c0f4314d",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6746,7 +6737,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetOutgoingCallPhone",
       "relative_path": "functions/0x2b7ec.c",
-      "sha256": "de83da586a3fb01928d6e8a7f7613f41608b20f5ea971c5450af9ea956bc352f",
+      "sha256": "28be8038157606ebf8d5190b60ce5f5a828734575f79c2be3479161d0631861f",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6757,7 +6748,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetProgressCallPhone",
       "relative_path": "functions/0x2b7f2.c",
-      "sha256": "a9404cfe5217a8c303f313b865277c6ad6340375f2eadb5770d10db71c445a92",
+      "sha256": "ef8797842dccd22080c4b6f6150e50f60e9ec3445a4d8d8e6598f5f9fd6548e0",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6768,7 +6759,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetIncomingCallNum",
       "relative_path": "functions/0x2b7f8.c",
-      "sha256": "134adef905a7bb1173754cfdf97bdb5da349d017e66e29b716cc75c8c628f2dd",
+      "sha256": "e41440925cf47dcc63f9e8d1c51537c2cc53c48ddd4232f71e25fc8de455cf75",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6779,7 +6770,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetOutgoingCallNum",
       "relative_path": "functions/0x2b7fe.c",
-      "sha256": "91bac35bd7224d3b2a721f182716765a7442e22d829ef2355dddecc2b1e8bf7b",
+      "sha256": "c59e79c9007f6dc090f38e71cf1d0074699eaf1181f34961ece3ed31d8a935a0",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6790,7 +6781,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetProgressingCallNum",
       "relative_path": "functions/0x2b804.c",
-      "sha256": "fca1591092523235bbc68700397033ee00707dc05abfba7d74064ea117e04692",
+      "sha256": "1365e2753c81243655fc2d3b1615067ee2ad88628321d119bba2f93d12819fbd",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6801,7 +6792,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetHoldCallNum",
       "relative_path": "functions/0x2b80a.c",
-      "sha256": "75746c7999d97a002d8f7bb197c8c59bf473bae94815ff9c4160a140ee228893",
+      "sha256": "c88fb912071cf19d0467e0c5f8e957d83331f00d0c79f61acb1fb11734b22b19",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6812,7 +6803,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneDial",
       "relative_path": "functions/0x2b810.c",
-      "sha256": "6761335f7c6f42759838508722207718d490f084971f9e51c0566480243848c5",
+      "sha256": "26b5be3503e5e2f3c5c67443d44d003d88fbd3fa5627fffa194816872295bb4e",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6823,7 +6814,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhonePressDtmf",
       "relative_path": "functions/0x2b816.c",
-      "sha256": "b65e553098e93c98015d9b02101bc15a061aadd389b24de70f64d37c1b99411b",
+      "sha256": "03cdc03423c6b744b89b7dd825b36b7a96c2e3e7a94b00a05754a0b1564befba",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6834,7 +6825,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneAcceptCall",
       "relative_path": "functions/0x2b81c.c",
-      "sha256": "7ff2164451cbe8899751342f2817a962df1e21064f087088344a5c44f29c982e",
+      "sha256": "0e09bf0b11ce0217de4521c513390a1d6f2539ec80e2174c069f931deaf4de60",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6845,7 +6836,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneRejectCall",
       "relative_path": "functions/0x2b822.c",
-      "sha256": "55a31b94fc4ee6e1a3d78032e2becb9183c319f55ad6f46546aa83ca8b4daa0b",
+      "sha256": "e3c4f38682d7d8a36e8e3446474be264df48e86d1f932e8f132db532f1f9f130",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6856,7 +6847,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneHangupCall",
       "relative_path": "functions/0x2b828.c",
-      "sha256": "664e5909f382497bd29e1d33bf66f45357f92df5b676f0e9d4e41de4cbafffe6",
+      "sha256": "ca7af6fc9a2ff34d4d2ae01d5bb59008849559f12caec65229a3b8ad3c7c5ecb",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6867,7 +6858,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneHoldCall",
       "relative_path": "functions/0x2b82e.c",
-      "sha256": "099d60ea62be477b566ece7c74a865453c0f090ecf7a706c02622afb90571100",
+      "sha256": "f5b5d890b2de11264c6e7b4dad61543a8c530d9f28f2118fcf7e1000bcb3bbaf",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6878,7 +6869,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneActivateVoiceRecognition",
       "relative_path": "functions/0x2b834.c",
-      "sha256": "4701bfb4953425e2cacfcfe5d4946f186b4d14bbb04be68a9cf81e7b8512292f",
+      "sha256": "a15ef5e7f758cf49c077e8163034a77188eda4ce3bcb019279e3aec1e14b2ca8",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6889,7 +6880,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneDeactivateVoiceRecognition",
       "relative_path": "functions/0x2b83a.c",
-      "sha256": "0a4a3396f2ff94b162919f6c7e86972ab45ca2870110b5ef0a5b5d23341bcade",
+      "sha256": "d3745e3aee5939d19647906048ae06fcabe367b90f53d39d9444ed91fd44b9ec",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6900,7 +6891,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhonegetScoSamplingRate",
       "relative_path": "functions/0x2b840.c",
-      "sha256": "ee41574ffba6121bb976866e54117cbe48b51f00c7d558c894424cc3a452675e",
+      "sha256": "54c267f6380c74cbaa49307e789f0474bb93eb0a1a87b1075a9a4c0c515c570b",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6911,7 +6902,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneToggleHandsfree",
       "relative_path": "functions/0x2b846.c",
-      "sha256": "9ad9e96eb59b763e52f683358f37ef4f177c6f28c607fce4bf88ad6f2694a8b9",
+      "sha256": "70b8e9050f80be85fcc68bfaa59ee576f93386d522b879f95f1fec2faaf8165b",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6922,7 +6913,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneIsMicMute",
       "relative_path": "functions/0x2b84c.c",
-      "sha256": "f455ccf6f6c4b0347170252edfb76249d2a29ea3397b598b4c905cd8b2424b53",
+      "sha256": "c10cac2b67ae591e9cf29a3a5b28429580d8c00ac5a3fbb5ba12e85c4ff0bb1b",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6933,7 +6924,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneSetRingtone",
       "relative_path": "functions/0x2b852.c",
-      "sha256": "8767b4ee9d911452c3f97e042f56029a37b38fe3d4f36cb2371603ccd586c43b",
+      "sha256": "17ee788866174822b12beff21c36d352687d385f59b15689dc1daef915646d62",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6944,7 +6935,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneClearRingtone",
       "relative_path": "functions/0x2b858.c",
-      "sha256": "7ac8b6544678b91fd81c41cabdc6b889f408f21afa22dcb1968f42231658503a",
+      "sha256": "0ff229260dad5e9122c16fe1140d361b5884a7e737e7a57ed4ef55d0abddfec4",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6955,7 +6946,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhonesetPlayRingtoneMode",
       "relative_path": "functions/0x2b85e.c",
-      "sha256": "63530703c0d42dfdaeedde157f49bd381f45673d75c604ae459dc7fa5e68200e",
+      "sha256": "a5716c9fe2c8a835d0e96b9430c8c97f8c0e95a3f6be937be7edd750490d32cb",
       "unconfirmed": true,
       "status": "written"
     },
@@ -6966,7 +6957,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhonebookCancelLoading",
       "relative_path": "functions/0x2b864.c",
-      "sha256": "afc32bff21fe4796c1a3e44d5286d5eb0a4dba61a5713c355ba6c2be8916dc96",
+      "sha256": "1ee44b5d89db195a1999af966d9fbb04cf5c4dacc86a4beda1a72b460f962856",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7018,8 +7009,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhonebookLoadHistoryLogData",
       "relative_path": "functions/0x2b8c0.c",
-      "sha256": "ee08443fb4c6b325e87b601cb3451c5d5bfae772139b8ddc1ccb288a985ad894",
-      "unconfirmed": true,
+      "sha256": "09e8a5cb39c78da126551a67a1b00bd585503dc5c0b277613324fb1f8d7f71df",
       "status": "written"
     },
     {
@@ -7029,7 +7019,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioPlayControl",
       "relative_path": "functions/0x2b8e2.c",
-      "sha256": "ba392c70fefeac9bd4c03129029594f4dff8f0ea7f700dc5ea6d3aca8cac632c",
+      "sha256": "e4eebd1af082bbd74fb41129a18a0562160485959c7db787bde852a631e0839b",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7040,7 +7030,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetAudioStatus",
       "relative_path": "functions/0x2b8e8.c",
-      "sha256": "77f3eef0db07c6324f25ef8de45dbc059fb42cf08d1ad82cfe63c87c28745b39",
+      "sha256": "1a89ffc4983d8de3082a773c481d143753ec0ac752c51d8f4163bc3b8833aef5",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7051,7 +7041,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioIsAvrcp14BrowsingChanelSupported",
       "relative_path": "functions/0x2b8ee.c",
-      "sha256": "4114db389ded97a23228f1db7fad714364464a7b31a178a622b8fc86454e992a",
+      "sha256": "257afc96ebae8b7c4ee5000f5551c9719558b5c280b3f82b754eafae983b86a4",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7062,7 +7052,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetAvrcpVersion",
       "relative_path": "functions/0x2b8f4.c",
-      "sha256": "83d624380e73319965372907eda489f6852abc1820a24569a316d572c84edbc4",
+      "sha256": "e000732ed4568f2c7ea0ef47b22ce52d56489335a0a87dd6d4e8bfc969042cb0",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7073,7 +7063,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioListPlayerSettingRepeatValidValues",
       "relative_path": "functions/0x2b8fa.c",
-      "sha256": "523c1bd1cad1d41f71b756d4d3d19d8ec5d35302d07d8da03d6be9e80414cb55",
+      "sha256": "29ea6c44613d53683d015cc8cf6ea49a1ec765aa2941b559999f821c1bdfcfc1",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7084,7 +7074,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetAvrcpPlayStatus",
       "relative_path": "functions/0x2b900.c",
-      "sha256": "1a8c42efab22eab71eb15c7380ee88e43c3c316a7fc57fd36ac67f688dab6c47",
+      "sha256": "6811a451a2af12dacc0a6fa15450648bc6ed4bae16ddd636bb792c9fd65de239",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7095,7 +7085,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetAvrcpPlayerAppSettingValue",
       "relative_path": "functions/0x2b906.c",
-      "sha256": "ae991c6680a1490cff30dfb4bcf21f6873ff93773e60914f96b44831453937a2",
+      "sha256": "49a50c9ba34b06dbb32d783e1feee59d59ac957d73fddb76636d2e7312f5e9c3",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7106,7 +7096,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetAvrcpMusicInfo",
       "relative_path": "functions/0x2b90c.c",
-      "sha256": "c5f2a017f8a0f6382b9acccba1650b228279a34390e660032cadcb96389d81dc",
+      "sha256": "eb56d43e85315acdcbe1b8cea088dd6f0490ef4206420d76c31c46c2958090e8",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7117,7 +7107,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoNextGroup",
       "relative_path": "functions/0x2b912.c",
-      "sha256": "993a2800d8f3aa5985e03444cf5e65f2e24fe36dae6fb5b5cd79366f7f5413a0",
+      "sha256": "30db5bfbb954f4631e3249fc1d0fa262e78c5fa668a163372b46b25d02d7b5ad",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7128,7 +7118,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoPreviousGroup",
       "relative_path": "functions/0x2b918.c",
-      "sha256": "78f3ee00cc8a3828e7566cb60d0fb4b742d9f77d01adc9862eb1b690c8b7670d",
+      "sha256": "6b04a8f3852698eea13ec9d05f9c7360bbc2a3a8e2f5ef6963ad7e560fea49ac",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7139,7 +7129,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetPlayerInfo",
       "relative_path": "functions/0x2b91e.c",
-      "sha256": "31b763687615a6c4ecdc5ec1d7e059e86fbfe0b15c0ba140518428501055ac70",
+      "sha256": "86ec44ea0fa2cc804eb5da581c48833746f2ded87232aeb4cd6a3cf703d1c16a",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7150,7 +7140,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioSetCurrentPlayer",
       "relative_path": "functions/0x2b92a.c",
-      "sha256": "bca89d89e6172654605e41f1069eb90241432d696ae28236c6fe45c3c0a1ca70",
+      "sha256": "9033d776a263e97df790be965c6e254d6e2a5ab6d44cc442b000f53f4a6230c1",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7161,7 +7151,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoFolderUp",
       "relative_path": "functions/0x2b930.c",
-      "sha256": "711777799b82668ea80bb84fde42f31aaa5a62131ee73e6888ddc0d34e7db064",
+      "sha256": "480424e3c5f25944b7605c196e42c5e1636b03bac67e2c91b029af03ccb2115f",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7172,7 +7162,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoFolderDown",
       "relative_path": "functions/0x2b936.c",
-      "sha256": "f7fc1f4827f83007710efd64a1f680b9d2e4db959640be6c8abef33856f6ea7d",
+      "sha256": "8978cdf516dd3008572ec93981c1546c116a11a5dcaf1ce6d8ae86bb1726e4cb",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7183,8 +7173,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetFolderInfo",
       "relative_path": "functions/0x2b948.c",
-      "sha256": "89d1352354164a6c6884b4852f850cbb78356feaafd8b4740cf78acb81eeb03c",
-      "unconfirmed": true,
+      "sha256": "bca2f908c7fca67d77b1b778d1d2594281b40bb0284797b7383e283107371959",
       "status": "written"
     },
     {
@@ -7194,7 +7183,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoPlayMedia",
       "relative_path": "functions/0x2b978.c",
-      "sha256": "b804c2aab0a6ebb4d7b269b7515c9344f15d37060d2d46783b376c6bd5ecc777",
+      "sha256": "5ea13e974e4031cd21e94b699e2267780f97c26c14852a5cab1e865aa87b7097",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7205,7 +7194,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoAddMediaToNowPlayingList",
       "relative_path": "functions/0x2b98a.c",
-      "sha256": "4dd2384a24479bc17e95c2beebc440658681d8b6a602a8c500f01fed061f43b1",
+      "sha256": "7694130b856e637225c8f61118148e27626660842dda0c6727005b7165eb55c2",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7216,7 +7205,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoSearchSong",
       "relative_path": "functions/0x2b99c.c",
-      "sha256": "2db3e4e7b360ec7a0205880c41804c11edd04988df60e32724dbe004be8f481a",
+      "sha256": "a5a05e29c5b6cfa533bc5dceaa574db97905ec76c5e15dbbb1162604022c03df",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7227,7 +7216,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetNowPlayingInfo",
       "relative_path": "functions/0x2b9a2.c",
-      "sha256": "1a04efa65a62cff0bb86e44089a15e56c2d16168b7bff057b4cc3622a6c62fef",
+      "sha256": "15b7a0be1f0435a107f0c00b101f52adf4c77797ac611e553d0271997c11d7da",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7238,7 +7227,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioSetAbsoluteVolume",
       "relative_path": "functions/0x2b9a8.c",
-      "sha256": "236ad6a8314da44cbc1ce57dee367286c5dc336dbbbc8b6e237cc4a9a68e5a13",
+      "sha256": "a1fa74b9acb55e8cbfee848b4fede9873a6ff37e293ab4fecd0471c03c1dde56",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7249,7 +7238,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioIsDeviceAudioOccupied",
       "relative_path": "functions/0x2b9ae.c",
-      "sha256": "a372568118d9a7ecb5db17741f6f4f53bad193403400a741ce7c1fd94f261b8b",
+      "sha256": "4ed36be632a287e551ca0a3d0377d5e35db4f3e6da39a15fe38ed4536e25c9f6",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7281,7 +7270,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::bleGattResponseToAppResult",
       "relative_path": "functions/0x2b9fc.c",
-      "sha256": "e42de9230b1cbaca0a2e6f57701fa6d780772f2e97bc933a012df340abcd3d57",
+      "sha256": "99dda403f0e8d621bd83536e63288ca01a5ccbd9c2a21c7b1be3256b3ceca05f",
       "unconfirmed": true,
       "status": "written"
     },
@@ -7343,8 +7332,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x2bacc.c",
-      "sha256": "d72a5b120c275130b95cefd366a95a94badf4ed8a9b64e23d1003df7b513e59c",
-      "unconfirmed": true,
+      "sha256": "0d23d7d41ec123f9cec8c68f1310937fee1ed1ba0b8829aa886ebae7b6551907",
       "status": "written"
     },
     {
@@ -7353,8 +7341,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2bae6.c",
-      "sha256": "3a85e314085ab0937aff1330a00602bdc4f027715ef47f8a17ea6ab137592b8f",
-      "unconfirmed": true,
+      "sha256": "58c6f99046182c549dfcc1c54e416423566c1bedb8fde3641e1c95371da9d6a1",
       "status": "written"
     },
     {
@@ -7375,8 +7362,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModulePlugin::getProperty",
       "relative_path": "functions/0x2bb14.c",
-      "sha256": "44ad50c8ef3b520c56137444ac9a63ee101cb06daca62dbb2c2b7666c473f109",
-      "unconfirmed": true,
+      "sha256": "7d65e9c7bedfede198edf3b95921ed37b21ea99efb44d533d8fdc595f69656bd",
       "status": "written"
     },
     {
@@ -7386,8 +7372,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x2bb2a.c",
-      "sha256": "352aabe6835c340f84e6046d3e2fc2e023f4c1036efe492df4491d276dbab58a",
-      "unconfirmed": true,
+      "sha256": "d728866c884997bcbdc028fc6df8a10ed5ad48afb0ad3e27ae075a018086619f",
       "status": "written"
     },
     {
@@ -7397,8 +7382,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x2bb40.c",
-      "sha256": "9b2fa44767eb34e988c5b105525908de3248f00ee1c6b8d2f78733402bc862ed",
-      "unconfirmed": true,
+      "sha256": "bd685cbaa68d82e9ad36e4a6d898187d1c27b318ea3ab82dd0f7965058ea93df",
       "status": "written"
     },
     {
@@ -7408,8 +7392,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x2bb5a.c",
-      "sha256": "85259235665e92a3ed71cad5cbb36a42a7a4a45c8e9bb8a843fceaecdff3902f",
-      "unconfirmed": true,
+      "sha256": "4fb0a656fd03c55d825c3b24242574339a4deb4981d19b47c19acd13046e9507",
       "status": "written"
     },
     {
@@ -7470,8 +7453,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSendHidData",
       "relative_path": "functions/0x2bc26.c",
-      "sha256": "b1244f4768f1a62a0de83874eafaaf99a1da57dd79d38dfb41dafa5cd05fae42",
-      "unconfirmed": true,
+      "sha256": "fc276c9c54af77ec43dc5cb530d57dd1f6e8d67e70c50ab5590de656b2033a57",
       "status": "written"
     },
     {
@@ -7480,8 +7462,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2bc6c.c",
-      "sha256": "218f21ae372d6eaa860a200236ae9bdacdea61e9d808dcf282a556409e54be27",
-      "unconfirmed": true,
+      "sha256": "a2e0351802c55b7a0394f356863160283acd3be15be67493327c746da221de83",
       "status": "written"
     },
     {
@@ -7490,8 +7471,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2bd20.c",
-      "sha256": "2845af90de7dc621a875705b564b20e4e942d5a71d82a04abdc61a66e49d362f",
-      "unconfirmed": true,
+      "sha256": "8c55c32c39c7966e0bee6961e738c4678fa98bf22d3b6fa48d9143668a4ccb7d",
       "status": "written"
     },
     {
@@ -7500,8 +7480,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2bdd4.c",
-      "sha256": "1c03e11e88405568a936e46351d3b934ef0f91363fdec995214a2048c93317b2",
-      "unconfirmed": true,
+      "sha256": "64c64bb717fb73a18141e88840cecb88e5501ab4c6baa690a39e2f173bd6d46d",
       "status": "written"
     },
     {
@@ -7510,8 +7489,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2be88.c",
-      "sha256": "93ef9c0d08416a8a31fcc768ebd203ef427038233faae81db6d157ee895f21d5",
-      "unconfirmed": true,
+      "sha256": "9c897ba12299bc5ef4b49ae7993833af0326119818b307fd762aaa26fef40ef9",
       "status": "written"
     },
     {
@@ -8089,8 +8067,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::devicelistview_getPairedDevice",
       "relative_path": "functions/0x2e21c.c",
-      "sha256": "590f982f4724fd2d9d259217fbc9e41efd51802330d62c58a7496b2aa872da26",
-      "unconfirmed": true,
+      "sha256": "49a1b290111188bf7d1e93012c9ea019dc521b097f1293dc67509c2b8c9e1a5c",
       "status": "written"
     },
     {
@@ -8100,8 +8077,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::devcelistview_deleteBtDevice",
       "relative_path": "functions/0x2e254.c",
-      "sha256": "1b56b1a5fd2b4c72f118fe7b68dc7a19e8dcc73153b093a8f1a44b5d5f1e744c",
-      "unconfirmed": true,
+      "sha256": "03bc08fd97662d5bb1a564cf8f18cb06b3903130dca609ab453fc98ebfc9933b",
       "status": "written"
     },
     {
@@ -8111,8 +8087,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::devcelistview_disconnect",
       "relative_path": "functions/0x2e294.c",
-      "sha256": "32e69d61a9eecbdbd542642e09d72f55dd0345f7bfbb3b26ac21d43bc1186672",
-      "unconfirmed": true,
+      "sha256": "1fce63b9c5699765d22551f5515a1caab8a0195c60dbaf794be46b6a8badbf92",
       "status": "written"
     },
     {
@@ -8122,8 +8097,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::devicelistview_AADisconnectAllProfileExceptRfcomm",
       "relative_path": "functions/0x2e2d8.c",
-      "sha256": "c681ba08ddc31fe6e84fe981dd8589965de2c431056c601e1c8d86862cce050d",
-      "unconfirmed": true,
+      "sha256": "bef26e666dafc12f86909c9cab761612cc573196a9f52ec67d2b1e5cb86d3dc1",
       "status": "written"
     },
     {
@@ -8133,8 +8107,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::devcelistview_connect",
       "relative_path": "functions/0x2e310.c",
-      "sha256": "c9922232c7262560a0ca5fe16f6b7d269f548af411767eb94a21b147b139ed4a",
-      "unconfirmed": true,
+      "sha256": "39e43755edb660b890a225b2301e06fbedf520833f5b9cef8feebb12d3fe205c",
       "status": "written"
     },
     {
@@ -8319,8 +8292,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectAll",
       "relative_path": "functions/0x2ed60.c",
-      "sha256": "2bb0bd4a12f62eb5e2c2db8c61ffdd00f48270af99beb8ffe64eaeb7937f36a7",
-      "unconfirmed": true,
+      "sha256": "982e25267eef8dc0f4af855929f7f690ce0037046b1933f479c55c793c43665f",
       "status": "written"
     },
     {
@@ -8330,8 +8302,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectAllExcept",
       "relative_path": "functions/0x2ef70.c",
-      "sha256": "244279b5e6bbdd8e2f8e501fe30ae0e610f2e9657a93d09d4a2d3a104c0db7df",
-      "unconfirmed": true,
+      "sha256": "9b941dfd4daf33f3af7a287da113ef6ad2ebd53203445ca83ff83b77d92c8f0b",
       "status": "written"
     },
     {
@@ -8374,8 +8345,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneChangeSCOChannel",
       "relative_path": "functions/0x2f63c.c",
-      "sha256": "456faf30507fe1f79f9d4de2688195654da8ef51358e1fb09616d56a454d3a56",
-      "unconfirmed": true,
+      "sha256": "94e210be16192a92f1b1cb108148503dcadf669959ceac5972d586923ca82467",
       "status": "written"
     },
     {
@@ -8406,8 +8376,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetDisConnectProfileA2dp",
       "relative_path": "functions/0x2fb50.c",
-      "sha256": "63c8c348dd83f576aba79d80df5d220d246e1f0ef07b1f8b7d02964f49d1e193",
-      "unconfirmed": true,
+      "sha256": "cdf4dd8a57644751e8e4cff1d12f003bd7d929935fe2ed1dd4b966db45666c0d",
       "status": "written"
     },
     {
@@ -8417,8 +8386,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetAADenyConnection",
       "relative_path": "functions/0x2fc1c.c",
-      "sha256": "5085e403ba13581767c807575b277456b9893c424bf10340b0ff902948803776",
-      "unconfirmed": true,
+      "sha256": "f8c47da3df69cd12ad524cee35a72907e6787303704c5ef820640c4f4d5d387b",
       "status": "written"
     },
     {
@@ -8428,8 +8396,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetCPOnlyDenyConnection",
       "relative_path": "functions/0x2fcec.c",
-      "sha256": "2e9b55592f724940ada302d98afd25bd980b5569dc906684063c96b83a271dd1",
-      "unconfirmed": true,
+      "sha256": "cdf02966b0bf016ca040e97fe4507131112f3cbb5cfc0b931f76b3a4614c9aa9",
       "status": "written"
     },
     {
@@ -8439,8 +8406,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btClearAADenyConnection",
       "relative_path": "functions/0x2fdb0.c",
-      "sha256": "efecb3251e95789ba70d16686f21fb95fa5f6663d02400ecc027fc0d443a72bf",
-      "unconfirmed": true,
+      "sha256": "7e30b7cb988b70267c87d94127c3ef0abfca12f8b56519ab790d85da60818ced",
       "status": "written"
     },
     {
@@ -8471,8 +8437,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetDisconnectAndDenyA2dp",
       "relative_path": "functions/0x300e4.c",
-      "sha256": "fe472bc17a05af64927b19c4d2db277368d5d00a9acfc7f2d3e98e90b0a7f18f",
-      "unconfirmed": true,
+      "sha256": "8c829ffed4a0884d389ca30eaf58266ee2e37a212ee1ba6ae443f1858c70a3cb",
       "status": "written"
     },
     {
@@ -8493,8 +8458,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btClearIMDenyConnection",
       "relative_path": "functions/0x304ac.c",
-      "sha256": "00f701c816b7f364d9fc98941109275ead1c95b07ddf5c6037eef6a4240ff2f0",
-      "unconfirmed": true,
+      "sha256": "0af4416a88f526947b153467b2e99d476788aea503a982989d50b6d5348267ea",
       "status": "written"
     },
     {
@@ -8526,8 +8490,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::CheckDevicePaird",
       "relative_path": "functions/0x3099c.c",
-      "sha256": "0825cd5ded648793efa9a87ed47ffbe8a93f24a5628e706a3795230652d0ac54",
-      "unconfirmed": true,
+      "sha256": "9af09940365b40da7365104407f2ddfa1d792761f3a06b3032cc1a00ad31fb0b",
       "status": "written"
     },
     {
@@ -8548,8 +8511,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::alSetBtAudioPlayControl",
       "relative_path": "functions/0x30b24.c",
-      "sha256": "8f0f80aecd11fa4f602977e61c1e0f90f88510a92e9300b7484d0cf5df960e43",
-      "unconfirmed": true,
+      "sha256": "170f004ae0615b5a0b82e56da0cafe9e11eb95e640a2940b4dd792d5f03c52a4",
       "status": "written"
     },
     {
@@ -8743,8 +8705,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetLocalPreparationStatus",
       "relative_path": "functions/0x3233c.c",
-      "sha256": "a4b26d11656b5fbf48d7e7fcca99244a5fbdd2f12c8d9f1d636979788227cd8e",
-      "unconfirmed": true,
+      "sha256": "a4cda3bb3e24d0f43f84c86f0614ec50800a678ce4282fb37522f399bf3d274c",
       "status": "written"
     },
     {
@@ -8796,7 +8757,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::ShowCallRequestInfo_okbtnClicked",
       "relative_path": "functions/0x32b48.c",
-      "sha256": "1a8a08b2985a18bbf5c6038d718034a970ae4673e0bff4cf68bc6150c719fc62",
+      "sha256": "6537a9a7fd7d188e22a538049b35fced80272ca91c50d7db81a11e4a055202bb",
       "unconfirmed": true,
       "status": "written"
     },
@@ -9073,8 +9034,7 @@
       "mode": "Thumb",
       "qualified_name": "DeviceListBluetooth::btTryConnectDeviceSlot",
       "relative_path": "functions/0x34978.c",
-      "sha256": "88aa89c6650caa34202443029df34abbf6327fff6ee2b39b31faf3d0c383e289",
-      "unconfirmed": true,
+      "sha256": "b0f8919023b5715cb27fe86e7d27f0f2722b465c40d895d21252e78555e706ee",
       "status": "written"
     },
     {
@@ -9084,9 +9044,9 @@
       "mode": "Thumb",
       "qualified_name": "DeviceListBluetooth::getPairedDevice",
       "relative_path": "functions/0x34aac.c",
-      "sha256": "434663dd024ad83be31f521874eba100c6a384149ea1341ba0cbb3be9ff5a824",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83df9681ee94604190fc6ae2f9f05307a338e06c1a5c4fbeab2e714430e56217",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x34e14",
@@ -9117,7 +9077,7 @@
       "mode": "Thumb",
       "qualified_name": "DeviceListBluetooth::connectdevice",
       "relative_path": "functions/0x34ecc.c",
-      "sha256": "89a16cf82584bc984c07b28502e0757c7b0b9f2a013db16b8f67c7c2949518f8",
+      "sha256": "3d43762cec4b376446c98f51e3d50b7d319eeffe7bf9d68487646f2e65b12c74",
       "unconfirmed": true,
       "status": "written"
     },
@@ -9159,8 +9119,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtCallEvent,true>::Construct",
       "relative_path": "functions/0x35262.c",
-      "sha256": "f930d619bcbef40a6b1e7a4e3d6d651a58b413c5f50f769dc91e55dbd7705320",
-      "unconfirmed": true,
+      "sha256": "0a41008690ae3d14cc0877b0eecca30ca47490f2e21a5ae083d11514fd8de1bb",
       "status": "written"
     },
     {
@@ -9190,8 +9149,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtCallEvent,true>::Delete",
       "relative_path": "functions/0x35270.c",
-      "sha256": "57ff6e9e9f369ee5e1079bad160947b2e37a25016bc3d287c3f0f1d02933bb15",
-      "unconfirmed": true,
+      "sha256": "28c4cc374a63f30ec92cea4d5355eb7566f466df98558033fe6caf076abbe66f",
       "status": "written"
     },
     {
@@ -9231,8 +9189,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtCallEvent,true>::Create",
       "relative_path": "functions/0x35292.c",
-      "sha256": "18cf4339972e764e02cd5cc1e4026a6c29ed8a1d1fcb5e038acb5db4083eba57",
-      "unconfirmed": true,
+      "sha256": "5cfd30702df29fbc60622250149f3eed0589dd8da4b7e3a1408558c2497fc909",
       "status": "written"
     },
     {
@@ -9261,8 +9218,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3531c.c",
-      "sha256": "060413ff6709f178e895b351bc34f56d9295fe0e63f5b863f2be1440e20d362c",
-      "unconfirmed": true,
+      "sha256": "850080fa0337ff922a446580a25309b57975b224fd7afd75e21347ba95898cf8",
       "status": "written"
     },
     {
@@ -9283,7 +9239,9 @@
       "qualified_name": "std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release",
       "relative_path": "functions/0x353f8.c",
       "sha256": "d8e909c6a927ababddd9434c37204a49dfbb10278f1e744c621d4e5fb6ef9051",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00035454）"
     },
     {
       "address": "0x35470",
@@ -9504,8 +9462,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct",
       "relative_path": "functions/0x3678a.c",
-      "sha256": "111a20ff87ce71ccc548c93ebf3b74dc605d2344188f54dfe901eea6a85bc07d",
-      "unconfirmed": true,
+      "sha256": "34a70bd37f74fa4764857bc2be4b4edfc78b354c8b3d56dc76cbaa2128095de4",
       "status": "written"
     },
     {
@@ -9557,8 +9514,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete",
       "relative_path": "functions/0x3686a.c",
-      "sha256": "d5d3fc560077b2e0636ef2b7f06fb91ed03b404e692a92c038438045cf3a091b",
-      "unconfirmed": true,
+      "sha256": "351273caf35dbd974007befae8bf4f20ca5690e4b515efabd2b3d40371b3f9e4",
       "status": "written"
     },
     {
@@ -9599,9 +9555,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceConCbk,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x368a4.c",
-      "sha256": "76dca68db68622603b7387e79c97a6b05645cc8c8bfad6c8e6e20bc9541c0371",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f20d6a143c666800d1ff8348360b7fee162da3f0d3cbd26f3c5293734c5d4c13",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000368ac）"
     },
     {
       "address": "0x368b0",
@@ -9610,9 +9567,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<btServicePhonebookCbk,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x368b0.c",
-      "sha256": "426aed3666b09c8611104258ff99cc95c9d7d972267cc1c7699bfc05944c8b84",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8134d0be273376a266243a0c86c29a076d8b1931deb1f9dd3baca0646512b30c",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000368b8）"
     },
     {
       "address": "0x368bc",
@@ -9621,9 +9579,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceaAudioCbk,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x368bc.c",
-      "sha256": "1c3bac1a24740909f6bee291911db99d6f6942b6b537328ca3de0307af1c7663",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e7f9d1652775082a5c9e45344fd2c5549ed34d5102c6aa9d89e6c4f0b6f8e14",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000368c4）"
     },
     {
       "address": "0x368c8",
@@ -9632,9 +9591,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<btServicePhoneCbk,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x368c8.c",
-      "sha256": "bd88a1e432c240579effae8f3bf42bfbdb08cef12319c9266fd05c6af82065f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fdcf5abc414a7c147c7e60d4b452ebf2b62be8190ecc7514e9c350fc9759017e",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000368d0）"
     },
     {
       "address": "0x368d4",
@@ -9643,9 +9603,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceGattCbk,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x368d4.c",
-      "sha256": "20c6d232a8b25b802257d06fb92769bc94c190324ed55584b703f2e6524dca3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82a902a9fe505ca85cddae12bf6c561793ff42a147bd1e5114d25b8b11b208b2",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000368dc）"
     },
     {
       "address": "0x368e0",
@@ -9654,9 +9615,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceRfcommCbk,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x368e0.c",
-      "sha256": "ee86a5df8708236b44abfefc2d529a73624e7ec42e3f7ecda944713baf697218",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e32bcae15866df1b7d7dade07e4596f3352105ef8a5b98b12f6a9f530a884f35",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x000368e8）"
     },
     {
       "address": "0x368ec",
@@ -9715,8 +9677,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create",
       "relative_path": "functions/0x36950.c",
-      "sha256": "1cc31f90af33f9b449058262f1d232b29fc09fd2ac7a4de5812ead6ebf58a5d4",
-      "unconfirmed": true,
+      "sha256": "081cd6e044afcbbcbf0a6062260052e23123a05f511894fc8a74ddb170b2941c",
       "status": "written"
     },
     {
@@ -9888,7 +9849,9 @@
       "qualified_name": "BlueToothModuleImpl::resetConfig",
       "relative_path": "functions/0x36b14.c",
       "sha256": "a668f481b7e8cf31a03546084bf27dc013e64da253b4596f47cfa882689cc6e1",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00036b3a）"
     },
     {
       "address": "0x36b48",
@@ -10001,7 +9964,9 @@
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetVersion",
       "relative_path": "functions/0x36c00.c",
       "sha256": "ea398a4ed7233fc3ebb48d4cc20c4247b02989ce747463d928215985b8648cd8",
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00036c10）"
     },
     {
       "address": "0x36c1c",
@@ -10030,8 +9995,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Destruct",
       "relative_path": "functions/0x36c38.c",
-      "sha256": "44cd886279d0e4cb248b82f5b741d34a0999c840402cd44b3eabdfc38daf229f",
-      "unconfirmed": true,
+      "sha256": "d2cc0702a9eec99b07c0c9a1d3f8c7026dbf0cbbd868649d003dd87619567ed2",
       "status": "written"
     },
     {
@@ -10041,8 +10005,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Delete",
       "relative_path": "functions/0x36c3c.c",
-      "sha256": "cdb25e991a1ca516535c0702a4280efeea7cfbca50bdda8cde95cabc3ad04b88",
-      "unconfirmed": true,
+      "sha256": "b028d5727cbe50ad06383619257758df6aa4034ff05b0d32c72737643ae0bce3",
       "status": "written"
     },
     {
@@ -10072,8 +10035,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id",
       "relative_path": "functions/0x36dcc.c",
-      "sha256": "4a9a2256bfb31a3f1eeb439ab1905f1bd5c8427b76ca58cb01e06741f996c79e",
-      "unconfirmed": true,
+      "sha256": "52a06f427fec8c0e09d2bc31459b4ec605a76131f48da0a9ade148175433d76a",
       "status": "written"
     },
     {
@@ -10113,8 +10075,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Construct",
       "relative_path": "functions/0x36ed4.c",
-      "sha256": "7e800ec19b83fcab24515c852bf4c26281a4f1a756afa49aeea5079ee1cb1bae",
-      "unconfirmed": true,
+      "sha256": "186a0cfcd1b0409f3f2c9afc0097cda2cef94055f4633114f263c5a44c78c270",
       "status": "written"
     },
     {
@@ -10124,8 +10085,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Create",
       "relative_path": "functions/0x36eea.c",
-      "sha256": "612853ce37dff4301335038a3c417b35928b1015b0eb4596148a65c839ed55da",
-      "unconfirmed": true,
+      "sha256": "0da2066cb51692e4a703f45db067c15a445c164967fcde704af24c91c44cb6d2",
       "status": "written"
     },
     {
@@ -10154,8 +10114,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x36fd8.c",
-      "sha256": "b7cb42ed0f9745a22f55b8b9bf95586aa4c993cddbbb67cc3b1dcdb02b1dd377",
-      "unconfirmed": true,
+      "sha256": "67fe63f5e7c480bc4d9785330276587563632627fd5a63320b2428d89efc9500",
       "status": "written"
     },
     {
@@ -10337,9 +10296,9 @@
       "mode": "Thumb",
       "qualified_name": "btServiceaAudioCbk::BTAudioCBK",
       "relative_path": "functions/0x37698.c",
-      "sha256": "2d721f5829a4db3535e1e14885f087dd6dbef0781ff97653c9345bfe1db3dfeb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bfbf0070d270c522ccc50bfbfc5f1e926510e4ec49a7bfd9e14f1d316b83ad2b",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x37cb8",
@@ -10408,9 +10367,9 @@
       "mode": "Thumb",
       "qualified_name": "btServicePhoneCbk::BTPhoneCBK",
       "relative_path": "functions/0x37e2c.c",
-      "sha256": "0416efd7b73af4e4b9cdce2638963469929b3aa955baa97882d71b53a3f91172",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ee23f0155aa53124cf2693a8c96db58baa53f65d557c5ab2f2931fb663ed477",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x3816c",
@@ -10470,9 +10429,9 @@
       "mode": "Thumb",
       "qualified_name": "btServicePhonebookCbk::BTPhonebookCBK",
       "relative_path": "functions/0x38578.c",
-      "sha256": "3c68d4ab6fa869dcbf289eeeef9c9c39977a4fd264e560f84138298b4f82d7e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc36ac7cbbc0303ae836526d84d6e6cb5bd656bcb5d24b7bb265d77a912589a8",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x386c8",
@@ -10501,9 +10460,9 @@
       "mode": "Thumb",
       "qualified_name": "btServiceConCbk::BTSrv_ConnectionCBK",
       "relative_path": "functions/0x3878c.c",
-      "sha256": "308de1bb6ef372c6cb02b015cfe372a26b0aed443b97c4acd27b3f74c5a29ebb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eddbdc0fe78e4a692e85f89b56b82375a5917c3c9267e38768db41cdd4bc3092",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x38bc4",
@@ -10647,8 +10606,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::readdiscoverMode",
       "relative_path": "functions/0x3943c.c",
-      "sha256": "018a85114936b6869749f235f34cb746f40698cf68e94960f4b6a6f6c92371dd",
-      "unconfirmed": true,
+      "sha256": "608db184ab123fe3cc15766d464c7bdc0d6bb3da91051ba66fc45266bd945c41",
       "status": "written"
     },
     {
@@ -11700,8 +11658,7 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BlueToothModuleImplinit",
       "relative_path": "functions/0x401e8.c",
-      "sha256": "0680c0d73b6cb6a654004f0167d59989ec7612d836a511190cf8dccd7e5b2c72",
-      "unconfirmed": true,
+      "sha256": "ced2350744d40f705692672f54531458aa39c60a7b92d3e7db9303c6214bdfa3",
       "status": "written"
     },
     {
@@ -11721,9 +11678,9 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTSrv_ServiceCBK",
       "relative_path": "functions/0x40958.c",
-      "sha256": "546911400d47fb875b71200b25f6987c0a5f6a43405968f45d6096916f01c889",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e397ae62762a5196339c0f82f071c1e1815d3d208c3023867bad653e9a8bdee1",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x413dc",
@@ -11773,8 +11730,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<btModuleScanMode,true>::Construct",
       "relative_path": "functions/0x435f0.c",
-      "sha256": "d7dd910d9940a581b5e240eaacd64350897374b239d13fbd82be36f842d2caa7",
-      "unconfirmed": true,
+      "sha256": "61545655c73cea53d977c74290675d746d6eb91fd6e853b2932415cc8ddda744",
       "status": "written"
     },
     {
@@ -11794,8 +11750,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtAudioStatus,true>::Construct",
       "relative_path": "functions/0x435fa.c",
-      "sha256": "529fd297facc9fd36124a1cb5a03911a60a16b2769f055c26c340df79502990f",
-      "unconfirmed": true,
+      "sha256": "2b8d0f470b4b157e8a67feb2eb0a0cb66a0bb8afd6a03598f03f9c865fb25d8f",
       "status": "written"
     },
     {
@@ -11815,8 +11770,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtPhoneAudioEvent,true>::Construct",
       "relative_path": "functions/0x43604.c",
-      "sha256": "8bff10af4527d540eb32586b3cb82c58b0a7248f9e08bb476e8bc87e63f6a3ab",
-      "unconfirmed": true,
+      "sha256": "9faf94c2fc81d52deb05a1ecb2bcc13807b06246150df0b843d0646214da019e",
       "status": "written"
     },
     {
@@ -11836,8 +11790,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtRepeatSettingValue,true>::Construct",
       "relative_path": "functions/0x4360e.c",
-      "sha256": "91a2b3408813003305d0218b5ed299fe5aa916a758221b21ed6680f4515c3846",
-      "unconfirmed": true,
+      "sha256": "c105ada6771e42a34a9e134127f1c7e271d76ef8570008205da55308c3e5d384",
       "status": "written"
     },
     {
@@ -11857,8 +11810,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtShuffleSettingValue,true>::Construct",
       "relative_path": "functions/0x43618.c",
-      "sha256": "1b2b15a5e442b15cf7001952e6ea75e8bf92a85274ed914ded6dfe3720ce90c6",
-      "unconfirmed": true,
+      "sha256": "760f1cd39b1709604d8efa1df7b0263be01cf78008ee00d5e176333be5e62155",
       "status": "written"
     },
     {
@@ -11878,8 +11830,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtDownloadStatus,true>::Construct",
       "relative_path": "functions/0x43622.c",
-      "sha256": "be9ff37b8991ba8d1aace44ef8eba12d21938161208b7c75829a8cf1e173b312",
-      "unconfirmed": true,
+      "sha256": "d62214bfd4a8593be6e0def04d7c057269745b4037c7c924707de2bb0c17a17f",
       "status": "written"
     },
     {
@@ -11899,8 +11850,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtVrEvent,true>::Construct",
       "relative_path": "functions/0x4362c.c",
-      "sha256": "faa6528439a94b5816fc38a706c595e18c7265dcfe3288a1ede17cb157f473e7",
-      "unconfirmed": true,
+      "sha256": "ef469cf61f25a7c4495d5bd66c0af7c18d667b7216d35e0de79aa8f918a2892a",
       "status": "written"
     },
     {
@@ -11920,8 +11870,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtPairingReq_,true>::Construct",
       "relative_path": "functions/0x43636.c",
-      "sha256": "d0bdf9966535c00dbbfe421db475f1a45f27056e10c12a3665013a2c242a146c",
-      "unconfirmed": true,
+      "sha256": "a7286c8d66333067b659db1a8ea4a74dacbcb5f550fc90ca0791b2dd16437aa2",
       "status": "written"
     },
     {
@@ -11951,8 +11900,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtVrEvent,true>::Create",
       "relative_path": "functions/0x436a4.c",
-      "sha256": "ae24245ee0f66512dcd62ad1be0544dd98b7bb4deb546d6aab81c30ef5000c38",
-      "unconfirmed": true,
+      "sha256": "29cc21ff8bad34264f5efcc46ab6bfd3a19e9a5d05bd79aba379ee41bd2a515e",
       "status": "written"
     },
     {
@@ -11962,8 +11910,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtPhoneAudioEvent,true>::Create",
       "relative_path": "functions/0x436be.c",
-      "sha256": "575fb683866b973b0349b275f98da1d260939501b80aba1e615ae94bae4c500a",
-      "unconfirmed": true,
+      "sha256": "27b0dc1843bc8b23faecf538bd535a0fdef244d381142250827d077066e80219",
       "status": "written"
     },
     {
@@ -11973,8 +11920,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtAudioStatus,true>::Create",
       "relative_path": "functions/0x436d8.c",
-      "sha256": "a6fa13c21e2370cf3dc39d3794e6005dc8e425d4ec934eb0a436a25139e792d3",
-      "unconfirmed": true,
+      "sha256": "d43d82f83afe61c7cb6290602c77dcb90ac1188a7c6eec8b9812c914634f33b1",
       "status": "written"
     },
     {
@@ -11984,8 +11930,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtRepeatSettingValue,true>::Create",
       "relative_path": "functions/0x436f2.c",
-      "sha256": "3df450fc33bb67808c34ec6ba5cd2b9f3f1a3e6b7f8d9907fccbd748a191672d",
-      "unconfirmed": true,
+      "sha256": "2073cc622f4c418babc389b3b55da614a9799cd4a2553b288f239c1d7fbe0bf0",
       "status": "written"
     },
     {
@@ -11995,8 +11940,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtShuffleSettingValue,true>::Create",
       "relative_path": "functions/0x4370c.c",
-      "sha256": "840f69936a044916bd8f96940cdf525f88532d202cd23f37cb56d64bf54b4272",
-      "unconfirmed": true,
+      "sha256": "edaa85dec5d4d5113c6896b8a220ee6b0d256149be5082e090bbae477a864a39",
       "status": "written"
     },
     {
@@ -12006,8 +11950,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<btModuleScanMode,true>::Create",
       "relative_path": "functions/0x43726.c",
-      "sha256": "5768fed1de4055c332b663ba4ba400e61ca12fc3533e5bf87585ce25e0f6c17d",
-      "unconfirmed": true,
+      "sha256": "565cb50de628370d870d0f52fc447939b02f71279d7799b1281efc88f8c29937",
       "status": "written"
     },
     {
@@ -12017,8 +11960,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtPairingReq_,true>::Create",
       "relative_path": "functions/0x43740.c",
-      "sha256": "f5568f7e898b75a7cb96c827cc89a6c9d565b6c94832a8256c6889675d9f7753",
-      "unconfirmed": true,
+      "sha256": "2a1b051734c69600cca414c8b54b1c17180e457fee8ada627ff11b0318548e90",
       "status": "written"
     },
     {
@@ -12028,8 +11970,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtDownloadStatus,true>::Create",
       "relative_path": "functions/0x43784.c",
-      "sha256": "51b7107517be16e9a8dfa0f790831b57aa738900b014320942bee274ad415fd6",
-      "unconfirmed": true,
+      "sha256": "432bc30d82444e9150de82deb4665170d77c83d24c5c8a449f79f11b3663331c",
       "status": "written"
     },
     {
@@ -12039,8 +11980,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtVrEvent,true>::Delete",
       "relative_path": "functions/0x4379e.c",
-      "sha256": "a622d73f9a5faf2b9abc6137e3ad15b0e1a3899416ebcf8fe032a60721685b3d",
-      "unconfirmed": true,
+      "sha256": "ab27d3de7495f4c92a6daf5fc7f227fd898bf83eafa47f980d92865518908fe2",
       "status": "written"
     },
     {
@@ -12050,8 +11990,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtPhoneAudioEvent,true>::Delete",
       "relative_path": "functions/0x437a6.c",
-      "sha256": "3d61d007825f17380053e6af12db7927b5bf1eccc274db0f6e79eed12067d8cc",
-      "unconfirmed": true,
+      "sha256": "ebce5ef73192a9308e990c2d1228a28047b902d7acab061eb453a4d5afd362d2",
       "status": "written"
     },
     {
@@ -12061,8 +12000,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtAudioStatus,true>::Delete",
       "relative_path": "functions/0x437ae.c",
-      "sha256": "aebd1b2e4e72c5e47e59d3af709b180f77a132d405369f484504a8e64b955659",
-      "unconfirmed": true,
+      "sha256": "8331f116130d713563722a2a6d74dff06b19d5c4d4104dd69732e9bba7ea5627",
       "status": "written"
     },
     {
@@ -12072,8 +12010,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtRepeatSettingValue,true>::Delete",
       "relative_path": "functions/0x437b6.c",
-      "sha256": "2cff7fa3c96f9f57db6983811403f354bd53a10d4e8b28af4ee35dbe6d291761",
-      "unconfirmed": true,
+      "sha256": "d3cbb4260e959529cb9cca3e65f48944d0ef6799a634e5f6f4f609eed664403d",
       "status": "written"
     },
     {
@@ -12083,8 +12020,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtShuffleSettingValue,true>::Delete",
       "relative_path": "functions/0x437be.c",
-      "sha256": "fa3f5ff72e99243b707be01bec64e3f903a66680d0608784fb4b5fa4bcb4400d",
-      "unconfirmed": true,
+      "sha256": "7c7ce6226ffa7b047305d9bef656a206c67b4ae3a6b7a0bc4480e3d6553c5aca",
       "status": "written"
     },
     {
@@ -12094,8 +12030,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<btModuleScanMode,true>::Delete",
       "relative_path": "functions/0x437c6.c",
-      "sha256": "2ec55e9d4f2e750ad27db8b105a13a5bb8650802bc4388f3e373cf04590aefbf",
-      "unconfirmed": true,
+      "sha256": "2e4123cf39f962f13ab0783be8105b58803f114e7692276c8d342eee34e11e30",
       "status": "written"
     },
     {
@@ -12105,8 +12040,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtPairingReq_,true>::Delete",
       "relative_path": "functions/0x437ce.c",
-      "sha256": "56e0cde45b0a49beeaef3e9d61d91aa3ee829bed2dcfac48e5650e4a12babfa3",
-      "unconfirmed": true,
+      "sha256": "3b3cab4938f67c16f264afa5ff199903d0894e0861e5d35c57457d54b7d0f4d9",
       "status": "written"
     },
     {
@@ -12116,8 +12050,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<BtDownloadStatus,true>::Delete",
       "relative_path": "functions/0x437d6.c",
-      "sha256": "25264b2c2172c4e25d446c571cd11eed875f9e52ee5611ec0d122b16e3b22951",
-      "unconfirmed": true,
+      "sha256": "cba0df85af8f57eed33a1e1a8961b63d7e8b57b4de3fc39198828bcc73eb2389",
       "status": "written"
     },
     {
@@ -12675,8 +12608,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtServiceEvent>::qt_metatype_id",
       "relative_path": "functions/0x44198.c",
-      "sha256": "2e896911120ae57ced8893f399f8cc728841fc4ef11c3878c3a78f7e9e6c11eb",
-      "unconfirmed": true,
+      "sha256": "f1a435a4d5cdc50172102520a2e513f430671549c563a7a081d6ca5c141138d6",
       "status": "written"
     },
     {
@@ -12686,8 +12618,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<btModuleScanMode>::qt_metatype_id",
       "relative_path": "functions/0x44224.c",
-      "sha256": "bde9f341d16d9ac10a3b84bf8e8c6a53f8461d14734c9ca52168bc9adc19bef1",
-      "unconfirmed": true,
+      "sha256": "da6010f1caef81fdfcadea05b3c539e38d615742601800bed4fa44157df0cfc2",
       "status": "written"
     },
     {
@@ -12697,8 +12628,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtCallEvent>::qt_metatype_id",
       "relative_path": "functions/0x442b0.c",
-      "sha256": "25d7bcb8728c18e9d486ac4a2d9737ee85f37cbf451c7f33e790e94cb5b41bf2",
-      "unconfirmed": true,
+      "sha256": "bd3cddf3dab46698c75667520e5cd000de4c4d4b17889abc4e18a8ce2f28ed56",
       "status": "written"
     },
     {
@@ -12708,8 +12638,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtAudioStatus>::qt_metatype_id",
       "relative_path": "functions/0x4433c.c",
-      "sha256": "cb1d890bf6b6a27f6a60fd2037490b9e036a9e10b58b0ce98888ad6c33f8d691",
-      "unconfirmed": true,
+      "sha256": "96ab0008a096e7a7c1733bd11ec6f0b8cf491a0b07d7702c2dbfd5230d70d05c",
       "status": "written"
     },
     {
@@ -12719,8 +12648,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtPhoneAudioEvent>::qt_metatype_id",
       "relative_path": "functions/0x443c8.c",
-      "sha256": "f9bf27aa253a5ecddbc17f10547715e4aa19120d24b238c4c1d8f1282c6760fc",
-      "unconfirmed": true,
+      "sha256": "ceb58eac7dc82a450f636c497542896e69b1b22b70f2fd5610ab21dddc91ef74",
       "status": "written"
     },
     {
@@ -12730,8 +12658,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtProfileType>::qt_metatype_id",
       "relative_path": "functions/0x44454.c",
-      "sha256": "ef150bf1f0ca90016b0a976e54537cf9afde1895afa5628d67204a0d1da71197",
-      "unconfirmed": true,
+      "sha256": "0c3d35cf19e9f7dfabd3181a1ae04d645e3586b93733b7c0cd331c7531cedf18",
       "status": "written"
     },
     {
@@ -12741,8 +12668,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtConnState>::qt_metatype_id",
       "relative_path": "functions/0x444e0.c",
-      "sha256": "33f596d93ba4513369cbc46273cf8d3ef427d46653fa80b30ef5f6c4f50ed8f6",
-      "unconfirmed": true,
+      "sha256": "eaa4448df113bab68e8af4e8b27d26a257fc89999ba61b7ba54acfe015b53658",
       "status": "written"
     },
     {
@@ -12752,8 +12678,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtRepeatSettingValue>::qt_metatype_id",
       "relative_path": "functions/0x4456c.c",
-      "sha256": "bc9221572f6b09cc6fc1034e410aecaeb51111009652a0c8ac910daee9586ccd",
-      "unconfirmed": true,
+      "sha256": "78c4e90dfdff60d6c89bf95118ed1e032eb70c608fb29721ea9a309ba22dbc54",
       "status": "written"
     },
     {
@@ -12763,8 +12688,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtShuffleSettingValue>::qt_metatype_id",
       "relative_path": "functions/0x445f8.c",
-      "sha256": "58ed63c9dae313719bc8970ed7a7022e3ee92990ace0724634cfdd2c92c708f0",
-      "unconfirmed": true,
+      "sha256": "2377a69479b16da36bed714f8850a44eba628375577f2667ffa69da525133941",
       "status": "written"
     },
     {
@@ -12774,8 +12698,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtDownloadStatus>::qt_metatype_id",
       "relative_path": "functions/0x44684.c",
-      "sha256": "cb14eb620c069d3ae59dce20807c576d230e80a720a28472ddf9fd1b0ec8a620",
-      "unconfirmed": true,
+      "sha256": "a9fd608ddb2a02336e617dbedcef241d9c8f36059b6e39025e46557cf4aa857a",
       "status": "written"
     },
     {
@@ -12785,8 +12708,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtVrEvent>::qt_metatype_id",
       "relative_path": "functions/0x44710.c",
-      "sha256": "759c48315d92e286314a27c4284b1176a8863155cb74cdc27efa890119960322",
-      "unconfirmed": true,
+      "sha256": "6c8c8ea6bcddcc2417f08f3da8a04bdc01141f432ee0a064c448eeb20c6e08fa",
       "status": "written"
     },
     {
@@ -12796,8 +12718,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<BtPairingReq_>::qt_metatype_id",
       "relative_path": "functions/0x4479c.c",
-      "sha256": "b61eadf336cd64efeb8310a0b5c672b063a67aa1087e8aae3036ae52b126a242",
-      "unconfirmed": true,
+      "sha256": "a972fc86019423d0ae41cefa11707b0d803d267a5bf6cbff1f9af5524fbe13c0",
       "status": "written"
     },
     {
@@ -12807,8 +12728,7 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<_BleGattRemoteDeviceInfo>::qt_metatype_id",
       "relative_path": "functions/0x44828.c",
-      "sha256": "3ded1be1842bdd8ff04e1d51ded8420818729c2a355441318f682ec25525ce4f",
-      "unconfirmed": true,
+      "sha256": "c45ffaa2f5d832dde223331c1c0794378207b0a1cf4ebcaabaf1f46f3957176e",
       "status": "written"
     },
     {
@@ -12858,7 +12778,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x449c4.c",
-      "sha256": "2153fef6bc69836adfa9639d879ce86d2f5d81f20435c711211b71e0202bb8e1",
+      "sha256": "f47749f6501d0e092b85c08cb537fcfd73e2f0e5211526fd900aa7815b46de56",
       "status": "written"
     },
     {
@@ -12917,8 +12837,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x46406.c",
-      "sha256": "2a4f66400775b4bf7f317acbdf8263748924f19feb0f0a59d27eb7c03bdd9c8d",
-      "unconfirmed": true,
+      "sha256": "ea8878a78eddaf7ffb85a5c0854409acf2ad8dbe2f6ec6903e3f03035365c913",
       "status": "written"
     },
     {
@@ -13147,8 +13066,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4691c.c",
-      "sha256": "9592d0760c6b122241709c2a8280f35ff9b6270b3f4624af4a1a3eb0e17c197a",
-      "unconfirmed": true,
+      "sha256": "7f6a0007eb3a63ba01adc91a50e86c68bb649016d26e9ee163e4c141bfe9e146",
       "status": "written"
     },
     {
@@ -13157,8 +13075,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x469c8.c",
-      "sha256": "ce2a9501634295002cd511415e681ba94dd5ce8f0fe5e7b21945ccbd021de305",
-      "unconfirmed": true,
+      "sha256": "4d8d67509d3fec5089fa79e79644a5fc9cdb1a8c7d81c22749a3202bed4f8be3",
       "status": "written"
     },
     {

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kfree 的调用。
+// 功能：功能未能确认；USB 设备的附加路径（usb_gstrings_attach），调用 __kmalloc。
 // 名称：usb_gstrings_attach
 // 地址：0xc05cf0a0
 // 组件：Linux

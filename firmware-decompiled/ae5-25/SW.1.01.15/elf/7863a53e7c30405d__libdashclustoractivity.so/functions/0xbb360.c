@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QVariant::QVariant 的调用。
+// 功能：PropertyDelegate GetPERSIST_SYS_PROP_ELECT_CONSUME_VALID 中可见读取持久化设置。
 // 名称：GetPERSIST_SYS_PROP_ELECT_CONSUME_VALID
 // 地址：0xbb360
 // 组件：libdashclustoractivity.so

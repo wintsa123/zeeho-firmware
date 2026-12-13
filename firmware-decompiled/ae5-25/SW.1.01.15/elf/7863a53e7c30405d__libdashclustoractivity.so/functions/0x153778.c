@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::data 的调用。
+// 功能：功能未能确认；蓝牙电话 slot_btphone_both_connect 中可见请求重绘，间接调用目标待核。
 // 名称：slot_btphone_both_connect
 // 地址：0x153778
 // 组件：libdashclustoractivity.so

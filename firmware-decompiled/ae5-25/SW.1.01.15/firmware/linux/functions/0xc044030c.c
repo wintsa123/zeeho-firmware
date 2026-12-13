@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：功能未能确认；中断管理的等待路径（irq_wait_for_poll），调用 warn_slowpath_fmt。
 // 名称：irq_wait_for_poll
 // 地址：0xc044030c
 // 组件：Linux

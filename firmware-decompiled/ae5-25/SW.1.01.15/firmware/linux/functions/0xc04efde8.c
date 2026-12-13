@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mmiocpy 的调用。
+// 功能：功能未能确认；YAFFS的写入路径（yaffs_proc_write），调用 __memzero、simple_strtol、mutex_lock。
 // 名称：yaffs_proc_write
 // 地址：0xc04efde8
 // 组件：Linux

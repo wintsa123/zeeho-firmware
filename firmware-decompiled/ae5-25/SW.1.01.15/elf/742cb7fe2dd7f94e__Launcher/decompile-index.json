@@ -9,7 +9,7 @@
     "external": 89,
     "entries": 289,
     "functions": 200,
-    "unconfirmed": 41,
+    "unconfirmed": 23,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1079,8 +1079,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x14c10.c",
-      "sha256": "9db57decd11dae5049be70ffab621ae8e327823854bb4533ff4d5827984e3a1f",
-      "unconfirmed": true,
+      "sha256": "e749e12acc1774c6ed8f4cfecbc937172076625b626623702d4da97ddb88e300",
       "status": "written"
     },
     {
@@ -1121,8 +1120,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicInteger<int>::deref",
       "relative_path": "functions/0x14f3c.c",
-      "sha256": "8950a64363381ce98c770ed4eaabbbf0801bc540209546984845eb1b31cd5327",
-      "unconfirmed": true,
+      "sha256": "18d9615ba5b4cbc9c3b26350beb6bc17a192ad273b2b68a3bffeae2cb3a9d6d3",
       "status": "written"
     },
     {
@@ -1152,8 +1150,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x14f8a.c",
-      "sha256": "e0b4966c4f8a988b0a3f728f69443e8974217ddffc6c09e7fb42ad4c369b7e38",
-      "unconfirmed": true,
+      "sha256": "b8cc78d6c272718e4e04b20ea6574d649ac1bcc4cf1afca254efbd16f1ac9992",
       "status": "written"
     },
     {
@@ -1222,9 +1219,9 @@
       "mode": "Thumb",
       "qualified_name": "MainStart::start",
       "relative_path": "functions/0x15184.c",
-      "sha256": "29eb842f2f4a1a109412ec805351d1b2e4318af16069985b6eac69ee16f1a7c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46c3547fd026454285929b6178b35f73107a51756439d317437e8b26ed0a3d57",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x1529c",
@@ -1293,8 +1290,7 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<spappframework::ImplicitRuleManager>::deref",
       "relative_path": "functions/0x15332.c",
-      "sha256": "7e37752fb9636165b3b146b60b381e34cafe9e3d264adbfe2ef0219dac9da567",
-      "unconfirmed": true,
+      "sha256": "0193bb693e0a2765aa76e27f185ea3f7bdb4c63910acc86a0a1a26f40ac26953",
       "status": "written"
     },
     {
@@ -1304,8 +1300,7 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<spappframework::ModuleManager>::deref",
       "relative_path": "functions/0x1538c.c",
-      "sha256": "b0bdcd68a0a73999aacc5c96008f4f88792e56baa9a107f5de8fefbe4bd8d9a3",
-      "unconfirmed": true,
+      "sha256": "dc527950360cf9d895d67216cbd02c91fc73aae28e4f73b79980838ad51cb24e",
       "status": "written"
     },
     {
@@ -1315,8 +1310,7 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<spappframework::ActivityManager>::deref",
       "relative_path": "functions/0x153e6.c",
-      "sha256": "e85cc2659e7872a0500e5a3ff2fbebed6f97df13ab696d05a07e16507281e735",
-      "unconfirmed": true,
+      "sha256": "ed0d0e92797cf33d5d880ef817120aa4e03f842778b3e331d098262dd834ad6f",
       "status": "written"
     },
     {
@@ -1326,8 +1320,7 @@
       "mode": "Thumb",
       "qualified_name": "QArrayData::sharedNull",
       "relative_path": "functions/0x15440.c",
-      "sha256": "942f87929f550d990a915305aefcccb855947830373940b802566ad6c1e37137",
-      "unconfirmed": true,
+      "sha256": "287d87d384ee52e773181c472e5641c664fca1cf85f1b5033e7cdd641072705a",
       "status": "written"
     },
     {
@@ -1389,9 +1382,9 @@
       "mode": "Thumb",
       "qualified_name": "SysConfig::exeDisConfig",
       "relative_path": "functions/0x1552a.c",
-      "sha256": "dd35e75fd69deec6345bb50b581b780f0ec54a190f4a833141697b98e36359ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebe7d476911f96765308d4e961a774d9bc2097e1d597dd0361d4c3d9b63b2283",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x15548",
@@ -1400,9 +1393,9 @@
       "mode": "Thumb",
       "qualified_name": "SysConfig::exeLanguage",
       "relative_path": "functions/0x15548.c",
-      "sha256": "a9da3880dd5cba21775571c1ee59789ff1ec2ae6dbdc979754b6b4ac6cd05dbb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "353af671e3bb3c8dacf6457e09c2807856fdd3a8300ff2fd72467b16cea53ef2",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x15690",
@@ -1411,9 +1404,9 @@
       "mode": "Thumb",
       "qualified_name": "SysConfig::exeLayout",
       "relative_path": "functions/0x15690.c",
-      "sha256": "32e35d8605c096c99e869681012c4407b8182dff996aa881e13c0763ec7f6e2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a392b59dce4ba9d92dbc5677e3418a74534111c002d5355df8fa5b28f494ea8",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x157bc",
@@ -1503,8 +1496,7 @@
       "mode": "Thumb",
       "qualified_name": "SystemStartupPrivate::_startupSvcThread",
       "relative_path": "functions/0x15954.c",
-      "sha256": "7409d66d0f69659435bbff04ba78020532134f01171f82a0803a8517f5666488",
-      "unconfirmed": true,
+      "sha256": "9793bcff8ec44300cfd3c078cf8274f18144e34d8d24fbc50303a5ab65d8a8f0",
       "status": "written"
     },
     {
@@ -1534,9 +1526,9 @@
       "mode": "Thumb",
       "qualified_name": "SystemStartupPrivate::_exeSvcFinished",
       "relative_path": "functions/0x15a20.c",
-      "sha256": "24a4888219b3240ac39a80772dd35434f94baf2e123c215546bdf8fb77cf6851",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5eca383b1fcf7317e20d97b848584d44fff2dbf7a14863903d57735ba7fe290",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x15ae0",
@@ -1575,9 +1567,9 @@
       "mode": "Thumb",
       "qualified_name": "SystemStartup::bgStart",
       "relative_path": "functions/0x15c2c.c",
-      "sha256": "816155f818ddb21e739737b263627b973297751564c13cae5d54c060774c4422",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee3942b6c8fb9a88ca25d1968396b94a8d23a0d8062684e42af6da03d90fad4c",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x15fc0",
@@ -1586,9 +1578,9 @@
       "mode": "Thumb",
       "qualified_name": "SystemStartup::directStart",
       "relative_path": "functions/0x15fc0.c",
-      "sha256": "7a9b4fa8e808f614d44cae34d9df4ce4b386953fda28cdae2e568ae5a91fe0ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b61a214de0672470e2e79f3aeb5d76117f47311fd06f28f692bf49999b5b1866",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x16154",
@@ -1809,8 +1801,7 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<spappframework::Module>::deref",
       "relative_path": "functions/0x164d0.c",
-      "sha256": "4e43c09baa98f402db5fa3d11a4785dae98bc5b766e850ebde3c8508dc76ca32",
-      "unconfirmed": true,
+      "sha256": "f556848012fec170792e32a2e2a674bf8678ae4a5aa1c2ea042e202288fdd022",
       "status": "written"
     },
     {
@@ -1924,9 +1915,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16788.c",
-      "sha256": "b92ce6089650624fa16b249236e14fe799ba4ac215af66d98be8b108d35eb0bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e768df72cb738f102cec0adf8a87588d2df849ead7167f85155fac5f6e4e8a3c",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x167c4",
@@ -1935,8 +1926,7 @@
       "mode": "Thumb",
       "qualified_name": "QFlags<QArrayData::AllocationOption>::operator|=",
       "relative_path": "functions/0x167c4.c",
-      "sha256": "ab2ef0324a7f1ec192c250a3607ca998bcb7f91c8ff00a5dc000dd5365c03d70",
-      "unconfirmed": true,
+      "sha256": "71f4807e9b6234b0caf83af5026471c4dde82da97bf7a7cdf0b288761a49dfe3",
       "status": "written"
     },
     {

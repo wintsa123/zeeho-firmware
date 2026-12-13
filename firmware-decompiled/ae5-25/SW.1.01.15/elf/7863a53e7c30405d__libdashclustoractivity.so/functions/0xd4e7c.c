@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QString::QString 的调用。
+// 功能：功能未能确认；平台主题 slots_FestivalEggsStartPlay 中可见停止定时器，间接调用目标待核。
 // 名称：slots_FestivalEggsStartPlay
 // 地址：0xd4e7c
 // 组件：libdashclustoractivity.so

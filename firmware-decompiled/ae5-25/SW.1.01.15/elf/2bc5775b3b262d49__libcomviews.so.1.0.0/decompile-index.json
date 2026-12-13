@@ -9,7 +9,7 @@
     "external": 459,
     "entries": 2038,
     "functions": 1579,
-    "unconfirmed": 320,
+    "unconfirmed": 317,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -7811,8 +7811,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x41e94854.c",
-      "sha256": "f74cb05ec591e784d2daca390f85fa71a0bddd2ea7b77d4109004aabeff6a14f",
-      "unconfirmed": true,
+      "sha256": "f52936db84cc9358efa99d9f496769ab553203e1f4d3b3c595cd2da44cad472c",
       "status": "written"
     },
     {
@@ -8000,8 +7999,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x41e94c36.c",
-      "sha256": "139c76daa5cf91c93c9f4b1305429b3c21517316552374630639163a0591c7cf",
-      "unconfirmed": true,
+      "sha256": "78ff901814b1b556628b88569eafe8fd1b0446a0353983fe80fb322f86500b92",
       "status": "written"
     },
     {
@@ -8313,7 +8311,9 @@
       "relative_path": "functions/0x41e96fa4.c",
       "sha256": "4faf9b79d131830d383daee3c8af34747029ae9b044472d41c7b19197b737cc4",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x41e96fac）"
     },
     {
       "address": "0x41e96fb0",
@@ -8437,8 +8437,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x41e970d0.c",
-      "sha256": "121e421457301e3ce60ae865d8eec6a35d56f7206ba5e76615df0a084ebfc975",
-      "unconfirmed": true,
+      "sha256": "a6bf72225bce9b2f0ab75734c63634bad00661881b3d1b57af7765062e7b841d",
       "status": "written"
     },
     {
@@ -14742,7 +14741,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eac04c.c",
-      "sha256": "cefd9fd7be9485b8e5323a891e9a34a3d2f87ef074e96369598c7db418ce2f74",
+      "sha256": "78c662dfbc34fccb18c7fec310520dcc01811d6854a02e034ab12c5e0129fcf0",
       "status": "written"
     },
     {

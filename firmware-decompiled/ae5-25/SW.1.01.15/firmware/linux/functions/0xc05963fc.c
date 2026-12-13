@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_host_alloc、printk 的调用。
+// 功能：功能未能确认；SCSI的注册路径（scsi_register），调用 scsi_host_alloc、dump_stack。
 // 名称：scsi_register
 // 地址：0xc05963fc
 // 组件：Linux

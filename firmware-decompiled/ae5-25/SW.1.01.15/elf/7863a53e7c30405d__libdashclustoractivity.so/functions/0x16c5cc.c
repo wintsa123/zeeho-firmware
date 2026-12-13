@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLocal8Bit_helper、QMessageLogger::debug 的调用。
+// 功能：DashTheme04 popBtBandDialog（对话框） 中可见取本地化文本、显示控件，间接调用目标待核。
 // 名称：popBtBandDialog
 // 地址：0x16c5cc
 // 组件：libdashclustoractivity.so

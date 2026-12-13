@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_add、dev_warn 的调用。
+// 功能：功能未能确认；实时时钟的添加路径（rtc_dev_add_device），调用 cdev_add、dev_warn。
 // 名称：rtc_dev_add_device
 // 地址：0xc05eae14
 // 组件：Linux

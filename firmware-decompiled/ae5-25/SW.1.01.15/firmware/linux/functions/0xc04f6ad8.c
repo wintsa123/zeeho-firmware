@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_get_temp_buffer 的调用。
+// 功能：功能未能确认；YAFFS的读取路径（yaffs_tags_marshall_read），调用 yaffs_get_temp_buffer、software_udf、yaffs_unpack_tags2。
 // 名称：yaffs_tags_marshall_read
 // 地址：0xc04f6ad8
 // 组件：Linux

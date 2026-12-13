@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：功能未能确认；SCSI的添加路径（scsi_dev_info_add_list），调用 kmem_cache_alloc。
 // 名称：scsi_dev_info_add_list
 // 地址：0xc059e5ec
 // 组件：Linux

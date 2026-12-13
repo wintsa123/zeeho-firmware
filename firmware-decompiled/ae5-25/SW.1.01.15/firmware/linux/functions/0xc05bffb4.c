@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认；USB 设备的关闭路径（usb_hcd_platform_shutdown），调用 __pm_runtime_resume，控制流仍需复核。
 // 名称：usb_hcd_platform_shutdown
 // 地址：0xc05bffb4
 // 组件：Linux

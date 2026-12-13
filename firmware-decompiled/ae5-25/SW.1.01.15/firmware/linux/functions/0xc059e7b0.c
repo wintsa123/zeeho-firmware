@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strsep、scsi_dev_info_list_add_keyed 的调用。
+// 功能：功能未能确认；SCSI的添加路径（scsi_dev_info_list_add_str），调用 scsi_dev_info_list_add_keyed。
 // 名称：scsi_dev_info_list_add_str
 // 地址：0xc059e7b0
 // 组件：Linux

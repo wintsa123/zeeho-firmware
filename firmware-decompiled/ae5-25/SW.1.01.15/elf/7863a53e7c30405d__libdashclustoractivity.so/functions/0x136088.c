@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getBtPhoneState、QTimer::start 的调用。
+// 功能：DialogConnect LeftOperator 中可见启动定时器、停止定时器。
 // 名称：LeftOperator
 // 地址：0x136088
 // 组件：libdashclustoractivity.so

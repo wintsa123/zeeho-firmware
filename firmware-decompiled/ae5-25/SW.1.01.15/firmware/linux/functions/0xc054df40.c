@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_prepare_lock、clk_prepare_unlock 的调用。
+// 功能：功能未能确认；时钟框架的设置路径（clk_set_phase），调用 clk_prepare_lock、clk_prepare_unlock。
 // 名称：clk_set_phase
 // 地址：0xc054df40
 // 组件：Linux

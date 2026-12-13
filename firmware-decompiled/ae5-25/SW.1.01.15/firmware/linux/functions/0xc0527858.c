@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、devm_kmalloc 的调用。
+// 功能：功能未能确认；设备资源管理的初始化路径（devm_init_badblocks），调用 kmem_cache_alloc、devm_kmalloc。
 // 名称：devm_init_badblocks
 // 地址：0xc0527858
 // 组件：Linux

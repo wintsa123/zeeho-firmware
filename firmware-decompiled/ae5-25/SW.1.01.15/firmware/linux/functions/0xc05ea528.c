@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __divsi3、hrtimer_forward 的调用。
+// 功能：功能未能确认；实时时钟的更新路径（rtc_pie_update_irq），调用 __divsi3、hrtimer_forward、rtc_handle_legacy_irq。
 // 名称：rtc_pie_update_irq
 // 地址：0xc05ea528
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_find_device、put_device 的调用。
+// 功能：功能未能确认；SCSI的启动路径（scsi_seq_start），调用 bus_find_device、put_device。
 // 名称：scsi_seq_start
 // 地址：0xc059eb68
 // 组件：Linux

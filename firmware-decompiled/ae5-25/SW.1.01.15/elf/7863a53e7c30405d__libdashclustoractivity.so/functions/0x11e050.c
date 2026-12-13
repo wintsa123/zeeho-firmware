@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：连接成立时直接返回，断连时重置音乐线程中的多个字符串字段。
 // 名称：SetConnectState
 // 地址：0x11e050
 // 组件：libdashclustoractivity.so

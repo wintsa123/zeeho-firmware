@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级控制 demo_ota_download_thread 中可见向 MCU 提交系统通知，间接调用目标待核。
 // 名称：demo_ota_download_thread
 // 地址：0x37ea0
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：功能未能确认；DownloadUpgrade slot_startUnZIP 中可见请求重绘，间接调用目标待核。
 // 名称：slot_startUnZIP
 // 地址：0x15cebc
 // 组件：libdashclustoractivity.so

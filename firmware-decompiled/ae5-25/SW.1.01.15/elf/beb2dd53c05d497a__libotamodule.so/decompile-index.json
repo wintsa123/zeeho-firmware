@@ -9,7 +9,7 @@
     "external": 116,
     "entries": 493,
     "functions": 377,
-    "unconfirmed": 71,
+    "unconfirmed": 33,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -2168,8 +2168,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e30.c",
-      "sha256": "a8b6792d24349df07089d5b0a2a7a1fc312fc0a0a3a10cbb4882931e09700d57",
-      "unconfirmed": true,
+      "sha256": "8871d10cfa02f64151e886f1ffdb931f31dd1c16a071bee6101a5e1c41375102",
       "status": "written"
     },
     {
@@ -2245,8 +2244,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Construct",
       "relative_path": "functions/0x16f38.c",
-      "sha256": "24950589e080b9a42708bfc765c8c96a67d55d7ae574384573f31a2871cfabf0",
-      "unconfirmed": true,
+      "sha256": "920af9de38921f8f05fd3c3cf6ee6a7f00f7c8d520fe20621137fb16afc7cd85",
       "status": "written"
     },
     {
@@ -2256,8 +2254,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Delete",
       "relative_path": "functions/0x16f52.c",
-      "sha256": "21b16ef72ef711fd8e035c97b9cdbb099fee7ec109cac799ef692690613f778a",
-      "unconfirmed": true,
+      "sha256": "983af3c7f88fc9caa5f035be8f1b2855245551a6709df41a80437ceb8488a53b",
       "status": "written"
     },
     {
@@ -2267,8 +2264,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Create",
       "relative_path": "functions/0x16f68.c",
-      "sha256": "df8bfb9081fac7a1ec72c898f0c65b161afc6b6513be24ed51799b57e77d0b6a",
-      "unconfirmed": true,
+      "sha256": "2f86b5668402c876549d8a920a7a8cc3f4ce9973cb306080f7b33d88f6a68c90",
       "status": "written"
     },
     {
@@ -2278,9 +2274,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_verifyDownloadMd5FileTimeout",
       "relative_path": "functions/0x16f9c.c",
-      "sha256": "acb31455c51590e324812d74eb6d4b542e262fcfe44133d23f932f97694fbd30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48771fb15033fd0f859a5a8d891c30d86f2da5102c912b01b27e0fe03d7341d7",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x16fb4",
@@ -2289,7 +2285,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_verifyPackBinFileTimeout",
       "relative_path": "functions/0x16fb4.c",
-      "sha256": "5820d788a30588ea6b3bcaece5ae41786ba9e4468e59b2fe31f3411b4737bb79",
+      "sha256": "8a97673c902b053e544d3f2aa9162eaae2d6f523d7907b8ceb1f7026847be1a0",
       "unconfirmed": true,
       "status": "written"
     },
@@ -2300,8 +2296,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_zipPro",
       "relative_path": "functions/0x16fcc.c",
-      "sha256": "070ede8fd04bfe0e48f9c1d394e8d27bfc8507f7af105d04ff4e16955ed18f77",
-      "unconfirmed": true,
+      "sha256": "600f30ae34701f6eb6c9d50f723ff55e10e818e0089c08221384aa20769980e3",
       "status": "written"
     },
     {
@@ -2311,9 +2306,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<OTAModule,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x16fe4.c",
-      "sha256": "023233a75c1d21ad80866735bec458b1ba4e196bb9191fccb2c2148dc7af2260",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "551feffb0b759a50922e8530fb262a37a3d87d611b39e7c9e70fcf044ee15411",
+      "status": "written",
+      "control_flow_warning": true,
+      "flow_review": "跳转目标未完全恢复（0x00016fec）"
     },
     {
       "address": "0x16ff0",
@@ -2322,10 +2318,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(OTAModule::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x16ff0.c",
-      "sha256": "d462409ebf53b4b66360d957f780b40e892a1b3aa4d7f447b9a340ae51768e3d",
-      "unconfirmed": true,
+      "sha256": "d9064fda22267e4c22c412177b1da79b8a97854014344738b2fd7032a7464d8d",
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "flow_review": "跳转目标未完全恢复（0x00017020）"
     },
     {
       "address": "0x1704c",
@@ -2344,8 +2340,7 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::maybeSpace",
       "relative_path": "functions/0x1706e.c",
-      "sha256": "7eb177fba8549b9e238674dd4a44486666e5a9af73067ff8d5927cbf179d5664",
-      "unconfirmed": true,
+      "sha256": "dec3e49eba54c3856f316af9adca81dbedf7c0caf364d58bce601845fcc23c38",
       "status": "written"
     },
     {
@@ -2428,7 +2423,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_errorUnZIP",
       "relative_path": "functions/0x17168.c",
-      "sha256": "d561eb51b247251ade6cb06d9578283a9693a3dbb2945aca3f109304c60ab3a1",
+      "sha256": "9c4bd6579fe8b025437f9056d67b03c21eb50b8c264ada4581a34ea4d142c704",
       "unconfirmed": true,
       "status": "written"
     },
@@ -2439,8 +2434,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_finishedUnZIP",
       "relative_path": "functions/0x17184.c",
-      "sha256": "de971b8b79245921199f4decc3aae87b7935720f9d72dbad288d26a973669c4e",
-      "unconfirmed": true,
+      "sha256": "6e668058c2f1a7000081cd23a6f4dccb9282d3f7cecd16051116cd356735cd18",
       "status": "written"
     },
     {
@@ -2471,8 +2465,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicInteger<int>::ref",
       "relative_path": "functions/0x171bc.c",
-      "sha256": "f508e99eb8f1e7af3cae2b4cf600bed6b11a55452ef9039f045bde1f29446333",
-      "unconfirmed": true,
+      "sha256": "44c6ffb3dd18a6862852de59b9a2d82d2a834dfef875785cca8565d3eda73540",
       "status": "written"
     },
     {
@@ -2493,8 +2486,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Create",
       "relative_path": "functions/0x171ec.c",
-      "sha256": "6b86ede26c47715647a0c3f9f44f8f12f9d327587044d87523a2afffa6e31f61",
-      "unconfirmed": true,
+      "sha256": "cf6876781b4c6d8630ad051df3edd28d1e5d5157026a0ced0f44f76e1b9e4f3d",
       "status": "written"
     },
     {
@@ -2504,8 +2496,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Construct",
       "relative_path": "functions/0x17230.c",
-      "sha256": "bf756bdfe208433e6ba283b0393b511dcb318d14fd3cd38c8ce49b69fbea0729",
-      "unconfirmed": true,
+      "sha256": "aaba43e51d3b83a63b976c261c01c4fa0f1bc94d178a107fda85c8e8362620dc",
       "status": "written"
     },
     {
@@ -2547,8 +2538,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_startUnZIP",
       "relative_path": "functions/0x172f8.c",
-      "sha256": "58fa2414a566f5e3a31fbfa50ca877bd554bdfea5aaa06967eb631c36670a762",
-      "unconfirmed": true,
+      "sha256": "1e9fca66b9183ce28bc082bef02a0300ca78578734ab9c1423ed907a3be25df5",
       "status": "written"
     },
     {
@@ -2578,8 +2568,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x173d6.c",
-      "sha256": "113ac69c7bb0e782a3636d49ce23981637bdfb34d6d71b2ef83c6c4903e5fb75",
-      "unconfirmed": true,
+      "sha256": "1c29e2c8e49e9eda2e76e1a9b152bf93404ce6fc30d03278791eff7381116b13",
       "status": "written"
     },
     {
@@ -2589,8 +2578,7 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x173f0.c",
-      "sha256": "a951151dc77da7bf8015de4fcb85c6a746e226ed20b0e1c427ed96a85e5fd1b0",
-      "unconfirmed": true,
+      "sha256": "e0a4306214a61689c0577ab675eb45454b4a47028d086f78dda2ca6ec23e0876",
       "status": "written"
     },
     {
@@ -2621,8 +2609,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Delete",
       "relative_path": "functions/0x17464.c",
-      "sha256": "7fb31bccaeefb563b7640ea5bcb738ce1745f8a7b4d90aee28e0403216ff453c",
-      "unconfirmed": true,
+      "sha256": "3aa24331e1623d24c44c23c5daf1622beebb8683acd521925587155d169bfdbc",
       "status": "written"
     },
     {
@@ -2632,8 +2619,7 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Destruct",
       "relative_path": "functions/0x17482.c",
-      "sha256": "9afa3eeadf41f9c4cc3dc9ff8a9651ddedf127416cdab79064a39f0f66a1e734",
-      "unconfirmed": true,
+      "sha256": "290a4f6d631f9c9b2ca623b73f9d60d60003cff5114694a8ed49e499fbe5ee65",
       "status": "written"
     },
     {
@@ -2755,8 +2741,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::testAndSetRelaxed<int>",
       "relative_path": "functions/0x175ac.c",
-      "sha256": "f3a2023967224d01810d0a01f6a683028ae7827adb12cf800238062a6f3f5cbf",
-      "unconfirmed": true,
+      "sha256": "ce7a1a74ad8e1be6c1856edff3a9cbf68971cbc113f88a217df204cdbdb4ddb3",
       "status": "written"
     },
     {
@@ -2888,9 +2873,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::ecModuleInit",
       "relative_path": "functions/0x178d4.c",
-      "sha256": "56b98902c0bfd530ef93fb2450034fe93a46e96b2f854a5fd01453647612d3a1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee055d63dcc1bc949d40cfc1e0f2a367354414e105437f3afda8dcd29dfc489a",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x17a80",
@@ -2931,9 +2916,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::initial",
       "relative_path": "functions/0x17ddc.c",
-      "sha256": "b1250eb22fd3a6e3b6b7ae703c3cff2a1b2da1a2326165f6e960690938451223",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c26d1d9f21753a5ce1320903c1db71dbe4d98e97dc7aaac851804241445d5b84",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x18438",
@@ -2942,7 +2927,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModulePlugin::startup",
       "relative_path": "functions/0x18438.c",
-      "sha256": "13b89c5617910ebba181ab808b0abe109640a58540cf6db409ca1e97e1078ef8",
+      "sha256": "2f6c279a77d0698109fdacf16eebeb1f72e175f78cbb7297ebbb7c717a8c1bb5",
       "unconfirmed": true,
       "status": "written"
     },
@@ -2975,9 +2960,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_startOta",
       "relative_path": "functions/0x18558.c",
-      "sha256": "d891a2fa9638d157bafbc62dbba1966dd937e0adda296bd6fa920d071b26cc20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "015d5f15427ab370d9a2231e7e02fe19bcea84d05c301785eff22edd8e1c4c6e",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x185f4",
@@ -2997,8 +2982,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_preprareTransfer",
       "relative_path": "functions/0x18674.c",
-      "sha256": "ed46be24d192cfa0257da45501be1d5c9cbb038b5342dcbbdb7434433583a1d3",
-      "unconfirmed": true,
+      "sha256": "45b9349aa036fde741bbdfde62df8cba77325b98745b1c7abe4d83d769ec7289",
       "status": "written"
     },
     {
@@ -3008,8 +2992,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_transferDataProgress",
       "relative_path": "functions/0x18710.c",
-      "sha256": "e7d1715d04b75e55e047fd8e4512af94335d7cc982e7aa837f840d15e6ce205b",
-      "unconfirmed": true,
+      "sha256": "969d6715719bbb0c1bfc888598a783ec02ab8cabe8a068bc77a3156ef5411827",
       "status": "written"
     },
     {
@@ -3019,9 +3002,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_startVerifyDownloadMd5File",
       "relative_path": "functions/0x18794.c",
-      "sha256": "46f9aa87d467c2b2aa54cff2945a5e7c7f10eef4e80703f0594de07d6abda803",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aaa648d690700671dcde5bb87e742f835c900014c15de13d0571e1e67e360107",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x18890",
@@ -3030,8 +3013,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_finishedVerifyDownloadMd5File",
       "relative_path": "functions/0x18890.c",
-      "sha256": "572414572cfe866ae4905b3b019b7f785afd57542cac3ed9bc6b3e1e99ee43c9",
-      "unconfirmed": true,
+      "sha256": "039e0ec64b414b0804f6ae30f3bb68559042013aee5171d9d7ccd5c1a2baf996",
       "status": "written"
     },
     {
@@ -3063,9 +3045,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_startVerifyPackBinFile",
       "relative_path": "functions/0x18a3c.c",
-      "sha256": "0f11be69cbc5ae26c348a1952529b136bd0eebec0d7a870805b969c965394f9f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "178348698fbeb2b5dd568f72bb17d039390d876d91c34c1781985f9a7fcee7c7",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x18b38",
@@ -3074,8 +3056,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_finishedVerifyPackBinFile",
       "relative_path": "functions/0x18b38.c",
-      "sha256": "dcd942335091ba0bac87fc898458a489eefee2e7c40207db8260a410d415435b",
-      "unconfirmed": true,
+      "sha256": "7d75d9b8c861f84a7fd08a30995c3de0807e87ce62330d18e7eef0dc2dfec31f",
       "status": "written"
     },
     {
@@ -3085,9 +3066,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_otaWifiDisconnectedState",
       "relative_path": "functions/0x18bec.c",
-      "sha256": "7e5989846a30b9f628e88ecf281414a579a023ebc65710e5ee2eae4081946683",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "796fbdbcf31249902c95d30c0bfc8faaabee04851a7d531d6ae4869329db6f22",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x18c78",
@@ -3096,9 +3077,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_otaCancelOtaReq",
       "relative_path": "functions/0x18c78.c",
-      "sha256": "824dcfce4b86a2fab2917936fac133d736c6911839f89e65f00066697453e10c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d687769687556dfee53dbc64009b9b49493dd9ee9a44b4741a68dffc8987e38",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x18d04",
@@ -3107,8 +3088,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_apP2pNetlinkEventHandle",
       "relative_path": "functions/0x18d04.c",
-      "sha256": "d769d2393461845506d069d46681014735ab33fcd091b0ac00f14dc828694f76",
-      "unconfirmed": true,
+      "sha256": "de1ead3451cf09011b57ba558cab67db59c3973bbe9de8ff0bc61c8a6614a313",
       "status": "written"
     },
     {
@@ -3118,9 +3098,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::final",
       "relative_path": "functions/0x18e70.c",
-      "sha256": "adeeb29b166bc4a68c749104aa251f07a3c415b6f406228a6092ea6225fe5e0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "03f4e054bda46884a39ae88e479db8d72b594a0ab61692c69b5fd59cbf0d84b6",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x18f14",
@@ -3212,8 +3192,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::connect_to_checkVersion_timeout",
       "relative_path": "functions/0x19c14.c",
-      "sha256": "413b869b3e762e19f51b0d1ea8899806bf6a376fa7397a6f8f78e1e922d0ecd0",
-      "unconfirmed": true,
+      "sha256": "6e56b4ae2e29a1b18bea976fb31e7863c125c033b1ca36cb8dcf14630d87f85c",
       "status": "written"
     },
     {
@@ -3263,9 +3242,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::verify",
       "relative_path": "functions/0x1a8dc.c",
-      "sha256": "2e53ec92bd1c8f8e92020819d388af03672af88cec48b7fb7e09dc232bba76cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a50686a4f33dd3b9aa17fb5557bfd35bb03cf47630c0b861e0ccfb23280322d",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x1abe0",
@@ -3274,8 +3253,7 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::unlockShutDownState",
       "relative_path": "functions/0x1abe0.c",
-      "sha256": "120dafc17cec431503270a1107a8bba1d071bd38baf9feef1b0bdfd447ee5ee7",
-      "unconfirmed": true,
+      "sha256": "400303df3bb68671a20ecec554860d4e60ea4d5cc88d9caf8606dc7229027f3b",
       "status": "written"
     },
     {
@@ -3285,9 +3263,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::doUpgrade",
       "relative_path": "functions/0x1add4.c",
-      "sha256": "61a45974327af48ff04e8abc79fc8d7808fef182783b662193d0dfc755db84f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "267b005f03a6f3080580f9ee7616d29f6fec4d1dbb08d8a35afcc6d50d22560b",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x1b114",
@@ -3735,8 +3713,7 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x1ba38.c",
-      "sha256": "5e2893bbe42a1d6f0d9cd65d56577f6ecd8f0b5f29b9c16d630b558f766d53fa",
-      "unconfirmed": true,
+      "sha256": "f7bc24b48ba819ab9566bf5cba1e8d204ad2e372d0ef58c98cd51b88b54201ff",
       "status": "written"
     },
     {
@@ -3745,8 +3722,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ba54.c",
-      "sha256": "cf8267275ce0a61da76647a7fb919e76acc9cc8de8f734274fd27d987bc21b9a",
-      "unconfirmed": true,
+      "sha256": "84e8ed786de0c39c2d49f52103a78dda7ee68ea9eb3cdd55103cd2279d3a39c2",
       "status": "written"
     },
     {

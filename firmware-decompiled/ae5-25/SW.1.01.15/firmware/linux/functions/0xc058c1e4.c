@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、bitmap_find_free_region 的调用。
+// 功能：功能未能确认；DMA的分配路径（dma_alloc_from_coherent），调用 bitmap_find_free_region、__memzero。
 // 名称：dma_alloc_from_coherent
 // 地址：0xc058c1e4
 // 组件：Linux

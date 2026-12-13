@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_disable_endpoint、mutex_lock 的调用。
+// 功能：功能未能确认；USB 设备的复位路径（usb_reset_configuration），调用 usb_disable_endpoint、mutex_lock、usb_disable_lpm。
 // 名称：usb_reset_configuration
 // 地址：0xc05c2e80
 // 组件：Linux

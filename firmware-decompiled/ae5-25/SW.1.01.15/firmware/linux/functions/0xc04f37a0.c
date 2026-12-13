@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_update_oh 的调用。
+// 功能：功能未能确认；YAFFS的更新路径（yaffs_update_dirty_dirs），调用 yaffs_update_oh。
 // 名称：yaffs_update_dirty_dirs
 // 地址：0xc04f37a0
 // 组件：Linux

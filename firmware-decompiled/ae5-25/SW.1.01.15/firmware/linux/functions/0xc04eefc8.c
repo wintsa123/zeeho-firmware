@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_cache_page_write_begin、printk 的调用。
+// 功能：功能未能确认；YAFFS的写入路径（yaffs_write_begin），调用 grab_cache_page_write_begin、yaffs_gross_lock、yaffs_get_n_free_chunks。
 // 名称：yaffs_write_begin
 // 地址：0xc04eefc8
 // 组件：Linux

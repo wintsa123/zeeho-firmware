@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：功能未能确认；SquashFS的初始化路径（squashfs_page_actor_init_special），调用 kmem_cache_alloc。
 // 名称：squashfs_page_actor_init_special
 // 地址：0xc04d502c
 // 组件：Linux

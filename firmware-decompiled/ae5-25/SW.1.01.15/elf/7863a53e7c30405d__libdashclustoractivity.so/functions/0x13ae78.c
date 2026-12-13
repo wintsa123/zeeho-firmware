@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::update 的调用。
+// 功能：功能未能确认；AmbientLightSetting ModesubOperator 中可见请求重绘。
 // 名称：ModesubOperator
 // 地址：0x13ae78
 // 组件：libdashclustoractivity.so

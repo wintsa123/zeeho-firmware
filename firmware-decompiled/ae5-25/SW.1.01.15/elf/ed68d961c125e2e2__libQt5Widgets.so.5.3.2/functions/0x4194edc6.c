@@ -1,4 +1,4 @@
-// 功能：调用 QMetaObject::activate 分发 Qt 信号。
+// 功能：由 QTableWidget::qt_metacall（0x4194f4ec）转入，按元方法编号分派调用，支持按信号指针反查编号。
 // 名称：FUN_4194edc6
 // 地址：0x4194edc6
 // 组件：libQt5Widgets.so.5.3.2
@@ -82,64 +82,81 @@ void FUN_4194edc6(QObject *param_1,int param_2,undefined4 param_3,undefined4 *pa
     return;
   }
   switch(param_3) {
+  // 从参数表取值并调用 itemPressed。
   case 0:
     QTableWidget::itemPressed((QTableWidget *)param_1,*(QTableWidgetItem **)param_4[1]);
     return;
+  // 从参数表取值并调用 itemClicked。
   case 1:
     QTableWidget::itemClicked((QTableWidget *)param_1,*(QTableWidgetItem **)param_4[1]);
     return;
+  // 从参数表取值并调用 itemDoubleClicked。
   case 2:
     QTableWidget::itemDoubleClicked((QTableWidget *)param_1,*(QTableWidgetItem **)param_4[1]);
     return;
+  // 从参数表取值并调用 itemActivated。
   case 3:
     QTableWidget::itemActivated((QTableWidget *)param_1,*(QTableWidgetItem **)param_4[1]);
     return;
+  // 从参数表取值并调用 itemEntered。
   case 4:
     QTableWidget::itemEntered((QTableWidget *)param_1,*(QTableWidgetItem **)param_4[1]);
     return;
+  // 从参数表取值并调用 itemChanged。
   case 5:
     QTableWidget::itemChanged((QTableWidget *)param_1,*(QTableWidgetItem **)param_4[1]);
     return;
+  // 从参数表取出多项参数传给 currentItemChanged。
   case 6:
     QTableWidget::currentItemChanged
               ((QTableWidget *)param_1,*(QTableWidgetItem **)param_4[1],
                *(QTableWidgetItem **)param_4[2]);
     return;
+  // 通过 Qt 元对象激活信号。
   case 7:
     QMetaObject::activate(param_1,(QMetaObject *)&QTableWidget::staticMetaObject,7,(void **)0x0);
     return;
+  // 提取参数表中的两个指针供后续处理。
   case 8:
     local_20 = *(QTableWidget **)param_4[2];
     piStack_1c = *(int **)param_4[1];
     break;
+  // 转入共享处理分支 LAB_41860768。
   case 9:
     local_20 = *(QTableWidget **)param_4[2];
     piStack_1c = *(int **)param_4[1];
     goto LAB_41860768;
+  // 转入共享处理分支 LAB_418603b4。
   case 10:
     local_20 = *(QTableWidget **)param_4[2];
     piStack_1c = *(int **)param_4[1];
     goto LAB_418603b4;
+  // 转入共享处理分支 LAB_41865898。
   case 0xb:
     local_20 = *(QTableWidget **)param_4[2];
     piStack_1c = *(int **)param_4[1];
     goto LAB_41865898;
+  // 转入共享处理分支 LAB_4185da3c。
   case 0xc:
     local_20 = *(QTableWidget **)param_4[2];
     piStack_1c = *(int **)param_4[1];
     goto LAB_4185da3c;
+  // 转入共享处理分支 LAB_41869984。
   case 0xd:
     local_20 = *(QTableWidget **)param_4[2];
     piStack_1c = *(int **)param_4[1];
     goto LAB_41869984;
+  // 从参数表取出多项参数传给 currentCellChanged。
   case 0xe:
     QTableWidget::currentCellChanged
               ((int)param_1,*(int *)param_4[1],*(int *)param_4[2],*(int *)param_4[3]);
     return;
+  // 转入共享处理分支 LAB_4194ef18。
   case 0xf:
     piVar7 = (int *)param_4[1];
     uVar4 = *(undefined4 *)param_4[2];
     goto LAB_4194ef18;
+  // 调用 FUN_4194f64c 处理参数表中的数据。
   case 0x10:
     piVar7 = (int *)param_4[1];
     uVar4 = 0;
@@ -154,6 +171,7 @@ LAB_4194ef18:
       QTableView::scrollTo((QTableView *)param_1,&local_20,uVar4);
     }
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x11:
     uVar4 = *(undefined4 *)param_4[1];
     piVar7 = (int *)FUN_4194f64c(*(undefined4 *)(*(int *)(param_1 + 4) + 0x18c));
@@ -162,6 +180,7 @@ LAB_4194ef18:
     pvStack_18 = (void *)0x0;
     (**(code **)(*piVar7 + 0x78))(piVar7,uVar4,1,&local_20);
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x12:
     uVar4 = *(undefined4 *)param_4[1];
     piVar7 = (int *)FUN_4194f64c(*(undefined4 *)(*(int *)(param_1 + 4) + 0x18c));
@@ -170,6 +189,7 @@ LAB_4194ef18:
     pvStack_18 = (void *)0x0;
     (**(code **)(*piVar7 + 0x7c))(piVar7,uVar4,1,&local_20);
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x13:
     uVar4 = *(undefined4 *)param_4[1];
     piVar7 = (int *)FUN_4194f64c(*(undefined4 *)(*(int *)(param_1 + 4) + 0x18c));
@@ -178,6 +198,7 @@ LAB_4194ef18:
     pvStack_18 = (void *)0x0;
     (**(code **)(*piVar7 + 0x80))(piVar7,uVar4,1,&local_20);
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x14:
     uVar4 = *(undefined4 *)param_4[1];
     piVar7 = (int *)FUN_4194f64c(*(undefined4 *)(*(int *)(param_1 + 4) + 0x18c));
@@ -186,9 +207,11 @@ LAB_4194ef18:
     pvStack_18 = (void *)0x0;
     (**(code **)(*piVar7 + 0x84))(piVar7,uVar4,1,&local_20);
     return;
+  // 清除，转交 clear。
   case 0x15:
     QTableWidget::clear((QTableWidget *)param_1);
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x16:
     iVar3 = *(int *)(param_1 + 4);
     piVar7 = (int *)QAbstractItemView::selectionModel((QAbstractItemView *)param_1);
@@ -207,6 +230,7 @@ LAB_4194ef18:
     }
     QAbstractItemModel::endResetModel();
     return;
+  // 从参数表取值并调用 itemPressed。
   case 0x17:
     puVar9 = (undefined4 *)param_4[1];
     pQVar6 = (QTableWidget *)(param_1 + 4);
@@ -219,6 +243,7 @@ LAB_4194ef18:
     piStack_1c = (int *)*puVar9;
     local_20 = (QTableWidget *)puVar9[1];
     break;
+  // 从参数表取值并调用 itemClicked。
   case 0x18:
     puVar9 = (undefined4 *)param_4[1];
     pQVar6 = (QTableWidget *)(param_1 + 4);
@@ -235,6 +260,7 @@ LAB_41860768:
               (param_1,(QMetaObject *)&QTableWidget::staticMetaObject,9,
                (void **)((int)register0x00000054 + -0x14));
     return;
+  // 从参数表取值并调用 itemDoubleClicked。
   case 0x19:
     puVar9 = (undefined4 *)param_4[1];
     pQVar6 = (QTableWidget *)(param_1 + 4);
@@ -251,6 +277,7 @@ LAB_418603b4:
               (param_1,(QMetaObject *)&QTableWidget::staticMetaObject,10,
                (void **)((int)register0x00000054 + -0x14));
     return;
+  // 从参数表取值并调用 itemActivated。
   case 0x1a:
     puVar9 = (undefined4 *)param_4[1];
     pQVar6 = (QTableWidget *)(param_1 + 4);
@@ -267,6 +294,7 @@ LAB_41865898:
               (param_1,(QMetaObject *)&QTableWidget::staticMetaObject,0xb,
                (void **)((int)register0x00000054 + -0x14));
     return;
+  // 从参数表取值并调用 itemEntered。
   case 0x1b:
     puVar9 = (undefined4 *)param_4[1];
     pQVar6 = (QTableWidget *)(param_1 + 4);
@@ -283,6 +311,7 @@ LAB_4185da3c:
               (param_1,(QMetaObject *)&QTableWidget::staticMetaObject,0xc,
                (void **)((int)register0x00000054 + -0x14));
     return;
+  // 从参数表取值并调用 itemChanged。
   case 0x1c:
     puVar9 = (undefined4 *)param_4[1];
     pQVar6 = (QTableWidget *)(param_1 + 4);
@@ -299,6 +328,7 @@ LAB_41869984:
               (param_1,(QMetaObject *)&QTableWidget::staticMetaObject,0xd,
                (void **)((int)register0x00000054 + -0x14));
     return;
+  // 从参数表取出多项参数传给 currentItemChanged。
   case 0x1d:
     piVar7 = (int *)param_4[1];
     piVar8 = (int *)param_4[2];
@@ -316,6 +346,7 @@ LAB_41869984:
     local_20 = (QTableWidget *)piVar8[1];
     QTableWidget::currentCellChanged((int)this,*piVar7,piVar7[1],*piVar8);
     return;
+  // 通过函数指针转发，具体目标待核。
   case 0x1e:
     iVar3 = *(int *)(param_1 + 4);
     if (*(char *)(iVar3 + 0x2c8) == '\0') {
@@ -327,6 +358,7 @@ LAB_41869984:
                     /* WARNING: Treating indirect jump as call */
     (**(code **)(**(int **)(iVar3 + 0x18c) + 0x9c))(*(int **)(iVar3 + 0x18c),uVar4,uVar5);
     return;
+  // 调用 FUN_418cd85a 处理参数表中的数据。
   case 0x1f:
     puVar9 = (undefined4 *)param_4[1];
     puVar11 = (undefined4 *)param_4[2];

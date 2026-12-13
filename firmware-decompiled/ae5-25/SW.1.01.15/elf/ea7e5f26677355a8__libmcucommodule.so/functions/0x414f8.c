@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将通用设置缓存复制到调用方缓冲区，输出指针与对象由寄存器传入，原型待核。
 // 名称：mcucom_get_commonSet_Info
 // 地址：0x414f8
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：通过独占访问更新原子值，失败时按循环条件重试，操作为 ref<int>。
 // 名称：ref<int>
 // 地址：0xb9520
 // 组件：libdashclustoractivity.so

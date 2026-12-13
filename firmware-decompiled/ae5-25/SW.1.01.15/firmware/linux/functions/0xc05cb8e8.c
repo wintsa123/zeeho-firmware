@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、__pm_runtime_resume 的调用。
+// 功能：功能未能确认；USB 设备的移除路径（usb_hub_remove_port_device），调用 warn_slowpath_fmt、__pm_runtime_resume、sysfs_remove_link。
 // 名称：usb_hub_remove_port_device
 // 地址：0xc05cb8e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_file 的调用。
+// 功能：功能未能确认；时钟框架的添加路径（clk_debugfs_add_file），调用 debugfs_create_file。
 // 名称：clk_debugfs_add_file
 // 地址：0xc054d984
 // 组件：Linux

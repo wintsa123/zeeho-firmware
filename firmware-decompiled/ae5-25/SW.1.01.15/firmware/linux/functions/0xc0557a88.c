@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：功能未能确认；终端的关闭路径（tty_ldisc_close），调用 warn_slowpath_null。
 // 名称：tty_ldisc_close
 // 地址：0xc0557a88
 // 组件：Linux

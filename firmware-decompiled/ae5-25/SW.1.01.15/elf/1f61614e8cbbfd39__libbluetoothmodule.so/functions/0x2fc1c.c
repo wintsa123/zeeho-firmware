@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：蓝牙模块 btSetAADenyConnection 中可见转换蓝牙地址。
 // 名称：btSetAADenyConnection
 // 地址：0x2fc1c
 // 组件：libbluetoothmodule.so

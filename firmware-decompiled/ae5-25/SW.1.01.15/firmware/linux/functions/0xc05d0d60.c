@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：功能未能确认；USB 设备的注销路径（usb_function_unregister），调用 mutex_lock、mutex_unlock。
 // 名称：usb_function_unregister
 // 地址：0xc05d0d60
 // 组件：Linux

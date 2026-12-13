@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched 的调用。
+// 功能：功能未能确认；NAND的等待路径（nand_wait_ready），调用 _cond_resched。
 // 名称：nand_wait_ready
 // 地址：0xc05aeed8
 // 组件：Linux

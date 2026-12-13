@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、software_udf 的调用。
+// 功能：功能未能确认；SCSI的配置路径（scsi_setup_cmnd），调用 __memzero、software_udf、scsi_init_io。
 // 名称：scsi_setup_cmnd
 // 地址：0xc0599efc
 // 组件：Linux

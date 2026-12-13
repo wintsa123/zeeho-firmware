@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、DeviceListBluetooth::connectdevice 的调用。
+// 功能：蓝牙模块接口 devcelistview_connect 调用 DeviceListBluetooth::connectdevice。
 // 名称：devcelistview_connect
 // 地址：0x2e310
 // 组件：libbluetoothmodule.so

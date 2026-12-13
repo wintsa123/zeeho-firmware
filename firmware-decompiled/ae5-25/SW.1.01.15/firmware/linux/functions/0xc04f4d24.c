@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_check_obj_details_loaded、yaffs_clone_str 的调用。
+// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_symlink_alias），调用 yaffs_check_obj_details_loaded、yaffs_clone_str。
 // 名称：yaffs_get_symlink_alias
 // 地址：0xc04f4d24
 // 组件：Linux

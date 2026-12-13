@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DisplayControlPrivate::displayRect 的调用。
+// 功能：显示控制接口 displayRect 调用 DisplayControlPrivate::displayRect。
 // 名称：displayRect
 // 地址：0x3a73a
 // 组件：libapis.so.1.0.0

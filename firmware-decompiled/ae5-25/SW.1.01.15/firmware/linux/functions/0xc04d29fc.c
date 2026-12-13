@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_copy_data_part_0 的调用。
+// 功能：功能未能确认；SquashFS的复制路径（squashfs_copy_data），调用 squashfs_copy_data_part_0。
 // 名称：squashfs_copy_data
 // 地址：0xc04d29fc
 // 组件：Linux

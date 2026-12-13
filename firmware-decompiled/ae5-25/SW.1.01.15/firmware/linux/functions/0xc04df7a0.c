@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：功能未能确认；FUSE的归还路径（fuse_put_request），调用 __wake_up、fuse_drop_waiting、fuse_request_free。
 // 名称：fuse_put_request
 // 地址：0xc04df7a0
 // 组件：Linux

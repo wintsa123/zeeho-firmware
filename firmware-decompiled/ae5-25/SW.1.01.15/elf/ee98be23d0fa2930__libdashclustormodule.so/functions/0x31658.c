@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::IsBtServiceEable、BlueToothModule::btGetLocalName 的调用。
+// 功能：功能未能确认；蓝牙电话 api_btphone_getlocalName 中可见停止定时器。
 // 名称：api_btphone_getlocalName
 // 地址：0x31658
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_preload、idr_alloc 的调用。
+// 功能：功能未能确认；块设备的分配路径（blk_alloc_devt），调用 idr_preload、idr_alloc、__local_bh_enable_ip。
 // 名称：blk_alloc_devt
 // 地址：0xc0524e24
 // 组件：Linux
