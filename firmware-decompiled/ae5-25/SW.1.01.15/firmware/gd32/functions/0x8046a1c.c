@@ -1,4 +1,4 @@
-// 功能：功能未能确认；涉及车辆状态管理，日志含“Shutdown_LockUnlock=%d”；写入全局状态 0x2000e53a。
+// 功能：缓存关机流程的锁状态参数并输出 Shutdown_LockUnlock 日志。
 // 名称：FUN_08046a1c
 // 地址：0x8046a1c
 // 组件：GD32_APP

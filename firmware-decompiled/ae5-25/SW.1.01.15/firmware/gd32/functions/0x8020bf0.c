@@ -1,4 +1,4 @@
-// 功能：功能未能确认；涉及fsms.c，日志含“FSMS_readyOta=%d”；写入全局状态 0x20005558。
+// 功能：保存状态机的 OTA 就绪标志并输出 FSMS_readyOta 日志。
 // 名称：FUN_08020bf0
 // 地址：0x8020bf0
 // 组件：GD32_APP

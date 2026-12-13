@@ -1,4 +1,4 @@
-// 功能：功能未能确认；涉及strtok.c，日志含“REENT malloc succeeded”；引用 0x20000610。
+// 功能：newlib 的字符串切分路径，按分隔字符集寻找下一段，空输入时从上次位置继续。
 // 名称：FUN_0804adac
 // 地址：0x804adac
 // 组件：GD32_APP

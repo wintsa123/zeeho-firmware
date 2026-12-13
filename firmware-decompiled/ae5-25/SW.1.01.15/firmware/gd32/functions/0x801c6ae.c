@@ -1,4 +1,4 @@
-// 功能：功能未能确认；涉及RS485，日志含“DASH_VehAbnStsWarn=%d”；写入全局状态 0x200011c0。
+// 功能：缓存仪表车辆异常提醒状态，记录 DASH_VehAbnStsWarn 日志。
 // 名称：FUN_0801c6ae
 // 地址：0x801c6ae
 // 组件：GD32_APP

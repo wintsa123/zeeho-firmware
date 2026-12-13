@@ -7,21 +7,21 @@
   "legacy_entries": 400270,
   "component_count": 464,
   "counts": {
-    "written": 357428,
+    "written": 357430,
     "external": 38034,
-    "entries": 395740,
-    "functions": 357428,
-    "unconfirmed": 162074,
+    "entries": 395742,
+    "functions": 357430,
+    "unconfirmed": 161629,
     "truncated": 564,
     "candidates": 3398,
     "truncated_bodies": 400,
     "truncated_candidates": 203,
-    "flow_warnings": 6240,
+    "flow_warnings": 6236,
     "failed": 165,
     "misidentified": 113,
     "stops_only": 164,
-    "valid_non_candidate": 354030,
-    "annotated": 357428,
+    "valid_non_candidate": 354032,
+    "annotated": 357430,
     "annotation_coverage_percent": 100
   },
   "by_group": {
@@ -64,16 +64,16 @@
       "flow_warnings": 31
     },
     "firmware": {
-      "written": 29989,
+      "written": 29991,
       "failed": 24,
-      "entries": 30021,
-      "functions": 29989,
-      "unconfirmed": 24365,
+      "entries": 30023,
+      "functions": 29991,
+      "unconfirmed": 23920,
       "truncated": 85,
       "candidates": 0,
       "truncated_bodies": 62,
       "truncated_candidates": 0,
-      "flow_warnings": 506,
+      "flow_warnings": 502,
       "stops_only": 23,
       "misidentified": 8
     },
@@ -92,28 +92,28 @@
     }
   },
   "comparison": {
-    "identical": 345605,
+    "identical": 345600,
     "external": 38034,
-    "changed": 11741,
+    "changed": 11746,
     "failed": 165,
     "misidentified": 109,
     "legacy": 35,
-    "added": 51
+    "added": 53
   },
   "body_sources": {
-    "fresh": 357256,
+    "fresh": 357250,
     "relaxed": 72,
     "thumb": 22,
     "legacy": 35,
     "section": 31,
-    "independent": 3,
+    "independent": 11,
     "angr": 2,
     "raw": 7
   },
   "diagnostics": {
     "output": "function-diagnostics.tsv",
-    "sha256": "677df33bae5142d1646d215cfb3bd599f9e9c59686867e22341c2f2b4d541ddb",
-    "rows": 39856,
+    "sha256": "89772eb2bdb0f28624fd9d3995e1f85782182a41070b817db9576a49ba60a102",
+    "rows": 39858,
     "legacy_results": {
       "truncated": {
         "external": 38947,
@@ -18944,7 +18944,7 @@
         "input_sha256": "6bf63fbd7485ea1023d34ed7090304278c5ec716a3db674ace2d7fd466f481f7"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/gd32/decompile-index.json",
-      "index_sha256": "a3928406d8e7391eae8c5b2afc98729dc400be3c705254b54a8714fb24e15185",
+      "index_sha256": "37967b45c6ec0b7211a05f58e57913f3b974227c53c3156264560862fc73f27b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/GD32_APP.c"
       ],
@@ -18952,24 +18952,26 @@
       "old_entries": 1474,
       "fresh_entries": 1474,
       "comparison": {
-        "identical": 1463,
-        "changed": 11
+        "identical": 1458,
+        "changed": 16,
+        "added": 2
       },
       "function_counts": {
-        "written": 1474,
-        "entries": 1474,
-        "functions": 1474,
-        "unconfirmed": 598,
+        "written": 1476,
+        "entries": 1476,
+        "functions": 1476,
+        "unconfirmed": 153,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 1474
+        "fresh": 1468,
+        "independent": 8
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 4
+        "flow_warnings": 0
       }
     },
     {

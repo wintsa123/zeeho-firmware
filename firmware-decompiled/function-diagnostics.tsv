@@ -39855,3 +39855,5 @@ ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsTask.so.c	new	CsrBtGattWhitelistC
 ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsTask.so.c	new	CsrBtGattWhitelistReadReqHandler	0x2df88c	written	.text	thumb	原始动态符号值 0x2cf88d，长度 72 字节，按 Thumb 独立指定入口复核	ae5-25/SW.1.01.15/elf/0b91e9d5c91d2773__libGbtsTask.so
 ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsTask.so.c	new	CsrBtGattDbAddReqHandler	0x2dfaec	written	.text	thumb	原始动态符号值 0x2cfaed，长度 72 字节，按 Thumb 独立指定入口复核	ae5-25/SW.1.01.15/elf/0b91e9d5c91d2773__libGbtsTask.so
 ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsTask.so.c	new	CsrBtGattDbRemoveReqHandler	0x2dfb34	written	.text	thumb	原始动态符号值 0x2cfb35，长度 72 字节，按 Thumb 独立指定入口复核	ae5-25/SW.1.01.15/elf/0b91e9d5c91d2773__libGbtsTask.so
+ae5-25/SW.1.01.15/firmware/GD32_APP.c	new	FUN_08048fd2	0x8048fd2	written	.text	independent	独立复核 Thumb 范围 0x8048fd2 至 0x8048fef（含末字节），0x804913e 的 BL 指向此入口，依据栈恢复和返回前加载到 r0 的宽度指定返回类型	ae5-25/SW.1.01.15/firmware/gd32
+ae5-25/SW.1.01.15/firmware/GD32_APP.c	new	FUN_080496a4	0x80496a4	written	.text	independent	独立复核 Thumb 范围 0x80496a4 至 0x80496e9（含末字节），0x80379ce 的 BL 指向此入口	ae5-25/SW.1.01.15/firmware/gd32

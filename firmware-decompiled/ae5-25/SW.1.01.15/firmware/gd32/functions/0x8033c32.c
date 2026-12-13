@@ -1,4 +1,4 @@
-// 功能：功能未能确认；涉及按键回调，日志含“combined return-up button.close mcu and soc beat heart function”；写入全局状态 0x20007cb5。
+// 功能：复用 0x8033c28 的日志和状态写入分支，组合按键判断位于上层。
 // 名称：FUN_08033c32
 // 地址：0x8033c32
 // 组件：GD32_APP
