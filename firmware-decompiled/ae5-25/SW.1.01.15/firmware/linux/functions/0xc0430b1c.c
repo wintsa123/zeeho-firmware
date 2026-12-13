@@ -1,4 +1,4 @@
-// 功能：设置 security_override。
+// 功能：当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。
 // 名称：set_security_override
 // 地址：0xc0430b1c
 // 组件：Linux

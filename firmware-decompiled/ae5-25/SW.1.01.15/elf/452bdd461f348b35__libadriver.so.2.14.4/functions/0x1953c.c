@@ -1,4 +1,4 @@
-// 功能：加载 AdcWithAecDriver。
+// 功能：当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。
 // 名称：loadAdcWithAecDriver
 // 地址：0x1953c
 // 组件：libadriver.so.2.14.4

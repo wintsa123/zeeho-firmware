@@ -5,14 +5,14 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 19100,
+    "written": 19110,
     "failed": 108,
     "misidentified": 1,
     "external": 150,
-    "entries": 19359,
-    "functions": 19100,
-    "unconfirmed": 7976,
-    "truncated": 263
+    "entries": 19369,
+    "functions": 19110,
+    "unconfirmed": 7970,
+    "truncated": 257
   },
   "external_index": "external-symbols.json",
   "external_sha256": "52f45a991901e28718eda9c6e96738a1d70492cb1b669e642681042be1338161",
@@ -36690,9 +36690,24 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x104b34.c",
-      "sha256": "ddecf85a4923ca2c735e9024c3ff44a35f723c829715bfc5e6fe6b80838acb5f",
+      "sha256": "690b4b7201dcbd65ea4401e48b7c115f49486541784f31a5569ca1d56de86be7",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "reason": "原分析范围与已核实的 Thumb 入口 0x104b4c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x104b4c.c",
+      "control_flow_warning": true
+    },
+    {
+      "address": "0x104b4c",
+      "name": "hid_menu_click",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "relative_path": "functions/0x104b4c.c",
+      "reason": "原始动态符号值 0xf4b4d，长度 140 字节，按 Thumb 独立指定入口复核",
+      "sha256": "fc5f73dea80149d31502f1e30135cf5d413a21d76465a265a838036c3da0aeea"
     },
     {
       "address": "0x104bd8",
@@ -46944,13 +46959,14 @@
       "address": "0x156394",
       "name": "CsrBtMapcGetOwnerStatusReqHandler",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x156394.c",
-      "sha256": "d74f7a7319f876c57557b1f89907af36d898ec515b24d09a7ccc5cfcb280cb74",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written"
+      "sha256": "83d052a4c0547b4a1bfa11015d6b3976b292d034f525739be1ffcfc378d425ad",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "reason": "原始动态符号值 0x146395，长度 208 字节，按 Thumb 独立指定入口复核"
     },
     {
       "address": "0x156464",
@@ -53850,10 +53866,24 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17aaa8.c",
-      "sha256": "1861f64a4051527dfbd170a7dd0efdb8caf49c81289cef794461d188a62e8e76",
+      "sha256": "a0d235a6c6604ba387b9d00cc0686aa4f2e68e8a71e848fdd7a15f77ce7bc449",
       "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written"
+      "status": "written",
+      "reason": "原分析范围与已核实的 Thumb 入口 0x17aab0 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17aab0.c"
+    },
+    {
+      "address": "0x17aab0",
+      "name": "CsrBtHfXStateHfSetClipHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "relative_path": "functions/0x17aab0.c",
+      "reason": "原始动态符号值 0x16aab1，长度 116 字节，按 Thumb 独立指定入口复核",
+      "sha256": "87f0d4cc9d7f578ce6cfc7b0c441b806fafb0c73e1a747dabee2865fc991ecad"
     },
     {
       "address": "0x17ab24",
@@ -53881,9 +53911,24 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17ac04.c",
-      "sha256": "a885c711537dc436effb4fa1807bbdf1b1b493065369d8f78e76ebd072fc9943",
+      "sha256": "5818d4c9d7ea666bd62b249dd5859386a1dc82b7ffd0558bc04ea9c5197d8044",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "reason": "原分析范围与已核实的 Thumb 入口 0x17ac0c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17ac0c.c",
+      "control_flow_warning": true
+    },
+    {
+      "address": "0x17ac0c",
+      "name": "CsrBtHfActivatedBtInputReqHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "relative_path": "functions/0x17ac0c.c",
+      "reason": "原始动态符号值 0x16ac0d，长度 140 字节，按 Thumb 独立指定入口复核",
+      "sha256": "4a94f65faf7187d100ee8573416867072211fdd9cb5a8b23f8e231557c774f99"
     },
     {
       "address": "0x17ac98",
@@ -90833,9 +90878,24 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1fab74.c",
-      "sha256": "7337dac97acec06778b932db3f79d3c516522ef427419db94b50fe6822ea7a71",
+      "sha256": "ebd65369eb326e2e98769761b89a686735cff1956c0b7103245a54fb2a98d795",
       "unconfirmed": true,
-      "status": "written"
+      "status": "written",
+      "reason": "原分析范围与已核实的 Thumb 入口 0x1fab78 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x1fab78.c",
+      "control_flow_warning": true
+    },
+    {
+      "address": "0x1fab78",
+      "name": "DM_DATA_FROM_HCI_REQ_TSerFree",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "relative_path": "functions/0x1fab78.c",
+      "reason": "原始动态符号值 0x1eab79，长度 60 字节，按 Thumb 独立指定入口复核",
+      "sha256": "50e75bf500e5aad834feb16a1be6deac4a2133505479af403bd12e9bfc6e5031"
     },
     {
       "address": "0x1fabb4",
@@ -125586,13 +125646,14 @@
       "address": "0x260bb4",
       "name": "DM_SendBadMessageInd",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x260bb4.c",
-      "sha256": "dfb363cd4e9ba22e216c5a7d6cb666634a478fb77312a08e0f3352aad1c7f98d",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written"
+      "sha256": "47ecb299093746069b0d36aacbe418dfa99da94d4e89691e32a9f8153a66efd0",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "reason": "原始动态符号值 0x250bb5，长度 148 字节，按 Thumb 独立指定入口复核"
     },
     {
       "address": "0x260c48",
@@ -159966,6 +160027,19 @@
       "status": "written"
     },
     {
+      "address": "0x2dd868",
+      "name": "CsrBtGattUnregisterReqHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "relative_path": "functions/0x2dd868.c",
+      "reason": "原始动态符号值 0x2cd869，长度 72 字节，按 Thumb 独立指定入口复核",
+      "sha256": "ca2a1865fc21319341a97882e32d9f7a5860bbd61b0db5e2787ac80555c1176b"
+    },
+    {
       "address": "0x2dd8b0",
       "name": "CsrBtGattCentralReqHandler",
       "block": ".text",
@@ -159976,16 +160050,30 @@
       "status": "written"
     },
     {
+      "address": "0x2dd8f8",
+      "name": "CsrBtGattPeripheralReqHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "relative_path": "functions/0x2dd8f8.c",
+      "reason": "原始动态符号值 0x2cd8f9，长度 72 字节，按 Thumb 独立指定入口复核",
+      "sha256": "1da107a40ee82c303bd7e3eb76aefbe082e59a41dfa21f7ec98ef29373d2c141"
+    },
+    {
       "address": "0x2dd940",
       "name": "CsrBtGattBredrConnectReqHandler",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x2dd940.c",
-      "sha256": "367e25b9b3cde61c213c48b71901d11d499ad1124e653f3c65252a4776e3d63d",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written"
+      "sha256": "3b4188328fcbeb4496d65e90526fa70d69cbaf441ac517e582e02db9a79d3154",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "reason": "原始动态符号值 0x2cd941，长度 168 字节，按 Thumb 独立指定入口复核"
     },
     {
       "address": "0x2dd9e8",
@@ -160173,13 +160261,14 @@
       "address": "0x2df69c",
       "name": "CsrBtGattParamConnUpdateResHandler",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x2df69c.c",
-      "sha256": "c6798c4260a5a8a750f8a7c6fd48161982a785aa8e120c26f25ea1a67206dd5a",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written"
+      "sha256": "ccb2ca74b312291afb892851215df052b52115c84affd686366712abfb069110",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "reason": "原始动态符号值 0x2cf69d，长度 352 字节，按 Thumb 独立指定入口复核"
     },
     {
       "address": "0x2df7fc",
@@ -160192,16 +160281,43 @@
       "status": "written"
     },
     {
+      "address": "0x2df844",
+      "name": "CsrBtGattWhitelistClearReqHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "relative_path": "functions/0x2df844.c",
+      "reason": "原始动态符号值 0x2cf845，长度 72 字节，按 Thumb 独立指定入口复核",
+      "sha256": "15a127e3f499cb932d4931c8745d760fefeac61c862b6aa327a16c7e315beb50"
+    },
+    {
+      "address": "0x2df88c",
+      "name": "CsrBtGattWhitelistReadReqHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "relative_path": "functions/0x2df88c.c",
+      "reason": "原始动态符号值 0x2cf88d，长度 72 字节，按 Thumb 独立指定入口复核",
+      "sha256": "8605e8006ae198bd6c4bcfa962f4a144771b214a63e2cbaa80dd4dfceea8ceba"
+    },
+    {
       "address": "0x2df8d4",
       "name": "CsrBtGattDbAllocReqHandler",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x2df8d4.c",
-      "sha256": "e9e7f4604c4099aca189b13b5482d02c85b5cdb34c5819092da1066fb700b87f",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written"
+      "sha256": "f9c4a583f218643423ad460b892084e3228082545b8f0104106136f7bbdd5acb",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "reason": "原始动态符号值 0x2cf8d5，长度 244 字节，按 Thumb 独立指定入口复核"
     },
     {
       "address": "0x2df9c8",
@@ -160224,16 +160340,43 @@
       "status": "written"
     },
     {
+      "address": "0x2dfaec",
+      "name": "CsrBtGattDbAddReqHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "relative_path": "functions/0x2dfaec.c",
+      "reason": "原始动态符号值 0x2cfaed，长度 72 字节，按 Thumb 独立指定入口复核",
+      "sha256": "810797eed83cb49effc362135fe5c6be642d73d668791dfcaeb7a52e0013e0dd"
+    },
+    {
+      "address": "0x2dfb34",
+      "name": "CsrBtGattDbRemoveReqHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "relative_path": "functions/0x2dfb34.c",
+      "reason": "原始动态符号值 0x2cfb35，长度 72 字节，按 Thumb 独立指定入口复核",
+      "sha256": "135f339ebfedf67cda030eee10572df93e0f1509a14278079e5d7effbe95c129"
+    },
+    {
       "address": "0x2dfb7c",
       "name": "CsrBtGattDbAccessResHandler",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x2dfb7c.c",
-      "sha256": "12eee439217caaaae3c11dfc4c89522e3e2a089133ab5be54e7440e2c1ca8d11",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written"
+      "sha256": "d76814dbc7605396a13ffd9a8c470a10bf5c735637ecec5a803eff8d42728af3",
+      "status": "written",
+      "source": "thumb",
+      "reviewed": true,
+      "reason": "原始动态符号值 0x2cfb7d，长度 512 字节，按 Thumb 独立指定入口复核"
     },
     {
       "address": "0x2dfd7c",

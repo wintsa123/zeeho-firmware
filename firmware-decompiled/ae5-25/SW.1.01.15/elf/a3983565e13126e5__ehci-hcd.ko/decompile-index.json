@@ -110,7 +110,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10440.c",
-      "sha256": "2ead53c699d1435b354f4352d503872c91e0fef5fc20920010eaa361ba2f6c90",
+      "sha256": "c7ef61f37a6a1961a07953d72ee1d63de71e39a426566ee4632017f55ef2fd96",
       "status": "written"
     },
     {
@@ -722,7 +722,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x137d8.c",
-      "sha256": "9525e78fef5b13b9856017f0eab70e4a381a5e542e9a49939d5949241c6b9c27",
+      "sha256": "d1c6d600b087c273f5419352baa78cfab378abbd5e5f46cbb0c430beb2888cdb",
       "status": "written"
     },
     {

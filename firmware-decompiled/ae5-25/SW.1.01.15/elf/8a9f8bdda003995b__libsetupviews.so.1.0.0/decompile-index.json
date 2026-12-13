@@ -15887,7 +15887,7 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QStandardItem*,ScaleSetSlider*>::deleteNode2",
       "relative_path": "functions/0x67c7c.c",
-      "sha256": "53bd410923335b04fe43ea2b1e278e0565e0347b142d2a02cf700baa706c4adc",
+      "sha256": "9571f299477aefd7742386dfefb7cfa2d7a4f750adf498ade77212dad7d4373f",
       "status": "written"
     },
     {
@@ -15897,7 +15897,7 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QStandardItem*,OnoffWidget*>::deleteNode2",
       "relative_path": "functions/0x67c7e.c",
-      "sha256": "7ff51e9eb99f3428b2c8f13e4cef130d9ebe24028b41567c4a1e4447845cbb5e",
+      "sha256": "606863815426a3e5d44faa98a85c2999ba43c4a07f5557323def642b5a14533f",
       "status": "written"
     },
     {
@@ -25934,7 +25934,7 @@
       "mode": "Thumb",
       "qualified_name": "QHash<AudioControl::AudioOutChannel,float>::deleteNode2",
       "relative_path": "functions/0x8f6f4.c",
-      "sha256": "ea06146c4b4e2b07556bd6efa078475fe18c351355f5e3bd81e031d0e17b28e3",
+      "sha256": "fb14e04b5267332c75de93f6e3a86fa1b03feebbb592bb1cf3adc63fc309fb0e",
       "status": "written"
     },
     {
@@ -25944,7 +25944,7 @@
       "mode": "Thumb",
       "qualified_name": "QHash<int,float>::deleteNode2",
       "relative_path": "functions/0x8f6f6.c",
-      "sha256": "f638cf504357caead2faabeffb92d3a20f83b3f1f1a9c1d85ffc52f6d76ac095",
+      "sha256": "ed5f908b2398e94bee2e22630cb348723377a32ae9f2efc79bf4989da31ed78d",
       "status": "written"
     },
     {

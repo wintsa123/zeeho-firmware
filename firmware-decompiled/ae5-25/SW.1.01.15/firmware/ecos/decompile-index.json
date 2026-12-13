@@ -61,7 +61,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 0 条指令，原工程记录 25 条入口引用。存在多条调用引用，入口字节 3a2008063a308c06 未能按当前 NDS32 语言解码，不能判成空函数"
     },
     {
       "address": "0x2d10b6c",
@@ -62501,7 +62501,7 @@
       "old_status": "failed",
       "source": "relaxed",
       "status": "failed",
-      "reason": "Low-level Error: Cannot properly adjust input varnodes；NDS32 汇编引用 AUD_Set_Loudness_Extend 和峰值频率错误提示，确认与音频响度设置有关；多种模式均无可用正文"
+      "reason": "独立重解码 79 条指令，原工程记录 1 条入口引用。NDS32 仍报 Cannot properly adjust input varnodes。AUD_Set_Loudness_Extend 按 400、800、2400 三种峰值频率选择分支，异常路径返回 -8，参数布局未恢复"
     },
     {
       "address": "0x2e4c1ea",
@@ -71170,7 +71170,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 7 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5001800001efc6f5980980"
     },
     {
       "address": "0x2ecd484",
@@ -71203,7 +71203,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 3 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5005c80001ec2df91c0189"
     },
     {
       "address": "0x2ede9cc",
@@ -71248,7 +71248,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 8 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5005c00001efc4fc5005ca"
     },
     {
       "address": "0x2eea594",
@@ -71268,7 +71268,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 232 条指令，原工程记录 0 条入口引用。入口后 20 字节处出现连续递增的 16 位数列，线性解码疑似跨入表格"
     },
     {
       "address": "0x2eeddb2",
@@ -71277,7 +71277,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 8 条指令，原工程记录 0 条入口引用。缺少可闭合控制流，代码与数据边界待核。起始字节 fc030304fd04040304fdfdfc"
     },
     {
       "address": "0x2efe5f6",
@@ -71458,7 +71458,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5005c00001fe40f8180380"
     },
     {
       "address": "0x2f48986",
@@ -71467,7 +71467,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5001c10001fff0fc5005c9"
     },
     {
       "address": "0x2f506da",
@@ -71484,7 +71484,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 1 条指令，原工程记录 0 条入口引用。缺少可闭合控制流，代码与数据边界待核。起始字节 fc5b6180ffff7501f520018c"
     },
     {
       "address": "0x2f50cc6",
@@ -71525,7 +71525,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 3 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc50048c0001ec36ff29e981"
     },
     {
       "address": "0x2f8b41a",
@@ -71534,7 +71534,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 14 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801895167f18dfd81b468"
     },
     {
       "address": "0x2f8bc54",
@@ -71543,7 +71543,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc480189719661e1fd81b468"
     },
     {
       "address": "0x2f90d30",
@@ -71595,7 +71595,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 17 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801810001fe84fc480184"
     },
     {
       "address": "0x2fa7162",
@@ -71604,7 +71604,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 19 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801810001fe84fc480182"
     },
     {
       "address": "0x2fa8e38",
@@ -71613,7 +71613,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 9 条指令，原工程记录 1 条入口引用。缺少可闭合控制流，代码与数据边界待核。起始字节 0001f4fc5e003045fc5005c0"
     },
     {
       "address": "0x2fa8f02",
@@ -71649,7 +71649,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 19 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801810001fe84fc480182"
     },
     {
       "address": "0x2fa9d00",
@@ -71680,7 +71680,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc480189f5d1f830fd81b468"
     },
     {
       "address": "0x2fb7584",

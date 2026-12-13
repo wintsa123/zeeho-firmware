@@ -11322,7 +11322,7 @@
       "mode": "Thumb",
       "qualified_name": "CfEasyConnectActivity::onStart",
       "relative_path": "functions/0x49220.c",
-      "sha256": "000a99d7e82feaac19da71b934a4cca105449f120ad2686d6449c5cc51c5b837",
+      "sha256": "03c25960b99dde9bbf00a48f3430f5de88aaa24d839d3ae84572951b3ab64247",
       "status": "written"
     },
     {
@@ -11332,7 +11332,7 @@
       "mode": "Thumb",
       "qualified_name": "CfEasyConnectActivity::onStart",
       "relative_path": "functions/0x49224.c",
-      "sha256": "f816624b7f8e56c47c0d991d1e0a75e33093125d44205f81cdc9ebd8506ebae1",
+      "sha256": "57dbc0a8c3fcffd38ad02a27fa19adc8e15acb068551c877fefa92991ae71f0e",
       "status": "written"
     },
     {
@@ -11342,7 +11342,7 @@
       "mode": "Thumb",
       "qualified_name": "CfEasyConnectActivity::onStop",
       "relative_path": "functions/0x49228.c",
-      "sha256": "c36dc35acb0a2c27e0c0c379841a8f37e28a4b72332a5ce4f93b97fac1a1956f",
+      "sha256": "35b0c973e451123803e72baac591111989545c089920962dd9d5a6502e3e5f3c",
       "status": "written"
     },
     {
@@ -14075,7 +14075,7 @@
       "mode": "Thumb",
       "qualified_name": "ecQRCodeUrlView::createQRCode",
       "relative_path": "functions/0x505bc.c",
-      "sha256": "c37df142032a31a9d8ea6f90558635934f45e87bb0e2520ed18b9e67bd656089",
+      "sha256": "55164157d8531902c0ed0ebbcb2d6a60a5efed05213f55ab2e4a8ebcbdf315b1",
       "status": "written"
     },
     {
@@ -16549,7 +16549,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateHelmet1Level",
       "relative_path": "functions/0x59d38.c",
-      "sha256": "bb97a9394487ac832b71ecd782d02c4c2a3ee4d8ac201ed1de1cbdae3600ba34",
+      "sha256": "03c6bfafdd2731bd958b36b0b1d01d93b688664cc1d7e0c8e0e92a04ef3ea3e2",
       "status": "written"
     },
     {
@@ -23229,7 +23229,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::createDialogRule",
       "relative_path": "functions/0x80512.c",
-      "sha256": "9e75ac73df79f490331653b7176b2ee6fb3609d82da15c685419e6488a15aeb0",
+      "sha256": "964c64b1b2a292d9f604ce0445a047b45d67390f8852aa7affbfdd429ebde1eb",
       "status": "written"
     },
     {
@@ -23463,7 +23463,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updatePhoneLevel",
       "relative_path": "functions/0x80864.c",
-      "sha256": "190ea097b16b6a94e55b8aa074b06cc844b3d2f327738fc0aaf6b432fa912952",
+      "sha256": "25e3873277c4ddbf0b49d7249fbe73539ba04f80239d4a5a34b9f0fc72d58e0e",
       "status": "written"
     },
     {
@@ -23473,7 +23473,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateHelmet2Level",
       "relative_path": "functions/0x80866.c",
-      "sha256": "cc3a6389367756cae75a5f0dbcd6a57cf197749a0bb4357194dfb34b1426d701",
+      "sha256": "df2f713c01a7c25b6c7668ad3d435449c9d05c0c40b78503ffe696526bfcd1c8",
       "status": "written"
     },
     {
@@ -23553,7 +23553,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateFrontDeviceNoLearn",
       "relative_path": "functions/0x80876.c",
-      "sha256": "85cebc19265e207c23e08743c3c7310e6e1b66ee2dfe075c23d581d10d4093d2",
+      "sha256": "d37bb0c71b2ee401c40df699d657022b3dbaa1d02b004400e19dffb6f594981d",
       "status": "written"
     },
     {
@@ -23563,7 +23563,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateRearDeviceNoLearn",
       "relative_path": "functions/0x80878.c",
-      "sha256": "7d1845ba9fb2ab0049c3c3b8b3b6e22ea78fe838f951112b6b08fb65d5836ec4",
+      "sha256": "e07bf4b9cb671463fdec2d58accbcde031bfb4ca056a0fc4c09d96b74e61ed54",
       "status": "written"
     },
     {
@@ -23613,7 +23613,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewFuel",
       "relative_path": "functions/0x80882.c",
-      "sha256": "6bc9b7512eed481258f3b49621312ed35199467a67a00d6b992479cd1d129f93",
+      "sha256": "fa8f0262f840a9c3fb2591fe37c8fcb8b26bd45533923b90fb61af7067ecdc38",
       "status": "written"
     },
     {
@@ -23623,7 +23623,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewRpm",
       "relative_path": "functions/0x80884.c",
-      "sha256": "1e6c6143611afac2628ef281df62b576159aab2cb78aea6c5c4c81d97615e82e",
+      "sha256": "64edd5369b4fcd4f49cd54868a779abf989646ac7e89991ef6e8609f7e8265a8",
       "status": "written"
     },
     {
@@ -23633,7 +23633,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewMotoRpm",
       "relative_path": "functions/0x80886.c",
-      "sha256": "9b73893e761b6cd2aef07bdd8e2be0a344474cbd6d48f938be025d657d04544e",
+      "sha256": "f5ed6e18c578a87b2dc11c892223c7d6212654d832eabfa4c75f41c2c6d40c89",
       "status": "written"
     },
     {
@@ -23653,7 +23653,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewWaterTemperatureLevel",
       "relative_path": "functions/0x8088a.c",
-      "sha256": "76a34ad78130e710602cb6ff069eaf74613ffc739e1182cbc81386d3a7e071ce",
+      "sha256": "6e6880eb5544afb47c4b064a6d6392deb43414075a6fd12f8c1d3858a23d9b50",
       "status": "written"
     },
     {
@@ -23673,7 +23673,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewPowerScale",
       "relative_path": "functions/0x8088e.c",
-      "sha256": "268c30ae1925223dcc13a57ecaf16c45c7943bd73da425c0d5741bbf3d02049a",
+      "sha256": "ec1d65f1cdb4e4ec9054617279c0a0ce997a64a59624127960858b6fbf7f118c",
       "status": "written"
     },
     {
@@ -23683,7 +23683,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewPowerRecovery",
       "relative_path": "functions/0x80890.c",
-      "sha256": "3a449d9efa300cfa0abe9084b05610289cfeb02d350eef474c293567f47edae5",
+      "sha256": "15d75ca51f115d5ecbe8fd3bd06a3aeac194b18b7a12644b75010c35e2e0c6b0",
       "status": "written"
     },
     {
@@ -23713,7 +23713,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewDrivingTime",
       "relative_path": "functions/0x80896.c",
-      "sha256": "ba102d2d32eca4840744e093045f44cf583d6135e24cf4095e9e52378e659b92",
+      "sha256": "fb6e2959636bdf0594ca0a8bd8f5dad727b3c9823d89c5ab6ea11d67417c7178",
       "status": "written"
     },
     {
@@ -23763,7 +23763,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewInsEleConsumption",
       "relative_path": "functions/0x808a0.c",
-      "sha256": "303bfbf8f1318f5f3c787b9f3c468e82108eacfc529478bb9e0ce222c1f7c974",
+      "sha256": "cd25573cbee5ff4b3cf551dac7f1f51202c5ec6e92187be1b63ec1c25878171e",
       "status": "written"
     },
     {
@@ -23823,7 +23823,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewDayTime",
       "relative_path": "functions/0x808ac.c",
-      "sha256": "7251a36547b14ec8a818196bb57210f3f2785b75e4eb5bab8181a1788538fb42",
+      "sha256": "146adc56e5038bbf3ca3638ebce424546fa744f28e3897a771e67759a92c0f29",
       "status": "written"
     },
     {
@@ -23953,7 +23953,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewLimitSpeed",
       "relative_path": "functions/0x808c6.c",
-      "sha256": "c3154af1abb911b1c43aabeee92f288baf67ce13a80522504389f19d3e774581",
+      "sha256": "3f80adc68f2badfb119bf30dd93632614c8291cd3b291529395f37948365230b",
       "status": "written"
     },
     {
@@ -23963,7 +23963,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewTCLevel",
       "relative_path": "functions/0x808c8.c",
-      "sha256": "54315fec24da6e1c3e3689b8742b4c1dd66e3fc980c3d48d1cfdd76c9ca51159",
+      "sha256": "ad46b8b7697bce00a8893c037f4412bfad831440a9972a9350fa17d978f82e86",
       "status": "written"
     },
     {
@@ -24584,7 +24584,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewCVTTempLevel",
       "relative_path": "functions/0x80944.c",
-      "sha256": "e33d88e010076b91036d919bda174e4f6beb42b9b62dfcc1dffb237390780ddf",
+      "sha256": "eb3ceeca0f3be5e51ed359a297644759ac509847078cfce87c705a78aa527f04",
       "status": "written"
     },
     {
@@ -24804,7 +24804,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateCallLog",
       "relative_path": "functions/0x80970.c",
-      "sha256": "a27f1ec97cfdd82ec09df080433428bcdbfe4adaf668f9cf45d0c408fc672dd8",
+      "sha256": "48b38d6a307af2a79cfa14f76c15dca0acdf4fc2da002112978c9844fb86c298",
       "status": "written"
     },
     {
@@ -24814,7 +24814,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateCallState",
       "relative_path": "functions/0x80972.c",
-      "sha256": "d86c1e7801283392336be5f841d07a919c70e1448be208fe07bc75de8e93f3a9",
+      "sha256": "46a4718783f90a331ca2c12e2276fbbb1146b3675ecfc5fe547e3e5ff6f21f34",
       "status": "written"
     },
     {
@@ -24894,7 +24894,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateChargePower",
       "relative_path": "functions/0x80988.c",
-      "sha256": "a4926f70e8e6f6779378702f78eac421483e280c3fc1c2bdc6efaaefd4e9c940",
+      "sha256": "8d3212465963b3a0a1f8cb626b7ab293db073edfc283f19cd98631c2069a2733",
       "status": "written"
     },
     {
@@ -24904,7 +24904,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateACCFollowCarDestState",
       "relative_path": "functions/0x8098a.c",
-      "sha256": "12571b9104b9f73e08e7a9b3587e8d142cb29732cf1659c29475c36a2ac09bc1",
+      "sha256": "928feccac60f4ee19ac25e74c13ef2f6c6904b63be0e503a78597a018d333d7b",
       "status": "written"
     },
     {
@@ -26450,7 +26450,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateViewGear",
       "relative_path": "functions/0x826ac.c",
-      "sha256": "1b88ec97456809ab9b9e46c4100d344f800c30fa27a63a693b7837d77d07ea08",
+      "sha256": "40471ed0c7c6ea7e2ec0b3eaa11f2f176bfb68b086d4bb3cebcdae712ba8d681",
       "status": "written"
     },
     {
@@ -26460,7 +26460,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updatePromotionAssist",
       "relative_path": "functions/0x826ae.c",
-      "sha256": "9c1fb7b6c5df399625eb3d3a7a34f2668d8a92ea14a213568c531d991951a4cc",
+      "sha256": "4fe28d3abd1a531ce99bc92f2998279f3c7869433a2217a757c074c2085f1d6e",
       "status": "written"
     },
     {
@@ -26470,7 +26470,7 @@
       "mode": "Thumb",
       "qualified_name": "BaseTheme::updateReverseAssist",
       "relative_path": "functions/0x826b0.c",
-      "sha256": "01642d1e12ba61d2e9ac77f97431a0d805a3223838fa63b12dcfbd7deee62924",
+      "sha256": "0047a0fd0db68c47c720e68305ba5d999687f4f83b18e2cbbfea69c79dc1f64f",
       "status": "written"
     },
     {

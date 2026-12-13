@@ -1,4 +1,4 @@
-// 功能：ECLoop：停止 Action。
+// 功能：当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。
 // 名称：stopAction
 // 地址：0x1859d0
 // 组件：libECSDK.so

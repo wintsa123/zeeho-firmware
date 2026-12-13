@@ -4197,7 +4197,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPhoneAppHUDRoadJunctionPicture",
       "relative_path": "functions/0x2759c.c",
-      "sha256": "494f20c3bc5cc23c359d8dca75f9e6c02fc506d3f05ac9d77459674138a25157",
+      "sha256": "f903552c3d7d66ba4f93f068ab485fb917f5e9ee1669d80e0ed0004ff067094f",
       "status": "written"
     },
     {
@@ -4207,7 +4207,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPhoneAppMusicInfo",
       "relative_path": "functions/0x2759e.c",
-      "sha256": "cf63ea80c9347c7b28520746056c9a4f9db1ecd8366d1e7f46e801eecce53ba7",
+      "sha256": "72a900ac6c670b6131a5a36093b2e6aab21f57e0891ee5bec569c2276f1d1a31",
       "status": "written"
     },
     {
@@ -4217,7 +4217,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPhoneNotification",
       "relative_path": "functions/0x275a0.c",
-      "sha256": "c28dfba3f01e766ccf819a76cfcf3738bbbe213d840fb4b9900f30302fbfb3bc",
+      "sha256": "d9cd8b17eff70dc1dd03b204609aeefd85587234b9048d5c20af99fde2daffa9",
       "status": "written"
     },
     {
@@ -4227,7 +4227,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPhoneAppHUDLaneGuidancePicture",
       "relative_path": "functions/0x275a2.c",
-      "sha256": "aed8db3a75df651c550f7f75ea2b0f97e60b1b3f419cc0c066b11637d537ca53",
+      "sha256": "1511339164a747fb369cdf39b831cc8b30d1c95eecdfb5052dbe01833a84aecf",
       "status": "written"
     },
     {
@@ -4237,7 +4237,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onParallelWorldCache",
       "relative_path": "functions/0x275a4.c",
-      "sha256": "f54d09d90ddb7f793f7f8b8cd154b0eafe1c345be0dfddd8645e6c92a93f268b",
+      "sha256": "b29c5a0f57c85ada2399218a980b566bd5b78963375e4e6d9ea166c0a67e6dc5",
       "status": "written"
     },
     {
@@ -4247,7 +4247,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onParallelWorldAudioSource",
       "relative_path": "functions/0x275a6.c",
-      "sha256": "bbdecd87e95ffeb7d4871c357987ea8050e236f081410d5400511d52b7f60a53",
+      "sha256": "e2da146d5a2c83cd406df7de085ea42baadd5e1db838b03a007293c893b35d60",
       "status": "written"
     },
     {
@@ -4257,7 +4257,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onVirtualInstStateChanged",
       "relative_path": "functions/0x275a8.c",
-      "sha256": "c9918e724910152d34ebb0e045630784bcfa0ca1664939807d2c4179a3e2b0dd",
+      "sha256": "2e01aa8d32c33bce0098886016db97a3162bef34ce5a4ad1e3b82a1159c31c98",
       "status": "written"
     },
     {
@@ -4629,7 +4629,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onForwardToPhone",
       "relative_path": "functions/0x280b4.c",
-      "sha256": "eeaf130b6ff90999ce382aa668969b089672ec9c91f6bbcd347212927b3fefa3",
+      "sha256": "0e32fdaafeb9bab99bcea2906591fce6172f3ce0a0d1b43bd658be03f6edfa8f",
       "status": "written"
     },
     {
@@ -4639,7 +4639,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onPhoneControlCarRequest",
       "relative_path": "functions/0x280b6.c",
-      "sha256": "7ec190041a790b3f38e0b04f452f3d9c946520bf0c97fa94630f4844db09b08b",
+      "sha256": "42d2178a847b4560147d25e7487dac5cb6d9a4b8d8ab5ed1d9ad645ca87778ad",
       "status": "written"
     },
     {
@@ -4649,7 +4649,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onCarHardwarePermissionStateChanged",
       "relative_path": "functions/0x280b8.c",
-      "sha256": "9a8a2d43f94d7578d0cc557d6469958be2a1363fab1c3d9ad131355ab11f0f6f",
+      "sha256": "f1dbc7ca4bd08919a5bce9b2b9d487dabb762f4263f1f894fa897f37c2a2d7fc",
       "status": "written"
     },
     {
@@ -4669,7 +4669,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECFTPUploadFileStatus",
       "relative_path": "functions/0x280bc.c",
-      "sha256": "09ffab402d6a719d5fd1031e17bcd9b9562f3c6dca5f53c48bc7f6cbc3238a47",
+      "sha256": "0c72a3eed6d284c068a04916d3441230a2a16345b81890c7431e0d43b640d70e",
       "status": "written"
     },
     {
@@ -4679,7 +4679,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECFTPDownLoadFileStatus",
       "relative_path": "functions/0x280be.c",
-      "sha256": "01db1b33fe72bc736aa86635a546e560ee6a105ca182899255ba0b9aaf153405",
+      "sha256": "9e88e6e0555426b2b265c0b46f4fdac02b2c588ffa5c66ba8e30b236da7d189e",
       "status": "written"
     },
     {
@@ -4689,7 +4689,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECQuerySoundEffectsInfo",
       "relative_path": "functions/0x280c0.c",
-      "sha256": "eb4755681db6e2f7cd5e0b4f5c4d5600990e0ec4dfa06167a4769e5dbea976f8",
+      "sha256": "34d70f06ea27b8413bbc5c7af14d7d25e479ceb2da055f2aeabfd9a6dedeba8a",
       "status": "written"
     },
     {
@@ -4699,7 +4699,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECSoundEffectsAction",
       "relative_path": "functions/0x280c2.c",
-      "sha256": "c5887518a95e78663f2833340498bd3f229b5086dfc35c5f14e741a4c2dc0368",
+      "sha256": "b97343fb8e7a0c3fe24ad52a9b9d65a862174e75b6682ac38295236e8e62f51b",
       "status": "written"
     },
     {
@@ -4709,7 +4709,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECQueryWallPaperInfo",
       "relative_path": "functions/0x280c4.c",
-      "sha256": "3596d2ad475e2bd6846662dd8bcc978ecf072eed3893b20515c2dd75df1926a4",
+      "sha256": "8b60888e6ab97789e7ee550317c562e4c073118edaff55ad081807712bb45472",
       "status": "written"
     },
     {
@@ -4719,7 +4719,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECWallPaperAction",
       "relative_path": "functions/0x280c6.c",
-      "sha256": "c1324f2f14362acacceb92ab5e544a9c7ad9388c1ac7db917e2f24380eaff2c3",
+      "sha256": "20429afee40adf712dd185564f8b27334844199f58c19b57f55dfe69b92e95a2",
       "status": "written"
     },
     {
@@ -4729,7 +4729,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECQueryThemeInfo",
       "relative_path": "functions/0x280c8.c",
-      "sha256": "ecf0a29a31206a4ef7e368807fd9ff284c9835128ff13b99a7d6ad4b7fba0cb6",
+      "sha256": "4ec1eb130145c54c1e52e2131f7728bdbea24b34060ed479721f312451c880b4",
       "status": "written"
     },
     {
@@ -4739,7 +4739,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECThemeAction",
       "relative_path": "functions/0x280ca.c",
-      "sha256": "a64f947425556268bfb10924de0f5cb6e91e65a763b6790e672e9127cd50b66f",
+      "sha256": "6595b3504c48c12353b682cf78627eb4e06606b0f21bd972f90757cf3bfc24e8",
       "status": "written"
     },
     {
@@ -4749,7 +4749,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECQuerySmallScreenWindowInfo",
       "relative_path": "functions/0x280cc.c",
-      "sha256": "d9d36d1f364a49b06f030390fe25cf9074f091b983e1ab30ce81f3d71db0f767",
+      "sha256": "67068da10d3631940ecb028af04ab440729a4d86b752d4d5b830636fd3fd3811",
       "status": "written"
     },
     {
@@ -4759,7 +4759,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECSmallScreenWindowAction",
       "relative_path": "functions/0x280ce.c",
-      "sha256": "7cdada31f7b3bdeb591031b5f8d3a09dd0376314042192c5e2c0803e8b02bad2",
+      "sha256": "bdf3ec7118fc8fcb1df14154499c0149f4d9780cae734f1f9c2d7a5843b5044d",
       "status": "written"
     },
     {
@@ -4769,7 +4769,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECQueryAiPetInfo",
       "relative_path": "functions/0x280d0.c",
-      "sha256": "8c0199c6167de6dd8d7fc3db87ffdb547346adb9bd82ea637f55d5261b61c66b",
+      "sha256": "de19f86768e10813f34664b3551336192da19f053ad2a54cbf7c13dea1652394",
       "status": "written"
     },
     {
@@ -4779,7 +4779,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECAiPetAction",
       "relative_path": "functions/0x280d2.c",
-      "sha256": "2f88578879c2ec565f1bb3c066e95bf9da0d64681c2275450db723b8caf6ff5c",
+      "sha256": "46aa555dc29a72c04919b92fe633247e6c8b6ad5778703b02a9b9d549148fac4",
       "status": "written"
     },
     {

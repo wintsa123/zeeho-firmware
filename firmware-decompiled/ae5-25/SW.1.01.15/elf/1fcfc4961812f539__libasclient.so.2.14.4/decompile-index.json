@@ -3460,7 +3460,7 @@
       "mode": "Thumb",
       "qualified_name": "ClientRecord::updateReader",
       "relative_path": "functions/0x21a54.c",
-      "sha256": "7ae1d5e186cf51aeab307a48017eae7f5ee9f33b3618ada161e32615d0efb3b1",
+      "sha256": "0d50b66a6ddcb8f0fa9a86db0fb2c2e94c8d0d707636e2e49093a454e5c686ea",
       "status": "written"
     },
     {
@@ -3677,7 +3677,7 @@
       "mode": "Thumb",
       "qualified_name": "ClientRecordRt::updateReader",
       "relative_path": "functions/0x225cc.c",
-      "sha256": "fd41ad70c9ec1b9702c308d3a1f06f13c9153c529f67feda3022efdcbb28b76d",
+      "sha256": "9d9ff4f4730cb417d2be941a6b6f6cfdc7597a42953217e66f47150df7153fde",
       "status": "written"
     },
     {
@@ -4776,7 +4776,7 @@
       "mode": "Thumb",
       "qualified_name": "ClientTrack::updateWriter",
       "relative_path": "functions/0x27970.c",
-      "sha256": "dfa6b6034d4f965f0e3f9b3bcaf9385a2d99af6ca8dda581306a4df4521df377",
+      "sha256": "d2916cf7765d33e66c561a7462ddcfad08d1aa7d86801739f947f7bd801bbc3d",
       "status": "written"
     },
     {

@@ -36945,7 +36945,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPhoneAppHUDRoadJunctionPicture",
       "relative_path": "functions/0xebe14.c",
-      "sha256": "bad753ae92d61cd7eecbf20ef1b65c63313f8acf02bbf927aa285b08ae00d287",
+      "sha256": "c91c3c7f1eea31782fba302d0e6bf007a06cc75526d8791e157724a4a993c9e5",
       "status": "written"
     },
     {
@@ -36955,7 +36955,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPhoneAppMusicInfo",
       "relative_path": "functions/0xebe18.c",
-      "sha256": "a4672dfdbae1d8a9093e187df908428da1e6fc06ea423292d0170de696c6dde4",
+      "sha256": "87a1ade2184376c935de51ac0f970fb84581338841c2dcfb6414e8e3cc5c65c3",
       "status": "written"
     },
     {
@@ -36965,7 +36965,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onMirrorVideoInfoChanged",
       "relative_path": "functions/0xebe1c.c",
-      "sha256": "32e14ad70d9038a4c2e9258913ad6e680ce04f89a694e253dfaaaf6a0f16705e",
+      "sha256": "610c9b5d2e7980ac39e038caba3c077917157e0080f8a7fb9f42b22d7b50b931",
       "status": "written"
     },
     {
@@ -36985,7 +36985,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onOTAUpdateCheckResult",
       "relative_path": "functions/0xebe24.c",
-      "sha256": "aeeb93522b2aa2142adce3bffbd015fd86d108fd35d804aac2fd34a39d1f2570",
+      "sha256": "3b6120f550287edbfcc6d59584e4d572b07b5b8358f7152582967119d093a52b",
       "status": "written"
     },
     {
@@ -36995,7 +36995,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onOTAUpdateRequestDownload",
       "relative_path": "functions/0xebe28.c",
-      "sha256": "f92fc7d2f89c3617b77fec89954e86cca3b28792c36d6e03451178bdf90c4ebb",
+      "sha256": "c12f32136811b150f2420610afb35e1304cdcbf92902b8aba7d97fbb5435f459",
       "status": "written"
     },
     {
@@ -37005,7 +37005,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onOTAUpdateProgress",
       "relative_path": "functions/0xebe2c.c",
-      "sha256": "44817fcd95adfa07ea9ee74a1ffdec93c9260ab9c29d7f690ad6ed2810ec9d3e",
+      "sha256": "5d14135ad0bf768408bf975dbf9f4dbc7685995ff18cea8b667079e82b6417d9",
       "status": "written"
     },
     {
@@ -37015,7 +37015,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onOTAUpdateCompleted",
       "relative_path": "functions/0xebe30.c",
-      "sha256": "6859126dc2a923cf00ea984dd5fa6e8ea82dfb9135d56f1a4192bfed38de592d",
+      "sha256": "48917358e998d099525d19d43b88adc72d76d812a142701f9eea688f7588d687",
       "status": "written"
     },
     {
@@ -37025,7 +37025,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onOTAUpdateError",
       "relative_path": "functions/0xebe34.c",
-      "sha256": "d93f8c5ddd42f5c50e51b1e934f783380fde0fbb33d42bd6d8a853c32a7da666",
+      "sha256": "1868545725f7b752c5221ef1212bfe3d478d1861a63a38a7ee612733643fa348",
       "status": "written"
     },
     {
@@ -37035,7 +37035,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onInputStart",
       "relative_path": "functions/0xebe38.c",
-      "sha256": "34ccb188e08fa719ce5bbac98b0879be20207dd03564628272230ac53c21db3a",
+      "sha256": "326bb6936a6e59463ba4ce3bdc1580910599cc3f9c6695942ca8eed04e3df951",
       "status": "written"
     },
     {
@@ -37055,7 +37055,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onInputSelection",
       "relative_path": "functions/0xebe40.c",
-      "sha256": "4d16f0e3c3f02ba5b2994e8b4be3602481e74ac2904cc93f2fe91064fdbee864",
+      "sha256": "fd47e7d9523616bc1c6871c4e52060aeb80ba5eea913f8f2a55f4a1ccc8865d3",
       "status": "written"
     },
     {
@@ -37065,7 +37065,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onInputText",
       "relative_path": "functions/0xebe44.c",
-      "sha256": "30a99ad6781d8667ccc604f2f5231740460f2708c392406d575a572e9fbf5ef8",
+      "sha256": "47da7f36222e0d3d2556d994037bb08c4bca3ef02bc05ba33342109f8e3e3eb8",
       "status": "written"
     },
     {
@@ -37075,7 +37075,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onVRTextReceived",
       "relative_path": "functions/0xebe48.c",
-      "sha256": "740b6cd117561fab712dd96249383686a5f9ceb660da3f8a6ee0609048ba07fa",
+      "sha256": "afa60016c29ed4b20dbcbabb2f378374e52c41d8d79a18ebc75a29122536e5e1",
       "status": "written"
     },
     {
@@ -37085,7 +37085,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPageListReceived",
       "relative_path": "functions/0xebe4c.c",
-      "sha256": "c70811a51a1f6868c40eefd70f511ab1b601cb9fb9f11397520f97ba58aa8402",
+      "sha256": "12144a82a407d423d13e51a945474ac9ec1ff9a8dbafc8e739a2e6bb9a6be4a0",
       "status": "written"
     },
     {
@@ -37095,7 +37095,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPageIconReceived",
       "relative_path": "functions/0xebe50.c",
-      "sha256": "f31ab8b8dfabd4402a1c948544ef4e8818efe3d4b37522cf622f4c34b03da276",
+      "sha256": "ec18c1db1ac3ac15ac38643ab5107e612aca2a52254c6545fe586e76f2563209",
       "status": "written"
     },
     {
@@ -37105,7 +37105,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPageInstallResult",
       "relative_path": "functions/0xebe54.c",
-      "sha256": "168840af7b786273c5040c89ed6c5f85e83710cf9debd9bf870e9a2490fac0b0",
+      "sha256": "7337395ac5a7a64ee343254a15a076e09c0d44445d7b34983bc120aeda67df7c",
       "status": "written"
     },
     {
@@ -37125,7 +37125,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onWeatherReceived",
       "relative_path": "functions/0xebe5c.c",
-      "sha256": "0b0f36b8edd2ef09b0f324ebc524751e4754eb9ad36fe4ec8cc575427e835e14",
+      "sha256": "e2227fcca7240a26f7c8ecbe6e98ab3f4e31632b909053be5af65abed248bfca",
       "status": "written"
     },
     {
@@ -37135,7 +37135,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onVRTipsReceived",
       "relative_path": "functions/0xebe60.c",
-      "sha256": "997d6cfb47ac6f99fac5e8b767fd1662ee71e8fcaa1a85e9601da70ac646f934",
+      "sha256": "6dc42dfe679700adb9d499270dc32b8494ea1c9498c44121e53be7913b2f4dcd",
       "status": "written"
     },
     {
@@ -37145,7 +37145,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPhoneControlCarRequest",
       "relative_path": "functions/0xebe64.c",
-      "sha256": "41ce2bfa309e6ac8f15b30b76af0d3d866d40d5e5ea8cefe86e1309a2886f057",
+      "sha256": "a1298e42a5bfd2f3ef289715e40ec1d703cfe12184b96e8dca10776f0c109d36",
       "status": "written"
     },
     {
@@ -37155,7 +37155,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onRequestBuildNet",
       "relative_path": "functions/0xebe68.c",
-      "sha256": "138d26c62c42c34621781bba2d82fa141be7257715c7b03499a0f546374fb063",
+      "sha256": "b85e067c42e357f9847f74c11a338d7cce5d5834dd08e1af96b80eb792640bfa",
       "status": "written"
     },
     {
@@ -37185,7 +37185,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPhoneAPInfo",
       "relative_path": "functions/0xebe74.c",
-      "sha256": "931e4dcb2321264b543df7ac46c98e0779385c2f708683387ddd11c438db3850",
+      "sha256": "483828489ad93d5d70b5fc75ceb1264edef7a90b28e54d7b9b505e6a9a64b198",
       "status": "written"
     },
     {
@@ -37195,7 +37195,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPhoneNotification",
       "relative_path": "functions/0xebe78.c",
-      "sha256": "e7e8274dbbf88154a30c2c0b05c91b503f1c5c01183b716790a8f723ec2b3f4a",
+      "sha256": "179658764d5e8fa6aeac51f2d6b72bab76bca1c680ed20bec087aa76e1812d54",
       "status": "written"
     },
     {
@@ -37205,7 +37205,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPhoneBluetoothState",
       "relative_path": "functions/0xebe7c.c",
-      "sha256": "6f9ff28eca1c7d7ec6b1ae2b0029cfd009ce168c26e829b162810a84d1193716",
+      "sha256": "9f009ad68b6f2a03e340fa91d8a3ec9b686f5d747964c76556b44bd8fe354fc0",
       "status": "written"
     },
     {
@@ -37215,7 +37215,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPhoneAppMusicInfoCover",
       "relative_path": "functions/0xebe80.c",
-      "sha256": "4586904f6a0f958ead5799db90cebf992261e239a7f12b4ae1aa8e56c8323eb7",
+      "sha256": "0dcb422edf8ac01b1c69eb8a092e600437fa9b21d2667ceed16073b7aec7e263",
       "status": "written"
     },
     {
@@ -37225,7 +37225,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPhoneAppHUDLaneGuidancePicture",
       "relative_path": "functions/0xebe84.c",
-      "sha256": "51f937492b74abbb4ac15c8403f4e0d54690102adcc6f111203fcee22c5683c0",
+      "sha256": "6f43b0a4731bfc7d7deed08814558b4478bcecaabafcc246ff539ce0dd1d3550",
       "status": "written"
     },
     {
@@ -37235,7 +37235,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onParallelWorldCache",
       "relative_path": "functions/0xebe88.c",
-      "sha256": "16964e4d95ca5b83729d027de76a9bc6ccc294b6d245313de8d819c25e91e038",
+      "sha256": "df48fc3dc4e72b2fd361a6c6f6e8b0ed86ff989d3857e94417638678484c7563",
       "status": "written"
     },
     {
@@ -37245,7 +37245,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onParallelWorldAudioSource",
       "relative_path": "functions/0xebe8c.c",
-      "sha256": "5bfa61d6dfe0a6ff97b1468b7484fe30cebf2fd83440d887c49c27e2766a01ad",
+      "sha256": "9d9737de72fa1cbb28a625c69501017ce7d4652e1bbb2c03e1198fd02acc4787",
       "status": "written"
     },
     {
@@ -37255,7 +37255,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onVirtualInstStateChanged",
       "relative_path": "functions/0xebe90.c",
-      "sha256": "eb615a86a166aa10bb579efd28307888536263eeeccb0e6af0e576e0b9bc3b21",
+      "sha256": "4d91b721caa8e45088dfc0b297166dd59c5127104cb21c9192ecb097c4d7cbdf",
       "status": "written"
     },
     {
@@ -37265,7 +37265,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onCarHardwarePermissionStateChanged",
       "relative_path": "functions/0xebe94.c",
-      "sha256": "bfdbd52937bd5a040fc9f86e51192b4f0356da659dfa8eb0a981b6c5744ff537",
+      "sha256": "cb91a81ab6ed0fc2f12162e8bc0dd7569e11b89e39ded08c34413c14874b865c",
       "status": "written"
     },
     {
@@ -37285,7 +37285,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECFTPUploadFileStatus",
       "relative_path": "functions/0xebe9c.c",
-      "sha256": "4cd7df3eb39cb00a4727aff6601dcc01661ea2b4ce978c3d0543345dc9496d85",
+      "sha256": "44c711ccd8c9fa6cf420397541e459fe580de049e0bf93bd80f8538a45e693aa",
       "status": "written"
     },
     {
@@ -37295,7 +37295,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECFTPDownLoadFileStatus",
       "relative_path": "functions/0xebea0.c",
-      "sha256": "7d2262f4b12f79d6e46d02ca24444ab0bb6cb74057ac0f336629ca9472bba59e",
+      "sha256": "b39092d2064a74df8cc99316f13bc69f930a70001c2867176b627180c389660f",
       "status": "written"
     },
     {
@@ -37305,7 +37305,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECQuerySoundEffectsInfo",
       "relative_path": "functions/0xebea4.c",
-      "sha256": "fe73f02689f1177cd7e40a339372124574d068ff6bf5d4877420b16363fd26ed",
+      "sha256": "523d42d4a40e2100e34dd059eaa029f64945e8aa008e03ed676f699b4fa9988c",
       "status": "written"
     },
     {
@@ -37315,7 +37315,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECSoundEffectsAction",
       "relative_path": "functions/0xebea8.c",
-      "sha256": "9ca092dc68a2a7a5c0c44489ad6e5f7d718a958d42e23cc55c6aeb08cb05b1a3",
+      "sha256": "d1c1abbbb4a219b09ec887680f6e4b1e8861a747aa18c1be69995d529aeb9733",
       "status": "written"
     },
     {
@@ -37325,7 +37325,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECQueryWallPaperInfo",
       "relative_path": "functions/0xebeac.c",
-      "sha256": "f51dcb3cc191f1a49f00b4ec17909962b3bf0fb3a8826ebfb43b6c67117d774d",
+      "sha256": "a52bf8359b2caba31c2763fccc54810b8b95bcdcea17ca651e3b5ab18eb99ab3",
       "status": "written"
     },
     {
@@ -37335,7 +37335,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECWallPaperAction",
       "relative_path": "functions/0xebeb0.c",
-      "sha256": "d76c44dd9c2bed88a50911aed07df76fec574e5e775516a3d4c2acc256449ec8",
+      "sha256": "e0c3e11b37bc6310e56734768ebc3301560b587efdf175a7df81fcd4c918f4a2",
       "status": "written"
     },
     {
@@ -37345,7 +37345,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECQueryThemeInfo",
       "relative_path": "functions/0xebeb4.c",
-      "sha256": "b27074222ed62aa73ca3da63bed392c6c410c1dda8091e91d7459117a7d9aefc",
+      "sha256": "06a260de5085c5de99a8557b39291494f269100cbe03c1814514f124bd05d589",
       "status": "written"
     },
     {
@@ -37355,7 +37355,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECThemeAction",
       "relative_path": "functions/0xebeb8.c",
-      "sha256": "a60177b51eaaecd988d4ca9b4fd0ee68126325918cf5b854b553da48e21d7545",
+      "sha256": "c658921dcf432ded1cb41504b11508ad4097e9f0a409ab19e2d600155d05d687",
       "status": "written"
     },
     {
@@ -37365,7 +37365,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECQuerySmallScreenWindowInfo",
       "relative_path": "functions/0xebebc.c",
-      "sha256": "3a4bf4d374f270da582a448920b066b41a5a1cb1deaa28ab46a08c4848c41ad8",
+      "sha256": "f8301d36e9914cba7037aa725412d3e5d1867c73e9b3867ceef0b409e8290484",
       "status": "written"
     },
     {
@@ -37375,7 +37375,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECSmallScreenWindowAction",
       "relative_path": "functions/0xebec0.c",
-      "sha256": "7b8a9ebe68131e85a2e26659d4876917ffd9ac708ee8590ee8797faa962671d3",
+      "sha256": "0f025f1c2960c2bf36a07b96a669176450c576c5a0a9f5cf46d383758842f53d",
       "status": "written"
     },
     {
@@ -37385,7 +37385,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECQueryAiPetInfo",
       "relative_path": "functions/0xebec4.c",
-      "sha256": "913f8ae508d0cb067ae85c12e41e4b6e48ab6670e0e57e8131fa87b453049662",
+      "sha256": "b9f9776b957a0c32e74478529825c66e85c927bd0ca61a26d9d11d00699d12bc",
       "status": "written"
     },
     {
@@ -37395,7 +37395,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onECAiPetAction",
       "relative_path": "functions/0xebec8.c",
-      "sha256": "932de4938662bbde1275adda908426d85aa0687848e5d473343028472c413020",
+      "sha256": "09c1d27bc8983aac2764ce738553e9fd940c9fe62ab81afa0c4e2e739b036103",
       "status": "written"
     },
     {
@@ -40310,7 +40310,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::PXC::sendAllCarInfo",
       "relative_path": "functions/0xfc5b0.c",
-      "sha256": "b70c0c7fc009e6457960496ec4a38506a4931f9d45499aadf904b1b559281c18",
+      "sha256": "fb188a768b3ffd357a602284ad14feaa37b0ea3b93d1ff1dc61e2da24aaaa3be",
       "status": "written"
     },
     {
@@ -43791,7 +43791,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::PXCService::onSend",
       "relative_path": "functions/0x117608.c",
-      "sha256": "29d8e6ecfc4f0beaf18af53c6cdb2db77a2ccfdf0f100b719df65f9a6e866be1",
+      "sha256": "dd1a6e6c02ebd4dfd2f30b4b5b49290a7ddd006c09af092f7884335cb06b87cd",
       "status": "written"
     },
     {
@@ -43801,7 +43801,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::PXCService::onSend",
       "relative_path": "functions/0x11760c.c",
-      "sha256": "e67766de90f9a740a22ae56d47039b22011264c9b3c4d6dd88fd727bbeadc434",
+      "sha256": "aacca0195c1c166b93d47124f9909f3d2e6cf0fc2e228baa3d957f6a49d7e788",
       "status": "written"
     },
     {
@@ -43811,7 +43811,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::PXCService::onError",
       "relative_path": "functions/0x117610.c",
-      "sha256": "7e2cf8b14c4bb184db53fe2fc01f45850cf0c51303c866a5c21dd8eba2e7fce5",
+      "sha256": "32edbe948a0c5a9b937c350dcd2547fed8f4fb11aca7f4e3290c4bdb0efcafaa",
       "status": "written"
     },
     {
@@ -45807,7 +45807,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::ECCustomProtocol::ICustomDataResponse::onReceive",
       "relative_path": "functions/0x121dc4.c",
-      "sha256": "e4a15aaab31bc2aad5811d737a211a0c0ec18eca09518a214f583b9e10b150f0",
+      "sha256": "c2b58b21f55ca2c96e168efed067160e756d4827f6bb1fba614d5727a23874d3",
       "status": "written"
     },
     {
@@ -45817,7 +45817,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::ECCustomProtocol::ICustomDataResponse::onError",
       "relative_path": "functions/0x121dc8.c",
-      "sha256": "14b699dd390414312b3967966fd5130502afaa8ebc521394401ffe5616a5a17f",
+      "sha256": "3987deb6355cd605278a88c7bb22679de789c9aa425e1cb87cd031e0b20ffee6",
       "status": "written"
     },
     {
@@ -45827,7 +45827,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::ECCustomProtocol::ICustomDataResponse::onTimeout",
       "relative_path": "functions/0x121dcc.c",
-      "sha256": "02767fbc7817ed49d40d6189f5b7cb8007eef489231d1db70115920d202a6dfc",
+      "sha256": "fa16ae4e819475ff67d6fc2e7ba50f0e1f23a8c659be019424efe32176a05ffb",
       "status": "written"
     },
     {
@@ -45837,7 +45837,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::ECCustomProtocol::ICustomDataReceiver::onReceive",
       "relative_path": "functions/0x121dd0.c",
-      "sha256": "0e4ea48e3f6a8c9bb72ab270d6dbd92e29073cde92ad181ca07f62b0f66694a5",
+      "sha256": "5389ebb1929c50cde48f22cc079bd54e6822f320328cc9d56ddabc5405380d39",
       "status": "written"
     },
     {
@@ -48808,7 +48808,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::Socket::onDisconnect",
       "relative_path": "functions/0x141524.c",
-      "sha256": "b1fb71ad98b6a2bd3d104dde61a30280f4bfaadbedc7c6de4905d16d59d5041a",
+      "sha256": "771323ba3ba3bf4dea54fb72e37b2c7c8497cd633ba284e94483858b2c6732bd",
       "status": "written"
     },
     {
@@ -59959,7 +59959,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::ECLoop::stopAction",
       "relative_path": "functions/0x1859d0.c",
-      "sha256": "33507c43cd2e89ac65a162bcdbeea1b3f3c0ecebb5c3c6b756f7e19452c9a54d",
+      "sha256": "5ef843a0162192e3e87c6ca79868844b9bd296dfa5926fdf74b0037ad634e542",
       "status": "written"
     },
     {
@@ -62251,7 +62251,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::SockUtil::setNoSigpipe",
       "relative_path": "functions/0x192b50.c",
-      "sha256": "cae25da025ed302ce4f1ad3c8c98e930f01dd76af207d9db02b0a933ea5eb04e",
+      "sha256": "0bbee89f5113c56f1f7047830c3e44401aec3528b3ffca2cfcb6087087e06a84",
       "status": "written"
     },
     {

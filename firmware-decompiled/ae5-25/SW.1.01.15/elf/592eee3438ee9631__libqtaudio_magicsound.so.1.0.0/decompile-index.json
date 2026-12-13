@@ -3162,7 +3162,7 @@
       "mode": "Thumb",
       "qualified_name": "InputPrivate::writeData",
       "relative_path": "functions/0x19c68.c",
-      "sha256": "2d372f1995c4df78dc18535b6187f08ba68bfddc81c7486bf6c0f68567177b73",
+      "sha256": "3ffba6b60bfbf03ea429c63e2536a47a898f7a1d1268a6d2f56f078daac913b6",
       "status": "written"
     },
     {
@@ -3526,7 +3526,7 @@
       "mode": "Thumb",
       "qualified_name": "QAbstractAudioOutput::setCategory",
       "relative_path": "functions/0x1a6e0.c",
-      "sha256": "7f579a0a1c830523ca057e7d9f97821ceca3487e9fb8eac5e95650b8efce2c7e",
+      "sha256": "d51dbba8b28e32244dceadbae2731457af790c11d4936f60b20e4fb5f64db7bb",
       "status": "written"
     },
     {

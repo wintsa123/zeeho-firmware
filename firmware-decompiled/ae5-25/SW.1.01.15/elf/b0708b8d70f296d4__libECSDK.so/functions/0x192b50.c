@@ -1,4 +1,4 @@
-// 功能：SockUtil：设置 NoSigpipe。
+// 功能：当前伪代码仅见 return 0xffffffff，未见其他操作，实际返回约定待核。
 // 名称：setNoSigpipe
 // 地址：0x192b50
 // 组件：libECSDK.so

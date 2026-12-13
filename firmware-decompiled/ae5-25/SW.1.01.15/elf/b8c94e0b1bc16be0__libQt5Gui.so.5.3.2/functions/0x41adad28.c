@@ -1,4 +1,4 @@
-// 功能：QPlatformIntegration：创建 PlatformOffscreenSurface。
+// 功能：当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。
 // 名称：createPlatformOffscreenSurface
 // 地址：0x41adad28
 // 组件：libQt5Gui.so.5.3.2

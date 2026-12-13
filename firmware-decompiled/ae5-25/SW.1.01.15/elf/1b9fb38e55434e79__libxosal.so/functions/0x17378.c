@@ -1,4 +1,4 @@
-// 功能：Thread：设置 Priority。
+// 功能：当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。
 // 名称：setPriority
 // 地址：0x17378
 // 组件：libxosal.so

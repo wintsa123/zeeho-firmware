@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSendHfGeneralCfmMsg、CsrPmemAlloc 的调用。
+// 功能：功能未能确认；原分析范围与已核实的 Thumb 入口 0x17ac0c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17ac0c.c。
 // 名称：FUN_0017ac04
 // 地址：0x17ac04
 // 组件：libGbtsTask.so

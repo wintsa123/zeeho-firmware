@@ -7713,7 +7713,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::ECCallback::onPageInstallResult",
       "relative_path": "functions/0x42ff8.c",
-      "sha256": "23406251b979c0b3b4ad33503d40284aa7be36aca5ddc5959ed84f3647e6561f",
+      "sha256": "f271ee72554d86104127f48994d6a6cea1160ebf723d98b88c7ca4a7ad0e4e39",
       "status": "written"
     },
     {
@@ -7733,7 +7733,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::ECCallback::onPhoneAPInfo",
       "relative_path": "functions/0x43000.c",
-      "sha256": "a5fd2380a4843fa061826c43c6707cbdb2d07d8d92583ee3b5b8aafb445c46b7",
+      "sha256": "2ee925c021576c0b089f663e845c094a0b8a0004ad97a53c99836af257417081",
       "status": "written"
     },
     {
@@ -8393,7 +8393,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onMirrorVideoInfoChanged",
       "relative_path": "functions/0x4a404.c",
-      "sha256": "3f964c924ae7c7e56bbd07c277d696df9391a495275e1231a7a9f840d961a128",
+      "sha256": "0536a014d0de77c6e707c5ab772608077c98cad23b01380b085dbfa0b26c8a5d",
       "status": "written"
     },
     {
@@ -8403,7 +8403,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPhoneBluetoothState",
       "relative_path": "functions/0x4a408.c",
-      "sha256": "66f096774e63fd34e5d92740b2514494dfc8b178535384a5a87000d8bafc5c94",
+      "sha256": "545f1c5bd79ab95b061099a9b40645f28458e429000ee3d63d9f3f302cc5aa78",
       "status": "written"
     },
     {
@@ -8413,7 +8413,7 @@
       "mode": "Thumb",
       "qualified_name": "CarbitECSDK::IECCallback::onPhoneAppMusicInfoCover",
       "relative_path": "functions/0x4a40c.c",
-      "sha256": "c5a8a5584693f56253c9197e06e1a029766f7f6f90679221c9fb994a15c3c154",
+      "sha256": "fd30df6ce4691962ccb411a8a3fc939ed1e8e73a61f8d38402349d46342e2a50",
       "status": "written"
     },
     {
@@ -8423,7 +8423,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECOTAManagerListener::onOTAUpdateRequestDownload",
       "relative_path": "functions/0x4a410.c",
-      "sha256": "060830505592a58cb2034da071b3edeb804e6a82e892c1d1014fcb03f9bc2ead",
+      "sha256": "78e7a090f772f21e7bd5c6b82ca5fe5d9a32ae980129609fbb5676fbadeb1511",
       "status": "written"
     },
     {
@@ -8443,7 +8443,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onBulkDataReceived",
       "relative_path": "functions/0x4a420.c",
-      "sha256": "f588bcd78c64a8431f2e51fc834862916253826aa35b2abb28d5ad7633ff3612",
+      "sha256": "d3432e8e34e8985fe54395f634539896dad6e86554e9d76050b2f5459b7d4d06",
       "status": "written"
     },
     {
@@ -8453,7 +8453,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onPhoneControlCarRequest",
       "relative_path": "functions/0x4a424.c",
-      "sha256": "8e82ad14f166483c83043cddd162dec635400e5bace8b3171825e554c5188846",
+      "sha256": "c5b2516b34eb9b2f5601177f3216d73ea828f793579fe9413e6b462add3fa0e8",
       "status": "written"
     },
     {
@@ -8463,7 +8463,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onCarHardwarePermissionStateChanged",
       "relative_path": "functions/0x4a428.c",
-      "sha256": "7476cc5f64b20926734ac1d52264b71f4282e647a3f40d9ba1c802ff6d69aa64",
+      "sha256": "766731c0cf2f972a7f1c0b8020e7f731fe3968741f01e1ba30020336f6938b25",
       "status": "written"
     },
     {
@@ -8483,7 +8483,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECFTPUploadFileStatus",
       "relative_path": "functions/0x4a430.c",
-      "sha256": "3945c7645cee6958703c613faa88b3bee9e4b1734b9647d616349a434157013d",
+      "sha256": "ed9a1206fef0bddf2585e039cff5bfce526ad5183a98900512eca41a21f54631",
       "status": "written"
     },
     {
@@ -8493,7 +8493,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECFTPDownLoadFileStatus",
       "relative_path": "functions/0x4a434.c",
-      "sha256": "df60fcfdf08fe556c2bf635ba9b9f45f75d6c9a12a6ac48fa63a6f8249b79e73",
+      "sha256": "a200ffcb70d2f62c1fd3b7fd9b916629f58b742baa9b1b47a2df4722134b64a9",
       "status": "written"
     },
     {
@@ -8503,7 +8503,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECQuerySoundEffectsInfo",
       "relative_path": "functions/0x4a438.c",
-      "sha256": "250ef96338998988746c51b17de1f1473bcd0d22f259ebf438d886f4feaa1619",
+      "sha256": "580534974bbbe3eb4339822eced7b3b308b2a9626d921b23368f950d38a5c99c",
       "status": "written"
     },
     {
@@ -8513,7 +8513,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECSoundEffectsAction",
       "relative_path": "functions/0x4a43c.c",
-      "sha256": "fdbd2e10fcbfe46c4747d71e8ce44605c90dc8823dd32a7309cc70c8be2998cb",
+      "sha256": "749cba41ce37f991b5b9a19684b23484cf9d038f7670e08c8241a14f2355fbec",
       "status": "written"
     },
     {
@@ -8523,7 +8523,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECQueryWallPaperInfo",
       "relative_path": "functions/0x4a440.c",
-      "sha256": "8366bbb555905f590264db88a0c0a2e49e8874c1c40a4e8a9a7aa7ce1999352a",
+      "sha256": "9ae11027f4857a98d3654c5a134a720dd5c06d8d77ec660c0a0dcbc65257b254",
       "status": "written"
     },
     {
@@ -8533,7 +8533,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECWallPaperAction",
       "relative_path": "functions/0x4a444.c",
-      "sha256": "252a62dd1b1f59f5b1d2afa69d8ea8adcfa50f50a6b5da27d6499b3d071f5625",
+      "sha256": "af04a860266a4d1ea11f350538cde8629d2965ea6f92bf245d32c1a9ba9ea805",
       "status": "written"
     },
     {
@@ -8543,7 +8543,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECQueryThemeInfo",
       "relative_path": "functions/0x4a448.c",
-      "sha256": "4786a27a58edad89fafcadf890103866a8fa6a2985d81ed87e639b0d54dd5b65",
+      "sha256": "fa0fe42870b35016d913e5996ac6236d0c03076260caa5fc4ead496ac23ee9ce",
       "status": "written"
     },
     {
@@ -8553,7 +8553,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECThemeAction",
       "relative_path": "functions/0x4a44c.c",
-      "sha256": "6f0193613bdad3ff376ee4cccdad9c54cb6b470da25e24a07e1fa74e3ce289f2",
+      "sha256": "84e87a32df06026d8051934d12c5d607f27cf645945af5af2fc092873f8f69cd",
       "status": "written"
     },
     {
@@ -8563,7 +8563,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECQuerySmallScreenWindowInfo",
       "relative_path": "functions/0x4a450.c",
-      "sha256": "ee319b76a09b4773554608d4930c1f5ebb28c136a600d5a77627e79024eb581f",
+      "sha256": "a97cbb91a8265324ce22f72b0fb23a3ca436857d5be39658fda9987e0b07ed1c",
       "status": "written"
     },
     {
@@ -8573,7 +8573,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECSmallScreenWindowAction",
       "relative_path": "functions/0x4a454.c",
-      "sha256": "5914ab7b463aeca4742a4a88933361d39e24f13f72c7cde8a483a03c43c573b1",
+      "sha256": "39770ba63b98ce489b87d029d25bf69f39c94c866ae83cb8628e9a858b06db45",
       "status": "written"
     },
     {
@@ -8583,7 +8583,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECQueryAiPetInfo",
       "relative_path": "functions/0x4a458.c",
-      "sha256": "dbea9343990774523b8fb4d3998841523af32908213187880b466618b96851b5",
+      "sha256": "a0138aba36deb3c52cd1c8973c924c4c26292c8a1774c0dbb582167d1e29f8d0",
       "status": "written"
     },
     {
@@ -8593,7 +8593,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onECAiPetAction",
       "relative_path": "functions/0x4a45c.c",
-      "sha256": "bb38c343cf413a1c3ee0c6f039d1a0915b3bfb508d971321339577e090c44c1a",
+      "sha256": "26692da410be45c1ecd3066759c4f225d5c5aa57732770c82f3bf49173c3fee3",
       "status": "written"
     },
     {
@@ -8603,7 +8603,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPhoneAppHUD",
       "relative_path": "functions/0x4a460.c",
-      "sha256": "458e4fdb4ce1d7a932d9ba48c55a85c425ad0fe5727574476a416c4b0cdcf32c",
+      "sha256": "b8543b7f70d202bfc63987ffd7a17d73a5e4141f4350f8908b623fef7e0d8df4",
       "status": "written"
     },
     {
@@ -8613,7 +8613,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPhoneAppHUDRoadJunctionPicture",
       "relative_path": "functions/0x4a464.c",
-      "sha256": "a952b293294884362623b433eebdbfe3316e7f6396e4c362cd5aa34031a1dd32",
+      "sha256": "b185c30e6599630a7db6ccc8395c3231da3465e84ba869f4770ff7dea554a0f6",
       "status": "written"
     },
     {
@@ -8623,7 +8623,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPhoneAppMusicInfo",
       "relative_path": "functions/0x4a468.c",
-      "sha256": "cdec72c37d5c04c641962842eb181f2585bd446f354d4141c400012defb0c188",
+      "sha256": "51550d64a9f330907c6b10d3c27adb5c95e131c58b0ed80b41943c43494ab1c8",
       "status": "written"
     },
     {
@@ -8643,7 +8643,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onCarCmdNotified",
       "relative_path": "functions/0x4a470.c",
-      "sha256": "e40a1b02ece7481e2968799a22df411fe1633653c5bebb292666df2a40815356",
+      "sha256": "40e598a73715f713b7d516128d73bc8ecb34123594639623612f0d9bc4942f90",
       "status": "written"
     },
     {
@@ -8653,7 +8653,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onInputStart",
       "relative_path": "functions/0x4a474.c",
-      "sha256": "68aac16135e72e336664dbf95950f97db4d31f5d06f5795b5795530631be34f9",
+      "sha256": "119ee35992a67f52ddd9b1eb78d05a280cbfd53b7cc00ca996074877d70ced48",
       "status": "written"
     },
     {
@@ -8673,7 +8673,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onInputSelection",
       "relative_path": "functions/0x4a47c.c",
-      "sha256": "e7d05909db620da9d101b1ffa166745ead3e5916c56e5951d25079318d170ee9",
+      "sha256": "74063feee623ca261e6de3e815bb5ece758bc47163435a54fee08e44d3e4f51e",
       "status": "written"
     },
     {
@@ -8683,7 +8683,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onInputText",
       "relative_path": "functions/0x4a480.c",
-      "sha256": "d3d452c1c85c893fd7b49da07e66cbd08902793cc9023fd68edba30dcc080239",
+      "sha256": "27ecd112e04269ee5b8269ffdc74fc9d65d122c5a90ca8adbb1454ba9e16aa00",
       "status": "written"
     },
     {
@@ -8693,7 +8693,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onVRTextReceived",
       "relative_path": "functions/0x4a484.c",
-      "sha256": "3ab816e362f1db110022e63de8c476a581db2b97c6d1e7d7ee9c13ef0b672c5c",
+      "sha256": "13c6beff2295080968735818ff2100853e4788e30273ff48d09c4934d3a0a7af",
       "status": "written"
     },
     {
@@ -8703,7 +8703,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPageListReceived",
       "relative_path": "functions/0x4a488.c",
-      "sha256": "b0ecb3563e6d35dcf072319f76c6c2d7298f44e81fc5aaa6552bd7e721ec3b8b",
+      "sha256": "650c8df8f60b9f710cfe660edded0cd026bd4d5201f80cbe90955708d139603a",
       "status": "written"
     },
     {
@@ -8723,7 +8723,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onWeatherReceived",
       "relative_path": "functions/0x4a490.c",
-      "sha256": "5cd92b41b651cd113c797e830b180a976233507cb70fd3862a20e79709cf957f",
+      "sha256": "30959da9294d7a08d9dd8e28eefbd0291d77da6f190e4dfdbbb1c6804d6edd10",
       "status": "written"
     },
     {
@@ -8733,7 +8733,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onVRTipsReceived",
       "relative_path": "functions/0x4a494.c",
-      "sha256": "3eb5c6138fc5d558da48723986a7460d800665ab6e68f7552fd35ae91545e2dd",
+      "sha256": "6c326d09d8b3f58b792fbc67014f80917ff57dd88207fddf3c090ee1f2097be2",
       "status": "written"
     },
     {
@@ -8743,7 +8743,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPhoneNotification",
       "relative_path": "functions/0x4a498.c",
-      "sha256": "d807cd37956a5ba95961ce1df3e47a6a6239e6af995b364c070fca6da243c706",
+      "sha256": "861a65a2e1f2d6b55b5f9f5fb7b4169d24715b76f4f01f5129030f6ac385a098",
       "status": "written"
     },
     {
@@ -8753,7 +8753,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPhoneAppHUDLaneGuidancePicture",
       "relative_path": "functions/0x4a49c.c",
-      "sha256": "e021714301e657ca7f150af88664587b0f60f6b9eed047f50d56d33cb343af9b",
+      "sha256": "a0986ab27161fdc5fb6e41bfa5d13dcfbbf8191b1da4d1d6e96ccf60ba8eb063",
       "status": "written"
     },
     {
@@ -8763,7 +8763,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onParallelWorldCache",
       "relative_path": "functions/0x4a4a0.c",
-      "sha256": "ac5ed4b893b0c78668c9eab897fee252360f268eda2119eea0489b313dddc96a",
+      "sha256": "88f1b4c3b8c7b8c3815c9462eba4aba64ffd8e115726a8b7350e0f561b7a6caa",
       "status": "written"
     },
     {
@@ -8773,7 +8773,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onParallelWorldAudioSource",
       "relative_path": "functions/0x4a4a4.c",
-      "sha256": "0dafd4669b61d9bc836b7a17609b7a8f4196c26170749a4403d28fe2b94b52e2",
+      "sha256": "b2f5105bec528006356bcabd294eb4de835cae82ca44e085ab4dd2b19986b368",
       "status": "written"
     },
     {
@@ -8783,7 +8783,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onVirtualInstStateChanged",
       "relative_path": "functions/0x4a4a8.c",
-      "sha256": "45cb78bdeb1cd7d4a4701adf9dc54207927ff2c2ea74e7e670079fa88bc06a0f",
+      "sha256": "0da5af76cb3a34c8c534d1d594f2f06eae153c4737a4081a3e392080f73fb201",
       "status": "written"
     },
     {
@@ -9166,7 +9166,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECAPPManagerListener::onPhoneAppInfo",
       "relative_path": "functions/0x4bf58.c",
-      "sha256": "80d3b4df317c43ba2d8d8694a7e81beb3d6c631db95110a9dbc11f87035369b4",
+      "sha256": "cb0ca2d77870be8dce8bc2f6db2745b1ce4b9dbf8da743355ee97af29db009d7",
       "status": "written"
     },
     {
@@ -13914,7 +13914,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onQueryTime",
       "relative_path": "functions/0x65b14.c",
-      "sha256": "da60a83a8e006da6525793f0451e5dccf46b2777d635a0109f0be193d99d5f56",
+      "sha256": "70c1366d1500faff436b63ce28ed84aeed5587d570cc322755fae4e706907932",
       "status": "written"
     },
     {
@@ -13924,7 +13924,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onQueryGPS",
       "relative_path": "functions/0x65b18.c",
-      "sha256": "69388b30ab73813777b73ed3637c35733027372825b7f5d34c6b9e211b520346",
+      "sha256": "4853483b6ed3487df845df1136c3f2d27819cc258289c0987b58ff4af6b3b9ae",
       "status": "written"
     },
     {
@@ -13934,7 +13934,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onForwardToPhone",
       "relative_path": "functions/0x65b1c.c",
-      "sha256": "0c09ceef4a24dd1e111d61ca82c89b4626a1e4858a492837bc15a4d2272fd754",
+      "sha256": "211aa7d44e583112be2cd456705a98ad0b33d64bd0fb945c1df5827af08aa17a",
       "status": "written"
     },
     {
@@ -13944,7 +13944,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::IECToolKitListener::onGenerateQRCodeUrl",
       "relative_path": "functions/0x65b20.c",
-      "sha256": "3f320015f7065b2bcfd355cdefa1c4a98042c3e6dfcf2f42ba8f0bfed5a46576",
+      "sha256": "60af96601bbd80f14ddded1f21ab5c00ea2aee1ee7daa8aa21e2b718d08e793f",
       "status": "written"
     },
     {
@@ -14779,7 +14779,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::ECCustomProtocol::ICustomDataReceiver::onReceive",
       "relative_path": "functions/0x6ad38.c",
-      "sha256": "dbf126cbf947b2d483f297d1a24c474729fd298b484a3d1f7acb69a4875e40b4",
+      "sha256": "bb272533b93e4e5e9be984a2bf3401a5029badda2c4b0268e9f5822f366a4f84",
       "status": "written"
     },
     {
@@ -14869,7 +14869,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::ECCustomProtocol::ICustomDataResponse::onReceive",
       "relative_path": "functions/0x6b008.c",
-      "sha256": "b3cfff0b761b259b5bbca499ca78cd57bd2e6926cee3d9f5d7c157f84e69d54c",
+      "sha256": "23491fb305b9400fbe0c0ce88e766e96925a0e6c3112777f6ee3a9d525d01cea",
       "status": "written"
     },
     {
@@ -14879,7 +14879,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::ECCustomProtocol::ICustomDataResponse::onError",
       "relative_path": "functions/0x6b00c.c",
-      "sha256": "5686a50b13167939e4998785c8404bb4a5be83cf05df7a1c68b41a6339efe244",
+      "sha256": "2f5f17141ade80d3dc480786404761d26c6ab891e205b4e811c293a3e249412a",
       "status": "written"
     },
     {
@@ -14889,7 +14889,7 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::ECCustomProtocol::ICustomDataResponse::onTimeout",
       "relative_path": "functions/0x6b010.c",
-      "sha256": "cc2c760c67c974f9f26d25cf5f9899ceb24ff901f43daf26e9611b8d2f0d6e3d",
+      "sha256": "83877f50ca5b0fa2a0cd9aff2a382a35d16b1858aacbe4b0ec9d48811b06c8e4",
       "status": "written"
     },
     {

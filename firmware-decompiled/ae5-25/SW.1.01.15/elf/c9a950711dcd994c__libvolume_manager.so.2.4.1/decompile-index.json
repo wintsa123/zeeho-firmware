@@ -954,7 +954,7 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManagerCallbackWapper::onEvent",
       "relative_path": "functions/0x13694.c",
-      "sha256": "f5353a05704a2660d0f3a96b9f9692284e43d703b73187f8df0ae24c9dbec9ed",
+      "sha256": "274cdf2466374bdb95fb37b42322772dd058583ed2498da4fbd46280bababf6d",
       "status": "written"
     },
     {
@@ -1126,7 +1126,7 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManagerCallbackWapper::onEvent",
       "relative_path": "functions/0x13a66.c",
-      "sha256": "d033f2b8bda7fb234bb3d96674f1cfb82f433c687049f454b3a0a7f3b3c954f1",
+      "sha256": "f1fb8ed4e3d55a7004725cf87475e82a51ee29c3929ba16c05ac16a2c4d5c421",
       "status": "written"
     },
     {

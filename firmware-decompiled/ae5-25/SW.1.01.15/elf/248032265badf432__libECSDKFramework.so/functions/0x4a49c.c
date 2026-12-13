@@ -1,4 +1,4 @@
-// 功能：IECAPPManagerListener：处理 PhoneAppHUDLaneGuidancePicture 事件。
+// 功能：当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。
 // 名称：onPhoneAppHUDLaneGuidancePicture
 // 地址：0x4a49c
 // 组件：libECSDKFramework.so

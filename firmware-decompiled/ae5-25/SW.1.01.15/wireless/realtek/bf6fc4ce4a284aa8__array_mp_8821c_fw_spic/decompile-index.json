@@ -159,7 +159,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。可见栈帧与返回地址保存序言，尚无可靠的后续调用路径。起始字节 fd630562801853058018b105"
     },
     {
       "address": "0x80031744",
@@ -422,7 +422,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 4 条指令，原工程记录 0 条入口引用。可见设置栈指针，后续启动跳转未解析。起始字节 30f0216c18f0004cbc651ff7"
     },
     {
       "address": "0x801000c0",

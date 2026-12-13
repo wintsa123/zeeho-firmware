@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkDestroy、CsrPmemFree 的调用。
+// 功能：功能未能确认；原分析范围与已核实的 Thumb 入口 0x1fab78 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x1fab78.c。
 // 名称：FUN_001fab74
 // 地址：0x1fab74
 // 组件：libGbtsTask.so

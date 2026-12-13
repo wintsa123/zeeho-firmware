@@ -1438,7 +1438,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立 Thumb 重试仍在 0xc040e134 停止。Capstone 将该处解为 CSDB，后续可见系统调用表分派，保留未恢复状态"
     },
     {
       "address": "0xc040e150",
@@ -13607,7 +13607,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc0430b1c.c",
-      "sha256": "52afa4b82dc0c83c369e8fabfe3aebc0d773b828548ccebde025de0b22ea04ef",
+      "sha256": "38a4e3012ce4a411c32d5ded5ef6f0490f1dc529dde623ae6cf9d02e1a274768",
       "status": "written"
     },
     {
@@ -13616,7 +13616,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc0430b20.c",
-      "sha256": "25f341862a092be3366621abd6bd80045d5550b7fb2a0e00ab1d44e2c68a6922",
+      "sha256": "7e54b7249c138d51a9466ee63a0d79a6c3715d6b0f78e7347cace5fe6000a347",
       "status": "written"
     },
     {
@@ -83320,7 +83320,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立 Thumb 重试仍在 0xc052bb58 停止。Capstone 将该处解为 CSDB，后续可见保存寄存器及按长度分支，保留未恢复状态"
     },
     {
       "address": "0xc052bfa0",
@@ -83339,7 +83339,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立 Thumb 重试仍在 0xc052c030 停止。Capstone 将该处解为 CSDB，后续可见保存寄存器及按长度分支，保留未恢复状态"
     },
     {
       "address": "0xc052c464",
@@ -92801,7 +92801,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc054b930.c",
-      "sha256": "72222026def67067ec1097b0e68f6d3a83c6265ed4ef5fe37e5b0d9e0207d17c",
+      "sha256": "79201bcf8df53d925af3d9910535ea310d7b1f18a6fa650bcb2e6056346a4511",
       "status": "written"
     },
     {
@@ -93029,7 +93029,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc054be0c.c",
-      "sha256": "0d57faf0c63b127bce9e095bd4f05ed82c092d0e1e99d85338497d3fc0e0e24e",
+      "sha256": "c2fbaaa1d6f73ba6ba9b9b2becf57faf9773a8640116b67d7109a564640e4ca8",
       "status": "written"
     },
     {
@@ -93038,7 +93038,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc054be10.c",
-      "sha256": "a5e385eba41948eca060924a1041ad6720c510de19e197634e30e7ebdb7ca4ab",
+      "sha256": "3381de07a255264cd606781334c790c09d3f8df8ccf5a00675215535317d1e92",
       "status": "written"
     },
     {
@@ -101225,7 +101225,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc0567f00.c",
-      "sha256": "d5a1a9f369046806a7ef220f19b43509fdf14671a2e49936ece95dc85d6aad76",
+      "sha256": "626c510f1968d018b9e2c546f72c05046f9a2859ba873d940b650ab2215e81bb",
       "status": "written"
     },
     {
@@ -101252,7 +101252,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc0567f0c.c",
-      "sha256": "dd77fa51da0395ab878efd10d633a4462ed14d5da6440e05adf05a3f11bd4c20",
+      "sha256": "efdd17074a2f1d984514c81941a83011f06f71e76e72798e4ed259bf4cf8e74e",
       "status": "written"
     },
     {
@@ -110317,7 +110317,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc0588ba8.c",
-      "sha256": "90bb7d7645921a6667868c1e0456fac3d509c7ea122fc0b30e830045c0c7c0ab",
+      "sha256": "0d40be330f2a7bc90452bcd7214b0d3c3641e91a01c66292bdad2e138fb30a82",
       "status": "written"
     },
     {
@@ -127100,7 +127100,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc05cb9a4.c",
-      "sha256": "cb32fd5250c5439ba45b4333ed953f621e0162124cb1ad289a588972ad628940",
+      "sha256": "3d0a2fa3938fffcbacef500ab8b7419d603d018cf5b9313a2c6a5f1c52affc96",
       "status": "written"
     },
     {
@@ -127157,7 +127157,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc05cbfc8.c",
-      "sha256": "7f3c8f79e787d5b270ce4cfad51f0693f792d7647830aed0239ff93e4778aeee",
+      "sha256": "d294fdd76d643dc9519fed6b602e52b487d099a5abafc269df1cc91bbee46782",
       "status": "written"
     },
     {
@@ -180953,7 +180953,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "位于 _etext 与 _sinittext 之间，起始字为 -22、2、0xc0755e18，疑为结构化数据。原始字节 eaffffff02000000185e75c0"
     },
     {
       "address": "0xc07559e8",
@@ -180975,7 +180975,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "该处为 database 和 dump_trigger 两段字符串。强制 Thumb 解码虽有输出，按数据候选处理。原始字节 646174616261736500000000"
     },
     {
       "address": "0xc076e224",
@@ -189277,7 +189277,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xc07f3644.c",
-      "sha256": "b3640fc0c3f5dfac583c84524c466dee7e20d87247d1ab6c365142ae7e643f67",
+      "sha256": "526c78245002dda10e51b3ae2c15749d70c4e7ad2dfc3c78fe8bd0bfae23005b",
       "status": "written"
     },
     {
@@ -189321,7 +189321,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "位于初始化代码段之后，连续 16 字节记录含地址、0x124、奇数指针与零值，疑为数据表。原始字节 3c9476c024010000897f58c0"
     },
     {
       "address": "0xc08321e4",

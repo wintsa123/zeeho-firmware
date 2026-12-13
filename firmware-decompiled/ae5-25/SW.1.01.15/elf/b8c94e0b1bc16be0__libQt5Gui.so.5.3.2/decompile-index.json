@@ -32183,7 +32183,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformInputContext::setFocusObject",
       "relative_path": "functions/0x41adac8e.c",
-      "sha256": "d36611afb6a2c72763a128fc766333576a82215458f45c99cd12c9c26c7ab423",
+      "sha256": "c7bfaf7a54d8834ff05ec608ebcb068dd4469799baf5c5e9fdd0a420c7bb8bc6",
       "status": "written"
     },
     {
@@ -32242,7 +32242,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformIntegration::createImagePaintEngine",
       "relative_path": "functions/0x41adacf2.c",
-      "sha256": "4c31a3161d2c99aabb7a7b88c49bcfa3a5f26d7e968fc42f2f5919b2dd993a6c",
+      "sha256": "92258a35b741561f2ae0b5bbf1f740550d8532ee78aebb6ee9e3bcd0a7ec8fbd",
       "status": "written"
     },
     {
@@ -32304,7 +32304,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformIntegration::createPlatformOffscreenSurface",
       "relative_path": "functions/0x41adad28.c",
-      "sha256": "4610db09497c03abdf1f65fb93ecc64a233724e1184963d99140cdd7b5699dea",
+      "sha256": "2e4d4df4c5bd9ea658aec907a9b65cda96ac7b1b1f35f772530b89784af6ef67",
       "status": "written"
     },
     {
@@ -32990,7 +32990,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformTheme::createPlatformDialogHelper",
       "relative_path": "functions/0x41adbb60.c",
-      "sha256": "ac090d31b101256d7df43793e37d49e18af6917b2405d5dbe10b7e13612605f9",
+      "sha256": "1e5d302368f32bdad30bc595dc1092c59a5d1f651298426bed5aeff190fa749d",
       "status": "written"
     },
     {
@@ -33010,7 +33010,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformTheme::createPlatformMenuItem",
       "relative_path": "functions/0x41adbb68.c",
-      "sha256": "f488215c037e704b0733deb157c7a3073b0332d83648aa96afb92e8ec3f8a28c",
+      "sha256": "cc29369f5bb38c1cf98aedb46237da996b566d630a097bc0744e66f4a713559d",
       "status": "written"
     },
     {
@@ -33020,7 +33020,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformTheme::createPlatformMenu",
       "relative_path": "functions/0x41adbb6c.c",
-      "sha256": "baef57c3cff3850fe8dbfc42a2f24a35955dc1a25fc92a4b4e3af964bf9358e6",
+      "sha256": "0249e947ba264421ac565d352a3be6cca3c6308da52bc6c84ff1a9d0104405d0",
       "status": "written"
     },
     {
@@ -33030,7 +33030,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformTheme::createPlatformMenuBar",
       "relative_path": "functions/0x41adbb70.c",
-      "sha256": "01211904b0c5961052628e5e39677d6cd2212ce75a525afa1a325a4a7a22329d",
+      "sha256": "6b81e782992d45597186cf15ddd8bef5ef2401fc151fcab0021d5a848da67ae1",
       "status": "written"
     },
     {
@@ -33597,7 +33597,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformWindow::setWindowFilePath",
       "relative_path": "functions/0x41adcb14.c",
-      "sha256": "6924a0c4f87c70ac250100d6e698cb5a16c211b8af61f3b913ff2fd26c39e2fb",
+      "sha256": "095eac9d6d3ae0243f900e48e7822f2f1b1ea3b7019dcc3e7d9e272e6d784cd4",
       "status": "written"
     },
     {
@@ -33617,7 +33617,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformWindow::setWindowModified",
       "relative_path": "functions/0x41adcb1c.c",
-      "sha256": "64a7ecf14db252c7e5a9e50e556289762ecf6a1505cb2fa7a9204343c00f7749",
+      "sha256": "29381097fc4e998b145d5d3a5b22a0c5dd906fc33548f59f7111f721f39cc2ed",
       "status": "written"
     },
     {
@@ -33627,7 +33627,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformWindow::startSystemResize",
       "relative_path": "functions/0x41adcb20.c",
-      "sha256": "4f6da69159f773e950db93cc833ac821c6a0c7cae61f7c33aa4612a05b6e119d",
+      "sha256": "225d1b2b5d39af1760731d033b808ceac45a72bae44baf948758e67331939731",
       "status": "written"
     },
     {
@@ -33637,7 +33637,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformWindow::setAlertState",
       "relative_path": "functions/0x41adcb24.c",
-      "sha256": "7c0285b1eab38fe46abc762e1130f6e7f453a2d1edf8edeed8421aa95c1ef272",
+      "sha256": "65dcfe0f9e7ee131c14dbb5730749d57721afeb6417980c005d3c506ccceacf2",
       "status": "written"
     },
     {
@@ -34200,7 +34200,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformNativeInterface::setWindowProperty",
       "relative_path": "functions/0x41adda90.c",
-      "sha256": "400759b6a1be8c032afeaa1c42c81ed23663828ee2e59630037728890850858c",
+      "sha256": "6c2f1e9f1a10c183bf172ecafb9adb46d3489b4173c9fc0e7c2d4321965e6b80",
       "status": "written"
     },
     {
@@ -45360,7 +45360,7 @@
       "mode": "Thumb",
       "qualified_name": "QPlatformSessionManager::setManagerProperty",
       "relative_path": "functions/0x41af0492.c",
-      "sha256": "519cc13f8a496258237daf5281b8ec97bbc2b18ee024aadad3454f4ff16e22d0",
+      "sha256": "e55d7a2ad52785fda590546fc3dff3dac98282806a9574a703de953ac975e2b1",
       "status": "written"
     },
     {
@@ -77186,7 +77186,7 @@
       "mode": "Thumb",
       "qualified_name": "QFont::setRawName",
       "relative_path": "functions/0x41b534b0.c",
-      "sha256": "88d06a27bc69532d215104d47022528f3c58d297c9757474d18c761184d0f3e8",
+      "sha256": "0700c7f8cacf905865edbbbceb38f25797ff22750aeeabb4eeb94dfa174c3600",
       "status": "written"
     },
     {
@@ -84732,7 +84732,7 @@
       "mode": "Thumb",
       "qualified_name": "QPaintDevice::initPainter",
       "relative_path": "functions/0x41b79ae0.c",
-      "sha256": "4a7269afce56ba68006827c0e8006ecfd794c58ae2ba69fd151d3f0382cb8d35",
+      "sha256": "550852fd905e69e21ae571273f29615482727a59b8a5eb32e757bb467cd8e5ef",
       "status": "written"
     },
     {
@@ -85228,7 +85228,7 @@
       "mode": "Thumb",
       "qualified_name": "QPaintEngineEx::updateState",
       "relative_path": "functions/0x41b7ac40.c",
-      "sha256": "7ad507dcd55aaa7eda34427e5c6ab786864a1f3cb48418051c57e01f5bef7709",
+      "sha256": "341adee6dc856e6431192a29ccd5b3efa376cefd3d62b1b4acec6a2ba161f6b0",
       "status": "written"
     },
     {

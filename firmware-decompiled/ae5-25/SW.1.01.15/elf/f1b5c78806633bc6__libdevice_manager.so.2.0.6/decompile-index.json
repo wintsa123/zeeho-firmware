@@ -1262,7 +1262,7 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerCallbackWapper::onEvent",
       "relative_path": "functions/0x14efe.c",
-      "sha256": "c00d9b130b28951156fae0e10500b86f634242d95d1b5b3d2c285d7796bcca82",
+      "sha256": "c0bb1e0c62a0c9376890b1f6a080ae1850dfbc3d40d74684c85943216352bdbd",
       "status": "written"
     },
     {
@@ -1443,7 +1443,7 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerCallbackWapper::onEvent",
       "relative_path": "functions/0x15122.c",
-      "sha256": "f39c90a427fc8322dcbbfad139342262a22bb186ebe419bdfccd055776db4299",
+      "sha256": "3b7d31f3fd20a6934fe8e0bf24a32ee7a677444c9deaeeceac666f5e72debfa7",
       "status": "written"
     },
     {

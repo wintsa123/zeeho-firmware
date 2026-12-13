@@ -6843,7 +6843,7 @@
       "mode": "Thumb",
       "qualified_name": "QXmlDefaultHandler::setDocumentLocator",
       "relative_path": "functions/0x22610.c",
-      "sha256": "8c7f67bff2a3aa8f09793f9b41fa0e997046db2b746582e49f8dcb3238a74e88",
+      "sha256": "b2b0ceda7f974004c8d066534d94989607658584e2d1e15a90907bd5c151614a",
       "status": "written"
     },
     {
@@ -6853,7 +6853,7 @@
       "mode": "Thumb",
       "qualified_name": "QXmlDefaultHandler::startDocument",
       "relative_path": "functions/0x22612.c",
-      "sha256": "1149861f0ed293993f3c6b9f5f7af7bd7d43a2e68d478c5f4fa150bca71565fc",
+      "sha256": "941cbd3cad1ee0b9b70f8d2ec2e8982899d310d52af164602228504c03865ce1",
       "status": "written"
     },
     {
@@ -6945,7 +6945,7 @@
       "mode": "Thumb",
       "qualified_name": "QXmlSimpleReader::setProperty",
       "relative_path": "functions/0x2265e.c",
-      "sha256": "b7442473ef65edcf2d6805b52d5633b9ba681bf874fa7911f976d9f2008d7e22",
+      "sha256": "374b4e552064b31b31ff96d558be36ed828787500aeaf45504bb408a01cf8720",
       "status": "written"
     },
     {
@@ -7316,7 +7316,7 @@
       "mode": "Thumb",
       "qualified_name": "QXmlDefaultHandler::startDTD",
       "relative_path": "functions/0x22836.c",
-      "sha256": "72c7fc33976b3d4a5cc1c8a7196b15d641c26ab8eb4dd086116fc67c432bb24a",
+      "sha256": "a042748401114cef9081d957721ba5c72d10860db85e4a72026ad002c057da91",
       "status": "written"
     },
     {
@@ -7336,7 +7336,7 @@
       "mode": "Thumb",
       "qualified_name": "QXmlDefaultHandler::startEntity",
       "relative_path": "functions/0x2283e.c",
-      "sha256": "c875ab0bfc64eb2f5c58a64f9a97de574a7247e8768e2c56d7de66d3dc4fdf45",
+      "sha256": "5edaefe64486683e588409075718e5dff4ad52bceeb417f46b8390904a44f736",
       "status": "written"
     },
     {
@@ -7356,7 +7356,7 @@
       "mode": "Thumb",
       "qualified_name": "QXmlDefaultHandler::startCDATA",
       "relative_path": "functions/0x22846.c",
-      "sha256": "601a63fcf82e1de8e69f6acc587897541cfc30598fa359357d1f106e997325c8",
+      "sha256": "9f305fd0e762aae92fb8249f9ff94352ce1a649c3ae1a27d2c09dace83612f16",
       "status": "written"
     },
     {

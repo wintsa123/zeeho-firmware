@@ -2151,7 +2151,7 @@
       "mode": "Thumb",
       "qualified_name": "AudioDriver::setInBarPtr",
       "relative_path": "functions/0x18e84.c",
-      "sha256": "2eeae00d82970c93002722fa6b4b2abb92c14a62f1ed93f491606aa75ade7ee1",
+      "sha256": "51cfb1ab48d3bc80257edba70240729d60b9790102f67561810cd4928644ff5a",
       "status": "written"
     },
     {
@@ -2397,7 +2397,7 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1953c.c",
-      "sha256": "a0f61aa85f8e1e40ff925094485f0b586132306e418280dacde6a8d019ff95b0",
+      "sha256": "446c0532dbf8edcb9ebc3b015c1654096433acb5a0ac2703856a95603640abcd",
       "status": "written"
     },
     {

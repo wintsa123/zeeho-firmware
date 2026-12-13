@@ -1,4 +1,4 @@
-// 功能：DeviceListModel：设置 数据。
+// 功能：当前伪代码仅见 return 1，未见其他操作，实际返回约定待核。
 // 名称：setData
 // 地址：0x163180
 // 组件：libdashclustoractivity.so

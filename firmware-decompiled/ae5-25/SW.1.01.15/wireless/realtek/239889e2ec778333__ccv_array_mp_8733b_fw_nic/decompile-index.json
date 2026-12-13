@@ -22,7 +22,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 4 条指令，原工程记录 1 条入口引用。可见设置栈指针，后续启动跳转未解析。起始字节 30f0216c15f0004c0bf0004c"
     },
     {
       "address": "0x800400c8",
@@ -4762,7 +4762,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 8 条指令，原工程记录 0 条入口引用。可见栈帧与返回地址保存序言，尚无可靠的后续调用路径。起始字节 fd63056230f0206a60f1589a"
     },
     {
       "address": "0x8005706c",
@@ -5234,7 +5234,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 11 条指令，原工程记录 0 条入口引用。可见栈帧与返回地址保存序言，尚无可靠的后续调用路径。起始字节 fb63096208d107d030f0206a"
     },
     {
       "address": "0x80059994",
@@ -5252,7 +5252,7 @@
       "old_status": "truncated",
       "truncated": true,
       "status": "failed",
-      "reason": "未得到可用正文，仅有停止占位或空体"
+      "reason": "独立重解码 7 条指令，原工程记录 0 条入口引用。可见栈帧与返回地址保存序言，尚无可靠的后续调用路径。起始字节 fd63056230f0206a00f2549a"
     },
     {
       "address": "0x80059a60",

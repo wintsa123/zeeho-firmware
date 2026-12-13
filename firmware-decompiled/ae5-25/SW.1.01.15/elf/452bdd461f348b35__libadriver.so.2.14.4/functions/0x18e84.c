@@ -1,4 +1,4 @@
-// 功能：AudioDriver：设置 InBarPtr。
+// 功能：当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。
 // 名称：setInBarPtr
 // 地址：0x18e84
 // 组件：libadriver.so.2.14.4
