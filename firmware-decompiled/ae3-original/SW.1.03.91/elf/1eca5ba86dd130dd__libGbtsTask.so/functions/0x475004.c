@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgAudioAcceptConnectInd 消息。
 // rea decompile_all
 // name: CsrBtHfgAudioAcceptConnectIndSer
 // address: 0x475004

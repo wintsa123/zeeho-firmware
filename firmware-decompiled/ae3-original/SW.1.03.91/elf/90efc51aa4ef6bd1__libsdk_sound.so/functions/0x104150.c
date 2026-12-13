@@ -1,3 +1,4 @@
+// 功能：调用 alsa_audio_cap 并返回其结果。
 // rea decompile_all
 // name: AudioCapThread::alsa_audio_cap
 // address: 0x104150

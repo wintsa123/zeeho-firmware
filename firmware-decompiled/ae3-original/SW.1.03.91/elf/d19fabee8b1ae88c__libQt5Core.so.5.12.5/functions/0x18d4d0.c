@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qUncompress。
 // rea decompile_all
 // name: qUncompress
 // address: 0x18d4d0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPane::contentItemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPane::contentItemChange
 // address: 0x131e50

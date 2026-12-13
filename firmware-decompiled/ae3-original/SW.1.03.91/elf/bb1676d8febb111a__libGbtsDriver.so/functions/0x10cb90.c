@@ -1,3 +1,4 @@
+// 功能：将调用转交给 patch_config_read，不传入参数。
 // rea decompile_all
 // name: patch_config_read
 // address: 0x10cb90

@@ -1,3 +1,4 @@
+// 功能：析构 List 对象。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::~List
 // address: 0x1081f0

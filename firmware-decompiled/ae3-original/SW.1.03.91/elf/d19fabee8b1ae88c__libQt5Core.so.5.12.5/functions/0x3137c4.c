@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonObject::size、QJsonObject::keyAt 的调用。
 // rea decompile_all
 // name: qHash
 // address: 0x3137c4

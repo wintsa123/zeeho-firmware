@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemDestroyed。
 // rea decompile_all
 // name: QQuickMenuPrivate::itemDestroyed
 // address: 0x1adf0c

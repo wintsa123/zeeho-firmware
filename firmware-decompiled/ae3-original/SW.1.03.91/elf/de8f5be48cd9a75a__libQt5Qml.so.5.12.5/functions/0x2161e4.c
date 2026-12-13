@@ -1,3 +1,4 @@
+// 功能：ExecutionContext：创建 MutableBinding。
 // rea decompile_all
 // name: QV4::ExecutionContext::createMutableBinding
 // address: 0x2161e4

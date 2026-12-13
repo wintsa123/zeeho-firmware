@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0035e8c0。
 // rea decompile_all
 // name: CRYPTO_get_dynlock_create_callback
 // address: 0x21d838

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 codecForLocale，不传入参数。
 // rea decompile_all
 // name: QTextCodec::codecForLocale
 // address: 0x185ff0

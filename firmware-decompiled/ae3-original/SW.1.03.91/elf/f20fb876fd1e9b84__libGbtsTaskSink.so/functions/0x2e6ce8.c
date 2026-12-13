@@ -1,3 +1,4 @@
+// 功能：读取 AvServerCapString。
 // rea decompile_all
 // name: getAvServerCapString
 // address: 0x2e6ce8

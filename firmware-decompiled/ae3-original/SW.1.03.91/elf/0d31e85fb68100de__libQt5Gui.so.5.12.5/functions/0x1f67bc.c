@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：判断是否为 TouchDeviceRegistered。
 // rea decompile_all
 // name: QWindowSystemInterface::isTouchDeviceRegistered
 // address: 0x1f67bc

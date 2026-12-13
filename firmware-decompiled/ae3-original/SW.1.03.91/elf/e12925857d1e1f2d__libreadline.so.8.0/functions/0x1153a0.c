@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_vi_domove，不传入参数。
 // rea decompile_all
 // name: rl_vi_domove
 // address: 0x1153a0

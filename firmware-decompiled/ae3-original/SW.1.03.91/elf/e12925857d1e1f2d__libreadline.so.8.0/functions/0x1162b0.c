@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_add_funmap_entry，不传入参数。
 // rea decompile_all
 // name: rl_add_funmap_entry
 // address: 0x1162b0

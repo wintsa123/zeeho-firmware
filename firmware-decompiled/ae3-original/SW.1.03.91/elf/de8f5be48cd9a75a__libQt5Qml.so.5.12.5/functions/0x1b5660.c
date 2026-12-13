@@ -1,3 +1,4 @@
+// 功能：SourceCodeData：读取 All。
 // rea decompile_all
 // name: QQmlDataBlob::SourceCodeData::readAll
 // address: 0x1b5660

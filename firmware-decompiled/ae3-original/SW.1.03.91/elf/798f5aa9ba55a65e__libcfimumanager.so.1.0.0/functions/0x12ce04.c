@@ -1,3 +1,4 @@
+// 功能：析构 IMUManagerService 对象。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::~IMUManagerService
 // address: 0x12ce04

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dynamicDocumentSize。
 // rea decompile_all
 // name: QTextDocumentLayout::dynamicDocumentSize
 // address: 0x1e8170

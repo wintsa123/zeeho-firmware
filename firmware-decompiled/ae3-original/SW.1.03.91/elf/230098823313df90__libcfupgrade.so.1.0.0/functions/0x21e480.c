@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::allocator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::size
 // address: 0x21e480

@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Polyline。
 // rea decompile_all
 // name: QPainter::drawPolyline
 // address: 0x1ebc50

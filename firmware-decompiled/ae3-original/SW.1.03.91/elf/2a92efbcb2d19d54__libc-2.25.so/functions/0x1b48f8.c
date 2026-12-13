@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001b4878 并返回其结果。
 // rea decompile_all
 // name: getopt
 // address: 0x1b48f8

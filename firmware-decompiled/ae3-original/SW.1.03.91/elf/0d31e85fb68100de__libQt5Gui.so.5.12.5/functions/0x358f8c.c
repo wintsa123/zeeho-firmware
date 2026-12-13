@@ -1,3 +1,4 @@
+// 功能：QPen：判断是否为 Cosmetic。
 // rea decompile_all
 // name: QPen::isCosmetic
 // address: 0x358f8c

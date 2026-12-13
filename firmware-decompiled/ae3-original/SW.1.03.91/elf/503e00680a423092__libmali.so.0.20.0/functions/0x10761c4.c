@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::filebuf::_M_destroy_pback
 // address: 0x10761c4

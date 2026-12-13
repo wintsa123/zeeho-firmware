@@ -1,3 +1,4 @@
+// 功能：调用 QQuickSprite::frameXChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0038ccdc
 // address: 0x38ccdc

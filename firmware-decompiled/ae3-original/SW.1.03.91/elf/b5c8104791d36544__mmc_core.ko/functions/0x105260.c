@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__mmc_claim_host 的调用。
 // rea decompile_all
 // name: mmc_start_host
 // address: 0x105260

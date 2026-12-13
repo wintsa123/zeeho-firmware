@@ -1,3 +1,4 @@
+// 功能：更新 ModelQPFrame。
 // rea decompile_all
 // name: updateModelQPFrame
 // address: 0x13a200

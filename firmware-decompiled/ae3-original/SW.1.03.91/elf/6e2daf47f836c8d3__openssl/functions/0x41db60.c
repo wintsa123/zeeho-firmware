@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 IDEA_options。
 // rea decompile_all
 // name: <EXTERNAL>::IDEA_options
 // address: 0x41db60

@@ -1,3 +1,4 @@
+// 功能：析构 VehicleControllerSettingData 对象。
 // rea decompile_all
 // name: VehicleControllerSettingData::~VehicleControllerSettingData
 // address: 0x6446c0

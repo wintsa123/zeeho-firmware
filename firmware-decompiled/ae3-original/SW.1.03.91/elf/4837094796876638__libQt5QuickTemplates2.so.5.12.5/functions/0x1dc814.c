@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDelayButton 的 delayChanged 信号。
 // rea decompile_all
 // name: QQuickDelayButton::delayChanged
 // address: 0x1dc814

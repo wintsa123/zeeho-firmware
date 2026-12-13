@@ -1,3 +1,4 @@
+// 功能：QTimeLine：处理定时器事件。
 // rea decompile_all
 // name: QTimeLine::timerEvent
 // address: 0x209bb8

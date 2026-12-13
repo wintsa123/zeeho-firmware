@@ -1,3 +1,4 @@
+// 功能：client_session：设置 server_name。
 // rea decompile_all
 // name: gnutls::client_session::set_server_name
 // address: 0x109ab4

@@ -1,3 +1,4 @@
+// 功能：比较两个宽字符串。
 // rea decompile_all
 // name: wcscmp
 // address: 0x1802b8

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::player::VideoPlayerRpcClientListener>>::construct<mmi::player::VideoPlayerRpcClientListener,mmi::player::VideoPlayer*>
 // address: 0x11a7d0

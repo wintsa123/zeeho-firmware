@@ -1,3 +1,4 @@
+// 功能：将调用转交给 waddchnstr。
 // rea decompile_all
 // name: addchnstr
 // address: 0x116b94

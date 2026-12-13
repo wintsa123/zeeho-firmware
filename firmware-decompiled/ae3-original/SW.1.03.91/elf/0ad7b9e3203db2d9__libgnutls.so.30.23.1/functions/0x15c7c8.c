@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _gnutls_ucs2_to_utf8。
 // rea decompile_all
 // name: FUN_0015c7c8
 // address: 0x15c7c8

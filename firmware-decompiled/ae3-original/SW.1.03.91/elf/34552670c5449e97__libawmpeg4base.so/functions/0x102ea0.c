@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: STR_STR
 // address: 0x102ea0

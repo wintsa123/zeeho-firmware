@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isspace、memcmp 的调用。
 // rea decompile_all
 // name: FUN_0069fcf0
 // address: 0x69fcf0

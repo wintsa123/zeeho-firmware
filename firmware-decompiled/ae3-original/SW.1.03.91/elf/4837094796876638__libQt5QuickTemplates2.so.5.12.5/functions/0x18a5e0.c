@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualSizeChanged。
 // rea decompile_all
 // name: QQuickScrollBar::visualSizeChanged
 // address: 0x18a5e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_004dd04c。
 // rea decompile_all
 // name: sm_aes_stk_generate
 // address: 0x4dd960

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrH4Deinitialize，不传入参数。
 // rea decompile_all
 // name: CsrH4Deinitialize
 // address: 0x10ca90

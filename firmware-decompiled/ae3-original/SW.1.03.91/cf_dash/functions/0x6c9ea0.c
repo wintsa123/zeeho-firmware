@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 sideStandSettingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::sideStandSettingChanged
 // address: 0x6c9ea0

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextArea::fontChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e79b0
 // address: 0x1e79b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_rename。
 // rea decompile_all
 // name: <EXTERNAL>::zip_rename
 // address: 0x401be0

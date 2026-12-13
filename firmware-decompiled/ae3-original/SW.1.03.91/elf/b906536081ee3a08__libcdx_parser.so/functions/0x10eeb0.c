@@ -1,3 +1,4 @@
+// 功能：调用 SetPgcMemory 并返回其结果。
 // rea decompile_all
 // name: SetPgcMemory
 // address: 0x10eeb0

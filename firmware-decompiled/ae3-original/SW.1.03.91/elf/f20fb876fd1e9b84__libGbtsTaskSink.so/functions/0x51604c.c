@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAmGetBcValue、CsrAmGetEndpointToConfig 的调用。
 // rea decompile_all
 // name: CsrAmStreamConfigCfm
 // address: 0x51604c

@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpDisconnectInd。
 // rea decompile_all
 // name: handleAvrcpDisconnectInd
 // address: 0x23bda0

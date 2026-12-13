@@ -1,3 +1,4 @@
+// 功能：将调用转交给 imuxFilteredDevice。
 // rea decompile_all
 // name: imuxFilteredDevice
 // address: 0x198c90

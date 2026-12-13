@@ -1,3 +1,4 @@
+// 功能：AsioRpcClient：注销 EventListener。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::unregisterEventListener
 // address: 0x1ff220

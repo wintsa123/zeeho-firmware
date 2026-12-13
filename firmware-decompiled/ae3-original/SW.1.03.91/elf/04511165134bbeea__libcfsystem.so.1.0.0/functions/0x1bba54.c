@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vector、std::__cxx11::stringstream::stringstream 的调用。
 // rea decompile_all
 // name: mmi::system::hexToBytes
 // address: 0x1bba54

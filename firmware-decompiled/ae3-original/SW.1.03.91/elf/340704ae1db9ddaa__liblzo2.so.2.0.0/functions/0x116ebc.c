@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00117a28 的值。
 // rea decompile_all
 // name: lzo_copyright
 // address: 0x116ebc

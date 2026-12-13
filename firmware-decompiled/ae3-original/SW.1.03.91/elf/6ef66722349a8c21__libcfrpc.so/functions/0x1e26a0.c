@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<std::array<unsigned_char,4096ul>>::shared_ptr<std::allocator<std::array<unsigned_char,4096ul>>>
 // address: 0x1e26a0

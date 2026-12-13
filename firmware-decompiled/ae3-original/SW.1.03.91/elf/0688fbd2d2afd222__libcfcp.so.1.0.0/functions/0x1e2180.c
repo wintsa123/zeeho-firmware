@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::shared_ptr<mmi::cp::ICPPropertyListener>>>>::construct<std::shared_ptr<mmi::cp::ICPPropertyListener>,std::shared_ptr<mmi::cp::ICPPropertyListener>const&>
 // address: 0x1e2180

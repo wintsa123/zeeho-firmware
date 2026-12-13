@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::normalizedType、QMetaType::registerNormalizedTypedef 的调用。
 // rea decompile_all
 // name: FUN_0021c5c0
 // address: 0x21c5c0

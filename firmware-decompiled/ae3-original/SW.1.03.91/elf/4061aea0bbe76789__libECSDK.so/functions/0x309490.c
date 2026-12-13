@@ -1,3 +1,4 @@
+// 功能：AEvent：设置 UserData。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::setUserData
 // address: 0x309490

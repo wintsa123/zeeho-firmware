@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_destroy_data，不传入参数。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::_M_destroy_data
 // address: 0x1069d0

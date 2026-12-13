@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_change_bandrate，不传入参数。
 // rea decompile_all
 // name: is_change_bandrate
 // address: 0x10da50

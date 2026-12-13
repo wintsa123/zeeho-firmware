@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、__assert_fail 的调用。
 // rea decompile_all
 // name: tls_get_addr_tail
 // address: 0x10fc80

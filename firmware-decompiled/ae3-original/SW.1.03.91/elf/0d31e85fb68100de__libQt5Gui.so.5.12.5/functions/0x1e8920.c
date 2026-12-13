@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaType::hasRegisteredConverterFunction。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaType::hasRegisteredConverterFunction
 // address: 0x1e8920

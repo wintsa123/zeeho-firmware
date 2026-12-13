@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_BLINDING_free 的调用。
 // rea decompile_all
 // name: RSA_blinding_off
 // address: 0x232ef0

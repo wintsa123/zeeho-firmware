@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_STORE_CTX_set0_param。
 // rea decompile_all
 // name: X509_STORE_CTX_set0_param
 // address: 0x194c80

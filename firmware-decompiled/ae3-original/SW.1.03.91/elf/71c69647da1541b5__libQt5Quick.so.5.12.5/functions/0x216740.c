@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::convertToFormat_inplace。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::convertToFormat_inplace
 // address: 0x216740

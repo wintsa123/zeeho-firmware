@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xsgetn。
 // rea decompile_all
 // name: std::streambuf::xsgetn
 // address: 0x18a210

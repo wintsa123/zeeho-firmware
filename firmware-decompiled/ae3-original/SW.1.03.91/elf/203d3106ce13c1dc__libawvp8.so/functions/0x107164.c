@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 u32、vp8_branch_counts 的调用。
 // rea decompile_all
 // name: vp8_tree_probs_from_distribution
 // address: 0x107164

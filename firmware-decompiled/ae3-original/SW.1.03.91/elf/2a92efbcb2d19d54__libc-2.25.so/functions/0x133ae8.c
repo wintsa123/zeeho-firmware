@@ -1,3 +1,4 @@
+// 功能：运行终止处理并退出进程。
 // rea decompile_all
 // name: exit
 // address: 0x133ae8

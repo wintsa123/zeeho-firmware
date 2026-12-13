@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PutBits、PutVlcUE 的调用。
 // rea decompile_all
 // name: SliceHeader
 // address: 0x1168bc

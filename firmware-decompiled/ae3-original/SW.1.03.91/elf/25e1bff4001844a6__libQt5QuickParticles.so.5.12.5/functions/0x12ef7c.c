@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleAffector 的 whenCollidingWithChanged 信号。
 // rea decompile_all
 // name: QQuickParticleAffector::whenCollidingWithChanged
 // address: 0x12ef7c

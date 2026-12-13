@@ -1,3 +1,4 @@
+// 功能：构造 ECHandler 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECHandler::ECHandler
 // address: 0x303328

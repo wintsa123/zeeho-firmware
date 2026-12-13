@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：更新 PasswordEchoEditing。
 // rea decompile_all
 // name: QQuickTextInputPrivate::updatePasswordEchoEditing
 // address: 0x3067f4

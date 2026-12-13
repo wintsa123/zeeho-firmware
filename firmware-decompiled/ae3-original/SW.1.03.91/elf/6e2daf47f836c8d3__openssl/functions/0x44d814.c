@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TS_RESP_CTX_set_status_info、TS_RESP_CTX_add_failure_info 的调用。
 // rea decompile_all
 // name: FUN_0044d814
 // address: 0x44d814

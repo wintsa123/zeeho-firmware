@@ -1,3 +1,4 @@
+// 功能：QPainterPath：比较两个值是否相等。
 // rea decompile_all
 // name: QPainterPath::operator==
 // address: 0x1e0a70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strspn、strcspn 的调用。
 // rea decompile_all
 // name: FUN_0012af74
 // address: 0x12af74

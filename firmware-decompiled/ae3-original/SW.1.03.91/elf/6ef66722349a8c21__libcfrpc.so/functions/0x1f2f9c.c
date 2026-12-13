@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 conditionally_enabled_mutex::scoped_lock::scoped_lock、stop_all_threads 的调用。
 // rea decompile_all
 // name: asio::detail::scheduler::stop
 // address: 0x1f2f9c

@@ -1,3 +1,4 @@
+// 功能：String8：读取 PathExtension。
 // rea decompile_all
 // name: android::String8::getPathExtension
 // address: 0x111120

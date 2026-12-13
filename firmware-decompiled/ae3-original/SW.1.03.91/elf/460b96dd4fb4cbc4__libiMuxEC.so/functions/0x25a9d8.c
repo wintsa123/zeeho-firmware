@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PEM_read_bio、ERR_peek_error 的调用。
 // rea decompile_all
 // name: PEM_bytes_read_bio
 // address: 0x25a9d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickAttachedObject::attachedChildren 的调用。
 // rea decompile_all
 // name: FUN_0010cecc
 // address: 0x10cecc

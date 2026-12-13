@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Heap::InternalClass::changePrototypeImpl、setInternalClass 的调用。
 // rea decompile_all
 // name: QV4::Object::virtualSetPrototypeOf
 // address: 0x236e4c

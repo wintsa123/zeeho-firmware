@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 ChargingHaveWaterReminder。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleChargingHaveWaterReminder
 // address: 0x1ace98

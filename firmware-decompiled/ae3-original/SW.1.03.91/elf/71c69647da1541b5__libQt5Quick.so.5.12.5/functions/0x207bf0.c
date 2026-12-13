@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QScreen::orientation。
 // rea decompile_all
 // name: <EXTERNAL>::QScreen::orientation
 // address: 0x207bf0

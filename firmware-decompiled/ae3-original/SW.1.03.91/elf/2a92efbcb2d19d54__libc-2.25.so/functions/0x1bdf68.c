@@ -1,3 +1,4 @@
+// 功能：读取 current_dir_name。
 // rea decompile_all
 // name: get_current_dir_name
 // address: 0x1bdf68

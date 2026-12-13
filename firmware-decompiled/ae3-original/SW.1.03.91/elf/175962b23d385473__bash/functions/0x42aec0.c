@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_reserved_word、copy_command 的调用。
 // rea decompile_all
 // name: named_function_string
 // address: 0x42aec0

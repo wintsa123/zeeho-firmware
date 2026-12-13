@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeProvider：读取 ValueType。
 // rea decompile_all
 // name: QQmlValueTypeProvider::readValueType
 // address: 0x30f664

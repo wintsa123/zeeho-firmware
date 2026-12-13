@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：设置 字体。
 // rea decompile_all
 // name: QQuickIconLabel::setFont
 // address: 0x1190b0

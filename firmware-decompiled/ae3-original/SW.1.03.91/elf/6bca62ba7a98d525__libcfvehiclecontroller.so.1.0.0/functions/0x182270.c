@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 DrvingRecordMemPercent。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleDrvingRecordMemPercent
 // address: 0x182270

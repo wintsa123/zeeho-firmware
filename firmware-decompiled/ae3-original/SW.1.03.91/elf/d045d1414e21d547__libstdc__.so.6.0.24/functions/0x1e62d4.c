@@ -1,3 +1,4 @@
+// 功能：使用掩码 0xff 提取并返回指定位。
 // rea decompile_all
 // name: std::ctype<char>::do_toupper
 // address: 0x1e62d4

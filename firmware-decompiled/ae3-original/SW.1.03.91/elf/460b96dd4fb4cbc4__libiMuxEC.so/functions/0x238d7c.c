@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、BIO_clear_flags 的调用。
 // rea decompile_all
 // name: FUN_00238d7c
 // address: 0x238d7c

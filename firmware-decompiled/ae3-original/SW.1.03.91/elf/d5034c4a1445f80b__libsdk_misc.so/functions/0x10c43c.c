@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: android::VectorImpl::reservedVectorImpl1
 // address: 0x10c43c

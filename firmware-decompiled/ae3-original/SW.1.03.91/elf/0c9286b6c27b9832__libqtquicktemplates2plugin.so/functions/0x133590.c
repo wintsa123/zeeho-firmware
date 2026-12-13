@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPaletteProvider::cleanup、qt_quick_set_shortcut_context_matcher 的调用。
 // rea decompile_all
 // name: FUN_00133590
 // address: 0x133590

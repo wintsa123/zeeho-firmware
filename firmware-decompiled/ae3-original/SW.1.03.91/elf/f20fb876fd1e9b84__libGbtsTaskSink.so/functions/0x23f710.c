@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScCopyFriendlyName，不传入参数。
 // rea decompile_all
 // name: CsrBtScCopyFriendlyName
 // address: 0x23f710

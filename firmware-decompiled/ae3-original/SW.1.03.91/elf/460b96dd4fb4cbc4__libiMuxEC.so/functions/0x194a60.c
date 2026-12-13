@@ -1,3 +1,4 @@
+// 功能：调用 SXNET_add_id_INTEGER 并返回其结果。
 // rea decompile_all
 // name: SXNET_add_id_INTEGER
 // address: 0x194a60

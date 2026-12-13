@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_00152d20 的操作。
 // rea decompile_all
 // name: rl_set_paren_blink_timeout
 // address: 0x11d450

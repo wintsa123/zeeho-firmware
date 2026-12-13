@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIODevice::readLine。
 // rea decompile_all
 // name: <EXTERNAL>::QIODevice::readLine
 // address: 0x1df780

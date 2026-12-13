@@ -1,3 +1,4 @@
+// 功能：调用 QQmlComponent::statusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002d0f48
 // address: 0x2d0f48

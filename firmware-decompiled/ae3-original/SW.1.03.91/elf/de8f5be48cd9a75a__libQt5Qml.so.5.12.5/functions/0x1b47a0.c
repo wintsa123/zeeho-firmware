@@ -1,3 +1,4 @@
+// 功能：将调用转交给 column。
 // rea decompile_all
 // name: QQmlDelegateChoice::column
 // address: 0x1b47a0

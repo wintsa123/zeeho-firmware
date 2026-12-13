@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存。
 // rea decompile_all
 // name: QV4::MemoryManager::allocData
 // address: 0x1c6a08

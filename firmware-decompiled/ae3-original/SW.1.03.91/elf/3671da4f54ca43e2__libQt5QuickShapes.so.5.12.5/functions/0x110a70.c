@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGNode::removeChildNode。
 // rea decompile_all
 // name: <EXTERNAL>::QSGNode::removeChildNode
 // address: 0x110a70

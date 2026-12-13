@@ -1,3 +1,4 @@
+// 功能：RS485DeviceUpgrade：处理 Error 事件。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::onError
 // address: 0x2a19f0

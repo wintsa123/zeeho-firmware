@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::activeFocusOnTab 的调用。
 // rea decompile_all
 // name: QQuickControl::focusPolicy
 // address: 0x19ee18

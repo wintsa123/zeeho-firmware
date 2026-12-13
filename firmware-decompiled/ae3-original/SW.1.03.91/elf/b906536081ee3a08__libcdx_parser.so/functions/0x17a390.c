@@ -1,3 +1,4 @@
+// 功能：销毁 MediaGroup。
 // rea decompile_all
 // name: destroyMediaGroup
 // address: 0x17a390

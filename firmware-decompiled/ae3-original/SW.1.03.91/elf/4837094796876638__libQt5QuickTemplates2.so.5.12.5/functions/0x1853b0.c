@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanup。
 // rea decompile_all
 // name: QQuickContainerPrivate::cleanup
 // address: 0x1853b0

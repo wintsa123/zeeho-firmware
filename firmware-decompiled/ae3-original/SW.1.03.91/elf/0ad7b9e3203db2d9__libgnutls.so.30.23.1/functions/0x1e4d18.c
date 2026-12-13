@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0017df98。
 // rea decompile_all
 // name: gnutls_oid_to_ecc_curve
 // address: 0x1e4d18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRectF::toAlignedRect、QImage::QImage 的调用。
 // rea decompile_all
 // name: FUN_003a9048
 // address: 0x3a9048

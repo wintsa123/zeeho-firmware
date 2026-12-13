@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: NETSCAPE_SPKI_b64_decode
 // address: 0x27df4c

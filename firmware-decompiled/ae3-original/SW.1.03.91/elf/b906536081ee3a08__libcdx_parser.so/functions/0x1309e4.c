@@ -1,3 +1,4 @@
+// 功能：读取 Stsz。
 // rea decompile_all
 // name: readStsz
 // address: 0x1309e4

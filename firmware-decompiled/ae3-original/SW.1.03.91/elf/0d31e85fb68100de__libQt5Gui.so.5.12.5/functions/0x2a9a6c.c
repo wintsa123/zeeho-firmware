@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextDocument::addResource。
 // rea decompile_all
 // name: FUN_002a9a6c
 // address: 0x2a9a6c

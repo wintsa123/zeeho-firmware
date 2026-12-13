@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ASN1_STRING_length_set
 // address: 0x182cb8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strndup、if_freenameindex 的调用。
 // rea decompile_all
 // name: if_nameindex
 // address: 0x1e26b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 timer_create。
 // rea decompile_all
 // name: <EXTERNAL>::timer_create
 // address: 0x109f30

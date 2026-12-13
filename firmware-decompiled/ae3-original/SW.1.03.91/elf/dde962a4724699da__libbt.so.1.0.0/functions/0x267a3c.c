@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Vector_base<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>::_Vector_impl::_M_swap_data
 // address: 0x267a3c

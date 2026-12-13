@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlScriptString::isUndefinedLiteral 的调用。
 // rea decompile_all
 // name: FUN_003338f8
 // address: 0x3338f8

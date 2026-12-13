@@ -1,3 +1,4 @@
+// 功能：QQuickListView：设置 HighlightMoveVelocity。
 // rea decompile_all
 // name: QQuickListView::setHighlightMoveVelocity
 // address: 0x20b110

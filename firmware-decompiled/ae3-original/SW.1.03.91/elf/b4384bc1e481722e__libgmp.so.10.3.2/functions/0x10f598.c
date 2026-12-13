@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_divide_by_zero、__gmp_tmp_reentrant_alloc 的调用。
 // rea decompile_all
 // name: __gmpf_div
 // address: 0x10f598

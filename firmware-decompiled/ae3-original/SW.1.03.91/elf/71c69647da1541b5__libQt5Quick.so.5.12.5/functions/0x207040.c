@@ -1,3 +1,4 @@
+// 功能：QQuickItemViewTransitioner：重置 TargetLists。
 // rea decompile_all
 // name: QQuickItemViewTransitioner::resetTargetLists
 // address: 0x207040

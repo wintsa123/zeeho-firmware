@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextStream::readLineInto。
 // rea decompile_all
 // name: <EXTERNAL>::QTextStream::readLineInto
 // address: 0x103280

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 put_bit_sw，不传入参数。
 // rea decompile_all
 // name: put_bit_sw
 // address: 0x105530

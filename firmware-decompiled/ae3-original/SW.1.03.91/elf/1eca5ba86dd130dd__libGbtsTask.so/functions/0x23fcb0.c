@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScAddAcl2List，不传入参数。
 // rea decompile_all
 // name: CsrBtScAddAcl2List
 // address: 0x23fcb0

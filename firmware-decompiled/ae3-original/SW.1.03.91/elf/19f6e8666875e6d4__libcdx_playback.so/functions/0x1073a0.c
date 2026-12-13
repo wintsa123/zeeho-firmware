@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompSetCallback 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompSetCallback
 // address: 0x1073a0

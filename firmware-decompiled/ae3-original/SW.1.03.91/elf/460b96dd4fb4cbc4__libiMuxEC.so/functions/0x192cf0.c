@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl23_get_client_hello，不传入参数。
 // rea decompile_all
 // name: ssl23_get_client_hello
 // address: 0x192cf0

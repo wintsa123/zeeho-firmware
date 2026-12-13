@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见逐字节比较两段内存、查找字符串中的字符的操作。
 // rea decompile_all
 // name: FUN_0069fa10
 // address: 0x69fa10

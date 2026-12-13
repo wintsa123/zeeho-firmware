@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __vasprintf_chk，不传入参数。
 // rea decompile_all
 // name: __asprintf_chk
 // address: 0x1d9058

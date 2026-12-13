@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_type、tls12_get_sigid 的调用。
 // rea decompile_all
 // name: tls12_get_sigandhash
 // address: 0x1ee8b0

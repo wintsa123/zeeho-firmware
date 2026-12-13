@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Geometry。
 // rea decompile_all
 // name: QWindow::setGeometry
 // address: 0x1e2b60

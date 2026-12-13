@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isComponentComplete。
 // rea decompile_all
 // name: QQuickItem::isComponentComplete
 // address: 0x216780

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 quote_string 的调用。
 // rea decompile_all
 // name: array_quote
 // address: 0x451b48

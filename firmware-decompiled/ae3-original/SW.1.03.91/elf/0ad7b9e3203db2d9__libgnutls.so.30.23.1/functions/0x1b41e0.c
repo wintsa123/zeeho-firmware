@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00181070、FUN_0014df1c。
 // rea decompile_all
 // name: gnutls_x509_crt_get_raw_dn
 // address: 0x1b41e0

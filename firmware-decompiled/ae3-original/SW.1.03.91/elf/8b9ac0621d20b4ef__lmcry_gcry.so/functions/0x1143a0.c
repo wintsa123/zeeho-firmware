@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rulesetDebugPrint，不传入参数。
 // rea decompile_all
 // name: rulesetDebugPrint
 // address: 0x1143a0

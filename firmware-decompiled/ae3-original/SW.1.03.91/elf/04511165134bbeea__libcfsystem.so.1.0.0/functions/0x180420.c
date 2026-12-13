@@ -1,3 +1,4 @@
+// 功能：析构 SystemHandler 对象。
 // rea decompile_all
 // name: mmi::system::SystemHandler::~SystemHandler
 // address: 0x180420

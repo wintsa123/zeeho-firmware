@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_check_host、BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_00453974
 // address: 0x453974

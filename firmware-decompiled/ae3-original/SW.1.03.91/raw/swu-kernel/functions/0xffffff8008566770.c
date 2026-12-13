@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 (ulong)(*(long *)(param_1 + 0x2e0) != 0) << 7。
 // rea decompile_all
 // name: FUN_ffffff8008566770
 // address: 0xffffff8008566770

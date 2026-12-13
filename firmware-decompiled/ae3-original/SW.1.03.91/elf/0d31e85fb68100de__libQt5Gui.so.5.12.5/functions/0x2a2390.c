@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 TextWidth。
 // rea decompile_all
 // name: QTextDocument::setTextWidth
 // address: 0x2a2390

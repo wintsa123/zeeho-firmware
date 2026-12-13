@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、getenv 的调用。
 // rea decompile_all
 // name: FUN_001056f4
 // address: 0x1056f4

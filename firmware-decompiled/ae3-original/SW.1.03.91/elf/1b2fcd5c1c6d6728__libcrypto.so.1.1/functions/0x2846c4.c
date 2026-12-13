@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: X509v3_addr_validate_path
 // address: 0x2846c4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gn340_send_hci_ble_adv。
 // rea decompile_all
 // name: <EXTERNAL>::gn340_send_hci_ble_adv
 // address: 0x11a3c0

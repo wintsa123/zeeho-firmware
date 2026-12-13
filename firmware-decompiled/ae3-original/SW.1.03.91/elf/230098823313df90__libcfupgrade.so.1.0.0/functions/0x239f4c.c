@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpgradeDetailInfo::UpgradeDetailInfo、UpgradeDetailInfo 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::fillUpgradeDetailNotify
 // address: 0x239f4c

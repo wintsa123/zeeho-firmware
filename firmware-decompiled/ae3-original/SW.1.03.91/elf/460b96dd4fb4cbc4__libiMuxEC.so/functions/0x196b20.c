@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_STORE_CTX_set_verify_cb。
 // rea decompile_all
 // name: X509_STORE_CTX_set_verify_cb
 // address: 0x196b20

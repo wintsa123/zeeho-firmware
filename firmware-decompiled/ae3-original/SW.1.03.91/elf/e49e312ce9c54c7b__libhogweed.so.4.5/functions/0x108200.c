@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_dsa_keypair_from_sexp_alist，不传入参数。
 // rea decompile_all
 // name: nettle_dsa_keypair_from_sexp_alist
 // address: 0x108200

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_vasprintf 的调用。
 // rea decompile_all
 // name: __gmp_asprintf
 // address: 0x14555c

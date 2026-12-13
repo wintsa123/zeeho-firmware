@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImageReader::read、QImage::isNull 的调用。
 // rea decompile_all
 // name: QRasterPlatformPixmap::fromImageReader
 // address: 0x256a2c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getText。
 // rea decompile_all
 // name: QQuickTextEdit::getText
 // address: 0x20ac90

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 XML_GetCurrentColumnNumber。
 // rea decompile_all
 // name: <EXTERNAL>::XML_GetCurrentColumnNumber
 // address: 0x401ad0

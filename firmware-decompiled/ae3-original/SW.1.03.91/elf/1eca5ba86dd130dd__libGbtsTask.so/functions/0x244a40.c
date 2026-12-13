@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdrInsertServiceHandleAtUuid128，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdrInsertServiceHandleAtUuid128
 // address: 0x244a40

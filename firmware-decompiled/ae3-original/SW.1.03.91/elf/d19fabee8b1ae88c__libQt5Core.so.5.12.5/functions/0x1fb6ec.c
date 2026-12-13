@@ -1,3 +1,4 @@
+// 功能：QtPrivate：判断是否为 RightToLeft。
 // rea decompile_all
 // name: QtPrivate::isRightToLeft
 // address: 0x1fb6ec

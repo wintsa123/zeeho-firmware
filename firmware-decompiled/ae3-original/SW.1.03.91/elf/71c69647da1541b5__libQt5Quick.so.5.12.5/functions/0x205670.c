@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：发出 UndoRedoChanged。
 // rea decompile_all
 // name: QQuickTextInputPrivate::emitUndoRedoChanged
 // address: 0x205670

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sf_format_check，不传入参数。
 // rea decompile_all
 // name: sf_format_check
 // address: 0x104b60

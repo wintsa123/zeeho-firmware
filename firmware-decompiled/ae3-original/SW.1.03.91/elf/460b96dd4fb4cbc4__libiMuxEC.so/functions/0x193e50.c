@@ -1,3 +1,4 @@
+// 功能：调用 DSA_up_ref 并返回其结果。
 // rea decompile_all
 // name: DSA_up_ref
 // address: 0x193e50

@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 AtYBeginning。
 // rea decompile_all
 // name: QQuickFlickable::isAtYBeginning
 // address: 0x324bac

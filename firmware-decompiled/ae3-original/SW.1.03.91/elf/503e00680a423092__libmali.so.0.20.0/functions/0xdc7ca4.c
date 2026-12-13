@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: FUN_00dc7ca4
 // address: 0xdc7ca4

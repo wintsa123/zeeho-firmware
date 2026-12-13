@@ -1,3 +1,4 @@
+// 功能：设置 lang。
 // rea decompile_all
 // name: set_lang
 // address: 0x45d5f4

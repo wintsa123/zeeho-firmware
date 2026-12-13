@@ -1,3 +1,4 @@
+// 功能：vector：按下标访问元素。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::operator[]
 // address: 0x13aeac

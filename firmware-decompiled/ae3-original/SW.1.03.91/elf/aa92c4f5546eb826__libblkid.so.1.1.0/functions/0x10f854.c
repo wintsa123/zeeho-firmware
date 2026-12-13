@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、blkid_probe_reset_buffers 的调用。
 // rea decompile_all
 // name: blkid_free_probe
 // address: 0x10f854

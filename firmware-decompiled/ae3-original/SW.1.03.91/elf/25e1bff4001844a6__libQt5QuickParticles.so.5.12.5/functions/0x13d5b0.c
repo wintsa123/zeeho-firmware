@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：创建 Engine。
 // rea decompile_all
 // name: QQuickParticleSystem::createEngine
 // address: 0x13d5b0

@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x1a8 处的字段。
 // rea decompile_all
 // name: QPaintEngineState::painter
 // address: 0x336528

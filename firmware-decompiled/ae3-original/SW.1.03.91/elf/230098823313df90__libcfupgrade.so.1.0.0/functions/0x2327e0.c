@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_init_functor。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<std::__future_base::_State_baseV2::_Setter<bool,bool&&>>::_M_init_functor
 // address: 0x2327e0

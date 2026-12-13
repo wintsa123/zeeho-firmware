@@ -1,3 +1,4 @@
+// 功能：QAnimationGroupJob：移除 Animation。
 // rea decompile_all
 // name: QAnimationGroupJob::removeAnimation
 // address: 0x1b6960

@@ -1,3 +1,4 @@
+// 功能：设置 menu_grey。
 // rea decompile_all
 // name: set_menu_grey
 // address: 0x1022b4

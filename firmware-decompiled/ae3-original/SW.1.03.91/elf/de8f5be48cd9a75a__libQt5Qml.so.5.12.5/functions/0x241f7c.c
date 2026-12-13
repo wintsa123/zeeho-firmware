@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExecutionEngine::qmlContext、QObjectWrapper::wrap 的调用。
 // rea decompile_all
 // name: QV4::QQmlContextWrapper::lookupScopeObjectProperty
 // address: 0x241f7c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkMallocCreateMeta、CsrBtWriteUint8Val 的调用。
 // rea decompile_all
 // name: FUN_004108b0
 // address: 0x4108b0

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 DM_HCI_SNIFF_SUB_RATING_IND_T 消息。
 // rea decompile_all
 // name: DM_HCI_SNIFF_SUB_RATING_IND_TDes
 // address: 0x44e9f0

@@ -1,3 +1,4 @@
+// 功能：ClassicBtMusicManagerClient：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicManagerClient::onRpcNotify
 // address: 0x2242e0

@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：执行递增操作。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::weak_ptr<mmi::wifi::IWiFiEventObserver>*,std::vector<std::weak_ptr<mmi::wifi::IWiFiEventObserver>,std::allocator<std::weak_ptr<mmi::wifi::IWiFiEventObserver>>>>::operator++
 // address: 0x18aaa0

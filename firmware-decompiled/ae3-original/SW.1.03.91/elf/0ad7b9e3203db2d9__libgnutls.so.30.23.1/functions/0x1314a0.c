@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_hash_fast，不传入参数。
 // rea decompile_all
 // name: gnutls_hash_fast
 // address: 0x1314a0

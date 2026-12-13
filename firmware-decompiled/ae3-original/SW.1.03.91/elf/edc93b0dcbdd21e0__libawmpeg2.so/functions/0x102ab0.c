@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2PutPictureOut。
 // rea decompile_all
 // name: Mpeg2PutPictureOut
 // address: 0x102ab0

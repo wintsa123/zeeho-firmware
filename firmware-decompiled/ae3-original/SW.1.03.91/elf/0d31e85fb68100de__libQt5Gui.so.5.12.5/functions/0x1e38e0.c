@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shape。
 // rea decompile_all
 // name: QCursor::shape
 // address: 0x1e38e0

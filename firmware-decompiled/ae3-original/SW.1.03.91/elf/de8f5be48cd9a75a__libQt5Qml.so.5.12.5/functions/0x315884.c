@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Object::virtualResolveLookupSetter。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::virtualResolveLookupSetter
 // address: 0x315884

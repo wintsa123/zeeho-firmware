@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 connect。
 // rea decompile_all
 // name: <EXTERNAL>::connect
 // address: 0x10c660

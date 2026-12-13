@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 this 偏移 0x100 处的字段。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileGatherStart
 // address: 0x30c978

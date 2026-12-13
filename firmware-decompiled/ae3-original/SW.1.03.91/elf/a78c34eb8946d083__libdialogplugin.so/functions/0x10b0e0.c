@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setMinimumHeight。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setMinimumHeight
 // address: 0x10b0e0

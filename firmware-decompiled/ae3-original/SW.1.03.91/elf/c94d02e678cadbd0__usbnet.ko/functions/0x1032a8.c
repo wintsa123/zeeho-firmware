@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_autopm_get_interface 的调用。
 // rea decompile_all
 // name: usbnet_write_cmd
 // address: 0x1032a8

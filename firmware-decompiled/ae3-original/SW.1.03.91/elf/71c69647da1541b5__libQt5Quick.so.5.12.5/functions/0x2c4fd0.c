@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：设置 颜色。
 // rea decompile_all
 // name: QQuickWindow::setColor
 // address: 0x2c4fd0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001943e0。
 // rea decompile_all
 // name: QAnimationGroup::animationCount
 // address: 0x198d34

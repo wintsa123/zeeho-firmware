@@ -1,3 +1,4 @@
+// 功能：IMUManagerService：追加 ImuData。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::appendImuData
 // address: 0x12d4f0

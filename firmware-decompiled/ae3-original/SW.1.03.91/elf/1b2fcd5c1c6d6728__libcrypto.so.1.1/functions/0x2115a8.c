@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_get_cipher_data、RC4 的调用。
 // rea decompile_all
 // name: FUN_002115a8
 // address: 0x2115a8

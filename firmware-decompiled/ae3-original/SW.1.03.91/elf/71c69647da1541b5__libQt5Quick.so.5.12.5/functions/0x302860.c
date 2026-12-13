@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 persistentSelectionChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::persistentSelectionChanged
 // address: 0x302860

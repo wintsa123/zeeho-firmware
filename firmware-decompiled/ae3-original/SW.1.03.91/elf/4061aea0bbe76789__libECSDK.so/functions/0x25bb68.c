@@ -1,3 +1,4 @@
+// 功能：NetworkOTA：写入 数据。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::writeData
 // address: 0x25bb68

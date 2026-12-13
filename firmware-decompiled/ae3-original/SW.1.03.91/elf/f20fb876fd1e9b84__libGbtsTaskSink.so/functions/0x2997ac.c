@@ -1,3 +1,4 @@
+// 功能：将调用转交给 handleBslDataCfm。
 // rea decompile_all
 // name: bslDataCfmHandler
 // address: 0x2997ac

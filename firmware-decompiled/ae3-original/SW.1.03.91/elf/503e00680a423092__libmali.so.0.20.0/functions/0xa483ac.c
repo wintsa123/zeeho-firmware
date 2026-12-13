@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、_Rb_tree_increment 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<std::string,std::pair<std::string_const,unsigned_int>,std::_Select1st<std::pair<std::string_const,unsigned_int>>,std::less<std::string>,std::allocator<std::pair<std::string_const,unsigned_int>>>::_M_get_insert_hint_unique_pos
 // address: 0xa483ac

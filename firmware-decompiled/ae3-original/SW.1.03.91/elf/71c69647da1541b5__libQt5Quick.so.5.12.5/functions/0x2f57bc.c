@@ -1,3 +1,4 @@
+// 功能：QQuickTextPrivate：清除 Formats。
 // rea decompile_all
 // name: QQuickTextPrivate::clearFormats
 // address: 0x2f57bc

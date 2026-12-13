@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EncAdapterGetICVersion。
 // rea decompile_all
 // name: <EXTERNAL>::EncAdapterGetICVersion
 // address: 0x106060

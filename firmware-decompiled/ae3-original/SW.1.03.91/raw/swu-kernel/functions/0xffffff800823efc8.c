@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 4 写入 uVar4 偏移 0x20 处的操作。
 // rea decompile_all
 // name: FUN_ffffff800823efc8
 // address: 0xffffff800823efc8

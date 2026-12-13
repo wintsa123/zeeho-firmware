@@ -1,3 +1,4 @@
+// 功能：发出 OtaData 的 showOtaErrorPageChanged 信号。
 // rea decompile_all
 // name: OtaData::showOtaErrorPageChanged
 // address: 0x6b7850

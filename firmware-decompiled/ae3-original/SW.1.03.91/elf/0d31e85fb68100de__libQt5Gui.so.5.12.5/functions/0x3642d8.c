@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRegion::intersects。
 // rea decompile_all
 // name: FUN_003642d8
 // address: 0x3642d8

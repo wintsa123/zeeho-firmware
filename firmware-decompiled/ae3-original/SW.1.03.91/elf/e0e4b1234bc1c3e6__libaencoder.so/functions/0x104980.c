@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioMP3ENCcount_bits，不传入参数。
 // rea decompile_all
 // name: AudioMP3ENCcount_bits
 // address: 0x104980

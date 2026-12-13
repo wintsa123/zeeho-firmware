@@ -1,3 +1,4 @@
+// 功能：设置 btServiceAutoStartEnable。
 // rea decompile_all
 // name: set_btServiceAutoStartEnable
 // address: 0x241160

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::function<void(mmi::settings::InstrumentUnitSetting_const&)>>::allocator
 // address: 0x1b36a4

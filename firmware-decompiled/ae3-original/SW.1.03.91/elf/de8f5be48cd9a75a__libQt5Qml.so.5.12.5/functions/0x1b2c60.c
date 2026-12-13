@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reallocate。
 // rea decompile_all
 // name: QV4::SparseArrayData::reallocate
 // address: 0x1b2c60

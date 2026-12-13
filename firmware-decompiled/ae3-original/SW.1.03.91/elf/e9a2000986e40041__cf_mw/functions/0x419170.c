@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::system::SystemManagerService::SystemManagerService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::system::SystemManagerService::SystemManagerService
 // address: 0x419170

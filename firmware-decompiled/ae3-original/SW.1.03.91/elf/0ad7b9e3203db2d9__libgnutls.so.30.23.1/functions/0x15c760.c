@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 poll、__errno_location 的调用。
 // rea decompile_all
 // name: gnutls_system_recv_timeout
 // address: 0x15c760

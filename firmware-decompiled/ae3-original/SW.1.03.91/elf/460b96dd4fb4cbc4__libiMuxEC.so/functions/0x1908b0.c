@@ -1,3 +1,4 @@
+// 功能：调用 sk_value 并返回其结果。
 // rea decompile_all
 // name: sk_value
 // address: 0x1908b0

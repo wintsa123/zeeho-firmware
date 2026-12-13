@@ -1,3 +1,4 @@
+// 功能：调用 X509_time_adj_ex 并返回其结果。
 // rea decompile_all
 // name: X509_time_adj
 // address: 0x279e58

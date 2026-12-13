@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmAcceptConnectTimeout 消息。
 // rea decompile_all
 // name: CsrBtCmAcceptConnectTimeoutSer
 // address: 0x433f94

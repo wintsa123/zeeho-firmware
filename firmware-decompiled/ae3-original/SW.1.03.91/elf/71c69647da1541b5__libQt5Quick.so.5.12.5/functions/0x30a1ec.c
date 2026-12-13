@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 CursorDelegate。
 // rea decompile_all
 // name: QQuickTextInput::setCursorDelegate
 // address: 0x30a1ec

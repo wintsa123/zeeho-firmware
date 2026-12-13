@@ -1,3 +1,4 @@
+// 功能：调用 RSA_private_decrypt 并返回其结果。
 // rea decompile_all
 // name: RSA_private_decrypt
 // address: 0x191340

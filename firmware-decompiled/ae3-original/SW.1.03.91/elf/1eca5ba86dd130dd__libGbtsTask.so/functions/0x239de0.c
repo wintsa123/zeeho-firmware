@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_read_remote_features，不传入参数。
 // rea decompile_all
 // name: dm_hci_read_remote_features
 // address: 0x239de0

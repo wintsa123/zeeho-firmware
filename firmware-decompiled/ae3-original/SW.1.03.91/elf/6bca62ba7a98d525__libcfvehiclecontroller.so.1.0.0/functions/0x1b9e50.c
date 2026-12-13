@@ -1,3 +1,4 @@
+// 功能：VehicleControllerRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerRpcRequestHandler::handleRequest
 // address: 0x1b9e50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ProcessActiveFormat。
 // rea decompile_all
 // name: H264ProcessActiveFormat
 // address: 0x104370

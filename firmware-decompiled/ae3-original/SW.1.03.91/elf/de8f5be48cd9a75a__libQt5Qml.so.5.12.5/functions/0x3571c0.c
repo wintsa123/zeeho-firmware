@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setRunning。
 // rea decompile_all
 // name: QQmlTimer::start
 // address: 0x3571c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 termname_sp。
 // rea decompile_all
 // name: termname
 // address: 0x12940c

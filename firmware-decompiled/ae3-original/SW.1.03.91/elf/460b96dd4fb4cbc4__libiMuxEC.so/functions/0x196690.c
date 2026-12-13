@@ -1,3 +1,4 @@
+// 功能：调用 CMS_RecipientInfo_set0_password 并返回其结果。
 // rea decompile_all
 // name: CMS_RecipientInfo_set0_password
 // address: 0x196690

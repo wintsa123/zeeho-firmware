@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattConnInstCentralFindAddressOwner，不传入参数。
 // rea decompile_all
 // name: CsrBtGattConnInstCentralFindAddressOwner
 // address: 0x23b710

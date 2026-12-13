@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0014451c，不传入参数。
 // rea decompile_all
 // name: FT_Open_Face
 // address: 0x1454b4

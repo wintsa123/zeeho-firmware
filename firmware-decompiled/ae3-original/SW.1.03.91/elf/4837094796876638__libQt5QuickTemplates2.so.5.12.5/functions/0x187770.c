@@ -1,3 +1,4 @@
+// 功能：将调用转交给 groupChanged。
 // rea decompile_all
 // name: QQuickActionGroupAttached::groupChanged
 // address: 0x187770

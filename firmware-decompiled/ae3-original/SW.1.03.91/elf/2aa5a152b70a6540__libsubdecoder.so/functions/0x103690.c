@@ -1,3 +1,4 @@
+// 功能：调用 stream_read_line 并返回其结果。
 // rea decompile_all
 // name: stream_read_line
 // address: 0x103690

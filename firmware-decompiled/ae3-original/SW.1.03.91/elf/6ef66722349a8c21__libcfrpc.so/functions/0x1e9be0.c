@@ -1,3 +1,4 @@
+// 功能：析构 function 对象。
 // rea decompile_all
 // name: std::function<bool(std::shared_ptr<mmi::utils::Message>)>::~function
 // address: 0x1e9be0

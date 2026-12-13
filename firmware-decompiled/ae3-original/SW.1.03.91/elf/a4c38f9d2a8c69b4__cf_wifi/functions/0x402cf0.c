@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sleep。
 // rea decompile_all
 // name: <EXTERNAL>::sleep
 // address: 0x402cf0

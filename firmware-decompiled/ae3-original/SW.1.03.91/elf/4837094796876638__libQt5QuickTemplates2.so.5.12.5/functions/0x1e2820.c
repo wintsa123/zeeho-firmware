@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollBar 的 minimumSizeChanged 信号。
 // rea decompile_all
 // name: QQuickScrollBar::minimumSizeChanged
 // address: 0x1e2820

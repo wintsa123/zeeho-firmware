@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_flags、EVP_CIPHER_get_asn1_iv 的调用。
 // rea decompile_all
 // name: EVP_CIPHER_asn1_to_param
 // address: 0x247800

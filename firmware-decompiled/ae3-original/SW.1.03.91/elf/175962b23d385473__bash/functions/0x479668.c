@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 extglob_pattern_p、strlen 的调用。
 // rea decompile_all
 // name: glob_dirscan
 // address: 0x479668

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 < 2。
 // rea decompile_all
 // name: FUN_00945d80
 // address: 0x945d80

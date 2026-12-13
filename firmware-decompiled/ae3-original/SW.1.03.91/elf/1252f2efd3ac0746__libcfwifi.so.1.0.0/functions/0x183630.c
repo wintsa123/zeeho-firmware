@@ -1,3 +1,4 @@
+// 功能：析构 WiFiHAL 对象。
 // rea decompile_all
 // name: mmi::wifi::WiFiHAL::~WiFiHAL
 // address: 0x183630

@@ -1,3 +1,4 @@
+// 功能：QQmlInterceptorMetaObject：注册 Interceptor。
 // rea decompile_all
 // name: QQmlInterceptorMetaObject::registerInterceptor
 // address: 0x2bbbb8

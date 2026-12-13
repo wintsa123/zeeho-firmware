@@ -1,3 +1,4 @@
+// 功能：unordered_map：按下标访问元素。
 // rea decompile_all
 // name: std::unordered_map<int,std::shared_ptr<void>,std::hash<int>,std::equal_to<int>,std::allocator<std::pair<int_const,std::shared_ptr<void>>>>::operator[]
 // address: 0x1a955c

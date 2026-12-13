@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alib_calloc 的调用。
 // rea decompile_all
 // name: AudioOGGres0_look
 // address: 0x10c668

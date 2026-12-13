@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sendto。
 // rea decompile_all
 // name: mnl_socket_sendto
 // address: 0x101e10

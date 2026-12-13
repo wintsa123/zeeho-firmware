@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __tls_get_addr，不传入参数。
 // rea decompile_all
 // name: __tls_get_addr
 // address: 0x100b00

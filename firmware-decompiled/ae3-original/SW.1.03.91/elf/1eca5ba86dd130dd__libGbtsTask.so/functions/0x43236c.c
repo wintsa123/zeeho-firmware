@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmScoRenegotiateCfm 消息。
 // rea decompile_all
 // name: CsrBtCmScoRenegotiateCfmSer
 // address: 0x43236c

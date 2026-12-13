@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、mnt_context_get_status 的调用。
 // rea decompile_all
 // name: mnt_reset_context
 // address: 0x11e76c

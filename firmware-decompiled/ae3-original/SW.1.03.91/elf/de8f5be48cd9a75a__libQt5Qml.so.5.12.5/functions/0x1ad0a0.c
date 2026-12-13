@@ -1,3 +1,4 @@
+// 功能：构造 QQmlImports 对象。
 // rea decompile_all
 // name: QQmlImports::QQmlImports
 // address: 0x1ad0a0

@@ -1,3 +1,4 @@
+// 功能：QFont：设置 HintingPreference。
 // rea decompile_all
 // name: QFont::setHintingPreference
 // address: 0x26d180

@@ -1,3 +1,4 @@
+// 功能：BTMusicPage：设置 Valid。
 // rea decompile_all
 // name: BTMusicPage::setValid
 // address: 0x69a480

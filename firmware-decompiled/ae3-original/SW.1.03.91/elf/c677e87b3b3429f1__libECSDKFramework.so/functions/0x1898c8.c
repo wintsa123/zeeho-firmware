@@ -1,3 +1,4 @@
+// 功能：Value：将对象转换为布尔值。
 // rea decompile_all
 // name: Json::Value::operator.cast.to.bool
 // address: 0x1898c8

@@ -1,3 +1,4 @@
+// 功能：string：按下标访问元素。
 // rea decompile_all
 // name: std::string::operator[]
 // address: 0x369888

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_DRBG_generate 的调用。
 // rea decompile_all
 // name: RAND_DRBG_bytes
 // address: 0x2499cc

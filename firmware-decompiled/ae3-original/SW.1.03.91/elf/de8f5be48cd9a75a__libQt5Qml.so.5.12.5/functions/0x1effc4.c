@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::mid 的调用。
 // rea decompile_all
 // name: QmlIR::Object::bindingAsString
 // address: 0x1effc4

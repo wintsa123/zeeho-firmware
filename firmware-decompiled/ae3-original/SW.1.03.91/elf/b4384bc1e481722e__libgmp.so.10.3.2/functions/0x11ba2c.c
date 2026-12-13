@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_randinit_mt_noseed、__gmpz_urandomb 的调用。
 // rea decompile_all
 // name: __gmpz_random
 // address: 0x11ba2c

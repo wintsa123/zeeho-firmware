@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCss::Parser::parseSelector。
 // rea decompile_all
 // name: FUN_002e0788
 // address: 0x2e0788

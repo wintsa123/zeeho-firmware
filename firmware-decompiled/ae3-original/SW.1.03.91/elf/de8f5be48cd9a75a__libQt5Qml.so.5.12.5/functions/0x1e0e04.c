@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001ebe54、FUN_001ebf78。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::Reference::baseObject
 // address: 0x1e0e04

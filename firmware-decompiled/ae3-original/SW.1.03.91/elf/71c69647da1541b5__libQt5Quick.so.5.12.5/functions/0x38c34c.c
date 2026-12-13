@@ -1,3 +1,4 @@
+// 功能：调用 QQuickSprite::frameRateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0038c34c
 // address: 0x38c34c

@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManagerService：更新 CachedDataAndNotify。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::updateCachedDataAndNotify<cfcp_dash_bms_info_t,mmi::vehicle::VehicleInfoBms>
 // address: 0x12b000

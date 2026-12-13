@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_ALGOR_get0。
 // rea decompile_all
 // name: X509_ALGOR_get0
 // address: 0x195bd0

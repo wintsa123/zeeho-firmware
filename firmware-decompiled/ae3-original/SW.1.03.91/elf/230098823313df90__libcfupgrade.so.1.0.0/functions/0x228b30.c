@@ -1,3 +1,4 @@
+// 功能：vector：返回起始迭代器。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::SubFileInfo,std::allocator<mmi::upgrade::SubFileInfo>>::begin
 // address: 0x228b30

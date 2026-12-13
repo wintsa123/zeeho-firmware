@@ -1,3 +1,4 @@
+// 功能：unique_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::unique_ptr<std::thread,std::default_delete<std::thread>>::operator=
 // address: 0x161f60

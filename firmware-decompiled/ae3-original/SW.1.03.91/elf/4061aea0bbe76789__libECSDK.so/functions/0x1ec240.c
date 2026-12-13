@@ -1,3 +1,4 @@
+// 功能：将调用转交给 list_iterator_new_from_node，不传入参数。
 // rea decompile_all
 // name: list_iterator_new_from_node
 // address: 0x1ec240

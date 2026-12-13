@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickParticleGroupData::newDatum、nextSystemIndex 的调用。
 // rea decompile_all
 // name: QQuickParticleSystem::newDatum
 // address: 0x13e4b0

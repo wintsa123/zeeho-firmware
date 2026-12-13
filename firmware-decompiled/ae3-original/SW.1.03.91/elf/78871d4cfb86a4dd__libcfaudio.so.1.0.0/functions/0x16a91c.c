@@ -1,3 +1,4 @@
+// 功能：AlsaVolumeController：读取 音量。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::getVolume
 // address: 0x16a91c

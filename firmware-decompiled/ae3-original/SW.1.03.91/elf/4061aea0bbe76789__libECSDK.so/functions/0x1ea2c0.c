@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNS_StartExit，不传入参数。
 // rea decompile_all
 // name: mDNS_StartExit
 // address: 0x1ea2c0

@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：读取 OnlyChanged。
 // rea decompile_all
 // name: QQuickTextInput::readOnlyChanged
 // address: 0x20b5b0

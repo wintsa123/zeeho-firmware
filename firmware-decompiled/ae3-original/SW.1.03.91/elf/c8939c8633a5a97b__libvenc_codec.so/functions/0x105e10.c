@@ -1,3 +1,4 @@
+// 功能：将调用转交给 h264CheckCapability，不传入参数。
 // rea decompile_all
 // name: h264CheckCapability
 // address: 0x105e10

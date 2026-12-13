@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitLabelWidth。
 // rea decompile_all
 // name: QQuickGroupBox::implicitLabelWidth
 // address: 0x1834c0

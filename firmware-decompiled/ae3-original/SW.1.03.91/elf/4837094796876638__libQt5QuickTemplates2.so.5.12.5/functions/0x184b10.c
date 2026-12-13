@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 LinkVisited。
 // rea decompile_all
 // name: QQuickPalette::setLinkVisited
 // address: 0x184b10

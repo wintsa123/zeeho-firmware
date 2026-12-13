@@ -1,3 +1,4 @@
+// 功能：设置 SubtitleStream。
 // rea decompile_all
 // name: setSubtitleStream
 // address: 0x10bc28

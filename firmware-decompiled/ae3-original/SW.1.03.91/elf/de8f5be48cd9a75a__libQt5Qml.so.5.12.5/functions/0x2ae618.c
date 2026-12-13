@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RuntimeHelpers::toPrimitive、toString 的调用。
 // rea decompile_all
 // name: QV4::Value::toPropertyKey
 // address: 0x2ae618

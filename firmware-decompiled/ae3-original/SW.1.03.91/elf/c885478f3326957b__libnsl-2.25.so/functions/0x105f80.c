@@ -1,3 +1,4 @@
+// 功能：调用 xdr_bytes 并返回其结果。
 // rea decompile_all
 // name: xdr_yp_buf
 // address: 0x105f80

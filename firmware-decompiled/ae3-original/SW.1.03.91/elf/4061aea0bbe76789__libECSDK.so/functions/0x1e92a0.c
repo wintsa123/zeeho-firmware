@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getAndroidVersion。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::getAndroidVersion
 // address: 0x1e92a0

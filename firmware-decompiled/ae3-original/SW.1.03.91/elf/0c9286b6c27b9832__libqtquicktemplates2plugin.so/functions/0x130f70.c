@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolTip::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolTip::qt_metacall
 // address: 0x130f70

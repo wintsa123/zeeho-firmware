@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::error_code::operator_cast_to_bool、get_executor 的调用。
 // rea decompile_all
 // name: FUN_0020086c
 // address: 0x20086c

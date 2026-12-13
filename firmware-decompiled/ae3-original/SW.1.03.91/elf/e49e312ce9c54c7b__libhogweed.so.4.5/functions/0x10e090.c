@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_dsa_generate_params、nettle_dsa_generate_keypair 的调用。
 // rea decompile_all
 // name: nettle_dsa_compat_generate_keypair
 // address: 0x10e090

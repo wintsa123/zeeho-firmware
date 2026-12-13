@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001a1770。
 // rea decompile_all
 // name: QQuickControl::rightPadding
 // address: 0x19eaf0

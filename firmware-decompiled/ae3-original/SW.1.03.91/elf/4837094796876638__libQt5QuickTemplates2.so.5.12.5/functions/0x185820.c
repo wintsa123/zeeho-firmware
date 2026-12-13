@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：设置 SnapMode。
 // rea decompile_all
 // name: QQuickScrollBar::setSnapMode
 // address: 0x185820

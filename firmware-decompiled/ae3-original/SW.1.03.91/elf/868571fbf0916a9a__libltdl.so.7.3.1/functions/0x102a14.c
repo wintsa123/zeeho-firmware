@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lt__malloc 的调用。
 // rea decompile_all
 // name: lt__zalloc
 // address: 0x102a14

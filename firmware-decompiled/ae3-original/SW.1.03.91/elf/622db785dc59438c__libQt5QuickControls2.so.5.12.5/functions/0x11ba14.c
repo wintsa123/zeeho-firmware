@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickImage::pixmapChange、QColor::alpha 的调用。
 // rea decompile_all
 // name: QQuickColorImage::pixmapChange
 // address: 0x11ba14

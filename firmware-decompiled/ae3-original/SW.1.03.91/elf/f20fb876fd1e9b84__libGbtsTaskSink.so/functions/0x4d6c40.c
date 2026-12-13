@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、dm_sm_write_authenticated_payload_timeout_cc 的调用。
 // rea decompile_all
 // name: dm_sm_handle_write_apt_req
 // address: 0x4d6c40

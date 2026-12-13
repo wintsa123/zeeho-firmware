@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_wsetb 的调用。
 // rea decompile_all
 // name: _IO_wdoallocbuf
 // address: 0x164710

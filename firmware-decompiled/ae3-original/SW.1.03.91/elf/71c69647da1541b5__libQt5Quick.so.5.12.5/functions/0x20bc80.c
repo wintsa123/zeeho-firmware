@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontMetrics::height。
 // rea decompile_all
 // name: <EXTERNAL>::QFontMetrics::height
 // address: 0x20bc80

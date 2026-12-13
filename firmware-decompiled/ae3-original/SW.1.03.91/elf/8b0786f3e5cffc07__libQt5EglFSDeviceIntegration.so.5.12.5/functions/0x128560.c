@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDataStream::operator>>。
 // rea decompile_all
 // name: <EXTERNAL>::QDataStream::operator>>
 // address: 0x128560

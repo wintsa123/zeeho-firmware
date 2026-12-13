@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wctype 的调用。
 // rea decompile_all
 // name: FUN_0047d46c
 // address: 0x47d46c

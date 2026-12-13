@@ -1,3 +1,4 @@
+// 功能：启动 logging。
 // rea decompile_all
 // name: start_logging
 // address: 0x2c1a58

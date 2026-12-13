@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00400770，不传入参数。
 // rea decompile_all
 // name: _INIT_0
 // address: 0x4007e0

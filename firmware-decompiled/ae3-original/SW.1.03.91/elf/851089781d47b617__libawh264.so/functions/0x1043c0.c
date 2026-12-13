@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ConfigureFrameInfoRegister。
 // rea decompile_all
 // name: H264ConfigureFrameInfoRegister
 // address: 0x1043c0

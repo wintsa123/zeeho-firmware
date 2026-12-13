@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrMblkGetLength 的调用。
 // rea decompile_all
 // name: FUN_004e1534
 // address: 0x4e1534

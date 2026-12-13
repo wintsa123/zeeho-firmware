@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 exist_daemon、LogError 的调用。
 // rea decompile_all
 // name: FUN_00432dbc
 // address: 0x432dbc

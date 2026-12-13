@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFile::exists、QString::reallocData 的调用。
 // rea decompile_all
 // name: QFileSelectorPrivate::selectionHelper
 // address: 0x279774

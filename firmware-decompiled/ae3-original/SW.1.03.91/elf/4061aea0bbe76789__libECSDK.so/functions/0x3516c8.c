@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 istream::sentry::sentry、locale::locale 的调用。
 // rea decompile_all
 // name: std::operator>>
 // address: 0x3516c8

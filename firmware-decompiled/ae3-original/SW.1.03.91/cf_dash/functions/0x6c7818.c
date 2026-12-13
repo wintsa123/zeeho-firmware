@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 posLightChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::posLightChanged
 // address: 0x6c7818

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 define_key_sp。
 // rea decompile_all
 // name: define_key
 // address: 0x12ce68

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_selem_id_sizeof、fputs 的调用。
 // rea decompile_all
 // name: FUN_0040638c
 // address: 0x40638c

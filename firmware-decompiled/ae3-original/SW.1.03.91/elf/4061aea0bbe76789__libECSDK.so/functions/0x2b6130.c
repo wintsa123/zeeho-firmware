@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ecQueue_destroy_complete。
 // rea decompile_all
 // name: ecQueue_destroy
 // address: 0x2b6130

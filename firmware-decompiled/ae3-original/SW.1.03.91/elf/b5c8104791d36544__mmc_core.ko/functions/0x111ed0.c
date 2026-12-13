@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、gpiod_to_irq 的调用。
 // rea decompile_all
 // name: mmc_gpiod_request_cd_irq
 // address: 0x111ed0

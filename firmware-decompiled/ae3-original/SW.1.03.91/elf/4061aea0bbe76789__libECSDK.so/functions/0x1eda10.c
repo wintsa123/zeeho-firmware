@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSSameAddress，不传入参数。
 // rea decompile_all
 // name: mDNSSameAddress
 // address: 0x1eda10

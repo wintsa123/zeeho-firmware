@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleStateChangeEvent 对象。
 // rea decompile_all
 // name: QAccessibleStateChangeEvent::~QAccessibleStateChangeEvent
 // address: 0x1f0834

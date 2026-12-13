@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Id3BaseExtraAlbumPic。
 // rea decompile_all
 // name: Id3BaseExtraAlbumPic
 // address: 0x10e190

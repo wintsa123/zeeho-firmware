@@ -1,3 +1,4 @@
+// 功能：构造 ReportProgressInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::ReportProgressInfo::ReportProgressInfo
 // address: 0x283768

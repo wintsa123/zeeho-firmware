@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：设置 RightPadding。
 // rea decompile_all
 // name: QQuickBasePositioner::setRightPadding
 // address: 0x373340

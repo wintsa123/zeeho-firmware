@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pop。
 // rea decompile_all
 // name: asio::detail::op_queue<asio::detail::scheduler_operation>::pop
 // address: 0x1ed440

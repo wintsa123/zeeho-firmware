@@ -1,3 +1,4 @@
+// 功能：调用 QQuickLabel::bottomInsetChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001ab1f8
 // address: 0x1ab1f8

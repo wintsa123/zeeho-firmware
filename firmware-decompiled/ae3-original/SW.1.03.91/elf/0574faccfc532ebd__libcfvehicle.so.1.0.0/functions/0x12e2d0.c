@@ -1,3 +1,4 @@
+// 功能：VehicleInfoCPListener：处理 PropertyUpdate 事件。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoCPListener::onPropertyUpdate
 // address: 0x12e2d0

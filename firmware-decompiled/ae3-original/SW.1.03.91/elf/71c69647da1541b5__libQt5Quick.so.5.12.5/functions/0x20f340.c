@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlight。
 // rea decompile_all
 // name: QQuickItemView::highlight
 // address: 0x20f340

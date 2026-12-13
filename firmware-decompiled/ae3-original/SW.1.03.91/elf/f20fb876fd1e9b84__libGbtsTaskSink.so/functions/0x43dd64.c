@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteLinkSupervTimeoutCfm 消息。
 // rea decompile_all
 // name: CsrBtCmWriteLinkSupervTimeoutCfmSer
 // address: 0x43dd64

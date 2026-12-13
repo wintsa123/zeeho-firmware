@@ -1,3 +1,4 @@
+// 功能：析构 other_error 对象。
 // rea decompile_all
 // name: nlohmann::detail::other_error::~other_error
 // address: 0x2e1488

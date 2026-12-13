@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::power::sys_power_state_t_const&)>,std::allocator<std::function<void(mmi::power::sys_power_state_t_const&)>>>::vector
 // address: 0x14f6d0

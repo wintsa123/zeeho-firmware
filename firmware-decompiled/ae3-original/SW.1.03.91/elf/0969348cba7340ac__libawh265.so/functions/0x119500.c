@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HevcCallocNormal、HevcPpsDefaultValue 的调用。
 // rea decompile_all
 // name: HevcDecodeNalPps
 // address: 0x119500

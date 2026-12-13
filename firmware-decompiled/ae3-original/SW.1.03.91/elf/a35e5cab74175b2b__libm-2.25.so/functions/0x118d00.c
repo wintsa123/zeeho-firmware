@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __lgammal_r_finite、__expl_finite 的调用。
 // rea decompile_all
 // name: FUN_00118d00
 // address: 0x118d00

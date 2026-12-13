@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getPROCID、strcmp 的调用。
 // rea decompile_all
 // name: FUN_00419d8c
 // address: 0x419d8c

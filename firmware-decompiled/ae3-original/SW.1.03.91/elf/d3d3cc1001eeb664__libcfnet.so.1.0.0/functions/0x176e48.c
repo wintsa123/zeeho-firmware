@@ -1,3 +1,4 @@
+// 功能：_Vector_base：取得元素分配器。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::net::INetObserver>,std::allocator<std::weak_ptr<mmi::net::INetObserver>>>::_M_get_Tp_allocator
 // address: 0x176e48

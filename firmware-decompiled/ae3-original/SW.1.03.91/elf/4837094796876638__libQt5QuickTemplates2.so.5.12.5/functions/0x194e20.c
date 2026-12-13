@@ -1,3 +1,4 @@
+// 功能：发出 QQuickButtonGroupAttached 的 groupChanged 信号。
 // rea decompile_all
 // name: QQuickButtonGroupAttached::groupChanged
 // address: 0x194e20

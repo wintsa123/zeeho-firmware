@@ -1,3 +1,4 @@
+// 功能：QAccessibleActionInterface：设置 FocusAction。
 // rea decompile_all
 // name: QAccessibleActionInterface::setFocusAction
 // address: 0x1f1d3c

@@ -1,3 +1,4 @@
+// 功能：析构 AteInputEventListener 对象。
 // rea decompile_all
 // name: mmi::ate::AteInputEventListener::~AteInputEventListener
 // address: 0x15f9d0

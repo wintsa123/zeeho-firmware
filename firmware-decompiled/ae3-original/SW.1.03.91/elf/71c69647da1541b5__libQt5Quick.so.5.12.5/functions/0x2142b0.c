@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positionViewAtIndex。
 // rea decompile_all
 // name: QQuickPathView::positionViewAtIndex
 // address: 0x2142b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 read_name_by_addr。
 // rea decompile_all
 // name: <EXTERNAL>::read_name_by_addr
 // address: 0x119da0

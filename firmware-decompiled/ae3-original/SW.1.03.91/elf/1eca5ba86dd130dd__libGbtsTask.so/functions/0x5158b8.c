@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBccmdGetChipVerReq 消息。
 // rea decompile_all
 // name: CsrBccmdGetChipVerReqDes
 // address: 0x5158b8

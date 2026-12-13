@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontDialogOptions::setOptions。
 // rea decompile_all
 // name: <EXTERNAL>::QFontDialogOptions::setOptions
 // address: 0x10b290

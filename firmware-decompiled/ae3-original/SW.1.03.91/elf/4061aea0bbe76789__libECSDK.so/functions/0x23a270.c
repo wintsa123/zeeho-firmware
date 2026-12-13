@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 RvPath。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setRvPath
 // address: 0x23a270

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFactoryLoader::indexOf。
 // rea decompile_all
 // name: <EXTERNAL>::QFactoryLoader::indexOf
 // address: 0x128a80

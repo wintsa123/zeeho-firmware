@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_perror。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_perror
 // address: 0x102660

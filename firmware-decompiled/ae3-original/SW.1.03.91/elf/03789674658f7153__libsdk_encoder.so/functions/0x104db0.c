@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：设置 Roi。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::setRoi
 // address: 0x104db0

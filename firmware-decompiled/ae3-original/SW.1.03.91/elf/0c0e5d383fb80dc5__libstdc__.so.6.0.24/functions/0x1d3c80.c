@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、_Rep::_S_create 的调用。
 // rea decompile_all
 // name: std::string::_M_mutate
 // address: 0x1d3c80

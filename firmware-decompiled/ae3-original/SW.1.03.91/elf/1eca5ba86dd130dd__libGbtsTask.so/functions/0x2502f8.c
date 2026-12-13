@@ -1,3 +1,4 @@
+// 功能：读取 dualmode。
 // rea decompile_all
 // name: read_dualmode
 // address: 0x2502f8

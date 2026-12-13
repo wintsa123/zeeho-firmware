@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CopyElemPosTree。
 // rea decompile_all
 // name: ECSDK_MARKUP::ElemPosTree::CopyElemPosTree
 // address: 0x1e51d0

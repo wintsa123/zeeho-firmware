@@ -1,3 +1,4 @@
+// 功能：QSGSoftwareRenderableNode：设置 ClipRegion。
 // rea decompile_all
 // name: QSGSoftwareRenderableNode::setClipRegion
 // address: 0x29ce60

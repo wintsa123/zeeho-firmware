@@ -1,3 +1,4 @@
+// 功能：将调用转交给 makeAfterSaleQueryJsonRsp，不传入参数。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::makeAfterSaleQueryJsonRsp
 // address: 0x21d950

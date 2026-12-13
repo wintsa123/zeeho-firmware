@@ -1,3 +1,4 @@
+// 功能：将调用转交给 update。
 // rea decompile_all
 // name: QSGDistanceFieldGlyphCache::update
 // address: 0x204c70

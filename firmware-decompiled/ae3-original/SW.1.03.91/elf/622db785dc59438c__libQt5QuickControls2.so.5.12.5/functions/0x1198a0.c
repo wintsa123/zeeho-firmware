@@ -1,3 +1,4 @@
+// 功能：将调用转交给 start。
 // rea decompile_all
 // name: QQuickAnimatedNode::start
 // address: 0x1198a0

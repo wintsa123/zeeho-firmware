@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_salsa20_core，不传入参数。
 // rea decompile_all
 // name: _nettle_salsa20_core
 // address: 0x108e60

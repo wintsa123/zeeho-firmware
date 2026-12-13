@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickStochasticEngine::goalSeek。
 // rea decompile_all
 // name: FUN_00388a7c
 // address: 0x388a7c

@@ -1,3 +1,4 @@
+// 功能：UpgradeExecutor：处理 Progress 事件。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::onProgress
 // address: 0x29237c

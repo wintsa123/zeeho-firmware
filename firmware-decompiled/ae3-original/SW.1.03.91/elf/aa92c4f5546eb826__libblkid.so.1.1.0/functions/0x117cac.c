@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: blkid_partlist_get_partition
 // address: 0x117cac

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 downloadSinglePackage，不传入参数。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::downloadSinglePackage
 // address: 0x21f2b0

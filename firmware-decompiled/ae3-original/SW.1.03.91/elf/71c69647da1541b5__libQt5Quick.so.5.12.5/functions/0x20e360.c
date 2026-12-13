@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QRawFont::~QRawFont。
 // rea decompile_all
 // name: <EXTERNAL>::QRawFont::~QRawFont
 // address: 0x20e360

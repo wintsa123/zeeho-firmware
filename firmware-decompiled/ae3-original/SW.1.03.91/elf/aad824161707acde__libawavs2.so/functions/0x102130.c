@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2Set10BitReg。
 // rea decompile_all
 // name: Avs2Set10BitReg
 // address: 0x102130

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 redo。
 // rea decompile_all
 // name: QQuickTextEdit::redo
 // address: 0x20e4f0

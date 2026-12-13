@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_RESP_CTX_set_status_info。
 // rea decompile_all
 // name: <EXTERNAL>::TS_RESP_CTX_set_status_info
 // address: 0x41d840

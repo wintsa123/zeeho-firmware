@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 filterPriToChar、localtime 的调用。
 // rea decompile_all
 // name: android_log_formatLogLine
 // address: 0x406a70

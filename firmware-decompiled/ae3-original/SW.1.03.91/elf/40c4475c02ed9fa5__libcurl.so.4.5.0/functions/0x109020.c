@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_STRING_new。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_STRING_new
 // address: 0x109020

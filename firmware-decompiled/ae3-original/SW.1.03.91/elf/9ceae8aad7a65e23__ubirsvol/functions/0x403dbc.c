@@ -1,3 +1,4 @@
+// 功能：调用 ioctl 并返回其结果。
 // rea decompile_all
 // name: FUN_00403dbc
 // address: 0x403dbc

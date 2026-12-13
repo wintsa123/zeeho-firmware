@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::resize、QChar::toLower 的调用。
 // rea decompile_all
 // name: QTextEngine::shapeText
 // address: 0x28a3a4

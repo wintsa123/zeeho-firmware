@@ -1,3 +1,4 @@
+// 功能：将调用转交给 actionsChanged。
 // rea decompile_all
 // name: QQuickActionGroup::actionsChanged
 // address: 0x182330

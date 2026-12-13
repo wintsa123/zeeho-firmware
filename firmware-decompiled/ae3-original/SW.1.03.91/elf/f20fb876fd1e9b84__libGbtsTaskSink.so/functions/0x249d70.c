@@ -1,3 +1,4 @@
+// 功能：写入 last_name。
 // rea decompile_all
 // name: write_last_name
 // address: 0x249d70

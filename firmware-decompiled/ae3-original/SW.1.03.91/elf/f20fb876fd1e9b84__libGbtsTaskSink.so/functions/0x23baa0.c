@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAncsAppHandleCmPrim，不传入参数。
 // rea decompile_all
 // name: CsrBtAncsAppHandleCmPrim
 // address: 0x23baa0

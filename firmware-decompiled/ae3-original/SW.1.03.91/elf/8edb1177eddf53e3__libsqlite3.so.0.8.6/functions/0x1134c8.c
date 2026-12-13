@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)param_1 + ((uint)(param_1 >> 6) & 1) * 9 & 0xf 的值。
 // rea decompile_all
 // name: FUN_001134c8
 // address: 0x1134c8

@@ -1,3 +1,4 @@
+// 功能：判断是否为 adb_interface。
 // rea decompile_all
 // name: is_adb_interface
 // address: 0x2d2d30

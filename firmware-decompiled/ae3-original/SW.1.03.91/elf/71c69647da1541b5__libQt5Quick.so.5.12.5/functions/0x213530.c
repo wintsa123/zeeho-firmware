@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverTouchCancelEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverTouchCancelEvent
 // address: 0x213530

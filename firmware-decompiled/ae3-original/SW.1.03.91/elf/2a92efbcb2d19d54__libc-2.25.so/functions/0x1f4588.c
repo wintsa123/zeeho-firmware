@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getdomainname、strncpy 的调用。
 // rea decompile_all
 // name: user2netname
 // address: 0x1f4588

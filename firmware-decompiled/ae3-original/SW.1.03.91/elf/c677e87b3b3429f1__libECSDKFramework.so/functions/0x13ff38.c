@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECFTPConnectStatus 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECFTPConnectStatus
 // address: 0x13ff38

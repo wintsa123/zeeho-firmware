@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::toLower_helper、QFactoryLoader::keyMap 的调用。
 // rea decompile_all
 // name: FUN_00249af0
 // address: 0x249af0

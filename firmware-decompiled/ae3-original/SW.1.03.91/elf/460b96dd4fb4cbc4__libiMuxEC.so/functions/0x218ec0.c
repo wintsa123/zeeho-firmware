@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、SSL_get_rbio 的调用。
 // rea decompile_all
 // name: dtls1_start_timer
 // address: 0x218ec0

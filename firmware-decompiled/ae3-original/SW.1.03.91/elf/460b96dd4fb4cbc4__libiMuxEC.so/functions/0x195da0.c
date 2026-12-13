@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__cxx11::string::swap。
 // rea decompile_all
 // name: <EXTERNAL>::std::__cxx11::string::swap
 // address: 0x195da0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Bitpos、Mp4Showbits 的调用。
 // rea decompile_all
 // name: GetSSC
 // address: 0x10f120

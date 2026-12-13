@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 SuspInfoData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendSuspInfoData
 // address: 0x1b0788

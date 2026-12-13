@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nlmsg_reserve。
 // rea decompile_all
 // name: <EXTERNAL>::nlmsg_reserve
 // address: 0x11ad20

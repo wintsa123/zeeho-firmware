@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__verify_grouping_impl
 // address: 0x3de208

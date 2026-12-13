@@ -1,3 +1,4 @@
+// 功能：QOpenGLPaintDevice：设置 尺寸。
 // rea decompile_all
 // name: QOpenGLPaintDevice::setSize
 // address: 0x3a08d0

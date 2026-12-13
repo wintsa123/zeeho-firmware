@@ -1,3 +1,4 @@
+// 功能：调用 RmSpace 并返回其结果。
 // rea decompile_all
 // name: RmSpace
 // address: 0x103970

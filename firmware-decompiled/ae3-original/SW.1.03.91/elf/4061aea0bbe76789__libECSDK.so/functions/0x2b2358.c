@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、qrcodegen_getSize 的调用。
 // rea decompile_all
 // name: FUN_002b2358
 // address: 0x2b2358

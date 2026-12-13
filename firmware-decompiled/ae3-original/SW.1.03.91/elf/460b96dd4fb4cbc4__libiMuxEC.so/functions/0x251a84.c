@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_ex_i2d、ASN1_object_size 的调用。
 // rea decompile_all
 // name: FUN_00251a84
 // address: 0x251a84

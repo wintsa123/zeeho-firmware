@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getsockname、calloc 的调用。
 // rea decompile_all
 // name: mnl_socket_fdopen
 // address: 0x101d10

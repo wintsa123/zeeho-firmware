@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 lrintf。
 // rea decompile_all
 // name: <EXTERNAL>::lrintf
 // address: 0x104c70

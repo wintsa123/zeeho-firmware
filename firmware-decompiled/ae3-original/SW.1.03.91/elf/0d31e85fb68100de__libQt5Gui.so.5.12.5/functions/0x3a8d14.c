@@ -1,3 +1,4 @@
+// 功能：QOpenGLEngineShaderManager：设置 CompositionMode。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::setCompositionMode
 // address: 0x3a8d14

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegion::isNull。
 // rea decompile_all
 // name: <EXTERNAL>::QRegion::isNull
 // address: 0x1282c0

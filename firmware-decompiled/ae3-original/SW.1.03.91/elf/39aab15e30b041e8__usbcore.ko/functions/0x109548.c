@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_remote_wakeup 的调用。
 // rea decompile_all
 // name: FUN_00109548
 // address: 0x109548

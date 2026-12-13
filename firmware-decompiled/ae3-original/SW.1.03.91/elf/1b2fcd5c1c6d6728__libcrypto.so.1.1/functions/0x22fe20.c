@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 CRYPTO_ccm128_encrypt。
 // rea decompile_all
 // name: FUN_0022fe20
 // address: 0x22fe20

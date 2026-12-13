@@ -1,3 +1,4 @@
+// 功能：将调用转交给 drainReusableItemsPool。
 // rea decompile_all
 // name: QQmlTableInstanceModel::drainReusableItemsPool
 // address: 0x1b64f0

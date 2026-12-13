@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 Focus。
 // rea decompile_all
 // name: QQuickItem::setFocus
 // address: 0x2ba0d4

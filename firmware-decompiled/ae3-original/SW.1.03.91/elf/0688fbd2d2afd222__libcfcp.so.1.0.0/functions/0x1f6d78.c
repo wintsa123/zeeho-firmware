@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 mmi::cp::CpManagerService::onChannelProperty。
 // rea decompile_all
 // name: FUN_001f6d78
 // address: 0x1f6d78

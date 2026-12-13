@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 uc_mgr_scan_master_configs、strcmp 的调用。
 // rea decompile_all
 // name: snd_use_case_get_list
 // address: 0x1a7328

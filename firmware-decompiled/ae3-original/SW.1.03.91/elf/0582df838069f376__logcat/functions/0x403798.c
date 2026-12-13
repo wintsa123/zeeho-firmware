@@ -1,3 +1,4 @@
+// 功能：构造 queued_entry_t 对象。
 // rea decompile_all
 // name: queued_entry_t::queued_entry_t
 // address: 0x403798

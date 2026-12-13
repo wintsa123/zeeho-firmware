@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __snd_pcm_mmap_begin、snd1_pcm_mmap_appl_forward 的调用。
 // rea decompile_all
 // name: FUN_00194318
 // address: 0x194318

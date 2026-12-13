@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、of_parse_phandle 的调用。
 // rea decompile_all
 // name: mmc_pwrseq_alloc
 // address: 0x112440

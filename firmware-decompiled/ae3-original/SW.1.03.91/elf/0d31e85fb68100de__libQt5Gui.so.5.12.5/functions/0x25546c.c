@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage 的调用。
 // rea decompile_all
 // name: QPlatformPixmap::copy
 // address: 0x25546c

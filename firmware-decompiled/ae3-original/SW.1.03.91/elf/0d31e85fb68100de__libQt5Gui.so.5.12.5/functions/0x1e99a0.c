@@ -1,3 +1,4 @@
+// 功能：将调用转交给 virtualGeometryChanged。
 // rea decompile_all
 // name: QScreen::virtualGeometryChanged
 // address: 0x1e99a0

@@ -1,3 +1,4 @@
+// 功能：调用 SSL_set_session_id_context 并返回其结果。
 // rea decompile_all
 // name: SSL_set_session_id_context
 // address: 0x191d40

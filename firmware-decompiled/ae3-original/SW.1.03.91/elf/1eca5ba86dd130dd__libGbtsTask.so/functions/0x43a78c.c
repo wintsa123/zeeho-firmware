@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmRoleChangeInd 消息。
 // rea decompile_all
 // name: CsrBtCmRoleChangeIndSer
 // address: 0x43a78c

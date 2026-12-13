@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _dl_tls_get_addr_soft
 // address: 0x1107e8

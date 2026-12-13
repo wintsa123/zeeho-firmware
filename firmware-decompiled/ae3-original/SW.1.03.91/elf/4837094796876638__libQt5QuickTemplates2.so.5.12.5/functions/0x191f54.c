@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：设置 Palette。
 // rea decompile_all
 // name: QQuickApplicationWindow::setPalette
 // address: 0x191f54

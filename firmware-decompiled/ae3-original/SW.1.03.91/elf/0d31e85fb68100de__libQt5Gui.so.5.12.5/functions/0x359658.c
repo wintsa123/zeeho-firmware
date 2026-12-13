@@ -1,3 +1,4 @@
+// 功能：QPen：设置 宽度。
 // rea decompile_all
 // name: QPen::setWidth
 // address: 0x359658

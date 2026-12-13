@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_check_version。
 // rea decompile_all
 // name: FUN_0010e83c
 // address: 0x10e83c

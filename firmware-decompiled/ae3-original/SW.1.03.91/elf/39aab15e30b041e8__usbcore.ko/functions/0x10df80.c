@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_remove_ep_devs 的调用。
 // rea decompile_all
 // name: FUN_0010df80
 // address: 0x10df80

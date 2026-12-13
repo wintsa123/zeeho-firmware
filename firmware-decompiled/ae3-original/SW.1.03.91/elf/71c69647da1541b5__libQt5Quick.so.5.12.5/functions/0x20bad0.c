@@ -1,3 +1,4 @@
+// 功能：将调用转交给 minimumPixelSize。
 // rea decompile_all
 // name: QQuickText::minimumPixelSize
 // address: 0x20bad0

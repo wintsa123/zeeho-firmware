@@ -1,3 +1,4 @@
+// 功能：QRawFont：设置 PixelSize。
 // rea decompile_all
 // name: QRawFont::setPixelSize
 // address: 0x2cc954

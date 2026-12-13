@@ -1,3 +1,4 @@
+// 功能：QSequentialAnimationGroup：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSequentialAnimationGroup::metaObject
 // address: 0x1993a4

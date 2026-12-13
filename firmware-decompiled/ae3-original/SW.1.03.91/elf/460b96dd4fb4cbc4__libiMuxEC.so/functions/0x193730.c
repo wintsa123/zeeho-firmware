@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_bin_init，不传入参数。
 // rea decompile_all
 // name: plist_bin_init
 // address: 0x193730

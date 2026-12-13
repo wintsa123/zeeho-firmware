@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmBnepExtendedMulticastDataReq 消息。
 // rea decompile_all
 // name: CsrBtCmBnepExtendedMulticastDataReqSer
 // address: 0x42fbd0

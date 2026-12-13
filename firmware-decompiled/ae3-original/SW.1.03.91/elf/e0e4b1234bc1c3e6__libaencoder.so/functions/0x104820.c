@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bin_search_StepSize，不传入参数。
 // rea decompile_all
 // name: bin_search_StepSize
 // address: 0x104820

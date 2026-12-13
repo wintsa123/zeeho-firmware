@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x168。
 // rea decompile_all
 // name: QLocale::languageToString
 // address: 0x1e0718

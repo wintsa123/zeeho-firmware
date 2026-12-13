@@ -1,3 +1,4 @@
+// 功能：QPen：判断是否为 Solid。
 // rea decompile_all
 // name: QPen::isSolid
 // address: 0x358f74

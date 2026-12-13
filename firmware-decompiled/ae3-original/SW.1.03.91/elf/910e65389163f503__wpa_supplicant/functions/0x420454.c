@@ -1,3 +1,4 @@
+// 功能：通过函数指针 param_1[4] 转发调用。
 // rea decompile_all
 // name: FUN_00420454
 // address: 0x420454

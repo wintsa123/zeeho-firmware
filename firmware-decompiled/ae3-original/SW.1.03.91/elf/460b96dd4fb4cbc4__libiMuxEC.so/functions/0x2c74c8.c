@@ -1,3 +1,4 @@
+// 功能：调用 PEM_ASN1_read 并返回其结果。
 // rea decompile_all
 // name: PEM_read_PKCS8
 // address: 0x2c74c8

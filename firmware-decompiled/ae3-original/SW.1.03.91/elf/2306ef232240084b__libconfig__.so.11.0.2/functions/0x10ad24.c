@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、atoi 的调用。
 // rea decompile_all
 // name: config_setting_lookup
 // address: 0x10ad24

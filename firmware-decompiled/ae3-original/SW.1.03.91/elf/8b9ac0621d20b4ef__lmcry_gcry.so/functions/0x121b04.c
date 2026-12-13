@@ -1,3 +1,4 @@
+// 功能：读取 TimeReported。
 // rea decompile_all
 // name: getTimeReported
 // address: 0x121b04

@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：发出 RedoAvailable。
 // rea decompile_all
 // name: QTextDocumentPrivate::emitRedoAvailable
 // address: 0x1e8490

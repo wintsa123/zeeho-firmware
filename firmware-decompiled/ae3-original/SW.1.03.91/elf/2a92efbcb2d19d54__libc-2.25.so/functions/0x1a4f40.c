@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、strnlen 的调用。
 // rea decompile_all
 // name: fnmatch
 // address: 0x1a4f40

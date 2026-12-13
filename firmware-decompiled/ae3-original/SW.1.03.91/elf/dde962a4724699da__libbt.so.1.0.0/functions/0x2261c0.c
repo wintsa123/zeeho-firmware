@@ -1,3 +1,4 @@
+// 功能：构造 __shared_count 对象。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<mmi::utils::CFFuture<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>,std::allocator<mmi::utils::CFFuture<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>>,std::shared_ptr<mmi::utils::CFSharedState<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>>&>
 // address: 0x2261c0

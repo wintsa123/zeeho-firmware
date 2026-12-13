@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、open 的调用。
 // rea decompile_all
 // name: _snd_open_subdev
 // address: 0x104738

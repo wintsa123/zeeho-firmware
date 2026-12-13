@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_repacketizer_cat，不传入参数。
 // rea decompile_all
 // name: opus_repacketizer_cat
 // address: 0x106170

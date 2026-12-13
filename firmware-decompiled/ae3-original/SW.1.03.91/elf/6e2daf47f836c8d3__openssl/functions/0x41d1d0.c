@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_init。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_init
 // address: 0x41d1d0

@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 Options。
 // rea decompile_all
 // name: QSurfaceFormat::setOptions
 // address: 0x204a90

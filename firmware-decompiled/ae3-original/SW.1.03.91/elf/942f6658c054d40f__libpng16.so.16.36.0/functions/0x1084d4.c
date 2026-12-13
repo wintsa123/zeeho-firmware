@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 png_set_gAMA_fixed。
 // rea decompile_all
 // name: FUN_001084d4
 // address: 0x1084d4

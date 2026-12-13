@@ -1,3 +1,4 @@
+// 功能：将调用转交给 linux_enumerate_device，不传入参数。
 // rea decompile_all
 // name: linux_enumerate_device
 // address: 0x104be0

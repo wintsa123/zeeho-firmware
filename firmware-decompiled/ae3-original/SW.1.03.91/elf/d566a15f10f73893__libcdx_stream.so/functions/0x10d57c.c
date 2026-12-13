@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 flag | 4。
 // rea decompile_all
 // name: __CdxHttpStreamAttribute
 // address: 0x10d57c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_ripemd160_init，不传入参数。
 // rea decompile_all
 // name: nettle_ripemd160_init
 // address: 0x109460

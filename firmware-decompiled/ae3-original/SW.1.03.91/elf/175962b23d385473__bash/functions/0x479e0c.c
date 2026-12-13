@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ttgetattr 的调用。
 // rea decompile_all
 // name: ttsave
 // address: 0x479e0c

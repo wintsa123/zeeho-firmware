@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 signalCallWaiting 信号。
 // rea decompile_all
 // name: BtPhoneData::signalCallWaiting
 // address: 0x6c19b8

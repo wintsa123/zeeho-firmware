@@ -1,3 +1,4 @@
+// 功能：构造 QQuickShape 对象。
 // rea decompile_all
 // name: QQuickShape::QQuickShape
 // address: 0x112fb4

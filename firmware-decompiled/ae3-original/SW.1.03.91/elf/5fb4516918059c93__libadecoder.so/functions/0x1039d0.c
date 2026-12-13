@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x400000。
 // rea decompile_all
 // name: AudioStreamBufferSize
 // address: 0x1039d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScSspKeypressNotificationReqBondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScSspKeypressNotificationReqBondingS
 // address: 0x23ebb0

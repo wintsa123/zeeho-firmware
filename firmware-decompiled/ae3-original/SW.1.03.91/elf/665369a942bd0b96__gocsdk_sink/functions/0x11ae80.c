@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 write_reset_status。
 // rea decompile_all
 // name: <EXTERNAL>::write_reset_status
 // address: 0x11ae80

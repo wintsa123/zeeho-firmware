@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 service_client_factory_start_service 的调用。
 // rea decompile_all
 // name: np_client_start_service
 // address: 0x1cfc98

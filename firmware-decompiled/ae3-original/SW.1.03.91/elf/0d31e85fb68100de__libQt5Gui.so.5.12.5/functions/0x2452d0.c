@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)this + 9) 的值。
 // rea decompile_all
 // name: QImageReader::decideFormatFromContent
 // address: 0x2452d0

@@ -1,3 +1,4 @@
+// 功能：Arg：解析 int_cradix。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_int_cradix
 // address: 0x10541c

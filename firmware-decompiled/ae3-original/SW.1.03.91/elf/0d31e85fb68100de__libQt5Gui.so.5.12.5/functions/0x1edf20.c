@@ -1,3 +1,4 @@
+// 功能：析构 QTouchDevice 对象。
 // rea decompile_all
 // name: QTouchDevice::~QTouchDevice
 // address: 0x1edf20

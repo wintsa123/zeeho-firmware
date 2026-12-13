@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar2 与掩码 0x400 按位与的结果是否为零。
 // rea decompile_all
 // name: BKV_JumpToKey
 // address: 0x4f358c

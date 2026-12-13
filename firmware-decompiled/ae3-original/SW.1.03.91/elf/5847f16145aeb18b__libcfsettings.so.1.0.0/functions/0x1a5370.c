@@ -1,3 +1,4 @@
+// 功能：构造 ISettingsManager 对象。
 // rea decompile_all
 // name: mmi::settings::ISettingsManager::ISettingsManager
 // address: 0x1a5370

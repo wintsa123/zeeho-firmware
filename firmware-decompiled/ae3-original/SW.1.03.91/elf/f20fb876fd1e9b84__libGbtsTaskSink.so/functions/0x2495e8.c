@@ -1,3 +1,4 @@
+// 功能：写入 a2dp_stream_mode。
 // rea decompile_all
 // name: write_a2dp_stream_mode
 // address: 0x2495e8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspCancelTconfTimer，不传入参数。
 // rea decompile_all
 // name: CsrAbcspCancelTconfTimer
 // address: 0x10d910

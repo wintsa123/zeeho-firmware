@@ -1,3 +1,4 @@
+// 功能：QJSValue：设置 Prototype。
 // rea decompile_all
 // name: QJSValue::setPrototype
 // address: 0x21367c

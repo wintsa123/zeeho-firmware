@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTAG，不传入参数。
 // rea decompile_all
 // name: getTAG
 // address: 0x115c20

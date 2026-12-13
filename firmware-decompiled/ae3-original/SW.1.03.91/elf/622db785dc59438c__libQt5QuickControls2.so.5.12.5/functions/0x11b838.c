@@ -1,3 +1,4 @@
+// 功能：构造 QQuickColorImage 对象。
 // rea decompile_all
 // name: QQuickColorImage::QQuickColorImage
 // address: 0x11b838

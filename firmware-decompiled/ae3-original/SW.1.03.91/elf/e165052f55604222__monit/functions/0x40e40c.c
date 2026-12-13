@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 File_exist、File_isExecutable 的调用。
 // rea decompile_all
 // name: FUN_0040e40c
 // address: 0x40e40c

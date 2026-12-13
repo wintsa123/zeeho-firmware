@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：发送 CarStatus。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::sendCarStatus
 // address: 0x150228

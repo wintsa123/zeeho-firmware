@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NEON_rev32、NEON_sha1c 的调用。
 // rea decompile_all
 // name: FUN_001ed140
 // address: 0x1ed140

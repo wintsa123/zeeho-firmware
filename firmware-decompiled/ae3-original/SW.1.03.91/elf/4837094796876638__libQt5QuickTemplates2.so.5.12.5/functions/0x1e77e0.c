@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextArea 的 implicitWidthChanged3 信号。
 // rea decompile_all
 // name: QQuickTextArea::implicitWidthChanged3
 // address: 0x1e77e0

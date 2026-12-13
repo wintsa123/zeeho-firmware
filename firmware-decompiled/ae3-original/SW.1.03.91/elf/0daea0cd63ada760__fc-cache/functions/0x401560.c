@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcConfigGetCacheDirs。
 // rea decompile_all
 // name: <EXTERNAL>::FcConfigGetCacheDirs
 // address: 0x401560

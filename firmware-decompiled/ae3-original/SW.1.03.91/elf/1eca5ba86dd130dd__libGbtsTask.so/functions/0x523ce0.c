@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketTcpNewCfm 消息。
 // rea decompile_all
 // name: CsrIpSocketTcpNewCfmSer
 // address: 0x523ce0

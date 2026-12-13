@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Json::OurReader::currentValue
 // address: 0x17dff8

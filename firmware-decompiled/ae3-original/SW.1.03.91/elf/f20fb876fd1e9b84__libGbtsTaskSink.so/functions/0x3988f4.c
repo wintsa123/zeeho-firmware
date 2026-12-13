@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtAvMessagePut 的调用。
 // rea decompile_all
 // name: CsrBtAvSuspendCfmSend
 // address: 0x3988f4

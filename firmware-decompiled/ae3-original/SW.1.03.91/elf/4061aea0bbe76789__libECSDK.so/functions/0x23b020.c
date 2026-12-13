@@ -1,3 +1,4 @@
+// 功能：ECContext：更新 ECConfig。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::updateECConfig
 // address: 0x23b020

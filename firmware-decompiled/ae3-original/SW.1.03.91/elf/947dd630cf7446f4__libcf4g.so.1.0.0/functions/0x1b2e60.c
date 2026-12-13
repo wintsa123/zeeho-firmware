@@ -1,3 +1,4 @@
+// 功能：析构 MaintainInfo 对象。
 // rea decompile_all
 // name: mmi::four_g::MaintainInfo::~MaintainInfo
 // address: 0x1b2e60

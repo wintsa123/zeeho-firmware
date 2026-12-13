@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _obstack_newchunk、__assert_fail 的调用。
 // rea decompile_all
 // name: obstack_vprintf
 // address: 0x168e60

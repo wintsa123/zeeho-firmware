@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LogMsgWithLevel，不传入参数。
 // rea decompile_all
 // name: LogMsgWithLevel
 // address: 0x1ea640

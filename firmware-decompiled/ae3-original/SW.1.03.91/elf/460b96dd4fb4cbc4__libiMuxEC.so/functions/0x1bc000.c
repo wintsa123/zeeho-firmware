@@ -1,3 +1,4 @@
+// 功能：析构 input_stream_adapter 对象。
 // rea decompile_all
 // name: nlohmann::detail::input_stream_adapter::~input_stream_adapter
 // address: 0x1bc000

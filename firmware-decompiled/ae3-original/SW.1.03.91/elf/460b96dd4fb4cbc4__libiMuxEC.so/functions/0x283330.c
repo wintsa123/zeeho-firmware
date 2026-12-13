@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DES_decrypt3、DES_encrypt3 的调用。
 // rea decompile_all
 // name: DES_ecb3_encrypt
 // address: 0x283330

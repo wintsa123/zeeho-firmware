@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isArray。
 // rea decompile_all
 // name: QJsonDocument::isArray
 // address: 0x1884d0

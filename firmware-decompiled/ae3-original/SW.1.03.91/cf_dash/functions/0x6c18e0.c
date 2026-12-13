@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 contactNameChanged 信号。
 // rea decompile_all
 // name: BtPhoneData::contactNameChanged
 // address: 0x6c18e0

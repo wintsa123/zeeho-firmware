@@ -1,3 +1,4 @@
+// 功能：析构 function 对象。
 // rea decompile_all
 // name: std::function<void(std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>const&)>::~function
 // address: 0x2352b0

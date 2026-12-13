@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qReallocAligned。
 // rea decompile_all
 // name: qReallocAligned
 // address: 0x18e940

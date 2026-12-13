@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changeVTableImpl。
 // rea decompile_all
 // name: QV4::Heap::InternalClass::changeVTableImpl
 // address: 0x1af290

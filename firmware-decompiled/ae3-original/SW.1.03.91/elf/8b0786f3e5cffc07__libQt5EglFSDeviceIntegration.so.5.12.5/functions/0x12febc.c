@@ -1,3 +1,4 @@
+// 功能：QEglFSCursor：设置 CurrentCursor。
 // rea decompile_all
 // name: QEglFSCursor::setCurrentCursor
 // address: 0x12febc

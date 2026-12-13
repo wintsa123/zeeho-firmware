@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_string_value、setup_ignore_patterns 的调用。
 // rea decompile_all
 // name: setup_glob_ignore
 // address: 0x44e984

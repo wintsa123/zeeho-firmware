@@ -1,3 +1,4 @@
+// 功能：NetManagerService：通知 OtaInvalidFile。
 // rea decompile_all
 // name: mmi::net::NetManagerService::notifyOtaInvalidFile
 // address: 0x165ccc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_cleanup、OPENSSL_cleanse 的调用。
 // rea decompile_all
 // name: CMAC_CTX_cleanup
 // address: 0x2d0890

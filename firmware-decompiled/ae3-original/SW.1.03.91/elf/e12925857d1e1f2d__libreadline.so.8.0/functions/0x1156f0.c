@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_kill_kbd_macro，不传入参数。
 // rea decompile_all
 // name: _rl_kill_kbd_macro
 // address: 0x1156f0

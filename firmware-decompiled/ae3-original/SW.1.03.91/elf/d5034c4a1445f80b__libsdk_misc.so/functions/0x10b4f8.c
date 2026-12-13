@@ -1,3 +1,4 @@
+// 功能：VectorImpl：追加 Vector。
 // rea decompile_all
 // name: android::VectorImpl::appendVector
 // address: 0x10b4f8

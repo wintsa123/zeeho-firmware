@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_MEM_new 的调用。
 // rea decompile_all
 // name: BUF_MEM_new_ex
 // address: 0x1ac76c

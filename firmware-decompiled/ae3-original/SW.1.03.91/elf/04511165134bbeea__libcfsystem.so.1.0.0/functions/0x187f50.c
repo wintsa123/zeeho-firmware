@@ -1,3 +1,4 @@
+// 功能：析构 unordered_map 对象。
 // rea decompile_all
 // name: std::unordered_map<mmi::system::VcdmInternalModuleEnum,mmi::system::VcdmInternalVersion,std::hash<mmi::system::VcdmInternalModuleEnum>,std::equal_to<mmi::system::VcdmInternalModuleEnum>,std::allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,mmi::system::VcdmInternalVersion>>>::~unordered_map
 // address: 0x187f50

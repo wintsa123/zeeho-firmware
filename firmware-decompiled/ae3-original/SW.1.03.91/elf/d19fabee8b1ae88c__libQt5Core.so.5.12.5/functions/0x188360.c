@@ -1,3 +1,4 @@
+// 功能：将调用转交给 simplified_helper。
 // rea decompile_all
 // name: QString::simplified_helper
 // address: 0x188360

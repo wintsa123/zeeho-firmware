@@ -1,3 +1,4 @@
+// 功能：读取 QQuickItem 的y 坐标。
 // rea decompile_all
 // name: QQuickItem::y
 // address: 0x2b1bf4

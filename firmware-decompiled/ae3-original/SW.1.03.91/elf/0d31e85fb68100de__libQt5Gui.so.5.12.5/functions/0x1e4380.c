@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancel。
 // rea decompile_all
 // name: QBasicDrag::cancel
 // address: 0x1e4380

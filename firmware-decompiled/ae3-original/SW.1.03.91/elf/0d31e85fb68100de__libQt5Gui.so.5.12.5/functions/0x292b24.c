@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 PreeditArea。
 // rea decompile_all
 // name: QTextLayout::setPreeditArea
 // address: 0x292b24

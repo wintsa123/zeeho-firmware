@@ -1,3 +1,4 @@
+// 功能：QQuickPixmap：判断是否为 Error。
 // rea decompile_all
 // name: QQuickPixmap::isError
 // address: 0x23d8d8

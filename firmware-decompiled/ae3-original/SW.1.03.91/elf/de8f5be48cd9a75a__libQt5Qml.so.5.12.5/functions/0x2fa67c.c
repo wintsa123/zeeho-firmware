@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObjectBuilder::setClassName、SUB81 的调用。
 // rea decompile_all
 // name: QQmlPropertyCache::toMetaObjectBuilder
 // address: 0x2fa67c

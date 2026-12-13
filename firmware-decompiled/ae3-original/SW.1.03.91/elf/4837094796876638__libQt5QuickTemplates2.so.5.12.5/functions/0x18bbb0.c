@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickAbstractButtonPrivate::findCheckedButton、setChecked 的调用。
 // rea decompile_all
 // name: QQuickAbstractButton::buttonChange
 // address: 0x18bbb0

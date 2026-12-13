@@ -1,3 +1,4 @@
+// 功能：EventManager：移除 AllListener。
 // rea decompile_all
 // name: CarbitECSDK::EventManager::removeAllListener
 // address: 0x244828

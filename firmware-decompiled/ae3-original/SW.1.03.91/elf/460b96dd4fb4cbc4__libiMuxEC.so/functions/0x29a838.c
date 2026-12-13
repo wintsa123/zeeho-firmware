@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x20 处的字段。
 // rea decompile_all
 // name: BN_BLINDING_get_thread_id
 // address: 0x29a838

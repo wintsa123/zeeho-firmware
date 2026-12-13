@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAccessible::isActive、QObject::property 的调用。
 // rea decompile_all
 // name: QQuickControl::accessibleProperty
 // address: 0x1a0184

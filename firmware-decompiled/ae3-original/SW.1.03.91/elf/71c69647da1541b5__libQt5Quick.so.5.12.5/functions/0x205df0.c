@@ -1,3 +1,4 @@
+// 功能：构造 QQuickNumberAnimation 对象。
 // rea decompile_all
 // name: QQuickNumberAnimation::QQuickNumberAnimation
 // address: 0x205df0

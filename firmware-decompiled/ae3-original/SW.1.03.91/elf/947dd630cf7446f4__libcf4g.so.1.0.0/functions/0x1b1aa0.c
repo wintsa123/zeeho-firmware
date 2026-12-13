@@ -1,3 +1,4 @@
+// 功能：FourGCPListener：处理 ChannelStatusUpdate 事件。
 // rea decompile_all
 // name: mmi::four_g::FourGCPListener::onChannelStatusUpdate
 // address: 0x1b1aa0

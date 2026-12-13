@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reset。
 // rea decompile_all
 // name: asio::executor_work_guard<asio::io_context::basic_executor_type<std::allocator<void>,0ul>,void,void>::reset
 // address: 0x1e5050

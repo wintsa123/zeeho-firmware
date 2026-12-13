@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::function<void(mmi::weather::LocationInfo_const&)>>::destroy<std::function<void(mmi::weather::LocationInfo_const&)>>
 // address: 0x181800

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::theme::ThemeManagerService::ThemeManagerService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::theme::ThemeManagerService::ThemeManagerService
 // address: 0x4191f0

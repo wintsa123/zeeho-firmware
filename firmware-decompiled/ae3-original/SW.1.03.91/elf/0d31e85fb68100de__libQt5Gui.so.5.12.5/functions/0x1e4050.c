@@ -1,3 +1,4 @@
+// 功能：构造 QImageReader 对象。
 // rea decompile_all
 // name: QImageReader::QImageReader
 // address: 0x1e4050

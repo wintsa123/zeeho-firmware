@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __issignalingl 的调用。
 // rea decompile_all
 // name: canonicalizel
 // address: 0x1298b0

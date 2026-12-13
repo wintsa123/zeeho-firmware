@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param_1 分派处理分支。
 // rea decompile_all
 // name: xtables_set_nfproto
 // address: 0x103d2c

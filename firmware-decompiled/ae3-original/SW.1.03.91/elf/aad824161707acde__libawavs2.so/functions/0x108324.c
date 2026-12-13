@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMemCopy、CdcMemFlushCache 的调用。
 // rea decompile_all
 // name: Avs2UpdateRefFrameToEntryPointBuf
 // address: 0x108324

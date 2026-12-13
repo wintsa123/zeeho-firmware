@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: atbm_set_tim_work
 // address: 0x15d198

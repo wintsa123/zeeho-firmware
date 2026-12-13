@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_005f87f0。
 // rea decompile_all
 // name: QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Construct
 // address: 0x5fc7e0

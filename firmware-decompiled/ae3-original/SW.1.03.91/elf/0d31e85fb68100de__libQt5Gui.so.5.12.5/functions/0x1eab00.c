@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doInit。
 // rea decompile_all
 // name: QPixmap::doInit
 // address: 0x1eab00

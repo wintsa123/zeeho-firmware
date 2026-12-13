@@ -1,3 +1,4 @@
+// 功能：QStringListModel：设置 StringList。
 // rea decompile_all
 // name: QStringListModel::setStringList
 // address: 0x2bbdf0

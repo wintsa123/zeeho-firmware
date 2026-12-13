@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::Value::asBool。
 // rea decompile_all
 // name: <EXTERNAL>::Json::Value::asBool
 // address: 0x220a50

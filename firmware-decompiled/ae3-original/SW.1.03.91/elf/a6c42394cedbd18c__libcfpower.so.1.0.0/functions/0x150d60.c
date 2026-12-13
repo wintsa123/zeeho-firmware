@@ -1,3 +1,4 @@
+// 功能：optional：执行赋值操作。
 // rea decompile_all
 // name: std::optional<mmi::power::sys_power_state_t>::operator=
 // address: 0x150d60

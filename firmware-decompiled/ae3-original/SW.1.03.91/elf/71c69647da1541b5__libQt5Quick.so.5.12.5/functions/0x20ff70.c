@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 ActiveFocusOnTab。
 // rea decompile_all
 // name: QQuickItem::setActiveFocusOnTab
 // address: 0x20ff70

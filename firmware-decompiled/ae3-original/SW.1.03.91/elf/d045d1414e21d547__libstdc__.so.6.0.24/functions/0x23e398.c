@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 1。
 // rea decompile_all
 // name: std::__cxx11::string::_S_assign
 // address: 0x23e398

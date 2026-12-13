@@ -1,3 +1,4 @@
+// 功能：将调用转交给 attachment。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::attachment
 // address: 0x1e0e20

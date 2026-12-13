@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012d100。
 // rea decompile_all
 // name: _nc_is_dir_path
 // address: 0x124ae0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_lib_error_string、ERR_func_error_string 的调用。
 // rea decompile_all
 // name: ERR_error_string_n
 // address: 0x23ee50

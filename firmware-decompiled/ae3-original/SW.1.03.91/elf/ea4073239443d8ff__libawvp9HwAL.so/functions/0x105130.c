@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9TileInit。
 // rea decompile_all
 // name: Vp9TileInit
 // address: 0x105130

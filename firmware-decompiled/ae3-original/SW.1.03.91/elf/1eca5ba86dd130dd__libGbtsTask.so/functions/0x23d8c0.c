@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_vcard_end，不传入参数。
 // rea decompile_all
 // name: ap_send_vcard_end
 // address: 0x23d8c0

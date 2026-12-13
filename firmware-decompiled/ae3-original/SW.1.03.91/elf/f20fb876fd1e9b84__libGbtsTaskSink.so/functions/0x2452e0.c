@@ -1,3 +1,4 @@
+// 功能：处理 MapcGetMessageListingInd。
 // rea decompile_all
 // name: handleMapcGetMessageListingInd
 // address: 0x2452e0

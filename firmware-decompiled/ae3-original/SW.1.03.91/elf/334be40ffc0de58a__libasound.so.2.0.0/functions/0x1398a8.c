@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_make 的调用。
 // rea decompile_all
 // name: snd_config_imake_integer64
 // address: 0x1398a8

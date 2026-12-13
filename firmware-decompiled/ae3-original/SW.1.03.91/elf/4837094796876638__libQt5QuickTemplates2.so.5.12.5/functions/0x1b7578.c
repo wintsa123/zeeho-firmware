@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fontChanged。
 // rea decompile_all
 // name: QQuickPopup::fontChange
 // address: 0x1b7578

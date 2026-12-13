@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、Json::Value::Value 的调用。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::getSEConfig[abi:cxx11]
 // address: 0x158590

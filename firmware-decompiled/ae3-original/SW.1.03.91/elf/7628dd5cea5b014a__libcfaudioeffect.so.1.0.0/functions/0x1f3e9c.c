@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_h1 的调用。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<mmi::audio::OperateID,std::pair<mmi::audio::OperateID_const,std::shared_ptr<mmi::audio::EffectStrategy>>,std::__detail::_Select1st,std::hash<mmi::audio::OperateID>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_hash_code
 // address: 0x1f3e9c

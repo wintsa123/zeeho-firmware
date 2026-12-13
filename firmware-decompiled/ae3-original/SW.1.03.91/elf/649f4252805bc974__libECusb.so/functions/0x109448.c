@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010f220、FUN_00108530。
 // rea decompile_all
 // name: libusb_get_config_descriptor_by_value
 // address: 0x109448

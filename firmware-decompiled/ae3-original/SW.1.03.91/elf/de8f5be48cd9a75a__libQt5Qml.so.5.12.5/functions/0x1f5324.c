@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::endsWith、QString::mid 的调用。
 // rea decompile_all
 // name: QmlIR::PropertyResolver::signal
 // address: 0x1f5324

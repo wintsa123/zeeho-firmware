@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapeRadialGradient 的 centerYChanged 信号。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::centerYChanged
 // address: 0x112674

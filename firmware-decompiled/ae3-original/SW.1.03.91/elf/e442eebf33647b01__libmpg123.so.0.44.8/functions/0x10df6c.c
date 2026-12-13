@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mpg123_safe_buffer 的调用。
 // rea decompile_all
 // name: mpg123_outblock
 // address: 0x10df6c

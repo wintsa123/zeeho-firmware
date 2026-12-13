@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalImageNode：设置 Mirror。
 // rea decompile_all
 // name: QSGBasicInternalImageNode::setMirror
 // address: 0x27d0c8

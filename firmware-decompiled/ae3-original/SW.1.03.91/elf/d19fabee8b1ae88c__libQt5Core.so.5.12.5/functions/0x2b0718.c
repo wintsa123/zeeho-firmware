@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002b7004。
 // rea decompile_all
 // name: QSortFilterProxyModel::filterCaseSensitivity
 // address: 0x2b0718

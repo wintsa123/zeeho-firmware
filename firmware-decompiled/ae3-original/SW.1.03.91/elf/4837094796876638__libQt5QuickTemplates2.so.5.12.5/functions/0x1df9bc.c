@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenuItem 的 subMenuChanged 信号。
 // rea decompile_all
 // name: QQuickMenuItem::subMenuChanged
 // address: 0x1df9bc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_heartbeat_allowed，不传入参数。
 // rea decompile_all
 // name: gnutls_heartbeat_allowed
 // address: 0x12eb20

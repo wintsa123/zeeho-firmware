@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_V2::__rotate<int*>
 // address: 0x18a4e0

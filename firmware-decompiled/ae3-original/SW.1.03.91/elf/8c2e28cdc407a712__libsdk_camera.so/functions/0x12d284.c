@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 captureThread 的调用。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoCaptureThread::threadLoop
 // address: 0x12d284

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTimer::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QTimer::qt_metacall
 // address: 0x203d90

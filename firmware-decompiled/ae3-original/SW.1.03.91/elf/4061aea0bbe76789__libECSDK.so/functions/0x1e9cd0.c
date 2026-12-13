@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveUpdateReportResponse。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::resolveUpdateReportResponse
 // address: 0x1e9cd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 access、__xstat 的调用。
 // rea decompile_all
 // name: patch_qcom_get_addr_from_file
 // address: 0x1de7d8

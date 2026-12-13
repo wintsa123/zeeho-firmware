@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activate，不传入参数。
 // rea decompile_all
 // name: QSGMaterialShader::activate
 // address: 0x209bb0

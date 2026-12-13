@@ -1,3 +1,4 @@
+// 功能：将调用转交给 connectFinished。
 // rea decompile_all
 // name: QQuickPixmap::connectFinished
 // address: 0x213aa0

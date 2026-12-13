@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::clear、QByteArray::append 的调用。
 // rea decompile_all
 // name: QLocaleData::validateChars
 // address: 0x1e0bf0

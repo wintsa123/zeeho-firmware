@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 COMP_compress_block 的调用。
 // rea decompile_all
 // name: ssl3_do_compress
 // address: 0x210cc0

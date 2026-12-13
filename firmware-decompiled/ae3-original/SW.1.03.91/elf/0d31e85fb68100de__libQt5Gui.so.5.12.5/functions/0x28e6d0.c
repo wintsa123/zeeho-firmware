@@ -1,3 +1,4 @@
+// 功能：QTextEngine：添加 RequiredBoundaries。
 // rea decompile_all
 // name: QTextEngine::addRequiredBoundaries
 // address: 0x28e6d0

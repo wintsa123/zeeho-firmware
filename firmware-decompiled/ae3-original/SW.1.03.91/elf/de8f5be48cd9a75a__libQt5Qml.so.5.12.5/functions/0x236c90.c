@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c6cf4。
 // rea decompile_all
 // name: QV4::Heap::Object::markObjects
 // address: 0x236c90

@@ -1,3 +1,4 @@
+// 功能：调用 deparseEncInputBuffer 并返回其结果。
 // rea decompile_all
 // name: deparseEncInputBuffer
 // address: 0x1027b0

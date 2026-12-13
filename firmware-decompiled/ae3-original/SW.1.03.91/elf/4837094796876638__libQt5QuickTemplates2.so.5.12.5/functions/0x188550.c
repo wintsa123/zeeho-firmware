@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTransition::animations。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTransition::animations
 // address: 0x188550

@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：查询 ValueDelimiter。
 // rea decompile_all
 // name: QUrlQuery::queryValueDelimiter
 // address: 0x273694

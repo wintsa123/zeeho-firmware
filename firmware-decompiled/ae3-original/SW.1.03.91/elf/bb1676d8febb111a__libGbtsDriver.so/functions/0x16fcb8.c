@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00481ca8。
 // rea decompile_all
 // name: driver_is_flow_control
 // address: 0x16fcb8

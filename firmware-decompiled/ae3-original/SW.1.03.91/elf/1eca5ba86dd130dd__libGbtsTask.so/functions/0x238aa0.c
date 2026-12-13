@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfSendBtInputCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtHfSendBtInputCfm
 // address: 0x238aa0

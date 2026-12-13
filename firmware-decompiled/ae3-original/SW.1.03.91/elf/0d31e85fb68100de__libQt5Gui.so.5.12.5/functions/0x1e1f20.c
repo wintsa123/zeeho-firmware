@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lower。
 // rea decompile_all
 // name: QWindow::lower
 // address: 0x1e1f20

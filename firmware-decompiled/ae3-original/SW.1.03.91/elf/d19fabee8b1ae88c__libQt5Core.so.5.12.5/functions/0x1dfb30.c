@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromRawData 的调用。
 // rea decompile_all
 // name: FUN_001dfb30
 // address: 0x1dfb30

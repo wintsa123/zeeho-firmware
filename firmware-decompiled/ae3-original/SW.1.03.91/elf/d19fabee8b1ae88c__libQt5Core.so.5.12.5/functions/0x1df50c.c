@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc_grow、memmove 的调用。
 // rea decompile_all
 // name: QListData::prepend
 // address: 0x1df50c

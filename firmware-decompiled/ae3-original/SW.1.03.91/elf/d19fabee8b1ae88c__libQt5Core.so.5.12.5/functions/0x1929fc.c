@@ -1,3 +1,4 @@
+// 功能：构造 QUnifiedTimer 对象。
 // rea decompile_all
 // name: QUnifiedTimer::QUnifiedTimer
 // address: 0x1929fc

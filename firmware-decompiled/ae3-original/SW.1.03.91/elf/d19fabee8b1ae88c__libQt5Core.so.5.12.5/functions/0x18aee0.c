@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：移除 PostedEvent。
 // rea decompile_all
 // name: QCoreApplicationPrivate::removePostedEvent
 // address: 0x18aee0

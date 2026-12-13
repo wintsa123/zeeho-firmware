@@ -1,3 +1,4 @@
+// 功能：QOpenGLEngineShaderManager：设置 SrcPixelType。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::setSrcPixelType
 // address: 0x1e7800

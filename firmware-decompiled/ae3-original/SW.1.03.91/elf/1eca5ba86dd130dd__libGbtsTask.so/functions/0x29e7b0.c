@@ -1,3 +1,4 @@
+// 功能：停止 turn。
 // rea decompile_all
 // name: stop_turn
 // address: 0x29e7b0

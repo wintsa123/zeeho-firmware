@@ -1,3 +1,4 @@
+// 功能：QQuickControl：判断是否为 WheelEnabled。
 // rea decompile_all
 // name: QQuickControl::isWheelEnabled
 // address: 0x19f0e4

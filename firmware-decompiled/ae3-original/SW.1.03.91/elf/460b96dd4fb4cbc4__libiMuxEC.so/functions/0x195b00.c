@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_STRING_copy 并返回其结果。
 // rea decompile_all
 // name: ASN1_STRING_copy
 // address: 0x195b00

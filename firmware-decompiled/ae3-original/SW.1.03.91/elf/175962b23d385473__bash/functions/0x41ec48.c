@@ -1,3 +1,4 @@
+// 功能：设置 current_prompt_level。
 // rea decompile_all
 // name: set_current_prompt_level
 // address: 0x41ec48

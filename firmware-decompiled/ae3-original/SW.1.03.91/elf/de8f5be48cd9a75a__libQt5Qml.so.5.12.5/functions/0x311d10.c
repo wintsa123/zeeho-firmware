@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlPropertyCache::property、QQmlValueTypeFactory::metaObjectForMetaType 的调用。
 // rea decompile_all
 // name: QQmlBinding::getPropertyData
 // address: 0x311d10

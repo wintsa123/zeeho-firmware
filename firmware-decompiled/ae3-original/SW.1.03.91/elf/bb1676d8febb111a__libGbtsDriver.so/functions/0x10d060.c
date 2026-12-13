@@ -1,3 +1,4 @@
+// 功能：将调用转交给 print_uart_reg，不传入参数。
 // rea decompile_all
 // name: print_uart_reg
 // address: 0x10d060

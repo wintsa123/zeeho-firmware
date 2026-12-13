@@ -1,3 +1,4 @@
+// 功能：将调用转交给 utf8nlen。
 // rea decompile_all
 // name: utf8len
 // address: 0x276270

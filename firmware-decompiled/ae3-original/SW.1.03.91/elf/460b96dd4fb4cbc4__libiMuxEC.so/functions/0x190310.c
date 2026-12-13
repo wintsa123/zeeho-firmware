@@ -1,3 +1,4 @@
+// 功能：将调用转交给 node_iterator_bind，不传入参数。
 // rea decompile_all
 // name: node_iterator_bind
 // address: 0x190310

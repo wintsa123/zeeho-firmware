@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CIDME_InitCidcb，不传入参数。
 // rea decompile_all
 // name: CIDME_InitCidcb
 // address: 0x240d10

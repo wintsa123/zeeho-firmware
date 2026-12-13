@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、evaluate 的调用。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::evaluate
 // address: 0x30dbe8

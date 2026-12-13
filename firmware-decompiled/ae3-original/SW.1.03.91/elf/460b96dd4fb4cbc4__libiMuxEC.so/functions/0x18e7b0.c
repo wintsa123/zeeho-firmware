@@ -1,3 +1,4 @@
+// 功能：调用 BIO_new_mem_buf 并返回其结果。
 // rea decompile_all
 // name: BIO_new_mem_buf
 // address: 0x18e7b0

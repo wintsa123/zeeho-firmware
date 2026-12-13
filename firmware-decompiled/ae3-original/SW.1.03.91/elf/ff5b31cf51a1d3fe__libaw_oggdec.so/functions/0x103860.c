@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGG_stream_pagein，不传入参数。
 // rea decompile_all
 // name: AudioOGG_stream_pagein
 // address: 0x103860

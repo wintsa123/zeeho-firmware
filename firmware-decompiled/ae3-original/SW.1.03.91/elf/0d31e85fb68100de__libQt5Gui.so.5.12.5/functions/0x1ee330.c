@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkGetDeviceProcAddr。
 // rea decompile_all
 // name: QVulkanFunctions::vkGetDeviceProcAddr
 // address: 0x1ee330

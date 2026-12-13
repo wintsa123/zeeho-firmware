@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PackageFileInfo 的调用。
 // rea decompile_all
 // name: std::_Destroy<mmi::upgrade::PackageFileInfo>
 // address: 0x26398c

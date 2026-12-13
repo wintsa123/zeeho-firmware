@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceUpgrade 日志“Activating new firmware...”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::activate
 // address: 0x2bc1a0

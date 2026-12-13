@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_to_BN、BN_bn2hex 的调用。
 // rea decompile_all
 // name: TS_ASN1_INTEGER_print_bio
 // address: 0x26b92c

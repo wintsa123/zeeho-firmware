@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 es_str2cstr、parser_errmsg 的调用。
 // rea decompile_all
 // name: nvlstChkUnused
 // address: 0x451320

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x20c49ba5e353f7。
 // rea decompile_all
 // name: FUN_0010c340
 // address: 0x10c340

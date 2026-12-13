@@ -1,3 +1,4 @@
+// 功能：析构 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::settings::InstrumentUnitSetting>::~CFPromise
 // address: 0x190700

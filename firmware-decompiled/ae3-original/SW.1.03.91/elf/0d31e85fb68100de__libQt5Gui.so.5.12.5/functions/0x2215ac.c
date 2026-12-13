@@ -1,3 +1,4 @@
+// 功能：QPalette：判断是否为 CopyOf。
 // rea decompile_all
 // name: QPalette::isCopyOf
 // address: 0x2215ac

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idea_ofb64_encrypt。
 // rea decompile_all
 // name: idea_ofb64_encrypt
 // address: 0x196630

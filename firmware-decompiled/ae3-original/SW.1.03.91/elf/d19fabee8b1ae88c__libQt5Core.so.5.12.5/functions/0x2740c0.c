@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00273f2c、FUN_00274d08。
 // rea decompile_all
 // name: QUrlQuery::clear
 // address: 0x2740c0

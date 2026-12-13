@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::model。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::model
 // address: 0x11c530

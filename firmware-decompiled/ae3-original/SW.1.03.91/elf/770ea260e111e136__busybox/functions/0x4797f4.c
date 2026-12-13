@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、sleep 的调用。
 // rea decompile_all
 // name: FUN_004797f4
 // address: 0x4797f4

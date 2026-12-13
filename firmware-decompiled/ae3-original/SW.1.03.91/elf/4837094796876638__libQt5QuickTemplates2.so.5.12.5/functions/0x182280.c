@@ -1,3 +1,4 @@
+// 功能：QQuickCheckBox：检查 状态。
 // rea decompile_all
 // name: QQuickCheckBox::checkState
 // address: 0x182280

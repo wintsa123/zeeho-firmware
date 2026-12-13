@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_usage、unlink 的调用。
 // rea decompile_all
 // name: unlink_builtin
 // address: 0x10097c

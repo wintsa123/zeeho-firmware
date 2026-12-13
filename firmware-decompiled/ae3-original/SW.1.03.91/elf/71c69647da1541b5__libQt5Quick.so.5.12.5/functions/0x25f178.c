@@ -1,3 +1,4 @@
+// 功能：返回表达式 (float)*(double *)(*(long *)(this + 8) + 0xa0) 的值。
 // rea decompile_all
 // name: QSGMaterialShader::RenderState::determinant
 // address: 0x25f178

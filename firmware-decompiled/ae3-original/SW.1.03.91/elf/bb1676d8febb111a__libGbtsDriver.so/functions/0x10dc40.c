@@ -1,3 +1,4 @@
+// 功能：检查 supper_database。
 // rea decompile_all
 // name: check_supper_database
 // address: 0x10dc40

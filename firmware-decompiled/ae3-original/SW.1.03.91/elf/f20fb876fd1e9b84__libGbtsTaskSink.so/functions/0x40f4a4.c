@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCml2caConnectAcceptReqHandler、CsrBtCmServiceManagerProvider 的调用。
 // rea decompile_all
 // name: CsrBtCmServiceManagerL2caConnectAcceptProvider
 // address: 0x40f4a4

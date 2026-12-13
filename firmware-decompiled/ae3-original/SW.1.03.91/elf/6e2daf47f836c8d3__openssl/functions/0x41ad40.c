@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_set_result。
 // rea decompile_all
 // name: <EXTERNAL>::UI_set_result
 // address: 0x41ad40

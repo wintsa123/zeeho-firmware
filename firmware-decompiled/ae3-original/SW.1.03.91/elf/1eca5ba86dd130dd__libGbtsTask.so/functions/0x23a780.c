@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrUtf16MemCpy，不传入参数。
 // rea decompile_all
 // name: CsrUtf16MemCpy
 // address: 0x23a780

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_cache_read_tags，不传入参数。
 // rea decompile_all
 // name: mnt_cache_read_tags
 // address: 0x10b580

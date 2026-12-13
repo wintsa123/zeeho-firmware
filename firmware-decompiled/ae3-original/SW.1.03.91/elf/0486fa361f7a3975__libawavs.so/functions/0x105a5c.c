@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMemPalloc、CdcMemGetPhysicAddress 的调用。
 // rea decompile_all
 // name: AvsRequestFrameMemory
 // address: 0x105a5c

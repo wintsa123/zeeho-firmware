@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: QV4::Module::virtualPreventExtensions
 // address: 0x269bb0

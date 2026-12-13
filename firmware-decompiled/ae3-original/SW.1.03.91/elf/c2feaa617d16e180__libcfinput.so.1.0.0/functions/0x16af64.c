@@ -1,3 +1,4 @@
+// 功能：InputRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::input::InputRpcClientListener::onNotify
 // address: 0x16af64

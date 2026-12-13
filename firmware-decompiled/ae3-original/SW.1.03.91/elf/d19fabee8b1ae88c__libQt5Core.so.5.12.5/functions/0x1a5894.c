@@ -1,3 +1,4 @@
+// 功能：QBasicMutex：判断是否为 Recursive。
 // rea decompile_all
 // name: QBasicMutex::isRecursive
 // address: 0x1a5894

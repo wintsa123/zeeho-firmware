@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_exit_sniff_mode、dm_hci_exit_park_mode 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciModeChangeReqMsgSend
 // address: 0x3f479c

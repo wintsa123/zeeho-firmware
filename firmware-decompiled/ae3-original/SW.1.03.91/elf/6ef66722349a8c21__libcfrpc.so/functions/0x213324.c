@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、strtoll 的调用。
 // rea decompile_all
 // name: asio::detail::config_get<long>
 // address: 0x213324

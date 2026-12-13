@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTimeZone::windowsIdToDefaultIanaId。
 // rea decompile_all
 // name: FUN_0021b560
 // address: 0x21b560

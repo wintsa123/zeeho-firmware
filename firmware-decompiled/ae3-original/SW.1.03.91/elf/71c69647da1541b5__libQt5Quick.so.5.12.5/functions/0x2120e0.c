@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLine::cursorToX。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLine::cursorToX
 // address: 0x2120e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformFileDialogHelper::setOptions。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformFileDialogHelper::setOptions
 // address: 0x10ab40

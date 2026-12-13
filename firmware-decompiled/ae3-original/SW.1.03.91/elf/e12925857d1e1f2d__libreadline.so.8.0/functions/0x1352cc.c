@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 history_expand。
 // rea decompile_all
 // name: FUN_001352cc
 // address: 0x1352cc

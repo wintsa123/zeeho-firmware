@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 byte_array_new、byte_array_append 的调用。
 // rea decompile_all
 // name: plist_to_xml
 // address: 0x1cbd80

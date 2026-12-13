@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clicked，不传入参数。
 // rea decompile_all
 // name: QPlatformMessageDialogHelper::clicked
 // address: 0x1e0e00

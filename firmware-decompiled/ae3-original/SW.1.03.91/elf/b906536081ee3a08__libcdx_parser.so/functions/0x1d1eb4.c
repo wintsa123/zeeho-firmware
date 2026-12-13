@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、strncasecmp 的调用。
 // rea decompile_all
 // name: PlsProbe
 // address: 0x1d1eb4

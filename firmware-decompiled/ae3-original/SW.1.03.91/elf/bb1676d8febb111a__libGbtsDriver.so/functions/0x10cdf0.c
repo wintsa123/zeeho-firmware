@@ -1,3 +1,4 @@
+// 功能：检查 enc。
 // rea decompile_all
 // name: check_enc
 // address: 0x10cdf0

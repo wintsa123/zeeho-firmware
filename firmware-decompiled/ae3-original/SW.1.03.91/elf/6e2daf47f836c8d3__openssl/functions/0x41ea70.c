@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_generate_nconf。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_generate_nconf
 // address: 0x41ea70

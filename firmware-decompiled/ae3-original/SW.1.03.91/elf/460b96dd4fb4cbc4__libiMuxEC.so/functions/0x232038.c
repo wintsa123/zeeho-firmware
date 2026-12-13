@@ -1,3 +1,4 @@
+// 功能：将 meth 写入 DAT_0035ead0。
 // rea decompile_all
 // name: RSA_set_default_method
 // address: 0x232038

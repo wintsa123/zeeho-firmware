@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>>::destroy<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>
 // address: 0x227e60

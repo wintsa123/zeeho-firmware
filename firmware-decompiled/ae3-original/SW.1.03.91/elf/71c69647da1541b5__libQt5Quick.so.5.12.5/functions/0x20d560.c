@@ -1,3 +1,4 @@
+// 功能：将调用转交给 durationChanged。
 // rea decompile_all
 // name: QQuickStochasticState::durationChanged
 // address: 0x20d560

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 uconvert。
 // rea decompile_all
 // name: <EXTERNAL>::uconvert
 // address: 0x100810

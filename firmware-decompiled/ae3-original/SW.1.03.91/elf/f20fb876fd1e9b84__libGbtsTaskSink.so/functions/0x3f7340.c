@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_read_remote_version 的调用。
 // rea decompile_all
 // name: FUN_003f7340
 // address: 0x3f7340

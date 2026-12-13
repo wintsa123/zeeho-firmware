@@ -1,3 +1,4 @@
+// 功能：FourGManagerService：解析 Basic。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::parseBasic
 // address: 0x192e10

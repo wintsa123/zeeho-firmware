@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：读取 CustomProtocol。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::getCustomProtocol
 // address: 0x1737d0

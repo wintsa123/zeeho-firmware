@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::fromLatin1_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QString::fromLatin1_helper
 // address: 0x20e630

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 access、open 的调用。
 // rea decompile_all
 // name: driver_add_active_usenumber
 // address: 0x13f048

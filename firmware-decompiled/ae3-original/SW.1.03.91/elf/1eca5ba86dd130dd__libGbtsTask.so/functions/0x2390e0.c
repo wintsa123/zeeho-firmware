@@ -1,3 +1,4 @@
+// 功能：写入 uint8。
 // rea decompile_all
 // name: write_uint8
 // address: 0x2390e0

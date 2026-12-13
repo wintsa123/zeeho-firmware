@@ -1,3 +1,4 @@
+// 功能：将调用转交给 utc。
 // rea decompile_all
 // name: QTimeZone::utc
 // address: 0x1878e0

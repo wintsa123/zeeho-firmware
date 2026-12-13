@@ -1,3 +1,4 @@
+// 功能：功能未能确认；反编译遇到无效指令，控制流可能截断。
 // rea decompile_all
 // name: <EXTERNAL>::X509_CRL_get0_lastUpdate
 // address: 0x497748

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioWAVlinear2ulaw、AudioWAVulaw2linear 的调用。
 // rea decompile_all
 // name: AudioWAVtandem_adjust_ulaw
 // address: 0x105f10

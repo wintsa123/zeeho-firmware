@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_init，不传入参数。
 // rea decompile_all
 // name: config_init
 // address: 0x108390

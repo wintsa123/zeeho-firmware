@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0019d944。
 // rea decompile_all
 // name: std::__norm::_List_node_base::reverse
 // address: 0x19d858

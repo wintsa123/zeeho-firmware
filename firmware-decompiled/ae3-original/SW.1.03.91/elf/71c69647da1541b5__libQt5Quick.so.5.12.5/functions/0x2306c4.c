@@ -1,3 +1,4 @@
+// 功能：QQuickState：判断是否为 WhenKnown。
 // rea decompile_all
 // name: QQuickState::isWhenKnown
 // address: 0x2306c4

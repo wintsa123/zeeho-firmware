@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_fft，不传入参数。
 // rea decompile_all
 // name: opus_fft
 // address: 0x106100

@@ -1,3 +1,4 @@
+// 功能：析构 _Optional_base 对象。
 // rea decompile_all
 // name: std::_Optional_base<mmi::wifi::P2pGoProfile>::~_Optional_base
 // address: 0x170c44

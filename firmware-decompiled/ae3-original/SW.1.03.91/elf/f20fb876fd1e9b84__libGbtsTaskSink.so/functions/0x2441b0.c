@@ -1,3 +1,4 @@
+// 功能：发送 user_confirmation_request。
 // rea decompile_all
 // name: send_user_confirmation_request
 // address: 0x2441b0

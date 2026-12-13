@@ -1,3 +1,4 @@
+// 功能：发送 calllog_cancel。
 // rea decompile_all
 // name: send_calllog_cancel
 // address: 0x12d1e0

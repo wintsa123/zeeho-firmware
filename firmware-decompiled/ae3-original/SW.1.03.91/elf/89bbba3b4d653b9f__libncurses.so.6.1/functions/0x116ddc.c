@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wcolor_set。
 // rea decompile_all
 // name: color_set
 // address: 0x116ddc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aboutToBlock。
 // rea decompile_all
 // name: QAbstractEventDispatcher::aboutToBlock
 // address: 0x185790

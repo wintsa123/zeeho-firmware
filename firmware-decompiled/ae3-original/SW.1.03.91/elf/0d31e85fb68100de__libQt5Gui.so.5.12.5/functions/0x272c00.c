@@ -1,3 +1,4 @@
+// 功能：构造 GlyphCacheEntry 对象。
 // rea decompile_all
 // name: QFontEngine::GlyphCacheEntry::GlyphCacheEntry
 // address: 0x272c00

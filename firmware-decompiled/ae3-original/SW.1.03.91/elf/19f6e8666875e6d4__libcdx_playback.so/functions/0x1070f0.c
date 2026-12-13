@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompSetDecodeComp 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompSetDecodeComp
 // address: 0x1070f0

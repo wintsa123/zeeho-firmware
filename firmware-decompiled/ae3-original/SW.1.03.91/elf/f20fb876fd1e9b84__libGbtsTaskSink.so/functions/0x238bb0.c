@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_cmd_with_handle_transport，不传入参数。
 // rea decompile_all
 // name: dm_hci_cmd_with_handle_transport
 // address: 0x238bb0

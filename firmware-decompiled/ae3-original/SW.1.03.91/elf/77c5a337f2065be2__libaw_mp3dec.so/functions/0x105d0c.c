@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FillReadBuffer 的调用。
 // rea decompile_all
 // name: FUN_00105d0c
 // address: 0x105d0c

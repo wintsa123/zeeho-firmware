@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickRenderControl::renderWindowFor、QWindow::devicePixelRatio 的调用。
 // rea decompile_all
 // name: QQuickWindow::effectiveDevicePixelRatio
 // address: 0x2c50e4

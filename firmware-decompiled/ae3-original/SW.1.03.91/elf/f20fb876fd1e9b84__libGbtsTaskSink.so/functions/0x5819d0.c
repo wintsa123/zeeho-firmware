@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 attlib_connect_req 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmPrivateCentralSetParamOk
 // address: 0x5819d0

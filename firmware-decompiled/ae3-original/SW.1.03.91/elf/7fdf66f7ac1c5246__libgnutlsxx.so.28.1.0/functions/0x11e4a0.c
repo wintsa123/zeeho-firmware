@@ -1,3 +1,4 @@
+// 功能：功能未能确认；反编译遇到无效指令，控制流可能截断。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_psk_allocate_client_credentials
 // address: 0x11e4a0

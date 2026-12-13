@@ -1,3 +1,4 @@
+// 功能：QPdfWriter：设置 PageSize。
 // rea decompile_all
 // name: QPdfWriter::setPageSize
 // address: 0x3584bc

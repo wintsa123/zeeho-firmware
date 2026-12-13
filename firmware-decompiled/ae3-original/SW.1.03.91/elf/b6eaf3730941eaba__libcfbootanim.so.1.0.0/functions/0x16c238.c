@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：查询对象的删除器。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::boot_animation::BootAnimationPowerObserver,std::allocator<mmi::boot_animation::BootAnimationPowerObserver>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
 // address: 0x16c238

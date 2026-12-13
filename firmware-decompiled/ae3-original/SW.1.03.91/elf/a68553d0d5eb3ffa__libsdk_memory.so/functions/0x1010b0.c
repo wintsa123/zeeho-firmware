@@ -1,3 +1,4 @@
+// 功能：调用 IonFree 并返回其结果。
 // rea decompile_all
 // name: IonFree
 // address: 0x1010b0

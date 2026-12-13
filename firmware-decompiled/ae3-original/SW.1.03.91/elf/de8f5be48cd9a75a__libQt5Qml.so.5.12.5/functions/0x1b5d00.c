@@ -1,3 +1,4 @@
+// 功能：将调用转交给 virtualResolveLookupSetter。
 // rea decompile_all
 // name: QV4::Object::virtualResolveLookupSetter
 // address: 0x1b5d00

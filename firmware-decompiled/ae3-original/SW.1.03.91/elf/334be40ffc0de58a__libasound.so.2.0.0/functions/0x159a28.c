@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x1f。
 // rea decompile_all
 // name: snd_pcm_type_name
 // address: 0x159a28

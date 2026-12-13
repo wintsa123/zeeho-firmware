@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>,std::_Select1st<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>>::_M_get_Node_allocator
 // address: 0x175c5c

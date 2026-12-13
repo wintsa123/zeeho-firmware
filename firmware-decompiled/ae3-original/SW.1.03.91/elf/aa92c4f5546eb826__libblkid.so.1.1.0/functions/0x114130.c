@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、getpid 的调用。
 // rea decompile_all
 // name: FUN_00114130
 // address: 0x114130

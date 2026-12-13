@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、__libc_fatal 的调用。
 // rea decompile_all
 // name: setxid_mark_thread.isra.0
 // address: 0x105dd8

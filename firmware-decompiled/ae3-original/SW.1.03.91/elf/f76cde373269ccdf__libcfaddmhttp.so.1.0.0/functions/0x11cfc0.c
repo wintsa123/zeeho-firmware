@@ -1,3 +1,4 @@
+// 功能：ADDMHttp：发送 HttpRequest。
 // rea decompile_all
 // name: mmi::upgrade::ADDMHttp::sendHttpRequest
 // address: 0x11cfc0

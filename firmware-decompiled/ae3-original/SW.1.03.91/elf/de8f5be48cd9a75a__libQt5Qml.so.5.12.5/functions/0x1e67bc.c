@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Reference::storeOnStack、statement 的调用。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::statementList
 // address: 0x1e67bc

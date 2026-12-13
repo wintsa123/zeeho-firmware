@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、seq_printf 的调用。
 // rea decompile_all
 // name: kbase_debugfs_helper_seq_read
 // address: 0x126828

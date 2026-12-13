@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgSpeakerGainReq 消息。
 // rea decompile_all
 // name: CsrBtHfgSpeakerGainReqSer
 // address: 0x4759f0

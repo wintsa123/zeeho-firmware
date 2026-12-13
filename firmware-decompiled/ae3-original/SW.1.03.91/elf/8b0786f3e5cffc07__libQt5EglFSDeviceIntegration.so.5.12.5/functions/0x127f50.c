@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIcon::availableSizes。
 // rea decompile_all
 // name: <EXTERNAL>::QIcon::availableSizes
 // address: 0x127f50

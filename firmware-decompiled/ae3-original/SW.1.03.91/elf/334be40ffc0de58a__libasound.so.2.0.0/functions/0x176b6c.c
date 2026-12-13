@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_hw_param_refine_multiple、snd1_pcm_hw_param_refine_near 的调用。
 // rea decompile_all
 // name: FUN_00176b6c
 // address: 0x176b6c

@@ -1,3 +1,4 @@
+// 功能：析构 OTAResult 对象。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::OTAResult::~OTAResult
 // address: 0x1ee900

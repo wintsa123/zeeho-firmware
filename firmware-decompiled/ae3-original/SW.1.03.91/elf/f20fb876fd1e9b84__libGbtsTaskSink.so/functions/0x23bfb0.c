@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sds_deinit，不传入参数。
 // rea decompile_all
 // name: sds_deinit
 // address: 0x23bfb0

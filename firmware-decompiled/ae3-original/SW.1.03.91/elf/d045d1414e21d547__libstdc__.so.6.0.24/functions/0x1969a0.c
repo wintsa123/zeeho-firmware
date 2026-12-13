@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fill。
 // rea decompile_all
 // name: std::wios::fill
 // address: 0x1969a0

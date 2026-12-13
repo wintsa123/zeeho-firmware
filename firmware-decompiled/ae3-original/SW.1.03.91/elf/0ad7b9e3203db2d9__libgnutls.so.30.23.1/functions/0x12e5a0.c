@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _nettle_ecc_mod_mul。
 // rea decompile_all
 // name: <EXTERNAL>::_nettle_ecc_mod_mul
 // address: 0x12e5a0

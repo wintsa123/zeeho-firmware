@@ -1,3 +1,4 @@
+// 功能：将调用转交给 write。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::write
 // address: 0x1b56c0

@@ -1,3 +1,4 @@
+// 功能：析构 QTimeZone 对象。
 // rea decompile_all
 // name: QTimeZone::~QTimeZone
 // address: 0x218ae0

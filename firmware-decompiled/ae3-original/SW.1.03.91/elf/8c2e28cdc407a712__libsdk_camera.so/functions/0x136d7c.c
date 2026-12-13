@@ -1,3 +1,4 @@
+// 功能：CCameraConfig：读取 Key。
 // rea decompile_all
 // name: CCameraConfig::readKey
 // address: 0x136d7c

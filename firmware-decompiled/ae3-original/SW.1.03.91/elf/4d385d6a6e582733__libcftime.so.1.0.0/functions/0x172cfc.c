@@ -1,3 +1,4 @@
+// 功能：析构 _Impl 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::time::TimeManager,std::allocator<mmi::time::TimeManager>,(__gnu_cxx::_Lock_policy)2>::_Impl::~_Impl
 // address: 0x172cfc

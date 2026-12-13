@@ -1,3 +1,4 @@
+// 功能：解析 access。
 // rea decompile_all
 // name: parse_access
 // address: 0x1a9878

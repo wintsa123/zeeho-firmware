@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 8) + 0xd5) 的值。
 // rea decompile_all
 // name: QTextStream::autoDetectUnicode
 // address: 0x31ce40

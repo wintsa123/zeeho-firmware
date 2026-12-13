@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::addPointerHandler。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::addPointerHandler
 // address: 0x10cfc0

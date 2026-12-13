@@ -1,3 +1,4 @@
+// 功能：构造 QDistanceFieldData 对象。
 // rea decompile_all
 // name: QDistanceFieldData::QDistanceFieldData
 // address: 0x1e5e00

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Dim。
 // rea decompile_all
 // name: QQuickPopup::setDim
 // address: 0x187720

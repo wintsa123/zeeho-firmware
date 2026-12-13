@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: std::move_iterator<std::pair<std::__cxx11::string,unsigned_int>*>::base
 // address: 0x1e5c00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Reader::addError、Json::Reader::recoverFromError 的调用。
 // rea decompile_all
 // name: FUN_00181514
 // address: 0x181514

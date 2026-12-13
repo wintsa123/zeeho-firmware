@@ -1,3 +1,4 @@
+// 功能：构造 PowerObserver 对象。
 // rea decompile_all
 // name: mmi::upgrade::PowerObserver::PowerObserver
 // address: 0x22f200

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FLOW_Setup、CID_DisconnectReqInternal 的调用。
 // rea decompile_all
 // name: CID_StoreConfiguration
 // address: 0x4e018c

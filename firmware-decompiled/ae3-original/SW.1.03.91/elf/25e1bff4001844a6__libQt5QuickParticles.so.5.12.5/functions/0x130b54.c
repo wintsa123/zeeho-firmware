@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 velocityFromMovementChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::velocityFromMovementChanged
 // address: 0x130b54

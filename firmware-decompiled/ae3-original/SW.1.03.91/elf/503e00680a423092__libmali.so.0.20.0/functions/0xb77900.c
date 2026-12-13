@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_bad_alloc、std::string::string 的调用。
 // rea decompile_all
 // name: FUN_00b77900
 // address: 0xb77900

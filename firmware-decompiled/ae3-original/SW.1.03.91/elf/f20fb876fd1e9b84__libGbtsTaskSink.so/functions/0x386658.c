@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilRfcConCancel 的调用。
 // rea decompile_all
 // name: ObexUtilCliSetL2capPsm
 // address: 0x386658

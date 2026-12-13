@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、rtnl_ematch_tree_alloc 的调用。
 // rea decompile_all
 // name: rtnl_ematch_parse_expr
 // address: 0x121d90

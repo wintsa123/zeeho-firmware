@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 Path。
 // rea decompile_all
 // name: QQuickPathView::setPath
 // address: 0x36dd28

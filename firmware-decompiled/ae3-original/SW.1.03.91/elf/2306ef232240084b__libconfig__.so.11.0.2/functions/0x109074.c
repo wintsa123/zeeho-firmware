@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、libconfig_yyerror 的调用。
 // rea decompile_all
 // name: libconfig_yyparse
 // address: 0x109074

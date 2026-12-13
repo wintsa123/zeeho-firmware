@@ -1,3 +1,4 @@
+// 功能：QOpenGLVersionProfile：判断是否为 Valid。
 // rea decompile_all
 // name: QOpenGLVersionProfile::isValid
 // address: 0x231940

@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：设置 FallbackSessionManagementEnabled。
 // rea decompile_all
 // name: QGuiApplication::setFallbackSessionManagementEnabled
 // address: 0x206814

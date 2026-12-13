@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::invalidate、QVariant::userType 的调用。
 // rea decompile_all
 // name: QTextFormat::colorProperty
 // address: 0x29a6e0

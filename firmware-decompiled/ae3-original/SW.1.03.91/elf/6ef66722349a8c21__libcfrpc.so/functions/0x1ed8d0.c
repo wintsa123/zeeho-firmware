@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::allocate_object<asio::detail::reactive_socket_service<asio::local::stream_protocol>,asio::execution_context::allocator<void>,asio::io_context&>
 // address: 0x1ed8d0

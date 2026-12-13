@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_bn_print 并返回其结果。
 // rea decompile_all
 // name: ASN1_bn_print
 // address: 0x1964b0

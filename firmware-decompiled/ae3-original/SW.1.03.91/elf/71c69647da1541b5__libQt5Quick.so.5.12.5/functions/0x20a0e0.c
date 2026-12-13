@@ -1,3 +1,4 @@
+// 功能：将调用转交给 styleColorChanged。
 // rea decompile_all
 // name: QQuickText::styleColorChanged
 // address: 0x20a0e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBasicDrag::moveShapedPixmapWindow、QWindow::handle 的调用。
 // rea decompile_all
 // name: QSimpleDrag::move
 // address: 0x23108c

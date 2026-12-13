@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdk_log_tag_print、android::Mutex::Autolock::Autolock 的调用。
 // rea decompile_all
 // name: dvr_factory::start
 // address: 0x14c200

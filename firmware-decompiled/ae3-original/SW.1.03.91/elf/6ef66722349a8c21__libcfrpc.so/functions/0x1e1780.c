@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocate。
 // rea decompile_all
 // name: asio::execution_context::allocator<asio::detail::scheduler>::allocate
 // address: 0x1e1780

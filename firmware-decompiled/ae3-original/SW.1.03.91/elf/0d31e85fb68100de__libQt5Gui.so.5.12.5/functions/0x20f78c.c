@@ -1,3 +1,4 @@
+// 功能：QWindow：隐藏 Event。
 // rea decompile_all
 // name: QWindow::hideEvent
 // address: 0x20f78c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 modff。
 // rea decompile_all
 // name: <EXTERNAL>::modff
 // address: 0x405b90

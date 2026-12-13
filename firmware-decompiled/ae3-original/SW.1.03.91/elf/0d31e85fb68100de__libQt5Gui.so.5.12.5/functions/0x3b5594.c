@@ -1,3 +1,4 @@
+// 功能：QOpenGLDebugLogger：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QOpenGLDebugLogger::qt_metacast
 // address: 0x3b5594

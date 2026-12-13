@@ -1,3 +1,4 @@
+// 功能：Renderer：更新 LineWidth。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::updateLineWidth
 // address: 0x209200

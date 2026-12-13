@@ -1,3 +1,4 @@
+// 功能：调用 unlink 并返回其结果。
 // rea decompile_all
 // name: FcAtomicDeleteNew
 // address: 0x107d60

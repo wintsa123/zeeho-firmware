@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 waitpid 的调用。
 // rea decompile_all
 // name: FUN_00408a10
 // address: 0x408a10

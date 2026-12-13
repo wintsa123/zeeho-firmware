@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 OptimizedWrite。
 // rea decompile_all
 // name: QImageWriter::setOptimizedWrite
 // address: 0x2496a4

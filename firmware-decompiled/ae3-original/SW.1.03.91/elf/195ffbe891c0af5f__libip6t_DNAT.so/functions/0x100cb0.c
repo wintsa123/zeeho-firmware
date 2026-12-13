@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_register_targets。
 // rea decompile_all
 // name: libip6t_DNAT_init
 // address: 0x100cb0

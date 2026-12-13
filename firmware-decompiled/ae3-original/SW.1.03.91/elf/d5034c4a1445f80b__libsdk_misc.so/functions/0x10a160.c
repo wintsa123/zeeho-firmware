@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _do_copy。
 // rea decompile_all
 // name: android::VectorImpl::_do_copy
 // address: 0x10a160

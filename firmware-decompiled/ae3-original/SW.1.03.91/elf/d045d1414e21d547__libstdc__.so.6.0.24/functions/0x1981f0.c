@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<std::_Ios_Openmode>
 // address: 0x1981f0

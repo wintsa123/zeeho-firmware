@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_dup、ERR_put_error 的调用。
 // rea decompile_all
 // name: bn_dup_expand
 // address: 0x2283f0

@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：检查 Dependencies。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::checkDependencies
 // address: 0x2c3b6c

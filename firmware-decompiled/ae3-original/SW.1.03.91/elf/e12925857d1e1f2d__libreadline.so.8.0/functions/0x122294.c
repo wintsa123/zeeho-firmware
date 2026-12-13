@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 rl_function_of_keyseq。
 // rea decompile_all
 // name: FUN_00122294
 // address: 0x122294

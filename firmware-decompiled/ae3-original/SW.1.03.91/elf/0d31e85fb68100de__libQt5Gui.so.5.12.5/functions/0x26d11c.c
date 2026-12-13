@@ -1,3 +1,4 @@
+// 功能：QFont：设置 StyleName。
 // rea decompile_all
 // name: QFont::setStyleName
 // address: 0x26d11c

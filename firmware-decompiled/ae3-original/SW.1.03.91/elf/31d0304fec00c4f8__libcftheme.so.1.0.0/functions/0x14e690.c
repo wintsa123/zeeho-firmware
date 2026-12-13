@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase_at_end。
 // rea decompile_all
 // name: std::vector<mmi::theme::FileInfo,std::allocator<mmi::theme::FileInfo>>::_M_erase_at_end
 // address: 0x14e690

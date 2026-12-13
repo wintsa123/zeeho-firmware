@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::wstring::_M_assign、wmemcpy 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstringbuf::str
 // address: 0x218cd8

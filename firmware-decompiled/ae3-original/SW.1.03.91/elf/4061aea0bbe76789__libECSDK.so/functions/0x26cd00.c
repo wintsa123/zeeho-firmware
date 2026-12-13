@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、std::__cxx11::string::assign 的调用。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::downloadFtpFile
 // address: 0x26cd00

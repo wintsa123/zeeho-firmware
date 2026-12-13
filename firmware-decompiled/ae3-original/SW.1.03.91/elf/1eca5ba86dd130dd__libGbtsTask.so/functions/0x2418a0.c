@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spp_out_fifo_data_cache_in，不传入参数。
 // rea decompile_all
 // name: spp_out_fifo_data_cache_in
 // address: 0x2418a0

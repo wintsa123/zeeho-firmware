@@ -1,3 +1,4 @@
+// 功能：QQmlTableInstanceModel：设置 模型。
 // rea decompile_all
 // name: QQmlTableInstanceModel::setModel
 // address: 0x33c02c

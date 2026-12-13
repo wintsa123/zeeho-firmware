@@ -1,3 +1,4 @@
+// 功能：将调用转交给 joinPoints，不传入参数。
 // rea decompile_all
 // name: QStroker::joinPoints
 // address: 0x1e1960

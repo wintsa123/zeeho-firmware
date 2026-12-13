@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 VehicleInfo。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendVehicleInfo
 // address: 0x1e89b0

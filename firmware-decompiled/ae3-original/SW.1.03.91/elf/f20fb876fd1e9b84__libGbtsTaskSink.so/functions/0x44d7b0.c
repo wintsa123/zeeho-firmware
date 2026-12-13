@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_AMPM_VERIFY_PHYSICAL_LINK_RSP_T 消息。
 // rea decompile_all
 // name: DM_AMPM_VERIFY_PHYSICAL_LINK_RSP_TSer
 // address: 0x44d7b0

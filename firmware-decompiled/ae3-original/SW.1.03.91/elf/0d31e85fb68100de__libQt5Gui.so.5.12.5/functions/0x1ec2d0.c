@@ -1,3 +1,4 @@
+// 功能：构造 QTextFormat 对象。
 // rea decompile_all
 // name: QTextFormat::QTextFormat
 // address: 0x1ec2d0

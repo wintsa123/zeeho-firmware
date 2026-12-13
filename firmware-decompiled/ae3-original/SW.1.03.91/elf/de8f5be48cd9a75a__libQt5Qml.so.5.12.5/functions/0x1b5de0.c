@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sort。
 // rea decompile_all
 // name: QV4::ArrayData::sort
 // address: 0x1b5de0

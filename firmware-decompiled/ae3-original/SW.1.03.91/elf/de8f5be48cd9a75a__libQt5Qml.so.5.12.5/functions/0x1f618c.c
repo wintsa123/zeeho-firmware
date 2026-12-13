@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QmlIR::IRBuilder::appendBinding。
 // rea decompile_all
 // name: FUN_001f618c
 // address: 0x1f618c

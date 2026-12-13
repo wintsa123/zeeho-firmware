@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgAtInterpret，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgAtInterpret
 // address: 0x239810

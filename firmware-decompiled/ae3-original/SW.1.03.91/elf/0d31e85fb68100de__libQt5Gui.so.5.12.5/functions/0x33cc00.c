@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 PixmapFragments。
 // rea decompile_all
 // name: QPainter::drawPixmapFragments
 // address: 0x33cc00

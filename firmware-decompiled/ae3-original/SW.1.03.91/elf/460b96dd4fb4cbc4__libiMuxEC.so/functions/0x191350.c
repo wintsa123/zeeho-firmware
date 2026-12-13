@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_DecodeInit。
 // rea decompile_all
 // name: EVP_DecodeInit
 // address: 0x191350

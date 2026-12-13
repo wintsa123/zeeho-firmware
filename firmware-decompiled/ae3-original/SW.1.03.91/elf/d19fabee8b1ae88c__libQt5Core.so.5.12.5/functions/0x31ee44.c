@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0031e3a4。
 // rea decompile_all
 // name: QXmlStreamReader::raiseError
 // address: 0x31ee44

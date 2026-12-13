@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 key_value_pair_t、add 的调用。
 // rea decompile_all
 // name: android::KeyedVector<android::String8,_android::String8>::add
 // address: 0x1398a0

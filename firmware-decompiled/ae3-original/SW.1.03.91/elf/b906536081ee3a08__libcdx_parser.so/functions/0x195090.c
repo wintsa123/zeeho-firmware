@@ -1,3 +1,4 @@
+// 功能：调用 avcodec_alloc_context2 并返回其结果。
 // rea decompile_all
 // name: avcodec_alloc_context
 // address: 0x195090

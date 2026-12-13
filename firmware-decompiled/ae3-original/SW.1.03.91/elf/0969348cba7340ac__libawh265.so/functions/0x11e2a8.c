@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeWaitInterrupt 的调用。
 // rea decompile_all
 // name: HevcHardwareFindStartCode
 // address: 0x11e2a8

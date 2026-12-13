@@ -1,3 +1,4 @@
+// 功能：析构 SubFileInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::SubFileInfo::~SubFileInfo
 // address: 0x249abc

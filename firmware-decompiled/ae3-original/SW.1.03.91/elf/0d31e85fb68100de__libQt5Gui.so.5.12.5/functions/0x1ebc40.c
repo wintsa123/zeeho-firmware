@@ -1,3 +1,4 @@
+// 功能：QRasterWindow：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QRasterWindow::qt_metacall
 // address: 0x1ebc40

@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002efd58 的值。
 // rea decompile_all
 // name: EVP_md5_sha1
 // address: 0x222c3c

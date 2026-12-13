@@ -1,3 +1,4 @@
+// 功能：QEglFSIntegration：创建 PlatformWindow。
 // rea decompile_all
 // name: QEglFSIntegration::createPlatformWindow
 // address: 0x12dbac

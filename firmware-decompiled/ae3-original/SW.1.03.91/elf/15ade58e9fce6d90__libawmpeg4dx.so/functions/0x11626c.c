@@ -1,3 +1,4 @@
+// 功能：读取 event_311_V1。
 // rea decompile_all
 // name: get_event_311_V1
 // address: 0x11626c

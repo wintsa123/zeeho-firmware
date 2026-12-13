@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_001e837c
 // address: 0x1e837c

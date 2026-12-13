@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AppStatusBackground。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAppStatusBackground
 // address: 0x22d338

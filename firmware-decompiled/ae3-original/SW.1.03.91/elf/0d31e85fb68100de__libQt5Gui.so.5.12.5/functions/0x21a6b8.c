@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 LastScreenPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setLastScreenPos
 // address: 0x21a6b8

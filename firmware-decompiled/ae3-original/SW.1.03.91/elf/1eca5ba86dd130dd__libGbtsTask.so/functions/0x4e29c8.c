@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_UnmapFixedCidInd、CID_StandardDestroy 的调用。
 // rea decompile_all
 // name: CID_FsmFixedDisconnectAcl
 // address: 0x4e29c8

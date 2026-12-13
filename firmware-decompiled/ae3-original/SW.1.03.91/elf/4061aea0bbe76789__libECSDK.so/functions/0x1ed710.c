@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_status。
 // rea decompile_all
 // name: adb_status
 // address: 0x1ed710

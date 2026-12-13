@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decodeUnicodeEscapeCharacter。
 // rea decompile_all
 // name: QQmlJS::Lexer::decodeUnicodeEscapeCharacter
 // address: 0x1b0f90

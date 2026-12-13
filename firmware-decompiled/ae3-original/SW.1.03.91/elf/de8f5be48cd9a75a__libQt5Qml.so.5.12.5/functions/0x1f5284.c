@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f5af8、FUN_001f5b78。
 // rea decompile_all
 // name: QmlIR::PropertyResolver::property
 // address: 0x1f5284

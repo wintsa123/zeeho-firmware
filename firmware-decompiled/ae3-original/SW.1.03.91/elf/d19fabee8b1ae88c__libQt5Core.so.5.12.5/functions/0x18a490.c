@@ -1,3 +1,4 @@
+// 功能：将调用转交给 values。
 // rea decompile_all
 // name: QCommandLineParser::values
 // address: 0x18a490

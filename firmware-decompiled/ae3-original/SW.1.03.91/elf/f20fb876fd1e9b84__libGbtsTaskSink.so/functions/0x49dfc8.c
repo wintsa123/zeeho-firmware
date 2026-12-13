@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsSetMessageStatusInd 消息。
 // rea decompile_all
 // name: CsrBtMapsSetMessageStatusIndSer
 // address: 0x49dfc8

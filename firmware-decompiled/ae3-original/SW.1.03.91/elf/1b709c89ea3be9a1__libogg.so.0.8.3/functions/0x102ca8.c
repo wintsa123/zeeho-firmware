@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ogg_sync_check 的调用。
 // rea decompile_all
 // name: ogg_sync_reset
 // address: 0x102ca8

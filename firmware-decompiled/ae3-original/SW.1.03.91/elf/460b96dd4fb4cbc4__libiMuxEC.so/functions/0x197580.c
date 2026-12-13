@@ -1,3 +1,4 @@
+// 功能：Muxer：添加 client。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::add_client
 // address: 0x197580

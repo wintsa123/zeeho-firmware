@@ -1,3 +1,4 @@
+// 功能：Iterator：执行递增操作。
 // rea decompile_all
 // name: QV4::PersistentValueStorage::Iterator::operator++
 // address: 0x1b1c40

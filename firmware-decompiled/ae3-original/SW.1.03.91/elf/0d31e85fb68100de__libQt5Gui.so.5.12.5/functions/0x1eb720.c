@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDateTime::offsetFromUtc。
 // rea decompile_all
 // name: <EXTERNAL>::QDateTime::offsetFromUtc
 // address: 0x1eb720

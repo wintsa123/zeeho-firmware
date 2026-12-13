@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_validate_format 的调用。
 // rea decompile_all
 // name: egl_color_buffer_validate_render_target
 // address: 0x3077e0

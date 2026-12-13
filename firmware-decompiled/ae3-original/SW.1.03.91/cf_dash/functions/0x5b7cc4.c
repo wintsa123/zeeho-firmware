@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 EasyConnectPage 日志“onStop”。
 // rea decompile_all
 // name: FUN_005b7cc4
 // address: 0x5b7cc4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 burnNandUboot，不传入参数。
 // rea decompile_all
 // name: burnNandUboot
 // address: 0x101690

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickIconImage 的 nameChanged 信号。
 // rea decompile_all
 // name: QQuickIconImage::nameChanged
 // address: 0x123760

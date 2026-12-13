@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_init、gnutls_x509_crt_import 的调用。
 // rea decompile_all
 // name: FUN_001af660
 // address: 0x1af660

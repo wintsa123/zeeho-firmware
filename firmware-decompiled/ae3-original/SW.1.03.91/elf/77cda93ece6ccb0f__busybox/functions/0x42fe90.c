@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_3 - uVar6。
 // rea decompile_all
 // name: FUN_0042fe90
 // address: 0x42fe90

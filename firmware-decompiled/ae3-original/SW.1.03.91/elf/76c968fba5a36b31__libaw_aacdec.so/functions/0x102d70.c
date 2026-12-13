@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AACSetRawBlockParams，不传入参数。
 // rea decompile_all
 // name: AACSetRawBlockParams
 // address: 0x102d70

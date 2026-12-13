@@ -1,3 +1,4 @@
+// 功能：将调用转交给 debugAnimation。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::debugAnimation
 // address: 0x251c28

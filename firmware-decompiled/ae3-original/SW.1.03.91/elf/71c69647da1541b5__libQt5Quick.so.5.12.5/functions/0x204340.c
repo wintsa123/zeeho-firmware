@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 WrapMode。
 // rea decompile_all
 // name: QQuickTextEdit::setWrapMode
 // address: 0x204340

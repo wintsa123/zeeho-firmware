@@ -1,3 +1,4 @@
+// 功能：返回表达式 (scheduler_operation **)param_1 的值。
 // rea decompile_all
 // name: asio::detail::op_queue_access::front<asio::detail::scheduler_operation>
 // address: 0x2132f8

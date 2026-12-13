@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：发送 HoverEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::sendHoverEvent
 // address: 0x2caabc

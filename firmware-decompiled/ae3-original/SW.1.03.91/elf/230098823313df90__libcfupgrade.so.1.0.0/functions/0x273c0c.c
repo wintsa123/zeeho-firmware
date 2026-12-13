@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::HttpClientUtil::getBinary、std::__shared_ptr::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::httpGetInfo
 // address: 0x273c0c

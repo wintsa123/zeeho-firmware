@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::truncate。
 // rea decompile_all
 // name: <EXTERNAL>::QString::truncate
 // address: 0x1e4ff0

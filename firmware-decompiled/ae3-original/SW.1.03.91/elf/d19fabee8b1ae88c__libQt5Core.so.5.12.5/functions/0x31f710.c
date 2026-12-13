@@ -1,3 +1,4 @@
+// 功能：构造 QXmlStreamEntityDeclaration 对象。
 // rea decompile_all
 // name: QXmlStreamEntityDeclaration::QXmlStreamEntityDeclaration
 // address: 0x31f710

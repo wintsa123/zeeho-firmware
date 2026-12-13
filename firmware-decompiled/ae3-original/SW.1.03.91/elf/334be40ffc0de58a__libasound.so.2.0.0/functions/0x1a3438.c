@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 uc_mgr_free_sequence、uc_mgr_free_transition 的调用。
 // rea decompile_all
 // name: uc_mgr_free_device
 // address: 0x1a3438

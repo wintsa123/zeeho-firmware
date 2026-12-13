@@ -1,3 +1,4 @@
+// 功能：QTextEngine：清除 Decorations。
 // rea decompile_all
 // name: QTextEngine::clearDecorations
 // address: 0x28b3d0

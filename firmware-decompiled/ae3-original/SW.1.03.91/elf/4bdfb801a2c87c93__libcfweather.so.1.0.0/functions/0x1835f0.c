@@ -1,3 +1,4 @@
+// 功能：CFSharedState：添加 ErrorCallback。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::weather::WeatherInfo>::addErrorCallback
 // address: 0x1835f0

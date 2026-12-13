@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__niter_base<std::weak_ptr<mmi::wifi::IWiFiEventObserver>*,std::vector<std::weak_ptr<mmi::wifi::IWiFiEventObserver>,std::allocator<std::weak_ptr<mmi::wifi::IWiFiEventObserver>>>>
 // address: 0x182c90

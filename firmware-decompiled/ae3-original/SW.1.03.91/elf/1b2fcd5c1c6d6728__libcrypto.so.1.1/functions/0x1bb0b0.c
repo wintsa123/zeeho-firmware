@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_new_file、ERR_peek_last_error 的调用。
 // rea decompile_all
 // name: FUN_001bb0b0
 // address: 0x1bb0b0

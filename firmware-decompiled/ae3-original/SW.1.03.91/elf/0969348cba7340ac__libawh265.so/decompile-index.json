@@ -38,7 +38,7 @@
       "name": "_init",
       "status": "written",
       "relative_path": "functions/0x102e68.c",
-      "sha256": "a083e9b6919d849ae153890ba4dfa3c9a66258af224a4432e7912087f3a3bcf2",
+      "sha256": "18575aad38b4da73a669a0aed1eb2706f698bf9cf068964e76a76b3dc1cea828",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -69,7 +69,7 @@
       "name": "FUN_00102e80",
       "status": "written",
       "relative_path": "functions/0x102e80.c",
-      "sha256": "2d341d2a0372bfaacab05dc1c0c7ba5c919981ae8fba0addd6f3fb24e582daf2",
+      "sha256": "03e3d5d1e779422c181daa875cb93604978a4c578bbc87b453ae091fdd6c243e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -101,7 +101,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x102ea0.c",
-      "sha256": "91ec2898af263dfbf5359d472cad5c34923ce645ea05582315fe990dcfebce79",
+      "sha256": "0ff578f9461752f0b31413c34bd3c9608784498985651cf27fb090b3c4f17644",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -133,7 +133,7 @@
       "name": "<EXTERNAL>::FbmCreate",
       "status": "written",
       "relative_path": "functions/0x102eb0.c",
-      "sha256": "b2730a7e8f2f79df396024cdfb24cd1404d9e01e1b1a1e43ce3f350d60ea6a79",
+      "sha256": "00adb7bf0f17213506d71a381a61979675e9d4c0041e426cfcf7031801e8458f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -165,7 +165,7 @@
       "name": "HevcParserInitGetBits",
       "status": "written",
       "relative_path": "functions/0x102ec0.c",
-      "sha256": "48654fb286af73f3d397b21df2f93d23c8caeaf2d2802f0cf347a49388592c75",
+      "sha256": "a675415329df8f48dc81e81aa4d64b6bf547a94a84f7b787b3881992c74d7c5a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -197,7 +197,7 @@
       "name": "HevcShowShortRefPicSetInfoDebug",
       "status": "written",
       "relative_path": "functions/0x102ed0.c",
-      "sha256": "83bd73db0d71a6049664891a98affd64023b264a0ef9122e6f5ddfdea85d3ab4",
+      "sha256": "4408358045647162e774e69c22acc9f6650500ebbfc197940465d9b2957ac110",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -229,7 +229,7 @@
       "name": "HevcAdapterFreeNormal",
       "status": "written",
       "relative_path": "functions/0x102ee0.c",
-      "sha256": "7df9401ab01cba52ddd2d75fbe0dde68a219fdba79d43d9ee950834a27b8e26c",
+      "sha256": "37680c6fd35c2b600da4ee9475e9ea84f55e58ff3c8bfef9f413ba2e5afc03dd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -261,7 +261,7 @@
       "name": "HevcShowSliceRplInfoDebug",
       "status": "written",
       "relative_path": "functions/0x102ef0.c",
-      "sha256": "e95ae673cdae7fbb9a381e02e839a16d0f377bc3129e6497706ae447fcbd9b6f",
+      "sha256": "c3c35d3c821affee0c87331172cff37c14730bbf16432e743909d7a032365fe2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -293,7 +293,7 @@
       "name": "HevcDecDestroy",
       "status": "written",
       "relative_path": "functions/0x102f00.c",
-      "sha256": "fbea513a58632296070892eb58e281443746162afb27e2115c16124d79be4129",
+      "sha256": "fe4fdcc2e959c59ef63e985dcf4817c7b2b105125c8f7dd549d57ab3b854a01c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -325,7 +325,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x102f10.c",
-      "sha256": "cfff4c8db19d235cb99585043f00ca00c56c1a55690230dc7ae2a62332ee9908",
+      "sha256": "e80971f1807d88c7aa47e100bfffafb5c6231012a64afe92015ad4a273b26d25",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -357,7 +357,7 @@
       "name": "<EXTERNAL>::sprintf",
       "status": "written",
       "relative_path": "functions/0x102f20.c",
-      "sha256": "466cdb7a0ff6821086b6a9b481a802b4864bd7c43b3e5e25cc6bb2a7e855776d",
+      "sha256": "b26c0fa11d373c6d107d13679b1bd174064f7d8cdbd58be0b1deaff81501b3e5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -389,7 +389,7 @@
       "name": "HevcSetNewRef",
       "status": "written",
       "relative_path": "functions/0x102f30.c",
-      "sha256": "798bd7a9b1868bdd9cf4257f6a5fb67c2de3335523b4c5db6762dde047d3e760",
+      "sha256": "1cf2312a5c17090bedd07033d0fab1c9538ee18d070378be7b68f6ff432d571e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -421,7 +421,7 @@
       "name": "HevcDecDecodeOneFrame",
       "status": "written",
       "relative_path": "functions/0x102f40.c",
-      "sha256": "b8120cd726999c9a455881946411feebc61be7ef51b9ce9bf6a46583183eba45",
+      "sha256": "8ff3f57e58f07e47a298e74e6bd258fffb9aa5a8c70ec4fd7eb9747c2ce06173",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -453,7 +453,7 @@
       "name": "HevcDecReturnAllSbmStreams",
       "status": "written",
       "relative_path": "functions/0x102f50.c",
-      "sha256": "e38cd2dd061c0b5805e38cfd864fa7191f79f8b23a5f633222a0dea2d9de2a4e",
+      "sha256": "d3f36c750f02be2fea4c63be74431be2c06f5063004de428e29ec865eff6919c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -485,7 +485,7 @@
       "name": "HevcClearRefs",
       "status": "written",
       "relative_path": "functions/0x102f60.c",
-      "sha256": "71b7b3ce4c9dac7147f784dee3ceb6cff2c0cda93e48cdcd2cdaa4220fb0c4ec",
+      "sha256": "9be8637a458d53f0f0b9c06c2c6add5399c539d16c280af4a8f2d14a3c268a2d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -517,7 +517,7 @@
       "name": "HevcGetUEHardware",
       "status": "written",
       "relative_path": "functions/0x102f70.c",
-      "sha256": "5cdf5673a8f1e97c636ced9f4f04c54708bf991492bc02c35d59cfa160a856d2",
+      "sha256": "adc09e4f10a871ee383db4a9a903efd3c657f90aa5d598aabc53104a41c62986",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -549,7 +549,7 @@
       "name": "HevcResetClearRefs",
       "status": "written",
       "relative_path": "functions/0x102f80.c",
-      "sha256": "8fd3ffb2fbfd039b5eb62899f297713f4e64c394f65c641096f158d70bdedae1",
+      "sha256": "5df5a052d4ebc81bc9cfc585e2b5aae00240be93952abc40d5d8cea77d23b1f1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -581,7 +581,7 @@
       "name": "HevcParserGetNaluType",
       "status": "written",
       "relative_path": "functions/0x102f90.c",
-      "sha256": "2e0c93bac45dee3469eea304d7ac4f476914bf62916cbc35a43985af7f4ebfee",
+      "sha256": "47c0022d92d41483a7756e23010cb6dd99bc127ef447ea163fe6679a3525d29a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -613,7 +613,7 @@
       "name": "HevcShowScalingListData",
       "status": "written",
       "relative_path": "functions/0x102fa0.c",
-      "sha256": "7fd743f65239e1580d86cf485f549c9f3b19cdeb046ec1d9c5e7482d657b6fae",
+      "sha256": "f36b982cfa59e33ee7cca8be4375339f77acf818f7e5ac0bedf67f5935154269",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -645,7 +645,7 @@
       "name": "<EXTERNAL>::sqrt",
       "status": "written",
       "relative_path": "functions/0x102fb0.c",
-      "sha256": "92ea8f4fa619970c6c7d7a2a32d224cd212d13683c4ac34fcc992f95dfa87712",
+      "sha256": "107d4f09a88adc0041bea3d901306630144cc9ed4619181bdc9cbf7ba3baf305",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -677,7 +677,7 @@
       "name": "HevcDecRequestOneFrameStreamNew",
       "status": "written",
       "relative_path": "functions/0x102fc0.c",
-      "sha256": "c5c0ae06d3f9347ead7784b0d26b44335573cdfb7f28c1c7e6bb25c0f9062730",
+      "sha256": "e954a3f6b47e940dbb1bff00fbf733f1219a599e790d850fa2b3ebf860ba60e5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -709,7 +709,7 @@
       "name": "<EXTERNAL>::fclose",
       "status": "written",
       "relative_path": "functions/0x102fd0.c",
-      "sha256": "e4a933ec4732fe95a2679ac217f7dc8360344b75af0b9d3fb9a2ef91e5220a86",
+      "sha256": "a0f110987282a0c5fb42515d9dad1f79f0fd201492e20c9f6cf7f670d40d970d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -741,7 +741,7 @@
       "name": "HevcCheckBitStreamType",
       "status": "written",
       "relative_path": "functions/0x102fe0.c",
-      "sha256": "dcac7435688e6bdb8b677b1f648a58b5978311aa57942ab085f8874b2a1488bb",
+      "sha256": "5e9a6a71459adcf20c46f2087fcde20808dc8f77a638cc9c8957e6d6c1a8b93b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -773,7 +773,7 @@
       "name": "<EXTERNAL>::fopen",
       "status": "written",
       "relative_path": "functions/0x102ff0.c",
-      "sha256": "81cf50cf5f4d3a91390e22b70f944f78194ec3b578a46a2347ba99b065fc5eca",
+      "sha256": "9f723a4a6cca210f907d3d44cd0b220a49628ebf5442f3d1e707d3404a57c57a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -805,7 +805,7 @@
       "name": "HevcAdapterPallocNormal",
       "status": "written",
       "relative_path": "functions/0x103000.c",
-      "sha256": "4faf7d444e6370dd1fd67fff175e16626c6f80cc30a37f5dd3babf92ecd4c9da",
+      "sha256": "f89b90aed244ab3891954d68cd57887ae60c1a53d4941b760a9d24a70c2a6bc7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -837,7 +837,7 @@
       "name": "HevcResetDecoder",
       "status": "written",
       "relative_path": "functions/0x103010.c",
-      "sha256": "be9b43d6548aaab0ad7005e5f64c0805a00c3d491b1ff25bccd4961c10399429",
+      "sha256": "1a3b2f4c5706e4dc5f73c9201be5ac22f752a705138c442d7ed093765f971617",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -869,7 +869,7 @@
       "name": "<EXTERNAL>::FbmGetAlignValue",
       "status": "written",
       "relative_path": "functions/0x103020.c",
-      "sha256": "97db3576f1f6a0971f3cd08e5c4e227d0ec306a13f7f3f87ec1d5dc26e6c23b3",
+      "sha256": "7587b6c46a6c7d7fc4c9dc78bcb05c9648007a0b5a84094c1234c4f4bca512f8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -901,7 +901,7 @@
       "name": "HevcMallocNormal",
       "status": "written",
       "relative_path": "functions/0x103030.c",
-      "sha256": "3c405842c736e3cb5c085040dae3158624ec4392c3db1a160597a936dea48c4c",
+      "sha256": "d532b0bc31d529cef717f087c8630857fa439de7086fc16b016b4a77c3c6891a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -933,7 +933,7 @@
       "name": "HevcGetSEHardware",
       "status": "written",
       "relative_path": "functions/0x103040.c",
-      "sha256": "ec6592e21f913c07685290b08e042cd3299076b305128a45e9d15ad3b3673822",
+      "sha256": "55fe1f1e1760d9133fbf72e8edbfc73265276cdb2659cc15eae70469acc1f8f2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -965,7 +965,7 @@
       "name": "HevcShowRefPicSetInfoDebug",
       "status": "written",
       "relative_path": "functions/0x103050.c",
-      "sha256": "67084edd24aebdd4f50753db1a8ffb4a3254f19ee9e3b50bb329fe676f203fa5",
+      "sha256": "33aac624852b9d06634e275eea24e982fa68a09e5e9499c20985a0842800e2c8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -997,7 +997,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x103060.c",
-      "sha256": "f1d4bc8de2c8a9568ca5d1fc3bb05eda1a299cd7dfcdd9344e4a6f05cb9fa315",
+      "sha256": "c6b2becbe1ef3f06f92281d7d758ef9f4ed6495aa99b896a12e14aa4ba16776c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1029,7 +1029,7 @@
       "name": "HevcFreePpsBuffer",
       "status": "written",
       "relative_path": "functions/0x103070.c",
-      "sha256": "b9139015b1041601c8159375297894c06133e06cfef0e1608838af0b59d308df",
+      "sha256": "d9b591e3355ee76ad1ff08ae8f00c848c13ef5000878de9f4eb569b210e1a953",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1061,7 +1061,7 @@
       "name": "<EXTERNAL>::FbmRequestBuffer",
       "status": "written",
       "relative_path": "functions/0x103080.c",
-      "sha256": "62bdd247d2cb91c7c84e5a51f1b61cb1e60cda3c051fbb8c73481c94f0189569",
+      "sha256": "881a0ce873bc05246a78f2108376cb9303b0cf7c6f55a8cdca106c1b4daa1f3d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1093,7 +1093,7 @@
       "name": "HevcSetOutputConfigReg",
       "status": "written",
       "relative_path": "functions/0x103090.c",
-      "sha256": "c531ad5c5891df90ce10cfb8c6c8945ce15e71397d86cfab2dada4daa35fd492",
+      "sha256": "b88e394319b824c65bd0b37ce4f91b51c724e95b9ad60f60ac41d7b469f70cca",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1125,7 +1125,7 @@
       "name": "<EXTERNAL>::FbmShareBuffer",
       "status": "written",
       "relative_path": "functions/0x1030a0.c",
-      "sha256": "8e8913575ac5375926660199233994fc1a4fa086023a0042164dfa83e1314796",
+      "sha256": "6f60daf2defc73b4c726d47382450ecc8641323b2a568c5dde2869f8a67d134f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1157,7 +1157,7 @@
       "name": "HevcSliceRps",
       "status": "written",
       "relative_path": "functions/0x1030b0.c",
-      "sha256": "90d134f293871249d406c0ab293394928e802736c4b0caf8317b92714a2ff9a6",
+      "sha256": "c38e2ba60ef70cced658d7512543acb8b10d6bf2b82dde8d7c7a906017137142",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1189,7 +1189,7 @@
       "name": "<EXTERNAL>::cdc_malloc",
       "status": "written",
       "relative_path": "functions/0x1030c0.c",
-      "sha256": "1c2618e083ea09b1f717f2c1d2e85ef5b08e3d69e98e1fbf65e560c536f6271a",
+      "sha256": "e4a590e959406e9f9837d5a36335ccf4b5e94ff28bc132c779468223da21fc8a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1221,7 +1221,7 @@
       "name": "HevcVeStatusInfo",
       "status": "written",
       "relative_path": "functions/0x1030d0.c",
-      "sha256": "7a02ea639ac700ada4d35b370afb8f62e068318cea2f79bfc10640f5a0ac2f5d",
+      "sha256": "c011401ca22f4ac123805fd99a47f341f98ac8ab37e2c116e4120f4cd1588f4d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1253,7 +1253,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x1030e0.c",
-      "sha256": "0cebad5292f3211fbcb395e51f4ba1b863e03e2180346798c5ed21bc5cb53014",
+      "sha256": "d0cf3fc31c52d35f4588fdd2d5fd9643523319583a900726ac898839eef9e8ff",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1285,7 +1285,7 @@
       "name": "HevcDecOutputAllPictures",
       "status": "written",
       "relative_path": "functions/0x1030f0.c",
-      "sha256": "9ecda4e376999df57573983b5c898d4e97a48fb413c23f3173c4f251f95e5a44",
+      "sha256": "f4214a813960c5237da26663491bd35011a76a003ab4e9caa4d9aca39c55bd6b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1317,7 +1317,7 @@
       "name": "<EXTERNAL>::GetBufferSize",
       "status": "written",
       "relative_path": "functions/0x103100.c",
-      "sha256": "100addd584f828f5ffdbcfb503dc2631ae464b4a59128730822391ba7cee5004",
+      "sha256": "bf9e7dbc3e4c5c9f5f93c1718558a3e1ffdb197b243b7c42eab0651693d59127",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1349,7 +1349,7 @@
       "name": "HevcSliceHeaderDefaultValue",
       "status": "written",
       "relative_path": "functions/0x103110.c",
-      "sha256": "e2fae89bd30bd4c8d026c1292046cd66fb2863ce88d011035c672a01a2c1c80e",
+      "sha256": "9ec1a788a6aa6bb74e07f7a6029a04888cf944e69664e665607aaf876c22725a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1381,7 +1381,7 @@
       "name": "<EXTERNAL>::FbmDestroy",
       "status": "written",
       "relative_path": "functions/0x103120.c",
-      "sha256": "966fc64169f400f2634a5c451d07a94637fc5c94219054cf2436909c601f086f",
+      "sha256": "042959541f51a387d890357ffc42370c45556f08437b4088992da2135f8248d3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1413,7 +1413,7 @@
       "name": "HevcDecodeNalSps",
       "status": "written",
       "relative_path": "functions/0x103130.c",
-      "sha256": "5fa28423b9929e618721cdc3782d7f04d2e0d5949543ce6198fe12de4f7e8a25",
+      "sha256": "ba8490e6f706b7731980a7e4d41faeb01af83f525f47d3fb517a67f159262c7d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1445,7 +1445,7 @@
       "name": "HevcPtsListInfoDebug",
       "status": "written",
       "relative_path": "functions/0x103140.c",
-      "sha256": "4e1ed2029151e02d876b8d5884604260b0d3e80777e3e3ac44ef12f89966f9a6",
+      "sha256": "3cc97c1665ba0f017854540bb5b0534af6fe52fbd49d7a3ae6b0db96059182dc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1477,7 +1477,7 @@
       "name": "HevcInitialHwStreamDecode",
       "status": "written",
       "relative_path": "functions/0x103150.c",
-      "sha256": "627d134a2ff475808049a9f715fab03a851b90ada6133ee5b4d9cc79fd7d8a62",
+      "sha256": "d4004020b9ee4305fa9599e4f4efd7db0a633861503a9ef088f32f0ba6285ad7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1509,7 +1509,7 @@
       "name": "<EXTERNAL>::memcmp",
       "status": "written",
       "relative_path": "functions/0x103160.c",
-      "sha256": "51d0169897e1c65550286fc798d978af73b2426a6aced727cfc56647a84ee5a8",
+      "sha256": "b63462643208f75665a8dcc86ff252da63b461f2aca6cc1f8274bc2d45dfcbeb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1541,7 +1541,7 @@
       "name": "HevcDecRequestOneFrameStream2",
       "status": "written",
       "relative_path": "functions/0x103170.c",
-      "sha256": "b761c7a5e25cb0d2f93e4c481139a37edd40e9acebd3eb94b52b54f59fa5c2bf",
+      "sha256": "f653355f1a8ad75a0b147223a7d9e9e312d7c5e30c19106882e26771b69fd868",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1573,7 +1573,7 @@
       "name": "HevcGetbitsHardware",
       "status": "written",
       "relative_path": "functions/0x103180.c",
-      "sha256": "6c627ceb131601f5c8841d19e55906d9773c4ebc7410779499452991ed8fce47",
+      "sha256": "2669792ac5581b09d7010f90f4a535ed5b443488568a7c0d1ed6bcd03f31083c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1605,7 +1605,7 @@
       "name": "SHA1Transform",
       "status": "written",
       "relative_path": "functions/0x103190.c",
-      "sha256": "c2e12689fad16b6a357911d6a73e720ea89c9aed0c397fa613dbdcd2f4d89da3",
+      "sha256": "6297a29867f7436cdbae17d9162eb516f0488db7255a820255e5a92582d16850",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1637,7 +1637,7 @@
       "name": "HevcCallocNormal",
       "status": "written",
       "relative_path": "functions/0x1031a0.c",
-      "sha256": "4cb7ab3bfe1a52a249fa77e74599686eb06c878352473e80074c8408fb710937",
+      "sha256": "2e05245e656ed487779f16c1d027daebe8ebff0477396dd9ab5e962f8400322b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1669,7 +1669,7 @@
       "name": "HevcDecReturnAllSbmStreamsUnflush",
       "status": "written",
       "relative_path": "functions/0x1031b0.c",
-      "sha256": "d3be8d7af250751c8e5659fbfad12fd1f69f4709981aa4effc48f86e2d0d6dd2",
+      "sha256": "a30d3902b11594e4b81b03483c5dea820941518a471c71d5a3711ea826ce7f06",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1701,7 +1701,7 @@
       "name": "<EXTERNAL>::CdcGetConfigParamterInt",
       "status": "written",
       "relative_path": "functions/0x1031c0.c",
-      "sha256": "74432ce498dea3ea1304bb6e910d25c8cb27ffcf0f2bd2667035c5ff195a2aaa",
+      "sha256": "828aa37fea0fe935766aed272fdf64df12a1c8ea81adcaed86725d942ade5a54",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1733,7 +1733,7 @@
       "name": "HevcDecodeNalPps",
       "status": "written",
       "relative_path": "functions/0x1031d0.c",
-      "sha256": "4f1963b3ddee36deae986b83a766e1ba60ce2348c52f7a06e787a8de4f426b57",
+      "sha256": "c3c80b2664e0ea6b3bad05a4ebe584943f9327ae64762c750bbef9678053dd21",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1765,7 +1765,7 @@
       "name": "HevcDecodeOneSlice",
       "status": "written",
       "relative_path": "functions/0x1031e0.c",
-      "sha256": "8eb1b84e6656b072101bf8cd0c166f49a604951e14e6d92359a7b3e161976bdd",
+      "sha256": "001a00cbe4ebe97d60dbc7d3f98a70b8debcdc1ad1380a3d97100c65c6a32cbc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1797,7 +1797,7 @@
       "name": "<EXTERNAL>::fwrite",
       "status": "written",
       "relative_path": "functions/0x1031f0.c",
-      "sha256": "79245862f54c3bfc3f9c7b795b78e0d98cdd4fdea36afb389392a6e5894389b9",
+      "sha256": "866f90a4a3c83c2370be875eda0a563ec0c6e562c362a4cadd75f6e5faae788a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1829,7 +1829,7 @@
       "name": "HevcDecodeSliceHeader",
       "status": "written",
       "relative_path": "functions/0x103200.c",
-      "sha256": "2195461d26f88f70680d73945f9c311024ebe8ae3761167c376bfb2cf1a8f46b",
+      "sha256": "09f1e600f35165d8032cca71b0a1e71f27e4ad7fe72d67e50e3024aa6315f351",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1861,7 +1861,7 @@
       "name": "HevcFreeNormal",
       "status": "written",
       "relative_path": "functions/0x103210.c",
-      "sha256": "79de7544dd6711d710bf0bb256001432762ff14e14f92c2c417a252dc037960b",
+      "sha256": "0b6bbed3b97055847d47f4cc2241ad4ca2a5349e773238c910c57147e591e449",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1893,7 +1893,7 @@
       "name": "HevcDecodeNalSei",
       "status": "written",
       "relative_path": "functions/0x103220.c",
-      "sha256": "348904a73a7159d05d65a96d6ba26df1d51a2334580e1980fed75cd18717286e",
+      "sha256": "f8d2fa86b1beb0d835054d449bbe3169500522064d2b5d011f3a050dffcc02d2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1925,7 +1925,7 @@
       "name": "<EXTERNAL>::cdc_calloc",
       "status": "written",
       "relative_path": "functions/0x103230.c",
-      "sha256": "d1c2119d9b0110ec062de4a864ddbf932bf5a3d02ef62e350870ee5917bb07ac",
+      "sha256": "a14335e3a6b1cf363329aed29b978e839ad46783e0dacc99a98c825301b0768a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1957,7 +1957,7 @@
       "name": "HevcSettingRegDebug",
       "status": "written",
       "relative_path": "functions/0x103240.c",
-      "sha256": "10b1680bd5ebe681740b0ac4a1489016b3416997a410d086db26b14ad97ddee1",
+      "sha256": "e9f3792c1aa338ee071be073ccb45943a5d313881e90583620be1d2733b89416",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1989,7 +1989,7 @@
       "name": "HevcDecInitProcessSpecificData",
       "status": "written",
       "relative_path": "functions/0x103250.c",
-      "sha256": "f294d838ece45d69515b99715b45786b8d5c777974c4de37ef35e8b2a0c4d7cd",
+      "sha256": "f41e227272ad79c5e0e45c38a661686561346b74375321759ec9e45a4fcc5840",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2021,7 +2021,7 @@
       "name": "HevcConstuctFrameRps",
       "status": "written",
       "relative_path": "functions/0x103260.c",
-      "sha256": "8f49fe09e2325486510413e464cfca4e569d3e47f4b623e4c6eb51b2353e8f02",
+      "sha256": "ca93b5069618a8e5377a22ab3f055749aa8e2b2a55456107398f57a5b5945250",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2053,7 +2053,7 @@
       "name": "<EXTERNAL>::VDecoderRegister",
       "status": "written",
       "relative_path": "functions/0x103270.c",
-      "sha256": "1115ffaa080cd7bf550d3999152daa39d45136936e38f65cf1218d527ea8a33f",
+      "sha256": "b79f20aa8b47b04acf08dd20af25b65f5050a1007a162fe5a54374fa7c92aef5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2085,7 +2085,7 @@
       "name": "HevcOutputFrame",
       "status": "written",
       "relative_path": "functions/0x103280.c",
-      "sha256": "9fcaf2bec0958ab3a8e0862459144a9259453e7ea05369d659af9fc89d5958e8",
+      "sha256": "bf76ee834fa144b80558c3c9b429cfc89f174fbc96b048019d71cdf02fb77c2c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2117,7 +2117,7 @@
       "name": "<EXTERNAL>::usleep",
       "status": "written",
       "relative_path": "functions/0x103290.c",
-      "sha256": "1b6b4b9bd06e61aad7c8f6c1c478566e72ca0bdb36e4ec9a55bcfdb46da51781",
+      "sha256": "a38efd1d03db419acd572ecb1a3ef80aee1a9cea1ded10c9b8f88879ab8dd00c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2149,7 +2149,7 @@
       "name": "HevcDecodeNalVps",
       "status": "written",
       "relative_path": "functions/0x1032a0.c",
-      "sha256": "fcec8a25480f8112c7131f306d09b8acafe59cba8f33fbe5823c6682a757cc68",
+      "sha256": "96845585a5b1a33d3c12e98f37d283d75b604c7f5d4f44ff02e5340c4848b65e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2181,7 +2181,7 @@
       "name": "HevcDecInitContext",
       "status": "written",
       "relative_path": "functions/0x1032b0.c",
-      "sha256": "dcda89487dd4e8440f791355fd21a7866dd3120c3b4c397e01229ea82ddcd919",
+      "sha256": "33aae8c36c7b61c1a1cbcf39ca98e86e320478d983dc47a4360697a1b5e17f51",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2213,7 +2213,7 @@
       "name": "<EXTERNAL>::FbmReturnBuffer",
       "status": "written",
       "relative_path": "functions/0x1032c0.c",
-      "sha256": "5a56146377318427d63d7e6f8fd5a834b9b349a113b8169b224354dd137f6998",
+      "sha256": "cc34955e94e51cbab427a5d014da3489d730dd83f088ebe0ba69ad6775e5883b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2245,7 +2245,7 @@
       "name": "HevcDecRequestOneFrameStreamDebug",
       "status": "written",
       "relative_path": "functions/0x1032d0.c",
-      "sha256": "38b6f6ea2be8d4187b853a39ca1a18a4f48623877c046fa036a8b154467a943a",
+      "sha256": "ef1d9b83891b4ba8a5b44bee741be0cab131ba24023a4d7f9544adf5c37c5064",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2277,7 +2277,7 @@
       "name": "<EXTERNAL>::cdc_free",
       "status": "written",
       "relative_path": "functions/0x1032e0.c",
-      "sha256": "d1a4780099ba7904741394d3ac15e21d0478f156e026970abcf87abde389a909",
+      "sha256": "fa0e53b56ae09776ed1f91014cf9f9758794aa75f92c65f665a5acb0e610d443",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2309,7 +2309,7 @@
       "name": "<EXTERNAL>::printf",
       "status": "written",
       "relative_path": "functions/0x1032f0.c",
-      "sha256": "a2a08663468633dc37e994a57e6e7d003f177d0116326ae4613e6402fa4b1374",
+      "sha256": "7eadceb7708f6ab4c6da501d5d9b85db6ba76a1a4e403c9f696eed40fcd9226b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2341,7 +2341,7 @@
       "name": "SHA1Update",
       "status": "written",
       "relative_path": "functions/0x103300.c",
-      "sha256": "43daf87dce185107aee829d98c433841696fc2ced9054939a466bd490f3ac85e",
+      "sha256": "4da55081e4111df2b6a0c37474c502ab6cdea330a4e9b671118b65e051db75b2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2373,7 +2373,7 @@
       "name": "HevcSetPicBufferInfoToVbvParams",
       "status": "written",
       "relative_path": "functions/0x103310.c",
-      "sha256": "0f30943e14e89453c0872cc03c362ac9194ab51027d5ac8fa3ef9cb268c933ed",
+      "sha256": "42bf5e2cc01c907f7c73d97ee119194aa71d39ad87c11edeec166a4047b1d4a5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2405,7 +2405,7 @@
       "name": "call_weak_fn",
       "status": "written",
       "relative_path": "functions/0x103320.c",
-      "sha256": "355742e189fd3dc62b715c41948714fce0db52f99cc447c7d39c4325e1c947a1",
+      "sha256": "4d61eff1cbfccf37aaea1db9e710614ef67e998ca470e08bc942e52552c24dea",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2437,7 +2437,7 @@
       "name": "deregister_tm_clones",
       "status": "written",
       "relative_path": "functions/0x103338.c",
-      "sha256": "84398ebed55590e0f0ceab2206d9723f29f5feeb454510ae5eabad0b89fdec75",
+      "sha256": "7e76ea2eb6c0b95062b894f733ae7d0202fb2932a0b7a905b82cd18d9d14e996",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2469,7 +2469,7 @@
       "name": "register_tm_clones",
       "status": "written",
       "relative_path": "functions/0x103368.c",
-      "sha256": "2da5f7ad89bb89ec43f1d3421ee7d2686b129e182e354aa8c3c879450093fac0",
+      "sha256": "46338327fc92925982e2398c081d7c4447513922ffc9e4d30da34aec381ab093",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2501,7 +2501,7 @@
       "name": "__do_global_dtors_aux",
       "status": "written",
       "relative_path": "functions/0x1033a0.c",
-      "sha256": "ce0c31ba3fe3e15cabf6bde161a6a77db7efaecb68f01d4f59d59771cb22de0d",
+      "sha256": "f67543d4ae8202ec39b44acd6fbdc22cc0024b25993cbb710536deaa8fb2eaec",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2532,7 +2532,7 @@
       "name": "frame_dummy",
       "status": "written",
       "relative_path": "functions/0x1033e8.c",
-      "sha256": "43b7d3355639c60930d4bf88bb1d3f23c6915d9c6c594864b9953779b166e1f2",
+      "sha256": "cbe69967ae25d8225bce7db08feef9b13a1273a52c6e8745cc92a6124c5801d7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2563,7 +2563,7 @@
       "name": "CdcMemPalloc",
       "status": "written",
       "relative_path": "functions/0x1033ec.c",
-      "sha256": "525588585120a00477ac48241fac624c7676af798ac09b8a531a3ee939fadca9",
+      "sha256": "9ff88ff9b769f15cefcc1440afaff189ce0dd561311446c2996c0e436ecedc8f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2594,7 +2594,7 @@
       "name": "CdcMemPfree",
       "status": "written",
       "relative_path": "functions/0x103424.c",
-      "sha256": "10e267a2289d08ca3e981b1972e63936676b7df70e34a508e79a972ca331ab6d",
+      "sha256": "adf3534c9e60e8adb63edfff690a191b77decc9e2aabaa35e89aeacf6051c3a2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2625,7 +2625,7 @@
       "name": "HevcFreeNormal",
       "status": "written",
       "relative_path": "functions/0x103460.c",
-      "sha256": "93357c17903a5f68a2861840ad71f7d5d0e0b9246066a1436a3cc15808942198",
+      "sha256": "5084dae412bd6b4b5b417853e7741da5a3cab9d763351cb3d4ccb82a235ccfe3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2656,7 +2656,7 @@
       "name": "HevcMallocNormal",
       "status": "written",
       "relative_path": "functions/0x1034a4.c",
-      "sha256": "c9359757c684b0ae7ab77870b906f564c296d8d9f72ce7c564277b7bb57c50a2",
+      "sha256": "0db805868267868e4675cdc5dc0ff43db268a73e5afd9e4db438da5ec6f225fa",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2687,7 +2687,7 @@
       "name": "HevcCallocNormal",
       "status": "written",
       "relative_path": "functions/0x1034d8.c",
-      "sha256": "e623b21e22412827bc45165e24521f417d4f3834b82f602f3fbc8843771e1d98",
+      "sha256": "7560878998d20b08a8749130026879441a35faf9144d80cfcf3c0c776affd0c6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2718,7 +2718,7 @@
       "name": "HevcAdapterFreeNormal",
       "status": "written",
       "relative_path": "functions/0x103514.c",
-      "sha256": "93951a2f80e7047406358f4aa47ef5ded9ceea34649725c5504dae63ccfd8a32",
+      "sha256": "9238c7f863f7f5ded0bddffb93f14b5b646703b3208099f080bbba82ecddfcc0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2749,7 +2749,7 @@
       "name": "HevcAdapterPallocNormal",
       "status": "written",
       "relative_path": "functions/0x103574.c",
-      "sha256": "e6cdb2fab0d3c75c7fc7363fbbb73e7ff41510e87c06a1657f5b47f247bd43a3",
+      "sha256": "12c1f2415ea1b4c51a408b4e6c8247a4461ff7f1c6d6fbf9debbc8ec4a5f6965",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2780,7 +2780,7 @@
       "name": "CdcMemFlushCache",
       "status": "written",
       "relative_path": "functions/0x1035b4.c",
-      "sha256": "0b72859f637a2462487268bc2ac9b3563bb02319f5245eb5c04b6bef1da15d3b",
+      "sha256": "722dc1bbc02ef076afc2e9e2edba5f34604cf245579c89780a5e694990e65120",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2811,7 +2811,7 @@
       "name": "CdcMemGetPhysicAddress",
       "status": "written",
       "relative_path": "functions/0x1035e8.c",
-      "sha256": "285127561015854288209a6c39acad9b5d335c4748288ae2c0b2a91fbd1ec93d",
+      "sha256": "e3006a7d0831aaeba089c819759c6c182137b3b6985936856935ae37a6cdd8d6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2842,7 +2842,7 @@
       "name": "CdcMemRead",
       "status": "written",
       "relative_path": "functions/0x103610.c",
-      "sha256": "bce1b686de87b08469be48ac4ba0e33abca21e652c56a536166ebea5ec264ced",
+      "sha256": "1bf702a1a415e8f7b9fc058499d3bfc9a64ae09007b9667122ae96a969776c0d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2873,7 +2873,7 @@
       "name": "CdcVeWaitInterrupt",
       "status": "written",
       "relative_path": "functions/0x103650.c",
-      "sha256": "b4e36442000bbccb99fcd611fef443d833519ecb7851624f1eb656b44bf1354f",
+      "sha256": "4f0a576707626f971b971aeacb7aa74342ab66ce79d8a1b9d6f6d779ed25b54b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2904,7 +2904,7 @@
       "name": "CdcVeGetIcVeVersion",
       "status": "written",
       "relative_path": "functions/0x103678.c",
-      "sha256": "3d345030b27637394a18b292cf240f13e95c229c19f51bc28ee7d363f6336756",
+      "sha256": "0ad928747e8ca946bcd2318907164285371e0bd01a58ba4a1703a74cf467cad8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2935,7 +2935,7 @@
       "name": "CdcVeGetGroupRegAddr",
       "status": "written",
       "relative_path": "functions/0x1036a0.c",
-      "sha256": "a43a92a70800717e5e4da660df1d8114d2df114f534924a6ab727e3ebfe56715",
+      "sha256": "424b6ea8bfbb025fa1da09899472850c7e86e5b718e57393a684bb26c5940ce1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2966,7 +2966,7 @@
       "name": "CdcVeStopProcInfo",
       "status": "written",
       "relative_path": "functions/0x1036d0.c",
-      "sha256": "32a705c400490b563f79a1fe09bebbf45747a1cd13413d240b743774b713b546",
+      "sha256": "ffbbdcfe6db861beb28b6ecbd24b793d3b6cb468d95acfa81fcca029b6d620f2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2997,7 +2997,7 @@
       "name": "SbmRequestStream",
       "status": "written",
       "relative_path": "functions/0x103700.c",
-      "sha256": "406a486afe89ca0746f4136c7d992ec45ed04b2d09ae32334a8e9e5042f3b5a2",
+      "sha256": "9396cb1b63e7a2f614c0ee615ae4d71f4e1a6adb40d9dc5abfb32842e7e198d6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3028,7 +3028,7 @@
       "name": "SbmReturnStream",
       "status": "written",
       "relative_path": "functions/0x103724.c",
-      "sha256": "556075af1fd4b02db328a09121c2c3eb92014e78ffe0bff8c3a04823b77d2674",
+      "sha256": "b7f814694e6f06f23412513fc8bc36a93ab47e2218ed208abcd6843f54db8365",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3059,7 +3059,7 @@
       "name": "SbmFlushStream",
       "status": "written",
       "relative_path": "functions/0x103750.c",
-      "sha256": "55270df88f85f11c92e3db824ca074d016f3ee8b22998fa148ec17c831881773",
+      "sha256": "160c37ccc9d1a2af8b266f9197db198ea9b5bc6755c7e30da6e5e90da19c08d6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3090,7 +3090,7 @@
       "name": "ReadSbmByteIdx",
       "status": "written",
       "relative_path": "functions/0x10377c.c",
-      "sha256": "8f28b33944aaa98765ea7c9de90f55fc1358d29276be479dd9ea77d47a5cac5a",
+      "sha256": "c8a0df04981e9d4326baf674bedb785793bdf8f4e9587743cf78a1e3d3d4ed8f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3121,7 +3121,7 @@
       "name": "SbmPtrPlusOne",
       "status": "written",
       "relative_path": "functions/0x103804.c",
-      "sha256": "e6cd2355df80cb06f365cb5c9319383208bf11907b379fe4cba2cb93712d78c9",
+      "sha256": "919de2fb7e3e00a6d0fb9e4b923e9669f40165372de1bc2aa7cb2bf2e781c70e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3152,7 +3152,7 @@
       "name": "HevcInitRegisterSettingInfo",
       "status": "written",
       "relative_path": "functions/0x103858.c",
-      "sha256": "448d69c3c330705fa3d79db11718994700e78ab61df7158adfe7fb80353635db",
+      "sha256": "81f785df046046bbb36e492824eb8caeaaa39ec611bd609a848b263652c3b3ac",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3183,7 +3183,7 @@
       "name": "HevcDecInitContext",
       "status": "written",
       "relative_path": "functions/0x103b64.c",
-      "sha256": "5be76a88c892467b43ff1fca3975e41594dcf4ec25abb21859af7b5774b375fc",
+      "sha256": "7def2fb0c107d8d937179b395ac48ca68689abaead2f8373ccd4c02f07e99989",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3214,7 +3214,7 @@
       "name": "HevcDecReturnAllSbmStreams",
       "status": "written",
       "relative_path": "functions/0x103eb0.c",
-      "sha256": "db6f9dbee4a712820206b7ecae1d8ed8f7f84f58e25a446d1f5b4590a17a13f0",
+      "sha256": "628d63d54351a8004d7f23107de93385b3af36c5c733954a9250e1a43b077f08",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3245,7 +3245,7 @@
       "name": "HevcDecReturnAllSbmStreamsUnflush",
       "status": "written",
       "relative_path": "functions/0x104070.c",
-      "sha256": "ba1605ede65a2aa7676f80f67dd840eba3ea803b646a27ab67fa15e276937c64",
+      "sha256": "0256772f26fec16340f37eae2b15a81e594e4d70e98d203b63cc8c16bcd0f553",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3276,7 +3276,7 @@
       "name": "HevcCaculateFrameDuration",
       "status": "written",
       "relative_path": "functions/0x104260.c",
-      "sha256": "bcb911349e7b8cd08a390c83f44b89259f2dcb003f52ae469ad7cefa3c188f3b",
+      "sha256": "7e4835f6a07ac47a64914f016a1401012ecb39af33b1ece396daf70f678cfd3e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3307,7 +3307,7 @@
       "name": "DecoderRequestOneSbmStream2",
       "status": "written",
       "relative_path": "functions/0x1046cc.c",
-      "sha256": "21e2af52d55db57ae4709cfc6be1c13fc05b62a421b1345b16f2fbe45284291a",
+      "sha256": "84f5104dc981b942e9295a0cbf8134ff68a4ce67a0123dd0f6fea13b63f09be9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3338,7 +3338,7 @@
       "name": "DecoderSearchStreamDataStartCode2",
       "status": "written",
       "relative_path": "functions/0x104d18.c",
-      "sha256": "7442aa099a4e888369c8fb78990acbcd913395e1772ede5d3fa8ef67103540f1",
+      "sha256": "d6d08d7f99e2365bc2bc692b799bac84496dd513a1e4dd7b80629c0f6bb1fe76",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3369,7 +3369,7 @@
       "name": "DecoderReturnOneSbmStream",
       "status": "written",
       "relative_path": "functions/0x10526c.c",
-      "sha256": "18c7e3b86c5a3350505ea26c6c83af6e2a737d3386d33c1a2f4b520c873e3570",
+      "sha256": "ebad57104f34b1cd51abef0afc7409daca1b474db7fa633aaa868c9d2cf7c3c8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3400,7 +3400,7 @@
       "name": "HevcDecoderAddPtsToList",
       "status": "written",
       "relative_path": "functions/0x1052d0.c",
-      "sha256": "b5cf2c654981cd23becd35d764d2f05a9082199e5528b485850d5449c0f0a4ff",
+      "sha256": "bca27c53e1cd17ca378abc55b121675b2a7ddba213db457bd348745632a65551",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3431,7 +3431,7 @@
       "name": "HevcDecoderDeleteOnePtsFromList",
       "status": "written",
       "relative_path": "functions/0x1055a8.c",
-      "sha256": "5972797a0a3e77eb684760c51452340dcdc6e10ec78195217b7cfffaeb5ea08b",
+      "sha256": "f920cc628a7ad0c39e5f8538422b16798587c1a674f3ce1c348f62f3e8f3bf98",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3462,7 +3462,7 @@
       "name": "HevcFindNextNaluStartCode",
       "status": "written",
       "relative_path": "functions/0x105684.c",
-      "sha256": "c9cf9ec73df3db627eb669e9f9b70dda015184d1e8ca7a821578f22c453056ab",
+      "sha256": "6f436df5c8ee81c92c01deed425c447216336d375e485617793a327fe6de6986",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3493,7 +3493,7 @@
       "name": "HevcSetPicBufferInfoToVbvParams",
       "status": "written",
       "relative_path": "functions/0x105980.c",
-      "sha256": "4f92ef7f893ec12e0852781b89f68dd3c8be22edb6dc1f5ae8550f36fc023bb7",
+      "sha256": "ea9e8b7ec210e4cc2dcdecb747f53c856d4599ed7af18f577ea8d5af40fcb454",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3524,7 +3524,7 @@
       "name": "HevcDecRequestOneFrameStreamNew",
       "status": "written",
       "relative_path": "functions/0x105a20.c",
-      "sha256": "04cc194ad35877b646b86a89806323af6cefd88b7215bff3825d757737dfd430",
+      "sha256": "811a7583250fc57e9596fc5489d2875e50e379cb7321899bf3ff9458b4c88f30",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3555,7 +3555,7 @@
       "name": "HevcDecRequestOneFrameStream2",
       "status": "written",
       "relative_path": "functions/0x105b74.c",
-      "sha256": "e43cf2854a2dae2071b65da2e216489bcc75dbc2c1af05056547d54f0237a1c5",
+      "sha256": "1bab1f9823602222d47a7ede75fbfdd0acee2d776ee42d52ab220302f6b72910",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3586,7 +3586,7 @@
       "name": "HevcGetPreprocessData",
       "status": "written",
       "relative_path": "functions/0x106988.c",
-      "sha256": "78609d496897fd2b2b460ef12d71f39737863b1e9eb030cece658565527d21ed",
+      "sha256": "229bbf4a4129b4a7e4f1b700752ae9f2e4f3b1fbed1a81dc5e80858a59bc4d5a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3617,7 +3617,7 @@
       "name": "HevcClearPocList",
       "status": "written",
       "relative_path": "functions/0x106d90.c",
-      "sha256": "6d29c95686f671a48917061b516702ab32789f8d1adb6f378b39aaa65cc55814",
+      "sha256": "17aa561e25e5428c5f88867eee466a998b7135a93dac9617bafdc5dca045d6f3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3648,7 +3648,7 @@
       "name": "HevcFrameStart",
       "status": "written",
       "relative_path": "functions/0x106dd8.c",
-      "sha256": "2e135b331e1d6b93c33a2cd5525dac2749ea95ef2acbf756a60889fa9a41a1e7",
+      "sha256": "0829aff9e0a0d93072f4d403fee9ce02f9e7ae318ec57939c8d879c2de012a78",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3679,7 +3679,7 @@
       "name": "HevcCaculateMvValue",
       "status": "written",
       "relative_path": "functions/0x106f88.c",
-      "sha256": "05193850ba2798a2434bcbb5626ee28bf88e01170200f29680497cd19cfcbe82",
+      "sha256": "ea782b697dc2c63e444b2264ba52bc2a0c6e9977f3d693d97b83dc09d9684c65",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3710,7 +3710,7 @@
       "name": "HevcSavePicInfo",
       "status": "written",
       "relative_path": "functions/0x107a60.c",
-      "sha256": "5646ea51bbd82d10469f29bb6206cb3dcede46d96f332f1100d3734483ddcf24",
+      "sha256": "a0ae9093e05ff13f92a480e97d578db38ebbd9e481512272dc0f933552f19e30",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3741,7 +3741,7 @@
       "name": "DecoderDecodeOneNalu",
       "status": "written",
       "relative_path": "functions/0x107ef4.c",
-      "sha256": "77143bb63979ea42b3244986fbc46f5d4ecd3fb1b60441010a224141a7b5156f",
+      "sha256": "c786e2c33a29f252b12936f2f1a8cca0ddbdcff5799f86ec7ed89330442cfe58",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3772,7 +3772,7 @@
       "name": "HevcDecDecodeOneFrame",
       "status": "written",
       "relative_path": "functions/0x108c2c.c",
-      "sha256": "698c454619dea7fe05618f17a251cbdd896e7d0f6a611a997d8f49dc3af6fe2f",
+      "sha256": "9b7f2f99c841b2b0b93a417a54636d444b97ace775c4427cedaa6fbad990e96c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3803,7 +3803,7 @@
       "name": "HevcDecOutputAllPictures",
       "status": "written",
       "relative_path": "functions/0x109440.c",
-      "sha256": "54bd4a5bb07592b06f72c515962ea4654e2665725521c24576720d6671777b42",
+      "sha256": "60b509e650a96e0210db83863ba6fd83d6204e8f5772ee79ff9932ebe0b3f0cf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3834,7 +3834,7 @@
       "name": "HevcCheckIsNalu",
       "status": "written",
       "relative_path": "functions/0x109488.c",
-      "sha256": "156a2040e8dedf3e4d7816af3186e2bbf885a1df040416ab87d69f5b08eace16",
+      "sha256": "07bae6f34aa8211eba1a25defcc0a3e07e56c015f09f06da02075ca6ada02c26",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3865,7 +3865,7 @@
       "name": "HevcParseExtraDataDeleteEmulationCode",
       "status": "written",
       "relative_path": "functions/0x10952c.c",
-      "sha256": "56b4a0fdfc955b53af64e53830f90c07797fb133fe676f457d442c54dda44319",
+      "sha256": "b4aeaa1783b80b3522862ebc991c33c4d64f0505341b86665c50dc12fa7dd4df",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3896,7 +3896,7 @@
       "name": "HevcParseExtraDataNalu",
       "status": "written",
       "relative_path": "functions/0x109600.c",
-      "sha256": "587b496a9cc7db5c0d4e9ccb464e8a3dc47a4b7a5a7a7cfc7eda98e07a0a6b90",
+      "sha256": "7b3064d132ded857ff6cc31c0bace858363420e86b95ef12d154bdf3154a3493",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3927,7 +3927,7 @@
       "name": "HevcParseExtraDataSearchNaluSize",
       "status": "written",
       "relative_path": "functions/0x1097b4.c",
-      "sha256": "37229b13d11b62515963c92c5590d81211ab371ca0ae821efc84fdf4a37675a4",
+      "sha256": "37cdf41e4ed1bfed6cc5d72c6c718ca07b73643c014ad89be4dae5f5fd7a9e9a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3958,7 +3958,7 @@
       "name": "HevcParseExtraData",
       "status": "written",
       "relative_path": "functions/0x1098b0.c",
-      "sha256": "cabd4cfee95850309e176604044f7d0c311dd0307b655cb1f0e05d90714a5bb5",
+      "sha256": "8713c29eb845d6f850ff74995348361e3994e2e15182e4baa6930156d5347018",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3989,7 +3989,7 @@
       "name": "HevcDecInitProcessSpecificData",
       "status": "written",
       "relative_path": "functions/0x109f20.c",
-      "sha256": "8f23c552e22569b8d157b1b8d826a90a1192b12d5fe2bf9f83f364edefb2dd43",
+      "sha256": "5ced0b045d64bbeadab6d0e1772aed4f0e5c6ae6f2c131ad101126525cb5cdd4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4020,7 +4020,7 @@
       "name": "checkStreamTypeWithoutStartCode",
       "status": "written",
       "relative_path": "functions/0x10a030.c",
-      "sha256": "9adfd7a71a95fa18c42cb75029dac4abfeeb34dbbb66b988818e166f6c07d172",
+      "sha256": "1177a4667cf11f5491cbb93065709ff4ba946c34c5e913b3043e08b8a69557cf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4051,7 +4051,7 @@
       "name": "HevcCheckBitStreamType",
       "status": "written",
       "relative_path": "functions/0x10a3b0.c",
-      "sha256": "024d10d73611ac406ce71b608332b1aaa96382b5a63f746ace93e8dae2946c3a",
+      "sha256": "8ce54af4bad0a24117ab980a46d1a3323fbeacd2cf3a9cca5d2c90faf7cd1e13",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4082,7 +4082,7 @@
       "name": "HevcResetDecoder",
       "status": "written",
       "relative_path": "functions/0x10a7f8.c",
-      "sha256": "9bf1a0c6c6dfd8d7173532061be897c8c543b91ddfefb22a01875ecf623e3163",
+      "sha256": "bd5073205012f99c9a821193936c01be0f2e4f031b7f66c968fb22a2f5206d5a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4113,7 +4113,7 @@
       "name": "HevcDestroySbmInfo",
       "status": "written",
       "relative_path": "functions/0x10a968.c",
-      "sha256": "9c1ce13163c9333d21981c2cd7f992e93006f0f389dfa74eb236c4dc62807f0f",
+      "sha256": "8b3f8dbd35b74c62bc6fd9609aced080b66a11efa82f6de4fd40a7708aa99a66",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4144,7 +4144,7 @@
       "name": "HevcDestroyFrameBuf",
       "status": "written",
       "relative_path": "functions/0x10aa6c.c",
-      "sha256": "1052215f6100e24f39c8ff0bb562c082b56203fe80ef36adcd75d8e88b845639",
+      "sha256": "21c03a5b3504e6e4b6e9c1a55cf5dd7f664d9832dd8f3908283af8e38187506f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4175,7 +4175,7 @@
       "name": "HevcDecDestroy",
       "status": "written",
       "relative_path": "functions/0x10ab10.c",
-      "sha256": "0c608b77ae7cacb687cc462191f80ade77faff013ff6125357df3bfd65d4f990",
+      "sha256": "f05859e6f57aaaf36bd60e2f5d3167d0917511a1f90491fc6e859525622abd47",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4206,7 +4206,7 @@
       "name": "e843419@0005_00000045_5a4c",
       "status": "written",
       "relative_path": "functions/0x10ae00.c",
-      "sha256": "03d132dcd4de520846ed48a411befa1a004b0a3c0f5bacc3d3ae3dff091bde92",
+      "sha256": "d503c07f98b89d811ad521cdf09704fee57ad97bed6b7d249f1e62134a751964",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4237,7 +4237,7 @@
       "name": "HevcDecRequestOneFrameStreamDebug",
       "status": "written",
       "relative_path": "functions/0x10bdfc.c",
-      "sha256": "6409745aae0d493304c27f866f956aba07101ca3493e4319c3d3b524ca3b2b69",
+      "sha256": "200f437b6cddbf4d7ba6866ea4cded6850d2ae66d70bb15c4e59dbdd4e132483",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4268,7 +4268,7 @@
       "name": "HevcShowSliceRplInfoDebug",
       "status": "written",
       "relative_path": "functions/0x10be10.c",
-      "sha256": "a7e8a355750ef116d595769eb92008314062fed4f7e512e7f1e1f890cb194527",
+      "sha256": "769f53e0b921f1c1756ca952fcf8b7914ba33e2e965df99dc6a33011e68b1cb7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4299,7 +4299,7 @@
       "name": "HevcPtsListInfoDebug",
       "status": "written",
       "relative_path": "functions/0x10be24.c",
-      "sha256": "6b1578b675b8b273bcecfe002d8aab4c7cd16026672b007c1779289b30bee963",
+      "sha256": "5229ad7a47117d027d3b675d2e59ee4e3f18033084c5e278cdfb337f4fc775f9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4330,7 +4330,7 @@
       "name": "HevcShowShortRefPicSetInfoDebug",
       "status": "written",
       "relative_path": "functions/0x10be44.c",
-      "sha256": "5a4fac029f9843b127b103f56db8b1974b75b8bcd748926ee55147e989eb33e2",
+      "sha256": "a55f109a5d724ff72714d877d4be9f291c5838f74dba21e0acf64b15ac343196",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4361,7 +4361,7 @@
       "name": "HevcShowRefPicSetInfoDebug",
       "status": "written",
       "relative_path": "functions/0x10be5c.c",
-      "sha256": "b225812f69245fefcc83ceb12e70b27de4ac76f28c9a62026429facb5a812b1a",
+      "sha256": "95c064034170d3d5ec9f169de595bdf4e8fed5acc6b7b186bdc30d3fef53cd58",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4392,7 +4392,7 @@
       "name": "HevcMd5CheckDiff",
       "status": "written",
       "relative_path": "functions/0x10be70.c",
-      "sha256": "20510370005f2d076a06944899591a5aff4893163a73d008fbfb486e7b4bf7d2",
+      "sha256": "0358cbeb40a0c7c36b1fa9c1a7a83057f9dabe3fafc26785916384549a6747cc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4423,7 +4423,7 @@
       "name": "HevcDecodeCheckMd5",
       "status": "written",
       "relative_path": "functions/0x10c268.c",
-      "sha256": "d74084c93ed66e7e1242e986e8330823147b2029d34d089fabc2eb924d6cd46d",
+      "sha256": "b9b7f6d254d33df10a47488723925dc9010f6820829b7ef12ace7083299b0a4c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4454,7 +4454,7 @@
       "name": "HevcSettingRegDebug",
       "status": "written",
       "relative_path": "functions/0x10c51c.c",
-      "sha256": "73b98c13d6741bb6470ea65bddf7cd6b1db62fd7a0aad9f5cd51e653aace4a7a",
+      "sha256": "85b3c3c440cc8a2ac33644e63bdfbea0b225d418b69e99fe63cc4fbb61ad3076",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4485,7 +4485,7 @@
       "name": "HeveSaveData",
       "status": "written",
       "relative_path": "functions/0x10c8c8.c",
-      "sha256": "c680e8ab44f4faae2d7fa90c2773d59ccc7fd14b095e15001f9ba905fbd1b3ed",
+      "sha256": "63b8f96abac0fb13c6babe3edcba424d1edec26c6d5f43b2830e501289a58d42",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4516,7 +4516,7 @@
       "name": "HevcSaveYuvData",
       "status": "written",
       "relative_path": "functions/0x10c944.c",
-      "sha256": "77a48c75f59fd1cdde053fa134b881b1411f8aadc35a9c802561e0bc86c6b5ca",
+      "sha256": "c17f49e2992626be11a13db73059834d9d63185069d50fb888f6a4eec8189a7f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4547,7 +4547,7 @@
       "name": "HevcSaveSecYuvData",
       "status": "written",
       "relative_path": "functions/0x10cce0.c",
-      "sha256": "654d8d22b6330de7382182ee6c3385224cb5609a4eef0a47c39600df31a3c0e5",
+      "sha256": "dd5a9fa17c28d6b7e7d0f3da725ea2413ebea4ca3d3c200f4e7dfed5606316bb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4578,7 +4578,7 @@
       "name": "HevcShowScalingListData",
       "status": "written",
       "relative_path": "functions/0x10cfe4.c",
-      "sha256": "781da849d70a7c693753543aff84ec0979dfad5019b9cf65ed38fc7a750e4cca",
+      "sha256": "1a27918e458f55fa27f316ceff0dafe3e6cc1c6d06b6b1cfe6acfe2f742528bf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4609,7 +4609,7 @@
       "name": "HevcSaveDecoderSliceData",
       "status": "written",
       "relative_path": "functions/0x10cffc.c",
-      "sha256": "7a805d0533bc1bfec33b549db3a3e5af11273d30d6b186cf398fbe5248ce073a",
+      "sha256": "3376d07eeb42474240c83b5603c0953e2030205eddc762ff7e34fe19329f152b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4640,7 +4640,7 @@
       "name": "HevcShowMaxUsingBufferNumber",
       "status": "written",
       "relative_path": "functions/0x10d20c.c",
-      "sha256": "d9df185c761776b039f53fdd64c6d050cb5bbc4dc1e9d05ca784be16fc109528",
+      "sha256": "941a584205df26349c31ccd3e90c6cace2ec1e795846ed3725daa176a3f851ec",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4671,7 +4671,7 @@
       "name": "CdcMemGetPhysicAddress",
       "status": "written",
       "relative_path": "functions/0x10d4fc.c",
-      "sha256": "c3fbbd2557fc09e6976733dcd9771d7014c63cc1ded4a7bfa18ba92198202a83",
+      "sha256": "fba39b1b35e77afcd49f51613747410f4ee54bcd617756dafc3d5b58323717d5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4702,7 +4702,7 @@
       "name": "CdcVeSetEnableAfbcFlag",
       "status": "written",
       "relative_path": "functions/0x10d524.c",
-      "sha256": "68301914821329bf62a2e5cbf7246bc00414b1601cd4f69e714e102aa80d1724",
+      "sha256": "1385440a3e52b93d9a190e18916487ef1afe55cd256a432d118adaf7c435b11f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4733,7 +4733,7 @@
       "name": "CdcVeSetAdjustDramSpeedFlag",
       "status": "written",
       "relative_path": "functions/0x10d558.c",
-      "sha256": "7195117adec49416592149f24ce8ee78ec51040da07e7a182676e33ca1774a13",
+      "sha256": "e1c0799404c2a0c3f2ca7aa20c7bdb3fe3d406934085975868bb7f89ce04ae38",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4764,7 +4764,7 @@
       "name": "CdcVeEnableVe",
       "status": "written",
       "relative_path": "functions/0x10d58c.c",
-      "sha256": "719fb45258ec8ceee93bc0863f5dce85d605ab4a42470f8dc3caf4cbf4999067",
+      "sha256": "6c403d0779d4615f3be435b3ffc1008063c5779ee89693f69ee37ce98b4aca60",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4795,7 +4795,7 @@
       "name": "controlEnableAfbc",
       "status": "written",
       "relative_path": "functions/0x10d5b8.c",
-      "sha256": "daedb37a550e5daa5e0044e4df5de84d22f9b81765afebb63725180ea4b9680e",
+      "sha256": "bd20210f0f84bbe42ccbc5b31c0c711d65bd22311118b41bf962e0b7594b4c99",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4826,7 +4826,7 @@
       "name": "controlEnableIptv",
       "status": "written",
       "relative_path": "functions/0x10d6ac.c",
-      "sha256": "3d7b0c13ec28b033b130d4044dc6b8d6b5509a2089bef0bd3b76b955bc914a4a",
+      "sha256": "d17dce1a02ba6f2a1ed94091e8f1136078cf2891e454008d67360cbb8d4e5d76",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4857,7 +4857,7 @@
       "name": "HevcMarkRef",
       "status": "written",
       "relative_path": "functions/0x10d764.c",
-      "sha256": "979db5cf2c7329f66039f8775c82365fba9b44fc63580a8c4deee3f87e7780ae",
+      "sha256": "9461c3158fec2fedd2f10988c127d10eedeb823caf14e590fb0aa7d3d12c2e92",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4888,7 +4888,7 @@
       "name": "HevcUnrefFrame",
       "status": "written",
       "relative_path": "functions/0x10d7a8.c",
-      "sha256": "aeb1c94a338c1ec94ea76962b99f2d0fe9608eff6376b9e86951666128604a4a",
+      "sha256": "7dc90011ad889e2eed20f155bc3f8ad9fd35bdc180d73d6affc490a683f47bc2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4919,7 +4919,7 @@
       "name": "HevcFindRefIdx",
       "status": "written",
       "relative_path": "functions/0x10d8a8.c",
-      "sha256": "86b8e4928494712592f486674ed1fd40a1438b6e7cb440b70f45ab85a5b8f169",
+      "sha256": "de0d50b5da56ebdb79207fc48af25fc0f012bbf083cc04682b00cb18775c070a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4950,7 +4950,7 @@
       "name": "HevcAddCandidateRef",
       "status": "written",
       "relative_path": "functions/0x10d9ec.c",
-      "sha256": "6287e666a8acd26bfe53b89a0e3742290a5d3cb441cacbce17e7a804ce337c08",
+      "sha256": "6ca60b91b3b7b446b05a06af885eb0a046e5425251416c81808bc2f08fcfaece",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4981,7 +4981,7 @@
       "name": "HevcClearRefs",
       "status": "written",
       "relative_path": "functions/0x10dd18.c",
-      "sha256": "9a859ddbaefbba635689afd4714b53918424e1a7432ba3ac330cf5c1be22c638",
+      "sha256": "d9384f86024ffa4a346acc1d6c490699aabe1be8e5cfae2a5e7b1008425fea91",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5012,7 +5012,7 @@
       "name": "HevcReturnUnusedBuffer",
       "status": "written",
       "relative_path": "functions/0x10dd84.c",
-      "sha256": "89b4eabe0ac6d41e944ca105ddcb1993a6ece8708bf09ab874007855f50d8856",
+      "sha256": "874b05a9a68a79fb662a53970a3c223a21c32b952cb0901dc63cb25234838423",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5043,7 +5043,7 @@
       "name": "HevcResetClearRefs",
       "status": "written",
       "relative_path": "functions/0x10dde8.c",
-      "sha256": "e5c72c43de0863753d83b7895f98e2a90cda41700feed23e7cd6b201d5a8554a",
+      "sha256": "7168886b868421557445cfab888264672d927986562e40f7cb4acba429e47bac",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5074,7 +5074,7 @@
       "name": "HevcFindAnAvailablePts",
       "status": "written",
       "relative_path": "functions/0x10de54.c",
-      "sha256": "fcb84cd049bddf0ebab8fefd1cb546518035b30fe0f3da669e8be551394abd9a",
+      "sha256": "b77f49e4bf377137461309a63b806e79015940d62ac7a33289676707f1757f9f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5105,7 +5105,7 @@
       "name": "HevcInitialFBM",
       "status": "written",
       "relative_path": "functions/0x10def4.c",
-      "sha256": "6c7dde68df0513259adc52dd07be601b241ff38f785e0c6d4b75da5b86327294",
+      "sha256": "1c8ffcbe5616a243a21be4e884e96cbb104fac77d4b6f2610d5de361fcc1f5f5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5136,7 +5136,7 @@
       "name": "HevcInitAfbcInfo",
       "status": "written",
       "relative_path": "functions/0x10ec68.c",
-      "sha256": "85bb8084b8a69875ae22761215d63f7186ecd10d8373024bb7d33158643ecc71",
+      "sha256": "e2577da9c462aafb8a902d70b04f6da542ec3ca9d14d5e5fc818a7155c9acc19",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5167,7 +5167,7 @@
       "name": "HevcSetNewRef",
       "status": "written",
       "relative_path": "functions/0x10ee20.c",
-      "sha256": "b85511c2e07af935b333a05e72f09172b1275279df29d45aaed5d46e4d66153c",
+      "sha256": "01d1360c1a2a8abbf51079d97f0d9787d81ee2378fd2c445ac518d25f5e7e82a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5198,7 +5198,7 @@
       "name": "HevcConstuctFrameRps",
       "status": "written",
       "relative_path": "functions/0x10fb3c.c",
-      "sha256": "6c393ace0289ab7d0f508ec07972ea43ff9ec12b107acb33b2c164220d673be8",
+      "sha256": "3eda18c17a0bde3354a4ae3dd728bcc7b6c0c5c747808df1fd1221aef401aad0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5229,7 +5229,7 @@
       "name": "HevcSliceRps",
       "status": "written",
       "relative_path": "functions/0x10fe48.c",
-      "sha256": "d4a6b8f6f538dd6af14af5044a868b78672023388d80980d15700952d43a5184",
+      "sha256": "443118d40d3583c9291073f49b0787e3a0c6e43a77c37291245603b4a41a6ceb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5260,7 +5260,7 @@
       "name": "HevcOutputFrame",
       "status": "written",
       "relative_path": "functions/0x110284.c",
-      "sha256": "13e1d4e1f1e6b65187440db0ad965ab424c7eeed0a9036ad0e9aa843cd23bf7f",
+      "sha256": "3b09468028416f706dcbfae5170635c2c333e18ca288d732ee07d8da83741fef",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5291,7 +5291,7 @@
       "name": "CdcMemGetPhysicAddress",
       "status": "written",
       "relative_path": "functions/0x110a40.c",
-      "sha256": "6acb747aa6371d5408d9ac7a3a1047ec2fb5c3ab3709521a351af70a5f543c7e",
+      "sha256": "925919e600e3ad049670eb2db0654da1c1c11572d1553687107e0a0370c01456",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5322,7 +5322,7 @@
       "name": "CdcVeReset",
       "status": "written",
       "relative_path": "functions/0x110a68.c",
-      "sha256": "3c06d45d105cc49a6063b20cb230b4272e6572681bfd77f7b6e073941db9368b",
+      "sha256": "431fcd690d066af8a2d15cbe3d2427efd88e79844dc011d92630cc7b4a74cb61",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5353,7 +5353,7 @@
       "name": "CdcVeSetProcInfo",
       "status": "written",
       "relative_path": "functions/0x110a94.c",
-      "sha256": "6eee1370c78b9c7d0b2307adbcf2c73479e1a751f0531fb4337dc12977de3a07",
+      "sha256": "3bde3cda6b60b9eac8c8e59812b6daaeb4c369e94069db605a5f4898decf19e2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5384,7 +5384,7 @@
       "name": "SbmBufferAddress",
       "status": "written",
       "relative_path": "functions/0x110ad4.c",
-      "sha256": "3426d5c624246277dfac357715e55e6010e62926d457c38aade1297a95b0bf29",
+      "sha256": "5d6b9f850ddcb4afb43f4e97313a3bb204f6a8f40701f6cc1eacbfdca850547e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5415,7 +5415,7 @@
       "name": "SbmBufferSize",
       "status": "written",
       "relative_path": "functions/0x110af8.c",
-      "sha256": "fba78472cecab89a4cf5aa61dc86d4405623e634553e9571d5e2f19f053fc9a1",
+      "sha256": "1fa24ae7dd501ae52b1f63bef0c731be8b7ba3cd6f0c8bd91cc0e0c7deac6dc4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5446,7 +5446,7 @@
       "name": "SbmStreamDataSize",
       "status": "written",
       "relative_path": "functions/0x110b1c.c",
-      "sha256": "adad22c34a056bdae00dfe4943ff611f2df1c87471a138a71ed49e6319652914",
+      "sha256": "39ef82f3e11c4ceb0947f465f53ff3059331fa9b1310900065fd65cb59829f8e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5477,7 +5477,7 @@
       "name": "CreateH265Decoder",
       "status": "written",
       "relative_path": "functions/0x110b40.c",
-      "sha256": "26024a926be183de1ba9e03658581eaaf8acdf51a446b00c7ac4208853d24589",
+      "sha256": "82c25a6ab54acd34f6273d759627fc342acdd27edc51fbd8749f05fc560ea315",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5508,7 +5508,7 @@
       "name": "CedarPluginVDInit",
       "status": "written",
       "relative_path": "functions/0x110c78.c",
-      "sha256": "ea3e4674a6f149683abff97ff098ea5a160eaa83e0d4a771eb96d89f34f1acf7",
+      "sha256": "b5c61f7dd2a820c0a56b89321d0d066d2c2b18c4dcb5cc9e805a4889802e3daa",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5539,7 +5539,7 @@
       "name": "H265DecoderInit",
       "status": "written",
       "relative_path": "functions/0x110d48.c",
-      "sha256": "ead30485d5be63f7c49e0755bd573ef4c0060fca85c21f4c68c803f71c5c8745",
+      "sha256": "cfd55866ef5efdbb2839df69a4666bdb32f06f651384e3de1d62c4991b33228a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5570,7 +5570,7 @@
       "name": "H265DecoderResetHw",
       "status": "written",
       "relative_path": "functions/0x111238.c",
-      "sha256": "0a79501ac09e4f52023a68091f7dc39969ecbdfb3a372f1982bd9b9f60249cc0",
+      "sha256": "91dd0e4bab6eeb819e085f78c74fa456c15f79a687dc3e17b5aae732e83f34b5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5601,7 +5601,7 @@
       "name": "H265DecoderSetSbm",
       "status": "written",
       "relative_path": "functions/0x1112e0.c",
-      "sha256": "5a2fb5d74921dc9a4f8349b1032c771fa048a4b353ebcf51e426201fe89352d1",
+      "sha256": "4cdc6e0866a011e9e8ded86baf13ba2ccb6dac7c4b2aeaabf3a6bd7bedbbca9c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5632,7 +5632,7 @@
       "name": "H265DecoderGetFbmNum",
       "status": "written",
       "relative_path": "functions/0x111580.c",
-      "sha256": "10bc065149bda6f7e424c315362c9d015dcb2e22b757708192c3ea29b0f1e30b",
+      "sha256": "91c331ddccb422948903d2101bb6ead42635fb22beac186b7c8aaeeb48a959e5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5663,7 +5663,7 @@
       "name": "H265DecoderGetFbm",
       "status": "written",
       "relative_path": "functions/0x111594.c",
-      "sha256": "9a613e4682b175e84184146d45e78bd90db31448e5b5656a974ca3b9ecbcc5dc",
+      "sha256": "c052c3138177f627d22a957a07a992e6ebede0b11c963042a1ccb8a4c3314958",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5694,7 +5694,7 @@
       "name": "H265DecoderSetExtraScaleInfo",
       "status": "written",
       "relative_path": "functions/0x1116a4.c",
-      "sha256": "f05f5c77b7cb04c0094ff4904a376504b5a5938618e11911bd6a578a9abe7305",
+      "sha256": "66133d95c2a8ffdd386a41f50d23fbe029f489322665c1ae90819e5ab7e8db48",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5725,7 +5725,7 @@
       "name": "H265DecoderSetPerformCmd",
       "status": "written",
       "relative_path": "functions/0x11170c.c",
-      "sha256": "542e4d8cf66ba90277958c1d84d9f330b6f185a51715ba465220acf431e603c0",
+      "sha256": "6a37bafc2a14041990d2c40c5017ec46642fc3615c2fb57984f4bce9c1b4268b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5756,7 +5756,7 @@
       "name": "H265DecodeGetPerformInfo",
       "status": "written",
       "relative_path": "functions/0x1117c0.c",
-      "sha256": "5783a8029cb8ba4f0755a9d57bfcb2979a6c40a9b2626e88cfde1cc0801e133e",
+      "sha256": "9aa42b779bee7b751c15e5e7440d15c1faf2fda7606c1820e075ca817a276d41",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5787,7 +5787,7 @@
       "name": "updateProcInfo",
       "status": "written",
       "relative_path": "functions/0x111844.c",
-      "sha256": "7474feb3a5f20a711d090a3ac44532bf0d88c501cfe1be75ac5e4c6d9d1cf5c0",
+      "sha256": "49cc6826627e8c9b85c6fd6aff7f6339f4a7679fe9b1ad55157fe084f37b38f2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5818,7 +5818,7 @@
       "name": "H265DecoderDecode",
       "status": "written",
       "relative_path": "functions/0x111b74.c",
-      "sha256": "ffcc5609857ae6371f98e7bbfeadab1d9b9e218cb96b6b09d7a3289a37ecd0e5",
+      "sha256": "597f7f5f0315138d7fd07d9a25feeb6e1cf4a2427cd6bb12388a812b8b41f7f7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5849,7 +5849,7 @@
       "name": "Destroy",
       "status": "written",
       "relative_path": "functions/0x11220c.c",
-      "sha256": "8ae48ab3a975de4ebddb8f094f7b2feb662ad7050323be5cfb98bf59185a97b5",
+      "sha256": "824b330e1c4c54e902f6948583ad5f73b8a3da9654626f5b1de3e57193218159",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5880,7 +5880,7 @@
       "name": "body",
       "status": "written",
       "relative_path": "functions/0x1122dc.c",
-      "sha256": "1a79cc58c4d781b7d03ffe2cff6644d3e34234d067d058a4f741de2d8e2b7585",
+      "sha256": "8bfcc7793f7e92ac6cc406bddf35cb8131f7f92b9da6fa503a282c93098d722e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5911,7 +5911,7 @@
       "name": "HevcMd5Init",
       "status": "written",
       "relative_path": "functions/0x113ec8.c",
-      "sha256": "c3920a83d53d07d784cf733f3c6f3ce15c8f71e916f29665484d85733b391940",
+      "sha256": "149fb898b20fc1968d45a9dc4f96543d0a05b6936df2488fb429eca3067a3fd4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5942,7 +5942,7 @@
       "name": "HevcMd5Update",
       "status": "written",
       "relative_path": "functions/0x113f24.c",
-      "sha256": "2343518178860dc11ed6e548a69c0e4c8a8d61683ce0d36e422b57e0d8f66152",
+      "sha256": "8110ef70c5a057b95377f08d6de008c37634b639ae80546cdf714db3aeb6452a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5973,7 +5973,7 @@
       "name": "HevcMd5Final",
       "status": "written",
       "relative_path": "functions/0x113fec.c",
-      "sha256": "1c124772ff0919757bcad44410429a97835effb8a1d7bdbc35b846c89e4fcb86",
+      "sha256": "a751c0447629ed0defc30001509f88ed5a9da1a4ddf537a63424646818477b05",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6004,7 +6004,7 @@
       "name": "HevcMd5CaculateSum",
       "status": "written",
       "relative_path": "functions/0x1140d0.c",
-      "sha256": "84400f99b2d389f7a20b2165c0c156777138651018c44ba0681cb6fdf4fdf671",
+      "sha256": "98a5e96e9d78405a972f634b1bfd8e6b53abf84abac47eef6434ba1d7ff76ce2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6035,7 +6035,7 @@
       "name": "hevc_bswap32",
       "status": "written",
       "relative_path": "functions/0x114114.c",
-      "sha256": "09476464dc04af274dbbb326f39eda3cac902498f41047577354ce42e1003f16",
+      "sha256": "9e5a825d454a1484b559dfbe83ac7189f83b0e93b257484ca767c4a16135ebf9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6066,7 +6066,7 @@
       "name": "hevc_log2_c",
       "status": "written",
       "relative_path": "functions/0x114164.c",
-      "sha256": "d050fc9c96192832fe6ec8fe60b0a9a6ec956d191132c5e0fdfbd836c73d8978",
+      "sha256": "0ce526731dd74d0194d1b992234a174e10dcfc9ff65d6980f95bbeb21a958136",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6097,7 +6097,7 @@
       "name": "get_bits",
       "status": "written",
       "relative_path": "functions/0x1141ec.c",
-      "sha256": "62573dc5e63a3c9874710d8579c77a83c158db562bbb23f611bed0c934101964",
+      "sha256": "4a27d5402aaab3ae2acc05103ef14066195f063b36d3a4e445525bb43f718ba8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6128,7 +6128,7 @@
       "name": "get_bits1",
       "status": "written",
       "relative_path": "functions/0x1142a4.c",
-      "sha256": "59a206eacd23c7192c6adf6db12203b204881319d25ffa33fa3877380e8626fc",
+      "sha256": "028c6ff7916f3dcb9faa993696cc5600f700e91f7e65dbd78ecfab31cdb423ed",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6159,7 +6159,7 @@
       "name": "show_bits",
       "status": "written",
       "relative_path": "functions/0x114334.c",
-      "sha256": "81fbd2f808425ebcd9ac67c00b313c572772d30c76ef47185973f38db6c5012b",
+      "sha256": "a5b0c00252c46d76cad5bf08389f9c6ac299b8db1ec15b31123a5a00569aeba4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6190,7 +6190,7 @@
       "name": "hevc_clip_c",
       "status": "written",
       "relative_path": "functions/0x1143c0.c",
-      "sha256": "d960501b778e0fb987b0ca923e61e268c4dd4f5b1e3e2d598cd621097cd83890",
+      "sha256": "0acb8adc6e7f4edd9068cbad80a479e1d69c448c5bd0c555f1a809d5fae9735a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6221,7 +6221,7 @@
       "name": "skip_bits_long",
       "status": "written",
       "relative_path": "functions/0x11440c.c",
-      "sha256": "551ecc36dc96e83f1c893ff145b176a0100c61323f2dd6b511e76b98742ec7f4",
+      "sha256": "3f91cef04b78f99b21166ecc5ae47fdc570c94ecb5cd58827d606c38b1e4f907",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6252,7 +6252,7 @@
       "name": "get_bits_long",
       "status": "written",
       "relative_path": "functions/0x114470.c",
-      "sha256": "d43bc2e4382b2f8fc5f70905f8617d55aac0c236e16ea3787eff6dd4e15459a8",
+      "sha256": "490f70d7957f62a419717848d02dfe8d184b7776f207ae3c8acaba3da7144d07",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6283,7 +6283,7 @@
       "name": "show_bits_long",
       "status": "written",
       "relative_path": "functions/0x1144e4.c",
-      "sha256": "ecf280722b427809b28069d06be4a40c27db30b01c55762eec9fbd5b62e62417",
+      "sha256": "83cdcefe6cdb51679fc6b6cbf78bc3a3a320b281cc4b098cbb1fc551e2ad48d8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6314,7 +6314,7 @@
       "name": "skip_bits",
       "status": "written",
       "relative_path": "functions/0x11454c.c",
-      "sha256": "d8d133ad2717512b0bd254104c86d52e89a22c9d2d2469646d6229057944c2ec",
+      "sha256": "c32e683d6e0e5c4f9bc10be065f8f0712422748f58d3b5f2d7890b46cf215fa2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6345,7 +6345,7 @@
       "name": "get_ue_golomb_long",
       "status": "written",
       "relative_path": "functions/0x1145ac.c",
-      "sha256": "59055642d8302ee7c13088efc129982b0793439e0c1292a7f761f6776d73cae4",
+      "sha256": "28d3ed7bc1e85cce42077c6edbc8125bfed63d719751c8b545c1953ad9ed3572",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6376,7 +6376,7 @@
       "name": "get_se_golomb",
       "status": "written",
       "relative_path": "functions/0x114610.c",
-      "sha256": "c058a7db7949a68082a49701d18da07a0647c619d723dd02cfe68815788da1bb",
+      "sha256": "05378cb0ff9ff345e26e8b371013032ba1bc5e9a71f8bb0a91cc86a59c7c8e17",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6407,7 +6407,7 @@
       "name": "HevcLog2",
       "status": "written",
       "relative_path": "functions/0x114770.c",
-      "sha256": "046fdb1f1b89ba665c1b557a4fa5194aa347b4b070da40f02a8b6328f6b475e9",
+      "sha256": "df1229e3fcb9c71bf7476f46b32ae321f3799bab95c7061964ff58da5b37cb49",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6438,7 +6438,7 @@
       "name": "HevcCeilLog2",
       "status": "written",
       "relative_path": "functions/0x1147f8.c",
-      "sha256": "7f5656c793f28ff07a2bda1f890aaac609f1f284f6e8affce0dac4a24a0e15f3",
+      "sha256": "7bfe37aae240f0d6659852a2df41a52803c0c5d334c6c0ef471908f667cf7a7d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6469,7 +6469,7 @@
       "name": "HevcClip",
       "status": "written",
       "relative_path": "functions/0x11481c.c",
-      "sha256": "a279ae0910df081ccd96e2c973fd46349dc3bf8e13e1f772d20fffddc5a7ee68",
+      "sha256": "28f57beeb8853a77a72e933484a55d78801f394d2a069b0924cb29b6045b298a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6500,7 +6500,7 @@
       "name": "get_bits_count",
       "status": "written",
       "relative_path": "functions/0x114868.c",
-      "sha256": "2f48f27658150c0636f51825456a4d0700509549fca6549f60c1ea53c4e9bc1a",
+      "sha256": "a9d4bdbd1cb21025803d49db994c42057f8d050d939f6405b286e5d4a72a916f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6531,7 +6531,7 @@
       "name": "get_bits_left",
       "status": "written",
       "relative_path": "functions/0x114880.c",
-      "sha256": "573c5bb13dffe2b203d4d390a281ca2401429cfae234ab05181ef0801950aa79",
+      "sha256": "ed34f6aec2f24129423f063f1fa57b667e309eec50555697beacf9487c503b1a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6562,7 +6562,7 @@
       "name": "HevcGetNBitsNormal",
       "status": "written",
       "relative_path": "functions/0x1148b0.c",
-      "sha256": "60ecee0f098fdb9040fe5b73d48bfdbac0d236f4dc95c874ad927a4aee1c42f1",
+      "sha256": "b28fb7a36dca7eb7e823d833ad86fac1b015259dfecb9d422882bbd3d30791b8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6593,7 +6593,7 @@
       "name": "HevcGetNBitsLongNormal",
       "status": "written",
       "relative_path": "functions/0x114908.c",
-      "sha256": "eb905d382988568be1c473d091698ffa22db017f5f0d11d830f99f011bac138d",
+      "sha256": "b7d10eeba95eaa4da777e80a7fccb79c3a4ba33b83ccccd4978ae10827408a5b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6624,7 +6624,7 @@
       "name": "HevcGetOneBitNormal",
       "status": "written",
       "relative_path": "functions/0x114960.c",
-      "sha256": "804f7badcab6d293dabb017ff36a8e79121e3e3be6499820428a8b601a2a485c",
+      "sha256": "58ac013f996b643b03f144184d83db1b7251197a41c9397a58c87ef45ce80495",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6655,7 +6655,7 @@
       "name": "HevcGetUeNormal",
       "status": "written",
       "relative_path": "functions/0x1149b0.c",
-      "sha256": "84b3e672a21c3d266c441d929f290f9a66665664e396a06abb3b13170f6d61ff",
+      "sha256": "5ec83a36ab0573696b7c99ba9764ad275164998cf445c2b9ef8861e55b18bfa2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6686,7 +6686,7 @@
       "name": "HevcGetSeNormal",
       "status": "written",
       "relative_path": "functions/0x1149fc.c",
-      "sha256": "6b353c7e9dad3ea4f2fdd9801a50e98438404107a760b74fb3268a472ebd2ea6",
+      "sha256": "595348cef590874b3b1bc196a60b119787675336aa33ec34f9446f4b1b77b819",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6717,7 +6717,7 @@
       "name": "HevcSkipBitsNormal",
       "status": "written",
       "relative_path": "functions/0x114a48.c",
-      "sha256": "daf937f6852a3a3c63b564d3b51a1b056c749fb0ce001c81c7b95ed308e748e0",
+      "sha256": "2048f49ed417ded54e38237d3508d51f3921dc01298b5f59f1b8fbcbd8f8bc1d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6748,7 +6748,7 @@
       "name": "HevcParserInitGetBits",
       "status": "written",
       "relative_path": "functions/0x114a94.c",
-      "sha256": "50afb21e4c1909d239cc67367283febbcf70bae486a8a4e3849f2a17a6a7a987",
+      "sha256": "f1d9677463f8119f29c8c72b632b09cd247d97bdb7ae3e49aa59b44bd2e874c3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6779,7 +6779,7 @@
       "name": "HevcMoreRbspData",
       "status": "written",
       "relative_path": "functions/0x114b3c.c",
-      "sha256": "9fcd4902eeb5686123fcb0d893a5abed05de1304b2c5e876c661376d23b91767",
+      "sha256": "2b981ed5b3540026d1542897b75d421c1171ed695bddab3783373ee564ed38b4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6810,7 +6810,7 @@
       "name": "HevcParserGetNaluType",
       "status": "written",
       "relative_path": "functions/0x114b80.c",
-      "sha256": "56ef1d56cb00626a4ab0b77a4d52f0a461b4c68edb8fed0693b6cf1462897779",
+      "sha256": "06062318d645bc21fe78db5ad2c49623f6fdb7a7c456350e7345c8e8e19fef3d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6841,7 +6841,7 @@
       "name": "HevcParsePTL",
       "status": "written",
       "relative_path": "functions/0x114d18.c",
-      "sha256": "27a0a2cfca8d80bcc7e757f1147a217b6bd8d0a8bf75f843904cb52d06e6a665",
+      "sha256": "4f56977d0bc5ce5c51f26321318937fdfb7638f63f7818d2d35149b104b2ad46",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6872,7 +6872,7 @@
       "name": "HevcParseSubLayerHrd",
       "status": "written",
       "relative_path": "functions/0x11545c.c",
-      "sha256": "d8a6f0cd48ca857a3a55c55a27e070d9ab4efd2e86903fc4795c01e1f3598530",
+      "sha256": "87d134eaef3933872e22a613ea202bc59c421d2c5d8759412c6346cdafd6e7f0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6903,7 +6903,7 @@
       "name": "HevcParseHRD",
       "status": "written",
       "relative_path": "functions/0x1154e0.c",
-      "sha256": "1503a963f06c64d058c7eb00e3e66877559aacb276c39286672d003a40262c3e",
+      "sha256": "5cbae188d7d9cd3fa58ec6492fa6e2d10ada17a80ce2c462bfe72618b3857809",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6934,7 +6934,7 @@
       "name": "HevcParseShortTermRefSet",
       "status": "written",
       "relative_path": "functions/0x1156c4.c",
-      "sha256": "fea2c2c39e903335abb7f2baf066470ab086557229c7344e33440838f9e140b9",
+      "sha256": "00bf5a8508afd31030183c009033e78edd3217f6fb993e896858651e74e3c8ce",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6965,7 +6965,7 @@
       "name": "HevcParseLongTermRefSet",
       "status": "written",
       "relative_path": "functions/0x115dc0.c",
-      "sha256": "fe2289700f4a17f6baeddc90bbd109b1921c4420d1bb86944fa764dccecb485e",
+      "sha256": "c7dbeb891d5841fa78afdd394a7791944556294dfbf4f559c1b7c201f3373ff6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6996,7 +6996,7 @@
       "name": "HevcParseVuiParameters",
       "status": "written",
       "relative_path": "functions/0x116098.c",
-      "sha256": "8e9a23fa05b55eb0ab25bd282b945d9fec3e4fb828ad403010aa01cf88b2e58a",
+      "sha256": "b6426b3f5f2d315cb64d2831b71d8f264805f8955addff4ce3051076642c4ccf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7027,7 +7027,7 @@
       "name": "HevcScalingListDefaultData",
       "status": "written",
       "relative_path": "functions/0x11656c.c",
-      "sha256": "4846b1e064ed7b1977cdb120c6201d93b5d224d94897a46a8389fc2ed09545ed",
+      "sha256": "567cfee7361a94bc20f1ca5dafafeefec5d943eb12f613881e17e69a023b66f9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7058,7 +7058,7 @@
       "name": "HevcParseScalingListData",
       "status": "written",
       "relative_path": "functions/0x11694c.c",
-      "sha256": "e39d01a5cef62eb6115438c6289654210836e1b6a40479cfbaa68852ff7ac919",
+      "sha256": "9444be024432ce929fabdffc3e4c169cde8493f5b3d87b32bdab760234066df9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7089,7 +7089,7 @@
       "name": "HevcComputeNumOfRefs",
       "status": "written",
       "relative_path": "functions/0x116e4c.c",
-      "sha256": "2e4a4631d9bdcd7db773fac1b3492d06e43c0796989570c7bc04e21ad0024e89",
+      "sha256": "0d1fc2ff0f39a3d19176889bfbebb8b45659ba1aa222c11e9fdb665c37dd325b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7120,7 +7120,7 @@
       "name": "HevcInitWpScaling",
       "status": "written",
       "relative_path": "functions/0x116fe8.c",
-      "sha256": "5f9010b2de1fcc0217666a4eebd342383ce31ba496598462a6b6669c5ae31d70",
+      "sha256": "fc7ec71414bdd3413e1b4ea484a4c1779a2e81e9f179a5b5c22d3cbf0c56126b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7151,7 +7151,7 @@
       "name": "HevcParseWeightTable2",
       "status": "written",
       "relative_path": "functions/0x117164.c",
-      "sha256": "7caf3062009fdc314f5774af4017901496f653e3291d6c87d0a24b7ddd9816c3",
+      "sha256": "b39b0a0fdf71fc65a406e0f6671ca6d4195fff976e4b1dbf1b0dfa7db0828ea6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7182,7 +7182,7 @@
       "name": "HevcDecodeNalVps",
       "status": "written",
       "relative_path": "functions/0x117784.c",
-      "sha256": "d7150e549ed5eec1334318d4f2ff577ab75d46d0e185b1c3bccb417c985dbd83",
+      "sha256": "42be04b180801222c884e919ad49ffba187c6bf45feb5275c4acaf18d81341d6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7213,7 +7213,7 @@
       "name": "HevcSpsDefaultValue",
       "status": "written",
       "relative_path": "functions/0x11803c.c",
-      "sha256": "6251fe8c9a4b8a08040396e713238e1f8191377df45ba6daabb7f45a204cc988",
+      "sha256": "1857189961e89c98368fff131c4fb1d89d12929070018a19bc476a8f0539ee07",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7244,7 +7244,7 @@
       "name": "HevcDecodeNalSps",
       "status": "written",
       "relative_path": "functions/0x118050.c",
-      "sha256": "b3ddb7a30b2f6451b63ff0e235d579c44bda8043f4293c2d45547bc690c18e38",
+      "sha256": "82c6e54ef077476ad91d47a4ced837145f3be9d3371a49c217fdcd5989abc3f9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7275,7 +7275,7 @@
       "name": "HevcPpsDefaultValue",
       "status": "written",
       "relative_path": "functions/0x119408.c",
-      "sha256": "6a60b86120247f6f2a87c91f5bafd89ea1ef7e486e69424c88aaa08853031ed0",
+      "sha256": "e97147ccf4fe033542d285e12f78b0943ac5dd6e46ceb563af9c0ca4b6180fff",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7306,7 +7306,7 @@
       "name": "HevcFreePpsBuffer",
       "status": "written",
       "relative_path": "functions/0x11944c.c",
-      "sha256": "0d642fd08332ae92c64fb335a975a0f5a95ec4318963a9a62103e3ad3d6e30d9",
+      "sha256": "51d16b8cd19f0d95133bc578e5d5d488fa3bdc67de985e77d9b8e0b15b322993",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7337,7 +7337,7 @@
       "name": "HevcDecodeNalPps",
       "status": "written",
       "relative_path": "functions/0x119500.c",
-      "sha256": "7de38978eadc6d1ed28dcadec44e4b2853bc2f47949e610e4a5224746604493e",
+      "sha256": "b2900c43583bf2de7e7ac36e13b7cc78db6591124bc8f62aa730d3dedc79821c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7368,7 +7368,7 @@
       "name": "HevcComputePoc",
       "status": "written",
       "relative_path": "functions/0x11aff4.c",
-      "sha256": "18c520d4ac36bfcc15a60f2a80eee46d8a40a52f7ffaa91cedea8c43ae949819",
+      "sha256": "68ffee9d16b671cc6ded77695b9c82711bd4350d4cdd2a18d5265ee0f45d9da9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7399,7 +7399,7 @@
       "name": "HevcParseSeiPicHash",
       "status": "written",
       "relative_path": "functions/0x11b12c.c",
-      "sha256": "95ad7a5d29844860e1af9511742245439c89537a85c9ef23aa2ce67f0c624981",
+      "sha256": "aada40619054390b05dd7c5b58fd2ca91fbbc0d8bd4be721d7c9b4abdb72826d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7430,7 +7430,7 @@
       "name": "HevcParseSeiMstDisColVol",
       "status": "written",
       "relative_path": "functions/0x11b22c.c",
-      "sha256": "174c13427c9e574376323ca827b8638efbfaa1c630cf9e288de7ace403bf898e",
+      "sha256": "5f0cf7436e8769bcac8be9bfe6f820998702f6846886f56b6c608a5305cb26e3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7461,7 +7461,7 @@
       "name": "HevcParseNalSeiMessage",
       "status": "written",
       "relative_path": "functions/0x11b328.c",
-      "sha256": "650736eb55f36d9649469d8c4b6534e5cacbb242a61fb5bda50fbcf7203b10f0",
+      "sha256": "dcf0d9cafcfb5fec734b24161e1d85d23a31750ddaba971d492f6e8a1354f4d7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7492,7 +7492,7 @@
       "name": "HevcDecodeNalSei",
       "status": "written",
       "relative_path": "functions/0x11b5c0.c",
-      "sha256": "0a3f5a1bd3b30f9af21497051ab12a90b32fe72efc81a713680dbb4db900bf95",
+      "sha256": "34536bfe3efec07dbb22aae4f3d1c76d88c8735eda37b78d329fd6081798bb4f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7523,7 +7523,7 @@
       "name": "HevcSliceHeaderDefaultValue",
       "status": "written",
       "relative_path": "functions/0x11b654.c",
-      "sha256": "b213660f5aae376a0b1e34a3d8db4b8f243eab6e74add55f51e23efb18d37040",
+      "sha256": "8198bc2f6b65eb48524fa0e8a840d3c99be9ebfe28e77f6a3c1806d8d44a739c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7554,7 +7554,7 @@
       "name": "HevcDecodeSliceHeader",
       "status": "written",
       "relative_path": "functions/0x11b68c.c",
-      "sha256": "c3f902a21dd850d7e51f5f6c0dbc637b08b8e35467a387e33aa1bf2883486a74",
+      "sha256": "bcbef3daf5118ac01d5e340ebd50ae56b3a5244c13fce2b1c744b2353367dec5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7585,7 +7585,7 @@
       "name": "e843419@000a_00000087_7ef0",
       "status": "written",
       "relative_path": "functions/0x11d250.c",
-      "sha256": "34ecca4695ed862d14fe9392bef0c44c3c4e4038b09893ce3c829b46f1290df4",
+      "sha256": "0412ebc0f67fdf05af3beed722a83c13ee4416a73a8fe22b8154143c54f3123e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7616,7 +7616,7 @@
       "name": "CdcMemFlushCache",
       "status": "written",
       "relative_path": "functions/0x11e24c.c",
-      "sha256": "1e0d08d3cba5cac69eec984fe90e9f9b305e2e217658f24674ee975527cc5546",
+      "sha256": "b5d8f6f51220964ed67df533a6de40bb5bca0f9373df2d92b56f12ca2163bd11",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7647,7 +7647,7 @@
       "name": "CdcVeWaitInterrupt",
       "status": "written",
       "relative_path": "functions/0x11e280.c",
-      "sha256": "d2112dc2f0f3cd8d87202d760f6a3dc651e4979dd7b6e1f412ce14dc978b6242",
+      "sha256": "298283a4c05783b39049fd033403bd2fed96f87cb8d8cfcf2fb22c55d0904000",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7678,7 +7678,7 @@
       "name": "HevcHardwareFindStartCode",
       "status": "written",
       "relative_path": "functions/0x11e2a8.c",
-      "sha256": "64f322bf73bd2168469b369b069074819c2df9bba9a6470aea91b56b02067118",
+      "sha256": "8f6e22b0ac2d92494e55e5817648eb5a22ba3ee54a54d7d8bdcc02594bf1e27b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7709,7 +7709,7 @@
       "name": "HevcInitialHwStreamDecode",
       "status": "written",
       "relative_path": "functions/0x11e800.c",
-      "sha256": "8ae2b1239afeb3f1ee786e482de7585976aff6916c17e0b09f5dd77ce24b79e4",
+      "sha256": "c6b2c16f69e623e9a3a0ea78cbfe3c331a615fbc691b0fd50370ed4989bf4da6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7740,7 +7740,7 @@
       "name": "HevcGetbitsHardware",
       "status": "written",
       "relative_path": "functions/0x11ea74.c",
-      "sha256": "49a4ac355765a38a0a5c88a39291bcb9358261405dca5c0661a4da56cd91919b",
+      "sha256": "e75380fbd69ece498a87038299ad49d0556824549f225f77396330db6b8fb541",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7771,7 +7771,7 @@
       "name": "HevcGetUEHardware",
       "status": "written",
       "relative_path": "functions/0x11ebc4.c",
-      "sha256": "d5b02dadc5c5068fe81595db574ca4e9810654bc68445b59733913d3068d4a3e",
+      "sha256": "695ec8140dfdcef895a2ec4c6aae7074c29c4142b753a97a73b2991e9d40d8a1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7802,7 +7802,7 @@
       "name": "HevcGetSEHardware",
       "status": "written",
       "relative_path": "functions/0x11ecf0.c",
-      "sha256": "fe7b01799b8ba11d721e7f9c1fa2d862d2ac6e1bf9ded9f9fe91ffcf87904986",
+      "sha256": "42df4aa0af2c566f5ec0852418e24a25949eee4b36126be15e539a6646785034",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7833,7 +7833,7 @@
       "name": "HevcSetStreamInfoReg",
       "status": "written",
       "relative_path": "functions/0x11ee24.c",
-      "sha256": "6ca67e7b38743834430aa0612e2bb60a299fa24f3fb66292222b9ffdc18b1230",
+      "sha256": "1d72d0edd24400e5f231fb71bd351119b7791252e54b7dae0ec66c5be3ade0f1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7864,7 +7864,7 @@
       "name": "HevcSetNalHeaderReg",
       "status": "written",
       "relative_path": "functions/0x11f1f0.c",
-      "sha256": "37b7d1095bdb9e73e262bba06ca92f615d02d9a385a251e5b070b13f2295ed85",
+      "sha256": "db5c2c997ab6c7c636367e3f57c697c036673a01796bf24145bf1b366e81daa7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7895,7 +7895,7 @@
       "name": "HevcSetSpsReg",
       "status": "written",
       "relative_path": "functions/0x11f288.c",
-      "sha256": "d08feb31a25a4706d5f72e4d5a57e4195e0f4facaaba7e3c99cf03a237e24b61",
+      "sha256": "cee64daa2dc908b3a94545a22576dcd0c47bd7441c043c284d7b81c52e215ac0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7926,7 +7926,7 @@
       "name": "HevcSetPpsReg",
       "status": "written",
       "relative_path": "functions/0x11f724.c",
-      "sha256": "6974f647d2898e23b345764d8d4d59851bb89c660ce34b040ae56e50528b9211",
+      "sha256": "9340b28e45ee46481df9b16dfe92b16e4f43277f07be8bede4464c27b84f4f6c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7957,7 +7957,7 @@
       "name": "HevcSetScalingListReg",
       "status": "written",
       "relative_path": "functions/0x11fba8.c",
-      "sha256": "60c622cee1881498ee8825dc59927ca6ab9702da41c126540cabbe343440e9f2",
+      "sha256": "344e981f9dda6e7896daeba707ebaa1313669e47478cf71c702b18e5a3af2818",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7988,7 +7988,7 @@
       "name": "HevcSetSliceHeaderReg",
       "status": "written",
       "relative_path": "functions/0x120378.c",
-      "sha256": "1091e1fad0129e5361a9f3d85b1359127106ca0e350fbda9164077ccf1922f0d",
+      "sha256": "aa401653639f9b1fd66882274663cf0369e374ff1bdc52f054459b85ccd39729",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8019,7 +8019,7 @@
       "name": "HevcSetOutputConfigReg",
       "status": "written",
       "relative_path": "functions/0x120b04.c",
-      "sha256": "a579d02b9d08f18e1c43bbe9790731bf5d87903aea98c041b32504e36b7f1422",
+      "sha256": "e7393d9e90cf902fe5a42db18868f19c993de5d939c2ee330aacfa9f99dcff58",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8050,7 +8050,7 @@
       "name": "HevcSetFrameBufInfoReg",
       "status": "written",
       "relative_path": "functions/0x1211dc.c",
-      "sha256": "79e8fe565fa4c0d3fa1a2d4d44b2cef833c112f6baf1be2d58ac2d75c00fa805",
+      "sha256": "1f24745184c17e12210d9912cb95a96e0f4b923df44d57d0ac618f33a12ac453",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8081,7 +8081,7 @@
       "name": "HevcSetWeightPredReg",
       "status": "written",
       "relative_path": "functions/0x1223b4.c",
-      "sha256": "6eee2d2fcbee79596bb7fe49f6bc7cd3529d6794b4393c1c68ac09ff4adae195",
+      "sha256": "2c6feb2e50cccd570160265e3fd13809c7adbd642dacd991e45b2cb808d1db4e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8112,7 +8112,7 @@
       "name": "HevcSetTilesInfoReg",
       "status": "written",
       "relative_path": "functions/0x122828.c",
-      "sha256": "c701a7a7f4bb2c32ecc36f89ad0e3d20567ce7da0ddf01a51f25dd29d5ce672d",
+      "sha256": "01b2e833f6cb152edc9aa2d70ec75c90b53aaca86976a69c4cd825d3cf349ea6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8143,7 +8143,7 @@
       "name": "HevcInterruptQuery",
       "status": "written",
       "relative_path": "functions/0x123304.c",
-      "sha256": "fd72bb2569f35b1f83e5aff97ea2bfc58cb67671310a1f42550f6ad45b7d63c2",
+      "sha256": "bbac7a3ab9bc19825ba226dbce97f63be768d1563d09d1cf6afdb010249015b4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8174,7 +8174,7 @@
       "name": "HevcVeStatusInfo",
       "status": "written",
       "relative_path": "functions/0x123368.c",
-      "sha256": "347d97db859677007e17b37d8ec953c9b8d2413b43f54e5a1f660cb6b6c5f0ce",
+      "sha256": "4e3daa6f674adbbe9ae805a496d13266c4310a2c3d47023e1e9936eeb26797e8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8205,7 +8205,7 @@
       "name": "HevcDecodeOneSlice",
       "status": "written",
       "relative_path": "functions/0x123dd4.c",
-      "sha256": "0220fbee75bcb8bf21bb1d1035f4604833051f0e39a758513971828146315e56",
+      "sha256": "7af6e904307019ed4e4bc3b991b8b093fe63e73dda0213b083d650a348467ad0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8236,7 +8236,7 @@
       "name": "e843419@000b_00000095_3db4",
       "status": "written",
       "relative_path": "functions/0x1240dc.c",
-      "sha256": "d63a5a514ba6f1a7745137982df010a1ece22d5f70cb478ef798740e9e147db8",
+      "sha256": "e48835443561f9fe717b19fae5a8f38960fcf341c853c3d8a4fc7b3adadee4ac",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8267,7 +8267,7 @@
       "name": "SHA1Transform",
       "status": "written",
       "relative_path": "functions/0x1250d8.c",
-      "sha256": "7f1b6f622865dfc05a01e68d1226405e6ee47736dc684e62b118aa001500a17f",
+      "sha256": "14b8dc1c5ed74e804b9780ecd4c3fce8d9f4f0729b9fe4f2aeff4424ceb28a50",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8298,7 +8298,7 @@
       "name": "SHA1Init",
       "status": "written",
       "relative_path": "functions/0x127ad0.c",
-      "sha256": "dbda7461a2f3c1f1f2e18feff06ca01db5f8e2e91d5e4bf15ac40969d2555944",
+      "sha256": "00a8d9711e0d027203623f647d5472ff9b16216e5463319c2ab545da27a06ce2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8329,7 +8329,7 @@
       "name": "SHA1Update",
       "status": "written",
       "relative_path": "functions/0x127b4c.c",
-      "sha256": "7cd2ed3d7ab4c98a78c8b485478979196c4284adf82df8e111822fadbe672905",
+      "sha256": "0a7e27114263ec45625837a6408a3186317fef9adf8fda6d5f4836144969a310",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8360,7 +8360,7 @@
       "name": "SHA1Final",
       "status": "written",
       "relative_path": "functions/0x127cd4.c",
-      "sha256": "da9e3f031c096173a0319aead2780edce212cefe1c703a3e32c023e8c41a6f7e",
+      "sha256": "c6933536203007fb3d5fa169ae4880a0c38a9222ae13165819d2f8467c7d5964",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8391,7 +8391,7 @@
       "name": "_fini",
       "status": "written",
       "relative_path": "functions/0x127e68.c",
-      "sha256": "52254ed7d9d2f2d3f63195b0c7e512ecf9b5ab7f98f86a07d7abb19f610cddb8",
+      "sha256": "a07900de8895d2bc83aa3aa2814f2631de131b4b59c7427b1ce4066a0433b2e0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8422,7 +8422,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x141000.c",
-      "sha256": "becb9d40c0fc705285daa8f6f73ca835c68647cee8cfa1f1dab1b23557092221",
+      "sha256": "5025ac70411ecf1c8769ca914ac83e9353b120914390c8582361fbaf443f8f59",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8453,7 +8453,7 @@
       "name": "<EXTERNAL>::FbmCreate",
       "status": "written",
       "relative_path": "functions/0x141008.c",
-      "sha256": "ada93563b7e38345bd4a7719195dbf1aaaa834d6d55cd10532a42905b25b5238",
+      "sha256": "dc38c59ca0ddbdcd1389cc1010f002d8e302acf973b8a41ee55cc14b9a7d519b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8484,7 +8484,7 @@
       "name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x141010.c",
-      "sha256": "b1312bddee17aac1e3d4d52f463c6a1e2dfca86ad2c6896eb04c955314fcff0c",
+      "sha256": "5d6b689d6b3ecb29c99465a6d084b394d0307dc867ebb68947011ff67e26a3f7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8515,7 +8515,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x141018.c",
-      "sha256": "8ae743fbcd452be833deaefcde3a3ad75cb2ff9fd83c659931609b100258f9ca",
+      "sha256": "0fe91b52e7f2ad9178bfd65c1a4adf8e4323829a18b24e2af1dc92be2b80bb33",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8546,7 +8546,7 @@
       "name": "<EXTERNAL>::sprintf",
       "status": "written",
       "relative_path": "functions/0x141020.c",
-      "sha256": "ca0da9a111d1ddf46dd8d0d30ab1e8f455d9ad09bf5072637c1d16755732c5d8",
+      "sha256": "5004734a1d3a12028f14b04e0f1bae5545433c04af9c12d4fc7dead65634d2db",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8577,7 +8577,7 @@
       "name": "<EXTERNAL>::sqrt",
       "status": "written",
       "relative_path": "functions/0x141028.c",
-      "sha256": "48ffb98e02598c56097cd0eb1aaa77e2342e5e10e11f532b3dac6bce41eb2303",
+      "sha256": "dbcae087ebe04e3e73a612a96bc5b6ab384d1c6ff976b730d44d8c6c808e9116",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8608,7 +8608,7 @@
       "name": "<EXTERNAL>::fclose",
       "status": "written",
       "relative_path": "functions/0x141030.c",
-      "sha256": "4a3ea0e6e065692559ffc8bc2e53588cef463d996bb9df17362350b16c944595",
+      "sha256": "60d37c99daa253bd116b2f42c189ee9a55159061f7d2b2733ba2f6673397d5f7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8639,7 +8639,7 @@
       "name": "<EXTERNAL>::fopen",
       "status": "written",
       "relative_path": "functions/0x141038.c",
-      "sha256": "d2ea72e033db9023525c41658721e63ccc291e0907089c5b2e1cb7d514a4c3bf",
+      "sha256": "8310a56b9871c94f1878935b6aa1db7bfcd94ae79c41f19c774769c6a15ae5cf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8670,7 +8670,7 @@
       "name": "<EXTERNAL>::FbmGetAlignValue",
       "status": "written",
       "relative_path": "functions/0x141040.c",
-      "sha256": "853aa287fd3c4086f00c2bbb388c4c4c92cbca150808b3fd377f10ea095b14bc",
+      "sha256": "a8ae023ac86c035a6ae7bacb0558d48bc6925bccb19ce4407cd005f33cdd44a5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8701,7 +8701,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x141048.c",
-      "sha256": "8b70c503331e13252438e1e5e30bc6341630802f7cba80ae70d794e8b4c31194",
+      "sha256": "c662e62017c6de6e322a161584aa49f5dc35bc5b53e7efbe914cde692830e72b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8732,7 +8732,7 @@
       "name": "<EXTERNAL>::FbmRequestBuffer",
       "status": "written",
       "relative_path": "functions/0x141050.c",
-      "sha256": "579b3772f523e7837fac340ba4c65d5e70d76bddbe15d9409baee2d488843a97",
+      "sha256": "6f18301c58f9adaa8294ae87ef6ad249d6d8a1ee90199b1068b6fc28beb7700e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8763,7 +8763,7 @@
       "name": "<EXTERNAL>::FbmShareBuffer",
       "status": "written",
       "relative_path": "functions/0x141060.c",
-      "sha256": "3bb6f02f8a59c45ff6388380387076a1e9ea6ba9cfbb150ea8efcd6bc06b6dfd",
+      "sha256": "b3775efd3c065b0ec77b16fc9c6fa4b6864fab18819a9b84684face14aa245f1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8794,7 +8794,7 @@
       "name": "<EXTERNAL>::cdc_malloc",
       "status": "written",
       "relative_path": "functions/0x141068.c",
-      "sha256": "c7a2227e09020e53272352a6b9ee32ac090d8f523badf2942b5b7384abfbfd69",
+      "sha256": "f13fa75d92321a3d6245dabcd2e254663de7904818644c6591458c4ce0a278f1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8825,7 +8825,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x141070.c",
-      "sha256": "998819497db4514cbccb47f1bb7a38faaf32067f23fa8999c4d341bbd35d37e9",
+      "sha256": "2b7f4cf40d01206db5370c067bc933e924386d387276af2d898611b77207a48f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8856,7 +8856,7 @@
       "name": "<EXTERNAL>::GetBufferSize",
       "status": "written",
       "relative_path": "functions/0x141080.c",
-      "sha256": "27f6ecf6ecb72d2db98331a9ec9a490ba64bc48dc385e0ef6eb0afb508f31b70",
+      "sha256": "b67f93291b1304e20b1f4f230291e3440ea07bae931d46fdeb6347b866354bba",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8887,7 +8887,7 @@
       "name": "<EXTERNAL>::FbmDestroy",
       "status": "written",
       "relative_path": "functions/0x141088.c",
-      "sha256": "7190e8de0eff72e331429ef046099ea5891d9d40cdf73de4c608c853f5e08a7c",
+      "sha256": "98b98d07a19b2e69fcdfdca7c9c90cf301a749558cb74c09737c9db2ff4d3d58",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8918,7 +8918,7 @@
       "name": "<EXTERNAL>::memcmp",
       "status": "written",
       "relative_path": "functions/0x141090.c",
-      "sha256": "f940d5fbe71b4cb79e5927807f78e110703373cb11617d9c97145f65815882aa",
+      "sha256": "71b13c00fca767f78838f1d3e8713248f7000ee75fdb86c0e82f45f3326bcb55",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8949,7 +8949,7 @@
       "name": "<EXTERNAL>::CdcGetConfigParamterInt",
       "status": "written",
       "relative_path": "functions/0x141098.c",
-      "sha256": "2f0367725ed0f73a4c66f2a28be0fa22f2af9706addb63685706c4270437f565",
+      "sha256": "1a581b6a4b0cb7c12ee09956edc01282ecbb832bffbd89b228db0791df22be70",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -8980,7 +8980,7 @@
       "name": "<EXTERNAL>::fwrite",
       "status": "written",
       "relative_path": "functions/0x1410a0.c",
-      "sha256": "0dd10a0c36569ff85916e7151962a270fb3e024d649072d569964a19d57a6d98",
+      "sha256": "dfda838f797d1a0761b03c1f54a54777c064c63bd90611e56ddf6a138c4551c9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -9011,7 +9011,7 @@
       "name": "<EXTERNAL>::cdc_calloc",
       "status": "written",
       "relative_path": "functions/0x1410a8.c",
-      "sha256": "842e75524729b211f1a6c5620c59977a7f32da69fa02a8a07fa43f0c0f9da582",
+      "sha256": "a53cf7e827b95eb7b9d400df6203e2866cde4a7235e0a9a84cc99c530e8be786",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -9042,7 +9042,7 @@
       "name": "<EXTERNAL>::VDecoderRegister",
       "status": "written",
       "relative_path": "functions/0x1410b0.c",
-      "sha256": "91708d7a20c064482a85b51a3e65bd4f072d7da3ab0f927351081a48b2dd4ed2",
+      "sha256": "401760edbb7a72f739d8839332e2e173a31a64f001f779f6276241243bda9ee6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -9073,7 +9073,7 @@
       "name": "<EXTERNAL>::usleep",
       "status": "written",
       "relative_path": "functions/0x1410b8.c",
-      "sha256": "4ab5812b90b48d00a1b1e13e7fa8c6d9500e41ae8cee5a059bf2ff42856c0d8a",
+      "sha256": "eceff32a5daa8e8a383d4f30ec1bfeafcb5f80d1035eb37345b0a2a180701be8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -9104,7 +9104,7 @@
       "name": "<EXTERNAL>::FbmReturnBuffer",
       "status": "written",
       "relative_path": "functions/0x1410c0.c",
-      "sha256": "600dc200422a2f2ff55b395a35c5117122cf419eb9171af21017aa9af6dfea0d",
+      "sha256": "10da2e83fdadad8d6f4ee1906d6bdb6889db16529d94f0b49b225822e2b4c31c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -9135,7 +9135,7 @@
       "name": "<EXTERNAL>::_ITM_registerTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x1410c8.c",
-      "sha256": "6c48a78a64ed3a92b62ef49bc21511a9eda37e27962f2313a0c1d1a21f3b590c",
+      "sha256": "a255054a320b46f93bd2c2bf1ae7c95ef6e335920b2c43323d2ee9c51fa7a53d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -9166,7 +9166,7 @@
       "name": "<EXTERNAL>::cdc_free",
       "status": "written",
       "relative_path": "functions/0x1410d0.c",
-      "sha256": "ec93b7f0a50a0086734fbba27b1ba57bcc73b388d37445061c64c0faba913b66",
+      "sha256": "f170afebb995f10ba4b77cc248af84fe15174755cc755c04a3c8da8576f6c030",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -9197,7 +9197,7 @@
       "name": "<EXTERNAL>::printf",
       "status": "written",
       "relative_path": "functions/0x1410d8.c",
-      "sha256": "e248797c4ff6100986370d78a920440ac756194f757804bb1a6f448a23cee1cf",
+      "sha256": "89c3c43ffee12673d6fbbe14f6d4c5a67f4908d0fa3ac325c1598286789de9a9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"

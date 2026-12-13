@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: AudioSIPRrm_memory_default_free
 // address: 0x105c50

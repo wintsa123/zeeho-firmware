@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (int)sVar2 分派处理分支。
 // rea decompile_all
 // name: FUN_00427f98
 // address: 0x427f98

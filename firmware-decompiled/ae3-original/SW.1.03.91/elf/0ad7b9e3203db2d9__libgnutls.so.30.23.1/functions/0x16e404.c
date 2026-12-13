@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_sec_param_to_pk_bits 的调用。
 // rea decompile_all
 // name: gnutls_dh_set_prime_bits
 // address: 0x16e404

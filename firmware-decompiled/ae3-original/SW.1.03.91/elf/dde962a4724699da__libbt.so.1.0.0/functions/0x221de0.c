@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>>>>::construct<mmi::utils::CFFuture<std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>>,std::shared_ptr<mmi::utils::CFSharedState<std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>>>&>
 // address: 0x221de0

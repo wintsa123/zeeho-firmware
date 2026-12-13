@@ -1,3 +1,4 @@
+// 功能：QPluginLoader：设置 LoadHints。
 // rea decompile_all
 // name: QPluginLoader::setLoadHints
 // address: 0x2bd9a8

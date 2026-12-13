@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exclusiveGrabber。
 // rea decompile_all
 // name: QQuickEventPoint::exclusiveGrabber
 // address: 0x210700

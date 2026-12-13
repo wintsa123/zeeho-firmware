@@ -1,3 +1,4 @@
+// 功能：QPlatformClipboard：发出 Changed。
 // rea decompile_all
 // name: QPlatformClipboard::emitChanged
 // address: 0x1e0300

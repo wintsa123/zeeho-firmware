@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractAnimation::group、removeAnimation 的调用。
 // rea decompile_all
 // name: QAnimationGroup::insertAnimation
 // address: 0x198fa4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 classBegin。
 // rea decompile_all
 // name: QQuickApplicationWindow::classBegin
 // address: 0x191f4c

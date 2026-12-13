@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 RS485DeviceUpgrade 日志“exitTransDataRequest”。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::exitTransDataRequest
 // address: 0x2a06dc

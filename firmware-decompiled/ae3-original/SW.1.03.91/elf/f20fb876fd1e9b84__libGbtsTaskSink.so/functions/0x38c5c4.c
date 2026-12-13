@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ObexUtilPfreeDigestChallengePointer 的调用。
 // rea decompile_all
 // name: FUN_0038c5c4
 // address: 0x38c5c4

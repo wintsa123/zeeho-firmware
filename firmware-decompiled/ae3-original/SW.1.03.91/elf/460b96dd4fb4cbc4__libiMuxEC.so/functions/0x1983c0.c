@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_obj2txt 并返回其结果。
 // rea decompile_all
 // name: OBJ_obj2txt
 // address: 0x1983c0

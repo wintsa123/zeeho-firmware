@@ -1,3 +1,4 @@
+// 功能：InputManagerService：处理 KeyDown。
 // rea decompile_all
 // name: mmi::input::InputManagerService::handleKeyDown
 // address: 0x15ecf0

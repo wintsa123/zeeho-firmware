@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00266f70。
 // rea decompile_all
 // name: OPENSSL_sk_find_ex
 // address: 0x26718c

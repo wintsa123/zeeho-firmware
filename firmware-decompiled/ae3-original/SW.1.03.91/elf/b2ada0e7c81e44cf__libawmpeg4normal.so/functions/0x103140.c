@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4SetRotatedInfo。
 // rea decompile_all
 // name: Mp4SetRotatedInfo
 // address: 0x103140

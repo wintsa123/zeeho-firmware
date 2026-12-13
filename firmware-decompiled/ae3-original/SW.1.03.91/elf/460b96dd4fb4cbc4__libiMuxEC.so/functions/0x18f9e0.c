@@ -1,3 +1,4 @@
+// 功能：调用 DSA_new 并返回其结果。
 // rea decompile_all
 // name: DSA_new
 // address: 0x18f9e0

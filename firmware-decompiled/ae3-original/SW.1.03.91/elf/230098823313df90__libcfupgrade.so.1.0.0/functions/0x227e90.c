@@ -1,3 +1,4 @@
+// 功能：解引用 back_insert_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::back_insert_iterator<std::vector<unsigned_char,std::allocator<unsigned_char>>>::operator*
 // address: 0x227e90

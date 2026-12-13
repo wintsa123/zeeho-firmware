@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::_Rep::_M_destroy 的调用。
 // rea decompile_all
 // name: FUN_001d7180
 // address: 0x1d7180

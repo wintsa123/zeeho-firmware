@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::password::PasswordManager,std::allocator<mmi::password::PasswordManager>>
 // address: 0x13b18c

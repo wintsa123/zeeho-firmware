@@ -1,3 +1,4 @@
+// 功能：调用 InitialPsrIndxTableReader 并返回其结果。
 // rea decompile_all
 // name: InitialPsrIndxTableReader
 // address: 0x10e660

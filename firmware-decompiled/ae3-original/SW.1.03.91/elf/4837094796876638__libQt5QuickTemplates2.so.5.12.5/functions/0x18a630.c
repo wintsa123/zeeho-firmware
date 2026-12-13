@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QtQml::qmlExecuteDeferred。
 // rea decompile_all
 // name: <EXTERNAL>::QtQml::qmlExecuteDeferred
 // address: 0x18a630

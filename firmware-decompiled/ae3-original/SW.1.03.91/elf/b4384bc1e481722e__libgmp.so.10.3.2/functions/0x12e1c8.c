@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gmpn_hgcd_matrix_init
 // address: 0x12e1c8

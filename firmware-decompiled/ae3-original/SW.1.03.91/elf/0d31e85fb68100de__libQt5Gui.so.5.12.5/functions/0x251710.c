@@ -1,3 +1,4 @@
+// 功能：QPixmap：检查是否具有 AlphaChannel。
 // rea decompile_all
 // name: QPixmap::hasAlphaChannel
 // address: 0x251710

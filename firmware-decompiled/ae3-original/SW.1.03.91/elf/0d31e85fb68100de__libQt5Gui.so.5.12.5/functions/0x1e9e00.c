@@ -1,3 +1,4 @@
+// 功能：QColor：转换 To。
 // rea decompile_all
 // name: QColor::convertTo
 // address: 0x1e9e00

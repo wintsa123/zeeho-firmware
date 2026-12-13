@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBrush::operator==。
 // rea decompile_all
 // name: <EXTERNAL>::QBrush::operator==
 // address: 0x215400

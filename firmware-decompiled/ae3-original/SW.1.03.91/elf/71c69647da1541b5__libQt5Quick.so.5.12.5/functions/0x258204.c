@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::connect、Connection 的调用。
 // rea decompile_all
 // name: QQuickPath::connectPathElements
 // address: 0x258204

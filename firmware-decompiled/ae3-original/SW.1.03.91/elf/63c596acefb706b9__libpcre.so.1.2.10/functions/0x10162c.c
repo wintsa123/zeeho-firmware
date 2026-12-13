@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pcre_pattern_to_host_byte_order。
 // rea decompile_all
 // name: FUN_0010162c
 // address: 0x10162c

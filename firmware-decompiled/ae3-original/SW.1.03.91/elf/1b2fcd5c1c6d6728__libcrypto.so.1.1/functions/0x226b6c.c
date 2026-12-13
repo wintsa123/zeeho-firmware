@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、EVP_PKEY_missing_parameters 的调用。
 // rea decompile_all
 // name: EVP_PKEY_derive_set_peer
 // address: 0x226b6c

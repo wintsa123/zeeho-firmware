@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_1 & 0x7f) == 5 || param_1 == 0xf 的值。
 // rea decompile_all
 // name: FUN_00115a14
 // address: 0x115a14

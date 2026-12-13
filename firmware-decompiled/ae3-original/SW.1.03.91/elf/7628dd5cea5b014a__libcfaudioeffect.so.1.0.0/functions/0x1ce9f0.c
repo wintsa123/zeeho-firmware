@@ -1,3 +1,4 @@
+// 功能：AudioEffectCPListener：处理 PropertyUpdate 事件。
 // rea decompile_all
 // name: mmi::audio::AudioEffectCPListener::onPropertyUpdate
 // address: 0x1ce9f0

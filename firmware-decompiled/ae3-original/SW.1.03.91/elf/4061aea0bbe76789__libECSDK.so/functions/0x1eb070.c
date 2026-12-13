@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformValidRecordForInterface，不传入参数。
 // rea decompile_all
 // name: mDNSPlatformValidRecordForInterface
 // address: 0x1eb070

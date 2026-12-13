@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toggleDirection。
 // rea decompile_all
 // name: QTimeLine::toggleDirection
 // address: 0x18d360

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::QObjectWrapper::virtualGetOwnProperty。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::QObjectWrapper::virtualGetOwnProperty
 // address: 0x20f700

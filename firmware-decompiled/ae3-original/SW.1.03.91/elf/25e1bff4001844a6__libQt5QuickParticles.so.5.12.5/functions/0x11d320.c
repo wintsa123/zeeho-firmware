@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpriteEngine::spriteWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpriteEngine::spriteWidth
 // address: 0x11d320

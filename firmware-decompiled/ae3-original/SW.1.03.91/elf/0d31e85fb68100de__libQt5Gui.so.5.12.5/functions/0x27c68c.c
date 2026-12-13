@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontPrivate::engineForScript、QFontPrivate::smallCapsFontPrivate 的调用。
 // rea decompile_all
 // name: QFontMetrics::xHeight
 // address: 0x27c68c

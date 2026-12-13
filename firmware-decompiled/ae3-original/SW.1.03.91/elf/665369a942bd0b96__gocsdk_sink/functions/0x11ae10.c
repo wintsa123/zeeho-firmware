@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_get_hf_status。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_get_hf_status
 // address: 0x11ae10

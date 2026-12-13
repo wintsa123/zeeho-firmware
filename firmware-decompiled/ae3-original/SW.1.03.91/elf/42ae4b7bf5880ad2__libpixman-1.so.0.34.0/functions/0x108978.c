@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region32_intersect_rect、pixman_region32_not_empty 的调用。
 // rea decompile_all
 // name: FUN_00108978
 // address: 0x108978

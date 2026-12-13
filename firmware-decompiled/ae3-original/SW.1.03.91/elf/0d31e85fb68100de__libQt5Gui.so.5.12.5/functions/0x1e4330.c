@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 字体。
 // rea decompile_all
 // name: QTextLayout::setFont
 // address: 0x1e4330

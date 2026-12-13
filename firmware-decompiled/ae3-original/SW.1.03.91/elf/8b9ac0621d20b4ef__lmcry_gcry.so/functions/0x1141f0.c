@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rsgcryInitCrypt，不传入参数。
 // rea decompile_all
 // name: rsgcryInitCrypt
 // address: 0x1141f0

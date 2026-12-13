@@ -1,3 +1,4 @@
+// 功能：SockUtil：设置 NoDelay。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::setNoDelay
 // address: 0x1e9030

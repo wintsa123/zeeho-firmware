@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectedText，不传入参数。
 // rea decompile_all
 // name: QQuickTextEdit::selectedText
 // address: 0x204f30

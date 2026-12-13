@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 contentOrientationChanged 信号。
 // rea decompile_all
 // name: QWindow::contentOrientationChanged
 // address: 0x20fb4c

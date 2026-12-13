@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_basename，不传入参数。
 // rea decompile_all
 // name: _nc_rootname
 // address: 0x124a1c

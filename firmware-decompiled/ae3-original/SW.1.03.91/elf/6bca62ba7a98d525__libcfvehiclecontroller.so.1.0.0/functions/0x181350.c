@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 DrivingRecordCardRecoverFactoryChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyDrivingRecordCardRecoverFactoryChanged
 // address: 0x181350

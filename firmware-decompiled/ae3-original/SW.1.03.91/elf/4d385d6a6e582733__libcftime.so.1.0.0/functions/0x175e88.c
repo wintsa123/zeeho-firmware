@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFSharedState<mmi::time::TimeCalibrationStatus>>::construct<mmi::utils::CFSharedState<mmi::time::TimeCalibrationStatus>,std::shared_ptr<mmi::utils::CFTaskRunner>&>
 // address: 0x175e88

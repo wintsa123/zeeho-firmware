@@ -1,3 +1,4 @@
+// 功能：将调用转交给 menu。
 // rea decompile_all
 // name: QQuickMenuBarItem::menu
 // address: 0x1819e0

@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<std::__future_base::_State_baseV2::_Setter<bool,bool&&>>::_M_clone
 // address: 0x28753c

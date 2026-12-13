@@ -1,3 +1,4 @@
+// 功能：将 param_1 + (ulong)param_2 * 0x7c + 0x1f8 写入 *param_3。
 // rea decompile_all
 // name: returnAclConnectionFromIndex
 // address: 0x3ed420

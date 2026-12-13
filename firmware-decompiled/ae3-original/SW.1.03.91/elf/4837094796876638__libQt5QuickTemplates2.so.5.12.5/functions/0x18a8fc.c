@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 == 0x20 的值。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::acceptKeyClick
 // address: 0x18a8fc

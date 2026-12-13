@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_List_Finalize 的调用。
 // rea decompile_all
 // name: FUN_00130494
 // address: 0x130494

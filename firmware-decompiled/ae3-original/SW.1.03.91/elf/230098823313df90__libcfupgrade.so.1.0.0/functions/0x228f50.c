@@ -1,3 +1,4 @@
+// 功能：析构 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<unsigned_int_const,std::vector<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::allocator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>>>::~new_allocator
 // address: 0x228f50

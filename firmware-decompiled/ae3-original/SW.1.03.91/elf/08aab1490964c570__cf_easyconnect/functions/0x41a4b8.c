@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_default_n<unsigned_char*,unsigned_long>
 // address: 0x41a4b8

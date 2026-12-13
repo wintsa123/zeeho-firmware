@@ -1,3 +1,4 @@
+// 功能：QTextCursorPrivate：清除 Cells。
 // rea decompile_all
 // name: QTextCursorPrivate::clearCells
 // address: 0x2bd840

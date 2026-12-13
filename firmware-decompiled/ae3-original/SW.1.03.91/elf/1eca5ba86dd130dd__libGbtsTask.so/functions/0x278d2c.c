@@ -1,3 +1,4 @@
+// 功能：处理 MapcGetMessageInd。
 // rea decompile_all
 // name: handleMapcGetMessageInd
 // address: 0x278d2c

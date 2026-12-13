@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::alpha、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00327b98
 // address: 0x327b98

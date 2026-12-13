@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPdfEnginePrivate::~QPdfEnginePrivate。
 // rea decompile_all
 // name: FUN_00356f50
 // address: 0x356f50

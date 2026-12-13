@@ -1,3 +1,4 @@
+// 功能：析构 InputEventListener 对象。
 // rea decompile_all
 // name: mmi::charge::InputEventListener::~InputEventListener
 // address: 0x188748

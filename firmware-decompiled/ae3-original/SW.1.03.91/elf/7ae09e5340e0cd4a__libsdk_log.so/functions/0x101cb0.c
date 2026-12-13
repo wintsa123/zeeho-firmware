@@ -1,3 +1,4 @@
+// 功能：调用 __android_log_buf_write 并返回其结果。
 // rea decompile_all
 // name: __android_log_buf_write
 // address: 0x101cb0

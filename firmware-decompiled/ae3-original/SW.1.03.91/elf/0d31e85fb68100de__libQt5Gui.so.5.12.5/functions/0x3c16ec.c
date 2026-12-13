@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：设置 SortRole。
 // rea decompile_all
 // name: QStandardItemModel::setSortRole
 // address: 0x3c16ec

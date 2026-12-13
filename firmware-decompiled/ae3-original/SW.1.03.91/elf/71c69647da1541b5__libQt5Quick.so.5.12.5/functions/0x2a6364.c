@@ -1,3 +1,4 @@
+// 功能：QQuickPointerScrollEvent：判断是否为 ReleaseEvent。
 // rea decompile_all
 // name: QQuickPointerScrollEvent::isReleaseEvent
 // address: 0x2a6364

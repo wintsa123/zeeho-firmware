@@ -1,3 +1,4 @@
+// 功能：list：判断是否为空。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::empty
 // address: 0x1e71b0

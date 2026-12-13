@@ -1,3 +1,4 @@
+// 功能：发出 QQmlTimer 的 triggeredOnStartChanged 信号。
 // rea decompile_all
 // name: QQmlTimer::triggeredOnStartChanged
 // address: 0x356f78

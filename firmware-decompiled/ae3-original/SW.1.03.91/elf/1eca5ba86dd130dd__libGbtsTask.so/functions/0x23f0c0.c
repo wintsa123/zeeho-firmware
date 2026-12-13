@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtDmConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrBtDmConverterInit
 // address: 0x23f0c0

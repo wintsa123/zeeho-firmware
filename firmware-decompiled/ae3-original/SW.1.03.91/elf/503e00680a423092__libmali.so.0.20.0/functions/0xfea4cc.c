@@ -1,3 +1,4 @@
+// 功能：_Rb_tree：查找指定内容。
 // rea decompile_all
 // name: std::_Rb_tree<std::string,std::pair<std::string_const,unsigned_int>,std::_Select1st<std::pair<std::string_const,unsigned_int>>,std::less<std::string>,std::allocator<std::pair<std::string_const,unsigned_int>>>::find
 // address: 0xfea4cc

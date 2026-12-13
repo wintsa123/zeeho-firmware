@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opacity。
 // rea decompile_all
 // name: QPainter::opacity
 // address: 0x1efc50

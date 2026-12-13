@@ -1,3 +1,4 @@
+// 功能：创建 Handler2。
 // rea decompile_all
 // name: createHandler2
 // address: 0x2b7360

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 VideoEngineDestroy。
 // rea decompile_all
 // name: <EXTERNAL>::VideoEngineDestroy
 // address: 0x103480

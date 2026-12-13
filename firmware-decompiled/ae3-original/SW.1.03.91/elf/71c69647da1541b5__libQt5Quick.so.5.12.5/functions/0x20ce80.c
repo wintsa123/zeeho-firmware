@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QDebugStateSaver::~QDebugStateSaver。
 // rea decompile_all
 // name: <EXTERNAL>::QDebugStateSaver::~QDebugStateSaver
 // address: 0x20ce80

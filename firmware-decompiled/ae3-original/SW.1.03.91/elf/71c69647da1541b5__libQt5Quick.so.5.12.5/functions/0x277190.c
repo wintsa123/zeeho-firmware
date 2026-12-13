@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 emptyData、QRawFont::pathForGlyph 的调用。
 // rea decompile_all
 // name: QSGDistanceFieldGlyphCache::glyphData
 // address: 0x277190

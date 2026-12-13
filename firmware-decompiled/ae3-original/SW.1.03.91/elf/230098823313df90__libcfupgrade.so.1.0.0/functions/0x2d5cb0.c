@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 SIFDeviceUpgrade 日志“Exit SIF OTA mode”。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::exitSifOtaMode
 // address: 0x2d5cb0

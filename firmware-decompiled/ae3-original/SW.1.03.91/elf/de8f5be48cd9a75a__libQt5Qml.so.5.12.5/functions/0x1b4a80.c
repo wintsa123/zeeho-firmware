@@ -1,3 +1,4 @@
+// 功能：将调用转交给 singletonInstanceInfo。
 // rea decompile_all
 // name: QQmlType::singletonInstanceInfo
 // address: 0x1b4a80

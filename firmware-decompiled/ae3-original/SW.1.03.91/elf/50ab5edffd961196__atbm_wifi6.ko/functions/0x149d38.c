@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、printk 的调用。
 // rea decompile_all
 // name: ieee80211_ble_ioctl_start
 // address: 0x149d38

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flush。
 // rea decompile_all
 // name: flush
 // address: 0x18b1a0

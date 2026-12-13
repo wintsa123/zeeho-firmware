@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _fillRange。
 // rea decompile_all
 // name: QRandomGenerator::_fillRange
 // address: 0x186140

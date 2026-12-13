@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpUtilGo2Idle 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCmL2caRegisterCfmHandler
 // address: 0x3951e8

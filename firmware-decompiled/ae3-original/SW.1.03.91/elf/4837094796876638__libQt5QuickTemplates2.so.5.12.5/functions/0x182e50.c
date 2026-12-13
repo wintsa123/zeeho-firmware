@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueChanged。
 // rea decompile_all
 // name: QQuickDial::valueChanged
 // address: 0x182e50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __nl_langinfo_l、strlen 的调用。
 // rea decompile_all
 // name: std::__cxx11::numpunct<char>::_M_initialize_numpunct
 // address: 0x1b0738

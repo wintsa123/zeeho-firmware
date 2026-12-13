@@ -1,3 +1,4 @@
+// 功能：调用 string 并返回其结果。
 // rea decompile_all
 // name: android::String16::string
 // address: 0x109730

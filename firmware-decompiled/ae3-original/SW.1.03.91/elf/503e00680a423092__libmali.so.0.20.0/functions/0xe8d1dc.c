@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_delete__、switchD_00e6a248::caseD_76 的调用。
 // rea decompile_all
 // name: FUN_00e8d1dc
 // address: 0xe8d1dc

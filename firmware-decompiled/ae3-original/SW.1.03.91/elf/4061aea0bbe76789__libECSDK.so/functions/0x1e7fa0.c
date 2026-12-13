@@ -1,3 +1,4 @@
+// 功能：将调用转交给 postLicenseResult，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::NetworkLicense::postLicenseResult
 // address: 0x1e7fa0

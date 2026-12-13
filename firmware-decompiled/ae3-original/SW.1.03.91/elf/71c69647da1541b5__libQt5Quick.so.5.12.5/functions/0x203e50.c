@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVector3D::length。
 // rea decompile_all
 // name: <EXTERNAL>::QVector3D::length
 // address: 0x203e50

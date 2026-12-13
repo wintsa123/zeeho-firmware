@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hash_table_remove，不传入参数。
 // rea decompile_all
 // name: hash_table_remove
 // address: 0x193920

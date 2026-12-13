@@ -1,3 +1,4 @@
+// 功能：QUrl：设置 Fragment。
 // rea decompile_all
 // name: QUrl::setFragment
 // address: 0x1853f0

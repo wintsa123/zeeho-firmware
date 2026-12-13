@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_repacketizer_init，不传入参数。
 // rea decompile_all
 // name: opus_repacketizer_init
 // address: 0x105c30

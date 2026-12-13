@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idealWidth。
 // rea decompile_all
 // name: QTextDocument::idealWidth
 // address: 0x1eb250

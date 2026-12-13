@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchEvent::TouchPoint::setLastScenePos。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::setLastScenePos
 // address: 0x207fc0

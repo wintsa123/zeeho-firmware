@@ -1,3 +1,4 @@
+// 功能：AutoPlayResult：重置 NextPt。
 // rea decompile_all
 // name: mmi::audio::AutoPlayResult::resetNextPt
 // address: 0x1b6600

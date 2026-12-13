@@ -1,3 +1,4 @@
+// 功能：调用 strtoq 并返回其结果。
 // rea decompile_all
 // name: atol
 // address: 0x132430

@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFFuture<mmi::time::TimeCalibrationStatus>>::shared_ptr<std::allocator<mmi::utils::CFFuture<mmi::time::TimeCalibrationStatus>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::time::TimeCalibrationStatus>>&>
 // address: 0x16fc60

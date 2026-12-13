@@ -1,3 +1,4 @@
+// 功能：构造 ILogManagerClient 对象。
 // rea decompile_all
 // name: mmi::log::ILogManagerClient::ILogManagerClient
 // address: 0x18bbd4

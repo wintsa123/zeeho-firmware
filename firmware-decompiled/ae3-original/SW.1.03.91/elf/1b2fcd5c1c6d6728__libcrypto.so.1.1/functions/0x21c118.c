@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002ee790 的值。
 // rea decompile_all
 // name: EVP_camellia_256_ctr
 // address: 0x21c118

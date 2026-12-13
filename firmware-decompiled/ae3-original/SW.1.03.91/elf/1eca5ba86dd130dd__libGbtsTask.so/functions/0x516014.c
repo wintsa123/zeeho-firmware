@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMsgConvInit、CsrFsalConverterInit 的调用。
 // rea decompile_all
 // name: CsrConverterInit
 // address: 0x516014

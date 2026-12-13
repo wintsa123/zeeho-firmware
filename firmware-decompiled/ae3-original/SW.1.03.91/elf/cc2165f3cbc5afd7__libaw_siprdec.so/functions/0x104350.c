@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioSIPRrm_unpack8，不传入参数。
 // rea decompile_all
 // name: AudioSIPRrm_unpack8
 // address: 0x104350

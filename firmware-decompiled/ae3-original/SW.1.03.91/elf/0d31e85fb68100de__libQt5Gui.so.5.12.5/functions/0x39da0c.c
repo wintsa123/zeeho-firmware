@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isValid、QOpenGLContext::currentContext 的调用。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::release
 // address: 0x39da0c

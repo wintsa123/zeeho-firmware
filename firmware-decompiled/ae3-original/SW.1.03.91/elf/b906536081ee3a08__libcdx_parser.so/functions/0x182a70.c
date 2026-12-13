@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CdxStreamGetIoState
 // address: 0x182a70

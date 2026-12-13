@@ -1,3 +1,4 @@
+// 功能：vector：交换对象内容。
 // rea decompile_all
 // name: std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>::swap
 // address: 0x17f420

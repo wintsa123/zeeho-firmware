@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __trans_list_add。
 // rea decompile_all
 // name: FUN_00145f18
 // address: 0x145f18

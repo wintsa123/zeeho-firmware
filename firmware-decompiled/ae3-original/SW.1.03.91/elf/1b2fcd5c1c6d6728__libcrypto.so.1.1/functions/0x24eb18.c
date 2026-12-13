@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_type、ASN1_item_pack 的调用。
 // rea decompile_all
 // name: FUN_0024eb18
 // address: 0x24eb18

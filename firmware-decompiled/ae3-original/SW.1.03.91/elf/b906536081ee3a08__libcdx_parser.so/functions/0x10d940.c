@@ -1,3 +1,4 @@
+// 功能：调用 matroska_parse_cluster_time 并返回其结果。
 // rea decompile_all
 // name: matroska_parse_cluster_time
 // address: 0x10d940

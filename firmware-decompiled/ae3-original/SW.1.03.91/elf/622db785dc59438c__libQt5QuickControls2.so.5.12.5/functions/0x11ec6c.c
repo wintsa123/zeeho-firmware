@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPlaceholderText 对象。
 // rea decompile_all
 // name: QQuickPlaceholderText::QQuickPlaceholderText
 // address: 0x11ec6c

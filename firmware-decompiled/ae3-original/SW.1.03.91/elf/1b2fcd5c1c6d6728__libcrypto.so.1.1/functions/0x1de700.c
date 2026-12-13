@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 EC_POINT_set_compressed_coordinates。
 // rea decompile_all
 // name: FUN_001de700
 // address: 0x1de700

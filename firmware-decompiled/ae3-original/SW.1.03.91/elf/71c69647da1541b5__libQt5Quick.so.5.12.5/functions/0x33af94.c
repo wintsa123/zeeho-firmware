@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QDropEvent::source 的调用。
 // rea decompile_all
 // name: FUN_0033af94
 // address: 0x33af94

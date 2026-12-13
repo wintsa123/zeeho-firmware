@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PutBits、PutVlcUE 的调用。
 // rea decompile_all
 // name: adaptive_ref_pic_marking_mode
 // address: 0x116360

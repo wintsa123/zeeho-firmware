@@ -1,3 +1,4 @@
+// 功能：QBlittable：判断是否为 Locked。
 // rea decompile_all
 // name: QBlittable::isLocked
 // address: 0x2efe48

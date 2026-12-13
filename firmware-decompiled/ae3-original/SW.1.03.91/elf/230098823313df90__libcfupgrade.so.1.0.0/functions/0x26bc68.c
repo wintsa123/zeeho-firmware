@@ -1,3 +1,4 @@
+// 功能：vector：返回当前容量。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::PackageBucketFileInfo,std::allocator<mmi::upgrade::PackageBucketFileInfo>>::capacity
 // address: 0x26bc68

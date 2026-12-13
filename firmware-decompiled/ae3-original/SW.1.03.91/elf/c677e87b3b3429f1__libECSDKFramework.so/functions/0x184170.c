@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 readToken、_M_destroy_data_aux 的调用。
 // rea decompile_all
 // name: Json::OurReader::recoverFromError
 // address: 0x184170

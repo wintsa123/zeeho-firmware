@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getprotobynumber_r、realloc 的调用。
 // rea decompile_all
 // name: getprotobynumber
 // address: 0x1dc3f0

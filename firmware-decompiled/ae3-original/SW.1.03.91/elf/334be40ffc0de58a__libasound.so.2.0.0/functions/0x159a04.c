@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 9。
 // rea decompile_all
 // name: snd_pcm_state_name
 // address: 0x159a04

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 time。
 // rea decompile_all
 // name: mDNSPlatformUTC
 // address: 0x27e008

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getRcvFrom、fjson_object_get_string 的调用。
 // rea decompile_all
 // name: FUN_0041a9c8
 // address: 0x41a9c8

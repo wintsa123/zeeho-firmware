@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_set_default_paths。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_set_default_paths
 // address: 0x41dea0

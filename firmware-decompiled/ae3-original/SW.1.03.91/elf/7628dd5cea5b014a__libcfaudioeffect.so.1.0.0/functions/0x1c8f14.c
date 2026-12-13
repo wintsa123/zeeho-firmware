@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::onRpcRequest
 // address: 0x1c8f14

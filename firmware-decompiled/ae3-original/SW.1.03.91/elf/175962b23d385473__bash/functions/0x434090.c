@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xrealloc、list_rest_of_args 的调用。
 // rea decompile_all
 // name: push_dollar_vars
 // address: 0x434090

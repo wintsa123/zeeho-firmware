@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManagerService：更新 CachedDataAndNotify。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::updateCachedDataAndNotify<cfcp_dash_trip_today_t,mmi::vehicle::VehicleInfoTodayTrip>
 // address: 0x111130

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath::elementAt 的调用。
 // rea decompile_all
 // name: FUN_0034791c
 // address: 0x34791c

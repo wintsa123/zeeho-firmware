@@ -1,3 +1,4 @@
+// 功能：返回表达式 (EVP_CIPHER *)&DAT_002eecb8 的值。
 // rea decompile_all
 // name: EVP_rc2_cfb64
 // address: 0x21ef3c

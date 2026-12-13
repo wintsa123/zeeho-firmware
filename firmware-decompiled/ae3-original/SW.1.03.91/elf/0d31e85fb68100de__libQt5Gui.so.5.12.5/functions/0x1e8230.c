@@ -1,3 +1,4 @@
+// 功能：构造 QImage 对象。
 // rea decompile_all
 // name: QImage::QImage
 // address: 0x1e8230

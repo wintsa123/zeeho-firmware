@@ -1,3 +1,4 @@
+// 功能：QQuickIcon：重置 高度。
 // rea decompile_all
 // name: QQuickIcon::resetHeight
 // address: 0x186f40

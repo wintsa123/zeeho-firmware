@@ -1,3 +1,4 @@
+// 功能：将调用转交给 initialize。
 // rea decompile_all
 // name: QSGOpaqueTextureMaterialShader::initialize
 // address: 0x2057b0

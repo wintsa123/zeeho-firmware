@@ -1,3 +1,4 @@
+// 功能：将调用转交给 equals。
 // rea decompile_all
 // name: QJSValue::equals
 // address: 0x1b47f0

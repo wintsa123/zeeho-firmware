@@ -1,3 +1,4 @@
+// 功能：DataService：处理 Recv 事件。
 // rea decompile_all
 // name: CarbitECSDK::DataService::onRecv
 // address: 0x20a7a0

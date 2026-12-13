@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：检查是否具有 Capability。
 // rea decompile_all
 // name: QPlatformIntegration::hasCapability
 // address: 0x1fe690

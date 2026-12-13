@@ -1,3 +1,4 @@
+// 功能：发出 QSGTextureProvider 的 textureChanged 信号。
 // rea decompile_all
 // name: QSGTextureProvider::textureChanged
 // address: 0x271cbc

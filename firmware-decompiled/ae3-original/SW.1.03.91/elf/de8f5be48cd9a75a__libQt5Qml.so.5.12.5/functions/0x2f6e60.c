@@ -1,3 +1,4 @@
+// 功能：QQmlCleanup：添加 ToEngine。
 // rea decompile_all
 // name: QQmlCleanup::addToEngine
 // address: 0x2f6e60

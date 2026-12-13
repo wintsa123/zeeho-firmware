@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509V3_EXT_add_nconf_sk、X509_REQ_add_extensions 的调用。
 // rea decompile_all
 // name: X509V3_EXT_REQ_add_nconf
 // address: 0x267188

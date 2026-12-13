@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::upgrade::DownloadProgressAggregator*,std::default_delete<mmi::upgrade::DownloadProgressAggregator>>::tuple<mmi::upgrade::DownloadProgressAggregator*,std::default_delete<mmi::upgrade::DownloadProgressAggregator>,true>
 // address: 0x24c644

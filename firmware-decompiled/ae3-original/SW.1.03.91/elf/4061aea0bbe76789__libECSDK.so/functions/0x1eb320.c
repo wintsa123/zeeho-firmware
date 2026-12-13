@@ -1,3 +1,4 @@
+// 功能：CtrlService：发送 ConfigExtend。
 // rea decompile_all
 // name: CarbitECSDK::CtrlService::sendConfigExtend
 // address: 0x1eb320

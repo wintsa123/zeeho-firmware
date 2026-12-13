@@ -1,3 +1,4 @@
+// 功能：QTimerInfoList：注销 Timer。
 // rea decompile_all
 // name: QTimerInfoList::unregisterTimer
 // address: 0x2fe530

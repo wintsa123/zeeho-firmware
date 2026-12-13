@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::getConfigStorage、std::__cxx11::string::string 的调用。
 // rea decompile_all
 // name: mmi::system::SystemManager::skipUpgradeForSameVersion
 // address: 0x18c244

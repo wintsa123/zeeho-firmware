@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 JpegEncFreeThumbBuffer、IspDestroy 的调用。
 // rea decompile_all
 // name: JpegUnInit
 // address: 0x10f700

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: android::HexDump::buffer
 // address: 0x111c1c

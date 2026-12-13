@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FcStrSetAddFilename。
 // rea decompile_all
 // name: FUN_0010b5f0
 // address: 0x10b5f0

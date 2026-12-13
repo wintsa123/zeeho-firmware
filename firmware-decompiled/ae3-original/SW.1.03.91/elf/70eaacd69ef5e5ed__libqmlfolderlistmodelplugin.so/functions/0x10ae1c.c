@@ -1,3 +1,4 @@
+// 功能：调用 QMetaObject::activate 分发 Qt 信号。
 // rea decompile_all
 // name: FUN_0010ae1c
 // address: 0x10ae1c

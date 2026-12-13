@@ -1,3 +1,4 @@
+// 功能：将调用转交给 previous，不传入参数。
 // rea decompile_all
 // name: QTextBlock::previous
 // address: 0x1ebfc0

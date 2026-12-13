@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isValid，不传入参数。
 // rea decompile_all
 // name: QDateTime::isValid
 // address: 0x18eb50

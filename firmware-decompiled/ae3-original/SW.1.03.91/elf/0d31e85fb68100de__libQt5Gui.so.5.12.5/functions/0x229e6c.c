@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)this + 0x58) 的值。
 // rea decompile_all
 // name: QFileDialogOptions::useDefaultNameFilters
 // address: 0x229e6c

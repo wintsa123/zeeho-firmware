@@ -1,3 +1,4 @@
+// 功能：StateBarPage：更新 TimeDisplay。
 // rea decompile_all
 // name: StateBarPage::updateTimeDisplay
 // address: 0x69d200

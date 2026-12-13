@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：设置 QmldirContent。
 // rea decompile_all
 // name: QQmlTypeLoader::setQmldirContent
 // address: 0x1b48c0

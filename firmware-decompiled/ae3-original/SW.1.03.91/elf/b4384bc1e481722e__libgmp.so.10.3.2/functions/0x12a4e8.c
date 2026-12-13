@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 != 0。
 // rea decompile_all
 // name: __gmpn_gcdext_1
 // address: 0x12a4e8

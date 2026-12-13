@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、skipsubscript 的调用。
 // rea decompile_all
 // name: assignment
 // address: 0x426e40

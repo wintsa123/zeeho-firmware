@@ -1,3 +1,4 @@
+// 功能：QMutexPool：创建 Mutex。
 // rea decompile_all
 // name: QMutexPool::createMutex
 // address: 0x1a5e44

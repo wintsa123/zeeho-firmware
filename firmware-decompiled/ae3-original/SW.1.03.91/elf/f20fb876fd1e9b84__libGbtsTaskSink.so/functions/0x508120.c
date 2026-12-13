@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtUuid32ToUuid
 // address: 0x508120

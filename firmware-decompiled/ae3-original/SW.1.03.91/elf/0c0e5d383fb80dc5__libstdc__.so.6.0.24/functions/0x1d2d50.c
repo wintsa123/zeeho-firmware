@@ -1,3 +1,4 @@
+// 功能：string：执行赋值操作。
 // rea decompile_all
 // name: std::string::operator=
 // address: 0x1d2d50

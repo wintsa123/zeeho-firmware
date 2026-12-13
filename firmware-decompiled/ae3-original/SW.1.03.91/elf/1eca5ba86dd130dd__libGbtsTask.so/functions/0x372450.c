@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmL2caDataRes_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtHiddCmDataIndConnectedHandler
 // address: 0x372450

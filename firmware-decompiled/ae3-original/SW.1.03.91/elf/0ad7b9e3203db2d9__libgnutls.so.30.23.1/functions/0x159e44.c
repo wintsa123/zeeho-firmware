@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_anon_allocate_server_credentials
 // address: 0x159e44

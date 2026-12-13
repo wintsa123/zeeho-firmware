@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibilityChanged，不传入参数。
 // rea decompile_all
 // name: QWindow::visibilityChanged
 // address: 0x1e94a0

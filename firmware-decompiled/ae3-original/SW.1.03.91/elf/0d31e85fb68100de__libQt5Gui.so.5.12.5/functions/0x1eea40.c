@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkInstance。
 // rea decompile_all
 // name: QVulkanInstance::vkInstance
 // address: 0x1eea40

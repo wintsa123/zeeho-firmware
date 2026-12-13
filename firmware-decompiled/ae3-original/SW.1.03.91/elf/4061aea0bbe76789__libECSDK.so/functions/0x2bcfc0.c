@@ -1,3 +1,4 @@
+// 功能：ECHIDConsumerDevice：读取 DeviceId。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDConsumerDevice::getDeviceId
 // address: 0x2bcfc0

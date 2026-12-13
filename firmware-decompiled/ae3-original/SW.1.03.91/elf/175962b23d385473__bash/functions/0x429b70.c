@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtrace_set。
 // rea decompile_all
 // name: xtrace_init
 // address: 0x429b70

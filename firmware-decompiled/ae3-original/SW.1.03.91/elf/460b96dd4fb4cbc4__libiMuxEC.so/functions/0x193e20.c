@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AUTHORITY_INFO_ACCESS_free。
 // rea decompile_all
 // name: AUTHORITY_INFO_ACCESS_free
 // address: 0x193e20

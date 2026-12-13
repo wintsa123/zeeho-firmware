@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVectorPath 的调用。
 // rea decompile_all
 // name: FUN_00316e98
 // address: 0x316e98

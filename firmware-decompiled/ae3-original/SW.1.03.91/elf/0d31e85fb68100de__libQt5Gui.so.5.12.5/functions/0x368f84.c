@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 uVar3 分派处理分支。
 // rea decompile_all
 // name: QTransform::type
 // address: 0x368f84

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：设置 UserConfirmInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::setUserConfirmInfo
 // address: 0x28e758

@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CheckOTAUpdateStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCheckOTAUpdateStatus
 // address: 0x1ebf00

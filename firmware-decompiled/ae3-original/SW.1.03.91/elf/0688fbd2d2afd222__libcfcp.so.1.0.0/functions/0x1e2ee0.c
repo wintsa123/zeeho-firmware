@@ -1,3 +1,4 @@
+// 功能：构造 _Alloc_node 对象。
 // rea decompile_all
 // name: std::_Rb_tree<std::shared_ptr<mmi::cp::ICPPropertyListener>,std::shared_ptr<mmi::cp::ICPPropertyListener>,std::_Identity<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::less<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::allocator<std::shared_ptr<mmi::cp::ICPPropertyListener>>>::_Alloc_node::_Alloc_node
 // address: 0x1e2ee0

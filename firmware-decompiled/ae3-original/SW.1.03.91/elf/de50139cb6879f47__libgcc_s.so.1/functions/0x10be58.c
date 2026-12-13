@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x338 处的字段。
 // rea decompile_all
 // name: _Unwind_GetRegionStart
 // address: 0x10be58

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 availableHeightChanged。
 // rea decompile_all
 // name: QQuickPopup::availableHeightChanged
 // address: 0x188a10

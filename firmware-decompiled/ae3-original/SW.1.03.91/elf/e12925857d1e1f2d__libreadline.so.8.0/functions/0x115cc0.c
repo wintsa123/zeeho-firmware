@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_is_mbchar_matched，不传入参数。
 // rea decompile_all
 // name: _rl_is_mbchar_matched
 // address: 0x115cc0

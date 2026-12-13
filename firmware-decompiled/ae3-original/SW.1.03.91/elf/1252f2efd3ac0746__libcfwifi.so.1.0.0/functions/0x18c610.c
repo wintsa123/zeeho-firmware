@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<mmi::wifi::WiFiNetwork,std::allocator<mmi::wifi::WiFiNetwork>>::_Vector_impl::_Vector_impl
 // address: 0x18c610

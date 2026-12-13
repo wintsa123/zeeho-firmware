@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: png_save_uint_32
 // address: 0x11dd74

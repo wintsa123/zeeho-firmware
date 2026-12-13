@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cJSON_AddItemToArray，不传入参数。
 // rea decompile_all
 // name: cJSON_AddItemToArray
 // address: 0x241b40

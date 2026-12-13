@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sgetsgent_r、realloc 的调用。
 // rea decompile_all
 // name: sgetsgent
 // address: 0x1cef68

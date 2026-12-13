@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(this + 0xc) != 0 的值。
 // rea decompile_all
 // name: QTextDecoder::needsMoreData
 // address: 0x302300

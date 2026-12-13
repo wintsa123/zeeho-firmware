@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentItem。
 // rea decompile_all
 // name: QQuickItem::parentItem
 // address: 0x20f6f0

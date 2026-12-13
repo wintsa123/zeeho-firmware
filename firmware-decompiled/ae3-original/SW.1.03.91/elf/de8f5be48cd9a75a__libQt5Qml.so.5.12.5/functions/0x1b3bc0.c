@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolvedUrlSequence。
 // rea decompile_all
 // name: QQmlPropertyPrivate::resolvedUrlSequence
 // address: 0x1b3bc0

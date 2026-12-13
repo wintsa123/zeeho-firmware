@@ -1,3 +1,4 @@
+// 功能：将调用转交给 netClassInit，不传入参数。
 // rea decompile_all
 // name: netClassInit
 // address: 0x101550

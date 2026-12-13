@@ -1,3 +1,4 @@
+// 功能：QQuickDial：设置 To。
 // rea decompile_all
 // name: QQuickDial::setTo
 // address: 0x1a3da4

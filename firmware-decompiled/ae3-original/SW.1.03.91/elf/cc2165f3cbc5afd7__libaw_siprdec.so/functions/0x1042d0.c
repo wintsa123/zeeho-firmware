@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pred_lt，不传入参数。
 // rea decompile_all
 // name: pred_lt
 // address: 0x1042d0

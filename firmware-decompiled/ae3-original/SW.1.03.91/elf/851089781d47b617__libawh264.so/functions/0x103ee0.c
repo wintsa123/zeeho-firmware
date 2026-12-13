@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264FlushDelayedPictures。
 // rea decompile_all
 // name: H264FlushDelayedPictures
 // address: 0x103ee0

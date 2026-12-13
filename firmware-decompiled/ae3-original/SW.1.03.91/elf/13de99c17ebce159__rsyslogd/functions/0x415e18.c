@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 parserDestruct 的调用。
 // rea decompile_all
 // name: parserClassExit
 // address: 0x415e18

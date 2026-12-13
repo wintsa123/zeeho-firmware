@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hashtable_iterator_advance，不传入参数。
 // rea decompile_all
 // name: hashtable_iterator_advance
 // address: 0x115370

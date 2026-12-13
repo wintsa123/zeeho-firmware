@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见释放内存的操作。
 // rea decompile_all
 // name: DM_LP_WRITE_ROLESWITCH_POLICY_REQ_TSerFree
 // address: 0x44a1c8

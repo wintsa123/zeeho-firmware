@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdcGetUint16Direct，不传入参数。
 // rea decompile_all
 // name: CsrBtSdcGetUint16Direct
 // address: 0x240f80

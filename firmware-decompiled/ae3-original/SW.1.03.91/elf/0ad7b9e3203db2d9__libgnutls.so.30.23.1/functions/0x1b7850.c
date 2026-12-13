@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b70dc。
 // rea decompile_all
 // name: gnutls_x509_crt_set_issuer_dn
 // address: 0x1b7850

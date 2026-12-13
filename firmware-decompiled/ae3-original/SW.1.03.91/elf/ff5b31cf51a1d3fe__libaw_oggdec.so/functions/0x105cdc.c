@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGov_pcm_total、AudioOGG_sync_reset 的调用。
 // rea decompile_all
 // name: FUN_00105cdc
 // address: 0x105cdc

@@ -1,3 +1,4 @@
+// 功能：向标准输出写入格式化内容 并返回调用结果。
 // rea decompile_all
 // name: FUN_00415cbc
 // address: 0x415cbc

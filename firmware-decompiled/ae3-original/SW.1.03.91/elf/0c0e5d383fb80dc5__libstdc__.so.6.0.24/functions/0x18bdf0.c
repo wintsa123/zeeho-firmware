@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_extract_float，不传入参数。
 // rea decompile_all
 // name: std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract_float
 // address: 0x18bdf0

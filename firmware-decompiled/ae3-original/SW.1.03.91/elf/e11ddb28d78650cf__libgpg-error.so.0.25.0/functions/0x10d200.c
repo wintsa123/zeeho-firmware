@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00126518。
 // rea decompile_all
 // name: gpgrt_set_strusage
 // address: 0x10d200

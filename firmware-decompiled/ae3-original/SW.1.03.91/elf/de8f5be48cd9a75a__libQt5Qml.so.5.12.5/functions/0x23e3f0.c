@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、QV4::Value::sameValue 的调用。
 // rea decompile_all
 // name: FUN_0023e3f0
 // address: 0x23e3f0

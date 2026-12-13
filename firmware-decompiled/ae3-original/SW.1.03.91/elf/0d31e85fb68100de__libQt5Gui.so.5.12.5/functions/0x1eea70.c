@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strokePath。
 // rea decompile_all
 // name: QStrokerOps::strokePath
 // address: 0x1eea70

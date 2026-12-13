@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickContainer::isContent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickContainer::isContent
 // address: 0x1320a0

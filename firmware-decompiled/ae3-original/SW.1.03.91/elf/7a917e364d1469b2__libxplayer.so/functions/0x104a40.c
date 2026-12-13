@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 close。
 // rea decompile_all
 // name: <EXTERNAL>::close
 // address: 0x104a40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 centerX。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::centerX
 // address: 0x111840

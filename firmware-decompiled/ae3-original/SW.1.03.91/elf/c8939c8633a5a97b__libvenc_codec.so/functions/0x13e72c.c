@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 h265PutBits、h265VlcUE 的调用。
 // rea decompile_all
 // name: stRefPicSet
 // address: 0x13e72c

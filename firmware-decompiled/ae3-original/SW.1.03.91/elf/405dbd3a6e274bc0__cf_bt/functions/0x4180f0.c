@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GOCBT_GetPairedDeviceInfo。
 // rea decompile_all
 // name: <EXTERNAL>::GOCBT_GetPairedDeviceInfo
 // address: 0x4180f0

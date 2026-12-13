@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nl_object_get 的调用。
 // rea decompile_all
 // name: genl_ctrl_search
 // address: 0x102c3c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::metaObject、QQmlType::module 的调用。
 // rea decompile_all
 // name: FUN_002deca0
 // address: 0x2deca0

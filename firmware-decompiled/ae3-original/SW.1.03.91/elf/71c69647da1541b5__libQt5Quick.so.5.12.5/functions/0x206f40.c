@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMouseEvent::flags。
 // rea decompile_all
 // name: <EXTERNAL>::QMouseEvent::flags
 // address: 0x206f40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_type_new、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: c2i_ASN1_INTEGER
 // address: 0x24c3c0

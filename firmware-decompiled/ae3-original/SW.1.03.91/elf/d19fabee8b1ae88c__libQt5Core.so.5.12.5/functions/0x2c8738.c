@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：设置 QuitLockEnabled。
 // rea decompile_all
 // name: QCoreApplication::setQuitLockEnabled
 // address: 0x2c8738

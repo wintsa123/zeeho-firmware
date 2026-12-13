@@ -1,3 +1,4 @@
+// 功能：构造 FourGManagerRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerRpcClientListener::FourGManagerRpcClientListener
 // address: 0x18f290

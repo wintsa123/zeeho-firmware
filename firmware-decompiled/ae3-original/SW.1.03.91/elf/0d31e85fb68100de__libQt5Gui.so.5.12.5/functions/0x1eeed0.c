@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkEndCommandBuffer。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkEndCommandBuffer
 // address: 0x1eeed0

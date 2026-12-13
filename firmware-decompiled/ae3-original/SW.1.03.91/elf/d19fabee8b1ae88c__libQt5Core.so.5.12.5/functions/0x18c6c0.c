@@ -1,3 +1,4 @@
+// 功能：将调用转交给 length。
 // rea decompile_all
 // name: QCborStreamReader::length
 // address: 0x18c6c0

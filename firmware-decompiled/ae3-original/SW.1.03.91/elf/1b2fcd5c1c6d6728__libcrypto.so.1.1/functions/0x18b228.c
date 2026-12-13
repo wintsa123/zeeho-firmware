@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_ex_new 的调用。
 // rea decompile_all
 // name: ASN1_item_new
 // address: 0x18b228

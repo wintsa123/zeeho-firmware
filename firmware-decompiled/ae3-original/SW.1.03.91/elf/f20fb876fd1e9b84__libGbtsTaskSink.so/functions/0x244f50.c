@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_find_pending_le_connection，不传入参数。
 // rea decompile_all
 // name: dm_acl_find_pending_le_connection
 // address: 0x244f50

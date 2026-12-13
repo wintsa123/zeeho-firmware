@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0xb8 处的字段。
 // rea decompile_all
 // name: SSL_CTX_get_default_passwd_cb_userdata
 // address: 0x1334b0

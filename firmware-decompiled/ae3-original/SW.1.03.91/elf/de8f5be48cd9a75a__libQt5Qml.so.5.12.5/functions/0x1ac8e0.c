@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRepeating。
 // rea decompile_all
 // name: QQmlTimer::isRepeating
 // address: 0x1ac8e0

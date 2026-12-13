@@ -1,3 +1,4 @@
+// 功能：QQuickEventPoint：设置 Accepted。
 // rea decompile_all
 // name: QQuickEventPoint::setAccepted
 // address: 0x209720

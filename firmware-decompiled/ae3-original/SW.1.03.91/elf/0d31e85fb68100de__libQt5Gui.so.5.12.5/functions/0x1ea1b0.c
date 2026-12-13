@@ -1,3 +1,4 @@
+// 功能：将调用转交给 painter。
 // rea decompile_all
 // name: QPaintEngine::painter
 // address: 0x1ea1b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 putchar_unlocked。
 // rea decompile_all
 // name: <EXTERNAL>::putchar_unlocked
 // address: 0x408f04

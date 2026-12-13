@@ -1,3 +1,4 @@
+// 功能：UpgradeRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeRpcRequestHandler::handleRequest
 // address: 0x2456f4

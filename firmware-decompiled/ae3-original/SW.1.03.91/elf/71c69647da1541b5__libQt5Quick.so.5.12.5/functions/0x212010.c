@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextureFileData::setDataOffset。
 // rea decompile_all
 // name: <EXTERNAL>::QTextureFileData::setDataOffset
 // address: 0x212010

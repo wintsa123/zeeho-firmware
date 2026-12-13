@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 max_size、size 的调用。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::UpgradeFileInfo,std::allocator<mmi::upgrade::UpgradeFileInfo>>::_M_check_len
 // address: 0x2b7800

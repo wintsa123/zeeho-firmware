@@ -1,3 +1,4 @@
+// 功能：发出 QQuickBasePositioner 的 populateChanged 信号。
 // rea decompile_all
 // name: QQuickBasePositioner::populateChanged
 // address: 0x370b98

@@ -1,3 +1,4 @@
+// 功能：发出 QStyleHints 的 tabFocusBehaviorChanged 信号。
 // rea decompile_all
 // name: QStyleHints::tabFocusBehaviorChanged
 // address: 0x3d5f88

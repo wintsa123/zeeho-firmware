@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaClassInfo::value。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaClassInfo::value
 // address: 0x2154f0

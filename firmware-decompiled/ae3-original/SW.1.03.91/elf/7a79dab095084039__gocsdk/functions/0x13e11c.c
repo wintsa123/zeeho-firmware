@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 addr_to_str、strcpy 的调用。
 // rea decompile_all
 // name: FUN_0013e11c
 // address: 0x13e11c

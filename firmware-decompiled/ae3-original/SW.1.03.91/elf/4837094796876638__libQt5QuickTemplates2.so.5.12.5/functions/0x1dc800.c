@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDelayButton 的 activated 信号。
 // rea decompile_all
 // name: QQuickDelayButton::activated
 // address: 0x1dc800

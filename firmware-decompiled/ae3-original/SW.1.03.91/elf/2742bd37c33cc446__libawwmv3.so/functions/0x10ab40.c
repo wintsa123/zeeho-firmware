@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Vc1ComputeFilePts
 // address: 0x10ab40

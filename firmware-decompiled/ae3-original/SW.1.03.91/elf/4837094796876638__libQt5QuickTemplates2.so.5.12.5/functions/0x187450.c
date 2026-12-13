@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlContext::contextProperty。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlContext::contextProperty
 // address: 0x187450

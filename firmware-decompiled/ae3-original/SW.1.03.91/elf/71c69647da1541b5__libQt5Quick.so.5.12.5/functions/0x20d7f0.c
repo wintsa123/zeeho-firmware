@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hoverEnabledChanged。
 // rea decompile_all
 // name: QQuickMouseArea::hoverEnabledChanged
 // address: 0x20d7f0

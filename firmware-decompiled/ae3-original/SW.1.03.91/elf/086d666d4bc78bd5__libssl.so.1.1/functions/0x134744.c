@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_VERIFY_PARAM_free、CRYPTO_free_ex_data 的调用。
 // rea decompile_all
 // name: SSL_free
 // address: 0x134744

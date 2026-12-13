@@ -1,3 +1,4 @@
+// 功能：将调用转交给 quit，不传入参数。
 // rea decompile_all
 // name: QCoreApplication::quit
 // address: 0x188ba0

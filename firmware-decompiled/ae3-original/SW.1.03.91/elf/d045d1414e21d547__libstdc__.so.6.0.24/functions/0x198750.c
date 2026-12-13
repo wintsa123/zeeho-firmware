@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setf，不传入参数。
 // rea decompile_all
 // name: std::ios_base::setf
 // address: 0x198750

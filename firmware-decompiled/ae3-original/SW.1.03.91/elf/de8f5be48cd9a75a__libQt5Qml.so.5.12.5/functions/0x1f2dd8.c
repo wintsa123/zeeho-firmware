@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Compiler::StringTableGenerator::registerString、QV4::Compiler::JSUnitGenerator::generateUnit 的调用。
 // rea decompile_all
 // name: QmlIR::QmlUnitGenerator::generate
 // address: 0x1f2dd8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrSchedMessagePut，不传入参数。
 // rea decompile_all
 // name: CsrSchedMessagePut
 // address: 0x238b10

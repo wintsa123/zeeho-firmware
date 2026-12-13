@@ -1,3 +1,4 @@
+// 功能：_Rb_tree_const_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: std::_Rb_tree_const_iterator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>::operator->
 // address: 0x28e1b8

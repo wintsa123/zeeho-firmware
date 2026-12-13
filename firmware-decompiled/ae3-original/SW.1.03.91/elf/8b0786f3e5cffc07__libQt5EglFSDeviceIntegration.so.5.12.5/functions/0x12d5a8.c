@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_egl_device_integration 的调用。
 // rea decompile_all
 // name: FUN_0012d5a8
 // address: 0x12d5a8

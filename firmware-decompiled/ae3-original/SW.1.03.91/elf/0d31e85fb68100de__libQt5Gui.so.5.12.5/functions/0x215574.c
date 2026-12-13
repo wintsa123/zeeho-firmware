@@ -1,3 +1,4 @@
+// 功能：读取 QOffscreenSurface 的尺寸。
 // rea decompile_all
 // name: QOffscreenSurface::size
 // address: 0x215574

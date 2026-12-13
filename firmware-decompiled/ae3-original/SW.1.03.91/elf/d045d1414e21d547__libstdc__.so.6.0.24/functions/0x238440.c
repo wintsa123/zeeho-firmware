@@ -1,3 +1,4 @@
+// 功能：析构 stringstream 对象。
 // rea decompile_all
 // name: std::__cxx11::stringstream::~stringstream
 // address: 0x238440

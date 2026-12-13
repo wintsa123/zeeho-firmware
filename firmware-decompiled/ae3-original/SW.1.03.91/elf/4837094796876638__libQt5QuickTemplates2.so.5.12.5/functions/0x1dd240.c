@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialog 的 standardButtonsChanged 信号。
 // rea decompile_all
 // name: QQuickDialog::standardButtonsChanged
 // address: 0x1dd240

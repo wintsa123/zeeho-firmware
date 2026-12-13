@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcInitBringUptoDate、FcConfigGetCurrent 的调用。
 // rea decompile_all
 // name: FcFontList
 // address: 0x117f68

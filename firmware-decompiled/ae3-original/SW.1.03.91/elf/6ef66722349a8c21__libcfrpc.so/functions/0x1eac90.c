@@ -1,3 +1,4 @@
+// 功能：构造 recycling_allocator 对象。
 // rea decompile_all
 // name: asio::detail::recycling_allocator<asio::detail::executor_op<asio::detail::executor_function,std::allocator<void>,asio::detail::scheduler_operation>,asio::detail::thread_info_base::default_tag>::recycling_allocator<void>
 // address: 0x1eac90

@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<mmi::cp::CpWaitItem>
 // address: 0x1e7da0

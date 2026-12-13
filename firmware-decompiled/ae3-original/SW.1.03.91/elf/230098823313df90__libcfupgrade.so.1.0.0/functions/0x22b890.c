@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getEcuResetMsg。
 // rea decompile_all
 // name: UDSDevice::getEcuResetMsg
 // address: 0x22b890

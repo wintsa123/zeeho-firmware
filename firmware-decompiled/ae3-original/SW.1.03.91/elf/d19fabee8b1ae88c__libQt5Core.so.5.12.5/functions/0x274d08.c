@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QUrlQuery::clear。
 // rea decompile_all
 // name: FUN_00274d08
 // address: 0x274d08

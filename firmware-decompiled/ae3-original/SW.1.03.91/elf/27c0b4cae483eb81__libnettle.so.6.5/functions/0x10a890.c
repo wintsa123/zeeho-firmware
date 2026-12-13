@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_arctwo_set_key_ekb。
 // rea decompile_all
 // name: nettle_arctwo64_set_key
 // address: 0x10a890

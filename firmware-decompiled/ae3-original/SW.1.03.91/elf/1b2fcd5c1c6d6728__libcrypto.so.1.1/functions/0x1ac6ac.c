@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_secure_malloc、memcpy 的调用。
 // rea decompile_all
 // name: FUN_001ac6ac
 // address: 0x1ac6ac

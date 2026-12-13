@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::charge::ChargeCPListener>::allocator
 // address: 0x1813e8

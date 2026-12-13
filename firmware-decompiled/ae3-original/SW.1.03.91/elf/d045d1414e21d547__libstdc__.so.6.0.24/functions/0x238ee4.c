@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_update_egptr、wstreambuf::gptr 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstringbuf::underflow
 // address: 0x238ee4

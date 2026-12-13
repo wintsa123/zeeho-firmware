@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar8 与掩码 2 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_0010b080
 // address: 0x10b080

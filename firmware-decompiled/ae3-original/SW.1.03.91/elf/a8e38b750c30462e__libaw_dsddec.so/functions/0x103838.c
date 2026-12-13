@@ -1,3 +1,4 @@
+// 功能：读取 dsd_chunk。
 // rea decompile_all
 // name: read_dsd_chunk
 // address: 0x103838

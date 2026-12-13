@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMatrix4x4::transposed，不传入参数。
 // rea decompile_all
 // name: FUN_0024ac04
 // address: 0x24ac04

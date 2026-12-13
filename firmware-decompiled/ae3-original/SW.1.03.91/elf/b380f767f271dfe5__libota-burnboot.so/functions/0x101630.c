@@ -1,3 +1,4 @@
+// 功能：检查 is_gpt。
 // rea decompile_all
 // name: check_is_gpt
 // address: 0x101630

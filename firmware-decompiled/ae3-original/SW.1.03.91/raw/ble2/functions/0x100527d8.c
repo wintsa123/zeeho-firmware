@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x34 写入 iVar10 偏移 0x54 处的操作。
 // rea decompile_all
 // name: FUN_100527d8
 // address: 0x100527d8

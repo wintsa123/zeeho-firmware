@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_5 < 1。
 // rea decompile_all
 // name: AudioATRCff_emulated_edge_mc
 // address: 0x110dd8

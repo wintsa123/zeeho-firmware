@@ -1,3 +1,4 @@
+// 功能：构造 QPolygon 对象。
 // rea decompile_all
 // name: QPolygon::QPolygon
 // address: 0x35b338

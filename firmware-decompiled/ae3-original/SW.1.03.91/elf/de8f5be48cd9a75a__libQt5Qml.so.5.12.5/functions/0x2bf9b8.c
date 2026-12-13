@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setQueuedForDeletion、markAsDeleted 的调用。
 // rea decompile_all
 // name: QQmlData::markAsDeleted
 // address: 0x2bf9b8

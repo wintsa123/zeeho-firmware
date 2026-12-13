@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollBar 的 orientationChanged 信号。
 // rea decompile_all
 // name: QQuickScrollBar::orientationChanged
 // address: 0x1e27d0

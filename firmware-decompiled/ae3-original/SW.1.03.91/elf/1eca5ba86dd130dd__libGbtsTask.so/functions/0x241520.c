@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_read_scan_enable，不传入参数。
 // rea decompile_all
 // name: dm_hci_read_scan_enable
 // address: 0x241520

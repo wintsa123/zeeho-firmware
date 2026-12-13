@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 accAdaptiveCruiseControlChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::accAdaptiveCruiseControlChanged
 // address: 0x6c9ff0

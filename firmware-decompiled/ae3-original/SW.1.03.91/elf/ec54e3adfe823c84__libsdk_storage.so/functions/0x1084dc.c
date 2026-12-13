@@ -1,3 +1,4 @@
+// 功能：_Node：设置 Next。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::_Node::setNext
 // address: 0x1084dc

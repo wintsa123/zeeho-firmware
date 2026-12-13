@@ -1,3 +1,4 @@
+// 功能：QQuickCheckLabel：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickCheckLabel::qt_metacast
 // address: 0x122ff8

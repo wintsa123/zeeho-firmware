@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ParseAudioCodingMode。
 // rea decompile_all
 // name: ParseAudioCodingMode
 // address: 0x10e800

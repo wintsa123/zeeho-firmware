@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001947f4。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::window
 // address: 0x1926f8

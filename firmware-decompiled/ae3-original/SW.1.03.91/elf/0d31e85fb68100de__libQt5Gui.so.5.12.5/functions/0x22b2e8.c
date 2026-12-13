@@ -1,3 +1,4 @@
+// 功能：QMessageDialogOptions：移除 Button。
 // rea decompile_all
 // name: QMessageDialogOptions::removeButton
 // address: 0x22b2e8

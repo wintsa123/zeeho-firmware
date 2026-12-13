@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::clear。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::clear
 // address: 0x2092b0

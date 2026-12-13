@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGNode::childCount。
 // rea decompile_all
 // name: <EXTERNAL>::QSGNode::childCount
 // address: 0x109140

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 8) == 0 的值。
 // rea decompile_all
 // name: BN_is_zero
 // address: 0x1a5260

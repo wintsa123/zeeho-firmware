@@ -1,3 +1,4 @@
+// 功能：将调用转交给 footerChanged。
 // rea decompile_all
 // name: QQuickApplicationWindow::footerChanged
 // address: 0x1896c0

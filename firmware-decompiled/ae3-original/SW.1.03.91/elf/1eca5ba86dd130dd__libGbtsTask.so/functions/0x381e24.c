@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmSdsUnRegisterExtReqSend、CsrBtCmUnRegisterReqSend 的调用。
 // rea decompile_all
 // name: FUN_00381e24
 // address: 0x381e24

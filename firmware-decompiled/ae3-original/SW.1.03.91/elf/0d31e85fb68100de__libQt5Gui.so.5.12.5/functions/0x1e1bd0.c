@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hotSpot。
 // rea decompile_all
 // name: QDrag::hotSpot
 // address: 0x1e1bd0

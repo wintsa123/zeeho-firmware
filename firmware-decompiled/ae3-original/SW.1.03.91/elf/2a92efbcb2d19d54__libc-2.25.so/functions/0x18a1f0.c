@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wcslen、wcpncpy 的调用。
 // rea decompile_all
 // name: wcsxfrm_l
 // address: 0x18a1f0

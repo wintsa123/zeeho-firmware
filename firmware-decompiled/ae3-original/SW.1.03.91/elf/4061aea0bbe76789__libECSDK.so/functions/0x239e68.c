@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 AirplayInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getAirplayInfo
 // address: 0x239e68

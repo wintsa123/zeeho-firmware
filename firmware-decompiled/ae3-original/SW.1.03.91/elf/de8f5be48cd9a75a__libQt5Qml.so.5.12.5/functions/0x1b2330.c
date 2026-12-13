@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueRef。
 // rea decompile_all
 // name: QQmlOpenMetaObject::valueRef
 // address: 0x1b2330

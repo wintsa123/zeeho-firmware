@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rtnl_route_get_nexthops
 // address: 0x144f78

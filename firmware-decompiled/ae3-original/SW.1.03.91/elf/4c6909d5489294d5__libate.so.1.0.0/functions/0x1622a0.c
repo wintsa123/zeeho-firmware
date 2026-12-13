@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::function<void(bool_const&)>,std::move_iterator<std::function<void(bool_const&)>*>>
 // address: 0x1622a0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 8) 的值。
 // rea decompile_all
 // name: QOpenGLVersionProfile::profile
 // address: 0x2318bc

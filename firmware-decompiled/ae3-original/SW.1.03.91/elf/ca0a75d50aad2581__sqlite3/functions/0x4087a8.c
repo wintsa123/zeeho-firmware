@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_declare_vtab、sqlite3_malloc 的调用。
 // rea decompile_all
 // name: FUN_004087a8
 // address: 0x4087a8

@@ -1,3 +1,4 @@
+// 功能：atomic：将对象转换为布尔值。
 // rea decompile_all
 // name: std::atomic::operator.cast.to.bool
 // address: 0x40335c

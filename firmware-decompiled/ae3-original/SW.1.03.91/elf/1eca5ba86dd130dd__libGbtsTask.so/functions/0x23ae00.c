@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdCmClearEventFilterCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtSdCmClearEventFilterCfm
 // address: 0x23ae00

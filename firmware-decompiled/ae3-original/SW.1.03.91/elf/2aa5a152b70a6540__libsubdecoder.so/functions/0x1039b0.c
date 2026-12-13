@@ -1,3 +1,4 @@
+// 功能：将调用转交给 IdxsubRemoveStrimBlank。
 // rea decompile_all
 // name: IdxsubRemoveStrimBlank
 // address: 0x1039b0

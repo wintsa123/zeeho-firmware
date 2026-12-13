@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_base16_decode_single，不传入参数。
 // rea decompile_all
 // name: nettle_base16_decode_single
 // address: 0x109320

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar15 与掩码 0x7ffffff 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_00bc8bdc
 // address: 0xbc8bdc

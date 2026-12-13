@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_meth_new、EVP_CIPHER_meth_set_iv_length 的调用。
 // rea decompile_all
 // name: FUN_002114ac
 // address: 0x2114ac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 param_3 与掩码 0xfffffefc 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_0011f220
 // address: 0x11f220

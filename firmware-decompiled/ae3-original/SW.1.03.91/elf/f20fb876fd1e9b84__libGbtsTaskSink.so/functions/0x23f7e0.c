@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_SignalCreateEchoRsp，不传入参数。
 // rea decompile_all
 // name: SIG_SignalCreateEchoRsp
 // address: 0x23f7e0

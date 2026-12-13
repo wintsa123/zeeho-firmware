@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sem_init、sem_wait 的调用。
 // rea decompile_all
 // name: eglp_color_buffer_wait_unlock
 // address: 0x306480

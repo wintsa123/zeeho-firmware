@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *pcVar17 分派处理分支。
 // rea decompile_all
 // name: FUN_10013900
 // address: 0x10013900

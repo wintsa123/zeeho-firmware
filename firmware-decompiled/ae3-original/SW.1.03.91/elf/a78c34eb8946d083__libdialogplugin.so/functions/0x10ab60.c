@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColorDialogOptions::windowTitle。
 // rea decompile_all
 // name: <EXTERNAL>::QColorDialogOptions::windowTitle
 // address: 0x10ab60

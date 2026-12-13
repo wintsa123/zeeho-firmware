@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 spacingChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::spacingChanged
 // address: 0x1b76f0

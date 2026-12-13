@@ -1,3 +1,4 @@
+// 功能：构造 iterator 对象。
 // rea decompile_all
 // name: QTextFrame::iterator::iterator
 // address: 0x29e5d0

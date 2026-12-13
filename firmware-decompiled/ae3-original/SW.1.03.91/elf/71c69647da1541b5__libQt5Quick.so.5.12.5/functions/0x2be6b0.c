@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0024cc90。
 // rea decompile_all
 // name: QV4::Value::as<QV4::QObjectWrapper>
 // address: 0x2be6b0

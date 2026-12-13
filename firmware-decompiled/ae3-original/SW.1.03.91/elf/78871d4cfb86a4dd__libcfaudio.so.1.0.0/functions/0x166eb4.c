@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<1ul,mmi::audio::AudioManagerService::AlsaVolumeClean,true>::_Head_base<mmi::audio::AudioManagerService::AlsaVolumeClean>
 // address: 0x166eb4

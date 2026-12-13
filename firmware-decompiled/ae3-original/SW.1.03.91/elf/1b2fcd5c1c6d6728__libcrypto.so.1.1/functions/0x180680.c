@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_gmtime、OPENSSL_gmtime_adj 的调用。
 // rea decompile_all
 // name: ASN1_UTCTIME_adj
 // address: 0x180680

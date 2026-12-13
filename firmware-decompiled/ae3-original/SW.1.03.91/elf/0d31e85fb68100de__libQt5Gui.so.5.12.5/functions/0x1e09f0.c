@@ -1,3 +1,4 @@
+// 功能：构造 ExposeEvent 对象。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::ExposeEvent::ExposeEvent
 // address: 0x1e09f0

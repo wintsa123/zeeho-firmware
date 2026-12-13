@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RefBase::decStrong 的调用。
 // rea decompile_all
 // name: android::sp<android::Thread>::clear
 // address: 0x112c2c

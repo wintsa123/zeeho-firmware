@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::BaseService::replyClientExt。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::BaseService::replyClientExt
 // address: 0x40d6c0

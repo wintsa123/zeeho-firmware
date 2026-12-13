@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtLeBrowserAppUuid16ToUuid128、CsrCmnListSearch 的调用。
 // rea decompile_all
 // name: CsrBtLeBrowserAppStartWriteValue
 // address: 0x54d89c

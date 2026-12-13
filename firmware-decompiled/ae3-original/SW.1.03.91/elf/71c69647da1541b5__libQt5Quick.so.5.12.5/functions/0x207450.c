@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::detach。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::detach
 // address: 0x207450

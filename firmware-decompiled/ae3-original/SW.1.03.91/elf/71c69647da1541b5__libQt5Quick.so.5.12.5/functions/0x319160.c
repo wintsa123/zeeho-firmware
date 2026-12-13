@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTextEdit::updateWholeDocument。
 // rea decompile_all
 // name: FUN_00319160
 // address: 0x319160

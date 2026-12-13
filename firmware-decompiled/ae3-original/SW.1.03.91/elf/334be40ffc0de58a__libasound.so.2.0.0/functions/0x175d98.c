@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_format_linear、__assert_fail 的调用。
 // rea decompile_all
 // name: FUN_00175d98
 // address: 0x175d98

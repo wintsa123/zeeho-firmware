@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_reset_probe、blkid_probe_reset_buffers 的调用。
 // rea decompile_all
 // name: blkid_probe_set_device
 // address: 0x110e2c

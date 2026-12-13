@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_session_get_id 的调用。
 // rea decompile_all
 // name: gnutls::session::get_id
 // address: 0x109a84

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0022e1a8。
 // rea decompile_all
 // name: QCommandLineParser::helpText
 // address: 0x22ea38

@@ -1,3 +1,4 @@
+// 功能：QOpenGLPixelTransferOptions：执行赋值操作。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::operator=
 // address: 0x3bea58

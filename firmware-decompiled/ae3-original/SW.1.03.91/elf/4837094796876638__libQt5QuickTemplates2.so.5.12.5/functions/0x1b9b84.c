@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::verticalPadding。
 // rea decompile_all
 // name: QQuickPopup::verticalPadding
 // address: 0x1b9b84

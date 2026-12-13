@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param_2 分派处理分支。
 // rea decompile_all
 // name: QDashStroker::patternForStyle
 // address: 0x3668f8

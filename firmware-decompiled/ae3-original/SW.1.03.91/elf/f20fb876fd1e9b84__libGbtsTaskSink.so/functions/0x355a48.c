@@ -1,3 +1,4 @@
+// 功能：处理 ScAuthoriseInd。
 // rea decompile_all
 // name: handleScAuthoriseInd
 // address: 0x355a48

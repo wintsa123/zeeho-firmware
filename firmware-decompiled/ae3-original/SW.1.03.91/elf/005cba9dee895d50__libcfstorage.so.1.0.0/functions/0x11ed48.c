@@ -1,3 +1,4 @@
+// 功能：MmiStorage：读取 Bool。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::getBool
 // address: 0x11ed48

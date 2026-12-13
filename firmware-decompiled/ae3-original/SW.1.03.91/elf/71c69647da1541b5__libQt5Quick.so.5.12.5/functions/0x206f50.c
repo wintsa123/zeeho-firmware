@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::startTimer。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::startTimer
 // address: 0x206f50

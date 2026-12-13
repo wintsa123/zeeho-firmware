@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、CsrMblkDataCreate 的调用。
 // rea decompile_all
 // name: CsrBtBnepMblkCreateDup
 // address: 0x410f24

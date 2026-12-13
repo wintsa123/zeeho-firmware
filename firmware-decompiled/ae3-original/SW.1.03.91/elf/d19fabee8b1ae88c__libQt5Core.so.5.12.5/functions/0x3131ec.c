@@ -1,3 +1,4 @@
+// 功能：构造 QJsonObject 对象。
 // rea decompile_all
 // name: QJsonObject::QJsonObject
 // address: 0x3131ec

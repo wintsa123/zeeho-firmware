@@ -1,3 +1,4 @@
+// 功能：写入 u_short_int。
 // rea decompile_all
 // name: write_u_short_int
 // address: 0x103d60

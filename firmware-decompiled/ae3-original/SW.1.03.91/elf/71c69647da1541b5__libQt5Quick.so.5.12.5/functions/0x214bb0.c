@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMapDataBase::createNode。
 // rea decompile_all
 // name: <EXTERNAL>::QMapDataBase::createNode
 // address: 0x214bb0

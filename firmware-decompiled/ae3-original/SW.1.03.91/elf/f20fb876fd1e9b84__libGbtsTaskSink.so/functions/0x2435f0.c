@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_HCI_Write_Default_Erroneous_Data_Reporting，不传入参数。
 // rea decompile_all
 // name: Send_HCI_Write_Default_Erroneous_Data_Reporting
 // address: 0x2435f0

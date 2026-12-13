@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::condition_variable::notify_one、notifySendNext 的调用。
 // rea decompile_all
 // name: CarbitECSDK::DataService::resume
 // address: 0x209bb0

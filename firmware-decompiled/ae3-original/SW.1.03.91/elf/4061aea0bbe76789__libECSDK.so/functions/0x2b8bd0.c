@@ -1,3 +1,4 @@
+// 功能：销毁 SelectListener。
 // rea decompile_all
 // name: destroySelectListener
 // address: 0x2b8bd0

@@ -1,3 +1,4 @@
+// 功能：析构 StreamWriter 对象。
 // rea decompile_all
 // name: Json::StreamWriter::~StreamWriter
 // address: 0x1929e8

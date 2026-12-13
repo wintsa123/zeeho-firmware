@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_Get_MCS_LUT_Offset_Index 的调用。
 // rea decompile_all
 // name: atbm_Get_MCS_LUT_Addr_ByTxUICtrlIndex
 // address: 0x16fef0

@@ -1,3 +1,4 @@
+// 功能：构造 failed_contact_counter 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_failed_contact_counter
 // address: 0x4f690c

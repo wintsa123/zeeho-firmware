@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inflateInit、inflate 的调用。
 // rea decompile_all
 // name: decode_zlib_data
 // address: 0x194804

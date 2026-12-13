@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectAll。
 // rea decompile_all
 // name: QQuickTextEdit::selectAll
 // address: 0x215bc0

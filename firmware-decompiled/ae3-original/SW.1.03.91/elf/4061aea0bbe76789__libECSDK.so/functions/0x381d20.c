@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Rep::_S_create、wmemset 的调用。
 // rea decompile_all
 // name: std::wstring::_S_construct
 // address: 0x381d20

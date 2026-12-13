@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__do_alloc_on_move<std::allocator<FirmInfo>>
 // address: 0x231c60

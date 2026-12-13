@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 colorProfileForA32Text 的调用。
 // rea decompile_all
 // name: QGuiApplicationPrivate::colorProfileForA8Text
 // address: 0x206ba8

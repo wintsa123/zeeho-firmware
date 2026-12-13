@@ -1,3 +1,4 @@
+// 功能：构造 ECSDK 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECSDK::ECSDK
 // address: 0x1ef0c0

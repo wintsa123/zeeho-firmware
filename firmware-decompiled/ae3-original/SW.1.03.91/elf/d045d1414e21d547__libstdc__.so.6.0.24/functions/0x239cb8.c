@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wstreambuf::setp、wstreambuf::pbump 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstringbuf::_M_pbump
 // address: 0x239cb8

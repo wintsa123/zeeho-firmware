@@ -1,3 +1,4 @@
+// 功能：QFont：比较两个值的先后次序。
 // rea decompile_all
 // name: QFont::operator<
 // address: 0x26b3f0

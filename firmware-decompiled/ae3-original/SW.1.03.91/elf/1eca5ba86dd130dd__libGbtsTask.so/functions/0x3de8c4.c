@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementAddFirst 的调用。
 // rea decompile_all
 // name: FUN_003de8c4
 // address: 0x3de8c4

@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：判断是否为 DynamicMetaObject。
 // rea decompile_all
 // name: QQmlPropertyCache::isDynamicMetaObject
 // address: 0x2f7df0

@@ -1,3 +1,4 @@
+// 功能：EventManager：通知 MirrorChanged。
 // rea decompile_all
 // name: CarbitECSDK::EventManager::notifyMirrorChanged
 // address: 0x1e4660

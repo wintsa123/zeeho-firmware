@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 z_inflate。
 // rea decompile_all
 // name: <EXTERNAL>::z_inflate
 // address: 0x11d4a0

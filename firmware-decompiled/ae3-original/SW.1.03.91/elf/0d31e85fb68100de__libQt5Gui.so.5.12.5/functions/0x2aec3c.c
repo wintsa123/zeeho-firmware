@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextDocumentPrivate::nextCursorPosition。
 // rea decompile_all
 // name: FUN_002aec3c
 // address: 0x2aec3c

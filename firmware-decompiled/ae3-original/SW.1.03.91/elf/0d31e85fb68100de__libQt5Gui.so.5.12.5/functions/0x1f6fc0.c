@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterfacePrivate：清除 PointIdMap。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::clearPointIdMap
 // address: 0x1f6fc0

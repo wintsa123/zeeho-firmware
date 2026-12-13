@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：发送 InputText。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::sendInputText
 // address: 0x151cc0

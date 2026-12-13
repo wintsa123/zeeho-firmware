@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setvbuf。
 // rea decompile_all
 // name: setlinebuf
 // address: 0x168888

@@ -1,3 +1,4 @@
+// 功能：HttpClientUtil：读取 Uint32FromJson。
 // rea decompile_all
 // name: mmi::utils::HttpClientUtil::getUint32FromJson
 // address: 0x12bff8

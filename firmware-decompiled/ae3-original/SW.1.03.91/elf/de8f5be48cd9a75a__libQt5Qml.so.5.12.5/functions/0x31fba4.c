@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::QUrl、QListData::realloc 的调用。
 // rea decompile_all
 // name: QQmlDirParser::errors
 // address: 0x31fba4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010e1a8。
 // rea decompile_all
 // name: FcCharSetIntersect
 // address: 0x10e4ec

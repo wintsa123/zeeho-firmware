@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattAppDbFindCharacByValueHandle，不传入参数。
 // rea decompile_all
 // name: CsrBtGattAppDbFindCharacByValueHandle
 // address: 0x23ec50

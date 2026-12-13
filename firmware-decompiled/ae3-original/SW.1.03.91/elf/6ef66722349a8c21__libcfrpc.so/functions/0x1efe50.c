@@ -1,3 +1,4 @@
+// 功能：析构 func_base 对象。
 // rea decompile_all
 // name: asio::detail::posix_thread::func_base::~func_base
 // address: 0x1efe50

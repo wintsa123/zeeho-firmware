@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 SmoothPainting。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setSmoothPainting
 // address: 0x28c048

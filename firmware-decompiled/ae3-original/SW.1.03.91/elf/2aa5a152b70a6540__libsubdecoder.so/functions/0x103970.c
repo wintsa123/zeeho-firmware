@@ -1,3 +1,4 @@
+// 功能：将调用转交给 subInitGetBits。
 // rea decompile_all
 // name: subInitGetBits
 // address: 0x103970

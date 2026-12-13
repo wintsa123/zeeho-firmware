@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglSwapInterval。
 // rea decompile_all
 // name: <EXTERNAL>::eglSwapInterval
 // address: 0x117300

@@ -1,3 +1,4 @@
+// 功能：发送 hci_sniff_mode。
 // rea decompile_all
 // name: send_hci_sniff_mode
 // address: 0x237620

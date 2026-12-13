@@ -1,3 +1,4 @@
+// 功能：P2CService：检查 AudioStop。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::checkAudioStop
 // address: 0x21f850

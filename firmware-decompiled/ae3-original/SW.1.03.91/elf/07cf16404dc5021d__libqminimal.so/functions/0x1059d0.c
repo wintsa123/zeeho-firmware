@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::serialNumber。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::serialNumber
 // address: 0x1059d0

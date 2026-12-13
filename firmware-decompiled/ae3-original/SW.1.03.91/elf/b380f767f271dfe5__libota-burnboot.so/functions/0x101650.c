@@ -1,3 +1,4 @@
+// 功能：检查 soc_is_secure。
 // rea decompile_all
 // name: check_soc_is_secure
 // address: 0x101650

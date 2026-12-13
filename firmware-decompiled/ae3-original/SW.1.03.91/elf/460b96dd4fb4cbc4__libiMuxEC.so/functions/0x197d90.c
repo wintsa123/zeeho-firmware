@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_replace_hash，不传入参数。
 // rea decompile_all
 // name: ssl_replace_hash
 // address: 0x197d90

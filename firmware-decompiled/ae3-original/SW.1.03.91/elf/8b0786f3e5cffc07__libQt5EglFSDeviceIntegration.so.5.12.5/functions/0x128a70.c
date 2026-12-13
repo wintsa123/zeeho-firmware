@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIcon::QIcon。
 // rea decompile_all
 // name: <EXTERNAL>::QIcon::QIcon
 // address: 0x128a70

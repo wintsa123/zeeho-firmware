@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见停止 Qt 定时器、启动 Qt 定时器的操作。
 // rea decompile_all
 // name: FUN_006b09c4
 // address: 0x6b09c4

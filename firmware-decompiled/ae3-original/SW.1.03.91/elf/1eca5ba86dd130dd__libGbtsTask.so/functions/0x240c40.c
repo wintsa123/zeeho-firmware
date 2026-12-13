@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmCheckSsrReqSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmCheckSsrReqSend
 // address: 0x240c40

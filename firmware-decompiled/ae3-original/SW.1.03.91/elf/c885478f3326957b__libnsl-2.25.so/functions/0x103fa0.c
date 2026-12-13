@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 host2netname。
 // rea decompile_all
 // name: <EXTERNAL>::host2netname
 // address: 0x103fa0

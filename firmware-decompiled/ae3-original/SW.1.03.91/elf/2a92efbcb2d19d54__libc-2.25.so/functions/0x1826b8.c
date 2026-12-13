@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001822a0 并返回其结果。
 // rea decompile_all
 // name: wcstoull_l
 // address: 0x1826b8

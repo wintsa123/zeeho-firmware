@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：处理 NextFrameSW 事件。
 // rea decompile_all
 // name: android::CallbackNotifier::onNextFrameSW
 // address: 0x11ede0

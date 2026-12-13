@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTumbler 的 currentItemChanged 信号。
 // rea decompile_all
 // name: QQuickTumbler::currentItemChanged
 // address: 0x1d79c8

@@ -1,3 +1,4 @@
+// 功能：wstring：预留存储容量。
 // rea decompile_all
 // name: std::__cxx11::wstring::reserve
 // address: 0x19a800

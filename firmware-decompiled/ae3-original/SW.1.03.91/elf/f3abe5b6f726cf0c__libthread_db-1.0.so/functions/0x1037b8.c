@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write 的调用。
 // rea decompile_all
 // name: td_thr_event_enable
 // address: 0x1037b8

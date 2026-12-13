@@ -1,3 +1,4 @@
+// 功能：QFSFileEngine：设置 Permissions。
 // rea decompile_all
 // name: QFSFileEngine::setPermissions
 // address: 0x292304

@@ -1,3 +1,4 @@
+// 功能：构造 __normal_iterator 对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::weak_ptr<mmi::weather::IWeatherListener>const*,std::vector<std::weak_ptr<mmi::weather::IWeatherListener>,std::allocator<std::weak_ptr<mmi::weather::IWeatherListener>>>>::__normal_iterator<std::weak_ptr<mmi::weather::IWeatherListener>*>
 // address: 0x189a14

@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：启动 SmartPicture。
 // rea decompile_all
 // name: android::V4L2CameraDevice::startSmartPicture
 // address: 0x11dd90

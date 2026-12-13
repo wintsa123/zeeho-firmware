@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined1 *)(DAT_0007dd4c + 0xdc) 分派处理分支。
 // rea decompile_all
 // name: FUN_0007dc90
 // address: 0x7dc90

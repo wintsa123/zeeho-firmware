@@ -1,3 +1,4 @@
+// 功能：QQuickTumbler：设置 VisibleItemCount。
 // rea decompile_all
 // name: QQuickTumbler::setVisibleItemCount
 // address: 0x1853f0

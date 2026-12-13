@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vsnprintf 的调用。
 // rea decompile_all
 // name: FUN_00414d00
 // address: 0x414d00

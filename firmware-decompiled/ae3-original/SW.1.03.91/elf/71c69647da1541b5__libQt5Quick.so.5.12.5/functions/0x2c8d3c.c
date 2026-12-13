@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：发送 FilteredPointerEventImpl。
 // rea decompile_all
 // name: QQuickWindowPrivate::sendFilteredPointerEventImpl
 // address: 0x2c8d3c

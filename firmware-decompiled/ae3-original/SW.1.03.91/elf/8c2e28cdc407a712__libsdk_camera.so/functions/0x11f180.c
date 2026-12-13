@@ -1,3 +1,4 @@
+// 功能：调用 supportSceneMode 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::supportSceneMode
 // address: 0x11f180

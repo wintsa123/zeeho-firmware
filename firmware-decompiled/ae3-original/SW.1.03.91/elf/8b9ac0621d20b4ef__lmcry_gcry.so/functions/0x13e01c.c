@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cstrConstruct、cstrConvSzStrAndDestruct 的调用。
 // rea decompile_all
 // name: FUN_0013e01c
 // address: 0x13e01c

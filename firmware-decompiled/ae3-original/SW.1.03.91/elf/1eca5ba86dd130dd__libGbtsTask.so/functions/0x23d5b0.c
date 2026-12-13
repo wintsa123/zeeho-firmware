@@ -1,3 +1,4 @@
+// 功能：处理 A2dpOpenCfm。
 // rea decompile_all
 // name: handleA2dpOpenCfm
 // address: 0x23d5b0

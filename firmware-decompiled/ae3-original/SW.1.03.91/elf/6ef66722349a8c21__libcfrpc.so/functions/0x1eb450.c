@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocate。
 // rea decompile_all
 // name: asio::detail::recycling_allocator<asio::detail::executor_op<asio::detail::executor_function_view,std::allocator<void>,asio::detail::scheduler_operation>,asio::detail::thread_info_base::default_tag>::allocate
 // address: 0x1eb450

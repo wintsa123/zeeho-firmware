@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmDmWriteLpSettingsReqMsgSend 发送请求消息。
 // rea decompile_all
 // name: CsrBtCmL2CaConnectCfmErrorHandler
 // address: 0x3fcf2c

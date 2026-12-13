@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 glBlendFunc、glDisable 的调用。
 // rea decompile_all
 // name: FUN_0041c754
 // address: 0x41c754

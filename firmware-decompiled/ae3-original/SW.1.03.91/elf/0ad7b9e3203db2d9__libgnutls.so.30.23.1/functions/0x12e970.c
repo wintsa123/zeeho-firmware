@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_dtls_get_mtu，不传入参数。
 // rea decompile_all
 // name: gnutls_dtls_get_mtu
 // address: 0x12e970

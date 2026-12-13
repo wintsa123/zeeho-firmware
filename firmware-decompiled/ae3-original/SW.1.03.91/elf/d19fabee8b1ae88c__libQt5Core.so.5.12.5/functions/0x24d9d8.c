@@ -1,3 +1,4 @@
+// 功能：析构 QAbstractFileEngine 对象。
 // rea decompile_all
 // name: QAbstractFileEngine::~QAbstractFileEngine
 // address: 0x24d9d8

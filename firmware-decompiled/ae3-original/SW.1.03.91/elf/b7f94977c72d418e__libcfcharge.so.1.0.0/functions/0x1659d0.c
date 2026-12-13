@@ -1,3 +1,4 @@
+// 功能：ChargeManagerService：发送 LastChargeInfoData。
 // rea decompile_all
 // name: mmi::charge::ChargeManagerService::sendLastChargeInfoData
 // address: 0x1659d0

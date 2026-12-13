@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::reserve、std::string::append 的调用。
 // rea decompile_all
 // name: FUN_00e7052c
 // address: 0xe7052c

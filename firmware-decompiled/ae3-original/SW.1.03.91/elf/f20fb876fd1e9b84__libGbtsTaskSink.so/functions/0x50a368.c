@@ -1,3 +1,4 @@
+// 功能：判断是否为 validate_number。
 // rea decompile_all
 // name: is_validate_number
 // address: 0x50a368

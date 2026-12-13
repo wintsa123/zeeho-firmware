@@ -1,3 +1,4 @@
+// 功能：QSGGeometry：更新 RectGeometry。
 // rea decompile_all
 // name: QSGGeometry::updateRectGeometry
 // address: 0x25ed64

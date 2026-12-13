@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_init_de_quantizer。
 // rea decompile_all
 // name: vp8_init_de_quantizer
 // address: 0x102670

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillRect。
 // rea decompile_all
 // name: QPainter::eraseRect
 // address: 0x33c320

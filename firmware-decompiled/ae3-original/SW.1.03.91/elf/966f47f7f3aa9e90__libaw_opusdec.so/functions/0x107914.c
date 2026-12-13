@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_enc_bits、ec_dec_bits 的调用。
 // rea decompile_all
 // name: FUN_00107914
 // address: 0x107914

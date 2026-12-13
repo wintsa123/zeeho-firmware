@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 lVar1 + 0x30 处的函数指针间接调用。
 // rea decompile_all
 // name: QVariant::toBool
 // address: 0x2f20e0

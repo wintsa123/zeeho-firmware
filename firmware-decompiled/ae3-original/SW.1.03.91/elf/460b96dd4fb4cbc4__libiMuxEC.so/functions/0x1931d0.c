@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_SIG_free。
 // rea decompile_all
 // name: X509_SIG_free
 // address: 0x1931d0

@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformFileDialogHelper 的 directoryEntered 信号。
 // rea decompile_all
 // name: QPlatformFileDialogHelper::directoryEntered
 // address: 0x3d7120

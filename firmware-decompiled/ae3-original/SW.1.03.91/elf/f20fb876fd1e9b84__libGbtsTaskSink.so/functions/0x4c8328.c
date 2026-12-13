@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004c8110。
 // rea decompile_all
 // name: dm_sm_get_device_link_key
 // address: 0x4c8328

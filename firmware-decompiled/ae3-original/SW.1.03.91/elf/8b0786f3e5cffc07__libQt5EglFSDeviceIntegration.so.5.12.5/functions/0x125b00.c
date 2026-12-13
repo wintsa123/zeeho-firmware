@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformThemePrivate::QPlatformThemePrivate。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformThemePrivate::QPlatformThemePrivate
 // address: 0x125b00

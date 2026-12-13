@@ -1,3 +1,4 @@
+// 功能：将调用转交给 placeholderTextChanged。
 // rea decompile_all
 // name: QQuickTextArea::placeholderTextChanged
 // address: 0x188b70

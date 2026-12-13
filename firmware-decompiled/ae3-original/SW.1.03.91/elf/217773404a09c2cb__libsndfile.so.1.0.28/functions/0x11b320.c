@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __snprintf_chk、calloc 的调用。
 // rea decompile_all
 // name: FUN_0011b320
 // address: 0x11b320

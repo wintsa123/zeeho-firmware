@@ -1,3 +1,4 @@
+// 功能：析构 QEglFSScreen 对象。
 // rea decompile_all
 // name: QEglFSScreen::~QEglFSScreen
 // address: 0x12b600

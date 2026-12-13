@@ -1,3 +1,4 @@
+// 功能：将调用转交给 length。
 // rea decompile_all
 // name: QPainterPath::length
 // address: 0x1efa40

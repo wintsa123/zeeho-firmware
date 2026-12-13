@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_OpenSSL。
 // rea decompile_all
 // name: <EXTERNAL>::UI_OpenSSL
 // address: 0x10a0b0

@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<S19Segment*,std::vector<S19Segment,std::allocator<S19Segment>>>::base
 // address: 0x2a6414

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 agent。
 // rea decompile_all
 // name: QQmlListModel::agent
 // address: 0x1b1680

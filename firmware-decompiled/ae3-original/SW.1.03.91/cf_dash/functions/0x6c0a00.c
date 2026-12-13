@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicData 的 validChanged 信号。
 // rea decompile_all
 // name: BTMusicData::validChanged
 // address: 0x6c0a00

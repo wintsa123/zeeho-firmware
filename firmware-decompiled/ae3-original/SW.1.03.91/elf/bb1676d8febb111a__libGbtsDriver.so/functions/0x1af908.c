@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAbcspCrcUpdate 的调用。
 // rea decompile_all
 // name: CsrAbcspTxSlipSendBuf
 // address: 0x1af908

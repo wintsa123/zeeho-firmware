@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: zip_libzip_version
 // address: 0x109a24

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 timer_cancel 的调用。
 // rea decompile_all
 // name: sm_af_check_acl_detach
 // address: 0x4d53c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见创建线程、等待线程结束的操作。
 // rea decompile_all
 // name: FUN_003d6420
 // address: 0x3d6420

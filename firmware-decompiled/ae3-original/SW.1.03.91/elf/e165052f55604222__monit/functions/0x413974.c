@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 yy_create_buffer 的调用。
 // rea decompile_all
 // name: yyrestart
 // address: 0x413974

@@ -1,3 +1,4 @@
+// 功能：QQmlFile：判断是否为 Synchronous。
 // rea decompile_all
 // name: QQmlFile::isSynchronous
 // address: 0x3107c0

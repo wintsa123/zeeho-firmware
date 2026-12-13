@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureData_helper。
 // rea decompile_all
 // name: QPainterPath::ensureData_helper
 // address: 0x1ee8b0

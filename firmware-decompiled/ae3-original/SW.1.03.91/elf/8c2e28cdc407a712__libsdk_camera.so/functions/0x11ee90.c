@@ -1,3 +1,4 @@
+// 功能：将调用转交给 yuv420sp_blending。
 // rea decompile_all
 // name: yuv420sp_blending
 // address: 0x11ee90

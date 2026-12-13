@@ -1,3 +1,4 @@
+// 功能：检查 ftp。
 // rea decompile_all
 // name: check_ftp
 // address: 0x43a408

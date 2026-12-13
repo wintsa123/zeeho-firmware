@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgRingStop、CsrBtHfgSendHfgRejectInd 的调用。
 // rea decompile_all
 // name: CsrBtHfgAtChupExec
 // address: 0x3b9084

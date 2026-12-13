@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、get_file_szie 的调用。
 // rea decompile_all
 // name: get_file_handle
 // address: 0x358e90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::four_g::FourGCPListener,std::allocator<mmi::four_g::FourGCPListener>,mmi::four_g::FourGManagerService*>
 // address: 0x18d970

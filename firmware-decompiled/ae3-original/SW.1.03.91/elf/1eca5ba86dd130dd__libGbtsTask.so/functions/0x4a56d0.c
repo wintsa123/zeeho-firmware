@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtScSspKeypressNotificationReq 消息。
 // rea decompile_all
 // name: CsrBtScSspKeypressNotificationReqDes
 // address: 0x4a56d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale::pmText、QV4::ExecutionEngine::newString 的调用。
 // rea decompile_all
 // name: FUN_003233f8
 // address: 0x3233f8

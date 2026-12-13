@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enabled。
 // rea decompile_all
 // name: QQuickTransition::enabled
 // address: 0x208f00

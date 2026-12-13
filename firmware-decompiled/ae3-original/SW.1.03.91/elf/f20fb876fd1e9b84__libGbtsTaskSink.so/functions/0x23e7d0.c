@@ -1,3 +1,4 @@
+// 功能：读取 uints。
 // rea decompile_all
 // name: read_uints
 // address: 0x23e7d0

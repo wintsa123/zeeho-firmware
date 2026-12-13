@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_read_early_data。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_read_early_data
 // address: 0x41b120

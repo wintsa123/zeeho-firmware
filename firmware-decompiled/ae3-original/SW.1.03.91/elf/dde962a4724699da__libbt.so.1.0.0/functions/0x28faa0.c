@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFPromise<std::__cxx11::string>,std::allocator<mmi::utils::CFPromise<std::__cxx11::string>>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::utils::CFPromise<std::__cxx11::string>>
 // address: 0x28faa0

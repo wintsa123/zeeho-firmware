@@ -1,3 +1,4 @@
+// 功能：AudioCapThread：启动 Capture。
 // rea decompile_all
 // name: AudioCapThread::startCapture
 // address: 0x10a100

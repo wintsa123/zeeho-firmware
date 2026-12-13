@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：设置 TopPadding。
 // rea decompile_all
 // name: QQuickIconLabel::setTopPadding
 // address: 0x11d80c

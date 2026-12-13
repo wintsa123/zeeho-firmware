@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、xdrmem_create 的调用。
 // rea decompile_all
 // name: clntraw_create
 // address: 0x1eaba8

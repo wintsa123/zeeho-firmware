@@ -1,3 +1,4 @@
+// 功能：将调用转交给 echoMode。
 // rea decompile_all
 // name: QQuickTextInput::echoMode
 // address: 0x214060

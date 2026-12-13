@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Done_Size 的调用。
 // rea decompile_all
 // name: FUN_00154da0
 // address: 0x154da0

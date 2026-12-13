@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、__ctype_toupper_loc 的调用。
 // rea decompile_all
 // name: _rl_vi_domove_motion_cleanup
 // address: 0x11a5d4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioEncodeCompDestory。
 // rea decompile_all
 // name: AudioEncodeCompDestory
 // address: 0x102400

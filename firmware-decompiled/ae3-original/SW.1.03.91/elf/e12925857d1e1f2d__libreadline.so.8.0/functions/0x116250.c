@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_keyseq_cxt_alloc，不传入参数。
 // rea decompile_all
 // name: _rl_keyseq_cxt_alloc
 // address: 0x116250

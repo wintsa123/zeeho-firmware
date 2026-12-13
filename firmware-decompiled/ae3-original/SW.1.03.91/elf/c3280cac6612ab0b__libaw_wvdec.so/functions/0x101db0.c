@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_5 写入 param_1 偏移 4 处的操作。
 // rea decompile_all
 // name: bs_open_read
 // address: 0x101db0

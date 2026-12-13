@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVget_bits1，不传入参数。
 // rea decompile_all
 // name: AudioWAVget_bits1
 // address: 0x102940

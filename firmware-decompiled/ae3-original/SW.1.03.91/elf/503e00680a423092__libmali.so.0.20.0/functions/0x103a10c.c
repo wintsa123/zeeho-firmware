@@ -1,3 +1,4 @@
+// 功能：析构 __timepunct_cache 对象。
 // rea decompile_all
 // name: std::__timepunct_cache<char>::~__timepunct_cache
 // address: 0x103a10c

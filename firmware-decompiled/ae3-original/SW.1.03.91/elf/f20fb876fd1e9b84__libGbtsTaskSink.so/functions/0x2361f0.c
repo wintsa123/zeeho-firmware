@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hcievt_cmd_complete_deserialise，不传入参数。
 // rea decompile_all
 // name: hcievt_cmd_complete_deserialise
 // address: 0x2361f0

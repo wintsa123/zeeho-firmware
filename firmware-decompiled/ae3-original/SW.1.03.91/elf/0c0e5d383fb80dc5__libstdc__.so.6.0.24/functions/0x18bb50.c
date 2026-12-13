@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 aligned_alloc。
 // rea decompile_all
 // name: <EXTERNAL>::aligned_alloc
 // address: 0x18bb50

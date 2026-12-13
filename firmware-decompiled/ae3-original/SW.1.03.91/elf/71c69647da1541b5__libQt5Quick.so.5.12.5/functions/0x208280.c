@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibleChildren，不传入参数。
 // rea decompile_all
 // name: QQuickItemPrivate::visibleChildren
 // address: 0x208280

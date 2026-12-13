@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topPaddingChanged。
 // rea decompile_all
 // name: QQuickBasePositioner::topPaddingChanged
 // address: 0x20ec00

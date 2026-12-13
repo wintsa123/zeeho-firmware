@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_NAME_oneline、X509V3_add_value_uchar 的调用。
 // rea decompile_all
 // name: i2v_GENERAL_NAME
 // address: 0x285650

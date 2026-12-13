@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 availableWidthChanged 信号。
 // rea decompile_all
 // name: QQuickControl::availableWidthChanged
 // address: 0x1dba6c

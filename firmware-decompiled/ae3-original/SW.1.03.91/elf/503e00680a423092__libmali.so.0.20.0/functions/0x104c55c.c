@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param_1[0x40] 分派处理分支。
 // rea decompile_all
 // name: __gnu_cxx::rope<char,std::allocator<char>>::_S_fetch
 // address: 0x104c55c

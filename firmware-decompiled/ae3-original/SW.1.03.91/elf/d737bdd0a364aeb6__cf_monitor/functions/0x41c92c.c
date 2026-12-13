@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 cf_monitor 日志“Failed to initialize reporter service”。
 // rea decompile_all
 // name: FUN_0041c92c
 // address: 0x41c92c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbmuxd_subscribe，不传入参数。
 // rea decompile_all
 // name: usbmuxd_subscribe
 // address: 0x195280

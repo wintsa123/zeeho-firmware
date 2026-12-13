@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_2。
 // rea decompile_all
 // name: __gnu_cxx::__ops::__val_comp_iter
 // address: 0x17a140

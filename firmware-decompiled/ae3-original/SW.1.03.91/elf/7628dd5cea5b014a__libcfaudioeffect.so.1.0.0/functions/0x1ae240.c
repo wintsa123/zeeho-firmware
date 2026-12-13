@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_val。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_Temporary_value::_M_val
 // address: 0x1ae240

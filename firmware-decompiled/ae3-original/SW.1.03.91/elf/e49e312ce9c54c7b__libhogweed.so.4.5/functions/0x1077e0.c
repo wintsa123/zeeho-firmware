@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_dsa_hash，不传入参数。
 // rea decompile_all
 // name: _nettle_dsa_hash
 // address: 0x1077e0

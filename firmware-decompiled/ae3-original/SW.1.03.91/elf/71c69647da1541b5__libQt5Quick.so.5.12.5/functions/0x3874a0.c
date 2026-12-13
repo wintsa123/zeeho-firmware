@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTime::elapsed、QRandomGenerator64::global 的调用。
 // rea decompile_all
 // name: QQuickStochasticEngine::restart
 // address: 0x3874a0

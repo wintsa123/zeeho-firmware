@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::weak_ptr<mmi::power::IPowerObserver>*,std::weak_ptr<mmi::power::IPowerObserver>*,std::allocator<std::weak_ptr<mmi::power::IPowerObserver>>>
 // address: 0x150c20

@@ -1,3 +1,4 @@
+// 功能：写入 VlcByteAlign。
 // rea decompile_all
 // name: writeVlcByteAlign
 // address: 0x137f78

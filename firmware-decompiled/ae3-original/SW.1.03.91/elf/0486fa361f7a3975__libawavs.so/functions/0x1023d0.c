@@ -1,3 +1,4 @@
+// 功能：调用 RePalloc_add_0x80_sbmInfo 并返回其结果。
 // rea decompile_all
 // name: RePalloc_add_0x80_sbmInfo
 // address: 0x1023d0

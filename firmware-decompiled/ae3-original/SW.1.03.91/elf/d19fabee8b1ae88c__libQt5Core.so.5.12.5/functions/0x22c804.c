@@ -1,3 +1,4 @@
+// 功能：析构 QCommandLineParser 对象。
 // rea decompile_all
 // name: QCommandLineParser::~QCommandLineParser
 // address: 0x22c804

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFont::QFont、QTransform::QTransform 的调用。
 // rea decompile_all
 // name: FUN_002ca0c0
 // address: 0x2ca0c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECSDKFrameWork::ICustomDataResponseImpl::addResponse 的调用。
 // rea decompile_all
 // name: FUN_0014ce2c
 // address: 0x14ce2c

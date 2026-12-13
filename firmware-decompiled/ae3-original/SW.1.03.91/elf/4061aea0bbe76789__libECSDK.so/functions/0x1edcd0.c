@@ -1,3 +1,4 @@
+// 功能：PXCService：发送 CMD。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::sendCMD
 // address: 0x1edcd0

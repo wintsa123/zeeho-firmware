@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectByKeyboardChanged。
 // rea decompile_all
 // name: QQuickTextEdit::selectByKeyboardChanged
 // address: 0x212b10

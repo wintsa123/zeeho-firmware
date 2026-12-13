@@ -1,3 +1,4 @@
+// 功能：处理 MapcGetConversationListingCfm。
 // rea decompile_all
 // name: handleMapcGetConversationListingCfm
 // address: 0x279008

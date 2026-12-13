@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aliasTarget。
 // rea decompile_all
 // name: QQmlVMEMetaObject::aliasTarget
 // address: 0x1b3fe0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、BN_RECP_CTX_init 的调用。
 // rea decompile_all
 // name: BN_RECP_CTX_new
 // address: 0x29c7e8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 noshowbase。
 // rea decompile_all
 // name: <EXTERNAL>::noshowbase
 // address: 0x1ef8e0

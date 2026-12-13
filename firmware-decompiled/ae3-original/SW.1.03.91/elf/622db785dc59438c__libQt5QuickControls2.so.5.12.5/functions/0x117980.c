@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlFile::isLocalFile。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlFile::isLocalFile
 // address: 0x117980

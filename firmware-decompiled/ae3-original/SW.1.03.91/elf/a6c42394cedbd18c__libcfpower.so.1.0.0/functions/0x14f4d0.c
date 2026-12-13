@@ -1,3 +1,4 @@
+// 功能：析构 CFSharedState 对象。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::power::sys_power_state_t>::~CFSharedState
 // address: 0x14f4d0

@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_print 并返回其结果。
 // rea decompile_all
 // name: PKCS7_print_ctx
 // address: 0x243684

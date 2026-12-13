@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAppTransportSetDefault，不传入参数。
 // rea decompile_all
 // name: CsrBtAppTransportSetDefault
 // address: 0x2466b0

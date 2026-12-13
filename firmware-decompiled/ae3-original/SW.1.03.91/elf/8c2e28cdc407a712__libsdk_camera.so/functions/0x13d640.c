@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 AnalogInputColor_h。
 // rea decompile_all
 // name: android::CameraHardware::setAnalogInputColor_h
 // address: 0x13d640

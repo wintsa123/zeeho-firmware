@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,unsigned_long>,false>::_M_next
 // address: 0x204b14

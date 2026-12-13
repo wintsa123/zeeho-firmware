@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_00451640 是否为空。
 // rea decompile_all
 // name: QQuickDesignerSupportItems::tweakObjects
 // address: 0x3b4a2c

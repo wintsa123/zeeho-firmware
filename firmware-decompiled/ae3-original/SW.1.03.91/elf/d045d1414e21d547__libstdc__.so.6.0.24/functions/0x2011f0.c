@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator、__cxx11::string::string 的调用。
 // rea decompile_all
 // name: std::__cxx11::moneypunct<wchar_t,true>::do_grouping
 // address: 0x2011f0

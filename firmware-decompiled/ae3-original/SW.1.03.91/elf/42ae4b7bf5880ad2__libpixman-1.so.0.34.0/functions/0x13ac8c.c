@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pixman_transform_multiply
 // address: 0x13ac8c

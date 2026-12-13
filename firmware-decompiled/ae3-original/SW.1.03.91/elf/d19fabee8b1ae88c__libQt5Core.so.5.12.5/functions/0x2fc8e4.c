@@ -1,3 +1,4 @@
+// 功能：构造 QEventDispatcherUNIX 对象。
 // rea decompile_all
 // name: QEventDispatcherUNIX::QEventDispatcherUNIX
 // address: 0x2fc8e4

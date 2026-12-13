@@ -1,3 +1,4 @@
+// 功能：构造 reactor_op_cancellation 对象。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::reactor_op_cancellation::reactor_op_cancellation
 // address: 0x20b924

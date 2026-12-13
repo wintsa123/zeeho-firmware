@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScSmIoCapabilityRequestIndLocalBondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScSmIoCapabilityRequestIndLocalBondingS
 // address: 0x23b490

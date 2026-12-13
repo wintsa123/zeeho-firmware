@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00719650。
 // rea decompile_all
 // name: cJSON_GetErrorPtr
 // address: 0x53dcc0

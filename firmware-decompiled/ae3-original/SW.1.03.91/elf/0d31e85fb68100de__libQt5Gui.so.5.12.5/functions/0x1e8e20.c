@@ -1,3 +1,4 @@
+// 功能：将调用转交给 refreshRate。
 // rea decompile_all
 // name: QScreen::refreshRate
 // address: 0x1e8e20

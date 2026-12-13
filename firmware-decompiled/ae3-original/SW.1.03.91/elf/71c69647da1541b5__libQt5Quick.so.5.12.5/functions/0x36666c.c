@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Connection、QObject::connectImpl 的调用。
 // rea decompile_all
 // name: FUN_0036666c
 // address: 0x36666c

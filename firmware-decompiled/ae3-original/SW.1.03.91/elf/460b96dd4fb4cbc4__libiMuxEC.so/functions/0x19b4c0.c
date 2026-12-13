@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_new_plist_data、node_create 的调用。
 // rea decompile_all
 // name: FUN_0019b4c0
 // address: 0x19b4c0

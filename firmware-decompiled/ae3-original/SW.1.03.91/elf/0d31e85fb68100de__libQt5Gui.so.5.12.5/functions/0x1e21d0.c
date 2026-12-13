@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glBindFramebuffer。
 // rea decompile_all
 // name: QOpenGLFunctions::glBindFramebuffer
 // address: 0x1e21d0

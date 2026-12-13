@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getStampTime，不传入参数。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::getStampTime
 // address: 0x1887a0

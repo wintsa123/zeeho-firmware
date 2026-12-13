@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releaseThread。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::releaseThread
 // address: 0x1e9a50

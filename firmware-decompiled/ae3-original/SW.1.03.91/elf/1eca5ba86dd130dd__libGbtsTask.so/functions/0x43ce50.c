@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmReadAdvertisingChTxPowerReq 消息。
 // rea decompile_all
 // name: CsrBtCmReadAdvertisingChTxPowerReqSer
 // address: 0x43ce50

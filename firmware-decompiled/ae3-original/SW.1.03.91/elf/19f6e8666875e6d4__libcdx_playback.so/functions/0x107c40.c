@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompStop 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompStop
 // address: 0x107c40

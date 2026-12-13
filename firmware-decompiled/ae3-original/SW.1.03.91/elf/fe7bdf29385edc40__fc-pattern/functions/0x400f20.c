@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcPatternFilter。
 // rea decompile_all
 // name: <EXTERNAL>::FcPatternFilter
 // address: 0x400f20

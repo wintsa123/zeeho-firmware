@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 DrivingRecordMemInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleDrivingRecordMemInfo
 // address: 0x1814a0

@@ -1,3 +1,4 @@
+// 功能：构造 QBlittablePlatformPixmap 对象。
 // rea decompile_all
 // name: QBlittablePlatformPixmap::QBlittablePlatformPixmap
 // address: 0x256d6c

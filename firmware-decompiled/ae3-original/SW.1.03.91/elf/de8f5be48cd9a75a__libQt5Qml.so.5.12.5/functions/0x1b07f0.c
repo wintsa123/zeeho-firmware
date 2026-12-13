@@ -1,3 +1,4 @@
+// 功能：PatternElement：转换 LiteralToAssignmentPattern。
 // rea decompile_all
 // name: QQmlJS::AST::PatternElement::convertLiteralToAssignmentPattern
 // address: 0x1b07f0

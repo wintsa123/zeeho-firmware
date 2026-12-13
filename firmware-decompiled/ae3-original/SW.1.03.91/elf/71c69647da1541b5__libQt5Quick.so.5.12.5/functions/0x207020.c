@@ -1,3 +1,4 @@
+// 功能：QQuickTransition：设置 Reversed。
 // rea decompile_all
 // name: QQuickTransition::setReversed
 // address: 0x207020

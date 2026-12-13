@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_route_build_del_request、nl_send_auto_complete 的调用。
 // rea decompile_all
 // name: rtnl_route_delete
 // address: 0x1438ec

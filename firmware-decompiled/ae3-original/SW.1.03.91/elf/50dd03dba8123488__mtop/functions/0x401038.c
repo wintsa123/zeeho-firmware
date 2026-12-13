@@ -1,3 +1,4 @@
+// 功能：初始化 sigcation。
 // rea decompile_all
 // name: init_sigcation
 // address: 0x401038

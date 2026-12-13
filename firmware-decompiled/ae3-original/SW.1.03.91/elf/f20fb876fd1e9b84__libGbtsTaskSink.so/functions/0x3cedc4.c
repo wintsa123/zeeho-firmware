@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEqZero、CsrBtScDbReadFirst 的调用。
 // rea decompile_all
 // name: CsrBtScDmHciDeleteStoredLinkKeyCompletePendingS
 // address: 0x3cedc4

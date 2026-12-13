@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl 的调用。
 // rea decompile_all
 // name: fw_upload_ComGetBufferSize_Linux
 // address: 0x1ef460

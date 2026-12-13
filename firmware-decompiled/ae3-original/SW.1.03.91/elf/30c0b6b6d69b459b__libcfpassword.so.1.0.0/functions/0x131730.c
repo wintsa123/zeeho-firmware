@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::password::PasswordRpcClientListener,std::allocator<mmi::password::PasswordRpcClientListener>,mmi::password::PasswordManager*>
 // address: 0x131730

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x39 处的字段。
 // rea decompile_all
 // name: nfnl_ct_get_proto
 // address: 0x10a7d8

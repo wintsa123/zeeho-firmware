@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fileSelected。
 // rea decompile_all
 // name: QPlatformFileDialogHelper::fileSelected
 // address: 0x1ec370

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__detail::_List_node_base::_M_unhook。
 // rea decompile_all
 // name: <EXTERNAL>::std::__detail::_List_node_base::_M_unhook
 // address: 0x11af90

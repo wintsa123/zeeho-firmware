@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ulong *)this & 3 的值。
 // rea decompile_all
 // name: asio::io_context::basic_executor_type<std::allocator<void>,0ul>::bits
 // address: 0x21b224

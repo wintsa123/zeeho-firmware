@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::QObjectMethod::extractQtMethod 的调用。
 // rea decompile_all
 // name: FUN_002532cc
 // address: 0x2532cc

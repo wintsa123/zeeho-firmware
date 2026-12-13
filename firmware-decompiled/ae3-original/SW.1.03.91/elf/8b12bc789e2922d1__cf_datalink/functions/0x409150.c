@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::streambuf::uflow。
 // rea decompile_all
 // name: <EXTERNAL>::std::streambuf::uflow
 // address: 0x409150

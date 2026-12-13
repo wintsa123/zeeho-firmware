@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：重置 EditText。
 // rea decompile_all
 // name: QQuickComboBox::resetEditText
 // address: 0x189d70

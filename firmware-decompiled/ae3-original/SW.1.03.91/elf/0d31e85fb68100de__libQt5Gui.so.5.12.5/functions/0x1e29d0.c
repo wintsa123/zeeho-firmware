@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAffine，不传入参数。
 // rea decompile_all
 // name: QTransform::isAffine
 // address: 0x1e29d0

@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKit：读取 Instance。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKit::getInstance
 // address: 0x1735f8

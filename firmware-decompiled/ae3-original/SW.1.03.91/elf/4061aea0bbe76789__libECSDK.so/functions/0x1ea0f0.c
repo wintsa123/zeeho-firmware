@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wistream::_M_extract<float>
 // address: 0x1ea0f0

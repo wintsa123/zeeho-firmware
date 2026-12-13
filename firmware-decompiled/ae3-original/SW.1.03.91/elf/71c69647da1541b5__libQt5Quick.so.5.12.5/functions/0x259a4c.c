@@ -1,3 +1,4 @@
+// 功能：QQuickPathPercent：设置 值。
 // rea decompile_all
 // name: QQuickPathPercent::setValue
 // address: 0x259a4c

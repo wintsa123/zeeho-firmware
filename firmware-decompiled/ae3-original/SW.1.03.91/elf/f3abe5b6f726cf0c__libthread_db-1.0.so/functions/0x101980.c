@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write、ps_pdread 的调用。
 // rea decompile_all
 // name: td_ta_new
 // address: 0x101980

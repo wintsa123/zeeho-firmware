@@ -1,3 +1,4 @@
+// 功能：vector：执行赋值操作。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::operator=
 // address: 0x24f018

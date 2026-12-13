@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QWindowSystemInterfacePrivate::fromNativeTouchPoints。
 // rea decompile_all
 // name: FUN_001fd174
 // address: 0x1fd174

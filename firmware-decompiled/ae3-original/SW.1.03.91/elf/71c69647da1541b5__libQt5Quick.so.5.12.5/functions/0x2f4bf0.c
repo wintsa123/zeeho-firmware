@@ -1,3 +1,4 @@
+// 功能：发出 QQuickText 的 styleColorChanged 信号。
 // rea decompile_all
 // name: QQuickText::styleColorChanged
 // address: 0x2f4bf0

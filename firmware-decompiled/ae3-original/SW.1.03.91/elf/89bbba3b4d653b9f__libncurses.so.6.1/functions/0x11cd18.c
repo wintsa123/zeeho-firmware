@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_screen_of、doupdate_sp 的调用。
 // rea decompile_all
 // name: wrefresh
 // address: 0x11cd18

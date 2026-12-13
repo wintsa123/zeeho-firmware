@@ -1,3 +1,4 @@
+// 功能：发出 SettingsPage 的 mainPageCurrentIndexChanged 信号。
 // rea decompile_all
 // name: SettingsPage::mainPageCurrentIndexChanged
 // address: 0x6cfd90

@@ -1,3 +1,4 @@
+// 功能：QTemporaryFile：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QTemporaryFile::metaObject
 // address: 0x2649d8

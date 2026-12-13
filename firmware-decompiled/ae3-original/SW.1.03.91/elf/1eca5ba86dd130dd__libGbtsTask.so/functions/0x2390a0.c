@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIGH_DuplicateSetResponse，不传入参数。
 // rea decompile_all
 // name: SIGH_DuplicateSetResponse
 // address: 0x2390a0

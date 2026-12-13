@@ -1,3 +1,4 @@
+// 功能：调用 pcm_frames_to_bytes 并返回其结果。
 // rea decompile_all
 // name: pcm_frames_to_bytes
 // address: 0x104180

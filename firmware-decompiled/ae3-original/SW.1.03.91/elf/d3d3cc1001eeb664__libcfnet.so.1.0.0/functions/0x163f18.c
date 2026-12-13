@@ -1,3 +1,4 @@
+// 功能：NetManagerService：判断是否为 Number。
 // rea decompile_all
 // name: mmi::net::NetManagerService::isNumber
 // address: 0x163f18

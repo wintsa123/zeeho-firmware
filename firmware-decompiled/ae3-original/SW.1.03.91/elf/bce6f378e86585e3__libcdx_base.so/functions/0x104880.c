@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DeliverTimerInit，不传入参数。
 // rea decompile_all
 // name: DeliverTimerInit
 // address: 0x104880

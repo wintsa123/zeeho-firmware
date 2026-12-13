@@ -1,3 +1,4 @@
+// 功能：设置 ppid。
 // rea decompile_all
 // name: set_ppid
 // address: 0x433984

@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存。
 // rea decompile_all
 // name: AviFileInInitial
 // address: 0x14d2dc

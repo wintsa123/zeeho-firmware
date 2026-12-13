@@ -1,3 +1,4 @@
+// 功能：调用 AvsAddEndFlag 并返回其结果。
 // rea decompile_all
 // name: AvsAddEndFlag
 // address: 0x102580

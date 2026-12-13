@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存。
 // rea decompile_all
 // name: moduleClassExit
 // address: 0x4268d8

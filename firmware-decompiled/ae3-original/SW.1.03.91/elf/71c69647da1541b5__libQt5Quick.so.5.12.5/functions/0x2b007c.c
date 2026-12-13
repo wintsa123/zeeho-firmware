@@ -1,3 +1,4 @@
+// 功能：QQuickKeyNavigationAttached：设置 Priority。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::setPriority
 // address: 0x2b007c

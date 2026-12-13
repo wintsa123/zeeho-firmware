@@ -1,3 +1,4 @@
+// 功能：构造 PreviewWindow 对象。
 // rea decompile_all
 // name: android::PreviewWindow::PreviewWindow
 // address: 0x11d7d0

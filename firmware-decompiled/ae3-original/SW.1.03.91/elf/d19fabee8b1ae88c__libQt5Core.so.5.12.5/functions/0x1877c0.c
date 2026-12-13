@@ -1,3 +1,4 @@
+// 功能：将调用转交给 classInfo。
 // rea decompile_all
 // name: QMetaObject::classInfo
 // address: 0x1877c0

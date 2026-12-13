@@ -1,3 +1,4 @@
+// 功能：将调用转交给 msecsTo。
 // rea decompile_all
 // name: QTime::msecsTo
 // address: 0x18bcc0

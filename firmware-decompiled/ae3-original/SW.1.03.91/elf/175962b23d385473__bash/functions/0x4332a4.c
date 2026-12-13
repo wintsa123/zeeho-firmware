@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 make_local_variable、hash_create 的调用。
 // rea decompile_all
 // name: make_local_assoc_variable
 // address: 0x4332a4

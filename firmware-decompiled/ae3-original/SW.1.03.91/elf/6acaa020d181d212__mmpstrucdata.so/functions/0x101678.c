@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、fjson_object_new_object 的调用。
 // rea decompile_all
 // name: FUN_00101678
 // address: 0x101678

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghSecurityCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghSecurityCfmSend
 // address: 0x23acf0

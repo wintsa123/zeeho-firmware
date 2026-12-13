@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>,std::allocator<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>>>::size
 // address: 0x22df60

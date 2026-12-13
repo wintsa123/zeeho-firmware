@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_allocator、vector 的调用。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>::_M_move_assign
 // address: 0x21d314

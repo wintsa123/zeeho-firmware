@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetSideStandSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetSideStandSetting
 // address: 0x1f3dd8

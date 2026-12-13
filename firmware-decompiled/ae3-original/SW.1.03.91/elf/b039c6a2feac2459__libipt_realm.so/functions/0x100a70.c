@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_parse_val_mask。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_parse_val_mask
 // address: 0x100a70

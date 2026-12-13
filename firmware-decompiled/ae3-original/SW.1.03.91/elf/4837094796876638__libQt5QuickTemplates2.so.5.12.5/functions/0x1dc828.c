@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDelayButton 的 progressChanged 信号。
 // rea decompile_all
 // name: QQuickDelayButton::progressChanged
 // address: 0x1dc828

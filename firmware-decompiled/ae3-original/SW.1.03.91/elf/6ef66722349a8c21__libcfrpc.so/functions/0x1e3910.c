@@ -1,3 +1,4 @@
+// 功能：将调用转交给 perform_io。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::descriptor_state::perform_io
 // address: 0x1e3910

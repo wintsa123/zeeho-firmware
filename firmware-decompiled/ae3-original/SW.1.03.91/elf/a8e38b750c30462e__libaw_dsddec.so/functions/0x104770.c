@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dsd2pcm_translate_asm 的调用。
 // rea decompile_all
 // name: dsd_to_pcm
 // address: 0x104770

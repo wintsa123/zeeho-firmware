@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fetestexcept。
 // rea decompile_all
 // name: <EXTERNAL>::fetestexcept
 // address: 0x2095b0

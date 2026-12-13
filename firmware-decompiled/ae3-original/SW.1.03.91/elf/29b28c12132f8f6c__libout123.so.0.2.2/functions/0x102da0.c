@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 out123_close 的调用。
 // rea decompile_all
 // name: out123_set_buffer
 // address: 0x102da0

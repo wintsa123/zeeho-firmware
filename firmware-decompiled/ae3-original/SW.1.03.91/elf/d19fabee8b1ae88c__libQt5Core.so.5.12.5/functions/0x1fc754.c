@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e86d8、FUN_001f8ffc。
 // rea decompile_all
 // name: QStringRef::toLocal8Bit
 // address: 0x1fc754

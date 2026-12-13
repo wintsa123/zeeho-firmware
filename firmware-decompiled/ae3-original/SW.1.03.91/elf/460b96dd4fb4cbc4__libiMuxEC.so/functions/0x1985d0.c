@@ -1,3 +1,4 @@
+// 功能：调用 EVP_BytesToKey 并返回其结果。
 // rea decompile_all
 // name: EVP_BytesToKey
 // address: 0x1985d0

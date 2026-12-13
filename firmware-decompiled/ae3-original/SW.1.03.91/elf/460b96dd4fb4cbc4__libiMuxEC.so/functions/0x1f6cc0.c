@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_cleanup、CRYPTO_free 的调用。
 // rea decompile_all
 // name: ssl_clear_cipher_ctx
 // address: 0x1f6cc0

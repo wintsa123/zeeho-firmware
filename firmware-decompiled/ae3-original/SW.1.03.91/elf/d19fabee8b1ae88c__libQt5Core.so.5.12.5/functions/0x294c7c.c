@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sysconf、getgrgid_r 的调用。
 // rea decompile_all
 // name: FUN_00294c7c
 // address: 0x294c7c

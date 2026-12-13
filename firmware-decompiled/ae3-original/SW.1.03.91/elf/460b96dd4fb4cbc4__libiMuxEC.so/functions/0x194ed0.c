@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CIPHER_CTX_set_padding 并返回其结果。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_set_padding
 // address: 0x194ed0

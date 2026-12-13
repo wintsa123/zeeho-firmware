@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2GetDecodeBitOffset 并返回其结果。
 // rea decompile_all
 // name: Mpeg2GetDecodeBitOffset
 // address: 0x1028a0

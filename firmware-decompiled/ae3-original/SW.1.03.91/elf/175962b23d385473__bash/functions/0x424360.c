@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、reset_parser 的调用。
 // rea decompile_all
 // name: yyparse
 // address: 0x424360

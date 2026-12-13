@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromJsonArray。
 // rea decompile_all
 // name: QCborArray::fromJsonArray
 // address: 0x185c20

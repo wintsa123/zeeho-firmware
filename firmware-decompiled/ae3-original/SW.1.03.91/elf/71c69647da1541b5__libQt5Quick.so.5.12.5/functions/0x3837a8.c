@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffectMaterial：创建 Shader。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectMaterial::createShader
 // address: 0x3837a8

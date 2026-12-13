@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、CRYPTO_strdup 的调用。
 // rea decompile_all
 // name: a2i_IPADDRESS_NC
 // address: 0x290914

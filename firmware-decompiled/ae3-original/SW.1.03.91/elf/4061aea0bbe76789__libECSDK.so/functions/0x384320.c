@@ -1,3 +1,4 @@
+// 功能：析构 wios 对象。
 // rea decompile_all
 // name: std::wios::~wios
 // address: 0x384320

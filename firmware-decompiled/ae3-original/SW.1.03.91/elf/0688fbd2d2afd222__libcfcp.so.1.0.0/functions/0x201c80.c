@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__miter_base<cfcp_adv_channel_t*>
 // address: 0x201c80

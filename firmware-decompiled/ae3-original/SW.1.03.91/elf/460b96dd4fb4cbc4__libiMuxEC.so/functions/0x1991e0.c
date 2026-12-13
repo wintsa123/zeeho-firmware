@@ -1,3 +1,4 @@
+// 功能：调用 X509_print_ex 并返回其结果。
 // rea decompile_all
 // name: X509_print_ex
 // address: 0x1991e0

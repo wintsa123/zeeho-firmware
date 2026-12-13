@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0030b5f0。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_GetSubDoc[abi:cxx11]
 // address: 0x3109d0

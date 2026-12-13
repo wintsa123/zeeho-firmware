@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSettings::allKeys。
 // rea decompile_all
 // name: <EXTERNAL>::QSettings::allKeys
 // address: 0x1e48c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioRenderCompCacheTimeUs 的调用。
 // rea decompile_all
 // name: PlayerGetAudioCacheTimeInSoundDevice
 // address: 0x11c42c

@@ -1,3 +1,4 @@
+// 功能：析构 ECMutex 对象。
 // rea decompile_all
 // name: ECMutex::~ECMutex
 // address: 0x14cf58

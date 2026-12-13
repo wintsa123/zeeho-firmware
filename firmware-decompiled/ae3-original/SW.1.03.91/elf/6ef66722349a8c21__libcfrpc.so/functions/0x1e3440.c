@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::execution::query<asio::io_context::basic_executor_type<std::allocator<void>,4ul>,asio::execution::detail::relationship::fork_t<0>>
 // address: 0x1e3440

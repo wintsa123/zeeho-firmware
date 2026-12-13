@@ -1,3 +1,4 @@
+// 功能：更新 MADModel。
 // rea decompile_all
 // name: updateMADModel
 // address: 0x105510

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__facet_shims::__collate_transform<char>
 // address: 0x1eb5d0

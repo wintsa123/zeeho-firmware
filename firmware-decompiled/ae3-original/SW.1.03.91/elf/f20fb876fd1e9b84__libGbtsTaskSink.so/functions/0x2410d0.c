@@ -1,3 +1,4 @@
+// 功能：启动 DeactivateRole。
 // rea decompile_all
 // name: startDeactivateRole
 // address: 0x2410d0

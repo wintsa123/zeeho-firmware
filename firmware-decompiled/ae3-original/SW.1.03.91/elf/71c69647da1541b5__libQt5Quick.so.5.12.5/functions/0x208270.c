@@ -1,3 +1,4 @@
+// 功能：将调用转交给 roleChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::roleChanged
 // address: 0x208270

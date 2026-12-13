@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shr，不传入参数。
 // rea decompile_all
 // name: shr
 // address: 0x103f00

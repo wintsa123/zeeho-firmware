@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::cmp 的调用。
 // rea decompile_all
 // name: FUN_006ad530
 // address: 0x6ad530

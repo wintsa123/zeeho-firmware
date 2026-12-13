@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmReadRemoteNameCfmSend、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciRemoteNameCompleteHandler
 // address: 0x3f1af0

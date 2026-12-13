@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::bt::getClassicBtManagerInstance。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::bt::getClassicBtManagerInstance
 // address: 0x4068b0

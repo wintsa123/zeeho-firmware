@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 frexpl。
 // rea decompile_all
 // name: <EXTERNAL>::frexpl
 // address: 0x189ed0

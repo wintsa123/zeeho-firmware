@@ -1,3 +1,4 @@
+// 功能：S19Format：读取 S0Data。
 // rea decompile_all
 // name: S19Format::getS0Data
 // address: 0x2a32c0

@@ -1,3 +1,4 @@
+// 功能：析构 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::RS485DeviceUpgrade,std::default_delete<mmi::upgrade::RS485DeviceUpgrade>>::~unique_ptr
 // address: 0x24e36c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tls1_check_chain 的调用。
 // rea decompile_all
 // name: tls1_set_cert_validity
 // address: 0x1f0fb0

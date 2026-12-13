@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_004bf6e8
 // address: 0x4bf6e8

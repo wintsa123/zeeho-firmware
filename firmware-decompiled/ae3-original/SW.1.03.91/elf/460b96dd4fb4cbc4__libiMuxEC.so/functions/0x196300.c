@@ -1,3 +1,4 @@
+// 功能：调用 BIO_printf 并返回其结果。
 // rea decompile_all
 // name: BIO_printf
 // address: 0x196300

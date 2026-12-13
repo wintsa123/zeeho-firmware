@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,std::allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>,asio::io_context&>
 // address: 0x1effe0

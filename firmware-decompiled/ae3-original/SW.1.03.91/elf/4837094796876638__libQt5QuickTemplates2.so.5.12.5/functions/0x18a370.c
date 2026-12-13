@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Padding。
 // rea decompile_all
 // name: QQuickPopup::setPadding
 // address: 0x18a370

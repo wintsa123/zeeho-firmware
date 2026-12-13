@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QString::clear 的调用。
 // rea decompile_all
 // name: QTextStream::pos
 // address: 0x31abc4

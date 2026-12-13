@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCursor::hasSelection。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCursor::hasSelection
 // address: 0x2045e0

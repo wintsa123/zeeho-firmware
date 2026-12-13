@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：判断是否为 Set。
 // rea decompile_all
 // name: QCommandLineParser::isSet
 // address: 0x22c900

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontEngine::getSfntTable 的调用。
 // rea decompile_all
 // name: QRawFont::fontTable
 // address: 0x2cc348

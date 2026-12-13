@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_strnlen、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: CRYPTO_strndup
 // address: 0x2348cc

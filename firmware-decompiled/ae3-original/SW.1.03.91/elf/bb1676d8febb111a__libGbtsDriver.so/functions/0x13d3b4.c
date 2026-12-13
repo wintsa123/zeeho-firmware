@@ -1,3 +1,4 @@
+// 功能：保存 server_database_and_usetimes。
 // rea decompile_all
 // name: save_server_database_and_usetimes
 // address: 0x13d3b4

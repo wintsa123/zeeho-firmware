@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 discard_unwind_frame。
 // rea decompile_all
 // name: FUN_0044d888
 // address: 0x44d888

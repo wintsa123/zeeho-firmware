@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changePrototypeImpl。
 // rea decompile_all
 // name: QV4::Heap::InternalClass::changePrototypeImpl
 // address: 0x1b4bf0

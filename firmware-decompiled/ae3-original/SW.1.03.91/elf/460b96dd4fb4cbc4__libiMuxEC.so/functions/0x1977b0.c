@@ -1,3 +1,4 @@
+// 功能：调用 SHA224_Init 并返回其结果。
 // rea decompile_all
 // name: SHA224_Init
 // address: 0x1977b0

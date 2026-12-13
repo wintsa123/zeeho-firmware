@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freeTree。
 // rea decompile_all
 // name: QMapDataBase::freeTree
 // address: 0x18c8d0

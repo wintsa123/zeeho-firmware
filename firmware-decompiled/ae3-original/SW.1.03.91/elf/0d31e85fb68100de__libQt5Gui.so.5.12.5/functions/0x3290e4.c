@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 extraout_x12 + 0x10 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_003290e4
 // address: 0x3290e4

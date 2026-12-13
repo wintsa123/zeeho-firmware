@@ -1,3 +1,4 @@
+// 功能：析构 CFFuture 对象。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::weather::LocationInfo>::~CFFuture
 // address: 0x17b4c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 loggingMode。
 // rea decompile_all
 // name: QOpenGLDebugLogger::loggingMode
 // address: 0x1e68e0

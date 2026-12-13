@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getScreenBrightnessFromHardware，不传入参数。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::getScreenBrightnessFromHardware
 // address: 0x18fcd0

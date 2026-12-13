@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: config_setting_get_bool
 // address: 0x109e5c

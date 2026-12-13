@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::ios_base::Init::Init。
 // rea decompile_all
 // name: FUN_001b37cc
 // address: 0x1b37cc

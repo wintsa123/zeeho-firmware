@@ -1,3 +1,4 @@
+// 功能：释放对象存储空间（operator_delete）。
 // rea decompile_all
 // name: QMapDataBase::freeData
 // address: 0x1eb4e8

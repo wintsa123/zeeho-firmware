@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidateFontCaches。
 // rea decompile_all
 // name: QQuickText::invalidateFontCaches
 // address: 0x2130c0

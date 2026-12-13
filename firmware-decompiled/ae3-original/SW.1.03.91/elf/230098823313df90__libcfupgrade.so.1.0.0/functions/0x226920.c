@@ -1,3 +1,4 @@
+// 功能：vector：移除指定元素。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::UpgradeFileInfo,std::allocator<mmi::upgrade::UpgradeFileInfo>>::erase
 // address: 0x226920

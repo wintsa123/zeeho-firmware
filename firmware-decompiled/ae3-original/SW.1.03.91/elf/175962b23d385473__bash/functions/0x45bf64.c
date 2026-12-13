@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tilde_initialize、set_directory_hook 的调用。
 // rea decompile_all
 // name: bashline_reset
 // address: 0x45bf64

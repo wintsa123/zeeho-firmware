@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EC_GROUP_get_asn1_flag
 // address: 0x22cf18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 param_is_interval、param_to_interval 的调用。
 // rea decompile_all
 // name: param_set_min
 // address: 0x403360

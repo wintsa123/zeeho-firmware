@@ -1,3 +1,4 @@
+// 功能：构造 CancelUpgradeInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::CancelUpgradeInfo::CancelUpgradeInfo
 // address: 0x21b290

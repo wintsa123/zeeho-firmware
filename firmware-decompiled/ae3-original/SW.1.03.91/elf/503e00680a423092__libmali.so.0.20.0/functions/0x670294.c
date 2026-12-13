@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_copy 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<llvm::Bifrost::SpecialPurposeRegs,llvm::Bifrost::SpecialPurposeRegs,std::_Identity<llvm::Bifrost::SpecialPurposeRegs>,std::less<llvm::Bifrost::SpecialPurposeRegs>,std::allocator<llvm::Bifrost::SpecialPurposeRegs>>::_M_copy
 // address: 0x670294

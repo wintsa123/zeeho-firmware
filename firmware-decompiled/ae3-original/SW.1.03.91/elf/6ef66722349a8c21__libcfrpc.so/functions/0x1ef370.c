@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_throw_error。
 // rea decompile_all
 // name: asio::detail::do_throw_error
 // address: 0x1ef370

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_md5_update。
 // rea decompile_all
 // name: nettle_hmac_md5_update
 // address: 0x114d90

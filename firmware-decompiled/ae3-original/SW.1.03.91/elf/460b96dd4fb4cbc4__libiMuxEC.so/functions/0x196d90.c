@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _CONF_free_data。
 // rea decompile_all
 // name: _CONF_free_data
 // address: 0x196d90

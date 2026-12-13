@@ -1,3 +1,4 @@
+// 功能：调用 EC_GROUP_copy 并返回其结果。
 // rea decompile_all
 // name: EC_GROUP_copy
 // address: 0x194cd0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OBJ_sigid_free，不传入参数。
 // rea decompile_all
 // name: OBJ_sigid_free
 // address: 0x199270

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 plVar1 偏移 2 处的操作。
 // rea decompile_all
 // name: FT_New_Library
 // address: 0x141868

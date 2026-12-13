@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioG729L_mult，不传入参数。
 // rea decompile_all
 // name: AudioG729L_mult
 // address: 0x102500

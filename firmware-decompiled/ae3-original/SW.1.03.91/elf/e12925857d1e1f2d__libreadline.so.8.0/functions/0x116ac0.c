@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_noninc_reverse_search，不传入参数。
 // rea decompile_all
 // name: rl_noninc_reverse_search
 // address: 0x116ac0

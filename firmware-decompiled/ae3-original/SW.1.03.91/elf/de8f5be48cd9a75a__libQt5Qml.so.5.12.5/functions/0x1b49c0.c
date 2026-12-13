@@ -1,3 +1,4 @@
+// 功能：将调用转交给 runGC。
 // rea decompile_all
 // name: QV4::MemoryManager::runGC
 // address: 0x1b49c0

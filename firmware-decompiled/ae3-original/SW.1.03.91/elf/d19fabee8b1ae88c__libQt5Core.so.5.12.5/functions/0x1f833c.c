@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QString::vasprintf。
 // rea decompile_all
 // name: FUN_001f833c
 // address: 0x1f833c

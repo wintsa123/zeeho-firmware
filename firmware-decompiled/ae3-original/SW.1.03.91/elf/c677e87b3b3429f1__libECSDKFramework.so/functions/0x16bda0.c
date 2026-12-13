@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：打开 MirrorConnection。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::openMirrorConnection
 // address: 0x16bda0

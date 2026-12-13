@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、QV4::ExecutionEngine::toVariant 的调用。
 // rea decompile_all
 // name: FUN_001c0dbc
 // address: 0x1c0dbc

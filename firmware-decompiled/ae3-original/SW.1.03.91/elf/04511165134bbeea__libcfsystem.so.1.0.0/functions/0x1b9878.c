@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 VehicleType。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getVehicleType
 // address: 0x1b9878

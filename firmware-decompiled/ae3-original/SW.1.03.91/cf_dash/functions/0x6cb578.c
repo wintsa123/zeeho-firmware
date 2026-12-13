@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 accXChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::accXChanged
 // address: 0x6cb578

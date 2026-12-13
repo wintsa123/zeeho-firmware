@@ -1,3 +1,4 @@
+// 功能：启动 3007。
 // rea decompile_all
 // name: start_3007
 // address: 0x177bf0

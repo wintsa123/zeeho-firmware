@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDistanceField::height。
 // rea decompile_all
 // name: <EXTERNAL>::QDistanceField::height
 // address: 0x207b80

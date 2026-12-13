@@ -1,3 +1,4 @@
+// 功能：QAbstractItemModelPrivate：判断是否为 VariantLessThan。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::isVariantLessThan
 // address: 0x29a69c

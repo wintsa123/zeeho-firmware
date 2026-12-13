@@ -1,3 +1,4 @@
+// 功能：构造 ValueExtractor 对象。
 // rea decompile_all
 // name: QCss::ValueExtractor::ValueExtractor
 // address: 0x2dae30

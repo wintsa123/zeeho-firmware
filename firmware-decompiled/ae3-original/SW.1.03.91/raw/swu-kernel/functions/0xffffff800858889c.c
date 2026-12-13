@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 uVar8 分派处理分支。
 // rea decompile_all
 // name: FUN_ffffff800858889c
 // address: 0xffffff800858889c

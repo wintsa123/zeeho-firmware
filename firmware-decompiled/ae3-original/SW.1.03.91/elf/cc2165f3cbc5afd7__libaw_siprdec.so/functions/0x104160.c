@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pred_lt_wb，不传入参数。
 // rea decompile_all
 // name: pred_lt_wb
 // address: 0x104160

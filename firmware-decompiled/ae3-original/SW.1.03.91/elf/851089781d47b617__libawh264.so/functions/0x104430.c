@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264FreeMemory。
 // rea decompile_all
 // name: H264FreeMemory
 // address: 0x104430

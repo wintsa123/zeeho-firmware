@@ -1,3 +1,4 @@
+// 功能：QQuickRoundButton：设置 Radius。
 // rea decompile_all
 // name: QQuickRoundButton::setRadius
 // address: 0x1bfc9c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 i2a_ASN1_OBJECT。
 // rea decompile_all
 // name: <EXTERNAL>::i2a_ASN1_OBJECT
 // address: 0x109360

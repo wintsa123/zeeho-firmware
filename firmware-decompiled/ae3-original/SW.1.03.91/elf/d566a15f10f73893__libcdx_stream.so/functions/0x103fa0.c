@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CacheManagerGetCacheRange。
 // rea decompile_all
 // name: CacheManagerGetCacheRange
 // address: 0x103fa0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 os。
 // rea decompile_all
 // name: QQmlPlatform::os
 // address: 0x1b1c00

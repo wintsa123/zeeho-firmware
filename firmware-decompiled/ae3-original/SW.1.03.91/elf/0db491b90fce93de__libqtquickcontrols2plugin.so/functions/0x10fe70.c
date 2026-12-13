@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickColor::QQuickColor。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickColor::QQuickColor
 // address: 0x10fe70

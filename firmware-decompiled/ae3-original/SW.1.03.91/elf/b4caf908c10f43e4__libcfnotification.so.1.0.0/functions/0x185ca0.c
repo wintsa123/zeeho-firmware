@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<std::function<void(std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>const&)>>
 // address: 0x185ca0

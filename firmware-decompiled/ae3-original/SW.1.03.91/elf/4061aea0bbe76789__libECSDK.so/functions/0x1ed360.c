@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_ifi_info，不传入参数。
 // rea decompile_all
 // name: get_ifi_info
 // address: 0x1ed360

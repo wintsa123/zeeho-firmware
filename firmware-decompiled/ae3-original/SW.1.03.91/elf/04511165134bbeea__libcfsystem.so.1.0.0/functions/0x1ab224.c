@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：通知 FirmwareVersionToMcu。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::notifyFirmwareVersionToMcu
 // address: 0x1ab224

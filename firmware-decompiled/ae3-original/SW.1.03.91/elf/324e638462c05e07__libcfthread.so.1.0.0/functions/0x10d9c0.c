@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::function<void()>>::~allocator
 // address: 0x10d9c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CTX_get_security_callback、SSL_CTX_set_security_callback 的调用。
 // rea decompile_all
 // name: FUN_00458ecc
 // address: 0x458ecc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_read_local_oob_data_req。
 // rea decompile_all
 // name: CsrBtCmSmReadLocalOobDataReqHandler
 // address: 0x3f4658

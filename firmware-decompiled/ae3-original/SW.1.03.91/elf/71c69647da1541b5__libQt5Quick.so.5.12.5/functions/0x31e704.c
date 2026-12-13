@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 pressedButtonsChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::pressedButtonsChanged
 // address: 0x31e704

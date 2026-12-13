@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tabChanged。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::tabChanged
 // address: 0x207fd0

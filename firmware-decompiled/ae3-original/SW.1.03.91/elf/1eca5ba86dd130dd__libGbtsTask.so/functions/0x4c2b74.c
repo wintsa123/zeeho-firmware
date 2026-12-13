@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_privacy_check_hash 的调用。
 // rea decompile_all
 // name: dm_sm_resolve_address
 // address: 0x4c2b74

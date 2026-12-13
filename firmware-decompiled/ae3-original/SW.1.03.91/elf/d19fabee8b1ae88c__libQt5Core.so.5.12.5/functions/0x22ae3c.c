@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegularExpressionMatch::QRegularExpressionMatch 的调用。
 // rea decompile_all
 // name: FUN_0022ae3c
 // address: 0x22ae3c

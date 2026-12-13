@@ -1,3 +1,4 @@
+// 功能：将调用转交给 NumberOfCapturingGroups。
 // rea decompile_all
 // name: pcrecpp::RE::NumberOfCapturingGroups
 // address: 0x1037a0

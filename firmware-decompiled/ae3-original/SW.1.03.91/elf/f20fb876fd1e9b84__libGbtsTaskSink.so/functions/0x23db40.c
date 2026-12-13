@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uuid_to_str，不传入参数。
 // rea decompile_all
 // name: uuid_to_str
 // address: 0x23db40

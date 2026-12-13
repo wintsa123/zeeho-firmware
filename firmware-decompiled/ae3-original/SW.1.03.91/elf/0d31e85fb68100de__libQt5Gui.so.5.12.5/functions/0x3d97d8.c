@@ -1,3 +1,4 @@
+// 功能：发出 QIntValidator 的 topChanged 信号。
 // rea decompile_all
 // name: QIntValidator::topChanged
 // address: 0x3d97d8

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemViewAttached::nextSectionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00361a70
 // address: 0x361a70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“downloading and auto upgrade, ignore it”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::delayHandleVehiclePowerStatusChanged
 // address: 0x23fb74

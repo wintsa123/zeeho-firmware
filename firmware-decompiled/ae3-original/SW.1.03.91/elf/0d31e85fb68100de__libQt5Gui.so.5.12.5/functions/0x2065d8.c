@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：设置 字体。
 // rea decompile_all
 // name: QGuiApplication::setFont
 // address: 0x2065d8

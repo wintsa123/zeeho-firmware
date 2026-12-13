@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_get_tty_mode 的调用。
 // rea decompile_all
 // name: def_shell_mode_sp
 // address: 0x12ad4c

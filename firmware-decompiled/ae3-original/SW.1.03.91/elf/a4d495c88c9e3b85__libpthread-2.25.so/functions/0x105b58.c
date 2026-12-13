@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write、_exit 的调用。
 // rea decompile_all
 // name: __nptl_main
 // address: 0x105b58

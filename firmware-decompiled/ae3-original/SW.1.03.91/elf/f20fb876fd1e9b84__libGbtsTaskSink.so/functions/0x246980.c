@@ -1,3 +1,4 @@
+// 功能：将调用转交给 goc_socket_pcm_play，不传入参数。
 // rea decompile_all
 // name: goc_socket_pcm_play
 // address: 0x246980

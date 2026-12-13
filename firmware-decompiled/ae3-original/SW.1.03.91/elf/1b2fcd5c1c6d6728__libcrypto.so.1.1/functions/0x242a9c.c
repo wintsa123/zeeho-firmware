@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid 的调用。
 // rea decompile_all
 // name: PKCS12_SAFEBAG_get0_pkcs8
 // address: 0x242a9c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: FUN_00109b2c
 // address: 0x109b2c

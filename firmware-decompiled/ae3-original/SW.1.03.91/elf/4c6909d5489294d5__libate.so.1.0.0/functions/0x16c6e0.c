@@ -1,3 +1,4 @@
+// 功能：AteHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::ate::AteHandler::onMessageReceived
 // address: 0x16c6e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transitionWillChangePosition。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::transitionWillChangePosition
 // address: 0x208080

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::logicalDpi。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::logicalDpi
 // address: 0x11c100

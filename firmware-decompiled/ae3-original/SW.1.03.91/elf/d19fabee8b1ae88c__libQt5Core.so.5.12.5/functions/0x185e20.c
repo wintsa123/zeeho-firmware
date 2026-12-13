@@ -1,3 +1,4 @@
+// 功能：析构 QCborArray 对象。
 // rea decompile_all
 // name: QCborArray::~QCborArray
 // address: 0x185e20

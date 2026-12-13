@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMapDataBase::createNode 的调用。
 // rea decompile_all
 // name: FUN_0026fd98
 // address: 0x26fd98

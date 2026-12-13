@@ -1,3 +1,4 @@
+// 功能：处理 HidhHandshakeInd。
 // rea decompile_all
 // name: handleHidhHandshakeInd
 // address: 0x23ad30

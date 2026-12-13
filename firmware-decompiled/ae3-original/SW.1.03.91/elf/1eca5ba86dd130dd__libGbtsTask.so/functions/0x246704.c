@@ -1,3 +1,4 @@
+// 功能：设置 watchdog。
 // rea decompile_all
 // name: set_watchdog
 // address: 0x246704

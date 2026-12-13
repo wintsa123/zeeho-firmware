@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_put。
 // rea decompile_all
 // name: std::__timepunct<char>::_M_put
 // address: 0x18b3e0

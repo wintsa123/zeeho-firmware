@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtAvrcpTgLibPasValueNext
 // address: 0x3a82f8

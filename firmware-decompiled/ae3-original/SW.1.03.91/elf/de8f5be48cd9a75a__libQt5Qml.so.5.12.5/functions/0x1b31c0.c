@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verifyChecksum。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::verifyChecksum
 // address: 0x1b31c0

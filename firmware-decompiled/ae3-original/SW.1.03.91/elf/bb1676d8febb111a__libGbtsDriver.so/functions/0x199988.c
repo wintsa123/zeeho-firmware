@@ -1,3 +1,4 @@
+// 功能：直接返回常量 15000。
 // rea decompile_all
 // name: CsrUartDrvGetTxSpace
 // address: 0x199988

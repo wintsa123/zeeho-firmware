@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renormalise_vector，不传入参数。
 // rea decompile_all
 // name: renormalise_vector
 // address: 0x105da0

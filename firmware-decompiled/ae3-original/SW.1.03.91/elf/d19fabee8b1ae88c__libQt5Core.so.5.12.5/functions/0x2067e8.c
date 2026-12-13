@@ -1,3 +1,4 @@
+// 功能：QAbstractConcatenable：转换 FromAscii。
 // rea decompile_all
 // name: QAbstractConcatenable::convertFromAscii
 // address: 0x2067e8

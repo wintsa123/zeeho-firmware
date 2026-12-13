@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::size
 // address: 0x23e8d0

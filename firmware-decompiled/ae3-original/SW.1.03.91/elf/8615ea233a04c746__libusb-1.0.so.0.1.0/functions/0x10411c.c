@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x41 处的字段。
 // rea decompile_all
 // name: libusb_get_port_number
 // address: 0x10411c

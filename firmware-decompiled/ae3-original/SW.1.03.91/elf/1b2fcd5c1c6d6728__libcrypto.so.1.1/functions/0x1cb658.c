@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、ENGINE_finish 的调用。
 // rea decompile_all
 // name: DSA_free
 // address: 0x1cb658

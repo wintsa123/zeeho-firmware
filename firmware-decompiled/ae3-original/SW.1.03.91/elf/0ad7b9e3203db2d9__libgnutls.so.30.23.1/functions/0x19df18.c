@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_pkcs7_get_crt_count、gnutls_pkcs7_get_crt_raw2 的调用。
 // rea decompile_all
 // name: FUN_0019df18
 // address: 0x19df18

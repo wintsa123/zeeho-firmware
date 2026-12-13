@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fminf。
 // rea decompile_all
 // name: <EXTERNAL>::fminf
 // address: 0x1199b0

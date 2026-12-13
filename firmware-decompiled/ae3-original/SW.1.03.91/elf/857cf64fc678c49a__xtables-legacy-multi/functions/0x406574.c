@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iptc_flush_entries 的调用。
 // rea decompile_all
 // name: FUN_00406574
 // address: 0x406574

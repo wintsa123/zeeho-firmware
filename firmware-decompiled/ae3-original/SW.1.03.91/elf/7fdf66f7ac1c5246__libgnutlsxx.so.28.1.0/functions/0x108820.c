@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_dh_get_group。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_dh_get_group
 // address: 0x108820

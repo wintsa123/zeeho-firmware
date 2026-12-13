@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extruderChanged。
 // rea decompile_all
 // name: QQuickParticleEmitter::extruderChanged
 // address: 0x11d550

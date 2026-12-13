@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::wifi::WiFiManagerService::getInstance。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::wifi::WiFiManagerService::getInstance
 // address: 0x402d00

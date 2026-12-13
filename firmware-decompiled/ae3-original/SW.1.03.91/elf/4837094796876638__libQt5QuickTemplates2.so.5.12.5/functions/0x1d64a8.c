@@ -1,3 +1,4 @@
+// 功能：QQuickTheme：设置 字体。
 // rea decompile_all
 // name: QQuickTheme::setFont
 // address: 0x1d64a8

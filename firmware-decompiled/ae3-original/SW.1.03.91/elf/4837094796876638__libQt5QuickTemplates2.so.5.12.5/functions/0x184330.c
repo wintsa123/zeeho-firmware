@@ -1,3 +1,4 @@
+// 功能：将调用转交给 backgroundChanged。
 // rea decompile_all
 // name: QQuickTextField::backgroundChanged
 // address: 0x184330

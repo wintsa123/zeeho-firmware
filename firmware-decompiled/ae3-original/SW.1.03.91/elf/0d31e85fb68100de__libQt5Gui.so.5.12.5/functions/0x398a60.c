@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)this 的值。
 // rea decompile_all
 // name: QVector2D::toVector3D
 // address: 0x398a60

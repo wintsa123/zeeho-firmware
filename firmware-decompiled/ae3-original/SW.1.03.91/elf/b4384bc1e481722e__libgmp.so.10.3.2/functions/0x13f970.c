@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 0。
 // rea decompile_all
 // name: __gmpn_mu_div_qr_choose_in
 // address: 0x13f970

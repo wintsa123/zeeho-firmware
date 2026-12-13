@@ -1,3 +1,4 @@
+// 功能：重置 Decoder。
 // rea decompile_all
 // name: resetDecoder
 // address: 0x102f20

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrIpEtherIfMulticastAddrAddRes 消息。
 // rea decompile_all
 // name: CsrIpEtherIfMulticastAddrAddResDes
 // address: 0x52202c

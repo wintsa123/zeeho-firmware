@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextField 的 placeholderTextColorChanged 信号。
 // rea decompile_all
 // name: QQuickTextField::placeholderTextColorChanged
 // address: 0x1e8564

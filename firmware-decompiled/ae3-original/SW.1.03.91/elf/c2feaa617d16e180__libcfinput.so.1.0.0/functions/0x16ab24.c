@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 this 偏移 8 处的字段。
 // rea decompile_all
 // name: std::__detail::_Prime_rehash_policy::_M_reset
 // address: 0x16ab24

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9BufferQueueUpdateRef、Vp9BufferQueueRemoveRef 的调用。
 // rea decompile_all
 // name: Vp9UpdateRefs
 // address: 0x10c758

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureMaximumBlockCount。
 // rea decompile_all
 // name: QTextDocumentPrivate::ensureMaximumBlockCount
 // address: 0x1ec6f0

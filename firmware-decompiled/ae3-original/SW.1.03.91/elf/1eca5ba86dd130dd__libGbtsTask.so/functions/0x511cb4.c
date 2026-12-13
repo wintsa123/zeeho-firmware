@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAmGetBcValue、CsrAmIssueBccmdStreamDisconnect 的调用。
 // rea decompile_all
 // name: CsrAmStreamDisconnectCfm
 // address: 0x511cb4

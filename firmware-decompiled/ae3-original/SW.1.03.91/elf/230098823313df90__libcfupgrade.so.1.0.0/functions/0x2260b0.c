@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：解析 JsonData。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::parseJsonData
 // address: 0x2260b0

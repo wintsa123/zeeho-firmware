@@ -1,3 +1,4 @@
+// 功能：刷新流缓冲区 并返回调用结果。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<char,std::char_traits<char>>::sync
 // address: 0x105602c

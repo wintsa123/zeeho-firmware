@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_sha3_384_init，不传入参数。
 // rea decompile_all
 // name: nettle_sha3_384_init
 // address: 0x108ff0

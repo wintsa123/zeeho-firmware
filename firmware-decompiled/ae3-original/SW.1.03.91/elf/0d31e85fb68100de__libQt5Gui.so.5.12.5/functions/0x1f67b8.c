@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：注销 TouchDevice。
 // rea decompile_all
 // name: QWindowSystemInterface::unregisterTouchDevice
 // address: 0x1f67b8

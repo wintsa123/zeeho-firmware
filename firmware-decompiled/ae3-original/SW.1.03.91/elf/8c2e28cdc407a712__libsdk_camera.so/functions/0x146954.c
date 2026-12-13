@@ -1,3 +1,4 @@
+// 功能：RecordCamera：初始化 FileListDir。
 // rea decompile_all
 // name: RecordCamera::initFileListDir
 // address: 0x146954

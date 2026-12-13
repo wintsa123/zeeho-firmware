@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 RS485DeviceUpgrade 日志“Activating new firmware...”。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::activate
 // address: 0x2a1408

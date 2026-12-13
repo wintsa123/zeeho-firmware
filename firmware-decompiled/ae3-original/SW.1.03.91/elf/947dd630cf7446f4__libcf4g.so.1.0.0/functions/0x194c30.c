@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_base 对象。
 // rea decompile_all
 // name: std::_Optional_base<mmi::four_g::FourGInfo>::_Optional_base
 // address: 0x194c30

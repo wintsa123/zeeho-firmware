@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newObject、QV4::Object::defineAccessorProperty 的调用。
 // rea decompile_all
 // name: FUN_002cf26c
 // address: 0x2cf26c

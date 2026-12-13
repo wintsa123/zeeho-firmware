@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freeNode。
 // rea decompile_all
 // name: QHashData::freeNode
 // address: 0x187ef0

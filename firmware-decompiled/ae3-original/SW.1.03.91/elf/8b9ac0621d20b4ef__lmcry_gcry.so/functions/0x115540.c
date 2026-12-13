@@ -1,3 +1,4 @@
+// 功能：将调用转交给 seedRandomNumber，不传入参数。
 // rea decompile_all
 // name: seedRandomNumber
 // address: 0x115540

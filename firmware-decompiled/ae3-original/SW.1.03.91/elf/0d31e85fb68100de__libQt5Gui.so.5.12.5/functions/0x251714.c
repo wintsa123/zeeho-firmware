@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBitmap::QBitmap 的调用。
 // rea decompile_all
 // name: QPixmap::mask
 // address: 0x251714

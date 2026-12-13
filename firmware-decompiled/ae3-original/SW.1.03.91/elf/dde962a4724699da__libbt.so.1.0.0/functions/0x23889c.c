@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtMusicManagerClient 日志“RPC client is not available in music info”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicManagerClient::getCurrentMusicInfo
 // address: 0x23889c

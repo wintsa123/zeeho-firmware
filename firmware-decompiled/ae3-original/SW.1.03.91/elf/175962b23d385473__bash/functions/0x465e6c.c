@@ -1,3 +1,4 @@
+// 功能：启用 builtin。
 // rea decompile_all
 // name: enable_builtin
 // address: 0x465e6c

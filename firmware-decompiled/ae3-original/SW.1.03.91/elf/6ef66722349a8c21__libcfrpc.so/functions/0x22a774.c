@@ -1,3 +1,4 @@
+// 功能：析构 executor_op 对象。
 // rea decompile_all
 // name: asio::detail::executor_op<asio::detail::executor_function,std::allocator<void>,asio::detail::scheduler_operation>::~executor_op
 // address: 0x22a774

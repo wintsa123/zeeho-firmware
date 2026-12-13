@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scrollDownAction。
 // rea decompile_all
 // name: QQuickAccessibleAttached::scrollDownAction
 // address: 0x20d520

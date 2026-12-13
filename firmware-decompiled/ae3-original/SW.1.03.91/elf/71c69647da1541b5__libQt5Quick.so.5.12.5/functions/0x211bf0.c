@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasRelativeControlX。
 // rea decompile_all
 // name: QQuickPathQuad::hasRelativeControlX
 // address: 0x211bf0

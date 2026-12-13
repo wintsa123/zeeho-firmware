@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: asio::detail::allocate_object<asio::config_service,asio::execution_context::allocator<void>,asio::execution_context&>
 // address: 0x21a95c

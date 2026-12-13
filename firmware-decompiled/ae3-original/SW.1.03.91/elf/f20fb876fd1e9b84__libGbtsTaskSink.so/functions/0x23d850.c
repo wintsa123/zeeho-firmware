@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gap_read_service，不传入参数。
 // rea decompile_all
 // name: gap_read_service
 // address: 0x23d850

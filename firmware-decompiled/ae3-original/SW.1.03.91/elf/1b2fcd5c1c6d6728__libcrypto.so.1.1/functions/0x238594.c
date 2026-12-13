@@ -1,3 +1,4 @@
+// 功能：调用 OCSP_REQ_CTX_nbio_d2i 并返回其结果。
 // rea decompile_all
 // name: OCSP_sendreq_nbio
 // address: 0x238594

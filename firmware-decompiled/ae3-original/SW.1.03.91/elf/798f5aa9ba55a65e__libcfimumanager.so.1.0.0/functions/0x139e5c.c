@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<int_const,std::shared_ptr<void>>::pair<int_const&,0ul>
 // address: 0x139e5c

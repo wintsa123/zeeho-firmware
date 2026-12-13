@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>const>
 // address: 0x2163d8

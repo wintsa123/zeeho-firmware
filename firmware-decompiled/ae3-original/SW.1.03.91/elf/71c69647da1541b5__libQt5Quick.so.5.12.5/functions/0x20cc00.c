@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 LayoutDirection。
 // rea decompile_all
 // name: QQuickItemView::setLayoutDirection
 // address: 0x20cc00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00109744。
 // rea decompile_all
 // name: nfnl_ct_build_query_request
 // address: 0x109d1c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy_aux<false>::__destroy<std::function<void(mmi::power::vehicle_power_state_t_const&)>*>
 // address: 0x14e570

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeCategory。
 // rea decompile_all
 // name: QQmlMetaType::typeCategory
 // address: 0x1b4540

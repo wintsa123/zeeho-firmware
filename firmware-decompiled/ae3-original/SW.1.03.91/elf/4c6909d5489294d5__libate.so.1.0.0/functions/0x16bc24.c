@@ -1,3 +1,4 @@
+// 功能：AteRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::ate::AteRpcRequestHandler::handleRequest
 // address: 0x16bc24

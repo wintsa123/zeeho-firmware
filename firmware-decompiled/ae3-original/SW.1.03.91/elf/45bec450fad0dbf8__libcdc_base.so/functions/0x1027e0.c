@@ -1,3 +1,4 @@
+// 功能：调用 dictionary_new 并返回其结果。
 // rea decompile_all
 // name: dictionary_new
 // address: 0x1027e0

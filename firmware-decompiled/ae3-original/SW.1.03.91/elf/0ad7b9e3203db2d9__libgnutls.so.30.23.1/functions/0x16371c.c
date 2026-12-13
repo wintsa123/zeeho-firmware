@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_cipher_encrypt。
 // rea decompile_all
 // name: FUN_0016371c
 // address: 0x16371c

@@ -1,3 +1,4 @@
+// 功能：stringstream：交换对象内容。
 // rea decompile_all
 // name: std::stringstream::swap
 // address: 0x1cebb8

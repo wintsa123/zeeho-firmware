@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattDbAllocReq_struct、CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: ancs_gattDbAllocReq
 // address: 0x55cd6c

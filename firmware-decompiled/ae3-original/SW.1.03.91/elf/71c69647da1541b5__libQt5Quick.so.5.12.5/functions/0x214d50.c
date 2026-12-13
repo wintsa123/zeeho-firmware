@@ -1,3 +1,4 @@
+// 功能：将调用转交给 running。
 // rea decompile_all
 // name: QQuickTransition::running
 // address: 0x214d50

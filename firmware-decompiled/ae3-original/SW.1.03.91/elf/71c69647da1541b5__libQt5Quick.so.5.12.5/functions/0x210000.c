@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightMarginChanged。
 // rea decompile_all
 // name: QQuickFlickable::rightMarginChanged
 // address: 0x210000

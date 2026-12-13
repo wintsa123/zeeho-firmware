@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001ab86c。
 // rea decompile_all
 // name: QQuickLabel::topInset
 // address: 0x1aaf54

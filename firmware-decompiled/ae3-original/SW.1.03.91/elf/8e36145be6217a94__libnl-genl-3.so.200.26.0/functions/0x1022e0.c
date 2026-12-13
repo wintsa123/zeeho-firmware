@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genl_register_family，不传入参数。
 // rea decompile_all
 // name: genl_register_family
 // address: 0x1022e0

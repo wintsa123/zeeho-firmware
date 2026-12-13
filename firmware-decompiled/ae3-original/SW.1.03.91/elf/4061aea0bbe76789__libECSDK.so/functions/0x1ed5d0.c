@@ -1,3 +1,4 @@
+// 功能：将调用转交给 batchCheckUpdate。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::batchCheckUpdate
 // address: 0x1ed5d0

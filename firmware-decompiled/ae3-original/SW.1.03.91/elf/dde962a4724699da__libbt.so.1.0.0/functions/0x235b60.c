@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<unsigned_int,std::allocator<unsigned_int>>::_Vector_impl::_Vector_impl
 // address: 0x235b60

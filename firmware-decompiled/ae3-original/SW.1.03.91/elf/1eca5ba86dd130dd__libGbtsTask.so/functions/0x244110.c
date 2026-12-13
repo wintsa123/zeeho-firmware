@@ -1,3 +1,4 @@
+// 功能：处理 AvGetConfigurationCfm。
 // rea decompile_all
 // name: handleAvGetConfigurationCfm
 // address: 0x244110

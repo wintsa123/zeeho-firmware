@@ -1,3 +1,4 @@
+// 功能：QQuickTumbler：判断是否为 Moving。
 // rea decompile_all
 // name: QQuickTumbler::isMoving
 // address: 0x1d7df8

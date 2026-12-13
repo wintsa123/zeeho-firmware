@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、__assert_fail 的调用。
 // rea decompile_all
 // name: add_name_to_object.isra.4
 // address: 0x104cc0

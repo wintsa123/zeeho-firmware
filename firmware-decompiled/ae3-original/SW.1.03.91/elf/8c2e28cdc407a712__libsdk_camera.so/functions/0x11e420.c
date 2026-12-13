@@ -1,3 +1,4 @@
+// 功能：SortedVector：执行赋值操作。
 // rea decompile_all
 // name: android::SortedVector<android::key_value_pair_t<android::String8,_android::String8>_>::operator=
 // address: 0x11e420

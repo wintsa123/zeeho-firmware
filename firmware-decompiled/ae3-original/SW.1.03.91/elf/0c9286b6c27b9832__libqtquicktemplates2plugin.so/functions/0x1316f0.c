@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControl::accessibilityActiveChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControl::accessibilityActiveChanged
 // address: 0x1316f0

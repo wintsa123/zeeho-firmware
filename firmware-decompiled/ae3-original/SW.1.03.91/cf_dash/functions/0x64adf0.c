@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、impl 的调用。
 // rea decompile_all
 // name: QtPrivate::QFunctorSlotObject<ThemeObserver::onThemeChanged(int)::{lambda()#1},0,QtPrivate::List<>,void>::impl
 // address: 0x64adf0

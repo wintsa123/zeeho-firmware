@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：注册 TouchDevice。
 // rea decompile_all
 // name: QWindowSystemInterface::registerTouchDevice
 // address: 0x1f67b4

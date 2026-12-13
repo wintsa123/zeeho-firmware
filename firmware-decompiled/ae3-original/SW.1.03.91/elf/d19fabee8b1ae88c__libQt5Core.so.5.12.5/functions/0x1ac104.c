@@ -1,3 +1,4 @@
+// 功能：析构 QFutureInterfaceBase 对象。
 // rea decompile_all
 // name: QFutureInterfaceBase::~QFutureInterfaceBase
 // address: 0x1ac104

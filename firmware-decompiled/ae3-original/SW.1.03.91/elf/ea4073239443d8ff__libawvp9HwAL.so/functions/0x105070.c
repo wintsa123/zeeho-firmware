@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9Setmbmi。
 // rea decompile_all
 // name: Vp9Setmbmi
 // address: 0x105070

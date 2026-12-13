@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_GetFreePos。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_GetFreePos
 // address: 0x1ecbf0

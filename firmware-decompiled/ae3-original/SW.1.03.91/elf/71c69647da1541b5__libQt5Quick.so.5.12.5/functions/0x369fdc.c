@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 dragMarginChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::dragMarginChanged
 // address: 0x369fdc

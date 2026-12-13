@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathQuad 的 controlYChanged 信号。
 // rea decompile_all
 // name: QQuickPathQuad::controlYChanged
 // address: 0x257a1c

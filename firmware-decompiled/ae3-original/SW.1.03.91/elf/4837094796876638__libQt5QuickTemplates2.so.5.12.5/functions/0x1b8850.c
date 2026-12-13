@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::availableHeight。
 // rea decompile_all
 // name: QQuickPopup::availableHeight
 // address: 0x1b8850

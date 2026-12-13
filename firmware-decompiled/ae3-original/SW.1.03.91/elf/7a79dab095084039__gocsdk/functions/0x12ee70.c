@@ -1,3 +1,4 @@
+// 功能：发送 single_signal_battery_roam_service。
 // rea decompile_all
 // name: send_single_signal_battery_roam_service
 // address: 0x12ee70

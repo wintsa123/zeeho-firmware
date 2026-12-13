@@ -1,3 +1,4 @@
+// 功能：调用 QQuickControlPrivate::itemImplicitWidthChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001c6ffc
 // address: 0x1c6ffc

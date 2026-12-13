@@ -1,3 +1,4 @@
+// 功能：将调用转交给 labelChanged。
 // rea decompile_all
 // name: QQuickGroupBox::labelChanged
 // address: 0x1861c0

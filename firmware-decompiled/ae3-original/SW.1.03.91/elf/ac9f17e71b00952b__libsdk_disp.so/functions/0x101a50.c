@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hwd_init。
 // rea decompile_all
 // name: android::HwDisplay::hwd_init
 // address: 0x101a50

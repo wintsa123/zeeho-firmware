@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_base16_encode_update、fwrite 的调用。
 // rea decompile_all
 // name: FUN_00401120
 // address: 0x401120

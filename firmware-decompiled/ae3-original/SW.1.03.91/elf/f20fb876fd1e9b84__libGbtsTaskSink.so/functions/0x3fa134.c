@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_user_passkey_request_neg_rsp 的调用。
 // rea decompile_all
 // name: CsrBtCmSmUserPasskeyRequestNegResHandler
 // address: 0x3fa134

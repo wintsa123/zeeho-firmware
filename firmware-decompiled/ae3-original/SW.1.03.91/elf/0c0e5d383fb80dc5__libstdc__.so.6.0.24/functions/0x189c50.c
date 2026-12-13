@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_get_globals_fast，不传入参数。
 // rea decompile_all
 // name: __cxa_get_globals_fast
 // address: 0x189c50

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_CTX_get0_policy_tree。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_CTX_get0_policy_tree
 // address: 0x41e9e0

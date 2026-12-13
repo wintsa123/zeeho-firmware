@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcLangSetHash 的调用。
 // rea decompile_all
 // name: FcPatternHash
 // address: 0x11b768

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_STRING_set0。
 // rea decompile_all
 // name: ASN1_STRING_set0
 // address: 0x199220

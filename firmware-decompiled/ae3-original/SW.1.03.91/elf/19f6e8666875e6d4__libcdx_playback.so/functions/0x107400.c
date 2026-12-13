@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompStreamFrameNum 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompStreamFrameNum
 // address: 0x107400

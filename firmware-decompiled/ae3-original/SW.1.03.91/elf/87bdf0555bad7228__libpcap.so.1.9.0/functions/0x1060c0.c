@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bpf_validate，不传入参数。
 // rea decompile_all
 // name: bpf_validate
 // address: 0x1060c0

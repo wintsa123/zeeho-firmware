@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS7_SIGNER_INFO_get0_algs、PKCS7_RECIP_INFO_get0_alg 的调用。
 // rea decompile_all
 // name: FUN_002ab2cc
 // address: 0x2ab2cc

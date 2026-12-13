@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLine::leadingIncluded。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLine::leadingIncluded
 // address: 0x2139b0

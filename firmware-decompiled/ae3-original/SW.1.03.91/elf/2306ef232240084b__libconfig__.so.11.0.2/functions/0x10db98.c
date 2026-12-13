@@ -1,3 +1,4 @@
+// 功能：Setting：判断是否为 Root。
 // rea decompile_all
 // name: libconfig::Setting::isRoot
 // address: 0x10db98

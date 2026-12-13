@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_erase 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<llvm::Bifrost::FamId,llvm::Bifrost::FamId,std::_Identity<llvm::Bifrost::FamId>,std::less<llvm::Bifrost::FamId>,std::allocator<llvm::Bifrost::FamId>>::_M_erase
 // address: 0x68a5f0

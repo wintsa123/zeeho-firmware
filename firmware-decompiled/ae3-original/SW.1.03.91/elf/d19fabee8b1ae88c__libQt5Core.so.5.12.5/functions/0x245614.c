@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QChar::mirroredChar。
 // rea decompile_all
 // name: FUN_00245614
 // address: 0x245614

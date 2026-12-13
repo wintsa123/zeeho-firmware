@@ -1,3 +1,4 @@
+// 功能：调用 QQuickToolBar::positionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e8d88
 // address: 0x1e8d88

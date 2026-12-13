@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、__xstat 的调用。
 // rea decompile_all
 // name: getdate_r
 // address: 0x1909b0

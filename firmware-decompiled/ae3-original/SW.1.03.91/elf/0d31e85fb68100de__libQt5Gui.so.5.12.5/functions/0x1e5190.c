@@ -1,3 +1,4 @@
+// 功能：QRegion：设置 Rects。
 // rea decompile_all
 // name: QRegion::setRects
 // address: 0x1e5190

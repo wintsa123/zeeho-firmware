@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::textOption。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::textOption
 // address: 0x205e30

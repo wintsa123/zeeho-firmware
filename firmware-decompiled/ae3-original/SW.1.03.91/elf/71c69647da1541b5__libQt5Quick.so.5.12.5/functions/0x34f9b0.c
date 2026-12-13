@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x574) 的值。
 // rea decompile_all
 // name: QQuickItemView::cacheBuffer
 // address: 0x34f9b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00112574。
 // rea decompile_all
 // name: fuse_reply_err
 // address: 0x112740

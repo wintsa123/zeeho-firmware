@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_prepare。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_prepare
 // address: 0x11a910

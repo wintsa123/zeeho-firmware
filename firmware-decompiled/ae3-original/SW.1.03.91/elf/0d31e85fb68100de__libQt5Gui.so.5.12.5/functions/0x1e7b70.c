@@ -1,3 +1,4 @@
+// 功能：将调用转交给 yellowF。
 // rea decompile_all
 // name: QColor::yellowF
 // address: 0x1e7b70

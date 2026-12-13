@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: FUN_0044b9f4
 // address: 0x44b9f4

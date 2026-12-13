@@ -1,3 +1,4 @@
+// 功能：发出 QQuickListView 的 spacingChanged 信号。
 // rea decompile_all
 // name: QQuickListView::spacingChanged
 // address: 0x35a1c0

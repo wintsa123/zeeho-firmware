@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inet_ntop。
 // rea decompile_all
 // name: xtables_ip6addr_to_numeric
 // address: 0x105f98

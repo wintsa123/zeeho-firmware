@@ -1,3 +1,4 @@
+// 功能：发出 QMovie 的 finished 信号。
 // rea decompile_all
 // name: QMovie::finished
 // address: 0x261060

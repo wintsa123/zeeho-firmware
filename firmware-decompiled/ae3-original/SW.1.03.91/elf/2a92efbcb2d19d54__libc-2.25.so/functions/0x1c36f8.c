@@ -1,3 +1,4 @@
+// 功能：将 malloc(0x1000) 写入 DAT_00248608。
 // rea decompile_all
 // name: FUN_001c36f8
 // address: 0x1c36f8

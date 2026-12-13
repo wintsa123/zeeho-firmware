@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonValue::type。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonValue::type
 // address: 0x1b4e00

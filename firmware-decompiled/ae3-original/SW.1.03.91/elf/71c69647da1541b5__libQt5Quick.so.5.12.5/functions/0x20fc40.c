@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegion::subtracted。
 // rea decompile_all
 // name: <EXTERNAL>::QRegion::subtracted
 // address: 0x20fc40

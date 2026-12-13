@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scale。
 // rea decompile_all
 // name: QPainter::scale
 // address: 0x1efca0

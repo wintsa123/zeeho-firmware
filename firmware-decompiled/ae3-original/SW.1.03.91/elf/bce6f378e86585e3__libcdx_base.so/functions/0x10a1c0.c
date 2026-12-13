@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AwPalloc、CdxAtomicSet 的调用。
 // rea decompile_all
 // name: __CdxMetaCreate
 // address: 0x10a1c0

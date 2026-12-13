@@ -1,3 +1,4 @@
+// 功能：QMovie：设置 格式。
 // rea decompile_all
 // name: QMovie::setFormat
 // address: 0x2614e0

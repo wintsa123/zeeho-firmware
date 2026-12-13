@@ -1,3 +1,4 @@
+// 功能：QQuickPropertyChanges：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPropertyChanges::metaObject
 // address: 0x234be8

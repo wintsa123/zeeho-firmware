@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::copy、QImage 的调用。
 // rea decompile_all
 // name: QRasterPlatformPixmap::copy
 // address: 0x255f80

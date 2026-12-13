@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cfsetspeed。
 // rea decompile_all
 // name: <EXTERNAL>::cfsetspeed
 // address: 0x406cb0

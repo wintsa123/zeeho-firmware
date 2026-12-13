@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolvedScripts，不传入参数。
 // rea decompile_all
 // name: QQmlImports::resolvedScripts
 // address: 0x1af9a0

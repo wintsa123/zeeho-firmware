@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleTextInterface 对象。
 // rea decompile_all
 // name: QAccessibleTextInterface::~QAccessibleTextInterface
 // address: 0x1f0f20

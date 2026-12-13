@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 malloc_trim。
 // rea decompile_all
 // name: FUN_00171008
 // address: 0x171008

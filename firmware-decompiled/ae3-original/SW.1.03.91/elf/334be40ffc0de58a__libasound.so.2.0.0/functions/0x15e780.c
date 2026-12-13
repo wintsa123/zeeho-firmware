@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00158098、FUN_001580b4。
 // rea decompile_all
 // name: snd1_pcm_areas_from_buf
 // address: 0x15e780

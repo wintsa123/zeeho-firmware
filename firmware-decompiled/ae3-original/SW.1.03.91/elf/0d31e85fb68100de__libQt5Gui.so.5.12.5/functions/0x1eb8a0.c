@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hslHueF。
 // rea decompile_all
 // name: QColor::hslHueF
 // address: 0x1eb8a0

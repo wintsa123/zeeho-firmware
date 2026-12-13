@@ -1,3 +1,4 @@
+// 功能：QRegExpValidator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QRegExpValidator::metaObject
 // address: 0x3d9758

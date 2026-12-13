@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_ebo_helper 对象。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<0,std::allocator<mmi::utils::CFPromise<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>>,true>::~_Sp_ebo_helper
 // address: 0x236200

@@ -1,3 +1,4 @@
+// 功能：析构 QDynamicMetaObjectData 对象。
 // rea decompile_all
 // name: QDynamicMetaObjectData::~QDynamicMetaObjectData
 // address: 0x2e1e14

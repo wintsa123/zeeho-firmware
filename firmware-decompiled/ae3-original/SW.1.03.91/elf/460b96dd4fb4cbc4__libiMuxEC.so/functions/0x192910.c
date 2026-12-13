@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_verify_alarm_type，不传入参数。
 // rea decompile_all
 // name: ssl_verify_alarm_type
 // address: 0x192910

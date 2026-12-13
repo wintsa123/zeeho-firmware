@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 SnapPath。
 // rea decompile_all
 // name: android::CallbackNotifier::setSnapPath
 // address: 0x141ef0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00139c9c。
 // rea decompile_all
 // name: pixman_fill
 // address: 0x108fd4

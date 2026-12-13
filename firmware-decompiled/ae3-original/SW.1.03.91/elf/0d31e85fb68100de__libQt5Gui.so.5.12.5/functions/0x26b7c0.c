@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)this + 0x48) & 1 的值。
 // rea decompile_all
 // name: QFontInfo::underline
 // address: 0x26b7c0

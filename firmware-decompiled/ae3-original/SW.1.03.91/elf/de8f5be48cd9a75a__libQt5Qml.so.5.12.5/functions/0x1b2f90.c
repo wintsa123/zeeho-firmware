@@ -1,3 +1,4 @@
+// 功能：Script：创建 FromFileOrCache。
 // rea decompile_all
 // name: QV4::Script::createFromFileOrCache
 // address: 0x1b2f90

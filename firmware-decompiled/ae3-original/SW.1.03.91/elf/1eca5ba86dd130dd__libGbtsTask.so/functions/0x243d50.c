@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_set_enc_key_sizes，不传入参数。
 // rea decompile_all
 // name: sm_set_enc_key_sizes
 // address: 0x243d50

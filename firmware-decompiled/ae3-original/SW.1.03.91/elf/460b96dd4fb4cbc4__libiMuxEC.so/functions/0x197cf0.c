@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_THREADID_hash 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_THREADID_hash
 // address: 0x197cf0

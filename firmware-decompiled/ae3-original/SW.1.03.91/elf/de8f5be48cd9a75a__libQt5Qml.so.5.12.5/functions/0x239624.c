@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExecutionEngine::throwTypeError 的调用。
 // rea decompile_all
 // name: QV4::Object::checkedInstanceOf
 // address: 0x239624

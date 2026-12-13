@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CID_SendConnectCfm、CH_Close 的调用。
 // rea decompile_all
 // name: CID_FsmConnectAclAbort
 // address: 0x4db0dc

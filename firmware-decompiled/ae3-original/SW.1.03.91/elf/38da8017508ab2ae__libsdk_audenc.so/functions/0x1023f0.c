@@ -1,3 +1,4 @@
+// 功能：AudioEncThread：停止 Thread。
 // rea decompile_all
 // name: AutAudioEnc::AudioEncThread::stopThread
 // address: 0x1023f0

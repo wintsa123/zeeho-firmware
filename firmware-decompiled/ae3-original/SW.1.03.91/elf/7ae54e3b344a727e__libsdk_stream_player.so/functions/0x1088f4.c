@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 doDataVDecode 的调用。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::VDecordThread
 // address: 0x1088f4

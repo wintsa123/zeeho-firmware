@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_001130c0。
 // rea decompile_all
 // name: stdlog_get_dflt_chanspec
 // address: 0x100e4c

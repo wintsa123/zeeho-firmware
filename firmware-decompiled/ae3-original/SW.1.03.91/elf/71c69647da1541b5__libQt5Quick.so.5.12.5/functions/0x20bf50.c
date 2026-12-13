@@ -1,3 +1,4 @@
+// 功能：将调用转交给 autoScroll。
 // rea decompile_all
 // name: QQuickTextInput::autoScroll
 // address: 0x20bf50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 matches。
 // rea decompile_all
 // name: QShortcutMap::matches
 // address: 0x1df0a0

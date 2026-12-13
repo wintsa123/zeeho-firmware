@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QElapsedTimer::restart。
 // rea decompile_all
 // name: <EXTERNAL>::QElapsedTimer::restart
 // address: 0x118290

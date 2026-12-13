@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMovie::currentFrameNumber、QUrl::QUrl 的调用。
 // rea decompile_all
 // name: FUN_00347f44
 // address: 0x347f44

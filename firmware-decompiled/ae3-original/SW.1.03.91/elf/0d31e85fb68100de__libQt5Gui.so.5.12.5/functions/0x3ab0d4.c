@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 lVar2 偏移 0x23e 处的操作。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::opacityChanged
 // address: 0x3ab0d4

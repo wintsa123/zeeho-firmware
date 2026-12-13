@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_free、builtin_strncpy 的调用。
 // rea decompile_all
 // name: VeProcInfoReset
 // address: 0x1063a8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_toom_eval_dgr3_pm2、__gmpn_lshift 的调用。
 // rea decompile_all
 // name: __gmpn_toom43_mul
 // address: 0x13349c

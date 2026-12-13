@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_length_error 的调用。
 // rea decompile_all
 // name: std::vector<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>,std::allocator<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>>::_M_check_len
 // address: 0x1c1368

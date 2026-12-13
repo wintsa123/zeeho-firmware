@@ -1,3 +1,4 @@
+// 功能：调用 CacheManagerSeekTo 并返回其结果。
 // rea decompile_all
 // name: CacheManagerSeekTo
 // address: 0x103ba0

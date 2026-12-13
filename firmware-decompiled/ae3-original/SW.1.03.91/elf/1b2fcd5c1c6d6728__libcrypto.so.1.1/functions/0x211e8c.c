@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、OPENSSL_LH_doall_arg 的调用。
 // rea decompile_all
 // name: FUN_00211e8c
 // address: 0x211e8c

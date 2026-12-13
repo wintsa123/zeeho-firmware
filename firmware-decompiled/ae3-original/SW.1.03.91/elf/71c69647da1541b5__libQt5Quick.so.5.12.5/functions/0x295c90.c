@@ -1,3 +1,4 @@
+// 功能：调用 operator_delete 释放对象存储空间。
 // rea decompile_all
 // name: FUN_00295c90
 // address: 0x295c90

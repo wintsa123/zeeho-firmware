@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_config_search_definition。
 // rea decompile_all
 // name: <EXTERNAL>::snd_config_search_definition
 // address: 0x402830

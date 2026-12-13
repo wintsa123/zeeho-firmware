@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 rl_get_keymap_name。
 // rea decompile_all
 // name: FUN_00122474
 // address: 0x122474

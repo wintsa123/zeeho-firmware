@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_linear_get_index、snd1_pcm_linear_put_index 的调用。
 // rea decompile_all
 // name: FUN_001748b4
 // address: 0x1748b4

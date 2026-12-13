@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_toom_eval_pm2rexp、__gmpn_toom22_mul 的调用。
 // rea decompile_all
 // name: __gmpn_toom6h_mul
 // address: 0x134f5c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_fopen_index。
 // rea decompile_all
 // name: <EXTERNAL>::zip_fopen_index
 // address: 0x230340

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Avs2IsvalidQp
 // address: 0x10a1d0

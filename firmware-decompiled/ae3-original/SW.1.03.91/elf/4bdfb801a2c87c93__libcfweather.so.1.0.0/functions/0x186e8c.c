@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(this + 0x10) == 0 的值。
 // rea decompile_all
 // name: std::_Function_base::_M_empty
 // address: 0x186e8c

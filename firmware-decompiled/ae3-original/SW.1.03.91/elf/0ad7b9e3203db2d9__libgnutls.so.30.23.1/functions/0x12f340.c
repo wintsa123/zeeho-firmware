@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crl_set_crt_serial，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_crl_set_crt_serial
 // address: 0x12f340

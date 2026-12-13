@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::mapToScene、QDropEvent::QDropEvent 的调用。
 // rea decompile_all
 // name: FUN_003399a8
 // address: 0x3399a8

@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<mmi::wifi::WiFiNetwork,std::allocator<mmi::wifi::WiFiNetwork>>::_M_deallocate
 // address: 0x185490

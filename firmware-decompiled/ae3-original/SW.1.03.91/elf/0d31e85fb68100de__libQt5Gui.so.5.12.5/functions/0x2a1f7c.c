@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 DocumentLayout。
 // rea decompile_all
 // name: QTextDocument::setDocumentLayout
 // address: 0x2a1f7c

@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 TextOption。
 // rea decompile_all
 // name: QTextLayout::setTextOption
 // address: 0x1e4bb0

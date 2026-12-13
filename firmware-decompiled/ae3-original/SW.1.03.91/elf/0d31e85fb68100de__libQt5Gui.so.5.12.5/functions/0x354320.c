@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRadialGradient::center、QRadialGradient::centerRadius 的调用。
 // rea decompile_all
 // name: QPdfEnginePrivate::generateRadialGradientShader
 // address: 0x354320

@@ -1,3 +1,4 @@
+// 功能：构造 QSGFlatColorMaterial 对象。
 // rea decompile_all
 // name: QSGFlatColorMaterial::QSGFlatColorMaterial
 // address: 0x272030

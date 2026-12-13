@@ -1,3 +1,4 @@
+// 功能：QFileSystemWatcher：添加 Path。
 // rea decompile_all
 // name: QFileSystemWatcher::addPath
 // address: 0x27cf60

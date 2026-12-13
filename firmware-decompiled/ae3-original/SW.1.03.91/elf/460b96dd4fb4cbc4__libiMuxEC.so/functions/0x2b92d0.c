@@ -1,3 +1,4 @@
+// 功能：调用 X509at_get_attr_by_OBJ 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_get_attr_by_OBJ
 // address: 0x2b92d0

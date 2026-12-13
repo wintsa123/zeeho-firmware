@@ -1,3 +1,4 @@
+// 功能：QOpenGLPixelTransferOptions：设置 RowLength。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::setRowLength
 // address: 0x3bebf0

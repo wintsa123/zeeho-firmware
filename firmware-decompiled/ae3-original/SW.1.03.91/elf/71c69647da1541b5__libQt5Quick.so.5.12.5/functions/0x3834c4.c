@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::nextNode 的调用。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectMaterial::cleanupMaterialCache
 // address: 0x3834c4

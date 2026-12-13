@@ -1,3 +1,4 @@
+// 功能：析构 BaseService 对象。
 // rea decompile_all
 // name: mmi::utils::BaseService::~BaseService
 // address: 0x13bf5c

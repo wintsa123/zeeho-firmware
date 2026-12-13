@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wclrtobot。
 // rea decompile_all
 // name: <EXTERNAL>::wclrtobot
 // address: 0x1034b0

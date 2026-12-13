@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0021b8ec，不传入参数。
 // rea decompile_all
 // name: QTimeZone::ianaIdToWindowsId
 // address: 0x218850

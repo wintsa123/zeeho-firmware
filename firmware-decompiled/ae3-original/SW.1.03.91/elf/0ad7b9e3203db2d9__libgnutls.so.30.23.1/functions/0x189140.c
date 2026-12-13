@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crl_export2、gnutls_x509_crl_import 的调用。
 // rea decompile_all
 // name: FUN_00189140
 // address: 0x189140

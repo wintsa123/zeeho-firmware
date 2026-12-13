@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QJsonValue::~QJsonValue。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonValue::~QJsonValue
 // address: 0x1b3a80

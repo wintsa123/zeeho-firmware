@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_init、cms_DigestAlgorithm_find_ctx 的调用。
 // rea decompile_all
 // name: cms_DigestedData_do_final
 // address: 0x2d0750

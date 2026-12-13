@@ -1,3 +1,4 @@
+// 功能：将调用转交给 data，不传入参数。
 // rea decompile_all
 // name: QQuickItemPrivate::data
 // address: 0x209990

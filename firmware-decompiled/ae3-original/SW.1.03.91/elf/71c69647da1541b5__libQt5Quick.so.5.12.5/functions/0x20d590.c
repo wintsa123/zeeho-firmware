@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：查找 CursorItem。
 // rea decompile_all
 // name: QQuickWindowPrivate::findCursorItem
 // address: 0x20d590

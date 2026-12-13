@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sub、add 的调用。
 // rea decompile_all
 // name: dlag5
 // address: 0x1074c0

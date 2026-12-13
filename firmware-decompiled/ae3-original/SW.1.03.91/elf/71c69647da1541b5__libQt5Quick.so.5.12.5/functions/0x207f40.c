@@ -1,3 +1,4 @@
+// 功能：QQuickPathCubic：设置 RelativeControl1Y。
 // rea decompile_all
 // name: QQuickPathCubic::setRelativeControl1Y
 // address: 0x207f40

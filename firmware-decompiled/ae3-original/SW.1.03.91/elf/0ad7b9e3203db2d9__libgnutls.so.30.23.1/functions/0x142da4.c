@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_00282f98 是否为空。
 // rea decompile_all
 // name: _gnutls_log
 // address: 0x142da4

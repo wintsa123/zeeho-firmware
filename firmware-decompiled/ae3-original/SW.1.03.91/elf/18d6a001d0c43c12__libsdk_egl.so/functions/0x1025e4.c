@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 search_sync、gettimeofday 的调用。
 // rea decompile_all
 // name: info_aframe
 // address: 0x1025e4

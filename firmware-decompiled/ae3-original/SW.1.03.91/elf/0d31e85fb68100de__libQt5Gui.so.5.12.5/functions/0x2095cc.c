@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 createPlatformIntegration、QHighDpiScaling::updateHighDpiScaling 的调用。
 // rea decompile_all
 // name: QGuiApplicationPrivate::eventDispatcherReady
 // address: 0x2095cc

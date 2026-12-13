@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathCubic 的 control2XChanged 信号。
 // rea decompile_all
 // name: QQuickPathCubic::control2XChanged
 // address: 0x257a80

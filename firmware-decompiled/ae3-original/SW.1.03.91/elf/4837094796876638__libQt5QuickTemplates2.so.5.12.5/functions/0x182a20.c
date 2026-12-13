@@ -1,3 +1,4 @@
+// 功能：将调用转交给 replaceEnterChanged。
 // rea decompile_all
 // name: QQuickStackView::replaceEnterChanged
 // address: 0x182a20

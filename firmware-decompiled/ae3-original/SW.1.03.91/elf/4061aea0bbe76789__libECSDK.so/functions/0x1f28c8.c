@@ -1,3 +1,4 @@
+// 功能：IECCallback：处理 OTAUpdateError 事件。
 // rea decompile_all
 // name: CarbitECSDK::IECCallback::onOTAUpdateError
 // address: 0x1f28c8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_format_physical_width。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_format_physical_width
 // address: 0x403610

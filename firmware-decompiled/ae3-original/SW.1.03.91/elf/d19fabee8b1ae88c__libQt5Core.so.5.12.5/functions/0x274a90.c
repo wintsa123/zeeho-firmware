@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QUrlQuery::allQueryItemValues。
 // rea decompile_all
 // name: FUN_00274a90
 // address: 0x274a90

@@ -1,3 +1,4 @@
+// 功能：调用 pthread_rwlock_unlock 并返回其结果。
 // rea decompile_all
 // name: FUN_001eacc0
 // address: 0x1eacc0

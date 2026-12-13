@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSupportAOAHID。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isSupportAOAHID
 // address: 0x1e9f70

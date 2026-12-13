@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSDeviceIntegration::createDisplay。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSDeviceIntegration::createDisplay
 // address: 0x103bd0

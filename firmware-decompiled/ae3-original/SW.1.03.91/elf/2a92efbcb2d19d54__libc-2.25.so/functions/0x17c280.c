@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、rawmemchr 的调用。
 // rea decompile_all
 // name: argz_replace
 // address: 0x17c280

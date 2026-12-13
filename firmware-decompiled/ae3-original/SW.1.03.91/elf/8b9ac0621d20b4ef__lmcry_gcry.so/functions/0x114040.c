@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtiConstructFinalize，不传入参数。
 // rea decompile_all
 // name: wtiConstructFinalize
 // address: 0x114040

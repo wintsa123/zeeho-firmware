@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Lsp_lsf2、AudioG729norm_l 的调用。
 // rea decompile_all
 // name: Qua_lsp
 // address: 0x109a78

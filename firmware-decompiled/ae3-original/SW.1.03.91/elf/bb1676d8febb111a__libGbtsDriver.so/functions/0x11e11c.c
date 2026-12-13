@@ -1,3 +1,4 @@
+// 功能：启动 auth_from_server_query。
 // rea decompile_all
 // name: start_auth_from_server_query
 // address: 0x11e11c

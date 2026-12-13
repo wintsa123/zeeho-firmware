@@ -1,3 +1,4 @@
+// 功能：QFont：设置 StrikeOut。
 // rea decompile_all
 // name: QFont::setStrikeOut
 // address: 0x26ce44

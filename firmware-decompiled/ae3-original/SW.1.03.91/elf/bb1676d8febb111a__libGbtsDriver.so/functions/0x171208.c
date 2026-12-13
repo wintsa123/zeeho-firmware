@@ -1,3 +1,4 @@
+// 功能：读取 goc_random。
 // rea decompile_all
 // name: get_goc_random
 // address: 0x171208

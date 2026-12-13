@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：通知 FirmwareVersionTo4G。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::notifyFirmwareVersionTo4G
 // address: 0x1abee4

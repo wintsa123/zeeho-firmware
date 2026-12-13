@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：停止 ListeningRecorderData。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::stopListeningRecorderData
 // address: 0x155df0

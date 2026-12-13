@@ -1,3 +1,4 @@
+// 功能：读取 pair_list_index_arry。
 // rea decompile_all
 // name: read_pair_list_index_arry
 // address: 0x2504e0

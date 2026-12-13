@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_sha1、X509_pubkey_digest 的调用。
 // rea decompile_all
 // name: OCSP_RESPID_match
 // address: 0x2397e4

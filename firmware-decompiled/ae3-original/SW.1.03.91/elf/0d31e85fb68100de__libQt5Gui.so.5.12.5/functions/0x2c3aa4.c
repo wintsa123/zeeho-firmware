@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002c3758。
 // rea decompile_all
 // name: QTextImageHandler::image
 // address: 0x2c3aa4

@@ -1,3 +1,4 @@
+// 功能：QSGDistanceFieldTextMaterial：创建 Shader。
 // rea decompile_all
 // name: QSGDistanceFieldTextMaterial::createShader
 // address: 0x287b40

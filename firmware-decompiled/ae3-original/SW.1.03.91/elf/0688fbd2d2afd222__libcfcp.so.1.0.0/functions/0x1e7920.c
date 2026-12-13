@@ -1,3 +1,4 @@
+// 功能：vector：判断是否为空。
 // rea decompile_all
 // name: std::vector<std::pair<std::__cxx11::string,unsigned_int>,std::allocator<std::pair<std::__cxx11::string,unsigned_int>>>::empty
 // address: 0x1e7920

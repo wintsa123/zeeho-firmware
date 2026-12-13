@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、snprintf 的调用。
 // rea decompile_all
 // name: atbm_set_freq_temp
 // address: 0x171c58

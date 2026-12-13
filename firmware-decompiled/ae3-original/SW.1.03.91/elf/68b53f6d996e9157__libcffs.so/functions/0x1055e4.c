@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、std::__throw_out_of_range_fmt 的调用。
 // rea decompile_all
 // name: std::__cxx11::string::_M_check
 // address: 0x1055e4

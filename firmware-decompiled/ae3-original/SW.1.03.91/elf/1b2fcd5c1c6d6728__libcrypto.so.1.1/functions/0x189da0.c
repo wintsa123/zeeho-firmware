@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_put_object、ASN1_put_eoc 的调用。
 // rea decompile_all
 // name: FUN_00189da0
 // address: 0x189da0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Glyph_Copy、FT_Stroker_ParseOutline 的调用。
 // rea decompile_all
 // name: FT_Glyph_Stroke
 // address: 0x11b288

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hash_table_new，不传入参数。
 // rea decompile_all
 // name: hash_table_new
 // address: 0x197ca0

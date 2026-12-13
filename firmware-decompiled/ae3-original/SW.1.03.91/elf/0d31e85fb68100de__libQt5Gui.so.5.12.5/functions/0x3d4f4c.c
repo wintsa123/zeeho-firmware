@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformMenu 的 aboutToShow 信号。
 // rea decompile_all
 // name: QPlatformMenu::aboutToShow
 // address: 0x3d4f4c

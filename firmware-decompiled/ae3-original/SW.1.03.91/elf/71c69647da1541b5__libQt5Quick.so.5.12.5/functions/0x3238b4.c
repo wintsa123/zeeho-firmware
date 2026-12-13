@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 draggingChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::draggingChanged
 // address: 0x3238b4

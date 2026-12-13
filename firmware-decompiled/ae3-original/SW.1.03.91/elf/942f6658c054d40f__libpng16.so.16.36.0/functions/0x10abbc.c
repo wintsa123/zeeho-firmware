@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x288 处的字段。
 // rea decompile_all
 // name: png_get_io_chunk_type
 // address: 0x10abbc

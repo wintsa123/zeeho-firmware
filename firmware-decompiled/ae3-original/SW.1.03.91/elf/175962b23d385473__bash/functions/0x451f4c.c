@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 array_create_element 的调用。
 // rea decompile_all
 // name: array_rshift
 // address: 0x451f4c

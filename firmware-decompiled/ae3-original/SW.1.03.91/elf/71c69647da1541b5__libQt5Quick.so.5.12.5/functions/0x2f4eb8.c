@@ -1,3 +1,4 @@
+// 功能：发出 QQuickText 的 topPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickText::topPaddingChanged
 // address: 0x2f4eb8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；反编译遇到无效指令，控制流可能截断。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformNativeInterface::nativeResourceFunctionForWindow
 // address: 0x1f6fb0

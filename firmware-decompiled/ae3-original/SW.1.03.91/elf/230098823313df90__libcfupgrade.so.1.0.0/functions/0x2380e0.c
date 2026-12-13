@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“Failed to sync files”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::executeSocUpgrade
 // address: 0x2380e0

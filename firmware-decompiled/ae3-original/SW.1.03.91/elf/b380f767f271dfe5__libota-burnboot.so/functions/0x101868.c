@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 checkBoot0Sum、check_is_ubi 的调用。
 // rea decompile_all
 // name: burnNandBoot0
 // address: 0x101868

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dispatchEvent。
 // rea decompile_all
 // name: QShortcutMap::dispatchEvent
 // address: 0x1e9c40

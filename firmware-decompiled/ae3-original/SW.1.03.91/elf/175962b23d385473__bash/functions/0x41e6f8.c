@@ -1,3 +1,4 @@
+// 功能：清除 shell_input_line。
 // rea decompile_all
 // name: clear_shell_input_line
 // address: 0x41e6f8

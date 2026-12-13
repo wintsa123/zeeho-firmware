@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、__libc_alloc_buffer_create_failure 的调用。
 // rea decompile_all
 // name: FUN_00103a18
 // address: 0x103a18

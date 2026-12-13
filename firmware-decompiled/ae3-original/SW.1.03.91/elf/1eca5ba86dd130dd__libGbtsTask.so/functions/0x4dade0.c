@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FLOW_DataRead、L2CA_DataReadInd 的调用。
 // rea decompile_all
 // name: CID_DataReadInd
 // address: 0x4dade0

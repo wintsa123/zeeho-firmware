@@ -1,3 +1,4 @@
+// 功能：创建 remote_socket。
 // rea decompile_all
 // name: create_remote_socket
 // address: 0x1eddc0

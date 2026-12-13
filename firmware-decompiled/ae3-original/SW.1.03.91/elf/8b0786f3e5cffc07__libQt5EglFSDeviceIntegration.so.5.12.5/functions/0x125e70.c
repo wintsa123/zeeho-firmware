@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTransform::type。
 // rea decompile_all
 // name: <EXTERNAL>::QTransform::type
 // address: 0x125e70

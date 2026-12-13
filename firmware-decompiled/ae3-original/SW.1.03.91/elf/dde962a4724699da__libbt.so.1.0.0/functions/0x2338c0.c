@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFSharedState<std::__cxx11::string>>::shared_ptr<std::allocator<mmi::utils::CFSharedState<std::__cxx11::string>>,std::shared_ptr<mmi::utils::CFTaskRunner>&>
 // address: 0x2338c0

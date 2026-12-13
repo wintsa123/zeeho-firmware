@@ -1,3 +1,4 @@
+// 功能：重置 shell_mode。
 // rea decompile_all
 // name: reset_shell_mode
 // address: 0x12af10

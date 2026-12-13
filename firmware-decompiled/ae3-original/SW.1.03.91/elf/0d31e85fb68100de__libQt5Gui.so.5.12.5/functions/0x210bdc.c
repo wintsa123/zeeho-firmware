@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 VulkanInstance。
 // rea decompile_all
 // name: QWindow::setVulkanInstance
 // address: 0x210bdc

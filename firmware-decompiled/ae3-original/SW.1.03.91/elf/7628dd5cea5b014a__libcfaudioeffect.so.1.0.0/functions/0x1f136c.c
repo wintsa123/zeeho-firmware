@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>>::destroy<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>
 // address: 0x1f136c

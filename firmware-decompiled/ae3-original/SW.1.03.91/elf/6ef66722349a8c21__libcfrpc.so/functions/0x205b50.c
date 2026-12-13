@@ -1,3 +1,4 @@
+// 功能：构造 outstanding_work_t 对象。
 // rea decompile_all
 // name: asio::execution::detail::outstanding_work_t<0>::outstanding_work_t
 // address: 0x205b50

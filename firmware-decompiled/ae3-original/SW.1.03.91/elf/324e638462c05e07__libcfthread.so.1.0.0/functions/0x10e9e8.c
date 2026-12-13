@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 end、back 的调用。
 // rea decompile_all
 // name: FUN_0010e9e8
 // address: 0x10e9e8

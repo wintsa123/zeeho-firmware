@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__const_get<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>
 // address: 0x1a2c1c

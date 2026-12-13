@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>::size
 // address: 0x19dc28

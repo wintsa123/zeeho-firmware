@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 InputAction。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendInputAction
 // address: 0x1f9a90

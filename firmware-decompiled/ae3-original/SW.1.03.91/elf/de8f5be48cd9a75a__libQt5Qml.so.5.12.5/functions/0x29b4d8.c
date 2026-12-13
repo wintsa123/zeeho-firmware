@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、reserve 的调用。
 // rea decompile_all
 // name: FUN_0029b4d8
 // address: 0x29b4d8

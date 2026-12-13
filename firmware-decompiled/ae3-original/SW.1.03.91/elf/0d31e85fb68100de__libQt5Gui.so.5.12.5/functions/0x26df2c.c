@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLower_helper、QtPrivate::QStringList_contains 的调用。
 // rea decompile_all
 // name: QFont::insertSubstitution
 // address: 0x26df2c

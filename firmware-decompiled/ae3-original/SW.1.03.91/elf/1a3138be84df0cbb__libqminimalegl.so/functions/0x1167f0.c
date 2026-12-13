@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_addBitmapToPath。
 // rea decompile_all
 // name: <EXTERNAL>::qt_addBitmapToPath
 // address: 0x1167f0

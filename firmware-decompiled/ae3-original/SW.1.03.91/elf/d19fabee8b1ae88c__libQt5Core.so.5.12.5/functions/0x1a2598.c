@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextStream::QTextStream 的调用。
 // rea decompile_all
 // name: FUN_001a2598
 // address: 0x1a2598

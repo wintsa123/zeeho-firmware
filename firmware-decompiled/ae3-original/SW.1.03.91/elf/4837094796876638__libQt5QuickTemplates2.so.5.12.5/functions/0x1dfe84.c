@@ -1,3 +1,4 @@
+// 功能：发出 QQuickOverlay 的 released 信号。
 // rea decompile_all
 // name: QQuickOverlay::released
 // address: 0x1dfe84

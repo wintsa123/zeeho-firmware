@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0027caf0。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_add1_host
 // address: 0x27cec0

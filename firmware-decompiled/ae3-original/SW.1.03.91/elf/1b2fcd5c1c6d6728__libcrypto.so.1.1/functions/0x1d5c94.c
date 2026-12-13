@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_copy 的调用。
 // rea decompile_all
 // name: FUN_001d5c94
 // address: 0x1d5c94

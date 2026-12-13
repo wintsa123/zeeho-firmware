@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 RequestUpgradeInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleRequestUpgradeInfo
 // address: 0x239b40

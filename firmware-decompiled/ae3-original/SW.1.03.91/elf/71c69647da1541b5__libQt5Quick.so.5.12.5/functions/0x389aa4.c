@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSprite 的 reverseChanged 信号。
 // rea decompile_all
 // name: QQuickSprite::reverseChanged
 // address: 0x389aa4

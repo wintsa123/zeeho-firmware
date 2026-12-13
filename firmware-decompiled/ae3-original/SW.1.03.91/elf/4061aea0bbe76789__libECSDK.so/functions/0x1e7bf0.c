@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 RegisterCarUuid。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendRegisterCarUuid
 // address: 0x1e7bf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fdopen。
 // rea decompile_all
 // name: FUN_001ecfc4
 // address: 0x1ecfc4

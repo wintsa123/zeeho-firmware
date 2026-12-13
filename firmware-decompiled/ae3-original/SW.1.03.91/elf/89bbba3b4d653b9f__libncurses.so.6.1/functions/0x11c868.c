@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vwprintw 的调用。
 // rea decompile_all
 // name: wprintw
 // address: 0x11c868

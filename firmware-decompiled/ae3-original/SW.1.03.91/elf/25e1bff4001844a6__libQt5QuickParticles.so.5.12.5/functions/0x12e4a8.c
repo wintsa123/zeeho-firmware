@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::QUrl、QQuickPixmap::QQuickPixmap 的调用。
 // rea decompile_all
 // name: FUN_0012e4a8
 // address: 0x12e4a8

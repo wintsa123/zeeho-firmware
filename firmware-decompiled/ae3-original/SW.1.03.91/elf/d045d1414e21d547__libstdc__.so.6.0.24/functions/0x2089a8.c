@@ -1,3 +1,4 @@
+// 功能：调用 getc 并返回其结果。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<char,std::char_traits<char>>::syncgetc
 // address: 0x2089a8

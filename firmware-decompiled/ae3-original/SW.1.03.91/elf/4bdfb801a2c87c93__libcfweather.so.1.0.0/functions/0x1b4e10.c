@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::weather::WeatherInfo,std::allocator<mmi::weather::WeatherInfo>,mmi::weather::WeatherInfo_const&>
 // address: 0x1b4e10

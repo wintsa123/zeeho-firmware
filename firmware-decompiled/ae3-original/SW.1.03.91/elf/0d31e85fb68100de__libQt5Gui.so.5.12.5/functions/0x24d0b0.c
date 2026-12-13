@@ -1,3 +1,4 @@
+// 功能：QPictureIO：设置 格式。
 // rea decompile_all
 // name: QPictureIO::setFormat
 // address: 0x24d0b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newDateObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newDateObject
 // address: 0x1b0990

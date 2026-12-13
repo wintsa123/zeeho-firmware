@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::_Head_base<1ul,std::_Placeholder<1>,true>::_Head_base
 // address: 0x1efa30

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DH_generate_parameters_ex。
 // rea decompile_all
 // name: <EXTERNAL>::DH_generate_parameters_ex
 // address: 0x419760

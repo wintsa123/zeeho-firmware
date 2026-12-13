@@ -1,3 +1,4 @@
+// 功能：将调用转交给 weight。
 // rea decompile_all
 // name: QFont::weight
 // address: 0x1e8f40

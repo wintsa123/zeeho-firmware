@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qstrnicmp 的调用。
 // rea decompile_all
 // name: QEglFSIntegration::nativeResourceFunctionForContext
 // address: 0x12dec4

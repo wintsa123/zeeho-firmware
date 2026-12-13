@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 imux_log、np_set_notify_callback 的调用。
 // rea decompile_all
 // name: FUN_001b2c08
 // address: 0x1b2c08

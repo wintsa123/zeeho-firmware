@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_destroy_data_aux，不传入参数。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::_M_destroy_data_aux
 // address: 0x10d220

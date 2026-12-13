@@ -1,3 +1,4 @@
+// 功能：certificate_credentials：设置 x509_key。
 // rea decompile_all
 // name: gnutls::certificate_credentials::set_x509_key
 // address: 0x109d4c

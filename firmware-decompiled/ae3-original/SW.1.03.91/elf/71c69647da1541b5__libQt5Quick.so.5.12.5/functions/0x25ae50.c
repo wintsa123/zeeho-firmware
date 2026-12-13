@@ -1,3 +1,4 @@
+// 功能：QQuickPath：创建 Path。
 // rea decompile_all
 // name: QQuickPath::createPath
 // address: 0x25ae50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001e1c8c，不传入参数。
 // rea decompile_all
 // name: std::iostream_category
 // address: 0x1e1d14

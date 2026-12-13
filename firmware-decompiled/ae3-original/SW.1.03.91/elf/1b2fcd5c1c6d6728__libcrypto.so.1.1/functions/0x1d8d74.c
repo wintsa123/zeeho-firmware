@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_bin2bn 的调用。
 // rea decompile_all
 // name: EC_GROUP_new_from_ecparameters
 // address: 0x1d8d74

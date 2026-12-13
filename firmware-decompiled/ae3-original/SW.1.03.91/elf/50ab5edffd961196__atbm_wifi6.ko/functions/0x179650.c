@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_sdio_thread_state 的调用。
 // rea decompile_all
 // name: FUN_00179650
 // address: 0x179650

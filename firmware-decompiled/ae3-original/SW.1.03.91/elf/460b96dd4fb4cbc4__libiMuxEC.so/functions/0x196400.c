@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_set_client_disabled，不传入参数。
 // rea decompile_all
 // name: ssl_set_client_disabled
 // address: 0x196400

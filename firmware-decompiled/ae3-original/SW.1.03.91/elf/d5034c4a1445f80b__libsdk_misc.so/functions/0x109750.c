@@ -1,3 +1,4 @@
+// 功能：调用 typeCode 并返回其结果。
 // rea decompile_all
 // name: android::TypeCode::typeCode
 // address: 0x109750

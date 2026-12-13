@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AppStatusScreenUnlocked。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAppStatusScreenUnlocked
 // address: 0x1e6080

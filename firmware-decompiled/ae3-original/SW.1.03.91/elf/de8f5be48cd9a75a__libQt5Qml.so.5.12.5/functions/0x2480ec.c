@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Heap::String::simplifyString 的调用。
 // rea decompile_all
 // name: QV4::CppStackFrame::function
 // address: 0x2480ec

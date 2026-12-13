@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 LevelofDetailBias。
 // rea decompile_all
 // name: QOpenGLTexture::setLevelofDetailBias
 // address: 0x3b9474

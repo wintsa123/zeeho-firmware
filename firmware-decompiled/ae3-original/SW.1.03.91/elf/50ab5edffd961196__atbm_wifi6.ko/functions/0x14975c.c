@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kthread_create_on_node 的调用。
 // rea decompile_all
 // name: FUN_0014975c
 // address: 0x14975c

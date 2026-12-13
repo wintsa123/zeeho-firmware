@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECStatusMessage 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECStatusMessage
 // address: 0x147120

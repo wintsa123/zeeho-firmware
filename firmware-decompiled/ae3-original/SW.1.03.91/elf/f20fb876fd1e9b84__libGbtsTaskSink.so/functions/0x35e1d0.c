@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_is_uart_log_file，不传入参数。
 // rea decompile_all
 // name: is_goc_log2file
 // address: 0x35e1d0

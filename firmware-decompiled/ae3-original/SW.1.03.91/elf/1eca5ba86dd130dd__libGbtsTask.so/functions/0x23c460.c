@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_attr_exe_set，不传入参数。
 // rea decompile_all
 // name: att_attr_exe_set
 // address: 0x23c460

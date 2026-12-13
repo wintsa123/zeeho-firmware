@@ -1,3 +1,4 @@
+// 功能：QQuickToolSeparator：判断是否为 Horizontal。
 // rea decompile_all
 // name: QQuickToolSeparator::isHorizontal
 // address: 0x1d6a4c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontDialogOptions::setWindowTitle。
 // rea decompile_all
 // name: <EXTERNAL>::QFontDialogOptions::setWindowTitle
 // address: 0x10b490

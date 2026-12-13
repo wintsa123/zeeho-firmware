@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableView 的 delegateChanged 信号。
 // rea decompile_all
 // name: QQuickTableView::delegateChanged
 // address: 0x3624a0

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x38 处的字段。
 // rea decompile_all
 // name: libconfig_yyget_leng
 // address: 0x106004

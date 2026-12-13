@@ -1,3 +1,4 @@
+// 功能：wstring：获取底层数据的指针。
 // rea decompile_all
 // name: std::__cxx11::wstring::data
 // address: 0x3d0868

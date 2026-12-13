@@ -1,3 +1,4 @@
+// 功能：添加 Device。
 // rea decompile_all
 // name: addDevice
 // address: 0x2e4848

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectWordAtPos。
 // rea decompile_all
 // name: QQuickTextInputPrivate::selectWordAtPos
 // address: 0x20d540

@@ -1,3 +1,4 @@
+// 功能：处理 HfCind。
 // rea decompile_all
 // name: handleHfCind
 // address: 0x238b40

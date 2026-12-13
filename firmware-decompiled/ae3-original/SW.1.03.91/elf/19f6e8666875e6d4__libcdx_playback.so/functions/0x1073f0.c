@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompGetStatus 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompGetStatus
 // address: 0x1073f0

@@ -1,3 +1,4 @@
+// 功能：调用 CdxStreamCreate 并返回其结果。
 // rea decompile_all
 // name: CdxStreamCreate
 // address: 0x103d90

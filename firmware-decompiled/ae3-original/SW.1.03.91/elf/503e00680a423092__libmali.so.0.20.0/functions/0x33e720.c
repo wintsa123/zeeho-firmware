@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_destroy、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: FUN_0033e720
 // address: 0x33e720

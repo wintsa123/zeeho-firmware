@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 genlmsg_attrdata。
 // rea decompile_all
 // name: <EXTERNAL>::genlmsg_attrdata
 // address: 0x405180

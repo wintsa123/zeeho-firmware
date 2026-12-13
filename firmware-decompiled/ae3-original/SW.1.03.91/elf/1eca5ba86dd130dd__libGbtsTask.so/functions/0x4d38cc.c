@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DM_SendStandardCommandComplete 的调用。
 // rea decompile_all
 // name: dm_acl_write_cached_page_mode
 // address: 0x4d38cc

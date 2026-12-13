@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：处理 SystemInfoEvent。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::handleSystemInfoEvent
 // address: 0x1a9bc0

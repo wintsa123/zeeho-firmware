@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattDbAccessWriteInd 消息。
 // rea decompile_all
 // name: CsrBtGattDbAccessWriteIndSer
 // address: 0x4788e0

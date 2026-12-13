@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSdcRfcExtendedSearchReq 消息。
 // rea decompile_all
 // name: CsrBtCmSdcRfcExtendedSearchReqSer
 // address: 0x43396c

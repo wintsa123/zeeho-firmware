@@ -1,3 +1,4 @@
+// 功能：析构 QTextFrame 对象。
 // rea decompile_all
 // name: QTextFrame::~QTextFrame
 // address: 0x1ed840

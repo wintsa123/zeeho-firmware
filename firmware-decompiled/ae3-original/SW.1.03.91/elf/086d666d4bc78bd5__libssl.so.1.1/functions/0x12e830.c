@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x18 处的字段。
 // rea decompile_all
 // name: SSL_CIPHER_get_protocol_id
 // address: 0x12e830

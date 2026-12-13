@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __printf_chk 的调用。
 // rea decompile_all
 // name: FUN_00115708
 // address: 0x115708

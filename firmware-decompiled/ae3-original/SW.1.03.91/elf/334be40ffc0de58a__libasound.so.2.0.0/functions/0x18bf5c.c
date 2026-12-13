@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd_pcm_direct_slave_recover。
 // rea decompile_all
 // name: FUN_0018bf5c
 // address: 0x18bf5c

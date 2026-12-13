@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplication::addLibraryPath、QFactoryLoader::keyMap 的调用。
 // rea decompile_all
 // name: QPlatformThemeFactory::keys
 // address: 0x202010

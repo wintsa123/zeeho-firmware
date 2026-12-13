@@ -1,3 +1,4 @@
+// 功能：析构 QQmlBinding 对象。
 // rea decompile_all
 // name: QQmlBinding::~QQmlBinding
 // address: 0x1ae6a0

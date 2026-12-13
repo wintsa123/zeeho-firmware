@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::four_g::BasicSimDateInfo>>::destroy<mmi::four_g::BasicSimDateInfo>
 // address: 0x1c763c

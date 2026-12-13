@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见释放内存的操作。
 // rea decompile_all
 // name: DM_HCI_HOST_NUM_COMPLETED_PACKETS_REQ_TSerFree
 // address: 0x4776c8

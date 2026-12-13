@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rtnl_link_get_kernel。
 // rea decompile_all
 // name: <EXTERNAL>::rtnl_link_get_kernel
 // address: 0x404bc0

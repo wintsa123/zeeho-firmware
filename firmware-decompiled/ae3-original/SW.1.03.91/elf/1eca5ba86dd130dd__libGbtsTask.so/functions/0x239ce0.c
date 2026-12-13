@@ -1,3 +1,4 @@
+// 功能：移除 ElementFromSdcList。
 // rea decompile_all
 // name: removeElementFromSdcList
 // address: 0x239ce0

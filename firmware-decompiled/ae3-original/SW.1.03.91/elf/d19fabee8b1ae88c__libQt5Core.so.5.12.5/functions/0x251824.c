@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0025171c。
 // rea decompile_all
 // name: QDir::cleanPath
 // address: 0x251824

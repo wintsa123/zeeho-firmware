@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_init 并返回其结果。
 // rea decompile_all
 // name: mutex_init
 // address: 0x1d0e60

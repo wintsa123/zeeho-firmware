@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCput_bits_count、AudioATRCput_bits 的调用。
 // rea decompile_all
 // name: AudioATRCff_copy_bits
 // address: 0x1062e8

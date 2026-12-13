@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_handle_as_unknown 的调用。
 // rea decompile_all
 // name: FUN_001068d8
 // address: 0x1068d8

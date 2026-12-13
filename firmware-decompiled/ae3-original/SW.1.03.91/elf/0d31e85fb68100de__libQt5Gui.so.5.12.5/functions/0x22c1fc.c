@@ -1,3 +1,4 @@
+// 功能：QPlatformServices：打开 Document。
 // rea decompile_all
 // name: QPlatformServices::openDocument
 // address: 0x22c1fc

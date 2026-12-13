@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x1e0 处的字段。
 // rea decompile_all
 // name: QSGDefaultInternalImageNode::materialTexture
 // address: 0x288b20

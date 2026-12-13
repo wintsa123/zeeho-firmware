@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextTable::cellAt、QTextTableCell::rowSpan 的调用。
 // rea decompile_all
 // name: FUN_002b56d0
 // address: 0x2b56d0

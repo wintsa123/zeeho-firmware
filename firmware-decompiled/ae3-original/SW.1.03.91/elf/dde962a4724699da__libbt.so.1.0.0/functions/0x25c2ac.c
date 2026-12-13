@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtPhoneClient 日志“getCallState error”。
 // rea decompile_all
 // name: FUN_0025c2ac
 // address: 0x25c2ac

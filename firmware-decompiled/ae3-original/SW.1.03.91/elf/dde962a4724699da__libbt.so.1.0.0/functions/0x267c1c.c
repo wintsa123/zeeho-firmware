@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::weak_ptr<mmi::bt::IClassicBtPhoneObserver>>::allocator
 // address: 0x267c1c

@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 autoHoldSettingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::autoHoldSettingChanged
 // address: 0x6c9e70

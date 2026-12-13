@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 puVar4 + 4 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_ffffff80082d8104
 // address: 0xffffff80082d8104

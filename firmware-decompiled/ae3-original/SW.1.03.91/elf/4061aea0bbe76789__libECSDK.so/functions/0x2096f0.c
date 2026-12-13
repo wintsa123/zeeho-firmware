@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::condition_variable::notify_all、std::thread::join 的调用。
 // rea decompile_all
 // name: CarbitECSDK::DataService::releaseThread
 // address: 0x2096f0

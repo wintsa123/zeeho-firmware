@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toByteArray，不传入参数。
 // rea decompile_all
 // name: QVariant::toByteArray
 // address: 0x18e890

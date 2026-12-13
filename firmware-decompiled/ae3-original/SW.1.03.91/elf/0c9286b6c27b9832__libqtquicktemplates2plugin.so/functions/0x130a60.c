@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::focusInEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::focusInEvent
 // address: 0x130a60

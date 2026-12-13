@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::insert、QString::remove 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::internalRedo
 // address: 0x307a0c

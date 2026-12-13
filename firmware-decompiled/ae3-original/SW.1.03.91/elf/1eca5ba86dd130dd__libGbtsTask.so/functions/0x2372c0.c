@@ -1,3 +1,4 @@
+// 功能：处理 A2dpStartInd。
 // rea decompile_all
 // name: handleA2dpStartInd
 // address: 0x2372c0

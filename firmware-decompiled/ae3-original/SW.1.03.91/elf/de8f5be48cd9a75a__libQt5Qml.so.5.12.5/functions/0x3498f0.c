@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见断开 Qt 信号连接的操作。
 // rea decompile_all
 // name: FUN_003498f0
 // address: 0x3498f0

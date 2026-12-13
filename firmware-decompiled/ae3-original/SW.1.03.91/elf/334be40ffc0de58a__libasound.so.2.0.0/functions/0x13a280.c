@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: snd_config_iterator_next
 // address: 0x13a280

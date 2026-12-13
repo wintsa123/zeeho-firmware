@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 bVar4 与掩码 3 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_004044e8
 // address: 0x4044e8

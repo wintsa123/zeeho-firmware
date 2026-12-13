@@ -1,3 +1,4 @@
+// 功能：调用 ACCESS_DESCRIPTION_new 并返回其结果。
 // rea decompile_all
 // name: ACCESS_DESCRIPTION_new
 // address: 0x191920

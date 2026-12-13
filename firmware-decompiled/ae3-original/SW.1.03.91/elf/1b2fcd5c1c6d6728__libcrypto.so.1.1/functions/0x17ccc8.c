@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0017c3cc。
 // rea decompile_all
 // name: BN_to_ASN1_ENUMERATED
 // address: 0x17ccc8

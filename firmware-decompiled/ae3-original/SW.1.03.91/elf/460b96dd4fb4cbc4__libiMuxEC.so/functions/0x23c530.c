@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_push_info_、CRYPTO_free 的调用。
 // rea decompile_all
 // name: BIO_vprintf
 // address: 0x23c530

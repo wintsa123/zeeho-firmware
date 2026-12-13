@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_af_register。
 // rea decompile_all
 // name: _INIT_25
 // address: 0x11c2c4

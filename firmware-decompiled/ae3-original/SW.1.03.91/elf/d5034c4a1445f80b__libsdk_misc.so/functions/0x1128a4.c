@@ -1,3 +1,4 @@
+// 功能：析构 Autolock 对象。
 // rea decompile_all
 // name: android::Mutex::Autolock::~Autolock
 // address: 0x1128a4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_exit，不传入参数。
 // rea decompile_all
 // name: fuse_exit
 // address: 0x107b30

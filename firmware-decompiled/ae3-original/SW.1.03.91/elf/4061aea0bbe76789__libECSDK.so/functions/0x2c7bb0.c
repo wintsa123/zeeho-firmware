@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 adb_set_transport、strcmp 的调用。
 // rea decompile_all
 // name: adbCommand
 // address: 0x2c7bb0

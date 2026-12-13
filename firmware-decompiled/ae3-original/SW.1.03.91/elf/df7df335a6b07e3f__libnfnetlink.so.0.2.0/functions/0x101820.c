@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_send，不传入参数。
 // rea decompile_all
 // name: nfnl_send
 // address: 0x101820

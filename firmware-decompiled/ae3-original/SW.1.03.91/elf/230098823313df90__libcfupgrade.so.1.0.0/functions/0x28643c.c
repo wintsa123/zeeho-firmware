@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::__future_base::_State_baseV2::_Setter<bool,bool&&>&>
 // address: 0x28643c

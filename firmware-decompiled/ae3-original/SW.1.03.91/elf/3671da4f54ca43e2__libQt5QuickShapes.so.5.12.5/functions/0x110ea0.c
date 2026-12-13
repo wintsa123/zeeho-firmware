@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::data_clear。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::data_clear
 // address: 0x110ea0

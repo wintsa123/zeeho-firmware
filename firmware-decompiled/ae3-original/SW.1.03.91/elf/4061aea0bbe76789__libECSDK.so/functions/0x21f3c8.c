@@ -1,3 +1,4 @@
+// 功能：C2PSocket：处理 Disconnect 事件。
 // rea decompile_all
 // name: CarbitECSDK::C2PSocket::onDisconnect
 // address: 0x21f3c8

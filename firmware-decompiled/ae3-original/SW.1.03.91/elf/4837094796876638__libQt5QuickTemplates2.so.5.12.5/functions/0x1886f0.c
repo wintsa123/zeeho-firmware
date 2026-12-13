@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 PlaceholderText。
 // rea decompile_all
 // name: QQuickTextArea::setPlaceholderText
 // address: 0x1886f0

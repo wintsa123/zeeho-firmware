@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 RestoreFactorySettings。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setRestoreFactorySettings
 // address: 0x1e5aa0

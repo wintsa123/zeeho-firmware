@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_UTIL_dec_synthesis，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_UTIL_dec_synthesis
 // address: 0x103710

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releasePreviewFrame。
 // rea decompile_all
 // name: android::V4L2CameraDevice::releasePreviewFrame
 // address: 0x11ded0

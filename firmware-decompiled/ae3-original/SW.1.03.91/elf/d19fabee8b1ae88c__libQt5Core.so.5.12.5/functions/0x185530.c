@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toString，不传入参数。
 // rea decompile_all
 // name: QDateTime::toString
 // address: 0x185530

@@ -1,3 +1,4 @@
+// 功能：调用 DES_is_weak_key 并返回其结果。
 // rea decompile_all
 // name: DES_is_weak_key
 // address: 0x193fa0

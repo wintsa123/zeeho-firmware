@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 streambuf::sgetc、streambuf::egptr 的调用。
 // rea decompile_all
 // name: std::__copy_streambufs_eof<char,std::char_traits<char>>
 // address: 0x1c0808

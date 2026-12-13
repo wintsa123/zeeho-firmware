@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EncDataCompReset、AudioEncodeCompReset 的调用。
 // rea decompile_all
 // name: AwEncoderReset
 // address: 0x103e7c

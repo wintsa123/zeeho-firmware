@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: host_to_le32
 // address: 0x2d2c68

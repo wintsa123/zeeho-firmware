@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<bool>::_M_construct<bool>
 // address: 0x18dd30

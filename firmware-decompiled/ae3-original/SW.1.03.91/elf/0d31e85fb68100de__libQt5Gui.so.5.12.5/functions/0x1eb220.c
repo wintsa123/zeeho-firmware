@@ -1,3 +1,4 @@
+// 功能：将调用转交给 owningContext。
 // rea decompile_all
 // name: QAbstractOpenGLFunctions::owningContext
 // address: 0x1eb220

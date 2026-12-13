@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmFindStreamByAppSrcType，不传入参数。
 // rea decompile_all
 // name: CsrAmFindStreamByAppSrcType
 // address: 0x240320

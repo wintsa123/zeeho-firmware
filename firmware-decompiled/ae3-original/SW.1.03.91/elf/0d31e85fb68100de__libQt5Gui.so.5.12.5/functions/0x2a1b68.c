@@ -1,3 +1,4 @@
+// 功能：QTextDocument：追加 UndoItem。
 // rea decompile_all
 // name: QTextDocument::appendUndoItem
 // address: 0x2a1b68

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_cbc128_decrypt、CRYPTO_cbc128_encrypt 的调用。
 // rea decompile_all
 // name: SEED_cbc_encrypt
 // address: 0x28e3f8

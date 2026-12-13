@@ -1,3 +1,4 @@
+// 功能：BtMacListener：处理 AddressReceived 事件。
 // rea decompile_all
 // name: mmi::ate::BtMacListener::onAddressReceived
 // address: 0x16b940

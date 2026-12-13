@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010ef84。
 // rea decompile_all
 // name: _gpgrt_log_assert
 // address: 0x10d1e8

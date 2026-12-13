@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_onViewCountChanged。
 // rea decompile_all
 // name: QQuickTumblerPrivate::_q_onViewCountChanged
 // address: 0x18a1f0

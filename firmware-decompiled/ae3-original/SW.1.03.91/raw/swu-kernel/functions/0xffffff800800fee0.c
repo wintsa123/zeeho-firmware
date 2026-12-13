@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见触发软件断点、同步指令流的操作。
 // rea decompile_all
 // name: FUN_ffffff800800fee0
 // address: 0xffffff800800fee0

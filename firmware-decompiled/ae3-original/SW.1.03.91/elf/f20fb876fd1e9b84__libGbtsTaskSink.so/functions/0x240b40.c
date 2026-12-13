@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_btsnoop_dump_persist，不传入参数。
 // rea decompile_all
 // name: get_btsnoop_dump_persist
 // address: 0x240b40

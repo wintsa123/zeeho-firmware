@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nsdsel_gtlsClassInit，不传入参数。
 // rea decompile_all
 // name: nsdsel_gtlsClassInit
 // address: 0x102250

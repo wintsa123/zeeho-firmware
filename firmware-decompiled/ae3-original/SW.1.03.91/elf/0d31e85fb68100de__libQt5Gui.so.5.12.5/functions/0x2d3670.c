@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0027f0c8，不传入参数。
 // rea decompile_all
 // name: QPlatformFontDatabase::resolveFontFamilyAlias
 // address: 0x2d3670

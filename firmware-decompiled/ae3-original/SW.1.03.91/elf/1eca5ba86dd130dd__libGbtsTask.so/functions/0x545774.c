@@ -1,3 +1,4 @@
+// 功能：设置 volume_control。
 // rea decompile_all
 // name: set_volume_control
 // address: 0x545774

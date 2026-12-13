@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QPlatformWindow::screen，不传入参数。
 // rea decompile_all
 // name: QEglFSWindow::screen
 // address: 0x12b0dc

@@ -1,3 +1,4 @@
+// 功能：调用 cdc_malloc 并返回其结果。
 // rea decompile_all
 // name: cdc_malloc
 // address: 0x1024e0

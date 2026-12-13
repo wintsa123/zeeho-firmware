@@ -1,3 +1,4 @@
+// 功能：AudioManager：设置 VolumePercent。
 // rea decompile_all
 // name: mmi::audio::AudioManager::setVolumePercent
 // address: 0x153da0

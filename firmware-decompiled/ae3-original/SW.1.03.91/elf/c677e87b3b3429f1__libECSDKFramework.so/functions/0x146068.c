@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECAiPetAction 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECAiPetAction
 // address: 0x146068

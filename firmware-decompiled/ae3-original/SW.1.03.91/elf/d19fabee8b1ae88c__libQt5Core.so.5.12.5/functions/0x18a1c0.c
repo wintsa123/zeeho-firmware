@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reserve。
 // rea decompile_all
 // name: QRingBuffer::reserve
 // address: 0x18a1c0

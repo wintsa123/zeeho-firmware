@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、SDC_Search_Request 的调用。
 // rea decompile_all
 // name: sdp_sda_handler
 // address: 0x4bbe8c

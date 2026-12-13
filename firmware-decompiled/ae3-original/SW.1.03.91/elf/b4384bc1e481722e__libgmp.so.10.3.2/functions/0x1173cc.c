@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fread、__gmpz_realloc 的调用。
 // rea decompile_all
 // name: __gmpz_inp_raw
 // address: 0x1173cc

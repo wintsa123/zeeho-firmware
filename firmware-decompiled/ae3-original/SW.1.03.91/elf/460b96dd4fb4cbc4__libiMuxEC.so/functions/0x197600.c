@@ -1,3 +1,4 @@
+// 功能：调用 SHA1_Init 并返回其结果。
 // rea decompile_all
 // name: SHA1_Init
 // address: 0x197600

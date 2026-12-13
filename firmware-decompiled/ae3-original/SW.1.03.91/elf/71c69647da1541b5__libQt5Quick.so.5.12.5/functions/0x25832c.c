@@ -1,3 +1,4 @@
+// 功能：QQuickCurve：检查是否具有 X。
 // rea decompile_all
 // name: QQuickCurve::hasX
 // address: 0x25832c

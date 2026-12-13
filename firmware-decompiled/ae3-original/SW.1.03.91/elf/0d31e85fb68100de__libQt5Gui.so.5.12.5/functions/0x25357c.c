@@ -1,3 +1,4 @@
+// 功能：构造 Key 对象。
 // rea decompile_all
 // name: QPixmapCache::Key::Key
 // address: 0x25357c

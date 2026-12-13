@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsConfigCertClientCfm 消息。
 // rea decompile_all
 // name: CsrTlsConfigCertClientCfmSer
 // address: 0x527564

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 animStopped。
 // rea decompile_all
 // name: QQuickItemView::animStopped
 // address: 0x20a160

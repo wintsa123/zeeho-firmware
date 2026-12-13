@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTlsConnectionDataRes 消息。
 // rea decompile_all
 // name: CsrTlsConnectionDataResDes
 // address: 0x52cef8

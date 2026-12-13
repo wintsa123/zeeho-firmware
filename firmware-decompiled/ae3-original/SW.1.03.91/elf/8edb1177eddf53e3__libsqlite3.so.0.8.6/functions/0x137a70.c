@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_aggregate_context、sqlite3_value_numeric_type 的调用。
 // rea decompile_all
 // name: FUN_00137a70
 // address: 0x137a70

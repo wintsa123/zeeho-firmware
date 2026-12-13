@@ -1,3 +1,4 @@
+// 功能：QAbstractItemModel：重置 InternalData。
 // rea decompile_all
 // name: QAbstractItemModel::resetInternalData
 // address: 0x18b630

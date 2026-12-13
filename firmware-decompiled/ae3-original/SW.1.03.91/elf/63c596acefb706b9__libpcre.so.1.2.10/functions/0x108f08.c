@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: pcre_compile2
 // address: 0x108f08

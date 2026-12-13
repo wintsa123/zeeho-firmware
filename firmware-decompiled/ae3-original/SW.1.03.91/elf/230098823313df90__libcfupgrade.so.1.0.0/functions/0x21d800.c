@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<int>::get
 // address: 0x21d800

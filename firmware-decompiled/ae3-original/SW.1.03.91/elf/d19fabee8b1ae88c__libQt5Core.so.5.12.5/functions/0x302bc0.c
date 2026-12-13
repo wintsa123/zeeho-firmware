@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::number 的调用。
 // rea decompile_all
 // name: QTextCodec::codecForMib
 // address: 0x302bc0

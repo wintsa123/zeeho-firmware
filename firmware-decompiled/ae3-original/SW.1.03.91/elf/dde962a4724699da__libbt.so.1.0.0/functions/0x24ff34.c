@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFPromise<mmi::bt::PlaybackState>>>::construct<mmi::utils::CFPromise<mmi::bt::PlaybackState>>
 // address: 0x24ff34

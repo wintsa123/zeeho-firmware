@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyMap：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlPropertyMap::metaObject
 // address: 0x380840

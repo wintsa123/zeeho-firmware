@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 implicitIndicatorHeightChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::implicitIndicatorHeightChanged
 // address: 0x1dadb4

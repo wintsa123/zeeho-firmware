@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mktime。
 // rea decompile_all
 // name: <EXTERNAL>::mktime
 // address: 0x10c200

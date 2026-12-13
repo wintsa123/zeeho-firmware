@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_handle_completed_packets，不传入参数。
 // rea decompile_all
 // name: dm_hci_handle_completed_packets
 // address: 0x237a00

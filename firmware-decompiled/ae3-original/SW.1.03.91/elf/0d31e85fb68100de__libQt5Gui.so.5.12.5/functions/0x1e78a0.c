@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureFunctions。
 // rea decompile_all
 // name: QOpenGLContext::textureFunctions
 // address: 0x1e78a0

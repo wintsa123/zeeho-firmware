@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_create 并返回其结果。
 // rea decompile_all
 // name: OBJ_create
 // address: 0x197100

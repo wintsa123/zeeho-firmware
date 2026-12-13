@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002bf028、FUN_002be46c。
 // rea decompile_all
 // name: QQuickItemPrivate::siblingOrderChanged
 // address: 0x2b6adc

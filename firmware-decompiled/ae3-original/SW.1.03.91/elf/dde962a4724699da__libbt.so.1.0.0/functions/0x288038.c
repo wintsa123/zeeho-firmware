@@ -1,3 +1,4 @@
+// 功能：vector：交换对象内容。
 // rea decompile_all
 // name: std::vector<std::function<void(std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>const&)>,std::allocator<std::function<void(std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>const&)>>>::swap
 // address: 0x288038

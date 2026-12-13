@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: DSO_flags
 // address: 0x1cd8c0

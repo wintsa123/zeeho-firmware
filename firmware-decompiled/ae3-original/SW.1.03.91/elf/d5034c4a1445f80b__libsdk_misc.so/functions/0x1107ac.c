@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bytes、SharedBuffer::bufferFromData 的调用。
 // rea decompile_all
 // name: android::String8::real_append
 // address: 0x1107ac

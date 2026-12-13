@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlist_create 的调用。
 // rea decompile_all
 // name: FUN_0045fc4c
 // address: 0x45fc4c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlDelegateModel::cancel。
 // rea decompile_all
 // name: FUN_00354a98
 // address: 0x354a98

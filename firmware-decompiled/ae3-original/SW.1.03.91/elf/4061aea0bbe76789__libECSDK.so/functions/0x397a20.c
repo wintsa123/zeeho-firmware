@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios::clear、sentry::sentry 的调用。
 // rea decompile_all
 // name: std::istream::seekg
 // address: 0x397a20

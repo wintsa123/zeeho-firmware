@@ -1,3 +1,4 @@
+// 功能：wstring：返回当前容量。
 // rea decompile_all
 // name: std::wstring::capacity
 // address: 0x1d6280

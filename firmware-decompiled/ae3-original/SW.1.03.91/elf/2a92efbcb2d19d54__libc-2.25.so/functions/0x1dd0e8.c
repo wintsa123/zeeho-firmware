@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getservbyname_r、realloc 的调用。
 // rea decompile_all
 // name: getservbyname
 // address: 0x1dd0e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vsnprintf、cstrConstruct 的调用。
 // rea decompile_all
 // name: FUN_0041e7c4
 // address: 0x41e7c4

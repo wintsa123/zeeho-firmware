@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：通知 WindowIconChanged。
 // rea decompile_all
 // name: QGuiApplicationPrivate::notifyWindowIconChanged
 // address: 0x209b98

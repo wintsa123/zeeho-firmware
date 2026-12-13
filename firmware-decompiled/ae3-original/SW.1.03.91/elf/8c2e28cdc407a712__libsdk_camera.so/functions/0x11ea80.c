@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：添加 WaterMark。
 // rea decompile_all
 // name: android::V4L2CameraDevice::addWaterMark
 // address: 0x11ea80

@@ -1,3 +1,4 @@
+// 功能：vector：预留存储容量。
 // rea decompile_all
 // name: std::vector<QUrl,std::allocator<QUrl>>::reserve
 // address: 0x283a54

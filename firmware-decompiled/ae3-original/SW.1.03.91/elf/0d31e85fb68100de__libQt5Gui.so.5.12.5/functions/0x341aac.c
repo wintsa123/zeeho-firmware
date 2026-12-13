@@ -1,3 +1,4 @@
+// 功能：读取 QPainterPathStroker 的宽度。
 // rea decompile_all
 // name: QPainterPathStroker::width
 // address: 0x341aac

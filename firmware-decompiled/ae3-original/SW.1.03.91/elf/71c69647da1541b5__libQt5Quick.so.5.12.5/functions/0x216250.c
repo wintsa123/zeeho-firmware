@@ -1,3 +1,4 @@
+// 功能：将调用转交给 editingFinished。
 // rea decompile_all
 // name: QQuickTextEdit::editingFinished
 // address: 0x216250

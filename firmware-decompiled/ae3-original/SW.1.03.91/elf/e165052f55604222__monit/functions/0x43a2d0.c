@@ -1,3 +1,4 @@
+// 功能：检查 fail2ban。
 // rea decompile_all
 // name: check_fail2ban
 // address: 0x43a2d0

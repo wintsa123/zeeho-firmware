@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pcap_snapshot
 // address: 0x10eb64

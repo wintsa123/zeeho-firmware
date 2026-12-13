@@ -1,3 +1,4 @@
+// 功能：析构 AbsCpChannelHandler 对象。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::~AbsCpChannelHandler
 // address: 0x1dbc90

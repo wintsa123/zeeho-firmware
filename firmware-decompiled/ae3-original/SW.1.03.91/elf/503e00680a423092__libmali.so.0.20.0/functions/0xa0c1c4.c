@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配清零的内存的操作。
 // rea decompile_all
 // name: FUN_00a0c1c4
 // address: 0xa0c1c4

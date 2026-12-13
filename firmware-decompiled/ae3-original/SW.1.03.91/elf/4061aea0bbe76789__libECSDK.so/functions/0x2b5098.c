@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 ecMap_destroy。
 // rea decompile_all
 // name: FUN_002b5098
 // address: 0x2b5098

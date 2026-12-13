@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bits2prm_ld8k，不传入参数。
 // rea decompile_all
 // name: bits2prm_ld8k
 // address: 0x102750

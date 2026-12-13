@@ -1,3 +1,4 @@
+// 功能：_Rb_tree_iterator：执行递减操作。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::pair<mmi::input::KeyCode_const,unsigned_char>>::operator--
 // address: 0x15cb50

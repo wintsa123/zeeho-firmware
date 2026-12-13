@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalFileTellReq 消息。
 // rea decompile_all
 // name: CsrFsalFileTellReqSer
 // address: 0x5228a8

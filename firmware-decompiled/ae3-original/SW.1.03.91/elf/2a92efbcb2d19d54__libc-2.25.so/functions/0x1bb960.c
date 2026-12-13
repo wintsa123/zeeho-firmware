@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: posix_spawn_file_actions_init
 // address: 0x1bb960

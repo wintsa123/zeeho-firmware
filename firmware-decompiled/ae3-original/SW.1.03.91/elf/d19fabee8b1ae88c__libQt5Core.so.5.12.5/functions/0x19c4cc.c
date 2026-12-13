@@ -1,3 +1,4 @@
+// 功能：按字节填充内存（memset）。
 // rea decompile_all
 // name: qMemSet
 // address: 0x19c4cc

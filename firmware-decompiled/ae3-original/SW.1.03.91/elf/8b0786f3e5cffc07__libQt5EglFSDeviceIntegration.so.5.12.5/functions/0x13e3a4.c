@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0013e0a4。
 // rea decompile_all
 // name: FT_Select_Size
 // address: 0x13e3a4

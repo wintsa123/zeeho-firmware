@@ -1,3 +1,4 @@
+// 功能：启动 SoundDevice。
 // rea decompile_all
 // name: startSoundDevice
 // address: 0x10e0f0

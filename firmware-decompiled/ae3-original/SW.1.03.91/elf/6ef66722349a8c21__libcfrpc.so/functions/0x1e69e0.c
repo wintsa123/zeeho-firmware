@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base_shutdown，不传入参数。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::base_shutdown
 // address: 0x1e69e0

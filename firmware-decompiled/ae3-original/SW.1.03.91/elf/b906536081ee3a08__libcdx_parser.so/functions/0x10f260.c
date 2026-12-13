@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MpgStatusInitParamsProcess。
 // rea decompile_all
 // name: MpgStatusInitParamsProcess
 // address: 0x10f260

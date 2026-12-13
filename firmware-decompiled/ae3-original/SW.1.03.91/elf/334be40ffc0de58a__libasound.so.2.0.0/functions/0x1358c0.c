@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_ascii_value_parse，不传入参数。
 // rea decompile_all
 // name: snd_ctl_ascii_value_parse
 // address: 0x1358c0

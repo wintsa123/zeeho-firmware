@@ -1,3 +1,4 @@
+// 功能：解引用 __normal_iterator 以访问所指对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::bt::BluetoothDevice_const*,std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>>::operator*
 // address: 0x291fbc

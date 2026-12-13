@@ -1,3 +1,4 @@
+// 功能：将调用转交给 target。
 // rea decompile_all
 // name: mmi::utils::Message::target
 // address: 0x13a570

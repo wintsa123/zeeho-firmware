@@ -1,3 +1,4 @@
+// 功能：QQuickPathAngleArc：设置 StartAngle。
 // rea decompile_all
 // name: QQuickPathAngleArc::setStartAngle
 // address: 0x259620

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stop、start 的调用。
 // rea decompile_all
 // name: QQuickAbstractAnimation::restart
 // address: 0x226844

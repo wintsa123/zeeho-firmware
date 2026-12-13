@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 executor_function::executor_function、ptr::reset 的调用。
 // rea decompile_all
 // name: asio::detail::executor_op<asio::detail::executor_function,std::allocator<void>,asio::detail::scheduler_operation>::do_complete
 // address: 0x22a850

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strokeWidth。
 // rea decompile_all
 // name: QQuickShapePath::strokeWidth
 // address: 0x111000

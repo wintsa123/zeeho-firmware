@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCoreApplication::~QCoreApplication。
 // rea decompile_all
 // name: FUN_002cd390
 // address: 0x2cd390

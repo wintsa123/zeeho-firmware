@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、X509_CRL_get_version 的调用。
 // rea decompile_all
 // name: X509_CRL_print_ex
 // address: 0x273998

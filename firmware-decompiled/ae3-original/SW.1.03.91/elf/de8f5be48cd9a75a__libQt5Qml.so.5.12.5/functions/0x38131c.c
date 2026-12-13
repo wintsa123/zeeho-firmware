@@ -1,3 +1,4 @@
+// 功能：发出 QQmlDelegateChoice 的 delegateChanged 信号。
 // rea decompile_all
 // name: QQmlDelegateChoice::delegateChanged
 // address: 0x38131c

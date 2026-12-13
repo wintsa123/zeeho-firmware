@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightResizeDurationChanged。
 // rea decompile_all
 // name: QQuickListView::highlightResizeDurationChanged
 // address: 0x20ba30

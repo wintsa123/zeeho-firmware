@@ -1,3 +1,4 @@
+// 功能：将调用转交给 roleValueChanged。
 // rea decompile_all
 // name: QQmlDelegateChoice::roleValueChanged
 // address: 0x1adb10

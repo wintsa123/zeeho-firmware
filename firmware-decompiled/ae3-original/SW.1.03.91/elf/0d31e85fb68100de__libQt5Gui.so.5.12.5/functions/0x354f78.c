@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：写入 OutputIntent。
 // rea decompile_all
 // name: QPdfEnginePrivate::writeOutputIntent
 // address: 0x354f78

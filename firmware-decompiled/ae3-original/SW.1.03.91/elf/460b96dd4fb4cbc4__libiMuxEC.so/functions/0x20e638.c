@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tls1_set_cert_validity、sk_num 的调用。
 // rea decompile_all
 // name: ssl3_choose_cipher
 // address: 0x20e638

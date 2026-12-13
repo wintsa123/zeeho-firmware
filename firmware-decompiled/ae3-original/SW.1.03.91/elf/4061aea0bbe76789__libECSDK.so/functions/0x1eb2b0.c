@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ecQueue_empty，不传入参数。
 // rea decompile_all
 // name: ecQueue_empty
 // address: 0x1eb2b0

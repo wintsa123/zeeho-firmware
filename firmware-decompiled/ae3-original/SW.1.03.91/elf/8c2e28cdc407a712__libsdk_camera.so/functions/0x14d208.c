@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AutAudioEnc::__audioenc_data_src 的调用。
 // rea decompile_all
 // name: dvr_factory::__dvr_audio_data_cb_timestamp
 // address: 0x14d208

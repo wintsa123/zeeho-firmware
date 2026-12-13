@@ -1,3 +1,4 @@
+// 功能：调用 Libve_init2 并返回其结果。
 // rea decompile_all
 // name: Libve_init2
 // address: 0x11ea10

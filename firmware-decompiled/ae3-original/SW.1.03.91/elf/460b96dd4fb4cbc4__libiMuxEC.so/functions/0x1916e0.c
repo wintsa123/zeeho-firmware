@@ -1,3 +1,4 @@
+// 功能：调用 BN_RECP_CTX_set 并返回其结果。
 // rea decompile_all
 // name: BN_RECP_CTX_set
 // address: 0x1916e0

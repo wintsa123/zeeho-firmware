@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 COMP_get_name。
 // rea decompile_all
 // name: <EXTERNAL>::COMP_get_name
 // address: 0x11cb30

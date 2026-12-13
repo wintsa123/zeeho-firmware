@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMetaType::registerNormalizedType。
 // rea decompile_all
 // name: FUN_00217b80
 // address: 0x217b80

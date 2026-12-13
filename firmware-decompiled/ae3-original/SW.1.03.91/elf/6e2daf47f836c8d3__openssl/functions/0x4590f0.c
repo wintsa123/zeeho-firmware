@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_sock_init、BIO_lookup_ex 的调用。
 // rea decompile_all
 // name: FUN_004590f0
 // address: 0x4590f0

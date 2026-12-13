@@ -1,3 +1,4 @@
+// 功能：解引用 __normal_iterator 以访问所指对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::upgrade::PackageFileInfo_const*,std::vector<mmi::upgrade::PackageFileInfo,std::allocator<mmi::upgrade::PackageFileInfo>>>::operator*
 // address: 0x21ffc0

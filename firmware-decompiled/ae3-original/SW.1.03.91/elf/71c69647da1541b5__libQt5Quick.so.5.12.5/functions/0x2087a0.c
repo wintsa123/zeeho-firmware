@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calcEffectiveEnable。
 // rea decompile_all
 // name: QQuickItemPrivate::calcEffectiveEnable
 // address: 0x2087a0

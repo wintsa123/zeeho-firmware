@@ -1,3 +1,4 @@
+// 功能：析构 ECCarCmd 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCarCmd::~ECCarCmd
 // address: 0x155440

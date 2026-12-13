@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_clear_realloc、ERR_put_error 的调用。
 // rea decompile_all
 // name: ASN1_BIT_STRING_set_bit
 // address: 0x17b4f8

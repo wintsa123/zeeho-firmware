@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTransition 的 reversibleChanged 信号。
 // rea decompile_all
 // name: QQuickTransition::reversibleChanged
 // address: 0x239bcc

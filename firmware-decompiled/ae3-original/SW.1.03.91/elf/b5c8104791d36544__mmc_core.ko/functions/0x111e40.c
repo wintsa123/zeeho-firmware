@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、devm_gpio_request_one 的调用。
 // rea decompile_all
 // name: mmc_gpio_request_ro
 // address: 0x111e40

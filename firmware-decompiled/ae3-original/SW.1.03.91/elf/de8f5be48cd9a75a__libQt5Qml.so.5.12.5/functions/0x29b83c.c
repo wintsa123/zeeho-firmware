@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002a4094、FUN_0022dc80。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newInternalClass
 // address: 0x29b83c

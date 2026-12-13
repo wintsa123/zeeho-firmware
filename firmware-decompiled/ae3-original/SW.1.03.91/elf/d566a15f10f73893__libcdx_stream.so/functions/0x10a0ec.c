@@ -1,3 +1,4 @@
+// 功能：处理 Recv。
 // rea decompile_all
 // name: handleRecv
 // address: 0x10a0ec

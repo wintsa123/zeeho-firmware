@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_access 的调用。
 // rea decompile_all
 // name: std::_Any_data::_M_access<std::type_info_const*>
 // address: 0x178f3c

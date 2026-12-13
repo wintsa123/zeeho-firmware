@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 TransportStopedByApp 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onTransportStopedByApp
 // address: 0x14a850

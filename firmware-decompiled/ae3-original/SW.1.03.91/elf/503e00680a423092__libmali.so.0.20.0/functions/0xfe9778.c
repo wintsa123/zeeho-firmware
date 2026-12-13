@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、__throw_length_error 的调用。
 // rea decompile_all
 // name: std::vector<unsigned_short,std::allocator<unsigned_short>>::_M_range_insert<unsigned_short_const*>
 // address: 0xfe9778

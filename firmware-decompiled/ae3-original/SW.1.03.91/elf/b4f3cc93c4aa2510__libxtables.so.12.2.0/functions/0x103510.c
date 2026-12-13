@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strsep。
 // rea decompile_all
 // name: <EXTERNAL>::strsep
 // address: 0x103510

@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00224784 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_get_default_digest_nid
 // address: 0x225668

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nl_socket_disable_auto_ack
 // address: 0x1131dc

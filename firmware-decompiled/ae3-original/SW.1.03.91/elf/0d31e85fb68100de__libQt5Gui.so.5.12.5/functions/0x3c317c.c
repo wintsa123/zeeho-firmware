@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 RowCount。
 // rea decompile_all
 // name: QStandardItem::setRowCount
 // address: 0x3c317c

@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：读取 PropertyAsRectF。
 // rea decompile_all
 // name: QQmlVMEMetaObject::readPropertyAsRectF
 // address: 0x1ad960

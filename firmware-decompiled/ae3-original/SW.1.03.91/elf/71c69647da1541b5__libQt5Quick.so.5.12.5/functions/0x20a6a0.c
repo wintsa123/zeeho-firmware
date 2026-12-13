@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 Scale。
 // rea decompile_all
 // name: QQuickItem::setScale
 // address: 0x20a6a0

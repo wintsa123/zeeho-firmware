@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUuid。
 // rea decompile_all
 // name: QCborValue::toUuid
 // address: 0x1878a0

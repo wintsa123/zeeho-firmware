@@ -1,3 +1,4 @@
+// 功能：构造 reactive_socket_connect_op_base 对象。
 // rea decompile_all
 // name: asio::detail::reactive_socket_connect_op_base::reactive_socket_connect_op_base
 // address: 0x20b84c

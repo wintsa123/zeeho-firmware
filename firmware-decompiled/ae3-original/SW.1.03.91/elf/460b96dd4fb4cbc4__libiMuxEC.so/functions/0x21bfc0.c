@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x100。
 // rea decompile_all
 // name: dtls1_link_min_mtu
 // address: 0x21bfc0

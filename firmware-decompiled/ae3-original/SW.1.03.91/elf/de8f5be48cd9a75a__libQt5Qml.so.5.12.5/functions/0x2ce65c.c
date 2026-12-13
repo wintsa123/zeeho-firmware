@@ -1,3 +1,4 @@
+// 功能：调用 QQmlComponent::progressChanged 处理状态变化。
 // rea decompile_all
 // name: QQmlComponentPrivate::typeDataProgress
 // address: 0x2ce65c

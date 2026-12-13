@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存。
 // rea decompile_all
 // name: FUN_0019247c
 // address: 0x19247c

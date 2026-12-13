@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：更新 DirtyNode。
 // rea decompile_all
 // name: QQuickWindowPrivate::updateDirtyNode
 // address: 0x2c5cac

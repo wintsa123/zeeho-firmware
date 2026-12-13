@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leftPadding。
 // rea decompile_all
 // name: QQuickPaddedRectangle::leftPadding
 // address: 0x117de0

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickFramebufferObject::mirrorVerticallyChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0038e508
 // address: 0x38e508

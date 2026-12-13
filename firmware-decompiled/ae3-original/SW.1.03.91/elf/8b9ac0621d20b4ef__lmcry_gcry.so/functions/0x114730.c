@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 yyparse。
 // rea decompile_all
 // name: <EXTERNAL>::yyparse
 // address: 0x114730

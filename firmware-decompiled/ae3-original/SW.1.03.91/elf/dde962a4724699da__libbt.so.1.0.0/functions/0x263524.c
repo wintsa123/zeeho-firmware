@@ -1,3 +1,4 @@
+// 功能：vector：返回只读起始迭代器。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::bt::IClassicBtPhoneObserver>,std::allocator<std::weak_ptr<mmi::bt::IClassicBtPhoneObserver>>>::cbegin
 // address: 0x263524

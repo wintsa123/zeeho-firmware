@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlPropertyPrivate::binding。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlPropertyPrivate::binding
 // address: 0x2079e0

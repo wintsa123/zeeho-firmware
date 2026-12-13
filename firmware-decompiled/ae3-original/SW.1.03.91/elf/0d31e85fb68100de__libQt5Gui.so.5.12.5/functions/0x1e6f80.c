@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Import。
 // rea decompile_all
 // name: QCss::Parser::parseImport
 // address: 0x1e6f80

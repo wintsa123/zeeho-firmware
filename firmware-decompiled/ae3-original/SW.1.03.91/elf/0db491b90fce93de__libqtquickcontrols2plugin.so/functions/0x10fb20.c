@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickColorImage::pixmapChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickColorImage::pixmapChange
 // address: 0x10fb20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattNewReqHandler 的调用。
 // rea decompile_all
 // name: CsrBtGattScanReqHandler
 // address: 0x583ef4

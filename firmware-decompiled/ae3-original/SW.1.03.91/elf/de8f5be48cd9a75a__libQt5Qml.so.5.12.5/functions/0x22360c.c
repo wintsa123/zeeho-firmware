@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QV4::ArrayData::realloc。
 // rea decompile_all
 // name: FUN_0022360c
 // address: 0x22360c

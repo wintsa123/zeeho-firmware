@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort 的调用。
 // rea decompile_all
 // name: __mulvsi3
 // address: 0x102d88

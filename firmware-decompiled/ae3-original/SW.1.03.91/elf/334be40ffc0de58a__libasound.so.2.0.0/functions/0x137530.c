@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uc_mgr_scan_master_configs，不传入参数。
 // rea decompile_all
 // name: uc_mgr_scan_master_configs
 // address: 0x137530

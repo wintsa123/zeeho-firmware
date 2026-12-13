@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：检查 PhoneAppNetworkingCapability。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::checkPhoneAppNetworkingCapability
 // address: 0x1f8240

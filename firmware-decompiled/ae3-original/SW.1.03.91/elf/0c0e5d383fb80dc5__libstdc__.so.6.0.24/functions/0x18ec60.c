@@ -1,3 +1,4 @@
+// 功能：析构 exception 对象。
 // rea decompile_all
 // name: std::exception::~exception
 // address: 0x18ec60

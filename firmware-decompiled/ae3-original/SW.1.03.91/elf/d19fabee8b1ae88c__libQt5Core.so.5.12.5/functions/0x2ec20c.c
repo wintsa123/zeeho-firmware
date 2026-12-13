@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSignalMapper::setMapping。
 // rea decompile_all
 // name: FUN_002ec20c
 // address: 0x2ec20c

@@ -1,3 +1,4 @@
+// 功能：构造 function 对象。
 // rea decompile_all
 // name: std::function<void(bool,std::__cxx11::string_const&)>::function
 // address: 0x17cd10

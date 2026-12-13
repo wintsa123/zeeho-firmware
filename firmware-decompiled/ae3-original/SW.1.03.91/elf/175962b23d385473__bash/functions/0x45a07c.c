@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_function_of_keyseq、rl_crlf 的调用。
 // rea decompile_all
 // name: FUN_0045a07c
 // address: 0x45a07c

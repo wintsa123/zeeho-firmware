@@ -1,3 +1,4 @@
+// 功能：将调用转交给 signal。
 // rea decompile_all
 // name: QmlIR::PropertyResolver::signal
 // address: 0x1b0bc0

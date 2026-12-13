@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StringBuffer_create、Socket_create 的调用。
 // rea decompile_all
 // name: MMonit_send
 // address: 0x43679c

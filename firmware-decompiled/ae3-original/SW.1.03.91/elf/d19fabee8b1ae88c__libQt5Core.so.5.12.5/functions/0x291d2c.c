@@ -1,3 +1,4 @@
+// 功能：QFSFileEngine：设置 CurrentPath。
 // rea decompile_all
 // name: QFSFileEngine::setCurrentPath
 // address: 0x291d2c

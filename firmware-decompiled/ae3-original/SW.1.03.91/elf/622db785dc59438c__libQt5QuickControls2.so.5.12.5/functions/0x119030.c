@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::enumerator。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::enumerator
 // address: 0x119030

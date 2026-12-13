@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VectorFloatToUnsigned 的调用。
 // rea decompile_all
 // name: FUN_0003e322
 // address: 0x3e322

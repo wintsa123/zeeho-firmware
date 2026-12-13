@@ -1,3 +1,4 @@
+// 功能：将调用转交给 replayClipOperations。
 // rea decompile_all
 // name: QPaintEngineExPrivate::replayClipOperations
 // address: 0x1e51d0

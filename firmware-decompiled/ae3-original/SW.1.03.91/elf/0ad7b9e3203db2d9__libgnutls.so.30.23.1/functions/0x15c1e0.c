@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存。
 // rea decompile_all
 // name: FUN_0015c1e0
 // address: 0x15c1e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rand 的调用。
 // rea decompile_all
 // name: pwd_flag_513b_pwd5
 // address: 0x114784

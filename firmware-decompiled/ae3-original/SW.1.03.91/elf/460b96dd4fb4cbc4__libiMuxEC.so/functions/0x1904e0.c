@@ -1,3 +1,4 @@
+// 功能：调用 UTF8_getc 并返回其结果。
 // rea decompile_all
 // name: UTF8_getc
 // address: 0x1904e0

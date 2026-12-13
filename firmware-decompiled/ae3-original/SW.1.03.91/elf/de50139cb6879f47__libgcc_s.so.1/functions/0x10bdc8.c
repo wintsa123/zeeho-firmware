@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x310 处的字段。
 // rea decompile_all
 // name: _Unwind_GetCFA
 // address: 0x10bdc8

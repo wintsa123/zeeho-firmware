@@ -1,3 +1,4 @@
+// 功能：QIODevice：读取 All。
 // rea decompile_all
 // name: QIODevice::readAll
 // address: 0x25f4e4

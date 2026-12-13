@@ -1,3 +1,4 @@
+// 功能：调用 AwOmxVdecInPortInit 并返回其结果。
 // rea decompile_all
 // name: AwOmxVdecInPortInit
 // address: 0x1022b0

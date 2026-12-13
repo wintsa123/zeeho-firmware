@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *pbStack_38 分派处理分支。
 // rea decompile_all
 // name: FUN_ffffff800827b50c
 // address: 0xffffff800827b50c

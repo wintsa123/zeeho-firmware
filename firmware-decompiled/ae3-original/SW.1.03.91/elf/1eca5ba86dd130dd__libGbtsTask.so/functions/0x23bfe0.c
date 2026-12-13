@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrThreadGetHandle，不传入参数。
 // rea decompile_all
 // name: CsrThreadGetHandle
 // address: 0x23bfe0

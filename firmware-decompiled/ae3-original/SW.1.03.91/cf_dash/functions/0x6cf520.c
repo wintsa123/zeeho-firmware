@@ -1,3 +1,4 @@
+// 功能：发出 BaseSettingsPage 的 playCloseAnimationfinishChanged 信号。
 // rea decompile_all
 // name: BaseSettingsPage::playCloseAnimationfinishChanged
 // address: 0x6cf520

@@ -1,3 +1,4 @@
+// 功能：处理 AvDiscoverCfm。
 // rea decompile_all
 // name: handleAvDiscoverCfm
 // address: 0x2d5e50

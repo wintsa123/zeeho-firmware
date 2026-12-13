@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 closelog。
 // rea decompile_all
 // name: <EXTERNAL>::closelog
 // address: 0x176730

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_cache_foreach_filter。
 // rea decompile_all
 // name: <EXTERNAL>::nl_cache_foreach_filter
 // address: 0x11b8a0

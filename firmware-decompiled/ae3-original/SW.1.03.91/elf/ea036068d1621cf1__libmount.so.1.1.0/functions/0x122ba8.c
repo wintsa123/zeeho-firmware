@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_fs_get_srcpath、mnt_fs_get_target 的调用。
 // rea decompile_all
 // name: FUN_00122ba8
 // address: 0x122ba8

@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 Pressed。
 // rea decompile_all
 // name: QQuickComboBox::setPressed
 // address: 0x197ef0

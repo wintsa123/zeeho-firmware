@@ -1,3 +1,4 @@
+// 功能：QRegularExpressionValidator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QRegularExpressionValidator::metaObject
 // address: 0x3d9774

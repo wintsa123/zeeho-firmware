@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、DataLinkManager::DataLinkManager 的调用。
 // rea decompile_all
 // name: mmi::datalink::IDataLinkManager::defaultDataLinkManager
 // address: 0x10a2d0

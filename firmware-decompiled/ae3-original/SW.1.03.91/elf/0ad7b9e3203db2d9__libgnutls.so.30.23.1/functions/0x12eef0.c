@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_pubkey_import_x509，不传入参数。
 // rea decompile_all
 // name: gnutls_pubkey_import_x509
 // address: 0x12eef0

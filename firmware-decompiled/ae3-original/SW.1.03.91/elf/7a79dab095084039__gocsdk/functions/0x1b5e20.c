@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、memcpy 的调用。
 // rea decompile_all
 // name: FUN_001b5e20
 // address: 0x1b5e20

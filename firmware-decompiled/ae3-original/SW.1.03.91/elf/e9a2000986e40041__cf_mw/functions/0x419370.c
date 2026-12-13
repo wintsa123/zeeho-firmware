@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::four_g::FourGManagerService::FourGManagerService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::four_g::FourGManagerService::FourGManagerService
 // address: 0x419370

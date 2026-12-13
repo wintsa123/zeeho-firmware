@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalPadding。
 // rea decompile_all
 // name: QQuickControl::horizontalPadding
 // address: 0x1828a0

@@ -1,3 +1,4 @@
+// 功能：QPainterPathStroker：创建 Stroke。
 // rea decompile_all
 // name: QPainterPathStroker::createStroke
 // address: 0x346604

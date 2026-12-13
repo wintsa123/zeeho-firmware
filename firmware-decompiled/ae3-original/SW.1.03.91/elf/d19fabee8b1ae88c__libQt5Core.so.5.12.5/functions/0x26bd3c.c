@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 path、QString::lastIndexOf 的调用。
 // rea decompile_all
 // name: QUrl::fileName
 // address: 0x26bd3c

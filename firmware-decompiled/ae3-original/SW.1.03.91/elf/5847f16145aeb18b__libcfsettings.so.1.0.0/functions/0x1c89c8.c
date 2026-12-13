@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 SeatFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseSeatFeedback
 // address: 0x1c89c8

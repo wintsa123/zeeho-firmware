@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hidd_register，不传入参数。
 // rea decompile_all
 // name: hidd_register
 // address: 0x241650

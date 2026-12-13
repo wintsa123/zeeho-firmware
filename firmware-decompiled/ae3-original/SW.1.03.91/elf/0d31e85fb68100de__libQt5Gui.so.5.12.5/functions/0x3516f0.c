@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::QTransform、memcpy 的调用。
 // rea decompile_all
 // name: FUN_003516f0
 // address: 0x3516f0

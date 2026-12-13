@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::metaObject
 // address: 0x37ed14

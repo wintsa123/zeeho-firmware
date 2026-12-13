@@ -1,3 +1,4 @@
+// 功能：QStringListModel：移除 Rows。
 // rea decompile_all
 // name: QStringListModel::removeRows
 // address: 0x2bbfd4

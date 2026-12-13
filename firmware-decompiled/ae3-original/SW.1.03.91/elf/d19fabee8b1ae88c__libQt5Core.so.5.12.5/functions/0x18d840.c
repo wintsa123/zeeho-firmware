@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toStringList，不传入参数。
 // rea decompile_all
 // name: QVariant::toStringList
 // address: 0x18d840

@@ -1,3 +1,4 @@
+// 功能：构造 QObject 对象。
 // rea decompile_all
 // name: QObject::QObject
 // address: 0x1900c0

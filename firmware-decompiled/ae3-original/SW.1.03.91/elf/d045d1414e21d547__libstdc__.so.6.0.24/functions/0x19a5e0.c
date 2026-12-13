@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __uselocale。
 // rea decompile_all
 // name: <EXTERNAL>::__uselocale
 // address: 0x19a5e0

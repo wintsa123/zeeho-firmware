@@ -1,3 +1,4 @@
+// 功能：析构 domain_error 对象。
 // rea decompile_all
 // name: std::domain_error::~domain_error
 // address: 0x3d23e0

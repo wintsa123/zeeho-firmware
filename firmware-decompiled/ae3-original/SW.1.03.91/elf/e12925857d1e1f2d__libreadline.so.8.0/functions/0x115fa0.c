@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sh_set_lines_and_columns，不传入参数。
 // rea decompile_all
 // name: sh_set_lines_and_columns
 // address: 0x115fa0

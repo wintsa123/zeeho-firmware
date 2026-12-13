@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QAccessibleStateChangeEvent::~QAccessibleStateChangeEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleStateChangeEvent::~QAccessibleStateChangeEvent
 // address: 0x1870c0

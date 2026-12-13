@@ -1,3 +1,4 @@
+// 功能：调用 Vp9HwVeIsr 并返回其结果。
 // rea decompile_all
 // name: Vp9HwVeIsr
 // address: 0x104d10

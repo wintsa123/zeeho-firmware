@@ -1,3 +1,4 @@
+// 功能：调用 StateBarPage::signal4GIconChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069e980
 // address: 0x69e980

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 canPasteChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::canPasteChanged
 // address: 0x302874

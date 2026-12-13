@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、calloc 的调用。
 // rea decompile_all
 // name: snd_mixer_class_malloc
 // address: 0x14f1d4

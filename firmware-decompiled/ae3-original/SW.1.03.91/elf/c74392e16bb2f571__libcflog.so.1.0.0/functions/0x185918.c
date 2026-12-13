@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::vector
 // address: 0x185918

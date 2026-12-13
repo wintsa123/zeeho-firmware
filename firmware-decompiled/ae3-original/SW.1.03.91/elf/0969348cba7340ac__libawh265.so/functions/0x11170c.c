@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 p_Var1 偏移 0x3024 处的操作。
 // rea decompile_all
 // name: H265DecoderSetPerformCmd
 // address: 0x11170c

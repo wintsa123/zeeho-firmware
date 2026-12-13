@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB81 的调用。
 // rea decompile_all
 // name: FUN_0074ad7c
 // address: 0x74ad7c

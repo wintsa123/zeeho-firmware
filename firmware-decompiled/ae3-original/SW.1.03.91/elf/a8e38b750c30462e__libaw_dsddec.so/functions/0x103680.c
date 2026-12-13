@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: dsd2pcm_destroy
 // address: 0x103680

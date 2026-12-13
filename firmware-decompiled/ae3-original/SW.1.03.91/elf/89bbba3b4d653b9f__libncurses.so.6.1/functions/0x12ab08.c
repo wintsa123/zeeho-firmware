@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putp_sp。
 // rea decompile_all
 // name: putp
 // address: 0x12ab08

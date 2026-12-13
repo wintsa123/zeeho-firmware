@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase_at_end。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::_M_erase_at_end
 // address: 0x1a9f70

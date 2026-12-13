@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
 // rea decompile_all
 // name: SSL_client_hello_get1_extensions_present
 // address: 0x135c70

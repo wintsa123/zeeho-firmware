@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressAndHold。
 // rea decompile_all
 // name: QQuickAbstractButton::pressAndHold
 // address: 0x1830b0

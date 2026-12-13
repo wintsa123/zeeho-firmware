@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Qstep2QP，不传入参数。
 // rea decompile_all
 // name: Qstep2QP
 // address: 0x1053e0

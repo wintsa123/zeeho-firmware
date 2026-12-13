@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlist_copy、strlist_resize 的调用。
 // rea decompile_all
 // name: strlist_append
 // address: 0x47b7a4

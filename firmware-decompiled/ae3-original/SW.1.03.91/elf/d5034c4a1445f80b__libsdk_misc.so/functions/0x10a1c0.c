@@ -1,3 +1,4 @@
+// 功能：调用 carrayStyle 并返回其结果。
 // rea decompile_all
 // name: android::HexDump::carrayStyle
 // address: 0x10a1c0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (VcdmInternalModuleEnum *)param_1 的值。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__get<mmi::system::VcdmInternalModuleEnum_const,char_const*>
 // address: 0x2701b0

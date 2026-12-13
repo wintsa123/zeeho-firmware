@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV8Engine::registerExtension。
 // rea decompile_all
 // name: <EXTERNAL>::QV8Engine::registerExtension
 // address: 0x11d620

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_mmap 的调用。
 // rea decompile_all
 // name: snd1_pcm_direct_initialize_secondary_slave
 // address: 0x18ea34

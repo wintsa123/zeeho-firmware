@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、debugfs_remove_recursive 的调用。
 // rea decompile_all
 // name: sunxi_platform_term
 // address: 0x12b400

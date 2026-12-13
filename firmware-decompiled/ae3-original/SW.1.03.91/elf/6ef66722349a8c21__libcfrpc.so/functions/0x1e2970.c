@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait_for_usec。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_event::wait_for_usec
 // address: 0x1e2970

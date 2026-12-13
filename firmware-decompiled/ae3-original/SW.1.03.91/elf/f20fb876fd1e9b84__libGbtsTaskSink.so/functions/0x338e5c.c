@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrStrToInt、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: gap_anser_paired
 // address: 0x338e5c

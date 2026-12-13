@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerManager 日志“requestPowerOff”。
 // rea decompile_all
 // name: mmi::power::PowerManager::requestPowerOff
 // address: 0x15530c

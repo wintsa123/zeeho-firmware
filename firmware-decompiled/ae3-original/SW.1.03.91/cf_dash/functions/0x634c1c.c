@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::defaultFutureHolder、pthread_rwlock_wrlock 的调用。
 // rea decompile_all
 // name: FUN_00634c1c
 // address: 0x634c1c

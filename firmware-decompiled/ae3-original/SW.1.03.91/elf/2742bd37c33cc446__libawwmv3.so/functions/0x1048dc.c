@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1HwGetBits 的调用。
 // rea decompile_all
 // name: Vc1DecEntryPointLayer
 // address: 0x1048dc

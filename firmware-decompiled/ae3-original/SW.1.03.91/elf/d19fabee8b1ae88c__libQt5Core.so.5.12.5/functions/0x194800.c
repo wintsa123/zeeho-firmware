@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QUnifiedTimer::resumeAnimationTimer。
 // rea decompile_all
 // name: FUN_00194800
 // address: 0x194800

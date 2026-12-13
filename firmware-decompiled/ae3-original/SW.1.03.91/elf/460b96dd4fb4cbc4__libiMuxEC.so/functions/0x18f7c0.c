@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HMAC_CTX_init。
 // rea decompile_all
 // name: HMAC_CTX_init
 // address: 0x18f7c0

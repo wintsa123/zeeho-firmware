@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GenerateStringContainer 的调用。
 // rea decompile_all
 // name: Id3BaseExtraAlbumPic
 // address: 0x11848c

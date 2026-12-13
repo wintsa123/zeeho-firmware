@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CID_DisconnectCleanup、L2CA_DisconnectCfm 的调用。
 // rea decompile_all
 // name: CID_FsmDisconnectCfmTimeout
 // address: 0x4e5ea4

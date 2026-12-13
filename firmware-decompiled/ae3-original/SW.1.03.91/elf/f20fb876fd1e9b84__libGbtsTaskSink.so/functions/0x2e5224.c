@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、av2InitInstanceData 的调用。
 // rea decompile_all
 // name: CsrBtAvAppInit
 // address: 0x2e5224

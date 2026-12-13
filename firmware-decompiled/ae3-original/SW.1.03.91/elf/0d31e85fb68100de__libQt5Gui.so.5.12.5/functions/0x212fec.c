@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00213e08。
 // rea decompile_all
 // name: QWindow::fromWinId
 // address: 0x212fec

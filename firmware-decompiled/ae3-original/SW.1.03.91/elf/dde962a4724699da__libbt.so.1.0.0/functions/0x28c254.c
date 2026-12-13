@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>const&)>,std::allocator<std::function<void(std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>const&)>>>::_M_deallocate
 // address: 0x28c254

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTumbler 的 movingChanged 信号。
 // rea decompile_all
 // name: QQuickTumbler::movingChanged
 // address: 0x1d7a18

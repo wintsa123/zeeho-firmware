@@ -1,3 +1,4 @@
+// 功能：QQmlAdaptorModel：设置 模型。
 // rea decompile_all
 // name: QQmlAdaptorModel::setModel
 // address: 0x1b3d30

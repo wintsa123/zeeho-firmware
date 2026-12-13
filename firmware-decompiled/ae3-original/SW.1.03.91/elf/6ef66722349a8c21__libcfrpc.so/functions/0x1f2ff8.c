@@ -1,3 +1,4 @@
+// 功能：scheduler：停止 all_threads。
 // rea decompile_all
 // name: asio::detail::scheduler::stop_all_threads
 // address: 0x1f2ff8

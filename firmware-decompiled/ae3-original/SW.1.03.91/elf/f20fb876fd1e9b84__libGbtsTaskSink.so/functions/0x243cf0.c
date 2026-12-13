@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_check_smp_timeout，不传入参数。
 // rea decompile_all
 // name: sm_check_smp_timeout
 // address: 0x243cf0

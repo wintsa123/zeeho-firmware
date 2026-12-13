@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_anon_allocate_server_credentials。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_anon_allocate_server_credentials
 // address: 0x108d10

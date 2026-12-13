@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsd_read_raw，不传入参数。
 // rea decompile_all
 // name: dsd_read_raw
 // address: 0x101b40

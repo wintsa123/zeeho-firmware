@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crq_get_extension_by_oid2、gnutls_x509_ext_import_tlsfeatures 的调用。
 // rea decompile_all
 // name: gnutls_x509_crq_get_tlsfeatures
 // address: 0x18e6b8

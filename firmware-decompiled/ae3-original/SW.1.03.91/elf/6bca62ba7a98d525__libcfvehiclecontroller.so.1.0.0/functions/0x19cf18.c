@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 ControllerWorkNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleControllerWorkNotification
 // address: 0x19cf18

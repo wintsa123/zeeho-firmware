@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gpg_err_set_errno。
 // rea decompile_all
 // name: <EXTERNAL>::gpg_err_set_errno
 // address: 0x10be90

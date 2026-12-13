@@ -1,3 +1,4 @@
+// 功能：调用 EVP_read_pw_string_min 并返回其结果。
 // rea decompile_all
 // name: EVP_read_pw_string_min
 // address: 0x196d20

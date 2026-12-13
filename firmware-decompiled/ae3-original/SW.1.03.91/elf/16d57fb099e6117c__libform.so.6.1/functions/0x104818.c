@@ -1,3 +1,4 @@
+// 功能：设置 new_page。
 // rea decompile_all
 // name: set_new_page
 // address: 0x104818

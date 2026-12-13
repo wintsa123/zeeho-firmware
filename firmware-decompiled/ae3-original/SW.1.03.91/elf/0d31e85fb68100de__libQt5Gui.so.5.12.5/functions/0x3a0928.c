@@ -1,3 +1,4 @@
+// 功能：QOpenGLPaintDevice：绘制 Flipped。
 // rea decompile_all
 // name: QOpenGLPaintDevice::paintFlipped
 // address: 0x3a0928

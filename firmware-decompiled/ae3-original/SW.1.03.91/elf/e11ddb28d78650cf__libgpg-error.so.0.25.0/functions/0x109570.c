@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gpgrt_vfprintf。
 // rea decompile_all
 // name: FUN_00109570
 // address: 0x109570

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::addItemChangeListener、QQuickItem::parentItem 的调用。
 // rea decompile_all
 // name: FUN_0012c8d4
 // address: 0x12c8d4

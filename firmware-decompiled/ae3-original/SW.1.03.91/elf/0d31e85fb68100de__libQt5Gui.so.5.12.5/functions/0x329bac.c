@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPaintEngineExPrivate::QPaintEngineExPrivate、QStroker::QStroker 的调用。
 // rea decompile_all
 // name: FUN_00329bac
 // address: 0x329bac

@@ -1,3 +1,4 @@
+// 功能：调用 VideoEncodeCompSetBitRate 并返回其结果。
 // rea decompile_all
 // name: VideoEncodeCompSetBitRate
 // address: 0x102230

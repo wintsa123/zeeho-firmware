@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、fputs 的调用。
 // rea decompile_all
 // name: xtables_init
 // address: 0x103c90

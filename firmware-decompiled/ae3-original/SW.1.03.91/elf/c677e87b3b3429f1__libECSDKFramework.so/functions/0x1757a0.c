@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 GenerateQRCodeUrl。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleGenerateQRCodeUrl
 // address: 0x1757a0

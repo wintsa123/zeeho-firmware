@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00123d60。
 // rea decompile_all
 // name: rl_macro_dumper
 // address: 0x125efc

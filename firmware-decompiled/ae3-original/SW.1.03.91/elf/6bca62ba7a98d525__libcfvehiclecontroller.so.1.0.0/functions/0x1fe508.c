@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 AbpSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyAbpSettingChanged
 // address: 0x1fe508

@@ -1,3 +1,4 @@
+// 功能：QQmlValueType：设置 值。
 // rea decompile_all
 // name: QQmlValueType::setValue
 // address: 0x1ae9b0

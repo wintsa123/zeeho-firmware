@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::functions。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::functions
 // address: 0x1107d0

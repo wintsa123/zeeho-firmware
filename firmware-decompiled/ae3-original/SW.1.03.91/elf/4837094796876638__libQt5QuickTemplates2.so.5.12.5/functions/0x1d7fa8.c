@@ -1,3 +1,4 @@
+// 功能：析构 QQuickTumbler 对象。
 // rea decompile_all
 // name: QQuickTumbler::~QQuickTumbler
 // address: 0x1d7fa8

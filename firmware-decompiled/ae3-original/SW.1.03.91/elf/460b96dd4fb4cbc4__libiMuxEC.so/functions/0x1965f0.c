@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sysconf_get_config_dir_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: sysconf_get_config_dir[abi:cxx11]
 // address: 0x1965f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 expand_words_no_vars、xtrace_print_arith_cmd 的调用。
 // rea decompile_all
 // name: FUN_00418b7c
 // address: 0x418b7c

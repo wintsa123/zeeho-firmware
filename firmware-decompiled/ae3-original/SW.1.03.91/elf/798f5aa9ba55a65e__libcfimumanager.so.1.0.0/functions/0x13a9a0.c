@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>,std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>>
 // address: 0x13a9a0

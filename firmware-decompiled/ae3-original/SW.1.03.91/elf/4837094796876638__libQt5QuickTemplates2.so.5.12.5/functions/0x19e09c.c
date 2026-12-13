@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：设置 HorizontalPadding。
 // rea decompile_all
 // name: QQuickControlPrivate::setHorizontalPadding
 // address: 0x19e09c

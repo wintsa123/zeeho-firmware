@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_function_of_keyseq。
 // rea decompile_all
 // name: <EXTERNAL>::rl_function_of_keyseq
 // address: 0x417af0

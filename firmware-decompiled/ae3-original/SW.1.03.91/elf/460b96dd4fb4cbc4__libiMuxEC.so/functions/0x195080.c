@@ -1,3 +1,4 @@
+// 功能：调用 X509_LOOKUP_hash_dir 并返回其结果。
 // rea decompile_all
 // name: X509_LOOKUP_hash_dir
 // address: 0x195080

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::locale::id::_M_id、__numpunct_cache 的调用。
 // rea decompile_all
 // name: FUN_002002ac
 // address: 0x2002ac

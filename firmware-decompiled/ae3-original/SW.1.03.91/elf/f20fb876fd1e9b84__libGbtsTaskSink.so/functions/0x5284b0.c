@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpIfconfigUpCfm 消息。
 // rea decompile_all
 // name: CsrIpIfconfigUpCfmSer
 // address: 0x5284b0

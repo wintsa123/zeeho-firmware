@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerService 日志“PowerKey wakeup”。
 // rea decompile_all
 // name: FUN_0041032c
 // address: 0x41032c

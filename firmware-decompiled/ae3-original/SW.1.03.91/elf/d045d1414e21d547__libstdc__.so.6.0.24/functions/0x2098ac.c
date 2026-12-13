@@ -1,3 +1,4 @@
+// 功能：构造 __basic_file 对象。
 // rea decompile_all
 // name: std::__basic_file<char>::__basic_file
 // address: 0x2098ac

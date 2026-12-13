@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_pkcs7_get_signature_info，不传入参数。
 // rea decompile_all
 // name: gnutls_pkcs7_get_signature_info
 // address: 0x130a80

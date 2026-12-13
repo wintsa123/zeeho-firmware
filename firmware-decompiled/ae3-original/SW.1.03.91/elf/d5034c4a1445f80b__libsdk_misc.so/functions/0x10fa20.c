@@ -1,3 +1,4 @@
+// 功能：RefBase：处理 IncStrongAttempted 事件。
 // rea decompile_all
 // name: android::RefBase::onIncStrongAttempted
 // address: 0x10fa20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QtPrivate::ExceptionHolder::~ExceptionHolder。
 // rea decompile_all
 // name: FUN_001aa814
 // address: 0x1aa814

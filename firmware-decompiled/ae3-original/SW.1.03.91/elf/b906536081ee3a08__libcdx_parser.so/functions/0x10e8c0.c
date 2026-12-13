@@ -1,3 +1,4 @@
+// 功能：调用 MoovGetLe64 并返回其结果。
 // rea decompile_all
 // name: MoovGetLe64
 // address: 0x10e8c0

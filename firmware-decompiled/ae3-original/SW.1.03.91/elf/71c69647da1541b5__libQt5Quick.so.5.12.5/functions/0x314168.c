@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 topPadding、leftPadding 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::linkAt
 // address: 0x314168

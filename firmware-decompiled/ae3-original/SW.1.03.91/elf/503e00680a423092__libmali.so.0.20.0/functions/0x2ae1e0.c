@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glSampleCoveragex。
 // rea decompile_all
 // name: FUN_002ae1e0
 // address: 0x2ae1e0

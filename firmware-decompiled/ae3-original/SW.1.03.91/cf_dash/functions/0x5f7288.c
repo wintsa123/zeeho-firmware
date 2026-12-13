@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: FUN_005f7288
 // address: 0x5f7288

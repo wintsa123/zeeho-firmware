@@ -1,3 +1,4 @@
+// 功能：构造 Blob 对象。
 // rea decompile_all
 // name: QQmlTypeLoader::Blob::Blob
 // address: 0x1ae790

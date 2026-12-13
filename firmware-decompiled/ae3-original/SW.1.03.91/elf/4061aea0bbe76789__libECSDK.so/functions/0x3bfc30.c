@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::wstring 的调用。
 // rea decompile_all
 // name: std::moneypunct<wchar_t,false>::do_curr_symbol
 // address: 0x3bfc30

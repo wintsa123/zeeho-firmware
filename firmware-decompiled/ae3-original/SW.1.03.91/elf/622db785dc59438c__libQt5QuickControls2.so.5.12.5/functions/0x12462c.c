@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTumblerView 的 delegateChanged 信号。
 // rea decompile_all
 // name: QQuickTumblerView::delegateChanged
 // address: 0x12462c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finishLoad。
 // rea decompile_all
 // name: QQmlApplicationEnginePrivate::finishLoad
 // address: 0x1ae680

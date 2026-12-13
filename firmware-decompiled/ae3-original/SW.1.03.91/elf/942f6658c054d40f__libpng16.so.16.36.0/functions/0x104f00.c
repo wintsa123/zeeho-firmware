@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_set_filler，不传入参数。
 // rea decompile_all
 // name: png_set_filler
 // address: 0x104f00

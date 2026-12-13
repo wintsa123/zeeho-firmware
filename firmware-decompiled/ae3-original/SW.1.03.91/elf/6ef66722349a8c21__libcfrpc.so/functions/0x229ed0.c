@@ -1,3 +1,4 @@
+// 功能：返回表达式 (basic_executor_type *)this 的值。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::object<asio::io_context::basic_executor_type<std::allocator<void>,0ul>>
 // address: 0x229ed0

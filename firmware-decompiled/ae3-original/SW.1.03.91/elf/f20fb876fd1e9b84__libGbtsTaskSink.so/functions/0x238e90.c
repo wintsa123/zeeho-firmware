@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_setschedparam。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_setschedparam
 // address: 0x238e90

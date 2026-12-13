@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tbdaddr_copy。
 // rea decompile_all
 // name: dm_own_addrt_reset_random
 // address: 0x4d3278

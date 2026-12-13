@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 Editable。
 // rea decompile_all
 // name: QStandardItem::setEditable
 // address: 0x3c1328

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ratelimitNew。
 // rea decompile_all
 // name: <EXTERNAL>::ratelimitNew
 // address: 0x101440

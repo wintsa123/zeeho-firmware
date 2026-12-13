@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processScreenGeometryChange。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processScreenGeometryChange
 // address: 0x1e2130

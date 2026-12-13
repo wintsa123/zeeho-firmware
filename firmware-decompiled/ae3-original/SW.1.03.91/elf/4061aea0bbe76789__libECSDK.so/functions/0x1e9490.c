@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCheckUpdateAPI_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::getCheckUpdateAPI[abi:cxx11]
 // address: 0x1e9490

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 paint。
 // rea decompile_all
 // name: QSGDefaultPainterNode::paint
 // address: 0x207c80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_new_elements_at_back。
 // rea decompile_all
 // name: std::deque<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::_M_new_elements_at_back
 // address: 0x1ede00

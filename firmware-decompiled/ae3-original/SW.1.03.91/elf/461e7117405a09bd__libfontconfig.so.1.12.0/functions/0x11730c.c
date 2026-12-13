@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011728c。
 // rea decompile_all
 // name: FcLangSetSubtract
 // address: 0x11730c

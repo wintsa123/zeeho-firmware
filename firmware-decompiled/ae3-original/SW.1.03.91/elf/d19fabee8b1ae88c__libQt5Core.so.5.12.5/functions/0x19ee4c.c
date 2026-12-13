@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *in_x0 分派处理分支。
 // rea decompile_all
 // name: QOperatingSystemVersion::name
 // address: 0x19ee4c

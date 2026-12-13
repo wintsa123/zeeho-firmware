@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextStream::setCodec。
 // rea decompile_all
 // name: <EXTERNAL>::QTextStream::setCodec
 // address: 0x1e01a0

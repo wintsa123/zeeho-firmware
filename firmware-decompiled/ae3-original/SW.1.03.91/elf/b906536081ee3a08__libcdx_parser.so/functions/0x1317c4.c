@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 readStts 的调用。
 // rea decompile_all
 // name: calcCurrentTime
 // address: 0x1317c4

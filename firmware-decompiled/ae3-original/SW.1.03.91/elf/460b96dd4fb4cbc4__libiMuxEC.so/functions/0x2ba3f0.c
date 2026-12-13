@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_GENERALIZEDTIME_adj 并返回其结果。
 // rea decompile_all
 // name: ASN1_GENERALIZEDTIME_set
 // address: 0x2ba3f0

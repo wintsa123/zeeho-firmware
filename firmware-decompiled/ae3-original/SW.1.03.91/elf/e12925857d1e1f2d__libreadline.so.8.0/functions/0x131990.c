@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_vi_done_inserting、_rl_vi_textmod_command 的调用。
 // rea decompile_all
 // name: rl_newline
 // address: 0x131990

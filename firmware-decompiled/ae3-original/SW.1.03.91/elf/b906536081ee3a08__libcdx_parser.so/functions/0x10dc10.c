@@ -1,3 +1,4 @@
+// 功能：调用 FlvReaderCloseFile 并返回其结果。
 // rea decompile_all
 // name: FlvReaderCloseFile
 // address: 0x10dc10

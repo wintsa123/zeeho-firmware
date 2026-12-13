@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdp_uint16_w，不传入参数。
 // rea decompile_all
 // name: sdp_uint16_w
 // address: 0x23c3e0

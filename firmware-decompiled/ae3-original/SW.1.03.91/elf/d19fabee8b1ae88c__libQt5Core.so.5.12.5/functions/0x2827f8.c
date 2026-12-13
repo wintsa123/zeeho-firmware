@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::aboutToClose、kill 的调用。
 // rea decompile_all
 // name: QProcess::close
 // address: 0x2827f8

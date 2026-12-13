@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 preferredHighlightBeginChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::preferredHighlightBeginChanged
 // address: 0x369fa0

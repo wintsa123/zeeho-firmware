@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capabilities。
 // rea decompile_all
 // name: QTouchDevice::capabilities
 // address: 0x1e09a0

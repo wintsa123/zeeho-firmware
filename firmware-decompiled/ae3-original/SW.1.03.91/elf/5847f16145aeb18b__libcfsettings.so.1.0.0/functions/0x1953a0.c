@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::settings::ISettingsObserver>,std::allocator<std::weak_ptr<mmi::settings::ISettingsObserver>>>::emplace_back<std::weak_ptr<mmi::settings::ISettingsObserver>>
 // address: 0x1953a0

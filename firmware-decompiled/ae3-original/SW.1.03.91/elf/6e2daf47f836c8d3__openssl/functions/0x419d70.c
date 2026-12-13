@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SRP_user_pwd_free。
 // rea decompile_all
 // name: <EXTERNAL>::SRP_user_pwd_free
 // address: 0x419d70

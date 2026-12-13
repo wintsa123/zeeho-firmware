@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _lzo_config_check，不传入参数。
 // rea decompile_all
 // name: _lzo_config_check
 // address: 0x1024c0

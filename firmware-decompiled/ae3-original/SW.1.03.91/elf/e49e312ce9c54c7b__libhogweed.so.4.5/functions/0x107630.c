@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_pgp_put_header_length，不传入参数。
 // rea decompile_all
 // name: nettle_pgp_put_header_length
 // address: 0x107630

@@ -1,3 +1,4 @@
+// 功能：构造 NetLooperHandler 对象。
 // rea decompile_all
 // name: mmi::net::NetLooperHandler::NetLooperHandler
 // address: 0x167c44

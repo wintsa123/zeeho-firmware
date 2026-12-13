@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 AccDisplayInfoNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleAccDisplayInfoNotification
 // address: 0x1832f0

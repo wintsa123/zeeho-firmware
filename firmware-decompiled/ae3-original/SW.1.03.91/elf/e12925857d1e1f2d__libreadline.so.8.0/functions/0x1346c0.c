@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_set_insert_mode、rl_vi_insert_mode 的调用。
 // rea decompile_all
 // name: rl_vi_editing_mode
 // address: 0x1346c0

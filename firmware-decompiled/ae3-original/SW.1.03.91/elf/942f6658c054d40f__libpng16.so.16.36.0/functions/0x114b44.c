@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_free、png_chunk_error 的调用。
 // rea decompile_all
 // name: FUN_00114b44
 // address: 0x114b44

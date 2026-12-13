@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qEnvironmentVariableIntValue。
 // rea decompile_all
 // name: qEnvironmentVariableIntValue
 // address: 0x18a610

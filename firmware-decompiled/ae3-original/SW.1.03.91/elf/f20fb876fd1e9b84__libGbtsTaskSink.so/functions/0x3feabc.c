@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003fe510。
 // rea decompile_all
 // name: CsrBtCmPropgateSyncConnectEvents
 // address: 0x3feabc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnl_nlmsg_size，不传入参数。
 // rea decompile_all
 // name: mnl_nlmsg_size
 // address: 0x101b60

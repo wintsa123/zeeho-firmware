@@ -1,3 +1,4 @@
+// 功能：string：调整元素数量。
 // rea decompile_all
 // name: std::__cxx11::string::resize
 // address: 0x39d070

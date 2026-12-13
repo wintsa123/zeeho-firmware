@@ -1,3 +1,4 @@
+// 功能：读取指定时钟的时间。
 // rea decompile_all
 // name: clock_gettime
 // address: 0x1d5f70

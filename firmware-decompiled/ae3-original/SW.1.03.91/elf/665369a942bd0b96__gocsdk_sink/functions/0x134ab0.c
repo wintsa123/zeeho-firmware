@@ -1,3 +1,4 @@
+// 功能：发送 cgmi。
 // rea decompile_all
 // name: send_cgmi
 // address: 0x134ab0

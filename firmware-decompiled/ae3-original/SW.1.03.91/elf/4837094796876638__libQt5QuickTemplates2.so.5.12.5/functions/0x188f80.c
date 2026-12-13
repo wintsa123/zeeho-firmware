@@ -1,3 +1,4 @@
+// 功能：将调用转交给 validatorChanged。
 // rea decompile_all
 // name: QQuickSpinBox::validatorChanged
 // address: 0x188f80

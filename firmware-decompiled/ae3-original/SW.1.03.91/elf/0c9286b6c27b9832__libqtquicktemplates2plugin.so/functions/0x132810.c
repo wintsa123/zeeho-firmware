@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::eventFilter。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::eventFilter
 // address: 0x132810

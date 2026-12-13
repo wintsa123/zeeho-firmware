@@ -1,3 +1,4 @@
+// 功能：注册 usb_transport。
 // rea decompile_all
 // name: register_usb_transport
 // address: 0x2d04e0

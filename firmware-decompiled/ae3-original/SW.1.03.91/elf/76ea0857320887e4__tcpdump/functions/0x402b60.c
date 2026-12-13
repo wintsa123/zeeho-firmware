@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_datalink_val_to_description。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_datalink_val_to_description
 // address: 0x402b60

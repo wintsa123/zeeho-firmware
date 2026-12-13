@@ -1,3 +1,4 @@
+// 功能：QQuickPropertyAnimation：设置 TargetObject。
 // rea decompile_all
 // name: QQuickPropertyAnimation::setTargetObject
 // address: 0x226278

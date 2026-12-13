@@ -1,3 +1,4 @@
+// 功能：UpgradeLooperHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeLooperHandler::onMessageReceived
 // address: 0x24626c

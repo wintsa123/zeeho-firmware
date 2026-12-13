@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_interval_muldivk、snd1_interval_refine 的调用。
 // rea decompile_all
 // name: FUN_00160fac
 // address: 0x160fac

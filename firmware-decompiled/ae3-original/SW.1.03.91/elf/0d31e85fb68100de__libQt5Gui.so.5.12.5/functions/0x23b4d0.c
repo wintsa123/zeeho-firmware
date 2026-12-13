@@ -1,3 +1,4 @@
+// 功能：QImage：设置 AlphaChannel。
 // rea decompile_all
 // name: QImage::setAlphaChannel
 // address: 0x23b4d0

@@ -1,3 +1,4 @@
+// 功能：QQmlApplication：设置 Organization。
 // rea decompile_all
 // name: QQmlApplication::setOrganization
 // address: 0x1acbe0

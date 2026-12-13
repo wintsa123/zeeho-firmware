@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 look_up_our_self、ioctl 的调用。
 // rea decompile_all
 // name: FUN_0040366c
 // address: 0x40366c

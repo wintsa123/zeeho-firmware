@@ -1,3 +1,4 @@
+// 功能：_Rb_tree_iterator：执行递增操作。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,UpgradeStatus>>::operator++
 // address: 0x24f938

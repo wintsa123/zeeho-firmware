@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteScanEnableReq 消息。
 // rea decompile_all
 // name: CsrBtCmWriteScanEnableReqSer
 // address: 0x43e744

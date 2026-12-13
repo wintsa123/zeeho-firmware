@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_UnlinkPrevElem。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_UnlinkPrevElem
 // address: 0x1ee910

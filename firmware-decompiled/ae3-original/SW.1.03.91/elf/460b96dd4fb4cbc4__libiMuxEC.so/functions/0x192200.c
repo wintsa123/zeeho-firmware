@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_pop_info 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_pop_info
 // address: 0x192200

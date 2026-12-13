@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGDefaultRenderContext::depthStencilBufferForFbo。
 // rea decompile_all
 // name: FUN_002732f0
 // address: 0x2732f0

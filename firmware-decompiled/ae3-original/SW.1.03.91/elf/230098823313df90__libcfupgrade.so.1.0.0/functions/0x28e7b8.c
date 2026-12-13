@@ -1,3 +1,4 @@
+// 功能：UpgradeService：设置 UpgradeInfoFrom4G。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::setUpgradeInfoFrom4G
 // address: 0x28e7b8

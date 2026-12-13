@@ -1,3 +1,4 @@
+// 功能：ifstream：判断是否为 open。
 // rea decompile_all
 // name: std::ifstream::is_open
 // address: 0x19cda8

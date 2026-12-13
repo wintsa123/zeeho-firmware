@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 Palette。
 // rea decompile_all
 // name: QQuickControl::setPalette
 // address: 0x1a09dc

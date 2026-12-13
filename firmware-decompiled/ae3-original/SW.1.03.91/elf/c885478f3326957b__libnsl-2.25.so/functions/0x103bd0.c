@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xdr_pointer。
 // rea decompile_all
 // name: <EXTERNAL>::xdr_pointer
 // address: 0x103bd0

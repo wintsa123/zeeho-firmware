@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractFileEngineIterator 的调用。
 // rea decompile_all
 // name: FUN_002699fc
 // address: 0x2699fc

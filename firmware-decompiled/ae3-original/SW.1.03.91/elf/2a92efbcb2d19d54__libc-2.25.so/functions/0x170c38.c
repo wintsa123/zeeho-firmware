@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、fputs 的调用。
 // rea decompile_all
 // name: FUN_00170c38
 // address: 0x170c38

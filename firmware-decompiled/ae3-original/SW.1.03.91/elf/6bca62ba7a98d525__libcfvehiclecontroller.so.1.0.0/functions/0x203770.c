@@ -1,3 +1,4 @@
+// 功能：将 (HeartService)0x1 写入 *this。
 // rea decompile_all
 // name: HeartService::refreshHeartTag
 // address: 0x203770

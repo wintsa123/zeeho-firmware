@@ -1,3 +1,4 @@
+// 功能：将调用转交给 button，不传入参数。
 // rea decompile_all
 // name: QQuickPalette::button
 // address: 0x183f40

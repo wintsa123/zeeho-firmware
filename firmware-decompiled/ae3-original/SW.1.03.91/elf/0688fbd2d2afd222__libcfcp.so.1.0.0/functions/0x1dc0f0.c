@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<std::_Rb_tree_iterator<std::shared_ptr<mmi::cp::ICPPropertyListener>>,bool>::pair<std::_Rb_tree_iterator<std::shared_ptr<mmi::cp::ICPPropertyListener>>,bool,true>
 // address: 0x1dc0f0

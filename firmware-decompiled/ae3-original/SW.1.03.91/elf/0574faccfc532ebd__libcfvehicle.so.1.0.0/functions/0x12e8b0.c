@@ -1,3 +1,4 @@
+// 功能：VehicleInfoRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoRpcRequestHandler::handleRequest
 // address: 0x12e8b0

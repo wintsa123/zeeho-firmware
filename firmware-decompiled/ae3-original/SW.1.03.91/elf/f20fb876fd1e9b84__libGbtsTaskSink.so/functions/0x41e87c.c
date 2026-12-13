@@ -1,3 +1,4 @@
+// 功能：释放内存（CsrPmemFree）。
 // rea decompile_all
 // name: CsrBtAvrcpPfree
 // address: 0x41e87c

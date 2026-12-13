@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListIterateAllowRemove、CsrCmnListElementAddFirst 的调用。
 // rea decompile_all
 // name: CsrBtGattSaveActiveWhiteList
 // address: 0x58ca78

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_current_security_acceptable，不传入参数。
 // rea decompile_all
 // name: dm_sm_current_security_acceptable
 // address: 0x23d660

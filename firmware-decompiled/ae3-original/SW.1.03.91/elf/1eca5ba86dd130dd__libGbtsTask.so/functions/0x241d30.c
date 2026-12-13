@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_aes_pack_pairing，不传入参数。
 // rea decompile_all
 // name: sm_aes_pack_pairing
 // address: 0x241d30

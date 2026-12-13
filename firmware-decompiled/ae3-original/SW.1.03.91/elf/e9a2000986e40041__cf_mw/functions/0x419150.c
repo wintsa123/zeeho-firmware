@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::password::PasswordManagerService::PasswordManagerService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::password::PasswordManagerService::PasswordManagerService
 // address: 0x419150

@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::input::IInputEventListener>,std::weak_ptr<mmi::input::IInputEventListener>>
 // address: 0x17a1ec

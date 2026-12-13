@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isComponentComplete，不传入参数。
 // rea decompile_all
 // name: QQuickShaderEffect::isComponentComplete
 // address: 0x204510

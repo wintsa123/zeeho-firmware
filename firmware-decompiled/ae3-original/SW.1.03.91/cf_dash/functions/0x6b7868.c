@@ -1,3 +1,4 @@
+// 功能：发出 OtaData 的 otaErrorMessageChanged 信号。
 // rea decompile_all
 // name: OtaData::otaErrorMessageChanged
 // address: 0x6b7868

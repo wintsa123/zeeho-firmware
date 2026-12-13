@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 window、QWindow::isVisible 的调用。
 // rea decompile_all
 // name: QPlatformWindow::isExposed
 // address: 0x2027bc

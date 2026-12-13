@@ -1,3 +1,4 @@
+// 功能：UpgradeService：查询 ExecuteUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::queryExecuteUpgrade
 // address: 0x276f78

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_dump。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_dump
 // address: 0x4028d0

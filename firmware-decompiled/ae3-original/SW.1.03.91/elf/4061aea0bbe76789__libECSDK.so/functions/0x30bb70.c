@@ -1,3 +1,4 @@
+// 功能：返回表达式 ZEXT416((uint)param_2) << 0x40 的值。
 // rea decompile_all
 // name: ECSDK_MARKUP::TextEncoding::IConv
 // address: 0x30bb70

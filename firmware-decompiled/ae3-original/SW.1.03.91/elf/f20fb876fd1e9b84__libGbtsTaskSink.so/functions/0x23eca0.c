@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_get_goc_dir，不传入参数。
 // rea decompile_all
 // name: ap_get_goc_dir
 // address: 0x23eca0

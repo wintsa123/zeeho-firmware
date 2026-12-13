@@ -1,3 +1,4 @@
+// 功能：QPainterPath：设置 ElementPositionAt。
 // rea decompile_all
 // name: QPainterPath::setElementPositionAt
 // address: 0x344b98

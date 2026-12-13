@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_counted_ptr 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr<CarbitECSDK::AudioUnit*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr
 // address: 0x231d68

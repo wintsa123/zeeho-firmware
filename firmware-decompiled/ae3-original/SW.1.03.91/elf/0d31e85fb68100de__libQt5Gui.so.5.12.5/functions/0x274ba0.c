@@ -1,3 +1,4 @@
+// 功能：QFontEngineMulti：加载 Engine。
 // rea decompile_all
 // name: QFontEngineMulti::loadEngine
 // address: 0x274ba0

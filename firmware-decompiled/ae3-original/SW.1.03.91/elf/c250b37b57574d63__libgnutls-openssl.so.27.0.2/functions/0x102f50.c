@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_compression_get。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_compression_get
 // address: 0x102f50

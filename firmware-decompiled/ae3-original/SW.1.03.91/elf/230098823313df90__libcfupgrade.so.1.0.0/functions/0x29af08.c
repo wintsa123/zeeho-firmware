@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BleUpgrade 日志“Initializing ble upgrade...”。
 // rea decompile_all
 // name: mmi::upgrade::BleUpgrade::initialize
 // address: 0x29af08

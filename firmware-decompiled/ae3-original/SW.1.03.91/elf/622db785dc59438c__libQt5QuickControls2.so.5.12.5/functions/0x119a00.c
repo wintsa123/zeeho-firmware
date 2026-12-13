@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMnemonicVisible。
 // rea decompile_all
 // name: QQuickMnemonicLabel::isMnemonicVisible
 // address: 0x119a00

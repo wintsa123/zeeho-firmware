@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::setWindowFlags。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::setWindowFlags
 // address: 0x115df0

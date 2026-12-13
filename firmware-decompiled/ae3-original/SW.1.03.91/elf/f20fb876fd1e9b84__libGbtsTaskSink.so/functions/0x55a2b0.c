@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerCancel、ap_send_ancs_init 的调用。
 // rea decompile_all
 // name: cancel_ancs_state_tid
 // address: 0x55a2b0

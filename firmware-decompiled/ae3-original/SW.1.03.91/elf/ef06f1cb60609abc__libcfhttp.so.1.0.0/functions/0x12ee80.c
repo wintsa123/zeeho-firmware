@@ -1,3 +1,4 @@
+// 功能：创建对象并返回管理该对象的共享指针。
 // rea decompile_all
 // name: std::make_shared<mmi::utils::CFPromise<mmi::utils::HttpResponseBinary>>
 // address: 0x12ee80

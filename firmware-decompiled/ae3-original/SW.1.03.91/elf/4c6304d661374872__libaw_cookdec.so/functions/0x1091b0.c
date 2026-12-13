@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ra8lbr_decode_getdelay
 // address: 0x1091b0

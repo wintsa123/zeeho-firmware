@@ -1,3 +1,4 @@
+// 功能：ECSDKFramework：读取 Instance。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFramework::getInstance
 // address: 0x167cd0

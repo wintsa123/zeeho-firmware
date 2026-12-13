@@ -1,3 +1,4 @@
+// 功能：将调用转交给 makeKey。
 // rea decompile_all
 // name: makeKey
 // address: 0x1e6dc0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::HttpClientUtil::getBinary。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::HttpClientUtil::getBinary
 // address: 0x1948d0

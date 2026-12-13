@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_004cd8e0。
 // rea decompile_all
 // name: CsrAbcspRegisterUartHandle
 // address: 0x1a5f74

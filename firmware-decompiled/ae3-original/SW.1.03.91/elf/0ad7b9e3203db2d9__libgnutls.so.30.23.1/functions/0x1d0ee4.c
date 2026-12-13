@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_heartbeat_allowed、gnutls_rnd 的调用。
 // rea decompile_all
 // name: gnutls_heartbeat_ping
 // address: 0x1d0ee4

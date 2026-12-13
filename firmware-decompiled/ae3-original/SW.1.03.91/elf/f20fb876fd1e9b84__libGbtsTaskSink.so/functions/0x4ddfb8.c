@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、dm_acl_is_connected 的调用。
 // rea decompile_all
 // name: CHME_GetConHandleBdAddr
 // address: 0x4ddfb8

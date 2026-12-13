@@ -1,3 +1,4 @@
+// 功能：QSGDefaultRenderContext：初始化 Shader。
 // rea decompile_all
 // name: QSGDefaultRenderContext::initializeShader
 // address: 0x2896dc

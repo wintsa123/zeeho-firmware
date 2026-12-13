@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x80118 处的函数指针转发调用。
 // rea decompile_all
 // name: BsQueryQuality
 // address: 0x102870

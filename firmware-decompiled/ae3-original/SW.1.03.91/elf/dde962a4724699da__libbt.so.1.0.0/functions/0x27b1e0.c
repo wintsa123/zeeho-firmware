@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“getBatteryLevel error: invalid data size”。
 // rea decompile_all
 // name: FUN_0027b1e0
 // address: 0x27b1e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preparse。
 // rea decompile_all
 // name: QCborStreamReader::preparse
 // address: 0x18f840

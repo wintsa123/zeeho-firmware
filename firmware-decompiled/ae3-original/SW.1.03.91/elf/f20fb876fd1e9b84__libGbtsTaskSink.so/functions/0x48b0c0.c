@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 L2CA_ROUTE_DATA_REQ_T 消息。
 // rea decompile_all
 // name: L2CA_ROUTE_DATA_REQ_TDes
 // address: 0x48b0c0

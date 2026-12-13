@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmA2dpBitRateReq 消息。
 // rea decompile_all
 // name: CsrBtCmA2dpBitRateReqSer
 // address: 0x44a530

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdrrec_eof 的调用。
 // rea decompile_all
 // name: FUN_001f5a78
 // address: 0x1f5a78

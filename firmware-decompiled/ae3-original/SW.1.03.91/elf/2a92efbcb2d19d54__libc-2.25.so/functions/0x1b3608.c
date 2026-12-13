@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001b2c50 并返回其结果。
 // rea decompile_all
 // name: re_match
 // address: 0x1b3608

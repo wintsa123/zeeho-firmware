@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newObject、QV4::Object::defineDefaultProperty 的调用。
 // rea decompile_all
 // name: FUN_00321ce4
 // address: 0x321ce4

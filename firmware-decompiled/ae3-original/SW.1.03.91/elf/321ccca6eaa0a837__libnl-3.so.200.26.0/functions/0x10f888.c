@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0xd0 处的字段。
 // rea decompile_all
 // name: nl_cb_overwrite_send
 // address: 0x10f888

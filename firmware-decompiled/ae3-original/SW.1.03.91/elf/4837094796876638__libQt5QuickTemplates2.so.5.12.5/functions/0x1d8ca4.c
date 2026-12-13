@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerPrivate：设置 数量。
 // rea decompile_all
 // name: QQuickTumblerPrivate::setCount
 // address: 0x1d8ca4

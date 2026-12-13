@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 waterTempChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::waterTempChanged
 // address: 0x6c75f0

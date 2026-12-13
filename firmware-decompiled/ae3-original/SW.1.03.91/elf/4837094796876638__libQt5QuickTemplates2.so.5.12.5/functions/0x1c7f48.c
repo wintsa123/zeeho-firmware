@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemViewTransitionableItem::startTransition 的调用。
 // rea decompile_all
 // name: FUN_001c7f48
 // address: 0x1c7f48

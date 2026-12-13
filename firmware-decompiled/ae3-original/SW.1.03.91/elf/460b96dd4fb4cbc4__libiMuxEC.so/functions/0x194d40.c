@@ -1,3 +1,4 @@
+// 功能：调用 BN_mul_word 并返回其结果。
 // rea decompile_all
 // name: BN_mul_word
 // address: 0x194d40

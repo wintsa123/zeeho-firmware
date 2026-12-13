@@ -1,3 +1,4 @@
+// 功能：将调用转交给 byte_array_append，不传入参数。
 // rea decompile_all
 // name: byte_array_append
 // address: 0x192f60

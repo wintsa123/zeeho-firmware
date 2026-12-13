@@ -1,3 +1,4 @@
+// 功能：QQuickLabel：设置 BottomInset。
 // rea decompile_all
 // name: QQuickLabel::setBottomInset
 // address: 0x182be0

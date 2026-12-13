@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrIpSocketTcpAbortReq 消息。
 // rea decompile_all
 // name: CsrIpSocketTcpAbortReqDes
 // address: 0x523fe8

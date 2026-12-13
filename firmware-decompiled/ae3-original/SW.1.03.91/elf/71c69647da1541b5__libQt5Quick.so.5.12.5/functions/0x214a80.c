@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doubleClicked。
 // rea decompile_all
 // name: QQuickMouseArea::doubleClicked
 // address: 0x214a80

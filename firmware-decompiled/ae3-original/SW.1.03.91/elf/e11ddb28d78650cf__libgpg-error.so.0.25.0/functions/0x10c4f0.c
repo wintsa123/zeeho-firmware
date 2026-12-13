@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 entry 的调用。
 // rea decompile_all
 // name: gpgrt_lock_unlock
 // address: 0x10c4f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdrInsertAttributeDataAtAttributeUuid，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdrInsertAttributeDataAtAttributeUuid
 // address: 0x238b30

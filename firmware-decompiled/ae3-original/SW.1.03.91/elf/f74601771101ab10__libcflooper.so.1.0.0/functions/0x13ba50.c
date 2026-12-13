@@ -1,3 +1,4 @@
+// 功能：Message：查找 Double。
 // rea decompile_all
 // name: mmi::utils::Message::findDouble
 // address: 0x13ba50

@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：检查是否具有 Mipmaps。
 // rea decompile_all
 // name: QSGDefaultLayer::hasMipmaps
 // address: 0x28da1c

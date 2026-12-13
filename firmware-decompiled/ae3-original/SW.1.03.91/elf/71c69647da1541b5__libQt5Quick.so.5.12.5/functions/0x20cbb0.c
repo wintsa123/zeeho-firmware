@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glPixelStorei。
 // rea decompile_all
 // name: QOpenGLFunctions::glPixelStorei
 // address: 0x20cbb0

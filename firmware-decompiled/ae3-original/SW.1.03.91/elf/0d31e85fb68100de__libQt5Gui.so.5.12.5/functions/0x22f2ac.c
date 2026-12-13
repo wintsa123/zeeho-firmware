@@ -1,3 +1,4 @@
+// 功能：析构 QDrag 对象。
 // rea decompile_all
 // name: QDrag::~QDrag
 // address: 0x22f2ac

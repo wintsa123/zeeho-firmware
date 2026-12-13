@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rgbSwapped_helper，不传入参数。
 // rea decompile_all
 // name: QImage::rgbSwapped_helper
 // address: 0x1ef390

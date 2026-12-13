@@ -1,3 +1,4 @@
+// 功能：将调用转交给 greenF。
 // rea decompile_all
 // name: QColor::greenF
 // address: 0x1e2100

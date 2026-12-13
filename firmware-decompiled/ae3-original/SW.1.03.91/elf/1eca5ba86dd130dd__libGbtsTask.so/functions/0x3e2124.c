@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementRemove、CsrBtGattDisconnectReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtSdGattDbCloseSearch
 // address: 0x3e2124

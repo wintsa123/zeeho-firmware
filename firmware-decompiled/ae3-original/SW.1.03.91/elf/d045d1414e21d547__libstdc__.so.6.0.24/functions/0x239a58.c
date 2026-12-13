@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::wstring::size、__cxx11::wstring::capacity 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstringbuf::_M_sync
 // address: 0x239a58

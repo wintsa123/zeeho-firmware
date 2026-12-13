@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupBatches。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::cleanupBatches
 // address: 0x2057e0

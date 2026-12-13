@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stripString 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::realText
 // address: 0x3042d8

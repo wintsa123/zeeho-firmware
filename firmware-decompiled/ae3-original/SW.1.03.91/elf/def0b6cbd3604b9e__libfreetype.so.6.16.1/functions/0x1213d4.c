@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_List_Iterate 的调用。
 // rea decompile_all
 // name: FUN_001213d4
 // address: 0x1213d4

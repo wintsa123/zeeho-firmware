@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_payload 对象。
 // rea decompile_all
 // name: std::_Optional_payload<unsigned_char,true,true>::_Optional_payload<unsigned_char>
 // address: 0x192b10

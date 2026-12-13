@@ -1,3 +1,4 @@
+// 功能：QStyleHints：设置 MouseQuickSelectionThreshold。
 // rea decompile_all
 // name: QStyleHints::setMouseQuickSelectionThreshold
 // address: 0x228fbc

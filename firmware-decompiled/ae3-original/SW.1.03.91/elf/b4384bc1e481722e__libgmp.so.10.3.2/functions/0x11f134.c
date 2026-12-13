@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_divide_by_zero、__gmpq_mul 的调用。
 // rea decompile_all
 // name: __gmpq_div
 // address: 0x11f134

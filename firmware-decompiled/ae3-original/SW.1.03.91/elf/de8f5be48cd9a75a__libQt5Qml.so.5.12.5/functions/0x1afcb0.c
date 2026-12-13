@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromTypeData。
 // rea decompile_all
 // name: QQmlComponentPrivate::fromTypeData
 // address: 0x1afcb0

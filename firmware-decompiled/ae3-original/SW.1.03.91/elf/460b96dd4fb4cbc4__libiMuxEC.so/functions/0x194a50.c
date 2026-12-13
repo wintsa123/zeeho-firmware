@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newStreamWriter。
 // rea decompile_all
 // name: Json::StreamWriterBuilder::newStreamWriter
 // address: 0x194a50

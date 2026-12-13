@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_backend_nr_atoms_submitted 的调用。
 // rea decompile_all
 // name: FUN_001314e0
 // address: 0x1314e0

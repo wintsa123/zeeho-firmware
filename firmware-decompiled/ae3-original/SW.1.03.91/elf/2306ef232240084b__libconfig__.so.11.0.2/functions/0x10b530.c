@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见关闭文件流的操作。
 // rea decompile_all
 // name: scanctx_pop_include
 // address: 0x10b530

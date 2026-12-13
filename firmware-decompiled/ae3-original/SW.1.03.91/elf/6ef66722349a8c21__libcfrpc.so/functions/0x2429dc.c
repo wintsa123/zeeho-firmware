@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detail::endpoint::data。
 // rea decompile_all
 // name: asio::local::basic_endpoint<asio::local::stream_protocol>::data
 // address: 0x2429dc

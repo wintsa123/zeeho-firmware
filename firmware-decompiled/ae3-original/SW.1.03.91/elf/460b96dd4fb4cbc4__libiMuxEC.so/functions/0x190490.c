@@ -1,3 +1,4 @@
+// 功能：调用 PKCS12_key_gen_uni 并返回其结果。
 // rea decompile_all
 // name: PKCS12_key_gen_uni
 // address: 0x190490

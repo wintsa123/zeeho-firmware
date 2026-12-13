@@ -1,3 +1,4 @@
+// 功能：构造 __shared_ptr 对象。
 // rea decompile_all
 // name: std::__shared_ptr<std::vector<unsigned_int,std::allocator<unsigned_int>>,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<std::vector<unsigned_int,std::allocator<unsigned_int>>>>
 // address: 0x1e21e0

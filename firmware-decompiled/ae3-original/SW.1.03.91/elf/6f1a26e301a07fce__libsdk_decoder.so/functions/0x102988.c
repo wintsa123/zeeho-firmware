@@ -1,3 +1,4 @@
+// 功能：AWVideoDecoderImpl：保存 NV21Picture。
 // rea decompile_all
 // name: awvideodecoder::AWVideoDecoderImpl::saveNV21Picture
 // address: 0x102988

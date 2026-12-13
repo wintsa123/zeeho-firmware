@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_buffer_append_data、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_reauth
 // address: 0x17b23c

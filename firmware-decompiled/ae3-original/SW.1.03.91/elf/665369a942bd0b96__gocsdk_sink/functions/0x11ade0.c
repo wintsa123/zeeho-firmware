@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mapc_get_folder_items。
 // rea decompile_all
 // name: <EXTERNAL>::mapc_get_folder_items
 // address: 0x11ade0

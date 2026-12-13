@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 < 0xd。
 // rea decompile_all
 // name: FUN_0042a970
 // address: 0x42a970

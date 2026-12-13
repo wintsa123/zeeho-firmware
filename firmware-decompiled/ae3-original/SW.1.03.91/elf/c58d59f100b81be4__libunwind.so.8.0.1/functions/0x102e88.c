@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_0013d238 的值。
 // rea decompile_all
 // name: _U_dyn_info_list_addr
 // address: 0x102e88

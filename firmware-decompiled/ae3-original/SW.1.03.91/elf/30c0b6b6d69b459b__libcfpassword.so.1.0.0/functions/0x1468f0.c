@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_erase_at_end
 // address: 0x1468f0

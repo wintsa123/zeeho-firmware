@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSysInfo::prettyProductName。
 // rea decompile_all
 // name: FUN_0019d4e0
 // address: 0x19d4e0

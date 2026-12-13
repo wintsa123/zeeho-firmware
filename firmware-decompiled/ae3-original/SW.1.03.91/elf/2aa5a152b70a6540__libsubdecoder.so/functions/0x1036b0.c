@@ -1,3 +1,4 @@
+// 功能：调用 ittxt_get_dispPos 并返回其结果。
 // rea decompile_all
 // name: ittxt_get_dispPos
 // address: 0x1036b0

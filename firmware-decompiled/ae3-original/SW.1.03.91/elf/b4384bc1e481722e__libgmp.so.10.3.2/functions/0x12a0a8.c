@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_hgcd_itch、__gmp_tmp_reentrant_alloc 的调用。
 // rea decompile_all
 // name: __gmpn_gcd
 // address: 0x12a0a8

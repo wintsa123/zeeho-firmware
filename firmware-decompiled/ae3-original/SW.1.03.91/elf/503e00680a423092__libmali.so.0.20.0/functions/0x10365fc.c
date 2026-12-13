@@ -1,3 +1,4 @@
+// 功能：构造 wstringbuf 对象。
 // rea decompile_all
 // name: std::wstringbuf::wstringbuf
 // address: 0x10365fc

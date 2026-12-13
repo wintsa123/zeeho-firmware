@@ -1,3 +1,4 @@
+// 功能：wstring：取得内容长度。
 // rea decompile_all
 // name: std::__cxx11::wstring::length
 // address: 0x231c98

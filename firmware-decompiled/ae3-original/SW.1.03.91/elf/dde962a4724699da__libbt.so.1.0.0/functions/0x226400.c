@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<std::__cxx11::string>,std::allocator<mmi::utils::CFFuture<std::__cxx11::string>>,(__gnu_cxx::_Lock_policy)2>>::~allocator
 // address: 0x226400

@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：判断是否为 Running。
 // rea decompile_all
 // name: QQuickAbstractAnimation::isRunning
 // address: 0x224720

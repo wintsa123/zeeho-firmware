@@ -1,3 +1,4 @@
+// 功能：将调用转交给 designerSupported。
 // rea decompile_all
 // name: QQmlDirParser::designerSupported
 // address: 0x2e4560

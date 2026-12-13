@@ -1,3 +1,4 @@
+// 功能：发送 BluetoothResponse。
 // rea decompile_all
 // name: sendBluetoothResponse
 // address: 0x23c580

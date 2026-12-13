@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__miter_base<__gnu_cxx::__normal_iterator<mmi::upgrade::SubFileInfo_const*,std::vector<mmi::upgrade::SubFileInfo,std::allocator<mmi::upgrade::SubFileInfo>>>>
 // address: 0x22d240

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stackBefore。
 // rea decompile_all
 // name: QQuickItem::stackBefore
 // address: 0x2112a0

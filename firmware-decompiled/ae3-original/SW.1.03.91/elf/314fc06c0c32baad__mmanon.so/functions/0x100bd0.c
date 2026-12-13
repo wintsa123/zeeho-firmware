@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_2 + 1。
 // rea decompile_all
 // name: entry
 // address: 0x100bd0

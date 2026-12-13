@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4Vp6SetPicSize。
 // rea decompile_all
 // name: Mp4Vp6SetPicSize
 // address: 0x102460

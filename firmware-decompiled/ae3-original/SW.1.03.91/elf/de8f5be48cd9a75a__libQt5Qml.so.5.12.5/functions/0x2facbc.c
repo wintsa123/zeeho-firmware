@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCryptographicHash::QCryptographicHash、createMetaObject 的调用。
 // rea decompile_all
 // name: QQmlPropertyCache::checksum
 // address: 0x2facbc

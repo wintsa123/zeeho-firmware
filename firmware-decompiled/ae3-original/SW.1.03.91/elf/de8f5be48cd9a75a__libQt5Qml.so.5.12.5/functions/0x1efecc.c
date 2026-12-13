@@ -1,3 +1,4 @@
+// 功能：Object：追加 Binding。
 // rea decompile_all
 // name: QmlIR::Object::appendBinding
 // address: 0x1efecc

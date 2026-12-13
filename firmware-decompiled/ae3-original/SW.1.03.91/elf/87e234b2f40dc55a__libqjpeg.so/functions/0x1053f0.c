@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImageIOPlugin::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QImageIOPlugin::qt_metacall
 // address: 0x1053f0

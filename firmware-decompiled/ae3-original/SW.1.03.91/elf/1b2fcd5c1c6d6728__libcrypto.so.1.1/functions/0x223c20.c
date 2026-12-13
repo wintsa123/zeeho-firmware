@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_init_crypto、OBJ_NAME_do_all 的调用。
 // rea decompile_all
 // name: EVP_CIPHER_do_all
 // address: 0x223c20

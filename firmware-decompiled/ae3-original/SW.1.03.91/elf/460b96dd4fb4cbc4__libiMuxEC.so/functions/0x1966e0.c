@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RC4_set_key。
 // rea decompile_all
 // name: RC4_set_key
 // address: 0x1966e0

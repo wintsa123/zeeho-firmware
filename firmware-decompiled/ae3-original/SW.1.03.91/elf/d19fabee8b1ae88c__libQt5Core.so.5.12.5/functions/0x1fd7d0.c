@@ -1,3 +1,4 @@
+// 功能：QString：设置 Unicode。
 // rea decompile_all
 // name: QString::setUnicode
 // address: 0x1fd7d0

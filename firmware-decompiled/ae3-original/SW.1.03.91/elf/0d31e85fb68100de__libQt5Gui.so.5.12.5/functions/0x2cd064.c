@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(*(long *)this + 0x40) & 1 的值。
 // rea decompile_all
 // name: QGlyphRun::overline
 // address: 0x2cd064

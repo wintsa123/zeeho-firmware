@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonValueRef::toValue、QJsonValue::toDouble 的调用。
 // rea decompile_all
 // name: FUN_001304c4
 // address: 0x1304c4

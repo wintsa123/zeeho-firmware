@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_mixer_find_selem，不传入参数。
 // rea decompile_all
 // name: snd_mixer_find_selem
 // address: 0x134360

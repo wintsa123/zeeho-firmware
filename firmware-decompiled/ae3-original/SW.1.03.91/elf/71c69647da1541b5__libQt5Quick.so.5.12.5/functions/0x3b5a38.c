@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportProperties：设置 PropertyBinding。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::setPropertyBinding
 // address: 0x3b5a38

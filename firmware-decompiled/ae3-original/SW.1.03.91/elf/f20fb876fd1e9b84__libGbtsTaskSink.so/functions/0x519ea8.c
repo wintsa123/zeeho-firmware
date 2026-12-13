@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAmInitCfm 消息。
 // rea decompile_all
 // name: CsrAmInitCfmSer
 // address: 0x519ea8

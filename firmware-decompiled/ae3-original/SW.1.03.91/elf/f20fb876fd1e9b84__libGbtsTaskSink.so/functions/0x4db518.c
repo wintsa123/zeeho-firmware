@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_own_addrt_get、tbdaddr_is_static 的调用。
 // rea decompile_all
 // name: sm_l2cap_send_identity_address
 // address: 0x4db518

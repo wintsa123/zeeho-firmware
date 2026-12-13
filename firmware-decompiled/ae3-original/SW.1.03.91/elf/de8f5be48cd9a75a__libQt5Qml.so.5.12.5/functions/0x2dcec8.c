@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
 // rea decompile_all
 // name: QQmlMetaType::prependCachedUnitLookupFunction
 // address: 0x2dcec8

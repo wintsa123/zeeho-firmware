@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultFormat。
 // rea decompile_all
 // name: QSurfaceFormat::defaultFormat
 // address: 0x1dfd60

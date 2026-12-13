@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 HorVisualAngle。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getHorVisualAngle
 // address: 0x12bd70

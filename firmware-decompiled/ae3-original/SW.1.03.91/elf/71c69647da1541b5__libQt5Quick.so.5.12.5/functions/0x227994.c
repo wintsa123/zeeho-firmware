@@ -1,3 +1,4 @@
+// 功能：析构 QQuickParallelAnimation 对象。
 // rea decompile_all
 // name: QQuickParallelAnimation::~QQuickParallelAnimation
 // address: 0x227994

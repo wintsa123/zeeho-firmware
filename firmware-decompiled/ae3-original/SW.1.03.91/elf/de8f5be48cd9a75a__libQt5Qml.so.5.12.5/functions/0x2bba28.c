@@ -1,3 +1,4 @@
+// 功能：析构 QQmlInterceptorMetaObject 对象。
 // rea decompile_all
 // name: QQmlInterceptorMetaObject::~QQmlInterceptorMetaObject
 // address: 0x2bba28

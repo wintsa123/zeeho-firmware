@@ -1,3 +1,4 @@
+// 功能：unordered_map：查找指定内容。
 // rea decompile_all
 // name: std::unordered_map<mmi::audio::AudioStreamType,std::__cxx11::string,std::hash<mmi::audio::AudioStreamType>,std::equal_to<mmi::audio::AudioStreamType>,std::allocator<std::pair<mmi::audio::AudioStreamType_const,std::__cxx11::string>>>::find
 // address: 0x161a84

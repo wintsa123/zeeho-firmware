@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_List_node<mmi::utils::PendingData>>>::deallocate
 // address: 0x1e2d00

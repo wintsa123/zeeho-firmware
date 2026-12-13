@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKCarInfoManager::~ECSDKCarInfoManager
 // address: 0x15d7a0

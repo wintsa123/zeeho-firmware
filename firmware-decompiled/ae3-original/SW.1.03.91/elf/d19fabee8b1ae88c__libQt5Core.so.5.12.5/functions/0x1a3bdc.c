@@ -1,3 +1,4 @@
+// 功能：QThread：设置 Priority。
 // rea decompile_all
 // name: QThread::setPriority
 // address: 0x1a3bdc

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmEirFlagsReq 消息。
 // rea decompile_all
 // name: CsrBtCmEirFlagsReqDes
 // address: 0x445d74

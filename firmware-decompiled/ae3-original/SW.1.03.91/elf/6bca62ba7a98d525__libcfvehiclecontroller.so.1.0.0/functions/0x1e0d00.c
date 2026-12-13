@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 EnergyRecuperationSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setEnergyRecuperationSetting
 // address: 0x1e0d00

@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_payload 对象。
 // rea decompile_all
 // name: std::_Optional_payload<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>,false,false>::_Optional_payload
 // address: 0x265120

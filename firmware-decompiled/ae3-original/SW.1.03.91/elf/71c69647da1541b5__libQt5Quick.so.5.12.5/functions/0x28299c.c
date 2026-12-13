@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGDistanceFieldTextMaterial::compare。
 // rea decompile_all
 // name: FUN_0028299c
 // address: 0x28299c

@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：判断是否为 PackageFilesEqual。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::isPackageFilesEqual
 // address: 0x2b3260

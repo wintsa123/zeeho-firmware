@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickControlPrivate::setHorizontalPadding。
 // rea decompile_all
 // name: FUN_001a17e8
 // address: 0x1a17e8

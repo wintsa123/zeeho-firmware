@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 InputText。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleInputText
 // address: 0x136c20

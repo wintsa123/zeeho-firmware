@@ -1,3 +1,4 @@
+// 功能：DataService：通知 SendNext。
 // rea decompile_all
 // name: CarbitECSDK::DataService::notifySendNext
 // address: 0x1e8df0

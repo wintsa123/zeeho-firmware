@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModel：设置 FilterGroup。
 // rea decompile_all
 // name: QQmlDelegateModel::setFilterGroup
 // address: 0x34ae54

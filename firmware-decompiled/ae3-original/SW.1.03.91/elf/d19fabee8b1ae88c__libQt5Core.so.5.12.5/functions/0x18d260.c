@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capturedTexts，不传入参数。
 // rea decompile_all
 // name: QRegularExpressionMatch::capturedTexts
 // address: 0x18d260

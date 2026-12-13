@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 max_size、size 的调用。
 // rea decompile_all
 // name: std::vector<std::function<void(bool_const&)>,std::allocator<std::function<void(bool_const&)>>>::_M_check_len
 // address: 0x17a3d0

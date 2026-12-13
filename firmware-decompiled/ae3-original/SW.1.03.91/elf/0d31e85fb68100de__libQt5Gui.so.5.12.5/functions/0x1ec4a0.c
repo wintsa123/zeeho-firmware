@@ -1,3 +1,4 @@
+// 功能：将调用转交给 widthChanged。
 // rea decompile_all
 // name: QWindow::widthChanged
 // address: 0x1ec4a0

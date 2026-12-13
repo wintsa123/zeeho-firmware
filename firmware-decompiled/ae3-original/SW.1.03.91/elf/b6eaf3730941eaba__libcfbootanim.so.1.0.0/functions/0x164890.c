@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__invoke_impl<void,void(mmi::boot_animation::BootAnimationService::*)(),mmi::boot_animation::BootAnimationService*>
 // address: 0x164890

@@ -1,3 +1,4 @@
+// 功能：wfstream：判断是否为 open。
 // rea decompile_all
 // name: std::wfstream::is_open
 // address: 0x213ccc

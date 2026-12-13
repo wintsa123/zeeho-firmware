@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::function<void(mmi::wifi::P2pGoProfile_const&)>>::construct<std::function<void(mmi::wifi::P2pGoProfile_const&)>,std::function<void(mmi::wifi::P2pGoProfile_const&)>>
 // address: 0x17a6a0

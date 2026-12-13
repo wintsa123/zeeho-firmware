@@ -1,3 +1,4 @@
+// 功能：QQuickPropertyAnimation：设置 Easing。
 // rea decompile_all
 // name: QQuickPropertyAnimation::setEasing
 // address: 0x20fe20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderFlags。
 // rea decompile_all
 // name: QTextItem::renderFlags
 // address: 0x1e2240

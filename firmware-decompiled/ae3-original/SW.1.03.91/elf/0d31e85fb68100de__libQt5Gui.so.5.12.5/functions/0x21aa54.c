@@ -1,3 +1,4 @@
+// 功能：QInputMethodQueryEvent：设置 值。
 // rea decompile_all
 // name: QInputMethodQueryEvent::setValue
 // address: 0x21aa54

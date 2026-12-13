@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::allocate、QQmlObjectCreator::QQmlObjectCreator 的调用。
 // rea decompile_all
 // name: QQmlComponentPrivate::beginDeferred
 // address: 0x2d10f4

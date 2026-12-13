@@ -1,3 +1,4 @@
+// 功能：Arg：解析 ulonglong_octal。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_ulonglong_octal
 // address: 0x1054b4

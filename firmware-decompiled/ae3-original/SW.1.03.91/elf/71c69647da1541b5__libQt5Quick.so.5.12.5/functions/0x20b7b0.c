@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickBasePositioner::qt_metacast
 // address: 0x20b7b0

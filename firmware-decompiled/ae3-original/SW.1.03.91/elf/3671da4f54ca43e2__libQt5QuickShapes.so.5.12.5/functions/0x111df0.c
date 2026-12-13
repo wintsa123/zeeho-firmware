@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strokeColorChanged。
 // rea decompile_all
 // name: QQuickShapePath::strokeColorChanged
 // address: 0x111df0

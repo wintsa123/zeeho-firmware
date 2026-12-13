@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompSeekTo 并返回其结果。
 // rea decompile_all
 // name: DemuxCompSeekTo
 // address: 0x104a00

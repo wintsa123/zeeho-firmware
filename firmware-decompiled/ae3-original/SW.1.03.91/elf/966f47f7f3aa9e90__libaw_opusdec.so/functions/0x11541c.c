@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_InitDecoder、silk_Decode 的调用。
 // rea decompile_all
 // name: FUN_0011541c
 // address: 0x11541c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_options、SSL_get_wbio 的调用。
 // rea decompile_all
 // name: FUN_0011f454
 // address: 0x11f454

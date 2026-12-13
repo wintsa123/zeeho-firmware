@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_debug_printf、memcpy 的调用。
 // rea decompile_all
 // name: FUN_001063ac
 // address: 0x1063ac

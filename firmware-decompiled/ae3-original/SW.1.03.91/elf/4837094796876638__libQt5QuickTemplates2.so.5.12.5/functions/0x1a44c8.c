@@ -1,3 +1,4 @@
+// 功能：QQuickDial：处理鼠标按下事件。
 // rea decompile_all
 // name: QQuickDial::mousePressEvent
 // address: 0x1a44c8

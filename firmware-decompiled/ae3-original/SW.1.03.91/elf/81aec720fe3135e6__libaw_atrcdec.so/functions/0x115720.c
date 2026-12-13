@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCav_malloc、AudioATRCav_init_packet 的调用。
 // rea decompile_all
 // name: AudioATRCav_new_packet
 // address: 0x115720

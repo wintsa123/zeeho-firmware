@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGridLayoutEngine::invalidate。
 // rea decompile_all
 // name: <EXTERNAL>::QGridLayoutEngine::invalidate
 // address: 0x10bba0

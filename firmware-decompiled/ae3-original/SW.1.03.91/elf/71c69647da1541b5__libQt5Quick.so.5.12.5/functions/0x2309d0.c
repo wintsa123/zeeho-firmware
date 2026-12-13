@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 200) 的值。
 // rea decompile_all
 // name: QQuickState::stateGroup
 // address: 0x2309d0

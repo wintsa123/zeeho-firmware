@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTransform::setMatrix。
 // rea decompile_all
 // name: <EXTERNAL>::QTransform::setMatrix
 // address: 0x116cd0

@@ -1,3 +1,4 @@
+// 功能：读取 next_bits。
 // rea decompile_all
 // name: get_next_bits
 // address: 0x107e98

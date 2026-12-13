@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlScriptString、QAbstractAnimationJob::QAbstractAnimationJob 的调用。
 // rea decompile_all
 // name: FUN_00226b48
 // address: 0x226b48

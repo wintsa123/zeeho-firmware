@@ -1,3 +1,4 @@
+// 功能：将调用转交给 count。
 // rea decompile_all
 // name: QQuickContainer::count
 // address: 0x183d50

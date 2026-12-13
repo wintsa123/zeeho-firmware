@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rl_clear_pending_input
 // address: 0x12ee04

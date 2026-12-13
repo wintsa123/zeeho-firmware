@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H265InitRcGop，不传入参数。
 // rea decompile_all
 // name: H265InitRcGop
 // address: 0x105d40

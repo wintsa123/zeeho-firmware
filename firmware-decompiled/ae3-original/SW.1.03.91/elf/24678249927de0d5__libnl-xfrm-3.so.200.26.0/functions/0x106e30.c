@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfrmnl_ae_build_get_request，不传入参数。
 // rea decompile_all
 // name: xfrmnl_ae_build_get_request
 // address: 0x106e30

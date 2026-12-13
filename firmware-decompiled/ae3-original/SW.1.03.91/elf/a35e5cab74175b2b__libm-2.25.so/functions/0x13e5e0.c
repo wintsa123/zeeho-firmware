@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __scalb_finite。
 // rea decompile_all
 // name: FUN_0013e5e0
 // address: 0x13e5e0

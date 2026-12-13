@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::time::TimeManager,std::allocator<mmi::time::TimeManager>>
 // address: 0x160620

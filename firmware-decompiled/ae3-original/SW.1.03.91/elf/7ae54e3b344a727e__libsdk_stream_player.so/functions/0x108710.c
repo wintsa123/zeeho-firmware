@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 reMallocDecodeBuf、getVideoQueDataWait 的调用。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::doDataVDecode
 // address: 0x108710

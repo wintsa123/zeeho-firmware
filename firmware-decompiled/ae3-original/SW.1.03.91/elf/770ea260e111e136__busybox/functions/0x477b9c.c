@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x7b 写入 DAT_004be09c 的操作。
 // rea decompile_all
 // name: FUN_00477b9c
 // address: 0x477b9c

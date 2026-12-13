@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattGetAttUuid、attlib_read_by_type_req 的调用。
 // rea decompile_all
 // name: FUN_00582300
 // address: 0x582300

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPixmap::fill。
 // rea decompile_all
 // name: <EXTERNAL>::QPixmap::fill
 // address: 0x210b50

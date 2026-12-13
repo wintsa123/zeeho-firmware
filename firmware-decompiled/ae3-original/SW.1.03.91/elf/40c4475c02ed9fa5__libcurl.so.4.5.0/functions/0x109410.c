@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PEM_write_bio_X509。
 // rea decompile_all
 // name: <EXTERNAL>::PEM_write_bio_X509
 // address: 0x109410

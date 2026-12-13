@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::BaseServiceInputEventListener>::construct<mmi::utils::BaseServiceInputEventListener,mmi::utils::BaseService*>
 // address: 0x13a410

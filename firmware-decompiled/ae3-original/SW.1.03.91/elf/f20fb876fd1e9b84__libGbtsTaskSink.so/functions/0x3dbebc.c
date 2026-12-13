@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdInfoGetTag、CsrUtf8StringLengthInBytes 的调用。
 // rea decompile_all
 // name: CsrBtSdCmReadRemoteNameCfmHandler
 // address: 0x3dbebc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_get 的调用。
 // rea decompile_all
 // name: xfrmnl_sel_set_daddr
 // address: 0x10b760

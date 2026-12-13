@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AddVDPluginSingle。
 // rea decompile_all
 // name: AddVDPluginSingle
 // address: 0x1014d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCml2caDisconnectReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCml2caDisconnectReq_struct
 // address: 0x23a810

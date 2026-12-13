@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickAbstractButton 的调用。
 // rea decompile_all
 // name: FUN_001972f0
 // address: 0x1972f0

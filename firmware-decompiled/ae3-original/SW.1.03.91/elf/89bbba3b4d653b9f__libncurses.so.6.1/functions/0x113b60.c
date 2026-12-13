@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wclear，不传入参数。
 // rea decompile_all
 // name: wclear
 // address: 0x113b60

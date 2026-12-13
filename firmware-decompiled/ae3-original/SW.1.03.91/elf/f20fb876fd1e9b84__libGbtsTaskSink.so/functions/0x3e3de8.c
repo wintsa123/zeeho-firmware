@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(short *)(param_1 + 0x18) == *param_2 的值。
 // rea decompile_all
 // name: CsrBtSdUtilSearchInstComparePhandle
 // address: 0x3e3de8

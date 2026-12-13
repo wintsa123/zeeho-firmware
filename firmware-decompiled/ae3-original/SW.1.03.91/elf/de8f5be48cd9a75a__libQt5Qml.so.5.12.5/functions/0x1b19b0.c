@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lookupGetter。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::lookupGetter
 // address: 0x1b19b0

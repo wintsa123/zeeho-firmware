@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStrokerOps::end 的调用。
 // rea decompile_all
 // name: QDashStroker::end
 // address: 0x366a1c

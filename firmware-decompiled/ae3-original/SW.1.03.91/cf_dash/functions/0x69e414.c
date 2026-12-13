@@ -1,3 +1,4 @@
+// 功能：调用 StateBarPage::cruiseControlSpeedChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069e414
 // address: 0x69e414

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_avrcp_current_playing_uid，不传入参数。
 // rea decompile_all
 // name: ap_send_avrcp_current_playing_uid
 // address: 0x238c20

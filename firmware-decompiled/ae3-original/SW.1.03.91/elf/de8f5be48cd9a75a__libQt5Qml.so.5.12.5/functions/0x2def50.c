@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002de1c0。
 // rea decompile_all
 // name: QQmlType::containsRevisionedAttributes
 // address: 0x2def50

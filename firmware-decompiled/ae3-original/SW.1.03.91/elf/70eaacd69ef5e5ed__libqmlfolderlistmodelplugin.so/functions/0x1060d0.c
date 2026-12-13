@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::insertColumns。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::insertColumns
 // address: 0x1060d0

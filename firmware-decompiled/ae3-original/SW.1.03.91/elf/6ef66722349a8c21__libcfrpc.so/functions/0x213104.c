@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocate、epoll_reactor::descriptor_state::descriptor_state 的调用。
 // rea decompile_all
 // name: asio::detail::allocate_object<asio::detail::epoll_reactor::descriptor_state,asio::execution_context::allocator<void>,bool&,int&>
 // address: 0x213104

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindowPrivate::globalPosition、QHighDpiScaling::mapPositionFromGlobal 的调用。
 // rea decompile_all
 // name: QWindow::mapFromGlobal
 // address: 0x2110f8

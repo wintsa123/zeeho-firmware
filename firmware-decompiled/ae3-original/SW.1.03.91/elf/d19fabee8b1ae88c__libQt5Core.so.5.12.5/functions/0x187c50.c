@@ -1,3 +1,4 @@
+// 功能：将调用转交给 homePath。
 // rea decompile_all
 // name: QDir::homePath
 // address: 0x187c50

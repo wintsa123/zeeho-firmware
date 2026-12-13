@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Media。
 // rea decompile_all
 // name: QCss::Parser::parseMedia
 // address: 0x1e8ad0

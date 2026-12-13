@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：注销 Observer。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::unregisterObserver
 // address: 0x19ceac

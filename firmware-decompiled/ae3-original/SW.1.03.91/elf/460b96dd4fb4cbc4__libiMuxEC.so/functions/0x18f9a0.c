@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_get_RSA 并返回其结果。
 // rea decompile_all
 // name: ENGINE_get_RSA
 // address: 0x18f9a0

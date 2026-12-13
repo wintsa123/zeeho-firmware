@@ -1,3 +1,4 @@
+// 功能：处理 AvReconfigureCfm。
 // rea decompile_all
 // name: handleAvReconfigureCfm
 // address: 0x243830

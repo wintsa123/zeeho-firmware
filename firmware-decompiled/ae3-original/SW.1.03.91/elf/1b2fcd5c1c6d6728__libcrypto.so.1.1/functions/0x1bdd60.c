@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_free、CRYPTO_free 的调用。
 // rea decompile_all
 // name: CT_POLICY_EVAL_CTX_free
 // address: 0x1bdd60

@@ -1,3 +1,4 @@
+// 功能：调用 QScreen::logicalDotsPerInchChanged 处理状态变化。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processScreenLogicalDotsPerInchChange
 // address: 0x207c40

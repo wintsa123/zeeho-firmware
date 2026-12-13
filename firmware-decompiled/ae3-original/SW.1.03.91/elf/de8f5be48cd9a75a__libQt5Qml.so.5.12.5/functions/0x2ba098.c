@@ -1,3 +1,4 @@
+// 功能：QQmlOpenMetaObject：检查是否具有 值。
 // rea decompile_all
 // name: QQmlOpenMetaObject::hasValue
 // address: 0x2ba098

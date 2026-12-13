@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffb1e。
 // rea decompile_all
 // name: gnutls_certificate_get_peers_subkey_id
 // address: 0x170030

@@ -1,3 +1,4 @@
+// 功能：QQuickState：判断是否为 Named。
 // rea decompile_all
 // name: QQuickState::isNamed
 // address: 0x2306b8

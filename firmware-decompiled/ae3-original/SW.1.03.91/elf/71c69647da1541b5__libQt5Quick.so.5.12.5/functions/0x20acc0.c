@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setUp。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::setUp
 // address: 0x20acc0

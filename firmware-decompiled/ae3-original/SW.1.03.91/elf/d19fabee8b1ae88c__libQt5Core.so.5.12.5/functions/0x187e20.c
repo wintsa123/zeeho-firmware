@@ -1,3 +1,4 @@
+// 功能：构造 QTimeZone 对象。
 // rea decompile_all
 // name: QTimeZone::QTimeZone
 // address: 0x187e20

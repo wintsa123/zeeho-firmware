@@ -1,3 +1,4 @@
+// 功能：调用 doWaterMark 并返回其结果。
 // rea decompile_all
 // name: doWaterMark
 // address: 0x11e640

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxMessageDestroy。
 // rea decompile_all
 // name: CdxMessageDestroy
 // address: 0x1048a0

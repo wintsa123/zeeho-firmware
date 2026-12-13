@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_0035d540 是否为空。
 // rea decompile_all
 // name: FUN_001aa52c
 // address: 0x1aa52c

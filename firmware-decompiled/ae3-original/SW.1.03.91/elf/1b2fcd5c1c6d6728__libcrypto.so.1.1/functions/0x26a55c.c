@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pthread_getspecific。
 // rea decompile_all
 // name: CRYPTO_THREAD_get_local
 // address: 0x26a55c

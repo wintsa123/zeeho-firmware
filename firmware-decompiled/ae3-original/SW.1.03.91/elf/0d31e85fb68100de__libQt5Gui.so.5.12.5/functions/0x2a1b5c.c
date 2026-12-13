@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QTextDocumentPrivate::undoRedo。
 // rea decompile_all
 // name: QTextDocument::redo
 // address: 0x2a1b5c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get0_pubkey、EVP_PKEY_security_bits 的调用。
 // rea decompile_all
 // name: FUN_00152fc4
 // address: 0x152fc4

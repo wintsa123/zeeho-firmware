@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_get_digest 并返回其结果。
 // rea decompile_all
 // name: ENGINE_get_digest
 // address: 0x192f30

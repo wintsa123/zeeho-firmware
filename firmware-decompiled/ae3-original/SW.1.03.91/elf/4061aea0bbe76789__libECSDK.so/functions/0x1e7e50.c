@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base64Encode。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::base64Encode
 // address: 0x1e7e50

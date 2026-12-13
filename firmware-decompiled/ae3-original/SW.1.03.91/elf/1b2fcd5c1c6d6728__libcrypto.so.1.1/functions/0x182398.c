@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、ASN1_tag2bit 的调用。
 // rea decompile_all
 // name: FUN_00182398
 // address: 0x182398

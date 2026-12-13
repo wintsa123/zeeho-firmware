@@ -1,3 +1,4 @@
+// 功能：调用 hex_to_string 并返回其结果。
 // rea decompile_all
 // name: hex_to_string
 // address: 0x1993b0

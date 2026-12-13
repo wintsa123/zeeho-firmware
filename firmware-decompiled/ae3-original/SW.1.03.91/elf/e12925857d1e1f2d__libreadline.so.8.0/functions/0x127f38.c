@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_get_mb_cur_max、memcmp 的调用。
 // rea decompile_all
 // name: _rl_move_cursor_relative
 // address: 0x127f38

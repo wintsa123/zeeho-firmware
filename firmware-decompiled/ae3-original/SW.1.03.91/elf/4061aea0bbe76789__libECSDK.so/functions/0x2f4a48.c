@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 Null。
 // rea decompile_all
 // name: Json::Value::isNull
 // address: 0x2f4a48

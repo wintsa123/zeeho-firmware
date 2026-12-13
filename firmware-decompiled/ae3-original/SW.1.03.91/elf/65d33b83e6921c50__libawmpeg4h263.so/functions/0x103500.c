@@ -1,3 +1,4 @@
+// 功能：调用 Mp4GetMBH263BType 并返回其结果。
 // rea decompile_all
 // name: Mp4GetMBH263BType
 // address: 0x103500

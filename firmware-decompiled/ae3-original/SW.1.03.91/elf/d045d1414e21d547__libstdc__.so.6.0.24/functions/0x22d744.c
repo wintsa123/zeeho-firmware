@@ -1,3 +1,4 @@
+// 功能：析构 messages_byname 对象。
 // rea decompile_all
 // name: std::messages_byname<char>::~messages_byname
 // address: 0x22d744

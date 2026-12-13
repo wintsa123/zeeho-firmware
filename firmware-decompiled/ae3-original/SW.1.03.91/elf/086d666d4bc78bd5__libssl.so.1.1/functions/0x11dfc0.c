@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 o2i_SCT_LIST。
 // rea decompile_all
 // name: <EXTERNAL>::o2i_SCT_LIST
 // address: 0x11dfc0

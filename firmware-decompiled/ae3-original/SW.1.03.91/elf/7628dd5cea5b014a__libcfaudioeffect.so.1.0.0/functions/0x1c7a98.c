@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：更新 PowerStatus。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::updatePowerStatus
 // address: 0x1c7a98

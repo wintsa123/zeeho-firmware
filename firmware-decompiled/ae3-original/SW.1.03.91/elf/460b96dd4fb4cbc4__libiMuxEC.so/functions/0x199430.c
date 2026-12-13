@@ -1,3 +1,4 @@
+// 功能：将调用转交给 policy_data_free，不传入参数。
 // rea decompile_all
 // name: policy_data_free
 // address: 0x199430

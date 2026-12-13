@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cJSON_GetErrorPtr，不传入参数。
 // rea decompile_all
 // name: cJSON_GetErrorPtr
 // address: 0x23a010

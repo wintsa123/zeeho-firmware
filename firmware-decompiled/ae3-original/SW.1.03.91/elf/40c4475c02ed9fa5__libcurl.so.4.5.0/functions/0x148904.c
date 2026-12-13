@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 != 0。
 // rea decompile_all
 // name: curl_global_sslset
 // address: 0x148904

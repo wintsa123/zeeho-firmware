@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x12000。
 // rea decompile_all
 // name: mpg123_safe_buffer
 // address: 0x10df60

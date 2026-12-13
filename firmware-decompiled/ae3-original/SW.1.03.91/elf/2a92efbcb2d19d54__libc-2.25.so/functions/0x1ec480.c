@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、memcpy 的调用。
 // rea decompile_all
 // name: _authenticate
 // address: 0x1ec480

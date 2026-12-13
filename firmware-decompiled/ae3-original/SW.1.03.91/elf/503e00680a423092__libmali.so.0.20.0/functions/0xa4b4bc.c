@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: FUN_00a4b4bc
 // address: 0xa4b4bc

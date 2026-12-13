@@ -1,3 +1,4 @@
+// 功能：将调用转交给 div_s，不传入参数。
 // rea decompile_all
 // name: div_s
 // address: 0x1043f0

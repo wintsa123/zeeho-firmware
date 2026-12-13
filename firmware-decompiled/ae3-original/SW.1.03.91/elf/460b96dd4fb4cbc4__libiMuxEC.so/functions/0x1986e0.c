@@ -1,3 +1,4 @@
+// 功能：将调用转交给 id_for_device，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::id_for_device
 // address: 0x1986e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __snd_ctl_ascii_elem_id_parse。
 // rea decompile_all
 // name: snd_ctl_ascii_elem_id_parse
 // address: 0x14be80

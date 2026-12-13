@@ -1,3 +1,4 @@
+// 功能：QQuickRotationAnimator：设置 Direction。
 // rea decompile_all
 // name: QQuickRotationAnimator::setDirection
 // address: 0x250088

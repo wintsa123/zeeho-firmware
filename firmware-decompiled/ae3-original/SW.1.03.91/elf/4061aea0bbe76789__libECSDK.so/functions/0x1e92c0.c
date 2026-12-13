@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_pad。
 // rea decompile_all
 // name: std::__pad<char,std::char_traits<char>>::_S_pad
 // address: 0x1e92c0

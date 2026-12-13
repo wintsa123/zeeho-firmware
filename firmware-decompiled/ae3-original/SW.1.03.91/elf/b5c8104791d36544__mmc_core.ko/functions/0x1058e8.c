@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sdio_free_common_cis 的调用。
 // rea decompile_all
 // name: FUN_001058e8
 // address: 0x1058e8

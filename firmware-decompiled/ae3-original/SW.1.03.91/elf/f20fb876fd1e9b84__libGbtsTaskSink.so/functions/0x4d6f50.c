@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004d6e30。
 // rea decompile_all
 // name: sm_af_enc_cfm_ok
 // address: 0x4d6f50

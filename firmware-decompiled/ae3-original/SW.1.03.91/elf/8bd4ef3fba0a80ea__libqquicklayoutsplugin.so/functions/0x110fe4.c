@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::childItems、QGridLayoutEngine::rowCount 的调用。
 // rea decompile_all
 // name: FUN_00110fe4
 // address: 0x110fe4

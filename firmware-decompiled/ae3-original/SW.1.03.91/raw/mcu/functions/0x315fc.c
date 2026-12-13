@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 param_4 与掩码 0x3fc 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_000315fc
 // address: 0x315fc

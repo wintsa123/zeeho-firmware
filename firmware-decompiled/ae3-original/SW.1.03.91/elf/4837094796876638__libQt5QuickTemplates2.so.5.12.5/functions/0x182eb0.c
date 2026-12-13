@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resultChanged。
 // rea decompile_all
 // name: QQuickDialog::resultChanged
 // address: 0x182eb0

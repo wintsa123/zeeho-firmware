@@ -1,3 +1,4 @@
+// 功能：调用 BN_CTX_get 并返回其结果。
 // rea decompile_all
 // name: BN_CTX_get
 // address: 0x197c10

@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：设置 PageLayout。
 // rea decompile_all
 // name: QPdfEngine::setPageLayout
 // address: 0x34f078

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x58 处的字段。
 // rea decompile_all
 // name: EC_GROUP_get_seed_len
 // address: 0x22cfc8

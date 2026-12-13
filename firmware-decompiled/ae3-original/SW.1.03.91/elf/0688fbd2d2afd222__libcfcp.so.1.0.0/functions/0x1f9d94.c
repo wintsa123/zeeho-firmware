@@ -1,3 +1,4 @@
+// 功能：vector：判断是否为空。
 // rea decompile_all
 // name: std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::empty
 // address: 0x1f9d94

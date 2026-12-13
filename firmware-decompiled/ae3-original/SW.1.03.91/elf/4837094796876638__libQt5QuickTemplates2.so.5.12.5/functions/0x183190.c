@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 Delegate。
 // rea decompile_all
 // name: QQuickComboBox::setDelegate
 // address: 0x183190

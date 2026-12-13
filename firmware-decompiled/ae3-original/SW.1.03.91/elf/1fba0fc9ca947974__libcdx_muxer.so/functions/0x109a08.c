@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 writeBe32Stream、writeTagStream 的调用。
 // rea decompile_all
 // name: stblWriteSttsTag
 // address: 0x109a08

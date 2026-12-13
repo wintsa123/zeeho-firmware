@@ -1,3 +1,4 @@
+// 功能：析构 bad_array_length 对象。
 // rea decompile_all
 // name: std::bad_array_length::~bad_array_length
 // address: 0x10825b0

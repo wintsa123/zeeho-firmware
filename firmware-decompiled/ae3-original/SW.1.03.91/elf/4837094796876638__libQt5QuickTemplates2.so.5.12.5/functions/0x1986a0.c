@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 InputMethodHints。
 // rea decompile_all
 // name: QQuickComboBox::setInputMethodHints
 // address: 0x1986a0

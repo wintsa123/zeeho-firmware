@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OSSL_STORE_eof。
 // rea decompile_all
 // name: <EXTERNAL>::OSSL_STORE_eof
 // address: 0x41da40

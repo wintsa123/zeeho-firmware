@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_strdup、CRYPTO_free 的调用。
 // rea decompile_all
 // name: DH_meth_set1_name
 // address: 0x1c8594

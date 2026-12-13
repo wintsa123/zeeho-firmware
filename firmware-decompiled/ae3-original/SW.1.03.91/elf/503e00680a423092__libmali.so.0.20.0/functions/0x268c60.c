@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 100 写入 lVar3 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glCreateShaderProgramv
 // address: 0x268c60

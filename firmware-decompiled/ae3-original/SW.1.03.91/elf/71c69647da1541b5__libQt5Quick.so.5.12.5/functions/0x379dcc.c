@@ -1,3 +1,4 @@
+// 功能：QQuickGridMesh：更新 Geometry。
 // rea decompile_all
 // name: QQuickGridMesh::updateGeometry
 // address: 0x379dcc

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_find_match。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_find_match
 // address: 0x4034a0

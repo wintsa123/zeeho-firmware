@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_0011823c 的操作。
 // rea decompile_all
 // name: unstifle_history
 // address: 0x103320

@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：读取 MemoryInfo。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::getMemoryInfo
 // address: 0x15a4c8

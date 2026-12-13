@@ -1,3 +1,4 @@
+// 功能：将调用转交给 merge，不传入参数。
 // rea decompile_all
 // name: QItemSelection::merge
 // address: 0x18ab00

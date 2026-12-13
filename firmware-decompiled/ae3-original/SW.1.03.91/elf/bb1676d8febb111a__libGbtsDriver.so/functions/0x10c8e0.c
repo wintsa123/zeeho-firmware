@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generate_MD5_license，不传入参数。
 // rea decompile_all
 // name: generate_MD5_license
 // address: 0x10c8e0

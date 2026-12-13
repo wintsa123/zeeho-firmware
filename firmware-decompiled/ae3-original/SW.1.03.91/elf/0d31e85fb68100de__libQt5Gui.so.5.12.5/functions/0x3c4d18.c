@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setFlags 的调用。
 // rea decompile_all
 // name: QStandardItem::read
 // address: 0x3c4d18

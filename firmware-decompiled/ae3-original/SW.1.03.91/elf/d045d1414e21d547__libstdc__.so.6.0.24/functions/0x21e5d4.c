@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sentry::sentry、sentry::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: std::wistream::_M_extract<unsigned_int>
 // address: 0x21e5d4

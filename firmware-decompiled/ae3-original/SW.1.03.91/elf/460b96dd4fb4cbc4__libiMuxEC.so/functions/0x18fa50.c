@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_ALGOR_set_md。
 // rea decompile_all
 // name: X509_ALGOR_set_md
 // address: 0x18fa50

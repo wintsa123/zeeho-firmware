@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_untranslate_macro_value，不传入参数。
 // rea decompile_all
 // name: _rl_untranslate_macro_value
 // address: 0x1159b0

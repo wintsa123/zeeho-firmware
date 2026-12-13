@@ -1,3 +1,4 @@
+// 功能：判断是否为 usb_input。
 // rea decompile_all
 // name: is_usb_input
 // address: 0x16d124

@@ -1,3 +1,4 @@
+// 功能：StyledStreamWriter：写入 CommentAfterValueOnSameLine。
 // rea decompile_all
 // name: Json::StyledStreamWriter::writeCommentAfterValueOnSameLine
 // address: 0x10f8d0

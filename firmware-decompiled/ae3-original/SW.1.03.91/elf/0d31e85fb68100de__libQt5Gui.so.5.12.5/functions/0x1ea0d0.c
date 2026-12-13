@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 AlphaBufferSize。
 // rea decompile_all
 // name: QSurfaceFormat::setAlphaBufferSize
 // address: 0x1ea0d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLACread_frame_header_，不传入参数。
 // rea decompile_all
 // name: AudioFLACread_frame_header_
 // address: 0x104130

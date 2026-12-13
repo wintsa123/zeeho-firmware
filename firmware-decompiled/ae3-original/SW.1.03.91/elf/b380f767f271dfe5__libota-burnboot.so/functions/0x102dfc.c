@@ -1,3 +1,4 @@
+// 功能：读取 FlashType。
 // rea decompile_all
 // name: getFlashType
 // address: 0x102dfc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_route_nh_set_via，不传入参数。
 // rea decompile_all
 // name: rtnl_route_nh_set_via
 // address: 0x11a4d0

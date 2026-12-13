@@ -1,3 +1,4 @@
+// 功能：deque：返回元素数量。
 // rea decompile_all
 // name: std::deque<Json::Value*,std::allocator<Json::Value*>>::size
 // address: 0x10faa0

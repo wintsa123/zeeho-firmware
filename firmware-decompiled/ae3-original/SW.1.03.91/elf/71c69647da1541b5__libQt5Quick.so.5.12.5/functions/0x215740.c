@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 CursorDelegate。
 // rea decompile_all
 // name: QQuickTextEdit::setCursorDelegate
 // address: 0x215740

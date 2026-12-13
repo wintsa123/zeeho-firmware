@@ -1,3 +1,4 @@
+// 功能：更新 PCR。
 // rea decompile_all
 // name: updatePCR
 // address: 0x10e1d0

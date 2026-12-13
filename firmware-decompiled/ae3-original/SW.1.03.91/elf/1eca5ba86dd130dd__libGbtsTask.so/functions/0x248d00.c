@@ -1,3 +1,4 @@
+// 功能：写入 last_pair_addr。
 // rea decompile_all
 // name: write_last_pair_addr
 // address: 0x248d00

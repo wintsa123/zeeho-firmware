@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_fill_insert，不传入参数。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::_M_fill_insert
 // address: 0x1b4210

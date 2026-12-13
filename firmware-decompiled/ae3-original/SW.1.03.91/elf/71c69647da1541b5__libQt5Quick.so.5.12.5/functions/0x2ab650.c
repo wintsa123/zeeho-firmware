@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnchors 的 horizontalCenterOffsetChanged 信号。
 // rea decompile_all
 // name: QQuickAnchors::horizontalCenterOffsetChanged
 // address: 0x2ab650

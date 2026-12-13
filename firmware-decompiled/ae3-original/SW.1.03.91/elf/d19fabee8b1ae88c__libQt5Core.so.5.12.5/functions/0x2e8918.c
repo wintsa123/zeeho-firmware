@@ -1,3 +1,4 @@
+// 功能：QObject：设置 Parent。
 // rea decompile_all
 // name: QObject::setParent
 // address: 0x2e8918

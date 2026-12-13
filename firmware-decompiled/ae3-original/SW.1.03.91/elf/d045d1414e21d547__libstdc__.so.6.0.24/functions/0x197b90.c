@@ -1,3 +1,4 @@
+// 功能：streambuf：交换对象内容。
 // rea decompile_all
 // name: std::streambuf::swap
 // address: 0x197b90

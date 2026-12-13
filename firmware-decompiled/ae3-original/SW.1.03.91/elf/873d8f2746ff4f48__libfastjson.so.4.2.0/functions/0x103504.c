@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fjson_object_array_length、fjson_object_array_get_idx 的调用。
 // rea decompile_all
 // name: FUN_00103504
 // address: 0x103504

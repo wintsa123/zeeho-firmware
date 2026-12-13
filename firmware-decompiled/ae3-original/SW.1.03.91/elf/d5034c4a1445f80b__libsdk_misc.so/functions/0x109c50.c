@@ -1,3 +1,4 @@
+// 功能：将调用转交给 acquire。
 // rea decompile_all
 // name: android::SharedBuffer::acquire
 // address: 0x109c50

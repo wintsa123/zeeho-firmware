@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdInfoCheckTag，不传入参数。
 // rea decompile_all
 // name: CsrBtSdInfoCheckTag
 // address: 0x23bd30

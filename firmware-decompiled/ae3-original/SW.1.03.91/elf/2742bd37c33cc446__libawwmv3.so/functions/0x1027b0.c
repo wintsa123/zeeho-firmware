@@ -1,3 +1,4 @@
+// 功能：调用 Vc1DecCtxDecode 并返回其结果。
 // rea decompile_all
 // name: Vc1DecCtxDecode
 // address: 0x1027b0

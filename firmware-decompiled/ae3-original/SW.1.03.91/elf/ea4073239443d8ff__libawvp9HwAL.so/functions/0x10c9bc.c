@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DecreaseRefCount、IncreaseRefCount 的调用。
 // rea decompile_all
 // name: Vp9BufferQueueUpdateRef
 // address: 0x10c9bc

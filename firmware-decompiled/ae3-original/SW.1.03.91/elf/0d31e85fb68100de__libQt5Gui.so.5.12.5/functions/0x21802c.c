@@ -1,3 +1,4 @@
+// 功能：析构 QExposeEvent 对象。
 // rea decompile_all
 // name: QExposeEvent::~QExposeEvent
 // address: 0x21802c

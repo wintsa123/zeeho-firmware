@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tcflush 的调用。
 // rea decompile_all
 // name: flushinp_sp
 // address: 0x127374

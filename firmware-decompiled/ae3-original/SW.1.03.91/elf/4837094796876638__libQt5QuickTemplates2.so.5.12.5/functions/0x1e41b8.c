@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinBox 的 wrapChanged 信号。
 // rea decompile_all
 // name: QQuickSpinBox::wrapChanged
 // address: 0x1e41b8

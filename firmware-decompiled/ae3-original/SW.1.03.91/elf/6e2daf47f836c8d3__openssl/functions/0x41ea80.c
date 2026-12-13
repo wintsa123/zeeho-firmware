@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、X509_REQ_get_subject_name 的调用。
 // rea decompile_all
 // name: FUN_0041ea80
 // address: 0x41ea80

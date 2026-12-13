@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveTo。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::moveTo
 // address: 0x20c050

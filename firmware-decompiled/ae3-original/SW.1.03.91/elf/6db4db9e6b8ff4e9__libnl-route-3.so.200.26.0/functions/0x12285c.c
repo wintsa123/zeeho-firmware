@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_ematch_data 的调用。
 // rea decompile_all
 // name: rtnl_ematch_nbyte_get_pattern
 // address: 0x12285c

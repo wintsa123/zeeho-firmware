@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECContext::getConfig、ECContext::getCarDescription 的调用。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::publishMdns
 // address: 0x27a188

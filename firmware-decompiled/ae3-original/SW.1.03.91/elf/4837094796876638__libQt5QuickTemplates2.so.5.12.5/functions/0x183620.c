@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 VerticalPadding。
 // rea decompile_all
 // name: QQuickPopup::resetVerticalPadding
 // address: 0x183620

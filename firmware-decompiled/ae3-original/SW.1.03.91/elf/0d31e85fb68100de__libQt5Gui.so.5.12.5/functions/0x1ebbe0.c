@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canDelete。
 // rea decompile_all
 // name: QTextCursorPrivate::canDelete
 // address: 0x1ebbe0

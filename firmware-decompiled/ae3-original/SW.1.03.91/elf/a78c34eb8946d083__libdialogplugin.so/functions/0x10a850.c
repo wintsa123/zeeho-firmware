@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QScreen::availableVirtualGeometry。
 // rea decompile_all
 // name: <EXTERNAL>::QScreen::availableVirtualGeometry
 // address: 0x10a850

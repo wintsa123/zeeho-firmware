@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFont::defaultFamily。
 // rea decompile_all
 // name: FUN_00283654
 // address: 0x283654

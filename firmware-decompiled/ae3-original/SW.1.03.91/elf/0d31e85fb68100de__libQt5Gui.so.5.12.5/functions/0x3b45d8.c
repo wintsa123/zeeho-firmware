@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toUtf8_helper、QByteArray::append 的调用。
 // rea decompile_all
 // name: QOpenGLDebugLogger::pushGroup
 // address: 0x3b45d8

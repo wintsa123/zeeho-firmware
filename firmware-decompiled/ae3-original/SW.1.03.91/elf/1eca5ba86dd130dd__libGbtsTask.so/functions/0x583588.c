@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementAddLast、CsrCmnListSearch 的调用。
 // rea decompile_all
 // name: CsrBtGattBredrAcceptReqHandler
 // address: 0x583588

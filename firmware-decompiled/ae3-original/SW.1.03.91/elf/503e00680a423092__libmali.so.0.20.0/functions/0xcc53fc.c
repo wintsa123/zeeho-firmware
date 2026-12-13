@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (char)plVar26[2] 分派处理分支。
 // rea decompile_all
 // name: FUN_00cc53fc
 // address: 0xcc53fc

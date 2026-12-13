@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：读取 WeatherViaHttps。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::getWeatherViaHttps
 // address: 0x19b4cc

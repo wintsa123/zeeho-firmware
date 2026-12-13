@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ISSUING_DIST_POINT_free。
 // rea decompile_all
 // name: ISSUING_DIST_POINT_free
 // address: 0x193560

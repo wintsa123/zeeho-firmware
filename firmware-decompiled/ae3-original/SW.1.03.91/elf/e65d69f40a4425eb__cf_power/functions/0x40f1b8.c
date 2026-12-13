@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: FUN_0040f1b8
 // address: 0x40f1b8

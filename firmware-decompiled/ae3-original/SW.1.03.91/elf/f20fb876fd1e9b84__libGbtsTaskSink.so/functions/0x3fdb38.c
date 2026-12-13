@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmDmWriteLpSettingsAllMsgSend、returnAclConnectionElement 的调用。
 // rea decompile_all
 // name: CsrBtCmDmWriteLpSettingsReqHandler
 // address: 0x3fdb38

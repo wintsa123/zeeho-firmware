@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 KeyboardGrabEnabled。
 // rea decompile_all
 // name: QWindow::setKeyboardGrabEnabled
 // address: 0x2109f8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__ieee80211_start_scan 的调用。
 // rea decompile_all
 // name: ieee880211_start_pending_scan
 // address: 0x108eb8

@@ -1,3 +1,4 @@
+// 功能：析构 QQmlProperty 对象。
 // rea decompile_all
 // name: QQmlProperty::~QQmlProperty
 // address: 0x2c9d74

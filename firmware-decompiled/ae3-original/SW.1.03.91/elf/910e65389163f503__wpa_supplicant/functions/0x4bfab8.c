@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、readlink 的调用。
 // rea decompile_all
 // name: FUN_004bfab8
 // address: 0x4bfab8

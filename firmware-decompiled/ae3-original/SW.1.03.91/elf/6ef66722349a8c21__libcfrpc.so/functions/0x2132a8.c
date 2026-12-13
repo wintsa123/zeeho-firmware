@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(reactor_op **)param_1 的值。
 // rea decompile_all
 // name: asio::detail::op_queue_access::next<asio::detail::reactor_op>
 // address: 0x2132a8

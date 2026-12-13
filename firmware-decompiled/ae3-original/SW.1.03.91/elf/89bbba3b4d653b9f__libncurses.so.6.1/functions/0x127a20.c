@@ -1,3 +1,4 @@
+// 功能：检查是否具有 key_sp。
 // rea decompile_all
 // name: has_key_sp
 // address: 0x127a20

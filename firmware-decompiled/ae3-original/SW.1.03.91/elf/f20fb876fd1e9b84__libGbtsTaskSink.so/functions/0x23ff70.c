@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtUtilMsgGetTLabel，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtUtilMsgGetTLabel
 // address: 0x23ff70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioRenderCompSetPlaybackRate、VideoRenderSetPlayRate 的调用。
 // rea decompile_all
 // name: PlayerSetPlayBackSettings
 // address: 0x119738

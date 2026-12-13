@@ -1,3 +1,4 @@
+// 功能：将调用转交给 daysTo。
 // rea decompile_all
 // name: QDateTime::daysTo
 // address: 0x185ef0

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：检查 UpgradeDirectoryEnvironment。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::checkUpgradeDirectoryEnvironment
 // address: 0x21da30

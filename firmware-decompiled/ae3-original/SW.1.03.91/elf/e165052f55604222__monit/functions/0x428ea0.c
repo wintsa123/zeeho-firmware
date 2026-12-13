@@ -1,3 +1,4 @@
+// 功能：检查 file。
 // rea decompile_all
 // name: check_file
 // address: 0x428ea0

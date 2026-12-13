@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSDeviceIntegration::surfaceType。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSDeviceIntegration::surfaceType
 // address: 0x102780

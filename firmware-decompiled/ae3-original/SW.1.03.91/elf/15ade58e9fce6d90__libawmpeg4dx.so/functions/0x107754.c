@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mp4Divx311InitReg、Mp4SetInternalIntrEnableBits 的调用。
 // rea decompile_all
 // name: Mp4Divx311DecoderDecode
 // address: 0x107754

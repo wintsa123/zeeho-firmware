@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topInset。
 // rea decompile_all
 // name: QQuickTextArea::topInset
 // address: 0x184210

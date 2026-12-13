@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OSAL_Dequeue。
 // rea decompile_all
 // name: <EXTERNAL>::OSAL_Dequeue
 // address: 0x102350

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_ALGOR_free。
 // rea decompile_all
 // name: X509_ALGOR_free
 // address: 0x190c20

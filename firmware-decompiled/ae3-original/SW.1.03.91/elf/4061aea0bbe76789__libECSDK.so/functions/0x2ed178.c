@@ -1,3 +1,4 @@
+// 功能：Reader：读取 值。
 // rea decompile_all
 // name: Json::Reader::readValue
 // address: 0x2ed178

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainter::pen、QPen::QPen 的调用。
 // rea decompile_all
 // name: FUN_0033de48
 // address: 0x33de48

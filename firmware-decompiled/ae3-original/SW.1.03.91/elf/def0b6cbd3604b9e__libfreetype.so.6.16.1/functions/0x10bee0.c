@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_error。
 // rea decompile_all
 // name: <EXTERNAL>::png_error
 // address: 0x10bee0

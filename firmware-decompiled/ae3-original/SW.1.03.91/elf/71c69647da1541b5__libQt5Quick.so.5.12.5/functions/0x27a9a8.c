@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalRectangleNode：设置 PenWidth。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::setPenWidth
 // address: 0x27a9a8

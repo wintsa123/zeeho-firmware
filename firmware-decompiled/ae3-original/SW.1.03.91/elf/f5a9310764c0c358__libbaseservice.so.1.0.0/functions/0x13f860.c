@@ -1,3 +1,4 @@
+// 功能：析构 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::IRpcListenHandler>::~shared_ptr
 // address: 0x13f860

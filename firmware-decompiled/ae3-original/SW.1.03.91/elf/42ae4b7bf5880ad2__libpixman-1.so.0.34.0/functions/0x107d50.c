@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00108310 并返回其结果。
 // rea decompile_all
 // name: _init
 // address: 0x107d50

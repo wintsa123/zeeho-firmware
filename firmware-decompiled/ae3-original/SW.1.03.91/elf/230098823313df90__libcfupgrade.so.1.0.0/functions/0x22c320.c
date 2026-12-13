@@ -1,3 +1,4 @@
+// 功能：_Tuple_impl：访问内部首部成员。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,mmi::upgrade::UDSDeviceUpgrade*,std::default_delete<mmi::upgrade::UDSDeviceUpgrade>>::_M_head
 // address: 0x22c320

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00417878。
 // rea decompile_all
 // name: MsgSetRcvFrom
 // address: 0x41a28c

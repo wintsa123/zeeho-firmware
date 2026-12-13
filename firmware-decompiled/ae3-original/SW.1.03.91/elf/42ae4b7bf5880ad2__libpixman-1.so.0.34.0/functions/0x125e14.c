@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、memcpy 的调用。
 // rea decompile_all
 // name: pixman_filter_create_separable_convolution
 // address: 0x125e14

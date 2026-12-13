@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：写入 Storage。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::writeStorage
 // address: 0x1c9b08

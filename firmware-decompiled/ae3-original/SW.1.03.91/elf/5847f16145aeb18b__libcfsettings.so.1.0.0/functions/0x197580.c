@@ -1,3 +1,4 @@
+// 功能：构造 SettingsManagerClient 对象。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::SettingsManagerClient
 // address: 0x197580

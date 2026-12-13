@@ -1,3 +1,4 @@
+// 功能：将调用转交给 use_default_colors_sp。
 // rea decompile_all
 // name: use_default_colors
 // address: 0x123d2c

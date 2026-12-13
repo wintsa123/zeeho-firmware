@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertRow。
 // rea decompile_all
 // name: QStandardItem::insertRow
 // address: 0x1e1880

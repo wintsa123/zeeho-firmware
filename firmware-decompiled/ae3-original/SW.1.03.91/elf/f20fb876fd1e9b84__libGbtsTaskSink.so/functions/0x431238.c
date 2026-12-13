@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmBondingCancelReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmBondingCancelReqSer
 // address: 0x431238

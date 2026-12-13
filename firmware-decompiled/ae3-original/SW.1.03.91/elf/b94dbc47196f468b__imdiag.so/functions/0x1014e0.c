@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 MsgSetFlowControlType。
 // rea decompile_all
 // name: <EXTERNAL>::MsgSetFlowControlType
 // address: 0x1014e0

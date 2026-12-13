@@ -1,3 +1,4 @@
+// 功能：读取 QOpenGLPaintDevice 的尺寸。
 // rea decompile_all
 // name: QOpenGLPaintDevice::size
 // address: 0x3a08c4

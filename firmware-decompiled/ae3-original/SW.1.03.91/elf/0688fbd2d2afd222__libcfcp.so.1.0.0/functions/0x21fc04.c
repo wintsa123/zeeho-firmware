@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>::destroy<std::weak_ptr<mmi::cp::ICPPropertyListener>>
 // address: 0x21fc04

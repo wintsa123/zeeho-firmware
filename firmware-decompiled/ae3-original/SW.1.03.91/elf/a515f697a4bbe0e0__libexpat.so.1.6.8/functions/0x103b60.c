@@ -1,3 +1,4 @@
+// 功能：将调用转交给 XML_ParseBuffer，不传入参数。
 // rea decompile_all
 // name: XML_ParseBuffer
 // address: 0x103b60

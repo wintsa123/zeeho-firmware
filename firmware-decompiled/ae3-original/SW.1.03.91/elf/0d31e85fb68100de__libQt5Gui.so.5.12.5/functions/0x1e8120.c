@@ -1,3 +1,4 @@
+// 功能：将调用转交给 intersects。
 // rea decompile_all
 // name: QRegion::intersects
 // address: 0x1e8120

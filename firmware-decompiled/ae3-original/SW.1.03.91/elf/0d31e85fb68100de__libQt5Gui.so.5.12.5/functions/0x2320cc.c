@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：打开 GLModuleHandle。
 // rea decompile_all
 // name: QOpenGLContext::openGLModuleHandle
 // address: 0x2320cc

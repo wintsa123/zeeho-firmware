@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unique_ptr、_State_baseV2 的调用。
 // rea decompile_all
 // name: FUN_00281ee0
 // address: 0x281ee0

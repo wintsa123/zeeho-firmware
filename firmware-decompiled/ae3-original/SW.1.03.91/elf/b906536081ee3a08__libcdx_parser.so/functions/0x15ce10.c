@@ -1,3 +1,4 @@
+// 功能：查找 PSISectionByPID。
 // rea decompile_all
 // name: findPSISectionByPID
 // address: 0x15ce10

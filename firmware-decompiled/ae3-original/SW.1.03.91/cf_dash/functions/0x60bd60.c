@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、QString::fromAscii_helper 的调用。
 // rea decompile_all
 // name: FUN_0060bd60
 // address: 0x60bd60

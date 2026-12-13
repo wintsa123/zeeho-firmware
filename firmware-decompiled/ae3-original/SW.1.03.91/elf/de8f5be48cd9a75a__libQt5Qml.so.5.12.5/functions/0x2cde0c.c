@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ensureResolved 的调用。
 // rea decompile_all
 // name: QQmlPropertyCache::signal
 // address: 0x2cde0c

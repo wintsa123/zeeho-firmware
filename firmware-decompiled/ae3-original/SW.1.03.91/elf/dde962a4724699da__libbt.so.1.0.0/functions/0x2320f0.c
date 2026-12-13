@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_is_engaged。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>::_M_is_engaged
 // address: 0x2320f0

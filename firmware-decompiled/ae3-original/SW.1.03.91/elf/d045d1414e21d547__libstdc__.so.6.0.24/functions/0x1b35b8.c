@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::string::c_str。
 // rea decompile_all
 // name: std::ios_base::failure::what
 // address: 0x1b35b8

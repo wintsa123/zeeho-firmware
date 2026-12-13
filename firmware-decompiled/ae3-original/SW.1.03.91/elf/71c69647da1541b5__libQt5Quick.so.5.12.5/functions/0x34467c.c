@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QScreen::setOrientationUpdateMask、QScreen::orientationUpdateMask 的调用。
 // rea decompile_all
 // name: FUN_0034467c
 // address: 0x34467c

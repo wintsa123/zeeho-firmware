@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCav_free、AudioATRCff_fft_end 的调用。
 // rea decompile_all
 // name: AudioATRCAVCodecContextFree
 // address: 0x104ad0

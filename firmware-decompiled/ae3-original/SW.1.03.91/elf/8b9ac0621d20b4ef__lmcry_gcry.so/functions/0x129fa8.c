@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_self、clock_gettime 的调用。
 // rea decompile_all
 // name: FUN_00129fa8
 // address: 0x129fa8

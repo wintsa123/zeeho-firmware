@@ -1,3 +1,4 @@
+// 功能：写入 history。
 // rea decompile_all
 // name: write_history
 // address: 0x106154

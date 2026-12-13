@@ -1,3 +1,4 @@
+// 功能：QOpenGLContextGroupPrivate：移除 Context。
 // rea decompile_all
 // name: QOpenGLContextGroupPrivate::removeContext
 // address: 0x2337d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 plVar3 偏移 0x18 处的操作。
 // rea decompile_all
 // name: CsrBtSdUtilDLCleanPairedList
 // address: 0x3e5764

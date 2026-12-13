@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetCruiseControlSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetCruiseControlSetting
 // address: 0x183350

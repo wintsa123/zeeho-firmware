@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newObject、QJsonObject::size 的调用。
 // rea decompile_all
 // name: FUN_00231714
 // address: 0x231714

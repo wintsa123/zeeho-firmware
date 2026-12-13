@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bad_weak_ptr::bad_weak_ptr 的调用。
 // rea decompile_all
 // name: std::__throw_bad_weak_ptr
 // address: 0x2047c4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_register_report_single_signal_battery_roam_value。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_register_report_single_signal_battery_roam_value
 // address: 0x119a70

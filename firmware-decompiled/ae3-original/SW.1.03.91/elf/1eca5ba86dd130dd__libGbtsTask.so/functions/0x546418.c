@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00719660 的值。
 // rea decompile_all
 // name: default_setting_get_bt_en_node
 // address: 0x546418

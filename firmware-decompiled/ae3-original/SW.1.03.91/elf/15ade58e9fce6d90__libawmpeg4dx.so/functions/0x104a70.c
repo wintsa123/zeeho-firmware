@@ -1,3 +1,4 @@
+// 功能：调用 blockInter_311 并返回其结果。
 // rea decompile_all
 // name: blockInter_311
 // address: 0x104a70

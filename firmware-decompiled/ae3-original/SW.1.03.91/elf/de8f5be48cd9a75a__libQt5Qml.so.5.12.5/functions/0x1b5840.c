@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qFreeAligned。
 // rea decompile_all
 // name: <EXTERNAL>::qFreeAligned
 // address: 0x1b5840

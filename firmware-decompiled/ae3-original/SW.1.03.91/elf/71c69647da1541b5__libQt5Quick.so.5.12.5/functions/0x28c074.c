@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 Dirty。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setDirty
 // address: 0x28c074

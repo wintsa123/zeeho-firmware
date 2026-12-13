@@ -1,3 +1,4 @@
+// 功能：调用 replaceAt 并返回其结果。
 // rea decompile_all
 // name: android::VectorImpl::replaceAt
 // address: 0x109f60

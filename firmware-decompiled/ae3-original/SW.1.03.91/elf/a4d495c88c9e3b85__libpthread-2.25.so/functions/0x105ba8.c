@@ -1,3 +1,4 @@
+// 功能：调用 DataMemoryBarrier 执行内存屏障。
 // rea decompile_all
 // name: stack_list_add
 // address: 0x105ba8

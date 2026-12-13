@@ -1,3 +1,4 @@
+// 功能：QQmlApplication：设置 Domain。
 // rea decompile_all
 // name: QQmlApplication::setDomain
 // address: 0x30fee4

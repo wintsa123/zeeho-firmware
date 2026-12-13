@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::size、std::wstring::data 的调用。
 // rea decompile_all
 // name: std::wstringbuf::_M_stringbuf_init
 // address: 0x1eb49c

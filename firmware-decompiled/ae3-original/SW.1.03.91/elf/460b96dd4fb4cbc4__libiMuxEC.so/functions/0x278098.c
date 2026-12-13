@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_set、X509_get_issuer_name 的调用。
 // rea decompile_all
 // name: PKCS7_SIGNER_INFO_set
 // address: 0x278098

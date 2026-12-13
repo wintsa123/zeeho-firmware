@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tryStart。
 // rea decompile_all
 // name: QThreadPoolPrivate::tryStart
 // address: 0x18cb50

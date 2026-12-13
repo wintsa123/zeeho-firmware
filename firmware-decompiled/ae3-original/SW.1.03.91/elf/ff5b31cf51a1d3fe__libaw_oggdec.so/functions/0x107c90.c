@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGaw_v_staticbook_destroy、AudioOGGaw_v_book_clear 的调用。
 // rea decompile_all
 // name: AudioOGGaw_v_info_clear
 // address: 0x107c90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见检测 64 位加法进位、计算前导零位数的操作。
 // rea decompile_all
 // name: FUN_ffffff800827f1f8
 // address: 0xffffff800827f1f8

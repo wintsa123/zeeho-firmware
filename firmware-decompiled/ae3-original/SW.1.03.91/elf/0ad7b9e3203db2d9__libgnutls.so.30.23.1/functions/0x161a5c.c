@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_pcert_export_x509、gnutls_x509_crt_deinit 的调用。
 // rea decompile_all
 // name: gnutls_certificate_get_x509_crt
 // address: 0x161a5c

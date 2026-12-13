@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003b1050、FUN_003b2160。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::keepBindingFromGettingDeleted
 // address: 0x3b5a3c

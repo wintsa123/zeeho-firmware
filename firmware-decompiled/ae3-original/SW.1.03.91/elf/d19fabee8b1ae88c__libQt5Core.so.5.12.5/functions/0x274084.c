@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：添加 QueryItem。
 // rea decompile_all
 // name: QUrlQuery::addQueryItem
 // address: 0x274084

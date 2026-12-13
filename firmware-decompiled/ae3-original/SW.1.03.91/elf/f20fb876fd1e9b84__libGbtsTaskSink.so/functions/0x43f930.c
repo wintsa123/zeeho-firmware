@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmControlInd 消息。
 // rea decompile_all
 // name: CsrBtCmControlIndSer
 // address: 0x43f930

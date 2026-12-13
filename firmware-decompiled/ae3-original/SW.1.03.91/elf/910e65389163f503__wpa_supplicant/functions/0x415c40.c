@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)(param_1 - 1U) < 0x1f 的值。
 // rea decompile_all
 // name: FUN_00415c40
 // address: 0x415c40

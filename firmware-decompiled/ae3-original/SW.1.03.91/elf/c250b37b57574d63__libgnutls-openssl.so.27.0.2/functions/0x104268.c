@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x5b。
 // rea decompile_all
 // name: c_isalnum
 // address: 0x104268

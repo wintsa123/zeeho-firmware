@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：读取 Next。
 // rea decompile_all
 // name: QXmlStreamReader::readNext
 // address: 0x1875c0

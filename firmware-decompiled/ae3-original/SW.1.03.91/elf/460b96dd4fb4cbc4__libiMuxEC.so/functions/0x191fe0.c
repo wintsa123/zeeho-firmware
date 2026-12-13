@@ -1,3 +1,4 @@
+// 功能：imuxUsbDevice：关闭 Connection。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::closeConnection
 // address: 0x191fe0

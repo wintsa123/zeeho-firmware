@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fstatfs64、fstatvfs64 的调用。
 // rea decompile_all
 // name: fpathconf
 // address: 0x19f558

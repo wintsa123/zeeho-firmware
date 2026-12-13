@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 ip6tc_init。
 // rea decompile_all
 // name: FUN_00101b4c
 // address: 0x101b4c

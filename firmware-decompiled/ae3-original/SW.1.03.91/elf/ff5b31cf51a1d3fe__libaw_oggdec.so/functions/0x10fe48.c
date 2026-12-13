@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar1 & 1。
 // rea decompile_all
 // name: AudioOGG_page_continued
 // address: 0x10fe48

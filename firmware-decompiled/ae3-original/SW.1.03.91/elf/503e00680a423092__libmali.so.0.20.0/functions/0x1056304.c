@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fflush、putc 的调用。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<char,std::char_traits<char>>::overflow
 // address: 0x1056304

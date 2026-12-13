@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0xc0) 的值。
 // rea decompile_all
 // name: QOpenGLContext::surface
 // address: 0x231e48

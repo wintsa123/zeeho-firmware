@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 current_item。
 // rea decompile_all
 // name: <EXTERNAL>::current_item
 // address: 0x403a80

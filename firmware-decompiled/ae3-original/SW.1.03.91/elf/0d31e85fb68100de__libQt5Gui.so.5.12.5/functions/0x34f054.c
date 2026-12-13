@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：设置 Resolution。
 // rea decompile_all
 // name: QPdfEngine::setResolution
 // address: 0x34f054

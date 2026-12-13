@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mpeg2SbmUpdateReadPointer、Mpeg2RequestBitstreamData 的调用。
 // rea decompile_all
 // name: Mpeg2NewUpdateSbmBuffer
 // address: 0x109a44

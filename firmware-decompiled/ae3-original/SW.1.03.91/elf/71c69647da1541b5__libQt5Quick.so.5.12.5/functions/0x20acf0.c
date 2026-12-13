@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 SelectedTextColor。
 // rea decompile_all
 // name: QQuickTextInput::setSelectedTextColor
 // address: 0x20acf0

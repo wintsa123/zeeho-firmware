@@ -1,3 +1,4 @@
+// 功能：将调用转交给 NCONF_free。
 // rea decompile_all
 // name: NCONF_free
 // address: 0x1984c0

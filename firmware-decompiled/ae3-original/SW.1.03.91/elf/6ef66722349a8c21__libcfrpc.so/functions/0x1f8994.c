@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::AsioRpcServer,std::allocator<mmi::utils::AsioRpcServer>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::utils::AsioRpcServer>
 // address: 0x1f8994

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_preinv_mu_div_qr，不传入参数。
 // rea decompile_all
 // name: __gmpn_preinv_mu_div_qr
 // address: 0x10bb00

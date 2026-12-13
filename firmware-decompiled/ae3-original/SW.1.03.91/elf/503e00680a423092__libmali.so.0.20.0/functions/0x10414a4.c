@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __num_base::_S_format_float、locale::facet::_S_get_c_locale 的调用。
 // rea decompile_all
 // name: std::num_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_insert_float<double>
 // address: 0x10414a4

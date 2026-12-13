@@ -1,3 +1,4 @@
+// 功能：调用 Mp4GetRmPicHdr 并返回其结果。
 // rea decompile_all
 // name: Mp4GetRmPicHdr
 // address: 0x103640

@@ -1,3 +1,4 @@
+// 功能：调用 GetOneAllocInputBuffer 并返回其结果。
 // rea decompile_all
 // name: GetOneAllocInputBuffer
 // address: 0x101a30

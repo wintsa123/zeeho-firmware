@@ -1,3 +1,4 @@
+// 功能：QEasingCurve：设置 CustomType。
 // rea decompile_all
 // name: QEasingCurve::setCustomType
 // address: 0x1db938

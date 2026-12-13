@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemPrivate::transformChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00375eec
 // address: 0x375eec

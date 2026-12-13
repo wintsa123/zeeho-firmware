@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::translate、QMatrix4x4::QMatrix4x4 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::itemToParentTransform
 // address: 0x2b0b64

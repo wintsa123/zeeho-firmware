@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QDateTime::timeZone。
 // rea decompile_all
 // name: FUN_001d4f68
 // address: 0x1d4f68

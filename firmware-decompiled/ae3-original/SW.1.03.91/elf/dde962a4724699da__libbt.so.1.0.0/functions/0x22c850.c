@@ -1,3 +1,4 @@
+// 功能：BluetoothDevice：执行赋值操作。
 // rea decompile_all
 // name: mmi::bt::BluetoothDevice::operator=
 // address: 0x22c850

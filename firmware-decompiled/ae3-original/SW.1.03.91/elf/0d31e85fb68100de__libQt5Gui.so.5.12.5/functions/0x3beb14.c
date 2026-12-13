@@ -1,3 +1,4 @@
+// 功能：QOpenGLPixelTransferOptions：设置 Alignment。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::setAlignment
 // address: 0x3beb14

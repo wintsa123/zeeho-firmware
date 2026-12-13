@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciReadClockCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciReadClockCompleteHandler
 // address: 0x237400

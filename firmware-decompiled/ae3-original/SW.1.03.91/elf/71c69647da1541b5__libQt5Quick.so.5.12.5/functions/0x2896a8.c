@@ -1,3 +1,4 @@
+// 功能：QSGDefaultRenderContext：创建 Renderer。
 // rea decompile_all
 // name: QSGDefaultRenderContext::createRenderer
 // address: 0x2896a8

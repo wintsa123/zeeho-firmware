@@ -1,3 +1,4 @@
+// 功能：QResource：注册 Resource。
 // rea decompile_all
 // name: QResource::registerResource
 // address: 0x268b7c

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&DAT_0042fc34)[param_1] 的值。
 // rea decompile_all
 // name: qt_script_for_writing_system
 // address: 0x27e94c

@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：检查是否具有 PendingEvents。
 // rea decompile_all
 // name: QCoreApplication::hasPendingEvents
 // address: 0x2c8b20

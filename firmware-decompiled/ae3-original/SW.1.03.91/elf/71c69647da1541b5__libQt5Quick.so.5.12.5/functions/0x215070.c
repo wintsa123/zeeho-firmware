@@ -1,3 +1,4 @@
+// 功能：QSGNode：移除 ChildNode。
 // rea decompile_all
 // name: QSGNode::removeChildNode
 // address: 0x215070

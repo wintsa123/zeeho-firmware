@@ -38,7 +38,7 @@
       "name": "_init",
       "status": "written",
       "relative_path": "functions/0x4022b0.c",
-      "sha256": "5df1e70c020bda6c7fcf5801f689065ba455939203485ab435cc9a98e870598b",
+      "sha256": "80a06191db5c9e8398079045b86ee6e512bc3022fba4a79b84351be0a20d16d4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -69,7 +69,7 @@
       "name": "FUN_004022d0",
       "status": "written",
       "relative_path": "functions/0x4022d0.c",
-      "sha256": "00c4c7ac1ea275ddfc229caa6a98bd6efc481a8df65ba0b04aa546df4265f9c7",
+      "sha256": "0ecdeb523806b05b7dae093af69bca87062d25b60eed7a1540b807dc98e2fbda",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -101,7 +101,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x4022f0.c",
-      "sha256": "51c28f9d2d8f7999ba528d6eeeccae114911be821a1d136054bf2b6d5d547fee",
+      "sha256": "99b72e0cbcdb8e9847636b85f3fe896dc0b98a492ba08919eef5614a94e39a1c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -133,7 +133,7 @@
       "name": "<EXTERNAL>::memmove",
       "status": "written",
       "relative_path": "functions/0x402300.c",
-      "sha256": "1041c1f69402b3d98efa9f4d0f4a2e9c5f06a6f27d62270ba0fc536f588cdfc5",
+      "sha256": "f656efc7040e2ce3e704c79b9b11bb1c46cf10bc53a63126158bb69e45630c25",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -165,7 +165,7 @@
       "name": "<EXTERNAL>::snd_send_fd",
       "status": "written",
       "relative_path": "functions/0x402310.c",
-      "sha256": "4e2db68b729dbbb8f5efd4b970f943e1a6e8c901e074ecd742c88da62c957136",
+      "sha256": "601fdc3325906a99153da54a3aa9ca1bbf5cf057de0ee754847e4bb58ed58ccb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -197,7 +197,7 @@
       "name": "<EXTERNAL>::snd_pcm_forward",
       "status": "written",
       "relative_path": "functions/0x402320.c",
-      "sha256": "fd09224bc17c3824f5118b7f4523842fafb22a4c40eea8cad0eedbf14cfc57a7",
+      "sha256": "38c7350ba3cc68d84e959d55439752113b66d43f5af4248fa32ac615d32aadf4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -229,7 +229,7 @@
       "name": "<EXTERNAL>::snd_config_iterator_next",
       "status": "written",
       "relative_path": "functions/0x402330.c",
-      "sha256": "f369516a3638352d6563a5ce6f8fe51e603cb9b1c196cc48c46af892f4a60cec",
+      "sha256": "174a00af8deaab2a09bfc30a848b3b82d868b5dcf5f0705760ecfcda6b08cedf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -261,7 +261,7 @@
       "name": "<EXTERNAL>::strlen",
       "status": "written",
       "relative_path": "functions/0x402340.c",
-      "sha256": "97c7f8228605ea545c4c597f68184c2ec93a4c9eec5defc65a3474121e9772bb",
+      "sha256": "7b7d2572e4a1d49a4f571a8dea7bc4efbba580667f7a2c84788faf4dfb3c7350",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -293,7 +293,7 @@
       "name": "<EXTERNAL>::snd_config_iterator_entry",
       "status": "written",
       "relative_path": "functions/0x402350.c",
-      "sha256": "ce5b04fb67847c37fccd04768740d0cea9fbe96a68d448e19a2f52b8a0aa3494",
+      "sha256": "ada8acad358f22299268d84db1c2db03b962bd8ee206fb81e0a2aef3e056d8d9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -325,7 +325,7 @@
       "name": "<EXTERNAL>::fputs",
       "status": "written",
       "relative_path": "functions/0x402360.c",
-      "sha256": "3e845f303adc51eaaefdf775f80613c4c00d5ee307685ae49265d5c07d36dee1",
+      "sha256": "dcd6f416c5c7482f658dfd013fe4846b0f321295d0c1644d36a07b5edd0887d4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -357,7 +357,7 @@
       "name": "<EXTERNAL>::snd_config_get_type",
       "status": "written",
       "relative_path": "functions/0x402370.c",
-      "sha256": "e43de5156f237a798b2e4b3e89af9a362381c0dcf64d5feb4cd74f061b7bfff4",
+      "sha256": "1016a439c484a3d05b42069da2be28df072077fada0c0a6e4b31e64424992d82",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -389,7 +389,7 @@
       "name": "<EXTERNAL>::exit",
       "status": "written",
       "relative_path": "functions/0x402380.c",
-      "sha256": "b804821a8ff1c9a7a7a5a616bd11c21e8dca16547db085fa03080df64a61b71d",
+      "sha256": "9ff93e7eba05ec10dd36317066e5c260ab3d428f512abc2fb3205faebd40699b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -421,7 +421,7 @@
       "name": "<EXTERNAL>::listen",
       "status": "written",
       "relative_path": "functions/0x402390.c",
-      "sha256": "bb88042acba3acae34aefd89ab1bd73422846eef4f15b5a1a637af1996a35be9",
+      "sha256": "180e59330be4c05a1da87534d8db3f04ce7d9494673131549b2c120a589ebceb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -453,7 +453,7 @@
       "name": "<EXTERNAL>::snd_ctl_get_power_state",
       "status": "written",
       "relative_path": "functions/0x4023a0.c",
-      "sha256": "0a43a0b562818a06cb70cd96c240a436fe2b6f9e5d1be783d356ebbe2d740dc7",
+      "sha256": "4fe107fc3c0d4eb0864e36ac914be31b31c882725073fa16db07566325a08f5a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -485,7 +485,7 @@
       "name": "<EXTERNAL>::shmdt",
       "status": "written",
       "relative_path": "functions/0x4023b0.c",
-      "sha256": "61ee25eb5a8b33a1c3c21f59682d78856ece1abca989f1f7b8b402cc459b929d",
+      "sha256": "ace765797c057848a554c2556d046dca653881b2c416c3c0d73bed3a163610b1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -517,7 +517,7 @@
       "name": "<EXTERNAL>::snd_pcm_drop",
       "status": "written",
       "relative_path": "functions/0x4023c0.c",
-      "sha256": "93aa31f25943f3d17dba7029c49153f216895d84970d4b8008868ca1b4f4c89e",
+      "sha256": "87a7f5e51b03b5937c93ebb9e751a47a319dea1423f2b85883b8edae1163078f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -549,7 +549,7 @@
       "name": "<EXTERNAL>::bind",
       "status": "written",
       "relative_path": "functions/0x4023d0.c",
-      "sha256": "5e599de0c9cb6e0d11efa62692b6a0d1a651183306e91a3a39037ea75c3bb6ad",
+      "sha256": "26f1e8e8108a31b1716b962d010dbf4ce8c19bbb7dd89c30ef684c3c4e087b74",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -581,7 +581,7 @@
       "name": "<EXTERNAL>::snd_async_del_handler",
       "status": "written",
       "relative_path": "functions/0x4023e0.c",
-      "sha256": "f0031c919e2fcf10917dee3cc901d08122105753981d10b1939dc7e9eebe5adf",
+      "sha256": "b93a319f54db8ba6d4b2c9dc1a22b54e3d23d9aeefaf0cdcb666ab6a7bd78476",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -613,7 +613,7 @@
       "name": "<EXTERNAL>::kill",
       "status": "written",
       "relative_path": "functions/0x4023f0.c",
-      "sha256": "08dd9410550e6d87c0a84f0de26292b77c545a81b8db251839ba8c2f8f66d611",
+      "sha256": "a1fa0a62738c5c3a9e9d515fb1d6c9f82b7a9542f8de23280f632346bacab82d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -645,7 +645,7 @@
       "name": "<EXTERNAL>::snd_config_iterator_first",
       "status": "written",
       "relative_path": "functions/0x402400.c",
-      "sha256": "e9025b5699637c883c39e9ab40fc773672dfb8a75e152f7ad0667db2039a46e7",
+      "sha256": "0c78ea01dd972decd919e4543e165e0b18fcca9320f510c339c448ac79efcc47",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -677,7 +677,7 @@
       "name": "<EXTERNAL>::snd_ctl_subscribe_events",
       "status": "written",
       "relative_path": "functions/0x402410.c",
-      "sha256": "9c017e31128845fe558296f90748fe0e96ed137414c1eaa6d173f961ad0f8940",
+      "sha256": "82c6021fe21169a0731c21ee48d7590eec22893690310ba2c9a2599fc695f95c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -709,7 +709,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_list",
       "status": "written",
       "relative_path": "functions/0x402420.c",
-      "sha256": "5c5d284e5b4a3153b055dded804a08130c488291088a16a0c24a9407a5e5e03b",
+      "sha256": "6a07a0f7db69350b970f48a91a3a30c770c452d36e28e87cdbc5c97e7e821486",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -741,7 +741,7 @@
       "name": "<EXTERNAL>::snd_pcm_unlink",
       "status": "written",
       "relative_path": "functions/0x402430.c",
-      "sha256": "16e1071404f5286174f0843e4dab842f72772a712c4642d072cdad98e28f7ec3",
+      "sha256": "73d499ea234c0ce81b1046907f56d213260812c849ae646c021377945b18d30f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -773,7 +773,7 @@
       "name": "<EXTERNAL>::snd_ctl_rawmidi_info",
       "status": "written",
       "relative_path": "functions/0x402440.c",
-      "sha256": "11145e2fed570babee6b68d88d94c07939f4e5a342bff88f2083c614fa8da85f",
+      "sha256": "e87e40a85ef30e497a7c16a95390af49f2da45acf7617069ccfc408cfb47cfc5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -805,7 +805,7 @@
       "name": "<EXTERNAL>::snd_ctl_pcm_info",
       "status": "written",
       "relative_path": "functions/0x402450.c",
-      "sha256": "becd57d56ac6d608d410ad69c276223060541b348d231cdd5a05f914e5ea0028",
+      "sha256": "58fa681bded07c557fc00aa0652999af56a3212bbcf886e31fd63cfd1bab85b6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -837,7 +837,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_unlock",
       "status": "written",
       "relative_path": "functions/0x402460.c",
-      "sha256": "3163e802a67abd00f45bcb12547b8113a5dda19ec56eb283a462e6e6b4e8a41e",
+      "sha256": "847997f531dfd3d317697f738babcd68a247e8bb278de61d786b7e9bbd2bd7ad",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -869,7 +869,7 @@
       "name": "<EXTERNAL>::snd_pcm_close",
       "status": "written",
       "relative_path": "functions/0x402470.c",
-      "sha256": "f1ef3023f39e903834380d62024bf74a11de51ad5292151ea230363711ce6fb6",
+      "sha256": "1ddd685398609d6ca985fea5b9c2f83fd1811cf79747f706d05bf1f5b5e90211",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -901,7 +901,7 @@
       "name": "<EXTERNAL>::poll",
       "status": "written",
       "relative_path": "functions/0x402480.c",
-      "sha256": "554c77e5f642dab31bfbef0ea65745f1fd5fde29b403108788bbd1cb9df159f0",
+      "sha256": "50e07596232ee768fc3aa1c757d176efac07a523a9e1fc4c40002b73dbd7da1f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -933,7 +933,7 @@
       "name": "<EXTERNAL>::__libc_start_main",
       "status": "written",
       "relative_path": "functions/0x402490.c",
-      "sha256": "b7f35a3131d3117912a8e6e2e9963b7f6cd04e54c109bc2c3c4dbbeb48d1806b",
+      "sha256": "667bc7dee78c063a9edcd26fd410c671229dba055d2c40ab1274c210eb32d6dc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -965,7 +965,7 @@
       "name": "<EXTERNAL>::snd_ctl_hwdep_next_device",
       "status": "written",
       "relative_path": "functions/0x4024a0.c",
-      "sha256": "f0e16130a00e585973b26a5bba5bf849fa70dcdc7bec102a401ba358c64ec868",
+      "sha256": "9740eba3824af53c1c699a5c943f8ad7a1667e5c5486b6d7b41ba43a53b2d86e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -997,7 +997,7 @@
       "name": "<EXTERNAL>::shmat",
       "status": "written",
       "relative_path": "functions/0x4024b0.c",
-      "sha256": "3b58df2d833a6a8a07542a78152994131186c4bf42488245afb047391e751b01",
+      "sha256": "39b1d3db9ab62d5188171a41de89ccef34f8935aea7e3a86fa56d76ab77d9f13",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1029,7 +1029,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_info",
       "status": "written",
       "relative_path": "functions/0x4024c0.c",
-      "sha256": "bba80f1f0939525af5bd6a1f0c640a2df6bf53cf919f56f6a4438e6b316447fc",
+      "sha256": "4abd14435c629231face122127414988ccffcc737d98a592b2b803a0d7573f1d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1061,7 +1061,7 @@
       "name": "<EXTERNAL>::accept",
       "status": "written",
       "relative_path": "functions/0x4024d0.c",
-      "sha256": "f90d607b36340943ab3b8b21c2ea0b730a673502df124383f286b3056b7f16bb",
+      "sha256": "2ef777ad4a261d6d1dda18e6bfd0372382706e6e38177fc3c7dac3410f4108bb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1093,7 +1093,7 @@
       "name": "<EXTERNAL>::_snd_pcm_poll_descriptor",
       "status": "written",
       "relative_path": "functions/0x4024e0.c",
-      "sha256": "314e9c02be1c722113080f0602a28cef210571ad00a281f278e8591a93d5fba8",
+      "sha256": "e2eb18ea787a4b0cf21266aaa776d33d41b22cea8bd09d24b1132530d15003db",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1125,7 +1125,7 @@
       "name": "<EXTERNAL>::snd_pcm_hw_refine",
       "status": "written",
       "relative_path": "functions/0x4024f0.c",
-      "sha256": "a22a814a4a151c6423328ff8bf835ac69f76d44d6a3ea07a3ca6d6444f24f747",
+      "sha256": "2693e88828a7814b30001aa04e0acb560ce3b44064e2c9d64ce80ced390a42a8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1157,7 +1157,7 @@
       "name": "<EXTERNAL>::calloc",
       "status": "written",
       "relative_path": "functions/0x402500.c",
-      "sha256": "04089685c3ca011969d1b506925408190dcdab92d65d9291486927508393e926",
+      "sha256": "70ab5ddf6a86cb317ec386ed74deb0b558f6b37760f952edfe4c6415e916e076",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1189,7 +1189,7 @@
       "name": "<EXTERNAL>::snd_pcm_state",
       "status": "written",
       "relative_path": "functions/0x402510.c",
-      "sha256": "9754e1bae1199fe425e1d6d41b71802cf5e89e7d6fa5306618406c1fa71271f2",
+      "sha256": "e294ad6b894ab27341f8c5e38a3119a9f5720d13886bb8a7883fee7bf75e29bc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1221,7 +1221,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_lock",
       "status": "written",
       "relative_path": "functions/0x402520.c",
-      "sha256": "fbcd13b6a9b78d93da2faa65055828f48b6951155fcc6d73185a916142556454",
+      "sha256": "755646da3b8c94625d213617bd79177f6ea30d62bdec5fdfd9a78b3a7acb34f3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1253,7 +1253,7 @@
       "name": "<EXTERNAL>::snd_pcm_hw_params",
       "status": "written",
       "relative_path": "functions/0x402530.c",
-      "sha256": "4478027cae9ef80dce6c5ff249f5ad68a1b0606d767a9e34a1b7d1ab3114159a",
+      "sha256": "7dadcdab195287f07f240db67cf288947ab8461bdd523cc0b71ba3ed78fc5c11",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1285,7 +1285,7 @@
       "name": "<EXTERNAL>::strerror",
       "status": "written",
       "relative_path": "functions/0x402540.c",
-      "sha256": "f671ae538f4786f063fa224be12ddff7b754acb0ac8ef956b4f36238d53d2fd0",
+      "sha256": "180f436dcbd63617267d07643132a700a28799b864cfe4b94c24198fa462d214",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1317,7 +1317,7 @@
       "name": "<EXTERNAL>::close",
       "status": "written",
       "relative_path": "functions/0x402550.c",
-      "sha256": "8b504ce897c0fed5311802a0846ce1b29ff5066c1134c9d09a5f53afdf08b61a",
+      "sha256": "07a2ebc55a86a7d8e1a8080e8d8a7a10d9b6c7f190fa9604fea73766e34287a2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1349,7 +1349,7 @@
       "name": "<EXTERNAL>::snd_config_get_integer",
       "status": "written",
       "relative_path": "functions/0x402560.c",
-      "sha256": "90753fd761109e1520857bae4474a9b2b0d52f0597e2bb41479f70ed534df7b3",
+      "sha256": "85b577861bbcb123e51211b937423ab18701e9ee50925aa09536253c33f20f55",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1381,7 +1381,7 @@
       "name": "<EXTERNAL>::snd_pcm_drain",
       "status": "written",
       "relative_path": "functions/0x402570.c",
-      "sha256": "75859be9e368909b2cd43426cfb64abc7fb2ee3b9b7189d55969674d0641dc90",
+      "sha256": "02434f104f25d833854fed1d5728fc5eea9e0ee5ee87e7d4a285ee7e5d9349f5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1413,7 +1413,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x402580.c",
-      "sha256": "f22ec538c6debe35619920d8396fca45a37968f7787fd6fcaf780776f057b275",
+      "sha256": "b32133f12adb8042395b58f1dd180fdf1810ff5b49be4c7e15a602df5231813b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1445,7 +1445,7 @@
       "name": "<EXTERNAL>::write",
       "status": "written",
       "relative_path": "functions/0x402590.c",
-      "sha256": "03446fa378067019181561cfbfc8fcf6556d6eafa88f1c8ec673e6b146525232",
+      "sha256": "58756c613a821558c1e836d6086ce3c417a1aa42aac774a8d2d03e7d53177af8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1477,7 +1477,7 @@
       "name": "<EXTERNAL>::snd_ctl_set_power_state",
       "status": "written",
       "relative_path": "functions/0x4025a0.c",
-      "sha256": "816016f23e98e4616f4b7d635d7b556cb62d6d56f56db6d467ed36f1097f1acb",
+      "sha256": "08110990e3037018fbf2814c208623ffaac17bb895e9db1958b423ab85bf7883",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1509,7 +1509,7 @@
       "name": "<EXTERNAL>::abort",
       "status": "written",
       "relative_path": "functions/0x4025b0.c",
-      "sha256": "f7456ce04f8834712a2822bf4604a75a2934727c968052bceb3795c967abf560",
+      "sha256": "c74737908bc3e6e61da6d3a1148e72e0bd013b1c402e1c282902b946b9c55bcf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1541,7 +1541,7 @@
       "name": "<EXTERNAL>::snd_async_handler_get_callback_private",
       "status": "written",
       "relative_path": "functions/0x4025c0.c",
-      "sha256": "ee2e64cefcd59fa776d00e53a8c25b0f46ba16f0b4034e42fc8bf7b48b31a425",
+      "sha256": "3c9027704a80f30cb34a9af6a7e5d08865af3ab146ef4550ba21ed9e9337aa3a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1573,7 +1573,7 @@
       "name": "<EXTERNAL>::_IO_putc",
       "status": "written",
       "relative_path": "functions/0x4025d0.c",
-      "sha256": "11c9d483c4233b7e815271b86f5f4e008e95ae86e943d521b3d8eb97a3895ca9",
+      "sha256": "16aee054e1ee42423382ac8b594c9fdea47396b89cd497aa3ce1c10d04d2b092",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1605,7 +1605,7 @@
       "name": "<EXTERNAL>::getopt_long",
       "status": "written",
       "relative_path": "functions/0x4025e0.c",
-      "sha256": "39098f95ec98e0b7527fa6f303be9d1da2698b01f49ebac72aa20474ba03a2b5",
+      "sha256": "446c81a39957f8bdf418d7b4ac3e1dffaa7cab52dd4ec60017147dd9e74e8e6c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1637,7 +1637,7 @@
       "name": "<EXTERNAL>::snd_pcm_reset",
       "status": "written",
       "relative_path": "functions/0x4025f0.c",
-      "sha256": "9172dfbff64ab3bed3ff62e38857b9040ce70d91ef7b2cc213e944b1d8060094",
+      "sha256": "6a59870a82ba461ddb2b2dffa228e5dc92d5fc690678639089b6c80c54f9a2ea",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1669,7 +1669,7 @@
       "name": "<EXTERNAL>::strcmp",
       "status": "written",
       "relative_path": "functions/0x402600.c",
-      "sha256": "a56b34d8c7fd4fa1c1d040146bfc9409c323a223f294418fcc1888f0f4e1068b",
+      "sha256": "ffd41e0248b7d1809aa485a608b36e86b3338392037a4902693a9bad932e6f4c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1701,7 +1701,7 @@
       "name": "<EXTERNAL>::shmctl",
       "status": "written",
       "relative_path": "functions/0x402610.c",
-      "sha256": "7e1ec5b42fb8c543920b164277d32d87a6c77271c03a4fb72bd90dbdb4cfeb0d",
+      "sha256": "923ecde01a85123cb33813f2e0b756f34d894d6058f2c1eef984c65ddd0e6ddd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1733,7 +1733,7 @@
       "name": "<EXTERNAL>::snd_config_get_id",
       "status": "written",
       "relative_path": "functions/0x402620.c",
-      "sha256": "66b70b7ed269b1ea1e111d332a271482c8d184e8a556111e14e9cc4c4e683b30",
+      "sha256": "a67c658190923249305bd63ef3dfb7feb31e1f73a76e0b7b95c32d159b1a2e97",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1765,7 +1765,7 @@
       "name": "<EXTERNAL>::snd_ctl_card_info",
       "status": "written",
       "relative_path": "functions/0x402630.c",
-      "sha256": "5a89fba649455bafbbd359268ee8537658d2c1aba12798ce4a9edaf86f263bf6",
+      "sha256": "3952fb69406538d570a35467efd5d786005db55324c0d3eec65bdba0c218d8a2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1797,7 +1797,7 @@
       "name": "<EXTERNAL>::snd_ctl_read",
       "status": "written",
       "relative_path": "functions/0x402640.c",
-      "sha256": "5f15cb06e68f32360812983020ac7b130112fd2596b878534ff7752c09c77591",
+      "sha256": "89d2e31ad03c0b3874f11ea7903d07be5f05488121d93a330d68abe3d6bdec8d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1829,7 +1829,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x402650.c",
-      "sha256": "db36fd01f1e351dcae4f12990f9fcbeb152c06a7cdc1d930140f0ca37c43925a",
+      "sha256": "f9998799b709015acf41122401d678516cfadf6d43c08f6d9dfe72d3a0175c16",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1861,7 +1861,7 @@
       "name": "<EXTERNAL>::snd_ctl_async",
       "status": "written",
       "relative_path": "functions/0x402660.c",
-      "sha256": "5413c7df9df9785a1b750d5e7d2519b96ec98ef5f2b478bc4864aa3a179b26ac",
+      "sha256": "0f8ddfb0586d705efcb2265011248e48418b3481b850d33a7037280b5eecbe0d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1893,7 +1893,7 @@
       "name": "<EXTERNAL>::shmget",
       "status": "written",
       "relative_path": "functions/0x402670.c",
-      "sha256": "feb5ece62914310fbd92b00b850a6d25e39e94ae01678831527123918ac0de63",
+      "sha256": "4b660a20abe14b9217fa6cb15235d39f408c3fd9ba56e99bab5b4ed7c7f584aa",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1925,7 +1925,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_write",
       "status": "written",
       "relative_path": "functions/0x402680.c",
-      "sha256": "ae3eede192163bf1cc2c5935d0fd73110c042274bf9c5bf53db8fea93ca2c079",
+      "sha256": "39909e7e2c8638ba8548405b705f186f106cdb04b67d03c882a25adfa91d0d5d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1957,7 +1957,7 @@
       "name": "<EXTERNAL>::snd_pcm_async",
       "status": "written",
       "relative_path": "functions/0x402690.c",
-      "sha256": "b34ed710547fea6b043cad00c7bdabfd5f58f62f0699e3882f8c839791d5ae24",
+      "sha256": "5e65c7dc02087856311a90fa2779204668162b5bfdd24ab6de7e83db99f41452",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1989,7 +1989,7 @@
       "name": "<EXTERNAL>::snd_pcm_rewind",
       "status": "written",
       "relative_path": "functions/0x4026a0.c",
-      "sha256": "59f0147875ecb6728c66ef4c15203c266770e74b25789dca33a40e20602cfe12",
+      "sha256": "3227ee9a4aa6349619abf788152920910093e2ad31c22b7b812fbebc3cbaa510",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2021,7 +2021,7 @@
       "name": "<EXTERNAL>::snd_pcm_start",
       "status": "written",
       "relative_path": "functions/0x4026b0.c",
-      "sha256": "1f16b1c2a1b9a099b8be8cc48371ea7314cf7adf0e1da7d7f17b170aacecc236",
+      "sha256": "063795b3854c22f15dfb5e499d051d2f6b32095d7154ff7d3836bfd3f56db39c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2053,7 +2053,7 @@
       "name": "<EXTERNAL>::snd_pcm_status",
       "status": "written",
       "relative_path": "functions/0x4026c0.c",
-      "sha256": "b3934e711c3ab707d4dcfadb0702933404ec524413fbb781f1ff47377bdb2bd9",
+      "sha256": "9cea6db18837b55eae69f07c0cb06ee3f3c0af4e3cdbb7f85128141771d065f1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2085,7 +2085,7 @@
       "name": "<EXTERNAL>::snd_config_iterator_end",
       "status": "written",
       "relative_path": "functions/0x4026d0.c",
-      "sha256": "82b8db9c11580002ab441dd85b5da5ab752715f0e87fbd0fed3740796e7e91a0",
+      "sha256": "85cf1650f6bbe2b00874078311d9ff47f9a3395c25444e2a3ed084b77968448e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2117,7 +2117,7 @@
       "name": "<EXTERNAL>::snd_ctl_open",
       "status": "written",
       "relative_path": "functions/0x4026e0.c",
-      "sha256": "e068be4aaa1d89d8544c71ef49a9bc242230b9082a5c971bf3e6215527f7e1fb",
+      "sha256": "5587bcbeecc27ed24c34996eafd0860cdf97c49ce792e3943d084c58b10f1d8a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2149,7 +2149,7 @@
       "name": "<EXTERNAL>::_snd_ctl_poll_descriptor",
       "status": "written",
       "relative_path": "functions/0x4026f0.c",
-      "sha256": "79290c169a4463c61b3780fd1db3e614e7e2069c9bad8eaa7c69814aeab9e00e",
+      "sha256": "ec4213175ada4112fb20e74f548865ba17e040c46ea8431145544b769826e684",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2181,7 +2181,7 @@
       "name": "<EXTERNAL>::fcntl",
       "status": "written",
       "relative_path": "functions/0x402700.c",
-      "sha256": "315bf0e5aaa096eb0c794a786222c5ff9e5a1db1dd5f29819fee17ed94e2f7c4",
+      "sha256": "177869db196e7ee5fffd4b159ffcb67e68c1830db0810dfb04a5fe4541fde0d9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2213,7 +2213,7 @@
       "name": "<EXTERNAL>::snd_pcm_munmap",
       "status": "written",
       "relative_path": "functions/0x402710.c",
-      "sha256": "4f4988298130f2a2df70041611f72b5e2aa6cfd255e5035cbe0f8c2f374942a0",
+      "sha256": "7b37c0eedb58fff5a5c1d069475bcad86d7dc92d3969e2db0946ec0718030d94",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2245,7 +2245,7 @@
       "name": "<EXTERNAL>::socket",
       "status": "written",
       "relative_path": "functions/0x402720.c",
-      "sha256": "7ef4a73d26a6b998e5f7b7e499344a368a5468ff11c92e93bf7a53a1522865b3",
+      "sha256": "4a26fc1b0b10c29f242a14b85d9e24fb9b282321c66bfeef1b5cb6adf08c87e2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2277,7 +2277,7 @@
       "name": "<EXTERNAL>::snd_pcm_delay",
       "status": "written",
       "relative_path": "functions/0x402730.c",
-      "sha256": "4466144f8aa9a509328b64c07ab7c292f97335171083b52eb025945779f4644a",
+      "sha256": "550cf30d91f29ff42eb9dc461fc1d1c574b0478d857a8b4279df71219a8ecca2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2309,7 +2309,7 @@
       "name": "<EXTERNAL>::strcpy",
       "status": "written",
       "relative_path": "functions/0x402740.c",
-      "sha256": "d497919e95689f4a1e7ca2d0749a8b3f2da4083641c874591efa800d8897cc62",
+      "sha256": "c70b08ee148ba5af82ab84f4e29fd6afaa74b97628743987059c6aff06f7d999",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2341,7 +2341,7 @@
       "name": "<EXTERNAL>::snd_pcm_info",
       "status": "written",
       "relative_path": "functions/0x402750.c",
-      "sha256": "9b14d71037fb6b1b7f96a134642eaedb09acd2108a6ec727f75f56c2dea666a9",
+      "sha256": "b058bf99c36888b4a1b0376140b441b07d572fa6ea920508d0a1cb33facc4878",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2373,7 +2373,7 @@
       "name": "<EXTERNAL>::read",
       "status": "written",
       "relative_path": "functions/0x402760.c",
-      "sha256": "c4935e901b7dda0ea5897e1e53c50d86c11fdcd7c65e1fb265de338d5726c474",
+      "sha256": "c60507fa55e5969439747a1ad1edb02af732d0bb64ebbf523feeabb3123359e3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2405,7 +2405,7 @@
       "name": "<EXTERNAL>::sysconf",
       "status": "written",
       "relative_path": "functions/0x402770.c",
-      "sha256": "43bed08e49f7d44990effda7a498f1a76fa2468072e9bad773cd8b096d251d2a",
+      "sha256": "34dcedf39e3ef81928ef388987f30e7e3899262669be5e8cf5a5d35bd792df99",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2437,7 +2437,7 @@
       "name": "<EXTERNAL>::snd_ctl_rawmidi_prefer_subdevice",
       "status": "written",
       "relative_path": "functions/0x402780.c",
-      "sha256": "510c16717808dd19094e7def4aecf69df1caccee33a1860e51d8dc5b8deee7d4",
+      "sha256": "c9195837e8a4500273a91459f2f17e721215ddb292f6b8ed3d2cc953f473ba4f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2469,7 +2469,7 @@
       "name": "<EXTERNAL>::snd_pcm_mmap_commit",
       "status": "written",
       "relative_path": "functions/0x402790.c",
-      "sha256": "0e1e808265a252a7e607f457b4f021c888ca39d7a32120227a3b194eb6914c4f",
+      "sha256": "66d4cd1a4a1334bb81b807d90591ab643d4ded57bacc1c042933794488d106ff",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2501,7 +2501,7 @@
       "name": "<EXTERNAL>::snd_pcm_mmap",
       "status": "written",
       "relative_path": "functions/0x4027a0.c",
-      "sha256": "9f2b1012afd3df017b458ff179f17ec44b5c080ef8c6b975fc1a40653dd17772",
+      "sha256": "17e9d8c70b4e1a97c8e92125c38ba47b0667e27460225153fd0b603895f5d93e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2533,7 +2533,7 @@
       "name": "<EXTERNAL>::snd_pcm_hw_free",
       "status": "written",
       "relative_path": "functions/0x4027b0.c",
-      "sha256": "a6eca8b5023b40ee700213c09ce0c44586c87f70b6d2a62070c309854f440ef6",
+      "sha256": "de3b488be5f5eba9762428e0fc031ce6ef4899c9cb1767436fd351ce276c2b65",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2565,7 +2565,7 @@
       "name": "<EXTERNAL>::snd_config_update",
       "status": "written",
       "relative_path": "functions/0x4027c0.c",
-      "sha256": "584f9001bcf7db3ba61bc84940e43d9e874c68a19438bc3efac15ebe145ad047",
+      "sha256": "d1ccfc1b63af837aec582d4275aabde2fea2a149db3a2fdb76f3b452b09f94bb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2597,7 +2597,7 @@
       "name": "<EXTERNAL>::snd_ctl_pcm_prefer_subdevice",
       "status": "written",
       "relative_path": "functions/0x4027d0.c",
-      "sha256": "0115fc175cace9cd6f3a70e246760746e976a72b5d4399ed4d7b1ea760b94d9d",
+      "sha256": "a925fa8c91579b6b207d542d73852a398db71a9f9812665b5d2cf3584a4d1e12",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2629,7 +2629,7 @@
       "name": "<EXTERNAL>::snd_pcm_sw_params",
       "status": "written",
       "relative_path": "functions/0x4027e0.c",
-      "sha256": "612f2fded96bb6bdb7115b764d45a4bbe91e9f2863b48681103bec6cc073f599",
+      "sha256": "9813ad45d95d1dfd7a56edcd9d60226881f9f56af585f6825f6ae4d2d175ed9a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2661,7 +2661,7 @@
       "name": "<EXTERNAL>::snd_async_add_pcm_handler",
       "status": "written",
       "relative_path": "functions/0x4027f0.c",
-      "sha256": "8fae49d9e3b4e137d0e85d6c601d9cd309f2ce24cc75190403106c81d059c213",
+      "sha256": "ab513a2d79cb6249ba102dec5b957cb44281ad658df0542219a2160998cbff6f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2693,7 +2693,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_read",
       "status": "written",
       "relative_path": "functions/0x402800.c",
-      "sha256": "91316be6cc3fa6a4cc77e5623f7ff2450cbe8a913c516268a278b511fff62dcf",
+      "sha256": "436aca5dc36c10ae0b9eb670b5147e214fc7ab33549886af39e0494e7ba2c335",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2725,7 +2725,7 @@
       "name": "<EXTERNAL>::snd_ctl_pcm_next_device",
       "status": "written",
       "relative_path": "functions/0x402810.c",
-      "sha256": "9f216359b375e2e9a1658af7aab7880ea3b19e260054390761b10358e2948750",
+      "sha256": "09e752526069666ec0e838cdb20097dc16ec0c8809415b065eb51c138696c224",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2757,7 +2757,7 @@
       "name": "<EXTERNAL>::snd_pcm_open",
       "status": "written",
       "relative_path": "functions/0x402820.c",
-      "sha256": "f66d68fc47cb4dc1c2bc513dd344a80e9233109069096ef2ed56d5dd2ce25a9b",
+      "sha256": "bd7e9e64b9d23c29950ac84e57787eaf69708c603fea2ca57c239c06b28b9ef6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2789,7 +2789,7 @@
       "name": "<EXTERNAL>::snd_config_search_definition",
       "status": "written",
       "relative_path": "functions/0x402830.c",
-      "sha256": "f59df8f0558674069f93fd08c4f7fb19c40c7449b7c4c061fa292fa8c1646bd9",
+      "sha256": "2f8b9afb57aa427fb0656043034ee346df102f84076d10a514cf41652b68fa8b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2821,7 +2821,7 @@
       "name": "<EXTERNAL>::__assert_fail",
       "status": "written",
       "relative_path": "functions/0x402840.c",
-      "sha256": "b24b7fc2c9b15f2ace3da489c3990afc1e8d6651bc4a9941415f6392b2dd319d",
+      "sha256": "41eab14f84c764d51b1f934cf6d3416617602875f886fdbccc042b9f2ef3298c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2853,7 +2853,7 @@
       "name": "<EXTERNAL>::__errno_location",
       "status": "written",
       "relative_path": "functions/0x402850.c",
-      "sha256": "92a2ac76b513c8a898d3af0523c606b1b6de4fe603d647b7108d2f04424d8f9a",
+      "sha256": "a62de40372091ea50028977fe5e8cf4f4dbe0c94baf022cf889ca0fd147af676",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2885,7 +2885,7 @@
       "name": "<EXTERNAL>::snd_ctl_hwdep_info",
       "status": "written",
       "relative_path": "functions/0x402860.c",
-      "sha256": "c12f934e85fcb1d484aa32d2e1f67769fd08f2b0b3360a581fa2344662b91cfc",
+      "sha256": "705a4e2fffa54eabebefe78252db1bca0be3388a4ce9ded159c862cf45524d30",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2917,7 +2917,7 @@
       "name": "<EXTERNAL>::snd_pcm_resume",
       "status": "written",
       "relative_path": "functions/0x402870.c",
-      "sha256": "daea17052d315efa636273233a0335bd58bf3d48fbff887d9c3104499deea1e7",
+      "sha256": "5e62c1715aae793df2d0c9a247e867ba8ad09e4873d302d773de9cfb70e341ff",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2949,7 +2949,7 @@
       "name": "<EXTERNAL>::snd_pcm_avail_update",
       "status": "written",
       "relative_path": "functions/0x402880.c",
-      "sha256": "b6cbd587381ba4d15e247b310ccdc1de0536a1b0efa62c715126054dd8712d45",
+      "sha256": "4c42dfeb2ee90fc3a3abb190fe54a80de39925f015364f59022902ee39273972",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2981,7 +2981,7 @@
       "name": "<EXTERNAL>::snd_pcm_prepare",
       "status": "written",
       "relative_path": "functions/0x402890.c",
-      "sha256": "73c3adef443619049268466e34bee5d32bbefbc96eccc6be4ab2e6e75f493c6b",
+      "sha256": "8681653fad363750330b68973252efe1bd4ee7fc21e8271e9e44712d7aa83244",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3013,7 +3013,7 @@
       "name": "<EXTERNAL>::snd_async_add_ctl_handler",
       "status": "written",
       "relative_path": "functions/0x4028a0.c",
-      "sha256": "21aa3cf760738c69f7d99c8dd067145d9f9dd581a91ab4b3ccdf00d3609a3863",
+      "sha256": "788d3123ef1cad2998f64181c37633ea1585fbccb42c0b1b5db68ba47eca789d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3045,7 +3045,7 @@
       "name": "<EXTERNAL>::snd_ctl_rawmidi_next_device",
       "status": "written",
       "relative_path": "functions/0x4028b0.c",
-      "sha256": "cecc8283235962f03cfb13e0ab00815276f3bf50cd528b553d55d5dab40b370b",
+      "sha256": "c12df6d46d1813da5e36ecee7a4517d3b84bf22d6af195cc04dcf3ba0d6bb80c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3077,7 +3077,7 @@
       "name": "<EXTERNAL>::snd_pcm_pause",
       "status": "written",
       "relative_path": "functions/0x4028c0.c",
-      "sha256": "18479a40a63679ba08729c447616137210a594f5c7da24dfa34233e1d14f9e16",
+      "sha256": "1cad01f282ee17f45efd2ba909d441c21786674848a840044eabcc02714c5811",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3109,7 +3109,7 @@
       "name": "<EXTERNAL>::unlink",
       "status": "written",
       "relative_path": "functions/0x4028d0.c",
-      "sha256": "5790c21e997a875b6d2603b1f79c84e0c6dcf3e9f249db8ecd5b3b9dbe035dfa",
+      "sha256": "da07d57f79e50e24338d9daf0e073a64c206a621c309bffe6d54910b34c5021e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3141,7 +3141,7 @@
       "name": "<EXTERNAL>::snd_pcm_hwsync",
       "status": "written",
       "relative_path": "functions/0x4028e0.c",
-      "sha256": "f7292605e404027fa4b4b29fd5e1bc396e9b3540593e39d6393e8629fce8b1a8",
+      "sha256": "8c1188ca2e224c2aef82e881d404d7caa5be6078b271c4b79cc9d93dbc147bab",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3173,7 +3173,7 @@
       "name": "<EXTERNAL>::snd_ctl_close",
       "status": "written",
       "relative_path": "functions/0x4028f0.c",
-      "sha256": "f9bfb773cc74ae204af9242f8ed4c427d1e53a7627256a4411ba79407d1c03a5",
+      "sha256": "f8c5031d64295dac77937ef5db0f0dd60a73c918ae8cfd10db62178fc4351d46",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3205,7 +3205,7 @@
       "name": "<EXTERNAL>::fprintf",
       "status": "written",
       "relative_path": "functions/0x402900.c",
-      "sha256": "021e82e269c91c9e2df9dee281a1e01a74b5e8aaee2c54d70242b064eb2ab893",
+      "sha256": "388ee906a4c17e022ef95f5a5ab0cb0db28a9bf378f9b812334fb891cea59ece",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3237,7 +3237,7 @@
       "name": "<EXTERNAL>::snd_config_get_string",
       "status": "written",
       "relative_path": "functions/0x402910.c",
-      "sha256": "69d1bc728c31285300135584e15836a227516d85f8dd4c15a1214023b643dd4e",
+      "sha256": "83f07e1f5a25a840868a0ba64b692934e3eac14f68055b0c46adaa879d27de77",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3269,7 +3269,7 @@
       "name": "FUN_00402920",
       "status": "written",
       "relative_path": "functions/0x402920.c",
-      "sha256": "efbf569e3605b0e308efd894e94e71bcec5bf7ec9003032b3d807a8c97ae4392",
+      "sha256": "af13bb115125dc53d5ed65c4d0aafbe833672b7241c2677edd540916ba7e400f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3300,7 +3300,7 @@
       "name": "FUN_00402a8c",
       "status": "written",
       "relative_path": "functions/0x402a8c.c",
-      "sha256": "2286efcb5bc283019b39a2a249c80ce85f9ca47d3d7dbf077eccfb8d03f54d85",
+      "sha256": "f8164b17767bacef0930885ea2f08b6ec4a4bd1f8c51917c6853d9a3f5e9b89b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3331,7 +3331,7 @@
       "name": "entry",
       "status": "written",
       "relative_path": "functions/0x403310.c",
-      "sha256": "53e554b551c71c83c3d90f66b8c753b51085179507d9248a62ebc004ea0424aa",
+      "sha256": "a22b58b9e6495a85c16787a39152f6608e5d7b31bbd7162ac8c667c47ee85fb0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3363,7 +3363,7 @@
       "name": "FUN_00403358",
       "status": "written",
       "relative_path": "functions/0x403358.c",
-      "sha256": "8aded9dfcf3286f9ec412293be83476d904ba13a21ae2a69859bb878c6cc64e0",
+      "sha256": "438cca04683f9fdead5e870c187425fa63d1b4f330f002de8af55c4f5a85eae1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3395,7 +3395,7 @@
       "name": "FUN_00403370",
       "status": "written",
       "relative_path": "functions/0x403370.c",
-      "sha256": "1d2d55594811c496c45d6693a38e3b0e7fcde34a1f8da4a0e9b531c8d634812c",
+      "sha256": "5685ae7c7eb22f7b5432ddf6f6a4cec5c0af64edeebeb4a2ba18d435aa10658c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3426,7 +3426,7 @@
       "name": "FUN_004033a0",
       "status": "written",
       "relative_path": "functions/0x4033a0.c",
-      "sha256": "49576b1d10ba0ee7128e22f49c2886f8b80812c01cd189dddb61a57927975262",
+      "sha256": "8baa174206aa33da0c499b5a7d27389c43b0e2e3c1c7bb3fc4f60d9d17929254",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3457,7 +3457,7 @@
       "name": "_FINI_0",
       "status": "written",
       "relative_path": "functions/0x4033d8.c",
-      "sha256": "e1f502bb08532ee8520f8e41b241aac7a48a7ad40ebe024dda234302af05093a",
+      "sha256": "20485f9f0fdcde1a7dbdf6deac91fe56b64a7e6ce59e19f1a159b9bdefe9d6d6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3488,7 +3488,7 @@
       "name": "_INIT_0",
       "status": "written",
       "relative_path": "functions/0x403408.c",
-      "sha256": "831dbd27c1073445500e80f7f5dfc82de6b5139501e52b2f7cd3bcd253c313cf",
+      "sha256": "833caee4a66feb62e9dfbf33afbb7f1c11825cac31145a4958397e29cceda004",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3519,7 +3519,7 @@
       "name": "FUN_0040340c",
       "status": "written",
       "relative_path": "functions/0x40340c.c",
-      "sha256": "036ae40b35597728c72d13c88ba236ffce9ffd525e933bd116822026e7cc1fc5",
+      "sha256": "d89ff4a2d994c2e4847c998854ff29eea265a7dcc07abf9e70aa3715eb6b8cc1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3550,7 +3550,7 @@
       "name": "FUN_004034e0",
       "status": "written",
       "relative_path": "functions/0x4034e0.c",
-      "sha256": "e1e36968d67a170871c0cc9dee0df66b4621ce7040f96999b2cd191dce47f847",
+      "sha256": "7e917274d6465abe48145b1092932ce849d36842ebb15716bac96a1a6c6a312f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3583,7 +3583,7 @@
       "name": "FUN_004035a0",
       "status": "written",
       "relative_path": "functions/0x4035a0.c",
-      "sha256": "43857b6e25c9f228c61828abe37aa918c9a86ea5a949fbce97e9cffc465f55fc",
+      "sha256": "7bea081d2f0ba4f91d897dbea5555bb76f85c89e2e6062ffe0938fae26db4139",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3614,7 +3614,7 @@
       "name": "FUN_00403738",
       "status": "written",
       "relative_path": "functions/0x403738.c",
-      "sha256": "a638caab24695adb0a9c80b6be114357ea546ce96e525a363e988fc127f64bf6",
+      "sha256": "784284dc443a8143388e701188cfcc03fbd91991b01d04c62fb882016a3f23ca",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3646,7 +3646,7 @@
       "name": "FUN_00403754",
       "status": "written",
       "relative_path": "functions/0x403754.c",
-      "sha256": "f4672f6987bf588973c9c91ddaa15b6ef471afb3cc03210eec7a32cf96661dad",
+      "sha256": "f492d8ba99d4761f5a8f421517dcaef3845aa81c39cf15c6110042681a1dd445",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3677,7 +3677,7 @@
       "name": "FUN_004038f8",
       "status": "written",
       "relative_path": "functions/0x4038f8.c",
-      "sha256": "b1b4048526e3d5af37058da9e638306cba151a64742ebc362b3b18fb54aa7ecb",
+      "sha256": "f3271e9bc2230ce262815925948730ce7f202f98c0656d63b938872f40ad2025",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3708,7 +3708,7 @@
       "name": "FUN_00403a8c",
       "status": "written",
       "relative_path": "functions/0x403a8c.c",
-      "sha256": "5108a22d660dddda5730a104469ef0f27d736e8dfe1e8e73ce771c3965298825",
+      "sha256": "0143d4bacb30421bf42b311602978c5dda60efff54cebc47cdf41d0364ccdcf7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3739,7 +3739,7 @@
       "name": "FUN_00403af4",
       "status": "written",
       "relative_path": "functions/0x403af4.c",
-      "sha256": "6cbd6a97c8f28dbeb0118ebdbfafe723c78d6ed832d15a2b073b8c8d6d95ed42",
+      "sha256": "2b47426a5d83dac0cd6737292c87d99b9381ab4f1c055944a2a3534771b844a1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3771,7 +3771,7 @@
       "name": "FUN_00403cf4",
       "status": "written",
       "relative_path": "functions/0x403cf4.c",
-      "sha256": "ab7631eafb3add4488b199f90506cc476978171c941583d12866563ede0a76c3",
+      "sha256": "31267a585700e38a70434f425c350e22cbae1d5bb8e3fec15c6daf78d00dda20",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3803,7 +3803,7 @@
       "name": "FUN_00403d80",
       "status": "written",
       "relative_path": "functions/0x403d80.c",
-      "sha256": "d9f98b1dea1a167f0b726bb85e110c15b6aa092f0ee0e32f34dbc678cf18da7c",
+      "sha256": "38a6c62f36fc80f102944cc85473b1039404bb202d60156af6d9e49c7ccf1b11",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3835,7 +3835,7 @@
       "name": "FUN_00403e04",
       "status": "written",
       "relative_path": "functions/0x403e04.c",
-      "sha256": "7416e88e768b5d574876c5662a00382216d7a5883e475439feeb7100c6d549c7",
+      "sha256": "e5a7706948c729da24f8ac6d5a0d7aba57653b981f90d640654c1afb1e6b7e62",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3866,7 +3866,7 @@
       "name": "FUN_00403fa0",
       "status": "written",
       "relative_path": "functions/0x403fa0.c",
-      "sha256": "0a3a9d4aa8116008f92bb7747ad28b36aeefebd480563aeb3fe4b491a1965222",
+      "sha256": "6bd3472b0d94309b1601cfab2adc87e01e8f747364f20fe4d807226f64a72c34",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3897,7 +3897,7 @@
       "name": "FUN_004040fc",
       "status": "written",
       "relative_path": "functions/0x4040fc.c",
-      "sha256": "bf2fd54177bd1e0379d7619bae1b3ca1f831bef8f1f571c9bdc5f59528516750",
+      "sha256": "a6f0bf6ed0ac01734242bc9faea608fd809e6548265a4993151bf77067885f90",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3928,7 +3928,7 @@
       "name": "FUN_0040416c",
       "status": "written",
       "relative_path": "functions/0x40416c.c",
-      "sha256": "dc0c2ced8290428eac152161c193cb590df052f29c244ba7aed2c6403228c747",
+      "sha256": "6dba2517571c040d6b488b8976269c4d31640bb39f5b40480aa17bc9212cfd09",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3959,7 +3959,7 @@
       "name": "FUN_004041d4",
       "status": "written",
       "relative_path": "functions/0x4041d4.c",
-      "sha256": "14cda1c56e51a1f68d199caf92bd37277c16f859c79bef2164ede28c2ad40e24",
+      "sha256": "c502c421067bc1cde57ed816b9dc4b5c2634803203c8909f14d46728e9cba7e0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3991,7 +3991,7 @@
       "name": "FUN_00404628",
       "status": "written",
       "relative_path": "functions/0x404628.c",
-      "sha256": "585bb390630f74b966c7f493c78846a5f27ecfb5d37f5cde18c0e32617bbaca0",
+      "sha256": "aef83195e1f960751f3524e923b2eab21dfa9b8cdc55cfd2919ee81fb0315f2e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4022,7 +4022,7 @@
       "name": "FUN_004046f4",
       "status": "written",
       "relative_path": "functions/0x4046f4.c",
-      "sha256": "844f5d641b487c1e46116ce2742c11b08e690c8166b457a3c009382948eab692",
+      "sha256": "3324d7a4963f09bb480335324b61edd0d09529d3b02799f7bec1ac15b9661d48",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4053,7 +4053,7 @@
       "name": "FUN_004047f4",
       "status": "written",
       "relative_path": "functions/0x4047f4.c",
-      "sha256": "53e8898f05c7def6863f0ebe8aba7d42f325e20fa1ec531583b95a8d21f2a6f8",
+      "sha256": "7e1d592e71f15afe19bd1decc6d168be21ad6a687e102572647de73e56b5abac",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4084,7 +4084,7 @@
       "name": "FUN_004048fc",
       "status": "written",
       "relative_path": "functions/0x4048fc.c",
-      "sha256": "426a1f997a2850e49db525fb5533d3c92e1a771281d57ebb9554120c5e9c3b60",
+      "sha256": "550dd0c02b37dc76559ca03d42f8ca854d3d872d61e7138a9707fac7afc408c9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4116,7 +4116,7 @@
       "name": "FUN_00404db8",
       "status": "written",
       "relative_path": "functions/0x404db8.c",
-      "sha256": "683fd5dcd36ddd97ef1057bf64546899a0a0c365dd6da1db6129da5d56e165a0",
+      "sha256": "f53c9d08901172c75a3464df2b9f6b18a6d7af746aa644aee01f8565afe086c7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4147,7 +4147,7 @@
       "name": "_fini",
       "status": "written",
       "relative_path": "functions/0x404e3c.c",
-      "sha256": "54b7cc234ab9b495068c596518de7ad1e710d414a0a77ab22a1fe1a7c1cd4965",
+      "sha256": "6620132422a2eb7b8fe1375bf2aa4c9299c518d799dcd04ca10fb3378b29aca1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4178,7 +4178,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x417000.c",
-      "sha256": "6de5350621d47af17149bd4931c08949156b2e73bfbd1363ba732ca7ece93bda",
+      "sha256": "b2c8adc03339d82b85bc7ab35d88c025092088339e59c77447659182836139f8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4209,7 +4209,7 @@
       "name": "<EXTERNAL>::memmove",
       "status": "written",
       "relative_path": "functions/0x417008.c",
-      "sha256": "59b0e5ae486d6f8bd24f477e56d305c2bb8795210e39ddd925d3d0298268a3c6",
+      "sha256": "a834baa339b003e61ef8cd979f646b0bf8636f653ee8383375b80e2c295b01a4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4240,7 +4240,7 @@
       "name": "<EXTERNAL>::snd_send_fd",
       "status": "written",
       "relative_path": "functions/0x417010.c",
-      "sha256": "4de031d92432b57b700a5fc9b4f2c68a022dd42f8393be1a084f192746167c85",
+      "sha256": "d6561d43cc894e0e748dc5cbdbbbd73ae5fd6ef747d400767bf618efe1917743",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4271,7 +4271,7 @@
       "name": "<EXTERNAL>::snd_pcm_forward",
       "status": "written",
       "relative_path": "functions/0x417018.c",
-      "sha256": "041ed311d92cdca1152b74e5764f87a46d268965b0494112e37f0fb17884d08d",
+      "sha256": "b55b13a26440cdcb8a149473cd146f068d404c1e4646508a781f9340709dde94",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4302,7 +4302,7 @@
       "name": "<EXTERNAL>::snd_config_iterator_next",
       "status": "written",
       "relative_path": "functions/0x417020.c",
-      "sha256": "0552c4a1ce3c13dc5f8c33192bb29c3da0e6af4cc8519b6995447ede03e40b02",
+      "sha256": "f670cc14bc248aa4024f7916f85b702b26353be81ea9d882a35984f493d11cfe",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4333,7 +4333,7 @@
       "name": "<EXTERNAL>::strlen",
       "status": "written",
       "relative_path": "functions/0x417028.c",
-      "sha256": "29de01997dfcb4299163d776bead0bd9a484f52b9f5b29c220edbee23ca80cfc",
+      "sha256": "68b73a6f956ce077b0561d8fe939bb5565c590cb7e8e32fd53a87a7621def8b5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4364,7 +4364,7 @@
       "name": "<EXTERNAL>::snd_config_iterator_entry",
       "status": "written",
       "relative_path": "functions/0x417030.c",
-      "sha256": "13dd5ff0aac009285fd30038c17b1447d3d4f83eae6239ad33fd4de7a37b447e",
+      "sha256": "14b54dda90fbd94d3b3da0856d07ebd5718ec97dee1591a30fa8ab0712d27a8d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4395,7 +4395,7 @@
       "name": "<EXTERNAL>::fputs",
       "status": "written",
       "relative_path": "functions/0x417038.c",
-      "sha256": "e49f26b839f2076b3638ffd2e159e2fd9327aa94e86b438741d918726baa4a42",
+      "sha256": "a66676a85114da6a0f1dd32be3ae1f01ddaa2034d8ce98823dca4ddd159183cd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4426,7 +4426,7 @@
       "name": "<EXTERNAL>::snd_config_get_type",
       "status": "written",
       "relative_path": "functions/0x417040.c",
-      "sha256": "3804dd467fca8c8deccb120ea56329c2e460b7f8cb2451eaa53265624eece700",
+      "sha256": "42ca1aafc9b89e83b7f6a154a46e373c90c5c1f4288aa7773a192dafc6da59dd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4457,7 +4457,7 @@
       "name": "<EXTERNAL>::exit",
       "status": "written",
       "relative_path": "functions/0x417048.c",
-      "sha256": "77b8ac7f9a74125fd5741b96ef9e5e7aefa003dc071fdd71e619445fda003342",
+      "sha256": "524dd79c6a03e3866f19b66a709d12eb12fea309d42af2f722687bdc6f936361",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4488,7 +4488,7 @@
       "name": "<EXTERNAL>::listen",
       "status": "written",
       "relative_path": "functions/0x417050.c",
-      "sha256": "3ef48aa37a468ec35afa34d95f96179a48300a026dbe9b6c82240c6ca64947ff",
+      "sha256": "d65408391d0783637d549843fcd35cb566b61a69dd8772289bfd8137fc1eca46",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4519,7 +4519,7 @@
       "name": "<EXTERNAL>::snd_ctl_get_power_state",
       "status": "written",
       "relative_path": "functions/0x417060.c",
-      "sha256": "79e7b1a3560a753a0acd0778bc314d07368c979cee4c4a850a317ded92d9a6d5",
+      "sha256": "13b7eca30d97764038fca6b801aeab6a84f735ae154b221c93a496bb1d6d416a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4550,7 +4550,7 @@
       "name": "<EXTERNAL>::shmdt",
       "status": "written",
       "relative_path": "functions/0x417068.c",
-      "sha256": "0ea9537981960a7ad2fe83d35cd4f87775bfb14c6c6d2bdb35b67232437fd13c",
+      "sha256": "45f834adfe9d693efb64d4a069fec305f0eba40cf6be660e268156a6695d33dd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4581,7 +4581,7 @@
       "name": "<EXTERNAL>::snd_pcm_drop",
       "status": "written",
       "relative_path": "functions/0x417070.c",
-      "sha256": "f7a24b68c9feb2b3dd105a713973cc4a2f892aea3652ca2bfcf6a81d4a406d18",
+      "sha256": "2fbc37af43aff89d7cc8ed1a04cad4b4516e20be762627cfe24ce3e89b296257",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4612,7 +4612,7 @@
       "name": "<EXTERNAL>::bind",
       "status": "written",
       "relative_path": "functions/0x417078.c",
-      "sha256": "bb49e02134f76500f0a9f8001942eceb750212400d6e47a1608c792029126bec",
+      "sha256": "f04964f0239b04da7921b526da37a2c48a9bb720526c8cefffba59134762899e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4643,7 +4643,7 @@
       "name": "<EXTERNAL>::snd_async_del_handler",
       "status": "written",
       "relative_path": "functions/0x417080.c",
-      "sha256": "b4ff7ac02819c7e1157ba4fbb7f82dec918c0201580f1a49183ad5c15ec09250",
+      "sha256": "82ca8089d6caadc702707cfa7036ccfc596b739d383088f0fcb0cf1a67d3a7c5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4674,7 +4674,7 @@
       "name": "<EXTERNAL>::kill",
       "status": "written",
       "relative_path": "functions/0x417088.c",
-      "sha256": "abd3005310bcad2cbeec97a9ea52f2e2ae33f0e2a9570b112b29b03ee6d76734",
+      "sha256": "eea48acf6c6a4bacd50e74414cf8d51e359ff1e50f681e46b0e45acdaa692bd9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4705,7 +4705,7 @@
       "name": "<EXTERNAL>::snd_config_iterator_first",
       "status": "written",
       "relative_path": "functions/0x417090.c",
-      "sha256": "0b5323c0dad925be5a75ef461841ca20169e53b8f63240bc813aa49b1e23e193",
+      "sha256": "e2c775accf5add984156b958815dcea4aa0c8db63beafe949cf23e0efeec2456",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4736,7 +4736,7 @@
       "name": "<EXTERNAL>::snd_ctl_subscribe_events",
       "status": "written",
       "relative_path": "functions/0x417098.c",
-      "sha256": "f059ec50363c833d37a0fd93856b492856889846365ce4746e4e8643e26aefcd",
+      "sha256": "bd66049a8828b59d01efc66264f26c6a1df8c86299419e5d73ae8bbbb326f214",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4767,7 +4767,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_list",
       "status": "written",
       "relative_path": "functions/0x4170a0.c",
-      "sha256": "9e227f90386c2e6ebfba85bc61ad676f3dbc22bf4b2d6d6f2f3ad3d3dd23a62f",
+      "sha256": "34afdbf9b8a7769efd8520461cc18805df70487411003c9d35043f711c6f6ddf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4798,7 +4798,7 @@
       "name": "<EXTERNAL>::snd_pcm_unlink",
       "status": "written",
       "relative_path": "functions/0x4170a8.c",
-      "sha256": "7e592e8cd0ce1811524b741f71f04371672a2d02d028a3bc3a6acb1727e49111",
+      "sha256": "bf39045e47b919331662d410b5fe370c4e8d304415acd22063094bd4ac377294",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4829,7 +4829,7 @@
       "name": "<EXTERNAL>::snd_ctl_rawmidi_info",
       "status": "written",
       "relative_path": "functions/0x4170b0.c",
-      "sha256": "b97733a0e9435e1a5713206c22f9e670e7a043e1917226865000c5bafbf17ab6",
+      "sha256": "2c3ba52bdc685f8f8685122ea09d07e3e66d43ab1232b7adbd34b3eb71c41e13",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4860,7 +4860,7 @@
       "name": "<EXTERNAL>::snd_ctl_pcm_info",
       "status": "written",
       "relative_path": "functions/0x4170b8.c",
-      "sha256": "a91c214574806341379f057cd1fd7e0112c889540d4e6432bec0a7f84bfbaf99",
+      "sha256": "2cbe4fe087f7a51569df823c2bb334636fde43614cf03e0637880d2232c8970f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4891,7 +4891,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_unlock",
       "status": "written",
       "relative_path": "functions/0x4170c0.c",
-      "sha256": "a7a306a58cacdff0958bbcdc29455f3f7809fffe4cc17a4ba4566bfc4d94f4dc",
+      "sha256": "4b29277dfc7dcde9c3ee32a72daf78735b7d48fc5da4cbe98ddce4fa1b343042",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4922,7 +4922,7 @@
       "name": "<EXTERNAL>::snd_pcm_close",
       "status": "written",
       "relative_path": "functions/0x4170c8.c",
-      "sha256": "0f8a1f6286b3e13f89c1f1f567f9c6c26360adcd219960b5cf40e99afe6d0ce0",
+      "sha256": "253fe0a79587bbfd7a928943ef6c49b851e39228fc2b80db7f08efe62a44d1a7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4953,7 +4953,7 @@
       "name": "<EXTERNAL>::poll",
       "status": "written",
       "relative_path": "functions/0x4170d0.c",
-      "sha256": "926148eaafb5c7685696c357e56e9e3d6604166c68da60f0ded54a0e8f3243ca",
+      "sha256": "38858bb62a4ad9f1df15c2eff5f245faa71e1dd171b2c666fdbfd71eed4a2eaf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4984,7 +4984,7 @@
       "name": "<EXTERNAL>::__libc_start_main",
       "status": "written",
       "relative_path": "functions/0x4170d8.c",
-      "sha256": "5f3093fb2da88a2b37c1ec5fcdf21203c8e3a63704c74d54686da233f6a26306",
+      "sha256": "52f8ca566e724747a6dda49b68dfd861702243ac600fbf56e832d7e3d6b2197f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5015,7 +5015,7 @@
       "name": "<EXTERNAL>::snd_ctl_hwdep_next_device",
       "status": "written",
       "relative_path": "functions/0x4170e0.c",
-      "sha256": "a033d1e89777be7a636ef8a7fc51450d3b683ee0052c8c86e9ea001d801c9378",
+      "sha256": "92dbc82df85de343c238e1495950420411984eb53a40840141aa3f06c51a1289",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5046,7 +5046,7 @@
       "name": "<EXTERNAL>::shmat",
       "status": "written",
       "relative_path": "functions/0x4170e8.c",
-      "sha256": "d2db36770f133aeeb9bdeb3d9fa1f88a233a86b0e2a32c857aa6f7ee1f4e38ac",
+      "sha256": "89fb1356ebae537c92bdc24fa02185d1859088d74d1d87cfdb0934b67c425213",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5077,7 +5077,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_info",
       "status": "written",
       "relative_path": "functions/0x4170f0.c",
-      "sha256": "86adef6ca3dd1fd772220741fad10c7e635e8cb875c0713fc9397d7c5a25b2f7",
+      "sha256": "306f63c4c839898d4f819651320e073af2792ad11628df8495eb4eb943ff2022",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5108,7 +5108,7 @@
       "name": "<EXTERNAL>::accept",
       "status": "written",
       "relative_path": "functions/0x4170f8.c",
-      "sha256": "9209ae714173c64b9e557c763198a2c03a775daa74a4e405991aa668d86eaab6",
+      "sha256": "81a62d9975716b335cd18f27356806a90083208f93013f56dfcd6d8b4956771a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5139,7 +5139,7 @@
       "name": "<EXTERNAL>::_snd_pcm_poll_descriptor",
       "status": "written",
       "relative_path": "functions/0x417100.c",
-      "sha256": "0d9c0f845e38353c69c93e61f4c8a862c8414144c74ed988c2d6e425d7fea9a3",
+      "sha256": "2be7d13dd7acc3bb20b0da22fac5f2f8a2aea35bd615dc54546ed6eac1d8c7ea",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5170,7 +5170,7 @@
       "name": "<EXTERNAL>::snd_pcm_hw_refine",
       "status": "written",
       "relative_path": "functions/0x417108.c",
-      "sha256": "553a6b5cb3331d449db97489b0fcb6902b41c26cfecf4837a3456548b8da0d71",
+      "sha256": "4021c3c24f55ec73b6478f59aa26bc5af304adbcb9caa37efd06e9179d66f9a2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5201,7 +5201,7 @@
       "name": "<EXTERNAL>::calloc",
       "status": "written",
       "relative_path": "functions/0x417110.c",
-      "sha256": "b0fc053727e4c59ddbf840afea22d76eaa37d55c8354bb2c9150b8841510eae8",
+      "sha256": "9e2be855249edd4e600855adc6722f5c3d3a0b7a3f066555bff31d81be99a78b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5232,7 +5232,7 @@
       "name": "<EXTERNAL>::snd_pcm_state",
       "status": "written",
       "relative_path": "functions/0x417118.c",
-      "sha256": "56aedfc14eac3a7ab9ceca62ca09f2fdbe774cb873b9ed874fd70b1bbc4f6148",
+      "sha256": "a2376d8ff818261d0f0a390636df04bad3468a67fd608a92e567006a672523f7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5263,7 +5263,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_lock",
       "status": "written",
       "relative_path": "functions/0x417120.c",
-      "sha256": "44579de22881c33a0dbdc6923bb1dfb3f29284ce1d8ebae5ad6b8403c91b3dd1",
+      "sha256": "6594de08d088e8e4ad48e739b467227706717b67bb96f93c68a1a4eb2d1c5ce1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5294,7 +5294,7 @@
       "name": "<EXTERNAL>::snd_pcm_hw_params",
       "status": "written",
       "relative_path": "functions/0x417128.c",
-      "sha256": "39647353613de552abe34708f989caefab192bab8e1e29b6e4f3d2a75fe7253e",
+      "sha256": "6ea6288293e43e287b5bde8c022fe250394871bd6956e4b40d2c2db031e0717e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5325,7 +5325,7 @@
       "name": "<EXTERNAL>::strerror",
       "status": "written",
       "relative_path": "functions/0x417130.c",
-      "sha256": "b03e0200a07cf818aeffd74aaca162e90fb0ad8792f50bf93f1364a6ee29a796",
+      "sha256": "3c15e297049e79512fc014333b68cb7089697778d9a3415da9ee2edecdec75b3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5356,7 +5356,7 @@
       "name": "<EXTERNAL>::close",
       "status": "written",
       "relative_path": "functions/0x417138.c",
-      "sha256": "f4d792e0915c61867dbe9c3055b9914b06b8f34090aa9d6a5032238c26cd36cd",
+      "sha256": "08a7fbc5420c95b962e1702d54549131bf989372fdf9ae68df9d490e771ce77e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5387,7 +5387,7 @@
       "name": "<EXTERNAL>::snd_config_get_integer",
       "status": "written",
       "relative_path": "functions/0x417140.c",
-      "sha256": "8dd5a3037230ba145b52cfb16793c463cc29862f77ef88f60f50afbff0aaa796",
+      "sha256": "98193fade36ce9a403ce91338e8d107144df58618da64b2c54324896b07dc81a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5418,7 +5418,7 @@
       "name": "<EXTERNAL>::snd_pcm_drain",
       "status": "written",
       "relative_path": "functions/0x417148.c",
-      "sha256": "8d5472e40db6c64e32a4d12c67b4bc16b7d61f12769e5d0d98f6939e95af4c00",
+      "sha256": "60b26481a59cfa06b21d4d7f58f95641ec3d5c45bcc8838e46e7e2fd97c136aa",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5449,7 +5449,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x417150.c",
-      "sha256": "33e5215e80196abea61d5f461bbdcbe3ea29316d15b5269c5df1d8a2ec191ead",
+      "sha256": "892ea742e217ed7b19775f2774263ded1d95450782b904358ffee656e96786a3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5480,7 +5480,7 @@
       "name": "<EXTERNAL>::write",
       "status": "written",
       "relative_path": "functions/0x417158.c",
-      "sha256": "945f7fee8f1bc0c9871b3b9795cad5ecd71676a6aea996af79547c8f81f49e6e",
+      "sha256": "ed0b4a0a23f35b26e307919b7059fd44b7396a7c4147d350f7eebb8ef8a3cde1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5511,7 +5511,7 @@
       "name": "<EXTERNAL>::snd_ctl_set_power_state",
       "status": "written",
       "relative_path": "functions/0x417160.c",
-      "sha256": "36dbef093c5a7598a61df5356804933dc8596b53c4608ce5775d52fe2b78a226",
+      "sha256": "c64404d084d23c1fe951a250dc915e9a001079ce06bc2faf6e4a3bafec191a3b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5542,7 +5542,7 @@
       "name": "<EXTERNAL>::abort",
       "status": "written",
       "relative_path": "functions/0x417168.c",
-      "sha256": "20761efc2ca82871d74ed065ab581399f0d622676764f0908d9928120047d758",
+      "sha256": "e9d1bbd6481f7be51e1e18a0d7f782a3842d5ed24b592e849a9fd67e597ea3a2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5573,7 +5573,7 @@
       "name": "<EXTERNAL>::snd_async_handler_get_callback_private",
       "status": "written",
       "relative_path": "functions/0x417170.c",
-      "sha256": "90f91e375095c5ca97fdc6bd167c7ff0e3b6d71eda91e4efa8a2d88bdd9a3994",
+      "sha256": "737413b6086c99fdaf97c523ca2db2bbc6edda8318c51a86eadb042c5000e2d0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5604,7 +5604,7 @@
       "name": "<EXTERNAL>::_IO_putc",
       "status": "written",
       "relative_path": "functions/0x417178.c",
-      "sha256": "6f2ab4bfc4dbe423929fbcb14474af63dce5360d97d65469305177d35855a7e2",
+      "sha256": "e114f538c5a2c86e0a27ac1e54186069e802b68b76d919565a91e23d810c0a93",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5635,7 +5635,7 @@
       "name": "<EXTERNAL>::getopt_long",
       "status": "written",
       "relative_path": "functions/0x417180.c",
-      "sha256": "4777db65ae7b0abf72cd1437e1f67fb07df55b481fbf2061c3b449b9492d2946",
+      "sha256": "e156d1ea157f6e0015dfedb203bedae396486375dab4c749fd971822d102571d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5666,7 +5666,7 @@
       "name": "<EXTERNAL>::snd_pcm_reset",
       "status": "written",
       "relative_path": "functions/0x417188.c",
-      "sha256": "a54269877c98dfddcda6265dd780e6ebb310f06541580141b3ae68f1887451b8",
+      "sha256": "0b2fc75cc6588eb7c4df47c879e44b11b7524c49152758505f6a7693df9a27b4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5697,7 +5697,7 @@
       "name": "<EXTERNAL>::strcmp",
       "status": "written",
       "relative_path": "functions/0x417190.c",
-      "sha256": "508671464e26115dac0c109750416b02d4538a7bf11fab3e78b78f5ca1762224",
+      "sha256": "c5aa76bbd452678e75bf4d53f927f4380eb63c5035d674c84bcbf55e81057151",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5728,7 +5728,7 @@
       "name": "<EXTERNAL>::shmctl",
       "status": "written",
       "relative_path": "functions/0x417198.c",
-      "sha256": "8eaa9cdd53eaca53ae283dfa0cd73a3a7a988b50a47c8b2515b79c4d5074ec7e",
+      "sha256": "39bfd809cac984643f7c5854026af229358ee789543a4622260cfe5326fd04b9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5759,7 +5759,7 @@
       "name": "<EXTERNAL>::snd_config_get_id",
       "status": "written",
       "relative_path": "functions/0x4171a0.c",
-      "sha256": "1da1f6fa995a6802572362bd2be98ee6ec720608a11b2392d973ff611964279f",
+      "sha256": "e050e8cf62115f77ab38ad9947f999cbda358486303462fee0b5dac3a207efd7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5790,7 +5790,7 @@
       "name": "<EXTERNAL>::snd_ctl_card_info",
       "status": "written",
       "relative_path": "functions/0x4171a8.c",
-      "sha256": "0555cc274491fe59905ecbe0c77473ee67869dfa80b68834143d5d8f5f25bd6f",
+      "sha256": "05d8dba781418ccf9a8a26cd35ebf6a85cb1ab5312ffef430ee47a5df04ef468",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5821,7 +5821,7 @@
       "name": "<EXTERNAL>::snd_ctl_read",
       "status": "written",
       "relative_path": "functions/0x4171b0.c",
-      "sha256": "e73bf0a897a30fbf20d77f4ef506b42554716d52dc97ebc0493594cb0fc85f29",
+      "sha256": "b6a9a41ecdf03bc50490b0bfadbefd1ce395d04fa437aee7ebfd16b628058737",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5852,7 +5852,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x4171b8.c",
-      "sha256": "84ee5edfae47ef4f7fbf84198e2b8345253fb28201f67015a08ac1ebc9ecc46b",
+      "sha256": "2b16a3aef6a734b2b83cd621e0f3a5bfbc612ce3e56003501fe5b4bfbb670d56",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5883,7 +5883,7 @@
       "name": "<EXTERNAL>::snd_ctl_async",
       "status": "written",
       "relative_path": "functions/0x4171c0.c",
-      "sha256": "d2721155c0bc2930911e3b814d9f01c0085f068154707afaeae1a96c88c269cb",
+      "sha256": "a139db970ffcfb7f2716c3867e898c76ab6eeb835b0c199ef578529d0d912035",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5914,7 +5914,7 @@
       "name": "<EXTERNAL>::shmget",
       "status": "written",
       "relative_path": "functions/0x4171c8.c",
-      "sha256": "ea5cf6d871d4abf35057b9ba4be3084fa8b66ef744074e0ca6a67a5f66aff8c7",
+      "sha256": "17953e8c2275127f49f7481cb7a4dfa5729da108c6d28076518ec89cfce8e1ac",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5945,7 +5945,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_write",
       "status": "written",
       "relative_path": "functions/0x4171d0.c",
-      "sha256": "a1a1eeca9de84985eabc22684caabff3e5fd770bca46932ed81ea41b692fe0ba",
+      "sha256": "79be66bd884af718028f96af1309d3e7715f23a29cecee2e32e15c81bee5ab31",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5976,7 +5976,7 @@
       "name": "<EXTERNAL>::snd_pcm_async",
       "status": "written",
       "relative_path": "functions/0x4171d8.c",
-      "sha256": "3012803b27ee18f2d8f2f4cbdd79ac16a85e839839e206df97950cd5c3b5e947",
+      "sha256": "1b6db35868086e463b68297e2ea41388d7164fdd19e29a17f5ff7215565f0bc5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6007,7 +6007,7 @@
       "name": "<EXTERNAL>::snd_pcm_rewind",
       "status": "written",
       "relative_path": "functions/0x4171e0.c",
-      "sha256": "53969a2912020e573c38d297924c46097352d467805d41683a5f6d8724056dc6",
+      "sha256": "6426c2704cde3cd777590842c3ebfde31da532e7e7d39f154c293ead640fb289",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6038,7 +6038,7 @@
       "name": "<EXTERNAL>::snd_pcm_start",
       "status": "written",
       "relative_path": "functions/0x4171e8.c",
-      "sha256": "40584bd674dc3818be237501031e5deaafa1adb3a2d33ab00f92cd319b98dc06",
+      "sha256": "d5cc9365ace0b2570f51cd28afe8275974616f1053c61fe3a3e23e4200d98c0b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6069,7 +6069,7 @@
       "name": "<EXTERNAL>::snd_pcm_status",
       "status": "written",
       "relative_path": "functions/0x4171f0.c",
-      "sha256": "2a0797f8cba7f550d8573b77bd31a1c180835792766fea1b54548e157f6f71f4",
+      "sha256": "ea98eb22a5edcf178f4aa3ef18c7019fe7ae2c12a907b3c6b92d94012202dd00",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6100,7 +6100,7 @@
       "name": "<EXTERNAL>::snd_config_iterator_end",
       "status": "written",
       "relative_path": "functions/0x4171f8.c",
-      "sha256": "b6d7f4de907ab4ea0fad072b677fb797fd07e88664430973e8907c1df23baaf6",
+      "sha256": "122d93a66c3db12a0db8e29436223edd357edb0cd2f7263f4ff22cc764f1e1b7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6131,7 +6131,7 @@
       "name": "<EXTERNAL>::snd_ctl_open",
       "status": "written",
       "relative_path": "functions/0x417200.c",
-      "sha256": "1609faf8c8c8ff6fa3cbf6b75b3d1e3eb98799683a5ea400bdb0b83ac741b045",
+      "sha256": "aa653e571dccf88600e7b4689be0a97c7ac0de9c87956ee81569ca91cc239b91",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6162,7 +6162,7 @@
       "name": "<EXTERNAL>::_snd_ctl_poll_descriptor",
       "status": "written",
       "relative_path": "functions/0x417208.c",
-      "sha256": "81b63504572f50d6f86ac430e35664a076a8d1bbba6e195a506a59e18f98220a",
+      "sha256": "98dbfab4588bddb616de0f07b9e4d60f5f61553c5bdb6e8dd874dcd41ce885fe",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6193,7 +6193,7 @@
       "name": "<EXTERNAL>::fcntl",
       "status": "written",
       "relative_path": "functions/0x417210.c",
-      "sha256": "f6b1267a33915d29247377b069183a1669e7e6e338538e766c3dac4fce2231e7",
+      "sha256": "7398456d91db872e081beeab6647b074f562c57d8ec0712102a5dee7d06e4164",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6224,7 +6224,7 @@
       "name": "<EXTERNAL>::snd_pcm_munmap",
       "status": "written",
       "relative_path": "functions/0x417218.c",
-      "sha256": "c90b28d19f309ab2cce316913c1fae860448294d344fb7400aef5f30be7dbff1",
+      "sha256": "b65041a5953f622ed4b14d9f16265d1ccbc7eded38afa8ea4e3ccbb7260fc626",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6255,7 +6255,7 @@
       "name": "<EXTERNAL>::socket",
       "status": "written",
       "relative_path": "functions/0x417220.c",
-      "sha256": "af1dd9d95bfb2b66aa30cb3ed5990af7734ce87084e484d64fa972e902337e70",
+      "sha256": "98fa04c2128e409f0fafe24c956df9a2bdd2c5f28aa1fe41017f407b5cad326b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6286,7 +6286,7 @@
       "name": "<EXTERNAL>::snd_pcm_delay",
       "status": "written",
       "relative_path": "functions/0x417228.c",
-      "sha256": "374d954aeb00a62eff3c6ed4cea55f461cf0f3b5a38af91f5030780da7965690",
+      "sha256": "1027d868de2c89d05579fa21e92e316de2cf412656e73cfb659898bcab5408c1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6317,7 +6317,7 @@
       "name": "<EXTERNAL>::strcpy",
       "status": "written",
       "relative_path": "functions/0x417230.c",
-      "sha256": "1edcf9c2a1c2bba663df60c1e00c9e3da97c7a154f9628c7f2ebac4eb61843b8",
+      "sha256": "4558ee3e29946778aada7b2b3895b47c5e107d52bb01bb8fdf3f630e6cb9260d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6348,7 +6348,7 @@
       "name": "<EXTERNAL>::snd_pcm_info",
       "status": "written",
       "relative_path": "functions/0x417238.c",
-      "sha256": "3076eec853dfd4eefec07a3532b2e1d261decc301c71eaffa7fd72e3f3fc7518",
+      "sha256": "a8799df778006e179f33312423f6f87ce2473bd60f479f5bab63ff64c8ddefdb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6379,7 +6379,7 @@
       "name": "<EXTERNAL>::read",
       "status": "written",
       "relative_path": "functions/0x417240.c",
-      "sha256": "998bd17216e5ba588ea891249fb9f6a0ab66e07c220a869e08b569a6c61c3135",
+      "sha256": "f1c894718773f16625815f232bad07d74a310fac78bfa7e7dd2384ce16b33359",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6410,7 +6410,7 @@
       "name": "<EXTERNAL>::sysconf",
       "status": "written",
       "relative_path": "functions/0x417248.c",
-      "sha256": "9c381643f2aa92e7e42a148d228d2814d0d73cbf9e5a56eaa703dab8afc7b90a",
+      "sha256": "337dc9639c0fb8f7de7bcb0c5abfc8eacf63587e173b6e63fd27785110abc5bc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6441,7 +6441,7 @@
       "name": "<EXTERNAL>::snd_ctl_rawmidi_prefer_subdevice",
       "status": "written",
       "relative_path": "functions/0x417250.c",
-      "sha256": "ee3b78d84832b6af5cf0ab303f3aab61886819a66eed5b241ab8f557988d6bd9",
+      "sha256": "fa842af16f0762418d21eccf7510e2440c336d32098c69f78fc92ef2f691dedf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6472,7 +6472,7 @@
       "name": "<EXTERNAL>::snd_pcm_mmap_commit",
       "status": "written",
       "relative_path": "functions/0x417258.c",
-      "sha256": "fcb245f3d46e35ef263229ae93e101677f92b0bbfbac56c66674c070dbcff776",
+      "sha256": "7718d804e2b0dccd4e71267d77ec059cc8ed2acd7a4501109d222600b3e21668",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6503,7 +6503,7 @@
       "name": "<EXTERNAL>::snd_pcm_mmap",
       "status": "written",
       "relative_path": "functions/0x417260.c",
-      "sha256": "b906733342a690842550aa5c933a9a1bb25282cb666c75318d6bcf9a28dd7d19",
+      "sha256": "2bc550274ecbb863a1853d64a82e85d44a0e888adb6c72d28a457cfe7080e81d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6534,7 +6534,7 @@
       "name": "<EXTERNAL>::snd_pcm_hw_free",
       "status": "written",
       "relative_path": "functions/0x417268.c",
-      "sha256": "c7392f48dd4b9a4cf8e7e4cc02e6a7605df6823076a91de5b45943c1171fb338",
+      "sha256": "31eaca212a348ab80b8184f4c5e81e64edf6302eeb6f940843c390fde8bcab82",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6565,7 +6565,7 @@
       "name": "<EXTERNAL>::snd_config_update",
       "status": "written",
       "relative_path": "functions/0x417270.c",
-      "sha256": "5f879bedda440fc295752704806b5d5f02aa831aca99426e6b3c8618d5c3af40",
+      "sha256": "514c0a67d0854047eb08a3294460ff1b23a6e5742ed80012ca96959e22275697",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6596,7 +6596,7 @@
       "name": "<EXTERNAL>::snd_ctl_pcm_prefer_subdevice",
       "status": "written",
       "relative_path": "functions/0x417278.c",
-      "sha256": "4066490bc8945ecc3b6fcd0af1bf49c1333f7820bae63f659876cb5b675e6bf7",
+      "sha256": "f25c5f84a3b1fc1649577d011388de764af1ff3f9c84a0735a55dd767074f405",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6627,7 +6627,7 @@
       "name": "<EXTERNAL>::snd_pcm_sw_params",
       "status": "written",
       "relative_path": "functions/0x417280.c",
-      "sha256": "991c46da1e4bcd2baca4c787d586a875fdd0a3adae97a722cacdd665d5fecd07",
+      "sha256": "1f969dc4ddbaad58ca55c58d37831b75ee6fa2135f7262db197578db05db20ee",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6658,7 +6658,7 @@
       "name": "<EXTERNAL>::snd_async_add_pcm_handler",
       "status": "written",
       "relative_path": "functions/0x417288.c",
-      "sha256": "71749294a06ac318a0eb554d8f2fc0da5d2c4005119de20216a48a450a239c3c",
+      "sha256": "88935d41429864df961222468a6989e5cf0d445ec6e0d08ae43c360447478cec",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6689,7 +6689,7 @@
       "name": "<EXTERNAL>::snd_ctl_elem_read",
       "status": "written",
       "relative_path": "functions/0x417290.c",
-      "sha256": "e31a2f9b72a0462f5f7082e91d8eb7ae1aa4560303e9781a9dc368ac28a7916e",
+      "sha256": "3c6b676821f9ab558e6c9a09e4195bb709aefe01bce66b2332356c451f12ad00",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6720,7 +6720,7 @@
       "name": "<EXTERNAL>::snd_ctl_pcm_next_device",
       "status": "written",
       "relative_path": "functions/0x417298.c",
-      "sha256": "8cd5450692bc23423a1183f8053e6666abd5895bc0360cc3a4490d9b2b4f847d",
+      "sha256": "ba3e429d966dba323cb1769e3fe04bcfaa16453ddbdd79449b14c6e421fa18b7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6751,7 +6751,7 @@
       "name": "<EXTERNAL>::snd_pcm_open",
       "status": "written",
       "relative_path": "functions/0x4172a0.c",
-      "sha256": "c3370ed5e7c06b019f9174033d1fdc55a126c7397c77b8eb372e2eb0b47089f1",
+      "sha256": "fd9e6b4171e19e6cc00d144a7b17fc8b1644e2047908142436663977754d3dbb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6782,7 +6782,7 @@
       "name": "<EXTERNAL>::snd_config_search_definition",
       "status": "written",
       "relative_path": "functions/0x4172b0.c",
-      "sha256": "78f362cbc8bcb5487b52eeb5128c7963ffa6f9943d46a108f3f59bf6813f9f19",
+      "sha256": "172927ead15ac25783c30d6f5b42607c7227fbee9d0158525d384d9d9b495415",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6813,7 +6813,7 @@
       "name": "<EXTERNAL>::__assert_fail",
       "status": "written",
       "relative_path": "functions/0x4172b8.c",
-      "sha256": "ad7e375832f3748c6aa7d777ef5735e7d91cbf88816991aefe11bce7204932a4",
+      "sha256": "b2024258505d211d8a4182c1ef57389e303e0e7107d2b3233eadc3cf28bf356b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6844,7 +6844,7 @@
       "name": "<EXTERNAL>::__errno_location",
       "status": "written",
       "relative_path": "functions/0x4172c0.c",
-      "sha256": "056db3f87312d5feee5e2df9dcc22941789da9c30db6869929f926290562a5e9",
+      "sha256": "2ab908b77208b550440b500d857d30e1d755f2f55442b8aac4185ca02395c2c5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6875,7 +6875,7 @@
       "name": "<EXTERNAL>::snd_ctl_hwdep_info",
       "status": "written",
       "relative_path": "functions/0x4172c8.c",
-      "sha256": "46e55eca810400514b63f1b7a55b48581c73e5a3f25be75518bcea61e0e39782",
+      "sha256": "60ca764432c39b30223c806cf53e617b775ae1a140332874846b68cb76e39150",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6906,7 +6906,7 @@
       "name": "<EXTERNAL>::snd_pcm_resume",
       "status": "written",
       "relative_path": "functions/0x4172d0.c",
-      "sha256": "8ab5928c147669b43f9f334f16fa09fcf1fad9f6de3419b5160d29d1ca82f7fe",
+      "sha256": "3d226dafd64d1b1f9fd54b0e967154324595166531ddd466ef90941adb86273c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6937,7 +6937,7 @@
       "name": "<EXTERNAL>::snd_pcm_avail_update",
       "status": "written",
       "relative_path": "functions/0x4172d8.c",
-      "sha256": "978599d0ef2c225d922ae66efe47a28af9256fe99f9d5da62d0514d513eafa7d",
+      "sha256": "ccf299c7c31c0fa341545fab43f3ba3e13cf905ed6824195013bf8e5c3b54c35",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6968,7 +6968,7 @@
       "name": "<EXTERNAL>::snd_pcm_prepare",
       "status": "written",
       "relative_path": "functions/0x4172e0.c",
-      "sha256": "e54a3a4dce1bbf3a3b18456cc7861cbbe8555cde0bde3461a22de553c67e37b4",
+      "sha256": "b89f491595a915167871ace2a1440a512bdb23844b4a032d70f2c3aa36d0e9f2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6999,7 +6999,7 @@
       "name": "<EXTERNAL>::snd_async_add_ctl_handler",
       "status": "written",
       "relative_path": "functions/0x4172e8.c",
-      "sha256": "89e0a5767ea31db86ce5c5b7bf8de7fdb2fd2c137606085b2656c781490ffef4",
+      "sha256": "a8e1921af42a80e93bc2ce0e362513e9a8af8acf44e45edc4e89e44a45b952b1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7030,7 +7030,7 @@
       "name": "<EXTERNAL>::snd_ctl_rawmidi_next_device",
       "status": "written",
       "relative_path": "functions/0x4172f0.c",
-      "sha256": "009d877261c6a4f4b21f725cb3280c295cb3b8603c4fc6693189475b9f84d80f",
+      "sha256": "90f5ba5857d750470a5ce0f7fda3ed9671e9fc76df184a1fdf760091d9467792",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7061,7 +7061,7 @@
       "name": "<EXTERNAL>::snd_pcm_pause",
       "status": "written",
       "relative_path": "functions/0x4172f8.c",
-      "sha256": "1e96afa90fd876635a302d2c3ddcb4fd32c41fc659d80329d37a4f87b4974edc",
+      "sha256": "dadd4e58ea5cac681bf0a86cd5b559b30d7497b7f180efb71e382ee4cce9d5bc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7092,7 +7092,7 @@
       "name": "<EXTERNAL>::unlink",
       "status": "written",
       "relative_path": "functions/0x417300.c",
-      "sha256": "f16ef2c824eb76055139501757fdbe32b0bdf730a1bf4d72cfa3b923577abaab",
+      "sha256": "f696d31cd2e157b7bfd0e70efe047f7c81713df61f4b77a815323a38a4d7ed69",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7123,7 +7123,7 @@
       "name": "<EXTERNAL>::snd_pcm_hwsync",
       "status": "written",
       "relative_path": "functions/0x417308.c",
-      "sha256": "3d89d8c874990da5668571ca07bc9b353806b7a6b624b2f86c87abd7e02ff5a5",
+      "sha256": "774f0ea23b8843837ce0ca86af4a8f862161533a6899cede640d1fbb6fa50c71",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7154,7 +7154,7 @@
       "name": "<EXTERNAL>::snd_ctl_close",
       "status": "written",
       "relative_path": "functions/0x417310.c",
-      "sha256": "541731920484f515ff5c320f68e8e9d7b8c2c39ec137b331c516183e2e67204a",
+      "sha256": "758d91ef3cf6e80081e2185d69d0e2085d5d754da416239587186e8cf525de71",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7185,7 +7185,7 @@
       "name": "<EXTERNAL>::fprintf",
       "status": "written",
       "relative_path": "functions/0x417318.c",
-      "sha256": "d3f3eee36ac33281310327fb9b63a43abb4a481208cd3c7f309b8200da45c5f0",
+      "sha256": "0651f7f03eb7a234f84d50b842be0241c90815d98e81f18fb9345f55fc4f897b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7216,7 +7216,7 @@
       "name": "<EXTERNAL>::snd_config_get_string",
       "status": "written",
       "relative_path": "functions/0x417320.c",
-      "sha256": "63cb3511198d2178686da2239da31fb8e8687c046b9786419f75bfc4d65260f4",
+      "sha256": "4c384fc74ea9731acd1d0c2d6aefd73ede01535bfc28de4f769b2aa6539cfe16",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"

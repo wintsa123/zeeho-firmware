@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::createPlatformVulkanInstance。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::createPlatformVulkanInstance
 // address: 0x128140

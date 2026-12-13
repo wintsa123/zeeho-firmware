@@ -1,3 +1,4 @@
+// 功能：调用 GetSbmInterfaceFrame 并返回其结果。
 // rea decompile_all
 // name: GetSbmInterfaceFrame
 // address: 0x103540

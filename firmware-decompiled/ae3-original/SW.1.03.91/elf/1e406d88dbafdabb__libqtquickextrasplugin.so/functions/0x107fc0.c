@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGradient::setStops。
 // rea decompile_all
 // name: <EXTERNAL>::QGradient::setStops
 // address: 0x107fc0

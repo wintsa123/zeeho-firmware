@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sched_get_priority_max。
 // rea decompile_all
 // name: <EXTERNAL>::sched_get_priority_max
 // address: 0x23a350

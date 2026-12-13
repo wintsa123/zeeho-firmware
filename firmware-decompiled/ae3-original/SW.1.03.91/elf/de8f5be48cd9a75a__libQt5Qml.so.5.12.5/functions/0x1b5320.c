@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocObjectWithMemberData。
 // rea decompile_all
 // name: QV4::MemoryManager::allocObjectWithMemberData
 // address: 0x1b5320

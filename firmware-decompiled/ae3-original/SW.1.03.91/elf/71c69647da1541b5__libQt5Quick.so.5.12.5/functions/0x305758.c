@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：设置 Selection。
 // rea decompile_all
 // name: QQuickTextInputPrivate::setSelection
 // address: 0x305758

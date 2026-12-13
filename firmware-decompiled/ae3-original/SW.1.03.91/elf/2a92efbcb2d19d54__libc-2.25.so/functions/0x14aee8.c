@@ -1,3 +1,4 @@
+// 功能：注册 printf_modifier。
 // rea decompile_all
 // name: register_printf_modifier
 // address: 0x14aee8

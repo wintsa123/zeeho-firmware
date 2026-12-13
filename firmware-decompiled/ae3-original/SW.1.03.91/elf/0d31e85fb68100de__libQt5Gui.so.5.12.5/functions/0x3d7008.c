@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformColorDialogHelper 的 currentColorChanged 信号。
 // rea decompile_all
 // name: QPlatformColorDialogHelper::currentColorChanged
 // address: 0x3d7008

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::net::NetManagerService::start。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::net::NetManagerService::start
 // address: 0x4091c0

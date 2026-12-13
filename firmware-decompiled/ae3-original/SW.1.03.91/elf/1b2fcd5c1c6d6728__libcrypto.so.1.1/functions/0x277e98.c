@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_X509_REQ_INFO 的调用。
 // rea decompile_all
 // name: i2d_re_X509_REQ_tbs
 // address: 0x277e98

@@ -1,3 +1,4 @@
+// 功能：QFileSystemWatcher：移除 Paths。
 // rea decompile_all
 // name: QFileSystemWatcher::removePaths
 // address: 0x27d01c

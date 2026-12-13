@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: OPENSSL_LH_strhash
 // address: 0x22c6b0

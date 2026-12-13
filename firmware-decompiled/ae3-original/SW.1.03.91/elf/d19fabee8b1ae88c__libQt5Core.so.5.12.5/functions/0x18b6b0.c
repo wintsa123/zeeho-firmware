@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exit。
 // rea decompile_all
 // name: QCoreApplication::exit
 // address: 0x18b6b0

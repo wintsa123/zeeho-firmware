@@ -1,3 +1,4 @@
+// 功能：QQuickTableView：设置 ContentWidth。
 // rea decompile_all
 // name: QQuickTableView::setContentWidth
 // address: 0x211da0

@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::notification::INotificationListener2>,std::allocator<std::weak_ptr<mmi::notification::INotificationListener2>>>::end
 // address: 0x19e07c

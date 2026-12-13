@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_upload 日志“Upload state reset by RAII”。
 // rea decompile_all
 // name: FUN_001764ac
 // address: 0x1764ac

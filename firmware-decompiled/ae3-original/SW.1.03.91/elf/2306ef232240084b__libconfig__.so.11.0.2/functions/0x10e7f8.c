@@ -1,3 +1,4 @@
+// 功能：构造 SettingNotFoundException 对象。
 // rea decompile_all
 // name: libconfig::SettingNotFoundException::SettingNotFoundException
 // address: 0x10e7f8

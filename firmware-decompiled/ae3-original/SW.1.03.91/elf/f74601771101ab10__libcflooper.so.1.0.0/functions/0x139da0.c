@@ -1,3 +1,4 @@
+// 功能：构造 _List_impl 对象。
 // rea decompile_all
 // name: std::__cxx11::_List_base<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::_List_impl::_List_impl
 // address: 0x139da0

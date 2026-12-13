@@ -1,3 +1,4 @@
+// 功能：CFPromise：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFPromise<std::vector<unsigned_char,std::allocator<unsigned_char>>>::setValue
 // address: 0x22ed20

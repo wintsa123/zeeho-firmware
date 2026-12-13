@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 0x48) + 0x2c) >> 1 & 1 的值。
 // rea decompile_all
 // name: QSGSimpleTextureNode::ownsTexture
 // address: 0x270bec

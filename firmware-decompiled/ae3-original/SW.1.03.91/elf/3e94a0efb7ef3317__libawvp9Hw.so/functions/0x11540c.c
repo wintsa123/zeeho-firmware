@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DWLMallocLinear2 的调用。
 // rea decompile_all
 // name: DWLMallocDispFrm
 // address: 0x11540c

@@ -1,3 +1,4 @@
+// 功能：QQmlTimer：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlTimer::metaObject
 // address: 0x356f0c

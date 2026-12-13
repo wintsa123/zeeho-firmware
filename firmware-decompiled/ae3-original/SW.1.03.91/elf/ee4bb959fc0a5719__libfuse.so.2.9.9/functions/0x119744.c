@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_fs_releasedir 的调用。
 // rea decompile_all
 // name: FUN_00119744
 // address: 0x119744

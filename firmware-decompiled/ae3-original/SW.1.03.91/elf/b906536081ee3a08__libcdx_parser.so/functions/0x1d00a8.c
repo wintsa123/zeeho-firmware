@@ -1,3 +1,4 @@
+// 功能：查找 PlsItemBySeqNum。
 // rea decompile_all
 // name: findPlsItemBySeqNum
 // address: 0x1d00a8

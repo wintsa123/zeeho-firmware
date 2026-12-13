@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：读取 TimeFormat。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::getTimeFormat
 // address: 0x1c7cc4

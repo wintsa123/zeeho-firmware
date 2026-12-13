@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_acl_opened、send_dm_acl_opened_ind 的调用。
 // rea decompile_all
 // name: dm_acl_callback_opened
 // address: 0x4d2c34

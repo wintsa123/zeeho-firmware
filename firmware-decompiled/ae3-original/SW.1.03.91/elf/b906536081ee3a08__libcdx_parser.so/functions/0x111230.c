@@ -1,3 +1,4 @@
+// 功能：初始化 GetBits。
 // rea decompile_all
 // name: initGetBits
 // address: 0x111230

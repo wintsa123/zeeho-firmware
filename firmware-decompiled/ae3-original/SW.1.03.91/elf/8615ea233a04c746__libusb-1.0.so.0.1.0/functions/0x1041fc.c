@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010cacc。
 // rea decompile_all
 // name: libusb_dev_mem_alloc
 // address: 0x1041fc

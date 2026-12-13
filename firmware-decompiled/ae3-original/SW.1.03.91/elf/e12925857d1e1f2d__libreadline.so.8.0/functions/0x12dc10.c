@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_free_undo_list、_hs_replace_history_data 的调用。
 // rea decompile_all
 // name: rl_free_undo_list
 // address: 0x12dc10

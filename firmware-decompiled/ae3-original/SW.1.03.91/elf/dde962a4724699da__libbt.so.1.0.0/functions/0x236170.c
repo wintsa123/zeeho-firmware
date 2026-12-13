@@ -1,3 +1,4 @@
+// 功能：将调用转交给 from_time_t。
 // rea decompile_all
 // name: std::chrono::_V2::system_clock::from_time_t
 // address: 0x236170

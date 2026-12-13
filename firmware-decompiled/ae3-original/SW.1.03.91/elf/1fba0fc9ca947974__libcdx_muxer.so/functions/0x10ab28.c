@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dinfGetDrefTagSize 的调用。
 // rea decompile_all
 // name: minfGetDinfTagSize
 // address: 0x10ab28

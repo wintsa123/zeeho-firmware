@@ -1,3 +1,4 @@
+// 功能：构造 JSCodeGen 对象。
 // rea decompile_all
 // name: QmlIR::JSCodeGen::JSCodeGen
 // address: 0x1af420

@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：更新 Polish。
 // rea decompile_all
 // name: QQuickTextInput::updatePolish
 // address: 0x3033bc

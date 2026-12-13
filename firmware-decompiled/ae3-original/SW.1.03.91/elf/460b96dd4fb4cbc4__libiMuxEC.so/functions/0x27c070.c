@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_free。
 // rea decompile_all
 // name: OCSP_RESPDATA_free
 // address: 0x27c070

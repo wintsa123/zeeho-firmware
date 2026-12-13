@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__fill_a<unsigned_short*,int>
 // address: 0x142d20

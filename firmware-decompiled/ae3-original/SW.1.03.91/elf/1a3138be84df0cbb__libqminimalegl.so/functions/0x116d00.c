@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainterPath::cubicTo。
 // rea decompile_all
 // name: <EXTERNAL>::QPainterPath::cubicTo
 // address: 0x116d00

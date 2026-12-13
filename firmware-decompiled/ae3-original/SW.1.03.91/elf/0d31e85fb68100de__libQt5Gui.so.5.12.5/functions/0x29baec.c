@@ -1,3 +1,4 @@
+// 功能：QTextFormatCollection：创建 ObjectIndex。
 // rea decompile_all
 // name: QTextFormatCollection::createObjectIndex
 // address: 0x29baec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nsd_ptcpClassExit，不传入参数。
 // rea decompile_all
 // name: nsd_ptcpClassExit
 // address: 0x101460

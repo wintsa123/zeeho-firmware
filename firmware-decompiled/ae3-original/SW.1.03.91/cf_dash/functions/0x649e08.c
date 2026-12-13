@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 ThemeData 日志“rcc load error”。
 // rea decompile_all
 // name: FUN_00649e08
 // address: 0x649e08

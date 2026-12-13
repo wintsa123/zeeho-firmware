@@ -1,3 +1,4 @@
+// 功能：QQuickPathSvg：添加 ToPath。
 // rea decompile_all
 // name: QQuickPathSvg::addToPath
 // address: 0x257808

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x48 处的字段。
 // rea decompile_all
 // name: blkid_partition_get_partno
 // address: 0x1180bc

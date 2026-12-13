@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: RSA_public_decrypt
 // address: 0x232ec8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 month。
 // rea decompile_all
 // name: QDate::month
 // address: 0x188010

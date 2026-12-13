@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setvbuf。
 // rea decompile_all
 // name: <EXTERNAL>::setvbuf
 // address: 0x403f90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilGo2Idle，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilGo2Idle
 // address: 0x23c7b0

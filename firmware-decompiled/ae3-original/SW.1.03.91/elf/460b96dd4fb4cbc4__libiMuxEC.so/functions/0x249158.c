@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_init、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: EVP_PKEY_CTX_dup
 // address: 0x249158

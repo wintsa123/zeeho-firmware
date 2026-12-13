@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset、free 的调用。
 // rea decompile_all
 // name: FUN_00da53e8
 // address: 0xda53e8

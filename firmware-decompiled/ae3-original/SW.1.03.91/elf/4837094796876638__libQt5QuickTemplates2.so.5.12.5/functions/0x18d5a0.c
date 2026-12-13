@@ -1,3 +1,4 @@
+// 功能：QQuickAction：判断是否为 Checked。
 // rea decompile_all
 // name: QQuickAction::isChecked
 // address: 0x18d5a0

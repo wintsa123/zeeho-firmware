@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：通知 LayoutDirectionChange。
 // rea decompile_all
 // name: QGuiApplicationPrivate::notifyLayoutDirectionChange
 // address: 0x209b18

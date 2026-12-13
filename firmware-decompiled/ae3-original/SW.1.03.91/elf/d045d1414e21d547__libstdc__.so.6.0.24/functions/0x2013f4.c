@@ -1,3 +1,4 @@
+// 功能：构造 moneypunct_byname 对象。
 // rea decompile_all
 // name: std::__cxx11::moneypunct_byname<wchar_t,false>::moneypunct_byname
 // address: 0x2013f4

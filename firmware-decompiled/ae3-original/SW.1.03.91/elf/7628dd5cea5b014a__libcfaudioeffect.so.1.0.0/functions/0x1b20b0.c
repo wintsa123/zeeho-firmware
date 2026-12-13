@@ -1,3 +1,4 @@
+// 功能：构造 AudioEffectHandler 对象。
 // rea decompile_all
 // name: mmi::audio::AudioEffectHandler::AudioEffectHandler
 // address: 0x1b20b0

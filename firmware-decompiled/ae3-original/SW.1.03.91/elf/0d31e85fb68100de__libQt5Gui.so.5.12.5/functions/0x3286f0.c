@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：绘制 StaticTextItem。
 // rea decompile_all
 // name: QBlitterPaintEngine::drawStaticTextItem
 // address: 0x3286f0

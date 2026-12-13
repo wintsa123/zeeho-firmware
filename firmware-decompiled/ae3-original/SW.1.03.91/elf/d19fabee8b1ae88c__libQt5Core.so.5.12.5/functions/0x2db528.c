@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 EnumOrFlag。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setEnumOrFlag
 // address: 0x2db528

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DataLinkServiceMain 日志“DataLinkManagerService starting...”。
 // rea decompile_all
 // name: FUN_00409ca0
 // address: 0x409ca0

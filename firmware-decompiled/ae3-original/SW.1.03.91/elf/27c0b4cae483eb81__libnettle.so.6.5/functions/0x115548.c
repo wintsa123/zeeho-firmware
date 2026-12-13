@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 nettle_md4_digest。
 // rea decompile_all
 // name: FUN_00115548
 // address: 0x115548

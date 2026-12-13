@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ScreenGeometryChange。
 // rea decompile_all
 // name: QWindowSystemInterface::handleScreenGeometryChange
 // address: 0x1f7e1c

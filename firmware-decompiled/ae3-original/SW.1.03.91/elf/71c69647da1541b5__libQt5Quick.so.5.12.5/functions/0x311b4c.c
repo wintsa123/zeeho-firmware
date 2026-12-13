@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 contentSizeChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::contentSizeChanged
 // address: 0x311b4c

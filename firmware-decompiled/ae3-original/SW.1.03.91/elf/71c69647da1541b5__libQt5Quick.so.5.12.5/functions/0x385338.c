@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStochasticState 的 nameChanged 信号。
 // rea decompile_all
 // name: QQuickStochasticState::nameChanged
 // address: 0x385338

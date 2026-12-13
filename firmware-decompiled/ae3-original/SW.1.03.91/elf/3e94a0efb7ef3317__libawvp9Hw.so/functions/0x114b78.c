@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ReadCoreFuse 的调用。
 // rea decompile_all
 // name: ReadCoreConfig
 // address: 0x114b78

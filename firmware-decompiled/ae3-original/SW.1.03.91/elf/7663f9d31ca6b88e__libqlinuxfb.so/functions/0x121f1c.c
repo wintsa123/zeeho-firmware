@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEventDispatcherUNIX::processEvents、QWindowSystemInterface::sendWindowSystemEvents 的调用。
 // rea decompile_all
 // name: FUN_00121f1c
 // address: 0x121f1c

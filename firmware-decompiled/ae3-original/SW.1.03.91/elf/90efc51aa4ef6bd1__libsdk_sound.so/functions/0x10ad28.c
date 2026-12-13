@@ -1,3 +1,4 @@
+// 功能：析构 AudioCapThread 对象。
 // rea decompile_all
 // name: AudioCapThread::~AudioCapThread
 // address: 0x10ad28

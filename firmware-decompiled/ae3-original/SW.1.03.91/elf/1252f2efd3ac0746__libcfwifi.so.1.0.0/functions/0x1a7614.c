@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<std::function<void(mmi::wifi::WiFiMode_const&)>>>::_S_on_swap
 // address: 0x1a7614

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 areSharing。
 // rea decompile_all
 // name: QOpenGLContext::areSharing
 // address: 0x1e1950

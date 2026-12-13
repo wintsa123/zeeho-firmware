@@ -1,3 +1,4 @@
+// 功能：构造 QQuickActionGroupAttached 对象。
 // rea decompile_all
 // name: QQuickActionGroupAttached::QQuickActionGroupAttached
 // address: 0x18fa90

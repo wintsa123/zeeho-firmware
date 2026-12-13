@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new、free 的调用。
 // rea decompile_all
 // name: FUN_00830c2c
 // address: 0x830c2c

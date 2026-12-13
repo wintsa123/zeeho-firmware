@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_dec_bit_logp、ec_enc_bit_logp 的调用。
 // rea decompile_all
 // name: FUN_00113404
 // address: 0x113404

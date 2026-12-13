@@ -1,3 +1,4 @@
+// 功能：发出 ThemeData 的 signalThemeChanged 信号。
 // rea decompile_all
 // name: ThemeData::signalThemeChanged
 // address: 0x6cadb0

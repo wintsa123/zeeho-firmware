@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libconfig_yyget_lineno、scanctx_current_filename 的调用。
 // rea decompile_all
 // name: FUN_001036cc
 // address: 0x1036cc

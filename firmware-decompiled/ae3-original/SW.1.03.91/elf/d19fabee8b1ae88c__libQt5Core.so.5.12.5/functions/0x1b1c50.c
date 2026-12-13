@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::truncate 的调用。
 // rea decompile_all
 // name: FUN_001b1c50
 // address: 0x1b1c50

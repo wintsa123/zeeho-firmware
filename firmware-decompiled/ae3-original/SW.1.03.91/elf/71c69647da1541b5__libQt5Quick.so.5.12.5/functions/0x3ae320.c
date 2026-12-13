@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPointerHandler::wantsPointerEvent、QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: FUN_003ae320
 // address: 0x3ae320

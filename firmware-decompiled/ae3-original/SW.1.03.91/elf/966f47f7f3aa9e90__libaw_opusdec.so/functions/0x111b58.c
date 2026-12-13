@@ -1,3 +1,4 @@
+// 功能：移除 doubling。
 // rea decompile_all
 // name: remove_doubling
 // address: 0x111b58

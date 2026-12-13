@@ -1,3 +1,4 @@
+// 功能：QPainterPathStroker：设置 MiterLimit。
 // rea decompile_all
 // name: QPainterPathStroker::setMiterLimit
 // address: 0x341b20

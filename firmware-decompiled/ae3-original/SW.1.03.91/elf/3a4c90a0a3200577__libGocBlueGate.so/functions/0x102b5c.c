@@ -1,3 +1,4 @@
+// 功能：加载 gocsdk_lib。
 // rea decompile_all
 // name: load_gocsdk_lib
 // address: 0x102b5c

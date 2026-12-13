@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：重置 TopMargin。
 // rea decompile_all
 // name: QQuickAnchors::resetTopMargin
 // address: 0x2ad280

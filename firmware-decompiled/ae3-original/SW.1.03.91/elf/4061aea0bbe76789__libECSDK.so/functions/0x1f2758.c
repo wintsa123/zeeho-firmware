@@ -1,3 +1,4 @@
+// 功能：析构 IECCallback 对象。
 // rea decompile_all
 // name: CarbitECSDK::IECCallback::~IECCallback
 // address: 0x1f2758

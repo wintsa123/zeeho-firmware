@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 GlyphRun。
 // rea decompile_all
 // name: QPainter::drawGlyphRun
 // address: 0x33f130

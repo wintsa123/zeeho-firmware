@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fgets_unlocked、fclose 的调用。
 // rea decompile_all
 // name: FUN_00484858
 // address: 0x484858

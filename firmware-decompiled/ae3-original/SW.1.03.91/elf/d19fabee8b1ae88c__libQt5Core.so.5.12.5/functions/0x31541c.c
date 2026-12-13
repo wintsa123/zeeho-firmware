@@ -1,3 +1,4 @@
+// 功能：QJsonArray：按下标访问元素。
 // rea decompile_all
 // name: QJsonArray::operator[]
 // address: 0x31541c

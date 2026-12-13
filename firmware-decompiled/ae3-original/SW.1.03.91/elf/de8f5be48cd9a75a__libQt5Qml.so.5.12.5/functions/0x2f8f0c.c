@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：查找 Property。
 // rea decompile_all
 // name: QQmlPropertyCache::findProperty
 // address: 0x2f8f0c

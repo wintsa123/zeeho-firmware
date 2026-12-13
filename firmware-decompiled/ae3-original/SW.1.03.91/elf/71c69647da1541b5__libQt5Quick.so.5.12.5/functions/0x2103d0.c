@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spacingChanged。
 // rea decompile_all
 // name: QQuickListView::spacingChanged
 // address: 0x2103d0

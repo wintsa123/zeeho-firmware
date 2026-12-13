@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrEventCreate，不传入参数。
 // rea decompile_all
 // name: CsrEventCreate
 // address: 0x241f90

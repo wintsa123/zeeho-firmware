@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASYNC_cleanup_thread。
 // rea decompile_all
 // name: <EXTERNAL>::ASYNC_cleanup_thread
 // address: 0x41d8e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9UpdateProbabilities、Vp9UpdateRefs 的调用。
 // rea decompile_all
 // name: VP9SyncAndOutput
 // address: 0x10cce0

@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 MaximumFlickVelocity。
 // rea decompile_all
 // name: QQuickFlickable::setMaximumFlickVelocity
 // address: 0x325ba4

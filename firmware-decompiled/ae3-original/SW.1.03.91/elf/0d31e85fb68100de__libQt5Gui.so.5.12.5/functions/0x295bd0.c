@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00290b74。
 // rea decompile_all
 // name: QTextInlineObject::textPosition
 // address: 0x295bd0

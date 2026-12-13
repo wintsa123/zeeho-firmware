@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_head 的调用。
 // rea decompile_all
 // name: (*&std::__get_helper<1ul,int(*)(_IO_FILE*)>(std::_Tuple_impl<1ul,int(*)(_IO_FILE*)>&))
 // address: 0x10b5a0

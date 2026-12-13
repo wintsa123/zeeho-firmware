@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::upgrade::ADDMUpgrade>::allocator
 // address: 0x22e1c0

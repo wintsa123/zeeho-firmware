@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_base 对象。
 // rea decompile_all
 // name: std::_Optional_base<int>::_Optional_base<int,false>
 // address: 0x163990

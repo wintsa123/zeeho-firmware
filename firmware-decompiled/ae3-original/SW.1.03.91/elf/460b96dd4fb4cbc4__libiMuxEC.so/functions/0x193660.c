@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pair_record_get_host_id，不传入参数。
 // rea decompile_all
 // name: pair_record_get_host_id
 // address: 0x193660

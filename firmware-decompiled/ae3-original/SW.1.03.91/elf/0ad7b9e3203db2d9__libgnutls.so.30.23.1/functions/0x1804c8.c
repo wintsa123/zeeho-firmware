@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_decode_simple_der、asn1_decode_simple_ber 的调用。
 // rea decompile_all
 // name: FUN_001804c8
 // address: 0x1804c8

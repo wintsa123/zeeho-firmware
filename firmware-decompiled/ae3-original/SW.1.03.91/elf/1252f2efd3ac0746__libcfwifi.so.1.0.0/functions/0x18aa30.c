@@ -1,3 +1,4 @@
+// 功能：析构 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::wifi::P2pGoProfile>::~CFPromise
 // address: 0x18aa30

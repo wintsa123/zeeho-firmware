@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __chk_fail、memcpy 的调用。
 // rea decompile_all
 // name: __mempcpy_chk
 // address: 0x1d68a0

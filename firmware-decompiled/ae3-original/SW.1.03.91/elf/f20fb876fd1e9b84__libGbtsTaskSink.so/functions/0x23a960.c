@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtConverterDeserialiseBtTypedAddr，不传入参数。
 // rea decompile_all
 // name: CsrBtConverterDeserialiseBtTypedAddr
 // address: 0x23a960

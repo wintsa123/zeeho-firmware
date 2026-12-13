@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00167cd4。
 // rea decompile_all
 // name: gcry_mpi_new
 // address: 0x10c33c

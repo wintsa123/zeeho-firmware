@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::upgrade::UpgradeSubFileInfo_const*,std::vector<mmi::upgrade::UpgradeSubFileInfo,std::allocator<mmi::upgrade::UpgradeSubFileInfo>>>::base
 // address: 0x25a5b8

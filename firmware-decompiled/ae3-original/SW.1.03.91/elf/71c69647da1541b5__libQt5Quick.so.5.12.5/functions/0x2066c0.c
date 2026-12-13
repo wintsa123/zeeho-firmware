@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlOpenMetaObjectType::propertyOffset。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlOpenMetaObjectType::propertyOffset
 // address: 0x2066c0

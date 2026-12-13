@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_error、compspec_create 的调用。
 // rea decompile_all
 // name: compgen_builtin
 // address: 0x474c2c

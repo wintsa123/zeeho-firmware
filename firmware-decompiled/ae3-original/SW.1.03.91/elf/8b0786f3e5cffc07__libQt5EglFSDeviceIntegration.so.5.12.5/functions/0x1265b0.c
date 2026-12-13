@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::frameStrutEventsEnabled。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::frameStrutEventsEnabled
 // address: 0x1265b0

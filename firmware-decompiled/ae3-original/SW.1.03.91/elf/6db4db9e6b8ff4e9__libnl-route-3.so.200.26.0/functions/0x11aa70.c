@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_route_nh_set_weight，不传入参数。
 // rea decompile_all
 // name: rtnl_route_nh_set_weight
 // address: 0x11aa70

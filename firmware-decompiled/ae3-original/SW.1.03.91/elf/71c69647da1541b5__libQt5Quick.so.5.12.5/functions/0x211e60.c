@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextFormat::hasProperty。
 // rea decompile_all
 // name: <EXTERNAL>::QTextFormat::hasProperty
 // address: 0x211e60

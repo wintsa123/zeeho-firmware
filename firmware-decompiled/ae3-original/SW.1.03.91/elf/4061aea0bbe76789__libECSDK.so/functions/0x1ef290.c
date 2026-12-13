@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSInterface_setPortNumber，不传入参数。
 // rea decompile_all
 // name: mDNSInterface_setPortNumber
 // address: 0x1ef290

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_REQ_set_extension_nids
 // address: 0x2c7fe0

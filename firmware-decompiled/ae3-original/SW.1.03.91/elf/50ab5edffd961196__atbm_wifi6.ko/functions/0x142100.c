@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、rate_control_put 的调用。
 // rea decompile_all
 // name: rate_control_deinitialize
 // address: 0x142100

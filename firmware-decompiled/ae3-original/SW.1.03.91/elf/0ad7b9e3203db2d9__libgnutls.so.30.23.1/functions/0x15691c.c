@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_trust_list_get_issuer。
 // rea decompile_all
 // name: gnutls_certificate_get_issuer
 // address: 0x15691c

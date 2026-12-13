@@ -1,3 +1,4 @@
+// 功能：构造 CurlGlobalInit 对象。
 // rea decompile_all
 // name: mmi::utils::CurlGlobalInit::CurlGlobalInit
 // address: 0x12b0d4

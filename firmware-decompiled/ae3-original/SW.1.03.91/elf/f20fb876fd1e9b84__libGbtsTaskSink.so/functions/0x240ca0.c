@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtUtilPendingMsgCompleteFromPsm，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtUtilPendingMsgCompleteFromPsm
 // address: 0x240ca0

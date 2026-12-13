@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
 // rea decompile_all
 // name: snd_ctl_elem_id_get_numid
 // address: 0x1478f4

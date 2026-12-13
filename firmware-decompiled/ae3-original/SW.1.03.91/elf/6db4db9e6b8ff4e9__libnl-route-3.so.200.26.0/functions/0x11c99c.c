@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 flnl_request_get_fwmark、flnl_request_get_tos 的调用。
 // rea decompile_all
 // name: flnl_lookup_build_request
 // address: 0x11c99c

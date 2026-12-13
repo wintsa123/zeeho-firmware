@@ -1,3 +1,4 @@
+// 功能：将调用转交给 WavpackGetNumSamples，不传入参数。
 // rea decompile_all
 // name: WavpackGetNumSamples
 // address: 0x101480

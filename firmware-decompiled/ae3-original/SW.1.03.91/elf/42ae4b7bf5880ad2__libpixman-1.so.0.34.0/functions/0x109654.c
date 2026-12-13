@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_format_supported_source 的调用。
 // rea decompile_all
 // name: pixman_format_supported_destination
 // address: 0x109654

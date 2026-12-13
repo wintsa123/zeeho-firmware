@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_dump。
 // rea decompile_all
 // name: FUN_00103000
 // address: 0x103000

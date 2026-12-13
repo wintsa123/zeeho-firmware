@@ -1,3 +1,4 @@
+// 功能：读取 QQuickScrollBar 的尺寸。
 // rea decompile_all
 // name: QQuickScrollBar::size
 // address: 0x1c0398

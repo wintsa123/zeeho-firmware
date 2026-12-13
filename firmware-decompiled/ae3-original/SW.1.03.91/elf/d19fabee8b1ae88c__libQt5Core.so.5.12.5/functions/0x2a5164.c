@@ -1,3 +1,4 @@
+// 功能：QItemSelectionModel：判断是否为 RowSelected。
 // rea decompile_all
 // name: QItemSelectionModel::isRowSelected
 // address: 0x2a5164

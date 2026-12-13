@@ -1,3 +1,4 @@
+// 功能：读取 check_suc。
 // rea decompile_all
 // name: get_check_suc
 // address: 0x10e3d0

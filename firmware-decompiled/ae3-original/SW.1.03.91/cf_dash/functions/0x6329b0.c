@@ -1,3 +1,4 @@
+// 功能：调用 SettingData::is24HourFormatChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006329b0
 // address: 0x6329b0

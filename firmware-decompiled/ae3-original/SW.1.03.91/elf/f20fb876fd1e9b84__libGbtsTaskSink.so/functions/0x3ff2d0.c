@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003fe8a0。
 // rea decompile_all
 // name: CsrBtCmPropagateEncryptIndStatusEvents
 // address: 0x3ff2d0

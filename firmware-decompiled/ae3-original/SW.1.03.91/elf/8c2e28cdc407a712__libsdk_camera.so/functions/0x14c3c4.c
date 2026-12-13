@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdk_log_tag_print、config_get_weith 的调用。
 // rea decompile_all
 // name: dvr_factory::recordInit
 // address: 0x14c3c4

@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：执行递增操作。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::pair<std::__cxx11::string,std::__cxx11::string>*,std::vector<std::pair<std::__cxx11::string,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string,std::__cxx11::string>>>>::operator++
 // address: 0x10c148

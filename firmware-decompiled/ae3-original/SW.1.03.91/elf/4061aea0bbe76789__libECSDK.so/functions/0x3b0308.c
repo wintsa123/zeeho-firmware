@@ -1,3 +1,4 @@
+// 功能：stdio_sync_filebuf：执行赋值操作。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<wchar_t,std::char_traits<wchar_t>>::operator=
 // address: 0x3b0308

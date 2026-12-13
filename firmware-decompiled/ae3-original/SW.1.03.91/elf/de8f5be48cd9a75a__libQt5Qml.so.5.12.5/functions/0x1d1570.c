@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlJS::Lexer::isLineTerminator 的调用。
 // rea decompile_all
 // name: FUN_001d1570
 // address: 0x1d1570

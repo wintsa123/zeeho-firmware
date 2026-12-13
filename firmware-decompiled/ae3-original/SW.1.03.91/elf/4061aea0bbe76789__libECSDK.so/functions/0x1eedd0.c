@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSandbox。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isSandbox
 // address: 0x1eedd0

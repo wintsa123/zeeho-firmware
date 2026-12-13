@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 0xc。
 // rea decompile_all
 // name: switchD_00449858::caseD_0
 // address: 0x449318

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::terminate。
 // rea decompile_all
 // name: <EXTERNAL>::std::terminate
 // address: 0x407280

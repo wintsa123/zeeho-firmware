@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetGapSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetGapSetting
 // address: 0x1fc030

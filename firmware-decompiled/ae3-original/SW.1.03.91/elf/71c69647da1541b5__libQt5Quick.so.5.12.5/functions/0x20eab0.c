@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontMetrics::width。
 // rea decompile_all
 // name: <EXTERNAL>::QFontMetrics::width
 // address: 0x20eab0

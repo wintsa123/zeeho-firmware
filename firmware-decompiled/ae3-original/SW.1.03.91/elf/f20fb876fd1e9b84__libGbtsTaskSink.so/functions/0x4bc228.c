@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrSchedMessagePut。
 // rea decompile_all
 // name: Send_SDP_Message
 // address: 0x4bc228

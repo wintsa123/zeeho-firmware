@@ -1,3 +1,4 @@
+// 功能：QCursor：设置 Pos。
 // rea decompile_all
 // name: QCursor::setPos
 // address: 0x2168e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_DivFix、memcmp 的调用。
 // rea decompile_all
 // name: FUN_0015c6cc
 // address: 0x15c6cc

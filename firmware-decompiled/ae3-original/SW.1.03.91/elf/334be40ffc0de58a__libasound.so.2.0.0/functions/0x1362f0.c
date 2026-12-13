@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_drop_input_buffer，不传入参数。
 // rea decompile_all
 // name: snd_seq_drop_input_buffer
 // address: 0x1362f0

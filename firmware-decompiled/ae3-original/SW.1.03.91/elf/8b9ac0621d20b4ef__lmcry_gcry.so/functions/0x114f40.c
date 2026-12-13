@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplPrintList，不传入参数。
 // rea decompile_all
 // name: tplPrintList
 // address: 0x114f40

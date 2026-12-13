@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QScreen::setOrientationUpdateMask。
 // rea decompile_all
 // name: <EXTERNAL>::QScreen::setOrientationUpdateMask
 // address: 0x20b900

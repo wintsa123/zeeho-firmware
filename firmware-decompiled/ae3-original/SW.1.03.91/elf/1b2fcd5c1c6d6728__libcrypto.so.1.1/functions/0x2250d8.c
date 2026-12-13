@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_assign、EC_KEY_up_ref 的调用。
 // rea decompile_all
 // name: EVP_PKEY_set1_EC_KEY
 // address: 0x2250d8

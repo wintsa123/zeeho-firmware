@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_007350a8 是否为空。
 // rea decompile_all
 // name: ap_is_cind_checker
 // address: 0x269114

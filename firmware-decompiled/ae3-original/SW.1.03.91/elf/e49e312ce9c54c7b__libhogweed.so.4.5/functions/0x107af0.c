@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_mpz_set_sexp，不传入参数。
 // rea decompile_all
 // name: nettle_mpz_set_sexp
 // address: 0x107af0

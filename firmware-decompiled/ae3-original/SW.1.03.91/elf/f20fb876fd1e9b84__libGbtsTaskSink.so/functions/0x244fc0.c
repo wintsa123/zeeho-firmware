@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattSdsRestoreHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtGattSdsRestoreHandler
 // address: 0x244fc0

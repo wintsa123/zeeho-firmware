@@ -1,3 +1,4 @@
+// 功能：析构 QSGRendererInterface 对象。
 // rea decompile_all
 // name: QSGRendererInterface::~QSGRendererInterface
 // address: 0x262788

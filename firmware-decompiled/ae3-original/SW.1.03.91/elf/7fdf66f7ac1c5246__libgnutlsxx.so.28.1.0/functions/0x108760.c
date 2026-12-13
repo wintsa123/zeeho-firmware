@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_session_set_verify_cert。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_session_set_verify_cert
 // address: 0x108760

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlContext::setContextProperty。
 // rea decompile_all
 // name: FUN_002185f4
 // address: 0x2185f4

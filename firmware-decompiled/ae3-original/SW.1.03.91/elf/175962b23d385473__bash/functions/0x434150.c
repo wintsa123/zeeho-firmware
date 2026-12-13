@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 remember_args、dispose_words 的调用。
 // rea decompile_all
 // name: pop_dollar_vars
 // address: 0x434150

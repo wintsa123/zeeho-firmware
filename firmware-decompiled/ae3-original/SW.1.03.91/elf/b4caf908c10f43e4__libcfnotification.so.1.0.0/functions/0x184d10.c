@@ -1,3 +1,4 @@
+// 功能：vector：访问末尾元素。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::notification::INotificationListener2>,std::allocator<std::weak_ptr<mmi::notification::INotificationListener2>>>::back
 // address: 0x184d10

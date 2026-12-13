@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_query。
 // rea decompile_all
 // name: adb_query
 // address: 0x1ea530

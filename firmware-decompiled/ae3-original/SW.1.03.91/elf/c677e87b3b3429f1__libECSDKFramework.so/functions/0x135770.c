@@ -1,3 +1,4 @@
+// 功能：ECAsyncEventBase：停止 Thread。
 // rea decompile_all
 // name: ECAsyncEventBase::stopThread
 // address: 0x135770

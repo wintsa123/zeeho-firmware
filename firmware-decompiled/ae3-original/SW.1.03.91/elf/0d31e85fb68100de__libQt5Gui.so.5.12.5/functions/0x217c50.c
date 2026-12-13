@@ -1,3 +1,4 @@
+// 功能：析构 QFocusEvent 对象。
 // rea decompile_all
 // name: QFocusEvent::~QFocusEvent
 // address: 0x217c50

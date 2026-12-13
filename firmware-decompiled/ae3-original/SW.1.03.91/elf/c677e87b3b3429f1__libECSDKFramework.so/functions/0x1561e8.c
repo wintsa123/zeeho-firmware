@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 PhoneAudioInterrupt 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::onPhoneAudioInterrupt
 // address: 0x1561e8

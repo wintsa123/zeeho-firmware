@@ -1,3 +1,4 @@
+// 功能：QQuickSlider：处理 Changed。
 // rea decompile_all
 // name: QQuickSlider::handleChanged
 // address: 0x184480

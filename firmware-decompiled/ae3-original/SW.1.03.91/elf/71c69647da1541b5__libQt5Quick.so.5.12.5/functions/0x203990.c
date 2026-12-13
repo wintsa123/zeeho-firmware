@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDoubleValidator::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QDoubleValidator::qt_metacall
 // address: 0x203990

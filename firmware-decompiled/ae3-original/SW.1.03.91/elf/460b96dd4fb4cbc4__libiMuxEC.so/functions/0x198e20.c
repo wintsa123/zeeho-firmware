@@ -1,3 +1,4 @@
+// 功能：将调用转交给 debug_plist_real，不传入参数。
 // rea decompile_all
 // name: debug_plist_real
 // address: 0x198e20

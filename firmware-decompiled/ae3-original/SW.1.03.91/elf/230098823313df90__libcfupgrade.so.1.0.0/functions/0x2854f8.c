@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::chrono::_V2::system_clock::now 的调用。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::wait_for<long,std::ratio<1l,1000l>>
 // address: 0x2854f8

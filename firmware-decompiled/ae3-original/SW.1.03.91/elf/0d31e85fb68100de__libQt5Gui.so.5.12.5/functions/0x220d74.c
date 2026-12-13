@@ -1,3 +1,4 @@
+// 功能：构造 QKeyMapper 对象。
 // rea decompile_all
 // name: QKeyMapper::QKeyMapper
 // address: 0x220d74

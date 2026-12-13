@@ -1,3 +1,4 @@
+// 功能：UDSDeviceUpgrade：发送 EraseRequest。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::sendEraseRequest
 // address: 0x22dbb0

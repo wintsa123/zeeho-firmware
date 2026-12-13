@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_group_set_layer 的调用。
 // rea decompile_all
 // name: egl_color_buffer_group_create
 // address: 0x3097c0

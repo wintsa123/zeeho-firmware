@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、__libc_fatal 的调用。
 // rea decompile_all
 // name: FUN_001d58d0
 // address: 0x1d58d0

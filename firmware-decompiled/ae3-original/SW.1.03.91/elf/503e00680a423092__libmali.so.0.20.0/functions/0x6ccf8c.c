@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&PTR_LAB_013b9f60)[param_1 & 0xffffffff] 的值。
 // rea decompile_all
 // name: FUN_006ccf8c
 // address: 0x6ccf8c

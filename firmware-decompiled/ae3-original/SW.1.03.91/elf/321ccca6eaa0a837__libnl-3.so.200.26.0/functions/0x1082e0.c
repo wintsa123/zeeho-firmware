@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nlmsg_total_size，不传入参数。
 // rea decompile_all
 // name: nlmsg_total_size
 // address: 0x1082e0

@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：设置 BlinkingCursorEnabled。
 // rea decompile_all
 // name: QQuickTextInputPrivate::setBlinkingCursorEnabled
 // address: 0x304844

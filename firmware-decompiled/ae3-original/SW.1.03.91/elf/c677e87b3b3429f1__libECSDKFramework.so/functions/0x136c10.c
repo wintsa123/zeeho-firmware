@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTickCount，不传入参数。
 // rea decompile_all
 // name: ECSDKFrameWork::ECUtil::getTickCount
 // address: 0x136c10

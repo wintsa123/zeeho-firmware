@@ -1,3 +1,4 @@
+// 功能：new_allocator：分配元素存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<mmi::input::KeyCode_const,unsigned_char>>>::allocate
 // address: 0x1585c0

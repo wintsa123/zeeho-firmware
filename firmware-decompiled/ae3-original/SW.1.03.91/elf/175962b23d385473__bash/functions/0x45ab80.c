@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_completion_matches、strlen 的调用。
 // rea decompile_all
 // name: bash_default_completion
 // address: 0x45ab80

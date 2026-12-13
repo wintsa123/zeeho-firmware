@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filterKeyEvent。
 // rea decompile_all
 // name: QQuickItemPrivate::filterKeyEvent
 // address: 0x203b70

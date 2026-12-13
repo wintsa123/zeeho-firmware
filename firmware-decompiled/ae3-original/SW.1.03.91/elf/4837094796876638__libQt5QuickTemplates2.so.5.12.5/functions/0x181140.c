@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hoverMoveEvent。
 // rea decompile_all
 // name: QQuickControl::hoverMoveEvent
 // address: 0x181140

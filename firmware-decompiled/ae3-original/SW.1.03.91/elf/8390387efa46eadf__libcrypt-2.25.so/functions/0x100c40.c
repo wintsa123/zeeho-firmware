@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_alloca_cutoff。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_alloca_cutoff
 // address: 0x100c40

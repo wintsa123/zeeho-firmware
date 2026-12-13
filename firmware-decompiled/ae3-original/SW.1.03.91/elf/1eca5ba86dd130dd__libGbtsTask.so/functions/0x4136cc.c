@@ -1,3 +1,4 @@
+// 功能：按字段序列化 ATT_FIND_INFO_CFM_T 消息。
 // rea decompile_all
 // name: ATT_FIND_INFO_CFM_TSer
 // address: 0x4136cc

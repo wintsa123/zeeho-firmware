@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0026f854。
 // rea decompile_all
 // name: QUrl::path
 // address: 0x26bce0

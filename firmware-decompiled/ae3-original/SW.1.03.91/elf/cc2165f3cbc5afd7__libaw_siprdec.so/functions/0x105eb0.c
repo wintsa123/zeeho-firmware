@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 param_1 + 0x50 处的函数指针间接调用。
 // rea decompile_all
 // name: AudioSIPRra_decode_getchannels
 // address: 0x105eb0

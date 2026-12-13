@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::forward_as_tuple<cfcp_adv_channel_t>
 // address: 0x1b2ec8

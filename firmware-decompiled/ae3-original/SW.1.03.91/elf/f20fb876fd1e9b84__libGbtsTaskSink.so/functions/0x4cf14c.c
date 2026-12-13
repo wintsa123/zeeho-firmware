@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DAT_007364d2 执行掩码为 0xddff 的按位与操作。
 // rea decompile_all
 // name: LYM_ULP_Store_Local_Supported_Features
 // address: 0x4cf14c

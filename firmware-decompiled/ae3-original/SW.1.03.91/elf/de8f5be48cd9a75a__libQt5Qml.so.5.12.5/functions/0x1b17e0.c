@@ -1,3 +1,4 @@
+// 功能：将调用转交给 customStringConverter。
 // rea decompile_all
 // name: QQmlMetaType::customStringConverter
 // address: 0x1b17e0

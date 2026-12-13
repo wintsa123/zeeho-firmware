@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00310a80。
 // rea decompile_all
 // name: CRYPTO_secure_malloc_initialized
 // address: 0x22f60c

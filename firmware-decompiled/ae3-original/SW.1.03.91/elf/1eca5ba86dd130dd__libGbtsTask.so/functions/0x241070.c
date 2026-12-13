@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfp_get_connection_addr_by_index，不传入参数。
 // rea decompile_all
 // name: hfp_get_connection_addr_by_index
 // address: 0x241070

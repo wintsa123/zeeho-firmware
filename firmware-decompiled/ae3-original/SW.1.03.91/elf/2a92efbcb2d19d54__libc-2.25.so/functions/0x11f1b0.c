@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _dl_find_dso_for_object。
 // rea decompile_all
 // name: <EXTERNAL>::_dl_find_dso_for_object
 // address: 0x11f1b0

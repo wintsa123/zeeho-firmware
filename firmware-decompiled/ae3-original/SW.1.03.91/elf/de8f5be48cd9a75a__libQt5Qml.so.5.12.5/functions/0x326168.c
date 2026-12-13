@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003260a4。
 // rea decompile_all
 // name: QV8Engine::registrationMutex
 // address: 0x326168

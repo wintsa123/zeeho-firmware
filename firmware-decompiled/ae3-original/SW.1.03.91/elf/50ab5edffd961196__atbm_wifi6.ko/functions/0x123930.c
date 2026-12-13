@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_stop_queues_by_reason 的调用。
 // rea decompile_all
 // name: ieee80211_stop_queues
 // address: 0x123930

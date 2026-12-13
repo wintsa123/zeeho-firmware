@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock_guard、load 的调用。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::flushPendingData
 // address: 0x1fecf4

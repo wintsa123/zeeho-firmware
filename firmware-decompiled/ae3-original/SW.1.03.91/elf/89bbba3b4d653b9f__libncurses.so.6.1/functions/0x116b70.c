@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flash_sp。
 // rea decompile_all
 // name: flash
 // address: 0x116b70

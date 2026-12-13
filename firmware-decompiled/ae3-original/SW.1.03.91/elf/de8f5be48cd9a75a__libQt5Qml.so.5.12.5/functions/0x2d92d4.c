@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType、resolveCompositeBaseType 的调用。
 // rea decompile_all
 // name: QQmlType::attachedPropertiesType
 // address: 0x2d92d4

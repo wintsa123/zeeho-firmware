@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_psk_server_get_username。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_psk_server_get_username
 // address: 0x108920

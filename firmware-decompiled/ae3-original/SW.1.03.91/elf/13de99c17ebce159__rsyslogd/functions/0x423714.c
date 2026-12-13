@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cstrConstruct、cstrAppendChar 的调用。
 // rea decompile_all
 // name: FUN_00423714
 // address: 0x423714

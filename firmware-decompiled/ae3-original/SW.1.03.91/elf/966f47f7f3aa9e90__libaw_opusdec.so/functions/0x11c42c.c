@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_resampler_init 的调用。
 // rea decompile_all
 // name: FUN_0011c42c
 // address: 0x11c42c

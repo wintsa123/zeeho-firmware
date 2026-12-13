@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRfcRegisterCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRfcRegisterCfmHandler
 // address: 0x23fa20

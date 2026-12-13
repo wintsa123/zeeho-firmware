@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __vsyslog_chk，不传入参数。
 // rea decompile_all
 // name: __syslog_chk
 // address: 0x1c5840

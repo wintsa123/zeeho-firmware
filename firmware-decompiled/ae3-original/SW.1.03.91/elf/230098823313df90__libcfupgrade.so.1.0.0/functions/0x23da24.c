@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 ClientAfterSocUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyClientAfterSocUpgrade
 // address: 0x23da24

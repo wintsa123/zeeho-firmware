@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonValue::toDouble。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonValue::toDouble
 // address: 0x127b90

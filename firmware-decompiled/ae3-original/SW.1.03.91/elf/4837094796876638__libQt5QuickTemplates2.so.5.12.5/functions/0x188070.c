@@ -1,3 +1,4 @@
+// 功能：QQuickMenu：移除 Action。
 // rea decompile_all
 // name: QQuickMenu::removeAction
 // address: 0x188070

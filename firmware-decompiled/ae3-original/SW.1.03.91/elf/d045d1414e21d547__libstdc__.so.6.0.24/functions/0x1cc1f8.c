@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::auto_ptr<std::Catalog_info>::release
 // address: 0x1cc1f8

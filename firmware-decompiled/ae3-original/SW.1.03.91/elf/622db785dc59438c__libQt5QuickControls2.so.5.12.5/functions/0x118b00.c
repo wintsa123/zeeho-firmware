@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileSelectorPrivate::selectionHelper。
 // rea decompile_all
 // name: <EXTERNAL>::QFileSelectorPrivate::selectionHelper
 // address: 0x118b00

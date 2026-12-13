@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmServiceManagerProvider，不传入参数。
 // rea decompile_all
 // name: CsrBtCmServiceManagerProvider
 // address: 0x236d20

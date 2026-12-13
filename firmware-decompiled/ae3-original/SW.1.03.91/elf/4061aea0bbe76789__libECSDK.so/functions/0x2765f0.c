@@ -1,3 +1,4 @@
+// 功能：将调用转交给 utf8nsize_lazy。
 // rea decompile_all
 // name: utf8size_lazy
 // address: 0x2765f0

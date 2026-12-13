@@ -1,3 +1,4 @@
+// 功能：RecordCamera：设置 MaxKeyFrameInterval。
 // rea decompile_all
 // name: RecordCamera::setMaxKeyFrameInterval
 // address: 0x1438a0

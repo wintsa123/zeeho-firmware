@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DWLWriteReg。
 // rea decompile_all
 // name: DWLWriteReg
 // address: 0x103e80

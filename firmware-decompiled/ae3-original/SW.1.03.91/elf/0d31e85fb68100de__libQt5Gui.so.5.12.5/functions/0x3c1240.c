@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStandardItem::flags、QStandardItem::setFlags 的调用。
 // rea decompile_all
 // name: FUN_003c1240
 // address: 0x3c1240

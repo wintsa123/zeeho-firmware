@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_decode_pulses，不传入参数。
 // rea decompile_all
 // name: silk_decode_pulses
 // address: 0x105f80

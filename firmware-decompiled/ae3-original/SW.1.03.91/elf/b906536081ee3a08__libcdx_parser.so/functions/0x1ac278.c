@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MpgOpenFindNextStartCode、MpgReadFindStartCode 的调用。
 // rea decompile_all
 // name: MpgReadJudgePacket
 // address: 0x1ac278

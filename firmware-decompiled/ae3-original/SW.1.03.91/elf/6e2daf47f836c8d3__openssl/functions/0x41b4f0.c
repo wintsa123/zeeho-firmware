@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_set1_RSA。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_set1_RSA
 // address: 0x41b4f0

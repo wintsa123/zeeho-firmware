@@ -1,3 +1,4 @@
+// 功能：调用 sk_new_null 并返回其结果。
 // rea decompile_all
 // name: sk_new_null
 // address: 0x197460

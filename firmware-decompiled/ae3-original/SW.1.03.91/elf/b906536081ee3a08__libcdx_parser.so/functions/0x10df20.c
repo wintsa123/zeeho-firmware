@@ -1,3 +1,4 @@
+// 功能：调用 BSWAP32 并返回其结果。
 // rea decompile_all
 // name: BSWAP32
 // address: 0x10df20

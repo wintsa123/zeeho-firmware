@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markGeometryDirtyAndUpdate。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::markGeometryDirtyAndUpdate
 // address: 0x2058d0

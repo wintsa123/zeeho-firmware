@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegExp::escape 的调用。
 // rea decompile_all
 // name: qt_regexp_toCanonical
 // address: 0x1ed95c

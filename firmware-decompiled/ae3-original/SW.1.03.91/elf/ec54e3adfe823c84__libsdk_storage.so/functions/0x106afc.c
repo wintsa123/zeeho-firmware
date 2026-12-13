@@ -1,3 +1,4 @@
+// 功能：NetlinkManager：读取 Broadcaster。
 // rea decompile_all
 // name: NetlinkManager::getBroadcaster
 // address: 0x106afc

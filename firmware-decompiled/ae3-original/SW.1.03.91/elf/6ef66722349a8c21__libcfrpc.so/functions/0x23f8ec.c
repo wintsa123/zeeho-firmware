@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::pair<std::__cxx11::string_const,std::shared_ptr<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>>&>
 // address: 0x23f8ec

@@ -1,3 +1,4 @@
+// 功能：判断是否为 Incomming。
 // rea decompile_all
 // name: is_Incomming
 // address: 0x35b600

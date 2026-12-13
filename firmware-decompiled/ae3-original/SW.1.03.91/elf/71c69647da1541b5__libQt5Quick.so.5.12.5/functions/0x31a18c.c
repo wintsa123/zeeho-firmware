@@ -1,3 +1,4 @@
+// 功能：QQuickImageBase：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickImageBase::metaObject
 // address: 0x31a18c

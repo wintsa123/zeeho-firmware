@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_record_discard_queued。
 // rea decompile_all
 // name: FUN_00139680
 // address: 0x139680

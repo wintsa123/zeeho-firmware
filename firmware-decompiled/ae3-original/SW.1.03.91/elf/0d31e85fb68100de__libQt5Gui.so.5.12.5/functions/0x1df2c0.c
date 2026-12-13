@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUuid::isNull。
 // rea decompile_all
 // name: <EXTERNAL>::QUuid::isNull
 // address: 0x1df2c0

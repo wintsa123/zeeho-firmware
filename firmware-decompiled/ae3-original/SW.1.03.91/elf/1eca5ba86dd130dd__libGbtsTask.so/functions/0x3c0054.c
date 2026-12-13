@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgConnectionConfirm、CsrBtHfgInitializeConnInstance 的调用。
 // rea decompile_all
 // name: CsrBtHfgLinkConnectFailed
 // address: 0x3c0054

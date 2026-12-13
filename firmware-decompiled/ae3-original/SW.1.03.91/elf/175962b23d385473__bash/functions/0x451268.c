@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 alias_expand。
 // rea decompile_all
 // name: FUN_00451268
 // address: 0x451268

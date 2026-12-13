@@ -1,3 +1,4 @@
+// 功能：将调用转交给 methodIndex。
 // rea decompile_all
 // name: QMetaMethod::methodIndex
 // address: 0x1860f0

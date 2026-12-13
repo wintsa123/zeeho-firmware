@@ -1,3 +1,4 @@
+// 功能：AsioClientHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::utils::AsioClientHandler::onMessageReceived
 // address: 0x20c618

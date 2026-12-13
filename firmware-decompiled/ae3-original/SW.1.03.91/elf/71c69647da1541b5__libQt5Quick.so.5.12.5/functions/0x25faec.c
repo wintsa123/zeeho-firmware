@@ -1,3 +1,4 @@
+// 功能：QSGOpacityNode：判断是否为 SubtreeBlocked。
 // rea decompile_all
 // name: QSGOpacityNode::isSubtreeBlocked
 // address: 0x25faec

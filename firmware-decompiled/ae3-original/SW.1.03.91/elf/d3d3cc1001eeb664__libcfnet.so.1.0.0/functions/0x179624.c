@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::net::INetObserver>>>::destroy<std::weak_ptr<mmi::net::INetObserver>>
 // address: 0x179624

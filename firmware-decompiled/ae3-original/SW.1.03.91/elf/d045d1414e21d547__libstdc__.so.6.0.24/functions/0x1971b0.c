@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positive_sign，不传入参数。
 // rea decompile_all
 // name: std::__cxx11::moneypunct<char,false>::positive_sign
 // address: 0x1971b0

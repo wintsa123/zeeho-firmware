@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_aes_invert，不传入参数。
 // rea decompile_all
 // name: _nettle_aes_invert
 // address: 0x1090c0

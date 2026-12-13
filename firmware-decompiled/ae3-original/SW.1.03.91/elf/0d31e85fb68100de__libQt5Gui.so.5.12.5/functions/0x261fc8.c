@@ -1,3 +1,4 @@
+// 功能：调用 QMovie::stateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00261fc8
 // address: 0x261fc8

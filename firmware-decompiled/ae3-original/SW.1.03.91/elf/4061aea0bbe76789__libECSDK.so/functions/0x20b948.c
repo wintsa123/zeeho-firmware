@@ -1,3 +1,4 @@
+// 功能：PXC：发送 TirePressure。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendTirePressure
 // address: 0x20b948

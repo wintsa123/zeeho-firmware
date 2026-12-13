@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wait、lambda 的调用。
 // rea decompile_all
 // name: mmi::utils::Condition::wait<mmi::utils::CFSharedState<mmi::vehicle::VehicleInfoBms>::wait()::{lambda()#1}>
 // address: 0x261b20

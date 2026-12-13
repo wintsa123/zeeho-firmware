@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_replace_reader_64。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_replace_reader_64
 // address: 0x4039c0

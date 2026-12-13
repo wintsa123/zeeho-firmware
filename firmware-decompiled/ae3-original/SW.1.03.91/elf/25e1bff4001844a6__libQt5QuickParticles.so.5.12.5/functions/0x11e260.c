@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGShaderSourceBuilder::QSGShaderSourceBuilder。
 // rea decompile_all
 // name: <EXTERNAL>::QSGShaderSourceBuilder::QSGShaderSourceBuilder
 // address: 0x11e260

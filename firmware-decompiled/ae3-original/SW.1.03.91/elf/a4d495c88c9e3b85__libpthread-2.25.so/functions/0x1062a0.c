@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、stack_list_del 的调用。
 // rea decompile_all
 // name: __reclaim_stacks
 // address: 0x1062a0

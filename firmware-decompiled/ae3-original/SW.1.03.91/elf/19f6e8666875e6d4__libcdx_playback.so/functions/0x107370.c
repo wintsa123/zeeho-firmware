@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompDestroy 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompDestroy
 // address: 0x107370

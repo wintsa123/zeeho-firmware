@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_hci_user_confirmation_request，不传入参数。
 // rea decompile_all
 // name: dm_sm_hci_user_confirmation_request
 // address: 0x244760

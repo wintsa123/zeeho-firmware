@@ -1,3 +1,4 @@
+// 功能：构造 EClogEnvironment 对象。
 // rea decompile_all
 // name: CarbitECSDK::EClogEnvironment::EClogEnvironment
 // address: 0x3064c0

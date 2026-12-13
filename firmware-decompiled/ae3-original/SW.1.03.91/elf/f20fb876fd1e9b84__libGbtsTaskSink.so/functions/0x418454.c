@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CircBufferPut 的调用。
 // rea decompile_all
 // name: ResamplingNo
 // address: 0x418454

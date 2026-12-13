@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchEvent::TouchPoint::ellipseDiameters。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::ellipseDiameters
 // address: 0x2047d0

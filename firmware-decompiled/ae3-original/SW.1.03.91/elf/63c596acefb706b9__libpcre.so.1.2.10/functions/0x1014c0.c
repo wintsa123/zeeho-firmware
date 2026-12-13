@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcre_fullinfo，不传入参数。
 // rea decompile_all
 // name: pcre_fullinfo
 // address: 0x1014c0

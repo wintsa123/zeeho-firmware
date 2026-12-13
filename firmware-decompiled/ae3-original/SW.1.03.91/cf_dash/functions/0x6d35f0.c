@@ -1,3 +1,4 @@
+// 功能：发出 MyZeehoPage 的 mainPageCurrentIndexChanged 信号。
 // rea decompile_all
 // name: MyZeehoPage::mainPageCurrentIndexChanged
 // address: 0x6d35f0

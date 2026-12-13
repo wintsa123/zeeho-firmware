@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_SESSION_set1_master_key。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_SESSION_set1_master_key
 // address: 0x41e100

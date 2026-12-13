@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_insufficient_space、__concat_size_t 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__snprintf_lite
 // address: 0x3e62d8

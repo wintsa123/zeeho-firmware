@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpriteEngine::startAssemblingImage。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpriteEngine::startAssemblingImage
 // address: 0x11d120

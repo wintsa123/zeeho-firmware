@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvSendHouseCleaning，不传入参数。
 // rea decompile_all
 // name: CsrBtAvSendHouseCleaning
 // address: 0x243b00

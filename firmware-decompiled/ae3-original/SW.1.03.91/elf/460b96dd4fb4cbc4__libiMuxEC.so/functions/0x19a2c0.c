@@ -1,3 +1,4 @@
+// 功能：Event：通知 All。
 // rea decompile_all
 // name: tihmstar::Event::notifyAll
 // address: 0x19a2c0

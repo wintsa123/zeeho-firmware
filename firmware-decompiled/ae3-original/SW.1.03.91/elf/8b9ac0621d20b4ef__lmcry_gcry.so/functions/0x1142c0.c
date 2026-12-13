@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cstrTrimTrailingWhiteSpace，不传入参数。
 // rea decompile_all
 // name: cstrTrimTrailingWhiteSpace
 // address: 0x1142c0

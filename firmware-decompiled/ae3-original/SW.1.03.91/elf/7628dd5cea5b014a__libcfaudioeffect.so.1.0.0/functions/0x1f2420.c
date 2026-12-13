@@ -1,3 +1,4 @@
+// 功能：EffectStrategy：设置 UsrParam1。
 // rea decompile_all
 // name: mmi::audio::EffectStrategy::setUsrParam1
 // address: 0x1f2420

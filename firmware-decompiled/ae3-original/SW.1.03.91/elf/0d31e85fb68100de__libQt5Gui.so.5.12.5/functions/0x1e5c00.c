@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: QTextFormatCollection::clear
 // address: 0x1e5c00

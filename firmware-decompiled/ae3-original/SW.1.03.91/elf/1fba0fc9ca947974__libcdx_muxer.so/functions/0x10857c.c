@@ -1,3 +1,4 @@
+// 功能：写入 BufferStream。
 // rea decompile_all
 // name: writeBufferStream
 // address: 0x10857c

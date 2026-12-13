@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gcry_cipher_close。
 // rea decompile_all
 // name: <EXTERNAL>::gcry_cipher_close
 // address: 0x116010

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 size。
 // rea decompile_all
 // name: QOffscreenSurface::size
 // address: 0x215580

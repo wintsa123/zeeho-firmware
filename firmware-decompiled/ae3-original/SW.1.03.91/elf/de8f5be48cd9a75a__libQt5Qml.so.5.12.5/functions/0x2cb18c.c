@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：设置 Binding。
 // rea decompile_all
 // name: QQmlPropertyPrivate::setBinding
 // address: 0x2cb18c

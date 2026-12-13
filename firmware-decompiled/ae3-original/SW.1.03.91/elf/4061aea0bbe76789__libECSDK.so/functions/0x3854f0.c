@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios_base::_M_move、_M_cache_locale 的调用。
 // rea decompile_all
 // name: std::wios::move
 // address: 0x3854f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator、vector 的调用。
 // rea decompile_all
 // name: SIFDevice::getRequestEraseMsg
 // address: 0x2d7770

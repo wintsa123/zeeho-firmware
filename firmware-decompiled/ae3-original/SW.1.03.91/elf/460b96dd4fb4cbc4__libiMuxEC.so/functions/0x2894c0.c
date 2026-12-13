@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RC2_decrypt、RC2_encrypt 的调用。
 // rea decompile_all
 // name: RC2_cbc_encrypt
 // address: 0x2894c0

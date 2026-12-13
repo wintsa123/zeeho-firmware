@@ -1,3 +1,4 @@
+// 功能：QQuickPropertyAnimation：设置 时长。
 // rea decompile_all
 // name: QQuickPropertyAnimation::setDuration
 // address: 0x2245d0

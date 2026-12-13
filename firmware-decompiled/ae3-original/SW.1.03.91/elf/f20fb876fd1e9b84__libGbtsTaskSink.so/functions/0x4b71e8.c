@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtSppHouseCleaning 消息。
 // rea decompile_all
 // name: CsrBtSppHouseCleaningDes
 // address: 0x4b71e8

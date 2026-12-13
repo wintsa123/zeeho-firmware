@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCmnListElementRemove，不传入参数。
 // rea decompile_all
 // name: CsrCmnListElementRemove
 // address: 0x2457e0

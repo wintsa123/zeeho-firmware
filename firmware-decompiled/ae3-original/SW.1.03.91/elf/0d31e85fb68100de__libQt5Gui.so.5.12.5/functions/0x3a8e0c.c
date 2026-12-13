@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::currentProgram
 // address: 0x3a8e0c

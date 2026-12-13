@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonObject::valueAt。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonObject::valueAt
 // address: 0x1b4110

@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::__cxx11::string>::construct<std::__cxx11::string,std::__cxx11::string_const&>
 // address: 0x1e6ef0

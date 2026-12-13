@@ -1,3 +1,4 @@
+// 功能：析构 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::notification::INotificationManager2>::~shared_ptr
 // address: 0x1db1e0

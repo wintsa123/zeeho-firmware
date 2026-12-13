@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aw_list_del。
 // rea decompile_all
 // name: aw_list_del
 // address: 0x10ef80

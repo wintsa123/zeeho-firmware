@@ -1,3 +1,4 @@
+// 功能：将调用转交给 relativeControlYChanged。
 // rea decompile_all
 // name: QQuickPathQuad::relativeControlYChanged
 // address: 0x20b410

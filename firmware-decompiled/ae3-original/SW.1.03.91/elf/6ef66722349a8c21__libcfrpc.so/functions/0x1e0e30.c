@@ -1,3 +1,4 @@
+// 功能：构造 non_const_lvalue 对象。
 // rea decompile_all
 // name: asio::detail::non_const_lvalue<asio::detail::transfer_all_t>::non_const_lvalue
 // address: 0x1e0e30

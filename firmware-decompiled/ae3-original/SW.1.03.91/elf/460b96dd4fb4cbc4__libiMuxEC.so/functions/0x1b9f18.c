@@ -1,3 +1,4 @@
+// 功能：添加 IphDevice。
 // rea decompile_all
 // name: addIphDevice
 // address: 0x1b9f18

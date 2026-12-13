@@ -1,3 +1,4 @@
+// 功能：读取 alias_value。
 // rea decompile_all
 // name: get_alias_value
 // address: 0x451368

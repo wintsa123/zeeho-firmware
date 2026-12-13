@@ -1,3 +1,4 @@
+// 功能：注册 audio_apm_callback。
 // rea decompile_all
 // name: register_audio_apm_callback
 // address: 0x26df68

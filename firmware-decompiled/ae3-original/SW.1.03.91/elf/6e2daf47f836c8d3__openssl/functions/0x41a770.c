@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_generate_prime_ex。
 // rea decompile_all
 // name: <EXTERNAL>::BN_generate_prime_ex
 // address: 0x41a770

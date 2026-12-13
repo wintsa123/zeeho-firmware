@@ -1,3 +1,4 @@
+// 功能：获取互斥锁 并返回调用结果。
 // rea decompile_all
 // name: FUN_001e5050
 // address: 0x1e5050

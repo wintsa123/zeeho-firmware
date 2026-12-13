@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ParsePath。
 // rea decompile_all
 // name: ECSDK_MARKUP::PathPos::ParsePath
 // address: 0x1eeac0

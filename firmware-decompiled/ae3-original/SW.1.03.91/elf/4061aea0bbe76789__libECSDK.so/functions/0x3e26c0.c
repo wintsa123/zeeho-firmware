@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_catalogs、Catalogs::_M_erase 的调用。
 // rea decompile_all
 // name: std::__cxx11::messages<wchar_t>::do_close
 // address: 0x3e26c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickImageProviderOptions::setAutoTransform。
 // rea decompile_all
 // name: FUN_002487c0
 // address: 0x2487c0

@@ -1,3 +1,4 @@
+// 功能：释放内存（CsrPmemFree）。
 // rea decompile_all
 // name: CsrHqPfree
 // address: 0x520e7c

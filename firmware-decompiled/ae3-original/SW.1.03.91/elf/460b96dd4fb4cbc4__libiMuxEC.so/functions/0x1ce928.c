@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_new_dict、plist_new_bool 的调用。
 // rea decompile_all
 // name: lockdownd_pair
 // address: 0x1ce928

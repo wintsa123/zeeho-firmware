@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QPixmap::toImage，不传入参数。
 // rea decompile_all
 // name: QMovie::currentImage
 // address: 0x261598

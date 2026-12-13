@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glBlendFunc。
 // rea decompile_all
 // name: QOpenGLFunctions::glBlendFunc
 // address: 0x203540

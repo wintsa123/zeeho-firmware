@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::net::NetManager,std::allocator<mmi::net::NetManager>,(__gnu_cxx::_Lock_policy)2>>::~allocator
 // address: 0x161a80

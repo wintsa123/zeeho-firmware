@@ -1,3 +1,4 @@
+// 功能：返回表达式 (SSL_METHOD *)&DAT_00347570 的值。
 // rea decompile_all
 // name: SSLv3_server_method
 // address: 0x202d58

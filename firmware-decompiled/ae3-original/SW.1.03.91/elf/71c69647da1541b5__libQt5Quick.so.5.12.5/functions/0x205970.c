@@ -1,3 +1,4 @@
+// 功能：构造 QQuickStateGroup 对象。
 // rea decompile_all
 // name: QQuickStateGroup::QQuickStateGroup
 // address: 0x205970

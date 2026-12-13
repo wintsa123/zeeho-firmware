@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDmSaveMessage，不传入参数。
 // rea decompile_all
 // name: CsrBtScDmSaveMessage
 // address: 0x2352d0

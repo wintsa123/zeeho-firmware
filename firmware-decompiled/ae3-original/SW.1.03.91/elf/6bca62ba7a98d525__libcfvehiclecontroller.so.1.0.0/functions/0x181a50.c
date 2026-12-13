@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 ChargePowerAdaptationSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyChargePowerAdaptationSettingChanged
 // address: 0x181a50

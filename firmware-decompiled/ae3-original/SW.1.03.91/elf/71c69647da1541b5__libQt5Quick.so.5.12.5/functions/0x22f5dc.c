@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlParserStatus、QObject 的调用。
 // rea decompile_all
 // name: FUN_0022f5dc
 // address: 0x22f5dc

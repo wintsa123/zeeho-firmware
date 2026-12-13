@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、ObexUtilCliAuthenticateResponse 的调用。
 // rea decompile_all
 // name: CsrBtPacAuthenticateResHandler
 // address: 0x37a078

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpImagingClientDisconnectReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpImagingClientDisconnectReqSer
 // address: 0x417a24

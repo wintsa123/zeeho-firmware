@@ -1,3 +1,4 @@
+// 功能：析构 QIODevicePrivate 对象。
 // rea decompile_all
 // name: QIODevicePrivate::~QIODevicePrivate
 // address: 0x185bf0

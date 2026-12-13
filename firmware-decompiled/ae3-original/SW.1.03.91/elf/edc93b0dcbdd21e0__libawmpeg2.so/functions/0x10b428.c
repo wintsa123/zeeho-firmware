@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mpeg2SetDisplayBuf、CdcMemGetPhysicAddress 的调用。
 // rea decompile_all
 // name: Mpeg2SetPictureInfo
 // address: 0x10b428

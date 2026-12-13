@@ -1,3 +1,4 @@
+// 功能：将调用转交给 absoluteFilePath。
 // rea decompile_all
 // name: QDir::absoluteFilePath
 // address: 0x1898a0

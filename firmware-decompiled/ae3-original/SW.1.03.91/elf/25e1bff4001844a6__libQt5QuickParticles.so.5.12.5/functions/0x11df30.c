@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recycle。
 // rea decompile_all
 // name: QQuickParticleGroupData::recycle
 // address: 0x11df30

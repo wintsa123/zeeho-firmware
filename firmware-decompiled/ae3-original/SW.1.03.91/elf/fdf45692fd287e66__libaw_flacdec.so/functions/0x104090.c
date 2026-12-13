@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_bitreader_read_utf8_uint32，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_bitreader_read_utf8_uint32
 // address: 0x104090

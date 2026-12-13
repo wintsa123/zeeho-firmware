@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteIacReq 消息。
 // rea decompile_all
 // name: CsrBtCmWriteIacReqSer
 // address: 0x44abdc

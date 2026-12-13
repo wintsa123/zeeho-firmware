@@ -1,3 +1,4 @@
+// 功能：UpgradeManager：检查 UpgradeVersion。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeManager::checkUpgradeVersion
 // address: 0x2cd254

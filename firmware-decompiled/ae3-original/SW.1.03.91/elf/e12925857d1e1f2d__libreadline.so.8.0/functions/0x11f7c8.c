@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_read_key、_rl_abort_internal 的调用。
 // rea decompile_all
 // name: FUN_0011f7c8
 // address: 0x11f7c8

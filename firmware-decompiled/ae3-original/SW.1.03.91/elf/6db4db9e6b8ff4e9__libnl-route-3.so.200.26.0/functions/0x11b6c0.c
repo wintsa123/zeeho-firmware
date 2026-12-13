@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flnl_result_alloc，不传入参数。
 // rea decompile_all
 // name: flnl_result_alloc
 // address: 0x11b6c0

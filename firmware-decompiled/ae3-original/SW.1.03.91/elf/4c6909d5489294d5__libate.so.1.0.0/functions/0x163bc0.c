@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_initialize。
 // rea decompile_all
 // name: std::vector<bool,std::allocator<bool>>::_M_initialize
 // address: 0x163bc0

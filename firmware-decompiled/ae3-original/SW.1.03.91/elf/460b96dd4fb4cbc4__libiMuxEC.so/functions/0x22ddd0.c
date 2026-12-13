@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EC_POINT_method_of
 // address: 0x22ddd0

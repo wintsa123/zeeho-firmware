@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_is_patch_done 的调用。
 // rea decompile_all
 // name: driver_onHciEvtBtVendorMct
 // address: 0x1a1c14

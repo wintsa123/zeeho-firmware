@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QImage::pixel。
 // rea decompile_all
 // name: FUN_0023e24c
 // address: 0x23e24c

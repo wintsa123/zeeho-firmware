@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、QArrayData::allocate 的调用。
 // rea decompile_all
 // name: QCborMap::keys
 // address: 0x3096dc

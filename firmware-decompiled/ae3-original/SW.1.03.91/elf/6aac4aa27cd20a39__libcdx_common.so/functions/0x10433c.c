@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dictionary_del 的调用。
 // rea decompile_all
 // name: iniparser_freedict
 // address: 0x10433c

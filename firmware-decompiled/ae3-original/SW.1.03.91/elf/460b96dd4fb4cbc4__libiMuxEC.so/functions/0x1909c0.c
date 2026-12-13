@@ -1,3 +1,4 @@
+// 功能：调用 GENERAL_SUBTREE_new 并返回其结果。
 // rea decompile_all
 // name: GENERAL_SUBTREE_new
 // address: 0x1909c0

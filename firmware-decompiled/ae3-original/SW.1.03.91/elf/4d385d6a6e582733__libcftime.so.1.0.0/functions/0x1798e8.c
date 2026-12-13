@@ -1,3 +1,4 @@
+// 功能：TimeCPListener：处理 PropertyUpdate 事件。
 // rea decompile_all
 // name: mmi::time::TimeCPListener::onPropertyUpdate
 // address: 0x1798e8

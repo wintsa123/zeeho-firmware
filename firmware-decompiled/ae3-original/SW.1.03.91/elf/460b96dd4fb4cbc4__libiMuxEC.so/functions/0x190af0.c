@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::condition_variable::~condition_variable。
 // rea decompile_all
 // name: <EXTERNAL>::std::condition_variable::~condition_variable
 // address: 0x190af0

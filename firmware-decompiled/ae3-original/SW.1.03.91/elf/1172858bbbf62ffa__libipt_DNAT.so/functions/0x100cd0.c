@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 realloc，用于调整已分配内存的大小。
 // rea decompile_all
 // name: <EXTERNAL>::realloc
 // address: 0x100cd0

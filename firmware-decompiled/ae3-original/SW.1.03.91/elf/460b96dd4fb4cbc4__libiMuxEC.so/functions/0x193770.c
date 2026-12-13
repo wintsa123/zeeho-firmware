@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CMS_SignerInfo_set1_signer_cert。
 // rea decompile_all
 // name: CMS_SignerInfo_set1_signer_cert
 // address: 0x193770

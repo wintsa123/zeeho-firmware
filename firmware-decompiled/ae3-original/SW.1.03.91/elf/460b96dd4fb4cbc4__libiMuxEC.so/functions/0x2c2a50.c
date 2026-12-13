@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_gets、ERR_put_error 的调用。
 // rea decompile_all
 // name: a2i_ASN1_INTEGER
 // address: 0x2c2a50

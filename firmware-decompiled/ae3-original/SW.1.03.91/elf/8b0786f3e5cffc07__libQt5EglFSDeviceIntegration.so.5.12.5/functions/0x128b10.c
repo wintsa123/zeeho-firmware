@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nativeDisplay，不传入参数。
 // rea decompile_all
 // name: QEglFSIntegration::nativeDisplay
 // address: 0x128b10

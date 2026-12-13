@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpCtPassThroughCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtPassThroughCfmDes
 // address: 0x420100

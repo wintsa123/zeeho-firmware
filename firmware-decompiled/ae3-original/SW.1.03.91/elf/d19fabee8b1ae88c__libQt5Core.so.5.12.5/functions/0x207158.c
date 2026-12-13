@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegExp::QRegExp、QRegExp 的调用。
 // rea decompile_all
 // name: QtPrivate::QStringList_lastIndexOf
 // address: 0x207158

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SdsRoleRegister，不传入参数。
 // rea decompile_all
 // name: SdsRoleRegister
 // address: 0x246e20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_callWithSpread。
 // rea decompile_all
 // name: QV4::Runtime::method_callWithSpread
 // address: 0x1b1af0

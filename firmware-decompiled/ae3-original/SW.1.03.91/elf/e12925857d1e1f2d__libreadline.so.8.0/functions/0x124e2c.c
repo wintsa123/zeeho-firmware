@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rl_get_keymap
 // address: 0x124e2c

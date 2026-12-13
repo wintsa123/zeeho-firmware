@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::devicePixelRatio、QVulkanDeviceFunctions::vkWaitForFences 的调用。
 // rea decompile_all
 // name: FUN_003cf278
 // address: 0x3cf278

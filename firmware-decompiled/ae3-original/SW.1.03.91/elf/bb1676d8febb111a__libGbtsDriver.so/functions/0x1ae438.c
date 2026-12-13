@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAbcspCancelBcspTimer、CsrAbcspTxMsgDone 的调用。
 // rea decompile_all
 // name: CsrAbcspTxMsgDeinit
 // address: 0x1ae438

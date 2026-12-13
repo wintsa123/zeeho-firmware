@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 crank_channel_fsm、rfc_channel_destroy 的调用。
 // rea decompile_all
 // name: rfc_shutdown_session
 // address: 0x4ef6c4

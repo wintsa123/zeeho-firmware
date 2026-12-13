@@ -1,3 +1,4 @@
+// 功能：构造 __shared_count 对象。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<mmi::input::InputRpcClientListener,std::allocator<mmi::input::InputRpcClientListener>,mmi::input::InputManagerClient*>
 // address: 0x175da0

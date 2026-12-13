@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：设置 KeyboardGrabEnabled。
 // rea decompile_all
 // name: QPlatformWindow::setKeyboardGrabEnabled
 // address: 0x202600

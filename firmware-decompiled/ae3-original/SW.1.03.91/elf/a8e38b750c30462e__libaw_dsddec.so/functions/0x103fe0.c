@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dsd_seek 的调用。
 // rea decompile_all
 // name: dsdiff_set_start
 // address: 0x103fe0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QTextBlock::document
 // address: 0x29e8b8

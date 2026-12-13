@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dumpObjectTree。
 // rea decompile_all
 // name: QObject::dumpObjectTree
 // address: 0x18eb70

@@ -1,3 +1,4 @@
+// 功能：QSettings：设置 值。
 // rea decompile_all
 // name: QSettings::setValue
 // address: 0x286e0c

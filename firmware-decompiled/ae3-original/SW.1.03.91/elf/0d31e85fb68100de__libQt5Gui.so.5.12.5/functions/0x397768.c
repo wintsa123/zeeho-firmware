@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqrtf、sincosf 的调用。
 // rea decompile_all
 // name: QQuaternion::fromAxisAndAngle
 // address: 0x397768

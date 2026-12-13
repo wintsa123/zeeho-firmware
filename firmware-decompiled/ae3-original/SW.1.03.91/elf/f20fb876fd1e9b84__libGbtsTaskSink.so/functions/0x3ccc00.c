@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScStartPairingWatchdog、CsrBtScBondReqCancelHandler 的调用。
 // rea decompile_all
 // name: CsrBtScDmSmPinRequestIndAppRemoteBondingS
 // address: 0x3ccc00

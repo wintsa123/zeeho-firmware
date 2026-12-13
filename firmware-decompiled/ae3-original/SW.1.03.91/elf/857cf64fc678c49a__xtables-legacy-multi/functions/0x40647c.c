@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iptc_first_chain、iptc_next_chain 的调用。
 // rea decompile_all
 // name: FUN_0040647c
 // address: 0x40647c

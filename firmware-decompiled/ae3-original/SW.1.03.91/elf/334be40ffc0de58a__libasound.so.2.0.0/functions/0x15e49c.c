@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __snd_pcm_mmap_begin 的调用。
 // rea decompile_all
 // name: snd_pcm_mmap_begin
 // address: 0x15e49c

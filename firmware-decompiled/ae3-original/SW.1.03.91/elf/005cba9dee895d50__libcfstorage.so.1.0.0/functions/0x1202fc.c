@@ -1,3 +1,4 @@
+// 功能：MmiStorageImpl：判断是否为 ValidDataSize。
 // rea decompile_all
 // name: mmi::utils::MmiStorageImpl::isValidDataSize
 // address: 0x1202fc

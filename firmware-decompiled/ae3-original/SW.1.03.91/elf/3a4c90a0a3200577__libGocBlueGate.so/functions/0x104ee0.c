@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: GOCBT_HFP_GetCallState
 // address: 0x104ee0

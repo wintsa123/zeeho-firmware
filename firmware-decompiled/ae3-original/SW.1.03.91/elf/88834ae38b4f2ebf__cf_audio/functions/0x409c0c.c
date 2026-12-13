@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 audio_service 日志“MMI audio service started...”。
 // rea decompile_all
 // name: FUN_00409c0c
 // address: 0x409c0c

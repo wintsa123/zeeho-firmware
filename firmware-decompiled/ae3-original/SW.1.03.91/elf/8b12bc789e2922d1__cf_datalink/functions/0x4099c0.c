@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __once_proxy。
 // rea decompile_all
 // name: <EXTERNAL>::__once_proxy
 // address: 0x4099c0

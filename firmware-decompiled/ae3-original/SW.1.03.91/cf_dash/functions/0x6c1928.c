@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 signalStartCallTimer 信号。
 // rea decompile_all
 // name: BtPhoneData::signalStartCallTimer
 // address: 0x6c1928

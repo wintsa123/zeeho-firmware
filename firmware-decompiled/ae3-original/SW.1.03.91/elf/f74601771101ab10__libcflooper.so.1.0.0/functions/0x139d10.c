@@ -1,3 +1,4 @@
+// 功能：解引用 _List_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::_List_iterator<mmi::utils::Looper::Event>::operator*
 // address: 0x139d10

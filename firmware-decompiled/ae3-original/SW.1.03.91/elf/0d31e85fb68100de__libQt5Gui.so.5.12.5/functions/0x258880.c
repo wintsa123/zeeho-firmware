@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QFactoryLoader::QFactoryLoader 的调用。
 // rea decompile_all
 // name: thunk_FUN_002587b0
 // address: 0x258880

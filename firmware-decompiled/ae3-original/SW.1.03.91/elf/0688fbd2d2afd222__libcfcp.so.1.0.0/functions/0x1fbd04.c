@@ -1,3 +1,4 @@
+// 功能：vector：清除内容。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::clear
 // address: 0x1fbd04

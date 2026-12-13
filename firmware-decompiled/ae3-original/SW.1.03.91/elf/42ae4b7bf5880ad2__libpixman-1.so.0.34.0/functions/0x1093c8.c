@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x10024444。
 // rea decompile_all
 // name: pixman_format_supported_source
 // address: 0x1093c8

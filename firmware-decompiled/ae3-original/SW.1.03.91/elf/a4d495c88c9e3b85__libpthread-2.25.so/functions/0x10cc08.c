@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __condvar_release_lock、pthread_cond_signal 的调用。
 // rea decompile_all
 // name: __condvar_cancel_waiting
 // address: 0x10cc08

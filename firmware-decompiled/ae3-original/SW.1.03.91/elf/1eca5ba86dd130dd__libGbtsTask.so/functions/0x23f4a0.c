@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfp_hold_current_accept_wait，不传入参数。
 // rea decompile_all
 // name: hfp_hold_current_accept_wait
 // address: 0x23f4a0

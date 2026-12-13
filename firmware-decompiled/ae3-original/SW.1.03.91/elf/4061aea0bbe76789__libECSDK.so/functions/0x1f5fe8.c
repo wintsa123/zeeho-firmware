@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：禁用 DownloadPhoneAppAudio。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::disableDownloadPhoneAppAudio
 // address: 0x1f5fe8

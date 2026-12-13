@@ -1,3 +1,4 @@
+// 功能：初始化 module。
 // rea decompile_all
 // name: init_module
 // address: 0x1008e0

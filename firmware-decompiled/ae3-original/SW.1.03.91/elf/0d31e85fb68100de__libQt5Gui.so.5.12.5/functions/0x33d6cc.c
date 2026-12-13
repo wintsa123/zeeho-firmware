@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Points。
 // rea decompile_all
 // name: QPainter::drawPoints
 // address: 0x33d6cc

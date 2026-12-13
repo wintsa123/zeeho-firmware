@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 this 偏移 0x1380 处的操作。
 // rea decompile_all
 // name: std::mersenne_twister_engine<unsigned_long,32ul,624ul,397ul,31ul,2567483615ul,11ul,4294967295ul,7ul,2636928640ul,15ul,4022730752ul,18ul,1812433253ul>::_M_gen_rand
 // address: 0x133e50

@@ -1,3 +1,4 @@
+// 功能：_Function_handler：调用所包装的可调用对象。
 // rea decompile_all
 // name: std::_Function_handler<int(void*),std::_Bind<int(CarbitECSDK::ECHandler::*(CarbitECSDK::ECHandler*,std::_Placeholder<1>))(void*)>>::_M_invoke
 // address: 0x3035c8

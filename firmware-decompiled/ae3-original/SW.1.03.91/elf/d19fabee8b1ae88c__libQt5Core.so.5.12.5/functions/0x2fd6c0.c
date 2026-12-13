@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QEventDispatcherUNIX::processEvents。
 // rea decompile_all
 // name: FUN_002fd6c0
 // address: 0x2fd6c0

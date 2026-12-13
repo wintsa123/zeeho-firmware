@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTemporaryFile::open。
 // rea decompile_all
 // name: <EXTERNAL>::QTemporaryFile::open
 // address: 0x1edb00

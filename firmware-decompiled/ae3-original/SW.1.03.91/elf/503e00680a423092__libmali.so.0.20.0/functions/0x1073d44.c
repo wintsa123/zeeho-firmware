@@ -1,3 +1,4 @@
+// 功能：构造 string 对象。
 // rea decompile_all
 // name: std::string::string<__gnu_cxx::__normal_iterator<char*,std::string>>
 // address: 0x1073d44

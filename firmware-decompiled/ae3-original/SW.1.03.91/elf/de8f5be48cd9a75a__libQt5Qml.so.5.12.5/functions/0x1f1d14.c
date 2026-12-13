@@ -1,3 +1,4 @@
+// 功能：IRBuilder：追加 Alias。
 // rea decompile_all
 // name: QmlIR::IRBuilder::appendAlias
 // address: 0x1f1d14

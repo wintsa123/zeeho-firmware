@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 outstanding_work_t、query 的调用。
 // rea decompile_all
 // name: asio::execution::detail::outstanding_work_t<0>::static_proxy<asio::io_context::basic_executor_type<std::allocator<void>,0ul>>::type::query<asio::execution::detail::outstanding_work::untracked_t<0>>
 // address: 0x2176d8

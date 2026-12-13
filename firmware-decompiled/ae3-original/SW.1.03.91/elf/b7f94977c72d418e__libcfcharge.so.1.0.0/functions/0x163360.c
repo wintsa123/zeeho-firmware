@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 Error。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<int>::setError
 // address: 0x163360

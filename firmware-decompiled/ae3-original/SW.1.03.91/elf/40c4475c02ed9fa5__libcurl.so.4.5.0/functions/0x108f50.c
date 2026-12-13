@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 MD4_Update。
 // rea decompile_all
 // name: <EXTERNAL>::MD4_Update
 // address: 0x108f50

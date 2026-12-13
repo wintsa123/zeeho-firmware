@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_get_name，不传入参数。
 // rea decompile_all
 // name: zip_get_name
 // address: 0x103560

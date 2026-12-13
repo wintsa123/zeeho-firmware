@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 local_8 == 1。
 // rea decompile_all
 // name: FUN_00334a00
 // address: 0x334a00

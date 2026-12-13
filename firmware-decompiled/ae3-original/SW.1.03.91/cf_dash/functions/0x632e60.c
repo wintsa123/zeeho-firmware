@@ -1,3 +1,4 @@
+// 功能：调用 SettingData::isAutoBrightnessChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00632e60
 // address: 0x632e60

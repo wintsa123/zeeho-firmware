@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、memcpy 的调用。
 // rea decompile_all
 // name: ifs_firstchar
 // address: 0x441698

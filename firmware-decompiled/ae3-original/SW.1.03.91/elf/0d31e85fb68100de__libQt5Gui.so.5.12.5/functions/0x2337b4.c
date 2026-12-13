@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLContextGroup 对象。
 // rea decompile_all
 // name: QOpenGLContextGroup::~QOpenGLContextGroup
 // address: 0x2337b4

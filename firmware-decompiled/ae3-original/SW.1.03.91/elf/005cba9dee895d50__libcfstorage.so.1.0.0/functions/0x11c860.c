@@ -1,3 +1,4 @@
+// 功能：StorageValue：执行赋值操作。
 // rea decompile_all
 // name: mmi::utils::MmiStorageImpl::StorageValue::operator=
 // address: 0x11c860

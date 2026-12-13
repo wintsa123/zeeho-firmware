@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 ATT_UNREGISTER_CFM_T 消息。
 // rea decompile_all
 // name: ATT_UNREGISTER_CFM_TDes
 // address: 0x415f24

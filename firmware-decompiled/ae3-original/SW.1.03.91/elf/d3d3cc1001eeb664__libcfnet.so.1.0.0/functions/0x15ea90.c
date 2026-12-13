@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNumber。
 // rea decompile_all
 // name: mmi::net::NetManagerService::isNumber
 // address: 0x15ea90

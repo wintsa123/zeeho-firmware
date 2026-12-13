@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlModelsModule::defineLabsModule。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlModelsModule::defineLabsModule
 // address: 0x101400

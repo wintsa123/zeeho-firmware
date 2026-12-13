@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::BaseService::notifyClient。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::BaseService::notifyClient
 // address: 0x18e660

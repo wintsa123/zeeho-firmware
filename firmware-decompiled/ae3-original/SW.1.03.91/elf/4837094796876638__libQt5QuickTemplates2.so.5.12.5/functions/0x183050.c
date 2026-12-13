@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 Button。
 // rea decompile_all
 // name: QQuickPalette::setButton
 // address: 0x183050

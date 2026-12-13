@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompStreamDataSize 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompStreamDataSize
 // address: 0x107cd0

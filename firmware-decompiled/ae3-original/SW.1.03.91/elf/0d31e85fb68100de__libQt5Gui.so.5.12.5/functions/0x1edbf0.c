@@ -1,3 +1,4 @@
+// 功能：将调用转交给 light。
 // rea decompile_all
 // name: QColor::light
 // address: 0x1edbf0

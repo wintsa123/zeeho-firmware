@@ -1,3 +1,4 @@
+// 功能：将 1 写入 param_1 偏移 0x158 处的字段。
 // rea decompile_all
 // name: sqlite3_interrupt
 // address: 0x1168c0

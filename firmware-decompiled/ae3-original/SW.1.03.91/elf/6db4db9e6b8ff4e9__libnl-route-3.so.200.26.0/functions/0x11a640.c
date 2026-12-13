@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flnl_lookup_build_request，不传入参数。
 // rea decompile_all
 // name: flnl_lookup_build_request
 // address: 0x11a640

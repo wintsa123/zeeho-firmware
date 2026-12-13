@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickFlickable::cancelFlick 的调用。
 // rea decompile_all
 // name: FUN_003540a4
 // address: 0x3540a4

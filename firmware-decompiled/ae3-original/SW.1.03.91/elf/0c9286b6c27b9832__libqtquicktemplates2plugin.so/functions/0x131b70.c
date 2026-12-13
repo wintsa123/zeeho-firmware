@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::hoverEnterEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::hoverEnterEvent
 // address: 0x131b70

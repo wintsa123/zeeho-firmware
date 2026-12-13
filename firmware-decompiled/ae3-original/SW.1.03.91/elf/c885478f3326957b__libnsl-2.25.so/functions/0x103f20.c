@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xprt_unregister。
 // rea decompile_all
 // name: <EXTERNAL>::xprt_unregister
 // address: 0x103f20

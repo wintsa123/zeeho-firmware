@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (char)plVar8[2] 分派处理分支。
 // rea decompile_all
 // name: FUN_00d74c54
 // address: 0xd74c54

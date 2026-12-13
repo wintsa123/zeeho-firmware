@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xe。
 // rea decompile_all
 // name: QAccessibleApplication::role
 // address: 0x1f5294

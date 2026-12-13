@@ -1,3 +1,4 @@
+// 功能：将调用转交给 encodeSample。
 // rea decompile_all
 // name: ImaAdpcmEncoder::encodeSample
 // address: 0x1ab720

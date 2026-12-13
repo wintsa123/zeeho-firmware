@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_hash_code。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<mmi::notification::NotificationID2,mmi::notification::NotificationID2,std::__detail::_Identity,std::hash<mmi::notification::NotificationID2>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_hash_code
 // address: 0x182b80

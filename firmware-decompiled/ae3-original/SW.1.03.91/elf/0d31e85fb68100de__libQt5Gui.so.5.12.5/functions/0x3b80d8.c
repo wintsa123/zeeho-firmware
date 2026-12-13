@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003b6b9c。
 // rea decompile_all
 // name: QOpenGLTexture::destroy
 // address: 0x3b80d8

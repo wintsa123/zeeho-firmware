@@ -1,3 +1,4 @@
+// 功能：ThemeManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::theme::ThemeManager::onRpcNotify
 // address: 0x14c2b0

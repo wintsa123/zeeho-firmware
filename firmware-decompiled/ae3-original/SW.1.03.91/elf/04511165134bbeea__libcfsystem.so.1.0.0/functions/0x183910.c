@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::system::SystemHandler>::shared_ptr<std::allocator<mmi::system::SystemHandler>,mmi::system::SystemManagerService*>
 // address: 0x183910

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QXmlStreamAttribute::QXmlStreamAttribute、QXmlStreamAttribute 的调用。
 // rea decompile_all
 // name: QXmlStreamAttributes::append
 // address: 0x323694

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 texture。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::texture
 // address: 0x1e4940

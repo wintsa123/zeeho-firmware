@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoCodecMap、ogg_read_packet 的调用。
 // rea decompile_all
 // name: MakeSpecificData
 // address: 0x19a084

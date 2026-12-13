@@ -1,3 +1,4 @@
+// 功能：_Insert_base：插入元素。
 // rea decompile_all
 // name: std::__detail::_Insert_base<mmi::system::VcdmInternalModuleEnum,std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>,std::allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>,std::__detail::_Select1st,std::equal_to<mmi::system::VcdmInternalModuleEnum>,std::hash<mmi::system::VcdmInternalModuleEnum>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>::insert
 // address: 0x2297f0

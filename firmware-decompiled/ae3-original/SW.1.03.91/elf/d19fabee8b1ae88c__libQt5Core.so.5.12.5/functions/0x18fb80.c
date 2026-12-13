@@ -1,3 +1,4 @@
+// 功能：将调用转交给 open，不传入参数。
 // rea decompile_all
 // name: QFile::open
 // address: 0x18fb80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciReadLocalVersionCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciReadLocalVersionCompleteHandler
 // address: 0x245a60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: silk_stereo_MS_to_LR
 // address: 0x125370

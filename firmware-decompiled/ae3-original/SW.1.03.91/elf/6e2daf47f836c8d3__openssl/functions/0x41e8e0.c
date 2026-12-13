@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SEED_set_key。
 // rea decompile_all
 // name: <EXTERNAL>::SEED_set_key
 // address: 0x41e8e0

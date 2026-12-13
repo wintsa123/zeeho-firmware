@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_load_ko。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_load_ko
 // address: 0x403440

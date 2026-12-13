@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _rl_vi_initialize_line
 // address: 0x118f04

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickMenu::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickMenu::accessibleRole
 // address: 0x1305a0

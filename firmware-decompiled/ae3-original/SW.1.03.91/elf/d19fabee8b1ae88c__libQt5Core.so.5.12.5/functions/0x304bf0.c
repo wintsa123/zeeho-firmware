@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDebugStateSaver::QDebugStateSaver、qt_cbor_tag_id 的调用。
 // rea decompile_all
 // name: operator<<
 // address: 0x304bf0

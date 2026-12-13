@@ -1,3 +1,4 @@
+// 功能：调用 QQuickAbstractAnimation::runningChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00226910
 // address: 0x226910

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_h1 的调用。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<unsigned_int,std::pair<unsigned_int_const,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>,std::__detail::_Select1st,std::hash<unsigned_int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_hash_code
 // address: 0x203efc

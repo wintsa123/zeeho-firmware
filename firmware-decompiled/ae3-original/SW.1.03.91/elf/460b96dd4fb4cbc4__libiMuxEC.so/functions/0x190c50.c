@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_curve_nid2nist，不传入参数。
 // rea decompile_all
 // name: EC_curve_nid2nist
 // address: 0x190c50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex::QPersistentModelIndex、QMetaType::convert 的调用。
 // rea decompile_all
 // name: QVariant::toPersistentModelIndex
 // address: 0x2f186c

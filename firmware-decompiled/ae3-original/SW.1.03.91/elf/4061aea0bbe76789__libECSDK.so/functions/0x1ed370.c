@@ -1,3 +1,4 @@
+// 功能：创建 local_socket。
 // rea decompile_all
 // name: create_local_socket
 // address: 0x1ed370

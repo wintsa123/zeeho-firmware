@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ValidPictureNum。
 // rea decompile_all
 // name: <EXTERNAL>::ValidPictureNum
 // address: 0x107960

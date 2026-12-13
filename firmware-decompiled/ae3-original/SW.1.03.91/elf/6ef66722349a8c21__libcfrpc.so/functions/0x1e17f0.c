@@ -1,3 +1,4 @@
+// 功能：构造 any_executor_base 对象。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::any_executor_base<asio::io_context::basic_executor_type<std::allocator<void>,4ul>>
 // address: 0x1e17f0

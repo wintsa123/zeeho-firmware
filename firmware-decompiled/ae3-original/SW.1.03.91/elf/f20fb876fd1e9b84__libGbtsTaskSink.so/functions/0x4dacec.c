@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_data_sigining_deinit、sm_aes_deinit 的调用。
 // rea decompile_all
 // name: sm_deinit
 // address: 0x4dacec

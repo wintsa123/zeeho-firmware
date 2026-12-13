@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getIdConnectionByScoHandle，不传入参数。
 // rea decompile_all
 // name: getIdConnectionByScoHandle
 // address: 0x23a640

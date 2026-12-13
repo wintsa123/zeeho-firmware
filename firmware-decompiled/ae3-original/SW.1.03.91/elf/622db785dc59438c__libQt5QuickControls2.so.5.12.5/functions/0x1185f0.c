@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRectangle::QQuickRectangle。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRectangle::QQuickRectangle
 // address: 0x1185f0

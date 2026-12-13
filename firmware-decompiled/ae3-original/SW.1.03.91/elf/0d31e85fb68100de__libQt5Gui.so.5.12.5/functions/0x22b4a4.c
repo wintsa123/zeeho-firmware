@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0022b408。
 // rea decompile_all
 // name: QColorDialogOptions::customColor
 // address: 0x22b4a4

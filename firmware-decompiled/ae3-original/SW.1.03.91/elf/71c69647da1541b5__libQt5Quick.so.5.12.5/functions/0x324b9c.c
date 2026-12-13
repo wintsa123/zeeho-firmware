@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 AtYEnd。
 // rea decompile_all
 // name: QQuickFlickable::isAtYEnd
 // address: 0x324b9c

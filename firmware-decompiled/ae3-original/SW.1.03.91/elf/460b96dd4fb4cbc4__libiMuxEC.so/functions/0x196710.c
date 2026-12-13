@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BUF_MEM_free。
 // rea decompile_all
 // name: BUF_MEM_free
 // address: 0x196710

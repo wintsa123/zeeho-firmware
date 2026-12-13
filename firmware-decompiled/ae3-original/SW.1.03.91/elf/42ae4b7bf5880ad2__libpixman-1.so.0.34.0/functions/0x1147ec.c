@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pixman_image_create_bits。
 // rea decompile_all
 // name: FUN_001147ec
 // address: 0x1147ec

@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：读取 Version。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::getVersion
 // address: 0x1f2aa8

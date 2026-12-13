@@ -1,3 +1,4 @@
+// 功能：调用 captureThread 并返回其结果。
 // rea decompile_all
 // name: android::V4L2CameraDevice::captureThread
 // address: 0x11fc90

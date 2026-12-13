@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_tlv_get_dB_range。
 // rea decompile_all
 // name: <EXTERNAL>::snd_tlv_get_dB_range
 // address: 0x405740

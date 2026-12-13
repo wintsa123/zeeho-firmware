@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPresignedUrl。
 // rea decompile_all
 // name: mmi::log::LogUpload::getPresignedUrl
 // address: 0x163230

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkDataCreate、att_pend_set 的调用。
 // rea decompile_all
 // name: att_pkt_send
 // address: 0x4e6d18

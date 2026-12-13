@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDecoder::hasFailure、QString::clear 的调用。
 // rea decompile_all
 // name: FUN_0032434c
 // address: 0x32434c

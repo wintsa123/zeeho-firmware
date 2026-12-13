@@ -1,3 +1,4 @@
+// 功能：将调用转交给 JudgeLanguage。
 // rea decompile_all
 // name: JudgeLanguage
 // address: 0x10e6d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB21、VP9GetEntropy 的调用。
 // rea decompile_all
 // name: Vp9GetEntrypointOffset
 // address: 0x112988

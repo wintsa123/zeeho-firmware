@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QStandardItem::parent
 // address: 0x3c1118

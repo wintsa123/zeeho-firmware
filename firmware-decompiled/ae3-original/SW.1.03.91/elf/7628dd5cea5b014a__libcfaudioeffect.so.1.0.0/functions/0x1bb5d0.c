@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<std::function<void(bool_const&)>,std::allocator<std::function<void(bool_const&)>>>::~vector
 // address: 0x1bb5d0

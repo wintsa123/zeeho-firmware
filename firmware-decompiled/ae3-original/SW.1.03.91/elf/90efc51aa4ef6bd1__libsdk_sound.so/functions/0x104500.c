@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gxx_personality_v0。
 // rea decompile_all
 // name: <EXTERNAL>::__gxx_personality_v0
 // address: 0x104500

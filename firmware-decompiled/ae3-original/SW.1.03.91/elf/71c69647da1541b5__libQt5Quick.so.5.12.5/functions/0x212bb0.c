@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QTextBoundaryFinder::~QTextBoundaryFinder。
 // rea decompile_all
 // name: <EXTERNAL>::QTextBoundaryFinder::~QTextBoundaryFinder
 // address: 0x212bb0

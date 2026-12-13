@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__cxx11::money_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_insert<true>
 // address: 0x189560

@@ -1,3 +1,4 @@
+// 功能：AEvent：设置 Sync。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::setSync
 // address: 0x1ed390

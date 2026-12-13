@@ -1,3 +1,4 @@
+// 功能：调用 X509_STORE_load_locations 并返回其结果。
 // rea decompile_all
 // name: X509_STORE_load_locations
 // address: 0x18ec80

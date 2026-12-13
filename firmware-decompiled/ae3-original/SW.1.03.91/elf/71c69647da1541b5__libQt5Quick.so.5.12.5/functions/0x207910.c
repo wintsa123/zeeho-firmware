@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cacheBufferChanged。
 // rea decompile_all
 // name: QQuickItemView::cacheBufferChanged
 // address: 0x207910

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 RcwSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setRcwSetting
 // address: 0x1e4450

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasUrls。
 // rea decompile_all
 // name: QMimeData::hasUrls
 // address: 0x18a650

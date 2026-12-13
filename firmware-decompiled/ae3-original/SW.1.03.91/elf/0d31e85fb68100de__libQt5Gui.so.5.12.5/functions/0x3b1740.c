@@ -1,3 +1,4 @@
+// 功能：QOpenGLCustomShaderStage：设置 UniformsDirty。
 // rea decompile_all
 // name: QOpenGLCustomShaderStage::setUniformsDirty
 // address: 0x3b1740

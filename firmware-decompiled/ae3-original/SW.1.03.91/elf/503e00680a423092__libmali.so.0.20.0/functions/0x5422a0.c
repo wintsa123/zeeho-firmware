@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 5 写入 param_2 偏移 8 处的操作。
 // rea decompile_all
 // name: thunk_FUN_00542f20
 // address: 0x5422a0

@@ -1,3 +1,4 @@
+// 功能：QLayoutPolicy：设置 ControlType。
 // rea decompile_all
 // name: QLayoutPolicy::setControlType
 // address: 0x386a80

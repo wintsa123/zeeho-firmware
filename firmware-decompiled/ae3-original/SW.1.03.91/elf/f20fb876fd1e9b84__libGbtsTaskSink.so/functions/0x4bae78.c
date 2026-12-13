@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdp_uint16_r、timer_cancel 的调用。
 // rea decompile_all
 // name: sdc_fn_dataread_ind
 // address: 0x4bae78

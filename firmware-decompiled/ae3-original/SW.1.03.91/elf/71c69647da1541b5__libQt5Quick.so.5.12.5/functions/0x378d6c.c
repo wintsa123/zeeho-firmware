@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 Samples。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setSamples
 // address: 0x378d6c

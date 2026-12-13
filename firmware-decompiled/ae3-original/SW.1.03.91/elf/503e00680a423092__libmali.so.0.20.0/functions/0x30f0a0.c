@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 osup_mutex_static_get、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: eglTerminate
 // address: 0x30f0a0

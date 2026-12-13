@@ -1,3 +1,4 @@
+// 功能：QQmlError：设置 MessageType。
 // rea decompile_all
 // name: QQmlError::setMessageType
 // address: 0x1af150

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRSpeech_Decode_Frame_exit，不传入参数。
 // rea decompile_all
 // name: AudioAMRSpeech_Decode_Frame_exit
 // address: 0x103730

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_exp_get_icmp_type，不传入参数。
 // rea decompile_all
 // name: nfnl_exp_get_icmp_type
 // address: 0x108d00

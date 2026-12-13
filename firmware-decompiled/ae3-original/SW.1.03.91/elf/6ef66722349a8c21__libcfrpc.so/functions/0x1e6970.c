@@ -1,3 +1,4 @@
+// 功能：构造 io_context 对象。
 // rea decompile_all
 // name: asio::io_context::io_context
 // address: 0x1e6970

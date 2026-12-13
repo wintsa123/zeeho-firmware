@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：移除 PairedDevice。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::removePairedDevice
 // address: 0x277554

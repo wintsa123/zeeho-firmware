@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 genlmsg_user_hdr 的调用。
 // rea decompile_all
 // name: genlmsg_user_data
 // address: 0x103630

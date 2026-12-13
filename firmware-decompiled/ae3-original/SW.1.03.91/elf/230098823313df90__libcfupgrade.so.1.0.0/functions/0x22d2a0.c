@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<mmi::upgrade::UpgradeFileInfo,std::allocator<mmi::upgrade::UpgradeFileInfo>>::~_Vector_base
 // address: 0x22d2a0

@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：停止 DeliveringFrames。
 // rea decompile_all
 // name: android::V4L2CameraDevice::stopDeliveringFrames
 // address: 0x11ee40

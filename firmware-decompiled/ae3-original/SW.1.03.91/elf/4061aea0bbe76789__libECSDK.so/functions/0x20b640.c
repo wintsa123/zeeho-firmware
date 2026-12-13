@@ -1,3 +1,4 @@
+// 功能：PXC：发送 VehicleSpeed。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendVehicleSpeed
 // address: 0x20b640

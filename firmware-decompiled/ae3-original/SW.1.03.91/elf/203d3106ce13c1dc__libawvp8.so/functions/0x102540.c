@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_init_dec_frm。
 // rea decompile_all
 // name: vp8_init_dec_frm
 // address: 0x102540

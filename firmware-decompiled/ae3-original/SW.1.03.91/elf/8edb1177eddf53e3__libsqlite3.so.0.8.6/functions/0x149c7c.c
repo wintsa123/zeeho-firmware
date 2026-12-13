@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sqlite3_table_column_metadata。
 // rea decompile_all
 // name: FUN_00149c7c
 // address: 0x149c7c

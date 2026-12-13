@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：检查是否具有 AlphaChannel。
 // rea decompile_all
 // name: QSGDefaultLayer::hasAlphaChannel
 // address: 0x28da08

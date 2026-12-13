@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LocateOptRR、GetLargeResourceRecord 的调用。
 // rea decompile_all
 // name: GetLLQOptData
 // address: 0x2906b8

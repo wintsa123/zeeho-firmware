@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 context_ptr、bits 的调用。
 // rea decompile_all
 // name: asio::io_context::basic_executor_type<std::allocator<void>,4ul>::require
 // address: 0x226ca8

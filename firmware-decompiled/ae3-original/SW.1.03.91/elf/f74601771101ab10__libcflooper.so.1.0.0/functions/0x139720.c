@@ -1,3 +1,4 @@
+// 功能：Event：比较两个值的先后次序。
 // rea decompile_all
 // name: mmi::utils::Looper::Event::operator<
 // address: 0x139720

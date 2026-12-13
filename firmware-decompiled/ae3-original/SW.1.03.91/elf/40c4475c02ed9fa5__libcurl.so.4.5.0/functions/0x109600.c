@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_get_input_flags。
 // rea decompile_all
 // name: <EXTERNAL>::UI_get_input_flags
 // address: 0x109600

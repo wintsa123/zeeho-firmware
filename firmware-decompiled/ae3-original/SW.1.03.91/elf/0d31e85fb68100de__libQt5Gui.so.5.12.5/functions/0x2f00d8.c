@@ -1,3 +1,4 @@
+// 功能：构造 QLinearGradient 对象。
 // rea decompile_all
 // name: QLinearGradient::QLinearGradient
 // address: 0x2f00d8

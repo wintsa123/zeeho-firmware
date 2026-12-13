@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_put、nl_object_get 的调用。
 // rea decompile_all
 // name: rtnl_addr_set_link
 // address: 0x11e874

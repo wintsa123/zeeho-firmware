@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_clear。
 // rea decompile_all
 // name: std::__cxx11::_List_base<CarbitECSDK::OTAManager::OTAFile,std::allocator<CarbitECSDK::OTAManager::OTAFile>>::_M_clear
 // address: 0x1ead20

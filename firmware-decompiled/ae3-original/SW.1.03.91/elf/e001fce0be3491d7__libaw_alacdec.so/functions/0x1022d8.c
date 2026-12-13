@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACset_ag_params。
 // rea decompile_all
 // name: AudioALACset_standard_ag_params
 // address: 0x1022d8

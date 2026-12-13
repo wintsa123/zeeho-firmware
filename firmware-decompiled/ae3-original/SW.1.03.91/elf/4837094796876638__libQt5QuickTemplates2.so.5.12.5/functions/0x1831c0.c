@@ -1,3 +1,4 @@
+// 功能：将调用转交给 menus，不传入参数。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::menus
 // address: 0x1831c0

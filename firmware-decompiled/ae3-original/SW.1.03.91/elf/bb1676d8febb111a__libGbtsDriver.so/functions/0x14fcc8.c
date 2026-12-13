@@ -1,3 +1,4 @@
+// 功能：将 0xcccdaedd 写入 *param_1。
 // rea decompile_all
 // name: get_relation_inter_hf
 // address: 0x14fcc8

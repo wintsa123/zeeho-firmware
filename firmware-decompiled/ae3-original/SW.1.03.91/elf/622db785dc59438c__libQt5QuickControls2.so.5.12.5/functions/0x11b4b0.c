@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickClippedText::clipY
 // address: 0x11b4b0

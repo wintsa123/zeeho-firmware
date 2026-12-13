@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endSetModel。
 // rea decompile_all
 // name: QQuickTumblerPrivate::endSetModel
 // address: 0x182ff0

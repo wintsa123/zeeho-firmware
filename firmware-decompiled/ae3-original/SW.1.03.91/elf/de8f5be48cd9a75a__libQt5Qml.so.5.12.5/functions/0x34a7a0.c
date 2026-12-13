@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModel：设置 WatchedRoles。
 // rea decompile_all
 // name: QQmlDelegateModel::setWatchedRoles
 // address: 0x34a7a0

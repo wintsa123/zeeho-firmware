@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 otaCruiseOvertakingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::otaCruiseOvertakingChanged
 // address: 0x6c9f90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __woverflow 的调用。
 // rea decompile_all
 // name: putwc_unlocked
 // address: 0x1636d0

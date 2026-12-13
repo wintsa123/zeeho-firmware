@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_transport_get_ptr2。
 // rea decompile_all
 // name: gnutls::session::get_transport_ptr
 // address: 0x109694

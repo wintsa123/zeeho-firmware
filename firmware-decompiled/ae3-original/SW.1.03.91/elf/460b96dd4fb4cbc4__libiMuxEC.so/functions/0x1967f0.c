@@ -1,3 +1,4 @@
+// 功能：将调用转交给 engine_table_select，不传入参数。
 // rea decompile_all
 // name: engine_table_select
 // address: 0x1967f0

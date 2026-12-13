@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ReturnPicture。
 // rea decompile_all
 // name: <EXTERNAL>::ReturnPicture
 // address: 0x106db0

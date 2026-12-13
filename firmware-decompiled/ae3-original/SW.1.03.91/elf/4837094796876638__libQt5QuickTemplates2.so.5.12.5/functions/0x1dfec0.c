@@ -1,3 +1,4 @@
+// 功能：发出 QQuickOverlayAttached 的 modelessChanged 信号。
 // rea decompile_all
 // name: QQuickOverlayAttached::modelessChanged
 // address: 0x1dfec0

@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>::emplace_back<mmi::notification::NotificationInfo>
 // address: 0x17fba0

@@ -1,3 +1,4 @@
+// 功能：QOpenGLDebugMessage：创建 ThirdPartyMessage。
 // rea decompile_all
 // name: QOpenGLDebugMessage::createThirdPartyMessage
 // address: 0x3b4940

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x13。
 // rea decompile_all
 // name: QChar::currentUnicodeVersion
 // address: 0x1f9700

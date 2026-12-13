@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0015cdf0、FUN_0015cf70。
 // rea decompile_all
 // name: tmpnam_r
 // address: 0x15ccc8

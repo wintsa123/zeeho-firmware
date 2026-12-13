@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 PageInstallResult。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handlePageInstallResult
 // address: 0x2263f8

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickBasePositioner 的 moveChanged 信号。
 // rea decompile_all
 // name: QQuickBasePositioner::moveChanged
 // address: 0x370bac

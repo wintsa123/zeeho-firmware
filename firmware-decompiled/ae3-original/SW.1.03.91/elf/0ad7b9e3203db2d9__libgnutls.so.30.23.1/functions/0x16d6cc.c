@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 *param_1。
 // rea decompile_all
 // name: gnutls_tdb_set_store_func
 // address: 0x16d6cc

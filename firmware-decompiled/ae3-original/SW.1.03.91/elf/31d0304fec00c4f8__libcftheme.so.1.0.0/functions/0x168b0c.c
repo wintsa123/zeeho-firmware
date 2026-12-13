@@ -1,3 +1,4 @@
+// 功能：构造 move_iterator 对象。
 // rea decompile_all
 // name: std::move_iterator<mmi::theme::FileInfo*>::move_iterator
 // address: 0x168b0c

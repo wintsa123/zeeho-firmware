@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItem::isEnabled，不传入参数。
 // rea decompile_all
 // name: QQuickPopup::isEnabled
 // address: 0x1b998c

@@ -1,3 +1,4 @@
+// 功能：解析 is_name_safe。
 // rea decompile_all
 // name: parse_is_name_safe
 // address: 0x1a409c

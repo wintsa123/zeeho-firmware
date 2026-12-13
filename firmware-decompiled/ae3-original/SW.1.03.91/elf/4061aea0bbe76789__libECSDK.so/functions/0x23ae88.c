@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 DisableAoaHID。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setDisableAoaHID
 // address: 0x23ae88

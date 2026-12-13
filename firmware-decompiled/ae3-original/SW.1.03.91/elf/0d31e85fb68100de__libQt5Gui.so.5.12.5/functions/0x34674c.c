@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qt_find_ellipse_coords。
 // rea decompile_all
 // name: FUN_0034674c
 // address: 0x34674c

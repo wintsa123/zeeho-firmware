@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 TirePressure。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendTirePressure
 // address: 0x1ef8d0

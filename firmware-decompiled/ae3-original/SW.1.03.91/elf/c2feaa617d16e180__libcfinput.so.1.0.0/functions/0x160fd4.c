@@ -1,3 +1,4 @@
+// 功能：构造 RpcInputEvent 对象。
 // rea decompile_all
 // name: mmi::input::RpcInputEvent::RpcInputEvent
 // address: 0x160fd4

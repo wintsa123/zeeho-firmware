@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 InputStart。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleInputStart
 // address: 0x1ed150

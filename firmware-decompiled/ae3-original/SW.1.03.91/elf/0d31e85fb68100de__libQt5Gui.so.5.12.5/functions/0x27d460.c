@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inFontUcs4。
 // rea decompile_all
 // name: QFontMetricsF::inFont
 // address: 0x27d460

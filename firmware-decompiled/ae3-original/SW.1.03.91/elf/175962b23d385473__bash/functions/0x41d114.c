@@ -1,3 +1,4 @@
+// 功能：禁用 priv_mode。
 // rea decompile_all
 // name: disable_priv_mode
 // address: 0x41d114

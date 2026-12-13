@@ -1,3 +1,4 @@
+// 功能：更新 selem_enum_item。
 // rea decompile_all
 // name: update_selem_enum_item
 // address: 0x10cee8

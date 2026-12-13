@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endl。
 // rea decompile_all
 // name: endl
 // address: 0x18ac80

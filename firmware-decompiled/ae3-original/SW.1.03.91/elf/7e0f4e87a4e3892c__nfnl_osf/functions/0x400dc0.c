@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nfnl_subsys_close。
 // rea decompile_all
 // name: <EXTERNAL>::nfnl_subsys_close
 // address: 0x400dc0

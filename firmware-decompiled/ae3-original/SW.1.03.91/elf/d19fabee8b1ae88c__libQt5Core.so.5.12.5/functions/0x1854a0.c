@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：检查 Instance。
 // rea decompile_all
 // name: QCoreApplicationPrivate::checkInstance
 // address: 0x1854a0

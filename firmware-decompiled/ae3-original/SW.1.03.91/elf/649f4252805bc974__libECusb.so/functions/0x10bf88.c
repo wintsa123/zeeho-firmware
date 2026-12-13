@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_init、usbi_mutex_init_recursive 的调用。
 // rea decompile_all
 // name: usbi_io_init
 // address: 0x10bf88

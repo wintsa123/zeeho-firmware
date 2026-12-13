@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_config_imake_pointer，不传入参数。
 // rea decompile_all
 // name: snd_config_imake_pointer
 // address: 0x134bb0

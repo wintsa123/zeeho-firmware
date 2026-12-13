@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、renderableNode 的调用。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::nodeRemoved
 // address: 0x29636c

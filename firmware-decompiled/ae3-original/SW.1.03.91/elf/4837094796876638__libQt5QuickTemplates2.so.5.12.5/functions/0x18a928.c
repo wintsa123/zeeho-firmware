@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickAbstractButton::clicked 的调用。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::click
 // address: 0x18a928

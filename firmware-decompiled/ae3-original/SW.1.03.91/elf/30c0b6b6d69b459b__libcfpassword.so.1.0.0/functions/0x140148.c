@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::__detail::_Node_iterator<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>,false,false>>
 // address: 0x140148

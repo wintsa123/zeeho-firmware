@@ -1,3 +1,4 @@
+// 功能：析构 QResizeEvent 对象。
 // rea decompile_all
 // name: QResizeEvent::~QResizeEvent
 // address: 0x217cbc

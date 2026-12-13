@@ -1,3 +1,4 @@
+// 功能：构造 QQuickViewSection 对象。
 // rea decompile_all
 // name: QQuickViewSection::QQuickViewSection
 // address: 0x205f50

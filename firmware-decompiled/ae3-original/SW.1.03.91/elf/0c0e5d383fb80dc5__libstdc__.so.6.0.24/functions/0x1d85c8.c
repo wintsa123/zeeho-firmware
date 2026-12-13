@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wcslen、append 的调用。
 // rea decompile_all
 // name: std::wstring::operator+=
 // address: 0x1d85c8

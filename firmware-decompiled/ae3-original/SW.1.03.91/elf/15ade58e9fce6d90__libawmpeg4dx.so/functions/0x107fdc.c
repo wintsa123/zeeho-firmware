@@ -1,3 +1,4 @@
+// 功能：初始化 h263_dc_for_msmpeg4。
 // rea decompile_all
 // name: init_h263_dc_for_msmpeg4
 // address: 0x107fdc

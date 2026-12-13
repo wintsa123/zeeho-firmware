@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNS_RegisterInterface，不传入参数。
 // rea decompile_all
 // name: mDNS_RegisterInterface
 // address: 0x1e9c00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 componentFinalized。
 // rea decompile_all
 // name: QQuickAbstractAnimation::componentFinalized
 // address: 0x20e660

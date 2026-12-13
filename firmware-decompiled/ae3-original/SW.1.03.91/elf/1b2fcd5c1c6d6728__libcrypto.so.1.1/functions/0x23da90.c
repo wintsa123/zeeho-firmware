@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY2PKCS8、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_0023da90
 // address: 0x23da90

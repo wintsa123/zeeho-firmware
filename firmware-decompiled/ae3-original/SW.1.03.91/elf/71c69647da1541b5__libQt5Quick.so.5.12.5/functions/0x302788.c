@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 preeditTextChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::preeditTextChanged
 // address: 0x302788

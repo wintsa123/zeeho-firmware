@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RSA_generate_multi_prime_key。
 // rea decompile_all
 // name: <EXTERNAL>::RSA_generate_multi_prime_key
 // address: 0x41d200

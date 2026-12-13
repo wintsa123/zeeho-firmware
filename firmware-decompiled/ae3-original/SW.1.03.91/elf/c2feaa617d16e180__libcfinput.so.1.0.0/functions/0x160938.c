@@ -1,3 +1,4 @@
+// 功能：InputManagerService：处理 KeyUp。
 // rea decompile_all
 // name: mmi::input::InputManagerService::handleKeyUp
 // address: 0x160938

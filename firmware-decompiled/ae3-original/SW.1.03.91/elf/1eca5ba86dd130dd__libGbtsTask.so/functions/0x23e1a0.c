@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_file_szie，不传入参数。
 // rea decompile_all
 // name: get_file_szie
 // address: 0x23e1a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_match_one_id 的调用。
 // rea decompile_all
 // name: usb_match_id
 // address: 0x110ed0

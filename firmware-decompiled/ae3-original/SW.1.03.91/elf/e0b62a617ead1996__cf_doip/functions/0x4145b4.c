@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pointer_to 的调用。
 // rea decompile_all
 // name: std::__cxx11::string::_M_local_data
 // address: 0x4145b4

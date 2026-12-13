@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 != 0。
 // rea decompile_all
 // name: nettle_yarrow_key_event_estimate
 // address: 0x122950

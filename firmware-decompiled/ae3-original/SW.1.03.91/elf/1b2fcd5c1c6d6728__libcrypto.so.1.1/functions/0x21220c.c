@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 e + 0x50 处的函数指针间接调用。
 // rea decompile_all
 // name: ENGINE_set_default_pkey_asn1_meths
 // address: 0x21220c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_handle_client_connect_req，不传入参数。
 // rea decompile_all
 // name: rfc_handle_client_connect_req
 // address: 0x236ff0

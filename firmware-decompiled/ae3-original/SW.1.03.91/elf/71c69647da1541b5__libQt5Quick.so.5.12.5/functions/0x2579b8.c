@@ -1,3 +1,4 @@
+// 功能：发出 QQuickCurve 的 xChanged 信号。
 // rea decompile_all
 // name: QQuickCurve::xChanged
 // address: 0x2579b8

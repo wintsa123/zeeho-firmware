@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_keyword_count、sqlite3_keyword_name 的调用。
 // rea decompile_all
 // name: FUN_00408864
 // address: 0x408864

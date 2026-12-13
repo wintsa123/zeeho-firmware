@@ -1,3 +1,4 @@
+// 功能：istream：交换对象内容。
 // rea decompile_all
 // name: std::istream::swap
 // address: 0x1f89e8

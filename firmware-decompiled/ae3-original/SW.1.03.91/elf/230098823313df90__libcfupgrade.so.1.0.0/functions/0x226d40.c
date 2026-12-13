@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,mmi::upgrade::UpgradeExecutor::BigModuleAggregate>,true>>
 // address: 0x226d40

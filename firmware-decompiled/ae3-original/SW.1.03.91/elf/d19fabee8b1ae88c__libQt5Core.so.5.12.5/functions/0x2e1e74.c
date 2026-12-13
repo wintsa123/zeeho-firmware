@@ -1,3 +1,4 @@
+// 功能：QObject：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QObject::metaObject
 // address: 0x2e1e74

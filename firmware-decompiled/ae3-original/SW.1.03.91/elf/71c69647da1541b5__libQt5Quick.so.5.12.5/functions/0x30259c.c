@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 verticalAlignmentChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::verticalAlignmentChanged
 // address: 0x30259c

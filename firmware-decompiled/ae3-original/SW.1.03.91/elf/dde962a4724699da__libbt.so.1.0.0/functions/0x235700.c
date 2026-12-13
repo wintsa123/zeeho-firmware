@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<std::function<void(std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>const&)>*>
 // address: 0x235700

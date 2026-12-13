@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stateRedirect。
 // rea decompile_all
 // name: QQuickParticleSystem::stateRedirect
 // address: 0x11d370

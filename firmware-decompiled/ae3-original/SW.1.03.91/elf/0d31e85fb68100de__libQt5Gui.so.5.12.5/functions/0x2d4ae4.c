@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003fa3d0。
 // rea decompile_all
 // name: hb_qt_font_set_use_design_metrics
 // address: 0x2d4ae4

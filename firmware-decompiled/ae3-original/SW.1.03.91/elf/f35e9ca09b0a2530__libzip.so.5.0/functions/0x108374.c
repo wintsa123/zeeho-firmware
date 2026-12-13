@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、zip_get_name 的调用。
 // rea decompile_all
 // name: zip_file_rename
 // address: 0x108374

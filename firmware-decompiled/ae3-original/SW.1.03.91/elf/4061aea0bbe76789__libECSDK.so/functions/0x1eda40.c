@@ -1,3 +1,4 @@
+// 功能：LicenseManager：检查 Uuid。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::checkUuid
 // address: 0x1eda40

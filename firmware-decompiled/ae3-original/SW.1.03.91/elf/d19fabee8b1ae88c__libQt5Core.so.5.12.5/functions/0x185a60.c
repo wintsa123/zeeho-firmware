@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lastIndexIn，不传入参数。
 // rea decompile_all
 // name: QRegExp::lastIndexIn
 // address: 0x185a60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_enable_endpoint 的调用。
 // rea decompile_all
 // name: usb_enable_interface
 // address: 0x10e880

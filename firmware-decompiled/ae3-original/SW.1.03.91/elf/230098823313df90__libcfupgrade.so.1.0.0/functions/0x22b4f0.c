@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__niter_base<FirmInfo_const*,std::vector<FirmInfo,std::allocator<FirmInfo>>>
 // address: 0x22b4f0

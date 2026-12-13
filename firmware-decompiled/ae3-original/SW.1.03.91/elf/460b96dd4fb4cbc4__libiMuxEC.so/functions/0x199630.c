@@ -1,3 +1,4 @@
+// 功能：将调用转交给 list_init2，不传入参数。
 // rea decompile_all
 // name: list_init2
 // address: 0x199630

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 page_align，不传入参数。
 // rea decompile_all
 // name: page_align
 // address: 0x136390

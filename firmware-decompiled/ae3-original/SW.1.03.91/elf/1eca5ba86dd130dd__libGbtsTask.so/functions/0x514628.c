@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAmAudioPathAddSinkReq 消息。
 // rea decompile_all
 // name: CsrAmAudioPathAddSinkReqSer
 // address: 0x514628

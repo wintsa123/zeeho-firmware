@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlContextData::resolvedUrl。
 // rea decompile_all
 // name: QQmlContext::resolvedUrl
 // address: 0x2d3ecc

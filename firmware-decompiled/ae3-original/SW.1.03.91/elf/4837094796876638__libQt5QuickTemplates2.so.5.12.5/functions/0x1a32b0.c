@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickDelayButton::setProgress、QQuickTransitionManager::QQuickTransitionManager 的调用。
 // rea decompile_all
 // name: FUN_001a32b0
 // address: 0x1a32b0

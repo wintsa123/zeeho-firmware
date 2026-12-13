@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SubtitleRenderCompStop、AudioRenderCompStop 的调用。
 // rea decompile_all
 // name: PlayerStop
 // address: 0x119f78

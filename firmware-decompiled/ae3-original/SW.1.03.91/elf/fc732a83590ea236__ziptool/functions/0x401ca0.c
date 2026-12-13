@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_add_dir。
 // rea decompile_all
 // name: <EXTERNAL>::zip_add_dir
 // address: 0x401ca0

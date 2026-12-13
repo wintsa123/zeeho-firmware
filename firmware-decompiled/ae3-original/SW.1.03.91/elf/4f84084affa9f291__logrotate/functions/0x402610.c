@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iswblank。
 // rea decompile_all
 // name: <EXTERNAL>::iswblank
 // address: 0x402610

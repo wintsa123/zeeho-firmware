@@ -1,3 +1,4 @@
+// 功能：UsbUtils：写入 USBMode。
 // rea decompile_all
 // name: mmi::utils::UsbUtils::writeUSBMode
 // address: 0x1037cc

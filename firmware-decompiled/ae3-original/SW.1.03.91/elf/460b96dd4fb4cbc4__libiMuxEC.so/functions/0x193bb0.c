@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_ccm128_init，不传入参数。
 // rea decompile_all
 // name: CRYPTO_ccm128_init
 // address: 0x193bb0

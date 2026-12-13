@@ -1,3 +1,4 @@
+// 功能：将 (QQuickTumblerPrivate)0x1 写入 this[0x1f6]。
 // rea decompile_all
 // name: QQuickTumblerPrivate::beginSetModel
 // address: 0x1d82e8

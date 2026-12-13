@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_lock 获取互斥锁。
 // rea decompile_all
 // name: android::Mutex::lock
 // address: 0x12d134

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changed。
 // rea decompile_all
 // name: QQmlDelegateChoice::changed
 // address: 0x1aee50

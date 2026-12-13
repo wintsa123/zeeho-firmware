@@ -1,3 +1,4 @@
+// 功能：调用 BN_mod_inverse 并返回其结果。
 // rea decompile_all
 // name: BN_mod_inverse
 // address: 0x18fd30

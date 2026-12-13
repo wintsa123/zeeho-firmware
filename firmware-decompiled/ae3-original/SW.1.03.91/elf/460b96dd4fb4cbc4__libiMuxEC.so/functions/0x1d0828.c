@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 service_client_free 的调用。
 // rea decompile_all
 // name: property_list_service_client_free
 // address: 0x1d0828

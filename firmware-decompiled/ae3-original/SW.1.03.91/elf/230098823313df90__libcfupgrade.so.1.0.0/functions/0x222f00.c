@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<UDSDevice::OneProgramData>
 // address: 0x222f00

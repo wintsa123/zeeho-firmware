@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<std::__cxx11::string>,std::allocator<mmi::utils::CFFuture<std::__cxx11::string>>,std::shared_ptr<mmi::utils::CFSharedState<std::__cxx11::string>>&>
 // address: 0x28b5a4

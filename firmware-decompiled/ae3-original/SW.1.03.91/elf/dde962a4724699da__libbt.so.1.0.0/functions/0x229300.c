@@ -1,3 +1,4 @@
+// 功能：将调用转交给 addressStringIsValid。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::addressStringIsValid
 // address: 0x229300

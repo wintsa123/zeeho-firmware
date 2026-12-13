@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__freeres
 // address: 0x18e870

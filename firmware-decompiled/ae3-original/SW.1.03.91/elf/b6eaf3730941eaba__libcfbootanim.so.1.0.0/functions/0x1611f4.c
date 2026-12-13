@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ldexpf。
 // rea decompile_all
 // name: std::ldexp
 // address: 0x1611f4

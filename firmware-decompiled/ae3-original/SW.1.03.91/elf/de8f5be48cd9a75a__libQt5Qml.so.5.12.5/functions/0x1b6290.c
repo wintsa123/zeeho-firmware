@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::closingDown。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::closingDown
 // address: 0x1b6290

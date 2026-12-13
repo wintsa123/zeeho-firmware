@@ -1,3 +1,4 @@
+// 功能：QPropertyAnimation：设置 PropertyName。
 // rea decompile_all
 // name: QPropertyAnimation::setPropertyName
 // address: 0x197be8

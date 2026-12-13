@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getRequestEraseMsg。
 // rea decompile_all
 // name: RS485Device::getRequestEraseMsg
 // address: 0x21c5f0

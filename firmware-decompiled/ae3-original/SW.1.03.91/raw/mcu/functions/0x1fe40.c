@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 *puVar4 与掩码 0x800 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_0001fe40
 // address: 0x1fe40

@@ -1,3 +1,4 @@
+// 功能：QSessionManager：设置 RestartCommand。
 // rea decompile_all
 // name: QSessionManager::setRestartCommand
 // address: 0x20442c

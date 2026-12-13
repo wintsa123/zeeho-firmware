@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCharFormat::QTextCharFormat 的调用。
 // rea decompile_all
 // name: QTextFragment::charFormat
 // address: 0x29eb60

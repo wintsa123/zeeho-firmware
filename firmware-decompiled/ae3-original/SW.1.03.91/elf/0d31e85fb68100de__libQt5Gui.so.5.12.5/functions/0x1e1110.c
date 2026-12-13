@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maxTextureSize。
 // rea decompile_all
 // name: QOpenGLContextPrivate::maxTextureSize
 // address: 0x1e1110

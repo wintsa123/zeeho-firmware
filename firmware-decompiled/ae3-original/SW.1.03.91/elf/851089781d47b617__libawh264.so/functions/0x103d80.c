@@ -1,3 +1,4 @@
+// 功能：调用 H264RequestOneFrameStream 并返回其结果。
 // rea decompile_all
 // name: H264RequestOneFrameStream
 // address: 0x103d80

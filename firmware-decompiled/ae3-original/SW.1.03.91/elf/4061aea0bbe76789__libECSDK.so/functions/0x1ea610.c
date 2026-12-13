@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNS_StopNATOperation_internal，不传入参数。
 // rea decompile_all
 // name: mDNS_StopNATOperation_internal
 // address: 0x1ea610

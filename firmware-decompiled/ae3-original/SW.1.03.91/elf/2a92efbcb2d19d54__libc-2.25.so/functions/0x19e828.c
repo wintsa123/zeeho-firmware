@@ -1,3 +1,4 @@
+// 功能：调用 getpgid 并返回其结果。
 // rea decompile_all
 // name: getpgrp
 // address: 0x19e828

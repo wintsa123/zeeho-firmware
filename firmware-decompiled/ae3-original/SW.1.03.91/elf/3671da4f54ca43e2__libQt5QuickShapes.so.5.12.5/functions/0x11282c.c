@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShape 的 statusChanged 信号。
 // rea decompile_all
 // name: QQuickShape::statusChanged
 // address: 0x11282c

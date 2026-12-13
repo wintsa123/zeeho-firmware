@@ -1,3 +1,4 @@
+// 功能：将调用转交给 takeFromReusableItemsPool。
 // rea decompile_all
 // name: QQmlTableInstanceModel::takeFromReusableItemsPool
 // address: 0x1ae610

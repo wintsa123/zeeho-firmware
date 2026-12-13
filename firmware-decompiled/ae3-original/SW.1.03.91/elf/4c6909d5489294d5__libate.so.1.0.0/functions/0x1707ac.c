@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::ate::BtMacListener,std::allocator<mmi::ate::BtMacListener>,mmi::ate::AteManagerService*>
 // address: 0x1707ac

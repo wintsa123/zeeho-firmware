@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wheelEvent。
 // rea decompile_all
 // name: QQuickItem::wheelEvent
 // address: 0x20b9a0

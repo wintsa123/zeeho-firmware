@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_get_object、ERR_put_error 的调用。
 // rea decompile_all
 // name: d2i_ASN1_BOOLEAN
 // address: 0x2dd070

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 switchD_001e3d34::caseD_1 的调用。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::visit
 // address: 0x1e4900

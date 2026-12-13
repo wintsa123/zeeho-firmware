@@ -1,3 +1,4 @@
+// 功能：析构 _Function_base 对象。
 // rea decompile_all
 // name: std::_Function_base::~_Function_base
 // address: 0x244548

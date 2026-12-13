@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x450 处的字段。
 // rea decompile_all
 // name: rtnl_link_get_promiscuity
 // address: 0x128544

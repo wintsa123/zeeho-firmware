@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScLeCsrkCounterChangeIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtScLeCsrkCounterChangeIndHandler
 // address: 0x237c60

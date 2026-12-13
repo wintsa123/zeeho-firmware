@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_cmp 的调用。
 // rea decompile_all
 // name: ec_GF2m_simple_cmp
 // address: 0x2a06c0

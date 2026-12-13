@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：重置 VerticalCenter。
 // rea decompile_all
 // name: QQuickAnchors::resetVerticalCenter
 // address: 0x2accc4

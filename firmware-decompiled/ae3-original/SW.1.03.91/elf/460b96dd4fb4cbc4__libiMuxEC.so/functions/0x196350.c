@@ -1,3 +1,4 @@
+// 功能：调用 ECDSA_SIG_new 并返回其结果。
 // rea decompile_all
 // name: ECDSA_SIG_new
 // address: 0x196350

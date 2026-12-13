@@ -1,3 +1,4 @@
+// 功能：析构 LicenseManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::~LicenseManager
 // address: 0x24f6e8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 context。
 // rea decompile_all
 // name: QOpenGLPaintDevice::context
 // address: 0x1ee280

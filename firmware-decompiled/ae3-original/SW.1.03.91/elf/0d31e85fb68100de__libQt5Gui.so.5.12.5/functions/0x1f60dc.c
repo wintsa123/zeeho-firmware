@@ -1,3 +1,4 @@
+// 功能：构造 QAccessibleBridgePlugin 对象。
 // rea decompile_all
 // name: QAccessibleBridgePlugin::QAccessibleBridgePlugin
 // address: 0x1f60dc

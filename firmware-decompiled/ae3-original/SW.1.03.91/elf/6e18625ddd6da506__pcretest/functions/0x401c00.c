@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcre_assign_jit_stack。
 // rea decompile_all
 // name: <EXTERNAL>::pcre_assign_jit_stack
 // address: 0x401c00

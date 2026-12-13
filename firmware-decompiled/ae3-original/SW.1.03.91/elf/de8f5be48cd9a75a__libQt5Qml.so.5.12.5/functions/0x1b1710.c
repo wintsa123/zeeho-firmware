@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：设置 NamedProperty。
 // rea decompile_all
 // name: QQmlPropertyCache::setNamedProperty<QHashedString>
 // address: 0x1b1710

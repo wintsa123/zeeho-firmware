@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMsgConvInit、CsrBtAttConverterInit 的调用。
 // rea decompile_all
 // name: CsrBtConverterInit
 // address: 0x4465cc

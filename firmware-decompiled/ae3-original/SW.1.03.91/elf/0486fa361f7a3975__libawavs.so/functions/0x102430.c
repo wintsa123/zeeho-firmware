@@ -1,3 +1,4 @@
+// 功能：调用 RePalloc_temp_sbmInfo 并返回其结果。
 // rea decompile_all
 // name: RePalloc_temp_sbmInfo
 // address: 0x102430

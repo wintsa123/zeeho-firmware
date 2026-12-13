@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 memmove，用于移动可重叠的内存区间。
 // rea decompile_all
 // name: <EXTERNAL>::memmove
 // address: 0x1023e0

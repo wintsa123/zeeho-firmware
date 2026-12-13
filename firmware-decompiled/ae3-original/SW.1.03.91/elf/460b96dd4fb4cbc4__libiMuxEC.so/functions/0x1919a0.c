@@ -1,3 +1,4 @@
+// 功能：将调用转交给 i2d_EC_PRIVATEKEY，不传入参数。
 // rea decompile_all
 // name: i2d_EC_PRIVATEKEY
 // address: 0x1919a0

@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformInputContextPlugin 对象。
 // rea decompile_all
 // name: QPlatformInputContextPlugin::QPlatformInputContextPlugin
 // address: 0x1fdf18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xtables_ip6mask_to_cidr
 // address: 0x106030

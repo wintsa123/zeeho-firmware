@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 TabletEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleTabletEvent
 // address: 0x1f8234

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 v 与掩码 0xffff0000 按位与的结果是否为零。
 // rea decompile_all
 // name: hevc_log2_c
 // address: 0x114164

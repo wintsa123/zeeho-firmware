@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 EndElement。
 // rea decompile_all
 // name: QXmlStreamWriter::writeEndElement
 // address: 0x18d270

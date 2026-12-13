@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_X509_NAME、EVP_MD_CTX_init 的调用。
 // rea decompile_all
 // name: X509_NAME_hash_old
 // address: 0x25cc48

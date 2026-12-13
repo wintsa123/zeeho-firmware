@@ -1,3 +1,4 @@
+// 功能：CZString：判断是否为 StaticString。
 // rea decompile_all
 // name: Json::Value::CZString::isStaticString
 // address: 0x1de840

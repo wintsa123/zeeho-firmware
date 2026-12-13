@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 horizontalPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::horizontalPaddingChanged
 // address: 0x1b7840

@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 Window。
 // rea decompile_all
 // name: QQuickPalette::resetWindow
 // address: 0x186410

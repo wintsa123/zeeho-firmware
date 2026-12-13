@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_lmap_id2name 的调用。
 // rea decompile_all
 // name: xtables_print_val_mask
 // address: 0x106c1c

@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 CarRecordStart。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleCarRecordStart
 // address: 0x228078

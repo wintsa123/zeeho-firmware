@@ -1,3 +1,4 @@
+// 功能：刷新流缓冲区 并返回调用结果。
 // rea decompile_all
 // name: _rl_ttyflush
 // address: 0x12bbe0

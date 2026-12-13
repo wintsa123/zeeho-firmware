@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
 // rea decompile_all
 // name: snd_seq_system_info_get_ports
 // address: 0x19e584

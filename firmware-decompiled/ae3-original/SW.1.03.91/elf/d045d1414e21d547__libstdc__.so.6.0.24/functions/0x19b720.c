@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wostream::_M_insert<long>
 // address: 0x19b720

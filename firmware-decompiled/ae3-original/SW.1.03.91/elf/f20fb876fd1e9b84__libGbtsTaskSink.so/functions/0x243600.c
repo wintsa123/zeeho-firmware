@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmAudioPathConfigCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrAmAudioPathConfigCfmSend
 // address: 0x243600

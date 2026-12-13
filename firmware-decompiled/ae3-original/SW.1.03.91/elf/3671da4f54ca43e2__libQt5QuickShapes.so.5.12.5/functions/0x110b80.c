@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGMaterialShader::deactivate。
 // rea decompile_all
 // name: <EXTERNAL>::QSGMaterialShader::deactivate
 // address: 0x110b80

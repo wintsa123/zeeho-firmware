@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 bVar7 分派处理分支。
 // rea decompile_all
 // name: FUN_00442e18
 // address: 0x442e18

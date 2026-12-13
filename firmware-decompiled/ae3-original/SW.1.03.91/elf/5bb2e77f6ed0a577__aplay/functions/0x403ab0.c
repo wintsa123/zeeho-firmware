@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_sw_params_current。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_sw_params_current
 // address: 0x403ab0

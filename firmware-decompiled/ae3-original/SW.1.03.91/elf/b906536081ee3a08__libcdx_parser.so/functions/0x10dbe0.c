@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CheckAudioStreamId。
 // rea decompile_all
 // name: CheckAudioStreamId
 // address: 0x10dbe0

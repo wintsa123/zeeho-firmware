@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 perform_io、scheduler_operation::complete 的调用。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::descriptor_state::do_complete
 // address: 0x20971c

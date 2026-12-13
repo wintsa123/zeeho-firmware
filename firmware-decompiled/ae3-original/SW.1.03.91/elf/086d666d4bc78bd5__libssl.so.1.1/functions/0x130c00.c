@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_VERIFY_PARAM_get0_peername。
 // rea decompile_all
 // name: SSL_get0_peername
 // address: 0x130c00

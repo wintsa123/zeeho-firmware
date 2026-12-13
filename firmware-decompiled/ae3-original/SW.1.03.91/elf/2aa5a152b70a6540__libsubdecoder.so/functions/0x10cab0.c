@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、strncpy 的调用。
 // rea decompile_all
 // name: process_external_sub_control_symbols
 // address: 0x10cab0

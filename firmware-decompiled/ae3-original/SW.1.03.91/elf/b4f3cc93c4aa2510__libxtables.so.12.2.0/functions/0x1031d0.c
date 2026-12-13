@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_parse_protocol，不传入参数。
 // rea decompile_all
 // name: xtables_parse_protocol
 // address: 0x1031d0

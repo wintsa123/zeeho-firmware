@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlAnimationTimer::startAnimations、QQmlAnimationTimer::stopTimer 的调用。
 // rea decompile_all
 // name: FUN_0033039c
 // address: 0x33039c

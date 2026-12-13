@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::fromRawData。
 // rea decompile_all
 // name: <EXTERNAL>::QString::fromRawData
 // address: 0x1e3c60

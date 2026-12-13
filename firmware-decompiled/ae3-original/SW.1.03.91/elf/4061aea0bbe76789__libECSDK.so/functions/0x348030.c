@@ -1,3 +1,4 @@
+// 功能：调用 pthread_join 等待线程结束。
 // rea decompile_all
 // name: FUN_00348030
 // address: 0x348030

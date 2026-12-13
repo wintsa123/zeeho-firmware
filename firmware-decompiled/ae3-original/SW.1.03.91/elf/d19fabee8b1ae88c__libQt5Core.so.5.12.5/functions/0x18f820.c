@@ -1,3 +1,4 @@
+// 功能：将调用转交给 value。
 // rea decompile_all
 // name: QJsonObject::value
 // address: 0x18f820

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、fread 的调用。
 // rea decompile_all
 // name: FUN_0046bda8
 // address: 0x46bda8

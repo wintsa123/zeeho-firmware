@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isatty、getenv 的调用。
 // rea decompile_all
 // name: Color_support
 // address: 0x43f574

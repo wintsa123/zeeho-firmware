@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 dm_sm_get_diversifier。
 // rea decompile_all
 // name: FUN_004c8378
 // address: 0x4c8378

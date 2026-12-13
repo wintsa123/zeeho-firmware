@@ -1,3 +1,4 @@
+// 功能：析构 QQuickRenderControl 对象。
 // rea decompile_all
 // name: QQuickRenderControl::~QQuickRenderControl
 // address: 0x345c80

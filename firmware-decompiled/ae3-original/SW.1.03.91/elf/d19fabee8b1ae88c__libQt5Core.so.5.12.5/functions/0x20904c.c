@@ -1,3 +1,4 @@
+// 功能：构造 QTextBoundaryFinder 对象。
 // rea decompile_all
 // name: QTextBoundaryFinder::QTextBoundaryFinder
 // address: 0x20904c

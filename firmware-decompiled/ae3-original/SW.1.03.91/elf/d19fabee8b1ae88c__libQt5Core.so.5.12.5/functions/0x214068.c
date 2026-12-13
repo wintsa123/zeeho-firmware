@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_inflateInit2_。
 // rea decompile_all
 // name: z_inflateInit_
 // address: 0x214068

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fprintf、free 的调用。
 // rea decompile_all
 // name: putpwent
 // address: 0x19bee0

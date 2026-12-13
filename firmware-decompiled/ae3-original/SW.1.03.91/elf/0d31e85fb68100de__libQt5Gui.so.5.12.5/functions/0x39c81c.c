@@ -1,3 +1,4 @@
+// 功能：QOpenGLFunctions：打开 GLFeatures。
 // rea decompile_all
 // name: QOpenGLFunctions::openGLFeatures
 // address: 0x39c81c

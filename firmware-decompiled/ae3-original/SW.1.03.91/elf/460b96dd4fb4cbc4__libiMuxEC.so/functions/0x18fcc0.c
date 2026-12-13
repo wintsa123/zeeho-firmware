@@ -1,3 +1,4 @@
+// 功能：调用 BIO_sock_non_fatal_error 并返回其结果。
 // rea decompile_all
 // name: BIO_sock_non_fatal_error
 // address: 0x18fcc0

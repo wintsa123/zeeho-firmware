@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_upload 日志“logUploadAsync called”。
 // rea decompile_all
 // name: mmi::log::LogUpload::logUploadAsync
 // address: 0x176790

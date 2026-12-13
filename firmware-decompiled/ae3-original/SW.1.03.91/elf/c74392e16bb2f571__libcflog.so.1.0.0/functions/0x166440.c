@@ -1,3 +1,4 @@
+// 功能：StatCollector：写入 Footer。
 // rea decompile_all
 // name: mmi::log::StatCollector::writeFooter
 // address: 0x166440

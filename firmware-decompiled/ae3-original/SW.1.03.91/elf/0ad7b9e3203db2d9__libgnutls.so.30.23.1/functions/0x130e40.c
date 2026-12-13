@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_verification_status_print，不传入参数。
 // rea decompile_all
 // name: gnutls_certificate_verification_status_print
 // address: 0x130e40

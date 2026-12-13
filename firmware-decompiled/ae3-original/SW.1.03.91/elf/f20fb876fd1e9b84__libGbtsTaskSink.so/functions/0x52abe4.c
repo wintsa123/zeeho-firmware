@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketRawCloseReq 消息。
 // rea decompile_all
 // name: CsrIpSocketRawCloseReqSer
 // address: 0x52abe4

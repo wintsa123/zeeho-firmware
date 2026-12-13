@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_area_silence、snd_pcm_format_physical_width 的调用。
 // rea decompile_all
 // name: snd_pcm_area_copy
 // address: 0x106108

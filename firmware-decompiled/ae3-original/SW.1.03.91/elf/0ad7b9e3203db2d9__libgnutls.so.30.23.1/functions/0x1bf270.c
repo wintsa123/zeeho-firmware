@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_equals 的调用。
 // rea decompile_all
 // name: FUN_001bf270
 // address: 0x1bf270

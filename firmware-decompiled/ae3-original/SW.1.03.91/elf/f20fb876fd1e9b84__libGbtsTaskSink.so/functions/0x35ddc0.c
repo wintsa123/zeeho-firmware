@@ -1,3 +1,4 @@
+// 功能：设置 logcatpath。
 // rea decompile_all
 // name: set_logcatpath
 // address: 0x35ddc0

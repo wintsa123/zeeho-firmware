@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: asio::detail::recycling_allocator<void,asio::detail::thread_info_base::default_tag>::recycling_allocator
 // address: 0x2277fc

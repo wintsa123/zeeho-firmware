@@ -1,3 +1,4 @@
+// 功能：追加 history。
 // rea decompile_all
 // name: append_history
 // address: 0x138038

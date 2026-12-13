@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001aca34。
 // rea decompile_all
 // name: Camellia_set_key
 // address: 0x1adbec

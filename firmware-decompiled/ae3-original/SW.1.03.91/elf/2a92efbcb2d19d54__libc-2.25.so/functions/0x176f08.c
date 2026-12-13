@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见向文件流写入数据、关闭文件流的操作。
 // rea decompile_all
 // name: muntrace
 // address: 0x176f08

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 any_executor 的调用。
 // rea decompile_all
 // name: asio::any_io_executor::require<asio::execution::detail::blocking::never_t<0>>
 // address: 0x2063dc

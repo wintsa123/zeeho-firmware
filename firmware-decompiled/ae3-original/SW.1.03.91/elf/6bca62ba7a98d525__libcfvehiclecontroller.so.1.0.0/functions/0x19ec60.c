@@ -1,3 +1,4 @@
+// 功能：VehicleControllerRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerRpcClientListener::onNotify
 // address: 0x19ec60

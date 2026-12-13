@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffffa。
 // rea decompile_all
 // name: snd_names_list
 // address: 0x1421e8

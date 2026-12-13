@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见逐字节比较两段内存的操作。
 // rea decompile_all
 // name: std::_Rb_tree<std::string,std::pair<std::string_const,std::string>,std::_Select1st<std::pair<std::string_const,std::string>>,std::less<std::string>,std::allocator<std::pair<std::string_const,std::string>>>::equal_range
 // address: 0xe79594

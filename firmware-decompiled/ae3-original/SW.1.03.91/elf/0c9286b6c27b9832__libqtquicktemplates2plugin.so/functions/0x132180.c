@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickScrollBar::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickScrollBar::qt_metacall
 // address: 0x132180

@@ -1,3 +1,4 @@
+// 功能：ChargeManagerService：判断是否为 LithiumBattery。
 // rea decompile_all
 // name: mmi::charge::ChargeManagerService::isLithiumBattery
 // address: 0x17cec4

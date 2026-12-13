@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AACGetLastFrameInfo，不传入参数。
 // rea decompile_all
 // name: AACGetLastFrameInfo
 // address: 0x103030

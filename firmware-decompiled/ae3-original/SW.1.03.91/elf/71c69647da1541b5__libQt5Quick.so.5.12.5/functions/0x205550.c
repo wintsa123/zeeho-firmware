@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveDisplacedTransitionChanged。
 // rea decompile_all
 // name: QQuickItemView::moveDisplacedTransitionChanged
 // address: 0x205550

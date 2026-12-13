@@ -1,3 +1,4 @@
+// 功能：调用 BackdDoorPage::indexChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006cb76c
 // address: 0x6cb76c

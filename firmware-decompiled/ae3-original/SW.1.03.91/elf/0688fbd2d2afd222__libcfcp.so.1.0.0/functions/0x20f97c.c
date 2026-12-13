@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_v、_Select1st::operator 的调用。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<cfcp_adv_channel_t,std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>,std::__detail::_Select1st,std::equal_to<cfcp_adv_channel_t>,unsigned_long,false>::_S_equals
 // address: 0x20f97c

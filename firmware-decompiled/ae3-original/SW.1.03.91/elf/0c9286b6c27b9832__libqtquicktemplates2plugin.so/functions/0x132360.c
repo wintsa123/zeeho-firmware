@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextField::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextField::qt_metacall
 // address: 0x132360

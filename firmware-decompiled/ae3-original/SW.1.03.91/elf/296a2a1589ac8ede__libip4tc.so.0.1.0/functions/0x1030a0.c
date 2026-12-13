@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、iptc_builtin 的调用。
 // rea decompile_all
 // name: iptc_delete_chain
 // address: 0x1030a0

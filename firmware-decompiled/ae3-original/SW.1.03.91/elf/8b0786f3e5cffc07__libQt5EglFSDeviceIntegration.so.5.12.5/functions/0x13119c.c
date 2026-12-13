@@ -1,3 +1,4 @@
+// 功能：QEglFSDeviceIntegrationPlugin：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QEglFSDeviceIntegrationPlugin::metaObject
 // address: 0x13119c

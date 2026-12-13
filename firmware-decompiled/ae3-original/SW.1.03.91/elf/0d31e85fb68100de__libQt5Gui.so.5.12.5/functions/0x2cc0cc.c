@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QRawFont::lineThickness
 // address: 0x2cc0cc

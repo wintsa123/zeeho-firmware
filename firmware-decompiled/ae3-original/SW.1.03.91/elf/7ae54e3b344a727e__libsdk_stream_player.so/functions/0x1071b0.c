@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freeVideoQueData。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::freeVideoQueData
 // address: 0x1071b0

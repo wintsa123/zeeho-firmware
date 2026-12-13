@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、stpcpy 的调用。
 // rea decompile_all
 // name: argz_create
 // address: 0x17bc80

@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatedNode：设置 时长。
 // rea decompile_all
 // name: QQuickAnimatedNode::setDuration
 // address: 0x119d0c

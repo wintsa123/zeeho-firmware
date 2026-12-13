@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>,std::allocator<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>>>::_M_deallocate
 // address: 0x22ddf0

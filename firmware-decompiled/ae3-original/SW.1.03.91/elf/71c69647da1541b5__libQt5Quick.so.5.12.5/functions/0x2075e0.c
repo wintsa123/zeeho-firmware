@@ -1,3 +1,4 @@
+// 功能：将调用转交给 draggingChanged。
 // rea decompile_all
 // name: QQuickPathView::draggingChanged
 // address: 0x2075e0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 & *param_1 & 0x1f 的值。
 // rea decompile_all
 // name: fetestexceptflag
 // address: 0x106120

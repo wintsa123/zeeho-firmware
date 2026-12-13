@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_find_node、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: asn1_read_value_type
 // address: 0x1083b4

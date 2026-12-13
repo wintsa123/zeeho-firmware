@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 err。
 // rea decompile_all
 // name: <EXTERNAL>::err
 // address: 0x10aab0

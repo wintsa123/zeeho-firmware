@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::cp::CpWaitItem>::~allocator
 // address: 0x1d7c80

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDspmOperatorDestroyCfm 消息。
 // rea decompile_all
 // name: CsrDspmOperatorDestroyCfmSer
 // address: 0x51fd2c

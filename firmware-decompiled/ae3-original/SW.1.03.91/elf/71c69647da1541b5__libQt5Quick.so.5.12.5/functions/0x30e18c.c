@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCursor::hasSelection、QGuiApplication::clipboard 的调用。
 // rea decompile_all
 // name: FUN_0030e18c
 // address: 0x30e18c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 make_word 的调用。
 // rea decompile_all
 // name: make_word_from_token
 // address: 0x427fc0

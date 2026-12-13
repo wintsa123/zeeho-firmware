@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iptc_commit。
 // rea decompile_all
 // name: <EXTERNAL>::iptc_commit
 // address: 0x4035d0

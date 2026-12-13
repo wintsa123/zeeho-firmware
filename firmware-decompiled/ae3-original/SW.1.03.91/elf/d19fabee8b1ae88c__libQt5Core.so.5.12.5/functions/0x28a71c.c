@@ -1,3 +1,4 @@
+// 功能：QSettings：设置 ArrayIndex。
 // rea decompile_all
 // name: QSettings::setArrayIndex
 // address: 0x28a71c

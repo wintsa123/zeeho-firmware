@@ -1,3 +1,4 @@
+// 功能：ECLoop：停止 Action。
 // rea decompile_all
 // name: CarbitECSDK::ECLoop::stopAction
 // address: 0x3067c8

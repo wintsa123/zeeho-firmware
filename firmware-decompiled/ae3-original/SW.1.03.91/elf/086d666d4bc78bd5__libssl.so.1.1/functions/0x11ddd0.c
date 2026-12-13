@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 HMAC_Final。
 // rea decompile_all
 // name: <EXTERNAL>::HMAC_Final
 // address: 0x11ddd0

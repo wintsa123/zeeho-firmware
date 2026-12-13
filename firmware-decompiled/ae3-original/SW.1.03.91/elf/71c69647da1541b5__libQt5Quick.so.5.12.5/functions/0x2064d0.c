@@ -1,3 +1,4 @@
+// 功能：将调用转交给 count。
 // rea decompile_all
 // name: QQuickItemView::count
 // address: 0x2064d0

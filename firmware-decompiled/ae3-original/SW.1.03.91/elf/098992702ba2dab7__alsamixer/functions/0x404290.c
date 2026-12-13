@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_field_back。
 // rea decompile_all
 // name: <EXTERNAL>::set_field_back
 // address: 0x404290

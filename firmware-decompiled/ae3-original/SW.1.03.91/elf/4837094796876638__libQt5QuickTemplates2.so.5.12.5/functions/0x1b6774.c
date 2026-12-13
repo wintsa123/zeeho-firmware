@@ -1,3 +1,4 @@
+// 功能：QQuickPane：设置 ContentHeight。
 // rea decompile_all
 // name: QQuickPane::setContentHeight
 // address: 0x1b6774

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcPatternFormat。
 // rea decompile_all
 // name: <EXTERNAL>::FcPatternFormat
 // address: 0x400f30

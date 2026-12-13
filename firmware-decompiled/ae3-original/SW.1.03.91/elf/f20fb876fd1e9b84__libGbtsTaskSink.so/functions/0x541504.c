@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 cJSON_AddItemReferenceToArray。
 // rea decompile_all
 // name: FUN_00541504
 // address: 0x541504

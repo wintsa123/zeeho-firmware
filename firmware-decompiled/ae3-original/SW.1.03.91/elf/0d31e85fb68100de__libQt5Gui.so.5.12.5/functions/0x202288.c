@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformThemePlugin 对象。
 // rea decompile_all
 // name: QPlatformThemePlugin::QPlatformThemePlugin
 // address: 0x202288

@@ -1,3 +1,4 @@
+// 功能：解引用 move_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::move_iterator<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>*>::operator*
 // address: 0x183d90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EVP_aes_128_cbc_hmac_sha1
 // address: 0x219e7c

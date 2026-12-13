@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x20000 写入 lVar1 偏移 0xc 处的操作。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_ReleasePos
 // address: 0x310af0

@@ -1,3 +1,4 @@
+// 功能：析构 VideoPlayerController 对象。
 // rea decompile_all
 // name: VideoPlayerController::~VideoPlayerController
 // address: 0x5fdb30

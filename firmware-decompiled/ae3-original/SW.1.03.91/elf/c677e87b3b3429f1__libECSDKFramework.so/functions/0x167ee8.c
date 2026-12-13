@@ -1,3 +1,4 @@
+// 功能：ECSDKConfig：设置 Version。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfig::setVersion
 // address: 0x167ee8

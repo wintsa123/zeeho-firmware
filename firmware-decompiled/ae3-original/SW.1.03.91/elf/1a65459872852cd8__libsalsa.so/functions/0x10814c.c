@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_interval_refine_min、snd_interval_refine_max 的调用。
 // rea decompile_all
 // name: snd_interval_refine
 // address: 0x10814c

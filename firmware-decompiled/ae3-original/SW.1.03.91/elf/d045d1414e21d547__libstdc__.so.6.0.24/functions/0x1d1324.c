@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: std::__codecvt_utf8_utf16_base<char16_t>::do_encoding
 // address: 0x1d1324

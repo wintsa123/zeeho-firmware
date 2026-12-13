@@ -1,3 +1,4 @@
+// 功能：QInputMethod：查询 FocusObject。
 // rea decompile_all
 // name: QInputMethod::queryFocusObject
 // address: 0x21d4f0

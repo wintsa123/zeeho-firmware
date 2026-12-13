@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::customEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::customEvent
 // address: 0x102280

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clock_gettime、time 的调用。
 // rea decompile_all
 // name: print_time
 // address: 0x107a0c

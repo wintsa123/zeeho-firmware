@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、strstr 的调用。
 // rea decompile_all
 // name: refreshStartTime
 // address: 0x173f2c

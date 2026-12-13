@@ -1,3 +1,4 @@
+// 功能：构造 QTextStream 对象。
 // rea decompile_all
 // name: QTextStream::QTextStream
 // address: 0x31dab4

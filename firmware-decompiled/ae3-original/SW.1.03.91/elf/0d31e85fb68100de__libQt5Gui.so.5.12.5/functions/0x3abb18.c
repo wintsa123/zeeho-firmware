@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGL2PaintEngineEx 对象。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::QOpenGL2PaintEngineEx
 // address: 0x3abb18

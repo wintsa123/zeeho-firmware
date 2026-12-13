@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f11f4。
 // rea decompile_all
 // name: QRegExp::captureCount
 // address: 0x1f15c8

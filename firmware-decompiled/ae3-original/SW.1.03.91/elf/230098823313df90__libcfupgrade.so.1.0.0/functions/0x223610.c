@@ -1,3 +1,4 @@
+// 功能：IUpgradeComponent：通知 状态。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeComponent::notifyStatus
 // address: 0x223610

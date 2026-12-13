@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2SetDisplayBuf。
 // rea decompile_all
 // name: Mpeg2SetDisplayBuf
 // address: 0x102a80

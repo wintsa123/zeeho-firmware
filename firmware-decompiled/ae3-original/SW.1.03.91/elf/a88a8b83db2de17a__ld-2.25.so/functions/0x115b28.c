@@ -1,3 +1,4 @@
+// 功能：检查 one_fd。
 // rea decompile_all
 // name: check_one_fd
 // address: 0x115b28

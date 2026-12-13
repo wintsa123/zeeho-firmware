@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_assign。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::do_assign
 // address: 0x1e53b0

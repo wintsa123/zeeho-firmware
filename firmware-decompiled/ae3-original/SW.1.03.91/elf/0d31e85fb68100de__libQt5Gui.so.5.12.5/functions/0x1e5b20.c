@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activated。
 // rea decompile_all
 // name: QPlatformMenuItem::activated
 // address: 0x1e5b20

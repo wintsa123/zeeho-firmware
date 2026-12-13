@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 parent、QRect::contains 的调用。
 // rea decompile_all
 // name: QPlatformWindow::screenForGeometry
 // address: 0x203164

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vidattr_sp。
 // rea decompile_all
 // name: vidattr
 // address: 0x12074c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 != 0。
 // rea decompile_all
 // name: TruncateUTF8ToLength
 // address: 0x28c2a0

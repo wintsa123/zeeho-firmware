@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 4 写入 plVar11 偏移 5 处的操作。
 // rea decompile_all
 // name: FUN_ffffff80080e2ed0
 // address: 0xffffff80080e2ed0

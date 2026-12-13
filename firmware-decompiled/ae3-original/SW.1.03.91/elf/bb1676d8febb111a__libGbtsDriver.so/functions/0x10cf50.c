@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspPumpTxMsgs，不传入参数。
 // rea decompile_all
 // name: CsrAbcspPumpTxMsgs
 // address: 0x10cf50

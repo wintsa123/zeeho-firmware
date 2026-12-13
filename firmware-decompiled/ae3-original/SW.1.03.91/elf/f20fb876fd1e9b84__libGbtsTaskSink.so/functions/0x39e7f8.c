@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrBtAvrcpCtInformDispCharsetCfmBuild
 // address: 0x39e7f8

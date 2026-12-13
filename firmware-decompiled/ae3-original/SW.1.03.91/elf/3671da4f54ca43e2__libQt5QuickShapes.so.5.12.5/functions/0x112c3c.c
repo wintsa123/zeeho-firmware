@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x16c) 的值。
 // rea decompile_all
 // name: QQuickShapePath::capStyle
 // address: 0x112c3c

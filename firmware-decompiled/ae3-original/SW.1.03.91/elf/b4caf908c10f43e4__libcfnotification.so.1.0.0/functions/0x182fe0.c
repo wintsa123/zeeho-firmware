@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::notification::NotificationRpcRequestHandler2>::construct<mmi::notification::NotificationRpcRequestHandler2,mmi::notification::NotificationManagerService2*>
 // address: 0x182fe0

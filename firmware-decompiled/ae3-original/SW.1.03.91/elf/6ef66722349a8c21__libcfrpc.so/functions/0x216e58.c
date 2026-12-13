@@ -1,3 +1,4 @@
+// 功能：service_registry：添加 service。
 // rea decompile_all
 // name: asio::detail::service_registry::add_service<asio::detail::config_from_concurrency_hint_service>
 // address: 0x216e58

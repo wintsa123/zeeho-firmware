@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __sched_get_priority_min、__sched_get_priority_max 的调用。
 // rea decompile_all
 // name: pthread_setattr_default_np
 // address: 0x112e80

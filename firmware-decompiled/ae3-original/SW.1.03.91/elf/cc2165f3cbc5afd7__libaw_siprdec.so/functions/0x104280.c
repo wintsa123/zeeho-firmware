@@ -1,3 +1,4 @@
+// 功能：初始化 dec_swt。
 // rea decompile_all
 // name: init_dec_swt
 // address: 0x104280

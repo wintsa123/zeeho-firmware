@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 termsig_handler、throw_to_top_level 的调用。
 // rea decompile_all
 // name: FUN_00419130
 // address: 0x419130

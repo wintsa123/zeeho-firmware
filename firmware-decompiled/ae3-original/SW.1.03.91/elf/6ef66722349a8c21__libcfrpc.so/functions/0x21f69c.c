@@ -1,3 +1,4 @@
+// 功能：io_object_impl：读取 executor。
 // rea decompile_all
 // name: asio::detail::io_object_impl<asio::detail::reactive_socket_service<asio::local::stream_protocol>,asio::any_io_executor>::get_executor
 // address: 0x21f69c

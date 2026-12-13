@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crt_set_crl_dist_points2，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_crt_set_crl_dist_points2
 // address: 0x12f090

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetQuickGearSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetQuickGearSetting
 // address: 0x1f9408

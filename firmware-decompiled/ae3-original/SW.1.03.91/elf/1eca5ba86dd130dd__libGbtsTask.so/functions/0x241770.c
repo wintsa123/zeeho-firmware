@@ -1,3 +1,4 @@
+// 功能：处理 PacConnectCfm。
 // rea decompile_all
 // name: handlePacConnectCfm
 // address: 0x241770

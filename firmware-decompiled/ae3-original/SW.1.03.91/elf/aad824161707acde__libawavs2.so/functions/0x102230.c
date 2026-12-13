@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2FlushDelayedPictures。
 // rea decompile_all
 // name: Avs2FlushDelayedPictures
 // address: 0x102230

@@ -1,3 +1,4 @@
+// 功能：调用 defaultFrameRateValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::defaultFrameRateValue
 // address: 0x11ffd0

@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeFactory：判断是否为 ValueType。
 // rea decompile_all
 // name: QQmlValueTypeFactory::isValueType
 // address: 0x2f6844

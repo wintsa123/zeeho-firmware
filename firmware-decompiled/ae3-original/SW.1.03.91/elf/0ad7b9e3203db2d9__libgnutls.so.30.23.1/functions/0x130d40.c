@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_sha3_256_init。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_sha3_256_init
 // address: 0x130d40

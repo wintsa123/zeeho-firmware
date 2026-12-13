@@ -1,3 +1,4 @@
+// 功能：构造 IMURpcListener 对象。
 // rea decompile_all
 // name: mmi::imu::IMURpcListener::IMURpcListener
 // address: 0x1332b4

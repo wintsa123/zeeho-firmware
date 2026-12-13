@@ -1,3 +1,4 @@
+// 功能：复制 AEvent。
 // rea decompile_all
 // name: copyAEvent
 // address: 0x2b4a00

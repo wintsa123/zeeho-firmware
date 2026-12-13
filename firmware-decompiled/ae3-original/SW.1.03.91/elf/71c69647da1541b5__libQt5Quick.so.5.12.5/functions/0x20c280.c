@@ -1,3 +1,4 @@
+// 功能：将调用转交给 anyPointerHandlerWants。
 // rea decompile_all
 // name: QQuickItemPrivate::anyPointerHandlerWants
 // address: 0x20c280

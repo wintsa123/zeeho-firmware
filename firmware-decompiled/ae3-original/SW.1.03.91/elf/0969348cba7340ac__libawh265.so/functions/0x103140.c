@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcPtsListInfoDebug。
 // rea decompile_all
 // name: HevcPtsListInfoDebug
 // address: 0x103140

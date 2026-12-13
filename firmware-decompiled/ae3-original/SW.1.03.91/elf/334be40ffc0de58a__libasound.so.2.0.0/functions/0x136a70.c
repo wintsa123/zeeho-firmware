@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_copy_data，不传入参数。
 // rea decompile_all
 // name: tplg_copy_data
 // address: 0x136a70

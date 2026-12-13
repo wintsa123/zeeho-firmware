@@ -1,3 +1,4 @@
+// 功能：构造 CFDefaultTaskRunner 对象。
 // rea decompile_all
 // name: mmi::utils::CFDefaultTaskRunner::CFDefaultTaskRunner
 // address: 0x18e860

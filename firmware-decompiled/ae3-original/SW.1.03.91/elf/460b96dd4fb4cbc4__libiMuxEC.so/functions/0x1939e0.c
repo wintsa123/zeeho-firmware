@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_check_clienthello_tlsext_late，不传入参数。
 // rea decompile_all
 // name: ssl_check_clienthello_tlsext_late
 // address: 0x1939e0

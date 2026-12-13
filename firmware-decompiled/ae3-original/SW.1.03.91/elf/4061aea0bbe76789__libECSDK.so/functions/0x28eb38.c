@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LocateAnswers、skipResourceRecord 的调用。
 // rea decompile_all
 // name: LocateAuthorities
 // address: 0x28eb38

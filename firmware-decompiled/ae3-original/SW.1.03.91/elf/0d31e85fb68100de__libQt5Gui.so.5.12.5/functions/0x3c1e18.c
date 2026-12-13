@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractItemModel::headerDataChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003c1e18
 // address: 0x3c1e18

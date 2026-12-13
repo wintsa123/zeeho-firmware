@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00481ca8。
 // rea decompile_all
 // name: driver_set_flow_control
 // address: 0x16fb08

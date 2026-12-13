@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplication::clipboard、QClipboard::mimeData 的调用。
 // rea decompile_all
 // name: QQuickTextInput::canPaste
 // address: 0x3035bc

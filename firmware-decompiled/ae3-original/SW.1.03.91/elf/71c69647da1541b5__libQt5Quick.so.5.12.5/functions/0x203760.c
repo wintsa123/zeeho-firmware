@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glFramebufferRenderbuffer。
 // rea decompile_all
 // name: QOpenGLFunctions::glFramebufferRenderbuffer
 // address: 0x203760

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetSetting<mmi::vehicle_controller::CruiseControlSetting,cfcp_dash_set_cruiseoverridefunc_t>
 // address: 0x181460

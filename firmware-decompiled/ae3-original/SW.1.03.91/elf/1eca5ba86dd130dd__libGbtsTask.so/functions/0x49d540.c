@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtPacSecurityOutCfm 消息。
 // rea decompile_all
 // name: CsrBtPacSecurityOutCfmSer
 // address: 0x49d540

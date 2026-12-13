@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getUpdateReportAPI_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::getUpdateReportAPI[abi:cxx11]
 // address: 0x1e5000

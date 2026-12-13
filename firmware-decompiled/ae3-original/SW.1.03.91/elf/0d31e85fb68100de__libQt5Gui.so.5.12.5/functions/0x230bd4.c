@@ -1,3 +1,4 @@
+// 功能：QBasicDrag：过滤 Qt 事件。
 // rea decompile_all
 // name: QBasicDrag::eventFilter
 // address: 0x230bd4

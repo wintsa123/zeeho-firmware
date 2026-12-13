@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toState，不传入参数。
 // rea decompile_all
 // name: QQuickTransition::toState
 // address: 0x208800

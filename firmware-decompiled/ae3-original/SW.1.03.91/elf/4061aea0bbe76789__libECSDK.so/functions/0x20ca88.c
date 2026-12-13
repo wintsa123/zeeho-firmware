@@ -1,3 +1,4 @@
+// 功能：析构 PXC 对象。
 // rea decompile_all
 // name: CarbitECSDK::PXC::~PXC
 // address: 0x20ca88

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FIFODequeue、FIFOEnqueue 的调用。
 // rea decompile_all
 // name: Avs2ResetMvBuf
 // address: 0x104f94

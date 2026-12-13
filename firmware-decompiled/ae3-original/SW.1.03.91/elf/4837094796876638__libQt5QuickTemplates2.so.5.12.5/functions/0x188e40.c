@@ -1,3 +1,4 @@
+// 功能：将调用转交给 openedChanged。
 // rea decompile_all
 // name: QQuickPopup::openedChanged
 // address: 0x188e40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textEdited。
 // rea decompile_all
 // name: QQuickTextInput::textEdited
 // address: 0x214e10

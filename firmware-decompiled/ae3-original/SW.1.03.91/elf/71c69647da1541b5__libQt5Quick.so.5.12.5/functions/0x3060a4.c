@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：更新 BaselineOffset。
 // rea decompile_all
 // name: QQuickTextInputPrivate::updateBaselineOffset
 // address: 0x3060a4

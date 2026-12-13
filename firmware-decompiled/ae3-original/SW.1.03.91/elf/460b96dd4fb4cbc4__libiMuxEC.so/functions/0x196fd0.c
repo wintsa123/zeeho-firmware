@@ -1,3 +1,4 @@
+// 功能：设置 SwitchIphone。
 // rea decompile_all
 // name: setSwitchIphone
 // address: 0x196fd0

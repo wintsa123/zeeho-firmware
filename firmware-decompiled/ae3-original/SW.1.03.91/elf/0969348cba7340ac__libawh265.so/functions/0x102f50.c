@@ -1,3 +1,4 @@
+// 功能：调用 HevcDecReturnAllSbmStreams 并返回其结果。
 // rea decompile_all
 // name: HevcDecReturnAllSbmStreams
 // address: 0x102f50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMember。
 // rea decompile_all
 // name: Json::Value::isMember
 // address: 0x1e15f0

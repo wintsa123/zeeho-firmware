@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::net::INetObserver>,std::allocator<std::weak_ptr<mmi::net::INetObserver>>>::vector
 // address: 0x175c2c

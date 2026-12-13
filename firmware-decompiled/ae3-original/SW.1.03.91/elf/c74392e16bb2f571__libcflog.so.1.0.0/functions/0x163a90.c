@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_add_ref_lock_nothrow。
 // rea decompile_all
 // name: std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_add_ref_lock_nothrow
 // address: 0x163a90

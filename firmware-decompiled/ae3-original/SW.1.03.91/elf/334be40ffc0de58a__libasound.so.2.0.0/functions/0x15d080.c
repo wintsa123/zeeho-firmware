@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: snd_pcm_hw_params_set_tick_time_minmax
 // address: 0x15d080

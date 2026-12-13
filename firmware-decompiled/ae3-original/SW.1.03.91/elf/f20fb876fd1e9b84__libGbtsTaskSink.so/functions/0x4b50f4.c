@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppExtendedConnectReq 消息。
 // rea decompile_all
 // name: CsrBtSppExtendedConnectReqSer
 // address: 0x4b50f4

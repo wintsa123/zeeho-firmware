@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_method_get_opener。
 // rea decompile_all
 // name: <EXTERNAL>::UI_method_get_opener
 // address: 0x1093c0

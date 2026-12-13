@@ -1,3 +1,4 @@
+// 功能：发出 ThemeData 的 signalIsBgPathChangeUpdated 信号。
 // rea decompile_all
 // name: ThemeData::signalIsBgPathChangeUpdated
 // address: 0x6cad80

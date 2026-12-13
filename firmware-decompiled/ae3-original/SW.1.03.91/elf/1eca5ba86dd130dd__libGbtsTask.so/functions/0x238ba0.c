@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DM_SendMessage，不传入参数。
 // rea decompile_all
 // name: DM_SendMessage
 // address: 0x238ba0

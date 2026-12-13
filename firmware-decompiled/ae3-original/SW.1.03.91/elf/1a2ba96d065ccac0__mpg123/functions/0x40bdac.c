@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见查找子串的操作。
 // rea decompile_all
 // name: FUN_0040bdac
 // address: 0x40bdac

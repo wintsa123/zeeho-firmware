@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_connect_rsp，不传入参数。
 // rea decompile_all
 // name: att_connect_rsp
 // address: 0x241a80

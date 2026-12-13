@@ -1,3 +1,4 @@
+// 功能：查找 alias。
 // rea decompile_all
 // name: find_alias
 // address: 0x45132c

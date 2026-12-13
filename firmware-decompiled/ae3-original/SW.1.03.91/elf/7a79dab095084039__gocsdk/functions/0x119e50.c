@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 register_audio_a2dp_callback。
 // rea decompile_all
 // name: <EXTERNAL>::register_audio_a2dp_callback
 // address: 0x119e50

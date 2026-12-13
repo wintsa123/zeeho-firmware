@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_decode_native，不传入参数。
 // rea decompile_all
 // name: opus_decode_native
 // address: 0x106390

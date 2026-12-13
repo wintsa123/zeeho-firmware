@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xdr_sizeof。
 // rea decompile_all
 // name: <EXTERNAL>::xdr_sizeof
 // address: 0x103e60

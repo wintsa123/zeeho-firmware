@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<char>>::_S_propagate_on_copy_assign
 // address: 0x24b214

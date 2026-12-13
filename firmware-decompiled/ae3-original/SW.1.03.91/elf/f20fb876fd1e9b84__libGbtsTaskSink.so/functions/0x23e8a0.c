@@ -1,3 +1,4 @@
+// 功能：将调用转交给 convertfs，不传入参数。
 // rea decompile_all
 // name: convertfs
 // address: 0x23e8a0

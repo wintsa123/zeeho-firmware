@@ -1,3 +1,4 @@
+// 功能：vector：移除指定元素。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::net::INetObserver>,std::allocator<std::weak_ptr<mmi::net::INetObserver>>>::erase
 // address: 0x1767c4

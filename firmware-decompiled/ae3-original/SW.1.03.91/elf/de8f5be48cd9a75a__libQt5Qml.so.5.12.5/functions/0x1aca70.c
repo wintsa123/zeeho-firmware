@@ -1,3 +1,4 @@
+// 功能：将调用转交给 object。
 // rea decompile_all
 // name: QQmlProperty::object
 // address: 0x1aca70

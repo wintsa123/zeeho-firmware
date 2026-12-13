@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointer_to。
 // rea decompile_all
 // name: std::pointer_traits<std::__detail::_Hash_node<std::__cxx11::string,true>*>::pointer_to
 // address: 0x1dba60

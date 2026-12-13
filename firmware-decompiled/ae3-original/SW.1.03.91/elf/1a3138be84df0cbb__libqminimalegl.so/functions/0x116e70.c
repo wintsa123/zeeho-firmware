@@ -1,3 +1,4 @@
+// 功能：将调用转交给 willGrow。
 // rea decompile_all
 // name: QHashData::willGrow
 // address: 0x116e70

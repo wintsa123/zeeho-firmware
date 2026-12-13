@@ -1,3 +1,4 @@
+// 功能：构造 IFourGManager 对象。
 // rea decompile_all
 // name: mmi::four_g::IFourGManager::IFourGManager
 // address: 0x19b9b0

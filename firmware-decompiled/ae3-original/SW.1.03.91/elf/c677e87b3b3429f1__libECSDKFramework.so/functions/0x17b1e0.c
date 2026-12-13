@@ -1,3 +1,4 @@
+// 功能：ICustomDataResponseImpl：读取 Response。
 // rea decompile_all
 // name: ECSDKFrameWork::ICustomDataResponseImpl::getResponse
 // address: 0x17b1e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 out123_pause、mpg123_getformat 的调用。
 // rea decompile_all
 // name: FUN_0040cfd8
 // address: 0x40cfd8

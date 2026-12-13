@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMimeData::hasHtml。
 // rea decompile_all
 // name: <EXTERNAL>::QMimeData::hasHtml
 // address: 0x215560

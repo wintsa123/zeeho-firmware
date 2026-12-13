@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prettyTypeName。
 // rea decompile_all
 // name: QQmlMetaType::prettyTypeName
 // address: 0x1acd50

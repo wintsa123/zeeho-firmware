@@ -1,3 +1,4 @@
+// 功能：将调用转交给 consoleCountHelper。
 // rea decompile_all
 // name: QV8Engine::consoleCountHelper
 // address: 0x1b59c0

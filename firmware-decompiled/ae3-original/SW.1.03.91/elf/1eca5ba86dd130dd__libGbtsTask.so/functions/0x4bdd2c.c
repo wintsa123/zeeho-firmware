@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pdestroy_array、Send_DM_Inquiry_Result_With_RSSI 的调用。
 // rea decompile_all
 // name: FUN_004bdd2c
 // address: 0x4bdd2c

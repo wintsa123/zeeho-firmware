@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mpg123_fmt，不传入参数。
 // rea decompile_all
 // name: mpg123_fmt
 // address: 0x1049f0

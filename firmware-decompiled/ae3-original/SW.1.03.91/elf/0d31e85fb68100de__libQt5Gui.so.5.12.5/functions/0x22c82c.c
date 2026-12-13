@@ -1,3 +1,4 @@
+// 功能：QPlatformMenuItem：设置 Tag。
 // rea decompile_all
 // name: QPlatformMenuItem::setTag
 // address: 0x22c82c

@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_txt2obj 并返回其结果。
 // rea decompile_all
 // name: OBJ_txt2obj
 // address: 0x18ee10

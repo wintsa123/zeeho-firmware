@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_areas_copy 的调用。
 // rea decompile_all
 // name: FUN_0016afd0
 // address: 0x16afd0

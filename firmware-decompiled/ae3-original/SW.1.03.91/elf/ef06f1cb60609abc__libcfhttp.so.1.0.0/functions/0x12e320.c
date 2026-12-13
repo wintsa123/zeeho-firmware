@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0012adc8。
 // rea decompile_all
 // name: std::mutex::unlock
 // address: 0x12e320

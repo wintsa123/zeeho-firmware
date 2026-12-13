@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clicked。
 // rea decompile_all
 // name: QQuickDialogButtonBox::clicked
 // address: 0x1885a0

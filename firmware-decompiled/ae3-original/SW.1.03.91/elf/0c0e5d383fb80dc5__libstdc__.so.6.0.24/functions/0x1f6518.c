@@ -1,3 +1,4 @@
+// 功能：ios：设置 rdbuf。
 // rea decompile_all
 // name: std::ios::set_rdbuf
 // address: 0x1f6518

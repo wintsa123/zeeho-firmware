@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::upgrade::IOtaObserver>,std::allocator<std::weak_ptr<mmi::upgrade::IOtaObserver>>>::size
 // address: 0x2d063c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDropEvent::source。
 // rea decompile_all
 // name: <EXTERNAL>::QDropEvent::source
 // address: 0x2078d0

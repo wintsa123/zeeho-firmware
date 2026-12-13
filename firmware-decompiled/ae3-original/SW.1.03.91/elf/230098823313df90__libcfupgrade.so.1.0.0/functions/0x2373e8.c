@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x3cd] 的值。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::needUpgradeSoc
 // address: 0x2373e8

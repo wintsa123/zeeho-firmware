@@ -1,3 +1,4 @@
+// 功能：QShaderGenerator：创建 ShaderCode。
 // rea decompile_all
 // name: QShaderGenerator::createShaderCode
 // address: 0x388ad8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_current_display_line，不传入参数。
 // rea decompile_all
 // name: _rl_current_display_line
 // address: 0x115570

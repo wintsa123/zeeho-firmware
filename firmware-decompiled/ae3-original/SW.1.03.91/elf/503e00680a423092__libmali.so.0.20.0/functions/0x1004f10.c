@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *local_8 + 8 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_01004f10
 // address: 0x1004f10

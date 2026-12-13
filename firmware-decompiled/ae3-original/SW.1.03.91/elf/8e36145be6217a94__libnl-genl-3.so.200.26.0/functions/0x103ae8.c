@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_hdr、genlmsg_valid_hdr 的调用。
 // rea decompile_all
 // name: genl_handle_msg
 // address: 0x103ae8

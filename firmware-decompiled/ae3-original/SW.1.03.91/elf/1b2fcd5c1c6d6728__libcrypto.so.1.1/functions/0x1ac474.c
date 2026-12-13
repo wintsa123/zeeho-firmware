@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_priv_rand、BN_CTX_start 的调用。
 // rea decompile_all
 // name: BN_X931_generate_Xpq
 // address: 0x1ac474

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ratelimitAddMsg。
 // rea decompile_all
 // name: <EXTERNAL>::ratelimitAddMsg
 // address: 0x1019b0

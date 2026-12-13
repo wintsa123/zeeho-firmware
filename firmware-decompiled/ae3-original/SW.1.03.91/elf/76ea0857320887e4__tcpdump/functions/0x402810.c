@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_create。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_create
 // address: 0x402810

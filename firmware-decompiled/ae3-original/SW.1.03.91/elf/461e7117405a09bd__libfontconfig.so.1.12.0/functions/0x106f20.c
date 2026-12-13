@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FT_Get_Sfnt_Name_Count。
 // rea decompile_all
 // name: <EXTERNAL>::FT_Get_Sfnt_Name_Count
 // address: 0x106f20

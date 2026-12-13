@@ -1,3 +1,4 @@
+// 功能：处理 HfAudioConnectInd。
 // rea decompile_all
 // name: handleHfAudioConnectInd
 // address: 0x23dc30

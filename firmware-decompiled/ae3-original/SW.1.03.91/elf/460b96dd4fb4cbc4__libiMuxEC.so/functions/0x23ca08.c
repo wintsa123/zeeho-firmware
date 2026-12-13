@@ -1,3 +1,4 @@
+// 功能：调用 sk_insert 并返回其结果。
 // rea decompile_all
 // name: sk_unshift
 // address: 0x23ca08

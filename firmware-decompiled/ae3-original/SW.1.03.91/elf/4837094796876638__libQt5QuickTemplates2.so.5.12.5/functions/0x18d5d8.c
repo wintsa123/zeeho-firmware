@@ -1,3 +1,4 @@
+// 功能：QQuickAction：设置 Checkable。
 // rea decompile_all
 // name: QQuickAction::setCheckable
 // address: 0x18d5d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _dl_addr_inside_object
 // address: 0x115e88

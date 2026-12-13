@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCput_bits。
 // rea decompile_all
 // name: AudioATRCalign_put_bits
 // address: 0x106268

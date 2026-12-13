@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerManager 日志“getVehiclePowerStatus: success”。
 // rea decompile_all
 // name: FUN_00154e30
 // address: 0x154e30

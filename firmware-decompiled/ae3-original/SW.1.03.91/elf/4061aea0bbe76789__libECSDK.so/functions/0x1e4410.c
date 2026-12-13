@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_RemoveNode。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_RemoveNode
 // address: 0x1e4410

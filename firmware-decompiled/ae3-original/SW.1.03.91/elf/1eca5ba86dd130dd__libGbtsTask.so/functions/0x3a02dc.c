@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilDeinit。
 // rea decompile_all
 // name: ImagingClientInstanceCleanupCallback
 // address: 0x3a02dc

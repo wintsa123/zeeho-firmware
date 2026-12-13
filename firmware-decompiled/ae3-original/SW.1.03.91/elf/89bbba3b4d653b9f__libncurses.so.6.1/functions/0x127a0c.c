@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeahead_sp。
 // rea decompile_all
 // name: typeahead
 // address: 0x127a0c

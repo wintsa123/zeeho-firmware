@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RfcRegisterReqSend，不传入参数。
 // rea decompile_all
 // name: RfcRegisterReqSend
 // address: 0x238860

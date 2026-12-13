@@ -1,3 +1,4 @@
+// 功能：QBrush：执行赋值操作。
 // rea decompile_all
 // name: QBrush::operator=
 // address: 0x1e4b30

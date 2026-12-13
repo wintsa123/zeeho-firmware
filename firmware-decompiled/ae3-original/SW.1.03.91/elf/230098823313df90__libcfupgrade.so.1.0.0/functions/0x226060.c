@@ -1,3 +1,4 @@
+// 功能：_Node_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<unsigned_int_const,std::vector<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::allocator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>>,false,false>::operator->
 // address: 0x226060

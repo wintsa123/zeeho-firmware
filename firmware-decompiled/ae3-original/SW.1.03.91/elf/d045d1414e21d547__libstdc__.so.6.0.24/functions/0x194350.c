@@ -1,3 +1,4 @@
+// 功能：将调用转交给 real。
 // rea decompile_all
 // name: std::complex<float>::real
 // address: 0x194350

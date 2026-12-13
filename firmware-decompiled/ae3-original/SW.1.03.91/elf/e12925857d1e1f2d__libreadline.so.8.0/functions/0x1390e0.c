@@ -1,3 +1,4 @@
+// 功能：向文件流写入数据（fwrite）。
 // rea decompile_all
 // name: _rl_put_indicator
 // address: 0x1390e0

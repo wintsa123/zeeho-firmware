@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlJavaScriptExpression::function、getPropertyData 的调用。
 // rea decompile_all
 // name: QQmlBinding::update
 // address: 0x311e34

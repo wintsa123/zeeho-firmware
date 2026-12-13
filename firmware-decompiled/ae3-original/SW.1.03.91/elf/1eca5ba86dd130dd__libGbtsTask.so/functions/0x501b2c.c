@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdcGetAttribute 的调用。
 // rea decompile_all
 // name: CsrBtSdcGetUint16Direct
 // address: 0x501b2c

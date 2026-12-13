@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmBnepConnectReqPrimFree，不传入参数。
 // rea decompile_all
 // name: CsrBtCmBnepConnectReqPrimFree
 // address: 0x244380

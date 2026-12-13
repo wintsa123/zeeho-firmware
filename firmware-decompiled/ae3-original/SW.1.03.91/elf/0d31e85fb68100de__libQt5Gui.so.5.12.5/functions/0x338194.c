@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPaintEngineState::painter 的调用。
 // rea decompile_all
 // name: FUN_00338194
 // address: 0x338194

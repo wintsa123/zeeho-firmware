@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::Message::setWhat、allocator 的调用。
 // rea decompile_all
 // name: FUN_00199084
 // address: 0x199084

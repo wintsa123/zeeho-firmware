@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_new_probe_from_filename，不传入参数。
 // rea decompile_all
 // name: blkid_new_probe_from_filename
 // address: 0x109f60

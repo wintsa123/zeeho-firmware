@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSInterface_setDomain，不传入参数。
 // rea decompile_all
 // name: mDNSInterface_setDomain
 // address: 0x1e8650

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getservbyname_r、__libc_scratch_buffer_grow 的调用。
 // rea decompile_all
 // name: FUN_001b5780
 // address: 0x1b5780

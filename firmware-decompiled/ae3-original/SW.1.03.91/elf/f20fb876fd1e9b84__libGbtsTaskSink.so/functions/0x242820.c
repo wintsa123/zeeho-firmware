@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdsConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrBtSdsConverterInit
 // address: 0x242820

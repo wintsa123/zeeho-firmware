@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlEngine::setObjectOwnership、QV4::QObjectWrapper::wrap 的调用。
 // rea decompile_all
 // name: QJSEngine::newQObject
 // address: 0x211cd4

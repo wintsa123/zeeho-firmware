@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLShader 对象。
 // rea decompile_all
 // name: QOpenGLShader::QOpenGLShader
 // address: 0x1e3160

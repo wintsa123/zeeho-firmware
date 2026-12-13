@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 register_send_player_attribute_callback。
 // rea decompile_all
 // name: <EXTERNAL>::register_send_player_attribute_callback
 // address: 0x11a450

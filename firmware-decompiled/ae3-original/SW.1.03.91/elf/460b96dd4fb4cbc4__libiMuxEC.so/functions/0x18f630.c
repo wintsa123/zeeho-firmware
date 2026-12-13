@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CipherUpdate 并返回其结果。
 // rea decompile_all
 // name: EVP_CipherUpdate
 // address: 0x18f630

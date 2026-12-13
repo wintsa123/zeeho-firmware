@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfg_register_battery_level_callback。
 // rea decompile_all
 // name: <EXTERNAL>::hfg_register_battery_level_callback
 // address: 0x11b420

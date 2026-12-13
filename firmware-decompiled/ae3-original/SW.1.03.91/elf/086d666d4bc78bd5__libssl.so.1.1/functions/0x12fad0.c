@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012edac、FUN_0012f6e8。
 // rea decompile_all
 // name: SSL_CONF_cmd_value_type
 // address: 0x12fad0

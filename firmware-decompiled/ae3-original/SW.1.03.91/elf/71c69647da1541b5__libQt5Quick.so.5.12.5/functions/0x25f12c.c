@@ -1,3 +1,4 @@
+// 功能：构造 QSGMaterialShader 对象。
 // rea decompile_all
 // name: QSGMaterialShader::QSGMaterialShader
 // address: 0x25f12c

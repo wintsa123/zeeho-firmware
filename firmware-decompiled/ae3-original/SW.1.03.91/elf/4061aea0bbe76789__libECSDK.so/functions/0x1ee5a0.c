@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadGPSInfo。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::uploadGPSInfo
 // address: 0x1ee5a0

@@ -1,3 +1,4 @@
+// 功能：判断是否为 mute。
 // rea decompile_all
 // name: is_mute
 // address: 0x35b5f4

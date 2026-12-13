@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sync_ls。
 // rea decompile_all
 // name: sync_ls
 // address: 0x1ebc50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 absolute_pathname、absolute_program 的调用。
 // rea decompile_all
 // name: command_word_completion_function
 // address: 0x45bfdc

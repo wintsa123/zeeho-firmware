@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 parse_get_safe_id、parse_is_name_safe 的调用。
 // rea decompile_all
 // name: FUN_001a4cd4
 // address: 0x1a4cd4

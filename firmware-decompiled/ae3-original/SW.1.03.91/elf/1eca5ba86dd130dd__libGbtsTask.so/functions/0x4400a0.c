@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmSecModeConfigReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmSecModeConfigReqSer
 // address: 0x4400a0

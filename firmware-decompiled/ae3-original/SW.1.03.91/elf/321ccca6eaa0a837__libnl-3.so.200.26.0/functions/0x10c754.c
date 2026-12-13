@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cache_dump_filter。
 // rea decompile_all
 // name: nl_cache_dump
 // address: 0x10c754

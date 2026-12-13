@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_hctl_open。
 // rea decompile_all
 // name: <EXTERNAL>::snd_hctl_open
 // address: 0x403e20

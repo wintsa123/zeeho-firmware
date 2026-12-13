@@ -1,3 +1,4 @@
+// 功能：处理 GapSdCloseSearchInd。
 // rea decompile_all
 // name: handleGapSdCloseSearchInd
 // address: 0x341ea4

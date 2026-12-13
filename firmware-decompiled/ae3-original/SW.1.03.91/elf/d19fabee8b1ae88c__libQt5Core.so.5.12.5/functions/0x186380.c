@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocateNode。
 // rea decompile_all
 // name: QHashData::allocateNode
 // address: 0x186380

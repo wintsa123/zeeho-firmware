@@ -1,3 +1,4 @@
+// 功能：调用 H264PallocBufferBeforeDecode 并返回其结果。
 // rea decompile_all
 // name: H264PallocBufferBeforeDecode
 // address: 0x104130

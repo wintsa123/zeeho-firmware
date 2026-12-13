@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_param_check。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_param_check
 // address: 0x41d030

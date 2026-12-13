@@ -1,3 +1,4 @@
+// 功能：读取 QQuickAnimatedNode 的时长。
 // rea decompile_all
 // name: QQuickAnimatedNode::duration
 // address: 0x119d04

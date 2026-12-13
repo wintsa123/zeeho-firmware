@@ -1,3 +1,4 @@
+// 功能：new_allocator：分配元素存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::function<void(mmi::mmi_error_t)>>::allocate
 // address: 0x178ed4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplication::primaryScreen、QScreen::handle 的调用。
 // rea decompile_all
 // name: FUN_001279c0
 // address: 0x1279c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resource。
 // rea decompile_all
 // name: QTextDocument::resource
 // address: 0x1e50a0

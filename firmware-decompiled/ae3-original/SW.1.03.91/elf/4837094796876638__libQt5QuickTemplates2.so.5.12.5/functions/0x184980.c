@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 Popup。
 // rea decompile_all
 // name: QQuickComboBox::setPopup
 // address: 0x184980

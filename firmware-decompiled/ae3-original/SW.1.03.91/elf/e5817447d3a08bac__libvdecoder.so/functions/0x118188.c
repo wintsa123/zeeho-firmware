@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 detectWithStartCode、detectWithoutStartCode 的调用。
 // rea decompile_all
 // name: AvcSbmFrameDetectOneFramePic
 // address: 0x118188

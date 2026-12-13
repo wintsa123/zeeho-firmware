@@ -1,3 +1,4 @@
+// 功能：将调用转交给 populateTransition。
 // rea decompile_all
 // name: QQuickItemView::populateTransition
 // address: 0x20c9f0

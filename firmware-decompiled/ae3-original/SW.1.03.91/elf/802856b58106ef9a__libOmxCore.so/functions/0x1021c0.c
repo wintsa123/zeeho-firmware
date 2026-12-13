@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 printf 的调用。
 // rea decompile_all
 // name: AwOmxComponentFreeBuffer
 // address: 0x1021c0

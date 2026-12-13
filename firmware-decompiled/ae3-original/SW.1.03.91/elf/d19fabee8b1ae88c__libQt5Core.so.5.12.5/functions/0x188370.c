@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowsAboutToBeRemoved。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::rowsAboutToBeRemoved
 // address: 0x188370

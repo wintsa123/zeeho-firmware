@@ -1,3 +1,4 @@
+// 功能：allocator_traits：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::vector<S19Segment,std::allocator<S19Segment>>>>::max_size
 // address: 0x230ab0

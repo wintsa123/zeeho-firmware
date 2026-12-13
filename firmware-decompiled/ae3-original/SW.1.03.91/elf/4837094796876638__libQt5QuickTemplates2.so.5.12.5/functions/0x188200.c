@@ -1,3 +1,4 @@
+// 功能：将调用转交给 incrementCurrentIndex。
 // rea decompile_all
 // name: QQuickContainer::incrementCurrentIndex
 // address: 0x188200

@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_001989f4。
 // rea decompile_all
 // name: stbi_ldr_to_hdr_scale
 // address: 0x149d9c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::hoverEnterEvent 的调用。
 // rea decompile_all
 // name: QQuickSpinBox::hoverEnterEvent
 // address: 0x1c712c

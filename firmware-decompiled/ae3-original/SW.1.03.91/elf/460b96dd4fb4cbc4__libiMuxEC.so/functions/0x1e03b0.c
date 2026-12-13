@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 UInt64。
 // rea decompile_all
 // name: Json::Value::isUInt64
 // address: 0x1e03b0

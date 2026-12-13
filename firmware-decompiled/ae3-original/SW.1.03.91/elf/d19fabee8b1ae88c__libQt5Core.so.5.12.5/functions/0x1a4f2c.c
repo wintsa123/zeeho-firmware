@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002fee94。
 // rea decompile_all
 // name: QThread::sleep
 // address: 0x1a4f2c

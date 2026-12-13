@@ -1,3 +1,4 @@
+// 功能：处理 PowerController 的 StartDelayCarOff 槽调用。
 // rea decompile_all
 // name: PowerController::slotsStartDelayCarOff
 // address: 0x5f9b40

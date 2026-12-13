@@ -1,3 +1,4 @@
+// 功能：析构 unordered_map 对象。
 // rea decompile_all
 // name: std::unordered_map<int,mmi::utils::LooperRoster::HandlerInfo,std::hash<int>,std::equal_to<int>,std::allocator<std::pair<int_const,mmi::utils::LooperRoster::HandlerInfo>>>::~unordered_map
 // address: 0x1375e0

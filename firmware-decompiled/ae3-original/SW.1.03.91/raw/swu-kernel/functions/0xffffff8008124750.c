@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataSynchronizationBarrier、TLBI_VAAE1IS 的调用。
 // rea decompile_all
 // name: FUN_ffffff8008124750
 // address: 0xffffff8008124750

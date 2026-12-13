@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainter::setRenderHint、QPixmap::width 的调用。
 // rea decompile_all
 // name: FUN_00298a38
 // address: 0x298a38

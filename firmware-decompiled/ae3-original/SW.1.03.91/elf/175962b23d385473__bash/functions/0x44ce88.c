@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&DAT_004b21c8)[param_1] & 1 的值。
 // rea decompile_all
 // name: signal_is_trapped
 // address: 0x44ce88

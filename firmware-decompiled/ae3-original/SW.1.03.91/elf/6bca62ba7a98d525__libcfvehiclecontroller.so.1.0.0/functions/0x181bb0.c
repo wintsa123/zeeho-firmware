@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::onRpcRequest
 // address: 0x181bb0

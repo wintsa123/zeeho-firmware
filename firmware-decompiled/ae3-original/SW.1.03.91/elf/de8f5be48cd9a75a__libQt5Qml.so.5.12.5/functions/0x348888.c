@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlListModel::get。
 // rea decompile_all
 // name: FUN_00348888
 // address: 0x348888

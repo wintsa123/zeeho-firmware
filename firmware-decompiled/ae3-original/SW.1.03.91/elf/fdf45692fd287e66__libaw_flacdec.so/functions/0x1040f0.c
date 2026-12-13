@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_stream_decoder_process_oneframe_stream，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_process_oneframe_stream
 // address: 0x1040f0

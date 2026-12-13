@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDebug::resetFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QDebug::resetFormat
 // address: 0x1e6a70

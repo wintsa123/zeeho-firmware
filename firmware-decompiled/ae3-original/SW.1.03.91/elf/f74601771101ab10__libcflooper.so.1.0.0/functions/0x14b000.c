@@ -1,3 +1,4 @@
+// 功能：equal_to：执行函数调用运算。
 // rea decompile_all
 // name: std::equal_to<int>::operator()
 // address: 0x14b000

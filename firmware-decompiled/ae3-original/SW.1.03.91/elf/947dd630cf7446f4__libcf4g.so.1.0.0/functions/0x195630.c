@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSharedState，不传入参数。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::four_g::FourGInfo>::getSharedState
 // address: 0x195630

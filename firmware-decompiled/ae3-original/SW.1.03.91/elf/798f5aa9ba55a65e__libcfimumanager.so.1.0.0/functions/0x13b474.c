@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::imu::IMUManager,std::allocator<mmi::imu::IMUManager>>
 // address: 0x13b474

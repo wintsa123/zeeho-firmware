@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<std::function<void(mmi::wifi::WiFiMode_const&)>*>
 // address: 0x1a9c14

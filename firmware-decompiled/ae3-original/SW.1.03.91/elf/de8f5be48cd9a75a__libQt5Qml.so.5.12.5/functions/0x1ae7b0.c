@@ -1,3 +1,4 @@
+// 功能：将调用转交给 storeWipesAccumulator。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::Reference::storeWipesAccumulator
 // address: 0x1ae7b0

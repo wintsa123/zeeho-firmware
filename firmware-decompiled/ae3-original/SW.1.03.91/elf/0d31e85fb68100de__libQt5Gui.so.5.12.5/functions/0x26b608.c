@@ -1,3 +1,4 @@
+// 功能：QFont：判断是否为 CopyOf。
 // rea decompile_all
 // name: QFont::isCopyOf
 // address: 0x26b608

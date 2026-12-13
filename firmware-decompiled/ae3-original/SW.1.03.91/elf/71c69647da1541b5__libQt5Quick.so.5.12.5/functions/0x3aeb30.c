@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPointerHandlerPrivate 对象。
 // rea decompile_all
 // name: QQuickPointerHandlerPrivate::QQuickPointerHandlerPrivate
 // address: 0x3aeb30

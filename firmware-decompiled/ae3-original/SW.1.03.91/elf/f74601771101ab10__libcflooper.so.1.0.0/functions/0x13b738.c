@@ -1,3 +1,4 @@
+// 功能：Message：设置 尺寸。
 // rea decompile_all
 // name: mmi::utils::Message::setSize
 // address: 0x13b738

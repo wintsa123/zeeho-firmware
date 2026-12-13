@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 MouseGrabEnabled。
 // rea decompile_all
 // name: QWindow::setMouseGrabEnabled
 // address: 0x210a1c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_oddfac_1、__gmpz_mul_2exp 的调用。
 // rea decompile_all
 // name: __gmpz_2fac_ui
 // address: 0x114f04

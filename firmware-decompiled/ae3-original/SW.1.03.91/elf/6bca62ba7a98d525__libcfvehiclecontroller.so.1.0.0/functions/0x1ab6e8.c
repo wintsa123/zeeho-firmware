@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 FailAudio。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleFailAudio
 // address: 0x1ab6e8

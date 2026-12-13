@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getgrgid、getgrnam 的调用。
 // rea decompile_all
 // name: FUN_0040d5b4
 // address: 0x40d5b4

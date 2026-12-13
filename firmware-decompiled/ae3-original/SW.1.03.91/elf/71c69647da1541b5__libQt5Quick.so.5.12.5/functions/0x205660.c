@@ -1,3 +1,4 @@
+// 功能：QSGDefaultDistanceFieldGlyphCache：加载 PregeneratedCache。
 // rea decompile_all
 // name: QSGDefaultDistanceFieldGlyphCache::loadPregeneratedCache
 // address: 0x205660

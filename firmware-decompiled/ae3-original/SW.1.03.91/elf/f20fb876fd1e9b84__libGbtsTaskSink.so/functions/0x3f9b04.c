@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_io_capability_request_rsp 的调用。
 // rea decompile_all
 // name: CsrBtCmSmIoCapabilityRequestResHandler
 // address: 0x3f9b04

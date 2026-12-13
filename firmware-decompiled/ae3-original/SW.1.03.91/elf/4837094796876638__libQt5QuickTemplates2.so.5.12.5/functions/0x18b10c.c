@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 AutoExclusive。
 // rea decompile_all
 // name: QQuickAbstractButton::setAutoExclusive
 // address: 0x18b10c

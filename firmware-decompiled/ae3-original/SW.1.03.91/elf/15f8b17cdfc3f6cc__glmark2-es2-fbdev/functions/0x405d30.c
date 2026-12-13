@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glBufferSubData。
 // rea decompile_all
 // name: <EXTERNAL>::glBufferSubData
 // address: 0x405d30

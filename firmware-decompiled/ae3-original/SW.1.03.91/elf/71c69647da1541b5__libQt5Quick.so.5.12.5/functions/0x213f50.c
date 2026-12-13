@@ -1,3 +1,4 @@
+// 功能：QQuickWindowQmlImpl：设置 Screen。
 // rea decompile_all
 // name: QQuickWindowQmlImpl::setScreen
 // address: 0x213f50

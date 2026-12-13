@@ -1,3 +1,4 @@
+// 功能：QMapDataBase：创建 Node。
 // rea decompile_all
 // name: QMapDataBase::createNode
 // address: 0x1eb38c

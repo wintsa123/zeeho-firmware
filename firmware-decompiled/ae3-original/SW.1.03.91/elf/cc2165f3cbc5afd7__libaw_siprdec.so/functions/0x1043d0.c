@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isp2a，不传入参数。
 // rea decompile_all
 // name: isp2a
 // address: 0x1043d0

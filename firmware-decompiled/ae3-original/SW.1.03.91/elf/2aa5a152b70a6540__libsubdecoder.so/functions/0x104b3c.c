@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sub_internal_init_disp_parameters、sub_internal_set_bitmap_format 的调用。
 // rea decompile_all
 // name: sub_internal_malloc_memory
 // address: 0x104b3c

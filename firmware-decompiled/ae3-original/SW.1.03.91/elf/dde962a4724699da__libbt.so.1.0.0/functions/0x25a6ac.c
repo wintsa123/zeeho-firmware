@@ -1,3 +1,4 @@
+// 功能：ClassicBtPhoneManagerClient：注销 Observer。
 // rea decompile_all
 // name: mmi::bt::ClassicBtPhoneManagerClient::unregisterObserver
 // address: 0x25a6ac

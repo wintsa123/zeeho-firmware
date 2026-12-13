@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pool。
 // rea decompile_all
 // name: QQmlJS::Engine::pool
 // address: 0x1af4c0

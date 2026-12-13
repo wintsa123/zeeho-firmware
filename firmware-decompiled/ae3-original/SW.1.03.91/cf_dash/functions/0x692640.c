@@ -1,3 +1,4 @@
+// 功能：QHash：删除 Node2。
 // rea decompile_all
 // name: QHash<int,QByteArray>::deleteNode2
 // address: 0x692640

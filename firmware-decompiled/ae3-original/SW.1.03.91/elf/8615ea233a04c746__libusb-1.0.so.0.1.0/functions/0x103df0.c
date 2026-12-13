@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_unlock_events，不传入参数。
 // rea decompile_all
 // name: libusb_unlock_events
 // address: 0x103df0

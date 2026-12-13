@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlStringConverters::variantFromString。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlStringConverters::variantFromString
 // address: 0x2106f0

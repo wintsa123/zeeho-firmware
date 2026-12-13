@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_is_uart_logcat、sprintf 的调用。
 // rea decompile_all
 // name: FUN_001832c4
 // address: 0x1832c4

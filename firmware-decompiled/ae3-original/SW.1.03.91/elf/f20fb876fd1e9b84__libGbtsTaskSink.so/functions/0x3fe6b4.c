@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: FUN_003fe6b4
 // address: 0x3fe6b4

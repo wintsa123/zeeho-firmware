@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：移除 AllShaders。
 // rea decompile_all
 // name: QOpenGLShaderProgram::removeAllShaders
 // address: 0x3a3a34

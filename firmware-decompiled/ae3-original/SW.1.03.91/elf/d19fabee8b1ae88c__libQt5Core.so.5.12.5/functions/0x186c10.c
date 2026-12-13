@@ -1,3 +1,4 @@
+// 功能：QItemSelectionModel：发出 SelectionChanged。
 // rea decompile_all
 // name: QItemSelectionModel::emitSelectionChanged
 // address: 0x186c10

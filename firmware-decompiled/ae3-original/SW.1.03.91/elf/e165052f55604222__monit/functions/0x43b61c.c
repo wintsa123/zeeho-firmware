@@ -1,3 +1,4 @@
+// 功能：检查 ldap2。
 // rea decompile_all
 // name: check_ldap2
 // address: 0x43b61c

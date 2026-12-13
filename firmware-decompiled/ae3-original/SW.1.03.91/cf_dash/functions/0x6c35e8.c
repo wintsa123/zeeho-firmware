@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 alertDacTextChanged 信号。
 // rea decompile_all
 // name: NotifyData::alertDacTextChanged
 // address: 0x6c35e8

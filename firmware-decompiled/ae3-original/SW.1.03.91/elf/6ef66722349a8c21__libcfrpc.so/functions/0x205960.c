@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bad_executor::bad_executor、bad_executor 的调用。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::query_fn_void
 // address: 0x205960

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TLS_server_method。
 // rea decompile_all
 // name: <EXTERNAL>::TLS_server_method
 // address: 0x41bc60

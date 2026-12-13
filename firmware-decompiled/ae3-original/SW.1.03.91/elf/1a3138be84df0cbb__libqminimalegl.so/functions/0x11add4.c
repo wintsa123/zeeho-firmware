@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformFontDatabase 的调用。
 // rea decompile_all
 // name: FUN_0011add4
 // address: 0x11add4

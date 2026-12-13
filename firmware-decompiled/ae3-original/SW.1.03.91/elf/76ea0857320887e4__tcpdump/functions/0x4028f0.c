@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_breakloop。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_breakloop
 // address: 0x4028f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __normal_iterator 的调用。
 // rea decompile_all
 // name: FUN_004254cc
 // address: 0x4254cc

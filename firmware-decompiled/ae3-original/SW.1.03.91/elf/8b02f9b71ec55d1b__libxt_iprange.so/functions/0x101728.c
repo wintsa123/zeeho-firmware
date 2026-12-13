@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_ip6addr_to_numeric 的调用。
 // rea decompile_all
 // name: FUN_00101728
 // address: 0x101728

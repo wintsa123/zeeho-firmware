@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrHciScoDataReq 消息。
 // rea decompile_all
 // name: CsrHciScoDataReqSer
 // address: 0x51f810

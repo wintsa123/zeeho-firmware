@@ -1,3 +1,4 @@
+// 功能：发出 QQmlVMEMetaObject 的 activate 信号。
 // rea decompile_all
 // name: QQmlVMEMetaObject::activate
 // address: 0x2bc740

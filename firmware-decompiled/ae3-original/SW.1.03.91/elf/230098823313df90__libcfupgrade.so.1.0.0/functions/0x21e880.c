@@ -1,3 +1,4 @@
+// 功能：将输入区间的元素复制到目标区间。
 // rea decompile_all
 // name: std::copy<__gnu_cxx::__normal_iterator<mmi::upgrade::PackageFileInfo_const*,std::vector<mmi::upgrade::PackageFileInfo,std::allocator<mmi::upgrade::PackageFileInfo>>>,__gnu_cxx::__normal_iterator<mmi::upgrade::PackageFileInfo*,std::vector<mmi::upgrade::PackageFileInfo,std::allocator<mmi::upgrade::PackageFileInfo>>>>
 // address: 0x21e880

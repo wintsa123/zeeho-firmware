@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002058c4，不传入参数。
 // rea decompile_all
 // name: QString::trimmed_helper
 // address: 0x202580

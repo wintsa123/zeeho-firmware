@@ -1,3 +1,4 @@
+// 功能：初始化 Player。
 // rea decompile_all
 // name: initializePlayer
 // address: 0x10876c

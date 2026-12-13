@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::allocate、QQmlJS::Engine::pool 的调用。
 // rea decompile_all
 // name: QmlIR::JSCodeGen::generateJSCodeForFunctionsAndBindings
 // address: 0x1f54a4

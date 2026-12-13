@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_route_table2str、nl_dump_line 的调用。
 // rea decompile_all
 // name: FUN_0011c74c
 // address: 0x11c74c

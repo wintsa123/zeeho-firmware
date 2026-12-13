@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：移除 Binding。
 // rea decompile_all
 // name: QQmlPropertyPrivate::removeBinding
 // address: 0x2cb118

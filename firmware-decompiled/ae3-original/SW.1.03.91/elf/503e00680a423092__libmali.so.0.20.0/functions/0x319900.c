@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_release、egl_surface_release 的调用。
 // rea decompile_all
 // name: FUN_00319900
 // address: 0x319900

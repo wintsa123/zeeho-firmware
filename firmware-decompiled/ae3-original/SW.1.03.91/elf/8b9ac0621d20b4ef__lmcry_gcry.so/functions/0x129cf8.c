@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、pthread_self 的调用。
 // rea decompile_all
 // name: FUN_00129cf8
 // address: 0x129cf8

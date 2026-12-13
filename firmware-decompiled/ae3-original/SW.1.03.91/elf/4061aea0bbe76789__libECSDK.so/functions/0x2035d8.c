@@ -1,3 +1,4 @@
+// 功能：Mirror：发送 SystemKeyEvent。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::sendSystemKeyEvent
 // address: 0x2035d8

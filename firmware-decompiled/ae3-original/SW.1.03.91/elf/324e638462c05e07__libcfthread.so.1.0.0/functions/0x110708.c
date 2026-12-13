@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_buffer_size、_M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::_M_destroy_data_aux
 // address: 0x110708

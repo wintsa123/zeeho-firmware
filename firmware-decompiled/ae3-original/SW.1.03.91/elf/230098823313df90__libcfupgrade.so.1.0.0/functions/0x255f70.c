@@ -1,3 +1,4 @@
+// 功能：返回表达式 (char **)(param_1 + 8) 的值。
 // rea decompile_all
 // name: std::__pair_get<1ul>::__const_get<mmi::system::VcdmInternalModuleEnum_const,char_const*>
 // address: 0x255f70

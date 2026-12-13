@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isInputPort、CdcMemPalloc 的调用。
 // rea decompile_all
 // name: __liAllocatePortBuffer
 // address: 0x10de60

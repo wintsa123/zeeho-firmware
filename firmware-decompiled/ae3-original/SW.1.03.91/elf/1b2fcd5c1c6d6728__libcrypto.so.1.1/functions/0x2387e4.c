@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_cmp、ASN1_OCTET_STRING_cmp 的调用。
 // rea decompile_all
 // name: OCSP_id_issuer_cmp
 // address: 0x2387e4

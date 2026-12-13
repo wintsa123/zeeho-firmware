@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 vehiclePowerStatusChanged 信号。
 // rea decompile_all
 // name: PowerController::vehiclePowerStatusChanged
 // address: 0x6bd698

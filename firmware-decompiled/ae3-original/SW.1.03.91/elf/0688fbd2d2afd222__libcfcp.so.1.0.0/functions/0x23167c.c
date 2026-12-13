@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zero、count 的调用。
 // rea decompile_all
 // name: std::this_thread::sleep_for<long,std::ratio<1l,1000l>>
 // address: 0x23167c

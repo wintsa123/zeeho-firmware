@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 Style。
 // rea decompile_all
 // name: QQuickText::setStyle
 // address: 0x2f5aac

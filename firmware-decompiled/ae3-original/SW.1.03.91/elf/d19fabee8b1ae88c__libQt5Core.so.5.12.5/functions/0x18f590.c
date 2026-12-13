@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finished。
 // rea decompile_all
 // name: QFutureWatcherBase::finished
 // address: 0x18f590

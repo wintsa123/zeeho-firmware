@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、_gnutls_mac_to_entry 的调用。
 // rea decompile_all
 // name: FUN_00178ca4
 // address: 0x178ca4

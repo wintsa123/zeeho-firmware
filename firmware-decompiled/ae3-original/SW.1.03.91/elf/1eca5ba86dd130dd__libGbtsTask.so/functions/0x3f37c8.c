@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。
 // rea decompile_all
 // name: CsrBtCmScoGetCurrentNegotiateParms
 // address: 0x3f37c8

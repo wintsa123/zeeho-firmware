@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::setCapitalization。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::setCapitalization
 // address: 0x108e70

@@ -1,3 +1,4 @@
+// 功能：调用 BaseSettingsPage::itemModelObjectChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0068ade8
 // address: 0x68ade8

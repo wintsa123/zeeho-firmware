@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_realloc 的调用。
 // rea decompile_all
 // name: SSL_CTX_dane_mtype_set
 // address: 0x13125c

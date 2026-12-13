@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbmuxd_get_device_list、debug_info_real 的调用。
 // rea decompile_all
 // name: idevice_get_device_list
 // address: 0x1cc0c0

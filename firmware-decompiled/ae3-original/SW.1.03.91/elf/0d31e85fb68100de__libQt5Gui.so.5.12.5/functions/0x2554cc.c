@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBitmap::QBitmap、QImage::format 的调用。
 // rea decompile_all
 // name: QPlatformPixmap::mask
 // address: 0x2554cc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHoghFindConnByAddr、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: FUN_00592e88
 // address: 0x592e88

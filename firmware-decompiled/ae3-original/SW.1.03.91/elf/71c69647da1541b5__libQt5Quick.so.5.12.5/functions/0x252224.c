@@ -1,3 +1,4 @@
+// 功能：QQuickScaleAnimatorJob：写入 Back。
 // rea decompile_all
 // name: QQuickScaleAnimatorJob::writeBack
 // address: 0x252224

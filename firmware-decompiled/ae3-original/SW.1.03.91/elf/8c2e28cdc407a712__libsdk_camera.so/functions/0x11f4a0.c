@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: android::sp<android::CameraHardware::DoAutoFocusThread>::clear
 // address: 0x11f4a0

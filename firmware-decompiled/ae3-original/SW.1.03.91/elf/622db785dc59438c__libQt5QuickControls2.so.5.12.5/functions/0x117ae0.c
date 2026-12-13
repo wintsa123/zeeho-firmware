@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：设置 Icon。
 // rea decompile_all
 // name: QQuickIconLabel::setIcon
 // address: 0x117ae0

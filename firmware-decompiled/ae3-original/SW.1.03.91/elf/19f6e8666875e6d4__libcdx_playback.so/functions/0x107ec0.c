@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AwMessageQueueDestroy。
 // rea decompile_all
 // name: <EXTERNAL>::AwMessageQueueDestroy
 // address: 0x107ec0

@@ -1,3 +1,4 @@
+// 功能：设置 menu_format。
 // rea decompile_all
 // name: set_menu_format
 // address: 0x102010

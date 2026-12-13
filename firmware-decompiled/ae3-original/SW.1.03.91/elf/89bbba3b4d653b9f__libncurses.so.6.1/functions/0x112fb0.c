@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_outch_sp，不传入参数。
 // rea decompile_all
 // name: _nc_outch_sp
 // address: 0x112fb0

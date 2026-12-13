@@ -1,3 +1,4 @@
+// 功能：_Rb_tree：返回起始迭代器。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,unsigned_int>,std::_Select1st<std::pair<mmi::input::KeyCode_const,unsigned_int>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_int>>>::begin
 // address: 0x1763b0

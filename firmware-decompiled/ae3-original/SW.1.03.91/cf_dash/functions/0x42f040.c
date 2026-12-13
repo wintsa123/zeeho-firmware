@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThread::createThreadImpl。
 // rea decompile_all
 // name: <EXTERNAL>::QThread::createThreadImpl
 // address: 0x42f040

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CsrBtSppAppReActive。
 // rea decompile_all
 // name: <EXTERNAL>::CsrBtSppAppReActive
 // address: 0x11a340

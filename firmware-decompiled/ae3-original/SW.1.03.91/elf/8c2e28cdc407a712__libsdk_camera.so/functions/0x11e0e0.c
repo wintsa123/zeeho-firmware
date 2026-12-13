@@ -1,3 +1,4 @@
+// 功能：CameraManager：设置 OviewEnable。
 // rea decompile_all
 // name: android::CameraManager::setOviewEnable
 // address: 0x11e0e0

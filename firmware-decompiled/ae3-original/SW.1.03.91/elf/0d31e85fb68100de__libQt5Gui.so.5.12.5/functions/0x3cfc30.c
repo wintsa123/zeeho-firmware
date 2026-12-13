@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QArrayData::allocate。
 // rea decompile_all
 // name: FUN_003cfc30
 // address: 0x3cfc30

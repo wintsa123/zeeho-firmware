@@ -1,3 +1,4 @@
+// 功能：CallFloatPage：处理 CallStateChanged 事件。
 // rea decompile_all
 // name: CallFloatPage::onCallStateChanged
 // address: 0x656df8

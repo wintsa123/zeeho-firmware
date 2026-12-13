@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __gmpn_sqrtrem。
 // rea decompile_all
 // name: FUN_00127600
 // address: 0x127600

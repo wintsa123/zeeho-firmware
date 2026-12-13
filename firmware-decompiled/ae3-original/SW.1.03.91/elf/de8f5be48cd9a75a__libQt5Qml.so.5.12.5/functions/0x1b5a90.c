@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaMethod::methodIndex。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaMethod::methodIndex
 // address: 0x1b5a90

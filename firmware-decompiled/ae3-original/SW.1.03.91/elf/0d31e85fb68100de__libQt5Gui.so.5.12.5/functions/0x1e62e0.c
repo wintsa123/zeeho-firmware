@@ -1,3 +1,4 @@
+// 功能：将调用转交给 themeSearchPaths，不传入参数。
 // rea decompile_all
 // name: QIconLoader::themeSearchPaths
 // address: 0x1e62e0

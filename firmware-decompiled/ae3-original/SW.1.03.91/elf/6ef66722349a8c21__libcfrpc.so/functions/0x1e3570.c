@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::config_get<int>
 // address: 0x1e3570

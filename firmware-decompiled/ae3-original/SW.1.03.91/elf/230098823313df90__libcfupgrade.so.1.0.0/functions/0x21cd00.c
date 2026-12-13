@@ -1,3 +1,4 @@
+// 功能：返回 unique_ptr 持有的指针。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::RS485DeviceUpgrade,std::default_delete<mmi::upgrade::RS485DeviceUpgrade>>::get
 // address: 0x21cd00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::collate<wchar_t>::hash
 // address: 0x105ff14

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmLeGetControllerInfoReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmLeGetControllerInfoReq_struct
 // address: 0x23f360

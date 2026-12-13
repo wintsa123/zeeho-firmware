@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmCallbackInvoke，不传入参数。
 // rea decompile_all
 // name: CsrBtCmCallbackInvoke
 // address: 0x2450a0

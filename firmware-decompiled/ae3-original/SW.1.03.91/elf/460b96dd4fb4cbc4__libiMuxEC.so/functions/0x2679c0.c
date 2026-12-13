@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509V3_EXT_i2d、X509v3_get_ext_by_NID 的调用。
 // rea decompile_all
 // name: X509V3_add1_i2d
 // address: 0x2679c0

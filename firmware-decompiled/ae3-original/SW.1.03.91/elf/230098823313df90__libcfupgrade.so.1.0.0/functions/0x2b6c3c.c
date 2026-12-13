@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<int,std::pair<int_const,mmi::upgrade::PackageFileInfo>,std::_Select1st<std::pair<int_const,mmi::upgrade::PackageFileInfo>>,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::_M_get_insert_equal_pos
 // address: 0x2b6c3c

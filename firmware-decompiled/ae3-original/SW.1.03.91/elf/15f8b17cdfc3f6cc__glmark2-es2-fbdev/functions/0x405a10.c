@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glCompileShader。
 // rea decompile_all
 // name: <EXTERNAL>::glCompileShader
 // address: 0x405a10

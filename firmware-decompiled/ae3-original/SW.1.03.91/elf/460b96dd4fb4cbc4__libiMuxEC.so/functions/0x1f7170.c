@@ -1,3 +1,4 @@
+// 功能：调用 X509_STORE_load_locations 并返回其结果。
 // rea decompile_all
 // name: SSL_CTX_load_verify_locations
 // address: 0x1f7170

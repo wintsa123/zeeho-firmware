@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp9_dc_quant、vp9_ac_quant 的调用。
 // rea decompile_all
 // name: SetupSegmentationDequant
 // address: 0x10ffc0

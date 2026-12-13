@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __clear_cache 的调用。
 // rea decompile_all
 // name: FUN_002b8a80
 // address: 0x2b8a80

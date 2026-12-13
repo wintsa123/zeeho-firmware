@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamAttribute、JudgeFileType 的调用。
 // rea decompile_all
 // name: MpgOpen
 // address: 0x1a275c

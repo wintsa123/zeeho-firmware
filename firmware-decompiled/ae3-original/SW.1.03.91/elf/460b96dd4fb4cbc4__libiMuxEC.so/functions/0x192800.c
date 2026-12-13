@@ -1,3 +1,4 @@
+// 功能：调用 X509_policy_check 并返回其结果。
 // rea decompile_all
 // name: X509_policy_check
 // address: 0x192800

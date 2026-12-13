@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __towlower_l 的调用。
 // rea decompile_all
 // name: std::ctype<wchar_t>::do_tolower
 // address: 0x3d3570

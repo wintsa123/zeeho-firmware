@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_update_get_fs，不传入参数。
 // rea decompile_all
 // name: mnt_update_get_fs
 // address: 0x10cad0

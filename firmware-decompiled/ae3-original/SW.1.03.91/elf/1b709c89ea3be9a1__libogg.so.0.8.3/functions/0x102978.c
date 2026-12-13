@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ogg_page_version、ogg_page_continued 的调用。
 // rea decompile_all
 // name: ogg_stream_pagein
 // address: 0x102978

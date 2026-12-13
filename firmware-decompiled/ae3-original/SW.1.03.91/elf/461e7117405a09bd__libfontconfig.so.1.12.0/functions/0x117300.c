@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011728c。
 // rea decompile_all
 // name: FcLangSetUnion
 // address: 0x117300

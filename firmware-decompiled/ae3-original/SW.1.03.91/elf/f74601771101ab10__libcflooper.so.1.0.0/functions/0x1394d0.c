@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_const_cast。
 // rea decompile_all
 // name: std::_List_const_iterator<mmi::utils::Looper::Event>::_M_const_cast
 // address: 0x1394d0

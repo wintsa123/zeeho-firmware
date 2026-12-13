@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_add_signed_attribute 并返回其结果。
 // rea decompile_all
 // name: PKCS7_add_signed_attribute
 // address: 0x18ff30

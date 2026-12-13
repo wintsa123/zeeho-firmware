@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertChildNodeAfter。
 // rea decompile_all
 // name: QSGNode::insertChildNodeAfter
 // address: 0x215f10

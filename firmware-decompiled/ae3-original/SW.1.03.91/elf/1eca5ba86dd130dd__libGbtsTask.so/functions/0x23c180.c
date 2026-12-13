@@ -1,3 +1,4 @@
+// 功能：将调用转交给 csrBtHidd_do_connect，不传入参数。
 // rea decompile_all
 // name: csrBtHidd_do_connect
 // address: 0x23c180

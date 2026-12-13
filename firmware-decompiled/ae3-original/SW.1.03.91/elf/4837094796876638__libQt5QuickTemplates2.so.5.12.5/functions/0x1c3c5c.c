@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPane::contentSizeChange、QQuickFlickable::setContentWidth 的调用。
 // rea decompile_all
 // name: QQuickScrollView::contentSizeChange
 // address: 0x1c3c5c

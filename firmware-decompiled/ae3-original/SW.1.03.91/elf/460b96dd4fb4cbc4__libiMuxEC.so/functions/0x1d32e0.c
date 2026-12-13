@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_to_xml、debug_info_real 的调用。
 // rea decompile_all
 // name: debug_plist_real
 // address: 0x1d32e0

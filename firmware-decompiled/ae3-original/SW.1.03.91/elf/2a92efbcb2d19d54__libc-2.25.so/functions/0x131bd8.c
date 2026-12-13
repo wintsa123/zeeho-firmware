@@ -1,3 +1,4 @@
+// 功能：调用 sigblock 并返回其结果。
 // rea decompile_all
 // name: siggetmask
 // address: 0x131bd8

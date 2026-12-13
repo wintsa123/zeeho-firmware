@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 plVar3 + 3。
 // rea decompile_all
 // name: FUN_009e9550
 // address: 0x9e9550

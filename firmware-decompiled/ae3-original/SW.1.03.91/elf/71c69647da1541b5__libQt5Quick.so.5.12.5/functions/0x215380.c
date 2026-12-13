@@ -1,3 +1,4 @@
+// 功能：构造 QQuickText 对象。
 // rea decompile_all
 // name: QQuickText::QQuickText
 // address: 0x215380

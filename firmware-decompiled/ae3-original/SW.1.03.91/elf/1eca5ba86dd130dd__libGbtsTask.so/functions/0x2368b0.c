@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spp_get_server_connection_by_uuid，不传入参数。
 // rea decompile_all
 // name: spp_get_server_connection_by_uuid
 // address: 0x2368b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、strspn 的调用。
 // rea decompile_all
 // name: FUN_004616c4
 // address: 0x4616c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、ip6tc_builtin 的调用。
 // rea decompile_all
 // name: ip6tc_rename_chain
 // address: 0x1038ec

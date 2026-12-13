@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QString::replace。
 // rea decompile_all
 // name: FUN_00206310
 // address: 0x206310

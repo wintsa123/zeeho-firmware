@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::drawRects。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::drawRects
 // address: 0x204ce0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_tstamp_mode_name、snd_output_printf 的调用。
 // rea decompile_all
 // name: snd_pcm_sw_params_dump
 // address: 0x15d228

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close 的调用。
 // rea decompile_all
 // name: sh_closepipe
 // address: 0x427240

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_List_node<mmi::utils::PendingData>>::allocator
 // address: 0x21b670

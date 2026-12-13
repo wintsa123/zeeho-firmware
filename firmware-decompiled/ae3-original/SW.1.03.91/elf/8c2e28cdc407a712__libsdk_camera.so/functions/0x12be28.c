@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 VerVisualAngle。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getVerVisualAngle
 // address: 0x12be28

@@ -1,3 +1,4 @@
+// 功能：DownloadProgressAggregator：读取 AggregatePercent。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::getAggregatePercent
 // address: 0x2d853c

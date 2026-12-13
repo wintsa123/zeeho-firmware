@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_hwcnt_virtualizer_metadata 的调用。
 // rea decompile_all
 // name: kbase_hwcnt_legacy_client_create
 // address: 0x113c98

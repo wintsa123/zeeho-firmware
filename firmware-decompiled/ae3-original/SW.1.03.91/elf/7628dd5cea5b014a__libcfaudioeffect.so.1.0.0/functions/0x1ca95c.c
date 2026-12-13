@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：发送 CrcPkg。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::sendCrcPkg
 // address: 0x1ca95c

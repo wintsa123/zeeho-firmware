@@ -1,3 +1,4 @@
+// 功能：将调用转交给 poptSaveShort，不传入参数。
 // rea decompile_all
 // name: poptSaveShort
 // address: 0x1023a0

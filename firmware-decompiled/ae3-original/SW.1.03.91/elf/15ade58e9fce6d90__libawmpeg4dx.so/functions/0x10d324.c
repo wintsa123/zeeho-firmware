@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4CheckIqisInEmpty、Mp4VERegWriteD 的调用。
 // rea decompile_all
 // name: blockIntra_311
 // address: 0x10d324

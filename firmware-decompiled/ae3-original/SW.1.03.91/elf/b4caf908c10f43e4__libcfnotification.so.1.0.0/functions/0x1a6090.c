@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>const&)>,std::allocator<std::function<void(std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>const&)>>>::~_Vector_base
 // address: 0x1a6090

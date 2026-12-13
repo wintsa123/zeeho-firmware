@@ -1,3 +1,4 @@
+// 功能：QStorageInfo：设置 Path。
 // rea decompile_all
 // name: QStorageInfo::setPath
 // address: 0x18a6a0

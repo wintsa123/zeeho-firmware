@@ -1,3 +1,4 @@
+// 功能：将调用转交给 manufacturer，不传入参数。
 // rea decompile_all
 // name: QScreen::manufacturer
 // address: 0x1e0ab0

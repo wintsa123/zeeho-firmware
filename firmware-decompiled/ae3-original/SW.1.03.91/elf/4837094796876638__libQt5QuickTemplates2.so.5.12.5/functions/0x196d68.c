@@ -1,3 +1,4 @@
+// 功能：构造 QQuickCheckDelegate 对象。
 // rea decompile_all
 // name: QQuickCheckDelegate::QQuickCheckDelegate
 // address: 0x196d68

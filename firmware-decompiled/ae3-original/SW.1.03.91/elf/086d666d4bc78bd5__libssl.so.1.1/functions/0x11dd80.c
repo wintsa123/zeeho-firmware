@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_Cipher。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_Cipher
 // address: 0x11dd80

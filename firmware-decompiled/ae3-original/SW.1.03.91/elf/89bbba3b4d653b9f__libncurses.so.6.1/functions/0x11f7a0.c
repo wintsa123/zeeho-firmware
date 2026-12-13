@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wrefresh 的调用。
 // rea decompile_all
 // name: slk_refresh_sp
 // address: 0x11f7a0

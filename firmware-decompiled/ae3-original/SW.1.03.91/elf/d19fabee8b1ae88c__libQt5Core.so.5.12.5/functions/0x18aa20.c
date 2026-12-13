@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isExecutable。
 // rea decompile_all
 // name: QFileInfo::isExecutable
 // address: 0x18aa20

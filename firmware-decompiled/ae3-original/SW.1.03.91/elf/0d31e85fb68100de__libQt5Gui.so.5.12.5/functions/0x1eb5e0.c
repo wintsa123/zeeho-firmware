@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scale。
 // rea decompile_all
 // name: QTransform::scale
 // address: 0x1eb5e0

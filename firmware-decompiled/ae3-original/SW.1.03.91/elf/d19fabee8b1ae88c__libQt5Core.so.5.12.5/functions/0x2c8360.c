@@ -1,3 +1,4 @@
+// 功能：发出 QCoreApplication 的 applicationVersionChanged 信号。
 // rea decompile_all
 // name: QCoreApplication::applicationVersionChanged
 // address: 0x2c8360

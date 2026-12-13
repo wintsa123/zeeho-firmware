@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_put_object。
 // rea decompile_all
 // name: ASN1_put_object
 // address: 0x195680

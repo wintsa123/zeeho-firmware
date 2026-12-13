@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_rehandshake 的调用。
 // rea decompile_all
 // name: gnutls::server_session::rehandshake
 // address: 0x109938

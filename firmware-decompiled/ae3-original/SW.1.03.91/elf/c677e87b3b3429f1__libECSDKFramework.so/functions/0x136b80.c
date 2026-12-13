@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 OpenAppPage。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleOpenAppPage
 // address: 0x136b80

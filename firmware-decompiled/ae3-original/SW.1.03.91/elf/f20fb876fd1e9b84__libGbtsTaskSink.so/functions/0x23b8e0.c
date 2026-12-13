@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmFreeStreamListAndNewSinkList，不传入参数。
 // rea decompile_all
 // name: CsrAmFreeStreamListAndNewSinkList
 // address: 0x23b8e0

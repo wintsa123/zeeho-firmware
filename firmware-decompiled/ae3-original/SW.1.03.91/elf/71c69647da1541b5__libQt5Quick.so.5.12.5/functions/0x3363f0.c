@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 decreaseAction 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::decreaseAction
 // address: 0x3363f0

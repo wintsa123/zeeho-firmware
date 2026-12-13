@@ -1,3 +1,4 @@
+// 功能：构造 log_device_t 对象。
 // rea decompile_all
 // name: log_device_t::log_device_t
 // address: 0x4037b4

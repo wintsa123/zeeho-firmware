@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::multiArg。
 // rea decompile_all
 // name: <EXTERNAL>::QString::multiArg
 // address: 0x204ac0

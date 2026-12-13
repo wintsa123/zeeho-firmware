@@ -1,3 +1,4 @@
+// 功能：Engine：设置 Lexer。
 // rea decompile_all
 // name: QQmlJS::Engine::setLexer
 // address: 0x1cccb8

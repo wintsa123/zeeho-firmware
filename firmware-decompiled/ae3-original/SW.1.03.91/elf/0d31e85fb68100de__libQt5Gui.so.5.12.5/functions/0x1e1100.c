@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textOption。
 // rea decompile_all
 // name: QTextLayout::textOption
 // address: 0x1e1100

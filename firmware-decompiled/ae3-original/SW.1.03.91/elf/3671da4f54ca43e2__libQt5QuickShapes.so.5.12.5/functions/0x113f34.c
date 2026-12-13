@@ -1,3 +1,4 @@
+// 功能：QQuickShapeConicalGradient：设置 Angle。
 // rea decompile_all
 // name: QQuickShapeConicalGradient::setAngle
 // address: 0x113f34

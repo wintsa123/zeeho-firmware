@@ -1,3 +1,4 @@
+// 功能：设置 lowest_rate。
 // rea decompile_all
 // name: set_lowest_rate
 // address: 0x144d88

@@ -1,3 +1,4 @@
+// 功能：QElapsedTimer：判断是否为 Valid。
 // rea decompile_all
 // name: QElapsedTimer::isValid
 // address: 0x2c7704

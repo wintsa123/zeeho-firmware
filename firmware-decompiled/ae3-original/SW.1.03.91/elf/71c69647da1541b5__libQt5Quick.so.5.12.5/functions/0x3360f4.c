@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 editableChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::editableChanged
 // address: 0x3360f4

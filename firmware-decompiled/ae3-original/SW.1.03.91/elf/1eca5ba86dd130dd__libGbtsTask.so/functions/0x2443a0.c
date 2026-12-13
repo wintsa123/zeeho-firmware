@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattResetPrivateCentralTimer，不传入参数。
 // rea decompile_all
 // name: CsrBtGattResetPrivateCentralTimer
 // address: 0x2443a0

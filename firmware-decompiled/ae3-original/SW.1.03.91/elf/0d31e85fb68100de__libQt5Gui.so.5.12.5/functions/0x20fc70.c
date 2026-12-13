@@ -1,3 +1,4 @@
+// 功能：QWindowPrivate：发出 ScreenChangedRecursion。
 // rea decompile_all
 // name: QWindowPrivate::emitScreenChangedRecursion
 // address: 0x20fc70

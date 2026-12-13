@@ -1,3 +1,4 @@
+// 功能：将调用转交给 text，不传入参数。
 // rea decompile_all
 // name: QQuickText::text
 // address: 0x2148c0

@@ -1,3 +1,4 @@
+// 功能：vector：返回只读起始迭代器。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::settings::ISettingsObserver>,std::allocator<std::weak_ptr<mmi::settings::ISettingsObserver>>>::cbegin
 // address: 0x1aba20

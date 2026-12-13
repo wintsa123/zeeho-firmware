@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::compare 的调用。
 // rea decompile_all
 // name: FUN_00104390
 // address: 0x104390

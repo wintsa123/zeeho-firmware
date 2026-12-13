@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_cxx::operator-
 // address: 0x193ef0

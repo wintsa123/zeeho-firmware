@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressXChanged。
 // rea decompile_all
 // name: QQuickAbstractButton::pressXChanged
 // address: 0x1818b0

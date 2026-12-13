@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getEnableExceptionLog。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::getEnableExceptionLog
 // address: 0x1e6120

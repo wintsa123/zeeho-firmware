@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSlider 的 moved 信号。
 // rea decompile_all
 // name: QQuickSlider::moved
 // address: 0x1e395c

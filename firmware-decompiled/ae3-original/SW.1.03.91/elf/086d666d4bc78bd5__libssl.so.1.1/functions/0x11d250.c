@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RSA_private_decrypt。
 // rea decompile_all
 // name: <EXTERNAL>::RSA_private_decrypt
 // address: 0x11d250

@@ -1,3 +1,4 @@
+// 功能：检查 music_play_status。
 // rea decompile_all
 // name: check_music_play_status
 // address: 0x12f8e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 takeTexture。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::takeTexture
 // address: 0x1e6190

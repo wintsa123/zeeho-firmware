@@ -1,3 +1,4 @@
+// 功能：析构 CFFuture 对象。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::bt::CallState>::~CFFuture
 // address: 0x2754bc

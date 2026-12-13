@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScSmReadLocalOobDataCfmPendingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScSmReadLocalOobDataCfmPendingS
 // address: 0x2456a0

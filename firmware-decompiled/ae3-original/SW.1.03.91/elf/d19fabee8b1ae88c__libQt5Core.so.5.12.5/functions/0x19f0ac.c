@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qt_QMetaEnum_flagDebugOperator。
 // rea decompile_all
 // name: FUN_0019f0ac
 // address: 0x19f0ac

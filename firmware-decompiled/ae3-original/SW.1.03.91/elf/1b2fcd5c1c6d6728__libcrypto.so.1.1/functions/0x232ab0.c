@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、CRYPTO_gcm128_init 的调用。
 // rea decompile_all
 // name: CRYPTO_gcm128_new
 // address: 0x232ab0

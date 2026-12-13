@@ -1,3 +1,4 @@
+// 功能：将调用转交给 replyToFourG。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::replyToFourG
 // address: 0x1ae230

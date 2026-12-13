@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlObjectCreator::setPropertyBinding。
 // rea decompile_all
 // name: FUN_0031e6d8
 // address: 0x31e6d8

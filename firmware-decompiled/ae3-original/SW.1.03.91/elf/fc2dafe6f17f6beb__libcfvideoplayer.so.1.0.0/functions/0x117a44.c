@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cbegin、begin 的调用。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_insert_rval
 // address: 0x117a44

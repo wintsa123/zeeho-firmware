@@ -1,3 +1,4 @@
+// 功能：构造 __weak_ptr 对象。
 // rea decompile_all
 // name: std::__weak_ptr<mmi::utils::ICFRpcClientEventListener,(__gnu_cxx::_Lock_policy)2>::__weak_ptr<mmi::utils::ICFRpcClientEventListener,void>
 // address: 0x21632c

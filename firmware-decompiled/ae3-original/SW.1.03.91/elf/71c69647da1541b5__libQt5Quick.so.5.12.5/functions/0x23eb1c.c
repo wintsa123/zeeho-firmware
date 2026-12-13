@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0023dfb8、FUN_0023eb14。
 // rea decompile_all
 // name: QQuickPixmap::purgeCache
 // address: 0x23eb1c

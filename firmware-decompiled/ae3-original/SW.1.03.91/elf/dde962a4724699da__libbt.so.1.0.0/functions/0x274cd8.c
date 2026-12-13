@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFSharedState<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>>>::destroy<mmi::utils::CFSharedState<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>>
 // address: 0x274cd8

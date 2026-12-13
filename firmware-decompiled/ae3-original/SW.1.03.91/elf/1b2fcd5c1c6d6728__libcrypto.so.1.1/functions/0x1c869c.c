@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x40 处的字段。
 // rea decompile_all
 // name: DH_meth_get_generate_params
 // address: 0x1c869c

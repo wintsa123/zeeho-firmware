@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextInput::selectionChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickTextInputPrivate::moveCursor
 // address: 0x3058e8

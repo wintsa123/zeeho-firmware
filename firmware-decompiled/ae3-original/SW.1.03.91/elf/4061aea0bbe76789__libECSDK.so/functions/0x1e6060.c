@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_ReleasePos。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_ReleasePos
 // address: 0x1e6060

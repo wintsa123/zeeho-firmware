@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：写入 ValueProperty。
 // rea decompile_all
 // name: QQmlPropertyPrivate::writeValueProperty
 // address: 0x1af7c0

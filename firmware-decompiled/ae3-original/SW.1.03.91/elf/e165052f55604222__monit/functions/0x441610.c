@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、System_getLastError 的调用。
 // rea decompile_all
 // name: Time_micro
 // address: 0x441610

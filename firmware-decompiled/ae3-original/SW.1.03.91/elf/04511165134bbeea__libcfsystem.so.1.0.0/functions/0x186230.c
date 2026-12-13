@@ -1,3 +1,4 @@
+// 功能：VcdmInternalVersion：执行赋值操作。
 // rea decompile_all
 // name: mmi::system::VcdmInternalVersion::operator=
 // address: 0x186230

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DC_ZVA 的调用。
 // rea decompile_all
 // name: FUN_ffffff8008270600
 // address: 0xffffff8008270600

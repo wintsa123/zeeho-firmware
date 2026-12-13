@@ -1,3 +1,4 @@
+// 功能：析构 QJsonDocument 对象。
 // rea decompile_all
 // name: QJsonDocument::~QJsonDocument
 // address: 0x18d0e0

@@ -1,3 +1,4 @@
+// 功能：调用 ::usleep 并返回其结果。
 // rea decompile_all
 // name: CarbitECSDK::Util::sleep
 // address: 0x277c88

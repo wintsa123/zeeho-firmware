@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
 // rea decompile_all
 // name: sha1_append
 // address: 0x41f3d8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_log_v，不传入参数。
 // rea decompile_all
 // name: FUN_0010555c
 // address: 0x10555c

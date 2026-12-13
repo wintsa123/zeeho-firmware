@@ -1,3 +1,4 @@
+// 功能：将调用转交给 importDatabase。
 // rea decompile_all
 // name: QQmlTypeLoader::importDatabase
 // address: 0x1b0070

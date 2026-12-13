@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_kx_get
 // address: 0x15f684

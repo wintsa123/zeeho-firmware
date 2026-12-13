@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_DTX_activity_update，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_DTX_activity_update
 // address: 0x103550

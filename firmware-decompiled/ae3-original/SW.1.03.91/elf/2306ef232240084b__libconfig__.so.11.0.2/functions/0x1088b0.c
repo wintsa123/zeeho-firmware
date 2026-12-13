@@ -1,3 +1,4 @@
+// 功能：析构 SettingException 对象。
 // rea decompile_all
 // name: libconfig::SettingException::~SettingException
 // address: 0x1088b0

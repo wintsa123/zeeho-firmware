@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见释放内存的操作。
 // rea decompile_all
 // name: SDC_SERVICE_ATTRIBUTE_CFM_TSerFree
 // address: 0x4aa1b4

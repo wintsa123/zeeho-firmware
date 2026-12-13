@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbi_log、strncmp 的调用。
 // rea decompile_all
 // name: linux_get_device_address
 // address: 0x10f4c0

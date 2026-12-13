@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__atbm_flush 的调用。
 // rea decompile_all
 // name: atbm_stop_monitor_mode
 // address: 0x15e490

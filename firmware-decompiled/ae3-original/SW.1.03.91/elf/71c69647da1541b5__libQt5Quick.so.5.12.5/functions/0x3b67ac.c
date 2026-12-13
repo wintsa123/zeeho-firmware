@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQuickState::stateGroup 的调用。
 // rea decompile_all
 // name: QQuickDesignerSupportStates::deactivateState
 // address: 0x3b67ac

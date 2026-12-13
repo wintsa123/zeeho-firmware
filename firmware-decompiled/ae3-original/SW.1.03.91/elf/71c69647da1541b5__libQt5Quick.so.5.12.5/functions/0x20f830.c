@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canTransition，不传入参数。
 // rea decompile_all
 // name: QQuickItemViewTransitioner::canTransition
 // address: 0x20f830

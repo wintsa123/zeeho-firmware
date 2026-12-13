@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDial 的 toChanged 信号。
 // rea decompile_all
 // name: QQuickDial::toChanged
 // address: 0x1dcb84

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentIndexChanged。
 // rea decompile_all
 // name: QQuickItemView::currentIndexChanged
 // address: 0x207360

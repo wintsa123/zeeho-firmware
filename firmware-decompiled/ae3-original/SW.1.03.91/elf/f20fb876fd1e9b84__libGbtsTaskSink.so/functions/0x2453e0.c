@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattSetEventMaskReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtGattSetEventMaskReq_struct
 // address: 0x2453e0

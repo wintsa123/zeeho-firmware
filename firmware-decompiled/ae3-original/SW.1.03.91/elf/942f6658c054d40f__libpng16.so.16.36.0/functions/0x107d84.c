@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 png_set_alpha_mode_fixed。
 // rea decompile_all
 // name: FUN_00107d84
 // address: 0x107d84

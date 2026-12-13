@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、gettimeofday 的调用。
 // rea decompile_all
 // name: goc_socket_av_vol_set
 // address: 0x534c10

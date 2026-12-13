@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffb1e。
 // rea decompile_all
 // name: gnutls_openpgp_keyring_get_crt
 // address: 0x16ff88

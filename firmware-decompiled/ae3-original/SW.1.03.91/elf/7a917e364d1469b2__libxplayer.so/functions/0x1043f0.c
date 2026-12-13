@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerGetAudioBitrate。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerGetAudioBitrate
 // address: 0x1043f0

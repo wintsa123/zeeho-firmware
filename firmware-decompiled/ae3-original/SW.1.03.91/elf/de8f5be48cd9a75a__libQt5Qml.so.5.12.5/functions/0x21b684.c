@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rotateLeft、rotateRight 的调用。
 // rea decompile_all
 // name: QV4::SparseArray::rebalance
 // address: 0x21b684

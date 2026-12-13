@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket、strncpy 的调用。
 // rea decompile_all
 // name: FUN_00406760
 // address: 0x406760

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9ConfigBitStreamRegister。
 // rea decompile_all
 // name: Vp9ConfigBitStreamRegister
 // address: 0x104c70

@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::upgrade::IOtaObserver>,std::allocator<std::weak_ptr<mmi::upgrade::IOtaObserver>>>::vector
 // address: 0x2ce738

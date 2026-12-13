@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompSetFdSource 并返回其结果。
 // rea decompile_all
 // name: DemuxCompSetFdSource
 // address: 0x104c70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tsWriteBufferStream 的调用。
 // rea decompile_all
 // name: TsSectionWritePacket
 // address: 0x110448

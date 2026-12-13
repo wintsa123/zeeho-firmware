@@ -1,3 +1,4 @@
+// 功能：将调用转交给 image，不传入参数。
 // rea decompile_all
 // name: QQuickItemGrabResult::image
 // address: 0x20b2b0

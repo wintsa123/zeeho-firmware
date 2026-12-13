@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、localtime_r 的调用。
 // rea decompile_all
 // name: spp_get_addr_by_connection
 // address: 0x35cba8

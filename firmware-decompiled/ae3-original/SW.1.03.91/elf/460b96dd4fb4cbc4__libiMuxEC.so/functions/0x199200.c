@@ -1,3 +1,4 @@
+// 功能：调用 EVP_sha1 并返回其结果。
 // rea decompile_all
 // name: EVP_sha1
 // address: 0x199200

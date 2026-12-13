@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 feraiseexcept、__logf_finite 的调用。
 // rea decompile_all
 // name: logf
 // address: 0x10bea0

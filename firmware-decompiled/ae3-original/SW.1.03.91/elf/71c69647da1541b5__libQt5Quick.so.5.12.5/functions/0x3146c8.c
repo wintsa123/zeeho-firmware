@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextEdit::effectiveHorizontalAlignmentChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickTextEditPrivate::mirrorChange
 // address: 0x3146c8

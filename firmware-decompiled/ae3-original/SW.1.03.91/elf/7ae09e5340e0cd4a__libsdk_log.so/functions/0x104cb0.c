@@ -1,3 +1,4 @@
+// 功能：设置 Redirects。
 // rea decompile_all
 // name: setRedirects
 // address: 0x104cb0

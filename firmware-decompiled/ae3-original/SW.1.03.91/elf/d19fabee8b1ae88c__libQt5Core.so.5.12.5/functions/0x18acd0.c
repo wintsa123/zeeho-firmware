@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dynamicPropertyNames，不传入参数。
 // rea decompile_all
 // name: QObject::dynamicPropertyNames
 // address: 0x18acd0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 escape_strlist。
 // rea decompile_all
 // name: <EXTERNAL>::escape_strlist
 // address: 0x4022b0

@@ -1,3 +1,4 @@
+// 功能：读取 serial_com_fd。
 // rea decompile_all
 // name: get_serial_com_fd
 // address: 0x195cbc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_from_memory，不传入参数。
 // rea decompile_all
 // name: plist_from_memory
 // address: 0x194c00

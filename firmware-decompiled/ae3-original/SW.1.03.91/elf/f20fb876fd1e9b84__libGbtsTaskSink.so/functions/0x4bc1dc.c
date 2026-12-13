@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: Send_SDC_CloseSearch_Ind
 // address: 0x4bc1dc

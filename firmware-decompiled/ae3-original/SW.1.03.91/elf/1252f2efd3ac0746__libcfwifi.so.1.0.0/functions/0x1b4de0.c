@@ -1,3 +1,4 @@
+// 功能：析构 CFFuture 对象。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::wifi::P2pGoProfile>::~CFFuture
 // address: 0x1b4de0

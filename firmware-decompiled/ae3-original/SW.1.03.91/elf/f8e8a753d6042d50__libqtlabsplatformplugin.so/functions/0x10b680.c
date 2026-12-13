@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStandardPaths::displayName。
 // rea decompile_all
 // name: <EXTERNAL>::QStandardPaths::displayName
 // address: 0x10b680

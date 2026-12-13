@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 ScreenPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setScreenPos
 // address: 0x21a478

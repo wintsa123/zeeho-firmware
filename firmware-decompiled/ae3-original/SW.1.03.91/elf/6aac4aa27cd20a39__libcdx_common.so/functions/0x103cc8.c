@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xstrdup、strstrip 的调用。
 // rea decompile_all
 // name: iniparser_line
 // address: 0x103cc8

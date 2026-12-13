@@ -1,3 +1,4 @@
+// 功能：将调用转交给 msgSetPRI，不传入参数。
 // rea decompile_all
 // name: msgSetPRI
 // address: 0x114bc0

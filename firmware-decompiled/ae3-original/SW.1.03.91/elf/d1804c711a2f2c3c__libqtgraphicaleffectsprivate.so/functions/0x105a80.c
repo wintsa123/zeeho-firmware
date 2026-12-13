@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSValue::toBool。
 // rea decompile_all
 // name: <EXTERNAL>::QJSValue::toBool
 // address: 0x105a80

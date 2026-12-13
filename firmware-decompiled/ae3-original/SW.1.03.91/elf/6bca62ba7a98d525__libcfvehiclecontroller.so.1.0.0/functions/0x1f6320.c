@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetEnergyRecuperationSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetEnergyRecuperationSetting
 // address: 0x1f6320

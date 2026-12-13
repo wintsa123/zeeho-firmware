@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: UI_method_get_flusher
 // address: 0x270cd4

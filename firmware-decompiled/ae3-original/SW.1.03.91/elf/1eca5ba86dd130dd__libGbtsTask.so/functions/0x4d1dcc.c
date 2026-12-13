@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_service、dm_sm_trust 的调用。
 // rea decompile_all
 // name: dm_sm_handle_access_req
 // address: 0x4d1dcc

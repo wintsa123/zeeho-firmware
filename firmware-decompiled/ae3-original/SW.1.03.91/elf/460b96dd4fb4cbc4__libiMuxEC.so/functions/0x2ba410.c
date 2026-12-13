@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_STRING_set 并返回其结果。
 // rea decompile_all
 // name: ASN1_OCTET_STRING_set
 // address: 0x2ba410

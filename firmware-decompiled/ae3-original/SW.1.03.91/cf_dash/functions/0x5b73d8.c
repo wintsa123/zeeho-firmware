@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、instance 的调用。
 // rea decompile_all
 // name: std::call_once<App::AppSingleton<App::AppLoggerLite>::instance()::{lambda()#2}()#1}>(std::once_flag&,App::AppSingleton<App::AppLoggerLite>::instance()::{lambda()#2}()#1}&&)::{lambda()#2}::_FUN
 // address: 0x5b73d8

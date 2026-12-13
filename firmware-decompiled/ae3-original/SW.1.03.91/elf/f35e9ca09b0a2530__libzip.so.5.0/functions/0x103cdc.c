@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_file_add，不传入参数。
 // rea decompile_all
 // name: zip_add
 // address: 0x103cdc

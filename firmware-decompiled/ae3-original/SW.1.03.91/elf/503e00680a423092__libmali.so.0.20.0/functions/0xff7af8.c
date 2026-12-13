@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmap、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_00ff7af8
 // address: 0xff7af8

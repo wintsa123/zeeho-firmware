@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeDirections。
 // rea decompile_all
 // name: QQuickAnchors::activeDirections
 // address: 0x20e3c0

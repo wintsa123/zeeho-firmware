@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_clear_sp。
 // rea decompile_all
 // name: slk_clear
 // address: 0x11f370

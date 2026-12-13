@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextInput::font。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextInput::font
 // address: 0x182fc0

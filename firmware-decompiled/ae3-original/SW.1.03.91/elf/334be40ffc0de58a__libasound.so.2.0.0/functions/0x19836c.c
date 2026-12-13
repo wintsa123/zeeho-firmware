@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x5c 的值。
 // rea decompile_all
 // name: snd_timer_ginfo_get_name
 // address: 0x19836c

@@ -1,3 +1,4 @@
+// 功能：更新 system_info。
 // rea decompile_all
 // name: update_system_info
 // address: 0x438828

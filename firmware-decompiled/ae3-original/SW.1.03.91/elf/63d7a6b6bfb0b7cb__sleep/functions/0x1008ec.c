@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 uconvert、builtin_error 的调用。
 // rea decompile_all
 // name: sleep_builtin
 // address: 0x1008ec

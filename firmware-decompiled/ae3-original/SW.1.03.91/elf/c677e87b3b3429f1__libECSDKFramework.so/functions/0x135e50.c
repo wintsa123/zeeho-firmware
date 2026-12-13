@@ -1,3 +1,4 @@
+// 功能：vector：执行赋值操作。
 // rea decompile_all
 // name: std::vector<ECSDKFrameWork::ECVideoView,std::allocator<ECSDKFrameWork::ECVideoView>>::operator=
 // address: 0x135e50

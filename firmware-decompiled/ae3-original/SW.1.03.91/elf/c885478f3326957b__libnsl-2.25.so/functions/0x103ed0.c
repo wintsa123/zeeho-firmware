@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pread。
 // rea decompile_all
 // name: <EXTERNAL>::pread
 // address: 0x103ed0

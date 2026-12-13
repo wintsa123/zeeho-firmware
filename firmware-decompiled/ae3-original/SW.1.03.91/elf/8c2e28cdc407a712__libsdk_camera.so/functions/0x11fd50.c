@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxWriterDestroy。
 // rea decompile_all
 // name: CdxWriterDestroy
 // address: 0x11fd50

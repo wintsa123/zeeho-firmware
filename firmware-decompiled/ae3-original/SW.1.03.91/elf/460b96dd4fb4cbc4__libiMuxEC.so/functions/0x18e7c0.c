@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_send_next_proto，不传入参数。
 // rea decompile_all
 // name: ssl3_send_next_proto
 // address: 0x18e7c0

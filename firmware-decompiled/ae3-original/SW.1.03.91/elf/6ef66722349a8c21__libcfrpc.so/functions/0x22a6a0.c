@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 basic_executor_type 的调用。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::construct_object<asio::io_context::basic_executor_type<std::allocator<void>,4ul>>
 // address: 0x22a6a0

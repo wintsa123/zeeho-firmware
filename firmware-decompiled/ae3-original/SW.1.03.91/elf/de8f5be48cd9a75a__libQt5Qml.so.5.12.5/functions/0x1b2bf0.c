@@ -1,3 +1,4 @@
+// 功能：QQmlData：创建 PropertyCache。
 // rea decompile_all
 // name: QQmlData::createPropertyCache
 // address: 0x1b2bf0

@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：设置 DecodeState。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::setDecodeState
 // address: 0x107f90

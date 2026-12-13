@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_gcm_decrypt。
 // rea decompile_all
 // name: nettle_gcm_aes_decrypt
 // address: 0x1134b0

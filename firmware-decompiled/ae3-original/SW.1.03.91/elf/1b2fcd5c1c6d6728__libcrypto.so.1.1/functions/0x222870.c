@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509at_add1_attr 的调用。
 // rea decompile_all
 // name: EVP_PKEY_add1_attr
 // address: 0x222870

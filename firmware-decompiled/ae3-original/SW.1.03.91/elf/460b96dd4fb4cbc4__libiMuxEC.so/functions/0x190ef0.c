@@ -1,3 +1,4 @@
+// 功能：调用 EVP_ecdsa 并返回其结果。
 // rea decompile_all
 // name: EVP_ecdsa
 // address: 0x190ef0

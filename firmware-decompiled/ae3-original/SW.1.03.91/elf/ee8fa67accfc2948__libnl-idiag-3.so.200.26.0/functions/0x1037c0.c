@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idiagnl_req_set_dst，不传入参数。
 // rea decompile_all
 // name: idiagnl_req_set_dst
 // address: 0x1037c0

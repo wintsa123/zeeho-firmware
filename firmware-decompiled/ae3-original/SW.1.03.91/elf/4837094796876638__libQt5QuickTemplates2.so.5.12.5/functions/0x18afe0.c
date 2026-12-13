@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：判断是否为 Down。
 // rea decompile_all
 // name: QQuickAbstractButton::isDown
 // address: 0x18afe0

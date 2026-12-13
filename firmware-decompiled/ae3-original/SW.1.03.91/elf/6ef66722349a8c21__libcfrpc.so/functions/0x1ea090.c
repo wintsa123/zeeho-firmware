@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_open。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::is_open
 // address: 0x1ea090

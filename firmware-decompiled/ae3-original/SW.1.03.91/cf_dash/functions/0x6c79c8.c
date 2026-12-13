@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 nitrogenPercentChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::nitrogenPercentChanged
 // address: 0x6c79c8

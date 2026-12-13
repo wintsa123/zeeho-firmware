@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*param_1 & 8) == 0 的值。
 // rea decompile_all
 // name: __fwritable
 // address: 0x1696d0

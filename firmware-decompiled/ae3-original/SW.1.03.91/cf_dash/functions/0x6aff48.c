@@ -1,3 +1,4 @@
+// 功能：PowerOffChargePage：处理 ChargeGunStateChanged 事件。
 // rea decompile_all
 // name: PowerOffChargePage::onChargeGunStateChanged
 // address: 0x6aff48

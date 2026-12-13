@@ -1,3 +1,4 @@
+// 功能：_Rb_tree：返回起始迭代器。
 // rea decompile_all
 // name: std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,UpgradeStatus>,std::_Select1st<std::pair<std::__cxx11::string_const,UpgradeStatus>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,UpgradeStatus>>>::begin
 // address: 0x22ccc0

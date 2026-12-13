@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextFormat::toImageFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QTextFormat::toImageFormat
 // address: 0x203920

@@ -1,3 +1,4 @@
+// 功能：RValue：加载 InAccumulator。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::RValue::loadInAccumulator
 // address: 0x1e1804

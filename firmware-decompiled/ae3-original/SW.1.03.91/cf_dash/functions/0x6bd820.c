@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 singalShutDown 信号。
 // rea decompile_all
 // name: PowerController::singalShutDown
 // address: 0x6bd820

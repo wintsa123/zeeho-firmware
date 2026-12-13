@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DialogReminder::checkDialogReminder、DialogReminder::cancelDialogReminder 的调用。
 // rea decompile_all
 // name: FUN_006d3120
 // address: 0x6d3120

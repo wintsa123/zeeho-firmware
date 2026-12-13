@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 yy_delete_buffer、yypop_buffer_state 的调用。
 // rea decompile_all
 // name: yylex_destroy
 // address: 0x4154d4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ratelimitSetThreadSafe。
 // rea decompile_all
 // name: <EXTERNAL>::ratelimitSetThreadSafe
 // address: 0x101a80

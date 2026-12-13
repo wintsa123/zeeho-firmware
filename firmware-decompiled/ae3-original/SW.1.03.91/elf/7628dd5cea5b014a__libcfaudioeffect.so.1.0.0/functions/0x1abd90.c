@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filterRequest，不传入参数。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::filterRequest
 // address: 0x1abd90

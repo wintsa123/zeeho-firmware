@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)this[0x78] >> 2 & 1 的值。
 // rea decompile_all
 // name: QQuickShaderEffectSource::mipmap
 // address: 0x378c98

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_alloc_simple、nl_addr_get_prefixlen 的调用。
 // rea decompile_all
 // name: FUN_001466d8
 // address: 0x1466d8

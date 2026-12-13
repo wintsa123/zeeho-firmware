@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __exp_finite。
 // rea decompile_all
 // name: <EXTERNAL>::__exp_finite
 // address: 0x401c30

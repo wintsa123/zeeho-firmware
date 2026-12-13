@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_vi_bracktype，不传入参数。
 // rea decompile_all
 // name: rl_vi_bracktype
 // address: 0x1157d0

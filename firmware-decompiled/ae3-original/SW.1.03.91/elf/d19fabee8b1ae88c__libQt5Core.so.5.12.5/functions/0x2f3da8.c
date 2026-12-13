@@ -1,3 +1,4 @@
+// 功能：析构 const_iterator 对象。
 // rea decompile_all
 // name: QSequentialIterable::const_iterator::~const_iterator
 // address: 0x2f3da8

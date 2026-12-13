@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_align_data_size 的调用。
 // rea decompile_all
 // name: sdio_align_size
 // address: 0x110bd8

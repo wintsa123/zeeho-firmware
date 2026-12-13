@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_STRING_new 并返回其结果。
 // rea decompile_all
 // name: ASN1_STRING_new
 // address: 0x194b30

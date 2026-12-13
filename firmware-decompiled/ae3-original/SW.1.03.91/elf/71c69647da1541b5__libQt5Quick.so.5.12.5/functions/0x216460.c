@@ -1,3 +1,4 @@
+// 功能：构造 QQuickAnimator 对象。
 // rea decompile_all
 // name: QQuickAnimator::QQuickAnimator
 // address: 0x216460

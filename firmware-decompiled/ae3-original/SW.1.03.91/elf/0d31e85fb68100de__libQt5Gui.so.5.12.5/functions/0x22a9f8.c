@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 NameFilters。
 // rea decompile_all
 // name: QFileDialogOptions::setNameFilters
 // address: 0x22a9f8

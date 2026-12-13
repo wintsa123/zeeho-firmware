@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::destroy<awstreamplayer::AWStreamPlayerImpl::videoData_>
 // address: 0x106f50

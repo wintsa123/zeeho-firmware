@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、blkid_new_probe_from_filename 的调用。
 // rea decompile_all
 // name: mnt_get_fstype
 // address: 0x10de50

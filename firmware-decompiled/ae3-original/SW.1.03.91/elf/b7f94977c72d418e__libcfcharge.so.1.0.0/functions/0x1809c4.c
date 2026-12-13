@@ -1,3 +1,4 @@
+// 功能：选取较小的值。
 // rea decompile_all
 // name: std::min<float>
 // address: 0x1809c4

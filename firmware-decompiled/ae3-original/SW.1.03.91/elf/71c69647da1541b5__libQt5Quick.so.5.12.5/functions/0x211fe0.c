@@ -1,3 +1,4 @@
+// 功能：将调用转交给 value。
 // rea decompile_all
 // name: QQuickPathPercent::value
 // address: 0x211fe0

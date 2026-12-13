@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exitTransDataRequest。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::exitTransDataRequest
 // address: 0x22f5a0

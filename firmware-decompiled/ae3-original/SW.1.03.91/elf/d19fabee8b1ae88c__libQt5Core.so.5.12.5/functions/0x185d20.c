@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qHash。
 // rea decompile_all
 // name: qHash
 // address: 0x185d20

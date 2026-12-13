@@ -1,3 +1,4 @@
+// 功能：构造 mersenne_twister_engine 对象。
 // rea decompile_all
 // name: std::mersenne_twister_engine<unsigned_long,64ul,312ul,156ul,31ul,13043109905998158313ul,29ul,6148914691236517205ul,17ul,8202884508482404352ul,37ul,18444473444759240704ul,43ul,6364136223846793005ul>::mersenne_twister_engine
 // address: 0x194fb0

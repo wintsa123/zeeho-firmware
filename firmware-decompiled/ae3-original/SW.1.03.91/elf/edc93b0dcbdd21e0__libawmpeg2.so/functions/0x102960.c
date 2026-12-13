@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2SetDefaultForMpeg1。
 // rea decompile_all
 // name: Mpeg2SetDefaultForMpeg1
 // address: 0x102960

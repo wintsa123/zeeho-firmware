@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_rwlock_wrlock、pthread_rwlock_unlock 的调用。
 // rea decompile_all
 // name: rtnl_link_info_ops_lookup
 // address: 0x123c9c

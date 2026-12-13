@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enumName。
 // rea decompile_all
 // name: QMetaEnum::enumName
 // address: 0x1870d0

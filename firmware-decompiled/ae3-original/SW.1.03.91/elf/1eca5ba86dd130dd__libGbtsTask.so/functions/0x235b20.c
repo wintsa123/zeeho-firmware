@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_get_boot_time_s，不传入参数。
 // rea decompile_all
 // name: ap_get_boot_time_s
 // address: 0x235b20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_IF_init，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_IF_init
 // address: 0x103420

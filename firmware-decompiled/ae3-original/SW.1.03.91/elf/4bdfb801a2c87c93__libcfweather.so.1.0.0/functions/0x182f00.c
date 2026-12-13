@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::function<void(mmi::mmi_error_t)>>::construct<std::function<void(mmi::mmi_error_t)>,std::function<void(mmi::mmi_error_t)>>
 // address: 0x182f00

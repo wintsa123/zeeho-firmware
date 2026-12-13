@@ -1,3 +1,4 @@
+// 功能：JSUnitGenerator：写入 Function。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::writeFunction
 // address: 0x1b4ad0

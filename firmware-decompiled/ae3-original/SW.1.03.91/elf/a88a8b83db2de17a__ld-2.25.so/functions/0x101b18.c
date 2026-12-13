@@ -1,3 +1,4 @@
+// 功能：处理 ld_preload。
 // rea decompile_all
 // name: handle_ld_preload
 // address: 0x101b18

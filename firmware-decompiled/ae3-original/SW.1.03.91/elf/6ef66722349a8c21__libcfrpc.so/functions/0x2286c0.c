@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asio_query_fn::impl::operator 的调用。
 // rea decompile_all
 // name: asio::execution::query<asio::io_context::basic_executor_type<std::allocator<void>,0ul>,asio::execution_context&>
 // address: 0x2286c0

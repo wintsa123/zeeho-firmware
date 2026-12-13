@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 ADDMUpgrade 日志“Preparing addm upgrade...”。
 // rea decompile_all
 // name: mmi::upgrade::ADDMUpgrade::prepare
 // address: 0x2a97b0

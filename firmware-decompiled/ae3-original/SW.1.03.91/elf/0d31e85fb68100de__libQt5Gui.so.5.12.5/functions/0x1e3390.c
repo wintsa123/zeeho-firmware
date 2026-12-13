@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkGetImageSubresourceLayout。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkGetImageSubresourceLayout
 // address: 0x1e3390

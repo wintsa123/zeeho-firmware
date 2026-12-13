@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::__deque_buf_size。
 // rea decompile_all
 // name: FUN_0042b6ec
 // address: 0x42b6ec

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Json::Reader::containsNewLine
 // address: 0x17ba58

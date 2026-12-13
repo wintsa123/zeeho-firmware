@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgFindIndexWithHfgPrim，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgFindIndexWithHfgPrim
 // address: 0x2411c0

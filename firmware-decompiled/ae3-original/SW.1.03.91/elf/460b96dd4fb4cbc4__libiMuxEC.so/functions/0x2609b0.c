@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_free、ASN1_INTEGER_set 的调用。
 // rea decompile_all
 // name: X509_set_version
 // address: 0x2609b0

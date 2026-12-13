@@ -1,3 +1,4 @@
+// 功能：设置 debugmode。
 // rea decompile_all
 // name: set_debugmode
 // address: 0x54b70c

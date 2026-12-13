@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 flnl_lookup_build_request、nl_send_auto_complete 的调用。
 // rea decompile_all
 // name: flnl_lookup
 // address: 0x11ca9c

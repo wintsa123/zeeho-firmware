@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickRangeSlider::stepSize、setValue 的调用。
 // rea decompile_all
 // name: QQuickRangeSliderNode::decrease
 // address: 0x1be794

@@ -1,3 +1,4 @@
+// 功能：调用 CheckSyncCode 并返回其结果。
 // rea decompile_all
 // name: CheckSyncCode
 // address: 0x104580

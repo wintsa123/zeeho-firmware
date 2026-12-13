@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_equals。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<mmi::notification::NotificationID2,std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>,std::__detail::_Select1st,std::equal_to<mmi::notification::NotificationID2>,unsigned_long,false>::_S_equals
 // address: 0x185430

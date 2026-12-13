@@ -1,3 +1,4 @@
+// 功能：QQuickStackViewAttached：判断是否为 可见性。
 // rea decompile_all
 // name: QQuickStackViewAttached::isVisible
 // address: 0x1c90c8

@@ -1,3 +1,4 @@
+// 功能：QSGDefaultContext：创建 RectangleNode。
 // rea decompile_all
 // name: QSGDefaultContext::createRectangleNode
 // address: 0x28ad9c

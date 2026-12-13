@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、CallSupervisor 的调用。
 // rea decompile_all
 // name: __open_catalog
 // address: 0x12fba0

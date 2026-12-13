@@ -1,3 +1,4 @@
+// 功能：构造 exception 对象。
 // rea decompile_all
 // name: gnutls::exception::exception
 // address: 0x1087b0

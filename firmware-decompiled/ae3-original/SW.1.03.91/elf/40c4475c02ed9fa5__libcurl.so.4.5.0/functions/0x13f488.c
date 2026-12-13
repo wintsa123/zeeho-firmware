@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_url_get、strstr 的调用。
 // rea decompile_all
 // name: curl_url_set
 // address: 0x13f488

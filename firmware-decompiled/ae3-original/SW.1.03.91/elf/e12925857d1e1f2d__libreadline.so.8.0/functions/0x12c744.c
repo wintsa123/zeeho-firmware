@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xrealloc、_rl_set_the_line 的调用。
 // rea decompile_all
 // name: rl_extend_line_buffer
 // address: 0x12c744

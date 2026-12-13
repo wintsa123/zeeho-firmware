@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromStringList。
 // rea decompile_all
 // name: QCborArray::fromStringList
 // address: 0x18e860

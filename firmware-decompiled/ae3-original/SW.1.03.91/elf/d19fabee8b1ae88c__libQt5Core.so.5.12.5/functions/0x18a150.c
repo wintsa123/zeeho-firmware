@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasRegisteredConverterFunction。
 // rea decompile_all
 // name: QMetaType::hasRegisteredConverterFunction
 // address: 0x18a150

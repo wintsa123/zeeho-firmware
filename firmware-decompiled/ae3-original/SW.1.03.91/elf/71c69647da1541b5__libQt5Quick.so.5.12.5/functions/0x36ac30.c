@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x3b8) 的值。
 // rea decompile_all
 // name: QQuickPathView::snapMode
 // address: 0x36ac30

@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<1ul,mmi::cp::CpRpcRequestHandler*,std::default_delete<mmi::cp::CpRpcRequestHandler>>
 // address: 0x206af8

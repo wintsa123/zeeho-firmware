@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<0ul,mmi::cfmonitor::MonitorManagerImpl*,std::default_delete<mmi::cfmonitor::MonitorManagerImpl>>
 // address: 0x1105c0

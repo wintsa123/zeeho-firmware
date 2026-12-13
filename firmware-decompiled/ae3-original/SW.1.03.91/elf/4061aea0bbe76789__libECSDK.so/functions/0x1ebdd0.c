@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fdevent_subproc_setup，不传入参数。
 // rea decompile_all
 // name: fdevent_subproc_setup
 // address: 0x1ebdd0

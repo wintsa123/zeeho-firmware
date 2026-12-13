@@ -1,3 +1,4 @@
+// 功能：将调用转交给 work_finished。
 // rea decompile_all
 // name: asio::detail::scheduler::work_finished
 // address: 0x1e63e0

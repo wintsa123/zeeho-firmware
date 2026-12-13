@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syscall。
 // rea decompile_all
 // name: FUN_0010a4c0
 // address: 0x10a4c0

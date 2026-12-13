@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKFramework 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFramework::ECSDKFramework
 // address: 0x137c90

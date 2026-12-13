@@ -1,3 +1,4 @@
+// 功能：发出 OtaPage 的 sigBackKeyPressed 信号。
 // rea decompile_all
 // name: OtaPage::sigBackKeyPressed
 // address: 0x6b7498

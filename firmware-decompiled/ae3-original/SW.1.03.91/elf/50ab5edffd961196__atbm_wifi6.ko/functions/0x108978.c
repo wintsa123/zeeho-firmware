@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_ht_cap_adjust_by_customer 的调用。
 // rea decompile_all
 // name: ieee80211_scan_policy_prepare
 // address: 0x108978

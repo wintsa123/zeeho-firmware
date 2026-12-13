@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001b617c 并返回其结果。
 // rea decompile_all
 // name: CMS_SignerInfo_cert_cmp
 // address: 0x1b62bc

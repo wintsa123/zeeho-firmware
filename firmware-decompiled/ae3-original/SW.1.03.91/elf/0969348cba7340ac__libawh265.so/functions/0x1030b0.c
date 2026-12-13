@@ -1,3 +1,4 @@
+// 功能：调用 HevcSliceRps 并返回其结果。
 // rea decompile_all
 // name: HevcSliceRps
 // address: 0x1030b0

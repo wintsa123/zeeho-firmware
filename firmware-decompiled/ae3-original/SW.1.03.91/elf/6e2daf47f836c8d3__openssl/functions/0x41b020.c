@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PBKDF2PARAM_free。
 // rea decompile_all
 // name: <EXTERNAL>::PBKDF2PARAM_free
 // address: 0x41b020

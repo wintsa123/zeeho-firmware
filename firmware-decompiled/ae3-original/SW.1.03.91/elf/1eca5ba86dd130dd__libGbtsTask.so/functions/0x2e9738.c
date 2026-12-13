@@ -1,3 +1,4 @@
+// 功能：处理 sbc_percent 事件。
 // rea decompile_all
 // name: on_sbc_percent
 // address: 0x2e9738

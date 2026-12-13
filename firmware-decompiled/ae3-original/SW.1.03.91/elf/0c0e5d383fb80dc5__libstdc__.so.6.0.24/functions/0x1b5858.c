@@ -1,3 +1,4 @@
+// 功能：runtime_error：执行赋值操作。
 // rea decompile_all
 // name: std::runtime_error::operator=
 // address: 0x1b5858

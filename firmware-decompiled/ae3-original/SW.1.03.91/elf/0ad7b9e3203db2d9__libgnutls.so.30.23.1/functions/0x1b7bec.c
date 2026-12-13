@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、asn1_find_node 的调用。
 // rea decompile_all
 // name: gnutls_x509_dn_get_rdn_ava
 // address: 0x1b7bec

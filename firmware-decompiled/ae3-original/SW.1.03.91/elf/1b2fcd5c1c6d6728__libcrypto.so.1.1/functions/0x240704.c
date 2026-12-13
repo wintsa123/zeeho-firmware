@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_TYPE_unpack_sequence、ASN1_INTEGER_get 的调用。
 // rea decompile_all
 // name: PKCS12_PBE_keyivgen
 // address: 0x240704

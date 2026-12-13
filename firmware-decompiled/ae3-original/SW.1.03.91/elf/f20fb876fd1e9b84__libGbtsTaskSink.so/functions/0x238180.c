@@ -1,3 +1,4 @@
+// 功能：将调用转交给 avrcp_requst_play_status，不传入参数。
 // rea decompile_all
 // name: avrcp_requst_play_status
 // address: 0x238180

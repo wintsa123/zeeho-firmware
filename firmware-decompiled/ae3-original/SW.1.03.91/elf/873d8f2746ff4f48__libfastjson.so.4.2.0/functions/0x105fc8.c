@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sscanf 的调用。
 // rea decompile_all
 // name: fjson_parse_double
 // address: 0x105fc8

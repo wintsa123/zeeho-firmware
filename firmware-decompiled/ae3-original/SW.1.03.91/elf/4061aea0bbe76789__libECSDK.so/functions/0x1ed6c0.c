@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 BulkData。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleBulkData
 // address: 0x1ed6c0

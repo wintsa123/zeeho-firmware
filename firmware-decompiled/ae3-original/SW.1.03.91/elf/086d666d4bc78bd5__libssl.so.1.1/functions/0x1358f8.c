@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(param_1 + 0x728) != 0 的值。
 // rea decompile_all
 // name: SSL_ct_is_enabled
 // address: 0x1358f8

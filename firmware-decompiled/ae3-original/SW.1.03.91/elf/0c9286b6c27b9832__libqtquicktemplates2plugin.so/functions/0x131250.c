@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickGroupBox::defaultPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickGroupBox::defaultPalette
 // address: 0x131250

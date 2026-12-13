@@ -1,3 +1,4 @@
+// 功能：QShaderNode：移除 Port。
 // rea decompile_all
 // name: QShaderNode::removePort
 // address: 0x1eedc0

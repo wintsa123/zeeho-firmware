@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtPrivate::QContainerImplHelper::mid 的调用。
 // rea decompile_all
 // name: FUN_00378128
 // address: 0x378128

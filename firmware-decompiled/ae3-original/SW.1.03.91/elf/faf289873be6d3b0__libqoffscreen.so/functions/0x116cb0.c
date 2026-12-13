@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformDrag::defaultAction。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformDrag::defaultAction
 // address: 0x116cb0

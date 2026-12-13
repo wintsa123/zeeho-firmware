@@ -1,3 +1,4 @@
+// 功能：__aligned_buffer：取得内部存储指针。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_buffer<mmi::cp::CpUartHandler>::_M_ptr
 // address: 0x1d7c70

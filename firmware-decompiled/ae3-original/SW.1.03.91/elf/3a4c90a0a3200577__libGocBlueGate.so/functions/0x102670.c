@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PB_ContactsInfo_Cb，不传入参数。
 // rea decompile_all
 // name: PB_ContactsInfo_Cb
 // address: 0x102670

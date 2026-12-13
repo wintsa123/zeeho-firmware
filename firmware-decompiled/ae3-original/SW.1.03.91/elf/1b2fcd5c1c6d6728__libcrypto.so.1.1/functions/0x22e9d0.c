@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、CRYPTO_clear_free 的调用。
 // rea decompile_all
 // name: CRYPTO_clear_realloc
 // address: 0x22e9d0

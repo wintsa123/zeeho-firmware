@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gmpn_sub_err1_n
 // address: 0x121120

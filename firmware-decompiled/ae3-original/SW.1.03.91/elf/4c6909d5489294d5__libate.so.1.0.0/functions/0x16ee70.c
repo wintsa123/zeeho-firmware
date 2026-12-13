@@ -1,3 +1,4 @@
+// 功能：CFFuture：处理 Error 事件。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::wifi::P2pGoProfile>::onError
 // address: 0x16ee70

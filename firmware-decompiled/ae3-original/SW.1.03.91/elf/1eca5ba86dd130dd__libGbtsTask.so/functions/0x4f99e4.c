@@ -1,3 +1,4 @@
+// 功能：构造 read_local_name 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_read_local_name
 // address: 0x4f99e4

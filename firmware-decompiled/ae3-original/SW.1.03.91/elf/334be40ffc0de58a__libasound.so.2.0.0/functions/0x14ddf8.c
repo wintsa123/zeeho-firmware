@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: bag_del_all
 // address: 0x14ddf8

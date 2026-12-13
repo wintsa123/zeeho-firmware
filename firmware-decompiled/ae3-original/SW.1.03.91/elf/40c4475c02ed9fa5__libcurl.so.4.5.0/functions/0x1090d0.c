@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_load_crl_file。
 // rea decompile_all
 // name: <EXTERNAL>::X509_load_crl_file
 // address: 0x1090d0

@@ -1,3 +1,4 @@
+// 功能：调用 DSO_bind_func 并返回其结果。
 // rea decompile_all
 // name: DSO_bind_func
 // address: 0x197ff0

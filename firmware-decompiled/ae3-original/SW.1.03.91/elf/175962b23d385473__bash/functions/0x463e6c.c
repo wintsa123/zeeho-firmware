@@ -1,3 +1,4 @@
+// 功能：将调用转交给 builtin_error。
 // rea decompile_all
 // name: sh_readonly
 // address: 0x463e6c

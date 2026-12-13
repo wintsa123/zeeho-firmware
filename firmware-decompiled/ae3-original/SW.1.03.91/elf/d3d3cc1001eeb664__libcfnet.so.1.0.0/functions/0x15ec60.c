@@ -1,3 +1,4 @@
+// 功能：构造 IService 对象。
 // rea decompile_all
 // name: IService::IService
 // address: 0x15ec60

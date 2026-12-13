@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBox：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickDialogButtonBox::qt_metacast
 // address: 0x1de1e0

@@ -1,3 +1,4 @@
+// 功能：CFPromise：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFPromise<unsigned_int>::setValue
 // address: 0x2245f0

@@ -1,3 +1,4 @@
+// 功能：析构 UpgradeLooperHandler 对象。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeLooperHandler::~UpgradeLooperHandler
 // address: 0x270d5c

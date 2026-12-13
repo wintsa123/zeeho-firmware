@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_cleanse、ASN1_OCTET_STRING_free 的调用。
 // rea decompile_all
 // name: FUN_00282990
 // address: 0x282990

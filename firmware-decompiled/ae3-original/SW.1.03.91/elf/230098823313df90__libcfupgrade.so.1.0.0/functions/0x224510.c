@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::this_thread::sleep_for<long,std::ratio<1l,1l>>
 // address: 0x224510

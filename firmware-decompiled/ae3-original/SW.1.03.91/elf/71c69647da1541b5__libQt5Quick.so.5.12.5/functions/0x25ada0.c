@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0025dcd0、FUN_0025d70c。
 // rea decompile_all
 // name: QQuickPath::endpoint
 // address: 0x25ada0

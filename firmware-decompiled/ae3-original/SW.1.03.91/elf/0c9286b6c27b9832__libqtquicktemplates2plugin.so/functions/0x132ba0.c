@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickCheckDelegate::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickCheckDelegate::qt_metacall
 // address: 0x132ba0

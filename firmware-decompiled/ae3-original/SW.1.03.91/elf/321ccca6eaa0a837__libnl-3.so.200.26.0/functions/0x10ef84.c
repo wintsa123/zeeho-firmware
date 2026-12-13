@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_data_alloc。
 // rea decompile_all
 // name: nl_data_clone
 // address: 0x10ef84

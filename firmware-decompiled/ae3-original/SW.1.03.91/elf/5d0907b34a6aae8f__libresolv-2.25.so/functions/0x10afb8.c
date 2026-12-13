@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 ns_sprintrrf。
 // rea decompile_all
 // name: FUN_0010afb8
 // address: 0x10afb8

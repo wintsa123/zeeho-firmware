@@ -1,3 +1,4 @@
+// 功能：读取 pairlisttotal。
 // rea decompile_all
 // name: read_pairlisttotal
 // address: 0x242200

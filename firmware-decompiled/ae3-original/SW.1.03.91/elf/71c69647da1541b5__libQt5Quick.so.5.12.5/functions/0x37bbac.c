@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：处理 GeometryChanged。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::handleGeometryChanged
 // address: 0x37bbac

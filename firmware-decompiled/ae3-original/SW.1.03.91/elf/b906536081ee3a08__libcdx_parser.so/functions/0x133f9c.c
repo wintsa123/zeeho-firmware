@@ -1,3 +1,4 @@
+// 功能：读取 StreamSample。
 // rea decompile_all
 // name: readStreamSample
 // address: 0x133f9c

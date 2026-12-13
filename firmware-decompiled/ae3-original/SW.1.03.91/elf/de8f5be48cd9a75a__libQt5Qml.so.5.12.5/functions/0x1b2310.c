@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyValueSourceCast。
 // rea decompile_all
 // name: QQmlType::propertyValueSourceCast
 // address: 0x1b2310

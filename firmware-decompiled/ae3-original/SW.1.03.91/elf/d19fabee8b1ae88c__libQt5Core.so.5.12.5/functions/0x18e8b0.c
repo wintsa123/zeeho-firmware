@@ -1,3 +1,4 @@
+// 功能：将调用转交给 convert。
 // rea decompile_all
 // name: QVariant::convert
 // address: 0x18e8b0

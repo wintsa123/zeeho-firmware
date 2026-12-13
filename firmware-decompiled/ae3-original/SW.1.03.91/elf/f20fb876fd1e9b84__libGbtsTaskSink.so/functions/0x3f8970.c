@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScDmSspLinkKeyRequestResSend。
 // rea decompile_all
 // name: CsrBtCmScDmSspLinkKeyRequestNegRes
 // address: 0x3f8970

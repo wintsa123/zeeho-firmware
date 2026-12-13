@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_MONT_CTX_free。
 // rea decompile_all
 // name: BN_MONT_CTX_free
 // address: 0x196320

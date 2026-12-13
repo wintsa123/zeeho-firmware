@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_set_flags 的调用。
 // rea decompile_all
 // name: HMAC_CTX_set_flags
 // address: 0x227c90

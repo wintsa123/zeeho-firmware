@@ -1,3 +1,4 @@
+// 功能：FourGUpgrade：处理 Error 事件。
 // rea decompile_all
 // name: mmi::upgrade::FourGUpgrade::onError
 // address: 0x2a8cf0

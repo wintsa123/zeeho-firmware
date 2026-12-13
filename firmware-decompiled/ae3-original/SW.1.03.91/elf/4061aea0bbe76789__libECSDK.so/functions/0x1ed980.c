@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<std::Catalog_info*,std::allocator<std::Catalog_info*>>::_M_realloc_insert
 // address: 0x1ed980

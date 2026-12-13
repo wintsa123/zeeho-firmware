@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpn_zero。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpn_zero
 // address: 0x108040

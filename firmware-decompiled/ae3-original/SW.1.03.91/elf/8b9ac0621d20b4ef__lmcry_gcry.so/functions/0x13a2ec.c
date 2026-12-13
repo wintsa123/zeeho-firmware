@@ -1,3 +1,4 @@
+// 功能：将调用转交给 llFind。
 // rea decompile_all
 // name: rulesetGetRuleset
 // address: 0x13a2ec

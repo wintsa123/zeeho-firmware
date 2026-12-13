@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processActivatedEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processActivatedEvent
 // address: 0x1eb8c0

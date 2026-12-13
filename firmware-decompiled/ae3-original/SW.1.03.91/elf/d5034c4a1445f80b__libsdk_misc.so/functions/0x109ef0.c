@@ -1,3 +1,4 @@
+// 功能：String8：追加 FormatV。
 // rea decompile_all
 // name: android::String8::appendFormatV
 // address: 0x109ef0

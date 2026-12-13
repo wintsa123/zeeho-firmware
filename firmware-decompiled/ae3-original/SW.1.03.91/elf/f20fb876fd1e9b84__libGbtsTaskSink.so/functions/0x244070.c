@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bslDataCfmHandler，不传入参数。
 // rea decompile_all
 // name: bslDataCfmHandler
 // address: 0x244070

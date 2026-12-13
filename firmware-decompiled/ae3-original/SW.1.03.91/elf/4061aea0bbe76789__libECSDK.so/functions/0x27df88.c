@@ -1,3 +1,4 @@
+// 功能：分配堆内存（malloc）。
 // rea decompile_all
 // name: mDNSPlatformMemAllocate
 // address: 0x27df88

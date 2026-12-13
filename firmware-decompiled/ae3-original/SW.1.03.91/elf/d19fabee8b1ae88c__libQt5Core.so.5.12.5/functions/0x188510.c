@@ -1,3 +1,4 @@
+// 功能：QMetaMethodBuilder：设置 Revision。
 // rea decompile_all
 // name: QMetaMethodBuilder::setRevision
 // address: 0x188510

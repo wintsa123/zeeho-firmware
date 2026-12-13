@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0029813c、FUN_0029800c。
 // rea decompile_all
 // name: QTextLine::rect
 // address: 0x292e8c

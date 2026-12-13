@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_context_append_options，不传入参数。
 // rea decompile_all
 // name: mnt_context_append_options
 // address: 0x10c1c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendSelectedCodecInd，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendSelectedCodecInd
 // address: 0x23edf0

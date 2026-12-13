@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtIcmpPortUnreachableInd 消息。
 // rea decompile_all
 // name: CsrBtIcmpPortUnreachableIndDes
 // address: 0x48a40c

@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：读取 类型。
 // rea decompile_all
 // name: QQmlTypeLoader::getType
 // address: 0x2e8068

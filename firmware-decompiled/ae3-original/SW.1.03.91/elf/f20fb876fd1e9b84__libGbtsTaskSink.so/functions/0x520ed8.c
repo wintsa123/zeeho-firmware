@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrFpClearReq 消息。
 // rea decompile_all
 // name: CsrFpClearReqDes
 // address: 0x520ed8

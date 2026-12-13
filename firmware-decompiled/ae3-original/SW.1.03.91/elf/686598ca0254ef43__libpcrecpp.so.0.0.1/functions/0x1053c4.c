@@ -1,3 +1,4 @@
+// 功能：Arg：解析 short。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_short
 // address: 0x1053c4

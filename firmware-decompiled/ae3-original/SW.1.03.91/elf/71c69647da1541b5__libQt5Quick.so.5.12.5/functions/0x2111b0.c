@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffectCommon：清除 SignalMappers。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::clearSignalMappers
 // address: 0x2111b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00201720。
 // rea decompile_all
 // name: QTextEngine::atWordSeparator
 // address: 0x2873b8

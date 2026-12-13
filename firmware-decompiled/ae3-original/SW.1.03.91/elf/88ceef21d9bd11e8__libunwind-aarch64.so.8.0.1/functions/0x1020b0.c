@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _Uaarch64_get_elf_image，不传入参数。
 // rea decompile_all
 // name: _Uaarch64_get_elf_image
 // address: 0x1020b0

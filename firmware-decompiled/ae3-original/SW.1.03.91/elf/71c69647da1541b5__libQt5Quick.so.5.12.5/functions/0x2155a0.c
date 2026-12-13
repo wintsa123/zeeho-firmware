@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::disconnect。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::disconnect
 // address: 0x2155a0

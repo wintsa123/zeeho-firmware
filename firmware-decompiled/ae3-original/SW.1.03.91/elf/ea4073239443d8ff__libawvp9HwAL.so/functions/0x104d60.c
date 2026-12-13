@@ -1,3 +1,4 @@
+// 功能：调用 scaled_y 并返回其结果。
 // rea decompile_all
 // name: scaled_y
 // address: 0x104d60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_cond_broadcast 的调用。
 // rea decompile_all
 // name: FUN_001238e0
 // address: 0x1238e0

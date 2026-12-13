@@ -1,3 +1,4 @@
+// 功能：将调用转交给 probe_smi_language。
 // rea decompile_all
 // name: probe_smi_language
 // address: 0x103650

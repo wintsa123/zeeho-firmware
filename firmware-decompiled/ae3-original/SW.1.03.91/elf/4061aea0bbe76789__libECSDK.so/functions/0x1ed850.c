@@ -1,3 +1,4 @@
+// 功能：将调用转交给 close。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::close
 // address: 0x1ed850

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glTexParameterf。
 // rea decompile_all
 // name: QOpenGLFunctions::glTexParameterf
 // address: 0x1e5820

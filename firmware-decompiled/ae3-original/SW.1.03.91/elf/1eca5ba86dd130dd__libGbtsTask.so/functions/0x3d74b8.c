@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdGetServiceRecordHandleIndex、CsrBtSdSendUnregisterServiceRecordCfm 的调用。
 // rea decompile_all
 // name: CsrBtSdCmSdsUnregisterCfmHandler
 // address: 0x3d74b8

@@ -1,3 +1,4 @@
+// 功能：发出 OtaData 的 subOtaPagetSwitchChanged 信号。
 // rea decompile_all
 // name: OtaData::subOtaPagetSwitchChanged
 // address: 0x6b7718

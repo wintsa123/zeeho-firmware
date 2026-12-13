@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、NEON_ext 的调用。
 // rea decompile_all
 // name: FUN_00a16ce0
 // address: 0xa16ce0

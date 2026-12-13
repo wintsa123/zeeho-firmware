@@ -1,3 +1,4 @@
+// 功能：调用 GENERAL_NAME_cmp 并返回其结果。
 // rea decompile_all
 // name: GENERAL_NAME_cmp
 // address: 0x199080

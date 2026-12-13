@@ -1,3 +1,4 @@
+// 功能：将调用转交给 little_endian_read_32，不传入参数。
 // rea decompile_all
 // name: little_endian_read_32
 // address: 0x242ef0

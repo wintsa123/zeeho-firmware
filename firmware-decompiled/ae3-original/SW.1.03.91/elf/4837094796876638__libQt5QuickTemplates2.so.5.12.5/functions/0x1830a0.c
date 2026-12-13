@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::forceActiveFocus。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::forceActiveFocus
 // address: 0x1830a0

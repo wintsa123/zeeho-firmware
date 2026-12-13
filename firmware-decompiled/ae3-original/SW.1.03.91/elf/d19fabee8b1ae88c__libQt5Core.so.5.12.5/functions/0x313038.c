@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonArray::QJsonArray、QJsonArray::toVariantList 的调用。
 // rea decompile_all
 // name: QJsonDocument::toVariant
 // address: 0x313038

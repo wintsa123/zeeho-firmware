@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpIfconfigArpEntryAddReq 消息。
 // rea decompile_all
 // name: CsrIpIfconfigArpEntryAddReqSer
 // address: 0x528710

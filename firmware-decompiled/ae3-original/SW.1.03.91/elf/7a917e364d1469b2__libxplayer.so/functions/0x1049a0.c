@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerSetAudioSink。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerSetAudioSink
 // address: 0x1049a0

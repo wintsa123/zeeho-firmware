@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_uint8 的调用。
 // rea decompile_all
 // name: att_read_uuid
 // address: 0x4ec2b8

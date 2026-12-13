@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wchgat。
 // rea decompile_all
 // name: <EXTERNAL>::wchgat
 // address: 0x403d80

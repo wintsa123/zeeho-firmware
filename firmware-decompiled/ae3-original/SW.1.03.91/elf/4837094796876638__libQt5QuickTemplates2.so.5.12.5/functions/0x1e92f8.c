@@ -1,3 +1,4 @@
+// 功能：发出 QQuickToolTip 的 timeoutChanged 信号。
 // rea decompile_all
 // name: QQuickToolTip::timeoutChanged
 // address: 0x1e92f8

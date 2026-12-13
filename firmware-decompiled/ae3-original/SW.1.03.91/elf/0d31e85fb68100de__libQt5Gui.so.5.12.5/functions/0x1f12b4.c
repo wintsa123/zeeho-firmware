@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleTextInsertEvent 对象。
 // rea decompile_all
 // name: QAccessibleTextInsertEvent::~QAccessibleTextInsertEvent
 // address: 0x1f12b4

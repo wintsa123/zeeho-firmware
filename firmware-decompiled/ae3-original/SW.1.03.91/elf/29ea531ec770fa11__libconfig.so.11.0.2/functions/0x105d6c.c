@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strbuf_release、strdup 的调用。
 // rea decompile_all
 // name: scanctx_take_string
 // address: 0x105d6c

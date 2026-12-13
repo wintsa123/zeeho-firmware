@@ -1,3 +1,4 @@
+// 功能：将调用转交给 backend。
 // rea decompile_all
 // name: QSGContext::backend
 // address: 0x212ef0

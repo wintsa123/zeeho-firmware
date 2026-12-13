@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattConnFsmDisconnectInd、CsrCmnListSearch 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmBredrCancelAcceptConnect
 // address: 0x57e2a4

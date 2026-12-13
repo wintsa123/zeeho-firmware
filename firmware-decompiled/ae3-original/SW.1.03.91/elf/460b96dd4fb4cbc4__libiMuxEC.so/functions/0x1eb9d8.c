@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_clear 的调用。
 // rea decompile_all
 // name: tls1_clear
 // address: 0x1eb9d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 2 写入 puVar8 偏移 8 处的操作。
 // rea decompile_all
 // name: FUN_0035e680
 // address: 0x35e680

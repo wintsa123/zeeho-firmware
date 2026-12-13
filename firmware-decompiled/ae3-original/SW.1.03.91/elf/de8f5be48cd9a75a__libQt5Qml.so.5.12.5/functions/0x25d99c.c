@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Object::virtualGetOwnProperty、virtualGet 的调用。
 // rea decompile_all
 // name: QV4::TypedArray::virtualGetOwnProperty
 // address: 0x25d99c

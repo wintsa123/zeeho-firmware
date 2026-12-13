@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x30 处的字段。
 // rea decompile_all
 // name: nl_cache_get_ops
 // address: 0x10ae54

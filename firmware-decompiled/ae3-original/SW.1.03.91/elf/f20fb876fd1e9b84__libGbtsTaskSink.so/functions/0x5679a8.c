@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: return_gatt_write_type
 // address: 0x5679a8

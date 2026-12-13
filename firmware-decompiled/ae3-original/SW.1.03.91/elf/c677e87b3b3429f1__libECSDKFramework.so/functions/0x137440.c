@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 InputSelection。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleInputSelection
 // address: 0x137440

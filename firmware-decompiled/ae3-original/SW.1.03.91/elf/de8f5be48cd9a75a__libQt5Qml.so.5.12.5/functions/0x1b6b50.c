@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileInfo::completeSuffix。
 // rea decompile_all
 // name: <EXTERNAL>::QFileInfo::completeSuffix
 // address: 0x1b6b50

@@ -1,3 +1,4 @@
+// 功能：构造 QSGTexture 对象。
 // rea decompile_all
 // name: QSGTexture::QSGTexture
 // address: 0x270ea8

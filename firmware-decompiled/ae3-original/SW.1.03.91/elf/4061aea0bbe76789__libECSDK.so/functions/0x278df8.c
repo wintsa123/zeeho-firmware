@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CarbitECSDK::Util::RectInRect
 // address: 0x278df8

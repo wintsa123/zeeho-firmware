@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getRetryCount。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeComponent::getRetryCount
 // address: 0x224e20

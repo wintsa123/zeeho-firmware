@@ -1,3 +1,4 @@
+// 功能：QQuickGroupBox：设置 Label。
 // rea decompile_all
 // name: QQuickGroupBox::setLabel
 // address: 0x186a90

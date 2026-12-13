@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00341b10、FUN_00342b40。
 // rea decompile_all
 // name: QQuickWindowModule::defineModule
 // address: 0x340cf8

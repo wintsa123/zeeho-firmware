@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：设置 TransientParent_helper。
 // rea decompile_all
 // name: QQuickWindow::setTransientParent_helper
 // address: 0x20e5f0

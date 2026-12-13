@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wrapMode。
 // rea decompile_all
 // name: QQuickText::wrapMode
 // address: 0x20b620

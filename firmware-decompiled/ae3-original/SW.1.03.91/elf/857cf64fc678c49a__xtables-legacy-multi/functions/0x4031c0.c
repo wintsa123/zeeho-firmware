@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_option_mpcall。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_option_mpcall
 // address: 0x4031c0

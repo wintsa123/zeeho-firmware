@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 < 1。
 // rea decompile_all
 // name: gcry_mpi_set_ui
 // address: 0x10c354

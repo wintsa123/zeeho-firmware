@@ -1,3 +1,4 @@
+// 功能：QQuickPointerTouchEvent：清除 Grabbers。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::clearGrabbers
 // address: 0x2a805c

@@ -1,3 +1,4 @@
+// 功能：Renderer：设置 CustomRenderMode。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::setCustomRenderMode
 // address: 0x262934

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_rsa_private_key_from_der_iterator，不传入参数。
 // rea decompile_all
 // name: nettle_rsa_private_key_from_der_iterator
 // address: 0x107f20

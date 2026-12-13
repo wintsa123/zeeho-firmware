@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 *(byte *)(_DAT_ffffff8008ad2908 + 0x10) >> 3 & 1。
 // rea decompile_all
 // name: FUN_ffffff800845b4cc
 // address: 0xffffff800845b4cc

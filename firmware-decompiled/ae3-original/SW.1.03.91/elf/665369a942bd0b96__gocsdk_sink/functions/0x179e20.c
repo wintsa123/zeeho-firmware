@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 log10、pow 的调用。
 // rea decompile_all
 // name: FUN_00179e20
 // address: 0x179e20

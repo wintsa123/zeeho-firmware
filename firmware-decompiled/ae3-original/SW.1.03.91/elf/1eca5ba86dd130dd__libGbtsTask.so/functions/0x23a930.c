@@ -1,3 +1,4 @@
+// 功能：处理 MapcGetFolderListingCfm。
 // rea decompile_all
 // name: handleMapcGetFolderListingCfm
 // address: 0x23a930

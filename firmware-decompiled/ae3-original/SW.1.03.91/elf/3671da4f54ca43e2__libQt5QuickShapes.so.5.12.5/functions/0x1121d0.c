@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickCurve::x。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickCurve::x
 // address: 0x1121d0

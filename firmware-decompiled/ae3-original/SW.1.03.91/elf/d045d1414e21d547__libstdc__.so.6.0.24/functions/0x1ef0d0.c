@@ -1,3 +1,4 @@
+// 功能：string：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::string::max_size
 // address: 0x1ef0d0

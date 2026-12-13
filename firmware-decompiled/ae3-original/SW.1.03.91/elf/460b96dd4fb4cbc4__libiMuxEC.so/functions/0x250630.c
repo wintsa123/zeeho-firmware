@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_template_free、ASN1_primitive_free 的调用。
 // rea decompile_all
 // name: asn1_item_combine_free
 // address: 0x250630

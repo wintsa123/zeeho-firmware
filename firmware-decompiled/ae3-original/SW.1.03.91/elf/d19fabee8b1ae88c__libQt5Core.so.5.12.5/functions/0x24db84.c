@@ -1,3 +1,4 @@
+// 功能：QAbstractFileEngine：设置 Error。
 // rea decompile_all
 // name: QAbstractFileEngine::setError
 // address: 0x24db84

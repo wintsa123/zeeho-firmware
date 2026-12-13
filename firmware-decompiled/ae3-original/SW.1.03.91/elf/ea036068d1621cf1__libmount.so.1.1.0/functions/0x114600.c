@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mnt_table_last_fs
 // address: 0x114600

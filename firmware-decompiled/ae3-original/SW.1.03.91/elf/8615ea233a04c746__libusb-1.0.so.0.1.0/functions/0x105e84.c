@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libusb_has_capability、libusb_handle_events_timeout 的调用。
 // rea decompile_all
 // name: libusb_exit
 // address: 0x105e84

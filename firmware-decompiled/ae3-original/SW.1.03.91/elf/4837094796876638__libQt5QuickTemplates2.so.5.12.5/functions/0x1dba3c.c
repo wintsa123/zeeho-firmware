@@ -1,3 +1,4 @@
+// 功能：QQuickControl：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickControl::metaObject
 // address: 0x1dba3c

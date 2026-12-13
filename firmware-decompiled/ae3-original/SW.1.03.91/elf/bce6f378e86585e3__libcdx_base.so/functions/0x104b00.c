@@ -1,3 +1,4 @@
+// 功能：调用 __CdxMessageCreate 并返回其结果。
 // rea decompile_all
 // name: __CdxMessageCreate
 // address: 0x104b00

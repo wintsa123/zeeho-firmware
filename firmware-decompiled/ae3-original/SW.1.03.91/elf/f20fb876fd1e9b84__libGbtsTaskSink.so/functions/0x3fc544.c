@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_write_inquiry_mode、dm_hci_write_page_scan_type 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciWriteInquiryModeCompleteHandler
 // address: 0x3fc544

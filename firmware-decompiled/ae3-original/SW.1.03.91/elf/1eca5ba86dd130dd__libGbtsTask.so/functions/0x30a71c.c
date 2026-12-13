@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、localtime_r 的调用。
 // rea decompile_all
 // name: hfp_hang_up_wait
 // address: 0x30a71c

@@ -1,3 +1,4 @@
+// 功能：析构 QFontEngine 对象。
 // rea decompile_all
 // name: QFontEngine::~QFontEngine
 // address: 0x1ed1f0

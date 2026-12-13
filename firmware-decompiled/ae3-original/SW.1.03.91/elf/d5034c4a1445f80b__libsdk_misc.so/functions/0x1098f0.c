@@ -1,3 +1,4 @@
+// 功能：将调用转交给 printHexData。
 // rea decompile_all
 // name: android::printHexData
 // address: 0x1098f0

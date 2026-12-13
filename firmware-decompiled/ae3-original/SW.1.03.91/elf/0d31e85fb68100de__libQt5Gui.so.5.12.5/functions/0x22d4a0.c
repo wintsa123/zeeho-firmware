@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: QPlatformGraphicsBuffer::origin
 // address: 0x22d4a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_direct_parse_open_conf、snd_pcm_slave_conf 的调用。
 // rea decompile_all
 // name: _snd_pcm_dsnoop_open
 // address: 0x18bd6c

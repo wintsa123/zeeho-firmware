@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cmp、QMetaType::compare 的调用。
 // rea decompile_all
 // name: QVariant::compare
 // address: 0x2f4fe8

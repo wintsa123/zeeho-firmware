@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clean_itemlist、initialize_itemlist 的调用。
 // rea decompile_all
 // name: FUN_00460834
 // address: 0x460834

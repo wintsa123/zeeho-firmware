@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_init、gnutls_session_set_ptr 的调用。
 // rea decompile_all
 // name: FUN_001046e4
 // address: 0x1046e4

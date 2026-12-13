@@ -1,3 +1,4 @@
+// 功能：QQuickTabBarAttached：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickTabBarAttached::metaObject
 // address: 0x1e70ac

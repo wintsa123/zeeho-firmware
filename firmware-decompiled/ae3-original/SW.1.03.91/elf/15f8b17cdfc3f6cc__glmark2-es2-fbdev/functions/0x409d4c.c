@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::ios::fill 的调用。
 // rea decompile_all
 // name: FUN_00409d4c
 // address: 0x409d4c

@@ -1,3 +1,4 @@
+// 功能：判断是否为 Tbox。
 // rea decompile_all
 // name: isTbox
 // address: 0x2d3730

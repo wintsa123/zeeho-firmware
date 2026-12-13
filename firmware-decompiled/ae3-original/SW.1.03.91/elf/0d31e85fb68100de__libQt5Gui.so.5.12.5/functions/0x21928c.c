@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::lastScreenPos
 // address: 0x21928c

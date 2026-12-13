@@ -1,3 +1,4 @@
+// 功能：QWindow：判断是否为 TopLevel。
 // rea decompile_all
 // name: QWindow::isTopLevel
 // address: 0x20fe7c

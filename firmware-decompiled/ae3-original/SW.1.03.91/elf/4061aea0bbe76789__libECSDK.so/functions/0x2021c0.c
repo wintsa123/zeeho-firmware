@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：检查 License。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::checkLicense
 // address: 0x2021c0

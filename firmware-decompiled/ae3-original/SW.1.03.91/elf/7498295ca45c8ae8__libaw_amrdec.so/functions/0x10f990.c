@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioAMRD_UTIL_signal_down_scale
 // address: 0x10f990

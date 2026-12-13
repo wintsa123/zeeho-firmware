@@ -1,3 +1,4 @@
+// 功能：调用 matroska_read_packet 并返回其结果。
 // rea decompile_all
 // name: matroska_read_packet
 // address: 0x10dba0

@@ -1,3 +1,4 @@
+// 功能：QPixmap：转换 FromImage。
 // rea decompile_all
 // name: QPixmap::convertFromImage
 // address: 0x252bec

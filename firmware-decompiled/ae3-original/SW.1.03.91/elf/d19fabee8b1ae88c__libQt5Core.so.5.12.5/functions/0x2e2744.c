@@ -1,3 +1,4 @@
+// 功能：Connection：执行赋值操作。
 // rea decompile_all
 // name: QMetaObject::Connection::operator=
 // address: 0x2e2744

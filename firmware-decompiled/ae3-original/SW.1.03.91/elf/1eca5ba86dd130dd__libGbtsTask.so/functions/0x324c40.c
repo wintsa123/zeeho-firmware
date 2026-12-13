@@ -1,3 +1,4 @@
+// 功能：判断是否为 hfg_sco_connected。
 // rea decompile_all
 // name: is_hfg_sco_connected
 // address: 0x324c40

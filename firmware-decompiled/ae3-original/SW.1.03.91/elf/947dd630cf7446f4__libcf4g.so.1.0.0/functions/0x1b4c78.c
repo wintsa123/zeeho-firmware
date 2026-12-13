@@ -1,3 +1,4 @@
+// 功能：创建对象并返回管理该对象的共享指针。
 // rea decompile_all
 // name: std::make_shared<mmi::four_g::MaintainInfo,mmi::four_g::MaintainInfo_const&>
 // address: 0x1b4c78

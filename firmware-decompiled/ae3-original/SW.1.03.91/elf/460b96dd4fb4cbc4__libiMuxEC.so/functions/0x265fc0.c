@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(param_1 + 0x38) + 0x10) 的值。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_get0_peername
 // address: 0x265fc0

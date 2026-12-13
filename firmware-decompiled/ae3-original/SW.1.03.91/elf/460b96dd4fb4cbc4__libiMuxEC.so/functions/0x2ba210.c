@@ -1,3 +1,4 @@
+// 功能：调用 asn1_generalizedtime_to_tm 并返回其结果。
 // rea decompile_all
 // name: ASN1_GENERALIZEDTIME_check
 // address: 0x2ba210

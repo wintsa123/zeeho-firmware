@@ -1,3 +1,4 @@
+// 功能：将调用转交给 window，不传入参数。
 // rea decompile_all
 // name: QQuickPalette::window
 // address: 0x181ce0

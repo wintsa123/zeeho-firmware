@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__miter_base<cfcp_adv_channel_t*>
 // address: 0x1de290

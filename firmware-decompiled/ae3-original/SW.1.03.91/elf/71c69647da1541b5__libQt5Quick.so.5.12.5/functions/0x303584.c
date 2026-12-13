@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x2ad) >> 4 & 1 的值。
 // rea decompile_all
 // name: QQuickTextInput::persistentSelection
 // address: 0x303584

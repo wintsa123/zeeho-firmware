@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemView::currentIndexChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003545d4
 // address: 0x3545d4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sequentialPointAt。
 // rea decompile_all
 // name: QQuickPath::sequentialPointAt
 // address: 0x2120c0

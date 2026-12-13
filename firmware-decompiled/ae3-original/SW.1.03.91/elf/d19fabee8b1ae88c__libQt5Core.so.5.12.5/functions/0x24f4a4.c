@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::scheme、QUrl::host 的调用。
 // rea decompile_all
 // name: qDecodeDataUrl
 // address: 0x24f4a4

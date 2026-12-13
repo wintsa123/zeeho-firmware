@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapePath 的 strokeWidthChanged 信号。
 // rea decompile_all
 // name: QQuickShapePath::strokeWidthChanged
 // address: 0x11273c

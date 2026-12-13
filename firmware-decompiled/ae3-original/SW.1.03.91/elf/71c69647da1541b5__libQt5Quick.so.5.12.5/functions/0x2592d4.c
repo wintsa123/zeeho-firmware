@@ -1,3 +1,4 @@
+// 功能：QQuickPathArc：设置 Direction。
 // rea decompile_all
 // name: QQuickPathArc::setDirection
 // address: 0x2592d4

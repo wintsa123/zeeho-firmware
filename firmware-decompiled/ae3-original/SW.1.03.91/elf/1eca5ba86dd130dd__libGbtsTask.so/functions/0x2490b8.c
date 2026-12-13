@@ -1,3 +1,4 @@
+// 功能：写入 autoanswer。
 // rea decompile_all
 // name: write_autoanswer
 // address: 0x2490b8

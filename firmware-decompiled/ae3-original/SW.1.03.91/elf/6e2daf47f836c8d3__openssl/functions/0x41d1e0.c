@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_uni2utf8。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_uni2utf8
 // address: 0x41d1e0

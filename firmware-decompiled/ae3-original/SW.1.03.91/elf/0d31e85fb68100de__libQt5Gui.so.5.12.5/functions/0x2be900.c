@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blockFormat、QTextDocumentPrivate::objectForFormat 的调用。
 // rea decompile_all
 // name: QTextCursor::currentList
 // address: 0x2be900

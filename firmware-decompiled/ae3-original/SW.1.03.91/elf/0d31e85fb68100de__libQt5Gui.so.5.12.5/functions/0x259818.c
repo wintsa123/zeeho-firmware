@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainter::drawPixmap、QPixmap 的调用。
 // rea decompile_all
 // name: QPixmapIconEngine::paint
 // address: 0x259818

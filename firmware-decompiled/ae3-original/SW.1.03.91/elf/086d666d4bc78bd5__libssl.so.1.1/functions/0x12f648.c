@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CTX_set_ciphersuites、SSL_set_ciphersuites 的调用。
 // rea decompile_all
 // name: FUN_0012f648
 // address: 0x12f648

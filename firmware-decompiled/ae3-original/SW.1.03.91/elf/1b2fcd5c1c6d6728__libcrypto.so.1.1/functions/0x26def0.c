@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_dup、ERR_put_error 的调用。
 // rea decompile_all
 // name: TS_ACCURACY_set_millis
 // address: 0x26def0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getFirmsInfoQueryUrl_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getFirmsInfoQueryUrl[abi:cxx11]
 // address: 0x2299a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deviceIndependentGeometry。
 // rea decompile_all
 // name: QPlatformScreen::deviceIndependentGeometry
 // address: 0x1ee920

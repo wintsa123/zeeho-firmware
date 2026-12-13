@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::__detail::_Hash_node<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>,false>>
 // address: 0x1b0a10

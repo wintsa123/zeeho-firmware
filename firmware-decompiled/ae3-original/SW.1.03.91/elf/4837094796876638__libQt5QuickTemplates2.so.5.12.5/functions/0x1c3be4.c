@@ -1,3 +1,4 @@
+// 功能：将调用转交给 componentComplete。
 // rea decompile_all
 // name: QQuickScrollView::componentComplete
 // address: 0x1c3be4

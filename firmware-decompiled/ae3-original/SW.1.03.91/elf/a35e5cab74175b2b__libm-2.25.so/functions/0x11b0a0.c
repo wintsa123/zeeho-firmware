@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 erfl、__expl_finite 的调用。
 // rea decompile_all
 // name: erfcl
 // address: 0x11b0a0

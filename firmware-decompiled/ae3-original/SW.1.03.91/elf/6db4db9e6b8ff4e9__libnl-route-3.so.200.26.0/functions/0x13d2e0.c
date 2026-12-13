@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_get、nl_addr_put 的调用。
 // rea decompile_all
 // name: rtnl_route_nh_set_gateway
 // address: 0x13d2e0

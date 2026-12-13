@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PersistentValueStorage::allocate 的调用。
 // rea decompile_all
 // name: QV4::PersistentValue::set
 // address: 0x216cdc

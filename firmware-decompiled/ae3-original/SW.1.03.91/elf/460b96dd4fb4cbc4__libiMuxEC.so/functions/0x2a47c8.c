@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_CTX_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: ECPKParameters_print
 // address: 0x2a47c8

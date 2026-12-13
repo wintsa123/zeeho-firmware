@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_to_ASN1_INTEGER、i2d_ASN1_INTEGER 的调用。
 // rea decompile_all
 // name: FUN_001c9ce0
 // address: 0x1c9ce0

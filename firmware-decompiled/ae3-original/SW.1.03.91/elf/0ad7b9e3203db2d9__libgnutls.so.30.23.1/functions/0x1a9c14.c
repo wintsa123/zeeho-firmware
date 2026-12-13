@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_pk_get_oid、asn1_create_element 的调用。
 // rea decompile_all
 // name: FUN_001a9c14
 // address: 0x1a9c14

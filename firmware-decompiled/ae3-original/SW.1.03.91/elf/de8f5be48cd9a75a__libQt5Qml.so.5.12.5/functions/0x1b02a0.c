@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeNamespace，不传入参数。
 // rea decompile_all
 // name: QQmlDirParser::typeNamespace
 // address: 0x1b02a0

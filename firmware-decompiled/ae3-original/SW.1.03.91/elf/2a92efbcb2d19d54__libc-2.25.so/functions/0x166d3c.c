@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_do_write、_IO_wdo_write 的调用。
 // rea decompile_all
 // name: FUN_00166d3c
 // address: 0x166d3c

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinBox 的 editableChanged 信号。
 // rea decompile_all
 // name: QQuickSpinBox::editableChanged
 // address: 0x1e412c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 mmi::mcp::build_frame。
 // rea decompile_all
 // name: FUN_0010de68
 // address: 0x10de68

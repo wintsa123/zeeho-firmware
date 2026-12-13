@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 out123_start。
 // rea decompile_all
 // name: <EXTERNAL>::out123_start
 // address: 0x404010

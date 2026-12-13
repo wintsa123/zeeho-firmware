@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_get_node_type、plist_new_string 的调用。
 // rea decompile_all
 // name: FUN_001cd370
 // address: 0x1cd370

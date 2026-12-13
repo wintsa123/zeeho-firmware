@@ -1,3 +1,4 @@
+// 功能：析构 QQuickViewPrivate 对象。
 // rea decompile_all
 // name: QQuickViewPrivate::~QQuickViewPrivate
 // address: 0x20d840

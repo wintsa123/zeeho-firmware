@@ -1,3 +1,4 @@
+// 功能：析构 Renderer 对象。
 // rea decompile_all
 // name: QQuickFramebufferObject::Renderer::~Renderer
 // address: 0x38e61c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TLBI_VMALLE1、DataSynchronizationBarrier 的调用。
 // rea decompile_all
 // name: FUN_ffffff80086864c0
 // address: 0xffffff80086864c0

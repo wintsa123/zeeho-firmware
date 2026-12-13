@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: std::move_iterator<cfcp_adv_channel_t*>::base
 // address: 0x1e1d60

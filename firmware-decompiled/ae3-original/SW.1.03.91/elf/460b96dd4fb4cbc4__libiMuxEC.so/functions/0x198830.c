@@ -1,3 +1,4 @@
+// 功能：调用 d2i_ASN1_BOOLEAN 并返回其结果。
 // rea decompile_all
 // name: d2i_ASN1_BOOLEAN
 // address: 0x198830

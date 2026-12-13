@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPluginLoader::errorString。
 // rea decompile_all
 // name: <EXTERNAL>::QPluginLoader::errorString
 // address: 0x1b39a0

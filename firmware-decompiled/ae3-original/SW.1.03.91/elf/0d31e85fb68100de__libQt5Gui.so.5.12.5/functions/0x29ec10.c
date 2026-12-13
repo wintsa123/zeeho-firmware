@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002a03bc，不传入参数。
 // rea decompile_all
 // name: QTextFrame::childFrames
 // address: 0x29ec10

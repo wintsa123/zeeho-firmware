@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_prf，不传入参数。
 // rea decompile_all
 // name: gnutls_prf
 // address: 0x12f680

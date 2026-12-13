@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 Interactive。
 // rea decompile_all
 // name: QQuickPathView::setInteractive
 // address: 0x216440

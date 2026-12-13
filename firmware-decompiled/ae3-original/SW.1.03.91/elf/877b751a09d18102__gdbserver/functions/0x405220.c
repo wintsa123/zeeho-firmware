@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::_Rb_tree_increment。
 // rea decompile_all
 // name: <EXTERNAL>::std::_Rb_tree_increment
 // address: 0x405220

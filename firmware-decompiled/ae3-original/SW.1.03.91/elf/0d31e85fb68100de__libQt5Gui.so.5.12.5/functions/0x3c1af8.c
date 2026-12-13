@@ -1,3 +1,4 @@
+// 功能：调用 QStandardItemModel::itemChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003c1af8
 // address: 0x3c1af8

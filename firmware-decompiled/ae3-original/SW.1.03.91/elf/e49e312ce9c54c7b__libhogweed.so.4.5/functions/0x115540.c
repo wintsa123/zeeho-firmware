@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_ecc_mod_sub、_nettle_ecc_mod_add 的调用。
 // rea decompile_all
 // name: _nettle_curve25519_eh_to_x
 // address: 0x115540

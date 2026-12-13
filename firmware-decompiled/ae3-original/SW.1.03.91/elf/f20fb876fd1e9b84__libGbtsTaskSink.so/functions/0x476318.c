@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见释放内存的操作。
 // rea decompile_all
 // name: DM_HCI_INQUIRY_RESULT_WITH_RSSI_IND_TSerFree
 // address: 0x476318

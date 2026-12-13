@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::weak_ptr<mmi::input::IInputEventListener>*,std::weak_ptr<mmi::input::IInputEventListener>*,std::allocator<std::weak_ptr<mmi::input::IInputEventListener>>>
 // address: 0x173958

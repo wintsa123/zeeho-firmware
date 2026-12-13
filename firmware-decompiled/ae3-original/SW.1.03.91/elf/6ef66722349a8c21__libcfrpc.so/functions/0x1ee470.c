@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::weak_ptr<mmi::utils::ICFRpcClientListener>*,std::weak_ptr<mmi::utils::ICFRpcClientListener>*>
 // address: 0x1ee470

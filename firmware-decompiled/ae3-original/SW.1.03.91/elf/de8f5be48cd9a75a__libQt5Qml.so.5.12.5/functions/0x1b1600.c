@@ -1,3 +1,4 @@
+// 功能：构造 QQmlInstantiator 对象。
 // rea decompile_all
 // name: QQmlInstantiator::QQmlInstantiator
 // address: 0x1b1600

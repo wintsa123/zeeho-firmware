@@ -1,3 +1,4 @@
+// 功能：移除 local_socket。
 // rea decompile_all
 // name: remove_local_socket
 // address: 0x1e5ca0

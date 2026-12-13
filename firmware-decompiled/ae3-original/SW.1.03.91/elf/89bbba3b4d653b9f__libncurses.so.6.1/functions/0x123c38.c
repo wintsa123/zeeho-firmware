@@ -1,3 +1,4 @@
+// 功能：将调用转交给 use_legacy_coding_sp。
 // rea decompile_all
 // name: use_legacy_coding
 // address: 0x123c38

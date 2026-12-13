@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmReturnNumOfConnectionsToPeerDevice，不传入参数。
 // rea decompile_all
 // name: CsrBtCmReturnNumOfConnectionsToPeerDevice
 // address: 0x23e9f0

@@ -1,3 +1,4 @@
+// 功能：QQmlTimer：设置 Running。
 // rea decompile_all
 // name: QQmlTimer::setRunning
 // address: 0x1b3d40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getVinNumber，不传入参数。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::getVinNumber
 // address: 0x18f040

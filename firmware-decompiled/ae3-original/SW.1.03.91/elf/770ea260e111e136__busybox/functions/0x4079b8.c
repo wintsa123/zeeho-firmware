@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dup2、strlen 的调用。
 // rea decompile_all
 // name: FUN_004079b8
 // address: 0x4079b8

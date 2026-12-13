@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: asio::local::detail::endpoint::data
 // address: 0x238130

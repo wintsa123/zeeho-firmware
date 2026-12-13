@@ -1,3 +1,4 @@
+// 功能：将调用转交给 platformNativeInterface，不传入参数。
 // rea decompile_all
 // name: QGuiApplication::platformNativeInterface
 // address: 0x1e4ad0

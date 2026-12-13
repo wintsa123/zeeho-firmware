@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nlmsg_tail，不传入参数。
 // rea decompile_all
 // name: nlmsg_tail
 // address: 0x1089d0

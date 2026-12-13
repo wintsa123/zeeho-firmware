@@ -1,3 +1,4 @@
+// 功能：QQmlType：判断是否为 CompositeSingleton。
 // rea decompile_all
 // name: QQmlType::isCompositeSingleton
 // address: 0x2d6ee0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariantAnimation::registerInterpolator。
 // rea decompile_all
 // name: <EXTERNAL>::QVariantAnimation::registerInterpolator
 // address: 0x1df3a0

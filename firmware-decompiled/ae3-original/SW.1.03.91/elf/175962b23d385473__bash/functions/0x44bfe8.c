@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_004b22d8 的操作。
 // rea decompile_all
 // name: queue_sigchld_trap
 // address: 0x44bfe8

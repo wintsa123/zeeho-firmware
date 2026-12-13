@@ -1,3 +1,4 @@
+// 功能：将调用转交给 relativeControl2XChanged。
 // rea decompile_all
 // name: QQuickPathCubic::relativeControl2XChanged
 // address: 0x205510

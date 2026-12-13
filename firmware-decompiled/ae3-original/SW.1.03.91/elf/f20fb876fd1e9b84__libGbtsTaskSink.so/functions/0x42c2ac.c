@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvGetConfigurationReq 消息。
 // rea decompile_all
 // name: CsrBtAvGetConfigurationReqSer
 // address: 0x42c2ac

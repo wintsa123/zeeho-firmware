@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getaddrinfo、SUB82 的调用。
 // rea decompile_all
 // name: FUN_004421d0
 // address: 0x4421d0

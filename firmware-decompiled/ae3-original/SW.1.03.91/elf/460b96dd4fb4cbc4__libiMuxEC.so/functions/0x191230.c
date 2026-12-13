@@ -1,3 +1,4 @@
+// 功能：调用 NCONF_get_number_e 并返回其结果。
 // rea decompile_all
 // name: NCONF_get_number_e
 // address: 0x191230

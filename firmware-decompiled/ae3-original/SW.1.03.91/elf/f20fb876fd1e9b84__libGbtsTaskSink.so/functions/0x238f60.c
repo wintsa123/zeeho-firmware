@@ -1,3 +1,4 @@
+// 功能：将调用转交给 socket_on_spp_data_ex，不传入参数。
 // rea decompile_all
 // name: socket_on_spp_data_ex
 // address: 0x238f60

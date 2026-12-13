@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：设置 SupportsAtlasTextures。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::setSupportsAtlasTextures
 // address: 0x214880

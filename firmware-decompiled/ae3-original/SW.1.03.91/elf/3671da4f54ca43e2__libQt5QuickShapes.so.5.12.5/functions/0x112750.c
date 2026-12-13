@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapePath 的 fillColorChanged 信号。
 // rea decompile_all
 // name: QQuickShapePath::fillColorChanged
 // address: 0x112750

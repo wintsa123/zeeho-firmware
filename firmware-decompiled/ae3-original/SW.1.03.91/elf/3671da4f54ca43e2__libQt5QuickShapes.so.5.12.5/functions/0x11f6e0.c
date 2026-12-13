@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QOpenGLExtraFunctions::glProgramUniform1f
 // address: 0x11f6e0

@@ -1,3 +1,4 @@
+// 功能：AudioEffectManager：停止 AudioEffect。
 // rea decompile_all
 // name: mmi::audio::AudioEffectManager::stopAudioEffect
 // address: 0x1b8308

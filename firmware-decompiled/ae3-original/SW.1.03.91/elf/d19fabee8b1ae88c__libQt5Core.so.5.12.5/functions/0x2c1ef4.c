@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isNull、variant 的调用。
 // rea decompile_all
 // name: QUuid::version
 // address: 0x2c1ef4

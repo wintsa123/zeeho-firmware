@@ -1,3 +1,4 @@
+// 功能：QAnimationGroupJob：重置 UncontrolledAnimationFinishTime。
 // rea decompile_all
 // name: QAnimationGroupJob::resetUncontrolledAnimationFinishTime
 // address: 0x1af1c0

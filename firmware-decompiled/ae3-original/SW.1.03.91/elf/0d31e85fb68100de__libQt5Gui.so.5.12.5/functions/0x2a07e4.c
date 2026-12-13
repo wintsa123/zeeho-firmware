@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextBlock::iterator::fragment。
 // rea decompile_all
 // name: FUN_002a07e4
 // address: 0x2a07e4

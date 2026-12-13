@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 selectionColorChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::selectionColorChanged
 // address: 0x302518

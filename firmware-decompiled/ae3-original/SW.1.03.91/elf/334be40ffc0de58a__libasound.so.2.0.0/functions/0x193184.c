@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、qsort 的调用。
 // rea decompile_all
 // name: snd1_ext_parm_set_list
 // address: 0x193184

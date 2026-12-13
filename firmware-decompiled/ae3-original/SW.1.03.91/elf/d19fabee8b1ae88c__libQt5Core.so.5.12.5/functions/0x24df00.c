@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFSFileEngine::QFSFileEngine 的调用。
 // rea decompile_all
 // name: QAbstractFileEngine::create
 // address: 0x24df00

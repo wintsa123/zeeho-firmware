@@ -1,3 +1,4 @@
+// 功能：析构 QQmlCleanup 对象。
 // rea decompile_all
 // name: QQmlCleanup::~QQmlCleanup
 // address: 0x2f6ee0

@@ -1,3 +1,4 @@
+// 功能：发出 BtConnectData 的 onBluetoothDisconnect 信号。
 // rea decompile_all
 // name: BtConnectData::onBluetoothDisconnect
 // address: 0x6c0158

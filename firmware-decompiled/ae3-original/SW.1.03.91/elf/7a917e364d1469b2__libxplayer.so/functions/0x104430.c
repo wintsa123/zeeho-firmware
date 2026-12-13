@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AwMessageQueueTryGetMessage。
 // rea decompile_all
 // name: <EXTERNAL>::AwMessageQueueTryGetMessage
 // address: 0x104430

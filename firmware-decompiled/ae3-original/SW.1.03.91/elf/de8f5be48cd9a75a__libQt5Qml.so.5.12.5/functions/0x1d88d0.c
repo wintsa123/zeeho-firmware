@@ -1,3 +1,4 @@
+// 功能：StringTableGenerator：初始化 FromBackingUnit。
 // rea decompile_all
 // name: QV4::Compiler::StringTableGenerator::initializeFromBackingUnit
 // address: 0x1d88d0

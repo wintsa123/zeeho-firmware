@@ -1,3 +1,4 @@
+// 功能：析构 ECSDKToolKitImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::~ECSDKToolKitImpl
 // address: 0x173ac8

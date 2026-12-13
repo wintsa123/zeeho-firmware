@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::upgrade::IOtaObserver>,std::allocator<std::weak_ptr<mmi::upgrade::IOtaObserver>>>::_M_deallocate
 // address: 0x2cf5b0

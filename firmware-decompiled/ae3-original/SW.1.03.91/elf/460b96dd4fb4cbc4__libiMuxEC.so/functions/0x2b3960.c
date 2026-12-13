@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_get_ex_data 并返回其结果。
 // rea decompile_all
 // name: ENGINE_get_ex_data
 // address: 0x2b3960

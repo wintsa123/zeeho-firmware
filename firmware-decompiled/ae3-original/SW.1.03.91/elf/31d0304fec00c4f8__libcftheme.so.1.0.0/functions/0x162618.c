@@ -1,3 +1,4 @@
+// 功能：vector：按下标访问元素。
 // rea decompile_all
 // name: std::vector<mmi::theme::FileInfo,std::allocator<mmi::theme::FileInfo>>::operator[]
 // address: 0x162618

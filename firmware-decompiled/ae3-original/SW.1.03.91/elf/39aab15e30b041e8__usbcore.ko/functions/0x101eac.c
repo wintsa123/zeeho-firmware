@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、queue_delayed_work_on 的调用。
 // rea decompile_all
 // name: FUN_00101eac
 // address: 0x101eac

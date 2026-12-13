@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<std::weak_ptr<mmi::four_g::IFourGListener>*,std::weak_ptr<mmi::four_g::IFourGListener>>
 // address: 0x18f8c0

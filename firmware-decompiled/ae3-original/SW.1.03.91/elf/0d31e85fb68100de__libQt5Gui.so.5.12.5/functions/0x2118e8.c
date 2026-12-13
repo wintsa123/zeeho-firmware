@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 showFullScreen、showMaximized 的调用。
 // rea decompile_all
 // name: QWindow::show
 // address: 0x2118e8

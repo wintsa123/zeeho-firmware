@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::upgrade::UpgradeCPListener,std::allocator<mmi::upgrade::UpgradeCPListener>,mmi::upgrade::UpgradeService*>
 // address: 0x252ee0

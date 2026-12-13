@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_wait_for_usec。
 // rea decompile_all
 // name: asio::detail::null_event::do_wait_for_usec
 // address: 0x1e93b0

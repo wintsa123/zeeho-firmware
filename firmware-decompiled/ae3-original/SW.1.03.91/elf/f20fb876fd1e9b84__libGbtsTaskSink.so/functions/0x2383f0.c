@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrTmBlueCoreTransportRestart，不传入参数。
 // rea decompile_all
 // name: CsrTmBlueCoreTransportRestart
 // address: 0x2383f0

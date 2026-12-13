@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、nettle_pgp_put_public_rsa_key 的调用。
 // rea decompile_all
 // name: nettle_rsa_keypair_to_openpgp
 // address: 0x10f9b8

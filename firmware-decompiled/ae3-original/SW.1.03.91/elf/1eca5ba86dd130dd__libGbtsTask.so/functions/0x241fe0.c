@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciSendTmNopInd，不传入参数。
 // rea decompile_all
 // name: CsrHciSendTmNopInd
 // address: 0x241fe0

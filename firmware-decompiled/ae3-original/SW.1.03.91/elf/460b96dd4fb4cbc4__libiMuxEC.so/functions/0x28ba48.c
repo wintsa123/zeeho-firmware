@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NEON_rev64 的调用。
 // rea decompile_all
 // name: idea_set_decrypt_key
 // address: 0x28ba48

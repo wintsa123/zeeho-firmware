@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __normal_iterator 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::vector<unsigned_char,std::allocator<unsigned_char>>*,std::vector<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::allocator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>>::operator-
 // address: 0x291304

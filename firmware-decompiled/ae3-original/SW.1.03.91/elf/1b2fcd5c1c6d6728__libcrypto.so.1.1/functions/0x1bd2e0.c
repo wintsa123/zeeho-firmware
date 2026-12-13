@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SCT_get_signature_nid、SCT_set1_signature 的调用。
 // rea decompile_all
 // name: FUN_001bd2e0
 // address: 0x1bd2e0

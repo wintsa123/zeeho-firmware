@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_memxor3、SUB81 的调用。
 // rea decompile_all
 // name: FUN_001eb4f4
 // address: 0x1eb4f4

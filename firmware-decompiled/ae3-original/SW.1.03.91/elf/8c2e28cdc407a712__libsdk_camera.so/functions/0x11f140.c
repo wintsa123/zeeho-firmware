@@ -1,3 +1,4 @@
+// 功能：CameraList：读取 Key。
 // rea decompile_all
 // name: CameraList::readKey
 // address: 0x11f140

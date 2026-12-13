@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLithiumBattery。
 // rea decompile_all
 // name: mmi::charge::ChargeManagerService::isLithiumBattery
 // address: 0x1616d0

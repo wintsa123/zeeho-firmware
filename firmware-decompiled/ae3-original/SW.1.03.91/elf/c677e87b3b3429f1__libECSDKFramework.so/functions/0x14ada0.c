@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: ECVariant::Content<std::__cxx11::string>::clone
 // address: 0x14ada0

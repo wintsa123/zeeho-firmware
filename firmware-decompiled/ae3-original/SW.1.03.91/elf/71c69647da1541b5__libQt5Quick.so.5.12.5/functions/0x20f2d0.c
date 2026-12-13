@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyChanged。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::propertyChanged
 // address: 0x20f2d0

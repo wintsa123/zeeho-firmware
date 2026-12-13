@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：读取 OnlyChanged。
 // rea decompile_all
 // name: QQuickTextEdit::readOnlyChanged
 // address: 0x20b020

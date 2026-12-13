@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strvec_resize 的调用。
 // rea decompile_all
 // name: FUN_00430928
 // address: 0x430928

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topPadding。
 // rea decompile_all
 // name: QQuickPaddedRectangle::topPadding
 // address: 0x119480

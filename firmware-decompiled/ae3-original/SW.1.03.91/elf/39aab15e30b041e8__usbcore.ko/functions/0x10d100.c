@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_bulk_msg 的调用。
 // rea decompile_all
 // name: usb_interrupt_msg
 // address: 0x10d100

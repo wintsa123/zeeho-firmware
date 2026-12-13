@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264DirectRefListInit。
 // rea decompile_all
 // name: H264DirectRefListInit
 // address: 0x104300

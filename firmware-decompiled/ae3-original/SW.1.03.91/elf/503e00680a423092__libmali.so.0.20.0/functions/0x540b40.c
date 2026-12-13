@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见向文件流写入数据、刷新流缓冲区的操作。
 // rea decompile_all
 // name: FUN_00540b40
 // address: 0x540b40

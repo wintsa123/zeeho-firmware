@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unlock。
 // rea decompile_all
 // name: android::Mutex::unlock
 // address: 0x11f020

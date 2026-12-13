@@ -1,3 +1,4 @@
+// 功能：复制 word_list。
 // rea decompile_all
 // name: copy_word_list
 // address: 0x435c08

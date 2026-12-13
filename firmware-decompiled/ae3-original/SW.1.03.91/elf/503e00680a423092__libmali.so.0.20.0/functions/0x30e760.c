@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_winsys_get_implementation、osup_mutex_static_get 的调用。
 // rea decompile_all
 // name: eglGetDisplay
 // address: 0x30e760

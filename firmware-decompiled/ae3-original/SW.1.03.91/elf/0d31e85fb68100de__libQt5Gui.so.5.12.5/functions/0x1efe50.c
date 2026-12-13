@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extensions，不传入参数。
 // rea decompile_all
 // name: QShaderFormat::extensions
 // address: 0x1efe50

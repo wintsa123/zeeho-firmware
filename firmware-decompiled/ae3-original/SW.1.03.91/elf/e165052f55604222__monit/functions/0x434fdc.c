@@ -1,3 +1,4 @@
+// 功能：添加 Impl。
 // rea decompile_all
 // name: add_Impl
 // address: 0x434fdc

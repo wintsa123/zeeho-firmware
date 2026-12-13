@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__niter_base<short*,std::vector<short,std::allocator<short>>>
 // address: 0x1ac8b0

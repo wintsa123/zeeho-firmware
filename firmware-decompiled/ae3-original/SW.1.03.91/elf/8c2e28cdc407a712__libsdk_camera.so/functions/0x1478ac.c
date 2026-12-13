@@ -1,3 +1,4 @@
+// 功能：RecordFileThread：停止 Thread。
 // rea decompile_all
 // name: RecordCamera::RecordFileThread::stopThread
 // address: 0x1478ac

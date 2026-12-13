@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::function<void(std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>const&)>>::~allocator
 // address: 0x22b290

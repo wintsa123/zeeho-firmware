@@ -1,3 +1,4 @@
+// 功能：WiFiRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::wifi::WiFiRpcClientListener::onNotify
 // address: 0x1a1434

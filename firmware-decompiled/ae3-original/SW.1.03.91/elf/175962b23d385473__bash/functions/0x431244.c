@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_variable、all_digits 的调用。
 // rea decompile_all
 // name: sv_ignoreeof
 // address: 0x431244

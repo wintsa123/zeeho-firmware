@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::weather::IWeatherListener>,std::allocator<std::weak_ptr<mmi::weather::IWeatherListener>>>::_M_realloc_insert<std::weak_ptr<mmi::weather::IWeatherListener>>
 // address: 0x18d508

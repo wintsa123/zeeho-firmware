@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_add_ext。
 // rea decompile_all
 // name: <EXTERNAL>::X509_add_ext
 // address: 0x419910

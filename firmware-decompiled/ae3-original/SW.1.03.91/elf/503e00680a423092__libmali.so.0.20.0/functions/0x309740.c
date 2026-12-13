@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003a4640。
 // rea decompile_all
 // name: egl_color_buffer_group_free
 // address: 0x309740

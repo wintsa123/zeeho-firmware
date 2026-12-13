@@ -1,3 +1,4 @@
+// 功能：QQmlProperty：判断是否为 Resettable。
 // rea decompile_all
 // name: QQmlProperty::isResettable
 // address: 0x2caee4

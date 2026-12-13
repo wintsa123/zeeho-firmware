@@ -1,3 +1,4 @@
+// 功能：读取 avphys_pages。
 // rea decompile_all
 // name: get_avphys_pages
 // address: 0x1c8ca0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios_base::setf 的调用。
 // rea decompile_all
 // name: std::uppercase
 // address: 0x10bba8

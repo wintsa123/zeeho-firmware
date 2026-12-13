@@ -1,3 +1,4 @@
+// 功能：AudioManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::onCPProperty
 // address: 0x14fcb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_THREAD_run_once。
 // rea decompile_all
 // name: err_free_strings_int
 // address: 0x21344c

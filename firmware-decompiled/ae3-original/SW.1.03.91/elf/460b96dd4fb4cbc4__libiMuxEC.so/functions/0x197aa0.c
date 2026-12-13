@@ -1,3 +1,4 @@
+// 功能：将调用转交给 service_send，不传入参数。
 // rea decompile_all
 // name: service_send
 // address: 0x197aa0

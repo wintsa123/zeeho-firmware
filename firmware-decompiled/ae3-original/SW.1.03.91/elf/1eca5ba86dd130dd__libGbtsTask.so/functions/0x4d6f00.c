@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、DM_SendMessageAMphandle 的调用。
 // rea decompile_all
 // name: sm_send_csrk_counter_change_ind
 // address: 0x4d6f00

@@ -1,3 +1,4 @@
+// 功能：QQuickGridMesh：设置 Resolution。
 // rea decompile_all
 // name: QQuickGridMesh::setResolution
 // address: 0x20a310

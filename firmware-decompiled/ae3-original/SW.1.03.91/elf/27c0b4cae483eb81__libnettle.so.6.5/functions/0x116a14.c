@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_md5_digest。
 // rea decompile_all
 // name: nettle_MD5Final
 // address: 0x116a14

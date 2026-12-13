@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 Delegate。
 // rea decompile_all
 // name: QQuickPathView::setDelegate
 // address: 0x36df28

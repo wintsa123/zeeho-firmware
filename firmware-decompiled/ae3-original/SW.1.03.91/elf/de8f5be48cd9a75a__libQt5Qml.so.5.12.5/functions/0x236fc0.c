@@ -1,3 +1,4 @@
+// 功能：Object：设置 UsedAsProto。
 // rea decompile_all
 // name: QV4::Heap::Object::setUsedAsProto
 // address: 0x236fc0

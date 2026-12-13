@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：启用 Interface。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::enableInterface
 // address: 0x1b6808

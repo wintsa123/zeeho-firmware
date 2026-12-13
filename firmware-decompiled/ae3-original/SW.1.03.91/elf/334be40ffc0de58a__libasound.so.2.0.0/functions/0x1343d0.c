@@ -1,3 +1,4 @@
+// 功能：将调用转交给 safe_strtol，不传入参数。
 // rea decompile_all
 // name: safe_strtol
 // address: 0x1343d0

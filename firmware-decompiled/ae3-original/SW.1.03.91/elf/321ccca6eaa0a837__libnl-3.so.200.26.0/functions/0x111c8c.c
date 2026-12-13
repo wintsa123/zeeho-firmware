@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、nl_recv 的调用。
 // rea decompile_all
 // name: nl_recvmsgs_report
 // address: 0x111c8c

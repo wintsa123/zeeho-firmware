@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setCursor。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setCursor
 // address: 0x203970

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSInterface_StopService，不传入参数。
 // rea decompile_all
 // name: mDNSInterface_StopService
 // address: 0x1e69f0

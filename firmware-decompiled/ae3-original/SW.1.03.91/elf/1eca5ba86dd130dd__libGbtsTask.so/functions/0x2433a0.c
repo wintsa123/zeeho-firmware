@@ -1,3 +1,4 @@
+// 功能：处理 HidhStatusInd。
 // rea decompile_all
 // name: handleHidhStatusInd
 // address: 0x2433a0

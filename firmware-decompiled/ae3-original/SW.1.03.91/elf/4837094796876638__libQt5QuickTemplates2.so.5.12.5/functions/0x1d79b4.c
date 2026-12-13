@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTumbler 的 currentIndexChanged 信号。
 // rea decompile_all
 // name: QQuickTumbler::currentIndexChanged
 // address: 0x1d79b4

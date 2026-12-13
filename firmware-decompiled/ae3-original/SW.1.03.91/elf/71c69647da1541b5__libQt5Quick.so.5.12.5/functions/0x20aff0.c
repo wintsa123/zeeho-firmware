@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverSinglePointEventUntilAccepted。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverSinglePointEventUntilAccepted
 // address: 0x20aff0

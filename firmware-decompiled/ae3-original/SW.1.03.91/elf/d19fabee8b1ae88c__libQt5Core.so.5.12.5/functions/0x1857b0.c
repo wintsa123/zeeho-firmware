@@ -1,3 +1,4 @@
+// 功能：将调用转交给 organizationName。
 // rea decompile_all
 // name: QCoreApplication::organizationName
 // address: 0x1857b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、clock_gettime 的调用。
 // rea decompile_all
 // name: FUN_001e4df4
 // address: 0x1e4df4

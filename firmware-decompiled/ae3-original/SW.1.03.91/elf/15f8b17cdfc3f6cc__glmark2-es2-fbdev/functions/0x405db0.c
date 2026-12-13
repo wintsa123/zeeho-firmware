@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glDeleteTextures。
 // rea decompile_all
 // name: <EXTERNAL>::glDeleteTextures
 // address: 0x405db0

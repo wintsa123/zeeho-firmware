@@ -1,3 +1,4 @@
+// 功能：删除 var。
 // rea decompile_all
 // name: delete_var
 // address: 0x432230

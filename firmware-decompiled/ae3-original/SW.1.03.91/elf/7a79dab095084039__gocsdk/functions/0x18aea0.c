@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gnu_profile::__get___state、__gnu_profile::__get__S_list_to_slist 的调用。
 // rea decompile_all
 // name: FUN_0018aea0
 // address: 0x18aea0

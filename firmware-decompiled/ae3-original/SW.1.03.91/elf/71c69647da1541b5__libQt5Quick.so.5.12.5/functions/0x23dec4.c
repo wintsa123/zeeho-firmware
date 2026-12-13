@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::toString、QString::mid 的调用。
 // rea decompile_all
 // name: FUN_0023dec4
 // address: 0x23dec4

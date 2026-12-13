@@ -1,3 +1,4 @@
+// 功能：调用 GenerateStringContainer 并返回其结果。
 // rea decompile_all
 // name: GenerateStringContainer
 // address: 0x10daa0

@@ -1,3 +1,4 @@
+// 功能：QQuickMenuPrivate：处理 ItemActiveFocusChanged 事件。
 // rea decompile_all
 // name: QQuickMenuPrivate::onItemActiveFocusChanged
 // address: 0x1ad444

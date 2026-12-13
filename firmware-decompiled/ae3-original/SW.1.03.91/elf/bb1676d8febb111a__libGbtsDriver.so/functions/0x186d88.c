@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、syscall 的调用。
 // rea decompile_all
 // name: patch_bk_open
 // address: 0x186d88

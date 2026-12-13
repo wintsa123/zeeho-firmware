@@ -1,3 +1,4 @@
+// 功能：QQmlImports：添加 LibraryImport。
 // rea decompile_all
 // name: QQmlImports::addLibraryImport
 // address: 0x3077ac

@@ -1,3 +1,4 @@
+// 功能：QQuickImage：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickImage::qt_metacast
 // address: 0x31c6d8

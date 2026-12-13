@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 SlopesFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseSlopesFeedback
 // address: 0x190fb0

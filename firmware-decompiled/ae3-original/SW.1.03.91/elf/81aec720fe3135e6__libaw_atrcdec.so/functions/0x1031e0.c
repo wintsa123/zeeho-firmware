@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCav_freep，不传入参数。
 // rea decompile_all
 // name: AudioATRCav_freep
 // address: 0x1031e0

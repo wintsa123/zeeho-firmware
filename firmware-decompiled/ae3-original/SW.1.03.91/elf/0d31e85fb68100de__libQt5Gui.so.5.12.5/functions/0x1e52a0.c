@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bind。
 // rea decompile_all
 // name: QOpenGLShaderProgram::bind
 // address: 0x1e52a0

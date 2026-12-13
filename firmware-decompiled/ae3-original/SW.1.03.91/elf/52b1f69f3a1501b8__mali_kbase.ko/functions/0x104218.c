@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、get_user_pages_remote 的调用。
 // rea decompile_all
 // name: kbase_jd_user_buf_pin_pages
 // address: 0x104218

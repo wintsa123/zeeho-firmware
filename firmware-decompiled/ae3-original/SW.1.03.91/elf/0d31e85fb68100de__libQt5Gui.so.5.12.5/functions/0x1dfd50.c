@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextState。
 // rea decompile_all
 // name: QShortcutMap::nextState
 // address: 0x1dfd50

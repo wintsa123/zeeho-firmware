@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: tls12_get_psigalgs
 // address: 0x1ec640

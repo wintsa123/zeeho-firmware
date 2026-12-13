@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetUsedInputBuffer 的调用。
 // rea decompile_all
 // name: AlreadyUsedInputBuffer
 // address: 0x1030c4

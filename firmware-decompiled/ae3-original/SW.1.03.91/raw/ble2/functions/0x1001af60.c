@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(DAT_1001af6c + 4) != 0 的值。
 // rea decompile_all
 // name: FUN_1001af60
 // address: 0x1001af60

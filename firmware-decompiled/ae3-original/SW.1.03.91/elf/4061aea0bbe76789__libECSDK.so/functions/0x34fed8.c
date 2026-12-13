@@ -1,3 +1,4 @@
+// 功能：析构 __scoped_lock 对象。
 // rea decompile_all
 // name: __gnu_cxx::__scoped_lock::~__scoped_lock
 // address: 0x34fed8

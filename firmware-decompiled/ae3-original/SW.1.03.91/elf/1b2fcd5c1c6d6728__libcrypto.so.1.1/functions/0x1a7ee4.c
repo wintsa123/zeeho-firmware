@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 BN_nist_mod_192。
 // rea decompile_all
 // name: FUN_001a7ee4
 // address: 0x1a7ee4

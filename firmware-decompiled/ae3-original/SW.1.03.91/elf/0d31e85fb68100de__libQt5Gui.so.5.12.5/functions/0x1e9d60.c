@@ -1,3 +1,4 @@
+// 功能：将调用转交给 platformScreenForWindow。
 // rea decompile_all
 // name: QPlatformScreen::platformScreenForWindow
 // address: 0x1e9d60

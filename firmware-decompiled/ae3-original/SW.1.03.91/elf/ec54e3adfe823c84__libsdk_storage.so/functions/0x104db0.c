@@ -1,3 +1,4 @@
+// 功能：NetlinkEvent：解析 BinaryNetlinkMessage。
 // rea decompile_all
 // name: NetlinkEvent::parseBinaryNetlinkMessage
 // address: 0x104db0

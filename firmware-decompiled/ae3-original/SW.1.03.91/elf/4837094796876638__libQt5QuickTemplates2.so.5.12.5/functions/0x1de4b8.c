@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDrawer 的 edgeChanged 信号。
 // rea decompile_all
 // name: QQuickDrawer::edgeChanged
 // address: 0x1de4b8

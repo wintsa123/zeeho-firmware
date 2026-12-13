@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、ECLoop::startLoop 的调用。
 // rea decompile_all
 // name: CarbitECSDK::ECHandler::start
 // address: 0x3012b0

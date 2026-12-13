@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_SignalCreateGetInfoRsp，不传入参数。
 // rea decompile_all
 // name: SIG_SignalCreateGetInfoRsp
 // address: 0x235fc0

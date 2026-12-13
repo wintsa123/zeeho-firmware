@@ -1,3 +1,4 @@
+// 功能：析构 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::four_g::MaintainInfo>::~CFPromise
 // address: 0x18e0c0

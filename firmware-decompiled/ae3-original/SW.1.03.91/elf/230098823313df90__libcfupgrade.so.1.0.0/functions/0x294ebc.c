@@ -1,3 +1,4 @@
+// 功能：IUpgradeComponent：设置 Observer。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeComponent::setObserver
 // address: 0x294ebc

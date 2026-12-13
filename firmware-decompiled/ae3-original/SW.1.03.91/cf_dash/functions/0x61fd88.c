@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 btphonedata 日志“already refreshing, skip”。
 // rea decompile_all
 // name: FUN_0061fd88
 // address: 0x61fd88

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::ifstream::ifstream、std::ios::good 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::fileExists
 // address: 0x2b2520

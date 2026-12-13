@@ -1,3 +1,4 @@
+// 功能：发出 QQuickActionGroup 的 enabledChanged 信号。
 // rea decompile_all
 // name: QQuickActionGroup::enabledChanged
 // address: 0x18f7f8

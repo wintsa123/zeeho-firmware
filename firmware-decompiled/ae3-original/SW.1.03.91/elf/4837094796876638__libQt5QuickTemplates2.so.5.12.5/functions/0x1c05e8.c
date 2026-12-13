@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：设置 位置。
 // rea decompile_all
 // name: QQuickScrollBar::setPosition
 // address: 0x1c05e8

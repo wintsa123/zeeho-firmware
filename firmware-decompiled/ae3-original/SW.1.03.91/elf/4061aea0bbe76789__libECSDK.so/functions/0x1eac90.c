@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 GearStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendGearStatus
 // address: 0x1eac90

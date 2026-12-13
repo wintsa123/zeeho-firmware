@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0013b090。
 // rea decompile_all
 // name: strtold
 // address: 0x135ff0

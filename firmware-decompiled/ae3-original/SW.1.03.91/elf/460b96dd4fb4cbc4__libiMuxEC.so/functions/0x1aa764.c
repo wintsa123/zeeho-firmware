@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 imux_log 的调用。
 // rea decompile_all
 // name: FUN_001aa764
 // address: 0x1aa764

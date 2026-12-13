@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_dlopen_mode。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_dlopen_mode
 // address: 0x101c40

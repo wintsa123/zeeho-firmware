@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket、syscall 的调用。
 // rea decompile_all
 // name: FUN_0019b110
 // address: 0x19b110

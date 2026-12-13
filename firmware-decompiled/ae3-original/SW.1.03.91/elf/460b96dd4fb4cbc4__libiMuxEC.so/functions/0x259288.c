@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_get_pw_prompt、EVP_read_pw_string_min 的调用。
 // rea decompile_all
 // name: PEM_def_callback
 // address: 0x259288

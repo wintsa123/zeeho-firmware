@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_get。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<0,std::allocator<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>>,true>::_S_get
 // address: 0x190460

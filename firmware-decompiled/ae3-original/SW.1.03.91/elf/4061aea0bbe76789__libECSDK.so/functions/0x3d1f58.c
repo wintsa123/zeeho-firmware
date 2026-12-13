@@ -1,3 +1,4 @@
+// 功能：__cow_string：执行赋值操作。
 // rea decompile_all
 // name: std::__cow_string::operator=
 // address: 0x3d1f58

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 join。
 // rea decompile_all
 // name: QTriangulatingStroker::join
 // address: 0x1ee270

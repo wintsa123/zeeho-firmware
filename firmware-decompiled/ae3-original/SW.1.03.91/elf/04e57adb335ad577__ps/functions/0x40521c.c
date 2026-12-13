@@ -1,3 +1,4 @@
+// 功能：调用 snprintf 向有长度限制的缓冲区写入格式化文本；调用 strlen 计算字符串长度。
 // rea decompile_all
 // name: FUN_0040521c
 // address: 0x40521c

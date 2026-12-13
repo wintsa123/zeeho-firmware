@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbi_log、linux_device_disconnected 的调用。
 // rea decompile_all
 // name: FUN_001116b0
 // address: 0x1116b0

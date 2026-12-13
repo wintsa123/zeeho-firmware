@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __nss_hosts_lookup2、__res_maybe_init 的调用。
 // rea decompile_all
 // name: gethostbyaddr_r
 // address: 0x1d9f08

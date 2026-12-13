@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SbmRequestStream、Vc1ReleaseBitStreamData 的调用。
 // rea decompile_all
 // name: Vc1RequestBitStreamData
 // address: 0x10a124

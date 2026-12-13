@@ -1,3 +1,4 @@
+// 功能：将调用转交给 loopCount。
 // rea decompile_all
 // name: QTimeLine::loopCount
 // address: 0x18e350

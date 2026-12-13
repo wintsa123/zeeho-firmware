@@ -1,3 +1,4 @@
+// 功能：QSettings：设置 SystemIniPath。
 // rea decompile_all
 // name: QSettings::setSystemIniPath
 // address: 0x289844

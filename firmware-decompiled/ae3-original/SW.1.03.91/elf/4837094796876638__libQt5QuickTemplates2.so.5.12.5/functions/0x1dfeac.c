@@ -1,3 +1,4 @@
+// 功能：发出 QQuickOverlayAttached 的 modalChanged 信号。
 // rea decompile_all
 // name: QQuickOverlayAttached::modalChanged
 // address: 0x1dfeac

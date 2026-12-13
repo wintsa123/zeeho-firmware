@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<unsigned_int,mmi::utils::AsioWaitData>::~pair
 // address: 0x1eda40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、RAND_add 的调用。
 // rea decompile_all
 // name: dtls1_connect
 // address: 0x217ed0

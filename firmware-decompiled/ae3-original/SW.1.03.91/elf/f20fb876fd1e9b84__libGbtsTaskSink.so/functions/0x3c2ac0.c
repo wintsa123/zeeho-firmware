@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgConnectionGoIdle、CsrBtHfgMainSendHfgDeactivateCfm 的调用。
 // rea decompile_all
 // name: CsrBtHfgMainIdleDeactivateReqHandler
 // address: 0x3c2ac0

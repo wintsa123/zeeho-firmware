@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 PreferredHighlightBegin。
 // rea decompile_all
 // name: QQuickPathView::setPreferredHighlightBegin
 // address: 0x36ea48

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_tail。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,void(mmi::boot_animation::BootAnimationService::*)(),mmi::boot_animation::BootAnimationService*>::_M_tail
 // address: 0x147ce0

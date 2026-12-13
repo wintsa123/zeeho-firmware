@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_validate_msc_params，不传入参数。
 // rea decompile_all
 // name: rfc_validate_msc_params
 // address: 0x245e50

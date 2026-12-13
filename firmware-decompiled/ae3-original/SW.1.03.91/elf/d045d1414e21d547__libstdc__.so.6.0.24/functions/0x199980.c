@@ -1,3 +1,4 @@
+// 功能：wstring：清除内容。
 // rea decompile_all
 // name: std::__cxx11::wstring::clear
 // address: 0x199980

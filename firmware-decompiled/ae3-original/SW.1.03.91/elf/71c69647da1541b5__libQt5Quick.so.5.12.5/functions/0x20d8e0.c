@@ -1,3 +1,4 @@
+// 功能：QQuickViewPrivate：初始化 Resize。
 // rea decompile_all
 // name: QQuickViewPrivate::initResize
 // address: 0x20d8e0

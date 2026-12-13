@@ -1,3 +1,4 @@
+// 功能：析构 nested_exception 对象。
 // rea decompile_all
 // name: std::nested_exception::~nested_exception
 // address: 0x198ac0

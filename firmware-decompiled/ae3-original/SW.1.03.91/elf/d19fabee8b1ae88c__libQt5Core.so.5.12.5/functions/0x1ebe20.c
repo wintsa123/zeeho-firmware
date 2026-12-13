@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qMallocAligned。
 // rea decompile_all
 // name: QContiguousCacheData::allocateData
 // address: 0x1ebe20

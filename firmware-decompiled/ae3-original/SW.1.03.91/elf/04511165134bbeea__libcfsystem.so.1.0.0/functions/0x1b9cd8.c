@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 InputKeyConfig。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getInputKeyConfig
 // address: 0x1b9cd8

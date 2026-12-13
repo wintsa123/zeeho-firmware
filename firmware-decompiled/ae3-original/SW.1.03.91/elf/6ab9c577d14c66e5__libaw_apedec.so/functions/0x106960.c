@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort、ape_realloc 的调用。
 // rea decompile_all
 // name: FUN_00106960
 // address: 0x106960

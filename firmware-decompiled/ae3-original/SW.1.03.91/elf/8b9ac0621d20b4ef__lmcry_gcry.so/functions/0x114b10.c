@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtpSetpfDoWork，不传入参数。
 // rea decompile_all
 // name: wtpSetpfDoWork
 // address: 0x114b10

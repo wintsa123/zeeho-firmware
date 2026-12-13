@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sha1_append 的调用。
 // rea decompile_all
 // name: sha1_finish
 // address: 0x41f4ac

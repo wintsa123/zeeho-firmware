@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001d8470，不传入参数。
 // rea decompile_all
 // name: std::future_category
 // address: 0x1d8560

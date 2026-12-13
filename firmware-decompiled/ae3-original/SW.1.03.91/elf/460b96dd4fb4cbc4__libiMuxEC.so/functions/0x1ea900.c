@@ -1,3 +1,4 @@
+// 功能：析构 StyledWriter 对象。
 // rea decompile_all
 // name: Json::StyledWriter::~StyledWriter
 // address: 0x1ea900

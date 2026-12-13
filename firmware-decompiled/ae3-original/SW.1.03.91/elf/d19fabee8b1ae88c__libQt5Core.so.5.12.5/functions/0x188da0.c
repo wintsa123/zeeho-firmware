@@ -1,3 +1,4 @@
+// 功能：QRegExp：比较两个值是否相等。
 // rea decompile_all
 // name: QRegExp::operator==
 // address: 0x188da0

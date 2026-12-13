@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new__、QObject::objectName 的调用。
 // rea decompile_all
 // name: QOpenGLShaderProgram::link
 // address: 0x3a4e68

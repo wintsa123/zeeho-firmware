@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、FcPatternPrint 的调用。
 // rea decompile_all
 // name: FcFontSetSort
 // address: 0x119590

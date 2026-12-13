@@ -1,3 +1,4 @@
+// 功能：析构 QFileSelector 对象。
 // rea decompile_all
 // name: QFileSelector::~QFileSelector
 // address: 0x279038

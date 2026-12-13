@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_put_u32、nla_put_flag 的调用。
 // rea decompile_all
 // name: FUN_004af6c0
 // address: 0x4af6c0

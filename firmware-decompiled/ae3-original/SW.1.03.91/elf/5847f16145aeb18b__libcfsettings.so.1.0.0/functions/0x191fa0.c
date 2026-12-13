@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::optional<mmi::mmi_error_t>::operator*
 // address: 0x191fa0

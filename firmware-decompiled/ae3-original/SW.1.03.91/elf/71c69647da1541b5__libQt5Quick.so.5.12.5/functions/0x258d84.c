@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickPathCubic::relativeControl1Y
 // address: 0x258d84

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x10 处的字段。
 // rea decompile_all
 // name: std::_Rb_tree<std::shared_ptr<mmi::cp::ICPPropertyListener>,std::shared_ptr<mmi::cp::ICPPropertyListener>,std::_Identity<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::less<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::allocator<std::shared_ptr<mmi::cp::ICPPropertyListener>>>::_S_left
 // address: 0x220b04

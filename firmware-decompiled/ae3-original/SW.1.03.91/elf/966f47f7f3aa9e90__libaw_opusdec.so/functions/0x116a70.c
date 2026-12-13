@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_decode_native 的调用。
 // rea decompile_all
 // name: opus_decode_float
 // address: 0x116a70

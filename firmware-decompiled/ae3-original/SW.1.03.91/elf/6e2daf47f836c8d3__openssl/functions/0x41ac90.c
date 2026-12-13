@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_die。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_die
 // address: 0x41ac90

@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 signalGasGearPosnUpdated 信号。
 // rea decompile_all
 // name: VehicleControllerData::signalGasGearPosnUpdated
 // address: 0x6c71b8

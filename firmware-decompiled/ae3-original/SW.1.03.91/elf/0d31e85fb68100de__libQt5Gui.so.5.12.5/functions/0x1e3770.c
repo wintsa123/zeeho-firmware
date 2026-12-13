@@ -1,3 +1,4 @@
+// 功能：将调用转交给 documentLayout。
 // rea decompile_all
 // name: QTextDocument::documentLayout
 // address: 0x1e3770

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLFramebufferObjectFormat::setMipmap。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLFramebufferObjectFormat::setMipmap
 // address: 0x2148f0

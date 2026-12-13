@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_new 的调用。
 // rea decompile_all
 // name: OCSP_SIGNATURE_new
 // address: 0x27bda0

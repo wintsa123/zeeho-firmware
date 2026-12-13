@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 Scriptable。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setScriptable
 // address: 0x186560

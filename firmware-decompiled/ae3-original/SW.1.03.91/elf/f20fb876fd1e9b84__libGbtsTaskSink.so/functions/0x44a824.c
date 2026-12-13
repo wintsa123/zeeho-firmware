@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSdcCloseInd 消息。
 // rea decompile_all
 // name: CsrBtCmSdcCloseIndSer
 // address: 0x44a824

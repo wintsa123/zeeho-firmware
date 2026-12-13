@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattWhitelistAddReq 消息。
 // rea decompile_all
 // name: CsrBtGattWhitelistAddReqSer
 // address: 0x467a48

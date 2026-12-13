@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 String。
 // rea decompile_all
 // name: Json::Value::isString
 // address: 0x1e0900

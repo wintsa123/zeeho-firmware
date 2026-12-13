@@ -1,3 +1,4 @@
+// 功能：发送 data_speed。
 // rea decompile_all
 // name: send_data_speed
 // address: 0x365ad0

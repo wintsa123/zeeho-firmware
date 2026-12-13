@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_int_dhx 的调用。
 // rea decompile_all
 // name: i2d_DHxparams
 // address: 0x2b1320

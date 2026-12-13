@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_send_streaming_by_sbc，不传入参数。
 // rea decompile_all
 // name: get_send_streaming_by_sbc
 // address: 0x244660

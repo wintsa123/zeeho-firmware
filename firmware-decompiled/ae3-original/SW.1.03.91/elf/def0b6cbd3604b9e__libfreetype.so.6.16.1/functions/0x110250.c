@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: FT_Set_Debug_Hook
 // address: 0x110250

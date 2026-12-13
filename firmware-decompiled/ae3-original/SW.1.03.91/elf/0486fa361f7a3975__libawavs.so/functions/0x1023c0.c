@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsConfigureDecodePicRegister。
 // rea decompile_all
 // name: AvsConfigureDecodePicRegister
 // address: 0x1023c0

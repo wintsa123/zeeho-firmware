@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_copy_from_public_bd_addr、CH_Connect 的调用。
 // rea decompile_all
 // name: MCB_PingReq
 // address: 0x4db6f0

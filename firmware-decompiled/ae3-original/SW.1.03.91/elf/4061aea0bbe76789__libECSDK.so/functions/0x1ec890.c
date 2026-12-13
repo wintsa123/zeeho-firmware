@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getFtpPort。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getFtpPort
 // address: 0x1ec890

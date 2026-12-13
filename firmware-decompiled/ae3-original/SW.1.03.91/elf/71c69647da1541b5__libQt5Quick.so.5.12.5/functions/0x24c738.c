@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQml_addValueTypeProvider、QQml_setColorProvider 的调用。
 // rea decompile_all
 // name: FUN_0024c738
 // address: 0x24c738

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nrand48_r 的调用。
 // rea decompile_all
 // name: nrand48
 // address: 0x134ac0

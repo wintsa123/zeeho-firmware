@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::invalid_argument::invalid_argument。
 // rea decompile_all
 // name: <EXTERNAL>::std::invalid_argument::invalid_argument
 // address: 0x1efb90

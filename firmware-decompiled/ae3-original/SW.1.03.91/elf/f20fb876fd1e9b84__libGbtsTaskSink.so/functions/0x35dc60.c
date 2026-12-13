@@ -1,3 +1,4 @@
+// 功能：调用 __kfifo_out 并返回其结果。
 // rea decompile_all
 // name: profile_ckfifo_out
 // address: 0x35dc60

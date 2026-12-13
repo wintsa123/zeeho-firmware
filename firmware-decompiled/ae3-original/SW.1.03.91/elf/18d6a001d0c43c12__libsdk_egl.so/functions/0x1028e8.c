@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eglCreateImageKHR、glGetError 的调用。
 // rea decompile_all
 // name: SetupDmafd
 // address: 0x1028e8

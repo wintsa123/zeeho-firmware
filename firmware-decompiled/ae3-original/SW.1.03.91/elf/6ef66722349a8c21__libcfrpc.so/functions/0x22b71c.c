@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 recycling_allocator 的调用。
 // rea decompile_all
 // name: asio::detail::get_recycling_allocator<std::allocator<void>,asio::detail::thread_info_base::executor_function_tag>::get
 // address: 0x22b71c

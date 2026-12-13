@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __wcscoll_l 的调用。
 // rea decompile_all
 // name: std::collate<wchar_t>::_M_compare
 // address: 0x104c1dc

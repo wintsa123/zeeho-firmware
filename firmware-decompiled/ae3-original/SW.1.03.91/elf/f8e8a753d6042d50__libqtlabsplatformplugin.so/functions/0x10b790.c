@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStandardPaths::standardLocations。
 // rea decompile_all
 // name: <EXTERNAL>::QStandardPaths::standardLocations
 // address: 0x10b790

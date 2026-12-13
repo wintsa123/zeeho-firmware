@@ -1,3 +1,4 @@
+// 功能：wstring：预留存储容量。
 // rea decompile_all
 // name: std::wstring::reserve
 // address: 0x1f464c

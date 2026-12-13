@@ -1,3 +1,4 @@
+// 功能：wistringstream：交换对象内容。
 // rea decompile_all
 // name: std::wistringstream::swap
 // address: 0x1d0708

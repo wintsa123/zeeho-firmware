@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _gpgrt_getc_underflow。
 // rea decompile_all
 // name: FUN_00106888
 // address: 0x106888

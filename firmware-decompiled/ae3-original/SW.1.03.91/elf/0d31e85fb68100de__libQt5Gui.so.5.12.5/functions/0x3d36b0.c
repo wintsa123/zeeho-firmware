@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x10 处的函数指针转发调用。
 // rea decompile_all
 // name: QVulkanFunctions::vkGetPhysicalDeviceProperties
 // address: 0x3d36b0

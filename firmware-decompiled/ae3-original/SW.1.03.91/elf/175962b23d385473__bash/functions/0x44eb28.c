@@ -1,3 +1,4 @@
+// 功能：重置 terminating_signals。
 // rea decompile_all
 // name: reset_terminating_signals
 // address: 0x44eb28

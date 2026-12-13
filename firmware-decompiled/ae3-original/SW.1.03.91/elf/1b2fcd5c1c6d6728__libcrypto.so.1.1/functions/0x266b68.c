@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_bin2bn、SRP_get_default_gN 的调用。
 // rea decompile_all
 // name: SRP_create_verifier
 // address: 0x266b68

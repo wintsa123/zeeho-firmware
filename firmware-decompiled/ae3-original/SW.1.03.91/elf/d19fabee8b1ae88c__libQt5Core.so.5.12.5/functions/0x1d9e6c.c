@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isShort、QTimeZone::QTimeZone 的调用。
 // rea decompile_all
 // name: QDateTime::Data::detach
 // address: 0x1d9e6c

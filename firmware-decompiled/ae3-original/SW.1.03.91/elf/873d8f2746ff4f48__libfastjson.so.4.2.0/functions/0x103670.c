@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 fjson_object_dump_buffered。
 // rea decompile_all
 // name: FUN_00103670
 // address: 0x103670

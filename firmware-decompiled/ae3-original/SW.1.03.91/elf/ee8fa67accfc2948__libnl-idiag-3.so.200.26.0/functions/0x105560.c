@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x58 处的字段。
 // rea decompile_all
 // name: idiagnl_req_set_dbs
 // address: 0x105560

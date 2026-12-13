@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newString、QV4::StringOrSymbol::toPropertyKey 的调用。
 // rea decompile_all
 // name: FUN_00231a88
 // address: 0x231a88

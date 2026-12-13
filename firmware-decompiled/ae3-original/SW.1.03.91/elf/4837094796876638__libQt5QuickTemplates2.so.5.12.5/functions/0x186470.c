@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overlayChanged。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::overlayChanged
 // address: 0x186470

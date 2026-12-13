@@ -1,3 +1,4 @@
+// 功能：调用 prctl 并返回其结果。
 // rea decompile_all
 // name: FUN_001ed0f8
 // address: 0x1ed0f8

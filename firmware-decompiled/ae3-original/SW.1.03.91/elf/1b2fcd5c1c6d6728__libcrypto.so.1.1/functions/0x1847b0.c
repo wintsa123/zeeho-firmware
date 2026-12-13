@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_bytes、BIO_printf 的调用。
 // rea decompile_all
 // name: SMIME_write_ASN1
 // address: 0x1847b0

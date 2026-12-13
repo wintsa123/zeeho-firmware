@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB84、NEON_shl 的调用。
 // rea decompile_all
 // name: expm1
 // address: 0x134b78

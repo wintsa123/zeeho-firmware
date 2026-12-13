@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAsync。
 // rea decompile_all
 // name: QQmlInstantiator::isAsync
 // address: 0x1b5ae0

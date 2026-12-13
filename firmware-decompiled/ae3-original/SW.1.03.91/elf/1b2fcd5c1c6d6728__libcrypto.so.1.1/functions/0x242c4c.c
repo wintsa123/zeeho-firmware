@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PKCS12_item_pack_safebag。
 // rea decompile_all
 // name: PKCS12_SAFEBAG_create_cert
 // address: 0x242c4c

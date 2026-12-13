@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newArrayObject、QV4::Value::toInteger 的调用。
 // rea decompile_all
 // name: FUN_0021f480
 // address: 0x21f480

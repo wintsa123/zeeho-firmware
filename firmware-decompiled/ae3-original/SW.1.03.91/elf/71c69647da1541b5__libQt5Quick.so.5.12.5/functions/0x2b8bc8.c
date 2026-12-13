@@ -1,3 +1,4 @@
+// 功能：QQuickKeyNavigationAttached：设置 Backtab。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::setBacktab
 // address: 0x2b8bc8

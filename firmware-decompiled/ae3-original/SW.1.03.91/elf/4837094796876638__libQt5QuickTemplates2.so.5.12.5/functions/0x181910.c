@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 AccessibleProperty。
 // rea decompile_all
 // name: QQuickControl::setAccessibleProperty
 // address: 0x181910

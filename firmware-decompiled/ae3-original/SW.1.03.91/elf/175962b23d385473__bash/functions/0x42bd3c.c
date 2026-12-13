@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dispose_redirects 的调用。
 // rea decompile_all
 // name: dispose_exec_redirects
 // address: 0x42bd3c

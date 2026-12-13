@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modelChanged。
 // rea decompile_all
 // name: QItemSelectionModel::modelChanged
 // address: 0x189b50

@@ -1,3 +1,4 @@
+// 功能：QQuickAnimator：设置 时长。
 // rea decompile_all
 // name: QQuickAnimator::setDuration
 // address: 0x24fdd0

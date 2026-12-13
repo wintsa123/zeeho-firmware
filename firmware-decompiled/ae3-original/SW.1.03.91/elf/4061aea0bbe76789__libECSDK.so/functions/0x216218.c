@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CarTTS。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCarTTS
 // address: 0x216218

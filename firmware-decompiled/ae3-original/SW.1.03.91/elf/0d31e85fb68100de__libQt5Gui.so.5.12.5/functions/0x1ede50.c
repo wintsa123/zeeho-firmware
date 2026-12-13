@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glUniformMatrix3fv。
 // rea decompile_all
 // name: QOpenGLFunctions::glUniformMatrix3fv
 // address: 0x1ede50

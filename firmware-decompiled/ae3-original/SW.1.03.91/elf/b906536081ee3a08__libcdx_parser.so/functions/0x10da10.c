@@ -1,3 +1,4 @@
+// 功能：调用 CdxMovExit 并返回其结果。
 // rea decompile_all
 // name: CdxMovExit
 // address: 0x10da10

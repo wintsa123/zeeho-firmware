@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureActive。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::ensureActive
 // address: 0x1df4e0

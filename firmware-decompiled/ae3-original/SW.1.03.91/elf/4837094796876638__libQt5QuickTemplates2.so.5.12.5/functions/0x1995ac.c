@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickComboBox::count、QQuickComboBox::textAt 的调用。
 // rea decompile_all
 // name: FUN_001995ac
 // address: 0x1995ac

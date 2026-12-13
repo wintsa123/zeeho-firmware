@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmScDmIoCapabilityRequestNegRes、CsrBtScAcceptsPairing 的调用。
 // rea decompile_all
 // name: CsrBtScSmIoCapabilityRequestIndIdleS
 // address: 0x3cc9d4

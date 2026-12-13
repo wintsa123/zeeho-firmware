@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ScreenRefreshRateChange。
 // rea decompile_all
 // name: QWindowSystemInterface::handleScreenRefreshRateChange
 // address: 0x1f7fb4

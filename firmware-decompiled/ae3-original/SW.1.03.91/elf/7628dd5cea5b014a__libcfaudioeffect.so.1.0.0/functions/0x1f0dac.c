@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>,false>::_M_next
 // address: 0x1f0dac

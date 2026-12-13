@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetLocalPathFromProcessMaps、scandir 的调用。
 // rea decompile_all
 // name: AddVDPlugin
 // address: 0x1050c4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 up。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::up
 // address: 0x209310

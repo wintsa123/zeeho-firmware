@@ -1,3 +1,4 @@
+// 功能：将调用转交给 permissions。
 // rea decompile_all
 // name: QFileDevice::permissions
 // address: 0x186420

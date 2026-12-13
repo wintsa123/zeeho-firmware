@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextBlock::isVisible、QTextBlock::layout 的调用。
 // rea decompile_all
 // name: FUN_002b6bdc
 // address: 0x2b6bdc

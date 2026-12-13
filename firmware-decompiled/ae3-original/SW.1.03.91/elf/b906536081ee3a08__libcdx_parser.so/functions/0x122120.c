@@ -1,3 +1,4 @@
+// 功能：处理 ClrForceStop 事件。
 // rea decompile_all
 // name: onClrForceStop
 // address: 0x122120

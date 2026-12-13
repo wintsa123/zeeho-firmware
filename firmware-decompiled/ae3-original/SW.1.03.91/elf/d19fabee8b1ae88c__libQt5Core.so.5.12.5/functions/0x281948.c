@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QProcessEnvironment::toStringList，不传入参数。
 // rea decompile_all
 // name: QProcess::environment
 // address: 0x281948

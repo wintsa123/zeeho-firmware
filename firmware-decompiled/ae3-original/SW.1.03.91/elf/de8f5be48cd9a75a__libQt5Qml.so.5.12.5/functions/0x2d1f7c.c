@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 status 的调用。
 // rea decompile_all
 // name: QQmlIncubator::object
 // address: 0x2d1f7c

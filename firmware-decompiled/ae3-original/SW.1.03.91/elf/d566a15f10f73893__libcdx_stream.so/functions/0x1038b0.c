@@ -1,3 +1,4 @@
+// 功能：调用 ParseCookie 并返回其结果。
 // rea decompile_all
 // name: ParseCookie
 // address: 0x1038b0

@@ -1,3 +1,4 @@
+// 功能：ECSDKOTAManagerImpl：处理 StartOTAUpdate。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManagerImpl::handleStartOTAUpdate
 // address: 0x171e70

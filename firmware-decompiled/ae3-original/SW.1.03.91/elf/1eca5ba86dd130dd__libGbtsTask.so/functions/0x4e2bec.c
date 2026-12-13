@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CAUTO_HandleL2ca 的调用。
 // rea decompile_all
 // name: L2CA_ConnectCfm
 // address: 0x4e2bec

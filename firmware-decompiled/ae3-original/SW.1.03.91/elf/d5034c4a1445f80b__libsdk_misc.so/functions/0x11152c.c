@@ -1,3 +1,4 @@
+// 功能：构造 TextOutput 对象。
 // rea decompile_all
 // name: android::TextOutput::TextOutput
 // address: 0x11152c

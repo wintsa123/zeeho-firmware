@@ -1,3 +1,4 @@
+// 功能：析构 op_queue 对象。
 // rea decompile_all
 // name: asio::detail::op_queue<asio::detail::reactor_op>::~op_queue
 // address: 0x20eec0

@@ -1,3 +1,4 @@
+// 功能：QAbstractEventDispatcher：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QAbstractEventDispatcher::metaObject
 // address: 0x2c6138

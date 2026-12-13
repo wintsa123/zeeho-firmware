@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpsGetNextInd 消息。
 // rea decompile_all
 // name: CsrBtOpsGetNextIndSer
 // address: 0x49bea4

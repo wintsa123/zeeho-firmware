@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 expand_compound_array_assignment、assign_compound_array_list 的调用。
 // rea decompile_all
 // name: assign_array_var_from_string
 // address: 0x453e60

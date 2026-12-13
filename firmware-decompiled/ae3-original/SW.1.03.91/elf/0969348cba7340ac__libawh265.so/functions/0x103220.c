@@ -1,3 +1,4 @@
+// 功能：调用 HevcDecodeNalSei 并返回其结果。
 // rea decompile_all
 // name: HevcDecodeNalSei
 // address: 0x103220

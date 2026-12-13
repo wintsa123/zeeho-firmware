@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_0072e690 是否为空。
 // rea decompile_all
 // name: hci_vendor_response
 // address: 0x50ecc8

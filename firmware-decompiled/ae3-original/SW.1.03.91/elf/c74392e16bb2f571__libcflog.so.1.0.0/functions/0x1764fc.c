@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::string、mmi::log::LogUpload::uploadInThread 的调用。
 // rea decompile_all
 // name: FUN_001764fc
 // address: 0x1764fc

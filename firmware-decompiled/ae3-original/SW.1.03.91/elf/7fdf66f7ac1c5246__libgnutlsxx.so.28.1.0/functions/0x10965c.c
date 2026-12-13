@@ -1,3 +1,4 @@
+// 功能：session：设置 max_handshake_packet_length。
 // rea decompile_all
 // name: gnutls::session::set_max_handshake_packet_length
 // address: 0x10965c

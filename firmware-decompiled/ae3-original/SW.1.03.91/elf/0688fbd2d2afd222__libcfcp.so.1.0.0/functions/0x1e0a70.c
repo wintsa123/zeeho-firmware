@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getFuturePtr，不传入参数。
 // rea decompile_all
 // name: mmi::utils::CFPromise<std::vector<unsigned_char,std::allocator<unsigned_char>>>::getFuturePtr
 // address: 0x1e0a70

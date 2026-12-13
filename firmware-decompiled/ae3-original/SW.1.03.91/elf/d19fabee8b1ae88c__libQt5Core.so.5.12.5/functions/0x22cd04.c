@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：添加 Options。
 // rea decompile_all
 // name: QCommandLineParser::addOptions
 // address: 0x22cd04

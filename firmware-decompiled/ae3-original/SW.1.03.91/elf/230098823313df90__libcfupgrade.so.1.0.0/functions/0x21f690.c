@@ -1,3 +1,4 @@
+// 功能：_Tuple_impl：执行赋值操作。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,std::__future_base::_Result_base::_Deleter>::operator=
 // address: 0x21f690

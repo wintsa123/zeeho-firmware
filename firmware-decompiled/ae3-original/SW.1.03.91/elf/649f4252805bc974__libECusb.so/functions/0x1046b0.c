@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_add_pollfd，不传入参数。
 // rea decompile_all
 // name: usbi_add_pollfd
 // address: 0x1046b0

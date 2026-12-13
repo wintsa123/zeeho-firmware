@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextureFileData::operator=。
 // rea decompile_all
 // name: <EXTERNAL>::QTextureFileData::operator=
 // address: 0x20c030

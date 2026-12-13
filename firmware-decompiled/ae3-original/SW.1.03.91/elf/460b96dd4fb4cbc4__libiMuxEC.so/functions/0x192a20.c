@@ -1,3 +1,4 @@
+// 功能：调用 CONF_parse_list 并返回其结果。
 // rea decompile_all
 // name: CONF_parse_list
 // address: 0x192a20

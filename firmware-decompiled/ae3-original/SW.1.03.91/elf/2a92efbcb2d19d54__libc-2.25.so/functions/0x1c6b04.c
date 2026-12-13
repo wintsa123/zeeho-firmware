@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hsearch_r 的调用。
 // rea decompile_all
 // name: FUN_001c6b04
 // address: 0x1c6b04

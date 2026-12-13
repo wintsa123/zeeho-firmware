@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 CurrentToken。
 // rea decompile_all
 // name: QXmlStreamWriter::writeCurrentToken
 // address: 0x323764

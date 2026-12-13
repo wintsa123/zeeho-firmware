@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qBadAlloc 的调用。
 // rea decompile_all
 // name: QByteArray::fromRawData
 // address: 0x1b00d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 le_search_resault，不传入参数。
 // rea decompile_all
 // name: le_search_resault
 // address: 0x238260

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、EC_POINT_make_affine 的调用。
 // rea decompile_all
 // name: FUN_002a1094
 // address: 0x2a1094

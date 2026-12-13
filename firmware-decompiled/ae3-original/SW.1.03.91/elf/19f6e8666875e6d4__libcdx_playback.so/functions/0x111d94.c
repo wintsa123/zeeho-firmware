@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StreamManagerDestroy、calloc 的调用。
 // rea decompile_all
 // name: SubtitleDecCompSetSubtitleStreamInfo
 // address: 0x111d94

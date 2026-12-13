@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bytesTotal。
 // rea decompile_all
 // name: QStorageInfo::bytesTotal
 // address: 0x18a270

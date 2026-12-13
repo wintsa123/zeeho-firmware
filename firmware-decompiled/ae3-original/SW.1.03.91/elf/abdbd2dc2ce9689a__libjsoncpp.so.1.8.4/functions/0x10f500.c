@@ -1,3 +1,4 @@
+// 功能：StyledWriter：写入 CommentAfterValueOnSameLine。
 // rea decompile_all
 // name: Json::StyledWriter::writeCommentAfterValueOnSameLine
 // address: 0x10f500

@@ -1,3 +1,4 @@
+// 功能：调用 PlayerSetAudioStreamInfo 并返回其结果。
 // rea decompile_all
 // name: PlayerSetAudioStreamInfo
 // address: 0x1079e0

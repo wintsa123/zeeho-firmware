@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OMSRconstruct。
 // rea decompile_all
 // name: <EXTERNAL>::OMSRconstruct
 // address: 0x100b30

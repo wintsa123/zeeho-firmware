@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_get_next_timeout，不传入参数。
 // rea decompile_all
 // name: libusb_get_next_timeout
 // address: 0x103f00

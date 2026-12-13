@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_get_error_ptr、png_set_longjmp_fn 的调用。
 // rea decompile_all
 // name: FUN_001424c4
 // address: 0x1424c4

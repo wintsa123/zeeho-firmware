@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：判断是否为 Editable。
 // rea decompile_all
 // name: QMetaProperty::isEditable
 // address: 0x2d0ddc

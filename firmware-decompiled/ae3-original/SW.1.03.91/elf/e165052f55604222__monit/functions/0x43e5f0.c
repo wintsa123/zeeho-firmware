@@ -1,3 +1,4 @@
+// 功能：检查 ssh。
 // rea decompile_all
 // name: check_ssh
 // address: 0x43e5f0

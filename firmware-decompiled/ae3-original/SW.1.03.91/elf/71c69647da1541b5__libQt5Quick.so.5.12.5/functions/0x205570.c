@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doAction。
 // rea decompile_all
 // name: QQuickAccessibleAttached::doAction
 // address: 0x205570

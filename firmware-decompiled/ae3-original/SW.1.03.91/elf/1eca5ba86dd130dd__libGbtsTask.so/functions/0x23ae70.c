@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghGetReportIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghGetReportIndSend
 // address: 0x23ae70

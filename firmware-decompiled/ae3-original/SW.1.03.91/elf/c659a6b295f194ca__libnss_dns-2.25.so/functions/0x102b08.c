@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nss_dns_gethostbyaddr2_r，不传入参数。
 // rea decompile_all
 // name: _nss_dns_gethostbyaddr_r
 // address: 0x102b08

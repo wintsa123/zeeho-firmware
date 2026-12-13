@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、snd_pcm_hw_refine 的调用。
 // rea decompile_all
 // name: snd_pcm_hw_params_set_export_buffer
 // address: 0x15c764

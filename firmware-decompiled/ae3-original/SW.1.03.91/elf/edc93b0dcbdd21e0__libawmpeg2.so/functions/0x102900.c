@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2HwSearchStartcode 并返回其结果。
 // rea decompile_all
 // name: Mpeg2HwSearchStartcode
 // address: 0x102900

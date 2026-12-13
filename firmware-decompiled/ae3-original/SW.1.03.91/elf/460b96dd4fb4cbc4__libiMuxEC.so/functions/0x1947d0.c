@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_CTX_end。
 // rea decompile_all
 // name: BN_CTX_end
 // address: 0x1947d0

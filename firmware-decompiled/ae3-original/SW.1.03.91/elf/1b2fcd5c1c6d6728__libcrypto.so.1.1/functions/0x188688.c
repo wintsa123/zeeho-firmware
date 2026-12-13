@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BUF_MEM_grow_clean 的调用。
 // rea decompile_all
 // name: FUN_00188688
 // address: 0x188688

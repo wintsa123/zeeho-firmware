@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、builtin_help 的调用。
 // rea decompile_all
 // name: dirs_builtin
 // address: 0x46b0f4

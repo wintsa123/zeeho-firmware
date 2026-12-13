@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 td_ta_tsd_iter。
 // rea decompile_all
 // name: FUN_00104ec0
 // address: 0x104ec0

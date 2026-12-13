@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unordered_map、string 的调用。
 // rea decompile_all
 // name: FUN_0012be6c
 // address: 0x12be6c

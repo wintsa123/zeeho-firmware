@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：初始化 ECSDKParam。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::initECSDKParam
 // address: 0x167350

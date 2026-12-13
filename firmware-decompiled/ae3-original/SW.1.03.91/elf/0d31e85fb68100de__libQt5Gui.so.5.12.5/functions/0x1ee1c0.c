@@ -1,3 +1,4 @@
+// 功能：将调用转交给 quadTo。
 // rea decompile_all
 // name: QPainterPath::quadTo
 // address: 0x1ee1c0

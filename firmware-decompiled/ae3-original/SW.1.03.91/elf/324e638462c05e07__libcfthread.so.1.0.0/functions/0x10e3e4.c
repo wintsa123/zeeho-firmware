@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mmi::utils::CFThreadPool::workerLoop。
 // rea decompile_all
 // name: FUN_0010e3e4
 // address: 0x10e3e4

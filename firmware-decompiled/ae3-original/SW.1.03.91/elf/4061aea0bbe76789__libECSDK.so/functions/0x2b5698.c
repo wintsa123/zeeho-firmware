@@ -1,3 +1,4 @@
+// 功能：读取 memory_info。
 // rea decompile_all
 // name: get_memory_info
 // address: 0x2b5698

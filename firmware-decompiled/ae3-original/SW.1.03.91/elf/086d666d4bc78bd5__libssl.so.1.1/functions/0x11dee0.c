@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_free。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_free
 // address: 0x11dee0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_dup。
 // rea decompile_all
 // name: ESS_ISSUER_SERIAL_dup
 // address: 0x26a998

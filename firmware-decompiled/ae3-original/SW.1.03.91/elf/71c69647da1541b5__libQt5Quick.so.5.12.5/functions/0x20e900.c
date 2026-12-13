@@ -1,3 +1,4 @@
+// 功能：QQuickPathCubic：设置 RelativeControl2Y。
 // rea decompile_all
 // name: QQuickPathCubic::setRelativeControl2Y
 // address: 0x20e900

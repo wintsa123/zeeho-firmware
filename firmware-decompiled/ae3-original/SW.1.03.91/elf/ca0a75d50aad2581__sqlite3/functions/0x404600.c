@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_table_column_metadata。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_table_column_metadata
 // address: 0x404600

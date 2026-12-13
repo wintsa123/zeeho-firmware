@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFontDatabase::pointSizes。
 // rea decompile_all
 // name: FUN_00285ca4
 // address: 0x285ca4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
 // rea decompile_all
 // name: QVector4D::operator.cast.to.QVariant
 // address: 0x399c54

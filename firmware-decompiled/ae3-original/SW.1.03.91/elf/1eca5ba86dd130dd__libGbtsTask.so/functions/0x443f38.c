@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmLeTestEndCfm 消息。
 // rea decompile_all
 // name: CsrBtCmLeTestEndCfmDes
 // address: 0x443f38

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_change_local_name、CsrPmemFree 的调用。
 // rea decompile_all
 // name: CsrBtCmSetLocalNameReqHandler
 // address: 0x3fa894

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_proc_open、_IO_un_link 的调用。
 // rea decompile_all
 // name: FUN_00161904
 // address: 0x161904

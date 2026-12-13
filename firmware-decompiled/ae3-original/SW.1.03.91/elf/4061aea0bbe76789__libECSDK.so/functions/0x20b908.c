@@ -1,3 +1,4 @@
+// 功能：PXC：发送 LightStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendLightStatus
 // address: 0x20b908

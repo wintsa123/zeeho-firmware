@@ -1,3 +1,4 @@
+// 功能：QQuickState：设置 Extends。
 // rea decompile_all
 // name: QQuickState::setExtends
 // address: 0x230784

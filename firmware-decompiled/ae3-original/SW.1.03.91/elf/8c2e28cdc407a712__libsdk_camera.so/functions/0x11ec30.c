@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 munmap。
 // rea decompile_all
 // name: <EXTERNAL>::munmap
 // address: 0x11ec30

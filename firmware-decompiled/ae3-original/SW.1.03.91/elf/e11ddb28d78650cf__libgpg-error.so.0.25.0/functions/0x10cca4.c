@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001086ac。
 // rea decompile_all
 // name: gpgrt_log_get_fd
 // address: 0x10cca4

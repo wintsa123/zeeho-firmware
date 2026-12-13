@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：删除 EndOfWord。
 // rea decompile_all
 // name: QQuickTextInputPrivate::deleteEndOfWord
 // address: 0x3093c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、_gnutls_ucs2_to_utf8 的调用。
 // rea decompile_all
 // name: FUN_0017fed0
 // address: 0x17fed0

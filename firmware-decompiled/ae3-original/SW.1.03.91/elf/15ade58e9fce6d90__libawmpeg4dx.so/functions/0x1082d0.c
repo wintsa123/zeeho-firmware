@@ -1,3 +1,4 @@
+// 功能：构建 table。
 // rea decompile_all
 // name: build_table
 // address: 0x1082d0

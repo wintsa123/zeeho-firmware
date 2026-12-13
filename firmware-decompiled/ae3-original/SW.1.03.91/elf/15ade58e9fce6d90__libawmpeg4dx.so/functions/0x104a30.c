@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dequant_wmv_block。
 // rea decompile_all
 // name: dequant_wmv_block
 // address: 0x104a30

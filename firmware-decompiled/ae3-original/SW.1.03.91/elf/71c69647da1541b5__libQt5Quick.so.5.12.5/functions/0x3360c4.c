@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 checkedChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::checkedChanged
 // address: 0x3360c4

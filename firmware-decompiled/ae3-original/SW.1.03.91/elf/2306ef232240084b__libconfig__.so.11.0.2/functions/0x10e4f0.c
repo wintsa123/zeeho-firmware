@@ -1,3 +1,4 @@
+// 功能：Setting：执行赋值操作。
 // rea decompile_all
 // name: libconfig::Setting::operator=
 // address: 0x10e4f0

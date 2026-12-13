@@ -1,3 +1,4 @@
+// 功能：调用 getenv 并返回其结果。
 // rea decompile_all
 // name: sh_get_env_value
 // address: 0x106624

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCursor::insertBlock。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCursor::insertBlock
 // address: 0x202d80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_new。
 // rea decompile_all
 // name: ESS_CERT_ID_new
 // address: 0x26a9cc

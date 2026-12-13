@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_certificate_free_ca_names。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_certificate_free_ca_names
 // address: 0x1088c0

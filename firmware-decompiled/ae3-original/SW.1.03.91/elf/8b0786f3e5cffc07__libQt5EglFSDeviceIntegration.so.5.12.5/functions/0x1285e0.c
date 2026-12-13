@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glPixelStorei。
 // rea decompile_all
 // name: <EXTERNAL>::glPixelStorei
 // address: 0x1285e0

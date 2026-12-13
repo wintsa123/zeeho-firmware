@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemFree 释放内存。
 // rea decompile_all
 // name: FUN_004dd148
 // address: 0x4dd148

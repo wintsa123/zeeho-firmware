@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtResetPendingMsg、strlen 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtSearchCmdSend
 // address: 0x39d14c

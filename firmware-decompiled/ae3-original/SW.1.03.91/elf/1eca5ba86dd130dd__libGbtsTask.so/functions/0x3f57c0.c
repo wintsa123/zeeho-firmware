@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003f5494。
 // rea decompile_all
 // name: CsrBtCmDmCheckSsrReqHandler
 // address: 0x3f57c0

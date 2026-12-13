@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset 的调用。
 // rea decompile_all
 // name: inet6_opt_append
 // address: 0x1e4498

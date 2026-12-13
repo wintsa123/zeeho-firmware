@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：写入 XmpMetaData。
 // rea decompile_all
 // name: QPdfEnginePrivate::writeXmpMetaData
 // address: 0x1e12a0

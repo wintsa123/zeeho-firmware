@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 accept4。
 // rea decompile_all
 // name: <EXTERNAL>::accept4
 // address: 0x409400

@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：发出 ComponentCompleteSignalForAttachedProperty。
 // rea decompile_all
 // name: QQuickDesignerSupport::emitComponentCompleteSignalForAttachedProperty
 // address: 0x3b335c

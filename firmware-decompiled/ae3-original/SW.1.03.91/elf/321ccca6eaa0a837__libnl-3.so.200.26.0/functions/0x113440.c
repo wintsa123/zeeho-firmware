@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_socket_add_memberships。
 // rea decompile_all
 // name: nl_socket_add_membership
 // address: 0x113440

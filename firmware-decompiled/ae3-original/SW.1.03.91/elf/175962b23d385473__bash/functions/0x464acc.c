@@ -1,3 +1,4 @@
+// 功能：查找 shell_builtin。
 // rea decompile_all
 // name: find_shell_builtin
 // address: 0x464acc

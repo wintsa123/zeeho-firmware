@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_epoll_create，不传入参数。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::do_epoll_create
 // address: 0x1e9490

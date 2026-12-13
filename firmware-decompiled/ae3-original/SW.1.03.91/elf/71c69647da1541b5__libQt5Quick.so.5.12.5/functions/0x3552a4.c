@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 Delegate。
 // rea decompile_all
 // name: QQuickItemView::setDelegate
 // address: 0x3552a4

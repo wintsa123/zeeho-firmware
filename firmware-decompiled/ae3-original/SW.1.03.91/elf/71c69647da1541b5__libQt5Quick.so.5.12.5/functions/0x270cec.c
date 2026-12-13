@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGSimpleTextureNode::setRect。
 // rea decompile_all
 // name: FUN_00270cec
 // address: 0x270cec

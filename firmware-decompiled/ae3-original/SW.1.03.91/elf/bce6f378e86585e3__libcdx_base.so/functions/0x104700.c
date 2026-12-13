@@ -1,3 +1,4 @@
+// 功能：调用 PoolNodeCreate 并返回其结果。
 // rea decompile_all
 // name: PoolNodeCreate
 // address: 0x104700

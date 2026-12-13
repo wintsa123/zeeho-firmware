@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：判断是否为 ReadOnly。
 // rea decompile_all
 // name: QQuickTextEdit::isReadOnly
 // address: 0x313288

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwitchDelegate::buttonChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwitchDelegate::buttonChange
 // address: 0x1304d0

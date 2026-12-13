@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 genl_register_family、nl_cache_mngt_register 的调用。
 // rea decompile_all
 // name: genl_register
 // address: 0x103b68

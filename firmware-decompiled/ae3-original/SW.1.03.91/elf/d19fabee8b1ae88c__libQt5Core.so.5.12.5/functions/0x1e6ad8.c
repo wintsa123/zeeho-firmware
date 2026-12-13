@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e86a8、FUN_001e6948。
 // rea decompile_all
 // name: QLocale::toULongLong
 // address: 0x1e6ad8

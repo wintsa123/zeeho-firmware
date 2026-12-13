@@ -1,3 +1,4 @@
+// 功能：QPaintEngineEx：设置 状态。
 // rea decompile_all
 // name: QPaintEngineEx::setState
 // address: 0x1e1720

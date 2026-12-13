@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wclrtobot。
 // rea decompile_all
 // name: clrtobot
 // address: 0x116dbc

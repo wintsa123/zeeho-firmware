@@ -1,3 +1,4 @@
+// 功能：QQuickSinglePointHandler：处理 PointerEventImpl。
 // rea decompile_all
 // name: QQuickSinglePointHandler::handlePointerEventImpl
 // address: 0x3b0254

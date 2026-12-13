@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OSSL_STORE_SEARCH_get_type、OSSL_STORE_SEARCH_get0_name 的调用。
 // rea decompile_all
 // name: FUN_00268d64
 // address: 0x268d64

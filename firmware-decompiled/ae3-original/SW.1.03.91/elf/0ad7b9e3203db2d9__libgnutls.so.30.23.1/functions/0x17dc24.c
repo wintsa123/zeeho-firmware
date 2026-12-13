@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: gnutls_psk_set_server_credentials_function
 // address: 0x17dc24

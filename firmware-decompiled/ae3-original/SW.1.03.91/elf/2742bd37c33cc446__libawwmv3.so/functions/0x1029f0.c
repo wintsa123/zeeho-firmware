@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1FlushPictures。
 // rea decompile_all
 // name: Vc1FlushPictures
 // address: 0x1029f0

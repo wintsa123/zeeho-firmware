@@ -1,3 +1,4 @@
+// 功能：处理 AvSuspendInd。
 // rea decompile_all
 // name: handleAvSuspendInd
 // address: 0x2455d0

@@ -1,3 +1,4 @@
+// 功能：调用 H264CheckBsDmaBusy 并返回其结果。
 // rea decompile_all
 // name: H264CheckBsDmaBusy
 // address: 0x104200

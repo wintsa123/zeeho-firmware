@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: __cxxabiv1::__function_type_info::__is_function_p
 // address: 0x18ff78

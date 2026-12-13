@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGDistanceFieldGlyphCache::update 的调用。
 // rea decompile_all
 // name: FUN_00286c74
 // address: 0x286c74

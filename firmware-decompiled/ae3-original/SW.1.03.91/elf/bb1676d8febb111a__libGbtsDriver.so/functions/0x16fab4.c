@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、config_key_write 的调用。
 // rea decompile_all
 // name: config_key_write_int
 // address: 0x16fab4

@@ -1,3 +1,4 @@
+// 功能：QSGVertexColorMaterial：创建 Shader。
 // rea decompile_all
 // name: QSGVertexColorMaterial::createShader
 // address: 0x2727e4

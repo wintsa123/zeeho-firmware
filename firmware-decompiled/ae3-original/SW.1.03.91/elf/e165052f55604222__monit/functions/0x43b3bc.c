@@ -1,3 +1,4 @@
+// 功能：检查 http。
 // rea decompile_all
 // name: check_http
 // address: 0x43b3bc

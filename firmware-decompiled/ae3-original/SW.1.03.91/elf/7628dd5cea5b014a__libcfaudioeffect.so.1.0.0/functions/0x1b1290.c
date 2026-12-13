@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupAlsa。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::cleanupAlsa
 // address: 0x1b1290

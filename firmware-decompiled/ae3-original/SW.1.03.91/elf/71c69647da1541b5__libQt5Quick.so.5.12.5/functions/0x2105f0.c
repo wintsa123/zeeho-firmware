@@ -1,3 +1,4 @@
+// 功能：将调用转交给 radiusYChanged。
 // rea decompile_all
 // name: QQuickPathArc::radiusYChanged
 // address: 0x2105f0

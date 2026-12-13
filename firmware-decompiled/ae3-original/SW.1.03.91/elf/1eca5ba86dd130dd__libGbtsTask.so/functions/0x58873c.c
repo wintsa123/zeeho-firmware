@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrBtGattRegisterCfmSend
 // address: 0x58873c

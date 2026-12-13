@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 BoundsMovement。
 // rea decompile_all
 // name: QQuickFlickable::setBoundsMovement
 // address: 0x32786c

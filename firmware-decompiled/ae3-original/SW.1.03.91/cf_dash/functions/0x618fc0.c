@@ -1,3 +1,4 @@
+// 功能：调用 BtPhoneData::contactNameChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00618fc0
 // address: 0x618fc0

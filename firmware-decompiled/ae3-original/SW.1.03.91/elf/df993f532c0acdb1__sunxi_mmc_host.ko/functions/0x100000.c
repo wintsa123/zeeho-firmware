@@ -1,3 +1,4 @@
+// 功能：调用 DataSynchronizationBarrier 执行数据同步屏障。
 // rea decompile_all
 // name: sunxi_mmc_set_a12a
 // address: 0x100000

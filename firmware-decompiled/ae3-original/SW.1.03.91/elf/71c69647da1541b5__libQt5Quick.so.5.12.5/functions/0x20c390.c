@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseGrabberItem。
 // rea decompile_all
 // name: QQuickWindow::mouseGrabberItem
 // address: 0x20c390

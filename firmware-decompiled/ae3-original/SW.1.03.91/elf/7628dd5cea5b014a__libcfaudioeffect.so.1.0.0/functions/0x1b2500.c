@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<mmi::audio::OperateID_const,std::function<std::shared_ptr<mmi::audio::EffectStrategy>()>>::pair<mmi::audio::OperateID_const&,0ul>
 // address: 0x1b2500

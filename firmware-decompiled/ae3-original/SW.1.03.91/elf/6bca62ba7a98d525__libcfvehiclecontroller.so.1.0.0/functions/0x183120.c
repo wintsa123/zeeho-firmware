@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 ObjInfoNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleObjInfoNotification
 // address: 0x183120

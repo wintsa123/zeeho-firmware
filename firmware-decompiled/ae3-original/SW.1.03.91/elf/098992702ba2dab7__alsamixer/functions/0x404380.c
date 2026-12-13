@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 field_opts_off。
 // rea decompile_all
 // name: <EXTERNAL>::field_opts_off
 // address: 0x404380

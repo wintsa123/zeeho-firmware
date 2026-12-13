@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、at 的调用。
 // rea decompile_all
 // name: QJsonArray::contains
 // address: 0x315384

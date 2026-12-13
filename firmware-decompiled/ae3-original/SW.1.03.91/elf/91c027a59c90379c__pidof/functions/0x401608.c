@@ -1,3 +1,4 @@
+// 功能：调用 __libc_start_main 启动 C 运行时并传入主函数入口。
 // rea decompile_all
 // name: entry
 // address: 0x401608

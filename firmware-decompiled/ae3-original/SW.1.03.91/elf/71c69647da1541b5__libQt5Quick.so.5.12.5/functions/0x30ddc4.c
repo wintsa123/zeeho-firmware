@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCursor::selectionStart、QTextCursor::selectionEnd 的调用。
 // rea decompile_all
 // name: FUN_0030ddc4
 // address: 0x30ddc4

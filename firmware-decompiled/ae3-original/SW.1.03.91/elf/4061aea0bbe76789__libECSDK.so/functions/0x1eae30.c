@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformMemSame，不传入参数。
 // rea decompile_all
 // name: mDNSPlatformMemSame
 // address: 0x1eae30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTaskQueueGet 的调用。
 // rea decompile_all
 // name: CsrBtGapInit
 // address: 0x332b98

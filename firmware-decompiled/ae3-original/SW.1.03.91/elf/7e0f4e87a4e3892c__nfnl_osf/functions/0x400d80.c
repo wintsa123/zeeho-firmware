@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nfnl_addattr_l。
 // rea decompile_all
 // name: <EXTERNAL>::nfnl_addattr_l
 // address: 0x400d80

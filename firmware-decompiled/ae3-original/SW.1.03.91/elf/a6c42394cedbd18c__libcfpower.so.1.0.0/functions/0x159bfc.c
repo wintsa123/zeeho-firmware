@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::power::vehicle_power_state_t>::getFuturePtr
 // address: 0x159bfc

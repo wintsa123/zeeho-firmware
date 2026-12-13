@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_check_private_key。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_check_private_key
 // address: 0x109cb0

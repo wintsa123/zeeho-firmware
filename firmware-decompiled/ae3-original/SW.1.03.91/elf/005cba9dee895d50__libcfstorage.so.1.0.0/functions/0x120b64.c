@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lt 的调用。
 // rea decompile_all
 // name: __gnu_cxx::char_traits<char>::compare
 // address: 0x120b64

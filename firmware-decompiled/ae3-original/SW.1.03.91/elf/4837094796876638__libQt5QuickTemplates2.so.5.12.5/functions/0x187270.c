@@ -1,3 +1,4 @@
+// 功能：将调用转交给 behindItem。
 // rea decompile_all
 // name: QQuickSwipe::behindItem
 // address: 0x187270

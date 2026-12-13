@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fflush、readline 的调用。
 // rea decompile_all
 // name: FUN_0041a080
 // address: 0x41a080

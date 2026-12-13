@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJSValue、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QJSValue::callWithInstance
 // address: 0x2144d8

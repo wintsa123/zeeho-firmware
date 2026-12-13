@@ -1,3 +1,4 @@
+// 功能：检查是否具有 connected_by_addr。
 // rea decompile_all
 // name: has_connected_by_addr
 // address: 0x258c20

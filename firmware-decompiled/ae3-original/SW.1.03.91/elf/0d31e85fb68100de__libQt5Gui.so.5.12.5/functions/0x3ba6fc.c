@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：创建 TextureView。
 // rea decompile_all
 // name: QOpenGLTexture::createTextureView
 // address: 0x3ba6fc

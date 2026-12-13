@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertMember，不传入参数。
 // rea decompile_all
 // name: QV4::Object::insertMember
 // address: 0x1b2990

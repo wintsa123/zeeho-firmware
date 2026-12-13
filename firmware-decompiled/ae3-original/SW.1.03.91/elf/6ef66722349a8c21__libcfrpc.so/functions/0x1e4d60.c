@@ -1,3 +1,4 @@
+// 功能：AsioRpcServer：处理 RemoveClient。
 // rea decompile_all
 // name: mmi::utils::AsioRpcServer::handleRemoveClient
 // address: 0x1e4d60

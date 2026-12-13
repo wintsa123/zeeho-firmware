@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_get_dn3、gnutls_strerror 的调用。
 // rea decompile_all
 // name: FUN_00194060
 // address: 0x194060

@@ -1,3 +1,4 @@
+// 功能：处理 A2dpDiscoverInd。
 // rea decompile_all
 // name: handleA2dpDiscoverInd
 // address: 0x246af0

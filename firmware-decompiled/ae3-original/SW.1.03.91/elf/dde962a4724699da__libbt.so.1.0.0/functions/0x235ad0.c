@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::FutureHolder,std::allocator<mmi::utils::FutureHolder>>
 // address: 0x235ad0

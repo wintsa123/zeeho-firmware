@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: extglob_pattern_p
 // address: 0x479338

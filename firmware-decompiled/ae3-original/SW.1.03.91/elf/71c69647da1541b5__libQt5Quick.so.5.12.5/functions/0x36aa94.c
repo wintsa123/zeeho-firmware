@@ -1,3 +1,4 @@
+// 功能：读取 QQuickPathView 的当前索引。
 // rea decompile_all
 // name: QQuickPathView::currentIndex
 // address: 0x36aa94

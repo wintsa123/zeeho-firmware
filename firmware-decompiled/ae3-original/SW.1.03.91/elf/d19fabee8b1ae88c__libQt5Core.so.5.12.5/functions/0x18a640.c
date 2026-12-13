@@ -1,3 +1,4 @@
+// 功能：将调用转交给 intersects。
 // rea decompile_all
 // name: QItemSelectionRange::intersects
 // address: 0x18a640

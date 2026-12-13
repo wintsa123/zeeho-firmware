@@ -1,3 +1,4 @@
+// 功能：OTAManager：创建 BinResults。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::createBinResults
 // address: 0x1ed0d0

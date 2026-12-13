@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rdbuf。
 // rea decompile_all
 // name: std::ios::rdbuf
 // address: 0x198eb0

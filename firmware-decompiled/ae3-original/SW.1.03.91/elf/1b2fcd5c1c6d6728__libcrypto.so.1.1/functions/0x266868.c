@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_dup、RAND_priv_bytes 的调用。
 // rea decompile_all
 // name: SRP_VBASE_get1_by_user
 // address: 0x266868

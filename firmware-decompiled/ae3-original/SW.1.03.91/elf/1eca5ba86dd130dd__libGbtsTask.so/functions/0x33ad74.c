@@ -1,3 +1,4 @@
+// 功能：处理 GapLeSecurityInd。
 // rea decompile_all
 // name: handleGapLeSecurityInd
 // address: 0x33ad74

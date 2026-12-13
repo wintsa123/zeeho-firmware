@@ -1,3 +1,4 @@
+// 功能：QQuickImageBase：设置 AutoTransform。
 // rea decompile_all
 // name: QQuickImageBase::setAutoTransform
 // address: 0x31a10c

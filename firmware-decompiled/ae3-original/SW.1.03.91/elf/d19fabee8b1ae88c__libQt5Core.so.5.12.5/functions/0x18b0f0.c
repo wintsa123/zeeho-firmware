@@ -1,3 +1,4 @@
+// 功能：将调用转交给 previousNode。
 // rea decompile_all
 // name: QHashData::previousNode
 // address: 0x18b0f0

@@ -1,3 +1,4 @@
+// 功能：QQuickPaletteProvider：读取 MetaObjectForMetaType。
 // rea decompile_all
 // name: QQuickPaletteProvider::getMetaObjectForMetaType
 // address: 0x1b5ca0

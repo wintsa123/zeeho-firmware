@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_ccm_encrypt_message。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_ccm_encrypt_message
 // address: 0x12eac0

@@ -1,3 +1,4 @@
+// 功能：读取 name_by_addr。
 // rea decompile_all
 // name: read_name_by_addr
 // address: 0x253e7c

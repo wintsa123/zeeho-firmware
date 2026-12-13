@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RSA_size、DH_size 的调用。
 // rea decompile_all
 // name: ssl_set_cert_masks
 // address: 0x1f6188

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ftell。
 // rea decompile_all
 // name: FUN_001f8440
 // address: 0x1f8440

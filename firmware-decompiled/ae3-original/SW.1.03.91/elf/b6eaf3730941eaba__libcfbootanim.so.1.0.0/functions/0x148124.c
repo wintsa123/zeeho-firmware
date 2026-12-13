@@ -1,3 +1,4 @@
+// 功能：调用 pthread_cond_timedwait 并返回其结果。
 // rea decompile_all
 // name: FUN_00148124
 // address: 0x148124

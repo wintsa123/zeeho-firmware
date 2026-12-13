@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWheelEvent::QWheelEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QWheelEvent::QWheelEvent
 // address: 0x20b390

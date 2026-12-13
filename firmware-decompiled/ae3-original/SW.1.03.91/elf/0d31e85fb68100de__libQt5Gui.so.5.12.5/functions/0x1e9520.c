@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::fromRawData。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::fromRawData
 // address: 0x1e9520

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mergeBlockFormat。
 // rea decompile_all
 // name: QTextCursor::mergeBlockFormat
 // address: 0x1e3ce0

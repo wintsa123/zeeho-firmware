@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 putchar、xtables_print_val_mask 的调用。
 // rea decompile_all
 // name: FUN_00100d8c
 // address: 0x100d8c

@@ -1,3 +1,4 @@
+// 功能：QTextEngine：绘制 Decorations。
 // rea decompile_all
 // name: QTextEngine::drawDecorations
 // address: 0x1e26c0

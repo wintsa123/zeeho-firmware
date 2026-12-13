@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtPacSetFolderCfm 消息。
 // rea decompile_all
 // name: CsrBtPacSetFolderCfmSer
 // address: 0x4a2878

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mp4_trigger 的调用。
 // rea decompile_all
 // name: Mp4Divx311SetVbvInfo
 // address: 0x1135c4

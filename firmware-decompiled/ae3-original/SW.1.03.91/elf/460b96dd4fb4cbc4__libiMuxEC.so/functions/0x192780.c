@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_set_type_str 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_set_type_str
 // address: 0x192780

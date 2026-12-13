@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、BIO_s_file 的调用。
 // rea decompile_all
 // name: FUN_0023973c
 // address: 0x23973c

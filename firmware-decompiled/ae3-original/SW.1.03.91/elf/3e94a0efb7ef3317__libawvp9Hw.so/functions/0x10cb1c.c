@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9FreeRefFrm、Vp9BufferQueueRelease 的调用。
 // rea decompile_all
 // name: Vp9AsicReleasePictures
 // address: 0x10cb1c

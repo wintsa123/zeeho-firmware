@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hidd_register_status_callback。
 // rea decompile_all
 // name: <EXTERNAL>::hidd_register_status_callback
 // address: 0x119480

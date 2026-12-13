@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write、ps_pdread 的调用。
 // rea decompile_all
 // name: td_thr_event_getmsg
 // address: 0x103bd0

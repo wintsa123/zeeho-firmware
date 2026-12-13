@@ -1,3 +1,4 @@
+// 功能：读取 QQuickRangeSliderNode 的位置。
 // rea decompile_all
 // name: QQuickRangeSliderNode::position
 // address: 0x1bdd48

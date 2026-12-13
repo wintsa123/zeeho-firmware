@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_mixer_get_hctl。
 // rea decompile_all
 // name: <EXTERNAL>::snd_mixer_get_hctl
 // address: 0x404240

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 NextPictureInfo。
 // rea decompile_all
 // name: <EXTERNAL>::NextPictureInfo
 // address: 0x107680

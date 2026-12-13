@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sk_new。
 // rea decompile_all
 // name: policy_node_cmp_new
 // address: 0x2c99f0

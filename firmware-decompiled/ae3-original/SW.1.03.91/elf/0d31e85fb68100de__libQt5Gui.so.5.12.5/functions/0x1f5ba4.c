@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f59e8。
 // rea decompile_all
 // name: QPlatformAccessibility::cleanup
 // address: 0x1f5ba4

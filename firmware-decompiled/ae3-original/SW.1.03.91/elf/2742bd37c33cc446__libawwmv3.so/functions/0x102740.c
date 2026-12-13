@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1ResetDecodeParams。
 // rea decompile_all
 // name: Vc1ResetDecodeParams
 // address: 0x102740

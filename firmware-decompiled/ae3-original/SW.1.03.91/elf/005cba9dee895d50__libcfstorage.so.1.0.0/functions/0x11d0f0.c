@@ -1,3 +1,4 @@
+// 功能：释放对象存储空间。
 // rea decompile_all
 // name: operator.delete
 // address: 0x11d0f0

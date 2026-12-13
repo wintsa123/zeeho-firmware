@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtObexGetNameOffset，不传入参数。
 // rea decompile_all
 // name: CsrBtObexGetNameOffset
 // address: 0x245ec0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00268f4c、FUN_0026a290。
 // rea decompile_all
 // name: OSSL_STORE_unregister_loader
 // address: 0x26a364

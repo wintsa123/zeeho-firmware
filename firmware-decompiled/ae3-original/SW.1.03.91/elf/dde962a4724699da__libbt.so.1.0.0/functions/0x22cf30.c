@@ -1,3 +1,4 @@
+// 功能：构造 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFSharedState<std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>>>::new_allocator
 // address: 0x22cf30

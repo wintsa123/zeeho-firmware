@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EVP_PKEY_meth_get_sign
 // address: 0x227e6c

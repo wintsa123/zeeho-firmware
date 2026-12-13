@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlMetaObject::methodReturnType、QV4::ExecutionEngine::throwError 的调用。
 // rea decompile_all
 // name: FUN_00258038
 // address: 0x258038

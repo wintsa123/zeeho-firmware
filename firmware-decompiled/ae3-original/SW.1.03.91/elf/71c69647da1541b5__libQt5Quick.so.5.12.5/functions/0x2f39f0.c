@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPaintedItem 的 contentsScaleChanged 信号。
 // rea decompile_all
 // name: QQuickPaintedItem::contentsScaleChanged
 // address: 0x2f39f0

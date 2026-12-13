@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::upgrade::IUpgradeComponent*,std::default_delete<mmi::upgrade::IUpgradeComponent>>::tuple<mmi::upgrade::IUpgradeComponent*&,std::default_delete<mmi::upgrade::UDSDeviceCanUpgrade>,true>
 // address: 0x25abd8

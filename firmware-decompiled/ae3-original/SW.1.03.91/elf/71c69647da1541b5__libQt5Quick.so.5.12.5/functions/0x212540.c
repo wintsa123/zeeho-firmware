@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QContinuingAnimationGroupJob::QContinuingAnimationGroupJob。
 // rea decompile_all
 // name: <EXTERNAL>::QContinuingAnimationGroupJob::QContinuingAnimationGroupJob
 // address: 0x212540

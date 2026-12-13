@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 freelocale。
 // rea decompile_all
 // name: <EXTERNAL>::freelocale
 // address: 0x108410

@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 Drop。
 // rea decompile_all
 // name: QWindowSystemInterface::handleDrop
 // address: 0x1ed280

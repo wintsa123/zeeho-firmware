@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompPause 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompPause
 // address: 0x106fe0

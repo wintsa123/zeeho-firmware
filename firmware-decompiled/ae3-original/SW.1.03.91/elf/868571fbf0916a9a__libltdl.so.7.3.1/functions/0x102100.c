@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt__get_last_error，不传入参数。
 // rea decompile_all
 // name: lt__get_last_error
 // address: 0x102100

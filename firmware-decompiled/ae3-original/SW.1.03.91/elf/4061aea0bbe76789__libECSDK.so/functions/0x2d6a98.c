@@ -1,3 +1,4 @@
+// 功能：构造 json_value 对象。
 // rea decompile_all
 // name: nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>::json_value::json_value
 // address: 0x2d6a98

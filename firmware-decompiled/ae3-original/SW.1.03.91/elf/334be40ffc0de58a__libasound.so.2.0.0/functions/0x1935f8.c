@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_slave_conf、snd1_pcm_open_named_slave 的调用。
 // rea decompile_all
 // name: snd_pcm_extplug_create
 // address: 0x1935f8

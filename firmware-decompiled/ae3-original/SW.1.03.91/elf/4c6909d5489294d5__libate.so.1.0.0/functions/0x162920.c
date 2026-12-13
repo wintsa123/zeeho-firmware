@@ -1,3 +1,4 @@
+// 功能：构造 IAteManager 对象。
 // rea decompile_all
 // name: mmi::ate::IAteManager::IAteManager
 // address: 0x162920

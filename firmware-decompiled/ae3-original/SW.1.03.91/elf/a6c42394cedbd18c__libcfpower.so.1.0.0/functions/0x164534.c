@@ -1,3 +1,4 @@
+// 功能：vector：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::vector<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>,std::allocator<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>>>::max_size
 // address: 0x164534

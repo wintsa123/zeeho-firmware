@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBslSendSdsRegisterReq 的调用。
 // rea decompile_all
 // name: SdsRoleRegister
 // address: 0x40f160

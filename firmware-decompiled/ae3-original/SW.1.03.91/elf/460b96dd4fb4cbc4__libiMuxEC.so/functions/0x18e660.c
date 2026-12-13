@@ -1,3 +1,4 @@
+// 功能：调用 i2a_ASN1_STRING 并返回其结果。
 // rea decompile_all
 // name: i2a_ASN1_STRING
 // address: 0x18e660

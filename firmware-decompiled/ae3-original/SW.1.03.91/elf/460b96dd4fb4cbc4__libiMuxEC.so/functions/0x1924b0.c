@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_ias_cert_cmp，不传入参数。
 // rea decompile_all
 // name: cms_ias_cert_cmp
 // address: 0x1924b0

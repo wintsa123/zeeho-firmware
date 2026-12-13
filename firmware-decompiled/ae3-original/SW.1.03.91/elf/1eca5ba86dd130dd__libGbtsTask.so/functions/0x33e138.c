@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 char_for_nibble 的调用。
 // rea decompile_all
 // name: bd_addr_to_str
 // address: 0x33e138

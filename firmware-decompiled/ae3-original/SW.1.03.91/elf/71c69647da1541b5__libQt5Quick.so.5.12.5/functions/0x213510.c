@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stateGroup。
 // rea decompile_all
 // name: QQuickState::stateGroup
 // address: 0x213510

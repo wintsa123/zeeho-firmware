@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、dm_sm_hci_remote_host_supported_features 的调用。
 // rea decompile_all
 // name: FUN_004bf6b0
 // address: 0x4bf6b0

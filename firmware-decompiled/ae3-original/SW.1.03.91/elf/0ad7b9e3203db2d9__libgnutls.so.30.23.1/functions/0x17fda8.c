@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、gnutls_hex_encode 的调用。
 // rea decompile_all
 // name: FUN_0017fda8
 // address: 0x17fda8

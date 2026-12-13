@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mbrlen、strncmp 的调用。
 // rea decompile_all
 // name: FUN_004554a8
 // address: 0x4554a8

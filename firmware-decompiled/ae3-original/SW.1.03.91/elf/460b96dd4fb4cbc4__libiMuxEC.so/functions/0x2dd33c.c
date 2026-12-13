@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: FUN_002dd33c
 // address: 0x2dd33c

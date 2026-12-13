@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::weather::WeatherInfo_const&)>,std::allocator<std::function<void(mmi::weather::WeatherInfo_const&)>>>::_M_realloc_insert<std::function<void(mmi::weather::WeatherInfo_const&)>>
 // address: 0x17c250

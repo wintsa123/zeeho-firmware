@@ -1,3 +1,4 @@
+// 功能：_Vector_base：取得元素分配器。
 // rea decompile_all
 // name: std::_Vector_base<std::pair<std::__cxx11::string,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string,std::__cxx11::string>>>::_M_get_Tp_allocator
 // address: 0x109dd0

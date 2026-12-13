@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0019d3d8、FUN_00272cc4。
 // rea decompile_all
 // name: QUrl::fromAce
 // address: 0x26bfc8

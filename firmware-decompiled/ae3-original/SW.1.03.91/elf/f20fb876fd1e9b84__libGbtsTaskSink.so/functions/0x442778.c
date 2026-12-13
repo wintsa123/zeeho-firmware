@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmL2caDataRes 消息。
 // rea decompile_all
 // name: CsrBtCmL2caDataResSer
 // address: 0x442778

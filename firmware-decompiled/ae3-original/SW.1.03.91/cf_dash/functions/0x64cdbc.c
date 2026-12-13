@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BackdDoorPage 日志“setTimeAPP”。
 // rea decompile_all
 // name: FUN_0064cdbc
 // address: 0x64cdbc

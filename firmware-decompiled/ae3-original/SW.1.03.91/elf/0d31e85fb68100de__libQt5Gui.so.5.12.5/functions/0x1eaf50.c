@@ -1,3 +1,4 @@
+// 功能：QWindowPrivate：更新 Visibility。
 // rea decompile_all
 // name: QWindowPrivate::updateVisibility
 // address: 0x1eaf50

@@ -1,3 +1,4 @@
+// 功能：设置 return_trap。
 // rea decompile_all
 // name: set_return_trap
 // address: 0x44c2dc

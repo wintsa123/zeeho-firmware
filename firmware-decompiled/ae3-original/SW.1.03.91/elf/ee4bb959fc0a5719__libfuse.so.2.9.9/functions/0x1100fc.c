@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_cancel、pthread_join 的调用。
 // rea decompile_all
 // name: fuse_stop_cleanup_thread
 // address: 0x1100fc

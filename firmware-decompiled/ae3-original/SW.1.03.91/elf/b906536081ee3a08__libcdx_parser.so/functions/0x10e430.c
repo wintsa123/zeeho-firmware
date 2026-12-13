@@ -1,3 +1,4 @@
+// 功能：调用 matroska_aac_profile 并返回其结果。
 // rea decompile_all
 // name: matroska_aac_profile
 // address: 0x10e430

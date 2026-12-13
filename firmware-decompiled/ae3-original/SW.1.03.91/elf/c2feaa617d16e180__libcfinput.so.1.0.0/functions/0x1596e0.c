@@ -1,3 +1,4 @@
+// 功能：构造 InputRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::input::InputRpcClientListener::InputRpcClientListener
 // address: 0x1596e0

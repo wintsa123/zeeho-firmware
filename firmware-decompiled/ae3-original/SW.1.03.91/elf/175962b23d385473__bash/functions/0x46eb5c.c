@@ -1,3 +1,4 @@
+// 功能：将调用转交给 set_or_show_attributes。
 // rea decompile_all
 // name: readonly_builtin
 // address: 0x46eb5c

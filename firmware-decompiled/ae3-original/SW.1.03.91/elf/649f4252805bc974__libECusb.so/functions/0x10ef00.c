@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 libusb_claim_interface。
 // rea decompile_all
 // name: FUN_0010ef00
 // address: 0x10ef00

@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: asio::execution::detail::outstanding_work::untracked_t<0>::untracked_t
 // address: 0x205b70

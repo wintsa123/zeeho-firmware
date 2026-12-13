@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 debug_info_real、mutex_lock 的调用。
 // rea decompile_all
 // name: FUN_001cf908
 // address: 0x1cf908

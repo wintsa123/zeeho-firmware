@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_warning。
 // rea decompile_all
 // name: png_set_eXIf
 // address: 0x118eb4

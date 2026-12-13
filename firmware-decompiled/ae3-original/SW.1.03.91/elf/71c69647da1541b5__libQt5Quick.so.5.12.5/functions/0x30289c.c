@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 canRedoChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::canRedoChanged
 // address: 0x30289c

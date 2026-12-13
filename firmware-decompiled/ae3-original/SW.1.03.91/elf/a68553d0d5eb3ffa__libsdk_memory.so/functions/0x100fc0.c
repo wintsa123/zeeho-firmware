@@ -1,3 +1,4 @@
+// 功能：调用 IonVir2fd 并返回其结果。
 // rea decompile_all
 // name: IonVir2fd
 // address: 0x100fc0

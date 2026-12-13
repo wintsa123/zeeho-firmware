@@ -1,3 +1,4 @@
+// 功能：wstring：比较两个值并返回比较结果。
 // rea decompile_all
 // name: std::__cxx11::wstring::_S_compare
 // address: 0x25402c

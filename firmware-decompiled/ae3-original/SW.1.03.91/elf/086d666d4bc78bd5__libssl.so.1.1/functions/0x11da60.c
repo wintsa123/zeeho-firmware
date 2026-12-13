@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_rc4。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_rc4
 // address: 0x11da60

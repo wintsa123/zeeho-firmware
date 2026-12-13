@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattWriteReqPrimFree，不传入参数。
 // rea decompile_all
 // name: CsrBtGattWriteReqPrimFree
 // address: 0x240af0

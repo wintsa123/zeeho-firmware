@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“connectDevice”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::connectDevice
 // address: 0x277a60

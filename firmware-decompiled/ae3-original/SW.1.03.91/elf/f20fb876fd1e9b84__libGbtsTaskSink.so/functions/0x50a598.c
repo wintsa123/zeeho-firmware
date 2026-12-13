@@ -1,3 +1,4 @@
+// 功能：判断是否为 base64。
 // rea decompile_all
 // name: is_base64
 // address: 0x50a598

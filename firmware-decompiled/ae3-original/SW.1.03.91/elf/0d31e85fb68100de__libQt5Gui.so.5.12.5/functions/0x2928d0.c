@@ -1,3 +1,4 @@
+// 功能：读取 QTextLayout 的位置。
 // rea decompile_all
 // name: QTextLayout::position
 // address: 0x2928d0

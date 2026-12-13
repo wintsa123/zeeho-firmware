@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、EVP_PBE_find 的调用。
 // rea decompile_all
 // name: FUN_00247e5c
 // address: 0x247e5c

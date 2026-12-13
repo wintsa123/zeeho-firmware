@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qgetenv、QByteArray::isNull 的调用。
 // rea decompile_all
 // name: FUN_0019b70c
 // address: 0x19b70c

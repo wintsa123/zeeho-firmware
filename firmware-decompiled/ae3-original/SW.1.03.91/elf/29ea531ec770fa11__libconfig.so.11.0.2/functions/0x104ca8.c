@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 config_setting_get_member 的调用。
 // rea decompile_all
 // name: config_setting_lookup_float
 // address: 0x104ca8

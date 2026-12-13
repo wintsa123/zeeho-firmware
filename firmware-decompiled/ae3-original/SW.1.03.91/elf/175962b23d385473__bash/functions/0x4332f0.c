@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 array_create 的调用。
 // rea decompile_all
 // name: make_new_array_variable
 // address: 0x4332f0

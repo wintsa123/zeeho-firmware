@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPageLayout::fullRectPoints、writePage 的调用。
 // rea decompile_all
 // name: QPdfEnginePrivate::newPage
 // address: 0x3569ec

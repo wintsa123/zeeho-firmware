@@ -1,3 +1,4 @@
+// 功能：调用 BIO_test_flags 并返回其结果。
 // rea decompile_all
 // name: BIO_test_flags
 // address: 0x192880

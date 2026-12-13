@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b6e44。
 // rea decompile_all
 // name: gnutls_x509_crt_verify_data2
 // address: 0x1b709c

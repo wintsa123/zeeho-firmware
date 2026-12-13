@@ -1,3 +1,4 @@
+// 功能：PXC：发送 EngineRpm。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendEngineRpm
 // address: 0x1eee20

@@ -1,3 +1,4 @@
+// 功能：调用 UI_new_method 并返回其结果。
 // rea decompile_all
 // name: UI_new
 // address: 0x2cc788

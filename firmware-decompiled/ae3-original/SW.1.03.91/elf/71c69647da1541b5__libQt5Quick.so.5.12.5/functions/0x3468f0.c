@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemGrabResult 的 ready 信号。
 // rea decompile_all
 // name: QQuickItemGrabResult::ready
 // address: 0x3468f0

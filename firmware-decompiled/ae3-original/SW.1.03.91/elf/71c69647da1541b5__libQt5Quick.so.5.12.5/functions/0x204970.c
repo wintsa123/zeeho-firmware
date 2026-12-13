@@ -1,3 +1,4 @@
+// 功能：构造 QQuickAnimatorJob 对象。
 // rea decompile_all
 // name: QQuickAnimatorJob::QQuickAnimatorJob
 // address: 0x204970

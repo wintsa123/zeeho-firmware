@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metaObjectForMetaType。
 // rea decompile_all
 // name: QQmlValueTypeFactory::metaObjectForMetaType
 // address: 0x1b5b00

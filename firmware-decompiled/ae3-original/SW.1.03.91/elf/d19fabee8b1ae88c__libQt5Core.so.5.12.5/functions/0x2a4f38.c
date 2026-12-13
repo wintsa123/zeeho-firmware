@@ -1,3 +1,4 @@
+// 功能：QItemSelectionModel：设置 当前索引。
 // rea decompile_all
 // name: QItemSelectionModel::setCurrentIndex
 // address: 0x2a4f38

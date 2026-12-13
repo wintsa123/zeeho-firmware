@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setDevice。
 // rea decompile_all
 // name: QCborStreamReader::clear
 // address: 0x3060e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::MmiStorage::getString。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::MmiStorage::getString
 // address: 0x14a590

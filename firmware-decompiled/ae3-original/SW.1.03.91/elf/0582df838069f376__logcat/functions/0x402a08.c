@@ -1,3 +1,4 @@
+// 功能：android：显示 help。
 // rea decompile_all
 // name: android::show_help
 // address: 0x402a08

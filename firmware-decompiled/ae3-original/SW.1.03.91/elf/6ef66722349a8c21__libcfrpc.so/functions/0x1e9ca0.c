@@ -1,3 +1,4 @@
+// 功能：executor_function_view：执行函数调用运算。
 // rea decompile_all
 // name: asio::detail::executor_function_view::operator()
 // address: 0x1e9ca0

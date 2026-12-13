@@ -1,3 +1,4 @@
+// 功能：QQmlMetaType：移除 CachedUnitLookupFunction。
 // rea decompile_all
 // name: QQmlMetaType::removeCachedUnitLookupFunction
 // address: 0x2dce80

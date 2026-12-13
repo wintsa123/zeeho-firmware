@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcSetPicBufferInfoToVbvParams。
 // rea decompile_all
 // name: HevcSetPicBufferInfoToVbvParams
 // address: 0x103310

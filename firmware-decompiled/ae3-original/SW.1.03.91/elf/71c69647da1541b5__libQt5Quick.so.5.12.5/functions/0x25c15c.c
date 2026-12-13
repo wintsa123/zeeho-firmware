@@ -1,3 +1,4 @@
+// 功能：QQuickPathAttribute：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickPathAttribute::qt_metacall
 // address: 0x25c15c

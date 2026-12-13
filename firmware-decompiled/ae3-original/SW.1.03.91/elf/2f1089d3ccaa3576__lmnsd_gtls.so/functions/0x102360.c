@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_certificate_verify_peers2。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_certificate_verify_peers2
 // address: 0x102360

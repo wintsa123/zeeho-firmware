@@ -1,3 +1,4 @@
+// 功能：vector：返回起始迭代器。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::weather::IWeatherListener>,std::allocator<std::weak_ptr<mmi::weather::IWeatherListener>>>::begin
 // address: 0x17ccd0

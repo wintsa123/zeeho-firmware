@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 TotalDataCount。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getTotalDataCount
 // address: 0x28ecc8

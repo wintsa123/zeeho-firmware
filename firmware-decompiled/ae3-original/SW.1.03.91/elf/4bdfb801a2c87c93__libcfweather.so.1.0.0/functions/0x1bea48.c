@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::weather::LocationInfo>>::construct<mmi::weather::LocationInfo,mmi::weather::LocationInfo&>
 // address: 0x1bea48

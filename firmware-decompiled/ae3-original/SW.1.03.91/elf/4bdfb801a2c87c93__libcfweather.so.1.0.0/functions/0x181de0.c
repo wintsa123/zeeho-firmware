@@ -1,3 +1,4 @@
+// 功能：将调用转交给 readString_abi_cxx11_。
 // rea decompile_all
 // name: mmi::weather::WeatherInfoSerializer::readString[abi:cxx11]
 // address: 0x181de0

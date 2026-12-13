@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：设置 Active。
 // rea decompile_all
 // name: QQuickScrollBar::setActive
 // address: 0x186b40

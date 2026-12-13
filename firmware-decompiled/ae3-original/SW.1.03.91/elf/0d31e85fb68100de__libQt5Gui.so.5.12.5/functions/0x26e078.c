@@ -1,3 +1,4 @@
+// 功能：QFontCache：查找 EngineData。
 // rea decompile_all
 // name: QFontCache::findEngineData
 // address: 0x26e078

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toImage，不传入参数。
 // rea decompile_all
 // name: QPixmap::toImage
 // address: 0x1e94b0

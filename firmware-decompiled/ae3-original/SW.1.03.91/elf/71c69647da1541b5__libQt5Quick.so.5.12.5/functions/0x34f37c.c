@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 addDisplacedTransitionChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::addDisplacedTransitionChanged
 // address: 0x34f37c

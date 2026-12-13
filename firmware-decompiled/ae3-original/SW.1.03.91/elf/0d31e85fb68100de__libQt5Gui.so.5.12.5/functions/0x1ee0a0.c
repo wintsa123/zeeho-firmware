@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processContextMenuEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processContextMenuEvent
 // address: 0x1ee0a0

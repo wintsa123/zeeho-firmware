@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：删除 EndOfLine。
 // rea decompile_all
 // name: QQuickTextInputPrivate::deleteEndOfLine
 // address: 0x211a20

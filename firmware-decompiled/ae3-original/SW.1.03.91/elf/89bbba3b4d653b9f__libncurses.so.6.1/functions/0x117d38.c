@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtimeout。
 // rea decompile_all
 // name: timeout
 // address: 0x117d38

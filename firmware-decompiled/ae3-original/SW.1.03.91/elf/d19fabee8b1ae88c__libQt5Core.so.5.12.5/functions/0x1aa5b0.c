@@ -1,3 +1,4 @@
+// 功能：析构 ExceptionHolder 对象。
 // rea decompile_all
 // name: QtPrivate::ExceptionHolder::~ExceptionHolder
 // address: 0x1aa5b0

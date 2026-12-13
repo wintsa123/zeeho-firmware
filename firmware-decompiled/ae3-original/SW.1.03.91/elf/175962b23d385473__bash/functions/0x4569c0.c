@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: bash_history_reinit
 // address: 0x4569c0

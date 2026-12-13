@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOffscreenSurface::setFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QOffscreenSurface::setFormat
 // address: 0x111950

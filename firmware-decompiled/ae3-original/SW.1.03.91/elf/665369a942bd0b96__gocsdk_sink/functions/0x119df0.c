@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gap_reg_uuid_callback。
 // rea decompile_all
 // name: <EXTERNAL>::gap_reg_uuid_callback
 // address: 0x119df0

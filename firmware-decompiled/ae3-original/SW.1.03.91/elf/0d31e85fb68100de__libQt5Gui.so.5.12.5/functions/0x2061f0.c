@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：查询 KeyboardModifiers。
 // rea decompile_all
 // name: QGuiApplication::queryKeyboardModifiers
 // address: 0x2061f0

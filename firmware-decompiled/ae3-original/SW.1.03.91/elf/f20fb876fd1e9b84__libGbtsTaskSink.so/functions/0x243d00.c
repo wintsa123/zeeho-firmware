@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRegisterHandlerReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRegisterHandlerReq_struct
 // address: 0x243d00

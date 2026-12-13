@@ -1,3 +1,4 @@
+// 功能：QStandardItem：发出 DataChanged。
 // rea decompile_all
 // name: QStandardItem::emitDataChanged
 // address: 0x3c1ed4

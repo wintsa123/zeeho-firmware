@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASYNC_init_thread。
 // rea decompile_all
 // name: <EXTERNAL>::ASYNC_init_thread
 // address: 0x41e810

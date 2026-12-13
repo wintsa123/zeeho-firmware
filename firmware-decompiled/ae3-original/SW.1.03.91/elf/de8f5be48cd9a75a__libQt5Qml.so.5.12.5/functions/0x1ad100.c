@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pushArgs。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::pushArgs
 // address: 0x1ad100

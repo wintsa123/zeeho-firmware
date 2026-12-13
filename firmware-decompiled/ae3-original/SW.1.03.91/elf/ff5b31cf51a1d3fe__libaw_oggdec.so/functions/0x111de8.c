@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar9 & uVar6。
 // rea decompile_all
 // name: AudioOGGpack_read
 // address: 0x111de8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 syscall、driver_get_log_level 的调用。
 // rea decompile_all
 // name: ldo_down
 // address: 0x115cac

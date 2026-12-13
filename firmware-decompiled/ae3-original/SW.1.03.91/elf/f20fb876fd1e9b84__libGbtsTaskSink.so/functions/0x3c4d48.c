@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmRfcModeChangeReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtHfgLpTimeoutHandler
 // address: 0x3c4d48

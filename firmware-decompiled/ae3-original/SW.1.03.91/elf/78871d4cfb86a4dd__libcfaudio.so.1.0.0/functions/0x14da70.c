@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::audio::IAudioListener>>>::destroy<std::weak_ptr<mmi::audio::IAudioListener>>
 // address: 0x14da70

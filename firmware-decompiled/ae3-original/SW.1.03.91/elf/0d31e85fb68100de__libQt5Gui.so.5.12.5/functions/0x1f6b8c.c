@@ -1,3 +1,4 @@
+// 功能：QTest：创建 TouchDevice。
 // rea decompile_all
 // name: QTest::createTouchDevice
 // address: 0x1f6b8c

@@ -1,3 +1,4 @@
+// 功能：销毁 ABuffer。
 // rea decompile_all
 // name: destroyABuffer
 // address: 0x2b7328

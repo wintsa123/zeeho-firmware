@@ -1,3 +1,4 @@
+// 功能：解引用 _Bit_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::_Bit_iterator::operator*
 // address: 0x166028

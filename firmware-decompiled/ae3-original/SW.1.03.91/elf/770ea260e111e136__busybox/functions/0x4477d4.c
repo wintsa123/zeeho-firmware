@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 umask 的调用。
 // rea decompile_all
 // name: FUN_004477d4
 // address: 0x4477d4

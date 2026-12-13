@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_self。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_self
 // address: 0x101b50

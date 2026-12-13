@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMovie::setPaused。
 // rea decompile_all
 // name: <EXTERNAL>::QMovie::setPaused
 // address: 0x204bf0

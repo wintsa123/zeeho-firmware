@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、queue_work_on 的调用。
 // rea decompile_all
 // name: FUN_0015d1f4
 // address: 0x15d1f4

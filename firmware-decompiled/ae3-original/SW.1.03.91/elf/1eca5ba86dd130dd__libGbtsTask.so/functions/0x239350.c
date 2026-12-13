@@ -1,3 +1,4 @@
+// 功能：处理 A2dpQosInd。
 // rea decompile_all
 // name: handleA2dpQosInd
 // address: 0x239350

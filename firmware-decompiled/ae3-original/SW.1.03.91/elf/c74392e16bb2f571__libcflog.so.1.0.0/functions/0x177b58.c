@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __shared_count、_M_swap 的调用。
 // rea decompile_all
 // name: FUN_00177b58
 // address: 0x177b58

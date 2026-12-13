@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + -0x30 的值。
 // rea decompile_all
 // name: _rl_digit_value
 // address: 0x12cb38

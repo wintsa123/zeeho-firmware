@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtPacDisconnectIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtPacDisconnectIndSend
 // address: 0x23b4c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_add_error。
 // rea decompile_all
 // name: asn1_add_error
 // address: 0x18fb20

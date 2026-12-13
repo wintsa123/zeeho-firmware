@@ -1,3 +1,4 @@
+// 功能：将调用转交给 concreteType，不传入参数。
 // rea decompile_all
 // name: QCborValueRef::concreteType
 // address: 0x18b510

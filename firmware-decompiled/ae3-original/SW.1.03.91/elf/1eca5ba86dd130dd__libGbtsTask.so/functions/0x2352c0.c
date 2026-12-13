@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gap_read_remote_name，不传入参数。
 // rea decompile_all
 // name: gap_read_remote_name
 // address: 0x2352c0

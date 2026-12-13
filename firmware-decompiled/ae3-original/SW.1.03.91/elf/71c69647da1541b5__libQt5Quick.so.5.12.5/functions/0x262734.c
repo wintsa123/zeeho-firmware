@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 0x50) + 8) 的值。
 // rea decompile_all
 // name: QSGRenderNode::clipList
 // address: 0x262734

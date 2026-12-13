@@ -1,3 +1,4 @@
+// 功能：QSGDefaultInternalRectangleNode：更新 MaterialBlending。
 // rea decompile_all
 // name: QSGDefaultInternalRectangleNode::updateMaterialBlending
 // address: 0x28919c

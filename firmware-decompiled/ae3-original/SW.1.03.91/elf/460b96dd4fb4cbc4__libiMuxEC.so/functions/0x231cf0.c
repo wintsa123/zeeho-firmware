@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、ec_GFp_simple_set_compressed_coordinates 的调用。
 // rea decompile_all
 // name: EC_POINT_set_compressed_coordinates_GFp
 // address: 0x231cf0

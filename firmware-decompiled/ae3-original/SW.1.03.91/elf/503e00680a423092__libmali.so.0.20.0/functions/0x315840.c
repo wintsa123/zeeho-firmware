@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、osup_sync_object_term 的调用。
 // rea decompile_all
 // name: FUN_00315840
 // address: 0x315840

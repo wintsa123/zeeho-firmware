@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ASYNC_WAIT_CTX_get_all_fds
 // address: 0x18dc78

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNSPlatformMemZero、sigaction 的调用。
 // rea decompile_all
 // name: mDNSPosixListenForSignalInEventLoop
 // address: 0x27e528

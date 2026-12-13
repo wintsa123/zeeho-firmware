@@ -1,3 +1,4 @@
+// 功能：QAbstractFileEngine：设置 FileTime。
 // rea decompile_all
 // name: QAbstractFileEngine::setFileTime
 // address: 0x24d904

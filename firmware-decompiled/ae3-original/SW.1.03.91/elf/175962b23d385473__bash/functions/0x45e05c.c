@@ -1,3 +1,4 @@
+// 功能：判断是否为 directory。
 // rea decompile_all
 // name: is_directory
 // address: 0x45e05c

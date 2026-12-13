@@ -1,3 +1,4 @@
+// 功能：调用 DES_fcrypt 并返回其结果。
 // rea decompile_all
 // name: DES_crypt
 // address: 0x1c3910

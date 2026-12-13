@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMF_Analysis，不传入参数。
 // rea decompile_all
 // name: QMF_Analysis
 // address: 0x102d10

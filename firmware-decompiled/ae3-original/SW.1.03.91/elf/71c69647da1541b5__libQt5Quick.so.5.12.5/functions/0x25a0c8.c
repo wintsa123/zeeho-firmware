@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sequentialPointAt 的调用。
 // rea decompile_all
 // name: QQuickPath::sequentialPointAt
 // address: 0x25a0c8

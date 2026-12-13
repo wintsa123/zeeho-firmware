@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0xd0) 的值。
 // rea decompile_all
 // name: QQuickSwipe::left
 // address: 0x1cc73c

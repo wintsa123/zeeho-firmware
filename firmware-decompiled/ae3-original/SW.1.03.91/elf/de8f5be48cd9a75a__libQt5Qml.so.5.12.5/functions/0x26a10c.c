@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Heap::InternalClass::keyAt、QListData::append 的调用。
 // rea decompile_all
 // name: QV4::Module::virtualOwnPropertyKeys
 // address: 0x26a10c

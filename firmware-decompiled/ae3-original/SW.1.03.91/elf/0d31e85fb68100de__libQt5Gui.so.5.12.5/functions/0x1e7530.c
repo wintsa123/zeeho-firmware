@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Selector。
 // rea decompile_all
 // name: QCss::Parser::parseSelector
 // address: 0x1e7530

@@ -1,3 +1,4 @@
+// 功能：析构 __vmi_class_type_info 对象。
 // rea decompile_all
 // name: __cxxabiv1::__vmi_class_type_info::~__vmi_class_type_info
 // address: 0x1a2850

@@ -1,3 +1,4 @@
+// 功能：析构 QQmlData 对象。
 // rea decompile_all
 // name: QQmlData::~QQmlData
 // address: 0x1b5940

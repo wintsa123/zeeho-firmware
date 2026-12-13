@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_backspace、_IO_putc 的调用。
 // rea decompile_all
 // name: _rl_erase_at_end_of_line
 // address: 0x128b14

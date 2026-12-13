@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCLtpEncode，不传入参数。
 // rea decompile_all
 // name: AudioAACENCLtpEncode
 // address: 0x1048b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: wsm_8023_format
 // address: 0x154fd8

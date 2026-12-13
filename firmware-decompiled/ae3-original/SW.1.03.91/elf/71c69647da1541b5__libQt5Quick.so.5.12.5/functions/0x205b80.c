@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QTextObjectInterface::~QTextObjectInterface。
 // rea decompile_all
 // name: <EXTERNAL>::QTextObjectInterface::~QTextObjectInterface
 // address: 0x205b80

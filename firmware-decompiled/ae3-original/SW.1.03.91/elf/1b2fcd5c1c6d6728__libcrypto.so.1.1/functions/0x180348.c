@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_TIME_to_tm 的调用。
 // rea decompile_all
 // name: ASN1_TIME_normalize
 // address: 0x180348

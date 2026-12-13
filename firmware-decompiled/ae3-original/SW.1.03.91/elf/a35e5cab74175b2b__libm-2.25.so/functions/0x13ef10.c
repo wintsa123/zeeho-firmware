@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_1 & 0x7fffffffffffffff) <= (param_2 & 0x7fffffffffffffff) 的值。
 // rea decompile_all
 // name: totalordermag
 // address: 0x13ef10

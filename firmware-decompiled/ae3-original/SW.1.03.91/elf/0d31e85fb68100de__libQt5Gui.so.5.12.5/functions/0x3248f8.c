@@ -1,3 +1,4 @@
+// 功能：QPaintEngineEx：绘制 RoundedRect。
 // rea decompile_all
 // name: QPaintEngineEx::drawRoundedRect
 // address: 0x3248f8

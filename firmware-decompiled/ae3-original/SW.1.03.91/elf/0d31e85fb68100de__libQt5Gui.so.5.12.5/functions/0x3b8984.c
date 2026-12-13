@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QOpenGLPixelTransferOptions 的调用。
 // rea decompile_all
 // name: FUN_003b8984
 // address: 0x3b8984

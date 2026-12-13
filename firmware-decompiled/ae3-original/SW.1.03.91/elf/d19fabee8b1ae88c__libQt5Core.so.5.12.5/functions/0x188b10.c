@@ -1,3 +1,4 @@
+// 功能：QDateTime：设置 OffsetFromUtc。
 // rea decompile_all
 // name: QDateTime::setOffsetFromUtc
 // address: 0x188b10

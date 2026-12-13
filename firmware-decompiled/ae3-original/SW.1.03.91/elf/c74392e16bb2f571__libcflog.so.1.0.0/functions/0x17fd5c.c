@@ -1,3 +1,4 @@
+// 功能：_Vector_base：分配内部存储。
 // rea decompile_all
 // name: std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_allocate
 // address: 0x17fd5c

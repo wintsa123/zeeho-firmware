@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen、strlen 的调用。
 // rea decompile_all
 // name: _nss_files_setnetgrent
 // address: 0x106648

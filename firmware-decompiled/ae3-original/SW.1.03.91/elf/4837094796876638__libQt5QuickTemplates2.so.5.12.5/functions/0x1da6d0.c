@@ -1,3 +1,4 @@
+// 功能：发出 QQuickBusyIndicator 的 runningChanged 信号。
 // rea decompile_all
 // name: QQuickBusyIndicator::runningChanged
 // address: 0x1da6d0

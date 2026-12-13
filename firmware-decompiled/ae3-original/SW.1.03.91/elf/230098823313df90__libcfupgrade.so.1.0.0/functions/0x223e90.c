@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getRequestEraseMsg。
 // rea decompile_all
 // name: SIFDevice::getRequestEraseMsg
 // address: 0x223e90

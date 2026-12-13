@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_mime_subparts，不传入参数。
 // rea decompile_all
 // name: curl_mime_subparts
 // address: 0x10a2f0

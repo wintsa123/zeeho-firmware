@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::percent。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::percent
 // address: 0x1b6df0

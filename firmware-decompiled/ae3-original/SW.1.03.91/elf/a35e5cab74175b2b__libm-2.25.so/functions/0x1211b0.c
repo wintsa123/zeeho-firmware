@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cosl、sinl 的调用。
 // rea decompile_all
 // name: FUN_001211b0
 // address: 0x1211b0

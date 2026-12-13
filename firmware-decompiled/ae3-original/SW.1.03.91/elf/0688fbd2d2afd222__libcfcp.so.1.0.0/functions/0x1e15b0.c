@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<cfcp_adv_channel_t>>::destroy<cfcp_adv_channel_t>
 // address: 0x1e15b0

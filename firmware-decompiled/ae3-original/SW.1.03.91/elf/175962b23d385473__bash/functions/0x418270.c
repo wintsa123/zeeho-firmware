@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_make_bare_keymap。
 // rea decompile_all
 // name: <EXTERNAL>::rl_make_bare_keymap
 // address: 0x418270

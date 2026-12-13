@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusReasonChanged。
 // rea decompile_all
 // name: QQuickControl::focusReasonChanged
 // address: 0x187110

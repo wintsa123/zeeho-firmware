@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、resize 的调用。
 // rea decompile_all
 // name: FUN_004303b4
 // address: 0x4303b4

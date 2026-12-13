@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：移除 Rows。
 // rea decompile_all
 // name: QSortFilterProxyModel::removeRows
 // address: 0x2b3b48

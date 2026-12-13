@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_discard_keymap，不传入参数。
 // rea decompile_all
 // name: rl_discard_keymap
 // address: 0x115390

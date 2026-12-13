@@ -1,3 +1,4 @@
+// 功能：将调用转交给 multiLineChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::multiLineChanged
 // address: 0x20dcd0

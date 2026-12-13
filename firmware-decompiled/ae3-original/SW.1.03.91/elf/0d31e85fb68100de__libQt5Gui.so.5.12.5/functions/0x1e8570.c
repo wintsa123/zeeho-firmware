@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shifted。
 // rea decompile_all
 // name: QBezier::shifted
 // address: 0x1e8570

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0014e300、FUN_00156600。
 // rea decompile_all
 // name: sincosl
 // address: 0x11f1d8

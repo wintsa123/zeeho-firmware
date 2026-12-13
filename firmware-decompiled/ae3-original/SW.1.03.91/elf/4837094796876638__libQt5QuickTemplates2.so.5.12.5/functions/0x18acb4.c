@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlVME::componentCompleteEnabled 的调用。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::executeIndicator
 // address: 0x18acb4

@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 QuerySmallScreenWindowInfo。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleQuerySmallScreenWindowInfo
 // address: 0x1e4cb0

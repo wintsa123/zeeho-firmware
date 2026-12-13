@@ -1,3 +1,4 @@
+// 功能：QQuickPathQuad：检查是否具有 RelativeControlY。
 // rea decompile_all
 // name: QQuickPathQuad::hasRelativeControlY
 // address: 0x258b60

@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：设置 AudioCacheTime。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::setAudioCacheTime
 // address: 0x155e80

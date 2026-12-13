@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 save_pipestatus_array、run_interrupt_trap 的调用。
 // rea decompile_all
 // name: run_pending_traps
 // address: 0x44c9c8

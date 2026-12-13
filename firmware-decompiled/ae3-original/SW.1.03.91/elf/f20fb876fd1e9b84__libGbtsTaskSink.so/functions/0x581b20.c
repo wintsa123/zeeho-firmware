@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00580c14、FUN_0057f308。
 // rea decompile_all
 // name: CsrBtGattConnFsmPrivateCentralFailInitiating
 // address: 0x581b20

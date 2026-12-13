@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OTHERNAME_new、ASN1_TYPE_free 的调用。
 // rea decompile_all
 // name: GENERAL_NAME_set0_othername
 // address: 0x26b7f8

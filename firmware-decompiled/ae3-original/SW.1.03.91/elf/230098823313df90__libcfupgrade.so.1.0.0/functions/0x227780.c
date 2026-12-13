@@ -1,3 +1,4 @@
+// 功能：std：复制 backward。
 // rea decompile_all
 // name: std::copy_backward<mmi::upgrade::DownloadProgressAggregator::Sample**,mmi::upgrade::DownloadProgressAggregator::Sample**>
 // address: 0x227780

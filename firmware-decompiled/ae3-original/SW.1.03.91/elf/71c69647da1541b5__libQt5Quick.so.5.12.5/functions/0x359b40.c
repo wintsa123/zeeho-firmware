@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickItemViewTransitioner::resetTargetLists。
 // rea decompile_all
 // name: FUN_00359b40
 // address: 0x359b40

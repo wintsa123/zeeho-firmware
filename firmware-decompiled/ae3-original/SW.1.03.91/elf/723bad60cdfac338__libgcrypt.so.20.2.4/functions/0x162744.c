@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_mpi_cmp_ui。
 // rea decompile_all
 // name: FUN_00162744
 // address: 0x162744

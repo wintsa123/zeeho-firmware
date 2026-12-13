@@ -1,3 +1,4 @@
+// 功能：DownloadTask：设置 Observer。
 // rea decompile_all
 // name: DownloadTask::setObserver
 // address: 0x16da20

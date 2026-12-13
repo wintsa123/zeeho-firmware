@@ -1,3 +1,4 @@
+// 功能：QQuickTableView：设置 Delegate。
 // rea decompile_all
 // name: QQuickTableView::setDelegate
 // address: 0x3636b4

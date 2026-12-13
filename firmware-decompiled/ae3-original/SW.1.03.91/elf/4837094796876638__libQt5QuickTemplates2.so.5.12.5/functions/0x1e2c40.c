@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollBarAttached 的 verticalChanged 信号。
 // rea decompile_all
 // name: QQuickScrollBarAttached::verticalChanged
 // address: 0x1e2c40

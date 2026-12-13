@@ -1,3 +1,4 @@
+// 功能：将调用转交给 paintedHeight。
 // rea decompile_all
 // name: QQuickImage::paintedHeight
 // address: 0x20f290

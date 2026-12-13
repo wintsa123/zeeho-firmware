@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattServiceChangedIndicationSend 的调用。
 // rea decompile_all
 // name: CsrBtGattConnInstSendServiceChanged
 // address: 0x591930

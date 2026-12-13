@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_write_bytes，不传入参数。
 // rea decompile_all
 // name: ssl3_write_bytes
 // address: 0x194f70

@@ -1,3 +1,4 @@
+// 功能：析构 QPen 对象。
 // rea decompile_all
 // name: QPen::~QPen
 // address: 0x1efa60

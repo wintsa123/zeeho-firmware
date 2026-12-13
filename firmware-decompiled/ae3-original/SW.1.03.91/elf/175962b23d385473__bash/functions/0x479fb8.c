@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、ttfd_noecho 的调用。
 // rea decompile_all
 // name: ttnoecho
 // address: 0x479fb8

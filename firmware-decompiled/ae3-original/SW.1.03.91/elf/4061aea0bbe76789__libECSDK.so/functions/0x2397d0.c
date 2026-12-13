@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 Options。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getOptions
 // address: 0x2397d0

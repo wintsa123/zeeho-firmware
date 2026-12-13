@@ -1,3 +1,4 @@
+// 功能：析构 QQuickPathView 对象。
 // rea decompile_all
 // name: QQuickPathView::~QQuickPathView
 // address: 0x209610

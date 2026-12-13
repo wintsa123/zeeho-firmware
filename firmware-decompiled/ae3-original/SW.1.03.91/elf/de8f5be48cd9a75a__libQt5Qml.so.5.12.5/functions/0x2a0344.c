@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDateTime::QDateTime、QDateTime 的调用。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newDateObject
 // address: 0x2a0344

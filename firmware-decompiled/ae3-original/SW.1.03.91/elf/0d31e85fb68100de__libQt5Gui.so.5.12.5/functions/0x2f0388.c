@@ -1,3 +1,4 @@
+// 功能：QRadialGradient：设置 FocalRadius。
 // rea decompile_all
 // name: QRadialGradient::setFocalRadius
 // address: 0x2f0388

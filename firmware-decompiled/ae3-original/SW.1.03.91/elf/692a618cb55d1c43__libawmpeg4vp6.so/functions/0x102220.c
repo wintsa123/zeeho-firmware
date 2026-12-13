@@ -1,3 +1,4 @@
+// 功能：调用 vp6_check_bitsfunc_free 并返回其结果。
 // rea decompile_all
 // name: vp6_check_bitsfunc_free
 // address: 0x102220

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_server_addr，不传入参数。
 // rea decompile_all
 // name: get_server_addr
 // address: 0x10ccb0

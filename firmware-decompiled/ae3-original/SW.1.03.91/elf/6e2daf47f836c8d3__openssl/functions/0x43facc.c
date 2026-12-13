@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_srp_username、BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_0043facc
 // address: 0x43facc

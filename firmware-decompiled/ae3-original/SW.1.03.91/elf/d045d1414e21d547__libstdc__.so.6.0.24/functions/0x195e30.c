@@ -1,3 +1,4 @@
+// 功能：将调用转交给 neg_format。
 // rea decompile_all
 // name: std::moneypunct<char,true>::neg_format
 // address: 0x195e30

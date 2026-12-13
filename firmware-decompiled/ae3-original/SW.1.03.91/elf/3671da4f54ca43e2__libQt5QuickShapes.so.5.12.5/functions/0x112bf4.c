@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 MiterLimit。
 // rea decompile_all
 // name: QQuickShapePath::setMiterLimit
 // address: 0x112bf4

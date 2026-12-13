@@ -1,3 +1,4 @@
+// 功能：重置 DecAndEnc。
 // rea decompile_all
 // name: resetDecAndEnc
 // address: 0x102ecc

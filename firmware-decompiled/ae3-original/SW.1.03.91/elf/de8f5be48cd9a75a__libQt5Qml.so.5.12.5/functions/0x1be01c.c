@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toUtf8_helper、QQmlOpenMetaObject::setValue 的调用。
 // rea decompile_all
 // name: QQmlPropertyMap::clear
 // address: 0x1be01c

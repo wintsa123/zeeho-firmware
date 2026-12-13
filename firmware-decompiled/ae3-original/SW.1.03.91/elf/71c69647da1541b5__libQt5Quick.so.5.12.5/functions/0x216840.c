@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asMouseEvent。
 // rea decompile_all
 // name: QQuickPointerMouseEvent::asMouseEvent
 // address: 0x216840

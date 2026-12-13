@@ -1,3 +1,4 @@
+// 功能：获取与当前对象共享所有权的指针。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::utils::AsioRpcServer>::shared_from_this
 // address: 0x1e97c0

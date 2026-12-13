@@ -1,3 +1,4 @@
+// 功能：析构 CZString 对象。
 // rea decompile_all
 // name: Json::Value::CZString::~CZString
 // address: 0x18e610

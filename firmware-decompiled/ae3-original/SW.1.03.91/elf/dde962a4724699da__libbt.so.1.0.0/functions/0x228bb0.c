@@ -1,3 +1,4 @@
+// 功能：析构 optional 对象。
 // rea decompile_all
 // name: std::optional<mmi::bt::MusicInfo>::~optional
 // address: 0x228bb0

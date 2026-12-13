@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 1。
 // rea decompile_all
 // name: QtPrivate::QSlotObject<void(StateBarPage::*)(unsigned_char),QtPrivate::List<unsigned_char>,void>::impl
 // address: 0x6a29e0

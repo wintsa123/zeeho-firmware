@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<std::_Rb_tree_node_base*,std::_Rb_tree_node_base*>::pair<std::_Rb_tree_node<std::pair<mmi::input::KeyCode_const,unsigned_char>>*&,std::_Rb_tree_node_base*&,true>
 // address: 0x176508

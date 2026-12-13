@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QXmlStreamWriter::writeDefaultNamespace。
 // rea decompile_all
 // name: FUN_00327c20
 // address: 0x327c20

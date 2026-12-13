@@ -1,3 +1,4 @@
+// 功能：返回表达式 (SSL_METHOD *)&DAT_003485c0 的值。
 // rea decompile_all
 // name: DTLSv1_method
 // address: 0x21d700

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_MEM_grow 的调用。
 // rea decompile_all
 // name: FUN_001207bc
 // address: 0x1207bc

@@ -1,3 +1,4 @@
+// 功能：读取 MapcInstanceNumber。
 // rea decompile_all
 // name: getMapcInstanceNumber
 // address: 0x27d3a8

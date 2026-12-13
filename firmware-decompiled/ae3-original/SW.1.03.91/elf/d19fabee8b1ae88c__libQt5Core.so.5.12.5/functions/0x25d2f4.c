@@ -1,3 +1,4 @@
+// 功能：QFileInfo：设置 Caching。
 // rea decompile_all
 // name: QFileInfo::setCaching
 // address: 0x25d2f4

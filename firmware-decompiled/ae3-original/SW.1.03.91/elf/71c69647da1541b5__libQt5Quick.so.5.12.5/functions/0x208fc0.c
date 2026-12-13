@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maximumLineCount。
 // rea decompile_all
 // name: QQuickText::maximumLineCount
 // address: 0x208fc0

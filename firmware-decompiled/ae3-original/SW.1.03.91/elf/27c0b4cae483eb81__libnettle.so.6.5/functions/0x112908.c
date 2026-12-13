@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001126c4。
 // rea decompile_all
 // name: nettle_eax_update
 // address: 0x112908

@@ -1,3 +1,4 @@
+// 功能：析构 AudioManagerService 对象。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::~AudioManagerService
 // address: 0x169ac0

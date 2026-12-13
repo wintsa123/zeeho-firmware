@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_set_buffer、streambuf::gptr 的调用。
 // rea decompile_all
 // name: std::filebuf::xsgetn
 // address: 0x20bee4

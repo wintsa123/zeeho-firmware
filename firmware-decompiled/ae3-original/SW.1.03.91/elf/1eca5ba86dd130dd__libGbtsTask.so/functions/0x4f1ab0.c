@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_timer_expired、rfc_dlc_release 的调用。
 // rea decompile_all
 // name: rfc_ctrl_disc_timer_event
 // address: 0x4f1ab0

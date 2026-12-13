@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformWindow 对象。
 // rea decompile_all
 // name: QPlatformWindow::~QPlatformWindow
 // address: 0x202404

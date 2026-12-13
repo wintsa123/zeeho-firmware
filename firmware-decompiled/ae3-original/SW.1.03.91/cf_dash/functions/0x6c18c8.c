@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 connectedNameChanged 信号。
 // rea decompile_all
 // name: BtPhoneData::connectedNameChanged
 // address: 0x6c18c8

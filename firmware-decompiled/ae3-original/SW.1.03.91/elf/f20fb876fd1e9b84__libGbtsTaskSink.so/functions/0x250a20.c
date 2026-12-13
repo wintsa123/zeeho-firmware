@@ -1,3 +1,4 @@
+// 功能：删除 pairlist。
 // rea decompile_all
 // name: delete_pairlist
 // address: 0x250a20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
 // rea decompile_all
 // name: thunk_FUN_003fc1f0
 // address: 0x3fc25c

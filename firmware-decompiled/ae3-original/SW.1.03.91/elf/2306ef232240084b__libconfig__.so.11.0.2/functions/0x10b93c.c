@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x80 处的字段。
 // rea decompile_all
 // name: libconfig_yyget_text
 // address: 0x10b93c

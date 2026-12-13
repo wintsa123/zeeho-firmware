@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneAudioStop 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneAudioStop
 // address: 0x13fd60

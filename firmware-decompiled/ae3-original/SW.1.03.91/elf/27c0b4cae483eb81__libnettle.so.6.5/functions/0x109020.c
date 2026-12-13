@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_aes256_encrypt，不传入参数。
 // rea decompile_all
 // name: nettle_aes256_encrypt
 // address: 0x109020

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialog 的 implicitFooterHeightChanged 信号。
 // rea decompile_all
 // name: QQuickDialog::implicitFooterHeightChanged
 // address: 0x1dd2f4

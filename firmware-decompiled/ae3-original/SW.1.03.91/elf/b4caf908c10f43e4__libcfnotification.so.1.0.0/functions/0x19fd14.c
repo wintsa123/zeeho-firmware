@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<mmi::notification::NotificationInfo,mmi::notification::NotificationInfo_const*>
 // address: 0x19fd14

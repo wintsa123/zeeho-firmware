@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_open。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::do_open
 // address: 0x1e4a10

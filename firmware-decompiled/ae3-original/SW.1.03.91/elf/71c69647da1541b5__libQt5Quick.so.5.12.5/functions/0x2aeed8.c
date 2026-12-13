@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 containmentMaskChanged 信号。
 // rea decompile_all
 // name: QQuickItem::containmentMaskChanged
 // address: 0x2aeed8

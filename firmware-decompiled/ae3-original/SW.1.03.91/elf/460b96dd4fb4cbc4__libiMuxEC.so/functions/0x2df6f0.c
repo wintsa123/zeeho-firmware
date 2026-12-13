@@ -1,3 +1,4 @@
+// 功能：返回表达式 (BIGNUM *)&PTR_DAT_00346320 的值。
 // rea decompile_all
 // name: BN_get0_nist_prime_224
 // address: 0x2df6f0

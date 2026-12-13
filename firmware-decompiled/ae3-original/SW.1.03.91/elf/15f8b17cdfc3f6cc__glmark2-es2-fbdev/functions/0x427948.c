@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、std::_Rb_tree_increment 的调用。
 // rea decompile_all
 // name: FUN_00427948
 // address: 0x427948

@@ -1,3 +1,4 @@
+// 功能：QQuickEventPoint：移除 PassiveGrabber。
 // rea decompile_all
 // name: QQuickEventPoint::removePassiveGrabber
 // address: 0x2a7a20

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmControlReq 消息。
 // rea decompile_all
 // name: CsrBtCmControlReqSer
 // address: 0x439b80

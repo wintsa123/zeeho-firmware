@@ -1,3 +1,4 @@
+// 功能：析构 range_error 对象。
 // rea decompile_all
 // name: std::range_error::~range_error
 // address: 0x1081618

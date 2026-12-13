@@ -1,3 +1,4 @@
+// 功能：删除 all_variables。
 // rea decompile_all
 // name: delete_all_variables
 // address: 0x4322a0

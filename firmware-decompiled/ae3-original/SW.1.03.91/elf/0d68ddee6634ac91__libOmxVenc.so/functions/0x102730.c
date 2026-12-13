@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AlreadyUsedInputBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::AlreadyUsedInputBuffer
 // address: 0x102730

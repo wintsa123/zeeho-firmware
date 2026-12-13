@@ -1,3 +1,4 @@
+// 功能：QFSFileEngine：判断是否为 RelativePath。
 // rea decompile_all
 // name: QFSFileEngine::isRelativePath
 // address: 0x2921cc

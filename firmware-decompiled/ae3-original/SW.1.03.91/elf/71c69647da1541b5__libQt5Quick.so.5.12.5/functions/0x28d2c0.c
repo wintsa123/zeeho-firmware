@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QSGDefaultImageNode::sourceRect
 // address: 0x28d2c0

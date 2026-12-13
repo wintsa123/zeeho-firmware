@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverHoverEvent，不传入参数。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverHoverEvent
 // address: 0x209340

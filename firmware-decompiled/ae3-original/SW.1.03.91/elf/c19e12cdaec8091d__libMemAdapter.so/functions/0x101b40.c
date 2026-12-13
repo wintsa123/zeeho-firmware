@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_malloc、getpid 的调用。
 // rea decompile_all
 // name: ion_alloc_open
 // address: 0x101b40

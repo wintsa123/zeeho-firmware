@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 FilterRole。
 // rea decompile_all
 // name: QSortFilterProxyModel::setFilterRole
 // address: 0x18c450

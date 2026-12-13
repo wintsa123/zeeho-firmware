@@ -1,3 +1,4 @@
+// 功能：__shared_count：获取共享引用计数。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::_M_get_use_count
 // address: 0x131890

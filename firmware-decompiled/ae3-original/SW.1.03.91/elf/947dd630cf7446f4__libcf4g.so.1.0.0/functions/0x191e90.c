@@ -1,3 +1,4 @@
+// 功能：function：交换对象内容。
 // rea decompile_all
 // name: std::function<void(mmi::four_g::BasicSimDateInfo_const&)>::swap
 // address: 0x191e90

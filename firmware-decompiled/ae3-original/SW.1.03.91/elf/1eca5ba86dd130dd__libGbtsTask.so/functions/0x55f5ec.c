@@ -1,3 +1,4 @@
+// 功能：读取 gatt_by_connId。
 // rea decompile_all
 // name: get_gatt_by_connId
 // address: 0x55f5ec

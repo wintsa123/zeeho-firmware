@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLSharedResource 对象。
 // rea decompile_all
 // name: QOpenGLSharedResource::QOpenGLSharedResource
 // address: 0x1ea440

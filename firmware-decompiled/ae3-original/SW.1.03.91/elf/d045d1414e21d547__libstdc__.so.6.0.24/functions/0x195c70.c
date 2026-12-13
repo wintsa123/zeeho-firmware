@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_new_handler，不传入参数。
 // rea decompile_all
 // name: std::get_new_handler
 // address: 0x195c70

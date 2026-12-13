@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isVisible。
 // rea decompile_all
 // name: QQuickItem::isVisible
 // address: 0x20fb90

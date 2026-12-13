@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gai_strerror。
 // rea decompile_all
 // name: <EXTERNAL>::gai_strerror
 // address: 0x40d3c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mem_calloc。
 // rea decompile_all
 // name: Address_new
 // address: 0x43666c

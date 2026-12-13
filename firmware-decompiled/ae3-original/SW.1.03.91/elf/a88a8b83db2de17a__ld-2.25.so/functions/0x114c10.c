@@ -1,3 +1,4 @@
+// 功能：调整已分配内存的大小。
 // rea decompile_all
 // name: realloc
 // address: 0x114c10

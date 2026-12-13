@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcre_free_study 的调用。
 // rea decompile_all
 // name: FUN_004015a0
 // address: 0x4015a0

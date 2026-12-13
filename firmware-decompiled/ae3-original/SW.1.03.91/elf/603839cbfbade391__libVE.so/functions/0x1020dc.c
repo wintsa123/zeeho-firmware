@@ -1,3 +1,4 @@
+// 功能：初始化 VELocks。
 // rea decompile_all
 // name: initVELocks
 // address: 0x1020dc

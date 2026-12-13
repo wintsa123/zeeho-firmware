@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 EnablePhoneAppAudio。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::handleEnablePhoneAppAudio
 // address: 0x1377a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vendor_deinit，不传入参数。
 // rea decompile_all
 // name: vendor_deinit
 // address: 0x10dcd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、down 的调用。
 // rea decompile_all
 // name: atbm_wow_suspend
 // address: 0x17e538

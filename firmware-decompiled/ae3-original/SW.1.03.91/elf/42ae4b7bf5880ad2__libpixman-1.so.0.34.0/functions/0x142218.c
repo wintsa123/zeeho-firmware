@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region32_init、pixman_image_get_data 的调用。
 // rea decompile_all
 // name: pixman_region32_init_from_image
 // address: 0x142218

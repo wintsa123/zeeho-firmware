@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined4 **)this 的值。
 // rea decompile_all
 // name: QTouchDevice::type
 // address: 0x2291b4

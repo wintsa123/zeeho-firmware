@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::_S_check<std::__future_base::_State_baseV2>
 // address: 0x163840

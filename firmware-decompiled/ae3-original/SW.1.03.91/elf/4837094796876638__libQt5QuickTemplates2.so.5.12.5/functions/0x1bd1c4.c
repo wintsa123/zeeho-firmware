@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBasicTimer::stop、QMetaObject::indexOfSignal 的调用。
 // rea decompile_all
 // name: FUN_001bd1c4
 // address: 0x1bd1c4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rechange_nvm_qcom，不传入参数。
 // rea decompile_all
 // name: rechange_nvm_qcom
 // address: 0x10de90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::prepend 的调用。
 // rea decompile_all
 // name: FUN_002c6bd4
 // address: 0x2c6bd4

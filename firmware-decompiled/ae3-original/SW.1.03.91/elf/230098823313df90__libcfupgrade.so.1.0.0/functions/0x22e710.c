@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ios::fail。
 // rea decompile_all
 // name: <EXTERNAL>::std::ios::fail
 // address: 0x22e710

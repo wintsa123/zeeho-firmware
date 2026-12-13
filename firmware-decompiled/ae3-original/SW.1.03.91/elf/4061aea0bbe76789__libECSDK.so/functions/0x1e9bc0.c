@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 AudioPlayEnd。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendAudioPlayEnd
 // address: 0x1e9bc0

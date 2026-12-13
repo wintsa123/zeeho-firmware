@@ -1,3 +1,4 @@
+// 功能：_Vector_base：取得元素分配器。
 // rea decompile_all
 // name: std::_Vector_base<short,std::allocator<short>>::_M_get_Tp_allocator
 // address: 0x1acd30

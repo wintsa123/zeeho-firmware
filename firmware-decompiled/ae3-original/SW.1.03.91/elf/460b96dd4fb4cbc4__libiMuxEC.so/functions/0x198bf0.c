@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DH_free。
 // rea decompile_all
 // name: DH_free
 // address: 0x198bf0

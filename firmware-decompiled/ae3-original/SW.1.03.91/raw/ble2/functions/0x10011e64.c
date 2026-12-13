@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 coprocessor_function2 的调用。
 // rea decompile_all
 // name: FUN_10011e64
 // address: 0x10011e64

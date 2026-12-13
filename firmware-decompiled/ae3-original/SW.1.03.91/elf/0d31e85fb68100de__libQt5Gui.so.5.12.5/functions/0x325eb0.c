@@ -1,3 +1,4 @@
+// 功能：QPaintEngineEx：绘制 StaticTextItem。
 // rea decompile_all
 // name: QPaintEngineEx::drawStaticTextItem
 // address: 0x325eb0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::thread::_M_start_thread。
 // rea decompile_all
 // name: <EXTERNAL>::std::thread::_M_start_thread
 // address: 0x193780

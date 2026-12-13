@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>>>::destroy<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>>>
 // address: 0x225c8c

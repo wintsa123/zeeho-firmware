@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QHighDpiScaling::scaleAndOrigin。
 // rea decompile_all
 // name: <EXTERNAL>::QHighDpiScaling::scaleAndOrigin
 // address: 0x103f00

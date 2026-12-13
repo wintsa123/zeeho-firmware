@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffffa。
 // rea decompile_all
 // name: snd_instr_simple_convert_from_stream
 // address: 0x1a2fac

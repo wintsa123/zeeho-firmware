@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_new、ASN1_STRING_set 的调用。
 // rea decompile_all
 // name: PKCS7_add1_attrib_digest
 // address: 0x24392c

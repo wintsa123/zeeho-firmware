@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplication::topLevelWindows、QWindow::isVisible 的调用。
 // rea decompile_all
 // name: QGuiApplicationPrivate::shouldQuitInternal
 // address: 0x2079ec

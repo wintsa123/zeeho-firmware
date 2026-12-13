@@ -1,3 +1,4 @@
+// 功能：调用 BaseSettingsPage::screenOpacityChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0068a2d8
 // address: 0x68a2d8

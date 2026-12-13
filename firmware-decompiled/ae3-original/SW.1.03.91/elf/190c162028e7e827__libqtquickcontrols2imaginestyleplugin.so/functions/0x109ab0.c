@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStylePlugin::QQuickStylePlugin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStylePlugin::QQuickStylePlugin
 // address: 0x109ab0

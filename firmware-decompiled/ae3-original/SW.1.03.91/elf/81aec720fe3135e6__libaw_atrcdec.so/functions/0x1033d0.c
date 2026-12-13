@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCatrac3_decode_init，不传入参数。
 // rea decompile_all
 // name: AudioATRCatrac3_decode_init
 // address: 0x1033d0

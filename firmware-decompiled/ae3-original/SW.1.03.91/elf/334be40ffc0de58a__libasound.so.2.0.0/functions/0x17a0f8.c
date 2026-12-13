@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_set_hw_ptr、snd1_pcm_set_appl_ptr 的调用。
 // rea decompile_all
 // name: FUN_0017a0f8
 // address: 0x17a0f8

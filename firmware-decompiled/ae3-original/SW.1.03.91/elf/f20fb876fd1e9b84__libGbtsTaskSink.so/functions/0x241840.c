@@ -1,3 +1,4 @@
+// 功能：将调用转交给 random_number，不传入参数。
 // rea decompile_all
 // name: random_number
 // address: 0x241840

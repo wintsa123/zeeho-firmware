@@ -1,3 +1,4 @@
+// 功能：QSettings：设置 IniCodec。
 // rea decompile_all
 // name: QSettings::setIniCodec
 // address: 0x286808

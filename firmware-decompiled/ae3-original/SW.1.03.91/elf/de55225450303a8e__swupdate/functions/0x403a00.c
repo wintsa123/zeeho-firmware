@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 config_setting_get_int。
 // rea decompile_all
 // name: <EXTERNAL>::config_setting_get_int
 // address: 0x403a00

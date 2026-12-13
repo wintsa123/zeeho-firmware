@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 LeftInset。
 // rea decompile_all
 // name: QQuickControl::resetLeftInset
 // address: 0x186f90

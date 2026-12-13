@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dtls1_is_timer_expired、SSL_state 的调用。
 // rea decompile_all
 // name: dtls1_read_failed
 // address: 0x21bd00

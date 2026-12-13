@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SavedPosMapArray::GetMap、x_Hash 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::RestorePos
 // address: 0x30f6f0

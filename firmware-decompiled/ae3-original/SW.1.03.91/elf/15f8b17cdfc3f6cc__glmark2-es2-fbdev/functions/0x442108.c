@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 glGetAttribLocation、std::__cxx11::string::append 的调用。
 // rea decompile_all
 // name: FUN_00442108
 // address: 0x442108

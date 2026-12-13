@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_reg_write 的调用。
 // rea decompile_all
 // name: FUN_00136a8c
 // address: 0x136a8c

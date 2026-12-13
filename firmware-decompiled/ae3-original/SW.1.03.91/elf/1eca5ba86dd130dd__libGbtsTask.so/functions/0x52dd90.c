@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrVoidPtr 消息。
 // rea decompile_all
 // name: CsrVoidPtrSer
 // address: 0x52dd90

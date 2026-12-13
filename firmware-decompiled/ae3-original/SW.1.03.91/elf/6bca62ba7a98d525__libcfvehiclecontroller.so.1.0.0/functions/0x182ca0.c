@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::getSetting<mmi::vehicle_controller::GapSetting>
 // address: 0x182ca0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_swap_data。
 // rea decompile_all
 // name: std::_Vector_base<FirmInfo,std::allocator<FirmInfo>>::_Vector_impl::_M_swap_data
 // address: 0x225060

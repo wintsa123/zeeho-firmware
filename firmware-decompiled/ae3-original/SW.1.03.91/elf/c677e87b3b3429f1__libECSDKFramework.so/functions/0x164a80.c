@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：检查 Version。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::checkVersion
 // address: 0x164a80

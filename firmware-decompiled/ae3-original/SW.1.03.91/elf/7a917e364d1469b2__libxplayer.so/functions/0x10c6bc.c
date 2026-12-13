@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PlayerSetSubtitleShowTimeAdjustment 的调用。
 // rea decompile_all
 // name: XPlayerSetSubDelay
 // address: 0x10c6bc

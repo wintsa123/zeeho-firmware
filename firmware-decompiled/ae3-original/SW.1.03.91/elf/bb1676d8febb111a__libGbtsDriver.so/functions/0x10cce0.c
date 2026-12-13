@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fw_loader_nxp_close，不传入参数。
 // rea decompile_all
 // name: fw_loader_nxp_close
 // address: 0x10cce0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sv_history_control、sv_histignore 的调用。
 // rea decompile_all
 // name: bash_history_enable
 // address: 0x456a18

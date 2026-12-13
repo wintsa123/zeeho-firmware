@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strokePath。
 // rea decompile_all
 // name: QPainter::strokePath
 // address: 0x1e8de0

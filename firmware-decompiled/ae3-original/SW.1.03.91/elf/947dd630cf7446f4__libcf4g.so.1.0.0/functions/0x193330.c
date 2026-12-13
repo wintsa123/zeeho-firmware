@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFSharedState<mmi::four_g::MaintainInfo>,std::allocator<mmi::utils::CFSharedState<mmi::four_g::MaintainInfo>>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::utils::CFSharedState<mmi::four_g::MaintainInfo>>
 // address: 0x193330

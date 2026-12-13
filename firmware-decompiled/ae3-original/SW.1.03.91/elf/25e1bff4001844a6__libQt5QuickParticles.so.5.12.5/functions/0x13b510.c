@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0013f9f4、FUN_0013fa18。
 // rea decompile_all
 // name: QQuickParticleDataHeap::swap
 // address: 0x13b510

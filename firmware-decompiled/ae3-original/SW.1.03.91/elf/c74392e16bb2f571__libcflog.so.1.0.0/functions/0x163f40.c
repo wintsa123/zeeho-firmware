@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sentLogUploadDoneToMCU。
 // rea decompile_all
 // name: mmi::log::LogService::sentLogUploadDoneToMCU
 // address: 0x163f40

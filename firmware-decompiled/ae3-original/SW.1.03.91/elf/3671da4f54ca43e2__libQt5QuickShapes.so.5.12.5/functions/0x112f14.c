@@ -1,3 +1,4 @@
+// 功能：调用 QQuickShape::statusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00112f14
 // address: 0x112f14

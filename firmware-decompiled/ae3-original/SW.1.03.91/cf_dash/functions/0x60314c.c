@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
 // rea decompile_all
 // name: FUN_0060314c
 // address: 0x60314c

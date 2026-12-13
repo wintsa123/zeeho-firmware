@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>,false>::_Hash_node
 // address: 0x17f990

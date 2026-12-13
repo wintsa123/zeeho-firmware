@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogCritical、abort 的调用。
 // rea decompile_all
 // name: gc_mail_list
 // address: 0x41a1d8

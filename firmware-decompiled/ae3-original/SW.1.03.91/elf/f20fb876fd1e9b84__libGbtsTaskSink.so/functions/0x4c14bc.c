@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004bf92c、FUN_004c00bc。
 // rea decompile_all
 // name: dm_sync_acl_closed
 // address: 0x4c14bc

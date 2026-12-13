@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsConnectionDestroyReq 消息。
 // rea decompile_all
 // name: CsrTlsConnectionDestroyReqSer
 // address: 0x527db4

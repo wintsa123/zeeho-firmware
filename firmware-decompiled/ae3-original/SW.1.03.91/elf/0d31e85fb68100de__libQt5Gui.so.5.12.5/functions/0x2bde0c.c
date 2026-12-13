@@ -1,3 +1,4 @@
+// 功能：QTextCursor：检查是否具有 ComplexSelection。
 // rea decompile_all
 // name: QTextCursor::hasComplexSelection
 // address: 0x2bde0c

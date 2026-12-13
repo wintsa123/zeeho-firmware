@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_pm_wait_for_desired_state 的调用。
 // rea decompile_all
 // name: FUN_00135eb8
 // address: 0x135eb8

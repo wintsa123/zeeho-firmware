@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NAN 的调用。
 // rea decompile_all
 // name: FUN_0023d7c4
 // address: 0x23d7c4

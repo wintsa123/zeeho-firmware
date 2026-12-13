@@ -1,3 +1,4 @@
+// 功能：调用 h263GetPicHdr 并返回其结果。
 // rea decompile_all
 // name: h263GetPicHdr
 // address: 0x10ddc0

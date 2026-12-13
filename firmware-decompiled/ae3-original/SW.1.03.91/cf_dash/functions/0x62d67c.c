@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 Notifidata 日志“show fault dia”。
 // rea decompile_all
 // name: FUN_0062d67c
 // address: 0x62d67c

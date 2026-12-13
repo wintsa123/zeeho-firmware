@@ -1,3 +1,4 @@
+// 功能：发出 QStyleHints 的 useHoverEffectsChanged 信号。
 // rea decompile_all
 // name: QStyleHints::useHoverEffectsChanged
 // address: 0x3d5fbc

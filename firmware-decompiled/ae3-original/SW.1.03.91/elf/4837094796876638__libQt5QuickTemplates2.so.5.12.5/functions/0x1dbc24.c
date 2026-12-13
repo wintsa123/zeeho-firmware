@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 implicitContentWidthChanged 信号。
 // rea decompile_all
 // name: QQuickControl::implicitContentWidthChanged
 // address: 0x1dbc24

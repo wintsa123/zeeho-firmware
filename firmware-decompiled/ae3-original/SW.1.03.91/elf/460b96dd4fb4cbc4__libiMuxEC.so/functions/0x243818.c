@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DES_ecb3_encrypt 的调用。
 // rea decompile_all
 // name: FUN_00243818
 // address: 0x243818

@@ -1,3 +1,4 @@
+// 功能：处理 char 事件。
 // rea decompile_all
 // name: on_char
 // address: 0x108c58

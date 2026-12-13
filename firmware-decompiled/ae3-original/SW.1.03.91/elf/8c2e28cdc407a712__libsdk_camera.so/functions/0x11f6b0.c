@@ -1,3 +1,4 @@
+// 功能：构造 Rect 对象。
 // rea decompile_all
 // name: android::Rect::Rect
 // address: 0x11f6b0

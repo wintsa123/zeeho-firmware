@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Send_Set_AFH_Host_Channel_Classification 的调用。
 // rea decompile_all
 // name: profile_set_afhbad_range
 // address: 0x4c1894

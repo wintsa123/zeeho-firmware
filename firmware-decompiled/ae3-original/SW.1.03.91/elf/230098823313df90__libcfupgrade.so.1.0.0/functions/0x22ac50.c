@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exitSifOtaMode。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::exitSifOtaMode
 // address: 0x22ac50

@@ -1,3 +1,4 @@
+// 功能：QQuickStateOperation：设置 状态。
 // rea decompile_all
 // name: QQuickStateOperation::setState
 // address: 0x213160

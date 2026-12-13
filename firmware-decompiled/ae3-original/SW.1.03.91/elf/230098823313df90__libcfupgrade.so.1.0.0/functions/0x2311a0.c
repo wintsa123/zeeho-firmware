@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,UpgradeStatus>,std::_Select1st<std::pair<std::__cxx11::string_const,UpgradeStatus>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,UpgradeStatus>>>::_M_insert_<std::pair<std::__cxx11::string_const,UpgradeStatus>const&,std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,UpgradeStatus>,std::_Select1st<std::pair<std::__cxx11::string_const,UpgradeStatus>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,UpgradeStatus>>>::_Reuse_or_alloc_node>
 // address: 0x2311a0

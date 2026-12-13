@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_addr 的调用。
 // rea decompile_all
 // name: dladdr
 // address: 0x1016d8

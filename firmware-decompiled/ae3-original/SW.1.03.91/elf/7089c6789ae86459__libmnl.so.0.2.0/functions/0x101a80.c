@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnl_attr_next，不传入参数。
 // rea decompile_all
 // name: mnl_attr_next
 // address: 0x101a80

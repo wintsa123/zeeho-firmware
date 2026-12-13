@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLBuffer::QOpenGLBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLBuffer::QOpenGLBuffer
 // address: 0x2086a0

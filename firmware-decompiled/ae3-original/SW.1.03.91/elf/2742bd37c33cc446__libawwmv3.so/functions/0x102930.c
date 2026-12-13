@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1SkipData。
 // rea decompile_all
 // name: Vc1SkipData
 // address: 0x102930

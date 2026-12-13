@@ -1,3 +1,4 @@
+// 功能：QFontEngine：检查是否具有 UnreliableGlyphOutline。
 // rea decompile_all
 // name: QFontEngine::hasUnreliableGlyphOutline
 // address: 0x270a90

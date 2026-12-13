@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_device_info_by_addr、strstr 的调用。
 // rea decompile_all
 // name: hfp_get_cgmi_by_device_info
 // address: 0x307d64

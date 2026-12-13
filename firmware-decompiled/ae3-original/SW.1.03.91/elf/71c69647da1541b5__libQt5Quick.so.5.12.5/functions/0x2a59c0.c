@@ -1,3 +1,4 @@
+// 功能：QSGCompressedTextureFactory：创建 Texture。
 // rea decompile_all
 // name: QSGCompressedTextureFactory::createTexture
 // address: 0x2a59c0

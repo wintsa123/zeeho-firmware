@@ -1,3 +1,4 @@
+// 功能：发送 Reconfiguration。
 // rea decompile_all
 // name: sendReconfiguration
 // address: 0x2d728c

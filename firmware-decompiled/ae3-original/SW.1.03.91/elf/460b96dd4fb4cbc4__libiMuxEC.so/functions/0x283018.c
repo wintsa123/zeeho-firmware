@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: DES_set_key_unchecked
 // address: 0x283018

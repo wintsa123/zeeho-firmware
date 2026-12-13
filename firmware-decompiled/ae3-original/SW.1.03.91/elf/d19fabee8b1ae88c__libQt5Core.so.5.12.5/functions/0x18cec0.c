@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layoutAboutToBeChanged，不传入参数。
 // rea decompile_all
 // name: QAbstractItemModel::layoutAboutToBeChanged
 // address: 0x18cec0

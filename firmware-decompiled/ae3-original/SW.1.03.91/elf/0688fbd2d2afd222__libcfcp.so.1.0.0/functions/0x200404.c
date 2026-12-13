@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 end、base 的调用。
 // rea decompile_all
 // name: std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>::_M_erase
 // address: 0x200404

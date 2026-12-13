@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OPENSSL_cleanse。
 // rea decompile_all
 // name: FUN_001d3564
 // address: 0x1d3564

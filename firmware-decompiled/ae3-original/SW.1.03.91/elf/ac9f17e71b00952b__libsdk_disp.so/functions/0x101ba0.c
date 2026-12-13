@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aut_hwd_layer_sufaceview。
 // rea decompile_all
 // name: android::HwDisplay::aut_hwd_layer_sufaceview
 // address: 0x101ba0

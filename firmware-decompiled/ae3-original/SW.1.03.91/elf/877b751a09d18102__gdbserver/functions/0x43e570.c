@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _INIT_8。
 // rea decompile_all
 // name: FUN_0043e570
 // address: 0x43e570

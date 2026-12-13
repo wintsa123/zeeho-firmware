@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: lookup_cbp_prediction
 // address: 0x108a30

@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ParallelWorldAudioSource 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onParallelWorldAudioSource
 // address: 0x140348

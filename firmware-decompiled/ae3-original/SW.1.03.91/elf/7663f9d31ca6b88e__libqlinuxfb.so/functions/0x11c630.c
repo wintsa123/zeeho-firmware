@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSettings::beginGroup。
 // rea decompile_all
 // name: <EXTERNAL>::QSettings::beginGroup
 // address: 0x11c630

@@ -1,3 +1,4 @@
+// 功能：调用 strverscmp 并返回其结果。
 // rea decompile_all
 // name: versionsort64
 // address: 0x1991e0

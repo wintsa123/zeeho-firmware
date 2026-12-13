@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(param_1 + 0x11) >> 2 & 1 的值。
 // rea decompile_all
 // name: FUN_00ecdfb0
 // address: 0xecdfb0

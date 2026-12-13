@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_set_word、BN_CTX_start 的调用。
 // rea decompile_all
 // name: bn_mul_fixed_top
 // address: 0x298c88

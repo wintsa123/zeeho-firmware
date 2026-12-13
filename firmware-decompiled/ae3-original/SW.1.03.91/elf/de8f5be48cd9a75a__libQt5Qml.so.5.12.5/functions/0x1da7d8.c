@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Compiler::JSUnitGenerator::writeClass。
 // rea decompile_all
 // name: FUN_001da7d8
 // address: 0x1da7d8

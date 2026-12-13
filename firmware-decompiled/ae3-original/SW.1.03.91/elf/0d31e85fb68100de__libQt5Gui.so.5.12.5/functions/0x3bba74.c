@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 WrapMode。
 // rea decompile_all
 // name: QOpenGLTexture::setWrapMode
 // address: 0x3bba74

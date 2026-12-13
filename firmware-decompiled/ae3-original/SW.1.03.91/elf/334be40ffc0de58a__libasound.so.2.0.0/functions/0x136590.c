@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_hw_param_refine_near，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_hw_param_refine_near
 // address: 0x136590

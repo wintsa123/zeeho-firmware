@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queueFreeBuf。
 // rea decompile_all
 // name: CarbitECSDK::DataService::queueFreeBuf
 // address: 0x1e6db0

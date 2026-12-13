@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_puts、SSL_get_certificate 的调用。
 // rea decompile_all
 // name: FUN_0043f6a0
 // address: 0x43f6a0

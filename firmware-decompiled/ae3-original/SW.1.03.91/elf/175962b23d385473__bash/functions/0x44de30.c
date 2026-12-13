@@ -1,3 +1,4 @@
+// 功能：移除 unwind_protect。
 // rea decompile_all
 // name: remove_unwind_protect
 // address: 0x44de30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 out_of_range、_ITM_memcpyRnWt 的调用。
 // rea decompile_all
 // name: std::out_of_range::out_of_range(std::__cxx11::string_const&)
 // address: 0x1d42d0

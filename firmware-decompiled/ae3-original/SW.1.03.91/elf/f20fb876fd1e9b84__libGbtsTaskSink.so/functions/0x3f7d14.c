@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_copy_from_public_bd_addr、gettimeofday 的调用。
 // rea decompile_all
 // name: CsrBtCmSmLinkKeyRequestResHandler
 // address: 0x3f7d14

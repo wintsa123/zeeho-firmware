@@ -1,3 +1,4 @@
+// 功能：QTextBlockFormat：设置 TabPositions。
 // rea decompile_all
 // name: QTextBlockFormat::setTabPositions
 // address: 0x29b3c8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpn_sec_div_r_itch。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpn_sec_div_r_itch
 // address: 0x1081f0

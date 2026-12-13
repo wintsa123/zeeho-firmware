@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、vfprintf 的调用。
 // rea decompile_all
 // name: sys_error
 // address: 0x43678c

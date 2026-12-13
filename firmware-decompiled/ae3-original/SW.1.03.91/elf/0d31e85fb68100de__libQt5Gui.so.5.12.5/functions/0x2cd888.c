@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：设置 RawData。
 // rea decompile_all
 // name: QGlyphRun::setRawData
 // address: 0x2cd888

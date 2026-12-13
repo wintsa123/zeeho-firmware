@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_buffer_init，不传入参数。
 // rea decompile_all
 // name: _gnutls_buffer_init
 // address: 0x1316a0

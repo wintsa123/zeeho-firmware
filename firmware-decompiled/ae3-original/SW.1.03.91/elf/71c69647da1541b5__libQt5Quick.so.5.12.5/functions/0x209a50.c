@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prepareTransition。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::prepareTransition
 // address: 0x209a50

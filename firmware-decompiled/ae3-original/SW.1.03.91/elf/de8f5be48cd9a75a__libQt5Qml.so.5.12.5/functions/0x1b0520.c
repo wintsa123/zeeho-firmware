@@ -1,3 +1,4 @@
+// 功能：将调用转交给 namespaceContainsRegistrations。
 // rea decompile_all
 // name: QQmlMetaType::namespaceContainsRegistrations
 // address: 0x1b0520

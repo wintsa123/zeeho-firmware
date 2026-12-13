@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_vfscanf 的调用。
 // rea decompile_all
 // name: __isoc99_vsscanf
 // address: 0x15dcb8

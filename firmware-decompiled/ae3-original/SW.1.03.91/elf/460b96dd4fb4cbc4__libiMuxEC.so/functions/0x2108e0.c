@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_setup_read_buffer、memmove 的调用。
 // rea decompile_all
 // name: ssl3_read_n
 // address: 0x2108e0

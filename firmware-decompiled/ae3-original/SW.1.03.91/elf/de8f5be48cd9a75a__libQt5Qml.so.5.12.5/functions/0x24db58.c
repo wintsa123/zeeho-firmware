@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::WeakValue::WeakValue 的调用。
 // rea decompile_all
 // name: FUN_0024db58
 // address: 0x24db58

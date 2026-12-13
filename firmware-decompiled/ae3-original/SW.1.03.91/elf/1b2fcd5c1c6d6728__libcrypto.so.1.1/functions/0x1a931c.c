@@ -1,3 +1,4 @@
+// 功能：调用 BN_is_prime_fasttest_ex 并返回其结果。
 // rea decompile_all
 // name: BN_is_prime_ex
 // address: 0x1a931c

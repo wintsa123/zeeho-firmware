@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00112f68，不传入参数。
 // rea decompile_all
 // name: __gmpz_cdiv_q_2exp
 // address: 0x113100

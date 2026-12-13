@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 DM_HCI_SLAVE_PAGE_RESPONSE_TIMEOUT_IND_T 消息。
 // rea decompile_all
 // name: DM_HCI_SLAVE_PAGE_RESPONSE_TIMEOUT_IND_TDes
 // address: 0x452834

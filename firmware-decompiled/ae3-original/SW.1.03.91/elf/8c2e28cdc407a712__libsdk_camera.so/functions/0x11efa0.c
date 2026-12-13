@@ -1,3 +1,4 @@
+// 功能：调用 config_set_normalpicidx 并返回其结果。
 // rea decompile_all
 // name: config_set_normalpicidx
 // address: 0x11efa0

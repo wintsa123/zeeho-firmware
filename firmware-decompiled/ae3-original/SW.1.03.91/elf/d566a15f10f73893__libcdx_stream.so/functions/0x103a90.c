@@ -1,3 +1,4 @@
+// 功能：调用 TrimChar 并返回其结果。
 // rea decompile_all
 // name: TrimChar
 // address: 0x103a90

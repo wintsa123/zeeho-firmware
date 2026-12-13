@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_M_deallocate
 // address: 0x134010

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time 的调用。
 // rea decompile_all
 // name: FUN_00334d48
 // address: 0x334d48

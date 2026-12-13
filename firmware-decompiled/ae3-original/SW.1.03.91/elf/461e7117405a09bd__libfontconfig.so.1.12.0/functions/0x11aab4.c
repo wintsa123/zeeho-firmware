@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011a87c。
 // rea decompile_all
 // name: FcNameUnparse
 // address: 0x11aab4

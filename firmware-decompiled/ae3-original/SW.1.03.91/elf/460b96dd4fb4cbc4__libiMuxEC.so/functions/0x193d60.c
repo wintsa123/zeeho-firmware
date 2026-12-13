@@ -1,3 +1,4 @@
+// 功能：调用 X509_issuer_and_serial_cmp 并返回其结果。
 // rea decompile_all
 // name: X509_issuer_and_serial_cmp
 // address: 0x193d60

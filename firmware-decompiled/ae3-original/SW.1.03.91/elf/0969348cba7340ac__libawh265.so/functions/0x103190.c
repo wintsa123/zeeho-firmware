@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SHA1Transform。
 // rea decompile_all
 // name: SHA1Transform
 // address: 0x103190

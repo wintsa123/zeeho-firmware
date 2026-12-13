@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&DAT_00426cb0)[param_1] 的值。
 // rea decompile_all
 // name: QImage::toPixelFormat
 // address: 0x237a88

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 btphonedata 日志“Manager is NULL when rejecting waiting call”。
 // rea decompile_all
 // name: FUN_0061a488
 // address: 0x61a488

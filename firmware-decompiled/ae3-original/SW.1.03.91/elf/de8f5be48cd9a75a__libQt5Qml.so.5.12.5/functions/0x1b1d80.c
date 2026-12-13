@@ -1,3 +1,4 @@
+// 功能：String：创建 PropertyKeyImpl。
 // rea decompile_all
 // name: QV4::String::createPropertyKeyImpl
 // address: 0x1b1d80

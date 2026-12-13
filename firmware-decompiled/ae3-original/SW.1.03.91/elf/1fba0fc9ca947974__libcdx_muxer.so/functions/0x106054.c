@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 InitFsCacheThreadContext、InitFsSimpleCache 的调用。
 // rea decompile_all
 // name: CreateFsWriter
 // address: 0x106054

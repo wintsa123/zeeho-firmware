@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 parsIsAtEndOfParseString。
 // rea decompile_all
 // name: <EXTERNAL>::parsIsAtEndOfParseString
 // address: 0x101650

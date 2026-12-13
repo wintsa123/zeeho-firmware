@@ -1,3 +1,4 @@
+// 功能：TimePowerObserver：处理 SystemPowerStatus 事件。
 // rea decompile_all
 // name: mmi::time::TimePowerObserver::onSystemPowerStatus
 // address: 0x17972c

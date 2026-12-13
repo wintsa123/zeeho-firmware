@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 DownloadCarUuidLicense。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendDownloadCarUuidLicense
 // address: 0x216850

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScCmAclConnectIndRemoteBondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScCmAclConnectIndRemoteBondingS
 // address: 0x246050

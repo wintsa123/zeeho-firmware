@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_004b1070 的操作。
 // rea decompile_all
 // name: freeze_jobs_list
 // address: 0x43d980

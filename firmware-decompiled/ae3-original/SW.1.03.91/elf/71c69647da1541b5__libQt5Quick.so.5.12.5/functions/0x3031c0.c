@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 textDirection、setHAlign 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::determineHorizontalAlignment
 // address: 0x3031c0

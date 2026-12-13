@@ -1,3 +1,4 @@
+// 功能：调用 DSA_generate_key 并返回其结果。
 // rea decompile_all
 // name: DSA_generate_key
 // address: 0x18f0d0

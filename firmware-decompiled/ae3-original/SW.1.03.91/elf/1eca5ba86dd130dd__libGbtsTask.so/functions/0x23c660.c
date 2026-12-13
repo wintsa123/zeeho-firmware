@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtPacAuthenticateIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtPacAuthenticateIndSend
 // address: 0x23c660

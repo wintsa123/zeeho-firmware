@@ -1,3 +1,4 @@
+// 功能：QQuickDrawer：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickDrawer::metaObject
 // address: 0x1de49c

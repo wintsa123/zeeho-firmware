@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_is_zero、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: FUN_001dd808
 // address: 0x1dd808

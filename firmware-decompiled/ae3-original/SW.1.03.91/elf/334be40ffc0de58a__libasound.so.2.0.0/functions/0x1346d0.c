@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_query_chmaps_from_hw，不传入参数。
 // rea decompile_all
 // name: snd_pcm_query_chmaps_from_hw
 // address: 0x1346d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hueF，不传入参数。
 // rea decompile_all
 // name: QColor::hueF
 // address: 0x1e4ce0

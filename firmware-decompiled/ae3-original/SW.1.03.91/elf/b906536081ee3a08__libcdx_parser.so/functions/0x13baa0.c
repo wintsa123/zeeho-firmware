@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamSeek、CdxStreamTell 的调用。
 // rea decompile_all
 // name: GetTotalTimeFromHead
 // address: 0x13baa0

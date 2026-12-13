@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：禁用 DTC。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::disableDTC
 // address: 0x2292c0

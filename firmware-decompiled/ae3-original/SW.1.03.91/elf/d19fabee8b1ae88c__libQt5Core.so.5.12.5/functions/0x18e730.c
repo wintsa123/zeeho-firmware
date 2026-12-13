@@ -1,3 +1,4 @@
+// 功能：QUrl：设置 UserInfo。
 // rea decompile_all
 // name: QUrl::setUserInfo
 // address: 0x18e730

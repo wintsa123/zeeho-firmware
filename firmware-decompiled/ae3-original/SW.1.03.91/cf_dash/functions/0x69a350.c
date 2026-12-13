@@ -1,3 +1,4 @@
+// 功能：BTMusicPage：设置 ProgressText。
 // rea decompile_all
 // name: BTMusicPage::setProgressText
 // address: 0x69a350

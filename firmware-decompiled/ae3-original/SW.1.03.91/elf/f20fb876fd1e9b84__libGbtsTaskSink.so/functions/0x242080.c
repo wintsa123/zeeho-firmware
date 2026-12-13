@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtDhcpConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrBtDhcpConverterInit
 // address: 0x242080

@@ -1,3 +1,4 @@
+// 功能：_Rep：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::string::_Rep::_M_destroy
 // address: 0x1f24b4

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 8) 的值。
 // rea decompile_all
 // name: QPlatformBackingStore::backingStore
 // address: 0x3782e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStringRef::toDouble。
 // rea decompile_all
 // name: <EXTERNAL>::QStringRef::toDouble
 // address: 0x210520

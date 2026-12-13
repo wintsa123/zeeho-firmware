@@ -1,3 +1,4 @@
+// 功能：登记退出时的清理函数（__cxa_atexit）。
 // rea decompile_all
 // name: FUN_004023f8
 // address: 0x4023f8

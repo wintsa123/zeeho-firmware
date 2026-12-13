@@ -1,3 +1,4 @@
+// 功能：设置 sigchld_handler。
 // rea decompile_all
 // name: set_sigchld_handler
 // address: 0x43db5c

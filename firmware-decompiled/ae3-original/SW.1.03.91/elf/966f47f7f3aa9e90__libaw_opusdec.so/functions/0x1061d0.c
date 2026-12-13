@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_multistream_decoder_destroy。
 // rea decompile_all
 // name: opus_multistream_decoder_destroy
 // address: 0x1061d0

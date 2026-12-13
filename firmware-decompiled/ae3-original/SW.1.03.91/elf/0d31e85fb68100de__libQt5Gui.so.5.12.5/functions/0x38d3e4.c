@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QShaderGraph::createStatements。
 // rea decompile_all
 // name: FUN_0038d3e4
 // address: 0x38d3e4

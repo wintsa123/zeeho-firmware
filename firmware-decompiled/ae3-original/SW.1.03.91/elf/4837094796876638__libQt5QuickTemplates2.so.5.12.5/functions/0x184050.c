@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：设置 文本。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::setText
 // address: 0x184050

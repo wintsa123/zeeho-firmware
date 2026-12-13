@@ -1,3 +1,4 @@
+// 功能：vector：访问末尾元素。
 // rea decompile_all
 // name: std::vector<std::function<void(bool_const&)>,std::allocator<std::function<void(bool_const&)>>>::back
 // address: 0x1776d4

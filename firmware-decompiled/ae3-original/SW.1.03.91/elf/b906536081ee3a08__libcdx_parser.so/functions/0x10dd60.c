@@ -1,3 +1,4 @@
+// 功能：调用 matroska_parse_tracks 并返回其结果。
 // rea decompile_all
 // name: matroska_parse_tracks
 // address: 0x10dd60

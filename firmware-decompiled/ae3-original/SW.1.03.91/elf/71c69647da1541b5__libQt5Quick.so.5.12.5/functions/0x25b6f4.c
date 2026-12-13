@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPath::startXChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0025b6f4
 // address: 0x25b6f4

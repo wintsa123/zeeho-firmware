@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_disable_tty_signals、_rl_callback_data_alloc 的调用。
 // rea decompile_all
 // name: rl_quoted_insert
 // address: 0x1318e4

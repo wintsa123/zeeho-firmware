@@ -1,3 +1,4 @@
+// 功能：error_code：将对象转换为布尔值。
 // rea decompile_all
 // name: std::error_code::operator.cast.to.bool
 // address: 0x1f2038

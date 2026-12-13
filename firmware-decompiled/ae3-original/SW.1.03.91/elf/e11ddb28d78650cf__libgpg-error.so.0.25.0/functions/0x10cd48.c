@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010e8ec，不传入参数。
 // rea decompile_all
 // name: gpgrt_logv_prefix
 // address: 0x10cd48

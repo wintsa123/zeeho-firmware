@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prepare_memory。
 // rea decompile_all
 // name: asio::cancellation_slot::prepare_memory
 // address: 0x1e6850

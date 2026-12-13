@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mcheck 的调用。
 // rea decompile_all
 // name: mcheck_pedantic
 // address: 0x1765f0

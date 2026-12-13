@@ -1,3 +1,4 @@
+// 功能：设置 printf_file。
 // rea decompile_all
 // name: set_printf_file
 // address: 0x176080

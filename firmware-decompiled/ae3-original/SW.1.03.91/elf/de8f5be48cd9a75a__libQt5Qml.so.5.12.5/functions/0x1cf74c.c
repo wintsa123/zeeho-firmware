@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x9f] 的值。
 // rea decompile_all
 // name: QQmlJS::Lexer::prevTerminator
 // address: 0x1cf74c

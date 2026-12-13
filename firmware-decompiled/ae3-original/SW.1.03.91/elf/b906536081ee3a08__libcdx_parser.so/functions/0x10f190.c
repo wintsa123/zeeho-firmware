@@ -1,3 +1,4 @@
+// 功能：调用 AviClose 并返回其结果。
 // rea decompile_all
 // name: AviClose
 // address: 0x10f190

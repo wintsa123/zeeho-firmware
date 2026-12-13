@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_realloc、__gmpn_random2 的调用。
 // rea decompile_all
 // name: __gmpz_random2
 // address: 0x11baa0

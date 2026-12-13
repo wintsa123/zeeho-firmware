@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rename。
 // rea decompile_all
 // name: QFile::rename
 // address: 0x189660

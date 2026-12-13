@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlEngine::removeImageProvider。
 // rea decompile_all
 // name: FUN_002c42cc
 // address: 0x2c42cc

@@ -1,3 +1,4 @@
+// 功能：QQuickPageIndicator：设置 Interactive。
 // rea decompile_all
 // name: QQuickPageIndicator::setInteractive
 // address: 0x182e60

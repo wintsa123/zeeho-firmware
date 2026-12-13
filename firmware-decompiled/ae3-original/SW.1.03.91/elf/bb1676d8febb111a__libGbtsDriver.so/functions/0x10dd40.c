@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspTxMsgInit，不传入参数。
 // rea decompile_all
 // name: CsrAbcspTxMsgInit
 // address: 0x10dd40

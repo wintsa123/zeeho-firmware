@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：判断是否为 ValueType。
 // rea decompile_all
 // name: QQmlPropertyPrivate::isValueType
 // address: 0x2c9dec

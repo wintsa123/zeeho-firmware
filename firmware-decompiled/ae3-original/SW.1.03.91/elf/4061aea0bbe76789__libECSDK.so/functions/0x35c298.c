@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_open、_M_terminate_output 的调用。
 // rea decompile_all
 // name: std::filebuf::close
 // address: 0x35c298

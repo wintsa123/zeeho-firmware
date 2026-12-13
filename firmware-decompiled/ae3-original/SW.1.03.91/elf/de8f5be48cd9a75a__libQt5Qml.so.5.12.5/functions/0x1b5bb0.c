@@ -1,3 +1,4 @@
+// 功能：将调用转交给 refHandle。
 // rea decompile_all
 // name: QQmlType::refHandle
 // address: 0x1b5bb0

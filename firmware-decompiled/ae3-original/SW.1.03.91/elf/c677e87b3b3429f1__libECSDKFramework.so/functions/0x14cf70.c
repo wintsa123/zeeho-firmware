@@ -1,3 +1,4 @@
+// 功能：调用 pthread_rwlock_rdlock 并返回其结果。
 // rea decompile_all
 // name: ECMutex::shareLock
 // address: 0x14cf70

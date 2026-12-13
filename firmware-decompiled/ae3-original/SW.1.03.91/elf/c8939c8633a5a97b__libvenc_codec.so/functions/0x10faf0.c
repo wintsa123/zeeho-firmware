@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BitStreamFrameNum。
 // rea decompile_all
 // name: JpegValidBitStreamFrameNum
 // address: 0x10faf0

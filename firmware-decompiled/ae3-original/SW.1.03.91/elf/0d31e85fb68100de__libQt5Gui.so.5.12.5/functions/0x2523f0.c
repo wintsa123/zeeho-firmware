@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isNull、rect 的调用。
 // rea decompile_all
 // name: QPixmap::scroll
 // address: 0x2523f0

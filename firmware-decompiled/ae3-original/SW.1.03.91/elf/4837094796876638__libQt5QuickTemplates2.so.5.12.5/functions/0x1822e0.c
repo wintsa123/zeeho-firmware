@@ -1,3 +1,4 @@
+// 功能：QQuickStackView：设置 ReplaceExit。
 // rea decompile_all
 // name: QQuickStackView::setReplaceExit
 // address: 0x1822e0

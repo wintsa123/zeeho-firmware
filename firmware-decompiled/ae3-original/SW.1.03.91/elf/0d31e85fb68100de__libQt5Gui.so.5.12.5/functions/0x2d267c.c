@@ -1,3 +1,4 @@
+// 功能：QFontEngineQPF2：判断是否为 Valid。
 // rea decompile_all
 // name: QFontEngineQPF2::isValid
 // address: 0x2d267c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqrt、acos 的调用。
 // rea decompile_all
 // name: QBezier::shifted
 // address: 0x2e5910

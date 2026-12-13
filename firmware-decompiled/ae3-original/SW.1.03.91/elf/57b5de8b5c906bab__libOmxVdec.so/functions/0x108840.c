@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 postMessage、pthread_join 的调用。
 // rea decompile_all
 // name: __AwOmxVdecComponentDeinit
 // address: 0x108840

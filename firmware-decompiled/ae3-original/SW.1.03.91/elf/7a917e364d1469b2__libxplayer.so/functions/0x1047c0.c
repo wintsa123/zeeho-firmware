@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxKeyedVectorCreate。
 // rea decompile_all
 // name: <EXTERNAL>::CdxKeyedVectorCreate
 // address: 0x1047c0

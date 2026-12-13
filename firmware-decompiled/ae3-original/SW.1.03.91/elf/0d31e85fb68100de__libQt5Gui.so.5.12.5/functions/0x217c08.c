@@ -1,3 +1,4 @@
+// 功能：析构 QHoverEvent 对象。
 // rea decompile_all
 // name: QHoverEvent::~QHoverEvent
 // address: 0x217c08

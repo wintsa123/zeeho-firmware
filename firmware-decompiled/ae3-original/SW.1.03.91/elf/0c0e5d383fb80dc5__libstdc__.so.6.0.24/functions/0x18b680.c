@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wcscmp。
 // rea decompile_all
 // name: <EXTERNAL>::wcscmp
 // address: 0x18b680

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmap、munmap 的调用。
 // rea decompile_all
 // name: FUN_00357de4
 // address: 0x357de4

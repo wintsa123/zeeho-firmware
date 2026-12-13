@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度。
 // rea decompile_all
 // name: CsrMessageCsrUint16CsrCharStringSizeof
 // address: 0x5337e4

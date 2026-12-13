@@ -1,3 +1,4 @@
+// 功能：QParallelAnimationGroup：更新 状态。
 // rea decompile_all
 // name: QParallelAnimationGroup::updateState
 // address: 0x19b2c8

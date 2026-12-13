@@ -1,3 +1,4 @@
+// 功能：发出 QInputMethod 的 inputItemClipRectangleChanged 信号。
 // rea decompile_all
 // name: QInputMethod::inputItemClipRectangleChanged
 // address: 0x21cb70

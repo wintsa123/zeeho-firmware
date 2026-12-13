@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 stifle_history。
 // rea decompile_all
 // name: <EXTERNAL>::stifle_history
 // address: 0x402180

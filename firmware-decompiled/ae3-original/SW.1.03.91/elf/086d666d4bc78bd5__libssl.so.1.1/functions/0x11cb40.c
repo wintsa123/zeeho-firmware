@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 COMP_CTX_free。
 // rea decompile_all
 // name: <EXTERNAL>::COMP_CTX_free
 // address: 0x11cb40

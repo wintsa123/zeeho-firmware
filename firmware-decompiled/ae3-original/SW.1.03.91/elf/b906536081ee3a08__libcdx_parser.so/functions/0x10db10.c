@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetVtsMemory。
 // rea decompile_all
 // name: SetVtsMemory
 // address: 0x10db10

@@ -1,3 +1,4 @@
+// 功能：QQuickButton：判断是否为 Highlighted。
 // rea decompile_all
 // name: QQuickButton::isHighlighted
 // address: 0x194c54

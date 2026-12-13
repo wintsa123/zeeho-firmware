@@ -1,3 +1,4 @@
+// 功能：判断是否为 hfp_connected。
 // rea decompile_all
 // name: is_hfp_connected
 // address: 0x302d70

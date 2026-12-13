@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>&&,cfcp_adv_channel_t&&>::_Tuple_impl<std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>,cfcp_adv_channel_t,void>
 // address: 0x1f07ec

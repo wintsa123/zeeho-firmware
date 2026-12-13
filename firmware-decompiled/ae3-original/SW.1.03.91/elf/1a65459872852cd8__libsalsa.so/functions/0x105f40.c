@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_channel_area_addr 的调用。
 // rea decompile_all
 // name: area_copy_4bit
 // address: 0x105f40

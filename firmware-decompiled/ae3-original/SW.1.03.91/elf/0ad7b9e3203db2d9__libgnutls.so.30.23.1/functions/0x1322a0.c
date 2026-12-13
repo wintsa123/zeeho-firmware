@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_record_can_use_length_hiding、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_record_send_range
 // address: 0x1322a0

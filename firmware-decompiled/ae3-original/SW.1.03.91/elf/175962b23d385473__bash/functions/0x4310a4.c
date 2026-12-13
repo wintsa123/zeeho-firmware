@@ -1,3 +1,4 @@
+// 功能：查找 variable。
 // rea decompile_all
 // name: find_variable
 // address: 0x4310a4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setSystemTime、std::__atomic_base::operator_cast_to_unsigned_char 的调用。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::processTimeInfo
 // address: 0x178708

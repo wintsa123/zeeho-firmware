@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::istream::_M_extract<unsigned_long_long>
 // address: 0x189150

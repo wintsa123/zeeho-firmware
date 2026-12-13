@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenuBarItem 的 triggered 信号。
 // rea decompile_all
 // name: QQuickMenuBarItem::triggered
 // address: 0x1df608

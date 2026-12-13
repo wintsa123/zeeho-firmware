@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012a7d4。
 // rea decompile_all
 // name: mnt_get_fstab_path
 // address: 0x11c940

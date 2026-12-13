@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 resetViewData、QQuickItem::childItems 的调用。
 // rea decompile_all
 // name: QQuickTumblerPrivate::determineViewType
 // address: 0x1d8314

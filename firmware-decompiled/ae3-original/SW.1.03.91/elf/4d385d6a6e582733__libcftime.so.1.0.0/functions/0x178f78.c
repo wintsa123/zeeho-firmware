@@ -1,3 +1,4 @@
+// 功能：TimeManagerService：处理 PowerStatusChange。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::handlePowerStatusChange
 // address: 0x178f78

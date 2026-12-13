@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_dec_icdf 的调用。
 // rea decompile_all
 // name: silk_stereo_decode_mid_only
 // address: 0x124598

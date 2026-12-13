@@ -1,3 +1,4 @@
+// 功能：QQmlContextData：清除 Context。
 // rea decompile_all
 // name: QQmlContextData::clearContext
 // address: 0x1aed40

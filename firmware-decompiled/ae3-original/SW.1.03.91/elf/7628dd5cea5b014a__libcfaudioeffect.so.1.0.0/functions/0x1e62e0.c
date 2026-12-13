@@ -1,3 +1,4 @@
+// 功能：vector：返回起始迭代器。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::begin
 // address: 0x1e62e0

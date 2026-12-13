@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002e37ac。
 // rea decompile_all
 // name: QObject::dumpObjectTree
 // address: 0x2e39e8

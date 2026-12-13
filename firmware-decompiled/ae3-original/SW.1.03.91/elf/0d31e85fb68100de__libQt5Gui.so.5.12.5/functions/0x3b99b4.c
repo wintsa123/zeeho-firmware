@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：检查是否具有 Feature。
 // rea decompile_all
 // name: QOpenGLTexture::hasFeature
 // address: 0x3b99b4

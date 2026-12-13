@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextArea 的 leftInsetChanged 信号。
 // rea decompile_all
 // name: QQuickTextArea::leftInsetChanged
 // address: 0x1e7960

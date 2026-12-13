@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPointerHandler 的 grabChanged 信号。
 // rea decompile_all
 // name: QQuickPointerHandler::grabChanged
 // address: 0x3bdba8

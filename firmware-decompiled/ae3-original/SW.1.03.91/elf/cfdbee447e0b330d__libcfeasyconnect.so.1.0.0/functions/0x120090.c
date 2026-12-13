@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::weak_ptr<mmi::easy::IEasyConnectObserver>>::destroy<std::weak_ptr<mmi::easy::IEasyConnectObserver>>
 // address: 0x120090

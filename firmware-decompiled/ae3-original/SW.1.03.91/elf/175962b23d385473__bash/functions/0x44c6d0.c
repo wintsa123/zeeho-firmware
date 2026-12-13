@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 save_pipestatus_array、strlen 的调用。
 // rea decompile_all
 // name: run_exit_trap
 // address: 0x44c6d0

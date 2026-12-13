@@ -1,3 +1,4 @@
+// 功能：vector：按下标访问元素。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::SubFileInfo,std::allocator<mmi::upgrade::SubFileInfo>>::operator[]
 // address: 0x2c96cc

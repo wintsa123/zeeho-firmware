@@ -1,3 +1,4 @@
+// 功能：构造 _State_baseV2 对象。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::_State_baseV2
 // address: 0x1615a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_RESP_verify_response。
 // rea decompile_all
 // name: <EXTERNAL>::TS_RESP_verify_response
 // address: 0x41d810

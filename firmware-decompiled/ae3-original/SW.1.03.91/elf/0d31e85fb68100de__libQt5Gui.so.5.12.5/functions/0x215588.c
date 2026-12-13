@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x90) 的值。
 // rea decompile_all
 // name: QOffscreenSurface::screen
 // address: 0x215588

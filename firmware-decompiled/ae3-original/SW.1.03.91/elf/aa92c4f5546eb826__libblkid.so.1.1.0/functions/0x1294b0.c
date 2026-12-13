@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、getpid 的调用。
 // rea decompile_all
 // name: FUN_001294b0
 // address: 0x1294b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileInfo::QFileInfo、QFileInfo::canonicalFilePath 的调用。
 // rea decompile_all
 // name: QJSEngine::importModule
 // address: 0x21197c

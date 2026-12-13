@@ -1,3 +1,4 @@
+// 功能：构造 QEnterEvent 对象。
 // rea decompile_all
 // name: QEnterEvent::QEnterEvent
 // address: 0x1e5e30

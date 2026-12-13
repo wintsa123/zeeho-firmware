@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_set_leaked。
 // rea decompile_all
 // name: std::wstring::_Rep::_M_set_leaked
 // address: 0x196410

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param_1 & 0xf 分派处理分支。
 // rea decompile_all
 // name: FUN_0049f510
 // address: 0x49f510

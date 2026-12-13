@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickProgressBar::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickProgressBar::accessibleRole
 // address: 0x1304f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sub_select_update_idx 的调用。
 // rea decompile_all
 // name: SubExternalReset
 // address: 0x10b834

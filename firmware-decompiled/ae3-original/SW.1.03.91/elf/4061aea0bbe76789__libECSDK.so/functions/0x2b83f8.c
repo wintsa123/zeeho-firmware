@@ -1,3 +1,4 @@
+// 功能：启动 Select。
 // rea decompile_all
 // name: startSelect
 // address: 0x2b83f8

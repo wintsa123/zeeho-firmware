@@ -1,3 +1,4 @@
+// 功能：QContinuingAnimationGroupJob：更新 Direction。
 // rea decompile_all
 // name: QContinuingAnimationGroupJob::updateDirection
 // address: 0x332270

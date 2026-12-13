@@ -1,3 +1,4 @@
+// 功能：将调用转交给 secure_getenv，不传入参数。
 // rea decompile_all
 // name: ossl_safe_getenv
 // address: 0x2827e0

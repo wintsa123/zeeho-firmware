@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：写入 Header。
 // rea decompile_all
 // name: QPdfEnginePrivate::writeHeader
 // address: 0x1e6e70

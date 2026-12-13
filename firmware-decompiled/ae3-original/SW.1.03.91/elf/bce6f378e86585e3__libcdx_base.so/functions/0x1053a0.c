@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、pthread_mutexattr_init 的调用。
 // rea decompile_all
 // name: PoolNodeCreate
 // address: 0x1053a0

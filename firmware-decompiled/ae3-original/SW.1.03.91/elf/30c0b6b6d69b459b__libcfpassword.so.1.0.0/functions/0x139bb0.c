@@ -1,3 +1,4 @@
+// 功能：unordered_map：移除指定元素。
 // rea decompile_all
 // name: std::unordered_map<unsigned_char,std::shared_ptr<mmi::password::IVerifyCallback>,std::hash<unsigned_char>,std::equal_to<unsigned_char>,std::allocator<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>>>::erase
 // address: 0x139bb0

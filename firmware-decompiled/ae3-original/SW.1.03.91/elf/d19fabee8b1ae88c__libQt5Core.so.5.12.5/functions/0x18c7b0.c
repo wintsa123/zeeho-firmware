@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeThreadCount。
 // rea decompile_all
 // name: QThreadPoolPrivate::activeThreadCount
 // address: 0x18c7b0

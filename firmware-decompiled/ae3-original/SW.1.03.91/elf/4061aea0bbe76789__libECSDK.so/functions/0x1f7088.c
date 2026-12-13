@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：查询 PageList。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::queryPageList
 // address: 0x1f7088

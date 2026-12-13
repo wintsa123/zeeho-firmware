@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMimeData::hasHtml，不传入参数。
 // rea decompile_all
 // name: FUN_0033afe8
 // address: 0x33afe8

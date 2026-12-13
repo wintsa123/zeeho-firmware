@@ -1,3 +1,4 @@
+// 功能：将 1 写入 param_1 偏移 0x14 处的字段。
 // rea decompile_all
 // name: FUN_0033d2c0
 // address: 0x33d2c0

@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x20 处的字段。
 // rea decompile_all
 // name: std::ios::rdstate
 // address: 0x10380b0

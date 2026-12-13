@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::QObjectWrapper::getQmlProperty。
 // rea decompile_all
 // name: FUN_0025a0fc
 // address: 0x25a0fc

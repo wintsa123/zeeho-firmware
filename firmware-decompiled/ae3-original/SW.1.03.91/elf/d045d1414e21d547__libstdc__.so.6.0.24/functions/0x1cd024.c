@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001ccb70。
 // rea decompile_all
 // name: std::__distance<__gnu_cxx::__normal_iterator<std::Catalog_info**,std::vector<std::Catalog_info*,std::allocator<std::Catalog_info*>>>>
 // address: 0x1cd024

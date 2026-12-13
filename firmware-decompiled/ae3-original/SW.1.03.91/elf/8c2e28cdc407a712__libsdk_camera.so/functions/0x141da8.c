@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 GPSAltitude。
 // rea decompile_all
 // name: android::CallbackNotifier::setGPSAltitude
 // address: 0x141da8

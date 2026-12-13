@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_deflateInit2_。
 // rea decompile_all
 // name: z_deflateInit_
 // address: 0x21091c

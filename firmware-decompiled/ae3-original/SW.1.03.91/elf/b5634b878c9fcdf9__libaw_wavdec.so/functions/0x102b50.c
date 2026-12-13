@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVaw_clip_int16，不传入参数。
 // rea decompile_all
 // name: AudioWAVaw_clip_int16
 // address: 0x102b50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointer_to。
 // rea decompile_all
 // name: std::pointer_traits<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,bool>,false>*>::pointer_to
 // address: 0x1834c0

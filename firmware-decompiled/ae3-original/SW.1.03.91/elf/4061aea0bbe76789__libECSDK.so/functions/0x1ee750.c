@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_Hash。
 // rea decompile_all
 // name: ECSDK_MARKUP::x_Hash
 // address: 0x1ee750

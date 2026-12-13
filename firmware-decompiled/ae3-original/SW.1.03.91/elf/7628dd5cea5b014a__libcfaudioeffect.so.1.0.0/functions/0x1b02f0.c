@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_equals。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<mmi::audio::AudioEffectType,std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>,std::__detail::_Select1st,std::equal_to<mmi::audio::AudioEffectType>,unsigned_long,false>::_S_equals
 // address: 0x1b02f0

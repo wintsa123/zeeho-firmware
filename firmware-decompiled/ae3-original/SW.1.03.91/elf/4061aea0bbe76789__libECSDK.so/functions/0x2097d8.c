@@ -1,3 +1,4 @@
+// 功能：DataService：读取 FrameBufSize。
 // rea decompile_all
 // name: CarbitECSDK::DataService::getFrameBufSize
 // address: 0x2097d8

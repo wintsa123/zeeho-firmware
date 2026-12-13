@@ -1,3 +1,4 @@
+// 功能：CameraHardware：解析 focus_areas。
 // rea decompile_all
 // name: android::CameraHardware::parse_focus_areas
 // address: 0x13d7b8

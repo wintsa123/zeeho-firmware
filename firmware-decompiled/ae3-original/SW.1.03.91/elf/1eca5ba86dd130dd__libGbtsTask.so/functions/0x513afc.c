@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAmAudioPathAddSinkCfm 消息。
 // rea decompile_all
 // name: CsrAmAudioPathAddSinkCfmSer
 // address: 0x513afc

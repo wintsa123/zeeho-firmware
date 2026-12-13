@@ -1,3 +1,4 @@
+// 功能：调用 Vc1SetDeblockBuffer 并返回其结果。
 // rea decompile_all
 // name: Vc1SetDeblockBuffer
 // address: 0x102760

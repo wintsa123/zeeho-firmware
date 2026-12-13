@@ -1,3 +1,4 @@
+// 功能：QQuickScaleAnimator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickScaleAnimator::metaObject
 // address: 0x24fa50

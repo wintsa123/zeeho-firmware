@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgSetVolumeRes 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgSetVolumeResSer
 // address: 0x41e050

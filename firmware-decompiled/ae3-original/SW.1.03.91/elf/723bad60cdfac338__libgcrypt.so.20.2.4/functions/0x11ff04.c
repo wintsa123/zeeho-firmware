@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_md_is_enabled。
 // rea decompile_all
 // name: FUN_0011ff04
 // address: 0x11ff04

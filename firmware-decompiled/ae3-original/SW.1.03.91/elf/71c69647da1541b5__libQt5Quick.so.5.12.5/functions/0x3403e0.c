@@ -1,3 +1,4 @@
+// 功能：QQuickWindowQmlImpl：设置 Visibility。
 // rea decompile_all
 // name: QQuickWindowQmlImpl::setVisibility
 // address: 0x3403e0

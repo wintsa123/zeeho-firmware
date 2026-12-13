@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error 的调用。
 // rea decompile_all
 // name: CMS_RecipientInfo_kari_get0_reks
 // address: 0x27f120

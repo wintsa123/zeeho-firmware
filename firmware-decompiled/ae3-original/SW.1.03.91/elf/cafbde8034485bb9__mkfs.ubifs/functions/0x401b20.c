@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 uuid_unparse_upper。
 // rea decompile_all
 // name: <EXTERNAL>::uuid_unparse_upper
 // address: 0x401b20

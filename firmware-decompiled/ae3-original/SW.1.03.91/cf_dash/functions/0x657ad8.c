@@ -1,3 +1,4 @@
+// 功能：处理 CallOutPage 的 IgnoreCall 槽调用。
 // rea decompile_all
 // name: CallOutPage::slotsIgnoreCall
 // address: 0x657ad8

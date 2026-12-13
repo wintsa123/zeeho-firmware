@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_DigestedData_do_final，不传入参数。
 // rea decompile_all
 // name: cms_DigestedData_do_final
 // address: 0x191e40

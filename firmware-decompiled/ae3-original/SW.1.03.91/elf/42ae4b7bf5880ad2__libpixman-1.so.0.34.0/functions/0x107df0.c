@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_rasterize_edges，不传入参数。
 // rea decompile_all
 // name: pixman_rasterize_edges
 // address: 0x107df0

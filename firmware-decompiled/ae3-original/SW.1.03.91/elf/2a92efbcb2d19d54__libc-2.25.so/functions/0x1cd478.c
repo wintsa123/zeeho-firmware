@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sgetspent_r、realloc 的调用。
 // rea decompile_all
 // name: sgetspent
 // address: 0x1cd478

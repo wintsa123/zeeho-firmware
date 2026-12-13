@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qgetenv、QLibraryInfo::location 的调用。
 // rea decompile_all
 // name: QPlatformFontDatabase::fontDir
 // address: 0x2d3bb0

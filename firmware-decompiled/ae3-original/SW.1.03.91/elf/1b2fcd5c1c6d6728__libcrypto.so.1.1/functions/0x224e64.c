@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EVP_PKEY_get0
 // address: 0x224e64

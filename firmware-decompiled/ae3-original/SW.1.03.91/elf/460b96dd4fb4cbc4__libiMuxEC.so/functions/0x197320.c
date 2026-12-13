@@ -1,3 +1,4 @@
+// 功能：调用 PKCS12_pbe_crypt 并返回其结果。
 // rea decompile_all
 // name: PKCS12_pbe_crypt
 // address: 0x197320

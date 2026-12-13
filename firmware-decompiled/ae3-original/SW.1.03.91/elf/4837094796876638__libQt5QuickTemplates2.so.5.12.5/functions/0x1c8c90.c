@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x1f8) 的值。
 // rea decompile_all
 // name: QQuickStackView::currentItem
 // address: 0x1c8c90

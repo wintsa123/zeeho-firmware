@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrMemCpy 消息。
 // rea decompile_all
 // name: CsrMemCpySer
 // address: 0x23d8d0

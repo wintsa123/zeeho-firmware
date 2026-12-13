@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogMsgWithLevel、SetNewRData 的调用。
 // rea decompile_all
 // name: uDNS_UpdateRecord
 // address: 0x288488

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_default_setting。
 // rea decompile_all
 // name: <EXTERNAL>::set_default_setting
 // address: 0x11ad90

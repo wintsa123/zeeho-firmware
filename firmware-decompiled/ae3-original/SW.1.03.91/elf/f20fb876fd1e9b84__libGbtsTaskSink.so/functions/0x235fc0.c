@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScPairingSuccessUpdateDeviceReset，不传入参数。
 // rea decompile_all
 // name: CsrBtScPairingSuccessUpdateDeviceReset
 // address: 0x235fc0

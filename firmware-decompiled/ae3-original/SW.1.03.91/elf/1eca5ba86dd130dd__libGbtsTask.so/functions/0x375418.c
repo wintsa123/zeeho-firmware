@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtPbGetFolderId、CsrBtPacSetBackFolderCfmSend 的调用。
 // rea decompile_all
 // name: CsrBtPacSetBackFolderReqHandler
 // address: 0x375418

@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：查询 Items。
 // rea decompile_all
 // name: QUrlQuery::queryItems
 // address: 0x2742ec

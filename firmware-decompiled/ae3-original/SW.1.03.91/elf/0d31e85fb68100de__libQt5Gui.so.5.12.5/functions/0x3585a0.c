@@ -1,3 +1,4 @@
+// 功能：QPdfWriter：设置 PdfVersion。
 // rea decompile_all
 // name: QPdfWriter::setPdfVersion
 // address: 0x3585a0

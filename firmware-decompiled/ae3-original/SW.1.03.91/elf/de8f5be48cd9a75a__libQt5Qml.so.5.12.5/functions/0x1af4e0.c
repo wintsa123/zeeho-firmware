@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isError。
 // rea decompile_all
 // name: QQmlIncubator::isError
 // address: 0x1af4e0

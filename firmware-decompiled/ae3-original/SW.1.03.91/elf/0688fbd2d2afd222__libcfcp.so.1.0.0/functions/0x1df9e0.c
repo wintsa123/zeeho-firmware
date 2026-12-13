@@ -1,3 +1,4 @@
+// 功能：vector：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>::max_size
 // address: 0x1df9e0

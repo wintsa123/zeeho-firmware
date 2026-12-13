@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hw_Send_HCI_Disconnect，不传入参数。
 // rea decompile_all
 // name: hw_Send_HCI_Disconnect
 // address: 0x10dab0

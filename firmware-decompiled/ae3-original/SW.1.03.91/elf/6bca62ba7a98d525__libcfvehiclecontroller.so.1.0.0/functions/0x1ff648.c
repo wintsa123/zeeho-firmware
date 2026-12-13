@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 SuspensionSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifySuspensionSettingChanged
 // address: 0x1ff648

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmClearEventFilterReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtSdSearchClearCodFilter
 // address: 0x3e1904

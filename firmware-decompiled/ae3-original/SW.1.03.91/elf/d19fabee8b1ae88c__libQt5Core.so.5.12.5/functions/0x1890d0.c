@@ -1,3 +1,4 @@
+// 功能：析构 QTextStream 对象。
 // rea decompile_all
 // name: QTextStream::~QTextStream
 // address: 0x1890d0

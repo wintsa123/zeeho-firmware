@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIODevice::peek。
 // rea decompile_all
 // name: <EXTERNAL>::QIODevice::peek
 // address: 0x1051c0

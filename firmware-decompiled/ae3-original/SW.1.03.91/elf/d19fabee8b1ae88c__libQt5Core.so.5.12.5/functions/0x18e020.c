@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lock。
 // rea decompile_all
 // name: QLockFile::lock
 // address: 0x18e020

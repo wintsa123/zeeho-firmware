@@ -1,3 +1,4 @@
+// 功能：发送 Brsf。
 // rea decompile_all
 // name: sendBrsf
 // address: 0x3b412c

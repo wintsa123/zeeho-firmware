@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapcAbortCfm 消息。
 // rea decompile_all
 // name: CsrBtMapcAbortCfmDes
 // address: 0x4964b8

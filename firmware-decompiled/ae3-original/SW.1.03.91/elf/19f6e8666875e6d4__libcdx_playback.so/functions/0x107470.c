@@ -1,3 +1,4 @@
+// 功能：调用 BaseCompContinue 并返回其结果。
 // rea decompile_all
 // name: BaseCompContinue
 // address: 0x107470

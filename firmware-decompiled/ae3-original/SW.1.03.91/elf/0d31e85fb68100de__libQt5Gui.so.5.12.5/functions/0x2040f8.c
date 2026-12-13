@@ -1,3 +1,4 @@
+// 功能：QPlatformClipboard：设置 MimeData。
 // rea decompile_all
 // name: QPlatformClipboard::setMimeData
 // address: 0x2040f8

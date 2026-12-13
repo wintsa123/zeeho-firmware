@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFPromise<mmi::wifi::P2pGoProfile>,std::allocator<mmi::utils::CFPromise<mmi::wifi::P2pGoProfile>>>
 // address: 0x1a521c

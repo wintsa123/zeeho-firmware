@@ -1,3 +1,4 @@
+// 功能：vector：返回当前容量。
 // rea decompile_all
 // name: std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::capacity
 // address: 0x123748

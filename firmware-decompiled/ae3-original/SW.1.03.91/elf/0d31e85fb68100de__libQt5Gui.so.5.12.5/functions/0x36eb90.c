@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qPolyline。
 // rea decompile_all
 // name: FUN_0036eb90
 // address: 0x36eb90

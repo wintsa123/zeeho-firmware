@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtGattFindInclServicesReq 消息。
 // rea decompile_all
 // name: CsrBtGattFindInclServicesReqDes
 // address: 0x46ad50

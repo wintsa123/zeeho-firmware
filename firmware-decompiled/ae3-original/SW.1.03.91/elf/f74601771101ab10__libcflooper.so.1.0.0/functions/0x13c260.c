@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node_base 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node_base::_Hash_node_base
 // address: 0x13c260

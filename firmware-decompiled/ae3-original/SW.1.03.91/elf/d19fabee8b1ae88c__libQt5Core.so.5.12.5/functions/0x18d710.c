@@ -1,3 +1,4 @@
+// 功能：QTimerInfoList：更新 CurrentTime。
 // rea decompile_all
 // name: QTimerInfoList::updateCurrentTime
 // address: 0x18d710

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x1dc 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glProgramUniformMatrix3fv
 // address: 0x26f080

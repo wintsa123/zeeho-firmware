@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::cursorRectangle。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::cursorRectangle
 // address: 0x182400

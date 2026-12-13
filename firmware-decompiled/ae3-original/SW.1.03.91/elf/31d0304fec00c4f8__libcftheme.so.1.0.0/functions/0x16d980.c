@@ -1,3 +1,4 @@
+// 功能：DownloadTask：读取 Progress。
 // rea decompile_all
 // name: DownloadTask::getProgress
 // address: 0x16d980

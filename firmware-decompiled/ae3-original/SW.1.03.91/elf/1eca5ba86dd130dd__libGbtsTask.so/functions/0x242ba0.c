@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CH_DataTxBasic，不传入参数。
 // rea decompile_all
 // name: CH_DataTxBasic
 // address: 0x242ba0

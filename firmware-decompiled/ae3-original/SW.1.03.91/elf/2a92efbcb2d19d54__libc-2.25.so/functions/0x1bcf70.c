@@ -1,3 +1,4 @@
+// 功能：从文件描述符读取数据。
 // rea decompile_all
 // name: read
 // address: 0x1bcf70

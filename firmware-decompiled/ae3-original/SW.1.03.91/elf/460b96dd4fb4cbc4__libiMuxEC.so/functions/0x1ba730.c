@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<CarbitECSDK::imuxUsbDevice,std::allocator<CarbitECSDK::imuxUsbDevice>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
 // address: 0x1ba730

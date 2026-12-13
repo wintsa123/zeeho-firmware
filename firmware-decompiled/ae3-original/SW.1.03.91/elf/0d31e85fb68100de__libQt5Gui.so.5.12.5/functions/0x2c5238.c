@@ -1,3 +1,4 @@
+// 功能：QTextTable：追加 Rows。
 // rea decompile_all
 // name: QTextTable::appendRows
 // address: 0x2c5238

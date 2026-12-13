@@ -1,3 +1,4 @@
+// 功能：IMUManager：注册 Observer。
 // rea decompile_all
 // name: mmi::imu::IMUManager::registerObserver
 // address: 0x131e98

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 readyRead。
 // rea decompile_all
 // name: QNonContiguousByteDevice::readyRead
 // address: 0x18dfc0

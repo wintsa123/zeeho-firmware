@@ -1,3 +1,4 @@
+// 功能：Mp3ToHexExecutor：检查 AddressAlign。
 // rea decompile_all
 // name: mmi::audio::Mp3ToHexExecutor::checkAddressAlign
 // address: 0x1ebe5c

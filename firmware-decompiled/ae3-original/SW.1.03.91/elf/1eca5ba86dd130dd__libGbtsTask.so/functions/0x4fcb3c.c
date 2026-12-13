@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdpCreateUint16DataElement、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtUtilSdpCreateUint16String
 // address: 0x4fcb3c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x106。
 // rea decompile_all
 // name: QLocale::countryToString
 // address: 0x1e0784

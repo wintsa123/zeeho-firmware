@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale::QLocale 的调用。
 // rea decompile_all
 // name: QPlatformInputContext::locale
 // address: 0x1fe15c

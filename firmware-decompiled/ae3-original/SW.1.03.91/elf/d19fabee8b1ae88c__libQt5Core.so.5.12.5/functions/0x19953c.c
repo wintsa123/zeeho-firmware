@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSequentialAnimationGroup::updateCurrentTime。
 // rea decompile_all
 // name: FUN_0019953c
 // address: 0x19953c

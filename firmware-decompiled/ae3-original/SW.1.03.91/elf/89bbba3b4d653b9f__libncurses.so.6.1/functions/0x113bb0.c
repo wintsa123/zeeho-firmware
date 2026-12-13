@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curs_set_sp，不传入参数。
 // rea decompile_all
 // name: curs_set_sp
 // address: 0x113bb0

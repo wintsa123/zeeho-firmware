@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timer_start，不传入参数。
 // rea decompile_all
 // name: timer_start
 // address: 0x2448a0

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 100 处的字段。
 // rea decompile_all
 // name: SSL_in_init
 // address: 0x1433e8

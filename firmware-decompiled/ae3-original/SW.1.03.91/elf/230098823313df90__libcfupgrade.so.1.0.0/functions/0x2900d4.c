@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 UpgradePhase。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getUpgradePhase
 // address: 0x2900d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、QGuiApplication::platformName 的调用。
 // rea decompile_all
 // name: FUN_0012074c
 // address: 0x12074c

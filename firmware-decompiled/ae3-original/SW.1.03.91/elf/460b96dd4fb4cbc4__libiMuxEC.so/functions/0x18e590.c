@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sk_deep_copy，不传入参数。
 // rea decompile_all
 // name: sk_deep_copy
 // address: 0x18e590

@@ -1,3 +1,4 @@
+// 功能：QBasicDrag：禁用 EventFilter。
 // rea decompile_all
 // name: QBasicDrag::disableEventFilter
 // address: 0x1df760

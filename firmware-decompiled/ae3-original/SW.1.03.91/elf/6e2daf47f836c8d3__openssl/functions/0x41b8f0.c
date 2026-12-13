@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_INTEGER_free。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_INTEGER_free
 // address: 0x41b8f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_object_get_msgtype、nl_cache_include 的调用。
 // rea decompile_all
 // name: FUN_001093d4
 // address: 0x1093d4

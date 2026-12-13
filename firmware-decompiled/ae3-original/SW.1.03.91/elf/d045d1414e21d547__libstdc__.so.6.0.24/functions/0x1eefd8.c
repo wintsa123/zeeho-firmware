@@ -1,3 +1,4 @@
+// 功能：string：返回只读尾后迭代器。
 // rea decompile_all
 // name: std::string::cend
 // address: 0x1eefd8

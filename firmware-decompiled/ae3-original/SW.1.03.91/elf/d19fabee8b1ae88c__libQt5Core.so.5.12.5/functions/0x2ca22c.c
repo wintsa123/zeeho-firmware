@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 maybeQuit 的调用。
 // rea decompile_all
 // name: QCoreApplicationPrivate::deref
 // address: 0x2ca22c

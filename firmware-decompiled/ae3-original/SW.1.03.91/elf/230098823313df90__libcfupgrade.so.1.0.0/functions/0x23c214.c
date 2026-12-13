@@ -1,3 +1,4 @@
+// 功能：UpgradeService：检查 UpgradeMsg。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::checkUpgradeMsg
 // address: 0x23c214

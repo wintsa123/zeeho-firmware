@@ -1,3 +1,4 @@
+// 功能：调用 getsockopt 并返回其结果。
 // rea decompile_all
 // name: mnl_socket_getsockopt
 // address: 0x101ef8

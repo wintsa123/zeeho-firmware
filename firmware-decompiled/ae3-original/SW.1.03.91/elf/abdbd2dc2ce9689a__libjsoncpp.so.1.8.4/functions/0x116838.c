@@ -1,3 +1,4 @@
+// 功能：_Deque_iterator：执行递增操作。
 // rea decompile_all
 // name: std::_Deque_iterator<Json::Reader::ErrorInfo,Json::Reader::ErrorInfo_const&,Json::Reader::ErrorInfo_const*>::operator++
 // address: 0x116838

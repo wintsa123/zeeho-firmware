@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x10 处的函数指针转发调用。
 // rea decompile_all
 // name: std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::date_order
 // address: 0x1fc41c

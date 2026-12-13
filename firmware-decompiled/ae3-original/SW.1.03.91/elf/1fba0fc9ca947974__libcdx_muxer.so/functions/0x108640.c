@@ -1,3 +1,4 @@
+// 功能：写入 Be16Stream。
 // rea decompile_all
 // name: writeBe16Stream
 // address: 0x108640

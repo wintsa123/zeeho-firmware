@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grouping，不传入参数。
 // rea decompile_all
 // name: std::moneypunct<wchar_t,false>::grouping
 // address: 0x1994f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_get_first、ENGINE_register_pkey_meths 的调用。
 // rea decompile_all
 // name: ENGINE_register_all_pkey_meths
 // address: 0x2b56f0

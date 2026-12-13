@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmDmWriteLpSettingsReq 消息。
 // rea decompile_all
 // name: CsrBtCmDmWriteLpSettingsReqSer
 // address: 0x43b404

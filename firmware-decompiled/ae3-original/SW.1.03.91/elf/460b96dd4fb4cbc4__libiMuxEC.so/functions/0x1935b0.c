@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_get_prev_session，不传入参数。
 // rea decompile_all
 // name: ssl_get_prev_session
 // address: 0x1935b0

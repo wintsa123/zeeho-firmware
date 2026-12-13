@@ -1,3 +1,4 @@
+// 功能：调用 __sigsetjmp 并返回其结果。
 // rea decompile_all
 // name: _setjmp
 // address: 0x130ee0

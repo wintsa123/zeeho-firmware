@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mpg123_init_string
 // address: 0x10f40c

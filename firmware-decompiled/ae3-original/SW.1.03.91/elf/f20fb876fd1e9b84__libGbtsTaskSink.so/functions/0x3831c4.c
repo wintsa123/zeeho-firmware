@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtObexImgDescriptorHeaderIndex 的调用。
 // rea decompile_all
 // name: CsrBtObexGetImgDescriptorOffset
 // address: 0x3831c4

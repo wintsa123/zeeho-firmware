@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::weak_ptr<mmi::power::IPowerObserver>>::~allocator
 // address: 0x15c8e0

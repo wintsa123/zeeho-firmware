@@ -1,3 +1,4 @@
+// 功能：移除 node_file。
 // rea decompile_all
 // name: remove_node_file
 // address: 0x101588

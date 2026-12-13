@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_gmp_alloc、__gmpz_limbs_read 的调用。
 // rea decompile_all
 // name: nettle_rsa_sec_decrypt
 // address: 0x10d63c

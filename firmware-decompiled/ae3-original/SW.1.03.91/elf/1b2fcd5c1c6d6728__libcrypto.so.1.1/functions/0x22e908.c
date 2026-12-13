@@ -1,3 +1,4 @@
+// 功能：返回表达式 DAT_0030df80 != 0 的值。
 // rea decompile_all
 // name: CRYPTO_set_mem_debug
 // address: 0x22e908

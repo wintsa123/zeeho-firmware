@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciReadSuppFeaturesCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciReadSuppFeaturesCfmHandler
 // address: 0x240220

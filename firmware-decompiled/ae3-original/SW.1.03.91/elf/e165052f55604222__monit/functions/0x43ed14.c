@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mem_calloc、LogCritical 的调用。
 // rea decompile_all
 // name: Box_new
 // address: 0x43ed14

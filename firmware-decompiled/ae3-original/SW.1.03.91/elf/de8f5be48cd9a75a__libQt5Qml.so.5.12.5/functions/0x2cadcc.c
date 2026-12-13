@@ -1,3 +1,4 @@
+// 功能：QQmlProperty：判断是否为 Writable。
 // rea decompile_all
 // name: QQmlProperty::isWritable
 // address: 0x2cadcc

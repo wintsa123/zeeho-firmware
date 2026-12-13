@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 netname2user 的调用。
 // rea decompile_all
 // name: FUN_001ef2dc
 // address: 0x1ef2dc

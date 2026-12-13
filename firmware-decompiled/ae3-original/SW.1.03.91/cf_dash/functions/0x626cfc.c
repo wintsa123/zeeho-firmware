@@ -1,3 +1,4 @@
+// 功能：调用 NotifyData::faultContentChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00626cfc
 // address: 0x626cfc

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<asio::detail::thread_group<std::allocator<void>>::item>>::destroy<asio::detail::thread_group<std::allocator<void>>::item>
 // address: 0x1f4cec

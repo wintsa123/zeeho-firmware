@@ -1,3 +1,4 @@
+// 功能：构造 QIconEnginePlugin 对象。
 // rea decompile_all
 // name: QIconEnginePlugin::QIconEnginePlugin
 // address: 0x260e58

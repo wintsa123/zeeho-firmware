@@ -1,3 +1,4 @@
+// 功能：构造 io_object_impl 对象。
 // rea decompile_all
 // name: asio::detail::io_object_impl<asio::detail::reactive_socket_service<asio::local::stream_protocol>,asio::any_io_executor>::io_object_impl<asio::io_context>
 // address: 0x1e6a30

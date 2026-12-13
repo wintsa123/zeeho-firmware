@@ -1,3 +1,4 @@
+// 功能：QQuickPopupAnchors：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPopupAnchors::metaObject
 // address: 0x1e10b4

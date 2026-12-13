@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxDeliverClearMsg。
 // rea decompile_all
 // name: CdxDeliverClearMsg
 // address: 0x104ae0

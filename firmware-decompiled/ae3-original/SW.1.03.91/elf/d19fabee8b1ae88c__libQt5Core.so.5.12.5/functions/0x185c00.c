@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUtf8_helper。
 // rea decompile_all
 // name: QString::toUtf8_helper
 // address: 0x185c00

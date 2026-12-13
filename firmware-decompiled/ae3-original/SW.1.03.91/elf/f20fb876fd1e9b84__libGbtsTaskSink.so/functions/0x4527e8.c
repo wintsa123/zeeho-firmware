@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HCI_SLAVE_PAGE_RESPONSE_TIMEOUT_IND_T 消息。
 // rea decompile_all
 // name: DM_HCI_SLAVE_PAGE_RESPONSE_TIMEOUT_IND_TSer
 // address: 0x4527e8

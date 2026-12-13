@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __expl_finite 的调用。
 // rea decompile_all
 // name: __exp2l_finite
 // address: 0x11ed38

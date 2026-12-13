@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 disableEventFilter、restoreCursor 的调用。
 // rea decompile_all
 // name: QBasicDrag::cancel
 // address: 0x2305c0

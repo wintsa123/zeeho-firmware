@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontEngine::convertToPostscriptFontFamilyName。
 // rea decompile_all
 // name: <EXTERNAL>::QFontEngine::convertToPostscriptFontFamilyName
 // address: 0x116ee0

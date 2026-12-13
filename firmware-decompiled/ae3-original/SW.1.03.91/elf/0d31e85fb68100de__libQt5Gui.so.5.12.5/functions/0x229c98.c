@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_2 & *(uint *)(*(long *)this + 4)) != 0 的值。
 // rea decompile_all
 // name: QFontDialogOptions::testOption
 // address: 0x229c98

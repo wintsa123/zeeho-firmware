@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_INTEGER_cmp 并返回其结果。
 // rea decompile_all
 // name: ASN1_INTEGER_cmp
 // address: 0x1961c0

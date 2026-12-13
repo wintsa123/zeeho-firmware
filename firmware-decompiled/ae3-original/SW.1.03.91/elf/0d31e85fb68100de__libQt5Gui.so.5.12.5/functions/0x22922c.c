@@ -1,3 +1,4 @@
+// 功能：QTouchDevice：设置 名称。
 // rea decompile_all
 // name: QTouchDevice::setName
 // address: 0x22922c

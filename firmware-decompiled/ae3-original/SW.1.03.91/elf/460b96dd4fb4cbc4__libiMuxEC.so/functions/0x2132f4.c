@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_add_cert_chain 的调用。
 // rea decompile_all
 // name: FUN_002132f4
 // address: 0x2132f4

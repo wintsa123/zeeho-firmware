@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_init_decoder，不传入参数。
 // rea decompile_all
 // name: silk_init_decoder
 // address: 0x1062f0

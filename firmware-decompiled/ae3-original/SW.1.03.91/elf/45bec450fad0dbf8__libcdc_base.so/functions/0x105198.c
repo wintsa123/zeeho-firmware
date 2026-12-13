@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcIniParserInit、iniparser_getint 的调用。
 // rea decompile_all
 // name: CdcIniParserGetInt
 // address: 0x105198

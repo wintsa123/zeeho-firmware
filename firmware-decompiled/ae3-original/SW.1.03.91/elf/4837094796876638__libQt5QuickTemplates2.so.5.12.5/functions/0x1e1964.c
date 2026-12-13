@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRangeSlider 的 fromChanged 信号。
 // rea decompile_all
 // name: QQuickRangeSlider::fromChanged
 // address: 0x1e1964

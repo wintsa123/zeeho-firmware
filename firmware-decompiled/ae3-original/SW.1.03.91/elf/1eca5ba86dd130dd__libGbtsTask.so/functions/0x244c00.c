@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_command_socket_thread_start，不传入参数。
 // rea decompile_all
 // name: ap_command_socket_thread_start
 // address: 0x244c00

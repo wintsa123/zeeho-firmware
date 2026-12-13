@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 SupportH264IFrame。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setSupportH264IFrame
 // address: 0x1e5b90

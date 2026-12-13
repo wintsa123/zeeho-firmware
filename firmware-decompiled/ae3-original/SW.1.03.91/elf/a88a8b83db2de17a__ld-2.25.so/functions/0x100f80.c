@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_map_object 的调用。
 // rea decompile_all
 // name: map_doit
 // address: 0x100f80

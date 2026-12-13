@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIntValidator::fixup。
 // rea decompile_all
 // name: <EXTERNAL>::QIntValidator::fixup
 // address: 0x203e10

@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 Quality。
 // rea decompile_all
 // name: QImageReader::setQuality
 // address: 0x245340

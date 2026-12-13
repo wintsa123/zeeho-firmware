@@ -1,3 +1,4 @@
+// 功能：构造 QQuickUniformAnimatorJob 对象。
 // rea decompile_all
 // name: QQuickUniformAnimatorJob::QQuickUniformAnimatorJob
 // address: 0x215a20

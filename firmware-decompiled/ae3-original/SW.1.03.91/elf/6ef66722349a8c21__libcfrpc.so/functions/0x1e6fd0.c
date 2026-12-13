@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maybe_unlock_and_signal_one。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_event::maybe_unlock_and_signal_one
 // address: 0x1e6fd0

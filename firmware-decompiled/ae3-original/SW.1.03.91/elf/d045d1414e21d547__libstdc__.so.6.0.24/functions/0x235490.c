@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wios::rdbuf、std::wstreambuf::sputn 的调用。
 // rea decompile_all
 // name: FUN_00235490
 // address: 0x235490

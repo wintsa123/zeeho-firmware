@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: FUN_00292c08
 // address: 0x292c08

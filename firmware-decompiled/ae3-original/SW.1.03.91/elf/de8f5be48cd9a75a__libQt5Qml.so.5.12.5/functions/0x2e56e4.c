@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：判断是否为 Loading。
 // rea decompile_all
 // name: QQmlDataBlob::isLoading
 // address: 0x2e56e4

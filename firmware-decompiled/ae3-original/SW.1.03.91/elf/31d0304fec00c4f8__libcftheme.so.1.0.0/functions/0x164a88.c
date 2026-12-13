@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::theme::OtaObserver>::shared_ptr<std::allocator<mmi::theme::OtaObserver>,mmi::theme::ThemeManagerService*>
 // address: 0x164a88

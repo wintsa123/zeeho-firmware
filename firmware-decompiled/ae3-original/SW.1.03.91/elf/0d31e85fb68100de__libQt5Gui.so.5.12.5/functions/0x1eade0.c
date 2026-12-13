@@ -1,3 +1,4 @@
+// 功能：将调用转交给 yellow。
 // rea decompile_all
 // name: QColor::yellow
 // address: 0x1eade0

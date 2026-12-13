@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_async_add_handler、snd_async_handler_get_signo 的调用。
 // rea decompile_all
 // name: snd_async_add_timer_handler
 // address: 0x19674c

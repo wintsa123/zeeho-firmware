@@ -1,3 +1,4 @@
+// 功能：QPixmap：创建 MaskFromColor。
 // rea decompile_all
 // name: QPixmap::createMaskFromColor
 // address: 0x251478

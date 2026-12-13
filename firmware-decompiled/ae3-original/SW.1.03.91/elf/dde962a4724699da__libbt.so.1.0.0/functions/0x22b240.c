@@ -1,3 +1,4 @@
+// 功能：CFPromise：设置 Error。
 // rea decompile_all
 // name: mmi::utils::CFPromise<bool>::setError
 // address: 0x22b240

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_set_pas_key。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_set_pas_key
 // address: 0x11a430

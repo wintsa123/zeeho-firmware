@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_SetAttrib。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_SetAttrib
 // address: 0x1e4f50

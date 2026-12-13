@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dragEnded。
 // rea decompile_all
 // name: QQuickPathView::dragEnded
 // address: 0x211b30

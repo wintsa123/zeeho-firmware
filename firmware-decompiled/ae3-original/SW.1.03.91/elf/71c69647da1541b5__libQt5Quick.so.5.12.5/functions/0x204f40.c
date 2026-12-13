@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIntValidator::QIntValidator。
 // rea decompile_all
 // name: <EXTERNAL>::QIntValidator::QIntValidator
 // address: 0x204f40

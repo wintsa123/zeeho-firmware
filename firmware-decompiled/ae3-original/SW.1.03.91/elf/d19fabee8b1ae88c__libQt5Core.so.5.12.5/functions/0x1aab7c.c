@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(this + 8) + 0x48 的值。
 // rea decompile_all
 // name: QFutureInterfaceBase::resultStoreBase
 // address: 0x1aab7c

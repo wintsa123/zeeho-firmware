@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>,std::allocator<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>>>::size
 // address: 0x24a08c

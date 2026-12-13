@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerService 日志“btManagerService::pauseMusic”。
 // rea decompile_all
 // name: FUN_00431974
 // address: 0x431974

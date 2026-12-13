@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010ea2c、FUN_001169b4。
 // rea decompile_all
 // name: gcry_cipher_gettag
 // address: 0x10c8b8

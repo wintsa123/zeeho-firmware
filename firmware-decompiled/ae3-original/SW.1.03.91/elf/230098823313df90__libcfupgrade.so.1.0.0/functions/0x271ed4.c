@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::upgrade::VehicleControllerObserver>>::destroy<mmi::upgrade::VehicleControllerObserver>
 // address: 0x271ed4

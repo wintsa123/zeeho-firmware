@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：移除 Rows。
 // rea decompile_all
 // name: QStandardItemModel::removeRows
 // address: 0x3c2644

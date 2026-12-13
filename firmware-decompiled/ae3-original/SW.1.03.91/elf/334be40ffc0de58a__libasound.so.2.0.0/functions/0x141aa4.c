@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_dlopen。
 // rea decompile_all
 // name: __snd_dlopen_old
 // address: 0x141aa4

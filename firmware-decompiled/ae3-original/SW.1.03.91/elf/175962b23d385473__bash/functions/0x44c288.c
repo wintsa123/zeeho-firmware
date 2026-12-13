@@ -1,3 +1,4 @@
+// 功能：设置 debug_trap。
 // rea decompile_all
 // name: set_debug_trap
 // address: 0x44c288

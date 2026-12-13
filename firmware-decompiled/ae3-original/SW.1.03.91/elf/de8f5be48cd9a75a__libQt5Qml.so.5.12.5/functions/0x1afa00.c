@@ -1,3 +1,4 @@
+// 功能：QQmlJavaScriptExpression：创建 QmlBinding。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::createQmlBinding
 // address: 0x1afa00

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemView::highlightItemChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0035bdb8
 // address: 0x35bdb8

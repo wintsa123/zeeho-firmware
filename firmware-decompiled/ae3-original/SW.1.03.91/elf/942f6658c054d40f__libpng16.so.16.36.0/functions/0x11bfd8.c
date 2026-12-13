@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_set_interlace_handling、png_write_row 的调用。
 // rea decompile_all
 // name: png_write_image
 // address: 0x11bfd8

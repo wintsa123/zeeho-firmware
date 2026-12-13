@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processHoverEvent。
 // rea decompile_all
 // name: QQuickTextPrivate::processHoverEvent
 // address: 0x210180

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS 的调用。
 // rea decompile_all
 // name: __logf_finite
 // address: 0x145d78

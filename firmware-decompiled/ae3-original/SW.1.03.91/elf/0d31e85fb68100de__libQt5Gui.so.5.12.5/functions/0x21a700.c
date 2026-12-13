@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 LastNormalizedPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setLastNormalizedPos
 // address: 0x21a700

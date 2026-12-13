@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_on_new_line 的调用。
 // rea decompile_all
 // name: rl_reset_line_state
 // address: 0x1285b8

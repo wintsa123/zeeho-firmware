@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 EasyConnect 日志“onSdkConnectStatus: EC_CONNECT_STATUS_DEVICE_ATTACHED”。
 // rea decompile_all
 // name: FUN_00410480
 // address: 0x410480

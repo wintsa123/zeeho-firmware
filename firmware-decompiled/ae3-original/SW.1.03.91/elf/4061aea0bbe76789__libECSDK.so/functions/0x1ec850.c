@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetDoc。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::SetDoc
 // address: 0x1ec850

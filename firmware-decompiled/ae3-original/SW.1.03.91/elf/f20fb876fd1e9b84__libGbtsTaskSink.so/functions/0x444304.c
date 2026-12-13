@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWritePageToReq 消息。
 // rea decompile_all
 // name: CsrBtCmWritePageToReqSer
 // address: 0x444304

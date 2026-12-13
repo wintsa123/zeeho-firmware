@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 uname、__isoc99_sscanf 的调用。
 // rea decompile_all
 // name: FUN_00401b34
 // address: 0x401b34

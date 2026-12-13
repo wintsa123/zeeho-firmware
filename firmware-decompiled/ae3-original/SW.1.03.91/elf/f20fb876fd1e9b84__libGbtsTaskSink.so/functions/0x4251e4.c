@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtChangePathCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtChangePathCfmSer
 // address: 0x4251e4

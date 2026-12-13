@@ -1,3 +1,4 @@
+// 功能：发出 2bytes。
 // rea decompile_all
 // name: emit_2bytes
 // address: 0x10c200

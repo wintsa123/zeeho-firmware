@@ -1,3 +1,4 @@
+// 功能：AEvent：查找 Ptr。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::findPtr
 // address: 0x30a940

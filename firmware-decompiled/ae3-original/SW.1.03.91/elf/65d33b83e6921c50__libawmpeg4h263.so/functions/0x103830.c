@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4SetSlice。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4SetSlice
 // address: 0x103830

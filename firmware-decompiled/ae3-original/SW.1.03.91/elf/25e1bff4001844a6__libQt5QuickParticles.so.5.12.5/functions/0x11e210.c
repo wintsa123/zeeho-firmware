@@ -1,3 +1,4 @@
+// 功能：将调用转交给 burst。
 // rea decompile_all
 // name: QQuickParticleEmitter::burst
 // address: 0x11e210

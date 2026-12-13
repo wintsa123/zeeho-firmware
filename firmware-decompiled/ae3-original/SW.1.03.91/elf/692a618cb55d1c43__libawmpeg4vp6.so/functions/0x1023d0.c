@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4ClearStatusReg。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4ClearStatusReg
 // address: 0x1023d0

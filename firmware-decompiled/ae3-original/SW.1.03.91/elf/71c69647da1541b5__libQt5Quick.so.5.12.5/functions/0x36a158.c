@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 dragEnded 信号。
 // rea decompile_all
 // name: QQuickPathView::dragEnded
 // address: 0x36a158

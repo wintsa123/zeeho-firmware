@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxAsynSocket。
 // rea decompile_all
 // name: <EXTERNAL>::CdxAsynSocket
 // address: 0x103790

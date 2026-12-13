@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::type_info::~type_info。
 // rea decompile_all
 // name: <EXTERNAL>::std::type_info::~type_info
 // address: 0x136120

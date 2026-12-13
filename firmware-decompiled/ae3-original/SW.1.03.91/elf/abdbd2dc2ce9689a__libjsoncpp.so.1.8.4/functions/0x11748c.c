@@ -1,3 +1,4 @@
+// 功能：deque：在末尾添加元素。
 // rea decompile_all
 // name: std::deque<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::push_back
 // address: 0x11748c

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::_M_is_deferred_future
 // address: 0x5f4ea0

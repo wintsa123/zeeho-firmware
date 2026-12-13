@@ -1,3 +1,4 @@
+// 功能：构造 QQmlEngine 对象。
 // rea decompile_all
 // name: QQmlEngine::QQmlEngine
 // address: 0x2c27bc

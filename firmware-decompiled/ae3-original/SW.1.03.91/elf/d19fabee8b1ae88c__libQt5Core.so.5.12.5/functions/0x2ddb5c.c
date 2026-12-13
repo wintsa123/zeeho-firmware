@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::resize、QByteArray::reallocData 的调用。
 // rea decompile_all
 // name: QMetaObjectBuilder::toRelocatableData
 // address: 0x2ddb5c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00101c8c。
 // rea decompile_all
 // name: mnl_socket_open
 // address: 0x101d04

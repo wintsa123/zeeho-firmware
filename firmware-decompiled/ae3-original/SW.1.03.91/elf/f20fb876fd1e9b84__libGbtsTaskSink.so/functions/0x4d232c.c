@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 timer_cancel、CsrPmemFree 的调用。
 // rea decompile_all
 // name: FUN_004d232c
 // address: 0x4d232c

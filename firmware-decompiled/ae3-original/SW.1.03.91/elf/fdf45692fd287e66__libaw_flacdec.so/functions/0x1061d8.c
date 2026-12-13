@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*param_1 + 4) 的值。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_get_channels
 // address: 0x1061d8

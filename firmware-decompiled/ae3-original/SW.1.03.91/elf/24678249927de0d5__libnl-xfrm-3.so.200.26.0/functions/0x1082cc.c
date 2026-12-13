@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 8 处的操作。
 // rea decompile_all
 // name: xfrmnl_ltime_cfg_set_soft_bytelimit
 // address: 0x1082cc

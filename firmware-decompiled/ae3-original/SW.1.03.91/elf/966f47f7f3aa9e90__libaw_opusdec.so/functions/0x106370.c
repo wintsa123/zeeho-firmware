@@ -1,3 +1,4 @@
+// 功能：将调用转交给 haar1，不传入参数。
 // rea decompile_all
 // name: haar1
 // address: 0x106370

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 load。
 // rea decompile_all
 // name: QLibrary::load
 // address: 0x18f230

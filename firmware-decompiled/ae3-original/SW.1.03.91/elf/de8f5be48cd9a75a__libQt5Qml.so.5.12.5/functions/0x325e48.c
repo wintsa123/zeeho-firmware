@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QWaitCondition::wait。
 // rea decompile_all
 // name: FUN_00325e48
 // address: 0x325e48

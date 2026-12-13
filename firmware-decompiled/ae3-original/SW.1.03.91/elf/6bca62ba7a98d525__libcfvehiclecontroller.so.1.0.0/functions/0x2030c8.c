@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingRpcRequestHandler::handleRequest
 // address: 0x2030c8

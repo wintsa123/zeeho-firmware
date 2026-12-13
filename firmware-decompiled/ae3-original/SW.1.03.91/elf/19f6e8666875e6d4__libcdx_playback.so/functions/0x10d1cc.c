@@ -1,3 +1,4 @@
+// 功能：处理 Quit。
 // rea decompile_all
 // name: handleQuit
 // address: 0x10d1cc

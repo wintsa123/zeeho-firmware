@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 param_6 与掩码 0xe20c5a6f 按位与的结果是否为零。
 // rea decompile_all
 // name: pcre_dfa_exec
 // address: 0x10eab0

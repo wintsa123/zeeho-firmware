@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gmpz_fits_slong_p
 // address: 0x1161c0

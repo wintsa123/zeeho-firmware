@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 Samples。
 // rea decompile_all
 // name: QOpenGLTexture::setSamples
 // address: 0x3ba9e4

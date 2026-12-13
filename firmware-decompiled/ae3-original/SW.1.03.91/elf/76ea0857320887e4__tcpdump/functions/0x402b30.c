@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_freecode。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_freecode
 // address: 0x402b30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timeChanged。
 // rea decompile_all
 // name: QTimerInfoList::timeChanged
 // address: 0x1865d0

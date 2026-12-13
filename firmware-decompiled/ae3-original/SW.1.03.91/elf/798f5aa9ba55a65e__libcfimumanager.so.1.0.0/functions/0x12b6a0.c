@@ -1,3 +1,4 @@
+// 功能：IMUManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::imu::IMUManager::onRpcNotify
 // address: 0x12b6a0

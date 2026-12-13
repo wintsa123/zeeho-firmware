@@ -1,3 +1,4 @@
+// 功能：构造 HwDisplay 对象。
 // rea decompile_all
 // name: android::HwDisplay::HwDisplay
 // address: 0x101c20

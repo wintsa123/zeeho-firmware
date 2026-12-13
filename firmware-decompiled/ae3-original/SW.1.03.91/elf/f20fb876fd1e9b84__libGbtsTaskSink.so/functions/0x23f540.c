@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmBnepConnectIndMsgSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmBnepConnectIndMsgSend
 // address: 0x23f540

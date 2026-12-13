@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__miter_base<unsigned_int_const*>
 // address: 0x1a60c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmInitInstData，不传入参数。
 // rea decompile_all
 // name: CsrBtCmInitInstData
 // address: 0x2382a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 out123_set_buffer，不传入参数。
 // rea decompile_all
 // name: out123_set_buffer
 // address: 0x102190

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UpgradeUtils 日志“unknown usb status”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::get4GUsbStatus
 // address: 0x2b2588

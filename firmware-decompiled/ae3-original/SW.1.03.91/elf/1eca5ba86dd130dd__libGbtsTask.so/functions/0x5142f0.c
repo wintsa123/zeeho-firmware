@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrAmAudioPathConnectReq 消息。
 // rea decompile_all
 // name: CsrAmAudioPathConnectReqDes
 // address: 0x5142f0

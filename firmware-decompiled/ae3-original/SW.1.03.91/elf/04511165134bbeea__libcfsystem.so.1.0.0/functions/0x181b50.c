@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isValidString。
 // rea decompile_all
 // name: mmi::system::isValidString
 // address: 0x181b50

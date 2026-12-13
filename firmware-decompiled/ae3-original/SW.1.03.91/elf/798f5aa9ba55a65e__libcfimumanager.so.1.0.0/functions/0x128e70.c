@@ -1,3 +1,4 @@
+// 功能：_Vector_base：取得元素分配器。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::imu::IIMUObserver>,std::allocator<std::weak_ptr<mmi::imu::IIMUObserver>>>::_M_get_Tp_allocator
 // address: 0x128e70

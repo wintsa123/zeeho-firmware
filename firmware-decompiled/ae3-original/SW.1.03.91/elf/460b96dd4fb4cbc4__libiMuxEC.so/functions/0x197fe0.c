@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_get_handshake_digest，不传入参数。
 // rea decompile_all
 // name: ssl_get_handshake_digest
 // address: 0x197fe0

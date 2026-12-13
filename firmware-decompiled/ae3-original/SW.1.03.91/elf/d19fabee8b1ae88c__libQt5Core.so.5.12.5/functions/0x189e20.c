@@ -1,3 +1,4 @@
+// 功能：QUrl：比较两个值是否相等。
 // rea decompile_all
 // name: QUrl::operator==
 // address: 0x189e20

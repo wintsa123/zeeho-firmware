@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextFormatCollection::hasFormatCached。
 // rea decompile_all
 // name: FUN_0029d2b0
 // address: 0x29d2b0

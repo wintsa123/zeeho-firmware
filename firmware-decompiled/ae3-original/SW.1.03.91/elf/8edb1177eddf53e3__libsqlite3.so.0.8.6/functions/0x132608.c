@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_initialize 的调用。
 // rea decompile_all
 // name: sqlite3_realloc
 // address: 0x132608

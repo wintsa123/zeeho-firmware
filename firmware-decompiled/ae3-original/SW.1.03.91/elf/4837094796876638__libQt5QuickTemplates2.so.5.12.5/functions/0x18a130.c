@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickWindowPrivate::dragOverThreshold<QTouchEvent::TouchPoint>
 // address: 0x18a130

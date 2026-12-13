@@ -1,3 +1,4 @@
+// 功能：调用 CdxSockSetBlocking 并返回其结果。
 // rea decompile_all
 // name: CdxSockSetBlocking
 // address: 0x1048f0

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickParticleSystem::runningChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0013e6f4
 // address: 0x13e6f4

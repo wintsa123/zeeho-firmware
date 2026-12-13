@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 typeName、qstrcmp 的调用。
 // rea decompile_all
 // name: QMetaMethod::invoke
 // address: 0x2d1228

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x98) >> 1 & 1 的值。
 // rea decompile_all
 // name: QQuickPropertyChanges::restoreEntryValues
 // address: 0x234fa8

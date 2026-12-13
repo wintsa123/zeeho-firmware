@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QPdfEngine::newPage。
 // rea decompile_all
 // name: QPdfWriter::newPage
 // address: 0x358554

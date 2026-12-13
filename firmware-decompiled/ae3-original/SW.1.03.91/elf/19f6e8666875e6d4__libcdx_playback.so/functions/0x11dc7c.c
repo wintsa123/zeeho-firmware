@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PlayerPause、VideoDecCompSetDecodeKeyFrameOnly 的调用。
 // rea decompile_all
 // name: PlayerStopFast
 // address: 0x11dc7c

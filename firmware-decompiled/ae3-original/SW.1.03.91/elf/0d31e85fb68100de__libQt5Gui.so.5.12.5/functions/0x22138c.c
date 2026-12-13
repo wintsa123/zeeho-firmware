@@ -1,3 +1,4 @@
+// 功能：QPalette：判断是否为 Equal。
 // rea decompile_all
 // name: QPalette::isEqual
 // address: 0x22138c

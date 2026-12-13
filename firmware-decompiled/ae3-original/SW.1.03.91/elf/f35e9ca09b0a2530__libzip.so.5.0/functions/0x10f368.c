@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_error_set、PKCS5_PBKDF2_HMAC_SHA1 的调用。
 // rea decompile_all
 // name: FUN_0010f368
 // address: 0x10f368

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 execution_context::service::context、invalid_service_owner::invalid_service_owner 的调用。
 // rea decompile_all
 // name: asio::detail::service_registry::do_add_service
 // address: 0x205ed0

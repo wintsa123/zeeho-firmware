@@ -1,3 +1,4 @@
+// 功能：CpManagerService：通知 CachedPids。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::notifyCachedPids
 // address: 0x1f5aa4

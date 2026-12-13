@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 EC_GROUP_have_precompute_mult。
 // rea decompile_all
 // name: FUN_001de6dc
 // address: 0x1de6dc

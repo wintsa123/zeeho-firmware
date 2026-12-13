@@ -1,3 +1,4 @@
+// 功能：构造 time_get_byname 对象。
 // rea decompile_all
 // name: std::__cxx11::time_get_byname<char,std::istreambuf_iterator<char,std::char_traits<char>>>::time_get_byname
 // address: 0x1fe8a0

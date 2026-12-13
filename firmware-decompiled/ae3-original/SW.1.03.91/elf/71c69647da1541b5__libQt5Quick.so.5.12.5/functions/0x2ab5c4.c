@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnchors 的 centerInChanged 信号。
 // rea decompile_all
 // name: QQuickAnchors::centerInChanged
 // address: 0x2ab5c4

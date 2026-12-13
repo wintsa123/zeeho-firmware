@@ -1,3 +1,4 @@
+// 功能：发出 QStyleHints 的 startDragTimeChanged 信号。
 // rea decompile_all
 // name: QStyleHints::startDragTimeChanged
 // address: 0x3d5f54

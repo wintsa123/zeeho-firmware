@@ -1,3 +1,4 @@
+// 功能：读取 QQuickScrollBar 的位置。
 // rea decompile_all
 // name: QQuickScrollBar::position
 // address: 0x1c042c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“components upgraded successfully.”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::upgradeModules
 // address: 0x238af0

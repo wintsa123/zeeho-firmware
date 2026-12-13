@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_putp_sp 的调用。
 // rea decompile_all
 // name: _nc_reset_colors_sp
 // address: 0x115938

@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrMessageCsrUint32_struct
 // address: 0x52d3d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 refWindow、dirty 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::refWindow
 // address: 0x2b91f4

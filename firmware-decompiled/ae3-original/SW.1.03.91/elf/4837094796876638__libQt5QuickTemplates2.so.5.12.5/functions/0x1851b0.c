@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputModeChanged。
 // rea decompile_all
 // name: QQuickDial::inputModeChanged
 // address: 0x1851b0

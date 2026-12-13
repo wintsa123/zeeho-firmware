@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::moveRows。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::moveRows
 // address: 0x1147d0

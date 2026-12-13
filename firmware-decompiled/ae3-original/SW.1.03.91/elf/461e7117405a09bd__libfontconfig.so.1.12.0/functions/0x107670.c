@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FT_Get_BDF_Property。
 // rea decompile_all
 // name: <EXTERNAL>::FT_Get_BDF_Property
 // address: 0x107670

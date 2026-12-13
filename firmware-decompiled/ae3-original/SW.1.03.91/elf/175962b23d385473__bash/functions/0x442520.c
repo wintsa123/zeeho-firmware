@@ -1,3 +1,4 @@
+// 功能：移除 quoted_nulls。
 // rea decompile_all
 // name: remove_quoted_nulls
 // address: 0x442520

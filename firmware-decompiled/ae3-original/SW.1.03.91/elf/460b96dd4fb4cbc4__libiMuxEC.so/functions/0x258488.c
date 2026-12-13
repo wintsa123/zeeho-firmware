@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ASN1_STRING_type
 // address: 0x258488

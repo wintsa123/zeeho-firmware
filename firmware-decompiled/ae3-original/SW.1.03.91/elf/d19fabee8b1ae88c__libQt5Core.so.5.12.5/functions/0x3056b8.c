@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QCborStreamReader::parentContainerType
 // address: 0x3056b8

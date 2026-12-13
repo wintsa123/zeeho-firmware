@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickIconLabel::metaObject
 // address: 0x123a44

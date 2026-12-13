@@ -1,3 +1,4 @@
+// 功能：重置 shopt_options。
 // rea decompile_all
 // name: reset_shopt_options
 // address: 0x4710a8

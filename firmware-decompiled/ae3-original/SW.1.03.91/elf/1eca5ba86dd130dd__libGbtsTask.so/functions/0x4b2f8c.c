@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rdpdu_struct、num_octets_for_struct 的调用。
 // rea decompile_all
 // name: hcievt_cmd_comp_deserialise
 // address: 0x4b2f8c

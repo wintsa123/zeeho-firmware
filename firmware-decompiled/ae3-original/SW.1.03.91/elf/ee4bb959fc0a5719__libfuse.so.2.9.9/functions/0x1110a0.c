@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、fuse_chan_bufsize 的调用。
 // rea decompile_all
 // name: FUN_001110a0
 // address: 0x1110a0

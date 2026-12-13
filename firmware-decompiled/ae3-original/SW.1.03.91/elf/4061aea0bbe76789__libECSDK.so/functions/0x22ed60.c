@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 OTAFtpServerOpened。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleOTAFtpServerOpened
 // address: 0x22ed60

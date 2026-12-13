@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_dispose_callbacks。
 // rea decompile_all
 // name: std::ios_base::_M_dispose_callbacks
 // address: 0x194870

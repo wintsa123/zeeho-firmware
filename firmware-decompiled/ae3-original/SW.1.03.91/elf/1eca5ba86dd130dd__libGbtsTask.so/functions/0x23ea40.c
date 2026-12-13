@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciLinkSupervisionTimeoutIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciLinkSupervisionTimeoutIndHandler
 // address: 0x23ea40

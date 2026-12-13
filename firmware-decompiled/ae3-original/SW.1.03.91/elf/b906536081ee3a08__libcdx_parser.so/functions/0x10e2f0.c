@@ -1,3 +1,4 @@
+// 功能：调用 SearchNextIdx1IndexEntry 并返回其结果。
 // rea decompile_all
 // name: SearchNextIdx1IndexEntry
 // address: 0x10e2f0

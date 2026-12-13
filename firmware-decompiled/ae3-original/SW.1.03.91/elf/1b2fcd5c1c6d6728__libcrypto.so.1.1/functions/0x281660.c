@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_policy_tree_get0_user_policies
 // address: 0x281660

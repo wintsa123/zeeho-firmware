@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cursorWidth。
 // rea decompile_all
 // name: QTextDocumentLayout::cursorWidth
 // address: 0x1e8810

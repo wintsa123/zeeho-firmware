@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextInputPrivate::resetInputMethod、QQuickTextInputPrivate::internalUndo 的调用。
 // rea decompile_all
 // name: QQuickTextInput::undo
 // address: 0x3094d4

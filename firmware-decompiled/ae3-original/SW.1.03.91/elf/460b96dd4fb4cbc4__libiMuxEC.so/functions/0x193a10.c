@@ -1,3 +1,4 @@
+// 功能：调用 EC_POINT_point2bn 并返回其结果。
 // rea decompile_all
 // name: EC_POINT_point2bn
 // address: 0x193a10

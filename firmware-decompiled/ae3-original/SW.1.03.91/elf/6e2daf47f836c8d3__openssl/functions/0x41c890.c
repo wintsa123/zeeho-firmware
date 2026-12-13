@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_verify_init。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_verify_init
 // address: 0x41c890

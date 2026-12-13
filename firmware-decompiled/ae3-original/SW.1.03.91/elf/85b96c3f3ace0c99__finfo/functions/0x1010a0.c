@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 builtin_error。
 // rea decompile_all
 // name: <EXTERNAL>::builtin_error
 // address: 0x1010a0

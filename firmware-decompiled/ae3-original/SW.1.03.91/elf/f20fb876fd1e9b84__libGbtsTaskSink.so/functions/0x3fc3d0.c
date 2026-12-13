@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmLocalQueueHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciWriteAutoFlushTimeoutCompleteHandler
 // address: 0x3fc3d0

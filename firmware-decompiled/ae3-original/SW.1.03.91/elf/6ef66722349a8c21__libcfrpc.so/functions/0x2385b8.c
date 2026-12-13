@@ -1,3 +1,4 @@
+// 功能：构造 _Hashtable_alloc 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::shared_ptr<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>>,true>>>::_Hashtable_alloc
 // address: 0x2385b8

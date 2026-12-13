@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDefaultClipNode::setRect。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDefaultClipNode::setRect
 // address: 0x182bf0

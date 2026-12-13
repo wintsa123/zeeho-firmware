@@ -1,3 +1,4 @@
+// 功能：_Node_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>,false,false>::operator->
 // address: 0x1b1bc0

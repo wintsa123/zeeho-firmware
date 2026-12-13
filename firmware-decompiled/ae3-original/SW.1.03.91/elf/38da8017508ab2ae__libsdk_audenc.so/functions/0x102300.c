@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::Thread::Thread。
 // rea decompile_all
 // name: <EXTERNAL>::android::Thread::Thread
 // address: 0x102300

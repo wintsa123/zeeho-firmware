@@ -1,3 +1,4 @@
+// 功能：将调用转交给 socket_local_server_bind，不传入参数。
 // rea decompile_all
 // name: socket_local_server_bind
 // address: 0x1ef590

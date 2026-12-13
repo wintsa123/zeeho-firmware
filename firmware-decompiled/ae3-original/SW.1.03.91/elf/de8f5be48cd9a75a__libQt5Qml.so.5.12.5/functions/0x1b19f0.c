@@ -1,3 +1,4 @@
+// 功能：析构 QV8Engine 对象。
 // rea decompile_all
 // name: QV8Engine::~QV8Engine
 // address: 0x1b19f0

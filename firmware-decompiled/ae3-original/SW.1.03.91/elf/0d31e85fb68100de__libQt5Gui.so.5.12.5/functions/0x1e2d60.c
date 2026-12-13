@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_convert_rgb888_to_rgbx8888。
 // rea decompile_all
 // name: qt_convert_rgb888_to_rgbx8888
 // address: 0x1e2d60

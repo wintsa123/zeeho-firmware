@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_policy_acl_opened，不传入参数。
 // rea decompile_all
 // name: dm_policy_acl_opened
 // address: 0x240940

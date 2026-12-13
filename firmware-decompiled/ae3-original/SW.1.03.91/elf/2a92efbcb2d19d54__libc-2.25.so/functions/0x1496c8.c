@@ -1,3 +1,4 @@
+// 功能：注册 printf_specifier。
 // rea decompile_all
 // name: register_printf_specifier
 // address: 0x1496c8

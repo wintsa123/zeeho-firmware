@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 *param_2。
 // rea decompile_all
 // name: libconfig_yyset_extra
 // address: 0x10b944

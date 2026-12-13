@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QArrayData::deallocate。
 // rea decompile_all
 // name: FUN_001f3e70
 // address: 0x1f3e70

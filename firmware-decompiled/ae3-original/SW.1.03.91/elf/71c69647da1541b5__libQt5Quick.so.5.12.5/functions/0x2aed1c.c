@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 antialiasingChanged 信号。
 // rea decompile_all
 // name: QQuickItem::antialiasingChanged
 // address: 0x2aed1c

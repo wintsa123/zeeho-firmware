@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_initialize_funmap、xrealloc 的调用。
 // rea decompile_all
 // name: rl_funmap_names
 // address: 0x11cf24

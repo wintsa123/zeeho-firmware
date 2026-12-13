@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find、std::__cxx11::string::_M_assign 的调用。
 // rea decompile_all
 // name: FUN_0030adbc
 // address: 0x30adbc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strstr、bsearch 的调用。
 // rea decompile_all
 // name: FUN_003fb244
 // address: 0x3fb244

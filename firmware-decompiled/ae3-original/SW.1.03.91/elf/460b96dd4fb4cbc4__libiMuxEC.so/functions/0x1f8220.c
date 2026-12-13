@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_X509、BUF_MEM_grow_clean 的调用。
 // rea decompile_all
 // name: FUN_001f8220
 // address: 0x1f8220

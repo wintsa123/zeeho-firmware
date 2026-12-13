@@ -1,3 +1,4 @@
+// 功能：初始化 usb_transport。
 // rea decompile_all
 // name: init_usb_transport
 // address: 0x1e9b80

@@ -1,3 +1,4 @@
+// 功能：mcp：解析 frame。
 // rea decompile_all
 // name: mmi::mcp::parse_frame
 // address: 0x10db08

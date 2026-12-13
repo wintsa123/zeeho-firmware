@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 < 0x80000000。
 // rea decompile_all
 // name: EVP_PKEY_set1_tls_encodedpoint
 // address: 0x225678

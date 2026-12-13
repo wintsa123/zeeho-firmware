@@ -1,3 +1,4 @@
+// 功能：QFileDevice：设置 Permissions。
 // rea decompile_all
 // name: QFileDevice::setPermissions
 // address: 0x25a844

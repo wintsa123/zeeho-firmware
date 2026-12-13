@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFactoryLoader::update。
 // rea decompile_all
 // name: FUN_002c0f28
 // address: 0x2c0f28

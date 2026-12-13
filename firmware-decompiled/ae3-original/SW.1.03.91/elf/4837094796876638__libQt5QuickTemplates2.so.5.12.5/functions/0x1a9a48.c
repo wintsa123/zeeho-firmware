@@ -1,3 +1,4 @@
+// 功能：读取 QQuickIcon 的宽度。
 // rea decompile_all
 // name: QQuickIcon::width
 // address: 0x1a9a48

@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存。
 // rea decompile_all
 // name: FUN_0067d0dc
 // address: 0x67d0dc

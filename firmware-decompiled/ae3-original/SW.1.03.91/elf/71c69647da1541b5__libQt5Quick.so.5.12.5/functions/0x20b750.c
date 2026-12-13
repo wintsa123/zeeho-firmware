@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemX。
 // rea decompile_all
 // name: QQuickBasePositioner::PositionedItem::itemX
 // address: 0x20b750

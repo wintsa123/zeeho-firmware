@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：设置 SetuidAllowed。
 // rea decompile_all
 // name: QCoreApplication::setSetuidAllowed
 // address: 0x2c8610

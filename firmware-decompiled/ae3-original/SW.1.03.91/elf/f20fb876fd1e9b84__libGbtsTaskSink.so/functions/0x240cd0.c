@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdGattDbCompareServiceUuid16，不传入参数。
 // rea decompile_all
 // name: CsrBtSdGattDbCompareServiceUuid16
 // address: 0x240cd0

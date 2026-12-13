@@ -1,3 +1,4 @@
+// 功能：DataService：发送 NextLoop。
 // rea decompile_all
 // name: CarbitECSDK::DataService::sendNextLoop
 // address: 0x209c10

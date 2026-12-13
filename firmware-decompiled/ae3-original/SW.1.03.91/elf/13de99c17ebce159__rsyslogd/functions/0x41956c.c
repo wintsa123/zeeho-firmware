@@ -1,3 +1,4 @@
+// 功能：设置 MSGLen。
 // rea decompile_all
 // name: setMSGLen
 // address: 0x41956c

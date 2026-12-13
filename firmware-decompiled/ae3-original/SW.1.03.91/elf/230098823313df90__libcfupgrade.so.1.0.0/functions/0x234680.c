@@ -1,3 +1,4 @@
+// 功能：UpgradeService：检查 DownloadedFiles。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::checkDownloadedFiles
 // address: 0x234680

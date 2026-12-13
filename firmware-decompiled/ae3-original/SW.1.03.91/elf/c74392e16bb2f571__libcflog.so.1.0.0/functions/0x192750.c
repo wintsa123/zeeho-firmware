@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>>>::destroy<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>>
 // address: 0x192750

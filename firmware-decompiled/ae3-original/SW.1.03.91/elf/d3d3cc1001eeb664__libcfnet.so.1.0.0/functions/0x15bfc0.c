@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFPromise<bool>>>::destroy<mmi::utils::CFPromise<bool>>
 // address: 0x15bfc0

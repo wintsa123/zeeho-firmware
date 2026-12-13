@@ -1,3 +1,4 @@
+// 功能：构造 basic_socket 对象。
 // rea decompile_all
 // name: asio::basic_socket<asio::local::stream_protocol,asio::any_io_executor>::basic_socket<asio::io_context>
 // address: 0x213990

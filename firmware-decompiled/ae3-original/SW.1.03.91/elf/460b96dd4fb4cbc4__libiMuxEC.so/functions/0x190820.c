@@ -1,3 +1,4 @@
+// 功能：将调用转交给 accept_client。
 // rea decompile_all
 // name: CarbitECSDK::imuxClientManager::accept_client
 // address: 0x190820

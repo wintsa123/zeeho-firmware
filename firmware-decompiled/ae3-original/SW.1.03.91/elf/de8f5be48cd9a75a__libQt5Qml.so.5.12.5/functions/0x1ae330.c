@@ -1,3 +1,4 @@
+// 功能：QQmlComponent：加载 Url。
 // rea decompile_all
 // name: QQmlComponent::loadUrl
 // address: 0x1ae330

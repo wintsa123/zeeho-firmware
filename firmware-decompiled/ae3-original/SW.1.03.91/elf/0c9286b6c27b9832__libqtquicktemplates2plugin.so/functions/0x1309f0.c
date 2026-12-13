@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextField::mouseDoubleClickEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextField::mouseDoubleClickEvent
 // address: 0x1309f0

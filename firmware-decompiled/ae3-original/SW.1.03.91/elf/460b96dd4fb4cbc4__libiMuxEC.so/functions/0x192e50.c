@@ -1,3 +1,4 @@
+// 功能：构造 function 对象。
 // rea decompile_all
 // name: std::function<void(char_const*,int)>::function
 // address: 0x192e50

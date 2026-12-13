@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)this + 0x48) >> 3 & 1 的值。
 // rea decompile_all
 // name: QFont::kerning
 // address: 0x26b204

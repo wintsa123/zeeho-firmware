@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_bad_alloc、memmove 的调用。
 // rea decompile_all
 // name: ECVariant::Content<std::vector<int,std::allocator<int>>>::clone
 // address: 0x155008

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __libc_current_sigrtmin_private，不传入参数。
 // rea decompile_all
 // name: __libc_current_sigrtmin
 // address: 0x111d38

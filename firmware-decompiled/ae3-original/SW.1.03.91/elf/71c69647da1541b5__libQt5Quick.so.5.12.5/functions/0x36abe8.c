@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：判断是否为 Moving。
 // rea decompile_all
 // name: QQuickPathView::isMoving
 // address: 0x36abe8

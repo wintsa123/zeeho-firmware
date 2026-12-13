@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLShaderProgram::bind 的调用。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::useBlitProgram
 // address: 0x3a8e94

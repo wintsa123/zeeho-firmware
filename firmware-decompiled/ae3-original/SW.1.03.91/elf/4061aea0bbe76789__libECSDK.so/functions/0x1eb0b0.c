@@ -1,3 +1,4 @@
+// 功能：移除 socket。
 // rea decompile_all
 // name: remove_socket
 // address: 0x1eb0b0

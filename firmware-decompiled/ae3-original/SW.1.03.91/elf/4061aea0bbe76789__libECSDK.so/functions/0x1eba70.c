@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateReport。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDConsumerDevice::generateReport
 // address: 0x1eba70

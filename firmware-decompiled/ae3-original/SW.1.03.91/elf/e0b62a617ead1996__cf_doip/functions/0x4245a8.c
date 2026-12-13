@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::__detail::_Hash_node_base::_Hash_node_base。
 // rea decompile_all
 // name: FUN_004245a8
 // address: 0x4245a8

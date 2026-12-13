@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x48) 的值。
 // rea decompile_all
 // name: QStorageInfo::blockSize
 // address: 0x263698

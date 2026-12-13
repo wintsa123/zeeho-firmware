@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0030c338。
 // rea decompile_all
 // name: QQuickTextInput::deselect
 // address: 0x308164

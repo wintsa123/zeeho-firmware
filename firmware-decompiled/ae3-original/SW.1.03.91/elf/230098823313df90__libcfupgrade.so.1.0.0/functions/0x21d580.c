@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::SubFileInfo,std::allocator<mmi::upgrade::SubFileInfo>>::vector
 // address: 0x21d580

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Cos，不传入参数。
 // rea decompile_all
 // name: FT_Cos
 // address: 0x10bf50

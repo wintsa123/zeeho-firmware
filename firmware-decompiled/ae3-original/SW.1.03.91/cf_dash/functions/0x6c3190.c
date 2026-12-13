@@ -1,3 +1,4 @@
+// 功能：调用 MessageCenterData::currentPageContentChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006c3190
 // address: 0x6c3190

@@ -1,3 +1,4 @@
+// 功能：client_session：设置 verify_cert。
 // rea decompile_all
 // name: gnutls::client_session::set_verify_cert
 // address: 0x1095d0

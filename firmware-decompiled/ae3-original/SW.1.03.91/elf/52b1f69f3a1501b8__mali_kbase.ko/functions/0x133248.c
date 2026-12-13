@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_reset_gpu_is_active 的调用。
 // rea decompile_all
 // name: kbase_backend_slot_update
 // address: 0x133248

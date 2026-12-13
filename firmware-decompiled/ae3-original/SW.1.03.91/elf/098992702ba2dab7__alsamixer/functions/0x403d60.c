@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_menu_sub。
 // rea decompile_all
 // name: <EXTERNAL>::set_menu_sub
 // address: 0x403d60

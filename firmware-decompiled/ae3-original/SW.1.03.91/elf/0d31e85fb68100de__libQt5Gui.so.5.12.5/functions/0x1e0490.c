@@ -1,3 +1,4 @@
+// 功能：将调用转交给 possibleKeys。
 // rea decompile_all
 // name: QKeyMapper::possibleKeys
 // address: 0x1e0490

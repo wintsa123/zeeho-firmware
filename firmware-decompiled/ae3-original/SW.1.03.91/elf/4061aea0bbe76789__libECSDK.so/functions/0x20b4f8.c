@@ -1,3 +1,4 @@
+// 功能：PXC：发送 EnableDownloadPhoneHud。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendEnableDownloadPhoneHud
 // address: 0x20b4f8

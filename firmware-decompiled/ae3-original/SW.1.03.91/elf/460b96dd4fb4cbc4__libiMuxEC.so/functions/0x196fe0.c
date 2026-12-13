@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_STRING_set_by_NID 并返回其结果。
 // rea decompile_all
 // name: ASN1_STRING_set_by_NID
 // address: 0x196fe0

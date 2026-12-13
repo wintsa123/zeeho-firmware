@@ -1,3 +1,4 @@
+// 功能：将调用转交给 group。
 // rea decompile_all
 // name: QAbstractAnimation::group
 // address: 0x18c5b0

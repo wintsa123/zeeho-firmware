@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_request_add1_nonce。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_request_add1_nonce
 // address: 0x41c710

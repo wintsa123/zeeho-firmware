@@ -1,3 +1,4 @@
+// 功能：构造 QSGBasicGlyphNode 对象。
 // rea decompile_all
 // name: QSGBasicGlyphNode::QSGBasicGlyphNode
 // address: 0x216560

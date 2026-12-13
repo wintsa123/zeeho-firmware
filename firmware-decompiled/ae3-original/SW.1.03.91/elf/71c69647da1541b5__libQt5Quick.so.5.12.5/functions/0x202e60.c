@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deselect。
 // rea decompile_all
 // name: QQuickTextEdit::deselect
 // address: 0x202e60

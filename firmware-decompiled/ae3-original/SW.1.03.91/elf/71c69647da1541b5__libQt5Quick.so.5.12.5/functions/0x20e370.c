@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qRegisterResourceData。
 // rea decompile_all
 // name: <EXTERNAL>::qRegisterResourceData
 // address: 0x20e370

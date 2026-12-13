@@ -1,3 +1,4 @@
+// 功能：SystemManager：加载 VcdmInternalVersionsFromFile。
 // rea decompile_all
 // name: mmi::system::SystemManager::loadVcdmInternalVersionsFromFile
 // address: 0x18aac8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unlock。
 // rea decompile_all
 // name: asio::detail::scoped_lock<asio::detail::posix_mutex>::unlock
 // address: 0x1ecb40

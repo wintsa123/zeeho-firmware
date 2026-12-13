@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickOpenGLShaderEffectCommon::updateShader。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickOpenGLShaderEffectCommon::updateShader
 // address: 0x11dfc0

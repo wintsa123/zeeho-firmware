@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x243 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glTranslatexOES
 // address: 0x266b20

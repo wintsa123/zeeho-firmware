@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_default_append。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_default_append
 // address: 0x15ed20

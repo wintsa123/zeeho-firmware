@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontDatabase::writingSystemName 的调用。
 // rea decompile_all
 // name: FUN_001059ec
 // address: 0x1059ec

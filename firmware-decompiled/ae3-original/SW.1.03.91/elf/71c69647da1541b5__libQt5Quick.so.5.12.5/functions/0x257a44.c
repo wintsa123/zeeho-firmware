@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathQuad 的 relativeControlYChanged 信号。
 // rea decompile_all
 // name: QQuickPathQuad::relativeControlYChanged
 // address: 0x257a44

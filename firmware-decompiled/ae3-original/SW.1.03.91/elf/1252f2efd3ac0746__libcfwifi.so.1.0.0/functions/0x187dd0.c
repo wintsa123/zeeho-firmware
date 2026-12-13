@@ -1,3 +1,4 @@
+// 功能：构造 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Sp_counted_deleter<mmi::wifi::WiFiRpcRequestHandler*,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>::new_allocator
 // address: 0x187dd0

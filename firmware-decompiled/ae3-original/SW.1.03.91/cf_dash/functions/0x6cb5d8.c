@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 gyroYChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::gyroYChanged
 // address: 0x6cb5d8

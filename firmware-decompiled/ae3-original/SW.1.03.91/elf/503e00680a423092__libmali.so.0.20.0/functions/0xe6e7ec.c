@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、std::string::string 的调用。
 // rea decompile_all
 // name: FUN_00e6e7ec
 // address: 0xe6e7ec

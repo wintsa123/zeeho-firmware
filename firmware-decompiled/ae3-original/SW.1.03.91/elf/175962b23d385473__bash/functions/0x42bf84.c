@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 check_identifier、strlen 的调用。
 // rea decompile_all
 // name: coproc_setvars
 // address: 0x42bf84

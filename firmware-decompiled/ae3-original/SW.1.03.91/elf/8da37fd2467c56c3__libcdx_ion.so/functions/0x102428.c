@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ioctl。
 // rea decompile_all
 // name: sunxi_ion_flush_cache_all
 // address: 0x102428

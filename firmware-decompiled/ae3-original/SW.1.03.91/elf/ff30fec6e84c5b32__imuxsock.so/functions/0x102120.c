@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hashtable_insert。
 // rea decompile_all
 // name: <EXTERNAL>::hashtable_insert
 // address: 0x102120

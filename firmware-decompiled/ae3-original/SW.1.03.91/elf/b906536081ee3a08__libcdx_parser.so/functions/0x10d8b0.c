@@ -1,3 +1,4 @@
+// 功能：调用 ConfigIndxChunkInfo 并返回其结果。
 // rea decompile_all
 // name: ConfigIndxChunkInfo
 // address: 0x10d8b0

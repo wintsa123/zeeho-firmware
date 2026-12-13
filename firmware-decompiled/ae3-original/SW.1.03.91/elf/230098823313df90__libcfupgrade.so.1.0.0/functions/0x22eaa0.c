@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getNrcDescription，不传入参数。
 // rea decompile_all
 // name: SIFDevice::getNrcDescription
 // address: 0x22eaa0

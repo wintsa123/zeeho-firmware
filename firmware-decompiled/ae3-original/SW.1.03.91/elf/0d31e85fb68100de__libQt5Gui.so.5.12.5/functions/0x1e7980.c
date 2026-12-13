@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stretch。
 // rea decompile_all
 // name: QFont::stretch
 // address: 0x1e7980

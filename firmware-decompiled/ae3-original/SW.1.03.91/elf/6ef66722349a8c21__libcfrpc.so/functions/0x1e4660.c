@@ -1,3 +1,4 @@
+// 功能：将调用转交给 abandon_operations。
 // rea decompile_all
 // name: asio::detail::scheduler::abandon_operations
 // address: 0x1e4660

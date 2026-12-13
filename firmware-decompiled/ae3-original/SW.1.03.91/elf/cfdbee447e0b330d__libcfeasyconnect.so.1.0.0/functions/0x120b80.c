@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_check_len。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::easy::IEasyConnectObserver>,std::allocator<std::weak_ptr<mmi::easy::IEasyConnectObserver>>>::_M_check_len
 // address: 0x120b80

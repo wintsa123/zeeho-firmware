@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapsPushMessageHeaderInd 消息。
 // rea decompile_all
 // name: CsrBtMapsPushMessageHeaderIndDes
 // address: 0x494e2c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar2 + length。
 // rea decompile_all
 // name: ASN1_object_size
 // address: 0x257e98

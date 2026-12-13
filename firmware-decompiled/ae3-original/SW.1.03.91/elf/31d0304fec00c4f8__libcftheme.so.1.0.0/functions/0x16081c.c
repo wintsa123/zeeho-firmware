@@ -1,3 +1,4 @@
+// 功能：构造 FileInfo 对象。
 // rea decompile_all
 // name: mmi::theme::FileInfo::FileInfo
 // address: 0x16081c

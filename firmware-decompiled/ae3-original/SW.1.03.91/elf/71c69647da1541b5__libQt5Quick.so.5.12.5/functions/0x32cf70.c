@@ -1,3 +1,4 @@
+// 功能：QQuickDefaultClipNode：设置 Radius。
 // rea decompile_all
 // name: QQuickDefaultClipNode::setRadius
 // address: 0x32cf70

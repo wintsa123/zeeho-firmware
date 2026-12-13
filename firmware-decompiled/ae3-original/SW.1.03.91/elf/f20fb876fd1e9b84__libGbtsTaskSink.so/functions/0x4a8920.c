@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMsgConvInsert。
 // rea decompile_all
 // name: CsrBtScConverterInit
 // address: 0x4a8920

@@ -1,3 +1,4 @@
+// 功能：析构 QFileDevice 对象。
 // rea decompile_all
 // name: QFileDevice::~QFileDevice
 // address: 0x188100

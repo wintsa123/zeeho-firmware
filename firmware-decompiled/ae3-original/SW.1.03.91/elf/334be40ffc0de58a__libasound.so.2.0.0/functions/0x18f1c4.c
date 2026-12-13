@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_search、snd_config_get_integer 的调用。
 // rea decompile_all
 // name: snd1_pcm_direct_parse_open_conf
 // address: 0x18f1c4

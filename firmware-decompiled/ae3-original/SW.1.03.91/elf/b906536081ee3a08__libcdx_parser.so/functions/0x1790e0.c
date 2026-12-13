@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 M3uProbe 的调用。
 // rea decompile_all
 // name: HlsParserProbe
 // address: 0x1790e0

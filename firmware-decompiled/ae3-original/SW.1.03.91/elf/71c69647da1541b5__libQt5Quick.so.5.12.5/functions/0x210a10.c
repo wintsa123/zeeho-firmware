@@ -1,3 +1,4 @@
+// 功能：将调用转交给 readyToAnimate。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::readyToAnimate
 // address: 0x210a10

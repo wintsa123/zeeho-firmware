@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_reply_err。
 // rea decompile_all
 // name: FUN_0010940c
 // address: 0x10940c

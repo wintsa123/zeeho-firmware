@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AsicSetSegmentation。
 // rea decompile_all
 // name: Vp9AsicSetSegmentation
 // address: 0x104b50

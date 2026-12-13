@@ -1,3 +1,4 @@
+// 功能：QQmlMetaType：设置 TypeRegistrationNamespace。
 // rea decompile_all
 // name: QQmlMetaType::setTypeRegistrationNamespace
 // address: 0x2d7520

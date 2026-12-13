@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：检查是否具有 Alpha。
 // rea decompile_all
 // name: QSurfaceFormat::hasAlpha
 // address: 0x2046f4

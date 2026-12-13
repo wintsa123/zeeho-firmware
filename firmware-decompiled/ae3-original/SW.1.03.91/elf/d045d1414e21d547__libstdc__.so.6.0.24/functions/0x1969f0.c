@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::flush<char,std::char_traits<char>>
 // address: 0x1969f0

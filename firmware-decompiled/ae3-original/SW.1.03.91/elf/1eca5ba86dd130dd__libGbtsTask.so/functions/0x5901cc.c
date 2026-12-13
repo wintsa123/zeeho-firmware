@@ -1,3 +1,4 @@
+// 功能：判断是否为 ble_hid_by_addr。
 // rea decompile_all
 // name: is_ble_hid_by_addr
 // address: 0x5901cc

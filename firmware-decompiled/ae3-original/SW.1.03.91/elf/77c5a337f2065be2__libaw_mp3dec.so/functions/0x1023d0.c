@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xmp3_AwPolyphaseStereo，不传入参数。
 // rea decompile_all
 // name: xmp3_AwPolyphaseStereo
 // address: 0x1023d0

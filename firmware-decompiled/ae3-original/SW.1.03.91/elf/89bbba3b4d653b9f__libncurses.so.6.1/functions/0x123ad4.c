@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_screen_init_sp。
 // rea decompile_all
 // name: _nc_screen_init
 // address: 0x123ad4

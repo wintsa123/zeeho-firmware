@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crt_set_crq_extension_by_oid。
 // rea decompile_all
 // name: gnutls_x509_crt_set_crq_extensions
 // address: 0x1b86d0

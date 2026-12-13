@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：设置 BuildNetCarIp。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::setBuildNetCarIp
 // address: 0x1f3310

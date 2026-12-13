@@ -1,3 +1,4 @@
+// 功能：string：移动指定数量的元素。
 // rea decompile_all
 // name: std::__cxx11::string::_S_move
 // address: 0x2287e0

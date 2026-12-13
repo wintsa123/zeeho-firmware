@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::weak_ptr<mmi::audio::IAudioListener>const*,std::vector<std::weak_ptr<mmi::audio::IAudioListener>,std::allocator<std::weak_ptr<mmi::audio::IAudioListener>>>>::base
 // address: 0x158598

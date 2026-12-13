@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::setClipRect。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::setClipRect
 // address: 0x215600

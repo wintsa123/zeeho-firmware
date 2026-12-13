@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b19bc、FUN_0021723c。
 // rea decompile_all
 // name: std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::do_get
 // address: 0x225008

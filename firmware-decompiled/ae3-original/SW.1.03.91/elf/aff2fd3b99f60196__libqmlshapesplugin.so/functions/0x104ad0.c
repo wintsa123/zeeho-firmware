@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShape::itemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShape::itemChange
 // address: 0x104ad0

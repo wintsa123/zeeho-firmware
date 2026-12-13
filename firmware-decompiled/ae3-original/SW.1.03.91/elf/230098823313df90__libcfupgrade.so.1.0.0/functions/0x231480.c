@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<FirmInfo,std::move_iterator<FirmInfo*>>
 // address: 0x231480

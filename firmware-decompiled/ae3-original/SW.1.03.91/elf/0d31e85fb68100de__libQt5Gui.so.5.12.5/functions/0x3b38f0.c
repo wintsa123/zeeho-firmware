@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x14) 的值。
 // rea decompile_all
 // name: QOpenGLDebugMessage::source
 // address: 0x3b38f0

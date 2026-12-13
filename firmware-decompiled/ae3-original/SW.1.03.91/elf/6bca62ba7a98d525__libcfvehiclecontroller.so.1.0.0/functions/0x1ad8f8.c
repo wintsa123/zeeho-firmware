@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 NotifyState。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendNotifyState
 // address: 0x1ad8f8

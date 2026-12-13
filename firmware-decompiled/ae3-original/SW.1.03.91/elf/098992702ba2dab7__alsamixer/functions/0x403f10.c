@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 unpost_form。
 // rea decompile_all
 // name: <EXTERNAL>::unpost_form
 // address: 0x403f10

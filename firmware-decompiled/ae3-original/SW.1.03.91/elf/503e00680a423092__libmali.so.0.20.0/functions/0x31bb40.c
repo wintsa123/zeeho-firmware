@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 piVar3 + 4 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_0031bb40
 // address: 0x31bb40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 substr。
 // rea decompile_all
 // name: std::__cxx11::string::substr
 // address: 0x161620

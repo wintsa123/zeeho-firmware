@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glGetError。
 // rea decompile_all
 // name: QOpenGLFunctions::glGetError
 // address: 0x1e88a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pptr。
 // rea decompile_all
 // name: std::streambuf::pptr
 // address: 0x19ad20

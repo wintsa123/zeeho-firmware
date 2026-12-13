@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemFree 释放内存。
 // rea decompile_all
 // name: FUN_00589e50
 // address: 0x589e50

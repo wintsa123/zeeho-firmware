@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_generalizedtime_to_tm，不传入参数。
 // rea decompile_all
 // name: asn1_generalizedtime_to_tm
 // address: 0x1917c0

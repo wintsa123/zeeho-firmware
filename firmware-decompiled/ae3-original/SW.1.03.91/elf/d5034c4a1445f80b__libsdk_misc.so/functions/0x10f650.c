@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、weakref_impl::addWeakRef 的调用。
 // rea decompile_all
 // name: android::RefBase::weakref_type::attemptIncWeak
 // address: 0x10f650

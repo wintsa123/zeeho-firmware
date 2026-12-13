@@ -1,3 +1,4 @@
+// 功能：将调用转交给 useBlitProgram。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::useBlitProgram
 // address: 0x1e51b0

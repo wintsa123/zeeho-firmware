@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 widthChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::widthChanged
 // address: 0x1b738c

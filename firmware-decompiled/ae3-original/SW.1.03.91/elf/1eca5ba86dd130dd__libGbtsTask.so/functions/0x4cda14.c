@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 send_to_hci_with_handle 的调用。
 // rea decompile_all
 // name: dm_acl_send_to_hci_with_handle
 // address: 0x4cda14

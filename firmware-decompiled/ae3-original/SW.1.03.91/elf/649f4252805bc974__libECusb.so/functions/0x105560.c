@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_log_v，不传入参数。
 // rea decompile_all
 // name: usbi_log
 // address: 0x105560

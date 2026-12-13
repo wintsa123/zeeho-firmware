@@ -1,3 +1,4 @@
+// 功能：将调用转交给 srand48_r。
 // rea decompile_all
 // name: srand48
 // address: 0x134b38

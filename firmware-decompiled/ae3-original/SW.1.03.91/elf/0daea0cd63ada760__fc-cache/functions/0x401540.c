@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcInitLoadConfig。
 // rea decompile_all
 // name: <EXTERNAL>::FcInitLoadConfig
 // address: 0x401540

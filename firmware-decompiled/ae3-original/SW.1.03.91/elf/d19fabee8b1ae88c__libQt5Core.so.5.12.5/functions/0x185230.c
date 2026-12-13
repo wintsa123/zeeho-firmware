@@ -1,3 +1,4 @@
+// 功能：QProcess：设置 StandardErrorFile。
 // rea decompile_all
 // name: QProcess::setStandardErrorFile
 // address: 0x185230

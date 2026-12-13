@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：执行递增操作。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<S19Segment*,std::vector<S19Segment,std::allocator<S19Segment>>>::operator++
 // address: 0x2c9604

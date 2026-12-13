@@ -1,3 +1,4 @@
+// 功能：QQuickShape：设置 ContainsMode。
 // rea decompile_all
 // name: QQuickShape::setContainsMode
 // address: 0x111a00

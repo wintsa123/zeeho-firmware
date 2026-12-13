@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveToThread。
 // rea decompile_all
 // name: QObject::moveToThread
 // address: 0x188110

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 numa_uninit。
 // rea decompile_all
 // name: <EXTERNAL>::numa_uninit
 // address: 0x402dd0

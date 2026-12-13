@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x20 处的操作。
 // rea decompile_all
 // name: nettle_ccm_set_nonce
 // address: 0x10ed78

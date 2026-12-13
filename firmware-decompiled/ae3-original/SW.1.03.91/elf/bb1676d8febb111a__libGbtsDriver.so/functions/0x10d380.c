@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BccmdHeaderInterpretation，不传入参数。
 // rea decompile_all
 // name: BccmdHeaderInterpretation
 // address: 0x10d380

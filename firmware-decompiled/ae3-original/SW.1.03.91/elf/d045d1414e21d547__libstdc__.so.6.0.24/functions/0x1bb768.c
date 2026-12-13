@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 streambuf::pptr、streambuf::epptr 的调用。
 // rea decompile_all
 // name: std::strstreambuf::overflow
 // address: 0x1bb768

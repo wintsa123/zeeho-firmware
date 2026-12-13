@@ -1,3 +1,4 @@
+// 功能：QQuickListView：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickListView::metaObject
 // address: 0x35a124

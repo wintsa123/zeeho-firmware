@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<mmi::audio::AudioStreamType_const,std::__cxx11::string>::pair<mmi::audio::AudioStreamType,char_const(&)[6],true>
 // address: 0x14fa70

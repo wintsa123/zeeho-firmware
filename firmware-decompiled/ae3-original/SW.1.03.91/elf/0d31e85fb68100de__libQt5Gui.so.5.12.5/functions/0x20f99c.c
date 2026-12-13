@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 widthChanged 信号。
 // rea decompile_all
 // name: QWindow::widthChanged
 // address: 0x20f99c

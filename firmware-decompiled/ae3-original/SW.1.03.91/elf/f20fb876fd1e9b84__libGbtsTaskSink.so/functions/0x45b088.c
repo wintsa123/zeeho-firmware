@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_CLEAR_PARAM_CACHE_CFM_T 消息。
 // rea decompile_all
 // name: DM_CLEAR_PARAM_CACHE_CFM_TSer
 // address: 0x45b088

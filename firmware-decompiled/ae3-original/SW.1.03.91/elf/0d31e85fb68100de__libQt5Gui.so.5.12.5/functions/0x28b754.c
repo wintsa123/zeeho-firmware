@@ -1,3 +1,4 @@
+// 功能：QTextEngine：设置 PreeditArea。
 // rea decompile_all
 // name: QTextEngine::setPreeditArea
 // address: 0x28b754

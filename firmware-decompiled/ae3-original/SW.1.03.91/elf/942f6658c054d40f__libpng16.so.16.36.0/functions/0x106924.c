@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x298c。
 // rea decompile_all
 // name: png_access_version_number
 // address: 0x106924

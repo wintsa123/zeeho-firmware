@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：设置 RenderTarget。
 // rea decompile_all
 // name: QQuickPaintedItem::setRenderTarget
 // address: 0x2f43c0

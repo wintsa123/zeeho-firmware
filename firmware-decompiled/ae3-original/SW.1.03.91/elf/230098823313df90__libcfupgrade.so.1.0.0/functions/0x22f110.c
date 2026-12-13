@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::datalink::IDataLinkManager::defaultDataLinkManager。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::datalink::IDataLinkManager::defaultDataLinkManager
 // address: 0x22f110

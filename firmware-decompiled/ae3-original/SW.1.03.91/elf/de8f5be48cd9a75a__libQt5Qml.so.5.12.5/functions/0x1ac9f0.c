@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_declareVar。
 // rea decompile_all
 // name: QV4::Runtime::method_declareVar
 // address: 0x1ac9f0

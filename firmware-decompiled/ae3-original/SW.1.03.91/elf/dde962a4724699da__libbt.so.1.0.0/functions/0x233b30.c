@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::bt::ClassicBtPhoneManagerRpcClientListener,std::allocator<mmi::bt::ClassicBtPhoneManagerRpcClientListener>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<mmi::bt::ClassicBtPhoneManagerClient*>
 // address: 0x233b30

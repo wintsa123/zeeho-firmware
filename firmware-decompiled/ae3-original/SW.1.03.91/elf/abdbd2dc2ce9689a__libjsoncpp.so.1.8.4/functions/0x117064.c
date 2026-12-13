@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_erase、std::__cxx11::string::_M_dispose 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_erase
 // address: 0x117064

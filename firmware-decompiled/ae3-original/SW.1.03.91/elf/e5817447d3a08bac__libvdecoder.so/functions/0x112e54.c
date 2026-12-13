@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_calloc、SbmStreamGetBufferSize 的调用。
 // rea decompile_all
 // name: SbmStreamUpdateDebugInfo
 // address: 0x112e54

@@ -1,3 +1,4 @@
+// 功能：Renderer：更新 StencilClip。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::updateStencilClip
 // address: 0x2637dc

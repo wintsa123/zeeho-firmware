@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMsgConvFind、CsrUint16Des 的调用。
 // rea decompile_all
 // name: FUN_00532a74
 // address: 0x532a74

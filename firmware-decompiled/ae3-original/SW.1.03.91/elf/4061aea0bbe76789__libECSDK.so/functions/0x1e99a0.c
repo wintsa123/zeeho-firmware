@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getWorkspace。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getWorkspace
 // address: 0x1e99a0

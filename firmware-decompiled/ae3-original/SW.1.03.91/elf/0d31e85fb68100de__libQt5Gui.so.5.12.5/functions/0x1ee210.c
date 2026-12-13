@@ -1,3 +1,4 @@
+// 功能：QFontDatabase：解析 FontName。
 // rea decompile_all
 // name: QFontDatabase::parseFontName
 // address: 0x1ee210

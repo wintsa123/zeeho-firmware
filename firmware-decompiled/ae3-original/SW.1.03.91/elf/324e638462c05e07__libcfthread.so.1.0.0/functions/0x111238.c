@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<std::thread,std::allocator<std::thread>>::size
 // address: 0x111238

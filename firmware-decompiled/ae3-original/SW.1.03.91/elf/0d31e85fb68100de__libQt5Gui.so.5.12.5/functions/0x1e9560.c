@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gradient。
 // rea decompile_all
 // name: QBrush::gradient
 // address: 0x1e9560

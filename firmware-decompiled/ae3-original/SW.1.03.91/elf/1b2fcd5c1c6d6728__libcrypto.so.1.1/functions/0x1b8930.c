@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、CMS_sign 的调用。
 // rea decompile_all
 // name: CMS_sign_receipt
 // address: 0x1b8930

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ostream::put。
 // rea decompile_all
 // name: <EXTERNAL>::std::ostream::put
 // address: 0x11b130

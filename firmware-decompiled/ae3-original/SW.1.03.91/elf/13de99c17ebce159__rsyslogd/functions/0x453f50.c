@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cnfstmtNew。
 // rea decompile_all
 // name: cnfstmtNewContinue
 // address: 0x453f50

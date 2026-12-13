@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003ca5d4。
 // rea decompile_all
 // name: QVulkanInstance::destroy
 // address: 0x3ca6a0

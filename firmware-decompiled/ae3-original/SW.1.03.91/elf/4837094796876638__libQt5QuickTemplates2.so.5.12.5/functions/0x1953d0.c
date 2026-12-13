@@ -1,3 +1,4 @@
+// 功能：QQuickButtonGroup：设置 CheckedButton。
 // rea decompile_all
 // name: QQuickButtonGroup::setCheckedButton
 // address: 0x1953d0

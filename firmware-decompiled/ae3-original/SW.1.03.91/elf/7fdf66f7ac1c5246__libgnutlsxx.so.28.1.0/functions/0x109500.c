@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_mac_get。
 // rea decompile_all
 // name: gnutls::session::get_mac
 // address: 0x109500

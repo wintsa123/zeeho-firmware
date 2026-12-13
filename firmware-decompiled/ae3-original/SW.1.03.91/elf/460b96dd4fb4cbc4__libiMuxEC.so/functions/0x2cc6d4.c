@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UI_OpenSSL 的调用。
 // rea decompile_all
 // name: FUN_002cc6d4
 // address: 0x2cc6d4

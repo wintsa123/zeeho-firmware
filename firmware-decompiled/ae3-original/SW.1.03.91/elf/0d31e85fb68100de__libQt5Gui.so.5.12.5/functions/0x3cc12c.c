@@ -1,3 +1,4 @@
+// 功能：QVulkanWindow：设置 PreferredColorFormats。
 // rea decompile_all
 // name: QVulkanWindow::setPreferredColorFormats
 // address: 0x3cc12c

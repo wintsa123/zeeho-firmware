@@ -1,3 +1,4 @@
+// 功能：QQuickPathCubic：检查是否具有 RelativeControl1Y。
 // rea decompile_all
 // name: QQuickPathCubic::hasRelativeControl1Y
 // address: 0x258dd0

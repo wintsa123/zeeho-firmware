@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _nettle_ecc_j_to_a。
 // rea decompile_all
 // name: <EXTERNAL>::_nettle_ecc_j_to_a
 // address: 0x12fc70

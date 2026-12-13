@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_init、std::__throw_bad_cast 的调用。
 // rea decompile_all
 // name: FUN_001e8c3c
 // address: 0x1e8c3c

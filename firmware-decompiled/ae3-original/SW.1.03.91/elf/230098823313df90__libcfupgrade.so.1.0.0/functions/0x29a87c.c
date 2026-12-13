@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: std::move_iterator<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>*>::base
 // address: 0x29a87c

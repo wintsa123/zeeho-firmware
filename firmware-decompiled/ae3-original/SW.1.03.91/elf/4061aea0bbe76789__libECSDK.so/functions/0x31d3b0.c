@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、_Rb_tree_decrement 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,CarbitECSDK::FuncRet>,std::_Select1st<std::pair<std::__cxx11::string_const,CarbitECSDK::FuncRet>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,CarbitECSDK::FuncRet>>>::_M_get_insert_unique_pos
 // address: 0x31d3b0

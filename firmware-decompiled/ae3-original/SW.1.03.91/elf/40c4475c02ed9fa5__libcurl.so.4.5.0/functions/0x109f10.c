@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_version_info，不传入参数。
 // rea decompile_all
 // name: curl_version_info
 // address: 0x109f10

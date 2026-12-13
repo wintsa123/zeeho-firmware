@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 PassengerStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendPassengerStatus
 // address: 0x2102e0

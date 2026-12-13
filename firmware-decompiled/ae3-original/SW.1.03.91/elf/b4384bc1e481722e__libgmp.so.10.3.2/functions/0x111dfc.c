@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __gmpz_bin_uiui。
 // rea decompile_all
 // name: FUN_00111dfc
 // address: 0x111dfc

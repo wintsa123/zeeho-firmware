@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::query_fn_impl<void,asio::execution::prefer_only<asio::execution::detail::outstanding_work::untracked_t<0>>>
 // address: 0x1edf30

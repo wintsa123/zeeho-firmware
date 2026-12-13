@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_Resume_or_Rethrow、std::terminate 的调用。
 // rea decompile_all
 // name: __cxa_rethrow
 // address: 0x1a1328

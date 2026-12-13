@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x58 写入 *DAT_0101ce1c 的操作。
 // rea decompile_all
 // name: FUN_0101ce10
 // address: 0x101ce10

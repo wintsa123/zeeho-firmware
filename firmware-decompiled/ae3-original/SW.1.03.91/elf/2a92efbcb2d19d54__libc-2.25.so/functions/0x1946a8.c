@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strftime_l 的调用。
 // rea decompile_all
 // name: strftime
 // address: 0x1946a8

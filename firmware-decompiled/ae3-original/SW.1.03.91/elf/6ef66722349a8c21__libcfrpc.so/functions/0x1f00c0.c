@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_propagate_on_copy_assign，不传入参数。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>>>::_S_propagate_on_copy_assign
 // address: 0x1f00c0

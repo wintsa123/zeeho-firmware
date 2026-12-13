@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontal。
 // rea decompile_all
 // name: QQuickScrollIndicatorAttached::horizontal
 // address: 0x1862b0

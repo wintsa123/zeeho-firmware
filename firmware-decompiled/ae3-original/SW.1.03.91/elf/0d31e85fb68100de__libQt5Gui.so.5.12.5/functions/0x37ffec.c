@@ -1,3 +1,4 @@
+// 功能：析构 QDoubleValidator 对象。
 // rea decompile_all
 // name: QDoubleValidator::~QDoubleValidator
 // address: 0x37ffec

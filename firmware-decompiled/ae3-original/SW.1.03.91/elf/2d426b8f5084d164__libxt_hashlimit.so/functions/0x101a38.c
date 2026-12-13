@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_register_matches。
 // rea decompile_all
 // name: libxt_hashlimit_init
 // address: 0x101a38

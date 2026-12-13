@@ -1,3 +1,4 @@
+// 功能：析构 error_category 对象。
 // rea decompile_all
 // name: std::_V2::error_category::~error_category
 // address: 0x1bb148

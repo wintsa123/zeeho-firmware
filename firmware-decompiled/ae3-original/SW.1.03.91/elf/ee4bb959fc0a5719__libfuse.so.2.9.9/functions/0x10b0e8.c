@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xffffffea。
 // rea decompile_all
 // name: fuse_invalidate
 // address: 0x10b0e8

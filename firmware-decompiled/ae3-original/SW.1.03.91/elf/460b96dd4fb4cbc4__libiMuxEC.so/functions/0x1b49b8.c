@@ -1,3 +1,4 @@
+// 功能：将调用转交给 socket_receive_timeout，不传入参数。
 // rea decompile_all
 // name: socket_receive
 // address: 0x1b49b8

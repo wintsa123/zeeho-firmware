@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 interactiveChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::interactiveChanged
 // address: 0x323940

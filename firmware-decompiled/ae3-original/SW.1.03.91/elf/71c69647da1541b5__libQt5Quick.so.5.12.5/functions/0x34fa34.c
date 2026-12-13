@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 DisplayMarginEnd。
 // rea decompile_all
 // name: QQuickItemView::setDisplayMarginEnd
 // address: 0x34fa34

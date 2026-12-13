@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleRenderCompReset 并返回其结果。
 // rea decompile_all
 // name: SubtitleRenderCompReset
 // address: 0x107c80

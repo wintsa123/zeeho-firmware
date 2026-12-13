@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_compatible_revision。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_compatible_revision
 // address: 0x403430

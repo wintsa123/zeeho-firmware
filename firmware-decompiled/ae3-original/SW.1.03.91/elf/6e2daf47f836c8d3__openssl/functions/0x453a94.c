@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_STORE_set_lookup_crls。
 // rea decompile_all
 // name: FUN_00453a94
 // address: 0x453a94

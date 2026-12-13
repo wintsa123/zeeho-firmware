@@ -1,3 +1,4 @@
+// 功能：调用 BN_is_bit_set 并返回其结果。
 // rea decompile_all
 // name: BN_is_bit_set
 // address: 0x190e30

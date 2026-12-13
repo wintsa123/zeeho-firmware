@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 Device。
 // rea decompile_all
 // name: QTextStream::setDevice
 // address: 0x31ad6c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_probe_is_wholedisk、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_0011c514
 // address: 0x11c514

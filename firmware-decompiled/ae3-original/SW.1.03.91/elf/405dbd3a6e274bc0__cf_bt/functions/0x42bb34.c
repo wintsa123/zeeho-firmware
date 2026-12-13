@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__detail::__distance_fw<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>const*>
 // address: 0x42bb34

@@ -1,3 +1,4 @@
+// 功能：读取 QSequentialAnimationGroup 的时长。
 // rea decompile_all
 // name: QSequentialAnimationGroup::duration
 // address: 0x1993f0

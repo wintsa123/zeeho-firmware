@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_info、snd_pcm_info_get_card 的调用。
 // rea decompile_all
 // name: snd1_pcm_direct_initialize_poll_fd
 // address: 0x18e5e8

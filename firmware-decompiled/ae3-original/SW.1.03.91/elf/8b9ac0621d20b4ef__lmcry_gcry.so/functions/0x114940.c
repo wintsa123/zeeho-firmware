@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gcry_strerror。
 // rea decompile_all
 // name: <EXTERNAL>::gcry_strerror
 // address: 0x114940

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlContextData::QQmlContextData、QQmlContextData::setParent 的调用。
 // rea decompile_all
 // name: FUN_002e4b94
 // address: 0x2e4b94

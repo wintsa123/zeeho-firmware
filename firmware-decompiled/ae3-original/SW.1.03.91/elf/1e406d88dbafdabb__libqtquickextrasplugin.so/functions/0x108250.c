@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPropertyAnimation::setPropertyName。
 // rea decompile_all
 // name: <EXTERNAL>::QPropertyAnimation::setPropertyName
 // address: 0x108250

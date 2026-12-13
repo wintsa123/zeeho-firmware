@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::boot_animation::IBootAnimationListener>>>::construct<std::weak_ptr<mmi::boot_animation::IBootAnimationListener>,std::weak_ptr<mmi::boot_animation::IBootAnimationListener>>
 // address: 0x1470d0

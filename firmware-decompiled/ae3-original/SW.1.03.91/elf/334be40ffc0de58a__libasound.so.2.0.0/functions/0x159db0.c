@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_dump_hw_setup、snd_pcm_dump_sw_setup 的调用。
 // rea decompile_all
 // name: snd_pcm_dump_setup
 // address: 0x159db0

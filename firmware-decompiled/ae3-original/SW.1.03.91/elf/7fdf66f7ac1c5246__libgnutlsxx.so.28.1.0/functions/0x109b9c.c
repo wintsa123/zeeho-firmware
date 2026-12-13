@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_dh_get_group 的调用。
 // rea decompile_all
 // name: gnutls::session::get_dh_group
 // address: 0x109b9c

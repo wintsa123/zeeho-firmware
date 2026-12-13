@@ -1,3 +1,4 @@
+// 功能：构造 QQuickImageProviderOptions 对象。
 // rea decompile_all
 // name: QQuickImageProviderOptions::QQuickImageProviderOptions
 // address: 0x2083c0

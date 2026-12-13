@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_CIPHER_get_handshake_digest
 // address: 0x12ebd4

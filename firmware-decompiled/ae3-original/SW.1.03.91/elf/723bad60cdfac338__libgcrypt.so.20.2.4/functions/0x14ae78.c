@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、gpg_err_code_from_syserror 的调用。
 // rea decompile_all
 // name: FUN_0014ae78
 // address: 0x14ae78

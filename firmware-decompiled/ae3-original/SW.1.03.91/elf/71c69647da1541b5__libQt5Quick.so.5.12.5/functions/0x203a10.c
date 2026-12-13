@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QElapsedTimer::nsecsElapsed。
 // rea decompile_all
 // name: <EXTERNAL>::QElapsedTimer::nsecsElapsed
 // address: 0x203a10

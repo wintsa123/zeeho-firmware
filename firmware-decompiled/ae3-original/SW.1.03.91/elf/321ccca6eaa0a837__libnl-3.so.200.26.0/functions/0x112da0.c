@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、pthread_rwlock_wrlock 的调用。
 // rea decompile_all
 // name: FUN_00112da0
 // address: 0x112da0

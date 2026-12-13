@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CONF_set_nconf、NCONF_free_data 的调用。
 // rea decompile_all
 // name: CONF_free
 // address: 0x1bb2e0

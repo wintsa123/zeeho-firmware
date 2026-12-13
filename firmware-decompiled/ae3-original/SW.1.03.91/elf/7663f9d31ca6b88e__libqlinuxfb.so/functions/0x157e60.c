@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _setjmp、FT_Outline_Decompose 的调用。
 // rea decompile_all
 // name: FUN_00157e60
 // address: 0x157e60

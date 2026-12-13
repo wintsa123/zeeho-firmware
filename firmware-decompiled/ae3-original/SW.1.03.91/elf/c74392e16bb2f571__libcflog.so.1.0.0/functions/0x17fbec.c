@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_head 的调用。
 // rea decompile_all
 // name: std::__get_helper<0ul,mmi::log::HttpClient*,std::default_delete<mmi::log::HttpClient>>
 // address: 0x17fbec

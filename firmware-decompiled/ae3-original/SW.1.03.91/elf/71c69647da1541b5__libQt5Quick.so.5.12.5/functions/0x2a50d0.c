@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextureFileReader::canRead 的调用。
 // rea decompile_all
 // name: FUN_002a50d0
 // address: 0x2a50d0

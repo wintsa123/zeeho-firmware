@@ -1,3 +1,4 @@
+// 功能：调用 operator_cast_to_long_long 并返回其结果。
 // rea decompile_all
 // name: libconfig::Setting::operator.cast.to.long
 // address: 0x10e0d8

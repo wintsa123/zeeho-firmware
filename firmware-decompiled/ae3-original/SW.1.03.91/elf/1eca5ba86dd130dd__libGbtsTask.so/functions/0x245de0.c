@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 inet_ntoa。
 // rea decompile_all
 // name: <EXTERNAL>::inet_ntoa
 // address: 0x245de0

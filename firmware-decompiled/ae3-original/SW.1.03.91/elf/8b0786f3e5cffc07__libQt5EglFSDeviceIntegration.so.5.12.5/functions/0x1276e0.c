@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglGetCurrentContext。
 // rea decompile_all
 // name: <EXTERNAL>::eglGetCurrentContext
 // address: 0x1276e0

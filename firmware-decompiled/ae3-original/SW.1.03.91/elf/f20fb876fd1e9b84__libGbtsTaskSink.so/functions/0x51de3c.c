@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDspmStreamConfigureReq 消息。
 // rea decompile_all
 // name: CsrDspmStreamConfigureReqSer
 // address: 0x51de3c

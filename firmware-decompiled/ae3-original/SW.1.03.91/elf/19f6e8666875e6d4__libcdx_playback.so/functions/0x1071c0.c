@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AwMessageQueueWaitMessage。
 // rea decompile_all
 // name: <EXTERNAL>::AwMessageQueueWaitMessage
 // address: 0x1071c0

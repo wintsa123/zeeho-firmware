@@ -1,3 +1,4 @@
+// 功能：检查 add_mapping。
 // rea decompile_all
 // name: check_add_mapping
 // address: 0x10ed08

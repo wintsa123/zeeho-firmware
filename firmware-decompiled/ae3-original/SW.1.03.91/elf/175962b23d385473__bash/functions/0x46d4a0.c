@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_flag 的调用。
 // rea decompile_all
 // name: list_minus_o_opts
 // address: 0x46d4a0

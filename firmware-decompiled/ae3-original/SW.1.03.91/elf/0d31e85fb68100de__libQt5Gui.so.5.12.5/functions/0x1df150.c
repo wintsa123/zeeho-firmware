@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 Pressure。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setPressure
 // address: 0x1df150

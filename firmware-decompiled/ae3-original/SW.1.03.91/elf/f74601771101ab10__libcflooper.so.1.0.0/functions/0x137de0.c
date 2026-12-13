@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pop_front。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::pop_front
 // address: 0x137de0

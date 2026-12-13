@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: SSL_CTX_set_default_verify_paths
 // address: 0x10340c

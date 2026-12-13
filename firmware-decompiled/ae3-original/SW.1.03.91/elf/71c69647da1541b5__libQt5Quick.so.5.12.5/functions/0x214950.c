@@ -1,3 +1,4 @@
+// 功能：QSGTexture：设置 AnisotropyLevel。
 // rea decompile_all
 // name: QSGTexture::setAnisotropyLevel
 // address: 0x214950

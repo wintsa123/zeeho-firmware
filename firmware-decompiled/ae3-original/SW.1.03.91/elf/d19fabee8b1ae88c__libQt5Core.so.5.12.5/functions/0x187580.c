@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLoaded。
 // rea decompile_all
 // name: QPluginLoader::isLoaded
 // address: 0x187580

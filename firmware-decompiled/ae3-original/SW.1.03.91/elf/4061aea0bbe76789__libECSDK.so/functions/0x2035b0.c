@@ -1,3 +1,4 @@
+// 功能：析构 Mirror 对象。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::~Mirror
 // address: 0x2035b0

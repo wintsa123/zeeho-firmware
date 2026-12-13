@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_mixer_class_get_mixer，不传入参数。
 // rea decompile_all
 // name: snd_mixer_class_get_mixer
 // address: 0x134df0

@@ -1,3 +1,4 @@
+// 功能：QDateTimeParser：解析 格式。
 // rea decompile_all
 // name: QDateTimeParser::parseFormat
 // address: 0x227458

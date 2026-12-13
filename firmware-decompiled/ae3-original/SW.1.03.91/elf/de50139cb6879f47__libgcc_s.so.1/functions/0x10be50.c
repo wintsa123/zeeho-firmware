@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 800 处的字段。
 // rea decompile_all
 // name: _Unwind_GetLanguageSpecificData
 // address: 0x10be50

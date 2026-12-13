@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAnimationDriver::isRunning。
 // rea decompile_all
 // name: <EXTERNAL>::QAnimationDriver::isRunning
 // address: 0x205f20

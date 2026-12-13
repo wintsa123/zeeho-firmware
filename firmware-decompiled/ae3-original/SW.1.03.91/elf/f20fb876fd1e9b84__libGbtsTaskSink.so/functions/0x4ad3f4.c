@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtScUpdateTrustLevelInd 消息。
 // rea decompile_all
 // name: CsrBtScUpdateTrustLevelIndDes
 // address: 0x4ad3f4

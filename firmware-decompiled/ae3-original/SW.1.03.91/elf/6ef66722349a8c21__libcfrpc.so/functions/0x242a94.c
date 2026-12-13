@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 local::stream_protocol::type、reactive_socket_service_base::do_assign 的调用。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service<asio::local::stream_protocol>::assign
 // address: 0x242a94

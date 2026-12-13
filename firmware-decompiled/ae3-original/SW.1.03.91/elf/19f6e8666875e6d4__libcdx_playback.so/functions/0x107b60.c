@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompSetSeekInfo 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompSetSeekInfo
 // address: 0x107b60

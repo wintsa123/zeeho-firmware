@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 Id。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setId
 // address: 0x1ef370

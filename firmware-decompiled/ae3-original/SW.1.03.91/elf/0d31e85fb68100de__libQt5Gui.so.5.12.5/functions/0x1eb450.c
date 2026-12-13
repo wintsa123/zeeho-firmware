@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromImage，不传入参数。
 // rea decompile_all
 // name: QRasterPlatformPixmap::fromImage
 // address: 0x1eb450

@@ -1,3 +1,4 @@
+// 功能：调用 AvsSearchStartcode 并返回其结果。
 // rea decompile_all
 // name: AvsSearchStartcode
 // address: 0x102410

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTheme::palette。
 // rea decompile_all
 // name: QQuickSpinBox::defaultPalette
 // address: 0x1c5d20

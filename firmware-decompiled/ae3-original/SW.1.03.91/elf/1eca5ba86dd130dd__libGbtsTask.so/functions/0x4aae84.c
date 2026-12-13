@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdCleanupReq 消息。
 // rea decompile_all
 // name: CsrBtSdCleanupReqSer
 // address: 0x4aae84

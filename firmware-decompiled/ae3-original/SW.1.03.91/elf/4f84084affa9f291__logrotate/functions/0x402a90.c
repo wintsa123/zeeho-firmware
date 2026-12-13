@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strcoll。
 // rea decompile_all
 // name: <EXTERNAL>::strcoll
 // address: 0x402a90

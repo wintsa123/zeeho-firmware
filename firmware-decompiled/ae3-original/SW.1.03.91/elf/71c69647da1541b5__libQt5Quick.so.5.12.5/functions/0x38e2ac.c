@@ -1,3 +1,4 @@
+// 功能：QQuickFramebufferObject：判断是否为 TextureProvider。
 // rea decompile_all
 // name: QQuickFramebufferObject::isTextureProvider
 // address: 0x38e2ac

@@ -1,3 +1,4 @@
+// 功能：析构 QAbstractTextDocumentLayoutPrivate 对象。
 // rea decompile_all
 // name: QAbstractTextDocumentLayoutPrivate::~QAbstractTextDocumentLayoutPrivate
 // address: 0x1ec860

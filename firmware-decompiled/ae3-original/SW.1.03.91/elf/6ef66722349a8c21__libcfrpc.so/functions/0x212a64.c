@@ -1,3 +1,4 @@
+// 功能：构造 allocator_impl_base 对象。
 // rea decompile_all
 // name: asio::execution_context::allocator_impl_base::allocator_impl_base
 // address: 0x212a64

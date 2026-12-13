@@ -1,3 +1,4 @@
+// 功能：UpgradeCPListener：处理 PropertyUpdate 事件。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeCPListener::onPropertyUpdate
 // address: 0x245368

@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：判断是否为 SavingSession。
 // rea decompile_all
 // name: QGuiApplication::isSavingSession
 // address: 0x206888

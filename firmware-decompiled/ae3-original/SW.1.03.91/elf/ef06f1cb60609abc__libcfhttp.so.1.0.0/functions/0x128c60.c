@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateBoundary_abi_cxx11_。
 // rea decompile_all
 // name: mmi::utils::HttpClientUtil::generateBoundary[abi:cxx11]
 // address: 0x128c60

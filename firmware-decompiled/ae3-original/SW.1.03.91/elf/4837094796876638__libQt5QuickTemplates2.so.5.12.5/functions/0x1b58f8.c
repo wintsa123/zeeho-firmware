@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 Mid。
 // rea decompile_all
 // name: QQuickPalette::resetMid
 // address: 0x1b58f8

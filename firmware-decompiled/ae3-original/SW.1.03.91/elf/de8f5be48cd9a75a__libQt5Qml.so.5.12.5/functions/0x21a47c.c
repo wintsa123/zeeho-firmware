@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PropertyKey::toQString，不传入参数。
 // rea decompile_all
 // name: QV4::Heap::InternalClass::keyAt
 // address: 0x21a47c

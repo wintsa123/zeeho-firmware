@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsdiff_read，不传入参数。
 // rea decompile_all
 // name: dsdiff_read
 // address: 0x101bd0

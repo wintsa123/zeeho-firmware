@@ -1,3 +1,4 @@
+// 功能：调用 PEM_ASN1_read_bio 并返回其结果。
 // rea decompile_all
 // name: PEM_ASN1_read_bio
 // address: 0x198500

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wrap_slowPath。
 // rea decompile_all
 // name: QV4::QObjectWrapper::wrap_slowPath
 // address: 0x1adbb0

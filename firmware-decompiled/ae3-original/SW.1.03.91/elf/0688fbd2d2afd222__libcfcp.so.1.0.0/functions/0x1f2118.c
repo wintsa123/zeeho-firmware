@@ -1,3 +1,4 @@
+// 功能：构造 CpManagerService 对象。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::CpManagerService
 // address: 0x1f2118

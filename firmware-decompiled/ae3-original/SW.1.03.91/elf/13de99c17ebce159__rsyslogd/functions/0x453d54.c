@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cnfstmtNew 的调用。
 // rea decompile_all
 // name: cnfstmtNewSet
 // address: 0x453d54

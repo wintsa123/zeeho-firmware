@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmp_get_memory_functions。
 // rea decompile_all
 // name: <EXTERNAL>::__gmp_get_memory_functions
 // address: 0x107770

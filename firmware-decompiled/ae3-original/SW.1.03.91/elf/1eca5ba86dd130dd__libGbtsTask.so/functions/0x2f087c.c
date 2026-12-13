@@ -1,3 +1,4 @@
+// 功能：处理 A2dpDiscoverCfm。
 // rea decompile_all
 // name: handleA2dpDiscoverCfm
 // address: 0x2f087c

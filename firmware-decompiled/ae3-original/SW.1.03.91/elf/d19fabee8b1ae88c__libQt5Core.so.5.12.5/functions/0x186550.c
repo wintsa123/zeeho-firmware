@@ -1,3 +1,4 @@
+// 功能：将调用转交给 number。
 // rea decompile_all
 // name: QString::number
 // address: 0x186550

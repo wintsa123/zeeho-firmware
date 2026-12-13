@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemImplicitHeightChanged。
 // rea decompile_all
 // name: QQuickPanePrivate::itemImplicitHeightChanged
 // address: 0x188b90

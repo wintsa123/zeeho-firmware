@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SendEvent 的调用。
 // rea decompile_all
 // name: FUN_ffffff8008011324
 // address: 0xffffff8008011324

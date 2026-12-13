@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_allocate_node 的调用。
 // rea decompile_all
 // name: std::_Deque_base<std::function<void()>,std::allocator<std::function<void()>>>::_M_create_nodes
 // address: 0x111750

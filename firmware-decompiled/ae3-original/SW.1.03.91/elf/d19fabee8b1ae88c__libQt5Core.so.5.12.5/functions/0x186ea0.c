@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentAnimationChanged。
 // rea decompile_all
 // name: QSequentialAnimationGroup::currentAnimationChanged
 // address: 0x186ea0

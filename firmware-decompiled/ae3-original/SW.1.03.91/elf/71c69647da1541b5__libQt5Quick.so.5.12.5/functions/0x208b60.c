@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qIsNaN。
 // rea decompile_all
 // name: <EXTERNAL>::qIsNaN
 // address: 0x208b60

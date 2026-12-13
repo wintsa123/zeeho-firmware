@@ -1,3 +1,4 @@
+// 功能：certificate_credentials：设置 x509_crl_file。
 // rea decompile_all
 // name: gnutls::certificate_credentials::set_x509_crl_file
 // address: 0x109cd4

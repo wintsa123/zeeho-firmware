@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveFormats。
 // rea decompile_all
 // name: QTextEngine::resolveFormats
 // address: 0x1dff60

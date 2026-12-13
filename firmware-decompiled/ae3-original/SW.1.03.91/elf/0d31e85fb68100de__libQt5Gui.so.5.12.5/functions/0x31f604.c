@@ -1,3 +1,4 @@
+// 功能：QPageLayout：设置 LeftMargin。
 // rea decompile_all
 // name: QPageLayout::setLeftMargin
 // address: 0x31f604

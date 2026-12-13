@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_push_info_ 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_push_info_
 // address: 0x18ecf0

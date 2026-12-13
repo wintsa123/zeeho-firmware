@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRootPath。
 // rea decompile_all
 // name: QFileSystemEntry::isRootPath
 // address: 0x18ad80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickWindow::maybeUpdate。
 // rea decompile_all
 // name: FUN_00253968
 // address: 0x253968

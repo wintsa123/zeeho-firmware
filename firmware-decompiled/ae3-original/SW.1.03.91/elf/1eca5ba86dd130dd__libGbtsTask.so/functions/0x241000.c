@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvQosIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvQosIndSend
 // address: 0x241000

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_get_chip_version 的调用。
 // rea decompile_all
 // name: atbm_dev_etf_get_result
 // address: 0x176f00

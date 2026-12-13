@@ -1,3 +1,4 @@
+// 功能：检查 pgsql。
 // rea decompile_all
 // name: check_pgsql
 // address: 0x43d098

@@ -1,3 +1,4 @@
+// 功能：读取 fixed_rate_set。
 // rea decompile_all
 // name: get_fixed_rate_set
 // address: 0x143200

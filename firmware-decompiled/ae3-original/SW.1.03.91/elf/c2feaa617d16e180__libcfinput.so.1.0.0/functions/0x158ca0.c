@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: std::move_iterator<std::weak_ptr<mmi::input::IInputEventListener>*>::base
 // address: 0x158ca0

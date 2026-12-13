@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: qt_quick_controls_style_path
 // address: 0x10489c

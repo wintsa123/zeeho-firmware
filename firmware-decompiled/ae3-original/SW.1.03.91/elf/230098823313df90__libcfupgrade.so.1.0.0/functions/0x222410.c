@@ -1,3 +1,4 @@
+// 功能：SIFDeviceUpgrade：发送 ProgramDataRequest。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::sendProgramDataRequest
 // address: 0x222410

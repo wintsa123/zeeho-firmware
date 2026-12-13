@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_access。
 // rea decompile_all
 // name: std::_Any_data::_M_access
 // address: 0x1344e0

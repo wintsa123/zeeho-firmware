@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：重置 PreferredHighlightBegin。
 // rea decompile_all
 // name: QQuickItemView::resetPreferredHighlightBegin
 // address: 0x34fc70

@@ -1,3 +1,4 @@
+// 功能：析构 QSGDefaultDistanceFieldGlyphCache 对象。
 // rea decompile_all
 // name: QSGDefaultDistanceFieldGlyphCache::~QSGDefaultDistanceFieldGlyphCache
 // address: 0x2851b8

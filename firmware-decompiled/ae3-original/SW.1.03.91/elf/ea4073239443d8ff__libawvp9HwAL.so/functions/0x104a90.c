@@ -1,3 +1,4 @@
+// 功能：调用 Vp9ReleaseDecodeBuffer 并返回其结果。
 // rea decompile_all
 // name: Vp9ReleaseDecodeBuffer
 // address: 0x104a90

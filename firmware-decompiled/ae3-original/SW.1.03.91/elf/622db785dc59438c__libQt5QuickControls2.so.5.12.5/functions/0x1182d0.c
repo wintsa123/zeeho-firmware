@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImage::setVerticalAlignment。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImage::setVerticalAlignment
 // address: 0x1182d0

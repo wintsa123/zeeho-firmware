@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_init_bcm，不传入参数。
 // rea decompile_all
 // name: config_init_bcm
 // address: 0x10ce80

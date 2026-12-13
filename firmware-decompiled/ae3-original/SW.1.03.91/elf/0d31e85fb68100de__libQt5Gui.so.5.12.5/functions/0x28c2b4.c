@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0028bb94。
 // rea decompile_all
 // name: QTextEngine::resolveFormats
 // address: 0x28c2b4

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 8) + 0x89) 的值。
 // rea decompile_all
 // name: QQuickTransition::reversible
 // address: 0x23a0a8

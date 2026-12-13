@@ -1,3 +1,4 @@
+// 功能：调用 AwOmxVdecPortGetBufferSupplier 并返回其结果。
 // rea decompile_all
 // name: AwOmxVdecPortGetBufferSupplier
 // address: 0x102230

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 centerInChanged。
 // rea decompile_all
 // name: QQuickAnchors::centerInChanged
 // address: 0x208510

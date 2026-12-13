@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见逐字节比较两段内存、分配清零的内存的操作。
 // rea decompile_all
 // name: FUN_0040ffc8
 // address: 0x40ffc8

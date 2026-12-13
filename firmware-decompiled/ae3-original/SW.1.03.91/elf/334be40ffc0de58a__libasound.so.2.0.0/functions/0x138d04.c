@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_topdir、strlen 的调用。
 // rea decompile_all
 // name: FUN_00138d04
 // address: 0x138d04

@@ -1,3 +1,4 @@
+// 功能：调用 malloc 分配堆内存。
 // rea decompile_all
 // name: FUN_001c3720
 // address: 0x1c3720

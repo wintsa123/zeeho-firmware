@@ -1,3 +1,4 @@
+// 功能：string：移除指定元素。
 // rea decompile_all
 // name: std::string::erase
 // address: 0x18e0fc

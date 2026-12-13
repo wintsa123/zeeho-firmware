@@ -1,3 +1,4 @@
+// 功能：调用 NotifyData::faultTitleChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00626ca0
 // address: 0x626ca0

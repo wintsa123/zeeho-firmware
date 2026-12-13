@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
 // rea decompile_all
 // name: (mmi::upgrade::IUpgradeComponent::**std::__copy_move<true,true,std::random_access_iterator_tag>::__copy_m<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>(UpgradeStatus(mmi::upgrade::IUpgradeComponent::*const*)(),UpgradeStatus(mmi::upgrade::IUpgradeComponent::*const*)(),UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()))
 // address: 0x29ab2c

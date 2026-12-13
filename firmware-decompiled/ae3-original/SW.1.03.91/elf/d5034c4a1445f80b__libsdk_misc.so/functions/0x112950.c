@@ -1,3 +1,4 @@
+// 功能：构造 Condition 对象。
 // rea decompile_all
 // name: android::Condition::Condition
 // address: 0x112950

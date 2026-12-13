@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 register_app_callback。
 // rea decompile_all
 // name: <EXTERNAL>::register_app_callback
 // address: 0x11a190

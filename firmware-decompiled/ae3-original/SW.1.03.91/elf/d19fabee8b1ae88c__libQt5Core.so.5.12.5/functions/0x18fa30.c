@@ -1,3 +1,4 @@
+// 功能：将调用转交给 localeAwareCompare。
 // rea decompile_all
 // name: QString::localeAwareCompare
 // address: 0x18fa30

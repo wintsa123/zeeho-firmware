@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgUtilMpListUpdateAddressed，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgUtilMpListUpdateAddressed
 // address: 0x2360e0

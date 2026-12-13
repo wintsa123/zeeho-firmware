@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_KEY_set_enc_flags。
 // rea decompile_all
 // name: <EXTERNAL>::EC_KEY_set_enc_flags
 // address: 0x41a630

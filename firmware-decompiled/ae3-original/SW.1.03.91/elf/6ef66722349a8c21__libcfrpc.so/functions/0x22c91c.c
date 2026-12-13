@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 first、const_buffer::data 的调用。
 // rea decompile_all
 // name: asio::detail::reactive_socket_send_op_base<asio::const_buffer>::do_perform
 // address: 0x22c91c

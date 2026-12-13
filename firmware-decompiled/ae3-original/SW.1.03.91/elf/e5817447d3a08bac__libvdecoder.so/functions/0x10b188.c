@@ -1,3 +1,4 @@
+// 功能：检查 DebugConfig。
 // rea decompile_all
 // name: checkDebugConfig
 // address: 0x10b188

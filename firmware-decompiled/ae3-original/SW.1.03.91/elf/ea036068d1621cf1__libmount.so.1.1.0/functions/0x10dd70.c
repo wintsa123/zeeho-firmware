@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_cache_read_tags 的调用。
 // rea decompile_all
 // name: FUN_0010dd70
 // address: 0x10dd70

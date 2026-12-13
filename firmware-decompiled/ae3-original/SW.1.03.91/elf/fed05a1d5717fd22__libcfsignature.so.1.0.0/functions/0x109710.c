@@ -1,3 +1,4 @@
+// 功能：将调用转交给 urlEncodeRFC3986。
 // rea decompile_all
 // name: mmi::utils::SignatureUtil::urlEncodeRFC3986
 // address: 0x109710

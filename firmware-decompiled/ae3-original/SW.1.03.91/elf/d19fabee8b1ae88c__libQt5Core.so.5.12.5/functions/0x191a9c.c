@@ -1,3 +1,4 @@
+// 功能：发出 QAnimationDriver 的 started 信号。
 // rea decompile_all
 // name: QAnimationDriver::started
 // address: 0x191a9c

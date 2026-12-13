@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gap_set_linkey。
 // rea decompile_all
 // name: <EXTERNAL>::gap_set_linkey
 // address: 0x11a8a0

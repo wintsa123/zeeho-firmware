@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x2e。
 // rea decompile_all
 // name: QQuickComboBox::accessibleRole
 // address: 0x198630

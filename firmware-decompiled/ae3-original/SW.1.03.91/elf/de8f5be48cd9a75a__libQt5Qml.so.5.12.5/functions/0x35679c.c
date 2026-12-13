@@ -1,3 +1,4 @@
+// 功能：调用 QQmlAbstractDelegateComponent::delegateChanged 处理状态变化。
 // rea decompile_all
 // name: QQmlDelegateChooser::choices_append
 // address: 0x35679c

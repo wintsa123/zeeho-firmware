@@ -1,3 +1,4 @@
+// 功能：将调用转交给 a2dp_disconnect，不传入参数。
 // rea decompile_all
 // name: a2dp_disconnect
 // address: 0x237770

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hypot。
 // rea decompile_all
 // name: <EXTERNAL>::hypot
 // address: 0x1b2460

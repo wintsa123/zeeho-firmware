@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、std::condition_variable::wait 的调用。
 // rea decompile_all
 // name: CarbitECSDK::SignalEvent::wait
 // address: 0x3094e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 returnReserveBnepIdIndex，不传入参数。
 // rea decompile_all
 // name: returnReserveBnepIdIndex
 // address: 0x2435e0

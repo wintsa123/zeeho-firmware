@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueName，不传入参数。
 // rea decompile_all
 // name: QCommandLineOption::valueName
 // address: 0x189ae0

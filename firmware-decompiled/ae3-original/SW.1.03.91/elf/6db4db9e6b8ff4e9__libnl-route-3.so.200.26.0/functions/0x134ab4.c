@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_len、rtnl_link_vf_alloc 的调用。
 // rea decompile_all
 // name: FUN_00134ab4
 // address: 0x134ab4

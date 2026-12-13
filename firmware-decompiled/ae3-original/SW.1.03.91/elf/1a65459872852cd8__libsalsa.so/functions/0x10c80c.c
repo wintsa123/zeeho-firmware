@@ -1,3 +1,4 @@
+// 功能：添加 simple_element。
 // rea decompile_all
 // name: add_simple_element
 // address: 0x10c80c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapc_get_connection_by_addr，不传入参数。
 // rea decompile_all
 // name: mapc_get_connection_by_addr
 // address: 0x246540

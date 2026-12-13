@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIGH_SignalMtuExceeded，不传入参数。
 // rea decompile_all
 // name: SIGH_SignalMtuExceeded
 // address: 0x242c80

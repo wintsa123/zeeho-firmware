@@ -1,3 +1,4 @@
+// 功能：将调用转交给 signalSizeChange。
 // rea decompile_all
 // name: QQuickTextPrivate::signalSizeChange
 // address: 0x205940

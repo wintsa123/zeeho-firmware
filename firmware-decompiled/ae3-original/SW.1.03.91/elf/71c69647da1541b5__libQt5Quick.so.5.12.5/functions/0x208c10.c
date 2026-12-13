@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentItem。
 // rea decompile_all
 // name: QQuickFlickable::contentItem
 // address: 0x208c10

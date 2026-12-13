@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbi_handle_transfer_completion、usbi_log 的调用。
 // rea decompile_all
 // name: usbi_handle_transfer_cancellation
 // address: 0x10b3d8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nameFilters，不传入参数。
 // rea decompile_all
 // name: QDir::nameFilters
 // address: 0x186980

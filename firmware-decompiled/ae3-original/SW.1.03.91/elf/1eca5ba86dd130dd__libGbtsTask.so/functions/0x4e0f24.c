@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_uints、CsrMemDup 的调用。
 // rea decompile_all
 // name: FUN_004e0f24
 // address: 0x4e0f24

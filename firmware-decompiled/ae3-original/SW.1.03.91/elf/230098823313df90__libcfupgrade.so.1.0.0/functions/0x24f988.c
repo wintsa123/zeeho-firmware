@@ -1,3 +1,4 @@
+// 功能：map：按下标访问元素。
 // rea decompile_all
 // name: std::map<std::__cxx11::string,UpgradeStatus,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,UpgradeStatus>>>::operator[]
 // address: 0x24f988

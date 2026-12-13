@@ -1,3 +1,4 @@
+// 功能：析构 FilePos 对象。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::~FilePos
 // address: 0x1e8950

@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 imuCalibration 信号。
 // rea decompile_all
 // name: BackdDoorPage::imuCalibration
 // address: 0x6cb560

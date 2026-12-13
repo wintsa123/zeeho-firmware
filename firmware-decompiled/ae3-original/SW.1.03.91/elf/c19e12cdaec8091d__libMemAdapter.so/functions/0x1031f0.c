@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_prefetch 的调用。
 // rea decompile_all
 // name: ion_get_fd
 // address: 0x1031f0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 realpath。
 // rea decompile_all
 // name: <EXTERNAL>::realpath
 // address: 0x1084d0

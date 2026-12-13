@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<char>>::_S_propagate_on_move_assign
 // address: 0x1091fc

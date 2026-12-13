@@ -1,3 +1,4 @@
+// 功能：wstring：访问末尾元素。
 // rea decompile_all
 // name: std::__cxx11::wstring::back
 // address: 0x255900

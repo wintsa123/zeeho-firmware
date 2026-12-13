@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_opt_add_arg，不传入参数。
 // rea decompile_all
 // name: fuse_opt_add_arg
 // address: 0x107880

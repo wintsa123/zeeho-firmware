@@ -1,3 +1,4 @@
+// 功能：pair：执行赋值操作。
 // rea decompile_all
 // name: std::pair<std::__cxx11::string,std::__cxx11::string>::operator=
 // address: 0x10da6c

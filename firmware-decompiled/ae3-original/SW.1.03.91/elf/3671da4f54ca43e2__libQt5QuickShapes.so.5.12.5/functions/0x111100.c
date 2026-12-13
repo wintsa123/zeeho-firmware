@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glStencilFunc。
 // rea decompile_all
 // name: QOpenGLFunctions::glStencilFunc
 // address: 0x111100

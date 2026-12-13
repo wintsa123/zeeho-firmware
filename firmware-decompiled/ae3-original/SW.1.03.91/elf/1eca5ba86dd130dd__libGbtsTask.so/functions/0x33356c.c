@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrBtSdFreeUpstreamMessageContents 的调用。
 // rea decompile_all
 // name: CsrBtGapDeinit
 // address: 0x33356c

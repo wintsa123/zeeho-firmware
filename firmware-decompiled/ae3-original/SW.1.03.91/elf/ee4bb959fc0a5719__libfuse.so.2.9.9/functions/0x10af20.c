@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: fuse_get_session
 // address: 0x10af20

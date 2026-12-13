@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002c0948 的值。
 // rea decompile_all
 // name: __gnu_parallel::_Settings::get
 // address: 0x1cea20

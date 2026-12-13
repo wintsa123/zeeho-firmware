@@ -1,3 +1,4 @@
+// 功能：析构 QQuickState 对象。
 // rea decompile_all
 // name: QQuickState::~QQuickState
 // address: 0x2300c0

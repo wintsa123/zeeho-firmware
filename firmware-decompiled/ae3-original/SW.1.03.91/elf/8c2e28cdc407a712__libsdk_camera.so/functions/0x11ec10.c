@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 flushCache。
 // rea decompile_all
 // name: <EXTERNAL>::flushCache
 // address: 0x11ec10

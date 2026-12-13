@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 JpegFunc。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initJpegFunc
 // address: 0x104798

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memchr 的调用。
 // rea decompile_all
 // name: FUN_00e32044
 // address: 0xe32044

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 smooth。
 // rea decompile_all
 // name: QQuickItem::smooth
 // address: 0x2034b0

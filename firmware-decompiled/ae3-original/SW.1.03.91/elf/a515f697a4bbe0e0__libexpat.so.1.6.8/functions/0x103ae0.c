@@ -1,3 +1,4 @@
+// 功能：将调用转交给 XML_ParserFree，不传入参数。
 // rea decompile_all
 // name: XML_ParserFree
 // address: 0x103ae0

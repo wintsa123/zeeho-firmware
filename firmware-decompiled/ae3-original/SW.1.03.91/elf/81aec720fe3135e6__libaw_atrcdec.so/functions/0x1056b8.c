@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x7ffffff0。
 // rea decompile_all
 // name: AudioATRCav_malloc
 // address: 0x1056b8

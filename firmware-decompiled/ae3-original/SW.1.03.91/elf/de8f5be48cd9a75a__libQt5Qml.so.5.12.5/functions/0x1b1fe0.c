@@ -1,3 +1,4 @@
+// 功能：RuntimeHelpers：转换 ToObject。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::convertToObject
 // address: 0x1b1fe0

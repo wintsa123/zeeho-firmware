@@ -1,3 +1,4 @@
+// 功能：析构 QQmlPropertyValueInterceptor 对象。
 // rea decompile_all
 // name: QQmlPropertyValueInterceptor::~QQmlPropertyValueInterceptor
 // address: 0x2d5128

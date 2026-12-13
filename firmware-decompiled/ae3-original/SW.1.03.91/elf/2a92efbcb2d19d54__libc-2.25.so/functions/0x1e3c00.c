@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 inet6_option_next。
 // rea decompile_all
 // name: FUN_001e3c00
 // address: 0x1e3c00

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::lastIndexOf。
 // rea decompile_all
 // name: <EXTERNAL>::QString::lastIndexOf
 // address: 0x1b4980

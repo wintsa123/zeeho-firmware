@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002d31ac。
 // rea decompile_all
 // name: QMetaMethod::parameterCount
 // address: 0x2cfa3c

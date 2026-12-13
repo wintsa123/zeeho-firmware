@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getopt_long、getopt_long_only 的调用。
 // rea decompile_all
 // name: FUN_004451a4
 // address: 0x4451a4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 untracked_t 的调用。
 // rea decompile_all
 // name: asio::detail::query_static_constexpr_member_trait<asio::execution::detail::outstanding_work_t<0>::static_proxy<asio::io_context::basic_executor_type<std::allocator<void>,0ul>>::type,asio::execution::detail::outstanding_work::untracked_t<0>,void>::value
 // address: 0x217710

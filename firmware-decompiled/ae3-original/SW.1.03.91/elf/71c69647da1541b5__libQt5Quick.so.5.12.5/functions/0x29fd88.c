@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x120 处的字段。
 // rea decompile_all
 // name: QSGSoftwareRenderer::currentPaintDevice
 // address: 0x29fd88

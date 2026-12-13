@@ -1,3 +1,4 @@
+// 功能：string：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::__cxx11::string::_M_destroy
 // address: 0x40d938

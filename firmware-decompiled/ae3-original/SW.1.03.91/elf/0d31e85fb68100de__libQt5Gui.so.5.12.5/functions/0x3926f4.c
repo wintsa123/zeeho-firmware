@@ -1,3 +1,4 @@
+// 功能：QTextureFileData：判断是否为 Null。
 // rea decompile_all
 // name: QTextureFileData::isNull
 // address: 0x3926f4

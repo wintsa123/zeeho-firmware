@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qstrcpy。
 // rea decompile_all
 // name: qstrcpy
 // address: 0x18cc70

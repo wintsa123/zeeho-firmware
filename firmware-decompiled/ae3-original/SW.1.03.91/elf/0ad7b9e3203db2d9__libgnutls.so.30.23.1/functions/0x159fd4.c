@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_buffer_append_data。
 // rea decompile_all
 // name: FUN_00159fd4
 // address: 0x159fd4

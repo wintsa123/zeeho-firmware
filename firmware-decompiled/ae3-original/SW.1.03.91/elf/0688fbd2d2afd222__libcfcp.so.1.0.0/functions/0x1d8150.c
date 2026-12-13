@@ -1,3 +1,4 @@
+// 功能：构造 __normal_iterator 对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<cfcp_adv_channel_t_const*,std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>::__normal_iterator
 // address: 0x1d8150

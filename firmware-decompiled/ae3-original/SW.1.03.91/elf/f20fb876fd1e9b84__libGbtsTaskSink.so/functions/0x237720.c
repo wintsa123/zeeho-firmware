@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScSspPairingResBondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScSspPairingResBondingS
 // address: 0x237720

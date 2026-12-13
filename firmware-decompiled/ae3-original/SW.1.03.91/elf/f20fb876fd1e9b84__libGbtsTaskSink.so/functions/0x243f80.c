@@ -1,3 +1,4 @@
+// 功能：处理 HfSetVoiceRecognitionCfm。
 // rea decompile_all
 // name: handleHfSetVoiceRecognitionCfm
 // address: 0x243f80

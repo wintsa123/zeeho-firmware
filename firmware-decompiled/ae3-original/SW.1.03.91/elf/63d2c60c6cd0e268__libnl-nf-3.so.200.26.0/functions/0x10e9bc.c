@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cache_alloc_and_fill。
 // rea decompile_all
 // name: nfnl_exp_alloc_cache
 // address: 0x10e9bc

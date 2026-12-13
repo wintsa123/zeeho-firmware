@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_GetTagName_abi_cxx11_。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_GetTagName[abi:cxx11]
 // address: 0x1e9ce0

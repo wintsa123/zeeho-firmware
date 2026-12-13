@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr2str、nl_af2str 的调用。
 // rea decompile_all
 // name: FUN_001095a0
 // address: 0x1095a0

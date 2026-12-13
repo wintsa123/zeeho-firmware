@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: QFontEngine::glyphData
 // address: 0x2708dc

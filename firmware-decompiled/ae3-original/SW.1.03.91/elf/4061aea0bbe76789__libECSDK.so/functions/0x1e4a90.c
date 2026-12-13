@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 OTADownloadFromRemote。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendOTADownloadFromRemote
 // address: 0x1e4a90

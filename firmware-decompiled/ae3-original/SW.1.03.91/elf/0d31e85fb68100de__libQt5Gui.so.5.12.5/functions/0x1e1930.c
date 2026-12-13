@@ -1,3 +1,4 @@
+// 功能：将调用转交给 constScanLine。
 // rea decompile_all
 // name: QImage::constScanLine
 // address: 0x1e1930

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ps_pdread 的调用。
 // rea decompile_all
 // name: FUN_00104c78
 // address: 0x104c78

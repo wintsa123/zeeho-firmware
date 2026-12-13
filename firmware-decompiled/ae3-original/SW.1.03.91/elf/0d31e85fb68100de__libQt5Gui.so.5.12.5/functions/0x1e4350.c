@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：更新 RasterState。
 // rea decompile_all
 // name: QRasterPaintEngine::updateRasterState
 // address: 0x1e4350

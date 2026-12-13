@@ -1,3 +1,4 @@
+// 功能：BaseService：读取 Property。
 // rea decompile_all
 // name: mmi::utils::BaseService::getProperty
 // address: 0x13c568

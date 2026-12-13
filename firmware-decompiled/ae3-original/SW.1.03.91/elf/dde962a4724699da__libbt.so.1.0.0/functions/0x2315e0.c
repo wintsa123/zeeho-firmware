@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>::_Vector_impl::~_Vector_impl
 // address: 0x2315e0

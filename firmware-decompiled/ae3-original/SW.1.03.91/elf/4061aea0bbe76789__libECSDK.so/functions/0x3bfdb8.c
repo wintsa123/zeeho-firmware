@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::wstring 的调用。
 // rea decompile_all
 // name: std::numpunct<wchar_t>::do_falsename
 // address: 0x3bfdb8

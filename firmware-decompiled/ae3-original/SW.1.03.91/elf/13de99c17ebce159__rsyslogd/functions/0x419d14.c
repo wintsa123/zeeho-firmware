@@ -1,3 +1,4 @@
+// 功能：读取 APPNAME。
 // rea decompile_all
 // name: getAPPNAME
 // address: 0x419d14

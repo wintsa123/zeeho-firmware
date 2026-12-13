@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_asn1_der_decode_constructed_last、nettle_asn1_der_get_bignum 的调用。
 // rea decompile_all
 // name: nettle_rsa_public_key_from_der_iterator
 // address: 0x10fde0

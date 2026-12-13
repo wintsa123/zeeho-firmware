@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_set_cert_masks，不传入参数。
 // rea decompile_all
 // name: ssl_set_cert_masks
 // address: 0x197c20

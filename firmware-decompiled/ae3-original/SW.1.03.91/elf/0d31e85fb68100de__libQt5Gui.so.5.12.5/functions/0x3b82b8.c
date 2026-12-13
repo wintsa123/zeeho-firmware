@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：判断是否为 FixedSamplePositions。
 // rea decompile_all
 // name: QOpenGLTexture::isFixedSamplePositions
 // address: 0x3b82b8

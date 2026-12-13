@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rulesetConstruct，不传入参数。
 // rea decompile_all
 // name: rulesetConstruct
 // address: 0x115010

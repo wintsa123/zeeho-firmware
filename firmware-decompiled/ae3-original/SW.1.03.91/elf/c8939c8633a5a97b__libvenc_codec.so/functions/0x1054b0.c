@@ -1,3 +1,4 @@
+// 功能：将调用转交给 staticst_histogram，不传入参数。
 // rea decompile_all
 // name: staticst_histogram
 // address: 0x1054b0

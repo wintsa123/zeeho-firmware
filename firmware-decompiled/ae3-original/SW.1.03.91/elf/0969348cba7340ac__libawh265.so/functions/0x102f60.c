@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcClearRefs。
 // rea decompile_all
 // name: HevcClearRefs
 // address: 0x102f60

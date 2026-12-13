@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgUtilAvailableMPChanged，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgUtilAvailableMPChanged
 // address: 0x240760

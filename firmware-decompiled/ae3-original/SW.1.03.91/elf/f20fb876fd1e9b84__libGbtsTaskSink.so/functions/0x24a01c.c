@@ -1,3 +1,4 @@
+// 功能：写入 ringpath。
 // rea decompile_all
 // name: write_ringpath
 // address: 0x24a01c

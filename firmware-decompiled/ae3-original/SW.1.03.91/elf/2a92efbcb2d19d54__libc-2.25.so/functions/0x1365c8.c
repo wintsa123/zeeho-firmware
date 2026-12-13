@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、__assert_fail 的调用。
 // rea decompile_all
 // name: FUN_001365c8
 // address: 0x1365c8

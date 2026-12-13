@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x28 处的字段。
 // rea decompile_all
 // name: EVP_MD_CTX_update_fn
 // address: 0x222100

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、fscanf 的调用。
 // rea decompile_all
 // name: FUN_004100b4
 // address: 0x4100b4

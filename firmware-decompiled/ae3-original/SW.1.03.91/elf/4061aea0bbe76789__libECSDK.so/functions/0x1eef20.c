@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_Adjust。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_Adjust
 // address: 0x1eef20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bn_cmp_words，不传入参数。
 // rea decompile_all
 // name: bn_cmp_words
 // address: 0x18fe00

@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::default_delete<mmi::upgrade::IUpgradeComponent>::default_delete<mmi::upgrade::UDSDeviceUpgrade,void>
 // address: 0x26ce8c

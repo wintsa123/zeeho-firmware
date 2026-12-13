@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MoovGetBe32 的调用。
 // rea decompile_all
 // name: _MovParseStco
 // address: 0x127c94

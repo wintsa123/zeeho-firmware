@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetLogStatus，不传入参数。
 // rea decompile_all
 // name: mDNSInterface_SetLogStatus
 // address: 0x27c8e0

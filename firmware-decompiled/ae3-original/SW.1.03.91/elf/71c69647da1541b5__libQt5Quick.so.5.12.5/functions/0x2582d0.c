@@ -1,3 +1,4 @@
+// 功能：读取 QQuickCurve 的x 坐标。
 // rea decompile_all
 // name: QQuickCurve::x
 // address: 0x2582d0

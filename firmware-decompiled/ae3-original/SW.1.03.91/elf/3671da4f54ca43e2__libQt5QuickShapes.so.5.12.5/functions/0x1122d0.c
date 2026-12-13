@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillGradient。
 // rea decompile_all
 // name: QQuickShapePath::fillGradient
 // address: 0x1122d0

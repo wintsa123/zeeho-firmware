@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::mapRect、QPaintEngine::paintDevice 的调用。
 // rea decompile_all
 // name: FUN_003271f0
 // address: 0x3271f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock_guard、awstreamplayer::AWStreamPlayer::destroy 的调用。
 // rea decompile_all
 // name: FUN_004110a8
 // address: 0x4110a8

@@ -1,3 +1,4 @@
+// 功能：PXC：发送 BTCallData。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendBTCallData
 // address: 0x1e6f60

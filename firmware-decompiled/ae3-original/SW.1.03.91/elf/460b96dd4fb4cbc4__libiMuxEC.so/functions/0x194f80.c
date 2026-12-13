@@ -1,3 +1,4 @@
+// 功能：调用 TXT_DB_read 并返回其结果。
 // rea decompile_all
 // name: TXT_DB_read
 // address: 0x194f80

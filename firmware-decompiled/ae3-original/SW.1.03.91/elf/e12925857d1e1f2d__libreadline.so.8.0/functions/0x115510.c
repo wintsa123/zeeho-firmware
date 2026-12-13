@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_init_terminal_io，不传入参数。
 // rea decompile_all
 // name: _rl_init_terminal_io
 // address: 0x115510

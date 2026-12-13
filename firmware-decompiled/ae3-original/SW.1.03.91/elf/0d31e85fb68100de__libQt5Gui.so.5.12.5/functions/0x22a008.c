@@ -1,3 +1,4 @@
+// 功能：QMessageDialogOptions：设置 WindowTitle。
 // rea decompile_all
 // name: QMessageDialogOptions::setWindowTitle
 // address: 0x22a008

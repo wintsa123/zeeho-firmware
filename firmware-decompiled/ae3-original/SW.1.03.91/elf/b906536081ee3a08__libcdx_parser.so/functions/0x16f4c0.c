@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getbits8、h265_parse_sps_profile_tier_level 的调用。
 // rea decompile_all
 // name: h265_parse_sps
 // address: 0x16f4c0

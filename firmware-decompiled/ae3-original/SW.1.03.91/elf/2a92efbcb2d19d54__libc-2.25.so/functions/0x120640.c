@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 iconv_close。
 // rea decompile_all
 // name: FUN_00120640
 // address: 0x120640

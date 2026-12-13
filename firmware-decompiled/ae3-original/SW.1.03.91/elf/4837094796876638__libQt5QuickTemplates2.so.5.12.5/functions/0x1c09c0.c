@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：重置 Interactive。
 // rea decompile_all
 // name: QQuickScrollBar::resetInteractive
 // address: 0x1c09c0

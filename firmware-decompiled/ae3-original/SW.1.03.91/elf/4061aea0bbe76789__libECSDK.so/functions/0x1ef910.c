@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SameDomainNameCS，不传入参数。
 // rea decompile_all
 // name: SameDomainNameCS
 // address: 0x1ef910

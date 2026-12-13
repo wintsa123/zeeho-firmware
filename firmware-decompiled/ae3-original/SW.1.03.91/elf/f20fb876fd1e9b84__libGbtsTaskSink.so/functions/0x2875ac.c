@@ -1,3 +1,4 @@
+// 功能：按字节填充内存（memset）。
 // rea decompile_all
 // name: map_parse_reset
 // address: 0x2875ac

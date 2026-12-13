@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_3 == 0。
 // rea decompile_all
 // name: snd1_interval_mulkdiv
 // address: 0x155030

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 zip_delete。
 // rea decompile_all
 // name: FUN_00108ffc
 // address: 0x108ffc

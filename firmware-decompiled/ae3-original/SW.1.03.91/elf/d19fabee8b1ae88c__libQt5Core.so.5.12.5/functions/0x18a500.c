@@ -1,3 +1,4 @@
+// 功能：QAnimationGroup：移除 Animation。
 // rea decompile_all
 // name: QAnimationGroup::removeAnimation
 // address: 0x18a500

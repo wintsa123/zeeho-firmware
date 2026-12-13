@@ -1,3 +1,4 @@
+// 功能：构造 QCoreApplicationPrivate 对象。
 // rea decompile_all
 // name: QCoreApplicationPrivate::QCoreApplicationPrivate
 // address: 0x2cb854

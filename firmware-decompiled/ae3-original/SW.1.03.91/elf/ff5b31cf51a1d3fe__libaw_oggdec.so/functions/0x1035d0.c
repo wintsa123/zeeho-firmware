@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ov_openinit，不传入参数。
 // rea decompile_all
 // name: ov_openinit
 // address: 0x1035d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultIncludeChanged。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::defaultIncludeChanged
 // address: 0x1b33d0

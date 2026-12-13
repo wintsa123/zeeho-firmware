@@ -1,3 +1,4 @@
+// 功能：处理 VideoHide。
 // rea decompile_all
 // name: handleVideoHide
 // address: 0x122bc8

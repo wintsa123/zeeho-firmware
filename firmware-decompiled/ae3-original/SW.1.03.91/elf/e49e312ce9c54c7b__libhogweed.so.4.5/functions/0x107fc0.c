@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_pkcs1_rsa_md5_encode，不传入参数。
 // rea decompile_all
 // name: nettle_pkcs1_rsa_md5_encode
 // address: 0x107fc0

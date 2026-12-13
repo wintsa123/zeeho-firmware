@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCborStreamWriter::startArray、QCborStreamWriter::startMap 的调用。
 // rea decompile_all
 // name: FUN_00308748
 // address: 0x308748

@@ -1,3 +1,4 @@
+// 功能：ECSDKOTAManager：读取 Instance。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManager::getInstance
 // address: 0x171600

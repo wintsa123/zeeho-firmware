@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACSwap16BtoN，不传入参数。
 // rea decompile_all
 // name: AudioALACSwap16BtoN
 // address: 0x101a20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_priv_bytes、DES_is_weak_key 的调用。
 // rea decompile_all
 // name: DES_random_key
 // address: 0x1c4e10

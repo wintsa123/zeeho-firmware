@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、__assert_fail 的调用。
 // rea decompile_all
 // name: nlohmann::detail::dtoa_impl::compute_boundaries<double>
 // address: 0x2db8a8

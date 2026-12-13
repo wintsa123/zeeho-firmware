@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、sh_get_env_value 的调用。
 // rea decompile_all
 // name: rl_initialize
 // address: 0x117fe8

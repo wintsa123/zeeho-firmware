@@ -1,3 +1,4 @@
+// 功能：将调用转交给 interactiveChanged。
 // rea decompile_all
 // name: QQuickDrawer::interactiveChanged
 // address: 0x1871a0

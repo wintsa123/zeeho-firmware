@@ -1,3 +1,4 @@
+// 功能：调用 timer_delete 并返回其结果。
 // rea decompile_all
 // name: CsrTimerDestroy
 // address: 0x50cd6c

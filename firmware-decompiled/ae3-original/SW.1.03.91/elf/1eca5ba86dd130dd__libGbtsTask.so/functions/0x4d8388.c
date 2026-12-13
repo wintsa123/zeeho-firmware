@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、sm_aes_generate_confirm_rand_xor_p1 的调用。
 // rea decompile_all
 // name: sm_aes_check_rand_confirm
 // address: 0x4d8388

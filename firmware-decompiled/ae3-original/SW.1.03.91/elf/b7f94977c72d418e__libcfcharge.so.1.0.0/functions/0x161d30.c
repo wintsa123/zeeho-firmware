@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::charge::ChargeCPListener>>::destroy<mmi::charge::ChargeCPListener>
 // address: 0x161d30

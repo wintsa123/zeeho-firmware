@@ -1,3 +1,4 @@
+// 功能：发出 QQuickProgressBar 的 fromChanged 信号。
 // rea decompile_all
 // name: QQuickProgressBar::fromChanged
 // address: 0x1e13bc

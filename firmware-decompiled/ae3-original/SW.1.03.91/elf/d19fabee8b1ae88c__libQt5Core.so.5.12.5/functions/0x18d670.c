@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromJsonValue。
 // rea decompile_all
 // name: QCborValue::fromJsonValue
 // address: 0x18d670

@@ -1,3 +1,4 @@
+// 功能：处理 AvSetConfigurationInd。
 // rea decompile_all
 // name: handleAvSetConfigurationInd
 // address: 0x2dae94

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delayRemoveChanged。
 // rea decompile_all
 // name: QQuickItemViewAttached::delayRemoveChanged
 // address: 0x20e960

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opendir、getrlimit 的调用。
 // rea decompile_all
 // name: FUN_0041181c
 // address: 0x41181c

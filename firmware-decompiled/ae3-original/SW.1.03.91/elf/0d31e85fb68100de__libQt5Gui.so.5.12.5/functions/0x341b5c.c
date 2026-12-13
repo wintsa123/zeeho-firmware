@@ -1,3 +1,4 @@
+// 功能：QPainterPathStroker：设置 DashOffset。
 // rea decompile_all
 // name: QPainterPathStroker::setDashOffset
 // address: 0x341b5c

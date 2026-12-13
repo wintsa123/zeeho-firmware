@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrDspmConnectionDestroyReqSizeof
 // address: 0x519ae4

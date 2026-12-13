@@ -1,3 +1,4 @@
+// 功能：将调用转交给 playWarnSound。
 // rea decompile_all
 // name: WarnHandle::playWarnSound
 // address: 0x1041e0

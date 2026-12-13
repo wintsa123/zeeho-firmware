@@ -1,3 +1,4 @@
+// 功能：StyledWriter：判断是否为 MultineArray。
 // rea decompile_all
 // name: Json::StyledWriter::isMultineArray
 // address: 0x1ea290

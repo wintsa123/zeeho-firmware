@@ -1,3 +1,4 @@
+// 功能：调用 lh_strhash 并返回其结果。
 // rea decompile_all
 // name: lh_strhash
 // address: 0x196960

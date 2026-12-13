@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: yyfree
 // address: 0x44d180

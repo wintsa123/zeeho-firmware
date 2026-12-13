@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 &PTR_DAT_ffffff80089f77a0。
 // rea decompile_all
 // name: FUN_ffffff80082cc0b0
 // address: 0xffffff80082cc0b0

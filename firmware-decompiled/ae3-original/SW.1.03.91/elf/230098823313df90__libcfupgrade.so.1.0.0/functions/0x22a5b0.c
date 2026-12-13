@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_put_node。
 // rea decompile_all
 // name: std::_Rb_tree<int,std::pair<int_const,mmi::upgrade::PackageFileInfo>,std::_Select1st<std::pair<int_const,mmi::upgrade::PackageFileInfo>>,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::_M_put_node
 // address: 0x22a5b0

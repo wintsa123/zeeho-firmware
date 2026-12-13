@@ -1,3 +1,4 @@
+// 功能：处理 AvCloseCfm。
 // rea decompile_all
 // name: handleAvCloseCfm
 // address: 0x2464a0

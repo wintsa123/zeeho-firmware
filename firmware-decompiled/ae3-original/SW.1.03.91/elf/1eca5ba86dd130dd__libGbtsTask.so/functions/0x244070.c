@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_hf_disconnect_reason，不传入参数。
 // rea decompile_all
 // name: ap_send_hf_disconnect_reason
 // address: 0x244070

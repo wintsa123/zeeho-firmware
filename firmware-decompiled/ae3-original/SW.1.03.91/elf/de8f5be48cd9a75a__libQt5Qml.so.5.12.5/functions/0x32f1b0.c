@@ -1,3 +1,4 @@
+// 功能：QQmlAnimationTimer：更新 AnimationTimer。
 // rea decompile_all
 // name: QQmlAnimationTimer::updateAnimationTimer
 // address: 0x32f1b0

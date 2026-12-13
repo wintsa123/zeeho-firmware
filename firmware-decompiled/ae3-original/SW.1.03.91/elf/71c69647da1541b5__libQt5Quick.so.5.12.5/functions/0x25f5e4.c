@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLShaderProgram::addCacheableShaderFromSourceCode、QOpenGLShaderProgram::bindAttributeLocation 的调用。
 // rea decompile_all
 // name: QSGMaterialShader::compile
 // address: 0x25f5e4

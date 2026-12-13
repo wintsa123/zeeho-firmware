@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bind。
 // rea decompile_all
 // name: asio::detail::socket_ops::bind
 // address: 0x1e5410

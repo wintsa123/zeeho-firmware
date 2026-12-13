@@ -1,3 +1,4 @@
+// 功能：调用 HMAC_CTX_copy 并返回其结果。
 // rea decompile_all
 // name: HMAC_CTX_copy
 // address: 0x1960f0

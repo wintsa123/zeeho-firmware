@@ -1,3 +1,4 @@
+// 功能：处理 GapAuthoriseInd。
 // rea decompile_all
 // name: handleGapAuthoriseInd
 // address: 0x23b220

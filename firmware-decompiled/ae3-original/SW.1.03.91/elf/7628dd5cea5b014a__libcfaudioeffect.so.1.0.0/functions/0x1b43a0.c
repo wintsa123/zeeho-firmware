@@ -1,3 +1,4 @@
+// 功能：Mp3Player：初始化 Alsa。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::initAlsa
 // address: 0x1b43a0

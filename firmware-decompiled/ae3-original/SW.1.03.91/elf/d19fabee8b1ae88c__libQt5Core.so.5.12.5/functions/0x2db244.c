@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：判断是否为 User。
 // rea decompile_all
 // name: QMetaPropertyBuilder::isUser
 // address: 0x2db244

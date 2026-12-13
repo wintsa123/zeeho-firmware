@@ -1,3 +1,4 @@
+// 功能：构造 QSGTransformNode 对象。
 // rea decompile_all
 // name: QSGTransformNode::QSGTransformNode
 // address: 0x20c8c0

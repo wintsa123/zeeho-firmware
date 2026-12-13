@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_dsa_verify，不传入参数。
 // rea decompile_all
 // name: nettle_dsa_verify
 // address: 0x107ec0

@@ -1,3 +1,4 @@
+// 功能：析构 QPropertyAnimation 对象。
 // rea decompile_all
 // name: QPropertyAnimation::~QPropertyAnimation
 // address: 0x197808

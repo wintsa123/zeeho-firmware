@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_hcd_poll_rh_status 的调用。
 // rea decompile_all
 // name: FUN_00109160
 // address: 0x109160

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SRP_Verify_A_mod_N。
 // rea decompile_all
 // name: <EXTERNAL>::SRP_Verify_A_mod_N
 // address: 0x11dea0

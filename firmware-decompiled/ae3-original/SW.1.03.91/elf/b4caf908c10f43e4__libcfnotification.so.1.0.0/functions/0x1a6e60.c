@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_v、_Identity::operator 的调用。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<mmi::notification::NotificationID2,mmi::notification::NotificationID2,std::__detail::_Identity,std::equal_to<mmi::notification::NotificationID2>,unsigned_long,false>::_S_equals
 // address: 0x1a6e60

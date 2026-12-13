@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x28 处的字段。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_store_code
 // address: 0x20e6f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock_guard、mmi::GetSystemUptimeMs 的调用。
 // rea decompile_all
 // name: mmi::utils::Looper::post
 // address: 0x1437f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextFrame::firstPosition、QTextFrame::lastPosition 的调用。
 // rea decompile_all
 // name: QTextDocumentPrivate::insert_frame
 // address: 0x2abd58

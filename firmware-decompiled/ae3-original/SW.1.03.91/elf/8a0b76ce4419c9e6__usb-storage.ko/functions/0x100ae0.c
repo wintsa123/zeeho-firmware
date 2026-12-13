@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、blk_queue_update_dma_alignment 的调用。
 // rea decompile_all
 // name: FUN_00100ae0
 // address: 0x100ae0

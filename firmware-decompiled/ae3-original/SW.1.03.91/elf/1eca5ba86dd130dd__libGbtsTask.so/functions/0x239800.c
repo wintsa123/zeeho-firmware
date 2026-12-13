@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filtersGetCaps，不传入参数。
 // rea decompile_all
 // name: filtersGetCaps
 // address: 0x239800

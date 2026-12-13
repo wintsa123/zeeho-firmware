@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECDH_OpenSSL 的调用。
 // rea decompile_all
 // name: ECDH_get_default_method
 // address: 0x2b2278

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0030b918。
 // rea decompile_all
 // name: QQuickTextInput::selectedText
 // address: 0x30326c

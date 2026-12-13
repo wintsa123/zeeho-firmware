@@ -1,3 +1,4 @@
+// 功能：QSGOpacityNode：设置 CombinedOpacity。
 // rea decompile_all
 // name: QSGOpacityNode::setCombinedOpacity
 // address: 0x202cf0

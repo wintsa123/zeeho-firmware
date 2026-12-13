@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<1ul,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>&&,false>::_Head_base<std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>>
 // address: 0x1f1100

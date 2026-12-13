@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tryToStartMoreThreads。
 // rea decompile_all
 // name: QThreadPoolPrivate::tryToStartMoreThreads
 // address: 0x189160

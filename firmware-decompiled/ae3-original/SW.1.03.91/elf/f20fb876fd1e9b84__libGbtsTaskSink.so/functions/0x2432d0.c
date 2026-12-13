@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmBnepConnectAcceptReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmBnepConnectAcceptReq_struct
 // address: 0x2432d0

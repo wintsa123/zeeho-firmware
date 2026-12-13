@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reactive_socket_service_base::reactor_op_cancellation::operator。
 // rea decompile_all
 // name: asio::detail::cancellation_handler<asio::detail::reactive_socket_service_base::reactor_op_cancellation>::call
 // address: 0x22e480

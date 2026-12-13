@@ -1,3 +1,4 @@
+// 功能：QPalette：比较两个值是否相等。
 // rea decompile_all
 // name: QPalette::operator==
 // address: 0x2215c0

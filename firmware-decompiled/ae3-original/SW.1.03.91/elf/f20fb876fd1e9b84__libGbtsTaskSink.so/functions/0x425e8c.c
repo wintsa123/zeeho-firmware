@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpCtGetFolderItemsCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtGetFolderItemsCfmDes
 // address: 0x425e8c

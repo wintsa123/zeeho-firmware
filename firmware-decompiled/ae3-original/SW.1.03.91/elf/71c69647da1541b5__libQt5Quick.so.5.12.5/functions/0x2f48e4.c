@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate 的调用。
 // rea decompile_all
 // name: FUN_002f48e4
 // address: 0x2f48e4

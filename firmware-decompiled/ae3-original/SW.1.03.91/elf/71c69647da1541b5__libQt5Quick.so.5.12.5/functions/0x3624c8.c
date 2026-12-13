@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableViewAttached 的 viewChanged 信号。
 // rea decompile_all
 // name: QQuickTableViewAttached::viewChanged
 // address: 0x3624c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、DM_SendMessage 的调用。
 // rea decompile_all
 // name: dm_sync_handler
 // address: 0x4c25d4

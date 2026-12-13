@@ -1,3 +1,4 @@
+// 功能：发出 QIntValidator 的 bottomChanged 信号。
 // rea decompile_all
 // name: QIntValidator::bottomChanged
 // address: 0x3d97a4

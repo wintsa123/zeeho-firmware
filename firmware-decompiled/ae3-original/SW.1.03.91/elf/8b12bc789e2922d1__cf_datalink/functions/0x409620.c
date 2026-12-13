@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::rethrow_exception。
 // rea decompile_all
 // name: <EXTERNAL>::std::rethrow_exception
 // address: 0x409620

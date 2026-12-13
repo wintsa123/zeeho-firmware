@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(this + 8) + 8 的值。
 // rea decompile_all
 // name: QFutureInterfaceBase::mutex
 // address: 0x1aaaf0

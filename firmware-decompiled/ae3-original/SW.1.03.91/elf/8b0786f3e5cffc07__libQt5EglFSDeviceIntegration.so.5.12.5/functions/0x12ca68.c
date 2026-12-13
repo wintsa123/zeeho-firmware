@@ -1,3 +1,4 @@
+// 功能：QEglFSDeviceIntegration：创建 Cursor。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::createCursor
 // address: 0x12ca68

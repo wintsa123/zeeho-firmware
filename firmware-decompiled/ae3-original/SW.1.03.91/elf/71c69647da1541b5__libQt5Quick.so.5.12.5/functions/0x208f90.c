@@ -1,3 +1,4 @@
+// 功能：将调用转交给 commence。
 // rea decompile_all
 // name: QQuickAbstractAnimationPrivate::commence
 // address: 0x208f90

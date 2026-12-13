@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_mixer_selem_set_playback_dB，不传入参数。
 // rea decompile_all
 // name: snd_mixer_selem_set_playback_dB
 // address: 0x134710

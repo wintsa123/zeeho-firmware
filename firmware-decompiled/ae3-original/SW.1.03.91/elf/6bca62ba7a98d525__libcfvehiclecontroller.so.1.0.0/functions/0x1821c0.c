@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 DrivingRecordCardSetHornCaptureChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyDrivingRecordCardSetHornCaptureChanged
 // address: 0x1821c0

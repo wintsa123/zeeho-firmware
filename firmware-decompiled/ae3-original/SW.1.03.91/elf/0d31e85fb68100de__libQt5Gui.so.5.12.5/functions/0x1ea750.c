@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 MaximumHeight。
 // rea decompile_all
 // name: QWindow::setMaximumHeight
 // address: 0x1ea750

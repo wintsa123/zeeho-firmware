@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 RemoveDisplacedTransition。
 // rea decompile_all
 // name: QQuickItemView::setRemoveDisplacedTransition
 // address: 0x204850

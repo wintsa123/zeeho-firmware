@@ -1,3 +1,4 @@
+// 功能：读取 QTextEngine 的宽度。
 // rea decompile_all
 // name: QTextEngine::width
 // address: 0x28e74c

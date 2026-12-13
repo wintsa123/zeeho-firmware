@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 countChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::countChanged
 // address: 0x369f78

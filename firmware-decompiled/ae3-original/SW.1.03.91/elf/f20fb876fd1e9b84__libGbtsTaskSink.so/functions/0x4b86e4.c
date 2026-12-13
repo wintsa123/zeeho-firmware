@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sizeof_struct
 // address: 0x4b86e4

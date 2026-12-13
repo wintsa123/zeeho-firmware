@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_read、BIO_test_flags 的调用。
 // rea decompile_all
 // name: OCSP_REQ_CTX_nbio
 // address: 0x237fe0

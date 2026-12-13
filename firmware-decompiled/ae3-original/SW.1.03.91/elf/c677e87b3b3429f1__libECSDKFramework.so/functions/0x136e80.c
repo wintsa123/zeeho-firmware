@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bindTransportDevice。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::bindTransportDevice
 // address: 0x136e80

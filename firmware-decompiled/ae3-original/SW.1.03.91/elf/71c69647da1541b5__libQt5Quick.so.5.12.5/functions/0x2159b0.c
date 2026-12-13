@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeWasTransformed。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::nodeWasTransformed
 // address: 0x2159b0

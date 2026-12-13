@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickComboBox::focusInEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickComboBox::focusInEvent
 // address: 0x1332b0

@@ -1,3 +1,4 @@
+// 功能：注销 usb_transport。
 // rea decompile_all
 // name: unregister_usb_transport
 // address: 0x2d0680

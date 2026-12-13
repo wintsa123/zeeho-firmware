@@ -1,3 +1,4 @@
+// 功能：析构 ChargeData 对象。
 // rea decompile_all
 // name: ChargeData::~ChargeData
 // address: 0x620e28

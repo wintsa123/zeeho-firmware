@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 itemFromIndex 的调用。
 // rea decompile_all
 // name: QStandardItemModel::insertRows
 // address: 0x3c3c64

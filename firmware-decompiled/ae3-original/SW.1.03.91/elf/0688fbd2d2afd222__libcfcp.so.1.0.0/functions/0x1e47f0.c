@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__miter_base<unsigned_int*>
 // address: 0x1e47f0

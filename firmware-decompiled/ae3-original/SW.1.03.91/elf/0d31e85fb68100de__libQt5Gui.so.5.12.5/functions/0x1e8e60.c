@@ -1,3 +1,4 @@
+// 功能：QTextCursor：移除 SelectedText。
 // rea decompile_all
 // name: QTextCursor::removeSelectedText
 // address: 0x1e8e60

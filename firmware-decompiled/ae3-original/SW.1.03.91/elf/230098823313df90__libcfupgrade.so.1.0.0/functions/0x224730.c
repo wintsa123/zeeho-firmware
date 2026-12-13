@@ -1,3 +1,4 @@
+// 功能：构造 FourGUpgrade 对象。
 // rea decompile_all
 // name: mmi::upgrade::FourGUpgrade::FourGUpgrade
 // address: 0x224730

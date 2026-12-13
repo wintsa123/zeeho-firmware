@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQmlEngine::qt_metacast
 // address: 0x2c2fc4

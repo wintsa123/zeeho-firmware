@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isWrapEnabled。
 // rea decompile_all
 // name: QQuickItemView::isWrapEnabled
 // address: 0x214b00

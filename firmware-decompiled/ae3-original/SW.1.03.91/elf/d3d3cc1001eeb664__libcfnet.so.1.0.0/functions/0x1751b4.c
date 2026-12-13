@@ -1,3 +1,4 @@
+// 功能：NetRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::net::NetRpcClientListener::onNotify
 // address: 0x1751b4

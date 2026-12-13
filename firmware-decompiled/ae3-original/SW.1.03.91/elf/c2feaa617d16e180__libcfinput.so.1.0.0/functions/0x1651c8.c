@@ -1,3 +1,4 @@
+// 功能：_Tuple_impl：访问内部首部成员。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,mmi::utils::CFThreadPool*,std::default_delete<mmi::utils::CFThreadPool>>::_M_head
 // address: 0x1651c8

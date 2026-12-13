@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invoke，不传入参数。
 // rea decompile_all
 // name: QMetaMethod::invoke
 // address: 0x185830

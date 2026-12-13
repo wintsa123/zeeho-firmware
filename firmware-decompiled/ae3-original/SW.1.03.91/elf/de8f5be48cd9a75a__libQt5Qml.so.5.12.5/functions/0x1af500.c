@@ -1,3 +1,4 @@
+// 功能：将调用转交给 variantFromString。
 // rea decompile_all
 // name: QQmlStringConverters::variantFromString
 // address: 0x1af500

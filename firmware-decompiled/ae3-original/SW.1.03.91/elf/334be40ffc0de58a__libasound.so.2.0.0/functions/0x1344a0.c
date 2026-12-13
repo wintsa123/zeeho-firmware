@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_tlv_get_dB_range，不传入参数。
 // rea decompile_all
 // name: snd_tlv_get_dB_range
 // address: 0x1344a0

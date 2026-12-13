@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 BaselineOffset。
 // rea decompile_all
 // name: QQuickAnchors::setBaselineOffset
 // address: 0x208d30

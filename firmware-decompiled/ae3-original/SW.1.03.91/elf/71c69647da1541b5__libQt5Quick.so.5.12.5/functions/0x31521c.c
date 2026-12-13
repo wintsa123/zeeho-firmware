@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTextEdit 对象。
 // rea decompile_all
 // name: QQuickTextEdit::QQuickTextEdit
 // address: 0x31521c

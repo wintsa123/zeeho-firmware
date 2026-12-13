@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_EncodeUpdate。
 // rea decompile_all
 // name: EVP_EncodeUpdate
 // address: 0x190da0

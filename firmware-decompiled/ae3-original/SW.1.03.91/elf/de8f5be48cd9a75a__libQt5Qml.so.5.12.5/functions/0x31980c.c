@@ -1,3 +1,4 @@
+// 功能：析构 QQmlFileSelectorPrivate 对象。
 // rea decompile_all
 // name: QQmlFileSelectorPrivate::~QQmlFileSelectorPrivate
 // address: 0x31980c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见向文件流写入数据的操作。
 // rea decompile_all
 // name: android_log_processLogBuffer
 // address: 0x405ff8

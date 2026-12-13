@@ -1,3 +1,4 @@
+// 功能：调用 strtok_r 并返回其结果。
 // rea decompile_all
 // name: strtok
 // address: 0x1796e8

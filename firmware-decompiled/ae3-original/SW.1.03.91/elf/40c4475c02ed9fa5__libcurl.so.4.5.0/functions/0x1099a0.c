@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gmtime_r。
 // rea decompile_all
 // name: <EXTERNAL>::gmtime_r
 // address: 0x1099a0

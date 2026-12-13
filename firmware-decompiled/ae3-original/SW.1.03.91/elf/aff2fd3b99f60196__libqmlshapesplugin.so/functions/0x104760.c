@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShapeLinearGradient::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShapeLinearGradient::qt_metacast
 // address: 0x104760

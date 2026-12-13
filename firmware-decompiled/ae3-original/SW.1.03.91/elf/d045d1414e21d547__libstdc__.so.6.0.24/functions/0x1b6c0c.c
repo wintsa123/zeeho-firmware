@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::locale::_Impl::_Impl 的调用。
 // rea decompile_all
 // name: FUN_001b6c0c
 // address: 0x1b6c0c

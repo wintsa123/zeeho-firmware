@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pixman_region32_copy。
 // rea decompile_all
 // name: FUN_0013f71c
 // address: 0x13f71c

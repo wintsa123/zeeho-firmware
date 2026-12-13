@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocateInNode。
 // rea decompile_all
 // name: QSGAreaAllocator::allocateInNode
 // address: 0x203580

@@ -1,3 +1,4 @@
+// 功能：调用 stepExposureCompensationValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::stepExposureCompensationValue
 // address: 0x11f080

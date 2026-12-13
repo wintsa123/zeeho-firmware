@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTransform::translate。
 // rea decompile_all
 // name: <EXTERNAL>::QTransform::translate
 // address: 0x115c00

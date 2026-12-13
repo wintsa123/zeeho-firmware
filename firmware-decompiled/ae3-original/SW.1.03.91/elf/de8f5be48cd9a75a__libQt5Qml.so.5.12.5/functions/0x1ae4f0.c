@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getStringId。
 // rea decompile_all
 // name: QV4::Compiler::StringTableGenerator::getStringId
 // address: 0x1ae4f0

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x6e。
 // rea decompile_all
 // name: asio::local::detail::endpoint::capacity
 // address: 0x238144

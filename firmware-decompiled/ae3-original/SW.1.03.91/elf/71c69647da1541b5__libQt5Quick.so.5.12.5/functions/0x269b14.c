@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nodeWasRemoved、batchRootInfo 的调用。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::nodeWasRemoved
 // address: 0x269b14

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_base64_encode_group。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_base64_encode_group
 // address: 0x108250

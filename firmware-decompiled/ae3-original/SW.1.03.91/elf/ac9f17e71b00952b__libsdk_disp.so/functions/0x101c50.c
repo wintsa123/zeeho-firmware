@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aut_hwd_layer_open。
 // rea decompile_all
 // name: android::HwDisplay::aut_hwd_layer_open
 // address: 0x101c50

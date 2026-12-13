@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x48 处的函数指针转发调用。
 // rea decompile_all
 // name: std::__cxx11::moneypunct<wchar_t,true>::pos_format
 // address: 0x201160

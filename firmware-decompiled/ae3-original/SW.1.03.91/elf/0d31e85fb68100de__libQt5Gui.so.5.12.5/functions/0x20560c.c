@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 commitDataRequest 信号。
 // rea decompile_all
 // name: QGuiApplication::commitDataRequest
 // address: 0x20560c

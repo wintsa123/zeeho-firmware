@@ -1,3 +1,4 @@
+// 功能：调用 EVP_des_cbc 并返回其结果。
 // rea decompile_all
 // name: EVP_des_cbc
 // address: 0x196aa0

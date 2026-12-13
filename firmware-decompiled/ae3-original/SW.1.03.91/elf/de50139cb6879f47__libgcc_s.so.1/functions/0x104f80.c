@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __fixunsdfti 的调用。
 // rea decompile_all
 // name: __fixdfti
 // address: 0x104f80

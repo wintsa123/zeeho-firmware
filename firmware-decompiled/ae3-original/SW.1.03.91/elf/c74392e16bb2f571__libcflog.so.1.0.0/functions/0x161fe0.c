@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::log::LogRpcClientListener,std::allocator<mmi::log::LogRpcClientListener>,mmi::log::LogManagerClient*>
 // address: 0x161fe0

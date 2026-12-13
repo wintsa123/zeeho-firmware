@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getPortDef、doFlushPortBuffer 的调用。
 // rea decompile_all
 // name: controlStopPort
 // address: 0x10473c

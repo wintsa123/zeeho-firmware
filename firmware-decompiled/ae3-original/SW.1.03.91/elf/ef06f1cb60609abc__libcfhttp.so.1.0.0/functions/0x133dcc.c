@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 & 0xffffffff 的值。
 // rea decompile_all
 // name: std::__detail::_Mod<unsigned_long,4294967296ul,1ul,0ul,true,true>::__calc
 // address: 0x133dcc

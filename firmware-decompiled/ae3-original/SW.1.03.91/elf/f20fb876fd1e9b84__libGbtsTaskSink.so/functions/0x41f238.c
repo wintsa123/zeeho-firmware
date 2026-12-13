@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpConfigReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpConfigReqSer
 // address: 0x41f238

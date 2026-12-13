@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Exception_throw。
 // rea decompile_all
 // name: FUN_0041f654
 // address: 0x41f654

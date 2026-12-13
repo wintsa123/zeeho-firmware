@@ -1,3 +1,4 @@
+// 功能：NetManager：注册 Observer。
 // rea decompile_all
 // name: mmi::net::NetManager::registerObserver
 // address: 0x173828

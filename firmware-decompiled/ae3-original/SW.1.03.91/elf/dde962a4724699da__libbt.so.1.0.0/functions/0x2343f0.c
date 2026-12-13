@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<mmi::bt::CallState>::optional<mmi::bt::CallState,true>
 // address: 0x2343f0

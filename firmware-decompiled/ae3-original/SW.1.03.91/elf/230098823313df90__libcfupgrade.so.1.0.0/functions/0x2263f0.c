@@ -1,3 +1,4 @@
+// 功能：RS485DeviceUpgrade：发送 EraseRequest。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::sendEraseRequest
 // address: 0x2263f0

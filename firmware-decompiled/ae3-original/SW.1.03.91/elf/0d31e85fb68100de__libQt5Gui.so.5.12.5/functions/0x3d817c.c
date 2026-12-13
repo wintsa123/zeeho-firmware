@@ -1,3 +1,4 @@
+// 功能：发出 QInputDeviceManager 的 deviceListChanged 信号。
 // rea decompile_all
 // name: QInputDeviceManager::deviceListChanged
 // address: 0x3d817c

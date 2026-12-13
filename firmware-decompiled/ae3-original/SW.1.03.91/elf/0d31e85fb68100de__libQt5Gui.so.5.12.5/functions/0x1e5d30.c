@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unite。
 // rea decompile_all
 // name: QTextDocumentPrivate::unite
 // address: 0x1e5d30

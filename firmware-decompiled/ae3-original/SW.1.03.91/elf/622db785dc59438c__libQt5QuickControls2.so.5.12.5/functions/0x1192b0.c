@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QFileSelector::~QFileSelector。
 // rea decompile_all
 // name: <EXTERNAL>::QFileSelector::~QFileSelector
 // address: 0x1192b0

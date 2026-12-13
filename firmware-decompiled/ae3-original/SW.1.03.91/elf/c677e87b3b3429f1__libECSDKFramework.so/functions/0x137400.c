@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 SendPhoneControlCarResult。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleSendPhoneControlCarResult
 // address: 0x137400

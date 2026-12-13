@@ -1,3 +1,4 @@
+// 功能：将调用转交给 computeControlPointRect。
 // rea decompile_all
 // name: QPainterPath::computeControlPointRect
 // address: 0x1ed230

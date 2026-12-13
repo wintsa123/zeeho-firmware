@@ -1,3 +1,4 @@
+// 功能：发出 QQmlApplication 的 versionChanged 信号。
 // rea decompile_all
 // name: QQmlApplication::versionChanged
 // address: 0x30efec

@@ -1,3 +1,4 @@
+// 功能：QQuickEventPoint：设置 GrabberItem。
 // rea decompile_all
 // name: QQuickEventPoint::setGrabberItem
 // address: 0x2a7cdc

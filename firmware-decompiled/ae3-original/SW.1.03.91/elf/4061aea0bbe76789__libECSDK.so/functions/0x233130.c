@@ -1,3 +1,4 @@
+// 功能：析构 PXCService 对象。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::~PXCService
 // address: 0x233130

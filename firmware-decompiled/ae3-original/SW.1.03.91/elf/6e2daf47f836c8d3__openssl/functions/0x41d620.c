@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_get0_notAfter。
 // rea decompile_all
 // name: <EXTERNAL>::X509_get0_notAfter
 // address: 0x41d620

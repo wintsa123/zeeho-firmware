@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ProbeSubtitleStreamFd 的调用。
 // rea decompile_all
 // name: PlayerProbeSubtitleStreamInfoFd
 // address: 0x11d704

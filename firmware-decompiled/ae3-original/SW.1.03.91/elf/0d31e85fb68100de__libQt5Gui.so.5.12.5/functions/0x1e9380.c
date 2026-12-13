@@ -1,3 +1,4 @@
+// 功能：QImage：设置 ColorCount。
 // rea decompile_all
 // name: QImage::setColorCount
 // address: 0x1e9380

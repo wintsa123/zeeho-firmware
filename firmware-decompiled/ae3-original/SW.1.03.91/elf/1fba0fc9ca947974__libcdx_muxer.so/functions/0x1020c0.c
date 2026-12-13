@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freeMov。
 // rea decompile_all
 // name: freeMov
 // address: 0x1020c0

@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 模型。
 // rea decompile_all
 // name: QQuickPathView::setModel
 // address: 0x20cf10

@@ -1,3 +1,4 @@
+// 功能：array：返回元素数量。
 // rea decompile_all
 // name: std::array<unsigned_char,4096ul>::size
 // address: 0x1e3f20

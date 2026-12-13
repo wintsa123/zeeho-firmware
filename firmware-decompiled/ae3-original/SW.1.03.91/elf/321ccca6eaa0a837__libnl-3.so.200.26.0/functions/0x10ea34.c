@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、pthread_rwlock_wrlock 的调用。
 // rea decompile_all
 // name: nl_cache_mngt_register
 // address: 0x10ea34

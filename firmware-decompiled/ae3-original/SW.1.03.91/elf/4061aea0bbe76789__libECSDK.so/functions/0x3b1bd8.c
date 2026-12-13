@@ -1,3 +1,4 @@
+// 功能：析构 collate 对象。
 // rea decompile_all
 // name: std::__cxx11::collate<wchar_t>::~collate
 // address: 0x3b1bd8

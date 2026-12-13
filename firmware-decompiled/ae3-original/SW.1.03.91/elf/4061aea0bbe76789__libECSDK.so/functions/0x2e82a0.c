@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__cxx11::string::_M_create 的调用。
 // rea decompile_all
 // name: FUN_002e82a0
 // address: 0x2e82a0

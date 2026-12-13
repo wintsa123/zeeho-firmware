@@ -1,3 +1,4 @@
+// 功能：调用 AlreadyUsedInputBuffer 并返回其结果。
 // rea decompile_all
 // name: AlreadyUsedInputBuffer
 // address: 0x1019f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PKCS12_get_attr_gen。
 // rea decompile_all
 // name: PKCS12_SAFEBAG_get0_attr
 // address: 0x242a74

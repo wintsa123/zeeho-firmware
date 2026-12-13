@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__detail::_Mod_range_hashing::operator 的调用。
 // rea decompile_all
 // name: FUN_00480f84
 // address: 0x480f84

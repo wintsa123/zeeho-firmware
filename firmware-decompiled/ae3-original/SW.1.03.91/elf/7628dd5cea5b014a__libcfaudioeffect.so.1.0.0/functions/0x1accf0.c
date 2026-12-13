@@ -1,3 +1,4 @@
+// 功能：将输入区间的元素复制到目标区间。
 // rea decompile_all
 // name: std::copy<__gnu_cxx::__normal_iterator<short_const*,std::vector<short,std::allocator<short>>>,__gnu_cxx::__normal_iterator<short*,std::vector<short,std::allocator<short>>>>
 // address: 0x1accf0

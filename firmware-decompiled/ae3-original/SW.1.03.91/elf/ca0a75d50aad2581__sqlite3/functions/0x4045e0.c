@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_result_text64。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_result_text64
 // address: 0x4045e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: eglp_has_display_terminated
 // address: 0x316000

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_hw_refine_soft 的调用。
 // rea decompile_all
 // name: FUN_0017ced0
 // address: 0x17ced0

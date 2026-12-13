@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>::allocator<std::__detail::_Hash_node<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>,false>>
 // address: 0x21bf90

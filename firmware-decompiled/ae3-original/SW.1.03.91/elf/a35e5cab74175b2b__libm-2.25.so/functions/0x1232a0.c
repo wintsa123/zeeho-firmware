@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ccoshl。
 // rea decompile_all
 // name: ccosl
 // address: 0x1232a0

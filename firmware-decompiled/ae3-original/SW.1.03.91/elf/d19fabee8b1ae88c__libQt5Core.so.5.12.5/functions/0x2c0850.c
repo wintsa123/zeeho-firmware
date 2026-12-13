@@ -1,3 +1,4 @@
+// 功能：构造 QFactoryLoader 对象。
 // rea decompile_all
 // name: QFactoryLoader::QFactoryLoader
 // address: 0x2c0850

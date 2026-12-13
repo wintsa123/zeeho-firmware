@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_mpz_set_n。
 // rea decompile_all
 // name: nettle_ecc_scalar_get
 // address: 0x1147b0

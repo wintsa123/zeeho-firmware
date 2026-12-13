@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x14 处的字段。
 // rea decompile_all
 // name: QApplicationStateChangeEvent::applicationState
 // address: 0x2195e0

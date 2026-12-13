@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0033784c。
 // rea decompile_all
 // name: QQmlObjectModel::clear
 // address: 0x3365f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::reserve、equal 的调用。
 // rea decompile_all
 // name: std::money_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_extract<true>
 // address: 0x1068090

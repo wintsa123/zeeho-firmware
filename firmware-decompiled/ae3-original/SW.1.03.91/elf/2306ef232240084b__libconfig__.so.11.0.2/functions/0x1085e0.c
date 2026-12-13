@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getLength。
 // rea decompile_all
 // name: libconfig::Setting::getLength
 // address: 0x1085e0

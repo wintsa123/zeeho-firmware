@@ -1,3 +1,4 @@
+// 功能：析构 QQuickTextNode 对象。
 // rea decompile_all
 // name: QQuickTextNode::~QQuickTextNode
 // address: 0x20c290

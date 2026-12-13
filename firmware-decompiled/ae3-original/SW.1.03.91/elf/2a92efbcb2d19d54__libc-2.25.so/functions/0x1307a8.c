@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1._8_8_ >> 0x3f 的值。
 // rea decompile_all
 // name: __signbitl
 // address: 0x1307a8

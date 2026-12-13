@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainter、QImage 的调用。
 // rea decompile_all
 // name: FUN_003a836c
 // address: 0x3a836c

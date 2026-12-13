@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QRegion::boundingRect 的调用。
 // rea decompile_all
 // name: QPainter::clipBoundingRect
 // address: 0x3352f8

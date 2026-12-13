@@ -1,3 +1,4 @@
+// 功能：调用 AwOmxVdecPortSetDefinitioin 并返回其结果。
 // rea decompile_all
 // name: AwOmxVdecPortSetDefinitioin
 // address: 0x102350

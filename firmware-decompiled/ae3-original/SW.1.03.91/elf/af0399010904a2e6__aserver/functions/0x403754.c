@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_open、_snd_pcm_poll_descriptor 的调用。
 // rea decompile_all
 // name: FUN_00403754
 // address: 0x403754

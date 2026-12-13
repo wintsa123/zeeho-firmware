@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmSyncClearPcmSlotFromTable，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmSyncClearPcmSlotFromTable
 // address: 0x246b90

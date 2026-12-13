@@ -1,3 +1,4 @@
+// 功能：QRegularExpressionValidator：设置 RegularExpression。
 // rea decompile_all
 // name: QRegularExpressionValidator::setRegularExpression
 // address: 0x380878

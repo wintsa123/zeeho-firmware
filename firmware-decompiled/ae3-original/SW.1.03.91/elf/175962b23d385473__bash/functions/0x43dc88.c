@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_pipestatus_from_exit、top_level_cleanup 的调用。
 // rea decompile_all
 // name: FUN_0043dc88
 // address: 0x43dc88

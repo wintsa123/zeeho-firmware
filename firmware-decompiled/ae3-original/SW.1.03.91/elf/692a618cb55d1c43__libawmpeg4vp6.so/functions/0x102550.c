@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp6_create_ac_model_buf。
 // rea decompile_all
 // name: vp6_create_ac_model_buf
 // address: 0x102550

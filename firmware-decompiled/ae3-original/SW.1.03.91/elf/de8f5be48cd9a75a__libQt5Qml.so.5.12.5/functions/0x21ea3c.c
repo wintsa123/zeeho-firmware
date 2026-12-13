@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toInteger、QV4::Value::sameValueZero 的调用。
 // rea decompile_all
 // name: FUN_0021ea3c
 // address: 0x21ea3c

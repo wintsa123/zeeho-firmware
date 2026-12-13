@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverToPassiveGrabbers。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverToPassiveGrabbers
 // address: 0x205050

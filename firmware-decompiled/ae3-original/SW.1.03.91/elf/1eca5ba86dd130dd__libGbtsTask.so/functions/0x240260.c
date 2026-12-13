@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_has_hf，不传入参数。
 // rea decompile_all
 // name: ap_has_hf
 // address: 0x240260

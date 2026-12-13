@@ -1,3 +1,4 @@
+// 功能：QBlittablePlatformPixmap：绘制 Engine。
 // rea decompile_all
 // name: QBlittablePlatformPixmap::paintEngine
 // address: 0x256dc8

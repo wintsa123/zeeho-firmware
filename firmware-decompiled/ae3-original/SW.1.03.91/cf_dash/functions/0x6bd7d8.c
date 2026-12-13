@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 signalTurnOff 信号。
 // rea decompile_all
 // name: PowerController::signalTurnOff
 // address: 0x6bd7d8

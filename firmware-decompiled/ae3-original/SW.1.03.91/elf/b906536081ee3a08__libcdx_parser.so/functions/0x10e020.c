@@ -1,3 +1,4 @@
+// 功能：调用 moovGetLe16 并返回其结果。
 // rea decompile_all
 // name: moovGetLe16
 // address: 0x10e020

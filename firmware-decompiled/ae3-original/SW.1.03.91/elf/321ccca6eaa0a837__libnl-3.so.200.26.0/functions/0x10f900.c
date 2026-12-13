@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: FUN_0010f900
 // address: 0x10f900

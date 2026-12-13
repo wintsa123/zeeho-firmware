@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModel::beginResetModel、QStandardItem::QStandardItem 的调用。
 // rea decompile_all
 // name: QStandardItemModel::clear
 // address: 0x3c2b08

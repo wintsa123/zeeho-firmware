@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rpcGetMyAppName_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: mmi::utils::rpcGetMyAppName[abi:cxx11]
 // address: 0x1e9cd0

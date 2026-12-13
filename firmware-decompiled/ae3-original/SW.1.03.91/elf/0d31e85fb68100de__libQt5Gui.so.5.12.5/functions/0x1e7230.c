@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultFont，不传入参数。
 // rea decompile_all
 // name: QTextDocument::defaultFont
 // address: 0x1e7230

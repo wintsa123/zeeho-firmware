@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_GROUP_set_curve_name。
 // rea decompile_all
 // name: EC_GROUP_set_curve_name
 // address: 0x196250

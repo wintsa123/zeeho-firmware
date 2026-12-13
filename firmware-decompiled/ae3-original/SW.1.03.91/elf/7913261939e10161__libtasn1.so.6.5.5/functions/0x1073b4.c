@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_der_decoding2 的调用。
 // rea decompile_all
 // name: asn1_der_decoding
 // address: 0x1073b4

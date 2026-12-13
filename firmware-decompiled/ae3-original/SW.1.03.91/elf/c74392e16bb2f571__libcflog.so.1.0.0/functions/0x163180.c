@@ -1,3 +1,4 @@
+// 功能：将调用转交给 triggerLogUpload，不传入参数。
 // rea decompile_all
 // name: mmi::log::LogService::triggerLogUpload
 // address: 0x163180

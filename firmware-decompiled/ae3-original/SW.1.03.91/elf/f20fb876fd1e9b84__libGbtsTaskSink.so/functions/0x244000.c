@@ -1,3 +1,4 @@
+// 功能：处理 MapcGetFolderListingInd。
 // rea decompile_all
 // name: handleMapcGetFolderListingInd
 // address: 0x244000

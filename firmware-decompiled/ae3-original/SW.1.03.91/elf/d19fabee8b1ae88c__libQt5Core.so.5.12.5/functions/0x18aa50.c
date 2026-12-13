@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：追加 ApplicationPathToLibraryPaths。
 // rea decompile_all
 // name: QCoreApplicationPrivate::appendApplicationPathToLibraryPaths
 // address: 0x18aa50

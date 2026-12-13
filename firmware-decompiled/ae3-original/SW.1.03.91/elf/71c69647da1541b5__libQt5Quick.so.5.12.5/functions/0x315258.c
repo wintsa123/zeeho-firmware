@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocument::begin、QTextDocument::end 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::q_textChanged
 // address: 0x315258

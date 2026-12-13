@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECQuerySoundEffectsInfo 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECQuerySoundEffectsInfo
 // address: 0x1465b0

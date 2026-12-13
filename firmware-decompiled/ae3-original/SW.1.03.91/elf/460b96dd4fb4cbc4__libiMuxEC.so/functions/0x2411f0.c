@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_DigestFinal_ex、EVP_MD_CTX_cleanup 的调用。
 // rea decompile_all
 // name: EVP_DigestFinal
 // address: 0x2411f0

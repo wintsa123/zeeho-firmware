@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_backup_init。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_backup_init
 // address: 0x4047a0

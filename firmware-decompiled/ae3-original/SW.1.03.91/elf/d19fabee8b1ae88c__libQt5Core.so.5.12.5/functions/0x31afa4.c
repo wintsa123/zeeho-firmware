@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 状态。
 // rea decompile_all
 // name: QTextStream::setStatus
 // address: 0x31afa4

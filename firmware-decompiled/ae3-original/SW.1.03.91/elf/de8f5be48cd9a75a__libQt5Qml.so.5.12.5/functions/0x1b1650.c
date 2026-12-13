@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markOnce。
 // rea decompile_all
 // name: QV4::WeakValue::markOnce
 // address: 0x1b1650

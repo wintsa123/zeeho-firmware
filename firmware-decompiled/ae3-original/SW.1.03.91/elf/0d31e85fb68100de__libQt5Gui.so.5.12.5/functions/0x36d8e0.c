@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTriangulatingStroker::cubicTo。
 // rea decompile_all
 // name: FUN_0036d8e0
 // address: 0x36d8e0

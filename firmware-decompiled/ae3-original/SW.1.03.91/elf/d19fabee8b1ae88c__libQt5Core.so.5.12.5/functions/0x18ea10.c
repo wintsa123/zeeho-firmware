@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 PadChar。
 // rea decompile_all
 // name: QTextStream::setPadChar
 // address: 0x18ea10

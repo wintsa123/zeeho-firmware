@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 filtersSetup、is_av_remote_sink 的调用。
 // rea decompile_all
 // name: filtersInstall
 // address: 0x2e41cc

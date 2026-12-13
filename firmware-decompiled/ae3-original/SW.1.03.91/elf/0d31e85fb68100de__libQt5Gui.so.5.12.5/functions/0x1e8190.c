@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mask，不传入参数。
 // rea decompile_all
 // name: QPixmap::mask
 // address: 0x1e8190

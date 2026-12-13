@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OpenSSLDie。
 // rea decompile_all
 // name: OpenSSLDie
 // address: 0x191a60

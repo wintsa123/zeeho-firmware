@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneAppHUDRoadJunctionPicture 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneAppHUDRoadJunctionPicture
 // address: 0x1485e0

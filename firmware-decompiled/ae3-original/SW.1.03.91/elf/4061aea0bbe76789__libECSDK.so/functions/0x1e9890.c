@@ -1,3 +1,4 @@
+// 功能：初始化 transport_registration。
 // rea decompile_all
 // name: init_transport_registration
 // address: 0x1e9890

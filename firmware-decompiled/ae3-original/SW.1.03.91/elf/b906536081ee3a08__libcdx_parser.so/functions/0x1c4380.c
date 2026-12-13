@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AacProbe、GetBE32 的调用。
 // rea decompile_all
 // name: __AacParserProbe
 // address: 0x1c4380

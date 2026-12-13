@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicator：设置 尺寸。
 // rea decompile_all
 // name: QQuickScrollIndicator::setSize
 // address: 0x1c215c

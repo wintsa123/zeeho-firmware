@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __ctype_tolower_loc
 // address: 0x12adb8

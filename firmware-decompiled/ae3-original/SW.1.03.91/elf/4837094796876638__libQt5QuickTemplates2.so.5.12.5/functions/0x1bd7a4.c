@@ -1,3 +1,4 @@
+// 功能：读取 QQuickProgressBar 的位置。
 // rea decompile_all
 // name: QQuickProgressBar::position
 // address: 0x1bd7a4

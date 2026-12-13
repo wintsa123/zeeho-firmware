@@ -1,3 +1,4 @@
+// 功能：将调用转交给 menu。
 // rea decompile_all
 // name: QQuickMenuItem::menu
 // address: 0x187b40

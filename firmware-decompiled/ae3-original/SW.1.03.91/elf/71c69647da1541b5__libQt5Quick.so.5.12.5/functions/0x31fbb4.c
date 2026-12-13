@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：设置 CursorShape。
 // rea decompile_all
 // name: QQuickMouseArea::setCursorShape
 // address: 0x31fbb4

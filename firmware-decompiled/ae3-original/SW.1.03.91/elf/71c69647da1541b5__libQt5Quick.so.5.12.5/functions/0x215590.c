@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getText。
 // rea decompile_all
 // name: QQuickTextInput::getText
 // address: 0x215590

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::ctype<wchar_t>::do_widen
 // address: 0x3d3898

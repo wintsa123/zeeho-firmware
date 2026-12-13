@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_ptr 的调用。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<std::__cxx11::string_const,std::weak_ptr<mmi::utils::ICFRpcClient>>>::_M_valptr
 // address: 0x1f44c0

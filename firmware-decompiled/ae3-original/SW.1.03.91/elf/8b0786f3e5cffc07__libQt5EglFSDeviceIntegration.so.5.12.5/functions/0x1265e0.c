@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::nativeHandle。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::nativeHandle
 // address: 0x1265e0

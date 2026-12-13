@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fputs_unlocked。
 // rea decompile_all
 // name: <EXTERNAL>::fputs_unlocked
 // address: 0x407250

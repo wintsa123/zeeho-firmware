@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_add_words 的调用。
 // rea decompile_all
 // name: bn_add_part_words
 // address: 0x2979d8

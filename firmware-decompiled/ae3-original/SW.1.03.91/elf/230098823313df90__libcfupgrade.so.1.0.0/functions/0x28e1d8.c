@@ -1,3 +1,4 @@
+// 功能：map：返回起始迭代器。
 // rea decompile_all
 // name: std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::begin
 // address: 0x28e1d8

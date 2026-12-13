@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::allocator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>>,false>>>::deallocate
 // address: 0x25d684

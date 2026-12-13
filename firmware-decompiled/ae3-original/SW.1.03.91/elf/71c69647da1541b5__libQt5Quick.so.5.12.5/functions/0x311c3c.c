@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 fontChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::fontChanged
 // address: 0x311c3c

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickParticleAffector 对象。
 // rea decompile_all
 // name: QQuickParticleAffector::QQuickParticleAffector
 // address: 0x11d160

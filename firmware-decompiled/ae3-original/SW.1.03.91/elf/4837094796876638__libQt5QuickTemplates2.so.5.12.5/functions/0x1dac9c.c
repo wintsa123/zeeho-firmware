@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 textRoleChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::textRoleChanged
 // address: 0x1dac9c

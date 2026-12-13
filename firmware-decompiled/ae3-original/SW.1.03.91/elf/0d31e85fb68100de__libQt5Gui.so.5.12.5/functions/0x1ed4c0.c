@@ -1,3 +1,4 @@
+// 功能：将调用转交给 device。
 // rea decompile_all
 // name: QImageReader::device
 // address: 0x1ed4c0

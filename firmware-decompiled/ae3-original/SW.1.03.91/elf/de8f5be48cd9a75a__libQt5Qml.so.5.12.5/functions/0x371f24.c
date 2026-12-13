@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 puVar3[3] 分派处理分支。
 // rea decompile_all
 // name: FUN_00371f24
 // address: 0x371f24

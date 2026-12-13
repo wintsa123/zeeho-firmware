@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrSbcCalcBitPool
 // address: 0x5a2e3c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_dup、EVP_PKEY_assign 的调用。
 // rea decompile_all
 // name: FUN_00228c00
 // address: 0x228c00

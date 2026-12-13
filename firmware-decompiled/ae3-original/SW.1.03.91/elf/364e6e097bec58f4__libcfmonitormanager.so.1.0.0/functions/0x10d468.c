@@ -1,3 +1,4 @@
+// 功能：SocketClient：发送 data。
 // rea decompile_all
 // name: SocketClient::send_data
 // address: 0x10d468

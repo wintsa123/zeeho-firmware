@@ -1,3 +1,4 @@
+// 功能：QPainter：重置 Transform。
 // rea decompile_all
 // name: QPainter::resetTransform
 // address: 0x1ebb00

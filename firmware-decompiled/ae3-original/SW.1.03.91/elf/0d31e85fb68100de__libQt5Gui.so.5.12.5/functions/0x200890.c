@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformThemePrivate 对象。
 // rea decompile_all
 // name: QPlatformThemePrivate::~QPlatformThemePrivate
 // address: 0x200890

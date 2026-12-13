@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 CapStyle。
 // rea decompile_all
 // name: QQuickShapePath::setCapStyle
 // address: 0x112c48

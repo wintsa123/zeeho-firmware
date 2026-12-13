@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Init_FreeType、FT_New_Face 的调用。
 // rea decompile_all
 // name: FcFreeTypeQueryAll
 // address: 0x114cd8

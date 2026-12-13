@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 < 1。
 // rea decompile_all
 // name: silk_inner_prod_aligned_scale
 // address: 0x11cbb0

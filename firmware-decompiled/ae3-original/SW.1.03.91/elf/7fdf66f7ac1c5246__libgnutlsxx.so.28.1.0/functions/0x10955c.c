@@ -1,3 +1,4 @@
+// 功能：session：检查 pending。
 // rea decompile_all
 // name: gnutls::session::check_pending
 // address: 0x10955c

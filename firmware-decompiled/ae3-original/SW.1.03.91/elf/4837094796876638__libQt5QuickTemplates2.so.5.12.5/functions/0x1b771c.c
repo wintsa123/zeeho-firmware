@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPopup::openedChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001b771c
 // address: 0x1b771c

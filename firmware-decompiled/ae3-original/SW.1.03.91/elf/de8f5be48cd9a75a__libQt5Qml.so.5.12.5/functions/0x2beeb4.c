@@ -1,3 +1,4 @@
+// 功能：发出 QQmlEngine 的 quit 信号。
 // rea decompile_all
 // name: QQmlEngine::quit
 // address: 0x2beeb4

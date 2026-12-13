@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined2 *)(**(long **)this + 8) 的值。
 // rea decompile_all
 // name: QLocale::groupSeparator
 // address: 0x1e0864

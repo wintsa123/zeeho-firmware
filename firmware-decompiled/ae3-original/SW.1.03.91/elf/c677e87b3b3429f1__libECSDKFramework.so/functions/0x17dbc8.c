@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(this + 0x80) == *(long *)(this + 0x60) 的值。
 // rea decompile_all
 // name: Json::Reader::good
 // address: 0x17dbc8

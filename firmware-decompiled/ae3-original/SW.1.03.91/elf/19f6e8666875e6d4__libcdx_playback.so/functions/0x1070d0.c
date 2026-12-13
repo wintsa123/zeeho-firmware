@@ -1,3 +1,4 @@
+// 功能：调用 BaseCompPause 并返回其结果。
 // rea decompile_all
 // name: BaseCompPause
 // address: 0x1070d0

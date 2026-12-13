@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、strstr 的调用。
 // rea decompile_all
 // name: atbm_etf_PT_test_config
 // address: 0x16bfb8

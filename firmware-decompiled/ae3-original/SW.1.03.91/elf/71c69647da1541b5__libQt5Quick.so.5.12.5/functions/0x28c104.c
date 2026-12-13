@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::QImage、QOpenGLFramebufferObject::toImage 的调用。
 // rea decompile_all
 // name: QSGDefaultPainterNode::toImage
 // address: 0x28c104

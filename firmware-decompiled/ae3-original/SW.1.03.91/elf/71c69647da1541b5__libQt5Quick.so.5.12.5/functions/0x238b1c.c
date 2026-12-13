@@ -1,3 +1,4 @@
+// 功能：QQuickStateGroup：更新 AutoState。
 // rea decompile_all
 // name: QQuickStateGroup::updateAutoState
 // address: 0x238b1c

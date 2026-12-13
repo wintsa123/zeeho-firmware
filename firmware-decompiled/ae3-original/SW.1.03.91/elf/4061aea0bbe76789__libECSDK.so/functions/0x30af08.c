@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<std::__cxx11::string,CarbitECSDK::AEvent::Item>::~pair
 // address: 0x30af08

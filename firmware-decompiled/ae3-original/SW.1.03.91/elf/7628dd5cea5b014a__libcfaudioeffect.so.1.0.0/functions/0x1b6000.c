@@ -1,3 +1,4 @@
+// 功能：将调用转交给 seriousSetSystemStatus，不传入参数。
 // rea decompile_all
 // name: mmi::audio::AudioEffectRpcRequestHandler::seriousSetSystemStatus
 // address: 0x1b6000

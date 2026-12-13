@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 WpScalingParam、HevcGetUeNormal 的调用。
 // rea decompile_all
 // name: HevcParseWeightTable2
 // address: 0x117164

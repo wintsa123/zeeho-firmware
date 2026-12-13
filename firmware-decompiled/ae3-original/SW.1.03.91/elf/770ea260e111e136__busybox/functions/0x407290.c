@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sigdelset。
 // rea decompile_all
 // name: <EXTERNAL>::sigdelset
 // address: 0x407290

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_swap_data。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>::_Vector_impl::_M_swap_data
 // address: 0x1e2610

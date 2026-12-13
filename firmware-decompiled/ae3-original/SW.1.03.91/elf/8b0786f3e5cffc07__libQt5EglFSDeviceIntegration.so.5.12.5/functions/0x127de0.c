@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::doneCurrent。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::doneCurrent
 // address: 0x127de0

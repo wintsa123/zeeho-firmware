@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shapePathChanged。
 // rea decompile_all
 // name: QQuickShapePath::shapePathChanged
 // address: 0x111730

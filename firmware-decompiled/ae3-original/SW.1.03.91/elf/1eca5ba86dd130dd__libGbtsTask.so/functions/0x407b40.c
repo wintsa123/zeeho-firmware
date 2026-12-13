@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmSdcCloseSearchIndHandler、CsrBtCmSdcServiceAttributeCfmHandler 的调用。
 // rea decompile_all
 // name: CsrBtCmSdcArrivalHandler
 // address: 0x407b40

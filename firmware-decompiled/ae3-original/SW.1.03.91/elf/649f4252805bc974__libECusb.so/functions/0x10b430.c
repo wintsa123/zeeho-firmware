@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbi_signal_event 的调用。
 // rea decompile_all
 // name: usbi_signal_transfer_completion
 // address: 0x10b430

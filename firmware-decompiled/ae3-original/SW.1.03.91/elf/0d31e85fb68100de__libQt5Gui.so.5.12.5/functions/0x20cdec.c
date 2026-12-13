@@ -1,3 +1,4 @@
+// 功能：调用 QScreen::geometryChanged 处理状态变化。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processScreenGeometryChange
 // address: 0x20cdec

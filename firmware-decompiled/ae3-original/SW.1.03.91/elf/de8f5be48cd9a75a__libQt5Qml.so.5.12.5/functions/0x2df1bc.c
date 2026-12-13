@@ -1,3 +1,4 @@
+// 功能：从参数相关的表达式中提取最低位。
 // rea decompile_all
 // name: QBitArray::testBit
 // address: 0x2df1bc

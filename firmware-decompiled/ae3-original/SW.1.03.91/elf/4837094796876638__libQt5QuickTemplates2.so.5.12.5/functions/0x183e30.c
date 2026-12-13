@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextInput::timerEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextInput::timerEvent
 // address: 0x183e30

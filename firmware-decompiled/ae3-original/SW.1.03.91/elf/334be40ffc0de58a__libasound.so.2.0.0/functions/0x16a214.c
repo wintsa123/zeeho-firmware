@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_rewind、snd1_pcm_mmap_appl_backward 的调用。
 // rea decompile_all
 // name: snd1_pcm_plugin_rewind
 // address: 0x16a214

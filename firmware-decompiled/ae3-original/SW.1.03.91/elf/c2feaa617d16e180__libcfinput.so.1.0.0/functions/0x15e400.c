@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __type___ 的调用。
 // rea decompile_all
 // name: (mmi::input::InputManagerService::*&&std::forward<void(mmi::input::InputManagerService::*)()>(std::remove_reference<void(mmi::input::InputManagerService::*)()>::type&))
 // address: 0x15e400

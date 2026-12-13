@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxHttpStreamClrForceStop、httpGetCacheState 的调用。
 // rea decompile_all
 // name: __CdxHttpStreamControl
 // address: 0x10cf48

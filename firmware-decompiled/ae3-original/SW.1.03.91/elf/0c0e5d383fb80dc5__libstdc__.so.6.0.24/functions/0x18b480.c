@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_cache_locale。
 // rea decompile_all
 // name: std::ios::_M_cache_locale
 // address: 0x18b480

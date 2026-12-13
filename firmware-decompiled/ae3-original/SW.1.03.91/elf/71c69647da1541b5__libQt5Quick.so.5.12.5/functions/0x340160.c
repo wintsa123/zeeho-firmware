@@ -1,3 +1,4 @@
+// 功能：QQuickWindowQmlImpl：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickWindowQmlImpl::metaObject
 // address: 0x340160

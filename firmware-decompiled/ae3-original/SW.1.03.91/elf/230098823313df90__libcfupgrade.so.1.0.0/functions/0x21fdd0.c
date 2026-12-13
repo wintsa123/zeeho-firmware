@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 VcdmVersionRequest。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleVcdmVersionRequest
 // address: 0x21fdd0

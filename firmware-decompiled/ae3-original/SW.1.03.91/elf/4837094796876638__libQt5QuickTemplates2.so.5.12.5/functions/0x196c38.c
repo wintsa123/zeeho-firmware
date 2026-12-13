@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x2c。
 // rea decompile_all
 // name: QQuickCheckDelegate::accessibleRole
 // address: 0x196c38

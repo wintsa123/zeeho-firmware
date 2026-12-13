@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MCB_RetryCidFifoPush，不传入参数。
 // rea decompile_all
 // name: MCB_RetryCidFifoPush
 // address: 0x23e030

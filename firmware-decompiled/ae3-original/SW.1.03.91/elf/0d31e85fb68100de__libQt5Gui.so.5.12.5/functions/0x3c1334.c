@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 Selectable。
 // rea decompile_all
 // name: QStandardItem::setSelectable
 // address: 0x3c1334

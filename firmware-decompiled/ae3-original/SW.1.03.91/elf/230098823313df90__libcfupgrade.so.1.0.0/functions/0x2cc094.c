@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Vector_base<S19Segment,std::allocator<S19Segment>>::_Vector_impl::_M_swap_data
 // address: 0x2cc094

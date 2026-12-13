@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __sched_setscheduler。
 // rea decompile_all
 // name: <EXTERNAL>::__sched_setscheduler
 // address: 0x1053c0

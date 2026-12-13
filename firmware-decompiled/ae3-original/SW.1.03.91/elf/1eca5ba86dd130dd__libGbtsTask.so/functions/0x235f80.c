@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_find_by_cid，不传入参数。
 // rea decompile_all
 // name: sm_find_by_cid
 // address: 0x235f80

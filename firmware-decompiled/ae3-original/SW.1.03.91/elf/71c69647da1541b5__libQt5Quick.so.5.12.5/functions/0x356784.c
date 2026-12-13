@@ -1,3 +1,4 @@
+// 功能：调用 QQuickFlickable::geometryChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickItemView::geometryChanged
 // address: 0x356784

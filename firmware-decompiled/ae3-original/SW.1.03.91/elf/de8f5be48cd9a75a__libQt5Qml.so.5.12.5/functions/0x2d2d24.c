@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlIncubator::clear。
 // rea decompile_all
 // name: FUN_002d2d24
 // address: 0x2d2d24

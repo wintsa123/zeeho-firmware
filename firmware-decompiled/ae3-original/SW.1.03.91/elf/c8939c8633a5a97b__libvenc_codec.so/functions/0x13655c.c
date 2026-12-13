@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 propagate_carry、put_last_chunk_plus_outstanding 的调用。
 // rea decompile_all
 // name: biari_encode_symbol_final
 // address: 0x13655c

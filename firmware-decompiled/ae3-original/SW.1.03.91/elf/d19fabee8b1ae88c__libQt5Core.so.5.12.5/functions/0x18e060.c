@@ -1,3 +1,4 @@
+// 功能：QFSFileEngine：设置 FileName。
 // rea decompile_all
 // name: QFSFileEngine::setFileName
 // address: 0x18e060

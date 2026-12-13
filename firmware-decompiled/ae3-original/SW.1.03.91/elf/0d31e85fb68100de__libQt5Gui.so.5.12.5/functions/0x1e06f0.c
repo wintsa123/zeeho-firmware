@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textList。
 // rea decompile_all
 // name: QTextBlock::textList
 // address: 0x1e06f0

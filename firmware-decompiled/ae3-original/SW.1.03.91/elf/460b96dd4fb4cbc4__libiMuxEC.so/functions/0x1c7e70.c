@@ -1,3 +1,4 @@
+// 功能：json_sax_dom_parser：启动 object。
 // rea decompile_all
 // name: nlohmann::detail::json_sax_dom_parser<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::start_object
 // address: 0x1c7e70

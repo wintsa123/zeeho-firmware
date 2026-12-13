@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::push_back 的调用。
 // rea decompile_all
 // name: FUN_0022d64c
 // address: 0x22d64c

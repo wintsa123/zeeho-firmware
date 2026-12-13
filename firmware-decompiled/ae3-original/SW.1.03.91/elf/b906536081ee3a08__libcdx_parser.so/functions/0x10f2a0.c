@@ -1,3 +1,4 @@
+// 功能：调用 CdxMatroskaClose 并返回其结果。
 // rea decompile_all
 // name: CdxMatroskaClose
 // address: 0x10f2a0

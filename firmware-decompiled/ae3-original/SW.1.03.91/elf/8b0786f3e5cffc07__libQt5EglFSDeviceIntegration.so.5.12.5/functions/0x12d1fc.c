@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QCoreApplication::addLibraryPath 的调用。
 // rea decompile_all
 // name: QEglFSDeviceIntegrationFactory::create
 // address: 0x12d1fc

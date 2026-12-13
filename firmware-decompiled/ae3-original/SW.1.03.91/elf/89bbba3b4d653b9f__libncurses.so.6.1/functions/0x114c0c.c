@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _nc_waddch_nosync。
 // rea decompile_all
 // name: FUN_00114c0c
 // address: 0x114c0c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtAvrcpDataInsertBrowsingHeader 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpTgSearchRspSend
 // address: 0x3a70fc

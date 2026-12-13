@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_pointMultiplier 的调用。
 // rea decompile_all
 // name: qt_convertMargins
 // address: 0x31e340

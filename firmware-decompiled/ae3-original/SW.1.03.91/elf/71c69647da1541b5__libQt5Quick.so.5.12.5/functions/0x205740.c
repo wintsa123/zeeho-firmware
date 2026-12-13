@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCursorVisible。
 // rea decompile_all
 // name: QQuickTextInput::isCursorVisible
 // address: 0x205740

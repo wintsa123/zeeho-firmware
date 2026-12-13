@@ -1,3 +1,4 @@
+// 功能：构造 QSGGeometry 对象。
 // rea decompile_all
 // name: QSGGeometry::QSGGeometry
 // address: 0x20bd20

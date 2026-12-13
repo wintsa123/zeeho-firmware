@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::net::NetLooperHandler>::shared_ptr<std::allocator<mmi::net::NetLooperHandler>,mmi::net::NetManagerService*>
 // address: 0x15ccb0

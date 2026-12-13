@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfSetCurrentConnIndexFromConnId、print_hex 的调用。
 // rea decompile_all
 // name: CsrBtHfHandleMultipleAtCommand
 // address: 0x3b0a54

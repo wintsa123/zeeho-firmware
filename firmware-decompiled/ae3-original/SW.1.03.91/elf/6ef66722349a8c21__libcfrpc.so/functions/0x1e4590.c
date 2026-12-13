@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_clear。
 // rea decompile_all
 // name: std::__cxx11::_List_base<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::_M_clear
 // address: 0x1e4590

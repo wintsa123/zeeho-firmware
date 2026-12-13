@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asio_require_fn::impl::operator、asio_prefer_fn::impl::operator 的调用。
 // rea decompile_all
 // name: FUN_00201df4
 // address: 0x201df4

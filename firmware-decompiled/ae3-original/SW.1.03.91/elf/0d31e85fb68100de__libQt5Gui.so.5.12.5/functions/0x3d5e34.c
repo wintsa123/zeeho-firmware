@@ -1,3 +1,4 @@
+// 功能：QStyleHints：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QStyleHints::metaObject
 // address: 0x3d5e34

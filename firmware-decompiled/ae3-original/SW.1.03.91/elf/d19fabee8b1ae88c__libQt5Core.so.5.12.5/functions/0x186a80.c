@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capturedStart。
 // rea decompile_all
 // name: QRegularExpressionMatch::capturedStart
 // address: 0x186a80

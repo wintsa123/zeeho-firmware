@@ -1,3 +1,4 @@
+// 功能：调用 ECDH_compute_key 并返回其结果。
 // rea decompile_all
 // name: ECDH_compute_key
 // address: 0x18fc80

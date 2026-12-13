@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialog 的 rejected 信号。
 // rea decompile_all
 // name: QQuickDialog::rejected
 // address: 0x1dd1f0

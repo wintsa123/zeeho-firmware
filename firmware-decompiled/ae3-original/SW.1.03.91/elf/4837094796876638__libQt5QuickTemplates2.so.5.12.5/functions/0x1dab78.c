@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickComboBox::metaObject
 // address: 0x1dab78

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfXStateHfCopsReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfXStateHfCopsReqHandler
 // address: 0x239350

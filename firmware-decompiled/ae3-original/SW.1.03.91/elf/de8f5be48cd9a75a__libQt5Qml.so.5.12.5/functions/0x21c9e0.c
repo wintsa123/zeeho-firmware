@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QV4::SimpleArrayData::pop_front
 // address: 0x21c9e0

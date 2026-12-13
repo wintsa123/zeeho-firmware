@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQmlJS::AST::StringLiteral::accept0
 // address: 0x1c7cd4

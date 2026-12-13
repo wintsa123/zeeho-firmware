@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolve。
 // rea decompile_all
 // name: QLibrary::resolve
 // address: 0x189c50

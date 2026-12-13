@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 limit_files_by_size、gettimeofday 的调用。
 // rea decompile_all
 // name: btsnoop_capture
 // address: 0x50b7f8

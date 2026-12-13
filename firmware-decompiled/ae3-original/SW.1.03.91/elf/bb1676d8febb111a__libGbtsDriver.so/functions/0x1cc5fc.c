@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtk_get_fw_patch_link_list、syscall 的调用。
 // rea decompile_all
 // name: rtk_get_v2_final_fw
 // address: 0x1cc5fc

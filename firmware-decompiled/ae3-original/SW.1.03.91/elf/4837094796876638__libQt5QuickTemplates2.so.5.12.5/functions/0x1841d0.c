@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitIndicatorHeightChanged。
 // rea decompile_all
 // name: QQuickAbstractButton::implicitIndicatorHeightChanged
 // address: 0x1841d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_EncodeFinal。
 // rea decompile_all
 // name: EVP_EncodeFinal
 // address: 0x1901c0

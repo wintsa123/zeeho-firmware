@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calculateImplicitSize、QQuickItem::setImplicitHeight 的调用。
 // rea decompile_all
 // name: QQuickItemGroup::itemImplicitHeightChanged
 // address: 0x11dde8

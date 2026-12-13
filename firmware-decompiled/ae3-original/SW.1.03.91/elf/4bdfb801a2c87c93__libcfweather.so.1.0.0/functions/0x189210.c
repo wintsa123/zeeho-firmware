@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<mmi::weather::WeatherInfo>>::weak_ptr<mmi::utils::CFSharedState<mmi::weather::WeatherInfo>,void>
 // address: 0x189210

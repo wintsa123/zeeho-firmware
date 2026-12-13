@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdResizeDiList，不传入参数。
 // rea decompile_all
 // name: CsrBtSdResizeDiList
 // address: 0x241bf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LYM_InterrogateController，不传入参数。
 // rea decompile_all
 // name: LYM_InterrogateController
 // address: 0x242570

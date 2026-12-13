@@ -1,3 +1,4 @@
+// 功能：unordered_set：插入元素。
 // rea decompile_all
 // name: std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::insert
 // address: 0x1fcc80

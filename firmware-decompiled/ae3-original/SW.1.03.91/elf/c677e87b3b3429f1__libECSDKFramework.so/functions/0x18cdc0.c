@@ -1,3 +1,4 @@
+// 功能：构造 Path 对象。
 // rea decompile_all
 // name: Json::Path::Path
 // address: 0x18cdc0

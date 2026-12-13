@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、gnutls_record_get_max_size 的调用。
 // rea decompile_all
 // name: gnutls_record_send2
 // address: 0x134ecc

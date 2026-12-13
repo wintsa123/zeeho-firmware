@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::assign、_M_sync 的调用。
 // rea decompile_all
 // name: std::wstringbuf::str
 // address: 0x1cf8a0

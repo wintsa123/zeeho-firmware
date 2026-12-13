@@ -1,3 +1,4 @@
+// 功能：构造 __allocated_ptr 对象。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_List_node<mmi::utils::Looper::Event>>>::__allocated_ptr
 // address: 0x1460c8

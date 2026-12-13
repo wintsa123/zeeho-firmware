@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 LowerBattSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyLowerBattSettingChanged
 // address: 0x1f9058

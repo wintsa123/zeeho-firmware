@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::~vector
 // address: 0x1e6170

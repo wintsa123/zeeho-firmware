@@ -1,3 +1,4 @@
+// 功能：调用 lh_retrieve 并返回其结果。
 // rea decompile_all
 // name: lh_retrieve
 // address: 0x18ffc0

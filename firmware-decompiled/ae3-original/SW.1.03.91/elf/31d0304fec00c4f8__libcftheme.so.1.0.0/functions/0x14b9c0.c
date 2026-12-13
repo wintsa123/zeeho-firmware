@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::ValueIteratorBase::increment。
 // rea decompile_all
 // name: <EXTERNAL>::Json::ValueIteratorBase::increment
 // address: 0x14b9c0

@@ -1,3 +1,4 @@
+// 功能：等待条件变量。
 // rea decompile_all
 // name: pthread_cond_wait
 // address: 0x10ce30

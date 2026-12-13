@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_ulp_read_advertising_channel_tx_power_req，不传入参数。
 // rea decompile_all
 // name: dm_hci_ulp_read_advertising_channel_tx_power_req
 // address: 0x23ec30

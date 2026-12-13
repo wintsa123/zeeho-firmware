@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTumblerView 的 pathChanged 信号。
 // rea decompile_all
 // name: QQuickTumblerView::pathChanged
 // address: 0x124640

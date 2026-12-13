@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 Validator。
 // rea decompile_all
 // name: QQuickTextInput::setValidator
 // address: 0x209020

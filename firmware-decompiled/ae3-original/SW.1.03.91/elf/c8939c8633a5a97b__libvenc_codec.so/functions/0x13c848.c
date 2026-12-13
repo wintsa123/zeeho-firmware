@@ -1,3 +1,4 @@
+// 功能：更新 LastQP。
 // rea decompile_all
 // name: updateLastQP
 // address: 0x13c848

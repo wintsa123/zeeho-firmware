@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcGetFolderListingInd 消息。
 // rea decompile_all
 // name: CsrBtMapcGetFolderListingIndSer
 // address: 0x492a44

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、QString::append 的调用。
 // rea decompile_all
 // name: FUN_0025fb14
 // address: 0x25fb14

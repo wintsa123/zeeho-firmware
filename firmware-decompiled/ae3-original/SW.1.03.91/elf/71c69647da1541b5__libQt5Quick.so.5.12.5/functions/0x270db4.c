@@ -1,3 +1,4 @@
+// 功能：QSGPlainTexture：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSGPlainTexture::metaObject
 // address: 0x270db4

@@ -1,3 +1,4 @@
+// 功能：QObjectWrapper：读取 Property。
 // rea decompile_all
 // name: QV4::QObjectWrapper::getProperty
 // address: 0x254ac0

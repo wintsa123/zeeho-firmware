@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCursor::position、QTextCursor::setPosition 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::moveCursorSelection
 // address: 0x312b7c

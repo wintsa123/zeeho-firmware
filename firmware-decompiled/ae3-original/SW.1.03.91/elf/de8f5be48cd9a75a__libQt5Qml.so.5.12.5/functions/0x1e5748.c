@@ -1,3 +1,4 @@
+// 功能：Codegen：发出 Return。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::emitReturn
 // address: 0x1e5748

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_malloc、h265GetVeCapability 的调用。
 // rea decompile_all
 // name: H265EncOpen
 // address: 0x155504

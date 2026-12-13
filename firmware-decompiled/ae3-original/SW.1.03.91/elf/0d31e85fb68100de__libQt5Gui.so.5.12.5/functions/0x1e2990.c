@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::sibling。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::sibling
 // address: 0x1e2990

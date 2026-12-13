@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libconfig_yy_create_buffer，不传入参数。
 // rea decompile_all
 // name: libconfig_yy_create_buffer
 // address: 0x108560

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::SparseArrayData::del。
 // rea decompile_all
 // name: FUN_0021e120
 // address: 0x21e120

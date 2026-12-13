@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (uint)(uVar7 >> 0xc) & 0xff 分派处理分支。
 // rea decompile_all
 // name: FUN_002b1660
 // address: 0x2b1660

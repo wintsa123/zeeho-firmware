@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLstoChangeInd 消息。
 // rea decompile_all
 // name: CsrBtCmLstoChangeIndSer
 // address: 0x44b444

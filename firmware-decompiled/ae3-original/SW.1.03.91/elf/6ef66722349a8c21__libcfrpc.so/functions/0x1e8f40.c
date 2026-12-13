@@ -1,3 +1,4 @@
+// 功能：在源区间和目标区间之间复制或移动元素。
 // rea decompile_all
 // name: std::__copy_move_a<false,std::weak_ptr<mmi::utils::ICFRpcClientListener>const*,std::weak_ptr<mmi::utils::ICFRpcClientListener>*>
 // address: 0x1e8f40

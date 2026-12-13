@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: android::sp<DebugLevelThread::DoCommandThread>::clear
 // address: 0x10a040

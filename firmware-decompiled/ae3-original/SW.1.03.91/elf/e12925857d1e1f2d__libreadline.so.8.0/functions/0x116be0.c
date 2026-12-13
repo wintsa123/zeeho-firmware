@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_clear_to_eol，不传入参数。
 // rea decompile_all
 // name: _rl_clear_to_eol
 // address: 0x116be0

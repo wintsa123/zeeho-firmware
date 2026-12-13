@@ -1,3 +1,4 @@
+// 功能：构造 AutAudioEnc 对象。
 // rea decompile_all
 // name: AutAudioEnc::AutAudioEnc
 // address: 0x10297c

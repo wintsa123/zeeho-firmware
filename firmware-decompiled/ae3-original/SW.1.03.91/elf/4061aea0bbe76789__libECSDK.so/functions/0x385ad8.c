@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios::clear 的调用。
 // rea decompile_all
 // name: std::ostream::seekp
 // address: 0x385ad8

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrHciRegisterEventHandlerReq 消息。
 // rea decompile_all
 // name: CsrHciRegisterEventHandlerReqSer
 // address: 0x5253ac

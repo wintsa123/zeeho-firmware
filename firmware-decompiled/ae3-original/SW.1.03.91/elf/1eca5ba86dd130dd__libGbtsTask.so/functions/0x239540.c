@@ -1,3 +1,4 @@
+// 功能：将调用转交给 StrATLen，不传入参数。
 // rea decompile_all
 // name: StrATLen
 // address: 0x239540

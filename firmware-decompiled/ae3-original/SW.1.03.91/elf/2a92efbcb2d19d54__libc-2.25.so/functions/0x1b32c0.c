@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort、dcgettext 的调用。
 // rea decompile_all
 // name: regerror
 // address: 0x1b32c0

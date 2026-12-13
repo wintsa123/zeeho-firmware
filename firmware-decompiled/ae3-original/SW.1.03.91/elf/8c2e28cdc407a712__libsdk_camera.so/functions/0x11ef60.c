@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::HwDisplay::aut_hwd_layer_set_src。
 // rea decompile_all
 // name: <EXTERNAL>::android::HwDisplay::aut_hwd_layer_set_src
 // address: 0x11ef60

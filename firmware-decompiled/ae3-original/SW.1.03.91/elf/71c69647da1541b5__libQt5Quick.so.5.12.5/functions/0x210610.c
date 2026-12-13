@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLVertexArrayObject::release。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLVertexArrayObject::release
 // address: 0x210610

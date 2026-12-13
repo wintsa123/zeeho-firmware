@@ -1,3 +1,4 @@
+// 功能：将调用转交给 breakConnect。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::breakConnect
 // address: 0x1974f0

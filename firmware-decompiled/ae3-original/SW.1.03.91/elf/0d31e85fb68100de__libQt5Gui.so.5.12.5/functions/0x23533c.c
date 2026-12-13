@@ -1,3 +1,4 @@
+// 功能：QOpenGLWindow：更新 Behavior。
 // rea decompile_all
 // name: QOpenGLWindow::updateBehavior
 // address: 0x23533c

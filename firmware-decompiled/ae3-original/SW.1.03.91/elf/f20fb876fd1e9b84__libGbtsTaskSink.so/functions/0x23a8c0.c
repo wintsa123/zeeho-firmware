@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendHfgConfigAtCmdHandlingCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendHfgConfigAtCmdHandlingCfm
 // address: 0x23a8c0

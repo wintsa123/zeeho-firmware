@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_erase 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<std::shared_ptr<CarbitECSDK::ECTimer>,std::shared_ptr<CarbitECSDK::ECTimer>,std::_Identity<std::shared_ptr<CarbitECSDK::ECTimer>>,CarbitECSDK::ECTimerCompare,std::allocator<std::shared_ptr<CarbitECSDK::ECTimer>>>::_M_erase
 // address: 0x308c30

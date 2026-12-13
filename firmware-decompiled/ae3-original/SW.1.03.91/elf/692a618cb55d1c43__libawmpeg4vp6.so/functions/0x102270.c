@@ -1,3 +1,4 @@
+// 功能：调用 vp6_parse_check_header_for_img_resizing 并返回其结果。
 // rea decompile_all
 // name: vp6_parse_check_header_for_img_resizing
 // address: 0x102270

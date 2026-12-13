@@ -1,3 +1,4 @@
+// 功能：Object：设置 ProtoFromNewTarget。
 // rea decompile_all
 // name: QV4::Object::setProtoFromNewTarget
 // address: 0x1b3070

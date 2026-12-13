@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changeValue。
 // rea decompile_all
 // name: QQuickPropertyChanges::changeValue
 // address: 0x20d8f0

@@ -1,3 +1,4 @@
+// 功能：析构 SavedPosMap 对象。
 // rea decompile_all
 // name: ECSDK_MARKUP::SavedPosMap::~SavedPosMap
 // address: 0x1ed4a0

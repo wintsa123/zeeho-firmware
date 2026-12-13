@@ -1,3 +1,4 @@
+// 功能：返回表达式 ((param_1 ^ param_2 | (param_1 ^ param_2) >> 8) & 0xff) == 0 的值。
 // rea decompile_all
 // name: FUN_0050b580
 // address: 0x50b580

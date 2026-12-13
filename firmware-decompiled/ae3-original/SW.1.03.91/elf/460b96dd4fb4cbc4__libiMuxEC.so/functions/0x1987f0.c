@@ -1,3 +1,4 @@
+// 功能：调用 BN_MONT_CTX_set_locked 并返回其结果。
 // rea decompile_all
 // name: BN_MONT_CTX_set_locked
 // address: 0x1987f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adjustDocumentChangesAndCursors，不传入参数。
 // rea decompile_all
 // name: QTextDocumentPrivate::adjustDocumentChangesAndCursors
 // address: 0x1e8210

@@ -1,3 +1,4 @@
+// 功能：构造 ChargeCPListener 对象。
 // rea decompile_all
 // name: mmi::charge::ChargeCPListener::ChargeCPListener
 // address: 0x167d10

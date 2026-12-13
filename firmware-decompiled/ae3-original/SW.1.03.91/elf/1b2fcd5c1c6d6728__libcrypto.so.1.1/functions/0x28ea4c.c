@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 s2i_ASN1_INTEGER、ERR_put_error 的调用。
 // rea decompile_all
 // name: SXNET_get_id_asc
 // address: 0x28ea4c

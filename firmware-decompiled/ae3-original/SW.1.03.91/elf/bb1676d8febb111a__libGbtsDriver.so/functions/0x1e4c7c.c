@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_module、syscall 的调用。
 // rea decompile_all
 // name: download_patch_qcom
 // address: 0x1e4c7c

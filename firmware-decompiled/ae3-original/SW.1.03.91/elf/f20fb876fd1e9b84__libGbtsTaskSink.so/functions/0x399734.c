@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvGetServiceCap、CsrBtCmA2dpBitRateReq_struct 的调用。
 // rea decompile_all
 // name: csrBtAvCalculateStreamBitRate
 // address: 0x399734

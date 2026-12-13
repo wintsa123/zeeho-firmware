@@ -1,3 +1,4 @@
+// 功能：销毁 MediaItem。
 // rea decompile_all
 // name: destroyMediaItem
 // address: 0x17a2f0

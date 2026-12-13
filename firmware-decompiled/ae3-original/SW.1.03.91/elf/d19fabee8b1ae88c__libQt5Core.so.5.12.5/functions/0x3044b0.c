@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCborStreamReader::preparse。
 // rea decompile_all
 // name: FUN_003044b0
 // address: 0x3044b0

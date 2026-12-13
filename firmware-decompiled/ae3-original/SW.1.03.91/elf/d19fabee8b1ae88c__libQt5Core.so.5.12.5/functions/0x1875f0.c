@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reserveFront。
 // rea decompile_all
 // name: QRingBuffer::reserveFront
 // address: 0x1875f0

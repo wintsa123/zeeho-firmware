@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_ticks2us、nl_msec2str 的调用。
 // rea decompile_all
 // name: FUN_00140dbc
 // address: 0x140dbc

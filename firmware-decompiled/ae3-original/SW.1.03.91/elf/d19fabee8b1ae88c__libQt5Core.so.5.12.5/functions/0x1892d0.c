@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processChannelMode。
 // rea decompile_all
 // name: QProcess::processChannelMode
 // address: 0x1892d0

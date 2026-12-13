@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 select、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_0031babc
 // address: 0x31babc

@@ -1,3 +1,4 @@
+// 功能：析构 QTextDocument 对象。
 // rea decompile_all
 // name: QTextDocument::~QTextDocument
 // address: 0x2a1a08

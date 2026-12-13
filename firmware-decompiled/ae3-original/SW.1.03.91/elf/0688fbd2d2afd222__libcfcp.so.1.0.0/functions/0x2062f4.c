@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pointer_to、_M_node_allocator 的调用。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>,false>>>::_M_deallocate_node
 // address: 0x2062f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_mime_addpart、curl_mime_subparts 的调用。
 // rea decompile_all
 // name: FUN_00405a7c
 // address: 0x405a7c

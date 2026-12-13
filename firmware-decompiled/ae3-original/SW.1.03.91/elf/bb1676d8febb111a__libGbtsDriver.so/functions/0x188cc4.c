@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcpy、patch_bk_open 的调用。
 // rea decompile_all
 // name: download_patch_beken
 // address: 0x188cc4

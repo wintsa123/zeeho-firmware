@@ -1,3 +1,4 @@
+// 功能：读取 enc_pwdtype。
 // rea decompile_all
 // name: get_enc_pwdtype
 // address: 0x11711c

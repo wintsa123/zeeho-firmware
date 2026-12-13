@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QElapsedTimer::start、qgetenv 的调用。
 // rea decompile_all
 // name: FUN_001a17cc
 // address: 0x1a17cc

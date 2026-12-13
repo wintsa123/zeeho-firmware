@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_array_append_item，不传入参数。
 // rea decompile_all
 // name: plist_array_append_item
 // address: 0x196140

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::mapToScene。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::mapToScene
 // address: 0x115270

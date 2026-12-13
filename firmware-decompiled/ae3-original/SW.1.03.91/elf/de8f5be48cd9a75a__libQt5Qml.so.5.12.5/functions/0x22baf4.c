@@ -1,3 +1,4 @@
+// 功能：FunctionObject：读取 HomeObject。
 // rea decompile_all
 // name: QV4::FunctionObject::getHomeObject
 // address: 0x22baf4

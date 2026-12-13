@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_new_dgram。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_new_dgram
 // address: 0x41a470

@@ -1,3 +1,4 @@
+// 功能：设置 BufFd。
 // rea decompile_all
 // name: setBufFd
 // address: 0x11f540

@@ -1,3 +1,4 @@
+// 功能：构造 MD5 对象。
 // rea decompile_all
 // name: MD5::MD5
 // address: 0x31d850

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_get_mb_cur_max、memcpy 的调用。
 // rea decompile_all
 // name: string_list_dollar_star
 // address: 0x441714

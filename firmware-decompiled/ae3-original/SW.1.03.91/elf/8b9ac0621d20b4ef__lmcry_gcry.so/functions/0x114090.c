@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_rwlockattr_init。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_rwlockattr_init
 // address: 0x114090

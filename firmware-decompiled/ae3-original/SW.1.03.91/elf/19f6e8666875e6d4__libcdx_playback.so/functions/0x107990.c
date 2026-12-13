@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompDestroy 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompDestroy
 // address: 0x107990

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_TRUST_get_by_id、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: X509_TRUST_add
 // address: 0x278588

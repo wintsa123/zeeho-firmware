@@ -1,3 +1,4 @@
+// 功能：调用 get 并返回其结果。
 // rea decompile_all
 // name: android::CameraParameters::get
 // address: 0x11fcd0

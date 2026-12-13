@@ -1,3 +1,4 @@
+// 功能：HttpClientUtil：读取 Binary。
 // rea decompile_all
 // name: mmi::utils::HttpClientUtil::getBinary
 // address: 0x12bea4

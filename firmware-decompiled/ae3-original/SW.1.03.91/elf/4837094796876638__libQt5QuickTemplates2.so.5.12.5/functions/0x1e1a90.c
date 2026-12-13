@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRangeSliderNode 的 implicitHandleHeightChanged 信号。
 // rea decompile_all
 // name: QQuickRangeSliderNode::implicitHandleHeightChanged
 // address: 0x1e1a90

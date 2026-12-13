@@ -1,3 +1,4 @@
+// 功能：调用 ECDSA_verify 并返回其结果。
 // rea decompile_all
 // name: ECDSA_verify
 // address: 0x193c80

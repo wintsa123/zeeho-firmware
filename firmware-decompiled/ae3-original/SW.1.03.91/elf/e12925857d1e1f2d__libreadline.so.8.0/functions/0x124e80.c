@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_read_init_file、rl_set_keymap_from_edit_mode 的调用。
 // rea decompile_all
 // name: rl_re_read_init_file
 // address: 0x124e80

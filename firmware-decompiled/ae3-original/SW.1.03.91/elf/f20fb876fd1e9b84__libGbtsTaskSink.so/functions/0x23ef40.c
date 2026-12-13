@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ancs_gattRegister_outIndex，不传入参数。
 // rea decompile_all
 // name: ancs_gattRegister_outIndex
 // address: 0x23ef40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toVariantList，不传入参数。
 // rea decompile_all
 // name: QJsonArray::toVariantList
 // address: 0x18cef0

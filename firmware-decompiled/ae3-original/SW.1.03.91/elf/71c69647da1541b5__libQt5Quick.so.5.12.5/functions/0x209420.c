@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectByMouseChanged。
 // rea decompile_all
 // name: QQuickTextInput::selectByMouseChanged
 // address: 0x209420

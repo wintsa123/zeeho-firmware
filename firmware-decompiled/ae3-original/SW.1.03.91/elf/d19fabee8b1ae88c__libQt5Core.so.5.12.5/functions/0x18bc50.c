@@ -1,3 +1,4 @@
+// 功能：QProcess：设置 WorkingDirectory。
 // rea decompile_all
 // name: QProcess::setWorkingDirectory
 // address: 0x18bc50

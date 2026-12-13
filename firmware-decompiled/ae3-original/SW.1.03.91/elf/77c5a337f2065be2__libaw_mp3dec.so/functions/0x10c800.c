@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UnpackFrameHeader、layerI_IIDec 的调用。
 // rea decompile_all
 // name: pvmp12_framedecoder
 // address: 0x10c800

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUrl::setFragment。
 // rea decompile_all
 // name: <EXTERNAL>::QUrl::setFragment
 // address: 0x20c520

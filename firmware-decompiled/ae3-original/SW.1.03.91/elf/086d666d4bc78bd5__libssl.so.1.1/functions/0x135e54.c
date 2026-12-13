@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 < 8。
 // rea decompile_all
 // name: FUN_00135e54
 // address: 0x135e54

@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: QQuickDesignerSupport::activateDesignerWindowManager
 // address: 0x3b3488

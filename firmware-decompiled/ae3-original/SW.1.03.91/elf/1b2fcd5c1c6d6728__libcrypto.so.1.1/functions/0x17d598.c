@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、CRYPTO_free 的调用。
 // rea decompile_all
 // name: a2d_ASN1_OBJECT
 // address: 0x17d598

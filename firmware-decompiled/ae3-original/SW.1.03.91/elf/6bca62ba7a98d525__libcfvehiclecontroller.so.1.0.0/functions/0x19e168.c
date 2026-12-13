@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 FuelInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleFuelInfo
 // address: 0x19e168

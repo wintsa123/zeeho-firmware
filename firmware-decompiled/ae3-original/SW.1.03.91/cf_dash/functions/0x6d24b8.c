@@ -1,3 +1,4 @@
+// 功能：发出 StateBarPage 的 powerLevelChanged 信号。
 // rea decompile_all
 // name: StateBarPage::powerLevelChanged
 // address: 0x6d24b8

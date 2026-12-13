@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_exp_test_ports，不传入参数。
 // rea decompile_all
 // name: nfnl_exp_test_ports
 // address: 0x1082f0

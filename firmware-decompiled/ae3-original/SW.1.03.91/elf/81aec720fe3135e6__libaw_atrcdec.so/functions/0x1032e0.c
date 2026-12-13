@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCff_fft_init，不传入参数。
 // rea decompile_all
 // name: AudioATRCff_fft_init
 // address: 0x1032e0

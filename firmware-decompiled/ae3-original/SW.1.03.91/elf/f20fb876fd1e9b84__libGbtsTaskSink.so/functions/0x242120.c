@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvFreeFragments，不传入参数。
 // rea decompile_all
 // name: CsrBtAvFreeFragments
 // address: 0x242120

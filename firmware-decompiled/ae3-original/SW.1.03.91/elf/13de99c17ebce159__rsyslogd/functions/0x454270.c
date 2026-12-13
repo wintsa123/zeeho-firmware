@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cnfstmtNew、strdup 的调用。
 // rea decompile_all
 // name: cnfstmtNewLegaAct
 // address: 0x454270

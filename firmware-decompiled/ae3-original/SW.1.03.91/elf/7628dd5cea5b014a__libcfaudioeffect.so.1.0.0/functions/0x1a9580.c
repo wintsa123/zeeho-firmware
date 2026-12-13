@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_h2。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<mmi::audio::OperateID,std::pair<mmi::audio::OperateID_const,std::function<std::shared_ptr<mmi::audio::EffectStrategy>()>>,std::__detail::_Select1st,std::hash<mmi::audio::OperateID>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_h2
 // address: 0x1a9580

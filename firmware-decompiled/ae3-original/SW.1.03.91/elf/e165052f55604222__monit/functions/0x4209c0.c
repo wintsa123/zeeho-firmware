@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getsockname、getnameinfo 的调用。
 // rea decompile_all
 // name: Socket_getLocalHost
 // address: 0x4209c0

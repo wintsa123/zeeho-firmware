@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、CdxStreamTell 的调用。
 // rea decompile_all
 // name: __CdxMkvParserRead
 // address: 0x17f0e0

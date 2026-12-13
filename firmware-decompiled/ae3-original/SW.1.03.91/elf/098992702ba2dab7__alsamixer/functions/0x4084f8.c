@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT、snd_mixer_selem_get_enum_item 的调用。
 // rea decompile_all
 // name: FUN_004084f8
 // address: 0x4084f8

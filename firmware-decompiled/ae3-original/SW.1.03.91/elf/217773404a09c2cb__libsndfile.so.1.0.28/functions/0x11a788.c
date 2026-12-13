@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0x1200。
 // rea decompile_all
 // name: FUN_0011a788
 // address: 0x11a788

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: default_setting_set_pagescanWindow
 // address: 0x54b904

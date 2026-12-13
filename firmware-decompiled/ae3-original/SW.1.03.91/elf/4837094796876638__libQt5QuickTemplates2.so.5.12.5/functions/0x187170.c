@@ -1,3 +1,4 @@
+// 功能：QQuickButtonGroup：检查 StateChanged。
 // rea decompile_all
 // name: QQuickButtonGroup::checkStateChanged
 // address: 0x187170

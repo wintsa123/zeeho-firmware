@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_buffer_space 的调用。
 // rea decompile_all
 // name: nettle_pgp_sub_packet_start
 // address: 0x10f194

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 b。
 // rea decompile_all
 // name: std::uniform_int_distribution<int>::param_type::b
 // address: 0x128920

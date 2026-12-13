@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nsd_ptcpClassInit
 // address: 0x10279c

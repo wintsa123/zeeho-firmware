@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_get_info_callback。
 // rea decompile_all
 // name: SSL_get_info_callback
 // address: 0x197250

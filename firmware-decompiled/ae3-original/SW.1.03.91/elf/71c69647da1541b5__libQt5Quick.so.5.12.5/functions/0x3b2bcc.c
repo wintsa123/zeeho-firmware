@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickDesignerSupport::anchorLineTarget。
 // rea decompile_all
 // name: FUN_003b2bcc
 // address: 0x3b2bcc

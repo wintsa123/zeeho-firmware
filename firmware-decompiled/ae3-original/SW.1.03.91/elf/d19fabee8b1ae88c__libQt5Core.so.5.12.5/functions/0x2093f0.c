@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 时长。
 // rea decompile_all
 // name: QTimeLine::setDuration
 // address: 0x2093f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_own_addrt_set，不传入参数。
 // rea decompile_all
 // name: dm_own_addrt_set
 // address: 0x2413c0

@@ -1,3 +1,4 @@
+// 功能：调用 pthread_cond_wait 等待条件变量。
 // rea decompile_all
 // name: android::Condition::wait
 // address: 0x112994

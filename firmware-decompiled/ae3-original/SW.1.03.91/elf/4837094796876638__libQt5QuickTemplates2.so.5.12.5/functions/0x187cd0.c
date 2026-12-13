@@ -1,3 +1,4 @@
+// 功能：将调用转交给 footer。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::footer
 // address: 0x187cd0

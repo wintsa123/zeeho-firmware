@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDataStream::setByteOrder。
 // rea decompile_all
 // name: <EXTERNAL>::QDataStream::setByteOrder
 // address: 0x1e7890

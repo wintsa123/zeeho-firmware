@@ -1,3 +1,4 @@
+// 功能：将调用转交给 optimiseForBrushTransform，不传入参数。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::optimiseForBrushTransform
 // address: 0x1e2e60

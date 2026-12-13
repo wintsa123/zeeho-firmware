@@ -1,3 +1,4 @@
+// 功能：调用 QQuickToolTip::textChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e935c
 // address: 0x1e935c

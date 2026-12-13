@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRfcStartInitiateConnection，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRfcStartInitiateConnection
 // address: 0x23a170

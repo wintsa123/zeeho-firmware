@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAbcspUartBytesSend 的调用。
 // rea decompile_all
 // name: CsrAbcspTxSlipFlush
 // address: 0x1af960

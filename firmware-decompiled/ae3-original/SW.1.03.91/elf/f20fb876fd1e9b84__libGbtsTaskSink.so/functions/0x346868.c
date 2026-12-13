@@ -1,3 +1,4 @@
+// 功能：判断是否为 pbap_connected。
 // rea decompile_all
 // name: is_pbap_connected
 // address: 0x346868

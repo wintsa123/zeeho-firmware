@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 timer_queue_set::wait_duration_msec 的调用。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::get_timeout
 // address: 0x2092dc

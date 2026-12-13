@@ -1,3 +1,4 @@
+// 功能：__uniq_ptr_impl：取得内部存储指针。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::wifi::WiFiRpcRequestHandler,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>>::_M_ptr
 // address: 0x196fd0

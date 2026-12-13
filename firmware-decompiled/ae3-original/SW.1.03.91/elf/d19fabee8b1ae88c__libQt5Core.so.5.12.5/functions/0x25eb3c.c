@@ -1,3 +1,4 @@
+// 功能：QIODevice：判断是否为 Readable。
 // rea decompile_all
 // name: QIODevice::isReadable
 // address: 0x25eb3c

@@ -1,3 +1,4 @@
+// 功能：重置 JpegDecoder。
 // rea decompile_all
 // name: resetJpegDecoder
 // address: 0x103118

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::function<void(bool_const&)>*,std::function<void(bool_const&)>*,std::allocator<std::function<void(bool_const&)>>>
 // address: 0x17a564

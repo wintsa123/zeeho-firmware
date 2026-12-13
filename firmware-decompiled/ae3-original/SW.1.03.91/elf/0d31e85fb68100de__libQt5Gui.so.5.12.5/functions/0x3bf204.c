@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::currentContext、QOpenGLContext::extraFunctions 的调用。
 // rea decompile_all
 // name: FUN_003bf204
 // address: 0x3bf204

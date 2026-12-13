@@ -1,3 +1,4 @@
+// 功能：构造 _Hashtable_ebo_helper 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<1,std::hash<mmi::notification::NotificationID2>,true>::_Hashtable_ebo_helper<std::hash<mmi::notification::NotificationID2>const&>
 // address: 0x1accb0

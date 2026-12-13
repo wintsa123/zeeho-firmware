@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、gnutls_certificate_set_x509_key_file 的调用。
 // rea decompile_all
 // name: FUN_00104238
 // address: 0x104238

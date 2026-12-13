@@ -1,3 +1,4 @@
+// 功能：AbsCpChannelHandler：通知 ChannelStatusChanged。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::notifyChannelStatusChanged
 // address: 0x1e4570

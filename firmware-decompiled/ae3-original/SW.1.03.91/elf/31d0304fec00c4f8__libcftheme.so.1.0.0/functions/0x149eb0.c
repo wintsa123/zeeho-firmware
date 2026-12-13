@@ -1,3 +1,4 @@
+// 功能：析构 DownloadTask 对象。
 // rea decompile_all
 // name: DownloadTask::~DownloadTask
 // address: 0x149eb0

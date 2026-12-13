@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、entry 的调用。
 // rea decompile_all
 // name: _Uaarch64_get_elf_image
 // address: 0x1023cc

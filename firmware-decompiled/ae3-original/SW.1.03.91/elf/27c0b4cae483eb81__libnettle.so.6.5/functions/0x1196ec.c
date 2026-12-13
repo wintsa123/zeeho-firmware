@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_salsa20_128_set_key、abort 的调用。
 // rea decompile_all
 // name: nettle_salsa20_set_key
 // address: 0x1196ec

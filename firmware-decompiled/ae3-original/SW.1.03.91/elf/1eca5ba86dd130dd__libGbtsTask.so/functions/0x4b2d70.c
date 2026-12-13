@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、rdpdu_struct 的调用。
 // rea decompile_all
 // name: hcievt_array_deserialise_got_count
 // address: 0x4b2d70

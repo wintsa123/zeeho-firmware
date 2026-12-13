@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 Error。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>>::setError
 // address: 0x180c50

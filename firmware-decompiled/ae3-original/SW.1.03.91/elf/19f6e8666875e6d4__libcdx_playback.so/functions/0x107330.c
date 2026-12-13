@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompCreate 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompCreate
 // address: 0x107330

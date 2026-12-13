@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgLpTimeoutHandler 的调用。
 // rea decompile_all
 // name: CsrBtHfgLpTimeout
 // address: 0x3bf8d0

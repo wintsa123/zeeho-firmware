@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIconLoaderEngine::entryForSize、QPixmap::QPixmap 的调用。
 // rea decompile_all
 // name: FUN_0025ea4c
 // address: 0x25ea4c

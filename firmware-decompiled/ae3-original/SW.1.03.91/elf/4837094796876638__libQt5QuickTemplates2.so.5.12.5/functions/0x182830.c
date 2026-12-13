@@ -1,3 +1,4 @@
+// 功能：将调用转交给 availableHeight。
 // rea decompile_all
 // name: QQuickControl::availableHeight
 // address: 0x182830

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 Setting 日志“Getting BMS and VCU MCU version info”。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::getBmsAndVCUMCUVersion
 // address: 0x1c7a84

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::reactive_socket_service<asio::local::stream_protocol>>>::_S_destroy<asio::execution_context::allocator<asio::detail::reactive_socket_service<asio::local::stream_protocol>>,asio::detail::reactive_socket_service<asio::local::stream_protocol>>
 // address: 0x229a10

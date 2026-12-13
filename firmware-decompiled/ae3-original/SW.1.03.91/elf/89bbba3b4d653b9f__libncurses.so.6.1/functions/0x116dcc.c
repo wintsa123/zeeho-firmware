@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wclrtoeol。
 // rea decompile_all
 // name: clrtoeol
 // address: 0x116dcc

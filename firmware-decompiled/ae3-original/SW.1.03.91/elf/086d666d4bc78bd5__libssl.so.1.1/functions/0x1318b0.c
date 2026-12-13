@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012234c、FUN_0012233c。
 // rea decompile_all
 // name: SSL_has_pending
 // address: 0x1318b0

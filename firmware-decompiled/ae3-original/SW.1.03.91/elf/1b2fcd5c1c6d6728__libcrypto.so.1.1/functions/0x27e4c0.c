@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_d2i_fp 并返回其结果。
 // rea decompile_all
 // name: d2i_PKCS7_fp
 // address: 0x27e4c0

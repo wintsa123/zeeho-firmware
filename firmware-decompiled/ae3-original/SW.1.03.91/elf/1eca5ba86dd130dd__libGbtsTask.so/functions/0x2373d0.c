@@ -1,3 +1,4 @@
+// 功能：处理 GapSetSecurityModeCfm。
 // rea decompile_all
 // name: handleGapSetSecurityModeCfm
 // address: 0x2373d0

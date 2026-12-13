@@ -1,3 +1,4 @@
+// 功能：__sso_string：执行赋值操作。
 // rea decompile_all
 // name: std::__sso_string::operator=
 // address: 0x3e60e0

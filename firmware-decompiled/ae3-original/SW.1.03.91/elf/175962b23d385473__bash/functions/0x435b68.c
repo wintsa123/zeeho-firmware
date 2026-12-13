@@ -1,3 +1,4 @@
+// 功能：复制 word。
 // rea decompile_all
 // name: copy_word
 // address: 0x435b68

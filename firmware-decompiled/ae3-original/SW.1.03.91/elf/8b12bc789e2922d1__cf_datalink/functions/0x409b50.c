@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__cxx11::time_get::get。
 // rea decompile_all
 // name: <EXTERNAL>::std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get
 // address: 0x409b50

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImageData::checkForAlphaPixels。
 // rea decompile_all
 // name: <EXTERNAL>::QImageData::checkForAlphaPixels
 // address: 0x209eb0

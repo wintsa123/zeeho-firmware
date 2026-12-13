@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 QueryVRTips。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryVRTips
 // address: 0x135850

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_00734ff0 是否为空。
 // rea decompile_all
 // name: ap_get_boot_time_s
 // address: 0x266f58

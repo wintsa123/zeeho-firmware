@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tputs、_rl_move_vert 的调用。
 // rea decompile_all
 // name: rl_clear_visible_line
 // address: 0x12b840

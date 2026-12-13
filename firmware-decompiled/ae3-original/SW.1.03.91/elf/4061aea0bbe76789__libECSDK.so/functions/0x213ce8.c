@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CloseAppPage。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCloseAppPage
 // address: 0x213ce8

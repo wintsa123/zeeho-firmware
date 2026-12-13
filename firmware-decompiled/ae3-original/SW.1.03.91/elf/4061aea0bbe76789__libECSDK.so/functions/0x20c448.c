@@ -1,3 +1,4 @@
+// 功能：PXC：发送 InputText。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendInputText
 // address: 0x20c448

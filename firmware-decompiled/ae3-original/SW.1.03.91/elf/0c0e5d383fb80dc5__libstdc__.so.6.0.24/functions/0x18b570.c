@@ -1,3 +1,4 @@
+// 功能：将调用转交给 close。
 // rea decompile_all
 // name: std::__basic_file<char>::close
 // address: 0x18b570

@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0035c2e0。
 // rea decompile_all
 // name: ASN1_STRING_get_default_mask
 // address: 0x2c6350

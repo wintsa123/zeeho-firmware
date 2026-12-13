@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerService 日志“btManagerService::removePairedDevice”。
 // rea decompile_all
 // name: FUN_0042ff74
 // address: 0x42ff74

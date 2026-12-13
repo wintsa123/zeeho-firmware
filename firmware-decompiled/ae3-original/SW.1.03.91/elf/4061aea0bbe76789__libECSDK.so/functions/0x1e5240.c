@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_mutex_lock，用于获取互斥锁。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_mutex_lock
 // address: 0x1e5240

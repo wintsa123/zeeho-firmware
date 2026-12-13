@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_is_init_finished、ERR_put_error 的调用。
 // rea decompile_all
 // name: SSL_key_update
 // address: 0x131f84

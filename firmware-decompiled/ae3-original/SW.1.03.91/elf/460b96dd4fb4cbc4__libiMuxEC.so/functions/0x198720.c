@@ -1,3 +1,4 @@
+// 功能：调用 sk_is_sorted 并返回其结果。
 // rea decompile_all
 // name: sk_is_sorted
 // address: 0x198720

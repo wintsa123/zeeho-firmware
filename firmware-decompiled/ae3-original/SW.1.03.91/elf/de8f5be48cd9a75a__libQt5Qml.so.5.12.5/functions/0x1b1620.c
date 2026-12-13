@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sync。
 // rea decompile_all
 // name: QQmlListModel::sync
 // address: 0x1b1620

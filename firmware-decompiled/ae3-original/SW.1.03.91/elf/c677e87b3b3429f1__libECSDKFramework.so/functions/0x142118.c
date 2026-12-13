@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECQuerySmallScreenWindowInfo 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECQuerySmallScreenWindowInfo
 // address: 0x142118

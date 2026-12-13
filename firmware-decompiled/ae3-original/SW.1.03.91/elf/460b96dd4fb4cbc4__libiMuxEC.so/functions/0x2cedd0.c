@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_add_lock、EVP_PKEY_free 的调用。
 // rea decompile_all
 // name: CMS_SignerInfo_set1_signer_cert
 // address: 0x2cedd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getsockopt 的调用。
 // rea decompile_all
 // name: asio::detail::socket_ops::call_getsockopt<unsigned_int>
 // address: 0x20f52c

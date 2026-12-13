@@ -1,3 +1,4 @@
+// 功能：将调用转交给 passwordMaskDelay，不传入参数。
 // rea decompile_all
 // name: QStyleHints::passwordMaskDelay
 // address: 0x1ebe60

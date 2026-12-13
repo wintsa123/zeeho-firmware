@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_eq、_M_extract 的调用。
 // rea decompile_all
 // name: std::__detail::_Hashtable_base<unsigned_int,std::pair<unsigned_int_const,std::pair<cfcp_adv_channel_t,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>>>,std::__detail::_Select1st,std::equal_to<unsigned_int>,std::hash<unsigned_int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<false,false,true>>::_M_equals
 // address: 0x20d184

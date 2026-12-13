@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：判断是否为 Error。
 // rea decompile_all
 // name: QQmlDataBlob::isError
 // address: 0x2e575c

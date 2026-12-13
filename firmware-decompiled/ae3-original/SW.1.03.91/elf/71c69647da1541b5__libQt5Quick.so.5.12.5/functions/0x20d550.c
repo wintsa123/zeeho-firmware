@@ -1,3 +1,4 @@
+// 功能：QQuickImageProviderOptions：设置 PreserveAspectRatioFit。
 // rea decompile_all
 // name: QQuickImageProviderOptions::setPreserveAspectRatioFit
 // address: 0x20d550

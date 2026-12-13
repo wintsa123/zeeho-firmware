@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::epoll_reactor>>::deallocate
 // address: 0x1e90c0

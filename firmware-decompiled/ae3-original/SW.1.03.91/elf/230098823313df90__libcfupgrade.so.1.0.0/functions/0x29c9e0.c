@@ -1,3 +1,4 @@
+// 功能：IUpgradeComponent：通知 Progress。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeComponent::notifyProgress
 // address: 0x29c9e0

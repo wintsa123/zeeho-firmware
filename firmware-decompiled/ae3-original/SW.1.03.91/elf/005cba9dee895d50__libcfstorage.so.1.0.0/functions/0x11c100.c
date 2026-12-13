@@ -1,3 +1,4 @@
+// 功能：MmiStorageImpl：检查 Initialized。
 // rea decompile_all
 // name: mmi::utils::MmiStorageImpl::checkInitialized
 // address: 0x11c100

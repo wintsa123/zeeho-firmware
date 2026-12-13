@@ -1,3 +1,4 @@
+// 功能：写入 to_file。
 // rea decompile_all
 // name: write_to_file
 // address: 0x53010c

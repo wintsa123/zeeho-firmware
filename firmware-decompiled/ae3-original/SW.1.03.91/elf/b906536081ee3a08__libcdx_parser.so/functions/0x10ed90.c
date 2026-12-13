@@ -1,3 +1,4 @@
+// 功能：调用 MinorVideoInProgram 并返回其结果。
 // rea decompile_all
 // name: MinorVideoInProgram
 // address: 0x10ed90

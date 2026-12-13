@@ -1,3 +1,4 @@
+// 功能：调用 CMS_set_detached 并返回其结果。
 // rea decompile_all
 // name: CMS_set_detached
 // address: 0x191560

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_NAME_entry_count、X509_NAME_get_entry 的调用。
 // rea decompile_all
 // name: FUN_0017ee44
 // address: 0x17ee44

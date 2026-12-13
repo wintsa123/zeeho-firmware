@@ -1,3 +1,4 @@
+// 功能：QQmlAnimationTimer：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlAnimationTimer::metaObject
 // address: 0x32edb8

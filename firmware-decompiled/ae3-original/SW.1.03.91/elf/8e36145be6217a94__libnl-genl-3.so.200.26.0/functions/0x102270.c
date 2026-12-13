@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genl_family_add_op，不传入参数。
 // rea decompile_all
 // name: genl_family_add_op
 // address: 0x102270

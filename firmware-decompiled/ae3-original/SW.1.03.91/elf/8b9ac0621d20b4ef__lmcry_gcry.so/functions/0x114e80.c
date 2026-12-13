@@ -1,3 +1,4 @@
+// 功能：将调用转交给 srUtilStrDup，不传入参数。
 // rea decompile_all
 // name: srUtilStrDup
 // address: 0x114e80

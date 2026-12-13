@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickIcon::~QQuickIcon。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickIcon::~QQuickIcon
 // address: 0x133100

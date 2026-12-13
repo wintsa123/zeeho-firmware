@@ -1,3 +1,4 @@
+// 功能：析构 certificate_credentials 对象。
 // rea decompile_all
 // name: gnutls::certificate_credentials::~certificate_credentials
 // address: 0x10930c

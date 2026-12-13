@@ -1,3 +1,4 @@
+// 功能：将调用转交给 atEnd。
 // rea decompile_all
 // name: QTextStream::atEnd
 // address: 0x18b790

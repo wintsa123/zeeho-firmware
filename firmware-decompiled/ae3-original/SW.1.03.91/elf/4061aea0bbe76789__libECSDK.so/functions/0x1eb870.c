@@ -1,3 +1,4 @@
+// 功能：构造 iter_impl 对象。
 // rea decompile_all
 // name: nlohmann::detail::iter_impl<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::iter_impl
 // address: 0x1eb870

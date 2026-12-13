@@ -1,3 +1,4 @@
+// 功能：设置 form_fields。
 // rea decompile_all
 // name: set_form_fields
 // address: 0x10505c

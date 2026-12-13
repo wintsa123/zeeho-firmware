@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::previousNode 的调用。
 // rea decompile_all
 // name: QSGDefaultDistanceFieldGlyphCache::referenceGlyphs
 // address: 0x285004

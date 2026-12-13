@@ -1,3 +1,4 @@
+// 功能：调用 FbmReturnPicture 并返回其结果。
 // rea decompile_all
 // name: FbmReturnPicture
 // address: 0x103660

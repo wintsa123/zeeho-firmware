@@ -1,3 +1,4 @@
+// 功能：析构 random_device 对象。
 // rea decompile_all
 // name: std::random_device::~random_device
 // address: 0x18d8c0

@@ -1,3 +1,4 @@
+// 功能：new_allocator：释放已分配的存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::function<void(mmi::settings::InstrumentUnitSetting_const&)>>::deallocate
 // address: 0x18fc20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_free_undo_list、current_history 的调用。
 // rea decompile_all
 // name: rl_free_line_state
 // address: 0x12c198

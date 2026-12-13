@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0037eeec。
 // rea decompile_all
 // name: qNormalizeRadii
 // address: 0x37de70

@@ -1,3 +1,4 @@
+// 功能：QFontEngine：移除 GlyphFromCache。
 // rea decompile_all
 // name: QFontEngine::removeGlyphFromCache
 // address: 0x2708e4

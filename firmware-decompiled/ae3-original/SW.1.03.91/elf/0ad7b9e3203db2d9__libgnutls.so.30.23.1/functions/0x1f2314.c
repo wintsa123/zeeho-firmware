@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_ecc_point_init、nettle_ecc_point_set 的调用。
 // rea decompile_all
 // name: FUN_001f2314
 // address: 0x1f2314

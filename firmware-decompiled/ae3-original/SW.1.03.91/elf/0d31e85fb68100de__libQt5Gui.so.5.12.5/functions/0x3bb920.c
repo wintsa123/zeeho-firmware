@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 MagnificationFilter。
 // rea decompile_all
 // name: QOpenGLTexture::setMagnificationFilter
 // address: 0x3bb920

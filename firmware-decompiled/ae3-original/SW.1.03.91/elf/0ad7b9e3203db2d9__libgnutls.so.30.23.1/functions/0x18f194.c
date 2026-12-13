@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_buffer_init、asn1_number_of_elements 的调用。
 // rea decompile_all
 // name: FUN_0018f194
 // address: 0x18f194

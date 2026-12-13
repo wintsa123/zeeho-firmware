@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls13_psk_ext_iter_next_identity，不传入参数。
 // rea decompile_all
 // name: _gnutls13_psk_ext_iter_next_identity
 // address: 0x1306b0

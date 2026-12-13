@@ -1,3 +1,4 @@
+// 功能：将调用转交给 window。
 // rea decompile_all
 // name: QQuickWindowAttached::window
 // address: 0x20a080

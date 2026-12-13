@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickScrollBar::mousePressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickScrollBar::mousePressEvent
 // address: 0x1321b0

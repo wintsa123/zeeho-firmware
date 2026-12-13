@@ -1,3 +1,4 @@
+// 功能：调用 ReadStss 并返回其结果。
 // rea decompile_all
 // name: ReadStss
 // address: 0x10d8f0

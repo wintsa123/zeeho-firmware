@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&PTR_s_need_dictionary_004f30f8)[2 - param_1] 的值。
 // rea decompile_all
 // name: z_zError
 // address: 0x21794c

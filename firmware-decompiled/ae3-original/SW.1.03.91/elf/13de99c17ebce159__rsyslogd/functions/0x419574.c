@@ -1,3 +1,4 @@
+// 功能：读取 MSGLen。
 // rea decompile_all
 // name: getMSGLen
 // address: 0x419574

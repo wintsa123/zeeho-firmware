@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_sha1、X509_digest 的调用。
 // rea decompile_all
 // name: FUN_0026e25c
 // address: 0x26e25c

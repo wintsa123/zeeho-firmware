@@ -1,3 +1,4 @@
+// 功能：QOpenGLWindow：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QOpenGLWindow::metaObject
 // address: 0x3d8694

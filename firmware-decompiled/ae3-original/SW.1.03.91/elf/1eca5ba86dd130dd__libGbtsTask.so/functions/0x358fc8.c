@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 access、get_file_handle 的调用。
 // rea decompile_all
 // name: printf_file
 // address: 0x358fc8

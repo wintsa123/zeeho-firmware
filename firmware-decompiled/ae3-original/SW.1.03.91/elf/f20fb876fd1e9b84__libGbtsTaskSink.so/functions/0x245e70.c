@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilSetConnectionParam，不传入参数。
 // rea decompile_all
 // name: ObexUtilSetConnectionParam
 // address: 0x245e70

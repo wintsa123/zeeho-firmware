@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindowPrivate::renderSceneGraph 的调用。
 // rea decompile_all
 // name: QQuickRenderControl::render
 // address: 0x345ca4

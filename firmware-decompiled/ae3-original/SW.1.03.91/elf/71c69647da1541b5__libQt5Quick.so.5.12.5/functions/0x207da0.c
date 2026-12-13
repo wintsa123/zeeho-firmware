@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gradientStops，不传入参数。
 // rea decompile_all
 // name: QQuickGradient::gradientStops
 // address: 0x207da0

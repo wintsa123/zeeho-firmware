@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: CT_POLICY_EVAL_CTX_get0_cert
 // address: 0x1bde1c

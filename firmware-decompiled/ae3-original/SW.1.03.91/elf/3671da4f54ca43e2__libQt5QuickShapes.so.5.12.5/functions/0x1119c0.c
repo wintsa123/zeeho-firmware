@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathArc::useLargeArc。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathArc::useLargeArc
 // address: 0x1119c0

@@ -1,3 +1,4 @@
+// 功能：检查 identifier。
 // rea decompile_all
 // name: check_identifier
 // address: 0x426d70

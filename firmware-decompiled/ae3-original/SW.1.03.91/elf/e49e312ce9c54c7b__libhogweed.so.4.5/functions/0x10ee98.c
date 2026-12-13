@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_buffer_write。
 // rea decompile_all
 // name: nettle_pgp_put_string
 // address: 0x10ee98

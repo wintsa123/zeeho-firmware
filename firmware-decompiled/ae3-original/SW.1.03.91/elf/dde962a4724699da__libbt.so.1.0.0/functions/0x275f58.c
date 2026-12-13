@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：注册 BtStateObserver。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::registerBtStateObserver
 // address: 0x275f58

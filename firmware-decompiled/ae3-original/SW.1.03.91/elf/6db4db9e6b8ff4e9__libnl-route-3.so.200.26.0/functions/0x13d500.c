@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x38 处的字段。
 // rea decompile_all
 // name: rtnl_route_nh_get_via
 // address: 0x13d500

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x50 处的字段。
 // rea decompile_all
 // name: CMS_SignerInfo_get0_pkey_ctx
 // address: 0x1b61a4

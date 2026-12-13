@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::QMutex 的调用。
 // rea decompile_all
 // name: QQmlMetaType::typeRegistrationLock
 // address: 0x2d7af8

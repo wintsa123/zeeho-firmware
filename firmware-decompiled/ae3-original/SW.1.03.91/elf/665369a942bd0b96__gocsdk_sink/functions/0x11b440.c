@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_get_media_player_list_offset_via_callback。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_get_media_player_list_offset_via_callback
 // address: 0x11b440

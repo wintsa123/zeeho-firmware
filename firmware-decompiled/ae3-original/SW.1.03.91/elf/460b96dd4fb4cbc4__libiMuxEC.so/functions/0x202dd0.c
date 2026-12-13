@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、ssl3_send_alert 的调用。
 // rea decompile_all
 // name: ssl3_get_client_hello
 // address: 0x202dd0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexOfProperty。
 // rea decompile_all
 // name: QMetaObject::indexOfProperty
 // address: 0x18b8d0

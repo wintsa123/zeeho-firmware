@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickApplicationWindow::header 的调用。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::header
 // address: 0x192704

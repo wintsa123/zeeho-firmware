@@ -1,3 +1,4 @@
+// 功能：string：访问末尾元素。
 // rea decompile_all
 // name: std::string::back
 // address: 0x1ef5c4

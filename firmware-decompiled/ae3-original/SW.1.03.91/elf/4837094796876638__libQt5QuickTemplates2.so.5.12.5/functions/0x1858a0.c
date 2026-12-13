@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDefaultClipNode::QQuickDefaultClipNode。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDefaultClipNode::QQuickDefaultClipNode
 // address: 0x1858a0

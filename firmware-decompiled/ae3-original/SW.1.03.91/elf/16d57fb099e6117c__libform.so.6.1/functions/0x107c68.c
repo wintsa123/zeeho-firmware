@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00105ef4、FUN_001055e8。
 // rea decompile_all
 // name: _nc_Internal_Validation
 // address: 0x107c68

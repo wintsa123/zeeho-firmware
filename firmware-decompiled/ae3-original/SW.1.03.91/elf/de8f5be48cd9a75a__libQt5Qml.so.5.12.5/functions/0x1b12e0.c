@@ -1,3 +1,4 @@
+// 功能：将调用转交给 evaluateEnum。
 // rea decompile_all
 // name: QQmlCustomParser::evaluateEnum
 // address: 0x1b12e0

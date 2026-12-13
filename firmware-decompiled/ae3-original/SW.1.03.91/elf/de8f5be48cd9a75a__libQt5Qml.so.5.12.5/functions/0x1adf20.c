@@ -1,3 +1,4 @@
+// 功能：将调用转交给 call。
 // rea decompile_all
 // name: QV4::Function::call
 // address: 0x1adf20

@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：加载 Thread。
 // rea decompile_all
 // name: QQmlTypeLoader::loadThread
 // address: 0x1b24f0

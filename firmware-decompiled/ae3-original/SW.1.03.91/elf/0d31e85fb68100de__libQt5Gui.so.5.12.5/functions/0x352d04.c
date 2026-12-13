@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::replace、addXrefEntry 的调用。
 // rea decompile_all
 // name: QPdfEnginePrivate::embedFont
 // address: 0x352d04

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickText::itemChange、paletteChanged 的调用。
 // rea decompile_all
 // name: QQuickLabel::itemChange
 // address: 0x1ab734

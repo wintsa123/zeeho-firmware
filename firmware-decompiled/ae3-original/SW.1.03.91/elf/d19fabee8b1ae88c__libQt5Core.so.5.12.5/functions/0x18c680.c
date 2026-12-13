@@ -1,3 +1,4 @@
+// 功能：析构 QMutexPool 对象。
 // rea decompile_all
 // name: QMutexPool::~QMutexPool
 // address: 0x18c680

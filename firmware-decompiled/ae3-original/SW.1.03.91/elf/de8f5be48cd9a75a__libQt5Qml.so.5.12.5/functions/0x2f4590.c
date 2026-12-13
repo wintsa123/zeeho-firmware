@@ -1,3 +1,4 @@
+// 功能：析构 QQmlInfo 对象。
 // rea decompile_all
 // name: QQmlInfo::~QQmlInfo
 // address: 0x2f4590

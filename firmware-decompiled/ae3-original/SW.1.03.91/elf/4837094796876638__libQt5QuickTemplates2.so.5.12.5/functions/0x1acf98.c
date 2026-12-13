@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickMenuPrivate::insertItem、QQuickMenuPrivate::moveItem 的调用。
 // rea decompile_all
 // name: QQuickMenu::insertItem
 // address: 0x1acf98

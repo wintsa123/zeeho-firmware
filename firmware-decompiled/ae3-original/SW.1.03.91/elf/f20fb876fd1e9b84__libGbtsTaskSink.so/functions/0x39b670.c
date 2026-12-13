@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpUtilGetConnFromL2caCid、CsrSchedTimerCancel 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCmL2caDisconnectIndHandler
 // address: 0x39b670

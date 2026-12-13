@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sh_getopt_restore_state
 // address: 0x473a88

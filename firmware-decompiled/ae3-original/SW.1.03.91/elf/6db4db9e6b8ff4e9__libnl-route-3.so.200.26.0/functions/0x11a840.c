@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_data_clone。
 // rea decompile_all
 // name: <EXTERNAL>::nl_data_clone
 // address: 0x11a840

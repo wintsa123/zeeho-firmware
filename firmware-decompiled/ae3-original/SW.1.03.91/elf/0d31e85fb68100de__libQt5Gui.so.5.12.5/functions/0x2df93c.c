@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::toList、QVariant::type 的调用。
 // rea decompile_all
 // name: QCss::Declaration::brushValues
 // address: 0x2df93c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_tc_data_check。
 // rea decompile_all
 // name: FUN_0013ff0c
 // address: 0x13ff0c

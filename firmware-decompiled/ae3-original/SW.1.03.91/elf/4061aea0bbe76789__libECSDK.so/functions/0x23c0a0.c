@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 AppSupportFunction。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getAppSupportFunction
 // address: 0x23c0a0

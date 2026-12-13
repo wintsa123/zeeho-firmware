@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIcon::isNull。
 // rea decompile_all
 // name: <EXTERNAL>::QIcon::isNull
 // address: 0x114540

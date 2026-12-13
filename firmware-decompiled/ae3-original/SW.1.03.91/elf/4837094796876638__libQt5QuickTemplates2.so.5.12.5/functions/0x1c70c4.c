@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::focusInEvent、QQuickItem::hasActiveFocus 的调用。
 // rea decompile_all
 // name: QQuickSpinBox::focusInEvent
 // address: 0x1c70c4

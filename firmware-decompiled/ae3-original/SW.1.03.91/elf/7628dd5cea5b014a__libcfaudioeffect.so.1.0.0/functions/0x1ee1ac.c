@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vector、encodeSample 的调用。
 // rea decompile_all
 // name: ImaAdpcmEncoder::encode
 // address: 0x1ee1ac

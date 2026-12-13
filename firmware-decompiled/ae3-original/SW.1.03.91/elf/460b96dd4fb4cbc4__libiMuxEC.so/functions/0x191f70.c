@@ -1,3 +1,4 @@
+// 功能：构造 StreamWriterBuilder 对象。
 // rea decompile_all
 // name: Json::StreamWriterBuilder::StreamWriterBuilder
 // address: 0x191f70

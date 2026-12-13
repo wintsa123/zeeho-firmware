@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 MinimumPixelSize。
 // rea decompile_all
 // name: QQuickText::setMinimumPixelSize
 // address: 0x2f6de8

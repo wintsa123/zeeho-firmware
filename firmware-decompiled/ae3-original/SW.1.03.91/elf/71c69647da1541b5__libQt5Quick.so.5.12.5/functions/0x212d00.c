@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：设置 LeftPadding。
 // rea decompile_all
 // name: QQuickBasePositioner::setLeftPadding
 // address: 0x212d00

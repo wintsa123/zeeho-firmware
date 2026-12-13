@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x10 处的字段。
 // rea decompile_all
 // name: X509_STORE_CTX_set0_untrusted
 // address: 0x27c5fc

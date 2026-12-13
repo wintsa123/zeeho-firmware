@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inet_ntop、strnlen 的调用。
 // rea decompile_all
 // name: getnameinfo
 // address: 0x1e2160

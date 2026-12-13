@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_insertion_sort_increasing_all_values_int16，不传入参数。
 // rea decompile_all
 // name: silk_insertion_sort_increasing_all_values_int16
 // address: 0x105e50

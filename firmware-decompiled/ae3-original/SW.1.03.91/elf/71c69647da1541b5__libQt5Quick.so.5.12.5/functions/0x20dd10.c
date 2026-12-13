@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceDestroyed。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::sourceDestroyed
 // address: 0x20dd10

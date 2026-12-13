@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 selectionStartChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::selectionStartChanged
 // address: 0x311b88

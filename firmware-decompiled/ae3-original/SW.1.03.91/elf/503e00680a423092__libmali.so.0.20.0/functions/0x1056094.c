@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fseeko64、ftello64 的调用。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<wchar_t,std::char_traits<wchar_t>>::seekoff
 // address: 0x1056094

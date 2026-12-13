@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 Link_reset。
 // rea decompile_all
 // name: FUN_004436dc
 // address: 0x4436dc

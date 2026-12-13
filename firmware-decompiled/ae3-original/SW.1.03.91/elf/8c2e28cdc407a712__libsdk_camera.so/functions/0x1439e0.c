@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android::Mutex::Autolock::Autolock、config_get_normalpicidx 的调用。
 // rea decompile_all
 // name: RecordCamera::generatepicFile
 // address: 0x1439e0

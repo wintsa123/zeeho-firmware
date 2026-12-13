@@ -1,3 +1,4 @@
+// 功能：处理 delay_start_ring_audio。
 // rea decompile_all
 // name: handle_delay_start_ring_audio
 // address: 0x31caf4

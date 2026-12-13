@@ -1,3 +1,4 @@
+// 功能：android：读取 LogSize。
 // rea decompile_all
 // name: android::getLogSize
 // address: 0x402920

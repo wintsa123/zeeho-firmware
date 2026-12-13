@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcre_compile2，不传入参数。
 // rea decompile_all
 // name: pcre_compile2
 // address: 0x101450

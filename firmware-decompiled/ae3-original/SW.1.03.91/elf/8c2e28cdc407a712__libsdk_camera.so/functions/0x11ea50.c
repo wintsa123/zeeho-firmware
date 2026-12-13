@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 list_init。
 // rea decompile_all
 // name: <EXTERNAL>::list_init
 // address: 0x11ea50

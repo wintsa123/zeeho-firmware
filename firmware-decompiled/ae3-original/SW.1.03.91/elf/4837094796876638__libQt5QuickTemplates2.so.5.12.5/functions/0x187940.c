@@ -1,3 +1,4 @@
+// 功能：将调用转交给 determineViewType。
 // rea decompile_all
 // name: QQuickTumblerPrivate::determineViewType
 // address: 0x187940

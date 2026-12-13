@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_0071f908 是否为空。
 // rea decompile_all
 // name: ap_get_bt_conf_path
 // address: 0x26c520

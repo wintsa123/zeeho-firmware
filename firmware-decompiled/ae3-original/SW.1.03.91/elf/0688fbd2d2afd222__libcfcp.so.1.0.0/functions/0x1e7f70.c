@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::cp::CpManager>::_M_weak_assign<mmi::cp::CpManager>
 // address: 0x1e7f70

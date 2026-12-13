@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rc_init_frame，不传入参数。
 // rea decompile_all
 // name: rc_init_frame
 // address: 0x105cd0

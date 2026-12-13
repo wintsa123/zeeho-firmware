@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTextEdit::markDirtyNodesForRange。
 // rea decompile_all
 // name: FUN_00312230
 // address: 0x312230

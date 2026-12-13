@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScoSeekToNextScoOnlyNegotiateParms，不传入参数。
 // rea decompile_all
 // name: CsrBtCmScoSeekToNextScoOnlyNegotiateParms
 // address: 0x23e970

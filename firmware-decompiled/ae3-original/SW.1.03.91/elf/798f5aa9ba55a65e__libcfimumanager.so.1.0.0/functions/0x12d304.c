@@ -1,3 +1,4 @@
+// 功能：IMUManagerService：初始化 CsvFile。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::initCsvFile
 // address: 0x12d304

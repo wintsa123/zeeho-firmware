@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_get_ECDSA 并返回其结果。
 // rea decompile_all
 // name: ENGINE_get_ECDSA
 // address: 0x18f370

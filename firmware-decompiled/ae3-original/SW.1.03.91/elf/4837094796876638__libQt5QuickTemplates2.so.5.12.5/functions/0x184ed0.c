@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toolTip。
 // rea decompile_all
 // name: QQuickToolTipAttached::toolTip
 // address: 0x184ed0

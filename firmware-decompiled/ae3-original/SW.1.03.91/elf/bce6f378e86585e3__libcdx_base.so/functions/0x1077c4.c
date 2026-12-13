@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __CdxBufferDecRef 的调用。
 // rea decompile_all
 // name: CdxBufferDestroy
 // address: 0x1077c4

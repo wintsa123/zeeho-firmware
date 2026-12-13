@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStateGroup 的 stateChanged 信号。
 // rea decompile_all
 // name: QQuickStateGroup::stateChanged
 // address: 0x237b54

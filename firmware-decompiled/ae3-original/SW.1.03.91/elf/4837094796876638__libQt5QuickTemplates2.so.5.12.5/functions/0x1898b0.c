@@ -1,3 +1,4 @@
+// 功能：将调用转交给 font。
 // rea decompile_all
 // name: QQuickTextArea::font
 // address: 0x1898b0

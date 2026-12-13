@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: get_rate_start_11ax
 // address: 0x142e48

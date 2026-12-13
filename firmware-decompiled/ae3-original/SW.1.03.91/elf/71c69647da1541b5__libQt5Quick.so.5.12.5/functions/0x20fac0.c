@@ -1,3 +1,4 @@
+// 功能：将调用转交给 editingFinished。
 // rea decompile_all
 // name: QQuickTextInput::editingFinished
 // address: 0x20fac0

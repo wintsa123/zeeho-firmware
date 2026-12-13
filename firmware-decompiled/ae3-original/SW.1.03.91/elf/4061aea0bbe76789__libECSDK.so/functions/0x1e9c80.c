@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_StrNCmp。
 // rea decompile_all
 // name: ECSDK_MARKUP::x_StrNCmp
 // address: 0x1e9c80

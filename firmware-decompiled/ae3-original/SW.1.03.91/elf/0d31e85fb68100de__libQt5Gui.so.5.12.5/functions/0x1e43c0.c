@@ -1,3 +1,4 @@
+// 功能：QPainterPathStroker：设置 JoinStyle。
 // rea decompile_all
 // name: QPainterPathStroker::setJoinStyle
 // address: 0x1e43c0

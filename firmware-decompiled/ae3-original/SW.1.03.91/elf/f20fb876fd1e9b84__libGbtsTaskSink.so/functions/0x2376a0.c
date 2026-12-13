@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 execlp。
 // rea decompile_all
 // name: <EXTERNAL>::execlp
 // address: 0x2376a0

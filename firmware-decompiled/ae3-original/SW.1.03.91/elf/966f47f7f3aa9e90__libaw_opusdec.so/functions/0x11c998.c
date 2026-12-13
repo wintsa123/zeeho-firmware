@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_lin2log 的调用。
 // rea decompile_all
 // name: silk_HP_variable_cutoff
 // address: 0x11c998

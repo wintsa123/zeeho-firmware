@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlEngine::metaObject
 // address: 0x2bee98

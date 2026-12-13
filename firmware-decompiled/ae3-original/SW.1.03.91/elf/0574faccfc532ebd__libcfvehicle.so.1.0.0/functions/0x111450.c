@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::power::defaultPowerManager。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::power::defaultPowerManager
 // address: 0x111450

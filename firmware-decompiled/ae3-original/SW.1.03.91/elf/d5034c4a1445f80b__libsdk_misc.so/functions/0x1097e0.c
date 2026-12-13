@@ -1,3 +1,4 @@
+// 功能：调用 attemptIncStrong 并返回其结果。
 // rea decompile_all
 // name: android::RefBase::weakref_type::attemptIncStrong
 // address: 0x1097e0

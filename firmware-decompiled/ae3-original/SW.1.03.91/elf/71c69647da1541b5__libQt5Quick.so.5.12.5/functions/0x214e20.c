@@ -1,3 +1,4 @@
+// 功能：QQuickTextPrivate：更新 Layout。
 // rea decompile_all
 // name: QQuickTextPrivate::updateLayout
 // address: 0x214e20

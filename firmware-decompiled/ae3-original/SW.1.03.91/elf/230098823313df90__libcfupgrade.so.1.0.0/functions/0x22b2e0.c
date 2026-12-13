@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__alloc_on_move<std::allocator<mmi::upgrade::PackageBucketFileInfo>>
 // address: 0x22b2e0

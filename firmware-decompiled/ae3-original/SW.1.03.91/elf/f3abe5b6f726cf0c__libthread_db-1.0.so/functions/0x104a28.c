@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 td_thr_tlsbase 的调用。
 // rea decompile_all
 // name: td_thr_tls_get_addr
 // address: 0x104a28

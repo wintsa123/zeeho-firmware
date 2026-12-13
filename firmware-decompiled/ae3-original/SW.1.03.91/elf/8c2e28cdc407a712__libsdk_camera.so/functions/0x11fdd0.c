@@ -1,3 +1,4 @@
+// 功能：调用 lock 并返回其结果。
 // rea decompile_all
 // name: android::Mutex::lock
 // address: 0x11fdd0

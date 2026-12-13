@@ -1,3 +1,4 @@
+// 功能：将调用转交给 add，不传入参数。
 // rea decompile_all
 // name: add
 // address: 0x103ef0

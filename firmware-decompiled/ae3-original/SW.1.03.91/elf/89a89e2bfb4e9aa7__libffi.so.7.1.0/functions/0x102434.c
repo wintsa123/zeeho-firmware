@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_init、sysconf 的调用。
 // rea decompile_all
 // name: FUN_00102434
 // address: 0x102434

@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：更新 SystemStatus。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::updateSystemStatus
 // address: 0x1b6350

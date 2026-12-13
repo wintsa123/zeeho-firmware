@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_read_shmem 的调用。
 // rea decompile_all
 // name: atbm_internal_get_start_rx_results
 // address: 0x16d8a0

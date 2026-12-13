@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmLeWhitelistSetReq 消息。
 // rea decompile_all
 // name: CsrBtCmLeWhitelistSetReqDes
 // address: 0x4362c8

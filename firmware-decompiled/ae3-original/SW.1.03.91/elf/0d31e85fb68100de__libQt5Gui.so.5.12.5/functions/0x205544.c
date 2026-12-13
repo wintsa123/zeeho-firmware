@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 focusObjectChanged 信号。
 // rea decompile_all
 // name: QGuiApplication::focusObjectChanged
 // address: 0x205544

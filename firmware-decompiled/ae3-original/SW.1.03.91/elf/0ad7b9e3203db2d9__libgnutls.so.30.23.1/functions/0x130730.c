@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _nettle_gmp_free_limbs。
 // rea decompile_all
 // name: <EXTERNAL>::_nettle_gmp_free_limbs
 // address: 0x130730

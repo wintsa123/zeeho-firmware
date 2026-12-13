@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QAccessible::queryAccessibleInterface。
 // rea decompile_all
 // name: QQuickWindow::accessibleRoot
 // address: 0x2c37cc

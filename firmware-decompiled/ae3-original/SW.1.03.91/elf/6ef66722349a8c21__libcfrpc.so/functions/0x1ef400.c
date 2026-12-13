@@ -1,3 +1,4 @@
+// 功能：AsioRpcServer：处理 NewConnection。
 // rea decompile_all
 // name: mmi::utils::AsioRpcServer::handleNewConnection
 // address: 0x1ef400

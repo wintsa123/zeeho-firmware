@@ -1,3 +1,4 @@
+// 功能：将调用转交给 poptBitsDel，不传入参数。
 // rea decompile_all
 // name: poptBitsDel
 // address: 0x101ff0

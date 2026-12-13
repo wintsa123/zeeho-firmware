@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mousePressAndHoldIntervalChanged。
 // rea decompile_all
 // name: QStyleHints::mousePressAndHoldIntervalChanged
 // address: 0x1e99c0

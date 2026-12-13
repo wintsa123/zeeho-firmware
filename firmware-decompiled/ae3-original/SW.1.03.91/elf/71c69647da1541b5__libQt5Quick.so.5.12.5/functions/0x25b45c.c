@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 createPath、createShapePath 的调用。
 // rea decompile_all
 // name: QQuickPath::processPath
 // address: 0x25b45c

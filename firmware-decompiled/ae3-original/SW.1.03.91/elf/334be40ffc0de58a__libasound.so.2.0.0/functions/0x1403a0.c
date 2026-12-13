@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_search、snd_config_evaluate 的调用。
 // rea decompile_all
 // name: snd_func_refer
 // address: 0x1403a0

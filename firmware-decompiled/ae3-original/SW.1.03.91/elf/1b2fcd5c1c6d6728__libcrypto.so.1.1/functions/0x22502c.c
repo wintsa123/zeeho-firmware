@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_assign、DSA_up_ref 的调用。
 // rea decompile_all
 // name: EVP_PKEY_set1_DSA
 // address: 0x22502c

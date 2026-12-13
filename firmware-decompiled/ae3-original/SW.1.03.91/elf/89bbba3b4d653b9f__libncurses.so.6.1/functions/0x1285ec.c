@@ -1,3 +1,4 @@
+// 功能：调用 strcmp 比较两个字符串。
 // rea decompile_all
 // name: _nc_unicode_locale
 // address: 0x1285ec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releasePayload。
 // rea decompile_all
 // name: Json::Value::releasePayload
 // address: 0x137d10

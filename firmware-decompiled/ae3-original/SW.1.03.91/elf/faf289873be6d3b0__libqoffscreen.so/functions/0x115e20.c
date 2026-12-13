@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::setWindowModified。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::setWindowModified
 // address: 0x115e20

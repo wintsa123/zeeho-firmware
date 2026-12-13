@@ -1,3 +1,4 @@
+// 功能：upgrade：读取 Basic。
 // rea decompile_all
 // name: mmi::upgrade::readBasic<unsigned_int>
 // address: 0x2b4f4c

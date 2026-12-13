@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 ColorSpace。
 // rea decompile_all
 // name: QSurfaceFormat::setColorSpace
 // address: 0x204e84

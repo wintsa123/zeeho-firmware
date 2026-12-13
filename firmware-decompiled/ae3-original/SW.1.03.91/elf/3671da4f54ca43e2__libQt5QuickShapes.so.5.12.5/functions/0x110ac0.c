@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asynchronous。
 // rea decompile_all
 // name: QQuickShape::asynchronous
 // address: 0x110ac0

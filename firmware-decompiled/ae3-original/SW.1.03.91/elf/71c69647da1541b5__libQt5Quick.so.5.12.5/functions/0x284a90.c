@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00285dc4。
 // rea decompile_all
 // name: QSGDefaultDistanceFieldGlyphCache::releaseGlyphs
 // address: 0x284a90

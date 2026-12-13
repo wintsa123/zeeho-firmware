@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECAudioDataArray::clear、ECAudioDelay::waitDelayTime 的调用。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::release
 // address: 0x13bdf0

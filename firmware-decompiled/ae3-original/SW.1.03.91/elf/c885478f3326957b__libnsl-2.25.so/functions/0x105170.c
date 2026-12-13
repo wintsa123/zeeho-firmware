@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 yp_get_default_domain、yp_bind 的调用。
 // rea decompile_all
 // name: __yp_check
 // address: 0x105170

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toHsl、lightness 的调用。
 // rea decompile_all
 // name: QColor::lightness
 // address: 0x2f536c

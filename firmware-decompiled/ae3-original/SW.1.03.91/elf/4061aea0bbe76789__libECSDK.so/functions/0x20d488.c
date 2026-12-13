@@ -1,3 +1,4 @@
+// 功能：C2PService：处理 CMD。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::handleCMD
 // address: 0x20d488

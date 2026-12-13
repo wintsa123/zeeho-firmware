@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAbstractItemModel::checkIndex。
 // rea decompile_all
 // name: FUN_0019f0d4
 // address: 0x19f0d4

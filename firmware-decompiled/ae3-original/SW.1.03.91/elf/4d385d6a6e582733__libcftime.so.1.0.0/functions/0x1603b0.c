@@ -1,3 +1,4 @@
+// 功能：TimeManagerService：设置 SystemTime。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::setSystemTime
 // address: 0x1603b0

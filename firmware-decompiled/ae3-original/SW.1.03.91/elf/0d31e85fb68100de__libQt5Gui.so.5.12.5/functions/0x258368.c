@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIconLoader::instance、QIconLoader::fallbackThemeName 的调用。
 // rea decompile_all
 // name: QIcon::fallbackThemeName
 // address: 0x258368

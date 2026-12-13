@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRasterPaintEngine::stroke 的调用。
 // rea decompile_all
 // name: QBlitterPaintEngine::stroke
 // address: 0x3286b0

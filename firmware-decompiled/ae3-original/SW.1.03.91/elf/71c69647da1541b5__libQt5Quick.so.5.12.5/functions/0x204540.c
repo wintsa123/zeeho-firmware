@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightRangeMode。
 // rea decompile_all
 // name: QQuickItemView::highlightRangeMode
 // address: 0x204540

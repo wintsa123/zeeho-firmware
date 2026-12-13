@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketTcpAbortReq 消息。
 // rea decompile_all
 // name: CsrIpSocketTcpAbortReqSer
 // address: 0x52949c

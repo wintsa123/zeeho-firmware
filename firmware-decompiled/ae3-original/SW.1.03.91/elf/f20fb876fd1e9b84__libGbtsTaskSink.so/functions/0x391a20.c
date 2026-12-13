@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getNumIncomingCon、getNumActivations 的调用。
 // rea decompile_all
 // name: CsrBtAvCmSdsRegisterCfmHandler
 // address: 0x391a20

@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 LineHeightMode。
 // rea decompile_all
 // name: QQuickText::setLineHeightMode
 // address: 0x2fa660

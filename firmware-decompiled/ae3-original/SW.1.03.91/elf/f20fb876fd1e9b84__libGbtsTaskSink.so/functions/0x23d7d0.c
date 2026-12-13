@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScCmAclDisconnectIndAnyS，不传入参数。
 // rea decompile_all
 // name: CsrBtScCmAclDisconnectIndAnyS
 // address: 0x23d7d0

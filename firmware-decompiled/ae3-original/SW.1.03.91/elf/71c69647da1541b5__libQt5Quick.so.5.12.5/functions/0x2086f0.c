@@ -1,3 +1,4 @@
+// 功能：将调用转交给 openglContextCreated。
 // rea decompile_all
 // name: QQuickWindow::openglContextCreated
 // address: 0x2086f0

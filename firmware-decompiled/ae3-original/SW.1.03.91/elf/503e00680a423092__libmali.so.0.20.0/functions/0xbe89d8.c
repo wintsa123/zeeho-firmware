@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_erase 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<long,long,std::_Identity<long>,std::less<long>,std::allocator<long>>::_M_erase
 // address: 0xbe89d8

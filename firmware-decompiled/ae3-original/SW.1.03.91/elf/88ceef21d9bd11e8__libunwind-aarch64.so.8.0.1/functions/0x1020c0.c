@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dl_iterate_phdr。
 // rea decompile_all
 // name: <EXTERNAL>::dl_iterate_phdr
 // address: 0x1020c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_normalize_category。
 // rea decompile_all
 // name: std::locale::_S_normalize_category
 // address: 0x199160

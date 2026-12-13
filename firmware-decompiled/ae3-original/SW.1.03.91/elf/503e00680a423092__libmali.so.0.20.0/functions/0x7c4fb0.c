@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 sVar5 分派处理分支。
 // rea decompile_all
 // name: FUN_007c4fb0
 // address: 0x7c4fb0

@@ -1,3 +1,4 @@
+// 功能：QEventDispatcherUNIX：注销 Timer。
 // rea decompile_all
 // name: QEventDispatcherUNIX::unregisterTimer
 // address: 0x2fc354

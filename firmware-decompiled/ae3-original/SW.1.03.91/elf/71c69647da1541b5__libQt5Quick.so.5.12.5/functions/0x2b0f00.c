@@ -1,3 +1,4 @@
+// 功能：QQuickItem：判断是否为 可见性。
 // rea decompile_all
 // name: QQuickItem::isVisible
 // address: 0x2b0f00

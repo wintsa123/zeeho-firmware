@@ -1,3 +1,4 @@
+// 功能：读取 Next32Bits。
 // rea decompile_all
 // name: getNext32Bits
 // address: 0x103680

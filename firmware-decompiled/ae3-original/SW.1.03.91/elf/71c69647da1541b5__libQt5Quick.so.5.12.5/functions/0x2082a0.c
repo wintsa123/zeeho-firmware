@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：移除 ItemChangeListener。
 // rea decompile_all
 // name: QQuickItemPrivate::removeItemChangeListener
 // address: 0x2082a0

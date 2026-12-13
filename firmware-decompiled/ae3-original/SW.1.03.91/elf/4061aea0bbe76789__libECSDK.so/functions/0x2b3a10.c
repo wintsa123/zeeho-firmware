@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、strchr 的调用。
 // rea decompile_all
 // name: qrcodegen_isAlphanumeric
 // address: 0x2b3a10

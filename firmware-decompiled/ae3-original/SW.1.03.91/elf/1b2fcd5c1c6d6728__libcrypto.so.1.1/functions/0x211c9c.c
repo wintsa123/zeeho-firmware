@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0030eed8。
 // rea decompile_all
 // name: ENGINE_get_table_flags
 // address: 0x211c9c

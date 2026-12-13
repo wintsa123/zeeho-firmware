@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_ematch_data、strncpy 的调用。
 // rea decompile_all
 // name: rtnl_ematch_text_set_algo
 // address: 0x122bb0

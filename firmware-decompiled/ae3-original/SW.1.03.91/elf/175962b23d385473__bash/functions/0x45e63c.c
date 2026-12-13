@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bind_var_to_int、stupidly_hack_special_variables 的调用。
 // rea decompile_all
 // name: FUN_0045e63c
 // address: 0x45e63c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciWriteLinkSuperVisionTimeoutCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciWriteLinkSuperVisionTimeoutCompleteHandler
 // address: 0x240520

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf 的调用。
 // rea decompile_all
 // name: FUN_00442f78
 // address: 0x442f78

@@ -1,3 +1,4 @@
+// 功能：vector：访问末尾元素。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::charge::IChargeObserver>,std::allocator<std::weak_ptr<mmi::charge::IChargeObserver>>>::back
 // address: 0x169120

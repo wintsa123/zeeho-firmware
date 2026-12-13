@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_get_first、ENGINE_register_ciphers 的调用。
 // rea decompile_all
 // name: ENGINE_register_all_ciphers
 // address: 0x2b53b0

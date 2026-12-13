@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：停止 UploadFile。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::stopUploadFile
 // address: 0x178698

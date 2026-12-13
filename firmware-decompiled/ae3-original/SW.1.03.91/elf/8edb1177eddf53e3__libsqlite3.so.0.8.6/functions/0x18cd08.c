@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_mprintf、sqlite3_table_column_metadata 的调用。
 // rea decompile_all
 // name: FUN_0018cd08
 // address: 0x18cd08

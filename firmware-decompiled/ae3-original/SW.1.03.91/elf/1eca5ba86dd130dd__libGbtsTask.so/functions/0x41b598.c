@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtNotiPlaybackPosInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtNotiPlaybackPosIndSer
 // address: 0x41b598

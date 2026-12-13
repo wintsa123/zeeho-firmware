@@ -1,3 +1,4 @@
+// 功能：QPalette：设置 ColorGroup。
 // rea decompile_all
 // name: QPalette::setColorGroup
 // address: 0x221ca8

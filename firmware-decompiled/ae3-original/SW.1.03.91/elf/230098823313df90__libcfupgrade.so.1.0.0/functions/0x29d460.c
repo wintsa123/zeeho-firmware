@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 base 的调用。
 // rea decompile_all
 // name: std::__niter_base<mmi::upgrade::SubFileInfo*,std::vector<mmi::upgrade::SubFileInfo,std::allocator<mmi::upgrade::SubFileInfo>>>
 // address: 0x29d460

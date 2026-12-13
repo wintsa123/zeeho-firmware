@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 8。
 // rea decompile_all
 // name: FUN_001fa150
 // address: 0x1fa150

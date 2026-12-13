@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RfcUnregisterReqSend，不传入参数。
 // rea decompile_all
 // name: RfcUnregisterReqSend
 // address: 0x237bc0

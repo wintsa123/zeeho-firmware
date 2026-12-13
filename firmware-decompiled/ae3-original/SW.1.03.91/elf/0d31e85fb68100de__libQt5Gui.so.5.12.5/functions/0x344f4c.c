@@ -1,3 +1,4 @@
+// 功能：QPainterPath：添加 Rect。
 // rea decompile_all
 // name: QPainterPath::addRect
 // address: 0x344f4c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 move、QTextCursorPrivate::adjustPosition 的调用。
 // rea decompile_all
 // name: QTextDocumentPrivate::remove
 // address: 0x2adbd8

@@ -1,3 +1,4 @@
+// 功能：sp：设置 pointer。
 // rea decompile_all
 // name: android::sp<android::Thread>::set_pointer
 // address: 0x1096f0

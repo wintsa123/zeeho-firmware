@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 0x911f。
 // rea decompile_all
 // name: thunk_FUN_0025c580
 // address: 0x25a800

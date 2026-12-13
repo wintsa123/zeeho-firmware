@@ -1,3 +1,4 @@
+// 功能：重置 Encoder。
 // rea decompile_all
 // name: resetEncoder
 // address: 0x103278

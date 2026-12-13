@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ASN1_BIT_STRING_get_bit
 // address: 0x17b62c

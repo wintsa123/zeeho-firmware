@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItemPrivate::state，不传入参数。
 // rea decompile_all
 // name: QQuickItem::state
 // address: 0x2b0a48

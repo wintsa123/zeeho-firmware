@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：设置 Spacing。
 // rea decompile_all
 // name: QQuickBasePositioner::setSpacing
 // address: 0x371678

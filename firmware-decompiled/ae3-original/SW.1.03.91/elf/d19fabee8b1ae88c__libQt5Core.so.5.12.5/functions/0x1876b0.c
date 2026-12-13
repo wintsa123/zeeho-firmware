@@ -1,3 +1,4 @@
+// 功能：析构 QRegularExpressionMatch 对象。
 // rea decompile_all
 // name: QRegularExpressionMatch::~QRegularExpressionMatch
 // address: 0x1876b0

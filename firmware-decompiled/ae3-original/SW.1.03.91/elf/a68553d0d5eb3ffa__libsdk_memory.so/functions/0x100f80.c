@@ -1,3 +1,4 @@
+// 功能：关闭 Ve。
 // rea decompile_all
 // name: closeVe
 // address: 0x100f80

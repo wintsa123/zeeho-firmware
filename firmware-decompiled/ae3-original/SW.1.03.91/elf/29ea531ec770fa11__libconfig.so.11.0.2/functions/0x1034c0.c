@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strvec_append，不传入参数。
 // rea decompile_all
 // name: strvec_append
 // address: 0x1034c0

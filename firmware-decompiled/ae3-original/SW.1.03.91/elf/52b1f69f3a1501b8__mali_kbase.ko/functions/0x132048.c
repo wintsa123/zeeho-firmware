@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、init_wait_entry 的调用。
 // rea decompile_all
 // name: kbase_jm_wait_for_zero_jobs
 // address: 0x132048

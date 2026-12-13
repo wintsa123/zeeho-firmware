@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 bottomPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::bottomPaddingChanged
 // address: 0x302964

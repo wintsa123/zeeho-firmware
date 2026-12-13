@@ -1,3 +1,4 @@
+// 功能：计算字符串长度（strlen）。
 // rea decompile_all
 // name: mDNSPlatformStrLen
 // address: 0x27df38

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_getIterator。
 // rea decompile_all
 // name: QV4::Runtime::method_getIterator
 // address: 0x1b3ac0

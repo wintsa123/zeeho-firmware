@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileSystemEntry::isRootPath 的调用。
 // rea decompile_all
 // name: FUN_002781c4
 // address: 0x2781c4

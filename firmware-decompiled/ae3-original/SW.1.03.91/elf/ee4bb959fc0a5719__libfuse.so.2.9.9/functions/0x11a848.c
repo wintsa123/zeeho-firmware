@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011a73c。
 // rea decompile_all
 // name: fuse_unmount
 // address: 0x11a848

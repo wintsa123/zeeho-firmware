@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 register_acl_state_callbackex。
 // rea decompile_all
 // name: <EXTERNAL>::register_acl_state_callbackex
 // address: 0x11a980

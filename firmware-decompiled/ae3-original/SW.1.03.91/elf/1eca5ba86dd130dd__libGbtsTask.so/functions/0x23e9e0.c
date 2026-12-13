@@ -1,3 +1,4 @@
+// 功能：处理 GapSspJustworksInd。
 // rea decompile_all
 // name: handleGapSspJustworksInd
 // address: 0x23e9e0

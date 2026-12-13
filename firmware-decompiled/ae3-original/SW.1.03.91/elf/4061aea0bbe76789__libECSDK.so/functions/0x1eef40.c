@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pushPubKey。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::pushPubKey
 // address: 0x1eef40

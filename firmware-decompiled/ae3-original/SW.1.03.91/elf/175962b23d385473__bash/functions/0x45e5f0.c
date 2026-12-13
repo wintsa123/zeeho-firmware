@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 make_redirection 的调用。
 // rea decompile_all
 // name: FUN_0045e5f0
 // address: 0x45e5f0

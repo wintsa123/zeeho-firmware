@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positionViewAtBeginning。
 // rea decompile_all
 // name: QQuickItemView::positionViewAtBeginning
 // address: 0x2117a0

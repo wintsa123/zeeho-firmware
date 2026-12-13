@@ -1,3 +1,4 @@
+// 功能：析构 InputKeyConfig 对象。
 // rea decompile_all
 // name: InputKeyConfig::~InputKeyConfig
 // address: 0x5fc8c0

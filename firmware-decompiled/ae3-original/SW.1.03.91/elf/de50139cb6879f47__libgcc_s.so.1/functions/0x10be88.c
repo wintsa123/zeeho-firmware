@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x330 处的字段。
 // rea decompile_all
 // name: _Unwind_GetDataRelBase
 // address: 0x10be88

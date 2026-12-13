@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleSystem 的 emptyChanged 信号。
 // rea decompile_all
 // name: QQuickParticleSystem::emptyChanged
 // address: 0x13a8a0

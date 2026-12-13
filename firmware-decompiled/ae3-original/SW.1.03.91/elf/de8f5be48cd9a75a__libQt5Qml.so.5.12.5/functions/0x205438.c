@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QmlIR::Object::insertSorted 的调用。
 // rea decompile_all
 // name: FUN_00205438
 // address: 0x205438

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 coordinateMode。
 // rea decompile_all
 // name: QGradient::coordinateMode
 // address: 0x1e3720

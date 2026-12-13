@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uc_mgr_free_transition，不传入参数。
 // rea decompile_all
 // name: uc_mgr_free_transition
 // address: 0x135b00

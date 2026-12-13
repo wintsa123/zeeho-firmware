@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 PTR_DAT_00161b50 + 0x70 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_001474e8
 // address: 0x1474e8

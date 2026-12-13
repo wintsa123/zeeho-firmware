@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isValid、QString::fromUtf16 的调用。
 // rea decompile_all
 // name: QRegularExpression::namedCaptureGroups
 // address: 0x22a6ec

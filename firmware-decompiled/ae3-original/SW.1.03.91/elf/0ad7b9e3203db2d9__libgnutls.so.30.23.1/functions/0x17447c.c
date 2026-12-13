@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_server_name_get。
 // rea decompile_all
 // name: FUN_0017447c
 // address: 0x17447c

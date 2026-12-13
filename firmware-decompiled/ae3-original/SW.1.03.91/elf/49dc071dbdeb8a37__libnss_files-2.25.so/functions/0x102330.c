@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _nss_files_parse_spent。
 // rea decompile_all
 // name: <EXTERNAL>::_nss_files_parse_spent
 // address: 0x102330

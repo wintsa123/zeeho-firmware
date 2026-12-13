@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0xac) 的值。
 // rea decompile_all
 // name: QTimeLine::direction
 // address: 0x2093c0

@@ -1,3 +1,4 @@
+// 功能：ADDMHttp：创建 UpgradeUrl。
 // rea decompile_all
 // name: mmi::upgrade::ADDMHttp::createUpgradeUrl
 // address: 0x120140

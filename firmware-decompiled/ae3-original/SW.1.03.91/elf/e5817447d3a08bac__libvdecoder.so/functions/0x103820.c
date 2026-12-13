@@ -1,3 +1,4 @@
+// 功能：调用 RotatePicture0Degree 并返回其结果。
 // rea decompile_all
 // name: RotatePicture0Degree
 // address: 0x103820

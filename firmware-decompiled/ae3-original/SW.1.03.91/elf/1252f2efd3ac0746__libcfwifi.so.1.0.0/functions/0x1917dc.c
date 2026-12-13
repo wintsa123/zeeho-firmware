@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::IRpcRequestHandler>::shared_ptr<mmi::wifi::WiFiRpcRequestHandler,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>,void>
 // address: 0x1917dc

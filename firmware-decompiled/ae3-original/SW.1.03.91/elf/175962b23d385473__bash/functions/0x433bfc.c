@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00432a0c、FUN_00432afc。
 // rea decompile_all
 // name: bind_global_variable
 // address: 0x433bfc

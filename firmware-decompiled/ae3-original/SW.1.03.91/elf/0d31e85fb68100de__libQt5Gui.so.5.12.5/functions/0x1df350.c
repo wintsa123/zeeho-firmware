@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：删除 QGLContext。
 // rea decompile_all
 // name: QOpenGLContext::deleteQGLContext
 // address: 0x1df350

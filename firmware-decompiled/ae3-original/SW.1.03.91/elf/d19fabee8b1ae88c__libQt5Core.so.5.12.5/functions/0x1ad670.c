@@ -1,3 +1,4 @@
+// 功能：ResultIteratorBase：判断是否为 Vector。
 // rea decompile_all
 // name: QtPrivate::ResultIteratorBase::isVector
 // address: 0x1ad670

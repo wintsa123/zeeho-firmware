@@ -1,3 +1,4 @@
+// 功能：读取 UnusedConnection。
 // rea decompile_all
 // name: getUnusedConnection
 // address: 0x329270

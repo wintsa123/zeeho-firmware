@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tgetstr_sp，不传入参数。
 // rea decompile_all
 // name: tgetstr_sp
 // address: 0x112db0

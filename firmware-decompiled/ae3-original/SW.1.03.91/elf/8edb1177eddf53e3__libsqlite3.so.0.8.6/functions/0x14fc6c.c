@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、sqlite3_malloc64 的调用。
 // rea decompile_all
 // name: FUN_0014fc6c
 // address: 0x14fc6c

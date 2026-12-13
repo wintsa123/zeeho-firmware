@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 endCap、join 的调用。
 // rea decompile_all
 // name: QTriangulatingStroker::endCapOrJoinClosed
 // address: 0x36cea0

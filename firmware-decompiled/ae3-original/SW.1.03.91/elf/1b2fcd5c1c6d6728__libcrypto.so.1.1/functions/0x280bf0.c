@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
 // rea decompile_all
 // name: i2d_X509_AUX
 // address: 0x280bf0

@@ -1,3 +1,4 @@
+// 功能：构造 sp 对象。
 // rea decompile_all
 // name: android::sp<AudioCapThread>::sp
 // address: 0x11db60

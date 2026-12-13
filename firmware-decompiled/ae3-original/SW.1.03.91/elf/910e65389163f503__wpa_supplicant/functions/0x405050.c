@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nla_put_u8。
 // rea decompile_all
 // name: <EXTERNAL>::nla_put_u8
 // address: 0x405050

@@ -1,3 +1,4 @@
+// 功能：Engine：添加 Comment。
 // rea decompile_all
 // name: QQmlJS::Engine::addComment
 // address: 0x1afe90

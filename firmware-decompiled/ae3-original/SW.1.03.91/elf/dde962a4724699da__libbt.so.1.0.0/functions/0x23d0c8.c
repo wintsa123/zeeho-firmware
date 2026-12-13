@@ -1,3 +1,4 @@
+// 功能：选取较大的值。
 // rea decompile_all
 // name: std::max<unsigned_long>
 // address: 0x23d0c8

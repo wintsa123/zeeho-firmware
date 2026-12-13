@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 process_sp_dcsqt、run_length_decode 的调用。
 // rea decompile_all
 // name: sub_internal_dvdsub_dec
 // address: 0x1084bc

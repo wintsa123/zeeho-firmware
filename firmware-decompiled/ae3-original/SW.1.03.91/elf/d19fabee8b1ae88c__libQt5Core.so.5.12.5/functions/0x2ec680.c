@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSocketNotifier::activated、QSocketNotifier::setEnabled 的调用。
 // rea decompile_all
 // name: FUN_002ec680
 // address: 0x2ec680

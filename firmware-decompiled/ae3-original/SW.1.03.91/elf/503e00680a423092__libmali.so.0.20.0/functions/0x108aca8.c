@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0108a6f8。
 // rea decompile_all
 // name: __gcclibcxx_demangle_callback
 // address: 0x108aca8

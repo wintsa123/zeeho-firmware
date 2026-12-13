@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setPaused 的调用。
 // rea decompile_all
 // name: QMovie::start
 // address: 0x2621b8

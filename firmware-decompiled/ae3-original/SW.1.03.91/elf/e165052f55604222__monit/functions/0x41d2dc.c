@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 md5_append 的调用。
 // rea decompile_all
 // name: md5_finish
 // address: 0x41d2dc

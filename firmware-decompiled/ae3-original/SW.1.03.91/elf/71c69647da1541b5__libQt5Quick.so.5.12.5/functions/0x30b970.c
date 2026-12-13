@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTextInput::selectionChanged。
 // rea decompile_all
 // name: FUN_0030b970
 // address: 0x30b970

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、blk_queue_max_hw_sectors 的调用。
 // rea decompile_all
 // name: FUN_00100810
 // address: 0x100810

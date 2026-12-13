@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLExtensions::hasOpenGLExtension。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLExtensions::hasOpenGLExtension
 // address: 0x207de0

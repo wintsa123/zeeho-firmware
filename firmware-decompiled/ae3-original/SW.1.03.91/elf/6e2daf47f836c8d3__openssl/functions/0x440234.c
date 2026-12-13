@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_SESSION_get_id、i2d_SSL_SESSION 的调用。
 // rea decompile_all
 // name: FUN_00440234
 // address: 0x440234

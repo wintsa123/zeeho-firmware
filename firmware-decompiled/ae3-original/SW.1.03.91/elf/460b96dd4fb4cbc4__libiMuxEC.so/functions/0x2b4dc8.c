@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、lh_doall 的调用。
 // rea decompile_all
 // name: engine_table_cleanup
 // address: 0x2b4dc8

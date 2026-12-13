@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、lt__error_string 的调用。
 // rea decompile_all
 // name: lt_dlinsertsearchdir
 // address: 0x105144

@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatorProxyJob：查找 AnimationContext。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::findAnimationContext
 // address: 0x251428

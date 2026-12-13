@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509v3_addr_inherits、OPENSSL_sk_set_cmp_func 的调用。
 // rea decompile_all
 // name: X509v3_addr_subset
 // address: 0x2845c0

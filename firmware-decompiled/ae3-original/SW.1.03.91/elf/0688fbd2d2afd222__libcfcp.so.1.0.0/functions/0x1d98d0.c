@@ -1,3 +1,4 @@
+// 功能：构造 _Node_iterator 对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<unsigned_int_const,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,false,false>::_Node_iterator
 // address: 0x1d98d0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickState 的 completed 信号。
 // rea decompile_all
 // name: QQuickState::completed
 // address: 0x230160

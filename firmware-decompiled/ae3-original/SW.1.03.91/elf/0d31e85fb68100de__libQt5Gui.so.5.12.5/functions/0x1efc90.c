@@ -1,3 +1,4 @@
+// 功能：析构 QScreen 对象。
 // rea decompile_all
 // name: QScreen::~QScreen
 // address: 0x1efc90

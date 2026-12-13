@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：判断是否为 Stored。
 // rea decompile_all
 // name: QMetaPropertyBuilder::isStored
 // address: 0x2db1f4

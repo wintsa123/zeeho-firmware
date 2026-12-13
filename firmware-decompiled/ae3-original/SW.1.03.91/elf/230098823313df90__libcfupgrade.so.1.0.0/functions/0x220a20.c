@@ -1,3 +1,4 @@
+// 功能：构造 back_insert_iterator 对象。
 // rea decompile_all
 // name: std::back_insert_iterator<std::vector<unsigned_char,std::allocator<unsigned_char>>>::back_insert_iterator
 // address: 0x220a20

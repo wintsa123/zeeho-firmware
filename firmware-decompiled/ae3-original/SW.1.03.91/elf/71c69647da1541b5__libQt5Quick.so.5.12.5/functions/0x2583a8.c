@@ -1,3 +1,4 @@
+// 功能：QQuickCurve：设置 RelativeX。
 // rea decompile_all
 // name: QQuickCurve::setRelativeX
 // address: 0x2583a8

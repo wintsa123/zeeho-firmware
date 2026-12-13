@@ -1,3 +1,4 @@
+// 功能：QMimeData：检查是否具有 颜色。
 // rea decompile_all
 // name: QMimeData::hasColor
 // address: 0x2dfc60

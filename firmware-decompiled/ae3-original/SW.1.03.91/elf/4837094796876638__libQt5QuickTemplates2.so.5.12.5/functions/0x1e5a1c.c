@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipe 的 transitionChanged 信号。
 // rea decompile_all
 // name: QQuickSwipe::transitionChanged
 // address: 0x1e5a1c

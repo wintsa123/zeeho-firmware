@@ -1,3 +1,4 @@
+// 功能：QMimeData：检查是否具有 Image。
 // rea decompile_all
 // name: QMimeData::hasImage
 // address: 0x2dfbfc

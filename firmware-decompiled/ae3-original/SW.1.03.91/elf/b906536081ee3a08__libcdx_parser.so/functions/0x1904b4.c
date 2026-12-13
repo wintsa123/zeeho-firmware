@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 matroska_find_keyframe、CdxStreamSeek 的调用。
 // rea decompile_all
 // name: CdxMatroskaRead
 // address: 0x1904b4

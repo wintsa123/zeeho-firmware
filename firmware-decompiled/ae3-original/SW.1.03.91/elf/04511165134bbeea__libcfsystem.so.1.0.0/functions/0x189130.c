@@ -1,3 +1,4 @@
+// 功能：由两个实参构造 pair 对象。
 // rea decompile_all
 // name: std::make_pair<mmi::system::VcdmInternalModuleEnum,mmi::system::VcdmInternalVersion&>
 // address: 0x189130

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 minorVersion。
 // rea decompile_all
 // name: QSurfaceFormat::minorVersion
 // address: 0x1e4c50

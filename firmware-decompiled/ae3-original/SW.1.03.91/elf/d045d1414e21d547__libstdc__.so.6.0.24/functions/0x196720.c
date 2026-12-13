@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_open。
 // rea decompile_all
 // name: std::wfilebuf::is_open
 // address: 0x196720

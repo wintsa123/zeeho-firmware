@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgCallListRes 消息。
 // rea decompile_all
 // name: CsrBtHfgCallListResSer
 // address: 0x4757bc

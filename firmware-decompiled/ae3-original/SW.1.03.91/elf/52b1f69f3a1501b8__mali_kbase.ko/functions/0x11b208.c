@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、unmap_mapping_range 的调用。
 // rea decompile_all
 // name: kbase_mem_shrink_cpu_mapping
 // address: 0x11b208

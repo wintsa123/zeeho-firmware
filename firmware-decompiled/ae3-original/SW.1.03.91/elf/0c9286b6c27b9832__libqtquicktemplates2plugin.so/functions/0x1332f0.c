@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickMenu::itemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickMenu::itemChange
 // address: 0x1332f0

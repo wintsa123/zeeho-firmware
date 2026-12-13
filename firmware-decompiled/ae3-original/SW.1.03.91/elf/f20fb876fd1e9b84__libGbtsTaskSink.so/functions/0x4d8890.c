@@ -1,3 +1,4 @@
+// 功能：返回表达式 ((ulong)DAT_00726584 ^ 0x10) >> 4 & 1 的值。
 // rea decompile_all
 // name: dm_sm_auto_accept_just_works
 // address: 0x4d8890

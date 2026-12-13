@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modalWindow，不传入参数。
 // rea decompile_all
 // name: QGuiApplication::modalWindow
 // address: 0x1dfd00

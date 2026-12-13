@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>::construct<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>
 // address: 0x213bf4

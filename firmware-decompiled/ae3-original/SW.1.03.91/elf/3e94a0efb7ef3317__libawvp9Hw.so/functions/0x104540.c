@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AdaptModeProbs。
 // rea decompile_all
 // name: Vp9AdaptModeProbs
 // address: 0x104540

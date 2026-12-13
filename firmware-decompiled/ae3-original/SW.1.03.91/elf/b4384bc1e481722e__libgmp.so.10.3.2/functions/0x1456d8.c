@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gmp_asprintf_final
 // address: 0x1456d8

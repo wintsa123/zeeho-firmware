@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyMap：按下标访问元素。
 // rea decompile_all
 // name: QQmlPropertyMap::operator[]
 // address: 0x1be2b0

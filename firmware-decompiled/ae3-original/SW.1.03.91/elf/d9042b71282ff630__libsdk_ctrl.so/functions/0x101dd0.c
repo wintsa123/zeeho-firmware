@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tinymix_set_value。
 // rea decompile_all
 // name: tinymix_set_value
 // address: 0x101dd0

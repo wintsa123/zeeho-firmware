@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_async_add_handler，不传入参数。
 // rea decompile_all
 // name: snd_async_add_handler
 // address: 0x134050

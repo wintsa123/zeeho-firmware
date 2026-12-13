@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stringDataFromQStringHelper。
 // rea decompile_all
 // name: QJsonValue::stringDataFromQStringHelper
 // address: 0x18f5b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: H265UpdateRcGop
 // address: 0x15d1c8

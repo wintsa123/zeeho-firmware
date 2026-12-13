@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_mem_ctrl、OPENSSL_LH_new 的调用。
 // rea decompile_all
 // name: FUN_00234fc4
 // address: 0x234fc4

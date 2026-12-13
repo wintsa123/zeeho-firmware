@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leftMargin。
 // rea decompile_all
 // name: QQuickPopup::leftMargin
 // address: 0x1853c0

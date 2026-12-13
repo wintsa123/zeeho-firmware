@@ -1,3 +1,4 @@
+// 功能：QSessionManager：设置 DiscardCommand。
 // rea decompile_all
 // name: QSessionManager::setDiscardCommand
 // address: 0x204474

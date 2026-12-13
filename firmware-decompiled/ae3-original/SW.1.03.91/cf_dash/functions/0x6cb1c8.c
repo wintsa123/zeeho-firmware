@@ -1,3 +1,4 @@
+// 功能：发出 WifiData 的 cast_IndicatorStateChanged 信号。
 // rea decompile_all
 // name: WifiData::cast_IndicatorStateChanged
 // address: 0x6cb1c8

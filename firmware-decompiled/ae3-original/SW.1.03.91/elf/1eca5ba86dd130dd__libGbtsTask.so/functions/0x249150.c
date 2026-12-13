@@ -1,3 +1,4 @@
+// 功能：写入 dualcall。
 // rea decompile_all
 // name: write_dualcall
 // address: 0x249150

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindowSystemInterface::isTouchDeviceRegistered、QWindowSystemInterface::unregisterTouchDevice 的调用。
 // rea decompile_all
 // name: FUN_00107d60
 // address: 0x107d60

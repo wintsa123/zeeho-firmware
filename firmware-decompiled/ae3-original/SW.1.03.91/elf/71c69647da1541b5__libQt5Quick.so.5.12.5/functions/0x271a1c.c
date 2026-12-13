@@ -1,3 +1,4 @@
+// 功能：QSGPlainTexture：设置 Image。
 // rea decompile_all
 // name: QSGPlainTexture::setImage
 // address: 0x271a1c

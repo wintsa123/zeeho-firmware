@@ -1,3 +1,4 @@
+// 功能：构造 Reader 对象。
 // rea decompile_all
 // name: Json::Reader::Reader
 // address: 0x112ff8

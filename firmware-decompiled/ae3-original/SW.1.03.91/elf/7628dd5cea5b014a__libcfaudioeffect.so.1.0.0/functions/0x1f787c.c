@@ -1,3 +1,4 @@
+// 功能：构造 EffectStrategy 对象。
 // rea decompile_all
 // name: mmi::audio::EffectStrategy::EffectStrategy
 // address: 0x1f787c

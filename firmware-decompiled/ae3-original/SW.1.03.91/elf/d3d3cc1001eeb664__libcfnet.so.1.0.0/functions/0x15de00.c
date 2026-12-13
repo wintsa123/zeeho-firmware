@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::net::INetObserver>::weak_ptr<mmi::net::INetObserver,void>
 // address: 0x15de00

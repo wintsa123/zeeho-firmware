@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(param_1 + 8) + 0x89) & 1 的值。
 // rea decompile_all
 // name: QQuickPointerHandler::wantsPointerEvent
 // address: 0x3aeb14

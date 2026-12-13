@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_load_client_CA_file。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_load_client_CA_file
 // address: 0x41d220

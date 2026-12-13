@@ -1,3 +1,4 @@
+// 功能：VehPowerObserver：处理 VehiclePowerStatus 事件。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehPowerObserver::onVehiclePowerStatus
 // address: 0x1a9098

@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 BottomMargin。
 // rea decompile_all
 // name: QQuickAnchors::setBottomMargin
 // address: 0x2ad2f0

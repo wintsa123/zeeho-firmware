@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickPage::implicitHeaderWidth。
 // rea decompile_all
 // name: QQuickDialog::implicitHeaderWidth
 // address: 0x1a4bfc

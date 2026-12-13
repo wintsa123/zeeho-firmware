@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf 的调用。
 // rea decompile_all
 // name: PEM_write_bio_ASN1_stream
 // address: 0x18472c

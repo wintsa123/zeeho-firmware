@@ -1,3 +1,4 @@
+// 功能：调用 RAND_poll 并返回其结果。
 // rea decompile_all
 // name: RAND_poll
 // address: 0x191510

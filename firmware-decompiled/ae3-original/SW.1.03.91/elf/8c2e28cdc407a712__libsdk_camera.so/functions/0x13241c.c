@@ -1,3 +1,4 @@
+// 功能：PreviewWindow：设置 PreviewParam。
 // rea decompile_all
 // name: android::PreviewWindow::setPreviewParam
 // address: 0x13241c

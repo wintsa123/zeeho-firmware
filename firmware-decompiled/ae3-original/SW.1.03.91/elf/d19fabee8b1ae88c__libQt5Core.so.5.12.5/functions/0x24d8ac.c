@@ -1,3 +1,4 @@
+// 功能：QAbstractFileEngine：设置 尺寸。
 // rea decompile_all
 // name: QAbstractFileEngine::setSize
 // address: 0x24d8ac

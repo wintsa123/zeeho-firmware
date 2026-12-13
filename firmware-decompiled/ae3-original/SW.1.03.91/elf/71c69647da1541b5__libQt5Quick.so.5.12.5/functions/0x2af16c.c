@@ -1,3 +1,4 @@
+// 功能：发出 QQuickKeyNavigationAttached 的 priorityChanged 信号。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::priorityChanged
 // address: 0x2af16c

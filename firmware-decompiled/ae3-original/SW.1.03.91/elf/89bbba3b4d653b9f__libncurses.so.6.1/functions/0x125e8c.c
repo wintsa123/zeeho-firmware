@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制字符串的操作。
 // rea decompile_all
 // name: _nc_get_type
 // address: 0x125e8c

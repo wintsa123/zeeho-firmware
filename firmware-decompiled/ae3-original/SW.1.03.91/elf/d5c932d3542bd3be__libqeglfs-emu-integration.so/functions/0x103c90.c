@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::manufacturer。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::manufacturer
 // address: 0x103c90

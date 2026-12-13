@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4ResetSwBitsStatus。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4ResetSwBitsStatus
 // address: 0x1035e0

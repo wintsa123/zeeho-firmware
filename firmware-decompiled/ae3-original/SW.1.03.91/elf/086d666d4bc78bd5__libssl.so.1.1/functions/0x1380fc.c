@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00137958。
 // rea decompile_all
 // name: SSL_use_certificate_chain_file
 // address: 0x1380fc

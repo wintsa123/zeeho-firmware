@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_digest_get_oid
 // address: 0x1e567c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlPropertyPrivate::signalExpression。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlPropertyPrivate::signalExpression
 // address: 0x20ca30

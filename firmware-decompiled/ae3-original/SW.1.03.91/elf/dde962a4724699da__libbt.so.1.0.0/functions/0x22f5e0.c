@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFSharedState<mmi::bt::PlaybackState>>>::destroy<mmi::utils::CFSharedState<mmi::bt::PlaybackState>>
 // address: 0x22f5e0

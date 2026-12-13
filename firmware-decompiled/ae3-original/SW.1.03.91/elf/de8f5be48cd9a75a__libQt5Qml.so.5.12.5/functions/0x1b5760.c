@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_compareLessEqual。
 // rea decompile_all
 // name: QV4::Runtime::method_compareLessEqual
 // address: 0x1b5760

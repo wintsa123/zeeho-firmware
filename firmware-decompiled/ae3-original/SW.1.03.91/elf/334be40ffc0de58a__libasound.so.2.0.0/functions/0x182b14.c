@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_get_type、snd_pcm_info 的调用。
 // rea decompile_all
 // name: _snd_pcm_hook_ctl_elems_install
 // address: 0x182b14

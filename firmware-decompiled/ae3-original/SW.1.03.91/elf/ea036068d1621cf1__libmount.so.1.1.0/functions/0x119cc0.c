@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_fs_get_srcpath、getpid 的调用。
 // rea decompile_all
 // name: mnt_update_set_fs
 // address: 0x119cc0

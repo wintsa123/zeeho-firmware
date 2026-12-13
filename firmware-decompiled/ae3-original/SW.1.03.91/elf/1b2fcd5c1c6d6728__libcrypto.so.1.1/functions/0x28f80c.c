@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_num_bits、BN_bn2dec 的调用。
 // rea decompile_all
 // name: FUN_0028f80c
 // address: 0x28f80c

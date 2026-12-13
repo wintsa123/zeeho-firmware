@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_HCI_Delete_Stored_Link_Key，不传入参数。
 // rea decompile_all
 // name: Send_HCI_Delete_Stored_Link_Key
 // address: 0x243a20

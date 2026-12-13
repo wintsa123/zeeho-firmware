@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setMinimumWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setMinimumWidth
 // address: 0x10b0a0

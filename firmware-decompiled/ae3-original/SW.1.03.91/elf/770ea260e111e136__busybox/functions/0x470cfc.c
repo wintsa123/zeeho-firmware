@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、strncasecmp 的调用。
 // rea decompile_all
 // name: FUN_00470cfc
 // address: 0x470cfc

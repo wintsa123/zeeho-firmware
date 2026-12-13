@@ -1,3 +1,4 @@
+// 功能：LicenseManager：读取 ClientSetContent。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::getClientSetContent
 // address: 0x251838

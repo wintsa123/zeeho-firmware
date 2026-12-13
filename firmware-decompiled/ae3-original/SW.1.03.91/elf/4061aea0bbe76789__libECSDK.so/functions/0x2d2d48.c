@@ -1,3 +1,4 @@
+// 功能：判断是否为 aoa_interface。
 // rea decompile_all
 // name: is_aoa_interface
 // address: 0x2d2d48

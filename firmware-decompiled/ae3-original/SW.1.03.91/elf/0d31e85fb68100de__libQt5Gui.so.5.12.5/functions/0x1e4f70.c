@@ -1,3 +1,4 @@
+// 功能：将调用转交给 penProperty。
 // rea decompile_all
 // name: QTextFormat::penProperty
 // address: 0x1e4f70

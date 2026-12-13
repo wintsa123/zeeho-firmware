@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_safe_strcat，不传入参数。
 // rea decompile_all
 // name: _nc_safe_strcat
 // address: 0x113440

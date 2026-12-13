@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 CaptureFormat。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getCaptureFormat
 // address: 0x141be0

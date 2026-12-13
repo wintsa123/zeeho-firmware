@@ -1,3 +1,4 @@
+// 功能：wstring：查找指定内容。
 // rea decompile_all
 // name: std::wstring::find
 // address: 0x1d6558

@@ -1,3 +1,4 @@
+// 功能：UpgradeRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeRpcClientListener::onNotify
 // address: 0x2ce100

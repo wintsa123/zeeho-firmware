@@ -1,3 +1,4 @@
+// 功能：shared_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::shared_ptr<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>::operator=
 // address: 0x1e55e0

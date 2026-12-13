@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_encode、ec_enc_bits 的调用。
 // rea decompile_all
 // name: FUN_0010dfa4
 // address: 0x10dfa4

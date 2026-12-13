@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::audio::AudioRpcRequestHandler>::destroy<mmi::audio::AudioRpcRequestHandler>
 // address: 0x150250

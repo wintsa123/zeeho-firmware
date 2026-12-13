@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileInfo::lastModified。
 // rea decompile_all
 // name: <EXTERNAL>::QFileInfo::lastModified
 // address: 0x1b3620

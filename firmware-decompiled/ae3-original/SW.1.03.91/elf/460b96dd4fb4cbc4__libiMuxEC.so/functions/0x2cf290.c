@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMS_get0_SignerInfos、sk_num 的调用。
 // rea decompile_all
 // name: cms_SignedData_final
 // address: 0x2cf290

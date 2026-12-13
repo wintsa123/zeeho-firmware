@@ -1,3 +1,4 @@
+// 功能：QPaintEngine：设置 SystemRect。
 // rea decompile_all
 // name: QPaintEngine::setSystemRect
 // address: 0x3235b8

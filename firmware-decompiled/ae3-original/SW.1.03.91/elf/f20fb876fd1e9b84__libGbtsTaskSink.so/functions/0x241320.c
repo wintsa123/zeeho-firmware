@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilUuid32Check，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilUuid32Check
 // address: 0x241320

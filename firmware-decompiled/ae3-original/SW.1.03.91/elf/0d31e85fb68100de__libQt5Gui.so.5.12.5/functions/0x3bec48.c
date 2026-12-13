@@ -1,3 +1,4 @@
+// 功能：QOpenGLPixelTransferOptions：设置 SwapBytesEnabled。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::setSwapBytesEnabled
 // address: 0x3bec48

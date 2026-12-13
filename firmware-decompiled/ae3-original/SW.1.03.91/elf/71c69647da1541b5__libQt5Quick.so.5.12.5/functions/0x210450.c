@@ -1,3 +1,4 @@
+// 功能：构造 QQuickShaderEffectSource 对象。
 // rea decompile_all
 // name: QQuickShaderEffectSource::QQuickShaderEffectSource
 // address: 0x210450

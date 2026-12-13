@@ -1,3 +1,4 @@
+// 功能：读取 float_info。
 // rea decompile_all
 // name: read_float_info
 // address: 0x101590

@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：设置 ShareContext。
 // rea decompile_all
 // name: QOpenGLContext::setShareContext
 // address: 0x231a94

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：构建 UpgradeReason。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::buildUpgradeReason
 // address: 0x2247f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 makeupperhexdigit 的调用。
 // rea decompile_all
 // name: android::appendupperhexnum
 // address: 0x1130e0

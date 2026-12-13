@@ -1,3 +1,4 @@
+// 功能：QQuickShape：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickShape::metaObject
 // address: 0x1125e0

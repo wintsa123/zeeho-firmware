@@ -1,3 +1,4 @@
+// 功能：将调用转交给 write。
 // rea decompile_all
 // name: QPictureIO::write
 // address: 0x1e8bc0

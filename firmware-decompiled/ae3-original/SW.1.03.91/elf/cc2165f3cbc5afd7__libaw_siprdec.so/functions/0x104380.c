@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioSIPRra_decode_destroy，不传入参数。
 // rea decompile_all
 // name: AudioSIPRra_decode_destroy
 // address: 0x104380

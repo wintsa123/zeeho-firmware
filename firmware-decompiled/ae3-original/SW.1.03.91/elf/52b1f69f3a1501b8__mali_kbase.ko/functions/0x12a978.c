@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、simple_attr_open 的调用。
 // rea decompile_all
 // name: FUN_0012a978
 // address: 0x12a978

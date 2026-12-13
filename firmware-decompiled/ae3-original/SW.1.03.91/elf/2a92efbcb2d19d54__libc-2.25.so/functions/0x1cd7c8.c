@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __overflow、CallSupervisor 的调用。
 // rea decompile_all
 // name: putspent
 // address: 0x1cd7c8

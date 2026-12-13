@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Optional_base<mmi::bt::ConnectionState>::_M_destruct
 // address: 0x28ca2c

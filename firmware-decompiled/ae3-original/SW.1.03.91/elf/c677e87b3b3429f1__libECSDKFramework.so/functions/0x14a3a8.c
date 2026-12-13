@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneDisconnected 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneDisconnected
 // address: 0x14a3a8

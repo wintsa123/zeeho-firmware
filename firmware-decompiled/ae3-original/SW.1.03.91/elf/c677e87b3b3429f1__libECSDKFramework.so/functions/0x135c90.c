@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isECMirrorConfigSame，不传入参数。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::isECMirrorConfigSame
 // address: 0x135c90

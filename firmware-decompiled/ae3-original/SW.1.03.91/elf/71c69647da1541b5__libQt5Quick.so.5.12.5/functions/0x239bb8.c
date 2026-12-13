@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTransition 的 toChanged 信号。
 // rea decompile_all
 // name: QQuickTransition::toChanged
 // address: 0x239bb8

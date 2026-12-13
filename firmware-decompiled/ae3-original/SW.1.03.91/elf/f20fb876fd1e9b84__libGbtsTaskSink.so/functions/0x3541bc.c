@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrFileFlush 的调用。
 // rea decompile_all
 // name: CsrBtFflush
 // address: 0x3541bc

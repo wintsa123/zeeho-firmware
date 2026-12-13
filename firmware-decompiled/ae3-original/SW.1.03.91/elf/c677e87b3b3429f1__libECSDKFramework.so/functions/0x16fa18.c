@@ -1,3 +1,4 @@
+// 功能：ECSDKMirrorManagerImpl：设置 VideoIndo。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManagerImpl::setVideoIndo
 // address: 0x16fa18

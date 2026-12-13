@@ -1,3 +1,4 @@
+// 功能：certificate_credentials：设置 x509_trust。
 // rea decompile_all
 // name: gnutls::certificate_credentials::set_x509_trust
 // address: 0x109cbc

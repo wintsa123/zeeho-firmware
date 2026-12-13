@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、calloc 的调用。
 // rea decompile_all
 // name: nl_object_alloc
 // address: 0x11245c

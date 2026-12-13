@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_trust、gettimeofday 的调用。
 // rea decompile_all
 // name: sm_af_access_authorise
 // address: 0x4d86ac

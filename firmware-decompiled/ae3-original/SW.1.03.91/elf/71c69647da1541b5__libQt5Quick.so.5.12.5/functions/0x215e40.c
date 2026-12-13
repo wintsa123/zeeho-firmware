@@ -1,3 +1,4 @@
+// 功能：QQuickPointerHandler：设置 GrabPermissions。
 // rea decompile_all
 // name: QQuickPointerHandler::setGrabPermissions
 // address: 0x215e40

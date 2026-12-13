@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Check_Parity_Pitch，不传入参数。
 // rea decompile_all
 // name: Check_Parity_Pitch
 // address: 0x102400

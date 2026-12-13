@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxSemDeinit。
 // rea decompile_all
 // name: CdxSemDeinit
 // address: 0x102000

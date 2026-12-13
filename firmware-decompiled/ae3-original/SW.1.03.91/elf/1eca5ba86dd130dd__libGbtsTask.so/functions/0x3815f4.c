@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存；调用 memset 按字节填充内存。
 // rea decompile_all
 // name: ObexUtilInitEx
 // address: 0x3815f4

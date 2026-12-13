@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlChangeSet::QQmlChangeSet。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlChangeSet::QQmlChangeSet
 // address: 0x203ea0

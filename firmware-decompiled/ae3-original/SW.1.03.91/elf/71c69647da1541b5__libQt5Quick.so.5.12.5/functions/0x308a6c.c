@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：处理鼠标释放事件。
 // rea decompile_all
 // name: QQuickTextInput::mouseReleaseEvent
 // address: 0x308a6c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage、setColorCount 的调用。
 // rea decompile_all
 // name: QImage::alphaChannel
 // address: 0x23bcf8

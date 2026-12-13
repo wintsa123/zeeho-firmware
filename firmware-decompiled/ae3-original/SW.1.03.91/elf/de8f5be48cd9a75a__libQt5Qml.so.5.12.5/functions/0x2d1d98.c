@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x1e0) 的值。
 // rea decompile_all
 // name: QQmlEngine::incubationController
 // address: 0x2d1d98

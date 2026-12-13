@@ -1,3 +1,4 @@
+// 功能：PasswordManagerService：处理 ListenerUpdate 事件。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::onListenerUpdate
 // address: 0x1456f4

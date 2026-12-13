@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)*(undefined8 *)(this + 0x20) - (int)*(undefined8 *)this 的值。
 // rea decompile_all
 // name: pcrecpp::Scanner::Offset
 // address: 0x10562c

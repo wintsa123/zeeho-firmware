@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0025a27c。
 // rea decompile_all
 // name: QV4::QmlListWrapper::create
 // address: 0x315670

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DES_crypt。
 // rea decompile_all
 // name: <EXTERNAL>::DES_crypt
 // address: 0x41d1b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 menu_driver。
 // rea decompile_all
 // name: <EXTERNAL>::menu_driver
 // address: 0x403b00

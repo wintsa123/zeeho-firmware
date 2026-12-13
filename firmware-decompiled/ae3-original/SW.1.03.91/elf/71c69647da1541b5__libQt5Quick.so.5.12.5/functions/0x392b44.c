@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl、QHashData::freeNode 的调用。
 // rea decompile_all
 // name: FUN_00392b44
 // address: 0x392b44

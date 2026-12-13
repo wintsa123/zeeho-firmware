@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_cancel_init、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: _Unwind_ForcedUnwind
 // address: 0x1121c8

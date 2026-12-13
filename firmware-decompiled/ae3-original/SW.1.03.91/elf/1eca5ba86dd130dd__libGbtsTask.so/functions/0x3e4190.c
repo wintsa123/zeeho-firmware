@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmBnepConnectAcceptCfmMsgSend 发送确认消息。
 // rea decompile_all
 // name: CsrBtCmBnepConnectAcceptReqHandler
 // address: 0x3e4190

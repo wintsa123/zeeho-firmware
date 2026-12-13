@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(*(long *)(this + 8) + 0x1c0) + 4) 的值。
 // rea decompile_all
 // name: QQuickTextInput::length
 // address: 0x302cd4

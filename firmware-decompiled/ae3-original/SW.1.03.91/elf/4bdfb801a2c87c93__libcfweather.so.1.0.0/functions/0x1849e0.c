@@ -1,3 +1,4 @@
+// 功能：CFSharedState：添加 ErrorCallback。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::utils::HttpResponseBinary>::addErrorCallback
 // address: 0x1849e0

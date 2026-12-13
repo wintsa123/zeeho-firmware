@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_mad_bit_init 的调用。
 // rea decompile_all
 // name: mad_stream_buffer
 // address: 0x10c938

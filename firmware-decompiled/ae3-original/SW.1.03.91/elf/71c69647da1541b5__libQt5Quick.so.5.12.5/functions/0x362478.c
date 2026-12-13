@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableView 的 columnWidthProviderChanged 信号。
 // rea decompile_all
 // name: QQuickTableView::columnWidthProviderChanged
 // address: 0x362478

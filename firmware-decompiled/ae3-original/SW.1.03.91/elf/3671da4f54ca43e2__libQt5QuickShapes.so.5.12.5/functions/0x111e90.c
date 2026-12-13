@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLBuffer::release。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLBuffer::release
 // address: 0x111e90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002be598，不传入参数。
 // rea decompile_all
 // name: QQuickItem::childItems
 // address: 0x2b3acc

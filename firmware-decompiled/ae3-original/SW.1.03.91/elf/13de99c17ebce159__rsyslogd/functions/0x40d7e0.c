@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ctime_r。
 // rea decompile_all
 // name: <EXTERNAL>::ctime_r
 // address: 0x40d7e0

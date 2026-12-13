@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_refresh_sp。
 // rea decompile_all
 // name: slk_refresh
 // address: 0x11f7fc

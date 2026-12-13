@@ -1,3 +1,4 @@
+// 功能：调用 CdxHttpAddBasicAuthentication 并返回其结果。
 // rea decompile_all
 // name: CdxHttpAddBasicAuthentication
 // address: 0x103e80

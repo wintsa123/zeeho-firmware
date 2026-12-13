@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endFile。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::endFile
 // address: 0x226f50

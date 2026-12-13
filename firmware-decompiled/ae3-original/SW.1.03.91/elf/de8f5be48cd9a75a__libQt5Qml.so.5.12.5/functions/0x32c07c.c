@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::enumeratorCount、QMetaObject::enumerator 的调用。
 // rea decompile_all
 // name: FUN_0032c07c
 // address: 0x32c07c

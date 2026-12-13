@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::shared_ptr<mmi::cp::ICPPropertyListener>>>>::deallocate
 // address: 0x225768

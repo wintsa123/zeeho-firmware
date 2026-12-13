@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 SpeechAction。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleSpeechAction
 // address: 0x222d60

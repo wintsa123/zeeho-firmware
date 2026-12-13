@@ -1,3 +1,4 @@
+// 功能：检查 signals_and_traps。
 // rea decompile_all
 // name: check_signals_and_traps
 // address: 0x44cd2c

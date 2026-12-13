@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wborder。
 // rea decompile_all
 // name: border
 // address: 0x116d0c

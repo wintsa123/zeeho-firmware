@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_HCI_Vendor_Pcm_Selected_Codec_ex，不传入参数。
 // rea decompile_all
 // name: Send_HCI_Vendor_Pcm_Selected_Codec_ex
 // address: 0x23c4b0

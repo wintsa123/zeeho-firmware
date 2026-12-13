@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextFormat::property、QVariant::userType 的调用。
 // rea decompile_all
 // name: QTextCharFormat::anchorNames
 // address: 0x29a19c

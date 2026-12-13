@@ -1,3 +1,4 @@
+// 功能：QProcess：读取 Channel。
 // rea decompile_all
 // name: QProcess::readChannel
 // address: 0x187bf0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant、QArrayData::allocate 的调用。
 // rea decompile_all
 // name: FUN_003b7c3c
 // address: 0x3b7c3c

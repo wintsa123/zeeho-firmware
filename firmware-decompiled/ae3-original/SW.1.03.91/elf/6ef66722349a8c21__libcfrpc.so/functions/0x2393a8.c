@@ -1,3 +1,4 @@
+// 功能：_Node_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<std::__cxx11::string_const,std::shared_ptr<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>>,false,true>::operator->
 // address: 0x2393a8

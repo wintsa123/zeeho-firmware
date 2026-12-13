@@ -1,3 +1,4 @@
+// 功能：构造 QFileDevice 对象。
 // rea decompile_all
 // name: QFileDevice::QFileDevice
 // address: 0x18af50

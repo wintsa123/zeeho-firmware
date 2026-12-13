@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 Ellipse。
 // rea decompile_all
 // name: QRasterPaintEngine::drawEllipse
 // address: 0x1ea220

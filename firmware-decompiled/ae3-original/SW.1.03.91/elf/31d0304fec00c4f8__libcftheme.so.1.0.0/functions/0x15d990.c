@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：删除 DirectoryNFTW。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::deleteDirectoryNFTW
 // address: 0x15d990

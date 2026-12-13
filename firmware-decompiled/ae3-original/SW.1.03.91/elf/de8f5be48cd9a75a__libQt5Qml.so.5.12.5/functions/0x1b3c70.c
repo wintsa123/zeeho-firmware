@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：查找 AliasTarget。
 // rea decompile_all
 // name: QQmlPropertyPrivate::findAliasTarget
 // address: 0x1b3c70

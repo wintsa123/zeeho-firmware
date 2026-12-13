@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_buffer_write 的调用。
 // rea decompile_all
 // name: FUN_00108bc8
 // address: 0x108bc8

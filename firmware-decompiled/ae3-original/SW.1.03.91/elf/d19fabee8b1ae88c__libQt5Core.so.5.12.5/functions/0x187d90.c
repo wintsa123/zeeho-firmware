@@ -1,3 +1,4 @@
+// 功能：将调用转交给 appName，不传入参数。
 // rea decompile_all
 // name: QCoreApplicationPrivate::appName
 // address: 0x187d90

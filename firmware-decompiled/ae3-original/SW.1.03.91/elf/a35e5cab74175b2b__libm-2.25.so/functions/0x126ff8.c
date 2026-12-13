@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sincosl、feraiseexcept 的调用。
 // rea decompile_all
 // name: ctanhl
 // address: 0x126ff8

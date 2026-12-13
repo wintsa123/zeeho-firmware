@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _gnutls_mac_to_entry
 // address: 0x1e52b8

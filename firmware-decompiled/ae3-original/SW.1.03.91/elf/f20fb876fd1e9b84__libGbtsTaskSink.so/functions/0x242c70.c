@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtRegisterNotificationCmdSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtRegisterNotificationCmdSend
 // address: 0x242c70

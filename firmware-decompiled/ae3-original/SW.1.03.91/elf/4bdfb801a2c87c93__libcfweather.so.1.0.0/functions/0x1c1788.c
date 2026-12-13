@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFSharedState<mmi::weather::LocationInfo>>::shared_ptr<std::allocator<mmi::utils::CFSharedState<mmi::weather::LocationInfo>>,std::shared_ptr<mmi::utils::CFTaskRunner>&>
 // address: 0x1c1788

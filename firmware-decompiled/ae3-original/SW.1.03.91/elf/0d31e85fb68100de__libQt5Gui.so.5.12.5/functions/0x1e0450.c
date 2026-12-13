@@ -1,3 +1,4 @@
+// 功能：QImage：加载 FromData。
 // rea decompile_all
 // name: QImage::loadFromData
 // address: 0x1e0450

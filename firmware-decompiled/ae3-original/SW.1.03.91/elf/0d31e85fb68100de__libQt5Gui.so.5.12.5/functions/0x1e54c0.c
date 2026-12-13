@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStaticByteArrayMatcherBase::indexOfIn。
 // rea decompile_all
 // name: <EXTERNAL>::QStaticByteArrayMatcherBase::indexOfIn
 // address: 0x1e54c0

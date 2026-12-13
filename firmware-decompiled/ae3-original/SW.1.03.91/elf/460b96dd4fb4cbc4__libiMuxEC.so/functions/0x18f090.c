@@ -1,3 +1,4 @@
+// 功能：调用 d2i_SSL_SESSION 并返回其结果。
 // rea decompile_all
 // name: d2i_SSL_SESSION
 // address: 0x18f090

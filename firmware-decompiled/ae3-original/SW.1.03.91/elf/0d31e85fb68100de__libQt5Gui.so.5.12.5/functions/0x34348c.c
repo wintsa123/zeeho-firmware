@@ -1,3 +1,4 @@
+// 功能：QPainterPath：判断是否为 Empty。
 // rea decompile_all
 // name: QPainterPath::isEmpty
 // address: 0x34348c

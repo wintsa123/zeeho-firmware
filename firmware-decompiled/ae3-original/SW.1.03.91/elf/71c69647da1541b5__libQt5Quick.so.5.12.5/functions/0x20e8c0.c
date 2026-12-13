@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ignoredChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::ignoredChanged
 // address: 0x20e8c0

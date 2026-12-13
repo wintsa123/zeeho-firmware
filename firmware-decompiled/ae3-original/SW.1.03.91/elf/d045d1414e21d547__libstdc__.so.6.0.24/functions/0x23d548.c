@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x28 处的字段。
 // rea decompile_all
 // name: std::wstreambuf::pptr
 // address: 0x23d548

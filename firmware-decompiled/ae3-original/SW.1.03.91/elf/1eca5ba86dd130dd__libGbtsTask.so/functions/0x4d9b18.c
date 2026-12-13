@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CH_AbortCfm、CH_AbortElement 的调用。
 // rea decompile_all
 // name: CH_AbortTX
 // address: 0x4d9b18

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VBRI_SeekPosition，不传入参数。
 // rea decompile_all
 // name: VBRI_SeekPosition
 // address: 0x102390

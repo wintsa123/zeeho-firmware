@@ -1,3 +1,4 @@
+// 功能：调用 NCONF_load 并返回其结果。
 // rea decompile_all
 // name: NCONF_load
 // address: 0x198290

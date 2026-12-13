@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lookup、Setting::operator_cast_to_long_long 的调用。
 // rea decompile_all
 // name: libconfig::Config::lookupValue
 // address: 0x10e090

@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：查找 NamedProperty。
 // rea decompile_all
 // name: QQmlPropertyCache::findNamedProperty<QString>
 // address: 0x1b2ce0

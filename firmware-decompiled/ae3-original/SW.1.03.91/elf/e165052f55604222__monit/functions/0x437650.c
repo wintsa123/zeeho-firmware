@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogCritical、abort 的调用。
 // rea decompile_all
 // name: SMTP_dataBegin
 // address: 0x437650

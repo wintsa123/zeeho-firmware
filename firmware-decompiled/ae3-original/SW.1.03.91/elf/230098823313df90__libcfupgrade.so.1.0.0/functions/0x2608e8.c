@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_head 的调用。
 // rea decompile_all
 // name: std::__get_helper<0ul,mmi::upgrade::UDSDeviceUpgrade*,std::default_delete<mmi::upgrade::UDSDeviceUpgrade>>
 // address: 0x2608e8

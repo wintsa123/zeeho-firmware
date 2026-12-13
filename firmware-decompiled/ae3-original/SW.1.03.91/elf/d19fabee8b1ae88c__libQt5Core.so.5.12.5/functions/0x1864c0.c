@@ -1,3 +1,4 @@
+// 功能：将调用转交给 persistentIndexList，不传入参数。
 // rea decompile_all
 // name: QAbstractItemModel::persistentIndexList
 // address: 0x1864c0

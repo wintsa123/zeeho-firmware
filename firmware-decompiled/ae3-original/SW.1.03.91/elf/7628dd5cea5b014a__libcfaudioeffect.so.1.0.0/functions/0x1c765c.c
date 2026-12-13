@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AudioEffect 日志“start fix search bug...”。
 // rea decompile_all
 // name: FUN_001c765c
 // address: 0x1c765c

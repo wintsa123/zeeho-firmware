@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _mmi_vlog。
 // rea decompile_all
 // name: mmi::audio::SearchVehicleStrategy::playSchedule
 // address: 0x1f2588

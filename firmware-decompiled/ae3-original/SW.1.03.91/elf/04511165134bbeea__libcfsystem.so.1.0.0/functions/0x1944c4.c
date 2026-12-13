@@ -1,3 +1,4 @@
+// 功能：返回表达式 (VcdmInternalVersion *)(param_1 + 8) 的值。
 // rea decompile_all
 // name: std::__pair_get<1ul>::__const_get<mmi::system::VcdmInternalModuleEnum_const,mmi::system::VcdmInternalVersion>
 // address: 0x1944c4

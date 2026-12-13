@@ -1,3 +1,4 @@
+// 功能：调用 VerifyAvcSpecificDataForPacketOriented 并返回其结果。
 // rea decompile_all
 // name: VerifyAvcSpecificDataForPacketOriented
 // address: 0x10ef90

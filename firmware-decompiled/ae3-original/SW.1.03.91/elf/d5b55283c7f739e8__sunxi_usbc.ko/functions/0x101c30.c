@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、gpio_request 的调用。
 // rea decompile_all
 // name: usb_hw_scan_init
 // address: 0x101c30

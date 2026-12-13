@@ -1,3 +1,4 @@
+// 功能：将调用转交给 kick_transport。
 // rea decompile_all
 // name: kick_transport
 // address: 0x1e65f0

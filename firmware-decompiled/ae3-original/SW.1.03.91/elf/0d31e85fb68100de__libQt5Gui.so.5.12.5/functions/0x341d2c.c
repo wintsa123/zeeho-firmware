@@ -1,3 +1,4 @@
+// 功能：QPainterPath：执行赋值操作。
 // rea decompile_all
 // name: QPainterPath::operator=
 // address: 0x341d2c

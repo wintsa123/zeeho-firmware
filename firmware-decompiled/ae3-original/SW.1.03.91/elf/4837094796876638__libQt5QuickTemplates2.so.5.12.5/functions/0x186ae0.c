@@ -1,3 +1,4 @@
+// 功能：QQuickButton：设置 Flat。
 // rea decompile_all
 // name: QQuickButton::setFlat
 // address: 0x186ae0

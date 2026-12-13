@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libconfig_yyparse，不传入参数。
 // rea decompile_all
 // name: libconfig_yyparse
 // address: 0x103340

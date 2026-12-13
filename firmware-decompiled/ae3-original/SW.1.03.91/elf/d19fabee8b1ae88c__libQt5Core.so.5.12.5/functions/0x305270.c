@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00304118、FUN_00304158。
 // rea decompile_all
 // name: QCborStreamWriter::append
 // address: 0x305270

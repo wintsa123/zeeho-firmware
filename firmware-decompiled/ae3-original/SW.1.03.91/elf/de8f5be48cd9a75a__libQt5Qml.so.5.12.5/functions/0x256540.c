@@ -1,3 +1,4 @@
+// 功能：QObjectWrapper：设置 Property。
 // rea decompile_all
 // name: QV4::QObjectWrapper::setProperty
 // address: 0x256540

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_get_pkey_asn1_meths、ERR_put_error 的调用。
 // rea decompile_all
 // name: ENGINE_get_pkey_asn1_meth
 // address: 0x2b5a90

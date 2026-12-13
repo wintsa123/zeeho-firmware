@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusReason。
 // rea decompile_all
 // name: QQuickTextField::focusReason
 // address: 0x1811a0

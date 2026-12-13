@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_set_proxy_flag
 // address: 0x28d9ec

@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：通知 DeviceStateChanged。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::notifyDeviceStateChanged
 // address: 0x16afe0

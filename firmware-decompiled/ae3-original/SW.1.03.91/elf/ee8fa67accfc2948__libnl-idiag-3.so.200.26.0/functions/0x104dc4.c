@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 100 处的字段。
 // rea decompile_all
 // name: idiagnl_msg_get_inode
 // address: 0x104dc4

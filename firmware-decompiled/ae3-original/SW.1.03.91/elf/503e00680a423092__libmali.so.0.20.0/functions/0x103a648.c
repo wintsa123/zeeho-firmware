@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_widen_init 的调用。
 // rea decompile_all
 // name: FUN_0103a648
 // address: 0x103a648

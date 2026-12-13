@@ -1,3 +1,4 @@
+// 功能：QLockFile：读取 LockInfo。
 // rea decompile_all
 // name: QLockFile::getLockInfo
 // address: 0x261e8c

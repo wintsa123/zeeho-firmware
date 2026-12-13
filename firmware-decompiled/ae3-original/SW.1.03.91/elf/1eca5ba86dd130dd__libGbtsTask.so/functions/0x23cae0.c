@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpConfigRoleSupport，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpConfigRoleSupport
 // address: 0x23cae0

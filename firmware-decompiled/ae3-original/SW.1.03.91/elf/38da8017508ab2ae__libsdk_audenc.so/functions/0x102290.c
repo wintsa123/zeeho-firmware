@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: android::sp<AutAudioEnc::AudioEncThread>::clear
 // address: 0x102290

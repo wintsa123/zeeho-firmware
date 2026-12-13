@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicData 的 isPlayingChanged 信号。
 // rea decompile_all
 // name: BTMusicData::isPlayingChanged
 // address: 0x6c0b10

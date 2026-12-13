@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickSinglePointHandler::QQuickSinglePointHandler、QGuiApplication::styleHints 的调用。
 // rea decompile_all
 // name: FUN_003b0430
 // address: 0x3b0430

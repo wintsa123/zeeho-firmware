@@ -1,3 +1,4 @@
+// 功能：调用 QQuickToolTipAttached::textChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e9508
 // address: 0x1e9508

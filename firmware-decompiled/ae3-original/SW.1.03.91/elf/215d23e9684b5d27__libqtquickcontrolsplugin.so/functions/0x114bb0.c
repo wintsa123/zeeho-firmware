@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QPersistentModelIndex::operator.cast.to.QModelIndex&。
 // rea decompile_all
 // name: <EXTERNAL>::QPersistentModelIndex::operator.cast.to.QModelIndex&
 // address: 0x114bb0

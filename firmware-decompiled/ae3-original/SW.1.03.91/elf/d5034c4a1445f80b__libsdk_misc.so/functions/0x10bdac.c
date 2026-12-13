@@ -1,3 +1,4 @@
+// 功能：VectorImpl：设置 Capacity。
 // rea decompile_all
 // name: android::VectorImpl::setCapacity
 // address: 0x10bdac

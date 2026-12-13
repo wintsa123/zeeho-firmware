@@ -1,3 +1,4 @@
+// 功能：构造 IOtaObserver 对象。
 // rea decompile_all
 // name: mmi::upgrade::IOtaObserver::IOtaObserver
 // address: 0x1601b4

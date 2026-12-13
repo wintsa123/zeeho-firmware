@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_up_ref。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_up_ref
 // address: 0x11dc90

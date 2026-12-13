@@ -1,3 +1,4 @@
+// 功能：将 (FastWriter)0x1 写入 this[0x2a]。
 // rea decompile_all
 // name: Json::FastWriter::omitEndingLineFeed
 // address: 0x2f9788

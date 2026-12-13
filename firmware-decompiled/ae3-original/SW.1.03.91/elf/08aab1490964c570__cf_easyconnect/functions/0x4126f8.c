@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::__cxx11::string::string。
 // rea decompile_all
 // name: FUN_004126f8
 // address: 0x4126f8

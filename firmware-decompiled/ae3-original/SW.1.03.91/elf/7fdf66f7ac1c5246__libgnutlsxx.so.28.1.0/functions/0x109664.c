@@ -1,3 +1,4 @@
+// 功能：session：清除 credentials。
 // rea decompile_all
 // name: gnutls::session::clear_credentials
 // address: 0x109664

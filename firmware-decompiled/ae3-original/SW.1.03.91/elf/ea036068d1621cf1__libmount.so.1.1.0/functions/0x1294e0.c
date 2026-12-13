@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_monitor_get_fd、getpid 的调用。
 // rea decompile_all
 // name: mnt_monitor_wait
 // address: 0x1294e0

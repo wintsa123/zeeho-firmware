@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 BulkDataReceived 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onBulkDataReceived
 // address: 0x140788

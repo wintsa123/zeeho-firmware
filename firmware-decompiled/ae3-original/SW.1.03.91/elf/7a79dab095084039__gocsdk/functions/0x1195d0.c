@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_set_folder_down。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_set_folder_down
 // address: 0x1195d0

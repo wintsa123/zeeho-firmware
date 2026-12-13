@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 EVP_EncryptUpdate。
 // rea decompile_all
 // name: FUN_002208ac
 // address: 0x2208ac

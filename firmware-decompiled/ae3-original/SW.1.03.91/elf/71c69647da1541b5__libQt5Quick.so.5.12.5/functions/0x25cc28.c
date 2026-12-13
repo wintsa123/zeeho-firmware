@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPathCatmullRomCurve::addToPath。
 // rea decompile_all
 // name: FUN_0025cc28
 // address: 0x25cc28

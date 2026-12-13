@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mi_cols_aligned_to_sb
 // address: 0x1104a4

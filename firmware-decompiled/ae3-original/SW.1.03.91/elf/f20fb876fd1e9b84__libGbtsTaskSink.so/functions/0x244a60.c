@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spp_fifo_state_unlock，不传入参数。
 // rea decompile_all
 // name: spp_fifo_state_unlock
 // address: 0x244a60

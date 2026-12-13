@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 erase_abi_cxx11_ 的调用。
 // rea decompile_all
 // name: std::map<mmi::input::KeyCode,unsigned_int,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_int>>>::erase[abi:cxx11]
 // address: 0x16d678

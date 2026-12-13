@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickFlickable::componentComplete 的调用。
 // rea decompile_all
 // name: QQuickTableView::componentComplete
 // address: 0x3681f8

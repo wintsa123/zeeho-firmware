@@ -1,3 +1,4 @@
+// 功能：直接返回常量 3。
 // rea decompile_all
 // name: CsrMessageCsrUint8Sizeof
 // address: 0x53337c

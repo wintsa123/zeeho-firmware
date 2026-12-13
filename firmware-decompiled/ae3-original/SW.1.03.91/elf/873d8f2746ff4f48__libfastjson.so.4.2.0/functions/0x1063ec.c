@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bsearch。
 // rea decompile_all
 // name: FUN_001063ec
 // address: 0x1063ec

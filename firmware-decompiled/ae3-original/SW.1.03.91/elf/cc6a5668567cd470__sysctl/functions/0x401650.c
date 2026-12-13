@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glob64。
 // rea decompile_all
 // name: <EXTERNAL>::glob64
 // address: 0x401650

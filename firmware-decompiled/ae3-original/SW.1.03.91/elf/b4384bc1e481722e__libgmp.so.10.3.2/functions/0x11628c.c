@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(param_1 + 4) < 2 的值。
 // rea decompile_all
 // name: __gmpz_fits_ulong_p
 // address: 0x11628c

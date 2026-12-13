@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_beg_of_line、rl_digit_argument 的调用。
 // rea decompile_all
 // name: rl_vi_arg_digit
 // address: 0x11a45c

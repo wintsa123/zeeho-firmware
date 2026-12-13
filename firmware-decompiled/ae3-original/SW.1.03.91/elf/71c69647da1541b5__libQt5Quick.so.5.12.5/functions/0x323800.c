@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 rightMarginChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::rightMarginChanged
 // address: 0x323800

@@ -1,3 +1,4 @@
+// 功能：HttpClientUtil：读取 FloatFromJson。
 // rea decompile_all
 // name: mmi::utils::HttpClientUtil::getFloatFromJson
 // address: 0x12c080

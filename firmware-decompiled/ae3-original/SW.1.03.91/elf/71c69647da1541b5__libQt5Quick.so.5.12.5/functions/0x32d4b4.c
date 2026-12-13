@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlComponent::status 的调用。
 // rea decompile_all
 // name: QQuickView::status
 // address: 0x32d4b4

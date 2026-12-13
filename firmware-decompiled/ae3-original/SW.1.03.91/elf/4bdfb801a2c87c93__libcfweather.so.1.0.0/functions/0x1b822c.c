@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,unsigned_char*,unsigned_char>
 // address: 0x1b822c

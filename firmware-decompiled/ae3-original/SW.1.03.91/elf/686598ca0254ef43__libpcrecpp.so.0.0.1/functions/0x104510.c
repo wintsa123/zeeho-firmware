@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TryMatch、std::__cxx11::string::erase 的调用。
 // rea decompile_all
 // name: pcrecpp::RE::Extract
 // address: 0x104510

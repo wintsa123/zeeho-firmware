@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 subGetBitsCount、subSkipBits 的调用。
 // rea decompile_all
 // name: subAlignGetBits
 // address: 0x103d24

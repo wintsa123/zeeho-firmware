@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::setCulled、SUB81 的调用。
 // rea decompile_all
 // name: QQuickTabBar::itemAdded
 // address: 0x1d0664

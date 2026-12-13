@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bidiReorder。
 // rea decompile_all
 // name: QTextEngine::bidiReorder
 // address: 0x1e22e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Node::getNext 的调用。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::empty
 // address: 0x1083c0

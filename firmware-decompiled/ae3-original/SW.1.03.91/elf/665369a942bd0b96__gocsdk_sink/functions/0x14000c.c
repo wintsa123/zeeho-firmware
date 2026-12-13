@@ -1,3 +1,4 @@
+// 功能：发送 set_current_player。
 // rea decompile_all
 // name: send_set_current_player
 // address: 0x14000c

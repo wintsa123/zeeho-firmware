@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupLog。
 // rea decompile_all
 // name: mmi::log::StatCollector::cleanupLog
 // address: 0x161c00

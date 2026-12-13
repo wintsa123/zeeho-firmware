@@ -1,3 +1,4 @@
+// 功能：将调用转交给 status。
 // rea decompile_all
 // name: QQuickShape::status
 // address: 0x111d00

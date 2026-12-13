@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: libusb_free_ss_endpoint_companion_descriptor
 // address: 0x107214

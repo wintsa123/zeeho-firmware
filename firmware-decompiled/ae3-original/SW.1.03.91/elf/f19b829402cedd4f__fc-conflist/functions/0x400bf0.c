@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcConfigFileInfoIterInit。
 // rea decompile_all
 // name: <EXTERNAL>::FcConfigFileInfoIterInit
 // address: 0x400bf0

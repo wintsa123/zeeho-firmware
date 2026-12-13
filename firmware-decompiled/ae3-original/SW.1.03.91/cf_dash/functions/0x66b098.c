@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 SystemInfoPage 日志“registerObserver m_systemInfoObserver success”。
 // rea decompile_all
 // name: FUN_0066b098
 // address: 0x66b098

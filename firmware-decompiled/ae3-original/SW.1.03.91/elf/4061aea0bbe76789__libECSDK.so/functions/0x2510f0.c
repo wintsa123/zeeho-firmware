@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、std::__cxx11::string::_M_assign 的调用。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::reportLicenseAuthSuccess
 // address: 0x2510f0

@@ -1,3 +1,4 @@
+// 功能：QOpenGLVertexArrayObject：判断是否为 Created。
 // rea decompile_all
 // name: QOpenGLVertexArrayObject::isCreated
 // address: 0x3b3170

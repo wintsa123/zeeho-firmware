@@ -1,3 +1,4 @@
+// 功能：将调用转交给 i2d_int_dhx，不传入参数。
 // rea decompile_all
 // name: i2d_int_dhx
 // address: 0x18fba0

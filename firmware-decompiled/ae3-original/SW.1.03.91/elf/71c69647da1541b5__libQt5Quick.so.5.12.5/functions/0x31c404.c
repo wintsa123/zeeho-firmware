@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x1ac) 的值。
 // rea decompile_all
 // name: QQuickImage::horizontalAlignment
 // address: 0x31c404

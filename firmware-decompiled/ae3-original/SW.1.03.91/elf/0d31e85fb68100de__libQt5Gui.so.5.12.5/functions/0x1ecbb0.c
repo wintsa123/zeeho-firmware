@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_isExtendedRadialGradient。
 // rea decompile_all
 // name: qt_isExtendedRadialGradient
 // address: 0x1ecbb0

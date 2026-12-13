@@ -1,3 +1,4 @@
+// 功能：构造 implementation_type 对象。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service<asio::local::stream_protocol>::implementation_type::implementation_type
 // address: 0x1e3120

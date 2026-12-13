@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_out_of_range_fmt、ECSDK_MARKUP::CMarkup::UnescapeText_abi_cxx11_ 的调用。
 // rea decompile_all
 // name: FUN_0031715c
 // address: 0x31715c

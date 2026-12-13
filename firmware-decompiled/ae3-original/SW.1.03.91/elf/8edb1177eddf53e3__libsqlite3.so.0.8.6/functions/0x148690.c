@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sqlite3_vtab_collation。
 // rea decompile_all
 // name: FUN_00148690
 // address: 0x148690

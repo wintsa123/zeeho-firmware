@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nxp_reset_prop，不传入参数。
 // rea decompile_all
 // name: nxp_reset_prop
 // address: 0x10cb10

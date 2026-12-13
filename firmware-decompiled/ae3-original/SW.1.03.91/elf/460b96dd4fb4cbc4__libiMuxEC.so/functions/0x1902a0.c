@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_enc_init。
 // rea decompile_all
 // name: asn1_enc_init
 // address: 0x1902a0

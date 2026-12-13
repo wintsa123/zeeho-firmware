@@ -1,3 +1,4 @@
+// 功能：QPlatformFontDatabase：注册 QPF2Font。
 // rea decompile_all
 // name: QPlatformFontDatabase::registerQPF2Font
 // address: 0x2d3cfc

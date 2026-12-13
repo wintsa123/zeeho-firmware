@@ -1,3 +1,4 @@
+// 功能：启动 Activate。
 // rea decompile_all
 // name: startActivate
 // address: 0x23e870

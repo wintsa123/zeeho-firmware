@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_volume_up。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_volume_up
 // address: 0x11acf0

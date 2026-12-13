@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：解析 LocationInfo。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::parseLocationInfo
 // address: 0x1829a0

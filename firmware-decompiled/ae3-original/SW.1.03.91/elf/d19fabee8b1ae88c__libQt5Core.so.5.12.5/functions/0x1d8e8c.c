@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDateTime、isValid 的调用。
 // rea decompile_all
 // name: QDateTime::toTimeSpec
 // address: 0x1d8e8c

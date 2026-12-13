@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、strncmp 的调用。
 // rea decompile_all
 // name: _snd_dev_get_device
 // address: 0x104b08

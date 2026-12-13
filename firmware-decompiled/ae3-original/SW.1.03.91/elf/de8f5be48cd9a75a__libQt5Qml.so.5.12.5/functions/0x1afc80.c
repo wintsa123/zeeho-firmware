@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateHeader，不传入参数。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::generateHeader
 // address: 0x1afc80

@@ -1,3 +1,4 @@
+// 功能：QQmlDirParser：检查是否具有 Error。
 // rea decompile_all
 // name: QQmlDirParser::hasError
 // address: 0x31ede4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::markContentsDirty。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::markContentsDirty
 // address: 0x211bc0

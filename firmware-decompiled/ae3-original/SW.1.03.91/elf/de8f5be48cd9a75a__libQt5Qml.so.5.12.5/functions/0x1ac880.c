@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupScarceResources。
 // rea decompile_all
 // name: QQmlEnginePrivate::cleanupScarceResources
 // address: 0x1ac880

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextEngine::calculateTabWidth。
 // rea decompile_all
 // name: FUN_002904c8
 // address: 0x2904c8

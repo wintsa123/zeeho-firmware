@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 param_1 + 0x388 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_0010b350
 // address: 0x10b350

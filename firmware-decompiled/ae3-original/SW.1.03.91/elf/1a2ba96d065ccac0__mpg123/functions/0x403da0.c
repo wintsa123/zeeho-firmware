@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_index_64。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_index_64
 // address: 0x403da0

@@ -1,3 +1,4 @@
+// 功能：unordered_map：查找指定内容。
 // rea decompile_all
 // name: std::unordered_map<unsigned_char,std::shared_ptr<mmi::password::IVerifyCallback>,std::hash<unsigned_char>,std::equal_to<unsigned_char>,std::allocator<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>>>::find
 // address: 0x134b90

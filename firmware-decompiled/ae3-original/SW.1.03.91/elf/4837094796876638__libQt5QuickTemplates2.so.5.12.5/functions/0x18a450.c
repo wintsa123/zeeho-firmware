@@ -1,3 +1,4 @@
+// 功能：QQuickDelayButton：设置 Progress。
 // rea decompile_all
 // name: QQuickDelayButton::setProgress
 // address: 0x18a450

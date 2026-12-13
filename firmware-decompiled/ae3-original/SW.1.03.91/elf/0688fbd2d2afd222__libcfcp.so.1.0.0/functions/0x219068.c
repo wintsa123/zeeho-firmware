@@ -1,3 +1,4 @@
+// 功能：CpManager：清除 Cache。
 // rea decompile_all
 // name: mmi::cp::CpManager::clearCache
 // address: 0x219068

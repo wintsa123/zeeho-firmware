@@ -1,3 +1,4 @@
+// 功能：处理 MapcDisconnectInd。
 // rea decompile_all
 // name: handleMapcDisconnectInd
 // address: 0x245420

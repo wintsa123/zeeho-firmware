@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtObexGetImgDescriptorOffset，不传入参数。
 // rea decompile_all
 // name: CsrBtObexGetImgDescriptorOffset
 // address: 0x2387c0

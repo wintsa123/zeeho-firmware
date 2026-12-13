@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentOrientation。
 // rea decompile_all
 // name: QWindow::contentOrientation
 // address: 0x1ef2f0

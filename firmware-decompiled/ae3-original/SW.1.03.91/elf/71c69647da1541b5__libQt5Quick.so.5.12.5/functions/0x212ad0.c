@@ -1,3 +1,4 @@
+// 功能：将调用转交给 interpolate。
 // rea decompile_all
 // name: QQuickPath::interpolate
 // address: 0x212ad0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_cxx::__ops::__iter_equals_val<unsigned_int_const>
 // address: 0x1b3010

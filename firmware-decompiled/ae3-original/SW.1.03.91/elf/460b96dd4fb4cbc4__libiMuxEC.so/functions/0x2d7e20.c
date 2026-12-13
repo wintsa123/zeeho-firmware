@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_num_bits、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: EC_POINT_bn2point
 // address: 0x2d7e20

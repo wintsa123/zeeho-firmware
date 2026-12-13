@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::left 的调用。
 // rea decompile_all
 // name: QSettings::group
 // address: 0x286844

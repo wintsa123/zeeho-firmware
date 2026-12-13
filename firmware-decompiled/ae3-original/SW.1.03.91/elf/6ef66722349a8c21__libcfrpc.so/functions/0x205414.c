@@ -1,3 +1,4 @@
+// 功能：构造 thread_info_base 对象。
 // rea decompile_all
 // name: asio::detail::thread_info_base::thread_info_base
 // address: 0x205414

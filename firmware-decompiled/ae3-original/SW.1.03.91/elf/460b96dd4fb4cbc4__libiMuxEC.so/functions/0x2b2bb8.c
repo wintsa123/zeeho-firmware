@@ -1,3 +1,4 @@
+// 功能：将 meth 写入 DAT_00360558。
 // rea decompile_all
 // name: DSO_set_default_method
 // address: 0x2b2bb8

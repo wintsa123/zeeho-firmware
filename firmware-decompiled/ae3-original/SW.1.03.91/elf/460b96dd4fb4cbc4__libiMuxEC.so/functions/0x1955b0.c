@@ -1,3 +1,4 @@
+// 功能：调用 d2i_X509_PUBKEY 并返回其结果。
 // rea decompile_all
 // name: d2i_X509_PUBKEY
 // address: 0x1955b0

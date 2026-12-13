@@ -1,3 +1,4 @@
+// 功能：将调用转交给 data。
 // rea decompile_all
 // name: asio::const_buffer::data
 // address: 0x1e3e40

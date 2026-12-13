@@ -1,3 +1,4 @@
+// 功能：ECSDKOTAManagerImpl：初始化 OtaReqFile。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManagerImpl::initOtaReqFile
 // address: 0x1365b0

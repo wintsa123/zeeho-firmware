@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_buf_size、pthread_getspecific 的调用。
 // rea decompile_all
 // name: FUN_00111b04
 // address: 0x111b04

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromString。
 // rea decompile_all
 // name: QDateTimeParser::fromString
 // address: 0x18a740

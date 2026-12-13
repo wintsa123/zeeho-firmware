@@ -1,3 +1,4 @@
+// 功能：处理 SppActivateCfm。
 // rea decompile_all
 // name: handleSppActivateCfm
 // address: 0x23d4e0

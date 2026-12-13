@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_escdelay_sp。
 // rea decompile_all
 // name: get_escdelay
 // address: 0x11829c

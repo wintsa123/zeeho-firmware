@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTumbler::currentIndex。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTumbler::currentIndex
 // address: 0x118100

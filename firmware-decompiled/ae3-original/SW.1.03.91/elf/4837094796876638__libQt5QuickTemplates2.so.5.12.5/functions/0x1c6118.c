@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickSpinButton::indicator、QQuickItem::isEnabled 的调用。
 // rea decompile_all
 // name: FUN_001c6118
 // address: 0x1c6118

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy_a<std::move_iterator<std::weak_ptr<mmi::notification::INotificationListener2>*>,std::weak_ptr<mmi::notification::INotificationListener2>*,std::weak_ptr<mmi::notification::INotificationListener2>>
 // address: 0x1a9a84

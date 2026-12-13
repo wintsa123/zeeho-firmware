@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_is_dtls。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_is_dtls
 // address: 0x41d4d0

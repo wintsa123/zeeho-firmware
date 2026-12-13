@@ -1,3 +1,4 @@
+// 功能：构造 CfSqliteStorage 对象。
 // rea decompile_all
 // name: mmi::utils::CfSqliteStorage::CfSqliteStorage
 // address: 0x11bff0

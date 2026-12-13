@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar9 + 0x10 处的函数指针间接调用。
 // rea decompile_all
 // name: std::__cxx11::_List_base<std::pair<int,std::vector<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>>>,std::allocator<std::pair<int,std::vector<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>>>>>::_M_clear
 // address: 0x26e588

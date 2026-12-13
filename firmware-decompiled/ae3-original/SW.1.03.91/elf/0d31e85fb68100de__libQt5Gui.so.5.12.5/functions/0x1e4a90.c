@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_screenDestroyed。
 // rea decompile_all
 // name: QOpenGLContextPrivate::_q_screenDestroyed
 // address: 0x1e4a90

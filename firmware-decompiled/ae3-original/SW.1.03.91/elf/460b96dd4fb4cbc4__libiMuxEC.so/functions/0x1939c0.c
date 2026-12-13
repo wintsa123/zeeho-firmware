@@ -1,3 +1,4 @@
+// 功能：将调用转交给 node_first_child，不传入参数。
 // rea decompile_all
 // name: node_first_child
 // address: 0x1939c0

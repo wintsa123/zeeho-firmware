@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_sign。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_sign
 // address: 0x41a500

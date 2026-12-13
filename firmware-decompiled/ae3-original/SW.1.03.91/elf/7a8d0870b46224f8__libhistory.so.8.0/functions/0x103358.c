@@ -1,3 +1,4 @@
+// 功能：清除 history。
 // rea decompile_all
 // name: clear_history
 // address: 0x103358

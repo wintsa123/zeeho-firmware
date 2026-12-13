@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightResizeVelocityChanged。
 // rea decompile_all
 // name: QQuickListView::highlightResizeVelocityChanged
 // address: 0x2096d0

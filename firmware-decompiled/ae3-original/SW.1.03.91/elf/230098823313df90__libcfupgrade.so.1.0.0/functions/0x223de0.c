@@ -1,3 +1,4 @@
+// 功能：将调用转交给 packMessage。
 // rea decompile_all
 // name: RS485Device::packMessage
 // address: 0x223de0

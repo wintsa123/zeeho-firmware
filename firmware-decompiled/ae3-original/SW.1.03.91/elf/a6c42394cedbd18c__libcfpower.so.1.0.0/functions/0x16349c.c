@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 function 的调用。
 // rea decompile_all
 // name: std::_Destroy<std::function<void(mmi::power::sys_power_state_t_const&)>>
 // address: 0x16349c

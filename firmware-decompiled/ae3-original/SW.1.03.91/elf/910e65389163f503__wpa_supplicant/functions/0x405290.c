@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nla_parse_nested。
 // rea decompile_all
 // name: <EXTERNAL>::nla_parse_nested
 // address: 0x405290

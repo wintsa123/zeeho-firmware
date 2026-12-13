@@ -1,3 +1,4 @@
+// 功能：QShaderFormat：设置 Api。
 // rea decompile_all
 // name: QShaderFormat::setApi
 // address: 0x386c84

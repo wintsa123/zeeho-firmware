@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002ea3f4、FUN_002e923c。
 // rea decompile_all
 // name: QObjectPrivate::cleanConnectionLists
 // address: 0x2e6210

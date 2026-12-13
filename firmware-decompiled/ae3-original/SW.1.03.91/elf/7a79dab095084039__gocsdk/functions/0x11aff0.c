@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gbts_version。
 // rea decompile_all
 // name: <EXTERNAL>::gbts_version
 // address: 0x11aff0

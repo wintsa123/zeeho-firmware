@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::setBlueF。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::setBlueF
 // address: 0x118450

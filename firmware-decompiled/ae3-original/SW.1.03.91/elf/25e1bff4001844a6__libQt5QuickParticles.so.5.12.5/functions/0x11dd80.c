@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：发出 Particle。
 // rea decompile_all
 // name: QQuickParticleSystem::emitParticle
 // address: 0x11dd80

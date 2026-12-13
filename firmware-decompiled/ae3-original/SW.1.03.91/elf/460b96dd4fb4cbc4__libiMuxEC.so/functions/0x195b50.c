@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OBJ_NAME_do_all_sorted。
 // rea decompile_all
 // name: OBJ_NAME_do_all_sorted
 // address: 0x195b50

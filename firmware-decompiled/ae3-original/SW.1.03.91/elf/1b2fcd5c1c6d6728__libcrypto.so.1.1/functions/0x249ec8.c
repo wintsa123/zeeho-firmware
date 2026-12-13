@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_DRBG_free、CRYPTO_THREAD_cleanup_local 的调用。
 // rea decompile_all
 // name: FUN_00249ec8
 // address: 0x249ec8

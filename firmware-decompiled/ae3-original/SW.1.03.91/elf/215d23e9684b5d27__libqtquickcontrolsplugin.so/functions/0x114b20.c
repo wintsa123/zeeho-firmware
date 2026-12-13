@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QIcon::operator.cast.to.QVariant。
 // rea decompile_all
 // name: <EXTERNAL>::QIcon::operator.cast.to.QVariant
 // address: 0x114b20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_handle_data_sign_req、CsrPmemFree 的调用。
 // rea decompile_all
 // name: sm_data_unsign_key_returned
 // address: 0x4d7ac0

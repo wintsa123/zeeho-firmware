@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_sha1_compress，不传入参数。
 // rea decompile_all
 // name: _nettle_sha1_compress
 // address: 0x109170

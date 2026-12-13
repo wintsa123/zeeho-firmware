@@ -1,3 +1,4 @@
+// 功能：new_allocator：返回可容纳的最大元素数。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Sp_counted_ptr_inplace<mmi::net::NetRpcClientListener,std::allocator<mmi::net::NetRpcClientListener>,(__gnu_cxx::_Lock_policy)2>>::max_size
 // address: 0x1630d0

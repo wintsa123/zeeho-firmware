@@ -1,3 +1,4 @@
+// 功能：构造 QPalette 对象。
 // rea decompile_all
 // name: QPalette::QPalette
 // address: 0x1e63a0

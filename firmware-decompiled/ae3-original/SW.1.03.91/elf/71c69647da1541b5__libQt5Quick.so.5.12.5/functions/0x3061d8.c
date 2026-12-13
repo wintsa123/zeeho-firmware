@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：更新 Layout。
 // rea decompile_all
 // name: QQuickTextInputPrivate::updateLayout
 // address: 0x3061d8

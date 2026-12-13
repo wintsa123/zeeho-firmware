@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint)*(ushort *)(param_1 + 2) * 3 的值。
 // rea decompile_all
 // name: nettle_ecc_size_j
 // address: 0x112754

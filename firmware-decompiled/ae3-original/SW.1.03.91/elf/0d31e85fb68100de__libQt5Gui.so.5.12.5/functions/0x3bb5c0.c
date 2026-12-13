@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 MipBaseLevel。
 // rea decompile_all
 // name: QOpenGLTexture::setMipBaseLevel
 // address: 0x3bb5c0

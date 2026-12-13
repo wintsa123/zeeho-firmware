@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_msbc_is_init。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_msbc_is_init
 // address: 0x11ad70

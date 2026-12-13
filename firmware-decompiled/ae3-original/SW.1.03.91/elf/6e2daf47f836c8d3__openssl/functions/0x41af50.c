@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_sock_should_retry。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_sock_should_retry
 // address: 0x41af50

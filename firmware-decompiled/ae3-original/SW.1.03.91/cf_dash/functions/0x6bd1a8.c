@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_006bd100。
 // rea decompile_all
 // name: QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<long_long>,true>::Construct
 // address: 0x6bd1a8

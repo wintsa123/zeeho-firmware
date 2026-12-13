@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fjson_object_dump。
 // rea decompile_all
 // name: fjson_object_size
 // address: 0x10417c

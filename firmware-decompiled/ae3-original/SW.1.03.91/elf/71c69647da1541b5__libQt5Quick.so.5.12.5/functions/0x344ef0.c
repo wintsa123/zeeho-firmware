@@ -1,3 +1,4 @@
+// 功能：读取 QQuickWindowAttached 的宽度。
 // rea decompile_all
 // name: QQuickWindowAttached::width
 // address: 0x344ef0

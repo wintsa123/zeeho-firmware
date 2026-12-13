@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 poptPrintUsage。
 // rea decompile_all
 // name: FUN_0010702c
 // address: 0x10702c

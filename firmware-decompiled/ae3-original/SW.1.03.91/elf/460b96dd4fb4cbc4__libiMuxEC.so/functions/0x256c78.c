@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 pAVar1 偏移 8 处的操作。
 // rea decompile_all
 // name: asn1_enc_init
 // address: 0x256c78

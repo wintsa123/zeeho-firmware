@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QReadWriteLock::lockForRead 的调用。
 // rea decompile_all
 // name: FUN_002cc9fc
 // address: 0x2cc9fc

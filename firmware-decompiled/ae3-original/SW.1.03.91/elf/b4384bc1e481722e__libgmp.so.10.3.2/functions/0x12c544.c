@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_assert_fail、__gmpn_divrem_1 的调用。
 // rea decompile_all
 // name: __gmpn_tdiv_qr
 // address: 0x12c544

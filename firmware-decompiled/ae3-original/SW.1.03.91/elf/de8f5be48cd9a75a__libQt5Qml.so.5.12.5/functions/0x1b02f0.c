@@ -1,3 +1,4 @@
+// 功能：Lexer：设置 Code。
 // rea decompile_all
 // name: QQmlJS::Lexer::setCode
 // address: 0x1b02f0

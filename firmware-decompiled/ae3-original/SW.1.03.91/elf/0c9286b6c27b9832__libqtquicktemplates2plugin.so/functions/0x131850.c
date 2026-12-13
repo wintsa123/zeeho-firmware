@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::marginsChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::marginsChange
 // address: 0x131850

@@ -1,3 +1,4 @@
+// 功能：QQmlListModel：设置 DynamicRoles。
 // rea decompile_all
 // name: QQmlListModel::setDynamicRoles
 // address: 0x33fd50

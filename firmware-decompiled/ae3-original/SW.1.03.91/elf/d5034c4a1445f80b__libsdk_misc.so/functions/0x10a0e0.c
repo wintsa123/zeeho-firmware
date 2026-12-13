@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mq_receive。
 // rea decompile_all
 // name: <EXTERNAL>::mq_receive
 // address: 0x10a0e0

@@ -1,3 +1,4 @@
+// 功能：DownloadProgressAggregator：处理 Progress 事件。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::onProgress
 // address: 0x2d83b4

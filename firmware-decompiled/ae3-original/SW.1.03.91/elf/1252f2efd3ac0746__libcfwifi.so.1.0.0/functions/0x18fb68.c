@@ -1,3 +1,4 @@
+// 功能：构造 WiFiRpcRequestHandler 对象。
 // rea decompile_all
 // name: mmi::wifi::WiFiRpcRequestHandler::WiFiRpcRequestHandler
 // address: 0x18fb68

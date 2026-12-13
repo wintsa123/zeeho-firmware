@@ -1,3 +1,4 @@
+// 功能：返回表达式 POPCOUNT(param_1[1]) + POPCOUNT(*param_1) 的值。
 // rea decompile_all
 // name: FUN_00400e3c
 // address: 0x400e3c

@@ -1,3 +1,4 @@
+// 功能：QRegularExpression：设置 PatternOptions。
 // rea decompile_all
 // name: QRegularExpression::setPatternOptions
 // address: 0x185ba0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontEngine::hasUnreliableGlyphOutline。
 // rea decompile_all
 // name: <EXTERNAL>::QFontEngine::hasUnreliableGlyphOutline
 // address: 0x116dd0

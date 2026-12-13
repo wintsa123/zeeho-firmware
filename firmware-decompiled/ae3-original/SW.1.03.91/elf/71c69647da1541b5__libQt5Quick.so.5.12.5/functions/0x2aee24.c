@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 rotationChanged 信号。
 // rea decompile_all
 // name: QQuickItem::rotationChanged
 // address: 0x2aee24

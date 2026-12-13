@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImageBase 的 sourceSizeChanged 信号。
 // rea decompile_all
 // name: QQuickImageBase::sourceSizeChanged
 // address: 0x31a228

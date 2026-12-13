@@ -1,3 +1,4 @@
+// 功能：QPalette：执行赋值操作。
 // rea decompile_all
 // name: QPalette::operator=
 // address: 0x1e9fc0

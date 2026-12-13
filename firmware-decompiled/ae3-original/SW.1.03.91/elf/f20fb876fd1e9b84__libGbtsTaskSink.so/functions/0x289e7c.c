@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、Nvs_Init 的调用。
 // rea decompile_all
 // name: CsrBtHidhAppInit
 // address: 0x289e7c

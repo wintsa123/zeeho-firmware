@@ -1,3 +1,4 @@
+// 功能：析构 reactive_socket_service 对象。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service<asio::local::stream_protocol>::~reactive_socket_service
 // address: 0x2299b4

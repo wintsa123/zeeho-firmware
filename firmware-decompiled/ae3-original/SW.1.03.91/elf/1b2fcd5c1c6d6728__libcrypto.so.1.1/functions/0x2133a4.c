@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_load_ERR_strings 的调用。
 // rea decompile_all
 // name: ERR_load_strings_const
 // address: 0x2133a4

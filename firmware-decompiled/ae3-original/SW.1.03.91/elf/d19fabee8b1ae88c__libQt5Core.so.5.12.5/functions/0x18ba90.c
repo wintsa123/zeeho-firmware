@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentLoop。
 // rea decompile_all
 // name: QAbstractAnimation::currentLoop
 // address: 0x18ba90

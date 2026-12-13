@@ -1,3 +1,4 @@
+// 功能：解引用 __normal_iterator 以访问所指对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::function<void(mmi::mmi_error_t)>*,std::vector<std::function<void(mmi::mmi_error_t)>,std::allocator<std::function<void(mmi::mmi_error_t)>>>>::operator*
 // address: 0x12d324

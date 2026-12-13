@@ -1,3 +1,4 @@
+// 功能：QEglFSCursor：绘制 OnScreen。
 // rea decompile_all
 // name: QEglFSCursor::paintOnScreen
 // address: 0x125bd0

@@ -1,3 +1,4 @@
+// 功能：解引用 move_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::move_iterator<std::vector<S19Segment,std::allocator<S19Segment>>*>::operator*
 // address: 0x21fb00

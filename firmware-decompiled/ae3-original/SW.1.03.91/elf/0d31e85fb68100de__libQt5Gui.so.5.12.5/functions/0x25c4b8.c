@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QIconLoader::ensureInitialized。
 // rea decompile_all
 // name: FUN_0025c4b8
 // address: 0x25c4b8

@@ -1,3 +1,4 @@
+// 功能：RuntimeHelpers：转换 ToString。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::convertToString
 // address: 0x1b2d30

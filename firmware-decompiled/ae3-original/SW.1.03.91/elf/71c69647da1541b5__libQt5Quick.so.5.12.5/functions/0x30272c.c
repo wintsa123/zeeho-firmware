@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 passwordCharacterChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::passwordCharacterChanged
 // address: 0x30272c

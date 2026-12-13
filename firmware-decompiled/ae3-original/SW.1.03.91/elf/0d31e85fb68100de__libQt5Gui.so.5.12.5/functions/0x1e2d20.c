@@ -1,3 +1,4 @@
+// 功能：将调用转交给 originValue。
 // rea decompile_all
 // name: QCss::Declaration::originValue
 // address: 0x1e2d20

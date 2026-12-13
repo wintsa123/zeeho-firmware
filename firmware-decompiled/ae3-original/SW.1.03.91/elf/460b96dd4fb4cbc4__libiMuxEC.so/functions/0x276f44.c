@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_num、sk_pop 的调用。
 // rea decompile_all
 // name: FUN_00276f44
 // address: 0x276f44

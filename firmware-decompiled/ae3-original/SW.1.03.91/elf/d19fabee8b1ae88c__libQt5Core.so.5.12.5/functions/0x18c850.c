@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compact。
 // rea decompile_all
 // name: QJsonObject::compact
 // address: 0x18c850

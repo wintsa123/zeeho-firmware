@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adaptive_ref_pic_marking_mode，不传入参数。
 // rea decompile_all
 // name: adaptive_ref_pic_marking_mode
 // address: 0x1057f0

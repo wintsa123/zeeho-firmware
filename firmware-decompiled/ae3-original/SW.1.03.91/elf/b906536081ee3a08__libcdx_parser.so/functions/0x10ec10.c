@@ -1,3 +1,4 @@
+// 功能：调用 MovReadSample 并返回其结果。
 // rea decompile_all
 // name: MovReadSample
 // address: 0x10ec10

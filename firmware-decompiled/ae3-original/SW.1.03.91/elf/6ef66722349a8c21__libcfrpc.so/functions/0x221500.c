@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::config_from_concurrency_hint_service>>::destroy<asio::detail::config_from_concurrency_hint_service>
 // address: 0x221500

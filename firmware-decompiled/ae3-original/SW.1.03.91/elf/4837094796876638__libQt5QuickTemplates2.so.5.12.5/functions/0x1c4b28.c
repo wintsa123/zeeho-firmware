@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::implicitWidth 的调用。
 // rea decompile_all
 // name: QQuickSlider::implicitHandleWidth
 // address: 0x1c4b28

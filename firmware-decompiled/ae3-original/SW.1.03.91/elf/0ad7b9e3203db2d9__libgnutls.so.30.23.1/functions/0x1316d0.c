@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_dtls_set_timeouts，不传入参数。
 // rea decompile_all
 // name: gnutls_dtls_set_timeouts
 // address: 0x1316d0

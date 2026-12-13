@@ -1,3 +1,4 @@
+// 功能：QShaderFormat：设置 Version。
 // rea decompile_all
 // name: QShaderFormat::setVersion
 // address: 0x1e0360

@@ -1,3 +1,4 @@
+// 功能：禁用 Encoder。
 // rea decompile_all
 // name: disableEncoder
 // address: 0x1037b4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::settings::ISettingsObserver>,std::weak_ptr<mmi::settings::ISettingsObserver>>
 // address: 0x18efb0

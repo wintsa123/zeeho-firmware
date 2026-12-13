@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_home_terminfo、strlen 的调用。
 // rea decompile_all
 // name: _nc_first_db
 // address: 0x12648c

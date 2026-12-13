@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
 // rea decompile_all
 // name: ns_makecanon
 // address: 0x10c618

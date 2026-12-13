@@ -1,3 +1,4 @@
+// 功能：CameraParameters：读取 PreviewFormat。
 // rea decompile_all
 // name: android::CameraParameters::getPreviewFormat
 // address: 0x13901c

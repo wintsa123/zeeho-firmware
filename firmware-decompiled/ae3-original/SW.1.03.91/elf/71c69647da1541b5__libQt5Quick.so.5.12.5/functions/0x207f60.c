@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QHashedString::compare。
 // rea decompile_all
 // name: <EXTERNAL>::QHashedString::compare
 // address: 0x207f60

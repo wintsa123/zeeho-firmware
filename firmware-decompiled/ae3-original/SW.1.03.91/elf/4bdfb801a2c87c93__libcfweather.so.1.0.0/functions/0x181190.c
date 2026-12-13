@@ -1,3 +1,4 @@
+// 功能：WeatherInfoSerializer：追加 String。
 // rea decompile_all
 // name: mmi::weather::WeatherInfoSerializer::appendString
 // address: 0x181190

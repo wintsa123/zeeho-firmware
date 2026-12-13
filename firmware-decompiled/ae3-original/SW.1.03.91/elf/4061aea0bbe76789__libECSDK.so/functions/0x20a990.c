@@ -1,3 +1,4 @@
+// 功能：析构 DataService 对象。
 // rea decompile_all
 // name: CarbitECSDK::DataService::~DataService
 // address: 0x20a990

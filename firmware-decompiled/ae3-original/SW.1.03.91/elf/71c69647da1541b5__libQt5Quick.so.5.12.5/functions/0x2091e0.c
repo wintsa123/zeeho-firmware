@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightPadding。
 // rea decompile_all
 // name: QQuickBasePositioner::rightPadding
 // address: 0x2091e0

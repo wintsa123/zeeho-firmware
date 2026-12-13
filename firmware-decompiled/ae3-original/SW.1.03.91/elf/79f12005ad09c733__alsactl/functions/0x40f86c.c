@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_elem_id_get_interface、snd_ctl_elem_id_get_index 的调用。
 // rea decompile_all
 // name: FUN_0040f86c
 // address: 0x40f86c

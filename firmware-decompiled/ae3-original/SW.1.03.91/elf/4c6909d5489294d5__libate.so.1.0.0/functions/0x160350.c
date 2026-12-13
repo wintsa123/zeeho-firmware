@@ -1,3 +1,4 @@
+// 功能：构造 move_iterator 对象。
 // rea decompile_all
 // name: std::move_iterator<std::function<void(mmi::wifi::P2pGoProfile_const&)>*>::move_iterator
 // address: 0x160350

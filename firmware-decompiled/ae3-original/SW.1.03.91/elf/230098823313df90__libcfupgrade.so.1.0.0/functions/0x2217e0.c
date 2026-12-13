@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<std::__cxx11::string_const,int>::~pair
 // address: 0x2217e0

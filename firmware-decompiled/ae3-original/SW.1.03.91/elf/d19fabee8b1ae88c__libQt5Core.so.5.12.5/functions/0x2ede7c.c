@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002ed800。
 // rea decompile_all
 // name: QTranslator::translate
 // address: 0x2ede7c

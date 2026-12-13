@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_mul_n、__gmpn_add_n 的调用。
 // rea decompile_all
 // name: __gmpn_bc_mulmod_bnm1
 // address: 0x13c080

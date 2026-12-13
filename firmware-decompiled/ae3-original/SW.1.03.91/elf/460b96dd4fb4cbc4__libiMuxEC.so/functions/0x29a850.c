@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x40 处的字段。
 // rea decompile_all
 // name: BN_BLINDING_get_flags
 // address: 0x29a850

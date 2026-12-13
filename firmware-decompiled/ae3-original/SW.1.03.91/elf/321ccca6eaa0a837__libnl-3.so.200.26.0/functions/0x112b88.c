@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_object_diff64 的调用。
 // rea decompile_all
 // name: nl_object_diff
 // address: 0x112b88

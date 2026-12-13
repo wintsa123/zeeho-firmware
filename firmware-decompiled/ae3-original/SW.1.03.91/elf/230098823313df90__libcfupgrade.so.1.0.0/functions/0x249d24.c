@@ -1,3 +1,4 @@
+// 功能：UpgradeDetailInfo：执行赋值操作。
 // rea decompile_all
 // name: UpgradeDetailInfo::operator=
 // address: 0x249d24

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 execCleanup。
 // rea decompile_all
 // name: QCoreApplicationPrivate::execCleanup
 // address: 0x18e170

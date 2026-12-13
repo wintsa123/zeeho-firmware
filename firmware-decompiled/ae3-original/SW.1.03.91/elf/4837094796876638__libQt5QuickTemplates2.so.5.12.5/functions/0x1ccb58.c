@@ -1,3 +1,4 @@
+// 功能：QQuickSwipe：设置 Complete。
 // rea decompile_all
 // name: QQuickSwipe::setComplete
 // address: 0x1ccb58

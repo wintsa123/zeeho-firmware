@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_auth_server_get_type、gnutls_auth_client_get_type 的调用。
 // rea decompile_all
 // name: FUN_0013d9fc
 // address: 0x13d9fc

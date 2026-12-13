@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mdiaGetMdhdTagSize、mdiaGetHdlrTagSize 的调用。
 // rea decompile_all
 // name: trakGetMdiaTagSize
 // address: 0x10b3a4

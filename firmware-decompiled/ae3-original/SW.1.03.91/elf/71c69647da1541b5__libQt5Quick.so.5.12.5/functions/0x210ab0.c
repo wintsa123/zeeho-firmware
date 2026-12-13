@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dragStarted。
 // rea decompile_all
 // name: QQuickFlickable::dragStarted
 // address: 0x210ab0

@@ -1,3 +1,4 @@
+// 功能：处理 SetHoldLastPicture。
 // rea decompile_all
 // name: handleSetHoldLastPicture
 // address: 0x122dc8

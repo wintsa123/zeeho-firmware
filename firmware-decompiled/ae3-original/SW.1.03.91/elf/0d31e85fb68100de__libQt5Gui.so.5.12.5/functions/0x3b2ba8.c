@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined8 **)(this + 8) 的值。
 // rea decompile_all
 // name: QAbstractOpenGLFunctions::owningContext
 // address: 0x3b2ba8

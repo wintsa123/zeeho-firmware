@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_send_modem_status_req 的调用。
 // rea decompile_all
 // name: rfc_af_client_msc_request
 // address: 0x4f5a04

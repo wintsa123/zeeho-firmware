@@ -1,3 +1,4 @@
+// 功能：读取 WeekdayNbr。
 // rea decompile_all
 // name: getWeekdayNbr
 // address: 0x128d58

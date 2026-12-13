@@ -1,3 +1,4 @@
+// 功能：析构 QQuickAttachedObject 对象。
 // rea decompile_all
 // name: QQuickAttachedObject::~QQuickAttachedObject
 // address: 0x117910

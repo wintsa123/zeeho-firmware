@@ -1,3 +1,4 @@
+// 功能：将调用转交给 logic_error::what。
 // rea decompile_all
 // name: std::future_error::what
 // address: 0x1d85cc

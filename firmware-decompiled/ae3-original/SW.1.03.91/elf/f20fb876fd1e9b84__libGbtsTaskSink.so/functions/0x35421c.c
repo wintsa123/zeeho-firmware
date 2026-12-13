@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrFileTell 的调用。
 // rea decompile_all
 // name: CsrBtFtell
 // address: 0x35421c

@@ -1,3 +1,4 @@
+// 功能：调用 decode 并返回其结果。
 // rea decompile_all
 // name: NetlinkEvent::decode
 // address: 0x105040

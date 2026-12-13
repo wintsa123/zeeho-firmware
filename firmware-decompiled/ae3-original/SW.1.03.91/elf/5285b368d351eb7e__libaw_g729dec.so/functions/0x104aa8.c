@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioG729L_mult
 // address: 0x104aa8

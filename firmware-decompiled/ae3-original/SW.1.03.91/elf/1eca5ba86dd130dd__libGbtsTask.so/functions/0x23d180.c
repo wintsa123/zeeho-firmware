@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdSendReadServiceRecordInd，不传入参数。
 // rea decompile_all
 // name: CsrBtSdSendReadServiceRecordInd
 // address: 0x23d180

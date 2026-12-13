@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BaseCompQuit、pthread_join 的调用。
 // rea decompile_all
 // name: AudioDecCompDestroy
 // address: 0x1085dc

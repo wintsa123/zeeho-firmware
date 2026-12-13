@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x40。
 // rea decompile_all
 // name: rtnl_link_set_stat
 // address: 0x127f50

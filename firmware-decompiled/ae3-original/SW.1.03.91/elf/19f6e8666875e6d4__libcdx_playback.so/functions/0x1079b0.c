@@ -1,3 +1,4 @@
+// 功能：调用 PlayerPause 并返回其结果。
 // rea decompile_all
 // name: PlayerPause
 // address: 0x1079b0

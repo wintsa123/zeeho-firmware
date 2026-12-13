@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 yyparse。
 // rea decompile_all
 // name: FUN_0041d890
 // address: 0x41d890

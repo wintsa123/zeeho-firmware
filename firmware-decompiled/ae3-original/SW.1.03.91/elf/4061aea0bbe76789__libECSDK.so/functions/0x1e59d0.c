@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_set_transport，不传入参数。
 // rea decompile_all
 // name: adb_set_transport
 // address: 0x1e59d0

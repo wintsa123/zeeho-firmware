@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 movementStarted 信号。
 // rea decompile_all
 // name: QQuickPathView::movementStarted
 // address: 0x36a0e0

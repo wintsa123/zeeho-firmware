@@ -1,3 +1,4 @@
+// 功能：构造 IRLoader 对象。
 // rea decompile_all
 // name: QmlIR::IRLoader::IRLoader
 // address: 0x1f0478

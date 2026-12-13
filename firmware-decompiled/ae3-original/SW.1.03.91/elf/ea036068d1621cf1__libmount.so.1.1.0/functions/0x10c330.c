@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_fstype_is_netfs，不传入参数。
 // rea decompile_all
 // name: mnt_fstype_is_netfs
 // address: 0x10c330

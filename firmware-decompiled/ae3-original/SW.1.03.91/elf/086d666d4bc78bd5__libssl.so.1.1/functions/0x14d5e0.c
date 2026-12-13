@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_new、EVP_PKEY_get1_tls_encodedpoint 的调用。
 // rea decompile_all
 // name: FUN_0014d5e0
 // address: 0x14d5e0

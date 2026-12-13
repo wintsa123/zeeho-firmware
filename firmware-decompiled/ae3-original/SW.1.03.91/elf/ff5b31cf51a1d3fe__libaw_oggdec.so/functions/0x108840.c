@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGG_ilog 的调用。
 // rea decompile_all
 // name: AudioOGG_book_maptype1_quantvals
 // address: 0x108840

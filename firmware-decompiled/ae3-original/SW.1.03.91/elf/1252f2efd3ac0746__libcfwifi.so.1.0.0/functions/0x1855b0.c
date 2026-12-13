@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<mmi::wifi::WiFiMode>
 // address: 0x1855b0

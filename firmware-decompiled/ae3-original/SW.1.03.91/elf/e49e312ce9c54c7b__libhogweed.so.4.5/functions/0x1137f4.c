@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_ecc_mod_mul、_nettle_ecc_mod_add 的调用。
 // rea decompile_all
 // name: _nettle_ecc_add_ehh
 // address: 0x1137f4

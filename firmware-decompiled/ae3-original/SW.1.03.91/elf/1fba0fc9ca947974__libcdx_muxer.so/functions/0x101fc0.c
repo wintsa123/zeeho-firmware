@@ -1,3 +1,4 @@
+// 功能：调用 DeinitFsSimpleCache 并返回其结果。
 // rea decompile_all
 // name: DeinitFsSimpleCache
 // address: 0x101fc0

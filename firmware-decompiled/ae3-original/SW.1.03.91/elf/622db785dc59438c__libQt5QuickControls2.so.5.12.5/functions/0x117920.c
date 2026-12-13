@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QtPrivate::QStringList_removeDuplicates。
 // rea decompile_all
 // name: <EXTERNAL>::QtPrivate::QStringList_removeDuplicates
 // address: 0x117920

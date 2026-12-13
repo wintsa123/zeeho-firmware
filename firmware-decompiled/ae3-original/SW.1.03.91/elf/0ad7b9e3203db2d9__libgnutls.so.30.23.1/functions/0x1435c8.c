@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_sec_param_to_pk_bits、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_001435c8
 // address: 0x1435c8

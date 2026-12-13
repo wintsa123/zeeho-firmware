@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GOCBT_AVRCP_ControlCmd。
 // rea decompile_all
 // name: <EXTERNAL>::GOCBT_AVRCP_ControlCmd
 // address: 0x418510

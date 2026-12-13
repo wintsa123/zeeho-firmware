@@ -1,3 +1,4 @@
+// 功能：调用 freePhyFromIommu 并返回其结果。
 // rea decompile_all
 // name: freePhyFromIommu
 // address: 0x101050

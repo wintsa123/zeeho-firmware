@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_free、X509_CRL_free 的调用。
 // rea decompile_all
 // name: X509_OBJECT_free_contents
 // address: 0x2627e0

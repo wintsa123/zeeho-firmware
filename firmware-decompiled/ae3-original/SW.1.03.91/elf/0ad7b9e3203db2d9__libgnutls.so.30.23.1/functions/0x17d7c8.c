@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0017d784。
 // rea decompile_all
 // name: gnutls_psk_free_client_credentials
 // address: 0x17d7c8

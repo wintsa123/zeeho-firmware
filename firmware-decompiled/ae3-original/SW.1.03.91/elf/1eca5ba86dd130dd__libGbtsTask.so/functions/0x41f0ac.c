@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgGetFolderItemsInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgGetFolderItemsIndSer
 // address: 0x41f0ac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BKV_CountBlocks、BKV_JumpToBlock 的调用。
 // rea decompile_all
 // name: FUN_004dc57c
 // address: 0x4dc57c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 local_14 - iVar14 & 7 分派处理分支。
 // rea decompile_all
 // name: FUN_002e9fb4
 // address: 0x2e9fb4

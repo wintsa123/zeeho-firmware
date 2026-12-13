@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_snprintf、ERR_add_error_data 的调用。
 // rea decompile_all
 // name: asn1_add_error
 // address: 0x258408

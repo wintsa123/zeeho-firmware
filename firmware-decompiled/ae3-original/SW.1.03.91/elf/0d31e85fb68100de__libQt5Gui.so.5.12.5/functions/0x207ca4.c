@@ -1,3 +1,4 @@
+// 功能：调用 QScreen::refreshRateChanged 处理状态变化。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processScreenRefreshRateChange
 // address: 0x207ca4

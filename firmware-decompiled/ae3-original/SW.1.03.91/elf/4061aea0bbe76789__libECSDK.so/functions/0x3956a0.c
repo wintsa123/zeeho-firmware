@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 0x18 的值。
 // rea decompile_all
 // name: std::__cxx11::wstringstream::rdbuf
 // address: 0x3956a0

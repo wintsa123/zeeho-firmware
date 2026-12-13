@@ -1,3 +1,4 @@
+// 功能：通过函数指针 PTR_free_00161b20 转发调用。
 // rea decompile_all
 // name: curl_free
 // address: 0x11d01c

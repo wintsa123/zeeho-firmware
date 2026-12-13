@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeProvider：初始化 ValueType。
 // rea decompile_all
 // name: QQmlValueTypeProvider::initValueType
 // address: 0x30f1d8

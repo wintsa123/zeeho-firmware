@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __fxstatat64。
 // rea decompile_all
 // name: <EXTERNAL>::__fxstatat64
 // address: 0x10bf20

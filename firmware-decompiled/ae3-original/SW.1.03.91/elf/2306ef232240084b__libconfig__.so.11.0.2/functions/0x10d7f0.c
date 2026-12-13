@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_get_options。
 // rea decompile_all
 // name: libconfig::Config::getOptions
 // address: 0x10d7f0

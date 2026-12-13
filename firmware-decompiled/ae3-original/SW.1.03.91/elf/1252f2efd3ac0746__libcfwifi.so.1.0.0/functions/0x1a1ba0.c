@@ -1,3 +1,4 @@
+// 功能：析构 WiFiProfile 对象。
 // rea decompile_all
 // name: mmi::wifi::WiFiProfile::~WiFiProfile
 // address: 0x1a1ba0

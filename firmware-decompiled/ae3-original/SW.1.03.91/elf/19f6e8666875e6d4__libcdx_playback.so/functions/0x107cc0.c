@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompSetFrameRateEstimater 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompSetFrameRateEstimater
 // address: 0x107cc0

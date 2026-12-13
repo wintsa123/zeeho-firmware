@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTumbler 的 visibleItemCountChanged 信号。
 // rea decompile_all
 // name: QQuickTumbler::visibleItemCountChanged
 // address: 0x1d79f0

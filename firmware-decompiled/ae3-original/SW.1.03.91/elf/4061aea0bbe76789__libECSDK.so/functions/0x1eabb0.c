@@ -1,3 +1,4 @@
+// 功能：将调用转交给 socket_local_server，不传入参数。
 // rea decompile_all
 // name: socket_local_server
 // address: 0x1eabb0

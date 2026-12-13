@@ -1,3 +1,4 @@
+// 功能：Looper：设置 名称。
 // rea decompile_all
 // name: mmi::utils::Looper::setName
 // address: 0x1432fc

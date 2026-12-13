@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read、fjson_tokener_parse 的调用。
 // rea decompile_all
 // name: fjson_object_from_fd
 // address: 0x105d84

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetMtcSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetMtcSetting
 // address: 0x1fad90

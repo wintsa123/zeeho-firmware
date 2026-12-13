@@ -1,3 +1,4 @@
+// 功能：将调用转交给 node_next_sibling，不传入参数。
 // rea decompile_all
 // name: node_next_sibling
 // address: 0x199510

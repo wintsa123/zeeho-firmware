@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dlsym。
 // rea decompile_all
 // name: qt_linux_find_symbol_sys
 // address: 0x2c571c

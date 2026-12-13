@@ -1,3 +1,4 @@
+// 功能：将调用转交给 append。
 // rea decompile_all
 // name: QQmlListModel::append
 // address: 0x1b6500

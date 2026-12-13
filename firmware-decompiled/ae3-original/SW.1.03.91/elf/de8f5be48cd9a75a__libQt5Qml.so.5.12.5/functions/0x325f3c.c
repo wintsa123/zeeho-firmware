@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::load、QVariant::QVariant 的调用。
 // rea decompile_all
 // name: FUN_00325f3c
 // address: 0x325f3c

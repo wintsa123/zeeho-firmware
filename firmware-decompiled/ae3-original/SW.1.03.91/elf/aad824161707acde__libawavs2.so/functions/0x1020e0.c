@@ -1,3 +1,4 @@
+// 功能：调用 Avs2MallocFbmBuffer 并返回其结果。
 // rea decompile_all
 // name: Avs2MallocFbmBuffer
 // address: 0x1020e0

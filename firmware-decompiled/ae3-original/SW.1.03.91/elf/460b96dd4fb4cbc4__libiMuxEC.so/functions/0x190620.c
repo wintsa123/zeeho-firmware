@@ -1,3 +1,4 @@
+// 功能：调用 PKCS5_PBKDF2_HMAC 并返回其结果。
 // rea decompile_all
 // name: PKCS5_PBKDF2_HMAC
 // address: 0x190620

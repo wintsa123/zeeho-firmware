@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPathView::offsetChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0036e14c
 // address: 0x36e14c

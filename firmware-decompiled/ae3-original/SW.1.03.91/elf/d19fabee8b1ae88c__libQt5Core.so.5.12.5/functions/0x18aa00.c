@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 FilterRegularExpression。
 // rea decompile_all
 // name: QSortFilterProxyModel::setFilterRegularExpression
 // address: 0x18aa00

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmEirFlagsCfm 消息。
 // rea decompile_all
 // name: CsrBtCmEirFlagsCfmSer
 // address: 0x43a964

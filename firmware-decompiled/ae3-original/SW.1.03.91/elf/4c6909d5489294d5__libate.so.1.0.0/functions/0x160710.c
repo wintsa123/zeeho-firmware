@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lambda。
 // rea decompile_all
 // name: mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(mmi::mmi_error_t)#2}::operator()
 // address: 0x160710

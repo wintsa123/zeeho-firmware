@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 if_nametoindex 的调用。
 // rea decompile_all
 // name: __inet6_scopeid_pton
 // address: 0x1e4978

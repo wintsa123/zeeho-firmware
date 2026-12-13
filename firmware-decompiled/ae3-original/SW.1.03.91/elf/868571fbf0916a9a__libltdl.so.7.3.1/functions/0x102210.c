@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt__error_string，不传入参数。
 // rea decompile_all
 // name: lt__error_string
 // address: 0x102210

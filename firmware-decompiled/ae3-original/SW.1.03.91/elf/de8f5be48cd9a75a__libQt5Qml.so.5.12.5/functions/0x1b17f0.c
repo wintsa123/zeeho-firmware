@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaProperty::writeOnGadget。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaProperty::writeOnGadget
 // address: 0x1b17f0

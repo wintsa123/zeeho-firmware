@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<unsigned_int_const,mmi::utils::AsioWaitData>::pair<unsigned_int,mmi::utils::AsioWaitData,true>
 // address: 0x22609c

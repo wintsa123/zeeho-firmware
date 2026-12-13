@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QShortcutMap::removeShortcut。
 // rea decompile_all
 // name: <EXTERNAL>::QShortcutMap::removeShortcut
 // address: 0x115b80

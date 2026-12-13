@@ -1,3 +1,4 @@
+// 功能：释放互斥锁 并返回调用结果。
 // rea decompile_all
 // name: FUN_00108b14
 // address: 0x108b14

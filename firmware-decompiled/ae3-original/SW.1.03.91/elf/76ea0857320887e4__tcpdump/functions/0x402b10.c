@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_snapshot。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_snapshot
 // address: 0x402b10

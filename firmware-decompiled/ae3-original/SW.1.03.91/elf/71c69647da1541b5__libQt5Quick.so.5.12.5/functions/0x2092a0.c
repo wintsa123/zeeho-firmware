@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchEvent::TouchPoint::sceneRect。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::sceneRect
 // address: 0x2092a0

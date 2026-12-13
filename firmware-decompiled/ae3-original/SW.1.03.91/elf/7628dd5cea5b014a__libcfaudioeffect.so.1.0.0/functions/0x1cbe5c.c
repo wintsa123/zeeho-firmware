@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::thread::id::id、std::thread::_M_start_thread 的调用。
 // rea decompile_all
 // name: FUN_001cbe5c
 // address: 0x1cbe5c

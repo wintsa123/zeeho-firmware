@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CH_Exterminate，不传入参数。
 // rea decompile_all
 // name: CH_Exterminate
 // address: 0x23b370

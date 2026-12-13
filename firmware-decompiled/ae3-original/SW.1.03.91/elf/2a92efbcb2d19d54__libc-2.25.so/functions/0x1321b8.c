@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sigprocmask、sigdelset 的调用。
 // rea decompile_all
 // name: sigrelse
 // address: 0x1321b8

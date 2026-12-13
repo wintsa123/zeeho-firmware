@@ -1,3 +1,4 @@
+// 功能：构造 __uniq_ptr_impl 对象。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<std::__future_base::_Result<bool>,std::__future_base::_Result_base::_Deleter>::__uniq_ptr_impl
 // address: 0x1653a0

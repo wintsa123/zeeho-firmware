@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、memcpy 的调用。
 // rea decompile_all
 // name: FUN_001399e8
 // address: 0x1399e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 local_c 分派处理分支。
 // rea decompile_all
 // name: FUN_0014d75c
 // address: 0x14d75c

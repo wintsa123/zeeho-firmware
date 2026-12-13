@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpn_mul_n。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpn_mul_n
 // address: 0x107ca0

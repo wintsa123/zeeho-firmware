@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScSmLeKeysIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtScSmLeKeysIndHandler
 // address: 0x23b450

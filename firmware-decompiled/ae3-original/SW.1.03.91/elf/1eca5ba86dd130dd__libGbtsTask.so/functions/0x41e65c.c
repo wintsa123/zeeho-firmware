@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpCtNotiPlaybackStatusInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtNotiPlaybackStatusIndDes
 // address: 0x41e65c

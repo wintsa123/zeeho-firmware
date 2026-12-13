@@ -1,3 +1,4 @@
+// 功能：QQuickSpinButton：判断是否为 Hovered。
 // rea decompile_all
 // name: QQuickSpinButton::isHovered
 // address: 0x1c62c4

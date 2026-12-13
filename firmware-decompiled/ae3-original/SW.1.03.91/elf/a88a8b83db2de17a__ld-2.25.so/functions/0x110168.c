@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _dl_get_tls_static_info
 // address: 0x110168

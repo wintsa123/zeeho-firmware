@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tgetstr_sp。
 // rea decompile_all
 // name: tgetstr
 // address: 0x1293d0

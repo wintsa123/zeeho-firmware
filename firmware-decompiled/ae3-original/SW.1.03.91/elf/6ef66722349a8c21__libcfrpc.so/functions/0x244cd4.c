@@ -1,3 +1,4 @@
+// 功能：按给定距离移动迭代器。
 // rea decompile_all
 // name: std::advance<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator<unsigned_char>>>,unsigned_long>
 // address: 0x244cd4

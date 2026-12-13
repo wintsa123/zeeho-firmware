@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 StopPhoneNavigation。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleStopPhoneNavigation
 // address: 0x136af0

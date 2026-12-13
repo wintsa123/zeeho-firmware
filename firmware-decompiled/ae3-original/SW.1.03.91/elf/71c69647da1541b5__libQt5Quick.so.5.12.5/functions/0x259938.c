@@ -1,3 +1,4 @@
+// 功能：QQuickPathSvg：设置 Path。
 // rea decompile_all
 // name: QQuickPathSvg::setPath
 // address: 0x259938

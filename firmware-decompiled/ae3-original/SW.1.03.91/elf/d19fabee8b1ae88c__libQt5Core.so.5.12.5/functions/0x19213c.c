@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：设置 TimingInterval。
 // rea decompile_all
 // name: QUnifiedTimer::setTimingInterval
 // address: 0x19213c

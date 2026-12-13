@@ -1,3 +1,4 @@
+// 功能：QQuickLabel：重置 Palette。
 // rea decompile_all
 // name: QQuickLabel::resetPalette
 // address: 0x189060

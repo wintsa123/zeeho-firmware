@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattDbRemoveReq 消息。
 // rea decompile_all
 // name: CsrBtGattDbRemoveReqSer
 // address: 0x471fac

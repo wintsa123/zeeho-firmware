@@ -1,3 +1,4 @@
+// 功能：构造 service 对象。
 // rea decompile_all
 // name: asio::execution_context::service::service
 // address: 0x1ea8c0

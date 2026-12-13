@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleRenderCompSetEOS 并返回其结果。
 // rea decompile_all
 // name: SubtitleRenderCompSetEOS
 // address: 0x107d30

@@ -1,3 +1,4 @@
+// 功能：调用 QRasterPaintEngine::transformChanged 处理状态变化。
 // rea decompile_all
 // name: QBlitterPaintEngine::transformChanged
 // address: 0x327988

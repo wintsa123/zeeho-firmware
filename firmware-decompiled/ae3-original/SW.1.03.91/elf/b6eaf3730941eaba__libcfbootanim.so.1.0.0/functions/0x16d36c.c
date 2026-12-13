@@ -1,3 +1,4 @@
+// 功能：BootAnimationClient：添加 Listener。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationClient::addListener
 // address: 0x16d36c

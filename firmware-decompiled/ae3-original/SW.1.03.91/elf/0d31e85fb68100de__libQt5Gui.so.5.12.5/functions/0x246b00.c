@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::invalidate、QVariant::userType 的调用。
 // rea decompile_all
 // name: QImageReader::backgroundColor
 // address: 0x246b00

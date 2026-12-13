@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::deallocate_object<std::allocator<void>,asio::detail::thread_group<std::allocator<void>>::item>
 // address: 0x1e9500

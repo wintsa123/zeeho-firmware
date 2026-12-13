@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_strdup、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: FUN_002dd8f4
 // address: 0x2dd8f4

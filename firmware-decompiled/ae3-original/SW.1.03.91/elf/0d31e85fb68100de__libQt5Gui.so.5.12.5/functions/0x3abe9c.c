@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLFunctions::glStencilMask、QRegion::intersects 的调用。
 // rea decompile_all
 // name: FUN_003abe9c
 // address: 0x3abe9c

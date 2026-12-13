@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 pcVar1 + 1。
 // rea decompile_all
 // name: FUN_004419a8
 // address: 0x4419a8

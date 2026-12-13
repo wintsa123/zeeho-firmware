@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Runtime::method_regexpLiteral、QV4::Runtime::method_closure 的调用。
 // rea decompile_all
 // name: FUN_00264e08
 // address: 0x264e08

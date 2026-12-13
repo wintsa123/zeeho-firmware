@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_file_strerror。
 // rea decompile_all
 // name: <EXTERNAL>::zip_file_strerror
 // address: 0x401370

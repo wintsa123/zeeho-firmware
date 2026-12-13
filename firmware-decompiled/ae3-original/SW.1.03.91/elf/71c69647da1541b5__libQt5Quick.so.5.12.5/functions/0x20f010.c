@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：初始化 Instance。
 // rea decompile_all
 // name: QQuickAbstractAnimation::initInstance
 // address: 0x20f010

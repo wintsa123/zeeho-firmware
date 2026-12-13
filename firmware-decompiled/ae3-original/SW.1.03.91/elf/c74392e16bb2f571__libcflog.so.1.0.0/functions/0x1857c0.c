@@ -1,3 +1,4 @@
+// 功能：构造 istreambuf_iterator 对象。
 // rea decompile_all
 // name: std::istreambuf_iterator<char,std::char_traits<char>>::istreambuf_iterator
 // address: 0x1857c0

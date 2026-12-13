@@ -1,3 +1,4 @@
+// 功能：将调用转交给 celt_decode_with_ec，不传入参数。
 // rea decompile_all
 // name: celt_decode_with_ec
 // address: 0x105d10

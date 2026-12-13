@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcLangSetCreate、memcpy 的调用。
 // rea decompile_all
 // name: FcLangSetCopy
 // address: 0x1168d0

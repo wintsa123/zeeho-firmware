@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 adjust_shell_level。
 // rea decompile_all
 // name: <EXTERNAL>::adjust_shell_level
 // address: 0x100e90

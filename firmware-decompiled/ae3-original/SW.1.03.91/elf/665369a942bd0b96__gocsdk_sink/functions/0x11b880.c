@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 stpcpy。
 // rea decompile_all
 // name: <EXTERNAL>::stpcpy
 // address: 0x11b880

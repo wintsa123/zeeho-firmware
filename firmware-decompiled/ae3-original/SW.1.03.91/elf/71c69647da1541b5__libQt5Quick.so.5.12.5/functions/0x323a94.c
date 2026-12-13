@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 atXEndChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::atXEndChanged
 // address: 0x323a94

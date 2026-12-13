@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、invalidate 的调用。
 // rea decompile_all
 // name: QColor::fromHsvF
 // address: 0x2f602c

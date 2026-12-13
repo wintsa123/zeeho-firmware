@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_transport_set_pull_function，不传入参数。
 // rea decompile_all
 // name: gnutls_transport_set_pull_function
 // address: 0x130840

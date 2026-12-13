@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_free、pqueue_free 的调用。
 // rea decompile_all
 // name: dtls1_free
 // address: 0x218d38

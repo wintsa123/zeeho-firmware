@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_sbc_zero，不传入参数。
 // rea decompile_all
 // name: get_sbc_zero
 // address: 0x242300

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 高度。
 // rea decompile_all
 // name: QQuickPopup::resetHeight
 // address: 0x185470

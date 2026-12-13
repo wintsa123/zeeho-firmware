@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioRAdecode_144，不传入参数。
 // rea decompile_all
 // name: AudioRAdecode_144
 // address: 0x1011d0

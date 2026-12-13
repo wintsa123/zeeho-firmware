@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHoghFindConnByAddr、CsrBtHoghFindConnById 的调用。
 // rea decompile_all
 // name: CsrBtHoghAddConnInst
 // address: 0x592ac8

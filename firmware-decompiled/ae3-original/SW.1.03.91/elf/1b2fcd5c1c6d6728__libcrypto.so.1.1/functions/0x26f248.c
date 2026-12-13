@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_die、TS_VERIFY_CTX_new 的调用。
 // rea decompile_all
 // name: TS_REQ_to_TS_VERIFY_CTX
 // address: 0x26f248

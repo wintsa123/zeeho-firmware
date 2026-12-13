@@ -1,3 +1,4 @@
+// 功能：function：执行函数调用运算。
 // rea decompile_all
 // name: std::function<void(mmi::settings::DepartureShutdownSetting_const&)>::operator()
 // address: 0x1941b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rtnl_tc_calc_cell_log
 // address: 0x14737c

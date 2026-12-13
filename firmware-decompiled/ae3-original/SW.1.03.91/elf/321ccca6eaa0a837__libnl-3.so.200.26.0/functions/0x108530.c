@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nlmsg_datalen，不传入参数。
 // rea decompile_all
 // name: nlmsg_datalen
 // address: 0x108530

@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: libconfig_yyfree
 // address: 0x10bf48

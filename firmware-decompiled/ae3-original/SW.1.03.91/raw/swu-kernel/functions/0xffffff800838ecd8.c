@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 param_3 == *param_2。
 // rea decompile_all
 // name: FUN_ffffff800838ecd8
 // address: 0xffffff800838ecd8

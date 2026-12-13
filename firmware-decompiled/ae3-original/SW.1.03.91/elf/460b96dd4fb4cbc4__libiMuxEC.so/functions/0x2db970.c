@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_s_file、BIO_set 的调用。
 // rea decompile_all
 // name: FUN_002db970
 // address: 0x2db970

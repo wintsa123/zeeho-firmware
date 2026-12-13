@@ -1,3 +1,4 @@
+// 功能：将调用转交给 naturalTextWidth。
 // rea decompile_all
 // name: QTextLine::naturalTextWidth
 // address: 0x1eb3a0

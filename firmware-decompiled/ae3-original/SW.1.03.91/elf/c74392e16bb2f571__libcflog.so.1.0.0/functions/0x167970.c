@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBrandInfo。
 // rea decompile_all
 // name: mmi::log::LogService::getBrandInfo
 // address: 0x167970

@@ -1,3 +1,4 @@
+// 功能：析构 _ListIterator 对象。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::_ListIterator<SocketClient*,_android::sysutils::List<SocketClient*>::NON_CONST_ITERATOR>::~_ListIterator
 // address: 0x105090

@@ -1,3 +1,4 @@
+// 功能：析构 QQuickPauseAnimation 对象。
 // rea decompile_all
 // name: QQuickPauseAnimation::~QQuickPauseAnimation
 // address: 0x227720

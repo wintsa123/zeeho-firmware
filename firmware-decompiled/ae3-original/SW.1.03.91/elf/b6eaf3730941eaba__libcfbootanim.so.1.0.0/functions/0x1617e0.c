@@ -1,3 +1,4 @@
+// 功能：构造 BootAnimationLooperHandler 对象。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationLooperHandler::BootAnimationLooperHandler
 // address: 0x1617e0

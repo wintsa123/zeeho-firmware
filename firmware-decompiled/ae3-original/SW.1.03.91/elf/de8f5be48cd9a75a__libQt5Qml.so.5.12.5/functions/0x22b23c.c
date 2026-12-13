@@ -1,3 +1,4 @@
+// 功能：析构 Function 对象。
 // rea decompile_all
 // name: QV4::Function::~Function
 // address: 0x22b23c

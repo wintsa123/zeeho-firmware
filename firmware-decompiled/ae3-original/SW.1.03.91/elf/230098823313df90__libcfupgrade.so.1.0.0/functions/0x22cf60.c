@@ -1,3 +1,4 @@
+// 功能：构造 __normal_iterator 对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<S19Segment_const*,std::vector<S19Segment,std::allocator<S19Segment>>>::__normal_iterator
 // address: 0x22cf60

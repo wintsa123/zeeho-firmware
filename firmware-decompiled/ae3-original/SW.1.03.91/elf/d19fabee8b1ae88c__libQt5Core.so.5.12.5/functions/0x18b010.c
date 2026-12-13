@@ -1,3 +1,4 @@
+// 功能：将调用转交给 waitForDone。
 // rea decompile_all
 // name: QThreadPool::waitForDone
 // address: 0x18b010

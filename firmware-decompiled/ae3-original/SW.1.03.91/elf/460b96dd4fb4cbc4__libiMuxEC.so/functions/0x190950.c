@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lockdownd_client_new_with_handshake，不传入参数。
 // rea decompile_all
 // name: lockdownd_client_new_with_handshake
 // address: 0x190950

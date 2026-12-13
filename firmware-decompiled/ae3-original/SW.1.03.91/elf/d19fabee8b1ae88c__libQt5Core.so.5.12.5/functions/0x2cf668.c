@@ -1,3 +1,4 @@
+// 功能：QMetaObject：检查 ConnectArgs。
 // rea decompile_all
 // name: QMetaObject::checkConnectArgs
 // address: 0x2cf668

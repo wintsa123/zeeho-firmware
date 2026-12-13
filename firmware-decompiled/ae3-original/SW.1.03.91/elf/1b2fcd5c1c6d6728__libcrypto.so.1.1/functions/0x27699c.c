@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_OBJECT_get0_X509
 // address: 0x27699c

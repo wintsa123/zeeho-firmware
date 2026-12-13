@@ -1,3 +1,4 @@
+// 功能：QQuickTextField：设置 FocusReason。
 // rea decompile_all
 // name: QQuickTextField::setFocusReason
 // address: 0x187c90

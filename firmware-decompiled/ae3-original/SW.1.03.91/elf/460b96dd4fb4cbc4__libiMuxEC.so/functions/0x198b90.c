@@ -1,3 +1,4 @@
+// 功能：调用 PEM_ASN1_write 并返回其结果。
 // rea decompile_all
 // name: PEM_ASN1_write
 // address: 0x198b90

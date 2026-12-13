@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：删除 StartOfWord。
 // rea decompile_all
 // name: QQuickTextInputPrivate::deleteStartOfWord
 // address: 0x20fb60

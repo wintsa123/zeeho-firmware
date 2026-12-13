@@ -1,3 +1,4 @@
+// 功能：QQuickTabBar：设置 位置。
 // rea decompile_all
 // name: QQuickTabBar::setPosition
 // address: 0x1d039c

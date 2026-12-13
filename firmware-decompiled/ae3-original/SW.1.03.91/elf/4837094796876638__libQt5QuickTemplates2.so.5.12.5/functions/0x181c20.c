@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemViewTransitioner::QQuickItemViewTransitioner。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemViewTransitioner::QQuickItemViewTransitioner
 // address: 0x181c20

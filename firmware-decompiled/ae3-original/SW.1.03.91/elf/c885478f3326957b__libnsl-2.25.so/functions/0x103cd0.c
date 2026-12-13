@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xdr_int。
 // rea decompile_all
 // name: <EXTERNAL>::xdr_int
 // address: 0x103cd0

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetSetting<mmi::vehicle_controller::CrsSetting>
 // address: 0x183240

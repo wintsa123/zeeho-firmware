@@ -1,3 +1,4 @@
+// 功能：Socket：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::Socket::getName
 // address: 0x270f28

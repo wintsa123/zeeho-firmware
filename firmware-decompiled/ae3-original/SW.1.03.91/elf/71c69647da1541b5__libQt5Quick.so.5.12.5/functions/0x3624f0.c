@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableViewAttached 的 reused 信号。
 // rea decompile_all
 // name: QQuickTableViewAttached::reused
 // address: 0x3624f0

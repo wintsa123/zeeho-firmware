@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueChanged，不传入参数。
 // rea decompile_all
 // name: QTimeLine::valueChanged
 // address: 0x18ff30

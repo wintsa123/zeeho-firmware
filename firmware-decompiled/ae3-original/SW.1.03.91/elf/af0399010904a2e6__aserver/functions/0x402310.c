@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_send_fd。
 // rea decompile_all
 // name: <EXTERNAL>::snd_send_fd
 // address: 0x402310

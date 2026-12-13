@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getmntent_r、strcmp 的调用。
 // rea decompile_all
 // name: getfsspec
 // address: 0x1c35d8

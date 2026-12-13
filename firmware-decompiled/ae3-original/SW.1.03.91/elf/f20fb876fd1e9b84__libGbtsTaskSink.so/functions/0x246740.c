@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilBllFreeLinkedList，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilBllFreeLinkedList
 // address: 0x246740

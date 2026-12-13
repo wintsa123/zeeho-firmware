@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItem::geometryChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickTextEdit::geometryChanged
 // address: 0x3160ec

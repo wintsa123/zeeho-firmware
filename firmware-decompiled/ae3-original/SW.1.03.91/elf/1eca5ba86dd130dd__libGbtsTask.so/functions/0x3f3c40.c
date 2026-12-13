@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtCmDmLocalQueueHandler 的调用。
 // rea decompile_all
 // name: CsrBtCmMapScoPcmResHandler
 // address: 0x3f3c40

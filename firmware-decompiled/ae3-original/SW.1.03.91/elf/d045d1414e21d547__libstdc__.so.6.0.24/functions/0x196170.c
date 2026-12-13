@@ -1,3 +1,4 @@
+// 功能：将调用转交给 negative_sign，不传入参数。
 // rea decompile_all
 // name: std::__cxx11::moneypunct<wchar_t,true>::negative_sign
 // address: 0x196170

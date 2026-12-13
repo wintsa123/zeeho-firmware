@@ -1,3 +1,4 @@
+// 功能：调用 AdjustBufferOfStreams 并返回其结果。
 // rea decompile_all
 // name: AdjustBufferOfStreams
 // address: 0x10f090

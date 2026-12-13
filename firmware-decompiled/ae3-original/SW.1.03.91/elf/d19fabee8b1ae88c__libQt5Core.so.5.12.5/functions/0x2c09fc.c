@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 metaData、QJsonObject::value 的调用。
 // rea decompile_all
 // name: QFactoryLoader::keyMap
 // address: 0x2c09fc

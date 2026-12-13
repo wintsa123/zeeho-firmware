@@ -1,3 +1,4 @@
+// 功能：将调用转交给 downChanged。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::downChanged
 // address: 0x208500

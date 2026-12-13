@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_open、streambuf::egptr 的调用。
 // rea decompile_all
 // name: std::filebuf::showmanyc
 // address: 0x20a794

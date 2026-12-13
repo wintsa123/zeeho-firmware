@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_copyi、__gmpn_rshift 的调用。
 // rea decompile_all
 // name: __gmpf_div_2exp
 // address: 0x10fd30

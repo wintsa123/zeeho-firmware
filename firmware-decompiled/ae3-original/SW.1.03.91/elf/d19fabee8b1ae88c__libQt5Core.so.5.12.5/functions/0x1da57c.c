@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cos 的调用。
 // rea decompile_all
 // name: FUN_001da57c
 // address: 0x1da57c

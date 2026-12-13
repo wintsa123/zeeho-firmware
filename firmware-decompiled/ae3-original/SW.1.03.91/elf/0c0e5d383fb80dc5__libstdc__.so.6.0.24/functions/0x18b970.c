@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __ctype_get_mb_cur_max。
 // rea decompile_all
 // name: <EXTERNAL>::__ctype_get_mb_cur_max
 // address: 0x18b970

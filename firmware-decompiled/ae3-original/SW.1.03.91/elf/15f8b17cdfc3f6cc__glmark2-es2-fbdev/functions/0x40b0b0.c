@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eglCreateWindowSurface、eglGetError 的调用。
 // rea decompile_all
 // name: FUN_0040b0b0
 // address: 0x40b0b0

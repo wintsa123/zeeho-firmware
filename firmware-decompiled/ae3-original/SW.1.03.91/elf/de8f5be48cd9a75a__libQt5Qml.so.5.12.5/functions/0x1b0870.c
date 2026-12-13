@@ -1,3 +1,4 @@
+// 功能：将调用转交给 offlineStorageDatabaseDirectory。
 // rea decompile_all
 // name: QQmlEnginePrivate::offlineStorageDatabaseDirectory
 // address: 0x1b0870

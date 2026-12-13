@@ -1,3 +1,4 @@
+// 功能：将调用转交给 empty。
 // rea decompile_all
 // name: asio::detail::consuming_single_buffer<asio::const_buffer>::empty
 // address: 0x1ed790

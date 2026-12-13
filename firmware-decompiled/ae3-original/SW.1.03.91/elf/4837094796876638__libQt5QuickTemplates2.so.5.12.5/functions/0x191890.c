@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：设置 Footer。
 // rea decompile_all
 // name: QQuickApplicationWindow::setFooter
 // address: 0x191890

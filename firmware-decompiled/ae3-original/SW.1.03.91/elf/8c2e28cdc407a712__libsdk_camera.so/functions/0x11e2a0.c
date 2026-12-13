@@ -1,3 +1,4 @@
+// 功能：构造 RecordCamera 对象。
 // rea decompile_all
 // name: RecordCamera::RecordCamera
 // address: 0x11e2a0

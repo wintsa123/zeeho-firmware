@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x100000001。
 // rea decompile_all
 // name: QSGContext::minimumFBOSize
 // address: 0x2787bc

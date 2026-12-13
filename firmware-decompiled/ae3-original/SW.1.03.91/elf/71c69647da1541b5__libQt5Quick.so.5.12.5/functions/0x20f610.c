@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemTransform。
 // rea decompile_all
 // name: QQuickItem::itemTransform
 // address: 0x20f610

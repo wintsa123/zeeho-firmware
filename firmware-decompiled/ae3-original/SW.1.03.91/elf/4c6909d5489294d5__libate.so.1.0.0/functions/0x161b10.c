@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_nword。
 // rea decompile_all
 // name: std::_Bvector_base<std::allocator<bool>>::_S_nword
 // address: 0x161b10

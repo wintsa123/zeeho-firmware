@@ -1,3 +1,4 @@
+// 功能：将调用转交给 callGetUnused，不传入参数。
 // rea decompile_all
 // name: callGetUnused
 // address: 0x246550

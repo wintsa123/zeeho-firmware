@@ -1,3 +1,4 @@
+// 功能：处理 MapcEventNotificationInd。
 // rea decompile_all
 // name: handleMapcEventNotificationInd
 // address: 0x235f60

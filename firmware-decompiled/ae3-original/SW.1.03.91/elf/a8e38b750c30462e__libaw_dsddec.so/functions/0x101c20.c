@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsf_read，不传入参数。
 // rea decompile_all
 // name: dsf_read
 // address: 0x101c20

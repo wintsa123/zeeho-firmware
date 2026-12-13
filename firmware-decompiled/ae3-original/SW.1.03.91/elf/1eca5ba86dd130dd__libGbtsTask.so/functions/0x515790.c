@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBccmdGetBuildIdCfm 消息。
 // rea decompile_all
 // name: CsrBccmdGetBuildIdCfmSer
 // address: 0x515790

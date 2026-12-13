@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rehighlight。
 // rea decompile_all
 // name: QSyntaxHighlighter::rehighlight
 // address: 0x1e9e80

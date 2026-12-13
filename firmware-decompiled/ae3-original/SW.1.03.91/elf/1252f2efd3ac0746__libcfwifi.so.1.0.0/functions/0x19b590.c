@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::allocator<std::_Sp_counted_ptr_inplace<mmi::wifi::ControlSocketWiFiHAL,std::allocator<mmi::wifi::ControlSocketWiFiHAL>,(__gnu_cxx::_Lock_policy)2>>>
 // address: 0x19b590

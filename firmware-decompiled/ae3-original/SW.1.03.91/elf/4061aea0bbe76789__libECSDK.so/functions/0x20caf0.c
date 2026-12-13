@@ -1,3 +1,4 @@
+// 功能：PXC：处理 AppDisconnect 事件。
 // rea decompile_all
 // name: CarbitECSDK::PXC::onAppDisconnect
 // address: 0x20caf0

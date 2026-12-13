@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_set_word 的调用。
 // rea decompile_all
 // name: ec_GF2m_simple_point_set_to_infinity
 // address: 0x2a0200

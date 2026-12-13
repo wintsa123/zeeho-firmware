@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmCreate、FbmGetAlignValue 的调用。
 // rea decompile_all
 // name: Mpeg2RequestFrameMemory
 // address: 0x1058fc

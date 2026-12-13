@@ -1,3 +1,4 @@
+// 功能：调用 subGetBits 并返回其结果。
 // rea decompile_all
 // name: subGetBits
 // address: 0x103910

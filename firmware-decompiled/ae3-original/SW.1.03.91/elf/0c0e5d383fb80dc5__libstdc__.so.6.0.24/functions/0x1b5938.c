@@ -1,3 +1,4 @@
+// 功能：构造 length_error 对象。
 // rea decompile_all
 // name: std::length_error::length_error
 // address: 0x1b5938

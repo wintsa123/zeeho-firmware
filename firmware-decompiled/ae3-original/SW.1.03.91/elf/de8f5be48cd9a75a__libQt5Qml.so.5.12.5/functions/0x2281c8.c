@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDateTime::date、QDate::toString 的调用。
 // rea decompile_all
 // name: FUN_002281c8
 // address: 0x2281c8

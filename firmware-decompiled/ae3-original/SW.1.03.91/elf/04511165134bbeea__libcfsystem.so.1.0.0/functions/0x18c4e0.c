@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock、std::__shared_ptr::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: FUN_0018c4e0
 // address: 0x18c4e0

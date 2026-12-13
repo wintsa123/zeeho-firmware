@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextFrame::iterator::operator++。
 // rea decompile_all
 // name: <EXTERNAL>::QTextFrame::iterator::operator++
 // address: 0x2105c0

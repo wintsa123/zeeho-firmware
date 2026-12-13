@@ -1,3 +1,4 @@
+// 功能：QQuickColorAnimation：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickColorAnimation::metaObject
 // address: 0x2238b4

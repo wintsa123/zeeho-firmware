@@ -1,3 +1,4 @@
+// 功能：QPixmap：设置 Mask。
 // rea decompile_all
 // name: QPixmap::setMask
 // address: 0x1ea000

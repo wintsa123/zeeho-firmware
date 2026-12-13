@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bash_tilde_expand 的调用。
 // rea decompile_all
 // name: force_execute_file
 // address: 0x466c70

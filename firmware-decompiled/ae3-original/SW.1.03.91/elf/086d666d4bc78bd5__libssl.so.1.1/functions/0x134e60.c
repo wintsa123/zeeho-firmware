@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x38 处的字段。
 // rea decompile_all
 // name: SSL_is_server
 // address: 0x134e60

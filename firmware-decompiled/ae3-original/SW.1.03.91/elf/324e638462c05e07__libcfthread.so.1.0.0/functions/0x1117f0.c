@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::function<void()>*>::allocator<std::function<void()>>
 // address: 0x1117f0

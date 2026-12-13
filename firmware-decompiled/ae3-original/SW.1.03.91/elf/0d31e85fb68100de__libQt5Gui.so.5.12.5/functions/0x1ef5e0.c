@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：设置 WindowIcon。
 // rea decompile_all
 // name: QGuiApplication::setWindowIcon
 // address: 0x1ef5e0

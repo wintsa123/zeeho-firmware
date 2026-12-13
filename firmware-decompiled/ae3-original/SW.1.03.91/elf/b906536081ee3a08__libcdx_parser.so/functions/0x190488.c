@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 matroska_read_close 的调用。
 // rea decompile_all
 // name: CdxMatroskaClose
 // address: 0x190488

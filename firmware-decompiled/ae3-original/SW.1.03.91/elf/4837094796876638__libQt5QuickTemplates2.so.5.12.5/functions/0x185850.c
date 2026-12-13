@@ -1,3 +1,4 @@
+// 功能：将调用转交给 depthChanged。
 // rea decompile_all
 // name: QQuickStackView::depthChanged
 // address: 0x185850

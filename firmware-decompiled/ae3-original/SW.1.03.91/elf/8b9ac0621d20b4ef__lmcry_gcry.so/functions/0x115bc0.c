@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lmcry_gcryClassInit，不传入参数。
 // rea decompile_all
 // name: lmcry_gcryClassInit
 // address: 0x115bc0

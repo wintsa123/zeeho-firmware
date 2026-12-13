@@ -1,3 +1,4 @@
+// 功能：处理 tun_data 事件。
 // rea decompile_all
 // name: on_tun_data
 // address: 0x29a2ec

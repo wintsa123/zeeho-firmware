@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x284) 的值。
 // rea decompile_all
 // name: QQuickTextInput::hAlign
 // address: 0x302f90

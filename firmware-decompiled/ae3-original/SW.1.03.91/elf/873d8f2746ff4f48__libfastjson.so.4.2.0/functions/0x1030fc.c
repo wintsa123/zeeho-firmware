@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 lVar1 偏移 0x30 处的操作。
 // rea decompile_all
 // name: fjson_object_new_double
 // address: 0x1030fc

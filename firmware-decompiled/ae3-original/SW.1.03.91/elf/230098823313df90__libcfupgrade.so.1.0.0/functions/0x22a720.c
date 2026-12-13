@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,unsigned_int&&>::_Tuple_impl<unsigned_int>
 // address: 0x22a720

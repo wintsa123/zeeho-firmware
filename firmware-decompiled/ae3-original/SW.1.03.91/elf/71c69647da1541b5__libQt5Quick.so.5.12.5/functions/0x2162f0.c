@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textMarginChanged。
 // rea decompile_all
 // name: QQuickTextEdit::textMarginChanged
 // address: 0x2162f0

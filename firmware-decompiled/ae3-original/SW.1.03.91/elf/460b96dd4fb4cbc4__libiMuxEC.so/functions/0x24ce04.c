@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_type_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_0024ce04
 // address: 0x24ce04

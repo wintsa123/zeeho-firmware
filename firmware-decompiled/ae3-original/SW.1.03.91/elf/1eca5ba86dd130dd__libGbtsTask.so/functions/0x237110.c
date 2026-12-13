@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghSavePrim，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghSavePrim
 // address: 0x237110

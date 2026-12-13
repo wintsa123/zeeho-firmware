@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyboardInputIntervalChanged。
 // rea decompile_all
 // name: QStyleHints::keyboardInputIntervalChanged
 // address: 0x1eac60

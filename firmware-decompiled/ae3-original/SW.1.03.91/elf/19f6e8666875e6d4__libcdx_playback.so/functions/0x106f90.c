@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompPause 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompPause
 // address: 0x106f90

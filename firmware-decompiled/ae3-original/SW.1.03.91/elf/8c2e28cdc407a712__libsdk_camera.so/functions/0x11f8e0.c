@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::CameraManager::CameraManager。
 // rea decompile_all
 // name: <EXTERNAL>::android::CameraManager::CameraManager
 // address: 0x11f8e0

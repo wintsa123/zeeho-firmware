@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：设置 BottomPadding。
 // rea decompile_all
 // name: QQuickIconLabel::setBottomPadding
 // address: 0x117bf0

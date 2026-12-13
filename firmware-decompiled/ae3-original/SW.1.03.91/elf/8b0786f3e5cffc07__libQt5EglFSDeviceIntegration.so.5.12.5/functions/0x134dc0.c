@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QEglFSIntegration::createPlatformTheme。
 // rea decompile_all
 // name: FUN_00134dc0
 // address: 0x134dc0

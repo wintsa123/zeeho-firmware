@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 menu_opts_on。
 // rea decompile_all
 // name: <EXTERNAL>::menu_opts_on
 // address: 0x403ae0

@@ -1,3 +1,4 @@
+// 功能：certificate_credentials：设置 verify_flags。
 // rea decompile_all
 // name: gnutls::certificate_credentials::set_verify_flags
 // address: 0x109728

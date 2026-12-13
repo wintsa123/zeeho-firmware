@@ -1,3 +1,4 @@
+// 功能：读取 QPainter 的不透明度。
 // rea decompile_all
 // name: QPainter::opacity
 // address: 0x334ef4

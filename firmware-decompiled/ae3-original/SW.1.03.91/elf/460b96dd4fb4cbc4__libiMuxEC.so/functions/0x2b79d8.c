@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将一块字节数据编码为 Base64 文本的操作。
 // rea decompile_all
 // name: EVP_EncodeFinal
 // address: 0x2b79d8

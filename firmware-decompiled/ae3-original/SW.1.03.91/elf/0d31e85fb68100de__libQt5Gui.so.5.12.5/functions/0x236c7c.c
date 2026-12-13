@@ -1,3 +1,4 @@
+// 功能：读取 QImage 的尺寸。
 // rea decompile_all
 // name: QImage::size
 // address: 0x236c7c

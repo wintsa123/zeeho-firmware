@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkEnumerateDeviceLayerProperties。
 // rea decompile_all
 // name: QVulkanFunctions::vkEnumerateDeviceLayerProperties
 // address: 0x1df5b0

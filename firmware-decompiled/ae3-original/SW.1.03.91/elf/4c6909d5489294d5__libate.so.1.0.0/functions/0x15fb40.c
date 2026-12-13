@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::ate::AteHandler,std::allocator<mmi::ate::AteHandler>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::ate::AteHandler>
 // address: 0x15fb40

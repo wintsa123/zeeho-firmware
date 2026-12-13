@@ -1,3 +1,4 @@
+// 功能：multimap：清除内容。
 // rea decompile_all
 // name: std::multimap<int,mmi::upgrade::PackageFileInfo,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::clear
 // address: 0x229060

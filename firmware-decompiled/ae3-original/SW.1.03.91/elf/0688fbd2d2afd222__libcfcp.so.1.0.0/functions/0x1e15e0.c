@@ -1,3 +1,4 @@
+// 功能：vector：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::max_size
 // address: 0x1e15e0

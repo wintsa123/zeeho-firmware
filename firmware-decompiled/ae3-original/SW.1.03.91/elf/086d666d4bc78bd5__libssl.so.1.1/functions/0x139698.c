@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: SSL_SESSION_get_protocol_version
 // address: 0x139698

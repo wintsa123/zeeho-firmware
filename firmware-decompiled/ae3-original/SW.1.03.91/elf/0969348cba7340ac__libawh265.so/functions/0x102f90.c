@@ -1,3 +1,4 @@
+// 功能：调用 HevcParserGetNaluType 并返回其结果。
 // rea decompile_all
 // name: HevcParserGetNaluType
 // address: 0x102f90

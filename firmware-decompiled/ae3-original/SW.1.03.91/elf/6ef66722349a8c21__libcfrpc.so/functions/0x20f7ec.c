@@ -1,3 +1,4 @@
+// 功能：构造 consuming_single_buffer 对象。
 // rea decompile_all
 // name: asio::detail::consuming_single_buffer<asio::const_buffer>::consuming_single_buffer<asio::mutable_buffer>
 // address: 0x20f7ec

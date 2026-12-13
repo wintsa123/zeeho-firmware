@@ -1,3 +1,4 @@
+// 功能：将调用转交给 constructorCount。
 // rea decompile_all
 // name: QMetaObject::constructorCount
 // address: 0x18fda0

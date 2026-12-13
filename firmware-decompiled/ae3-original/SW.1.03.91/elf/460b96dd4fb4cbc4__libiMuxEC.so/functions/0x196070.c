@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_check_host，不传入参数。
 // rea decompile_all
 // name: X509_check_host
 // address: 0x196070

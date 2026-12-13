@@ -1,3 +1,4 @@
+// 功能：调用 DWLInit 并返回其结果。
 // rea decompile_all
 // name: DWLInit
 // address: 0x103f40

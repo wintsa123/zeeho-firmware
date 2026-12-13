@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_write、ASN1_INTEGER_get 的调用。
 // rea decompile_all
 // name: OCSP_REQUEST_print
 // address: 0x238c8c

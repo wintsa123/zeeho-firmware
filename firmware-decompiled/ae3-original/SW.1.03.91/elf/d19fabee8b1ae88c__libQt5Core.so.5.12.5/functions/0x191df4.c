@@ -1,3 +1,4 @@
+// 功能：QAnimationDriver：判断是否为 Running。
 // rea decompile_all
 // name: QAnimationDriver::isRunning
 // address: 0x191df4

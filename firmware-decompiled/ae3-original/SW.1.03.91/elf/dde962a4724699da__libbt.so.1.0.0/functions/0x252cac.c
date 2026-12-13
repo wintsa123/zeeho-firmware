@@ -1,3 +1,4 @@
+// 功能：构造 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::bt::PlaybackState>::CFPromise
 // address: 0x252cac

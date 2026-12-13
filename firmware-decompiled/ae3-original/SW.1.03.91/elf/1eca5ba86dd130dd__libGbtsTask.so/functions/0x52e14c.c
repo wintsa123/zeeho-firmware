@@ -1,3 +1,4 @@
+// 功能：直接返回常量 6。
 // rea decompile_all
 // name: CsrMessageCsrUint16CsrUint16Sizeof
 // address: 0x52e14c

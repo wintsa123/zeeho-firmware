@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strstreambuf::str。
 // rea decompile_all
 // name: std::istrstream::str
 // address: 0x1bcbb0

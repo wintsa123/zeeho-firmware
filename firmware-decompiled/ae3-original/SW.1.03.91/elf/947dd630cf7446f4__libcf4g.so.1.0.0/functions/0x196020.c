@@ -1,3 +1,4 @@
+// 功能：vector：返回起始迭代器。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::four_g::BasicSimDateInfo_const&)>,std::allocator<std::function<void(mmi::four_g::BasicSimDateInfo_const&)>>>::begin
 // address: 0x196020

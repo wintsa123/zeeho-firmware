@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::easy::IEasyConnectObserver>,std::allocator<std::weak_ptr<mmi::easy::IEasyConnectObserver>>>::~vector
 // address: 0x127004

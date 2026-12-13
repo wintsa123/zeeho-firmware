@@ -1,3 +1,4 @@
+// 功能：将调用转交给 JudgeFileType。
 // rea decompile_all
 // name: JudgeFileType
 // address: 0x10e330

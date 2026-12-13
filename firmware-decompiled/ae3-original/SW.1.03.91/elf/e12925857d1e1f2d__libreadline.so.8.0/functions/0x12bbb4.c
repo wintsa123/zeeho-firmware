@@ -1,3 +1,4 @@
+// 功能：调用 fflush 刷新流缓冲区。
 // rea decompile_all
 // name: _rl_erase_entire_line
 // address: 0x12bbb4

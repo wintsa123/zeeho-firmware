@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilCliDisconnect。
 // rea decompile_all
 // name: CsrBtMapcCancelConnectReqHandler
 // address: 0x37dc78

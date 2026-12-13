@@ -1,3 +1,4 @@
+// 功能：返回表达式 (ulong)*(ushort *)(param_1 + 2) << 1 的值。
 // rea decompile_all
 // name: nettle_ecc_size_a
 // address: 0x112748

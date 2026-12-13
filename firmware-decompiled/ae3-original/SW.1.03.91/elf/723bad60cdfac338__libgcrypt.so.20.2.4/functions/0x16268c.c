@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_mpi_subm。
 // rea decompile_all
 // name: FUN_0016268c
 // address: 0x16268c

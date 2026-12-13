@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::istream::_M_extract。
 // rea decompile_all
 // name: FUN_0021f644
 // address: 0x21f644

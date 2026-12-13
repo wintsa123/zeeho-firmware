@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AbsCpChannelHandler 日志“No message handler registered”。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::doHandleCfcp
 // address: 0x1e8f2c

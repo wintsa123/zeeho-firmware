@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::thread*,std::thread*,std::allocator<std::thread>>
 // address: 0x10d9b0

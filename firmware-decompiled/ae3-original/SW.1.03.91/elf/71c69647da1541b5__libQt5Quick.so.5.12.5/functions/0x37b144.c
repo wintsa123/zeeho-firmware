@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffect：设置 VertexShader。
 // rea decompile_all
 // name: QQuickShaderEffect::setVertexShader
 // address: 0x37b144

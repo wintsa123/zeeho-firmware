@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enumeratorCount。
 // rea decompile_all
 // name: QMetaObject::enumeratorCount
 // address: 0x18d7b0

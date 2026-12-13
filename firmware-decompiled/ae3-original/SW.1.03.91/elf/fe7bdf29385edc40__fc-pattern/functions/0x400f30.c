@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcDefaultSubstitute。
 // rea decompile_all
 // name: <EXTERNAL>::FcDefaultSubstitute
 // address: 0x400f30

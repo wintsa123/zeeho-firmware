@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlJS::AST::FormalParameterList::formals。
 // rea decompile_all
 // name: FUN_001c8350
 // address: 0x1c8350

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011ace4、FUN_0011ada0。
 // rea decompile_all
 // name: FcNameGetObjectType
 // address: 0x119f20

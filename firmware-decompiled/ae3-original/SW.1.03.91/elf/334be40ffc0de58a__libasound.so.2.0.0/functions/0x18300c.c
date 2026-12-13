@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_pcm_hw_param_set_mask、snd_pcm_format_linear 的调用。
 // rea decompile_all
 // name: FUN_0018300c
 // address: 0x18300c

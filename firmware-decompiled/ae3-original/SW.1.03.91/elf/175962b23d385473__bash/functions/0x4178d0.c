@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_read_init_file。
 // rea decompile_all
 // name: <EXTERNAL>::rl_read_init_file
 // address: 0x4178d0

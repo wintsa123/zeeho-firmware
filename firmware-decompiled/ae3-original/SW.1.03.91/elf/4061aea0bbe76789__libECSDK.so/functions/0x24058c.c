@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::AEvent::setInt32、CarbitECSDK::ABuffer::ABuffer 的调用。
 // rea decompile_all
 // name: FUN_0024058c
 // address: 0x24058c

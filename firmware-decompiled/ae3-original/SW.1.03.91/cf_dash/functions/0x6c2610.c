@@ -1,3 +1,4 @@
+// 功能：发出 ChargeData 的 lastChargeStartPowerChanged 信号。
 // rea decompile_all
 // name: ChargeData::lastChargeStartPowerChanged
 // address: 0x6c2610

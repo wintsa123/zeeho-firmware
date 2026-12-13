@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::method、QMetaMethod::name 的调用。
 // rea decompile_all
 // name: FUN_002f78fc
 // address: 0x2f78fc

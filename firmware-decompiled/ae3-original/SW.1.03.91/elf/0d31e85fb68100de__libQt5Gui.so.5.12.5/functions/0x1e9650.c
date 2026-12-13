@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uuid。
 // rea decompile_all
 // name: QShaderNode::uuid
 // address: 0x1e9650

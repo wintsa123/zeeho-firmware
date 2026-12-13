@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTimer::stop、std::__cxx11::string::compare 的调用。
 // rea decompile_all
 // name: FUN_005fb058
 // address: 0x5fb058

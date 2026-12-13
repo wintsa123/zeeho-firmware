@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 TopPadding。
 // rea decompile_all
 // name: QQuickControl::resetTopPadding
 // address: 0x184280

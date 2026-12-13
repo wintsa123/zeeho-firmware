@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glProgramUniform3iv。
 // rea decompile_all
 // name: FUN_002978a0
 // address: 0x2978a0

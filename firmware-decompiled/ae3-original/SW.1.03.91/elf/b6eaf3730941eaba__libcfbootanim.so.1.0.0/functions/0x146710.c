@@ -1,3 +1,4 @@
+// 功能：构造 BootAnimationService 对象。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::BootAnimationService
 // address: 0x146710

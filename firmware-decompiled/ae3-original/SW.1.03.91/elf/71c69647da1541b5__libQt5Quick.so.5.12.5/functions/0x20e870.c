@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPersistentOpenGLContext。
 // rea decompile_all
 // name: QQuickWindow::isPersistentOpenGLContext
 // address: 0x20e870

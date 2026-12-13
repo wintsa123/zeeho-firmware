@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：读取 VideoQueDataWait。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::getVideoQueDataWait
 // address: 0x1082e0

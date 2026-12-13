@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatedNode：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickAnimatedNode::qt_metacast
 // address: 0x122df0

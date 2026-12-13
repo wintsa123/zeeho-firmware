@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd_pcm_dsnoop_open。
 // rea decompile_all
 // name: FUN_0018b558
 // address: 0x18b558

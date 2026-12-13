@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 GetOTAUpdateData。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendGetOTAUpdateData
 // address: 0x1e6bf0

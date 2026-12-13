@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_check_smp_timeout、sm_l2cap_datawrite_req 的调用。
 // rea decompile_all
 // name: sm_l2cap_security_request
 // address: 0x4d5f68

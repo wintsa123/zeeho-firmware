@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 z_deflateReset。
 // rea decompile_all
 // name: <EXTERNAL>::z_deflateReset
 // address: 0x128af0

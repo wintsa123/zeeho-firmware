@@ -1,3 +1,4 @@
+// 功能：析构 CameraHardware 对象。
 // rea decompile_all
 // name: android::CameraHardware::~CameraHardware
 // address: 0x11dcd0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_004506aa 的值。
 // rea decompile_all
 // name: QSGTextureMaterial::type
 // address: 0x2721a0

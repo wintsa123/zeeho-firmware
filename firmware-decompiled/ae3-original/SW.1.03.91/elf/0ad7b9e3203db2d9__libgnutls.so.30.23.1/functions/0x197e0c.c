@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_buffer_init、_gnutls_buffer_to_datum 的调用。
 // rea decompile_all
 // name: gnutls_x509_ext_print
 // address: 0x197e0c

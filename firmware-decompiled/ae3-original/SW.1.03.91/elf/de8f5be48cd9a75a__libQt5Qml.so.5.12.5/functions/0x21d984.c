@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 put 的调用。
 // rea decompile_all
 // name: QV4::SparseArrayData::putArray
 // address: 0x21d984

@@ -1,3 +1,4 @@
+// 功能：Setting：设置 格式。
 // rea decompile_all
 // name: libconfig::Setting::setFormat
 // address: 0x10db08

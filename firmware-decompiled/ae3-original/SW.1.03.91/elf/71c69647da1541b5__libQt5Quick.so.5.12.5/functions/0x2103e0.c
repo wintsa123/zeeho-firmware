@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTransform::shear。
 // rea decompile_all
 // name: <EXTERNAL>::QTransform::shear
 // address: 0x2103e0

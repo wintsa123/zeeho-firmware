@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 draggingHorizontallyChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::draggingHorizontallyChanged
 // address: 0x3238c8

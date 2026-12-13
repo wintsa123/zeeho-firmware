@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_once 的调用。
 // rea decompile_all
 // name: FUN_001b68cc
 // address: 0x1b68cc

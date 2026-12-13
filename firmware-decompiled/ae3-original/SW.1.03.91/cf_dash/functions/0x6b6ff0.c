@@ -1,3 +1,4 @@
+// 功能：发出 EasyConnectPage 的 mIsStartMirrorChanged 信号。
 // rea decompile_all
 // name: EasyConnectPage::mIsStartMirrorChanged
 // address: 0x6b6ff0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase_at_end。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::PackageBucketFileInfo,std::allocator<mmi::upgrade::PackageBucketFileInfo>>::_M_erase_at_end
 // address: 0x21be80

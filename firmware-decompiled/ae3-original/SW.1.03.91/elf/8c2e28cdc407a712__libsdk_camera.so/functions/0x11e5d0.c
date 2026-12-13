@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 FocalLenght。
 // rea decompile_all
 // name: android::CallbackNotifier::setFocalLenght
 // address: 0x11e5d0

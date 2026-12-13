@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __sigsetjmp、unlink_fifo_list 的调用。
 // rea decompile_all
 // name: reader_loop
 // address: 0x41d53c

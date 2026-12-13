@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: DSA_do_sign
 // address: 0x1cd040

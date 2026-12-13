@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGRenderContext::textureFactoryDestroyed。
 // rea decompile_all
 // name: FUN_00279c0c
 // address: 0x279c0c

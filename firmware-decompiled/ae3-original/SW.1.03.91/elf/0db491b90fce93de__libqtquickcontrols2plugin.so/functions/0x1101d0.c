@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGNode::appendChildNode。
 // rea decompile_all
 // name: <EXTERNAL>::QSGNode::appendChildNode
 // address: 0x1101d0

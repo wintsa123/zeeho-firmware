@@ -1,3 +1,4 @@
+// 功能：CompilationUnit：保存 ToDisk。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::saveToDisk
 // address: 0x1b5e20

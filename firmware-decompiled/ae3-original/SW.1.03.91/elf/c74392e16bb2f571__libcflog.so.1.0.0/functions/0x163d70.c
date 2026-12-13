@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<mmi::mmi_error_t>::_M_construct<mmi::mmi_error_t>
 // address: 0x163d70

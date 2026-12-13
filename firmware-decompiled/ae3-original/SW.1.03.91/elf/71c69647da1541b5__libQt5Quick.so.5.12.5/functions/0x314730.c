@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 VAlign。
 // rea decompile_all
 // name: QQuickTextEdit::setVAlign
 // address: 0x314730

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncpy、_nss_files_parse_sgent 的调用。
 // rea decompile_all
 // name: FUN_001cfe7c
 // address: 0x1cfe7c

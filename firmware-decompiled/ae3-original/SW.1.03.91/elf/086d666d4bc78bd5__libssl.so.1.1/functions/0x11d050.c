@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_seed_cbc。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_seed_cbc
 // address: 0x11d050

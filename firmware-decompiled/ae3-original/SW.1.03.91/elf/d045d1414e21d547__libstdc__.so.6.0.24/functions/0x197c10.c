@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __assert_fail。
 // rea decompile_all
 // name: <EXTERNAL>::__assert_fail
 // address: 0x197c10

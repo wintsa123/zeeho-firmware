@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmAppEventHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmAppEventHandler
 // address: 0x23f7b0

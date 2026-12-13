@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_get_builtin_optmap，不传入参数。
 // rea decompile_all
 // name: mnt_get_builtin_optmap
 // address: 0x10b990

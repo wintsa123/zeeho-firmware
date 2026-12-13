@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::free_helper、QString::fromAscii_helper 的调用。
 // rea decompile_all
 // name: FUN_0068a2fc
 // address: 0x68a2fc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPlatformBackingStore::composeAndFlush。
 // rea decompile_all
 // name: FUN_003795f0
 // address: 0x3795f0

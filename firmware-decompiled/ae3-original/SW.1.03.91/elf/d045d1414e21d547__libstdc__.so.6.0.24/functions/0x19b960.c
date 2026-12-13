@@ -1,3 +1,4 @@
+// 功能：将调用转交给 name。
 // rea decompile_all
 // name: std::type_info::name
 // address: 0x19b960

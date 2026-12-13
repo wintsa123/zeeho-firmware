@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 register_gn340_vendor_event_callback。
 // rea decompile_all
 // name: <EXTERNAL>::register_gn340_vendor_event_callback
 // address: 0x11ac90

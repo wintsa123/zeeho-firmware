@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9DecRelease。
 // rea decompile_all
 // name: Vp9DecRelease
 // address: 0x103e90

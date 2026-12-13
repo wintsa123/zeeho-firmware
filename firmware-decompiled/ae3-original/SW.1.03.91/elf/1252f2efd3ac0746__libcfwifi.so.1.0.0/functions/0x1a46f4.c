@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_base 对象。
 // rea decompile_all
 // name: std::_Optional_base<mmi::mmi_error_t>::_Optional_base
 // address: 0x1a46f4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScStartUi，不传入参数。
 // rea decompile_all
 // name: CsrBtScStartUi
 // address: 0x23e690

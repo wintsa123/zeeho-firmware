@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nla_data，不传入参数。
 // rea decompile_all
 // name: nla_get_string
 // address: 0x10a5a0

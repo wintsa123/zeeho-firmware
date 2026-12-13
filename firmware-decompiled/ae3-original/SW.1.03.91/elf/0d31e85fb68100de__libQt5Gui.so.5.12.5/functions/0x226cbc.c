@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00227f28，不传入参数。
 // rea decompile_all
 // name: QShortcutMap::matches
 // address: 0x226cbc

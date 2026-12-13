@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QProcess::errorOccurred、QProcess::error 的调用。
 // rea decompile_all
 // name: FUN_00280d38
 // address: 0x280d38

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 default_setting_Only_App_Adv，不传入参数。
 // rea decompile_all
 // name: default_setting_Only_App_Adv
 // address: 0x23ae40

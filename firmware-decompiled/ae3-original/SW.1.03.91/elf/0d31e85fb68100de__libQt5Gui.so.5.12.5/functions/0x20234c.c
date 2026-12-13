@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined1 (**) [16])(this + 0x10) 的值。
 // rea decompile_all
 // name: QPlatformWindow::geometry
 // address: 0x20234c

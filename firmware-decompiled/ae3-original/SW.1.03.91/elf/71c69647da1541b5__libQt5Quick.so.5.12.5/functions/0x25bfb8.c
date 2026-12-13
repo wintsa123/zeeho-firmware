@@ -1,3 +1,4 @@
+// 功能：QQuickPathSvg：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickPathSvg::qt_metacast
 // address: 0x25bfb8

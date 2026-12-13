@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNSPlatformTCPCloseConnection、mDNSPlatformMemFree 的调用。
 // rea decompile_all
 // name: DisposeTCPConn
 // address: 0x282ec8

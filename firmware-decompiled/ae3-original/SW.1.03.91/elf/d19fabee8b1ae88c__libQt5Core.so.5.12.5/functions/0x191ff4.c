@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：启动 AnimationDriver。
 // rea decompile_all
 // name: QUnifiedTimer::startAnimationDriver
 // address: 0x191ff4

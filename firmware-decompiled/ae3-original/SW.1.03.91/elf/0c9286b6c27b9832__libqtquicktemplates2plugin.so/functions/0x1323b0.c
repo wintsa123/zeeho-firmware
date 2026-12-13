@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwipeDelegate::childMouseEventFilter。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwipeDelegate::childMouseEventFilter
 // address: 0x1323b0

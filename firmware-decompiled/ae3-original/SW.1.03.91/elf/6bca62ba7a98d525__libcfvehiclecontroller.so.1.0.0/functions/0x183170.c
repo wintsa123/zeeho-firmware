@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 CustomDrvModeName。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleCustomDrvModeName
 // address: 0x183170

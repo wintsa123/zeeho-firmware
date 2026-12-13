@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00139bd4。
 // rea decompile_all
 // name: pixman_blt
 // address: 0x108f6c

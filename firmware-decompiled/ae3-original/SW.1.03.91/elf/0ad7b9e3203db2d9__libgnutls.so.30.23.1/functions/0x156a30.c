@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_trust_list_deinit、gnutls_certificate_free_keys 的调用。
 // rea decompile_all
 // name: gnutls_certificate_free_credentials
 // address: 0x156a30

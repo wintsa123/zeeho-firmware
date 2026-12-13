@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmIsBrEsco，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmIsBrEsco
 // address: 0x241760

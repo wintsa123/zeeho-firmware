@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)this 的值。
 // rea decompile_all
 // name: std::fpos::operator.cast.to.long
 // address: 0x29d060

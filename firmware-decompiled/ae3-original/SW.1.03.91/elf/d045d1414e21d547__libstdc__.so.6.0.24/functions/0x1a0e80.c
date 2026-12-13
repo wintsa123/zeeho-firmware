@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)this == 0 的值。
 // rea decompile_all
 // name: std::__exception_ptr::exception_ptr::operator!
 // address: 0x1a0e80

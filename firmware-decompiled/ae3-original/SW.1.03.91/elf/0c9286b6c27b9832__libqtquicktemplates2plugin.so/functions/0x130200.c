@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::updatePolish。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::updatePolish
 // address: 0x130200

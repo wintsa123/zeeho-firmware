@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_bridge_set_self 的调用。
 // rea decompile_all
 // name: rtnl_link_bridge_set_hwmode
 // address: 0x1257f4

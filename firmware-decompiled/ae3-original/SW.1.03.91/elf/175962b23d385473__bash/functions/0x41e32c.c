@@ -1,3 +1,4 @@
+// 功能：初始化 yy_io。
 // rea decompile_all
 // name: init_yy_io
 // address: 0x41e32c

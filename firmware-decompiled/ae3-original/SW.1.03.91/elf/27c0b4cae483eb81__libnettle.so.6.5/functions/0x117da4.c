@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _nettle_ripemd160_compress
 // address: 0x117da4

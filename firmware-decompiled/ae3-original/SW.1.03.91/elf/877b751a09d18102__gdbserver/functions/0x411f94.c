@@ -1,3 +1,4 @@
+// 功能：调用 close 并返回其结果。
 // rea decompile_all
 // name: FUN_00411f94
 // address: 0x411f94

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_ct_build_query_request，不传入参数。
 // rea decompile_all
 // name: nfnl_ct_build_query_request
 // address: 0x108c90

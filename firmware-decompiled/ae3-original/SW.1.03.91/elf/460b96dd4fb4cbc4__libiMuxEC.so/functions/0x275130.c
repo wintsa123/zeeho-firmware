@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NCONF_get_string、CONF_set_nconf 的调用。
 // rea decompile_all
 // name: CONF_get_string
 // address: 0x275130

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtoq、strnlen 的调用。
 // rea decompile_all
 // name: FUN_00121700
 // address: 0x121700

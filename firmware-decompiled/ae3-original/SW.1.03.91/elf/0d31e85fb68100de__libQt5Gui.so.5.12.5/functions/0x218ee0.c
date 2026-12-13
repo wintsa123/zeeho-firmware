@@ -1,3 +1,4 @@
+// 功能：构造 QActionEvent 对象。
 // rea decompile_all
 // name: QActionEvent::QActionEvent
 // address: 0x218ee0

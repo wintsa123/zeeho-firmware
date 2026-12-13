@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_ConfigSerialise，不传入参数。
 // rea decompile_all
 // name: SIG_ConfigSerialise
 // address: 0x242ac0

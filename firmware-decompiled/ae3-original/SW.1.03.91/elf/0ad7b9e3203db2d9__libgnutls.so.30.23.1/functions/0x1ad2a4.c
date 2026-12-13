@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、inet_aton 的调用。
 // rea decompile_all
 // name: gnutls_x509_crt_check_hostname2
 // address: 0x1ad2a4

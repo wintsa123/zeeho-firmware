@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配清零的内存、复制指定字节数的内存的操作。
 // rea decompile_all
 // name: xfrmnl_sa_set_sec_ctx
 // address: 0x10b200

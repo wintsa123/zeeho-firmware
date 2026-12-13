@@ -1,3 +1,4 @@
+// 功能：尝试从弱引用取得共享所有权。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<mmi::power::vehicle_power_state_t>>::lock
 // address: 0x14e4e0

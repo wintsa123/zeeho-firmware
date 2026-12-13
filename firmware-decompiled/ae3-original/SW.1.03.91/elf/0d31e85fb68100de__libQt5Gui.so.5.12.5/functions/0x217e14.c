@@ -1,3 +1,4 @@
+// 功能：析构 QDragLeaveEvent 对象。
 // rea decompile_all
 // name: QDragLeaveEvent::~QDragLeaveEvent
 // address: 0x217e14

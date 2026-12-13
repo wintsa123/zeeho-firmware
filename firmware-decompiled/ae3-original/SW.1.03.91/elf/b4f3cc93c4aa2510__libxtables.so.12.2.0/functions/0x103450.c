@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_malloc，不传入参数。
 // rea decompile_all
 // name: xtables_malloc
 // address: 0x103450

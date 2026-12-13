@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::indexOf、QString::contains 的调用。
 // rea decompile_all
 // name: FUN_002b7044
 // address: 0x2b7044

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 system，不传入参数。
 // rea decompile_all
 // name: QRandomGenerator64::system
 // address: 0x18fd50

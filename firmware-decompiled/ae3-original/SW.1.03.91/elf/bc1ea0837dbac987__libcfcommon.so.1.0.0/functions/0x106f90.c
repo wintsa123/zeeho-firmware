@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_deleter。
 // rea decompile_all
 // name: std::unique_ptr<_IO_FILE,int(*)(_IO_FILE*)>::get_deleter
 // address: 0x106f90

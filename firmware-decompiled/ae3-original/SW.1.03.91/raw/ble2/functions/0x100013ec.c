@@ -1,3 +1,4 @@
+// 功能：返回表达式 *DAT_1001ecac 的值。
 // rea decompile_all
 // name: thunk_FUN_1001eca4
 // address: 0x100013ec

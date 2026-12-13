@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_bind_key、rl_add_funmap_entry 的调用。
 // rea decompile_all
 // name: rl_add_defun
 // address: 0x123438

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: hcicmd_id_ret_pdufmt
 // address: 0x4b35c8

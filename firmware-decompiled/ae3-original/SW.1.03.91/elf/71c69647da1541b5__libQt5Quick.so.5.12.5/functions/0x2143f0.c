@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlScriptString::numberLiteral。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlScriptString::numberLiteral
 // address: 0x2143f0

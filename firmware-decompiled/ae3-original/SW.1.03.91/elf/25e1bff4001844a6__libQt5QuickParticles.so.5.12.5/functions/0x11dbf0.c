@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGMaterialShader::RenderState::combinedMatrix。
 // rea decompile_all
 // name: <EXTERNAL>::QSGMaterialShader::RenderState::combinedMatrix
 // address: 0x11dbf0

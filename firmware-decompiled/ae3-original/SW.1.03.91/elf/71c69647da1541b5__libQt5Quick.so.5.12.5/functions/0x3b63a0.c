@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportPropertyChanges：判断是否为 NormalProperty。
 // rea decompile_all
 // name: QQuickDesignerSupportPropertyChanges::isNormalProperty
 // address: 0x3b63a0

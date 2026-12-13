@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BufferDataCheck、AwMP3FindSyncWord 的调用。
 // rea decompile_all
 // name: MP3FRAMEDEC
 // address: 0x102bd8

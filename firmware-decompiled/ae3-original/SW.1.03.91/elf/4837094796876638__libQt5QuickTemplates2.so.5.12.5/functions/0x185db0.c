@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentPalette。
 // rea decompile_all
 // name: QQuickControlPrivate::parentPalette
 // address: 0x185db0

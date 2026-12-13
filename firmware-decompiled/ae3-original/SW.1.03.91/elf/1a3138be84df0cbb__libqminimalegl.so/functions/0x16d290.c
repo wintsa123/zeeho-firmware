@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00124f70、FUN_0016d1dc。
 // rea decompile_all
 // name: FT_Stream_OpenLZW
 // address: 0x16d290

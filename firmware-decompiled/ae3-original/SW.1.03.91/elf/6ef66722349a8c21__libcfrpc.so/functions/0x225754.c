@@ -1,3 +1,4 @@
+// 功能：构造 reactive_socket_recv_op_base 对象。
 // rea decompile_all
 // name: asio::detail::reactive_socket_recv_op_base<asio::mutable_buffer>::reactive_socket_recv_op_base
 // address: 0x225754

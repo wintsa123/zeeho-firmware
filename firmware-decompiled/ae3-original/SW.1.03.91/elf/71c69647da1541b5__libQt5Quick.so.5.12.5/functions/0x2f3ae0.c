@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPaintedItem 对象。
 // rea decompile_all
 // name: QQuickPaintedItem::QQuickPaintedItem
 // address: 0x2f3ae0

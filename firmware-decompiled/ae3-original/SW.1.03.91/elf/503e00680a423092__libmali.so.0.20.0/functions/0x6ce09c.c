@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(&DAT_012215e0 + (ulong)(param_1 - 0x141) * 0x50) 的值。
 // rea decompile_all
 // name: FUN_006ce09c
 // address: 0x6ce09c

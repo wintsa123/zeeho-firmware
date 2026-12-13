@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::QUrl、QFileDialogOptions::create 的调用。
 // rea decompile_all
 // name: FUN_00113980
 // address: 0x113980

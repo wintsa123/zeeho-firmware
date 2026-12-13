@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_LOOKUP_by_subject
 // address: 0x2765e0

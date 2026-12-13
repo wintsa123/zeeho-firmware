@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_CTX_start 的调用。
 // rea decompile_all
 // name: BN_exp
 // address: 0x2960a0

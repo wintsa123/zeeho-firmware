@@ -1,3 +1,4 @@
+// 功能：QQmlInstantiator：设置 模型。
 // rea decompile_all
 // name: QQmlInstantiator::setModel
 // address: 0x1b1140

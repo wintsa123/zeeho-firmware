@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002be45c、FUN_002375c8。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::keyReleased
 // address: 0x2b85a4

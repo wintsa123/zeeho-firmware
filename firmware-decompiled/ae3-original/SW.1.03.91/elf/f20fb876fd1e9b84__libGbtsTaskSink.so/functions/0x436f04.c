@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteLinkPolicyReq 消息。
 // rea decompile_all
 // name: CsrBtCmWriteLinkPolicyReqSer
 // address: 0x436f04

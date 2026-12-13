@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L2CA_UnRegisterReq。
 // rea decompile_all
 // name: CsrBtCmL2caUnRegisterReqHandler
 // address: 0x3ff7c0

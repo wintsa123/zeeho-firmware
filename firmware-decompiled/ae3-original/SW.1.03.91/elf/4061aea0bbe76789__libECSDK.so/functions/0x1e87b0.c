@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setsid。
 // rea decompile_all
 // name: <EXTERNAL>::setsid
 // address: 0x1e87b0

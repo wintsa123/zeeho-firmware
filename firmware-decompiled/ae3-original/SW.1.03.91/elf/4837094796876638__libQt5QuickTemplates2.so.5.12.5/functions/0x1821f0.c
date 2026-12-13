@@ -1,3 +1,4 @@
+// 功能：将调用转交给 disconnectFromView。
 // rea decompile_all
 // name: QQuickTumblerPrivate::disconnectFromView
 // address: 0x1821f0

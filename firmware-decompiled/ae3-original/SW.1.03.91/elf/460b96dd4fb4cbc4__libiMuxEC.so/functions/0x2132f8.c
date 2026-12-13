@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_add_cert_chain 的调用。
 // rea decompile_all
 // name: ssl3_output_cert_chain
 // address: 0x2132f8

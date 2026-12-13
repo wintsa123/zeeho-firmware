@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：创建 OpenGLContext。
 // rea decompile_all
 // name: QQuickDesignerSupport::createOpenGLContext
 // address: 0x3b34c0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 atYBeginningChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::atYBeginningChanged
 // address: 0x323ad0

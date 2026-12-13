@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdUtilSearchInstGetFromHandle、CsrBtSdSendSdSearchConfigCfm 的调用。
 // rea decompile_all
 // name: CsrBtSdSearchConfigReqIdleState
 // address: 0x3da3bc

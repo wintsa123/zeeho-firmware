@@ -1,3 +1,4 @@
+// 功能：QQuickItem：判断是否为 ComponentComplete。
 // rea decompile_all
 // name: QQuickItem::isComponentComplete
 // address: 0x2b0690

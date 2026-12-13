@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Uaarch64_get_accessors 的调用。
 // rea decompile_all
 // name: _ULaarch64_get_proc_name
 // address: 0x1030f0

@@ -1,3 +1,4 @@
+// 功能：构造 __normal_iterator 对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::__normal_iterator
 // address: 0x1fef0c

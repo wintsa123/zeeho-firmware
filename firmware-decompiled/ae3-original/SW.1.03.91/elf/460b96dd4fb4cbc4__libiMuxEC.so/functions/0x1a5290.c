@@ -1,3 +1,4 @@
+// 功能：imuxTcp：读取 TcpAckTimeOut。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::getTcpAckTimeOut
 // address: 0x1a5290

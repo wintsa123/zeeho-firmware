@@ -1,3 +1,4 @@
+// 功能：构造 DoContinuousPictureThread 对象。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoContinuousPictureThread::DoContinuousPictureThread
 // address: 0x11e930

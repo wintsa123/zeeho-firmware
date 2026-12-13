@@ -1,3 +1,4 @@
+// 功能：调用 getloadavg 并返回其结果。
 // rea decompile_all
 // name: getloadavg_sysdep
 // address: 0x43917c

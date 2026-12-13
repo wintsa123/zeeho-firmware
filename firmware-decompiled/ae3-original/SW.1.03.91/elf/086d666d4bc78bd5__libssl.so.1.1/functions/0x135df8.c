@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012233c、FUN_00122384。
 // rea decompile_all
 // name: SSL_free_buffers
 // address: 0x135df8

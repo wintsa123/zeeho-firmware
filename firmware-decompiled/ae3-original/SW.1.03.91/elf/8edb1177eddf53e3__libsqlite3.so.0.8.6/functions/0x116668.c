@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x88。
 // rea decompile_all
 // name: sqlite3_keyword_count
 // address: 0x116668

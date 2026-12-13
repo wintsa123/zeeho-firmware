@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detail::service_registry::destroy_services。
 // rea decompile_all
 // name: asio::execution_context::destroy
 // address: 0x1f2da4

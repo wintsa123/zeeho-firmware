@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDial::wheelEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDial::wheelEvent
 // address: 0x1302b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextBlock::blockNumber 的调用。
 // rea decompile_all
 // name: QTextCursor::blockNumber
 // address: 0x2bebe0

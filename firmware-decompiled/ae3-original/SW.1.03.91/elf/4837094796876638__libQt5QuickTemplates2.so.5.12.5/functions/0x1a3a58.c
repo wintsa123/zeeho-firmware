@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickDial::setHandle。
 // rea decompile_all
 // name: FUN_001a3a58
 // address: 0x1a3a58

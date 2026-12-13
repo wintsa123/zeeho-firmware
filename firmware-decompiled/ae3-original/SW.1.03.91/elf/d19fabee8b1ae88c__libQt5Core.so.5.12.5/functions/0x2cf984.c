@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 signalOffset 的调用。
 // rea decompile_all
 // name: QMetaObjectPrivate::signalIndex
 // address: 0x2cf984

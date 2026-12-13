@@ -1,3 +1,4 @@
+// 功能：析构 enable_shared_from_this 对象。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::power::PowerManager>::~enable_shared_from_this
 // address: 0x158d74

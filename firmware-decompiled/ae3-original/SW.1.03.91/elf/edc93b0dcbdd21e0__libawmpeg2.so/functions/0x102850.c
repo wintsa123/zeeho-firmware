@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2RequestBitstreamData 并返回其结果。
 // rea decompile_all
 // name: Mpeg2RequestBitstreamData
 // address: 0x102850

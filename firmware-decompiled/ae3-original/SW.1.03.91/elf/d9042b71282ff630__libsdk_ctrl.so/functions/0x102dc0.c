@@ -1,3 +1,4 @@
+// 功能：调用 audio_ctrl 并返回其结果。
 // rea decompile_all
 // name: audio_off
 // address: 0x102dc0

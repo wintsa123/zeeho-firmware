@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpUtilFreeConfigReq，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpUtilFreeConfigReq
 // address: 0x23a3d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: run_trap_cleanup
 // address: 0x44c820

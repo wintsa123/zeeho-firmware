@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wrpdu_type，不传入参数。
 // rea decompile_all
 // name: wrpdu_type
 // address: 0x23ffd0

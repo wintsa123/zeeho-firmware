@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::textDirection。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::textDirection
 // address: 0x1acbf0

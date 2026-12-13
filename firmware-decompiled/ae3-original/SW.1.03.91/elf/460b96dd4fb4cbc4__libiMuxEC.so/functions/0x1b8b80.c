@@ -1,3 +1,4 @@
+// 功能：检查是否具有 Valeria。
 // rea decompile_all
 // name: hasValeria
 // address: 0x1b8b80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::PackageFileInfo,std::allocator<mmi::upgrade::PackageFileInfo>>::_M_erase_at_end
 // address: 0x257bf4

@@ -1,3 +1,4 @@
+// 功能：处理 HidhControlInd。
 // rea decompile_all
 // name: handleHidhControlInd
 // address: 0x28d968

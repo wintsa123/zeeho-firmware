@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、mmi::bt::getClassicBtPhoneManagerInstance 的调用。
 // rea decompile_all
 // name: FUN_0061a8e8
 // address: 0x61a8e8

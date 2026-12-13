@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Msbc_PLC_good_frame，不传入参数。
 // rea decompile_all
 // name: Msbc_PLC_good_frame
 // address: 0x23af60

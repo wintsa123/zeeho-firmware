@@ -1,3 +1,4 @@
+// 功能：析构 QRegularExpression 对象。
 // rea decompile_all
 // name: QRegularExpression::~QRegularExpression
 // address: 0x188c60

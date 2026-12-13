@@ -1,3 +1,4 @@
+// 功能：使用互斥锁并通过条件变量通知等待者。
 // rea decompile_all
 // name: FUN_004079bc
 // address: 0x4079bc

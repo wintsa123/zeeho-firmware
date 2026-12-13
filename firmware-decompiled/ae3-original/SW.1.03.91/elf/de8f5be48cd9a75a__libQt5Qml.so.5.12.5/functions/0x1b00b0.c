@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extractQtMethod。
 // rea decompile_all
 // name: QV4::QObjectMethod::extractQtMethod
 // address: 0x1b00b0

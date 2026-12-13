@@ -1,3 +1,4 @@
+// 功能：将调用转交给 redoAvailable。
 // rea decompile_all
 // name: QTextDocument::redoAvailable
 // address: 0x1e30d0

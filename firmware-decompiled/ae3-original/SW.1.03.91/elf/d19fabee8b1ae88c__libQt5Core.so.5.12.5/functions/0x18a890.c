@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasTransitions。
 // rea decompile_all
 // name: QTimeZone::hasTransitions
 // address: 0x18a890

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::Connection::Connection。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::Connection::Connection
 // address: 0x1acbd0

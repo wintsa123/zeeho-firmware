@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：初始化 QrCodeBmpSize。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::initQrCodeBmpSize
 // address: 0x1f2b38

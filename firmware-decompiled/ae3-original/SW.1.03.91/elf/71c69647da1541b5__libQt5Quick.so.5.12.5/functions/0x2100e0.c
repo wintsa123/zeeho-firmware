@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitSize。
 // rea decompile_all
 // name: QQuickPixmap::implicitSize
 // address: 0x2100e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 XML_ParserReset。
 // rea decompile_all
 // name: FUN_001046dc
 // address: 0x1046dc

@@ -1,3 +1,4 @@
+// 功能：构造 QStackTextEngine 对象。
 // rea decompile_all
 // name: QStackTextEngine::QStackTextEngine
 // address: 0x287eec

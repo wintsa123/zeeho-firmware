@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::notify。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::notify
 // address: 0x1e5a10

@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 applicationStateChanged 信号。
 // rea decompile_all
 // name: QGuiApplication::applicationStateChanged
 // address: 0x2055a4

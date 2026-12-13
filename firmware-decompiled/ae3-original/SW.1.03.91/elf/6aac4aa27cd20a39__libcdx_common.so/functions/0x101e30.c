@@ -1,3 +1,4 @@
+// 功能：调用 IniparserGetDouble 并返回其结果。
 // rea decompile_all
 // name: IniparserGetDouble
 // address: 0x101e30

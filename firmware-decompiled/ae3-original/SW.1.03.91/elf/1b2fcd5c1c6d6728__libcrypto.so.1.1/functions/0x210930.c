@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ENGINE_get_finish_function
 // address: 0x210930

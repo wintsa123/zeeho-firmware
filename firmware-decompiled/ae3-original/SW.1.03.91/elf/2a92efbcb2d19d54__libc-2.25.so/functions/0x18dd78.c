@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tzset 的调用。
 // rea decompile_all
 // name: mktime
 // address: 0x18dd78

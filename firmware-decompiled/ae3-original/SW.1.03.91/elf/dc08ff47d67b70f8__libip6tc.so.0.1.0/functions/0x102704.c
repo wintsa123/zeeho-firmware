@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 ip6tc_delete_chain。
 // rea decompile_all
 // name: FUN_00102704
 // address: 0x102704

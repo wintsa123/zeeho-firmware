@@ -1,3 +1,4 @@
+// 功能：Arg：解析 short_radix。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_short_radix
 // address: 0x1036c0

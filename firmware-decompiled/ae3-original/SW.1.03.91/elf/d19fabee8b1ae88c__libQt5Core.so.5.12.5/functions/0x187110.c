@@ -1,3 +1,4 @@
+// 功能：析构 QCryptographicHash 对象。
 // rea decompile_all
 // name: QCryptographicHash::~QCryptographicHash
 // address: 0x187110

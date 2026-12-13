@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPathCubic::control1XChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00258e80
 // address: 0x258e80

@@ -1,3 +1,4 @@
+// 功能：any_executor_base：复制 object。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::copy_object<asio::io_context::basic_executor_type<std::allocator<void>,4ul>>
 // address: 0x22c294

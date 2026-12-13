@@ -1,3 +1,4 @@
+// 功能：BootAnimationService：初始化 FrameBuffer。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::initFrameBuffer
 // address: 0x15f1b8

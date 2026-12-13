@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::positionToRectangle。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::positionToRectangle
 // address: 0x185f40

@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformNativeInterface 的 windowPropertyChanged 信号。
 // rea decompile_all
 // name: QPlatformNativeInterface::windowPropertyChanged
 // address: 0x3d4d48

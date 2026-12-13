@@ -1,3 +1,4 @@
+// 功能：发出 QQuickContainer 的 contentWidthChanged 信号。
 // rea decompile_all
 // name: QQuickContainer::contentWidthChanged
 // address: 0x19b884

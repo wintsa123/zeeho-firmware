@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：读取 InstrumentUnit。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::getInstrumentUnit
 // address: 0x1c4648

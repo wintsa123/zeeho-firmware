@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x20) 的值。
 // rea decompile_all
 // name: QSurfaceFormat::swapBehavior
 // address: 0x2046e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::_M_mutate、_M_sync 的调用。
 // rea decompile_all
 // name: std::stringbuf::setbuf
 // address: 0x10343a4

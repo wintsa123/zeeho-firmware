@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 位置。
 // rea decompile_all
 // name: QWindow::setPosition
 // address: 0x1dede0

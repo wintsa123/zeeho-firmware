@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMovie::currentPixmap。
 // rea decompile_all
 // name: <EXTERNAL>::QMovie::currentPixmap
 // address: 0x211b10

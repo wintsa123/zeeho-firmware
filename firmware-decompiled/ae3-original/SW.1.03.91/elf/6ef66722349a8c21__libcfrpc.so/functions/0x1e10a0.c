@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<unsigned_int_const,mmi::utils::AsioWaitData>>>::construct<std::pair<unsigned_int_const,mmi::utils::AsioWaitData>,std::pair<unsigned_int,mmi::utils::AsioWaitData>>
 // address: 0x1e10a0

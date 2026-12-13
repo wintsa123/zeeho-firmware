@@ -1,3 +1,4 @@
+// 功能：将调用转交给 particleStateChange。
 // rea decompile_all
 // name: QQuickParticleSystem::particleStateChange
 // address: 0x11d3d0

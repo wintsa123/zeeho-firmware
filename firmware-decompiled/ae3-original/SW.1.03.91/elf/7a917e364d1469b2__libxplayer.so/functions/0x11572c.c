@@ -1,3 +1,4 @@
+// 功能：设置 AudioStreamDataInfo。
 // rea decompile_all
 // name: setAudioStreamDataInfo
 // address: 0x11572c

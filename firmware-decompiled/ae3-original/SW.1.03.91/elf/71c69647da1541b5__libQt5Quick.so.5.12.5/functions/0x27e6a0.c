@@ -1,3 +1,4 @@
+// 功能：QSGBasicGlyphNode：设置 Style。
 // rea decompile_all
 // name: QSGBasicGlyphNode::setStyle
 // address: 0x27e6a0

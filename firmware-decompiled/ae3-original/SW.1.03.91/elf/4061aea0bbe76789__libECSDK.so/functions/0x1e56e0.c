@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CheckSuppressUnusableQuestions，不传入参数。
 // rea decompile_all
 // name: CheckSuppressUnusableQuestions
 // address: 0x1e56e0

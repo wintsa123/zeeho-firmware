@@ -1,3 +1,4 @@
+// 功能：解析 mv_info。
 // rea decompile_all
 // name: parse_mv_info
 // address: 0x1249ec

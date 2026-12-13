@@ -1,3 +1,4 @@
+// 功能：发出 QDoubleValidator 的 topChanged 信号。
 // rea decompile_all
 // name: QDoubleValidator::topChanged
 // address: 0x3d983c

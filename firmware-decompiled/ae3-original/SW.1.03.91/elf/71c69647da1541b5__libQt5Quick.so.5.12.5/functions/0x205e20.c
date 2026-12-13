@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 PersistentSelection。
 // rea decompile_all
 // name: QQuickTextInput::setPersistentSelection
 // address: 0x205e20

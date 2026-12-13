@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGridLayoutEngine::invalidate 的调用。
 // rea decompile_all
 // name: FUN_001136a0
 // address: 0x1136a0

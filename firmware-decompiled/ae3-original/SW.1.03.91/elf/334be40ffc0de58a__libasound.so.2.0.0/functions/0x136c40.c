@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_poll_descriptors，不传入参数。
 // rea decompile_all
 // name: snd_seq_poll_descriptors
 // address: 0x136c40

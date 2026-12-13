@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar2 - uVar3。
 // rea decompile_all
 // name: CsrUtf16StrICmp
 // address: 0x53056c

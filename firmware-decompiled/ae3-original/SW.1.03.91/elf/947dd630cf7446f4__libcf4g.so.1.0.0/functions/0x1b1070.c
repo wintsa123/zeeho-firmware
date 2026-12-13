@@ -1,3 +1,4 @@
+// 功能：MaintainInfo：执行赋值操作。
 // rea decompile_all
 // name: mmi::four_g::MaintainInfo::operator=
 // address: 0x1b1070

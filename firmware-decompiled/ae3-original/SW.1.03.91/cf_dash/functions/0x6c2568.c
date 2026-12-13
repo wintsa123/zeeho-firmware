@@ -1,3 +1,4 @@
+// 功能：发出 ChargeData 的 currentChargeStateChanged 信号。
 // rea decompile_all
 // name: ChargeData::currentChargeStateChanged
 // address: 0x6c2568

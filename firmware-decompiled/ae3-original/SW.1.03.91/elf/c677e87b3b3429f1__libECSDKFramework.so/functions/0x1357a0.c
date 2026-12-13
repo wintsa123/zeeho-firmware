@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：初始化 IRecorder。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::initializeIRecorder
 // address: 0x1357a0

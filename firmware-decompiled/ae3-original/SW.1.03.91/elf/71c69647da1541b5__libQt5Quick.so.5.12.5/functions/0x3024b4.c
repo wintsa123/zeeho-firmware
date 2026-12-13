@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 accepted 信号。
 // rea decompile_all
 // name: QQuickTextInput::accepted
 // address: 0x3024b4

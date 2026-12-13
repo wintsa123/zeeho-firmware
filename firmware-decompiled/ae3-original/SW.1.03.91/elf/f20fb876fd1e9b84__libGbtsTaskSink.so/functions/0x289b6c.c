@@ -1,3 +1,4 @@
+// 功能：启动 ConnectAccept。
 // rea decompile_all
 // name: startConnectAccept
 // address: 0x289b6c

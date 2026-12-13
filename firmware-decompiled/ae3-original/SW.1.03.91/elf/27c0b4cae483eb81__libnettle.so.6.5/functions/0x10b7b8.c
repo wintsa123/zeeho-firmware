@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010b66c。
 // rea decompile_all
 // name: nettle_base64_encode_raw
 // address: 0x10b7b8

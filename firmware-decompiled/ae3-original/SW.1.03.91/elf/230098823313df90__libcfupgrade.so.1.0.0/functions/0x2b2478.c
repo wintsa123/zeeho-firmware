@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：删除 File。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::deleteFile
 // address: 0x2b2478

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_system_recv_timeout，不传入参数。
 // rea decompile_all
 // name: gnutls_system_recv_timeout
 // address: 0x12eee0

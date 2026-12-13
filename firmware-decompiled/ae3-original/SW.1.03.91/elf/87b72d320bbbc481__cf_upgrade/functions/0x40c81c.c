@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“MMI mmi_upgrade started...”。
 // rea decompile_all
 // name: FUN_0040c81c
 // address: 0x40c81c

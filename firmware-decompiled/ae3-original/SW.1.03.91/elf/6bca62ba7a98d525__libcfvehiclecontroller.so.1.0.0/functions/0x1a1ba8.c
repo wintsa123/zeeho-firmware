@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getFuelInfo response”。
 // rea decompile_all
 // name: FUN_001a1ba8
 // address: 0x1a1ba8

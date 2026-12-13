@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aboutToClose。
 // rea decompile_all
 // name: QIODevice::aboutToClose
 // address: 0x189350

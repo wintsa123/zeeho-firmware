@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DWLMallocLinear、CdcMemSet 的调用。
 // rea decompile_all
 // name: Vp9AllocateSegmentMap
 // address: 0x10cbc4

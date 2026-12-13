@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：设置 LogLevel。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::setLogLevel
 // address: 0x1077f0

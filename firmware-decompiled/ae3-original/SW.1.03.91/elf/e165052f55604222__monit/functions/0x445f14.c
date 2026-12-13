@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、__ctype_toupper_loc 的调用。
 // rea decompile_all
 // name: Str_endsWith
 // address: 0x445f14

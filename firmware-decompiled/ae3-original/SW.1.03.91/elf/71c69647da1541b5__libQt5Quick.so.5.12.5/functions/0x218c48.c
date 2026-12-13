@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlPrivate::qdeclarativeelement_destructor、QQuickPropertyAnimation 的调用。
 // rea decompile_all
 // name: FUN_00218c48
 // address: 0x218c48

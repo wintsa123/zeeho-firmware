@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_new_string、plist_dict_set_item 的调用。
 // rea decompile_all
 // name: pair_record_set_host_id
 // address: 0x1d1500

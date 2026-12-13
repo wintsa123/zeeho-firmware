@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketTcpAcceptInd 消息。
 // rea decompile_all
 // name: CsrIpSocketTcpAcceptIndSer
 // address: 0x524f88

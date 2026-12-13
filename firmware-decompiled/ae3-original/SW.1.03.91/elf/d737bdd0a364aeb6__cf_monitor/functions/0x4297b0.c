@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock_guard、shared_ptr 的调用。
 // rea decompile_all
 // name: FUN_004297b0
 // address: 0x4297b0

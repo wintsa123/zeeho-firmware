@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cJSON_ReplaceItemInArray，不传入参数。
 // rea decompile_all
 // name: cJSON_ReplaceItemInArray
 // address: 0x240630

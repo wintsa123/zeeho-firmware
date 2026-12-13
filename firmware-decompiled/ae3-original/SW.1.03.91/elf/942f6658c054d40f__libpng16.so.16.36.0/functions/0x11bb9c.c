@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gmtime、png_convert_from_struct_tm 的调用。
 // rea decompile_all
 // name: png_convert_from_time_t
 // address: 0x11bb9c

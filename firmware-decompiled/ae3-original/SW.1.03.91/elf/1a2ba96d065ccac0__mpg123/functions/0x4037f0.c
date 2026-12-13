@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_add_substring。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_add_substring
 // address: 0x4037f0

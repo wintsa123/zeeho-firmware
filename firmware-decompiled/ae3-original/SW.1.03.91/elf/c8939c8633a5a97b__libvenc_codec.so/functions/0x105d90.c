@@ -1,3 +1,4 @@
+// 功能：将调用转交给 jpeg_set_quant_tbl，不传入参数。
 // rea decompile_all
 // name: jpeg_set_quant_tbl
 // address: 0x105d90

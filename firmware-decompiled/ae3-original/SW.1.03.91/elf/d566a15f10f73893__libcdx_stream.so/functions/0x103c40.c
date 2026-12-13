@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CacheManagerDestroy。
 // rea decompile_all
 // name: CacheManagerDestroy
 // address: 0x103c40

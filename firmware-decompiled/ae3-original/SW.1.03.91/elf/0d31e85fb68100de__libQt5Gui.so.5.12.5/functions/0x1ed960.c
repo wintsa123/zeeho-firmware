@@ -1,3 +1,4 @@
+// 功能：构造 QTextFrameFormat 对象。
 // rea decompile_all
 // name: QTextFrameFormat::QTextFrameFormat
 // address: 0x1ed960

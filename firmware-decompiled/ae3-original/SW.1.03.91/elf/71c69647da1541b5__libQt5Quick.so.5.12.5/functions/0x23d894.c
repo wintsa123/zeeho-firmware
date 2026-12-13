@@ -1,3 +1,4 @@
+// 功能：QQuickPixmap：判断是否为 Null。
 // rea decompile_all
 // name: QQuickPixmap::isNull
 // address: 0x23d894

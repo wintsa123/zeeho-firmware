@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpinBox::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::accessibleRole
 // address: 0x132890

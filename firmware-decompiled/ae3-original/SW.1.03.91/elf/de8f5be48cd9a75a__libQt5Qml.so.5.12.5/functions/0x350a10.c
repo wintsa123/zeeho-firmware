@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModelGroup：移除 Groups。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::removeGroups
 // address: 0x350a10

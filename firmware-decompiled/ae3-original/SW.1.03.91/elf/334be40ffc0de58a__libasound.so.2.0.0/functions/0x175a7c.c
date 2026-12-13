@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_unlink_hw_ptr、snd1_pcm_unlink_appl_ptr 的调用。
 // rea decompile_all
 // name: FUN_00175a7c
 // address: 0x175a7c

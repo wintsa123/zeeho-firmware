@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lengthVectorProperty。
 // rea decompile_all
 // name: QTextFormat::lengthVectorProperty
 // address: 0x1e96d0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractButton 的 downChanged 信号。
 // rea decompile_all
 // name: QQuickAbstractButton::downChanged
 // address: 0x1d9cf4

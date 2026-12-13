@@ -1,3 +1,4 @@
+// 功能：QTextureFileData：设置 GLFormat。
 // rea decompile_all
 // name: QTextureFileData::setGLFormat
 // address: 0x392fb0

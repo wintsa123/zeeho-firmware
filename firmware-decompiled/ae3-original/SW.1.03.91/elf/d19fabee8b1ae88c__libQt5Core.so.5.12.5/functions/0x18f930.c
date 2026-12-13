@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exitStatus。
 // rea decompile_all
 // name: QProcess::exitStatus
 // address: 0x18f930

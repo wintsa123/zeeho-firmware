@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDmPrimHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtScDmPrimHandler
 // address: 0x23a450

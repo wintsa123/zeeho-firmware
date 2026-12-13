@@ -1,3 +1,4 @@
+// 功能：QAbstractItemModel：设置 HeaderData。
 // rea decompile_all
 // name: QAbstractItemModel::setHeaderData
 // address: 0x2993c8

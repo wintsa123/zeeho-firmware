@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 Odometer。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendOdometer
 // address: 0x1e6f20

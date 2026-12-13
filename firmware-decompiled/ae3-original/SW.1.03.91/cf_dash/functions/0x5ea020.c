@@ -1,3 +1,4 @@
+// 功能：析构 NotificationInfoConfig 对象。
 // rea decompile_all
 // name: mmi::notification::NotificationInfoConfig::~NotificationInfoConfig
 // address: 0x5ea020

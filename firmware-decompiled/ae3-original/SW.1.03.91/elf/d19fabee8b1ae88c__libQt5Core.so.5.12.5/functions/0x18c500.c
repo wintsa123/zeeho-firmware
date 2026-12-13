@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markPendingSocketNotifiers。
 // rea decompile_all
 // name: QEventDispatcherUNIXPrivate::markPendingSocketNotifiers
 // address: 0x18c500

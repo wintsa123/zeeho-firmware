@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplication::applicationName、QDir::tempPath 的调用。
 // rea decompile_all
 // name: FUN_00264528
 // address: 0x264528

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickCurve::xChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00258444
 // address: 0x258444

@@ -1,3 +1,4 @@
+// 功能：判断是否为 trusted_path_normalize。
 // rea decompile_all
 // name: is_trusted_path_normalize
 // address: 0x104b08

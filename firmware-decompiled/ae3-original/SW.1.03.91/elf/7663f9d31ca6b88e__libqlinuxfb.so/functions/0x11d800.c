@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::subpixelAntialiasingTypeHint。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::subpixelAntialiasingTypeHint
 // address: 0x11d800

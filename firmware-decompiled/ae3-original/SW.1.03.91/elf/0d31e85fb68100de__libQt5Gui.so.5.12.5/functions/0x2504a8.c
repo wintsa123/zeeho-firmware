@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBuffer::buffer、QIODevice::write 的调用。
 // rea decompile_all
 // name: QPicture::save
 // address: 0x2504a8

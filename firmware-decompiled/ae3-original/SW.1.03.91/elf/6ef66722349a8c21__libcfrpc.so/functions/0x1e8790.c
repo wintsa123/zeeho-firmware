@@ -1,3 +1,4 @@
+// 功能：析构 auto_service_ptr 对象。
 // rea decompile_all
 // name: asio::detail::service_registry::auto_service_ptr::~auto_service_ptr
 // address: 0x1e8790

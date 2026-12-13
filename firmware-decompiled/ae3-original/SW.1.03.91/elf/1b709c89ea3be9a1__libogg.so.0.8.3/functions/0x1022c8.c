@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ogg_stream_check、memmove 的调用。
 // rea decompile_all
 // name: ogg_stream_iovecin
 // address: 0x1022c8

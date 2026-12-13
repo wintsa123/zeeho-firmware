@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、memcpy 的调用。
 // rea decompile_all
 // name: gnutls_x509_privkey_get_seed
 // address: 0x1a7d9c

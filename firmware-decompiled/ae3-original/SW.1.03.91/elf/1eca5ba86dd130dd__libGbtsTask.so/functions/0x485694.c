@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtIpMacAddressReq 消息。
 // rea decompile_all
 // name: CsrBtIpMacAddressReqSer
 // address: 0x485694

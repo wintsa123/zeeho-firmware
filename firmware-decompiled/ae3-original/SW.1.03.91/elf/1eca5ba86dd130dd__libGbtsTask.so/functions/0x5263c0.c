@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTftpDeactivateReq 消息。
 // rea decompile_all
 // name: CsrTftpDeactivateReqDes
 // address: 0x5263c0

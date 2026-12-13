@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRD_UTIL_norm_s、memcpy 的调用。
 // rea decompile_all
 // name: FUN_0010f5c8
 // address: 0x10f5c8

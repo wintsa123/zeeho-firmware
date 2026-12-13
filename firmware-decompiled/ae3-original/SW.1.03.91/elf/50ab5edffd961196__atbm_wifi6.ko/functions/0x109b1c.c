@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__netdev_alloc_skb 的调用。
 // rea decompile_all
 // name: FUN_00109b1c
 // address: 0x109b1c

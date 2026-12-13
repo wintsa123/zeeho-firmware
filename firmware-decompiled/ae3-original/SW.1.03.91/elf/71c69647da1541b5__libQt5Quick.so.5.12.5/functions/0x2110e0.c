@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：设置 TopPadding。
 // rea decompile_all
 // name: QQuickBasePositioner::setTopPadding
 // address: 0x2110e0

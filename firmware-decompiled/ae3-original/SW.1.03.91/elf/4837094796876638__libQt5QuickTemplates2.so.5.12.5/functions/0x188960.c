@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottomInset。
 // rea decompile_all
 // name: QQuickControl::bottomInset
 // address: 0x188960

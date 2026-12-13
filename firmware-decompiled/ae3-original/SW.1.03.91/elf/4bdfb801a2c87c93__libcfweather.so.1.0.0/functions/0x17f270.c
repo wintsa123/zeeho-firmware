@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::weather::WeatherManager>::destroy<mmi::weather::WeatherManager>
 // address: 0x17f270

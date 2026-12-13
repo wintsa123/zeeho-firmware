@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IonFree、SunxiMemPfree 的调用。
 // rea decompile_all
 // name: allocFree
 // address: 0x101638

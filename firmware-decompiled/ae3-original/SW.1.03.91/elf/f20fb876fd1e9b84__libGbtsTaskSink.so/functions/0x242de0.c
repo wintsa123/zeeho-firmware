@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timeOutHandler，不传入参数。
 // rea decompile_all
 // name: timeOutHandler
 // address: 0x242de0

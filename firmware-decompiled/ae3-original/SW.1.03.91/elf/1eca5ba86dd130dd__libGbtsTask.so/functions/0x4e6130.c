@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、timer_cancel 的调用。
 // rea decompile_all
 // name: FLOW_Setup
 // address: 0x4e6130

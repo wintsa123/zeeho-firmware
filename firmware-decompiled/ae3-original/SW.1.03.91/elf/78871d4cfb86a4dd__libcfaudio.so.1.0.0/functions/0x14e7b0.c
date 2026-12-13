@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_equals。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<mmi::audio::AudioStreamType,std::pair<mmi::audio::AudioStreamType_const,std::__cxx11::string>,std::__detail::_Select1st,std::equal_to<mmi::audio::AudioStreamType>,unsigned_long,false>::_S_equals
 // address: 0x14e7b0

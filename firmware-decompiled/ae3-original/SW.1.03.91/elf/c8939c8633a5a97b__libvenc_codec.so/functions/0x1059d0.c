@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __EncAdapterMemPalloc。
 // rea decompile_all
 // name: <EXTERNAL>::__EncAdapterMemPalloc
 // address: 0x1059d0

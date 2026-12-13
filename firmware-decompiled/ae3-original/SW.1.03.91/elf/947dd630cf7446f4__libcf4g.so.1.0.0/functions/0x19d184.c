@@ -1,3 +1,4 @@
+// 功能：vector：在末尾添加元素。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::four_g::IFourGListener>,std::allocator<std::weak_ptr<mmi::four_g::IFourGListener>>>::push_back
 // address: 0x19d184

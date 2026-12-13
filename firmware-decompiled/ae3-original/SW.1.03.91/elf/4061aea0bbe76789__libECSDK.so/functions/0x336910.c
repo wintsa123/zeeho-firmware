@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见打开文件流、关闭文件流的操作。
 // rea decompile_all
 // name: FUN_00336910
 // address: 0x336910

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、pthread_mutex_init 的调用。
 // rea decompile_all
 // name: thrdCreate
 // address: 0x142824

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 kill 的调用。
 // rea decompile_all
 // name: killpg
 // address: 0x131200

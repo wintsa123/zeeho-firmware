@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScSspPasskeyResBondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScSspPasskeyResBondingS
 // address: 0x23c9b0

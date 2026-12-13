@@ -1,3 +1,4 @@
+// 功能：读取 remote_device_cod_fromfile。
 // rea decompile_all
 // name: get_remote_device_cod_fromfile
 // address: 0x248b84

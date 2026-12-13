@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_shutdown_session，不传入参数。
 // rea decompile_all
 // name: rfc_shutdown_session
 // address: 0x23b060

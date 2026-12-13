@@ -1,3 +1,4 @@
+// 功能：_Function_handler：调用所包装的可调用对象。
 // rea decompile_all
 // name: std::_Function_handler<bool(llvm::Bifrost::ModId,llvm::Bifrost::FamId),bool(*)(llvm::Bifrost::ModId,llvm::Bifrost::FamId)>::_M_invoke
 // address: 0x6d2b84

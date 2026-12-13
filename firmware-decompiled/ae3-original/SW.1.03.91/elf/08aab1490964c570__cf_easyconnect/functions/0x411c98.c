@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::IRpcRequestHandler::IRpcRequestHandler 的调用。
 // rea decompile_all
 // name: FUN_00411c98
 // address: 0x411c98

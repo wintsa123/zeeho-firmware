@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpCtSetBrowsedPlayerCfm。
 // rea decompile_all
 // name: handleAvrcpCtSetBrowsedPlayerCfm
 // address: 0x2c9f78

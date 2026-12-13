@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTabBar 对象。
 // rea decompile_all
 // name: QQuickTabBar::QQuickTabBar
 // address: 0x1d0230

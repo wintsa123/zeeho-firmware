@@ -1,3 +1,4 @@
+// 功能：将调用转交给 when。
 // rea decompile_all
 // name: QQuickState::when
 // address: 0x202f00

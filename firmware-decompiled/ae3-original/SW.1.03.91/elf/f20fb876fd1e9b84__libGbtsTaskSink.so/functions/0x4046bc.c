@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtCmL2caFindL2caConnElementFromReserveBtConnIdPsmContext
 // address: 0x4046bc

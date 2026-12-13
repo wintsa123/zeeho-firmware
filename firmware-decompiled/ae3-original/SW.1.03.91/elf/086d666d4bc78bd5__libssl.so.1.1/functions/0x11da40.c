@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_sk_push。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_sk_push
 // address: 0x11da40

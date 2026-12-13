@@ -1,3 +1,4 @@
+// 功能：BTMusicPage：设置 标题。
 // rea decompile_all
 // name: BTMusicPage::setTitle
 // address: 0x69a5d8

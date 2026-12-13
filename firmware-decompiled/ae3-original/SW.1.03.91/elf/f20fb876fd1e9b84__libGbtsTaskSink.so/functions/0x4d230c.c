@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、DM_SendMessageAMphandle 的调用。
 // rea decompile_all
 // name: dm_handle_accept_connection_par_update_signal
 // address: 0x4d230c

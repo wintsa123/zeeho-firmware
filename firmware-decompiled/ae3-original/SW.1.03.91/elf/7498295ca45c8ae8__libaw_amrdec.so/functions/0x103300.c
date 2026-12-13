@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_LPC_a_weight，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_LPC_a_weight
 // address: 0x103300

@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：关闭 FileTransport。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::closeFileTransport
 // address: 0x178198

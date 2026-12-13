@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: __gmpn_sec_sqr_itch
 // address: 0x144160

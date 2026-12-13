@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transitionRunning。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::transitionRunning
 // address: 0x20cfb0

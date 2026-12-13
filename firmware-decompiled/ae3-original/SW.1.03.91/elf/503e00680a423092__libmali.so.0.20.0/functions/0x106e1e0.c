@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wstring::crbegin
 // address: 0x106e1e0

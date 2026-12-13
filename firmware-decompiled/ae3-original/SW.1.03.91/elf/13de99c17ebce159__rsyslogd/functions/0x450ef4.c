@@ -1,3 +1,4 @@
+// 功能：读取 FIOPName。
 // rea decompile_all
 // name: getFIOPName
 // address: 0x450ef4

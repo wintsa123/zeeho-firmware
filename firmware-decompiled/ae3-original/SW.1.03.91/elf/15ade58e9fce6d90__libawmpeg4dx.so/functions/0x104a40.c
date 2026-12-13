@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4Divx311SetQuantMatrix。
 // rea decompile_all
 // name: Mp4Divx311SetQuantMatrix
 // address: 0x104a40

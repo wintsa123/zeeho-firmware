@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceCanUpgrade 日志“Positive response received, success”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::validateResponse
 // address: 0x2c41c8

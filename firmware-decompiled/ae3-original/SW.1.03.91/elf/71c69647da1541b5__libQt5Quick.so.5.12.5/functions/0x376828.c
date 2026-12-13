@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQmlDelegateModel::delegate 的调用。
 // rea decompile_all
 // name: FUN_00376828
 // address: 0x376828

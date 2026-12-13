@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00118c58、FUN_0011a8c4。
 // rea decompile_all
 // name: _rl_vi_domove_callback
 // address: 0x11aa8c

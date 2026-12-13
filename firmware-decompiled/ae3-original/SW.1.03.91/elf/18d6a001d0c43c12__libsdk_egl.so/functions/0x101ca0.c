@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glGetShaderInfoLog。
 // rea decompile_all
 // name: <EXTERNAL>::glGetShaderInfoLog
 // address: 0x101ca0

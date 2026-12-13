@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 SocketTimeoutPeriod。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getSocketTimeoutPeriod
 // address: 0x239668

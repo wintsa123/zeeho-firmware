@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdScReadDeviceRecordCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtSdScReadDeviceRecordCfmHandler
 // address: 0x244410

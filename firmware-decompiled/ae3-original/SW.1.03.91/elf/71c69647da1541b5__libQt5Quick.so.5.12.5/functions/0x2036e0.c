@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLine::x。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLine::x
 // address: 0x2036e0

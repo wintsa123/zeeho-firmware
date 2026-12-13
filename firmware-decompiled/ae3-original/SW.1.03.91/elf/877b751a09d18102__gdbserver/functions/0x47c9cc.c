@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv 的调用。
 // rea decompile_all
 // name: FUN_0047c9cc
 // address: 0x47c9cc

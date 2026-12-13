@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 ContentWidth。
 // rea decompile_all
 // name: QQuickPopup::setContentWidth
 // address: 0x1b8820

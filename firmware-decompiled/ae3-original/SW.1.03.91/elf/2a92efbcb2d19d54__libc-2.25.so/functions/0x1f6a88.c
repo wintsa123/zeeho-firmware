@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、passwd2des 的调用。
 // rea decompile_all
 // name: xdecrypt
 // address: 0x1f6a88

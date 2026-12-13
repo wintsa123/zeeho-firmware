@@ -1,3 +1,4 @@
+// 功能：调用 QQuickFlickable::flickingHorizontallyChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00324d68
 // address: 0x324d68

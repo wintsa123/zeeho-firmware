@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00219cb8 的值。
 // rea decompile_all
 // name: gnu_get_libc_version
 // address: 0x11f858

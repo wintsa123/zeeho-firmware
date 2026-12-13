@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get，不传入参数。
 // rea decompile_all
 // name: std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::get
 // address: 0x195f40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 paletteChange。
 // rea decompile_all
 // name: QQuickControl::paletteChange
 // address: 0x184490

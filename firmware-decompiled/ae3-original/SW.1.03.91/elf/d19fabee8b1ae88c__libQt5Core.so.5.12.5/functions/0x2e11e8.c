@@ -1,3 +1,4 @@
+// 功能：QMimeData：移除 格式。
 // rea decompile_all
 // name: QMimeData::removeFormat
 // address: 0x2e11e8

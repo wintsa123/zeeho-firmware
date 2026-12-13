@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strspn。
 // rea decompile_all
 // name: <EXTERNAL>::strspn
 // address: 0x1035e0

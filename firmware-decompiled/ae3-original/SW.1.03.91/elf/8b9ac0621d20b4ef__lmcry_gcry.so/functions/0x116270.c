@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parser_warnmsg，不传入参数。
 // rea decompile_all
 // name: parser_warnmsg
 // address: 0x116270

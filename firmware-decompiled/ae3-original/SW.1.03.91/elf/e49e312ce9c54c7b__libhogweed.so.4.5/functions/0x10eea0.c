@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_buffer_grow、nettle_pgp_put_uint16 的调用。
 // rea decompile_all
 // name: nettle_pgp_put_length
 // address: 0x10eea0

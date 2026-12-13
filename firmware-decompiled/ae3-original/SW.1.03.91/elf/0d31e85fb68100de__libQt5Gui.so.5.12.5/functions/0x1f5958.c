@@ -1,3 +1,4 @@
+// 功能：构造 QAccessiblePlugin 对象。
 // rea decompile_all
 // name: QAccessiblePlugin::QAccessiblePlugin
 // address: 0x1f5958

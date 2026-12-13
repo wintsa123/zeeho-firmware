@@ -1,3 +1,4 @@
+// 功能：QtPrivate：判断是否为 Ascii。
 // rea decompile_all
 // name: QtPrivate::isAscii
 // address: 0x1f9c44

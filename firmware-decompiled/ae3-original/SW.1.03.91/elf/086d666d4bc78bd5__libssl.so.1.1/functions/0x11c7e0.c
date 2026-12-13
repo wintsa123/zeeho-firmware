@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 COMP_zlib。
 // rea decompile_all
 // name: <EXTERNAL>::COMP_zlib
 // address: 0x11c7e0

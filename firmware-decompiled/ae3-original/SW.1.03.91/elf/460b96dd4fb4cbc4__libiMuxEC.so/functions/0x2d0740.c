@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_DigestAlgorithm_init_bio。
 // rea decompile_all
 // name: cms_DigestedData_init_bio
 // address: 0x2d0740

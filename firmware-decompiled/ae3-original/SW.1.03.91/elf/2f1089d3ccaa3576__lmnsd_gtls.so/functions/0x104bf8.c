@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_certificate_free_credentials、gnutls_global_deinit 的调用。
 // rea decompile_all
 // name: nsd_gtlsClassExit
 // address: 0x104bf8

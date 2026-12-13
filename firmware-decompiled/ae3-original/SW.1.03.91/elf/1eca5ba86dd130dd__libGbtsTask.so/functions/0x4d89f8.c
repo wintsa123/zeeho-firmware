@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_is_private_resolvable、tbdaddr_is_private_nonresolvable 的调用。
 // rea decompile_all
 // name: sm_handle_advertising_report
 // address: 0x4d89f8

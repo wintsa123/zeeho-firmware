@@ -1,3 +1,4 @@
+// 功能：QPixmapIconEngine：添加 File。
 // rea decompile_all
 // name: QPixmapIconEngine::addFile
 // address: 0x259380

@@ -1,3 +1,4 @@
+// 功能：构造 delete_reserved_lt_addr_req 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_delete_reserved_lt_addr_req
 // address: 0x4fe688

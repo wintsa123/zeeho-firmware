@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：设置 PdfVersion。
 // rea decompile_all
 // name: QPdfEngine::setPdfVersion
 // address: 0x34f06c

@@ -1,3 +1,4 @@
+// 功能：QDateTime：添加 MSecs。
 // rea decompile_all
 // name: QDateTime::addMSecs
 // address: 0x1d8cec

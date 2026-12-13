@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：启用 AudioDelay。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::enableAudioDelay
 // address: 0x155f58

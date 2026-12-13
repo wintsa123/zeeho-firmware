@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLocal8Bit_helper 的调用。
 // rea decompile_all
 // name: FUN_001369d4
 // address: 0x1369d4

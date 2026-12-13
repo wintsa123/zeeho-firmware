@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bytesAvailable。
 // rea decompile_all
 // name: QIODevice::bytesAvailable
 // address: 0x18de90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_cleanse、CRYPTO_free 的调用。
 // rea decompile_all
 // name: EC_POINT_clear_free
 // address: 0x22d5b0

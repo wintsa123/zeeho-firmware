@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见发起系统调用或异常请求、检查独占访问条件的操作。
 // rea decompile_all
 // name: __lll_lock_wait_private
 // address: 0x1101c0

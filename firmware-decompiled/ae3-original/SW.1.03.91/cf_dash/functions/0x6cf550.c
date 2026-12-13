@@ -1,3 +1,4 @@
+// 功能：发出 BaseSettingsPage 的 screenLightPngChanged 信号。
 // rea decompile_all
 // name: BaseSettingsPage::screenLightPngChanged
 // address: 0x6cf550

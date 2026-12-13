@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABuffer::ABuffer、memcpy 的调用。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDataArray::push
 // address: 0x13dbe8

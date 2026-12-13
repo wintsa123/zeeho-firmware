@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + 0xa0) 的值。
 // rea decompile_all
 // name: QXmlStreamReader::device
 // address: 0x31e0c4

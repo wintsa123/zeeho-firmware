@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegExp::QRegExp、QRegExp::setCaseSensitivity 的调用。
 // rea decompile_all
 // name: QString::section
 // address: 0x20478c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusOutEvent。
 // rea decompile_all
 // name: QQuickControl::focusOutEvent
 // address: 0x1869c0

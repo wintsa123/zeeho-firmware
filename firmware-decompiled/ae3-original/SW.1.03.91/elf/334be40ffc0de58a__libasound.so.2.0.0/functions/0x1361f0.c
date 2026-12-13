@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_linear_get_index，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_linear_get_index
 // address: 0x1361f0

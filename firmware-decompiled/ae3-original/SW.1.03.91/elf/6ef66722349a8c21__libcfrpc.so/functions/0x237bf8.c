@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 accept、std::error_code::value 的调用。
 // rea decompile_all
 // name: asio::detail::socket_ops::non_blocking_accept
 // address: 0x237bf8

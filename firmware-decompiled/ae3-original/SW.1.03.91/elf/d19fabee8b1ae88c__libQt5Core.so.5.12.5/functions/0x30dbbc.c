@@ -1,3 +1,4 @@
+// 功能：QDataStream：设置 Device。
 // rea decompile_all
 // name: QDataStream::setDevice
 // address: 0x30dbbc

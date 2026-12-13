@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_munmap 的调用。
 // rea decompile_all
 // name: snd_pcm_hw_free
 // address: 0x1582cc

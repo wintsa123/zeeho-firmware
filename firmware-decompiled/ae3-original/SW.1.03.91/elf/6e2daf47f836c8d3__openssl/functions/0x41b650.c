@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_dane_enable。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_dane_enable
 // address: 0x41b650

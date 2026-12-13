@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Send_HCI_Reject_Synchronous_Connection 的调用。
 // rea decompile_all
 // name: FUN_004c0000
 // address: 0x4c0000

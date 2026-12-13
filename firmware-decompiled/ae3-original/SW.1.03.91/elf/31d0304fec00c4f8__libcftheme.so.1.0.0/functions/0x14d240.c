@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::upgrade::IOtaObserver>::shared_ptr<mmi::theme::OtaObserver,void>
 // address: 0x14d240

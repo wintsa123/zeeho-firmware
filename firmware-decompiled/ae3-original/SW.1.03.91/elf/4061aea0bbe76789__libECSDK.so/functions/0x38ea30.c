@@ -1,3 +1,4 @@
+// 功能：ostringstream：交换对象内容。
 // rea decompile_all
 // name: std::__cxx11::ostringstream::swap
 // address: 0x38ea30

@@ -1,3 +1,4 @@
+// 功能：AEvent：设置 Ptr。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::setPtr
 // address: 0x309e00

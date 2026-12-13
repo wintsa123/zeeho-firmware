@@ -1,3 +1,4 @@
+// 功能：Renderer：构建 RenderLists。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::buildRenderLists
 // address: 0x206260

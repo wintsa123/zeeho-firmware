@@ -1,3 +1,4 @@
+// 功能：ECSDKTouchKeyManagerImpl：发送 BtnEvent。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKTouchKeyManagerImpl::sendBtnEvent
 // address: 0x17a8e8

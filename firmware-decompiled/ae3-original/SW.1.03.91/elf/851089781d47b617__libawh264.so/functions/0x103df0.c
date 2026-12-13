@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264PrintRegister。
 // rea decompile_all
 // name: H264PrintRegister
 // address: 0x103df0

@@ -1,3 +1,4 @@
+// 功能：PowerOffChargePage：处理 CarInputThing 事件。
 // rea decompile_all
 // name: PowerOffChargePage::onCarInputThing
 // address: 0x6b0b08

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamTell、CheckFirstPack 的调用。
 // rea decompile_all
 // name: ProcessStartCode
 // address: 0x1a9918

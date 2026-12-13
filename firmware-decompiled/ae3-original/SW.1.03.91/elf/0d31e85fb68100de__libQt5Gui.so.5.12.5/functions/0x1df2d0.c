@@ -1,3 +1,4 @@
+// 功能：将调用转交给 requestedFormat，不传入参数。
 // rea decompile_all
 // name: QWindow::requestedFormat
 // address: 0x1df2d0

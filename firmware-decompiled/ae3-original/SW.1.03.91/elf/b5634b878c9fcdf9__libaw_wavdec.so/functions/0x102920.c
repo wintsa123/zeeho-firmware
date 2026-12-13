@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVadpcm_decode_frame，不传入参数。
 // rea decompile_all
 // name: AudioWAVadpcm_decode_frame
 // address: 0x102920

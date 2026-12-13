@@ -1,3 +1,4 @@
+// 功能：PXC：发送 CloseAppPage。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendCloseAppPage
 // address: 0x1eed70

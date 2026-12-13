@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::invalidate、QTransform::QTransform 的调用。
 // rea decompile_all
 // name: FUN_002f278c
 // address: 0x2f278c

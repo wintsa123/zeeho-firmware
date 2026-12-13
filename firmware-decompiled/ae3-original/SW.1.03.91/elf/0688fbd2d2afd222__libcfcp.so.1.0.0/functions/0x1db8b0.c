@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_deallocate_node。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>,false>>>::_M_deallocate_node
 // address: 0x1db8b0

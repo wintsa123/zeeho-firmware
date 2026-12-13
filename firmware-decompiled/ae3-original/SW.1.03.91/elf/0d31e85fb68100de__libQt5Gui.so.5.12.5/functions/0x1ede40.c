@@ -1,3 +1,4 @@
+// 功能：QOpenGLContextGroupPrivate：添加 Context。
 // rea decompile_all
 // name: QOpenGLContextGroupPrivate::addContext
 // address: 0x1ede40

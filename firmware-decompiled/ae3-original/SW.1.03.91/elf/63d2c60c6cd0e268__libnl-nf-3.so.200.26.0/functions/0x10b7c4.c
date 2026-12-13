@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_log_test_group、nfnl_log_get_group 的调用。
 // rea decompile_all
 // name: FUN_0010b7c4
 // address: 0x10b7c4

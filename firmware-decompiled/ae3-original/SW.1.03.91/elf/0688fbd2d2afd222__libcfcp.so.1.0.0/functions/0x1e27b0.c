@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_add_ref_lock。
 // rea decompile_all
 // name: std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_add_ref_lock
 // address: 0x1e27b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getEncryptedBase64String，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::getEncryptedBase64String
 // address: 0x1e4930

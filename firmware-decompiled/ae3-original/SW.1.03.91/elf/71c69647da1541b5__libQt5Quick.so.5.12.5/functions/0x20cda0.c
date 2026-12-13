@@ -1,3 +1,4 @@
+// 功能：QQuickTextNode：删除 Content。
 // rea decompile_all
 // name: QQuickTextNode::deleteContent
 // address: 0x20cda0

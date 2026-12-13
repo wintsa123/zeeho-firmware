@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamRead、CdxStreamTell 的调用。
 // rea decompile_all
 // name: ebml_read_num
 // address: 0x1832c8

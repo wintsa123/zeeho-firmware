@@ -1,3 +1,4 @@
+// 功能：将调用转交给 first。
 // rea decompile_all
 // name: asio::detail::buffer_sequence_adapter<asio::const_buffer,asio::const_buffer>::first
 // address: 0x1e8d30

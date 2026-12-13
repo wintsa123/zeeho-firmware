@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 4GUpgrade 日志“Failed to stop 4G cp handler”。
 // rea decompile_all
 // name: mmi::upgrade::FourGUpgrade::initialize
 // address: 0x2a86fc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_access_file 的调用。
 // rea decompile_all
 // name: atbm_set_txpwr_by_atbm_txpwer_dcxo_cfg_file
 // address: 0x13d880

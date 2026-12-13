@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: calc_sbc_frame_len
 // address: 0x5a1a98

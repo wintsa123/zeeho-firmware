@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、att_l2cap_handler 的调用。
 // rea decompile_all
 // name: att_handler
 // address: 0x4e81c0

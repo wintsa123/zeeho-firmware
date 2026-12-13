@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 window、QWindow::parent 的调用。
 // rea decompile_all
 // name: QPlatformWindow::parent
 // address: 0x2028b4

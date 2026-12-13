@@ -1,3 +1,4 @@
+// 功能：解析 banner。
 // rea decompile_all
 // name: parse_banner
 // address: 0x2c0dc8

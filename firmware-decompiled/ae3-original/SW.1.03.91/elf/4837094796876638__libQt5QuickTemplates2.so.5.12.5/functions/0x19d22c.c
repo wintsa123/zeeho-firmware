@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemDestroyed。
 // rea decompile_all
 // name: QQuickContainerPrivate::itemDestroyed
 // address: 0x19d22c

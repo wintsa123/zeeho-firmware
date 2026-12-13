@@ -1,3 +1,4 @@
+// 功能：启动 Qt 定时器。
 // rea decompile_all
 // name: QTimer::start
 // address: 0x2ecb80

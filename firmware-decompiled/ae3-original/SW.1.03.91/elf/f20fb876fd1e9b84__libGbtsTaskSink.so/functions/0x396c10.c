@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtCmA2dpBitRateReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtAvStartResHandler
 // address: 0x396c10

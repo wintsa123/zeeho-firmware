@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canAt。
 // rea decompile_all
 // name: QQmlListReference::canAt
 // address: 0x1b4270

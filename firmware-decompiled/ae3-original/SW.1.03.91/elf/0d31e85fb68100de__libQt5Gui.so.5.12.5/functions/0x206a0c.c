@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QGuiApplication::layoutDirection
 // address: 0x206a0c

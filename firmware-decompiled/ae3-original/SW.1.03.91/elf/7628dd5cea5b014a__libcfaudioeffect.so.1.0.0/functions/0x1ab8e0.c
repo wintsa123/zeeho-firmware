@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMuted。
 // rea decompile_all
 // name: mmi::audio::SimpleMixer::isMuted
 // address: 0x1ab8e0

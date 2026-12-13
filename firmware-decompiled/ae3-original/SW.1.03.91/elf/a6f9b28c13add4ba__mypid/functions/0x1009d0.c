@@ -1,3 +1,4 @@
+// 功能：启用 mypid_builtin。
 // rea decompile_all
 // name: enable_mypid_builtin
 // address: 0x1009d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickFlickable::isMovingVertically 的调用。
 // rea decompile_all
 // name: FUN_001c0744
 // address: 0x1c0744

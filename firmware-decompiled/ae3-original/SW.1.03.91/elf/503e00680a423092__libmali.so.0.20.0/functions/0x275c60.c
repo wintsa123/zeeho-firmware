@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glDrawTexsvOES。
 // rea decompile_all
 // name: FUN_00275c60
 // address: 0x275c60

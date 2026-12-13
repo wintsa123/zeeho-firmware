@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_get_ex_new_index 并返回其结果。
 // rea decompile_all
 // name: UI_get_ex_new_index
 // address: 0x2cc698

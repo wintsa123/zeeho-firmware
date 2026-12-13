@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 System_random 的调用。
 // rea decompile_all
 // name: System_randomNumber
 // address: 0x4436bc

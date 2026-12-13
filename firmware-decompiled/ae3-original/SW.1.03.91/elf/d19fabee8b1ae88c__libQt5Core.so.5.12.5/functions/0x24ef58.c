@@ -1,3 +1,4 @@
+// 功能：构造 QBuffer 对象。
 // rea decompile_all
 // name: QBuffer::QBuffer
 // address: 0x24ef58

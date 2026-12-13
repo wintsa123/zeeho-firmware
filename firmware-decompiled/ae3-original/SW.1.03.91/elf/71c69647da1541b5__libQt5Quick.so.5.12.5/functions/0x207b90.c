@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentSectionChanged。
 // rea decompile_all
 // name: QQuickListView::currentSectionChanged
 // address: 0x207b90

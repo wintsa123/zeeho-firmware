@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 siglongjmp。
 // rea decompile_all
 // name: <EXTERNAL>::siglongjmp
 // address: 0x104c20

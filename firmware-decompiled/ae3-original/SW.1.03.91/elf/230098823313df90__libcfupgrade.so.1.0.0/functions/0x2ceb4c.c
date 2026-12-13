@@ -1,3 +1,4 @@
+// 功能：解引用 __normal_iterator 以访问所指对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::weak_ptr<mmi::upgrade::IOtaObserver>*,std::vector<std::weak_ptr<mmi::upgrade::IOtaObserver>,std::allocator<std::weak_ptr<mmi::upgrade::IOtaObserver>>>>::operator*
 // address: 0x2ceb4c

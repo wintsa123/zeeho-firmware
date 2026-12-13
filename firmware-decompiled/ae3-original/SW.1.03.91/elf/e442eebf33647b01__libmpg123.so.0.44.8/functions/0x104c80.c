@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __pow_finite。
 // rea decompile_all
 // name: <EXTERNAL>::__pow_finite
 // address: 0x104c80

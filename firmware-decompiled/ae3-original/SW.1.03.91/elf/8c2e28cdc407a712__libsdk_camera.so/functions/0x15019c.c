@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android::HwDisplay::getInstance、android::HwDisplay::aut_hwd_vsync_enable 的调用。
 // rea decompile_all
 // name: DisplayInit
 // address: 0x15019c

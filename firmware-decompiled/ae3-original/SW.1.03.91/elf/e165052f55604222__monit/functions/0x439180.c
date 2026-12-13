@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 file_readProc、strstr 的调用。
 // rea decompile_all
 // name: used_system_memory_sysdep
 // address: 0x439180

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_ADDRINFO_family。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_ADDRINFO_family
 // address: 0x41b860

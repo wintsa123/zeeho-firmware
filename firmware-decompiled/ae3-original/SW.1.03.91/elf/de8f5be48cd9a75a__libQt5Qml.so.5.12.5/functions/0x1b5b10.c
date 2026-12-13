@@ -1,3 +1,4 @@
+// 功能：析构 Visitor 对象。
 // rea decompile_all
 // name: QQmlJS::AST::Visitor::~Visitor
 // address: 0x1b5b10

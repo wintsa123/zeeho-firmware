@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendHfgExtendedAudioInd，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendHfgExtendedAudioInd
 // address: 0x242b20

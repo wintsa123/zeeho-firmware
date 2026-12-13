@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4SetPacketInfo。
 // rea decompile_all
 // name: Mp4SetPacketInfo
 // address: 0x103020

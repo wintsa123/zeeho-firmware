@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：写入 OnGadget。
 // rea decompile_all
 // name: QMetaProperty::writeOnGadget
 // address: 0x2d29a4

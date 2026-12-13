@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canPaste。
 // rea decompile_all
 // name: QQuickTextInput::canPaste
 // address: 0x20c6a0

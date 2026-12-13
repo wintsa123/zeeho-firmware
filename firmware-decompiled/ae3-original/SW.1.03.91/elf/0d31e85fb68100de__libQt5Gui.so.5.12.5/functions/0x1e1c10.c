@@ -1,3 +1,4 @@
+// 功能：构造 QShaderNodesLoader 对象。
 // rea decompile_all
 // name: QShaderNodesLoader::QShaderNodesLoader
 // address: 0x1e1c10

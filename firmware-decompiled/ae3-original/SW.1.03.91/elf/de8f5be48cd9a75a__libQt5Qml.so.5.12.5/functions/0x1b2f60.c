@@ -1,3 +1,4 @@
+// 功能：构造 QQmlError 对象。
 // rea decompile_all
 // name: QQmlError::QQmlError
 // address: 0x1b2f60

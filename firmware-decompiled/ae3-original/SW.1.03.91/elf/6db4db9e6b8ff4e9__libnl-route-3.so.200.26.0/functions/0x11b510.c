@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nlmsg_tail。
 // rea decompile_all
 // name: <EXTERNAL>::nlmsg_tail
 // address: 0x11b510

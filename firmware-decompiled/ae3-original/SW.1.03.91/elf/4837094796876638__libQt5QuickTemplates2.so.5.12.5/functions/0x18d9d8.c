@@ -1,3 +1,4 @@
+// 功能：QQuickAction：重置 启用状态。
 // rea decompile_all
 // name: QQuickAction::resetEnabled
 // address: 0x18d9d8

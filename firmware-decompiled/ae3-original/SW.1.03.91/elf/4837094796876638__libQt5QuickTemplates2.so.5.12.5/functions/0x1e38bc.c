@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSlider 的 valueChanged 信号。
 // rea decompile_all
 // name: QQuickSlider::valueChanged
 // address: 0x1e38bc

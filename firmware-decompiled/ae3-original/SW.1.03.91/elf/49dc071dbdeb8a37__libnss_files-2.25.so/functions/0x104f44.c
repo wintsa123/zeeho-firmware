@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __strcasecmp、fclose 的调用。
 // rea decompile_all
 // name: FUN_00104f44
 // address: 0x104f44

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0024c86c。
 // rea decompile_all
 // name: RIPEMD160_Transform
 // address: 0x24e060

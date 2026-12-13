@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrLogTechInfoRegister，不传入参数。
 // rea decompile_all
 // name: CsrLogTechInfoRegister
 // address: 0x240b10

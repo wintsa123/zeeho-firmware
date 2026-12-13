@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x328 处的函数指针转发调用。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkCmdFillBuffer
 // address: 0x3d44a8

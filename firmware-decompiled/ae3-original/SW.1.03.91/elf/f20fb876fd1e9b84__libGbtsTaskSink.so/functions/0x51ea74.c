@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDspmOperatorStopReq 消息。
 // rea decompile_all
 // name: CsrDspmOperatorStopReqSer
 // address: 0x51ea74

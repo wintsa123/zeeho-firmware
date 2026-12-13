@@ -1,3 +1,4 @@
+// 功能：调用 BaseCompQuit 并返回其结果。
 // rea decompile_all
 // name: BaseCompQuit
 // address: 0x1070e0

@@ -1,3 +1,4 @@
+// 功能：解引用 _Rb_tree_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>::operator*
 // address: 0x21f8c0

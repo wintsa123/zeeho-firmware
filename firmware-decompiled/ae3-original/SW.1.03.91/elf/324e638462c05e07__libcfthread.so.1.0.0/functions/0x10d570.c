@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_reallocate_map。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::_M_reallocate_map
 // address: 0x10d570

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::componentComplete、QAbstractAnimation::QAbstractAnimation 的调用。
 // rea decompile_all
 // name: QQuickParticleSystem::componentComplete
 // address: 0x13e970

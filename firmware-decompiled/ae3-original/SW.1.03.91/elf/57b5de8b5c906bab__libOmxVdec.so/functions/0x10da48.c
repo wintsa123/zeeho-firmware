@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OmxAcquireMutex、ReturnPicture 的调用。
 // rea decompile_all
 // name: __liReturnBuffer
 // address: 0x10da48

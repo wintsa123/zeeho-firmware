@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::propertyOffset。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::propertyOffset
 // address: 0x1b3340

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vidputs_sp、_nc_do_color_sp 的调用。
 // rea decompile_all
 // name: _nc_screen_wrap_sp
 // address: 0x123ae4

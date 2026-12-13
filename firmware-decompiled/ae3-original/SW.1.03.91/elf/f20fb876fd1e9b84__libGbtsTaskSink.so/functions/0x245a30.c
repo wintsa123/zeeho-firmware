@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilCliAuthenticateResponse，不传入参数。
 // rea decompile_all
 // name: ObexUtilCliAuthenticateResponse
 // address: 0x245a30

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*(uint *)(*param_1 + 0x30) & 0x7ff) >> 8 的值。
 // rea decompile_all
 // name: FUN_0001bade
 // address: 0x1bade

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 noecho_sp。
 // rea decompile_all
 // name: noecho
 // address: 0x116a40

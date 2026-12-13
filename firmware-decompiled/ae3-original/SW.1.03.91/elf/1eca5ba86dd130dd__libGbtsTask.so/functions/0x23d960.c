@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rename。
 // rea decompile_all
 // name: <EXTERNAL>::rename
 // address: 0x23d960

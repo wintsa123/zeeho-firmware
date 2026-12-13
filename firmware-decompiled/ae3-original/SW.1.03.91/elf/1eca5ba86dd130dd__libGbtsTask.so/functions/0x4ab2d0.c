@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdCancelSearchReq 消息。
 // rea decompile_all
 // name: CsrBtSdCancelSearchReqSer
 // address: 0x4ab2d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdUtilDLAdd、CsrBtSdUtilConvertEir2Info 的调用。
 // rea decompile_all
 // name: CsrBtSdUtilDLAddCmReportRes
 // address: 0x3e098c

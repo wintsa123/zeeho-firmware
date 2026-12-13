@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPath::sequentialPointAt 的调用。
 // rea decompile_all
 // name: FUN_0025e030
 // address: 0x25e030

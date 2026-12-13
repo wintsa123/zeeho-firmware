@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTabBar::itemAdded。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTabBar::itemAdded
 // address: 0x1318c0

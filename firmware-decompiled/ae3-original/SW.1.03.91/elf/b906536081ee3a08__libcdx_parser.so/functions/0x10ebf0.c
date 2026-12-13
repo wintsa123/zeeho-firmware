@@ -1,3 +1,4 @@
+// 功能：调用 FlvInit 并返回其结果。
 // rea decompile_all
 // name: FlvInit
 // address: 0x10ebf0

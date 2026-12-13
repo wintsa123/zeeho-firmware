@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 NormalizedPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setNormalizedPos
 // address: 0x21a4c0

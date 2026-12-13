@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_createRestParameter。
 // rea decompile_all
 // name: QV4::Runtime::method_createRestParameter
 // address: 0x1b2b10

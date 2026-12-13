@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_defaultDpiY，不传入参数。
 // rea decompile_all
 // name: qt_defaultDpi
 // address: 0x26af08

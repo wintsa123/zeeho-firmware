@@ -1,3 +1,4 @@
+// 功能：将调用转交给 awfread，不传入参数。
 // rea decompile_all
 // name: awfread
 // address: 0x101ae0

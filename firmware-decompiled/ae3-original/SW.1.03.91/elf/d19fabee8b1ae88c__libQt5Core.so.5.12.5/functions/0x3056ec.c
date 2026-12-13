@@ -1,3 +1,4 @@
+// 功能：QCborStreamReader：检查是否具有 Next。
 // rea decompile_all
 // name: QCborStreamReader::hasNext
 // address: 0x3056ec

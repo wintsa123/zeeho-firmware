@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_ENUMERATED_set。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_ENUMERATED_set
 // address: 0x41c640

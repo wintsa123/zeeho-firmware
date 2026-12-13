@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::isVisible 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::visibleChildren_at
 // address: 0x2b10f4

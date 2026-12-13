@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRawFont、qt_script_for_writing_system 的调用。
 // rea decompile_all
 // name: QRawFont::fromFont
 // address: 0x2cc674

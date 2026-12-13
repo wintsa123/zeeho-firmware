@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QValidator::locale、QLocale::numberOptions 的调用。
 // rea decompile_all
 // name: QIntValidator::fixup
 // address: 0x380a7c

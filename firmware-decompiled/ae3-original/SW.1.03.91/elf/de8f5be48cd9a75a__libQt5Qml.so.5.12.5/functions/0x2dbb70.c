@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::fatal、QQmlType::QQmlType 的调用。
 // rea decompile_all
 // name: FUN_002dbb70
 // address: 0x2dbb70

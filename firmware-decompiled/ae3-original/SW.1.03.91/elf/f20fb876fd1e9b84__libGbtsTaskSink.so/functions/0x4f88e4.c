@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_dataread_rsp，不传入参数。
 // rea decompile_all
 // name: RfcDatareadRspSend
 // address: 0x4f88e4

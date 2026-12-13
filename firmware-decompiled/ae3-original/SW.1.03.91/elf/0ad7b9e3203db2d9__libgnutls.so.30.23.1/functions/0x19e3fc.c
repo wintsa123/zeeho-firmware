@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存。
 // rea decompile_all
 // name: gnutls_pkcs7_signature_info_deinit
 // address: 0x19e3fc

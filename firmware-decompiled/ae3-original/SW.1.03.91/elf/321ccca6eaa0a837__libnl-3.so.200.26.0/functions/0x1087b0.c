@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_wait_for_ack，不传入参数。
 // rea decompile_all
 // name: nl_wait_for_ack
 // address: 0x1087b0

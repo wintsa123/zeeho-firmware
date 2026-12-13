@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_strdup、strlen 的调用。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set1_email
 // address: 0x265fd0

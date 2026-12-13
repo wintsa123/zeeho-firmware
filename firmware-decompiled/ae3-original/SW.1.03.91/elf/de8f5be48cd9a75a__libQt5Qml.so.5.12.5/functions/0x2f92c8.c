@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002fc9c4。
 // rea decompile_all
 // name: QQmlPropertyCache::copy
 // address: 0x2f92c8

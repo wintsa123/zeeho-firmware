@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_opt_add_arg 的调用。
 // rea decompile_all
 // name: FUN_001156f0
 // address: 0x1156f0

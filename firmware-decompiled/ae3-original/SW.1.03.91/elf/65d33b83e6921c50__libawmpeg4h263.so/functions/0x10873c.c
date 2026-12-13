@@ -1,3 +1,4 @@
+// 功能：解析 packet_header。
 // rea decompile_all
 // name: parse_packet_header
 // address: 0x10873c

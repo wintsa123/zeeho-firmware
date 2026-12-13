@@ -1,3 +1,4 @@
+// 功能：析构 Content 对象。
 // rea decompile_all
 // name: ECVariant::Content<std::vector<float,std::allocator<float>>>::~Content
 // address: 0x162b00

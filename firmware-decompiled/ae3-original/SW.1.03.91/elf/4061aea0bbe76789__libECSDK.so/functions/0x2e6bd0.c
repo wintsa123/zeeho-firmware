@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、get_adb_usb_ini 的调用。
 // rea decompile_all
 // name: usb_vendors_init
 // address: 0x2e6bd0

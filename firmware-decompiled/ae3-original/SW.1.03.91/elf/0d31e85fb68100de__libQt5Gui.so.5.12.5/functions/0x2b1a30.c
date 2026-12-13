@@ -1,3 +1,4 @@
+// 功能：QTextDocumentLayout：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QTextDocumentLayout::metaObject
 // address: 0x2b1a30

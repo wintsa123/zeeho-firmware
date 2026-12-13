@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformDialogHelper 的 reject 信号。
 // rea decompile_all
 // name: QPlatformDialogHelper::reject
 // address: 0x3d6ff4

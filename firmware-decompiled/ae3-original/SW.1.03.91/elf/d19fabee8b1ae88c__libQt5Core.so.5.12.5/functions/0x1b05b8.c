@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001945ac、FUN_0019d338。
 // rea decompile_all
 // name: QByteArray::nulTerminated
 // address: 0x1b05b8

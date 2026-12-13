@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceSizeChanged。
 // rea decompile_all
 // name: QQuickImageBase::sourceSizeChanged
 // address: 0x20a1a0

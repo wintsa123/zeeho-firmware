@@ -1,3 +1,4 @@
+// 功能：SocketClient：读取 CmdNum。
 // rea decompile_all
 // name: SocketClient::getCmdNum
 // address: 0x105dc8

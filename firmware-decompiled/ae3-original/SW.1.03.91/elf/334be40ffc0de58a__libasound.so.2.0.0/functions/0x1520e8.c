@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_hctl_elem_info、snd_ctl_elem_info_is_tlv_readable 的调用。
 // rea decompile_all
 // name: FUN_001520e8
 // address: 0x1520e8

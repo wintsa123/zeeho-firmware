@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTftpWriteRes 消息。
 // rea decompile_all
 // name: CsrTftpWriteResSer
 // address: 0x5262b8

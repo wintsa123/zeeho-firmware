@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Outline_EmboldenXY。
 // rea decompile_all
 // name: FT_Outline_Embolden
 // address: 0x12510c

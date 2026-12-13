@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: sdc_terminate_primitive_req
 // address: 0x4f97ec

@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：绘制 Rects。
 // rea decompile_all
 // name: QPdfEngine::drawRects
 // address: 0x352b28

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_rsa_check_size，不传入参数。
 // rea decompile_all
 // name: _nettle_rsa_check_size
 // address: 0x1078a0

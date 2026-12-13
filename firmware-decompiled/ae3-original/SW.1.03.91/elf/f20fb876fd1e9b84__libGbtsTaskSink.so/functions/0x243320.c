@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpFreeUpstreamMessageContents，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpFreeUpstreamMessageContents
 // address: 0x243320

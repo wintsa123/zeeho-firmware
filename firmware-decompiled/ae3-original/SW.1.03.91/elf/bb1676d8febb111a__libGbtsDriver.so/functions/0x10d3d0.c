@@ -1,3 +1,4 @@
+// 功能：发送 next_cmd。
 // rea decompile_all
 // name: send_next_cmd
 // address: 0x10d3d0

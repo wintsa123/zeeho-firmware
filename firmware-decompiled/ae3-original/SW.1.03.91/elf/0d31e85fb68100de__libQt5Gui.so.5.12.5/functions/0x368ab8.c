@@ -1,3 +1,4 @@
+// 功能：QTransform：比较两个值是否不同。
 // rea decompile_all
 // name: QTransform::operator!=
 // address: 0x368ab8

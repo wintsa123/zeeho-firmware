@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtMapcMessagePut，不传入参数。
 // rea decompile_all
 // name: CsrBtMapcMessagePut
 // address: 0x23b7e0

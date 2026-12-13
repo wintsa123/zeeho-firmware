@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_noutrefresh_sp，不传入参数。
 // rea decompile_all
 // name: slk_noutrefresh_sp
 // address: 0x1138a0

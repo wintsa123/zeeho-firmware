@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getc。
 // rea decompile_all
 // name: <EXTERNAL>::getc
 // address: 0x2096d0

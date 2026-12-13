@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x40000。
 // rea decompile_all
 // name: QPlatformDialogHelper::buttonRole
 // address: 0x22a074

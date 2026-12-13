@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(*(long *)(this + 8) + 0x10) + 4) 的值。
 // rea decompile_all
 // name: QCborStreamReader::containerDepth
 // address: 0x3056a8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerController 日志“sloatsClosePowerOffPage=============”。
 // rea decompile_all
 // name: FUN_005f9298
 // address: 0x5f9298

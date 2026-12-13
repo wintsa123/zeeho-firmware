@@ -1,3 +1,4 @@
+// 功能：QQuickProgressBar：设置 值。
 // rea decompile_all
 // name: QQuickProgressBar::setValue
 // address: 0x1bd5f4

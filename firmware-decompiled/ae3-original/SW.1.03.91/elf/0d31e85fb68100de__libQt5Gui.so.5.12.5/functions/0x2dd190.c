@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIcon::QIcon、QVariant::toString 的调用。
 // rea decompile_all
 // name: QCss::Declaration::iconValue
 // address: 0x2dd190

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00140070。
 // rea decompile_all
 // name: SSL_CTX_add_client_custom_ext
 // address: 0x1401c4

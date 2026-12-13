@@ -1,3 +1,4 @@
+// 功能：QSGSmoothTextureMaterial：创建 Shader。
 // rea decompile_all
 // name: QSGSmoothTextureMaterial::createShader
 // address: 0x288f08

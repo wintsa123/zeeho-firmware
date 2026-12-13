@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfSendHfAudioInd、CsrBtCmScoDisconnectReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtHfConnectedStateCmScoConnectCfmHandler
 // address: 0x3ac300

@@ -1,3 +1,4 @@
+// 功能：移除 mixer_elem。
 // rea decompile_all
 // name: remove_mixer_elem
 // address: 0x10bcec

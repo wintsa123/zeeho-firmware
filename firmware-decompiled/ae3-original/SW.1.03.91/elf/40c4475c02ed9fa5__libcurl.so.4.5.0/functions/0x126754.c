@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00126440，不传入参数。
 // rea decompile_all
 // name: curl_multi_wait
 // address: 0x126754

@@ -1,3 +1,4 @@
+// 功能：QQuickPage：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickPage::qt_metacall
 // address: 0x18a320

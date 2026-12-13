@@ -1,3 +1,4 @@
+// 功能：构造 QPauseAnimation 对象。
 // rea decompile_all
 // name: QPauseAnimation::QPauseAnimation
 // address: 0x1868f0

@@ -1,3 +1,4 @@
+// 功能：调用 DSA_sign_setup 并返回其结果。
 // rea decompile_all
 // name: DSA_sign_setup
 // address: 0x196390

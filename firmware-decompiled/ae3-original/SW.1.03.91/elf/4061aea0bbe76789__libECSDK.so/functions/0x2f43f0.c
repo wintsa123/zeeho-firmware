@@ -1,3 +1,4 @@
+// 功能：Value：初始化 Basic。
 // rea decompile_all
 // name: Json::Value::initBasic
 // address: 0x2f43f0

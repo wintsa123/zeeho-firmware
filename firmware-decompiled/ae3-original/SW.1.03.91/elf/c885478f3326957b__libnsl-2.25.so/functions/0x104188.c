@@ -1,3 +1,4 @@
+// 功能：调用 xdr_enum 并返回其结果。
 // rea decompile_all
 // name: xdr_ypxfrstat
 // address: 0x104188

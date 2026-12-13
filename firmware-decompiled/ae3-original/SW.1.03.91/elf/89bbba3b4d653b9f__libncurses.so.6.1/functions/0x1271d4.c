@@ -1,3 +1,4 @@
+// 功能：将调用转交给 del_curterm_sp。
 // rea decompile_all
 // name: del_curterm
 // address: 0x1271d4

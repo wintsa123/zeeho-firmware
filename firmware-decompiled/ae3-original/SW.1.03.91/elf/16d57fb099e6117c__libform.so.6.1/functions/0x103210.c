@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_Position_Form_Cursor，不传入参数。
 // rea decompile_all
 // name: _nc_Position_Form_Cursor
 // address: 0x103210

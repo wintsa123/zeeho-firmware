@@ -1,3 +1,4 @@
+// 功能：发出 OtaData 的 firmwareListChanged 信号。
 // rea decompile_all
 // name: OtaData::firmwareListChanged
 // address: 0x6b77a8

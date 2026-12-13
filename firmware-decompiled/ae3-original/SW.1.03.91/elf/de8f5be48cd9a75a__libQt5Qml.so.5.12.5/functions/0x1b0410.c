@@ -1,3 +1,4 @@
+// 功能：将调用转交给 localCacheFilePath。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::localCacheFilePath
 // address: 0x1b0410

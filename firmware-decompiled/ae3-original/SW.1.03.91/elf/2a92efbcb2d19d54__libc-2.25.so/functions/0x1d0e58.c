@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dcgettext、strchr 的调用。
 // rea decompile_all
 // name: FUN_001d0e58
 // address: 0x1d0e58

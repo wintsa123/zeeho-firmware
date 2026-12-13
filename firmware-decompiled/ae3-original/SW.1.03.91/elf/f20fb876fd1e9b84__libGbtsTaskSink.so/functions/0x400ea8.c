@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00400bbc。
 // rea decompile_all
 // name: CsrBtCmL2caConftabFlushToAllowAnyPeer
 // address: 0x400ea8

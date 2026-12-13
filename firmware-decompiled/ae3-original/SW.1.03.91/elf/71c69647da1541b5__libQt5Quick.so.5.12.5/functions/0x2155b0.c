@@ -1,3 +1,4 @@
+// 功能：QQuickPathAttribute：设置 值。
 // rea decompile_all
 // name: QQuickPathAttribute::setValue
 // address: 0x2155b0

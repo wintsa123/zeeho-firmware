@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 Highlight。
 // rea decompile_all
 // name: QQuickPathView::setHighlight
 // address: 0x36b978

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2[6] == 0x11。
 // rea decompile_all
 // name: FUN_004672dc
 // address: 0x4672dc

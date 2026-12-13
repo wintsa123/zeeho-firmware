@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ldexpf。
 // rea decompile_all
 // name: <EXTERNAL>::ldexpf
 // address: 0x4183e0

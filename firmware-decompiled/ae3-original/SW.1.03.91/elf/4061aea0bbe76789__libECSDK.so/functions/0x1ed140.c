@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usb_kick。
 // rea decompile_all
 // name: usb_kick
 // address: 0x1ed140

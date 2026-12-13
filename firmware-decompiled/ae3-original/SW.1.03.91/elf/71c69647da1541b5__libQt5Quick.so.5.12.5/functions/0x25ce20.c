@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickCurve::hasRelativeX、QQuickCurve::hasX 的调用。
 // rea decompile_all
 // name: FUN_0025ce20
 // address: 0x25ce20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clipHeight。
 // rea decompile_all
 // name: QQuickClippedText::clipHeight
 // address: 0x1178e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pbap_disconnect_all。
 // rea decompile_all
 // name: <EXTERNAL>::pbap_disconnect_all
 // address: 0x119a10

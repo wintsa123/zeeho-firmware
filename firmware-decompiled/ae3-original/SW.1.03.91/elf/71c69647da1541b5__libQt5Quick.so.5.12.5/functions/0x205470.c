@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlPropertyCache::setParent。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlPropertyCache::setParent
 // address: 0x205470

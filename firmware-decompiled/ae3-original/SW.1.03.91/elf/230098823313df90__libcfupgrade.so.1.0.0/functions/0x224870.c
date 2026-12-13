@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_maximum。
 // rea decompile_all
 // name: std::_Rb_tree_node_base::_S_maximum
 // address: 0x224870

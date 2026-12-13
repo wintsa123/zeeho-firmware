@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 HorizontalPadding。
 // rea decompile_all
 // name: QQuickPopup::resetHorizontalPadding
 // address: 0x181060

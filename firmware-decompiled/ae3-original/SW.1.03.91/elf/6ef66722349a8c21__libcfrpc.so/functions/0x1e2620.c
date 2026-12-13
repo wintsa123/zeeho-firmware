@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::service_registry::create<asio::detail::scheduler,asio::execution_context,bool>
 // address: 0x1e2620

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_connected。
 // rea decompile_all
 // name: asio::cancellation_slot::is_connected
 // address: 0x1e4db0

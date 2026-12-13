@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 DisablePageInRVMap。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getDisablePageInRVMap
 // address: 0x2396c0

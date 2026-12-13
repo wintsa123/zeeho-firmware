@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLoggingCategory::QLoggingCategory 的调用。
 // rea decompile_all
 // name: FUN_001c422c
 // address: 0x1c422c

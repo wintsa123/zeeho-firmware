@@ -1,3 +1,4 @@
+// 功能：QQuickToolTipAttached：设置 Delay。
 // rea decompile_all
 // name: QQuickToolTipAttached::setDelay
 // address: 0x181e40

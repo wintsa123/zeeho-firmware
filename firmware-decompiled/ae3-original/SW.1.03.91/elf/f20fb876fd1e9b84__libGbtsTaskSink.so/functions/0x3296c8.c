@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: hfgBuildLocalHfIndicatorList
 // address: 0x3296c8

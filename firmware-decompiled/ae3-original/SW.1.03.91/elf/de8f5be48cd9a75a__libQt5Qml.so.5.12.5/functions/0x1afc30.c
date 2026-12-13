@@ -1,3 +1,4 @@
+// 功能：将调用转交给 methodParameterTypes。
 // rea decompile_all
 // name: QQmlMetaObject::methodParameterTypes
 // address: 0x1afc30

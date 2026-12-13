@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_0053f640 的值。
 // rea decompile_all
 // name: adb_error
 // address: 0x2c3768

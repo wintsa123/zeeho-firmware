@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qstrntod。
 // rea decompile_all
 // name: qstrntod
 // address: 0x185510

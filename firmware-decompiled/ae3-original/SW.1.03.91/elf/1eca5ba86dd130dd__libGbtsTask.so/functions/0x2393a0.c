@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtPacPullPbCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtPacPullPbCfmSend
 // address: 0x2393a0

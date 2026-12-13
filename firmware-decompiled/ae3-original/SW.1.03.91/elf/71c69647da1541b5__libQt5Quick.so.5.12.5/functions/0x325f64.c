@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 MovingHorizontally。
 // rea decompile_all
 // name: QQuickFlickable::isMovingHorizontally
 // address: 0x325f64

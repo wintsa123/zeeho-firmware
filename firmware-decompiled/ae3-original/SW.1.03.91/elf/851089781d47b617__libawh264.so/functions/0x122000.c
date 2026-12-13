@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sw_SearchStartcode、memcpy 的调用。
 // rea decompile_all
 // name: H264SwSearchStartcode
 // address: 0x122000

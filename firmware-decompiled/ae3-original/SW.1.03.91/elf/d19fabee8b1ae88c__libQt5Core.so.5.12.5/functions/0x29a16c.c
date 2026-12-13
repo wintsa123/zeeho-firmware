@@ -1,3 +1,4 @@
+// 功能：QAbstractItemModel：检查是否具有 索引。
 // rea decompile_all
 // name: QAbstractItemModel::hasIndex
 // address: 0x29a16c

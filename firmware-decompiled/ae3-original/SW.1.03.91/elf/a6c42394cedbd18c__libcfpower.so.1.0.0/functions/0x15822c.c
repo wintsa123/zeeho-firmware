@@ -1,3 +1,4 @@
+// 功能：构造 IPowerManager 对象。
 // rea decompile_all
 // name: mmi::power::IPowerManager::IPowerManager
 // address: 0x15822c

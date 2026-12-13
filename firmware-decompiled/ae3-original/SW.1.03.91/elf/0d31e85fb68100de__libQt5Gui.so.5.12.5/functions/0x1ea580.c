@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uniformLocation。
 // rea decompile_all
 // name: QOpenGLShaderProgram::uniformLocation
 // address: 0x1ea580

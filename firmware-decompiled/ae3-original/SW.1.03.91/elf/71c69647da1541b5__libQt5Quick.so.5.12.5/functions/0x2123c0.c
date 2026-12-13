@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleActionInterface::pressAction。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleActionInterface::pressAction
 // address: 0x2123c0

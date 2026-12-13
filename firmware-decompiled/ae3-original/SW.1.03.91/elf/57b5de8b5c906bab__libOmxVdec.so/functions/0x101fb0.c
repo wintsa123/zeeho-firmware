@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doFillThisBuffer。
 // rea decompile_all
 // name: doFillThisBuffer
 // address: 0x101fb0

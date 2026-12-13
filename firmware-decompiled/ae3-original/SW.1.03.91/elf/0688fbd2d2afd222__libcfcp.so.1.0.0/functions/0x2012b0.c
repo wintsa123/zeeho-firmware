@@ -1,3 +1,4 @@
+// 功能：构造 _Iter_equals_val 对象。
 // rea decompile_all
 // name: __gnu_cxx::__ops::_Iter_equals_val<cfcp_adv_channel_t_const>::_Iter_equals_val
 // address: 0x2012b0

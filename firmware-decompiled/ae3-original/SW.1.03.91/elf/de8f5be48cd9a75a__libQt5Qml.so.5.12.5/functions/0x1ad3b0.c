@@ -1,3 +1,4 @@
+// 功能：Blob：添加 Import。
 // rea decompile_all
 // name: QQmlTypeLoader::Blob::addImport
 // address: 0x1ad3b0

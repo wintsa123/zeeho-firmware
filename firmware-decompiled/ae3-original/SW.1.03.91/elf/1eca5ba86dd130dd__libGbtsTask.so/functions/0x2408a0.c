@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_update_cache，不传入参数。
 // rea decompile_all
 // name: dm_acl_update_cache
 // address: 0x2408a0

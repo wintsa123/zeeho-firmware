@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_hash_table_add，不传入参数。
 // rea decompile_all
 // name: nl_hash_table_add
 // address: 0x108240

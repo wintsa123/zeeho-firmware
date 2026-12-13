@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst 的调用。
 // rea decompile_all
 // name: ancs_gattGetDbCount
 // address: 0x55c828

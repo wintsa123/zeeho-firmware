@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexData。
 // rea decompile_all
 // name: QSGGeometry::indexData
 // address: 0x215b50

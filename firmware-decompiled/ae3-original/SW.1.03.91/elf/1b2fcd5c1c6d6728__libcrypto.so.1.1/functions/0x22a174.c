@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IDEA_encrypt 的调用。
 // rea decompile_all
 // name: IDEA_ecb_encrypt
 // address: 0x22a174

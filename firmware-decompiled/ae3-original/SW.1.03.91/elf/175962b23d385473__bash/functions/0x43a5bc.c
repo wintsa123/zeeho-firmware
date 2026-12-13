@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 killpg 的调用。
 // rea decompile_all
 // name: hangup_all_jobs
 // address: 0x43a5bc

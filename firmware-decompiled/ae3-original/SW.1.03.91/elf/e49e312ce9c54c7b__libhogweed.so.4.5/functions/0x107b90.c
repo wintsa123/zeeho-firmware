@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_pgp_sub_packet_end，不传入参数。
 // rea decompile_all
 // name: nettle_pgp_sub_packet_end
 // address: 0x107b90

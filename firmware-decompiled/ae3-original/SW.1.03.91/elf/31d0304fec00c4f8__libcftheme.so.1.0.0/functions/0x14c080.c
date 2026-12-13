@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<mmi::theme::FileInfo,std::allocator<mmi::theme::FileInfo>>::_Vector_impl::_Vector_impl
 // address: 0x14c080

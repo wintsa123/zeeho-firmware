@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleValueInterface 对象。
 // rea decompile_all
 // name: QAccessibleValueInterface::~QAccessibleValueInterface
 // address: 0x1e6730

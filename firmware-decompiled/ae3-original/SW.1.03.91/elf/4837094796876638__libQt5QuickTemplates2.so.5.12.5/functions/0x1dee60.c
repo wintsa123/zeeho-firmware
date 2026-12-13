@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemDelegate 的 highlightedChanged 信号。
 // rea decompile_all
 // name: QQuickItemDelegate::highlightedChanged
 // address: 0x1dee60

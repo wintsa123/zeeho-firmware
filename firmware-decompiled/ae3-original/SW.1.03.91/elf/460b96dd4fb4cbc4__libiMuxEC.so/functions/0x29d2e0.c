@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_mul_mont_fixed_top 的调用。
 // rea decompile_all
 // name: BN_mod_mul_montgomery
 // address: 0x29d2e0

@@ -1,3 +1,4 @@
+// 功能：调用 WifiData::cast_IndicatorStateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006cb210
 // address: 0x6cb210

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x78 处的字段。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_get_cipher_data
 // address: 0x221ab0

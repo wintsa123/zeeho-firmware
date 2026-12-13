@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qtVectorPathForPath。
 // rea decompile_all
 // name: <EXTERNAL>::qtVectorPathForPath
 // address: 0x111c00

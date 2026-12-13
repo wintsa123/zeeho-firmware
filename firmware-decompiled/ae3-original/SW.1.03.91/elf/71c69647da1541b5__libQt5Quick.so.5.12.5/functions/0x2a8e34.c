@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::state、QTouchEvent::TouchPoint::scenePos 的调用。
 // rea decompile_all
 // name: QQuickEventTouchPoint::reset
 // address: 0x2a8e34

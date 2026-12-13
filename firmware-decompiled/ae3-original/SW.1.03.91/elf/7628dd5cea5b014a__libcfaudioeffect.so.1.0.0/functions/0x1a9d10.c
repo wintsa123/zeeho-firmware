@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__miter_base<__gnu_cxx::__normal_iterator<short*,std::vector<short,std::allocator<short>>>>
 // address: 0x1a9d10

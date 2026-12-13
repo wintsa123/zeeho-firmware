@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrBtCmScoRenegotiateReq_struct
 // address: 0x406e2c

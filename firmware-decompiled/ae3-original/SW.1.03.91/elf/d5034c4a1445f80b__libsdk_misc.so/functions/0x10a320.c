@@ -1,3 +1,4 @@
+// 功能：调用 _grow 并返回其结果。
 // rea decompile_all
 // name: android::VectorImpl::_grow
 // address: 0x10a320

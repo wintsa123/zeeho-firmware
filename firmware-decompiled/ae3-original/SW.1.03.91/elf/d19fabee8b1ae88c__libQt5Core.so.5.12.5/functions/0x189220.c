@@ -1,3 +1,4 @@
+// 功能：析构 QDynamicPropertyChangeEvent 对象。
 // rea decompile_all
 // name: QDynamicPropertyChangeEvent::~QDynamicPropertyChangeEvent
 // address: 0x189220

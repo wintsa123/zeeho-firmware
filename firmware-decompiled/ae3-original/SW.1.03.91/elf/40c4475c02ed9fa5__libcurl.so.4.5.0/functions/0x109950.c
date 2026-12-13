@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_s_mem。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_s_mem
 // address: 0x109950

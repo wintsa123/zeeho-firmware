@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00454728。
 // rea decompile_all
 // name: assoc_keys_to_word_list
 // address: 0x45505c

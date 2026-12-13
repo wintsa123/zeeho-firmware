@@ -1,3 +1,4 @@
+// 功能：将调用转交给 firstEnabledMenuItem。
 // rea decompile_all
 // name: QQuickMenuPrivate::firstEnabledMenuItem
 // address: 0x1897b0

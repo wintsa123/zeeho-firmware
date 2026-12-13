@@ -1,3 +1,4 @@
+// 功能：_Bind：执行函数调用运算。
 // rea decompile_all
 // name: std::_Bind<void(mmi::cp::AbsCpChannelHandler::*(mmi::cp::AbsCpChannelHandler*,std::_Placeholder<1>,std::_Placeholder<2>,std::_Placeholder<3>))(unsigned_int,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>,cfcp_adv_channel_t)>::operator()
 // address: 0x1ec61c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MotionVector、Mp4Log2ceil 的调用。
 // rea decompile_all
 // name: Mp4MallocDecodeBuffer
 // address: 0x1039bc

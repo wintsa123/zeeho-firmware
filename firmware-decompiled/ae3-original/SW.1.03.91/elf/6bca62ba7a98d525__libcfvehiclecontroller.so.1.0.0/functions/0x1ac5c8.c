@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 DacInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleDacInfo
 // address: 0x1ac5c8

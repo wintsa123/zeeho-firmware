@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRunning。
 // rea decompile_all
 // name: QQuickTransitionManager::isRunning
 // address: 0x20a9f0

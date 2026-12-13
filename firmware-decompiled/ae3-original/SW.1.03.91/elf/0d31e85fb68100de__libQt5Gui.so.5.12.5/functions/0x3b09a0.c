@@ -1,3 +1,4 @@
+// 功能：QOpenGL2PaintEngineEx：绘制 Pixmap。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::drawPixmap
 // address: 0x3b09a0

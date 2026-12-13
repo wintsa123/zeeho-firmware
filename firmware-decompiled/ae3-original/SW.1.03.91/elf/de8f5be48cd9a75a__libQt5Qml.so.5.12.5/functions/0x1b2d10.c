@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activate。
 // rea decompile_all
 // name: QQmlVMEMetaObject::activate
 // address: 0x1b2d10

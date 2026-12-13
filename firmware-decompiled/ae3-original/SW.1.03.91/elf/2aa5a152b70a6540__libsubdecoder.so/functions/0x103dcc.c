@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputc、write_u_long_int 的调用。
 // rea decompile_all
 // name: bmp_write_header
 // address: 0x103dcc

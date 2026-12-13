@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentItem。
 // rea decompile_all
 // name: QQuickWindowAttached::contentItem
 // address: 0x214690

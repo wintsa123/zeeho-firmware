@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicData::coverColorChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0060f7dc
 // address: 0x60f7dc

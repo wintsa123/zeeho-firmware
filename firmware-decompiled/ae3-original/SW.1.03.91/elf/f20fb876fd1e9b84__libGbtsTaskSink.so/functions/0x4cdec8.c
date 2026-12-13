@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、gettimeofday 的调用。
 // rea decompile_all
 // name: dm_ble_advertising_set_parameters_req
 // address: 0x4cdec8

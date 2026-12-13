@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdUnregisterServiceRecordReq 消息。
 // rea decompile_all
 // name: CsrBtSdUnregisterServiceRecordReqSer
 // address: 0x4ac740

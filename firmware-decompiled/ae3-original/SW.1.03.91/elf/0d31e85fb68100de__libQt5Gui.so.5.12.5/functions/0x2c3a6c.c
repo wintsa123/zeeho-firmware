@@ -1,3 +1,4 @@
+// 功能：构造 QTextImageHandler 对象。
 // rea decompile_all
 // name: QTextImageHandler::QTextImageHandler
 // address: 0x2c3a6c

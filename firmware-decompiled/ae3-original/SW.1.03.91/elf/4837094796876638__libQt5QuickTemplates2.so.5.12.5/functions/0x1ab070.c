@@ -1,3 +1,4 @@
+// 功能：调用 QQuickLabel::leftInsetChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001ab070
 // address: 0x1ab070

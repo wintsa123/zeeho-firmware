@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciSendRegisterEventHandlerCfm，不传入参数。
 // rea decompile_all
 // name: CsrHciSendRegisterEventHandlerCfm
 // address: 0x235e70

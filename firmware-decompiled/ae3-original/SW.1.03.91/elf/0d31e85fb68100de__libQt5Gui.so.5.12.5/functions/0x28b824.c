@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFont::QFont、QTextFormatCollection::indexForFormat 的调用。
 // rea decompile_all
 // name: QTextEngine::indexFormats
 // address: 0x28b824

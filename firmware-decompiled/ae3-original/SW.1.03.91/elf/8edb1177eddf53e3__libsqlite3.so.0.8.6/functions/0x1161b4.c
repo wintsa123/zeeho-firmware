@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&DAT_001aa7e8)[(int)(*(byte *)(param_1 + 0x66) - 1)] 的值。
 // rea decompile_all
 // name: sqlite3_vtab_on_conflict
 // address: 0x1161b4

@@ -1,3 +1,4 @@
+// 功能：_List_node_base：交换对象内容。
 // rea decompile_all
 // name: std::__cxx1998::_List_node_base::swap
 // address: 0x1b4ca8

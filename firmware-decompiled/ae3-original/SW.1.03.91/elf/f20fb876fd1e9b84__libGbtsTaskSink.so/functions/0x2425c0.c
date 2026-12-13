@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sync_num_connections，不传入参数。
 // rea decompile_all
 // name: dm_sync_num_connections
 // address: 0x2425c0

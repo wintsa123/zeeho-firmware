@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickBusyIndicator::QQuickBusyIndicator。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickBusyIndicator::QQuickBusyIndicator
 // address: 0x130d30

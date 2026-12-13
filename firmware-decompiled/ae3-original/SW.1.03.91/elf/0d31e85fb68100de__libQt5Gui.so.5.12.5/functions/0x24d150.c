@@ -1,3 +1,4 @@
+// 功能：QPictureIO：设置 Description。
 // rea decompile_all
 // name: QPictureIO::setDescription
 // address: 0x24d150

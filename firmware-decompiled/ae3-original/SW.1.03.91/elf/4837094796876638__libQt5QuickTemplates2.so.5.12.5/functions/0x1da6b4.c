@@ -1,3 +1,4 @@
+// 功能：QQuickBusyIndicator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickBusyIndicator::metaObject
 // address: 0x1da6b4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 write。
 // rea decompile_all
 // name: FUN_00100a78
 // address: 0x100a78

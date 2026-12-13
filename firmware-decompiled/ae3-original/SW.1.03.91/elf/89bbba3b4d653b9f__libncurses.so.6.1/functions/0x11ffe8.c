@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_do_color_sp、tputs_sp 的调用。
 // rea decompile_all
 // name: vidputs_sp
 // address: 0x11ffe8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 palette，不传入参数。
 // rea decompile_all
 // name: QQuickTextField::palette
 // address: 0x1887e0

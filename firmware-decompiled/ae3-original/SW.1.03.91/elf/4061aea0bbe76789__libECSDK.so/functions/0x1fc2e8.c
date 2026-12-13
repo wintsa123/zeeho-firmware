@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：读取 CustomProtocol。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::getCustomProtocol
 // address: 0x1fc2e8

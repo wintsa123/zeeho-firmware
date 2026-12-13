@@ -1,3 +1,4 @@
+// 功能：将调用转交给 effectiveHAlign。
 // rea decompile_all
 // name: QQuickText::effectiveHAlign
 // address: 0x20c310

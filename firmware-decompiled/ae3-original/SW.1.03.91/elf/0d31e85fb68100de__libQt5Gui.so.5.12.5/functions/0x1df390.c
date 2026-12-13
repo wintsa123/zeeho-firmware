@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleEvent 对象。
 // rea decompile_all
 // name: QAccessibleEvent::~QAccessibleEvent
 // address: 0x1df390

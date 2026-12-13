@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CMAC_CTX_free。
 // rea decompile_all
 // name: CMAC_CTX_free
 // address: 0x1923e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CdxBitReaderData
 // address: 0x106e94

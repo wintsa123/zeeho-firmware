@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmL2capModeChangeMsgSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmL2capModeChangeMsgSend
 // address: 0x242610

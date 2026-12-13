@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 - 5U < 0x20 || param_1 == 1 的值。
 // rea decompile_all
 // name: FUN_005be32c
 // address: 0x5be32c

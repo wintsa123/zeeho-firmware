@@ -1,3 +1,4 @@
+// 功能：构造 NetlinkManager 对象。
 // rea decompile_all
 // name: NetlinkManager::NetlinkManager
 // address: 0x10679c

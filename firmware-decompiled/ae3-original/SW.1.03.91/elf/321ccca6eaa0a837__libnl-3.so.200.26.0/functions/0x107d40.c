@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cache_ops_put，不传入参数。
 // rea decompile_all
 // name: nl_cache_ops_put
 // address: 0x107d40

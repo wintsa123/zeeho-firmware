@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getDomainName，不传入参数。
 // rea decompile_all
 // name: getDomainName
 // address: 0x1e9080

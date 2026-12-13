@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __trans_list_add。
 // rea decompile_all
 // name: <EXTERNAL>::__trans_list_add
 // address: 0x11a280

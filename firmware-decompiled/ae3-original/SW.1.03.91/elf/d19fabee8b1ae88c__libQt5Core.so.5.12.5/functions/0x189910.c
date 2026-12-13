@@ -1,3 +1,4 @@
+// 功能：QMetaType：注册 NormalizedType。
 // rea decompile_all
 // name: QMetaType::registerNormalizedType
 // address: 0x189910

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplication::allWindows、platformScreenForWindow 的调用。
 // rea decompile_all
 // name: QPlatformScreen::windows
 // address: 0x1ff544

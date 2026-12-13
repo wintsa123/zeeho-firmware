@@ -1,3 +1,4 @@
+// 功能：构造 QImageIOPlugin 对象。
 // rea decompile_all
 // name: QImageIOPlugin::QImageIOPlugin
 // address: 0x2450c8

@@ -1,3 +1,4 @@
+// 功能：LogUpload：设置 UploadCallback。
 // rea decompile_all
 // name: mmi::log::LogUpload::setUploadCallback
 // address: 0x176af0

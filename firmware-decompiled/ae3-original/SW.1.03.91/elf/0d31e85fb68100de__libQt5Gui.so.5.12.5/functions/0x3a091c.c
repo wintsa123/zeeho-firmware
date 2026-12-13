@@ -1,3 +1,4 @@
+// 功能：QOpenGLPaintDevice：设置 PaintFlipped。
 // rea decompile_all
 // name: QOpenGLPaintDevice::setPaintFlipped
 // address: 0x3a091c

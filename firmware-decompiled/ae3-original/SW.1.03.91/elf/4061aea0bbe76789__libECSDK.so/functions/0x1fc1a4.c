@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、CarbitECSDK::ECContext::configSEParam 的调用。
 // rea decompile_all
 // name: FUN_001fc1a4
 // address: 0x1fc1a4

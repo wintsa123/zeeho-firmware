@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gattAdvertiseStart。
 // rea decompile_all
 // name: <EXTERNAL>::gattAdvertiseStart
 // address: 0x11b390

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_v4ResolvePendingBreakpointsHook、QV4::ExecutionEngine::checkStackLimits 的调用。
 // rea decompile_all
 // name: FUN_00267a38
 // address: 0x267a38

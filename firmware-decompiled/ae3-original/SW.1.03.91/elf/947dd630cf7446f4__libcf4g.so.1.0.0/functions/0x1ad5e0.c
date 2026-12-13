@@ -1,3 +1,4 @@
+// 功能：FourGManagerService：处理 GetMaintainSuccess 事件。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::onGetMaintainSuccess
 // address: 0x1ad5e0

@@ -1,3 +1,4 @@
+// 功能：调用 FlvReaderOpenFile 并返回其结果。
 // rea decompile_all
 // name: FlvReaderOpenFile
 // address: 0x10ed70

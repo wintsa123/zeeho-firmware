@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 ASN1_GENERALIZEDTIME_check。
 // rea decompile_all
 // name: FUN_0017bea0
 // address: 0x17bea0

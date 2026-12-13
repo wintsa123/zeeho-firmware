@@ -1,3 +1,4 @@
+// 功能：析构 QSGDefaultImageNode 对象。
 // rea decompile_all
 // name: QSGDefaultImageNode::~QSGDefaultImageNode
 // address: 0x28d7ac

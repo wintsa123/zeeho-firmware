@@ -1,3 +1,4 @@
+// 功能：析构 QQuickDialogButtonBox 对象。
 // rea decompile_all
 // name: QQuickDialogButtonBox::~QQuickDialogButtonBox
 // address: 0x1a5c70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_THREADID_current。
 // rea decompile_all
 // name: CRYPTO_THREADID_current
 // address: 0x18fe80

@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::construct<std::pair<int_const,mmi::upgrade::PackageFileInfo>,int&,mmi::upgrade::PackageFileInfo&>
 // address: 0x2b8c64

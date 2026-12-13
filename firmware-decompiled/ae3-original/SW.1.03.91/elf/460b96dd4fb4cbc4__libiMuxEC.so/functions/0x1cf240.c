@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001cd730。
 // rea decompile_all
 // name: lockdownd_start_service_with_escrow_bag
 // address: 0x1cf240

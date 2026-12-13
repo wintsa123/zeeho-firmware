@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_CRL_get0_lastUpdate。
 // rea decompile_all
 // name: <EXTERNAL>::X509_CRL_get0_lastUpdate
 // address: 0x41e4a0

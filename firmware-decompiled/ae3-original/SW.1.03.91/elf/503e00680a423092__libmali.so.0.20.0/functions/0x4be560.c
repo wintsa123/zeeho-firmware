@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined4 *)(param_2 + 0x24) 分派处理分支。
 // rea decompile_all
 // name: FUN_004be560
 // address: 0x4be560

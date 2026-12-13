@@ -1,3 +1,4 @@
+// 功能：CtrlService：发送 Config。
 // rea decompile_all
 // name: CarbitECSDK::CtrlService::sendConfig
 // address: 0x208718

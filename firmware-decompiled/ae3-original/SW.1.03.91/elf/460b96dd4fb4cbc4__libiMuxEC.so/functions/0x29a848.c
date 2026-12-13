@@ -1,3 +1,4 @@
+// 功能：返回表达式 (CRYPTO_THREADID *)(param_1 + 0x28) 的值。
 // rea decompile_all
 // name: BN_BLINDING_thread_id
 // address: 0x29a848

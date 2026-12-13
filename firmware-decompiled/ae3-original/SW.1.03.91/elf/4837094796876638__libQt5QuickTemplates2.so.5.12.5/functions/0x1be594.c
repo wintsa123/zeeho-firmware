@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSlider：设置 From。
 // rea decompile_all
 // name: QQuickRangeSlider::setFrom
 // address: 0x1be594

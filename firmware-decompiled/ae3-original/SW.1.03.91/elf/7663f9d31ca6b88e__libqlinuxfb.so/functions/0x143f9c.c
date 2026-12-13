@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_MulFix、LZCOUNT 的调用。
 // rea decompile_all
 // name: FUN_00143f9c
 // address: 0x143f9c

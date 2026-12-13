@@ -1,3 +1,4 @@
+// 功能：QMessageDialogOptions：添加 Button。
 // rea decompile_all
 // name: QMessageDialogOptions::addButton
 // address: 0x22b274

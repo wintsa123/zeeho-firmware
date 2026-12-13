@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、NAN 的调用。
 // rea decompile_all
 // name: clog10f
 // address: 0x14dbc8

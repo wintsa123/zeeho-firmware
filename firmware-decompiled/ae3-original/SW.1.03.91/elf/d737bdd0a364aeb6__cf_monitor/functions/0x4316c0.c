@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<void(*&)(std::_Any_data_const&,std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>
 // address: 0x4316c0

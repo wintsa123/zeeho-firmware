@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：复制 AndReserve。
 // rea decompile_all
 // name: QQmlPropertyCache::copyAndReserve
 // address: 0x2f92d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_confirm_good，不传入参数。
 // rea decompile_all
 // name: sm_confirm_good
 // address: 0x246500

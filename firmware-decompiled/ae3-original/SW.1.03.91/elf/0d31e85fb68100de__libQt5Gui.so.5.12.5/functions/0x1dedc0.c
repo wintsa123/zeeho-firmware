@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processExposeEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processExposeEvent
 // address: 0x1dedc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mixer_ctl_is_access_tlv_rw
 // address: 0x402820

@@ -1,3 +1,4 @@
+// 功能：_Deque_base：取得元素分配器。
 // rea decompile_all
 // name: std::_Deque_base<std::function<void()>,std::allocator<std::function<void()>>>::_M_get_Tp_allocator
 // address: 0x10db30

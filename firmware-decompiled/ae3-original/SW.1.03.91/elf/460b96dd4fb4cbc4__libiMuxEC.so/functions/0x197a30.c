@@ -1,3 +1,4 @@
+// 功能：调用 BN_num_bits_word 并返回其结果。
 // rea decompile_all
 // name: BN_num_bits_word
 // address: 0x197a30

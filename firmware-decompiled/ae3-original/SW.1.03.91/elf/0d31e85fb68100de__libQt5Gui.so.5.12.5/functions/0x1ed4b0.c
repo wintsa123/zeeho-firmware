@@ -1,3 +1,4 @@
+// 功能：将调用转交给 magenta。
 // rea decompile_all
 // name: QColor::magenta
 // address: 0x1ed4b0

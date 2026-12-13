@@ -1,3 +1,4 @@
+// 功能：ChargeManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::charge::ChargeManagerService::onRpcRequest
 // address: 0x164730

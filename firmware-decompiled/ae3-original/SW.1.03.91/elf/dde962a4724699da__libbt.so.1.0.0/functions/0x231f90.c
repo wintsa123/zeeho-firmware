@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<unsigned_int>::_M_construct<unsigned_int>
 // address: 0x231f90

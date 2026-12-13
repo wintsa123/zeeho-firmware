@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: MCB_FindProtocol
 // address: 0x4db13c

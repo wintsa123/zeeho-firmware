@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 DynamicSortFilter。
 // rea decompile_all
 // name: QSortFilterProxyModel::setDynamicSortFilter
 // address: 0x2b3f84

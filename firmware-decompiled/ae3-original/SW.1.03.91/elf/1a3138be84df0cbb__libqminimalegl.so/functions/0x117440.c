@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMutex::QMutex。
 // rea decompile_all
 // name: <EXTERNAL>::QMutex::QMutex
 // address: 0x117440

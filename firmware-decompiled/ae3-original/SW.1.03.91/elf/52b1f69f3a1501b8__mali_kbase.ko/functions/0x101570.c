@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、rb_prev 的调用。
 // rea decompile_all
 // name: kbase_remove_va_region
 // address: 0x101570

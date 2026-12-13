@@ -1,3 +1,4 @@
+// 功能：QScrollPrepareEvent：设置 ContentPosRange。
 // rea decompile_all
 // name: QScrollPrepareEvent::setContentPosRange
 // address: 0x2194a4

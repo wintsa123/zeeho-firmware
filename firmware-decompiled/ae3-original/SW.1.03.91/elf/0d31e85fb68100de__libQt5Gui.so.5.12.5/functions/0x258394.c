@@ -1,3 +1,4 @@
+// 功能：QIcon：设置 FallbackThemeName。
 // rea decompile_all
 // name: QIcon::setFallbackThemeName
 // address: 0x258394

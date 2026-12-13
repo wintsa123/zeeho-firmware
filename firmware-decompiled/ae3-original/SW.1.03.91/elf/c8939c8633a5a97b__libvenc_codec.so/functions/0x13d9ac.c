@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 h264MorphologyFilter、h264ClusterMb 的调用。
 // rea decompile_all
 // name: H264UpdateSmartFuntion
 // address: 0x13d9ac

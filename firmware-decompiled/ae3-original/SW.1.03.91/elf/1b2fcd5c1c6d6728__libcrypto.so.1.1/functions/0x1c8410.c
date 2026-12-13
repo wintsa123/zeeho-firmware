@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、CRYPTO_strdup 的调用。
 // rea decompile_all
 // name: DH_meth_new
 // address: 0x1c8410

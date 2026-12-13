@@ -1,3 +1,4 @@
+// 功能：this_thread：读取 id。
 // rea decompile_all
 // name: std::this_thread::get_id
 // address: 0x1449a4

@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemFree 释放内存。
 // rea decompile_all
 // name: FUN_004ce3b0
 // address: 0x4ce3b0

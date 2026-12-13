@@ -1,3 +1,4 @@
+// 功能：_Optional_payload：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_payload<mmi::utils::HttpResponseBinary,false,false>::_M_construct<mmi::utils::HttpResponseBinary_const&>
 // address: 0x13212c

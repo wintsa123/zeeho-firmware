@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ntohs。
 // rea decompile_all
 // name: <EXTERNAL>::ntohs
 // address: 0x404e30

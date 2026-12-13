@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncpy、rtnl_tc_data 的调用。
 // rea decompile_all
 // name: rtnl_tc_set_kind
 // address: 0x147a20

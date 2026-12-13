@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ppp。
 // rea decompile_all
 // name: ppp
 // address: 0x1e43b0

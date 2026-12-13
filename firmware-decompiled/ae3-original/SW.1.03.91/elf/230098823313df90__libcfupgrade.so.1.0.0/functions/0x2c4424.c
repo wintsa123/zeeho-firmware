@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：判断是否为 ResponseSequenceMatched。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::isResponseSequenceMatched
 // address: 0x2c4424

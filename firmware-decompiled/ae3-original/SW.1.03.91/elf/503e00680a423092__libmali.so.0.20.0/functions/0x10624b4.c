@@ -1,3 +1,4 @@
+// 功能：std：检查是否具有 facet。
 // rea decompile_all
 // name: std::has_facet<std::moneypunct<wchar_t,false>>
 // address: 0x10624b4

@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_new_nid 并返回其结果。
 // rea decompile_all
 // name: OBJ_new_nid
 // address: 0x195c80

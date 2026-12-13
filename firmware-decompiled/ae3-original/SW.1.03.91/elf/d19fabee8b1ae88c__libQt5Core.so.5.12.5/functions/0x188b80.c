@@ -1,3 +1,4 @@
+// 功能：QFileSystemWatcher：添加 Paths。
 // rea decompile_all
 // name: QFileSystemWatcher::addPaths
 // address: 0x188b80

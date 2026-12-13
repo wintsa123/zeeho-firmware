@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<0ul,mmi::cp::AbsCpChannelHandler*,false>::_Head_base<mmi::cp::AbsCpChannelHandler*>
 // address: 0x1ee6c8

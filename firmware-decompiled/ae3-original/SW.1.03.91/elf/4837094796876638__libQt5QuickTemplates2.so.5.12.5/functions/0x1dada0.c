@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 implicitIndicatorWidthChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::implicitIndicatorWidthChanged
 // address: 0x1dada0

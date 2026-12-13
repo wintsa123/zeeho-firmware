@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：重置 字体。
 // rea decompile_all
 // name: QQuickApplicationWindow::resetFont
 // address: 0x191d94

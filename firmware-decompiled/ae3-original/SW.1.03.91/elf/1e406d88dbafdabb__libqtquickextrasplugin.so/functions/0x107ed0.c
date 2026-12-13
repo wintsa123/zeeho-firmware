@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPen::setWidthF。
 // rea decompile_all
 // name: <EXTERNAL>::QPen::setWidthF
 // address: 0x107ed0

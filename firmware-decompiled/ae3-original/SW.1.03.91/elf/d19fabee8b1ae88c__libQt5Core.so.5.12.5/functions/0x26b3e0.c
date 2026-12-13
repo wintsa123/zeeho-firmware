@@ -1,3 +1,4 @@
+// 功能：QUrl：判断是否为 Valid。
 // rea decompile_all
 // name: QUrl::isValid
 // address: 0x26b3e0

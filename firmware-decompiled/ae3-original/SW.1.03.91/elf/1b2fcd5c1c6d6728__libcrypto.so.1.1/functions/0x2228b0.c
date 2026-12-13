@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509at_add1_attr_by_NID 的调用。
 // rea decompile_all
 // name: EVP_PKEY_add1_attr_by_NID
 // address: 0x2228b0

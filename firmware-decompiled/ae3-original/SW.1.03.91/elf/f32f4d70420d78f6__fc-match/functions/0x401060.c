@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcFontSetAdd。
 // rea decompile_all
 // name: <EXTERNAL>::FcFontSetAdd
 // address: 0x401060

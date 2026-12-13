@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：初始化 Auth。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::initAuth
 // address: 0x164c58

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AddVDPlugin。
 // rea decompile_all
 // name: <EXTERNAL>::AddVDPlugin
 // address: 0x102140

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMute。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::isMute
 // address: 0x1533a0

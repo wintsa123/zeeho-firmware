@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_004a7ca4 的操作。
 // rea decompile_all
 // name: coproc_pidchk
 // address: 0x42bf58

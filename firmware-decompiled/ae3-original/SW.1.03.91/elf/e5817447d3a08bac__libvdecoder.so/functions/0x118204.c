@@ -1,3 +1,4 @@
+// 功能：读取 ByteIdx。
 // rea decompile_all
 // name: readByteIdx
 // address: 0x118204

@@ -1,3 +1,4 @@
+// 功能：QQuickToolTip：设置 Timeout。
 // rea decompile_all
 // name: QQuickToolTip::setTimeout
 // address: 0x1d6cf8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nlmsg_alloc_simple。
 // rea decompile_all
 // name: <EXTERNAL>::nlmsg_alloc_simple
 // address: 0x108700

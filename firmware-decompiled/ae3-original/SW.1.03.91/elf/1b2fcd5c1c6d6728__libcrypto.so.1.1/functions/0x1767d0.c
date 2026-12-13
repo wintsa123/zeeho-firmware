@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getcontext。
 // rea decompile_all
 // name: <EXTERNAL>::getcontext
 // address: 0x1767d0

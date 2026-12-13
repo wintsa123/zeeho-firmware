@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doWriteCfcp，不传入参数。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::doWriteCfcp
 // address: 0x1e42a0

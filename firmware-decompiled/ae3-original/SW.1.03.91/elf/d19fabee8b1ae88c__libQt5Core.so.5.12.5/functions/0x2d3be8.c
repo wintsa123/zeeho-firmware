@@ -1,3 +1,4 @@
+// 功能：将 0xf 写入 param_1 偏移 0x40 处的字段。
 // rea decompile_all
 // name: QMetaType::ctor
 // address: 0x2d3be8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_setting_get_int，不传入参数。
 // rea decompile_all
 // name: config_setting_get_int
 // address: 0x1035c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 atXBeginningChanged。
 // rea decompile_all
 // name: QQuickFlickable::atXBeginningChanged
 // address: 0x20bdc0

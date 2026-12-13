@@ -1,3 +1,4 @@
+// 功能：调用 cms_SignerIdentifier_cert_cmp 并返回其结果。
 // rea decompile_all
 // name: CMS_SignerInfo_cert_cmp
 // address: 0x2cee40

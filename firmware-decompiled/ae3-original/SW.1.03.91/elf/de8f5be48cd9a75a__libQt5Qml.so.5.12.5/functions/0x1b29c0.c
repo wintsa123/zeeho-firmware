@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonArray::append。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonArray::append
 // address: 0x1b29c0

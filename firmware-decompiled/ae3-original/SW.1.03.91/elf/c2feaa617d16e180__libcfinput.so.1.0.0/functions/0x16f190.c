@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::mmi_error_t_const&)>,std::allocator<std::function<void(mmi::mmi_error_t_const&)>>>::~vector
 // address: 0x16f190

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nvlstFindName、es_str2cstr 的调用。
 // rea decompile_all
 // name: cnfobjNew
 // address: 0x451404

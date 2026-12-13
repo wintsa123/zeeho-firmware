@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdcIonFree。
 // rea decompile_all
 // name: <EXTERNAL>::CdcIonFree
 // address: 0x101c00

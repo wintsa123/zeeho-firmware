@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 this 偏移 0xf0 处的操作。
 // rea decompile_all
 // name: std::ios::_M_cache_locale
 // address: 0x2154b8

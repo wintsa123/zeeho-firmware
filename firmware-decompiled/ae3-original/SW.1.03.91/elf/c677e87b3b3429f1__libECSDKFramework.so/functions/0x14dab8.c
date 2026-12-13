@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 DisablePhoneHUD。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleDisablePhoneHUD
 // address: 0x14dab8

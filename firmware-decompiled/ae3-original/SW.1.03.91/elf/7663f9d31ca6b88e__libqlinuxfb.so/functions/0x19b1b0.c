@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::willGrow 的调用。
 // rea decompile_all
 // name: FUN_0019b1b0
 // address: 0x19b1b0

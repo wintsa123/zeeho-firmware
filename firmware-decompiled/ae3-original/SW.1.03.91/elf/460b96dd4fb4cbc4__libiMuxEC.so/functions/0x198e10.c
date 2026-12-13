@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_128_wrap，不传入参数。
 // rea decompile_all
 // name: CRYPTO_128_wrap
 // address: 0x198e10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_cobj_surface_format_create、config_compatible_with_format 的调用。
 // rea decompile_all
 // name: FUN_0031c700
 // address: 0x31c700

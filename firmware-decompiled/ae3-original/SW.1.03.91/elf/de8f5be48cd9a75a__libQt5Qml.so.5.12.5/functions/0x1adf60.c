@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isEqual。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::isEqual
 // address: 0x1adf60

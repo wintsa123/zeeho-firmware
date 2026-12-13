@@ -1,3 +1,4 @@
+// 功能：析构 DeferredData 对象。
 // rea decompile_all
 // name: QQmlData::DeferredData::~DeferredData
 // address: 0x2c0a10

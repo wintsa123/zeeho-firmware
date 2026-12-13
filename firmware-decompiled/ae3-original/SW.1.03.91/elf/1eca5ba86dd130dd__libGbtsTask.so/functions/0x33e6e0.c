@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerCancel、gettimeofday 的调用。
 // rea decompile_all
 // name: delay_snd_next
 // address: 0x33e6e0

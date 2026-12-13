@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_hotplug_match，不传入参数。
 // rea decompile_all
 // name: usbi_hotplug_match
 // address: 0x104ab0

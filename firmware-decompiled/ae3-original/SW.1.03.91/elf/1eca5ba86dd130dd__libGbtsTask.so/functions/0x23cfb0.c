@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdpExtractServiceClassIdList，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdpExtractServiceClassIdList
 // address: 0x23cfb0

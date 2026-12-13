@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScSdReadDeviceInfoCfmUiS，不传入参数。
 // rea decompile_all
 // name: CsrBtScSdReadDeviceInfoCfmUiS
 // address: 0x2402c0

@@ -1,3 +1,4 @@
+// 功能：调用 CheckFirstPack 并返回其结果。
 // rea decompile_all
 // name: CheckFirstPack
 // address: 0x10f2b0

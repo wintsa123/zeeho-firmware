@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmDmModeChangeReqMsgSend 发送请求消息。
 // rea decompile_all
 // name: FUN_00409374
 // address: 0x409374

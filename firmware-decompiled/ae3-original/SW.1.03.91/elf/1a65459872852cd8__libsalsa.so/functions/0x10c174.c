@@ -1,3 +1,4 @@
+// 功能：添加 cap。
 // rea decompile_all
 // name: add_cap
 // address: 0x10c174

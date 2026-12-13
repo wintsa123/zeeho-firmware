@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::weak_ptr<mmi::notification::INotificationListener2>const*,std::vector<std::weak_ptr<mmi::notification::INotificationListener2>,std::allocator<std::weak_ptr<mmi::notification::INotificationListener2>>>>::base
 // address: 0x17da30

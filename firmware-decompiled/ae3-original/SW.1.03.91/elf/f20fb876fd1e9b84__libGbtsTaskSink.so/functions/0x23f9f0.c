@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_exchange_mtu_cfm，不传入参数。
 // rea decompile_all
 // name: att_exchange_mtu_cfm
 // address: 0x23f9f0

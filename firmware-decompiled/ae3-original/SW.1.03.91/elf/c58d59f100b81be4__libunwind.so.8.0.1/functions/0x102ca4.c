@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _Uaarch64_regname
 // address: 0x102ca4

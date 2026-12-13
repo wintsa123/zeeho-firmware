@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_counted_deleter 对象。
 // rea decompile_all
 // name: std::_Sp_counted_deleter<mmi::wifi::WiFiRpcRequestHandler*,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_deleter
 // address: 0x187780

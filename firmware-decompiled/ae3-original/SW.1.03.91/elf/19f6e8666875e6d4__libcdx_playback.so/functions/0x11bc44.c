@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoRenderGet3DMode 的调用。
 // rea decompile_all
 // name: PlayerGet3DMode
 // address: 0x11bc44

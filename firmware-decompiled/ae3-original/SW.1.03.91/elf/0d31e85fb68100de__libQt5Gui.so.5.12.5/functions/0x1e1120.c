@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toBlockFormat，不传入参数。
 // rea decompile_all
 // name: QTextFormat::toBlockFormat
 // address: 0x1e1120

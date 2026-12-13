@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::mmi_strerror、QString::fromUtf8_helper 的调用。
 // rea decompile_all
 // name: FUN_006a073c
 // address: 0x6a073c

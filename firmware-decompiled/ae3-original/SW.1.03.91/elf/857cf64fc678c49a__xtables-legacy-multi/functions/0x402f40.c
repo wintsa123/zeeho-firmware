@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iptc_rename_chain。
 // rea decompile_all
 // name: <EXTERNAL>::iptc_rename_chain
 // address: 0x402f40

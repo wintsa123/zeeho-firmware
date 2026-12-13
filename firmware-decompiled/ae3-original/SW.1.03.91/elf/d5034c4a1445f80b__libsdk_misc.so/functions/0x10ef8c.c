@@ -1,3 +1,4 @@
+// 功能：RefBase：读取 StrongCount。
 // rea decompile_all
 // name: android::RefBase::getStrongCount
 // address: 0x10ef8c

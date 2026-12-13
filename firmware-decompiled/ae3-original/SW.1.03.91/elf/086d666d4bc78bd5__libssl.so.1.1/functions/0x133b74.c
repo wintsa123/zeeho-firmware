@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_CTX_get_quiet_shutdown
 // address: 0x133b74

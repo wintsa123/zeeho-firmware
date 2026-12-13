@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_session_dup，不传入参数。
 // rea decompile_all
 // name: ssl_session_dup
 // address: 0x196c60

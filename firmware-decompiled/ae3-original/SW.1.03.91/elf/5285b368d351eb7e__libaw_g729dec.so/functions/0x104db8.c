@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Gain_update_erasure、Gain_predict 的调用。
 // rea decompile_all
 // name: Dec_gain
 // address: 0x104db8

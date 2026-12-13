@@ -1,3 +1,4 @@
+// 功能：QAccessible：注册 AccessibleInterface。
 // rea decompile_all
 // name: QAccessible::registerAccessibleInterface
 // address: 0x1f0bdc

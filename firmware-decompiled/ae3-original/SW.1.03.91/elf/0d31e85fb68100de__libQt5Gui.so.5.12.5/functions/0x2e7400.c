@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)param_1 的值。
 // rea decompile_all
 // name: FUN_002e7400
 // address: 0x2e7400

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、ECContext::getGlobalLoop 的调用。
 // rea decompile_all
 // name: CarbitECSDK::EventManager::eventLoop
 // address: 0x244c48

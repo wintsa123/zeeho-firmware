@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScDmUserConfirmationRequestNegRes，不传入参数。
 // rea decompile_all
 // name: CsrBtCmScDmUserConfirmationRequestNegRes
 // address: 0x23ffd0

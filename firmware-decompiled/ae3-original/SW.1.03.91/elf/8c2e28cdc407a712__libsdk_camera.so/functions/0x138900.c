@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android::String8::String8、valueFor 的调用。
 // rea decompile_all
 // name: android::CameraParameters::get
 // address: 0x138900

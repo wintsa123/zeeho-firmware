@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mpg123SupportedRate，不传入参数。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::mpg123SupportedRate
 // address: 0x1b0b30

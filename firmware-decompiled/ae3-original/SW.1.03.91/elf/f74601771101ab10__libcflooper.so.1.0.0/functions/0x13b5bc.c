@@ -1,3 +1,4 @@
+// 功能：Message：设置 What。
 // rea decompile_all
 // name: mmi::utils::Message::setWhat
 // address: 0x13b5bc

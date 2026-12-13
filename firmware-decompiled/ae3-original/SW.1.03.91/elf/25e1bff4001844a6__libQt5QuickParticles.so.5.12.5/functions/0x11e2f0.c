@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curSize。
 // rea decompile_all
 // name: QQuickParticleData::curSize
 // address: 0x11e2f0

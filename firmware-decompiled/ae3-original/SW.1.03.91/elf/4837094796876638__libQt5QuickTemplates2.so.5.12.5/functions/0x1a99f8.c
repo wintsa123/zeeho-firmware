@@ -1,3 +1,4 @@
+// 功能：QQuickIcon：判断是否为 Empty。
 // rea decompile_all
 // name: QQuickIcon::isEmpty
 // address: 0x1a99f8

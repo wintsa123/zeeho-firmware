@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 OverwriteMode。
 // rea decompile_all
 // name: QQuickTextEdit::setOverwriteMode
 // address: 0x3133ac

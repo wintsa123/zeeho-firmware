@@ -1,3 +1,4 @@
+// 功能：触发 Qt 信号分发（QMetaObject::activate）。
 // rea decompile_all
 // name: FUN_003bd22c
 // address: 0x3bd22c

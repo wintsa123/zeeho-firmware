@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpImagingServerAssociateConnectionCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpImagingServerAssociateConnectionCfmHandler
 // address: 0x239cf0

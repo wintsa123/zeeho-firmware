@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_get_data、SSL_shutdown 的调用。
 // rea decompile_all
 // name: FUN_0011e38c
 // address: 0x11e38c

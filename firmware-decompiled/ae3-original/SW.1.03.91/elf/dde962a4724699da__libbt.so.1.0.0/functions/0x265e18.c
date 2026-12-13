@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_payload 对象。
 // rea decompile_all
 // name: std::_Optional_payload<bool,true,true>::_Optional_payload
 // address: 0x265e18

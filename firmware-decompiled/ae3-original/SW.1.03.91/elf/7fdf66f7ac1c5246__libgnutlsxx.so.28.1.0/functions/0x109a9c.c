@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_certificate_verify_peers2 的调用。
 // rea decompile_all
 // name: gnutls::session::verify_peers_certificate
 // address: 0x109a9c

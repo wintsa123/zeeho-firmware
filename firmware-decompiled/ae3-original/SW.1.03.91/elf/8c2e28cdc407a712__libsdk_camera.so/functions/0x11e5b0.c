@@ -1,3 +1,4 @@
+// 功能：dvr_factory：更新 HardwareInfo。
 // rea decompile_all
 // name: dvr_factory::updateHardwareInfo
 // address: 0x11e5b0

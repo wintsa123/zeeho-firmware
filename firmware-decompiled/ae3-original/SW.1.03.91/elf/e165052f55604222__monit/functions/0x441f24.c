@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Str_dup、List_append 的调用。
 // rea decompile_all
 // name: FUN_00441f24
 // address: 0x441f24

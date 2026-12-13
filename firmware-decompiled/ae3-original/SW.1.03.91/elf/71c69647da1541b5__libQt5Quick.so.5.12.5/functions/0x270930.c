@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)this[0x158] & 3 的值。
 // rea decompile_all
 // name: QSGSimpleTextureNode::filtering
 // address: 0x270930

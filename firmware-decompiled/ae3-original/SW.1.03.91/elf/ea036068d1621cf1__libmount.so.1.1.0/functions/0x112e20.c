@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_get_builtin_optmap、mnt_optstr_next_option 的调用。
 // rea decompile_all
 // name: mnt_split_optstr
 // address: 0x112e20

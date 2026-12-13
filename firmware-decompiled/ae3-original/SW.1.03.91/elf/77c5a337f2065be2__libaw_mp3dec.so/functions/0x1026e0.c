@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MP3FrameHeaderSync，不传入参数。
 // rea decompile_all
 // name: MP3FrameHeaderSync
 // address: 0x1026e0

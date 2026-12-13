@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVulkanInstance::getInstanceProcAddr、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: FUN_003d381c
 // address: 0x3d381c

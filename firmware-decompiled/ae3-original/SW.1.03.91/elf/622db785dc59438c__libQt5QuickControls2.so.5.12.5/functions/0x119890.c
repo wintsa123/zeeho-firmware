@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultColorChanged。
 // rea decompile_all
 // name: QQuickColorImage::defaultColorChanged
 // address: 0x119890

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_module、driver_CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrH4MsgSend
 // address: 0x1d1700

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ref。
 // rea decompile_all
 // name: QCoreApplicationPrivate::ref
 // address: 0x189580

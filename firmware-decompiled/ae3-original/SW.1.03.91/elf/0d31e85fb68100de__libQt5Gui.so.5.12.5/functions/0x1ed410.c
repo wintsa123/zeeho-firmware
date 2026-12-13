@@ -1,3 +1,4 @@
+// 功能：将调用转交给 commitData。
 // rea decompile_all
 // name: QGuiApplicationPrivate::commitData
 // address: 0x1ed410

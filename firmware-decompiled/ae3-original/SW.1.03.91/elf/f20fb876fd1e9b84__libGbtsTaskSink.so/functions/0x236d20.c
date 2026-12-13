@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScCmLeEventConnectionIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtScCmLeEventConnectionIndHandler
 // address: 0x236d20

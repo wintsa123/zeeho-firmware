@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: EVP_PKEY_meth_add0
 // address: 0x227580

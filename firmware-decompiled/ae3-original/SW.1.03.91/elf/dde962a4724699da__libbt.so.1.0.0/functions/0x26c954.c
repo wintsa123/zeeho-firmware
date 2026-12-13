@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::function<void(std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>const&)>>
 // address: 0x26c954

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QStandardItem::sortChildren。
 // rea decompile_all
 // name: QStandardItemModel::sort
 // address: 0x3c5bf0

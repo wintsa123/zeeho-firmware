@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpUtilConnectAcceptCancel，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpUtilConnectAcceptCancel
 // address: 0x23ac70

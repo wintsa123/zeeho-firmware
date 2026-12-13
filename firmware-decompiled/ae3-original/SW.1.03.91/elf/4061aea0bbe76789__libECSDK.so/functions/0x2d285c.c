@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_emulator_transport_by_adb_port_locked、get_available_local_transport_index_locked 的调用。
 // rea decompile_all
 // name: FUN_002d285c
 // address: 0x2d285c

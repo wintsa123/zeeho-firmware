@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、__atanh_finite 的调用。
 // rea decompile_all
 // name: atanh
 // address: 0x10aa70

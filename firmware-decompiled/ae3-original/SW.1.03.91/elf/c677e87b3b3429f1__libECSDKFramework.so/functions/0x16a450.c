@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：通知 WifiStateChanged。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::notifyWifiStateChanged
 // address: 0x16a450

@@ -1,3 +1,4 @@
+// 功能：QEglFSDeviceIntegration：创建 NativeOffscreenWindow。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::createNativeOffscreenWindow
 // address: 0x12c8e4

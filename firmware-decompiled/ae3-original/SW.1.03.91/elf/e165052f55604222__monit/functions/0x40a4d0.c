@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 deflateBound。
 // rea decompile_all
 // name: <EXTERNAL>::deflateBound
 // address: 0x40a4d0

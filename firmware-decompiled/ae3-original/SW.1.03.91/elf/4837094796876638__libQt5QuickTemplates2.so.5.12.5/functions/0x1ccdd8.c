@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeDelegate：处理鼠标按下事件。
 // rea decompile_all
 // name: QQuickSwipeDelegate::mousePressEvent
 // address: 0x1ccdd8

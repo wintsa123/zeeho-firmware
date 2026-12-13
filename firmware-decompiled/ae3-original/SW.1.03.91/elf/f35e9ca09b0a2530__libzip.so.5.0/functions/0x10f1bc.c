@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HMAC_CTX_new、zip_error_set 的调用。
 // rea decompile_all
 // name: FUN_0010f1bc
 // address: 0x10f1bc

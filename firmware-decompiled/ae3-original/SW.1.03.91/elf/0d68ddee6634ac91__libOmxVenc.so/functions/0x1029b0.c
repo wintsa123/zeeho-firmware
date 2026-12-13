@@ -1,3 +1,4 @@
+// 功能：将调用转交给 post_message_to_venc_and_wait。
 // rea decompile_all
 // name: post_message_to_venc_and_wait
 // address: 0x1029b0

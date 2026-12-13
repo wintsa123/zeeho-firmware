@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::use_facet<std::ctype<wchar_t>>
 // address: 0x188ab0

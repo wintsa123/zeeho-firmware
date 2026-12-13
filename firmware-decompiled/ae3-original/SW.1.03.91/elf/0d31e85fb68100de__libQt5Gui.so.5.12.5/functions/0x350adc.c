@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：添加 Image。
 // rea decompile_all
 // name: QPdfEnginePrivate::addImage
 // address: 0x350adc

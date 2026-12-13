@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_free。
 // rea decompile_all
 // name: POLICY_CONSTRAINTS_free
 // address: 0x28c760

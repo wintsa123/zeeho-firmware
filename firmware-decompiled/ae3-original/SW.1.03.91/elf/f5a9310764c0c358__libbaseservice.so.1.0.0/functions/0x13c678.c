@@ -1,3 +1,4 @@
+// 功能：BaseService：设置 EmergencyMode。
 // rea decompile_all
 // name: mmi::utils::BaseService::setEmergencyMode
 // address: 0x13c678

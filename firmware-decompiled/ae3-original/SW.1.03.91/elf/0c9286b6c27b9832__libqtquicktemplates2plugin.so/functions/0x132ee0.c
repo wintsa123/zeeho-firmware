@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickMenuBar::QQuickMenuBar。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickMenuBar::QQuickMenuBar
 // address: 0x132ee0

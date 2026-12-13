@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)param_1 + 8 的值。
 // rea decompile_all
 // name: _txnal_runtime_error_get_msg
 // address: 0x3d2160

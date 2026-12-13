@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_d2i_bio、PEM_read_bio_SSL_SESSION 的调用。
 // rea decompile_all
 // name: FUN_00443d84
 // address: 0x443d84

@@ -1,3 +1,4 @@
+// 功能：读取 numeric_arg。
 // rea decompile_all
 // name: get_numeric_arg
 // address: 0x46418c

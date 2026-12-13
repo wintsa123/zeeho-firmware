@@ -1,3 +1,4 @@
+// 功能：fstream：执行赋值操作。
 // rea decompile_all
 // name: std::fstream::operator=
 // address: 0x20e94c

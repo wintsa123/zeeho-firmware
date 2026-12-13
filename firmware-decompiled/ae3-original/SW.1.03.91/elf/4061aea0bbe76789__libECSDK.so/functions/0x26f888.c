@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Socket::Socket、Socket::open 的调用。
 // rea decompile_all
 // name: CarbitECSDK::Service::start
 // address: 0x26f888

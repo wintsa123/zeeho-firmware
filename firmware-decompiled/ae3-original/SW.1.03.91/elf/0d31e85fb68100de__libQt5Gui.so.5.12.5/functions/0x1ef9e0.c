@@ -1,3 +1,4 @@
+// 功能：将调用转交给 move，不传入参数。
 // rea decompile_all
 // name: QTextDocumentPrivate::move
 // address: 0x1ef9e0

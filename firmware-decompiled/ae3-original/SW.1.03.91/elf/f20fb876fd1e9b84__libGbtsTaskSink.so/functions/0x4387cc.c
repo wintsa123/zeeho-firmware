@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmL2caCancelConnectAcceptCfm 消息。
 // rea decompile_all
 // name: CsrBtCmL2caCancelConnectAcceptCfmSer
 // address: 0x4387cc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CalculateBaseSCR。
 // rea decompile_all
 // name: CalculateBaseSCR
 // address: 0x10ece0

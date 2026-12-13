@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 basic_json、_M_check_len 的调用。
 // rea decompile_all
 // name: nlohmann::detail::json_sax_dom_parser<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::number_float
 // address: 0x2daeb0

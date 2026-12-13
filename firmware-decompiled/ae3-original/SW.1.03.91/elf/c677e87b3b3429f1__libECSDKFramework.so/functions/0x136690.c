@@ -1,3 +1,4 @@
+// 功能：构造 CharReaderBuilder 对象。
 // rea decompile_all
 // name: Json::CharReaderBuilder::CharReaderBuilder
 // address: 0x136690

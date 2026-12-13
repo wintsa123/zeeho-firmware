@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_table_get_intro_comment、fputs 的调用。
 // rea decompile_all
 // name: mnt_table_write_file
 // address: 0x11a3d0

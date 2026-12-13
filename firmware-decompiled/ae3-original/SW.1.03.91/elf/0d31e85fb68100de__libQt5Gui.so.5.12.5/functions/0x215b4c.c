@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformSurface 对象。
 // rea decompile_all
 // name: QPlatformSurface::QPlatformSurface
 // address: 0x215b4c

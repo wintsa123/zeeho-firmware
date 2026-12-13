@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::connectImpl 的调用。
 // rea decompile_all
 // name: FUN_001180c4
 // address: 0x1180c4

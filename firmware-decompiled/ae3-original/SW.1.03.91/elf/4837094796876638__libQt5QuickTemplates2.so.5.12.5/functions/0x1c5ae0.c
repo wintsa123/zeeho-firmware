@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：设置 InputMethodHints。
 // rea decompile_all
 // name: QQuickSpinBox::setInputMethodHints
 // address: 0x1c5ae0

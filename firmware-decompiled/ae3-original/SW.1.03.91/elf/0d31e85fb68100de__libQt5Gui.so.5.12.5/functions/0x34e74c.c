@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：绘制 Lines。
 // rea decompile_all
 // name: QPdfEngine::drawLines
 // address: 0x34e74c

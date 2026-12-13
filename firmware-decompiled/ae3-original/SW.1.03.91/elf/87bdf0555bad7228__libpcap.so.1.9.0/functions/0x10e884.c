@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pcap_datalink_name_to_val。
 // rea decompile_all
 // name: FUN_0010e884
 // address: 0x10e884

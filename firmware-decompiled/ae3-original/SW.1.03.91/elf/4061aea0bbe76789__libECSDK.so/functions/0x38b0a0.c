@@ -1,3 +1,4 @@
+// 功能：析构 wistringstream 对象。
 // rea decompile_all
 // name: std::__cxx11::wistringstream::~wistringstream
 // address: 0x38b0a0

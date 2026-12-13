@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CIDME_GetCLCidcbRemote。
 // rea decompile_all
 // name: CIDME_GetCidcbRemoteWithHandle
 // address: 0x4e6244

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdRegisterDiServiceRecordV13，不传入参数。
 // rea decompile_all
 // name: CsrBtSdRegisterDiServiceRecordV13
 // address: 0x23ee20

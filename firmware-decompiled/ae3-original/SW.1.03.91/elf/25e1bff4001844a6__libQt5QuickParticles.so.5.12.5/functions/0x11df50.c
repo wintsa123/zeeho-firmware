@@ -1,3 +1,4 @@
+// 功能：QQuickParticleGroupData：设置 尺寸。
 // rea decompile_all
 // name: QQuickParticleGroupData::setSize
 // address: 0x11df50

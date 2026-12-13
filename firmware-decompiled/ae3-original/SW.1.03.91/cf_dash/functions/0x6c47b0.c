@@ -1,3 +1,4 @@
+// 功能：发出 PasswordUnlockData 的 remainTimesChanged 信号。
 // rea decompile_all
 // name: PasswordUnlockData::remainTimesChanged
 // address: 0x6c47b0

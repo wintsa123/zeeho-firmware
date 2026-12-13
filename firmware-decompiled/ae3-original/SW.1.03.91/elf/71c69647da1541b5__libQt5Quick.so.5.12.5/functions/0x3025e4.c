@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 readOnlyChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::readOnlyChanged
 // address: 0x3025e4

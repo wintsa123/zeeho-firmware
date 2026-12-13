@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 HMAC_Update。
 // rea decompile_all
 // name: <EXTERNAL>::HMAC_Update
 // address: 0x11cc40

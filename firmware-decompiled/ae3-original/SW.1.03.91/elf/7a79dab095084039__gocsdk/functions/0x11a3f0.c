@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 spp_deactive。
 // rea decompile_all
 // name: <EXTERNAL>::spp_deactive
 // address: 0x11a3f0

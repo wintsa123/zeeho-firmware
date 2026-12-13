@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、fopen64 的调用。
 // rea decompile_all
 // name: __nss_database_lookup
 // address: 0x1e8508

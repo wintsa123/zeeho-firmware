@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDataStream::status。
 // rea decompile_all
 // name: <EXTERNAL>::QDataStream::status
 // address: 0x104e50

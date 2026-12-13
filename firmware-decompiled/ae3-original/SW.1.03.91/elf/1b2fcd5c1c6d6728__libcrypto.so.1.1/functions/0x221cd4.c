@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x38 的值。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_buf_noconst
 // address: 0x221cd4

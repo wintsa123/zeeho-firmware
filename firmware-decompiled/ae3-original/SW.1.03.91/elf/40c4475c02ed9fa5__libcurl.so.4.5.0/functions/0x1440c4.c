@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见关闭文件流的操作。
 // rea decompile_all
 // name: FUN_001440c4
 // address: 0x1440c4

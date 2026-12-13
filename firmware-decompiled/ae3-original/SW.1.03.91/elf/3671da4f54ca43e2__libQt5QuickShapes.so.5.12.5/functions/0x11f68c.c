@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x128 处的函数指针转发调用。
 // rea decompile_all
 // name: QOpenGLFunctions::glStencilFunc
 // address: 0x11f68c

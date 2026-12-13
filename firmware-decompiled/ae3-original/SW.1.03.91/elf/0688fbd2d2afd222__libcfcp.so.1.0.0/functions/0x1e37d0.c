@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<cfcp_adv_channel_t_const,unsigned_long>>::destroy<std::pair<cfcp_adv_channel_t_const,unsigned_long>>
 // address: 0x1e37d0

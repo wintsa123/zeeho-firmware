@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__detail::__distance_fw<std::pair<std::__cxx11::string_const,std::__cxx11::string>const*>
 // address: 0x11dd60

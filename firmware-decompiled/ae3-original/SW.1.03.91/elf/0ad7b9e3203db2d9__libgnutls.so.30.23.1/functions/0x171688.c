@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_hmac_init、gnutls_mac_get_name 的调用。
 // rea decompile_all
 // name: FUN_00171688
 // address: 0x171688

@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00117288。
 // rea decompile_all
 // name: lt__set_last_error
 // address: 0x102e60

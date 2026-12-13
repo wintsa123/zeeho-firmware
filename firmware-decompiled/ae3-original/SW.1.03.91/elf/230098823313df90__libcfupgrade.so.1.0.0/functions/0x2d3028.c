@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 SIFDeviceUpgrade 日志“Activate: wait 800ms then read battery code and reset”。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::activate
 // address: 0x2d3028

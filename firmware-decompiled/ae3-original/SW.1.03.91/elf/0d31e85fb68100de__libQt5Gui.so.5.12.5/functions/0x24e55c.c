@@ -1,3 +1,4 @@
+// 功能：析构 QPicture 对象。
 // rea decompile_all
 // name: QPicture::~QPicture
 // address: 0x24e55c

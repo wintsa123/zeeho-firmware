@@ -1,3 +1,4 @@
+// 功能：将调用转交给 componentComplete。
 // rea decompile_all
 // name: QQuickTextArea::componentComplete
 // address: 0x1d28ec

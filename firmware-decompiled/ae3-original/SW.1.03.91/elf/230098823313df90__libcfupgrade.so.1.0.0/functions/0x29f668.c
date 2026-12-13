@@ -1,3 +1,4 @@
+// 功能：RS485DeviceUpgrade：启动 TransDataRequest。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::startTransDataRequest
 // address: 0x29f668

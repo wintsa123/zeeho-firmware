@@ -1,3 +1,4 @@
+// 功能：调用 d2i_PBKDF2PARAM 并返回其结果。
 // rea decompile_all
 // name: d2i_PBKDF2PARAM
 // address: 0x193550

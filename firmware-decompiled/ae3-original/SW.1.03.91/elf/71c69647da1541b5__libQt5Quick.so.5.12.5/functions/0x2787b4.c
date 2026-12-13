@@ -1,3 +1,4 @@
+// 功能：QSGContext：创建 ShaderEffectNode。
 // rea decompile_all
 // name: QSGContext::createShaderEffectNode
 // address: 0x2787b4

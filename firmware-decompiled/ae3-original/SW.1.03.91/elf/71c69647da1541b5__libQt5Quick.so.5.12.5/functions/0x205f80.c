@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyNavigationWrapsChanged。
 // rea decompile_all
 // name: QQuickItemView::keyNavigationWrapsChanged
 // address: 0x205f80

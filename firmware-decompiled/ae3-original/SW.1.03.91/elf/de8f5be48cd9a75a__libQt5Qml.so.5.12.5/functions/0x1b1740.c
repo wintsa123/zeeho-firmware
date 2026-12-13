@@ -1,3 +1,4 @@
+// 功能：SingletonInstanceInfo：设置 ScriptApi。
 // rea decompile_all
 // name: QQmlType::SingletonInstanceInfo::setScriptApi
 // address: 0x1b1740

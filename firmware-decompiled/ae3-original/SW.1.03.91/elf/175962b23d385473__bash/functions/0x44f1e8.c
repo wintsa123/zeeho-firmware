@@ -1,3 +1,4 @@
+// 功能：将调用转交给 set_signal_handler。
 // rea decompile_all
 // name: unset_sigwinch_handler
 // address: 0x44f1e8

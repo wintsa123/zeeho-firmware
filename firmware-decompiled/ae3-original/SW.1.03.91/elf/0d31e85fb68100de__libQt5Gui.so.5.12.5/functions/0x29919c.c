@@ -1,3 +1,4 @@
+// 功能：QTextFormat：检查是否具有 Property。
 // rea decompile_all
 // name: QTextFormat::hasProperty
 // address: 0x29919c

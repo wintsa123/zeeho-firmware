@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getopt、access 的调用。
 // rea decompile_all
 // name: FUN_00400860
 // address: 0x400860

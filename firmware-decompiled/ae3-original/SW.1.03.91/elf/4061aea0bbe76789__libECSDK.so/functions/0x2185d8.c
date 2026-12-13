@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 InputText。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendInputText
 // address: 0x2185d8

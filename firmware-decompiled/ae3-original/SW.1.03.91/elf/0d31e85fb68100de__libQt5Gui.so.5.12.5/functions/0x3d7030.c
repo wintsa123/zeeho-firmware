@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformColorDialogHelper 的 colorSelected 信号。
 // rea decompile_all
 // name: QPlatformColorDialogHelper::colorSelected
 // address: 0x3d7030

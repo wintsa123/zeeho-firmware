@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getAggregatePercent。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::getAggregatePercent
 // address: 0x230fc0

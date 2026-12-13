@@ -1,3 +1,4 @@
+// 功能：unordered_map：清除内容。
 // rea decompile_all
 // name: std::unordered_map<std::__cxx11::string,int,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::clear
 // address: 0x21cfa0

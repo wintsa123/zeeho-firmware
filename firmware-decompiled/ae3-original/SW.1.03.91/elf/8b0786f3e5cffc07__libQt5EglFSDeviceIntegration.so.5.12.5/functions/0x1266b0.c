@@ -1,3 +1,4 @@
+// 功能：QEglFSCursor：更新 MouseStatus。
 // rea decompile_all
 // name: QEglFSCursor::updateMouseStatus
 // address: 0x1266b0

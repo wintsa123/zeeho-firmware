@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_used_memory，不传入参数。
 // rea decompile_all
 // name: get_used_memory
 // address: 0x1e6d90

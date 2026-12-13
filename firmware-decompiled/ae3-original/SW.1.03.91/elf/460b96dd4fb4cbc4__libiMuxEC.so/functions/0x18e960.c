@@ -1,3 +1,4 @@
+// 功能：调用 BIO_f_cipher 并返回其结果。
 // rea decompile_all
 // name: BIO_f_cipher
 // address: 0x18e960

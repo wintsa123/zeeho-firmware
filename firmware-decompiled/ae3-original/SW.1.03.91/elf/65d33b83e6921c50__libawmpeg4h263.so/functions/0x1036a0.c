@@ -1,3 +1,4 @@
+// 功能：调用 mp4_set_stream_h263 并返回其结果。
 // rea decompile_all
 // name: mp4_set_stream_h263
 // address: 0x1036a0

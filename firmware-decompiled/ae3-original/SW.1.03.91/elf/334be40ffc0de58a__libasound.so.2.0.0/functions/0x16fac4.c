@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 *puVar8 与掩码 7 按位与的结果是否为零。
 // rea decompile_all
 // name: snd1_pcm_mulaw_decode
 // address: 0x16fac4

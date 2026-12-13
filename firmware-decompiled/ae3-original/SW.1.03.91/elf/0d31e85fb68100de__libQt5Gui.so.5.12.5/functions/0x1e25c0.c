@@ -1,3 +1,4 @@
+// 功能：将调用转交给 substitutes。
 // rea decompile_all
 // name: QFont::substitutes
 // address: 0x1e25c0

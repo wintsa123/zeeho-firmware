@@ -1,3 +1,4 @@
+// 功能：UDSDeviceUpgrade：启动 UpgradeRequest。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::startUpgradeRequest
 // address: 0x2ba444

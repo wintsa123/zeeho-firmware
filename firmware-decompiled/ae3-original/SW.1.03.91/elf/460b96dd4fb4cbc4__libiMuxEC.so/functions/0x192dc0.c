@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_GF2m_simple_method，不传入参数。
 // rea decompile_all
 // name: EC_GF2m_simple_method
 // address: 0x192dc0

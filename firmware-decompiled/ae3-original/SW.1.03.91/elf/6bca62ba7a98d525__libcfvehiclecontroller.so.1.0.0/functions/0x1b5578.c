@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 IndicatorCan。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleIndicatorCan
 // address: 0x1b5578

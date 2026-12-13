@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_maprintf、strlen 的调用。
 // rea decompile_all
 // name: FUN_0013352c
 // address: 0x13352c

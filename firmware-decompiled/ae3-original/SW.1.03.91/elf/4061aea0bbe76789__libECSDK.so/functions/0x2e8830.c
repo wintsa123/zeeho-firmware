@@ -1,3 +1,4 @@
+// 功能：Reader：读取 NextChar。
 // rea decompile_all
 // name: Json::Reader::getNextChar
 // address: 0x2e8830

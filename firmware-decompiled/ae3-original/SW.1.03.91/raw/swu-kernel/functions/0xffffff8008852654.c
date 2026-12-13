@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Yield、InstructionSynchronizationBarrier 的调用。
 // rea decompile_all
 // name: FUN_ffffff8008852654
 // address: 0xffffff8008852654

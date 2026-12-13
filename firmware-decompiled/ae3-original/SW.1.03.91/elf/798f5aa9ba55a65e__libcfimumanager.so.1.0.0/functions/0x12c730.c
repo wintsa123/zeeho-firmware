@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::imu::IMURpcListener>>::destroy<mmi::imu::IMURpcListener>
 // address: 0x12c730

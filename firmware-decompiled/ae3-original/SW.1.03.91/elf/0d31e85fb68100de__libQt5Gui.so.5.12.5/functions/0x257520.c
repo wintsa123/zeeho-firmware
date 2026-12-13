@@ -1,3 +1,4 @@
+// 功能：QImagePixmapCleanupHooks：启用 CleanupHooks。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::enableCleanupHooks
 // address: 0x257520

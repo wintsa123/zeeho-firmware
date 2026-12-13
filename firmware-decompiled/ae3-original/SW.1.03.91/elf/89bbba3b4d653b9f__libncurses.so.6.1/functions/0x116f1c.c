@@ -1,3 +1,4 @@
+// 功能：将调用转交给 winsdelln。
 // rea decompile_all
 // name: insdelln
 // address: 0x116f1c

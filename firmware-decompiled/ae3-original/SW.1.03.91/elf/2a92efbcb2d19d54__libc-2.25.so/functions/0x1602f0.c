@@ -1,3 +1,4 @@
+// 功能：从文件流读取数据。
 // rea decompile_all
 // name: fread
 // address: 0x1602f0

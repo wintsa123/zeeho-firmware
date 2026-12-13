@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 memcpy，用于复制指定字节数的内存。
 // rea decompile_all
 // name: <EXTERNAL>::memcpy
 // address: 0x106ac0

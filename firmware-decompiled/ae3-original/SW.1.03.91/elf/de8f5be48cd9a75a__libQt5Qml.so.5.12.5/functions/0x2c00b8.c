@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlPrivate::qmlregister 的调用。
 // rea decompile_all
 // name: qmlRegisterUncreatableMetaObject
 // address: 0x2c00b8

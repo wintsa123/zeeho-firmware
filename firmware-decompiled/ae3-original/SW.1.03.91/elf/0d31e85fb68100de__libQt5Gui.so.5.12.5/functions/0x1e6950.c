@@ -1,3 +1,4 @@
+// 功能：QTextInlineObject：设置 Descent。
 // rea decompile_all
 // name: QTextInlineObject::setDescent
 // address: 0x1e6950

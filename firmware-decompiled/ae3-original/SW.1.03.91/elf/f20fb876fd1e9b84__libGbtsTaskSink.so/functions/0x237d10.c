@@ -1,3 +1,4 @@
+// 功能：注册 android_auto_uuid。
 // rea decompile_all
 // name: register_android_auto_uuid
 // address: 0x237d10

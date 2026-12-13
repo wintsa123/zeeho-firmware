@@ -1,3 +1,4 @@
+// 功能：将调用转交给 componentComplete。
 // rea decompile_all
 // name: QQuickPath::componentComplete
 // address: 0x25bb44

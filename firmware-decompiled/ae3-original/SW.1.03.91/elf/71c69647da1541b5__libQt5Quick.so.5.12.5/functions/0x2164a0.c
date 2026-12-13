@@ -1,3 +1,4 @@
+// 功能：将调用转交给 paintedWidth。
 // rea decompile_all
 // name: QQuickImage::paintedWidth
 // address: 0x2164a0

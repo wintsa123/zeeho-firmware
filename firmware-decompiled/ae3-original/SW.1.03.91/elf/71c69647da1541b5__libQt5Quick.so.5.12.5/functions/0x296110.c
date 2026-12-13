@@ -1,3 +1,4 @@
+// 功能：QSGAbstractSoftwareRenderer：设置 BackgroundColor。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::setBackgroundColor
 // address: 0x296110

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 begin、end 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::eraseUpgradeSuccessModules
 // address: 0x23957c

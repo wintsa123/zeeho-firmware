@@ -1,3 +1,4 @@
+// 功能：将调用转交给 string2stat。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::string2stat
 // address: 0x1ed830

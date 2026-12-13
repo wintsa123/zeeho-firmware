@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_object_get 的调用。
 // rea decompile_all
 // name: rtnl_tc_get_link
 // address: 0x1471d0

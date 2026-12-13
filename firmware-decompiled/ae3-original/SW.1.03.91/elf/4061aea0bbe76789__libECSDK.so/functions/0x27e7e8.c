@@ -1,3 +1,4 @@
+// 功能：读取 ifi_info。
 // rea decompile_all
 // name: get_ifi_info
 // address: 0x27e7e8

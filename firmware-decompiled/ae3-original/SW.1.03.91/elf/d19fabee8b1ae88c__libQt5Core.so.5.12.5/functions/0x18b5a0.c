@@ -1,3 +1,4 @@
+// 功能：将调用转交给 year。
 // rea decompile_all
 // name: QDate::year
 // address: 0x18b5a0

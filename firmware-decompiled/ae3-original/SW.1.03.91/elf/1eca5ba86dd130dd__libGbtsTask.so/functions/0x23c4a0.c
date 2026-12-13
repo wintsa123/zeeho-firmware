@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHidFree，不传入参数。
 // rea decompile_all
 // name: CsrBtHidFree
 // address: 0x23c4a0

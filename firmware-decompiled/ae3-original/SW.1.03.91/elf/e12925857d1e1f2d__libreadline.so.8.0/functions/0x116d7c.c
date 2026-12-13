@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_bind_keyseq_if_unbound 的调用。
 // rea decompile_all
 // name: FUN_00116d7c
 // address: 0x116d7c

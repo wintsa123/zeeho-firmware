@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: lzo1c_decompress
 // address: 0x10b974

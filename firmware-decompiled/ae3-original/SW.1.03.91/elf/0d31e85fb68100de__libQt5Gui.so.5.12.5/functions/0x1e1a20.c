@@ -1,3 +1,4 @@
+// 功能：将调用转交给 charFormatIndex。
 // rea decompile_all
 // name: QTextBlock::charFormatIndex
 // address: 0x1e1a20

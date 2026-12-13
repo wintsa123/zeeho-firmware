@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_to_xml、plist_to_bin 的调用。
 // rea decompile_all
 // name: plist_write_to_filename
 // address: 0x1d2b10

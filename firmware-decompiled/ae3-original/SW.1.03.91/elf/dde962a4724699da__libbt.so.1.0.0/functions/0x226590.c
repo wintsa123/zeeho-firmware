@@ -1,3 +1,4 @@
+// 功能：CFPromise：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::bt::SoundChannel>::setValue
 // address: 0x226590

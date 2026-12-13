@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 == 0x304。
 // rea decompile_all
 // name: SSL_export_keying_material_early
 // address: 0x132f88

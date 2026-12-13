@@ -1,3 +1,4 @@
+// 功能：初始化 C++ 流环境并登记退出时的清理函数。
 // rea decompile_all
 // name: FUN_0045e758
 // address: 0x45e758

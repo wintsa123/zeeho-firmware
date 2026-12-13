@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __pthread_cleanup_routine
 // address: 0x111ff0

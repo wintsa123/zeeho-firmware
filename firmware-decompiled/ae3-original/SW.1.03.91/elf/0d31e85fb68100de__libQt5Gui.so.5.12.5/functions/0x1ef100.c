@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkWaitForFences。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkWaitForFences
 // address: 0x1ef100

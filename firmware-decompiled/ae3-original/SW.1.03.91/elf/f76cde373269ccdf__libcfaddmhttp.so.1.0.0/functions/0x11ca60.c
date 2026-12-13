@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__detail::__mod<unsigned_long,624ul,1ul,0ul>
 // address: 0x11ca60

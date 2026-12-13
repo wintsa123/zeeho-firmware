@@ -1,3 +1,4 @@
+// 功能：SocketListener：停止 Listener。
 // rea decompile_all
 // name: SocketListener::stopListener
 // address: 0x10732c

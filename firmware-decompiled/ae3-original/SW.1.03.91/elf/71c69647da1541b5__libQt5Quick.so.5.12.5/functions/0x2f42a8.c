@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：重置 ContentsSize。
 // rea decompile_all
 // name: QQuickPaintedItem::resetContentsSize
 // address: 0x2f42a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrBtScConverterInit
 // address: 0x23a530

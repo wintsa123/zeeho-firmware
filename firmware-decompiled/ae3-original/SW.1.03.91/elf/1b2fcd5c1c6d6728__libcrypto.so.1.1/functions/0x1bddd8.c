@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_up_ref 的调用。
 // rea decompile_all
 // name: CT_POLICY_EVAL_CTX_set1_issuer
 // address: 0x1bddd8

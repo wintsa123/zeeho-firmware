@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::format。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::format
 // address: 0x1329e0

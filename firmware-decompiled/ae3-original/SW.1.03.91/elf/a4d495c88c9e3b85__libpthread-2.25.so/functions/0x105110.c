@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_fatal。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_fatal
 // address: 0x105110

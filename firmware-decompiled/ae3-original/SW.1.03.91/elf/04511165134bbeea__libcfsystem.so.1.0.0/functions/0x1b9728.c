@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 BatteryType。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getBatteryType
 // address: 0x1b9728

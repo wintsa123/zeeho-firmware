@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_get。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<0,std::allocator<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>,false>>,true>::_S_get
 // address: 0x1e06b0

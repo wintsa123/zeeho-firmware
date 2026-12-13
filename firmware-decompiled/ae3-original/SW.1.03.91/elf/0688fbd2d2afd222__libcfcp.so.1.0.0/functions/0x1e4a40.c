@@ -1,3 +1,4 @@
+// 功能：CpManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::cp::CpManager::onRpcNotify
 // address: 0x1e4a40

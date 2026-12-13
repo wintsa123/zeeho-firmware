@@ -1,3 +1,4 @@
+// 功能：读取 ProgramName。
 // rea decompile_all
 // name: getProgramName
 // address: 0x419c4c

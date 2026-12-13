@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 delscreen、del_curterm_sp 的调用。
 // rea decompile_all
 // name: _nc_free_and_exit_sp
 // address: 0x123bc0

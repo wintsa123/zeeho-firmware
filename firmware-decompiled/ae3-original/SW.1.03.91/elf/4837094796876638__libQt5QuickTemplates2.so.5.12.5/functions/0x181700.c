@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitBackgroundWidth。
 // rea decompile_all
 // name: QQuickTextField::implicitBackgroundWidth
 // address: 0x181700

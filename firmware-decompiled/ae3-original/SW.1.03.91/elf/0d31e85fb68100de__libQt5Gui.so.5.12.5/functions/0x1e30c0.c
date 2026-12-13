@@ -1,3 +1,4 @@
+// 功能：将调用转交给 elementAt。
 // rea decompile_all
 // name: QPainterPath::elementAt
 // address: 0x1e30c0

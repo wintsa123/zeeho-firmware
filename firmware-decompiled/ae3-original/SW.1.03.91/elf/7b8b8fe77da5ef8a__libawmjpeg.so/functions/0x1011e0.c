@@ -1,3 +1,4 @@
+// 功能：调用 JpegDecoderMain 并返回其结果。
 // rea decompile_all
 // name: JpegDecoderMain
 // address: 0x1011e0

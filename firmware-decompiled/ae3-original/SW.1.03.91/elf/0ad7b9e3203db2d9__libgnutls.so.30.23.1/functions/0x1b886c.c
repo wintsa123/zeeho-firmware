@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crt_set_basic_constraints。
 // rea decompile_all
 // name: gnutls_x509_crt_set_ca_status
 // address: 0x1b886c

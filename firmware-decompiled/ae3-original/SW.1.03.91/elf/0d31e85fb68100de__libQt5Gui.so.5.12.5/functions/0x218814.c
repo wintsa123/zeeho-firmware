@@ -1,3 +1,4 @@
+// 功能：构造 QMoveEvent 对象。
 // rea decompile_all
 // name: QMoveEvent::QMoveEvent
 // address: 0x218814

@@ -1,3 +1,4 @@
+// 功能：构造 QSGSoftwareRenderer 对象。
 // rea decompile_all
 // name: QSGSoftwareRenderer::QSGSoftwareRenderer
 // address: 0x210510

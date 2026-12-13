@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：写入 VarProperty。
 // rea decompile_all
 // name: QQmlVMEMetaObject::writeVarProperty
 // address: 0x1addd0

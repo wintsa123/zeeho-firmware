@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)this + 0x15) 的值。
 // rea decompile_all
 // name: QCollator::ignorePunctuation
 // address: 0x1b4598

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、munmap 的调用。
 // rea decompile_all
 // name: _UCD_destroy
 // address: 0x101530

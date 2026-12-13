@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grabPermissionChanged。
 // rea decompile_all
 // name: QQuickPointerHandler::grabPermissionChanged
 // address: 0x209d80

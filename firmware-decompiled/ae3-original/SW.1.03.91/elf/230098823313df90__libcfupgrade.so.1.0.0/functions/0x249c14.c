@@ -1,3 +1,4 @@
+// 功能：析构 UserConfirmInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::UserConfirmInfo::~UserConfirmInfo
 // address: 0x249c14

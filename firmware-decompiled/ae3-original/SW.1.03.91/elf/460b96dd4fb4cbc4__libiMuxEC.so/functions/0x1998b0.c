@@ -1,3 +1,4 @@
+// 功能：调用 BN_mod_sub 并返回其结果。
 // rea decompile_all
 // name: BN_mod_sub
 // address: 0x1998b0

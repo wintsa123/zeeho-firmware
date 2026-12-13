@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、CRYPTO_strdup 的调用。
 // rea decompile_all
 // name: FUN_0043a34c
 // address: 0x43a34c

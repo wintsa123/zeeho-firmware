@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_hw_priv_chip_id 的调用。
 // rea decompile_all
 // name: FUN_0013cd78
 // address: 0x13cd78

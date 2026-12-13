@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blitProgram。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::blitProgram
 // address: 0x1eb5c0

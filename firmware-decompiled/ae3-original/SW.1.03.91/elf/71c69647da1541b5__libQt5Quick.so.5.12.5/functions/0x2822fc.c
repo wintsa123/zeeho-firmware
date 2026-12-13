@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextureGlyphCache::populate、QTextureGlyphCache::fillInPendingGlyphs 的调用。
 // rea decompile_all
 // name: FUN_002822fc
 // address: 0x2822fc

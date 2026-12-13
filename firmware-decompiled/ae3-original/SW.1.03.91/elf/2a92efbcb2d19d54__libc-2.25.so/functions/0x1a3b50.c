@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memchr、getenv 的调用。
 // rea decompile_all
 // name: FUN_001a3b50
 // address: 0x1a3b50

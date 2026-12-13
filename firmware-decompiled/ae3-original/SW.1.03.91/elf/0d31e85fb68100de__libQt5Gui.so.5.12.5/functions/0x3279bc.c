@@ -1,3 +1,4 @@
+// 功能：调用 QRasterPaintEngine::clipEnabledChanged 处理状态变化。
 // rea decompile_all
 // name: QBlitterPaintEngine::clipEnabledChanged
 // address: 0x3279bc

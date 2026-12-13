@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_new_null、sk_num 的调用。
 // rea decompile_all
 // name: PKCS7_add_signed_attribute
 // address: 0x27ac00

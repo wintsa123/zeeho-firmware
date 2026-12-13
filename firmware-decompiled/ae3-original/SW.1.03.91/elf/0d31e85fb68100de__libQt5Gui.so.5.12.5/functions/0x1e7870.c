@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 z_inflateEnd。
 // rea decompile_all
 // name: <EXTERNAL>::z_inflateEnd
 // address: 0x1e7870

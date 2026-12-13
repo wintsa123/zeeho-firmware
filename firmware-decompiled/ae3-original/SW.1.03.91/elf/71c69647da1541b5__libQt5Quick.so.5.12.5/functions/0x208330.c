@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRectF::normalized。
 // rea decompile_all
 // name: <EXTERNAL>::QRectF::normalized
 // address: 0x208330

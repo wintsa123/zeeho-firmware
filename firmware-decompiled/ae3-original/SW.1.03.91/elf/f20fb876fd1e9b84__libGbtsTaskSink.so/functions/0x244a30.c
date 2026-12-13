@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hex_to_addr，不传入参数。
 // rea decompile_all
 // name: hex_to_addr
 // address: 0x244a30

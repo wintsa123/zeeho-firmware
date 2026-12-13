@@ -1,3 +1,4 @@
+// 功能：AlsaVolumeController：判断是否为 Mute。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::isMute
 // address: 0x16ad40

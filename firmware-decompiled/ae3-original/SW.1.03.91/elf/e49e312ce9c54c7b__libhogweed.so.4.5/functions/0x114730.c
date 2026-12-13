@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_gmp_free_limbs。
 // rea decompile_all
 // name: nettle_ecc_scalar_clear
 // address: 0x114730

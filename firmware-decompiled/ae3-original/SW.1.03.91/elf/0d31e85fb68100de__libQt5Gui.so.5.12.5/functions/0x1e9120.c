@@ -1,3 +1,4 @@
+// 功能：将调用转交给 copy，不传入参数。
 // rea decompile_all
 // name: QRegion::copy
 // address: 0x1e9120

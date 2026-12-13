@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_i2d 的调用。
 // rea decompile_all
 // name: i2d_SSL_SESSION
 // address: 0x12ab28

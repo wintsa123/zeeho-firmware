@@ -1,3 +1,4 @@
+// 功能：调用 open64 并返回其结果。
 // rea decompile_all
 // name: FUN_00402790
 // address: 0x402790

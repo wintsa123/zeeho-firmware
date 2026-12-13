@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open、CallSupervisor 的调用。
 // rea decompile_all
 // name: _IO_file_open
 // address: 0x16c300

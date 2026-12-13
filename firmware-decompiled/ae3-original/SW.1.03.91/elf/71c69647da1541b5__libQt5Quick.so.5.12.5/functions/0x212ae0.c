@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：设置 ScrollGestureEnabled。
 // rea decompile_all
 // name: QQuickMouseArea::setScrollGestureEnabled
 // address: 0x212ae0

@@ -1,3 +1,4 @@
+// 功能：启动 job。
 // rea decompile_all
 // name: start_job
 // address: 0x43c9f0

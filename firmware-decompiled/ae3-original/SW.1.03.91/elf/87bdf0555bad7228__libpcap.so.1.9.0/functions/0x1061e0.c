@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcap_datalink_val_to_description，不传入参数。
 // rea decompile_all
 // name: pcap_datalink_val_to_description
 // address: 0x1061e0

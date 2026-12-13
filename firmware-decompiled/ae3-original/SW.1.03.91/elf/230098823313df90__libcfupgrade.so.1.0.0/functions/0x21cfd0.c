@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_unique。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::_M_unique
 // address: 0x21cfd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAmFindStreamByAppConnId、CsrAmAudioPathAddSinkCfmSend 的调用。
 // rea decompile_all
 // name: CsrAmAudioPathAddSinkReqHandler
 // address: 0x50ecd4

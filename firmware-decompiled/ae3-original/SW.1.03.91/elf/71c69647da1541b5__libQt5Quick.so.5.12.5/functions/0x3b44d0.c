@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportItems：禁用 Behaivour。
 // rea decompile_all
 // name: QQuickDesignerSupportItems::disableBehaivour
 // address: 0x3b44d0

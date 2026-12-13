@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 ClipboardPlanText。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendClipboardPlanText
 // address: 0x1f9cb0

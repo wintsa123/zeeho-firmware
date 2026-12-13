@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 validatorChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::validatorChanged
 // address: 0x1dad50

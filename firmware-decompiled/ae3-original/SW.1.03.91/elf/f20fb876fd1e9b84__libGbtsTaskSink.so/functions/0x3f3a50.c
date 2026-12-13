@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 returnNumOfAclConnection、returnNextAclConnectionElement 的调用。
 // rea decompile_all
 // name: FUN_003f3a50
 // address: 0x3f3a50

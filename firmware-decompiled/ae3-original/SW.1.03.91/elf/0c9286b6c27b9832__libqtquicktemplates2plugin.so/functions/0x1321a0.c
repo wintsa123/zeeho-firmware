@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDial::keyPressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDial::keyPressEvent
 // address: 0x1321a0

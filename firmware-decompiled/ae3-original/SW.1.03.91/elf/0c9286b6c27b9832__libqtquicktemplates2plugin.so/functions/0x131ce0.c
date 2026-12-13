@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickComboBox::defaultFont。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickComboBox::defaultFont
 // address: 0x131ce0

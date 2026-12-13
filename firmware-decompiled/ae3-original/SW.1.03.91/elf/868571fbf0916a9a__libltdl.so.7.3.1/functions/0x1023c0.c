@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt_dlhandle_iterate，不传入参数。
 // rea decompile_all
 // name: lt_dlhandle_iterate
 // address: 0x1023c0

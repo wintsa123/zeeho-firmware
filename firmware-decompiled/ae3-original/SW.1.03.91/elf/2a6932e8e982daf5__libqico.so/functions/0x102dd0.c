@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImageIOHandler::device。
 // rea decompile_all
 // name: <EXTERNAL>::QImageIOHandler::device
 // address: 0x102dd0

@@ -1,3 +1,4 @@
+// 功能：BootAnimationClient：移除 Listener。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationClient::removeListener
 // address: 0x16d5d4

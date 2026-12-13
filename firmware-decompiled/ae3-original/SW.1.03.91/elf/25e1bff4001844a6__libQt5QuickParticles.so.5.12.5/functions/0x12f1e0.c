@@ -1,3 +1,4 @@
+// 功能：调用 QQuickParticleAffector::systemChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0012f1e0
 // address: 0x12f1e0

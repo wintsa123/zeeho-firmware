@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、getuid 的调用。
 // rea decompile_all
 // name: mnt_new_context
 // address: 0x11d8c4

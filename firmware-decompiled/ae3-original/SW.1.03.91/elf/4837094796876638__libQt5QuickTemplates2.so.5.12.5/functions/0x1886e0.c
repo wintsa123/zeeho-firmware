@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positionViewAtIndex，不传入参数。
 // rea decompile_all
 // name: QQuickTumbler::positionViewAtIndex
 // address: 0x1886e0

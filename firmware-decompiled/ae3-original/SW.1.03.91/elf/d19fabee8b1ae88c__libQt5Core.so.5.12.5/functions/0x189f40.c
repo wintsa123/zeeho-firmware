@@ -1,3 +1,4 @@
+// 功能：将调用转交给 system。
 // rea decompile_all
 // name: QLocale::system
 // address: 0x189f40

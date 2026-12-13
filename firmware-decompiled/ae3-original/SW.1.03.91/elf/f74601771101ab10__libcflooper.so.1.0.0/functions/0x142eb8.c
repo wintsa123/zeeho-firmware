@@ -1,3 +1,4 @@
+// 功能：Handler：设置 ID。
 // rea decompile_all
 // name: mmi::utils::Handler::setID
 // address: 0x142eb8

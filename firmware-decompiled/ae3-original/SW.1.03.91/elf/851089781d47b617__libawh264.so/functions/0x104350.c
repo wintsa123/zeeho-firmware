@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ExchangePts。
 // rea decompile_all
 // name: H264ExchangePts
 // address: 0x104350

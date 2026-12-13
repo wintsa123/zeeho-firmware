@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_AddElem。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_AddElem
 // address: 0x1e42f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpUtilDataFragRxFree，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpUtilDataFragRxFree
 // address: 0x239d70

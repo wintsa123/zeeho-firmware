@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextField 的 rightInsetChanged 信号。
 // rea decompile_all
 // name: QQuickTextField::rightInsetChanged
 // address: 0x1e85c8

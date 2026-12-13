@@ -1,3 +1,4 @@
+// 功能：QSGDefaultContext：设置 DistanceFieldEnabled。
 // rea decompile_all
 // name: QSGDefaultContext::setDistanceFieldEnabled
 // address: 0x28b230

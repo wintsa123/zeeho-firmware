@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 数据。
 // rea decompile_all
 // name: QOpenGLTexture::setData
 // address: 0x1e74b0

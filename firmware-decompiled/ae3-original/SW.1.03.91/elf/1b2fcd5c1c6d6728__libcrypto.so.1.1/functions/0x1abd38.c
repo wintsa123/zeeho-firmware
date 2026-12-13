@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_num_bits_word、BN_lshift 的调用。
 // rea decompile_all
 // name: BN_div_word
 // address: 0x1abd38

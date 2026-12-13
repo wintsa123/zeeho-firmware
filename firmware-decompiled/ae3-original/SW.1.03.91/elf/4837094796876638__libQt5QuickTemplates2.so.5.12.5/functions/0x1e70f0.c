@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTabBarAttached 的 tabBarChanged 信号。
 // rea decompile_all
 // name: QQuickTabBarAttached::tabBarChanged
 // address: 0x1e70f0

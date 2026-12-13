@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioCOOKrm_property_get_name
 // address: 0x104b58

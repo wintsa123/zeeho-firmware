@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_get。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<0,std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::shared_ptr<void>>,true>>,true>::_S_get
 // address: 0x14eca0

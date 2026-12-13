@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::condition_variable::wait_until<std::chrono::duration<long,std::ratio<1l,1000000000l>>>
 // address: 0x2cb20c

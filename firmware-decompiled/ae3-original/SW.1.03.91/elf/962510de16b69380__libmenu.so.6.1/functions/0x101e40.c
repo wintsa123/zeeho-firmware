@@ -1,3 +1,4 @@
+// 功能：设置 menu_opts。
 // rea decompile_all
 // name: set_menu_opts
 // address: 0x101e40

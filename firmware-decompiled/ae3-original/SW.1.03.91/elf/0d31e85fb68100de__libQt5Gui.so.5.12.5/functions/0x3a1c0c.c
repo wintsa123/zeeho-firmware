@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLatin1_helper、bindAttributeLocation 的调用。
 // rea decompile_all
 // name: QOpenGLShaderProgram::bindAttributeLocation
 // address: 0x3a1c0c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sscanf、inet_ntop 的调用。
 // rea decompile_all
 // name: FUN_0041d90c
 // address: 0x41d90c

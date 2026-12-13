@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nativeResourceForWindow。
 // rea decompile_all
 // name: QEglFSIntegration::nativeResourceForWindow
 // address: 0x12e8e0

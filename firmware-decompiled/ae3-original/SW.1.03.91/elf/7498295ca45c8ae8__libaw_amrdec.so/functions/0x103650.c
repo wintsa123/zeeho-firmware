@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_UTIL_mpy_32_16，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_UTIL_mpy_32_16
 // address: 0x103650

@@ -1,3 +1,4 @@
+// 功能：连接 Qt 信号与接收端。
 // rea decompile_all
 // name: QObject::connect<void(QQuickWindow::*)(),void(QQuickAnimatedNode::*)()>
 // address: 0x119750

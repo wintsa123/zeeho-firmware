@@ -1,3 +1,4 @@
+// 功能：将调用转交给 effectiveLastRow，不传入参数。
 // rea decompile_all
 // name: QGridLayoutEngine::effectiveLastRow
 // address: 0x1e05d0

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 BottomPadding。
 // rea decompile_all
 // name: QQuickPopup::setBottomPadding
 // address: 0x185be0

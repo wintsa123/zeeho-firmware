@@ -1,3 +1,4 @@
+// 功能：注销 all_tcp_transports。
 // rea decompile_all
 // name: unregister_all_tcp_transports
 // address: 0x1e8680

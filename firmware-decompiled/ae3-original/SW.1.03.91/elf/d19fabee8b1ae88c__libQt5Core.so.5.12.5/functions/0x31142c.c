@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、QListData::realloc 的调用。
 // rea decompile_all
 // name: QCborArray::toVariantList
 // address: 0x31142c

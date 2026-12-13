@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_close，不传入参数。
 // rea decompile_all
 // name: rtnl_close
 // address: 0x1017e0

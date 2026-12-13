@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 StartFrame。
 // rea decompile_all
 // name: QTimeLine::setStartFrame
 // address: 0x209534

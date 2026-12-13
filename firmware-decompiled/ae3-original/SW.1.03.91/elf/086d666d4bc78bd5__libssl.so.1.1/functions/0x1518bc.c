@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、CRYPTO_memcmp 的调用。
 // rea decompile_all
 // name: FUN_001518bc
 // address: 0x1518bc

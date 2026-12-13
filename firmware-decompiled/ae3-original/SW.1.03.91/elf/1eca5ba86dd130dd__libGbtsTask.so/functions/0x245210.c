@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgUtilMsgQueueAdd，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgUtilMsgQueueAdd
 // address: 0x245210

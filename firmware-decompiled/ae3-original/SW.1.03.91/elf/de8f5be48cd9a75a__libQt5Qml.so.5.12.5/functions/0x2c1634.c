@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QtQml::qmlAttachedPropertiesObject。
 // rea decompile_all
 // name: qmlAttachedPropertiesObject
 // address: 0x2c1634

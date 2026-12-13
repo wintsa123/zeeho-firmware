@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Nvs_GetFreeListEntry，不传入参数。
 // rea decompile_all
 // name: Nvs_GetFreeListEntry
 // address: 0x237f40

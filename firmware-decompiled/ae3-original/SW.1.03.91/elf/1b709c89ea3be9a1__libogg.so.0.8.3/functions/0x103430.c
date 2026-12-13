@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001032b0，不传入参数。
 // rea decompile_all
 // name: oggpackB_writecopy
 // address: 0x103430

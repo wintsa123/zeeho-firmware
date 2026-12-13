@@ -1,3 +1,4 @@
+// 功能：析构 sentry 对象。
 // rea decompile_all
 // name: std::wostream::sentry::~sentry
 // address: 0x210ba0

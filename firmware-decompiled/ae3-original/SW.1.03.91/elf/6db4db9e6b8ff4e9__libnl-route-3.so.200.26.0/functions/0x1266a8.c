@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_af_ops_lookup、__assert_fail 的调用。
 // rea decompile_all
 // name: FUN_001266a8
 // address: 0x1266a8

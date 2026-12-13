@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_strerror、exit 的调用。
 // rea decompile_all
 // name: FUN_004054c0
 // address: 0x4054c0

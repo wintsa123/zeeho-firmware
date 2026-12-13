@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDbPrint，不传入参数。
 // rea decompile_all
 // name: CsrBtScDbPrint
 // address: 0x236800

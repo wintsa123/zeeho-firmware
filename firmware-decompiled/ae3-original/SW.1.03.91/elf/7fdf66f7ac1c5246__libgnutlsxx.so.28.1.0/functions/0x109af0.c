@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_server_name_get 的调用。
 // rea decompile_all
 // name: gnutls::server_session::get_server_name
 // address: 0x109af0

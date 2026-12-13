@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_head 的调用。
 // rea decompile_all
 // name: std::__get_helper<0ul,_IO_FILE*,int(*)(_IO_FILE*)>
 // address: 0x188048

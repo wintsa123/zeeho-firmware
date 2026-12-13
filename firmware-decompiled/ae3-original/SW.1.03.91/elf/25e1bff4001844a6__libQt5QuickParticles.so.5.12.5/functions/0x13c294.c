@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：设置 Paused。
 // rea decompile_all
 // name: QQuickParticleSystem::setPaused
 // address: 0x13c294

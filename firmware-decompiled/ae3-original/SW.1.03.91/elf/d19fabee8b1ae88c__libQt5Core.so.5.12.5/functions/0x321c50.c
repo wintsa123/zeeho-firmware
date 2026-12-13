@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 Namespace。
 // rea decompile_all
 // name: QXmlStreamWriter::writeNamespace
 // address: 0x321c50

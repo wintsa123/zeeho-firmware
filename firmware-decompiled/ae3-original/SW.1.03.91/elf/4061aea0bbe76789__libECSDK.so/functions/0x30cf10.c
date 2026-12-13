@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_delete__、SavedPosMap 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::SavedPosMapArray::CopySavedPosMaps
 // address: 0x30cf10

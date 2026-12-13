@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS7_to_TS_TST_INFO。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS7_to_TS_TST_INFO
 // address: 0x41b150

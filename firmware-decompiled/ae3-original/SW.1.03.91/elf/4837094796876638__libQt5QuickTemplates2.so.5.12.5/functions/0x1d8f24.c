@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTumbler::modelChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d8f24
 // address: 0x1d8f24

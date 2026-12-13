@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Send_SDC_SearchAttribute_Cfm、CsrMblkDestroy 的调用。
 // rea decompile_all
 // name: FUN_004b4a48
 // address: 0x4b4a48

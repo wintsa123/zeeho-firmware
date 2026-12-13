@@ -1,3 +1,4 @@
+// 功能：将调用转交给 array_rshift。
 // rea decompile_all
 // name: array_shift_element
 // address: 0x45203c

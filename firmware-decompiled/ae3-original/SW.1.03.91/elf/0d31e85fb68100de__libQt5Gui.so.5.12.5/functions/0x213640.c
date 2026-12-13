@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Screen。
 // rea decompile_all
 // name: QWindow::setScreen
 // address: 0x213640

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_bss_info_update 的调用。
 // rea decompile_all
 // name: ieee80211_multibss_info_update
 // address: 0x106a68

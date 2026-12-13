@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：设置 Throttled。
 // rea decompile_all
 // name: QFutureInterfaceBase::setThrottled
 // address: 0x1abaa0

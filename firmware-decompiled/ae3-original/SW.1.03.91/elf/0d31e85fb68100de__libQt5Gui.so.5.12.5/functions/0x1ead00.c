@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__equal<false>::equal<QPointF_const*,QPointF_const*>
 // address: 0x1ead00

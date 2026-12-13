@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deviceFunctions。
 // rea decompile_all
 // name: QVulkanInstance::deviceFunctions
 // address: 0x1e1dd0

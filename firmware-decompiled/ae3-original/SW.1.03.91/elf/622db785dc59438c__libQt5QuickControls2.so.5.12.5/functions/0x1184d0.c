@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathView::setPath。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathView::setPath
 // address: 0x1184d0

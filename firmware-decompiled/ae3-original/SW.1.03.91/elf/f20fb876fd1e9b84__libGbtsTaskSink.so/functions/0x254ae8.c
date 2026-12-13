@@ -1,3 +1,4 @@
+// 功能：删除 pairlist_by_addr。
 // rea decompile_all
 // name: delete_pairlist_by_addr
 // address: 0x254ae8

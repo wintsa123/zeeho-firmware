@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::__cxx11::money_get::_M_extract。
 // rea decompile_all
 // name: FUN_001be90c
 // address: 0x1be90c

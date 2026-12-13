@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpinBox::itemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::itemChange
 // address: 0x132470

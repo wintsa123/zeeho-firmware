@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterfacePrivate：读取 NonUserInputWindowSystemEvent。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::getNonUserInputWindowSystemEvent
 // address: 0x1f71a8

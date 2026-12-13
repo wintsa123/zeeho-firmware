@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdGattDbAllocateInstance，不传入参数。
 // rea decompile_all
 // name: CsrBtSdGattDbAllocateInstance
 // address: 0x23b130

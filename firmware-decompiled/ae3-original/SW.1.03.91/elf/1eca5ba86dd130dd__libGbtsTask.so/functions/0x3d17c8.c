@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrMessageQueuePush 的调用。
 // rea decompile_all
 // name: CsrBtScIgnoreMessage
 // address: 0x3d17c8

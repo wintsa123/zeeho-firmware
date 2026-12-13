@@ -1,3 +1,4 @@
+// 功能：构造 QJsonValue 对象。
 // rea decompile_all
 // name: QJsonValue::QJsonValue
 // address: 0x18e620

@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Sp_counted_deleter<mmi::cp::CpRpcRequestHandler*,std::default_delete<mmi::cp::CpRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>::construct<std::_Sp_counted_deleter<mmi::cp::CpRpcRequestHandler*,std::default_delete<mmi::cp::CpRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>,mmi::cp::CpRpcRequestHandler*,std::default_delete<mmi::cp::CpRpcRequestHandler>&>
 // address: 0x20f1a4

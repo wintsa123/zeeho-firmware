@@ -1,3 +1,4 @@
+// 功能：Object：判断是否为 Array。
 // rea decompile_all
 // name: QV4::Object::isArray
 // address: 0x2378b8

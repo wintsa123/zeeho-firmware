@@ -1,3 +1,4 @@
+// 功能：QQuickMnemonicLabel：设置 MnemonicVisible。
 // rea decompile_all
 // name: QQuickMnemonicLabel::setMnemonicVisible
 // address: 0x11e388

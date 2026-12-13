@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、builtin_strncpy 的调用。
 // rea decompile_all
 // name: atbm_ioctl_send_vendor_ie
 // address: 0x129f88

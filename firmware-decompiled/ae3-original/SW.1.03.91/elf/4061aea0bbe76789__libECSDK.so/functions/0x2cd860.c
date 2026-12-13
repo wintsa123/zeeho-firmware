@@ -1,3 +1,4 @@
+// 功能：关闭 all_sockets。
 // rea decompile_all
 // name: close_all_sockets
 // address: 0x2cd860

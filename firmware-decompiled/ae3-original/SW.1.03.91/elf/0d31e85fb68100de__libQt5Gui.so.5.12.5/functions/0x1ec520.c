@@ -1,3 +1,4 @@
+// 功能：将调用转交给 formatAt。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::formatAt
 // address: 0x1ec520

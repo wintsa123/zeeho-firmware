@@ -1,3 +1,4 @@
+// 功能：将调用转交给 whline。
 // rea decompile_all
 // name: hline
 // address: 0x116e98

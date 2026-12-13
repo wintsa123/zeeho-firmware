@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reset。
 // rea decompile_all
 // name: CarbitECSDK::ECLoop::reset
 // address: 0x1ea560

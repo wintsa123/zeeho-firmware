@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gcry_cipher_get_algo_keylen。
 // rea decompile_all
 // name: <EXTERNAL>::gcry_cipher_get_algo_keylen
 // address: 0x115920

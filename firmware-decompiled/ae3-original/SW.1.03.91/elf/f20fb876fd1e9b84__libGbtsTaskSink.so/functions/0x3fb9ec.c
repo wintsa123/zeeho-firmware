@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 returnAclConnectionElement、CsrBtCmWriteDmLinkSuperVisionTimeoutHandler 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciRoleDiscoveryCompleteHandler
 // address: 0x3fb9ec

@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0047dc5c 并返回其结果。
 // rea decompile_all
 // name: FUN_0047be58
 // address: 0x47be58

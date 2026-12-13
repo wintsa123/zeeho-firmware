@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：设置 Policy。
 // rea decompile_all
 // name: QQuickScrollBar::setPolicy
 // address: 0x1c09dc

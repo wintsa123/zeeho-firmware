@@ -1,3 +1,4 @@
+// 功能：处理 A2dpOpenInd。
 // rea decompile_all
 // name: handleA2dpOpenInd
 // address: 0x2f3308

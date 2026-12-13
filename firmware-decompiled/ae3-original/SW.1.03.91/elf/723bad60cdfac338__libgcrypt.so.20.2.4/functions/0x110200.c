@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_sexp_cadr。
 // rea decompile_all
 // name: FUN_00110200
 // address: 0x110200

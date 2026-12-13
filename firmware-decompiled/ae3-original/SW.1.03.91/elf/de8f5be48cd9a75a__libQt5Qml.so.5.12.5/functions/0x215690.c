@@ -1,3 +1,4 @@
+// 功能：调用 memcpy 复制指定字节数的内存。
 // rea decompile_all
 // name: QV4::ExecutionContext::cloneBlockContext
 // address: 0x215690

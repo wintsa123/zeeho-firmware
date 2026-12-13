@@ -1,3 +1,4 @@
+// 功能：vector：返回起始迭代器。
 // rea decompile_all
 // name: std::vector<unsigned_int,std::allocator<unsigned_int>>::begin
 // address: 0x1e6800

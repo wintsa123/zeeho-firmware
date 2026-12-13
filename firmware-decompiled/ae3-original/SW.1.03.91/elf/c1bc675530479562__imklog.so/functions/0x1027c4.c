@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 klog_getMaxLine、dbgprintf 的调用。
 // rea decompile_all
 // name: FUN_001027c4
 // address: 0x1027c4

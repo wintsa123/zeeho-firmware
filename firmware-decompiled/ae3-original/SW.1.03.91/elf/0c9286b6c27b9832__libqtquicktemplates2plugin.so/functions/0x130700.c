@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextArea::classBegin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextArea::classBegin
 // address: 0x130700

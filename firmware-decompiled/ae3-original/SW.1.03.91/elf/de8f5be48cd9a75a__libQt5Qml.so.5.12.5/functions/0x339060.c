@@ -1,3 +1,4 @@
+// 功能：调用 QQmlInstantiator::objectChanged 处理状态变化。
 // rea decompile_all
 // name: QQmlInstantiatorPrivate::clear
 // address: 0x339060

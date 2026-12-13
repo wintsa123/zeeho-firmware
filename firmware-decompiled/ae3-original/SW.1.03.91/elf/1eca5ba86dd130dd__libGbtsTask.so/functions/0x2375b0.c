@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timer_cancel，不传入参数。
 // rea decompile_all
 // name: timer_cancel
 // address: 0x2375b0

@@ -1,3 +1,4 @@
+// 功能：QShaderNode：清除 Parameter。
 // rea decompile_all
 // name: QShaderNode::clearParameter
 // address: 0x38f8d4

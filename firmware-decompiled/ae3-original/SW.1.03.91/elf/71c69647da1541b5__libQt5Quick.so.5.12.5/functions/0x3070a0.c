@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 Padding。
 // rea decompile_all
 // name: QQuickTextInput::setPadding
 // address: 0x3070a0

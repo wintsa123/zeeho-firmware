@@ -1,3 +1,4 @@
+// 功能：QSGRenderer：设置 NodeUpdater。
 // rea decompile_all
 // name: QSGRenderer::setNodeUpdater
 // address: 0x261c60

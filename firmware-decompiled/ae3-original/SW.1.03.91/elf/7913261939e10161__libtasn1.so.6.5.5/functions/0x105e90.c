@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_get_length_der、asn1_get_tag_der 的调用。
 // rea decompile_all
 // name: FUN_00105e90
 // address: 0x105e90

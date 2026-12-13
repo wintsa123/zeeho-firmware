@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::capacity、std::wstring::max_size 的调用。
 // rea decompile_all
 // name: std::wstringbuf::overflow
 // address: 0x1eb764

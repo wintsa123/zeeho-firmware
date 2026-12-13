@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_random，不传入参数。
 // rea decompile_all
 // name: zip_random
 // address: 0x1037b0

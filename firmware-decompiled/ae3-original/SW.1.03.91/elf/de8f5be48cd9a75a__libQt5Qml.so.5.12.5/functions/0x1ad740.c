@@ -1,3 +1,4 @@
+// 功能：QQmlImports：设置 BaseUrl。
 // rea decompile_all
 // name: QQmlImports::setBaseUrl
 // address: 0x1ad740

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScRejectDmSmPinRequestInd、CsrBtScStartUi 的调用。
 // rea decompile_all
 // name: CsrBtScDmSmPinRequestIndIdleS
 // address: 0x3cc7d4

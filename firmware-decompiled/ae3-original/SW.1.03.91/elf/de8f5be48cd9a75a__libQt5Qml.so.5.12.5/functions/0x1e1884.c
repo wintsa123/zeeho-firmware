@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 loadInAccumulator 的调用。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::Reference::asRValue
 // address: 0x1e1884

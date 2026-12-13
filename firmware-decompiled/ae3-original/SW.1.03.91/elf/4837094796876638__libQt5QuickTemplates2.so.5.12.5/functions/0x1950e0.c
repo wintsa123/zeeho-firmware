@@ -1,3 +1,4 @@
+// 功能：QQuickButtonGroup：设置 Exclusive。
 // rea decompile_all
 // name: QQuickButtonGroup::setExclusive
 // address: 0x1950e0

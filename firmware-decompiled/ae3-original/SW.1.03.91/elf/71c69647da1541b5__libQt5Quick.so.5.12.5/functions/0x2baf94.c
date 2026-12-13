@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 ParentItem。
 // rea decompile_all
 // name: QQuickItem::setParentItem
 // address: 0x2baf94

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strvec_append、scanctx_next_include_file 的调用。
 // rea decompile_all
 // name: scanctx_push_include
 // address: 0x10b59c

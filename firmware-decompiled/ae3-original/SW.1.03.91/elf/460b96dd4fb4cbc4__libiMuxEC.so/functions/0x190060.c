@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PEM_proc_type。
 // rea decompile_all
 // name: PEM_proc_type
 // address: 0x190060

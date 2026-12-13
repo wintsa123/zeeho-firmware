@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_get_format、egl_color_buffer_get_width 的调用。
 // rea decompile_all
 // name: eglp_read_write_buffer
 // address: 0x3160e0

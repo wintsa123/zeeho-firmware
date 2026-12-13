@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getspnam_r。
 // rea decompile_all
 // name: <EXTERNAL>::getspnam_r
 // address: 0x4066b0

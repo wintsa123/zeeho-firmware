@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpConnectCfm。
 // rea decompile_all
 // name: handleAvrcpConnectCfm
 // address: 0x2c4d08

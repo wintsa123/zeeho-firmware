@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: iptc_first_chain
 // address: 0x1024dc

@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：打开 AppPage。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::openAppPage
 // address: 0x150030

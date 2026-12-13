@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002a03c0、FUN_002b264c。
 // rea decompile_all
 // name: QSortFilterProxyModel::rowCount
 // address: 0x2b3458

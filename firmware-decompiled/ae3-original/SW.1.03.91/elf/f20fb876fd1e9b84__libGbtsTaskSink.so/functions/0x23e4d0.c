@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_init，不传入参数。
 // rea decompile_all
 // name: dm_sm_init
 // address: 0x23e4d0

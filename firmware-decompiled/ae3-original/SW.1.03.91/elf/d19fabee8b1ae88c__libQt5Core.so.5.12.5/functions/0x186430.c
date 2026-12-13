@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isEnumType。
 // rea decompile_all
 // name: QMetaProperty::isEnumType
 // address: 0x186430

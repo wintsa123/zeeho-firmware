@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eglp_check_attribute_present、egl_cobj_surface_format_create 的调用。
 // rea decompile_all
 // name: FUN_0031ad60
 // address: 0x31ad60

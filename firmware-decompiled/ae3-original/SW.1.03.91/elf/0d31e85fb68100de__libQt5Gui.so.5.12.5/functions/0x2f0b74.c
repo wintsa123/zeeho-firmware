@@ -1,3 +1,4 @@
+// 功能：QGradient：设置 ColorAt。
 // rea decompile_all
 // name: QGradient::setColorAt
 // address: 0x2f0b74

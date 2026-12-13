@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bk_get_serial_fd，不传入参数。
 // rea decompile_all
 // name: bk_get_serial_fd
 // address: 0x10de30

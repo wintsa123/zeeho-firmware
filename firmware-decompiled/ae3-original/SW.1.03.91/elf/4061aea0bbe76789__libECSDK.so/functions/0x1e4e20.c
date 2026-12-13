@@ -1,3 +1,4 @@
+// 功能：将调用转交给 now，不传入参数。
 // rea decompile_all
 // name: std::chrono::_V2::system_clock::now
 // address: 0x1e4e20

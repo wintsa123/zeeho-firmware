@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::MemoryManager::~MemoryManager。
 // rea decompile_all
 // name: FUN_001c4b4c
 // address: 0x1c4b4c

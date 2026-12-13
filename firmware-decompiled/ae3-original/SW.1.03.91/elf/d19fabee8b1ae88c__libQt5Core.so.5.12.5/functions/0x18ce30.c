@@ -1,3 +1,4 @@
+// 功能：将调用转交给 expiryTimeout。
 // rea decompile_all
 // name: QThreadPool::expiryTimeout
 // address: 0x18ce30

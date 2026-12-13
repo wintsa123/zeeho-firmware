@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_has_pan，不传入参数。
 // rea decompile_all
 // name: ap_has_pan
 // address: 0x237f70

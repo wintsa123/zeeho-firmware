@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StatisticsTool::StatisticsTool、StatisticsTool::getInfo_abi_cxx11_ 的调用。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::unbindTransportDevice
 // address: 0x1fe030

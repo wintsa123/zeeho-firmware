@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wredrawln 的调用。
 // rea decompile_all
 // name: redrawwin
 // address: 0x117c8c

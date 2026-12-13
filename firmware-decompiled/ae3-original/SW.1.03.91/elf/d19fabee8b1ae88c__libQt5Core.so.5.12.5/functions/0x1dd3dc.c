@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QEasingCurve::addTCBSegment。
 // rea decompile_all
 // name: FUN_001dd3dc
 // address: 0x1dd3dc

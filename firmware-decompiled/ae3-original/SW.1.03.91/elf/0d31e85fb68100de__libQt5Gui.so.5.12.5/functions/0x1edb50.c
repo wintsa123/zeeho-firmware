@@ -1,3 +1,4 @@
+// 功能：QIconLoader：设置 ThemeName。
 // rea decompile_all
 // name: QIconLoader::setThemeName
 // address: 0x1edb50

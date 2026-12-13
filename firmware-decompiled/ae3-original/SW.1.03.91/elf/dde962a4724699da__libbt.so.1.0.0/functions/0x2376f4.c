@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtMusicManagerClient 日志“Pause music”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicManagerClient::pause
 // address: 0x2376f4

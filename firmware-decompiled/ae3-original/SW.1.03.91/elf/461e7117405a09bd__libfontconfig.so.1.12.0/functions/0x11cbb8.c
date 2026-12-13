@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcPatternIterStart、FcPatternIterNext 的调用。
 // rea decompile_all
 // name: FUN_0011cbb8
 // address: 0x11cbb8

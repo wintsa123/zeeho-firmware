@@ -1,3 +1,4 @@
+// 功能：调用 H264SearchStartcode 并返回其结果。
 // rea decompile_all
 // name: H264SearchStartcode
 // address: 0x1042d0

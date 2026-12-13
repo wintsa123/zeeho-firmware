@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ControlEnableAfbc、CdcVeSetEnableAfbcFlag 的调用。
 // rea decompile_all
 // name: Avs2MallocFbmBuffer
 // address: 0x103ee4

@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 brakeFluidLampChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::brakeFluidLampChanged
 // address: 0x6c74a0

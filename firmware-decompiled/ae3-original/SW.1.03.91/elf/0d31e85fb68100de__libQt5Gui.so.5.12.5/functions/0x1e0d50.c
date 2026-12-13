@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCreated。
 // rea decompile_all
 // name: QOpenGLTextureBlitter::isCreated
 // address: 0x1e0d50

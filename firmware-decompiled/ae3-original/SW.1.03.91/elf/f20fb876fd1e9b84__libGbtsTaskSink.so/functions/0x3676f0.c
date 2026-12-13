@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_init 并返回其结果。
 // rea decompile_all
 // name: spp_fifo_mutex_init
 // address: 0x3676f0

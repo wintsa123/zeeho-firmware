@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_005030bc。
 // rea decompile_all
 // name: CsrBtUtilSdrInsertServiceHandleAtUuid32
 // address: 0x503d84

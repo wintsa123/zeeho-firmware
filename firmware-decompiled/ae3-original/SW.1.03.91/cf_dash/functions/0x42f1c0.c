@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QResource::registerResource。
 // rea decompile_all
 // name: <EXTERNAL>::QResource::registerResource
 // address: 0x42f1c0

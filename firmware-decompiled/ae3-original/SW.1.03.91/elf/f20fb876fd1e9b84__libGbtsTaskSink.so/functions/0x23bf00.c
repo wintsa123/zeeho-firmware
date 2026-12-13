@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gbts_apm_speaker_in，不传入参数。
 // rea decompile_all
 // name: gbts_apm_speaker_in
 // address: 0x23bf00

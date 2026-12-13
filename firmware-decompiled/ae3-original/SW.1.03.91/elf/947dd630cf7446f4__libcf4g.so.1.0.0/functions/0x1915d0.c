@@ -1,3 +1,4 @@
+// 功能：weak_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::weak_ptr<mmi::four_g::IFourGListener>::operator=
 // address: 0x1915d0

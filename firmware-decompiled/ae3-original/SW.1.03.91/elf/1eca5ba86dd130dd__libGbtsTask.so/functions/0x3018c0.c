@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HfFindConIdxFromconId、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: delay_audio_accept_res_handle
 // address: 0x3018c0

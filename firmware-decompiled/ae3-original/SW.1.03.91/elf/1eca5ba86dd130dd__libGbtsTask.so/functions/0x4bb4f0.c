@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: dm_sync_num_connections
 // address: 0x4bb4f0

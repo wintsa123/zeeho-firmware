@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new__、calloc 的调用。
 // rea decompile_all
 // name: FUN_00af300c
 // address: 0xaf300c

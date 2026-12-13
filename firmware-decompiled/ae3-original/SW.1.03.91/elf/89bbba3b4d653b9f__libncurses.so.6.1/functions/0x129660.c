@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tigetstr_sp。
 // rea decompile_all
 // name: tigetstr
 // address: 0x129660

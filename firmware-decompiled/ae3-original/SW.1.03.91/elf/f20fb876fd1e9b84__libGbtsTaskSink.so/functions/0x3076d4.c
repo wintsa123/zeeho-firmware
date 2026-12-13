@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: hfp_register_report_single_signal_battery_roam_value
 // address: 0x3076d4

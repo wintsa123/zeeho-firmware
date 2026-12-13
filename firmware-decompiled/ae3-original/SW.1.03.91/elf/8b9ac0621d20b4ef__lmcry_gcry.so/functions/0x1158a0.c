@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_setname_np。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_setname_np
 // address: 0x1158a0

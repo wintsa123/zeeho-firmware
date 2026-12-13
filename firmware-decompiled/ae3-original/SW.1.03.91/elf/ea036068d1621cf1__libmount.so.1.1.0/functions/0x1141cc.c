@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_unref_fs 的调用。
 // rea decompile_all
 // name: mnt_table_remove_fs
 // address: 0x1141cc

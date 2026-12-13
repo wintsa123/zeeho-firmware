@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newIdentifier、QV4::ExecutionEngine::catchException 的调用。
 // rea decompile_all
 // name: FUN_0026b588
 // address: 0x26b588

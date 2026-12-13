@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECDSA_do_sign_ex、i2d_ECDSA_SIG 的调用。
 // rea decompile_all
 // name: FUN_001dff2c
 // address: 0x1dff2c

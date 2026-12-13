@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamRead、read_frame_header_ 的调用。
 // rea decompile_all
 // name: __FlacParserPrefetch
 // address: 0x1b7d00

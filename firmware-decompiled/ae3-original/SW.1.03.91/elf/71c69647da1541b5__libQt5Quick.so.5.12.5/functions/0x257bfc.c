@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathPercent 的 valueChanged 信号。
 // rea decompile_all
 // name: QQuickPathPercent::valueChanged
 // address: 0x257bfc

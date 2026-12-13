@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QKeySequence::mnemonic、QKeySequence::isEmpty 的调用。
 // rea decompile_all
 // name: FUN_0011cb90
 // address: 0x11cb90

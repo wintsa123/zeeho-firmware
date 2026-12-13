@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __stack_chk_fail，用于处理栈检查失败。
 // rea decompile_all
 // name: <EXTERNAL>::__stack_chk_fail
 // address: 0x1027f0

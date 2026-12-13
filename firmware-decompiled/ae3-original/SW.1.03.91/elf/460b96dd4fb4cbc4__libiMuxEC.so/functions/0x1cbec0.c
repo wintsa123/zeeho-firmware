@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREADID_set_callback、CRYPTO_set_locking_callback 的调用。
 // rea decompile_all
 // name: FUN_001cbec0
 // address: 0x1cbec0

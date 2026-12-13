@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0012d17c。
 // rea decompile_all
 // name: rl_yank_nth_arg
 // address: 0x12d9d8

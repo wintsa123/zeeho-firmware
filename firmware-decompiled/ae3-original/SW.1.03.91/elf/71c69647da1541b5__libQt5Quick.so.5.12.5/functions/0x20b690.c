@@ -1,3 +1,4 @@
+// 功能：QQuickTransition：设置 启用状态。
 // rea decompile_all
 // name: QQuickTransition::setEnabled
 // address: 0x20b690

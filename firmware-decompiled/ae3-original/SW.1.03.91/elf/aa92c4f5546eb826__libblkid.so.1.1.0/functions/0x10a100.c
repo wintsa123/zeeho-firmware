@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_devno_to_devname，不传入参数。
 // rea decompile_all
 // name: blkid_devno_to_devname
 // address: 0x10a100

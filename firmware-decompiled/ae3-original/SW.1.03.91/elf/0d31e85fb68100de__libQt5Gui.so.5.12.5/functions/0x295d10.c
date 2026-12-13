@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextEngine::findItem、QTextEngine::attributes 的调用。
 // rea decompile_all
 // name: QTextLine::layout_helper
 // address: 0x295d10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_SDC_CloseSearch_Ind，不传入参数。
 // rea decompile_all
 // name: Send_SDC_CloseSearch_Ind
 // address: 0x241ee0

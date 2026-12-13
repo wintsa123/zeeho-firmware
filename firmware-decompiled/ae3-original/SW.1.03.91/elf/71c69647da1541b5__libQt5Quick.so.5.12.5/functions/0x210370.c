@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasFullImplementedListInterface。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::hasFullImplementedListInterface
 // address: 0x210370

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caConftabMps，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caConftabMps
 // address: 0x239e20

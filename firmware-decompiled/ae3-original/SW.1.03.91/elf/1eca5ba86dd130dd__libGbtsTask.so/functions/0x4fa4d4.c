@@ -1,3 +1,4 @@
+// 功能：构造 write_voice_setting 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_write_voice_setting
 // address: 0x4fa4d4

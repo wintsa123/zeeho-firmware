@@ -1,3 +1,4 @@
+// 功能：构造 QCursor 对象。
 // rea decompile_all
 // name: QCursor::QCursor
 // address: 0x216e40

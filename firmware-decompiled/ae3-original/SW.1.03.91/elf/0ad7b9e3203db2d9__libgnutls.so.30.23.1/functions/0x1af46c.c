@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_get_extension_info、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_001af46c
 // address: 0x1af46c

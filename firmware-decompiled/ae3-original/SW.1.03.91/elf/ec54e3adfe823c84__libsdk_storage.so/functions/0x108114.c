@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Node::getRef 的调用。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::_ListIterator<SocketClient*,_android::sysutils::List<SocketClient*>::NON_CONST_ITERATOR>::operator*
 // address: 0x108114

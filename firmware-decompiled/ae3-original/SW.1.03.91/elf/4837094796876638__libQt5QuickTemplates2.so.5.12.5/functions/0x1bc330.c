@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPage::accessibilityActiveChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001bc330
 // address: 0x1bc330

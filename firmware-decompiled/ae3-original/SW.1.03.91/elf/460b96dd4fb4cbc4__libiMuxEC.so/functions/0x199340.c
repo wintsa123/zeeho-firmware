@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OBJ_NAME_cleanup。
 // rea decompile_all
 // name: OBJ_NAME_cleanup
 // address: 0x199340

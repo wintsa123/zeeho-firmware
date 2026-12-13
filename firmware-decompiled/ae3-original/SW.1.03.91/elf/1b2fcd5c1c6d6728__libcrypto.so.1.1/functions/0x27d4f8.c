@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_CRL_get0_signature
 // address: 0x27d4f8

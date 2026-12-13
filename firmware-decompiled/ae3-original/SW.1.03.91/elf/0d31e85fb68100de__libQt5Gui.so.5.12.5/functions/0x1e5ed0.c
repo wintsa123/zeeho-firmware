@@ -1,3 +1,4 @@
+// 功能：QTextEngine：添加 Underline。
 // rea decompile_all
 // name: QTextEngine::addUnderline
 // address: 0x1e5ed0

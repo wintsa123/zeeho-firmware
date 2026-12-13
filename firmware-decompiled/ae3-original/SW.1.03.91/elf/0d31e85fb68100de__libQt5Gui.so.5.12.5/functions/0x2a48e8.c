@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegularExpression::QRegularExpression、QRegularExpression::patternOptions 的调用。
 // rea decompile_all
 // name: FUN_002a48e8
 // address: 0x2a48e8

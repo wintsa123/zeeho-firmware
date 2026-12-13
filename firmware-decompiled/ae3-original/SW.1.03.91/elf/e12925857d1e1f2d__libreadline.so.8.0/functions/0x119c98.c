@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_newline。
 // rea decompile_all
 // name: rl_vi_eof_maybe
 // address: 0x119c98

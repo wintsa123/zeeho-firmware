@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: asio::detail::op_queue<asio::detail::scheduler_operation>::front
 // address: 0x20f0b4

@@ -1,3 +1,4 @@
+// 功能：PXC：发送 InputAction。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendInputAction
 // address: 0x20c488

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVpcm_bluray_decode_frame，不传入参数。
 // rea decompile_all
 // name: AudioWAVpcm_bluray_decode_frame
 // address: 0x102910

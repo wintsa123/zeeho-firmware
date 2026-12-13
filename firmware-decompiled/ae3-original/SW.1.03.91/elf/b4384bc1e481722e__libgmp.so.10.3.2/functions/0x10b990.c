@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_mu_div_qr_choose_in，不传入参数。
 // rea decompile_all
 // name: __gmpn_mu_div_qr_choose_in
 // address: 0x10b990

@@ -1,3 +1,4 @@
+// 功能：QQuickMnemonicLabel：更新 Mnemonic。
 // rea decompile_all
 // name: QQuickMnemonicLabel::updateMnemonic
 // address: 0x11dfe4

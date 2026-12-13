@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time_point 的调用。
 // rea decompile_all
 // name: std::chrono::_V2::system_clock::from_time_t
 // address: 0x260e90

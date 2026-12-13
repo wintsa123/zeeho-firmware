@@ -1,3 +1,4 @@
+// 功能：调用 ERR_get_error_line_data 并返回其结果。
 // rea decompile_all
 // name: ERR_get_error_line_data
 // address: 0x1997c0

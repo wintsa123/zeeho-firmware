@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::disconnect、QObject::connect 的调用。
 // rea decompile_all
 // name: FUN_0031dbf0
 // address: 0x31dbf0

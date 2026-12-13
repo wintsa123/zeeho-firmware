@@ -1,3 +1,4 @@
+// 功能：设置 audio_video_support。
 // rea decompile_all
 // name: set_audio_video_support
 // address: 0x2eeed8

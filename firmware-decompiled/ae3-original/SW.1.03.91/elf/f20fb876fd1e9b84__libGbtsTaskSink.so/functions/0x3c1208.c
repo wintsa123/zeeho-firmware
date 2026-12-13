@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgSaveMessage 的调用。
 // rea decompile_all
 // name: CsrBtHfgServiceSearchHfgXReqHandler
 // address: 0x3c1208

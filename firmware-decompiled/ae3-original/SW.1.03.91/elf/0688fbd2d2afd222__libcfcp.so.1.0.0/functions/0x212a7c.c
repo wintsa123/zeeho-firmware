@@ -1,3 +1,4 @@
+// 功能：new_allocator：返回可容纳的最大元素数。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>,false>>::max_size
 // address: 0x212a7c

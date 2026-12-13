@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read、syscall 的调用。
 // rea decompile_all
 // name: goc_pipe_read
 // address: 0x1782b4

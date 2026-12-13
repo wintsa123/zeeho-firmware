@@ -1,3 +1,4 @@
+// 功能：返回表达式 SQRT(param_1) 的值。
 // rea decompile_all
 // name: __sqrtf_finite
 // address: 0x146ee0

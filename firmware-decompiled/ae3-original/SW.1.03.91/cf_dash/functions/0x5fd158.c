@@ -1,3 +1,4 @@
+// 功能：调用 DebugMessageController::debugChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_005fd158
 // address: 0x5fd158

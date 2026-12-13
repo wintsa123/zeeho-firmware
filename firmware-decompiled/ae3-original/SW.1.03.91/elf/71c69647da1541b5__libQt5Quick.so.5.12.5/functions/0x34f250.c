@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 currentItemChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::currentItemChanged
 // address: 0x34f250

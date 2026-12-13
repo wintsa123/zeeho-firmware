@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shutdown_services。
 // rea decompile_all
 // name: asio::detail::service_registry::shutdown_services
 // address: 0x1ef540

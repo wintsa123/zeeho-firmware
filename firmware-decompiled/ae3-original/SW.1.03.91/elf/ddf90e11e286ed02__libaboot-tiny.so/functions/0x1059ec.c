@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00104ce8。
 // rea decompile_all
 // name: aboot_tiny_register_cb
 // address: 0x1059ec

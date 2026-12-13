@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sputbackc。
 // rea decompile_all
 // name: std::wstreambuf::sputbackc
 // address: 0x19b880

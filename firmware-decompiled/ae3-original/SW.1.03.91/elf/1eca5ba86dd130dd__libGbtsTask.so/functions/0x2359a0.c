@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_set_afh_channel_class，不传入参数。
 // rea decompile_all
 // name: dm_hci_set_afh_channel_class
 // address: 0x2359a0

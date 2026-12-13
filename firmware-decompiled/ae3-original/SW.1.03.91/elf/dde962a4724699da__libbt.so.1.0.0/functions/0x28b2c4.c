@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x20] 的值。
 // rea decompile_all
 // name: std::_Optional_base<std::__cxx11::string>::_M_is_engaged
 // address: 0x28b2c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_put、memcpy 的调用。
 // rea decompile_all
 // name: FUN_004b7c54
 // address: 0x4b7c54

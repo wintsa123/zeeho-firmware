@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<1ul,std::default_delete<mmi::upgrade::IUpgradeComponent>,true>::_Head_base<std::default_delete<mmi::upgrade::UDSDeviceCanUpgrade>>
 // address: 0x2229e0

@@ -1,3 +1,4 @@
+// 功能：QFileOpenEvent：打开 File。
 // rea decompile_all
 // name: QFileOpenEvent::openFile
 // address: 0x218fd8

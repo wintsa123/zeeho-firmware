@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxMuxerCreate。
 // rea decompile_all
 // name: <EXTERNAL>::CdxMuxerCreate
 // address: 0x11ffb0

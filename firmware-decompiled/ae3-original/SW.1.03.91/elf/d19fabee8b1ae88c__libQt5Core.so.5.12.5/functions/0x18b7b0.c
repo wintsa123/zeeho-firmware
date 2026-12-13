@@ -1,3 +1,4 @@
+// 功能：将调用转交给 codecForUtfText。
 // rea decompile_all
 // name: QTextCodec::codecForUtfText
 // address: 0x18b7b0

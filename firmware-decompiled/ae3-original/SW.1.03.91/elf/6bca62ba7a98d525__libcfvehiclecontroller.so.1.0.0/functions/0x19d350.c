@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 ControllerInfoNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleControllerInfoNotification
 // address: 0x19d350

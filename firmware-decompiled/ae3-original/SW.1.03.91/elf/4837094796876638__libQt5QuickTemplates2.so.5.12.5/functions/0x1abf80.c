@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemSiblingOrderChanged。
 // rea decompile_all
 // name: QQuickMenuPrivate::itemSiblingOrderChanged
 // address: 0x1abf80

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gpgrt_fclose。
 // rea decompile_all
 // name: <EXTERNAL>::gpgrt_fclose
 // address: 0x10bc70

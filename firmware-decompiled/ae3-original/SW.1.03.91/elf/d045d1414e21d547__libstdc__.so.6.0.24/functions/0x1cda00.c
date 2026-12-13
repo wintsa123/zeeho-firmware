@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wcslen。
 // rea decompile_all
 // name: FUN_001cda00
 // address: 0x1cda00

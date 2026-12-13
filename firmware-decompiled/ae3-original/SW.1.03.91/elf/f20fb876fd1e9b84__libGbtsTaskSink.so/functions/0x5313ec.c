@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 param_1[1] + 0x20 处的函数指针间接调用。
 // rea decompile_all
 // name: CsrMblkIterateRegion
 // address: 0x5313ec

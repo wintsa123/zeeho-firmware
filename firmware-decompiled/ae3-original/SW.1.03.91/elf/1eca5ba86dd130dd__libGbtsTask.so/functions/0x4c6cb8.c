@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、DM_SendMessageAMphandle 的调用。
 // rea decompile_all
 // name: Send_DM_Inquiry_Result
 // address: 0x4c6cb8

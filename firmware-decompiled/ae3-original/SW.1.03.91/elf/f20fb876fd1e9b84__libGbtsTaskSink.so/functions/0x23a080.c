@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RfcInitReqSend，不传入参数。
 // rea decompile_all
 // name: RfcInitReqSend
 // address: 0x23a080

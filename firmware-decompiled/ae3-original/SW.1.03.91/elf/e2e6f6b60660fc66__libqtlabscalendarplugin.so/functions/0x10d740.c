@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControlPrivate::handlePress。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControlPrivate::handlePress
 // address: 0x10d740

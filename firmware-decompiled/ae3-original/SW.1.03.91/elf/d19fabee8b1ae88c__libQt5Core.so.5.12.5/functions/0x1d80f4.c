@@ -1,3 +1,4 @@
+// 功能：QDateTime：设置 UtcOffset。
 // rea decompile_all
 // name: QDateTime::setUtcOffset
 // address: 0x1d80f4

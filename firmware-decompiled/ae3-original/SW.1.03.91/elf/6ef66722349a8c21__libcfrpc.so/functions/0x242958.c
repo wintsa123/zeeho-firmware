@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detail::endpoint::resize。
 // rea decompile_all
 // name: asio::local::basic_endpoint<asio::local::stream_protocol>::resize
 // address: 0x242958

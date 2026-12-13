@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrVmConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrVmConverterInit
 // address: 0x241f20

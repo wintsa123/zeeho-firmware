@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 make_array_variable_value、array_insert 的调用。
 // rea decompile_all
 // name: FUN_004531b0
 // address: 0x4531b0

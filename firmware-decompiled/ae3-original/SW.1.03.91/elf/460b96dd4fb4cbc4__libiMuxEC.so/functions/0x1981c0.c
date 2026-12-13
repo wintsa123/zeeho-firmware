@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_is_binary，不传入参数。
 // rea decompile_all
 // name: plist_is_binary
 // address: 0x1981c0

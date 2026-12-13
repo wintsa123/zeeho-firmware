@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicPage 的 coverPathChanged 信号。
 // rea decompile_all
 // name: BTMusicPage::coverPathChanged
 // address: 0x6d0c28

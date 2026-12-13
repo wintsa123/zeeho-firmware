@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 executing_line_number、itos 的调用。
 // rea decompile_all
 // name: FUN_004303fc
 // address: 0x4303fc

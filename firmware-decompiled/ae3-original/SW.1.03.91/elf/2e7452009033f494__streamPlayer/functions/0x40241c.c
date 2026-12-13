@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 awstreamplayer::AWStreamPlayer::create、sprintf 的调用。
 // rea decompile_all
 // name: mjpegTest
 // address: 0x40241c

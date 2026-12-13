@@ -1,3 +1,4 @@
+// 功能：构造 UsbTransport 对象。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::UsbTransport
 // address: 0x274cd0

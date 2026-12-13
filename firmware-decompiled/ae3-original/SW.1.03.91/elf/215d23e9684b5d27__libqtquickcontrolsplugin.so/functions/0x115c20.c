@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::fromLocal8Bit_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QString::fromLocal8Bit_helper
 // address: 0x115c20

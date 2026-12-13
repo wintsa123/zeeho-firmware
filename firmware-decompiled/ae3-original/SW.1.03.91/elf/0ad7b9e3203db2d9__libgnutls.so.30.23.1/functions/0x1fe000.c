@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_hmac_set_key。
 // rea decompile_all
 // name: FUN_001fe000
 // address: 0x1fe000

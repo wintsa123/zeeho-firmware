@@ -1,3 +1,4 @@
+// 功能：析构 _State 对象。
 // rea decompile_all
 // name: std::thread::_State::~_State
 // address: 0x196ae0

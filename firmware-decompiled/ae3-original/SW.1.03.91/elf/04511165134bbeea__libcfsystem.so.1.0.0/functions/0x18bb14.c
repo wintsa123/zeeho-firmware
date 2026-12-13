@@ -1,3 +1,4 @@
+// 功能：SystemManager：设置 CloudEnv。
 // rea decompile_all
 // name: mmi::system::SystemManager::setCloudEnv
 // address: 0x18bb14

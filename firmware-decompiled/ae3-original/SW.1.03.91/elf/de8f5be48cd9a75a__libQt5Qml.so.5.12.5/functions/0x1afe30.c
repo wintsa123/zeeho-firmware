@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAssociativeIterable::const_iterator::operator++。
 // rea decompile_all
 // name: <EXTERNAL>::QAssociativeIterable::const_iterator::operator++
 // address: 0x1afe30

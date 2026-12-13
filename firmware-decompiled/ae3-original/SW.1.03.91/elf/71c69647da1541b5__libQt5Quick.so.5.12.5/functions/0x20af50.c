@@ -1,3 +1,4 @@
+// 功能：将调用转交给 truncated。
 // rea decompile_all
 // name: QQuickText::truncated
 // address: 0x20af50

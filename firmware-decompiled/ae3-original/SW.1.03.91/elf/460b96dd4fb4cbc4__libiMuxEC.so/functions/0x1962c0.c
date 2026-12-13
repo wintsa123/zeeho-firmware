@@ -1,3 +1,4 @@
+// 功能：将调用转交给 device_handle_data。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::device_handle_data
 // address: 0x1962c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_extended_errcode。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_extended_errcode
 // address: 0x4044b0

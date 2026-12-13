@@ -1,3 +1,4 @@
+// 功能：析构 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<App::Dialogmessagemanager,std::default_delete<App::Dialogmessagemanager>>::~unique_ptr
 // address: 0x5e99a0

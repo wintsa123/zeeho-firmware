@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、rtnl_tc_msg_build 的调用。
 // rea decompile_all
 // name: rtnl_class_build_add_request
 // address: 0x11f364

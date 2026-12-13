@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reclaculateGroupId。
 // rea decompile_all
 // name: QQuickParticleEmitter::reclaculateGroupId
 // address: 0x11d3e0

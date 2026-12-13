@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvSdcStartRemoteVersionSearch，不传入参数。
 // rea decompile_all
 // name: CsrBtAvSdcStartRemoteVersionSearch
 // address: 0x236c20

@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：读取 PropertyAsDouble。
 // rea decompile_all
 // name: QQmlVMEMetaObject::readPropertyAsDouble
 // address: 0x2bc3b8

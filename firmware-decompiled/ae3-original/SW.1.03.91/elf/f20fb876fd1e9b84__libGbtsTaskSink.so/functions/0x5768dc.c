@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、localtime_r 的调用。
 // rea decompile_all
 // name: ap_send_le_read_characteristic
 // address: 0x5768dc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __wcsxfrm_l。
 // rea decompile_all
 // name: std::__cxx11::collate<wchar_t>::_M_transform
 // address: 0x1ae870

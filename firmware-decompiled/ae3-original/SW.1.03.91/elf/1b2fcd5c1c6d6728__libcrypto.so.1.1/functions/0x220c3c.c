@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_test_flags、EVP_EncryptUpdate 的调用。
 // rea decompile_all
 // name: EVP_DecryptUpdate
 // address: 0x220c3c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 init_pair。
 // rea decompile_all
 // name: <EXTERNAL>::init_pair
 // address: 0x403ba0

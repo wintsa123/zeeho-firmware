@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mq_unlink。
 // rea decompile_all
 // name: <EXTERNAL>::mq_unlink
 // address: 0x1095f0

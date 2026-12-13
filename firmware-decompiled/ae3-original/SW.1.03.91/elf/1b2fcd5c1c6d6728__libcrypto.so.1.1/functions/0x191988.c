@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setsockopt 的调用。
 // rea decompile_all
 // name: BIO_set_tcp_ndelay
 // address: 0x191988

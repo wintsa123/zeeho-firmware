@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::time::TimeHandler>::allocator
 // address: 0x1628e0

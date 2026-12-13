@@ -1,3 +1,4 @@
+// 功能：将调用转交给 avrcp_get_addr_by_index，不传入参数。
 // rea decompile_all
 // name: avrcp_get_addr_by_index
 // address: 0x23e600

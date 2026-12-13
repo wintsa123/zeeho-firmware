@@ -1,3 +1,4 @@
+// 功能：QQuickContainer：设置 当前索引。
 // rea decompile_all
 // name: QQuickContainer::setCurrentIndex
 // address: 0x1887a0

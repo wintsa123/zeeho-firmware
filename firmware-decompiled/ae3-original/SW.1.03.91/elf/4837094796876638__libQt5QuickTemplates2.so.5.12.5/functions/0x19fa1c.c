@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 Palette。
 // rea decompile_all
 // name: QQuickControlPrivate::updatePalette
 // address: 0x19fa1c

@@ -1,3 +1,4 @@
+// 功能：构造 time_point 对象。
 // rea decompile_all
 // name: std::chrono::time_point<std::chrono::_V2::system_clock,std::chrono::duration<long,std::ratio<1l,1l>>>::time_point
 // address: 0x1623f0

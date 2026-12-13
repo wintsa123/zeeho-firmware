@@ -1,3 +1,4 @@
+// 功能：发出 ChargeData 的 chargePowerVaildChanged 信号。
 // rea decompile_all
 // name: ChargeData::chargePowerVaildChanged
 // address: 0x6c2640

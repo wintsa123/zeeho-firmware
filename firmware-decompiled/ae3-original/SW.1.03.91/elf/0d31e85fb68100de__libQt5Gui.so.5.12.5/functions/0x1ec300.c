@@ -1,3 +1,4 @@
+// 功能：QBitArray：设置 Bit。
 // rea decompile_all
 // name: QBitArray::setBit
 // address: 0x1ec300

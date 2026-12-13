@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、shared_ptr 的调用。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicManagerClient::getPlaybackState
 // address: 0x2382e0

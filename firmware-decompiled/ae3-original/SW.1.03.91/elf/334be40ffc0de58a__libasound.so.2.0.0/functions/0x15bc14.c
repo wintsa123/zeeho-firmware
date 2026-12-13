@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_hw_params_supports_audio_ts_type。
 // rea decompile_all
 // name: snd_pcm_hw_params_supports_audio_wallclock_ts
 // address: 0x15bc14

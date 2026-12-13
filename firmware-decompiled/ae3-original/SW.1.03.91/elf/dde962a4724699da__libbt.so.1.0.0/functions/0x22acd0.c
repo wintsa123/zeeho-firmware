@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_check_len。
 // rea decompile_all
 // name: std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>::_M_check_len
 // address: 0x22acd0

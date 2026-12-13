@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z。
 // rea decompile_all
 // name: QQuickItem::z
 // address: 0x211b00

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::input::InputManagerService::InputManagerService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::input::InputManagerService::InputManagerService
 // address: 0x419440

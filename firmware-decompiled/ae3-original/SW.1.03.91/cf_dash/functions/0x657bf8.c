@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::_Function_handler::_M_invoke。
 // rea decompile_all
 // name: FUN_00657bf8
 // address: 0x657bf8

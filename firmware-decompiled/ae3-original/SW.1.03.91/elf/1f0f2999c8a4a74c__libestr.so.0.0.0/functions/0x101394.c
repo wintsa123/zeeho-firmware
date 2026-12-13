@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 es_extendBuf 的调用。
 // rea decompile_all
 // name: es_addChar
 // address: 0x101394

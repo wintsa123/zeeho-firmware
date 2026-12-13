@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFFuture<mmi::four_g::MaintainInfo>>::destroy<mmi::utils::CFFuture<mmi::four_g::MaintainInfo>>
 // address: 0x1c7a6c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 posix_memalign。
 // rea decompile_all
 // name: <EXTERNAL>::posix_memalign
 // address: 0x101f70

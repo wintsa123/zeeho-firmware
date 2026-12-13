@@ -1,3 +1,4 @@
+// 功能：复制指定字节数的内存。
 // rea decompile_all
 // name: memcpy
 // address: 0x117250

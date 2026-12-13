@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(param_1 + 0x490) + 0x200) 的值。
 // rea decompile_all
 // name: SSL_get_security_level
 // address: 0x134e78

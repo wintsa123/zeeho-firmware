@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextLine::cursorToX。
 // rea decompile_all
 // name: FUN_002980e0
 // address: 0x2980e0

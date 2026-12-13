@@ -1,3 +1,4 @@
+// 功能：调用 BN_mod_exp2_mont 并返回其结果。
 // rea decompile_all
 // name: BN_mod_exp2_mont
 // address: 0x192570

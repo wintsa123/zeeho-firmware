@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CONF_cmd 的调用。
 // rea decompile_all
 // name: SSL_CONF_cmd_argv
 // address: 0x12fa20

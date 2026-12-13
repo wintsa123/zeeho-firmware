@@ -1,3 +1,4 @@
+// 功能：设置 Int64。
 // rea decompile_all
 // name: setInt64
 // address: 0x179590

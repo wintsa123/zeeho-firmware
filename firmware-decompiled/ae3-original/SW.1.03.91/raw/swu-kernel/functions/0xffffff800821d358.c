@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SBORROW4、Hint_Prefetch 的调用。
 // rea decompile_all
 // name: FUN_ffffff800821d358
 // address: 0xffffff800821d358

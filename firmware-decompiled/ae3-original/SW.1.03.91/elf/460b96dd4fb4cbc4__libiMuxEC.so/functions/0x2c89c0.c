@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_txt2obj、ERR_put_error 的调用。
 // rea decompile_all
 // name: X509_ATTRIBUTE_create_by_txt
 // address: 0x2c89c0

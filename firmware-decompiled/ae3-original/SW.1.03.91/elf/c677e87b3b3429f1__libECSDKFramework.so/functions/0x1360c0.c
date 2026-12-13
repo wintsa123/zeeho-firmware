@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKTouchKeyManagerImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKTouchKeyManagerImpl::ECSDKTouchKeyManagerImpl
 // address: 0x1360c0

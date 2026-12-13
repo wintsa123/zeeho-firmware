@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformWindow::window、QWindow::screen 的调用。
 // rea decompile_all
 // name: FUN_0018fd38
 // address: 0x18fd38

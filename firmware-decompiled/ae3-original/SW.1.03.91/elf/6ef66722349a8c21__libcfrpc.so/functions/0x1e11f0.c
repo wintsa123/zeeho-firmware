@@ -1,3 +1,4 @@
+// 功能：将调用转交给 make_error_code，不传入参数。
 // rea decompile_all
 // name: asio::error::make_error_code
 // address: 0x1e11f0

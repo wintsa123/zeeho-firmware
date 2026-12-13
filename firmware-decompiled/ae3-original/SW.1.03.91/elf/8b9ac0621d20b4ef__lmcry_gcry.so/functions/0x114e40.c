@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtiConstruct，不传入参数。
 // rea decompile_all
 // name: wtiConstruct
 // address: 0x114e40

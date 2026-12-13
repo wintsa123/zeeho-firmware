@@ -1,3 +1,4 @@
+// 功能：QtPrivate：转换 ToLatin1。
 // rea decompile_all
 // name: QtPrivate::convertToLatin1
 // address: 0x18a8c0

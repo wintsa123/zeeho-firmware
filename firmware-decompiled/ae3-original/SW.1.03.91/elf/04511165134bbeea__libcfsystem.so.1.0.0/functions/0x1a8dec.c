@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：更新 InternalVersions。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::updateInternalVersions
 // address: 0x1a8dec

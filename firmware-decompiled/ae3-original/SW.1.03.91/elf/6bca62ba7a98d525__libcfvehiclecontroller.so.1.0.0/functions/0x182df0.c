@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 AbsSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyAbsSettingChanged
 // address: 0x182df0

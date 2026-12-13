@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_datawrite_cfm，不传入参数。
 // rea decompile_all
 // name: sm_datawrite_cfm
 // address: 0x240ac0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001dab48。
 // rea decompile_all
 // name: std::random_device::_M_getval_pretr1
 // address: 0x1daa60

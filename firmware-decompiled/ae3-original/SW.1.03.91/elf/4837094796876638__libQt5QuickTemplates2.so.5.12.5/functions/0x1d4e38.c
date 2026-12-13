@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAccessible::removeActivationObserver、QBasicTimer::stop 的调用。
 // rea decompile_all
 // name: FUN_001d4e38
 // address: 0x1d4e38

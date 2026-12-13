@@ -1,3 +1,4 @@
+// 功能：调用 HevcDecodeNalPps 并返回其结果。
 // rea decompile_all
 // name: HevcDecodeNalPps
 // address: 0x1031d0

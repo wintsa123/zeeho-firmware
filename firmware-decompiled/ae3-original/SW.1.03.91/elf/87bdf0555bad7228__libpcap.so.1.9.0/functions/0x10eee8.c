@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcap_statustostr、snprintf 的调用。
 // rea decompile_all
 // name: pcap_activate
 // address: 0x10eee8

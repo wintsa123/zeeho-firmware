@@ -1,3 +1,4 @@
+// 功能：QSGSoftwareRenderer：设置 CurrentPaintDevice。
 // rea decompile_all
 // name: QSGSoftwareRenderer::setCurrentPaintDevice
 // address: 0x20f570

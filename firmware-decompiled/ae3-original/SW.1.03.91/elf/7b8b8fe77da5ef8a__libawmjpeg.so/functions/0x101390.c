@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MjpegComputeOffset。
 // rea decompile_all
 // name: MjpegComputeOffset
 // address: 0x101390

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListDeinit、CsrSchedMessageGet 的调用。
 // rea decompile_all
 // name: CsrHqDeinit
 // address: 0x50e070

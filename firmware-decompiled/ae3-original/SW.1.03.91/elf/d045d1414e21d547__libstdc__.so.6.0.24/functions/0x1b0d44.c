@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: __gnu_cxx::__pool<true>::_M_destroy_thread_key
 // address: 0x1b0d44

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nsd_gtlsClassExit，不传入参数。
 // rea decompile_all
 // name: nsd_gtlsClassExit
 // address: 0x1026f0

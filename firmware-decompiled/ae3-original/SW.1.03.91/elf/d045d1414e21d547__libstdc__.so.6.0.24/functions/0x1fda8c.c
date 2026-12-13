@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_days、_M_extract_name 的调用。
 // rea decompile_all
 // name: std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract_via_format
 // address: 0x1fda8c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_user_file，不传入参数。
 // rea decompile_all
 // name: snd_user_file
 // address: 0x135370

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickOpenGLShaderEffectMaterial::setProgramSource。
 // rea decompile_all
 // name: FUN_003850d8
 // address: 0x3850d8

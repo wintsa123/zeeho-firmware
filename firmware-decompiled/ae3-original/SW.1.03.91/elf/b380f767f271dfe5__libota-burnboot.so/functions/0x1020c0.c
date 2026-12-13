@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 check_soc_is_secure 的调用。
 // rea decompile_all
 // name: FUN_001020c0
 // address: 0x1020c0

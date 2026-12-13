@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtResetPendingMsg、CsrBtAvrcpDataSimpleVendorFrameSend 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtPasListAttCmdSend
 // address: 0x3a13ec

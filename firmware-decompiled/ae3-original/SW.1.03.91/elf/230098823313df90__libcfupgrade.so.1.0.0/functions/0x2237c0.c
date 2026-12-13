@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::upgrade::PackageBucketFileInfo>::destroy<mmi::upgrade::PackageBucketFileInfo>
 // address: 0x2237c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 bsearch。
 // rea decompile_all
 // name: <EXTERNAL>::bsearch
 // address: 0x1ee8d0

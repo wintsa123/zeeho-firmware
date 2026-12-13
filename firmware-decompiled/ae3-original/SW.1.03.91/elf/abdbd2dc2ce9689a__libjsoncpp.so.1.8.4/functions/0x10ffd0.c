@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase_at_end，不传入参数。
 // rea decompile_all
 // name: std::deque<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::_M_erase_at_end
 // address: 0x10ffd0

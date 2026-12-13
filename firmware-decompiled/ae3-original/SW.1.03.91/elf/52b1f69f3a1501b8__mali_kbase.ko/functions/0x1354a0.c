@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、hrtimer_cancel 的调用。
 // rea decompile_all
 // name: kbase_backend_timer_term
 // address: 0x1354a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpUtilDataCheckPT，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpUtilDataCheckPT
 // address: 0x236d70

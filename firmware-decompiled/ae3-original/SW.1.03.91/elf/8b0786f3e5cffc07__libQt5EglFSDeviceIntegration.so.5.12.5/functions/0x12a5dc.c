@@ -1,3 +1,4 @@
+// 功能：QEglFSWindow：重置 Surface。
 // rea decompile_all
 // name: QEglFSWindow::resetSurface
 // address: 0x12a5dc

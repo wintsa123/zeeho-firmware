@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocalePrivate::bcp47Name 的调用。
 // rea decompile_all
 // name: QLocale::bcp47Name
 // address: 0x1e1058

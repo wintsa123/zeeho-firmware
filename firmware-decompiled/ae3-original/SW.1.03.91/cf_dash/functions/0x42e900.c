@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::easy::IEasyConnectManager::getDefault。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::easy::IEasyConnectManager::getDefault
 // address: 0x42e900

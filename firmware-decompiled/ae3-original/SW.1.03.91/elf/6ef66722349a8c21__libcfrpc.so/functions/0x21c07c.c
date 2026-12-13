@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 base 的调用。
 // rea decompile_all
 // name: std::__niter_base<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>*,std::vector<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>>>>
 // address: 0x21c07c

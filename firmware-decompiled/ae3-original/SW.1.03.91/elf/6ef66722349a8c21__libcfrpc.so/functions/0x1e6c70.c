@@ -1,3 +1,4 @@
+// 功能：_Vector_base：分配内部存储。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>::_M_allocate
 // address: 0x1e6c70

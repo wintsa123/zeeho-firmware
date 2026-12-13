@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 PhoneAppInfo。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handlePhoneAppInfo
 // address: 0x15c678

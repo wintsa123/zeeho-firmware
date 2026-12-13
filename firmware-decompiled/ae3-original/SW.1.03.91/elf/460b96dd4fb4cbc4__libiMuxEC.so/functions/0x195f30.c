@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DH_get_1024_160，不传入参数。
 // rea decompile_all
 // name: DH_get_1024_160
 // address: 0x195f30

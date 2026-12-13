@@ -1,3 +1,4 @@
+// 功能：将调用转交给 classBegin。
 // rea decompile_all
 // name: QQmlInstantiator::classBegin
 // address: 0x338b1c

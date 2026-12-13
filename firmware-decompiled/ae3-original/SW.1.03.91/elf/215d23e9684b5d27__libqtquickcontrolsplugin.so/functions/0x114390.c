@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDebug::putString。
 // rea decompile_all
 // name: <EXTERNAL>::QDebug::putString
 // address: 0x114390

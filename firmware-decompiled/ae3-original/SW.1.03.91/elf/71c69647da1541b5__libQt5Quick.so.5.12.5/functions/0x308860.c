@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 separateSelection、internalDelete 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::backspace
 // address: 0x308860

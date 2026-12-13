@@ -1,3 +1,4 @@
+// 功能：构造 QQuickDelayButton 对象。
 // rea decompile_all
 // name: QQuickDelayButton::QQuickDelayButton
 // address: 0x1a2de8

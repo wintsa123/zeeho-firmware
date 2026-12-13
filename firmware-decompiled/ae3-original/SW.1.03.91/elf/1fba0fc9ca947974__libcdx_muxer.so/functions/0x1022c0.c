@@ -1,3 +1,4 @@
+// 功能：调用 Mp4WriteTrailer 并返回其结果。
 // rea decompile_all
 // name: Mp4WriteTrailer
 // address: 0x1022c0

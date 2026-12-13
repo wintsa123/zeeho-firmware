@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、queue_work_on 的调用。
 // rea decompile_all
 // name: kbase_as_poking_timer_retain_atom
 // address: 0x1087f8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 separateSelection、removeSelectedText 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::insert
 // address: 0x308a10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_find_by_tbdaddr，不传入参数。
 // rea decompile_all
 // name: sm_find_by_tbdaddr
 // address: 0x238d30

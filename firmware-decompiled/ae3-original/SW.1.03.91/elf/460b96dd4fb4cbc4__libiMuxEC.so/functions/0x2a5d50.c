@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_clear_error、BN_CTX_new 的调用。
 // rea decompile_all
 // name: ec_GF2m_simple_set_compressed_coordinates
 // address: 0x2a5d50

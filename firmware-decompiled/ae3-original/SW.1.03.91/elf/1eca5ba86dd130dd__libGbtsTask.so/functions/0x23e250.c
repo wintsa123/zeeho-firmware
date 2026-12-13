@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrTmBlueCoreActivateTransportCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrTmBlueCoreActivateTransportCfmHandler
 // address: 0x23e250

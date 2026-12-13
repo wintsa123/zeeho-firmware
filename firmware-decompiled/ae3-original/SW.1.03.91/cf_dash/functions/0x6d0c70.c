@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicPage 的 lyric2Changed 信号。
 // rea decompile_all
 // name: BTMusicPage::lyric2Changed
 // address: 0x6d0c70

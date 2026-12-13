@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __type2str。
 // rea decompile_all
 // name: nfnl_ct_tcp_state2str
 // address: 0x10a808

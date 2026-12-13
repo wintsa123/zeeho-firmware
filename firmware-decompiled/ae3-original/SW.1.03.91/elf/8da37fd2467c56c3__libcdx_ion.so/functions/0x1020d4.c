@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fwrite、aw_prefetch 的调用。
 // rea decompile_all
 // name: sunxi_ion_alloc_phy2vir_cpu
 // address: 0x1020d4

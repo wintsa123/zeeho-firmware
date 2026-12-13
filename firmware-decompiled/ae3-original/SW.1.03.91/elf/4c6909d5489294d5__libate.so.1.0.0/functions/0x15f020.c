@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::wifi::IWiFiManager::getDefault。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::wifi::IWiFiManager::getDefault
 // address: 0x15f020

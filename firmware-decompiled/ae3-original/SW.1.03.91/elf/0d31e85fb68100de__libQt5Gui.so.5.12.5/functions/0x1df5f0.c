@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：写入 Image。
 // rea decompile_all
 // name: QPdfEnginePrivate::writeImage
 // address: 0x1df5f0

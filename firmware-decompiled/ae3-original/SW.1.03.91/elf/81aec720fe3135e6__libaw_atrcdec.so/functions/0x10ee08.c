@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioATRCff_vector_fmul_add_add_c
 // address: 0x10ee08

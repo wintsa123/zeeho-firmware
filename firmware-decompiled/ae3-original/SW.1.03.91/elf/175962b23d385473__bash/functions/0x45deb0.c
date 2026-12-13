@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bash_tilde_expand、same_file 的调用。
 // rea decompile_all
 // name: FUN_0045deb0
 // address: 0x45deb0

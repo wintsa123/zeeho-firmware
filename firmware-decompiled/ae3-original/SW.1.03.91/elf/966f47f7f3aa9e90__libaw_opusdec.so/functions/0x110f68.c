@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: opus_custom_mode_create
 // address: 0x110f68

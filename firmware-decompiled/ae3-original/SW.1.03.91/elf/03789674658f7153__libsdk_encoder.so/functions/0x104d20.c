@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：设置 JpgQuality。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::setJpgQuality
 // address: 0x104d20

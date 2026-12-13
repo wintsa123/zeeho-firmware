@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ancil_recv_fds_with_buffer。
 // rea decompile_all
 // name: ancil_recv_fds_with_buffer
 // address: 0x1e8780

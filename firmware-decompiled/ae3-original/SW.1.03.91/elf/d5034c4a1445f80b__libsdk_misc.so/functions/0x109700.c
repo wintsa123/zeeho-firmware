@@ -1,3 +1,4 @@
+// 功能：调用 utf32_from_utf8_at 并返回其结果。
 // rea decompile_all
 // name: utf32_from_utf8_at
 // address: 0x109700

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRC_FLOW_CheckFcs、CsrMblkReadHead 的调用。
 // rea decompile_all
 // name: FLOW_DataRead
 // address: 0x4ea638

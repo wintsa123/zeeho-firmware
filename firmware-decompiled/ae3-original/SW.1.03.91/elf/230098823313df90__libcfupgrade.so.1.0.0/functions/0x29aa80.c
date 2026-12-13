@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: (mmi::upgrade::IUpgradeComponent::**std::__niter_base<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>(UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()))
 // address: 0x29aa80

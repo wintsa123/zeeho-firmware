@@ -1,3 +1,4 @@
+// 功能：将调用转交给 loginFtp。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::loginFtp
 // address: 0x1e8ef0

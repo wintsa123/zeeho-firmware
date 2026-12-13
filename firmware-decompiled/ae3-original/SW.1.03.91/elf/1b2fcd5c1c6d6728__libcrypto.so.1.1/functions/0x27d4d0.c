@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x20 处的字段。
 // rea decompile_all
 // name: X509_CRL_get_lastUpdate
 // address: 0x27d4d0

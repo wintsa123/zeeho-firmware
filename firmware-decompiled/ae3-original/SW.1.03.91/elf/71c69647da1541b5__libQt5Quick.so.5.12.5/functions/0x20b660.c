@@ -1,3 +1,4 @@
+// 功能：QSGGeometry：更新 ColoredRectGeometry。
 // rea decompile_all
 // name: QSGGeometry::updateColoredRectGeometry
 // address: 0x20b660

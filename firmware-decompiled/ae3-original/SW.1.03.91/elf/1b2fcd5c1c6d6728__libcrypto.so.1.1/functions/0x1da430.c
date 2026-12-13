@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EC_curve_nid2nist
 // address: 0x1da430

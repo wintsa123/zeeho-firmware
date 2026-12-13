@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibleItemCountChanged。
 // rea decompile_all
 // name: QQuickTumbler::visibleItemCountChanged
 // address: 0x183da0

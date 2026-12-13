@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：设置 RestoreFactorySettings。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::setRestoreFactorySettings
 // address: 0x19c470

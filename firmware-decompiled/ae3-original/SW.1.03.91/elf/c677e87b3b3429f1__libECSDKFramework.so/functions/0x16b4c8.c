@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：打开 Transport。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::openTransport
 // address: 0x16b4c8

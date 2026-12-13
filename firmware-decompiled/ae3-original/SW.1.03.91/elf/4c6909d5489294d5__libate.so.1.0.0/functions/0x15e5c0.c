@@ -1,3 +1,4 @@
+// 功能：CFSharedState：添加 SuccessCallback。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<bool>::addSuccessCallback
 // address: 0x15e5c0

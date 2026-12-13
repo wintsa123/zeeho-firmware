@@ -1,3 +1,4 @@
+// 功能：QSGContextPlugin：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QSGContextPlugin::qt_metacall
 // address: 0x27a670

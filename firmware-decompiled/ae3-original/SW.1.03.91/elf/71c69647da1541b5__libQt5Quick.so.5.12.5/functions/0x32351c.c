@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::TouchPoint、QListData::append 的调用。
 // rea decompile_all
 // name: FUN_0032351c
 // address: 0x32351c

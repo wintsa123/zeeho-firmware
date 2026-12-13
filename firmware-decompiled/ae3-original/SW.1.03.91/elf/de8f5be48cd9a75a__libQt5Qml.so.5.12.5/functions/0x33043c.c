@@ -1,3 +1,4 @@
+// 功能：QAbstractAnimationJob：添加 AnimationChangeListener。
 // rea decompile_all
 // name: QAbstractAnimationJob::addAnimationChangeListener
 // address: 0x33043c

@@ -1,3 +1,4 @@
+// 功能：调用 HevcGetUEHardware 并返回其结果。
 // rea decompile_all
 // name: HevcGetUEHardware
 // address: 0x102f70

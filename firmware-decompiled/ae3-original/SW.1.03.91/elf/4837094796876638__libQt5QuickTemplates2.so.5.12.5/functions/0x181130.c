@@ -1,3 +1,4 @@
+// 功能：将调用转交给 background。
 // rea decompile_all
 // name: QQuickLabel::background
 // address: 0x181130

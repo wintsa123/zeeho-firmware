@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 signal。
 // rea decompile_all
 // name: <EXTERNAL>::signal
 // address: 0x403fd0

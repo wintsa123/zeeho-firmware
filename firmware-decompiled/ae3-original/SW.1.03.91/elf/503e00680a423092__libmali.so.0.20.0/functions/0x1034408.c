@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::reserve、string::assign 的调用。
 // rea decompile_all
 // name: std::stringbuf::overflow
 // address: 0x1034408

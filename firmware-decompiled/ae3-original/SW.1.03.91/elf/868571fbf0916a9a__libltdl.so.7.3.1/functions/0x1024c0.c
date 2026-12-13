@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt_dlopenadvise，不传入参数。
 // rea decompile_all
 // name: lt_dlopenadvise
 // address: 0x1024c0

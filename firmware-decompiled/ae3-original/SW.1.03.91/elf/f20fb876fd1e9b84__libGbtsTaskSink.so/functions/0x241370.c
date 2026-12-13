@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDmSmUserPasskeyNotificationIndLocalBondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScDmSmUserPasskeyNotificationIndLocalBondingS
 // address: 0x241370

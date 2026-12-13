@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DAT_00710c50 执行掩码为 0xfff3 的按位与操作。
 // rea decompile_all
 // name: dm_acl_write_scan_enable_req
 // address: 0x4cc718

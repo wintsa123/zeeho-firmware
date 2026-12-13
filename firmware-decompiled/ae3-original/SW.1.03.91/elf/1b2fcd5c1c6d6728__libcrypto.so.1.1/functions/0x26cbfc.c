@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TS_STATUS_INFO_new、ASN1_INTEGER_set 的调用。
 // rea decompile_all
 // name: TS_RESP_CTX_set_status_info
 // address: 0x26cbfc

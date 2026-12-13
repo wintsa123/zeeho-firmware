@@ -1,3 +1,4 @@
+// 功能：将调用转交给 undoCommandAdded。
 // rea decompile_all
 // name: QTextDocument::undoCommandAdded
 // address: 0x1ed0d0

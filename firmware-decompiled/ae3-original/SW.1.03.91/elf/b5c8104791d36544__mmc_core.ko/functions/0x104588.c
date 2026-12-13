@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__const_udelay 的调用。
 // rea decompile_all
 // name: mmc_power_cycle
 // address: 0x104588

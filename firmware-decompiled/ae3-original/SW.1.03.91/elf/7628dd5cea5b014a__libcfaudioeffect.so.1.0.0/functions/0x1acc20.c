@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateIntelHex。
 // rea decompile_all
 // name: mmi::audio::Mp3ToHexExecutor::generateIntelHex
 // address: 0x1acc20

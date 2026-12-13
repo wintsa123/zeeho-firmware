@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrSppConnectStream，不传入参数。
 // rea decompile_all
 // name: CsrSppConnectStream
 // address: 0x235d70

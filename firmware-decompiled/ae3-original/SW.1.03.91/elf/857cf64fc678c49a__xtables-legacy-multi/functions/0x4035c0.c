@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ip6tc_builtin。
 // rea decompile_all
 // name: <EXTERNAL>::ip6tc_builtin
 // address: 0x4035c0

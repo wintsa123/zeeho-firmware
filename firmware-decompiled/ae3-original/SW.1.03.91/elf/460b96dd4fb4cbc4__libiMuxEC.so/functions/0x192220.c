@@ -1,3 +1,4 @@
+// 功能：调用 socket_close 并返回其结果。
 // rea decompile_all
 // name: socket_close
 // address: 0x192220

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getClusterLength。
 // rea decompile_all
 // name: QTextEngine::getClusterLength
 // address: 0x1deea0

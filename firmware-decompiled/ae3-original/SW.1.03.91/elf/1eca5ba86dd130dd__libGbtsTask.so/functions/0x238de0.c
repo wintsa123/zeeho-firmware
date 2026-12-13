@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_process_pairing_information，不传入参数。
 // rea decompile_all
 // name: sm_process_pairing_information
 // address: 0x238de0

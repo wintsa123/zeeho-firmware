@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_ccm_decrypt_message、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_001eb1bc
 // address: 0x1eb1bc

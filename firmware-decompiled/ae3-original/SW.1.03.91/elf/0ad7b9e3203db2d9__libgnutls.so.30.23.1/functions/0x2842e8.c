@@ -1,3 +1,4 @@
+// 功能：功能未能确认；反编译遇到无效指令，控制流可能截断。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_rsa_pss_sha384_sign_digest_tr
 // address: 0x2842e8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DES_encrypt3。
 // rea decompile_all
 // name: DES_encrypt3
 // address: 0x198010

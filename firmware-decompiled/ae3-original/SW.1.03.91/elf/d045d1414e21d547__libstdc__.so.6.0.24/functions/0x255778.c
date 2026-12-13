@@ -1,3 +1,4 @@
+// 功能：wstring：按下标访问元素。
 // rea decompile_all
 // name: std::__cxx11::wstring::operator[]
 // address: 0x255778

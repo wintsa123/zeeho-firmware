@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDistanceField::constBits。
 // rea decompile_all
 // name: <EXTERNAL>::QDistanceField::constBits
 // address: 0x20b640

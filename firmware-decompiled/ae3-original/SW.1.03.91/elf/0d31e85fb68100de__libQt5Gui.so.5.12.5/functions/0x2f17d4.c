@@ -1,3 +1,4 @@
+// 功能：QBrush：设置 Matrix。
 // rea decompile_all
 // name: QBrush::setMatrix
 // address: 0x2f17d4

@@ -1,3 +1,4 @@
+// 功能：设置 volume_range。
 // rea decompile_all
 // name: set_volume_range
 // address: 0x10d514

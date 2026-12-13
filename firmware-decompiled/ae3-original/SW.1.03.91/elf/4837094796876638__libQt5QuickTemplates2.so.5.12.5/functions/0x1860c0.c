@@ -1,3 +1,4 @@
+// 功能：QQuickSlider：设置 Pressed。
 // rea decompile_all
 // name: QQuickSlider::setPressed
 // address: 0x1860c0

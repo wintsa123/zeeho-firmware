@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_vxlan_set_learning，不传入参数。
 // rea decompile_all
 // name: rtnl_link_vxlan_set_learning
 // address: 0x11ac50

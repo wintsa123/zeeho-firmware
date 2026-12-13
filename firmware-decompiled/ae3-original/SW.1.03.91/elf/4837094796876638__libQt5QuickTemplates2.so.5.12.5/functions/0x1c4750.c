@@ -1,3 +1,4 @@
+// 功能：QQuickSlider：设置 From。
 // rea decompile_all
 // name: QQuickSlider::setFrom
 // address: 0x1c4750

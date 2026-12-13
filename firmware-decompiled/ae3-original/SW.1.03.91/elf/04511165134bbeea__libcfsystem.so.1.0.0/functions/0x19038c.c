@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_1 == *param_2 的值。
 // rea decompile_all
 // name: __gnu_cxx::char_traits<char>::eq
 // address: 0x19038c

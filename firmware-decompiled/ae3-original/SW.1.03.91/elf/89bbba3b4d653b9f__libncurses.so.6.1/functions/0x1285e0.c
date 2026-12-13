@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setlocale。
 // rea decompile_all
 // name: _nc_get_locale
 // address: 0x1285e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wake_one_thread_and_unlock。
 // rea decompile_all
 // name: asio::detail::scheduler::wake_one_thread_and_unlock
 // address: 0x1eccf0

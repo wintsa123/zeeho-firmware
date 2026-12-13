@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00282f98。
 // rea decompile_all
 // name: gnutls_global_set_log_function
 // address: 0x1575f0

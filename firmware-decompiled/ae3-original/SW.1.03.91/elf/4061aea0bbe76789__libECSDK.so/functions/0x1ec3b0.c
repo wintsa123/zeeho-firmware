@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getEncryptedHUID_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getEncryptedHUID[abi:cxx11]
 // address: 0x1ec3b0

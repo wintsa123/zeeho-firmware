@@ -1,3 +1,4 @@
+// 功能：构造 QSaveFile 对象。
 // rea decompile_all
 // name: QSaveFile::QSaveFile
 // address: 0x269d20

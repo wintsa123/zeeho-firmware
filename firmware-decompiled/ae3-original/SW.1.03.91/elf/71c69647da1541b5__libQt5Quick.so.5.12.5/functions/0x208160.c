@@ -1,3 +1,4 @@
+// 功能：将调用转交给 centerY。
 // rea decompile_all
 // name: QQuickPathAngleArc::centerY
 // address: 0x208160

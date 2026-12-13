@@ -1,3 +1,4 @@
+// 功能：AudioManager：移除 Listener。
 // rea decompile_all
 // name: mmi::audio::AudioManager::removeListener
 // address: 0x15450c

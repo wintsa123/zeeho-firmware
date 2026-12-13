@@ -1,3 +1,4 @@
+// 功能：读取 index_by_addr。
 // rea decompile_all
 // name: read_index_by_addr
 // address: 0x252890

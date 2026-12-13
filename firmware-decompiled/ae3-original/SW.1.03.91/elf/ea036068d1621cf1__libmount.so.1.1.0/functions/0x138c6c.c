@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 readlink、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_00138c6c
 // address: 0x138c6c

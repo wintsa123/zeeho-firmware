@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCharFormat::QTextCharFormat 的调用。
 // rea decompile_all
 // name: QTextFormat::toCharFormat
 // address: 0x2993e8

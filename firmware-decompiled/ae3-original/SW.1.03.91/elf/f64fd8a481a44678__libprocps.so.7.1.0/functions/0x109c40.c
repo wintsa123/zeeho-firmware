@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 procps_linux_version、open64 的调用。
 // rea decompile_all
 // name: meminfo
 // address: 0x109c40

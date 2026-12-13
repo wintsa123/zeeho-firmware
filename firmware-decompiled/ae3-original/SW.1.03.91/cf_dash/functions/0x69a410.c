@@ -1,3 +1,4 @@
+// 功能：BTMusicPage：设置 Progress。
 // rea decompile_all
 // name: BTMusicPage::setProgress
 // address: 0x69a410

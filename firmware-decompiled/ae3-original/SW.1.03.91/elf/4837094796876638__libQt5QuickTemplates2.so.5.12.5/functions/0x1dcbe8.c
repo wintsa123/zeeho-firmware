@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDial 的 snapModeChanged 信号。
 // rea decompile_all
 // name: QQuickDial::snapModeChanged
 // address: 0x1dcbe8

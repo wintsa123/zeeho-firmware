@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：处理 GetWeatherSuccess 事件。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::onGetWeatherSuccess
 // address: 0x17ee60

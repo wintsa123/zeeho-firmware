@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：设置 AutoBrightnessEnabledToHardware。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::setAutoBrightnessEnabledToHardware
 // address: 0x1c4e14

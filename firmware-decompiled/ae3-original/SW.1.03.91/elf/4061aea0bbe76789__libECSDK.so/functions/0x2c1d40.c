@@ -1,3 +1,4 @@
+// 功能：构建 local_name。
 // rea decompile_all
 // name: build_local_name
 // address: 0x2c1d40

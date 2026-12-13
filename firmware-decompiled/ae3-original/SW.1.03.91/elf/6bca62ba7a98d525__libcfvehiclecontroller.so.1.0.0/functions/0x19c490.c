@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 DragonHeadLock。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleDragonHeadLock
 // address: 0x19c490

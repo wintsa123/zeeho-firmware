@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::notification::NotificationRpcRequestHandler2,std::allocator<mmi::notification::NotificationRpcRequestHandler2>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<mmi::notification::NotificationManagerService2*>
 // address: 0x1cd098

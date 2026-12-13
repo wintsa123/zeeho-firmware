@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_easy_getinfo、curl_getenv 的调用。
 // rea decompile_all
 // name: FUN_00409388
 // address: 0x409388

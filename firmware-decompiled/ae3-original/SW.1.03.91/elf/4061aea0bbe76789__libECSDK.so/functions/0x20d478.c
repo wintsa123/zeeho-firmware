@@ -1,3 +1,4 @@
+// 功能：C2PService：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::getName
 // address: 0x20d478

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDS_Register_Request，不传入参数。
 // rea decompile_all
 // name: SDS_Register_Request
 // address: 0x23cb10

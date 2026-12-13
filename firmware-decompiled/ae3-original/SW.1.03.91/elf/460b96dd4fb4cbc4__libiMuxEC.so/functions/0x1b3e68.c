@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ptr_array_index
 // address: 0x1b3e68

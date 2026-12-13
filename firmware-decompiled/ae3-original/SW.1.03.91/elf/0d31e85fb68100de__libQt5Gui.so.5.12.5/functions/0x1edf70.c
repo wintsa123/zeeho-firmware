@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleTableInterface 对象。
 // rea decompile_all
 // name: QAccessibleTableInterface::~QAccessibleTableInterface
 // address: 0x1edf70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAmFindStreamByAppSinkType 的调用。
 // rea decompile_all
 // name: CsrAmIsSinkInUse
 // address: 0x51507c

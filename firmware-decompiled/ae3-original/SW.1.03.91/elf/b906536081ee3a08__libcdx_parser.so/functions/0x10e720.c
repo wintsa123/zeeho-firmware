@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ProbeAacAudio。
 // rea decompile_all
 // name: ProbeAacAudio
 // address: 0x10e720

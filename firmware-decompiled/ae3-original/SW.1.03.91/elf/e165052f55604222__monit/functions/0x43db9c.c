@@ -1,3 +1,4 @@
+// 功能：检查 rsync。
 // rea decompile_all
 // name: check_rsync
 // address: 0x43db9c

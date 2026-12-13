@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AvsConfigureConstRegister、AvsConfigureTriggerRegister 的调用。
 // rea decompile_all
 // name: AvsParseSeqExtensionInfo
 // address: 0x1079bc

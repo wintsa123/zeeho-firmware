@@ -1,3 +1,4 @@
+// 功能：QQuickImage：设置 HorizontalAlignment。
 // rea decompile_all
 // name: QQuickImage::setHorizontalAlignment
 // address: 0x31c410

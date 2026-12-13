@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 SurfaceType。
 // rea decompile_all
 // name: QWindow::setSurfaceType
 // address: 0x20fce8

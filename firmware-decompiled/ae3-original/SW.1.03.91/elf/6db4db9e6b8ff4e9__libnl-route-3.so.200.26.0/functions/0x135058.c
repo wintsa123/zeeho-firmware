@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、nl_addr_put 的调用。
 // rea decompile_all
 // name: rtnl_link_vf_free
 // address: 0x135058

@@ -1,3 +1,4 @@
+// 功能：设置 item_term。
 // rea decompile_all
 // name: set_item_term
 // address: 0x103634

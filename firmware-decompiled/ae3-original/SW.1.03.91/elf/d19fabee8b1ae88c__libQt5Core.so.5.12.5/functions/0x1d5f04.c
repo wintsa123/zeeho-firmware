@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QDateTime::addDays。
 // rea decompile_all
 // name: FUN_001d5f04
 // address: 0x1d5f04

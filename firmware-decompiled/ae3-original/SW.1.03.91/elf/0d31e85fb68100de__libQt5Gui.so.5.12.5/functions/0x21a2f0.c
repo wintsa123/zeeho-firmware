@@ -1,3 +1,4 @@
+// 功能：析构 QTouchEvent 对象。
 // rea decompile_all
 // name: QTouchEvent::~QTouchEvent
 // address: 0x21a2f0

@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00436ff4 并返回其结果。
 // rea decompile_all
 // name: FUN_0043773c
 // address: 0x43773c

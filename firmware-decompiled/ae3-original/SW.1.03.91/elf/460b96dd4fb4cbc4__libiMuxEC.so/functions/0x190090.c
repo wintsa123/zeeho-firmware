@@ -1,3 +1,4 @@
+// 功能：构造 Features 对象。
 // rea decompile_all
 // name: Json::Features::Features
 // address: 0x190090

@@ -1,3 +1,4 @@
+// 功能：_Head_base：访问内部首部成员。
 // rea decompile_all
 // name: std::_Head_base<1ul,std::default_delete<std::thread>,true>::_M_head
 // address: 0x16545c

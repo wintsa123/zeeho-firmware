@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<unsigned_char,std::allocator<unsigned_char>>>::_M_construct<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // address: 0x230760

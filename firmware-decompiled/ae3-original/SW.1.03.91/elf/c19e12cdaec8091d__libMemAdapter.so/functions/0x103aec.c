@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open、ioctl 的调用。
 // rea decompile_all
 // name: ion_alloc_get_total_size
 // address: 0x103aec

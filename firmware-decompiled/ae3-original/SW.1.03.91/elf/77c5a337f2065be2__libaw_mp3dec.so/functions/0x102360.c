@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp3RevFrameHeaderSync，不传入参数。
 // rea decompile_all
 // name: Mp3RevFrameHeaderSync
 // address: 0x102360

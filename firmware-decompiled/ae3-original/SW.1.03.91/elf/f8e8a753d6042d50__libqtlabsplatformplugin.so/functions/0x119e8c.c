@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIcon::QIcon、QIcon 的调用。
 // rea decompile_all
 // name: FUN_00119e8c
 // address: 0x119e8c

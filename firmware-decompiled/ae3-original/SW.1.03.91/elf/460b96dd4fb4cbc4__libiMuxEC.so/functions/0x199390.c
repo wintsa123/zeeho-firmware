@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ERR_add_error_data。
 // rea decompile_all
 // name: ERR_add_error_data
 // address: 0x199390

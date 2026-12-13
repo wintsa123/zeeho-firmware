@@ -1,3 +1,4 @@
+// 功能：删除 module。
 // rea decompile_all
 // name: delete_module
 // address: 0x1c9670

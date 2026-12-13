@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<2ul,cfcp_adv_channel_t&&>
 // address: 0x1e1830

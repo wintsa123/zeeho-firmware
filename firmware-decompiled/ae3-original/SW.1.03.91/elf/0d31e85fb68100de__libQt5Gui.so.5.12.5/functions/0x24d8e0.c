@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegExp 的调用。
 // rea decompile_all
 // name: FUN_0024d8e0
 // address: 0x24d8e0

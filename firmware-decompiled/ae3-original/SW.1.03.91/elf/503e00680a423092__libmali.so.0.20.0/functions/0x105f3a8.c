@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x60 处的函数指针转发调用。
 // rea decompile_all
 // name: std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::get
 // address: 0x105f3a8

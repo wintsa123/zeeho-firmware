@@ -1,3 +1,4 @@
+// 功能：QFutureWatcherBase：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QFutureWatcherBase::metaObject
 // address: 0x1ac5ec

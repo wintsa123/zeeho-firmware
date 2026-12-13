@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 StorageFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseStorageFeedback
 // address: 0x1c8a78

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 dl_iterate_phdr。
 // rea decompile_all
 // name: FUN_001fef70
 // address: 0x1fef70

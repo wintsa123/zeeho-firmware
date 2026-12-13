@@ -1,3 +1,4 @@
+// 功能：调用 defaultPreviewSizeValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::defaultPreviewSizeValue
 // address: 0x11fca0

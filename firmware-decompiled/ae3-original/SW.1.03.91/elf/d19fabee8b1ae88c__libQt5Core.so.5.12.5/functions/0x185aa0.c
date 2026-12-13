@@ -1,3 +1,4 @@
+// 功能：将调用转交给 constFind。
 // rea decompile_all
 // name: QCborMap::constFind
 // address: 0x185aa0

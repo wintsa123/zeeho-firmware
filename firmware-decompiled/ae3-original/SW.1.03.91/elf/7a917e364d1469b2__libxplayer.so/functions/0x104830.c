@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerFast。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerFast
 // address: 0x104830

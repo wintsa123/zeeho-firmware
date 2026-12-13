@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_direct_clear_timer_queue，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_direct_clear_timer_queue
 // address: 0x1370c0

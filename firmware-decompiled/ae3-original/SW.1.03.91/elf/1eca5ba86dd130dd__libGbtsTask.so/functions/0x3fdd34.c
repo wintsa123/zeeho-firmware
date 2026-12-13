@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmReturnNumOfConnectionsToPeerDevice、CsrBtCmDmWriteLpSettingsAllMsgSend 的调用。
 // rea decompile_all
 // name: CsrBtCmL2caConnectCancelCleanup
 // address: 0x3fdd34

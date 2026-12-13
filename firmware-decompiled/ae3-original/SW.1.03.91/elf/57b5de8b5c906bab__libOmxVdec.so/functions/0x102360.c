@@ -1,3 +1,4 @@
+// 功能：调用 AwOmxVdecPortSetCallbacks 并返回其结果。
 // rea decompile_all
 // name: AwOmxVdecPortSetCallbacks
 // address: 0x102360

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcCharSetIsSubset 的调用。
 // rea decompile_all
 // name: FcCharSetMerge
 // address: 0x10e8f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_check_purpose、ESS_CERT_ID_new 的调用。
 // rea decompile_all
 // name: FUN_0026c494
 // address: 0x26c494

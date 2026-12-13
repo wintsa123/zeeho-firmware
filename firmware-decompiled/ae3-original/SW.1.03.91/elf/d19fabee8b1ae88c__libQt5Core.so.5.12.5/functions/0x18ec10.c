@@ -1,3 +1,4 @@
+// 功能：将调用转交给 buffer。
 // rea decompile_all
 // name: QBuffer::buffer
 // address: 0x18ec10

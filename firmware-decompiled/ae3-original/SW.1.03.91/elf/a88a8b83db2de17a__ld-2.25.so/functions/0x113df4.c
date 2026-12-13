@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __tls_get_addr 的调用。
 // rea decompile_all
 // name: _dl_tlsdesc_dynamic
 // address: 0x113df4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: DM_HCI_CSB_CHANNEL_MAP_CHANGE_IND_TSizeof
 // address: 0x45b1f8

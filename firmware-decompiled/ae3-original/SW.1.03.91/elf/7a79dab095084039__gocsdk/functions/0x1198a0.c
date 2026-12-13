@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gap_anser_paired。
 // rea decompile_all
 // name: <EXTERNAL>::gap_anser_paired
 // address: 0x1198a0

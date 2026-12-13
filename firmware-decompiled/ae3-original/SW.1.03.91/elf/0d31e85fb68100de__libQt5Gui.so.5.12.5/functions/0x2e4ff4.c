@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002e4eec、FUN_002e6780。
 // rea decompile_all
 // name: QBezier::getSubRange
 // address: 0x2e4ff4

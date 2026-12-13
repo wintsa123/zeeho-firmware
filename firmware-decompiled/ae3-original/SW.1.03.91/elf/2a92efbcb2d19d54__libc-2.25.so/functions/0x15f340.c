@@ -1,3 +1,4 @@
+// 功能：关闭文件流。
 // rea decompile_all
 // name: fclose
 // address: 0x15f340

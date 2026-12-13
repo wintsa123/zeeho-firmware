@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtMemCpyUnpack、dm_sm_update_device_link_key 的调用。
 // rea decompile_all
 // name: dm_sm_handle_key_request_rsp
 // address: 0x4d3b44

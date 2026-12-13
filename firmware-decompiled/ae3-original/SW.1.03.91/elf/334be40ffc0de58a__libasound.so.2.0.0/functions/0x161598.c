@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _snd_pcm_hw_param_set_max。
 // rea decompile_all
 // name: FUN_00161598
 // address: 0x161598

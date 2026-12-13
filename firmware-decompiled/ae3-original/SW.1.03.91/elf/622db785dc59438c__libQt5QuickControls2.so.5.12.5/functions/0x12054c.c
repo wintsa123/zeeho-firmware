@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011f0b4、FUN_001214e4。
 // rea decompile_all
 // name: QQuickStyle::path
 // address: 0x12054c

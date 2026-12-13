@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::checkConnectArgs。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::checkConnectArgs
 // address: 0x1b5c50

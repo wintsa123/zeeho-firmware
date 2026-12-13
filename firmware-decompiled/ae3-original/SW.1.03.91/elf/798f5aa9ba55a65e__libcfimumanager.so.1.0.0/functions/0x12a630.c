@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ostream::tellp。
 // rea decompile_all
 // name: <EXTERNAL>::std::ostream::tellp
 // address: 0x12a630

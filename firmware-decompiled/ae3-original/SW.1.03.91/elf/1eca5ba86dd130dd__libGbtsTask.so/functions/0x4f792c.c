@@ -1,3 +1,4 @@
+// 功能：构造 read_tx_power_level 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_read_tx_power_level
 // address: 0x4f792c

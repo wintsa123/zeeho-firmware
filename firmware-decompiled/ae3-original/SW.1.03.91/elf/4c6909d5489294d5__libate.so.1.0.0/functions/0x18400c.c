@@ -1,3 +1,4 @@
+// 功能：_Vector_base：取得元素分配器。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::ate::IScreenColorObserver>,std::allocator<std::weak_ptr<mmi::ate::IScreenColorObserver>>>::_M_get_Tp_allocator
 // address: 0x18400c

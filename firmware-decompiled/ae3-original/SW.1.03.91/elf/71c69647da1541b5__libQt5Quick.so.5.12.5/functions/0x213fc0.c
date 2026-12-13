@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：更新 SubFocusItem。
 // rea decompile_all
 // name: QQuickItemPrivate::updateSubFocusItem
 // address: 0x213fc0

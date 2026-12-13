@@ -1,3 +1,4 @@
+// 功能：QFont：移除 Substitutions。
 // rea decompile_all
 // name: QFont::removeSubstitutions
 // address: 0x26dedc

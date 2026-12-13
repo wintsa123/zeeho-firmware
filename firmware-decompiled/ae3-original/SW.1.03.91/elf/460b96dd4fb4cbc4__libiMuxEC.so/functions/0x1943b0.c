@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tls1_set_curves_list，不传入参数。
 // rea decompile_all
 // name: tls1_set_curves_list
 // address: 0x1943b0

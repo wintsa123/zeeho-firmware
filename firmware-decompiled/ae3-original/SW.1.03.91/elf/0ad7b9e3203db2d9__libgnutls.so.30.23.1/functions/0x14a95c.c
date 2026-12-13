@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x618 处的字段。
 // rea decompile_all
 // name: gnutls_db_set_remove_function
 // address: 0x14a95c

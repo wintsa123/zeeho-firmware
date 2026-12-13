@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 Object。
 // rea decompile_all
 // name: Json::Value::isObject
 // address: 0x11a310

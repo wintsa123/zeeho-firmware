@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算前导零位数的操作。
 // rea decompile_all
 // name: gcry_mpi_powm
 // address: 0x10c3fc

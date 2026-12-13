@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdRestartServiceSearchFull，不传入参数。
 // rea decompile_all
 // name: CsrBtSdRestartServiceSearchFull
 // address: 0x237ca0

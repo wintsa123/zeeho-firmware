@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_fs_link，不传入参数。
 // rea decompile_all
 // name: fuse_fs_link
 // address: 0x107dd0

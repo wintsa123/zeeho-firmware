@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4H263SetVopInfo、Mp4SetSlice 的调用。
 // rea decompile_all
 // name: mp4_decode_stream_rxg2
 // address: 0x106ba0

@@ -1,3 +1,4 @@
+// 功能：析构 PageFactory 对象。
 // rea decompile_all
 // name: PageFactory::~PageFactory
 // address: 0x5ef9e0

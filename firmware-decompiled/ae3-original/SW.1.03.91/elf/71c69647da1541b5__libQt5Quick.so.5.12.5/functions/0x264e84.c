@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGGeometry::lineWidth、QSGGeometryNode::activeMaterial 的调用。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::prepareOpaqueBatches
 // address: 0x264e84

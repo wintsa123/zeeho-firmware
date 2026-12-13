@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 TimeUpdated 事件。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::onTimeUpdated
 // address: 0x23fe8c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delegateChanged。
 // rea decompile_all
 // name: QQuickTableView::delegateChanged
 // address: 0x205520

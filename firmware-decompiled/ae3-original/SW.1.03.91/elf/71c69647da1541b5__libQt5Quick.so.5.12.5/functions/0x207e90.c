@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMimeData::urls。
 // rea decompile_all
 // name: <EXTERNAL>::QMimeData::urls
 // address: 0x207e90

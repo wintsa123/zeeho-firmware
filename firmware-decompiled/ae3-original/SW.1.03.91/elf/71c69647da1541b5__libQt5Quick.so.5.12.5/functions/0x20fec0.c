@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightItem。
 // rea decompile_all
 // name: QQuickItemView::highlightItem
 // address: 0x20fec0

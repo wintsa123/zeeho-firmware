@@ -1,3 +1,4 @@
+// 功能：构造 QAbstractProxyModel 对象。
 // rea decompile_all
 // name: QAbstractProxyModel::QAbstractProxyModel
 // address: 0x2ad250

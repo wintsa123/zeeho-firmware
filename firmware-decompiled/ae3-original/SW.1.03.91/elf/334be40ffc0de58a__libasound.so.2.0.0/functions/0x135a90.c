@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_config_search_alias_hooks，不传入参数。
 // rea decompile_all
 // name: snd1_config_search_alias_hooks
 // address: 0x135a90

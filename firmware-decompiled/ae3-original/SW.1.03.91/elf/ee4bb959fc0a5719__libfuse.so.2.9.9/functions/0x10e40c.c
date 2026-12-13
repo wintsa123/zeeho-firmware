@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_get_context 的调用。
 // rea decompile_all
 // name: fuse_fs_chown
 // address: 0x10e40c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::_M_assign_aux<__gnu_cxx::__normal_iterator<short*,std::vector<short,std::allocator<short>>>>
 // address: 0x1ad4a0

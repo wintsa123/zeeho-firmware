@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillRule。
 // rea decompile_all
 // name: QPainterPath::fillRule
 // address: 0x1e4b40

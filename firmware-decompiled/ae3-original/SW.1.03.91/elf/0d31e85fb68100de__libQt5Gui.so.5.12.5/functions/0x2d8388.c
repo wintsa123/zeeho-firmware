@@ -1,3 +1,4 @@
+// 功能：Parser：解析 ElementName。
 // rea decompile_all
 // name: QCss::Parser::parseElementName
 // address: 0x2d8388

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (EC_METHOD *)&DAT_0034eee0 的值。
 // rea decompile_all
 // name: EC_GFp_nist_method
 // address: 0x2d7d38

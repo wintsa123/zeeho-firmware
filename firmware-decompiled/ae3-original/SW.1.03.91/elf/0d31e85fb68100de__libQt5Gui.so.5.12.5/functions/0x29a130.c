@@ -1,3 +1,4 @@
+// 功能：析构 QTextFormatCollection 对象。
 // rea decompile_all
 // name: QTextFormatCollection::~QTextFormatCollection
 // address: 0x29a130

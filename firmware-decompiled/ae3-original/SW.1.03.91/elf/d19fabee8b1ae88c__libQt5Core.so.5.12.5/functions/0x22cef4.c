@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：添加 HelpOption。
 // rea decompile_all
 // name: QCommandLineParser::addHelpOption
 // address: 0x22cef4

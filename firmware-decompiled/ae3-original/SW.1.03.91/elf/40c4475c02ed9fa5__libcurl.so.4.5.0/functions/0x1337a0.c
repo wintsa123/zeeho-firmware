@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_maprintf、strchr 的调用。
 // rea decompile_all
 // name: FUN_001337a0
 // address: 0x1337a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRectangle::updatePaintNode。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRectangle::updatePaintNode
 // address: 0x118060

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CH_DataTxSignalCallback 的调用。
 // rea decompile_all
 // name: SIGH_SignalSend
 // address: 0x4e1a50

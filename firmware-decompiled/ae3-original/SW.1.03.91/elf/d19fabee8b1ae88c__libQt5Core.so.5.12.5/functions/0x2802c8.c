@@ -1,3 +1,4 @@
+// 功能：QProcess：读取 ChannelMode。
 // rea decompile_all
 // name: QProcess::readChannelMode
 // address: 0x2802c8

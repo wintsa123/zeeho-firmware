@@ -1,3 +1,4 @@
+// 功能：QOpenGLFunctions_ES2：判断是否为 ContextCompatible。
 // rea decompile_all
 // name: QOpenGLFunctions_ES2::isContextCompatible
 // address: 0x3c05e4

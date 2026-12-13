@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspCrcUpdate，不传入参数。
 // rea decompile_all
 // name: CsrAbcspCrcUpdate
 // address: 0x10ca70

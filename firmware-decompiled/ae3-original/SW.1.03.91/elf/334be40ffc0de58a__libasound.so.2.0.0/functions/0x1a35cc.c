@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_card_info_sizeof、snd_card_next 的调用。
 // rea decompile_all
 // name: FUN_001a35cc
 // address: 0x1a35cc

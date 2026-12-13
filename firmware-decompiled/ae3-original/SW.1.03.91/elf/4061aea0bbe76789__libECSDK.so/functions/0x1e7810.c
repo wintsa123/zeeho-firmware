@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 HeartBeat。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleHeartBeat
 // address: 0x1e7810

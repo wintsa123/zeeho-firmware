@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_unregister_service_record，不传入参数。
 // rea decompile_all
 // name: dm_sm_unregister_service_record
 // address: 0x236fa0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_ndef_i2d、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: FUN_00185d14
 // address: 0x185d14

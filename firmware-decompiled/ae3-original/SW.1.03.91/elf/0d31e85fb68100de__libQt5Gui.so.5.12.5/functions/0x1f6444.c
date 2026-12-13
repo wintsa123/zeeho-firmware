@@ -1,3 +1,4 @@
+// 功能：构造 QGenericPlugin 对象。
 // rea decompile_all
 // name: QGenericPlugin::QGenericPlugin
 // address: 0x1f6444

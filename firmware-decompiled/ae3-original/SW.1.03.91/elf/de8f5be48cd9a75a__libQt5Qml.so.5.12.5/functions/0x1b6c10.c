@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：设置 数据。
 // rea decompile_all
 // name: QQmlTypeLoader::setData
 // address: 0x1b6c10

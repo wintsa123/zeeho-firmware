@@ -1,3 +1,4 @@
+// 功能：将调用转交给 goc_vendor_close，不传入参数。
 // rea decompile_all
 // name: goc_vendor_close
 // address: 0x10cf80

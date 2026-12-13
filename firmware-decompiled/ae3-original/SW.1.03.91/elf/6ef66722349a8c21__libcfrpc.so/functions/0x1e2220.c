@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__do_alloc_on_move<std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>
 // address: 0x1e2220

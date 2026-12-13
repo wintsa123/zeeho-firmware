@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::onRpcNotify
 // address: 0x27b6b4

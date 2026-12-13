@@ -1,3 +1,4 @@
+// 功能：QSGContext：创建 TextureFactoryFromImage。
 // rea decompile_all
 // name: QSGContext::createTextureFactoryFromImage
 // address: 0x27a520

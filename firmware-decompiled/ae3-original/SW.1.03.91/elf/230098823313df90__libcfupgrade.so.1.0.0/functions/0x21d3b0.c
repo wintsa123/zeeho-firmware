@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBootJumpRequestMsg。
 // rea decompile_all
 // name: SIFDevice::getBootJumpRequestMsg
 // address: 0x21d3b0

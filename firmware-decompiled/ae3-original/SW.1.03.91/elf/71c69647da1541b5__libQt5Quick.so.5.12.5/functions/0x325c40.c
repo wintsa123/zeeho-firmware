@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 DraggingHorizontally。
 // rea decompile_all
 // name: QQuickFlickable::isDraggingHorizontally
 // address: 0x325c40

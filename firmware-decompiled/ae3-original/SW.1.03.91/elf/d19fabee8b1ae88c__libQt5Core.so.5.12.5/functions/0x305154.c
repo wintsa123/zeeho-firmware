@@ -1,3 +1,4 @@
+// 功能：QCborStreamWriter：设置 Device。
 // rea decompile_all
 // name: QCborStreamWriter::setDevice
 // address: 0x305154

@@ -1,3 +1,4 @@
+// 功能：QImage：转换 ToFormat_helper。
 // rea decompile_all
 // name: QImage::convertToFormat_helper
 // address: 0x23ad04

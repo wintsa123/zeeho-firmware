@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、strcpy 的调用。
 // rea decompile_all
 // name: config_set_buildid
 // address: 0x130298

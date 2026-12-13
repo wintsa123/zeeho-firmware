@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV8Engine::registrationMutex。
 // rea decompile_all
 // name: <EXTERNAL>::QV8Engine::registrationMutex
 // address: 0x11d580

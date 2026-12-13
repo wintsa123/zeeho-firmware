@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSValue::equals。
 // rea decompile_all
 // name: <EXTERNAL>::QJSValue::equals
 // address: 0x20bfd0

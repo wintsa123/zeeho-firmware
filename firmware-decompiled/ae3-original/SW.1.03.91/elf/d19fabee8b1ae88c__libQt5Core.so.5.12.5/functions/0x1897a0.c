@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activateTimers。
 // rea decompile_all
 // name: QTimerInfoList::activateTimers
 // address: 0x1897a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::accessibleRoot。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::accessibleRoot
 // address: 0x185f10

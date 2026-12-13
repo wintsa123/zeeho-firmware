@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_v。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<mmi::notification::NotificationID2>::_M_v
 // address: 0x182670

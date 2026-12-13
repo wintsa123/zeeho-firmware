@@ -1,3 +1,4 @@
+// 功能：vector：在末尾添加元素。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::PackageBucketFileInfo,std::allocator<mmi::upgrade::PackageBucketFileInfo>>::push_back
 // address: 0x2b487c

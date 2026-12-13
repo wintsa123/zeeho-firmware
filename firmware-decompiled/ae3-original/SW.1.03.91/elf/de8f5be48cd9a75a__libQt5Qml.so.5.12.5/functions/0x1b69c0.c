@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyIndex。
 // rea decompile_all
 // name: QQmlPropertyPrivate::propertyIndex
 // address: 0x1b69c0

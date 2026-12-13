@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcFontRenderPrepare。
 // rea decompile_all
 // name: <EXTERNAL>::FcFontRenderPrepare
 // address: 0x4011f0

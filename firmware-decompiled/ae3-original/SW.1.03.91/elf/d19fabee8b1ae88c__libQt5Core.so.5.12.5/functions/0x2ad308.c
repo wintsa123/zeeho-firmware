@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractProxyModel::sourceModelChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002ad308
 // address: 0x2ad308

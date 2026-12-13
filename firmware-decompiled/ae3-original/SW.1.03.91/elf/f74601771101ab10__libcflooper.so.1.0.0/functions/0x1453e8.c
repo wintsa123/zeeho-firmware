@@ -1,3 +1,4 @@
+// 功能：list：移除指定元素。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::erase
 // address: 0x1453e8

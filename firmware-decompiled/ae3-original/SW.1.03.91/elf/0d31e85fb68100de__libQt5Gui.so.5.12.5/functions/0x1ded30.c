@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonObject::keys。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonObject::keys
 // address: 0x1ded30

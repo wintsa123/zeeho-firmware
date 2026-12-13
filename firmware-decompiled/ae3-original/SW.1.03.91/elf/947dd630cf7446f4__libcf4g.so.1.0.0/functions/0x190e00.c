@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::four_g::MaintainInfo>::shared_ptr<std::allocator<mmi::four_g::MaintainInfo>,mmi::four_g::MaintainInfo_const&>
 // address: 0x190e00

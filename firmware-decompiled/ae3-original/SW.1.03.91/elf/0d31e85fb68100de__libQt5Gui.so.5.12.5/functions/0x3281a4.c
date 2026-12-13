@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：绘制 Rects。
 // rea decompile_all
 // name: QBlitterPaintEngine::drawRects
 // address: 0x3281a4

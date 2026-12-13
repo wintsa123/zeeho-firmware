@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：重置 Bt。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::resetBt
 // address: 0x27af40

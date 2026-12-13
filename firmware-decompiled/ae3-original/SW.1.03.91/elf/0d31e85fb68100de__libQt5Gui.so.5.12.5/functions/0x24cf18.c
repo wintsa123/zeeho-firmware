@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBuffer::buffer 的调用。
 // rea decompile_all
 // name: QPicture::data
 // address: 0x24cf18

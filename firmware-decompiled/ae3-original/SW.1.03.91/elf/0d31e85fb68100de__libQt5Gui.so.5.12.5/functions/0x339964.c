@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 ClipRegion。
 // rea decompile_all
 // name: QPainter::setClipRegion
 // address: 0x339964

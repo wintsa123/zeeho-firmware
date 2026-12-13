@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blending。
 // rea decompile_all
 // name: QQuickShaderEffect::blending
 // address: 0x216390

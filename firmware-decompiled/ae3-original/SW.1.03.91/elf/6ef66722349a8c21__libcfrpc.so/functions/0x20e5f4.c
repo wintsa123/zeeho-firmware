@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 do_wait_for_usec 的调用。
 // rea decompile_all
 // name: asio::detail::null_event::wait_for_usec<asio::detail::conditionally_enabled_mutex::scoped_lock>
 // address: 0x20e5f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AEvent::getEventType、ECSDKFrameWork::ECSDKAPPManagerImpl::handlePlayCarTTS 的调用。
 // rea decompile_all
 // name: FUN_00154604
 // address: 0x154604

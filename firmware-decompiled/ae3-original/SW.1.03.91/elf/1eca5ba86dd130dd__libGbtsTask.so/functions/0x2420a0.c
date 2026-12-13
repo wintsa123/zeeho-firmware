@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattMessagePut，不传入参数。
 // rea decompile_all
 // name: CsrBtGattMessagePut
 // address: 0x2420a0

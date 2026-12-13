@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __pthread_get_minstack
 // address: 0x105b28

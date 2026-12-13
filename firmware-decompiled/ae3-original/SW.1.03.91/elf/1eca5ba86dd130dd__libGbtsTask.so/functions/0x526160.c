@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketUdpCloseReq 消息。
 // rea decompile_all
 // name: CsrIpSocketUdpCloseReqSer
 // address: 0x526160

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allowsInteraction。
 // rea decompile_all
 // name: QSessionManager::allowsInteraction
 // address: 0x1e3b20

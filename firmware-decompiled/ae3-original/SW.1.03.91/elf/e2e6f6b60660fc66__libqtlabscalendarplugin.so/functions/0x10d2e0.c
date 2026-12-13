@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::dropEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::dropEvent
 // address: 0x10d2e0

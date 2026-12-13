@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x100000000000 写入 this 偏移 0x28 处的操作。
 // rea decompile_all
 // name: QFontCache::clear
 // address: 0x26e794

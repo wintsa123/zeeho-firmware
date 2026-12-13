@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 maximumFlickVelocityChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::maximumFlickVelocityChanged
 // address: 0x36a02c

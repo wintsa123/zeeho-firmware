@@ -1,3 +1,4 @@
+// 功能：调用 CheckOdmlSuperIndexReader 并返回其结果。
 // rea decompile_all
 // name: CheckOdmlSuperIndexReader
 // address: 0x10d7b0

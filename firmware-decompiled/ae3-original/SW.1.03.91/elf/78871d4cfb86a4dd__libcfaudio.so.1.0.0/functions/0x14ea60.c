@@ -1,3 +1,4 @@
+// 功能：unordered_map：返回尾后迭代器。
 // rea decompile_all
 // name: std::unordered_map<int,std::pair<bool,int>,std::hash<int>,std::equal_to<int>,std::allocator<std::pair<int_const,std::pair<bool,int>>>>::end
 // address: 0x14ea60

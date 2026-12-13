@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderTargetChanged。
 // rea decompile_all
 // name: QQuickPaintedItem::renderTargetChanged
 // address: 0x2100d0

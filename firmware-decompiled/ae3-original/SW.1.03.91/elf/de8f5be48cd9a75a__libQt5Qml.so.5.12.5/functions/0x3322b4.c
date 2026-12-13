@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAnimationGroupJob::setUncontrolledAnimationFinishTime、QAbstractAnimationJob::stop 的调用。
 // rea decompile_all
 // name: QContinuingAnimationGroupJob::uncontrolledAnimationFinished
 // address: 0x3322b4

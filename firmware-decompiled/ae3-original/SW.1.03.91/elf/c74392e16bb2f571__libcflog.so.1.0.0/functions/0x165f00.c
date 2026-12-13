@@ -1,3 +1,4 @@
+// 功能：构造 HttpClient 对象。
 // rea decompile_all
 // name: mmi::log::HttpClient::HttpClient
 // address: 0x165f00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open64、blkid_new_probe 的调用。
 // rea decompile_all
 // name: blkid_new_probe_from_filename
 // address: 0x1113bc

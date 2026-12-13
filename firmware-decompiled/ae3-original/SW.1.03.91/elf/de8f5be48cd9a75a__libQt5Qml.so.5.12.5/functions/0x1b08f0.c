@@ -1,3 +1,4 @@
+// 功能：QQmlListModel：发出 ItemsChanged。
 // rea decompile_all
 // name: QQmlListModel::emitItemsChanged
 // address: 0x1b08f0

@@ -1,3 +1,4 @@
+// 功能：Message：查找 尺寸。
 // rea decompile_all
 // name: mmi::utils::Message::findSize
 // address: 0x13b960

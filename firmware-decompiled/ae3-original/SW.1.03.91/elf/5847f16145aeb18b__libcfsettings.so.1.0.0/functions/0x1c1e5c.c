@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：释放受管理的资源。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<mmi::settings::InstrumentUnitSetting>,std::allocator<mmi::utils::CFFuture<mmi::settings::InstrumentUnitSetting>>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
 // address: 0x1c1e5c

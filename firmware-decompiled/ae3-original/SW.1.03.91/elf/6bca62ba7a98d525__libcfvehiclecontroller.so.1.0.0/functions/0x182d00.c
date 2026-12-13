@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncSettingData，不传入参数。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::syncSettingData
 // address: 0x182d00

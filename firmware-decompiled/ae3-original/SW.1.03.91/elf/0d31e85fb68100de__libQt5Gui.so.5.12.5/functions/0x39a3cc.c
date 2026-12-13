@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLExtensionMatcher 对象。
 // rea decompile_all
 // name: QOpenGLExtensionMatcher::QOpenGLExtensionMatcher
 // address: 0x39a3cc

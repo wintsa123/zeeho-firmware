@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: RotatePicture180Degree
 // address: 0x10a0c4

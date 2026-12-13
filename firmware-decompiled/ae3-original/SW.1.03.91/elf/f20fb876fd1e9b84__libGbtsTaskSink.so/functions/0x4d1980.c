@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_amp_get_fc_type、dm_acl_callback_closed 的调用。
 // rea decompile_all
 // name: acl_af_disconnect
 // address: 0x4d1980

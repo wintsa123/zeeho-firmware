@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<bool,std::allocator<bool>>::size
 // address: 0x13eef0

@@ -1,3 +1,4 @@
+// 功能：构造 __shared_count 对象。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<mmi::cp::CpLooperHandler,std::allocator<mmi::cp::CpLooperHandler>,std::weak_ptr<mmi::cp::CpManager>&>
 // address: 0x223ca8

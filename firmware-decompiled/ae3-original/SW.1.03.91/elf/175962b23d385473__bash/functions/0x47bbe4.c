@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xmalloc。
 // rea decompile_all
 // name: strvec_create
 // address: 0x47bbe4

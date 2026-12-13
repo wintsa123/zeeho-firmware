@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _indexOrderOf、VectorImpl::insertAt 的调用。
 // rea decompile_all
 // name: android::SortedVectorImpl::add
 // address: 0x10c760

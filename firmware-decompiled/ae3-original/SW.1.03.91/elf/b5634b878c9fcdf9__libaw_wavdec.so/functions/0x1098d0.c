@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVget_bits1，不传入参数。
 // rea decompile_all
 // name: AudioWAVcheck_marker
 // address: 0x1098d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_cache_ops_lookup_safe、nl_cache_ops_put 的调用。
 // rea decompile_all
 // name: __nl_cache_mngt_require
 // address: 0x10edec

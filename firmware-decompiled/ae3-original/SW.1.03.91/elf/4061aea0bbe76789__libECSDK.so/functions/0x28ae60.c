@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mDNSv4AddrIsRFC1918
 // address: 0x28ae60

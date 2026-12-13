@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Client_gattSetEventMask。
 // rea decompile_all
 // name: <EXTERNAL>::Client_gattSetEventMask
 // address: 0x11b280

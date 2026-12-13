@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_add_enum。
 // rea decompile_all
 // name: tplg_add_enum_object
 // address: 0x1aacfc

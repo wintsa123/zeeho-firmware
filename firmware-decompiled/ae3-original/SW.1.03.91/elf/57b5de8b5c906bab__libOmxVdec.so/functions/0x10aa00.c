@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isInputPort、memcpy 的调用。
 // rea decompile_all
 // name: AwOmxVdecPortSetFormat
 // address: 0x10aa00

@@ -1,3 +1,4 @@
+// 功能：调用 strcpy 复制字符串。
 // rea decompile_all
 // name: android::CallbackNotifier::getWaterMarkMultiple
 // address: 0x14ac50

@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：发送 ThemeFeedback。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::sendThemeFeedback
 // address: 0x15b920

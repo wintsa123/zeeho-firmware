@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::utils::HttpResponseBinary_const&)>,std::allocator<std::function<void(mmi::utils::HttpResponseBinary_const&)>>>::size
 // address: 0x1dc1b8

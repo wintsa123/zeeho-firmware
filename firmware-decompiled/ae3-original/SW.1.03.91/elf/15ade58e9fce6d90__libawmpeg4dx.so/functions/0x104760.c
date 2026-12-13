@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4CheckIqisInEmpty。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4CheckIqisInEmpty
 // address: 0x104760

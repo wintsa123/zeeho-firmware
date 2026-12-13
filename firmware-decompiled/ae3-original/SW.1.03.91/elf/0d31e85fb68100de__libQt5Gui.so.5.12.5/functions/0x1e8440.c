@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_applicationName_noFallback。
 // rea decompile_all
 // name: <EXTERNAL>::qt_applicationName_noFallback
 // address: 0x1e8440

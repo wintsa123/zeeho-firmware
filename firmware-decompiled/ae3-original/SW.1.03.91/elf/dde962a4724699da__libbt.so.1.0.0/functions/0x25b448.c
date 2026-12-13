@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtPhoneClient 日志“RPC client is not available.”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtPhoneManagerClient::dialNumber
 // address: 0x25b448

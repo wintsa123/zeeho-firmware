@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Term。
 // rea decompile_all
 // name: QCss::Parser::parseTerm
 // address: 0x2da764

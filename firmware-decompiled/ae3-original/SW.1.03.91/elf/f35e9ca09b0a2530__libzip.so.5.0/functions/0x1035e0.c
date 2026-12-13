@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_source_tell_write，不传入参数。
 // rea decompile_all
 // name: zip_source_tell_write
 // address: 0x1035e0

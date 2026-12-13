@@ -1,3 +1,4 @@
+// 功能：new_allocator：释放已分配的存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Sp_counted_ptr_inplace<mmi::log::LogManagerClient,std::allocator<mmi::log::LogManagerClient>,(__gnu_cxx::_Lock_policy)2>>::deallocate
 // address: 0x167230

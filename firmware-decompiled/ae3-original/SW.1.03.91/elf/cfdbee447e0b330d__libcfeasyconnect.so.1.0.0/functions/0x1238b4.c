@@ -1,3 +1,4 @@
+// 功能：EasyConnectManagerClient：通知 WifiServiceStarted。
 // rea decompile_all
 // name: mmi::easy::EasyConnectManagerClient::notifyWifiServiceStarted
 // address: 0x1238b4

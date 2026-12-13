@@ -1,3 +1,4 @@
+// 功能：将调用转交给 append。
 // rea decompile_all
 // name: std::wstring::operator+=
 // address: 0x1f4a20

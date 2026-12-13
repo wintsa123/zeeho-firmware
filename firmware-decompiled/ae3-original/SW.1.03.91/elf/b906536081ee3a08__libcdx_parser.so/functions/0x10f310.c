@@ -1,3 +1,4 @@
+// 功能：调用 CdxMovRead 并返回其结果。
 // rea decompile_all
 // name: CdxMovRead
 // address: 0x10f310

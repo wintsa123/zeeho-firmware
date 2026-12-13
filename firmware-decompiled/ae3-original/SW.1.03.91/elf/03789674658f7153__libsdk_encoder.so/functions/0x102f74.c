@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_init、allocOpen 的调用。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::init
 // address: 0x102f74

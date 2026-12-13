@@ -1,3 +1,4 @@
+// 功能：QAbstractItemModel：移除 Columns。
 // rea decompile_all
 // name: QAbstractItemModel::removeColumns
 // address: 0x29934c

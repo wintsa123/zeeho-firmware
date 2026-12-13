@@ -1,3 +1,4 @@
+// 功能：判断是否为 hfp_actived。
 // rea decompile_all
 // name: is_hfp_actived
 // address: 0x302814

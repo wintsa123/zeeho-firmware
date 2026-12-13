@@ -1,3 +1,4 @@
+// 功能：QDir：添加 ResourceSearchPath。
 // rea decompile_all
 // name: QDir::addResourceSearchPath
 // address: 0x250bec

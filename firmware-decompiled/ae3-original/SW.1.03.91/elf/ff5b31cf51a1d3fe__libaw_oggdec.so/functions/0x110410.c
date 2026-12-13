@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGG_packet_release、AudioOGG_page_pageno 的调用。
 // rea decompile_all
 // name: FUN_00110410
 // address: 0x110410

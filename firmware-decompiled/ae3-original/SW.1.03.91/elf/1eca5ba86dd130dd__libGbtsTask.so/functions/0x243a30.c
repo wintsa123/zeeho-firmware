@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrDspmConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrDspmConverterInit
 // address: 0x243a30

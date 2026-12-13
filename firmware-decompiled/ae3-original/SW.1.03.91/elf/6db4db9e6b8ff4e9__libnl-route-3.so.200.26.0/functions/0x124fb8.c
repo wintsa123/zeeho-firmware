@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_is_bridge、__assert_fail 的调用。
 // rea decompile_all
 // name: rtnl_link_bridge_get_port_state
 // address: 0x124fb8

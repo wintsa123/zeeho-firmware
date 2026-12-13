@@ -1,3 +1,4 @@
+// 功能：将调用转交给 headerItemChanged。
 // rea decompile_all
 // name: QQuickItemView::headerItemChanged
 // address: 0x209c30

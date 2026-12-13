@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractTextDocumentLayout::anchorAt。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractTextDocumentLayout::anchorAt
 // address: 0x209ae0

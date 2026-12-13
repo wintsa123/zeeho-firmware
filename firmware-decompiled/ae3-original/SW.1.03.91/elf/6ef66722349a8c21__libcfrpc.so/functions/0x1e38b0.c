@@ -1,3 +1,4 @@
+// 功能：将调用转交给 listen。
 // rea decompile_all
 // name: asio::detail::socket_ops::listen
 // address: 0x1e38b0

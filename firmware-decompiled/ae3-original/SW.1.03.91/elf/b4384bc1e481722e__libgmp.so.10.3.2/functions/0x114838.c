@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度。
 // rea decompile_all
 // name: __gmpz_dump
 // address: 0x114838

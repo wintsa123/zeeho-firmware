@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrUtf16StrNICmp，不传入参数。
 // rea decompile_all
 // name: CsrUtf16StrNICmp
 // address: 0x236c10

@@ -1,3 +1,4 @@
+// 功能：QResource：判断是否为 Compressed。
 // rea decompile_all
 // name: QResource::isCompressed
 // address: 0x267b24

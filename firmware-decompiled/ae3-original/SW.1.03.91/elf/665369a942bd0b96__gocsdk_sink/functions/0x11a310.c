@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_regiter_voice_r_state。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_regiter_voice_r_state
 // address: 0x11a310

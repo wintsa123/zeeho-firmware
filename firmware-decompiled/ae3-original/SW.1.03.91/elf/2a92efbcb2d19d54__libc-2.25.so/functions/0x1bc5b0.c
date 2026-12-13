@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __xmknod 的调用。
 // rea decompile_all
 // name: mkfifo
 // address: 0x1bc5b0

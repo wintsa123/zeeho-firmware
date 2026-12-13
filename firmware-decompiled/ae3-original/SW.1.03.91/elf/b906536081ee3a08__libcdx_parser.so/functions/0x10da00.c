@@ -1,3 +1,4 @@
+// 功能：调用 AsfPsrCoreIoctrl 并返回其结果。
 // rea decompile_all
 // name: AsfPsrCoreIoctrl
 // address: 0x10da00

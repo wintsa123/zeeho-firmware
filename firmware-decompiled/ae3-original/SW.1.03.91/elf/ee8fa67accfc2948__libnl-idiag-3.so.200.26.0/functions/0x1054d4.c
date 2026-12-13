@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_put 的调用。
 // rea decompile_all
 // name: FUN_001054d4
 // address: 0x1054d4

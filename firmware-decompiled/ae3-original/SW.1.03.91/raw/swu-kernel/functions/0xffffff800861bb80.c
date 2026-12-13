@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CARRY8、SUB86 的调用。
 // rea decompile_all
 // name: FUN_ffffff800861bb80
 // address: 0xffffff800861bb80

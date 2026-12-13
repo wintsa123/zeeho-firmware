@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcre_compile2。
 // rea decompile_all
 // name: pcre_compile
 // address: 0x109e88

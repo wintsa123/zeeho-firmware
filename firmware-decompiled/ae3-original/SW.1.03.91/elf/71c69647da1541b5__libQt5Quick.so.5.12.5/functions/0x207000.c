@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlError::setObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlError::setObject
 // address: 0x207000

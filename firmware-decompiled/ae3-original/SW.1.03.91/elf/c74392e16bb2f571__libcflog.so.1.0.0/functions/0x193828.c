@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<mmi::mmi_error_t>,std::allocator<mmi::utils::CFFuture<mmi::mmi_error_t>>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<std::shared_ptr<mmi::utils::CFSharedState<mmi::mmi_error_t>>&>
 // address: 0x193828

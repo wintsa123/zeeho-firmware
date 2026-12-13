@@ -1,3 +1,4 @@
+// 功能：QScreen：判断是否为 Portrait。
 // rea decompile_all
 // name: QScreen::isPortrait
 // address: 0x225c64

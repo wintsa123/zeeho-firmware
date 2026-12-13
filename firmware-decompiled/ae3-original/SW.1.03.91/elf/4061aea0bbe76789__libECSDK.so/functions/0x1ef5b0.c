@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_remove_reference。
 // rea decompile_all
 // name: std::locale::facet::_M_remove_reference
 // address: 0x1ef5b0

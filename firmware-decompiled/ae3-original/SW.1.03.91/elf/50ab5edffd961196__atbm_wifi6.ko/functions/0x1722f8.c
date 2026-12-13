@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_get_sta_wifi_connect_status 的调用。
 // rea decompile_all
 // name: atbm_internal_wsm_set_beacon_loss_cnt
 // address: 0x1722f8

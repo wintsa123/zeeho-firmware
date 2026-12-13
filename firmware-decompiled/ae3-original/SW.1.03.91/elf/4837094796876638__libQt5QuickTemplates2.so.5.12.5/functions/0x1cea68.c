@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeView：判断是否为 Horizontal。
 // rea decompile_all
 // name: QQuickSwipeView::isHorizontal
 // address: 0x1cea68

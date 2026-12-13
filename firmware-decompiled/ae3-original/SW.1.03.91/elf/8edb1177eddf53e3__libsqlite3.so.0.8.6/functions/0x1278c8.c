@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001278a0。
 // rea decompile_all
 // name: sqlite3_result_int
 // address: 0x1278c8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRect::intersects。
 // rea decompile_all
 // name: <EXTERNAL>::QRect::intersects
 // address: 0x1e8400

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmSendDeviceUnderTestComplete 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciDeviceUnderTestCompleteHandler
 // address: 0x3ea230

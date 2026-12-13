@@ -1,3 +1,4 @@
+// 功能：ECAudioPlayManage：处理 Stop 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayManage::onStop
 // address: 0x13e988

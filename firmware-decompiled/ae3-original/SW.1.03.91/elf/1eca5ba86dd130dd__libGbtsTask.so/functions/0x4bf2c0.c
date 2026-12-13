@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_amp_get_fc_type 的调用。
 // rea decompile_all
 // name: dm_hci_handle_completed_packets
 // address: 0x4bf2c0

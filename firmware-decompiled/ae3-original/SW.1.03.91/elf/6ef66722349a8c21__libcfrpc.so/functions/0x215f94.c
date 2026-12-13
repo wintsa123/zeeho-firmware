@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__detail::_List_node_base::_M_hook、_M_inc_size 的调用。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::_M_insert<mmi::utils::PendingData&>
 // address: 0x215f94

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDateTime::isValid、QVariant::QVariant 的调用。
 // rea decompile_all
 // name: QLocale::toString
 // address: 0x1e5c6c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformFontDatabase::fontEngineMulti。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformFontDatabase::fontEngineMulti
 // address: 0x11bbc0

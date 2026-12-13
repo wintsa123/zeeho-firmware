@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickIcon::operator=。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickIcon::operator=
 // address: 0x1198f0

@@ -1,3 +1,4 @@
+// 功能：析构 QQuickSpriteEngine 对象。
 // rea decompile_all
 // name: QQuickSpriteEngine::~QQuickSpriteEngine
 // address: 0x3866a0

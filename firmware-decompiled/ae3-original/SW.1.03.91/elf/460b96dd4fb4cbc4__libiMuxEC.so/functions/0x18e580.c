@@ -1,3 +1,4 @@
+// 功能：调用 a2i_GENERAL_NAME 并返回其结果。
 // rea decompile_all
 // name: a2i_GENERAL_NAME
 // address: 0x18e580

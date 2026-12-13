@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getOTAPort。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::getOTAPort
 // address: 0x1e5d90

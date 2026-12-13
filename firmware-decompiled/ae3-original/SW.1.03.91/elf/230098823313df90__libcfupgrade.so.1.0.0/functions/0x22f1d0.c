@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::vector<S19Segment,std::allocator<S19Segment>>>
 // address: 0x22f1d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、SXNET_new 的调用。
 // rea decompile_all
 // name: SXNET_add_id_INTEGER
 // address: 0x28e758

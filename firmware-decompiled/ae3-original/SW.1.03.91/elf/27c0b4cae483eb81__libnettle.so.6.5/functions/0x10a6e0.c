@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
 // rea decompile_all
 // name: nettle_arctwo_set_key_ekb
 // address: 0x10a6e0

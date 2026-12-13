@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asStringRef。
 // rea decompile_all
 // name: QmlIR::IRBuilder::asStringRef
 // address: 0x1ad270

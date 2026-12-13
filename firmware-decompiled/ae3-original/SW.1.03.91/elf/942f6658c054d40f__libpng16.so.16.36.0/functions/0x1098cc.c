@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_error、png_warning 的调用。
 // rea decompile_all
 // name: FUN_001098cc
 // address: 0x1098cc

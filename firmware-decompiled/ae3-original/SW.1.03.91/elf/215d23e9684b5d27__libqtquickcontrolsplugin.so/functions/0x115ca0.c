@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlEngine::importPathList。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlEngine::importPathList
 // address: 0x115ca0

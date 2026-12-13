@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::setWordSpacing。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::setWordSpacing
 // address: 0x20eae0

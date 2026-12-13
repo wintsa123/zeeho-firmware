@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceUpgrade 日志“Rolling back Flash...”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::rollback
 // address: 0x2bc620

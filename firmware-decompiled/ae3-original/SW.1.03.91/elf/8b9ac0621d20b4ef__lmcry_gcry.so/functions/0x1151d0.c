@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qqueueSetbSaveOnShutdown，不传入参数。
 // rea decompile_all
 // name: qqueueSetbSaveOnShutdown
 // address: 0x1151d0

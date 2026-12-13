@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rootNode。
 // rea decompile_all
 // name: QSGAbstractRenderer::rootNode
 // address: 0x20fe10

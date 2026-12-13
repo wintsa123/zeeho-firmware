@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_0071d9d0 是否为空。
 // rea decompile_all
 // name: ap_send_ancs_init
 // address: 0x5559d0

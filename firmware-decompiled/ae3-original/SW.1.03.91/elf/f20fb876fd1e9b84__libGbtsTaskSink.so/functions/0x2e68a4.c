@@ -1,3 +1,4 @@
+// 功能：判断是否为 AnyLinkActive。
 // rea decompile_all
 // name: isAnyLinkActive
 // address: 0x2e68a4

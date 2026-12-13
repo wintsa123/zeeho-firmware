@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightedChanged。
 // rea decompile_all
 // name: QQuickMenuItem::highlightedChanged
 // address: 0x188040

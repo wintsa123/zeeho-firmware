@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libconfig_yylex，不传入参数。
 // rea decompile_all
 // name: libconfig_yylex
 // address: 0x1032d0

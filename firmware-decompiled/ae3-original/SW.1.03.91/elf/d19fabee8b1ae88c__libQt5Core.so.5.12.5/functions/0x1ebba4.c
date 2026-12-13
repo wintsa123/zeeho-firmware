@@ -1,3 +1,4 @@
+// 功能：QMessageAuthenticationCode：添加 数据。
 // rea decompile_all
 // name: QMessageAuthenticationCode::addData
 // address: 0x1ebba4

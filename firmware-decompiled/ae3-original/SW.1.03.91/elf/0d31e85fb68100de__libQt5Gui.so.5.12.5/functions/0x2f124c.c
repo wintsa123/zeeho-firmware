@@ -1,3 +1,4 @@
+// 功能：QBrush：设置 Style。
 // rea decompile_all
 // name: QBrush::setStyle
 // address: 0x2f124c

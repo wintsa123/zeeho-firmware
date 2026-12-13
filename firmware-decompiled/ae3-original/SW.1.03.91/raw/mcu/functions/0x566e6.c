@@ -1,3 +1,4 @@
+// 功能：从第二个参数的偏移 0x28、0x2c 和 0x30 处复制两个 32 位字段及一个 16 位字段至输出区。
 // rea decompile_all
 // name: FUN_000566e6
 // address: 0x566e6

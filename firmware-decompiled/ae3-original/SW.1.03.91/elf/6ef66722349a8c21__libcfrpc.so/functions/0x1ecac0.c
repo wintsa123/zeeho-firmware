@@ -1,3 +1,4 @@
+// 功能：将调用转交给 join。
 // rea decompile_all
 // name: asio::detail::posix_thread::join
 // address: 0x1ecac0

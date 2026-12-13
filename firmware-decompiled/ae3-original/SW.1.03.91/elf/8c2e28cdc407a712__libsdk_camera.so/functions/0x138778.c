@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、android::String8::String8 的调用。
 // rea decompile_all
 // name: android::CameraParameters::set
 // address: 0x138778

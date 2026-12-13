@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recoverFromError，不传入参数。
 // rea decompile_all
 // name: Json::OurReader::recoverFromError
 // address: 0x18e970

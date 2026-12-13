@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pcap_tstamp_type_val_to_name
 // address: 0x10eaf4

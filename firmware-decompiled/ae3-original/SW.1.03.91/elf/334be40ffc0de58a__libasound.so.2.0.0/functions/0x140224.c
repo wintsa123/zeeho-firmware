@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_copy、snd_config_test_id 的调用。
 // rea decompile_all
 // name: snd_func_private_pcm_subdevice
 // address: 0x140224

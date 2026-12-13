@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 accelerationChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::accelerationChanged
 // address: 0x130adc

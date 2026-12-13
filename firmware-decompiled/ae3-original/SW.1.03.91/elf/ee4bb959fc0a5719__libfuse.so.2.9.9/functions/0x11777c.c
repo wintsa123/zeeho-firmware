@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open64、close 的调用。
 // rea decompile_all
 // name: fuse_mount
 // address: 0x11777c

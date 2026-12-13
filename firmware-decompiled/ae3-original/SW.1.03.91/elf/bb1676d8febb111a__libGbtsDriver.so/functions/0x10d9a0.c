@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_bt_vendor_send_ssp_cmd，不传入参数。
 // rea decompile_all
 // name: driver_bt_vendor_send_ssp_cmd
 // address: 0x10d9a0

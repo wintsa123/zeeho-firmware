@@ -1,3 +1,4 @@
+// 功能：将调用转交给 destroyed。
 // rea decompile_all
 // name: QObject::destroyed
 // address: 0x18ca90

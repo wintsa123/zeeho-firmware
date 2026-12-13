@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureQObjectWrapper。
 // rea decompile_all
 // name: QQmlVMEMetaObject::ensureQObjectWrapper
 // address: 0x1b3710

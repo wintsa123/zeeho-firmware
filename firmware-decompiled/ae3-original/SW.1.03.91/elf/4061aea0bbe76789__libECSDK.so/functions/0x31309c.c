@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECSDK_MARKUP::x_AddResult、operator_new__ 的调用。
 // rea decompile_all
 // name: FUN_0031309c
 // address: 0x31309c

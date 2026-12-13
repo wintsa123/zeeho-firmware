@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00184ff0。
 // rea decompile_all
 // name: wcstold_l
 // address: 0x186f08

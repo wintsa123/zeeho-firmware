@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfCleanup_queue，不传入参数。
 // rea decompile_all
 // name: CsrBtHfCleanup_queue
 // address: 0x240690

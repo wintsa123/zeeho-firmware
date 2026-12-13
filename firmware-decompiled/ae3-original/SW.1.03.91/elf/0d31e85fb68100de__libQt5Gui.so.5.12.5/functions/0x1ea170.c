@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertExternalFunctions。
 // rea decompile_all
 // name: QOpenGLContext::insertExternalFunctions
 // address: 0x1ea170

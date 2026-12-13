@@ -1,3 +1,4 @@
+// 功能：调用 MWClose 并返回其结果。
 // rea decompile_all
 // name: MWClose
 // address: 0x11fc20

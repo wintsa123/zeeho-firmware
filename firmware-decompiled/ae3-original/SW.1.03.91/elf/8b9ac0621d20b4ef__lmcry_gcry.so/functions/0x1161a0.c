@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ochPrintList，不传入参数。
 // rea decompile_all
 // name: ochPrintList
 // address: 0x1161a0

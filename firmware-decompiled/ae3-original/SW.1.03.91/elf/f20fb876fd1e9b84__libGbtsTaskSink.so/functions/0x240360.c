@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_dlc_release，不传入参数。
 // rea decompile_all
 // name: rfc_dlc_release
 // address: 0x240360

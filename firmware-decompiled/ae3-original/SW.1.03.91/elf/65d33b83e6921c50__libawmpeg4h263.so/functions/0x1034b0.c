@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4CheckVEFree。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4CheckVEFree
 // address: 0x1034b0

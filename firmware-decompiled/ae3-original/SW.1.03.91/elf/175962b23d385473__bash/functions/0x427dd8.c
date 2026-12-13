@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc 的调用。
 // rea decompile_all
 // name: alloc_word_desc
 // address: 0x427dd8

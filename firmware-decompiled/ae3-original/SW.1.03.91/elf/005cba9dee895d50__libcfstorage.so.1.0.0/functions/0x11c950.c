@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _ 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__stoa<long,long,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_long*,int)::_Range_chk::_S_chk(long,std::integral_constant<bool,false>)
 // address: 0x11c950

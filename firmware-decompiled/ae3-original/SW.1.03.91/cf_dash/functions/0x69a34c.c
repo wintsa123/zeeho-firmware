@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicPage::progressTextChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069a34c
 // address: 0x69a34c

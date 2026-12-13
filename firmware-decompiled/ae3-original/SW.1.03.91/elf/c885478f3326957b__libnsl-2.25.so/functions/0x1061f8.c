@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nis_local_directory、strlen 的调用。
 // rea decompile_all
 // name: nis_getnames
 // address: 0x1061f8

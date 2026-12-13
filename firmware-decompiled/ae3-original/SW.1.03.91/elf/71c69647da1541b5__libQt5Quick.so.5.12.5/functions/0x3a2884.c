@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath::QPainterPath、QBrush::QBrush 的调用。
 // rea decompile_all
 // name: FUN_003a2884
 // address: 0x3a2884

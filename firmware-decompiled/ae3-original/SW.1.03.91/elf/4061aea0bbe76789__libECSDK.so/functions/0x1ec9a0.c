@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _Rb_tree_increment。
 // rea decompile_all
 // name: std::_Rb_tree_increment
 // address: 0x1ec9a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、__pthread_current_priority 的调用。
 // rea decompile_all
 // name: __pthread_mutex_cond_lock_full
 // address: 0x10ad00

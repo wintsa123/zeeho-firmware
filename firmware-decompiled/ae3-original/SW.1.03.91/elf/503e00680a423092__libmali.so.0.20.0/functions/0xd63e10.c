@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见移动可重叠的内存区间、复制指定字节数的内存的操作。
 // rea decompile_all
 // name: FUN_00d63e10
 // address: 0xd63e10

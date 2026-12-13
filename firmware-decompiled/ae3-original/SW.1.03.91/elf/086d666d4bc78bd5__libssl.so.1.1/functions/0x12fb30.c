@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free、SSL_CTX_set0_CA_list 的调用。
 // rea decompile_all
 // name: SSL_CONF_CTX_finish
 // address: 0x12fb30

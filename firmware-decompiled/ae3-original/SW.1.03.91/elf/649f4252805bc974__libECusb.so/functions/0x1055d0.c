@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libusb_ref_device、usbi_log 的调用。
 // rea decompile_all
 // name: discovered_devs_append
 // address: 0x1055d0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::audio::mmi_scontrol_name。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::audio::mmi_scontrol_name
 // address: 0x14d4c0

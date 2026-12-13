@@ -1,3 +1,4 @@
+// 功能：读取 ColdStartFile。
 // rea decompile_all
 // name: readColdStartFile
 // address: 0x106ec8

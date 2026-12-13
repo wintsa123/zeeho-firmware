@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromTheme。
 // rea decompile_all
 // name: QIcon::fromTheme
 // address: 0x1ecad0

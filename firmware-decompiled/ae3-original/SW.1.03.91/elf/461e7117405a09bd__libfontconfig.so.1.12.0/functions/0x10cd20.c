@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_001453e8 的操作。
 // rea decompile_all
 // name: FcConfigEnableHome
 // address: 0x10cd20

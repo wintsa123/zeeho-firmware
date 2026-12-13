@@ -1,3 +1,4 @@
+// 功能：将调用转交给 styleName，不传入参数。
 // rea decompile_all
 // name: QFont::styleName
 // address: 0x1ea9a0

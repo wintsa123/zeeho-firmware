@@ -1,3 +1,4 @@
+// 功能：返回表达式 (COMP_METHOD *)&DAT_0035b0f0 的值。
 // rea decompile_all
 // name: COMP_zlib
 // address: 0x27bd68

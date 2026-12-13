@@ -1,3 +1,4 @@
+// 功能：wfilebuf：交换对象内容。
 // rea decompile_all
 // name: std::wfilebuf::swap
 // address: 0x20f444

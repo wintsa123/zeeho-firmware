@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、up 的调用。
 // rea decompile_all
 // name: wsm_oper_unlock
 // address: 0x151a38

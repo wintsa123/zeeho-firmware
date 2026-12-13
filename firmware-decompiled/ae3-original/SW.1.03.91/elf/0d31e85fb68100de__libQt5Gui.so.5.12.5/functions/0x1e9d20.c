@@ -1,3 +1,4 @@
+// 功能：QTextCursor：清除 Selection。
 // rea decompile_all
 // name: QTextCursor::clearSelection
 // address: 0x1e9d20

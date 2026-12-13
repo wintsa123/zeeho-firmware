@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、memcpy 的调用。
 // rea decompile_all
 // name: gnutls_session_set_id
 // address: 0x14a8a8

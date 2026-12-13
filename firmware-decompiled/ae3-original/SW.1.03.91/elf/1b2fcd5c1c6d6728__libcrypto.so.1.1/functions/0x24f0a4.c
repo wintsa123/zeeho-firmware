@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RSA_PSS_PARAMS_new、ASN1_INTEGER_new 的调用。
 // rea decompile_all
 // name: FUN_0024f0a4
 // address: 0x24f0a4

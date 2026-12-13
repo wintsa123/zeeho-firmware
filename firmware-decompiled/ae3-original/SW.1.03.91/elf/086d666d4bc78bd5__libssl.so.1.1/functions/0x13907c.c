@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_SESSION_up_ref、CRYPTO_THREAD_write_lock 的调用。
 // rea decompile_all
 // name: SSL_CTX_add_session
 // address: 0x13907c

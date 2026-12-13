@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wstring::data、wstring::size 的调用。
 // rea decompile_all
 // name: std::operator<<
 // address: 0x1f8624

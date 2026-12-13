@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：设置 Layout。
 // rea decompile_all
 // name: QTextDocumentPrivate::setLayout
 // address: 0x2aae74

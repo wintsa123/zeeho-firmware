@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusPolicyChanged。
 // rea decompile_all
 // name: QQuickControl::focusPolicyChanged
 // address: 0x189890

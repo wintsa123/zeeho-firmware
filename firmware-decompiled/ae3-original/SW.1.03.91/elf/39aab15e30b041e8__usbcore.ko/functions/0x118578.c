@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__wake_up 的调用。
 // rea decompile_all
 // name: FUN_00118578
 // address: 0x118578

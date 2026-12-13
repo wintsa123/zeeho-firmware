@@ -1,3 +1,4 @@
+// 功能：调用 iniparser_getnsec 并返回其结果。
 // rea decompile_all
 // name: iniparser_getnsec
 // address: 0x101c10

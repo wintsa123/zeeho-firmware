@@ -1,3 +1,4 @@
+// 功能：调用 X509V3_parse_list 并返回其结果。
 // rea decompile_all
 // name: X509V3_parse_list
 // address: 0x199a20

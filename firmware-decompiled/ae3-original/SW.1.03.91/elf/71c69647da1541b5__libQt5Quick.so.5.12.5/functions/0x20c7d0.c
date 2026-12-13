@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：添加 TransitionChanged。
 // rea decompile_all
 // name: QQuickItemView::addTransitionChanged
 // address: 0x20c7d0

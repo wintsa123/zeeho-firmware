@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、snd1_interval_refine_max 的调用。
 // rea decompile_all
 // name: _snd_pcm_hw_param_set_max
 // address: 0x161e68

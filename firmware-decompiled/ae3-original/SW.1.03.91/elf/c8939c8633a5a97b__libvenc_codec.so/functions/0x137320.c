@@ -1,3 +1,4 @@
+// 功能：写入 MBLayerPSlice。
 // rea decompile_all
 // name: writeMBLayerPSlice
 // address: 0x137320

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 is_ble_hid_by_addr。
 // rea decompile_all
 // name: <EXTERNAL>::is_ble_hid_by_addr
 // address: 0x119ea0

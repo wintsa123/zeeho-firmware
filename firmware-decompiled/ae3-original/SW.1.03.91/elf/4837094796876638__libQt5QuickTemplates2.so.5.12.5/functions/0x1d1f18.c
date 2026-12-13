@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControlPrivate::parentPalette、QPalette 的调用。
 // rea decompile_all
 // name: FUN_001d1f18
 // address: 0x1d1f18

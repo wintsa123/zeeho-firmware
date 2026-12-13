@@ -1,3 +1,4 @@
+// 功能：vector：移除指定元素。
 // rea decompile_all
 // name: std::vector<unsigned_int,std::allocator<unsigned_int>>::erase
 // address: 0x1a99a0

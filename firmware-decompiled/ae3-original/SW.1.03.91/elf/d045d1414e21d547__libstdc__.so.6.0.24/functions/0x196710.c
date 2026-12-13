@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pptr。
 // rea decompile_all
 // name: std::wstreambuf::pptr
 // address: 0x196710

@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 0x20 的值。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>,std::_Select1st<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>>::_M_rightmost
 // address: 0x173c00

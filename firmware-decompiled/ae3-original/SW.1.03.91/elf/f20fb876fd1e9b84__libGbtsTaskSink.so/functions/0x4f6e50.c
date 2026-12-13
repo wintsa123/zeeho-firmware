@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 timer_cancel、CsrPmemFree 的调用。
 // rea decompile_all
 // name: rfc_timer_cancel
 // address: 0x4f6e50

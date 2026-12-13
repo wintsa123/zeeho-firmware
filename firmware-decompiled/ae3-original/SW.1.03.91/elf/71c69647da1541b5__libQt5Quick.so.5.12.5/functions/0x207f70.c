@@ -1,3 +1,4 @@
+// 功能：将调用转交给 radius。
 // rea decompile_all
 // name: QQuickRectangle::radius
 // address: 0x207f70

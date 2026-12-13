@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QKeyMapper::instance 的调用。
 // rea decompile_all
 // name: FUN_00220e60
 // address: 0x220e60

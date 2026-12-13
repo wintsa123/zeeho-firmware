@@ -1,3 +1,4 @@
+// 功能：析构 CFSharedState 对象。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>::~CFSharedState
 // address: 0x234900

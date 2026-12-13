@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFileInfo::setFile。
 // rea decompile_all
 // name: FUN_0025d67c
 // address: 0x25d67c

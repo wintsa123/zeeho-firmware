@@ -1,3 +1,4 @@
+// 功能：解引用 __normal_iterator 以访问所指对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator*
 // address: 0x1fc50c

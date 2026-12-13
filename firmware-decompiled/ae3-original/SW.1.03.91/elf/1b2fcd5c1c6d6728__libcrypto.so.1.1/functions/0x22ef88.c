@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_die 的调用。
 // rea decompile_all
 // name: FUN_0022ef88
 // address: 0x22ef88

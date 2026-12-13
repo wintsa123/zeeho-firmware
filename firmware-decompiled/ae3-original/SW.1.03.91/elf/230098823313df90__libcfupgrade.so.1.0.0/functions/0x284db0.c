@@ -1,3 +1,4 @@
+// 功能：vector：按下标访问元素。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::PackageBucketFileInfo,std::allocator<mmi::upgrade::PackageBucketFileInfo>>::operator[]
 // address: 0x284db0

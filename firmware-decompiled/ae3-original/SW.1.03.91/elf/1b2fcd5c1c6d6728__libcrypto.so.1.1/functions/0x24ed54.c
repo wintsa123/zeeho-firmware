@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_ALGOR_get0、OBJ_obj2nid 的调用。
 // rea decompile_all
 // name: FUN_0024ed54
 // address: 0x24ed54

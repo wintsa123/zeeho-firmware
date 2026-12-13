@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 0x7c。
 // rea decompile_all
 // name: glob_patscan
 // address: 0x476aec

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcConfigSetSysRoot。
 // rea decompile_all
 // name: <EXTERNAL>::FcConfigSetSysRoot
 // address: 0x4016d0

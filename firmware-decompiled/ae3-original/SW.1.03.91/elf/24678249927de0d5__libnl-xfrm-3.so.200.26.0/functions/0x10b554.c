@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_put 的调用。
 // rea decompile_all
 // name: xfrmnl_sel_put
 // address: 0x10b554

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_dequeue_prim，不传入参数。
 // rea decompile_all
 // name: rfc_dequeue_prim
 // address: 0x23f9e0

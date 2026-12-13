@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 a2dp_start_stream。
 // rea decompile_all
 // name: <EXTERNAL>::a2dp_start_stream
 // address: 0x119d00

@@ -1,3 +1,4 @@
+// 功能：QImage：创建 AlphaMask。
 // rea decompile_all
 // name: QImage::createAlphaMask
 // address: 0x23af1c

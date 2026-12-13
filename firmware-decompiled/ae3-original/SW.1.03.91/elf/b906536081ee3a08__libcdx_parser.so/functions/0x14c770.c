@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AviReaderCloseFile、AviReleaseDataChunkBuf 的调用。
 // rea decompile_all
 // name: AviClose
 // address: 0x14c770

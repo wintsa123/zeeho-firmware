@@ -1,3 +1,4 @@
+// 功能：注册 send_device_rssi。
 // rea decompile_all
 // name: register_send_device_rssi
 // address: 0x333d20

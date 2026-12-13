@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setDown。
 // rea decompile_all
 // name: QQuickAbstractButton::setDown
 // address: 0x189040

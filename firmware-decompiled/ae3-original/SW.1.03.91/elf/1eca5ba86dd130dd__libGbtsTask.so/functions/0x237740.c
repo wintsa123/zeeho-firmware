@@ -1,3 +1,4 @@
+// 功能：处理 AvStreamMtuSizeInd。
 // rea decompile_all
 // name: handleAvStreamMtuSizeInd
 // address: 0x237740

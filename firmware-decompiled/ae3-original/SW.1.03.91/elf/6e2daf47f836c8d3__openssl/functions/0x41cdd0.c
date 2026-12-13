@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OSSL_STORE_LOADER_get0_scheme。
 // rea decompile_all
 // name: <EXTERNAL>::OSSL_STORE_LOADER_get0_scheme
 // address: 0x41cdd0

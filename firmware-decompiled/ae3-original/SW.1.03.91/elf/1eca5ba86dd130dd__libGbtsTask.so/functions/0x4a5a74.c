@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScLeSecurityInd 消息。
 // rea decompile_all
 // name: CsrBtScLeSecurityIndSer
 // address: 0x4a5a74

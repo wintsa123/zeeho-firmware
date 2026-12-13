@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_extract_via_format，不传入参数。
 // rea decompile_all
 // name: std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_extract_via_format
 // address: 0x194de0

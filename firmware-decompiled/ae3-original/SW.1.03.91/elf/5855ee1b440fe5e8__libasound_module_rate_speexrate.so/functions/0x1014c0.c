@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00101380，不传入参数。
 // rea decompile_all
 // name: _snd_pcm_rate_speexrate_open
 // address: 0x1014c0

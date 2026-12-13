@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ancs_gattAddPrimaryService_128，不传入参数。
 // rea decompile_all
 // name: ancs_gattAddPrimaryService_128
 // address: 0x239500

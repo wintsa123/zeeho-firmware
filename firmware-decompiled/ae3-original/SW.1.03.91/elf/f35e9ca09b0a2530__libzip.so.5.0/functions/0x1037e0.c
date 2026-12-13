@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 crc32。
 // rea decompile_all
 // name: <EXTERNAL>::crc32
 // address: 0x1037e0

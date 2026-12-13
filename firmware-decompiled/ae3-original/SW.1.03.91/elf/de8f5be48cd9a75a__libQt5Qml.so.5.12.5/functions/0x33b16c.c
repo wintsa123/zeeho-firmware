@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlInstanceModel::initItem 的调用。
 // rea decompile_all
 // name: FUN_0033b16c
 // address: 0x33b16c

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x34) 的值。
 // rea decompile_all
 // name: QQmlIncubator::incubationMode
 // address: 0x2d1e44

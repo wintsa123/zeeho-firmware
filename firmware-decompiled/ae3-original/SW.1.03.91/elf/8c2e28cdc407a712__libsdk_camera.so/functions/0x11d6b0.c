@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RecordCamera::setVideoEncParm。
 // rea decompile_all
 // name: <EXTERNAL>::RecordCamera::setVideoEncParm
 // address: 0x11d6b0

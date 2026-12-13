@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExecutionEngine::newString、operator_new__ 的调用。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::linkToEngine
 // address: 0x1d3a94

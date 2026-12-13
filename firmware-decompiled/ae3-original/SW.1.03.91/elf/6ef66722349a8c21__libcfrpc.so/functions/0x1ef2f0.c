@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::execution_context::allocator_impl<std::allocator<void>>>::destroy<asio::execution_context::allocator_impl<std::allocator<void>>>
 // address: 0x1ef2f0

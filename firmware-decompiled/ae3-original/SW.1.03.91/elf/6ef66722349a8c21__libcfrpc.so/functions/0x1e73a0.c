@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::weak_ptr<mmi::utils::ICFRpcClientListener>*,std::weak_ptr<mmi::utils::ICFRpcClientListener>*,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>
 // address: 0x1e73a0

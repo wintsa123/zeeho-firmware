@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUint32Ser 的调用。
 // rea decompile_all
 // name: iacPartSerialise
 // address: 0x473158

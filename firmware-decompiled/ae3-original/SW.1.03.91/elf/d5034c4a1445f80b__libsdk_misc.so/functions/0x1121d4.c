@@ -1,3 +1,4 @@
+// 功能：析构 Thread 对象。
 // rea decompile_all
 // name: android::Thread::~Thread
 // address: 0x1121d4

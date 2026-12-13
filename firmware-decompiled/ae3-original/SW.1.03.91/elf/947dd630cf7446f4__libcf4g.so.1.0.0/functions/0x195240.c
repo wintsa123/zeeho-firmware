@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::four_g::FourGManagerRpcClientListener>>::construct<mmi::four_g::FourGManagerRpcClientListener,mmi::four_g::FourGManager*>
 // address: 0x195240

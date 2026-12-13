@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_transform_init_translate、pixman_transform_multiply 的调用。
 // rea decompile_all
 // name: pixman_transform_translate
 // address: 0x13af08

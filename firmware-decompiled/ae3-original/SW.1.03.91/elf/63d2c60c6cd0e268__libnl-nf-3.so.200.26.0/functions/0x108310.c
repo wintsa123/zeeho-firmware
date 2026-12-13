@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_complete_msg。
 // rea decompile_all
 // name: <EXTERNAL>::nl_complete_msg
 // address: 0x108310

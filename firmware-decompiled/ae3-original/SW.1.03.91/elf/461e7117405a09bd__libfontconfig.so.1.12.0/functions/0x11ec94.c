@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011ec58。
 // rea decompile_all
 // name: FcStrSetCreate
 // address: 0x11ec94

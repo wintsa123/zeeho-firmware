@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 signalValidDrivingModeUpdated 信号。
 // rea decompile_all
 // name: VehicleControllerData::signalValidDrivingModeUpdated
 // address: 0x6c7770

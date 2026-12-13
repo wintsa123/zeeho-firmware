@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAmAudioPathConnectCfm 消息。
 // rea decompile_all
 // name: CsrAmAudioPathConnectCfmSer
 // address: 0x518e44

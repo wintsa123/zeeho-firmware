@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QChar::decompositionTag。
 // rea decompile_all
 // name: <EXTERNAL>::QChar::decompositionTag
 // address: 0x1ef440

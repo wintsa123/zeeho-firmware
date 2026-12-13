@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1SetDispBuffer、Vc1SetReconstructBuffer 的调用。
 // rea decompile_all
 // name: Vc1SetPictureInfoDecode
 // address: 0x10ec78

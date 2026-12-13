@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGBatchRenderer::Renderer::uploadBatch。
 // rea decompile_all
 // name: FUN_0026b8e0
 // address: 0x26b8e0

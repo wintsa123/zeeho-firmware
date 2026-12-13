@@ -1,3 +1,4 @@
+// 功能：QOpenGLTextureGlyphCache：创建 TextureData。
 // rea decompile_all
 // name: QOpenGLTextureGlyphCache::createTextureData
 // address: 0x3b1944

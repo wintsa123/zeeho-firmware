@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 COMP_CTX_get_method。
 // rea decompile_all
 // name: <EXTERNAL>::COMP_CTX_get_method
 // address: 0x11db70

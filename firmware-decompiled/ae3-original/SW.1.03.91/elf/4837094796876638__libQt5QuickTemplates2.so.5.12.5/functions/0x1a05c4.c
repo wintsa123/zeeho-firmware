@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：设置 TopInset。
 // rea decompile_all
 // name: QQuickControlPrivate::setTopInset
 // address: 0x1a05c4

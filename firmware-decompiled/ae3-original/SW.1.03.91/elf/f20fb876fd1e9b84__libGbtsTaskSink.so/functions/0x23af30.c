@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetAudioSpecificConfig，不传入参数。
 // rea decompile_all
 // name: GetAudioSpecificConfig
 // address: 0x23af30

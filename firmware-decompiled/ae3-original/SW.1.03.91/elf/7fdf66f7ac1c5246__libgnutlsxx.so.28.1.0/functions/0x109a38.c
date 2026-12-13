@@ -1,3 +1,4 @@
+// 功能：session：设置 data。
 // rea decompile_all
 // name: gnutls::session::set_data
 // address: 0x109a38

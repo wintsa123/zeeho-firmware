@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRD_UTIL_norm_s、AudioAMRD_UTIL_saturate 的调用。
 // rea decompile_all
 // name: AudioAMRD_UTIL_dec_synthesis
 // address: 0x10fcb0

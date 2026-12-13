@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_mixer_selem_register。
 // rea decompile_all
 // name: <EXTERNAL>::snd_mixer_selem_register
 // address: 0x1aa180

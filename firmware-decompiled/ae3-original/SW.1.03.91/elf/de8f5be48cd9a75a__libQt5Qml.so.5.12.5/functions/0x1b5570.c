@@ -1,3 +1,4 @@
+// 功能：转换 ValueToElement。
 // rea decompile_all
 // name: convertValueToElement<QUrl>
 // address: 0x1b5570

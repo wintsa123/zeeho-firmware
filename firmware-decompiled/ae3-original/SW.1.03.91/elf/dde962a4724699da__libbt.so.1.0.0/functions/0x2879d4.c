@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::bt::IBtStatetObserver>,std::allocator<std::weak_ptr<mmi::bt::IBtStatetObserver>>>::emplace_back<std::weak_ptr<mmi::bt::IBtStatetObserver>>
 // address: 0x2879d4

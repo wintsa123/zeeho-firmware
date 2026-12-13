@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFPromise<unsigned_int>,std::allocator<mmi::utils::CFPromise<unsigned_int>>>
 // address: 0x242e48

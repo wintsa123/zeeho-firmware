@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 conditionally_enabled_mutex::scoped_lock::scoped_lock、op_queue 的调用。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::cancel_ops_by_key
 // address: 0x208a00

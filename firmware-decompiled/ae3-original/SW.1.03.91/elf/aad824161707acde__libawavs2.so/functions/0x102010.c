@@ -1,3 +1,4 @@
+// 功能：调用 Avs2AddReferedFrame 并返回其结果。
 // rea decompile_all
 // name: Avs2AddReferedFrame
 // address: 0x102010

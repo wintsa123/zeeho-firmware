@@ -1,3 +1,4 @@
+// 功能：处理 PowerController 的 ShowPowerOffPage 槽调用。
 // rea decompile_all
 // name: PowerController::slotsShowPowerOffPage
 // address: 0x5fb128

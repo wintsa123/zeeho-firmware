@@ -1,3 +1,4 @@
+// 功能：调用 mq_timedreceive 并返回其结果。
 // rea decompile_all
 // name: mq_receive
 // address: 0x104500

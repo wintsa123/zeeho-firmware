@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toValue、QJsonValue::toVariant 的调用。
 // rea decompile_all
 // name: QJsonValueRef::toVariant
 // address: 0x317760

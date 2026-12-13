@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_bind_int64、sqlite3_step 的调用。
 // rea decompile_all
 // name: FUN_0018fba8
 // address: 0x18fba8

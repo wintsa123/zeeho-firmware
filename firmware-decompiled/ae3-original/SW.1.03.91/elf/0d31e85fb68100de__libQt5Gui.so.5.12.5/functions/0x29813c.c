@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_1 + *(long *)(*param_1 + 0x10) + (long)param_2 * 0x2c 的值。
 // rea decompile_all
 // name: FUN_0029813c
 // address: 0x29813c

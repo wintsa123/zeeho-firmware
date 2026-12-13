@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::removeItemChangeListener、QListData::dispose 的调用。
 // rea decompile_all
 // name: FUN_0010f91c
 // address: 0x10f91c

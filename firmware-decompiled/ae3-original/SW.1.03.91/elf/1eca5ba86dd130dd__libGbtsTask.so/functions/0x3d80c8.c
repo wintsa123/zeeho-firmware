@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配内存、逐字节比较两段内存的操作。
 // rea decompile_all
 // name: CsrSdReadServiceListExt
 // address: 0x3d80c8

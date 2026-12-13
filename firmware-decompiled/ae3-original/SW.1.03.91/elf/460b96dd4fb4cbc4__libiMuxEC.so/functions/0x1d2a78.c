@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 buffer_read_from_filename、plist_from_xml 的调用。
 // rea decompile_all
 // name: plist_read_from_filename
 // address: 0x1d2a78

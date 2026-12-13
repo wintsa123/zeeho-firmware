@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rechange_firmware_qcom，不传入参数。
 // rea decompile_all
 // name: rechange_firmware_qcom
 // address: 0x10d000

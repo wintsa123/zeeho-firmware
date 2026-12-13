@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: hb_qt_script_from_script
 // address: 0x2d4a18

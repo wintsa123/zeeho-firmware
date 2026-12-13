@@ -1,3 +1,4 @@
+// 功能：P2CService：清除 TTSVRAudioQueue。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::clearTTSVRAudioQueue
 // address: 0x22bb68

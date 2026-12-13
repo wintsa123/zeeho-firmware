@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 out123_close。
 // rea decompile_all
 // name: FUN_00104f70
 // address: 0x104f70

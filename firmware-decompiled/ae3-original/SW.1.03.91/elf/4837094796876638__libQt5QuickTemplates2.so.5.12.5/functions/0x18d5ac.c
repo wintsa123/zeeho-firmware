@@ -1,3 +1,4 @@
+// 功能：QQuickAction：设置 Checked。
 // rea decompile_all
 // name: QQuickAction::setChecked
 // address: 0x18d5ac

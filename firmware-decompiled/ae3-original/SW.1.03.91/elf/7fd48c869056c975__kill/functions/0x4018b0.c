@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pwcache_get_user。
 // rea decompile_all
 // name: <EXTERNAL>::pwcache_get_user
 // address: 0x4018b0

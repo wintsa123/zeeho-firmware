@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pcm_params_set_max
 // address: 0x155aa8

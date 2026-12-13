@@ -1,3 +1,4 @@
+// 功能：deque：返回尾后迭代器。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::end
 // address: 0x1071f0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollIndicatorAttached 的 verticalChanged 信号。
 // rea decompile_all
 // name: QQuickScrollIndicatorAttached::verticalChanged
 // address: 0x1e33ec

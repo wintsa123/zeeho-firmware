@@ -1,3 +1,4 @@
+// 功能：QFileSelectorPrivate：添加 Statics。
 // rea decompile_all
 // name: QFileSelectorPrivate::addStatics
 // address: 0x2796dc

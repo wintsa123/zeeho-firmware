@@ -1,3 +1,4 @@
+// 功能：调用 tcsetattr 并返回其结果。
 // rea decompile_all
 // name: ttsetattr
 // address: 0x479e00

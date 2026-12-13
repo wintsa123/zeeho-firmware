@@ -1,3 +1,4 @@
+// 功能：调用 BIO_new_NDEF 并返回其结果。
 // rea decompile_all
 // name: BIO_new_CMS
 // address: 0x2cea30

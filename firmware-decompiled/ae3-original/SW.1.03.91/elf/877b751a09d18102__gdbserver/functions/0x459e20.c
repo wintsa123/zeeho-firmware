@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_2 + 0x34。
 // rea decompile_all
 // name: FUN_00459e20
 // address: 0x459e20

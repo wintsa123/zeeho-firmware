@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaType::sizeExtended。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaType::sizeExtended
 // address: 0x1adc10

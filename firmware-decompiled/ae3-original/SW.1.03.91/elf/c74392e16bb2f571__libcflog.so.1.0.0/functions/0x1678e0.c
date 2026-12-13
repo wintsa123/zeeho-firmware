@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupTempFiles。
 // rea decompile_all
 // name: mmi::log::LogUpload::cleanupTempFiles
 // address: 0x1678e0

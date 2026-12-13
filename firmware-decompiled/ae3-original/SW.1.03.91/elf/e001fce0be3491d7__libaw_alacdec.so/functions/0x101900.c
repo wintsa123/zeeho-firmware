@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACcopyPredictorTo20，不传入参数。
 // rea decompile_all
 // name: AudioALACcopyPredictorTo20
 // address: 0x101900

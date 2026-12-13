@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(param_1 + 8) != 0 的值。
 // rea decompile_all
 // name: PKCS12_mac_present
 // address: 0x242030

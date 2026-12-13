@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_vi_end_word。
 // rea decompile_all
 // name: <EXTERNAL>::rl_vi_end_word
 // address: 0x4176d0

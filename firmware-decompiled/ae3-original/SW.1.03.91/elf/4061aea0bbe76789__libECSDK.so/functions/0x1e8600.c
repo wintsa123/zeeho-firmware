@@ -1,3 +1,4 @@
+// 功能：DataService：初始化 Thread。
 // rea decompile_all
 // name: CarbitECSDK::DataService::initializeThread
 // address: 0x1e8600

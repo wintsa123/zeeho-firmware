@@ -1,3 +1,4 @@
+// 功能：添加 search_count。
 // rea decompile_all
 // name: add_search_count
 // address: 0x23e4e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_memcpy、open 的调用。
 // rea decompile_all
 // name: ProbeSubtitleStreamImpl
 // address: 0x106160

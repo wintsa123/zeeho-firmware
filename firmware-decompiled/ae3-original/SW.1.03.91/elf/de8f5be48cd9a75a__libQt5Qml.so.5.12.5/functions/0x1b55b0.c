@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDateTime::toTimeSpec。
 // rea decompile_all
 // name: <EXTERNAL>::QDateTime::toTimeSpec
 // address: 0x1b55b0

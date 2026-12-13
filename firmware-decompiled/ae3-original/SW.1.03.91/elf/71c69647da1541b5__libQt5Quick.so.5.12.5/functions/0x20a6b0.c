@@ -1,3 +1,4 @@
+// 功能：将调用转交给 movementEnded。
 // rea decompile_all
 // name: QQuickPathView::movementEnded
 // address: 0x20a6b0

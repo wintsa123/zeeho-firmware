@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: __sched_cpufree
 // address: 0x1bc518

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPersistentModelIndex::flags。
 // rea decompile_all
 // name: <EXTERNAL>::QPersistentModelIndex::flags
 // address: 0x114e40

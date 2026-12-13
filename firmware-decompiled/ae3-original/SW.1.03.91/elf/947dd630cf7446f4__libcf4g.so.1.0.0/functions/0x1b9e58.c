@@ -1,3 +1,4 @@
+// 功能：构造 BasicSimDateInfo 对象。
 // rea decompile_all
 // name: mmi::four_g::BasicSimDateInfo::BasicSimDateInfo
 // address: 0x1b9e58

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见触发软件断点的操作。
 // rea decompile_all
 // name: hb_qt_get_font_funcs
 // address: 0x2d4b20

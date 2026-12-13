@@ -1,3 +1,4 @@
+// 功能：析构 Base64 对象。
 // rea decompile_all
 // name: CarbitECSDK::Base64::~Base64
 // address: 0x2ffc20

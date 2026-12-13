@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0015fda0。
 // rea decompile_all
 // name: fopen64
 // address: 0x15fe60

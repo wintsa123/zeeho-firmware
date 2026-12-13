@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCurrentItem。
 // rea decompile_all
 // name: QQuickSwipeViewAttached::isCurrentItem
 // address: 0x186820

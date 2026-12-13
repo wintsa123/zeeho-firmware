@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 bitmap_format 分派处理分支。
 // rea decompile_all
 // name: sub_internal_set_bitmap_format
 // address: 0x104a88

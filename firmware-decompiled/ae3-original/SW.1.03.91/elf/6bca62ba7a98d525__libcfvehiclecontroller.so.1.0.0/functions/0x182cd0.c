@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 StartDrvProtect。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleStartDrvProtect
 // address: 0x182cd0

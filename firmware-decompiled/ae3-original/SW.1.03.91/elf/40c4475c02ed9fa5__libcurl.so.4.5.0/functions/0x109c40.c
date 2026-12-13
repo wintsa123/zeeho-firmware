@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_msnprintf，不传入参数。
 // rea decompile_all
 // name: curl_msnprintf
 // address: 0x109c40

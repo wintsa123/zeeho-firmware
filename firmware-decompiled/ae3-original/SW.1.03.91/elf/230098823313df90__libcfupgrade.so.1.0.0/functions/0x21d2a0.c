@@ -1,3 +1,4 @@
+// 功能：__aligned_buffer：取得内部存储地址。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_buffer<std::__future_base::_State_baseV2>::_M_addr
 // address: 0x21d2a0

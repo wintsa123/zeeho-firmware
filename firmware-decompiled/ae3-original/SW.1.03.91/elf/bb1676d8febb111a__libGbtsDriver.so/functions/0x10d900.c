@@ -1,3 +1,4 @@
+// 功能：将调用转交给 userial_vendor_set_baud，不传入参数。
 // rea decompile_all
 // name: userial_vendor_set_baud
 // address: 0x10d900

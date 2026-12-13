@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::static_pointer_cast<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>,void>
 // address: 0x180410

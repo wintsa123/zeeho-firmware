@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QSettings::~QSettings。
 // rea decompile_all
 // name: <EXTERNAL>::QSettings::~QSettings
 // address: 0x11bcd0

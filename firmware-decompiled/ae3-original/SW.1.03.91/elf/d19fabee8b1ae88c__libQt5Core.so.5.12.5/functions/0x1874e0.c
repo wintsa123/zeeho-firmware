@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resultStoreBase。
 // rea decompile_all
 // name: QFutureInterfaceBase::resultStoreBase
 // address: 0x1874e0

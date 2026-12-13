@@ -1,3 +1,4 @@
+// 功能：发出 QQuickContainer 的 contentChildrenChanged 信号。
 // rea decompile_all
 // name: QQuickContainer::contentChildrenChanged
 // address: 0x19b848

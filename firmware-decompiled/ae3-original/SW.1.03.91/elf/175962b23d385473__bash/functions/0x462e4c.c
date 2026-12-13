@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、find_variable 的调用。
 // rea decompile_all
 // name: caller_builtin
 // address: 0x462e4c

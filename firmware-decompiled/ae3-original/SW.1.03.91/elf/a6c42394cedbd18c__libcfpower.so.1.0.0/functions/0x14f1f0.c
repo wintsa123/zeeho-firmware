@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFPromise<mmi::power::vehicle_power_state_t>>::~allocator
 // address: 0x14f1f0

@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<std::__cxx11::string,unsigned_int>::pair<std::__cxx11::string&,unsigned_int&,true>
 // address: 0x2004dc

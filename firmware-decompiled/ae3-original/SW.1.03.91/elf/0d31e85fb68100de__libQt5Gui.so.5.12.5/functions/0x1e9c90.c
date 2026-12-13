@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blockFormat，不传入参数。
 // rea decompile_all
 // name: QTextCursor::blockFormat
 // address: 0x1e9c90

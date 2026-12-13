@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_i2d_bio 并返回其结果。
 // rea decompile_all
 // name: i2d_PKCS12_bio
 // address: 0x2432f0

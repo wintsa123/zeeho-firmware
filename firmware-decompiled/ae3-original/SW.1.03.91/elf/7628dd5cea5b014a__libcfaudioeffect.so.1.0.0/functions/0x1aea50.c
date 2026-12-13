@@ -1,3 +1,4 @@
+// 功能：构造 _Hashtable_alloc 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>,false>>>::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>,false>>>
 // address: 0x1aea50

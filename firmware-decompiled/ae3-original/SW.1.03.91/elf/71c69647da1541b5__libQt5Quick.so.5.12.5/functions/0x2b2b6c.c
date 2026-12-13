@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::windowToItemTransform、QTransform::mapRect 的调用。
 // rea decompile_all
 // name: QQuickItem::mapRectFromScene
 // address: 0x2b2b6c

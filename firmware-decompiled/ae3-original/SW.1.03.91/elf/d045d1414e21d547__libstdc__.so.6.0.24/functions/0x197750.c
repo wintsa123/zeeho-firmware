@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_compare。
 // rea decompile_all
 // name: std::collate<wchar_t>::_M_compare
 // address: 0x197750

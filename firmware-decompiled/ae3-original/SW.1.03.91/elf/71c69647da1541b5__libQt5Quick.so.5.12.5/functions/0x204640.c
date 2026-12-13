@@ -1,3 +1,4 @@
+// 功能：QQuickItemViewTransitionableItem：清除 CurrentScheduledTransition。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::clearCurrentScheduledTransition
 // address: 0x204640

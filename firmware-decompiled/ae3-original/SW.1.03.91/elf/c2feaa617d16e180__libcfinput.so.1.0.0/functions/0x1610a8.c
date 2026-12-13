@@ -1,3 +1,4 @@
+// 功能：InputRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::input::InputRpcRequestHandler::handleRequest
 // address: 0x1610a8

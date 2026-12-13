@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_GROUP_get_mont_data，不传入参数。
 // rea decompile_all
 // name: EC_GROUP_get_mont_data
 // address: 0x190680

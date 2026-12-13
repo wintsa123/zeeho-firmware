@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QThread::currentThread、QObject::thread 的调用。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::shaderEffectManager
 // address: 0x37bce8

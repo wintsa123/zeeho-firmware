@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtUdpPortUnreachableInd 消息。
 // rea decompile_all
 // name: CsrBtUdpPortUnreachableIndSer
 // address: 0x4b2894

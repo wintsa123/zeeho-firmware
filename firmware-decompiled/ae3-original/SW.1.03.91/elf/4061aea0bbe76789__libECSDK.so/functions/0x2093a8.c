@@ -1,3 +1,4 @@
+// 功能：CtrlSocket：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::CtrlSocket::getName
 // address: 0x2093a8

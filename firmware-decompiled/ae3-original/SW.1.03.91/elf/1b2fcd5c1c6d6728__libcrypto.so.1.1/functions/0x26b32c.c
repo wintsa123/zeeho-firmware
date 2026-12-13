@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NCONF_get_string、EVP_get_digestbyname 的调用。
 // rea decompile_all
 // name: TS_CONF_set_signer_digest
 // address: 0x26b32c

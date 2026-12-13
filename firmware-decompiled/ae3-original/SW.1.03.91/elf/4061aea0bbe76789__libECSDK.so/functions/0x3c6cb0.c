@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 equal、_M_get 的调用。
 // rea decompile_all
 // name: std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_extract_name
 // address: 0x3c6cb0

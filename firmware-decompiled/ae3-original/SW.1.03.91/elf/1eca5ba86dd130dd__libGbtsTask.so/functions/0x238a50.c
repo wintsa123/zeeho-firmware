@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpCtNotiTrackChangedInd。
 // rea decompile_all
 // name: handleAvrcpCtNotiTrackChangedInd
 // address: 0x238a50

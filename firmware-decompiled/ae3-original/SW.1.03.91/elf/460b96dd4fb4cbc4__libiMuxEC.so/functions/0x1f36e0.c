@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_memdup 的调用。
 // rea decompile_all
 // name: custom_exts_copy
 // address: 0x1f36e0

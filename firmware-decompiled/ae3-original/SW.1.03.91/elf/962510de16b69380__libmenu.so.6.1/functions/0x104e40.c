@@ -1,3 +1,4 @@
+// 功能：设置 menu_sub。
 // rea decompile_all
 // name: set_menu_sub
 // address: 0x104e40

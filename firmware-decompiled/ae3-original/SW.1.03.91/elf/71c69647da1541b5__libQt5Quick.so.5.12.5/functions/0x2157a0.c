@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalAlignmentChanged，不传入参数。
 // rea decompile_all
 // name: QQuickTextInput::horizontalAlignmentChanged
 // address: 0x2157a0

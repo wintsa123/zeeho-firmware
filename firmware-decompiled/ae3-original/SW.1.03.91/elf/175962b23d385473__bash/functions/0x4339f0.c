@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inttostr、bind_variable 的调用。
 // rea decompile_all
 // name: sh_set_lines_and_columns
 // address: 0x4339f0

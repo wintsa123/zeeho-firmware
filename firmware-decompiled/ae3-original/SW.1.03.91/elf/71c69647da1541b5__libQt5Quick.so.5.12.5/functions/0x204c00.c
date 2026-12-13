@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverDelayedTouchEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverDelayedTouchEvent
 // address: 0x204c00

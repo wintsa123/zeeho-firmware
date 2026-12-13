@@ -1,3 +1,4 @@
+// 功能：deque：访问首元素。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::front
 // address: 0x106b60

@@ -1,3 +1,4 @@
+// 功能：weakref_type：读取 WeakCount。
 // rea decompile_all
 // name: android::RefBase::weakref_type::getWeakCount
 // address: 0x10f74c

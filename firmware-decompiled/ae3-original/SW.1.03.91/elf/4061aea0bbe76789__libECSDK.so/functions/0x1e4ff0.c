@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_main。
 // rea decompile_all
 // name: adb_main
 // address: 0x1e4ff0

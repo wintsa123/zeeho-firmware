@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialog 的 titleChanged 信号。
 // rea decompile_all
 // name: QQuickDialog::titleChanged
 // address: 0x1dd204

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::startsWith、QString::indexOf 的调用。
 // rea decompile_all
 // name: FUN_0031fd9c
 // address: 0x31fd9c

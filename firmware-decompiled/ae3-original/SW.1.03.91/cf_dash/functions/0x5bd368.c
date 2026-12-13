@@ -1,3 +1,4 @@
+// 功能：处理 OtaData 的 OnShowOtaPage 槽调用。
 // rea decompile_all
 // name: OtaData::slotOnShowOtaPage
 // address: 0x5bd368

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 le_advertise_stop。
 // rea decompile_all
 // name: <EXTERNAL>::le_advertise_stop
 // address: 0x11a7f0

@@ -1,3 +1,4 @@
+// 功能：构造 QQmlPropertyValueSource 对象。
 // rea decompile_all
 // name: QQmlPropertyValueSource::QQmlPropertyValueSource
 // address: 0x2d50c8

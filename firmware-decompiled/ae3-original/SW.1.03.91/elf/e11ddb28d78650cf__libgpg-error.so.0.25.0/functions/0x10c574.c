@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00106c9c。
 // rea decompile_all
 // name: gpgrt_flockfile
 // address: 0x10c574

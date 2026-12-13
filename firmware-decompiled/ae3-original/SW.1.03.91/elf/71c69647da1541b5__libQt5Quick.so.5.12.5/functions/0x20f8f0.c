@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：移除 SelectedText。
 // rea decompile_all
 // name: QQuickTextInputPrivate::removeSelectedText
 // address: 0x20f8f0

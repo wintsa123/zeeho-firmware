@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ascent。
 // rea decompile_all
 // name: QFontMetrics::ascent
 // address: 0x1e9350

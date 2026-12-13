@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::function<void()>>>::allocate
 // address: 0x111540

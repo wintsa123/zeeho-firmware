@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::four_g::IFourGListener>,std::allocator<std::weak_ptr<mmi::four_g::IFourGListener>>>::size
 // address: 0x195dd0

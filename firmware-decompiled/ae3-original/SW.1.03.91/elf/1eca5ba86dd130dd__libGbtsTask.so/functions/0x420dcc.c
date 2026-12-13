@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtPasCurrentCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtPasCurrentCfmSer
 // address: 0x420dcc

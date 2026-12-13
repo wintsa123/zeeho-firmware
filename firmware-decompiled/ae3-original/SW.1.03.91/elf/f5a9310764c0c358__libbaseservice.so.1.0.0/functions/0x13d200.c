@@ -1,3 +1,4 @@
+// 功能：char_traits：取得内容长度。
 // rea decompile_all
 // name: std::char_traits<char>::length
 // address: 0x13d200

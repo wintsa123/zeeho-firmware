@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::cp::CpUartHandler>>::construct<mmi::cp::CpUartHandler,char_const(&)[13],cfcp_adv_channel_t>
 // address: 0x211f4c

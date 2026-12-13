@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemFree 释放内存。
 // rea decompile_all
 // name: CsrBtAvrcpImagingClientAbortResultHandler
 // address: 0x39f9ec

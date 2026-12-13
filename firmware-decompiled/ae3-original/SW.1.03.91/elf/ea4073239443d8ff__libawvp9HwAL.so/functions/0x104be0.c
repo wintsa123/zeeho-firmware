@@ -1,3 +1,4 @@
+// 功能：调用 valid_ref_frame_size 并返回其结果。
 // rea decompile_all
 // name: valid_ref_frame_size
 // address: 0x104be0

@@ -1,3 +1,4 @@
+// 功能：QmlUnitGenerator：写入 Bindings。
 // rea decompile_all
 // name: QmlIR::QmlUnitGenerator::writeBindings
 // address: 0x1b4f40

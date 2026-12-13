@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decWeak。
 // rea decompile_all
 // name: android::RefBase::weakref_type::decWeak
 // address: 0x10a400

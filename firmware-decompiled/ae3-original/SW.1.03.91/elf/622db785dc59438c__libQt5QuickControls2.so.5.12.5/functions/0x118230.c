@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImage::autoTransformChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImage::autoTransformChanged
 // address: 0x118230

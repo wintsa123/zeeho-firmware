@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::four_g::FourGPowerObserver>>::destroy<mmi::four_g::FourGPowerObserver>
 // address: 0x194cb0

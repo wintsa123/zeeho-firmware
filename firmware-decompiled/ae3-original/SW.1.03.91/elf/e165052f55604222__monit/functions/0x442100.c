@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw 的调用。
 // rea decompile_all
 // name: Process_getGid
 // address: 0x442100

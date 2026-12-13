@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、__assert_fail 的调用。
 // rea decompile_all
 // name: nettle_umac32_set_nonce
 // address: 0x120fd8

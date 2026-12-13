@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_RESP_set_tst_info。
 // rea decompile_all
 // name: <EXTERNAL>::TS_RESP_set_tst_info
 // address: 0x41b750

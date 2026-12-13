@@ -1,3 +1,4 @@
+// 功能：处理 BslStatusInd。
 // rea decompile_all
 // name: handleBslStatusInd
 // address: 0x29ca08

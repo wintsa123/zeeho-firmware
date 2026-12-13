@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportItems：禁用 TextCursor。
 // rea decompile_all
 // name: QQuickDesignerSupportItems::disableTextCursor
 // address: 0x3b452c

@@ -1,3 +1,4 @@
+// 功能：QQuickTextField：设置 RightInset。
 // rea decompile_all
 // name: QQuickTextField::setRightInset
 // address: 0x185f80

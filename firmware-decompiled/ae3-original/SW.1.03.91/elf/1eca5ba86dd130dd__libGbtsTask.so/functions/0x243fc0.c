@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrDirRemove，不传入参数。
 // rea decompile_all
 // name: CsrDirRemove
 // address: 0x243fc0

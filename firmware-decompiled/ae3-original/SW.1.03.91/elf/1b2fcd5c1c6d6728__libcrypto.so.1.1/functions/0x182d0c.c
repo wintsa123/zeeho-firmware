@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_puts、ASN1_get_object 的调用。
 // rea decompile_all
 // name: FUN_00182d0c
 // address: 0x182d0c

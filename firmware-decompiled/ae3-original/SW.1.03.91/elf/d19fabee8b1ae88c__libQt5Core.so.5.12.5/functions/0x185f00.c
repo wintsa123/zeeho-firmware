@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maxChange。
 // rea decompile_all
 // name: QDateTimeParser::SectionNode::maxChange
 // address: 0x185f00

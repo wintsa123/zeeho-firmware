@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertMenu。
 // rea decompile_all
 // name: QQuickMenuBar::insertMenu
 // address: 0x185bc0

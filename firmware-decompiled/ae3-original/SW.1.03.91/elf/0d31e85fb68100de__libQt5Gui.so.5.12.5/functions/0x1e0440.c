@@ -1,3 +1,4 @@
+// 功能：QPlatformThemePrivate：初始化 SystemPalette。
 // rea decompile_all
 // name: QPlatformThemePrivate::initializeSystemPalette
 // address: 0x1e0440

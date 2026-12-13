@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
 // rea decompile_all
 // name: libusb_claim_interface
 // address: 0x105578

@@ -1,3 +1,4 @@
+// 功能：构造 TimeManagerService 对象。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::TimeManagerService
 // address: 0x177994

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cJSON_GetObjectItem、btsnoop_setpath 的调用。
 // rea decompile_all
 // name: get_default_btsnoop_path
 // address: 0x543b4c

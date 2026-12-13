@@ -1,3 +1,4 @@
+// 功能：将调用转交给 format，不传入参数。
 // rea decompile_all
 // name: QOpenGLContext::format
 // address: 0x1e8a10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nss_files_gethostbyname3_r，不传入参数。
 // rea decompile_all
 // name: _nss_files_gethostbyname2_r
 // address: 0x104520

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::isComponentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::isComponentComplete
 // address: 0x184470

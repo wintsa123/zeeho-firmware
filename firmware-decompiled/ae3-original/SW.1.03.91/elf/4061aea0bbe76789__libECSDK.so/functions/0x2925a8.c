@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 != 0。
 // rea decompile_all
 // name: md5_block_host_order
 // address: 0x2925a8

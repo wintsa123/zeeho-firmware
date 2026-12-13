@@ -1,3 +1,4 @@
+// 功能：imuxUsbDevice：读取 usb_pid。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::get_usb_pid
 // address: 0x1a6320

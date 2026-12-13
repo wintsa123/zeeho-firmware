@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 standDownChanged 信号。
 // rea decompile_all
 // name: NotifyData::standDownChanged
 // address: 0x6c35b8

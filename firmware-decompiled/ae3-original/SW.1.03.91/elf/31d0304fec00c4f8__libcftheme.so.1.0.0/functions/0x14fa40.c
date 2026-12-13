@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<mmi::theme::FileInfo*>
 // address: 0x14fa40

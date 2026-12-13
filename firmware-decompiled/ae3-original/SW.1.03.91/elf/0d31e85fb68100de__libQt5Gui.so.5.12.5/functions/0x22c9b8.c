@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::isExposed、QWindow::requestUpdate 的调用。
 // rea decompile_all
 // name: QPaintDeviceWindow::update
 // address: 0x22c9b8

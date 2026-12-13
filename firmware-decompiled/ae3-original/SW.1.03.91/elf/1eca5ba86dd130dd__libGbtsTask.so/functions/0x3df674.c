@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*(uint *)(param_1 + 0x20) & 0x3000) != 0 的值。
 // rea decompile_all
 // name: CsrBtSdUtilConnectCheck
 // address: 0x3df674

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileSystemWatcher::directories。
 // rea decompile_all
 // name: <EXTERNAL>::QFileSystemWatcher::directories
 // address: 0x1067f0

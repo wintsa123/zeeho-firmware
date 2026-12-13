@@ -1,3 +1,4 @@
+// 功能：QTextBoundaryFinder：判断是否为 AtBoundary。
 // rea decompile_all
 // name: QTextBoundaryFinder::isAtBoundary
 // address: 0x208c88

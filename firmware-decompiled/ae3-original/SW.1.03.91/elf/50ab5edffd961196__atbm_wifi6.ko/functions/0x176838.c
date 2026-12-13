@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_internal_wsm_set_beacon_loss_cnt 的调用。
 // rea decompile_all
 // name: FUN_00176838
 // address: 0x176838

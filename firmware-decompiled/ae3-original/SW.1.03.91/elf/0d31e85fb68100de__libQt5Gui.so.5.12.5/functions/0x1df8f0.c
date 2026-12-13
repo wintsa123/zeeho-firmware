@@ -1,3 +1,4 @@
+// 功能：将调用转交给 useHoverEffectsChanged。
 // rea decompile_all
 // name: QStyleHints::useHoverEffectsChanged
 // address: 0x1df8f0

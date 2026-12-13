@@ -1,3 +1,4 @@
+// 功能：QSGDefaultInternalImageNode：更新 MaterialAntialiasing。
 // rea decompile_all
 // name: QSGDefaultInternalImageNode::updateMaterialAntialiasing
 // address: 0x288cb8

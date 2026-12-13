@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 CompositionMode。
 // rea decompile_all
 // name: QPainter::setCompositionMode
 // address: 0x3350b8

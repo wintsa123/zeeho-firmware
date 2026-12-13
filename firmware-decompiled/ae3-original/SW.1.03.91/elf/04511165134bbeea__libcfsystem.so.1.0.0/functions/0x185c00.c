@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::onCPProperty
 // address: 0x185c00

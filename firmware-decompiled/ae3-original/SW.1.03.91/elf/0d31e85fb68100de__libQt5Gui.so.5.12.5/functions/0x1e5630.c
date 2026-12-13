@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportsScript，不传入参数。
 // rea decompile_all
 // name: QFontEngine::supportsScript
 // address: 0x1e5630

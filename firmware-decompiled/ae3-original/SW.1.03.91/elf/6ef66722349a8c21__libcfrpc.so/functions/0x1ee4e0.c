@@ -1,3 +1,4 @@
+// 功能：构造 base_from_completion_cond 对象。
 // rea decompile_all
 // name: asio::detail::base_from_completion_cond<asio::detail::transfer_all_t>::base_from_completion_cond
 // address: 0x1ee4e0

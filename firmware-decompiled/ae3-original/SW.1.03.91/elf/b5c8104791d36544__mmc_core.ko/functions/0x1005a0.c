@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、perf_trace_buf_alloc 的调用。
 // rea decompile_all
 // name: FUN_001005a0
 // address: 0x1005a0

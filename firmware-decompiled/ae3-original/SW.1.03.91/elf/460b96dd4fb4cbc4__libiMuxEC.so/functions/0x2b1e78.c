@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DH_new、BN_dup 的调用。
 // rea decompile_all
 // name: DH_get_2048_256
 // address: 0x2b1e78

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrDataStoreCreateReq 消息。
 // rea decompile_all
 // name: CsrDataStoreCreateReqDes
 // address: 0x516b18

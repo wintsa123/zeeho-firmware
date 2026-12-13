@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcm_bytes_to_frames，不传入参数。
 // rea decompile_all
 // name: pcm_bytes_to_frames
 // address: 0x135970

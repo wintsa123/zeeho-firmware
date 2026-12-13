@@ -1,3 +1,4 @@
+// 功能：将调用转交给 matchRule，不传入参数。
 // rea decompile_all
 // name: QCss::StyleSelector::matchRule
 // address: 0x1e5e80

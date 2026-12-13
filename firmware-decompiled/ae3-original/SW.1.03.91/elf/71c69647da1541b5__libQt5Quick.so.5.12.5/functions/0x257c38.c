@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPath 的 startYChanged 信号。
 // rea decompile_all
 // name: QQuickPath::startYChanged
 // address: 0x257c38

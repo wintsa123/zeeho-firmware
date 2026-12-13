@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fd 的调用。
 // rea decompile_all
 // name: __gnu_cxx::stdio_filebuf<wchar_t,std::char_traits<wchar_t>>::fd
 // address: 0x104ca04

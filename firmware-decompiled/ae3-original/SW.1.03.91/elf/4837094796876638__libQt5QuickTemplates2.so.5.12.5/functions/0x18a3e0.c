@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_updateItemHeights。
 // rea decompile_all
 // name: QQuickTumblerPrivate::_q_updateItemHeights
 // address: 0x18a3e0

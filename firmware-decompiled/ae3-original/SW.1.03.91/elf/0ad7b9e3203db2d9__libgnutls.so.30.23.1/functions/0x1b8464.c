@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crq_get_extension_info、strcmp 的调用。
 // rea decompile_all
 // name: gnutls_x509_crt_set_crq_extension_by_oid
 // address: 0x1b8464

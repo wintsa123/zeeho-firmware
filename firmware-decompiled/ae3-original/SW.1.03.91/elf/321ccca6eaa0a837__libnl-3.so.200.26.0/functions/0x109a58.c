@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_total_size、nla_attr_size 的调用。
 // rea decompile_all
 // name: nla_padlen
 // address: 0x109a58

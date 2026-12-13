@@ -1,3 +1,4 @@
+// 功能：析构 QEventLoop 对象。
 // rea decompile_all
 // name: QEventLoop::~QEventLoop
 // address: 0x2c7754

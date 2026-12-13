@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VP9Set10BitReg。
 // rea decompile_all
 // name: VP9Set10BitReg
 // address: 0x104b70

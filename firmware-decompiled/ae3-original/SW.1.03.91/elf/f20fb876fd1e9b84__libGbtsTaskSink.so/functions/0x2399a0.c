@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_send_csrk_counter_change_ind，不传入参数。
 // rea decompile_all
 // name: sm_send_csrk_counter_change_ind
 // address: 0x2399a0

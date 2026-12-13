@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextArea::leftInsetChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d2f3c
 // address: 0x1d2f3c

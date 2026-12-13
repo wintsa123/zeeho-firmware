@@ -1,3 +1,4 @@
+// 功能：将调用转交给 osup_sync_object_term。
 // rea decompile_all
 // name: FUN_00345720
 // address: 0x345720

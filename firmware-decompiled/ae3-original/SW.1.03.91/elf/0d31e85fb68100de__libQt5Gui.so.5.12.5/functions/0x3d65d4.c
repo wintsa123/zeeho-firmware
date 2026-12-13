@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformSharedGraphicsCache::itemsMissing、QPlatformSharedGraphicsCache::itemsAvailable 的调用。
 // rea decompile_all
 // name: FUN_003d65d4
 // address: 0x3d65d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sv_comp_wordbreaks、sv_globignore 的调用。
 // rea decompile_all
 // name: reinit_special_variables
 // address: 0x435920

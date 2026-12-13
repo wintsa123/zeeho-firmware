@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x464 处的字段。
 // rea decompile_all
 // name: rtnl_link_get_group
 // address: 0x127b5c

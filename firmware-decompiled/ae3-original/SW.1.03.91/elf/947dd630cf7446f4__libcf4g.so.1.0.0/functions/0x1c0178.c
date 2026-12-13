@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::utils::CFFuture<mmi::four_g::MaintainInfo>,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::utils::CFFuture<mmi::four_g::MaintainInfo>,mmi::utils::CFFuture<mmi::four_g::MaintainInfo>>
 // address: 0x1c0178

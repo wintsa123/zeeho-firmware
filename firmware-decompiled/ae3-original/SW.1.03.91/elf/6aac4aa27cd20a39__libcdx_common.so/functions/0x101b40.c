@@ -1,3 +1,4 @@
+// 功能：调用 GetConfigParamterInt 并返回其结果。
 // rea decompile_all
 // name: GetConfigParamterInt
 // address: 0x101b40

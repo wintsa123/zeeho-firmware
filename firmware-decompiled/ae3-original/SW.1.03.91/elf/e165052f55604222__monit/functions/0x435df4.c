@@ -1,3 +1,4 @@
+// 功能：设置 status。
 // rea decompile_all
 // name: set_status
 // address: 0x435df4

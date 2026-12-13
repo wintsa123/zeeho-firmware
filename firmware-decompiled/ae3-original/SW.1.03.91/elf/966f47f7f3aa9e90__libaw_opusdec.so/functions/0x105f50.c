@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stereo_itheta，不传入参数。
 // rea decompile_all
 // name: stereo_itheta
 // address: 0x105f50

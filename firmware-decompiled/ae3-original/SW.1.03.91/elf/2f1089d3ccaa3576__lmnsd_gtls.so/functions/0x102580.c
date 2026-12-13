@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_x509_privkey_import。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_x509_privkey_import
 // address: 0x102580

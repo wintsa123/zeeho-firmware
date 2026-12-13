@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_LH_num_items。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_LH_num_items
 // address: 0x11e0f0

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x16 处的字段。
 // rea decompile_all
 // name: config_get_float_precision
 // address: 0x109a54

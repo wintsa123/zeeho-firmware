@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_CsrTmBluecoreResetIndSend，不传入参数。
 // rea decompile_all
 // name: driver_CsrTmBluecoreResetIndSend
 // address: 0x10cbb0

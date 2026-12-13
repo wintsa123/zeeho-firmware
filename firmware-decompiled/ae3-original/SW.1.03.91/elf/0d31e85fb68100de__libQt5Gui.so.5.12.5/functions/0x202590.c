@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：设置 不透明度。
 // rea decompile_all
 // name: QPlatformWindow::setOpacity
 // address: 0x202590

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x70) 的值。
 // rea decompile_all
 // name: QAbstractAnimation::state
 // address: 0x192554

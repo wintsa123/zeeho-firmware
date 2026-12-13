@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncpy 的调用。
 // rea decompile_all
 // name: gpgrt_log_set_prefix
 // address: 0x10cc98

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<int>,std::allocator<mmi::utils::CFFuture<int>>,std::shared_ptr<mmi::utils::CFSharedState<int>>&>
 // address: 0x172190

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_get_flags、ERR_put_error 的调用。
 // rea decompile_all
 // name: BN_mod_exp_mont_word
 // address: 0x1a1118

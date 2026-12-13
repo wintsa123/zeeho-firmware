@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaType::type 的调用。
 // rea decompile_all
 // name: QVariant::nameToType
 // address: 0x2f0b70

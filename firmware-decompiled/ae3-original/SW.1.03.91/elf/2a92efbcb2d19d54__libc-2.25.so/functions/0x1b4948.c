@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b4878，不传入参数。
 // rea decompile_all
 // name: getopt_long_only
 // address: 0x1b4948

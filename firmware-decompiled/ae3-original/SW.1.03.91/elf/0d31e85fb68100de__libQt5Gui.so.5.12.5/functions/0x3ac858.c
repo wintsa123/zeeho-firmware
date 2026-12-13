@@ -1,3 +1,4 @@
+// 功能：QOpenGL2PaintEngineEx：设置 状态。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::setState
 // address: 0x3ac858

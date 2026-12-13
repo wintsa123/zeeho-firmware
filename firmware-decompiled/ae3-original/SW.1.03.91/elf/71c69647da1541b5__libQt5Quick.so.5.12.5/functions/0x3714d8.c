@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::setPosition、QQuickItemViewTransitionableItem::moveTo 的调用。
 // rea decompile_all
 // name: QQuickBasePositioner::PositionedItem::moveTo
 // address: 0x3714d8

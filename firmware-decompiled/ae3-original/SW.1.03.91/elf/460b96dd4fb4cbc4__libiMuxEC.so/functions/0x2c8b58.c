@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_ATTRIBUTE_get0_type、ASN1_TYPE_get 的调用。
 // rea decompile_all
 // name: X509_ATTRIBUTE_get0_data
 // address: 0x2c8b58

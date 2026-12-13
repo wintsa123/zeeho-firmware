@@ -1,3 +1,4 @@
+// 功能：构造 QEglFSOffscreenWindow 对象。
 // rea decompile_all
 // name: QEglFSOffscreenWindow::QEglFSOffscreenWindow
 // address: 0x12ecc8

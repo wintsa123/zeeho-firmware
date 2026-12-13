@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_deregister 的调用。
 // rea decompile_all
 // name: usb_serial_deregister_drivers
 // address: 0x101068

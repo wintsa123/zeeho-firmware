@@ -1,3 +1,4 @@
+// 功能：QLockFile：设置 StaleLockTime。
 // rea decompile_all
 // name: QLockFile::setStaleLockTime
 // address: 0x2615a8

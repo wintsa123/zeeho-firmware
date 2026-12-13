@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 spp_is_server。
 // rea decompile_all
 // name: <EXTERNAL>::spp_is_server
 // address: 0x119aa0

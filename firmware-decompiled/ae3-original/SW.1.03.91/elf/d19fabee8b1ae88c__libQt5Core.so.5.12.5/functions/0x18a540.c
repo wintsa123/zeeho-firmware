@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromCbor。
 // rea decompile_all
 // name: QCborValue::fromCbor
 // address: 0x18a540

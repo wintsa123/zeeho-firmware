@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractAnimationJob::updateState。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractAnimationJob::updateState
 // address: 0x11cf00

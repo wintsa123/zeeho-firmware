@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_new，不传入参数。
 // rea decompile_all
 // name: dm_acl_new
 // address: 0x246460

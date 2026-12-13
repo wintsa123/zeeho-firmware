@@ -1,3 +1,4 @@
+// 功能：将调用转交给 version。
 // rea decompile_all
 // name: QSurfaceFormat::version
 // address: 0x1e1230

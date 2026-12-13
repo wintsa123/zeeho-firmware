@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamTell、InitialPsrIndxTableReader 的调用。
 // rea decompile_all
 // name: AviBuildIdxForODMLIndexMode
 // address: 0x156538

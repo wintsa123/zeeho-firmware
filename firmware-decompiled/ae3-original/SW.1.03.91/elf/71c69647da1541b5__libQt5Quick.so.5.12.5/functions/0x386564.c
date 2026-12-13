@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003888f0、FUN_00229cc4。
 // rea decompile_all
 // name: QQuickSpriteEngine::spriteWidth
 // address: 0x386564

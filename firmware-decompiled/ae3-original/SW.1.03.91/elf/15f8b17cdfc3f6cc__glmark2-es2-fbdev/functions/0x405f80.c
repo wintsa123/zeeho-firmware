@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glUniformMatrix3fv。
 // rea decompile_all
 // name: <EXTERNAL>::glUniformMatrix3fv
 // address: 0x405f80

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 preferredHighlightBeginChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::preferredHighlightBeginChanged
 // address: 0x34f49c

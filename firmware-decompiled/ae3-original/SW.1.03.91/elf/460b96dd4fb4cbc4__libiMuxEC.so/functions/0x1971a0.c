@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_unpack 并返回其结果。
 // rea decompile_all
 // name: ASN1_item_unpack
 // address: 0x1971a0

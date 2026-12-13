@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flickableDirection。
 // rea decompile_all
 // name: QQuickFlickable::flickableDirection
 // address: 0x211cb0

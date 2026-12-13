@@ -1,3 +1,4 @@
+// 功能：QImagePixmapCleanupHooks：移除 PlatformPixmapModificationHook。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::removePlatformPixmapModificationHook
 // address: 0x1e3540

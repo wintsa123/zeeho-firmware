@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_find_sigid_algs 并返回其结果。
 // rea decompile_all
 // name: OBJ_find_sigid_algs
 // address: 0x198190

@@ -1,3 +1,4 @@
+// 功能：获取互斥锁 并返回调用结果。
 // rea decompile_all
 // name: spp_fifo_state_lock
 // address: 0x362f3c

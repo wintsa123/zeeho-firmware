@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UDSIntoUpgradeMode。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::UDSIntoUpgradeMode
 // address: 0x2316e0

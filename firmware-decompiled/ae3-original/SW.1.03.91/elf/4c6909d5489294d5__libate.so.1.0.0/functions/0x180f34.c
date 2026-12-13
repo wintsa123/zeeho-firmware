@@ -1,3 +1,4 @@
+// 功能：构造 AteRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::ate::AteRpcClientListener::AteRpcClientListener
 // address: 0x180f34

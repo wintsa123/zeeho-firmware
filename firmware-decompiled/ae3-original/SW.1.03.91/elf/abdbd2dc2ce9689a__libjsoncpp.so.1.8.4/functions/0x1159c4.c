@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::deque::_M_erase_at_end。
 // rea decompile_all
 // name: FUN_001159c4
 // address: 0x1159c4

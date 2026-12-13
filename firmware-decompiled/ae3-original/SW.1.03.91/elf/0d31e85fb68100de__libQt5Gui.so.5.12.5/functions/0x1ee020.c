@@ -1,3 +1,4 @@
+// 功能：QShortcutMap：创建 NewSequences。
 // rea decompile_all
 // name: QShortcutMap::createNewSequences
 // address: 0x1ee020

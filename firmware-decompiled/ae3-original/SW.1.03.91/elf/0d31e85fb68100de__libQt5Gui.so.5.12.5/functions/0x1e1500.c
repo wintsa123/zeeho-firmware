@@ -1,3 +1,4 @@
+// 功能：QTextCursor：创建 List。
 // rea decompile_all
 // name: QTextCursor::createList
 // address: 0x1e1500

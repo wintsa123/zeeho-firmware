@@ -1,3 +1,4 @@
+// 功能：将调用转交给 atEnd。
 // rea decompile_all
 // name: QAbstractFileEngine::atEnd
 // address: 0x186cd0

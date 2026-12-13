@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_log_debugmpi。
 // rea decompile_all
 // name: FUN_0016807c
 // address: 0x16807c

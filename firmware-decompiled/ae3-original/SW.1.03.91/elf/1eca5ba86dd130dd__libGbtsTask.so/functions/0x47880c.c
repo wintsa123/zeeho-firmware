@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgHfIndicatorValueInd 消息。
 // rea decompile_all
 // name: CsrBtHfgHfIndicatorValueIndSer
 // address: 0x47880c

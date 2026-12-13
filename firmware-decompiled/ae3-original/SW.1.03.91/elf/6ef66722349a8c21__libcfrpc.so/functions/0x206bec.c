@@ -1,3 +1,4 @@
+// 功能：调用 pause 并返回其结果。
 // rea decompile_all
 // name: asio::detail::null_event::do_wait
 // address: 0x206bec

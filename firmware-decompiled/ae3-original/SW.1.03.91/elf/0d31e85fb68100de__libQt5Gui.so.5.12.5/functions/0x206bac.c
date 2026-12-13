@@ -1,3 +1,4 @@
+// 功能：调用 QGuiApplication::focusObjectChanged 处理状态变化。
 // rea decompile_all
 // name: QGuiApplicationPrivate::_q_updateFocusObject
 // address: 0x206bac

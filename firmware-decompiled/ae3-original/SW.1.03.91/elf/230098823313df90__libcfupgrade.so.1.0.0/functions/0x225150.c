@@ -1,3 +1,4 @@
+// 功能：__aligned_buffer：取得内部存储指针。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_buffer<std::__future_base::_State_baseV2>::_M_ptr
 // address: 0x225150

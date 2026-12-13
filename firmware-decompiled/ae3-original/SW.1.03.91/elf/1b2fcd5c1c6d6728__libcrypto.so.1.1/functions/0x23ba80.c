@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_get0_RSA、PEM_write_bio_RSAPrivateKey 的调用。
 // rea decompile_all
 // name: PEM_X509_INFO_write_bio
 // address: 0x23ba80

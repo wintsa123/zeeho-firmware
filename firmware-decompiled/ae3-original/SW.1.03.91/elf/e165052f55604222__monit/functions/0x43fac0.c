@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、chdir 的调用。
 // rea decompile_all
 // name: Dir_chdir
 // address: 0x43fac0

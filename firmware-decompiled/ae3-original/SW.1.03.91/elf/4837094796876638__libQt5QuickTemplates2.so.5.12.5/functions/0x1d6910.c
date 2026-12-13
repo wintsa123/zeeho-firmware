@@ -1,3 +1,4 @@
+// 功能：构造 QQuickToolButton 对象。
 // rea decompile_all
 // name: QQuickToolButton::QQuickToolButton
 // address: 0x1d6910

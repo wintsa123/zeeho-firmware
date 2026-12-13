@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderBatches。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::renderBatches
 // address: 0x2153a0

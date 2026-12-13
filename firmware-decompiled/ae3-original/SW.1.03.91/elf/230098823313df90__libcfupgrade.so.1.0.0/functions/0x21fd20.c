@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::fstream::fstream。
 // rea decompile_all
 // name: <EXTERNAL>::std::fstream::fstream
 // address: 0x21fd20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformWindow::geometry 的调用。
 // rea decompile_all
 // name: QEglFSWindow::geometry
 // address: 0x12b07c

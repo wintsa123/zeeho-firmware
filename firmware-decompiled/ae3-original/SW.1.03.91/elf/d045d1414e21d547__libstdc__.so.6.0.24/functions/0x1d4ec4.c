@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 facet 的调用。
 // rea decompile_all
 // name: FUN_001d4ec4
 // address: 0x1d4ec4

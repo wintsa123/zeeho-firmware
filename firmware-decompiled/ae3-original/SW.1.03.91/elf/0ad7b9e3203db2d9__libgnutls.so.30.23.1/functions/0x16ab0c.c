@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_global_deinit、gnutls_global_init 的调用。
 // rea decompile_all
 // name: gnutls_global_set_mutex
 // address: 0x16ab0c

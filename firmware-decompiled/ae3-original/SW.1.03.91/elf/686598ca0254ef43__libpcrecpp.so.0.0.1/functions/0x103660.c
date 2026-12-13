@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Init。
 // rea decompile_all
 // name: pcrecpp::RE::Init
 // address: 0x103660

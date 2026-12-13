@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtCommandExecutorGoc 日志“load image failed”。
 // rea decompile_all
 // name: FUN_00464588
 // address: 0x464588

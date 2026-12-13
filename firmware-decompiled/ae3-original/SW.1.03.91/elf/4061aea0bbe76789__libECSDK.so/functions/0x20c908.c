@@ -1,3 +1,4 @@
+// 功能：PXC：发送 BTHIDStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendBTHIDStatus
 // address: 0x20c908

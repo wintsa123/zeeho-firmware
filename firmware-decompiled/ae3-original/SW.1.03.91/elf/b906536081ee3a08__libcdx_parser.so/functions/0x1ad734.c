@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MpgTimeMpeg2ReadPackSCR、MpgTimeMpeg1ReadPackSCR 的调用。
 // rea decompile_all
 // name: CalculateBaseSCR
 // address: 0x1ad734

@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 FixedSamplePositions。
 // rea decompile_all
 // name: QOpenGLTexture::setFixedSamplePositions
 // address: 0x3bab04

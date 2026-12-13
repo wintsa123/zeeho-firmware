@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointSizeF。
 // rea decompile_all
 // name: QFont::pointSizeF
 // address: 0x1e1740

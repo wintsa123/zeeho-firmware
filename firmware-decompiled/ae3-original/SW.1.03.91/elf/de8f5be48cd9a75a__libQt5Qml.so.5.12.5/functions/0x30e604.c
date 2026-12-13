@@ -1,3 +1,4 @@
+// 功能：QQmlAbstractBinding：判断是否为 ValueTypeProxy。
 // rea decompile_all
 // name: QQmlAbstractBinding::isValueTypeProxy
 // address: 0x30e604

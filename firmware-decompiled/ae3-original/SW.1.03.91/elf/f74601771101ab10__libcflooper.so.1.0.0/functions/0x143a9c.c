@@ -1,3 +1,4 @@
+// 功能：Looper：移除 Messages。
 // rea decompile_all
 // name: mmi::utils::Looper::removeMessages
 // address: 0x143a9c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort 的调用。
 // rea decompile_all
 // name: H264RemoveLong_at_index
 // address: 0x10cddc

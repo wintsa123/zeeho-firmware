@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::_Function_base::_Function_base。
 // rea decompile_all
 // name: FUN_0047b884
 // address: 0x47b884

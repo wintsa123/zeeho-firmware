@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VectorImpl::arrayImpl 的调用。
 // rea decompile_all
 // name: android::SortedVector<android::key_value_pair_t<android::String8,_android::String8>_>::array
 // address: 0x139cc8

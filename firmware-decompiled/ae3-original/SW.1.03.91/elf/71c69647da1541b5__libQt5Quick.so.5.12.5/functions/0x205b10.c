@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlGuiProvider::inputMethod。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlGuiProvider::inputMethod
 // address: 0x205b10

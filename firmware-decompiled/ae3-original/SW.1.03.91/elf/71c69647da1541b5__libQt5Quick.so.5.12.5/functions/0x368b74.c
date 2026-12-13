@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextStream::QTextStream、qt_QMetaEnum_debugOperator 的调用。
 // rea decompile_all
 // name: FUN_00368b74
 // address: 0x368b74

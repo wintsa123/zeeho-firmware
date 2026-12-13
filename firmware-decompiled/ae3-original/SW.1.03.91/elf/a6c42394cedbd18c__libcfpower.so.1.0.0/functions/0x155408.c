@@ -1,3 +1,4 @@
+// 功能：PowerManager：注册 Observer。
 // rea decompile_all
 // name: mmi::power::PowerManager::registerObserver
 // address: 0x155408

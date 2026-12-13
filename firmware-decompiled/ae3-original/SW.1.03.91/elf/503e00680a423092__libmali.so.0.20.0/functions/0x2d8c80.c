@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NEON_sshl、memcpy 的调用。
 // rea decompile_all
 // name: FUN_002d8c80
 // address: 0x2d8c80

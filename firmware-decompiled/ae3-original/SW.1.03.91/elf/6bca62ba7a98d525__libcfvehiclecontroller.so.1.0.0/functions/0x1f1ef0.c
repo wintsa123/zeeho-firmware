@@ -1,3 +1,4 @@
+// 功能：析构 VehicleControllerSettingCPListener 对象。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingCPListener::~VehicleControllerSettingCPListener
 // address: 0x1f1ef0

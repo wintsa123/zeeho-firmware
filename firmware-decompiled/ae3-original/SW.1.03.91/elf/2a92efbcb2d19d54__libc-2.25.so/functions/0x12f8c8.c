@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、setlocale 的调用。
 // rea decompile_all
 // name: catopen
 // address: 0x12f8c8

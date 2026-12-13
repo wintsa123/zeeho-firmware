@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_ciphers、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: SSL_get1_supported_ciphers
 // address: 0x132934

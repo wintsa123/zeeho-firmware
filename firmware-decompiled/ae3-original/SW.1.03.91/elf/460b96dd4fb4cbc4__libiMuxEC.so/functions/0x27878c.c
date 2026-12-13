@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_STRING_type_new 的调用。
 // rea decompile_all
 // name: FUN_0027878c
 // address: 0x27878c

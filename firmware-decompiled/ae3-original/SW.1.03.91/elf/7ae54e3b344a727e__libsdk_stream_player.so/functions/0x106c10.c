@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getVideoQueDataWait。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::getVideoQueDataWait
 // address: 0x106c10

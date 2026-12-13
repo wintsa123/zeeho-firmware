@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamRead、GetLE32 的调用。
 // rea decompile_all
 // name: AsfGetValue
 // address: 0x11be30

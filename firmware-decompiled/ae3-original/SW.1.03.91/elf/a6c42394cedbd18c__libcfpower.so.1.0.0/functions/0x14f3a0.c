@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::allocator<mmi::utils::CFSharedState<mmi::power::sys_power_state_t>>const&>
 // address: 0x14f3a0

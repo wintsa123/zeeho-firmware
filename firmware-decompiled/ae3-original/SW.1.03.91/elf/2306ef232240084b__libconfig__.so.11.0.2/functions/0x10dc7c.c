@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Setting::wrapSetting。
 // rea decompile_all
 // name: libconfig::Config::getRoot
 // address: 0x10dc7c

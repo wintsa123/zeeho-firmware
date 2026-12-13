@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0。
 // rea decompile_all
 // name: snd1_pcm_mmap_hw_backward
 // address: 0x168e38

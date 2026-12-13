@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 HighlightFollowsCurrentItem。
 // rea decompile_all
 // name: QQuickItemView::setHighlightFollowsCurrentItem
 // address: 0x20c4b0

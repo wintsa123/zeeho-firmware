@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_COMP_free_compression_methods，不传入参数。
 // rea decompile_all
 // name: SSL_COMP_free_compression_methods
 // address: 0x197d60

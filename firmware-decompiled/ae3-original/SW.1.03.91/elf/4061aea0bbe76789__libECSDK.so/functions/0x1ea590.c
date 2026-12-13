@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getAirplayInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getAirplayInfo
 // address: 0x1ea590

@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：判断是否为 RecursiveFilteringEnabled。
 // rea decompile_all
 // name: QSortFilterProxyModel::isRecursiveFilteringEnabled
 // address: 0x2b0760

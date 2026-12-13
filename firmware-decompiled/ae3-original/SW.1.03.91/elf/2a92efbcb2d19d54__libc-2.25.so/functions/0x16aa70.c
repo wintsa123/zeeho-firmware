@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0016ddb8。
 // rea decompile_all
 // name: _IO_file_setbuf
 // address: 0x16aa70

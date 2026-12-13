@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 s32、Avs2ReconstructCoefficients 的调用。
 // rea decompile_all
 // name: Avs2ReconstructCoefInfo
 // address: 0x1072fc

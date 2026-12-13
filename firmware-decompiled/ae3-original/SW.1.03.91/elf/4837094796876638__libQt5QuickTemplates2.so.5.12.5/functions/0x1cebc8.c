@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeViewAttached：判断是否为 NextItem。
 // rea decompile_all
 // name: QQuickSwipeViewAttached::isNextItem
 // address: 0x1cebc8

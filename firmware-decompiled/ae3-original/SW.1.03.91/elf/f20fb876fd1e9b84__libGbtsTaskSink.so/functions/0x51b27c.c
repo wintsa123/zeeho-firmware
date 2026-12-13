@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBccmdBootstrapReq 消息。
 // rea decompile_all
 // name: CsrBccmdBootstrapReqSer
 // address: 0x51b27c

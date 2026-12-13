@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilBllGetNofEntriesEx、memcmp 的调用。
 // rea decompile_all
 // name: FUN_005030bc
 // address: 0x5030bc

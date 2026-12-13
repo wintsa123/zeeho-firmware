@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_set_statusCtrl_register。
 // rea decompile_all
 // name: vp8_set_statusCtrl_register
 // address: 0x102640

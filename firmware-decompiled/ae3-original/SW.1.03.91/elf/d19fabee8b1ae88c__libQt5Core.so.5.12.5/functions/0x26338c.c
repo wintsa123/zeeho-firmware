@@ -1,3 +1,4 @@
+// 功能：QNonContiguousByteDeviceFactory：创建 Shared。
 // rea decompile_all
 // name: QNonContiguousByteDeviceFactory::createShared
 // address: 0x26338c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __snd_pcm_wait_in_lock。
 // rea decompile_all
 // name: FUN_00157420
 // address: 0x157420

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBslBusyStateCmSdcCloseIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtBslBusyStateCmSdcCloseIndHandler
 // address: 0x244ec0

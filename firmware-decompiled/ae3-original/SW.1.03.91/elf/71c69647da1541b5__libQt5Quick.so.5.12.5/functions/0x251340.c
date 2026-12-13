@@ -1,3 +1,4 @@
+// 功能：将 0 写入 this 偏移 0xb8 处的字段。
 // rea decompile_all
 // name: QQuickOpacityAnimatorJob::invalidate
 // address: 0x251340

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_BIT_STRING_new、ASN1_BIT_STRING_set_bit 的调用。
 // rea decompile_all
 // name: TS_RESP_CTX_add_failure_info
 // address: 0x26cdc0

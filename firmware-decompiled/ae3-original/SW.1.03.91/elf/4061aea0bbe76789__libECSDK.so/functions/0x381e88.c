@@ -1,3 +1,4 @@
+// 功能：_Rep：释放受管理的资源。
 // rea decompile_all
 // name: std::wstring::_Rep::_M_dispose
 // address: 0x381e88

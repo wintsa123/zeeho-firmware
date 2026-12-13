@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 isIgnoreCallChanged 信号。
 // rea decompile_all
 // name: BtPhoneData::isIgnoreCallChanged
 // address: 0x6c19a0

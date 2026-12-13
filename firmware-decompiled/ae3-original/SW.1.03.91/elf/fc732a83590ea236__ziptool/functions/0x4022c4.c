@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtoull、zip_stat_index 的调用。
 // rea decompile_all
 // name: FUN_004022c4
 // address: 0x4022c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::vector<unsigned_int,std::allocator<unsigned_int>>::_M_range_initialize<unsigned_int_const*>
 // address: 0x152c5c

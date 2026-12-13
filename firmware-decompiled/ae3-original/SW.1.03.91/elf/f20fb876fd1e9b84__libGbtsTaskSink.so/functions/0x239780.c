@@ -1,3 +1,4 @@
+// 功能：读取 local_name。
 // rea decompile_all
 // name: read_local_name
 // address: 0x239780

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001061c4、FUN_00106d60。
 // rea decompile_all
 // name: _ULaarch64_reg_states_iterate
 // address: 0x1033ec

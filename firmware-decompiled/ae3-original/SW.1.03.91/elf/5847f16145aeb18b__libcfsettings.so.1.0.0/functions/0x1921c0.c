@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：设置 CustomKey1。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::setCustomKey1
 // address: 0x1921c0

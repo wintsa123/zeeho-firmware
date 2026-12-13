@@ -1,3 +1,4 @@
+// 功能：将调用转交给 buttonBoxChanged。
 // rea decompile_all
 // name: QQuickDialogButtonBoxAttached::buttonBoxChanged
 // address: 0x186c60

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x1dc) 的值。
 // rea decompile_all
 // name: QQuickText::elideMode
 // address: 0x2f5d7c

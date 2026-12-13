@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: egl_color_buffer_increment_age
 // address: 0x307940

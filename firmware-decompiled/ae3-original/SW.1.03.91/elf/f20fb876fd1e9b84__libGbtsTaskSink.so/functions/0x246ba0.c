@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrUtf82Utf16String，不传入参数。
 // rea decompile_all
 // name: CsrUtf82Utf16String
 // address: 0x246ba0

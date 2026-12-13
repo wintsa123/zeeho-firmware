@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: ieee80211_he_op_ie_to_bss_conf
 // address: 0x10a1c8

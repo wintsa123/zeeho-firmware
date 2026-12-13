@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_direct_client_chk_xrun，不传入参数。
 // rea decompile_all
 // name: snd_pcm_direct_client_chk_xrun
 // address: 0x135420

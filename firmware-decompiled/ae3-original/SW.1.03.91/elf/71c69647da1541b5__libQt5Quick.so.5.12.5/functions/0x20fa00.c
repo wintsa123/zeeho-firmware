@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolve2xLocalFile。
 // rea decompile_all
 // name: QQuickImageBase::resolve2xLocalFile
 // address: 0x20fa00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、EVP_PBE_scrypt 的调用。
 // rea decompile_all
 // name: PKCS5_pbe2_set_scrypt
 // address: 0x187784

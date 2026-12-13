@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_control_audio_bandwidth 的调用。
 // rea decompile_all
 // name: silk_control_encoder
 // address: 0x119c28

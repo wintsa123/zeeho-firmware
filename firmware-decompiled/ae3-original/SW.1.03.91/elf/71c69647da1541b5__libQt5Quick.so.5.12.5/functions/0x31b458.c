@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImage 的 paintedGeometryChanged 信号。
 // rea decompile_all
 // name: QQuickImage::paintedGeometryChanged
 // address: 0x31b458

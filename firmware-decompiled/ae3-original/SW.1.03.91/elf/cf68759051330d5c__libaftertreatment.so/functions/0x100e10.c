@@ -1,3 +1,4 @@
+// 功能：调用 ATMCreate 并返回其结果。
 // rea decompile_all
 // name: ATMCreate
 // address: 0x100e10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PKCS7_free。
 // rea decompile_all
 // name: PKCS7_free
 // address: 0x1934f0

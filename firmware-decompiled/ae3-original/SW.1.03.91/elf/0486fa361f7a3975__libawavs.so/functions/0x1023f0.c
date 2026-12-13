@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsComputeAspectRatio。
 // rea decompile_all
 // name: AvsComputeAspectRatio
 // address: 0x1023f0

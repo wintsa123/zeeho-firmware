@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: uuid_is_null
 // address: 0x1021d0

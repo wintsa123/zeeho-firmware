@@ -1,3 +1,4 @@
+// 功能：构造 blocking_t 对象。
 // rea decompile_all
 // name: asio::execution::detail::blocking_t<0>::blocking_t
 // address: 0x217598

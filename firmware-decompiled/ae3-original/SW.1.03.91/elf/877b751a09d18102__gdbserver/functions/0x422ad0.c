@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00422a70。
 // rea decompile_all
 // name: _INIT_4
 // address: 0x422ad0

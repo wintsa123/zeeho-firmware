@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QWindowPrivate::effectiveState。
 // rea decompile_all
 // name: QWindow::windowState
 // address: 0x2104e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_free、ERR_set_mark 的调用。
 // rea decompile_all
 // name: FUN_0028020c
 // address: 0x28020c

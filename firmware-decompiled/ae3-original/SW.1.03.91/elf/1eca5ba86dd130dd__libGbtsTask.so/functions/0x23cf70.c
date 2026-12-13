@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCmnListSort，不传入参数。
 // rea decompile_all
 // name: CsrCmnListSort
 // address: 0x23cf70

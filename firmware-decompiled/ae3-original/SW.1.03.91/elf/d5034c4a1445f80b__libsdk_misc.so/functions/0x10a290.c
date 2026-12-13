@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUpper。
 // rea decompile_all
 // name: android::String8::toUpper
 // address: 0x10a290

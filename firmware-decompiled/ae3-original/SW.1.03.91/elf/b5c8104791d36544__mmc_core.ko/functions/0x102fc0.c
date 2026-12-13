@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_read_bkops_status 的调用。
 // rea decompile_all
 // name: mmc_start_bkops
 // address: 0x102fc0

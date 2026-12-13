@@ -1,3 +1,4 @@
+// 功能：将调用转交给 footerItemChanged。
 // rea decompile_all
 // name: QQuickItemView::footerItemChanged
 // address: 0x20e760

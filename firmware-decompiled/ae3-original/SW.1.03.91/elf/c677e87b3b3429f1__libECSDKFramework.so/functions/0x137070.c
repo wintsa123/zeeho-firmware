@@ -1,3 +1,4 @@
+// 功能：ECSDKTouchKeyManagerImpl：处理 SendTouchEvent。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKTouchKeyManagerImpl::handleSendTouchEvent
 // address: 0x137070

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011dc10，不传入参数。
 // rea decompile_all
 // name: sqlite3_value_int
 // address: 0x11dc74

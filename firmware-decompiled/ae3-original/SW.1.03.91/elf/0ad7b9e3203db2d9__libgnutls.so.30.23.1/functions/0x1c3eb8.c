@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_create_element、asn1_write_value 的调用。
 // rea decompile_all
 // name: gnutls_x509_ext_export_crl_dist_points
 // address: 0x1c3eb8

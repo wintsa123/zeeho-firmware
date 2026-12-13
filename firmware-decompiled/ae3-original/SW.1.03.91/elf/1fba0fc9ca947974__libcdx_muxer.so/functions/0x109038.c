@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 videoGetAvccTagSize、writeBe32Stream 的调用。
 // rea decompile_all
 // name: videoWriteAvccTag
 // address: 0x109038

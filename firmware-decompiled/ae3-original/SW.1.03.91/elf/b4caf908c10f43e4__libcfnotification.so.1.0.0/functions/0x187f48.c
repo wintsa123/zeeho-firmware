@@ -1,3 +1,4 @@
+// 功能：NotificationManager2：处理 NotificationHandled 事件。
 // rea decompile_all
 // name: mmi::notification::NotificationManager2::onNotificationHandled
 // address: 0x187f48

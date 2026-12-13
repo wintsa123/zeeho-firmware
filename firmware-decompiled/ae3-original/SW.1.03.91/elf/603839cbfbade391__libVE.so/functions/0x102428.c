@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 readSyncIdle、usleep 的调用。
 // rea decompile_all
 // name: veInquireIdle
 // address: 0x102428

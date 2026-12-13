@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00136c64。
 // rea decompile_all
 // name: SSL_CTX_use_cert_and_key
 // address: 0x138600

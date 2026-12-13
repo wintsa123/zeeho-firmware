@@ -1,3 +1,4 @@
+// 功能：将调用转交给 screenSubfactor。
 // rea decompile_all
 // name: QHighDpiScaling::screenSubfactor
 // address: 0x1e7d40

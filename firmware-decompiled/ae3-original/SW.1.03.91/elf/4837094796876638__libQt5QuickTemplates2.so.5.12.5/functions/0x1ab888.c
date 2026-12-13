@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickLabel::leftInset。
 // rea decompile_all
 // name: FUN_001ab888
 // address: 0x1ab888

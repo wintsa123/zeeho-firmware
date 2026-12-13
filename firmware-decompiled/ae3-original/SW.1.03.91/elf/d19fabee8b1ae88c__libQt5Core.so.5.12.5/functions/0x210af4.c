@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 z_gzclose_r、z_gzclose_w 的调用。
 // rea decompile_all
 // name: z_gzclose
 // address: 0x210af4

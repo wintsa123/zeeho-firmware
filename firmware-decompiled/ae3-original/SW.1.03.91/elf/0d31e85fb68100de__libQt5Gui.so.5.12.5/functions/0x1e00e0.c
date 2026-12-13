@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_convert_rgb888_to_rgb32。
 // rea decompile_all
 // name: qt_convert_rgb888_to_rgb32
 // address: 0x1e00e0

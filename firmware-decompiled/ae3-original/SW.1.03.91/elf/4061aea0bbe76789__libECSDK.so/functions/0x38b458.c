@@ -1,3 +1,4 @@
+// 功能：析构 wstringbuf 对象。
 // rea decompile_all
 // name: std::__cxx11::wstringbuf::~wstringbuf
 // address: 0x38b458

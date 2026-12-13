@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pixman_image_create_conical_gradient。
 // rea decompile_all
 // name: FUN_00138d38
 // address: 0x138d38

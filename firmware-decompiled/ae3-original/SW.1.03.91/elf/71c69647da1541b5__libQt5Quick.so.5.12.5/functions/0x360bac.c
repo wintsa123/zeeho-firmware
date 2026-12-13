@@ -1,3 +1,4 @@
+// 功能：QQuickListView：设置 HighlightMoveDuration。
 // rea decompile_all
 // name: QQuickListView::setHighlightMoveDuration
 // address: 0x360bac

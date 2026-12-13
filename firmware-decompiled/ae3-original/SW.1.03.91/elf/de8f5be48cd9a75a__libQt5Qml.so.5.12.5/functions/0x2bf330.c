@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：设置 UrlInterceptor。
 // rea decompile_all
 // name: QQmlEngine::setUrlInterceptor
 // address: 0x2bf330

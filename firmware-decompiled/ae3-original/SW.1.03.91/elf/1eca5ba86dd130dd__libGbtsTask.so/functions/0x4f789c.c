@@ -1,3 +1,4 @@
+// 功能：构造 receive_synchronization_train_req 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_receive_synchronization_train_req
 // address: 0x4f789c

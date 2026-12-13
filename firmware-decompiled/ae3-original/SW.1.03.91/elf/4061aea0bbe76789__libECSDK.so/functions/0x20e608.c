@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 AllCarInfo。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendAllCarInfo
 // address: 0x20e608

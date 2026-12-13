@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_switch_to_get_mode、_IO_free_backup_area 的调用。
 // rea decompile_all
 // name: __underflow
 // address: 0x16d7b0

@@ -1,3 +1,4 @@
+// 功能：QQuickItemGroup：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickItemGroup::metaObject
 // address: 0x123db0

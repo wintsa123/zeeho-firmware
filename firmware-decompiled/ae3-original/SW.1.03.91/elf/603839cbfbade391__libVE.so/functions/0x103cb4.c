@@ -1,3 +1,4 @@
+// 功能：禁用 Decoder。
 // rea decompile_all
 // name: disableDecoder
 // address: 0x103cb4

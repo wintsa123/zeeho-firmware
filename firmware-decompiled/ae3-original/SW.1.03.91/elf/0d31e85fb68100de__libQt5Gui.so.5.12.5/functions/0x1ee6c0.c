@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fallbackThemeName，不传入参数。
 // rea decompile_all
 // name: QIconLoader::fallbackThemeName
 // address: 0x1ee6c0

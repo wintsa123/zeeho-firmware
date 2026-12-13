@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tls12_get_psigalgs 的调用。
 // rea decompile_all
 // name: ssl_set_client_disabled
 // address: 0x1ec6f8

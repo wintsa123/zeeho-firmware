@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __cxa_throw_bad_array_new_length。
 // rea decompile_all
 // name: <EXTERNAL>::__cxa_throw_bad_array_new_length
 // address: 0x4054d0

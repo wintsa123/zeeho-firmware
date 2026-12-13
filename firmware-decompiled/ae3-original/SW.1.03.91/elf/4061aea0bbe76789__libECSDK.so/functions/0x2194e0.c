@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 QueryVRTips。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendQueryVRTips
 // address: 0x2194e0

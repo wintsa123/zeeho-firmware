@@ -1,3 +1,4 @@
+// 功能：构造 InputRpcRequestHandler 对象。
 // rea decompile_all
 // name: mmi::input::InputRpcRequestHandler::InputRpcRequestHandler
 // address: 0x161020

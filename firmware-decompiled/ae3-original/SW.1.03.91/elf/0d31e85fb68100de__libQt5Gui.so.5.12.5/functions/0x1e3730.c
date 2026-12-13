@@ -1,3 +1,4 @@
+// 功能：QTextCharFormat：设置 UnderlineStyle。
 // rea decompile_all
 // name: QTextCharFormat::setUnderlineStyle
 // address: 0x1e3730

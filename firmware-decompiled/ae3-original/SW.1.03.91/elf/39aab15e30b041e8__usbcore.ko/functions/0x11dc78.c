@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sysfs_create_link 的调用。
 // rea decompile_all
 // name: FUN_0011dc78
 // address: 0x11dc78

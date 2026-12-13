@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_rsa_generate_fips186_4_keypair 的调用。
 // rea decompile_all
 // name: FUN_001f9670
 // address: 0x1f9670

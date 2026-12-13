@@ -1,3 +1,4 @@
+// 功能：QDataStream：写入 Bytes。
 // rea decompile_all
 // name: QDataStream::writeBytes
 // address: 0x30e768

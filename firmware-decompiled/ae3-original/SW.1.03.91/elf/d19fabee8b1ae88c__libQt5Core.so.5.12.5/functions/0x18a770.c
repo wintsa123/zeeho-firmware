@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSpace_helper。
 // rea decompile_all
 // name: QChar::isSpace_helper
 // address: 0x18a770

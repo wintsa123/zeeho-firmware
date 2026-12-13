@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 oma_rmvb_init、memcpy 的调用。
 // rea decompile_all
 // name: ATRACframeDec
 // address: 0x103848

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::_Rep::_M_destroy、_M_erase 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<std::string_const,std::pair<std::string_const,std::string_const>,std::_Select1st<std::pair<std::string_const,std::string_const>>,std::less<std::string_const>,std::allocator<std::pair<std::string_const,std::string_const>>>::_M_erase
 // address: 0xf6db90

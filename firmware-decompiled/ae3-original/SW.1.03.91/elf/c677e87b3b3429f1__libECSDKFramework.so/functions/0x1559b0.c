@@ -1,3 +1,4 @@
+// 功能：析构 ECSDKAccessDevice 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAccessDevice::~ECSDKAccessDevice
 // address: 0x1559b0

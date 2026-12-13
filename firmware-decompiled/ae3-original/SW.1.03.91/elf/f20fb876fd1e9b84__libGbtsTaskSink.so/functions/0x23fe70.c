@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIGH_LeSignalReceive，不传入参数。
 // rea decompile_all
 // name: SIGH_LeSignalReceive
 // address: 0x23fe70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“start getMacAddress”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::getMacAddress
 // address: 0x27983c

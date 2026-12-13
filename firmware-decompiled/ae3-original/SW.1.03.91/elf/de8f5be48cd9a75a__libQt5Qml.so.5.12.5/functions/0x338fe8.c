@@ -1,3 +1,4 @@
+// 功能：析构 QQmlInstantiatorPrivate 对象。
 // rea decompile_all
 // name: QQmlInstantiatorPrivate::~QQmlInstantiatorPrivate
 // address: 0x338fe8

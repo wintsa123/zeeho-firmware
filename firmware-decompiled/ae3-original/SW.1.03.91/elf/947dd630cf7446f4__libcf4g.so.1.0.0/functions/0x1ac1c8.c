@@ -1,3 +1,4 @@
+// 功能：FourGManagerService：读取 VinNumber。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::getVinNumber
 // address: 0x1ac1c8

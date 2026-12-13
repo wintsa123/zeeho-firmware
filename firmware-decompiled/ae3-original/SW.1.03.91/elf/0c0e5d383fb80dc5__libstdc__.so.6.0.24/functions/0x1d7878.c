@@ -1,3 +1,4 @@
+// 功能：wstring：移除指定元素。
 // rea decompile_all
 // name: std::wstring::erase
 // address: 0x1d7878

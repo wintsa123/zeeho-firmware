@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_u_int、xdr_array 的调用。
 // rea decompile_all
 // name: xdr_unixcred
 // address: 0x1ee6e8

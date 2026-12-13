@@ -1,3 +1,4 @@
+// 功能：析构 stdio_filebuf 对象。
 // rea decompile_all
 // name: __gnu_cxx::stdio_filebuf<char,std::char_traits<char>>::~stdio_filebuf
 // address: 0x1e56f0

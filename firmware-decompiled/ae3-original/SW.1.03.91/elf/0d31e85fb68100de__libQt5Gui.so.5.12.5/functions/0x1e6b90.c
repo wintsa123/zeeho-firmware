@@ -1,3 +1,4 @@
+// 功能：构造 QSurface 对象。
 // rea decompile_all
 // name: QSurface::QSurface
 // address: 0x1e6b90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_net 日志“MMI mmi_net started...”。
 // rea decompile_all
 // name: FUN_00409658
 // address: 0x409658

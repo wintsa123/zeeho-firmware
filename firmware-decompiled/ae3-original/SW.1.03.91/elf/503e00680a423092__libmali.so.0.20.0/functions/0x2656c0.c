@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x195 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glMultiTexCoord4b
 // address: 0x2656c0

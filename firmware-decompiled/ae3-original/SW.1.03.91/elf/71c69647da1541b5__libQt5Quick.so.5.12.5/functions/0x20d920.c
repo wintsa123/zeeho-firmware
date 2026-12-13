@@ -1,3 +1,4 @@
+// 功能：将调用转交给 localize。
 // rea decompile_all
 // name: QQuickHandlerPoint::localize
 // address: 0x20d920

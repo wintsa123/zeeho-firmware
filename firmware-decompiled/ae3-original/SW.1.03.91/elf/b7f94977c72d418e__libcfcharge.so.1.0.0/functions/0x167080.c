@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_next。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<int_const,std::shared_ptr<void>>,false>::_M_next
 // address: 0x167080

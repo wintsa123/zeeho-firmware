@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __cxa_throw_bad_array_new_length
 // address: 0x107dab4

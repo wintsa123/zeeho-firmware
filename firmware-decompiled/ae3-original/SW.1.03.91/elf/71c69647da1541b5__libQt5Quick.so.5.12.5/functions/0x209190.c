@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindowPrivate::closestAcceptableGeometry。
 // rea decompile_all
 // name: <EXTERNAL>::QWindowPrivate::closestAcceptableGeometry
 // address: 0x209190

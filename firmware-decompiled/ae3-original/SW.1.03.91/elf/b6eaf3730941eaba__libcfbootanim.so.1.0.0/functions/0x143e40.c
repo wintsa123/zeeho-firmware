@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getScreenResolution。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::getScreenResolution
 // address: 0x143e40

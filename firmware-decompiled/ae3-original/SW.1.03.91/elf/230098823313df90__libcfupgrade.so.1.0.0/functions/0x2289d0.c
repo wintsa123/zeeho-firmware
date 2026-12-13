@@ -1,3 +1,4 @@
+// 功能：析构 deque 对象。
 // rea decompile_all
 // name: std::deque<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::~deque
 // address: 0x2289d0

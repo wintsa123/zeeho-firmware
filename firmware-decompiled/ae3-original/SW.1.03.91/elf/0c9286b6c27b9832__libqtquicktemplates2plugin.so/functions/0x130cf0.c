@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolTip::accessibilityActiveChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolTip::accessibilityActiveChanged
 // address: 0x130cf0

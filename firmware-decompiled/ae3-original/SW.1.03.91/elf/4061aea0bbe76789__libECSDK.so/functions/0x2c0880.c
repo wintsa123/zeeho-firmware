@@ -1,3 +1,4 @@
+// 功能：判断是否为 NewAdbVersion。
 // rea decompile_all
 // name: isNewAdbVersion
 // address: 0x2c0880

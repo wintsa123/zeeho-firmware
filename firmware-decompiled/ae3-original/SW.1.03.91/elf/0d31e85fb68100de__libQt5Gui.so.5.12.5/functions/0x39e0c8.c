@@ -1,3 +1,4 @@
+// 功能：QOpenGLFramebufferObjectFormat：设置 Mipmap。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::setMipmap
 // address: 0x39e0c8

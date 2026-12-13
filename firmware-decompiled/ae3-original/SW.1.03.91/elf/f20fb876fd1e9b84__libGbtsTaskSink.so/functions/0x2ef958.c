@@ -1,3 +1,4 @@
+// 功能：判断是否为 other_av_connecting_by_addr。
 // rea decompile_all
 // name: is_other_av_connecting_by_addr
 // address: 0x2ef958

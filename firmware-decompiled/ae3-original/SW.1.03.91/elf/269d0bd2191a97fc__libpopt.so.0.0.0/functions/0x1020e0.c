@@ -1,3 +1,4 @@
+// 功能：将调用转交给 poptPrintUsage，不传入参数。
 // rea decompile_all
 // name: poptPrintUsage
 // address: 0x1020e0

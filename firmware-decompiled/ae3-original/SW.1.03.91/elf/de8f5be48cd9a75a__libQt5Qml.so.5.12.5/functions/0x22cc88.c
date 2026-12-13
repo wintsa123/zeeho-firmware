@@ -1,3 +1,4 @@
+// 功能：FunctionObject：创建 ConstructorFunction。
 // rea decompile_all
 // name: QV4::FunctionObject::createConstructorFunction
 // address: 0x22cc88

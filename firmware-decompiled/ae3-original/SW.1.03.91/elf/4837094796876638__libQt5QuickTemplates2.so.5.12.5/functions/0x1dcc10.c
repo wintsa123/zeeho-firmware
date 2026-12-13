@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDial 的 pressedChanged 信号。
 // rea decompile_all
 // name: QQuickDial::pressedChanged
 // address: 0x1dcc10

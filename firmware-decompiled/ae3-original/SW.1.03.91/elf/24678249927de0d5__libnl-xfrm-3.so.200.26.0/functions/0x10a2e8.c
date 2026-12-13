@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nl_addr_get_binary_addr 的调用。
 // rea decompile_all
 // name: xfrmnl_sa_build_get_request
 // address: 0x10a2e8

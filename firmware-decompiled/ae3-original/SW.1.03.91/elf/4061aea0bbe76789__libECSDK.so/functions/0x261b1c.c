@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、std::__throw_length_error 的调用。
 // rea decompile_all
 // name: FUN_00261b1c
 // address: 0x261b1c

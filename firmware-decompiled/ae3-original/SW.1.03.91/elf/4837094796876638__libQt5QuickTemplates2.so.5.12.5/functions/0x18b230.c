@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 AutoRepeatDelay。
 // rea decompile_all
 // name: QQuickAbstractButton::setAutoRepeatDelay
 // address: 0x18b230

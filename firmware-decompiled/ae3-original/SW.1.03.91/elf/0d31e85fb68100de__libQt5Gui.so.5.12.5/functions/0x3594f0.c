@@ -1,3 +1,4 @@
+// 功能：QPen：执行赋值操作。
 // rea decompile_all
 // name: QPen::operator=
 // address: 0x3594f0

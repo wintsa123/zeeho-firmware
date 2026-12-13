@@ -1,3 +1,4 @@
+// 功能：将 0 写入 DAT_00126c88。
 // rea decompile_all
 // name: usb_init_pool_max
 // address: 0x11e610

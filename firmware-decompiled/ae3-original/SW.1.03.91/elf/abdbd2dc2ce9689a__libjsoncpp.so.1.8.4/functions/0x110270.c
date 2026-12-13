@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasComment，不传入参数。
 // rea decompile_all
 // name: Json::Value::hasComment
 // address: 0x110270

@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：处理定时器事件。
 // rea decompile_all
 // name: QQuickMouseArea::timerEvent
 // address: 0x31f448

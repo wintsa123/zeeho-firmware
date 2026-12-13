@@ -1,3 +1,4 @@
+// 功能：发出 QQuickViewSection 的 propertyChanged 信号。
 // rea decompile_all
 // name: QQuickViewSection::propertyChanged
 // address: 0x35a170

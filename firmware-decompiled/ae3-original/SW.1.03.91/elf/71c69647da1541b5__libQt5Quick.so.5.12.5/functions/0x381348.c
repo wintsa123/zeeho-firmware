@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：更新 LogAndStatus。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::updateLogAndStatus
 // address: 0x381348

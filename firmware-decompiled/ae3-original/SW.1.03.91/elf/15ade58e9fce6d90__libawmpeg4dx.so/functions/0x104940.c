@@ -1,3 +1,4 @@
+// 功能：调用 Mp4WmvBlockInter 并返回其结果。
 // rea decompile_all
 // name: Mp4WmvBlockInter
 // address: 0x104940

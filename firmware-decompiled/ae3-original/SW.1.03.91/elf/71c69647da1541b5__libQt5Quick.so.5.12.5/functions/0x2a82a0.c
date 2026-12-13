@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cancelExclusiveGrabImpl、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QQuickEventPoint::cancelExclusiveGrab
 // address: 0x2a82a0

@@ -1,3 +1,4 @@
+// 功能：初始化 temporalfilter。
 // rea decompile_all
 // name: init_temporalfilter
 // address: 0x1183f8

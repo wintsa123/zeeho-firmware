@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalPaddingChanged。
 // rea decompile_all
 // name: QQuickPopup::verticalPaddingChanged
 // address: 0x182190

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[3] != 0。
 // rea decompile_all
 // name: oggpack_writetrunc
 // address: 0x102e94

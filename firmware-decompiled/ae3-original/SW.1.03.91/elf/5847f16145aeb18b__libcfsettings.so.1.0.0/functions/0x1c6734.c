@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::onMessageReceived
 // address: 0x1c6734

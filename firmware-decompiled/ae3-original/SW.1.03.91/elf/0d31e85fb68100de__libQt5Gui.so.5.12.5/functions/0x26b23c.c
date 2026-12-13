@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QFont::letterSpacing
 // address: 0x26b23c

@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemFree 释放内存。
 // rea decompile_all
 // name: dm_ble_advertising_deinit
 // address: 0x4ce4e0

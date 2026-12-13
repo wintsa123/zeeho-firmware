@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::condition_variable::condition_variable。
 // rea decompile_all
 // name: <EXTERNAL>::std::condition_variable::condition_variable
 // address: 0x197fa0

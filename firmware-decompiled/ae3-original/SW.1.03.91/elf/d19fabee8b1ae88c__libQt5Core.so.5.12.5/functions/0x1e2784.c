@@ -1,3 +1,4 @@
+// 功能：QLocalePrivate：更新 SystemPrivate。
 // rea decompile_all
 // name: QLocalePrivate::updateSystemPrivate
 // address: 0x1e2784

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 initialize_job_signals。
 // rea decompile_all
 // name: <EXTERNAL>::initialize_job_signals
 // address: 0x100e80

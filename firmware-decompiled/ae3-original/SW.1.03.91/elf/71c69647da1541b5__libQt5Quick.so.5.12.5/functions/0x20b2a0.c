@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isInvertible。
 // rea decompile_all
 // name: QTransform::isInvertible
 // address: 0x20b2a0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRangeSliderNode 的 valueChanged 信号。
 // rea decompile_all
 // name: QQuickRangeSliderNode::valueChanged
 // address: 0x1e19f0

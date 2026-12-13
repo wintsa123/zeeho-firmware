@@ -1,3 +1,4 @@
+// 功能：将调用转交给 broadcastTimeStatus。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::broadcastTimeStatus
 // address: 0x162880

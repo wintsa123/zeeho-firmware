@@ -1,3 +1,4 @@
+// 功能：构造 AutEvent 对象。
 // rea decompile_all
 // name: AutEvent::AutEvent
 // address: 0x10668c

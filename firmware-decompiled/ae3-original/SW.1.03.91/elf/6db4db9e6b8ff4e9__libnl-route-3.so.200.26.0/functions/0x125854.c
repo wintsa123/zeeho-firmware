@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __flags2str，不传入参数。
 // rea decompile_all
 // name: rtnl_link_bridge_flags2str
 // address: 0x125854

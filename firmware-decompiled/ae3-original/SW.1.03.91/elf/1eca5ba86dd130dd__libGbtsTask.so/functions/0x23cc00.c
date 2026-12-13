@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sokcet_on_spp_connected，不传入参数。
 // rea decompile_all
 // name: sokcet_on_spp_connected
 // address: 0x23cc00

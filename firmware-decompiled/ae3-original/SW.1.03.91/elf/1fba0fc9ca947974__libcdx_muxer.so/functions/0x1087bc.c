@@ -1,3 +1,4 @@
+// 功能：查找 AvcStartcode。
 // rea decompile_all
 // name: findAvcStartcode
 // address: 0x1087bc

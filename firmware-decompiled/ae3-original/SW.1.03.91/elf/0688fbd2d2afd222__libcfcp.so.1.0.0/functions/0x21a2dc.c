@@ -1,3 +1,4 @@
+// 功能：构造 CpRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::cp::CpRpcClientListener::CpRpcClientListener
 // address: 0x21a2dc

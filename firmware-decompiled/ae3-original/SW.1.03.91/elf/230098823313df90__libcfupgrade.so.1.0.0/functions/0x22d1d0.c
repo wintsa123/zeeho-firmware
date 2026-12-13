@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 DownloadResultToCloud。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyDownloadResultToCloud
 // address: 0x22d1d0

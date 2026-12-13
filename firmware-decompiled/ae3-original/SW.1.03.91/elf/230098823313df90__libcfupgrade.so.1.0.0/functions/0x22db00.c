@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<mmi::upgrade::PackageFileInfo,std::move_iterator<mmi::upgrade::PackageFileInfo*>>
 // address: 0x22db00

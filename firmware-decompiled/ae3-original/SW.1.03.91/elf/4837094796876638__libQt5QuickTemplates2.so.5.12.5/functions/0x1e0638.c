@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPage 的 footerChanged 信号。
 // rea decompile_all
 // name: QQuickPage::footerChanged
 // address: 0x1e0638

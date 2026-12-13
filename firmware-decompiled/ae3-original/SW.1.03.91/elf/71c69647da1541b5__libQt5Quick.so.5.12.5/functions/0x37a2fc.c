@@ -1,3 +1,4 @@
+// 功能：调用 QQuickGridMesh::resolutionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0037a2fc
 // address: 0x37a2fc

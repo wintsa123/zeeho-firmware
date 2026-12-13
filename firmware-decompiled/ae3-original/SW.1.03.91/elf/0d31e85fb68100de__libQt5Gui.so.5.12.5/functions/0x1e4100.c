@@ -1,3 +1,4 @@
+// 功能：析构 ActivationObserver 对象。
 // rea decompile_all
 // name: QAccessible::ActivationObserver::~ActivationObserver
 // address: 0x1e4100

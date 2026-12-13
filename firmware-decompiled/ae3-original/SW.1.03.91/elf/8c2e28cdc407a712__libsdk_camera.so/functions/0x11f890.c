@@ -1,3 +1,4 @@
+// 功能：调用 length 并返回其结果。
 // rea decompile_all
 // name: android::String8::length
 // address: 0x11f890

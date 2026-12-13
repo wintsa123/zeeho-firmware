@@ -1,3 +1,4 @@
+// 功能：WeakValue：执行赋值操作。
 // rea decompile_all
 // name: QV4::WeakValue::operator=
 // address: 0x216e54

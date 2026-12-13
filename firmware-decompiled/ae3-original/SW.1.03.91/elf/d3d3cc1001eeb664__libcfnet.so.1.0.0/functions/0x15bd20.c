@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::net::NetManager,std::allocator<mmi::net::NetManager>>
 // address: 0x15bd20

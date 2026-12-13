@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAnimationGroupJob::topLevelAnimationLoopChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QAnimationGroupJob::topLevelAnimationLoopChanged
 // address: 0x208bc0

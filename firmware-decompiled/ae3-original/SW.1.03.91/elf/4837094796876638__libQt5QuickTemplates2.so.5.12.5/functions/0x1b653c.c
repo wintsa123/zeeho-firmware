@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::setFlag、QQuickItem::setAcceptedMouseButtons 的调用。
 // rea decompile_all
 // name: QQuickPanePrivate::init
 // address: 0x1b653c

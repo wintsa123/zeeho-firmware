@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CONF_CTX_set_ssl_ctx、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: FUN_00458c50
 // address: 0x458c50

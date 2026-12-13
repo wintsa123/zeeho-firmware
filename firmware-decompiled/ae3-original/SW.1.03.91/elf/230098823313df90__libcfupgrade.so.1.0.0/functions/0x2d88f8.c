@@ -1,3 +1,4 @@
+// 功能：DownloadProgressAggregator：添加 Sample。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::addSample
 // address: 0x2d88f8

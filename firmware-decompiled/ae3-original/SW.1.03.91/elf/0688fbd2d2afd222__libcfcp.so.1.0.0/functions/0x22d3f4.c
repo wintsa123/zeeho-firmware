@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::function::operator_cast_to_bool、shared_lock 的调用。
 // rea decompile_all
 // name: mmi::cp::CpMcuHandler::blockRead
 // address: 0x22d3f4

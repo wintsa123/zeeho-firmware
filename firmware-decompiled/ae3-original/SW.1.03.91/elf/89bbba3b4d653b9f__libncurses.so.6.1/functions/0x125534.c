@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _nc_align_termtype。
 // rea decompile_all
 // name: FUN_00125534
 // address: 0x125534

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLetter，不传入参数。
 // rea decompile_all
 // name: QXmlUtils::isLetter
 // address: 0x1854d0

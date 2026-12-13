@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00260d74。
 // rea decompile_all
 // name: _INIT_2
 // address: 0x260e1c

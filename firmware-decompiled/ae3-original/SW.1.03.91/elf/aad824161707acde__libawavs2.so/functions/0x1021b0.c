@@ -1,3 +1,4 @@
+// 功能：调用 Avs2ParseSequenceInf 并返回其结果。
 // rea decompile_all
 // name: Avs2ParseSequenceInf
 // address: 0x1021b0

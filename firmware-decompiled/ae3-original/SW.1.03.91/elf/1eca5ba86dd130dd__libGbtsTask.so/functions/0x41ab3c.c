@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtPassThroughCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtPassThroughCfmSer
 // address: 0x41ab3c

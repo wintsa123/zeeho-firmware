@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、CsrMblkDestroy 的调用。
 // rea decompile_all
 // name: rfc_channel_destroy
 // address: 0x4f4ae8

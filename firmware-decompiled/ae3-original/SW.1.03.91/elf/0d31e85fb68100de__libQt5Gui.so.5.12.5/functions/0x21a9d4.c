@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 RawScreenPositions。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setRawScreenPositions
 // address: 0x21a9d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QIconLoader::fallbackSearchPaths。
 // rea decompile_all
 // name: FUN_0025f300
 // address: 0x25f300

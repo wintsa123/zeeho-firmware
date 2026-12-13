@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::utils::FutureHolder::cacheFuture<mmi::utils::HttpResponseBinary>
 // address: 0x184b30

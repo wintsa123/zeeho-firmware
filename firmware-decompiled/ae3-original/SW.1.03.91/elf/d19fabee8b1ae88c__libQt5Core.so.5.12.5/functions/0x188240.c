@@ -1,3 +1,4 @@
+// 功能：析构 QProcessEnvironment 对象。
 // rea decompile_all
 // name: QProcessEnvironment::~QProcessEnvironment
 // address: 0x188240

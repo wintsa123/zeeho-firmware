@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0xc。
 // rea decompile_all
 // name: sqlite3_limit
 // address: 0x116b00

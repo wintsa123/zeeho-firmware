@@ -1,3 +1,4 @@
+// 功能：构造 AudioEffectCPListener 对象。
 // rea decompile_all
 // name: mmi::audio::AudioEffectCPListener::AudioEffectCPListener
 // address: 0x1b0a90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、memcpy 的调用。
 // rea decompile_all
 // name: atbm_internal_rate_to_rateidx
 // address: 0x165b08

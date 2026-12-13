@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_TRUST_get_by_id、X509_PURPOSE_get_by_id 的调用。
 // rea decompile_all
 // name: X509_STORE_CTX_purpose_inherit
 // address: 0x25ffb8

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScLocalOobDataExpiredInd 消息。
 // rea decompile_all
 // name: CsrBtScLocalOobDataExpiredIndSer
 // address: 0x4a5bf0

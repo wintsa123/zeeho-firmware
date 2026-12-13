@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_7 == 2。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::itemsAboutToBeMoved
 // address: 0x29c948

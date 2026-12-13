@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_asn1_get_count 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_asn1_get_count
 // address: 0x191890

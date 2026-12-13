@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::ECSDK::getInstance、ecLog 的调用。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::ECSDKRelease
 // address: 0x1691e8

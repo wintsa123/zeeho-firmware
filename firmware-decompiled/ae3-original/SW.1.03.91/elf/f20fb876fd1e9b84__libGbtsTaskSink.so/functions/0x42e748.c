@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvSetQosIntervalReq 消息。
 // rea decompile_all
 // name: CsrBtAvSetQosIntervalReqSer
 // address: 0x42e748

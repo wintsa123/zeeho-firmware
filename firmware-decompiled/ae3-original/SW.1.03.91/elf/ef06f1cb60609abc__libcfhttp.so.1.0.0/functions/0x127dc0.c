@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stoul。
 // rea decompile_all
 // name: std::__cxx11::stoul
 // address: 0x127dc0

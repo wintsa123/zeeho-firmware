@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FilePos::FileReadNextBuffer、x_AddResult 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::TokenPos::ParseNode
 // address: 0x313bc8

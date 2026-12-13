@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompSetCallback 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompSetCallback
 // address: 0x1072a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTriangulatingStroker::process。
 // rea decompile_all
 // name: <EXTERNAL>::QTriangulatingStroker::process
 // address: 0x1121c0

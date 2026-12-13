@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrThreadEqual，不传入参数。
 // rea decompile_all
 // name: CsrThreadEqual
 // address: 0x2429a0

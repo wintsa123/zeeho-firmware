@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCursor::block。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCursor::block
 // address: 0x208a70

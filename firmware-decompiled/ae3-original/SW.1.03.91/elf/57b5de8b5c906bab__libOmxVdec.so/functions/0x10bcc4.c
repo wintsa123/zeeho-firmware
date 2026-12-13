@@ -1,3 +1,4 @@
+// 功能：读取 PortDef。
 // rea decompile_all
 // name: getPortDef
 // address: 0x10bcc4

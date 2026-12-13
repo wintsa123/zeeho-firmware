@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(uint *)*param_1 & 0x3f 分派处理分支。
 // rea decompile_all
 // name: FUN_003edb7c
 // address: 0x3edb7c

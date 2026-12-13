@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 10 处的操作。
 // rea decompile_all
 // name: FUN_00b019f8
 // address: 0xb019f8

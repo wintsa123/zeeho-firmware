@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineCount。
 // rea decompile_all
 // name: QQuickText::lineCount
 // address: 0x209370

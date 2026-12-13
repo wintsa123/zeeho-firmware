@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCryptographicHash::result、QCryptographicHash::QCryptographicHash 的调用。
 // rea decompile_all
 // name: QMessageAuthenticationCode::result
 // address: 0x1ebbd8

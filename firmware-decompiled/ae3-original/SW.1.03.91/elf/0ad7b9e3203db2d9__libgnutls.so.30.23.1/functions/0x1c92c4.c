@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_rnd、gnutls_ocsp_req_set_nonce 的调用。
 // rea decompile_all
 // name: gnutls_ocsp_req_randomize_nonce
 // address: 0x1c92c4

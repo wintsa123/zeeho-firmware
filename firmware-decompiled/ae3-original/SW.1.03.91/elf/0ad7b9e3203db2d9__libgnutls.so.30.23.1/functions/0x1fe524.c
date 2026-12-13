@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_ecc_mod_mul、__gmpn_sub_n 的调用。
 // rea decompile_all
 // name: FUN_001fe524
 // address: 0x1fe524

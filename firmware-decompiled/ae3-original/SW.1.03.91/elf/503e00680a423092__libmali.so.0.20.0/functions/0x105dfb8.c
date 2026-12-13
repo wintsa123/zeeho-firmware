@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_compare、wcslen 的调用。
 // rea decompile_all
 // name: std::collate<wchar_t>::do_compare
 // address: 0x105dfb8

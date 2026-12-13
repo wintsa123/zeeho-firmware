@@ -1,3 +1,4 @@
+// 功能：析构 QPageSize 对象。
 // rea decompile_all
 // name: QPageSize::~QPageSize
 // address: 0x322500

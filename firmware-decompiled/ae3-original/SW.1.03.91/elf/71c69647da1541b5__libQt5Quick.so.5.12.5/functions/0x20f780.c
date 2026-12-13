@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preferredHighlightBeginChanged。
 // rea decompile_all
 // name: QQuickItemView::preferredHighlightBeginChanged
 // address: 0x20f780

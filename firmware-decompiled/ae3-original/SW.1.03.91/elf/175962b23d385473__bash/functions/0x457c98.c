@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strvec_create 的调用。
 // rea decompile_all
 // name: FUN_00457c98
 // address: 0x457c98

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::SignatureUtil::md5sum。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::SignatureUtil::md5sum
 // address: 0x14c800

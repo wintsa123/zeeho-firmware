@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_bad_alloc、string::string 的调用。
 // rea decompile_all
 // name: std::vector<std::string,std::allocator<std::string>>::_M_assign_aux<llvm::StringRef*>
 // address: 0xfa53d0

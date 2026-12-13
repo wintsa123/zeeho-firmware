@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：设置 Group。
 // rea decompile_all
 // name: QQuickAbstractAnimation::setGroup
 // address: 0x2274ac

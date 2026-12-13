@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：更新 ShaderVars。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::updateShaderVars
 // address: 0x37c6f0

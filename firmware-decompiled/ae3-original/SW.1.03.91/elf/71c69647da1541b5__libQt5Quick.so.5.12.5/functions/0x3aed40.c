@@ -1,3 +1,4 @@
+// 功能：QQuickPointerHandler：设置 ExclusiveGrab。
 // rea decompile_all
 // name: QQuickPointerHandler::setExclusiveGrab
 // address: 0x3aed40

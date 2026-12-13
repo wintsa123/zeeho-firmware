@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtMemCpyPack。
 // rea decompile_all
 // name: memcpy_pack128
 // address: 0x4daf30

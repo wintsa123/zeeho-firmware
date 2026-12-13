@@ -1,3 +1,4 @@
+// 功能：QQuickSlider：重置 TouchDragThreshold。
 // rea decompile_all
 // name: QQuickSlider::resetTouchDragThreshold
 // address: 0x1c4b20

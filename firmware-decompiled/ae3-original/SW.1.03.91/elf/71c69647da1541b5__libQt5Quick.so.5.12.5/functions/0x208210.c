@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::position。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::position
 // address: 0x208210

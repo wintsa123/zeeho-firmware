@@ -1,3 +1,4 @@
+// 功能：构造 AddmUpgradeResponse 对象。
 // rea decompile_all
 // name: mmi::upgrade::AddmUpgradeResponse::AddmUpgradeResponse
 // address: 0x11d210

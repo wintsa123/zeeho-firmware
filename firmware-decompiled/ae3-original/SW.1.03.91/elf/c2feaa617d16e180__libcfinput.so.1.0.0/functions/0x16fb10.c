@@ -1,3 +1,4 @@
+// 功能：_Rb_tree：移除指定元素。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,mmi::input::KeyCode,std::_Identity<mmi::input::KeyCode>,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::erase
 // address: 0x16fb10

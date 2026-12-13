@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DeferredData、disconnectNotifiers 的调用。
 // rea decompile_all
 // name: QQmlData::destroyed
 // address: 0x2c16a4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RCModelEstimator，不传入参数。
 // rea decompile_all
 // name: RCModelEstimator
 // address: 0x105820

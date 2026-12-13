@@ -1,3 +1,4 @@
+// 功能：调用 UI_get0_action_string 并返回其结果。
 // rea decompile_all
 // name: UI_get0_action_string
 // address: 0x196020

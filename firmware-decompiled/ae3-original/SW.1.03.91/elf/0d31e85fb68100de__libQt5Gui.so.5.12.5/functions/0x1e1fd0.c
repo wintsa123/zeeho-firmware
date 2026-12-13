@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filterSelected。
 // rea decompile_all
 // name: QPlatformFileDialogHelper::filterSelected
 // address: 0x1e1fd0

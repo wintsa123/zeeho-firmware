@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_pcert_import_x509_raw、gnutls_pcert_import_rawpk_raw 的调用。
 // rea decompile_all
 // name: FUN_00167738
 // address: 0x167738

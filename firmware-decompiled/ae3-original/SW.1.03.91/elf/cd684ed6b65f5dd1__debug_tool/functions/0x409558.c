@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x3f >> 6 的值。
 // rea decompile_all
 // name: std::_Bvector_base<std::allocator<bool>>::_S_nword
 // address: 0x409558

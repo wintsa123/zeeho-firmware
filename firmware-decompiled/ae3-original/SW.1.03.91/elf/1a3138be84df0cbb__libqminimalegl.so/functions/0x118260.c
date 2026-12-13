@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSurfaceFormat::setBlueBufferSize。
 // rea decompile_all
 // name: <EXTERNAL>::QSurfaceFormat::setBlueBufferSize
 // address: 0x118260

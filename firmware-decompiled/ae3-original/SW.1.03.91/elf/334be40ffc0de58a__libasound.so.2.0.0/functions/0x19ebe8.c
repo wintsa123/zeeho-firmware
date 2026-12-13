@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_get_any_client_info。
 // rea decompile_all
 // name: snd_seq_get_client_info
 // address: 0x19ebe8

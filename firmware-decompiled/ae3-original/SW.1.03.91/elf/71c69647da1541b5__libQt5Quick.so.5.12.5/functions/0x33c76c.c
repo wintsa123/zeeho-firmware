@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl、QListData::dispose 的调用。
 // rea decompile_all
 // name: FUN_0033c76c
 // address: 0x33c76c

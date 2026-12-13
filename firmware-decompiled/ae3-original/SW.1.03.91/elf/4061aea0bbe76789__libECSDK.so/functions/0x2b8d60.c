@@ -1,3 +1,4 @@
+// 功能：销毁 Socket。
 // rea decompile_all
 // name: destroySocket
 // address: 0x2b8d60

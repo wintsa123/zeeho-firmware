@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDir::drives。
 // rea decompile_all
 // name: <EXTERNAL>::QDir::drives
 // address: 0x10aa30

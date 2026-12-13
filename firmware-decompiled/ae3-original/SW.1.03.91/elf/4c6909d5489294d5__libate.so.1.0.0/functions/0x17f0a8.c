@@ -1,3 +1,4 @@
+// 功能：析构 AteCPListener 对象。
 // rea decompile_all
 // name: mmi::ate::AteCPListener::~AteCPListener
 // address: 0x17f0a8

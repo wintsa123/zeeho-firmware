@@ -1,3 +1,4 @@
+// 功能：构造 QQmlIncubator 对象。
 // rea decompile_all
 // name: QQmlIncubator::QQmlIncubator
 // address: 0x2d1ef4

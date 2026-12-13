@@ -1,3 +1,4 @@
+// 功能：NotificationManager2：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::notification::NotificationManager2::onRpcNotify
 // address: 0x187ba4

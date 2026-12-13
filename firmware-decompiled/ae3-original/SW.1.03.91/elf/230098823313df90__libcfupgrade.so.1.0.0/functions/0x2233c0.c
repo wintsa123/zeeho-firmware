@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UDSExitUpgradeMode。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::UDSExitUpgradeMode
 // address: 0x2233c0

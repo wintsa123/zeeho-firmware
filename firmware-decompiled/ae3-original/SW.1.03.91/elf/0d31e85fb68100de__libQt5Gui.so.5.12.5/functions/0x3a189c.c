@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLShaderProgram 对象。
 // rea decompile_all
 // name: QOpenGLShaderProgram::QOpenGLShaderProgram
 // address: 0x3a189c

@@ -1,3 +1,4 @@
+// 功能：更新 ProcInfo。
 // rea decompile_all
 // name: updateProcInfo
 // address: 0x111844

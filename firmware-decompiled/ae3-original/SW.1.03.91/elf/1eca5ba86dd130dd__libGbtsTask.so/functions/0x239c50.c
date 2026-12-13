@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_DisconnectReqInternal，不传入参数。
 // rea decompile_all
 // name: CID_DisconnectReqInternal
 // address: 0x239c50

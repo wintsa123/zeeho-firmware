@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_size、ERR_put_error 的调用。
 // rea decompile_all
 // name: RSA_padding_add_PKCS1_PSS_mgf1
 // address: 0x2d8f20

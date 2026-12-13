@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_always_equal，不传入参数。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,mmi::utils::Message::Data>,true>>>::_S_always_equal
 // address: 0x139bf0

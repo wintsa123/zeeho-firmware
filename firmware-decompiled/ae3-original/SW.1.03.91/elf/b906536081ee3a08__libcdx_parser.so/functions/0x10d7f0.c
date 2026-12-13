@@ -1,3 +1,4 @@
+// 功能：调用 ReconfigAviReadContext 并返回其结果。
 // rea decompile_all
 // name: ReconfigAviReadContext
 // address: 0x10d7f0

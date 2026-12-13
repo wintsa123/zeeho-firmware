@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、mmi::wifi::IWiFiManager::getDefault 的调用。
 // rea decompile_all
 // name: FUN_0064b1c0
 // address: 0x64b1c0

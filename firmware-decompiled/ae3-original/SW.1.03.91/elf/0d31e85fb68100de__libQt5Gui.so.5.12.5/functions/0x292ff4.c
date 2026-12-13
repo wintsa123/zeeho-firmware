@@ -1,3 +1,4 @@
+// 功能：读取 QTextLine 的宽度。
 // rea decompile_all
 // name: QTextLine::width
 // address: 0x292ff4

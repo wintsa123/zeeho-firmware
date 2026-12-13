@@ -1,3 +1,4 @@
+// 功能：构造 TimeRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::time::TimeRpcClientListener::TimeRpcClientListener
 // address: 0x169084

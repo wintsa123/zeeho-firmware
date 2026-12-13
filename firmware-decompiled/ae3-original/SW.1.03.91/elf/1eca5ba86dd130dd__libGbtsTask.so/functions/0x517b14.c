@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrDhcpServerLeasesSetReq 消息。
 // rea decompile_all
 // name: CsrDhcpServerLeasesSetReqDes
 // address: 0x517b14

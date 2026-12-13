@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hwd_screen1_deinit、hwd_screen1_init 的调用。
 // rea decompile_all
 // name: android::HwDisplay::hwd_screen1_mode
 // address: 0x102e2c

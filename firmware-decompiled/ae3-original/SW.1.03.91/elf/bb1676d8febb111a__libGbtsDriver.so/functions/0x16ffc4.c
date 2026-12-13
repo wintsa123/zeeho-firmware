@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00481ca9。
 // rea decompile_all
 // name: driver_set_logcat
 // address: 0x16ffc4

@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::vector
 // address: 0x220b10

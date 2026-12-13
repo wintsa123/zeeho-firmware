@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::ICFRpcClientListener>::shared_ptr<mmi::input::InputRpcClientListener,void>
 // address: 0x15c9b0

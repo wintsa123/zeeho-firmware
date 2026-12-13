@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_dl_start_final 的调用。
 // rea decompile_all
 // name: _dl_start
 // address: 0x101490

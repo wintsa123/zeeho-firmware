@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strtoimax。
 // rea decompile_all
 // name: <EXTERNAL>::strtoimax
 // address: 0x109db0

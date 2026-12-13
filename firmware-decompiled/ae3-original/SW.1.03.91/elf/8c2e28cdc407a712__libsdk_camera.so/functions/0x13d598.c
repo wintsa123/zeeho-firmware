@@ -1,3 +1,4 @@
+// 功能：CameraHardware：读取 FrameWidth。
 // rea decompile_all
 // name: android::CameraHardware::getFrameWidth
 // address: 0x13d598

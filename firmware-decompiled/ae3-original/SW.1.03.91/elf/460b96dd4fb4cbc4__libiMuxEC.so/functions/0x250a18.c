@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_item_combine_free。
 // rea decompile_all
 // name: ASN1_item_ex_free
 // address: 0x250a18

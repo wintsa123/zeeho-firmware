@@ -1,3 +1,4 @@
+// 功能：QQuickTransition：设置 Reversible。
 // rea decompile_all
 // name: QQuickTransition::setReversible
 // address: 0x23a0b4

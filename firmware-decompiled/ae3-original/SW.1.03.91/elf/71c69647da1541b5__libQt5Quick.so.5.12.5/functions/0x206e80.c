@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dragEnded。
 // rea decompile_all
 // name: QQuickFlickable::dragEnded
 // address: 0x206e80

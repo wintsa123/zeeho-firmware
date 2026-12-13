@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QUrl::toStringList。
 // rea decompile_all
 // name: FUN_0026b8d0
 // address: 0x26b8d0

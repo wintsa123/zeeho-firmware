@@ -1,3 +1,4 @@
+// 功能：Message：设置 Object。
 // rea decompile_all
 // name: mmi::utils::Message::setObject<mmi::four_g::MaintainInfo>
 // address: 0x1b4cdc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nl_join_groups
 // address: 0x1135a4

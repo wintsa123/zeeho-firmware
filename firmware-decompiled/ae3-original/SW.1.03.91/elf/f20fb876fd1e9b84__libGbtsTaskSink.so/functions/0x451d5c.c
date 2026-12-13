@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 DM_HCI_READ_REMOTE_SUPP_FEATURES_REQ_T 消息。
 // rea decompile_all
 // name: DM_HCI_READ_REMOTE_SUPP_FEATURES_REQ_TDes
 // address: 0x451d5c

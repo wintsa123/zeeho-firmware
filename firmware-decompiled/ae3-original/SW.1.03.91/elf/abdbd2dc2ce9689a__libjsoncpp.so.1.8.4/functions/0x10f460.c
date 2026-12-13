@@ -1,3 +1,4 @@
+// 功能：OurReader：读取 Object。
 // rea decompile_all
 // name: Json::OurReader::readObject
 // address: 0x10f460

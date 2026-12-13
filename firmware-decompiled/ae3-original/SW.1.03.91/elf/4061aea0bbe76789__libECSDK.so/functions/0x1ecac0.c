@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_AddResult，不传入参数。
 // rea decompile_all
 // name: ECSDK_MARKUP::x_AddResult
 // address: 0x1ecac0

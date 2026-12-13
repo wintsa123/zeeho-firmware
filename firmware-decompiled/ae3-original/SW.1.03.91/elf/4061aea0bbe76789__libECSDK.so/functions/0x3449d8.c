@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 cVar3 == cVar4。
 // rea decompile_all
 // name: thunk_FUN_003447b8
 // address: 0x3449d8

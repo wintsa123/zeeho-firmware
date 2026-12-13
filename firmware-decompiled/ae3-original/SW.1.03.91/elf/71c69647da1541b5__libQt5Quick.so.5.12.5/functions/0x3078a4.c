@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBasicTimer::stop、QString::remove 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::internalUndo
 // address: 0x3078a4

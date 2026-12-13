@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 bash_directory_completion_matches。
 // rea decompile_all
 // name: FUN_00457eb8
 // address: 0x457eb8

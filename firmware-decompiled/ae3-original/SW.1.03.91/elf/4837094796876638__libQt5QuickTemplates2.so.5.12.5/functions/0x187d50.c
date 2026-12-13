@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clicked。
 // rea decompile_all
 // name: QQuickSwipeDelegateAttached::clicked
 // address: 0x187d50

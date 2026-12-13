@@ -1,3 +1,4 @@
+// 功能：QQmlEnginePrivate：判断是否为 QObject。
 // rea decompile_all
 // name: QQmlEnginePrivate::isQObject
 // address: 0x2c1ce0

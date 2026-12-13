@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CID_SmAccessCfm 的调用。
 // rea decompile_all
 // name: L2CAP_InterfaceHandler
 // address: 0x4e39fc

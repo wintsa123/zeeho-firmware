@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：读取 TransportType。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::getTransportType
 // address: 0x168130

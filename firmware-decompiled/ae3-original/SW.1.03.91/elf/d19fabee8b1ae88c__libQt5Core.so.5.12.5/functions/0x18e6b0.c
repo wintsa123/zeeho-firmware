@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentValue，不传入参数。
 // rea decompile_all
 // name: QVariantAnimation::currentValue
 // address: 0x18e6b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: L_deposit_h
 // address: 0x10a9b0

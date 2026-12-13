@@ -1,3 +1,4 @@
+// 功能：读取 DeviceIdFromState。
 // rea decompile_all
 // name: getDeviceIdFromState
 // address: 0x373b5c

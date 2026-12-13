@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串、刷新流缓冲区的操作。
 // rea decompile_all
 // name: error_at_line
 // address: 0x1c8380

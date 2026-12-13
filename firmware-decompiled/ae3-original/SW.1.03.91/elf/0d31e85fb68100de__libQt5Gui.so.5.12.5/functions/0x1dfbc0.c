@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isOpaque。
 // rea decompile_all
 // name: QBrush::isOpaque
 // address: 0x1dfbc0

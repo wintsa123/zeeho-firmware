@@ -1,3 +1,4 @@
+// 功能：AsioRpcClient：发送 ListenersToServer。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::sendListenersToServer
 // address: 0x1fdca8

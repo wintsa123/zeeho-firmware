@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromNumericId。
 // rea decompile_all
 // name: QPointingDeviceUniqueId::fromNumericId
 // address: 0x1e9b20

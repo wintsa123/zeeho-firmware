@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_bad_alloc 的调用。
 // rea decompile_all
 // name: std::vector<unsigned_int,std::allocator<unsigned_int>>::_M_fill_assign
 // address: 0xadb8d8

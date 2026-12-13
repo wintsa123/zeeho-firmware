@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_lock 获取互斥锁。
 // rea decompile_all
 // name: FUN_005421e0
 // address: 0x5421e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mixer_ctl_is_access_tlv_rw、calloc 的调用。
 // rea decompile_all
 // name: mixer_ctl_set_array
 // address: 0x402c30

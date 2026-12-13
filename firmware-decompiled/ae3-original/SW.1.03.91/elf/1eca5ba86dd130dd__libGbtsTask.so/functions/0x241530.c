@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDmSmInitCfmNullS，不传入参数。
 // rea decompile_all
 // name: CsrBtScDmSmInitCfmNullS
 // address: 0x241530

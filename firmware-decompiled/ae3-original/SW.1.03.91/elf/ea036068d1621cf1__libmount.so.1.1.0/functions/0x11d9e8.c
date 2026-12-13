@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(param_1 + 0xc4) >> 9 & 1 的值。
 // rea decompile_all
 // name: mnt_context_is_nocanonicalize
 // address: 0x11d9e8

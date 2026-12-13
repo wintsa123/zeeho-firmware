@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BootAnimationService、shared_ptr 的调用。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::getInstance
 // address: 0x15ecd0

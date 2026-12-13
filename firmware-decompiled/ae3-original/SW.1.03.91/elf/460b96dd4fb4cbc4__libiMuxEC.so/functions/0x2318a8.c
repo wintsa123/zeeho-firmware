@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EC_KEY_get0_group
 // address: 0x2318a8

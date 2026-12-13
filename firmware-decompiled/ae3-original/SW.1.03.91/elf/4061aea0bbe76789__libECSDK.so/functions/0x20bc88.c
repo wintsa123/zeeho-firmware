@@ -1,3 +1,4 @@
+// 功能：PXC：发送 BtnEvent。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendBtnEvent
 // address: 0x20bc88

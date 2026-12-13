@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 minimumHeightChanged 信号。
 // rea decompile_all
 // name: QWindow::minimumHeightChanged
 // address: 0x20fa38

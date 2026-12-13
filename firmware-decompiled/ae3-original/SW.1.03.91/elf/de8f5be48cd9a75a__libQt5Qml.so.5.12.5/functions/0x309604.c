@@ -1,3 +1,4 @@
+// 功能：QQmlImports：添加 FileImport。
 // rea decompile_all
 // name: QQmlImports::addFileImport
 // address: 0x309604

@@ -1,3 +1,4 @@
+// 功能：发出 DebugMessageController 的 staNumChanged 信号。
 // rea decompile_all
 // name: DebugMessageController::staNumChanged
 // address: 0x6be8f8

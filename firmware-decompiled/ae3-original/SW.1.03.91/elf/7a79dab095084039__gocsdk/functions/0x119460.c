@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_set_current_player。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_set_current_player
 // address: 0x119460

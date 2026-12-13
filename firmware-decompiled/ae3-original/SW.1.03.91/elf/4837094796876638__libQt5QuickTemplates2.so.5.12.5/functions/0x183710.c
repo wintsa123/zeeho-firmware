@@ -1,3 +1,4 @@
+// 功能：将调用转交给 subMenuChanged。
 // rea decompile_all
 // name: QQuickMenuItem::subMenuChanged
 // address: 0x183710

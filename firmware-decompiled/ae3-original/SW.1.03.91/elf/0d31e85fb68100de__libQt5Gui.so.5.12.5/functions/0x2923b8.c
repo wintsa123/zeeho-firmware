@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 文本。
 // rea decompile_all
 // name: QTextLayout::setText
 // address: 0x2923b8

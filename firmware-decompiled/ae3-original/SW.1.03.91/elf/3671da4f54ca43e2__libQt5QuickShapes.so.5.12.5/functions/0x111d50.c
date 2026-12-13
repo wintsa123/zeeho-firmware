@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::connect，用于连接 Qt 信号与接收端。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::connect
 // address: 0x111d50

@@ -1,3 +1,4 @@
+// 功能：设置 fieldtype_arg。
 // rea decompile_all
 // name: set_fieldtype_arg
 // address: 0x1036bc

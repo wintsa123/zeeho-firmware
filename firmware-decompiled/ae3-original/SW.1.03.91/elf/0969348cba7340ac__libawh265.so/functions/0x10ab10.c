@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeStopProcInfo、HevcDestroySbmInfo 的调用。
 // rea decompile_all
 // name: HevcDecDestroy
 // address: 0x10ab10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lt__get_last_error、lt__zalloc 的调用。
 // rea decompile_all
 // name: FUN_00104344
 // address: 0x104344

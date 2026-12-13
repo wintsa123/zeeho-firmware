@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::notification::NotificationManagerRpcClientListener2>>::destroy<mmi::notification::NotificationManagerRpcClientListener2>
 // address: 0x1b2acc

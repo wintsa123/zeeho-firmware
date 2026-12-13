@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfree 的调用。
 // rea decompile_all
 // name: free_history_entry
 // address: 0x134b6c

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetSetting<mmi::vehicle_controller::FollowMeHomeSetting,cfcp_dash_set_followmehomeset_t>
 // address: 0x181670

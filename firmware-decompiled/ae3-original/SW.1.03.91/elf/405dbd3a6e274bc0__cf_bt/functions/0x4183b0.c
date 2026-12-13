@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__cxx11::stringstream::str。
 // rea decompile_all
 // name: <EXTERNAL>::std::__cxx11::stringstream::str
 // address: 0x4183b0

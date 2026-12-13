@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 unlockpt。
 // rea decompile_all
 // name: <EXTERNAL>::unlockpt
 // address: 0x11ac00

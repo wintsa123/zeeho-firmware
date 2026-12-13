@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_CsrUartDrvLowLevelTransportRx，不传入参数。
 // rea decompile_all
 // name: driver_CsrUartDrvLowLevelTransportRx
 // address: 0x10cd50

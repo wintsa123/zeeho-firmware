@@ -1,3 +1,4 @@
+// 功能：QQuickMenu：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickMenu::metaObject
 // address: 0x1abb1c

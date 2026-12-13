@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 QTAvailable。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isQTAvailable
 // address: 0x2395f8

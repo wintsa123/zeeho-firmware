@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::StatisticsTool::StatisticsTool、CarbitECSDK::StatisticsTool::getInfo_abi_cxx11_ 的调用。
 // rea decompile_all
 // name: FUN_001fdb7c
 // address: 0x1fdb7c

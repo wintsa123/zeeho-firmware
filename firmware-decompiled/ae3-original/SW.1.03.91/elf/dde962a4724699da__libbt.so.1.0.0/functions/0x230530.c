@@ -1,3 +1,4 @@
+// 功能：_Optional_payload：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_payload<mmi::bt::BluetoothDevice,false,false>::_M_construct<mmi::bt::BluetoothDevice_const&>
 // address: 0x230530

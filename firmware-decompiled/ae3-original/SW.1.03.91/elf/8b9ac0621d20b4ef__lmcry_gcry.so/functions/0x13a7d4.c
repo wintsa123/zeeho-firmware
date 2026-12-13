@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、cnfstmtPrintOnly 的调用。
 // rea decompile_all
 // name: FUN_0013a7d4
 // address: 0x13a7d4

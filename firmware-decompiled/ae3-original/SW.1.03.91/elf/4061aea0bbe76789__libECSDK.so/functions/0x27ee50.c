@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 debugf_、SetNextQueryTime 的调用。
 // rea decompile_all
 // name: FUN_0027ee50
 // address: 0x27ee50

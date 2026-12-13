@@ -1,3 +1,4 @@
+// 功能：调用 EraseIterator 并返回其结果。
 // rea decompile_all
 // name: EraseIterator
 // address: 0x10eb50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open、__fxstat 的调用。
 // rea decompile_all
 // name: FUN_0010e38c
 // address: 0x10e38c

@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: QRingBuffer::free
 // address: 0x18d460

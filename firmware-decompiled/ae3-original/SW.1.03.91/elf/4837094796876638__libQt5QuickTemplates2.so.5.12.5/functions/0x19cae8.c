@@ -1,3 +1,4 @@
+// 功能：调用 QQuickContainer::countChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0019cae8
 // address: 0x19cae8

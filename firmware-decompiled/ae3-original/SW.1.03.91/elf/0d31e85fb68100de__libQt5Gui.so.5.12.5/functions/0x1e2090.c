@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activated，不传入参数。
 // rea decompile_all
 // name: QPlatformSystemTrayIcon::activated
 // address: 0x1e2090

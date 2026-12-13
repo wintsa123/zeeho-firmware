@@ -1,3 +1,4 @@
+// 功能：析构 QQuickImageResponse 对象。
 // rea decompile_all
 // name: QQuickImageResponse::~QQuickImageResponse
 // address: 0x247f2c

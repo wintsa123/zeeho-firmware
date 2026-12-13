@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_close。
 // rea decompile_all
 // name: snd_pcm_extplug_delete
 // address: 0x193884

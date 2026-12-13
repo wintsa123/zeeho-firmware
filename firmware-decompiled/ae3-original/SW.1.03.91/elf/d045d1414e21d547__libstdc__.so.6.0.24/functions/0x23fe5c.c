@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 append 的调用。
 // rea decompile_all
 // name: std::__cxx11::string::operator+=
 // address: 0x23fe5c

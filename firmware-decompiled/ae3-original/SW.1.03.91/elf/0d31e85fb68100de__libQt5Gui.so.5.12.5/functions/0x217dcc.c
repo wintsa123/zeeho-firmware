@@ -1,3 +1,4 @@
+// 功能：析构 QDropEvent 对象。
 // rea decompile_all
 // name: QDropEvent::~QDropEvent
 // address: 0x217dcc

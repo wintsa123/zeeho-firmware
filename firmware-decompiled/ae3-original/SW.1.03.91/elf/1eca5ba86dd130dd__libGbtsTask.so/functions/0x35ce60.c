@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: spp_get_connection_by_channel
 // address: 0x35ce60

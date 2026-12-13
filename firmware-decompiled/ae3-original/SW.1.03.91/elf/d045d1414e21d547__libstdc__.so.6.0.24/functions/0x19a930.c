@@ -1,3 +1,4 @@
+// 功能：wstring：在末尾添加元素。
 // rea decompile_all
 // name: std::__cxx11::wstring::push_back
 // address: 0x19a930

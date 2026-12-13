@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QListData::prepend。
 // rea decompile_all
 // name: <EXTERNAL>::QListData::prepend
 // address: 0x1b1e20

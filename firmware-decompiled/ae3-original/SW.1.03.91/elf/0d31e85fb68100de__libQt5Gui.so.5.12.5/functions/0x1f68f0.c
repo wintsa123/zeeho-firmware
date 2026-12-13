@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 NativeEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleNativeEvent
 // address: 0x1f68f0

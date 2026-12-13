@@ -1,3 +1,4 @@
+// 功能：析构 VehicleInfoHandler 对象。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoHandler::~VehicleInfoHandler
 // address: 0x1284c8

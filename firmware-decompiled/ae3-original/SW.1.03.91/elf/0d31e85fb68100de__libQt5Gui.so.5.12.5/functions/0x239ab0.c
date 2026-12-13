@@ -1,3 +1,4 @@
+// 功能：QImage：设置 Pixel。
 // rea decompile_all
 // name: QImage::setPixel
 // address: 0x239ab0

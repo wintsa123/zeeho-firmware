@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_find_sigid_by_algs 并返回其结果。
 // rea decompile_all
 // name: OBJ_find_sigid_by_algs
 // address: 0x192d10

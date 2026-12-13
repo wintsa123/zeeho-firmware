@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_nc_Copy_Type 的调用。
 // rea decompile_all
 // name: link_field
 // address: 0x10432c

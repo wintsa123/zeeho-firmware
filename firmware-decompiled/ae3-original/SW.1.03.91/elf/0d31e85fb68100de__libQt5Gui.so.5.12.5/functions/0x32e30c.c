@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 Image。
 // rea decompile_all
 // name: QRasterPaintEngine::drawImage
 // address: 0x32e30c

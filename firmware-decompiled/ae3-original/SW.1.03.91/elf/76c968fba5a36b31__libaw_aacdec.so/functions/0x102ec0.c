@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AACFindSyncWord_before_LATM，不传入参数。
 // rea decompile_all
 // name: AACFindSyncWord_before_LATM
 // address: 0x102ec0

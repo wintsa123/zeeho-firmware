@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractButton 的 clicked 信号。
 // rea decompile_all
 // name: QQuickAbstractButton::clicked
 // address: 0x1d9ca4

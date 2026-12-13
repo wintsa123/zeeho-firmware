@@ -1,3 +1,4 @@
+// 功能：析构 QResource 对象。
 // rea decompile_all
 // name: QResource::~QResource
 // address: 0x18e4c0

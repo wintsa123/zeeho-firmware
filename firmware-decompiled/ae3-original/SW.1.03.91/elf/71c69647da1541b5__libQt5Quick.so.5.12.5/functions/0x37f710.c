@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlEngine、QObject::property 的调用。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::connectPropertySignals
 // address: 0x37f710

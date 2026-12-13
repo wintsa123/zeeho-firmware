@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDS_add_continuation，不传入参数。
 // rea decompile_all
 // name: SDS_add_continuation
 // address: 0x235bb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log 的调用。
 // rea decompile_all
 // name: _gnutls13_psk_ext_iter_next_identity
 // address: 0x17bd5c

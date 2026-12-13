@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<mmi::datalink::IDataLinkHandler*>
 // address: 0x14b8e0

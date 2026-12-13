@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalStatReq 消息。
 // rea decompile_all
 // name: CsrFsalStatReqSer
 // address: 0x52213c

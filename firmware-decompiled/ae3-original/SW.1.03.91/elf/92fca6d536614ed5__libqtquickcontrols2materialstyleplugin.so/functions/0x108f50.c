@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUrl::QUrl。
 // rea decompile_all
 // name: <EXTERNAL>::QUrl::QUrl
 // address: 0x108f50

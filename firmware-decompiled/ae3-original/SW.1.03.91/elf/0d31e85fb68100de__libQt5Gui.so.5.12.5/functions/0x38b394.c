@@ -1,3 +1,4 @@
+// 功能：QShaderGraph：移除 Edge。
 // rea decompile_all
 // name: QShaderGraph::removeEdge
 // address: 0x38b394

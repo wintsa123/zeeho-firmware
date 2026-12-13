@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdcGetAttribute、CsrBtSdcGetTypeDescriptorInsideList 的调用。
 // rea decompile_all
 // name: CsrBtSdcGetRfcommServerChannel
 // address: 0x507be4

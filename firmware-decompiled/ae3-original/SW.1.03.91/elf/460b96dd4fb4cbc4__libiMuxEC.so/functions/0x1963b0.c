@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_GF2m_arr2poly，不传入参数。
 // rea decompile_all
 // name: BN_GF2m_arr2poly
 // address: 0x1963b0

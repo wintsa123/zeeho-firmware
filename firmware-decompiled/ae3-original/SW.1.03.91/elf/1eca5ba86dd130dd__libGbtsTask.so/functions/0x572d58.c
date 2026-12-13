@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: le_ad_iterator_next
 // address: 0x572d58

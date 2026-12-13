@@ -1,3 +1,4 @@
+// 功能：BootAnimationService：加载 PngToRgb。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::loadPngToRgb
 // address: 0x146da0

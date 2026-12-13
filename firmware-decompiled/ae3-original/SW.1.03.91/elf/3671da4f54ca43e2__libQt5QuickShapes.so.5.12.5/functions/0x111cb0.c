@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathArc::xAxisRotation。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathArc::xAxisRotation
 // address: 0x111cb0

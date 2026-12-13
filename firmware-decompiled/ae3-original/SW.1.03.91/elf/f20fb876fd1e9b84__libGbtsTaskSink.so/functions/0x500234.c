@@ -1,3 +1,4 @@
+// 功能：构造 write_pagescan_activity 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_write_pagescan_activity
 // address: 0x500234

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 App::AppFlasher::task_state_changed、QVariant::QVariant 的调用。
 // rea decompile_all
 // name: FUN_005d7054
 // address: 0x5d7054

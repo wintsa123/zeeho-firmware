@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBoxAttached：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickDialogButtonBoxAttached::metaObject
 // address: 0x1dda04

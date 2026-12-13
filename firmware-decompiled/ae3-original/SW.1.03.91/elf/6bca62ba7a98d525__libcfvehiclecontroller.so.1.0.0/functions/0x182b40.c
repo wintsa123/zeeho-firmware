@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 BCMLightData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleBCMLightData
 // address: 0x182b40

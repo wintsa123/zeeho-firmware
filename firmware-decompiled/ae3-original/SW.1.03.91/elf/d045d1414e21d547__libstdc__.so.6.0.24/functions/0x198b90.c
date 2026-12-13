@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exceptions，不传入参数。
 // rea decompile_all
 // name: std::wios::exceptions
 // address: 0x198b90

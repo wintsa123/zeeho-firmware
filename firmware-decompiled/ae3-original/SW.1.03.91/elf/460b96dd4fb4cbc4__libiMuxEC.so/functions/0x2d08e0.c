@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CMAC_CTX_get0_cipher_ctx
 // address: 0x2d08e0

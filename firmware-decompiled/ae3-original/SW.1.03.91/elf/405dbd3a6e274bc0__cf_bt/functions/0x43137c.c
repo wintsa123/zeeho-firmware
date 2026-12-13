@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerService 日志“btManagerService::dialNumber”。
 // rea decompile_all
 // name: FUN_0043137c
 // address: 0x43137c

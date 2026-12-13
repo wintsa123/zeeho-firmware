@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_async_del_handler、snd1_dlobj_cache_put 的调用。
 // rea decompile_all
 // name: snd_ctl_close
 // address: 0x146034

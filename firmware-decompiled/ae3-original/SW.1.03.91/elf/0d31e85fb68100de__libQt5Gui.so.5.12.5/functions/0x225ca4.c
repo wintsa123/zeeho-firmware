@@ -1,3 +1,4 @@
+// 功能：QScreen：判断是否为 Landscape。
 // rea decompile_all
 // name: QScreen::isLandscape
 // address: 0x225ca4

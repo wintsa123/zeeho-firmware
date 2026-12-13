@@ -1,3 +1,4 @@
+// 功能：构造 PendingData 对象。
 // rea decompile_all
 // name: mmi::utils::PendingData::PendingData
 // address: 0x1e9820

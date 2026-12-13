@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clipWidth。
 // rea decompile_all
 // name: QQuickClippedText::clipWidth
 // address: 0x118ad0

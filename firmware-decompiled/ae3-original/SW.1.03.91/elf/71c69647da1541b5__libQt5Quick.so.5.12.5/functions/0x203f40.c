@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 FontSizeMode。
 // rea decompile_all
 // name: QQuickText::setFontSizeMode
 // address: 0x203f40

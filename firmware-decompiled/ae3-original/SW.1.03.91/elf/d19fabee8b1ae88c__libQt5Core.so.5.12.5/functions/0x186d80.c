@@ -1,3 +1,4 @@
+// 功能：QMessageAuthenticationCode：设置 Key。
 // rea decompile_all
 // name: QMessageAuthenticationCode::setKey
 // address: 0x186d80

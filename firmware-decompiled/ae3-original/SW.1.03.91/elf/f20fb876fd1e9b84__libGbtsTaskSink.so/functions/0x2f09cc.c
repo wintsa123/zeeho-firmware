@@ -1,3 +1,4 @@
+// 功能：判断是否为 av_remote_sink。
 // rea decompile_all
 // name: is_av_remote_sink
 // address: 0x2f09cc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::isTransparentForPositioner、insertItem 的调用。
 // rea decompile_all
 // name: QQuickContainerPrivate::itemChildAdded
 // address: 0x19cff0

@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmL2caCancelConnectAcceptCfmMsgSend 发送确认消息。
 // rea decompile_all
 // name: CsrBtCmServiceManagerL2caCancelConnectAcceptProvider
 // address: 0x40a624

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset 的调用。
 // rea decompile_all
 // name: _snd_pcm_hw_params_any
 // address: 0x161830

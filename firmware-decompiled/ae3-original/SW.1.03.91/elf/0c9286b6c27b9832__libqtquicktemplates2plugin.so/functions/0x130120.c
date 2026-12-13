@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::releaseResources。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::releaseResources
 // address: 0x130120

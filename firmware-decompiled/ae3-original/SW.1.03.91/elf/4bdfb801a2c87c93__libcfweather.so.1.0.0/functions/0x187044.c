@@ -1,3 +1,4 @@
+// 功能：构造 WeatherInfo 对象。
 // rea decompile_all
 // name: mmi::weather::WeatherInfo::WeatherInfo
 // address: 0x187044

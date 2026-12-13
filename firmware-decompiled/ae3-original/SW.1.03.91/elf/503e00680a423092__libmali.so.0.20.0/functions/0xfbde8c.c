@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_Rb_tree_insert_and_rebalance、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00fbde8c
 // address: 0xfbde8c

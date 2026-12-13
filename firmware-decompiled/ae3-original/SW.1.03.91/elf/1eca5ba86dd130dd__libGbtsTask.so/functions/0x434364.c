@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmReadLocalBdAddrReq 消息。
 // rea decompile_all
 // name: CsrBtCmReadLocalBdAddrReqSer
 // address: 0x434364

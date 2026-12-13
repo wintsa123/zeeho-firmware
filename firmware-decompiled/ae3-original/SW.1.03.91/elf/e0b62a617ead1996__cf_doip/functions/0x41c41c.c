@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_2 < *param_3 的值。
 // rea decompile_all
 // name: FUN_0041c41c
 // address: 0x41c41c

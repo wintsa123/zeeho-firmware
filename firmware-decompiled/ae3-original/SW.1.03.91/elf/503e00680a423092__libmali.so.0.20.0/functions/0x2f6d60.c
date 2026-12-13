@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 0xc58) + 0x200 的值。
 // rea decompile_all
 // name: FUN_002f6d60
 // address: 0x2f6d60

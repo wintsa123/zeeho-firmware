@@ -1,3 +1,4 @@
+// 功能：QQuickTextEditPrivate：设置 HAlign。
 // rea decompile_all
 // name: QQuickTextEditPrivate::setHAlign
 // address: 0x20b320

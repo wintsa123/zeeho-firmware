@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Lsp_Az 的调用。
 // rea decompile_all
 // name: Int_qlpc
 // address: 0x106a18

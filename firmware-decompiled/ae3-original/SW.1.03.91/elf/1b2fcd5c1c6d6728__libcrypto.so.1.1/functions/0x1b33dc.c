@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 CMS_add1_recipient_cert。
 // rea decompile_all
 // name: FUN_001b33dc
 // address: 0x1b33dc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DES_set_odd_parity、DES_set_key_unchecked 的调用。
 // rea decompile_all
 // name: FUN_0022e4f0
 // address: 0x22e4f0

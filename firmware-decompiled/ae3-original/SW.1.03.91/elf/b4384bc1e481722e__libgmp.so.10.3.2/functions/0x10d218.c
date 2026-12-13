@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_invalid_operation、__gmp_extract_double 的调用。
 // rea decompile_all
 // name: __gmpf_set_d
 // address: 0x10d218

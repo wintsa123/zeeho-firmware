@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 0x84 - iVar1。
 // rea decompile_all
 // name: AudioWAVulaw2linear
 // address: 0x1061a0

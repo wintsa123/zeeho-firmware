@@ -1,3 +1,4 @@
+// 功能：QmlSignalHandler：初始化 Proto。
 // rea decompile_all
 // name: QV4::QmlSignalHandler::initProto
 // address: 0x25364c

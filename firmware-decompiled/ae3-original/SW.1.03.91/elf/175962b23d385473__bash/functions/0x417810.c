@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 history_truncate_file。
 // rea decompile_all
 // name: <EXTERNAL>::history_truncate_file
 // address: 0x417810

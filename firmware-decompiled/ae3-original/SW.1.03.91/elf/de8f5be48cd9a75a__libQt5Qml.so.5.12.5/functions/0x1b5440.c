@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveModelItem。
 // rea decompile_all
 // name: QQmlTableInstanceModel::resolveModelItem
 // address: 0x1b5440

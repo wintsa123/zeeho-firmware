@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 str_to_uuid_full。
 // rea decompile_all
 // name: <EXTERNAL>::str_to_uuid_full
 // address: 0x119870

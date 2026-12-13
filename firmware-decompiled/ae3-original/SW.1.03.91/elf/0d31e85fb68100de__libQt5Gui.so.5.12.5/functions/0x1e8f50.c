@@ -1,3 +1,4 @@
+// 功能：将调用转交给 process，不传入参数。
 // rea decompile_all
 // name: QTriangulatingStroker::process
 // address: 0x1e8f50

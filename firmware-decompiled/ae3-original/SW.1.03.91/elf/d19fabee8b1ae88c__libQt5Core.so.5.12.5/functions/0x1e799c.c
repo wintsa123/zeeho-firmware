@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 timeFormat、toTime 的调用。
 // rea decompile_all
 // name: QLocale::toTime
 // address: 0x1e799c

@@ -1,3 +1,4 @@
+// 功能：QQuickStyle：设置 FallbackStyle。
 // rea decompile_all
 // name: QQuickStyle::setFallbackStyle
 // address: 0x11f3a0

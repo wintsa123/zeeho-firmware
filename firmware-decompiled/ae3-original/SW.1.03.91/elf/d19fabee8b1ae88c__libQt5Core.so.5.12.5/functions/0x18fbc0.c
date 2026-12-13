@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCanceled。
 // rea decompile_all
 // name: QFutureInterfaceBase::isCanceled
 // address: 0x18fbc0

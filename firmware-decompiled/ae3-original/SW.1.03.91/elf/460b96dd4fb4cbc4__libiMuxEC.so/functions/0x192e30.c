@@ -1,3 +1,4 @@
+// 功能：调用 EVP_sha512 并返回其结果。
 // rea decompile_all
 // name: EVP_sha512
 // address: 0x192e30

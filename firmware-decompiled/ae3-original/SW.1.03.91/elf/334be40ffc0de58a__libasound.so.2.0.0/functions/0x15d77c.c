@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd_pcm_sw_params_get_sleep_min
 // address: 0x15d77c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::error_code::error_code、std::__atomic_base::operator_cast_to_long 的调用。
 // rea decompile_all
 // name: asio::detail::scheduler::run
 // address: 0x209f98

@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompStart 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompStart
 // address: 0x107110

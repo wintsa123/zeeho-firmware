@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getSeatInfo request”。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::getSeatInfo
 // address: 0x1a5668

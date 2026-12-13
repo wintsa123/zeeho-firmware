@@ -1,3 +1,4 @@
+// 功能：读取 pkt。
 // rea decompile_all
 // name: get_pkt
 // address: 0x4ec440

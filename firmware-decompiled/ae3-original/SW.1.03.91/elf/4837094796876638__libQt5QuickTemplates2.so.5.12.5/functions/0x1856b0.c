@@ -1,3 +1,4 @@
+// 功能：将调用转交给 first。
 // rea decompile_all
 // name: QQuickRangeSlider::first
 // address: 0x1856b0

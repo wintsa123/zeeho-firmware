@@ -1,3 +1,4 @@
+// 功能：处理 spp_socket_connected 事件。
 // rea decompile_all
 // name: on_spp_socket_connected
 // address: 0x5397bc

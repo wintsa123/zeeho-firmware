@@ -1,3 +1,4 @@
+// 功能：调用 FifoInit 并返回其结果。
 // rea decompile_all
 // name: FifoInit
 // address: 0x1040f0

@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::fcwSwitchStatusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063df10
 // address: 0x63df10

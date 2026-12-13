@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>::~allocator
 // address: 0x22e760

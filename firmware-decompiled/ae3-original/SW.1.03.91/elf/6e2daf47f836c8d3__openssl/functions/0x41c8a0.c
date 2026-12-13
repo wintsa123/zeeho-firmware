@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_GROUP_get_order。
 // rea decompile_all
 // name: <EXTERNAL>::EC_GROUP_get_order
 // address: 0x41c8a0

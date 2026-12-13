@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManager::onRpcNotify
 // address: 0x11e758

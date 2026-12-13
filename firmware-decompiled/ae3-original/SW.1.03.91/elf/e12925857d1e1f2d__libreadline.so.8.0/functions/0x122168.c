@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_menu_complete。
 // rea decompile_all
 // name: rl_backward_menu_complete
 // address: 0x122168

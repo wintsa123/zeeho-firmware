@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_set1_keyid，不传入参数。
 // rea decompile_all
 // name: cms_set1_keyid
 // address: 0x18fc50

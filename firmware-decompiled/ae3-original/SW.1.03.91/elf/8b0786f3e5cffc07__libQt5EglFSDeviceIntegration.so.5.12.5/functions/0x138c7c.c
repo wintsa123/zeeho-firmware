@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontEngine::QFontEngine、qgetenv 的调用。
 // rea decompile_all
 // name: FUN_00138c7c
 // address: 0x138c7c

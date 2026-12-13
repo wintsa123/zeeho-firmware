@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_rwlock_rdlock。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_rwlock_rdlock
 // address: 0x1eca70

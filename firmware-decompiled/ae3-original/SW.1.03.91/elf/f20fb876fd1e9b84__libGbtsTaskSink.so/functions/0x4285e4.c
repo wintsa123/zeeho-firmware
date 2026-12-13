@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpCtGetTotalNumberOfItemsCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtGetTotalNumberOfItemsCfmDes
 // address: 0x4285e4

@@ -1,3 +1,4 @@
+// 功能：构造 CtrlSocket 对象。
 // rea decompile_all
 // name: CarbitECSDK::CtrlSocket::CtrlSocket
 // address: 0x209370

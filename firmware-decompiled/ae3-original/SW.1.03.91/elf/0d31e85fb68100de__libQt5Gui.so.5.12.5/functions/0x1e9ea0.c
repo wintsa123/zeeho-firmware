@@ -1,3 +1,4 @@
+// 功能：QPlatformPixmap：设置 SerialNumber。
 // rea decompile_all
 // name: QPlatformPixmap::setSerialNumber
 // address: 0x1e9ea0

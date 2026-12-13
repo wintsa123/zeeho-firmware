@@ -1,3 +1,4 @@
+// 功能：_Optional_payload：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_payload<mmi::wifi::P2pGoProfile,false,false>::_M_construct<mmi::wifi::P2pGoProfile_const&>
 // address: 0x1a7bd8

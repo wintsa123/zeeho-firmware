@@ -1,3 +1,4 @@
+// 功能：QRegularExpressionMatch：检查是否具有 PartialMatch。
 // rea decompile_all
 // name: QRegularExpressionMatch::hasPartialMatch
 // address: 0x228cd4

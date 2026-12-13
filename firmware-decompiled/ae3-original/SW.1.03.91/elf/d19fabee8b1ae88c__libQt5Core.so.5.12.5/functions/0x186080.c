@@ -1,3 +1,4 @@
+// 功能：将调用转交给 standardLocations，不传入参数。
 // rea decompile_all
 // name: QStandardPaths::standardLocations
 // address: 0x186080

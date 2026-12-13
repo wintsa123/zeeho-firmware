@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextArea::itemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextArea::itemChange
 // address: 0x1331e0

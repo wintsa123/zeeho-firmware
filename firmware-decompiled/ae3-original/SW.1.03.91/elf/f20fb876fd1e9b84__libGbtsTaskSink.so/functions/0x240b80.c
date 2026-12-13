@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMblkMallocCreateMeta，不传入参数。
 // rea decompile_all
 // name: CsrMblkMallocCreateMeta
 // address: 0x240b80

@@ -1,3 +1,4 @@
+// 功能：添加 mem_info。
 // rea decompile_all
 // name: add_mem_info
 // address: 0x103dac

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __sigsetjmp。
 // rea decompile_all
 // name: <EXTERNAL>::__sigsetjmp
 // address: 0x101840

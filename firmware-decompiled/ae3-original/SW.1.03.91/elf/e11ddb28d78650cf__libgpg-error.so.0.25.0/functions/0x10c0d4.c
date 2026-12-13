@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gpg_strerror。
 // rea decompile_all
 // name: FUN_0010c0d4
 // address: 0x10c0d4

@@ -1,3 +1,4 @@
+// 功能：QQuickMenu：处理定时器事件。
 // rea decompile_all
 // name: QQuickMenu::timerEvent
 // address: 0x1ac8a0

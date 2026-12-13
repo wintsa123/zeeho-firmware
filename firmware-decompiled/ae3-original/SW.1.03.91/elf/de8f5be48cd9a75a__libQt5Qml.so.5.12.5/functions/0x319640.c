@@ -1,3 +1,4 @@
+// 功能：QQmlFileSelector：设置 Selector。
 // rea decompile_all
 // name: QQmlFileSelector::setSelector
 // address: 0x319640

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmSmBondingCancelReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmBondingCancelReqDes
 // address: 0x42bd8c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickPage::implicitFooterWidth。
 // rea decompile_all
 // name: QQuickDialog::implicitFooterWidth
 // address: 0x1a4c14

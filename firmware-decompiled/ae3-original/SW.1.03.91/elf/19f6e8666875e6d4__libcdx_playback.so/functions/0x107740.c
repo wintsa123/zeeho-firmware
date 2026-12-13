@@ -1,3 +1,4 @@
+// 功能：将调用转交给 StreamManagerReset。
 // rea decompile_all
 // name: StreamManagerReset
 // address: 0x107740

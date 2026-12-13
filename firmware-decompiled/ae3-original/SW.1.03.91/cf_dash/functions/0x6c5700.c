@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 isAutoBrightnessChanged 信号。
 // rea decompile_all
 // name: SettingData::isAutoBrightnessChanged
 // address: 0x6c5700

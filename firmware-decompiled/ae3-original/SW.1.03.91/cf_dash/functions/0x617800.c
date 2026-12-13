@@ -1,3 +1,4 @@
+// 功能：析构 BTMusicData 对象。
 // rea decompile_all
 // name: BTMusicData::~BTMusicData
 // address: 0x617800

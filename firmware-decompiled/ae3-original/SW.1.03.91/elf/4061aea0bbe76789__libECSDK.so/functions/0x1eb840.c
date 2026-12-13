@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_terminate_output。
 // rea decompile_all
 // name: std::wfilebuf::_M_terminate_output
 // address: 0x1eb840

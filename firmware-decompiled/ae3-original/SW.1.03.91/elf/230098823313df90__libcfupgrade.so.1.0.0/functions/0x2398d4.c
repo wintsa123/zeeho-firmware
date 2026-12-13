@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 RpcClientRequestLocalUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleRpcClientRequestLocalUpgrade
 // address: 0x2398d4

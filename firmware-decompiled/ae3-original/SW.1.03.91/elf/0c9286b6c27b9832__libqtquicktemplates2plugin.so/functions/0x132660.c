@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwipeView::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwipeView::accessibleRole
 // address: 0x132660

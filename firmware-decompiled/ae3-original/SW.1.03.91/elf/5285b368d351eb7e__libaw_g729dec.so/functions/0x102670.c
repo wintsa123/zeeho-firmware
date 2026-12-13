@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Dec_lag3，不传入参数。
 // rea decompile_all
 // name: Dec_lag3
 // address: 0x102670

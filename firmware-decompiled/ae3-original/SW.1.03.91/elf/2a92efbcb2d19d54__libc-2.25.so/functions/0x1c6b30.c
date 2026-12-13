@@ -1,3 +1,4 @@
+// 功能：调用 hcreate_r 并返回其结果。
 // rea decompile_all
 // name: hcreate
 // address: 0x1c6b30

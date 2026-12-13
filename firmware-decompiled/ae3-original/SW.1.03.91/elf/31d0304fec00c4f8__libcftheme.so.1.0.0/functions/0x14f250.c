@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<mmi::theme::FileInfo,std::move_iterator<mmi::theme::FileInfo*>>
 // address: 0x14f250

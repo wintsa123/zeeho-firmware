@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timeout。
 // rea decompile_all
 // name: QQuickToolTip::timeout
 // address: 0x182ad0

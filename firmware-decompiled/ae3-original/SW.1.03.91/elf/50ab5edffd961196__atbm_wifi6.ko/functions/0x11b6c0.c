@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_ieee80211_is_robust_mgmt_frame 的调用。
 // rea decompile_all
 // name: FUN_0011b6c0
 // address: 0x11b6c0

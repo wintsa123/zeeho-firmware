@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::weak_ptr<mmi::ate::IScreenColorObserver>*,std::vector<std::weak_ptr<mmi::ate::IScreenColorObserver>,std::allocator<std::weak_ptr<mmi::ate::IScreenColorObserver>>>>::operator->
 // address: 0x15f3f0

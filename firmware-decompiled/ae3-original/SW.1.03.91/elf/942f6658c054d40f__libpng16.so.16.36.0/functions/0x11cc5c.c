@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_warning 的调用。
 // rea decompile_all
 // name: png_set_text_compression_method
 // address: 0x11cc5c

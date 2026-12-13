@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lock。
 // rea decompile_all
 // name: std::__shared_mutex_pthread::lock
 // address: 0x1df2b0

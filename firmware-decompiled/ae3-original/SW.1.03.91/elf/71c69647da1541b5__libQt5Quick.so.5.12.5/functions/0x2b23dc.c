@@ -1,3 +1,4 @@
+// 功能：QQuickItem：检查是否具有 Focus。
 // rea decompile_all
 // name: QQuickItem::hasFocus
 // address: 0x2b23dc

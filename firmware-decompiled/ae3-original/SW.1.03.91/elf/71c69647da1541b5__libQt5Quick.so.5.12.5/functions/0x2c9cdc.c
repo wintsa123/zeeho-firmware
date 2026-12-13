@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：发送 UngrabEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::sendUngrabEvent
 // address: 0x2c9cdc

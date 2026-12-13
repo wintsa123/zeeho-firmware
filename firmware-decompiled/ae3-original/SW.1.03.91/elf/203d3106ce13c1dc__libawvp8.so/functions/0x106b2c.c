@@ -1,3 +1,4 @@
+// 功能：读取 delta_q。
 // rea decompile_all
 // name: get_delta_q
 // address: 0x106b2c

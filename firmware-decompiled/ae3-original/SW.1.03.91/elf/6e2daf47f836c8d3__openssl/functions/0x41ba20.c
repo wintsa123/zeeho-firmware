@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_get_cert_store。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_get_cert_store
 // address: 0x41ba20

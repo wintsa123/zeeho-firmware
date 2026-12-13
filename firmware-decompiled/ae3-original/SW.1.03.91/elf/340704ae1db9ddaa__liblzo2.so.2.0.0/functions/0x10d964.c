@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset 的调用。
 // rea decompile_all
 // name: lzo1x_1_compress
 // address: 0x10d964

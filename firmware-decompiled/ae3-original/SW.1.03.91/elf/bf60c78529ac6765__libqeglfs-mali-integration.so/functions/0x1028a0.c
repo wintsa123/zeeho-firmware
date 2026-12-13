@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSDeviceIntegration::surfaceFormatFor。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSDeviceIntegration::surfaceFormatFor
 // address: 0x1028a0

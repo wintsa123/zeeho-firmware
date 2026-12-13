@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BIO_free_all。
 // rea decompile_all
 // name: BIO_free_all
 // address: 0x18f140

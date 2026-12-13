@@ -1,3 +1,4 @@
+// 功能：deque：在末尾就地构造元素。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::emplace_back<std::function<void()>>
 // address: 0x10d020

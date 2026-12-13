@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flickDecelerationChanged。
 // rea decompile_all
 // name: QQuickFlickable::flickDecelerationChanged
 // address: 0x213a10

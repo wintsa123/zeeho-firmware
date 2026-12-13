@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_ebo_helper 对象。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<0,std::allocator<mmi::utils::CFSharedState<mmi::wifi::P2pGoProfile>>,true>::_Sp_ebo_helper
 // address: 0x1837e0

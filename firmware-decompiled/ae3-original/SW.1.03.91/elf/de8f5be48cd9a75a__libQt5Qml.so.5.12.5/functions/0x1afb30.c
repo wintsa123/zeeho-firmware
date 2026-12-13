@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDateTime::currentDateTime。
 // rea decompile_all
 // name: <EXTERNAL>::QDateTime::currentDateTime
 // address: 0x1afb30

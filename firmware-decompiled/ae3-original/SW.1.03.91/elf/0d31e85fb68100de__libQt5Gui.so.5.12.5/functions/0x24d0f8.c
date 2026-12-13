@@ -1,3 +1,4 @@
+// 功能：QPictureIO：设置 Parameters。
 // rea decompile_all
 // name: QPictureIO::setParameters
 // address: 0x24d0f8

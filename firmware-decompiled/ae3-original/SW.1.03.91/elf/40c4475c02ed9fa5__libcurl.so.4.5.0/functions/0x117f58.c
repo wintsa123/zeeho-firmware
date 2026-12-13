@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、curl_easy_strerror 的调用。
 // rea decompile_all
 // name: FUN_00117f58
 // address: 0x117f58

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制字符串、计算字符串长度的操作。
 // rea decompile_all
 // name: trail_space
 // address: 0x10b91c

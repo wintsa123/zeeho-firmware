@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: calc_affine_transforms_1point
 // address: 0x108ac8

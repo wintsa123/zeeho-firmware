@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&DAT_005f0850)[param_1 & 7] 的值。
 // rea decompile_all
 // name: CsrBtReturnSizeDescriptorValue
 // address: 0x506d14

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_free、memcpy 的调用。
 // rea decompile_all
 // name: png_set_unknown_chunks
 // address: 0x11a120

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：检查 HadUpgradeAWhenStartup。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::checkHadUpgradeAWhenStartup
 // address: 0x23e030

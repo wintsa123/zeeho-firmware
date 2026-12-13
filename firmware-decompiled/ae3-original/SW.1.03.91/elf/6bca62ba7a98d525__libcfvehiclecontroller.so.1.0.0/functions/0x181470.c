@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::onRpcNotify
 // address: 0x181470

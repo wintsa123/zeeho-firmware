@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS7_free、TS_TST_INFO_free 的调用。
 // rea decompile_all
 // name: TS_RESP_set_tst_info
 // address: 0x26dbd4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dbgOutputTID，不传入参数。
 // rea decompile_all
 // name: dbgOutputTID
 // address: 0x115b90

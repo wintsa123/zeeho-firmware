@@ -1,3 +1,4 @@
+// 功能：发出 QTimeLine 的 stateChanged 信号。
 // rea decompile_all
 // name: QTimeLine::stateChanged
 // address: 0x20932c

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPaintedItemPrivate 对象。
 // rea decompile_all
 // name: QQuickPaintedItemPrivate::QQuickPaintedItemPrivate
 // address: 0x2f3a64

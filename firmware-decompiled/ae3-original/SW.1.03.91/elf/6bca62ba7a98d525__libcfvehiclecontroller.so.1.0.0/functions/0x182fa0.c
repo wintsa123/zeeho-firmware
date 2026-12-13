@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 FcwSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyFcwSettingChanged
 // address: 0x182fa0

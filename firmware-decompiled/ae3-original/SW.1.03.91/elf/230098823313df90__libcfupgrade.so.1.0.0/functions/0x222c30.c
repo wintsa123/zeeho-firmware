@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::vector<S19Segment,std::allocator<S19Segment>>>::allocator
 // address: 0x222c30

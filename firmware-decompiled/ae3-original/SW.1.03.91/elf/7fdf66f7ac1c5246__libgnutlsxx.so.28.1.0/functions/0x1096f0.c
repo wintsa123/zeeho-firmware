@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_auth_client_get_type。
 // rea decompile_all
 // name: gnutls::session::get_client_auth_type
 // address: 0x1096f0

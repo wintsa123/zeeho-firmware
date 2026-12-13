@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wcslen、rfind 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstring::rfind
 // address: 0x3d0ad8

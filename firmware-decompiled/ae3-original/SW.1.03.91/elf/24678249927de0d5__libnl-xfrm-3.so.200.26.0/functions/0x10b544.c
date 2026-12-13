@@ -1,3 +1,4 @@
+// 功能：将 *param_1 + 1 写入 *param_1。
 // rea decompile_all
 // name: xfrmnl_sel_get
 // address: 0x10b544

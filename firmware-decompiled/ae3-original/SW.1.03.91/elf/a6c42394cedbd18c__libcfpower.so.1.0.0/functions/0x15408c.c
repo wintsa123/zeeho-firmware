@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::power::PowerManager>>::destroy<mmi::power::PowerManager>
 // address: 0x15408c

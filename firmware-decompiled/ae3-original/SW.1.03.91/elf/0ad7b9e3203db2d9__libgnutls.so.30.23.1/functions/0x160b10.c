@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_safe_renegotiation_status、gnutls_session_ext_master_secret_status 的调用。
 // rea decompile_all
 // name: gnutls_session_get_flags
 // address: 0x160b10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nettle_yarrow256_needed_sources
 // address: 0x12278c

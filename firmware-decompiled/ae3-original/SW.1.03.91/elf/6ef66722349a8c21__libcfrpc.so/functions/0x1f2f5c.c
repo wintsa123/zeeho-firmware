@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stop 的调用。
 // rea decompile_all
 // name: asio::detail::scheduler::work_finished
 // address: 0x1f2f5c

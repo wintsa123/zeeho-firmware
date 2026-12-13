@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::mousePressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::mousePressEvent
 // address: 0x1331d0

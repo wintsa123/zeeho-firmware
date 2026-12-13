@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回元素数量。
 // rea decompile_all
 // name: std::initializer_list<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>::size
 // address: 0x1a8e20

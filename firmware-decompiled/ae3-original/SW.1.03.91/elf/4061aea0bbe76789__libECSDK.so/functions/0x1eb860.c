@@ -1,3 +1,4 @@
+// 功能：析构 CMarkup 对象。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::~CMarkup
 // address: 0x1eb860

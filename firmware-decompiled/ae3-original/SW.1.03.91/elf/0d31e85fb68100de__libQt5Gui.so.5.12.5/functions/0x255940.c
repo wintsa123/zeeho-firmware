@@ -1,3 +1,4 @@
+// 功能：QPlatformPixmap：设置 Mask。
 // rea decompile_all
 // name: QPlatformPixmap::setMask
 // address: 0x255940

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: DES_quad_cksum
 // address: 0x1c4d6c

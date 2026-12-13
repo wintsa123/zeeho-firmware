@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 epoll_create1、__errno_location 的调用。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::do_epoll_create
 // address: 0x209084

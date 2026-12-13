@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 flushStream、requestStream 的调用。
 // rea decompile_all
 // name: supplyStreamData
 // address: 0x116f54

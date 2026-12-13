@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioFLACfindsync、AudioFLAC_stream_decoder_get_total_samples 的调用。
 // rea decompile_all
 // name: AudioFLACfuntion
 // address: 0x105310

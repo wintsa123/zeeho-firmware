@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001a1868。
 // rea decompile_all
 // name: QQuickControl::leftInset
 // address: 0x19f35c

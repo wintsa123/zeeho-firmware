@@ -1,3 +1,4 @@
+// 功能：QUrl：设置 Password。
 // rea decompile_all
 // name: QUrl::setPassword
 // address: 0x18f530

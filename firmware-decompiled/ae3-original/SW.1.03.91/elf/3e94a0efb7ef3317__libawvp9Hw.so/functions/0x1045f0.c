@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AsicSetOutput。
 // rea decompile_all
 // name: Vp9AsicSetOutput
 // address: 0x1045f0

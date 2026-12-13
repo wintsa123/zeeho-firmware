@@ -1,3 +1,4 @@
+// 功能：保存 err_server_database。
 // rea decompile_all
 // name: save_err_server_database
 // address: 0x10d2e0

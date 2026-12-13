@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>,false>>>::allocate
 // address: 0x2070b0

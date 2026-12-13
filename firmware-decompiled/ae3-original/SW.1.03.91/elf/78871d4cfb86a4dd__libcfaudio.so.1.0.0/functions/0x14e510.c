@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::audio::AudioRpcRequestHandler,std::allocator<mmi::audio::AudioRpcRequestHandler>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<mmi::audio::AudioManagerService*>
 // address: 0x14e510

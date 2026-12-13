@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::upgrade::PowerObserver>::allocator
 // address: 0x2530e0

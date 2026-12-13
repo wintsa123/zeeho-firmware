@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nanosleep，用于按指定时间暂停执行。
 // rea decompile_all
 // name: <EXTERNAL>::nanosleep
 // address: 0x182910

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pos_menu_cursor、wmove 的调用。
 // rea decompile_all
 // name: _nc_New_TopRow_and_CurrentItem
 // address: 0x103358

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_get_total_samples
 // address: 0x1061b8

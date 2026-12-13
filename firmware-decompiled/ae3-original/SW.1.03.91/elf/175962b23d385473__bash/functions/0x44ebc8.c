@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 parse_and_execute_cleanup、unlink_fifo_list 的调用。
 // rea decompile_all
 // name: top_level_cleanup
 // address: 0x44ebc8

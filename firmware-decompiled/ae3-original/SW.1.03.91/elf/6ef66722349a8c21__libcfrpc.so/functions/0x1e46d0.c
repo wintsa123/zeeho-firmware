@@ -1,3 +1,4 @@
+// 功能：将调用转交给 assign。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service<asio::local::stream_protocol>::assign
 // address: 0x1e46d0

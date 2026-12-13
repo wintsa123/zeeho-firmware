@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sectionNode。
 // rea decompile_all
 // name: QDateTimeParser::sectionNode
 // address: 0x18bbe0

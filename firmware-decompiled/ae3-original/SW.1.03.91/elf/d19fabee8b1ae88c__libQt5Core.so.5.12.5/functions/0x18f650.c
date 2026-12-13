@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexIn。
 // rea decompile_all
 // name: QByteArrayMatcher::indexIn
 // address: 0x18f650

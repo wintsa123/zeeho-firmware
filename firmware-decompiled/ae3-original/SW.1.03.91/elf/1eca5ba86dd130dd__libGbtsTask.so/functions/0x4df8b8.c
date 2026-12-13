@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 timer_start、FLOW_Choke 的调用。
 // rea decompile_all
 // name: CID_ConfigTimerStart
 // address: 0x4df8b8

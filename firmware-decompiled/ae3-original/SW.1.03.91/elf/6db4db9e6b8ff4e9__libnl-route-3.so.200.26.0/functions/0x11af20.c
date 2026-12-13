@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_netconf_get_by_idx，不传入参数。
 // rea decompile_all
 // name: rtnl_netconf_get_by_idx
 // address: 0x11af20

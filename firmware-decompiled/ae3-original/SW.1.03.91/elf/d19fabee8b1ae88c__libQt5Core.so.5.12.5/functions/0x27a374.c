@@ -1,3 +1,4 @@
+// 功能：构造 QLoggingCategory 对象。
 // rea decompile_all
 // name: QLoggingCategory::QLoggingCategory
 // address: 0x27a374

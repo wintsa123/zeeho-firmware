@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::service_registry>>::destroy<asio::detail::service_registry>
 // address: 0x1ef3a0

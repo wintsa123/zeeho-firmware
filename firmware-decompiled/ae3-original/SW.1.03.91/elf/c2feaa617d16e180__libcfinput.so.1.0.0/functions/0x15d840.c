@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<mmi::input::KeyCode_const,unsigned_char>>>::destroy<std::pair<mmi::input::KeyCode_const,unsigned_char>>
 // address: 0x15d840

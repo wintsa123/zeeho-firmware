@@ -1,3 +1,4 @@
+// 功能：处理 HciEvtQcom 事件。
 // rea decompile_all
 // name: onHciEvtQcom
 // address: 0x10d6a0

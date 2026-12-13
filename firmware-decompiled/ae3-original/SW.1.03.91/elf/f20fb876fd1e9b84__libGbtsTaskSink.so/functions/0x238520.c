@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfSendHfCallHandlingInd，不传入参数。
 // rea decompile_all
 // name: CsrBtHfSendHfCallHandlingInd
 // address: 0x238520

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSprite 的 sourceChanged 信号。
 // rea decompile_all
 // name: QQuickSprite::sourceChanged
 // address: 0x389a14

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_tty_unset_default_bindings，不传入参数。
 // rea decompile_all
 // name: rl_tty_unset_default_bindings
 // address: 0x115c30

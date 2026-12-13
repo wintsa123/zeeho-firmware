@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 StopMirrir。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handleStopMirrir
 // address: 0x136fa0

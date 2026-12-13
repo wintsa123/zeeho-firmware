@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x244) 的值。
 // rea decompile_all
 // name: QVulkanWindow::swapChainImageCount
 // address: 0x3cba38

@@ -1,3 +1,4 @@
+// 功能：QQuickContainer：设置 ContentWidth。
 // rea decompile_all
 // name: QQuickContainer::setContentWidth
 // address: 0x19c424

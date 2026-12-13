@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpgradeStatus 的调用。
 // rea decompile_all
 // name: (mmi::upgrade::IUpgradeComponent::**std::copy<std::move_iterator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>,UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>(std::move_iterator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>,std::move_iterator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>,UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()))
 // address: 0x29a714

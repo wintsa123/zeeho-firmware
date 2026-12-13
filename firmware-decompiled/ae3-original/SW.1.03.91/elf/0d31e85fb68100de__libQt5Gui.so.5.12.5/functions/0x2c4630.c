@@ -1,3 +1,4 @@
+// 功能：QTextTableCell：设置 格式。
 // rea decompile_all
 // name: QTextTableCell::setFormat
 // address: 0x2c4630

@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：启用 Communication。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::enableCommunication
 // address: 0x2315d0

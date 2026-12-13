@@ -1,3 +1,4 @@
+// 功能：析构 QSGRootNode 对象。
 // rea decompile_all
 // name: QSGRootNode::~QSGRootNode
 // address: 0x26044c

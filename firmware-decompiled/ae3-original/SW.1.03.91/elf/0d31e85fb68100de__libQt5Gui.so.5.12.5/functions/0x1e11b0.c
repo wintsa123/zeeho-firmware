@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 UseDesignMetrics。
 // rea decompile_all
 // name: QTextDocument::setUseDesignMetrics
 // address: 0x1e11b0

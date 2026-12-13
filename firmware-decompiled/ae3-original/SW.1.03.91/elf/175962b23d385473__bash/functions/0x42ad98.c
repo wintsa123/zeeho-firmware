@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_004b0c38 的操作。
 // rea decompile_all
 // name: make_command_string
 // address: 0x42ad98

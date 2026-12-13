@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_lock_new、OPENSSL_die 的调用。
 // rea decompile_all
 // name: CRYPTO_secure_malloc_init
 // address: 0x22f2c8

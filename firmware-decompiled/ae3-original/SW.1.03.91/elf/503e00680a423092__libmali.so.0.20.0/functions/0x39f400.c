@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 eglCopyBuffers。
 // rea decompile_all
 // name: FUN_0039f400
 // address: 0x39f400

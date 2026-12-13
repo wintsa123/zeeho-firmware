@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_resampler_private_AR2 的调用。
 // rea decompile_all
 // name: silk_resampler_down2_3
 // address: 0x122928

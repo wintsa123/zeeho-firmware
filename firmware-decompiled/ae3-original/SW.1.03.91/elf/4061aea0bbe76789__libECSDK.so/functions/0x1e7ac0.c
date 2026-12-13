@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getOsVersion_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getOsVersion[abi:cxx11]
 // address: 0x1e7ac0

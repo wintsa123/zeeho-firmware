@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、mnt_optstr_next_option 的调用。
 // rea decompile_all
 // name: mnt_match_options
 // address: 0x113acc

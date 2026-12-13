@@ -1,3 +1,4 @@
+// 功能：构造 QSGSmoothColorMaterial 对象。
 // rea decompile_all
 // name: QSGSmoothColorMaterial::QSGSmoothColorMaterial
 // address: 0x2060f0

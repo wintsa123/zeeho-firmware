@@ -1,3 +1,4 @@
+// 功能：设置 hfp_reconnect。
 // rea decompile_all
 // name: set_hfp_reconnect
 // address: 0x3027fc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 id。
 // rea decompile_all
 // name: mmi::utils::Handler::id
 // address: 0x13ad80

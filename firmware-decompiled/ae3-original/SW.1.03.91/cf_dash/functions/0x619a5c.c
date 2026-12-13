@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 btphonedata 日志“Clearing waiting call flag on IDLE state”。
 // rea decompile_all
 // name: FUN_00619a5c
 // address: 0x619a5c

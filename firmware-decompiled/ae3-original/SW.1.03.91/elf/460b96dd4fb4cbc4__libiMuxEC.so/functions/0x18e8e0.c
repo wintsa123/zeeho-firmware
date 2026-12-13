@@ -1,3 +1,4 @@
+// 功能：调用 private_Camellia_set_key 并返回其结果。
 // rea decompile_all
 // name: private_Camellia_set_key
 // address: 0x18e8e0

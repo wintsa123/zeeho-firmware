@@ -1,3 +1,4 @@
+// 功能：QOpenGLContextGroup：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QOpenGLContextGroup::metaObject
 // address: 0x231590

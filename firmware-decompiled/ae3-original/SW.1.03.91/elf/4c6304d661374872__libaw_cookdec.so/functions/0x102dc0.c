@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioCOOKrm_stream_is_realaudio_mimetype，不传入参数。
 // rea decompile_all
 // name: AudioCOOKrm_stream_is_realaudio_mimetype
 // address: 0x102dc0

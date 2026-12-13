@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFFuture<mmi::four_g::FourGInfo>>::shared_ptr<std::allocator<mmi::utils::CFFuture<mmi::four_g::FourGInfo>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::four_g::FourGInfo>>&>
 // address: 0x1a23a4

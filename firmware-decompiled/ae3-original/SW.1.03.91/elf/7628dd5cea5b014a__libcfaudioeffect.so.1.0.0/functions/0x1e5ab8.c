@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_scontrol、snd_mixer_selem_set_playback_switch_all 的调用。
 // rea decompile_all
 // name: mmi::audio::SimpleMixer::unmute
 // address: 0x1e5ab8

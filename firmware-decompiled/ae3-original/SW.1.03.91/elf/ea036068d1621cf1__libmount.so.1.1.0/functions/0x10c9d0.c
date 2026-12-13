@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_free_update，不传入参数。
 // rea decompile_all
 // name: mnt_free_update
 // address: 0x10c9d0

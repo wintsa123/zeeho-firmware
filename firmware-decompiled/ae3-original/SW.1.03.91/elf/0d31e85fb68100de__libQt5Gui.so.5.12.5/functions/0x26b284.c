@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)this + 0x48) >> 4 & 7 的值。
 // rea decompile_all
 // name: QFont::capitalization
 // address: 0x26b284

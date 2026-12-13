@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toCaseFolded_helper 的调用。
 // rea decompile_all
 // name: QString::toCaseFolded
 // address: 0x191790

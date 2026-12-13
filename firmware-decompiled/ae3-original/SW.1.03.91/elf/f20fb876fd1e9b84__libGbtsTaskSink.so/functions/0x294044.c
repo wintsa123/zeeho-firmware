@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hidd_register、CsrPmemFree 的调用。
 // rea decompile_all
 // name: hidd_register_delay_handle
 // address: 0x294044

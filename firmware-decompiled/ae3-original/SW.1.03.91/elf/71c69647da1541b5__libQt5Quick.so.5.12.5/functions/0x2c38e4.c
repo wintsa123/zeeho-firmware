@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindow 的 sceneGraphAboutToStop 信号。
 // rea decompile_all
 // name: QQuickWindow::sceneGraphAboutToStop
 // address: 0x2c38e4

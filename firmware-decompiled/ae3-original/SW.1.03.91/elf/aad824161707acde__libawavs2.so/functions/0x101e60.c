@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2SetFrameSecReg。
 // rea decompile_all
 // name: Avs2SetFrameSecReg
 // address: 0x101e60

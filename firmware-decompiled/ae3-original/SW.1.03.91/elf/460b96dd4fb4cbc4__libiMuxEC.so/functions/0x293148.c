@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 < 0x10。
 // rea decompile_all
 // name: CRYPTO_ccm128_decrypt
 // address: 0x293148

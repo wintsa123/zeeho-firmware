@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_get_bit_der，不传入参数。
 // rea decompile_all
 // name: asn1_get_bit_der
 // address: 0x102ac0

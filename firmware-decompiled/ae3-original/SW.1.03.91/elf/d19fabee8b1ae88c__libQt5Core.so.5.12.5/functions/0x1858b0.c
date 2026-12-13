@@ -1,3 +1,4 @@
+// 功能：构造 QCborValue 对象。
 // rea decompile_all
 // name: QCborValue::QCborValue
 // address: 0x1858b0

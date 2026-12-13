@@ -1,3 +1,4 @@
+// 功能：将调用转交给 runRvCmd。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::runRvCmd
 // address: 0x1edbe0

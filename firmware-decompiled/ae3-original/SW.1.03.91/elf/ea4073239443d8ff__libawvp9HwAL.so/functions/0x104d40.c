@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp9_tile_set_col。
 // rea decompile_all
 // name: vp9_tile_set_col
 // address: 0x104d40

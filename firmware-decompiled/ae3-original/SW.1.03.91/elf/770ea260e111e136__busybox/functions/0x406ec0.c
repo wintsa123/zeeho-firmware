@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getusershell。
 // rea decompile_all
 // name: <EXTERNAL>::getusershell
 // address: 0x406ec0

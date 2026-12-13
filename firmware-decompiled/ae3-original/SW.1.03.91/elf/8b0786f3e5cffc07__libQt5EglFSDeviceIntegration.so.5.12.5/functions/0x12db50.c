@@ -1,3 +1,4 @@
+// 功能：QEglFSIntegration：创建 PlatformTheme。
 // rea decompile_all
 // name: QEglFSIntegration::createPlatformTheme
 // address: 0x12db50

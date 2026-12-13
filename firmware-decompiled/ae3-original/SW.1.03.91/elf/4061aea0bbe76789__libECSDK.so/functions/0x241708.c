@@ -1,3 +1,4 @@
+// 功能：ECCustomManager：处理 CustomDataReceived 事件。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::onCustomDataReceived
 // address: 0x241708

@@ -1,3 +1,4 @@
+// 功能：调用 fprintf 向文件流写入格式化内容；调用 fwrite 向文件流写入数据。
 // rea decompile_all
 // name: version
 // address: 0x401320

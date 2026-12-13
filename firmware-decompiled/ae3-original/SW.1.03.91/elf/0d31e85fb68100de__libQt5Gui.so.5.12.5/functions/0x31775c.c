@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (ulong)(ushort)param_2[1] 分派处理分支。
 // rea decompile_all
 // name: FUN_0031775c
 // address: 0x31775c

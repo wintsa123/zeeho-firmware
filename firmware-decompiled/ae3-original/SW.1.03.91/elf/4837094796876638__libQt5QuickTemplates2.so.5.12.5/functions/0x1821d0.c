@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalPaddingChanged。
 // rea decompile_all
 // name: QQuickPopup::horizontalPaddingChanged
 // address: 0x1821d0

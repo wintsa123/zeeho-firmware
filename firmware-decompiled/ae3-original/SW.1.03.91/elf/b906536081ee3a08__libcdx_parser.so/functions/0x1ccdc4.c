@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxParserGetStatus 的调用。
 // rea decompile_all
 // name: __Id3v2ParserGetStatus
 // address: 0x1ccdc4

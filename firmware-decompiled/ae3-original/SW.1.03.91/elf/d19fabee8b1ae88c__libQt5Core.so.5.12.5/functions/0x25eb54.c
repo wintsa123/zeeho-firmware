@@ -1,3 +1,4 @@
+// 功能：QIODevice：判断是否为 Writable。
 // rea decompile_all
 // name: QIODevice::isWritable
 // address: 0x25eb54

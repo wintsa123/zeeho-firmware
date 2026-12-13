@@ -1,3 +1,4 @@
+// 功能：KeyedVector：移除 Item。
 // rea decompile_all
 // name: android::KeyedVector<android::String8,_android::String8>::removeItem
 // address: 0x11ed60

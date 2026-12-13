@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FT_Done_Face。
 // rea decompile_all
 // name: <EXTERNAL>::FT_Done_Face
 // address: 0x400e90

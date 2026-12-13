@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 ExifModel。
 // rea decompile_all
 // name: android::CallbackNotifier::setExifModel
 // address: 0x141d10

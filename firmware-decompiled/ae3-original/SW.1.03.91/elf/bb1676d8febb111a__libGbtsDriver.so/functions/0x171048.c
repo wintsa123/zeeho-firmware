@@ -1,3 +1,4 @@
+// 功能：判断是否为 wifi_insmod。
 // rea decompile_all
 // name: is_wifi_insmod
 // address: 0x171048

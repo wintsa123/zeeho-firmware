@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _Unwind_GetTextRelBase。
 // rea decompile_all
 // name: <EXTERNAL>::_Unwind_GetTextRelBase
 // address: 0x1ed9d0

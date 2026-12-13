@@ -1,3 +1,4 @@
+// 功能：QTextDocument：查找 BlockByLineNumber。
 // rea decompile_all
 // name: QTextDocument::findBlockByLineNumber
 // address: 0x2a51a8

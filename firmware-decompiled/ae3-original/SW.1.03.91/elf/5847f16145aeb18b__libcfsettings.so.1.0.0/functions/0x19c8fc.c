@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：设置 RestoreODOSettings。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::setRestoreODOSettings
 // address: 0x19c8fc

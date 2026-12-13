@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ParseSetting。
 // rea decompile_all
 // name: ParseSetting
 // address: 0x1e7b80

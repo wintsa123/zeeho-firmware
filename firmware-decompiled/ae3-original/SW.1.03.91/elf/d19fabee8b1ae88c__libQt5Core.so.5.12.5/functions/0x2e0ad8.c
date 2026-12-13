@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002e139c。
 // rea decompile_all
 // name: QMimeData::clear
 // address: 0x2e0ad8

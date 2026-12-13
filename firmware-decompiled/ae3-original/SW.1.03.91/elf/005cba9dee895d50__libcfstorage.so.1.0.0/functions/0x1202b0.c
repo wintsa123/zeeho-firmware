@@ -1,3 +1,4 @@
+// 功能：MmiStorageImpl：判断是否为 ValidKey。
 // rea decompile_all
 // name: mmi::utils::MmiStorageImpl::isValidKey
 // address: 0x1202b0

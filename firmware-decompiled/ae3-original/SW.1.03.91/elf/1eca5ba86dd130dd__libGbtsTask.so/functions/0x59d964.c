@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 CsrSbcReadHeader。
 // rea decompile_all
 // name: FUN_0059d964
 // address: 0x59d964

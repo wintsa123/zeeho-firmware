@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flushRegion，不传入参数。
 // rea decompile_all
 // name: QSGSoftwareRenderer::flushRegion
 // address: 0x210bd0

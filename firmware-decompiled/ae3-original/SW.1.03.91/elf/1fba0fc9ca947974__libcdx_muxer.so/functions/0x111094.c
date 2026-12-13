@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、tsWriteBufferStream 的调用。
 // rea decompile_all
 // name: tsWritePcrTable
 // address: 0x111094

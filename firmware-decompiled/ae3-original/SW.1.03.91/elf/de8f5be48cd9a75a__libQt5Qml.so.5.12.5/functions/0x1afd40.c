@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelAllWaitingFor。
 // rea decompile_all
 // name: QQmlDataBlob::cancelAllWaitingFor
 // address: 0x1afd40

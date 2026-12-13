@@ -1,3 +1,4 @@
+// 功能：调用 sk_pop 并返回其结果。
 // rea decompile_all
 // name: sk_pop
 // address: 0x1970b0

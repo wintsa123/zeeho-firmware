@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__do_alloc_on_swap<std::allocator<std::function<void(mmi::wifi::P2pGoProfile_const&)>>>
 // address: 0x1834a0

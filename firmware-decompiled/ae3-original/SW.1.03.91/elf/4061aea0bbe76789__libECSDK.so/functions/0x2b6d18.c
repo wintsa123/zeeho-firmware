@@ -1,3 +1,4 @@
+// 功能：调用 usleep 并返回其结果。
 // rea decompile_all
 // name: EC_Sleep
 // address: 0x2b6d18

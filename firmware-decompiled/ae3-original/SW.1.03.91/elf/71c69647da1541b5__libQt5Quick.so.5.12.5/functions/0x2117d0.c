@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectionStart。
 // rea decompile_all
 // name: QQuickTextEdit::selectionStart
 // address: 0x2117d0

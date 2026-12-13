@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RecordCamera::encode_rtsp。
 // rea decompile_all
 // name: <EXTERNAL>::RecordCamera::encode_rtsp
 // address: 0x11e3a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultWallpaperBg。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::defaultWallpaperBg
 // address: 0x14eb80

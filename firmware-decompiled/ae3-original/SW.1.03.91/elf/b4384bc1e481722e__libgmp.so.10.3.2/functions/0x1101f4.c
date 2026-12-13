@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x35。
 // rea decompile_all
 // name: __gmpf_set_prec_raw
 // address: 0x1101f4

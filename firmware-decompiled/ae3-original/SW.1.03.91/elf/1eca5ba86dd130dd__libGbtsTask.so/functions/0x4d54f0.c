@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_acl_is_ble 的调用。
 // rea decompile_all
 // name: sm_find_by_handle
 // address: 0x4d54f0

@@ -1,3 +1,4 @@
+// 功能：调用 CallRecordPage::indexChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00659d6c
 // address: 0x659d6c

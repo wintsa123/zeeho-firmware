@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：读取 ECConnectStatus。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::getECConnectStatus
 // address: 0x168138

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 Setting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setSetting<mmi::vehicle_controller::AbsSetting>
 // address: 0x1e4830

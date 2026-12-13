@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vertexShaderChanged。
 // rea decompile_all
 // name: QQuickShaderEffect::vertexShaderChanged
 // address: 0x207380

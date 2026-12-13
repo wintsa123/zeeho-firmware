@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDir::exists。
 // rea decompile_all
 // name: <EXTERNAL>::QDir::exists
 // address: 0x42e880

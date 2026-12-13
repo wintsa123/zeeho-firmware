@@ -1,3 +1,4 @@
+// 功能：构造 move_iterator 对象。
 // rea decompile_all
 // name: std::move_iterator<mmi::upgrade::UpgradeFileInfo*>::move_iterator
 // address: 0x22a0c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<0ul,mmi::utils::CFThreadPool*,std::default_delete<mmi::utils::CFThreadPool>>
 // address: 0x15a8b0

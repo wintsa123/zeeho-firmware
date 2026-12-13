@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00110410。
 // rea decompile_all
 // name: AudioOGG_stream_packetout
 // address: 0x110800

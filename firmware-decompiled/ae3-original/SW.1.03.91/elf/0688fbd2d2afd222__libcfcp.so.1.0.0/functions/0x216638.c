@@ -1,3 +1,4 @@
+// 功能：析构 CpManager 对象。
 // rea decompile_all
 // name: mmi::cp::CpManager::~CpManager
 // address: 0x216638

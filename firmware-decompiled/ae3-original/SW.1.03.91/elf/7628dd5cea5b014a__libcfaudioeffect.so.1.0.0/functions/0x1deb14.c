@@ -1,3 +1,4 @@
+// 功能：AudioPieceManager：读取 AudioPiecePathEx。
 // rea decompile_all
 // name: mmi::audio::AudioPieceManager::getAudioPiecePathEx
 // address: 0x1deb14

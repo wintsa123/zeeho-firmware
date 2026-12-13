@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerSettingData::bsdBlindSpotMonitoringChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00644d20
 // address: 0x644d20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、x_StrNCmp 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::x_GetEncodingCodePage
 // address: 0x30b900

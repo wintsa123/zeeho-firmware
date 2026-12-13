@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_transform_multiply，不传入参数。
 // rea decompile_all
 // name: pixman_transform_multiply
 // address: 0x1081e0

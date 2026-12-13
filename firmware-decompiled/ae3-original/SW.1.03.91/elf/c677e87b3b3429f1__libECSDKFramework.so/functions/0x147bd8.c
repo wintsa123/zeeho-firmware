@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 LicenseAuthFail 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onLicenseAuthFail
 // address: 0x147bd8

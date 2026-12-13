@@ -1,3 +1,4 @@
+// 功能：将 0 写入 param_1 偏移 0x20 处的字段。
 // rea decompile_all
 // name: nettle_buffer_reset
 // address: 0x10bde4

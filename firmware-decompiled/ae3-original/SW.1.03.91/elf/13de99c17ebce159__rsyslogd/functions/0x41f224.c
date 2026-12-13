@@ -1,3 +1,4 @@
+// 功能：将调用转交给 objGetObjInterface。
 // rea decompile_all
 // name: strInit
 // address: 0x41f224

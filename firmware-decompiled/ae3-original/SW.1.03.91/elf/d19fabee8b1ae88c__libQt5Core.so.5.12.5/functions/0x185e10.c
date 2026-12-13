@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isShort。
 // rea decompile_all
 // name: QDateTime::Data::isShort
 // address: 0x185e10

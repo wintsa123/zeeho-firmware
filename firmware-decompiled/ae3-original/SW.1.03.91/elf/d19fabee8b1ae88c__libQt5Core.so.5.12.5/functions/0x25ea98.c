@@ -1,3 +1,4 @@
+// 功能：QIODevice：打开 模式。
 // rea decompile_all
 // name: QIODevice::openMode
 // address: 0x25ea98

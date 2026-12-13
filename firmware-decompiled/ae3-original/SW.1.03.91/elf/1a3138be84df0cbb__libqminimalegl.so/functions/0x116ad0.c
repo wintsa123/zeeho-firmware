@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglGetConfigAttrib。
 // rea decompile_all
 // name: <EXTERNAL>::eglGetConfigAttrib
 // address: 0x116ad0

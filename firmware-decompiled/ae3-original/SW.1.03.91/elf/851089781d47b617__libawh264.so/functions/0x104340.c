@@ -1,3 +1,4 @@
+// 功能：调用 H264DecodePictureScanType 并返回其结果。
 // rea decompile_all
 // name: H264DecodePictureScanType
 // address: 0x104340

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathAngleArc::sweepAngle。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathAngleArc::sweepAngle
 // address: 0x111ba0

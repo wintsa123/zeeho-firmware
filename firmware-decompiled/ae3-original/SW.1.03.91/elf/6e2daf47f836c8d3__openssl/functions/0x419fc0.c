@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS7_verify。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS7_verify
 // address: 0x419fc0

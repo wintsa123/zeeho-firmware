@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、Hint_Prefetch 的调用。
 // rea decompile_all
 // name: kbase_timeline_io_acquire
 // address: 0x126b78

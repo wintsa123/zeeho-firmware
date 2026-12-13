@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：设置 LeftPadding。
 // rea decompile_all
 // name: QQuickControlPrivate::setLeftPadding
 // address: 0x183dc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getSuspInfo request”。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::getSuspInfo
 // address: 0x1a67c8

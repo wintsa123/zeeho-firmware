@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_easy_cleanup 的调用。
 // rea decompile_all
 // name: mmi::log::HttpClient::cleanupCurl
 // address: 0x1868f0

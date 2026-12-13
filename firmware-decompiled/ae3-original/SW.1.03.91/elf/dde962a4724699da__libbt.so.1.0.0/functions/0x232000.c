@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFPromise<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>,std::allocator<mmi::utils::CFPromise<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>>,(__gnu_cxx::_Lock_policy)2>>>::deallocate
 // address: 0x232000

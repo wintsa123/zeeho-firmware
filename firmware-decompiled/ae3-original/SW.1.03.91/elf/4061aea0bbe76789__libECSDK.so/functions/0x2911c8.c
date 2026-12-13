@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogMsgWithLevel、putHINFO 的调用。
 // rea decompile_all
 // name: mDNSSendDNSMessage
 // address: 0x2911c8

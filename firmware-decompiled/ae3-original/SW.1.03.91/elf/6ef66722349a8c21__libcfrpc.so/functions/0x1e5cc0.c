@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointer_to。
 // rea decompile_all
 // name: std::pointer_traits<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>>,false>*>::pointer_to
 // address: 0x1e5cc0

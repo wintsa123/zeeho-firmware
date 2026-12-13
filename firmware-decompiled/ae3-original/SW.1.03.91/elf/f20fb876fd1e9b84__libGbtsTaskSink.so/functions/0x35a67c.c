@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open、gettimeofday 的调用。
 // rea decompile_all
 // name: profile_open_ptms
 // address: 0x35a67c

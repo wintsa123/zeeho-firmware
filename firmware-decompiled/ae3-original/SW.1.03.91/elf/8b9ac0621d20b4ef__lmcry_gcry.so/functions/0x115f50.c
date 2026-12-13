@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getWeekdayNbr，不传入参数。
 // rea decompile_all
 // name: getWeekdayNbr
 // address: 0x115f50

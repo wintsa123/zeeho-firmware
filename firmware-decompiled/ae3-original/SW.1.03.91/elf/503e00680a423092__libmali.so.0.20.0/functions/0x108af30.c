@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __exception_ptr::exception_ptr::_M_get、get_unexpected 的调用。
 // rea decompile_all
 // name: std::rethrow_exception
 // address: 0x108af30

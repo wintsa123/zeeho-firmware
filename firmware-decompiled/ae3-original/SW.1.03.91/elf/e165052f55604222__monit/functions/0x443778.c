@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 Link_getBytesInPerSecond。
 // rea decompile_all
 // name: FUN_00443778
 // address: 0x443778

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__exception_ptr::exception_ptr::exception_ptr。
 // rea decompile_all
 // name: <EXTERNAL>::std::__exception_ptr::exception_ptr::exception_ptr
 // address: 0x162e30

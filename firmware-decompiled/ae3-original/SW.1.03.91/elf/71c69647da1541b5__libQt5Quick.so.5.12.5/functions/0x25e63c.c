@@ -1,3 +1,4 @@
+// 功能：QSGAbstractRenderer：设置 DeviceRect。
 // rea decompile_all
 // name: QSGAbstractRenderer::setDeviceRect
 // address: 0x25e63c

@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 Polygon。
 // rea decompile_all
 // name: QRasterPaintEngine::drawPolygon
 // address: 0x1e2af0

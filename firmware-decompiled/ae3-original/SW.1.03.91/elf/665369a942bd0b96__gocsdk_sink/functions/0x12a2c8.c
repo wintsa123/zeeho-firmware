@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hfp_get_connection、a2dp_connect 的调用。
 // rea decompile_all
 // name: delay_reconnect_a2dp_handler
 // address: 0x12a2c8

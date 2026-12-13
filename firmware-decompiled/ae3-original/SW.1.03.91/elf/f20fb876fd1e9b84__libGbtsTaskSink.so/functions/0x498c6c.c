@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcRemoveNotiCfm 消息。
 // rea decompile_all
 // name: CsrBtMapcRemoveNotiCfmSer
 // address: 0x498c6c

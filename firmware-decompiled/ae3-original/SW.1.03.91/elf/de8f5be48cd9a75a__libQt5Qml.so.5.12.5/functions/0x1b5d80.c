@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPersistentModelIndex::internalId。
 // rea decompile_all
 // name: <EXTERNAL>::QPersistentModelIndex::internalId
 // address: 0x1b5d80

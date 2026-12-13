@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmReturnActualMode，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmReturnActualMode
 // address: 0x245e90

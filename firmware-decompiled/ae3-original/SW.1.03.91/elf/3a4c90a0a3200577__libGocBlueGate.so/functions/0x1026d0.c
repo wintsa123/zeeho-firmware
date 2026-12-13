@@ -1,3 +1,4 @@
+// 功能：注册 goc_callback。
 // rea decompile_all
 // name: register_goc_callback
 // address: 0x1026d0

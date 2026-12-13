@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ape_freep 的调用。
 // rea decompile_all
 // name: FUN_0010178c
 // address: 0x10178c

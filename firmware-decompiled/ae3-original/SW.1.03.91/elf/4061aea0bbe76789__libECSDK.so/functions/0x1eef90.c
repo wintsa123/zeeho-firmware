@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryGPS。
 // rea decompile_all
 // name: CarbitECSDK::PXC::queryGPS
 // address: 0x1eef90

@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 inPhoneSectionChanged 信号。
 // rea decompile_all
 // name: BtPhoneData::inPhoneSectionChanged
 // address: 0x6c1a60

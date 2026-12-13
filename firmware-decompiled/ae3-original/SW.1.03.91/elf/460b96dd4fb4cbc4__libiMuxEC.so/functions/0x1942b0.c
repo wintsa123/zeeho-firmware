@@ -1,3 +1,4 @@
+// 功能：调用 SSL_COMP_get_compression_methods 并返回其结果。
 // rea decompile_all
 // name: SSL_COMP_get_compression_methods
 // address: 0x1942b0

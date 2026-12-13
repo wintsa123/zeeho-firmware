@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init、__gmpz_set_ui 的调用。
 // rea decompile_all
 // name: FUN_001f8cc8
 // address: 0x1f8cc8

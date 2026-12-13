@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存、复制字符串并分配存储空间的操作。
 // rea decompile_all
 // name: FUN_0042a96c
 // address: 0x42a96c

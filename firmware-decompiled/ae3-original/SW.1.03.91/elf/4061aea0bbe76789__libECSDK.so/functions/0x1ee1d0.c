@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FindAttrib。
 // rea decompile_all
 // name: ECSDK_MARKUP::TokenPos::FindAttrib
 // address: 0x1ee1d0

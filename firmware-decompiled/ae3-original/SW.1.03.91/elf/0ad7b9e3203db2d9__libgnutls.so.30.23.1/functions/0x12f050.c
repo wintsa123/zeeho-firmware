@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_bin2hex，不传入参数。
 // rea decompile_all
 // name: _gnutls_bin2hex
 // address: 0x12f050

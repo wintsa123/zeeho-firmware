@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_data、_M_local_data 的调用。
 // rea decompile_all
 // name: std::__cxx11::string::_M_is_local
 // address: 0x162d64

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdcGetUint16Direct 的调用。
 // rea decompile_all
 // name: CsrBtHidhSdpSupervisionTimeout
 // address: 0x36da00

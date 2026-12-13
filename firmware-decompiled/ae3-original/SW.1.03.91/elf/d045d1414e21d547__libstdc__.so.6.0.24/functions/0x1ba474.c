@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_delete__、_M_replace_category 的调用。
 // rea decompile_all
 // name: std::locale::_Impl::_M_replace_categories
 // address: 0x1ba474

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsConnectionConnectReq 消息。
 // rea decompile_all
 // name: CsrTlsConnectionConnectReqSer
 // address: 0x52813c

@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 EnterWhatsThisEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleEnterWhatsThisEvent
 // address: 0x1f84c4

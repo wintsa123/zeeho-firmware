@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(*(long *)(this + 8) + 0x70) + 8) 的值。
 // rea decompile_all
 // name: QQmlContext::engine
 // address: 0x2d3004

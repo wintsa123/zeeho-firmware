@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: opus_pcm_soft_clip
 // address: 0x114b78

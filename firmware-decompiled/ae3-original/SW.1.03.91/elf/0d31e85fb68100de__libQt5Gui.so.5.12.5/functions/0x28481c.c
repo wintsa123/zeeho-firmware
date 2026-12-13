@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 parseFontName、qt_defaultDpiY 的调用。
 // rea decompile_all
 // name: QFontDatabase::pointSizes
 // address: 0x28481c

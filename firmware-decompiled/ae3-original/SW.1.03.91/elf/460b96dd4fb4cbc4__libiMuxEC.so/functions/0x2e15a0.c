@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_copy、BN_CTX_new 的调用。
 // rea decompile_all
 // name: ec_GFp_simple_get_Jprojective_coordinates_GFp
 // address: 0x2e15a0

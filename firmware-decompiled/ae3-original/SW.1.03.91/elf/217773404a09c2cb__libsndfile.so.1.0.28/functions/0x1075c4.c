@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 10 写入 DAT_0015f5b4 的操作。
 // rea decompile_all
 // name: sf_readf_float
 // address: 0x1075c4

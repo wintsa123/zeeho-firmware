@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFutureInterfaceBase::queryState 的调用。
 // rea decompile_all
 // name: QFutureWatcherBase::isPaused
 // address: 0x1acbc0

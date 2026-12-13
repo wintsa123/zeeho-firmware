@@ -1,3 +1,4 @@
+// 功能：将调用转交给 llDestroy。
 // rea decompile_all
 // name: modExitIminternal
 // address: 0x44bdc0

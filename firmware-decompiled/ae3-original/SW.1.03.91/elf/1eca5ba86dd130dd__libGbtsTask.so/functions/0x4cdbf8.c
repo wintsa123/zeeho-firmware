@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_is_ble、dm_acl_client_deinit_sm 的调用。
 // rea decompile_all
 // name: dm_acl_deinit
 // address: 0x4cdbf8

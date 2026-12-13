@@ -1,3 +1,4 @@
+// 功能：更新 error_limit。
 // rea decompile_all
 // name: update_error_limit
 // address: 0x1015f0

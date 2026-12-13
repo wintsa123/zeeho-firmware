@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemY。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::itemY
 // address: 0x213df0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012ca7c、FUN_0012cc20。
 // rea decompile_all
 // name: SSL_set_ciphersuites
 // address: 0x12d9e8

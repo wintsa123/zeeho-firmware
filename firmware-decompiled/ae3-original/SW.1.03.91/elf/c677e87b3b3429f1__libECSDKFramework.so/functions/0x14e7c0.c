@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 UploadStatistics。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadStatistics
 // address: 0x14e7c0

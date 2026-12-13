@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightFollowsCurrentItemChanged。
 // rea decompile_all
 // name: QQuickItemView::highlightFollowsCurrentItemChanged
 // address: 0x215430

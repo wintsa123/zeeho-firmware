@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_NAME_dup、sk_num 的调用。
 // rea decompile_all
 // name: DIST_POINT_set_dpname
 // address: 0x26f6a0

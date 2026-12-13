@@ -1,3 +1,4 @@
+// 功能：调用 v4l2setCaptureParams 并返回其结果。
 // rea decompile_all
 // name: android::V4L2CameraDevice::v4l2setCaptureParams
 // address: 0x11e0c0

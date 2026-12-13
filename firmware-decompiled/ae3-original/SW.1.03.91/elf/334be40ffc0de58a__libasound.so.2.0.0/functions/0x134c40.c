@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 semop。
 // rea decompile_all
 // name: <EXTERNAL>::semop
 // address: 0x134c40

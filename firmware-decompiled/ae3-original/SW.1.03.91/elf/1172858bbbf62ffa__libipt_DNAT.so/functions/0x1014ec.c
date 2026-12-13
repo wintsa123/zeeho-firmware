@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_ipaddr_to_numeric、memcmp 的调用。
 // rea decompile_all
 // name: FUN_001014ec
 // address: 0x1014ec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pos。
 // rea decompile_all
 // name: QCursor::pos
 // address: 0x1e71a0

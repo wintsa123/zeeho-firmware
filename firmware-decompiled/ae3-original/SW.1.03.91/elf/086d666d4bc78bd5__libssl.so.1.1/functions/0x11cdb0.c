@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_ucmp。
 // rea decompile_all
 // name: <EXTERNAL>::BN_ucmp
 // address: 0x11cdb0

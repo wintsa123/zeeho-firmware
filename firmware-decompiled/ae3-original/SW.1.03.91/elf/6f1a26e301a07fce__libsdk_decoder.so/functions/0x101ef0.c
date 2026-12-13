@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 VideoStreamDataSize。
 // rea decompile_all
 // name: <EXTERNAL>::VideoStreamDataSize
 // address: 0x101ef0

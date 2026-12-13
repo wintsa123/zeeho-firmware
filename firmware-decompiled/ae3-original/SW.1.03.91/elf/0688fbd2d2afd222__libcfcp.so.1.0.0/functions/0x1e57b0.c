@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_insert_unique_pos。
 // rea decompile_all
 // name: std::_Rb_tree<std::shared_ptr<mmi::cp::ICPPropertyListener>,std::shared_ptr<mmi::cp::ICPPropertyListener>,std::_Identity<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::less<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::allocator<std::shared_ptr<mmi::cp::ICPPropertyListener>>>::_M_get_insert_unique_pos
 // address: 0x1e57b0

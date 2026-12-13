@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verifyFileCrc，不传入参数。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::verifyFileCrc
 // address: 0x231e00

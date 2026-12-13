@@ -1,3 +1,4 @@
+// 功能：将调用转交给 trackedPositionChanged。
 // rea decompile_all
 // name: QQuickItemView::trackedPositionChanged
 // address: 0x214f20

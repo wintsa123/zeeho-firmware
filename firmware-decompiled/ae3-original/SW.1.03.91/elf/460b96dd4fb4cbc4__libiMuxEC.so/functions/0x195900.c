@@ -1,3 +1,4 @@
+// 功能：BuiltStyledStreamWriter：写入 CommentBeforeValue。
 // rea decompile_all
 // name: Json::BuiltStyledStreamWriter::writeCommentBeforeValue
 // address: 0x195900

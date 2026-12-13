@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011feb4，不传入参数。
 // rea decompile_all
 // name: curl_easy_getinfo
 // address: 0x12257c

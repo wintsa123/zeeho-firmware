@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_mfprintf。
 // rea decompile_all
 // name: <EXTERNAL>::curl_mfprintf
 // address: 0x402b90

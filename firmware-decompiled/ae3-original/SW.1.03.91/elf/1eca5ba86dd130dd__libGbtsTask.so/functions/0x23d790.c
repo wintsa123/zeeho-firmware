@@ -1,3 +1,4 @@
+// 功能：将调用转交给 obexUtilSearchAndSetL2capPsm，不传入参数。
 // rea decompile_all
 // name: obexUtilSearchAndSetL2capPsm
 // address: 0x23d790

@@ -1,3 +1,4 @@
+// 功能：vector：执行赋值操作。
 // rea decompile_all
 // name: std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::operator=
 // address: 0x1fa3b0

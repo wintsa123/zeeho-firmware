@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentXChanged。
 // rea decompile_all
 // name: QQuickFlickable::contentXChanged
 // address: 0x20bc70

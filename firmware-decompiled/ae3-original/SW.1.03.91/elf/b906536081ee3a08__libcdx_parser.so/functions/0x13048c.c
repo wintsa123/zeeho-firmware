@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxMovAtomCreate 的调用。
 // rea decompile_all
 // name: CdxMovAtomInit
 // address: 0x13048c

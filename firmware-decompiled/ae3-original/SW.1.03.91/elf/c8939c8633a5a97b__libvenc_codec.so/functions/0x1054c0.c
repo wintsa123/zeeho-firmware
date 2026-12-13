@@ -1,3 +1,4 @@
+// 功能：写入 gps_IFD。
 // rea decompile_all
 // name: write_gps_IFD
 // address: 0x1054c0

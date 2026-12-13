@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HCI_SNIFF_SUB_RATING_IND_T 消息。
 // rea decompile_all
 // name: DM_HCI_SNIFF_SUB_RATING_IND_TSer
 // address: 0x453e5c

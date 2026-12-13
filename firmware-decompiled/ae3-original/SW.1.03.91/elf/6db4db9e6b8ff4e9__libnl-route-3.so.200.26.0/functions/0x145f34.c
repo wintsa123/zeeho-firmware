@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __trans_list_clear、__nl_read_num_str_file 的调用。
 // rea decompile_all
 // name: rtnl_route_read_table_names
 // address: 0x145f34

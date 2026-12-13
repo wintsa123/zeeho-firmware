@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceUrl，不传入参数。
 // rea decompile_all
 // name: QQmlType::sourceUrl
 // address: 0x1b13c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 genl_ctrl_resolve。
 // rea decompile_all
 // name: <EXTERNAL>::genl_ctrl_resolve
 // address: 0x404d10

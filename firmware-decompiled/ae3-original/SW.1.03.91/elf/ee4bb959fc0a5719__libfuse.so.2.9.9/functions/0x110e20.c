@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpagesize、fuse_chan_new 的调用。
 // rea decompile_all
 // name: fuse_kern_chan_new
 // address: 0x110e20

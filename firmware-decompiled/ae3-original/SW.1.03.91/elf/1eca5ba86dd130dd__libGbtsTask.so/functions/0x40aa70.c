@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_ulp_add_device_to_white_list_req、dm_hci_ulp_set_scan_parameters_req 的调用。
 // rea decompile_all
 // name: FUN_0040aa70
 // address: 0x40aa70

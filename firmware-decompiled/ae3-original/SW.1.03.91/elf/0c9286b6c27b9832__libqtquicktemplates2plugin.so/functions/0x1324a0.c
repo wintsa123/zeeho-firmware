@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRangeSlider::keyPressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRangeSlider::keyPressEvent
 // address: 0x1324a0

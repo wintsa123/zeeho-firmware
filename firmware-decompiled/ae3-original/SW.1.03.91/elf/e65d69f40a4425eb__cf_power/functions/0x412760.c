@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__detail::_Hash_node_base::_Hash_node_base、std::__detail::_Prime_rehash_policy::_Prime_rehash_policy 的调用。
 // rea decompile_all
 // name: FUN_00412760
 // address: 0x412760

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDhcpServerLeasesSetReq 消息。
 // rea decompile_all
 // name: CsrDhcpServerLeasesSetReqSer
 // address: 0x517a7c

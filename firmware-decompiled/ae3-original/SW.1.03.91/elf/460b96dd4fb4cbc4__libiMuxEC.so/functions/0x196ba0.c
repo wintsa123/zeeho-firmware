@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pair_record_generate_keys_and_certs，不传入参数。
 // rea decompile_all
 // name: pair_record_generate_keys_and_certs
 // address: 0x196ba0

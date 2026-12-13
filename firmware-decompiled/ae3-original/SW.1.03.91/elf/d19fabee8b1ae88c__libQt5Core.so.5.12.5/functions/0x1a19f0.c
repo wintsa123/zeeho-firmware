@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::lock、QString::append 的调用。
 // rea decompile_all
 // name: qFormatLogMessage
 // address: 0x1a19f0

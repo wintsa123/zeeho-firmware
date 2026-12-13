@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 lVar2 + 0xa8 处的函数指针间接调用。
 // rea decompile_all
 // name: QTextureGlyphCache::textureMapForGlyph
 // address: 0x3675a0

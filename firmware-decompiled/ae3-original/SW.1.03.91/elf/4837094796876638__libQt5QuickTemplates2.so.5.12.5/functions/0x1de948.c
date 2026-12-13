@@ -1,3 +1,4 @@
+// 功能：发出 QQuickGroupBox 的 labelChanged 信号。
 // rea decompile_all
 // name: QQuickGroupBox::labelChanged
 // address: 0x1de948

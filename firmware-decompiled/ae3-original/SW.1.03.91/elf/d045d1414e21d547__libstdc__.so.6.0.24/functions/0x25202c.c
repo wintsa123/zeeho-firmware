@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale::id::_M_id、__throw_bad_cast 的调用。
 // rea decompile_all
 // name: std::use_facet<std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>
 // address: 0x25202c

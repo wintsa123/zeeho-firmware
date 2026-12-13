@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 linkat。
 // rea decompile_all
 // name: <EXTERNAL>::linkat
 // address: 0x185810

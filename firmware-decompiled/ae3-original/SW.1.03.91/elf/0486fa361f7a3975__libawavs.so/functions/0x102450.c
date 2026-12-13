@@ -1,3 +1,4 @@
+// 功能：调用 AVS_Get_Cur_MB_num 并返回其结果。
 // rea decompile_all
 // name: AVS_Get_Cur_MB_num
 // address: 0x102450

@@ -1,3 +1,4 @@
+// 功能：StyledWriter：写入 ArrayValue。
 // rea decompile_all
 // name: Json::StyledWriter::writeArrayValue
 // address: 0x194ba8

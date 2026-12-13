@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_read_mib 的调用。
 // rea decompile_all
 // name: wsm_get_efuse_status
 // address: 0x152220

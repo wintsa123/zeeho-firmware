@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 field_buffer。
 // rea decompile_all
 // name: <EXTERNAL>::field_buffer
 // address: 0x403fa0

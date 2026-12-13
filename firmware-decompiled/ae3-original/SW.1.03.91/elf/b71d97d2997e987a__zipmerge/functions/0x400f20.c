@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_error_init_with_code。
 // rea decompile_all
 // name: <EXTERNAL>::zip_error_init_with_code
 // address: 0x400f20

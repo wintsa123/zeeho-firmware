@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 WrapEnabled。
 // rea decompile_all
 // name: QQuickItemView::setWrapEnabled
 // address: 0x34f8c4

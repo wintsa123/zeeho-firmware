@@ -1,3 +1,4 @@
+// 功能：处理 PacPullVcardListInd。
 // rea decompile_all
 // name: handlePacPullVcardListInd
 // address: 0x34809c

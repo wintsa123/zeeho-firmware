@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 localtime_r 的调用。
 // rea decompile_all
 // name: Time_minutes
 // address: 0x4416a0

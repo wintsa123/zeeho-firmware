@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rectFFromString。
 // rea decompile_all
 // name: QQmlStringConverters::rectFFromString
 // address: 0x1af840

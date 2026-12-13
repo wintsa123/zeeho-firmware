@@ -1,3 +1,4 @@
+// 功能：发送 av_play_status_ex_callback。
 // rea decompile_all
 // name: send_av_play_status_ex_callback
 // address: 0x14ffec

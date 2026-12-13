@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gbump。
 // rea decompile_all
 // name: std::wstreambuf::gbump
 // address: 0x198bc0

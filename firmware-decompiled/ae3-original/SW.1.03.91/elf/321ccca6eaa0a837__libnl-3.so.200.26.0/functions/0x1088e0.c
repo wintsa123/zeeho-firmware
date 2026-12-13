@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nla_is_nested，不传入参数。
 // rea decompile_all
 // name: nla_is_nested
 // address: 0x1088e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 direction。
 // rea decompile_all
 // name: QQuickRotationAnimation::direction
 // address: 0x2110c0

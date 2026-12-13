@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxUrlEscapeString。
 // rea decompile_all
 // name: CdxUrlEscapeString
 // address: 0x104720

@@ -1,3 +1,4 @@
+// 功能：QQmlBinding：设置 SourceLocation。
 // rea decompile_all
 // name: QQmlBinding::setSourceLocation
 // address: 0x1b5780

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FLOW_FindLastTransmitted，不传入参数。
 // rea decompile_all
 // name: FLOW_FindLastTransmitted
 // address: 0x239a40

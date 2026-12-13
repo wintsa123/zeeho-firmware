@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_mem_leaks。
 // rea decompile_all
 // name: CRYPTO_mem_leaks
 // address: 0x196f90

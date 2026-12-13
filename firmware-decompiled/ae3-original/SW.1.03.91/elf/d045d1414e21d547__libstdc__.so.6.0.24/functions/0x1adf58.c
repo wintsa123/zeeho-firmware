@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001adea4，不传入参数。
 // rea decompile_all
 // name: __gnu_cxx::__pool_alloc_base::_M_get_mutex
 // address: 0x1adf58

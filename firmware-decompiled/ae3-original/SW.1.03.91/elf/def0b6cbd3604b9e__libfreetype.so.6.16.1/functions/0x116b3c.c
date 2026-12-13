@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Outline_Decompose 的调用。
 // rea decompile_all
 // name: FT_Outline_Get_BBox
 // address: 0x116b3c

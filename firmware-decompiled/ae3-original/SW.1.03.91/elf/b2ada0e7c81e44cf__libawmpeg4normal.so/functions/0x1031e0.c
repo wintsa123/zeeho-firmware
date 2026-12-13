@@ -1,3 +1,4 @@
+// 功能：调用 Mp4UpdateFramerate 并返回其结果。
 // rea decompile_all
 // name: Mp4UpdateFramerate
 // address: 0x1031e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindowQmlImpl::componentComplete 的调用。
 // rea decompile_all
 // name: QQuickApplicationWindow::componentComplete
 // address: 0x191580

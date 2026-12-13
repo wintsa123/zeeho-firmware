@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 customKey1TriggerSwitchMainInterfaceChanged 信号。
 // rea decompile_all
 // name: SettingData::customKey1TriggerSwitchMainInterfaceChanged
 // address: 0x6c5748

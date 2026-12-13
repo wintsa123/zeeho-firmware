@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioOGG_sync_wrote
 // address: 0x1101f8

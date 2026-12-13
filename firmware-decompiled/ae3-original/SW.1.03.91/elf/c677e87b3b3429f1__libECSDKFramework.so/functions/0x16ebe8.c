@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ECVariant::Content<ECSDKFrameWork::ECLogConfig>::type
 // address: 0x16ebe8

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsConfigCompressionCfm 消息。
 // rea decompile_all
 // name: CsrTlsConfigCompressionCfmSer
 // address: 0x527f64

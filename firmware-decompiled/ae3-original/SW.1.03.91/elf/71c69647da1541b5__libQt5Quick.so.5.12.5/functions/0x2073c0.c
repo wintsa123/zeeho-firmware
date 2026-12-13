@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlValueType::setValue。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlValueType::setValue
 // address: 0x2073c0

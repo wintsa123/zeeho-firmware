@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_mpz_get_str_256。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_mpz_get_str_256
 // address: 0x12f9c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathView::setPreferredHighlightEnd。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathView::setPreferredHighlightEnd
 // address: 0x118eb0

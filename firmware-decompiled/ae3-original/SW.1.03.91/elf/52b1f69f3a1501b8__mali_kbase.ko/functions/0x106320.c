@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_pm_context_active_handle_suspend 的调用。
 // rea decompile_all
 // name: FUN_00106320
 // address: 0x106320

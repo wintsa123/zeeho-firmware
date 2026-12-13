@@ -1,3 +1,4 @@
+// 功能：调用 PlayerHasVideo 并返回其结果。
 // rea decompile_all
 // name: PlayerHasVideo
 // address: 0x107630

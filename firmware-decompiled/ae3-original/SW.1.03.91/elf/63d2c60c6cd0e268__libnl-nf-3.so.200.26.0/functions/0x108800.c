@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_queue_msg_set_hwproto，不传入参数。
 // rea decompile_all
 // name: nfnl_queue_msg_set_hwproto
 // address: 0x108800

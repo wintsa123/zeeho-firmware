@@ -1,3 +1,4 @@
+// 功能：QSequentialAnimationGroup：添加 Pause。
 // rea decompile_all
 // name: QSequentialAnimationGroup::addPause
 // address: 0x1996e0

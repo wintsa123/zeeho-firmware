@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FramerateEstimaterReset。
 // rea decompile_all
 // name: FramerateEstimaterReset
 // address: 0x107800

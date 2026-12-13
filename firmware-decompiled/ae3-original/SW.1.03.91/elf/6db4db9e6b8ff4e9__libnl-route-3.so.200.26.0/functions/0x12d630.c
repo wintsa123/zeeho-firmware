@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
 // rea decompile_all
 // name: rtnl_link_ipgre_get_tos
 // address: 0x12d630

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VP9SetBasicReg。
 // rea decompile_all
 // name: VP9SetBasicReg
 // address: 0x105040

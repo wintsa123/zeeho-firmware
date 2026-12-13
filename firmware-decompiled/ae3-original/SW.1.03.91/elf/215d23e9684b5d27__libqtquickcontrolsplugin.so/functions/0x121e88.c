@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::transientParent、QQuickItem::window 的调用。
 // rea decompile_all
 // name: FUN_00121e88
 // address: 0x121e88

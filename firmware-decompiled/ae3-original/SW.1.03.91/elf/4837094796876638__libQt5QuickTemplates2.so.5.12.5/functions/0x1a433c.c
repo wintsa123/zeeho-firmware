@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControlPrivate::handleUngrab、QQuickDial::setPressed 的调用。
 // rea decompile_all
 // name: FUN_001a433c
 // address: 0x1a433c

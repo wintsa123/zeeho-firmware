@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_decoder_get_size 的调用。
 // rea decompile_all
 // name: opus_multistream_decoder_get_size
 // address: 0x116e50

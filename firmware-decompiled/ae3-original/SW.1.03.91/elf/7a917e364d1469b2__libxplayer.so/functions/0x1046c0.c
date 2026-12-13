@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompStart 并返回其结果。
 // rea decompile_all
 // name: DemuxCompStart
 // address: 0x1046c0

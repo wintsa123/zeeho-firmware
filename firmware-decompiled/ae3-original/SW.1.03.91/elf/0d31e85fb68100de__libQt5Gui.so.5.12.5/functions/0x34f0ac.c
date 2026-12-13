@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：设置 PageOrientation。
 // rea decompile_all
 // name: QPdfEngine::setPageOrientation
 // address: 0x34f0ac

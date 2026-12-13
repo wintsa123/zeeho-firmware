@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_BASICRESP_free。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_BASICRESP_free
 // address: 0x41c2e0

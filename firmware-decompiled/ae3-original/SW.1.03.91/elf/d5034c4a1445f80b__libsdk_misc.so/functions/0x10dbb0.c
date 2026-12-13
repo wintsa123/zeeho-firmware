@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ntohs 的调用。
 // rea decompile_all
 // name: strzcmp16_h_n
 // address: 0x10dbb0

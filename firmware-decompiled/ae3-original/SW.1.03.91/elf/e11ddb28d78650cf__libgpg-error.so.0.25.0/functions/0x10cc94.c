@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_001264b8。
 // rea decompile_all
 // name: gpgrt_log_set_pid_suffix_cb
 // address: 0x10cc94

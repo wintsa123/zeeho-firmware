@@ -1,3 +1,4 @@
+// 功能：调用 release 并返回其结果。
 // rea decompile_all
 // name: DiProcess::release
 // address: 0x11e130

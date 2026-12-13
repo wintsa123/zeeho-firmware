@@ -1,3 +1,4 @@
+// 功能：调用 HMAC_Init_ex 并返回其结果。
 // rea decompile_all
 // name: HMAC_Init_ex
 // address: 0x1934e0

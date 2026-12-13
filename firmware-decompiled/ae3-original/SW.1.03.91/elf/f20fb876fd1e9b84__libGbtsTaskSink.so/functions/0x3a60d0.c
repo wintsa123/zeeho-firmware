@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint8 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpImagingServerDisconnectIndHandler
 // address: 0x3a60d0

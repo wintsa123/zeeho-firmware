@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_reregisterTimers。
 // rea decompile_all
 // name: QObjectPrivate::_q_reregisterTimers
 // address: 0x187f70

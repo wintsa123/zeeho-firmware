@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: fuse_chan_recv
 // address: 0x116130

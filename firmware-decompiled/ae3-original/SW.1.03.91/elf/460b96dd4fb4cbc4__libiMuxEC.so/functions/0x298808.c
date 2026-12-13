@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_mul_normal、bn_cmp_part_words 的调用。
 // rea decompile_all
 // name: bn_mul_part_recursive
 // address: 0x298808

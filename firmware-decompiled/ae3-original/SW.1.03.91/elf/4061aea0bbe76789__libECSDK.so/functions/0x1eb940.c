@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_catalogs，不传入参数。
 // rea decompile_all
 // name: std::get_catalogs
 // address: 0x1eb940

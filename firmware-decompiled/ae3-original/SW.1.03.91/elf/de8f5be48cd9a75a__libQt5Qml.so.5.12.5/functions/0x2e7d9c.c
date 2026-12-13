@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：通知 Complete。
 // rea decompile_all
 // name: QQmlDataBlob::notifyComplete
 // address: 0x2e7d9c

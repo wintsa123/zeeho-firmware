@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPropertyChanges::object。
 // rea decompile_all
 // name: FUN_002375c8
 // address: 0x2375c8

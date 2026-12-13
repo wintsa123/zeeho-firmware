@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_indent、OBJ_nid2ln 的调用。
 // rea decompile_all
 // name: EVP_PKEY_print_public
 // address: 0x247500

@@ -1,3 +1,4 @@
+// 功能：判断是否为 CompHandleExists。
 // rea decompile_all
 // name: isCompHandleExists
 // address: 0x102cf4

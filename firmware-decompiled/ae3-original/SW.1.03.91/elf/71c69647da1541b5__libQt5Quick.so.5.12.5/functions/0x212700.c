@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottom。
 // rea decompile_all
 // name: QQuickAnchors::bottom
 // address: 0x212700

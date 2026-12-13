@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfXStateHfGetAllStatusReqHandler、CsrBtHfXStateHfCopsReqHandler 的调用。
 // rea decompile_all
 // name: CsrBtHfCommonAtCmdPrimReqHandler
 // address: 0x3b7b64

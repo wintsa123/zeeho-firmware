@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_CsrUartDrvStart，不传入参数。
 // rea decompile_all
 // name: driver_CsrUartDrvStart
 // address: 0x10dda0

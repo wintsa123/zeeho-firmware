@@ -1,3 +1,4 @@
+// 功能：析构 QQuickOverlay 对象。
 // rea decompile_all
 // name: QQuickOverlay::~QQuickOverlay
 // address: 0x1b1dfc

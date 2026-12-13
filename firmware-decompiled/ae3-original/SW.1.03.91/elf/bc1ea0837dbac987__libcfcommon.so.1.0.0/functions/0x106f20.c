@@ -1,3 +1,4 @@
+// 功能：array：获取底层数据的指针。
 // rea decompile_all
 // name: std::array<char,128ul>::data
 // address: 0x106f20

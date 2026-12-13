@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、rl_variable_dumper 的调用。
 // rea decompile_all
 // name: rl_dump_variables
 // address: 0x126054

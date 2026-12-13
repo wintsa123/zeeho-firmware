@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_set_accept_state、SSL_clear 的调用。
 // rea decompile_all
 // name: DTLSv1_listen
 // address: 0x11f628

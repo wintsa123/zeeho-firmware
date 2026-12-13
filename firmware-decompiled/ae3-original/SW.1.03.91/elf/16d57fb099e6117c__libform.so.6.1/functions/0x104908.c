@@ -1,3 +1,4 @@
+// 功能：设置 field_type。
 // rea decompile_all
 // name: set_field_type
 // address: 0x104908

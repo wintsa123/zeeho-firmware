@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scanLine。
 // rea decompile_all
 // name: QDistanceField::scanLine
 // address: 0x1ebea0

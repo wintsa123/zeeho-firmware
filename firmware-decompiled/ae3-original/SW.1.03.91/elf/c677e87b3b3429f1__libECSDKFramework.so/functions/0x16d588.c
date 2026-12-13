@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：关闭 Transport。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::closeTransport
 // address: 0x16d588

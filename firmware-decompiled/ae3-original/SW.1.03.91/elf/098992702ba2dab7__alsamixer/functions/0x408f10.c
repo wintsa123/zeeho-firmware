@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_close、snd_mixer_selem_id_free 的调用。
 // rea decompile_all
 // name: FUN_00408f10
 // address: 0x408f10

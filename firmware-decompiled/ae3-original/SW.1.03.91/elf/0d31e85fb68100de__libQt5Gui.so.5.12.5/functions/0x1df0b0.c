@@ -1,3 +1,4 @@
+// 功能：QTextEngine：绘制 ItemDecorationList。
 // rea decompile_all
 // name: QTextEngine::drawItemDecorationList
 // address: 0x1df0b0

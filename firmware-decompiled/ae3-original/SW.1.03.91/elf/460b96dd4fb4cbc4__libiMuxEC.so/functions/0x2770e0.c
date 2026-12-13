@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_new_null、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: CONF_module_add
 // address: 0x2770e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf 的调用。
 // rea decompile_all
 // name: cnfDoScript
 // address: 0x11e1f8

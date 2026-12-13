@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEqZero、returnAclConnectionElement 的调用。
 // rea decompile_all
 // name: CsrBtCmAclDetachReqHandler
 // address: 0x3eb174

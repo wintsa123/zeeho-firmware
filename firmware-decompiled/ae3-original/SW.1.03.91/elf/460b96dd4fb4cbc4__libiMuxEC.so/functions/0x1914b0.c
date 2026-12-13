@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_asn1_get0_info 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_asn1_get0_info
 // address: 0x1914b0

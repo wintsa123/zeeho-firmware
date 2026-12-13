@@ -1,3 +1,4 @@
+// 功能：ADDMHttp：解析 JsonData。
 // rea decompile_all
 // name: mmi::upgrade::ADDMHttp::parseJsonData
 // address: 0x1219f8

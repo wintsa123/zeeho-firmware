@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deflate，不传入参数。
 // rea decompile_all
 // name: deflate
 // address: 0x102120

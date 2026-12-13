@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_0024b710 的操作。
 // rea decompile_all
 // name: __nss_disable_nscd
 // address: 0x1e8e40

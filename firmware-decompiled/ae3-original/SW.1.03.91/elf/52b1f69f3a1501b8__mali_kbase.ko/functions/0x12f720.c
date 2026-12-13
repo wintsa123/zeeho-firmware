@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_hwaccess_pm_init 的调用。
 // rea decompile_all
 // name: kbase_backend_late_init
 // address: 0x12f720

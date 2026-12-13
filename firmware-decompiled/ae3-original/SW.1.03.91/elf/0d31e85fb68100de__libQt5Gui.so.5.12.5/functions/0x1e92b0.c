@@ -1,3 +1,4 @@
+// 功能：将调用转交给 increaseCost。
 // rea decompile_all
 // name: QFontCache::increaseCost
 // address: 0x1e92b0

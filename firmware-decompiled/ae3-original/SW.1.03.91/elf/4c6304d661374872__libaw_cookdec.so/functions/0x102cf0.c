@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cook_DecodeGainInfo，不传入参数。
 // rea decompile_all
 // name: cook_DecodeGainInfo
 // address: 0x102cf0

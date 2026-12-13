@@ -1,3 +1,4 @@
+// 功能：调用 QQuickFlickable::draggingHorizontallyChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00325c60
 // address: 0x325c60

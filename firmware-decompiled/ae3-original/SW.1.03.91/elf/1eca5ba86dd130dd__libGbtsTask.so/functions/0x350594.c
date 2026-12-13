@@ -1,3 +1,4 @@
+// 功能：处理 ScAcceptAuthoriseExt。
 // rea decompile_all
 // name: handleScAcceptAuthoriseExt
 // address: 0x350594

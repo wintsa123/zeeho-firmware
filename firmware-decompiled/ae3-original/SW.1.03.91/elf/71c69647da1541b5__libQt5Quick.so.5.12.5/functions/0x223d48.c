@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPropertyAnimation::createTransitionActions。
 // rea decompile_all
 // name: FUN_00223d48
 // address: 0x223d48

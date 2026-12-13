@@ -1,3 +1,4 @@
+// 功能：调用 SetupFrameSizeWithRefs 并返回其结果。
 // rea decompile_all
 // name: SetupFrameSizeWithRefs
 // address: 0x104fd0

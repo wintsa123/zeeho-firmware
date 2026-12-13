@@ -1,3 +1,4 @@
+// 功能：QObject：启动 Timer。
 // rea decompile_all
 // name: QObject::startTimer
 // address: 0x2e43ac

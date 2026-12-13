@@ -1,3 +1,4 @@
+// 功能：调用 BN_num_bits 并返回其结果。
 // rea decompile_all
 // name: DH_bits
 // address: 0x1c8200

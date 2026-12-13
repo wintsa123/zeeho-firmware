@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 x_SetPos、operator_delete__ 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_ParseDoc
 // address: 0x315bd8

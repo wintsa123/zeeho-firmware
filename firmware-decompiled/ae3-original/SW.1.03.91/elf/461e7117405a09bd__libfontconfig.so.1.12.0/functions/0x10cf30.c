@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcConfigFilename、FcStrSetAdd 的调用。
 // rea decompile_all
 // name: FUN_0010cf30
 // address: 0x10cf30

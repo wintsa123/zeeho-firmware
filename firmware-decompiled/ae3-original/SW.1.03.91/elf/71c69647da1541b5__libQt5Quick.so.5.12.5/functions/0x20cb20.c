@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRenderable，不传入参数。
 // rea decompile_all
 // name: QQuickWindowPrivate::isRenderable
 // address: 0x20cb20

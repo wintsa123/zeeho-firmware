@@ -1,3 +1,4 @@
+// 功能：初始化 color_sp。
 // rea decompile_all
 // name: init_color_sp
 // address: 0x116324

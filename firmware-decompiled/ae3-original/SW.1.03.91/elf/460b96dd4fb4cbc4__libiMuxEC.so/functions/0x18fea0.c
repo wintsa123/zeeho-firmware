@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_ccm128_encrypt_ccm64，不传入参数。
 // rea decompile_all
 // name: CRYPTO_ccm128_encrypt_ccm64
 // address: 0x18fea0

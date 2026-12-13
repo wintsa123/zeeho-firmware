@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillChanged。
 // rea decompile_all
 // name: QQuickAnchors::fillChanged
 // address: 0x205d60

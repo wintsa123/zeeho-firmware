@@ -1,3 +1,4 @@
+// 功能：将调用转交给 containsValue。
 // rea decompile_all
 // name: QQuickPropertyChanges::containsValue
 // address: 0x2136b0

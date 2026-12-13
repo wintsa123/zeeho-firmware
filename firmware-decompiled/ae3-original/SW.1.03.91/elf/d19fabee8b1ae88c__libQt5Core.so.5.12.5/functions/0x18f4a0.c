@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decodeData。
 // rea decompile_all
 // name: QAbstractItemModel::decodeData
 // address: 0x18f4a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 signal_is_trapped、trap_to_sighandler 的调用。
 // rea decompile_all
 // name: FUN_00438d28
 // address: 0x438d28

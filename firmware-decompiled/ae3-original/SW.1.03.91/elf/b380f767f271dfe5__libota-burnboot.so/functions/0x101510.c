@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freeCookie，不传入参数。
 // rea decompile_all
 // name: freeCookie
 // address: 0x101510

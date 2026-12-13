@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_createScriptContext。
 // rea decompile_all
 // name: QV4::Runtime::method_createScriptContext
 // address: 0x1afbf0

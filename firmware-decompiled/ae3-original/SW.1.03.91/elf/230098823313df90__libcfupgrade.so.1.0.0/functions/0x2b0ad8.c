@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、allocator 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::unzipToDirectory
 // address: 0x2b0ad8

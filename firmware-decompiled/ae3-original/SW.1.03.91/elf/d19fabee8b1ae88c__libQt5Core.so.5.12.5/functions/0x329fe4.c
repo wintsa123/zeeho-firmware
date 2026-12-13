@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rangeContains。
 // rea decompile_all
 // name: QXmlUtils::isBaseChar
 // address: 0x329fe4

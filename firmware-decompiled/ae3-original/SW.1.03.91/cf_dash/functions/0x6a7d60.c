@@ -1,3 +1,4 @@
+// 功能：DashboardPage：更新 BackKeyRegistration。
 // rea decompile_all
 // name: DashboardPage::updateBackKeyRegistration
 // address: 0x6a7d60

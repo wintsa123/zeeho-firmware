@@ -1,3 +1,4 @@
+// 功能：析构 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::function<void(mmi::settings::InstrumentUnitSetting_const&)>>::~new_allocator
 // address: 0x192f20

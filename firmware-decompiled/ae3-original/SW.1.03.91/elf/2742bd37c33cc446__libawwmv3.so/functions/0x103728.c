@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Vc1DecoderGetFbmNum
 // address: 0x103728

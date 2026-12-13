@@ -1,3 +1,4 @@
+// 功能：调用 availSize 并返回其结果。
 // rea decompile_all
 // name: availSize
 // address: 0x105170

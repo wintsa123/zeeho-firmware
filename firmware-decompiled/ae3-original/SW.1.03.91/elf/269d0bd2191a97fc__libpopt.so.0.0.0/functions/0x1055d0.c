@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open64、lseek64 的调用。
 // rea decompile_all
 // name: poptReadFile
 // address: 0x1055d0

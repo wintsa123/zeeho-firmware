@@ -1,3 +1,4 @@
+// 功能：function：执行赋值操作。
 // rea decompile_all
 // name: std::function<void(int,int,unsigned_int,std::__cxx11::string_const&)>::operator=
 // address: 0x22e540

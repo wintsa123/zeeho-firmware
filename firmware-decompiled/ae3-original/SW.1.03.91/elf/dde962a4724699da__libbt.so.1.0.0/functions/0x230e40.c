@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::thread::_S_make_state<std::thread::_Invoker<std::tuple<std::function<void()>>>>
 // address: 0x230e40

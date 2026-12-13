@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::optional
 // address: 0x232a90

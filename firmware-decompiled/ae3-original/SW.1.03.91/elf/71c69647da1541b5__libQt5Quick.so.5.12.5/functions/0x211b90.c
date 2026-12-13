@@ -1,3 +1,4 @@
+// 功能：将调用转交给 controlXChanged。
 // rea decompile_all
 // name: QQuickPathQuad::controlXChanged
 // address: 0x211b90

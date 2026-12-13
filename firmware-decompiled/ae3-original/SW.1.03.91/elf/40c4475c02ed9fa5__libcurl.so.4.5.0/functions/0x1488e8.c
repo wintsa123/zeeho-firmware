@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(PTR_DAT_00161b50 + 0x10) >> 5 & 1 的值。
 // rea decompile_all
 // name: FUN_001488e8
 // address: 0x1488e8

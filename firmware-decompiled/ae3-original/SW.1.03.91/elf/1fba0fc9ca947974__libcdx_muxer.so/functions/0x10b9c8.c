@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 trakGetTkhdTagSize、trakGetMdiaTagSize 的调用。
 // rea decompile_all
 // name: moovGetTrakTagSize
 // address: 0x10b9c8

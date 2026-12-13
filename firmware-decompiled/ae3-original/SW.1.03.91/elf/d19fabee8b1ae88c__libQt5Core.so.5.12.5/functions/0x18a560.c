@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentRowChanged。
 // rea decompile_all
 // name: QItemSelectionModel::currentRowChanged
 // address: 0x18a560

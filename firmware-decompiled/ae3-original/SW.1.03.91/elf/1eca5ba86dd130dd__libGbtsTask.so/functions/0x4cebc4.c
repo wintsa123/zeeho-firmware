@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_sm_current_link_key_acceptable 的调用。
 // rea decompile_all
 // name: dm_sm_hci_auth_success
 // address: 0x4cebc4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00350bd4。
 // rea decompile_all
 // name: QQuickItemView::indexAt
 // address: 0x350c5c

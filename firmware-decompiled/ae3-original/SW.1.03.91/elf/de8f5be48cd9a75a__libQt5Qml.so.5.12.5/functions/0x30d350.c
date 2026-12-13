@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Function::sourceLocation 的调用。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::sourceLocation
 // address: 0x30d350

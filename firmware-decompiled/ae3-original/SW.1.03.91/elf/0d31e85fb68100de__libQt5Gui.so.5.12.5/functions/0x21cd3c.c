@@ -1,3 +1,4 @@
+// 功能：QInputMethod：设置 InputItemRectangle。
 // rea decompile_all
 // name: QInputMethod::setInputItemRectangle
 // address: 0x21cd3c

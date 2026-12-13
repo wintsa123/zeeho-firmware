@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleActionInterface::previousPageAction。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleActionInterface::previousPageAction
 // address: 0x20b7f0

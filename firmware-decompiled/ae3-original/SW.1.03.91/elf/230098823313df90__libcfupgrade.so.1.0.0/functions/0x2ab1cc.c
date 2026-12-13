@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：解析 UserConfirmJsonData。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::parseUserConfirmJsonData
 // address: 0x2ab1cc

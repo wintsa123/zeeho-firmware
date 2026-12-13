@@ -1,3 +1,4 @@
+// 功能：析构 valarray 对象。
 // rea decompile_all
 // name: std::valarray<unsigned_long>::~valarray
 // address: 0x194b40

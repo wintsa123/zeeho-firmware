@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001ba7e0，不传入参数。
 // rea decompile_all
 // name: std::random_device::_M_getval_pretr1
 // address: 0x1ba848

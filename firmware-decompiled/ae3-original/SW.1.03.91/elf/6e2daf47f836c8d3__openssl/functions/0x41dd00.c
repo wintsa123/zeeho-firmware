@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_CIPHER_CTX_set_padding。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_CIPHER_CTX_set_padding
 // address: 0x41dd00

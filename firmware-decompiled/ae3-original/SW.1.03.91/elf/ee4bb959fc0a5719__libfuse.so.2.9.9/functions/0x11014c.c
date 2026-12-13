@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、pthread_key_create 的调用。
 // rea decompile_all
 // name: FUN_0011014c
 // address: 0x11014c

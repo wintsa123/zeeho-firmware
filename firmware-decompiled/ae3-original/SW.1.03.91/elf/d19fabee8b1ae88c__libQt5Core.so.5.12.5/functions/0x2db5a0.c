@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 Final。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setFinal
 // address: 0x2db5a0

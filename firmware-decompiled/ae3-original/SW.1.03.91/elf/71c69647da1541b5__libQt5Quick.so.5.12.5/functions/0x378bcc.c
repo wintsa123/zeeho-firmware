@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 Live。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setLive
 // address: 0x378bcc

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wrefresh。
 // rea decompile_all
 // name: <EXTERNAL>::wrefresh
 // address: 0x403be0

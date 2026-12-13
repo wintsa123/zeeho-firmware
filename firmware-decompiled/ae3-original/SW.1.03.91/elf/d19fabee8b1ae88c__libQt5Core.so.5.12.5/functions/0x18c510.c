@@ -1,3 +1,4 @@
+// 功能：将调用转交给 truncate。
 // rea decompile_all
 // name: QByteArray::truncate
 // address: 0x18c510

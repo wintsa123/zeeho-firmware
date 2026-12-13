@@ -1,3 +1,4 @@
+// 功能：将调用转交给 terminate_string8，不传入参数。
 // rea decompile_all
 // name: android::terminate_string8
 // address: 0x109dc0

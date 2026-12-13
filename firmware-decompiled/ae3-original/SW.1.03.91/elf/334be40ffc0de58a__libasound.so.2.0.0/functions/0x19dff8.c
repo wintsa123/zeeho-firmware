@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、snd1_config_check_hop 的调用。
 // rea decompile_all
 // name: _snd_seq_open_lconf
 // address: 0x19dff8

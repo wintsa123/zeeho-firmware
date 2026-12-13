@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002cd1bc。
 // rea decompile_all
 // name: avrcp_get_absolute_volume
 // address: 0x2bcff4

@@ -1,3 +1,4 @@
+// 功能：调用 FbmReturnReleasePicture 并返回其结果。
 // rea decompile_all
 // name: FbmReturnReleasePicture
 // address: 0x1037f0

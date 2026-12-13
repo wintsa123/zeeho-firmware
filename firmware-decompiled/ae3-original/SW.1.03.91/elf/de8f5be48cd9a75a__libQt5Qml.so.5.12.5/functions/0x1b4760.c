@@ -1,3 +1,4 @@
+// 功能：将调用转交给 constructInternal。
 // rea decompile_all
 // name: QV4::QMetaObjectWrapper::constructInternal
 // address: 0x1b4760

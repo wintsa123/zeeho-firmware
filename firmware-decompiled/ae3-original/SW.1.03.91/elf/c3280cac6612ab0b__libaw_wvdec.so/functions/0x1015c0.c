@@ -1,3 +1,4 @@
+// 功能：读取 channel_info。
 // rea decompile_all
 // name: read_channel_info
 // address: 0x1015c0

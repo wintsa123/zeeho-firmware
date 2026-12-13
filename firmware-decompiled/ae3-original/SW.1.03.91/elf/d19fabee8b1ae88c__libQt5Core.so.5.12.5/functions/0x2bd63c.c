@@ -1,3 +1,4 @@
+// 功能：QPluginLoader：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QPluginLoader::metaObject
 // address: 0x2bd63c

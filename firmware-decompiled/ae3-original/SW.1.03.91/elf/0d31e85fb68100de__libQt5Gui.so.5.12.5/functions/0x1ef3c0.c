@@ -1,3 +1,4 @@
+// 功能：将调用转交给 test，不传入参数。
 // rea decompile_all
 // name: QCss::Parser::test
 // address: 0x1ef3c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grabberItem。
 // rea decompile_all
 // name: QQuickEventPoint::grabberItem
 // address: 0x20b5d0

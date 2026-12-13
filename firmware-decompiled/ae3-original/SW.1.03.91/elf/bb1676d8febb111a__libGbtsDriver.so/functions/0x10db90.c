@@ -1,3 +1,4 @@
+// 功能：处理 HciEvtFreqChip 事件。
 // rea decompile_all
 // name: onHciEvtFreqChip
 // address: 0x10db90

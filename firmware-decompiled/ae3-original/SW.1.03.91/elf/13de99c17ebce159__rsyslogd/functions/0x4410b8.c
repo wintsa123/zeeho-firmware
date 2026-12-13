@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ratelimitAddMsg。
 // rea decompile_all
 // name: submitMsg
 // address: 0x4410b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 killpg 的调用。
 // rea decompile_all
 // name: terminate_current_pipeline
 // address: 0x43a4e4

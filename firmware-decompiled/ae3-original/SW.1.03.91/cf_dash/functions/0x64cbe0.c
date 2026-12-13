@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BackdDoorPage 日志“setTimeMCU”。
 // rea decompile_all
 // name: FUN_0064cbe0
 // address: 0x64cbe0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::disconnectImpl、readyToAnimate 的调用。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::sceneGraphInitialized
 // address: 0x251e88

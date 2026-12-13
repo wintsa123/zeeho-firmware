@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_clear_free。
 // rea decompile_all
 // name: CRYPTO_gcm128_release
 // address: 0x232b04

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUcs4_helper。
 // rea decompile_all
 // name: QString::toUcs4_helper
 // address: 0x18c200

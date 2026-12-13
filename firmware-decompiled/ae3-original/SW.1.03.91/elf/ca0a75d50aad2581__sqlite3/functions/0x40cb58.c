@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pclose、sqlite3_mprintf 的调用。
 // rea decompile_all
 // name: FUN_0040cb58
 // address: 0x40cb58

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、mixer_get_ctl_by_name 的调用。
 // rea decompile_all
 // name: tinymix_set_value
 // address: 0x102898

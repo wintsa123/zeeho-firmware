@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLFunctions::QOpenGLFunctions。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLFunctions::QOpenGLFunctions
 // address: 0x20a600

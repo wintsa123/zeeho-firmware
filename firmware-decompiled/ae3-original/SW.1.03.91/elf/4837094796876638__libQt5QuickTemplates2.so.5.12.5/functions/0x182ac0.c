@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leftInsetChanged。
 // rea decompile_all
 // name: QQuickPopup::leftInsetChanged
 // address: 0x182ac0

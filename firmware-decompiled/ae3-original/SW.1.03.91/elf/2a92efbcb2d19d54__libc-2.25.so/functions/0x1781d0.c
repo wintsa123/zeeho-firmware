@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strerror_r、dcgettext 的调用。
 // rea decompile_all
 // name: strerror
 // address: 0x1781d0

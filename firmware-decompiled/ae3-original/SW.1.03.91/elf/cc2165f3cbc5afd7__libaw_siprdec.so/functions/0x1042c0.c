@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hxSiproAdaptDecode，不传入参数。
 // rea decompile_all
 // name: hxSiproAdaptDecode
 // address: 0x1042c0

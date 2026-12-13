@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchEvent::TouchPoint::pressure。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::pressure
 // address: 0x208550

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1RequestBitStreamData、Vc1FindStartcode 的调用。
 // rea decompile_all
 // name: vc1_decode_ts_format
 // address: 0x103cd8

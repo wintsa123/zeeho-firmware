@@ -1,3 +1,4 @@
+// 功能：将调用转交给 localeChanged。
 // rea decompile_all
 // name: QInputMethod::localeChanged
 // address: 0x1e86a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QLinearGradient::finalStop
 // address: 0x2f019c

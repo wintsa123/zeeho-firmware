@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
 // rea decompile_all
 // name: FUN_001c95b4
 // address: 0x1c95b4

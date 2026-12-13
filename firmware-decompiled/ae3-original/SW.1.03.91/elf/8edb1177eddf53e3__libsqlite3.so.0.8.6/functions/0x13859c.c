@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0。
 // rea decompile_all
 // name: sqlite3_result_error_code
 // address: 0x13859c

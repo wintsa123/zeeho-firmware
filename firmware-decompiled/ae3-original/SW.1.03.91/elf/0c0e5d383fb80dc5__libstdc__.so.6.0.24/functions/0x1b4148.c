@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b4060。
 // rea decompile_all
 // name: std::__codecvt_utf8_base<wchar_t>::do_out
 // address: 0x1b4148

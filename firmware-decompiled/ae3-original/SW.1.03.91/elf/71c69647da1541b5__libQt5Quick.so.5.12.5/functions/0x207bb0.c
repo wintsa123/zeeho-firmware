@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compare，不传入参数。
 // rea decompile_all
 // name: QStringRef::compare
 // address: 0x207bb0

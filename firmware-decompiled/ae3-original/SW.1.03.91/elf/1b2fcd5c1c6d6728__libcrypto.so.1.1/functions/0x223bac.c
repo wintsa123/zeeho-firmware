@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_init_crypto、OBJ_NAME_get 的调用。
 // rea decompile_all
 // name: EVP_get_digestbyname
 // address: 0x223bac

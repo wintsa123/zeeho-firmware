@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtl_get_local_addr，不传入参数。
 // rea decompile_all
 // name: rtl_get_local_addr
 // address: 0x10cb00

@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 MirrorRequestReconnect。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setMirrorRequestReconnect
 // address: 0x1ef1f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceRect。
 // rea decompile_all
 // name: QQuickShaderEffectSource::sourceRect
 // address: 0x203780

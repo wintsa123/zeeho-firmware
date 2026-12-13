@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_cipher_get。
 // rea decompile_all
 // name: gnutls::session::get_cipher
 // address: 0x1094f0

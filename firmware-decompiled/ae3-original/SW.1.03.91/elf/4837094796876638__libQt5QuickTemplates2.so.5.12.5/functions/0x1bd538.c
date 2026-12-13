@@ -1,3 +1,4 @@
+// 功能：构造 QQuickProgressBar 对象。
 // rea decompile_all
 // name: QQuickProgressBar::QQuickProgressBar
 // address: 0x1bd538

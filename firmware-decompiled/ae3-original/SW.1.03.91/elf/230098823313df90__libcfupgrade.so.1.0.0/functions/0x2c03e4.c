@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceCanUpgrade 日志“Failed to get upgrade file info”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::prepare
 // address: 0x2c03e4

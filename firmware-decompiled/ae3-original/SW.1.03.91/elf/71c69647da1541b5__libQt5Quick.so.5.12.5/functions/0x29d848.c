@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMatrix4x4::toTransform、QRegion 的调用。
 // rea decompile_all
 // name: FUN_0029d848
 // address: 0x29d848

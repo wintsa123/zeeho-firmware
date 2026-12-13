@@ -1,3 +1,4 @@
+// 功能：session：设置 transport_ptr。
 // rea decompile_all
 // name: gnutls::session::set_transport_ptr
 // address: 0x109684

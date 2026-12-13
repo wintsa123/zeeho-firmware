@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tls1_process_ticket、memcmp 的调用。
 // rea decompile_all
 // name: ssl_get_prev_session
 // address: 0x1faba0

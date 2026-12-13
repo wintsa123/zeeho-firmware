@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtGattPhysicalLinkStatusInd 消息。
 // rea decompile_all
 // name: CsrBtGattPhysicalLinkStatusIndDes
 // address: 0x46d15c

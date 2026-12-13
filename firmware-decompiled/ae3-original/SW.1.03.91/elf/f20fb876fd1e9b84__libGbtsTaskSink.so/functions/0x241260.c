@@ -1,3 +1,4 @@
+// 功能：设置 btEnable。
 // rea decompile_all
 // name: set_btEnable
 // address: 0x241260

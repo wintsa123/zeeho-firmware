@@ -1,3 +1,4 @@
+// 功能：构造 QQmlTypeNameCache 对象。
 // rea decompile_all
 // name: QQmlTypeNameCache::QQmlTypeNameCache
 // address: 0x2fe950

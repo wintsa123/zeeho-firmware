@@ -1,3 +1,4 @@
+// 功能：按名称查询环境变量。
 // rea decompile_all
 // name: getenv
 // address: 0x133150

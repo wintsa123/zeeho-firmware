@@ -1,3 +1,4 @@
+// 功能：调用 DWLMallocLinear2 并返回其结果。
 // rea decompile_all
 // name: DWLMallocLinear2
 // address: 0x104360

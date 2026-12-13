@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：重置 TopInset。
 // rea decompile_all
 // name: QQuickTextArea::resetTopInset
 // address: 0x1d2f2c

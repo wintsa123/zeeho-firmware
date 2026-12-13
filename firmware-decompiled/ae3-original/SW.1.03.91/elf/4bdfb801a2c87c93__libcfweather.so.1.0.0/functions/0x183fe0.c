@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::move_iterator<std::function<void(mmi::weather::WeatherInfo_const&)>*>,std::function<void(mmi::weather::WeatherInfo_const&)>*>
 // address: 0x183fe0

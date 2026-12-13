@@ -1,3 +1,4 @@
+// 功能：QCborStreamWriter：启动 Map。
 // rea decompile_all
 // name: QCborStreamWriter::startMap
 // address: 0x305db0

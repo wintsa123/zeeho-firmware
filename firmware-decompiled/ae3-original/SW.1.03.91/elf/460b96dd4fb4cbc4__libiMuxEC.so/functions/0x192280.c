@@ -1,3 +1,4 @@
+// 功能：调用 X509_EXTENSION_dup 并返回其结果。
 // rea decompile_all
 // name: X509_EXTENSION_dup
 // address: 0x192280

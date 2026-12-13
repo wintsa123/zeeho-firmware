@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkMap、CsrMblkUnmap 的调用。
 // rea decompile_all
 // name: SIGH_SignalMtuExceeded
 // address: 0x4e2610

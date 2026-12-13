@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtPanAppInitInstanceData 的调用。
 // rea decompile_all
 // name: CsrBtPanAppInit
 // address: 0x2989c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: DES_check_key_parity
 // address: 0x282e98

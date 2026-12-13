@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qTriangulate。
 // rea decompile_all
 // name: qTriangulate
 // address: 0x1e6350

@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportProperties：注册 CustomData。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::registerCustomData
 // address: 0x3b5a04

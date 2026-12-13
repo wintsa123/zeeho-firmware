@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x7d。
 // rea decompile_all
 // name: ssl3_get_cipher
 // address: 0x20d2a8

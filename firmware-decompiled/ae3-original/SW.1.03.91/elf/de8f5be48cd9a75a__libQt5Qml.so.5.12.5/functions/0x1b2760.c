@@ -1,3 +1,4 @@
+// 功能：将调用转交给 quit。
 // rea decompile_all
 // name: QQmlEngine::quit
 // address: 0x1b2760

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pageCount。
 // rea decompile_all
 // name: QTextDocument::pageCount
 // address: 0x1e0600

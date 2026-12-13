@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractAnimationJob::stop、QAbstractAnimationJob::setDirection 的调用。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::activateCurrentAnimation
 // address: 0x331260

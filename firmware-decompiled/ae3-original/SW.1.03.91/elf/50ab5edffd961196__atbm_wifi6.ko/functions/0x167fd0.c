@@ -1,3 +1,4 @@
+// 功能：调用 memcpy 复制指定字节数的内存。
 // rea decompile_all
 // name: atbm_internal_recv_6441_vendor_ie
 // address: 0x167fd0

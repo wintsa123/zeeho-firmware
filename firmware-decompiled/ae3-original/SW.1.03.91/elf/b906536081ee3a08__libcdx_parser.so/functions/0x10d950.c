@@ -1,3 +1,4 @@
+// 功能：调用 MpgOpenSearchStartCode 并返回其结果。
 // rea decompile_all
 // name: MpgOpenSearchStartCode
 // address: 0x10d950

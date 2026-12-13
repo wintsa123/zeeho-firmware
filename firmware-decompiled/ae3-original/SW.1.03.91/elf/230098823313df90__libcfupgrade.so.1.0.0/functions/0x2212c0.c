@@ -1,3 +1,4 @@
+// 功能：将调用转交给 validateResponse。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::validateResponse
 // address: 0x2212c0

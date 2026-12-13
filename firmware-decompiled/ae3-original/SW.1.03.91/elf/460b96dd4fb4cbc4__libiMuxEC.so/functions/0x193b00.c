@@ -1,3 +1,4 @@
+// 功能：调用 SSL_want 并返回其结果。
 // rea decompile_all
 // name: SSL_want
 // address: 0x193b00

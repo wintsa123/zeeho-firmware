@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_find_type、BIO_get_data 的调用。
 // rea decompile_all
 // name: BIO_ssl_copy_session_id
 // address: 0x11ed64

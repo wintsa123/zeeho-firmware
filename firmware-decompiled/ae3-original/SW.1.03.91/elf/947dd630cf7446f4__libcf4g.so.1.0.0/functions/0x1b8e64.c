@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __calc 的调用。
 // rea decompile_all
 // name: std::__detail::__mod<unsigned_long,312ul,1ul,0ul>
 // address: 0x1b8e64

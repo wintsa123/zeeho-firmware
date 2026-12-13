@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: QAbstractFileEngine::pos
 // address: 0x24d8a4

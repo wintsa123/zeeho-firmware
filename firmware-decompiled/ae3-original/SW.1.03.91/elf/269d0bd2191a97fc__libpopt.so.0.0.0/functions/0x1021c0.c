@@ -1,3 +1,4 @@
+// 功能：将调用转交给 poptBitsChk，不传入参数。
 // rea decompile_all
 // name: poptBitsChk
 // address: 0x1021c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemView::setPreferredHighlightBegin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemView::setPreferredHighlightBegin
 // address: 0x1178d0

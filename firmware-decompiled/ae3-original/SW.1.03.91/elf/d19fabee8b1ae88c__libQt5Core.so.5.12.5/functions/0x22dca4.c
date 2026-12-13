@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0022d6a4。
 // rea decompile_all
 // name: QCommandLineParser::parse
 // address: 0x22dca4

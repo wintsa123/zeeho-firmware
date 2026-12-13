@@ -1,3 +1,4 @@
+// 功能：析构 QQmlType 对象。
 // rea decompile_all
 // name: QQmlType::~QQmlType
 // address: 0x2d8898

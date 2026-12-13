@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strcpy，用于复制字符串。
 // rea decompile_all
 // name: <EXTERNAL>::strcpy
 // address: 0x11b5f0

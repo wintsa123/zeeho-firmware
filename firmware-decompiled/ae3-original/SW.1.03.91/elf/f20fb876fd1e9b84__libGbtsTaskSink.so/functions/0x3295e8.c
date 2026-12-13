@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度；调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: StringDup
 // address: 0x3295e8

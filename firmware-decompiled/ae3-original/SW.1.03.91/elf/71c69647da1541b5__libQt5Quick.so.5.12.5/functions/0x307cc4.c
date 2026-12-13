@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：检查是否具有 AcceptableInput。
 // rea decompile_all
 // name: QQuickTextInputPrivate::hasAcceptableInput
 // address: 0x307cc4

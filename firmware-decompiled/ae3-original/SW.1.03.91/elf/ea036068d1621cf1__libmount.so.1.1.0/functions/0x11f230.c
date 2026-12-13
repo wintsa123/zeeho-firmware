@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_reset_context、mnt_unref_table 的调用。
 // rea decompile_all
 // name: mnt_free_context
 // address: 0x11f230

@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKCarInfoManagerImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKCarInfoManagerImpl::ECSDKCarInfoManagerImpl
 // address: 0x15d848

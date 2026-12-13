@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::truncate、QString::resize 的调用。
 // rea decompile_all
 // name: FUN_002754f8
 // address: 0x2754f8

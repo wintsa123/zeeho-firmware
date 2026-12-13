@@ -1,3 +1,4 @@
+// 功能：QThreadPool：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QThreadPool::metaObject
 // address: 0x1a74c0

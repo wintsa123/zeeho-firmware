@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011f0b4、FUN_0011ab00。
 // rea decompile_all
 // name: QQuickStylePrivate::fallbackStyle
 // address: 0x11f1c0

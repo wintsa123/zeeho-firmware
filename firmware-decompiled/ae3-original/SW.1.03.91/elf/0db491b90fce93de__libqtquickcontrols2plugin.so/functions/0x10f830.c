@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemGroup::geometryChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemGroup::geometryChanged
 // address: 0x10f830

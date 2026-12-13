@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 mmi::system::SystemManagerService::isDataValid。
 // rea decompile_all
 // name: FUN_001ad44c
 // address: 0x1ad44c

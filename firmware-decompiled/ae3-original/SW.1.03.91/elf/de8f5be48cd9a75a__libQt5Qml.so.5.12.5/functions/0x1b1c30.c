@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUInt16。
 // rea decompile_all
 // name: QV4::Value::toUInt16
 // address: 0x1b1c30

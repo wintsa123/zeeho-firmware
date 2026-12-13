@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::function<void(mmi::mmi_error_t)>>::allocator
 // address: 0x17f260

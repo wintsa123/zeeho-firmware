@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_mem_ctrl、BIO_s_file 的调用。
 // rea decompile_all
 // name: CRYPTO_mem_leaks_fp
 // address: 0x21f698

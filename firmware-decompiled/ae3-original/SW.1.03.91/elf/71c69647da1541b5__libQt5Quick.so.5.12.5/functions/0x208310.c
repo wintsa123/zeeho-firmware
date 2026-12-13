@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertiesChanged。
 // rea decompile_all
 // name: QQuickPropertyAnimation::propertiesChanged
 // address: 0x208310

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::getline<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>
 // address: 0x18a2e0

@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::onMessageReceived
 // address: 0x199e08

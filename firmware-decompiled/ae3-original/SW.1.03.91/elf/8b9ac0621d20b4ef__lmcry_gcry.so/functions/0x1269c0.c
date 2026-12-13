@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00126758、FUN_001267f0。
 // rea decompile_all
 // name: llFindAndDelete
 // address: 0x1269c0

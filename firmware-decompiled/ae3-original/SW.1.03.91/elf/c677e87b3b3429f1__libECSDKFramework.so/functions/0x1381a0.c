@@ -1,3 +1,4 @@
+// 功能：将调用转交给 length。
 // rea decompile_all
 // name: Json::Value::CZString::length
 // address: 0x1381a0

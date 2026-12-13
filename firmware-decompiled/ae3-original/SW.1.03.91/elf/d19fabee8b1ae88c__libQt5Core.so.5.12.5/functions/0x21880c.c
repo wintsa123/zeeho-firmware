@@ -1,3 +1,4 @@
+// 功能：QTimeZone：检查是否具有 Transitions。
 // rea decompile_all
 // name: QTimeZone::hasTransitions
 // address: 0x21880c

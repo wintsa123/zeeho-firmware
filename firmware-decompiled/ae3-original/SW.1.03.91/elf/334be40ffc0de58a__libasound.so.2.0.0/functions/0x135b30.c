@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_elem_new，不传入参数。
 // rea decompile_all
 // name: tplg_elem_new
 // address: 0x135b30

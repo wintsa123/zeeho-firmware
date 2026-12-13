@@ -1,3 +1,4 @@
+// 功能：停止 pipeline。
 // rea decompile_all
 // name: stop_pipeline
 // address: 0x43d104

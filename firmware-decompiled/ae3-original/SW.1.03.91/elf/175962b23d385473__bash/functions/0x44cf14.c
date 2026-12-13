@@ -1,3 +1,4 @@
+// 功能：设置 signal_ignored。
 // rea decompile_all
 // name: set_signal_ignored
 // address: 0x44cf14

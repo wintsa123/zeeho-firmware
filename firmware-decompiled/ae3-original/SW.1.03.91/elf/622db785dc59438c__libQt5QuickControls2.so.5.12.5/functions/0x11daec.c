@@ -1,3 +1,4 @@
+// 功能：构造 QQuickItemGroup 对象。
 // rea decompile_all
 // name: QQuickItemGroup::QQuickItemGroup
 // address: 0x11daec

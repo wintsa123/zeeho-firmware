@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_debug_printf、_dl_sysdep_read_whole_file 的调用。
 // rea decompile_all
 // name: _dl_load_cache_lookup
 // address: 0x1131f0

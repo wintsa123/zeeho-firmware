@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEq、dm_hci_park_mode 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciModeChangeFromActive
 // address: 0x3f45bc

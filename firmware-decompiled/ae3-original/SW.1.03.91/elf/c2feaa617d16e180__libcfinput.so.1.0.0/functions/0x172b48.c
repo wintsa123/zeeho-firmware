@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<std::_Rb_tree_iterator<mmi::input::KeyCode>,bool>::pair<std::_Rb_tree_iterator<mmi::input::KeyCode>,bool,true>
 // address: 0x172b48

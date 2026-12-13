@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：更新 CursorBlinking。
 // rea decompile_all
 // name: QQuickTextInputPrivate::updateCursorBlinking
 // address: 0x302334

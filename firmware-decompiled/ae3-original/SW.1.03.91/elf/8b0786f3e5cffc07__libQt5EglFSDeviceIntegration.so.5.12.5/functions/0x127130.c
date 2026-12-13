@@ -1,3 +1,4 @@
+// 功能：QEglFSCursor：创建 ShaderPrograms。
 // rea decompile_all
 // name: QEglFSCursor::createShaderPrograms
 // address: 0x127130

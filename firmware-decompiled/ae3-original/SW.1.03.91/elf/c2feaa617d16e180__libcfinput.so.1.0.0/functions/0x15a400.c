@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lower_bound。
 // rea decompile_all
 // name: std::map<mmi::input::KeyCode,mmi::input::KeyState,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>>::lower_bound
 // address: 0x15a400

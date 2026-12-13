@@ -1,3 +1,4 @@
+// 功能：调用 c2i_ASN1_OBJECT 并返回其结果。
 // rea decompile_all
 // name: c2i_ASN1_OBJECT
 // address: 0x1945c0

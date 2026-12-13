@@ -1,3 +1,4 @@
+// 功能：判断是否为 hfg_connected。
 // rea decompile_all
 // name: is_hfg_connected
 // address: 0x324acc

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(param_1 + param_2 + 1) 的值。
 // rea decompile_all
 // name: CsrBtReadUint16Val
 // address: 0x4fc0f8

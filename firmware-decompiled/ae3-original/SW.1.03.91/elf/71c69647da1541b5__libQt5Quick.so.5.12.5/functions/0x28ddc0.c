@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：设置 Rect。
 // rea decompile_all
 // name: QSGDefaultLayer::setRect
 // address: 0x28ddc0

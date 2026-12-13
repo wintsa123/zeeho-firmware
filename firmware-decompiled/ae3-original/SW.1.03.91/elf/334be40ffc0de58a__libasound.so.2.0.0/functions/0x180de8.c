@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_alaw_decode、snd1_pcm_adpcm_decode 的调用。
 // rea decompile_all
 // name: FUN_00180de8
 // address: 0x180de8

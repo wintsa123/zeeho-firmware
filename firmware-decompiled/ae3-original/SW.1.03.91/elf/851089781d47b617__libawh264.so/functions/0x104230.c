@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ComputeMax_Min_Avr。
 // rea decompile_all
 // name: H264ComputeMax_Min_Avr
 // address: 0x104230

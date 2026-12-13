@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_at_eof。
 // rea decompile_all
 // name: std::istreambuf_iterator<char,std::char_traits<char>>::_M_at_eof
 // address: 0x225cf0

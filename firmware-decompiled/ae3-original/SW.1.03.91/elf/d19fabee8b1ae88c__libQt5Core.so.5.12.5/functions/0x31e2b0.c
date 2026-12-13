@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStringRef::toUInt 的调用。
 // rea decompile_all
 // name: FUN_0031e2b0
 // address: 0x31e2b0

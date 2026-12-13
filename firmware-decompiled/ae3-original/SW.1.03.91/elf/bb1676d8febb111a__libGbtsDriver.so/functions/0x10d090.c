@@ -1,3 +1,4 @@
+// 功能：将调用转交给 goc_pipe_read，不传入参数。
 // rea decompile_all
 // name: goc_pipe_read
 // address: 0x10d090

@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 WhiteBalance。
 // rea decompile_all
 // name: android::CallbackNotifier::setWhiteBalance
 // address: 0x11e690

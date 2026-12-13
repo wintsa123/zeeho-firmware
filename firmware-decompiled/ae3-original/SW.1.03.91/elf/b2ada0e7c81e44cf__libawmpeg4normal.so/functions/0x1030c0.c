@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4GetLeftData。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4GetLeftData
 // address: 0x1030c0

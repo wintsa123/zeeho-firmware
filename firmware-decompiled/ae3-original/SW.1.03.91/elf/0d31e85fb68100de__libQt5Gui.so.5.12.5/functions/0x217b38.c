@@ -1,3 +1,4 @@
+// 功能：析构 QToolBarChangeEvent 对象。
 // rea decompile_all
 // name: QToolBarChangeEvent::~QToolBarChangeEvent
 // address: 0x217b38

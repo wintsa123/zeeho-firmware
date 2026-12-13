@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 DM_SYNC_CONNECT_CFM_T 消息。
 // rea decompile_all
 // name: DM_SYNC_CONNECT_CFM_TDes
 // address: 0x4597f8

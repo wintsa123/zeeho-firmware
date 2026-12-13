@@ -1,3 +1,4 @@
+// 功能：检查 soc_limit。
 // rea decompile_all
 // name: check_soc_limit
 // address: 0x1054a0

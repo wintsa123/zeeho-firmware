@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickMenuBar::keyReleaseEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickMenuBar::keyReleaseEvent
 // address: 0x132420

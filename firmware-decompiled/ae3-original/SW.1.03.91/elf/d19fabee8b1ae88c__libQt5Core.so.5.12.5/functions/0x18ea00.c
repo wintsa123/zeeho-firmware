@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRecursive。
 // rea decompile_all
 // name: QBasicMutex::isRecursive
 // address: 0x18ea00

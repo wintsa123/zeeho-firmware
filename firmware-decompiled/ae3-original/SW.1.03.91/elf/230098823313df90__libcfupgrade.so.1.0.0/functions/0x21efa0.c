@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calculate。
 // rea decompile_all
 // name: CRC32::calculate
 // address: 0x21efa0

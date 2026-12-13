@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 z_deflateParams。
 // rea decompile_all
 // name: FUN_0020dc10
 // address: 0x20dc10

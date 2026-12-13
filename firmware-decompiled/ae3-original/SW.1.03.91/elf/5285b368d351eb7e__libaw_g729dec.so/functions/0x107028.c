@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Inv_sqrt、AudioG729mult 的调用。
 // rea decompile_all
 // name: Pitch_ol_fast
 // address: 0x107028

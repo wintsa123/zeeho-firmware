@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AACGetSampleRate 的调用。
 // rea decompile_all
 // name: AACGetDuration
 // address: 0x2d4df0

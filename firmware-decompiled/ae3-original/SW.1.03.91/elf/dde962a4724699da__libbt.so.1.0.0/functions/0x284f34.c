@@ -1,3 +1,4 @@
+// 功能：析构 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<std::__cxx11::string>>::~weak_ptr
 // address: 0x284f34

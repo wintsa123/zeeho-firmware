@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkReadTail、CsrMblkGetLength 的调用。
 // rea decompile_all
 // name: CRC_FLOW_CheckFcs
 // address: 0x4ebd50

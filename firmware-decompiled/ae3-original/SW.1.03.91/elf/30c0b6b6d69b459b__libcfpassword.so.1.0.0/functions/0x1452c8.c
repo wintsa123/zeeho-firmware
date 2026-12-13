@@ -1,3 +1,4 @@
+// 功能：PasswordManagerService：发送 PasswordState。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::sendPasswordState
 // address: 0x1452c8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isValidInput，不传入参数。
 // rea decompile_all
 // name: QQuickTextInputPrivate::isValidInput
 // address: 0x210060

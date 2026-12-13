@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfp_sco_tun_by_answer_type，不传入参数。
 // rea decompile_all
 // name: hfp_sco_tun_by_answer_type
 // address: 0x240ef0

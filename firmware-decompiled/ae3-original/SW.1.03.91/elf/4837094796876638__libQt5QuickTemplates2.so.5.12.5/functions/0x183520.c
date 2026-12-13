@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualPositionChanged。
 // rea decompile_all
 // name: QQuickSwitch::visualPositionChanged
 // address: 0x183520

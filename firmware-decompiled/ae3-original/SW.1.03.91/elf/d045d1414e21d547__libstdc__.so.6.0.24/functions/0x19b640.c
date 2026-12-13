@@ -1,3 +1,4 @@
+// 功能：将调用转交给 imag。
 // rea decompile_all
 // name: std::complex<float>::imag
 // address: 0x19b640

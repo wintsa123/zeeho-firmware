@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 AutoFocusStart。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setAutoFocusStart
 // address: 0x11f8d0

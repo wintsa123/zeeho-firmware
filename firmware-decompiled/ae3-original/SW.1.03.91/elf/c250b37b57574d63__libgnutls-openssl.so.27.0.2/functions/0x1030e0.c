@@ -1,3 +1,4 @@
+// 功能：将调用转交给 c_tolower，不传入参数。
 // rea decompile_all
 // name: c_tolower
 // address: 0x1030e0

@@ -1,3 +1,4 @@
+// 功能：调用 QQmlTimer::runningChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003572f0
 // address: 0x3572f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SCT_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: SCT_new_from_base64
 // address: 0x1bcac0

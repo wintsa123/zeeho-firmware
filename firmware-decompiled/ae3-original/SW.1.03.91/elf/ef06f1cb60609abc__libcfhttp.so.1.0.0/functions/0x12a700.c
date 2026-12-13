@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<0ul,std::__cxx11::string_const,std::__cxx11::string>
 // address: 0x12a700

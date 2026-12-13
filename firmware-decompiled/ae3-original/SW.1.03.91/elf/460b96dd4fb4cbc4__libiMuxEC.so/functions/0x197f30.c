@@ -1,3 +1,4 @@
+// 功能：调用 RSA_flags 并返回其结果。
 // rea decompile_all
 // name: RSA_flags
 // address: 0x197f30

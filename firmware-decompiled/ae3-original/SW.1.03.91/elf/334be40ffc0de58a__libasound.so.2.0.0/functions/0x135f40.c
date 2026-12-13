@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_hctl_load，不传入参数。
 // rea decompile_all
 // name: snd_hctl_load
 // address: 0x135f40

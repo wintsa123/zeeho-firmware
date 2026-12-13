@@ -1,3 +1,4 @@
+// 功能：OTAManager：判断是否为 SpaceEnough。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::isSpaceEnough
 // address: 0x25fe60

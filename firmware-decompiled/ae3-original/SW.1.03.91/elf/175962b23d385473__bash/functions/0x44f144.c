@@ -1,3 +1,4 @@
+// 功能：初始化 signals。
 // rea decompile_all
 // name: initialize_signals
 // address: 0x44f144

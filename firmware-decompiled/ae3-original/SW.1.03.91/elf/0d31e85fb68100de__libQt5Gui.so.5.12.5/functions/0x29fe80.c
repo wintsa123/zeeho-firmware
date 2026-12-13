@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextObject::document、QTextDocument::docHandle 的调用。
 // rea decompile_all
 // name: QTextBlockGroup::blockRemoved
 // address: 0x29fe80

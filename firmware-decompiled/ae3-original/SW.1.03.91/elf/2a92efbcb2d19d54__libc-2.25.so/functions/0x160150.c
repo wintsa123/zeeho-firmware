@@ -1,3 +1,4 @@
+// 功能：向文件流写入字符串。
 // rea decompile_all
 // name: fputs
 // address: 0x160150

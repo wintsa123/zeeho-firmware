@@ -1,3 +1,4 @@
+// 功能：调整大小 term。
 // rea decompile_all
 // name: resize_term
 // address: 0x124380

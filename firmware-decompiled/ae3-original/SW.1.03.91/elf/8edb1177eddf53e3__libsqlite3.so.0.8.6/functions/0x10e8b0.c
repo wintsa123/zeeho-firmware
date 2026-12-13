@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_result_pointer，不传入参数。
 // rea decompile_all
 // name: sqlite3_result_pointer
 // address: 0x10e8b0

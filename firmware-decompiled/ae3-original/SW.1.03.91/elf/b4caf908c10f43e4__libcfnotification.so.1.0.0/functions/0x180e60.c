@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::__detail::_Hash_node<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>,false>>>::allocate
 // address: 0x180e60

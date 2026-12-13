@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：设置 Pen。
 // rea decompile_all
 // name: QPdfEngine::setPen
 // address: 0x1e4340

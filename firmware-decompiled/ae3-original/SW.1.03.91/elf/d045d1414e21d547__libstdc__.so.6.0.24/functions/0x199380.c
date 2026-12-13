@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sgetc。
 // rea decompile_all
 // name: std::wstreambuf::sgetc
 // address: 0x199380

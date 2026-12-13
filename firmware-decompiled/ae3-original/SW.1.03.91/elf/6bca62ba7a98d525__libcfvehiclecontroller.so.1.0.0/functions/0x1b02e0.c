@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 EcuDrvInfoData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendEcuDrvInfoData
 // address: 0x1b02e0

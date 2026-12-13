@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __future_base::_State_baseV2::wait、__exception_ptr::exception_ptr::exception_ptr 的调用。
 // rea decompile_all
 // name: std::__basic_future<bool>::_M_get_result
 // address: 0x17e188

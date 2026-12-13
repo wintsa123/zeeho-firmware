@@ -1,3 +1,4 @@
+// 功能：UpgradeService：判断是否为 UpgradeAvailable。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isUpgradeAvailable
 // address: 0x28e658

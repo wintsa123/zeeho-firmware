@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x27b 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glVertexAttribIFormat
 // address: 0x2725c0

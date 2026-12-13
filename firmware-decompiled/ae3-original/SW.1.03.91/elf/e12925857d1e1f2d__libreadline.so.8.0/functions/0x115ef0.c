@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _hs_replace_history_data，不传入参数。
 // rea decompile_all
 // name: _hs_replace_history_data
 // address: 0x115ef0

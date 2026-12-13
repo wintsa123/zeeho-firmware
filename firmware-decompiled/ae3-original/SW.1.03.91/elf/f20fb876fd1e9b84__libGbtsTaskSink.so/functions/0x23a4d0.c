@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilRfcConStart，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilRfcConStart
 // address: 0x23a4d0

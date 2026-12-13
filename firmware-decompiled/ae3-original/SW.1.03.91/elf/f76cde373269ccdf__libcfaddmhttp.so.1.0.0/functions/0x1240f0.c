@@ -1,3 +1,4 @@
+// 功能：构造 AddmBaseInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::AddmBaseInfo::AddmBaseInfo
 // address: 0x1240f0

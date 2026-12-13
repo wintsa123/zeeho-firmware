@@ -1,3 +1,4 @@
+// 功能：将调用转交给 effectiveLayoutDirection。
 // rea decompile_all
 // name: QQuickItemView::effectiveLayoutDirection
 // address: 0x208e40

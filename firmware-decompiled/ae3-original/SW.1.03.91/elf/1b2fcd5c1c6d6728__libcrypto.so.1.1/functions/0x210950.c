@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_0030ee78 的值。
 // rea decompile_all
 // name: ENGINE_get_static_state
 // address: 0x210950

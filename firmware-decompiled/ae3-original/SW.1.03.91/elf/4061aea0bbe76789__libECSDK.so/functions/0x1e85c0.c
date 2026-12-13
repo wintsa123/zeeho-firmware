@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_CheckSavedPos。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_CheckSavedPos
 // address: 0x1e85c0

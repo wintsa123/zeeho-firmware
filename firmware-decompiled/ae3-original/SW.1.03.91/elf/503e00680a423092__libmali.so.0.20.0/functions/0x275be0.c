@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glDrawTexfvOES。
 // rea decompile_all
 // name: FUN_00275be0
 // address: 0x275be0

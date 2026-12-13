@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d_isf_ma、interpol_lpc 的调用。
 // rea decompile_all
 // name: dec_swt
 // address: 0x1098a8

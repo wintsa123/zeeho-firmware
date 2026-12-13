@@ -1,3 +1,4 @@
+// 功能：调用 snprintf 向有长度限制的缓冲区写入格式化文本。
 // rea decompile_all
 // name: FUN_002c4620
 // address: 0x2c4620

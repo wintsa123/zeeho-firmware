@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciWritePageToCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciWritePageToCompleteHandler
 // address: 0x242600

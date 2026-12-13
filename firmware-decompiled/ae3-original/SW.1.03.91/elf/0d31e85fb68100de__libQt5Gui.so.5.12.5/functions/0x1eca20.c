@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSequentialIterable::end。
 // rea decompile_all
 // name: <EXTERNAL>::QSequentialIterable::end
 // address: 0x1eca20

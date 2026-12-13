@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::_Vector_base
 // address: 0x2528d8

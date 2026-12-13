@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_utf8_password_normalize，不传入参数。
 // rea decompile_all
 // name: gnutls_utf8_password_normalize
 // address: 0x1303d0

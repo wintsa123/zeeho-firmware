@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::system::SystemRpcRequestHandler,std::allocator<mmi::system::SystemRpcRequestHandler>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::system::SystemRpcRequestHandler>
 // address: 0x1b6f28

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unsigned_long、_Save_errno::_Save_errno 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__stoa<unsigned_long,unsigned_long,char,int>
 // address: 0x24a2d4

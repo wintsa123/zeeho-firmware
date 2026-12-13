@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_get_module、default_setting_get_pagescanInterval 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciWritePageToCompleteHandler
 // address: 0x3fe408

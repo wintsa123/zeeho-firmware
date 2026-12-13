@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__timepunct<char>::_M_days
 // address: 0x22a3e0

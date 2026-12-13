@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::four_g::FourGInfo>::setValue
 // address: 0x18e8c0

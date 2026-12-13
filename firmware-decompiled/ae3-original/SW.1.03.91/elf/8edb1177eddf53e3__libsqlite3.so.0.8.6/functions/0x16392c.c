@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_wal_checkpoint_v2。
 // rea decompile_all
 // name: sqlite3_wal_checkpoint
 // address: 0x16392c

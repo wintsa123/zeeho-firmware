@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtoul 的调用。
 // rea decompile_all
 // name: thunk_FUN_0042ae2c
 // address: 0x42ae80

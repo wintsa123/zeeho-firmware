@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：判断是否为 ComponentComplete。
 // rea decompile_all
 // name: QQuickApplicationWindow::isComponentComplete
 // address: 0x191740

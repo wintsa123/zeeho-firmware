@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtol、set_logcat_to_file_enable 的调用。
 // rea decompile_all
 // name: FUN_0015f070
 // address: 0x15f070

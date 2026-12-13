@@ -1,3 +1,4 @@
+// 功能：IMUManager：初始化 Listeners。
 // rea decompile_all
 // name: mmi::imu::IMUManager::initListeners
 // address: 0x12a1a0

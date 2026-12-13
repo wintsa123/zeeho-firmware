@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_memxor、nettle_memxor3 的调用。
 // rea decompile_all
 // name: FUN_001f85f4
 // address: 0x1f85f4

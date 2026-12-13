@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 XML_GetBuffer、memcpy 的调用。
 // rea decompile_all
 // name: XML_Parse
 // address: 0x10b7e0

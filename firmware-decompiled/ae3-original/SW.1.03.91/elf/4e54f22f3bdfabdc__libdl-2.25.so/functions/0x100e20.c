@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __pthread_setspecific。
 // rea decompile_all
 // name: <EXTERNAL>::__pthread_setspecific
 // address: 0x100e20

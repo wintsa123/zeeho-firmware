@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_0024ac90 是否为空。
 // rea decompile_all
 // name: backtrace
 // address: 0x1d6290

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::system::defaultSystemManager。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::system::defaultSystemManager
 // address: 0x192860

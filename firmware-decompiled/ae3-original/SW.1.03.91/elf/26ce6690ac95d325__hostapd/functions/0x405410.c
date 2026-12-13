@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_rc2_ecb。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_rc2_ecb
 // address: 0x405410

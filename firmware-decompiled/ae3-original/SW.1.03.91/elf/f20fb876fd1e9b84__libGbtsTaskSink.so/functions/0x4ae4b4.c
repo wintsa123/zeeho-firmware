@@ -1,3 +1,4 @@
+// 功能：按字段序列化 SDC_CLOSE_SEARCH_IND_T 消息。
 // rea decompile_all
 // name: SDC_CLOSE_SEARCH_IND_TSer
 // address: 0x4ae4b4

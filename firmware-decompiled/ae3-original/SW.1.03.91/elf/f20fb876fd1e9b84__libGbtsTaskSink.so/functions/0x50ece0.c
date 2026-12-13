@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_btsnoop_dump_persist、btsnoop_close 的调用。
 // rea decompile_all
 // name: FUN_0050ece0
 // address: 0x50ece0

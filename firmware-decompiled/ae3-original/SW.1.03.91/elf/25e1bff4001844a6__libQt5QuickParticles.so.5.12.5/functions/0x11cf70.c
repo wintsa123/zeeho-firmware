@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pulse。
 // rea decompile_all
 // name: QQuickParticleEmitter::pulse
 // address: 0x11cf70

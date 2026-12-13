@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHoghAddDeviceCfm 消息。
 // rea decompile_all
 // name: CsrBtHoghAddDeviceCfmDes
 // address: 0x489b0c

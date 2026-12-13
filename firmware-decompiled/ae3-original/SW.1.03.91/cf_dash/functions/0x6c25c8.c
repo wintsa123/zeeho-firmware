@@ -1,3 +1,4 @@
+// 功能：发出 ChargeData 的 chargeHiUBattRmnChrgnTiChanged 信号。
 // rea decompile_all
 // name: ChargeData::chargeHiUBattRmnChrgnTiChanged
 // address: 0x6c25c8

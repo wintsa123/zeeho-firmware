@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_object_put，不传入参数。
 // rea decompile_all
 // name: rtnl_neightbl_put
 // address: 0x13ba10

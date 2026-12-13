@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainterPath::intersected。
 // rea decompile_all
 // name: <EXTERNAL>::QPainterPath::intersected
 // address: 0x214dd0

@@ -1,3 +1,4 @@
+// 功能：调用 StreamManagerRewind 并返回其结果。
 // rea decompile_all
 // name: StreamManagerRewind
 // address: 0x107de0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 arrayImpl、size 的调用。
 // rea decompile_all
 // name: android::VectorImpl::insertVectorAt
 // address: 0x10b4ac

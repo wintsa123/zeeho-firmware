@@ -1,3 +1,4 @@
+// 功能：读取 QTextInlineObject 的高度。
 // rea decompile_all
 // name: QTextInlineObject::height
 // address: 0x292d18

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattWriteReq 消息。
 // rea decompile_all
 // name: CsrBtGattWriteReqSer
 // address: 0x4785ac

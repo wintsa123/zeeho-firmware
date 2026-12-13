@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda 的调用。
 // rea decompile_all
 // name: std::call_once<void(std::thread::*)(),std::thread*>(std::once_flag&,void(std::thread::*&&)(),std::thread*&&)::{lambda()#2}::operator()
 // address: 0x284448

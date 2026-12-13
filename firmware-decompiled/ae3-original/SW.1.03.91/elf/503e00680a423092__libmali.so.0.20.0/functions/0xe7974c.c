@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string、equal_range 的调用。
 // rea decompile_all
 // name: FUN_00e7974c
 // address: 0xe7974c

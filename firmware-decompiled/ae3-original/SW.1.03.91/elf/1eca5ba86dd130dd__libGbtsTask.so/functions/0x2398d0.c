@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caConftabEnlarge，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caConftabEnlarge
 // address: 0x2398d0

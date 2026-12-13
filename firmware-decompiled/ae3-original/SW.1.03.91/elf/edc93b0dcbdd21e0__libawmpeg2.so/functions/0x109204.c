@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmReturnBuffer、FbmShareBuffer 的调用。
 // rea decompile_all
 // name: Mpeg2PutPictureOut
 // address: 0x109204

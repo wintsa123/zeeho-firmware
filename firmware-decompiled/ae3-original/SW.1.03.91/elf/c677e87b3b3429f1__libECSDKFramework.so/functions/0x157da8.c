@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：禁用 DownloadPhoneAppAudio。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::disableDownloadPhoneAppAudio
 // address: 0x157da8

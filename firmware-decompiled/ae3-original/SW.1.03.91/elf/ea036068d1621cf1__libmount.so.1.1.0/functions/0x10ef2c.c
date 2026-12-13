@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_new_fs、mnt_get_builtin_optmap 的调用。
 // rea decompile_all
 // name: FUN_0010ef2c
 // address: 0x10ef2c

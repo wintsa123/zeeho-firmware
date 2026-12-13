@@ -1,3 +1,4 @@
+// 功能：string：移除末尾元素。
 // rea decompile_all
 // name: std::string::pop_back
 // address: 0x1072ec4

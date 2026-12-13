@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isActive。
 // rea decompile_all
 // name: QQmlInstantiator::isActive
 // address: 0x1b6ec0

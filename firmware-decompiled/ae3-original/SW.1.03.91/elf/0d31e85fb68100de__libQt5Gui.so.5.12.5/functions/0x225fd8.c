@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QPlatformScreen::deviceIndependentGeometry 的调用。
 // rea decompile_all
 // name: FUN_00225fd8
 // address: 0x225fd8

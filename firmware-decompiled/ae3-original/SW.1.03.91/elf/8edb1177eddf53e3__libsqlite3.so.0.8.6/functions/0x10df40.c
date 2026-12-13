@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_busy_timeout，不传入参数。
 // rea decompile_all
 // name: sqlite3_busy_timeout
 // address: 0x10df40

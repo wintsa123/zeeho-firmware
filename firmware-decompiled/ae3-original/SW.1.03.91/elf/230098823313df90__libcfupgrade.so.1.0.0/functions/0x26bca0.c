@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::PackageBucketFileInfo,std::allocator<mmi::upgrade::PackageBucketFileInfo>>::_M_allocate_and_copy<__gnu_cxx::__normal_iterator<mmi::upgrade::PackageBucketFileInfo_const*,std::vector<mmi::upgrade::PackageBucketFileInfo,std::allocator<mmi::upgrade::PackageBucketFileInfo>>>>
 // address: 0x26bca0

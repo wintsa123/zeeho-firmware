@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 0xe8 的值。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::renderableNodes
 // address: 0x295da0

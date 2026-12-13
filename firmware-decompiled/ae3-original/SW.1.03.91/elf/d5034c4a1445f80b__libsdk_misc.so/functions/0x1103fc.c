@@ -1,3 +1,4 @@
+// 功能：String8：设置 To。
 // rea decompile_all
 // name: android::String8::setTo
 // address: 0x1103fc

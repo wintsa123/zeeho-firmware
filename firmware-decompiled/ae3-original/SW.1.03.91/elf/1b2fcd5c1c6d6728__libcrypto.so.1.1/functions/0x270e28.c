@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: UI_get_result_string_length
 // address: 0x270e28

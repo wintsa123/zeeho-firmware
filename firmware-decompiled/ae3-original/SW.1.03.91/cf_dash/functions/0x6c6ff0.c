@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 frontTireLearnStateChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::frontTireLearnStateChanged
 // address: 0x6c6ff0

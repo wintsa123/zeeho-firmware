@@ -1,3 +1,4 @@
+// 功能：QFont：设置 Weight。
 // rea decompile_all
 // name: QFont::setWeight
 // address: 0x26d4ac

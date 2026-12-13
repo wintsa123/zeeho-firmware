@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_d2i_fp。
 // rea decompile_all
 // name: d2i_TS_TST_INFO_fp
 // address: 0x26a850

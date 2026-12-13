@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 SelectByMouse。
 // rea decompile_all
 // name: QQuickTextEdit::setSelectByMouse
 // address: 0x207e00

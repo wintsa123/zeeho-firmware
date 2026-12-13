@@ -1,3 +1,4 @@
+// 功能：将调用转交给 accessibleProperty。
 // rea decompile_all
 // name: QQuickControl::accessibleProperty
 // address: 0x1812e0

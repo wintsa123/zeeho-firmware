@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSurfaceFormat 的调用。
 // rea decompile_all
 // name: FUN_001a2f30
 // address: 0x1a2f30

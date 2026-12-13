@@ -1,3 +1,4 @@
+// 功能：调用 QQuickText::truncatedChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickTextPrivate::setupTextLayout
 // address: 0x2f776c

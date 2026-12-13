@@ -1,3 +1,4 @@
+// 功能：构造 RpcEasyConnectState 对象。
 // rea decompile_all
 // name: mmi::easy::RpcEasyConnectState::RpcEasyConnectState
 // address: 0x1267b0

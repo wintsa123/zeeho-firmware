@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _states。
 // rea decompile_all
 // name: QQuickItemPrivate::_states
 // address: 0x207370

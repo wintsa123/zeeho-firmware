@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 SoundEffectsAction。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleSoundEffectsAction
 // address: 0x1ee800

@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 DisablePhoneAppAudio。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::handleDisablePhoneAppAudio
 // address: 0x135e30

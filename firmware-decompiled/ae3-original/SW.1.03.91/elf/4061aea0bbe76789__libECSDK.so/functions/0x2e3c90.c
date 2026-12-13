@@ -1,3 +1,4 @@
+// 功能：启用 advance_mode。
 // rea decompile_all
 // name: enable_advance_mode
 // address: 0x2e3c90

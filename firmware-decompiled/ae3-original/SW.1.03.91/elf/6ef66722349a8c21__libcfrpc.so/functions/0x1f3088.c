@@ -1,3 +1,4 @@
+// 功能：析构 system_context 对象。
 // rea decompile_all
 // name: asio::system_context::~system_context
 // address: 0x1f3088

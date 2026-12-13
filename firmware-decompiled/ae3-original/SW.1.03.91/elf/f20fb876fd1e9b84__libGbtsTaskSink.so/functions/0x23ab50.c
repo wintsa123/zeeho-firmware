@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilDLAddCmInqRes，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilDLAddCmInqRes
 // address: 0x23ab50

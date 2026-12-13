@@ -1,3 +1,4 @@
+// 功能：将调用转交给 notifyClientsForInputEvent。
 // rea decompile_all
 // name: mmi::input::InputManagerService::dispatchInputEvent
 // address: 0x160400

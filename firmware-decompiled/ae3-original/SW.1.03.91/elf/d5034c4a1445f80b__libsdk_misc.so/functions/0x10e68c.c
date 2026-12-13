@@ -1,3 +1,4 @@
+// 功能：设置 OneShotTimer。
 // rea decompile_all
 // name: setOneShotTimer
 // address: 0x10e68c

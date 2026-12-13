@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deflateInit2_，不传入参数。
 // rea decompile_all
 // name: deflateInit2_
 // address: 0x102160

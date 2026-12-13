@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_error、reset_internal_getopt 的调用。
 // rea decompile_all
 // name: hash_builtin
 // address: 0x468d5c

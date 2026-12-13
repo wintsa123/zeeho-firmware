@@ -1,3 +1,4 @@
+// 功能：QLibrary：判断是否为 Loaded。
 // rea decompile_all
 // name: QLibrary::isLoaded
 // address: 0x2c2a24

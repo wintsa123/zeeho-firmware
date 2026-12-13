@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_resampler，不传入参数。
 // rea decompile_all
 // name: silk_resampler
 // address: 0x105f70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hfp_disconnect、a2dp_disconnect 的调用。
 // rea decompile_all
 // name: delay_disconnect_dev_func
 // address: 0x12a410

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UnpackFrameHeader，不传入参数。
 // rea decompile_all
 // name: UnpackFrameHeader
 // address: 0x1024e0

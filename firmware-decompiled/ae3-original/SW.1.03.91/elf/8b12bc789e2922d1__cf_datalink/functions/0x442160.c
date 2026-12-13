@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset、operator_delete 的调用。
 // rea decompile_all
 // name: FUN_00442160
 // address: 0x442160

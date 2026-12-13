@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextInput::leftPadding、QQuickTextInput::topPadding 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::positionAt
 // address: 0x304a78

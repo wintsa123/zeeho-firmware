@@ -1,3 +1,4 @@
+// 功能：vector：交换对象内容。
 // rea decompile_all
 // name: std::vector<std::function<void(std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>const&)>,std::allocator<std::function<void(std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>const&)>>>::swap
 // address: 0x184ed0

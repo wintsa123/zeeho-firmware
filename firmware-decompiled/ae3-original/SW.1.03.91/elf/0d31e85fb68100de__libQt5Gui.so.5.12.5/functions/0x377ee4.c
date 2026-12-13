@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformTextureList 对象。
 // rea decompile_all
 // name: QPlatformTextureList::QPlatformTextureList
 // address: 0x377ee4

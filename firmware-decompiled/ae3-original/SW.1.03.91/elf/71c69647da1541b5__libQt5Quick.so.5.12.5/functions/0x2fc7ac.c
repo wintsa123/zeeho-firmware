@@ -1,3 +1,4 @@
+// 功能：QQuickTextNode：设置 Cursor。
 // rea decompile_all
 // name: QQuickTextNode::setCursor
 // address: 0x2fc7ac

@@ -1,3 +1,4 @@
+// 功能：vector：判断是否为空。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::UpgradeSubFileInfo,std::allocator<mmi::upgrade::UpgradeSubFileInfo>>::empty
 // address: 0x228380

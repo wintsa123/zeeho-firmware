@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _snd_pcm_make_single_query_chmaps，不传入参数。
 // rea decompile_all
 // name: _snd_pcm_make_single_query_chmaps
 // address: 0x135bb0

@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportItems：注册 FixResourcePathsForObjectCallBack。
 // rea decompile_all
 // name: QQuickDesignerSupportItems::registerFixResourcePathsForObjectCallBack
 // address: 0x3b4520

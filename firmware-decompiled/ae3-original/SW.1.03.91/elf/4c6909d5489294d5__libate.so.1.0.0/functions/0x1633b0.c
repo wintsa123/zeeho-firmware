@@ -1,3 +1,4 @@
+// 功能：析构 AteHandler 对象。
 // rea decompile_all
 // name: mmi::ate::AteHandler::~AteHandler
 // address: 0x1633b0

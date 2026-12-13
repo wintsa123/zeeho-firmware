@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_easy_cleanup，不传入参数。
 // rea decompile_all
 // name: curl_easy_cleanup
 // address: 0x109ac0

@@ -1,3 +1,4 @@
+// 功能：_Function_handler：调用所包装的可调用对象。
 // rea decompile_all
 // name: std::_Function_handler<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>(),std::__future_base::_State_baseV2::_Setter<bool,bool&&>>::_M_invoke
 // address: 0x28648c

@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度。
 // rea decompile_all
 // name: __libc_alloc_buffer_copy_string
 // address: 0x177ad8

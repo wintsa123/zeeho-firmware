@@ -1,3 +1,4 @@
+// 功能：将调用转交给 triggerPreprocess。
 // rea decompile_all
 // name: QQuickText::triggerPreprocess
 // address: 0x2092d0

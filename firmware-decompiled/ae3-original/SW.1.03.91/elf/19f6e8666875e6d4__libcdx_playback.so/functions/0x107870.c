@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompGetAudioStreamCnt 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompGetAudioStreamCnt
 // address: 0x107870

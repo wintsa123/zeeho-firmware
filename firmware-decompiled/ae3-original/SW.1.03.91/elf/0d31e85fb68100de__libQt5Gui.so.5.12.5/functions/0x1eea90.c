@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mergeCachedResources。
 // rea decompile_all
 // name: QTextDocumentPrivate::mergeCachedResources
 // address: 0x1eea90

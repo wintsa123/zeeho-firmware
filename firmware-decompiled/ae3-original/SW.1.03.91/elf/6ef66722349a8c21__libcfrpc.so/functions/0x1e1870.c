@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocate。
 // rea decompile_all
 // name: asio::execution_context::allocator<asio::detail::reactive_socket_service<asio::local::stream_protocol>>::allocate
 // address: 0x1e1870

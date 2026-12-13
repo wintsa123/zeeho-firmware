@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)this[0x1ac] >> 1 & 1 的值。
 // rea decompile_all
 // name: QSGDefaultImageNode::ownsTexture
 // address: 0x28d304

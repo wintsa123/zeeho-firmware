@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hasTransitions、QDateTime::toMSecsSinceEpoch 的调用。
 // rea decompile_all
 // name: QTimeZone::transitions
 // address: 0x21918c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::setPen。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::setPen
 // address: 0x1083b0

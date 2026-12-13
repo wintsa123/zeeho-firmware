@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 indexOf、QByteArrayMatcher::QByteArrayMatcher 的调用。
 // rea decompile_all
 // name: QByteArray::count
 // address: 0x1af65c

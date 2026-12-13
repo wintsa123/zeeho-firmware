@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cacheMode。
 // rea decompile_all
 // name: QMovie::cacheMode
 // address: 0x1e3030

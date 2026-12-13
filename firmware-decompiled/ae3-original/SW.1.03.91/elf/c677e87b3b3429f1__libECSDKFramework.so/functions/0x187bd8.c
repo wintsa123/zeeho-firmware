@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_logic_error、strlen 的调用。
 // rea decompile_all
 // name: FUN_00187bd8
 // address: 0x187bd8

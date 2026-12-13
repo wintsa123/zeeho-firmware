@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_bind_keyseq_if_unbound，不传入参数。
 // rea decompile_all
 // name: rl_bind_keyseq_if_unbound
 // address: 0x1155c0

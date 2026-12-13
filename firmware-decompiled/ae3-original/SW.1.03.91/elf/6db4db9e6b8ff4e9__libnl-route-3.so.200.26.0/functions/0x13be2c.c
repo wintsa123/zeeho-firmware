@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_alloc_simple、nlmsg_append 的调用。
 // rea decompile_all
 // name: rtnl_neightbl_build_change_request
 // address: 0x13be2c

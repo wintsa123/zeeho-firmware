@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPane 对象。
 // rea decompile_all
 // name: QQuickPane::QQuickPane
 // address: 0x1b6694

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattAccessIndGetParams、CsrCmnListSearch 的调用。
 // rea decompile_all
 // name: CsrBtGattAttAccessIndHandler
 // address: 0x577e0c

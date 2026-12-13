@@ -1,3 +1,4 @@
+// 功能：QOpenGLTextureBlitter：设置 不透明度。
 // rea decompile_all
 // name: QOpenGLTextureBlitter::setOpacity
 // address: 0x3b5ef0

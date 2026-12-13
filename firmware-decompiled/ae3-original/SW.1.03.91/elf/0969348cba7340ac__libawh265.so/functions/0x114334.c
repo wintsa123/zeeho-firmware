@@ -1,3 +1,4 @@
+// 功能：显示 bits。
 // rea decompile_all
 // name: show_bits
 // address: 0x114334

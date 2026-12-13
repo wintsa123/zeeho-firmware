@@ -1,3 +1,4 @@
+// 功能：构造 QThreadPoolPrivate 对象。
 // rea decompile_all
 // name: QThreadPoolPrivate::QThreadPoolPrivate
 // address: 0x1a79e4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 div、memcmp 的调用。
 // rea decompile_all
 // name: FUN_00795650
 // address: 0x795650

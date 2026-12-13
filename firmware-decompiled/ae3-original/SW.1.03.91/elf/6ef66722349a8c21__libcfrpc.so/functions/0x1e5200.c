@@ -1,3 +1,4 @@
+// 功能：将调用转交给 value，不传入参数。
 // rea decompile_all
 // name: asio::detail::query_static_constexpr_member_trait<asio::execution::detail::outstanding_work_t<0>::static_proxy<asio::io_context::basic_executor_type<std::allocator<void>,0ul>>::type,asio::execution::detail::outstanding_work::untracked_t<0>,void>::value
 // address: 0x1e5200

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_start_connect_op。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::do_start_connect_op
 // address: 0x1e3760

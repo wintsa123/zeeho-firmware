@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：绘制 Image。
 // rea decompile_all
 // name: QBlitterPaintEngine::drawImage
 // address: 0x326f5c

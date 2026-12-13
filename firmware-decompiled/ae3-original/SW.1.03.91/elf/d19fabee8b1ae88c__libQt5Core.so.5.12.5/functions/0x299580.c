@@ -1,3 +1,4 @@
+// 功能：QAbstractTableModel：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QAbstractTableModel::metaObject
 // address: 0x299580

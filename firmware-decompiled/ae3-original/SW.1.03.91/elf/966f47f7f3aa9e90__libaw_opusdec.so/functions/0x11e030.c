@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_NLSF_stabilize、silk_NLSF_VQ 的调用。
 // rea decompile_all
 // name: silk_NLSF_encode
 // address: 0x11e030

@@ -1,3 +1,4 @@
+// 功能：CpRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::cp::CpRpcClientListener::onNotify
 // address: 0x21a368

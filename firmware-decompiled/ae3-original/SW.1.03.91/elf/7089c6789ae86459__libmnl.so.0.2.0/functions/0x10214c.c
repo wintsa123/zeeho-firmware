@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + (param_2 + 3U & 0xfffffffffffffffc) + 0x10 的值。
 // rea decompile_all
 // name: mnl_nlmsg_get_payload_offset
 // address: 0x10214c

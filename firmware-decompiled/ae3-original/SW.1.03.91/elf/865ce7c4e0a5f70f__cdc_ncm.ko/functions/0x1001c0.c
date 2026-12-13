@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usbnet_read_cmd 的调用。
 // rea decompile_all
 // name: FUN_001001c0
 // address: 0x1001c0

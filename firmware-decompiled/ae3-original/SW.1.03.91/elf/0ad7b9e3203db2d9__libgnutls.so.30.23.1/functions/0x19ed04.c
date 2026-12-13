@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: gnutls_pkcs7_get_embedded_data_oid
 // address: 0x19ed04

@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 rapidReductionSystemChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::rapidReductionSystemChanged
 // address: 0x6ca020

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtResetPendingMsg，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtResetPendingMsg
 // address: 0x23e4f0

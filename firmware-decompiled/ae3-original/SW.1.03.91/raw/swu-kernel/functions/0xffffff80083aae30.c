@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 s_unbound_ffffff80087be7d8。
 // rea decompile_all
 // name: FUN_ffffff80083aae30
 // address: 0xffffff80083aae30

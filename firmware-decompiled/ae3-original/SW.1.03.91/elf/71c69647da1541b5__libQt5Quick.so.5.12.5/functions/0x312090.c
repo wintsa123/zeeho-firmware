@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 editingFinished 信号。
 // rea decompile_all
 // name: QQuickTextEdit::editingFinished
 // address: 0x312090

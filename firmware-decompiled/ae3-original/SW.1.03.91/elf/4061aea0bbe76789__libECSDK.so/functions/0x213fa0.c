@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 AppVirtualMachine。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendAppVirtualMachine
 // address: 0x213fa0

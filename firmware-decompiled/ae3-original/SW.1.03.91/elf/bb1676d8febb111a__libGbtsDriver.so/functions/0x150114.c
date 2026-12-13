@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_module、pthread_attr_init 的调用。
 // rea decompile_all
 // name: watch_inter_query
 // address: 0x150114

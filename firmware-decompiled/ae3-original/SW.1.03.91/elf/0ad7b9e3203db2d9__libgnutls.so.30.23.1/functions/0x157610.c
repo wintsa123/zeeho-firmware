@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00282fd0。
 // rea decompile_all
 // name: gnutls_global_set_time_function
 // address: 0x157610

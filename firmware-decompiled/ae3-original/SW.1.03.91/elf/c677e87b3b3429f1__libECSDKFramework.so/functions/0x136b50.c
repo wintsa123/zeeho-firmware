@@ -1,3 +1,4 @@
+// 功能：Reader：添加 ErrorAndRecover。
 // rea decompile_all
 // name: Json::Reader::addErrorAndRecover
 // address: 0x136b50

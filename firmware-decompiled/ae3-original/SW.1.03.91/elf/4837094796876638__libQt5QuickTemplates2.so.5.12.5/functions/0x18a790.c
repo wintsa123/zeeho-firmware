@@ -1,3 +1,4 @@
+// 功能：将调用转交给 title，不传入参数。
 // rea decompile_all
 // name: QQuickGroupBox::title
 // address: 0x18a790

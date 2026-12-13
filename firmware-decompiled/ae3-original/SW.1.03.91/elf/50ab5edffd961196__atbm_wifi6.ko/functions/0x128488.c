@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_get_channel_mode 的调用。
 // rea decompile_all
 // name: ieee80211_start_csa_work
 // address: 0x128488

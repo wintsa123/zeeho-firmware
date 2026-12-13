@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindow 的 sceneGraphInvalidated 信号。
 // rea decompile_all
 // name: QQuickWindow::sceneGraphInvalidated
 // address: 0x2c386c

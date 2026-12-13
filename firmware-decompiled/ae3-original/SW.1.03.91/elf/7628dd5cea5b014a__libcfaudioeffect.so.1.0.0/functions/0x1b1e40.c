@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::audio::AudioEffectHandler::playInLooper、_lambda 的调用。
 // rea decompile_all
 // name: std::_Any_data::_M_access<mmi::audio::AudioEffectHandler::playInLooper(std::shared_ptr<mmi::utils::Message>)::{lambda()#1}*>
 // address: 0x1b1e40

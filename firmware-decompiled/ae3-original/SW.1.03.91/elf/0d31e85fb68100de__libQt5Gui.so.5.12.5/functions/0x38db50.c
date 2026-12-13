@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0038cdf8、FUN_0038c250。
 // rea decompile_all
 // name: QShaderGraphLoader::graph
 // address: 0x38db50

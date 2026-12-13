@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calculateImplicitSize，不传入参数。
 // rea decompile_all
 // name: QQuickItemGroup::calculateImplicitSize
 // address: 0x1189c0

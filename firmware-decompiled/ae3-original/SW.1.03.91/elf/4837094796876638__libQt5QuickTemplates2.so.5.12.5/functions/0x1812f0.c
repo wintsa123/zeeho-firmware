@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hoveredChanged。
 // rea decompile_all
 // name: QQuickControl::hoveredChanged
 // address: 0x1812f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qmlRegisterModule。
 // rea decompile_all
 // name: qmlRegisterModule
 // address: 0x1b4f80

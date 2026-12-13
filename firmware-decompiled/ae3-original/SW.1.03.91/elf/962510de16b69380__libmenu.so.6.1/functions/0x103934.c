@@ -1,3 +1,4 @@
+// 功能：设置 menu_mark。
 // rea decompile_all
 // name: set_menu_mark
 // address: 0x103934

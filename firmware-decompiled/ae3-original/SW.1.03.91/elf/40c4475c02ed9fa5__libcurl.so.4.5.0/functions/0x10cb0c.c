@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度的操作。
 // rea decompile_all
 // name: curl_formadd
 // address: 0x10cb0c

@@ -1,3 +1,4 @@
+// 功能：调用 returnStream 并返回其结果。
 // rea decompile_all
 // name: returnStream
 // address: 0x101bd0

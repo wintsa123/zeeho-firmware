@@ -1,3 +1,4 @@
+// 功能：构造 function 对象。
 // rea decompile_all
 // name: std::function<void(mmi::utils::HttpResponseBinary_const&)>::function
 // address: 0x1d45d4

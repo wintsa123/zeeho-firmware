@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rtnl_link_vlan_get_egress_map
 // address: 0x1367fc

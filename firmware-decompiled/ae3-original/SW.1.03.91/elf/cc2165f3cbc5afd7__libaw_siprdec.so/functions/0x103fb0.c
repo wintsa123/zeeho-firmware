@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hp_2nd，不传入参数。
 // rea decompile_all
 // name: hp_2nd
 // address: 0x103fb0

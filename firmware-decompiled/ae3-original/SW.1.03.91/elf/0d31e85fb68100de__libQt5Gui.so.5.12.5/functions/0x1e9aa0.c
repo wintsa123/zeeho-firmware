@@ -1,3 +1,4 @@
+// 功能：将调用转交给 firstNode。
 // rea decompile_all
 // name: QHashData::firstNode
 // address: 0x1e9aa0

@@ -1,3 +1,4 @@
+// 功能：调用 RAND_status 并返回其结果。
 // rea decompile_all
 // name: RAND_status
 // address: 0x1980f0

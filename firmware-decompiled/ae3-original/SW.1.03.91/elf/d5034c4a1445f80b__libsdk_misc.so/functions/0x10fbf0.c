@@ -1,3 +1,4 @@
+// 功能：weakref_impl：移除 WeakRef。
 // rea decompile_all
 // name: android::RefBase::weakref_impl::removeWeakRef
 // address: 0x10fbf0

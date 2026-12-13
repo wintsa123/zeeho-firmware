@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glProgramUniform1f。
 // rea decompile_all
 // name: QOpenGLExtraFunctions::glProgramUniform1f
 // address: 0x111bf0

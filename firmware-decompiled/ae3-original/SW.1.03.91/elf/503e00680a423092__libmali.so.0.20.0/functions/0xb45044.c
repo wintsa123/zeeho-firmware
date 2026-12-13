@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 auVar1 << 0x40。
 // rea decompile_all
 // name: FUN_00b45044
 // address: 0xb45044

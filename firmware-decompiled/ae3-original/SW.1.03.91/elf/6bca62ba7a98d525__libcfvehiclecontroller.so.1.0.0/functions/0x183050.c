@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 AbsMscStatus。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleAbsMscStatus
 // address: 0x183050

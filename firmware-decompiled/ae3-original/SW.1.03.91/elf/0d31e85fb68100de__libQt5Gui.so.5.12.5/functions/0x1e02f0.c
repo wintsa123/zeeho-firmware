@@ -1,3 +1,4 @@
+// 功能：将调用转交给 boundingBox。
 // rea decompile_all
 // name: QTextEngine::boundingBox
 // address: 0x1e02f0

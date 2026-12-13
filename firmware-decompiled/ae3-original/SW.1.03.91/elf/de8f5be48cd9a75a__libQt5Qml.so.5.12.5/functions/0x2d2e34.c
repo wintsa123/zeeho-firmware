@@ -1,3 +1,4 @@
+// 功能：QQmlContext：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlContext::metaObject
 // address: 0x2d2e34

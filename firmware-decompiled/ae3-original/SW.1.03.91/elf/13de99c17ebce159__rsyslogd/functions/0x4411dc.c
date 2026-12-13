@@ -1,3 +1,4 @@
+// 功能：解析 AndSubmitMessage。
 // rea decompile_all
 // name: parseAndSubmitMessage
 // address: 0x4411dc

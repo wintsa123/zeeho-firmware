@@ -1,3 +1,4 @@
+// 功能：析构 QTextDocumentFragment 对象。
 // rea decompile_all
 // name: QTextDocumentFragment::~QTextDocumentFragment
 // address: 0x1e5a70

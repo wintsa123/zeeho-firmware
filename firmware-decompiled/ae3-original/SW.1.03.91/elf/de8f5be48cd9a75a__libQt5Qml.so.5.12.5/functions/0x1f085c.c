@@ -1,3 +1,4 @@
+// 功能：IRBuilder：判断是否为 RedundantNullInitializerForPropertyDeclaration。
 // rea decompile_all
 // name: QmlIR::IRBuilder::isRedundantNullInitializerForPropertyDeclaration
 // address: 0x1f085c

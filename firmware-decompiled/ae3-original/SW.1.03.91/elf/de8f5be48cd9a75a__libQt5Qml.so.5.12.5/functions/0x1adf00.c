@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QItemSelectionRange::isEmpty。
 // rea decompile_all
 // name: <EXTERNAL>::QItemSelectionRange::isEmpty
 // address: 0x1adf00

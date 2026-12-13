@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>::unique_ptr<mmi::upgrade::SIFDeviceUpgrade,std::default_delete<mmi::upgrade::SIFDeviceUpgrade>,void>
 // address: 0x224110

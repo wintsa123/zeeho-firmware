@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImageReader::read、QImage 的调用。
 // rea decompile_all
 // name: QPlatformPixmap::fromImageReader
 // address: 0x255414

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“VehicleControllerManager  refreshData success”。
 // rea decompile_all
 // name: FUN_0019a588
 // address: 0x19a588

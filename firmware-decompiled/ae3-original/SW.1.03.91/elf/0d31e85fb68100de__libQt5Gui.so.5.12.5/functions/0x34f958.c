@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：写入 Compressed。
 // rea decompile_all
 // name: QPdfEnginePrivate::writeCompressed
 // address: 0x34f958

@@ -1,3 +1,4 @@
+// 功能：QSGDefaultImageNode：设置 AnisotropyLevel。
 // rea decompile_all
 // name: QSGDefaultImageNode::setAnisotropyLevel
 // address: 0x28d6e4

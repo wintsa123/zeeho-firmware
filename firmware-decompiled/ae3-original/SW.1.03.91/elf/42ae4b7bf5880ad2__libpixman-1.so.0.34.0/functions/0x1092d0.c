@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_image_fill_boxes 的调用。
 // rea decompile_all
 // name: pixman_image_fill_rectangles
 // address: 0x1092d0

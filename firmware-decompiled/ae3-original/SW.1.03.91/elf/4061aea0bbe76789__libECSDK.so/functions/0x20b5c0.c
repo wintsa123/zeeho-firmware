@@ -1,3 +1,4 @@
+// 功能：PXC：发送 LocationStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendLocationStatus
 // address: 0x20b5c0

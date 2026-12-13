@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NEON_umin、NEON_umax 的调用。
 // rea decompile_all
 // name: gles_vertexp_neon_indices_scan_4xu32
 // address: 0x3018c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、localtime_r 的调用。
 // rea decompile_all
 // name: hfp_sco_tun_by_answer_type
 // address: 0x318ed0

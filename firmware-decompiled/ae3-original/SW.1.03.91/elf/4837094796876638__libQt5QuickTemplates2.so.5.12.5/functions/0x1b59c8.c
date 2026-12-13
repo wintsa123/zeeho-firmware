@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 Shadow。
 // rea decompile_all
 // name: QQuickPalette::setShadow
 // address: 0x1b59c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CreateAudioEncoder、sdk_log_tag_print 的调用。
 // rea decompile_all
 // name: AutAudioEnc::AutAudioEncInit
 // address: 0x102b24

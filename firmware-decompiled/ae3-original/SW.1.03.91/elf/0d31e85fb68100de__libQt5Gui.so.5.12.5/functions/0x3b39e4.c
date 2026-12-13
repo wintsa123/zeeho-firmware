@@ -1,3 +1,4 @@
+// 功能：QOpenGLDebugLogger：判断是否为 Logging。
 // rea decompile_all
 // name: QOpenGLDebugLogger::isLogging
 // address: 0x3b39e4

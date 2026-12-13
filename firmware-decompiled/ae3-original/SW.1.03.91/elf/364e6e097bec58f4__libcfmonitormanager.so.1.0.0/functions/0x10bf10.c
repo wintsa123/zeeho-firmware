@@ -1,3 +1,4 @@
+// 功能：构造 MonitorManagerImpl 对象。
 // rea decompile_all
 // name: mmi::cfmonitor::MonitorManagerImpl::MonitorManagerImpl
 // address: 0x10bf10

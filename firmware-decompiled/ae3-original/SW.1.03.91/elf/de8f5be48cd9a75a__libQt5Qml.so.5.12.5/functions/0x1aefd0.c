@@ -1,3 +1,4 @@
+// 功能：将调用转交给 signal。
 // rea decompile_all
 // name: QQmlPropertyCache::signal
 // address: 0x1aefd0

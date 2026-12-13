@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwError、QLocale::dayName 的调用。
 // rea decompile_all
 // name: FUN_00322b78
 // address: 0x322b78

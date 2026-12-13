@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::leftInset。
 // rea decompile_all
 // name: QQuickPopup::leftInset
 // address: 0x1b9bfc

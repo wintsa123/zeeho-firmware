@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentSizeChange。
 // rea decompile_all
 // name: QQuickPane::contentSizeChange
 // address: 0x1864f0

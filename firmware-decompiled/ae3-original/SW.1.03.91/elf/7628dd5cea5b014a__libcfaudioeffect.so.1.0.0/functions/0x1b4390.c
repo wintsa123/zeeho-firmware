@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_init。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_init
 // address: 0x1b4390

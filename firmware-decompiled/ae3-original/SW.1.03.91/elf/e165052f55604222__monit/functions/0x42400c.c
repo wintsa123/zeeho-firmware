@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Util_hasServiceStatus
 // address: 0x42400c

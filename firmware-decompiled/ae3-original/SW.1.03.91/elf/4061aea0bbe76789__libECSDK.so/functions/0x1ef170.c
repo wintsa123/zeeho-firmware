@@ -1,3 +1,4 @@
+// 功能：ECTimerManager：移除 Timer。
 // rea decompile_all
 // name: CarbitECSDK::ECTimerManager::removeTimer
 // address: 0x1ef170

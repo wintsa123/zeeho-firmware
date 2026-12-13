@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_ref_free_list，不传入参数。
 // rea decompile_all
 // name: tplg_ref_free_list
 // address: 0x1342e0

@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：绘制 TiledPixmap。
 // rea decompile_all
 // name: QPdfEngine::drawTiledPixmap
 // address: 0x355be4

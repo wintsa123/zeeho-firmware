@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: PKCS7_SIGNER_INFO_get0_algs
 // address: 0x2783e8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_buffer_clear。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_buffer_clear
 // address: 0x400eb0

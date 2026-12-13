@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputMethodComposingChanged。
 // rea decompile_all
 // name: QQuickTextEdit::inputMethodComposingChanged
 // address: 0x20c160

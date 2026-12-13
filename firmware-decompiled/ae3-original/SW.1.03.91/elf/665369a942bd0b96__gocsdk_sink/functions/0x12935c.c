@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见创建线程的操作。
 // rea decompile_all
 // name: FUN_0012935c
 // address: 0x12935c

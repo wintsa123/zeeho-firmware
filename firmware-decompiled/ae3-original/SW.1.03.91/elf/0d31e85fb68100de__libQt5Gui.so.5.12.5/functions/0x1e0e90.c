@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformDrag 对象。
 // rea decompile_all
 // name: QPlatformDrag::~QPlatformDrag
 // address: 0x1e0e90

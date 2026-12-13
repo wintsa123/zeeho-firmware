@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _pthread_cleanup_push、__pthread_enable_asynccancel 的调用。
 // rea decompile_all
 // name: pthread_timedjoin_np
 // address: 0x1080f8

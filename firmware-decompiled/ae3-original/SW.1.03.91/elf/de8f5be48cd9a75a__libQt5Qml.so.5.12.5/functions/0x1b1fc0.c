@@ -1,3 +1,4 @@
+// 功能：QQmlJavaScriptExpression：设置 NotifyOnValueChanged。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::setNotifyOnValueChanged
 // address: 0x1b1fc0

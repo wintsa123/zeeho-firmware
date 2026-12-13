@@ -1,3 +1,4 @@
+// 功能：vector：移除指定元素。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::easy::IEasyConnectObserver>,std::allocator<std::weak_ptr<mmi::easy::IEasyConnectObserver>>>::erase
 // address: 0x127838

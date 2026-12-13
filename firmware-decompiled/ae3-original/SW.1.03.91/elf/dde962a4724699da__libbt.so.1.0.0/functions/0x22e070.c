@@ -1,3 +1,4 @@
+// 功能：构造 _Impl 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<std::__cxx11::string>,std::allocator<mmi::utils::CFFuture<std::__cxx11::string>>,(__gnu_cxx::_Lock_policy)2>::_Impl::_Impl
 // address: 0x22e070

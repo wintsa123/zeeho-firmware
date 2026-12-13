@@ -1,3 +1,4 @@
+// 功能：QPainterPath：设置 Dirty。
 // rea decompile_all
 // name: QPainterPath::setDirty
 // address: 0x1ed8e0

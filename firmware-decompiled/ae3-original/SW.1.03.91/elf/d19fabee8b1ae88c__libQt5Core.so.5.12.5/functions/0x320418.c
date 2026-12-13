@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：设置 AutoFormatting。
 // rea decompile_all
 // name: QXmlStreamWriter::setAutoFormatting
 // address: 0x320418

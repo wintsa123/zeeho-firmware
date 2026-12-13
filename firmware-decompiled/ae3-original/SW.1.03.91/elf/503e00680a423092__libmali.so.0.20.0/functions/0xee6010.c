@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Hash_bytes、memcmp 的调用。
 // rea decompile_all
 // name: std::_Hashtable<std::string,std::string,std::allocator<std::string>,std::__detail::_Identity,std::equal_to<std::string>,std::hash<std::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::count
 // address: 0xee6010

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_next。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,mmi::utils::MmiStorageImpl::StorageValue>,true>::_M_next
 // address: 0x11c180

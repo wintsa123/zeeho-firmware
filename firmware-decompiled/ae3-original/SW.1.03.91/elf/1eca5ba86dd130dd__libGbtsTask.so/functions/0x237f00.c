@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendAllAtBindStatus，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendAllAtBindStatus
 // address: 0x237f00

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x5f4 处的字段。
 // rea decompile_all
 // name: SSL_client_version
 // address: 0x133db0

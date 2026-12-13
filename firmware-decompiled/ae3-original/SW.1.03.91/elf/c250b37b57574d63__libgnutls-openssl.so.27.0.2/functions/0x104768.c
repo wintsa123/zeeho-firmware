@@ -1,3 +1,4 @@
+// 功能：读取 stat_mtime。
 // rea decompile_all
 // name: get_stat_mtime
 // address: 0x104768

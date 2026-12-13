@@ -1,3 +1,4 @@
+// 功能：构造 BaseServicePowerObserver 对象。
 // rea decompile_all
 // name: mmi::utils::BaseServicePowerObserver::BaseServicePowerObserver
 // address: 0x13ef38

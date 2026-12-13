@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSppCmScoRenegotiateIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtSppCmScoRenegotiateIndHandler
 // address: 0x236480

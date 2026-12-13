@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 msgConstructWithTime、strlen 的调用。
 // rea decompile_all
 // name: FUN_00101e14
 // address: 0x101e14

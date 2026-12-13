@@ -1,3 +1,4 @@
+// 功能：QUrl：判断是否为 LocalFile。
 // rea decompile_all
 // name: QUrl::isLocalFile
 // address: 0x26b650

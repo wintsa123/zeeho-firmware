@@ -1,3 +1,4 @@
+// 功能：调用 a2d_ASN1_OBJECT 并返回其结果。
 // rea decompile_all
 // name: a2d_ASN1_OBJECT
 // address: 0x192430

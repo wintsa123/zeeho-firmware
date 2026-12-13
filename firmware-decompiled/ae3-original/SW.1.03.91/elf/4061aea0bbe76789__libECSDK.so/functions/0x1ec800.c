@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AppTouchEvent。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAppTouchEvent
 // address: 0x1ec800

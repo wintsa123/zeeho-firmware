@@ -1,3 +1,4 @@
+// 功能：QShortcutMap：设置 ShortcutAutoRepeat。
 // rea decompile_all
 // name: QShortcutMap::setShortcutAutoRepeat
 // address: 0x2273c4

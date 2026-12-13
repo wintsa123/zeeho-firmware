@@ -1,3 +1,4 @@
+// 功能：析构 Mp3Decoder 对象。
 // rea decompile_all
 // name: mmi::audio::Mp3Decoder::~Mp3Decoder
 // address: 0x1ab4a0

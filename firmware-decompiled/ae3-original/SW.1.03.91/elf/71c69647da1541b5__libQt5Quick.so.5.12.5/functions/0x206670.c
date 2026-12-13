@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grab。
 // rea decompile_all
 // name: QSGDefaultLayer::grab
 // address: 0x206670

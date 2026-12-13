@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextEngine::lineNumberForTextPosition、lineAt 的调用。
 // rea decompile_all
 // name: QTextLayout::lineForTextPosition
 // address: 0x29288c

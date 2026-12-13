@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inflateInit2_。
 // rea decompile_all
 // name: inflateInit_
 // address: 0x107108

@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 EndFrame。
 // rea decompile_all
 // name: QTimeLine::setEndFrame
 // address: 0x20954c

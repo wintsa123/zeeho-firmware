@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 passwordEditChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::passwordEditChanged
 // address: 0x3362d4

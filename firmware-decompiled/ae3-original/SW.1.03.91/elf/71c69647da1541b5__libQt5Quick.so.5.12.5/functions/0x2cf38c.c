@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickWindow::~QQuickWindow。
 // rea decompile_all
 // name: FUN_002cf38c
 // address: 0x2cf38c

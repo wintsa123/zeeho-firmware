@@ -1,3 +1,4 @@
+// 功能：析构 QPluginLoader 对象。
 // rea decompile_all
 // name: QPluginLoader::~QPluginLoader
 // address: 0x2bd618

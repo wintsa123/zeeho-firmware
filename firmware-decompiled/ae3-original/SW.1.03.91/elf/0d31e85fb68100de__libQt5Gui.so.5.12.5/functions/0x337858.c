@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 Pen。
 // rea decompile_all
 // name: QPainter::setPen
 // address: 0x337858

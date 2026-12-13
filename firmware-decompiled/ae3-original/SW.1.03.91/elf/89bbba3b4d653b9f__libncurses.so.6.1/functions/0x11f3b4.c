@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_color_sp。
 // rea decompile_all
 // name: slk_color
 // address: 0x11f3b4

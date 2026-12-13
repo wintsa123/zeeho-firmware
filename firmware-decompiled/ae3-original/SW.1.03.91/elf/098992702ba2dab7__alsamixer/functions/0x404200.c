@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 doupdate。
 // rea decompile_all
 // name: <EXTERNAL>::doupdate
 // address: 0x404200

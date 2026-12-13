@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::function<void(mmi::mmi_error_t)>*>,std::function<void(mmi::mmi_error_t)>*>
 // address: 0x17e140

@@ -1,3 +1,4 @@
+// 功能：调用 EVP_aes_256_cbc 并返回其结果。
 // rea decompile_all
 // name: EVP_aes_256_cbc
 // address: 0x1945a0

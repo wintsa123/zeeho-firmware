@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x14 处的字段。
 // rea decompile_all
 // name: config_get_tab_width
 // address: 0x104114

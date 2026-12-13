@@ -1,3 +1,4 @@
+// 功能：QCborStreamReader：判断是否为 LengthKnown。
 // rea decompile_all
 // name: QCborStreamReader::isLengthKnown
 // address: 0x30571c

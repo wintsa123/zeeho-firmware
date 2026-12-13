@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::applicationDirPath。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::applicationDirPath
 // address: 0x1b1610

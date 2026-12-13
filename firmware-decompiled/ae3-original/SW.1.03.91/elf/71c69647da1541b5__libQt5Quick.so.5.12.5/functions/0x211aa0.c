@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 BottomPadding。
 // rea decompile_all
 // name: QQuickTextInput::setBottomPadding
 // address: 0x211aa0

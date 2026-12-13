@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&DAT_004b21c8)[param_1] & 0x40 的值。
 // rea decompile_all
 // name: signal_is_ignored
 // address: 0x44cec0

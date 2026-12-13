@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __ctype_toupper_loc。
 // rea decompile_all
 // name: <EXTERNAL>::__ctype_toupper_loc
 // address: 0x40a8c0

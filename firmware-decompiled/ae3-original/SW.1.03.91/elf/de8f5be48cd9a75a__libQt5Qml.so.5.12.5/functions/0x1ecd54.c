@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Compiler::Codegen::visit。
 // rea decompile_all
 // name: FUN_001ecd54
 // address: 0x1ecd54

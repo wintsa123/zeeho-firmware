@@ -1,3 +1,4 @@
+// 功能：构造 QMouseEvent 对象。
 // rea decompile_all
 // name: QMouseEvent::QMouseEvent
 // address: 0x2181b0

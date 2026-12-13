@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
 // rea decompile_all
 // name: fjson_object_new_string
 // address: 0x103290

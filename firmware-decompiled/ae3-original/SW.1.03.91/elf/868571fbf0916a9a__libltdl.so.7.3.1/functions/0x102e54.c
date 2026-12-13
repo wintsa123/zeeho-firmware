@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00117288。
 // rea decompile_all
 // name: lt__get_last_error
 // address: 0x102e54

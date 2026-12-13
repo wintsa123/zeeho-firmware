@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_00735198 是否为空。
 // rea decompile_all
 // name: ap_get_default_local_name
 // address: 0x26c360

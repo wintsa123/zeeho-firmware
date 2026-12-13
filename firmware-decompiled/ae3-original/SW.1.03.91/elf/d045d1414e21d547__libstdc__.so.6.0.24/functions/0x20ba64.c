@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 streambuf::gptr、streambuf::eback 的调用。
 // rea decompile_all
 // name: std::filebuf::_M_get_ext_pos
 // address: 0x20ba64

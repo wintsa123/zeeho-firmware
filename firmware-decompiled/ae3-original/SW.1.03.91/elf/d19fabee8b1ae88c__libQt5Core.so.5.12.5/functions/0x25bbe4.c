@@ -1,3 +1,4 @@
+// 功能：QFileInfo：判断是否为 SymLink。
 // rea decompile_all
 // name: QFileInfo::isSymLink
 // address: 0x25bbe4

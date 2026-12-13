@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Stream_OpenLZW，不传入参数。
 // rea decompile_all
 // name: FT_Stream_OpenLZW
 // address: 0x1169d0

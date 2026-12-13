@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 NotifyParallelWorldAudioSource。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleNotifyParallelWorldAudioSource
 // address: 0x227a90

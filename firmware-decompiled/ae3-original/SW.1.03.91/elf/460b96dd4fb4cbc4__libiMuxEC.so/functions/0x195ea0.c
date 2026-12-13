@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_env_asn1_ctrl，不传入参数。
 // rea decompile_all
 // name: cms_env_asn1_ctrl
 // address: 0x195ea0

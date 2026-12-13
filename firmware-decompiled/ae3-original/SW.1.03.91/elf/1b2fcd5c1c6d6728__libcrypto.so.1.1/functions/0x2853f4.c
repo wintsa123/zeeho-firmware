@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_buf2hexstr、X509V3_add_value 的调用。
 // rea decompile_all
 // name: FUN_002853f4
 // address: 0x2853f4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tag。
 // rea decompile_all
 // name: QMetaMethod::tag
 // address: 0x18f0c0

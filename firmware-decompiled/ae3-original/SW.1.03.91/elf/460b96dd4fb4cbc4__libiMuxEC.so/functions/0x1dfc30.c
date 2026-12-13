@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 ValidIndex。
 // rea decompile_all
 // name: Json::Value::isValidIndex
 // address: 0x1dfc30

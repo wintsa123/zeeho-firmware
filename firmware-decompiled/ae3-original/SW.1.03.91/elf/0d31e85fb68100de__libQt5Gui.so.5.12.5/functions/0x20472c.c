@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x10) 的值。
 // rea decompile_all
 // name: QSurfaceFormat::blueBufferSize
 // address: 0x20472c

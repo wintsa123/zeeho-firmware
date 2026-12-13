@@ -1,3 +1,4 @@
+// 功能：调用 malloc 分配堆内存。
 // rea decompile_all
 // name: __register_frame_table
 // address: 0x10faa8

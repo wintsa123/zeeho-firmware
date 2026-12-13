@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Init_FreeType，不传入参数。
 // rea decompile_all
 // name: FT_Init_FreeType
 // address: 0x11be30

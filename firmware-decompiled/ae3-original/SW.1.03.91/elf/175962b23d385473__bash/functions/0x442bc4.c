@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alloc_word_desc、xmalloc 的调用。
 // rea decompile_all
 // name: FUN_00442bc4
 // address: 0x442bc4

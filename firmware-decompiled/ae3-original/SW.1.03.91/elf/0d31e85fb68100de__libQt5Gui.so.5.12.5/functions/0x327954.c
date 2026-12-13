@@ -1,3 +1,4 @@
+// 功能：调用 QRasterPaintEngine::renderHintsChanged 处理状态变化。
 // rea decompile_all
 // name: QBlitterPaintEngine::renderHintsChanged
 // address: 0x327954

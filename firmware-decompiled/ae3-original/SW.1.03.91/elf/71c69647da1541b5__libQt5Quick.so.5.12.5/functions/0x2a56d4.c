@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextureFileData::data、QTextureFileData::dataOffset 的调用。
 // rea decompile_all
 // name: QSGCompressedTextureFactory::textureByteCount
 // address: 0x2a56d4

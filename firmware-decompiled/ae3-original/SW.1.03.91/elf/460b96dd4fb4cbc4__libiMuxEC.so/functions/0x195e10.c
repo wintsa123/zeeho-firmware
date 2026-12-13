@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_KEY_set_enc_flags。
 // rea decompile_all
 // name: EC_KEY_set_enc_flags
 // address: 0x195e10

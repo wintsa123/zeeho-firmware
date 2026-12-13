@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QUrl::setScheme。
 // rea decompile_all
 // name: FUN_0026b938
 // address: 0x26b938

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 source。
 // rea decompile_all
 // name: QDrag::source
 // address: 0x1eeb50

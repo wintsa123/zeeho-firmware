@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 read_autoanswer。
 // rea decompile_all
 // name: <EXTERNAL>::read_autoanswer
 // address: 0x11a870

@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined8 **)(this + 0x50) 的值。
 // rea decompile_all
 // name: QSGRenderNode::matrix
 // address: 0x262728

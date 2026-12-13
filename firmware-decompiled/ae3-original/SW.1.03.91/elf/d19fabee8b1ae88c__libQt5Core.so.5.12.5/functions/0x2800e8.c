@@ -1,3 +1,4 @@
+// 功能：发出 QProcess 的 stateChanged 信号。
 // rea decompile_all
 // name: QProcess::stateChanged
 // address: 0x2800e8

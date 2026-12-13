@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScModeReq 消息。
 // rea decompile_all
 // name: CsrBtScModeReqSer
 // address: 0x4aa06c

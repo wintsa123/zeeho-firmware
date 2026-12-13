@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::rect、QTouchEvent::TouchPoint::setSceneRect 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::translateTouchEvent
 // address: 0x2c5bb8

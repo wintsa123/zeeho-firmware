@@ -1,3 +1,4 @@
+// 功能：将调用转交给 componentFinalized。
 // rea decompile_all
 // name: QQuickBehavior::componentFinalized
 // address: 0x208670

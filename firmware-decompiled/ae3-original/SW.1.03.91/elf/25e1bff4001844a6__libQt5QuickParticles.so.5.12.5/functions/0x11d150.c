@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGGeometry::setDrawingMode。
 // rea decompile_all
 // name: <EXTERNAL>::QSGGeometry::setDrawingMode
 // address: 0x11d150

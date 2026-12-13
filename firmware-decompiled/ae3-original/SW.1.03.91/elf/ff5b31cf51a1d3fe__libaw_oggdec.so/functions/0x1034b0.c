@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MULT32，不传入参数。
 // rea decompile_all
 // name: MULT32
 // address: 0x1034b0

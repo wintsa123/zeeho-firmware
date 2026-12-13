@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickMenuBar::eventFilter。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickMenuBar::eventFilter
 // address: 0x130530

@@ -1,3 +1,4 @@
+// 功能：_Vector_base：取得元素分配器。
 // rea decompile_all
 // name: std::_Vector_base<std::vector<S19Segment,std::allocator<S19Segment>>,std::allocator<std::vector<S19Segment,std::allocator<S19Segment>>>>::_M_get_Tp_allocator
 // address: 0x224700

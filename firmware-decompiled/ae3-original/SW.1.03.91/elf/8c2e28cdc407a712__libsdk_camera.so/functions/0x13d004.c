@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 Callbacks。
 // rea decompile_all
 // name: android::CameraHardware::setCallbacks
 // address: 0x13d004

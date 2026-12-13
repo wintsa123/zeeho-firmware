@@ -1,3 +1,4 @@
+// 功能：调用 DES_check_key_parity 并返回其结果。
 // rea decompile_all
 // name: DES_check_key_parity
 // address: 0x194710

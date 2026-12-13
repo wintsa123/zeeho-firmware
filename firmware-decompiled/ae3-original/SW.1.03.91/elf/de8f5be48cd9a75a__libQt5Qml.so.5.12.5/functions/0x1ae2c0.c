@@ -1,3 +1,4 @@
+// 功能：将调用转交给 jumpBinop，不传入参数。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::jumpBinop
 // address: 0x1ae2c0

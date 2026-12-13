@@ -1,3 +1,4 @@
+// 功能：QShortcutMap：添加 Shortcut。
 // rea decompile_all
 // name: QShortcutMap::addShortcut
 // address: 0x2277c4

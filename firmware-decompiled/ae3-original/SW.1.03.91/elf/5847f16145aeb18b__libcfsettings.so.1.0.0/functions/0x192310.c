@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::settings::ISettingsObserver>,std::allocator<std::weak_ptr<mmi::settings::ISettingsObserver>>>::~_Vector_base
 // address: 0x192310

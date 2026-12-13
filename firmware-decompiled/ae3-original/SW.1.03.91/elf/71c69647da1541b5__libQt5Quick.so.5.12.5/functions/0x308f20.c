@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：解析 InputMask。
 // rea decompile_all
 // name: QQuickTextInputPrivate::parseInputMask
 // address: 0x308f20

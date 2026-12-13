@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 Fill。
 // rea decompile_all
 // name: QQuickAnchors::setFill
 // address: 0x2077a0

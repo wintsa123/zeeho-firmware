@@ -1,3 +1,4 @@
+// 功能：按字段序列化 RFC_LINESTATUS_REQ_T 消息。
 // rea decompile_all
 // name: RFC_LINESTATUS_REQ_TSer
 // address: 0x4a68f4

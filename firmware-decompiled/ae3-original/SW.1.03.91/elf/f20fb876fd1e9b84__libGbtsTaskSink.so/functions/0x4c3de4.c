@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: dm_hci_cmd_with_handle_transport
 // address: 0x4c3de4

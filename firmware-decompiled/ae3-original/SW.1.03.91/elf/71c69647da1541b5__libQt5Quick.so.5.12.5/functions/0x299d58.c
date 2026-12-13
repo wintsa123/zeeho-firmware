@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainter::drawPixmap 的调用。
 // rea decompile_all
 // name: FUN_00299d58
 // address: 0x299d58

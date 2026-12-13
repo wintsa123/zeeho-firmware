@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtCmWriteClassOfDevice 的调用。
 // rea decompile_all
 // name: CsrBtCmRfcServerConnectCfmHandler
 // address: 0x40a5f4

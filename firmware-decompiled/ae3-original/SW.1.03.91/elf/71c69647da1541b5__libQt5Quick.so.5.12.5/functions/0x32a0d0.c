@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::addItemChangeListener 的调用。
 // rea decompile_all
 // name: FUN_0032a0d0
 // address: 0x32a0d0

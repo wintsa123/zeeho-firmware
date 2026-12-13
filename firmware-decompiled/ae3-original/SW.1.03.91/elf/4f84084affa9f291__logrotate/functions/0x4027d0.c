@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 poptParseArgvString。
 // rea decompile_all
 // name: <EXTERNAL>::poptParseArgvString
 // address: 0x4027d0

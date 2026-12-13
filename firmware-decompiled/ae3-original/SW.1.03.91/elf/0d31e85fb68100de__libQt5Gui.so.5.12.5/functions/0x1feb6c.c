@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：销毁 Screen。
 // rea decompile_all
 // name: QPlatformIntegration::destroyScreen
 // address: 0x1feb6c

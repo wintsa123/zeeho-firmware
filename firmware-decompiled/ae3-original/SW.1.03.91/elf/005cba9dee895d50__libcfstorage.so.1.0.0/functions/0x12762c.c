@@ -1,3 +1,4 @@
+// 功能：CfSqliteStorage：设置 String。
 // rea decompile_all
 // name: mmi::utils::CfSqliteStorage::setString
 // address: 0x12762c

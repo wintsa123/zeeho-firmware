@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_calloc。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_calloc
 // address: 0x403400

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_trim_sgr0，不传入参数。
 // rea decompile_all
 // name: _nc_trim_sgr0
 // address: 0x113de0

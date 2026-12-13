@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindowModule::defineModule。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindowModule::defineModule
 // address: 0x1014c0

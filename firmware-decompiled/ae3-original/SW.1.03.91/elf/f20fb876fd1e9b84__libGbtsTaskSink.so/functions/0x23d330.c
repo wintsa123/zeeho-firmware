@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_data_sign_stage1，不传入参数。
 // rea decompile_all
 // name: sm_data_sign_stage1
 // address: 0x23d330

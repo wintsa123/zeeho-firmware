@@ -1,3 +1,4 @@
+// 功能：解析 string。
 // rea decompile_all
 // name: parse_string
 // address: 0x16e318

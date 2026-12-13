@@ -1,3 +1,4 @@
+// 功能：构造 _Hashtable_ebo_helper 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<0,std::allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>>,false>>,true>::_Hashtable_ebo_helper
 // address: 0x21a7f0

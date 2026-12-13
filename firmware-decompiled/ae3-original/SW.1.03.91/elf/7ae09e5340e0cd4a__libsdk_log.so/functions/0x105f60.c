@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcspn、filterCharToPri 的调用。
 // rea decompile_all
 // name: android_log_addFilterRule
 // address: 0x105f60

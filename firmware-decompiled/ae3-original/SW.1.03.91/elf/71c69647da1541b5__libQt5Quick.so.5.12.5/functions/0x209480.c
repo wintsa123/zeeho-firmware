@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBackingStore::beginPaint。
 // rea decompile_all
 // name: <EXTERNAL>::QBackingStore::beginPaint
 // address: 0x209480

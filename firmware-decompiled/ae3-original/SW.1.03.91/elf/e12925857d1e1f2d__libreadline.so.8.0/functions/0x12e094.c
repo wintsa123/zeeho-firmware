@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_ding、rl_do_undo 的调用。
 // rea decompile_all
 // name: rl_revert_line
 // address: 0x12e094

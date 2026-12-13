@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“Check upgrade condition result: Upgrade task overtime”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::upgradeConditionOvertime
 // address: 0x23f0f4

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrHciUnregisterAclHandlerCfm 消息。
 // rea decompile_all
 // name: CsrHciUnregisterAclHandlerCfmSer
 // address: 0x51fc7c

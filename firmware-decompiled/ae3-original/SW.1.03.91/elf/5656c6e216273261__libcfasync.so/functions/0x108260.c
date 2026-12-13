@@ -1,3 +1,4 @@
+// 功能：分配对象存储空间。
 // rea decompile_all
 // name: operator.new
 // address: 0x108260

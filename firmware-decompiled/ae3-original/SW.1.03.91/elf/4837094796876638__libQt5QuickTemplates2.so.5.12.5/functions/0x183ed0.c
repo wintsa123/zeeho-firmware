@@ -1,3 +1,4 @@
+// 功能：QQuickToolSeparator：设置 Orientation。
 // rea decompile_all
 // name: QQuickToolSeparator::setOrientation
 // address: 0x183ed0

@@ -1,3 +1,4 @@
+// 功能：读取 words。
 // rea decompile_all
 // name: get_words
 // address: 0x104768

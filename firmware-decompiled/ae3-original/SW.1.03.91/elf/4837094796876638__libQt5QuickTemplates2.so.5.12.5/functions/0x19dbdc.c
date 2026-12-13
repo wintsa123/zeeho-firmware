@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：处理 Ungrab。
 // rea decompile_all
 // name: QQuickControlPrivate::handleUngrab
 // address: 0x19dbdc

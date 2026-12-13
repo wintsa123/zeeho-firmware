@@ -1,3 +1,4 @@
+// 功能：将调用转交给 targetItems，不传入参数。
 // rea decompile_all
 // name: QQuickItemViewTransitioner::targetItems
 // address: 0x2052c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 inet_ntop。
 // rea decompile_all
 // name: <EXTERNAL>::inet_ntop
 // address: 0x11bbc0

@@ -1,3 +1,4 @@
+// 功能：QtPrivate：转换 ToUcs4。
 // rea decompile_all
 // name: QtPrivate::convertToUcs4
 // address: 0x203ac4

@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：设置 HasMipmaps。
 // rea decompile_all
 // name: QSGDefaultLayer::setHasMipmaps
 // address: 0x28dd1c

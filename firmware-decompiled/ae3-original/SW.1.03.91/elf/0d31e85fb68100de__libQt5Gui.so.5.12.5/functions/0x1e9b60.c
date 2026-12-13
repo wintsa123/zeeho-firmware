@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glGetString。
 // rea decompile_all
 // name: QOpenGLFunctions::glGetString
 // address: 0x1e9b60

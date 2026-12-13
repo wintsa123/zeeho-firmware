@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ECVariant::Content<std::vector<int,std::allocator<int>>>::type
 // address: 0x154de0

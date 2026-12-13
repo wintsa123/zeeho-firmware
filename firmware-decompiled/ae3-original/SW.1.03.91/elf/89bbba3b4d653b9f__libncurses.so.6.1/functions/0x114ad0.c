@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_make_oldhash_sp。
 // rea decompile_all
 // name: _nc_make_oldhash
 // address: 0x114ad0

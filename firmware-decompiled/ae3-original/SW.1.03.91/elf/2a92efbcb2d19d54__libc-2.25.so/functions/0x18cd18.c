@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0016dfe0、FUN_00167430。
 // rea decompile_all
 // name: __isoc99_vswscanf
 // address: 0x18cd18

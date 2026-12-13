@@ -1,3 +1,4 @@
+// 功能：将 func 写入 DAT_0035e8f0。
 // rea decompile_all
 // name: CRYPTO_set_id_callback
 // address: 0x21d9b0

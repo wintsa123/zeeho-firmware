@@ -1,3 +1,4 @@
+// 功能：QCommandLineOption：执行赋值操作。
 // rea decompile_all
 // name: QCommandLineOption::operator=
 // address: 0x22baa4

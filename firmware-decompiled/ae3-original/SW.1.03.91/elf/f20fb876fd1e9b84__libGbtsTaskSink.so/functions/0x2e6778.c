@@ -1,3 +1,4 @@
+// 功能：设置 MaxFrameSize。
 // rea decompile_all
 // name: setMaxFrameSize
 // address: 0x2e6778

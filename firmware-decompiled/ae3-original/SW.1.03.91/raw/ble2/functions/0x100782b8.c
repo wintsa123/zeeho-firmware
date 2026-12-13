@@ -1,3 +1,4 @@
+// 功能：通过函数指针 0x1003ed98 转发调用。
 // rea decompile_all
 // name: FUN_100782b8
 // address: 0x100782b8

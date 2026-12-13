@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 feraiseexcept 的调用。
 // rea decompile_all
 // name: llroundl
 // address: 0x1202f8

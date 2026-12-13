@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEq、sdc_close_search_req 的调用。
 // rea decompile_all
 // name: CsrBtCmDmAclOpenCfmInSdcCloseStateHandler
 // address: 0x40ec08

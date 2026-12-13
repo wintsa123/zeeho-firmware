@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::trimmed_helper、QDir::isRelativePath 的调用。
 // rea decompile_all
 // name: QUrl::fromUserInput
 // address: 0x26eee4

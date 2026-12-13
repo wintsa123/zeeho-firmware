@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getc_unlocked。
 // rea decompile_all
 // name: <EXTERNAL>::getc_unlocked
 // address: 0x4069e0

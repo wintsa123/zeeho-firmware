@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0018cabc，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_crq_get_subject_alt_othername_oid
 // address: 0x18cdc0

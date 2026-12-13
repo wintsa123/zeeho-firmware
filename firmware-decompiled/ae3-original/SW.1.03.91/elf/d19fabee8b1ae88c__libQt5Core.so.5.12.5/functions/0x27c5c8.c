@@ -1,3 +1,4 @@
+// 功能：析构 QFileSystemWatcher 对象。
 // rea decompile_all
 // name: QFileSystemWatcher::~QFileSystemWatcher
 // address: 0x27c5c8

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPropertyAnimation 的 fromChanged 信号。
 // rea decompile_all
 // name: QQuickPropertyAnimation::fromChanged
 // address: 0x223b6c

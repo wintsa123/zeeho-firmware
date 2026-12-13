@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_open。
 // rea decompile_all
 // name: std::__basic_file<char>::is_open
 // address: 0x199f50

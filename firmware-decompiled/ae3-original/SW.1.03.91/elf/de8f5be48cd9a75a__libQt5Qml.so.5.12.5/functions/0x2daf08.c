@@ -1,3 +1,4 @@
+// 功能：QQmlMetaType：判断是否为 List。
 // rea decompile_all
 // name: QQmlMetaType::isList
 // address: 0x2daf08

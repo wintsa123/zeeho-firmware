@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、ecLog 的调用。
 // rea decompile_all
 // name: do_sync_sync
 // address: 0x2cba00

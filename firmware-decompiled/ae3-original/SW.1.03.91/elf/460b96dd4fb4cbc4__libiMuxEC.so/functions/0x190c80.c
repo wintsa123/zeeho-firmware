@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_aes_128_cbc_hmac_sha256，不传入参数。
 // rea decompile_all
 // name: EVP_aes_128_cbc_hmac_sha256
 // address: 0x190c80

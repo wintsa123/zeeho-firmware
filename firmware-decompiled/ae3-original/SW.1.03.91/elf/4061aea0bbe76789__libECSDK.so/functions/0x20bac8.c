@@ -1,3 +1,4 @@
+// 功能：PXC：发送 StartPhoneBluetooth。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendStartPhoneBluetooth
 // address: 0x20bac8

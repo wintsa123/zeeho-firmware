@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindowAttached 的 footerChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::footerChanged
 // address: 0x190f50

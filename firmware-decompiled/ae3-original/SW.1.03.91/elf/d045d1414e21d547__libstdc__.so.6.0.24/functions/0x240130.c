@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001d8984。
 // rea decompile_all
 // name: std::__cxx11::string::assign
 // address: 0x240130

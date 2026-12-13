@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<__gnu_cxx::__normal_iterator<mmi::notification::NotificationInfo_const*,std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>>,mmi::notification::NotificationInfo*>
 // address: 0x1adad0

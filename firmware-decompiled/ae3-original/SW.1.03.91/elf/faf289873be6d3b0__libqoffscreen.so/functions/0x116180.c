@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Vector_Length，不传入参数。
 // rea decompile_all
 // name: FT_Vector_Length
 // address: 0x116180

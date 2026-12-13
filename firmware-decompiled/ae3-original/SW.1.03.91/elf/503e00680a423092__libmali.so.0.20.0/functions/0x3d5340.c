@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 3。
 // rea decompile_all
 // name: FUN_003d5340
 // address: 0x3d5340

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_set_buffer_sp。
 // rea decompile_all
 // name: _nc_set_buffer
 // address: 0x12b2e0

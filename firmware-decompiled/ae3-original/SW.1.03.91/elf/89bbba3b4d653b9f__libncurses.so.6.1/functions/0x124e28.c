@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_doalloc、_nc_err_abort 的调用。
 // rea decompile_all
 // name: FUN_00124e28
 // address: 0x124e28

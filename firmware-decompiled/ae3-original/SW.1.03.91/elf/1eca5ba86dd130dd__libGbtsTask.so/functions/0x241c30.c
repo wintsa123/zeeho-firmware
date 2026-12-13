@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrStrDup，不传入参数。
 // rea decompile_all
 // name: CsrStrDup
 // address: 0x241c30

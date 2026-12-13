@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimationPrivate：创建 Property。
 // rea decompile_all
 // name: QQuickAbstractAnimationPrivate::createProperty
 // address: 0x2056f0

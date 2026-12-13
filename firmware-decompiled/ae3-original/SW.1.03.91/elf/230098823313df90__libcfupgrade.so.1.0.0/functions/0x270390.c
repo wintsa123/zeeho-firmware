@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_initialize_dispatch<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>
 // address: 0x270390

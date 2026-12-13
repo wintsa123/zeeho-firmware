@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 bVar2 与掩码 0x7f 按位与的结果是否为零。
 // rea decompile_all
 // name: nettle_asn1_der_iterator_next
 // address: 0x10fab4

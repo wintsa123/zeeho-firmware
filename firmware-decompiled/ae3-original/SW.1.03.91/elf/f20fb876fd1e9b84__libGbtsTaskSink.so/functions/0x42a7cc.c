@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvDeactivateCfm 消息。
 // rea decompile_all
 // name: CsrBtAvDeactivateCfmSer
 // address: 0x42a7cc

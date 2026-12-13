@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlOpenMetaObject::setValue。
 // rea decompile_all
 // name: FUN_0036a524
 // address: 0x36a524

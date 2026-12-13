@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deactivated。
 // rea decompile_all
 // name: QQuickStackViewAttached::deactivated
 // address: 0x1836a0

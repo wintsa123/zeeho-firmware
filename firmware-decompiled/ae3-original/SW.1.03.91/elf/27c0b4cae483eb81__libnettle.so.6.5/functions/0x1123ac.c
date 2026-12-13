@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_6 != 1。
 // rea decompile_all
 // name: nettle_openssl_des_ecb3_encrypt
 // address: 0x1123ac

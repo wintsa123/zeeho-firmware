@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Value::Value、decodeDouble 的调用。
 // rea decompile_all
 // name: Json::Reader::decodeDouble
 // address: 0x2ebdf8

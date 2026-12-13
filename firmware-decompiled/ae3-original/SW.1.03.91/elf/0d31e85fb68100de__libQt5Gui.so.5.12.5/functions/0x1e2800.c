@@ -1,3 +1,4 @@
+// 功能：将调用转交给 documentLayoutChanged。
 // rea decompile_all
 // name: QTextDocument::documentLayoutChanged
 // address: 0x1e2800

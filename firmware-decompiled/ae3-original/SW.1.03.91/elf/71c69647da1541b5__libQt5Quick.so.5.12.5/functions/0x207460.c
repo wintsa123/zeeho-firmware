@@ -1,3 +1,4 @@
+// 功能：将调用转交给 boundsMovement。
 // rea decompile_all
 // name: QQuickFlickable::boundsMovement
 // address: 0x207460

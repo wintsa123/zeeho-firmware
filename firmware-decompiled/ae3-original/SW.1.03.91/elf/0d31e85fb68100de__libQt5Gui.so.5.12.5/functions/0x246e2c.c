@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 Gamma。
 // rea decompile_all
 // name: QImageReader::setGamma
 // address: 0x246e2c

@@ -1,3 +1,4 @@
+// 功能：QSGCompressedTexture：检查是否具有 AlphaChannel。
 // rea decompile_all
 // name: QSGCompressedTexture::hasAlphaChannel
 // address: 0x2a5890

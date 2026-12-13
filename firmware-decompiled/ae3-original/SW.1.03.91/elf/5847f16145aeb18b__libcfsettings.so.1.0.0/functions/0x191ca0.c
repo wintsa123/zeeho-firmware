@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::settings::ISettingsObserver>>>::deallocate
 // address: 0x191ca0

@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x178 处的函数指针转发调用。
 // rea decompile_all
 // name: QOpenGLFunctions::glActiveTexture
 // address: 0x128a70

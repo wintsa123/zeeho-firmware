@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DM_SendBDADDRCommandComplete 的调用。
 // rea decompile_all
 // name: FUN_004c4b80
 // address: 0x4c4b80

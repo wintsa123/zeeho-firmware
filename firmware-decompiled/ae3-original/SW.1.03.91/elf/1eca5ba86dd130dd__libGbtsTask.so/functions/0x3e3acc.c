@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListIterateAllowRemove、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtSdGattDbServiceChanged
 // address: 0x3e3acc

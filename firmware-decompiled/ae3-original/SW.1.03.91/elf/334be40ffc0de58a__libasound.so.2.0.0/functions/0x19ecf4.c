@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: snd_seq_port_info_free
 // address: 0x19ecf4

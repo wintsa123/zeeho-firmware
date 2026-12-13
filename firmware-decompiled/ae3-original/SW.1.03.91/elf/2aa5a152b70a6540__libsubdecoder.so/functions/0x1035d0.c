@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sub_internal_set_bitmap_format。
 // rea decompile_all
 // name: sub_internal_set_bitmap_format
 // address: 0x1035d0

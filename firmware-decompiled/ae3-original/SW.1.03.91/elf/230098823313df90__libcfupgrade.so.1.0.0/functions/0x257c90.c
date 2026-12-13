@@ -1,3 +1,4 @@
+// 功能：构造 __normal_iterator 对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::upgrade::PackageFileInfo_const*,std::vector<mmi::upgrade::PackageFileInfo,std::allocator<mmi::upgrade::PackageFileInfo>>>::__normal_iterator
 // address: 0x257c90

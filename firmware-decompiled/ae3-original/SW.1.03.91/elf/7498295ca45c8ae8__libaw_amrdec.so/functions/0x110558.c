@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioAMRD_UTIL_preemph
 // address: 0x110558

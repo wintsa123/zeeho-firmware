@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 print_hex、strtok 的调用。
 // rea decompile_all
 // name: FUN_0015b5dc
 // address: 0x15b5dc

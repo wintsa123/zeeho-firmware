@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::AsioRpcClient,std::allocator<mmi::utils::AsioRpcClient>,std::__cxx11::string_const&,bool&>
 // address: 0x1f4668

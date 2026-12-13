@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathAngleArc 的 moveToStartChanged 信号。
 // rea decompile_all
 // name: QQuickPathAngleArc::moveToStartChanged
 // address: 0x257bd4

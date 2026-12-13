@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 DoorStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendDoorStatus
 // address: 0x210520

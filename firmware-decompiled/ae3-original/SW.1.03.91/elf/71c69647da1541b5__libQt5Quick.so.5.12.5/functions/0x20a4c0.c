@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseX。
 // rea decompile_all
 // name: QQuickMouseArea::mouseX
 // address: 0x20a4c0

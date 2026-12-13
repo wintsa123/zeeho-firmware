@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileDialogOptions::setNameFilters。
 // rea decompile_all
 // name: <EXTERNAL>::QFileDialogOptions::setNameFilters
 // address: 0x10b260

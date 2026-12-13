@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gptr。
 // rea decompile_all
 // name: std::wstreambuf::gptr
 // address: 0x199c90

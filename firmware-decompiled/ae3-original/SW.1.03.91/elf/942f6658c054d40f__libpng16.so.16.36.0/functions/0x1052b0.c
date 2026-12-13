@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_set_rgb_to_gray_fixed，不传入参数。
 // rea decompile_all
 // name: png_set_rgb_to_gray_fixed
 // address: 0x1052b0

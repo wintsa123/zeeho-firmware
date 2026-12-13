@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::upgrade::IOtaObserver>,std::allocator<std::weak_ptr<mmi::upgrade::IOtaObserver>>>::end
 // address: 0x2ce910

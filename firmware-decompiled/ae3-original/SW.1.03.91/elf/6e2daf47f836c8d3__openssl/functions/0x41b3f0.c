@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_VERIFY_CTX_set_data。
 // rea decompile_all
 // name: <EXTERNAL>::TS_VERIFY_CTX_set_data
 // address: 0x41b3f0

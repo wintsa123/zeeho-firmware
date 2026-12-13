@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_004b2130。
 // rea decompile_all
 // name: num_fifos
 // address: 0x442dcc

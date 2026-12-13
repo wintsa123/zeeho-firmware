@@ -1,3 +1,4 @@
+// 功能：Renderer：更新 Clip。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::updateClip
 // address: 0x264010

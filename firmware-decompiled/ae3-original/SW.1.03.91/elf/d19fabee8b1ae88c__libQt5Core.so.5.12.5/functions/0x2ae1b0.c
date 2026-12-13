@@ -1,3 +1,4 @@
+// 功能：构造 QIdentityProxyModel 对象。
 // rea decompile_all
 // name: QIdentityProxyModel::QIdentityProxyModel
 // address: 0x2ae1b0

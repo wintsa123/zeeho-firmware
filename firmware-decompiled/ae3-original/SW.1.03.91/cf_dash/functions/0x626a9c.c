@@ -1,3 +1,4 @@
+// 功能：调用 NotifyData::toastTextChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00626a9c
 // address: 0x626a9c

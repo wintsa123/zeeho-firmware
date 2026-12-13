@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_attrset_sp。
 // rea decompile_all
 // name: slk_attrset
 // address: 0x11f2bc

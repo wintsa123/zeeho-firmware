@@ -1,3 +1,4 @@
+// 功能：发出 QStyleHints 的 mouseDoubleClickIntervalChanged 信号。
 // rea decompile_all
 // name: QStyleHints::mouseDoubleClickIntervalChanged
 // address: 0x3d5eb8

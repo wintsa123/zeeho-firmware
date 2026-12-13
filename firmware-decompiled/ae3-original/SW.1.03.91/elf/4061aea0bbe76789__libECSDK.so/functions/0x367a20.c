@@ -1,3 +1,4 @@
+// 功能：wiostream：交换对象内容。
 // rea decompile_all
 // name: std::wiostream::swap
 // address: 0x367a20

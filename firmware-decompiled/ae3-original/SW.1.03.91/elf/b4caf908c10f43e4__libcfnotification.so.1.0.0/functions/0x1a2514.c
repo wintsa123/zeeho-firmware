@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::notification::NotificationInfo>>::deallocate
 // address: 0x1a2514

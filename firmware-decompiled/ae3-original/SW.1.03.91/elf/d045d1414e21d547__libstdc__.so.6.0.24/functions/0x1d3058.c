@@ -1,3 +1,4 @@
+// 功能：调用 pthread_key_create 并返回其结果。
 // rea decompile_all
 // name: FUN_001d3058
 // address: 0x1d3058

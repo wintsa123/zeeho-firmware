@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __enable_shared_from_this_base 的调用。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::imu::IMUManager,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::imu::IMUManager,mmi::imu::IMUManager>
 // address: 0x13b9a0

@@ -1,3 +1,4 @@
+// 功能：QDoubleValidator：设置 Notation。
 // rea decompile_all
 // name: QDoubleValidator::setNotation
 // address: 0x380100

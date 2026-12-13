@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSurfaceFormat::setVersion。
 // rea decompile_all
 // name: <EXTERNAL>::QSurfaceFormat::setVersion
 // address: 0x1113f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_gzclose_w，不传入参数。
 // rea decompile_all
 // name: z_gzclose_w
 // address: 0x18b2f0

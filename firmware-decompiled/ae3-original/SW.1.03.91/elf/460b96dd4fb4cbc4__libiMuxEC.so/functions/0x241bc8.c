@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、OpenSSLDie 的调用。
 // rea decompile_all
 // name: EVP_DecryptUpdate
 // address: 0x241bc8

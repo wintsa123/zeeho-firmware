@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_convert_rgb888_to_rgb32_neon。
 // rea decompile_all
 // name: qt_convert_rgb888_to_rgb32_neon
 // address: 0x1e1a40

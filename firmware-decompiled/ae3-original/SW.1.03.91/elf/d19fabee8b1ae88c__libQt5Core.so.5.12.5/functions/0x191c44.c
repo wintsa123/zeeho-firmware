@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：注册 ProfilerCallback。
 // rea decompile_all
 // name: QUnifiedTimer::registerProfilerCallback
 // address: 0x191c44

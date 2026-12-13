@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00205dcc。
 // rea decompile_all
 // name: QGuiApplicationPrivate::applyWindowGeometrySpecificationTo
 // address: 0x206560

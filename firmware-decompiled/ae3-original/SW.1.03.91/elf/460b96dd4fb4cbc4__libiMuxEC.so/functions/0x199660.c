@@ -1,3 +1,4 @@
+// 功能：调用 EVP_DigestUpdate 并返回其结果。
 // rea decompile_all
 // name: EVP_DigestUpdate
 // address: 0x199660

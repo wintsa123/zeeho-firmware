@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sqlite3_stmt_busy
 // address: 0x11505c

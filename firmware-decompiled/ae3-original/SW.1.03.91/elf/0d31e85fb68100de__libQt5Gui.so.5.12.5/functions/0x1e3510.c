@@ -1,3 +1,4 @@
+// 功能：将调用转交给 systemRect。
 // rea decompile_all
 // name: QPaintEngine::systemRect
 // address: 0x1e3510

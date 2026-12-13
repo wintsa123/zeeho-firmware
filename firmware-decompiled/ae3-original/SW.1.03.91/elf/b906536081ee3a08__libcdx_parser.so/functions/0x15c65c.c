@@ -1,3 +1,4 @@
+// 功能：解析 TS。
 // rea decompile_all
 // name: parseTS
 // address: 0x15c65c

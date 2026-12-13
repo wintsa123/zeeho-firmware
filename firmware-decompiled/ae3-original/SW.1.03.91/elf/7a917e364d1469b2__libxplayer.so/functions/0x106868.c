@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sem_trywait、AwMessageQueuePostMessage 的调用。
 // rea decompile_all
 // name: XPlayerPrepare
 // address: 0x106868

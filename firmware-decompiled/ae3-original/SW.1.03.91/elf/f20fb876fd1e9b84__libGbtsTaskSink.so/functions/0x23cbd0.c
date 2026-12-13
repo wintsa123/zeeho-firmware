@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caDisconnectCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caDisconnectCfmHandler
 // address: 0x23cbd0

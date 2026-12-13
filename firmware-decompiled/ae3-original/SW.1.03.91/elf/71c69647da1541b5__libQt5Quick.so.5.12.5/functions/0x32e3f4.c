@@ -1,3 +1,4 @@
+// 功能：调用 QQuickView::statusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0032e3f4
 // address: 0x32e3f4

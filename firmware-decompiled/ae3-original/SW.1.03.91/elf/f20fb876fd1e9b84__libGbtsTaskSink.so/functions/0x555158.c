@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: le_browser_get_connection_by_gatt_id
 // address: 0x555158

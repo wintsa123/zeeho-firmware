@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_init，不传入参数。
 // rea decompile_all
 // name: dm_acl_init
 // address: 0x2453a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::indexOf、QByteArray::QByteArray 的调用。
 // rea decompile_all
 // name: FUN_0019bdc0
 // address: 0x19bdc0

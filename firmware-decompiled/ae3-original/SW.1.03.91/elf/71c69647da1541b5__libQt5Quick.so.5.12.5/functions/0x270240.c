@@ -1,3 +1,4 @@
+// 功能：QSGEngine：创建 ImageNode。
 // rea decompile_all
 // name: QSGEngine::createImageNode
 // address: 0x270240

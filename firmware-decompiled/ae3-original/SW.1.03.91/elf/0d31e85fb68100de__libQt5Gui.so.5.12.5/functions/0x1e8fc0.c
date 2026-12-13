@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overline。
 // rea decompile_all
 // name: QGlyphRun::overline
 // address: 0x1e8fc0

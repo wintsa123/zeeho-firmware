@@ -1,3 +1,4 @@
+// 功能：发出 QDrag 的 targetChanged 信号。
 // rea decompile_all
 // name: QDrag::targetChanged
 // address: 0x3d8490

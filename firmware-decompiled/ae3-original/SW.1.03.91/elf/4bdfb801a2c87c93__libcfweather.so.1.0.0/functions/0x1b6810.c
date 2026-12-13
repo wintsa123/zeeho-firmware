@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<Json::CharReader,std::default_delete<Json::CharReader>>::_M_deleter
 // address: 0x1b6810

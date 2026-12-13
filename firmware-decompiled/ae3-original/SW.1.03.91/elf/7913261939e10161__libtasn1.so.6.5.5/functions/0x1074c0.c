@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、snprintf 的调用。
 // rea decompile_all
 // name: asn1_expand_any_defined_by
 // address: 0x1074c0

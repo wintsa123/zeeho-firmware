@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RequestPicture。
 // rea decompile_all
 // name: <EXTERNAL>::RequestPicture
 // address: 0x106c20

@@ -1,3 +1,4 @@
+// 功能：QQuickTextEditPrivate：更新 DefaultTextOption。
 // rea decompile_all
 // name: QQuickTextEditPrivate::updateDefaultTextOption
 // address: 0x20b7a0

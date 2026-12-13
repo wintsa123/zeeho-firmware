@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：判断是否为 VideoRecordingEnabled。
 // rea decompile_all
 // name: android::CallbackNotifier::isVideoRecordingEnabled
 // address: 0x11ec40

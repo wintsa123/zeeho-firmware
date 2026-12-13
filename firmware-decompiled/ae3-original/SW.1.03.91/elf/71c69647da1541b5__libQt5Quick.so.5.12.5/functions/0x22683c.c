@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setRunning。
 // rea decompile_all
 // name: QQuickAbstractAnimation::stop
 // address: 0x22683c

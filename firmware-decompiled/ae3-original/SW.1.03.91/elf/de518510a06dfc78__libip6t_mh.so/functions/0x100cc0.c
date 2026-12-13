@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_register_match。
 // rea decompile_all
 // name: libip6t_mh_init
 // address: 0x100cc0

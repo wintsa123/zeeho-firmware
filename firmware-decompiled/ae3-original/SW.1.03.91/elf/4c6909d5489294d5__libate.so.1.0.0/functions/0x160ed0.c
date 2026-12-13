@@ -1,3 +1,4 @@
+// 功能：__shared_ptr：交换对象内容。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::utils::Handler,(__gnu_cxx::_Lock_policy)2>::swap
 // address: 0x160ed0

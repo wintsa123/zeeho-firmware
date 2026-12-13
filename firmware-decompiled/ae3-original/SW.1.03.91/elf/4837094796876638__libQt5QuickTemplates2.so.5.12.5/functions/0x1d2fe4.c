@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 LeftInset。
 // rea decompile_all
 // name: QQuickTextArea::setLeftInset
 // address: 0x1d2fe4

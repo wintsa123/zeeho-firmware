@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 isalpha。
 // rea decompile_all
 // name: <EXTERNAL>::isalpha
 // address: 0x209920

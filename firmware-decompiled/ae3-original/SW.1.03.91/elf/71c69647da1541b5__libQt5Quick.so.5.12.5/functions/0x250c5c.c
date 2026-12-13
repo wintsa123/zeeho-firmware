@@ -1,3 +1,4 @@
+// 功能：QQuickUniformAnimator：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickUniformAnimator::qt_metacast
 // address: 0x250c5c

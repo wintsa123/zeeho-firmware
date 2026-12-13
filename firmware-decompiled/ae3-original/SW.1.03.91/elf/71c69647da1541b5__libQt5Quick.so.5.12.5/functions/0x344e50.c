@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindowAttached 的 contentItemChanged 信号。
 // rea decompile_all
 // name: QQuickWindowAttached::contentItemChanged
 // address: 0x344e50

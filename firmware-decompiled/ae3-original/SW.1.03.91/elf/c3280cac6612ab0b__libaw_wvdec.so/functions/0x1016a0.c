@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exp2s，不传入参数。
 // rea decompile_all
 // name: exp2s
 // address: 0x1016a0

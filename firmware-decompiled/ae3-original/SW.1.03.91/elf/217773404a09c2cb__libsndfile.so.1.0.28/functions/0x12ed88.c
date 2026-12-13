@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fsync 的调用。
 // rea decompile_all
 // name: FUN_0012ed88
 // address: 0x12ed88

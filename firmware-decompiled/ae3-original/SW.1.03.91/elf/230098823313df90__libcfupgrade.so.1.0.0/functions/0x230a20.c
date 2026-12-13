@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__invoke<void(mmi::upgrade::UDSDeviceCanUpgrade::*)(),mmi::upgrade::UDSDeviceCanUpgrade*>
 // address: 0x230a20

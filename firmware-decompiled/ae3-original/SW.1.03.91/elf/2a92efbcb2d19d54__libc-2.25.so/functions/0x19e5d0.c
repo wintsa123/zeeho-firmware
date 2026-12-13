@@ -1,3 +1,4 @@
+// 功能：取得当前进程标识。
 // rea decompile_all
 // name: getpid
 // address: 0x19e5d0

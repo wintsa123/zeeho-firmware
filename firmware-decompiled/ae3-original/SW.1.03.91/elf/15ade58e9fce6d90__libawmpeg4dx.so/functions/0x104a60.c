@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4Divx311SetRotatedInfo。
 // rea decompile_all
 // name: Mp4Divx311SetRotatedInfo
 // address: 0x104a60

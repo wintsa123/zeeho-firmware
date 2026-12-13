@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 osup_thread_data_set 的调用。
 // rea decompile_all
 // name: FUN_00316a20
 // address: 0x316a20

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glDrawArrays。
 // rea decompile_all
 // name: <EXTERNAL>::glDrawArrays
 // address: 0x101c20

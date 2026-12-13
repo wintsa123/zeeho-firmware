@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: stdlog_deinit
 // address: 0x100e2c

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 UpgradeType。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getUpgradeType
 // address: 0x29021c

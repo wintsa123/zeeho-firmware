@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 get_slabinfo。
 // rea decompile_all
 // name: <EXTERNAL>::get_slabinfo
 // address: 0x4013a0

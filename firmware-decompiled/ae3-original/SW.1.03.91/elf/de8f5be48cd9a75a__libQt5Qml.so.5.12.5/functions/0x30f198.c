@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQmlValueTypeProvider::metaObjectForMetaType
 // address: 0x30f198

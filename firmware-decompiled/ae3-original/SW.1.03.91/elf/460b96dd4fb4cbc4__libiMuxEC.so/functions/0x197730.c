@@ -1,3 +1,4 @@
+// 功能：调用 BIO_s_file 并返回其结果。
 // rea decompile_all
 // name: BIO_s_file
 // address: 0x197730

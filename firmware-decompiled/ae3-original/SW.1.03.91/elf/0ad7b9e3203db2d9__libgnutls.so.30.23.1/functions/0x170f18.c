@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_cipher_get_iv_size、gnutls_cipher_init 的调用。
 // rea decompile_all
 // name: FUN_00170f18
 // address: 0x170f18

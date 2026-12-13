@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_is_ble、dm_acl_is_connected 的调用。
 // rea decompile_all
 // name: CH_DataSendQueued
 // address: 0x4d9314

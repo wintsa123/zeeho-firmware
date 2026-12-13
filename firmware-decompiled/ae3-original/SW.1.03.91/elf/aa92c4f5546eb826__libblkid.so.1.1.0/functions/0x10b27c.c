@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_init_debug、calloc 的调用。
 // rea decompile_all
 // name: blkid_get_cache
 // address: 0x10b27c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00218404、FUN_001d6254。
 // rea decompile_all
 // name: QV4::Runtime::method_callGlobalLookup
 // address: 0x2a8474

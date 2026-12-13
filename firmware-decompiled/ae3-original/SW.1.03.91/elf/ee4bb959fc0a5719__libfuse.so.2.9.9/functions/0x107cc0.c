@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_lowlevel_is_lib_option，不传入参数。
 // rea decompile_all
 // name: fuse_lowlevel_is_lib_option
 // address: 0x107cc0

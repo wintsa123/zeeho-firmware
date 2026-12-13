@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：设置 RightToLeft。
 // rea decompile_all
 // name: QGlyphRun::setRightToLeft
 // address: 0x2cd49c

@@ -1,3 +1,4 @@
+// 功能：QQuickDialog：设置 Result。
 // rea decompile_all
 // name: QQuickDialog::setResult
 // address: 0x188e90

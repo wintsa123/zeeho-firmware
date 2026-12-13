@@ -1,3 +1,4 @@
+// 功能：析构 DoCommandThread 对象。
 // rea decompile_all
 // name: DebugLevelThread::DoCommandThread::~DoCommandThread
 // address: 0x1142fc

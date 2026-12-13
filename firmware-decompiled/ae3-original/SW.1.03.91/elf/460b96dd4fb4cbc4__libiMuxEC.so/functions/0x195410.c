@@ -1,3 +1,4 @@
+// 功能：调用 SSL_get_wbio 并返回其结果。
 // rea decompile_all
 // name: SSL_get_wbio
 // address: 0x195410

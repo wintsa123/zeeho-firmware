@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get_pubkey、ERR_put_error 的调用。
 // rea decompile_all
 // name: X509_check_private_key
 // address: 0x25ce38

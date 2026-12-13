@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 filterPriForTag 的调用。
 // rea decompile_all
 // name: android_log_shouldPrintLine
 // address: 0x405b78

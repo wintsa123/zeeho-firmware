@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_FreeConfigPtrs、CsrPmemFree 的调用。
 // rea decompile_all
 // name: L2CAUTO_Free
 // address: 0x4dd02c

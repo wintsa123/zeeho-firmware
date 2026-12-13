@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ParseSubPicId。
 // rea decompile_all
 // name: ParseSubPicId
 // address: 0x10ee50

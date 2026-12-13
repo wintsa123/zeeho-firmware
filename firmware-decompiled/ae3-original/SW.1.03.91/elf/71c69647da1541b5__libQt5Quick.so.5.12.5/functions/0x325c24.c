@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 Dragging。
 // rea decompile_all
 // name: QQuickFlickable::isDragging
 // address: 0x325c24

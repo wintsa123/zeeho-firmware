@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGridLayoutEngine::rowCount。
 // rea decompile_all
 // name: <EXTERNAL>::QGridLayoutEngine::rowCount
 // address: 0x10c360

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_00140828 的操作。
 // rea decompile_all
 // name: fuse_register_module
 // address: 0x110b78

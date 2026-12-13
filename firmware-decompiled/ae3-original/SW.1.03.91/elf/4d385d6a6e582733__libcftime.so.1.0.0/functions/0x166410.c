@@ -1,3 +1,4 @@
+// 功能：构造 TimePowerObserver 对象。
 // rea decompile_all
 // name: mmi::time::TimePowerObserver::TimePowerObserver
 // address: 0x166410

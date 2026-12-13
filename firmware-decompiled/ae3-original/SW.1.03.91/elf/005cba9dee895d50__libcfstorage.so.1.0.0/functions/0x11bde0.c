@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_allocate_and_copy<std::move_iterator<std::__cxx11::string*>>
 // address: 0x11bde0

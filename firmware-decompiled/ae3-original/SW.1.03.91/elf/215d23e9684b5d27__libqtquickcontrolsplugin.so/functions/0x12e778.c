@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl、QIcon::operator_cast_to_QVariant 的调用。
 // rea decompile_all
 // name: FUN_0012e778
 // address: 0x12e778

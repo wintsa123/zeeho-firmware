@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：停止 Device。
 // rea decompile_all
 // name: android::V4L2CameraDevice::stopDevice
 // address: 0x11d740

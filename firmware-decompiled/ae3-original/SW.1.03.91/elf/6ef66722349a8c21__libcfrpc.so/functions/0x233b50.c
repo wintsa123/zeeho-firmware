@@ -1,3 +1,4 @@
+// 功能：AsioRpcServer：判断是否为 Running。
 // rea decompile_all
 // name: mmi::utils::AsioRpcServer::isRunning
 // address: 0x233b50

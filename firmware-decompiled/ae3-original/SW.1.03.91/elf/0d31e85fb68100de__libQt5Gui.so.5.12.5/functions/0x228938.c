@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::toInt、QVariant 的调用。
 // rea decompile_all
 // name: QStyleHints::mousePressAndHoldInterval
 // address: 0x228938

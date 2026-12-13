@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fileno、__fxstat 的调用。
 // rea decompile_all
 // name: printf_file_limit_size
 // address: 0x35e058

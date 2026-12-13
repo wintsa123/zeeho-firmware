@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtAvrcpDataVendorDataInsert 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpTgGetPlayStatusRspSend
 // address: 0x3ac1b8

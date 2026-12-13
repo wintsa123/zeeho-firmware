@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1SetPictureInfoDecode。
 // rea decompile_all
 // name: Vc1SetPictureInfoDecode
 // address: 0x1028b0

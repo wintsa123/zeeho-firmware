@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>::~allocator
 // address: 0x24fd04

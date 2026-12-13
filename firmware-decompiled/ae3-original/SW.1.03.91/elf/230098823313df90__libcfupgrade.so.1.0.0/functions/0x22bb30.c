@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enterCanUpgradeMode。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::enterCanUpgradeMode
 // address: 0x22bb30

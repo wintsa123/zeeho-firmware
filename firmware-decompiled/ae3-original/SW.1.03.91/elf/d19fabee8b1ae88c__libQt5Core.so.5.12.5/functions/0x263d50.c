@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00263f84、FUN_00298530。
 // rea decompile_all
 // name: QStorageInfo::refresh
 // address: 0x263d50

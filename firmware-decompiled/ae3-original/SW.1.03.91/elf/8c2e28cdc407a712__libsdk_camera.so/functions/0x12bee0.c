@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 AutoFocusStop。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setAutoFocusStop
 // address: 0x12bee0

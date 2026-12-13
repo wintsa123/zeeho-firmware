@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Client_gattRegister。
 // rea decompile_all
 // name: <EXTERNAL>::Client_gattRegister
 // address: 0x119f00

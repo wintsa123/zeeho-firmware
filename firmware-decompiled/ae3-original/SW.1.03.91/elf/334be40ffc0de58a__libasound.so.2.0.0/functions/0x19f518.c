@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_get_any_port_info。
 // rea decompile_all
 // name: snd_seq_get_port_info
 // address: 0x19f518

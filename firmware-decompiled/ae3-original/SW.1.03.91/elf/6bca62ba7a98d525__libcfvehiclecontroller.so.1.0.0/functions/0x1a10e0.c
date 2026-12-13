@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getAccStsInfo response”。
 // rea decompile_all
 // name: FUN_001a10e0
 // address: 0x1a10e0

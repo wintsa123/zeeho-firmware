@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_bitreader_read_byte_block_aligned_no_crc，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_bitreader_read_byte_block_aligned_no_crc
 // address: 0x104160

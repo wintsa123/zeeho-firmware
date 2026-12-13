@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_rtgen_request，不传入参数。
 // rea decompile_all
 // name: nl_rtgen_request
 // address: 0x11b340

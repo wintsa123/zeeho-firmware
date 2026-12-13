@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 s->method->get_timeout + 0x58 处的函数指针间接调用。
 // rea decompile_all
 // name: SSL_export_keying_material
 // address: 0x132f5c

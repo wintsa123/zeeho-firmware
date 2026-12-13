@@ -1,3 +1,4 @@
+// 功能：IECCallback：处理 PhoneBluetoothState 事件。
 // rea decompile_all
 // name: CarbitECSDK::IECCallback::onPhoneBluetoothState
 // address: 0x1f2958

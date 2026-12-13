@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::messages<char>::_M_convert_from_char
 // address: 0x103c288

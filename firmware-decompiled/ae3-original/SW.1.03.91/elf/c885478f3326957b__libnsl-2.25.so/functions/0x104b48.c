@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __pthread_mutex_lock、getdomainname 的调用。
 // rea decompile_all
 // name: yp_get_default_domain
 // address: 0x104b48

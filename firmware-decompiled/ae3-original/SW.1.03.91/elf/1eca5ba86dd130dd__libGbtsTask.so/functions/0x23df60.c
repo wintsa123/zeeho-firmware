@@ -1,3 +1,4 @@
+// 功能：启动 AvrcpDisconnect。
 // rea decompile_all
 // name: startAvrcpDisconnect
 // address: 0x23df60

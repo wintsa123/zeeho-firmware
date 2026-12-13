@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImage 的 mipmapChanged 信号。
 // rea decompile_all
 // name: QQuickImage::mipmapChanged
 // address: 0x31b4d4

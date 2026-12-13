@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：判断是否为 Editable。
 // rea decompile_all
 // name: QQuickSpinBox::isEditable
 // address: 0x1c5750

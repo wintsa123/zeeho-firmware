@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QQmlExpression::engine 的调用。
 // rea decompile_all
 // name: FUN_002c96e4
 // address: 0x2c96e4

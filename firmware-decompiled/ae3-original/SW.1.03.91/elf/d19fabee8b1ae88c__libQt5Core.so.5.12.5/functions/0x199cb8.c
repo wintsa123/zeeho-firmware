@@ -1,3 +1,4 @@
+// 功能：QSequentialAnimationGroup：更新 CurrentTime。
 // rea decompile_all
 // name: QSequentialAnimationGroup::updateCurrentTime
 // address: 0x199cb8

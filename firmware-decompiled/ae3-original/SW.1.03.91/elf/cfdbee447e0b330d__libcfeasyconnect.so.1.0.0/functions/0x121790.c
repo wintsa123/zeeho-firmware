@@ -1,3 +1,4 @@
+// 功能：构造 IEasyConnectManager 对象。
 // rea decompile_all
 // name: mmi::easy::IEasyConnectManager::IEasyConnectManager
 // address: 0x121790

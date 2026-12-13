@@ -1,3 +1,4 @@
+// 功能：将调用转交给 editTextChanged。
 // rea decompile_all
 // name: QQuickComboBox::editTextChanged
 // address: 0x189530

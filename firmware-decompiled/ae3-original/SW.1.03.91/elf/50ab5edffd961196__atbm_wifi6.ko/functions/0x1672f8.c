@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、printk 的调用。
 // rea decompile_all
 // name: atbm_internal_gpio_config
 // address: 0x1672f8

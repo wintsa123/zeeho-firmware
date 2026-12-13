@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sem_getvalue。
 // rea decompile_all
 // name: <EXTERNAL>::sem_getvalue
 // address: 0x101c90

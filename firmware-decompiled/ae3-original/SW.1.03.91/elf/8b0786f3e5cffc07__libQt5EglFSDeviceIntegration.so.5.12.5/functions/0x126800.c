@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglGetError。
 // rea decompile_all
 // name: <EXTERNAL>::eglGetError
 // address: 0x126800

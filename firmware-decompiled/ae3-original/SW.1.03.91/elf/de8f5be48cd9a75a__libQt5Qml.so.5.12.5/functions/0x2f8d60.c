@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：创建 ArgumentsObject。
 // rea decompile_all
 // name: QQmlPropertyCache::createArgumentsObject
 // address: 0x2f8d60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_mixer_selem_id_malloc，不传入参数。
 // rea decompile_all
 // name: snd_mixer_selem_id_malloc
 // address: 0x135bd0

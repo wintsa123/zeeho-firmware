@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_free_digest_list，不传入参数。
 // rea decompile_all
 // name: ssl3_free_digest_list
 // address: 0x190200

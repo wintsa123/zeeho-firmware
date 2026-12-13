@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kmem_cache_alloc_trace 的调用。
 // rea decompile_all
 // name: usb_hub_create_port_device
 // address: 0x11df00

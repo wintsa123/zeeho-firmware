@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_to_BN、BN_bn2dec 的调用。
 // rea decompile_all
 // name: i2s_ASN1_INTEGER
 // address: 0x268860

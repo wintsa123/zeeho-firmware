@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 VirtualInstStateChanged。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleVirtualInstStateChanged
 // address: 0x227c88

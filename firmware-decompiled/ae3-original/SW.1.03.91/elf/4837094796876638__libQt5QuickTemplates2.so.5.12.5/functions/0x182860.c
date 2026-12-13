@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leftPaddingChanged。
 // rea decompile_all
 // name: QQuickControl::leftPaddingChanged
 // address: 0x182860

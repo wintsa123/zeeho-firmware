@@ -1,3 +1,4 @@
+// 功能：调用 memcpy 复制指定字节数的内存。
 // rea decompile_all
 // name: __gnu_cxx::__throw_insufficient_space
 // address: 0x3e61d8

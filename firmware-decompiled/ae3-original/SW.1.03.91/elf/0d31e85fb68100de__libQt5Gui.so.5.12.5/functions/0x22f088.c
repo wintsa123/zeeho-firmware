@@ -1,3 +1,4 @@
+// 功能：QDragManager：设置 CurrentTarget。
 // rea decompile_all
 // name: QDragManager::setCurrentTarget
 // address: 0x22f088

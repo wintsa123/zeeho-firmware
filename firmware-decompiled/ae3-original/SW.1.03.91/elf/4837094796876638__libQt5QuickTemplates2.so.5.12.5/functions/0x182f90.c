@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isInteractive。
 // rea decompile_all
 // name: QQuickPageIndicator::isInteractive
 // address: 0x182f90

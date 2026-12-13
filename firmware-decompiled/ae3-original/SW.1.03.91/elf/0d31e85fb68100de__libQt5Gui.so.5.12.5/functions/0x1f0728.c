@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mirrored_helper。
 // rea decompile_all
 // name: QImage::mirrored
 // address: 0x1f0728

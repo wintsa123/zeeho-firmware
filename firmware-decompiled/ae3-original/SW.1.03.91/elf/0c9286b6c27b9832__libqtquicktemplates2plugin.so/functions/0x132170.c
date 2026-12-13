@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickScrollIndicator::QQuickScrollIndicator。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickScrollIndicator::QQuickScrollIndicator
 // address: 0x132170

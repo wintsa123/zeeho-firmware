@@ -1,3 +1,4 @@
+// 功能：读取 UeGolomb。
 // rea decompile_all
 // name: getUeGolomb
 // address: 0x1110ac

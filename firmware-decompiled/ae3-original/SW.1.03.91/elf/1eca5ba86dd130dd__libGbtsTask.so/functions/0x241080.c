@@ -1,3 +1,4 @@
+// 功能：将调用转交给 print_mem_usage，不传入参数。
 // rea decompile_all
 // name: print_mem_usage
 // address: 0x241080

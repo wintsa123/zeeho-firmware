@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QUnicodeTables::properties
 // address: 0x1f90c0

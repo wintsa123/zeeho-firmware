@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPointerHandler 的 grabPermissionChanged 信号。
 // rea decompile_all
 // name: QQuickPointerHandler::grabPermissionChanged
 // address: 0x3bdbe8

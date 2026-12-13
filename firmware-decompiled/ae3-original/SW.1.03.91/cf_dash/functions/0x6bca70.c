@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<QList<long_long>>
 // address: 0x6bca70

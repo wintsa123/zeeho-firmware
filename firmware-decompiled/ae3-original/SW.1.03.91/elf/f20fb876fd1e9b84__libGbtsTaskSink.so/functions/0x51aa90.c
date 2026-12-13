@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBccmdPanicInd 消息。
 // rea decompile_all
 // name: CsrBccmdPanicIndSer
 // address: 0x51aa90

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtIpAddressInd 消息。
 // rea decompile_all
 // name: CsrBtIpAddressIndSer
 // address: 0x48a8d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delay_output_sp，不传入参数。
 // rea decompile_all
 // name: delay_output_sp
 // address: 0x113a40

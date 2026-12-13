@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 service_receive_with_timeout、debug_info_real 的调用。
 // rea decompile_all
 // name: FUN_001d0398
 // address: 0x1d0398

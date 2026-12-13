@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::parseFromStream。
 // rea decompile_all
 // name: <EXTERNAL>::Json::parseFromStream
 // address: 0x167ed0

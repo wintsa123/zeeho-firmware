@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、clock 的调用。
 // rea decompile_all
 // name: FUN_004055ec
 // address: 0x4055ec

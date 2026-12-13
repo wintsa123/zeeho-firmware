@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 ViewMode。
 // rea decompile_all
 // name: QFileDialogOptions::setViewMode
 // address: 0x229e24

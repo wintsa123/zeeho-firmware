@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_ebo_helper 对象。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<0,std::allocator<mmi::utils::CFFuture<std::__cxx11::string>>,true>::_Sp_ebo_helper
 // address: 0x293328

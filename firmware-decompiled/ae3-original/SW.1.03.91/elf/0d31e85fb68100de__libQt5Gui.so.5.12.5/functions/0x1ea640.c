@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocateStorage，不传入参数。
 // rea decompile_all
 // name: QOpenGLTexture::allocateStorage
 // address: 0x1ea640

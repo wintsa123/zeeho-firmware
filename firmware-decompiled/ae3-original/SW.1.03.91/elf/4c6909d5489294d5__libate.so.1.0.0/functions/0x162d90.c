@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)#1}&>
 // address: 0x162d90

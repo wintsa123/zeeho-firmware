@@ -1,3 +1,4 @@
+// 功能：QPersistentModelIndex：比较两个值是否相等。
 // rea decompile_all
 // name: QPersistentModelIndex::operator==
 // address: 0x299e94

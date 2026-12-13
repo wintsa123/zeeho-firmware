@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightPaddingChanged。
 // rea decompile_all
 // name: QQuickTextInput::rightPaddingChanged
 // address: 0x203310

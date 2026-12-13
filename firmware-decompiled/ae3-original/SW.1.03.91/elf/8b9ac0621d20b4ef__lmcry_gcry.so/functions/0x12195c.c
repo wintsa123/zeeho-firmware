@@ -1,3 +1,4 @@
+// 功能：设置 ProtocolVersion。
 // rea decompile_all
 // name: setProtocolVersion
 // address: 0x12195c

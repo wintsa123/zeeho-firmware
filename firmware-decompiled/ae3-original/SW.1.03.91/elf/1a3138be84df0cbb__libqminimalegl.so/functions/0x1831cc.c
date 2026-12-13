@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 z_deflateEnd 的调用。
 // rea decompile_all
 // name: FUN_001831cc
 // address: 0x1831cc

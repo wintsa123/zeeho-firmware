@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Cor_h_X、Dot_Product 的调用。
 // rea decompile_all
 // name: Pitch_fr3_fast
 // address: 0x1075d8

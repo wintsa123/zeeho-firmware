@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: blkid_topology_get_minimum_io_size
 // address: 0x122988

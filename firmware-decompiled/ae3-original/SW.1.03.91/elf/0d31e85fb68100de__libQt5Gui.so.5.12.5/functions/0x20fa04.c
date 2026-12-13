@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 minimumWidthChanged 信号。
 // rea decompile_all
 // name: QWindow::minimumWidthChanged
 // address: 0x20fa04

@@ -1,3 +1,4 @@
+// 功能：构造 FirmInfo 对象。
 // rea decompile_all
 // name: FirmInfo::FirmInfo
 // address: 0x21bd60

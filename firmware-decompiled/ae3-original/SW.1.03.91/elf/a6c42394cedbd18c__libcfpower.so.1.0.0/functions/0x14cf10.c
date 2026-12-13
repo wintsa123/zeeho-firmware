@@ -1,3 +1,4 @@
+// 功能：PowerManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::power::PowerManager::onRpcNotify
 // address: 0x14cf10

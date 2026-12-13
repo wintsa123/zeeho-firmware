@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 returnBnepIdIndex、returnAclConnectionElement 的调用。
 // rea decompile_all
 // name: CsrBtCmBnepSwitchRoleReqHandler
 // address: 0x3fb26c

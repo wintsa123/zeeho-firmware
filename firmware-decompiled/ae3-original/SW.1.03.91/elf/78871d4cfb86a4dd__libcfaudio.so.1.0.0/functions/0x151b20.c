@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_deleter。
 // rea decompile_all
 // name: std::unique_ptr<mmi::audio::AlsaVolumeController,mmi::audio::AudioManagerService::AlsaVolumeClean>::get_deleter
 // address: 0x151b20

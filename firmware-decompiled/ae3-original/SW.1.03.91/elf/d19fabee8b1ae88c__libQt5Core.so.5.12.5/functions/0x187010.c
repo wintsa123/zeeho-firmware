@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wcsxfrm。
 // rea decompile_all
 // name: <EXTERNAL>::wcsxfrm
 // address: 0x187010

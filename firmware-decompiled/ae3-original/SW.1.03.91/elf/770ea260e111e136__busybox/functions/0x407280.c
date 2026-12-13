@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 longjmp。
 // rea decompile_all
 // name: <EXTERNAL>::longjmp
 // address: 0x407280

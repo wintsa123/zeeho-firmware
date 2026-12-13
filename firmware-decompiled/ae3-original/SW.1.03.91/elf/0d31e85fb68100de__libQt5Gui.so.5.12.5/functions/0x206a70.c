@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：设置 DesktopSettingsAware。
 // rea decompile_all
 // name: QGuiApplication::setDesktopSettingsAware
 // address: 0x206a70

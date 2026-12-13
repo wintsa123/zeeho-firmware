@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _celt_lpc，不传入参数。
 // rea decompile_all
 // name: _celt_lpc
 // address: 0x1063d0

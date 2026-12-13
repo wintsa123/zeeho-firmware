@@ -1,3 +1,4 @@
+// 功能：读取 Min。
 // rea decompile_all
 // name: getMin
 // address: 0x130ce8

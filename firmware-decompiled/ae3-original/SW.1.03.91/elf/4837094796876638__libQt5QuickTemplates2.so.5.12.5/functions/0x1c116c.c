@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBarAttached：设置 Horizontal。
 // rea decompile_all
 // name: QQuickScrollBarAttached::setHorizontal
 // address: 0x1c116c

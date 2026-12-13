@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toCaseFolded。
 // rea decompile_all
 // name: QChar::toCaseFolded
 // address: 0x186820

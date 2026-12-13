@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fdevent_subproc_setup 的调用。
 // rea decompile_all
 // name: fdevent_loop
 // address: 0x2c9998

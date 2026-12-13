@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScPairingSuccessUpdateDevice、CsrBtScResetInstData 的调用。
 // rea decompile_all
 // name: CsrBtScPairingSuccessUpdateDeviceReset
 // address: 0x3ce9b0

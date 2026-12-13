@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 PlayCarTTS。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handlePlayCarTTS
 // address: 0x14df70

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItem::geometryChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickMouseArea::geometryChanged
 // address: 0x321010

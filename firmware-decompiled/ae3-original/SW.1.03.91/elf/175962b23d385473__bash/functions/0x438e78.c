@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 delete_job。
 // rea decompile_all
 // name: FUN_00438e78
 // address: 0x438e78

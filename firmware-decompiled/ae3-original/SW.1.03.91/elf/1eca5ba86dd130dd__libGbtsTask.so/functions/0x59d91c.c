@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(param_1 + 0x20) + 6) 的值。
 // rea decompile_all
 // name: CsrSbcGetChannelMode
 // address: 0x59d91c

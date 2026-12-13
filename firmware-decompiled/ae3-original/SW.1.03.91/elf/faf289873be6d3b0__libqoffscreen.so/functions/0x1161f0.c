@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRect::contains。
 // rea decompile_all
 // name: <EXTERNAL>::QRect::contains
 // address: 0x1161f0

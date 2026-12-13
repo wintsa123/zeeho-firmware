@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_set_cmp_func、BIO_s_file 的调用。
 // rea decompile_all
 // name: SSL_add_file_cert_subjects_to_stack
 // address: 0x1f9590

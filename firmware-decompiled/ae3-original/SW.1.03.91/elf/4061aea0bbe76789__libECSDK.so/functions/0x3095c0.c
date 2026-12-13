@@ -1,3 +1,4 @@
+// 功能：SignalEvent：通知 All。
 // rea decompile_all
 // name: CarbitECSDK::SignalEvent::notifyAll
 // address: 0x3095c0

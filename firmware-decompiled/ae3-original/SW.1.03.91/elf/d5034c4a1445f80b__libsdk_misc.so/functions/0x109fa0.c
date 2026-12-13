@@ -1,3 +1,4 @@
+// 功能：调用 wait 并返回其结果。
 // rea decompile_all
 // name: android::Condition::wait
 // address: 0x109fa0

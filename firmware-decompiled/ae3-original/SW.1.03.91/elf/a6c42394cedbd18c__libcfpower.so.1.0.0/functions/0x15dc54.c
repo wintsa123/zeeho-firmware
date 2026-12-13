@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_payload 对象。
 // rea decompile_all
 // name: std::_Optional_payload<mmi::power::vehicle_power_state_t,true,true>::_Optional_payload<mmi::power::vehicle_power_state_t>
 // address: 0x15dc54

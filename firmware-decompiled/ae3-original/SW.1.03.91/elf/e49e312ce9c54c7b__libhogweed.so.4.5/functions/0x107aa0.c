@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_mpz_random，不传入参数。
 // rea decompile_all
 // name: nettle_mpz_random
 // address: 0x107aa0

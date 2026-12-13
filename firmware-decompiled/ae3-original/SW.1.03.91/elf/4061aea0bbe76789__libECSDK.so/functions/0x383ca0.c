@@ -1,3 +1,4 @@
+// 功能：构造 wstring 对象。
 // rea decompile_all
 // name: std::wstring::wstring<wchar_t*>
 // address: 0x383ca0

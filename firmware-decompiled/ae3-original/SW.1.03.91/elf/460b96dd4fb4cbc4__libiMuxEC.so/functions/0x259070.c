@@ -1,3 +1,4 @@
+// 功能：调用 PKCS5_pbe2_set_iv 并返回其结果。
 // rea decompile_all
 // name: PKCS5_pbe2_set
 // address: 0x259070

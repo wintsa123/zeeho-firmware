@@ -1,3 +1,4 @@
+// 功能：析构 __weak_ptr 对象。
 // rea decompile_all
 // name: std::__weak_ptr<mmi::bt::ClassicBtMusicManagerClient,(__gnu_cxx::_Lock_policy)2>::~__weak_ptr
 // address: 0x23c52c

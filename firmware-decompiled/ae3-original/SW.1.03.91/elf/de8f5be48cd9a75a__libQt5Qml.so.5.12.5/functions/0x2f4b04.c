@@ -1,3 +1,4 @@
+// 功能：QQmlError：设置 Description。
 // rea decompile_all
 // name: QQmlError::setDescription
 // address: 0x2f4b04

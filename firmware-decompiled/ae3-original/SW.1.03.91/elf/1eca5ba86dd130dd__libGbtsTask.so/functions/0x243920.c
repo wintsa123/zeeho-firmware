@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattStopScanProcedure，不传入参数。
 // rea decompile_all
 // name: CsrBtGattStopScanProcedure
 // address: 0x243920

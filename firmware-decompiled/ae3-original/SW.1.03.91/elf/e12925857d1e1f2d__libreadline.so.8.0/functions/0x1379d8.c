@@ -1,3 +1,4 @@
+// 功能：读取 history_range。
 // rea decompile_all
 // name: read_history_range
 // address: 0x1379d8

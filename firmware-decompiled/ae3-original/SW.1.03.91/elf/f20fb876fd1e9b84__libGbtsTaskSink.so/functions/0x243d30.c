@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdpCreateUuid16DataElement，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdpCreateUuid16DataElement
 // address: 0x243d30

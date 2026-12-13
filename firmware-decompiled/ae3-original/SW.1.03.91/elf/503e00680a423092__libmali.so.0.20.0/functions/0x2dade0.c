@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glMultiTexCoord4x。
 // rea decompile_all
 // name: FUN_002dade0
 // address: 0x2dade0

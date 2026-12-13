@@ -1,3 +1,4 @@
+// 功能：调用 DataSynchronizationBarrier 执行数据同步屏障。
 // rea decompile_all
 // name: FUN_ffffff80083f13d8
 // address: 0xffffff80083f13d8

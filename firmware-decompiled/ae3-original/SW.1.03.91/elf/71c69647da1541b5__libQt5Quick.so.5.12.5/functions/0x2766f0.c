@@ -1,3 +1,4 @@
+// 功能：发出 QSGLayer 的 updateRequested 信号。
 // rea decompile_all
 // name: QSGLayer::updateRequested
 // address: 0x2766f0

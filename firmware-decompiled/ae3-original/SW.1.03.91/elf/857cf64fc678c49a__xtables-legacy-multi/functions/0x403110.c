@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iptc_strerror。
 // rea decompile_all
 // name: <EXTERNAL>::iptc_strerror
 // address: 0x403110

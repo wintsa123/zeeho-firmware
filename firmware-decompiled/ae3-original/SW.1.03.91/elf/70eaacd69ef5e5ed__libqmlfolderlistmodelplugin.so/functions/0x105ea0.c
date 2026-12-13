@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::toLatin1_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QString::toLatin1_helper
 // address: 0x105ea0

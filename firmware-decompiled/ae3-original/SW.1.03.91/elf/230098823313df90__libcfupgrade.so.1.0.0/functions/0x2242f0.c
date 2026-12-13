@@ -1,3 +1,4 @@
+// 功能：vector：清除内容。
 // rea decompile_all
 // name: std::vector<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>,std::allocator<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>>>::clear
 // address: 0x2242f0

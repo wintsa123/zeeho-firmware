@@ -1,3 +1,4 @@
+// 功能：将调用转交给 performTimeCalibration。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::performTimeCalibration
 // address: 0x160ea0

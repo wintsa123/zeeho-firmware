@@ -1,3 +1,4 @@
+// 功能：QTextCursor：设置 位置。
 // rea decompile_all
 // name: QTextCursor::setPosition
 // address: 0x1e6330

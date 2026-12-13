@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::AsioServerHandler>>::construct<mmi::utils::AsioServerHandler,std::shared_ptr<mmi::utils::AsioRpcServer>>
 // address: 0x241834

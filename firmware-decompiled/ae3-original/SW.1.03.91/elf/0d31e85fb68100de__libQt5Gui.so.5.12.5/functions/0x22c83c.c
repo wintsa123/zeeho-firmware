@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformMenu 对象。
 // rea decompile_all
 // name: QPlatformMenu::QPlatformMenu
 // address: 0x22c83c

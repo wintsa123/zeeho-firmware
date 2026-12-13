@@ -1,3 +1,4 @@
+// 功能：将调用转交给 constrainWindowSize。
 // rea decompile_all
 // name: QPlatformWindow::constrainWindowSize
 // address: 0x1e08e0

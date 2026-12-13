@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setegid。
 // rea decompile_all
 // name: <EXTERNAL>::setegid
 // address: 0x10c280

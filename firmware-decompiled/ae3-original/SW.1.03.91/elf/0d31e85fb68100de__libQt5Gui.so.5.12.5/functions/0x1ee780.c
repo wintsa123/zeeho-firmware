@@ -1,3 +1,4 @@
+// 功能：将调用转交给 embedFont。
 // rea decompile_all
 // name: QPdfEnginePrivate::embedFont
 // address: 0x1ee780

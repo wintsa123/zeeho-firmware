@@ -1,3 +1,4 @@
+// 功能：将调用转交给 progressChanged。
 // rea decompile_all
 // name: QQmlComponent::progressChanged
 // address: 0x1b10c0

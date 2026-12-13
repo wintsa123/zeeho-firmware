@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_DisconnectRsp、fsm_16bit_run 的调用。
 // rea decompile_all
 // name: SDC_Disconnect_Indication
 // address: 0x4ba3dc

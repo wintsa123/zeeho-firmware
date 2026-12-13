@@ -1,3 +1,4 @@
+// 功能：将调用转交给 urlInterceptor。
 // rea decompile_all
 // name: QQmlEngine::urlInterceptor
 // address: 0x1ae880

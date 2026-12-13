@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlPrivate::qdeclarativeelement_destructor、QQuickShaderEffectSource 的调用。
 // rea decompile_all
 // name: FUN_002d3600
 // address: 0x2d3600

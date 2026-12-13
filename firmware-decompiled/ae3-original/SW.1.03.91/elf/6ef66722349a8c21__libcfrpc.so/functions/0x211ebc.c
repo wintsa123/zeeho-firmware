@@ -1,3 +1,4 @@
+// 功能：__weak_ptr：判断被引用对象是否已失效。
 // rea decompile_all
 // name: std::__weak_ptr<mmi::utils::ICFRpcClientListener,(__gnu_cxx::_Lock_policy)2>::expired
 // address: 0x211ebc

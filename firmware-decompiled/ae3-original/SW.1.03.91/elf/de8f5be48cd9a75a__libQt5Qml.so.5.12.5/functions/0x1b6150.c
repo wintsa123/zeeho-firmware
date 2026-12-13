@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolvedCompositeSingletons，不传入参数。
 // rea decompile_all
 // name: QQmlImports::resolvedCompositeSingletons
 // address: 0x1b6150

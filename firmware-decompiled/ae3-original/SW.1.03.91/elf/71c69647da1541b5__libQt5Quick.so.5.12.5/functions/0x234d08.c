@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::tr、QQmlCustomParser::error 的调用。
 // rea decompile_all
 // name: FUN_00234d08
 // address: 0x234d08

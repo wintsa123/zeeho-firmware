@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImageBase 的 sourceChanged 信号。
 // rea decompile_all
 // name: QQuickImageBase::sourceChanged
 // address: 0x31a200

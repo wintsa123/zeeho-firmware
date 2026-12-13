@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::__detail::_Hash_node<std::pair<unsigned_int_const,bool>,false>>
 // address: 0x231f60

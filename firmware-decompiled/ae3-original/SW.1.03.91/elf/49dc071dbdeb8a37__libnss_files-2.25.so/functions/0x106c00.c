@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nss_netgroup_parseline。
 // rea decompile_all
 // name: _nss_files_getnetgrent_r
 // address: 0x106c00

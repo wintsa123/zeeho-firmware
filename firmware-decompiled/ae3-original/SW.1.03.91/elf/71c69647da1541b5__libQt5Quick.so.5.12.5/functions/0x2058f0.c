@@ -1,3 +1,4 @@
+// 功能：QQuickPropertyChanges：移除 Property。
 // rea decompile_all
 // name: QQuickPropertyChanges::removeProperty
 // address: 0x2058f0

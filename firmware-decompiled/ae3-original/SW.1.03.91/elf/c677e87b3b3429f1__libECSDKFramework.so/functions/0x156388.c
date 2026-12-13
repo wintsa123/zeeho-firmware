@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 AudioData 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::onAudioData
 // address: 0x156388

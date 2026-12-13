@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PBE_find。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PBE_find
 // address: 0x41bd50

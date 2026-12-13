@@ -1,3 +1,4 @@
+// 功能：发出 QStyleHints 的 cursorFlashTimeChanged 信号。
 // rea decompile_all
 // name: QStyleHints::cursorFlashTimeChanged
 // address: 0x3d5e50

@@ -1,3 +1,4 @@
+// 功能：QPixmap：设置 DevicePixelRatio。
 // rea decompile_all
 // name: QPixmap::setDevicePixelRatio
 // address: 0x252288

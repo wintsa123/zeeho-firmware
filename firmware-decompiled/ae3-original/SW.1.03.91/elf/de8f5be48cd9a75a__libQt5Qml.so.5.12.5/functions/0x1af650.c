@@ -1,3 +1,4 @@
+// 功能：将调用转交给 speciesConstructor。
 // rea decompile_all
 // name: QV4::Object::speciesConstructor
 // address: 0x1af650

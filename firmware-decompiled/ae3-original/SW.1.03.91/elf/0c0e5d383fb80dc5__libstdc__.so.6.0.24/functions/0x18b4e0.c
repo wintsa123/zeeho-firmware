@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 bindtextdomain。
 // rea decompile_all
 // name: <EXTERNAL>::bindtextdomain
 // address: 0x18b4e0

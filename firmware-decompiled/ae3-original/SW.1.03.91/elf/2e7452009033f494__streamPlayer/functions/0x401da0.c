@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CenterAlignment、awstreamplayer::AWStreamPlayer::create 的调用。
 // rea decompile_all
 // name: decodeStreamFile
 // address: 0x401da0

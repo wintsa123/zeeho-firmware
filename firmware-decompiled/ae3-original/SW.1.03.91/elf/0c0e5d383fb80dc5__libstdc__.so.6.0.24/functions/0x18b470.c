@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_throw_bad_array_new_length，不传入参数。
 // rea decompile_all
 // name: __cxa_throw_bad_array_new_length
 // address: 0x18b470

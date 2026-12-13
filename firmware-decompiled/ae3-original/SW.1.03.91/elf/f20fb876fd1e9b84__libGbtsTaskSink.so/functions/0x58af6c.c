@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrCmnListIterate 的调用。
 // rea decompile_all
 // name: CsrBtGattParamConnUpdateResHandler
 // address: 0x58af6c

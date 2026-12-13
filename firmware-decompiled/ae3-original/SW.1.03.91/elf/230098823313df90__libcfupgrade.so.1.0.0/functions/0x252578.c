@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x10 处的字段。
 // rea decompile_all
 // name: std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_begin
 // address: 0x252578

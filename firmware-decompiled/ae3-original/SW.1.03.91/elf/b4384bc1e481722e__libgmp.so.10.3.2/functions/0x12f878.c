@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_hgcd_step、__gmpn_hgcd_reduce 的调用。
 // rea decompile_all
 // name: __gmpn_hgcd_appr
 // address: 0x12f878

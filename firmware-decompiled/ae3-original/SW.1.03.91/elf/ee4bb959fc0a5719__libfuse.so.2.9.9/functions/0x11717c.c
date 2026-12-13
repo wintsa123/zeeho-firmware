@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_remove_signal_handlers、fuse_session_destroy 的调用。
 // rea decompile_all
 // name: cuse_lowlevel_teardown
 // address: 0x11717c

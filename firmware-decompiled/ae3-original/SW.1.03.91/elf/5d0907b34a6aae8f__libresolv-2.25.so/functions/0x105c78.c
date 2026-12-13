@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __res_hostalias 的调用。
 // rea decompile_all
 // name: __hostalias
 // address: 0x105c78

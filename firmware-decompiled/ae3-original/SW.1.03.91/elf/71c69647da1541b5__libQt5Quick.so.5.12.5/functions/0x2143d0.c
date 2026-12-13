@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_gl_read_framebuffer。
 // rea decompile_all
 // name: <EXTERNAL>::qt_gl_read_framebuffer
 // address: 0x2143d0

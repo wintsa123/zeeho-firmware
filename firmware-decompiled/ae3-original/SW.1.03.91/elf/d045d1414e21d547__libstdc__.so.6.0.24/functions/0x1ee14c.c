@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_data 的调用。
 // rea decompile_all
 // name: std::string::_M_rep
 // address: 0x1ee14c

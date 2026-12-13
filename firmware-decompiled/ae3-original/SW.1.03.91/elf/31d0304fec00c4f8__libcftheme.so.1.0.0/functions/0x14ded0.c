@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changeTheme。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::changeTheme
 // address: 0x14ded0

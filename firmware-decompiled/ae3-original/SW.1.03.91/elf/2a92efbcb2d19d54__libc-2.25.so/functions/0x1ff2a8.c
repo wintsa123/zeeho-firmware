@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_find_dso_for_object、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: FUN_001ff2a8
 // address: 0x1ff2a8

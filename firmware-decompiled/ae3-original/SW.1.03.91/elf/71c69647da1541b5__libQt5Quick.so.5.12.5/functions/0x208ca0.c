@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 TextMargin。
 // rea decompile_all
 // name: QQuickTextEdit::setTextMargin
 // address: 0x208ca0

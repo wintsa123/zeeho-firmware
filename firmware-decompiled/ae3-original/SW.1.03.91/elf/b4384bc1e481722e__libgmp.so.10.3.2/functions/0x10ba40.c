@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmp_randseed，不传入参数。
 // rea decompile_all
 // name: __gmp_randseed
 // address: 0x10ba40

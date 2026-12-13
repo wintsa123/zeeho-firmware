@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmReadRemoteFeaturesReq 消息。
 // rea decompile_all
 // name: CsrBtCmReadRemoteFeaturesReqDes
 // address: 0x436c30

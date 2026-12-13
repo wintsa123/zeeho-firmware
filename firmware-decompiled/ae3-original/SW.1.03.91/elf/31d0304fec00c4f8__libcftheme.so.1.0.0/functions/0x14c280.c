@@ -1,3 +1,4 @@
+// 功能：构造 __shared_ptr 对象。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::theme::ThemeRpcClientListener,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<mmi::theme::ThemeRpcClientListener>,mmi::theme::ThemeManager*>
 // address: 0x14c280

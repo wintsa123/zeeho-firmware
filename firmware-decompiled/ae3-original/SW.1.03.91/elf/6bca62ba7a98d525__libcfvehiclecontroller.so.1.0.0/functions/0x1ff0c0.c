@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 QuickGearSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyQuickGearSettingChanged
 // address: 0x1ff0c0

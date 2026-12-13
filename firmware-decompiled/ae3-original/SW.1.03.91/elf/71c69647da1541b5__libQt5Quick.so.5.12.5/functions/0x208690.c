@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveChanged。
 // rea decompile_all
 // name: QQuickBasePositioner::moveChanged
 // address: 0x208690

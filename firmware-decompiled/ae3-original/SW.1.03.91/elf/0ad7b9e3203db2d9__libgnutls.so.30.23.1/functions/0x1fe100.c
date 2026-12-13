@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_import。
 // rea decompile_all
 // name: FUN_001fe100
 // address: 0x1fe100

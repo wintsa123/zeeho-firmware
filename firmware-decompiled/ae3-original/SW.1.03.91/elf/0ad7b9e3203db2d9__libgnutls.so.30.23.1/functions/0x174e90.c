@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_certificate_get_ocsp_expiration
 // address: 0x174e90

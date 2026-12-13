@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xffffffff。
 // rea decompile_all
 // name: std::numeric_limits<unsigned_int>::max
 // address: 0x204758

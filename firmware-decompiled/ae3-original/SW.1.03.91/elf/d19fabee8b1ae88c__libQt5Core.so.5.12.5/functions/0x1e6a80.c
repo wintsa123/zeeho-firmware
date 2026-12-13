@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e86d8、FUN_001e6a04。
 // rea decompile_all
 // name: QLocale::toUInt
 // address: 0x1e6a80

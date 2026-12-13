@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 localeChanged 信号。
 // rea decompile_all
 // name: QQuickControl::localeChanged
 // address: 0x1dbb0c

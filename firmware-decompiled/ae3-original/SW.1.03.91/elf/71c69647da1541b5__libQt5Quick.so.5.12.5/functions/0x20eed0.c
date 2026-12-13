@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：重置 Top。
 // rea decompile_all
 // name: QQuickAnchors::resetTop
 // address: 0x20eed0

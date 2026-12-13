@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0xd8) 的值。
 // rea decompile_all
 // name: QProcess::processChannelMode
 // address: 0x2802bc

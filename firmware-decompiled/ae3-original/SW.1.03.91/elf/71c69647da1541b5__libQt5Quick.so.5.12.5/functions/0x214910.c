@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectableChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::selectableChanged
 // address: 0x214910

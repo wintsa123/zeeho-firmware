@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 deflateEnd、close 的调用。
 // rea decompile_all
 // name: gzclose_w
 // address: 0x10c958

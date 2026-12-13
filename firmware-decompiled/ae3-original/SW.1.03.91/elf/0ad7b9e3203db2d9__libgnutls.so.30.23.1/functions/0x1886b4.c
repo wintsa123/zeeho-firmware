@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00181e7c。
 // rea decompile_all
 // name: gnutls_x509_crl_get_signature_algorithm
 // address: 0x1886b4

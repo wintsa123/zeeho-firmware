@@ -1,3 +1,4 @@
+// 功能：调用 Vp9ProcessHeaders 并返回其结果。
 // rea decompile_all
 // name: Vp9ProcessHeaders
 // address: 0x104da0

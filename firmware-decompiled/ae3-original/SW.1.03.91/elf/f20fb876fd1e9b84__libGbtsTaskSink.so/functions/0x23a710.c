@@ -1,3 +1,4 @@
+// 功能：将调用转交给 print_hex，不传入参数。
 // rea decompile_all
 // name: print_hex
 // address: 0x23a710

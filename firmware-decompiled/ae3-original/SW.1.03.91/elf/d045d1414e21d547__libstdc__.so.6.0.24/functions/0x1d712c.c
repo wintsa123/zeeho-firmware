@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: __gnu_debug::_Error_formatter::_M_print_string
 // address: 0x1d712c

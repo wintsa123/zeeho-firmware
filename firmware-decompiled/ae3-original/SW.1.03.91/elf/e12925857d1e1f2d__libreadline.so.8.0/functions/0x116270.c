@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_print_prefix_color，不传入参数。
 // rea decompile_all
 // name: _rl_print_prefix_color
 // address: 0x116270

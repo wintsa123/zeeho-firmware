@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gpg_err_set_errno 的调用。
 // rea decompile_all
 // name: gcry_calloc_secure
 // address: 0x10d9e4

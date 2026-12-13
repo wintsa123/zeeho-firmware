@@ -1,3 +1,4 @@
+// 功能：构造 read_secure_connections_host_support 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_read_secure_connections_host_support
 // address: 0x4fef3c

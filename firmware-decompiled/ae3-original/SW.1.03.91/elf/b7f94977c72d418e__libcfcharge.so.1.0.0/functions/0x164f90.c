@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointer_to。
 // rea decompile_all
 // name: std::pointer_traits<char_const*>::pointer_to
 // address: 0x164f90

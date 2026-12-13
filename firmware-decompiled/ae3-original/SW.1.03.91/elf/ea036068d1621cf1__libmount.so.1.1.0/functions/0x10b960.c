@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_unlock_file，不传入参数。
 // rea decompile_all
 // name: mnt_unlock_file
 // address: 0x10b960

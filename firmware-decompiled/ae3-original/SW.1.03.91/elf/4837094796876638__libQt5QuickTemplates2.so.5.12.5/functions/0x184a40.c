@@ -1,3 +1,4 @@
+// 功能：QQuickButtonGroup：设置 CheckState。
 // rea decompile_all
 // name: QQuickButtonGroup::setCheckState
 // address: 0x184a40

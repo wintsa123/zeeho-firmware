@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sp、wp 的调用。
 // rea decompile_all
 // name: android::Thread::_threadLoop
 // address: 0x1123a4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 iVar12 分派处理分支。
 // rea decompile_all
 // name: printf_fetchargs
 // address: 0x1048f8

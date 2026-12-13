@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001c67dc。
 // rea decompile_all
 // name: QQuickSpinBox::decrease
 // address: 0x1c6808

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGridLayoutEngine::rowStretchFactor。
 // rea decompile_all
 // name: FUN_00385470
 // address: 0x385470

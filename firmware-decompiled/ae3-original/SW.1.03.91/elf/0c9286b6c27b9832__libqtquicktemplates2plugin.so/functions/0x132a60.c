@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwitch::mirrorChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwitch::mirrorChange
 // address: 0x132a60

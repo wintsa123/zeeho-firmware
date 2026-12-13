@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY2PKCS8、i2d_PKCS8_PRIV_KEY_INFO 的调用。
 // rea decompile_all
 // name: i2d_PrivateKey
 // address: 0x2bfa48

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 4) 的值。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::alignment
 // address: 0x3be9a0

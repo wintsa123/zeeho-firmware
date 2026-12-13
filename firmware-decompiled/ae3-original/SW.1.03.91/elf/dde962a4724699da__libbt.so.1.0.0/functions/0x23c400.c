@@ -1,3 +1,4 @@
+// 功能：构造 ClassicBtMusicRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicRpcClientListener::ClassicBtMusicRpcClientListener
 // address: 0x23c400

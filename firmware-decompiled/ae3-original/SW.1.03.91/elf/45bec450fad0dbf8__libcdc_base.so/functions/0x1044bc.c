@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcGetConfigParamterInt 的调用。
 // rea decompile_all
 // name: CdcMallocCheckFlag
 // address: 0x1044bc

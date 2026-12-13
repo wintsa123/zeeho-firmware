@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IsLocalDomain 的调用。
 // rea decompile_all
 // name: mDNSCoreHaveAdvertisedMulticastServices
 // address: 0x299de8

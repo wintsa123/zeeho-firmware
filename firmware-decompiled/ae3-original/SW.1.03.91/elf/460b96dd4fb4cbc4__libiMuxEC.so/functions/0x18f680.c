@@ -1,3 +1,4 @@
+// 功能：调用 ECDSA_OpenSSL 并返回其结果。
 // rea decompile_all
 // name: ECDSA_OpenSSL
 // address: 0x18f680

@@ -1,3 +1,4 @@
+// 功能：启动 GetConfiguration。
 // rea decompile_all
 // name: startGetConfiguration
 // address: 0x2d5ea4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_year，不传入参数。
 // rea decompile_all
 // name: std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get_year
 // address: 0x19a3a0

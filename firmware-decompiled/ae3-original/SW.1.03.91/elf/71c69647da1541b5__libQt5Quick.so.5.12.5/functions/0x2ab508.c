@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickAnchors::metaObject
 // address: 0x2ab508

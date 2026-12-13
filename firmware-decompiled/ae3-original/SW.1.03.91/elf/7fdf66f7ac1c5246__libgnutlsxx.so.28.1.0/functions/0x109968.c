@@ -1,3 +1,4 @@
+// 功能：session：发送 appropriate_alert。
 // rea decompile_all
 // name: gnutls::session::send_appropriate_alert
 // address: 0x109968

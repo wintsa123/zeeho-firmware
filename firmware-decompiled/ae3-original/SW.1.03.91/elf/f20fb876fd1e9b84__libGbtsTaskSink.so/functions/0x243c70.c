@@ -1,3 +1,4 @@
+// 功能：处理 PacAuthenticateInd。
 // rea decompile_all
 // name: handlePacAuthenticateInd
 // address: 0x243c70

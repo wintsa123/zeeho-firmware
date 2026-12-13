@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeProvider：创建 VariantFromJsObject。
 // rea decompile_all
 // name: QQmlValueTypeProvider::createVariantFromJsObject
 // address: 0x1b3cb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CameraManager::isOviewEnable、V4L2CameraDevice::releasePreviewFrame 的调用。
 // rea decompile_all
 // name: android::CameraHardware::releaseRecordingFrame
 // address: 0x13d4e4

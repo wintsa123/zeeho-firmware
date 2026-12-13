@@ -1,3 +1,4 @@
+// 功能：读取 file_szie。
 // rea decompile_all
 // name: get_file_szie
 // address: 0x35dde0

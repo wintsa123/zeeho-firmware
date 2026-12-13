@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_strerror_l，不传入参数。
 // rea decompile_all
 // name: nl_strerror_l
 // address: 0x1080a0

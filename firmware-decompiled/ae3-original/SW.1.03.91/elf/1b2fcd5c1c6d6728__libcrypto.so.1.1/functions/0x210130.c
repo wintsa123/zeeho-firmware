@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CONF_parse_list、ERR_put_error 的调用。
 // rea decompile_all
 // name: ENGINE_set_default_string
 // address: 0x210130

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 NETSCAPE_SPKI_get_pubkey。
 // rea decompile_all
 // name: <EXTERNAL>::NETSCAPE_SPKI_get_pubkey
 // address: 0x41af70

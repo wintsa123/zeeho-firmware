@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_rwlock_wrlock、__errno_location 的调用。
 // rea decompile_all
 // name: nl_cache_mngt_unregister
 // address: 0x10eb6c

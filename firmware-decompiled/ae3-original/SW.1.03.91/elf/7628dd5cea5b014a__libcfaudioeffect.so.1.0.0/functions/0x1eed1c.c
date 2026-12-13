@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::ifstream::ifstream、std::ifstream::is_open 的调用。
 // rea decompile_all
 // name: CRC32::calculateFile
 // address: 0x1eed1c

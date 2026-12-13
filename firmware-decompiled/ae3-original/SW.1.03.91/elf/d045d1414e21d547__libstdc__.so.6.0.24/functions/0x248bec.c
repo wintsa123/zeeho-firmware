@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b19bc、FUN_0021723c。
 // rea decompile_all
 // name: std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::do_get
 // address: 0x248bec

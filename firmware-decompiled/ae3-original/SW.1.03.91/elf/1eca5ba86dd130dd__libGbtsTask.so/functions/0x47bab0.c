@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfSetEchoAndNoiseCfm 消息。
 // rea decompile_all
 // name: CsrBtHfSetEchoAndNoiseCfmSer
 // address: 0x47bab0

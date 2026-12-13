@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_create_cipher_list，不传入参数。
 // rea decompile_all
 // name: ssl_create_cipher_list
 // address: 0x1985f0

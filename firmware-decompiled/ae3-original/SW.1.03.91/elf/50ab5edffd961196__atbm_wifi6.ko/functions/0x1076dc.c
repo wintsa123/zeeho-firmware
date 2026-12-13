@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__init_waitqueue_head 的调用。
 // rea decompile_all
 // name: FUN_001076dc
 // address: 0x1076dc

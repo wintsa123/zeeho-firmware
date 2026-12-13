@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inflateResetKeep，不传入参数。
 // rea decompile_all
 // name: inflateResetKeep
 // address: 0x1020d0

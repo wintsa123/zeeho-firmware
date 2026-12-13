@@ -1,3 +1,4 @@
+// 功能：调用 FramerateEstimaterGetFramerate 并返回其结果。
 // rea decompile_all
 // name: FramerateEstimaterGetFramerate
 // address: 0x107030

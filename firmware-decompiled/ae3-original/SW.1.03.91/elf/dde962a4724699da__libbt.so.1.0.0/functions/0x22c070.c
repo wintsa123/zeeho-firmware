@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_is_engaged。
 // rea decompile_all
 // name: std::_Optional_base<mmi::bt::MusicInfo>::_M_is_engaged
 // address: 0x22c070

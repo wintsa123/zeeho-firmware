@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompDestroy 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompDestroy
 // address: 0x107840

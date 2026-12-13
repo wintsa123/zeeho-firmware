@@ -1,3 +1,4 @@
+// 功能：将调用转交给 h265WriteAddr，不传入参数。
 // rea decompile_all
 // name: h265WriteAddr
 // address: 0x105ee0

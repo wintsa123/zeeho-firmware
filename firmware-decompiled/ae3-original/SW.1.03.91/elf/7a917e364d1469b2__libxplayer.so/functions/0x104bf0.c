@@ -1,3 +1,4 @@
+// 功能：调用 XPlayerStart 并返回其结果。
 // rea decompile_all
 // name: XPlayerStart
 // address: 0x104bf0

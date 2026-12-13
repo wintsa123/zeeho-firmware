@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEglFSDeviceIntegration::platformInit、open64 的调用。
 // rea decompile_all
 // name: FUN_00102e8c
 // address: 0x102e8c

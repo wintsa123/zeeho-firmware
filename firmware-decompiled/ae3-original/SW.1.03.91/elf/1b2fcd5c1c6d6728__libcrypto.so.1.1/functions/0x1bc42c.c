@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strdup、OPENSSL_init_crypto 的调用。
 // rea decompile_all
 // name: OPENSSL_config
 // address: 0x1bc42c

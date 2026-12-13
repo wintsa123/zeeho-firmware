@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_cert_set0_chain，不传入参数。
 // rea decompile_all
 // name: ssl_cert_set0_chain
 // address: 0x18f520

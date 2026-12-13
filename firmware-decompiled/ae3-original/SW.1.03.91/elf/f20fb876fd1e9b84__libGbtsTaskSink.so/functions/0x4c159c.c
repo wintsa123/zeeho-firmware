@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hfp_msbc_is_init 的调用。
 // rea decompile_all
 // name: dm_sync_acl_ready
 // address: 0x4c159c

@@ -1,3 +1,4 @@
+// 功能：构造 _Invoker 对象。
 // rea decompile_all
 // name: std::thread::_Invoker<std::tuple<void(mmi::boot_animation::BootAnimationService::*)(),mmi::boot_animation::BootAnimationService*>>::_Invoker
 // address: 0x147650

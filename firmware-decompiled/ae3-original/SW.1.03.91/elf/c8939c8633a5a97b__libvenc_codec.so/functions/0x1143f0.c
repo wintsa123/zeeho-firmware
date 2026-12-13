@@ -1,3 +1,4 @@
+// 功能：写入 exif_IFD。
 // rea decompile_all
 // name: write_exif_IFD
 // address: 0x1143f0

@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::accCrsCtrlStsChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063e4b0
 // address: 0x63e4b0

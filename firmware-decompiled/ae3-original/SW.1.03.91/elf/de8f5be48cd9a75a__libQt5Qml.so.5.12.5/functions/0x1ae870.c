@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qBadAlloc。
 // rea decompile_all
 // name: <EXTERNAL>::qBadAlloc
 // address: 0x1ae870

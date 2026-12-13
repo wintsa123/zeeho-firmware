@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickTransition::animations
 // address: 0x23a1a8

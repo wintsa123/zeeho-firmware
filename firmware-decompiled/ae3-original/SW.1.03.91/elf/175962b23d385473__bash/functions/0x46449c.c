@@ -1,3 +1,4 @@
+// 功能：设置 working_directory。
 // rea decompile_all
 // name: set_working_directory
 // address: 0x46449c

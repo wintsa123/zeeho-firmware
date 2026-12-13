@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Value::asString_abi_cxx11_、Value::asBool 的调用。
 // rea decompile_all
 // name: Json::StreamWriterBuilder::newStreamWriter
 // address: 0x1e6020

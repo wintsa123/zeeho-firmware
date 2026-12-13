@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strstreambuf::pcount。
 // rea decompile_all
 // name: std::ostrstream::pcount
 // address: 0x1bd248

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_CONTROLLER_READY_NTF_T 消息。
 // rea decompile_all
 // name: DM_CONTROLLER_READY_NTF_TSer
 // address: 0x4537cc

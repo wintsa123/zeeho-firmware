@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaEnum::valueToKeys。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaEnum::valueToKeys
 // address: 0x1dfec0

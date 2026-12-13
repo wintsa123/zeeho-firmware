@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::upgrade::UpgradeService::parseUpgradeJsonFile。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::upgrade::UpgradeService::parseUpgradeJsonFile
 // address: 0x40aa70

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 config_read_file。
 // rea decompile_all
 // name: <EXTERNAL>::config_read_file
 // address: 0x403130

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4H263GetPicSize。
 // rea decompile_all
 // name: Mp4H263GetPicSize
 // address: 0x1037a0

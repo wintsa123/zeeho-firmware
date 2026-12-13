@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：绘制 Polygon。
 // rea decompile_all
 // name: QPdfEngine::drawPolygon
 // address: 0x34e650

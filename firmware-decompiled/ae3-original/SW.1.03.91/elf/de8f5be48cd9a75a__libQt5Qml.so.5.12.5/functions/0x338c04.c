@@ -1,3 +1,4 @@
+// 功能：发出 QQmlInstantiator 的 activeChanged 信号。
 // rea decompile_all
 // name: QQmlInstantiator::activeChanged
 // address: 0x338c04

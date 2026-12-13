@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_find_ellipse_coords。
 // rea decompile_all
 // name: qt_find_ellipse_coords
 // address: 0x1e83a0

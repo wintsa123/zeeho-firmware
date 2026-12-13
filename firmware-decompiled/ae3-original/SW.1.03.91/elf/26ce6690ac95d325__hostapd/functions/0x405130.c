@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_cmp。
 // rea decompile_all
 // name: <EXTERNAL>::BN_cmp
 // address: 0x405130

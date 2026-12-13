@@ -1,3 +1,4 @@
+// 功能：析构 shared_lock 对象。
 // rea decompile_all
 // name: std::shared_lock<std::shared_mutex>::~shared_lock
 // address: 0x184e90

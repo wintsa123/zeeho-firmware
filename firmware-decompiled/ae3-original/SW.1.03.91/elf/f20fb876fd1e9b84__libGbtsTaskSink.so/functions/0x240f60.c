@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrSbcCalcBitPool，不传入参数。
 // rea decompile_all
 // name: CsrSbcCalcBitPool
 // address: 0x240f60

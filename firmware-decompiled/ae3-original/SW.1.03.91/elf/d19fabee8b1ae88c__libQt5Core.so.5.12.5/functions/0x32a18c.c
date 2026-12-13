@@ -1,3 +1,4 @@
+// 功能：QXmlUtils：判断是否为 PublicID。
 // rea decompile_all
 // name: QXmlUtils::isPublicID
 // address: 0x32a18c

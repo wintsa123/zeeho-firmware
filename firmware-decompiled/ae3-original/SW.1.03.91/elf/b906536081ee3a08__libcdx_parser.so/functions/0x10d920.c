@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ReleaseStreamInfo。
 // rea decompile_all
 // name: ReleaseStreamInfo
 // address: 0x10d920

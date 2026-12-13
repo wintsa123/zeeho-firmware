@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_delete_structure。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_delete_structure
 // address: 0x131280

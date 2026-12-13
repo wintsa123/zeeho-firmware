@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentsSize。
 // rea decompile_all
 // name: QQuickPaintedItem::contentsSize
 // address: 0x205ba0

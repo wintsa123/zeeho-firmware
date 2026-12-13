@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focalX。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::focalX
 // address: 0x1107f0

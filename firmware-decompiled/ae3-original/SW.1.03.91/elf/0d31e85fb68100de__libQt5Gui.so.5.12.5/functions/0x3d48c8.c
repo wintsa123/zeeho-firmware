@@ -1,3 +1,4 @@
+// 功能：QAccessibleCache：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QAccessibleCache::metaObject
 // address: 0x3d48c8

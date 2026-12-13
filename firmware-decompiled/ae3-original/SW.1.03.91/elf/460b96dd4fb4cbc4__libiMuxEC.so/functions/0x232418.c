@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc_locked、ERR_put_error 的调用。
 // rea decompile_all
 // name: RSA_memory_lock
 // address: 0x232418

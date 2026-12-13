@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_buffer_init_realloc。
 // rea decompile_all
 // name: nettle_buffer_init
 // address: 0x10be7c

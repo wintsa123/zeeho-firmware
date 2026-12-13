@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00111ab8。
 // rea decompile_all
 // name: fuse_lowlevel_notify_poll
 // address: 0x1146f0

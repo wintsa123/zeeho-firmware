@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_langinfo。
 // rea decompile_all
 // name: <EXTERNAL>::nl_langinfo
 // address: 0x1042a0

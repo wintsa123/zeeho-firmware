@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeUnlockSmQueueReq 消息。
 // rea decompile_all
 // name: CsrBtCmLeUnlockSmQueueReqSer
 // address: 0x4433b4

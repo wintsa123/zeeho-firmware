@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002ff858、FUN_003002fc。
 // rea decompile_all
 // name: QQmlTypeNameCache::add
 // address: 0x2ff314

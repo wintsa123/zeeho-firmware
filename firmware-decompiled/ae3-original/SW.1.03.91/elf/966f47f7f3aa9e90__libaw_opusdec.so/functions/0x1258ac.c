@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_ana_filt_bank_1、silk_lin2log 的调用。
 // rea decompile_all
 // name: FUN_001258ac
 // address: 0x1258ac

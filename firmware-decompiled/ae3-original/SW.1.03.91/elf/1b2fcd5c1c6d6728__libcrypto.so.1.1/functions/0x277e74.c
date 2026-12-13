@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_REQ_get0_signature
 // address: 0x277e74

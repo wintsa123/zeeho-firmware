@@ -1,3 +1,4 @@
+// 功能：QQuickImplicitSizeItem：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickImplicitSizeItem::metaObject
 // address: 0x335ef4

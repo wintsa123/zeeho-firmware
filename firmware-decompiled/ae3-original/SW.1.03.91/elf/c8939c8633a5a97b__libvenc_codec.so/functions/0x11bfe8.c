@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x1820 处的操作。
 // rea decompile_all
 // name: h264_update_frameRate
 // address: 0x11bfe8

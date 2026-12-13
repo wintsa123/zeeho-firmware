@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_RemoveElem。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_RemoveElem
 // address: 0x1e45b0

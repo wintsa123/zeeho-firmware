@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_next 的调用。
 // rea decompile_all
 // name: std::__detail::_Node_iterator_base<std::pair<cfcp_adv_channel_t_const,unsigned_long>,false>::_M_incr
 // address: 0x1fff18

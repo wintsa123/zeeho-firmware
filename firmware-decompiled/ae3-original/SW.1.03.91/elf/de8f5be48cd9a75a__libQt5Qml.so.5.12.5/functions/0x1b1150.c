@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyCache。
 // rea decompile_all
 // name: QQmlMetaType::propertyCache
 // address: 0x1b1150

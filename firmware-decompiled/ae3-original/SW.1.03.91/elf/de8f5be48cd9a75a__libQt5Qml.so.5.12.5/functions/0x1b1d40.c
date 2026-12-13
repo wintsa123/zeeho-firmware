@@ -1,3 +1,4 @@
+// 功能：QQmlTimer：设置 Repeating。
 // rea decompile_all
 // name: QQmlTimer::setRepeating
 // address: 0x1b1d40

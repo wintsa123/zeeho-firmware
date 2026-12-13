@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::QObjectWrapper::wrap 的调用。
 // rea decompile_all
 // name: FUN_0032b2d4
 // address: 0x32b2d4

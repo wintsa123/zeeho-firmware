@@ -1,3 +1,4 @@
+// 功能：android：打开 LogFile。
 // rea decompile_all
 // name: android::openLogFile
 // address: 0x401ea0

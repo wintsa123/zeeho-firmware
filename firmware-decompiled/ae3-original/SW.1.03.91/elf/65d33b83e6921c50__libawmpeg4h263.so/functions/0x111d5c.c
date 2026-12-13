@@ -1,3 +1,4 @@
+// 功能：读取 DCdiff。
 // rea decompile_all
 // name: getDCdiff
 // address: 0x111d5c

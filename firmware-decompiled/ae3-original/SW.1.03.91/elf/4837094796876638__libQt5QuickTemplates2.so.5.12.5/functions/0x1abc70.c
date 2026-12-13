@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlObjectModel::move。
 // rea decompile_all
 // name: QQuickMenuPrivate::moveItem
 // address: 0x1abc70

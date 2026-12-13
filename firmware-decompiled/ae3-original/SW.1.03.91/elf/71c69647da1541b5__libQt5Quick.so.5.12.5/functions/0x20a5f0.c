@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leaveGeometryNode。
 // rea decompile_all
 // name: QSGNodeUpdater::leaveGeometryNode
 // address: 0x20a5f0

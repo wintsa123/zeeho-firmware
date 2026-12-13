@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_use_count 的调用。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::_M_unique
 // address: 0x285398

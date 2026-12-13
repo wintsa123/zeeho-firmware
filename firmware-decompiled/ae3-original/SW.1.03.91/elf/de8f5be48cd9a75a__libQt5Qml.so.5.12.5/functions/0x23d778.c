@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c05cc。
 // rea decompile_all
 // name: QV4::Value::as<QV4::String>
 // address: 0x23d778

@@ -1,3 +1,4 @@
+// 功能：析构 ECCustomManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::~ECCustomManager
 // address: 0x2432a0

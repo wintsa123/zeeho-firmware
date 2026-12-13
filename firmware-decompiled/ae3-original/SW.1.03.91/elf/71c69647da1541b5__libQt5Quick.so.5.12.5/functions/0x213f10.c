@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeFocusOnTabChanged。
 // rea decompile_all
 // name: QQuickItem::activeFocusOnTabChanged
 // address: 0x213f10

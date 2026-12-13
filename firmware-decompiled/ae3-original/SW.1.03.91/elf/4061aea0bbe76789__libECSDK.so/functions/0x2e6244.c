@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libusb_get_device2、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_002e6244
 // address: 0x2e6244

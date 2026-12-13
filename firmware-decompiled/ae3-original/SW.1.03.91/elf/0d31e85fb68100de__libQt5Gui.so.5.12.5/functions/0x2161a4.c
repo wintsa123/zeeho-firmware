@@ -1,3 +1,4 @@
+// 功能：QClipboard：设置 Pixmap。
 // rea decompile_all
 // name: QClipboard::setPixmap
 // address: 0x2161a4

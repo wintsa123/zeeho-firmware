@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __kfifo_in，不传入参数。
 // rea decompile_all
 // name: __kfifo_in
 // address: 0x240ff0

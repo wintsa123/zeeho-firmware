@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidateSceneGraph。
 // rea decompile_all
 // name: QQuickImage::invalidateSceneGraph
 // address: 0x215f30

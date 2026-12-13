@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BitStreamWriteOffset。
 // rea decompile_all
 // name: <EXTERNAL>::BitStreamWriteOffset
 // address: 0x105a90

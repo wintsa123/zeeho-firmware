@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkAllocateMemory。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkAllocateMemory
 // address: 0x1e4440

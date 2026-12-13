@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::power::IPowerObserver>,std::allocator<std::weak_ptr<mmi::power::IPowerObserver>>>::_Vector_impl::_Vector_impl
 // address: 0x15c8a8

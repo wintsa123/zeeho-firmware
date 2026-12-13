@@ -1,3 +1,4 @@
+// 功能：QFutureWatcherBase：设置 PendingResultsLimit。
 // rea decompile_all
 // name: QFutureWatcherBase::setPendingResultsLimit
 // address: 0x1acbfc

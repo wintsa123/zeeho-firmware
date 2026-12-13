@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 make_builtin_argv、base_pathname 的调用。
 // rea decompile_all
 // name: finfo_builtin
 // address: 0x10150c

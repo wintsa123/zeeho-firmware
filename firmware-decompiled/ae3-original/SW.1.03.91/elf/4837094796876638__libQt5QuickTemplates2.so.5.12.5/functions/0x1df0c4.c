@@ -1,3 +1,4 @@
+// 功能：发出 QQuickLabel 的 implicitBackgroundWidthChanged 信号。
 // rea decompile_all
 // name: QQuickLabel::implicitBackgroundWidthChanged
 // address: 0x1df0c4

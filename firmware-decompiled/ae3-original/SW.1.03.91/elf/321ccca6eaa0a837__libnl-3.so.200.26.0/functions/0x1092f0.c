@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x14 的值。
 // rea decompile_all
 // name: nl_addr_get_binary_addr
 // address: 0x1092f0

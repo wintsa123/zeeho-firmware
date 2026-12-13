@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 SeatInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleSeatInfo
 // address: 0x1b2f10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nl_cache_alloc 的调用。
 // rea decompile_all
 // name: rtnl_class_alloc_cache
 // address: 0x11f5d0

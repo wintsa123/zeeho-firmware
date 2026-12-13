@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::move_iterator<std::vector<unsigned_char,std::allocator<unsigned_char>>*>>
 // address: 0x2286e0

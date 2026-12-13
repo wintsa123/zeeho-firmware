@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemView::headerItemChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0034b3d8
 // address: 0x34b3d8

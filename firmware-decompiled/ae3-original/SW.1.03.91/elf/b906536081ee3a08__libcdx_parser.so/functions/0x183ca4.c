@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ebml_read_element_id、ebml_read_element_length 的调用。
 // rea decompile_all
 // name: ebml_read_ascii
 // address: 0x183ca4

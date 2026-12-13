@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free 的调用。
 // rea decompile_all
 // name: libusb_free_bos_descriptor
 // address: 0x107218

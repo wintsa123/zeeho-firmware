@@ -1,3 +1,4 @@
+// 功能：将调用转交给 read。
 // rea decompile_all
 // name: QImageReader::read
 // address: 0x1e40b0

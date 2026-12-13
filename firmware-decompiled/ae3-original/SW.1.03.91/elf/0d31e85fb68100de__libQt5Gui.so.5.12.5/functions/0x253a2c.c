@@ -1,3 +1,4 @@
+// 功能：QPixmapCache：设置 CacheLimit。
 // rea decompile_all
 // name: QPixmapCache::setCacheLimit
 // address: 0x253a2c

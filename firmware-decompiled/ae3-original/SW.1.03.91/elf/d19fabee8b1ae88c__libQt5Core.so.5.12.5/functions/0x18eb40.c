@@ -1,3 +1,4 @@
+// 功能：将调用转交给 country。
 // rea decompile_all
 // name: QLocale::country
 // address: 0x18eb40

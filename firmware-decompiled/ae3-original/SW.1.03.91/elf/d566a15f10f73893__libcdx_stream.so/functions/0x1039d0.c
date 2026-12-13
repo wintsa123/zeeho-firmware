@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CacheManagerReset。
 // rea decompile_all
 // name: CacheManagerReset
 // address: 0x1039d0

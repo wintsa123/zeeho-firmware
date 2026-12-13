@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (int)param_1 分派处理分支。
 // rea decompile_all
 // name: FUN_009aa6c0
 // address: 0x9aa6c0

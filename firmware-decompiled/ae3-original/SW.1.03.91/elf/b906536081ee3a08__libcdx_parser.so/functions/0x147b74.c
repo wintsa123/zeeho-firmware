@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamAttribute、GetNextChunk 的调用。
 // rea decompile_all
 // name: AVIReaderOpenFile
 // address: 0x147b74

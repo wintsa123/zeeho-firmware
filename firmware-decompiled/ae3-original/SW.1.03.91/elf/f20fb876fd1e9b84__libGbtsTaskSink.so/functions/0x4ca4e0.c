@@ -1,3 +1,4 @@
+// 功能：处理 hci_cc_application。
 // rea decompile_all
 // name: handle_hci_cc_application
 // address: 0x4ca4e0

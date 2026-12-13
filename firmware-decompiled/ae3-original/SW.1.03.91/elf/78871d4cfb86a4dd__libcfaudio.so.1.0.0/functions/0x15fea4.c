@@ -1,3 +1,4 @@
+// 功能：构造 AudioCPListener 对象。
 // rea decompile_all
 // name: mmi::audio::AudioCPListener::AudioCPListener
 // address: 0x15fea4

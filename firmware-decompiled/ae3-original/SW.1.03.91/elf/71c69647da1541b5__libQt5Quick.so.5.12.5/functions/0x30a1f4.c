@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextInput::textChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0030a1f4
 // address: 0x30a1f4

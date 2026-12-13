@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindowSystemInterface::handleTabletEnterProximityEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QWindowSystemInterface::handleTabletEnterProximityEvent
 // address: 0x1040d0

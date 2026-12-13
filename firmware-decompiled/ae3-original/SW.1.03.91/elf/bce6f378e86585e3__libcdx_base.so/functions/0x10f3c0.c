@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxMessageGetMeta、CdxMetaClear 的调用。
 // rea decompile_all
 // name: e843419@0015_0000011c_938
 // address: 0x10f3c0

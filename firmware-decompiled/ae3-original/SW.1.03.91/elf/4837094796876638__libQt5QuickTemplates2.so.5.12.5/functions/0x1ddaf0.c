@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBox 的 reset 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBox::reset
 // address: 0x1ddaf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualizeChangesPrepare。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::visualizeChangesPrepare
 // address: 0x211f00

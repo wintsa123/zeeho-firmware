@@ -1,3 +1,4 @@
+// 功能：将调用转交给 waddch，不传入参数。
 // rea decompile_all
 // name: waddch
 // address: 0x112e40

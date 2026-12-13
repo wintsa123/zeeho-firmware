@@ -1,3 +1,4 @@
+// 功能：将调用转交给 childMouseEventFilter。
 // rea decompile_all
 // name: QQuickItem::childMouseEventFilter
 // address: 0x215bb0

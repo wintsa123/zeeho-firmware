@@ -1,3 +1,4 @@
+// 功能：将调用转交给 TXT_DB_free。
 // rea decompile_all
 // name: TXT_DB_free
 // address: 0x197db0

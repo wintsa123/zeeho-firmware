@@ -1,3 +1,4 @@
+// 功能：设置 item_opts。
 // rea decompile_all
 // name: set_item_opts
 // address: 0x102050

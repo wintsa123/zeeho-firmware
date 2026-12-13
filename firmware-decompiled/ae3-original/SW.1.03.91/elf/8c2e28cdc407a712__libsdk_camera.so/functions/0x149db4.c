@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：禁用 VideoRecording。
 // rea decompile_all
 // name: android::CallbackNotifier::disableVideoRecording
 // address: 0x149db4

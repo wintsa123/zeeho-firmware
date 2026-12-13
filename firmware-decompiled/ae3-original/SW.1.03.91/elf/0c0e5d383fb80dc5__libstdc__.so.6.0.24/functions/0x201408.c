@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *param_2 + 0x68 处的函数指针间接调用。
 // rea decompile_all
 // name: std::time_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::put
 // address: 0x201408

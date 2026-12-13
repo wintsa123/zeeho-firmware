@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_sha1、EVP_sha256 的调用。
 // rea decompile_all
 // name: DSA_generate_parameters_ex
 // address: 0x1caba0

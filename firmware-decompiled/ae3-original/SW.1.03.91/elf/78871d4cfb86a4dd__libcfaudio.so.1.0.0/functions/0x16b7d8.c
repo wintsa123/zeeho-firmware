@@ -1,3 +1,4 @@
+// 功能：析构 _Hashtable_alloc 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<int_const,std::pair<bool,int>>,false>>>::~_Hashtable_alloc
 // address: 0x16b7d8

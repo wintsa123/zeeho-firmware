@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::isRedoAvailable。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::isRedoAvailable
 // address: 0x20ea20

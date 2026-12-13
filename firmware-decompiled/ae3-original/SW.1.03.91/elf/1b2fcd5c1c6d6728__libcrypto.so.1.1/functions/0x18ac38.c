@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0018a98c。
 // rea decompile_all
 // name: ASN1_item_ex_free
 // address: 0x18ac38

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_pkey_get_ri_type，不传入参数。
 // rea decompile_all
 // name: cms_pkey_get_ri_type
 // address: 0x18fbf0

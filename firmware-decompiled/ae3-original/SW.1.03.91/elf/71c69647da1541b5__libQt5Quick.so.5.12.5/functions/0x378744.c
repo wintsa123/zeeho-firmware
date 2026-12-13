@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectSource 的 hideSourceChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectSource::hideSourceChanged
 // address: 0x378744

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAction 的 shortcutChanged 信号。
 // rea decompile_all
 // name: QQuickAction::shortcutChanged
 // address: 0x18d07c

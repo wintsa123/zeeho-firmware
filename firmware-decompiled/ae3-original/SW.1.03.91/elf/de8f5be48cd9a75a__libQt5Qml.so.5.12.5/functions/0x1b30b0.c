@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUrl::setScheme。
 // rea decompile_all
 // name: <EXTERNAL>::QUrl::setScheme
 // address: 0x1b30b0

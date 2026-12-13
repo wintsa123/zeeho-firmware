@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isUInt64。
 // rea decompile_all
 // name: Json::Value::isUInt64
 // address: 0x1106a0

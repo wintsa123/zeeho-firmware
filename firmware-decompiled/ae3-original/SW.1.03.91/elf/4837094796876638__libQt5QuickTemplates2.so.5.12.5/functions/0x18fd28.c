@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0018cd70。
 // rea decompile_all
 // name: QQuickActionGroup::checkedAction
 // address: 0x18fd28

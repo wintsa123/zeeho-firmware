@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::lineCount。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::lineCount
 // address: 0x206660

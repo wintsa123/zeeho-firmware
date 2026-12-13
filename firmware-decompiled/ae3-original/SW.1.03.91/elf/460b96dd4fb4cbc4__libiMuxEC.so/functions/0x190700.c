@@ -1,3 +1,4 @@
+// 功能：调用 CMS_add_simple_smimecap 并返回其结果。
 // rea decompile_all
 // name: CMS_add_simple_smimecap
 // address: 0x190700

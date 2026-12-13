@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allGray。
 // rea decompile_all
 // name: QImage::allGray
 // address: 0x1ed540

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_get_image_width。
 // rea decompile_all
 // name: <EXTERNAL>::png_get_image_width
 // address: 0x405920

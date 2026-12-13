@@ -1,3 +1,4 @@
+// 功能：将调用转交给 q_updateLayout。
 // rea decompile_all
 // name: QQuickText::q_updateLayout
 // address: 0x206530

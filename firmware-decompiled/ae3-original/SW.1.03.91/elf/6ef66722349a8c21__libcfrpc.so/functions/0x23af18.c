@@ -1,3 +1,4 @@
+// 功能：vector：返回只读起始迭代器。
 // rea decompile_all
 // name: std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::cbegin
 // address: 0x23af18

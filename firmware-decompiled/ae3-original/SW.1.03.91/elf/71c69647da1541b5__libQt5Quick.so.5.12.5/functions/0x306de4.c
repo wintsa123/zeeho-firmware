@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 TopPadding。
 // rea decompile_all
 // name: QQuickTextInput::setTopPadding
 // address: 0x306de4

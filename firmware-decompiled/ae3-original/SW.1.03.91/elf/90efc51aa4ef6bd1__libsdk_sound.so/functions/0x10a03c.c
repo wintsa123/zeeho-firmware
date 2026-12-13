@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioCapThread::releaseAudioSource
 // address: 0x10a03c

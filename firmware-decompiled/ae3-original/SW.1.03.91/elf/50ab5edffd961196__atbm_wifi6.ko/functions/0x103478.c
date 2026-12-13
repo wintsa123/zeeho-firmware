@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__rcu_read_unlock 的调用。
 // rea decompile_all
 // name: sta_info_reinsert
 // address: 0x103478

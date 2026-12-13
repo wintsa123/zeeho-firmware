@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__miter_base<__gnu_cxx::__normal_iterator<mmi::upgrade::UpgradeFileInfo*,std::vector<mmi::upgrade::UpgradeFileInfo,std::allocator<mmi::upgrade::UpgradeFileInfo>>>>
 // address: 0x22cab0

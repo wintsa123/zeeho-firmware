@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、nl_addr_put 的调用。
 // rea decompile_all
 // name: xfrmnl_sa_set_encap_tmpl
 // address: 0x10b008

@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBarPrivate：创建 Item。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::createItem
 // address: 0x187560

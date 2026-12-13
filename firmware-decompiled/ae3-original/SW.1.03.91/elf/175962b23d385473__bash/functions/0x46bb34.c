@@ -1,3 +1,4 @@
+// 功能：读取 directory_stack。
 // rea decompile_all
 // name: get_directory_stack
 // address: 0x46bb34

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、System_getLastError 的调用。
 // rea decompile_all
 // name: Mem_alloc
 // address: 0x440754

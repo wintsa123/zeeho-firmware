@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPaintEngine::drawTextItem、QBuffer::pos 的调用。
 // rea decompile_all
 // name: FUN_0024c0b0
 // address: 0x24c0b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doDeleteInEngineThread。
 // rea decompile_all
 // name: QQmlEnginePrivate::doDeleteInEngineThread
 // address: 0x1b3150

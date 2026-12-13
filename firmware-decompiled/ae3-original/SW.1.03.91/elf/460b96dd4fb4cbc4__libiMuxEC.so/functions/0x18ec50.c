@@ -1,3 +1,4 @@
+// 功能：调用 PEM_write_bio_PrivateKey 并返回其结果。
 // rea decompile_all
 // name: PEM_write_bio_PrivateKey
 // address: 0x18ec50

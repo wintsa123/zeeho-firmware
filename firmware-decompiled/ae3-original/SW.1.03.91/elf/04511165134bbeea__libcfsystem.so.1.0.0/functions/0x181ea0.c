@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_incr。
 // rea decompile_all
 // name: std::__detail::_Node_iterator_base<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>,false>::_M_incr
 // address: 0x181ea0

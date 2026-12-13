@@ -1,3 +1,4 @@
+// 功能：将调用转交给 load。
 // rea decompile_all
 // name: QImage::load
 // address: 0x1e94e0

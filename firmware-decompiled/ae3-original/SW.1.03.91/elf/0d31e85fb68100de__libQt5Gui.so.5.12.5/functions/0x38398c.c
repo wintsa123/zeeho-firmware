@@ -1,3 +1,4 @@
+// 功能：QGridLayoutEngine：设置 RowAlignment。
 // rea decompile_all
 // name: QGridLayoutEngine::setRowAlignment
 // address: 0x38398c

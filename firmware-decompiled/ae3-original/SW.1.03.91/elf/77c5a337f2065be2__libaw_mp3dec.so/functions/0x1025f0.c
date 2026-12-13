@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AwMP3InitDecoder，不传入参数。
 // rea decompile_all
 // name: AwMP3InitDecoder
 // address: 0x1025f0

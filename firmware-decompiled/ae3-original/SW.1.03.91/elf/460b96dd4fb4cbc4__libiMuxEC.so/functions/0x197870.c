@@ -1,3 +1,4 @@
+// 功能：调用 DES_set_key 并返回其结果。
 // rea decompile_all
 // name: DES_set_key
 // address: 0x197870

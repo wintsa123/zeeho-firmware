@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bootRequest。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::bootRequest
 // address: 0x222e00

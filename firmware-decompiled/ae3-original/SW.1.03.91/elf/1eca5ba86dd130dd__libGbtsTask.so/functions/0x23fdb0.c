@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_try_send_credit_only_frame，不传入参数。
 // rea decompile_all
 // name: rfc_try_send_credit_only_frame
 // address: 0x23fdb0

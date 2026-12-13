@@ -1,3 +1,4 @@
+// 功能：LicenseManager：注册 Uuid。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::registerUuid
 // address: 0x254228

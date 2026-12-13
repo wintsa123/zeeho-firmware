@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DestroyStream、SeemToBeMvc 的调用。
 // rea decompile_all
 // name: VerifyStream
 // address: 0x15dbcc

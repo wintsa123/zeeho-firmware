@@ -1,3 +1,4 @@
+// 功能：QQuickPen：设置 颜色。
 // rea decompile_all
 // name: QQuickPen::setColor
 // address: 0x2107a0

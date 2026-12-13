@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 append_history。
 // rea decompile_all
 // name: <EXTERNAL>::append_history
 // address: 0x4186a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS7_sign。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS7_sign
 // address: 0x41d210

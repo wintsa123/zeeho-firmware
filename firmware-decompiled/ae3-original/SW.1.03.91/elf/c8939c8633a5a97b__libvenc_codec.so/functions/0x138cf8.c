@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AWqp2step 的调用。
 // rea decompile_all
 // name: Qstep2QP
 // address: 0x138cf8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy_pack128、CsrBtMemCpyPack 的调用。
 // rea decompile_all
 // name: sm_sign_block
 // address: 0x4d776c

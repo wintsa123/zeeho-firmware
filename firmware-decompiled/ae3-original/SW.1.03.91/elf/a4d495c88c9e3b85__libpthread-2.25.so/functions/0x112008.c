@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __libc_dlopen_mode、__libc_dlsym 的调用。
 // rea decompile_all
 // name: pthread_cancel_init
 // address: 0x112008

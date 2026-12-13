@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CA_PutMessage 的调用。
 // rea decompile_all
 // name: L2CA_UnknownSignalInd
 // address: 0x4e323c

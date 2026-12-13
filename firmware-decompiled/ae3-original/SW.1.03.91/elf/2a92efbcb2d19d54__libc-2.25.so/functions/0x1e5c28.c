@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inet_aton 的调用。
 // rea decompile_all
 // name: inet_addr
 // address: 0x1e5c28

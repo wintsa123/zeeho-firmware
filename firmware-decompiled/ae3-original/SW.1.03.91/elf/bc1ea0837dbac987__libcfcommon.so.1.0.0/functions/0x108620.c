@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_version 日志“execShellCommand: Empty command provided”。
 // rea decompile_all
 // name: executeShellCommand
 // address: 0x108620

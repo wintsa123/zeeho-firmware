@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompCurrentStreamIndex 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompCurrentStreamIndex
 // address: 0x106fb0

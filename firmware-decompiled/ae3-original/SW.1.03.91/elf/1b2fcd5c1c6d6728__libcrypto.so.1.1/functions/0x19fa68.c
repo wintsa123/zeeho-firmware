@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_get_flags、BN_is_zero 的调用。
 // rea decompile_all
 // name: BN_div
 // address: 0x19fa68

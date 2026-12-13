@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgNotiTrackStartEndRes，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgNotiTrackStartEndRes
 // address: 0x244e80

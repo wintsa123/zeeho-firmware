@@ -1,3 +1,4 @@
+// 功能：构造 AWVideoDecoder 对象。
 // rea decompile_all
 // name: awvideodecoder::AWVideoDecoder::AWVideoDecoder
 // address: 0x101ee0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 useSimpleProgram。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::useSimpleProgram
 // address: 0x1e9e20

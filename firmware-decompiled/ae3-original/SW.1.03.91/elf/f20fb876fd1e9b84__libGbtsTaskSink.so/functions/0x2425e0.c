@@ -1,3 +1,4 @@
+// 功能：处理 MapcAbortCfm。
 // rea decompile_all
 // name: handleMapcAbortCfm
 // address: 0x2425e0

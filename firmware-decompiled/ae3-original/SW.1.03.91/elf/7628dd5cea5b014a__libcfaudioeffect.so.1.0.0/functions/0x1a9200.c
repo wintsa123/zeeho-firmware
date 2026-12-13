@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<mmi::audio::SimpleMixer*>
 // address: 0x1a9200

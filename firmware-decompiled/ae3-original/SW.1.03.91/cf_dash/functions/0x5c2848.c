@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::lock、QMutex::unlock 的调用。
 // rea decompile_all
 // name: App::AppLoggerLite::custom_message_handler
 // address: 0x5c2848

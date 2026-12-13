@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1->cert_store 的值。
 // rea decompile_all
 // name: SSL_CTX_get_cert_store
 // address: 0x1f7308

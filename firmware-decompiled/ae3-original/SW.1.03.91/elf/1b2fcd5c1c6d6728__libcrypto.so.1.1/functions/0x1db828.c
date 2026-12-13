@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EC_KEY_METHOD_get_keygen
 // address: 0x1db828

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 horizontalOvershootChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::horizontalOvershootChanged
 // address: 0x323a6c

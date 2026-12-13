@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_memset。
 // rea decompile_all
 // name: FUN_001f6444
 // address: 0x1f6444

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exit。
 // rea decompile_all
 // name: QEventLoop::exit
 // address: 0x18d290

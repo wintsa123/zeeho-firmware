@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_sqrt_of_negative、__gmpz_realloc 的调用。
 // rea decompile_all
 // name: __gmpz_sqrtrem
 // address: 0x11cd48

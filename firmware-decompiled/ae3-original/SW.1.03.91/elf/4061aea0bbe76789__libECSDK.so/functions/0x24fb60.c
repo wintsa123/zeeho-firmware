@@ -1,3 +1,4 @@
+// 功能：LicenseManager：删除 License。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::deleteLicense
 // address: 0x24fb60

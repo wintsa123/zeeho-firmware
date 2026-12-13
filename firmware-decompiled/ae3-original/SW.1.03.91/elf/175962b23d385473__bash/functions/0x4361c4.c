@@ -1,3 +1,4 @@
+// 功能：读取 name_for_error。
 // rea decompile_all
 // name: get_name_for_error
 // address: 0x4361c4

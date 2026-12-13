@@ -1,3 +1,4 @@
+// 功能：设置 form_opts。
 // rea decompile_all
 // name: set_form_opts
 // address: 0x108a40

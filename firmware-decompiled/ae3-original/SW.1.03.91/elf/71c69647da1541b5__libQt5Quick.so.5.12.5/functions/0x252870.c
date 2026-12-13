@@ -1,3 +1,4 @@
+// 功能：构造 QQuickAnimatorProxyJob 对象。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::QQuickAnimatorProxyJob
 // address: 0x252870

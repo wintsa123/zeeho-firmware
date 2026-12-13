@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPopup::contentSizeChange。
 // rea decompile_all
 // name: FUN_001b7088
 // address: 0x1b7088

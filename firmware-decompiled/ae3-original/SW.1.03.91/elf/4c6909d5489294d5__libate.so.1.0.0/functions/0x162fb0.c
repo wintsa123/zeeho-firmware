@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lambda。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::mmi_error_t>::wait()::{lambda()#1}::operator()
 // address: 0x162fb0

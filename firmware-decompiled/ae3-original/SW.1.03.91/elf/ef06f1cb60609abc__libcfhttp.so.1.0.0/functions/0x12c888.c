@@ -1,3 +1,4 @@
+// 功能：HttpClientUtil：构建 MultipartData。
 // rea decompile_all
 // name: mmi::utils::HttpClientUtil::buildMultipartData
 // address: 0x12c888

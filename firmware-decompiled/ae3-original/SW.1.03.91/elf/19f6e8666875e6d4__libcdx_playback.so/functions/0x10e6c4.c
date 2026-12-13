@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioRenderCompSetAudioOutBalance
 // address: 0x10e6c4

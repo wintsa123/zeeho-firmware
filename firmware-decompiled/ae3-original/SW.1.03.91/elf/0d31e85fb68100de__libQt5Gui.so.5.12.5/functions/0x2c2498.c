@@ -1,3 +1,4 @@
+// 功能：QTextDocumentFragment：执行赋值操作。
 // rea decompile_all
 // name: QTextDocumentFragment::operator=
 // address: 0x2c2498

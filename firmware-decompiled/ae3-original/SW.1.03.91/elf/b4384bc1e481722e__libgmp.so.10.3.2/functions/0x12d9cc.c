@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gmpn_matrix22_mul_itch
 // address: 0x12d9cc

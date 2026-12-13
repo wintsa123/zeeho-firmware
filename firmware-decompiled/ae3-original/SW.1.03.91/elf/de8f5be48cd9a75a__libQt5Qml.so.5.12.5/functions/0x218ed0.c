@@ -1,3 +1,4 @@
+// 功能：析构 IdentifierTable 对象。
 // rea decompile_all
 // name: QV4::IdentifierTable::~IdentifierTable
 // address: 0x218ed0

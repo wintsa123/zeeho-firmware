@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sigaction 的调用。
 // rea decompile_all
 // name: FUN_00131be0
 // address: 0x131be0

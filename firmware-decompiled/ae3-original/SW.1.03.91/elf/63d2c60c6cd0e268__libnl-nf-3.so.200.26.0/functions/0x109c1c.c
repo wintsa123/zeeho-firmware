@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_send_simple。
 // rea decompile_all
 // name: nfnl_ct_dump_request
 // address: 0x109c1c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 swapBuffers。
 // rea decompile_all
 // name: QOpenGLContext::swapBuffers
 // address: 0x1e6010

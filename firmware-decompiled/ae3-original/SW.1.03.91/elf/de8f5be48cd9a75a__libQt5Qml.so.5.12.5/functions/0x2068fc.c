@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlDataBlob::finalUrl、QQmlError::setUrl 的调用。
 // rea decompile_all
 // name: FUN_002068fc
 // address: 0x2068fc

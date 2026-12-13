@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_cmp_ui、__gmpz_set_ui 的调用。
 // rea decompile_all
 // name: __gmpz_nextprime
 // address: 0x119d64

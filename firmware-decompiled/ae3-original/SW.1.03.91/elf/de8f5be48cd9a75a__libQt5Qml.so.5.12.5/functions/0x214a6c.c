@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 QMetaObject。
 // rea decompile_all
 // name: QJSValue::isQMetaObject
 // address: 0x214a6c

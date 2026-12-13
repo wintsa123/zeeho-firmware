@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x70 处的字段。
 // rea decompile_all
 // name: RSA_meth_get_multi_prime_keygen
 // address: 0x251d30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromAscii_helper、QArrayData::deallocate 的调用。
 // rea decompile_all
 // name: FUN_00602c70
 // address: 0x602c70

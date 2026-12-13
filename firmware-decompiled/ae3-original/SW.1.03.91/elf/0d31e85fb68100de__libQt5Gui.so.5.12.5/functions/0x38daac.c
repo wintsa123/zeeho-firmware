@@ -1,3 +1,4 @@
+// 功能：QShaderGraphLoader：设置 Device。
 // rea decompile_all
 // name: QShaderGraphLoader::setDevice
 // address: 0x38daac

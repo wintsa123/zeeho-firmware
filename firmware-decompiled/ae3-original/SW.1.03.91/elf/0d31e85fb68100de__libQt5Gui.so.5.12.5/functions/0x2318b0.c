@@ -1,3 +1,4 @@
+// 功能：QOpenGLVersionProfile：设置 Version。
 // rea decompile_all
 // name: QOpenGLVersionProfile::setVersion
 // address: 0x2318b0

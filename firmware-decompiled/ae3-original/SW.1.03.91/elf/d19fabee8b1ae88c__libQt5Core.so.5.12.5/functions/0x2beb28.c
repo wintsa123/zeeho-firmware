@@ -1,3 +1,4 @@
+// 功能：QFactoryLoader：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QFactoryLoader::metaObject
 // address: 0x2beb28

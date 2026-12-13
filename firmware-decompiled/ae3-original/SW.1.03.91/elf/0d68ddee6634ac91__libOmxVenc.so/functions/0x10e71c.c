@@ -1,3 +1,4 @@
+// 功能：在互斥锁保护下等待条件变量通知。
 // rea decompile_all
 // name: omx_sem_wait
 // address: 0x10e71c

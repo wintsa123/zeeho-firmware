@@ -1,3 +1,4 @@
+// 功能：调用 RSA_verify 并返回其结果。
 // rea decompile_all
 // name: RSA_verify
 // address: 0x190160

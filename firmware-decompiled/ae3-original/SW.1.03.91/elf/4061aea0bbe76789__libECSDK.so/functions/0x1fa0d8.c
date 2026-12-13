@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 SystemKeyEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendSystemKeyEvent
 // address: 0x1fa0d8

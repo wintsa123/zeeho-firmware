@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sk_set_cmp_func
 // address: 0x23c760

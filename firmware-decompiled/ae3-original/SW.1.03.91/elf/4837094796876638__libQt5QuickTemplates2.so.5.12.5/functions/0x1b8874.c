@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 Spacing。
 // rea decompile_all
 // name: QQuickPopup::resetSpacing
 // address: 0x1b8874

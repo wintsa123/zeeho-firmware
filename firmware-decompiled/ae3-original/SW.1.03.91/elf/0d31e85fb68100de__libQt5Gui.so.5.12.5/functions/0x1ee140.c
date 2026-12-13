@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rotationTo。
 // rea decompile_all
 // name: QQuaternion::rotationTo
 // address: 0x1ee140

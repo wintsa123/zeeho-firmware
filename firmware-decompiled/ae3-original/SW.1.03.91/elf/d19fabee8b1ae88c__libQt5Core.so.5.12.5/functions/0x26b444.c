@@ -1,3 +1,4 @@
+// 功能：QUrl：检查是否具有 Query。
 // rea decompile_all
 // name: QUrl::hasQuery
 // address: 0x26b444

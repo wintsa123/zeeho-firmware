@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ecMap_find，不传入参数。
 // rea decompile_all
 // name: ecMap_find
 // address: 0x1e7100

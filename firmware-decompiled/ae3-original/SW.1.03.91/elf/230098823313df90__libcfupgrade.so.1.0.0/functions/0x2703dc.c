@@ -1,3 +1,4 @@
+// 功能：PackageBucketFileInfo：执行赋值操作。
 // rea decompile_all
 // name: mmi::upgrade::PackageBucketFileInfo::operator=
 // address: 0x2703dc

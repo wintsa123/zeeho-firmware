@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_req_ctx，不传入参数。
 // rea decompile_all
 // name: fuse_req_ctx
 // address: 0x114b14

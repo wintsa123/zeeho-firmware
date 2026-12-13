@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__rcu_read_lock 的调用。
 // rea decompile_all
 // name: ieee80211_select_queue
 // address: 0x127710

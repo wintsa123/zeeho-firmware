@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(*(long *)this + 0x40) >> 1 & 1 的值。
 // rea decompile_all
 // name: QGlyphRun::underline
 // address: 0x2cd074

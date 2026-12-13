@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 HuBTNotMatch。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleHuBTNotMatch
 // address: 0x2224a8

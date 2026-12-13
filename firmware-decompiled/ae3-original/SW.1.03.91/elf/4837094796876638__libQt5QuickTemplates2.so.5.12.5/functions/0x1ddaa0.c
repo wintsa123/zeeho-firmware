@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBox 的 alignmentChanged 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBox::alignmentChanged
 // address: 0x1ddaa0

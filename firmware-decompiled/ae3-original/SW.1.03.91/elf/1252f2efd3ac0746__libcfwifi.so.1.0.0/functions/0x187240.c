@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<mmi::wifi::WiFiNetwork*,mmi::wifi::WiFiNetwork>
 // address: 0x187240

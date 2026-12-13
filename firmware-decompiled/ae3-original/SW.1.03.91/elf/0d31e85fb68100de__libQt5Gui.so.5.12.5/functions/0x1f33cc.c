@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAccessibleEvent::uniqueId。
 // rea decompile_all
 // name: FUN_001f33cc
 // address: 0x1f33cc

@@ -1,3 +1,4 @@
+// 功能：QJSEngine：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QJSEngine::metaObject
 // address: 0x2116c0

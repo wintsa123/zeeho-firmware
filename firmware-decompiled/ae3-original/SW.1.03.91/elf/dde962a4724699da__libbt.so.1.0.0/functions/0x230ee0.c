@@ -1,3 +1,4 @@
+// 功能：ClassicBtPhoneManagerClient：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::bt::ClassicBtPhoneManagerClient::onRpcNotify
 // address: 0x230ee0

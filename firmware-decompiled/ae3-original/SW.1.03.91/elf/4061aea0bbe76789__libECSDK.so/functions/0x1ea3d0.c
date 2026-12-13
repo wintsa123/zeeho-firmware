@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPosixProcessFDSet，不传入参数。
 // rea decompile_all
 // name: mDNSPosixProcessFDSet
 // address: 0x1ea3d0

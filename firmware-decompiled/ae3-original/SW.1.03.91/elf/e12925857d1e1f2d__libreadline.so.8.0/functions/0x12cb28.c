@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 - 0x30U < 10 的值。
 // rea decompile_all
 // name: _rl_digit_p
 // address: 0x12cb28

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetRdwSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetRdwSetting
 // address: 0x1819d0

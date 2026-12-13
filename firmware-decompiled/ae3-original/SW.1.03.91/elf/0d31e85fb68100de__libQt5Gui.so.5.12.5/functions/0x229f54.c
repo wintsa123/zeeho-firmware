@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：判断是否为 LabelExplicitlySet。
 // rea decompile_all
 // name: QFileDialogOptions::isLabelExplicitlySet
 // address: 0x229f54

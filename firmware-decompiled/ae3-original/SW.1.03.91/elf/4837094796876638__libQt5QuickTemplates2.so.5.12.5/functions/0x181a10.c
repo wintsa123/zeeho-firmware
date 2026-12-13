@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exclusiveChanged。
 // rea decompile_all
 // name: QQuickActionGroup::exclusiveChanged
 // address: 0x181a10

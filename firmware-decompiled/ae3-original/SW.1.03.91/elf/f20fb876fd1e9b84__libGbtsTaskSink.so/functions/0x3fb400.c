@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_1 & 7) != 0 的值。
 // rea decompile_all
 // name: CsrBtCmDmIsScoPacketType
 // address: 0x3fb400

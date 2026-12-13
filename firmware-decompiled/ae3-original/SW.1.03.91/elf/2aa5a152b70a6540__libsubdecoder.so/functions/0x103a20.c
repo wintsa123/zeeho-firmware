@@ -1,3 +1,4 @@
+// 功能：转换 to_rgb_ccir。
 // rea decompile_all
 // name: convert_to_rgb_ccir
 // address: 0x103a20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lambda。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(mmi::mmi_error_t)#2}>::_M_init_functor
 // address: 0x15e330

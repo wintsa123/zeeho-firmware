@@ -1,3 +1,4 @@
+// 功能：QTextDocument：绘制 Contents。
 // rea decompile_all
 // name: QTextDocument::drawContents
 // address: 0x2a4ad8

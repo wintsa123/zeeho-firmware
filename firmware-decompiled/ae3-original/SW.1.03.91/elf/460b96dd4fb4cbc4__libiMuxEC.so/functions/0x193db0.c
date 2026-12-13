@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_ENUMERATED_free。
 // rea decompile_all
 // name: ASN1_ENUMERATED_free
 // address: 0x193db0

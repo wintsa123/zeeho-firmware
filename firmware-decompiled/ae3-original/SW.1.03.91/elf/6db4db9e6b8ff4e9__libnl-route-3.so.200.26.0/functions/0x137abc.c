@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_set_type、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00137abc
 // address: 0x137abc

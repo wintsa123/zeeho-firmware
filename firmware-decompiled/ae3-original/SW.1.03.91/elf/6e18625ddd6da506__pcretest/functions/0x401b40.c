@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcre_get_stringnumber。
 // rea decompile_all
 // name: <EXTERNAL>::pcre_get_stringnumber
 // address: 0x401b40

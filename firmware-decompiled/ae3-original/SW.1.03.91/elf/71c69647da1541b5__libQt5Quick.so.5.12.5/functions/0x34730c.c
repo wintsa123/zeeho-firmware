@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJSValue::isCallable、QJSEngine::newQObject 的调用。
 // rea decompile_all
 // name: QQuickItemGrabResult::event
 // address: 0x34730c

@@ -1,3 +1,4 @@
+// 功能：QTextLayout：清除 Layout。
 // rea decompile_all
 // name: QTextLayout::clearLayout
 // address: 0x1e3f80

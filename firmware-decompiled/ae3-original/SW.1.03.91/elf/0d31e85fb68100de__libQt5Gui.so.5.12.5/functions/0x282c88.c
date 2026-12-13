@@ -1,3 +1,4 @@
+// 功能：构造 QFontDatabase 对象。
 // rea decompile_all
 // name: QFontDatabase::QFontDatabase
 // address: 0x282c88

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::lock 的调用。
 // rea decompile_all
 // name: thunk_FUN_002c4630
 // address: 0x2c33fc

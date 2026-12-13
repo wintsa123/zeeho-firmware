@@ -1,3 +1,4 @@
+// 功能：处理 HfAudioDisconnectCfm。
 // rea decompile_all
 // name: handleHfAudioDisconnectCfm
 // address: 0x31465c

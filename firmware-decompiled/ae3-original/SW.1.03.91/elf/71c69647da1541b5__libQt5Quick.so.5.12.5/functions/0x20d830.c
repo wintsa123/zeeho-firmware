@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::styleName。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::styleName
 // address: 0x20d830

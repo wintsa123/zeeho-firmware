@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 FillRule。
 // rea decompile_all
 // name: QQuickShapePath::setFillRule
 // address: 0x112b4c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 init。
 // rea decompile_all
 // name: mmi::system::SystemManager::init
 // address: 0x185cf0

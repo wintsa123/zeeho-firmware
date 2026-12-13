@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、es_newStrFromCStr 的调用。
 // rea decompile_all
 // name: cnffuncNew_prifilt
 // address: 0x454a54

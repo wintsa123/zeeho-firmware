@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentChanged。
 // rea decompile_all
 // name: QQuickItem::parentChanged
 // address: 0x214590

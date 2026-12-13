@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPalette::brush。
 // rea decompile_all
 // name: <EXTERNAL>::QPalette::brush
 // address: 0x206eb0

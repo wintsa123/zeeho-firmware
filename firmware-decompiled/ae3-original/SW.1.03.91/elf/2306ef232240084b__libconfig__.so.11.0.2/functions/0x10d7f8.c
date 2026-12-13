@@ -1,3 +1,4 @@
+// 功能：Config：设置 Option。
 // rea decompile_all
 // name: libconfig::Config::setOption
 // address: 0x10d7f8

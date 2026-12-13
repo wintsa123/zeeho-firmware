@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_STRING_TABLE_get 并返回其结果。
 // rea decompile_all
 // name: ASN1_STRING_TABLE_get
 // address: 0x190b30

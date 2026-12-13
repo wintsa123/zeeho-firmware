@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CIPHER_CTX_cipher 并返回其结果。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_cipher
 // address: 0x194cf0

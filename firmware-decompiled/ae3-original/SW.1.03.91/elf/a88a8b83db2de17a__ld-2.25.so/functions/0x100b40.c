@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _dl_catch_error，不传入参数。
 // rea decompile_all
 // name: _dl_catch_error
 // address: 0x100b40

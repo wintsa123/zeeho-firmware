@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>::~vector
 // address: 0x262728

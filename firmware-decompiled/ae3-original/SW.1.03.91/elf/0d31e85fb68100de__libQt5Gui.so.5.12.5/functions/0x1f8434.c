@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ContextMenuEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleContextMenuEvent
 // address: 0x1f8434

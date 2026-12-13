@@ -1,3 +1,4 @@
+// 功能：将调用转交给 append。
 // rea decompile_all
 // name: QJsonArray::append
 // address: 0x18c9f0

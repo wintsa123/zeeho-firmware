@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newDatum。
 // rea decompile_all
 // name: QQuickParticleSystem::newDatum
 // address: 0x11e040

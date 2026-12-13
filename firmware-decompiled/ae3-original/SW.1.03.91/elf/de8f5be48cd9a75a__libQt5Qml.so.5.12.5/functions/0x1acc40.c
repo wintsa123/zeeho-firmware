@@ -1,3 +1,4 @@
+// 功能：QQmlJavaScriptExpression：设置 Context。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::setContext
 // address: 0x1acc40

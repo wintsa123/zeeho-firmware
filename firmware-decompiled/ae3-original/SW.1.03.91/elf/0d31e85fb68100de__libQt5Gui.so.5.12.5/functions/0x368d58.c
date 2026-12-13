@@ -1,3 +1,4 @@
+// 功能：QTransform：设置 Matrix。
 // rea decompile_all
 // name: QTransform::setMatrix
 // address: 0x368d58

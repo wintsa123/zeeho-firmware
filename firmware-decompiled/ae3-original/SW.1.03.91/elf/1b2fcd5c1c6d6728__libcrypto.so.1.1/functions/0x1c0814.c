@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: DES_encrypt1
 // address: 0x1c0814

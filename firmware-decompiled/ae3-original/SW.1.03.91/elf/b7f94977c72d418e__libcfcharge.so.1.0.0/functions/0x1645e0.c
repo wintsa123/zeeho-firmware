@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::charge::ChargeCPListener,std::allocator<mmi::charge::ChargeCPListener>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<mmi::charge::ChargeManagerService*>
 // address: 0x1645e0

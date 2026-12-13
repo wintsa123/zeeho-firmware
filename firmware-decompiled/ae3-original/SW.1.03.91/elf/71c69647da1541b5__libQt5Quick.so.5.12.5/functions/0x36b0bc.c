@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPath::attributes、QString::toUtf8_helper 的调用。
 // rea decompile_all
 // name: FUN_0036b0bc
 // address: 0x36b0bc

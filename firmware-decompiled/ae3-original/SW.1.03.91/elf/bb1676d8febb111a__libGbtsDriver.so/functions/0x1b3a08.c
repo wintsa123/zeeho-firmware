@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_004b9c50 的值。
 // rea decompile_all
 // name: rtl_get_local_addr
 // address: 0x1b3a08

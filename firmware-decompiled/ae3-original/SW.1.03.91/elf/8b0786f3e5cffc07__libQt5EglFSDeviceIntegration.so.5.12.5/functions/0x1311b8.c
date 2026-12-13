@@ -1,3 +1,4 @@
+// 功能：QEglFSDeviceIntegrationPlugin：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QEglFSDeviceIntegrationPlugin::qt_metacast
 // address: 0x1311b8

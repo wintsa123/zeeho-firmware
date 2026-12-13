@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DH_check_params。
 // rea decompile_all
 // name: <EXTERNAL>::DH_check_params
 // address: 0x11e050

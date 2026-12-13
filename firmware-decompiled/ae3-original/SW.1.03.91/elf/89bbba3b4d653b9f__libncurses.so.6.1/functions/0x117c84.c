@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 >> 8 & 0xff 的值。
 // rea decompile_all
 // name: PAIR_NUMBER
 // address: 0x117c84

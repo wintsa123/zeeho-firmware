@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUuid。
 // rea decompile_all
 // name: QVariant::toUuid
 // address: 0x18ee50

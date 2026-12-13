@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QChar::script、QFontPrivate::engineForScript 的调用。
 // rea decompile_all
 // name: QFontMetricsF::inFontUcs4
 // address: 0x27d404

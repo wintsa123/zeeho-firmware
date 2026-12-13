@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileDevice::unmap。
 // rea decompile_all
 // name: <EXTERNAL>::QFileDevice::unmap
 // address: 0x1b18c0

@@ -1,3 +1,4 @@
+// 功能：构造 messages 对象。
 // rea decompile_all
 // name: std::messages<char>::messages
 // address: 0x19bcf0

@@ -1,3 +1,4 @@
+// 功能：调用 StreamManagerBufferSize 并返回其结果。
 // rea decompile_all
 // name: StreamManagerBufferSize
 // address: 0x107490

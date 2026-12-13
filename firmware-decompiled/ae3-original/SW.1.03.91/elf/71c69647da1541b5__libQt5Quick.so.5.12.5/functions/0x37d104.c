@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00357c88。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::sourceIsUnique
 // address: 0x37d104

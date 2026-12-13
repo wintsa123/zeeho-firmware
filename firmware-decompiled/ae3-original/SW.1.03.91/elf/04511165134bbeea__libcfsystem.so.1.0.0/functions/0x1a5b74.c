@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::system::SystemManager>::destroy<mmi::system::SystemManager>
 // address: 0x1a5b74

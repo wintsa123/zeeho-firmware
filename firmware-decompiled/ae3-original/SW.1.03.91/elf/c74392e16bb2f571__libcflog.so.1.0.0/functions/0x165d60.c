@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<0ul,mmi::log::HttpClient*,std::default_delete<mmi::log::HttpClient>>
 // address: 0x165d60

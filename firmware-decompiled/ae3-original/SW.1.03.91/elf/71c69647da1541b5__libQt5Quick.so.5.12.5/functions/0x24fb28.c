@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnimator 的 durationChanged 信号。
 // rea decompile_all
 // name: QQuickAnimator::durationChanged
 // address: 0x24fb28

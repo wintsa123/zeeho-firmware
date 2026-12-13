@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_md_get_algo_dlen。
 // rea decompile_all
 // name: FUN_0011e97c
 // address: 0x11e97c

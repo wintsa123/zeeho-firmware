@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00422d1c 并返回其结果。
 // rea decompile_all
 // name: FUN_00422b2c
 // address: 0x422b2c

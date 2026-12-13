@@ -1,3 +1,4 @@
+// 功能：构造 _List_iterator 对象。
 // rea decompile_all
 // name: std::_List_iterator<mmi::utils::PendingData>::_List_iterator
 // address: 0x216218

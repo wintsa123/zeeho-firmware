@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 SpeechEngineType。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setSpeechEngineType
 // address: 0x23b958

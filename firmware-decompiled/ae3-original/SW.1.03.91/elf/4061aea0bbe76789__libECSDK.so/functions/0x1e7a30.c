@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __throw_concurrence_unlock_error，不传入参数。
 // rea decompile_all
 // name: __gnu_cxx::__throw_concurrence_unlock_error
 // address: 0x1e7a30

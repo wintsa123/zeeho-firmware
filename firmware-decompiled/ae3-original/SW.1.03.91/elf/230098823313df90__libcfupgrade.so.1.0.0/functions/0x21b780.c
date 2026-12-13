@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSendDataMsg。
 // rea decompile_all
 // name: UDSDevice::getSendDataMsg
 // address: 0x21b780

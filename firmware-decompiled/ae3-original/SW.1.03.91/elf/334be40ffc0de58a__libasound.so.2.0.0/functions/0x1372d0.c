@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_get_client_pool，不传入参数。
 // rea decompile_all
 // name: snd_seq_get_client_pool
 // address: 0x1372d0

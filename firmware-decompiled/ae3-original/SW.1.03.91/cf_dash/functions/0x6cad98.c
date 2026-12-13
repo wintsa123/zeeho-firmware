@@ -1,3 +1,4 @@
+// 功能：发出 ThemeData 的 signalIsCardPathChangeUpdated 信号。
 // rea decompile_all
 // name: ThemeData::signalIsCardPathChangeUpdated
 // address: 0x6cad98

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTumblerPrivate::_q_onViewCountChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTumblerPrivate::_q_onViewCountChanged
 // address: 0x119220

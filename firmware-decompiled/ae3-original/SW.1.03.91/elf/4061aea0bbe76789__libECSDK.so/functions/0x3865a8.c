@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ostream::put 的调用。
 // rea decompile_all
 // name: std::ends<char,std::char_traits<char>>
 // address: 0x3865a8

@@ -1,3 +1,4 @@
+// 功能：QQuickSpinButton：判断是否为 Pressed。
 // rea decompile_all
 // name: QQuickSpinButton::isPressed
 // address: 0x1c6024

@@ -1,3 +1,4 @@
+// 功能：读取 DateTime。
 // rea decompile_all
 // name: getDateTime
 // address: 0x10cf80

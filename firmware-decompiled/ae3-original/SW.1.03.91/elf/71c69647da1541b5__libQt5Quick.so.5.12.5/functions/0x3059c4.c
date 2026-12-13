@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTextInputPrivate::moveCursor。
 // rea decompile_all
 // name: QQuickTextInput::moveCursorSelection
 // address: 0x3059c4

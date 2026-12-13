@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001d61bc、FUN_001d6254。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::lookupNameInExportTable
 // address: 0x1d3020

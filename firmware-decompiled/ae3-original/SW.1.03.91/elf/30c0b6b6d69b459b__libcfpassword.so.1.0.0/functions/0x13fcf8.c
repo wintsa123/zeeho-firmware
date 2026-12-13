@@ -1,3 +1,4 @@
+// 功能：vector：访问末尾元素。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::mmi_error_t)>,std::allocator<std::function<void(mmi::mmi_error_t)>>>::back
 // address: 0x13fcf8

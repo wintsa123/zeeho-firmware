@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 2 < iVar1。
 // rea decompile_all
 // name: pixman_transform_is_scale
 // address: 0x13b184

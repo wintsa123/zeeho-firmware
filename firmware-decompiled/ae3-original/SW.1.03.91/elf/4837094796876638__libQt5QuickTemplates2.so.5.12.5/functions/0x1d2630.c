@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：判断是否为 Hovered。
 // rea decompile_all
 // name: QQuickTextArea::isHovered
 // address: 0x1d2630

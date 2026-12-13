@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFont 的调用。
 // rea decompile_all
 // name: FUN_0029c728
 // address: 0x29c728

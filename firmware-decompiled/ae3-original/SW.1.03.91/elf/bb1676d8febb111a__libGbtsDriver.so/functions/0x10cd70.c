@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hardware_data，不传入参数。
 // rea decompile_all
 // name: hardware_data
 // address: 0x10cd70

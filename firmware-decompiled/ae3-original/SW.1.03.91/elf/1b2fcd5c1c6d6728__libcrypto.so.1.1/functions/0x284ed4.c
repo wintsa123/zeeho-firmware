@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: ADMISSION_SYNTAX_get0_admissionAuthority
 // address: 0x284ed4

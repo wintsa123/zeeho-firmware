@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *in_x0 + 0x48 处的函数指针间接调用。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::logicalDpi
 // address: 0x12c790

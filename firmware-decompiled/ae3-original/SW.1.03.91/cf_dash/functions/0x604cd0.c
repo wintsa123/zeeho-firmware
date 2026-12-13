@@ -1,3 +1,4 @@
+// 功能：析构 BtConnectData 对象。
 // rea decompile_all
 // name: BtConnectData::~BtConnectData
 // address: 0x604cd0

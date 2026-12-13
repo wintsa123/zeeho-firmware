@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 TouchEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendTouchEvent
 // address: 0x1fabe0

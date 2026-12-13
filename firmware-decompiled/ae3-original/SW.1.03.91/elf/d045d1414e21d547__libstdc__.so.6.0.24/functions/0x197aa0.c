@@ -1,3 +1,4 @@
+// 功能：构造 money_get 对象。
 // rea decompile_all
 // name: std::money_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::money_get
 // address: 0x197aa0

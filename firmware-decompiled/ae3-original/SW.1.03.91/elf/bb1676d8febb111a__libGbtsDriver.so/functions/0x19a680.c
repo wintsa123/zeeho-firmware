@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_CsrPmemAlloc、memcpy 的调用。
 // rea decompile_all
 // name: driver_print_uart_Rx
 // address: 0x19a680

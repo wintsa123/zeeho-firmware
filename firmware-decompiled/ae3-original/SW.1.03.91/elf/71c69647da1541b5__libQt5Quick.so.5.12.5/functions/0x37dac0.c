@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickGenericShaderEffect::updateShader。
 // rea decompile_all
 // name: FUN_0037dac0
 // address: 0x37dac0

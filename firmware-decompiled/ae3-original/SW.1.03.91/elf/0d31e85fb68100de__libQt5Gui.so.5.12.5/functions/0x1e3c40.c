@@ -1,3 +1,4 @@
+// 功能：QTextEngine：清除 LineData。
 // rea decompile_all
 // name: QTextEngine::clearLineData
 // address: 0x1e3c40

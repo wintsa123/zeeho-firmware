@@ -1,3 +1,4 @@
+// 功能：析构 lock_guard 对象。
 // rea decompile_all
 // name: std::lock_guard<std::shared_mutex>::~lock_guard
 // address: 0x175b20

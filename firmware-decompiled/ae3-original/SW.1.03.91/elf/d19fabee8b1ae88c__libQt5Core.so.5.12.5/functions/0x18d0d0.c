@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_gen_rand。
 // rea decompile_all
 // name: std::mersenne_twister_engine<unsigned_int,32ul,624ul,397ul,31ul,2567483615u,11ul,4294967295u,7ul,2636928640u,15ul,4022730752u,18ul,1812433253u>::_M_gen_rand
 // address: 0x18d0d0

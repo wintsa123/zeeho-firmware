@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_snprintf。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_snprintf
 // address: 0x41d2d0

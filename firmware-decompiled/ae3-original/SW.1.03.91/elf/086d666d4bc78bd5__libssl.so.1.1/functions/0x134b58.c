@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_set_connect_state、SSL_do_handshake 的调用。
 // rea decompile_all
 // name: SSL_connect
 // address: 0x134b58

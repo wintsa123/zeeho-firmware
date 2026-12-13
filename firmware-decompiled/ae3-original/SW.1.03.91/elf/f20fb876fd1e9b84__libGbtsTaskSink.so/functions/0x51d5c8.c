@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDhcpServerLeasesGetCfm 消息。
 // rea decompile_all
 // name: CsrDhcpServerLeasesGetCfmSer
 // address: 0x51d5c8

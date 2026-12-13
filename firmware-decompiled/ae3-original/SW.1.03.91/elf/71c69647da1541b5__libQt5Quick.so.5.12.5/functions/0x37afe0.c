@@ -1,3 +1,4 @@
+// 功能：构造 QQuickShaderEffect 对象。
 // rea decompile_all
 // name: QQuickShaderEffect::QQuickShaderEffect
 // address: 0x37afe0

@@ -1,3 +1,4 @@
+// 功能：构造 QUrl 对象。
 // rea decompile_all
 // name: QUrl::QUrl
 // address: 0x26d144

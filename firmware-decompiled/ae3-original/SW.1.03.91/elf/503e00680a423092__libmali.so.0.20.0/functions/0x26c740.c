@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x13b 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glGetTexParameterIivOES
 // address: 0x26c740

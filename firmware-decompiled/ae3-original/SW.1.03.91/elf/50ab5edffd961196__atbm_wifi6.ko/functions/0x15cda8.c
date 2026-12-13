@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_do_unjoin 的调用。
 // rea decompile_all
 // name: atbm_sta_remove
 // address: 0x15cda8

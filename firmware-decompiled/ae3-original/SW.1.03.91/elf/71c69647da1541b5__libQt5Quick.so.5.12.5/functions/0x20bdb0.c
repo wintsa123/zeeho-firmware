@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：移除 TransitionChanged。
 // rea decompile_all
 // name: QQuickItemView::removeTransitionChanged
 // address: 0x20bdb0

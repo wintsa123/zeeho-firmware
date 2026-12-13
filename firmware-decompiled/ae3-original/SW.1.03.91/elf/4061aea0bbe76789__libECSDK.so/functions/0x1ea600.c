@@ -1,3 +1,4 @@
+// 功能：将调用转交给 imbue。
 // rea decompile_all
 // name: std::ios_base::imbue
 // address: 0x1ea600

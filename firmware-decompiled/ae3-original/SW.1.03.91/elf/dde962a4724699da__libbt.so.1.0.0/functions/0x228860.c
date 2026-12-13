@@ -1,3 +1,4 @@
+// 功能：optional：执行赋值操作。
 // rea decompile_all
 // name: std::optional<std::vector<unsigned_char,std::allocator<unsigned_char>>>::operator=
 // address: 0x228860

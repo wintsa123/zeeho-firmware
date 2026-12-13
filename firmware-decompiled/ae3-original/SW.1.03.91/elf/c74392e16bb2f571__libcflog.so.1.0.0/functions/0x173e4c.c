@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 buildRequestPayload_abi_cxx11_、HttpClient::Config::Config 的调用。
 // rea decompile_all
 // name: mmi::log::LogUpload::getPresignedUrl
 // address: 0x173e4c

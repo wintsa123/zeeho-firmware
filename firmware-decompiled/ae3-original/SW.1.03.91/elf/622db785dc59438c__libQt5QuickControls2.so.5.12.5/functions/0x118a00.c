@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickIcon::source。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickIcon::source
 // address: 0x118a00

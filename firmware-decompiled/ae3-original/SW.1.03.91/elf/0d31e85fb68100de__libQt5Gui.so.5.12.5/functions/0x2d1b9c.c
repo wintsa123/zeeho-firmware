@@ -1,3 +1,4 @@
+// 功能：构造 QInputControl 对象。
 // rea decompile_all
 // name: QInputControl::QInputControl
 // address: 0x2d1b9c

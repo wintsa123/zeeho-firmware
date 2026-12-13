@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、ASN1_OBJECT_free 的调用。
 // rea decompile_all
 // name: FUN_001c86b0
 // address: 0x1c86b0

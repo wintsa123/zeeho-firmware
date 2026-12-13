@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BitStreamEndPhyAddress。
 // rea decompile_all
 // name: <EXTERNAL>::BitStreamEndPhyAddress
 // address: 0x105dd0

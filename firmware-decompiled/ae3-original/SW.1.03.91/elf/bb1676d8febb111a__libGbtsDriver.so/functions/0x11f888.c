@@ -1,3 +1,4 @@
+// 功能：判断是否为 mmc_device。
 // rea decompile_all
 // name: is_mmc_device
 // address: 0x11f888

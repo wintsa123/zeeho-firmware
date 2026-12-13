@@ -1,3 +1,4 @@
+// 功能：QCommandLineOption：设置 Hidden。
 // rea decompile_all
 // name: QCommandLineOption::setHidden
 // address: 0x22c140

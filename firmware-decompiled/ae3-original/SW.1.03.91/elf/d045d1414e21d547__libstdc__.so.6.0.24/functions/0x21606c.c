@@ -1,3 +1,4 @@
+// 功能：wios：设置 rdbuf。
 // rea decompile_all
 // name: std::wios::set_rdbuf
 // address: 0x21606c

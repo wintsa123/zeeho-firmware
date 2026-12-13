@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::UpgradeSubFileInfo,std::allocator<mmi::upgrade::UpgradeSubFileInfo>>::_M_realloc_insert<mmi::upgrade::UpgradeSubFileInfo_const&>
 // address: 0x229a00

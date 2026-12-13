@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (short)lVar9 分派处理分支。
 // rea decompile_all
 // name: FUN_00231d64
 // address: 0x231d64

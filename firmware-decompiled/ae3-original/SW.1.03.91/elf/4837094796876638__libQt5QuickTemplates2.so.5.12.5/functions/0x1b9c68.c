@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItem::filtersChildMouseEvents，不传入参数。
 // rea decompile_all
 // name: QQuickPopup::filtersChildMouseEvents
 // address: 0x1b9c68

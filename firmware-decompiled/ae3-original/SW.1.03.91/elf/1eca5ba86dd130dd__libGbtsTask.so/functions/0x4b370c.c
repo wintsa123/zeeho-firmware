@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hcicmd_id_pdufmt、wrpdu_struct 的调用。
 // rea decompile_all
 // name: CsrBtConvertHciCommand
 // address: 0x4b370c

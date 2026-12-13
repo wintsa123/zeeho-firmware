@@ -1,3 +1,4 @@
+// 功能：判断是否为 a2dp_playing_by_addr。
 // rea decompile_all
 // name: is_a2dp_playing_by_addr
 // address: 0x2eb1a0

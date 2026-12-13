@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmBnepConnectIndMsgSend 发送指示消息。
 // rea decompile_all
 // name: CsrBtCmBnepConnectIndHandler
 // address: 0x3e9cdc

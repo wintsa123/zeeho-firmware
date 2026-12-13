@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、DtsProbe 的调用。
 // rea decompile_all
 // name: probe_dts
 // address: 0x16da38

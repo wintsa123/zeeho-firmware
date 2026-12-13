@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 FocusReason。
 // rea decompile_all
 // name: QQuickControl::setFocusReason
 // address: 0x19ee98

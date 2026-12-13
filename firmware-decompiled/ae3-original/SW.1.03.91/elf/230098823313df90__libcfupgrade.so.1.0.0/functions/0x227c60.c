@@ -1,3 +1,4 @@
+// 功能：vector：获取底层数据的指针。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::data
 // address: 0x227c60

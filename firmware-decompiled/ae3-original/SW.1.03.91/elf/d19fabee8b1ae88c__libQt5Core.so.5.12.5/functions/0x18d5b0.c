@@ -1,3 +1,4 @@
+// 功能：QByteArrayMatcher：执行赋值操作。
 // rea decompile_all
 // name: QByteArrayMatcher::operator=
 // address: 0x18d5b0

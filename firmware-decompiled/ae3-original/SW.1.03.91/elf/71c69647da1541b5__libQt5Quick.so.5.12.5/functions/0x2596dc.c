@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPathAngleArc::centerXChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002596dc
 // address: 0x2596dc

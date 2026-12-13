@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 2 写入 param_1 偏移 0x11 处的操作。
 // rea decompile_all
 // name: CsrBtCmSetEventFilterCodReqHandler
 // address: 0x3fa6d0

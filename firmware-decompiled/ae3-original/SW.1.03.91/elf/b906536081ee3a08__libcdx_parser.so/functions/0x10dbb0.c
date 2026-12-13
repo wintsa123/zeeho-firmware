@@ -1,3 +1,4 @@
+// 功能：调用 MovSeekSampleFragment 并返回其结果。
 // rea decompile_all
 // name: MovSeekSampleFragment
 // address: 0x10dbb0

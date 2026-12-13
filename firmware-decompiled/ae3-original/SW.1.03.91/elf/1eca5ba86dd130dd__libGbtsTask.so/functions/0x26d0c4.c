@@ -1,3 +1,4 @@
+// 功能：注册 audio_ring_callback。
 // rea decompile_all
 // name: register_audio_ring_callback
 // address: 0x26d0c4

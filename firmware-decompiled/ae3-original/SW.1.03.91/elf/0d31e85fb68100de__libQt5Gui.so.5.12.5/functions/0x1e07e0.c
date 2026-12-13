@@ -1,3 +1,4 @@
+// 功能：QPaintEngine：绘制 TextItem。
 // rea decompile_all
 // name: QPaintEngine::drawTextItem
 // address: 0x1e07e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 storeValueType。
 // rea decompile_all
 // name: QQmlValueTypeProvider::storeValueType
 // address: 0x1af250

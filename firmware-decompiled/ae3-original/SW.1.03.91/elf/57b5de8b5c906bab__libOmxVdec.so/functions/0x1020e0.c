@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doReturnPortBuffer。
 // rea decompile_all
 // name: doReturnPortBuffer
 // address: 0x1020e0

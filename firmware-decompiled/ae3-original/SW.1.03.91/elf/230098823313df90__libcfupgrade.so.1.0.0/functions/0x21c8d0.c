@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isModuleNeedUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isModuleNeedUpgrade
 // address: 0x21c8d0

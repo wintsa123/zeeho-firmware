@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_make_stack_executable、__lll_lock_wait_private 的调用。
 // rea decompile_all
 // name: __make_stacks_executable
 // address: 0x106190

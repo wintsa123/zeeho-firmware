@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bn_sqr_words。
 // rea decompile_all
 // name: bn_sqr_words
 // address: 0x18f9f0

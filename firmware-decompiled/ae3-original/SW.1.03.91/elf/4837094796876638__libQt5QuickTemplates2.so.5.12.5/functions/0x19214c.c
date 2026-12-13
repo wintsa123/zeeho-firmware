@@ -1,3 +1,4 @@
+// 功能：调用 QQuickApplicationWindow::backgroundChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0019214c
 // address: 0x19214c

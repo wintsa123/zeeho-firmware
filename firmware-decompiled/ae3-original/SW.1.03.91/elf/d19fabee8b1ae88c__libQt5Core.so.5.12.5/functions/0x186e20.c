@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isIdeographic，不传入参数。
 // rea decompile_all
 // name: QXmlUtils::isIdeographic
 // address: 0x186e20

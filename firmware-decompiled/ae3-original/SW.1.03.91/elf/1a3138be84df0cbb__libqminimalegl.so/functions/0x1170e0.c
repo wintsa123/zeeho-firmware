@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Bitmap_Init，不传入参数。
 // rea decompile_all
 // name: FT_Bitmap_Init
 // address: 0x1170e0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractButton 的 canceled 信号。
 // rea decompile_all
 // name: QQuickAbstractButton::canceled
 // address: 0x1d9c90

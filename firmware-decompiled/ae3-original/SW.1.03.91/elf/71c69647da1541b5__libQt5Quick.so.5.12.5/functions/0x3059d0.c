@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextLayout::previousCursorPosition、moveCursor 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::selectWordAtPos
 // address: 0x3059d0

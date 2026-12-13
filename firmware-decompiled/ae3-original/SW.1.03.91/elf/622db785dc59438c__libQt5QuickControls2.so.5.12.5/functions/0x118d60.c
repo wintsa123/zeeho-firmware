@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clipY。
 // rea decompile_all
 // name: QQuickClippedText::clipY
 // address: 0x118d60

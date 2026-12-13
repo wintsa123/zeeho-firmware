@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keepTouchGrab。
 // rea decompile_all
 // name: QQuickItem::keepTouchGrab
 // address: 0x20c210

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_SM_USER_PASSKEY_REQUEST_RSP_T 消息。
 // rea decompile_all
 // name: DM_SM_USER_PASSKEY_REQUEST_RSP_TSer
 // address: 0x44b0d4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_l2cap_pairing_reqrsp，不传入参数。
 // rea decompile_all
 // name: sm_l2cap_pairing_reqrsp
 // address: 0x2455e0

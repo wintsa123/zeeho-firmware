@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CID_FsmRun 的调用。
 // rea decompile_all
 // name: CID_Timeout
 // address: 0x4e4d78

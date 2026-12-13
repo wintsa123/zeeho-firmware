@@ -1,3 +1,4 @@
+// 功能：调用 VobCheckTitleEdge 并返回其结果。
 // rea decompile_all
 // name: VobCheckTitleEdge
 // address: 0x10f050

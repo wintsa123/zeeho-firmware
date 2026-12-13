@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpn_rshift。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpn_rshift
 // address: 0x1077d0

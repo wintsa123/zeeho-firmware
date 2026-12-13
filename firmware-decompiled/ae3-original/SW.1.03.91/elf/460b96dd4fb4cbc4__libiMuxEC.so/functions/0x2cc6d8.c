@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UI_OpenSSL 的调用。
 // rea decompile_all
 // name: UI_get_default_method
 // address: 0x2cc6d8

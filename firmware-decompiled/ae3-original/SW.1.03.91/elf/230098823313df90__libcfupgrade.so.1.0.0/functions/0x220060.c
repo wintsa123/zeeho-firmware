@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：发送 CanFrame。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::sendCanFrame
 // address: 0x220060

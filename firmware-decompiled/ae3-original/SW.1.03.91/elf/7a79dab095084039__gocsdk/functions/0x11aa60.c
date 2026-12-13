@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dm_acl_disconnect_by_addr。
 // rea decompile_all
 // name: <EXTERNAL>::dm_acl_disconnect_by_addr
 // address: 0x11aa60

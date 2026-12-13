@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlContext::setContextObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlContext::setContextObject
 // address: 0x1833b0

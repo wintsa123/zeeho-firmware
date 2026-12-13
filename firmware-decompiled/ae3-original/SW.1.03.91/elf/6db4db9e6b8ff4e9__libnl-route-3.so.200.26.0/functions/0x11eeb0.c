@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x78 处的字段。
 // rea decompile_all
 // name: rtnl_addr_get_create_time
 // address: 0x11eeb0

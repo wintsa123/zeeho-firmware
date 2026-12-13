@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DWLfree。
 // rea decompile_all
 // name: DWLfree
 // address: 0x104260

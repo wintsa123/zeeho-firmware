@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLExtraFunctions::glProgramUniform2f、QOpenGLExtraFunctions::glProgramUniform1f 的调用。
 // rea decompile_all
 // name: FUN_0011d44c
 // address: 0x11d44c

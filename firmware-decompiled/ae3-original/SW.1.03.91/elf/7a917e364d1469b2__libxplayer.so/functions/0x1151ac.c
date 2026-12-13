@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PlayerGetVideoBitrate、PlayerGetAudioBitrate 的调用。
 // rea decompile_all
 // name: AdjustCacheParams
 // address: 0x1151ac

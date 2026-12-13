@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2ComputeOffset。
 // rea decompile_all
 // name: Avs2ComputeOffset
 // address: 0x1020f0

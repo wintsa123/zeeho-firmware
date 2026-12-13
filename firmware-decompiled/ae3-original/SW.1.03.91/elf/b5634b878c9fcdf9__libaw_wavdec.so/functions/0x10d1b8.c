@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcm_dvd_parse_header、memcpy 的调用。
 // rea decompile_all
 // name: pcm_dvd_decode_frame
 // address: 0x10d1b8

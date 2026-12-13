@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qmlEngine、QQmlMetaType::attachedPropertiesFuncId 的调用。
 // rea decompile_all
 // name: QtQml::qmlAttachedPropertiesObject
 // address: 0x2c15a4

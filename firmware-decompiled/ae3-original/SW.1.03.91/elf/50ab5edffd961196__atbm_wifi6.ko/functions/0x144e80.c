@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、set_lowest_rate 的调用。
 // rea decompile_all
 // name: FUN_00144e80
 // address: 0x144e80

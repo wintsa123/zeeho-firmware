@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessible::updateAccessibility。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessible::updateAccessibility
 // address: 0x2098f0

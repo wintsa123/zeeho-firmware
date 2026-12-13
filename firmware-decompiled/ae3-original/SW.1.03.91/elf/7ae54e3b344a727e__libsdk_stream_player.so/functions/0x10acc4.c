@@ -1,3 +1,4 @@
+// 功能：构造 AWStreamPlayer 对象。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayer::AWStreamPlayer
 // address: 0x10acc4

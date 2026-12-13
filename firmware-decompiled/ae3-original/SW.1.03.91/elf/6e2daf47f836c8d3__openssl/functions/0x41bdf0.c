@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_asn1_get0_info。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_asn1_get0_info
 // address: 0x41bdf0

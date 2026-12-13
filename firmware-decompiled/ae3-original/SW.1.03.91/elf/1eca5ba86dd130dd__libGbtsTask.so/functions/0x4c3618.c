@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar1 与掩码 8 按位与的结果是否为零。
 // rea decompile_all
 // name: dm_sm_ulp_key_status
 // address: 0x4c3618

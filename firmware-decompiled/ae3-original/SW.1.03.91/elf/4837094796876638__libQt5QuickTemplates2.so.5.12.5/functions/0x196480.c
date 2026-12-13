@@ -1,3 +1,4 @@
+// 功能：调用 QQuickCheckBox::nextCheckStateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00196480
 // address: 0x196480

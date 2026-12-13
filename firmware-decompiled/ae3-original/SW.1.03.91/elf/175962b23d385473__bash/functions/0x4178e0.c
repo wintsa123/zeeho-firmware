@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_funmap_names。
 // rea decompile_all
 // name: <EXTERNAL>::rl_funmap_names
 // address: 0x4178e0

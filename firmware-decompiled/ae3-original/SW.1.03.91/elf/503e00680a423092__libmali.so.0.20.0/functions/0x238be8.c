@@ -1,3 +1,4 @@
+// 功能：执行静态初始化并通过 __cxa_atexit 登记清理函数。
 // rea decompile_all
 // name: _INIT_61
 // address: 0x238be8

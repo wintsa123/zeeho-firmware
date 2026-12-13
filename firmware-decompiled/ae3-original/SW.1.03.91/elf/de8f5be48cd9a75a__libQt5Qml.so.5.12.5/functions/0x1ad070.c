@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：初始化 Default。
 // rea decompile_all
 // name: QQmlPropertyPrivate::initDefault
 // address: 0x1ad070

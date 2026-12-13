@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPaddedRectangle 的 leftPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickPaddedRectangle::leftPaddingChanged
 // address: 0x1240e8

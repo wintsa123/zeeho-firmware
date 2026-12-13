@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dumpADIFProgConfig，不传入参数。
 // rea decompile_all
 // name: dumpADIFProgConfig
 // address: 0x246e10

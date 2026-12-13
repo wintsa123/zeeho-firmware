@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSessionControlMsg。
 // rea decompile_all
 // name: UDSDevice::getSessionControlMsg
 // address: 0x220140

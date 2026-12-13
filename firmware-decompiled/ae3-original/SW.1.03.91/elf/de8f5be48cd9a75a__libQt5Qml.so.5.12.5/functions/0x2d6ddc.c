@@ -1,3 +1,4 @@
+// 功能：QQmlType：创建 Function。
 // rea decompile_all
 // name: QQmlType::createFunction
 // address: 0x2d6ddc

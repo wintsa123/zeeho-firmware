@@ -1,3 +1,4 @@
+// 功能：调用 pcm_bytes_to_frames 并返回其结果。
 // rea decompile_all
 // name: pcm_bytes_to_frames
 // address: 0x1040f0

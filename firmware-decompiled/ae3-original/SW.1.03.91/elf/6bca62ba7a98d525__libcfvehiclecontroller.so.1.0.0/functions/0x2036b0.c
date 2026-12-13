@@ -1,3 +1,4 @@
+// 功能：构造 HeartService 对象。
 // rea decompile_all
 // name: HeartService::HeartService
 // address: 0x2036b0

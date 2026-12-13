@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDate::fromString。
 // rea decompile_all
 // name: <EXTERNAL>::QDate::fromString
 // address: 0x42eaa0

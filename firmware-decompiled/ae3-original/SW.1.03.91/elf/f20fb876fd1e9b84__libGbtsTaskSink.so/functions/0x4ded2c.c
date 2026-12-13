@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CH_FlushPendingQueueWithCid、SIGH_SignalQueueEmptyWithCid 的调用。
 // rea decompile_all
 // name: CH_FlushCidcbData
 // address: 0x4ded2c

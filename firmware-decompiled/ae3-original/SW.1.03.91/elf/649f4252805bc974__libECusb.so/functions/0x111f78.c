@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syscall。
 // rea decompile_all
 // name: usbi_get_tid
 // address: 0x111f78

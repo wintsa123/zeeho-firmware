@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 originXChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::originXChanged
 // address: 0x323828

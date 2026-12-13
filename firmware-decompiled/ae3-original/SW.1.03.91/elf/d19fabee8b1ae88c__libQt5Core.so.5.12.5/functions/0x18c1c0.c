@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUInt。
 // rea decompile_all
 // name: QByteArray::toUInt
 // address: 0x18c1c0

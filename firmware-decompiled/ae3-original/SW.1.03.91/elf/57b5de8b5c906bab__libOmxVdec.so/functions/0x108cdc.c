@@ -1,3 +1,4 @@
+// 功能：调用 __AwOmxVdecComponentCreate 并返回其结果。
 // rea decompile_all
 // name: AwOmxComponentCreate
 // address: 0x108cdc

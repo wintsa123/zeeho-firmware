@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FT_Set_Var_Design_Coordinates。
 // rea decompile_all
 // name: <EXTERNAL>::FT_Set_Var_Design_Coordinates
 // address: 0x107120

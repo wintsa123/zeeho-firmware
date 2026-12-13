@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickComboBox::keyPressEvent。
 // rea decompile_all
 // name: FUN_0019981c
 // address: 0x19981c

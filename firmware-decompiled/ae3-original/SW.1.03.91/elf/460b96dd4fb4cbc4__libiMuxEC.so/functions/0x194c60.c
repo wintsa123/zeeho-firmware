@@ -1,3 +1,4 @@
+// 功能：将调用转交给 policy_cache_find_data，不传入参数。
 // rea decompile_all
 // name: policy_cache_find_data
 // address: 0x194c60

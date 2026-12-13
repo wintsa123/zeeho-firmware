@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlProperty::isValid、QQmlProperty::name 的调用。
 // rea decompile_all
 // name: QQuickAnimator::transition
 // address: 0x2508d0

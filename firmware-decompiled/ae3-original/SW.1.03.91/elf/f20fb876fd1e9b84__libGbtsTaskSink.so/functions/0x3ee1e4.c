@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_read_class_of_device 的调用。
 // rea decompile_all
 // name: CsrBtCmReadCodReqHandler
 // address: 0x3ee1e4

@@ -1,3 +1,4 @@
+// 功能：调用 X509_CRL_set_issuer_name 并返回其结果。
 // rea decompile_all
 // name: X509_CRL_set_issuer_name
 // address: 0x18e700

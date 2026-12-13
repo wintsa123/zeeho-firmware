@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_move_data。
 // rea decompile_all
 // name: std::_Rb_tree_header::_M_move_data
 // address: 0x21e5e0

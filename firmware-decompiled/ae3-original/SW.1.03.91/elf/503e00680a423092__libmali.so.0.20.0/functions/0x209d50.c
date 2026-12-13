@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strnlen。
 // rea decompile_all
 // name: <EXTERNAL>::strnlen
 // address: 0x209d50

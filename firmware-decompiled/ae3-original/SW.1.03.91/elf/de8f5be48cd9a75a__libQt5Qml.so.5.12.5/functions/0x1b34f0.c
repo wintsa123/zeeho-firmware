@@ -1,3 +1,4 @@
+// 功能：QString：按下标访问元素。
 // rea decompile_all
 // name: QString::operator[]
 // address: 0x1b34f0

@@ -1,3 +1,4 @@
+// 功能：调用 XPlayerSetPlaybackSettings 并返回其结果。
 // rea decompile_all
 // name: XPlayerSetPlaybackSettings
 // address: 0x104730

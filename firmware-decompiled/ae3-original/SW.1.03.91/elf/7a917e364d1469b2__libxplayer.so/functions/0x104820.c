@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompGetMediaInfo 并返回其结果。
 // rea decompile_all
 // name: DemuxCompGetMediaInfo
 // address: 0x104820

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_00726518 的操作。
 // rea decompile_all
 // name: dm_acl_policy_manager_init
 // address: 0x4ca474

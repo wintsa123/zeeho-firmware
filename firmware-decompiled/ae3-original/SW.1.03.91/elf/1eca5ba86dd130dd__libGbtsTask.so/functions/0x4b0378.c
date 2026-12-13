@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppDeactivateReq 消息。
 // rea decompile_all
 // name: CsrBtSppDeactivateReqSer
 // address: 0x4b0378

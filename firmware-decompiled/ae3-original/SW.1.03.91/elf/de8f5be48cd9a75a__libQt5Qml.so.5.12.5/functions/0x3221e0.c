@@ -1,3 +1,4 @@
+// 功能：QQmlLocale：注册 StringLocaleCompare。
 // rea decompile_all
 // name: QQmlLocale::registerStringLocaleCompare
 // address: 0x3221e0

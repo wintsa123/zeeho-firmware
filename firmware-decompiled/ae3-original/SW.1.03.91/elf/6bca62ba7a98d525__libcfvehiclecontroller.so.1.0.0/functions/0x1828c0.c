@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：发送 NotificationData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::sendNotificationData
 // address: 0x1828c0

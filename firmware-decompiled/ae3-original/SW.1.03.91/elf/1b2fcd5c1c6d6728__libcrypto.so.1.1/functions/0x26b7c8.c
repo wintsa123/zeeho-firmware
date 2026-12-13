@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NCONF_get_number_e、TS_RESP_CTX_set_clock_precision_digits 的调用。
 // rea decompile_all
 // name: TS_CONF_set_clock_precision_digits
 // address: 0x26b7c8

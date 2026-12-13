@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_SESSION_free、CRYPTO_free 的调用。
 // rea decompile_all
 // name: SSL_clear
 // address: 0x1345c8

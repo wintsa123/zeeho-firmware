@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 == 0 的值。
 // rea decompile_all
 // name: QPlatformClipboard::supportsMode
 // address: 0x203f80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、sdkCoreResetDevice 的调用。
 // rea decompile_all
 // name: FUN_002344f4
 // address: 0x2344f4

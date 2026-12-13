@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapcPushMessageReq 消息。
 // rea decompile_all
 // name: CsrBtMapcPushMessageReqDes
 // address: 0x496c60

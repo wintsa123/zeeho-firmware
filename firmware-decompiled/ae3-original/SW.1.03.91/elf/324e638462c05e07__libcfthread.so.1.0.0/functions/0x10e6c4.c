@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 compare_exchange_strong、mmi::utils::Condition::notify_all 的调用。
 // rea decompile_all
 // name: mmi::utils::CFThreadPool::shutdown
 // address: 0x10e6c4

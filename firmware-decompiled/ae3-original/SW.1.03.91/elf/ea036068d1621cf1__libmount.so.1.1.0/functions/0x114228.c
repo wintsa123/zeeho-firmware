@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、mnt_table_remove_fs 的调用。
 // rea decompile_all
 // name: mnt_reset_table
 // address: 0x114228

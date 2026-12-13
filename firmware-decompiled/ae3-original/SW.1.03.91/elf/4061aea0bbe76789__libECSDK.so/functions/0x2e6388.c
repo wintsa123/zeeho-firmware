@@ -1,3 +1,4 @@
+// 功能：析构 list 对象。
 // rea decompile_all
 // name: std::__cxx11::list<std::__cxx11::string,std::allocator<std::__cxx11::string>>::~list
 // address: 0x2e6388

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickParticleAffector::whenCollidingWithChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0013062c
 // address: 0x13062c

@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 VRTextReceived 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onVRTextReceived
 // address: 0x144408

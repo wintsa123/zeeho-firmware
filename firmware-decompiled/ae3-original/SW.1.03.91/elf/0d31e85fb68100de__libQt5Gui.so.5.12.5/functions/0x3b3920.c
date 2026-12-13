@@ -1,3 +1,4 @@
+// 功能：QOpenGLDebugMessage：比较两个值是否相等。
 // rea decompile_all
 // name: QOpenGLDebugMessage::operator==
 // address: 0x3b3920

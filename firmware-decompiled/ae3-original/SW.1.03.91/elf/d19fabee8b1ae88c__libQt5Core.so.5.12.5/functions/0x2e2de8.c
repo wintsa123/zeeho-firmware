@@ -1,3 +1,4 @@
+// 功能：QObjectPrivate：判断是否为 Sender。
 // rea decompile_all
 // name: QObjectPrivate::isSender
 // address: 0x2e2de8

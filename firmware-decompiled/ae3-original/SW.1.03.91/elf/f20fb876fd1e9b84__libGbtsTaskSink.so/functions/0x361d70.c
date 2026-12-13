@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)((&sppAppInstData)[param_1] + 0x3e) 的值。
 // rea decompile_all
 // name: spp_get_channel_by_connect
 // address: 0x361d70

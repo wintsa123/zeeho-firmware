@@ -1,3 +1,4 @@
+// 功能：QSGDynamicTexture：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSGDynamicTexture::metaObject
 // address: 0x270d98

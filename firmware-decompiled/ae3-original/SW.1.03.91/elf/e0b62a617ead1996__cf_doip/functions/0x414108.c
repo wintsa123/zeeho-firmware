@@ -1,3 +1,4 @@
+// 功能：string：访问内部数据指针。
 // rea decompile_all
 // name: std::__cxx11::string::_M_data
 // address: 0x414108

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::settings::ISettingsObserver>>>::destroy<std::weak_ptr<mmi::settings::ISettingsObserver>>
 // address: 0x1af0b0

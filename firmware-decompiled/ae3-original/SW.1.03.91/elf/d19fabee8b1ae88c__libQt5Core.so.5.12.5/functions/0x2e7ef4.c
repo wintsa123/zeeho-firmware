@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QObject::installEventFilter
 // address: 0x2e7ef4

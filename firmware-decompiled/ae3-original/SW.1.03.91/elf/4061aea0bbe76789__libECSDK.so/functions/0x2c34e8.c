@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RSA_sign、__errno_location 的调用。
 // rea decompile_all
 // name: adb_auth_sign
 // address: 0x2c34e8

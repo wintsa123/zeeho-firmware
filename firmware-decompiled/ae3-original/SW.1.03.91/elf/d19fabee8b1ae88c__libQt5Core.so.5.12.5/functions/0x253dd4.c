@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isRelativePath 的调用。
 // rea decompile_all
 // name: QDir::makeAbsolute
 // address: 0x253dd4

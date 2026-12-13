@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGAreaAllocator::~QSGAreaAllocator。
 // rea decompile_all
 // name: FUN_0026f0bc
 // address: 0x26f0bc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isActive，不传入参数。
 // rea decompile_all
 // name: QAccessible::isActive
 // address: 0x1eb9e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 empty、data 的调用。
 // rea decompile_all
 // name: FUN_0041791c
 // address: 0x41791c

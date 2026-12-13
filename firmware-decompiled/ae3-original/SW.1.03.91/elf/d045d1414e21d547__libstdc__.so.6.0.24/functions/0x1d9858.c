@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::ios_base::ios_base。
 // rea decompile_all
 // name: FUN_001d9858
 // address: 0x1d9858

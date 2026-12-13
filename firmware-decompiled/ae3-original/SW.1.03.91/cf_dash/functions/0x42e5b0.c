@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractListModel::dropMimeData。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractListModel::dropMimeData
 // address: 0x42e5b0

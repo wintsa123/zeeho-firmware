@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xAxisRotation。
 // rea decompile_all
 // name: QQuickPathArc::xAxisRotation
 // address: 0x206510

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_004052b8
 // address: 0x4052b8

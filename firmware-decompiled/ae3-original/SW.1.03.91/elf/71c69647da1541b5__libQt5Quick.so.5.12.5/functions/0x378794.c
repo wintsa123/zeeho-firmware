@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectSource 的 samplesChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectSource::samplesChanged
 // address: 0x378794

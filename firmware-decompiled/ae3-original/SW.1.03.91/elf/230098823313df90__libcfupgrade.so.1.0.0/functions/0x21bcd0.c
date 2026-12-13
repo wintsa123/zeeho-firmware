@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelUpgradeTask。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::cancelUpgradeTask
 // address: 0x21bcd0

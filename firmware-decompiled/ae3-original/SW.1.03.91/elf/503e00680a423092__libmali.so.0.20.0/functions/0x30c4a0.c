@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: eglp_config_set_attributes
 // address: 0x30c4a0

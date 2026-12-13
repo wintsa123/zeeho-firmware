@@ -1,3 +1,4 @@
+// 功能：CameraParameters：读取 PictureFormat。
 // rea decompile_all
 // name: android::CameraParameters::getPictureFormat
 // address: 0x139188

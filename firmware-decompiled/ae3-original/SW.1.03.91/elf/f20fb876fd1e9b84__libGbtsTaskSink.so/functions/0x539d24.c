@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度。
 // rea decompile_all
 // name: goc_socket_pcm_open
 // address: 0x539d24

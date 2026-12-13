@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：设置 Modified。
 // rea decompile_all
 // name: QTextDocumentPrivate::setModified
 // address: 0x2aaa4c

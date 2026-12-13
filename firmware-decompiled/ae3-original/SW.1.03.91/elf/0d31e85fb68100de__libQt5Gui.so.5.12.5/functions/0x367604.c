@@ -1,3 +1,4 @@
+// 功能：析构 QTextureGlyphCache 对象。
 // rea decompile_all
 // name: QTextureGlyphCache::~QTextureGlyphCache
 // address: 0x367604

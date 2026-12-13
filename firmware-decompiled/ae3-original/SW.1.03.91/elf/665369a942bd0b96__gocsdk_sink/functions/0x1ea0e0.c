@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutexattr_init、pthread_mutexattr_settype 的调用。
 // rea decompile_all
 // name: FUN_001ea0e0
 // address: 0x1ea0e0

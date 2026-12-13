@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 geteuid 的调用。
 // rea decompile_all
 // name: key_decryptsession_pk
 // address: 0x1f4300

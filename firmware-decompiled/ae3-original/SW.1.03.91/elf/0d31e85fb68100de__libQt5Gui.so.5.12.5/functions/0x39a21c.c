@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::currentContext、QOpenGLContext::QOpenGLContext 的调用。
 // rea decompile_all
 // name: QOpenGLConfig::Gpu::fromContext
 // address: 0x39a21c

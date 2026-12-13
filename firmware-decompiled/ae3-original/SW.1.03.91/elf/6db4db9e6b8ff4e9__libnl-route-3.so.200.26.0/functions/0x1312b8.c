@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_set_type、calloc 的调用。
 // rea decompile_all
 // name: FUN_001312b8
 // address: 0x1312b8

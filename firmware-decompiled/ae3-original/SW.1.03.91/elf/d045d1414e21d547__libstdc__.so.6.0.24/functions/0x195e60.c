@@ -1,3 +1,4 @@
+// 功能：ios：交换对象内容。
 // rea decompile_all
 // name: std::ios::swap
 // address: 0x195e60

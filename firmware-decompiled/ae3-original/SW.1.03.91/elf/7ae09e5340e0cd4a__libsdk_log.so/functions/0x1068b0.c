@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get4LE、android_lookupEventTag 的调用。
 // rea decompile_all
 // name: android_log_processBinaryLogBuffer
 // address: 0x1068b0

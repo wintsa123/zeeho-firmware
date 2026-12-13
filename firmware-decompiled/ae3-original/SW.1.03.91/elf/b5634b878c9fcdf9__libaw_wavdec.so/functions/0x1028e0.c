@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVpredictor_pole，不传入参数。
 // rea decompile_all
 // name: AudioWAVpredictor_pole
 // address: 0x1028e0

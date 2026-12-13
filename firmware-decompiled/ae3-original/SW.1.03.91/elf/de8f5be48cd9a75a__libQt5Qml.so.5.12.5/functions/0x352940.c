@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex::isValid、isDescendantOf 的调用。
 // rea decompile_all
 // name: QQmlDelegateModel::_q_layoutChanged
 // address: 0x352940

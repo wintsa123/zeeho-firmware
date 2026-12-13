@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_reallocate_map。
 // rea decompile_all
 // name: std::deque<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::_M_reallocate_map
 // address: 0x1eabe0

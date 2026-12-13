@@ -1,3 +1,4 @@
+// 功能：QQuickButtonGroup：判断是否为 Exclusive。
 // rea decompile_all
 // name: QQuickButtonGroup::isExclusive
 // address: 0x1950d4

@@ -1,3 +1,4 @@
+// 功能：构造 QQmlTimer 对象。
 // rea decompile_all
 // name: QQmlTimer::QQmlTimer
 // address: 0x356f8c

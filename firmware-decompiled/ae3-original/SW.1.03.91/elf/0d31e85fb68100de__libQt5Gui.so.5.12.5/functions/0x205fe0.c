@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：设置 DesktopFileName。
 // rea decompile_all
 // name: QGuiApplication::setDesktopFileName
 // address: 0x205fe0

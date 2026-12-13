@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x54 处的字段。
 // rea decompile_all
 // name: libusb_get_device_speed
 // address: 0x104ef8

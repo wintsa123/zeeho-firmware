@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsProcessPictureFinish。
 // rea decompile_all
 // name: AvsProcessPictureFinish
 // address: 0x102550

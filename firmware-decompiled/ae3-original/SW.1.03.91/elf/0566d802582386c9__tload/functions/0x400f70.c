@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 loadavg。
 // rea decompile_all
 // name: <EXTERNAL>::loadavg
 // address: 0x400f70

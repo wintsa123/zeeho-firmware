@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 HighlightedText。
 // rea decompile_all
 // name: QQuickPalette::setHighlightedText
 // address: 0x1851c0

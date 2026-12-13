@@ -1,3 +1,4 @@
+// 功能：QElapsedTimer：判断是否为 Monotonic。
 // rea decompile_all
 // name: QElapsedTimer::isMonotonic
 // address: 0x2fee58

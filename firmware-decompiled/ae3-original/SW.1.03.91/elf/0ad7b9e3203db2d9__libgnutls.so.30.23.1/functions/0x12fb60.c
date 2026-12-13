@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 memmem。
 // rea decompile_all
 // name: <EXTERNAL>::memmem
 // address: 0x12fb60

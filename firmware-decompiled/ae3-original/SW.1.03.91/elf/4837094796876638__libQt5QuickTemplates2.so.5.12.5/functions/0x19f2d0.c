@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 HorizontalPadding。
 // rea decompile_all
 // name: QQuickControl::resetHorizontalPadding
 // address: 0x19f2d0

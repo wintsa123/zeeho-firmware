@@ -1,3 +1,4 @@
+// 功能：析构 anon_server_credentials 对象。
 // rea decompile_all
 // name: gnutls::anon_server_credentials::~anon_server_credentials
 // address: 0x108b10

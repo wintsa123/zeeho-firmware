@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hfp_get_connection_addr_by_index、pbap_download_by_offset 的调用。
 // rea decompile_all
 // name: delay_update_calllog
 // address: 0x12d5d0

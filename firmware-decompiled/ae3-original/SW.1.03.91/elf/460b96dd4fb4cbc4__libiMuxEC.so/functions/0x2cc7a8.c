@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、BUF_strdup 的调用。
 // rea decompile_all
 // name: UI_create_method
 // address: 0x2cc7a8

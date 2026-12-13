@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libusb_get_bus_number、libusb_get_device_address 的调用。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::getDeviceName
 // address: 0x2714f0

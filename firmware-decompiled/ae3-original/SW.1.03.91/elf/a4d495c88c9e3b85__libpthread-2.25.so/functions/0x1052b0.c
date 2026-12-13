@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sched_setparam。
 // rea decompile_all
 // name: <EXTERNAL>::sched_setparam
 // address: 0x1052b0

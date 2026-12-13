@@ -1,3 +1,4 @@
+// 功能：QShaderNodesLoader：设置 Device。
 // rea decompile_all
 // name: QShaderNodesLoader::setDevice
 // address: 0x390fb8

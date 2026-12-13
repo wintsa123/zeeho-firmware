@@ -1,3 +1,4 @@
+// 功能：构造 QFontEngineMulti 对象。
 // rea decompile_all
 // name: QFontEngineMulti::QFontEngineMulti
 // address: 0x275930

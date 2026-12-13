@@ -1,3 +1,4 @@
+// 功能：读取 DeviceIdFromCid。
 // rea decompile_all
 // name: getDeviceIdFromCid
 // address: 0x373aa8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkMallocCreate、CsrPanic 的调用。
 // rea decompile_all
 // name: rfc_create_linestatus_cmdrsp
 // address: 0x4f1c84

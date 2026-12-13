@@ -1,3 +1,4 @@
+// 功能：QRasterPlatformPixmap：设置 DevicePixelRatio。
 // rea decompile_all
 // name: QRasterPlatformPixmap::setDevicePixelRatio
 // address: 0x2560f0

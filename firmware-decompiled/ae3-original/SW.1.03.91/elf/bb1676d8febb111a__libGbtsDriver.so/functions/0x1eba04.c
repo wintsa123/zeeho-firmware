@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 patch_config_read、strtol 的调用。
 // rea decompile_all
 // name: patch_config_read_int
 // address: 0x1eba04

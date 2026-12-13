@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattBredrAcceptReq 消息。
 // rea decompile_all
 // name: CsrBtGattBredrAcceptReqSer
 // address: 0x4667ec

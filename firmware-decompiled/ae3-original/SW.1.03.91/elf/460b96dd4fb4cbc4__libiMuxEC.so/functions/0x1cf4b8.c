@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lockdownd_get_value、plist_get_node_type 的调用。
 // rea decompile_all
 // name: lockdownd_get_sync_data_classes
 // address: 0x1cf4b8

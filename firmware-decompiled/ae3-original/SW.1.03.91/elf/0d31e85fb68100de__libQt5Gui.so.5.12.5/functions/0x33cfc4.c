@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Pixmap。
 // rea decompile_all
 // name: QPainter::drawPixmap
 // address: 0x33cfc4

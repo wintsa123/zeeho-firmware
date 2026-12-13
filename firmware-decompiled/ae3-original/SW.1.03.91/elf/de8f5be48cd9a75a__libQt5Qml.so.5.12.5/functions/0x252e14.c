@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::QObjectWrapper::lookupGetter。
 // rea decompile_all
 // name: FUN_00252e14
 // address: 0x252e14

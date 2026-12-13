@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：设置 FillColor。
 // rea decompile_all
 // name: QQuickPaintedItem::setFillColor
 // address: 0x20d200

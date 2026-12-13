@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_des_decrypt，不传入参数。
 // rea decompile_all
 // name: nettle_des_decrypt
 // address: 0x109410

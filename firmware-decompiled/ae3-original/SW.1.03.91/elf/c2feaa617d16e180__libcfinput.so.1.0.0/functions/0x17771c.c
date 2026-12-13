@@ -1,3 +1,4 @@
+// 功能：new_allocator：释放已分配的存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>>::deallocate
 // address: 0x17771c

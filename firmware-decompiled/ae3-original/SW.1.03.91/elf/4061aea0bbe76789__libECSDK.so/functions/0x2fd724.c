@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::BuiltStyledStreamWriter::writeCommentBeforeValue、Json::BuiltStyledStreamWriter::writeIndent 的调用。
 // rea decompile_all
 // name: FUN_002fd724
 // address: 0x2fd724

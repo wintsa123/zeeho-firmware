@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_CTX_add_server_custom_ext，不传入参数。
 // rea decompile_all
 // name: SSL_CTX_add_server_custom_ext
 // address: 0x191a10

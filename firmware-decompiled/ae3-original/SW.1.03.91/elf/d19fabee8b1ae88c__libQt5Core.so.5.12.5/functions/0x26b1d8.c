@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QUrl::userName。
 // rea decompile_all
 // name: FUN_0026b1d8
 // address: 0x26b1d8

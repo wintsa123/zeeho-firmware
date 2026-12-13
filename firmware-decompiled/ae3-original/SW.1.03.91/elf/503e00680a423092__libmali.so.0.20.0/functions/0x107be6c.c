@@ -1,3 +1,4 @@
+// 功能：析构 wfstream 对象。
 // rea decompile_all
 // name: std::wfstream::~wfstream
 // address: 0x107be6c

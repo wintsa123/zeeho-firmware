@@ -1,3 +1,4 @@
+// 功能：调用 CMS_signed_get_attr_by_NID 并返回其结果。
 // rea decompile_all
 // name: CMS_signed_get_attr_by_NID
 // address: 0x199130

@@ -1,3 +1,4 @@
+// 功能：调用 MessageCenterData::messageListChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00623fd8
 // address: 0x623fd8

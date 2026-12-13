@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::ICFRpcClient>::weak_ptr
 // address: 0x1f7718

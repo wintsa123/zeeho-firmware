@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_hfp_call，不传入参数。
 // rea decompile_all
 // name: is_hfp_call
 // address: 0x240430

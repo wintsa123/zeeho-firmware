@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_function_of_keyseq_len，不传入参数。
 // rea decompile_all
 // name: rl_function_of_keyseq_len
 // address: 0x116300

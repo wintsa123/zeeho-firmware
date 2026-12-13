@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerGetVideoStreamFrameNum。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerGetVideoStreamFrameNum
 // address: 0x104aa0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilServDeactivateStart。
 // rea decompile_all
 // name: CsrBtOpsDeactivateReqHandler
 // address: 0x37c51c

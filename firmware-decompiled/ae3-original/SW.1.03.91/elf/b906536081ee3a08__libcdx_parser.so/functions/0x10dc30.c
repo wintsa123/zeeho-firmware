@@ -1,3 +1,4 @@
+// 功能：调用 SubmitLastData 并返回其结果。
 // rea decompile_all
 // name: SubmitLastData
 // address: 0x10dc30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 postPXCNotify。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::postPXCNotify
 // address: 0x1e7150

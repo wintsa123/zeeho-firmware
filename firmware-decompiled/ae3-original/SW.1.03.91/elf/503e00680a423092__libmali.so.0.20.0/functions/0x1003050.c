@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、NEON_shl 的调用。
 // rea decompile_all
 // name: FUN_01003050
 // address: 0x1003050

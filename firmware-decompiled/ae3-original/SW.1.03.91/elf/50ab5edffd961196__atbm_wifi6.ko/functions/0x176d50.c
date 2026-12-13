@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、etf_param_init 的调用。
 // rea decompile_all
 // name: atbm_dev_etf_test
 // address: 0x176d50

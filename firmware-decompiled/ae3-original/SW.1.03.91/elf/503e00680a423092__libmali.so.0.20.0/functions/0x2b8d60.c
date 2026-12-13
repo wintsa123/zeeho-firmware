@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&PTR_s_no_error_01348960)[param_1 & 0xffffffff] 的值。
 // rea decompile_all
 // name: FUN_002b8d60
 // address: 0x2b8d60

@@ -1,3 +1,4 @@
+// 功能：析构 _Temporary_buffer 对象。
 // rea decompile_all
 // name: std::_Temporary_buffer<QPersistentModelIndex*,QPersistentModelIndex>::~_Temporary_buffer
 // address: 0x18da20

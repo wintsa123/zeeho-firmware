@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::killTimer。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::killTimer
 // address: 0x108e30

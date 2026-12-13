@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerSettingData::absAntiLockBrakingSystemChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00644db0
 // address: 0x644db0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cpuinfo。
 // rea decompile_all
 // name: <EXTERNAL>::cpuinfo
 // address: 0x402a10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 makePath。
 // rea decompile_all
 // name: Json::Path::makePath
 // address: 0x137ad0

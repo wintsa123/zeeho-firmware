@@ -1,3 +1,4 @@
+// 功能：QFSFileEngine：设置 FileTime。
 // rea decompile_all
 // name: QFSFileEngine::setFileTime
 // address: 0x292480

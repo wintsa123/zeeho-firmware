@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_priority_set_direct。
 // rea decompile_all
 // name: gnutls_set_default_priority
 // address: 0x147948

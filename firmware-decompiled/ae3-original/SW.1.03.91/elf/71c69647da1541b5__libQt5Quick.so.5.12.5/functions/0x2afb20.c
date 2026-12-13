@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00229c8c。
 // rea decompile_all
 // name: QQuickItemPrivate::resources_count
 // address: 0x2afb20

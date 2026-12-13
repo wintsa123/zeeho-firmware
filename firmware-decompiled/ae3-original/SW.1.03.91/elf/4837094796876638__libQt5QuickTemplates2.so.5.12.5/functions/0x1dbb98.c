@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 wheelEnabledChanged 信号。
 // rea decompile_all
 // name: QQuickControl::wheelEnabledChanged
 // address: 0x1dbb98

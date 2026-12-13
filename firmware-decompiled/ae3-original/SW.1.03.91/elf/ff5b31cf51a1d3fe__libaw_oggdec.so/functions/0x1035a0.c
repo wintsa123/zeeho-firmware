@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _vorbis_unpack_books，不传入参数。
 // rea decompile_all
 // name: _vorbis_unpack_books
 // address: 0x1035a0

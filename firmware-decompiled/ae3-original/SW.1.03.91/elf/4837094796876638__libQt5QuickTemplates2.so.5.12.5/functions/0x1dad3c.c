@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 editTextChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::editTextChanged
 // address: 0x1dad3c

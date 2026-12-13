@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlPropertyValueInterceptor::QQmlPropertyValueInterceptor。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlPropertyValueInterceptor::QQmlPropertyValueInterceptor
 // address: 0x2119e0

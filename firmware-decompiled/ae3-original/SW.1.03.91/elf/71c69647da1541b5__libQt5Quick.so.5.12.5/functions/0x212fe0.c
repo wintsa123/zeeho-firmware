@@ -1,3 +1,4 @@
+// 功能：将调用转交给 velocityTimelineCompleted。
 // rea decompile_all
 // name: QQuickFlickable::velocityTimelineCompleted
 // address: 0x212fe0

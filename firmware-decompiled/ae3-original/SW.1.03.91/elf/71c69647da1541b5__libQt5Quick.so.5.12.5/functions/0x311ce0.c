@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 lineCountChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::lineCountChanged
 // address: 0x311ce0

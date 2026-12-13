@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isNull、QImage 的调用。
 // rea decompile_all
 // name: QImage::rgbSwapped_helper
 // address: 0x23c048

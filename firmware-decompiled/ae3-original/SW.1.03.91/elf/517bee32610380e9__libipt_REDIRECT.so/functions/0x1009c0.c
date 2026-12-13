@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_service_to_port。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_service_to_port
 // address: 0x1009c0

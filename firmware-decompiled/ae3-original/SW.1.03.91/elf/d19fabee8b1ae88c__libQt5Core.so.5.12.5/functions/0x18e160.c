@@ -1,3 +1,4 @@
+// 功能：将调用转交给 key。
 // rea decompile_all
 // name: QMetaEnum::key
 // address: 0x18e160

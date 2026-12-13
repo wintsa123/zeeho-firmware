@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + 0x30) 的值。
 // rea decompile_all
 // name: QStorageInfo::bytesTotal
 // address: 0x26368c

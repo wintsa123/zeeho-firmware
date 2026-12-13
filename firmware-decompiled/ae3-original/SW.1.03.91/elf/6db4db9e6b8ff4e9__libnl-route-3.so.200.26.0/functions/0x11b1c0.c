@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flnl_request_set_tos，不传入参数。
 // rea decompile_all
 // name: flnl_request_set_tos
 // address: 0x11b1c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_client_locks、dm_sm_acl_closed 的调用。
 // rea decompile_all
 // name: dm_acl_callback_closed
 // address: 0x4cd7a4

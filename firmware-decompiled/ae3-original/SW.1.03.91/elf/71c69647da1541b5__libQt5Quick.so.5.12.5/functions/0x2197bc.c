@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPropertyChanges::QQuickPropertyChanges 的调用。
 // rea decompile_all
 // name: FUN_002197bc
 // address: 0x2197bc

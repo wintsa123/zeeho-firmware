@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Pwd_flag_0304，不传入参数。
 // rea decompile_all
 // name: Pwd_flag_0304
 // address: 0x10de00

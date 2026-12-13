@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hasDynamicConstraint、ensureColumnAndRowData 的调用。
 // rea decompile_all
 // name: QGridLayoutEngine::sizeHint
 // address: 0x38479c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar2 + 0x48 处的函数指针间接调用。
 // rea decompile_all
 // name: std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>::equal
 // address: 0x3bb988

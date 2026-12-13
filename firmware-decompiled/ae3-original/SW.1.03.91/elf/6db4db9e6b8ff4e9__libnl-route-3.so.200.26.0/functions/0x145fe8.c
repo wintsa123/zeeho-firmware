@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2type。
 // rea decompile_all
 // name: rtnl_route_str2metric
 // address: 0x145fe8

@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 brightnessLevelChanged 信号。
 // rea decompile_all
 // name: SettingData::brightnessLevelChanged
 // address: 0x6c5778

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hw_param_set_last、hw_param_update_var 的调用。
 // rea decompile_all
 // name: _snd_pcm_hw_param_set_last
 // address: 0x10964c

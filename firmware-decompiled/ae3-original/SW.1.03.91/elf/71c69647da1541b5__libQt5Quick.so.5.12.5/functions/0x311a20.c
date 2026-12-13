@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::boundingRect、QQuickItem::width 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::clipRect
 // address: 0x311a20

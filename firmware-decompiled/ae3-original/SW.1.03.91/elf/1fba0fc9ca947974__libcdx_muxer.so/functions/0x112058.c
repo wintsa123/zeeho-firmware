@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tsPutBe32Bits、memcpy 的调用。
 // rea decompile_all
 // name: TsWritePacket
 // address: 0x112058

@@ -1,3 +1,4 @@
+// 功能：读取 pair_list。
 // rea decompile_all
 // name: read_pair_list
 // address: 0x250b90

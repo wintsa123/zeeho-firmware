@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_cache_get_first。
 // rea decompile_all
 // name: <EXTERNAL>::nl_cache_get_first
 // address: 0x106700

@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFFuture<mmi::power::sys_power_state_t>>::shared_ptr<std::allocator<mmi::utils::CFFuture<mmi::power::sys_power_state_t>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::power::sys_power_state_t>>&>
 // address: 0x15fdd4

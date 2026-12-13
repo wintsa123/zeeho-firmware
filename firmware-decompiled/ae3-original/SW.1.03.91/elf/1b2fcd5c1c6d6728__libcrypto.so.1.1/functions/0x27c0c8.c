@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_chain_up_ref 的调用。
 // rea decompile_all
 // name: X509_STORE_CTX_get1_chain
 // address: 0x27c0c8

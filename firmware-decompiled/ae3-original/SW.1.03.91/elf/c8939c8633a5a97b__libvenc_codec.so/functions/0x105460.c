@@ -1,3 +1,4 @@
+// 功能：写入 exif_element。
 // rea decompile_all
 // name: write_exif_element
 // address: 0x105460

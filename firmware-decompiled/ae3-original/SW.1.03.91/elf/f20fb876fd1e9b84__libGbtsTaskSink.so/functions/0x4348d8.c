@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeEventConnectionInd 消息。
 // rea decompile_all
 // name: CsrBtCmLeEventConnectionIndSer
 // address: 0x4348d8

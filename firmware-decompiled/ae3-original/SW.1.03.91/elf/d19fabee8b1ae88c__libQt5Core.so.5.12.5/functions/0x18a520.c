@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activateCallbacks，不传入参数。
 // rea decompile_all
 // name: QInternal::activateCallbacks
 // address: 0x18a520

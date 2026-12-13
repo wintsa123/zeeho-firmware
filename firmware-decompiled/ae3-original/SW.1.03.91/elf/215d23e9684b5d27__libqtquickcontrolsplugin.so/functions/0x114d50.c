@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::right。
 // rea decompile_all
 // name: <EXTERNAL>::QString::right
 // address: 0x114d50

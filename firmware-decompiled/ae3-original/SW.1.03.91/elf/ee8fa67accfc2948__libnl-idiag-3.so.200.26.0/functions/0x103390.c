@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_object_diff。
 // rea decompile_all
 // name: <EXTERNAL>::nl_object_diff
 // address: 0x103390

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickFramebufferObject::Renderer::invalidateFramebufferObject
 // address: 0x38e658

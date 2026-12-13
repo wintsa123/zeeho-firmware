@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。
 // rea decompile_all
 // name: FUN_000846ac
 // address: 0x846ac

@@ -1,3 +1,4 @@
+// 功能：String8：读取 PathLeaf。
 // rea decompile_all
 // name: android::String8::getPathLeaf
 // address: 0x110df4

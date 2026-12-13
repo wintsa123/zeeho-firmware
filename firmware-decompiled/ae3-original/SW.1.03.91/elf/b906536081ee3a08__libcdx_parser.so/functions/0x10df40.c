@@ -1,3 +1,4 @@
+// 功能：调用 matroska_read_header 并返回其结果。
 // rea decompile_all
 // name: matroska_read_header
 // address: 0x10df40

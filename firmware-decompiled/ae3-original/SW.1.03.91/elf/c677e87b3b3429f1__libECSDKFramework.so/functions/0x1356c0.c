@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getResponse。
 // rea decompile_all
 // name: ECSDKFrameWork::ICustomDataResponseImpl::getResponse
 // address: 0x1356c0

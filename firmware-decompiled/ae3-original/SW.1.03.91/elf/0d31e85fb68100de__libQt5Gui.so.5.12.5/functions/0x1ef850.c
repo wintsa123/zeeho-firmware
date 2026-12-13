@@ -1,3 +1,4 @@
+// 功能：析构 QStaticTextUserData 对象。
 // rea decompile_all
 // name: QStaticTextUserData::~QStaticTextUserData
 // address: 0x1ef850

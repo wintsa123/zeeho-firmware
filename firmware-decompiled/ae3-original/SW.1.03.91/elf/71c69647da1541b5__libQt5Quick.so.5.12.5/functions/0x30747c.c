@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBasicTimer::stop、addCommand 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::internalDelete
 // address: 0x30747c

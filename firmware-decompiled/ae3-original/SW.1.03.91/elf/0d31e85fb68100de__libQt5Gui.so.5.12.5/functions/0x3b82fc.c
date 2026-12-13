@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：判断是否为 TextureView。
 // rea decompile_all
 // name: QOpenGLTexture::isTextureView
 // address: 0x3b82fc

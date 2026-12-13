@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_escdelay_sp，不传入参数。
 // rea decompile_all
 // name: get_escdelay_sp
 // address: 0x112ca0

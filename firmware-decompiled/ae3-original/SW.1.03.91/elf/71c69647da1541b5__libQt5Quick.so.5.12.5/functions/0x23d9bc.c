@@ -1,3 +1,4 @@
+// 功能：读取 QQuickPixmap 的高度。
 // rea decompile_all
 // name: QQuickPixmap::height
 // address: 0x23d9bc

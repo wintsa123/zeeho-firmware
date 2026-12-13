@@ -1,3 +1,4 @@
+// 功能：将调用转交给 falsename，不传入参数。
 // rea decompile_all
 // name: std::numpunct<wchar_t>::falsename
 // address: 0x194aa0

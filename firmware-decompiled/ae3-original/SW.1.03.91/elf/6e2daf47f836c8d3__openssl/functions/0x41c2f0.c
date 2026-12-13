@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 i2d_PKCS12_bio。
 // rea decompile_all
 // name: <EXTERNAL>::i2d_PKCS12_bio
 // address: 0x41c2f0

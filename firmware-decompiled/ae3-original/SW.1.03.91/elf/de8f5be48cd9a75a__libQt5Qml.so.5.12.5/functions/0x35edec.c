@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)(param_1[1] - *param_1 >> 3) * -0x55555555 == 0 的值。
 // rea decompile_all
 // name: FUN_0035edec
 // address: 0x35edec

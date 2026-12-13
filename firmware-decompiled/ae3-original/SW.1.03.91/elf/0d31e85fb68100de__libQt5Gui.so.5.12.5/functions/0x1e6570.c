@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focalPoint。
 // rea decompile_all
 // name: QRadialGradient::focalPoint
 // address: 0x1e6570

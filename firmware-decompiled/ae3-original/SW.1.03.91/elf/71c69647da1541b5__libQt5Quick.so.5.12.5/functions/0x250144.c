@@ -1,3 +1,4 @@
+// 功能：构造 QQuickUniformAnimator 对象。
 // rea decompile_all
 // name: QQuickUniformAnimator::QQuickUniformAnimator
 // address: 0x250144

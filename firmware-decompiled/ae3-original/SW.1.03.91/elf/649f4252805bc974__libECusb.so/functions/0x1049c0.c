@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_wait_for_event，不传入参数。
 // rea decompile_all
 // name: libusb_wait_for_event
 // address: 0x1049c0

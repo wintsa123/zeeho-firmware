@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QOpenGLEngineSharedShaders::cleanupCustomStage。
 // rea decompile_all
 // name: FUN_003aa2a4
 // address: 0x3aa2a4

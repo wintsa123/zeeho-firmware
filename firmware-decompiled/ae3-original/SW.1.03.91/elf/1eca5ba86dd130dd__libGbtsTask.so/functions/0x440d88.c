@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmRepairInd 消息。
 // rea decompile_all
 // name: CsrBtCmSmRepairIndSer
 // address: 0x440d88

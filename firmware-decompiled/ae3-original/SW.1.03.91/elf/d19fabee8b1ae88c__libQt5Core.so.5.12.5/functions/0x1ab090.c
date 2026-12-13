@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtPrivate::ResultStoreBase::hasNextResult、QWaitCondition::wait 的调用。
 // rea decompile_all
 // name: FUN_001ab090
 // address: 0x1ab090

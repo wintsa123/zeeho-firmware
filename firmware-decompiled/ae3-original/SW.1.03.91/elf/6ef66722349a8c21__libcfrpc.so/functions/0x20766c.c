@@ -1,3 +1,4 @@
+// 功能：构造 eventfd_select_interrupter 对象。
 // rea decompile_all
 // name: asio::detail::eventfd_select_interrupter::eventfd_select_interrupter
 // address: 0x20766c

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpIfconfigNatReq 消息。
 // rea decompile_all
 // name: CsrIpIfconfigNatReqSer
 // address: 0x523114

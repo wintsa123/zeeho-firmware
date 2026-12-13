@@ -1,3 +1,4 @@
+// 功能：将调用转交给 good。
 // rea decompile_all
 // name: std::wios::good
 // address: 0x197c50

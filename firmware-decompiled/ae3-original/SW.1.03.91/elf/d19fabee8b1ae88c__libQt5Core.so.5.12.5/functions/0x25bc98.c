@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar1 + 200 处的函数指针间接调用。
 // rea decompile_all
 // name: QFileInfo::ownerId
 // address: 0x25bc98

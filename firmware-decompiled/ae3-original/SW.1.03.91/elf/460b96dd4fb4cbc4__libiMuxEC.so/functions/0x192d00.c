@@ -1,3 +1,4 @@
+// 功能：tihmstar：写入 Socket。
 // rea decompile_all
 // name: tihmstar::writeSocket
 // address: 0x192d00

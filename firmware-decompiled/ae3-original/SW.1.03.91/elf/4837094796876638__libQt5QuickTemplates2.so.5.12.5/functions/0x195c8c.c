@@ -1,3 +1,4 @@
+// 功能：QQuickButtonGroup：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickButtonGroup::qt_metacall
 // address: 0x195c8c

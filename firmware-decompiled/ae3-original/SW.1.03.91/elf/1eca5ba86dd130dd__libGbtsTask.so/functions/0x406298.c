@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RfcPortnegResSend。
 // rea decompile_all
 // name: CsrBtCmRfcPortNegResHandler
 // address: 0x406298

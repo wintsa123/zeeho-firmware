@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、get_device 的调用。
 // rea decompile_all
 // name: usb_get_intf
 // address: 0x100920

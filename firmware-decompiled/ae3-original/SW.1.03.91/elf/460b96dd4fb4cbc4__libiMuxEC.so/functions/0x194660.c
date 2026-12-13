@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_insert_aux，不传入参数。
 // rea decompile_all
 // name: std::vector<bool,std::allocator<bool>>::_M_insert_aux
 // address: 0x194660

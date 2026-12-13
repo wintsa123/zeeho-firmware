@@ -1,3 +1,4 @@
+// 功能：DoAutoFocusThread：读取 ThreadStatus。
 // rea decompile_all
 // name: android::CameraHardware::DoAutoFocusThread::getThreadStatus
 // address: 0x1422bc

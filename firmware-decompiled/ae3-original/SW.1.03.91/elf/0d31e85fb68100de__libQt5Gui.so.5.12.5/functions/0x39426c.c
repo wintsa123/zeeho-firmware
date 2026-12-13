@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00393f14、FUN_00393fa0。
 // rea decompile_all
 // name: QMatrix4x4::determinant
 // address: 0x39426c

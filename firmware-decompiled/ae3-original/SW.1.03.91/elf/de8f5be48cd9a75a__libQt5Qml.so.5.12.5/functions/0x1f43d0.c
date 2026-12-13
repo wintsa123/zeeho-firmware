@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 recordError、asString 的调用。
 // rea decompile_all
 // name: QmlIR::IRBuilder::defineQMLObject
 // address: 0x1f43d0

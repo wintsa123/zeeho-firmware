@@ -1,3 +1,4 @@
+// 功能：构造 QVulkanInstance 对象。
 // rea decompile_all
 // name: QVulkanInstance::QVulkanInstance
 // address: 0x3c9de4

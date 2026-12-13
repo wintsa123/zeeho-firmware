@@ -1,3 +1,4 @@
+// 功能：QCborArray：执行赋值操作。
 // rea decompile_all
 // name: QCborArray::operator=
 // address: 0x30a664

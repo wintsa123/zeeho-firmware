@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RC4。
 // rea decompile_all
 // name: <EXTERNAL>::RC4
 // address: 0x41bd70

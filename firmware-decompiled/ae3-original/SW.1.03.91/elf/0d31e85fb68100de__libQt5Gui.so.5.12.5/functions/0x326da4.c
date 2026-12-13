@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPaintEngineEx::clip。
 // rea decompile_all
 // name: FUN_00326da4
 // address: 0x326da4

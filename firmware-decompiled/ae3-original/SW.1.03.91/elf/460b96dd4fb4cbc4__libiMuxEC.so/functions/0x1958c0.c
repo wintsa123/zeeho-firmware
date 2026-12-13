@@ -1,3 +1,4 @@
+// 功能：调用 PKCS1_MGF1 并返回其结果。
 // rea decompile_all
 // name: PKCS1_MGF1
 // address: 0x1958c0

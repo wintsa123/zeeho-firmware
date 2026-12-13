@@ -1,3 +1,4 @@
+// 功能：将调用转交给 directionChanged。
 // rea decompile_all
 // name: QQuickPathArc::directionChanged
 // address: 0x207850

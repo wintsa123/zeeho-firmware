@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 COMP_expand_block 的调用。
 // rea decompile_all
 // name: FUN_00210c6c
 // address: 0x210c6c

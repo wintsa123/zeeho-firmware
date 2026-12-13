@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_method_type。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_method_type
 // address: 0x11dce0

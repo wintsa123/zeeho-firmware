@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freezeObject。
 // rea decompile_all
 // name: QV8Engine::freezeObject
 // address: 0x1aec10

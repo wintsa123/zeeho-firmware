@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlError::QQmlError、QCoreApplication::translate 的调用。
 // rea decompile_all
 // name: FUN_00307950
 // address: 0x307950

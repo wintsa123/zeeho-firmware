@@ -1,3 +1,4 @@
+// 功能：CpManagerListenHandler：处理 ClientListening。
 // rea decompile_all
 // name: mmi::cp::CpManagerListenHandler::handleClientListening
 // address: 0x1f727c

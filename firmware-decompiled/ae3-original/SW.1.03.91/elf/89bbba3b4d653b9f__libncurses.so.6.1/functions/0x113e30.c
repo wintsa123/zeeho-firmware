@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wcolor_set，不传入参数。
 // rea decompile_all
 // name: wcolor_set
 // address: 0x113e30

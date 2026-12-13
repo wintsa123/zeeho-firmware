@@ -1,3 +1,4 @@
+// 功能：发送 to_hci。
 // rea decompile_all
 // name: send_to_hci
 // address: 0x237cf0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_gcdext_1、__gmpn_mul_1 的调用。
 // rea decompile_all
 // name: __gmpn_gcdext_lehmer_n
 // address: 0x12b5c4

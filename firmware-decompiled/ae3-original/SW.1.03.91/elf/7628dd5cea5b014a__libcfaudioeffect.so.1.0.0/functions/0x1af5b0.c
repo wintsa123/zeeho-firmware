@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：取得内部存储指针。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::audio::Mp3PlayerHandler,std::allocator<mmi::audio::Mp3PlayerHandler>,(__gnu_cxx::_Lock_policy)2>::_M_ptr
 // address: 0x1af5b0

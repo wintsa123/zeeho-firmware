@@ -1,3 +1,4 @@
+// 功能：将调用转交给 interactiveChanged。
 // rea decompile_all
 // name: QQuickFlickable::interactiveChanged
 // address: 0x2107e0

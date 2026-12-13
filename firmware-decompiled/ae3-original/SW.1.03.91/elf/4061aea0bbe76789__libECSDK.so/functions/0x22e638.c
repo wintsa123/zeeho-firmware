@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 MusicStatus。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleMusicStatus
 // address: 0x22e638

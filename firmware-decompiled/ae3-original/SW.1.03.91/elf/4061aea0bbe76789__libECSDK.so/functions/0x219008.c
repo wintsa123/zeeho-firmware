@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 GetPageList。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendGetPageList
 // address: 0x219008

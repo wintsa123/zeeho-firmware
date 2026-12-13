@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dumpParameters。
 // rea decompile_all
 // name: CCameraConfig::dumpParameters
 // address: 0x11ddc0

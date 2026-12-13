@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_window_private、QOpenGLContext::QOpenGLContext 的调用。
 // rea decompile_all
 // name: QPlatformBackingStore::composeAndFlush
 // address: 0x378350

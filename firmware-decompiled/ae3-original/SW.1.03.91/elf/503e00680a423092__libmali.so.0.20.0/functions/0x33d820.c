@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset、ExclusiveMonitorPass 的调用。
 // rea decompile_all
 // name: FUN_0033d820
 // address: 0x33d820

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfrmnl_sa_put，不传入参数。
 // rea decompile_all
 // name: xfrmnl_sa_put
 // address: 0x106510

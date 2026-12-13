@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFPromise<mmi::weather::WeatherInfo>>::destroy<mmi::utils::CFPromise<mmi::weather::WeatherInfo>>
 // address: 0x1843c0

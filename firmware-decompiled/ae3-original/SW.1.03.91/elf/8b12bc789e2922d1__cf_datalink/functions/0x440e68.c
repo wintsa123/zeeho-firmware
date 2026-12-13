@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DataLinkTcp 日志“sendFrame: no active connection”。
 // rea decompile_all
 // name: FUN_00440e68
 // address: 0x440e68

@@ -1,3 +1,4 @@
+// 功能：更新 ip_thread。
 // rea decompile_all
 // name: update_ip_thread
 // address: 0x29c5e8

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectSource 的 textureMirroringChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectSource::textureMirroringChanged
 // address: 0x378780

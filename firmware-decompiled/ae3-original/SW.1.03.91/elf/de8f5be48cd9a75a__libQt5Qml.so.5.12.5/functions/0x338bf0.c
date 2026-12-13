@@ -1,3 +1,4 @@
+// 功能：发出 QQmlInstantiator 的 objectChanged 信号。
 // rea decompile_all
 // name: QQmlInstantiator::objectChanged
 // address: 0x338bf0

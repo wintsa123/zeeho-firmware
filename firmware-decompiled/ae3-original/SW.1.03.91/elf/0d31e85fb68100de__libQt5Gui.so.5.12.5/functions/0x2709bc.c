@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00270968。
 // rea decompile_all
 // name: QFontEngine::doKerning
 // address: 0x2709bc

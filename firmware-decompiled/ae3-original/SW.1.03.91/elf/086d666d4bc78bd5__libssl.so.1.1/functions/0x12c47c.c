@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、X509_STORE_CTX_new 的调用。
 // rea decompile_all
 // name: FUN_0012c47c
 // address: 0x12c47c

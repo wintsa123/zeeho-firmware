@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_bin_init、plist_xml_init 的调用。
 // rea decompile_all
 // name: FUN_001b10a0
 // address: 0x1b10a0

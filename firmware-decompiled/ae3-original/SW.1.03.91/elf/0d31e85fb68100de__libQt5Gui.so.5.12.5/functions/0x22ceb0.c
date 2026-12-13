@@ -1,3 +1,4 @@
+// 功能：将调用转交给 redirected。
 // rea decompile_all
 // name: QRasterWindow::redirected
 // address: 0x22ceb0

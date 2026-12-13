@@ -1,3 +1,4 @@
+// 功能：QQmlFile：判断是否为 Null。
 // rea decompile_all
 // name: QQmlFile::isNull
 // address: 0x310550

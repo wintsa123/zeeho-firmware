@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：移除 Grabber。
 // rea decompile_all
 // name: QQuickWindowPrivate::removeGrabber
 // address: 0x2c9d78

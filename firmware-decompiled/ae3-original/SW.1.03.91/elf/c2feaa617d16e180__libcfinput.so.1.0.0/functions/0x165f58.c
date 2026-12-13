@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_deleter：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::_Sp_counted_deleter<mmi::input::InputRpcRequestHandler*,std::default_delete<mmi::input::InputRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
 // address: 0x165f58

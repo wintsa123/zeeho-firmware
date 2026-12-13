@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPlatformInputContextFactory::keys。
 // rea decompile_all
 // name: FUN_001fd91c
 // address: 0x1fd91c

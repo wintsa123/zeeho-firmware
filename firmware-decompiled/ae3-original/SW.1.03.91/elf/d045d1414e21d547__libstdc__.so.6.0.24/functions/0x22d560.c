@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::string::c_str。
 // rea decompile_all
 // name: std::messages<char>::_M_convert_to_char
 // address: 0x22d560

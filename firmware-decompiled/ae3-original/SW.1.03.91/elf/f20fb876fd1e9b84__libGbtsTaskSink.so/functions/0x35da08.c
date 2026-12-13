@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 uVar1 >> 4 分派处理分支。
 // rea decompile_all
 // name: correctUtfBytes
 // address: 0x35da08
