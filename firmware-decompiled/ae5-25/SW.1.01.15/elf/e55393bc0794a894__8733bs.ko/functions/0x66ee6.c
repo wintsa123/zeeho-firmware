@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 gcmp_decrypt、printk 的调用。
+// 名称：_rtw_gcmp_decrypt
+// 地址：0x66ee6
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4
+_rtw_gcmp_decrypt(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5,
+                 int param_6)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 *puVar5;
+  undefined4 local_24 [2];
+
+  local_24[0] = 0;
+  puVar5 = local_24;
+  iVar3 = param_5 + param_4;
+  iVar4 = param_6 - param_4;
+  iVar1 = gcmp_decrypt();
+  if (iVar1 == 0) {
+    if (rtw_drv_log_level < 4) {
+      uVar2 = 0;
+    }
+    else {
+      printk("%s%sRTW: Failed to decrypt GCMP(%u) frame",&_LC0,&_LC0,param_3,iVar3,iVar4,puVar5);
+      uVar2 = 0;
+    }
+  }
+  else {
+    _rtw_memcpy(param_4 + 8 + param_5,iVar1,local_24[0]);
+    _rtw_mfree(iVar1,(param_6 - param_4) + 0x10);
+    RTW_BUF_DUMP_SEL(5,0,"gcmp_decipher(): decrypted frame\n",0,param_5,param_4 + param_6 + 8);
+    uVar2 = 1;
+  }
+  return uVar2;
+}

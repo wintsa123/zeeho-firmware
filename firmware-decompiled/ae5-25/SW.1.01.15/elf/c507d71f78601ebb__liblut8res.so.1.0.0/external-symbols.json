@@ -1,0 +1,281 @@
+[
+  {
+    "address": "0x4145e000",
+    "name": "QImage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QImage::QImage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e004",
+    "name": "__cxa_rethrow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e008",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e00c",
+    "name": "fromImage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::fromImage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e010",
+    "name": "debug",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::debug",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e014",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e018",
+    "name": "deallocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::deallocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e01c",
+    "name": "~QTextStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::~QTextStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e020",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e028",
+    "name": "terminate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::terminate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e02c",
+    "name": "chop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::chop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e030",
+    "name": "qt_message_output",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qt_message_output",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e034",
+    "name": "qBadAlloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qBadAlloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e038",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e03c",
+    "name": "setColorTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QImage::setColorTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e044",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e048",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e04c",
+    "name": "endsWith",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::endsWith",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e050",
+    "name": "__cxa_begin_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e054",
+    "name": "fromUtf8_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromUtf8_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e058",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e05c",
+    "name": "__cxa_end_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e060",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e064",
+    "name": "allocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::allocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e068",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e06c",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e070",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e074",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e078",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e07c",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4145e080",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

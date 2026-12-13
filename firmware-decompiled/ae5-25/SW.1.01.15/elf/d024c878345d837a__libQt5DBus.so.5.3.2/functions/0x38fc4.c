@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 QDBusArgument::beginStructure、QDBusArgument::endStructure 的调用。
+// 名称：operator>>
+// 地址：0x38fc4
+// 组件：libQt5DBus.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* TEMPNAMEPLACEHOLDERVALUE(QDBusArgument const&, QSizeF&) */
+
+QDBusArgument * operator>>(QDBusArgument *param_1,QSizeF *param_2)
+
+{
+  QDBusArgument *this;
+  double local_20;
+  double local_18;
+
+  QDBusArgument::beginStructure(param_1);
+  this = (QDBusArgument *)QDBusArgument::operator>>(param_1,&local_20);
+  QDBusArgument::operator>>(this,&local_18);
+  QDBusArgument::endStructure(param_1);
+  *(float *)param_2 = (float)local_20;
+  *(float *)(param_2 + 4) = (float)local_18;
+  return param_1;
+}

@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 rtw_halmac_get_physical_efuse_size、rtw_halmac_get_logical_efuse_size 的调用。
+// 名称：EFUSE_GetEfuseDefinition
+// 地址：0x61a02
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void EFUSE_GetEfuseDefinition(int param_1,int param_2,int param_3,undefined2 *param_4)
+
+{
+  undefined4 local_14 [2];
+
+  local_14[0] = 0;
+  if (*(code **)(param_1 + 0x4620) == (code *)0x0) {
+    if (param_2 == 0) {
+      if (param_3 == 1) {
+        rtw_halmac_get_physical_efuse_size(*(undefined4 *)(param_1 + 0x14),local_14);
+        *param_4 = (short)local_14[0];
+      }
+      else if (param_3 == 4) {
+        rtw_halmac_get_logical_efuse_size(*(undefined4 *)(param_1 + 0x14),local_14);
+        *param_4 = (short)local_14[0];
+      }
+    }
+    else if (param_2 == 1) {
+      if (param_3 == 1) {
+        *param_4 = 0x80;
+      }
+      else if (param_3 == 4) {
+        *param_4 = 0x400;
+      }
+    }
+  }
+  else {
+    (**(code **)(param_1 + 0x4620))();
+  }
+  return;
+}

@@ -1,0 +1,2901 @@
+{
+  "target_sha256": "5b470b1e6486fd60f80ef86fae24a7936a70b4c57e598b8a3cb1c3644a5a35ae",
+  "input_sha256": "5b470b1e6486fd60f80ef86fae24a7936a70b4c57e598b8a3cb1c3644a5a35ae",
+  "component": "libbt_extra.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 287,
+    "external": 47,
+    "entries": 334,
+    "functions": 287,
+    "unconfirmed": 128,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "f72e9477074f9fff281459d4af8e63c6d971cb59e27421a9efa06382004c32f2",
+  "functions": [
+    {
+      "address": "0x14600",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x14600.c",
+      "sha256": "f34fd0f50a9c61501c5afd4f1684ce413e1aa2a1857ec4bf6a218efd5ee837f9",
+      "status": "written"
+    },
+    {
+      "address": "0x14624",
+      "name": "impl_getOutPutSource",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingSourceAdaptee::impl_getOutPutSource",
+      "relative_path": "functions/0x14624.c",
+      "sha256": "0fa98687faa742542e0474aee09ad905c9cfd4072a15f09b04f6fd30e8f7ecc9",
+      "status": "written"
+    },
+    {
+      "address": "0x14634",
+      "name": "impl_getInputDestination",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingSourceAdaptee::impl_getInputDestination",
+      "relative_path": "functions/0x14634.c",
+      "sha256": "c2805d4b74cb355a9f81aa709031838172056e864b8f6b8039b607f0be651fc7",
+      "status": "written"
+    },
+    {
+      "address": "0x14650",
+      "name": "abort",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::abort",
+      "relative_path": "functions/0x14650.c",
+      "sha256": "c76e261d8e1df9fabfd1d1c0b439670f3b5e378ea30e20f36b3b2bfc15416e3f",
+      "status": "written"
+    },
+    {
+      "address": "0x1466c",
+      "name": "Soverlapadd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1466c.c",
+      "sha256": "0fdeb7ee9d4fb4d5d64603b32c23d501f1cf9077912d68e29eb58e9e0e45972b",
+      "status": "written"
+    },
+    {
+      "address": "0x1467c",
+      "name": "impl_setInputDestination",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingSourceAdaptee::impl_setInputDestination",
+      "relative_path": "functions/0x1467c.c",
+      "sha256": "7c009e85267a77ea67db85519787ff51b6f341a6e6e6dc8bcf6c31df9a90b9bc",
+      "status": "written"
+    },
+    {
+      "address": "0x14688",
+      "name": "~ImplAudioPlayerAdapter",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::~ImplAudioPlayerAdapter",
+      "relative_path": "functions/0x14688.c",
+      "sha256": "10e9806adee28df2d8910f593eda1d4333a142502620c541d1edb916e38c627c",
+      "status": "written"
+    },
+    {
+      "address": "0x14694",
+      "name": "create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::audio::SPAudioRecord::create",
+      "relative_path": "functions/0x14694.c",
+      "sha256": "a84848a2c5cbfb19b52adf54dabd3aa9193fa3fa7063f59a9dc3005b827aa940",
+      "status": "written"
+    },
+    {
+      "address": "0x146a0",
+      "name": "clock_gettime",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::clock_gettime",
+      "relative_path": "functions/0x146a0.c",
+      "sha256": "108c05482c6dae1a759212acb69c297ef19344545b3e8b4a22faeb134699cb58",
+      "status": "written"
+    },
+    {
+      "address": "0x146bc",
+      "name": "stop",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::stop",
+      "relative_path": "functions/0x146bc.c",
+      "sha256": "4ddb66e240188600a965face47d1201728e300c42e26a78ef7a38b8032f917ee",
+      "status": "written"
+    },
+    {
+      "address": "0x146d4",
+      "name": "sqrtf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sqrtf",
+      "relative_path": "functions/0x146d4.c",
+      "sha256": "04fea0c6206bd842b88332ce46b4938f427d39d51e7797b3d9f24e3693740b91",
+      "status": "written"
+    },
+    {
+      "address": "0x146e0",
+      "name": "audio_track_pcm_enable",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x146e0.c",
+      "sha256": "7f4e757f7bca0f5f49d8f365848963e0a1543d642d6465f31eda3bce1061d21f",
+      "status": "written"
+    },
+    {
+      "address": "0x146ec",
+      "name": "Foverlapadd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x146ec.c",
+      "sha256": "4bd2ed72881e744a609b6f5cf3957bcbe47b39827b564690072367801b59edc0",
+      "status": "written"
+    },
+    {
+      "address": "0x146f8",
+      "name": "audio_track_impl_destory",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x146f8.c",
+      "sha256": "353a9f0f0bcb4782c479843114b7a2c4b1141cca74fddbd4ca36424137dff352",
+      "status": "written"
+    },
+    {
+      "address": "0x14704",
+      "name": "copyf",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14704.c",
+      "sha256": "38f887ea95ddc0ef856e1e12fe6429753ffcc71980471d9512c87247e836e36a",
+      "status": "written"
+    },
+    {
+      "address": "0x14714",
+      "name": "impl_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingSourceAdaptee::impl_destroy",
+      "relative_path": "functions/0x14714.c",
+      "sha256": "f541eed2a15a7dd71cfc0d6d0f7cb5a58fa9d8e9a98b2838009831ca552be01e",
+      "status": "written"
+    },
+    {
+      "address": "0x14730",
+      "name": "BT_GL_MutexDelete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::BT_GL_MutexDelete",
+      "relative_path": "functions/0x14730.c",
+      "sha256": "3887475c44983292c570e07b7613ba12d663d0c98525a47f8ee2b4c05d545608",
+      "status": "written"
+    },
+    {
+      "address": "0x1473c",
+      "name": "stop",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::stop",
+      "relative_path": "functions/0x1473c.c",
+      "sha256": "9934cae381e41317ca5bfbef95f5c3628b173049aaf435d6383542cccc32e3d4",
+      "status": "written"
+    },
+    {
+      "address": "0x1474c",
+      "name": "impl_configurePcmHwInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingSourceAdaptee::impl_configurePcmHwInterface",
+      "relative_path": "functions/0x1474c.c",
+      "sha256": "89c0413ca2d3c34e2d3e6a99678cad5d5449816b09f6298979b1328a680114d3",
+      "status": "written"
+    },
+    {
+      "address": "0x14758",
+      "name": "audio_track_impl_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14758.c",
+      "sha256": "0a6e0b524c8df581d983297a88341794147303693145577f6aa22f91fd9c18cc",
+      "status": "written"
+    },
+    {
+      "address": "0x14764",
+      "name": "sem_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_init",
+      "relative_path": "functions/0x14764.c",
+      "sha256": "faec4a5500f16c36fff7ecb3b14223ef0659a0bfd41f278bb701f2f0e67e5dcf",
+      "status": "written"
+    },
+    {
+      "address": "0x14770",
+      "name": "findpitch",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14770.c",
+      "sha256": "102723f6188bf2b6992e8a95dfee3a63332de936e593480eb25e796b3a3108f0",
+      "status": "written"
+    },
+    {
+      "address": "0x1477c",
+      "name": "audio_track_hfp_audio_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1477c.c",
+      "sha256": "fc5740874b06252d7b608b95df2db6d3536deab9c27559aeaa5487545c52c86a",
+      "status": "written"
+    },
+    {
+      "address": "0x14788",
+      "name": "addtohistory",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14788.c",
+      "sha256": "21d16b9816d4d4af376c6a9bb5423de17ffebc7450e56f629aaf1d6003488700",
+      "status": "written"
+    },
+    {
+      "address": "0x14794",
+      "name": "__cxa_guard_release",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+      "relative_path": "functions/0x14794.c",
+      "sha256": "291ee76afb17a6741d4d988b124f1e2108ef14566f1cdf245cc001966e152798",
+      "status": "written"
+    },
+    {
+      "address": "0x147a0",
+      "name": "destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::destroy",
+      "relative_path": "functions/0x147a0.c",
+      "sha256": "42bcd268c2375f327e5b5d8b38a203a553527999561b755da0204e8189768deb",
+      "status": "written"
+    },
+    {
+      "address": "0x147ac",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x147ac.c",
+      "sha256": "54448fb5901a0656535eef7686d50fc5d165ad4f539e12c58196837fcc2d35e8",
+      "status": "written"
+    },
+    {
+      "address": "0x147b8",
+      "name": "create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::audio::SPAudioTrack::create",
+      "relative_path": "functions/0x147b8.c",
+      "sha256": "aefd7d587f9e924e2442e7ae76fcc2d04cec04422f5e4f80165142c4e4b43242",
+      "status": "written"
+    },
+    {
+      "address": "0x147c4",
+      "name": "create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::create",
+      "relative_path": "functions/0x147c4.c",
+      "sha256": "36318562f4ab99bcac2e6858070b6bf93612e4179b95d2a5883c813090c40f14",
+      "status": "written"
+    },
+    {
+      "address": "0x147d0",
+      "name": "start",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::start",
+      "relative_path": "functions/0x147d0.c",
+      "sha256": "27a3882e3ba12751dac8ddd3dfbbfd04fe242aa78b93149cab38fcd2ddb1887c",
+      "status": "written"
+    },
+    {
+      "address": "0x147dc",
+      "name": "convertfs",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x147dc.c",
+      "sha256": "47482fa08adce75c5fc3f277f0bd6afb82403181a6ef77f0a387de70f24b4eb6",
+      "status": "written"
+    },
+    {
+      "address": "0x147e8",
+      "name": "clear",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::clear",
+      "relative_path": "functions/0x147e8.c",
+      "sha256": "673a55f8f779f0ffbce07e1e16c0105a1c6773df6da90205d34963f9f3d34cab",
+      "status": "written"
+    },
+    {
+      "address": "0x147f4",
+      "name": "setvolume",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::setvolume",
+      "relative_path": "functions/0x147f4.c",
+      "sha256": "93364fdfb07a69f2525dfd031c5deda3c5d01bce35393d8dae2cda4537c2f3fa",
+      "status": "written"
+    },
+    {
+      "address": "0x14800",
+      "name": "zeros",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14800.c",
+      "sha256": "0708f93b47c35cc3c7f550ac68b2c08afaed08e6825986a31f9f8b81ad3987c6",
+      "status": "written"
+    },
+    {
+      "address": "0x1480c",
+      "name": "read",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::read",
+      "relative_path": "functions/0x1480c.c",
+      "sha256": "553d174e1f2bac7b3bc75be7002104dcf03aa3272151f7ef648fb501c49e9292",
+      "status": "written"
+    },
+    {
+      "address": "0x1482c",
+      "name": "impl_createSource",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingSourceAdaptee::impl_createSource",
+      "relative_path": "functions/0x1482c.c",
+      "sha256": "fbf0a67d1fb53c46adead9ddcf6e9217175fa411b5c7acd39a286e634cc3b7d5",
+      "status": "written"
+    },
+    {
+      "address": "0x14838",
+      "name": "~ImplAudioRecorderAdapter",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::~ImplAudioRecorderAdapter",
+      "relative_path": "functions/0x14838.c",
+      "sha256": "0597142bd754a9dbbb7c750cf4b08f5567fb3b0d2423d980c4539997c1c55377",
+      "status": "written"
+    },
+    {
+      "address": "0x14844",
+      "name": "dlopen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::dlopen",
+      "relative_path": "functions/0x14844.c",
+      "sha256": "969ce196c45258cff4b7bd9331894f61be7b7a6f2259812d2abbf84a3f7a37eb",
+      "status": "written"
+    },
+    {
+      "address": "0x14850",
+      "name": "BT_GL_Free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::BT_GL_Free",
+      "relative_path": "functions/0x14850.c",
+      "sha256": "1d2f68c54708dde19e1c4f7684d8c1c20df94961f48e06aa9e96a0426de2aeda",
+      "status": "written"
+    },
+    {
+      "address": "0x1485c",
+      "name": "gettotalbufsize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::gettotalbufsize",
+      "relative_path": "functions/0x1485c.c",
+      "sha256": "004438859a14f3840b28abe0e0e9574cfda77dc5f061c688d86edb83d3fa04b8",
+      "status": "written"
+    },
+    {
+      "address": "0x14868",
+      "name": "create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::create",
+      "relative_path": "functions/0x14868.c",
+      "sha256": "bbf745451197cce52a870ac8d587051046caab8e5e1da5ea4cf560c0c6989960",
+      "status": "written"
+    },
+    {
+      "address": "0x14874",
+      "name": "audio_track_ringtone_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14874.c",
+      "sha256": "2819fc1d6e9d8fa8beb928b58ea72a4f9da36e84c69fcf14c448febf2481e8f8",
+      "status": "written"
+    },
+    {
+      "address": "0x14880",
+      "name": "access",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::access",
+      "relative_path": "functions/0x14880.c",
+      "sha256": "7ab7887791da45243d873a19415b25358131d02b002faa1331d4c4e7fa47db4b",
+      "status": "written"
+    },
+    {
+      "address": "0x1488c",
+      "name": "BT_GL_Malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::BT_GL_Malloc",
+      "relative_path": "functions/0x1488c.c",
+      "sha256": "f3d8210cff18c1b76c1cc273fd376aea5fa242426ce2a1a667d775745cab62a1",
+      "status": "written"
+    },
+    {
+      "address": "0x14898",
+      "name": "setvolume",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::setvolume",
+      "relative_path": "functions/0x14898.c",
+      "sha256": "b4294f3a89a95d8100adf05a5699032201769ac793e0b13d01a9f72a83dbdeaf",
+      "status": "written"
+    },
+    {
+      "address": "0x148a4",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x148a4.c",
+      "sha256": "19791617de3c2d641042cf4c7022c1d51a9fb4f7e01713bc45439cb3b6338445",
+      "status": "written"
+    },
+    {
+      "address": "0x148b0",
+      "name": "convertsf",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x148b0.c",
+      "sha256": "d1f224f28181455543e0a6a0417eb8d5fcd9b9420f24daceff05aab2a88b9f51",
+      "status": "written"
+    },
+    {
+      "address": "0x148bc",
+      "name": "getvolume",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::getvolume",
+      "relative_path": "functions/0x148bc.c",
+      "sha256": "40ae1754045252870ea45e2df6342ddd6442544e023c896231c36f146618baa4",
+      "status": "written"
+    },
+    {
+      "address": "0x148d8",
+      "name": "audio_recorder_impl_destory",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x148d8.c",
+      "sha256": "1fc2d604b21fd1d9c58e56cd467e9b6ca1f6706dec9d2d4e44fcf9d497b729f4",
+      "status": "written"
+    },
+    {
+      "address": "0x148e4",
+      "name": "BtAudioAdapterSemWaitAndPost",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "BtAudioAdapterSemWaitAndPost::BtAudioAdapterSemWaitAndPost",
+      "relative_path": "functions/0x148e4.c",
+      "sha256": "3f058346697a60b06c6151918a24bae3ac9e6b784340b40d06f11536846e7cf1",
+      "status": "written"
+    },
+    {
+      "address": "0x148f0",
+      "name": "destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::destroy",
+      "relative_path": "functions/0x148f0.c",
+      "sha256": "9188476332924a31e58bbe1f900de814f3a19308c44a0de788def01dc3f8132d",
+      "status": "written"
+    },
+    {
+      "address": "0x14910",
+      "name": "impl_createApp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingAppAdaptee::impl_createApp",
+      "relative_path": "functions/0x14910.c",
+      "sha256": "33c91d3f55ff23a12a355e1a459f6f825aa9aec438a4c6c36b587491ddb8b5ff",
+      "status": "written"
+    },
+    {
+      "address": "0x1491c",
+      "name": "getvolume",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::getvolume",
+      "relative_path": "functions/0x1491c.c",
+      "sha256": "9f2bd97caeaedfb19b0029b88d7d36cb3447a232c688d14b31763d85ab0ebd49",
+      "status": "written"
+    },
+    {
+      "address": "0x14938",
+      "name": "getloopsize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::getloopsize",
+      "relative_path": "functions/0x14938.c",
+      "sha256": "c86249c3022e9e69b5746d7532a588136fc565f85c1cf41ef61dfa541376b36d",
+      "status": "written"
+    },
+    {
+      "address": "0x14948",
+      "name": "impl_setUplinkConfig",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingAppAdaptee::impl_setUplinkConfig",
+      "relative_path": "functions/0x14948.c",
+      "sha256": "a1d21e1e118b12f3e2e3aa06a3d1b613e82dce17397a736495258ad190bd85de",
+      "status": "written"
+    },
+    {
+      "address": "0x14964",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x14964.c",
+      "sha256": "27a67ef476a80cef608824b8b5d08208d1ea0e8e0e085abc4781faf31f1c5fb9",
+      "status": "written"
+    },
+    {
+      "address": "0x14970",
+      "name": "createVolume",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createVolume",
+      "relative_path": "functions/0x14970.c",
+      "sha256": "9fe60afbb1581cc3bc49bee119426e5a6730c5e82c34cba802ae984ff6d6db87",
+      "status": "written"
+    },
+    {
+      "address": "0x14974",
+      "name": "createVolume",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createVolume",
+      "relative_path": "functions/0x14974.c",
+      "sha256": "84e82392acec9e0da9311ddab0c5944877190db98b679829b805965d656997d8",
+      "status": "written"
+    },
+    {
+      "address": "0x14984",
+      "name": "impl_demute",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingVolumeAdaptee::impl_demute",
+      "relative_path": "functions/0x14984.c",
+      "sha256": "6eb0bc31b829a43236b726a7f5341bb80a93bf68f663cf675f96f661286f0b29",
+      "status": "written"
+    },
+    {
+      "address": "0x14990",
+      "name": "__cxa_guard_abort",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_abort",
+      "relative_path": "functions/0x14990.c",
+      "sha256": "ed9868ff7a88f4f8866e66239b8a536bc1df7f1bd13092492eb6ee1a7b1ec49c",
+      "status": "written"
+    },
+    {
+      "address": "0x1499c",
+      "name": "createApp",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createApp",
+      "relative_path": "functions/0x1499c.c",
+      "sha256": "cf61fd94553266bb569cab97f512e7d690f35ae0228a427fd73893a969f833a8",
+      "status": "written"
+    },
+    {
+      "address": "0x149a0",
+      "name": "createApp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createApp",
+      "relative_path": "functions/0x149a0.c",
+      "sha256": "8ba89fd8c54935b00530a1012e93fa1b0f244d9ec0b79fb035765cbadc5d86ea",
+      "status": "written"
+    },
+    {
+      "address": "0x149bc",
+      "name": "start",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::start",
+      "relative_path": "functions/0x149bc.c",
+      "sha256": "0c0e9b0819670106e0583e50cdde78fa6210da22957bef80aa30d62e6cbe19a7",
+      "status": "written"
+    },
+    {
+      "address": "0x149cc",
+      "name": "impl_setMasterVolume",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingVolumeAdaptee::impl_setMasterVolume",
+      "relative_path": "functions/0x149cc.c",
+      "sha256": "7bbe011ae1f63d3bf8adfaf19b79cc20c3760de78e3930f5e282d427397abf8e",
+      "status": "written"
+    },
+    {
+      "address": "0x149d8",
+      "name": "ImplAudioPlayerAdapter",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::ImplAudioPlayerAdapter",
+      "relative_path": "functions/0x149d8.c",
+      "sha256": "31684667a17454024b7ef20cb94f07211acce123d3b04f11626d7f915deae93d",
+      "status": "written"
+    },
+    {
+      "address": "0x149e4",
+      "name": "sem_post",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_post",
+      "relative_path": "functions/0x149e4.c",
+      "sha256": "01b0d6066c56bccf6f9218c86e4c846f17c6b7a9b514425bfbe78089a764cd84",
+      "status": "written"
+    },
+    {
+      "address": "0x149f0",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x149f0.c",
+      "sha256": "853880905255491e77e36c2447e8819f78fbc0f31432fa9d75c48e871879d558",
+      "status": "written"
+    },
+    {
+      "address": "0x149fc",
+      "name": "fix_sqrt",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x149fc.c",
+      "sha256": "43e9cae6f600e5bbec9c0a1a0108cb94a881c99d6568af8275b2aecc8a046c6e",
+      "status": "written"
+    },
+    {
+      "address": "0x14a0c",
+      "name": "printf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::printf",
+      "relative_path": "functions/0x14a0c.c",
+      "sha256": "cb25abca1c98d3511416ccca816799acb0457f501069639a39ca245436d920e0",
+      "status": "written"
+    },
+    {
+      "address": "0x14a18",
+      "name": "create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::audio::SPAudioTrack::create",
+      "relative_path": "functions/0x14a18.c",
+      "sha256": "54e8faccced97accc3a5eb651200ede698b16696b32e9bc7e0c05b2ac5d54142",
+      "status": "written"
+    },
+    {
+      "address": "0x14a24",
+      "name": "raise",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::raise",
+      "relative_path": "functions/0x14a24.c",
+      "sha256": "872d95dec11620197c9249eeb782fe7671a88fed1effec9c8b7cb9660547adad",
+      "status": "written"
+    },
+    {
+      "address": "0x14a40",
+      "name": "__cxa_guard_acquire",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+      "relative_path": "functions/0x14a40.c",
+      "sha256": "ee65894ce17f1280c728b87691651039066574e228ede640e7c03b6b9f211dff",
+      "status": "written"
+    },
+    {
+      "address": "0x14a4c",
+      "name": "create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::audio::SPAudioRecord::create",
+      "relative_path": "functions/0x14a4c.c",
+      "sha256": "ad65c74a719e685120d6cf0eda737da2f1a45b156f4686f7cd801296ff7cc097",
+      "status": "written"
+    },
+    {
+      "address": "0x14a5c",
+      "name": "impl_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingVolumeAdaptee::impl_destroy",
+      "relative_path": "functions/0x14a5c.c",
+      "sha256": "67a8161edc3c9bd7749a0599646ccd09747cb1fa044c194dbc4b98418c705099",
+      "status": "written"
+    },
+    {
+      "address": "0x14a6c",
+      "name": "impl_setUpLinkGain",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingVolumeAdaptee::impl_setUpLinkGain",
+      "relative_path": "functions/0x14a6c.c",
+      "sha256": "e659bb1bf8258ed301c1a5dec0956b4527d4a8ab0ac2095eb47013502bf9f08b",
+      "status": "written"
+    },
+    {
+      "address": "0x14a88",
+      "name": "gettotalbufsize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::gettotalbufsize",
+      "relative_path": "functions/0x14a88.c",
+      "sha256": "cd6d995cbbd01246af531e1a481e9ac60355c2df79c4a5410edbbfff7c96a81f",
+      "status": "written"
+    },
+    {
+      "address": "0x14a94",
+      "name": "logsystem_get_level",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::logsystem_get_level",
+      "relative_path": "functions/0x14a94.c",
+      "sha256": "ac8d96848ef4f090905d2858a518a179a37a9cd40f2ca4b96697d0e2142a93ad",
+      "status": "written"
+    },
+    {
+      "address": "0x14ab4",
+      "name": "impl_setMainAudioDunkingTargetGain",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingVolumeAdaptee::impl_setMainAudioDunkingTargetGain",
+      "relative_path": "functions/0x14ab4.c",
+      "sha256": "68c90bf42b7f998b466eb16222ae4f7e9043b516a6c9d8c53d424514c4c6a662",
+      "status": "written"
+    },
+    {
+      "address": "0x14ad0",
+      "name": "sem_timedwait",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_timedwait",
+      "relative_path": "functions/0x14ad0.c",
+      "sha256": "9d770ce340ee35f467f4d4d58d9b4aa9f1fdf1bc497818b851daecc8c98c38d8",
+      "status": "written"
+    },
+    {
+      "address": "0x14adc",
+      "name": "write",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioPlayerAdapter::write",
+      "relative_path": "functions/0x14adc.c",
+      "sha256": "b43aad612a510bfc0404762d4ce50c2ec4618f4a9f8060af8a2fd108c405dc77",
+      "status": "written"
+    },
+    {
+      "address": "0x14ae8",
+      "name": "dlerror",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::dlerror",
+      "relative_path": "functions/0x14ae8.c",
+      "sha256": "0245a27a32c57c1c4e4be0a5030fa70123472354a137080c76bcbe3b397147e0",
+      "status": "written"
+    },
+    {
+      "address": "0x14af4",
+      "name": "ImplAudioRecorderAdapter",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::ImplAudioRecorderAdapter",
+      "relative_path": "functions/0x14af4.c",
+      "sha256": "21b4650baca4fe77f12b8e84b538b3da941aa3e94d63eeb438e399b4608e8900",
+      "status": "written"
+    },
+    {
+      "address": "0x14b00",
+      "name": "getfespeech",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14b00.c",
+      "sha256": "f49a5a0f806cef34989133848801f17abcf3d53b8115edcc32a8c98c4658a347",
+      "status": "written"
+    },
+    {
+      "address": "0x14b0c",
+      "name": "~BtAudioAdapterSemWaitAndPost",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "BtAudioAdapterSemWaitAndPost::~BtAudioAdapterSemWaitAndPost",
+      "relative_path": "functions/0x14b0c.c",
+      "sha256": "1dc86301cf22608a3e76525b7d965545e52df674f4e60029cfb648c2f3b2370d",
+      "status": "written"
+    },
+    {
+      "address": "0x14b18",
+      "name": "createSource",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createSource",
+      "relative_path": "functions/0x14b18.c",
+      "sha256": "5bad06b51e675a11700886e65fb8c75ac163ac8436ad7be2a6c0cbdf057c4ab9",
+      "status": "written"
+    },
+    {
+      "address": "0x14b1c",
+      "name": "createSource",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createSource",
+      "relative_path": "functions/0x14b1c.c",
+      "sha256": "5ad7412c58ad03560e555fb6ac263c108f28f452160192a91f8ccc6a8ceef4f3",
+      "status": "written"
+    },
+    {
+      "address": "0x14b28",
+      "name": "BT_GL_MutexCreate",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::BT_GL_MutexCreate",
+      "relative_path": "functions/0x14b28.c",
+      "sha256": "d308746f91283ea85fee02e325af1807a4f6fcb321ebbf7b79e7e4d47bc1c14a",
+      "status": "written"
+    },
+    {
+      "address": "0x14b38",
+      "name": "impl_setQualityOfAEC",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingAppAdaptee::impl_setQualityOfAEC",
+      "relative_path": "functions/0x14b38.c",
+      "sha256": "2d0d6d31b75d5c85c1d2c22cd46f8ec159a72e3012f70b88e2da6e69444ad361",
+      "status": "written"
+    },
+    {
+      "address": "0x14b54",
+      "name": "audio_track_pcm_cfg",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14b54.c",
+      "sha256": "ed55a8faa4069c00f6ac5e297ea2e0fb476ad83d4d70f5618189bb1d6f191304",
+      "status": "written"
+    },
+    {
+      "address": "0x14b64",
+      "name": "impl_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingAppAdaptee::impl_destroy",
+      "relative_path": "functions/0x14b64.c",
+      "sha256": "c09090f2600ba34e3691e0a2444c3f88623973f6962eeed229c792db8860a64c",
+      "status": "written"
+    },
+    {
+      "address": "0x14b74",
+      "name": "puts",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::puts",
+      "relative_path": "functions/0x14b74.c",
+      "sha256": "598395bc1214095b8e415bee37cbc4f630c7d2011fb6bdf4b0b53d7de3bfd6d5",
+      "status": "written"
+    },
+    {
+      "address": "0x14b84",
+      "name": "impl_createVolume",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingVolumeAdaptee::impl_createVolume",
+      "relative_path": "functions/0x14b84.c",
+      "sha256": "17d5036e6281002cfb682216bd94ee585bfbc92650fb6a7bdd6986edcd3aae45",
+      "status": "written"
+    },
+    {
+      "address": "0x14b90",
+      "name": "dofe",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14b90.c",
+      "sha256": "6c6e7eac4abf6826a8970fd63448bd23c00b7bf93b503c4f0883827670393192",
+      "status": "written"
+    },
+    {
+      "address": "0x14b9c",
+      "name": "getloopsize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::getloopsize",
+      "relative_path": "functions/0x14b9c.c",
+      "sha256": "4b9a26b1a0d782385a43f93836b9fc3066bb772c677b8bbd8f5c050bea3681de",
+      "status": "written"
+    },
+    {
+      "address": "0x14bac",
+      "name": "copys",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14bac.c",
+      "sha256": "de0137014324e50613ecc5726f2986428d1e5208b245b5b0ce6d03cfd35d9a81",
+      "status": "written"
+    },
+    {
+      "address": "0x14bbc",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x14bbc.c",
+      "sha256": "6eac43c4b7eeb3e9a3ec43a3ad965a0714d22afae240a1911161949bfea3855a",
+      "status": "written"
+    },
+    {
+      "address": "0x14bc8",
+      "name": "audio_recorder_impl_create_uplink",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14bc8.c",
+      "sha256": "c900624e79d804f56075248d6b179e73a1438d78fe63b2c125958fdb558bde09",
+      "status": "written"
+    },
+    {
+      "address": "0x14bd4",
+      "name": "overlapaddatend",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14bd4.c",
+      "sha256": "41c775c1f52b4a1fbb2feeb866ae1c80709e73081b7765cb0e36add8f7ffa4f8",
+      "status": "written"
+    },
+    {
+      "address": "0x14be0",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x14be0.c",
+      "sha256": "769e69295a9f7510802a64425ac742c8097686d14697a216cb6e83ff9279aacc",
+      "status": "written"
+    },
+    {
+      "address": "0x14bec",
+      "name": "audio_track_hfp_pcm_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14bec.c",
+      "sha256": "25bca229446e4b533613d069f4d2de142f3b72839592a81042743e7f76dbf0f1",
+      "status": "written"
+    },
+    {
+      "address": "0x14bfc",
+      "name": "impl_setOutPutSource",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingSourceAdaptee::impl_setOutPutSource",
+      "relative_path": "functions/0x14bfc.c",
+      "sha256": "d119bdb0471173c7a6e88785d578cc19950b2e533830c330ce3fab6dc07ce1fe",
+      "status": "written"
+    },
+    {
+      "address": "0x14c18",
+      "name": "strcmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcmp",
+      "relative_path": "functions/0x14c18.c",
+      "sha256": "9efa58036e29b4491511e8fcb7ca99308f766d01fcdca990b2b65f567d2ff4c6",
+      "status": "written"
+    },
+    {
+      "address": "0x14c24",
+      "name": "clear",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ImplAudioRecorderAdapter::clear",
+      "relative_path": "functions/0x14c24.c",
+      "sha256": "099e2e4db7ee8fd5b373ad184a93ec3e8d1ce1ea018b8e45078fac55cbe66223",
+      "status": "written"
+    },
+    {
+      "address": "0x14c30",
+      "name": "savespeech",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14c30.c",
+      "sha256": "a00ecaba500fecbf269191fa8517efbbd639354bf0ac082f2c628d8777c1d889",
+      "status": "written"
+    },
+    {
+      "address": "0x14c3c",
+      "name": "dlsym",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::dlsym",
+      "relative_path": "functions/0x14c3c.c",
+      "sha256": "2bddfbb930086cc2de177cb2a192052623f1681151ab82f5e9b761f0f65ebef7",
+      "status": "written"
+    },
+    {
+      "address": "0x14c48",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x14c48.c",
+      "sha256": "181f0511d12ae80836d7f34a5a7090a2f191e7bd1759a30ca9d4350b34ec1379",
+      "status": "written"
+    },
+    {
+      "address": "0x14c58",
+      "name": "impl_mute",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ISettingVolumeAdaptee::impl_mute",
+      "relative_path": "functions/0x14c58.c",
+      "sha256": "6f9c05388279d6757ba89172af715c9934adf14e52d89fcdf5a24f8a40ae3ad2",
+      "status": "written"
+    },
+    {
+      "address": "0x14c64",
+      "name": "scalespeech",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x14c64.c",
+      "sha256": "c115ec8de10502eeb38813e174a61a18c395862238bd0031f2e6b3f8a552c318",
+      "status": "written"
+    },
+    {
+      "address": "0x14c70",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x14c70.c",
+      "sha256": "2e5e6d8baf04024d2f9ea19b3eddd457bae3764daa40cec77d785ca0ddb854b5",
+      "status": "written"
+    },
+    {
+      "address": "0x14c94",
+      "name": "FUN_00014c94",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14c94.c",
+      "sha256": "d7b04ec7022a92d83a819d70bb25e3b3a5d31b845adbeead8151ada1f5d49ba0",
+      "status": "written"
+    },
+    {
+      "address": "0x14cc0",
+      "name": "FUN_00014cc0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14cc0.c",
+      "sha256": "6cf4e2258a956c74393c303b5a8c06ef008096ebeae7602af5e9cc38fb0d386e",
+      "status": "written"
+    },
+    {
+      "address": "0x14cf4",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14cf4.c",
+      "sha256": "fc100eac32902f82e11b635a740d23a62053d7dddc848bd7c064aa107dc6bb09",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14d34",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14d34.c",
+      "sha256": "f85140dae39363f6fd44a8671f4228e0fda75c102bd1a87f05ed1ab19cc3cc72",
+      "status": "written"
+    },
+    {
+      "address": "0x14d38",
+      "name": "bt_audio_track_create",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14d38.c",
+      "sha256": "51a97105000c74afdddf6d7644ca3960c0868b3160c6481eb1ced44c6ea66f16",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14df0",
+      "name": "bt_audio_track_destory",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14df0.c",
+      "sha256": "8146d7ce8f9b3a3f1eca315e560ef9442c462a78fda81c6c62f25d584af3d33b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14e20",
+      "name": "bt_audio_track_clear",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14e20.c",
+      "sha256": "7a4e63e6722186681b53eb5dd47b226065424f0a3fa0d14a2e000fe5dcbaecfd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14e50",
+      "name": "bt_audio_track_start",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14e50.c",
+      "sha256": "e2e59aba0576a4f7555a62bc1cfc2f84e2720005475077ff91fcd3f44c9f125c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14e80",
+      "name": "bt_audio_track_stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14e80.c",
+      "sha256": "a1540aa5bb125913a21835a1e0d04d83141f2de398fcdf50e47846bc6c4482b8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14eb0",
+      "name": "bt_audio_track_write",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14eb0.c",
+      "sha256": "76b9ccf8462fafaf6e53986eb4d9b7a2655ba425b92c9bf99938a661c7b49dc2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14ee0",
+      "name": "bt_audio_record_create",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14ee0.c",
+      "sha256": "432468dc1e830bf681371b634d2092566f1d4cc0c7ad181798eadfdebd095590",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14f78",
+      "name": "bt_audio_record_destory",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14f78.c",
+      "sha256": "e9778578c36c967b59d5bced35eeaf885a2dda89866d7b0bd0313c6bbb9dc414",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14fa8",
+      "name": "bt_audio_record_clear",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14fa8.c",
+      "sha256": "132a2abe1b6f8f34a5b0f1c9fc1fa481fe735ab56ffc8cb0dd54225346a64737",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14fd8",
+      "name": "bt_audio_record_start",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14fd8.c",
+      "sha256": "ea3434057155fbf50f4d65a9c1340cc7badb3cda20ab29a5c4406dc939c8f568",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15008",
+      "name": "bt_audio_record_stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15008.c",
+      "sha256": "15edc12c09d48ce352c035485e4b6cedb9373cfd68b589e00315c783d778c369",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15038",
+      "name": "bt_audio_record_read",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15038.c",
+      "sha256": "4e8da0cd3effb0022764e0f6bb699db7606124f9d506961d755fc2887d5e520b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15068",
+      "name": "impl_configurePcmHwInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptor::impl_configurePcmHwInterface",
+      "relative_path": "functions/0x15068.c",
+      "sha256": "a653fd836006f7e9f721f0d6abb74e4315b1c5b7c557d50d304bb434e8038ca9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15070",
+      "name": "impl_getOutPutSource",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptor::impl_getOutPutSource",
+      "relative_path": "functions/0x15070.c",
+      "sha256": "61762cbd4268b365283ce190d8e5df93d388557cf6cacb27db89cb0d20d1764a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15078",
+      "name": "impl_getInputDestination",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptor::impl_getInputDestination",
+      "relative_path": "functions/0x15078.c",
+      "sha256": "58c0c84ccb9a557c00d283b95bb605f3bec9ebaffcf2885fa0bd8abd1853855f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15080",
+      "name": "impl_setInputDestination",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptor::impl_setInputDestination",
+      "relative_path": "functions/0x15080.c",
+      "sha256": "b00bc9d015642b661490d6c4526bf27914dcb8244880558f7662ddd9a9179c7b",
+      "status": "written"
+    },
+    {
+      "address": "0x15088",
+      "name": "impl_setOutPutSource",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptor::impl_setOutPutSource",
+      "relative_path": "functions/0x15088.c",
+      "sha256": "86b39ec53cbae7ef2daf40c4d178b73bff14e32a59b0281e70deb8b2866bd4f0",
+      "status": "written"
+    },
+    {
+      "address": "0x15090",
+      "name": "impl_enablePcmHwInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptor::impl_enablePcmHwInterface",
+      "relative_path": "functions/0x15090.c",
+      "sha256": "26c5796fb34945d999687745df7dc797542961770effa379eafcd58f000e151a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15098",
+      "name": "impl_destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptor::impl_destroy",
+      "relative_path": "functions/0x15098.c",
+      "sha256": "5286662b1aad1b9b329fbba82c631e13249d7eaff49c63c2fe60e5ec5ebee871",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150a0",
+      "name": "impl_createSource",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptor::impl_createSource",
+      "relative_path": "functions/0x150a0.c",
+      "sha256": "9b334bfae636854db35a9516e771942aa8eb6810561c3ab98fe38527aa281d97",
+      "status": "written"
+    },
+    {
+      "address": "0x150a8",
+      "name": "impl_setMasterVolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptor::impl_setMasterVolume",
+      "relative_path": "functions/0x150a8.c",
+      "sha256": "54e32572ef7c4103a6b2a715c260b518cdfb2a8ca9a35e96626db76be7053998",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150b0",
+      "name": "impl_demute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptor::impl_demute",
+      "relative_path": "functions/0x150b0.c",
+      "sha256": "a4b3cde35ef1bf8195f27006e366b83cf9e2da6de9881cc53a61b3f16db54526",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150b8",
+      "name": "impl_mute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptor::impl_mute",
+      "relative_path": "functions/0x150b8.c",
+      "sha256": "2b169c0c8a6f090c641907d1a254a816eaea9e2085a1a3b3fff0a88e33ca7384",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150c0",
+      "name": "impl_setMainAudioDunkingTargetGain",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptor::impl_setMainAudioDunkingTargetGain",
+      "relative_path": "functions/0x150c0.c",
+      "sha256": "e2037fdc150e86a7635318702ac4b9529a2eb1cca297a11b364e448da3c24887",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150c8",
+      "name": "impl_setUpLinkGain",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptor::impl_setUpLinkGain",
+      "relative_path": "functions/0x150c8.c",
+      "sha256": "3af1d08d5b2881fd04738b20be5da8b596f57f33fbc2f5fa2a592b039abd671f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150d0",
+      "name": "impl_destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptor::impl_destroy",
+      "relative_path": "functions/0x150d0.c",
+      "sha256": "49b6e5e81507f90608e9d13019f7b0626c8ce03cfb0c91afd70381a7fb756e19",
+      "status": "written"
+    },
+    {
+      "address": "0x150d8",
+      "name": "impl_createVolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptor::impl_createVolume",
+      "relative_path": "functions/0x150d8.c",
+      "sha256": "4cd75d3bcbcd73e4af65f827486c49caf9d4fe28b5d5ac4fe0d0d08927502764",
+      "status": "written"
+    },
+    {
+      "address": "0x150e0",
+      "name": "impl_setUplinkConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingAppAdaptor::impl_setUplinkConfig",
+      "relative_path": "functions/0x150e0.c",
+      "sha256": "5eb397cc4fec65e3bea0c32451a0cce0bedb780782d51f7408a5495ef332f340",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150e8",
+      "name": "impl_setQualityOfAEC",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingAppAdaptor::impl_setQualityOfAEC",
+      "relative_path": "functions/0x150e8.c",
+      "sha256": "9ee02a134440f790a2bbee5cd8deaeb77c8e99999edb44a8a37fa6d63da4c95c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150f0",
+      "name": "impl_destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingAppAdaptor::impl_destroy",
+      "relative_path": "functions/0x150f0.c",
+      "sha256": "ff687868f7abe27566d323ed755c5a1a5f0e38d82f4caacca63e11a2c1b20a46",
+      "status": "written"
+    },
+    {
+      "address": "0x150f8",
+      "name": "impl_createApp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingAppAdaptor::impl_createApp",
+      "relative_path": "functions/0x150f8.c",
+      "sha256": "e551cfc077591c54a640ad394f093303cbfd22d4f2e88d983508703738feac9d",
+      "status": "written"
+    },
+    {
+      "address": "0x15100",
+      "name": "BtAudioAdapterSemWaitAndPost",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "BtAudioAdapterSemWaitAndPost::BtAudioAdapterSemWaitAndPost",
+      "relative_path": "functions/0x15100.c",
+      "sha256": "f98823b8cb2e2ead5401e7b2b80c3a90e95b06f368af54ca400e1f8b6092f842",
+      "status": "written"
+    },
+    {
+      "address": "0x151f4",
+      "name": "~BtAudioAdapterSemWaitAndPost",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "BtAudioAdapterSemWaitAndPost::~BtAudioAdapterSemWaitAndPost",
+      "relative_path": "functions/0x151f4.c",
+      "sha256": "055ca77d2513a25495e66b7e34d9b0359901575288f5eeaef5e713c8070331a0",
+      "status": "written"
+    },
+    {
+      "address": "0x15220",
+      "name": "audio_track_impl_create",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15220.c",
+      "sha256": "cdf1eb7b686942f736493fd5a538678e91fefb257a0729f14a9b558c9a8008b4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15350",
+      "name": "audio_track_ringtone_create",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15350.c",
+      "sha256": "4f7c5e80584a7ed2bac50acb8a75622de4a93b78d156f95ca16f3084c591d949",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15480",
+      "name": "audio_track_hfp_pcm_create",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15480.c",
+      "sha256": "91c0023c07d7b5daa149caa48bfec7a4276b7702de9b71a564d360f19a44a85f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x155b0",
+      "name": "audio_track_hfp_audio_create",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x155b0.c",
+      "sha256": "09fed0baca8c734588efc4221c699eb20870dd86a17960ec0883f915d7b68f4b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15784",
+      "name": "audio_track_impl_destory",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15784.c",
+      "sha256": "713bb3257e96e51763e8f1c66dd8717057db049a9c39a4c74abe294f4ea7c533",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1587c",
+      "name": "audio_track_impl_clear",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1587c.c",
+      "sha256": "1fda11875b7852d1271f465643901f4082055a07056d376440d997dc2f6b7af2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15968",
+      "name": "audio_track_impl_start",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15968.c",
+      "sha256": "61a205a8b07ca206948d0817f36c2e2a02c8356691caef3c3010800e4bf38399",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15a54",
+      "name": "audio_track_impl_stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15a54.c",
+      "sha256": "6c6d2a3282d4be3c725448813379446bf4bba2b72c154513b6613d8792abd789",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15b40",
+      "name": "audio_track_impl_write",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15b40.c",
+      "sha256": "6d4e03171c34603430fa03abf33190b447378e2b44843b04e42a54998deebbce",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15c40",
+      "name": "audio_track_impl_set_vol",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15c40.c",
+      "sha256": "59515c6bbae2d76c7a3a5e4e37fb854f652c67ce6ec83da717817a25b212de54",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15d38",
+      "name": "audio_track_impl_get_vol",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15d38.c",
+      "sha256": "5cef47316a2aba32be3f7e1c17d88a2924990be37307ecc5a7dbfb4956fb837e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15e24",
+      "name": "audio_track_impl_get_loop_size",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15e24.c",
+      "sha256": "75200055d2faf5492779e5a63f5c80d022d7962c436ae4d1d9819c02636e01fd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15f10",
+      "name": "audio_track_impl_get_total_size",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15f10.c",
+      "sha256": "d4ffbbdbd079848ea5ac2de1407731609aabafa49e6a00b97121652e961f5a05",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15ffc",
+      "name": "impl_create_codec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15ffc.c",
+      "sha256": "a63369c818d13f9cb9497a7c5732453c07874fbab400c004803a5b15997bfca8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x160a8",
+      "name": "impl_codec_decode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x160a8.c",
+      "sha256": "38e4bd09b5fa1fd83de85c740608b66b79ffc095a9d0840f46fd6d433c6b229f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x160f0",
+      "name": "impl_free_codec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x160f0.c",
+      "sha256": "5077757f237559ffdbd978fc2ba66243aab35bb2773be5c9492c33b54e74a193",
+      "status": "written"
+    },
+    {
+      "address": "0x16100",
+      "name": "audio_track_pcm_cfg",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16100.c",
+      "sha256": "4d789e6a5d8b8ee2bea8daf6c770b494909e32d19bd4358f98e4dbc67bf186a6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16218",
+      "name": "audio_track_pcm_enable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16218.c",
+      "sha256": "e7291abda8140776432ce9cc4c12435ecfbea0635e79d81cfa4ccbd788a9bb6e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x162e8",
+      "name": "audio_track_set_out_put_src",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x162e8.c",
+      "sha256": "3684d8e1af4e2b9e55ee140cc716b595d00e4930b5f39946ecd5cba705fb2e36",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16418",
+      "name": "audio_track_destroy_source",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16418.c",
+      "sha256": "594daaa04722d0e84dc3f01f811c241a7a50dbf368caaf7ce6a296f94bf4417f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x164cc",
+      "name": "audio_track_pcm_setMasterVolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x164cc.c",
+      "sha256": "0ea07c8726242c0e4dc04d078e7ca05784086ceaaa32e0f4b33e3084bb184b4b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x165ac",
+      "name": "audio_track_pcm_setUpLinkgain",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x165ac.c",
+      "sha256": "7a4d50581f364b635dddc05e626d602bc8464332dc136c2e34c4337953b7f0f8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16698",
+      "name": "audio_track_pcm_setMainGain",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16698.c",
+      "sha256": "3744ea802e6bd5651f5a836e28703c827af9d556e2b9daba5a0585986f9e3064",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16778",
+      "name": "audio_track_pcm_mute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16778.c",
+      "sha256": "aa75c623a526b982b2ed50c0f030054aab2c6c10f474e4f7036173f01b78f406",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16858",
+      "name": "audio_track_pcm_unmute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16858.c",
+      "sha256": "9a5dd293014eaf97ad918bfd134e9bff689b1cddc0f01df47d1ead2933c99a7b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16938",
+      "name": "audio_track_close_eq",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16938.c",
+      "sha256": "2b58748b645e50c4e3f9a6044c836096397437d4c6629911da734d3deac71fd6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16a30",
+      "name": "audio_track_close_aec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16a30.c",
+      "sha256": "e4fd9fcd07beb9bee5bb06c1a954b96ade32f8be26b12aea2c3302546cfaf50e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16b28",
+      "name": "audio_track_close_nr",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16b28.c",
+      "sha256": "3d689186b411b93a079c47f547488f0a9da31f2c7cafe1073a043a4f69104831",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16c20",
+      "name": "audio_track_open_aec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16c20.c",
+      "sha256": "0f10762d5cc4e0fa9e92e3aa4b58a7cfc146aadd0d8bf386eea7ab6c8d375176",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16d08",
+      "name": "audio_track_open_nr",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16d08.c",
+      "sha256": "13187bda5b4c97a71b4b515165dea3fc95ae6482f7130522e40c7031f97fadbf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16df0",
+      "name": "audio_track_control_aec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16df0.c",
+      "sha256": "06d9fe41aedf1d8b074c3e4e69c5768e04c4d152aae4b904d3f749429eab9c33",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16ef0",
+      "name": "audio_track_destory_app",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16ef0.c",
+      "sha256": "736867c82f2469f559b57783f1a3d1ff1dade96df40470f5ce946b3e148bbed8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16fa4",
+      "name": "audio_record_set_input_dest",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16fa4.c",
+      "sha256": "9f0052edbc9038cbb2956f035f496347140014d9a4d53894803d0d61e466275e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x170cc",
+      "name": "audio_record_destory_input_dest",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x170cc.c",
+      "sha256": "ca6f25f6e1e0afa6a7005a1777603b6ea0fb4efd6785998e81635ce809bfc101",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1717c",
+      "name": "audio_recorder_impl_create",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1717c.c",
+      "sha256": "1770126a0f3a7fe8d1dbb087bd93a099fea9d19e33f2057a5b111bc72298b810",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x172ac",
+      "name": "audio_recorder_impl_create_uplink",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x172ac.c",
+      "sha256": "5296b6f09bd72b9eceabd0a9e110dc0c7f50233f7c3bd61961c3e6dc5ef9e26f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17480",
+      "name": "audio_recorder_impl_destory",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17480.c",
+      "sha256": "86a447c125b59a72012b3e20e9ef1c4107c40840bfc690944116b5e17de1c731",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17578",
+      "name": "audio_recorder_impl_clear",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17578.c",
+      "sha256": "23d1855fdaa863349e624d4e783b31232e1979e5b307c5c8cad46d5c911e4ef7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17664",
+      "name": "audio_recorder_impl_start",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17664.c",
+      "sha256": "3c26e362860d7fe4fc45a8af8373e8d8c6ec47f125fa692c756df576dd924661",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17750",
+      "name": "audio_recorder_impl_stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17750.c",
+      "sha256": "6ff0b38c193e16b0c33eb2c0321f6c96d8b65c1f559ac888af0c714f037c525c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1783c",
+      "name": "audio_recorder_impl_read",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1783c.c",
+      "sha256": "e258a363a3ac8429820e97b7a03e13af77022b3ab991a0c527d268176e80129b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1793c",
+      "name": "audio_recorder_impl_set_vol",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1793c.c",
+      "sha256": "c2e2929bf7e09c5da898b6e8b55860b4406364862922b7a16ed08a3132311699",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17a34",
+      "name": "audio_recorder_impl_get_vol",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17a34.c",
+      "sha256": "60736cdb3bdeb816c8d13ebef89b3010819b7bba7bc6832a0591aef0910595c4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17b20",
+      "name": "audio_recorder_impl_get_loop_size",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17b20.c",
+      "sha256": "5c7fa2d3371f2a454df7049243b3470fa1a3a36262cc34dceb87585fbbdf6cea",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17c0c",
+      "name": "audio_recorder_impl_get_total_size",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17c0c.c",
+      "sha256": "201655fa320a3a7193ab9c004d01055cdc34406d2bafb3d576efa976860b188c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17cf8",
+      "name": "MSBC_PLC_Init",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17cf8.c",
+      "sha256": "0238a25ad8f2d2d81e0c28659d708b36b226472dcf79976a93bcd2e2d653bc2a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17d34",
+      "name": "MSBC_PLC_Deinit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17d34.c",
+      "sha256": "a9d60e8ca344164818488b270087fd33c9b01fbac37a6787dc63baccee6eecb2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17d4c",
+      "name": "MSBC_PLC_Bad_frame",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17d4c.c",
+      "sha256": "a0edaec949092668e31986320609fcd7ebf5ccc2892e38976dee372255195e87",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1804c",
+      "name": "MSBC_PLC_Good_frame",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1804c.c",
+      "sha256": "d4ef11ab42a5d3b5154b4b537224bfe4083562c7c550d20d3b3f6213a0f7a53a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18124",
+      "name": "FUN_00018124",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18124.c",
+      "sha256": "621065364cf37fe749657e55351d9d1193b34fd4d226934bf22ced5e6ac3783b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18164",
+      "name": "FUN_00018164",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18164.c",
+      "sha256": "5aa751bff8b233883ef050ef5b18c742347cda7263bee4297e0139ee2227d2a5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x181a4",
+      "name": "fix_sqrt",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x181a4.c",
+      "sha256": "6a9a4a9d96060cc98f3196379bdf28328b8e99c209a7ae467751c7274c5bbb91",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x181ce",
+      "name": "convertsf",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x181ce.c",
+      "sha256": "30b0dd7ba2bfce1f8790ee8295af7c214a1e1320a0f97e3bd945886bee9a068d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x181e4",
+      "name": "convertfs",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x181e4.c",
+      "sha256": "bd179f051ba0eae1689bade914376adbe23478b6f41920691bf76612e80f3e1c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x181fa",
+      "name": "copyf",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x181fa.c",
+      "sha256": "748d3f9b66770f939c243fa9b54e0ca22275b2d8ef1dda7076255f04b92a1d78",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18210",
+      "name": "copys",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18210.c",
+      "sha256": "add563204d7623b88720f751aee0aa85f8da325a2e894d7c153229085e590ecb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18226",
+      "name": "zeros",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18226.c",
+      "sha256": "b5c752a956862da5ab6925c2a4a33aa1fcb5069506bf381d1dcb751f0fdbf648",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18238",
+      "name": "PlcInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18238.c",
+      "sha256": "6360571151e8cf72407707f6083efda6ef78aa42b351760432c1dbec5bdd1c2c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x182c0",
+      "name": "PlcDeinit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x182c0.c",
+      "sha256": "7117870f30ced71ba443a97de884be816ec3bcd63e8458ed537855133812ae18",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18338",
+      "name": "savespeech",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18338.c",
+      "sha256": "24f0cf0ed2a4182f52454dda571eb554675ff14c03dd397cb80d9580dda0c80b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18378",
+      "name": "findpitch",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18378.c",
+      "sha256": "2aefd92faf000d860d6e3edebe09fe1b4340f7ab0dd74cb3e7257f97a45eee1e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x184dc",
+      "name": "getfespeech",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x184dc.c",
+      "sha256": "3af8bc9db2f78b4c763cab57c1c6a0aecec922a3aafd09abed4ebd0bc70f838f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1854c",
+      "name": "scalespeech",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1854c.c",
+      "sha256": "7271d241cfc26bcf41248e5b1b49fb23ab521d8dffe5363cd3d5f6e5b96ccb4c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18590",
+      "name": "Foverlapadd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18590.c",
+      "sha256": "235025b581797e29f73808ef28a909ba729a13cbb33771702bd12d0d5df76ec8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18600",
+      "name": "Soverlapadd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18600.c",
+      "sha256": "1ec8085651feb8e0556fde1af0cc1fd2787664b2c5d4d0d6ce0dfe176b786672",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18670",
+      "name": "dofe",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18670.c",
+      "sha256": "f4887b1cf8e0ee8ceb5302097b86d23097440ac452d695b3356c5e33bfaf17c6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18824",
+      "name": "overlapaddatend",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18824.c",
+      "sha256": "d65e1ca871f1e9444bdad61d87c99357977e8f3473f8d600afaa1d5965f06577",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x188bc",
+      "name": "addtohistory",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x188bc.c",
+      "sha256": "9e2e115a2d4c4dd7bc991329fb167ede49a9afd7e91c86b986ed06e1de738cd9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18924",
+      "name": "pcmoutbuf_init",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18924.c",
+      "sha256": "5aa97a19eab6c8ff2315d2e03b191bd68ff8fb389b70a9befdb9e937417a64d4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18970",
+      "name": "pcmoutbuf_deinit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18970.c",
+      "sha256": "18c1c3cc2810f00fb14ddd55ea57c18b8c3092152ebdafe348b0cafe6d4dd54d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18988",
+      "name": "pcmoutbuf_runPlc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18988.c",
+      "sha256": "ccdb78e2eb0d742451e403a3b4596d0d2c18b337c6c50e5b505ca1e694cac425",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x189e8",
+      "name": "pcmoutbuf_cpyData",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x189e8.c",
+      "sha256": "17ef76531298da9e0ff8452049a8b4ddf3d177ecf119290e432ee4be5b907bce",
+      "status": "written"
+    },
+    {
+      "address": "0x18a0c",
+      "name": "ImplAudioRecorderAdapter",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::ImplAudioRecorderAdapter",
+      "relative_path": "functions/0x18a0c.c",
+      "sha256": "d685a7ec89f07b99ba5f46565fad091decaabe7b96da9b6a5490d880c842f4ce",
+      "status": "written"
+    },
+    {
+      "address": "0x18a3c",
+      "name": "~ImplAudioRecorderAdapter",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::~ImplAudioRecorderAdapter",
+      "relative_path": "functions/0x18a3c.c",
+      "sha256": "90ed71f9f4a0fab9a9a52635c75dbd9c41c3d77eebf60c2744699b109f331a30",
+      "status": "written"
+    },
+    {
+      "address": "0x18a50",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::create",
+      "relative_path": "functions/0x18a50.c",
+      "sha256": "ce29a214a4c56a1a57abeb143f693019254a73f2cf1f2cb1745b15be08f355b8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18b2c",
+      "name": "destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::destroy",
+      "relative_path": "functions/0x18b2c.c",
+      "sha256": "d39f13a36af00dddc46146e63f629e23c636d6b6b10b2aee96fb2567cad4535e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18c14",
+      "name": "clear",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::clear",
+      "relative_path": "functions/0x18c14.c",
+      "sha256": "d34586203393d08e9c3e7a60ebd4cee70b317f54cd909d4c3aaa9d872cde6dc1",
+      "status": "written"
+    },
+    {
+      "address": "0x18c1c",
+      "name": "start",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::start",
+      "relative_path": "functions/0x18c1c.c",
+      "sha256": "88a7334a8335c8e23fce609817a9952ec037b951b0b288e49527a5be3a81c63b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18c2c",
+      "name": "stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::stop",
+      "relative_path": "functions/0x18c2c.c",
+      "sha256": "26d4ad9bff7c80b65c7fb6bb7db2957130da3c46516c1e3dee3b8ebeb617d7a3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18c3c",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::read",
+      "relative_path": "functions/0x18c3c.c",
+      "sha256": "9f6a18fdaf595a790266f1c4b49a128e3bea3784785854740d0145175d2b2bc2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18c74",
+      "name": "setvolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::setvolume",
+      "relative_path": "functions/0x18c74.c",
+      "sha256": "841ba9be0300a448793e5434a056b63e5106e81f3bdd8f1bf6506d8070db34c4",
+      "status": "written"
+    },
+    {
+      "address": "0x18c7c",
+      "name": "getvolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::getvolume",
+      "relative_path": "functions/0x18c7c.c",
+      "sha256": "25535e342ca738f98ab98e96e6e4f1470a5f8a84fdfbd54755ac3c85c96bcd14",
+      "status": "written"
+    },
+    {
+      "address": "0x18c84",
+      "name": "getloopsize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::getloopsize",
+      "relative_path": "functions/0x18c84.c",
+      "sha256": "ca6e37e59ab9db5d4d934a9beb7c0b3a5f17bb46d87328254995156a42db96af",
+      "status": "written"
+    },
+    {
+      "address": "0x18c8c",
+      "name": "gettotalbufsize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAdapter::gettotalbufsize",
+      "relative_path": "functions/0x18c8c.c",
+      "sha256": "d3b8abc51e2a4900acd54e8b4fbf01fbd92eab75d9d62ae497d887e9b0a2c44d",
+      "status": "written"
+    },
+    {
+      "address": "0x18c94",
+      "name": "~ImplAudioRecorderAncient",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::~ImplAudioRecorderAncient",
+      "relative_path": "functions/0x18c94.c",
+      "sha256": "9a7a4509bc08e350c967470ebec64768d7b9b4eba21b1ef4d5132013325cca1a",
+      "status": "written"
+    },
+    {
+      "address": "0x18c98",
+      "name": "clear",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::clear",
+      "relative_path": "functions/0x18c98.c",
+      "sha256": "4fdf6c4171d4a53445da083cd2bd21cfdda5019631a7899348c755e0b502f82b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18ca0",
+      "name": "start",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::start",
+      "relative_path": "functions/0x18ca0.c",
+      "sha256": "8f20fe5a4e9429cea14f1ff4db8caa5a15ca4a1889aec623b6a9c2e1a57a8445",
+      "status": "written"
+    },
+    {
+      "address": "0x18ca8",
+      "name": "stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::stop",
+      "relative_path": "functions/0x18ca8.c",
+      "sha256": "5ebaf6a7ef37cf27da762e223e2c473b04f2a2e45180e485833279e4d7f45eec",
+      "status": "written"
+    },
+    {
+      "address": "0x18cb0",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::read",
+      "relative_path": "functions/0x18cb0.c",
+      "sha256": "1c814476d4422e75e44f27345321f18dcb7df316fb5adf963cfca93fb229e1b2",
+      "status": "written"
+    },
+    {
+      "address": "0x18cc0",
+      "name": "setvolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::setvolume",
+      "relative_path": "functions/0x18cc0.c",
+      "sha256": "29c7dc74f76fcb4c0cb4e398e377ac74195df4e31713d8e63c0bd30b8bad477f",
+      "status": "written"
+    },
+    {
+      "address": "0x18cc8",
+      "name": "getvolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::getvolume",
+      "relative_path": "functions/0x18cc8.c",
+      "sha256": "d3afd8b842a9c41fbb2935b9bfc1c9996b7a66cec09cf16d881e50e9cc07e8bc",
+      "status": "written"
+    },
+    {
+      "address": "0x18cd0",
+      "name": "getloopsize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::getloopsize",
+      "relative_path": "functions/0x18cd0.c",
+      "sha256": "49668041803d414c39e1225246f9ddcbb8738f559d28dda1b38e0bc0642c90a7",
+      "status": "written"
+    },
+    {
+      "address": "0x18cd8",
+      "name": "gettotalbufsize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::gettotalbufsize",
+      "relative_path": "functions/0x18cd8.c",
+      "sha256": "b8d3decff5f9d208df0dbfe36600f276989fbd3c178da6fa26b247d9acf1c185",
+      "status": "written"
+    },
+    {
+      "address": "0x18ce0",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::create",
+      "relative_path": "functions/0x18ce0.c",
+      "sha256": "46da0ead5d6fdc8bf9ab5fbb3c7ab17911560b4cfb495f39a06305ed029894de",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18de8",
+      "name": "destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::destroy",
+      "relative_path": "functions/0x18de8.c",
+      "sha256": "952b1ee94677633c73d94a434526a38684e49aded8bfec9e11e0768d662f5ac8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18df0",
+      "name": "~ImplAudioRecorderAncient",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioRecorderAncient::~ImplAudioRecorderAncient",
+      "relative_path": "functions/0x18df0.c",
+      "sha256": "a48991731191f1e142f238afdfe98ef192c5cc91ff84755690770b381864c2ea",
+      "status": "written"
+    },
+    {
+      "address": "0x18e00",
+      "name": "~ImplAudioPlayerAncient",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::~ImplAudioPlayerAncient",
+      "relative_path": "functions/0x18e00.c",
+      "sha256": "9a970e096f802969ac8cf1d9e386689546c266ba51431bceb6bb50dbbb064fa3",
+      "status": "written"
+    },
+    {
+      "address": "0x18e04",
+      "name": "clear",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::clear",
+      "relative_path": "functions/0x18e04.c",
+      "sha256": "fd44c71fb7913276146669a6657d8fb8449224eb0533717af5048e674c949b81",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18e0c",
+      "name": "start",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::start",
+      "relative_path": "functions/0x18e0c.c",
+      "sha256": "22be964baeae3b8ed3e035193fc6e3ceb32be092e68cea85e6ad3a6e6ed675e8",
+      "status": "written"
+    },
+    {
+      "address": "0x18e14",
+      "name": "stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::stop",
+      "relative_path": "functions/0x18e14.c",
+      "sha256": "e16fd87ad4a6ae732749bde0f0a7f3987d2748f05578fe3c091b90aaf2865ef2",
+      "status": "written"
+    },
+    {
+      "address": "0x18e1c",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::write",
+      "relative_path": "functions/0x18e1c.c",
+      "sha256": "2b11dcd093af91cba754469a699a911fb32a3848cb15bcf2e4898619b36269f0",
+      "status": "written"
+    },
+    {
+      "address": "0x18e2c",
+      "name": "setvolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::setvolume",
+      "relative_path": "functions/0x18e2c.c",
+      "sha256": "cc23c70f2b3562e5ae85d8cb04d7fbc8bbe365f15cceec1294f2da363427aa55",
+      "status": "written"
+    },
+    {
+      "address": "0x18e34",
+      "name": "getvolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::getvolume",
+      "relative_path": "functions/0x18e34.c",
+      "sha256": "c37c02f2b78a7e9299027d61db4dc040b21acdf7ca369d111e9f9eb93e2b736f",
+      "status": "written"
+    },
+    {
+      "address": "0x18e3c",
+      "name": "getloopsize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::getloopsize",
+      "relative_path": "functions/0x18e3c.c",
+      "sha256": "98a6ca088bd82150f6ed4d0fca25966e677ffb8ce8b3547f256d048cfab63692",
+      "status": "written"
+    },
+    {
+      "address": "0x18e44",
+      "name": "gettotalbufsize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::gettotalbufsize",
+      "relative_path": "functions/0x18e44.c",
+      "sha256": "353c500747e97db602d8805bce8c43c14024b0e7c28bdf916522ebada1163b37",
+      "status": "written"
+    },
+    {
+      "address": "0x18e4c",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::create",
+      "relative_path": "functions/0x18e4c.c",
+      "sha256": "222c5451c75d710e701d14730f9766cf1638306288aff09b59af0e738610b47c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18fb8",
+      "name": "destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::destroy",
+      "relative_path": "functions/0x18fb8.c",
+      "sha256": "eb604aea114dc56f1bcc4c218b849bce10f19698c5b73a149a5e78267351487b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18fc0",
+      "name": "~ImplAudioPlayerAncient",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAncient::~ImplAudioPlayerAncient",
+      "relative_path": "functions/0x18fc0.c",
+      "sha256": "1b0ef81f44c2fa4508453ca95bbdb44d342432de06696a9348a54074ecc074fa",
+      "status": "written"
+    },
+    {
+      "address": "0x18fd0",
+      "name": "ImplAudioPlayerAdapter",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::ImplAudioPlayerAdapter",
+      "relative_path": "functions/0x18fd0.c",
+      "sha256": "6c0d308d0819d4a2718e7aee6fc5e66fe54bf51f4e7b5553777398fcb07aa54a",
+      "status": "written"
+    },
+    {
+      "address": "0x19000",
+      "name": "~ImplAudioPlayerAdapter",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::~ImplAudioPlayerAdapter",
+      "relative_path": "functions/0x19000.c",
+      "sha256": "35a15e5bc707da16868037aeee84d69eaefe3220a889694a489ca72fb539b3f2",
+      "status": "written"
+    },
+    {
+      "address": "0x19014",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::create",
+      "relative_path": "functions/0x19014.c",
+      "sha256": "3b637bd964d152f2fe20c2e6b44fc5109138aff7fe7c1344b2eb9eae98d2e957",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x190e0",
+      "name": "destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::destroy",
+      "relative_path": "functions/0x190e0.c",
+      "sha256": "c6e8041b231b21c9528170ba9258e83fb7593eeed6def9be7f685a0c15367bef",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x190f4",
+      "name": "clear",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::clear",
+      "relative_path": "functions/0x190f4.c",
+      "sha256": "3b09fee75e311195207eae2e8613dad5997b68d21af085b086677afd5bca3edf",
+      "status": "written"
+    },
+    {
+      "address": "0x190fc",
+      "name": "start",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::start",
+      "relative_path": "functions/0x190fc.c",
+      "sha256": "41c43366bfd23a0da49840e96f2963e8684d9a9cc5e4c90f14c5a7436b9e1ad5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1910c",
+      "name": "stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::stop",
+      "relative_path": "functions/0x1910c.c",
+      "sha256": "fffd490312103943a4d749fe2f9b147a9890437b2fb0da74d81119bca9dd11a8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1911c",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::write",
+      "relative_path": "functions/0x1911c.c",
+      "sha256": "eaca4a4eeefb7ecb793bd133f18a9e489f685f506a0e664f57042385061bafcc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19210",
+      "name": "setvolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::setvolume",
+      "relative_path": "functions/0x19210.c",
+      "sha256": "c93d3c41ce591cf44ad1cf789dfc0d115f2b3cc82bbffff2ba85ed65a947a971",
+      "status": "written"
+    },
+    {
+      "address": "0x19218",
+      "name": "getvolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::getvolume",
+      "relative_path": "functions/0x19218.c",
+      "sha256": "91d938f72d9e63b9474150293805bd7bab93f32801d87b7f83ef002e66df556a",
+      "status": "written"
+    },
+    {
+      "address": "0x19220",
+      "name": "getloopsize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::getloopsize",
+      "relative_path": "functions/0x19220.c",
+      "sha256": "7e3aede9eaa8ae6ec49d8c2339056e567f89fe9f3f09244ec99ca5377304a2d6",
+      "status": "written"
+    },
+    {
+      "address": "0x19228",
+      "name": "gettotalbufsize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ImplAudioPlayerAdapter::gettotalbufsize",
+      "relative_path": "functions/0x19228.c",
+      "sha256": "00260b4b72387adcd97c8681671940af5dac6278ed3eb906b9ecef36a851711b",
+      "status": "written"
+    },
+    {
+      "address": "0x19230",
+      "name": "impl_createVolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptee::impl_createVolume",
+      "relative_path": "functions/0x19230.c",
+      "sha256": "6bb9703f7af2aea8b02285655cf3a806dc5761844ef310c5054f889ef5ca15a2",
+      "status": "written"
+    },
+    {
+      "address": "0x19234",
+      "name": "impl_destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptee::impl_destroy",
+      "relative_path": "functions/0x19234.c",
+      "sha256": "1de201fda1843083e8db31c5f7606cb689e4eb3fb2fea31796822b2444a421d6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1923c",
+      "name": "impl_setMasterVolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptee::impl_setMasterVolume",
+      "relative_path": "functions/0x1923c.c",
+      "sha256": "d74517e026cf5739b37dc918cbf19907d7b3571625f04972a92266f8acd1421d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19284",
+      "name": "impl_setUpLinkGain",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptee::impl_setUpLinkGain",
+      "relative_path": "functions/0x19284.c",
+      "sha256": "9c1d19507635eb2bbd17d0e43332ca2f437ddc31dd57a0d3c3524f1404c641e4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x192d8",
+      "name": "impl_setMainAudioDunkingTargetGain",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptee::impl_setMainAudioDunkingTargetGain",
+      "relative_path": "functions/0x192d8.c",
+      "sha256": "c135b81fb657d307ba71c870bc4b5526b0173931ed1f1bcf00e9396362f8b20e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19320",
+      "name": "impl_mute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptee::impl_mute",
+      "relative_path": "functions/0x19320.c",
+      "sha256": "5bbe6fa0e68354be9005a3f9e2b53eab3f9417a44ad6e3f82e64b84129a45e2c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19368",
+      "name": "impl_demute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingVolumeAdaptee::impl_demute",
+      "relative_path": "functions/0x19368.c",
+      "sha256": "a9602a2874ea871725ce5a2852728f682499ce81ce573d08fe111bc575cc82b6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x193b0",
+      "name": "impl_createApp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingAppAdaptee::impl_createApp",
+      "relative_path": "functions/0x193b0.c",
+      "sha256": "9b08ab037d089e8caea05917a6f546a27f48fa0448895505acf7c1773c35d128",
+      "status": "written"
+    },
+    {
+      "address": "0x193b4",
+      "name": "impl_destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingAppAdaptee::impl_destroy",
+      "relative_path": "functions/0x193b4.c",
+      "sha256": "bc0c3f8966ee3a0ddcda476e60389ee5d1c0b5b7bcc710d2b7d62be38784b56e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x193bc",
+      "name": "impl_setUplinkConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingAppAdaptee::impl_setUplinkConfig",
+      "relative_path": "functions/0x193bc.c",
+      "sha256": "8775bfc962f8d8c8abd5c99a2f06035852542a106c77b145575873bcd084a6d7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19450",
+      "name": "impl_setQualityOfAEC",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingAppAdaptee::impl_setQualityOfAEC",
+      "relative_path": "functions/0x19450.c",
+      "sha256": "c707d47ab231ece3160c72a0a039b3a47636056d7bf7c10d99887e27ab2f680b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x194bc",
+      "name": "impl_createSource",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptee::impl_createSource",
+      "relative_path": "functions/0x194bc.c",
+      "sha256": "4368613c578562321ca09a1757be3b45009c38fd523cef382beaa810801d0949",
+      "status": "written"
+    },
+    {
+      "address": "0x194c0",
+      "name": "impl_destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptee::impl_destroy",
+      "relative_path": "functions/0x194c0.c",
+      "sha256": "c3ffd0efe0d581fa32a9938cc8fecd919e4a0cb79184f138c1195ab03cebfc63",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x194c8",
+      "name": "impl_configurePcmHwInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptee::impl_configurePcmHwInterface",
+      "relative_path": "functions/0x194c8.c",
+      "sha256": "e61255f45724326ed04e46ca4b2d795a48f26ee2d9f2336356b68f51a6dec485",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19510",
+      "name": "impl_enablePcmHwInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptee::impl_enablePcmHwInterface",
+      "relative_path": "functions/0x19510.c",
+      "sha256": "f9f9bcef4d97fea4ee6ffde390845c0684e99252e1dc54f02b8587ef62b92864",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19558",
+      "name": "impl_setOutPutSource",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptee::impl_setOutPutSource",
+      "relative_path": "functions/0x19558.c",
+      "sha256": "cf4fa8a4b1d3818938c47ed21abb1207807335b9c3eadb706e224a6c41b2dc29",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x195a4",
+      "name": "impl_setInputDestination",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptee::impl_setInputDestination",
+      "relative_path": "functions/0x195a4.c",
+      "sha256": "0227d61d5f4c84aac04dc80740f8f85c1cff442ed192ddb3fbe3740f3450017c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x195f0",
+      "name": "impl_getInputDestination",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptee::impl_getInputDestination",
+      "relative_path": "functions/0x195f0.c",
+      "sha256": "453f9ce20a0903ee8e6243ead498542886cf85a8808b7313b18ebaecd3895c6f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19638",
+      "name": "impl_getOutPutSource",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ISettingSourceAdaptee::impl_getOutPutSource",
+      "relative_path": "functions/0x19638.c",
+      "sha256": "83089fe353dd45c6803e8a59aa3f172c4bde8a327487a4d55355b06dc24fa369",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19680",
+      "name": "FUN_00019680",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x19680.c",
+      "sha256": "5e5605a8c8195cbceb79ccc2da998f5ab06341b157a64e7e223bf3449c150afb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1993c",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x1993c.c",
+      "sha256": "3bdea403b0751167fa7b024280b8843162f257fa19b1c206814268f78e5832bd",
+      "status": "written"
+    }
+  ]
+}

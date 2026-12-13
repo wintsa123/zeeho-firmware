@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 std::wostream::_M_insert 的调用。
+// 名称：_M_insert<long_double>
+// 地址：0xe4824
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+wostream * std::wostream::_M_insert<long_double>(longdouble param_1)
+
+{
+  wostream *pwVar1;
+
+  pwVar1 = _M_insert<long_double>(param_1);
+  return pwVar1;
+}

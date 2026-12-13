@@ -1,0 +1,16 @@
+// 功能：通过过程链接表转发对 d2i_PKCS12 的调用。
+// 名称：d2i_PKCS12
+// 地址：0x17654
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+PKCS12 * d2i_PKCS12(PKCS12 **a,uchar **in,long len)
+
+{
+  PKCS12 *pPVar1;
+
+  pPVar1 = d2i_PKCS12(a,in,len);
+  return pPVar1;
+}

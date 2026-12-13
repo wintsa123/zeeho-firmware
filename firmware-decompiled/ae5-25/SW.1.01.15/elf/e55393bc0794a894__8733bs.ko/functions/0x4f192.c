@@ -1,0 +1,58 @@
+// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 名称：chk_sta_is_alive
+// 地址：0x4f192
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+bool chk_sta_is_alive(int param_1)
+
+{
+  undefined4 *puVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  uint uVar5;
+  int iVar6;
+  int iVar7;
+  undefined4 *puVar8;
+  int iVar9;
+  uint uVar10;
+
+  uVar2 = *(uint *)(param_1 + 0x328);
+  iVar9 = *(int *)(param_1 + 0x32c);
+  uVar10 = *(uint *)(param_1 + 800);
+  iVar7 = *(int *)(param_1 + 0x324);
+  iVar3 = *(int *)(param_1 + 0x3f4);
+  uVar4 = *(uint *)(param_1 + 0x3f8);
+  uVar5 = *(uint *)(param_1 + 0x3f0);
+  iVar6 = *(int *)(param_1 + 0x3fc);
+  *(undefined4 *)(param_1 + 0x3c0) = *(undefined4 *)(param_1 + 0x2f0);
+  *(undefined4 *)(param_1 + 0x3c4) = *(undefined4 *)(param_1 + 0x2f4);
+  *(undefined4 *)(param_1 + 0x3c8) = *(undefined4 *)(param_1 + 0x2f8);
+  *(undefined4 *)(param_1 + 0x3cc) = *(undefined4 *)(param_1 + 0x2fc);
+  *(undefined4 *)(param_1 + 0x3d0) = *(undefined4 *)(param_1 + 0x300);
+  *(undefined4 *)(param_1 + 0x3d4) = *(undefined4 *)(param_1 + 0x304);
+  *(undefined4 *)(param_1 + 0x3d8) = *(undefined4 *)(param_1 + 0x308);
+  *(undefined4 *)(param_1 + 0x3dc) = *(undefined4 *)(param_1 + 0x30c);
+  *(undefined4 *)(param_1 + 0x3e0) = *(undefined4 *)(param_1 + 0x310);
+  *(undefined4 *)(param_1 + 0x3e4) = *(undefined4 *)(param_1 + 0x314);
+  *(undefined4 *)(param_1 + 1000) = *(undefined4 *)(param_1 + 0x318);
+  *(undefined4 *)(param_1 + 0x3ec) = *(undefined4 *)(param_1 + 0x31c);
+  *(uint *)(param_1 + 0x3f0) = uVar10;
+  *(int *)(param_1 + 0x3f4) = iVar7;
+  *(uint *)(param_1 + 0x3f8) = uVar2;
+  *(int *)(param_1 + 0x3fc) = iVar9;
+  *(undefined4 *)(param_1 + 0x400) = *(undefined4 *)(param_1 + 0x330);
+  *(undefined4 *)(param_1 + 0x404) = *(undefined4 *)(param_1 + 0x334);
+  *(undefined4 *)(param_1 + 0x408) = *(undefined4 *)(param_1 + 0x338);
+  *(undefined4 *)(param_1 + 0x40c) = *(undefined4 *)(param_1 + 0x33c);
+  puVar8 = (undefined4 *)(param_1 + 0x338);
+  do {
+    puVar1 = puVar8 + 2;
+    puVar8[0x36] = *puVar1;
+    puVar8[0x37] = puVar8[3];
+    puVar8 = puVar1;
+  } while (puVar1 != (undefined4 *)(param_1 + 0x3b8));
+  return iVar6 + iVar3 + (uint)CARRY4(uVar4,uVar5) != iVar9 + iVar7 + (uint)CARRY4(uVar2,uVar10) ||
+         uVar4 + uVar5 != uVar2 + uVar10;
+}

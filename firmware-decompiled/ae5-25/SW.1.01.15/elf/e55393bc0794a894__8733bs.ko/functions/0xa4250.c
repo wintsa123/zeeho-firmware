@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 rtw_macid_ctl_set_bw、rtw_macid_ctl_set_vht_en 的调用。
+// 名称：record_ra_info
+// 地址：0xa4250
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void record_ra_info(int *param_1,undefined4 param_2,int param_3,undefined4 param_4,
+                   undefined4 param_5,undefined4 param_6)
+
+{
+  int iVar1;
+  int iVar2;
+
+  if (param_3 != 0) {
+    iVar2 = *param_1;
+    iVar1 = *(int *)(iVar2 + 0x14) + 0x134;
+    rtw_macid_ctl_set_bw(iVar1,param_2,*(undefined1 *)(param_3 + 0x30),param_4,param_4);
+    rtw_macid_ctl_set_vht_en(iVar1,param_2,(*(byte *)(param_3 + 0x2a) & 0xf) >> 2);
+    rtw_macid_ctl_set_rate_bmp0(iVar1,param_2,param_5);
+    rtw_macid_ctl_set_rate_bmp1(iVar1,param_2,param_6);
+    rtw_update_tx_rate_bmp(*(undefined4 *)(iVar2 + 0x14));
+  }
+  return;
+}

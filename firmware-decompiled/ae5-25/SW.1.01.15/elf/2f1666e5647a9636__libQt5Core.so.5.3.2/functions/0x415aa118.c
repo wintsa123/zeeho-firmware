@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：dynamicMetaObject
+// 地址：0x415aa118
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QObjectData::dynamicMetaObject() const */
+
+int QObjectData::dynamicMetaObject(void)
+
+{
+  int in_r0;
+  int iVar1;
+
+  iVar1 = (**(code **)(**(int **)(in_r0 + 0x18) + 0xc))
+                    (*(int **)(in_r0 + 0x18),*(undefined4 *)(in_r0 + 4));
+  if (iVar1 != 0) {
+    iVar1 = iVar1 + 4;
+  }
+  return iVar1;
+}

@@ -1,0 +1,27 @@
+// 功能：功能未能确认。
+// 名称：FUN_00013c1c
+// 地址：0x13c1c
+// 组件：hostapd_cli
+// 反编译器：Ghidra 12.2
+
+void FUN_00013c1c(int *param_1,int *param_2,int *param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar2 = *param_2;
+  iVar4 = *param_1;
+  iVar1 = param_2[1];
+  iVar3 = param_1[1];
+  *param_3 = iVar4 - iVar2;
+  iVar3 = iVar3 - iVar1;
+  param_3[1] = iVar3;
+  if (iVar3 < 0) {
+    *param_3 = (iVar4 - iVar2) + -1;
+    param_3[1] = iVar3 + 1000000;
+  }
+  return;
+}

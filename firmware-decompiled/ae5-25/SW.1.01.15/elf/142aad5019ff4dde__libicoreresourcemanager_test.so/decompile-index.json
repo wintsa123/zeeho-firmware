@@ -1,0 +1,212 @@
+{
+  "target_sha256": "142aad5019ff4ddee10a52210eeb8e3e03216ae4daef597e1802eadf9fcdb934",
+  "input_sha256": "142aad5019ff4ddee10a52210eeb8e3e03216ae4daef597e1802eadf9fcdb934",
+  "component": "libicoreresourcemanager_test.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 20,
+    "external": 15,
+    "entries": 35,
+    "functions": 20,
+    "unconfirmed": 5,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "579f301c55985e499e944433e0c493e5170502c6b83f141060f016ef3f0bf80b",
+  "functions": [
+    {
+      "address": "0x10744",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10744.c",
+      "sha256": "2d2f93faa3f8c2067d27a109e829c9a17cf0e24551f927c314387fa1eb1e328d",
+      "status": "written"
+    },
+    {
+      "address": "0x10770",
+      "name": "fusion_get_fusionee_path",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fusion_get_fusionee_path",
+      "relative_path": "functions/0x10770.c",
+      "sha256": "35f44861b0c2858e2d25741f05c3e154ec6ee0d7a5a8ede91653f7bebc4ff5be",
+      "status": "written"
+    },
+    {
+      "address": "0x1077c",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x1077c.c",
+      "sha256": "a85a8ab8e48726db1bdb576a79f16574f665f35259fe10de16538464a4b9f7fe",
+      "status": "written"
+    },
+    {
+      "address": "0x10798",
+      "name": "dfb_pixelformat_name",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::dfb_pixelformat_name",
+      "relative_path": "functions/0x10798.c",
+      "sha256": "9fd470574be95162216fc71d29001cdfa1211df95548f3637c4c93aace02a100",
+      "status": "written"
+    },
+    {
+      "address": "0x107a4",
+      "name": "ICoreResourceClient_test_Construct",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x107a4.c",
+      "sha256": "d24996218ebd8c12ac163aab39edba9ba5195f5fb68efde32c01d2b7ece8a0c1",
+      "status": "written"
+    },
+    {
+      "address": "0x107b0",
+      "name": "direct_calloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::direct_calloc",
+      "relative_path": "functions/0x107b0.c",
+      "sha256": "ef72a487347aa2c116384be0c7f7de0f5865a4db06e677d7e10dbcdaf7bbdaf0",
+      "status": "written"
+    },
+    {
+      "address": "0x107bc",
+      "name": "direct_messages_warn",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::direct_messages_warn",
+      "relative_path": "functions/0x107bc.c",
+      "sha256": "5776406b487ccbd8e5498c375391864261500b3743ee5709e153a05c01bb0754",
+      "status": "written"
+    },
+    {
+      "address": "0x107d8",
+      "name": "direct_messages_info",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::direct_messages_info",
+      "relative_path": "functions/0x107d8.c",
+      "sha256": "d822e68fc117374cb43641707ec61107caf757843dbb787185385a606c3f4831",
+      "status": "written"
+    },
+    {
+      "address": "0x107e4",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x107e4.c",
+      "sha256": "967c4a66ec66f75fa948f9661ce5be4735890fc285e131a4a1253bc76fc753fb",
+      "status": "written"
+    },
+    {
+      "address": "0x107f0",
+      "name": "direct_free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::direct_free",
+      "relative_path": "functions/0x107f0.c",
+      "sha256": "263789cef57f7450f762dfd6b47a1fae98d48d6be1868e6fafb50a7e863a3d45",
+      "status": "written"
+    },
+    {
+      "address": "0x107fc",
+      "name": "ICoreResourceManager_test_dtor",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x107fc.c",
+      "sha256": "73d77d88865201d9d2173caffb0e42a8502011f4835d887c7cde7ca9558d3da8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10808",
+      "name": "ICoreResourceManager_test_ctor",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10808.c",
+      "sha256": "8e15639456d075d96c79a5220830af9024714d193b01c8c7bc5410d69240453e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10814",
+      "name": "FUN_00010814",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10814.c",
+      "sha256": "70c1de7ad778dc7b57f0c1fb183384d1c8fb573c56adfa6b174fb7ac29e07fe6",
+      "status": "written"
+    },
+    {
+      "address": "0x10838",
+      "name": "FUN_00010838",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10838.c",
+      "sha256": "810b6d0726b3c99b3fc2f5668b766c5138cc2c9013ff514bf5836c2dcc9258d0",
+      "status": "written"
+    },
+    {
+      "address": "0x10864",
+      "name": "FUN_00010864",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10864.c",
+      "sha256": "86c95680ce7518a94150bf2336a90d52f53c33e0b6e17510ed7ebe7fd0443579",
+      "status": "written"
+    },
+    {
+      "address": "0x10898",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10898.c",
+      "sha256": "405a7c662a4db7e947771d9cdcd4adc1fbb0b2baa961f03fe3f70d7fade806bd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x108d8",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x108d8.c",
+      "sha256": "ae5c04608bc7e44fc370595802a153af23d20744dd36fe2e4170897d47e10001",
+      "status": "written"
+    },
+    {
+      "address": "0x109ac",
+      "name": "FUN_000109ac",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x109ac.c",
+      "sha256": "ab223a5dccb0f1977703e498b4a5f1d3decb215ee96634e57e20d1a72901867d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10d40",
+      "name": "ICoreResourceClient_test_Construct",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d40.c",
+      "sha256": "01cc829f11ced12f4a1b65b378453af03a53ed3622d2486c6e81240ac56b12ba",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10e20",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x10e20.c",
+      "sha256": "40c58e303f58098c2c3658874d149f353249509d862f20c82943c64bade95086",
+      "status": "written"
+    }
+  ]
+}

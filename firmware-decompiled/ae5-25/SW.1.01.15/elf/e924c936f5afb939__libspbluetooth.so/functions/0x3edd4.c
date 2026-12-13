@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 名称：btSrv_getLocalPin
+// 地址：0x3edd4
+// 组件：libspbluetooth.so
+// 反编译器：Ghidra 12.2
+
+/* spbt::BpBlueToothImpl::btSrv_getLocalPin(char*, int) */
+
+undefined4 __thiscall
+spbt::BpBlueToothImpl::btSrv_getLocalPin(BpBlueToothImpl *this,char *param_1,int param_2)
+
+{
+  char *pcVar1;
+  undefined4 uVar2;
+  Parcel aPStack_78 [48];
+  Parcel aPStack_48 [48];
+
+  android::Parcel::Parcel(aPStack_78);
+  android::Parcel::Parcel(aPStack_48);
+  if (param_1 == (char *)0x0) {
+    uVar2 = 0x33c;
+    pcVar1 = "[%s:%d] Invalid input parameter to be NULL!\n";
+  }
+  else {
+    if (param_2 != 0) {
+      IBlueTooth::getInterfaceDescriptor();
+      android::Parcel::writeInterfaceToken((String16 *)aPStack_78);
+      android::Parcel::writeInt32((int)aPStack_78);
+      (**(code **)(**(int **)(this + 8) + 0x14))(*(int **)(this + 8),0x2c,aPStack_78,aPStack_48,0);
+      android::Parcel::read(aPStack_48,(uint)param_1);
+      uVar2 = android::Parcel::readInt32();
+      goto LAB_0003ee0c;
+    }
+    uVar2 = 0x342;
+    pcVar1 = "[%s:%d] Invalid input size to be 0!\n";
+  }
+  __android_log_print(6,"IBlueTooth",pcVar1,"btSrv_getLocalPin",uVar2);
+  uVar2 = 2;
+LAB_0003ee0c:
+  android::Parcel::~Parcel(aPStack_48);
+  android::Parcel::~Parcel(aPStack_78);
+  return uVar2;
+}

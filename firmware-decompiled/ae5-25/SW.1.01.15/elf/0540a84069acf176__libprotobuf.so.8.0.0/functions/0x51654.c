@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 google::protobuf::SourceCodeInfo::Clear 的调用。
+// 名称：Clear
+// 地址：0x51654
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+void __thiscall google::protobuf::SourceCodeInfo::Clear(SourceCodeInfo *this)
+
+{
+  Clear(this);
+  return;
+}

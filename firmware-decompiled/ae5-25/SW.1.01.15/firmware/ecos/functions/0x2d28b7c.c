@@ -1,0 +1,18 @@
+// 功能：功能未能确认；调用 FUN_ram_02d1adb8。
+// 名称：FUN_ram_02d28b7c
+// 地址：0x2d28b7c
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02d28b7c(undefined4 param_1)
+
+{
+  int unaff_gp;
+
+  if (*(int *)(unaff_gp + -0x2ac8) == 0) {
+    return;
+  }
+  *(undefined4 *)(unaff_gp + -0x2ab0) = param_1;
+  FUN_ram_02d1adb8();
+  return;
+}

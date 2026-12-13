@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 __xmlRaiseError 的调用。
+// 名称：FUN_00032f80
+// 地址：0x32f80
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+void FUN_00032f80(int *param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  if (param_1 == (int *)0x0) {
+    __xmlRaiseError(0,0,0,0,0,4,param_2,2,0,0,param_4,param_5,0,0,0,param_3,param_4,param_5);
+  }
+  else if ((param_1[0x35] == 0) || (param_1[0x2b] != -1)) {
+    iVar1 = *param_1;
+    param_1[0x15] = param_2;
+    uVar2 = 0;
+    if (iVar1 != 0) {
+      if (*(int *)(iVar1 + 0x6c) == -0x21124151) {
+        uVar2 = *(undefined4 *)(iVar1 + 0x7c);
+      }
+      else {
+        uVar2 = 0;
+      }
+    }
+    __xmlRaiseError(uVar2,param_1[0x1c],param_1[0x1b],param_1,0,4,param_2,2,0,0,param_4,param_5,0,0,
+                    0,param_3,param_4,param_5);
+    param_1[0x19] = 0;
+  }
+  return;
+}

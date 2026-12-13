@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 QListData::detach_grow、QTextFormat 的调用。
+// 名称：FUN_4190e630
+// 地址：0x4190e630
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_4190e630(int *param_1,int param_2,int param_3)
+
+{
+  Data *pDVar1;
+  int iVar2;
+  int iVar3;
+  Data *pDVar4;
+  int iVar5;
+  QTextCursor *this;
+  int *piVar6;
+  int local_1c;
+
+  iVar5 = *param_1 + 0x10 + *(int *)(*param_1 + 8) * 4;
+  piVar6 = param_1;
+  local_1c = param_2;
+  pDVar1 = (Data *)QListData::detach_grow(param_1,(int)&local_1c);
+  iVar3 = *param_1 + 0x10;
+  iVar2 = *(int *)(*param_1 + 8);
+  FUN_4190e14c(iVar3 + iVar2 * 4,iVar3 + (local_1c + iVar2) * 4,iVar5,iVar3,piVar6);
+  iVar2 = *param_1;
+  FUN_4190e14c(iVar2 + 0x10 + (param_3 + local_1c + *(int *)(iVar2 + 8)) * 4,
+               iVar2 + 0x10 + *(int *)(iVar2 + 0xc) * 4,iVar5 + local_1c * 4);
+  iVar2 = FUN_4186e0b6(pDVar1);
+  if (iVar2 == 0) {
+    iVar2 = *(int *)(pDVar1 + 8);
+    pDVar4 = pDVar1 + *(int *)(pDVar1 + 0xc) * 4 + 0x10;
+    while (pDVar1 + iVar2 * 4 + 0x10 != pDVar4) {
+      pDVar4 = pDVar4 + -4;
+      this = *(QTextCursor **)pDVar4;
+      if (this != (QTextCursor *)0x0) {
+        QTextFormat::~QTextFormat((QTextFormat *)(this + 4));
+        QTextCursor::~QTextCursor(this);
+        operator_delete(this);
+      }
+    }
+    QListData::dispose(pDVar1);
+  }
+  return *param_1 + 0x10 + (local_1c + *(int *)(*param_1 + 8)) * 4;
+}

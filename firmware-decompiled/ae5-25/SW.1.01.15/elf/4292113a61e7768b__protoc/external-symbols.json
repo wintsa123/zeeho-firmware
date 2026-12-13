@@ -1,0 +1,200 @@
+[
+  {
+    "address": "0x23000",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23004",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23010",
+    "name": "Run",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::Run",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23014",
+    "name": "abort",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::abort",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23018",
+    "name": "_M_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2301c",
+    "name": "~Generator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::python::Generator::~Generator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23020",
+    "name": "__libc_start_main",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__libc_start_main",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23024",
+    "name": "Generator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::python::Generator::Generator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23028",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2302c",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23030",
+    "name": "RegisterGenerator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::RegisterGenerator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23034",
+    "name": "~CommandLineInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::~CommandLineInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23038",
+    "name": "CommandLineInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::CommandLineInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2303c",
+    "name": "~JavaGenerator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::java::JavaGenerator::~JavaGenerator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23040",
+    "name": "RegisterGenerator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::RegisterGenerator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23044",
+    "name": "JavaGenerator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::java::JavaGenerator::JavaGenerator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23048",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2304c",
+    "name": "~CppGenerator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::cpp::CppGenerator::~CppGenerator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23050",
+    "name": "CppGenerator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::cpp::CppGenerator::CppGenerator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23054",
+    "name": "AllowPlugins",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::AllowPlugins",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23058",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2305c",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

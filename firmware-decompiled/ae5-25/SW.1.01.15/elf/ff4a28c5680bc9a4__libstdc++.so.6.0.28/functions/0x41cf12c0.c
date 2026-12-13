@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：frac_digits
+// 地址：0x41cf12c0
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::moneypunct<char, true>::frac_digits() const */
+
+undefined4 __thiscall std::moneypunct<char,true>::frac_digits(moneypunct<char,true> *this)
+
+{
+  undefined4 uVar1;
+
+  if (*(code **)(*(int *)this + 0x20) == do_frac_digits) {
+    return *(undefined4 *)(*(int *)(this + 8) + 0x2c);
+  }
+                    /* WARNING: Could not recover jumptable at 0x41cf12e0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar1 = (**(code **)(*(int *)this + 0x20))();
+  return uVar1;
+}

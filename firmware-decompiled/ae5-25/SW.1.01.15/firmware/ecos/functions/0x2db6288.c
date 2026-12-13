@@ -1,0 +1,34 @@
+// 功能：功能未能确认；调用 FUN_ram_02db240e、FUN_ram_02d1adfc。
+// 名称：FUN_ram_02db6288
+// 地址：0x2db6288
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+int FUN_ram_02db6288(void)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+
+  piVar1 = (int *)FUN_ram_02db240e();
+  if (piVar1 == (int *)0x0) {
+    return -1;
+  }
+  if (*piVar1 != 2) {
+    return -5;
+  }
+  FUN_ram_02d1adfc(piVar1[0x22],0xffffffff);
+  iVar2 = FUN_ram_02db2476(piVar1,1);
+  iVar3 = 2;
+  if (iVar2 != 0) {
+    iVar2 = FUN_ram_02db22da(piVar1,1);
+    iVar3 = -8;
+    if ((-1 < iVar2) && (iVar3 = FUN_ram_02dc32bc(piVar1), -1 < iVar3)) {
+      FUN_ram_02db24c6(piVar1,1);
+      piVar1[1] = 1;
+    }
+  }
+  FUN_ram_02d1adb8(piVar1[0x22]);
+  return iVar3;
+}

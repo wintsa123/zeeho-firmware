@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 rtw_btcoex_get_reduce_wl_txpwr、printk 的调用。
+// 名称：proc_get_btc_reduce_wl_txpwr
+// 地址：0x86c44
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 proc_get_btc_reduce_wl_txpwr(int param_1)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = rtw_btcoex_get_reduce_wl_txpwr(*(undefined4 *)(*(int *)(param_1 + 0x48) + 0x480));
+  if (param_1 == 0) {
+    if (rtw_drv_log_level != 0) {
+      printk("%s%sRTW: BTC reduce WL TxPwr = %d dB\n",&_LC1,&_LC1,uVar1);
+    }
+  }
+  else {
+    seq_printf(param_1,"BTC reduce WL TxPwr = %d dB\n",uVar1);
+  }
+  return 0;
+}

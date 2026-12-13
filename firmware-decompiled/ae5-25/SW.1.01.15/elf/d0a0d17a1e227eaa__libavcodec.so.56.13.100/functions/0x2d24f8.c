@@ -1,0 +1,17 @@
+// 功能：功能未能确认；函数体调用了 FUN_002cc8d4、FUN_002cc060。
+// 名称：FUN_002d24f8
+// 地址：0x2d24f8
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_002d24f8(int param_1,int param_2,undefined4 param_3)
+
+{
+  undefined1 auStack_118 [8];
+  undefined1 auStack_110 [252];
+
+  FUN_002cc8d4(auStack_118,param_2,0x10,param_3,0x10);
+  FUN_002cc060(param_1,param_2,auStack_118);
+  FUN_002cc060(param_1 + 8,param_2 + 8,auStack_110);
+  return;
+}

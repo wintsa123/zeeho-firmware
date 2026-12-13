@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 malloc 的调用。
+// 名称：plist_dict_new_iter
+// 地址：0x170b8
+// 组件：libplist-2.0.so.3.3.0
+// 反编译器：Ghidra 12.2
+
+void plist_dict_new_iter(undefined4 param_1,undefined4 *param_2)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+
+  if (param_2 == (undefined4 *)0x0) {
+    return;
+  }
+  puVar1 = malloc(4);
+  *param_2 = puVar1;
+  uVar2 = FUN_0001832c(param_1);
+  *puVar1 = uVar2;
+  return;
+}

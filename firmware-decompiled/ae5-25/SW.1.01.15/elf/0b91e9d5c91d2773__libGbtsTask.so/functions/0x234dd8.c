@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 CsrUtf8StringSerLen 的调用。
+// 名称：CsrBtMapcGetMessageListingReqSizeof
+// 地址：0x234dd8
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtMapcGetMessageListingReqSizeof(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+
+  iVar1 = __stack_chk_guard;
+  iVar8 = 0;
+  if (param_1 != 0) {
+    iVar2 = CsrUtf8StringSerLen(*(undefined4 *)(param_1 + 4));
+    iVar3 = CsrUtf8StringSerLen(*(undefined4 *)(param_1 + 0x18));
+    iVar4 = CsrUtf8StringSerLen(*(undefined4 *)(param_1 + 0x1c));
+    iVar5 = CsrUtf8StringSerLen(*(undefined4 *)(param_1 + 0x24));
+    iVar6 = CsrUtf8StringSerLen(*(undefined4 *)(param_1 + 0x28));
+    iVar7 = CsrUtf8StringSerLen(*(undefined4 *)(param_1 + 0x30));
+    iVar8 = CsrUtf8StringSerLen(*(undefined4 *)(param_1 + 0x34));
+    iVar8 = iVar8 + iVar2 + iVar3 + 0x38 + iVar4 + iVar5 + iVar6 + iVar7;
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(iVar8);
+  }
+  return;
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "address": "0x23000",
+    "name": "BT_GL_SemaphoreTake",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BT_GL_SemaphoreTake",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23004",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23008",
+    "name": "fsync",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fsync",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2300c",
+    "name": "chmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::chmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23010",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23014",
+    "name": "read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23018",
+    "name": "write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2301c",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23020",
+    "name": "unlink",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::unlink",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23024",
+    "name": "BT_GL_SemaphoreGive",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BT_GL_SemaphoreGive",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23028",
+    "name": "printf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::printf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2302c",
+    "name": "open64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::open64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23030",
+    "name": "close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23034",
+    "name": "logsystem_get_level",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::logsystem_get_level",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23038",
+    "name": "__xstat64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__xstat64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2303c",
+    "name": "lseek64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::lseek64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23040",
+    "name": "puts",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::puts",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23044",
+    "name": "BT_GL_SemaphoreDelete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BT_GL_SemaphoreDelete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23048",
+    "name": "ftruncate64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ftruncate64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2304c",
+    "name": "BT_GL_SemaphoreCreate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BT_GL_SemaphoreCreate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23050",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

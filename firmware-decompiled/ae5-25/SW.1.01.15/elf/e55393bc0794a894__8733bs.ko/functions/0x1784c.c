@@ -1,0 +1,44 @@
+// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 名称：bb_reg_dump_ex
+// 地址：0x1784c
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void bb_reg_dump_ex(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+
+  if (param_1 == 0) {
+    if (rtw_drv_log_level != 0) {
+      printk("%s%sRTW: ======= BB REG =======\n",&_LC1,&_LC1,rtw_drv_log_level,param_4);
+    }
+  }
+  else {
+    seq_printf(param_1,"======= BB REG =======\n");
+  }
+  iVar2 = 0x800;
+  do {
+    if (param_1 == 0) {
+      if (rtw_drv_log_level != 0) {
+        printk("%s%sRTW: 0x%04x",&_LC1,&_LC1,iVar2,param_4);
+        if (rtw_drv_log_level != 0) {
+          uVar1 = _rtw_read32(param_2,iVar2);
+          printk(&_LC111,uVar1);
+          if (rtw_drv_log_level != 0) {
+            printk(&_LC105);
+          }
+        }
+      }
+    }
+    else {
+      seq_printf(param_1,"0x%04x",iVar2);
+      uVar1 = _rtw_read32(param_2,iVar2);
+      seq_printf(param_1," 0x%08x ",uVar1);
+      seq_printf(param_1,&_LC106);
+    }
+    iVar2 = iVar2 + 4;
+  } while (iVar2 != 0x1000);
+  return;
+}

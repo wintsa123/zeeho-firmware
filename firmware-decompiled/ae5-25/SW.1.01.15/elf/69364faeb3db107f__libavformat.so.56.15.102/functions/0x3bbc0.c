@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 read、__errno_location 的调用。
+// 名称：FUN_0003bbc0
+// 地址：0x3bbc0
+// 组件：libavformat.so.56.15.102
+// 反编译器：Ghidra 12.2
+
+ssize_t FUN_0003bbc0(int param_1,void *param_2,size_t param_3)
+
+{
+  ssize_t sVar1;
+  int *piVar2;
+  size_t sVar3;
+
+  sVar3 = *(size_t *)(*(int *)(param_1 + 8) + 0xc);
+  if ((int)sVar3 <= (int)param_3) {
+    param_3 = sVar3;
+  }
+  sVar1 = read(*(int *)(*(int *)(param_1 + 8) + 4),param_2,param_3);
+  if (sVar1 == -1) {
+    piVar2 = __errno_location();
+    return -*piVar2;
+  }
+  return sVar1;
+}

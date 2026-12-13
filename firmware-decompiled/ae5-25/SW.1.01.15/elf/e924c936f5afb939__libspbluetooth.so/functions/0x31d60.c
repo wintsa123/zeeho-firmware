@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 名称：BTSrv_isBtOffToTurnON
+// 地址：0x31d60
+// 组件：libspbluetooth.so
+// 反编译器：Ghidra 12.2
+
+/* spbt::SPBlueToothImpl::BTSrv_isBtOffToTurnON(bool*) */
+
+undefined4 __thiscall
+spbt::SPBlueToothImpl::BTSrv_isBtOffToTurnON(SPBlueToothImpl *this,bool *param_1)
+
+{
+  int *piVar1;
+  undefined4 uVar2;
+  AutoCheckApiTime aAStack_4c [56];
+
+  AutoCheckApiTime::AutoCheckApiTime(aAStack_4c,"BTSrv_isBtOffToTurnON",0x3cc,0,20000000);
+  piVar1 = *(int **)(this + 8);
+  if (piVar1 == (int *)0x0) {
+    __android_log_print(6,"SPBlueTooth","[%s:%d] BlueTooth service is not initialized!\n",
+                        "BTSrv_isBtOffToTurnON",0x3cf);
+    uVar2 = 1;
+  }
+  else {
+    uVar2 = (**(code **)(*piVar1 + 0x90))(piVar1,param_1);
+  }
+  AutoCheckApiTime::~AutoCheckApiTime(aAStack_4c);
+  return uVar2;
+}

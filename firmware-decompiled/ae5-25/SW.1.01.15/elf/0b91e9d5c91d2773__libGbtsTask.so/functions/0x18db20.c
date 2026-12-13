@@ -1,0 +1,114 @@
+// 功能：功能未能确认；可见对 CsrBtSdUtilDLAddFromAddrOnly、CsrBtSdGattDbAddSubscriber 的调用。
+// 名称：CsrBtSdDiscoverGattDatabaseReqIdleState
+// 地址：0x18db20
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtSdDiscoverGattDatabaseReqIdleState(undefined4 *param_1)
+
+{
+  undefined2 uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  short sVar5;
+  undefined2 *puVar6;
+  int iVar7;
+
+  iVar2 = __stack_chk_guard;
+  puVar6 = (undefined2 *)*param_1;
+  iVar3 = CsrBtSdUtilDLAddFromAddrOnly(param_1,puVar6 + 4);
+  sVar5 = puVar6[1];
+  iVar7 = *(int *)(iVar3 + 0xc4);
+  if (*(char *)(puVar6 + 2) == '\x01') {
+    *(uint *)(iVar3 + 0x18) = *(uint *)(iVar3 + 0x18) | 0x800;
+  }
+  if (sVar5 == -1) {
+    if ((iVar7 == 0) || (*(char *)(iVar7 + 0x40) == '\0')) goto switchD_0018db82_caseD_2;
+    param_1[4] = iVar3;
+    iVar4 = CsrBtSdGattDbAddSubscriber(iVar7);
+  }
+  else {
+    if (iVar7 == 0) {
+      iVar7 = CsrBtSdGattDbAllocateInstance();
+      sVar5 = puVar6[1];
+      *(int *)(iVar3 + 0xc4) = iVar7;
+    }
+    param_1[4] = iVar3;
+    iVar4 = CsrBtSdGattDbAddSubscriber(iVar7,sVar5);
+  }
+  if (iVar4 == 0) {
+    CsrBtSdSendDiscoverGattDatabaseCfm
+              (puVar6[1],*(undefined4 *)(puVar6 + 2),*(undefined4 *)(puVar6 + 4),
+               *(undefined4 *)(puVar6 + 6),0,0xb,0xf);
+  }
+  else {
+    uVar1 = puVar6[1];
+    *(undefined2 *)(param_1 + 0x25) = *puVar6;
+    *(undefined2 *)(param_1 + 1) = uVar1;
+    switch(*(undefined1 *)(iVar3 + 200)) {
+    case 0:
+    case 4:
+      if (*(char *)(puVar6 + 10) == -1) {
+        iVar3 = *(int *)(puVar6 + 8);
+        if (iVar3 == 0) {
+          CsrCmnListDeinit(iVar7 + 0x18);
+          CsrBtSdGattDbInitiateSearch(param_1,2);
+          break;
+        }
+      }
+      else {
+        if (*(char *)(puVar6 + 10) == '\0') {
+          CsrBtSdSendDiscoverGattDatabaseCfm
+                    (uVar1,*(undefined4 *)(puVar6 + 2),*(undefined4 *)(puVar6 + 4),
+                     *(undefined4 *)(puVar6 + 6),iVar7,0,0xf);
+          break;
+        }
+        iVar3 = *(int *)(puVar6 + 8);
+      }
+      iVar3 = CsrBtSdGattDbAddServiceUuid(iVar7,iVar3);
+      if (iVar3 == 0) {
+        CsrBtSdSendDiscoverGattDatabaseCfm
+                  (puVar6[1],*(undefined4 *)(puVar6 + 2),*(undefined4 *)(puVar6 + 4),
+                   *(undefined4 *)(puVar6 + 6),iVar7,0,0xf);
+      }
+      else {
+        CsrBtSdGattDbInitiateSearch(param_1,1);
+      }
+      break;
+    case 1:
+      if (*(char *)(puVar6 + 10) == -1) {
+        iVar4 = *(int *)(puVar6 + 8);
+        if (iVar4 == 0) {
+          iVar4 = ap_is_log_enable();
+          if ((iVar4 != 0) && (iVar4 = get_log_level(), 1 < iVar4)) {
+            __android_log_print(4,&DAT_002fd634,
+                                "Changing deviceInfo->gattDbState state from %d to %d",
+                                *(undefined1 *)(iVar3 + 200),3);
+          }
+          *(undefined1 *)(iVar3 + 200) = 3;
+          CsrCmnListDeinit(iVar7 + 0x18);
+          break;
+        }
+      }
+      else {
+        if (*(char *)(puVar6 + 10) == '\0') break;
+        iVar4 = *(int *)(puVar6 + 8);
+      }
+      CsrBtSdGattDbAddServiceUuid(iVar7,iVar4);
+      break;
+    case 5:
+      CsrBtSdSendDiscoverGattDatabaseCfm
+                (uVar1,*(undefined4 *)(puVar6 + 2),*(undefined4 *)(puVar6 + 4),
+                 *(undefined4 *)(puVar6 + 6),iVar7,0,0xf);
+    }
+  }
+switchD_0018db82_caseD_2:
+  CsrPmemFree(*(undefined4 *)(puVar6 + 8));
+  *(undefined4 *)(puVar6 + 8) = 0;
+  if (iVar2 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}

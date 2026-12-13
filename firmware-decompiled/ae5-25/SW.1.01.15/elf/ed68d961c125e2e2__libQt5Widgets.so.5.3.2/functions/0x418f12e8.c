@@ -1,0 +1,83 @@
+// 功能：功能未能确认；可见对 QWidget::ensurePolished、QStyleOptionButton::QStyleOptionButton 的调用。
+// 名称：sizeHint
+// 地址：0x418f12e8
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QRadioButton::sizeHint() const */
+
+undefined4 * QRadioButton::sizeHint(void)
+
+{
+  undefined4 *in_r0;
+  int *piVar1;
+  int iVar2;
+  QWidget *in_r1;
+  undefined4 uVar3;
+  code *pcVar4;
+  int iVar5;
+  QFontMetrics aQStack_9c [4];
+  undefined1 auStack_98 [4];
+  int local_94;
+  int local_90;
+  int local_8c;
+  int iStack_88;
+  undefined4 local_84;
+  undefined4 uStack_80;
+  int local_7c;
+  int local_78;
+  int local_74;
+  int local_70;
+  QStyleOptionButton aQStack_6c [60];
+  int local_30;
+  int local_2c;
+
+  iVar5 = *(int *)(in_r1 + 4);
+  if ((*(int *)(iVar5 + 300) < 0) || (*(int *)(iVar5 + 0x130) < 0)) {
+    QWidget::ensurePolished(in_r1);
+    QStyleOptionButton::QStyleOptionButton(aQStack_6c);
+    initStyleOption((QRadioButton *)in_r1,aQStack_6c);
+    piVar1 = (int *)QWidget::style(in_r1);
+    pcVar4 = *(code **)(*piVar1 + 0x44);
+    QFontMetrics::QFontMetrics(aQStack_9c,(QFont *)(*(int *)(in_r1 + 0x14) + 0x28));
+    local_84 = 0xffffffff;
+    uStack_80 = 0xffffffff;
+    local_8c = 0;
+    iStack_88 = 0;
+    QAbstractButton::text();
+    (*pcVar4)((QApplication *)&local_7c,piVar1,aQStack_9c,&local_8c,0x800,0,auStack_98);
+    local_94 = (local_74 - local_7c) + 1;
+    local_90 = (local_70 - local_78) + 1;
+    FUN_4186e0ca(auStack_98);
+    QFontMetrics::~QFontMetrics(aQStack_9c);
+    iVar2 = QIcon::isNull();
+    if ((iVar2 == 0) && (local_94 = local_94 + local_30 + 4, local_90 < local_2c)) {
+      local_90 = local_2c;
+    }
+    piVar1 = (int *)QWidget::style(in_r1);
+    (**(code **)(*piVar1 + 0x74))(&local_8c,piVar1,2,aQStack_6c,&local_94);
+    QApplication::globalStrut((QApplication *)&local_7c);
+    if (local_8c < local_7c) {
+      *(int *)(iVar5 + 300) = local_7c;
+    }
+    else {
+      *(int *)(iVar5 + 300) = local_8c;
+    }
+    if (iStack_88 < local_78) {
+      *(int *)(iVar5 + 0x130) = local_78;
+    }
+    else {
+      *(int *)(iVar5 + 0x130) = iStack_88;
+    }
+    uVar3 = *(undefined4 *)(iVar5 + 0x130);
+    *in_r0 = *(undefined4 *)(iVar5 + 300);
+    in_r0[1] = uVar3;
+    FUN_418a7e88(aQStack_6c);
+  }
+  else {
+    uVar3 = *(undefined4 *)(iVar5 + 0x130);
+    *in_r0 = *(undefined4 *)(iVar5 + 300);
+    in_r0[1] = uVar3;
+  }
+  return in_r0;
+}

@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 EVP_DigestFinal_ex、EVP_MD_CTX_cleanup 的调用。
+// 名称：EVP_DigestFinal
+// 地址：0x1d22a0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int EVP_DigestFinal(EVP_MD_CTX *ctx,uchar *md,uint *s)
+
+{
+  int iVar1;
+
+  iVar1 = EVP_DigestFinal_ex(ctx,md,s);
+  EVP_MD_CTX_cleanup(ctx);
+  return iVar1;
+}

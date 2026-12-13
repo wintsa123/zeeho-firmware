@@ -1,0 +1,16 @@
+// 功能：通过过程链接表转发对 std::allocator_traits::construct 的调用。
+// 名称：construct<Aws::Client::SpecifiedRetryableErrorsRetryStrategy,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>&,int>
+// 地址：0x2f3b08
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+void std::allocator_traits<std::allocator<Aws::Client::SpecifiedRetryableErrorsRetryStrategy>>::
+     construct<Aws::Client::SpecifiedRetryableErrorsRetryStrategy,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>&,int>
+               (allocator *param_1,SpecifiedRetryableErrorsRetryStrategy *param_2,vector *param_3,
+               int *param_4)
+
+{
+  construct<Aws::Client::SpecifiedRetryableErrorsRetryStrategy,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>&,int>
+            (param_1,param_2,param_3,param_4);
+  return;
+}

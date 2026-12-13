@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor 的调用。
+// 名称：pfc_get_unique_key
+// 地址：0x1e86c
+// 组件：libpfc_service.so
+// 反编译器：Ghidra 12.2
+
+/* BpPlatformControl::pfc_get_unique_key(unsigned char*) */
+
+int __thiscall BpPlatformControl::pfc_get_unique_key(BpPlatformControl *this,uchar *param_1)
+
+{
+  int iVar1;
+  Parcel aPStack_78 [48];
+  Parcel aPStack_48 [52];
+
+  android::Parcel::Parcel(aPStack_78);
+  android::Parcel::Parcel(aPStack_48);
+  spplfctrl::IPlatformControl::getInterfaceDescriptor();
+  android::Parcel::writeInterfaceToken((String16 *)aPStack_78);
+  (**(code **)(**(int **)(this + 8) + 0x14))(*(int **)(this + 8),0x1b,aPStack_78,aPStack_48,0);
+  iVar1 = android::Parcel::readInt32();
+  if (-1 < iVar1) {
+    android::Parcel::read(aPStack_48,(uint)param_1);
+  }
+  android::Parcel::~Parcel(aPStack_48);
+  android::Parcel::~Parcel(aPStack_78);
+  return iVar1;
+}

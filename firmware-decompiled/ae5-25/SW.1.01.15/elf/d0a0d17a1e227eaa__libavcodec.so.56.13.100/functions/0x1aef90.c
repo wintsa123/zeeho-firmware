@@ -1,0 +1,104 @@
+// 功能：功能未能确认；函数体调用了 FUN_0018703c。
+// 名称：FUN_001aef90
+// 地址：0x1aef90
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_001aef90(uint *param_1,int param_2,int param_3)
+
+{
+  uint *puVar1;
+  uint *puVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  uint uVar10;
+  uint *puVar11;
+  uint *puVar12;
+  uint local_4c8 [297];
+
+  puVar1 = (uint *)(param_2 + param_3 * -2);
+  puVar2 = local_4c8 + 0x80;
+  do {
+    uVar3 = puVar1[1];
+    uVar5 = puVar1[2];
+    *puVar2 = *puVar1;
+    puVar2[1] = uVar3;
+    uVar3 = puVar1[3];
+    uVar4 = puVar1[4];
+    puVar2[2] = uVar5;
+    puVar2[3] = uVar3;
+    puVar2[4] = uVar4;
+    uVar4 = puVar1[5];
+    uVar3 = puVar1[6];
+    puVar2[7] = puVar1[7];
+    puVar2[5] = uVar4;
+    puVar2[6] = uVar3;
+    puVar2 = puVar2 + 8;
+    puVar1 = (uint *)((int)puVar1 + param_3);
+  } while (puVar2 != local_4c8 + 0x128);
+  FUN_0018703c(local_4c8,local_4c8 + 0x90,0x20);
+  puVar2 = local_4c8 + 0x90;
+  puVar1 = param_1;
+  puVar11 = local_4c8;
+  do {
+    puVar12 = puVar11 + 8;
+    uVar5 = *puVar2 | *puVar11;
+    uVar8 = puVar11[2] | puVar2[2];
+    uVar3 = (*puVar2 ^ *puVar11) >> 1 & 0x7fff7fff;
+    uVar4 = (puVar2[2] ^ puVar11[2]) >> 1 & 0x7fff7fff;
+    uVar6 = uVar5 - uVar3;
+    uVar7 = ((puVar2[1] | puVar11[1]) - ((puVar2[1] ^ puVar11[1]) >> 1 & 0x7fff7fff)) -
+            (uint)(uVar5 < uVar3);
+    uVar9 = uVar8 - uVar4;
+    uVar10 = ((puVar11[3] | puVar2[3]) - ((puVar2[3] ^ puVar11[3]) >> 1 & 0x7fff7fff)) -
+             (uint)(uVar8 < uVar4);
+    uVar8 = *puVar1 | uVar6;
+    uVar3 = (*puVar1 ^ uVar6) >> 1 & 0x7fff7fff;
+    uVar5 = puVar1[2] | uVar9;
+    uVar4 = (puVar1[2] ^ uVar9) >> 1 & 0x7fff7fff;
+    puVar1[2] = uVar5 - uVar4;
+    puVar1[3] = ((puVar1[3] | uVar10) - ((puVar1[3] ^ uVar10) >> 1 & 0x7fff7fff)) -
+                (uint)(uVar5 < uVar4);
+    *puVar1 = uVar8 - uVar3;
+    puVar1[1] = ((puVar1[1] | uVar7) - ((puVar1[1] ^ uVar7) >> 1 & 0x7fff7fff)) -
+                (uint)(uVar8 < uVar3);
+    puVar1 = (uint *)((int)puVar1 + param_3);
+    puVar2 = puVar2 + 8;
+    puVar11 = puVar12;
+  } while (puVar12 != local_4c8 + 0x80);
+  param_1 = param_1 + 4;
+  puVar2 = local_4c8 + 6;
+  puVar1 = local_4c8 + 0x94;
+  do {
+    puVar11 = puVar1 + 8;
+    uVar5 = *puVar1 | puVar2[-2];
+    uVar3 = (*puVar1 ^ puVar2[-2]) >> 1 & 0x7fff7fff;
+    uVar8 = *puVar2 | puVar1[2];
+    uVar4 = (puVar1[2] ^ *puVar2) >> 1 & 0x7fff7fff;
+    uVar6 = uVar5 - uVar3;
+    uVar7 = ((puVar1[1] | puVar2[-1]) - ((puVar1[1] ^ puVar2[-1]) >> 1 & 0x7fff7fff)) -
+            (uint)(uVar5 < uVar3);
+    uVar9 = uVar8 - uVar4;
+    uVar10 = ((puVar2[1] | puVar1[3]) - ((puVar1[3] ^ puVar2[1]) >> 1 & 0x7fff7fff)) -
+             (uint)(uVar8 < uVar4);
+    uVar8 = *param_1 | uVar6;
+    uVar3 = (*param_1 ^ uVar6) >> 1 & 0x7fff7fff;
+    uVar5 = param_1[2] | uVar9;
+    uVar4 = (param_1[2] ^ uVar9) >> 1 & 0x7fff7fff;
+    param_1[2] = uVar5 - uVar4;
+    param_1[3] = ((param_1[3] | uVar10) - ((param_1[3] ^ uVar10) >> 1 & 0x7fff7fff)) -
+                 (uint)(uVar5 < uVar4);
+    *param_1 = uVar8 - uVar3;
+    param_1[1] = ((param_1[1] | uVar7) - ((param_1[1] ^ uVar7) >> 1 & 0x7fff7fff)) -
+                 (uint)(uVar8 < uVar3);
+    param_1 = (uint *)((int)param_1 + param_3);
+    puVar2 = puVar2 + 8;
+    puVar1 = puVar11;
+  } while (puVar11 != local_4c8 + 0x114);
+  return;
+}

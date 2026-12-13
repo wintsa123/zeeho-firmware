@@ -1,0 +1,335 @@
+[
+  {
+    "address": "0x2e000",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e004",
+    "name": "memcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e008",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e00c",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e010",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e014",
+    "name": "__throw_length_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_length_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e018",
+    "name": "__cxa_guard_release",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e01c",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e024",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e028",
+    "name": "__aeabi_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e02c",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e030",
+    "name": "compare",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::compare",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e034",
+    "name": "pthread_mutex_unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e038",
+    "name": "_Rb_tree_insert_and_rebalance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e03c",
+    "name": "deserialization",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_framework::IPCInt32::deserialization",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e040",
+    "name": "pthread_mutex_lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e044",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e048",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e04c",
+    "name": "__throw_bad_alloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_bad_alloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e050",
+    "name": "pthread_mutex_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e054",
+    "name": "pthread_mutex_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e058",
+    "name": "__cxa_guard_acquire",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e05c",
+    "name": "_S_copy_chars",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_S_copy_chars",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e064",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_framework::Discoverer::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e06c",
+    "name": "fprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e074",
+    "name": "fputc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fputc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e078",
+    "name": "memmove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memmove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e07c",
+    "name": "_Rb_tree_decrement",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e080",
+    "name": "_M_dispose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_dispose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e084",
+    "name": "puts",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::puts",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e094",
+    "name": "_M_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e098",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e09c",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e0a0",
+    "name": "_M_assign",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_assign",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e0a4",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e0ac",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2e0b0",
+    "name": "fputs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fputs",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、width 的调用。
+// 名称：scaledToWidth
+// 地址：0x41af4798
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QImage::scaledToWidth(int, Qt::TransformationMode) const */
+
+QImage * QImage::scaledToWidth(QImage *param_1,QImage *param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  uint in_fpscr;
+  float fVar2;
+  float fVar3;
+  undefined4 local_44;
+  undefined4 uStack_40;
+  char *local_3c;
+  char *local_38;
+  char *local_34;
+
+  if (*(int *)(param_2 + 0xc) == 0) {
+    local_44 = 1;
+    uStack_40 = 0x985;
+    local_3c = "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qtbase/src/gui/image/qimage.cpp";
+    local_38 = "QImage QImage::scaledToWidth(int, Qt::TransformationMode) const";
+    local_34 = "default";
+    QMessageLogger::warning((char *)&local_44,"QImage::scaleWidth: Image is a null image");
+  }
+  else if (0 < param_3) {
+    uVar1 = width(param_2);
+    fVar3 = (float)VectorSignedToFloat(param_3,(byte)(in_fpscr >> 0x16) & 3);
+    fVar2 = (float)VectorSignedToFloat(uVar1,(byte)(in_fpscr >> 0x16) & 3);
+    QTransform::fromScale((QTransform *)&local_44,fVar3 / fVar2,fVar3 / fVar2);
+    transformed(param_1,param_2,(QTransform *)&local_44,param_4);
+    return param_1;
+  }
+  QImage(param_1);
+  return param_1;
+}

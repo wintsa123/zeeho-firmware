@@ -1,0 +1,61 @@
+// 功能：功能未能确认；可见对 _M_create、wmemcpy 的调用。
+// 名称：_M_mutate
+// 地址：0x28c76c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::wstring::_M_mutate(unsigned int, unsigned int, wchar_t const*, unsigned int) */
+
+void __thiscall
+std::__cxx11::wstring::_M_mutate
+          (wstring *this,uint param_1,uint param_2,wchar_t *param_3,uint param_4)
+
+{
+  wchar_t *__s1;
+  wstring *pwVar1;
+  uint uVar2;
+  size_t __n;
+  uint local_2c [2];
+
+  local_2c[0] = (param_4 - param_2) + *(int *)(this + 4);
+  if (this + 8 == *(wstring **)this) {
+    uVar2 = 3;
+  }
+  else {
+    uVar2 = *(uint *)(this + 8);
+  }
+  __n = (*(int *)(this + 4) - param_1) - param_2;
+  __s1 = (wchar_t *)_M_create(this,local_2c,uVar2);
+  if (param_1 != 0) {
+    if (param_1 == 1) {
+      *__s1 = **(wchar_t **)this;
+    }
+    else {
+      wmemcpy(__s1,*(wchar_t **)this,param_1);
+    }
+  }
+  if (param_3 != (wchar_t *)0x0 && param_4 != 0) {
+    if (param_4 == 1) {
+      __s1[param_1] = *param_3;
+    }
+    else {
+      wmemcpy(__s1 + param_1,param_3,param_4);
+    }
+  }
+  pwVar1 = *(wstring **)this;
+  if (__n != 0) {
+    if (__n == 1) {
+      __s1[param_4 + param_1] = *(wchar_t *)(pwVar1 + (param_1 + param_2) * 4);
+    }
+    else {
+      wmemcpy(__s1 + param_4 + param_1,(wchar_t *)(pwVar1 + (param_1 + param_2) * 4),__n);
+      pwVar1 = *(wstring **)this;
+    }
+  }
+  if (this + 8 != pwVar1) {
+    operator_delete(pwVar1);
+  }
+  *(wchar_t **)this = __s1;
+  *(uint *)(this + 8) = local_2c[0];
+  return;
+}

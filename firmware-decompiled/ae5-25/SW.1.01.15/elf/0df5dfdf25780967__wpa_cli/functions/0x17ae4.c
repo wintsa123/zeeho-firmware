@@ -1,0 +1,62 @@
+// 功能：功能未能确认；可见比较两个字符串、计算字符串长度的操作。
+// 名称：FUN_00017ae4
+// 地址：0x17ae4
+// 组件：wpa_cli
+// 反编译器：Ghidra 12.2
+
+void FUN_00017ae4(char *param_1)
+
+{
+  size_t sVar1;
+  int *piVar2;
+  int iVar3;
+  int *piVar4;
+  int *__ptr;
+  uint uVar5;
+
+  if (*param_1 != '\0') {
+    uVar5 = 0;
+    piVar4 = DAT_00032334;
+    __ptr = (int *)0x0;
+    while (piVar2 = piVar4, (int **)piVar2 != &DAT_00032334) {
+      iVar3 = strcmp(param_1,(char *)(piVar2 + 2));
+      if (iVar3 == 0) {
+        if (piVar2 != (int *)0x0) {
+          iVar3 = *piVar2;
+          piVar4 = (int *)piVar2[1];
+          *(int **)(iVar3 + 4) = piVar4;
+          *piVar4 = iVar3;
+          *piVar2 = 0;
+          *piVar2 = (int)DAT_00032334;
+          piVar2[1] = (int)&DAT_00032334;
+          DAT_00032334[1] = (int)piVar2;
+          DAT_00032334 = piVar2;
+          goto LAB_00017b70;
+        }
+        break;
+      }
+      uVar5 = uVar5 + 1;
+      __ptr = piVar2;
+      piVar4 = (int *)*piVar2;
+    }
+    if ((99 < uVar5) && (__ptr != (int *)0x0)) {
+      iVar3 = *__ptr;
+      piVar4 = (int *)__ptr[1];
+      *(int **)(iVar3 + 4) = piVar4;
+      *piVar4 = iVar3;
+      free(__ptr);
+    }
+    sVar1 = strlen(param_1);
+    piVar2 = (int *)FUN_0001702a(sVar1 + 0xc);
+    if (piVar2 != (int *)0x0) {
+      *piVar2 = (int)DAT_00032334;
+      piVar2[1] = (int)&DAT_00032334;
+      DAT_00032334[1] = (int)piVar2;
+      DAT_00032334 = piVar2;
+      FUN_00017032(piVar2 + 2,param_1,sVar1 + 1);
+LAB_00017b70:
+      DAT_0003233c = piVar2;
+    }
+  }
+  return;
+}

@@ -1,0 +1,35 @@
+// 功能：功能未能确认；函数体调用了 FUN_415862ce、FUN_41586a84。
+// 名称：FUN_41586ac2
+// 地址：0x41586ac2
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41586ac2(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3,undefined4 *param_4,
+                 undefined4 *param_5)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  while ((param_1 != param_2 && (param_3 != param_4))) {
+    iVar1 = FUN_415862ce(param_3,param_1);
+    uVar2 = *param_5;
+    if (iVar1 == 0) {
+      *param_5 = *param_1;
+      *param_1 = uVar2;
+      param_5[1] = param_1[1];
+      param_5 = param_5 + 2;
+      param_1 = param_1 + 2;
+    }
+    else {
+      *param_5 = *param_3;
+      *param_3 = uVar2;
+      param_5[1] = param_3[1];
+      param_5 = param_5 + 2;
+      param_3 = param_3 + 2;
+    }
+  }
+  uVar2 = FUN_41586a84(param_1,param_2,param_5);
+  FUN_41586a84(param_3,param_4,uVar2);
+  return;
+}

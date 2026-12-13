@@ -1,0 +1,13 @@
+// 功能：通过过程链接表转发对 std::num_get::_M_extract_int 的调用。
+// 名称：_M_extract_int<long>
+// 地址：0xe3084
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract_int<long>
+               (void)
+
+{
+  _M_extract_int<long>();
+  return;
+}

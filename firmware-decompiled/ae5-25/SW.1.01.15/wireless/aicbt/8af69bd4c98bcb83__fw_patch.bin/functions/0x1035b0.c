@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 func_0x00084a54 的调用。
+// 名称：FUN_001035b0
+// 地址：0x1035b0
+// 组件：fw_patch.bin
+// 反编译器：Ghidra 12.2
+
+char FUN_001035b0(void)
+
+{
+  char cVar1;
+  char cVar2;
+  char cVar3;
+  int iVar4;
+  int iVar5;
+
+  iVar5 = 0;
+  cVar3 = '\0';
+  do {
+    iVar4 = *(int *)(iVar5 * 4 + 0x16272c);
+    if ((iVar4 != 0) && (*(char *)(iVar4 + 0xa1) == '\0')) {
+      cVar1 = *(char *)(iVar4 + 0xaf);
+      cVar2 = func_0x00084a54(iVar4 + 0x48);
+      cVar3 = cVar3 + cVar1 + cVar2;
+    }
+    iVar5 = iVar5 + 1;
+  } while (iVar5 != 7);
+  return cVar3;
+}

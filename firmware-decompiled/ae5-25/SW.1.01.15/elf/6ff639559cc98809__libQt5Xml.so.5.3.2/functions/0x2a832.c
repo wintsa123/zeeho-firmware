@@ -1,0 +1,50 @@
+// 功能：功能未能确认；函数体调用了 FUN_0002a67c。
+// 名称：FUN_0002a832
+// 地址：0x2a832
+// 组件：libQt5Xml.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_0002a832(int *param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  uint uVar5;
+  undefined4 *puVar6;
+  undefined4 uVar7;
+  int iVar8;
+  uint *puVar9;
+  int iVar10;
+
+  puVar9 = (uint *)*param_1;
+  uVar1 = *param_2;
+  uVar3 = param_2[1];
+  uVar4 = param_2[2];
+  uVar5 = puVar9[2] & 0x7fffffff;
+  uVar2 = puVar9[1] + 1;
+  if (*puVar9 < 2) {
+    if (uVar2 <= uVar5) goto LAB_0002a856;
+    uVar7 = 8;
+  }
+  else if (uVar5 < uVar2) {
+    uVar7 = 8;
+  }
+  else {
+    uVar7 = 0;
+  }
+  if (uVar5 < uVar2) {
+    uVar5 = uVar2;
+  }
+  FUN_0002a67c(param_1,puVar9[1],uVar5,uVar7,param_1);
+LAB_0002a856:
+  iVar8 = *param_1;
+  iVar10 = *(int *)(iVar8 + 4);
+  puVar6 = (undefined4 *)(iVar10 * 0xc + iVar8 + *(int *)(iVar8 + 0xc));
+  *puVar6 = uVar1;
+  puVar6[1] = uVar3;
+  puVar6[2] = uVar4;
+  *(int *)(iVar8 + 4) = iVar10 + 1;
+  return;
+}

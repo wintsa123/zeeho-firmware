@@ -1,0 +1,29 @@
+// 功能：功能未能确认。
+// 名称：FUN_0002310a
+// 地址：0x2310a
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+uint FUN_0002310a(uint param_1)
+
+{
+  uint uVar1;
+
+  uVar1 = (param_1 & 0x3f) >> 5;
+  if ((int)(param_1 << 0x16) < 0) {
+    uVar1 = uVar1 | 2;
+  }
+  if ((int)(param_1 << 0x18) < 0) {
+    uVar1 = uVar1 | 4;
+  }
+  if ((int)(param_1 << 0x15) < 0) {
+    uVar1 = uVar1 | 8;
+  }
+  if ((int)(param_1 << 0x1f) < 0) {
+    uVar1 = uVar1 | 0x20;
+  }
+  if ((int)(param_1 << 0x1e) < 0) {
+    uVar1 = uVar1 | 0x40;
+  }
+  return uVar1;
+}

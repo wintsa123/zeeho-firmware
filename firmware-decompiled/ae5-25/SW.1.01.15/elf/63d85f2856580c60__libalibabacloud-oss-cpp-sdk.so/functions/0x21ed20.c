@@ -1,0 +1,73 @@
+// 功能：功能未能确认；函数体调用了 FUN_0021f4e8、FUN_0021e33c。
+// 名称：FUN_0021ed20
+// 地址：0x21ed20
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+void FUN_0021ed20(int *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int *piVar1;
+  char cVar2;
+  undefined4 uVar3;
+  undefined4 *puVar4;
+  undefined4 uVar5;
+  int iVar6;
+  undefined4 local_38;
+  int *local_34;
+  undefined4 local_2c;
+  int local_28;
+  int local_24;
+  int local_20;
+  int local_1c;
+  int local_18;
+  int local_14;
+
+  local_38 = param_2;
+  local_34 = param_1;
+  local_18 = FUN_0021f4e8(param_1,1,"vector::_M_realloc_insert");
+  local_1c = *local_34;
+  local_20 = local_34[1];
+  local_2c = FUN_0021e33c(local_34);
+  local_24 = FUN_0021f576(&local_38,&local_2c);
+  local_28 = FUN_0021f21e(local_34,local_18);
+  piVar1 = local_34;
+  iVar6 = local_28 + local_24 * 0x20;
+  local_14 = local_28;
+  uVar3 = FUN_0021f49c(param_3);
+  FUN_0021eccc(piVar1,iVar6,uVar3);
+  local_14 = 0;
+  iVar6 = FUN_0021ecf2();
+  if (iVar6 == 0) {
+    puVar4 = (undefined4 *)FUN_0021ea84(&local_38);
+    uVar5 = *puVar4;
+    uVar3 = FUN_0019797c(local_34);
+    local_14 = FUN_0021f5c8(local_1c,uVar5,local_28,uVar3);
+    local_14 = local_14 + 0x20;
+    puVar4 = (undefined4 *)FUN_0021ea84(&local_38);
+    uVar5 = *puVar4;
+    uVar3 = FUN_0019797c(local_34);
+    local_14 = FUN_0021f5c8(uVar5,local_20,local_14,uVar3);
+  }
+  else {
+    puVar4 = (undefined4 *)FUN_0021ea84(&local_38);
+    uVar5 = *puVar4;
+    uVar3 = FUN_0019797c(local_34);
+    local_14 = FUN_0021f5a0(local_1c,uVar5,local_28,uVar3);
+    local_14 = local_14 + 0x20;
+    puVar4 = (undefined4 *)FUN_0021ea84(&local_38);
+    uVar5 = *puVar4;
+    uVar3 = FUN_0019797c(local_34);
+    local_14 = FUN_0021f5a0(uVar5,local_20,local_14,uVar3);
+  }
+  cVar2 = FUN_0021ecf2();
+  if (cVar2 != '\x01') {
+    uVar3 = FUN_0019797c(local_34);
+    FUN_00197992(local_1c,local_20,uVar3);
+  }
+  FUN_00197956(local_34,local_1c,local_34[2] - local_1c >> 5);
+  *local_34 = local_28;
+  local_34[1] = local_14;
+  local_34[2] = local_28 + local_18 * 0x20;
+  return;
+}

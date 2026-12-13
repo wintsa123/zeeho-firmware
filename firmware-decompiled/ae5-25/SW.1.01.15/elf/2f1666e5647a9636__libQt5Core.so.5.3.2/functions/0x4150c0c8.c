@@ -1,0 +1,18 @@
+// 功能：功能未能确认；检查条件 param_1 == 0xe3f。
+// 名称：FUN_4150c0c8
+// 地址：0x4150c0c8
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined * FUN_4150c0c8(uint param_1)
+
+{
+  if (param_1 == 0xe3f) {
+    return &DAT_416216d0;
+  }
+  return &UNK_4162febc +
+         (uint)*(ushort *)
+                (&DAT_41639bc4 +
+                ((param_1 & 0x1f) + (uint)*(ushort *)(&DAT_41639bc4 + ((int)param_1 >> 5) * 2)) * 2)
+         * 0x14;
+}

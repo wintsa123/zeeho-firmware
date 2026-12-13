@@ -1,0 +1,27 @@
+// 功能：功能未能确认；函数体调用了 FUN_00093588。
+// 名称：FUN_00039f04
+// 地址：0x39f04
+// 组件：busybox
+// 反编译器：Ghidra 12.2
+
+void FUN_00039f04(uint param_1,int param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+
+  iVar1 = DAT_000d9a80;
+  uVar4 = *(uint *)(DAT_000d9a80 + -4);
+  uVar3 = uVar4 + param_2;
+  uVar2 = param_1 << (uVar4 & 0xff) | *(uint *)(DAT_000d9a80 + -8);
+  if (0x1f < uVar3) {
+    uVar3 = uVar3 - 0x20;
+    uVar2 = param_1 >> (0x20 - uVar4 & 0xff);
+    FUN_00093588();
+  }
+  *(uint *)(iVar1 + -8) = uVar2;
+  *(uint *)(iVar1 + -4) = uVar3;
+  return;
+}

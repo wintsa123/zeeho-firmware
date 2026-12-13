@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 companion_proxy_send 的调用。
+// 名称：companion_proxy_send
+// 地址：0x17808
+// 组件：libimobiledevice-1.0.so.6.0.0
+// 反编译器：Ghidra 12.2
+
+void companion_proxy_send(void)
+
+{
+  companion_proxy_send();
+  return;
+}

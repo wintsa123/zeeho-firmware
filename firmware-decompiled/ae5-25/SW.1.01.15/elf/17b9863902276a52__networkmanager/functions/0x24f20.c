@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 名称：FUN_00024f20
+// 地址：0x24f20
+// 组件：networkmanager
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00024f20(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_48 [24];
+  undefined1 auStack_30 [28];
+
+  FUN_00017c9c(auStack_48,"SupplicantController","SupplicantController","reconnect",0);
+  FUN_00024698(auStack_30,"reconnect");
+  uVar1 = FUN_00024b08(param_1,auStack_30,0);
+  std::__cxx11::string::_M_dispose();
+  FUN_00017d80(auStack_48);
+  return uVar1;
+}

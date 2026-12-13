@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见调用方 celt_pitch_xcorr_edsp。
+// 名称：FUN_00036684
+// 地址：0x36684
+// 组件：libopus.so.0.5.3
+// 反编译器：Ghidra 12.2
+
+void FUN_00036684(void)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  int in_r3;
+
+  iVar2 = in_r3 + -4;
+  if (in_r3 + -4 != 0 && 3 < in_r3) {
+    do {
+      iVar3 = iVar2 + -4;
+      bVar1 = 3 < iVar2;
+      iVar2 = iVar3;
+    } while (iVar3 != 0 && bVar1);
+  }
+  return;
+}

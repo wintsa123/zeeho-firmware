@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 IPC_ServerIsReady 的调用。
+// 名称：IPC_ServerIsReady
+// 地址：0x122fc
+// 组件：discplayer_server
+// 反编译器：Ghidra 12.2
+
+void IPC_ServerIsReady(void)
+
+{
+  IPC_ServerIsReady();
+  return;
+}

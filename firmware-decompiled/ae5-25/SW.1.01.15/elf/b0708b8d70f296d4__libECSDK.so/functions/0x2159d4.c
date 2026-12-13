@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 CONF_set_nconf、NCONF_load_bio 的调用。
+// 名称：CONF_load_bio
+// 地址：0x2159d4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+lhash_st_CONF_VALUE * CONF_load_bio(lhash_st_CONF_VALUE *conf,BIO *bp,long *eline)
+
+{
+  int iVar1;
+  lhash_st_CONF_VALUE *plVar2;
+  CONF CStack_1c;
+
+  CONF_set_nconf(&CStack_1c,conf);
+  iVar1 = NCONF_load_bio(&CStack_1c,bp,eline);
+  plVar2 = (lhash_st_CONF_VALUE *)0x0;
+  if (iVar1 != 0) {
+    plVar2 = CStack_1c.data;
+  }
+  return plVar2;
+}

@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 __xmlRaiseError 的调用。
+// 名称：FUN_00033e40
+// 地址：0x33e40
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+void FUN_00033e40(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int iVar3;
+
+  if (param_1 == (int *)0x0) {
+    uVar1 = 0;
+    uVar2 = 0;
+    iVar3 = 0;
+  }
+  else {
+    if ((param_1[0x35] != 0) && (param_1[0x2b] == -1)) {
+      return;
+    }
+    iVar3 = *param_1;
+    if (iVar3 == 0) {
+      uVar1 = 0;
+      uVar2 = 0;
+    }
+    else {
+      if (*(int *)(iVar3 + 0x6c) == -0x21124151) {
+        uVar1 = *(undefined4 *)(iVar3 + 0x7c);
+      }
+      else {
+        uVar1 = 0;
+      }
+      uVar2 = *(undefined4 *)(iVar3 + 0x54);
+    }
+    iVar3 = param_1[1];
+  }
+  __xmlRaiseError(uVar1,uVar2,iVar3,param_1,0,1,param_2,1,0,0,param_4,0,0,0,0,param_3,param_4,0);
+  return;
+}

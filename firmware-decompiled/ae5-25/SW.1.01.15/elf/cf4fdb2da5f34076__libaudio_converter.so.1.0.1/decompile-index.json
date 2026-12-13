@@ -1,0 +1,540 @@
+{
+  "target_sha256": "cf4fdb2da5f34076a8245e5c65c76475d5f4e52037a31e87f91af40fca625ad0",
+  "input_sha256": "cf4fdb2da5f34076a8245e5c65c76475d5f4e52037a31e87f91af40fca625ad0",
+  "component": "libaudio_converter.so.1.0.1",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 52,
+    "external": 25,
+    "entries": 77,
+    "functions": 52,
+    "unconfirmed": 8,
+    "truncated": 1
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "51b2ba78e1e6f63c1b62bcc976a704d466581b4b10591ef8df83eeefc1840a06",
+  "functions": [
+    {
+      "address": "0x11370",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x11370.c",
+      "sha256": "b2c209ae99d6da3ca592d945feb1a6f5bc670ec3b36141d1e82e593a5de79598",
+      "status": "written"
+    },
+    {
+      "address": "0x11390",
+      "name": "swr_alloc_set_opts",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::swr_alloc_set_opts",
+      "relative_path": "functions/0x11390.c",
+      "sha256": "cefd2a7edd998c58906a6ce0aff9ad33edefe6411c398e51c8f7567ca4619292",
+      "status": "written"
+    },
+    {
+      "address": "0x1139c",
+      "name": "swr_free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::swr_free",
+      "relative_path": "functions/0x1139c.c",
+      "sha256": "7706b3e3ae4023a30ae3104b3572f63a993f04c30b6f7d8c095374d51b776a26",
+      "status": "written"
+    },
+    {
+      "address": "0x113a8",
+      "name": "av_opt_set_int",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::av_opt_set_int",
+      "relative_path": "functions/0x113a8.c",
+      "sha256": "cba97e3c2ecb69a3227960d71018f220d5d4c4991b536d8787d731aa92e0f376",
+      "status": "written"
+    },
+    {
+      "address": "0x113b4",
+      "name": "at",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::at",
+      "relative_path": "functions/0x113b4.c",
+      "sha256": "3b8b1fbf115e1efdcb3721e552b9fc1896fc703936e9fb56a829b13b92c2d5cf",
+      "status": "written"
+    },
+    {
+      "address": "0x113cc",
+      "name": "at",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::at",
+      "relative_path": "functions/0x113cc.c",
+      "sha256": "00764a9e19b1bbafffae1487880514a36c81d7300edbeaa8a9f1d3d20704e17b",
+      "status": "written"
+    },
+    {
+      "address": "0x113d8",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x113d8.c",
+      "sha256": "b0fe42b23919ed926bce3d2f9349fa67ca465d2d9a24dbb6e8d89ac89766af89",
+      "status": "written"
+    },
+    {
+      "address": "0x113e4",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_erase",
+      "relative_path": "functions/0x113e4.c",
+      "sha256": "a54317b0fa658514c6d4de12772e129a4471491eb5146ff7a819c40dff17ec4f",
+      "status": "written"
+    },
+    {
+      "address": "0x113f0",
+      "name": "getSysTimeMs",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "audio_converter::AudioStreamResampler::ResamplerPriv::getSysTimeMs",
+      "relative_path": "functions/0x113f0.c",
+      "sha256": "7b8be8654160fbe03e70327e13d5bd2d60f3d4abc73b9806310484fccd466690",
+      "status": "written"
+    },
+    {
+      "address": "0x113fc",
+      "name": "_M_get_insert_unique_pos",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_get_insert_unique_pos",
+      "relative_path": "functions/0x113fc.c",
+      "sha256": "75c0ee35e01998f86c7c3dba76eb6c6419d7d7bd2cc59ebfad3607b2dc124219",
+      "status": "written"
+    },
+    {
+      "address": "0x11408",
+      "name": "__aeabi_atexit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+      "relative_path": "functions/0x11408.c",
+      "sha256": "bfd37f4b7cb6509fe454ccdf6816448aeeb9cbadbf38eab1915ffcecee524f82",
+      "status": "written"
+    },
+    {
+      "address": "0x11414",
+      "name": "gettimeofday",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::gettimeofday",
+      "relative_path": "functions/0x11414.c",
+      "sha256": "6372c03a0b6e4e19b1cabf0cd7a7d0fca1e7f7504e0e3d3fb64a401f324f71c2",
+      "status": "written"
+    },
+    {
+      "address": "0x11420",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x11420.c",
+      "sha256": "667b4973dd4aeca0059166c55b29fa553fdc5ff470bc1d342f573e53fc714db0",
+      "status": "written"
+    },
+    {
+      "address": "0x1142c",
+      "name": "__throw_out_of_range",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__throw_out_of_range",
+      "relative_path": "functions/0x1142c.c",
+      "sha256": "f225aa9b401e9be0f7db67260d13014033f1c2788f58f00cfa7949aa6a7d96c2",
+      "status": "written"
+    },
+    {
+      "address": "0x11438",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x11438.c",
+      "sha256": "884ed6a09cdc87f3888542caa6811be4b251d5bdac85d22f631fe02031b06e11",
+      "status": "written"
+    },
+    {
+      "address": "0x11444",
+      "name": "_Rb_tree_insert_and_rebalance",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+      "relative_path": "functions/0x11444.c",
+      "sha256": "3e4fa141bd2f651096cc5bdc8a68c29594dc7878676cb92f0824a585a5293526",
+      "status": "written"
+    },
+    {
+      "address": "0x11450",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x11450.c",
+      "sha256": "1b6abc9c83133f37a4f683a9da1f9949f752a5982167891ba194786826ab5b93",
+      "status": "written"
+    },
+    {
+      "address": "0x1145c",
+      "name": "_M_get_insert_unique_pos",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_get_insert_unique_pos",
+      "relative_path": "functions/0x1145c.c",
+      "sha256": "23feac2a033248063535e10630bd827649374e137a64c00a0bc34cb5f3f1b6f8",
+      "status": "written"
+    },
+    {
+      "address": "0x11468",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x11468.c",
+      "sha256": "8acbf11f87ce217027ed0d0298d081b8e7867053eddcfec9340dc05b2c1b8939",
+      "status": "written"
+    },
+    {
+      "address": "0x11474",
+      "name": "__aeabi_uidiv",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libgcc_s.so.1::__aeabi_uidiv",
+      "relative_path": "functions/0x11474.c",
+      "sha256": "585f6035bd5c4e5db1e8fa749331c0f7ed9f83858bdf3b30ba1f013ab95365b6",
+      "status": "written"
+    },
+    {
+      "address": "0x11480",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_erase",
+      "relative_path": "functions/0x11480.c",
+      "sha256": "31882450cadd8c4f5934d4f73c2cfc159a8b5b7709e33c14ce8d9a4be0692bb3",
+      "status": "written"
+    },
+    {
+      "address": "0x1148c",
+      "name": "swr_convert",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::swr_convert",
+      "relative_path": "functions/0x1148c.c",
+      "sha256": "93885b761100064e6ed84a5310a93cdf429318b1b3bdab4f6ee58ab057a7181a",
+      "status": "written"
+    },
+    {
+      "address": "0x11498",
+      "name": "map",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::map",
+      "relative_path": "functions/0x11498.c",
+      "sha256": "7a32d7a7a9b08fcc0f4a647db90230d8a315ce9e53759a88f376fa392aa43b6a",
+      "status": "written"
+    },
+    {
+      "address": "0x114a4",
+      "name": "_Rb_tree_decrement",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+      "relative_path": "functions/0x114a4.c",
+      "sha256": "5e7dc48063d36373180942fad600fe479c862f49d4e6a6eabf908bd7be663e5f",
+      "status": "written"
+    },
+    {
+      "address": "0x114b0",
+      "name": "map",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::map",
+      "relative_path": "functions/0x114b0.c",
+      "sha256": "feea91431641b498bbc39b6e56381554589963d1144afae8fa279199dfd63509",
+      "status": "written"
+    },
+    {
+      "address": "0x114bc",
+      "name": "av_get_bytes_per_sample",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::av_get_bytes_per_sample",
+      "relative_path": "functions/0x114bc.c",
+      "sha256": "4b350683a9ea08f19b323e18eae736bcc76ab91c362ee3055fbe7b77d434cd17",
+      "status": "written"
+    },
+    {
+      "address": "0x114c8",
+      "name": "swr_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::swr_init",
+      "relative_path": "functions/0x114c8.c",
+      "sha256": "4287e4990bca17316e7d3045617be6ac840dc256a32aa524a528e32a245f2766",
+      "status": "written"
+    },
+    {
+      "address": "0x114d4",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x114d4.c",
+      "sha256": "56e900bd4f6885724d51321d85266d80f5446f48b5a5d85687587677324a5cf5",
+      "status": "written"
+    },
+    {
+      "address": "0x114e0",
+      "name": "av_rescale_rnd",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::av_rescale_rnd",
+      "relative_path": "functions/0x114e0.c",
+      "sha256": "c0e45722a89106837f3b09bba031f2ac32c838e78e935b80baa4287b94913ee8",
+      "status": "written"
+    },
+    {
+      "address": "0x114ec",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x114ec.c",
+      "sha256": "24611e30be390cdbbd31de1545978428b16817f326f432c02ed1bfe1238b6d4a",
+      "status": "written"
+    },
+    {
+      "address": "0x114f8",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "old_status": "truncated",
+      "relative_path": "functions/0x114f8.c",
+      "sha256": "bd06cb2d84664450f5921aa2ac0c250cd99527de249ca0b951f0d3a9942779ef",
+      "unconfirmed": true,
+      "truncated": true,
+      "status": "written"
+    },
+    {
+      "address": "0x115b8",
+      "name": "_INIT_1",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x115b8.c",
+      "sha256": "e6222acddb56dc4929ea0fcaf3908444ab44e0f44e9579fa1bdcdc52b1561bbc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x115bc",
+      "name": "FUN_000115bc",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x115bc.c",
+      "sha256": "512bf4796811ad7411a20910cf4247e6599a22abee267d406b3f767062f18b1d",
+      "status": "written"
+    },
+    {
+      "address": "0x115e0",
+      "name": "FUN_000115e0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x115e0.c",
+      "sha256": "faf085e8d4b436d1e00e38f37008fb635470ded6e4d15bae1d67c41aec7e8e71",
+      "status": "written"
+    },
+    {
+      "address": "0x1160c",
+      "name": "FUN_0001160c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1160c.c",
+      "sha256": "7ea0df256e4ec72f3805381d9347006bb5bb2464c6b48096f9b3d39a47b532e1",
+      "status": "written"
+    },
+    {
+      "address": "0x11640",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11640.c",
+      "sha256": "3347040d670bcb8eb72657f80c7bccff2370e29159cb76642fdddf34b597e25d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11680",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11680.c",
+      "sha256": "ada4f1daed0947517ae4d3862bb0df83d9fb356175d5f665a786d201a6b38440",
+      "status": "written"
+    },
+    {
+      "address": "0x11684",
+      "name": "~AudioStreamResampler",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio_converter::AudioStreamResampler::~AudioStreamResampler",
+      "relative_path": "functions/0x11684.c",
+      "sha256": "a6637405d22543ef116c267e25e57be8d462b2c614bd62ca3ba2be0a466ab7c6",
+      "status": "written"
+    },
+    {
+      "address": "0x116a0",
+      "name": "resample",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio_converter::AudioStreamResampler::resample",
+      "relative_path": "functions/0x116a0.c",
+      "sha256": "da0ede0ebd24bfdec0ebcf7f1d9f9ecbbfbdf1353e6070746a25e6d64e1cf487",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1176c",
+      "name": "getSysTimeMs",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio_converter::AudioStreamResampler::ResamplerPriv::getSysTimeMs",
+      "relative_path": "functions/0x1176c.c",
+      "sha256": "eca4a29aeef330a95a6ef51b5befbe4755c771d2c9aef29e17ec20b5981a22f3",
+      "status": "written"
+    },
+    {
+      "address": "0x117bc",
+      "name": "at",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::at",
+      "relative_path": "functions/0x117bc.c",
+      "sha256": "455792683642594bdad8425735a46fb29bbb70a9e693a92de34fc9019e621cd2",
+      "status": "written"
+    },
+    {
+      "address": "0x117f4",
+      "name": "at",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::at",
+      "relative_path": "functions/0x117f4.c",
+      "sha256": "79c4b13ff292d37098e0ef06913abdb14e0316e932136089722cb0a5eb61ca70",
+      "status": "written"
+    },
+    {
+      "address": "0x1182c",
+      "name": "AudioStreamResampler",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio_converter::AudioStreamResampler::AudioStreamResampler",
+      "relative_path": "functions/0x1182c.c",
+      "sha256": "00f29dd94c2ddc199662bfe2e6c9ce41ae9f370893d45a56e68dd6bbf69b7373",
+      "status": "written"
+    },
+    {
+      "address": "0x11a44",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_erase",
+      "relative_path": "functions/0x11a44.c",
+      "sha256": "d425762632ef9753ca3d5cc7053d4b1767f65aa3bbf56c08687d388e6c5f1c48",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11a62",
+      "name": "~map",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::~map",
+      "relative_path": "functions/0x11a62.c",
+      "sha256": "289cd4decd9467aedaf80625aefea418917655490dad7b8fde3c78fea8c1bafa",
+      "status": "written"
+    },
+    {
+      "address": "0x11a70",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_erase",
+      "relative_path": "functions/0x11a70.c",
+      "sha256": "c99b270fbc1a3575f2976b4545d5867cd65d4c12b05f62835d2546940cdd6ad8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11a8e",
+      "name": "~map",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::~map",
+      "relative_path": "functions/0x11a8e.c",
+      "sha256": "dd29d8e8b8eb87a4a58d2f28028d690bcdc07302db926be6b4c35524068268fd",
+      "status": "written"
+    },
+    {
+      "address": "0x11a9c",
+      "name": "_M_get_insert_unique_pos",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_get_insert_unique_pos",
+      "relative_path": "functions/0x11a9c.c",
+      "sha256": "38d3243683ca5343d2e150815d9f717786a44a41db8bc2143982be0406efbc34",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11aec",
+      "name": "map",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::map",
+      "relative_path": "functions/0x11aec.c",
+      "sha256": "07c22baa948328c33aeb61911c030246e7c4dd43b8ce8fd71d747ef204c3a0e8",
+      "status": "written"
+    },
+    {
+      "address": "0x11ba6",
+      "name": "_M_get_insert_unique_pos",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_get_insert_unique_pos",
+      "relative_path": "functions/0x11ba6.c",
+      "sha256": "12b7cce45e953308fa7474ee87e980f7d9e8f364aefe0723694db847de8579e8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11bf6",
+      "name": "map",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::map",
+      "relative_path": "functions/0x11bf6.c",
+      "sha256": "f0e554651c681d843f398c523242bf27197e262488a95010c02f389a3f3b6c07",
+      "status": "written"
+    },
+    {
+      "address": "0x11ca0",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x11ca0.c",
+      "sha256": "87b085073097ed71a3d3ac57709877487037cd41f7f83fd5a21ff87918a8b3ba",
+      "status": "written"
+    }
+  ]
+}

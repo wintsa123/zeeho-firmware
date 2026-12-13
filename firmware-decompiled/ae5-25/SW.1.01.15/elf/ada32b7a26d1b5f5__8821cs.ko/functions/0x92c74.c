@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 _rtw_memset、rtw_btcoex_PowerOffSetting 的调用。
+// 名称：rtw_hal_power_off
+// 地址：0x92c74
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_hal_power_off(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+
+  iVar1 = *(int *)(param_1 + 0x14);
+  _rtw_memset(iVar1 + 0x159,0,0x20,param_4,param_4);
+  _rtw_memset(iVar1 + 700,0,8);
+  rtw_btcoex_PowerOffSetting(param_1);
+  (**(code **)(param_1 + 0x4574))(param_1);
+  return;
+}

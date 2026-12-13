@@ -1,0 +1,62 @@
+// 功能：功能未能确认；可见对 ft_mem_alloc、ft_mem_free 的调用。
+// 名称：FTC_SBitCache_New
+// 地址：0x4bf94
+// 组件：libfreetype.so.6.11.1
+// 反编译器：Ghidra 12.2
+
+int FTC_SBitCache_New(int param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int aiStack_24 [3];
+
+  iVar1 = 6;
+  aiStack_24[0] = 6;
+  if (param_1 == 0) {
+    if (param_2 != (int *)0x0) {
+      *param_2 = 0;
+    }
+  }
+  else if (param_2 != (int *)0x0) {
+    if (*(uint *)(param_1 + 0x58) < 0x10) {
+      uVar3 = *(undefined4 *)(param_1 + 4);
+      iVar1 = ft_mem_alloc(uVar3,0x68,aiStack_24);
+      if (aiStack_24[0] == 0) {
+        uVar4 = *(undefined4 *)(param_1 + 0x58);
+        *(int *)(iVar1 + 0x30) = param_1;
+        *(undefined4 *)(iVar1 + 0x34) = uVar3;
+        *(undefined1 **)(iVar1 + 0x10) = &LAB_0004b470_1;
+        *(undefined1 **)(iVar1 + 0x14) = &LAB_0004a894_1;
+        *(code **)(iVar1 + 0x18) = FUN_0004b3a4 + 1;
+        *(undefined1 **)(iVar1 + 0x1c) = &LAB_0004b12c_1;
+        *(code **)(iVar1 + 0x20) = FUN_0004b154 + 1;
+        *(undefined4 *)(iVar1 + 0x24) = 0x68;
+        *(code **)(iVar1 + 0x28) = FUN_0004b1c8 + 1;
+        *(code **)(iVar1 + 0x2c) = FUN_0004aecc + 1;
+        *(undefined ***)(iVar1 + 0x3c) = &ftc_basic_sbit_cache_class;
+        *(undefined4 *)(iVar1 + 0x38) = uVar4;
+        aiStack_24[0] = FUN_0004b1c8(iVar1);
+        if (aiStack_24[0] == 0) {
+          iVar2 = *(int *)(param_1 + 0x58);
+          *(int *)(param_1 + 0x58) = iVar2 + 1;
+          *(int *)(param_1 + (iVar2 + 6) * 4) = iVar1;
+        }
+        else {
+          FUN_0004aecc(iVar1);
+          ft_mem_free(uVar3,iVar1);
+          iVar1 = 0;
+        }
+      }
+    }
+    else {
+      aiStack_24[0] = 0x70;
+      iVar1 = 0;
+    }
+    *param_2 = iVar1;
+    iVar1 = aiStack_24[0];
+  }
+  return iVar1;
+}

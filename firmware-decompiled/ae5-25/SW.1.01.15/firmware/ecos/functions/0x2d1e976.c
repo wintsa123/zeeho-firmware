@@ -1,0 +1,33 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
+// 名称：FUN_ram_02d1e976
+// 地址：0x2d1e976
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02d1e976(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined1 auStack_60 [12];
+  undefined4 local_54;
+  int local_4c;
+  undefined4 local_48;
+
+  if (param_1 == 0) {
+    uVar2 = 0xd3;
+  }
+  else {
+    local_54 = 5;
+    local_4c = param_1;
+    local_48 = param_2;
+    iVar1 = FUN_ram_02d24fc2(1,auStack_60,0x1c);
+    if (-1 < iVar1) {
+      return;
+    }
+    uVar2 = 0xce;
+  }
+  FUN_ram_02e6869e("** Error  [%s] [%s] Line:[%d] **\n","pe/pe_general_ecos.inc",
+                   "IPC_PE_Exe_RemoveTransitionCtlFlgCallBackFunction",uVar2);
+  return;
+}

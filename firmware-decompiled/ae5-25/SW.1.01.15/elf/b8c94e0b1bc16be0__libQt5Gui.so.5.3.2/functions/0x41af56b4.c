@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 QListData::realloc、QListData::append 的调用。
+// 名称：FUN_41af56b4
+// 地址：0x41af56b4
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 * FUN_41af56b4(undefined4 *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  iVar2 = *param_2;
+  *param_1 = &QListData::shared_null;
+  if (_operator>> < *(int *)(iVar2 + 4)) {
+    if (QListData::shared_null < 2) {
+      QListData::realloc((int)param_1);
+    }
+    else {
+      FUN_41adaa3e();
+    }
+  }
+  if (*(int *)(*param_2 + 0xc) != 0) {
+    iVar2 = *(int *)(*param_2 + 0x14);
+    while (iVar2 != *param_2 + 8) {
+      if (*(uint *)*param_1 < 2) {
+        uVar3 = *(undefined4 *)(iVar2 + 0xc);
+        FUN_41ad6a76(uVar3);
+        puVar1 = (undefined4 *)QListData::append();
+        *puVar1 = uVar3;
+      }
+      else {
+        puVar1 = (undefined4 *)FUN_41ad6c60(param_1,0x7fffffff,1,*(uint *)*param_1,param_4);
+        uVar3 = *(undefined4 *)(iVar2 + 0xc);
+        *puVar1 = uVar3;
+        FUN_41ad6a76(uVar3);
+      }
+      iVar2 = QMapNodeBase::nextNode();
+    }
+  }
+  return param_1;
+}

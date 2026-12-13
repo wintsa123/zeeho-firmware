@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：addr_in_gen_pool
+// 地址：0xc0540790
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+undefined4 addr_in_gen_pool(int *param_1,uint param_2,int param_3)
+
+{
+  int *piVar1;
+  uint uVar2;
+
+  uVar2 = param_3 + -1 + param_2;
+  piVar1 = (int *)*param_1;
+  if (param_1 != piVar1) {
+    if (uVar2 < param_2) {
+      uVar2 = param_2;
+    }
+    do {
+      if (((uint)piVar1[4] <= param_2) && (uVar2 <= (uint)piVar1[5])) {
+        return 1;
+      }
+      piVar1 = (int *)*piVar1;
+    } while (param_1 != piVar1);
+  }
+  return 0;
+}

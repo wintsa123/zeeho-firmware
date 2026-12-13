@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 VectorUnsignedToFloat、floor 的调用。
+// 名称：_M_need_rehash
+// 地址：0x25170c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned int, unsigned int, unsigned int)
+   const */
+
+uint std::__detail::_Prime_rehash_policy::_M_need_rehash(uint param_1,uint param_2,uint param_3)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  int in_r3;
+  uint in_fpscr;
+  double dVar3;
+  double dVar4;
+  int in_stack_00000000;
+
+  if ((uint)(in_r3 + in_stack_00000000) < *(uint *)(param_2 + 4)) {
+    *(undefined1 *)param_1 = 0;
+    *(undefined4 *)(param_1 + 4) = 0;
+    return param_1;
+  }
+  dVar3 = (double)VectorUnsignedToFloat(param_3,(byte)(in_fpscr >> 0x16) & 3);
+  dVar4 = (double)VectorUnsignedToFloat(in_r3 + in_stack_00000000,(byte)(in_fpscr >> 0x16) & 3);
+  dVar4 = dVar4 / (double)*(float *)param_2;
+  if (dVar3 <= dVar4) {
+    dVar4 = floor(dVar4);
+    uVar2 = (uint)(0.0 < dVar4 + 1.0) * (int)(longlong)(dVar4 + 1.0);
+    if (uVar2 < param_3 << 1) {
+      uVar2 = param_3 << 1;
+    }
+    uVar1 = _M_next_bkt((_Prime_rehash_policy *)param_2,uVar2);
+    *(undefined4 *)(param_1 + 4) = uVar1;
+    *(undefined1 *)param_1 = 1;
+    return param_1;
+  }
+  dVar4 = floor((double)*(float *)param_2 * dVar3);
+  *(undefined1 *)param_1 = 0;
+  *(undefined4 *)(param_1 + 4) = 0;
+  *(uint *)(param_2 + 4) = (uint)(0.0 < dVar4) * (int)(longlong)dVar4;
+  return param_1;
+}

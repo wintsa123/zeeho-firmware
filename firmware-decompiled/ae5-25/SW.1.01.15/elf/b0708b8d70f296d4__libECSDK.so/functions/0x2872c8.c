@@ -1,0 +1,14 @@
+// 功能：功能未能确认。
+// 名称：operator<<
+// 地址：0x2872c8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wostream::TEMPNAMEPLACEHOLDERVALUE(bool) */
+
+void __thiscall std::wostream::operator<<(wostream *this,bool param_1)
+
+{
+  _M_insert<bool>(this,param_1);
+  return;
+}

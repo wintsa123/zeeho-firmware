@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 printk 的调用。
+// 名称：phydm_dig_fa_source
+// 地址：0xd690c
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_dig_fa_source(int param_1,int param_2,int *param_3)
+
+{
+  if (param_2 == 1) {
+    *param_3 = *(int *)(param_1 + 0x3e60);
+  }
+  else if (param_2 == 3) {
+    if (*(int *)(param_1 + 0x3e68) == 0) {
+      *param_3 = *(int *)(param_1 + 0x3e60);
+      param_2 = 1;
+    }
+    else {
+      *param_3 = *(int *)(param_1 + 0x3e68);
+    }
+  }
+  if (((*(uint *)(param_1 + 0x28) & 1) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [PHYDM] fa_source:%d, fa_cnt=%d ,time_fa_exp=%d, fa_metrics=%d\n",&_LC0,&_LC0,
+           param_2,*(undefined4 *)(param_1 + 0x3e04),*(undefined4 *)(param_1 + 0x3e60),*param_3);
+  }
+  return;
+}

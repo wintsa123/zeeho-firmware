@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 ECSDKFrameWork::ECOTAConfig::~ECOTAConfig 的调用。
+// 名称：~ECOTAConfig
+// 地址：0x24008
+// 组件：libeasyconnectmodule.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall ECSDKFrameWork::ECOTAConfig::~ECOTAConfig(ECOTAConfig *this)
+
+{
+  ~ECOTAConfig(this);
+  return;
+}

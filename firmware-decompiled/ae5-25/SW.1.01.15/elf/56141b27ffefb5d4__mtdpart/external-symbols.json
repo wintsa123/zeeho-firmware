@@ -1,0 +1,164 @@
+[
+  {
+    "address": "0x23004",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2300c",
+    "name": "open",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::open",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23010",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23014",
+    "name": "strncpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strncpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23018",
+    "name": "abort",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::abort",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2301c",
+    "name": "exit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::exit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23020",
+    "name": "strtol",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtol",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23024",
+    "name": "__libc_start_main",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__libc_start_main",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23028",
+    "name": "fprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2302c",
+    "name": "__errno_location",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__errno_location",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23030",
+    "name": "getopt_long",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getopt_long",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23034",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23038",
+    "name": "ioctl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ioctl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2303c",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23040",
+    "name": "strerror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strerror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23044",
+    "name": "close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x23048",
+    "name": "printf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::printf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2304c",
+    "name": "strtoll",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtoll",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

@@ -1,0 +1,94 @@
+// 功能：功能未能确认；可见对 _rtw_pwr_wakeup、rtw_cfg80211_iface_has_p2p_group_cap 的调用。
+// 名称：rtw_p2p_enable
+// 地址：0x5ed8e
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_p2p_enable(int param_1,int param_2,undefined1 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined1 extraout_r2;
+  undefined1 uVar3;
+  uint uVar4;
+  bool bVar5;
+
+  if (param_2 - 1U < 3) {
+    iVar2 = _rtw_pwr_wakeup(param_1,2000,"rtw_p2p_enable",param_2 - 1U,param_4);
+    uVar1 = 0;
+    if (iVar2 != 0) {
+      iVar2 = rtw_cfg80211_iface_has_p2p_group_cap(param_1);
+      if (iVar2 != 0) {
+        update_tx_basic_rate(param_1,0x1e);
+      }
+      init_wifidirect_info(param_1,param_2);
+      uVar4 = (uint)*(byte *)(param_1 + 0x4508);
+      bVar5 = uVar4 == 2;
+      uVar3 = extraout_r2;
+      if (bVar5) {
+        uVar4 = 0x4771;
+        uVar3 = 1;
+      }
+      if (bVar5) {
+        *(undefined1 *)(param_1 + uVar4) = uVar3;
+      }
+      rtw_hal_set_odm_var(param_1,1,0);
+      iVar2 = hal_chk_wl_func(param_1,2);
+      if (iVar2 == 0) {
+        uVar1 = 1;
+      }
+      else {
+        rtw_hal_set_odm_var(param_1,2,0,1);
+        uVar1 = 1;
+      }
+    }
+  }
+  else {
+    uVar1 = 1;
+    if (param_2 == 0) {
+      uVar4 = (uint)*(byte *)(param_1 + 0x4508);
+      bVar5 = uVar4 == 2;
+      if (bVar5) {
+        uVar4 = 0x4771;
+        param_3 = 0;
+      }
+      if (bVar5) {
+        *(undefined1 *)(param_1 + uVar4) = param_3;
+      }
+      *(undefined1 *)(param_1 + 0x43f8) = 0;
+      if (*(int *)(param_1 + 0x43e4) != 0) {
+        del_timer(param_1 + 0x40fc);
+        del_timer(param_1 + 0x411c);
+        del_timer(param_1 + 0x413c);
+        del_timer(param_1 + 0x415c);
+        del_timer(param_1 + 0x417c);
+        reset_ch_sitesurvey_timer_process(param_1);
+        reset_ch_sitesurvey_timer_process2(param_1);
+        if (*(int *)(param_1 + 0x43e4) != 0) {
+          *(undefined4 *)(param_1 + 0x43e4) = 0;
+        }
+        if (*(int *)(param_1 + 0x43e0) != 0) {
+          *(undefined4 *)(param_1 + 0x43e0) = 0;
+        }
+        _rtw_p2p_set_role(param_1 + 0x40f8,0);
+        _rtw_memset(param_1 + 0x41d8,0,10);
+        _rtw_memset(param_1 + 0x4213,0,0x186);
+        *(undefined1 *)(param_1 + 0x443a) = 0;
+      }
+      rtw_hal_set_odm_var(param_1,1,0);
+      iVar2 = hal_chk_wl_func(param_1,2);
+      if (iVar2 != 0) {
+        rtw_hal_set_odm_var(param_1,2,0);
+      }
+      iVar2 = _rtw_pwr_wakeup(param_1,2000,"rtw_p2p_enable");
+      uVar1 = 0;
+      if (iVar2 != 0) {
+        update_tx_basic_rate(param_1,*(undefined1 *)(param_1 + 0x2ada));
+        *(undefined1 *)(param_1 + 0x4508) = 2;
+        uVar1 = 1;
+      }
+    }
+  }
+  return uVar1;
+}

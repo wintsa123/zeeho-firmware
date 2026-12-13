@@ -1,0 +1,26 @@
+// 功能：功能未能确认；函数体调用了 FUN_00040112、FUN_00040136。
+// 名称：FUN_00083eba
+// 地址：0x83eba
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00083eba(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int local_c;
+
+  local_c = 0;
+  while( true ) {
+    iVar2 = FUN_00040112(*(undefined4 *)(param_2 + 4));
+    if (iVar2 <= local_c) {
+      return 1;
+    }
+    uVar1 = FUN_00040136(*(undefined4 *)(param_2 + 4),local_c);
+    iVar2 = FUN_00083e1c(param_1,uVar1);
+    if (iVar2 == 0) break;
+    local_c = local_c + 1;
+  }
+  return 0;
+}

@@ -1,0 +1,20 @@
+// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018d48c。
+// 名称：GetObjectMeta
+// 地址：0x170c30
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* AlibabaCloud::OSS::OssClient::GetObjectMeta(AlibabaCloud::OSS::GetObjectMetaRequest const&) const
+    */
+
+GetObjectMetaRequest * AlibabaCloud::OSS::OssClient::GetObjectMeta(GetObjectMetaRequest *param_1)
+
+{
+  undefined4 uVar1;
+  int in_r1;
+  undefined4 in_r2;
+
+  uVar1 = FUN_0017cf3a(in_r1 + 4);
+  FUN_0018d48c(param_1,uVar1,in_r2);
+  return param_1;
+}

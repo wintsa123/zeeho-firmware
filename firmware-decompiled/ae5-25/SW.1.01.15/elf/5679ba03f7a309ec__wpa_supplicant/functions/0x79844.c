@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 4 处的操作。
+// 名称：FUN_00079844
+// 地址：0x79844
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void FUN_00079844(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 extraout_r2;
+
+  *(undefined4 *)(param_1 + 4) = 0;
+  *(undefined4 *)(param_1 + 8) = 0;
+  *(undefined4 *)(param_1 + 0xa4) = 0;
+  *(undefined2 *)(param_1 + 0xa8) = 0;
+  FUN_00077c14(param_1,&DAT_000f17bc);
+  FUN_00078ed8(param_1,0,extraout_r2,param_4);
+  return;
+}

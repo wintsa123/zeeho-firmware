@@ -1,0 +1,19 @@
+// 功能：功能未能确认。
+// 名称：FUN_00f41fdc
+// 地址：0xf41fdc
+// 组件：U-Boot
+// 反编译器：Ghidra 12.2
+
+int FUN_00f41fdc(int param_1,int param_2)
+
+{
+  int iVar1;
+
+  if (param_2 - 2U < *(int *)(param_1 + 0x18) - 2U) {
+    iVar1 = (uint)*(byte *)(param_1 + 2) * (param_2 - 2U) + *(int *)(param_1 + 0x2c);
+  }
+  else {
+    iVar1 = 0;
+  }
+  return iVar1;
+}

@@ -1,0 +1,16 @@
+// 功能：通过过程链接表转发对 ASN1_TIME_new 的调用。
+// 名称：ASN1_TIME_new
+// 地址：0x16c84
+// 组件：libimobiledevice.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+ASN1_TIME * ASN1_TIME_new(void)
+
+{
+  ASN1_TIME *pAVar1;
+
+  pAVar1 = ASN1_TIME_new();
+  return pAVar1;
+}

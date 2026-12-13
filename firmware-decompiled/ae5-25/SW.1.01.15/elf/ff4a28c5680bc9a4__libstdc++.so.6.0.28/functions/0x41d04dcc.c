@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 __cxx11::string::_M_assign、__cxx11::string::_M_replace 的调用。
+// 名称：str
+// 地址：0x41d04dcc
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::stringstream::str() const */
+
+void std::__cxx11::stringstream::str(void)
+
+{
+  string *in_r0;
+  int in_r1;
+  char *pcVar1;
+  uint uVar2;
+
+  in_r0[8] = (string)0x0;
+  *(string **)in_r0 = in_r0 + 8;
+  uVar2 = *(uint *)(in_r1 + 0x20);
+  *(undefined4 *)(in_r0 + 4) = 0;
+  if (uVar2 == 0) {
+    __cxx11::string::_M_assign(in_r0,(string *)(in_r1 + 0x30));
+    return;
+  }
+  pcVar1 = *(char **)(in_r1 + 0x1c);
+  if (*(uint *)(in_r1 + 0x18) < uVar2) {
+    __cxx11::string::_M_replace(in_r0,0,0,pcVar1,uVar2 - (int)pcVar1);
+    return;
+  }
+  __cxx11::string::_M_replace(in_r0,0,0,pcVar1,*(uint *)(in_r1 + 0x18) - (int)pcVar1);
+  return;
+}

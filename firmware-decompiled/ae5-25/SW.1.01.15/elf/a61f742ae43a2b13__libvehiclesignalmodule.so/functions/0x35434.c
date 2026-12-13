@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 __shared_ptr、__shared_count 的调用。
+// 名称：FUN_00035434
+// 地址：0x35434
+// 组件：libvehiclesignalmodule.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00035434(undefined4 *param_1,undefined4 *param_2,undefined4 param_3)
+
+{
+  __shared_ptr<Aws::Transfer::TransferHandle,(__gnu_cxx::_Lock_policy)2> *this;
+  pointer_____offset_0x8___ *ppuVar1;
+  void *pvVar2;
+  __shared_ptr *p_Var3;
+
+  switch(param_3) {
+  case 0:
+    ppuVar1 = &PTR_vtable_0005bb94;
+    goto LAB_00035448;
+  case 1:
+    ppuVar1 = (pointer_____offset_0x8___ *)*param_2;
+LAB_00035448:
+    *param_1 = ppuVar1;
+    break;
+  case 2:
+    p_Var3 = (__shared_ptr *)*param_2;
+    this = operator_new(8);
+    std::__shared_ptr<Aws::Transfer::TransferHandle,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+              (this,p_Var3);
+    *param_1 = this;
+    break;
+  case 3:
+    pvVar2 = (void *)*param_1;
+    if (pvVar2 != (void *)0x0) {
+      std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count
+                ((__shared_count<(__gnu_cxx::_Lock_policy)2> *)((int)pvVar2 + 4));
+      operator_delete(pvVar2);
+    }
+  }
+  return 0;
+}

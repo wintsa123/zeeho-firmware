@@ -1,0 +1,66 @@
+// 功能：功能未能确认；可见对 _rtw_zmalloc、_rtw_mfree 的调用。
+// 名称：report_survey_event
+// 地址：0x36464
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void report_survey_event(int param_1,undefined4 param_2)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  undefined1 *puVar3;
+  int iVar4;
+  int iVar5;
+  char extraout_r3;
+  char cVar6;
+
+  if (param_1 == 0) {
+    return;
+  }
+  iVar2 = _rtw_zmalloc(0x28);
+  if (iVar2 != 0) {
+    puVar3 = (undefined1 *)_rtw_zmalloc(0x398);
+    if (puVar3 == (undefined1 *)0x0) {
+      _rtw_mfree(iVar2,0x28);
+    }
+    else {
+      _rtw_init_listhead(iVar2 + 0x20);
+      *(undefined2 *)(iVar2 + 4) = 0xb;
+      *(undefined4 *)(iVar2 + 0xc) = 0x398;
+      *(undefined1 **)(iVar2 + 8) = puVar3;
+      *(undefined4 *)(iVar2 + 0x10) = 0;
+      *(undefined4 *)(iVar2 + 0x14) = 0;
+      *(undefined2 *)(puVar3 + 2) = 0x394;
+      *puVar3 = 0;
+      uVar1 = ATOMIC_INC_RETURN(param_1 + 0x6c0);
+      puVar3[1] = uVar1;
+      iVar4 = collect_bss_info(param_1,param_2,puVar3 + 4);
+      if (iVar4 == 0) {
+        _rtw_mfree(iVar2,0x28);
+        _rtw_mfree(puVar3,0x398);
+      }
+      else {
+        if (*(int *)(puVar3 + 0x70) == 1) {
+          iVar4 = *(int *)(param_1 + 0x14);
+          iVar5 = hidden_ssid_ap(puVar3 + 4);
+          if (iVar5 != 0) {
+            iVar4 = iVar4 + 0x684;
+            iVar5 = rtw_chset_search_ch(iVar4,*(undefined4 *)(puVar3 + 0x6c));
+            cVar6 = extraout_r3;
+            if (-1 < iVar5) {
+              iVar4 = iVar4 + iVar5 * 0x10;
+              cVar6 = *(char *)(iVar4 + 8);
+            }
+            if (-1 < iVar5) {
+              *(char *)(iVar4 + 8) = cVar6 + '\x01';
+            }
+          }
+        }
+        rtw_enqueue_cmd(param_1 + 0xf70,iVar2);
+        *(int *)(param_1 + 0x6fc) = *(int *)(param_1 + 0x6fc) + 1;
+      }
+    }
+  }
+  return;
+}

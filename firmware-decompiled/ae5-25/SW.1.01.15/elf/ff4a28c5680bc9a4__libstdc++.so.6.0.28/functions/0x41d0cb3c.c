@@ -1,0 +1,18 @@
+// 功能：功能未能确认。
+// 名称：_M_am_pm
+// 地址：0x41d0cb3c
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::__timepunct<wchar_t>::_M_am_pm(wchar_t const**) const */
+
+void __thiscall std::__timepunct<wchar_t>::_M_am_pm(__timepunct<wchar_t> *this,wchar_t **param_1)
+
+{
+  int iVar1;
+
+  iVar1 = *(int *)(this + 8);
+  *param_1 = *(wchar_t **)(iVar1 + 0x20);
+  param_1[1] = *(wchar_t **)(iVar1 + 0x24);
+  return;
+}

@@ -1,0 +1,433 @@
+{
+  "target_sha256": "1c18689a51191c0de98fcf68fde5b6e8a57d190fef1ad890d19035c1fab95748",
+  "input_sha256": "1c18689a51191c0de98fcf68fde5b6e8a57d190fef1ad890d19035c1fab95748",
+  "component": "libaudio.so.2.14.4",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 41,
+    "external": 23,
+    "entries": 64,
+    "functions": 41,
+    "unconfirmed": 11,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "aa18bc1047b04c1ae56dc7963a5649501246173c3a891fdd8e49c80720f97d35",
+  "functions": [
+    {
+      "address": "0x10c0c",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10c0c.c",
+      "sha256": "504e32d6996d4479579bcb0b603ec4025266a3d35a850a4f695a2ff0a6c80c60",
+      "status": "written"
+    },
+    {
+      "address": "0x10c2c",
+      "name": "initCheck",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientTrack::initCheck",
+      "relative_path": "functions/0x10c2c.c",
+      "sha256": "d8296f5d3f109aed7c92ed4eaada309f0ce35d0baf3b774f0878c74ec0b7a3c2",
+      "status": "written"
+    },
+    {
+      "address": "0x10c44",
+      "name": "initCheck",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientRecordRt::initCheck",
+      "relative_path": "functions/0x10c44.c",
+      "sha256": "a1636967eaabb944a575281f70b66913b0e8c8893abd9333dcf3ff8c014893b5",
+      "status": "written"
+    },
+    {
+      "address": "0x10c50",
+      "name": "audioPrint",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::audioPrint",
+      "relative_path": "functions/0x10c50.c",
+      "sha256": "d61895292890adb88446f6a41b6893ab7b376817e5143890cfc48635e0a0ed42",
+      "status": "written"
+    },
+    {
+      "address": "0x10c5c",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x10c5c.c",
+      "sha256": "8813de2eb98cdd446b735c6efad063f53c5ec8d29c451e51e968983a4a501c52",
+      "status": "written"
+    },
+    {
+      "address": "0x10c68",
+      "name": "initCheck",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientSink::initCheck",
+      "relative_path": "functions/0x10c68.c",
+      "sha256": "0cc85894066ce9207f84b463e01f94760f0d08a1a0da5aa5095712e57ca90020",
+      "status": "written"
+    },
+    {
+      "address": "0x10c74",
+      "name": "ClientTrack",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientTrack::ClientTrack",
+      "relative_path": "functions/0x10c74.c",
+      "sha256": "7c1f7b06d43086cda2d3e7cc64592dd8593080abd3a3e5ae075f45476a4c117b",
+      "status": "written"
+    },
+    {
+      "address": "0x10c80",
+      "name": "ClientSink",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientSink::ClientSink",
+      "relative_path": "functions/0x10c80.c",
+      "sha256": "c0abf57e3a93a72f0800e04541a3c22902fb57357eb19212092cd600da3e3955",
+      "status": "written"
+    },
+    {
+      "address": "0x10c8c",
+      "name": "ClientSink",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientSink::ClientSink",
+      "relative_path": "functions/0x10c8c.c",
+      "sha256": "a34d3cee162082d3b4644cb5ade47ae7140d6e9e3174cd14ffe931d1d7ecc4a3",
+      "status": "written"
+    },
+    {
+      "address": "0x10c98",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x10c98.c",
+      "sha256": "9386c20961193a50b010f8957a9ee92f87b4a285f6c158c453b5702f97f63f39",
+      "status": "written"
+    },
+    {
+      "address": "0x10ca4",
+      "name": "ClientRecordRt",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientRecordRt::ClientRecordRt",
+      "relative_path": "functions/0x10ca4.c",
+      "sha256": "138874987f106d51fe2e3068815681fd8e7c10efb1626563a2001330c4b1eab0",
+      "status": "written"
+    },
+    {
+      "address": "0x10cb0",
+      "name": "ClientAppSetting",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientAppSetting::ClientAppSetting",
+      "relative_path": "functions/0x10cb0.c",
+      "sha256": "1cb162b9c84100e84713c596df2283d3fc27186def3c6a17542819eccaf181d4",
+      "status": "written"
+    },
+    {
+      "address": "0x10cbc",
+      "name": "ClientVolumeSetting",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientVolumeSetting::ClientVolumeSetting",
+      "relative_path": "functions/0x10cbc.c",
+      "sha256": "81665d0f85a2ef79652286debe97bded08ed3124ae2eb0333a54868ca69f000f",
+      "status": "written"
+    },
+    {
+      "address": "0x10cc8",
+      "name": "ClientTrack",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientTrack::ClientTrack",
+      "relative_path": "functions/0x10cc8.c",
+      "sha256": "40749ff881809205fb2f7028e9e05391b8e449ecad21fd6f4e6558e38d168cee",
+      "status": "written"
+    },
+    {
+      "address": "0x10cd4",
+      "name": "ClientSourceSetting",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientSourceSetting::ClientSourceSetting",
+      "relative_path": "functions/0x10cd4.c",
+      "sha256": "19d00eb760d04aede82915ad226e3b40c71d9eb76d5959445d843d26ff8883eb",
+      "status": "written"
+    },
+    {
+      "address": "0x10ce0",
+      "name": "ClientMixerSetting",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientMixerSetting::ClientMixerSetting",
+      "relative_path": "functions/0x10ce0.c",
+      "sha256": "6189f48512e1620e2b9565c92ac393cc57ad559f27c0d1f6626a53ead5c0f5a7",
+      "status": "written"
+    },
+    {
+      "address": "0x10cec",
+      "name": "ClientRecord",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ClientRecord::ClientRecord",
+      "relative_path": "functions/0x10cec.c",
+      "sha256": "11e87c829eb81834442c4540cab1fba2ed8148db36f178f0de4b0626617cf8dd",
+      "status": "written"
+    },
+    {
+      "address": "0x10cf8",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x10cf8.c",
+      "sha256": "4ee9e768154692d0b72ac72bc833de2e487f36e8b6590c28426057e04d7a2600",
+      "status": "written"
+    },
+    {
+      "address": "0x10d04",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x10d04.c",
+      "sha256": "bd535e0d226223cae4512d3821e1b87ebb7a4fba07f5e83f299f2bab08351b97",
+      "status": "written"
+    },
+    {
+      "address": "0x10d10",
+      "name": "strcmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcmp",
+      "relative_path": "functions/0x10d10.c",
+      "sha256": "a64ca15c6f80ec5df8df7bcaae0e6f65e1c93baa3c2823e9566797dc44deb515",
+      "status": "written"
+    },
+    {
+      "address": "0x10d1c",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x10d1c.c",
+      "sha256": "da11953c6f8b8b379af839d664fdbdb18bda318414baade3d882d51f0d5bebb7",
+      "status": "written"
+    },
+    {
+      "address": "0x10d28",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10d28.c",
+      "sha256": "779b19e352e87f72d9de973ed669ca0c05ad294a9fab4150ff1be176599b1756",
+      "status": "written"
+    },
+    {
+      "address": "0x10d4c",
+      "name": "FUN_00010d4c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d4c.c",
+      "sha256": "7f69b73b2d0bfcd1bcdcbdee1c4f24e0f47d126bc113fc1dabcfbb0e0d641693",
+      "status": "written"
+    },
+    {
+      "address": "0x10d78",
+      "name": "FUN_00010d78",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d78.c",
+      "sha256": "44c66c215b050769ee115b9e04503d0fcebc98ab19deba2067e45a260f6377f2",
+      "status": "written"
+    },
+    {
+      "address": "0x10dac",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10dac.c",
+      "sha256": "f8fb67196cad08af12773a16356e4599430be58470938f88830c7ce599a8b84b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10dec",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10dec.c",
+      "sha256": "3c11509656e4a072bb348e1a0124d371ea254ec217c172a3929ec9fdad6668f1",
+      "status": "written"
+    },
+    {
+      "address": "0x10df0",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioRecord::create",
+      "relative_path": "functions/0x10df0.c",
+      "sha256": "3f39db48734b9383a7a151c889dc3d171904bb5673b504f72c01d9d229f3b9be",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11074",
+      "name": "destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioRecord::destroy",
+      "relative_path": "functions/0x11074.c",
+      "sha256": "b2628e9773e53b79301c4898db46aaf3d32658cae40ff17aac5b10c5127e5e40",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11080",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioRecord::create",
+      "relative_path": "functions/0x11080.c",
+      "sha256": "d568b5a9e0491ae067ddb76e7d579fb9e2af9a32943f1a1ca9446ab09b105416",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11384",
+      "name": "createMixer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioSetting::createMixer",
+      "relative_path": "functions/0x11384.c",
+      "sha256": "15635e3fdb1557caa5c45b5cf02eac5985af1a302071e01fcd89c4ee759757a5",
+      "status": "written"
+    },
+    {
+      "address": "0x113a4",
+      "name": "createVolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioSetting::createVolume",
+      "relative_path": "functions/0x113a4.c",
+      "sha256": "30e67f87c3f20be247dc23b9d784e9c77d03d2c960d2e3c72b2b7977c85979e2",
+      "status": "written"
+    },
+    {
+      "address": "0x113c4",
+      "name": "createSource",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioSetting::createSource",
+      "relative_path": "functions/0x113c4.c",
+      "sha256": "8e9e4b9918ba01fa19d5ae283329cf6f91f14fe36e153d659683e25e02ad8e92",
+      "status": "written"
+    },
+    {
+      "address": "0x113e4",
+      "name": "createApp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioSetting::createApp",
+      "relative_path": "functions/0x113e4.c",
+      "sha256": "e5f8513e29278280c908adec49a8c63683e923a90635a1e61940e849f0e36ad8",
+      "status": "written"
+    },
+    {
+      "address": "0x11404",
+      "name": "destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioSetting::destroy",
+      "relative_path": "functions/0x11404.c",
+      "sha256": "7204b480c85b20528a708fb8875ea07948d224212a619488da8316941e3ca570",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11410",
+      "name": "destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioSetting::destroy",
+      "relative_path": "functions/0x11410.c",
+      "sha256": "7d8dec0e5676440cee246193c16f65787c2fdbd8343f81cca73acf536467250d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1141c",
+      "name": "destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioSetting::destroy",
+      "relative_path": "functions/0x1141c.c",
+      "sha256": "cb231ee7b22a252b14872d6817dabcf300bbe771273e834e81e17b1ab88c599a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11428",
+      "name": "destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioSetting::destroy",
+      "relative_path": "functions/0x11428.c",
+      "sha256": "a86a6b98206636de1ca3d2428e3c4b1f3100307e4fca010af03353f4f35ffbf8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11434",
+      "name": "destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioTrack::destroy",
+      "relative_path": "functions/0x11434.c",
+      "sha256": "ed9cac831b7468fe07e6dc0511cb4d30a1d86734346a3433bc393202d9bd3662",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11440",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioTrack::create",
+      "relative_path": "functions/0x11440.c",
+      "sha256": "8495139cc6cb84f99608170fa9310fd8e3fa323b1af0092a3957a1a9ad1c6eab",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11724",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "audio::SPAudioTrack::create",
+      "relative_path": "functions/0x11724.c",
+      "sha256": "37fce0889383f180b91fdb59479c16f149016c7f5e93558a757aa81d45a5447f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11ac0",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x11ac0.c",
+      "sha256": "481b3aeb6badbe323cdb57352a4459ec9f03b2a2b96a31e3c830a1f16bcd48b1",
+      "status": "written"
+    }
+  ]
+}

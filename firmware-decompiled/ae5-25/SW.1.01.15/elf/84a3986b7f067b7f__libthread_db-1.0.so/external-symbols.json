@@ -1,0 +1,173 @@
+[
+  {
+    "address": "0x26000",
+    "name": "ps_pdwrite",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ps_pdwrite",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26004",
+    "name": "calloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::calloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26008",
+    "name": "raise",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::raise",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2600c",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26010",
+    "name": "ps_pglobal_lookup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ps_pglobal_lookup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26014",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26018",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2601c",
+    "name": "ps_lsetregs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ps_lsetregs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26020",
+    "name": "ps_getpid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ps_getpid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26024",
+    "name": "ps_lgetfpregs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ps_lgetfpregs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26028",
+    "name": "ps_lsetfpregs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ps_lsetfpregs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2602c",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26030",
+    "name": "ps_lgetregs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ps_lgetregs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26034",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26038",
+    "name": "write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2603c",
+    "name": "ps_pdread",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ps_pdread",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26040",
+    "name": "ps_get_thread_area",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ps_get_thread_area",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26044",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26048",
+    "name": "__assert_fail",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__assert_fail",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 wcslen 的调用。
+// 名称：do_truename
+// 地址：0x248670
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::numpunct<wchar_t>::do_truename() const */
+
+void std::__cxx11::numpunct<wchar_t>::do_truename(void)
+
+{
+  int *in_r0;
+  int in_r1;
+  wchar_t *__s;
+
+  __s = *(wchar_t **)(*(int *)(in_r1 + 8) + 0x14);
+  *in_r0 = (int)(in_r0 + 2);
+  if (__s != (wchar_t *)0x0) {
+    wcslen(__s);
+  }
+  __cxx11::wstring::_M_construct<wchar_t_const*>();
+  return;
+}

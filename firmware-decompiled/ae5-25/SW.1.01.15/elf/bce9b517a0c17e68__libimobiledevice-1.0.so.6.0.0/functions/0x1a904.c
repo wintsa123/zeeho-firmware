@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 名称：afc_remove_path
+// 地址：0x1a904
+// 组件：libimobiledevice-1.0.so.6.0.0
+// 反编译器：Ghidra 12.2
+
+int afc_remove_path(int *param_1,char *param_2)
+
+{
+  size_t sVar1;
+  int iVar2;
+  pthread_mutex_t *__mutex;
+  undefined4 local_1c;
+
+  local_1c = 0;
+  if (((param_2 == (char *)0x0 || param_1 == (int *)0x0) || (param_1[1] == 0)) || (*param_1 == 0)) {
+    return 7;
+  }
+  __mutex = (pthread_mutex_t *)(param_1 + 3);
+  pthread_mutex_lock(__mutex);
+  sVar1 = strlen(param_2);
+  sVar1 = sVar1 + 1;
+  if (((uint)param_1[2] < sVar1) && (iVar2 = FUN_0001a358(param_1 + 1,param_1 + 2,sVar1), iVar2 < 0)
+     ) {
+    iVar2 = 0x1f;
+    pthread_mutex_unlock(__mutex);
+  }
+  else {
+    memcpy((void *)(param_1[1] + 0x28),param_2,sVar1);
+    iVar2 = FUN_0001a294(param_1,0,8,0,sVar1,0,0,&local_1c);
+    if (iVar2 != 0) {
+      pthread_mutex_unlock(__mutex);
+      return 0x20;
+    }
+    iVar2 = FUN_0001a380(param_1,param_1 + 1,0,&local_1c);
+    if (iVar2 == 1) {
+      iVar2 = 0x21;
+    }
+    pthread_mutex_unlock(__mutex);
+  }
+  return iVar2;
+}

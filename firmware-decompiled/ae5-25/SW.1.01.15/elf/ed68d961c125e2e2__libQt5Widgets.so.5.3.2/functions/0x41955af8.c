@@ -1,0 +1,55 @@
+// 功能：功能未能确认；可见对 QAbstractGraphicsShapeItem::pen、QPen::style 的调用。
+// 名称：boundingRect
+// 地址：0x41955af8
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QGraphicsEllipseItem::boundingRect() const */
+
+undefined4 __thiscall QGraphicsEllipseItem::boundingRect(QGraphicsEllipseItem *this)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  float fVar4;
+  undefined4 extraout_s0;
+  undefined4 extraout_s1;
+  undefined4 extraout_s2;
+  undefined4 extraout_s3;
+  QPen aQStack_34 [4];
+  QPen local_30 [16];
+
+  iVar2 = *(int *)(this + 4);
+  puVar3 = (undefined4 *)(iVar2 + 0xc0);
+  iVar1 = FUN_4195f6d2(puVar3);
+  if (iVar1 != 0) {
+    QAbstractGraphicsShapeItem::pen();
+    iVar1 = QPen::style();
+    if (iVar1 == 0) {
+      fVar4 = 0.0;
+    }
+    else {
+      QAbstractGraphicsShapeItem::pen();
+      fVar4 = (float)QPen::widthF();
+      QPen::~QPen(local_30);
+    }
+    QPen::~QPen(aQStack_34);
+    if ((fVar4 == 0.0) && (*(int *)(iVar2 + 0xe4) == 0x1680)) {
+      *puVar3 = *(undefined4 *)(iVar2 + 0xd0);
+      *(undefined4 *)(iVar2 + 0xc4) = *(undefined4 *)(iVar2 + 0xd4);
+      *(undefined4 *)(iVar2 + 200) = *(undefined4 *)(iVar2 + 0xd8);
+      *(undefined4 *)(iVar2 + 0xcc) = *(undefined4 *)(iVar2 + 0xdc);
+    }
+    else {
+      (**(code **)(*(int *)this + 0x10))(local_30,this);
+      QPainterPath::controlPointRect();
+      *(undefined4 *)(iVar2 + 0xc0) = extraout_s0;
+      *(undefined4 *)(iVar2 + 0xc4) = extraout_s1;
+      *(undefined4 *)(iVar2 + 200) = extraout_s2;
+      *(undefined4 *)(iVar2 + 0xcc) = extraout_s3;
+      QPainterPath::~QPainterPath((QPainterPath *)local_30);
+    }
+  }
+  return *puVar3;
+}

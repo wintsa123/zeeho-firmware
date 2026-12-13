@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 rtw_mi_update_iface_status 的调用。
+// 名称：_rtw_p2p_set_role
+// 地址：0x5de38
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void _rtw_p2p_set_role(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+
+  iVar1 = param_1[0xb9];
+  if (iVar1 != param_2) {
+    param_1[0xb9] = param_2;
+    rtw_mi_update_iface_status(*param_1 + 0x18,0,param_3,iVar1,param_4);
+  }
+  return;
+}

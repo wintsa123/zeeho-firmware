@@ -1,0 +1,17 @@
+// 功能：功能未能确认；检查条件 *param_1 != 0。
+// 名称：FUN_00018798
+// 地址：0x18798
+// 组件：device_server
+// 反编译器：Ghidra 12.2
+
+int FUN_00018798(int *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = 0;
+  if (*param_1 != 0) {
+    iVar1 = *(int *)(*param_1 + -0xc);
+  }
+  return iVar1 + -1;
+}

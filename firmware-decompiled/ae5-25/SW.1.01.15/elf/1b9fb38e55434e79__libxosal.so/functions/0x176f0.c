@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 calloc、ioctl 的调用。
+// 名称：hwmem_alloc
+// 地址：0x176f0
+// 组件：libxosal.so
+// 反编译器：Ghidra 12.2
+
+/* hwmem_alloc(unsigned int, int) */
+
+undefined4 * hwmem_alloc(uint param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 *__ptr;
+  int iVar2;
+
+  __ptr = calloc(0xc,1);
+  if (__ptr == (undefined4 *)0x0) {
+    puts("alloc info structure failed");
+  }
+  else {
+    uVar1 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+    iVar2 = ioctl(DAT_0002a210,0xc0244301);
+    if (iVar2 == 0) {
+      *__ptr = 0;
+      __ptr[1] = uVar1;
+      __ptr[2] = param_1;
+    }
+    else {
+      printf("alloc mem(%d) failed\n",param_1);
+      free(__ptr);
+      __ptr = (undefined4 *)0x0;
+    }
+  }
+  return __ptr;
+}

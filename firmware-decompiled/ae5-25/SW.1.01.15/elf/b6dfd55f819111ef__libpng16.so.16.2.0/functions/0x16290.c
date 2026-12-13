@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 VectorSignedToFloat、floor 的调用。
+// 名称：FUN_00016290
+// 地址：0x16290
+// 组件：libpng16.so.16.2.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00016290(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  uint in_fpscr;
+  double dVar2;
+
+  dVar2 = (double)VectorSignedToFloat(param_1,(byte)(in_fpscr >> 0x16) & 3);
+  dVar2 = floor(10000000000.0 / dVar2 + 0.5);
+  if ((2147483647.0 < dVar2) || (dVar2 < -2147483648.0)) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = (undefined4)(longlong)dVar2;
+  }
+  return uVar1;
+}

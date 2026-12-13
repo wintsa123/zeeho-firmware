@@ -1,0 +1,11 @@
+// 功能：功能未能确认。
+// 名称：EVP_PKEY_CTX_get_cb
+// 地址：0x20d358
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+undefined1 * EVP_PKEY_CTX_get_cb(EVP_PKEY_CTX *ctx)
+
+{
+  return *(undefined1 **)(ctx + 0x1c);
+}

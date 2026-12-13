@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见对 is_open、open 的调用。
+// 名称：open
+// 地址：0x26dbdc
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::filebuf::open(char const*, std::_Ios_Openmode) */
+
+filebuf * __thiscall std::filebuf::open(filebuf *this,undefined4 param_1,int param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  __basic_file<char> *this_00;
+  int local_28;
+  int iStack_24;
+
+  this_00 = (__basic_file<char> *)(this + 0x38);
+  iVar1 = __basic_file<char>::is_open(this_00);
+  if (iVar1 == 0) {
+    __basic_file<char>::open(this_00,param_1,param_3,0x1b4);
+    iVar1 = __basic_file<char>::is_open(this_00);
+    if (iVar1 != 0) {
+      _M_allocate_internal_buffer(this);
+      uVar2 = *(undefined4 *)(this + 0x5c);
+      *(int *)(this + 0x40) = param_3;
+      this[0x65] = (filebuf)0x0;
+      this[0x66] = (filebuf)0x0;
+      *(undefined4 *)(this + 0x10) = 0;
+      *(undefined4 *)(this + 0x14) = 0;
+      *(undefined4 *)(this + 0x18) = 0;
+      *(undefined4 *)(this + 4) = uVar2;
+      *(undefined4 *)(this + 8) = uVar2;
+      *(undefined4 *)(this + 0xc) = uVar2;
+      *(undefined4 *)(this + 0x4c) = *(undefined4 *)(this + 0x44);
+      *(undefined4 *)(this + 0x50) = *(undefined4 *)(this + 0x48);
+      *(undefined4 *)(this + 0x54) = *(undefined4 *)(this + 0x44);
+      *(undefined4 *)(this + 0x58) = *(undefined4 *)(this + 0x48);
+      if ((param_3 << 0x1e < 0) &&
+         ((**(code **)(*(int *)this + 0x10))(&local_28,this,0,0,2,param_3),
+         iStack_24 == -1 && local_28 == -1)) {
+        close(this);
+        this = (filebuf *)0x0;
+      }
+      return this;
+    }
+  }
+  return (filebuf *)0x0;
+}

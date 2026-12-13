@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 名称：FUN_00016356
+// 地址：0x16356
+// 组件：libqnmbearer.so
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_00016356(undefined4 *param_1)
+
+{
+  int iVar1;
+  Data *pDVar2;
+  Data *pDVar3;
+  void *pvVar4;
+
+  iVar1 = FUN_00012f9a(*param_1);
+  if (iVar1 == 0) {
+    pDVar3 = (Data *)*param_1;
+    iVar1 = *(int *)(pDVar3 + 8);
+    pDVar2 = pDVar3 + *(int *)(pDVar3 + 0xc) * 4 + 0x10;
+    while (pDVar3 + iVar1 * 4 + 0x10 != pDVar2) {
+      pDVar2 = pDVar2 + -4;
+      pvVar4 = *(void **)pDVar2;
+      if (pvVar4 != (void *)0x0) {
+        FUN_00012fc4(pvVar4);
+        operator_delete(pvVar4);
+      }
+    }
+    QListData::dispose(pDVar3);
+  }
+  return param_1;
+}

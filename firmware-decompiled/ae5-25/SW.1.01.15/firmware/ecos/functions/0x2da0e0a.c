@@ -1,0 +1,30 @@
+// 功能：功能未能确认；调用 FUN_ram_02d1a954、FUN_ram_02e6869e。
+// 名称：FUN_ram_02da0e0a
+// 地址：0x2da0e0a
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02da0e0a(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int unaff_gp;
+  undefined4 local_14;
+
+  if (*(int *)(unaff_gp + -0x1970) == 0) {
+    uVar2 = 0x76;
+  }
+  else {
+    local_14 = 0x80001;
+    iVar1 = FUN_ram_02d1a954(*(int *)(unaff_gp + -0x1970),&local_14,4);
+    if (iVar1 == 0) goto LAB_ram_02da0e5a;
+    uVar2 = 0x71;
+  }
+  FUN_ram_02e6869e("[CallBack] Err: [%s] [%d]\n","dvd_start_ptm_hli_func_",uVar2);
+LAB_ram_02da0e5a:
+  uVar2 = FUN_ram_02d1bb36();
+  FUN_ram_02da39b6(FUN_ram_02da0e0a);
+  FUN_ram_02d1bb26(uVar2);
+  return;
+}

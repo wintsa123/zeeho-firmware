@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 plist_get_node_type、property_list_service_send_xml_plist 的调用。
+// 名称：house_arrest_send_request
+// 地址：0x1ec4c
+// 组件：libimobiledevice-1.0.so.6.0.1
+// 反编译器：Ghidra 12.2
+
+int house_arrest_send_request(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 extraout_r2;
+
+  if (param_1 == (int *)0x0) {
+    return -1;
+  }
+  if (param_2 == 0 || *param_1 == 0) {
+    return -1;
+  }
+  iVar1 = plist_get_node_type(param_2);
+  if (iVar1 != 5) {
+    return -2;
+  }
+  if (param_1[1] != 0) {
+    return -4;
+  }
+  iVar1 = property_list_service_send_xml_plist(*param_1,param_2,extraout_r2,0,param_4);
+  if (3 < iVar1 + 3U) {
+    iVar1 = -0x100;
+  }
+  return iVar1;
+}

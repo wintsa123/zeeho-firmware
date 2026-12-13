@@ -1,0 +1,16 @@
+// 功能：功能未能确认。
+// 名称：operator.cast.to.void*
+// 地址：0x297f00
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wios::operator void*() const */
+
+void * __thiscall std::wios::operator_cast_to_void_(wios *this)
+
+{
+  if ((*(uint *)(this + 0x14) & 5) != 0) {
+    this = (wios *)0x0;
+  }
+  return this;
+}

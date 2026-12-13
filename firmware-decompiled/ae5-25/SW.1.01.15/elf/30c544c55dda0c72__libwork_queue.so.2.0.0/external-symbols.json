@@ -1,0 +1,353 @@
+[
+  {
+    "address": "0x24000",
+    "name": "incStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libutils.so::android::RefBase::incStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24004",
+    "name": "operator.new[]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new[]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24008",
+    "name": "__cxa_begin_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2400c",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24010",
+    "name": "pthread_attr_setschedpolicy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_attr_setschedpolicy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24014",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24018",
+    "name": "sched_yield",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sched_yield",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2401c",
+    "name": "__throw_length_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_length_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24020",
+    "name": "sem_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sem_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24024",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24028",
+    "name": "sem_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sem_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2402c",
+    "name": "pthread_attr_setschedparam",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_attr_setschedparam",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24030",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24034",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24038",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2403c",
+    "name": "__android_log_print",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__android_log_print",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24040",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24044",
+    "name": "pthread_mutex_unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24048",
+    "name": "pthread_setschedparam",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_setschedparam",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2404c",
+    "name": "pthread_mutex_lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24050",
+    "name": "pthread_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24054",
+    "name": "decStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libutils.so::android::RefBase::decStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24058",
+    "name": "__throw_bad_alloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_bad_alloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2405c",
+    "name": "sem_post",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sem_post",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24060",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24064",
+    "name": "pthread_mutex_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24068",
+    "name": "__cxa_end_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24070",
+    "name": "pthread_attr_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_attr_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24074",
+    "name": "memmove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memmove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24078",
+    "name": "prctl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::prctl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2407c",
+    "name": "pthread_attr_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_attr_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24080",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24084",
+    "name": "__cxa_rethrow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24088",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2408c",
+    "name": "__aeabi_unwind_cpp_pr1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24090",
+    "name": "operator.delete[]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete[]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24094",
+    "name": "sem_wait",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sem_wait",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2409c",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x240a0",
+    "name": "pthread_join",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_join",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

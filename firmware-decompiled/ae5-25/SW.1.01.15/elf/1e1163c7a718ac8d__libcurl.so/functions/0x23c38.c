@@ -1,0 +1,21 @@
+// 功能：功能未能确认；函数体调用了 FUN_00037f34。
+// 名称：FUN_00023c38
+// 地址：0x23c38
+// 组件：libcurl.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00023c38(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  iVar1 = FUN_00037f34();
+  if (iVar1 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = 0x1b;
+  }
+  return uVar2;
+}

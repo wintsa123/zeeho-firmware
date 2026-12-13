@@ -1,0 +1,14 @@
+// 功能：功能未能确认；调用 FUN_ram_02e6c14e。
+// 名称：FUN_ram_02d4c4c6
+// 地址：0x2d4c4c6
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02d4c4c6(undefined4 param_1)
+
+{
+  int unaff_gp;
+
+  FUN_ram_02e6c14e(param_1,unaff_gp + 0x7a64,0x14);
+  return;
+}

@@ -1,0 +1,593 @@
+{
+  "target_sha256": "0665533e39217d1ae0e0e40699e48fb20623a6c2822732049404b8bf94f0b6b8",
+  "input_sha256": "0665533e39217d1ae0e0e40699e48fb20623a6c2822732049404b8bf94f0b6b8",
+  "component": "libservo_atapi.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 59,
+    "external": 14,
+    "entries": 73,
+    "functions": 59,
+    "unconfirmed": 32,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "7dbc8869ffd36a280b96a21c953d882c251587a83d9a9a8e1c6e61da8fd1cbd0",
+  "functions": [
+    {
+      "address": "0x10c2c",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10c2c.c",
+      "sha256": "6f491aa0726794fd76ed4e4ea1efb024c850af29e519df743c88112301f809e8",
+      "status": "written"
+    },
+    {
+      "address": "0x10c4c",
+      "name": "atapiReadToc",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10c4c.c",
+      "sha256": "672628dbbd2f4be89edbc3c62a561d88f3264c764b32d3655cf430461b7bb95c",
+      "status": "written"
+    },
+    {
+      "address": "0x10c64",
+      "name": "atapiInitRequest",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10c64.c",
+      "sha256": "792d6446896e4f68ce7c88bde52b7bb54a66e46e8280f7f0d6a97a73329053fd",
+      "status": "written"
+    },
+    {
+      "address": "0x10c74",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x10c74.c",
+      "sha256": "4f93cf1082c6112d2d951855d9764adf4a86cb2e83523785f8a60fed4165ec89",
+      "status": "written"
+    },
+    {
+      "address": "0x10c80",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x10c80.c",
+      "sha256": "d112cfb517e2b7a9422c1d57af11286dcb0e2de05ea0d4ba1c2ebb8cf73498d8",
+      "status": "written"
+    },
+    {
+      "address": "0x10c8c",
+      "name": "access",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::access",
+      "relative_path": "functions/0x10c8c.c",
+      "sha256": "fd4ca8528b405ea1988d9295fe9b4b5194fdc11d2c73c05fe6df3732f9e4c216",
+      "status": "written"
+    },
+    {
+      "address": "0x10c98",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x10c98.c",
+      "sha256": "c251041691be09a6fa9f0186a3a28820c661027e7eff10a23234d5f82b972087",
+      "status": "written"
+    },
+    {
+      "address": "0x10ca4",
+      "name": "atapiReportKey",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10ca4.c",
+      "sha256": "d74ebd99777c62929a616935a7e15eb7b8278837e0bd348d44ea4195c85a4570",
+      "status": "written"
+    },
+    {
+      "address": "0x10cb0",
+      "name": "ioctl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ioctl",
+      "relative_path": "functions/0x10cb0.c",
+      "sha256": "272b8b12e43ac59224902a15fc923210216e658c54bfad2b1240cf644d638245",
+      "status": "written"
+    },
+    {
+      "address": "0x10cbc",
+      "name": "getODDdrv_fd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10cbc.c",
+      "sha256": "3b31f575799a04c5fa4f25e0e539a9cd7e5e6ba0cbe78a140366f1f4df7af4fc",
+      "status": "written"
+    },
+    {
+      "address": "0x10cc8",
+      "name": "closeODDdrv_fd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10cc8.c",
+      "sha256": "2305ba471d7935f80fca0ade5220ea72749353bc84da8b7c4f325941e5bc43b4",
+      "status": "written"
+    },
+    {
+      "address": "0x10cd8",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x10cd8.c",
+      "sha256": "3b0db8dbc60023d3f4798c7416335c469733d4871c911d50fc5f7c98bfd1b834",
+      "status": "written"
+    },
+    {
+      "address": "0x10ce4",
+      "name": "open64",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::open64",
+      "relative_path": "functions/0x10ce4.c",
+      "sha256": "52d0a8b46c420b390b35dcc8d7046dd3607e86dec58bd08e9dbe0f1e20ab36db",
+      "status": "written"
+    },
+    {
+      "address": "0x10cf0",
+      "name": "close",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::close",
+      "relative_path": "functions/0x10cf0.c",
+      "sha256": "b71b5f8f7ae18accc42ba7c89e14a2f08dcf806b2c729f627ced23b7871321db",
+      "status": "written"
+    },
+    {
+      "address": "0x10cfc",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x10cfc.c",
+      "sha256": "547419f6b012cb0edd07375e11a918dcd1ef54d2c13c2119943b26123676215d",
+      "status": "written"
+    },
+    {
+      "address": "0x10d08",
+      "name": "atapiSendKey",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10d08.c",
+      "sha256": "40d83c837e7be0419505674c17b8511565eb20116a00dc3227c1237b5e94df24",
+      "status": "written"
+    },
+    {
+      "address": "0x10d14",
+      "name": "atapiReadDiscStruct",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10d14.c",
+      "sha256": "eb92079726e99b01f39d0ffb9506560223263bc9afaa4b5da6260a2cc1753f26",
+      "status": "written"
+    },
+    {
+      "address": "0x10d20",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x10d20.c",
+      "sha256": "9e92b39496c376106dfc9ec7a831b1acca780fcb09241c332099e08e0c0f599a",
+      "status": "written"
+    },
+    {
+      "address": "0x10d2c",
+      "name": "sprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sprintf",
+      "relative_path": "functions/0x10d2c.c",
+      "sha256": "1c5fe7a1b747ed698aa09cda2cacbfff57fad6c7efbb567bf085c870b1c4dc81",
+      "status": "written"
+    },
+    {
+      "address": "0x10d38",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10d38.c",
+      "sha256": "0657cff2e0db19fe80c3b3b76e209f967ebacb644ecfdff6fee6759a356293a5",
+      "status": "written"
+    },
+    {
+      "address": "0x10d5c",
+      "name": "FUN_00010d5c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d5c.c",
+      "sha256": "72eeeca534c2b480c62801b6c8511f94b5de56a9cf93bb705a4ba65b8d4471b5",
+      "status": "written"
+    },
+    {
+      "address": "0x10d88",
+      "name": "FUN_00010d88",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d88.c",
+      "sha256": "15f90a86884589cc7b0d6234a58eaa15623928bd65a83e00eee51b22ed279209",
+      "status": "written"
+    },
+    {
+      "address": "0x10dbc",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10dbc.c",
+      "sha256": "b1b643bf9cbf1f42a818e4d9a126ac02120d584adb78b0063f0b08860e8f36ac",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10dfc",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10dfc.c",
+      "sha256": "ad8ecc9cd85b22050b358dc2e1ed9b1865aafd5165f0d71cc5a5e6f9d94b6e5d",
+      "status": "written"
+    },
+    {
+      "address": "0x10e00",
+      "name": "getODDdrv_fd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10e00.c",
+      "sha256": "3a477afd8b4990eb6e58aaef55d5e5aa3dc3bfff4cab94a0e84e2ba653547269",
+      "status": "written"
+    },
+    {
+      "address": "0x10e70",
+      "name": "closeODDdrv_fd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10e70.c",
+      "sha256": "8e0a79733e7490c281fa7a35df2371fbe33469eeb51ca0d51e88d79445b770c3",
+      "status": "written"
+    },
+    {
+      "address": "0x10e94",
+      "name": "atapiCheckSrDeviceNodeExist",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10e94.c",
+      "sha256": "850e2e73cfc9abb5a127d93beae92c6145102366d1e1c9cb16d21056dc30612d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10f08",
+      "name": "atapiInitRequest",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10f08.c",
+      "sha256": "e622b8fbd7f3b2ad35501a21c3c07417ae117c732948fe641b0952ae02cef2ed",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10f68",
+      "name": "atapiReadDiscStruct",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10f68.c",
+      "sha256": "1d6effedfe8bc95bd492b32d0bc9cd91bfa4ed55c69f92df986fc47ba7de1bfb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11004",
+      "name": "atapiReportKey",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11004.c",
+      "sha256": "d8603784c77ce5f602a4e9b41984466609dacd2886ea71c086a34cd4729ab948",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x110a8",
+      "name": "atapiSendKey",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x110a8.c",
+      "sha256": "ec73f4164091b8f11bc2b1df309816a166b189f7e67dbf5bf18d9c0a3e6886f6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11134",
+      "name": "ioctl_ReadCopyright",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11134.c",
+      "sha256": "f08167d256266b2dd477bff9e50e640bae4865cebb4eb480ebc1b1a08ff32b49",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11164",
+      "name": "ioctl_ReadDiscKey",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11164.c",
+      "sha256": "4ff37d82bff2b766e28a38852f5799358d767da203670f5d358c68c1d96e0a72",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1119c",
+      "name": "ioctl_ReadTitleKey",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1119c.c",
+      "sha256": "4ba5ac411f35dff6b2d8877798419a168e563669bc2dc1095d053f6675a6eeda",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x111d4",
+      "name": "ioctl_ReportAgid",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x111d4.c",
+      "sha256": "b6d02b2a22b9c114eb19987ea7d20b17b8ff53b1d566f146da6d38922a3410c5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11202",
+      "name": "ioctl_ReportChallenge",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11202.c",
+      "sha256": "8f6cc3afcaa67779367fc821de2b3d0a7482620a2731189f7d0325708e95bbbc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1123a",
+      "name": "ioctl_ReportASF",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1123a.c",
+      "sha256": "d429d2bf2e03d659b9de63aae1186d27c253ca4164ddc879cfabac169087c003",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11268",
+      "name": "ioctl_ReportKey1",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11268.c",
+      "sha256": "b54ce23be6f90e8048ad5ed8449cd93fd73f7a976156e995b910b6839793ead0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x112a0",
+      "name": "ioctl_InvalidateAgid",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x112a0.c",
+      "sha256": "4c98367a3ad9e10f4dbd145a9e3e95821119ecc18a52b415010e8e64bd1089f7",
+      "status": "written"
+    },
+    {
+      "address": "0x112c0",
+      "name": "ioctl_SendChallenge",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x112c0.c",
+      "sha256": "dcbba69786529b2093da9c53232ac4bc4ec16d7fc6f838f09be67a5addb31089",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x112fc",
+      "name": "ioctl_SendKey2",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x112fc.c",
+      "sha256": "a8d5b6356bc45f7d1fcd255b230f994a13e4a248a47b7c96ca88632ff4dfa137",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11338",
+      "name": "ioctl_ReportRPC",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11338.c",
+      "sha256": "da13fdf24f9f9fdb54543d13279477d1f7e2e0d336532bdcc0dc5ae211a10667",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11372",
+      "name": "ioctl_SendRPC",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11372.c",
+      "sha256": "5d9e2f20dc51f0ab864a3d626a9a26c1b8325de760ad605926a34396b32bb08d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1139c",
+      "name": "atapiRead10",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1139c.c",
+      "sha256": "ea3b8afd80fbdaf75dae019c4a7659d878de0ab025bfee982271bce793a2103a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1141c",
+      "name": "atapiInquiryCommand",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1141c.c",
+      "sha256": "216f38151121be7a18c1bf25e5d6155b7a15df86bba3bb4e5787f56472858356",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1148c",
+      "name": "atapiStartStopUnit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1148c.c",
+      "sha256": "0d08bb1e8dd2626607ce3afd145a884a8b5daa1f76d745afd84c3fd8230d6bf6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11538",
+      "name": "atapiTestUnitReady",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11538.c",
+      "sha256": "9b84824d460d0a4be65e04b78ab92ff9642aaa6e6f0ee503b022e5b2a6e663ea",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x115a4",
+      "name": "atapiRequestSense",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x115a4.c",
+      "sha256": "35fbd4cce1841faaf6b287dfc64870849cf77426818426e623eb19fb6e4a384b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x115f8",
+      "name": "atapiSetCdSpeed",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x115f8.c",
+      "sha256": "a163925d9d5cbf28a32be33726da0d56e0fc98e5e453c7e8f8794dc13a321154",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1166c",
+      "name": "atapiRead12",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1166c.c",
+      "sha256": "dd9c289cea95b1f94ebb993b8bc9757792d2360b78e8a1e306e72a015b5a9118",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x116f4",
+      "name": "atapiGetConfiguration",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x116f4.c",
+      "sha256": "0b9198c9dc3253553150f85653b8772594bc2e0858dcde5def003fb9ea09e33c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11780",
+      "name": "atapiMechanismStatus",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11780.c",
+      "sha256": "138745462e4a96f3ad33b6889ca26da1943a920ff7dbf2a171872dd7244acaf1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11814",
+      "name": "atapiReadToc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11814.c",
+      "sha256": "85f3550bb22c333836afa5b1108653846bb6ddae3c9cd222e21c2061d5aebb8e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x118a4",
+      "name": "atapiReadCapacity",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x118a4.c",
+      "sha256": "d8711e2474ab03c7553ddfafdd091000d781641cf9247200361e4c673f89c63e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11910",
+      "name": "atapiReadCd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11910.c",
+      "sha256": "2ed817c46fb57ce422e1f56dcc977a66fc52d7f25cef6b4fb4ab68ddde73c1e9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x119d0",
+      "name": "atapiPreventAllowMediumRemoval",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x119d0.c",
+      "sha256": "9e98ce4b524b450ae224e1bb8482e050c1d6d763d876b22784713cdbc3dc453e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11a4c",
+      "name": "atapiReportBusKey",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11a4c.c",
+      "sha256": "bcf0d6be12109bc6b689b8548c96af09b0b703a3266ee17906a6d7bc951c0e6d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11ac4",
+      "name": "atapi_read_toc_info",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11ac4.c",
+      "sha256": "7d05a6baa862f686888c9639281b64cc117843eb2bf820b02e7c7c204acb02dd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11d60",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x11d60.c",
+      "sha256": "1c08ba6b6db60af6c4aff96fd6a1f16999ddebc74a26df8cef35b403cfdab674",
+      "status": "written"
+    }
+  ]
+}

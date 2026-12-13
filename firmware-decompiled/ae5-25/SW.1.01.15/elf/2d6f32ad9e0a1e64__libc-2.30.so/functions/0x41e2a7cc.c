@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 名称：pututline
+// 地址：0x41e2a7cc
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+undefined4 pututline(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  bool bVar3;
+
+  do {
+    ExclusiveAccess(0x41e64768);
+    bVar3 = DAT_41e64768 == 0;
+    if (!bVar3) goto LAB_41e2a7ec;
+    bVar3 = (bool)hasExclusiveAccess(0x41e64768);
+  } while (!bVar3);
+  DAT_41e64768 = 1;
+  DataMemoryBarrier(0x1b);
+  bVar3 = true;
+LAB_41e2a7ec:
+  if (!bVar3) {
+    FUN_41dc3328(&DAT_41e64768);
+  }
+  uVar2 = (**(code **)(DAT_41e620c8 + 0x10))(param_1);
+  iVar1 = DAT_41e64768;
+  DataMemoryBarrier(0x1b);
+  do {
+    ExclusiveAccess(0x41e64768);
+    bVar3 = (bool)hasExclusiveAccess(0x41e64768);
+  } while (!bVar3);
+  DAT_41e64768 = 0;
+  if (iVar1 < 2) {
+    return uVar2;
+  }
+  FUN_41e2a6e4();
+  return uVar2;
+}

@@ -1,0 +1,15 @@
+// 功能：功能未能确认；函数体调用了 FUN_0003c092。
+// 名称：rtw_mi_scan_abort
+// 地址：0x3ce2e
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_mi_scan_abort(undefined4 param_1,undefined1 param_2)
+
+{
+  undefined1 local_9 [5];
+
+  local_9[0] = param_2;
+  FUN_0003c092(param_1,0,local_9,_rtw_mi_scan_abort);
+  return;
+}

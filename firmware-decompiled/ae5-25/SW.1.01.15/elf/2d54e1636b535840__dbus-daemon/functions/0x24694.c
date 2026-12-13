@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 2 处的操作。
+// 名称：FUN_00024694
+// 地址：0x24694
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+void FUN_00024694(ushort *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  param_1[0] = 0;
+  param_1[1] = 0;
+  *(undefined4 *)(param_1 + 2) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  *(undefined4 *)(param_1 + 4) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  *(undefined4 *)(param_1 + 6) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  param_1[6] = 0;
+  param_1[7] = 0;
+  *(undefined4 *)(param_1 + 8) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  *(undefined4 *)(param_1 + 10) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  *(undefined4 *)(param_1 + 0xc) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  param_1[6] = 0;
+  param_1[7] = 0;
+  param_1[8] = 0xffff;
+  param_1[9] = 0x7fff;
+  *(undefined **)(param_1 + 10) = &DAT_00058c98;
+  *(undefined4 *)(param_1 + 2) = param_2;
+  *(undefined4 *)(param_1 + 4) = param_3;
+  *param_1 = *param_1 & 0xfe00 | 0x6c;
+  return;
+}

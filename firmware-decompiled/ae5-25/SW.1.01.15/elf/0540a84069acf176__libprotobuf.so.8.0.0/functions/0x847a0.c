@@ -1,0 +1,51 @@
+// 功能：功能未能确认；可见对 ExtensionSet::SetFloat 的调用。
+// 名称：SetFloat
+// 地址：0x847a0
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::internal::GeneratedMessageReflection::SetFloat(google::protobuf::Message*,
+   google::protobuf::FieldDescriptor const*, float) const */
+
+void __thiscall
+google::protobuf::internal::GeneratedMessageReflection::SetFloat
+          (GeneratedMessageReflection *this,Message *param_1,FieldDescriptor *param_2,float param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+
+  if (*(int *)(this + 4) != *(int *)(param_2 + 0x24)) {
+    FUN_00083f14(*(int *)(this + 4),param_2,"SetFloat","Field does not match message type.");
+  }
+  if (*(int *)(param_2 + 0x1c) == 3) {
+    FUN_00083f14(*(undefined4 *)(this + 4),param_2,"SetFloat",
+                 "Field is repeated; the method requires a singular field.");
+  }
+  if (*(int *)(FieldDescriptor::kTypeToCppTypeMap + *(int *)(param_2 + 0x18) * 4) != 6) {
+    FUN_00084040(*(undefined4 *)(this + 4),param_2,"SetFloat",6);
+  }
+  if (param_2[0x20] != (FieldDescriptor)0x0) {
+    ExtensionSet::SetFloat
+              ((ExtensionSet *)(param_1 + *(int *)(this + 0x18)),*(int *)(param_2 + 0x14),
+               (uchar)param_2[0x18],param_3,param_2);
+    return;
+  }
+  iVar2 = (int)param_2 - *(int *)(*(int *)(param_2 + 0x24) + 0x1c);
+  iVar3 = iVar2 >> 3;
+  uVar4 = iVar3 * 0x38e38e39;
+  uVar1 = uVar4 + 0x1f & (int)uVar4 >> 0x20;
+  if ((iVar2 >> 2 & 1U) == 0) {
+    uVar1 = uVar4;
+  }
+  uVar4 = uVar4 & 0x1f;
+  if (-1 < iVar3 * -0x38e38e39) {
+    uVar4 = -(iVar3 * -0x38e38e39 & 0x1fU);
+  }
+  iVar2 = *(int *)(this + 0x10) + ((int)uVar1 >> 5) * 4;
+  *(float *)(param_1 + *(int *)(*(int *)(this + 0xc) + iVar3 * -0x1c71c71c)) = param_3;
+  *(uint *)(param_1 + iVar2) = *(uint *)(param_1 + iVar2) | 1 << (uVar4 & 0xff);
+  return;
+}

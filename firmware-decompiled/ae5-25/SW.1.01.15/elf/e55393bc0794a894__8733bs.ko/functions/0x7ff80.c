@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 __memzero、cfg80211_scan_done 的调用。
+// 名称：rtw_cfg80211_indicate_scan_done
+// 地址：0x7ff80
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_cfg80211_indicate_scan_done(int param_1,undefined1 param_2)
+
+{
+  int iVar1;
+  undefined1 auStack_20 [14];
+  undefined1 local_12;
+
+  __memzero(auStack_20,0x10);
+  *(int *)(((uint)auStack_20 & 0xffffe000) + 4) =
+       *(int *)(((uint)auStack_20 & 0xffffe000) + 4) + 0x200;
+  iVar1 = *(int *)(param_1 + 0x46ec);
+  local_12 = param_2;
+  if (iVar1 != 0) {
+    if (*(int *)(iVar1 + 0x44) == **(int **)(param_1 + 0x46e0)) {
+      cfg80211_scan_done(iVar1,auStack_20);
+    }
+    else if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: error wiphy compare\n",&_LC1,&_LC1);
+    }
+    *(undefined4 *)(param_1 + 0x46ec) = 0;
+  }
+  __local_bh_enable_ip(0x7ffd2,0x200);
+  return;
+}

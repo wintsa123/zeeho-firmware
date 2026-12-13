@@ -1,0 +1,14 @@
+// 功能：Value：按下标访问元素。
+// 名称：operator[]
+// 地址：0x17bee8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* Json::Value::operator[](Json::StaticString const&) */
+
+void __thiscall Json::Value::operator[](Value *this,StaticString *param_1)
+
+{
+  (*(code *)&LAB_000e88e4)(this,*(undefined4 *)param_1);
+  return;
+}

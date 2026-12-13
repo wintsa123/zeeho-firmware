@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 ios::clear 的调用。
+// 名称：_M_write
+// 地址：0x284aac
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::ostream::_M_write(char const*, int) */
+
+void __thiscall std::ostream::_M_write(ostream *this,char *param_1,int param_2)
+
+{
+  int iVar1;
+
+  iVar1 = (**(code **)(**(int **)(this + *(int *)(*(int *)this + -0xc) + 0x78) + 0x30))();
+  if (param_2 == iVar1) {
+    return;
+  }
+  ios::clear((ios *)(this + *(int *)(*(int *)this + -0xc)),
+             *(uint *)((ios *)(this + *(int *)(*(int *)this + -0xc)) + 0x14) | 1);
+  return;
+}

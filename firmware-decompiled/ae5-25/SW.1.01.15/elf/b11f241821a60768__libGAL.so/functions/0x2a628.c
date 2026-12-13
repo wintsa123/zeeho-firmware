@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x838 处的操作。
+// 名称：FUN_0002a628
+// 地址：0x2a628
+// 组件：libGAL.so
+// 反编译器：Ghidra 12.2
+
+void FUN_0002a628(int param_1,int param_2)
+
+{
+  DAT_00055548 = DAT_00055548 + 1;
+  if ((param_2 != 0) && (*(int *)(param_1 + 0x834) != 0)) {
+    *(undefined4 *)(param_1 + 0x838) = 0;
+    if (*(int *)(param_1 + 0x83c) != 0) {
+      FUN_0002995c();
+    }
+  }
+  *(undefined4 *)(param_1 + 0x834) = 0;
+  *(undefined4 *)(param_1 + 0x83c) = 0;
+  *(undefined4 *)(param_1 + 0x838) = 0;
+  DAT_00055548 = DAT_00055548 + 1;
+  return;
+}

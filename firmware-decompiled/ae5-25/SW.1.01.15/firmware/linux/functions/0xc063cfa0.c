@@ -1,0 +1,13 @@
+// 功能：功能未能确认。
+// 名称：eth_header_cache_update
+// 地址：0xc063cfa0
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void eth_header_cache_update(int param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  *(undefined4 *)(param_1 + 10) = *param_3;
+  *(undefined2 *)(param_1 + 0xe) = *(undefined2 *)(param_3 + 1);
+  return;
+}

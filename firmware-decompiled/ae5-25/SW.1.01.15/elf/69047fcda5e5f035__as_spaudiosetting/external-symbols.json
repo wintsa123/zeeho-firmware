@@ -1,0 +1,443 @@
+[
+  {
+    "address": "0x2f000",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f004",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f018",
+    "name": "__aeabi_unwind_cpp_pr1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f01c",
+    "name": "malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f020",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f024",
+    "name": "gettimeofday",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gettimeofday",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f028",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f02c",
+    "name": "initCheck",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientVersionSetting::initCheck",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f030",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f034",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f038",
+    "name": "backtrace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::backtrace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f03c",
+    "name": "sigaction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sigaction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f040",
+    "name": "__libc_start_main",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__libc_start_main",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f044",
+    "name": "strcasecmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcasecmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f048",
+    "name": "backtrace_symbols",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::backtrace_symbols",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f04c",
+    "name": "perror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::perror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f050",
+    "name": "createVolume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createVolume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f054",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f058",
+    "name": "fprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f05c",
+    "name": "abort",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::abort",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f060",
+    "name": "createMixer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createMixer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f064",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f068",
+    "name": "addDumpInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::AudioAutoDump::addDumpInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f06c",
+    "name": "strtoll",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtoll",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f070",
+    "name": "settimeofday",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::settimeofday",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f074",
+    "name": "exit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::exit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f078",
+    "name": "strtod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f07c",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f080",
+    "name": "clearDumpInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::AudioAutoDump::clearDumpInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f084",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f088",
+    "name": "strncpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strncpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f08c",
+    "name": "usleep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usleep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f090",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f094",
+    "name": "__aeabi_uidiv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_uidiv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f098",
+    "name": "strtof",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtof",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f09c",
+    "name": "createApp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createApp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0a0",
+    "name": "strncmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strncmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0a4",
+    "name": "fputc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fputc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0a8",
+    "name": "createSource",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createSource",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0ac",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0b0",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0b4",
+    "name": "strtol",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtol",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0b8",
+    "name": "removeDumpInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::AudioAutoDump::removeDumpInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0bc",
+    "name": "__aeabi_ldivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_ldivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0c0",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0c4",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0c8",
+    "name": "ctreateAudioCtrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::AudioCreator::ctreateAudioCtrl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0cc",
+    "name": "ClientVersionSetting",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientVersionSetting::ClientVersionSetting",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0d0",
+    "name": "fwrite",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fwrite",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

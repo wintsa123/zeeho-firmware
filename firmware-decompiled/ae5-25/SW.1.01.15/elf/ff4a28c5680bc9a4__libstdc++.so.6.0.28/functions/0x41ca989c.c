@@ -1,0 +1,205 @@
+// 功能：构造 Init 对象。
+// 名称：Init
+// 地址：0x41ca989c
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x41ca98dc) */
+/* WARNING: Removing unreachable block (ram,0x41ca9c5c) */
+/* std::ios_base::Init::Init() */
+
+Init * __thiscall std::ios_base::Init::Init(Init *this)
+
+{
+  bool bVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  int iVar4;
+  int iVar5;
+
+  iVar5 = _S_refcount;
+  DataMemoryBarrier(0x1b);
+  do {
+    ExclusiveAccess(&_S_refcount);
+    iVar4 = _S_refcount + 1;
+    bVar1 = (bool)hasExclusiveAccess(&_S_refcount);
+  } while (!bVar1);
+  _S_refcount = iVar4;
+  DataMemoryBarrier(0x1b);
+  if (iVar5 != 0) {
+    return this;
+  }
+  _S_synced_with_stdio = 1;
+  uVar2 = stdout;
+  DAT_41d693bc = &PTR__streambuf_41d669ac;
+  DAT_41d693c0 = iVar5;
+  DAT_41d693c4 = iVar5;
+  DAT_41d693c8 = iVar5;
+  DAT_41d693cc = iVar5;
+  DAT_41d693d0 = iVar5;
+  DAT_41d693d4 = iVar5;
+  locale::locale((locale *)&DAT_41d693d8);
+  DAT_41d693e0 = 0xffffffff;
+  DAT_41d693bc = &PTR__stdio_sync_filebuf_41d65810;
+  uVar3 = stdin;
+  DAT_41d6936c = &PTR__streambuf_41d669ac;
+  DAT_41d69370 = iVar5;
+  DAT_41d69374 = iVar5;
+  DAT_41d69378 = iVar5;
+  DAT_41d6937c = iVar5;
+  DAT_41d69380 = iVar5;
+  DAT_41d69384 = iVar5;
+  DAT_41d693dc = uVar2;
+  locale::locale((locale *)&DAT_41d69388);
+  DAT_41d69390 = 0xffffffff;
+  DAT_41d6936c = &PTR__stdio_sync_filebuf_41d65810;
+  DAT_41d69394 = &PTR__streambuf_41d669ac;
+  uVar2 = stderr;
+  DAT_41d6938c = uVar3;
+  DAT_41d69398 = iVar5;
+  DAT_41d6939c = iVar5;
+  DAT_41d693a0 = iVar5;
+  DAT_41d693a4 = iVar5;
+  DAT_41d693a8 = iVar5;
+  DAT_41d693ac = iVar5;
+  locale::locale((locale *)&DAT_41d693b0);
+  DAT_41d693b8 = 0xffffffff;
+  DAT_41d69394 = &PTR__stdio_sync_filebuf_41d65810;
+  DAT_41d693b4 = uVar2;
+  ios_base((ios_base *)(cout + 4));
+  cout._116_4_ = iVar5;
+  cout._120_2_ = 0;
+  cout._124_4_ = iVar5;
+  cout._128_4_ = iVar5;
+  cout._132_4_ = iVar5;
+  cout._136_4_ = iVar5;
+  cout._0_4_ = 0x41d664e8;
+  cout._4_4_ = 0x41d664fc;
+  ios::init((ios *)(cout + 4),(streambuf *)&DAT_41d693bc);
+  ios_base((ios_base *)(cin + 8));
+  cin._120_4_ = 0;
+  cin._124_2_ = 0;
+  cin._128_4_ = 0;
+  cin._132_4_ = 0;
+  cin._136_4_ = 0;
+  cin._140_4_ = 0;
+  cin._4_4_ = 0;
+  cin._0_4_ = 0x41d65f54;
+  cin._8_4_ = 0x41d65f68;
+  ios::init((ios *)(cin + 8),(streambuf *)&DAT_41d6936c);
+  ios_base((ios_base *)(cerr + 4));
+  cerr._0_4_ = 0x41d664e8;
+  cerr._4_4_ = 0x41d664fc;
+  cerr._116_4_ = 0;
+  cerr._120_2_ = 0;
+  cerr._124_4_ = 0;
+  cerr._128_4_ = 0;
+  cerr._132_4_ = 0;
+  cerr._136_4_ = 0;
+  ios::init((ios *)(cerr + 4),(streambuf *)&DAT_41d69394);
+  ios_base((ios_base *)(clog + 4));
+  clog._0_4_ = 0x41d664e8;
+  clog._4_4_ = 0x41d664fc;
+  clog._116_4_ = 0;
+  clog._120_2_ = 0;
+  clog._124_4_ = 0;
+  clog._128_4_ = 0;
+  clog._132_4_ = 0;
+  clog._136_4_ = 0;
+  ios::init((ios *)(clog + 4),(streambuf *)&DAT_41d69394);
+  cerr._16_4_ = cerr._16_4_ | 0x2000;
+  cin._120_4_ = cout;
+  cerr._116_4_ = cout;
+  uVar2 = stdout;
+  DAT_41d6943c = 0;
+  DAT_41d69440 = 0;
+  DAT_41d69444 = 0;
+  DAT_41d69448 = 0;
+  DAT_41d69434 = &PTR__wstreambuf_41d669ec;
+  DAT_41d69438 = 0;
+  DAT_41d6944c = 0;
+  locale::locale((locale *)&DAT_41d69450);
+  uVar3 = stdin;
+  DAT_41d693e4 = &PTR__wstreambuf_41d669ec;
+  DAT_41d69434 = &PTR__stdio_sync_filebuf_41d65850;
+  DAT_41d693e8 = 0;
+  DAT_41d693ec = 0;
+  DAT_41d693f0 = 0;
+  DAT_41d693f4 = 0;
+  DAT_41d693f8 = 0;
+  DAT_41d693fc = 0;
+  DAT_41d69458 = 0xffffffff;
+  DAT_41d69454 = uVar2;
+  locale::locale((locale *)&DAT_41d69400);
+  uVar2 = stderr;
+  DAT_41d693e4 = &PTR__stdio_sync_filebuf_41d65850;
+  DAT_41d69408 = 0xffffffff;
+  DAT_41d6940c = &PTR__wstreambuf_41d669ec;
+  DAT_41d69410 = 0;
+  DAT_41d69414 = 0;
+  DAT_41d69418 = 0;
+  DAT_41d6941c = 0;
+  DAT_41d69420 = 0;
+  DAT_41d69424 = 0;
+  DAT_41d69404 = uVar3;
+  locale::locale((locale *)&DAT_41d69428);
+  DAT_41d6942c = uVar2;
+  DAT_41d69430 = 0xffffffff;
+  DAT_41d6940c = &PTR__stdio_sync_filebuf_41d65850;
+  ios_base((ios_base *)(wcout + 4));
+  wcout._116_4_ = 0;
+  wcout._120_4_ = 0;
+  wcout[0x7c] = 0;
+  wcout._128_4_ = 0;
+  wcout._132_4_ = 0;
+  wcout._136_4_ = 0;
+  wcout._140_4_ = 0;
+  wcout._0_4_ = 0x41d66518;
+  wcout._4_4_ = 0x41d6652c;
+  wios::init((wios *)(wcout + 4),(wstreambuf *)&DAT_41d69434);
+  ios_base((ios_base *)(wcin + 8));
+  wcin._120_4_ = 0;
+  wcin._124_4_ = 0;
+  wcin[0x80] = 0;
+  wcin._132_4_ = 0;
+  wcin._136_4_ = 0;
+  wcin._140_4_ = 0;
+  wcin._144_4_ = 0;
+  wcin._4_4_ = 0;
+  wcin._0_4_ = 0x41d65f84;
+  wcin._8_4_ = 0x41d65f98;
+  wios::init((wios *)(wcin + 8),(wstreambuf *)&DAT_41d693e4);
+  ios_base((ios_base *)(wcerr + 4));
+  wcerr._0_4_ = 0x41d66518;
+  wcerr._4_4_ = 0x41d6652c;
+  wcerr._116_4_ = 0;
+  wcerr._120_4_ = 0;
+  wcerr[0x7c] = 0;
+  wcerr._128_4_ = 0;
+  wcerr._132_4_ = 0;
+  wcerr._136_4_ = 0;
+  wcerr._140_4_ = 0;
+  wios::init((wios *)(wcerr + 4),(wstreambuf *)&DAT_41d6940c);
+  ios_base((ios_base *)(wclog + 4));
+  wclog._0_4_ = 0x41d66518;
+  wclog._4_4_ = 0x41d6652c;
+  wclog._116_4_ = 0;
+  wclog._120_4_ = 0;
+  wclog[0x7c] = 0;
+  wclog._128_4_ = 0;
+  wclog._132_4_ = 0;
+  wclog._136_4_ = 0;
+  wclog._140_4_ = 0;
+  wios::init((wios *)(wclog + 4),(wstreambuf *)&DAT_41d6940c);
+  wcin._120_4_ = wcout;
+  wcerr._16_4_ = wcerr._16_4_ | 0x2000;
+  wcerr._116_4_ = wcout;
+  DataMemoryBarrier(0x1b);
+  do {
+    ExclusiveAccess(&_S_refcount);
+    bVar1 = (bool)hasExclusiveAccess(&_S_refcount);
+  } while (!bVar1);
+  _S_refcount = _S_refcount + 1;
+  DataMemoryBarrier(0x1b);
+  return this;
+}

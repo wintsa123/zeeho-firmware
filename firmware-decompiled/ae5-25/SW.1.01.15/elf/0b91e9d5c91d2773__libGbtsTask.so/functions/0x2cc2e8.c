@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 __android_log_print、send_hci_le_set_advertising_parameters 的调用。
+// 名称：gattAdvertiseParam
+// 地址：0x2cc2e8
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void gattAdvertiseParam(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = ap_is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,&DAT_002fd634,"gattAdvertiseParam gattid:%x",
+                        *(undefined4 *)(gattDataInst._0_4_ + 0x18));
+  }
+  DAT_00478648 = (undefined2)param_3;
+  DAT_0047864a = (undefined2)param_2;
+  send_hci_le_set_advertising_parameters((undefined1)g_adv_type,param_2,param_3);
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(1);
+  }
+  return;
+}

@@ -1,0 +1,14 @@
+// 功能：功能未能确认。
+// 名称：FUN_ram_02e317aa
+// 地址：0x2e317aa
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_02e317aa(uint param_1)
+
+{
+  _DAT_ram_9c000094 = (param_1 & 3 | 0x30000) << 1;
+  return;
+}

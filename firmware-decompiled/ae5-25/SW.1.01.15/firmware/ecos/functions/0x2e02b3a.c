@@ -1,0 +1,74 @@
+// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 0x14c 处的操作。
+// 名称：FUN_ram_02e02b3a
+// 地址：0x2e02b3a
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_ram_02e02b3a(int param_1,int *param_2,undefined4 *param_3,undefined4 *param_4,
+                undefined4 *param_5,undefined4 *param_6,undefined4 *param_7,undefined4 *param_8,
+                int param_9)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  if (*(char *)(param_1 + 0x234) == '\0') {
+    return 8;
+  }
+  uVar3 = 2;
+  if (*(char *)(param_1 + 200) == '\0') {
+    uVar3 = 0;
+  }
+  *(undefined4 *)(param_1 + 0x14c) = 0xffffffff;
+  if (param_9 == 1) {
+    *param_3 = 0;
+    *param_4 = 0;
+    *param_5 = 0;
+    *param_6 = 0;
+    *param_7 = 0;
+    *param_8 = 0;
+    iVar2 = *param_2;
+    if (iVar2 == 2) {
+      *param_4 = 1;
+      *param_5 = 0;
+    }
+    else {
+      if ((iVar2 != 4) && (iVar2 == 0)) {
+        *param_3 = 0;
+        *param_4 = 0;
+        *param_5 = 0;
+        *param_6 = 0;
+        *param_7 = 0;
+        *param_8 = 0;
+        return 0;
+      }
+      *param_4 = 1;
+      *param_5 = 0;
+    }
+    *param_6 = 2;
+LAB_ram_02e02b9a:
+    *param_7 = 0;
+  }
+  else {
+    if (param_9 != 2) {
+      return 0xfffffff7;
+    }
+    uVar1 = FUN_ram_02d873a4(*(undefined4 *)(param_1 + 0x1e4),1000);
+    iVar2 = *param_2;
+    if (iVar2 == 2) {
+      *param_6 = uVar3;
+    }
+    else {
+      if ((iVar2 != 4) && (iVar2 == 0)) {
+        *param_6 = 0;
+        goto LAB_ram_02e02b9a;
+      }
+      *param_6 = 2;
+    }
+    *param_7 = uVar1;
+  }
+  *param_8 = 0;
+  return 0;
+}

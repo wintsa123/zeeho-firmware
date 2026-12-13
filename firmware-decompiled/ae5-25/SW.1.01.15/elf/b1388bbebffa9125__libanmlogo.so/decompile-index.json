@@ -1,0 +1,123 @@
+{
+  "target_sha256": "b1388bbebffa9125b62271b2f8c1bfab2657d3b69a9d1b4cdfc93f1358465f99",
+  "input_sha256": "b1388bbebffa9125b62271b2f8c1bfab2657d3b69a9d1b4cdfc93f1358465f99",
+  "component": "libanmlogo.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 11,
+    "external": 6,
+    "entries": 17,
+    "functions": 11,
+    "unconfirmed": 2,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "199d12f0e624cc2bc64c49216c0227c7eca57f71f6a48a7fb86bb37910aa650d",
+  "functions": [
+    {
+      "address": "0x10354",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10354.c",
+      "sha256": "81999a727039e75b17aad60c89583f626ae4172a35e4eb98ab00c8c4d78f1e8f",
+      "status": "written"
+    },
+    {
+      "address": "0x10380",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "liblog.so::__android_log_print",
+      "relative_path": "functions/0x10380.c",
+      "sha256": "94e176b16ed93ec0950b09f35fd3de0d275905783de66fae7333bb8f19bf55bb",
+      "status": "written"
+    },
+    {
+      "address": "0x1038c",
+      "name": "IPC_FunctionCall",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::IPC_FunctionCall",
+      "relative_path": "functions/0x1038c.c",
+      "sha256": "4ce8b6e4d75f8cb23e6b9f1ec5187fd615d847a9f639834ab49a5bd27f221324",
+      "status": "written"
+    },
+    {
+      "address": "0x10398",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x10398.c",
+      "sha256": "d58e299cf70b042d5592068894390119dff656db104da0142b7918521ebc3c29",
+      "status": "written"
+    },
+    {
+      "address": "0x103a4",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x103a4.c",
+      "sha256": "f073e9fcd1f23531268e9b600c3dcf82637fd9a80720de04e27e992af75c2664",
+      "status": "written"
+    },
+    {
+      "address": "0x103c8",
+      "name": "FUN_000103c8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x103c8.c",
+      "sha256": "873f606acacdf75732e270aefb953ef88bb5f41a4e767cce4dfcb243f010eb87",
+      "status": "written"
+    },
+    {
+      "address": "0x103f4",
+      "name": "FUN_000103f4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x103f4.c",
+      "sha256": "806ff086d9d5fcc5fc31490fd5e14b2c380610b9e26b8cf0cb5b7da332277732",
+      "status": "written"
+    },
+    {
+      "address": "0x10428",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10428.c",
+      "sha256": "0f34b6e36d03b0b8295e4a00da57907339c225a421973f765085bf621c06d702",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10468",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10468.c",
+      "sha256": "55a5b3209a9171d9dce0ab266f868f75de715b8be23b3689688e00f04ddf872d",
+      "status": "written"
+    },
+    {
+      "address": "0x1046c",
+      "name": "anm_logo_stop_pe",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1046c.c",
+      "sha256": "a8c0e4f1703d3dbfc79c0aa8473dc56ac66bf5e0dc3e880bd40ef1eb9c7a3cc9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x104c0",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x104c0.c",
+      "sha256": "497bc4c7c3dc52d49779b007d9fab07d0f6e723e27356134e63c305ccd1766d4",
+      "status": "written"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：sgetc
+// 地址：0x28ac64
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::streambuf::sgetc() */
+
+uint __thiscall std::streambuf::sgetc(streambuf *this)
+
+{
+  uint uVar1;
+
+  if (*(byte **)(this + 8) < *(byte **)(this + 0xc)) {
+    uVar1 = (uint)**(byte **)(this + 8);
+  }
+  else {
+    if (*(code **)(*(int *)this + 0x24) != underflow) {
+                    /* WARNING: Could not recover jumptable at 0x0028ac90. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      uVar1 = (**(code **)(*(int *)this + 0x24))(this);
+      return uVar1;
+    }
+    uVar1 = 0xffffffff;
+  }
+  return uVar1;
+}

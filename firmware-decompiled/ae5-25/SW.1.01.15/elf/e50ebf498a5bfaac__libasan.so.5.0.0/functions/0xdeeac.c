@@ -1,0 +1,71 @@
+// 功能：功能未能确认；可见对 __sanitizer_get_module_and_offset_for_pc 的调用。
+// 名称：__sanitizer_dump_coverage
+// 地址：0xdeeac
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void __sanitizer_dump_coverage(undefined4 param_1,int param_2)
+
+{
+  bool bVar1;
+  bool bVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  int local_3c;
+
+  if (param_2 == 0) {
+    return;
+  }
+  uVar3 = FUN_000dc400(0x1000,0);
+  iVar9 = 0;
+  bVar2 = false;
+  uVar4 = FUN_000dc400(0x1000,0);
+  iVar5 = FUN_000dc400(param_2 << 2,0);
+  iVar7 = 0;
+  FUN_000e29fc(iVar5,param_1,param_2 << 2);
+  FUN_00033b10(iVar5,param_2,0);
+  local_3c = 0;
+  do {
+    iVar8 = *(int *)(iVar5 + iVar7 * 4);
+    iVar10 = iVar5 + iVar7 * 4;
+    if (iVar8 != 0) {
+      iVar6 = __sanitizer_get_module_and_offset_for_pc(iVar8,0,0,iVar10);
+      bVar1 = (bool)(bVar2 ^ 1);
+      if (iVar6 == 0) {
+        FUN_000e6ef0("ERROR: unknown pc 0x%x (may happen if dlclose is used)\n",iVar8);
+      }
+      else {
+        iVar6 = iVar8 - *(int *)(iVar5 + iVar7 * 4);
+        if (iVar6 != local_3c) {
+          bVar1 = true;
+        }
+        if (bVar1) {
+          if (bVar2) {
+            FUN_000deb40(uVar3,uVar4,iVar5 + iVar9 * 4,iVar7 - iVar9);
+          }
+          __sanitizer_get_module_and_offset_for_pc(iVar8,uVar4,0x1000,iVar10);
+          bVar2 = true;
+          iVar9 = iVar7;
+          local_3c = iVar6;
+        }
+        else {
+          bVar2 = true;
+        }
+      }
+    }
+    iVar7 = iVar7 + 1;
+  } while (param_2 != iVar7);
+  if (bVar2) {
+    FUN_000deb40(uVar3,uVar4,iVar5 + iVar9 * 4,param_2 - iVar9);
+  }
+  FUN_000dc5cc(uVar3,0);
+  FUN_000dc5cc(uVar4,0);
+  FUN_000dc5cc(iVar5,0);
+  return;
+}

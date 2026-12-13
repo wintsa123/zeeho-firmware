@@ -1,0 +1,13 @@
+// 功能：功能未能确认。
+// 名称：default_mul_16s_32s_hi
+// 地址：0x7ea74
+// 组件：libbt-ipc.so
+// 反编译器：Ghidra 12.2
+
+/* default_mul_16s_32s_hi(short, int) */
+
+int default_mul_16s_32s_hi(short param_1,int param_2)
+
+{
+  return (int)param_1 * (param_2 >> 0x10) + ((int)((int)param_1 * (param_2 & 0xffffU)) >> 0x10);
+}

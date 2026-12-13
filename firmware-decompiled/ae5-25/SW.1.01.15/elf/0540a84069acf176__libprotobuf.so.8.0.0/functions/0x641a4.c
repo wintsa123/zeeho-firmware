@@ -1,0 +1,113 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_construct、FastInt32ToBuffer 的调用。
+// 名称：DebugString
+// 地址：0x641a4
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::EnumValueDescriptor::DebugString(int, std::__cxx11::string*) const */
+
+void __thiscall
+google::protobuf::EnumValueDescriptor::DebugString
+          (EnumValueDescriptor *this,int param_1,string *param_2)
+
+{
+  int iVar1;
+  undefined1 *local_1e8;
+  undefined4 uStack_1e4;
+  undefined1 auStack_1e0 [16];
+  undefined1 *local_1d0;
+  undefined4 local_1cc;
+  undefined1 local_1c8 [16];
+  undefined1 *local_1b8;
+  undefined4 local_1b4;
+  undefined4 local_190;
+  undefined4 local_18c;
+  char *local_168;
+  size_t local_164;
+  char acStack_160 [32];
+  undefined4 local_140;
+  undefined4 local_13c;
+  undefined4 local_118;
+  undefined4 local_114;
+  undefined4 local_f0;
+  undefined4 local_ec;
+  undefined4 local_c8;
+  undefined4 local_c4;
+  undefined4 local_a0;
+  undefined4 local_9c;
+  undefined4 local_78;
+  undefined4 local_74;
+  undefined4 local_50;
+  undefined4 local_4c;
+
+  local_1e8 = auStack_1e0;
+  std::__cxx11::string::_M_construct((uint)&local_1e8,(char)(param_1 << 1));
+  local_1b8 = local_1e8;
+  local_1b4 = uStack_1e4;
+  local_190 = **(undefined4 **)this;
+  local_18c = (*(undefined4 **)this)[1];
+  local_168 = (char *)FastInt32ToBuffer(*(int *)(this + 8),acStack_160);
+  local_164 = strlen(local_168);
+  local_118 = 0;
+  local_f0 = 0;
+  local_c8 = 0;
+  local_a0 = 0;
+  local_78 = 0;
+  local_50 = 0;
+  local_140 = 0;
+  local_13c = 0xffffffff;
+  local_114 = 0xffffffff;
+  local_ec = 0xffffffff;
+  local_c4 = 0xffffffff;
+  local_9c = 0xffffffff;
+  local_74 = 0xffffffff;
+  local_4c = 0xffffffff;
+  strings::SubstituteAndAppend
+            (param_2,"$0$1 = $2",(SubstituteArg *)&local_1b8,(SubstituteArg *)&local_190,
+             (SubstituteArg *)&local_168,(SubstituteArg *)&local_140,(SubstituteArg *)&local_118,
+             (SubstituteArg *)&local_f0,(SubstituteArg *)&local_c8,(SubstituteArg *)&local_a0,
+             (SubstituteArg *)&local_78,(SubstituteArg *)&local_50);
+  local_1cc = 0;
+  local_1c8[0] = 0;
+  local_1d0 = local_1c8;
+  iVar1 = FUN_0006410c(param_1,*(undefined4 *)(this + 0x10),&local_1d0);
+  if (iVar1 != 0) {
+    local_118 = 0;
+    local_f0 = 0;
+    local_c8 = 0;
+    local_a0 = 0;
+    local_78 = 0;
+    local_50 = 0;
+    local_1b8 = local_1d0;
+    local_190 = 0;
+    local_1b4 = local_1cc;
+    local_168 = (char *)0x0;
+    local_140 = 0;
+    local_18c = 0xffffffff;
+    local_164 = 0xffffffff;
+    local_13c = 0xffffffff;
+    local_114 = 0xffffffff;
+    local_ec = 0xffffffff;
+    local_c4 = 0xffffffff;
+    local_9c = 0xffffffff;
+    local_74 = 0xffffffff;
+    local_4c = 0xffffffff;
+    strings::SubstituteAndAppend
+              (param_2," [$0]",(SubstituteArg *)&local_1b8,(SubstituteArg *)&local_190,
+               (SubstituteArg *)&local_168,(SubstituteArg *)&local_140,(SubstituteArg *)&local_118,
+               (SubstituteArg *)&local_f0,(SubstituteArg *)&local_c8,(SubstituteArg *)&local_a0,
+               (SubstituteArg *)&local_78,(SubstituteArg *)&local_50);
+  }
+  if (0x3fffffffU - *(int *)(param_2 + 4) < 2) {
+                    /* WARNING: Subroutine does not return */
+    std::__throw_length_error("basic_string::append");
+  }
+  std::__cxx11::string::_M_append((char *)param_2,0xa09d8);
+  if (local_1d0 != local_1c8) {
+    operator_delete(local_1d0);
+  }
+  if (local_1e8 != auStack_1e0) {
+    operator_delete(local_1e8);
+  }
+  return;
+}

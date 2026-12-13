@@ -1,0 +1,13 @@
+// 功能：读取并返回 this 偏移 0xc 处的字段。
+// 名称：egptr
+// 地址：0x28ada8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::streambuf::egptr() const */
+
+undefined4 __thiscall std::streambuf::egptr(streambuf *this)
+
+{
+  return *(undefined4 *)(this + 0xc);
+}

@@ -1,0 +1,16 @@
+// 功能：功能未能确认；通过 *param_1 + 0x30 处的函数指针间接调用。
+// 名称：FUN_0001bbc0
+// 地址：0x1bbc0
+// 组件：libaiot.so
+// 反编译器：Ghidra 12.2
+
+void FUN_0001bbc0(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x30))(param_1[7]);
+  param_1[9] = param_1[9] + 1;
+                    /* WARNING: Could not recover jumptable at 0x0001bbdc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*param_1 + 0x34))(param_1[7]);
+  return;
+}

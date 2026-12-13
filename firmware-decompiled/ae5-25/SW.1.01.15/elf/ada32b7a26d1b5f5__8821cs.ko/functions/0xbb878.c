@@ -1,0 +1,87 @@
+// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 名称：rw_bcn_ctrl_88xx
+// 地址：0xbb878
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rw_bcn_ctrl_88xx(int param_1,undefined4 param_2,int param_3,char *param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+
+  iVar2 = *(int *)(param_1 + 0x128);
+  (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+            (*(undefined4 *)(param_1 + 0x120),0,3,"[TRACE]%s ===>\n","rw_bcn_ctrl_88xx");
+  if (param_3 == 0) {
+    uVar1 = 0;
+    switch(param_2) {
+    case 0:
+      uVar1 = (**(code **)(iVar2 + 200))(param_1,0x550);
+      break;
+    case 1:
+      uVar1 = (**(code **)(iVar2 + 200))(param_1,0x551);
+      break;
+    case 2:
+      uVar1 = (**(code **)(iVar2 + 200))(param_1,0x578);
+      break;
+    case 3:
+      uVar1 = (**(code **)(iVar2 + 200))(param_1,0x579);
+      break;
+    case 4:
+      uVar1 = (**(code **)(iVar2 + 200))(param_1,0x57a);
+    }
+    param_4[6] = (byte)uVar1 & 1;
+    param_4[5] = (char)((uVar1 & 3) >> 1);
+    param_4[4] = (char)((uVar1 & 7) >> 2);
+    param_4[3] = (char)((uVar1 & 0xf) >> 3);
+    param_4[2] = (char)((uVar1 & 0x1f) >> 4);
+    param_4[1] = (char)((uVar1 & 0x3f) >> 5);
+    *param_4 = (uVar1 & 0x40) != 0;
+  }
+  else {
+    if (*param_4 == '\x01') {
+      uVar1 = 0x40;
+    }
+    else {
+      uVar1 = 0;
+    }
+    if (param_4[1] == '\x01') {
+      uVar1 = uVar1 | 0x20;
+    }
+    if (param_4[2] == '\x01') {
+      uVar1 = uVar1 | 0x10;
+    }
+    if (param_4[3] == '\x01') {
+      uVar1 = uVar1 | 8;
+    }
+    if (param_4[4] == '\x01') {
+      uVar1 = uVar1 | 4;
+    }
+    if (param_4[5] == '\x01') {
+      uVar1 = uVar1 | 2;
+    }
+    if (param_4[6] == '\x01') {
+      uVar1 = uVar1 | 1;
+    }
+    switch(param_2) {
+    case 0:
+      (**(code **)(iVar2 + 0xcc))(param_1,0x550);
+      break;
+    case 1:
+      (**(code **)(iVar2 + 0xcc))(param_1,0x551);
+      break;
+    case 2:
+      (**(code **)(iVar2 + 0xcc))(param_1,0x578);
+      break;
+    case 3:
+      (**(code **)(iVar2 + 0xcc))(param_1,0x579);
+      break;
+    case 4:
+      (**(code **)(iVar2 + 0xcc))(param_1,0x57a,uVar1);
+    }
+  }
+  (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+            (*(undefined4 *)(param_1 + 0x120),0,3,"[TRACE]%s <===\n","rw_bcn_ctrl_88xx");
+  return 0;
+}

@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 rtw_free_xmitframe、rtw_is_list_empty 的调用。
+// 名称：FUN_00049a24
+// 地址：0x49a24
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void FUN_00049a24(int param_1,int param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  int *piVar3;
+  int *piVar4;
+
+  if (param_2 != 0) {
+    rtw_free_xmitframe(param_1 + 0x1098);
+  }
+  iVar1 = rtw_is_list_empty(param_3);
+  if (iVar1 == 0) {
+    piVar3 = (int *)*param_3;
+    while (iVar1 = rtw_end_of_queue_search(param_3,piVar3), iVar1 == 0) {
+      piVar4 = (int *)*piVar3;
+      piVar2 = (int *)piVar3[1];
+      piVar4[1] = (int)piVar2;
+      *piVar2 = (int)piVar4;
+      *piVar3 = (int)piVar3;
+      piVar3[1] = (int)piVar3;
+      rtw_free_xmitframe(param_1 + 0x1098,piVar3);
+      piVar3 = piVar4;
+    }
+  }
+  return;
+}

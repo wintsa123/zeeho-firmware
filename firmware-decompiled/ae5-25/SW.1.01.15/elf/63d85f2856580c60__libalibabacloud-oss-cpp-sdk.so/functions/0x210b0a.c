@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 OssObjectRequest::specialHeaders_abi_cxx11_、allocator 的调用。
+// 名称：specialHeaders[abi:cxx11]
+// 地址：0x210b0a
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* AlibabaCloud::OSS::SetObjectAclRequest::specialHeaders[abi:cxx11]() const */
+
+map<std::__cxx11::string,std::__cxx11::string,AlibabaCloud::OSS::caseInsensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+* AlibabaCloud::OSS::SetObjectAclRequest::specialHeaders_abi_cxx11_(void)
+
+{
+  map<std::__cxx11::string,std::__cxx11::string,AlibabaCloud::OSS::caseInsensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+  *in_r0;
+  string *this;
+  char *pcVar1;
+  int in_r1;
+  string asStack_2c [24];
+  allocator aaStack_14 [8];
+
+  OssObjectRequest::specialHeaders_abi_cxx11_();
+  if (*(char *)(in_r1 + 0x94) != '\0') {
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_2c,"x-oss-object-acl",aaStack_14);
+    this = (string *)
+           std::
+           map<std::__cxx11::string,std::__cxx11::string,AlibabaCloud::OSS::caseInsensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+           ::operator[](in_r0,asStack_2c);
+    pcVar1 = (char *)FUN_0022c754(*(undefined4 *)(in_r1 + 0x90));
+    std::__cxx11::string::operator=(this,pcVar1);
+    std::__cxx11::string::~string(asStack_2c);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_14);
+  }
+  return in_r0;
+}

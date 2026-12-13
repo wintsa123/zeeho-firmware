@@ -1,0 +1,189 @@
+// 功能：功能未能确认；可见对 _gfortran_iall_i8、_gfortran_runtime_error 的调用。
+// 名称：_gfortran_miall_i8
+// 地址：0x4db58
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void _gfortran_miall_i8(int *param_1,int *param_2,int *param_3,int param_4)
+
+{
+  char cVar1;
+  int iVar2;
+  int *piVar3;
+  int iVar4;
+  int *piVar5;
+  int iVar6;
+  int *piVar7;
+  undefined8 *puVar8;
+  int iVar9;
+  int *piVar10;
+  undefined4 *puVar11;
+  int iVar12;
+  bool bVar13;
+  undefined4 uStack_114;
+  int local_110 [14];
+  int iStack_d8;
+  int local_d4 [14];
+  int aiStack_9c [15];
+  int iStack_60;
+  int local_5c [15];
+
+  if (param_4 == 0) {
+    _gfortran_iall_i8();
+  }
+  else {
+    iVar4 = *param_3;
+    cVar1 = (char)param_2[4];
+    iVar6 = (int)cVar1;
+    iVar2 = iVar4 + -1;
+    if (iVar6 < iVar4 || iVar2 < 0) {
+                    /* WARNING: Subroutine does not return */
+      _gfortran_runtime_error
+                ("Dim argument incorrect in IALL intrinsic: is %ld, should be between 1 and %ld");
+    }
+    if (0 < (param_2[iVar2 * 3 + 8] + 1) - param_2[iVar2 * 3 + 7]) {
+      iVar9 = *(int *)(param_4 + 8);
+      bVar13 = (iVar9 - 4U & 0xfffffffb) == 0;
+      if ((bVar13 || iVar9 != 1) && (!bVar13 && iVar9 != 2)) {
+                    /* WARNING: Subroutine does not return */
+        _gfortran_runtime_error("Funny sized logical array");
+      }
+      if (iVar2 != 0) {
+        piVar3 = aiStack_9c;
+        piVar5 = param_2;
+        piVar7 = local_d4;
+        do {
+          piVar10 = piVar5 + 3;
+          iVar2 = piVar5[8];
+          piVar3 = piVar3 + 1;
+          *piVar3 = piVar5[6];
+          iVar2 = (iVar2 + 1) - piVar5[7];
+          if (iVar2 < 0) {
+            *piVar7 = 0;
+          }
+          else {
+            *piVar7 = iVar2;
+          }
+          piVar5 = piVar10;
+          piVar7 = piVar7 + 1;
+        } while (piVar10 != param_2 + iVar4 * 3 + -3);
+      }
+      iVar2 = iVar6 + -1;
+      if (iVar4 < iVar6) {
+        piVar3 = aiStack_9c + iVar4 + 0x3fffffff;
+        piVar5 = local_d4 + iVar4 + 0x3fffffff;
+        piVar7 = param_2 + iVar4 * 3;
+        do {
+          piVar10 = piVar7 + 3;
+          iVar4 = piVar7[8];
+          piVar3 = piVar3 + 1;
+          *piVar3 = piVar7[6];
+          iVar4 = (iVar4 + 1) - piVar7[7];
+          if (iVar4 < 0) {
+            *piVar5 = 0;
+          }
+          else {
+            *piVar5 = iVar4;
+          }
+          piVar5 = piVar5 + 1;
+          piVar7 = piVar10;
+        } while (piVar10 != param_2 + (short)cVar1 * 3);
+      }
+      if (*param_1 == 0) {
+        if (0 < iVar2) {
+          piVar3 = &iStack_d8;
+          iVar4 = 1;
+          piVar5 = param_1;
+          while( true ) {
+            piVar3 = piVar3 + 1;
+            iVar9 = *piVar3;
+            piVar5[6] = iVar4;
+            piVar5[7] = 0;
+            piVar5[8] = iVar9 + -1;
+            if (piVar5 + 3 == param_1 + (short)cVar1 * 3 + -3) break;
+            iVar4 = iVar4 * iVar9;
+            piVar5 = piVar5 + 3;
+          }
+        }
+        iVar4 = local_d4[iVar6 + -2];
+        iVar6 = param_1[(iVar6 + -2) * 3 + 6];
+        *(char *)(param_1 + 4) = (char)iVar2;
+        param_1[1] = 0;
+        if (iVar4 * iVar6 == 0) {
+          param_1[7] = 0;
+          param_1[8] = -1;
+          param_1[6] = 1;
+          return;
+        }
+        iVar4 = FUN_000229a8(iVar4 * iVar6,8);
+        *param_1 = iVar4;
+      }
+      else {
+        if ((char)param_1[4] != iVar2) {
+                    /* WARNING: Subroutine does not return */
+          _gfortran_runtime_error("rank of return array incorrect in IALL intrinsic");
+        }
+        if (DAT_000c49cc != 0) {
+          FUN_000223fc(param_1,local_d4,"return value",&DAT_000acdfc);
+          FUN_00022498(param_4,param_2,"MASK argument",&DAT_000acdfc);
+        }
+      }
+      if (0 < iVar2) {
+        iVar4 = 0;
+        puVar11 = &uStack_114;
+        piVar3 = &iStack_60;
+        piVar5 = &iStack_d8;
+        piVar7 = param_1;
+        do {
+          piVar5 = piVar5 + 1;
+          iVar9 = *piVar5;
+          iVar6 = piVar7[6];
+          puVar11 = puVar11 + 1;
+          *puVar11 = 0;
+          piVar3 = piVar3 + 1;
+          *piVar3 = iVar6;
+          if (iVar9 < 1) {
+            return;
+          }
+          iVar4 = iVar4 + 1;
+          piVar7 = piVar7 + 3;
+        } while (iVar2 != iVar4);
+      }
+      puVar8 = (undefined8 *)*param_1;
+      if (*param_2 != 0) {
+        while( true ) {
+          do {
+            local_110[0] = local_110[0] + 1;
+            *puVar8 = 0;
+            puVar8 = puVar8 + local_5c[0];
+          } while (local_110[0] != local_d4[0]);
+          puVar8 = puVar8 + -(local_5c[0] * local_d4[0]);
+          if (iVar2 < 2) break;
+          piVar3 = local_110;
+          piVar5 = local_5c;
+          piVar7 = local_d4;
+          iVar4 = 1;
+          while( true ) {
+            piVar5 = piVar5 + 1;
+            piVar7 = piVar7 + 1;
+            piVar3 = piVar3 + 1;
+            iVar12 = *piVar7;
+            iVar9 = *piVar3 + 1;
+            iVar6 = *piVar5;
+            *piVar3 = iVar9;
+            puVar8 = puVar8 + iVar6;
+            if (iVar9 != iVar12) break;
+            iVar4 = iVar4 + 1;
+            *piVar3 = 0;
+            puVar8 = puVar8 + -(iVar9 * iVar6);
+            if (iVar4 == iVar2) {
+              return;
+            }
+          }
+          local_110[0] = 0;
+        }
+      }
+    }
+  }
+  return;
+}

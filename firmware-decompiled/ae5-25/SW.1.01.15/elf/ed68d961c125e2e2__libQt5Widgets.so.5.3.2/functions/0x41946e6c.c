@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见对 QFileInfo::isDir 的调用。
+// 名称：rowCount
+// 地址：0x41946e6c
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QDirModel::rowCount(QModelIndex const&) const */
+
+undefined4 __thiscall QDirModel::rowCount(QDirModel *this,QModelIndex *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+
+  if (*(int *)(param_1 + 4) < 1) {
+    iVar4 = *(int *)(this + 4);
+    iVar1 = FUN_418cd85a(param_1);
+    if (iVar1 == 0) {
+      if (*(char *)(iVar4 + 0x68) == '\0') {
+        FUN_41948604(iVar4,iVar4 + 0x58);
+      }
+      iVar1 = *(int *)(iVar4 + 100);
+    }
+    else {
+      if (this != *(QDirModel **)(param_1 + 0xc)) goto LAB_41946eb8;
+      iVar3 = *(int *)(param_1 + 8);
+      iVar1 = QFileInfo::isDir();
+      if ((iVar1 != 0) && (*(char *)(iVar3 + 0x10) == '\0')) {
+        FUN_41948604(iVar4,iVar3);
+      }
+      iVar1 = *(int *)(iVar3 + 0xc);
+    }
+    uVar2 = *(undefined4 *)(iVar1 + 4);
+  }
+  else {
+LAB_41946eb8:
+    uVar2 = 0;
+  }
+  return uVar2;
+}

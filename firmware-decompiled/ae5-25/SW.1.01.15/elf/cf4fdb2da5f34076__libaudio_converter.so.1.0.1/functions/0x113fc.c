@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 std::_Rb_tree::_M_get_insert_unique_pos 的调用。
+// 名称：_M_get_insert_unique_pos
+// 地址：0x113fc
+// 组件：libaudio_converter.so.1.0.1
+// 反编译器：Ghidra 12.2
+
+void std::
+     _Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>
+     ::_M_get_insert_unique_pos(SampleFormat *param_1)
+
+{
+  _M_get_insert_unique_pos(param_1);
+  return;
+}

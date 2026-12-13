@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 QAbstractItemModel::endRemoveRows 的调用。
+// 名称：FUN_41bbbb54
+// 地址：0x41bbbb54
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41bbbb54(int param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+
+  if (*(int *)(param_1 + 0x60) == param_2) {
+    for (iVar1 = param_3; iVar1 < param_3 + param_4; iVar1 = iVar1 + 1) {
+      piVar2 = *(int **)(*(int *)(param_1 + 0x5c) + iVar1 * 4 +
+                        *(int *)(*(int *)(param_1 + 0x5c) + 0xc));
+      if (piVar2 != (int *)0x0) {
+        FUN_41bbb39a(piVar2[1],0);
+        (**(code **)(*piVar2 + 4))(piVar2);
+      }
+    }
+    FUN_41bbe36a(param_1 + 0x5c,param_3,param_4);
+  }
+  QAbstractItemModel::endRemoveRows();
+  return;
+}

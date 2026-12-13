@@ -1,0 +1,57 @@
+// 功能：功能未能确认；可见对 rtw_is_adapter_up、printk 的调用。
+// 名称：rtw_mi_resume_process_normal
+// 地址：0x6b044
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_mi_resume_process_normal(int param_1)
+
+{
+  int iVar1;
+  undefined *puVar2;
+  uint uVar3;
+  int iVar4;
+
+  if (*(char *)(*(int *)(param_1 + 0x14) + 0xfc) == '\0') {
+    return;
+  }
+  iVar4 = *(int *)(*(int *)(param_1 + 0x14) + 0xf8);
+  if ((iVar4 != 0) && (iVar1 = rtw_is_adapter_up(iVar4), iVar1 != 0)) {
+    uVar3 = *(uint *)(iVar4 + 0x18);
+    if ((uVar3 & 8) == 0) {
+      if ((uVar3 & 0x210) == 0) {
+        if ((uVar3 & 0x20) == 0) {
+          if (3 < rtw_drv_log_level) {
+            printk("%s%sRTW: %s(%s) fwstate:0x%08x - ???\n",&_LC0,&_LC0,
+                   "rtw_mi_resume_process_normal",*(undefined4 *)(iVar4 + 0x463c),uVar3);
+          }
+        }
+        else if (3 < rtw_drv_log_level) {
+          printk("%s%sRTW: %s(%s) fwstate:0x%08x - WIFI_ADHOC_STATE\n",&_LC0,&_LC0,
+                 "rtw_mi_resume_process_normal",*(undefined4 *)(iVar4 + 0x463c),uVar3);
+        }
+      }
+      else {
+        if (3 < rtw_drv_log_level) {
+          puVar2 = &_LC80;
+          if ((uVar3 & 0x10) != 0) {
+            puVar2 = &_LC81;
+          }
+          printk("%s%sRTW: %s(%s) %s\n",&_LC0,&_LC0,"rtw_mi_resume_process_normal",
+                 *(undefined4 *)(iVar4 + 0x463c),puVar2);
+        }
+        rtw_ap_restore_network(iVar4);
+      }
+    }
+    else {
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: %s(%s) fwstate:0x%08x - WIFI_STATION_STATE\n",&_LC0,&_LC0,
+               "rtw_mi_resume_process_normal",*(undefined4 *)(iVar4 + 0x463c),uVar3);
+      }
+      if ((*(byte *)(iVar4 + 0x28) & 2) != 0) {
+        rtw_roaming(iVar4,0);
+      }
+    }
+  }
+  return;
+}

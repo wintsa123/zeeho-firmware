@@ -1,0 +1,20 @@
+// 功能：功能未能确认；通过 param_1 + 0xc 处的函数指针间接调用。
+// 名称：FUN_0002e864
+// 地址：0x2e864
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+void FUN_0002e864(int param_1,int param_2,int param_3)
+
+{
+  if ((bool)(*(byte *)(param_2 + 0x20) & 1) != (param_3 != 0)) {
+    *(byte *)(param_2 + 0x20) = *(byte *)(param_2 + 0x20) & 0xfe | param_3 != 0;
+    if (*(code **)(param_1 + 0xc) != (code *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x0002e88e. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (**(code **)(param_1 + 0xc))(param_2,*(undefined4 *)(param_1 + 0x10));
+      return;
+    }
+  }
+  return;
+}

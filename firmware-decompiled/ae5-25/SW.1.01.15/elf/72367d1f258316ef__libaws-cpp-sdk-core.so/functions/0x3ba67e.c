@@ -1,0 +1,25 @@
+// 功能：allocator_traits：在指定位置构造对象。
+// 名称：construct<std::shared_ptr<Aws::Client::AWSAuthSigner>,std::shared_ptr<Aws::Client::AWSNullSigner>>
+// 地址：0x3ba67e
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* void std::allocator_traits<std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner> >
+   >::construct<std::shared_ptr<Aws::Client::AWSAuthSigner>,
+   std::shared_ptr<Aws::Client::AWSNullSigner>
+   >(std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner> >&,
+   std::shared_ptr<Aws::Client::AWSAuthSigner>*, std::shared_ptr<Aws::Client::AWSNullSigner>&&) */
+
+void std::allocator_traits<std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>>>::
+     construct<std::shared_ptr<Aws::Client::AWSAuthSigner>,std::shared_ptr<Aws::Client::AWSNullSigner>>
+               (allocator *param_1,shared_ptr *param_2,shared_ptr *param_3)
+
+{
+  shared_ptr *psVar1;
+
+  psVar1 = forward<std::shared_ptr<Aws::Client::AWSNullSigner>>((type *)param_3);
+  __gnu_cxx::new_allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>>::
+  construct<std::shared_ptr<Aws::Client::AWSAuthSigner>,std::shared_ptr<Aws::Client::AWSNullSigner>>
+            ((new_allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>> *)param_1,param_2,psVar1);
+  return;
+}

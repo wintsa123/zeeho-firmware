@@ -1,0 +1,15 @@
+// 功能：功能未能确认。
+// 名称：FUN_0002112e
+// 地址：0x2112e
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void FUN_0002112e(int *param_1,uint param_2)
+
+{
+  if (param_2 < (uint)param_1[1]) {
+    *(byte *)(*param_1 + (param_2 >> 3)) =
+         (byte)(1 << (param_2 & 7)) | *(byte *)(*param_1 + (param_2 >> 3));
+  }
+  return;
+}

@@ -1,0 +1,279 @@
+{
+  "target_sha256": "4071d921ebc497e1035e3dc96353c6faca604ae7744fe8aad9641de75f928c34",
+  "input_sha256": "4071d921ebc497e1035e3dc96353c6faca604ae7744fe8aad9641de75f928c34",
+  "component": "htb_la-htb.o",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 3,
+    "misidentified": 27,
+    "entries": 30,
+    "functions": 3,
+    "unconfirmed": 3,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "functions": [
+    {
+      "address": "0x10000",
+      "name": "FUN_00010000",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10000.c",
+      "sha256": "2b18c704b1145f32c7bf5a5d8d731c5ee7629ff37897bed73e5d1d91a70bed56",
+      "unconfirmed": true,
+      "source": "section",
+      "control_flow_warning": true,
+      "status": "written",
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+    },
+    {
+      "address": "0x1003c",
+      "name": "default",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "switchD_00010056::default",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10064",
+      "name": "FUN_00010064",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x1006e",
+      "name": "FUN_0001006e",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10078",
+      "name": "FUN_00010078",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10082",
+      "name": "FUN_00010082",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x1008c",
+      "name": "FUN_0001008c",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10094",
+      "name": "FUN_00010094",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x1009e",
+      "name": "FUN_0001009e",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x100a8",
+      "name": "FUN_000100a8",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x100b2",
+      "name": "FUN_000100b2",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x100bc",
+      "name": "FUN_000100bc",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x100c6",
+      "name": "FUN_000100c6",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x100d0",
+      "name": "FUN_000100d0",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x100de",
+      "name": "FUN_000100de",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x100f4",
+      "name": "FUN_000100f4",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10104",
+      "name": "FUN_00010104",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10114",
+      "name": "FUN_00010114",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10124",
+      "name": "FUN_00010124",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10134",
+      "name": "FUN_00010134",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10170",
+      "name": "FUN_00010170",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10192",
+      "name": "FUN_00010192",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x101a0",
+      "name": "FUN_000101a0",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x101a8",
+      "name": "FUN_000101a8",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x101b2",
+      "name": "FUN_000101b2",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x101ba",
+      "name": "FUN_000101ba",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10828",
+      "name": "FUN_00010828",
+      "block": ".text.startup",
+      "mode": "Thumb",
+      "old_status": "new",
+      "relative_path": "functions/0x10828.c",
+      "sha256": "7167b5cc01cd4c9039f2e5696c698656e0058441d2a42f9d1bd66b8c21525cc6",
+      "unconfirmed": true,
+      "source": "section",
+      "control_flow_warning": true,
+      "status": "written",
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+    },
+    {
+      "address": "0x10836",
+      "name": "FUN_00010836",
+      "block": ".text.startup",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x1084c",
+      "name": "FUN_0001084c",
+      "block": ".text.exit",
+      "mode": "Thumb",
+      "old_status": "new",
+      "relative_path": "functions/0x1084c.c",
+      "sha256": "d628591315bd4d9608a55b299c299d9e3824d79ad1472be287a91dff4b8feb2f",
+      "unconfirmed": true,
+      "source": "section",
+      "control_flow_warning": true,
+      "status": "written",
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+    },
+    {
+      "address": "0x1085a",
+      "name": "FUN_0001085a",
+      "block": ".text.exit",
+      "mode": "Thumb",
+      "old_status": "new",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x50 处的操作。
+// 名称：FUN_414f07a2
+// 地址：0x414f07a2
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_414f07a2(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  undefined4 uVar4;
+
+  if (param_1 == 0) {
+    uVar4 = 1;
+  }
+  else {
+    *(undefined2 *)(param_1 + 0x50) = 0;
+    *(undefined8 *)(param_1 + 0x48) = 0;
+    *(undefined8 *)(param_1 + 0x40) = 0;
+    puVar2 = (undefined4 *)(param_1 + -8);
+    puVar3 = &DAT_4178cc40;
+    do {
+      uVar4 = puVar3[1];
+      puVar1 = puVar2 + 2;
+      *puVar1 = *puVar3;
+      puVar2[3] = uVar4;
+      puVar2 = puVar1;
+      puVar3 = puVar3 + 2;
+    } while (puVar1 != (undefined4 *)(param_1 + 0x38));
+    *(undefined4 *)(param_1 + 0xd4) = 0;
+    *(undefined4 *)(param_1 + 0xd8) = 0;
+    uVar4 = 0;
+  }
+  return uVar4;
+}

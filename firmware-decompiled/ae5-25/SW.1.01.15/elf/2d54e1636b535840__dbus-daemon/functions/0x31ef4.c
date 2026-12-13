@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 nanosleep、__errno_location 的调用。
+// 名称：FUN_00031ef4
+// 地址：0x31ef4
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+void FUN_00031ef4(int param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  timespec local_20;
+  timespec local_18;
+
+  local_20.tv_sec = param_1 / 1000;
+  local_18.tv_sec = 0;
+  local_18.tv_nsec = 0;
+  local_20.tv_nsec = (param_1 % 1000) * 1000000;
+  while ((iVar2 = nanosleep(&local_20,&local_18), iVar2 < 0 &&
+         (piVar1 = __errno_location(), *piVar1 == 4))) {
+    local_20.tv_sec = local_18.tv_sec;
+    local_20.tv_nsec = local_18.tv_nsec;
+  }
+  return;
+}

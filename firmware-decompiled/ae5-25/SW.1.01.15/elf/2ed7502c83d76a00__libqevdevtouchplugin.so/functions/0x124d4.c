@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 QTransform::map 的调用。
+// 名称：map
+// 地址：0x124d4
+// 组件：libqevdevtouchplugin.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void QTransform::map(QPointF *param_1)
+
+{
+  map(param_1);
+  return;
+}

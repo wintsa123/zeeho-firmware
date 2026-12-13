@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 X509_OBJECT_new、X509_OBJECT_up_ref_count 的调用。
+// 名称：X509_STORE_add_cert
+// 地址：0x15be08
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+int X509_STORE_add_cert(X509_STORE *ctx,X509 *x)
+
+{
+  X509_OBJECT *a;
+  X509_OBJECT *pXVar1;
+  int iVar2;
+
+  if ((x != (X509 *)0x0) && (a = (X509_OBJECT *)X509_OBJECT_new(), a != (X509_OBJECT *)0x0)) {
+    (a->data).x509 = x;
+    a->type = 1;
+    X509_OBJECT_up_ref_count(a);
+    CRYPTO_THREAD_write_lock(ctx[1].cache);
+    pXVar1 = X509_OBJECT_retrieve_match(ctx->objs,a);
+    if (pXVar1 != (X509_OBJECT *)0x0) {
+      CRYPTO_THREAD_unlock(ctx[1].cache);
+      X509_OBJECT_free(a);
+      return 1;
+    }
+    iVar2 = OPENSSL_sk_push(ctx->objs,a);
+    CRYPTO_THREAD_unlock(ctx[1].cache);
+    if (iVar2 != 0) {
+      return 1;
+    }
+    X509_OBJECT_free(a);
+  }
+  ERR_put_error(0xb,0x7c,0x41,"crypto/x509/x509_lu.c",0x16c);
+  return 0;
+}

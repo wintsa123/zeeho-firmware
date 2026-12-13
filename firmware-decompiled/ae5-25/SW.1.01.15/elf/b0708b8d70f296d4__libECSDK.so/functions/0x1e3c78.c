@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、EC_KEY_get0_group 的调用。
+// 名称：X509_CRL_check_suiteb
+// 地址：0x1e3c78
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+undefined4 X509_CRL_check_suiteb(int *param_1,int *param_2,uint param_3)
+
+{
+  int iVar1;
+  EC_GROUP *group;
+  int iVar2;
+
+  if ((param_3 & 0x30000) == 0) {
+    return 0;
+  }
+  iVar1 = OBJ_obj2nid((ASN1_OBJECT *)**(undefined4 **)(*param_1 + 4));
+  if (((param_2 == (int *)0x0) || (*param_2 != 0x198)) ||
+     (group = EC_KEY_get0_group((EC_KEY *)param_2[5]), group == (EC_GROUP *)0x0)) {
+    return 0x39;
+  }
+  iVar2 = EC_GROUP_get_curve_name(group);
+  if (iVar2 == 0x2cb) {
+    if (iVar1 != -1 && iVar1 != 0x31b) {
+      return 0x3b;
+    }
+    iVar1 = param_3 << 0xe;
+  }
+  else {
+    if (iVar2 != 0x19f) {
+      return 0x3a;
+    }
+    if (iVar1 != -1 && iVar1 != 0x31a) {
+      return 0x3b;
+    }
+    iVar1 = param_3 << 0xf;
+  }
+  if (iVar1 < 0) {
+    return 0;
+  }
+  return 0x3c;
+}

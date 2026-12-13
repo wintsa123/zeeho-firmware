@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 FT_Outline_Render 的调用。
+// 名称：FT_Outline_Render
+// 地址：0x18344
+// 组件：libqoffscreen.so
+// 反编译器：Ghidra 12.2
+
+void FT_Outline_Render(void)
+
+{
+  FT_Outline_Render();
+  return;
+}

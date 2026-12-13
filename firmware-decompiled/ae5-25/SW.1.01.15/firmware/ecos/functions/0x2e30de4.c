@@ -1,0 +1,20 @@
+// 功能：功能未能确认；调用 FUN_ram_02d277d6、FUN_ram_02d2787a。
+// 名称：FUN_ram_02e30de4
+// 地址：0x2e30de4
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02e30de4(void)
+
+{
+  int unaff_gp;
+
+  if (*(int *)(unaff_gp + -0x1ee18) == -1) {
+    FUN_ram_02d277d6(unaff_gp + -0x209f0);
+    FUN_ram_02d2787a(0x34,1);
+    *(undefined4 *)(unaff_gp + -0x1ee18) = 1;
+    return;
+  }
+  FUN_ram_02e6869e("[TCON][%s:%d] Forgot to run pm_uninit?\n","MIPI_PM_Init",0x1486);
+  return;
+}

@@ -1,0 +1,69 @@
+// 功能：功能未能确认；可见对 android::RefBase::decStrong、pthread_mutex_destroy 的调用。
+// 名称：FUN_00023170
+// 地址：0x23170
+// 组件：device_server
+// 反编译器：Ghidra 12.2
+
+int * FUN_00023170(int *param_1,int param_2,int *param_3)
+
+{
+  undefined **ppuVar1;
+  int iVar2;
+  undefined **ppuVar3;
+  undefined *puVar4;
+  int *piVar5;
+
+  if (param_2 == 0) {
+    ppuVar3 = (undefined **)*param_3;
+  }
+  else {
+    ppuVar3 = &PTR_LAB_000228a8_1_000426b4;
+  }
+  *param_1 = (int)ppuVar3;
+  if (param_2 == 0) {
+    ppuVar1 = (undefined **)param_3[1];
+    puVar4 = ppuVar3[-0xe];
+  }
+  else {
+    puVar4 = (undefined *)0x0;
+    ppuVar1 = &PTR_LAB_000228a8_1_000426b4;
+  }
+  *(undefined ***)((int)param_1 + (int)puVar4) = ppuVar1;
+  if (param_2 == 0) {
+    ppuVar3 = (undefined **)param_3[2];
+    iVar2 = *(int *)(*param_1 + -0x30);
+  }
+  else {
+    iVar2 = 0;
+    ppuVar3 = &PTR_LAB_000228a8_1_000426b4;
+  }
+  *(undefined ***)((int)param_1 + iVar2) = ppuVar3;
+  if (param_2 == 0) {
+    ppuVar3 = (undefined **)param_3[3];
+    iVar2 = *(int *)(*param_1 + -0xc);
+  }
+  else {
+    iVar2 = 0x2c;
+    ppuVar3 = &PTR_LAB_00023270_1_000426f8;
+  }
+  *(undefined ***)((int)param_1 + iVar2) = ppuVar3;
+  piVar5 = (int *)param_1[1];
+  if (piVar5 != (int *)0x0) {
+    android::RefBase::decStrong((void *)(*(int *)(*piVar5 + -0xc) + (int)piVar5));
+  }
+  param_1[1] = 0;
+  FUN_00022f94(param_1 + 9,0);
+  FUN_00019438(param_1 + 8,0);
+  FUN_00022f26(param_1 + 9);
+  FUN_000193ca(param_1 + 8);
+  pthread_mutex_destroy((pthread_mutex_t *)(param_1 + 2));
+  android::sp<volume::VolumeManagerNotifierItf>::~sp
+            ((sp<volume::VolumeManagerNotifierItf> *)(param_1 + 1));
+  if (param_2 << 0x1e < 0) {
+    FUN_00022ab0(param_1,&PTR_PTR_00040998);
+    *param_1 = (int)&PTR___cxa_pure_virtual_00042580;
+    *(undefined **)(param_1 + 0xb) = &DAT_000425c0;
+    android::RefBase::~RefBase((RefBase *)(param_1 + 0xb));
+  }
+  return param_1;
+}

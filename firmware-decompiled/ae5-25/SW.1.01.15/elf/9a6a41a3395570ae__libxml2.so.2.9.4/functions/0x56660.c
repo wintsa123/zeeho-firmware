@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 xmlDocGetRootElement、xmlStrEqual 的调用。
+// 名称：FUN_00056660
+// 地址：0x56660
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00056660(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 *puVar3;
+  undefined1 auStack_5c [56];
+
+  iVar1 = xmlDocGetRootElement(param_2);
+  if ((iVar1 == 0) || (*(int *)(iVar1 + 8) == 0)) {
+    FUN_0005544c(param_1,0x20d,"no root element\n",0);
+    return 0;
+  }
+  if (((*(int *)(param_2 + 0x2c) != 0) && (*(int *)(*(int *)(param_2 + 0x2c) + 8) != 0)) &&
+     (iVar2 = xmlStrEqual(), iVar2 == 0)) {
+    if ((*(int *)(iVar1 + 0x24) != 0) &&
+       (iVar2 = *(int *)(*(int *)(iVar1 + 0x24) + 0xc), iVar2 != 0)) {
+      puVar3 = (undefined1 *)xmlBuildQName(*(undefined4 *)(iVar1 + 8),iVar2,auStack_5c,0x32);
+      if (puVar3 == (undefined1 *)0x0) {
+        FUN_00055320(param_1,0);
+        return 0;
+      }
+      iVar2 = xmlStrEqual(*(undefined4 *)(*(int *)(param_2 + 0x2c) + 8),puVar3);
+      if ((puVar3 != auStack_5c) && (puVar3 != *(undefined1 **)(iVar1 + 8))) {
+        (*xmlFree)(puVar3);
+      }
+      if (iVar2 == 1) {
+        return 1;
+      }
+    }
+    iVar2 = xmlStrEqual(*(undefined4 *)(*(int *)(param_2 + 0x2c) + 8),&DAT_000c42ec);
+    if ((iVar2 == 0) || (iVar2 = xmlStrEqual(*(undefined4 *)(iVar1 + 8),"html"), iVar2 == 0)) {
+      FUN_000554e8(param_1,iVar1,0x213,"root and DTD name do not match \'%s\' and \'%s\'\n",
+                   *(undefined4 *)(iVar1 + 8),*(undefined4 *)(*(int *)(param_2 + 0x2c) + 8),0);
+      return 0;
+    }
+  }
+  return 1;
+}

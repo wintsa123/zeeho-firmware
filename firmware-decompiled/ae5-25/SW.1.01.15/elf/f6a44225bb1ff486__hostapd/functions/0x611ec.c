@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 名称：FUN_000611ec
+// 地址：0x611ec
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000611ec(int param_1,int param_2)
+
+{
+  int iVar1;
+
+  if (param_1 != 0) {
+    if (*(int *)(param_1 + 0x40) == 0) {
+      return 0;
+    }
+    iVar1 = memcmp((void *)(param_1 + 0x20),(void *)(param_2 + 0xb0),0x20);
+    if (iVar1 == 0) {
+      FUN_000337a0(2,
+                   "DPP: New scanned QR Code has matching public key that was needed to continue DPP Authentication exchange with %02x:%02x:%02x:%02x:%02x:%02x"
+                   ,*(undefined1 *)(param_1 + 0x58),*(undefined1 *)(param_1 + 0x59),
+                   *(undefined1 *)(param_1 + 0x5a),*(undefined1 *)(param_1 + 0x5b),
+                   *(undefined1 *)(param_1 + 0x5c),*(undefined1 *)(param_1 + 0x5d));
+      *(int *)(param_1 + 0x10) = param_2;
+      iVar1 = FUN_00060844(param_1);
+      if (iVar1 < 0) {
+        return 0xffffffff;
+      }
+      return 1;
+    }
+  }
+  return 0;
+}

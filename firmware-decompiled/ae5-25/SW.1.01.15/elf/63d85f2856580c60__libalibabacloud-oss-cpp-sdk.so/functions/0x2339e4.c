@@ -1,0 +1,20 @@
+// 功能：原样返回传入的 this。
+// 名称：base
+// 地址：0x2339e4
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* __gnu_cxx::__normal_iterator<std::__detail::_State<char>*,
+   std::vector<std::__detail::_State<char>, std::allocator<std::__detail::_State<char> > > >::base()
+   const */
+
+__normal_iterator<std::__detail::_State<char>*,std::vector<std::__detail::_State<char>,std::allocator<std::__detail::_State<char>>>>
+* __thiscall
+__gnu_cxx::
+__normal_iterator<std::__detail::_State<char>*,std::vector<std::__detail::_State<char>,std::allocator<std::__detail::_State<char>>>>
+::base(__normal_iterator<std::__detail::_State<char>*,std::vector<std::__detail::_State<char>,std::allocator<std::__detail::_State<char>>>>
+       *this)
+
+{
+  return this;
+}

@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 MaybeNewExtension、Reserve 的调用。
+// 名称：AddBool
+// 地址：0x1efc0
+// 组件：libprotobuf-lite.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::internal::ExtensionSet::AddBool(int, unsigned char, bool, bool,
+   google::protobuf::FieldDescriptor const*) */
+
+void __thiscall
+google::protobuf::internal::ExtensionSet::AddBool
+          (ExtensionSet *this,int param_1,uchar param_2,bool param_3,bool param_4,
+          FieldDescriptor *param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  RepeatedField<bool> *this_00;
+  Extension *local_14;
+
+  iVar1 = MaybeNewExtension(this,param_1,param_5,&local_14);
+  if (iVar1 == 0) {
+    this_00 = *(RepeatedField<bool> **)local_14;
+    iVar2 = *(int *)(this_00 + 4);
+    iVar1 = *(int *)(this_00 + 8);
+    if (iVar2 != iVar1) goto LAB_0001efe2;
+  }
+  else {
+    local_14[0xb] = (Extension)param_3;
+    local_14[9] = (Extension)0x1;
+    local_14[8] = (Extension)param_2;
+    this_00 = operator_new(0xc);
+    iVar1 = 0;
+    *(undefined4 *)this_00 = 0;
+    *(undefined4 *)(this_00 + 4) = 0;
+    *(undefined4 *)(this_00 + 8) = 0;
+    *(RepeatedField<bool> **)local_14 = this_00;
+  }
+  RepeatedField<bool>::Reserve(this_00,iVar1 + 1);
+  iVar2 = *(int *)(this_00 + 4);
+LAB_0001efe2:
+  *(int *)(this_00 + 4) = iVar2 + 1;
+  *(bool *)(*(int *)this_00 + iVar2) = param_4;
+  return;
+}

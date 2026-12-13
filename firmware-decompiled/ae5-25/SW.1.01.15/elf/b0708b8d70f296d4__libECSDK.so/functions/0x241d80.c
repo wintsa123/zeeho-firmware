@@ -1,0 +1,24 @@
+// 功能：功能未能确认；通过 *param_2 + 0x18 处的函数指针间接调用。
+// 名称：put
+// 地址：0x241d80
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::num_put<char, std::ostreambuf_iterator<char, std::char_traits<char> >
+   >::put(std::ostreambuf_iterator<char, std::char_traits<char> >, std::ios_base&, char, unsigned
+   long long) const */
+
+undefined4
+std::num_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::put
+          (undefined4 param_1,int *param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5,
+          undefined1 param_6,undefined4 param_7,undefined4 param_8)
+
+{
+  if (*(code **)(*param_2 + 0x18) == do_put) {
+    _M_insert_int<unsigned_long_long>
+              (param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8);
+    return param_1;
+  }
+  (**(code **)(*param_2 + 0x18))(param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8);
+  return param_1;
+}

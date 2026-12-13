@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 direct_vsnprintf、direct_log_printf 的调用。
+// 名称：direct_messages_bug
+// 地址：0x19cd8
+// 组件：libdirect-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+void direct_messages_bug(undefined4 param_1,undefined4 param_2,undefined4 param_3,char *param_4,
+                        undefined1 param_5)
+
+{
+  undefined1 uStack00000000;
+  char acStack_218 [512];
+
+  direct_vsnprintf(acStack_218,0x200,param_4,&param_5);
+  direct_log_printf(0," (!?!)  *** BUG [%s] *** [%s:%d in %s()]\n",acStack_218,param_2,param_3,
+                    param_1);
+  direct_trace_print_stack(0);
+  return;
+}

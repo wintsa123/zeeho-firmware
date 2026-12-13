@@ -1,0 +1,578 @@
+[
+  {
+    "address": "0x28000",
+    "name": "read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28004",
+    "name": "data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28008",
+    "name": "videoAttr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::videoAttr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2800c",
+    "name": "operator.new[]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new[]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28014",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28018",
+    "name": "operator.delete[]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete[]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2801c",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28020",
+    "name": "travmeta",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::travmeta",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28024",
+    "name": "Parameter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::Parameter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28028",
+    "name": "stall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::TransCaller::stall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2802c",
+    "name": "TransCaller",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::TransCaller::TransCaller",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28030",
+    "name": "PePlayer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::PePlayer::PePlayer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28038",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2803c",
+    "name": "writeDouble",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::writeDouble",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28040",
+    "name": "duration",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::duration",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28044",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28048",
+    "name": "writeBool",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::writeBool",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2804c",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28050",
+    "name": "FFmpegMetaData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::FFmpegMetaData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28054",
+    "name": "writeString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::writeString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28058",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2805c",
+    "name": "write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28060",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28064",
+    "name": "isSeekable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::isSeekable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28068",
+    "name": "metadata",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::metadata",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2806c",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28070",
+    "name": "writeChar",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::writeChar",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28074",
+    "name": "transform",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Callee::transform",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28078",
+    "name": "size",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::size",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2807c",
+    "name": "transform",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Callee::transform",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28080",
+    "name": "info",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::ShareMemory::info",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28084",
+    "name": "state",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::PePlayer::state",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28088",
+    "name": "~Parameter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::~Parameter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2808c",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28090",
+    "name": "readInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::readInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28094",
+    "name": "writeLongLong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::writeLongLong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28098",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2809c",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280a0",
+    "name": "subtitleAttr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::subtitleAttr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280a4",
+    "name": "writeInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::writeInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280a8",
+    "name": "readString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::readString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280ac",
+    "name": "~FFmpegMetaData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::~FFmpegMetaData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280b0",
+    "name": "type",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::type",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280b4",
+    "name": "run",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::TransCaller::run",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280b8",
+    "name": "readDouble",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::readDouble",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280bc",
+    "name": "programNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::programNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280c8",
+    "name": "strdup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strdup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280cc",
+    "name": "malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280d0",
+    "name": "thumbnail",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::thumbnail",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280d4",
+    "name": "videoTrackNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::videoTrackNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280d8",
+    "name": "readLongLong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::readLongLong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280dc",
+    "name": "bitrate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::bitrate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280e0",
+    "name": "readBool",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::readBool",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280e4",
+    "name": "LogPrint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::LogPrint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280e8",
+    "name": "audioTrackNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::audioTrackNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280ec",
+    "name": "strncmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strncmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280f0",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280f4",
+    "name": "audioAttr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::audioAttr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280f8",
+    "name": "subtitleTrackNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::subtitleTrackNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x280fc",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28100",
+    "name": "data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::ShareMemory::data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28104",
+    "name": "exit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::exit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28110",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x28114",
+    "name": "setUrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::playback::FFmpegMetaData::setUrl",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

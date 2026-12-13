@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 名称：sbumpc
+// 地址：0x41d089e0
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::streambuf::sbumpc() */
+
+uint __thiscall std::streambuf::sbumpc(streambuf *this)
+
+{
+  byte bVar1;
+  uint uVar2;
+  int iVar3;
+  byte *pbVar4;
+  code *UNRECOVERED_JUMPTABLE;
+
+  pbVar4 = *(byte **)(this + 8);
+  if (*(byte **)(this + 0xc) <= pbVar4) {
+    UNRECOVERED_JUMPTABLE = *(code **)(*(int *)this + 0x28);
+    if (UNRECOVERED_JUMPTABLE != uflow) {
+                    /* WARNING: Could not recover jumptable at 0x41d08a1a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      uVar2 = (*UNRECOVERED_JUMPTABLE)();
+      return uVar2;
+    }
+    UNRECOVERED_JUMPTABLE = *(code **)(*(int *)this + 0x24);
+    if ((UNRECOVERED_JUMPTABLE == underflow) || (iVar3 = (*UNRECOVERED_JUMPTABLE)(), iVar3 == -1)) {
+      return 0xffffffff;
+    }
+    pbVar4 = *(byte **)(this + 8);
+  }
+  bVar1 = *pbVar4;
+  *(byte **)(this + 8) = pbVar4 + 1;
+  return (uint)bVar1;
+}

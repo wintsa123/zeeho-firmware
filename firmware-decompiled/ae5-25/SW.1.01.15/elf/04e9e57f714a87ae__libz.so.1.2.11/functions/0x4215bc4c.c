@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 名称：gzdopen
+// 地址：0x4215bc4c
+// 组件：libz.so.1.2.11
+// 反编译器：Ghidra 12.2
+
+undefined4 gzdopen(int param_1,undefined4 param_2)
+
+{
+  char *param0;
+  undefined4 uVar1;
+
+  if ((param_1 == -1) || (param0 = malloc(0x13), param0 == (char *)0x0)) {
+    return 0;
+  }
+  snprintf(param0,0x13,"<fd:%d>",param_1);
+  uVar1 = FUN_4215b8d0(param0,param_1,param_2);
+  free(param0);
+  return uVar1;
+}

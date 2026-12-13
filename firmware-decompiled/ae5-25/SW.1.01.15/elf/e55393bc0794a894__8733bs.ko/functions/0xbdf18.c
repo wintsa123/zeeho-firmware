@@ -1,0 +1,91 @@
+// 功能：功能未能确认；可见对 switch_efuse_bank_87xx、eeprom_parser_87xx 的调用。
+// 名称：dump_log_efuse_map_87xx
+// 地址：0xbdf18
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+int dump_log_efuse_map_87xx(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  uVar3 = *(undefined4 *)(param_1 + 0x9c);
+  if ((param_2 == 2) && (1 < *(int *)(param_1 + 0x1ac) - 1U)) {
+    iVar1 = 0x54;
+  }
+  else {
+    (**(code **)(*(int *)(param_1 + 0x108) + 0x6c))
+              (*(undefined4 *)(param_1 + 0xfc),0,3,"[TRACE]%s ===>\n","dump_log_efuse_map_87xx");
+    (**(code **)(*(int *)(param_1 + 0x108) + 0x6c))
+              (*(undefined4 *)(param_1 + 0xfc),0,3,"[TRACE]cfg = %d\n",param_2);
+    if (*(int *)(param_1 + 300) == 2) {
+      (**(code **)(*(int *)(param_1 + 0x108) + 0x6c))
+                (*(undefined4 *)(param_1 + 0xfc),0,2,"[WARN]Wait event(efuse)\n");
+      iVar1 = 0x43;
+    }
+    else if (*(int *)(param_1 + 0x128) == 0) {
+      if (*(int *)(param_1 + 0x1a8) == 0) {
+        (**(code **)(*(int *)(param_1 + 0x108) + 0x6c))
+                  (*(undefined4 *)(param_1 + 0xfc),0,1,"[ERR]Dump efuse in suspend\n");
+      }
+      *(undefined4 *)(param_1 + 300) = 1;
+      *(byte *)(param_1 + 0x94) = *(byte *)(param_1 + 0x94) | 2;
+      iVar1 = switch_efuse_bank_87xx(param_1,0);
+      if (iVar1 == 0) {
+        iVar1 = FUN_000bd67e(param_1,param_2);
+        if (iVar1 == 0) {
+          if (*(char *)(param_1 + 0x1f0) == '\x01') {
+            *(undefined4 *)(param_1 + 300) = 4;
+            iVar1 = (**(code **)(*(int *)(param_1 + 0x108) + 0x4c))
+                              (*(undefined4 *)(param_1 + 0xfc),uVar3);
+            if (iVar1 == 0) {
+              (**(code **)(*(int *)(param_1 + 0x108) + 0x6c))
+                        (*(undefined4 *)(param_1 + 0xfc),0,1,"[ERR]malloc map\n");
+              return 4;
+            }
+            (**(code **)(*(int *)(param_1 + 0x108) + 0x54))
+                      (*(undefined4 *)(param_1 + 0xfc),iVar1,0xff,uVar3);
+            iVar2 = eeprom_parser_87xx(param_1,*(undefined4 *)(param_1 + 0x100),iVar1);
+            if (iVar2 != 0) {
+              (**(code **)(*(int *)(param_1 + 0x108) + 0x48))
+                        (*(undefined4 *)(param_1 + 0xfc),iVar1,uVar3);
+              return 0x48;
+            }
+            (**(code **)(*(int *)(param_1 + 0x108) + 0x74))
+                      (*(undefined4 *)(param_1 + 0xfc),2,*(undefined4 *)(param_1 + 300),iVar1,uVar3)
+            ;
+            *(byte *)(param_1 + 0x94) = *(byte *)(param_1 + 0x94) & 0xfd;
+            (**(code **)(*(int *)(param_1 + 0x108) + 0x48))
+                      (*(undefined4 *)(param_1 + 0xfc),iVar1,uVar3);
+          }
+          iVar1 = cnv_efuse_state_87xx(param_1,0);
+          if (iVar1 == 0) {
+            (**(code **)(*(int *)(param_1 + 0x108) + 0x6c))
+                      (*(undefined4 *)(param_1 + 0xfc),0,3,"[TRACE]%s <===\n",
+                       "dump_log_efuse_map_87xx");
+            iVar1 = 0;
+          }
+          else {
+            iVar1 = 0x44;
+          }
+        }
+        else {
+          (**(code **)(*(int *)(param_1 + 0x108) + 0x6c))
+                    (*(undefined4 *)(param_1 + 0xfc),0,1,"[ERR]dump efuse\n");
+        }
+      }
+      else {
+        (**(code **)(*(int *)(param_1 + 0x108) + 0x6c))
+                  (*(undefined4 *)(param_1 + 0xfc),0,1,"[ERR]switch efuse bank\n");
+      }
+    }
+    else {
+      (**(code **)(*(int *)(param_1 + 0x108) + 0x6c))
+                (*(undefined4 *)(param_1 + 0xfc),0,2,"[WARN]Not idle(efuse)\n");
+      iVar1 = 0x44;
+    }
+  }
+  return iVar1;
+}

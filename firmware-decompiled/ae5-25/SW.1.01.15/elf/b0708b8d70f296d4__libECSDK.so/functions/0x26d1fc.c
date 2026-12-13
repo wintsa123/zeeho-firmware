@@ -1,0 +1,143 @@
+// 功能：wofstream：交换对象内容。
+// 名称：swap
+// 地址：0x26d1fc
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wofstream::swap(std::wofstream&) */
+
+void std::wofstream::swap(wofstream *param_1)
+
+{
+  wofstream wVar1;
+  wofstream wVar2;
+  ios_base iVar3;
+  ios_base iVar4;
+  int iVar5;
+  int *in_r1;
+  int iVar6;
+  undefined4 uVar7;
+  int iVar8;
+  ios_base *this;
+  ios_base *this_00;
+  undefined4 uVar9;
+  int iVar10;
+  undefined4 uVar11;
+  int iVar12;
+  locale alStack_20 [12];
+
+  this_00 = (ios_base *)(param_1 + *(int *)(*(int *)param_1 + -0xc));
+  this = (ios_base *)(*(int *)(*in_r1 + -0xc) + (int)in_r1);
+  ios_base::_M_swap(this_00,this);
+  wios::_M_cache_locale((wios *)this_00,(locale *)(this_00 + 0x6c));
+  wios::_M_cache_locale((wios *)this,(locale *)(this + 0x6c));
+  uVar7 = *(undefined4 *)(this_00 + 0x70);
+  uVar11 = *(undefined4 *)(this + 0x74);
+  uVar9 = *(undefined4 *)(this_00 + 0x74);
+  *(undefined4 *)(this_00 + 0x70) = *(undefined4 *)(this + 0x70);
+  iVar3 = this_00[0x78];
+  *(undefined4 *)(this + 0x70) = uVar7;
+  iVar4 = this[0x78];
+  *(undefined4 *)(this_00 + 0x74) = uVar11;
+  *(undefined4 *)(this + 0x74) = uVar9;
+  this_00[0x78] = iVar4;
+  this[0x78] = iVar3;
+  iVar8 = *(int *)(param_1 + 8);
+  *(int *)(param_1 + 8) = in_r1[2];
+  in_r1[2] = iVar8;
+  iVar8 = *(int *)(param_1 + 0xc);
+  *(int *)(param_1 + 0xc) = in_r1[3];
+  in_r1[3] = iVar8;
+  iVar8 = *(int *)(param_1 + 0x10);
+  *(int *)(param_1 + 0x10) = in_r1[4];
+  in_r1[4] = iVar8;
+  iVar8 = *(int *)(param_1 + 0x14);
+  *(int *)(param_1 + 0x14) = in_r1[5];
+  in_r1[5] = iVar8;
+  iVar8 = *(int *)(param_1 + 0x18);
+  *(int *)(param_1 + 0x18) = in_r1[6];
+  in_r1[6] = iVar8;
+  iVar8 = *(int *)(param_1 + 0x1c);
+  *(int *)(param_1 + 0x1c) = in_r1[7];
+  in_r1[7] = iVar8;
+  locale::locale(alStack_20,(locale *)(param_1 + 0x20));
+  locale::operator=((locale *)(param_1 + 0x20),(locale *)(in_r1 + 8));
+  locale::operator=((locale *)(in_r1 + 8),alStack_20);
+  locale::~locale(alStack_20);
+  iVar8 = *(int *)(param_1 + 0x3c);
+  wVar1 = param_1[0x40];
+  wVar2 = *(wofstream *)(in_r1 + 0x10);
+  *(int *)(param_1 + 0x3c) = in_r1[0xf];
+  iVar6 = *(int *)(param_1 + 0x44);
+  in_r1[0xf] = iVar8;
+  iVar8 = in_r1[0x11];
+  param_1[0x40] = wVar2;
+  *(wofstream *)(in_r1 + 0x10) = wVar1;
+  *(int *)(param_1 + 0x44) = iVar8;
+  in_r1[0x11] = iVar6;
+  iVar8 = *(int *)(param_1 + 0x48);
+  iVar6 = *(int *)(param_1 + 0x4c);
+  iVar5 = in_r1[0x13];
+  *(int *)(param_1 + 0x48) = in_r1[0x12];
+  *(int *)(param_1 + 0x4c) = iVar5;
+  in_r1[0x12] = iVar8;
+  in_r1[0x13] = iVar6;
+  iVar8 = *(int *)(param_1 + 0x50);
+  iVar6 = *(int *)(param_1 + 0x54);
+  iVar5 = in_r1[0x15];
+  *(int *)(param_1 + 0x50) = in_r1[0x14];
+  *(int *)(param_1 + 0x54) = iVar5;
+  in_r1[0x14] = iVar8;
+  in_r1[0x15] = iVar6;
+  iVar8 = *(int *)(param_1 + 0x58);
+  iVar6 = *(int *)(param_1 + 0x5c);
+  iVar5 = in_r1[0x17];
+  *(int *)(param_1 + 0x58) = in_r1[0x16];
+  *(int *)(param_1 + 0x5c) = iVar5;
+  in_r1[0x16] = iVar8;
+  in_r1[0x17] = iVar6;
+  iVar5 = *(int *)(param_1 + 100);
+  wVar1 = param_1[0x68];
+  iVar6 = *(int *)(param_1 + 0x80);
+  iVar12 = *(int *)(param_1 + 0x60);
+  iVar10 = in_r1[0x19];
+  wVar2 = *(wofstream *)(in_r1 + 0x1a);
+  *(int *)(param_1 + 0x60) = in_r1[0x18];
+  iVar8 = in_r1[0x20];
+  in_r1[0x18] = iVar12;
+  *(int *)(param_1 + 100) = iVar10;
+  in_r1[0x19] = iVar5;
+  param_1[0x68] = wVar2;
+  *(wofstream *)(in_r1 + 0x1a) = wVar1;
+  *(int *)(param_1 + 0x80) = iVar8;
+  in_r1[0x20] = iVar6;
+  iVar8 = *(int *)(param_1 + 0x84);
+  iVar5 = *(int *)(param_1 + 0x88);
+  iVar6 = in_r1[0x22];
+  *(int *)(param_1 + 0x84) = in_r1[0x21];
+  wVar1 = param_1[0x69];
+  in_r1[0x21] = iVar8;
+  wVar2 = *(wofstream *)((int)in_r1 + 0x69);
+  *(int *)(param_1 + 0x88) = iVar6;
+  in_r1[0x22] = iVar5;
+  iVar5 = *(int *)(param_1 + 0x8c);
+  iVar8 = *(int *)(param_1 + 0x70);
+  *(int *)(param_1 + 0x8c) = in_r1[0x23];
+  iVar6 = in_r1[0x1c];
+  in_r1[0x23] = iVar5;
+  param_1[0x69] = wVar2;
+  *(wofstream *)((int)in_r1 + 0x69) = wVar1;
+  wVar1 = param_1[0x6a];
+  param_1[0x6a] = *(wofstream *)((int)in_r1 + 0x6a);
+  *(wofstream *)((int)in_r1 + 0x6a) = wVar1;
+  wVar1 = *(wofstream *)(in_r1 + 0x1e);
+  *(int *)(param_1 + 0x70) = iVar6;
+  wVar2 = param_1[0x78];
+  in_r1[0x1c] = iVar8;
+  iVar8 = *(int *)(param_1 + 0x74);
+  *(int *)(param_1 + 0x74) = in_r1[0x1d];
+  in_r1[0x1d] = iVar8;
+  param_1[0x78] = wVar1;
+  *(wofstream *)(in_r1 + 0x1e) = wVar2;
+  return;
+}

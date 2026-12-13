@@ -1,0 +1,106 @@
+// 功能：功能未能确认；可见对 printk、_rtw_zmalloc 的调用。
+// 名称：FUN_0007bfdc
+// 地址：0x7bfdc
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0007bfdc(int param_1,int param_2,uint param_3,undefined4 param_4,int param_5)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  undefined4 uVar5;
+  int iVar6;
+  undefined4 local_2c;
+  undefined4 local_28;
+  int local_24;
+
+  local_28 = 0;
+  local_2c = 0;
+  if (3 < rtw_drv_log_level) {
+    printk("%s%sRTW: %s beacon_head_len=%zu, beacon_tail_len=%zu\n",&_LC1,&_LC1,"rtw_add_beacon",
+           param_3,param_5);
+  }
+  uVar4 = ((*(uint *)(param_1 + 0x18) ^ 0x10) & 0x1f) >> 4;
+  if (param_3 < 0x18) {
+    uVar4 = 1;
+  }
+  if (uVar4 != 0) {
+    return 0xffffffea;
+  }
+  iVar6 = param_3 + param_5;
+  iVar2 = _rtw_zmalloc(iVar6);
+  if (iVar2 == 0) {
+    return 0xfffffff4;
+  }
+  _rtw_memcpy(iVar2,param_2 + 0x18,param_3 - 0x18);
+  _rtw_memcpy(iVar2 + (param_3 - 0x18),param_4,param_5);
+  local_24 = iVar6 + -0x18;
+  iVar3 = rtw_get_wps_ie(iVar2 + 0xc,iVar6 + -0x24,0,&local_28);
+  if ((iVar3 != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: add bcn, wps_ielen=%d\n",&_LC1,&_LC1,local_28);
+  }
+  if (*(char *)(param_1 + 0x44a0) == '\x02') {
+    iVar3 = rtw_get_p2p_ie(iVar2 + 0xc,local_24 + -0xc,0,&local_2c);
+    if (iVar3 == 0) {
+      bVar1 = false;
+    }
+    else {
+      if (rtw_drv_log_level < 4) {
+        if (*(int *)(param_1 + 0x437c) != 0) {
+LAB_0007c114:
+          _rtw_p2p_set_role(param_1 + 0x4090,3);
+          if (*(int *)(param_1 + 0x437c) != 10) {
+            *(undefined4 *)(param_1 + 0x437c) = 10;
+          }
+          *(undefined1 *)(param_1 + 0x43a2) = 0xf;
+          bVar1 = true;
+          goto LAB_0007c0a2;
+        }
+      }
+      else {
+        printk("%s%sRTW: got p2p_ie, len=%d\n",&_LC1,&_LC1,local_2c);
+        if (*(int *)(param_1 + 0x437c) != 0) {
+          if (3 < rtw_drv_log_level) {
+            printk("%s%sRTW: enter GO Mode, p2p_ielen=%d\n",&_LC1,&_LC1,local_2c);
+          }
+          goto LAB_0007c114;
+        }
+      }
+      iVar3 = rtw_p2p_enable(param_1,3);
+      uVar5 = 0xffffffa1;
+      if (iVar3 == 0) goto LAB_0007c0c4;
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: Enable P2P function for the first time\n",&_LC1,&_LC1);
+      }
+      *(undefined4 *)(param_1 + 0x14ac) = 3;
+      bVar1 = true;
+    }
+  }
+  else {
+    bVar1 = false;
+  }
+LAB_0007c0a2:
+  if (*(char *)(*(int *)(param_1 + 0x14) + 0xd99) == '\x01') {
+    rtw_ies_remove_ie(iVar2,&local_24,0xc,0xdd,&P2P_OUI,4);
+    rtw_ies_remove_ie(iVar2,&local_24,0xc,0xdd,&WFD_OUI,4);
+  }
+  iVar3 = rtw_check_beacon_data(param_1,iVar2,local_24);
+  if (iVar3 == 1) {
+    if (bVar1) {
+      *(undefined1 *)(param_1 + 0x4391) = *(undefined1 *)(param_1 + 0x6c8);
+      uVar5 = 0;
+    }
+    else {
+      uVar5 = 0;
+    }
+  }
+  else {
+    uVar5 = 0xffffffea;
+  }
+LAB_0007c0c4:
+  _rtw_mfree(iVar2,iVar6);
+  return uVar5;
+}

@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 名称：rtw_dump_fw_info
+// 地址：0x9235a
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_dump_fw_info(int param_1,int param_2)
+
+{
+  int iVar1;
+
+  if (param_2 == 0) {
+    return;
+  }
+  iVar1 = *(int *)(param_2 + 0x44f0);
+  if (*(char *)(iVar1 + 0x35) == '\0') {
+    if (param_1 == 0) {
+      if (rtw_drv_log_level != 0) {
+        printk("%s%sRTW: FW not ready\n",&_LC2,&_LC2);
+      }
+    }
+    else {
+      seq_printf(param_1,"FW not ready\n");
+    }
+  }
+  else if (param_1 == 0) {
+    if (rtw_drv_log_level != 0) {
+      printk("%s%sRTW: FW VER -%d.%d\n",&_LC2,&_LC2,*(undefined2 *)(iVar1 + 0x2c),
+             *(undefined2 *)(iVar1 + 0x30));
+    }
+  }
+  else {
+    seq_printf(param_1,"FW VER -%d.%d\n",*(undefined2 *)(iVar1 + 0x2c),*(undefined2 *)(iVar1 + 0x30)
+              );
+  }
+  return;
+}

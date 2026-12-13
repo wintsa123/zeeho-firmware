@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 名称：aws_byte_cursor_eq_c_str
+// 地址：0x55cc60
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+undefined1 aws_byte_cursor_eq_c_str(undefined4 *param_1,int param_2)
+
+{
+  char cVar1;
+  undefined1 uVar2;
+
+  cVar1 = aws_byte_cursor_is_valid(param_1);
+  if (cVar1 != '\x01') {
+                    /* WARNING: Subroutine does not return */
+    aws_fatal_assert("aws_byte_cursor_is_valid(cursor)",
+                     "/home/chenjian/11/downloadSDK/aws-sdk-cpp/crt/aws-crt-cpp/crt/aws-c-common/source/byte_buf.c"
+                     ,0x222);
+  }
+  if (param_2 == 0) {
+                    /* WARNING: Subroutine does not return */
+    aws_fatal_assert("c_str != ((void *)0)",
+                     "/home/chenjian/11/downloadSDK/aws-sdk-cpp/crt/aws-crt-cpp/crt/aws-c-common/source/byte_buf.c"
+                     ,0x223);
+  }
+  uVar2 = aws_array_eq_c_str(param_1[1],*param_1,param_2);
+  cVar1 = aws_byte_cursor_is_valid(param_1);
+  if (cVar1 != '\x01') {
+                    /* WARNING: Subroutine does not return */
+    aws_fatal_assert("aws_byte_cursor_is_valid(cursor)",
+                     "/home/chenjian/11/downloadSDK/aws-sdk-cpp/crt/aws-crt-cpp/crt/aws-c-common/source/byte_buf.c"
+                     ,0x225);
+  }
+  return uVar2;
+}

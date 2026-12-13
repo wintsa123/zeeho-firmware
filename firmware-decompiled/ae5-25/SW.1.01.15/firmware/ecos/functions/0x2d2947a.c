@@ -1,0 +1,18 @@
+// 功能：功能未能确认；调用 FUN_ram_02d1adfc、FUN_ram_02d1adb8。
+// 名称：FUN_ram_02d2947a
+// 地址：0x2d2947a
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02d2947a(void)
+
+{
+  int iVar1;
+  int unaff_gp;
+
+  FUN_ram_02d1adfc(*(undefined4 *)(*(int *)(unaff_gp + -0x29f8) + 8),0xffffffff);
+  iVar1 = *(int *)(unaff_gp + -0x29f8);
+  *(int *)(iVar1 + 4) = *(int *)(iVar1 + 4) + 1;
+  FUN_ram_02d1adb8(*(undefined4 *)(iVar1 + 8));
+  return;
+}

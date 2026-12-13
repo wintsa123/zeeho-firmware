@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 windowHandle、QWindow::handle 的调用。
+// 名称：mapToGlobal
+// 地址：0x41892c0e
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QWidget::mapToGlobal(QPoint const&) const */
+
+QPoint * QWidget::mapToGlobal(QPoint *param_1)
+
+{
+  int iVar1;
+  QWidget *in_r1;
+  int *in_r2;
+  int iVar2;
+  int iVar3;
+
+  iVar3 = *in_r2;
+  iVar2 = in_r2[1];
+  do {
+    iVar1 = windowHandle(in_r1);
+    if ((iVar1 != 0) && (iVar1 = QWindow::handle(), iVar1 != 0)) {
+      QWindow::mapToGlobal(param_1);
+      return param_1;
+    }
+    iVar1 = *(int *)(in_r1 + 0x14);
+    iVar3 = iVar3 + *(int *)(iVar1 + 0x10);
+    iVar2 = iVar2 + *(int *)(iVar1 + 0x14);
+  } while ((-1 < *(int *)(iVar1 + 8) << 0x1f) &&
+          (in_r1 = *(QWidget **)(*(int *)(in_r1 + 4) + 8), in_r1 != (QWidget *)0x0));
+  *(int *)param_1 = iVar3;
+  *(int *)(param_1 + 4) = iVar2;
+  return param_1;
+}

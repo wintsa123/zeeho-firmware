@@ -1,0 +1,44 @@
+// 功能：AbortIncompleteMultipartUpload：执行赋值操作。
+// 名称：operator=
+// 地址：0x1cab16
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::S3::Model::AbortIncompleteMultipartUpload::TEMPNAMEPLACEHOLDERVALUE(Aws::Utils::Xml::XmlNode
+   const&) */
+
+AbortIncompleteMultipartUpload * __thiscall
+Aws::S3::Model::AbortIncompleteMultipartUpload::operator=
+          (AbortIncompleteMultipartUpload *this,XmlNode *param_1)
+
+{
+  char cVar1;
+  char *pcVar2;
+  undefined4 uVar3;
+  char acStack_60 [8];
+  XmlNode aXStack_58 [8];
+  string asStack_50 [24];
+  string asStack_38 [24];
+  string asStack_20 [24];
+
+  Aws::Utils::Xml::XmlNode::XmlNode(aXStack_58,param_1);
+  cVar1 = Aws::Utils::Xml::XmlNode::IsNull();
+  if (cVar1 != '\x01') {
+    Aws::Utils::Xml::XmlNode::FirstChild(acStack_60);
+    cVar1 = Aws::Utils::Xml::XmlNode::IsNull();
+    if (cVar1 != '\x01') {
+      Aws::Utils::Xml::XmlNode::GetText_abi_cxx11_();
+      Aws::Utils::Xml::DecodeEscapedXmlText(asStack_38);
+      std::__cxx11::string::c_str();
+      Aws::Utils::StringUtils::Trim_abi_cxx11_((char *)asStack_50);
+      pcVar2 = (char *)std::__cxx11::string::c_str();
+      uVar3 = Aws::Utils::StringUtils::ConvertToInt32(pcVar2);
+      *(undefined4 *)this = uVar3;
+      std::__cxx11::string::~string(asStack_50);
+      std::__cxx11::string::~string(asStack_38);
+      std::__cxx11::string::~string(asStack_20);
+      this[4] = (AbortIncompleteMultipartUpload)0x1;
+    }
+  }
+  return this;
+}

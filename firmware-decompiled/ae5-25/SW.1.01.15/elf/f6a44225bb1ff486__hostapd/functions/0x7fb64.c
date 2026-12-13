@@ -1,0 +1,31 @@
+// 功能：功能未能确认；检查条件 *param_2 == 0。
+// 名称：FUN_0007fb64
+// 地址：0x7fb64
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0007fb64(int param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+
+  if (*(int **)(param_1 + 0x464) == (int *)0x0) {
+    uVar1 = 0;
+    if (*param_2 == 0) {
+      for (iVar2 = 0; iVar2 < *(int *)(param_1 + 0x460); iVar2 = iVar2 + 1) {
+        if (*(int *)(*(int *)(param_1 + 0x45c) + iVar2 * 0x19c) == 1) {
+          return 1;
+        }
+      }
+      uVar1 = 0;
+    }
+  }
+  else {
+    uVar1 = 0;
+    if (*(int **)(param_1 + 0x464) != param_2) {
+      uVar1 = 1;
+    }
+  }
+  return uVar1;
+}

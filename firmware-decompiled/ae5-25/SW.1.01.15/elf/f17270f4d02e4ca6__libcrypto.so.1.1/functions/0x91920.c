@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x10 处的操作。
+// 名称：FUN_00091920
+// 地址：0x91920
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+void FUN_00091920(undefined4 *param_1)
+
+{
+  *param_1 = 0;
+  FUN_00090344(param_1 + 1);
+  FUN_00090344(param_1 + 6);
+  FUN_00090344(param_1 + 0xb);
+  *(undefined8 *)(param_1 + 0x10) = 0;
+  param_1[0x12] = 0;
+  return;
+}

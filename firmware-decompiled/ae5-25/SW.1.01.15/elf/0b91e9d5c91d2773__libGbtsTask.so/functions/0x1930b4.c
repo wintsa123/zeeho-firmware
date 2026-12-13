@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 CsrBtSdUtilDLAdd 的调用。
+// 名称：CsrBtSdUtilDLAddFromAddrOnly
+// 地址：0x1930b4
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtSdUtilDLAddFromAddrOnly(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined1 uStack_15;
+  int local_14;
+
+  local_14 = __stack_chk_guard;
+  CsrBtSdUtilDLAdd(param_1,param_2,0,1,&uStack_15,0);
+  if (local_14 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}

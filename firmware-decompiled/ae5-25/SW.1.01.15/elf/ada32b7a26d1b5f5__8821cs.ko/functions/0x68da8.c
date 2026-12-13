@@ -1,0 +1,13 @@
+// 功能：功能未能确认。
+// 名称：rtw_ms_to_sptime
+// 地址：0x68da8
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_ms_to_sptime(undefined4 *param_1,undefined4 param_2,uint param_3,int param_4)
+
+{
+  *param_1 = (int)((ulonglong)param_3 * 1000000);
+  param_1[1] = param_4 * 1000000 + (int)((ulonglong)param_3 * 1000000 >> 0x20);
+  return;
+}

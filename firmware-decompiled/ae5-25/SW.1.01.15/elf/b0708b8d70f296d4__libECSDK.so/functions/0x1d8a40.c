@@ -1,0 +1,14 @@
+// 功能：功能未能确认；可见对 ASN1_item_d2i 的调用。
+// 名称：d2i_X509
+// 地址：0x1d8a40
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+X509 * d2i_X509(X509 **a,uchar **in,long len)
+
+{
+  X509 *pXVar1;
+
+  pXVar1 = (X509 *)ASN1_item_d2i((ASN1_VALUE **)a,in,len,(ASN1_ITEM *)X509_it);
+  return pXVar1;
+}

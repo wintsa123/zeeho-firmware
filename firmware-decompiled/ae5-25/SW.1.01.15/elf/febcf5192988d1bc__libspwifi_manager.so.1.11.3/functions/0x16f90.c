@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 android::Mutex::lock、android::SortedVectorImpl::indexOf 的调用。
+// 名称：unregistApEventListener
+// 地址：0x16f90
+// 组件：libspwifi_manager.so.1.11.3
+// 反编译器：Ghidra 12.2
+
+/* spnetwork::SPWifiEventListenerImpl::unregistApEventListener(spnetwork::SPWifiApEventListener*) */
+
+undefined4 __thiscall
+spnetwork::SPWifiEventListenerImpl::unregistApEventListener
+          (SPWifiEventListenerImpl *this,SPWifiApEventListener *param_1)
+
+{
+  uint uVar1;
+  Mutex *local_34;
+  SPWifiApEventListener *local_30;
+  undefined1 auStack_28 [24];
+
+  FUN_00015e20(auStack_28,"SPWifiManagerImpl","SPWifiManagerImpl","unregistApEventListener",0);
+  local_34 = (Mutex *)(this + 0x40);
+  android::Mutex::lock(local_34);
+  local_30 = param_1;
+  uVar1 = android::SortedVectorImpl::indexOf(this + 4);
+  if (-1 < (int)uVar1) {
+    android::VectorImpl::removeItemsAt((uint)(this + 4),uVar1);
+  }
+  android::Mutex::Autolock::~Autolock((Autolock *)&local_34);
+  FUN_00015f04(auStack_28);
+  return 0;
+}

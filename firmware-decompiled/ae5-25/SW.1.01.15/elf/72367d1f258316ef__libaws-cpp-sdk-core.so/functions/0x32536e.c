@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::append、std::__cxx11::string::string 的调用。
+// 名称：operator+
+// 地址：0x32536e
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::__cxx11::string std::TEMPNAMEPLACEHOLDERVALUE(std::__cxx11::string&&, char const*) */
+
+string * std::operator+(string *param_1,char *param_2)
+
+{
+  string *psVar1;
+  type *ptVar2;
+
+  psVar1 = (string *)std::__cxx11::string::append(param_2);
+  ptVar2 = move<std::__cxx11::string&>(psVar1);
+  std::__cxx11::string::string(param_1,(string *)ptVar2);
+  return param_1;
+}

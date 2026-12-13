@@ -1,0 +1,524 @@
+[
+  {
+    "address": "0x27000",
+    "name": "strerror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strerror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27004",
+    "name": "__sigsetjmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__sigsetjmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27008",
+    "name": "connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2700c",
+    "name": "plist_dict_set_item",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_dict_set_item",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27010",
+    "name": "plist_from_xml",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_from_xml",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27014",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27018",
+    "name": "strncpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strncpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2701c",
+    "name": "plist_new_dict",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_dict",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27020",
+    "name": "recv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::recv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27024",
+    "name": "strcasecmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcasecmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27028",
+    "name": "listen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::listen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2702c",
+    "name": "pthread_kill",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_kill",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27030",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27034",
+    "name": "perror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::perror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27038",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2703c",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27040",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27044",
+    "name": "accept",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::accept",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27048",
+    "name": "socket",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::socket",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2704c",
+    "name": "fflush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fflush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27050",
+    "name": "plist_get_node_type",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_node_type",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27054",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27058",
+    "name": "unlink",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::unlink",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2705c",
+    "name": "plist_new_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27060",
+    "name": "pthread_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27064",
+    "name": "plist_to_xml",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_to_xml",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27068",
+    "name": "plist_dict_get_item",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_dict_get_item",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2706c",
+    "name": "strcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27070",
+    "name": "plist_array_get_size",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_array_get_size",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27074",
+    "name": "shutdown",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::shutdown",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27078",
+    "name": "bind",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::bind",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2707c",
+    "name": "select",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::select",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27080",
+    "name": "close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27084",
+    "name": "plist_get_string_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_string_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27088",
+    "name": "plist_get_uint_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_uint_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2708c",
+    "name": "__xstat64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__xstat64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27090",
+    "name": "fprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27094",
+    "name": "plist_new_uint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_uint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x27098",
+    "name": "malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2709c",
+    "name": "plist_new_string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270a0",
+    "name": "sleep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sleep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270a4",
+    "name": "send",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::send",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270a8",
+    "name": "plist_array_get_item",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_array_get_item",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270ac",
+    "name": "plist_get_data_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_data_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270b4",
+    "name": "__pthread_register_cancel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__pthread_register_cancel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270b8",
+    "name": "__pthread_unregister_cancel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__pthread_unregister_cancel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270bc",
+    "name": "plist_copy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_copy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270c0",
+    "name": "plist_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270c4",
+    "name": "gethostbyname",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gethostbyname",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270c8",
+    "name": "realloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::realloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270cc",
+    "name": "setsockopt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::setsockopt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270d0",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270d4",
+    "name": "__pthread_unwind_next",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__pthread_unwind_next",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270d8",
+    "name": "__errno_location",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__errno_location",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270dc",
+    "name": "pthread_cancel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_cancel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270e0",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270e4",
+    "name": "sprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x270e8",
+    "name": "pthread_join",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_join",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

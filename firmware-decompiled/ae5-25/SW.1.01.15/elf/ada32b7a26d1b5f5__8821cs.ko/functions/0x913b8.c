@@ -1,0 +1,68 @@
+// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 名称：rtw_efuse_file_map
+// 地址：0x913b8
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_efuse_file_map(int param_1,undefined4 param_2,uint *param_3,char *param_4)
+
+{
+  int iVar1;
+  size_t sVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  uint uVar5;
+  int iVar6;
+  int iVar7;
+  uint uVar8;
+  char *local_20 [2];
+
+  iVar6 = *(int *)(param_1 + 0x480);
+  iVar7 = *(int *)(iVar6 + 0x4558);
+  uVar4 = *param_3;
+  uVar8 = (uint)(ushort)param_3[1];
+  uVar5 = *(uint *)(((uint)local_20 & 0xffffe000) + 8);
+  if (!CARRY4(uVar4,uVar8) && uVar4 + uVar8 <= uVar5) {
+    uVar5 = 0;
+  }
+  if (uVar5 == 0) {
+    uVar4 = arm_copy_from_user(param_4,uVar4,uVar8);
+  }
+  else {
+    uVar4 = uVar8;
+  }
+  if (uVar4 == 0) {
+    iVar7 = iVar7 + 4000;
+    _rtw_memset(iVar7,0xff,0x400);
+    iVar1 = rtw_is_file_readable(param_4);
+    if (iVar1 == 1) {
+      if (3 < rtw_drv_log_level) {
+        local_20[0] = param_4;
+        printk("%s%sRTW: %s do rtw_efuse_mask_file_read = %s!\n",&_LC1,&_LC1,"rtw_efuse_file_map");
+      }
+      iVar7 = rtw_efuse_file_read(iVar6,param_4,iVar7,0x400);
+      if (iVar7 == 1) {
+        *(undefined1 *)(iVar6 + 0x360c) = 1;
+        builtin_strncpy(param_4,"efuse file file_read OK\n",0x19);
+      }
+      else {
+        *(undefined1 *)(iVar6 + 0x360c) = 0;
+        builtin_strncpy(param_4,"efuse file file_read FAIL\n",0x1b);
+      }
+    }
+    else {
+      builtin_strncpy(param_4,"efuse file readable FAIL\n",0x1a);
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: %s rtw_is_file_readable fail!\n",&_LC1,&_LC1,"rtw_efuse_file_map");
+      }
+    }
+    sVar2 = strlen(param_4);
+    *(short *)(param_3 + 1) = (short)sVar2;
+    uVar3 = 0;
+  }
+  else {
+    __memzero(param_4 + (uVar8 - uVar4),uVar4);
+    uVar3 = 0xfffffff2;
+  }
+  return uVar3;
+}

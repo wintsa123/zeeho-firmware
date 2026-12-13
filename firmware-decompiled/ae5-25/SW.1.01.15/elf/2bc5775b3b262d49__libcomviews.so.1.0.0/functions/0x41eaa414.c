@@ -1,0 +1,77 @@
+// 功能：功能未能确认；可见对 QRspec_lengthIndicator、QRinput_estimateBitsModeNum 的调用。
+// 名称：FUN_41eaa414
+// 地址：0x41eaa414
+// 组件：libcomviews.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_41eaa414(byte *param_1,undefined4 *param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 uVar5;
+  byte *pbVar6;
+  int iVar7;
+  byte *pbVar8;
+
+  do {
+    if (*param_1 == 0) {
+      return 0;
+    }
+    iVar1 = FUN_41eaa1f0(param_1,param_3);
+    if (iVar1 == 0) {
+      iVar1 = QRspec_lengthIndicator(0,*param_2);
+      pbVar8 = param_1;
+      do {
+        pbVar6 = pbVar8;
+        pbVar8 = pbVar6 + 1;
+      } while (*pbVar6 - 0x30 < 10);
+      iVar7 = (int)pbVar6 - (int)param_1;
+      iVar2 = FUN_41eaa1f0(pbVar6,param_3);
+      if (iVar2 == 2) {
+        iVar2 = QRinput_estimateBitsModeNum(iVar7);
+        iVar3 = QRinput_estimateBitsMode8(1);
+        iVar4 = QRinput_estimateBitsMode8(iVar7 + 1);
+        if (0 < (iVar2 + 4 + iVar1 + iVar3) - iVar4) goto LAB_41eaa478;
+      }
+      else if (iVar2 == 1) {
+        iVar2 = QRinput_estimateBitsModeNum(iVar7);
+        iVar3 = QRinput_estimateBitsModeAn(1);
+        iVar4 = QRinput_estimateBitsModeAn(iVar7 + 1);
+        if (0 < (iVar2 + 4 + iVar1 + iVar3) - iVar4) goto LAB_41eaa4ac;
+      }
+      uVar5 = 0;
+LAB_41eaa4c8:
+      iVar1 = QRinput_append(param_2,uVar5,iVar7,param_1);
+      if (iVar1 < 0) {
+        return 0xffffffff;
+      }
+    }
+    else if (iVar1 == 1) {
+LAB_41eaa4ac:
+      iVar7 = FUN_41eaa328(param_1,param_2,param_3);
+    }
+    else {
+      if ((iVar1 == 3) && (param_3 == 3)) {
+        pbVar8 = param_1;
+        while (iVar1 = FUN_41eaa1f0(pbVar8,3), iVar1 == 3) {
+          pbVar8 = pbVar8 + 2;
+        }
+        iVar7 = (int)pbVar8 - (int)param_1;
+        uVar5 = 3;
+        goto LAB_41eaa4c8;
+      }
+LAB_41eaa478:
+      iVar7 = FUN_41eaa25c(param_1,param_2,param_3);
+    }
+    if (iVar7 == 0) {
+      return 0;
+    }
+    if (iVar7 < 0) {
+      return 0xffffffff;
+    }
+    param_1 = param_1 + iVar7;
+  } while( true );
+}

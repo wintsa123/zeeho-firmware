@@ -1,0 +1,22 @@
+// 功能：功能未能确认；函数体调用了 FUN_00173390、FUN_0018ebcc。
+// 名称：FUN_0018efdc
+// 地址：0x18efdc
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_0018efdc(short *param_1,undefined4 param_2,int param_3)
+
+{
+  ushort local_34;
+  ushort local_32;
+  ushort local_30;
+  ushort local_2e;
+  undefined1 auStack_2c [28];
+
+  FUN_00173390(&local_34,param_2,2,param_3);
+  FUN_0018ebcc(&local_30,auStack_2c,param_2,2,param_3);
+  *param_1 = (local_34 | local_30) - ((local_34 ^ local_30) >> 1 & 0x7f7f);
+  *(ushort *)((int)param_1 + param_3) =
+       (local_32 | local_2e) - ((local_32 ^ local_2e) >> 1 & 0x7f7f);
+  return;
+}

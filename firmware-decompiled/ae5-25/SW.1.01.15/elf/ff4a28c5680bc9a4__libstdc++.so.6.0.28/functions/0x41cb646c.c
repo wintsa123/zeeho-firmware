@@ -1,0 +1,60 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x80。
+// 名称：FUN_41cb646c
+// 地址：0x41cb646c
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_41cb646c(undefined4 *param_1,uint param_2)
+
+{
+  byte bVar1;
+  char *pcVar2;
+  byte *pbVar3;
+
+  bVar1 = (byte)param_2;
+  if (param_2 < 0x80) {
+    pbVar3 = (byte *)*param_1;
+    if (pbVar3 != (byte *)param_1[1]) {
+      *param_1 = pbVar3 + 1;
+      *pbVar3 = bVar1;
+      return 1;
+    }
+  }
+  else {
+    if (0x7ff < param_2) {
+      if (param_2 < 0x10000) {
+        pcVar2 = (char *)*param_1;
+        if ((uint)(param_1[1] - (int)pcVar2) < 3) {
+          return 0;
+        }
+        *pcVar2 = (char)(param_2 >> 0xc) + -0x20;
+        pcVar2[1] = (char)((param_2 & 0xfff) >> 6) + -0x80;
+        *param_1 = pcVar2 + 3;
+        pcVar2[2] = (bVar1 & 0x3f) + 0x80;
+      }
+      else {
+        if (0x10ffff < param_2) {
+          return 0;
+        }
+        pcVar2 = (char *)*param_1;
+        if ((uint)(param_1[1] - (int)pcVar2) < 4) {
+          return 0;
+        }
+        pcVar2[1] = (char)((param_2 & 0x3ffff) >> 0xc) + -0x80;
+        pcVar2[2] = (char)((param_2 & 0xfff) >> 6) + -0x80;
+        *pcVar2 = (char)(param_2 >> 0x12) + -0x10;
+        *param_1 = pcVar2 + 4;
+        pcVar2[3] = (bVar1 & 0x3f) + 0x80;
+      }
+      return 1;
+    }
+    pcVar2 = (char *)*param_1;
+    if (1 < (uint)(param_1[1] - (int)pcVar2)) {
+      *pcVar2 = (char)(param_2 >> 6) + -0x40;
+      *param_1 = pcVar2 + 2;
+      pcVar2[1] = (bVar1 & 0x3f) + 0x80;
+      return 1;
+    }
+  }
+  return 0;
+}

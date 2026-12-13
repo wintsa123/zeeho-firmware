@@ -1,0 +1,27 @@
+// 功能：功能未能确认；函数体调用了 FUN_000f9568、FUN_000f4a28。
+// 名称：FUN_000f95fc
+// 地址：0xf95fc
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000f95fc(int param_1,undefined4 param_2)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  char *pcVar3;
+  undefined4 uVar4;
+
+  pcVar3 = *(char **)(param_1 + 0xc);
+  uVar4 = *(undefined4 *)(param_1 + 0x28);
+  cVar1 = *pcVar3;
+  while (cVar1 == 'B') {
+    *(char **)(param_1 + 0xc) = pcVar3 + 1;
+    uVar2 = FUN_000f9568(param_1);
+    param_2 = FUN_000f4a28(param_1,0x4c,param_2,uVar2);
+    pcVar3 = *(char **)(param_1 + 0xc);
+    cVar1 = *pcVar3;
+  }
+  *(undefined4 *)(param_1 + 0x28) = uVar4;
+  return param_2;
+}

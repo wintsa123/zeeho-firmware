@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见调用方 service_framework::Discoverer::bindTo。
+// 名称：FUN_000172e0
+// 地址：0x172e0
+// 组件：libservice_framework_2_0.so.1.0.4
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000172e0(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  iVar1 = FUN_00017290();
+  if (iVar1 == param_1 + 4) {
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = *(undefined4 *)(iVar1 + 0x2c);
+  }
+  return uVar2;
+}

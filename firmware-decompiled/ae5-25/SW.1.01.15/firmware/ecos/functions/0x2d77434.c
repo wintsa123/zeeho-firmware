@@ -1,0 +1,30 @@
+// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d75334。
+// 名称：FUN_ram_02d77434
+// 地址：0x2d77434
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d77434(void)
+
+{
+  int iVar1;
+  int unaff_gp;
+  char local_11;
+
+  if (*(int *)(unaff_gp + -0x1cd4) == 0) {
+    FUN_ram_02e6869e("%s(%d):%s(): error!\n","cdda_core.c",0xc15,"CDDA_NAV_RipCancel");
+    return 0xfffffffd;
+  }
+  FUN_ram_02d75334(&local_11);
+  if (local_11 != '\0') {
+    FUN_ram_02d7731c(0);
+    FUN_ram_02d757ac(0);
+  }
+  FUN_ram_02d1adfc(*(undefined4 *)(*(int *)(unaff_gp + -0x1cd4) + 0x10),0xffffffff);
+  iVar1 = FUN_ram_02d7b666();
+  if (0 < iVar1) {
+    FUN_ram_02d7b67c(7);
+  }
+  FUN_ram_02d1adb8(*(undefined4 *)(*(int *)(unaff_gp + -0x1cd4) + 0x10));
+  return 0;
+}

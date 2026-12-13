@@ -1,0 +1,15 @@
+// 功能：析构 QFunnyPlayerServicePlugin 对象。
+// 名称：~QFunnyPlayerServicePlugin
+// 地址：0x190b0
+// 组件：libprettymediaplayer.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+/* non-virtual thunk to QFunnyPlayerServicePlugin::~QFunnyPlayerServicePlugin() */
+
+void __thiscall
+QFunnyPlayerServicePlugin::~QFunnyPlayerServicePlugin(QFunnyPlayerServicePlugin *this)
+
+{
+  ~QFunnyPlayerServicePlugin(this + -8);
+  return;
+}

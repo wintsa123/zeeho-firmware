@@ -1,0 +1,52 @@
+// 功能：功能未能确认；可见将 0 写入 param_2 偏移 3 处的操作。
+// 名称：FUN_ram_02e426de
+// 地址：0x2e426de
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+uint FUN_ram_02e426de(uint param_1,int param_2,uint param_3)
+
+{
+  char *pcVar1;
+  undefined4 uVar2;
+  code *pcVar3;
+  int unaff_gp;
+  uint local_14;
+
+  local_14 = param_3;
+  if (param_1 == 8) {
+    if (*(int *)(unaff_gp + 0x20138) != 0) {
+      pcVar3 = *(code **)(*(int *)(unaff_gp + 0x20138) + 0xdc);
+      (*pcVar3)(param_2,&local_14,pcVar3);
+    }
+    local_14 = 0xc04;
+    goto LAB_ram_02e4276c;
+  }
+  if (param_1 < 9) {
+    if (param_1 != 0) {
+LAB_ram_02e42766:
+      local_14 = 0;
+      goto LAB_ram_02e4276c;
+    }
+    FUN_ram_02e380ca();
+    local_14 = 0xc;
+    pcVar1 = "[%s:%d] Panel adjustment, len==%d==\n";
+    uVar2 = 0x4b4;
+  }
+  else {
+    if (param_1 == 0x10) {
+      *(undefined1 *)(param_2 + 3) = 0;
+      FUN_ram_02e3be26();
+      local_14 = 4;
+      goto LAB_ram_02e4276c;
+    }
+    if (param_1 != 0x17) goto LAB_ram_02e42766;
+    FUN_ram_02e423da();
+    local_14 = 0x1c;
+    pcVar1 = "[%s:%d] ColorTemp_Cmd, len==%d==\n";
+    uVar2 = 0x4f5;
+  }
+  FUN_ram_02e6869e(pcVar1,"PQ_Read_Function_Switch",uVar2);
+LAB_ram_02e4276c:
+  return local_14 & 0xffff;
+}

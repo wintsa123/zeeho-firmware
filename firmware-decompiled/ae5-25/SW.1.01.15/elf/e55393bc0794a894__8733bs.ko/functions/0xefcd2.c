@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 halrf_rfk_handshake_8733b 的调用。
+// 名称：halrf_rfk_handshake
+// 地址：0xefcd2
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void halrf_rfk_handshake(int param_1)
+
+{
+  if (((*(char **)(param_1 + 0x1170) != (char *)0x0) && (**(char **)(param_1 + 0x1170) == '\0')) &&
+     (*(int *)(param_1 + 0x50) == 0x1000000)) {
+    halrf_rfk_handshake_8733b();
+  }
+  return;
+}

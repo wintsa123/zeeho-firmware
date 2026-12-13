@@ -1,0 +1,51 @@
+// 功能：功能未能确认；可见对 rtw_get_ie、printk 的调用。
+// 名称：rtw_is_desired_network
+// 地址：0x27614
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+bool rtw_is_desired_network(int param_1,int param_2)
+
+{
+  bool bVar1;
+  bool bVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int local_20;
+  undefined1 auStack_1c [4];
+
+  if ((*(uint *)(param_1 + 0x18) & 0x100) == 0) {
+    iVar4 = *(int *)(param_1 + 0x1e10);
+    iVar5 = *(int *)(param_2 + 0xbd);
+    bVar1 = false;
+    if (*(char *)(param_1 + 0x2e82) == '\x01') {
+      local_20 = 0;
+      bVar2 = iVar5 == 0 || iVar4 != 1;
+      if (*(int *)(param_1 + 0x1e0c) == 7) {
+        iVar3 = rtw_get_ie(param_2 + 0x101,0x30,&local_20,*(int *)(param_2 + 0xf1) + -0xc);
+        if (iVar3 == 0) {
+          bVar2 = bVar1;
+        }
+        else {
+          bVar2 = local_20 != 0;
+        }
+      }
+    }
+    else {
+      bVar2 = true;
+    }
+    if ((iVar5 == 0 && iVar4 != 1) && (bVar2 = bVar1, 3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: desired_encmode: %d, privacy: %d\n",&_LC0,&_LC0,iVar4,0);
+    }
+    if (((*(uint *)(param_1 + 0x18) & 0x20) != 0) &&
+       (*(int *)(param_2 + 0xd5) != *(int *)(param_1 + 0x171))) {
+      bVar2 = bVar1;
+    }
+  }
+  else {
+    iVar4 = rtw_get_wps_ie(param_2 + 0x101,*(int *)(param_2 + 0xf1) + -0xc,0,auStack_1c);
+    bVar2 = iVar4 != 0;
+  }
+  return bVar2;
+}

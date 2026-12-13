@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 service_utils::Uevent::paramName 的调用。
+// 名称：paramName
+// 地址：0x1798c
+// 组件：device_server
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void service_utils::Uevent::paramName(int param_1)
+
+{
+  paramName(param_1);
+  return;
+}

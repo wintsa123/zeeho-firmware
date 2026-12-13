@@ -1,0 +1,58 @@
+// 功能：功能未能确认；函数体调用了 FUN_000279b6、FUN_00020326。
+// 名称：FUN_0007424e
+// 地址：0x7424e
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+int * FUN_0007424e(int param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int *local_c;
+
+  if (param_2 == (int *)0x0) {
+    local_c = (int *)FUN_000279b6(10);
+  }
+  else {
+    local_c = param_2;
+  }
+  if (local_c == (int *)0x0) {
+    FUN_00020326(0xd,0x8a,0x3a,"a_enum.c",0x95);
+LAB_00074324:
+    if (local_c != param_2) {
+      FUN_00027a16(local_c);
+    }
+    local_c = (int *)0x0;
+  }
+  else {
+    if (*(int *)(param_1 + 0xc) == 0) {
+      local_c[1] = 10;
+    }
+    else {
+      local_c[1] = 0x10a;
+    }
+    iVar1 = FUN_0002dd30(param_1);
+    if (iVar1 == 0) {
+      iVar1 = 0;
+    }
+    else {
+      iVar2 = iVar1 + 7;
+      if (-1 < iVar1) {
+        iVar2 = iVar1;
+      }
+      iVar1 = (iVar2 >> 3) + 1;
+    }
+    if (*local_c <= iVar1 + 3) {
+      iVar1 = FUN_00029ee4(local_c[2],iVar1 + 4,"a_enum.c",0x9e);
+      if (iVar1 == 0) {
+        FUN_00020326(0xd,0x8a,0x41,"a_enum.c",0xa1);
+        goto LAB_00074324;
+      }
+      local_c[2] = iVar1;
+    }
+    iVar1 = FUN_0002e48a(param_1,local_c[2]);
+    *local_c = iVar1;
+  }
+  return local_c;
+}

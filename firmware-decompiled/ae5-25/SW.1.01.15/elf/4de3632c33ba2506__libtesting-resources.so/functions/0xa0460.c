@@ -1,0 +1,35 @@
+// 功能：析构 vector 对象。
+// 名称：~vector
+// 地址：0xa0460
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+/* std::vector<std::pair<char const*, std::__cxx11::string >, std::allocator<std::pair<char const*,
+   std::__cxx11::string > > >::~vector() */
+
+vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
+* __thiscall
+std::
+vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
+::~vector(vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
+          *this)
+
+{
+  allocator *paVar1;
+  pair *ppVar2;
+  pair *ppVar3;
+
+  ppVar2 = *(pair **)this;
+  ppVar3 = *(pair **)(this + 4);
+  paVar1 = (allocator *)
+           _Vector_base<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
+           ::_M_get_Tp_allocator
+                     ((_Vector_base<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
+                       *)this);
+  _Destroy<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>>
+            (ppVar2,ppVar3,paVar1);
+  _Vector_base<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
+  ::~_Vector_base((_Vector_base<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
+                   *)this);
+  return this;
+}

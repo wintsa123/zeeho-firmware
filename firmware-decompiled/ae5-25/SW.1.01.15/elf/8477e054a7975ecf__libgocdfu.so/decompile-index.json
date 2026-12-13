@@ -1,0 +1,1115 @@
+{
+  "target_sha256": "8477e054a7975ecfae496559697817b9526b307d821757540fca67b20ba03c0b",
+  "input_sha256": "8477e054a7975ecfae496559697817b9526b307d821757540fca67b20ba03c0b",
+  "component": "libgocdfu.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 114,
+    "external": 47,
+    "entries": 161,
+    "functions": 114,
+    "unconfirmed": 28,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "c89e69712a0ae8073bacd5708e89411cf99912b1fcb33e97aa47ae1db7b95667",
+  "functions": [
+    {
+      "address": "0x11434",
+      "name": "_init",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x11434.c",
+      "sha256": "a4f9b8422acdd7297a2682b7bc1e2d2a7468749431841b662ee962a2b9b8f922",
+      "status": "written"
+    },
+    {
+      "address": "0x11454",
+      "name": "UpgradeHostIFDataSendShortMsg",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11454.c",
+      "sha256": "3be950e255cd6c78decb18eb8edb8579733a72063b99eab8a222415ca94b8c95",
+      "status": "written"
+    },
+    {
+      "address": "0x11460",
+      "name": "open",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::open",
+      "relative_path": "functions/0x11460.c",
+      "sha256": "9a01ef082ff8c3156139db4dd5514ab25a6578b917622be39791beba503da71d",
+      "status": "written"
+    },
+    {
+      "address": "0x1146c",
+      "name": "is_linux_log_enable",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1146c.c",
+      "sha256": "77fccdc6491a08d12e1824a2c2b9e0b549a4f642f78d60ef0dffab9a0208031a",
+      "status": "written"
+    },
+    {
+      "address": "0x11478",
+      "name": "localtime",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::localtime",
+      "relative_path": "functions/0x11478.c",
+      "sha256": "ba64f0aab15d3b9bc14ab6efa61a5fab7a80f4482a9b50b6f0eb9fee35fdfba7",
+      "status": "written"
+    },
+    {
+      "address": "0x11484",
+      "name": "smReset",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11484.c",
+      "sha256": "ac5fb607a1a2e08bc19fdfc2afff4dfd1b5dcfbf4024e0169d4a7a2cd10c0878",
+      "status": "written"
+    },
+    {
+      "address": "0x11490",
+      "name": "UpgradeHostIFDataSendSync",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11490.c",
+      "sha256": "5a0bf501f1e6200aeb0635bf3ae3513dc95f1812b9e677904e6b35d48321ce2c",
+      "status": "written"
+    },
+    {
+      "address": "0x1149c",
+      "name": "UpgradeHostDisconnectReq",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1149c.c",
+      "sha256": "c4bdb53457628616b95bb93a178c4986a41433ddb2f1fe5b975ac0a80c70bf9e",
+      "status": "written"
+    },
+    {
+      "address": "0x114a8",
+      "name": "clock_gettime",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::clock_gettime",
+      "relative_path": "functions/0x114a8.c",
+      "sha256": "0c2770cd214decdd940c4878e4d76cfee61e18ece6123d1a1fa1bb44cb72aa5f",
+      "status": "written"
+    },
+    {
+      "address": "0x114c0",
+      "name": "vsnprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::vsnprintf",
+      "relative_path": "functions/0x114c0.c",
+      "sha256": "768a5c5eeb845ac41634815af6b93a2e5e5ea1c11bdc090029133570789c6a81",
+      "status": "written"
+    },
+    {
+      "address": "0x114cc",
+      "name": "smSetUpgradeFilePath",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x114cc.c",
+      "sha256": "f03018a721b648eb99e7cafd600be41fdb91298a4ba3f15ba86001e968a38a2d",
+      "status": "written"
+    },
+    {
+      "address": "0x114d8",
+      "name": "UpgradeHostSetSerialHandle",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x114d8.c",
+      "sha256": "bac9192c0c22509fe57000c65c425b7185f8d1fb21929dae40ab46d79b8968bb",
+      "status": "written"
+    },
+    {
+      "address": "0x114e4",
+      "name": "__log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x114e4.c",
+      "sha256": "74e0a6a44d6e2e68524b8b454f7e5b194daee13d821f1adf1c8dd89523210ee7",
+      "status": "written"
+    },
+    {
+      "address": "0x114f0",
+      "name": "pthread_cond_wait",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_cond_wait",
+      "relative_path": "functions/0x114f0.c",
+      "sha256": "c3a9928a94dd06aff12eb1211e0059e0f078d43fb7cb59a4840b9a8adfcaa6e7",
+      "status": "written"
+    },
+    {
+      "address": "0x114fc",
+      "name": "get_time_s",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x114fc.c",
+      "sha256": "3185d54c8f25d89da8368707e342150d14071d7856a514e46b453846537efb5a",
+      "status": "written"
+    },
+    {
+      "address": "0x11508",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x11508.c",
+      "sha256": "d55a895817761e7e9805dc76b4abcdeb106206ae055e1366ce8ac415cc62be06",
+      "status": "written"
+    },
+    {
+      "address": "0x11524",
+      "name": "usleep",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usleep",
+      "relative_path": "functions/0x11524.c",
+      "sha256": "14158f0ff265e0fdfcdb73e799db20126e5ed8e7cb3336da87115196af015ae1",
+      "status": "written"
+    },
+    {
+      "address": "0x11530",
+      "name": "smSetState",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11530.c",
+      "sha256": "0a40bac071c6f929a4194fbbe3346365ade81bcec7255b1acaa6202bb5efc24d",
+      "status": "written"
+    },
+    {
+      "address": "0x1153c",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x1153c.c",
+      "sha256": "4d54daac2e97c6e1c1547b34604233036906e805e44195a3f460e6e78a7d74cb",
+      "status": "written"
+    },
+    {
+      "address": "0x11548",
+      "name": "read",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::read",
+      "relative_path": "functions/0x11548.c",
+      "sha256": "2582f90539c49deb4b99b197335d92b9e1ac57e8c55049c6534baa32904d113b",
+      "status": "written"
+    },
+    {
+      "address": "0x11554",
+      "name": "write",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::write",
+      "relative_path": "functions/0x11554.c",
+      "sha256": "75bd633afe8100a8424a38feed17876e60624924672e9f0b0058b88ebfc73c9b",
+      "status": "written"
+    },
+    {
+      "address": "0x11560",
+      "name": "UpgradeHostIFDataSendData",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11560.c",
+      "sha256": "9e8e3ef86f79c046315187e989c0e43b195558bce09ba4dfb055e7e094892f9e",
+      "status": "written"
+    },
+    {
+      "address": "0x1156c",
+      "name": "smGetState",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1156c.c",
+      "sha256": "8604a9a3cd7a44982f9f33515d0830e3748b9c7ff21f7bf03f3aa7c254a92c97",
+      "status": "written"
+    },
+    {
+      "address": "0x11578",
+      "name": "access",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::access",
+      "relative_path": "functions/0x11578.c",
+      "sha256": "eb20ff195223d5936dae76613425d963abd85cfd3e52d047f0c62b4d73da42f9",
+      "status": "written"
+    },
+    {
+      "address": "0x11584",
+      "name": "gettimeofday",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::gettimeofday",
+      "relative_path": "functions/0x11584.c",
+      "sha256": "b5687681c8b0ae088ae0d724420fe26a5437c3e5c6b1b710a92d02de9c473a12",
+      "status": "written"
+    },
+    {
+      "address": "0x11590",
+      "name": "__err_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11590.c",
+      "sha256": "031b38b54c82ea42f954dd91de8becba84e0380b372a7aaa226521ad621f21f9",
+      "status": "written"
+    },
+    {
+      "address": "0x1159c",
+      "name": "tcgetattr",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::tcgetattr",
+      "relative_path": "functions/0x1159c.c",
+      "sha256": "31b803fb3c12eebb4f7723ecdd39b263dae4b81c316f7ba36edeae36511da956",
+      "status": "written"
+    },
+    {
+      "address": "0x115a8",
+      "name": "pthread_mutex_unlock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+      "relative_path": "functions/0x115a8.c",
+      "sha256": "1d1e3102736ab49f1c3a9493acf1ea700aa599bd63b1b0cd0d6eabf372a8f8f8",
+      "status": "written"
+    },
+    {
+      "address": "0x115b4",
+      "name": "tcflush",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::tcflush",
+      "relative_path": "functions/0x115b4.c",
+      "sha256": "4fd7918dc3385cd4792182c2e2d9525e86d7682cfc4b6983048cc1db1d9f8356",
+      "status": "written"
+    },
+    {
+      "address": "0x115c0",
+      "name": "UpgradeHostConnectReq",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x115c0.c",
+      "sha256": "b9ff880f16956757bdc27c3477462fbf37995baacc2372532a857fddb0ee3242",
+      "status": "written"
+    },
+    {
+      "address": "0x115c4",
+      "name": "UpgradeHostConnectReq",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x115c4.c",
+      "sha256": "b4963f5deb4e2871191278d44ac817a75e9c7f8393303bd328cf3140c473a2d2",
+      "status": "written"
+    },
+    {
+      "address": "0x115d0",
+      "name": "ioctl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ioctl",
+      "relative_path": "functions/0x115d0.c",
+      "sha256": "9ad7cc0a30a3506406d1ee0fdb2f6abdd001435ad7223b23b7f3d6c56877df95",
+      "status": "written"
+    },
+    {
+      "address": "0x115ec",
+      "name": "pthread_mutex_lock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+      "relative_path": "functions/0x115ec.c",
+      "sha256": "c5ad583d3b0d49651a1030f9f00b009b5f0f06324f5e89be2ac4e511cf33515c",
+      "status": "written"
+    },
+    {
+      "address": "0x115f8",
+      "name": "strlen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strlen",
+      "relative_path": "functions/0x115f8.c",
+      "sha256": "aa7a128b5378ea276aca1139af5d849671d4fb0f96e48382206cd0f57f1871de",
+      "status": "written"
+    },
+    {
+      "address": "0x11604",
+      "name": "pthread_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_create",
+      "relative_path": "functions/0x11604.c",
+      "sha256": "a08551d1ec525fe520955a7c8e78982f3a85ca2ba3c0336f4b10220549be1fc5",
+      "status": "written"
+    },
+    {
+      "address": "0x11610",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x11610.c",
+      "sha256": "277b78b794f7270f315ba45f412f110ef1f9bea95b87ad4f3e5a99881c2764c8",
+      "status": "written"
+    },
+    {
+      "address": "0x1161c",
+      "name": "pthread_cond_signal",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_cond_signal",
+      "relative_path": "functions/0x1161c.c",
+      "sha256": "b8f7faeddc388689c502b3f988657895e19ebcca9b711d1a872c8ec28445cff3",
+      "status": "written"
+    },
+    {
+      "address": "0x11628",
+      "name": "smProgress",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11628.c",
+      "sha256": "5d538b0ffbeada372e32ce61e2162e3c004ec528fbd2d0c907a1fe817e304ae5",
+      "status": "written"
+    },
+    {
+      "address": "0x1162c",
+      "name": "smProgress",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1162c.c",
+      "sha256": "bd7ff82058535347c0ccbd246c986b216169eb182c2a376029253a5394da5332",
+      "status": "written"
+    },
+    {
+      "address": "0x11638",
+      "name": "strcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcpy",
+      "relative_path": "functions/0x11638.c",
+      "sha256": "c410e383f5f3fa46783538e61684e4fbb6a155f967b4ff73c9fd919a4f39822f",
+      "status": "written"
+    },
+    {
+      "address": "0x11644",
+      "name": "pthread_cond_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_cond_destroy",
+      "relative_path": "functions/0x11644.c",
+      "sha256": "107e80e00d497c5686ebfa712f6e5d7d686c1800b3f1ae1d8c83af9cb82297db",
+      "status": "written"
+    },
+    {
+      "address": "0x11650",
+      "name": "pthread_mutex_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+      "relative_path": "functions/0x11650.c",
+      "sha256": "c0f13dfeac91e627fe8f8305b3d26d4581ebf8baaccd027a16402f4dea9ce9c1",
+      "status": "written"
+    },
+    {
+      "address": "0x1165c",
+      "name": "printf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::printf",
+      "relative_path": "functions/0x1165c.c",
+      "sha256": "171bdbbc64cc67f1f17508fa0aac3311d63ebbc0ba0968f49964f11cb515f631",
+      "status": "written"
+    },
+    {
+      "address": "0x11668",
+      "name": "smStart",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11668.c",
+      "sha256": "1fb7d5721616764bdf4654ff72af30cd331cf8ca856a26b9da17ae33cc59621a",
+      "status": "written"
+    },
+    {
+      "address": "0x11674",
+      "name": "raise",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::raise",
+      "relative_path": "functions/0x11674.c",
+      "sha256": "117109a67c49e59e715409b675cd6536297bc43a02a7ffd09c447d7bb5e6a92a",
+      "status": "written"
+    },
+    {
+      "address": "0x11680",
+      "name": "pthread_mutex_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+      "relative_path": "functions/0x11680.c",
+      "sha256": "040b2776ddb1e10bb40c43fac24ff57e4d9737b0f8c823d7e471f37cdcc36bf8",
+      "status": "written"
+    },
+    {
+      "address": "0x1168c",
+      "name": "UpgradeHostIFDataSendAction",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1168c.c",
+      "sha256": "9bfce4798c75f197a2b940b142b0028d683ef28aaf8e7419df1534b9a216d797",
+      "status": "written"
+    },
+    {
+      "address": "0x11698",
+      "name": "close",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::close",
+      "relative_path": "functions/0x11698.c",
+      "sha256": "2306f1e02f0bd24c98a9793d77f3ab0f3751051cfaa6a79a94a3cb854757cada",
+      "status": "written"
+    },
+    {
+      "address": "0x116a4",
+      "name": "fprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fprintf",
+      "relative_path": "functions/0x116a4.c",
+      "sha256": "c2058163c37bd01afb298029b49f925b5429229904a58e5884067054cf2ae22a",
+      "status": "written"
+    },
+    {
+      "address": "0x116b0",
+      "name": "__android_log_vprint",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x116b0.c",
+      "sha256": "83889adc44b712e2f65cad67ab12cd75cd822020df778e330cee6d98a6d81eae",
+      "status": "written"
+    },
+    {
+      "address": "0x116bc",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x116bc.c",
+      "sha256": "7e9e31f6404e4d0b7a5d8d643382e38d2cf5f74431ddc389441546710b6a5c08",
+      "status": "written"
+    },
+    {
+      "address": "0x116c8",
+      "name": "cfsetospeed",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::cfsetospeed",
+      "relative_path": "functions/0x116c8.c",
+      "sha256": "5dfe96d39c014f0c53dbf7de6281a7af24a6973ad6f132a0b6a0444c530e2d6b",
+      "status": "written"
+    },
+    {
+      "address": "0x116d4",
+      "name": "getTimeStamp",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x116d4.c",
+      "sha256": "2c81a912ca99c94394040ac6cbeb1fdc2b9cd444d0c4c6cd83f1b55267107ed7",
+      "status": "written"
+    },
+    {
+      "address": "0x116e0",
+      "name": "strtok",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strtok",
+      "relative_path": "functions/0x116e0.c",
+      "sha256": "641c82ef2bc901b41ac3eda42dd16bdb9cf3c8597ac1c067789f0031fb00fc0e",
+      "status": "written"
+    },
+    {
+      "address": "0x116ec",
+      "name": "UpgradeSMHandleMsg",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x116ec.c",
+      "sha256": "b04a9c1c76c8a6c085b0e15e66fe2de65046bb1772555112133660e9450fce64",
+      "status": "written"
+    },
+    {
+      "address": "0x116f8",
+      "name": "sleep",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sleep",
+      "relative_path": "functions/0x116f8.c",
+      "sha256": "06344634f2b59bc2ddd77e44df71a6cd69cf702766df29aa5e45632cd0b1bdce",
+      "status": "written"
+    },
+    {
+      "address": "0x11704",
+      "name": "UpgradeHostIFClientSendData",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11704.c",
+      "sha256": "745c39072bcb862719583d5f4077fdbd0518f44753489a8a3bf81fb3051d11b2",
+      "status": "written"
+    },
+    {
+      "address": "0x11710",
+      "name": "tcsetattr",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::tcsetattr",
+      "relative_path": "functions/0x11710.c",
+      "sha256": "de9d3d6a629bdee9057f65dd3e7f0d5ac0fd1fa1b4a285cd9af0c4dfd5f349d3",
+      "status": "written"
+    },
+    {
+      "address": "0x1171c",
+      "name": "lseek",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::lseek",
+      "relative_path": "functions/0x1171c.c",
+      "sha256": "5a528f37c51d9445a7484e1b1576e9d73fb700f77ac90764787206ca210f292a",
+      "status": "written"
+    },
+    {
+      "address": "0x11738",
+      "name": "send_version_date",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11738.c",
+      "sha256": "09b311e589d5dee3c1c9b60c7c98ee6e1726403e425bf49593817cdafe238a87",
+      "status": "written"
+    },
+    {
+      "address": "0x11744",
+      "name": "bt_serial_open",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11744.c",
+      "sha256": "ec6babac9b9b97ed4ef0624f3d5831a3618dc605fff95b04810794da89b569fa",
+      "status": "written"
+    },
+    {
+      "address": "0x11750",
+      "name": "pthread_cond_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_cond_init",
+      "relative_path": "functions/0x11750.c",
+      "sha256": "493b2f15b27dc72a137943fe9aa1ce7bc29bf6e32fccb9b91703d99a66d8e902",
+      "status": "written"
+    },
+    {
+      "address": "0x1175c",
+      "name": "strncmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strncmp",
+      "relative_path": "functions/0x1175c.c",
+      "sha256": "7fd3f0f54486bef2a02727c570def9e7e914d4cc596aa079f0dc4853c26a428b",
+      "status": "written"
+    },
+    {
+      "address": "0x11768",
+      "name": "bt_serial_close",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11768.c",
+      "sha256": "a8111ff3c9c831e011bf9aaeb863d3ed91274bba6b19b0c7a38a3477440e509c",
+      "status": "written"
+    },
+    {
+      "address": "0x11774",
+      "name": "cfsetispeed",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::cfsetispeed",
+      "relative_path": "functions/0x11774.c",
+      "sha256": "552205c548088b8b8e75e869f0b9ddf9a2cae8133700d19ec5bf591173f3a027",
+      "status": "written"
+    },
+    {
+      "address": "0x11780",
+      "name": "pthread_cancel",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_cancel",
+      "relative_path": "functions/0x11780.c",
+      "sha256": "ed7068e4b46942874864521ebb406db87b53e48e47c6f1421ccd989259b057aa",
+      "status": "written"
+    },
+    {
+      "address": "0x1178c",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x1178c.c",
+      "sha256": "aba67fc35089e56b7e47ae558eed90273e901ea16e697953999eab7d95e51e52",
+      "status": "written"
+    },
+    {
+      "address": "0x11798",
+      "name": "sprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sprintf",
+      "relative_path": "functions/0x11798.c",
+      "sha256": "d79e1f8078b430b77a3e39d4ba34ff2c4514e0261cbc18e67ca3680f98e240f5",
+      "status": "written"
+    },
+    {
+      "address": "0x117a4",
+      "name": "pthread_join",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_join",
+      "relative_path": "functions/0x117a4.c",
+      "sha256": "a91fc65fadabedbac205a904e00a85372ee473462df6ec0268979c9bed7ebf7a",
+      "status": "written"
+    },
+    {
+      "address": "0x117b0",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x117b0.c",
+      "sha256": "4beb6e0f463f62c3fe156b67aed0bbaf54ea7eb0f0ffcce55eb413a421252d9b",
+      "status": "written"
+    },
+    {
+      "address": "0x117d4",
+      "name": "FUN_000117d4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x117d4.c",
+      "sha256": "304839fde526852db18111cb573cce98061cc6573774fbff40904776a1cbff42",
+      "status": "written"
+    },
+    {
+      "address": "0x11838",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11838.c",
+      "sha256": "e241d784629ade4801e80d00ce5caf566d15f3ae4c0deb3e030eef6de380a2f5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11878",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11878.c",
+      "sha256": "c3182e64851dbdb3784d8841bc79250436ea521a16b38dd3ac9b7ee99becf7be",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x118a4",
+      "name": "__log_print",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x118a4.c",
+      "sha256": "937c57895405b3ec259f7fa36f6728d80614413876fcda6606468635557785ad",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x118c2",
+      "name": "__err_print",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x118c2.c",
+      "sha256": "9cedd2509e537968918bcd607a85f387bd11e35d5637887ef8be1670053e6bbb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x118e0",
+      "name": "get_time_s",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x118e0.c",
+      "sha256": "68ad097c74907edb96154298aa998a595009795178e8fa55a1ab3cf2ef676599",
+      "status": "written"
+    },
+    {
+      "address": "0x118f8",
+      "name": "get_time_ms",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x118f8.c",
+      "sha256": "e423da30859ed25f00b4028bd0fe46b24bbc08fdb1a3c9374188edd825efbb21",
+      "status": "written"
+    },
+    {
+      "address": "0x11924",
+      "name": "bt_serial_open",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11924.c",
+      "sha256": "e71bdf0a76726be22486b0e5ffc629c8172c1f5cebfb1c42571e02f0a8aa5179",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11b40",
+      "name": "bt_serial_close",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11b40.c",
+      "sha256": "07bb6f7e6beb1667edb36ace1586cba47b2daae57cee461c4438cb49ebd94421",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11b5c",
+      "name": "ThreadUpgradeTimeout",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11b5c.c",
+      "sha256": "f649f224dabd2977990a06527c2e8ea79b0b438b5164f0c57f77abf1c6553f3d",
+      "status": "written"
+    },
+    {
+      "address": "0x11be8",
+      "name": "ThreadMsgHandle",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11be8.c",
+      "sha256": "def445c42ad0525dd422c1e430fee27ff723e2ce0e33e0f3a80b28bea3d52a95",
+      "status": "written"
+    },
+    {
+      "address": "0x11cfc",
+      "name": "ThreadComRead",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11cfc.c",
+      "sha256": "29fbd377c4badb7c7e72d371fe6f66c13827532119285e40b85241965e4c1e82",
+      "status": "written"
+    },
+    {
+      "address": "0x11ee8",
+      "name": "send_version_date",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11ee8.c",
+      "sha256": "ff11a7bf04557964292267208fe748e7b9397b4b24eaf11a57af5b34ab8930cf",
+      "status": "written"
+    },
+    {
+      "address": "0x12000",
+      "name": "upgrade_uart",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12000.c",
+      "sha256": "9b7f00898de713f89f446064688c5e7a0387d83dc4f3a33f4db0c7b8eff91b0a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12124",
+      "name": "BtDFU",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12124.c",
+      "sha256": "fa1282485e3bed9e4a3c985b8d6232c8cf3060fe0409c3f9838e89c90c6a781c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12140",
+      "name": "GetProgress",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12140.c",
+      "sha256": "471f246e1b8948792f52c0963348320cd9de7502f7178e05b823ce7d8222f073",
+      "status": "written"
+    },
+    {
+      "address": "0x12144",
+      "name": "GetDFUError",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12144.c",
+      "sha256": "8f3042fe8d17a1cbd87abb1b7984605f7cc1112e84901f27ca9ba043b9240e0b",
+      "status": "written"
+    },
+    {
+      "address": "0x12148",
+      "name": "FUN_00012148",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12148.c",
+      "sha256": "c20937e2b1f9f7908a23d87464b1ce3427e948ccc3296e3b865d00a84e5b3e0b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x122a4",
+      "name": "UpgradeHostSetDeviceHandle",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x122a4.c",
+      "sha256": "9c0883106102eecc4fed274b72e0693d5312d03a6edee710004369ecb0058eed",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x122c0",
+      "name": "UpgradeHostSetSerialHandle",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x122c0.c",
+      "sha256": "7d456f2d523113e688e67e6a17ae206d04446d811a6935cf8acee49e40172526",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x122d0",
+      "name": "UpgradeHostIFClientSendData",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x122d0.c",
+      "sha256": "64e1374572c3510d48286c940e1f9faae000028dcb66cf4b06c85e0d81045def",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1230c",
+      "name": "UpgradeHostConnectReq",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1230c.c",
+      "sha256": "fe1805478538509e5d97f2c4081fc5b2374be86a1d94f8565686e05d4689862d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12334",
+      "name": "UpgradeHostDisconnectReq",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12334.c",
+      "sha256": "0828ed8873ddab0fa0c1fb1a8cab18aca80c209f599b4a6ec23bbff8c60bb6ee",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1235c",
+      "name": "UpgradeHostReportIdle",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1235c.c",
+      "sha256": "2942d32966562dc8518b29204e1dfd1184621de8981920b7be73a1603fa88fa4",
+      "status": "written"
+    },
+    {
+      "address": "0x12364",
+      "name": "UpgradeHostIFDataSendShortMsg",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12364.c",
+      "sha256": "f378d3df0e5e330b9628adc5cc82a0c71776c6dce7178cd81349ee6b71460786",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12392",
+      "name": "UpgradeHostIFDataSendSync",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12392.c",
+      "sha256": "e06ef0b84bbe44ad10a0ab379487c4f80f406f5f56ea920eb2483c8a491b05e5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x123fc",
+      "name": "UpgradeHostIFDataSendData",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x123fc.c",
+      "sha256": "8d8a90bf2dac80cfa8e14c1a2dacea0bc1541caf0e1083d970a8f387e861feb7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x124dc",
+      "name": "UpgradeHostIFDataSendAction",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x124dc.c",
+      "sha256": "32d03c7f407cb577f4909811868c58eff7e4a9fa3343ce6db94e490d4996873f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12510",
+      "name": "UpgradeHostIFDataSendError",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12510.c",
+      "sha256": "13f4c3242deda13da7ea9371f16b342a211582003f5691151206cff0e6f72abd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12548",
+      "name": "smSetUpgradeFilePath",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12548.c",
+      "sha256": "df2e3249133b8d52a933110c3008b52f1ec2d25f370c2396caef795453a93eee",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x125d4",
+      "name": "smReleaseFilePath",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x125d4.c",
+      "sha256": "1723c703c30b14d3deff820658365cc44c543681c0a9cec35502ae2e70ba8f9b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x125f4",
+      "name": "smSetState",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x125f4.c",
+      "sha256": "5392d01a7caca7ddddfcb91e5c7fd01fa888c79bd298e5e192d574e63bebda03",
+      "status": "written"
+    },
+    {
+      "address": "0x12600",
+      "name": "smGetState",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12600.c",
+      "sha256": "4a855dd1bdccdc0decf7f31c3eed7f45a63d415412010993ff3f2f28b124dd5e",
+      "status": "written"
+    },
+    {
+      "address": "0x1260c",
+      "name": "smStart",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1260c.c",
+      "sha256": "5f397ced8680f83975f21bc2ebeaa2e168d20666c8cf947e974c7c685f5a03ec",
+      "status": "written"
+    },
+    {
+      "address": "0x12610",
+      "name": "smReset",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12610.c",
+      "sha256": "d0b5228aa0bf032ba577c758ad97a61b3f00ed922a7d72e80d191849daff59c2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1263c",
+      "name": "smProgress",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1263c.c",
+      "sha256": "0fe90e5cd5b19e602be24b073e3a357d99d7d1cd3aee6607f993766235a4aa21",
+      "status": "written"
+    },
+    {
+      "address": "0x12648",
+      "name": "UpgradeSMHandleMsg",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12648.c",
+      "sha256": "8f2d3462414965bd0a1da63bc1fa9590f618c6bd5fdee247a83a5cd0847c469b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x129c8",
+      "name": "is_linux_log_enable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x129c8.c",
+      "sha256": "a21d1d049367a8df759f208b4ee3ceffba1b42d609b5d02b764748b790afc5c5",
+      "status": "written"
+    },
+    {
+      "address": "0x129dc",
+      "name": "getTimeStamp",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x129dc.c",
+      "sha256": "8cb642c1922b08fcea72e4cc082e7818b35570cb219c690635ddec9745d37987",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12a40",
+      "name": "__android_log_print",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12a40.c",
+      "sha256": "e60223eecf49ff2c56900457b1883dde3a9c9ab374de49fd75d6403523d433ed",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12ae4",
+      "name": "__android_log_vprint",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12ae4.c",
+      "sha256": "26431622dad921c230e325abdb5f4dae362b8aafd79bed482243b39c99cb22e5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12b60",
+      "name": "FUN_00012b60",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12b60.c",
+      "sha256": "d75fc7ddfc37ec9c89fb63a8319e38afb07330949dcda6117f8a8b91beb895de",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12e1c",
+      "name": "FUN_00012e1c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12e1c.c",
+      "sha256": "d26b36917d88b65f42929ed51a15cb66abcec4b85e5424a1db564ec976fbf8ca",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12e28",
+      "name": "_fini",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x12e28.c",
+      "sha256": "897cef1f3ead3d9ff5263a620e97e7fa656c9fc8f569c2cf4cc79c0338d32b2a",
+      "status": "written"
+    }
+  ]
+}

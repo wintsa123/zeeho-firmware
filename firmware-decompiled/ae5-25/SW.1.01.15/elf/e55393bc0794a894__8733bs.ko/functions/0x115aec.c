@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 名称：rtw_btc_ex_tx_rate_change_notify
+// 地址：0x115aec
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_btc_ex_tx_rate_change_notify(int param_1,int param_2,int param_3,int param_4)
+
+{
+  snprintf(gl_btc_trace_buf,100,"[BTCoex], %s(): Tx_Rate = %d, Tx_Retry_Ratio = %d, macid =%d\n",
+           "rtw_btc_ex_tx_rate_change_notify",param_2,param_3,param_4);
+  if (((GLBtcDbgType & 0x10) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: %s",&_LC4,&_LC4,gl_btc_trace_buf);
+  }
+  *(char *)(param_1 + 0x1ad) = (char)param_2;
+  *(char *)(param_1 + 0x1b1) = (char)param_3;
+  *(char *)(param_1 + 0x1b0) = (char)param_4;
+  return;
+}

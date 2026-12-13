@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 gst_caps_is_any 的调用。
+// 名称：gst_caps_is_any
+// 地址：0xae40
+// 组件：gst-inspect-1.0
+// 反编译器：Ghidra 12.2
+
+void gst_caps_is_any(void)
+
+{
+  gst_caps_is_any();
+  return;
+}

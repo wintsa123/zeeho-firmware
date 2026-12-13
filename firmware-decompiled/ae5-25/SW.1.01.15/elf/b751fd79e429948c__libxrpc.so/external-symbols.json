@@ -1,0 +1,452 @@
+[
+  {
+    "address": "0x29000",
+    "name": "notify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Listener::notify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29004",
+    "name": "Semaphore",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Semaphore::Semaphore",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29008",
+    "name": "notify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Listener::notify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2900c",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29010",
+    "name": "setMsgCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Listener::setMsgCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29014",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29018",
+    "name": "_M_unhook",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__detail::_List_node_base::_M_unhook",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2901c",
+    "name": "~Mutex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Mutex::~Mutex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29020",
+    "name": "calloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::calloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29024",
+    "name": "stall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Listener::stall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29028",
+    "name": "send",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Connection::send",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2902c",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29030",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29034",
+    "name": "requestExitAndWait",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Thread::requestExitAndWait",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29038",
+    "name": "run",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Thread::run",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2903c",
+    "name": "~Connection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Connection::~Connection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29040",
+    "name": "~Thread",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Thread::~Thread",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29044",
+    "name": "wait",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Semaphore::wait",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29048",
+    "name": "lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Mutex::lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2904c",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29050",
+    "name": "readyToRun",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Thread::readyToRun",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29054",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29058",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2905c",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29060",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29064",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29068",
+    "name": "recv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Connection::recv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2906c",
+    "name": "strcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29070",
+    "name": "requestExit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Thread::requestExit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29074",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29078",
+    "name": "Mutex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Mutex::Mutex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2907c",
+    "name": "exitPending",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Thread::exitPending",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29084",
+    "name": "Connection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Connection::Connection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29088",
+    "name": "malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2908c",
+    "name": "unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Mutex::unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29090",
+    "name": "_M_hook",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__detail::_List_node_base::_M_hook",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29094",
+    "name": "run",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Listener::run",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x29098",
+    "name": "~Semaphore",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Semaphore::~Semaphore",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2909c",
+    "name": "response",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Listener::response",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290a0",
+    "name": "~Listener",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Listener::~Listener",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290a4",
+    "name": "signal",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Semaphore::signal",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290ac",
+    "name": "LogPrint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::LogPrint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290b0",
+    "name": "closeClient",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Listener::closeClient",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290b4",
+    "name": "Listener",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Listener::Listener",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290b8",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290bc",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290c0",
+    "name": "exit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::exit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290c8",
+    "name": "terminate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::terminate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290cc",
+    "name": "Thread",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::XOSAL::Thread::Thread",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x290d0",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

@@ -1,0 +1,140 @@
+// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 名称：retranslateUi
+// 地址：0x90794
+// 组件：libsetupviews.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+/* Ui_RearFilterForm::retranslateUi(QWidget*) */
+
+void Ui_RearFilterForm::retranslateUi(QWidget *param_1)
+
+{
+  QString *in_r1;
+  QString *pQVar1;
+  QString aQStack_14 [4];
+
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Form",0);
+  QWidget::setWindowTitle(in_r1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x10);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Return",0);
+  SpHorStrButton::setDisplayString(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x20);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","topDec",0);
+  SpIconButton::setButtonID(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x24);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Center Filter",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x28);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","topAdd",0);
+  SpIconButton::setButtonID(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x44);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Type",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x4c);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","typeDec",0);
+  SpIconButton::setButtonID(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x50);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","High Pass",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x54);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","typeAdd",0);
+  SpIconButton::setButtonID(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x60);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Method",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x68);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","methodDec",0);
+  SpIconButton::setButtonID(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x6c);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Linkwitz",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x70);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","methodAdd",0);
+  SpIconButton::setButtonID(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x80);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Slope",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x88);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","slopeDec",0);
+  SpIconButton::setButtonID(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x8c);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","0",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x90);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","slopeAdd",0);
+  SpIconButton::setButtonID(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0x9c);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Phase",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xa4);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","phaseDec",0);
+  SpIconButton::setButtonID(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xa8);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","0",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xac);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","phaseAdd",0);
+  SpIconButton::setButtonID(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xd4);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Level",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xd8);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","dB/oct",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xdc);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Frequency",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xe0);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","Hz",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xe4);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","-12",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xe8);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","200",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xec);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","20",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xf0);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","80",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xf4);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","200",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  pQVar1 = *(QString **)(param_1 + 0xf8);
+  QCoreApplication::translate((char *)aQStack_14,"RearFilterForm","500",0);
+  QLabel::setText(pQVar1);
+  QString::~QString(aQStack_14);
+  return;
+}

@@ -1,0 +1,2297 @@
+[
+  {
+    "address": "0x44008",
+    "name": "~Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ios_base::Init::~Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4400c",
+    "name": "__aeabi_unwind_cpp_pr1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44014",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44018",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44020",
+    "name": "setTo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::setTo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44024",
+    "name": "usleep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usleep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44028",
+    "name": "clear",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::clear",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4402c",
+    "name": "add",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::VectorImpl::add",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44030",
+    "name": "stop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::UeventObserver::stop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44034",
+    "name": "pthread_join",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_join",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44038",
+    "name": "blkid_probe_enable_partitions",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_probe_enable_partitions",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4403c",
+    "name": "backtrace_symbols_fd",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::backtrace_symbols_fd",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44040",
+    "name": "paramName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::Uevent::paramName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44044",
+    "name": "dump",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::ProcessCallStack::dump",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44048",
+    "name": "libusb_exit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_exit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4404c",
+    "name": "blkid_probe_lookup_value",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_probe_lookup_value",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44050",
+    "name": "decStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44054",
+    "name": "setTo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::setTo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44058",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4405c",
+    "name": "find",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::find",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44060",
+    "name": "fstream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::fstream::fstream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44064",
+    "name": "~Thread",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Thread::~Thread",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44068",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::splus_pps::Publisher::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4406c",
+    "name": "createWeak",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::createWeak",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44070",
+    "name": "requestExitAndWait",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Thread::requestExitAndWait",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44074",
+    "name": "dump",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::CallStack::dump",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44078",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4407c",
+    "name": "inotify_rm_watch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::inotify_rm_watch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44080",
+    "name": "strncmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strncmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44084",
+    "name": "blkid_probe_enable_superblocks",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_probe_enable_superblocks",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44088",
+    "name": "defaultServiceManager",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::defaultServiceManager",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4408c",
+    "name": "libusb_close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44090",
+    "name": "exit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::exit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44094",
+    "name": "libusb_get_bus_number",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_get_bus_number",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44098",
+    "name": "joinThreadPool",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IPCThreadState::joinThreadPool",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4409c",
+    "name": "pthread_mutex_lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440a0",
+    "name": "data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440a4",
+    "name": "utf16_to_utf8",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::utf16_to_utf8",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440a8",
+    "name": "is_open",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__basic_file<char>::is_open",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440ac",
+    "name": "pthread_mutex_unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440b0",
+    "name": "stop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::MessageQueue::stop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440b4",
+    "name": "libusb_hotplug_register_callback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_hotplug_register_callback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440b8",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440bc",
+    "name": "decWeak",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::weakref_type::decWeak",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440c0",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440c4",
+    "name": "add",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::SortedVectorImpl::add",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440c8",
+    "name": "sprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440cc",
+    "name": "blkid_probe_get_value",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_probe_get_value",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440d0",
+    "name": "~String8",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::~String8",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440d4",
+    "name": "libusb_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440d8",
+    "name": "perror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::perror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440dc",
+    "name": "readdir64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::readdir64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440e0",
+    "name": "UsbInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb::UsbInterface::UsbInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440e4",
+    "name": "fopen64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fopen64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440e8",
+    "name": "sp_vendor_data_write_string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sp_vendor_data_write_string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440ec",
+    "name": "libusb_error_name",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_error_name",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440f0",
+    "name": "getopt_long",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getopt_long",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440f4",
+    "name": "libusb_set_debug",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_set_debug",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440f8",
+    "name": "__android_log_assert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__android_log_assert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x440fc",
+    "name": "regcomp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::regcomp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44100",
+    "name": "libusb_get_string_descriptor_ascii",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_get_string_descriptor_ascii",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44104",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44108",
+    "name": "Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ios_base::Init::Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4410c",
+    "name": "String16",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String16::String16",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44110",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::ProcessState::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44114",
+    "name": "memmove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memmove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44118",
+    "name": "__cxa_guard_acquire",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4411c",
+    "name": "poll",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::poll",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44120",
+    "name": "blkid_probe_set_superblocks_flags",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_probe_set_superblocks_flags",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44124",
+    "name": "_S_copy_chars",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_S_copy_chars",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44128",
+    "name": "renameRefs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::renameRefs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4412c",
+    "name": "system",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::system",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44130",
+    "name": "blkid_probe_set_partitions_flags",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_probe_set_partitions_flags",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44134",
+    "name": "__android_log_print",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__android_log_print",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44138",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4413c",
+    "name": "memcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44140",
+    "name": "onLastWeakRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onLastWeakRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44144",
+    "name": "removeMessage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::MessageQueue::removeMessage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44148",
+    "name": "UsbConfig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb::UsbConfig::UsbConfig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4414c",
+    "name": "run",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Thread::run",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44150",
+    "name": "ProcessCallStack",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::ProcessCallStack::ProcessCallStack",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44154",
+    "name": "VectorImpl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::VectorImpl::VectorImpl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44158",
+    "name": "String8",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::String8",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4415c",
+    "name": "pthread_mutex_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44160",
+    "name": "start",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::MessageQueue::start",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44164",
+    "name": "access",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::access",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44168",
+    "name": "libusb_get_parent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_get_parent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4416c",
+    "name": "libusb_has_capability",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_has_capability",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44170",
+    "name": "pthread_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44174",
+    "name": "mkdir",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::mkdir",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44178",
+    "name": "fclose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fclose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4417c",
+    "name": "removeItemsAt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::VectorImpl::removeItemsAt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44180",
+    "name": "update",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::CallStack::update",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44184",
+    "name": "~ofstream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ofstream::~ofstream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44188",
+    "name": "Thread",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Thread::Thread",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4418c",
+    "name": "incStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44190",
+    "name": "strerror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strerror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44194",
+    "name": "close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::fstream::close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44198",
+    "name": "writeInt32",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::writeInt32",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4419c",
+    "name": "snprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::snprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441a0",
+    "name": "open64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::open64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441a4",
+    "name": "createFromContent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::volume::Volume::createFromContent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441a8",
+    "name": "writeToContent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::volume::Volume::writeToContent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441ac",
+    "name": "libusb_unref_device",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_unref_device",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441b0",
+    "name": "dataSize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::dataSize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441b4",
+    "name": "_M_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441b8",
+    "name": "renameRefId",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::renameRefId",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441bc",
+    "name": "onFirstRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onFirstRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441c0",
+    "name": "BnVolumeManager",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::volume::BnVolumeManager::BnVolumeManager",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441c4",
+    "name": "_Rb_tree_increment",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441c8",
+    "name": "_Rb_tree_rebalance_for_erase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_rebalance_for_erase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441cc",
+    "name": "~CallStack",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::CallStack::~CallStack",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441d0",
+    "name": "MessageQueue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::MessageQueue::MessageQueue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441d4",
+    "name": "BnUsbManager",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb::BnUsbManager::BnUsbManager",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441d8",
+    "name": "libusb_get_device_list",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_get_device_list",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441dc",
+    "name": "BnDeviceManager",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::device::BnDeviceManager::BnDeviceManager",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441e0",
+    "name": "~String16",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String16::~String16",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441e4",
+    "name": "update",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::ProcessCallStack::update",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441e8",
+    "name": "start",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::UeventObserver::start",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441ec",
+    "name": "format",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::format",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441f0",
+    "name": "clear",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::VectorImpl::clear",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441f4",
+    "name": "fread",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fread",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441f8",
+    "name": "_M_assign",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_assign",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x441fc",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IPCThreadState::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44200",
+    "name": "SortedVectorImpl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44204",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44208",
+    "name": "__cxa_rethrow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4420c",
+    "name": "__cxa_end_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44210",
+    "name": "blkid_free_probe",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_free_probe",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44214",
+    "name": "libusb_hotplug_deregister_callback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_hotplug_deregister_callback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44218",
+    "name": "~Parcel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::~Parcel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4421c",
+    "name": "libusb_handle_events_timeout",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_handle_events_timeout",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44220",
+    "name": "libusb_get_device_speed",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_get_device_speed",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44224",
+    "name": "libusb_free_device_list",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_free_device_list",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44228",
+    "name": "libusb_get_config_descriptor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_get_config_descriptor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4422c",
+    "name": "regfree",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::regfree",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44230",
+    "name": "sendMessage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::MessageQueue::sendMessage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44234",
+    "name": "String16",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String16::String16",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44238",
+    "name": "String8",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::String8",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4423c",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44240",
+    "name": "incWeak",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::weakref_type::incWeak",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44244",
+    "name": "startThreadPool",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::ProcessState::startThreadPool",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44248",
+    "name": "Device",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::device::Device::Device",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4424c",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44250",
+    "name": "fwrite",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fwrite",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44254",
+    "name": "__errno_location",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__errno_location",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44258",
+    "name": "readInt32",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::readInt32",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4425c",
+    "name": "fork",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fork",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44260",
+    "name": "~RefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::~RefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44264",
+    "name": "backtrace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::backtrace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44268",
+    "name": "_Rb_tree_insert_and_rebalance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4426c",
+    "name": "sendMessage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::MessageQueue::sendMessage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44270",
+    "name": "libusb_get_device_descriptor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_get_device_descriptor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44274",
+    "name": "sigaction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sigaction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44278",
+    "name": "appendFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::appendFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4427c",
+    "name": "open",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::fstream::open",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44280",
+    "name": "symlink",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::symlink",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44284",
+    "name": "__aeabi_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44288",
+    "name": "_Rb_tree_decrement",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4428c",
+    "name": "__libc_start_main",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__libc_start_main",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44290",
+    "name": "inotify_add_watch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::inotify_add_watch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44294",
+    "name": "rmdir",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::rmdir",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44298",
+    "name": "strcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4429c",
+    "name": "remove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::UeventObserver::remove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442a0",
+    "name": "unlink",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::unlink",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442a4",
+    "name": "closedir",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::closedir",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442a8",
+    "name": "onLastStrongRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onLastStrongRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442ac",
+    "name": "indexOf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::SortedVectorImpl::indexOf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442b0",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442b4",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442b8",
+    "name": "close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442bc",
+    "name": "add",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::UeventObserver::add",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442c0",
+    "name": "String8",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::String8",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442c4",
+    "name": "writeToContent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::volume::VolumeMbr::writeToContent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442c8",
+    "name": "popen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::popen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442cc",
+    "name": "atoi",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::atoi",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442d0",
+    "name": "find",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::find",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442d4",
+    "name": "sp_vendor_data_read_string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sp_vendor_data_read_string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442d8",
+    "name": "_Rb_tree_increment",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442dc",
+    "name": "blkid_probe_set_device",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_probe_set_device",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442e0",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442e4",
+    "name": "~fstream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::fstream::~fstream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442e8",
+    "name": "onIncStrongAttempted",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onIncStrongAttempted",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442ec",
+    "name": "compare",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::compare",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442f0",
+    "name": "opendir",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::opendir",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442f4",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442f8",
+    "name": "UeventObserver",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::UeventObserver::UeventObserver",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x442fc",
+    "name": "_M_dispose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_dispose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44300",
+    "name": "regexec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::regexec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44304",
+    "name": "read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44308",
+    "name": "libusb_ref_device",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_ref_device",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4430c",
+    "name": "__assert_fail",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__assert_fail",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44310",
+    "name": "Volume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::volume::Volume::Volume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44314",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44318",
+    "name": "libusb_control_transfer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_control_transfer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4431c",
+    "name": "abort",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::abort",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44320",
+    "name": "CallStack",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::CallStack::CallStack",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44324",
+    "name": "blkid_new_probe",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_new_probe",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44328",
+    "name": "libusb_free_config_descriptor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_free_config_descriptor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4432c",
+    "name": "readString8",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::readString8",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44330",
+    "name": "sendMessageDelayed",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::MessageQueue::sendMessageDelayed",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44334",
+    "name": "close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ofstream::close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44338",
+    "name": "libusb_open",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_open",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4433c",
+    "name": "blkid_probe_numof_values",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_probe_numof_values",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44340",
+    "name": "findParam",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::Uevent::findParam",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44344",
+    "name": "umount2",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::umount2",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44348",
+    "name": "setProcessName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::ProcessState::setProcessName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4434c",
+    "name": "libusb_get_active_config_descriptor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::libusb_get_active_config_descriptor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44350",
+    "name": "sleep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sleep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44354",
+    "name": "pthread_mutex_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44358",
+    "name": "finish_vector",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::VectorImpl::finish_vector",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4435c",
+    "name": "~VectorImpl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::VectorImpl::~VectorImpl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44360",
+    "name": "fgets",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fgets",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44364",
+    "name": "attemptIncStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::weakref_type::attemptIncStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44368",
+    "name": "setTo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::setTo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4436c",
+    "name": "Parcel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::Parcel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44370",
+    "name": "blkid_do_safeprobe",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::blkid_do_safeprobe",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44374",
+    "name": "setData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::setData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44378",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4437c",
+    "name": "fputs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fputs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44380",
+    "name": "remove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::SortedVectorImpl::remove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44384",
+    "name": "pipe",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pipe",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44388",
+    "name": "paramValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::service_utils::Uevent::paramValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4438c",
+    "name": "waitpid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::waitpid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44390",
+    "name": "inotify_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::inotify_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44394",
+    "name": "__throw_length_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_length_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44398",
+    "name": "write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x4439c",
+    "name": "VolumeMbr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::volume::VolumeMbr::VolumeMbr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443a0",
+    "name": "find",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::find",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443a4",
+    "name": "fprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443a8",
+    "name": "signal",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::signal",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443ac",
+    "name": "~SortedVectorImpl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443b0",
+    "name": "readyToRun",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Thread::readyToRun",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443b4",
+    "name": "RefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443b8",
+    "name": "~ProcessCallStack",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::ProcessCallStack::~ProcessCallStack",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443bc",
+    "name": "clear",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ios::clear",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443c0",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443c4",
+    "name": "__cxa_begin_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443c8",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ostream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443cc",
+    "name": "UsbDevice",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb::UsbDevice::UsbDevice",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443d0",
+    "name": "pclose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pclose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443d4",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ostream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443d8",
+    "name": "PropertyGet",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PropertyGet",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443dc",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443e0",
+    "name": "PropertyClose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PropertyClose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443e4",
+    "name": "regerror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::regerror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443e8",
+    "name": "compare",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::compare",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443ec",
+    "name": "ofstream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ofstream::ofstream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443f0",
+    "name": "createFromContent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::volume::VolumeMbr::createFromContent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443f4",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String8::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443f8",
+    "name": "requestExit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Thread::requestExit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x443fc",
+    "name": "__throw_logic_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_logic_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44400",
+    "name": "writeString8",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::writeString8",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44404",
+    "name": "PropertyOpen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PropertyOpen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x44408",
+    "name": "__cxa_guard_release",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

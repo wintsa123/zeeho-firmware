@@ -1,0 +1,103 @@
+// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x28 处的操作。
+// 名称：FUN_0006e5b8
+// 地址：0x6e5b8
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_0006e5b8(undefined4 *param_1)
+
+{
+  int iVar1;
+  char *pcVar2;
+  int iVar3;
+  int *piVar4;
+  uint uVar5;
+
+  *(undefined1 *)(param_1 + 0x28) = 1;
+  FUN_000337a0(2,"EAP: EAP entering state SELECT_ACTION");
+  *param_1 = 8;
+  if (((*(int *)(param_1[0x39] + 0x10) == 0) && (param_1[0x2c] != 0)) &&
+     (*(char *)(param_1 + 0x60) == '\0')) {
+    FUN_000337a0(2,"EAP: getDecision: -> PASSTHROUGH");
+    uVar5 = 3;
+    goto LAB_0006e5ec;
+  }
+  if (((param_1[0x27] != 0) && (param_1[0x1a] != 1)) &&
+     (iVar1 = (**(code **)(param_1[0x27] + 0x30))(param_1,param_1[0x2b]), iVar1 != 0)) {
+    FUN_000337a0(2,"EAP: getDecision: method succeeded -> SUCCESS");
+    uVar5 = 0;
+    *(undefined1 *)(param_1 + 0x58) = 1;
+    goto LAB_0006e5ec;
+  }
+  if (((param_1[0x27] != 0) &&
+      (iVar1 = (**(code **)(param_1[0x27] + 0x28))(param_1,param_1[0x2b]), iVar1 != 0)) &&
+     (iVar1 = (**(code **)(param_1[0x27] + 0x30))(param_1,param_1[0x2b]), iVar1 == 0)) {
+    FUN_000337a0(2,"EAP: getDecision: method failed -> FAILURE");
+    uVar5 = 1;
+    *(undefined1 *)(param_1 + 0x58) = 1;
+    goto LAB_0006e5ec;
+  }
+  piVar4 = (int *)param_1[0x36];
+  if ((((piVar4 == (int *)0x0) || (*(char *)(param_1 + 0x58) != '\0')) && (param_1[0x2c] != 0)) &&
+     (*(char *)(param_1 + 0x60) == '\0')) {
+    if (piVar4 == (int *)0x0) {
+      uVar5 = 0;
+    }
+    else {
+      uVar5 = 0;
+      if ((param_1[0x1a] == 1) && (*piVar4 == 0)) {
+        uVar5 = (uint)(piVar4[1] == 1);
+      }
+    }
+    iVar1 = FUN_0006e552(param_1,param_1[0x2c],param_1[0x2d],0);
+    if (iVar1 == 0) {
+      if (((uVar5 != 0) && (piVar4 = (int *)param_1[0x36], piVar4 != (int *)0x0)) &&
+         ((*piVar4 == 0 && (piVar4[1] == 1)))) {
+        FUN_000337a0(2,"EAP: getDecision: stop identity request loop -> FAILURE");
+        *(undefined1 *)(param_1 + 0x58) = 1;
+        goto LAB_0006e5ec;
+      }
+      *(undefined1 *)(param_1 + 0x58) = 0;
+      goto LAB_0006e6be;
+    }
+    pcVar2 = "EAP: getDecision: user not found from database -> FAILURE";
+LAB_0006e68a:
+    uVar5 = 1;
+    FUN_000337a0(2,pcVar2);
+  }
+  else {
+LAB_0006e6be:
+    *(undefined1 *)(param_1 + 0x60) = 0;
+    iVar1 = param_1[0x36];
+    if (((iVar1 == 0) || (iVar3 = param_1[0x37], 7 < iVar3)) ||
+       ((*(int *)(iVar1 + iVar3 * 8) == 0 && (*(int *)(iVar1 + iVar3 * 8 + 4) == 0)))) {
+      if (param_1[0x2c] == 0) {
+        if (*(code **)(param_1[0x2a] + 0xc) != (code *)0x0) {
+          iVar1 = (**(code **)(param_1[0x2a] + 0xc))(param_1[0x29]);
+          if ((iVar1 != 0) && (*(char *)((int)param_1 + 0x187) == '\0')) {
+            FUN_000337a0(2,"EAP: getDecision: send EAP-Initiate/Re-auth-Start");
+            uVar5 = 4;
+            goto LAB_0006e5ec;
+          }
+          if (param_1[0x2c] != 0) goto LAB_0006e6f2;
+        }
+      }
+      else {
+LAB_0006e6f2:
+        if (param_1[0x1b] != -1) {
+          pcVar2 = "EAP: getDecision: no more methods available -> FAILURE";
+          goto LAB_0006e68a;
+        }
+      }
+      pcVar2 = "EAP: getDecision: no identity known yet -> CONTINUE";
+    }
+    else {
+      pcVar2 = "EAP: getDecision: another method available -> CONTINUE";
+    }
+    uVar5 = 2;
+    FUN_000337a0(2,pcVar2);
+  }
+LAB_0006e5ec:
+  param_1[0x26] = uVar5;
+  return;
+}

@@ -1,0 +1,60 @@
+// 功能：功能未能确认；检查 uVar1 与掩码 0xffffff00 按位与的结果是否为零。
+// 名称：FUN_0036a164
+// 地址：0x36a164
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_0036a164(int param_1,int param_2,int param_3,int param_4)
+
+{
+  uint uVar1;
+  byte *pbVar2;
+  byte *pbVar3;
+  byte *pbVar4;
+  byte *pbVar5;
+  byte *pbVar6;
+  byte *pbVar7;
+  byte *pbVar8;
+  int local_30;
+
+  pbVar5 = (byte *)(param_1 + 0xf);
+  local_30 = 0x10;
+  pbVar6 = (byte *)(param_2 + -1);
+LAB_0036a182:
+  do {
+    pbVar3 = pbVar6 + -param_3;
+    pbVar2 = pbVar5 + -0x10;
+    pbVar7 = pbVar3 + param_3 * 2;
+    pbVar8 = pbVar7 + param_3;
+    pbVar4 = pbVar7;
+    do {
+      while( true ) {
+        pbVar6 = pbVar6 + 1;
+        pbVar3 = pbVar3 + 1;
+        pbVar4 = pbVar4 + 1;
+        pbVar8 = pbVar8 + 1;
+        pbVar2 = pbVar2 + 1;
+        uVar1 = (int)(((((short)(ushort)*pbVar4 * 9 + ((uint)*pbVar6 * 9 - (uint)*pbVar3)) -
+                       (uint)*pbVar8) + 8) - (1 - param_4)) >> 4;
+        if ((uVar1 & 0xffffff00) == 0) break;
+        *pbVar2 = (byte)((int)((uint)*pbVar2 + ((int)-uVar1 >> 0x1f & 0xffU) + 1) >> 1);
+        if (pbVar5 == pbVar2) {
+          pbVar5 = pbVar5 + param_3;
+          local_30 = local_30 + -1;
+          pbVar6 = pbVar7;
+          if (local_30 == 0) {
+            return;
+          }
+          goto LAB_0036a182;
+        }
+      }
+      *pbVar2 = (byte)((int)(*pbVar2 + uVar1 + 1) >> 1);
+    } while (pbVar5 != pbVar2);
+    pbVar5 = pbVar5 + param_3;
+    local_30 = local_30 + -1;
+    pbVar6 = pbVar7;
+    if (local_30 == 0) {
+      return;
+    }
+  } while( true );
+}

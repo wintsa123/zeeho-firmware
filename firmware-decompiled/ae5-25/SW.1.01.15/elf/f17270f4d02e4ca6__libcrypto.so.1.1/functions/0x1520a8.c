@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 ERR_func_error_string、ERR_load_strings_const 的调用。
+// 名称：ERR_load_TS_strings
+// 地址：0x1520a8
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+undefined4 ERR_load_TS_strings(void)
+
+{
+  char *pcVar1;
+
+  pcVar1 = ERR_func_error_string(0x2f06e000);
+  if (pcVar1 == (char *)0x0) {
+    ERR_load_strings_const(&DAT_001d4bc0);
+    ERR_load_strings_const(&DAT_001d4d90);
+    return 1;
+  }
+  return 1;
+}

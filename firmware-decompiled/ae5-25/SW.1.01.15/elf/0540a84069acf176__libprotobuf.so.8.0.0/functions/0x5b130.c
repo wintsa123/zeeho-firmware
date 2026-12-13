@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64 的调用。
+// 名称：WriteUInt64
+// 地址：0x5b130
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::internal::WireFormatLite::WriteUInt64(int, unsigned long long,
+   google::protobuf::io::CodedOutputStream*) */
+
+void google::protobuf::internal::WireFormatLite::WriteUInt64
+               (int param_1,ulonglong param_2,CodedOutputStream *param_3)
+
+{
+  undefined4 extraout_r1;
+
+  io::CodedOutputStream::WriteVarint32(param_3,param_1 << 3);
+  io::CodedOutputStream::WriteVarint64(CONCAT44(extraout_r1,param_3));
+  return;
+}

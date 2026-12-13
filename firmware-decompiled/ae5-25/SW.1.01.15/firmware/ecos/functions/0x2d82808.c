@@ -1,0 +1,19 @@
+// 功能：功能未能确认；调用 FUN_ram_02d7c996、FUN_ram_02d82534。
+// 名称：FUN_ram_02d82808
+// 地址：0x2d82808
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d82808(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  iVar1 = FUN_ram_02d7c996();
+  if (iVar1 == 0) {
+    return 0xffffffff;
+  }
+  uVar2 = FUN_ram_02d82534();
+  return uVar2;
+}

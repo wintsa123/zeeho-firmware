@@ -1,0 +1,58 @@
+// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 名称：misagent_remove
+// 地址：0x1f6f0
+// 组件：libimobiledevice-1.0.so.6.0.1
+// 反编译器：Ghidra 12.2
+
+int misagent_remove(int *param_1,int param_2)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  uint uVar4;
+  uint local_1c;
+
+  if (param_1 != (int *)0x0) {
+    uVar4 = (uint)(param_2 == 0);
+    if (*param_1 == 0) {
+      uVar4 = 1;
+    }
+    if (uVar4 == 0) {
+      param_1[1] = -0x100;
+      uVar1 = plist_new_dict();
+      local_1c = uVar1;
+      uVar2 = plist_new_string("Remove");
+      plist_dict_set_item(uVar1,"MessageType",uVar2);
+      uVar1 = local_1c;
+      uVar2 = plist_new_string(param_2);
+      plist_dict_set_item(uVar1,"ProfileID",uVar2);
+      uVar1 = local_1c;
+      uVar2 = plist_new_string("Provisioning");
+      plist_dict_set_item(uVar1,"ProfileType",uVar2);
+      iVar3 = property_list_service_send_xml_plist(*param_1,local_1c);
+      if (3 < iVar3 + 3U) {
+        plist_free(local_1c);
+        return -0x100;
+      }
+      plist_free(local_1c);
+      if (iVar3 != 0) {
+        return iVar3;
+      }
+      local_1c = uVar4;
+      iVar3 = property_list_service_receive_plist(*param_1,&local_1c);
+      if (iVar3 + 3U < 4) {
+        if (iVar3 != 0) {
+          return iVar3;
+        }
+        if (local_1c != 0) {
+          iVar3 = FUN_0001f370(local_1c,param_1 + 1);
+          plist_free(local_1c);
+          return iVar3;
+        }
+      }
+      return -0x100;
+    }
+  }
+  return -1;
+}

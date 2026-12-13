@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 android::String16::String16 的调用。
+// 名称：do_copy
+// 地址：0x12ef6
+// 组件：atrace
+// 反编译器：Ghidra 12.2
+
+/* android::Vector<android::String16>::do_copy(void*, void const*, unsigned int) const */
+
+Vector<android::String16> * __thiscall
+android::Vector<android::String16>::do_copy
+          (Vector<android::String16> *this,void *param_1,void *param_2,uint param_3)
+
+{
+  bool bVar1;
+
+  while (bVar1 = param_3 != 0, param_3 = param_3 - 1, bVar1) {
+    this = (Vector<android::String16> *)android::String16::String16(param_1,param_2);
+    param_1 = (void *)((int)param_1 + 4);
+    param_2 = (void *)((int)param_2 + 4);
+  }
+  return this;
+}

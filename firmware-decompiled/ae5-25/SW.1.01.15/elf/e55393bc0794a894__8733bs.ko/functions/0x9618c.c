@@ -1,0 +1,74 @@
+// 功能：功能未能确认；可见对 rtw_get_stainfo、printk 的调用。
+// 名称：GetHalDefVar
+// 地址：0x9618c
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 GetHalDefVar(int param_1,undefined4 param_2,int *param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int local_14;
+
+  iVar2 = *(int *)(param_1 + 0x44f0);
+  switch(param_2) {
+  case 0:
+    iVar2 = rtw_get_stainfo(param_1 + 0x1360,param_1 + 0x109);
+    if (iVar2 == 0) {
+      uVar1 = 1;
+    }
+    else {
+      *param_3 = (int)*(char *)(iVar2 + 0x30);
+      uVar1 = 1;
+    }
+    break;
+  default:
+    uVar1 = 0;
+    if (rtw_drv_log_level != 0) {
+      printk("%s%sRTW: %s: [WARNING] HAL_DEF_VARIABLE(%d) not defined!\n",&_LC2,&_LC2,"GetHalDefVar"
+             ,param_2);
+      uVar1 = 0;
+    }
+    break;
+  case 8:
+    *(undefined1 *)param_3 = *(undefined1 *)(iVar2 + 0x8a);
+    uVar1 = 1;
+    break;
+  case 0xe:
+    *(bool *)param_3 = 1 < *(byte *)(iVar2 + 0x62);
+    uVar1 = 1;
+    break;
+  case 0x10:
+  case 0x11:
+  case 0x12:
+  case 0x13:
+    *(undefined1 *)param_3 = 0;
+    uVar1 = 1;
+    break;
+  case 0x18:
+    *(undefined1 *)param_3 = *(undefined1 *)(iVar2 + 0x8b);
+    uVar1 = 1;
+    break;
+  case 0x19:
+    local_14 = 0;
+    iVar2 = rtw_halmac_get_page_size(*(undefined4 *)(param_1 + 0x14),&local_14);
+    if (iVar2 != 0) {
+      if (rtw_drv_log_level < 3) {
+        local_14 = 0x80;
+      }
+      else {
+        printk("%s%sRTW: WARN %s(%s): Fail to get Page size!!(err=%d)\n",&_LC2,&_LC2,
+               "_get_page_size",*(undefined4 *)(param_1 + 0x463c),iVar2);
+        local_14 = 0x80;
+      }
+    }
+    *param_3 = local_14;
+    uVar1 = 1;
+    break;
+  case 0x1d:
+    *(undefined1 *)param_3 = *(undefined1 *)(iVar2 + 0x3e68);
+    uVar1 = 1;
+  }
+  return uVar1;
+}

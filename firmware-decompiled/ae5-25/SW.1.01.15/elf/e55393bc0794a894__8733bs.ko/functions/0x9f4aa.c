@@ -1,0 +1,146 @@
+// 功能：功能未能确认；可见对 hal_is_band_support、printk 的调用。
+// 名称：dump_target_tx_power
+// 地址：0x9f4aa
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void dump_target_tx_power(int param_1,int param_2)
+
+{
+  bool bVar1;
+  char cVar2;
+  undefined1 uVar3;
+  undefined1 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  int iVar8;
+  byte extraout_r1;
+  byte extraout_r1_00;
+  uint uVar9;
+  uint extraout_r1_01;
+  char *pcVar10;
+  int iVar11;
+  int iVar12;
+  int iVar13;
+  uint uVar14;
+  uint uVar15;
+  undefined4 *local_4c;
+  char *local_38;
+
+  iVar13 = *(int *)(param_2 + 0x44f0);
+  iVar11 = *(int *)(*(int *)(param_2 + 0x14) + 0xf8);
+  local_4c = (undefined4 *)_band_str;
+  uVar14 = 0;
+  while( true ) {
+    iVar8 = hal_is_band_support(param_2,uVar14 & 0xff);
+    if (iVar8 != 0) break;
+LAB_0009f75c:
+    uVar14 = uVar14 + 1;
+    local_4c = local_4c + 1;
+    if (uVar14 == 2) {
+      return;
+    }
+  }
+  iVar8 = iVar13 + 0x3ac9 + uVar14 * 4;
+  local_38 = "";
+  uVar15 = 0;
+LAB_0009f6f2:
+  if (uVar14 == 0) {
+    bVar1 = (int)(*(byte *)(iVar13 + 0x123e5) & 0xf) <= (int)uVar15;
+  }
+  else if (uVar14 == 1) {
+    bVar1 = (int)(uint)(*(byte *)(iVar13 + 0x123e5) >> 4) <= (int)uVar15;
+  }
+  else {
+    bVar1 = true;
+  }
+  if (!bVar1) {
+    if (param_1 == 0) {
+      if (rtw_drv_log_level != 0) {
+        if (*(char *)(iVar11 + 0x2eeb) == '\0') {
+          pcVar10 = "(dup)";
+          if (*(char *)(iVar8 + uVar15) == '\0') {
+            pcVar10 = local_38;
+          }
+        }
+        else {
+          pcVar10 = local_38;
+        }
+        printk("%s%sRTW: [%s][%c]%s\n",&_LC0,&_LC0,*local_4c,uVar15 + 0x41,pcVar10);
+      }
+    }
+    else {
+      if (*(char *)(iVar11 + 0x2eeb) == '\0') {
+        pcVar10 = "(dup)";
+        if (*(char *)(iVar8 + uVar15) == '\0') {
+          pcVar10 = local_38;
+        }
+      }
+      else {
+        pcVar10 = local_38;
+      }
+      seq_printf(param_1,"[%s][%c]%s\n",*local_4c,uVar15 + 0x41,pcVar10);
+    }
+    iVar12 = 1;
+    do {
+      if ((uint)*(byte *)(iVar13 + 99) < *(byte *)(&WLAN_AKM_FT_FILS_SHA384 + iVar12 * 2) + 1)
+      goto LAB_0009f5d6;
+      if (uVar14 != 1 || iVar12 != 1) {
+        if (iVar12 - 7U < 4) {
+          cVar2 = *(char *)(*(int *)(param_2 + 0x14) + 1);
+          uVar9 = (uint)(byte)(cVar2 - 6);
+          if (uVar9 < 0x20) {
+            if ((0xe003fe3fU >> uVar9 & 1) != 0) goto LAB_0009f60a;
+          }
+          else if ((byte)(cVar2 - 0x2aU) < 6) goto LAB_0009f60a;
+        }
+        else {
+LAB_0009f60a:
+          uVar5 = phy_get_target_txpwr(param_2,uVar14 & 0xff,uVar15 & 0xff);
+          __aeabi_uidivmod(uVar5,*(undefined1 *)(iVar13 + 0x123f0));
+          if ((extraout_r1_01 & 0xff) == 0) {
+            if (param_1 == 0) {
+              if (rtw_drv_log_level != 0) {
+                uVar6 = rate_section_str(iVar12 - 1U & 0xff);
+                uVar4 = __aeabi_uidiv(uVar5,*(undefined1 *)(iVar13 + 0x123f0));
+                printk(&_LC149,uVar6,uVar4);
+              }
+            }
+            else {
+              uVar6 = rate_section_str(iVar12 - 1U & 0xff);
+              uVar4 = __aeabi_uidiv(uVar5,*(undefined1 *)(iVar13 + 0x123f0));
+              seq_printf(param_1,"%7s: %5d\n",uVar6,uVar4);
+            }
+          }
+          else if (param_1 == 0) {
+            if (rtw_drv_log_level != 0) {
+              uVar6 = rate_section_str(iVar12 - 1U & 0xff);
+              uVar4 = *(undefined1 *)(iVar13 + 0x123f0);
+              __aeabi_uidivmod(uVar5,uVar4);
+              uVar7 = __aeabi_idiv((uint)extraout_r1_00 * 100,uVar4);
+              uVar4 = __aeabi_uidiv(uVar5,uVar4);
+              printk(&_LC147,uVar6,uVar4,uVar7);
+            }
+          }
+          else {
+            uVar6 = rate_section_str(iVar12 - 1U & 0xff);
+            uVar4 = *(undefined1 *)(iVar13 + 0x123f0);
+            uVar3 = __aeabi_uidiv(uVar5,uVar4);
+            __aeabi_uidivmod(uVar5,uVar4);
+            uVar5 = __aeabi_idiv((uint)extraout_r1 * 100,uVar4);
+            seq_printf(param_1,"%7s: %2d.%d\n",uVar6,uVar3,uVar5);
+          }
+        }
+LAB_0009f5d6:
+        if (9 < iVar12) goto LAB_0009f6e2;
+      }
+      iVar12 = iVar12 + 1;
+    } while( true );
+  }
+  goto LAB_0009f75c;
+LAB_0009f6e2:
+  uVar15 = uVar15 + 1;
+  if (uVar15 == 4) goto LAB_0009f75c;
+  goto LAB_0009f6f2;
+}

@@ -1,0 +1,54 @@
+// 功能：功能未能确认；检查条件 param_3 == 8。
+// 名称：FUN_00030074
+// 地址：0x30074
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+void FUN_00030074(uint *param_1,int param_2,int param_3)
+
+{
+  uint *puVar1;
+  uint *puVar2;
+  uint uVar3;
+  uint uVar4;
+
+  puVar2 = (uint *)(param_3 * param_2 + (int)param_1);
+  if (param_3 == 8) {
+    if (param_1 != puVar2) {
+      do {
+        uVar3 = *param_1;
+        uVar4 = param_1[1];
+        puVar1 = param_1 + 2;
+        param_1[1] = uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 |
+                     uVar3 >> 0x18;
+        *param_1 = uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 |
+                   uVar4 >> 0x18;
+        param_1 = puVar1;
+      } while (puVar2 != puVar1);
+      return;
+    }
+  }
+  else if (param_3 == 4) {
+    if (param_1 != puVar2) {
+      do {
+        uVar3 = *param_1;
+        puVar1 = param_1 + 1;
+        *param_1 = uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 |
+                   uVar3 >> 0x18;
+        param_1 = puVar1;
+      } while (puVar2 != puVar1);
+      return;
+    }
+  }
+  else {
+    if (param_1 == puVar2) {
+      return;
+    }
+    do {
+      puVar1 = (uint *)((int)param_1 + 2);
+      *(ushort *)param_1 = (ushort)*param_1 << 8 | (ushort)*param_1 >> 8;
+      param_1 = puVar1;
+    } while (puVar2 != puVar1);
+  }
+  return;
+}

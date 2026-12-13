@@ -1,0 +1,56 @@
+// 功能：功能未能确认；检查条件 param_4 == 0xff。
+// 名称：FUN_41b6e1e4
+// 地址：0x41b6e1e4
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41b6e1e4(uint *param_1,int param_2,int param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int iVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  int local_30;
+  int local_2c;
+
+  if (param_4 == 0xff) {
+    param_1 = param_1 + -1;
+    for (iVar5 = 0; iVar5 < param_3; iVar5 = iVar5 + 1) {
+      param_1 = param_1 + 1;
+      uVar6 = *param_1;
+      uVar7 = *(uint *)(param_2 + iVar5 * 4);
+      uVar9 = uVar6 >> 0x18;
+      uVar8 = uVar7 >> 0x18;
+      uVar1 = FUN_41b67c42((uVar6 & 0xffffff) >> 0x10,(uVar7 & 0xffffff) >> 0x10,uVar9,uVar8);
+      uVar2 = FUN_41b67c42(uVar6 & 0xff,uVar7 & 0xff,uVar9,uVar8);
+      uVar3 = FUN_41b67c42((uVar6 & 0xffff) >> 8,(uVar7 & 0xffff) >> 8,uVar9,uVar8);
+      uVar4 = FUN_41b67bb0(uVar9,uVar8);
+      uVar6 = FUN_41b7062c(uVar1,uVar3,uVar2,uVar4);
+      *param_1 = uVar6;
+    }
+  }
+  else {
+    local_2c = 0xff - param_4;
+    local_30 = param_4;
+    for (iVar5 = 0; iVar5 < param_3; iVar5 = iVar5 + 1) {
+      uVar6 = *param_1;
+      uVar7 = *(uint *)(param_2 + iVar5 * 4);
+      uVar8 = uVar6 >> 0x18;
+      uVar9 = uVar7 >> 0x18;
+      uVar1 = FUN_41b67c42((uVar6 & 0xffffff) >> 0x10,(uVar7 & 0xffffff) >> 0x10,uVar8,uVar9);
+      uVar2 = FUN_41b67c42(uVar6 & 0xff,uVar7 & 0xff,uVar8,uVar9);
+      uVar3 = FUN_41b67c42((uVar6 & 0xffff) >> 8,(uVar7 & 0xffff) >> 8,uVar8,uVar9);
+      uVar4 = FUN_41b67bb0(uVar8,uVar9);
+      uVar1 = FUN_41b7062c(uVar1,uVar3,uVar2,uVar4);
+      FUN_41b706aa(&local_30,param_1,uVar1);
+      param_1 = param_1 + 1;
+    }
+  }
+  return;
+}

@@ -1,0 +1,28 @@
+// 功能：功能未能确认；函数体调用了 FUN_0015feec。
+// 名称：FUN_00160c40
+// 地址：0x160c40
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_00160c40(undefined8 *param_1,uint param_2)
+
+{
+  undefined8 *puVar1;
+  undefined8 *puVar2;
+  undefined8 *puVar3;
+
+  FUN_0015feec();
+  param_2 = param_2 & 0xfffffffe;
+  puVar3 = (undefined8 *)(param_2 + 8 + (int)param_1);
+  puVar1 = (undefined8 *)((int)((int)param_1 + param_2) + param_2);
+  puVar2 = (undefined8 *)((int)puVar3 + param_2);
+  *param_1 = 0x100010001000100;
+  *(undefined8 *)((int)param_1 + param_2) = 0x100010001000100;
+  *puVar1 = 0x100010001000100;
+  *(undefined8 *)((int)puVar1 + param_2) = 0x100010001000100;
+  param_1[1] = 0x100010001000100;
+  *puVar3 = 0x100010001000100;
+  *puVar2 = 0x100010001000100;
+  *(undefined8 *)(param_2 + (int)puVar2) = 0x100010001000100;
+  return;
+}

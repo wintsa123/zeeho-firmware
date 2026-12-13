@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 名称：speedChanged
+// 地址：0x1cdb0
+// 组件：libfunnyutil.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+/* MSPCBK_NavQueue::speedChanged(double) */
+
+void MSPCBK_NavQueue::speedChanged(double param_1)
+
+{
+  int in_r0;
+  QDebug *pQVar1;
+  QFunnyPlayerSessionPrivate *pQVar2;
+  QDebug aQStack_3c [4];
+  undefined4 local_38;
+  undefined4 uStack_34;
+  char *local_30;
+  char *local_2c;
+  char *local_28;
+
+  local_38 = 1;
+  uStack_34 = 0x61;
+  local_30 = "qfunnyplayersession.cpp";
+  local_2c = "virtual void MSPCBK_NavQueue::speedChanged(double)";
+  local_28 = "default";
+  QMessageLogger::debug();
+  pQVar1 = (QDebug *)QDebug::operator<<(aQStack_3c,"/FPSession ");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"speedChanged:");
+  QTextStream::operator<<(*(QTextStream **)pQVar1,param_1);
+  QDebug::maybeSpace(pQVar1);
+  QDebug::~QDebug(aQStack_3c);
+  pQVar2 = *(QFunnyPlayerSessionPrivate **)(in_r0 + 4);
+  QVariant::QVariant((QVariant *)&local_38,param_1);
+  QFunnyPlayerSessionPrivate::navQueueCallBack(pQVar2,7,(QVariant *)&local_38);
+  QVariant::~QVariant((QVariant *)&local_38);
+  return;
+}

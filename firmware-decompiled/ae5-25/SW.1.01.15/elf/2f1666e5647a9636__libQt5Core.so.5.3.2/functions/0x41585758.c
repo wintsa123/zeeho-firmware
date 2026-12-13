@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex、QListData::dispose 的调用。
+// 名称：FUN_41585758
+// 地址：0x41585758
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_41585758(undefined4 *param_1)
+
+{
+  int iVar1;
+  QPersistentModelIndex *this;
+  Data *pDVar2;
+
+  iVar1 = FUN_414d5546(*param_1);
+  if (iVar1 == 0) {
+    pDVar2 = (Data *)*param_1;
+    iVar1 = *(int *)(pDVar2 + 8);
+    this = (QPersistentModelIndex *)(pDVar2 + *(int *)(pDVar2 + 0xc) * 4 + 0x10);
+    while ((QPersistentModelIndex *)(pDVar2 + iVar1 * 4 + 0x10) != this) {
+      this = this + -4;
+      QPersistentModelIndex::~QPersistentModelIndex(this);
+    }
+    QListData::dispose(pDVar2);
+  }
+  return param_1;
+}

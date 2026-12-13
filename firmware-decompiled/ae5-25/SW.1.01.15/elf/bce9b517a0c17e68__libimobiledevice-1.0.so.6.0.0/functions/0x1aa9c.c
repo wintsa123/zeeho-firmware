@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 名称：afc_make_directory
+// 地址：0x1aa9c
+// 组件：libimobiledevice-1.0.so.6.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4 afc_make_directory(int param_1,char *param_2)
+
+{
+  size_t sVar1;
+  int iVar2;
+  undefined4 uVar3;
+  pthread_mutex_t *__mutex;
+  undefined4 local_1c;
+
+  uVar3 = 7;
+  local_1c = 0;
+  if (param_1 != 0) {
+    __mutex = (pthread_mutex_t *)(param_1 + 0xc);
+    pthread_mutex_lock(__mutex);
+    sVar1 = strlen(param_2);
+    sVar1 = sVar1 + 1;
+    if ((*(uint *)(param_1 + 8) < sVar1) &&
+       (iVar2 = FUN_0001a358(param_1 + 4,param_1 + 8,sVar1), iVar2 < 0)) {
+      uVar3 = 0x1f;
+      pthread_mutex_unlock(__mutex);
+    }
+    else {
+      memcpy((void *)(*(int *)(param_1 + 4) + 0x28),param_2,sVar1);
+      iVar2 = FUN_0001a294(param_1,0,9,0,sVar1,0,0,&local_1c);
+      if (iVar2 != 0) {
+        pthread_mutex_unlock(__mutex);
+        return 0x20;
+      }
+      uVar3 = FUN_0001a380(param_1,param_1 + 4,0,&local_1c);
+      pthread_mutex_unlock(__mutex);
+    }
+  }
+  return uVar3;
+}

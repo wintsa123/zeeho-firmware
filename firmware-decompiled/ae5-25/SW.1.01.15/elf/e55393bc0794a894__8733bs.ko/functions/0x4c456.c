@@ -1,0 +1,83 @@
+// 功能：功能未能确认；可见对 rtw_is_list_empty、CARRY4 的调用。
+// 名称：FUN_0004c456
+// 地址：0x4c456
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0004c456(int param_1,int param_2,int param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  int *piVar6;
+  int *piVar7;
+  int *piVar8;
+  uint uVar9;
+
+  piVar7 = *(int **)(param_2 + 0xc);
+  if (param_3 == 1) {
+    uVar5 = *(uint *)(param_1 + 0x1230);
+    *(uint *)(param_1 + 0x1230) = uVar5 + 1;
+    *(uint *)(param_1 + 0x1234) = *(int *)(param_1 + 0x1234) + (uint)(0xfffffffe < uVar5);
+    iVar2 = rtw_is_list_empty(param_2 + 0xc);
+    if (iVar2 != 0) {
+      return 1;
+    }
+    uVar5 = (uint)*(ushort *)(param_2 + 6);
+    uVar9 = (uint)*(ushort *)(piVar7 + 10);
+    if (uVar9 < uVar5) {
+      uVar1 = uVar9 - uVar5;
+      uVar3 = *(uint *)(param_1 + 0x1238);
+      uVar4 = uVar3 + 0x1000;
+      *(uint *)(param_1 + 0x1238) = uVar4 + uVar1;
+      *(uint *)(param_1 + 0x123c) =
+           -(uint)(uVar9 < uVar5) +
+           *(int *)(param_1 + 0x123c) + (uint)(0xffffefff < uVar3) + (uint)CARRY4(uVar4,uVar1);
+      uVar3 = *(uint *)(param_1 + 0x1218);
+      uVar4 = uVar3 + 0x1000;
+      *(uint *)(param_1 + 0x1218) = uVar4 + uVar1;
+      *(uint *)(param_1 + 0x121c) =
+           *(int *)(param_1 + 0x121c) + (uint)(0xffffefff < uVar3) +
+           -(uint)(uVar9 < uVar5) + (uint)CARRY4(uVar4,uVar1);
+    }
+    else {
+      uVar1 = uVar9 - uVar5;
+      uVar3 = *(uint *)(param_1 + 0x1238);
+      *(uint *)(param_1 + 0x1238) = uVar3 + uVar1;
+      *(uint *)(param_1 + 0x123c) =
+           -(uint)(uVar9 < uVar5) + *(int *)(param_1 + 0x123c) + (uint)CARRY4(uVar3,uVar1);
+      uVar3 = *(uint *)(param_1 + 0x1218);
+      *(uint *)(param_1 + 0x1218) = uVar3 + uVar1;
+      *(uint *)(param_1 + 0x121c) =
+           -(uint)(uVar9 < uVar5) + *(int *)(param_1 + 0x121c) + (uint)CARRY4(uVar3,uVar1);
+    }
+    *(short *)(param_2 + 6) = (short)piVar7[10];
+  }
+  while( true ) {
+    iVar2 = rtw_is_list_empty(param_2 + 0xc);
+    if (iVar2 != 0) {
+      return 0;
+    }
+    if ((*(short *)(param_2 + 6) - (short)piVar7[10] & 0x800U) != 0) break;
+    piVar8 = (int *)*piVar7;
+    piVar6 = (int *)piVar7[1];
+    piVar8[1] = (int)piVar6;
+    *piVar6 = (int)piVar8;
+    *piVar7 = (int)piVar7;
+    piVar7[1] = (int)piVar7;
+    if ((short)piVar7[10] == *(short *)(param_2 + 6)) {
+      *(ushort *)(param_2 + 6) = *(short *)(param_2 + 6) + 1U & 0xfff;
+    }
+    iVar2 = FUN_0004c2f4(param_1,piVar7);
+    if (iVar2 != 1) {
+      uVar5 = *(uint *)(param_1 + 0x1220);
+      *(uint *)(param_1 + 0x1220) = uVar5 + 1;
+      *(uint *)(param_1 + 0x1224) = *(int *)(param_1 + 0x1224) + (uint)(0xfffffffe < uVar5);
+    }
+    piVar7 = piVar8;
+  }
+  return 1;
+}

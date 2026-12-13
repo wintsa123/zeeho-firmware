@@ -1,0 +1,173 @@
+[
+  {
+    "address": "0x22000",
+    "name": "strstr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strstr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22004",
+    "name": "nl_cli_tc_register",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nl_cli_tc_register",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22008",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2200c",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22010",
+    "name": "nl_cli_fatal",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nl_cli_fatal",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22014",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22018",
+    "name": "nl_cli_parse_u32",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nl_cli_parse_u32",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2201c",
+    "name": "rtnl_qdisc_hfsc_set_defcls",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::rtnl_qdisc_hfsc_set_defcls",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22020",
+    "name": "strdup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strdup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22024",
+    "name": "rtnl_class_hfsc_set_usc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::rtnl_class_hfsc_set_usc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22028",
+    "name": "puts",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::puts",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2202c",
+    "name": "rtnl_class_hfsc_set_rsc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::rtnl_class_hfsc_set_rsc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22030",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22034",
+    "name": "getopt_long",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getopt_long",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22038",
+    "name": "strtoul",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtoul",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2203c",
+    "name": "strchr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strchr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22040",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22044",
+    "name": "rtnl_class_hfsc_set_fsc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::rtnl_class_hfsc_set_fsc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22048",
+    "name": "nl_cli_tc_unregister",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nl_cli_tc_unregister",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 _CONF_get_section 的调用。
+// 名称：_CONF_get_section_values
+// 地址：0x215e30
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+stack_st_CONF_VALUE * _CONF_get_section_values(CONF *conf,char *section)
+
+{
+  CONF_VALUE *pCVar1;
+  stack_st_CONF_VALUE *psVar2;
+
+  pCVar1 = _CONF_get_section(conf,section);
+  psVar2 = (stack_st_CONF_VALUE *)0x0;
+  if (pCVar1 != (CONF_VALUE *)0x0) {
+    psVar2 = (stack_st_CONF_VALUE *)pCVar1->value;
+  }
+  return psVar2;
+}

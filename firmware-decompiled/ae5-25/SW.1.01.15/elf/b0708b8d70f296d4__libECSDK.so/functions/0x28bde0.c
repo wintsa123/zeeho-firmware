@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 getwc 的调用。
+// 名称：xsgetn
+// 地址：0x28bde0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* __gnu_cxx::stdio_sync_filebuf<wchar_t, std::char_traits<wchar_t> >::xsgetn(wchar_t*, int) */
+
+int __thiscall
+__gnu_cxx::stdio_sync_filebuf<wchar_t,std::char_traits<wchar_t>>::xsgetn
+          (stdio_sync_filebuf<wchar_t,std::char_traits<wchar_t>> *this,wchar_t *param_1,int param_2)
+
+{
+  wchar_t wVar1;
+  int iVar2;
+  wchar_t *pwVar3;
+
+  if (param_2 == 0) {
+LAB_0028be08:
+    *(undefined4 *)(this + 0x24) = 0xffffffff;
+    return 0;
+  }
+  pwVar3 = param_1 + -1;
+  iVar2 = 0;
+  do {
+    wVar1 = getwc(*(__FILE **)(this + 0x20));
+    if (wVar1 == L'\xffffffff') {
+      if (iVar2 == 0) goto LAB_0028be08;
+      break;
+    }
+    iVar2 = iVar2 + 1;
+    pwVar3 = pwVar3 + 1;
+    *pwVar3 = wVar1;
+  } while (param_2 != iVar2);
+  *(wchar_t *)(this + 0x24) = param_1[iVar2 + 0x3fffffff];
+  return iVar2;
+}

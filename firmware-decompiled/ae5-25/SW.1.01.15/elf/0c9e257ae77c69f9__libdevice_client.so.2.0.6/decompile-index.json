@@ -1,0 +1,987 @@
+{
+  "target_sha256": "0c9e257ae77c69f9f443ee11edf550d2337d585e5ba16f3fa5afd78ce47583cc",
+  "input_sha256": "0c9e257ae77c69f9f443ee11edf550d2337d585e5ba16f3fa5afd78ce47583cc",
+  "component": "libdevice_client.so.2.0.6",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 97,
+    "external": 40,
+    "entries": 137,
+    "functions": 97,
+    "unconfirmed": 7,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "0db194f488a7d4bef3313110a14fb04e76341c945cfbb94ca4657daabad68090",
+  "functions": [
+    {
+      "address": "0x125a4",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x125a4.c",
+      "sha256": "48b0f833d65d24e0e2a024233d38cc13d8f29e85f5a9ea4b5e7cb4f39f5e9362",
+      "status": "written"
+    },
+    {
+      "address": "0x125c4",
+      "name": "incStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+      "relative_path": "functions/0x125c4.c",
+      "sha256": "fb02044ff4086a6036802d49f124a6ae0ea7f0b7f39b229710826ba5d64db9de",
+      "status": "written"
+    },
+    {
+      "address": "0x125d0",
+      "name": "BnDeviceManagerNotifier",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::device::BnDeviceManagerNotifier::BnDeviceManagerNotifier",
+      "relative_path": "functions/0x125d0.c",
+      "sha256": "d85a55245dd86d2202dfa43712c151ec0a205a16a0216e244312b7d8c50ce810",
+      "status": "written"
+    },
+    {
+      "address": "0x125dc",
+      "name": "asInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::device::IDeviceManager::asInterface",
+      "relative_path": "functions/0x125dc.c",
+      "sha256": "1a1e1cde1ade7e109ca994f97784b84a732c765350859ad2ae52bf0f5cf64b1f",
+      "status": "written"
+    },
+    {
+      "address": "0x125e8",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IBinder>::~sp",
+      "relative_path": "functions/0x125e8.c",
+      "sha256": "0f7b2ce77512b21041ec8ee2254798ee399fa53c26a1b9a32a1a9d5ade1149b0",
+      "status": "written"
+    },
+    {
+      "address": "0x125f4",
+      "name": "createWeak",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::createWeak",
+      "relative_path": "functions/0x125f4.c",
+      "sha256": "c9a79a26aebfdee5187c2348fd937d0f78461d5f69b1fd9b01b1fa1ddd59e912",
+      "status": "written"
+    },
+    {
+      "address": "0x12600",
+      "name": "setProcessName",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::setProcessName",
+      "relative_path": "functions/0x12600.c",
+      "sha256": "89081930b7eaeab1f2a598ee0dbb089f5b138ba1f2e447ab6110372518f828ff",
+      "status": "written"
+    },
+    {
+      "address": "0x12618",
+      "name": "DeviceManagerDeathNotifier",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "device::DeviceManagerDeathNotifier::DeviceManagerDeathNotifier",
+      "relative_path": "functions/0x12618.c",
+      "sha256": "08f6b79d7790b0e454845b39ec6a2dc209f7655fc6cf17667605817a9c0f1e59",
+      "status": "written"
+    },
+    {
+      "address": "0x12624",
+      "name": "defaultServiceManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::defaultServiceManager",
+      "relative_path": "functions/0x12624.c",
+      "sha256": "4f5768ef7baceb9913a575df9c9027670f3fceaa866b4d26d80c8e1b39e36029",
+      "status": "written"
+    },
+    {
+      "address": "0x12630",
+      "name": "__assert_fail",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__assert_fail",
+      "relative_path": "functions/0x12630.c",
+      "sha256": "ec5b347b7c575f0faa03fb07319335ea63bf0947ee8afdb257ae077d98b89234",
+      "status": "written"
+    },
+    {
+      "address": "0x1263c",
+      "name": "wp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::wp<device::DeviceManagerNotifierItf>::wp",
+      "relative_path": "functions/0x1263c.c",
+      "sha256": "39926093adaa846c15c612052cfeafcfb792ca2a77b7a9e0469bf7c50eed3099",
+      "status": "written"
+    },
+    {
+      "address": "0x12648",
+      "name": "usleep",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usleep",
+      "relative_path": "functions/0x12648.c",
+      "sha256": "fdf8c9e27eceeef1c295946e04cc335346df41e8f8673a0c642a5deb710ca645",
+      "status": "written"
+    },
+    {
+      "address": "0x12658",
+      "name": "__aeabi_atexit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+      "relative_path": "functions/0x12658.c",
+      "sha256": "9ea546a3300d882f2cacbf7f4571e0e0d1552a091da2b2ab893795aa0fb9ff81",
+      "status": "written"
+    },
+    {
+      "address": "0x12664",
+      "name": "DeviceManagerNotifierProxy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::device::DeviceManagerNotifierProxy::DeviceManagerNotifierProxy",
+      "relative_path": "functions/0x12664.c",
+      "sha256": "94a4d7e08144b1aead8884929549b81952381b85d79e4b95fa335e24ee6b152a",
+      "status": "written"
+    },
+    {
+      "address": "0x12670",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x12670.c",
+      "sha256": "e8584ccd720856737bfa66b45f4c96907b55529cdacf130394f18d8e7cbb76d5",
+      "status": "written"
+    },
+    {
+      "address": "0x1267c",
+      "name": "startThreadPool",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::startThreadPool",
+      "relative_path": "functions/0x1267c.c",
+      "sha256": "a9f2f684e4c59ca9d61fdb4211ed4220827d08ae296dc68d6a489a6e6393702b",
+      "status": "written"
+    },
+    {
+      "address": "0x12688",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x12688.c",
+      "sha256": "821e71c7e9ffa7fa8580bfaf0679c08e428eec3830266dd4fb18c8f5bf35aa24",
+      "status": "written"
+    },
+    {
+      "address": "0x12694",
+      "name": "pthread_mutex_unlock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+      "relative_path": "functions/0x12694.c",
+      "sha256": "4dcc7b4ab2ac299e442005376a0074ffbe7e11ad1c6de5ab620b85fd393c186b",
+      "status": "written"
+    },
+    {
+      "address": "0x126a0",
+      "name": "~String16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String16::~String16",
+      "relative_path": "functions/0x126a0.c",
+      "sha256": "396c8989a94dfc8ea31c37d4ecc40a8ba713d2860b0c917e414cb4bf30e49cab",
+      "status": "written"
+    },
+    {
+      "address": "0x126ac",
+      "name": "~DeviceManagerDeathNotifier",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier",
+      "relative_path": "functions/0x126ac.c",
+      "sha256": "44c1b3f69f6ed4c55e14ee4615f4d906b9e7ad6bf0fd1b5738d24c254f9649cc",
+      "status": "written"
+    },
+    {
+      "address": "0x126b8",
+      "name": "operator=",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<device::DeviceManagerNotifierProxy>::operator=",
+      "relative_path": "functions/0x126b8.c",
+      "sha256": "500e04fabda0521ce1eb8127d2d6de1727a4cd2672576d5cc599ff33b1998ee1",
+      "status": "written"
+    },
+    {
+      "address": "0x126c4",
+      "name": "pthread_mutex_lock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+      "relative_path": "functions/0x126c4.c",
+      "sha256": "c97c17077131fbce0307c4c5820590c4583b9839e7e8ad9e381f634d54c5430e",
+      "status": "written"
+    },
+    {
+      "address": "0x126d0",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<device::IDeviceManager>::~sp",
+      "relative_path": "functions/0x126d0.c",
+      "sha256": "0b340ff4ba167136e3915f87ebac02984ff6adf489862991dbc2c40bb1f2515f",
+      "status": "written"
+    },
+    {
+      "address": "0x126dc",
+      "name": "decStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+      "relative_path": "functions/0x126dc.c",
+      "sha256": "43cff1e5f1675e55711ead070e28d5b636309057c60deb58c1c6530813f2d0fd",
+      "status": "written"
+    },
+    {
+      "address": "0x126e8",
+      "name": "wp<device::DeviceManagerDeathNotifier>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::wp<android::IBinder::DeathRecipient>::wp<device::DeviceManagerDeathNotifier>",
+      "relative_path": "functions/0x126e8.c",
+      "sha256": "06d86699b027e03027717fb4bee30ab2105e62ac84ba3bf91703fa085598663f",
+      "status": "written"
+    },
+    {
+      "address": "0x126f4",
+      "name": "String16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String16::String16",
+      "relative_path": "functions/0x126f4.c",
+      "sha256": "b38d9c529b5ab0b01d7bf619d619a0ce3f0870621402ec1d2cb5cabd47c90aee",
+      "status": "written"
+    },
+    {
+      "address": "0x12700",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x12700.c",
+      "sha256": "30d608bafabeb9a2da076be4e88382de780ae250d72b63ce7ebd473c14f0d09c",
+      "status": "written"
+    },
+    {
+      "address": "0x1270c",
+      "name": "pthread_mutex_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+      "relative_path": "functions/0x1270c.c",
+      "sha256": "2451b91630ac390ce794b3ca99389bbac7f566a5043a5bb944547745ab604415",
+      "status": "written"
+    },
+    {
+      "address": "0x12718",
+      "name": "~DeviceManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "device::DeviceManager::~DeviceManager",
+      "relative_path": "functions/0x12718.c",
+      "sha256": "65351c4f899b3eac56887f952da228cecb1a5f3ca8974c096c46f03556993b94",
+      "status": "written"
+    },
+    {
+      "address": "0x12724",
+      "name": "pthread_mutex_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+      "relative_path": "functions/0x12724.c",
+      "sha256": "395b606b7a0d0317028e582bf776bc4430457d1f8ec561db59157b46064fe045",
+      "status": "written"
+    },
+    {
+      "address": "0x12730",
+      "name": "asBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::IInterface::asBinder",
+      "relative_path": "functions/0x12730.c",
+      "sha256": "e48a97a14060bd000fee96bf9ec39615dbfe55d8f60fc1d0624538aa445322f8",
+      "status": "written"
+    },
+    {
+      "address": "0x1273c",
+      "name": "~RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::~RefBase",
+      "relative_path": "functions/0x1273c.c",
+      "sha256": "a9c840119dde6024972479f5412e9513001858837fbfaef1d2ba9a9b5509c598",
+      "status": "written"
+    },
+    {
+      "address": "0x12748",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IBinder::DeathRecipient>::~sp",
+      "relative_path": "functions/0x12748.c",
+      "sha256": "f1c00bccc21b1f8c2971dff8dc4333190a8aa65fc51045bc9f2a07156e733bb6",
+      "status": "written"
+    },
+    {
+      "address": "0x12754",
+      "name": "RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+      "relative_path": "functions/0x12754.c",
+      "sha256": "896f1ee56a93721c943bead8a3930a16e288b2dc622c34a8cf6b284ab8ddb18f",
+      "status": "written"
+    },
+    {
+      "address": "0x12760",
+      "name": "~wp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::wp<device::DeviceManagerNotifierItf>::~wp",
+      "relative_path": "functions/0x12760.c",
+      "sha256": "cec72eaae197882187acbd446cdaec41b842ff551eb343b5bc35b28678fa9518",
+      "status": "written"
+    },
+    {
+      "address": "0x1276c",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<device::DeviceManagerNotifierItf>::~sp",
+      "relative_path": "functions/0x1276c.c",
+      "sha256": "4ce29769dc5800eccf4fbae5ad9ed7ad95971b0f7fa37bf82cc3be43d4d1d4e6",
+      "status": "written"
+    },
+    {
+      "address": "0x12778",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x12778.c",
+      "sha256": "270762142b89332b2ff3f2dca0548d939d9f78748f059b4fec7f1b783fdb4d37",
+      "status": "written"
+    },
+    {
+      "address": "0x12784",
+      "name": "decWeak",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::weakref_type::decWeak",
+      "relative_path": "functions/0x12784.c",
+      "sha256": "2d68e64ce6f7d8bd560b68651be6eeb1ea42eac9eb481fa2bc5533e21117cb59",
+      "status": "written"
+    },
+    {
+      "address": "0x12790",
+      "name": "self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::self",
+      "relative_path": "functions/0x12790.c",
+      "sha256": "290051abb013b1656b39a16918f3d8f0684ff5947d37a6e500289a04799f4e68",
+      "status": "written"
+    },
+    {
+      "address": "0x1279c",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IServiceManager>::~sp",
+      "relative_path": "functions/0x1279c.c",
+      "sha256": "21058adcfc39930791f04429bb3c70ad72cb2e94d177184ff528c6497d4203ac",
+      "status": "written"
+    },
+    {
+      "address": "0x127a8",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x127a8.c",
+      "sha256": "06001c76e45a735276c70c533920ec2c0dde9c7f7c8438d5cc211f2d67df2074",
+      "status": "written"
+    },
+    {
+      "address": "0x127b4",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x127b4.c",
+      "sha256": "c6f23bee42f1776561e8f5ca450490cbe2e0615e82c8ca61049f6097045e2122",
+      "status": "written"
+    },
+    {
+      "address": "0x127c0",
+      "name": "exit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::exit",
+      "relative_path": "functions/0x127c0.c",
+      "sha256": "b7e39a336d89cc66eab94d92cc19e4e53875bd6ba01b721631aea2d8710d7db0",
+      "status": "written"
+    },
+    {
+      "address": "0x127cc",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x127cc.c",
+      "sha256": "e71f6b877c3b86048f56be6e3c42352b3aeb711bd98b84e59b0ec4606596fc4d",
+      "status": "written"
+    },
+    {
+      "address": "0x127d8",
+      "name": "entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x127d8.c",
+      "sha256": "641a4ebaade4339be4dbeac445d3e30c47646537eff05a6370817f716dae63dc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12888",
+      "name": "FUN_00012888",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x12888.c",
+      "sha256": "eaeca7f62bfa6ba07320b1ef8968f066a494ebfdace20eb58ad3df05dbce6d05",
+      "status": "written"
+    },
+    {
+      "address": "0x128ac",
+      "name": "FUN_000128ac",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x128ac.c",
+      "sha256": "a533093dfd68adf04d2e860bb6065c95f339271a4cc1052a8e065ae83176b4a5",
+      "status": "written"
+    },
+    {
+      "address": "0x128d8",
+      "name": "FUN_000128d8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x128d8.c",
+      "sha256": "4096e6617bec42a730e0288558416c905cfdcf7e70757188055b2f446dc5a039",
+      "status": "written"
+    },
+    {
+      "address": "0x1290c",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1290c.c",
+      "sha256": "235c9d934d0107133a5a82303d70161d447ed8257648fe3121e2d9f3a255af95",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1294c",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1294c.c",
+      "sha256": "b4574c7fb1b3ab7ad86082deae3caeb38758d810cd720fe439dabc8c094e5756",
+      "status": "written"
+    },
+    {
+      "address": "0x12950",
+      "name": "startup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::startup",
+      "relative_path": "functions/0x12950.c",
+      "sha256": "dc25c86c122c40085946716cb55d18f2360fd36084cc765d1836028850b04d69",
+      "status": "written"
+    },
+    {
+      "address": "0x12960",
+      "name": "startup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::startup",
+      "relative_path": "functions/0x12960.c",
+      "sha256": "8ab379f066b0fd107bd1799bc7aa07f5488219322bbe4199b455bea126c18e0e",
+      "status": "written"
+    },
+    {
+      "address": "0x12974",
+      "name": "shutdown",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::shutdown",
+      "relative_path": "functions/0x12974.c",
+      "sha256": "8fe835663e51155233a1dccb0c90c3c70cc02b4dced352163c43ff6ab1529337",
+      "status": "written"
+    },
+    {
+      "address": "0x12984",
+      "name": "shutdown",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::shutdown",
+      "relative_path": "functions/0x12984.c",
+      "sha256": "3792be1e7c2c042a0a19e9314ef4a6cd6ccd284f1440ac93097f932a6c8d45f3",
+      "status": "written"
+    },
+    {
+      "address": "0x12998",
+      "name": "query",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::query",
+      "relative_path": "functions/0x12998.c",
+      "sha256": "411f5b9de3de3e418c8833b550b1f3a7c15780c6ff3a7c7711f8309852485e69",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x129b0",
+      "name": "query",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::query",
+      "relative_path": "functions/0x129b0.c",
+      "sha256": "2fa1c15dc32383c1d67578ba7745c68500333a488a173a17706c3d1ee91a8326",
+      "status": "written"
+    },
+    {
+      "address": "0x129c4",
+      "name": "parents",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::parents",
+      "relative_path": "functions/0x129c4.c",
+      "sha256": "a90021fc3c71605f11691ffd365ffecfe89555974921ba23cc8f6eb95925858d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x129dc",
+      "name": "parents",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::parents",
+      "relative_path": "functions/0x129dc.c",
+      "sha256": "aab118e9f11e29e3d436c22a19827f94f2b5bfcd5f683df1b98b36e2a8f52bcb",
+      "status": "written"
+    },
+    {
+      "address": "0x129f0",
+      "name": "HWControllerPath",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::HWControllerPath",
+      "relative_path": "functions/0x129f0.c",
+      "sha256": "bbf91a078cb6b153d5addf5e42208ae496c0c4f4e87a8310b677a59873d76759",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12a08",
+      "name": "HWControllerPath",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::HWControllerPath",
+      "relative_path": "functions/0x12a08.c",
+      "sha256": "ecd7d04ca2bed3bb9202ac55a8ef75b885dc466ca86125b7683341af707db8ba",
+      "status": "written"
+    },
+    {
+      "address": "0x12a1c",
+      "name": "getServerVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::getServerVersion",
+      "relative_path": "functions/0x12a1c.c",
+      "sha256": "845015a94aaddfa9495f121257e662d2597fc866109fe017388d4e0b2c64246b",
+      "status": "written"
+    },
+    {
+      "address": "0x12a34",
+      "name": "getServerVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::getServerVersion",
+      "relative_path": "functions/0x12a34.c",
+      "sha256": "168c2877ca5411d53f6db880e5d653ff0421131138caa8b6ae1ea1892828553b",
+      "status": "written"
+    },
+    {
+      "address": "0x12a46",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<device::IDeviceManager>::~sp",
+      "relative_path": "functions/0x12a46.c",
+      "sha256": "e6215df906e8c224d1b5ea2da335ea508142cbf401e08da5af4a5c78f09c7605",
+      "status": "written"
+    },
+    {
+      "address": "0x12a60",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<device::DeviceManagerDeathNotifier>::~sp",
+      "relative_path": "functions/0x12a60.c",
+      "sha256": "d27176f77651214320844db3c6c98f16799c1e77ffb61e6ac5aa7dc6be8069d3",
+      "status": "written"
+    },
+    {
+      "address": "0x12a7a",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<device::DeviceManagerNotifierProxy>::~sp",
+      "relative_path": "functions/0x12a7a.c",
+      "sha256": "6650720d879ec4efb09b375d6fb9d62165d12dae97e91a9bbfa3c81645bff4c8",
+      "status": "written"
+    },
+    {
+      "address": "0x12a94",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<device::IDeviceManagerNotifier>::~sp",
+      "relative_path": "functions/0x12a94.c",
+      "sha256": "1c1fa3f31b86c3eef3c34418df036b55d362c9977c3ce71c841e6f7e1cfbd31d",
+      "status": "written"
+    },
+    {
+      "address": "0x12ab0",
+      "name": "binderDied",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManagerDeathNotifier::binderDied",
+      "relative_path": "functions/0x12ab0.c",
+      "sha256": "772d640b2c155e1a309fefc9d7c93676ac5e219506182b50403ef33f1fd31897",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12ad0",
+      "name": "~Mutex",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::Mutex::~Mutex",
+      "relative_path": "functions/0x12ad0.c",
+      "sha256": "61f11d66d48e232e43bca9f1356e17f813bb1a5a46a2ca161c2f7e47beb88d9b",
+      "status": "written"
+    },
+    {
+      "address": "0x12adc",
+      "name": "DeviceManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManagerDeathNotifier::DeviceManagerDeathNotifier",
+      "relative_path": "functions/0x12adc.c",
+      "sha256": "f6bb65f85a2512b2793db522b381ea8bde5ce608d5edd00ac3f2ccee6dcfc953",
+      "status": "written"
+    },
+    {
+      "address": "0x12af8",
+      "name": "DeviceManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManagerDeathNotifier::DeviceManagerDeathNotifier",
+      "relative_path": "functions/0x12af8.c",
+      "sha256": "da212d1c8d63653db50929a5c11ae7e7d690ba9e719a7119e19eb9c1d521302b",
+      "status": "written"
+    },
+    {
+      "address": "0x12b20",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IBinder>::~sp",
+      "relative_path": "functions/0x12b20.c",
+      "sha256": "3a49046497e82e6a81a53abe0522b25d1ad3a4eadfe0164e5f82f55ccfb8692e",
+      "status": "written"
+    },
+    {
+      "address": "0x12b3a",
+      "name": "wp<device::DeviceManagerDeathNotifier>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::wp<android::IBinder::DeathRecipient>::wp<device::DeviceManagerDeathNotifier>",
+      "relative_path": "functions/0x12b3a.c",
+      "sha256": "09657de73355c1974613c31ce2e3d881b7e1979c41089838a1543b8bd0722bca",
+      "status": "written"
+    },
+    {
+      "address": "0x12c14",
+      "name": "~DeviceManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier",
+      "relative_path": "functions/0x12c14.c",
+      "sha256": "dfd02238d779804087be214db5ddd010bb2326195132ec8a57679cc261b9bd3a",
+      "status": "written"
+    },
+    {
+      "address": "0x12c1c",
+      "name": "~DeviceManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier",
+      "relative_path": "functions/0x12c1c.c",
+      "sha256": "7ed14482d2289cd0dbc8bf06af1def9445f8bc77df5eb9b6811ed58170249927",
+      "status": "written"
+    },
+    {
+      "address": "0x12c24",
+      "name": "~DeviceManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier",
+      "relative_path": "functions/0x12c24.c",
+      "sha256": "f7f05640e9b4326030e706c79aa6c79d00ee14f6192d52efab6276d274962a0d",
+      "status": "written"
+    },
+    {
+      "address": "0x12c34",
+      "name": "~DeviceManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier",
+      "relative_path": "functions/0x12c34.c",
+      "sha256": "a2056636b6ed56f847c061b93a0ca5fbdcb803ace1bd499c33bddb3ab4b79988",
+      "status": "written"
+    },
+    {
+      "address": "0x12c48",
+      "name": "~DeviceManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier",
+      "relative_path": "functions/0x12c48.c",
+      "sha256": "f95388cd05906be9aa5d399ebe78da0da6cd4be8449ce149d8f4dad910c7a49a",
+      "status": "written"
+    },
+    {
+      "address": "0x12c58",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IServiceManager>::~sp",
+      "relative_path": "functions/0x12c58.c",
+      "sha256": "40f6d7c011f455fe3798f184e28f25a5b10662f1ca70c42989421c1df2667ca7",
+      "status": "written"
+    },
+    {
+      "address": "0x12c72",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IBinder::DeathRecipient>::~sp",
+      "relative_path": "functions/0x12c72.c",
+      "sha256": "7f7489803947ef22a3b6458ab12e407f480b0a5e0b705c79b6fc88ba83c14960",
+      "status": "written"
+    },
+    {
+      "address": "0x12c8c",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x12c8c.c",
+      "sha256": "101c4797e2aecdadf54adfe0835d765b9f4647b6ee000f61e76a3f3fc33d47c3",
+      "status": "written"
+    },
+    {
+      "address": "0x12ca8",
+      "name": "FUN_00012ca8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12ca8.c",
+      "sha256": "a7decc7cb2bc28dc7c4812a714c2052a1d71c9c6f45b76de2efb099aca0a0b3b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12f34",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<device::DeviceManagerNotifierItf>::~sp",
+      "relative_path": "functions/0x12f34.c",
+      "sha256": "cda36b6b2335581ec7d541dc86691177c9d06744ad8d91de80010967e442689a",
+      "status": "written"
+    },
+    {
+      "address": "0x12f50",
+      "name": "DeviceManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::DeviceManager",
+      "relative_path": "functions/0x12f50.c",
+      "sha256": "1725d482df7c414ec59cdbc97cb0c0843bba38acc962f05de62db8ffc547131f",
+      "status": "written"
+    },
+    {
+      "address": "0x12fe0",
+      "name": "DeviceManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::DeviceManager",
+      "relative_path": "functions/0x12fe0.c",
+      "sha256": "90f26ef81752b726077be331ee8d1000a0b5d15394ebe59044fedc4dcb7fdef7",
+      "status": "written"
+    },
+    {
+      "address": "0x1304c",
+      "name": "wp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::wp<device::DeviceManagerNotifierItf>::wp",
+      "relative_path": "functions/0x1304c.c",
+      "sha256": "d19b3424f7cdb898a908fa6b95566106f1056b5368ffe799da030dc20fc56482",
+      "status": "written"
+    },
+    {
+      "address": "0x1306e",
+      "name": "~wp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::wp<device::DeviceManagerNotifierItf>::~wp",
+      "relative_path": "functions/0x1306e.c",
+      "sha256": "a90c0307b262fc2ca4e8dc93617b140fb11732ba8d7a1580ec183af4b5cc03db",
+      "status": "written"
+    },
+    {
+      "address": "0x13082",
+      "name": "operator=",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<device::DeviceManagerNotifierProxy>::operator=",
+      "relative_path": "functions/0x13082.c",
+      "sha256": "c1273fbba59f81c63446d4ee8fc73c1991e03966ef4c3760e5ca4ba1e242e364",
+      "status": "written"
+    },
+    {
+      "address": "0x131ec",
+      "name": "~DeviceManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::~DeviceManager",
+      "relative_path": "functions/0x131ec.c",
+      "sha256": "ec88b0db65f25a7e12c512cfe99e59fbf60d183cf26167c5f380ca91bae1ea57",
+      "status": "written"
+    },
+    {
+      "address": "0x131f4",
+      "name": "~DeviceManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::~DeviceManager",
+      "relative_path": "functions/0x131f4.c",
+      "sha256": "53516b39b62707082ec6e779c5b4936aefef74a46fab4674dd571152c9da0bcf",
+      "status": "written"
+    },
+    {
+      "address": "0x131fc",
+      "name": "~DeviceManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::~DeviceManager",
+      "relative_path": "functions/0x131fc.c",
+      "sha256": "8e7f9ad273d235f47d68af60e115294bc6fe261e66f52dc0d0657d00a9dd1547",
+      "status": "written"
+    },
+    {
+      "address": "0x1320e",
+      "name": "~DeviceManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::~DeviceManager",
+      "relative_path": "functions/0x1320e.c",
+      "sha256": "491b550f10206b6c102ed820dd550bc031196a62081b913e3d614f744f45f0d1",
+      "status": "written"
+    },
+    {
+      "address": "0x13220",
+      "name": "~DeviceManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::~DeviceManager",
+      "relative_path": "functions/0x13220.c",
+      "sha256": "08db8c2cc1ebb129e00f55fb90bc9c25eaf6dc7fe1a6d60b1acd2db519a49d09",
+      "status": "written"
+    },
+    {
+      "address": "0x13234",
+      "name": "~DeviceManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::~DeviceManager",
+      "relative_path": "functions/0x13234.c",
+      "sha256": "862be78e8c99a1d65440310e4aa114da143b21b8f453bada44b19268f5ddc534",
+      "status": "written"
+    },
+    {
+      "address": "0x13246",
+      "name": "~DeviceManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::~DeviceManager",
+      "relative_path": "functions/0x13246.c",
+      "sha256": "107803c496aec361d271ff8a505254f841b8656ec5e7f15d3f11711d1476da98",
+      "status": "written"
+    },
+    {
+      "address": "0x13258",
+      "name": "setNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::setNotifier",
+      "relative_path": "functions/0x13258.c",
+      "sha256": "3eb7d3ce7805556f87869be729b41fb5ad9eafd0466ceb38e8aec5dc7435e514",
+      "status": "written"
+    },
+    {
+      "address": "0x133ac",
+      "name": "setNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "device::DeviceManager::setNotifier",
+      "relative_path": "functions/0x133ac.c",
+      "sha256": "b3365fda7f7b168d3c11456552fa74f8bab5b8580cffc46b8f0912a62d37e4bb",
+      "status": "written"
+    },
+    {
+      "address": "0x133c0",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x133c0.c",
+      "sha256": "f73d8e3a66b7fdb98e67587ac8f4ffe66c96cd137cfeceac532ea744f6b0bf09",
+      "status": "written"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "target_sha256": "357eaf4bd8833e93ca328aedb5abc6ef93174c83afc11a62a9c8de59b1dc503f",
+  "input_sha256": "357eaf4bd8833e93ca328aedb5abc6ef93174c83afc11a62a9c8de59b1dc503f",
+  "component": "libdiscipchander.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 55,
+    "external": 28,
+    "entries": 83,
+    "functions": 55,
+    "unconfirmed": 22,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "a18dd423e4021f6243d3d9aa398142a6d83150a58d276c0234a9766b86ca7e94",
+  "functions": [
+    {
+      "address": "0x10e74",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10e74.c",
+      "sha256": "bdfc615cfced77f59a52175aeed0cbc51a0a5411ced595c78854e5e557089267",
+      "status": "written"
+    },
+    {
+      "address": "0x10e94",
+      "name": "atapiReportBusKey",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiReportBusKey",
+      "relative_path": "functions/0x10e94.c",
+      "sha256": "b53a0f281836aed9d83c9b028093ce5426a4a34a2d7b03d5a20501ffbdc520b3",
+      "status": "written"
+    },
+    {
+      "address": "0x10ea0",
+      "name": "atapiPreventAllowMediumRemoval",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiPreventAllowMediumRemoval",
+      "relative_path": "functions/0x10ea0.c",
+      "sha256": "9a4c74ce77e948224e0741349756b3bd2aeceb44ccd32683c008505f3853c19e",
+      "status": "written"
+    },
+    {
+      "address": "0x10eac",
+      "name": "atapiReadToc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiReadToc",
+      "relative_path": "functions/0x10eac.c",
+      "sha256": "eff07a82bca4a613c42c0edccffe78e48b712cca7edcfd6816bc38d3ca5d44fd",
+      "status": "written"
+    },
+    {
+      "address": "0x10ec4",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x10ec4.c",
+      "sha256": "656440cdb6f2adb26ef8c80b47a8d97f3be96b3c8eadb1b0d093a1de6554ed9e",
+      "status": "written"
+    },
+    {
+      "address": "0x10ed0",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x10ed0.c",
+      "sha256": "2748c412d1201119cab4c8c7c7a59d88e47207350a41583de018b650e8694ad9",
+      "status": "written"
+    },
+    {
+      "address": "0x10edc",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x10edc.c",
+      "sha256": "67e12c7e55224f032998e98d3b82f4b03406a3a7a3de5e65bf3f94290414ea61",
+      "status": "written"
+    },
+    {
+      "address": "0x10ee8",
+      "name": "atapiReportKey",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiReportKey",
+      "relative_path": "functions/0x10ee8.c",
+      "sha256": "2dadc1d6265b0ae8ebff25961d7396495947f30d4fd1afdc3b5f3187b69f36ef",
+      "status": "written"
+    },
+    {
+      "address": "0x10ef4",
+      "name": "ioctl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ioctl",
+      "relative_path": "functions/0x10ef4.c",
+      "sha256": "39bf5860934b3bdb1d6707f3d6b90fbf76cd1ae30f9562636a0824dc9ca4e3ca",
+      "status": "written"
+    },
+    {
+      "address": "0x10f00",
+      "name": "closeODDdrv_fd",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::closeODDdrv_fd",
+      "relative_path": "functions/0x10f00.c",
+      "sha256": "fcec60ca9f78f723defb49ebf1e26fdb0ab8fdd84535c684eaa8c737414f29dc",
+      "status": "written"
+    },
+    {
+      "address": "0x10f0c",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x10f0c.c",
+      "sha256": "432ca7e7575b1a541f8d1edcb4a467c83253c4da5ea0f9f7c436fa79a71190d3",
+      "status": "written"
+    },
+    {
+      "address": "0x10f18",
+      "name": "open64",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::open64",
+      "relative_path": "functions/0x10f18.c",
+      "sha256": "97eb961041466710fe571fdf8e40e776b0a5ec9a9181dcbfdfee20c188d9aa1c",
+      "status": "written"
+    },
+    {
+      "address": "0x10f24",
+      "name": "close",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::close",
+      "relative_path": "functions/0x10f24.c",
+      "sha256": "18b400b2d696a0cc16d19312700f66b12eaf8d98936b5387a481738374e7a5eb",
+      "status": "written"
+    },
+    {
+      "address": "0x10f30",
+      "name": "atapiMechanismStatus",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiMechanismStatus",
+      "relative_path": "functions/0x10f30.c",
+      "sha256": "5ab57a4947d9998906beb9e5e0b4d9a5905da45b653630eb0e2e7d5e085f36fd",
+      "status": "written"
+    },
+    {
+      "address": "0x10f3c",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x10f3c.c",
+      "sha256": "939a58f6a4678a256cc69d7a27c3d469c903f5db48bcf71168a3b76e891d169b",
+      "status": "written"
+    },
+    {
+      "address": "0x10f48",
+      "name": "atapiSendKey",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiSendKey",
+      "relative_path": "functions/0x10f48.c",
+      "sha256": "1141ff8d20552745e3c3622ecf3c6c6e3549581ef2fff88fda083498dc0fb2cc",
+      "status": "written"
+    },
+    {
+      "address": "0x10f54",
+      "name": "atapiStartStopUnit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiStartStopUnit",
+      "relative_path": "functions/0x10f54.c",
+      "sha256": "43e6824dbbc22cf2837586326ee2454b6596f11b67e960010b6c9bafe803804d",
+      "status": "written"
+    },
+    {
+      "address": "0x10f60",
+      "name": "atapiReadDiscStruct",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiReadDiscStruct",
+      "relative_path": "functions/0x10f60.c",
+      "sha256": "6159ba8b77b89bd4b964ac3700c25f1c1339f12ed0ce087b2c7df71f03f230c9",
+      "status": "written"
+    },
+    {
+      "address": "0x10f6c",
+      "name": "atapiRequestSense",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiRequestSense",
+      "relative_path": "functions/0x10f6c.c",
+      "sha256": "4616389e546824d7b97fb769d7505c41adda1dd17a2980c9d8ebb4c68d80fdf7",
+      "status": "written"
+    },
+    {
+      "address": "0x10f78",
+      "name": "atapiRead12",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiRead12",
+      "relative_path": "functions/0x10f78.c",
+      "sha256": "888f9d58cbc0ff4f5ee158f5dd2e7ce07f4c364751f793f48a94424f99f29430",
+      "status": "written"
+    },
+    {
+      "address": "0x10f84",
+      "name": "atapiReadCd",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiReadCd",
+      "relative_path": "functions/0x10f84.c",
+      "sha256": "9ae43d7e32c291b07ceeb4e887db2be38744b8092eae7f10224834b1823ddeb0",
+      "status": "written"
+    },
+    {
+      "address": "0x10f90",
+      "name": "atapiInquiryCommand",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiInquiryCommand",
+      "relative_path": "functions/0x10f90.c",
+      "sha256": "011c05c4cd4d048825970e3167c93ed807b219a4f770b433ab1d51b20277edc5",
+      "status": "written"
+    },
+    {
+      "address": "0x10f9c",
+      "name": "atapiTestUnitReady",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiTestUnitReady",
+      "relative_path": "functions/0x10f9c.c",
+      "sha256": "fe466ca5a6edbd27e81f05c3f799d62d68adac9a6bcebde50c6a2c7643f64910",
+      "status": "written"
+    },
+    {
+      "address": "0x10fa8",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x10fa8.c",
+      "sha256": "93b4ba45a5ebff4a60f3fe4eba1788f99d128f4b23ba9ada7e309a34817468b8",
+      "status": "written"
+    },
+    {
+      "address": "0x10fb4",
+      "name": "atapiGetConfiguration",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiGetConfiguration",
+      "relative_path": "functions/0x10fb4.c",
+      "sha256": "95d8465b3e97c37e0ac6c7f682339b1fb770038e13c280ab379fb62fc79d905b",
+      "status": "written"
+    },
+    {
+      "address": "0x10fc0",
+      "name": "atapiCheckSrDeviceNodeExist",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiCheckSrDeviceNodeExist",
+      "relative_path": "functions/0x10fc0.c",
+      "sha256": "c113dcb7a15b9c544ee7664a3316c8fa4a24a89aaf0b0e7f322ae5ccf233c9af",
+      "status": "written"
+    },
+    {
+      "address": "0x10fcc",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10fcc.c",
+      "sha256": "f1bce0581febea54f8e52b39a261d1dac054467f805b44959ef237c2ced2fcf0",
+      "status": "written"
+    },
+    {
+      "address": "0x10ff0",
+      "name": "FUN_00010ff0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10ff0.c",
+      "sha256": "650572c91c271af8a4b0b24fb7886e5c7f358856a1a459efc1190cb81a90dc2d",
+      "status": "written"
+    },
+    {
+      "address": "0x1101c",
+      "name": "FUN_0001101c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1101c.c",
+      "sha256": "6d1553a11a7931f31b4edd08f5db4e5325aab04f75d33d0b43cbce269ea837d2",
+      "status": "written"
+    },
+    {
+      "address": "0x11050",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11050.c",
+      "sha256": "f7e95cc671fb02f909204fc0b673df2c5937f37d5e4567d1a0868423a3b86aab",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11090",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11090.c",
+      "sha256": "31439404505b6575fa75ae15f04ec995eccb0b78202a906cac70ae4d8ad5f53f",
+      "status": "written"
+    },
+    {
+      "address": "0x11094",
+      "name": "IPC_DiscCallBk_Begin_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11094.c",
+      "sha256": "68180e0561fa4017d09be62ae93ffd61dca1ce8b7d52a2aa6198cff892712c08",
+      "status": "written"
+    },
+    {
+      "address": "0x11098",
+      "name": "IPC_DiscCallBk_DICallBkFunc_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11098.c",
+      "sha256": "486c6b51b7af05b125a13777b0fc116a8afcc3afc9deb18c21808a29a00b60e3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x110b2",
+      "name": "IPC_DiscCallBk_DVDCallBkFunc_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x110b2.c",
+      "sha256": "c943f90822f4efe53104bab22040b99471c26d2363f5bc5681c9a7b0d8c70589",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x110ce",
+      "name": "IPC_DiscCallBk_CDDACallBkFunc_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x110ce.c",
+      "sha256": "448527589a7ec6be1e627885320454f74a8b2f38b7cbfd99e8318eb6ee6d8a3d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x110ea",
+      "name": "IPC_DiscCallBk_VCDCallBkFunc_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x110ea.c",
+      "sha256": "201dcdbd97539730809e736de954bf614d87568dac6fdb9763ce95398b2608ae",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11106",
+      "name": "IPC_DiscCallBk_DVDVRCallBkFunc_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11106.c",
+      "sha256": "9909ae3ff70c419b72976c78a915d3c95775e15fdb47a2d53a689d697458b88d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11122",
+      "name": "IPC_DiscCallBk_DVDCCCallBkFunc_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11122.c",
+      "sha256": "45edcea75ab095125acb669a64b7a015e229ceaa277b3c0b68a16b9b8306c4f1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1113c",
+      "name": "IPC_Disc_ATAPI_StartStopUnit_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1113c.c",
+      "sha256": "c3b2e926f65d609cea828442eacb98b59f90a6e073c8f71aecd3a157e2e3b5a8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11230",
+      "name": "IPC_Disc_ATAPI_InquiryCommand_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11230.c",
+      "sha256": "ce729be2bccb1a8dcb85be594c21dda65d8df304f2d99490051649590a58c712",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11290",
+      "name": "IPC_Disc_ATAPI_ReadDiscStruct_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11290.c",
+      "sha256": "8e26802eb78271d1976accdd0735882a07745a30bd4f53fc18a30c24a7ee36ab",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11300",
+      "name": "IPC_Disc_ATAPI_Read12_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11300.c",
+      "sha256": "ab7e9a0b1d8b669631baf52aec953181a955fce203d9d52d949d3c01606afd38",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11360",
+      "name": "IPC_Disc_ATAPI_ReadCd_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11360.c",
+      "sha256": "48246cff0e1fad86a5840680d4bb1d5d7880556ff58973e95772c67c93fabcad",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11418",
+      "name": "IPC_Disc_ATAPI_ReportKey_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11418.c",
+      "sha256": "28b3305230d8edc6e7da9319202ed82c0c706f00679d9e67520a6558011e7951",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1148c",
+      "name": "IPC_Disc_ATAPI_GetDeviceExist_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1148c.c",
+      "sha256": "3ca3a5e7463e7b8fac15cb4d352ac790a36a66f4cf5d260c615d03d30045c589",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1149c",
+      "name": "IPC_Disc_ATAPI_ReportBusKey_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1149c.c",
+      "sha256": "ef62416143b42068610dec6cf1caecdc0ebf4568e29fea172dcd0ae2a051dfb1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x114fc",
+      "name": "IPC_Disc_ATAPI_SendKey_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x114fc.c",
+      "sha256": "acd82abe12e60e94c72d4da4e68758346f7bce1007261d4c06b13544ecf5c24b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11548",
+      "name": "IPC_Disc_ATAPI_TestUnitReady_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11548.c",
+      "sha256": "a308e3bf09c8cb2fd145b3a0f2abd19af22c8f368a3a536b490ad1bdfab628f9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11570",
+      "name": "IPC_Disc_ATAPI_AllocateShareMemory_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11570.c",
+      "sha256": "a3f017842936d3cc0c960aaa76ad03fca9a4e88a7ce8a427ca55781b8c337b88",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1164c",
+      "name": "IPC_DiscCallBk_End_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1164c.c",
+      "sha256": "feb964c8d74bb8f27ea3bbbbcae592df3be2078c69016dbce4f00e1e96fbdc1e",
+      "status": "written"
+    },
+    {
+      "address": "0x11650",
+      "name": "IPC_Disc_ATAPI_MechanismStatus_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11650.c",
+      "sha256": "571d40bdfaab634b3bc5b5f36ad5770542551b942d6c203eff2e0a9b8958d21d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1168c",
+      "name": "IPC_Disc_ATAPI_GetConfiguration_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1168c.c",
+      "sha256": "b33c45791845f9c1489cfbc1e02844a209fd1dd9e744f5590a98908893477041",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x116d0",
+      "name": "IPC_Disc_ATAPI_ReadToc_Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x116d0.c",
+      "sha256": "2396cc72204a7be99eabd3242339f1d9a2796babb799d617df6c312a44d67888",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11718",
+      "name": "IPC_REQ_ExeDiscCallBackFunc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11718.c",
+      "sha256": "c039756ad72dc3d9ef3a65667ff795a64b009415dd23a3e9174e7e0f5c7bfe82",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11738",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x11738.c",
+      "sha256": "9221c8461973c2da630ed182783659afaabd161d0267782490c72d9ecdd4c7c8",
+      "status": "written"
+    }
+  ]
+}

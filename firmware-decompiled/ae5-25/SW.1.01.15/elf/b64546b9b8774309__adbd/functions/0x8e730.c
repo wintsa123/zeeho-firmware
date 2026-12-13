@@ -1,0 +1,26 @@
+// 功能：功能未能确认；通过 *local_c + 0xc 处的函数指针间接调用。
+// 名称：FUN_0008e730
+// 地址：0x8e730
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+void FUN_0008e730(int *param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int *local_c;
+
+  if (param_1 != (int *)0x0) {
+    for (local_c = param_1; *local_c != 0; local_c = (int *)*local_c) {
+      if (((param_2 == *(int *)(*local_c + 8)) && (param_3 == *(int *)(*local_c + 0xc))) &&
+         (param_4 == *(int *)(*local_c + 0x10))) {
+        iVar1 = *(int *)*local_c;
+        (**(code **)(*local_c + 0xc))(*(undefined4 *)(*local_c + 4));
+        FUN_0002a054(*local_c);
+        *local_c = iVar1;
+        return;
+      }
+    }
+  }
+  return;
+}

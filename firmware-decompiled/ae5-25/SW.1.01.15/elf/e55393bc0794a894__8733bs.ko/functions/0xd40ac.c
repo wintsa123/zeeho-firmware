@@ -1,0 +1,58 @@
+// 功能：功能未能确认；可见对 printk、phydm_dig_abort 的调用。
+// 名称：phydm_dig
+// 地址：0xd40ac
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_dig(int param_1)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  char *pcVar7;
+  undefined4 local_14;
+
+  uVar1 = *(undefined1 *)(param_1 + 0x5ed7);
+  local_14 = *(undefined4 *)(param_1 + 0x6024);
+  if (((*(uint *)(param_1 + 0x28) & 1) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [PHYDM] %s Start===>\n",&_LC0,&_LC0,"phydm_dig");
+  }
+  iVar2 = phydm_dig_abort(param_1);
+  if (iVar2 == 0) {
+    if (*(char *)(param_1 + 0x5f00) != '\0') {
+      phydm_dig_fa_source(param_1,*(char *)(param_1 + 0x5f00),&local_14);
+    }
+    if (((*(uint *)(param_1 + 0x28) & 1) != 0) && (3 < rtw_drv_log_level)) {
+      uVar4 = (uint)*(byte *)(param_1 + 0x118f);
+      uVar5 = (uint)*(byte *)(param_1 + 0x118e);
+      uVar6 = (uint)*(byte *)(param_1 + 0x1191);
+      printk("%s%sRTW: [PHYDM] is_linked=%d, RSSI=%d, 1stConnect=%d, 1stDisconnect=%d\n",&_LC0,&_LC0
+             ,*(undefined1 *)(param_1 + 0x118c),uVar6,uVar5,uVar4);
+      if (((*(uint *)(param_1 + 0x28) & 1) != 0) && (3 < rtw_drv_log_level)) {
+        pcVar7 = "Balance";
+        if (**(char **)(param_1 + 0x1178) == '\0') {
+          pcVar7 = "Performance";
+        }
+        printk("%s%sRTW: [PHYDM] DIG ((%s)) mode\n",&_LC0,&_LC0,pcVar7,uVar6,uVar5,uVar4);
+      }
+    }
+    uVar3 = phydm_dig_dfs_mode_en(param_1);
+    phydm_dig_recorder(param_1,uVar1,local_14);
+    phydm_dig_damping_chk(param_1);
+    phydm_dig_abs_boundary_decision(param_1,uVar3);
+    phydm_dig_dym_boundary_decision(param_1,uVar3);
+    phydm_dig_abnormal_case(param_1);
+    phydm_fa_threshold_check(param_1,uVar3);
+    uVar3 = phydm_get_new_igi(param_1,uVar1,local_14,uVar3);
+    odm_write_dig(param_1,uVar3);
+  }
+  else {
+    uVar1 = phydm_get_igi(param_1,1);
+    *(undefined1 *)(param_1 + 0x5ed7) = uVar1;
+  }
+  return;
+}

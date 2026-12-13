@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 名称：FUN_0003126c
+// 地址：0x3126c
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+int FUN_0003126c(int param_1,void *param_2,void *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+
+  piVar2 = *(int **)(param_1 + 0x8f8);
+  do {
+    if (piVar2 == (int *)(param_1 + 0x8f8)) {
+      return 0;
+    }
+    iVar1 = memcmp(param_2,piVar2 + 2,6);
+    if (iVar1 == 0) {
+      if (param_3 == (void *)0x0) {
+        return (int)piVar2;
+      }
+      if ((*(size_t *)((int)param_3 + 0x20) == piVar2[0xc]) &&
+         (iVar1 = memcmp(param_3,piVar2 + 4,*(size_t *)((int)param_3 + 0x20)), iVar1 == 0)) {
+        return (int)piVar2;
+      }
+    }
+    piVar2 = (int *)*piVar2;
+  } while( true );
+}

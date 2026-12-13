@@ -1,0 +1,15 @@
+// 功能：功能未能确认。
+// 名称：FUN_000428f8
+// 地址：0x428f8
+// 组件：libssl.so.1.1
+// 反编译器：Ghidra 12.2
+
+bool FUN_000428f8(int param_1)
+
+{
+  if (((*(int *)(param_1 + 0x598) == 1) && (*(int *)(param_1 + 0x1c) != 0)) &&
+     (*(int *)(param_1 + 0x40) == 0x2e)) {
+    return *(int *)(param_1 + 0x44c) != 2;
+  }
+  return false;
+}

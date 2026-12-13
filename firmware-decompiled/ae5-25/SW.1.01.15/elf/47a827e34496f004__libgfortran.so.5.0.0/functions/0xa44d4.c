@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 signal 的调用。
+// 名称：_gfortran_signal_sub
+// 地址：0xa44d4
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void _gfortran_signal_sub(int *param_1,__sighandler_t param_2,undefined4 *param_3)
+
+{
+  __sighandler_t p_Var1;
+
+  if (param_3 == (undefined4 *)0x0) {
+    signal(*param_1,param_2);
+    return;
+  }
+  p_Var1 = signal(*param_1,param_2);
+  *param_3 = p_Var1;
+  return;
+}

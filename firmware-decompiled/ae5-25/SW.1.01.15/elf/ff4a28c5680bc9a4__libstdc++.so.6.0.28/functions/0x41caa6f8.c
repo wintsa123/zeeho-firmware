@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 pthread_once 的调用。
+// 名称：_S_get_c_locale
+// 地址：0x41caa6f8
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x41caa718) */
+/* WARNING: Removing unreachable block (ram,0x41caa722) */
+/* std::locale::facet::_S_get_c_locale() */
+
+undefined4 std::locale::facet::_S_get_c_locale(void)
+
+{
+  pthread_once(&_S_once,_S_initialize_once);
+  return _S_c_locale;
+}

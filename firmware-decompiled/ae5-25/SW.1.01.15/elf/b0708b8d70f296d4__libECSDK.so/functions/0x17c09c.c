@@ -1,0 +1,15 @@
+// 功能：析构 RuntimeError 对象。
+// 名称：~RuntimeError
+// 地址：0x17c09c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* Json::RuntimeError::~RuntimeError() */
+
+RuntimeError * __thiscall Json::RuntimeError::~RuntimeError(RuntimeError *this)
+
+{
+  *(undefined ***)this = &PTR__RuntimeError_0032285c;
+  Exception::~Exception((Exception *)this);
+  return this;
+}

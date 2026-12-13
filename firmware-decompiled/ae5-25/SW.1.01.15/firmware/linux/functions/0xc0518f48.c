@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 rb_insert_color 的调用。
+// 名称：elv_rb_add
+// 地址：0xc0518f48
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void elv_rb_add(int *param_1,int param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  bool bVar3;
+
+  iVar1 = *param_1;
+  piVar2 = param_1;
+  if (iVar1 != 0) {
+    while( true ) {
+      piVar2 = (int *)(iVar1 + 4);
+      bVar3 = *(uint *)(iVar1 + -0x14) <= *(uint *)(param_2 + 0x3c);
+      if (*(uint *)(param_2 + 0x3c) == *(uint *)(iVar1 + -0x14)) {
+        bVar3 = *(uint *)(iVar1 + -0x18) <= *(uint *)(param_2 + 0x38);
+      }
+      if (!bVar3) {
+        piVar2 = (int *)(iVar1 + 8);
+      }
+      if (*piVar2 == 0) break;
+      iVar1 = *piVar2;
+    }
+  }
+  *(int *)(param_2 + 0x50) = iVar1;
+  *(undefined4 *)(param_2 + 0x54) = 0;
+  *(undefined4 *)(param_2 + 0x58) = 0;
+  *piVar2 = param_2 + 0x50;
+  rb_insert_color(param_2 + 0x50,param_1);
+  return;
+}

@@ -1,0 +1,57 @@
+// 功能：功能未能确认；可见对 QMapDataBase::createData、QMapDataBase::recalcMostLeftNode 的调用。
+// 名称：FUN_41b4272a
+// 地址：0x41b4272a
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_41b4272a(int *param_1,int *param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  uint *puVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  uint uVar6;
+  int iVar7;
+
+  if (1 < *(uint *)*param_1) {
+    iVar1 = QMapDataBase::createData();
+    if (*(int *)(*param_1 + 0xc) != 0) {
+      puVar2 = (uint *)FUN_41b426be(*(int *)(*param_1 + 0xc),iVar1);
+      uVar6 = *puVar2;
+      *(uint **)(iVar1 + 0xc) = puVar2;
+      *puVar2 = uVar6 & 3 | iVar1 + 8U;
+    }
+    iVar3 = FUN_41ad6ab4(*param_1);
+    if (iVar3 == 0) {
+      FUN_41b4212e(*param_1);
+    }
+    *param_1 = iVar1;
+    QMapDataBase::recalcMostLeftNode();
+  }
+  iVar4 = *param_1;
+  iVar1 = 0;
+  iVar3 = iVar4 + 8;
+  iVar7 = *(int *)(iVar4 + 0xc);
+  while (iVar7 != 0) {
+    if (*(int *)(iVar7 + 0xc) < *param_2) {
+      iVar5 = *(int *)(iVar7 + 8);
+    }
+    else {
+      iVar5 = *(int *)(iVar7 + 4);
+      iVar1 = iVar7;
+    }
+    iVar3 = iVar7;
+    iVar7 = iVar5;
+  }
+  if ((iVar1 == 0) || (*param_2 < *(int *)(iVar1 + 0xc))) {
+    iVar1 = QMapDataBase::createNode(iVar4,0x14,(QMapNodeBase *)0x4,SUB41(iVar3,0));
+    *(int *)(iVar1 + 0xc) = *param_2;
+    *(undefined4 *)(iVar1 + 0x10) = *param_3;
+  }
+  else {
+    *(undefined4 *)(iVar1 + 0x10) = *param_3;
+  }
+  return iVar1;
+}

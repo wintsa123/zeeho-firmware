@@ -1,0 +1,29 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
+// 名称：FUN_00027450
+// 地址：0x27450
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00027450(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined1 auStack_50 [56];
+
+  if (param_1 == 0) {
+    FUN_0002f4dc(DAT_00059358,"dbus_message_get_args_valist","message != NULL","dbus-message.c",
+                 0x7e0);
+    uVar2 = 0;
+  }
+  else {
+    if ((param_2 != 0) && (iVar1 = FUN_000240bc(param_2), iVar1 != 0)) {
+      FUN_0002f4dc(DAT_00059358,"dbus_message_get_args_valist",
+                   "(error) == NULL || !dbus_error_is_set ((error))","dbus-message.c",0x7e1);
+      return 0;
+    }
+    FUN_00026e98(param_1,auStack_50);
+    uVar2 = FUN_00027134(auStack_50,param_2,param_3,param_4);
+  }
+  return uVar2;
+}

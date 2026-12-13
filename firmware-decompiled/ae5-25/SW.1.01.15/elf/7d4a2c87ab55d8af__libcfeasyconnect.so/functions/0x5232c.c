@@ -1,0 +1,37 @@
+// 功能：析构 ecDeclarationView 对象。
+// 名称：~ecDeclarationView
+// 地址：0x5232c
+// 组件：libcfeasyconnect.so
+// 反编译器：Ghidra 12.2
+
+/* ecDeclarationView::~ecDeclarationView() */
+
+ecDeclarationView * __thiscall ecDeclarationView::~ecDeclarationView(ecDeclarationView *this)
+
+{
+  QDebug *pQVar1;
+  QDebug aQStack_28 [4];
+  undefined4 local_24;
+  undefined4 uStack_20;
+  char *local_1c;
+  char *local_18;
+  char *local_14;
+
+  *(undefined ***)(this + 8) = &PTR__ecDeclarationView_000cdba0;
+  local_24 = 1;
+  uStack_20 = 0x232;
+  *(undefined ***)this = &PTR_metaObject_000cdacc;
+  local_1c = "clusterview/cluster/easyconnect/easyconnectview_cf.cpp";
+  local_18 = "virtual ecDeclarationView::~ecDeclarationView()";
+  local_14 = "default";
+  QMessageLogger::debug();
+  pQVar1 = (QDebug *)QDebug::operator<<(aQStack_28,"[QT]");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"[easyconnectview_cf]");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"~ecDeclarationView");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"line:");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,0x232);
+  QDebug::operator<<(pQVar1,"run");
+  QDebug::~QDebug(aQStack_28);
+  EasyConnectNoticeView::~EasyConnectNoticeView((EasyConnectNoticeView *)this);
+  return this;
+}

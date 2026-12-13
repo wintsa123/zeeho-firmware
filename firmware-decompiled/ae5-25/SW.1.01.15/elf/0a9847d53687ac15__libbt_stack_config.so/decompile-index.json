@@ -1,0 +1,193 @@
+{
+  "target_sha256": "0a9847d53687ac151cf3db363ca8769aa24bdb0d22bc274fd07a7c957351dfda",
+  "input_sha256": "0a9847d53687ac151cf3db363ca8769aa24bdb0d22bc274fd07a7c957351dfda",
+  "component": "libbt_stack_config.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 18,
+    "external": 13,
+    "entries": 31,
+    "functions": 18,
+    "unconfirmed": 2,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "beeea70028e839c1a2f2ec20fa2194f984a6f9e19780632841760d8b0b58cced",
+  "functions": [
+    {
+      "address": "0x10454",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10454.c",
+      "sha256": "b939c036157c7cb0d48af1448b5e19b7b326a302ef57af9974f2b5bcef57fa30",
+      "status": "written"
+    },
+    {
+      "address": "0x10474",
+      "name": "PropertyOpen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::PropertyOpen",
+      "relative_path": "functions/0x10474.c",
+      "sha256": "e4efb5dfcc40bac56759b7a65dfc7e13e73c40ab14c9fd76c67e53a4d83c218f",
+      "status": "written"
+    },
+    {
+      "address": "0x10480",
+      "name": "PropertyGet",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::PropertyGet",
+      "relative_path": "functions/0x10480.c",
+      "sha256": "122a454f4afeb9a8051c69a732d1e9ce58d9a224f7554ca9db89257e01b7dbf0",
+      "status": "written"
+    },
+    {
+      "address": "0x10498",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x10498.c",
+      "sha256": "ea59ed5eb05a9bbc1ab164a5c64b75abcc6c476306eb59ed00acf59ee3faae83",
+      "status": "written"
+    },
+    {
+      "address": "0x104a4",
+      "name": "PropertyClose",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::PropertyClose",
+      "relative_path": "functions/0x104a4.c",
+      "sha256": "a284b9564046992a1dc62cd35c6bb91ad6b5ac9e24058e5eb018cc1dc931a036",
+      "status": "written"
+    },
+    {
+      "address": "0x104b0",
+      "name": "strtoul",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strtoul",
+      "relative_path": "functions/0x104b0.c",
+      "sha256": "5d1a2e068ea8939e252add5c399599d8edae912f834de0683e8865c1a216195d",
+      "status": "written"
+    },
+    {
+      "address": "0x104bc",
+      "name": "printf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::printf",
+      "relative_path": "functions/0x104bc.c",
+      "sha256": "1d5a248baa511d610400e6958ec7ae2b69f0f0dd8440935f8033aaa040745554",
+      "status": "written"
+    },
+    {
+      "address": "0x104c8",
+      "name": "atoi",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atoi",
+      "relative_path": "functions/0x104c8.c",
+      "sha256": "c4ee17d0316e1dbb717d8b57d20f40c994212be8b77dc514a4bb3a7df7657dc8",
+      "status": "written"
+    },
+    {
+      "address": "0x104d4",
+      "name": "logsystem_get_level",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::logsystem_get_level",
+      "relative_path": "functions/0x104d4.c",
+      "sha256": "9003907827438af2547766ab709a20eea1e777b6d5326d4b82f7281e9a502d4b",
+      "status": "written"
+    },
+    {
+      "address": "0x104e0",
+      "name": "puts",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::puts",
+      "relative_path": "functions/0x104e0.c",
+      "sha256": "2b6e6d83a038cfa0d8c04aa333d41f7c7c16f46da7b3b1ac2a5612fc74039cb0",
+      "status": "written"
+    },
+    {
+      "address": "0x104ec",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x104ec.c",
+      "sha256": "b40de3b6a4c3b177236c3439cb2f52002aa5a3aa70a593d976aa87eae0f60736",
+      "status": "written"
+    },
+    {
+      "address": "0x104f8",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x104f8.c",
+      "sha256": "a788f23e00384c2c2b53222740c108db01f723697c64330b2bc7c3a400fd4c27",
+      "status": "written"
+    },
+    {
+      "address": "0x1051c",
+      "name": "FUN_0001051c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1051c.c",
+      "sha256": "d40db73406d23ad31546df4800eed143d8fcb0e839cc059b7cce359d1fd634a9",
+      "status": "written"
+    },
+    {
+      "address": "0x10548",
+      "name": "FUN_00010548",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10548.c",
+      "sha256": "b4792e295a6ee3a9beb7cb092af3df6100a25fad2d5cd3ae54263c706b26ce23",
+      "status": "written"
+    },
+    {
+      "address": "0x1057c",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1057c.c",
+      "sha256": "f1be2ed6fb30a15792f2af088419bfbabf8fd4213876d39633d9c2a30bd65325",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x105bc",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x105bc.c",
+      "sha256": "ca67abbb043e7fbc86e156b3f24ecd179a4fc53a6f34ae74a14e7cf79d642814",
+      "status": "written"
+    },
+    {
+      "address": "0x105c0",
+      "name": "bt_loadconfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x105c0.c",
+      "sha256": "fb0bcb64721c29b94182c09ff6059a8aa885ce9bd206d3997683c7dd91c86ec0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10a84",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x10a84.c",
+      "sha256": "106c7da4f50950a4cbfb279a8f8356f3022925c1b0d69e0c1c37dbcc4916d487",
+      "status": "written"
+    }
+  ]
+}

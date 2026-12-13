@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 mDNS_DeregisterService_drt 的调用。
+// 名称：FUN_0014642c
+// 地址：0x14642c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void FUN_0014642c(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = DAT_003634ac;
+  while (iVar1 != 0) {
+    iVar2 = *(int *)(iVar1 + 0xdc8);
+    mDNS_DeregisterService_drt(&DAT_003635dc,iVar1,0);
+    printf("%s: Deregistered service %d\n","mDNSResponderPosix",*(int *)(iVar1 + 0xdcc));
+    iVar1 = iVar2;
+  }
+  return;
+}

@@ -1,0 +1,21 @@
+// 功能：_Rb_tree_const_iterator：执行递增操作。
+// 名称：operator++
+// 地址：0x2f3a6e
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Rb_tree_const_iterator<std::__cxx11::string >::TEMPNAMEPLACEHOLDERVALUE(int) */
+
+undefined4 __thiscall
+std::_Rb_tree_const_iterator<std::__cxx11::string>::operator++
+          (_Rb_tree_const_iterator<std::__cxx11::string> *this,int param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+
+  uVar2 = *(undefined4 *)this;
+  uVar1 = std::_Rb_tree_increment(*(_Rb_tree_node_base **)this);
+  *(undefined4 *)this = uVar1;
+  return uVar2;
+}

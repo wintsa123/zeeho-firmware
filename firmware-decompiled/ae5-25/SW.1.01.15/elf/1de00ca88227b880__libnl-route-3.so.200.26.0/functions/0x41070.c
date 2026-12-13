@@ -1,0 +1,79 @@
+// 功能：功能未能确认；可见对 nl_addr_get_family、nlmsg_alloc_simple 的调用。
+// 名称：rtnl_neigh_build_add_request
+// 地址：0x41070
+// 组件：libnl-route-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+undefined4 rtnl_neigh_build_add_request(int param_1,undefined4 param_2,int *param_3)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  uint uVar6;
+  undefined2 local_2e;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  undefined2 local_24;
+  undefined1 local_22;
+  undefined1 uStack_21;
+
+  uStack_28 = *(undefined4 *)(param_1 + 0x2c);
+  local_2c = 0;
+  local_22 = 0;
+  uStack_21 = 0;
+  local_24 = 0x80;
+  if (*(int *)(param_1 + 0x28) == 7) {
+    local_2c = 7;
+  }
+  else {
+    if ((*(uint *)(param_1 + 0x20) & 8) == 0) {
+      return 0xfffffff2;
+    }
+    uVar1 = nl_addr_get_family(*(undefined4 *)(param_1 + 0x38));
+    local_2c = CONCAT31(local_2c._1_3_,uVar1);
+  }
+  if ((*(uint *)(param_1 + 0x20) & 1) != 0) {
+    local_22 = *(undefined1 *)(param_1 + 0x32);
+  }
+  if ((*(uint *)(param_1 + 0x20) & 2) != 0) {
+    local_24 = *(undefined2 *)(param_1 + 0x30);
+  }
+  iVar2 = nlmsg_alloc_simple(0x1c,param_2);
+  if (iVar2 == 0) {
+    return 0xfffffffb;
+  }
+  iVar3 = nlmsg_append(iVar2,&local_2c,0xc,4);
+  if (iVar3 < 0) {
+LAB_00040ca6:
+    nlmsg_free(iVar2);
+    uVar4 = 0xfffffff7;
+  }
+  else {
+    if (*(int *)(param_1 + 0x28) != 7) {
+      uVar4 = nl_addr_get_len(*(undefined4 *)(param_1 + 0x38));
+      uVar5 = nl_addr_get_binary_addr(*(undefined4 *)(param_1 + 0x38));
+      iVar3 = nla_put(iVar2,1,uVar4,uVar5);
+      if (iVar3 < 0) goto LAB_00040ca6;
+    }
+    uVar6 = *(uint *)(param_1 + 0x20);
+    if ((uVar6 & 4) != 0) {
+      uVar4 = nl_addr_get_len(*(undefined4 *)(param_1 + 0x34),uVar6 & 4,uVar6,
+                              *(undefined4 *)(param_1 + 0x24));
+      uVar5 = nl_addr_get_binary_addr(*(undefined4 *)(param_1 + 0x34));
+      iVar3 = nla_put(iVar2,2,uVar4,uVar5);
+      if (iVar3 < 0) goto LAB_00040ca6;
+      uVar6 = *(uint *)(param_1 + 0x20);
+    }
+    if ((uVar6 & 0x400) != 0) {
+      local_2e = *(undefined2 *)(param_1 + 0x5c);
+      iVar3 = nla_put(iVar2,5,2,&local_2e);
+      if (iVar3 < 0) goto LAB_00040ca6;
+    }
+    uVar4 = 0;
+    *param_3 = iVar2;
+  }
+  return uVar4;
+}

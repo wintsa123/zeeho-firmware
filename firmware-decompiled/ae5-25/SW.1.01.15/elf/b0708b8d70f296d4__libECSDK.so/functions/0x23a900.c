@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 ios_base::_M_init、_M_cache_locale 的调用。
+// 名称：init
+// 地址：0x23a900
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wios::init(std::wstreambuf*) */
+
+void __thiscall std::wios::init(wios *this,wstreambuf *param_1)
+
+{
+  ios_base::_M_init((ios_base *)this);
+  _M_cache_locale(this,(locale *)(this + 0x6c));
+  *(wstreambuf **)(this + 0x7c) = param_1;
+  *(undefined4 *)(this + 0x74) = 0;
+  *(uint *)(this + 0x14) = (uint)(param_1 == (wstreambuf *)0x0);
+  this[0x78] = (wios)0x0;
+  *(undefined4 *)(this + 0x70) = 0;
+  *(undefined4 *)(this + 0x10) = 0;
+  return;
+}

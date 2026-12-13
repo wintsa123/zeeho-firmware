@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见对 atomic::add、__android_log_print 的调用。
+// 名称：putRef
+// 地址：0x1cd5c
+// 组件：libHStateMachine.so.2.0.2
+// 反编译器：Ghidra 12.2
+
+/* HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkQueueImpl>::putRef() */
+
+void __thiscall
+HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkQueueImpl>::putRef
+          (shared_ptr<HierarchicalStateMachine::WorkQueueImpl> *this)
+
+{
+  int *piVar1;
+  deque<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>
+  *this_00;
+  int local_18;
+  int local_14;
+
+  piVar1 = *(int **)this;
+  if (piVar1 != (int *)0x0) {
+    atomic::add((atomic *)&local_18,piVar1,-1,piVar1 + 1,0);
+    if (local_18 == 0) {
+      if (local_14 == 0) {
+        if (*(void **)this != (void *)0x0) {
+          operator_delete(*(void **)this,8);
+        }
+        *(undefined4 *)this = 0;
+      }
+      this_00 = *(deque<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>
+                  **)(this + 4);
+      if (this_00 !=
+          (deque<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>
+           *)0x0) {
+        if (*(int *)(this_00 + 0x50) != 0) {
+          __android_log_print(5,&DAT_0001d6c3,&DAT_0001d8e3);
+        }
+        Mutex::~Mutex((Mutex *)(this_00 + 0x38));
+        Semaphore::~Semaphore((Semaphore *)(this_00 + 0x28));
+        std::
+        deque<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>
+        ::~deque(this_00);
+        operator_delete(this_00,0x5c);
+      }
+      *(undefined4 *)(this + 4) = 0;
+    }
+  }
+  return;
+}

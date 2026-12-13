@@ -1,0 +1,16 @@
+// 功能：通过过程链接表转发对 __gnu_cxx::__normal_iterator::operator++ 的调用。
+// 名称：operator++
+// 地址：0x2f6898
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+__gnu_cxx::
+__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>
+::operator++(__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>
+             *this)
+
+{
+  operator++(this);
+  return;
+}

@@ -1,0 +1,415 @@
+{
+  "target_sha256": "e33f9a58f004bd76eb5b8c1a38a9b3f3b6a2363319abd0c40f94ccecb2fbd6be",
+  "input_sha256": "e33f9a58f004bd76eb5b8c1a38a9b3f3b6a2363319abd0c40f94ccecb2fbd6be",
+  "component": "libusb_usbdisc_upgrade.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 41,
+    "external": 20,
+    "entries": 61,
+    "functions": 41,
+    "unconfirmed": 10,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "0c95ec02081ea289906bba73c0d7bf7ceccfd6f6a305013677f2d7024b87aa20",
+  "functions": [
+    {
+      "address": "0x107e0",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x107e0.c",
+      "sha256": "5364217352dedfedaf91739465c7a90f26937ec83b9b56d886fb96a3b9c5a537",
+      "status": "written"
+    },
+    {
+      "address": "0x10800",
+      "name": "UsbDisc_fsize",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10800.c",
+      "sha256": "dd58e270408bcb13c78117f14e70858cbd1026b39705c0ed749e06dd87a0c158",
+      "status": "written"
+    },
+    {
+      "address": "0x1080c",
+      "name": "open_seek",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1080c.c",
+      "sha256": "2e47f2da5f6ebf0a0f9cb649fc919c6622d80147eb9690b6ce7a5ba512b00292",
+      "status": "written"
+    },
+    {
+      "address": "0x10824",
+      "name": "fclose",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fclose",
+      "relative_path": "functions/0x10824.c",
+      "sha256": "e9bec9e83af6a06061f5ca709edea1b6386c88a40f89cead564f408189d0aa35",
+      "status": "written"
+    },
+    {
+      "address": "0x10830",
+      "name": "atapiInitRequest",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atapiInitRequest",
+      "relative_path": "functions/0x10830.c",
+      "sha256": "55aabbfc121c265b93171c24cb617b21f99ffb176a6aa9993e41a2ba4fcca8dc",
+      "status": "written"
+    },
+    {
+      "address": "0x1083c",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x1083c.c",
+      "sha256": "cfca160afe9cbab54edf10966d0e19588800bf302a66e84b9b28cb9740bd9010",
+      "status": "written"
+    },
+    {
+      "address": "0x10848",
+      "name": "checkCARDPort",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10848.c",
+      "sha256": "f751485e647cb09c8f9b89542e4ece66b22defb7872ef830f4b9b2eb96570b35",
+      "status": "written"
+    },
+    {
+      "address": "0x10854",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x10854.c",
+      "sha256": "ae4d6a22591b11b0eb57f3b9218777bc26b2f57a603b6c016fd882c623d21993",
+      "status": "written"
+    },
+    {
+      "address": "0x10860",
+      "name": "access",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::access",
+      "relative_path": "functions/0x10860.c",
+      "sha256": "646136ca183d629fa3a20f0b901105d2a9b8cced6117c571b4a8d3a1265cc370",
+      "status": "written"
+    },
+    {
+      "address": "0x1086c",
+      "name": "fseek",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fseek",
+      "relative_path": "functions/0x1086c.c",
+      "sha256": "d929d5c3dcd1d17cd1fe4990c082cd19949a2398c2a7ee76cd7846bb0c0f897d",
+      "status": "written"
+    },
+    {
+      "address": "0x10878",
+      "name": "ioctl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ioctl",
+      "relative_path": "functions/0x10878.c",
+      "sha256": "09df7f991a87fc29c6d6b296f49fa3eb3aab310b22ce5c055c593e8a6098b7c4",
+      "status": "written"
+    },
+    {
+      "address": "0x10884",
+      "name": "getODDdrv_fd",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::getODDdrv_fd",
+      "relative_path": "functions/0x10884.c",
+      "sha256": "7455566ab971e3ddbc84fd056b96335d94c888d212e78edd8d143fe01ce25d96",
+      "status": "written"
+    },
+    {
+      "address": "0x10890",
+      "name": "fopen64",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fopen64",
+      "relative_path": "functions/0x10890.c",
+      "sha256": "655d3ef7cffa2f330ec6dd021117a9bedbe9c55535135363e34f38a563f777c1",
+      "status": "written"
+    },
+    {
+      "address": "0x1089c",
+      "name": "ftell",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ftell",
+      "relative_path": "functions/0x1089c.c",
+      "sha256": "3e4659c3d18c6e43029bf1284d16b79f7a824a55df1e5048109b4c2308968a4e",
+      "status": "written"
+    },
+    {
+      "address": "0x108a8",
+      "name": "printf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::printf",
+      "relative_path": "functions/0x108a8.c",
+      "sha256": "590d13b545048f5ef520bb872b69ea37cc0d62d9c87c4bcfe645300b28fdac22",
+      "status": "written"
+    },
+    {
+      "address": "0x108b4",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x108b4.c",
+      "sha256": "4afe0a47acbb3de1627dd876a35d7440a716972a25487850eadeee87a4e9528e",
+      "status": "written"
+    },
+    {
+      "address": "0x108c0",
+      "name": "checkUSBPort",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x108c0.c",
+      "sha256": "3d2b9e34632cb067a22f2f760df3f264311bb884702443aae8c6bbf7a3cfc27b",
+      "status": "written"
+    },
+    {
+      "address": "0x108cc",
+      "name": "puts",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::puts",
+      "relative_path": "functions/0x108cc.c",
+      "sha256": "698e67001ed3d6cb1c90df2a89e0be6f6a969e5c8482450ccbb61d513f66770d",
+      "status": "written"
+    },
+    {
+      "address": "0x108d8",
+      "name": "snprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::snprintf",
+      "relative_path": "functions/0x108d8.c",
+      "sha256": "cb5c9bda8a0660389bb08154bfdcb6295af081059b0928e01f565c1cf84ca21c",
+      "status": "written"
+    },
+    {
+      "address": "0x108e4",
+      "name": "fread",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fread",
+      "relative_path": "functions/0x108e4.c",
+      "sha256": "514f4875be7dbf26db493d71f499d9d06ec5fa4af075077503b65b83fe236beb",
+      "status": "written"
+    },
+    {
+      "address": "0x108f0",
+      "name": "UsbDisc_Upgrade_Data",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x108f0.c",
+      "sha256": "f62e07110c076520c7727dfed8e8402194b69b8ceb2459db43ae3d0812e18b20",
+      "status": "written"
+    },
+    {
+      "address": "0x108fc",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x108fc.c",
+      "sha256": "541cf09295ac5a66b55176770468c5a0c267fe284bcbf07f397b622bdc9ad6d9",
+      "status": "written"
+    },
+    {
+      "address": "0x10908",
+      "name": "sprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sprintf",
+      "relative_path": "functions/0x10908.c",
+      "sha256": "55208af32346c56213e6829237c3dd7e720a7964a160da6af169a2568fecd4d2",
+      "status": "written"
+    },
+    {
+      "address": "0x10914",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10914.c",
+      "sha256": "571848151ad7a64bf83199947366bc9facad923861612ba64b969f3fad757e60",
+      "status": "written"
+    },
+    {
+      "address": "0x10938",
+      "name": "FUN_00010938",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10938.c",
+      "sha256": "a21014f1ed3f3c68d4c8a9d1f09ac5fcbbec59c8298151da15f8529f4a64b774",
+      "status": "written"
+    },
+    {
+      "address": "0x10964",
+      "name": "FUN_00010964",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10964.c",
+      "sha256": "b6fd1f5b652b426d852f35500a08ee8e4ada5706e71bf34bb71e3c1485981093",
+      "status": "written"
+    },
+    {
+      "address": "0x10998",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10998.c",
+      "sha256": "11efb0e7c91c78d792fa737d41fae041f95fc5d5eea8e92a725e78a9c7411b57",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x109d8",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x109d8.c",
+      "sha256": "a12b6c72e4ddc9e43480a00fe1d744ec669886df65ba2b8eff4ab890b83aa08e",
+      "status": "written"
+    },
+    {
+      "address": "0x109dc",
+      "name": "UsbDisc_Upgrade_Data",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x109dc.c",
+      "sha256": "caecf69ddf44eb1be1dad236b6288dde53626a3626d7a9c8a7601d40ce34951d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10a64",
+      "name": "UsbDisc_Upgrade_Start",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10a64.c",
+      "sha256": "9e009130d1f9cb55afcccbc560313833c56bcfff8aa862ff0772a0f3ed39b0ff",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10aec",
+      "name": "UsbDisc_Upgrade_Status",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10aec.c",
+      "sha256": "9b8cdf9a7df1d880f4519140a3ff2962764af6db995c0f5d7ca8821145d22142",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10b6c",
+      "name": "UsbDisc_Upgrade_CheckSum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10b6c.c",
+      "sha256": "7d2018cd4a91895a01c21ca2bc1c2e8e23e7de7778cf30627629132ad3f12be3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10bf4",
+      "name": "UsbDisc_Upgrade_Memory_Init",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10bf4.c",
+      "sha256": "c833a512f10ec867ad4c6cb5c4feec30449383b1d0bf2974cb1b042420d32d29",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10c60",
+      "name": "open_seek",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10c60.c",
+      "sha256": "73b7dd946862d7253793a83cc1ec6dd0e6ae2ea355c58864587e89f164c84807",
+      "status": "written"
+    },
+    {
+      "address": "0x10cc0",
+      "name": "checkCARDPort",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10cc0.c",
+      "sha256": "e480b8a977f7861cf9f229c75e779b3ea0b332a3c00a7a7a251ecee55c4e9cb0",
+      "status": "written"
+    },
+    {
+      "address": "0x10d44",
+      "name": "checkUSBPort",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d44.c",
+      "sha256": "5a343fdf4f1bcf33c15b31c7a0d803939922604435f95c0b9d28ffb8bf0d5071",
+      "status": "written"
+    },
+    {
+      "address": "0x10de0",
+      "name": "UsbDisc_fsize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10de0.c",
+      "sha256": "5515a0fed2ee77553b6d698ec738458f6c34cc4aad334859f21e98acb36dfd28",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10e38",
+      "name": "UsbDisc_get_FileSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10e38.c",
+      "sha256": "4466d3b603d205013256d59fd91991b93446a8c6fe03cc8f152890ee9ae9c83e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10e4c",
+      "name": "UsbDisc_Get_Percent",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10e4c.c",
+      "sha256": "844048e06c5b0bbf4fa6ae0a12caa577ae32628e309f4f03cbb0964dea66460a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10e60",
+      "name": "UsbDisc_Upgrade",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10e60.c",
+      "sha256": "08e0916ee76cf5382efcbb526eeaa78734956615ec41b300ca5a10284deb2fd3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11074",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x11074.c",
+      "sha256": "1d151302b576306a018aa96dcefae45030ea7ff7e712d0532b68e519a47ec829",
+      "status": "written"
+    }
+  ]
+}

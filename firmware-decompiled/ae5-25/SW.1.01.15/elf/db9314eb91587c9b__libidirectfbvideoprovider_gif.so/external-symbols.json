@@ -1,0 +1,317 @@
+[
+  {
+    "address": "0x24000",
+    "name": "dfb_surface_lock_buffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_surface_lock_buffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24004",
+    "name": "memcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24008",
+    "name": "direct_thread_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_thread_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2400c",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24010",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24014",
+    "name": "direct_thread_cancel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_thread_cancel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24018",
+    "name": "pthread_cond_wait",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_cond_wait",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2401c",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24020",
+    "name": "pthread_cond_timedwait",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_cond_timedwait",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24024",
+    "name": "direct_thread_join",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_thread_join",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24028",
+    "name": "dfb_surface_unlock_buffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_surface_unlock_buffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2402c",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24030",
+    "name": "direct_messages_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_messages_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24034",
+    "name": "direct_thread_is_canceled",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_thread_is_canceled",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24038",
+    "name": "direct_util_recursive_pthread_mutex_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_util_recursive_pthread_mutex_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2403c",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24040",
+    "name": "gettimeofday",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gettimeofday",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24044",
+    "name": "DirectUnregisterInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DirectUnregisterInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24048",
+    "name": "direct_thread_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_thread_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2404c",
+    "name": "pthread_mutex_unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24050",
+    "name": "dfb_scale_linear_32",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_scale_linear_32",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24054",
+    "name": "pthread_mutex_lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24058",
+    "name": "pthread_cond_signal",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_cond_signal",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2405c",
+    "name": "pthread_cond_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_cond_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24060",
+    "name": "pthread_mutex_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24064",
+    "name": "raise",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::raise",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24068",
+    "name": "direct_calloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_calloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2406c",
+    "name": "direct_messages_warn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_messages_warn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24074",
+    "name": "DirectRegisterInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DirectRegisterInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24078",
+    "name": "snprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::snprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2407c",
+    "name": "pthread_cond_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_cond_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24080",
+    "name": "pthread_setcancelstate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_setcancelstate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24084",
+    "name": "__aeabi_unwind_cpp_pr1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24088",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2408c",
+    "name": "direct_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_free",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

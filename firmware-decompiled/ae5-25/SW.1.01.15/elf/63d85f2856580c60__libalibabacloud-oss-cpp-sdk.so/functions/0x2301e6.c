@@ -1,0 +1,16 @@
+// 功能：allocator_traits：释放已分配的存储空间。
+// 名称：deallocate
+// 地址：0x2301e6
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::allocator_traits<std::allocator<char> >::deallocate(std::allocator<char>&, char*, unsigned
+   int) */
+
+void std::allocator_traits<std::allocator<char>>::deallocate
+               (allocator *param_1,char *param_2,uint param_3)
+
+{
+  __gnu_cxx::new_allocator<char>::deallocate((char *)param_1,(uint)param_2);
+  return;
+}

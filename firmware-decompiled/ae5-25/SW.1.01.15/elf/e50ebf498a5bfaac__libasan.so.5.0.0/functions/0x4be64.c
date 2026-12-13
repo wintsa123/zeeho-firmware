@@ -1,0 +1,125 @@
+// 功能：功能未能确认；可见对 __asan_region_is_poisoned 的调用。
+// 名称：waitpid
+// 地址：0x4be64
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+__pid_t waitpid(__pid_t __pid,int *__stat_loc,int __options)
+
+{
+  char cVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  __pid_t _Var7;
+  int iVar8;
+  undefined1 auStack_448 [4];
+  undefined4 local_444;
+  uint local_440;
+  int local_43c;
+  undefined1 *local_438;
+  int local_434;
+  int local_430;
+  undefined1 auStack_42c [1024];
+  int local_2c;
+
+  if (DAT_0015ea00 != '\0') {
+                    /* WARNING: Could not recover jumptable at 0x0004be7e. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    _Var7 = (*DAT_0015b0b8)();
+    return _Var7;
+  }
+  if (DAT_0015e9ec == 0) {
+    local_440 = __options;
+    local_43c = __pid;
+    FUN_000d9ddc();
+    __pid = local_43c;
+    __options = local_440;
+  }
+  local_43c = (*DAT_0015b0b8)(__pid,__stat_loc,__options);
+  if (local_43c == -1 || __stat_loc == (int *)0x0) {
+    return local_43c;
+  }
+  if (__stat_loc < (int *)0xfffffffc) {
+    cVar1 = *(char *)(((uint)__stat_loc >> 3) + 0x20000000);
+  }
+  else {
+    local_438 = auStack_42c;
+    local_430 = 0;
+    local_434 = 0;
+    local_2c = 0;
+    uVar5 = FUN_000e833c();
+    cVar1 = DAT_001899b9;
+    local_434 = 0;
+    if (DAT_0015e9ec != 0) {
+      iVar8 = FUN_000dbd74();
+      if (iVar8 == 0) {
+        if (cVar1 == '\0') {
+          FUN_000e88fc(&local_438,0x100,uVar5,auStack_448,0,0,0,0);
+        }
+      }
+      else {
+        local_440 = (uint)*(byte *)(iVar8 + 0x6d90);
+        if (local_440 == 0) {
+          local_444 = FUN_000dab68();
+          uVar6 = FUN_000dab9c(iVar8);
+          uVar2 = local_440;
+          *(undefined1 *)(iVar8 + 0x6d90) = 1;
+          FUN_000e88fc(&local_438,0x100,uVar5,auStack_448,local_440,local_444,uVar6,cVar1);
+          *(char *)(iVar8 + 0x6d90) = (char)uVar2;
+        }
+      }
+    }
+    FUN_000d7844(__stat_loc,4,&local_438);
+    cVar1 = *(char *)(((uint)__stat_loc >> 3) + 0x20000000);
+  }
+  if ((cVar1 == 0) || ((int)((uint)__stat_loc & 7) < (int)cVar1)) {
+    iVar8 = (int)*(char *)(((int)__stat_loc + 3U >> 3) + 0x20000000);
+    if ((iVar8 == 0) || ((int)((int)__stat_loc + 3U & 7) < iVar8)) {
+      iVar8 = (int)*(char *)(((int)__stat_loc + 2U >> 3) + 0x20000000);
+      if (iVar8 == 0) {
+        return local_43c;
+      }
+      if ((int)((int)__stat_loc + 2U & 7) < iVar8) {
+        return local_43c;
+      }
+    }
+  }
+  iVar8 = __asan_region_is_poisoned(__stat_loc,4);
+  if ((iVar8 != 0) && (iVar3 = FUN_000da72c("waitpid"), iVar3 == 0)) {
+    iVar4 = FUN_000da774();
+    if (iVar4 != 0) {
+      local_438 = auStack_42c;
+      local_434 = iVar3;
+      local_430 = iVar3;
+      local_2c = iVar3;
+      uVar5 = FUN_000e833c();
+      cVar1 = DAT_001899b9;
+      local_434 = iVar3;
+      if (DAT_0015e9ec != 0) {
+        iVar3 = FUN_000dbd74();
+        if (iVar3 == 0) {
+          if (cVar1 == '\0') {
+            FUN_000e88fc(&local_438,0x100,uVar5,auStack_448,0,0,0,0);
+          }
+        }
+        else if (*(char *)(iVar3 + 0x6d90) == '\0') {
+          local_440 = FUN_000dab68();
+          uVar6 = FUN_000dab9c(iVar3);
+          *(undefined1 *)(iVar3 + 0x6d90) = 1;
+          FUN_000e88fc(&local_438,0x100,uVar5,auStack_448,0,local_440,uVar6,cVar1);
+          *(undefined1 *)(iVar3 + 0x6d90) = 0;
+        }
+      }
+      iVar3 = FUN_000da818(&local_438);
+      if (iVar3 != 0) {
+        return local_43c;
+      }
+    }
+    uVar5 = FUN_000e833c();
+    FUN_000d7bcc(uVar5,auStack_448,&local_438,iVar8,1,4,0,0);
+  }
+  return local_43c;
+}

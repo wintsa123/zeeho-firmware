@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 QGuiApplication::keyboardModifiers 的调用。
+// 名称：keyboardModifiers
+// 地址：0x11c60
+// 组件：libqevdevtabletplugin.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void QGuiApplication::keyboardModifiers(void)
+
+{
+  keyboardModifiers();
+  return;
+}

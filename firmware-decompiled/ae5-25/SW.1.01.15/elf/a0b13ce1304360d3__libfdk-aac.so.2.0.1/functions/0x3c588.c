@@ -1,0 +1,23 @@
+// 功能：功能未能确认；函数体调用了 FUN_0002d080、FUN_0002d0a0。
+// 名称：FUN_0003c588
+// 地址：0x3c588
+// 组件：libfdk-aac.so.2.0.1
+// 反编译器：Ghidra 12.2
+
+bool FUN_0003c588(int *param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+
+  piVar1 = (int *)FUN_0002d080(0);
+  if (piVar1 == (int *)0x0) {
+    return true;
+  }
+  *param_1 = (int)piVar1;
+  iVar2 = FUN_0002d0a0(0,param_2);
+  *piVar1 = iVar2;
+  iVar2 = FUN_0002d0a8(0,param_2);
+  piVar1[1] = iVar2;
+  return *piVar1 == 0 || iVar2 == 0;
+}

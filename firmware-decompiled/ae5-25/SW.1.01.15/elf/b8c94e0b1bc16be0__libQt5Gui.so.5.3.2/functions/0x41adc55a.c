@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 QListData::detach、memcpy 的调用。
+// 名称：FUN_41adc55a
+// 地址：0x41adc55a
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int * FUN_41adc55a(int *param_1,int *param_2)
+
+{
+  bool bVar1;
+  void *__dest;
+  void *__src;
+  int iVar2;
+  size_t __n;
+  int *piVar3;
+
+  piVar3 = (int *)*param_2;
+  iVar2 = *piVar3;
+  *param_1 = (int)piVar3;
+  if (iVar2 == 0) {
+    QListData::detach((int)param_1);
+    iVar2 = *param_1;
+    __dest = (void *)(iVar2 + 0x10 + *(int *)(iVar2 + 8) * 4);
+    __src = (void *)(*param_2 + 0x10 + *(int *)(*param_2 + 8) * 4);
+    if ((__dest != __src) &&
+       (__n = *(int *)(iVar2 + 0xc) * 4 + *(int *)(iVar2 + 8) * -4, 0 < (int)__n)) {
+      memcpy(__dest,__src,__n);
+    }
+  }
+  else if (iVar2 != -1) {
+    do {
+      ExclusiveAccess(piVar3);
+      bVar1 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar1);
+    *piVar3 = *piVar3 + 1;
+  }
+  return param_1;
+}

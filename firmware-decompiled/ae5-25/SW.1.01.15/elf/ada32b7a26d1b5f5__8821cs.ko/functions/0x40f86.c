@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 rtw_get_bcn_keys_from_bss 的调用。
+// 名称：rtw_update_bcn_keys_of_network
+// 地址：0x40f86
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_update_bcn_keys_of_network(int param_1)
+
+{
+  int iVar1;
+
+  iVar1 = rtw_get_bcn_keys_from_bss(param_1 + 0x69,param_1 + 0x20);
+  *(bool *)(param_1 + 0x68) = iVar1 != 0;
+  return;
+}

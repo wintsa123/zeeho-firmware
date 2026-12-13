@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 xmlHashCreate、xmlXPathRegisterAllFunctions 的调用。
+// 名称：xmlXPathNewContext
+// 地址：0x63b10
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+undefined4 * xmlXPathNewContext(undefined4 param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+
+  puVar1 = (undefined4 *)(*xmlMalloc)(0xcc);
+  if (puVar1 == (undefined4 *)0x0) {
+    FUN_00059b1a("creating context\n");
+  }
+  else {
+    memset(puVar1 + 2,0,0xc4);
+    *puVar1 = param_1;
+    puVar1[1] = 0;
+    uVar2 = xmlHashCreate(0);
+    puVar1[0xc] = 0;
+    puVar1[0xd] = 0;
+    puVar1[0x16] = 0;
+    puVar1[0x10] = 0;
+    puVar1[0x11] = 0xffffffff;
+    puVar1[0x12] = 0xffffffff;
+    puVar1[10] = uVar2;
+    puVar1[0xb] = 0;
+    xmlXPathRegisterAllFunctions(puVar1);
+  }
+  return puVar1;
+}

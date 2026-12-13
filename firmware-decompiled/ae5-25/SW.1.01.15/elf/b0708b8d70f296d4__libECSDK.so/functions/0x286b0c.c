@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 wostream::put 的调用。
+// 名称：ends<wchar_t,std::char_traits<wchar_t>>
+// 地址：0x286b0c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::wostream& std::ends<wchar_t, std::char_traits<wchar_t> >(std::wostream&) */
+
+wostream * std::ends<wchar_t,std::char_traits<wchar_t>>(wostream *param_1)
+
+{
+  wostream *pwVar1;
+
+  pwVar1 = (wostream *)wostream::put(param_1,L'\0');
+  return pwVar1;
+}

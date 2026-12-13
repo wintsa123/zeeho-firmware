@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 speasyconnect::atomic::add 的调用。
+// 名称：FUN_00012d62
+// 地址：0x12d62
+// 组件：libspeasyconnect.so.2.3.16
+// 反编译器：Ghidra 12.2
+
+bool FUN_00012d62(int *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = *param_1;
+  if (iVar1 != 0) {
+    speasyconnect::atomic::add(param_1,1);
+  }
+  return iVar1 != 0;
+}

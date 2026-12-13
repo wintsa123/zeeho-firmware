@@ -1,0 +1,425 @@
+[
+  {
+    "address": "0x2d000",
+    "name": "abort",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::abort",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d004",
+    "name": "BT_GL_MutexUnlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BT_GL_MutexUnlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d008",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libgcc_s.so.1::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d00c",
+    "name": "create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioRecord::create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d010",
+    "name": "clock_gettime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::clock_gettime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d014",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d018",
+    "name": "sqrtf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sqrtf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d01c",
+    "name": "BT_GL_MutexLock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BT_GL_MutexLock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d020",
+    "name": "BT_GL_MutexDelete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BT_GL_MutexDelete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d024",
+    "name": "sem_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sem_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d028",
+    "name": "__cxa_guard_release",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d02c",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d030",
+    "name": "create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioTrack::create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d034",
+    "name": "dlopen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dlopen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d038",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d03c",
+    "name": "BT_GL_Free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BT_GL_Free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d040",
+    "name": "access",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::access",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d044",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d048",
+    "name": "BT_GL_Malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BT_GL_Malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d04c",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d050",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioRecord::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d054",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d058",
+    "name": "createVolume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createVolume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d05c",
+    "name": "__cxa_guard_abort",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_abort",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d060",
+    "name": "createApp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createApp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d064",
+    "name": "sem_post",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sem_post",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d068",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d06c",
+    "name": "printf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::printf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d070",
+    "name": "create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioTrack::create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d074",
+    "name": "raise",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::raise",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d078",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d07c",
+    "name": "__cxa_guard_acquire",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d080",
+    "name": "create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioRecord::create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d084",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioTrack::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d088",
+    "name": "logsystem_get_level",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::logsystem_get_level",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d08c",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d094",
+    "name": "sem_timedwait",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sem_timedwait",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d098",
+    "name": "dlerror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dlerror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d09c",
+    "name": "createSource",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createSource",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d0a0",
+    "name": "BT_GL_MutexCreate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BT_GL_MutexCreate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d0a4",
+    "name": "puts",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::puts",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d0a8",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d0ac",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d0b0",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d0b4",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d0bc",
+    "name": "dlsym",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dlsym",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2d0c0",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

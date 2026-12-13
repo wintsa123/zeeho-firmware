@@ -1,0 +1,38 @@
+// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 名称：FUN_00034e20
+// 地址：0x34e20
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+char * FUN_00034e20(undefined4 param_1)
+
+{
+  switch(param_1) {
+  case 1:
+  case 0xd:
+    return "org.freedesktop.DBus.Error.AccessDenied";
+  case 2:
+    return "org.freedesktop.DBus.Error.FileNotFound";
+  default:
+    return "org.freedesktop.DBus.Error.Failed";
+  case 0xc:
+  case 0x69:
+    return "org.freedesktop.DBus.Error.NoMemory";
+  case 0x11:
+    return "org.freedesktop.DBus.Error.FileExists";
+  case 0x17:
+  case 0x18:
+    return "org.freedesktop.DBus.Error.LimitsExceeded";
+  case 0x5d:
+  case 0x61:
+    return "org.freedesktop.DBus.Error.NotSupported";
+  case 0x62:
+    return "org.freedesktop.DBus.Error.AddressInUse";
+  case 0x65:
+    return "org.freedesktop.DBus.Error.NoNetwork";
+  case 0x6e:
+    return "org.freedesktop.DBus.Error.Timeout";
+  case 0x6f:
+    return "org.freedesktop.DBus.Error.NoServer";
+  }
+}

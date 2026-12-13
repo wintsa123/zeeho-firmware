@@ -1,0 +1,60 @@
+// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 名称：_gfortran_sminloc2_4_s1
+// 地址：0x7c11c
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+int _gfortran_sminloc2_4_s1(undefined4 *param_1,int param_2,size_t param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  void *__s1;
+  int iVar3;
+  void *__s2;
+  int iVar4;
+  int iVar5;
+
+  if (param_2 == 0) {
+    return 0;
+  }
+  iVar4 = (param_1[8] + 1) - param_1[7];
+  if (iVar4 < 1) {
+    iVar5 = 0;
+  }
+  else {
+    iVar2 = param_1[6];
+    iVar3 = 1;
+    __s1 = (void *)*param_1;
+    iVar4 = iVar4 + 1;
+    __s2 = __s1;
+    iVar5 = 1;
+LAB_0007c00e:
+    iVar3 = iVar3 + 1;
+    if (iVar3 != iVar4) {
+      while (__s1 = (void *)((int)__s1 + iVar2 * param_3), __s2 != (void *)0x0) {
+        if (param_4 == 0) {
+          iVar1 = memcmp(__s1,__s2,param_3);
+          if (iVar1 < 0) {
+            __s2 = __s1;
+            iVar5 = iVar3;
+          }
+          goto LAB_0007c00e;
+        }
+        iVar1 = memcmp(__s1,__s2,param_3);
+        if (iVar1 < 1) {
+          __s2 = __s1;
+          iVar5 = iVar3;
+        }
+        iVar3 = iVar3 + 1;
+        if (iVar3 == iVar4) {
+          return iVar5;
+        }
+      }
+      __s2 = __s1;
+      iVar5 = iVar3;
+      goto LAB_0007c00e;
+    }
+  }
+  return iVar5;
+}

@@ -1,0 +1,19 @@
+// 功能：功能未能确认；通过 param_1 + 0x2c 处的函数指针间接调用。
+// 名称：FUN_ram_02e12e5c
+// 地址：0x2e12e5c
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02e12e5c(int param_1,undefined4 param_2)
+
+{
+  undefined4 local_18;
+  undefined4 local_14;
+
+  local_18 = 0x10006;
+  if ((*(int *)(param_1 + 0x28) != 0) && (*(code **)(param_1 + 0x2c) != (code *)0x0)) {
+    local_14 = param_2;
+    (**(code **)(param_1 + 0x2c))(*(int *)(param_1 + 0x28),&local_18);
+  }
+  return;
+}

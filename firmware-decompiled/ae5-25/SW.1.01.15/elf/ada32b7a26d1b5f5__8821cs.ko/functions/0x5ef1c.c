@@ -1,0 +1,21 @@
+// 功能：功能未能确认；检查条件 param_2 < 1。
+// 名称：FUN_0005ef1c
+// 地址：0x5ef1c
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+byte * FUN_0005ef1c(byte *param_1,int param_2,uint param_3,uint param_4)
+
+{
+  if (param_2 < 1) {
+    return (byte *)0x0;
+  }
+  while (((*param_1 != param_3 || (param_1[1] != param_4)) || (param_2 < (int)(param_4 * 8)))) {
+    param_2 = param_2 + (uint)param_1[1] * -8;
+    param_1 = param_1 + (uint)param_1[1] * 8;
+    if (param_2 < 1) {
+      return (byte *)0x0;
+    }
+  }
+  return param_1 + 2;
+}

@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 VectorSignedFixedToFloat、ceil 的调用。
+// 名称：nmea_gsv_npack
+// 地址：0x1263c
+// 组件：libnmea.so.0.5.3
+// 反编译器：Ghidra 12.2
+
+int nmea_gsv_npack(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined8 in_d0;
+  double dVar2;
+
+  dVar2 = (double)VectorSignedFixedToFloat(CONCAT44((int)((ulonglong)in_d0 >> 0x20),param_1),0x20,2)
+  ;
+  dVar2 = ceil(dVar2);
+  iVar1 = (int)(longlong)dVar2;
+  if (iVar1 == 0) {
+    iVar1 = 1;
+  }
+  return iVar1;
+}

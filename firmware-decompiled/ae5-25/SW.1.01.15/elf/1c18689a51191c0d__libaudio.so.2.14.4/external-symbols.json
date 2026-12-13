@@ -1,0 +1,209 @@
+[
+  {
+    "address": "0x24000",
+    "name": "initCheck",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientTrack::initCheck",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24004",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24008",
+    "name": "initCheck",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientRecordRt::initCheck",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2400c",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24010",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24014",
+    "name": "audioPrint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audioPrint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24018",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2401c",
+    "name": "initCheck",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientSink::initCheck",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24020",
+    "name": "ClientTrack",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientTrack::ClientTrack",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24024",
+    "name": "ClientSink",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientSink::ClientSink",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24028",
+    "name": "ClientSink",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientSink::ClientSink",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2402c",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24030",
+    "name": "ClientRecordRt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientRecordRt::ClientRecordRt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24034",
+    "name": "ClientAppSetting",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientAppSetting::ClientAppSetting",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24038",
+    "name": "ClientVolumeSetting",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientVolumeSetting::ClientVolumeSetting",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2403c",
+    "name": "ClientTrack",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientTrack::ClientTrack",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24040",
+    "name": "ClientSourceSetting",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientSourceSetting::ClientSourceSetting",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24044",
+    "name": "ClientMixerSetting",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientMixerSetting::ClientMixerSetting",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24048",
+    "name": "ClientRecord",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ClientRecord::ClientRecord",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2404c",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24050",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24054",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x24058",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

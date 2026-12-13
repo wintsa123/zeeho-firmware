@@ -1,0 +1,20 @@
+// 功能：功能未能确认。
+// 名称：_M_unhook
+// 地址：0x41c9abb4
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::__norm::_List_node_base::_M_unhook() */
+
+void __thiscall std::__norm::_List_node_base::_M_unhook(_List_node_base *this)
+
+{
+  int *piVar1;
+  int iVar2;
+
+  iVar2 = *(int *)this;
+  piVar1 = *(int **)(this + 4);
+  *piVar1 = iVar2;
+  *(int **)(iVar2 + 4) = piVar1;
+  return;
+}

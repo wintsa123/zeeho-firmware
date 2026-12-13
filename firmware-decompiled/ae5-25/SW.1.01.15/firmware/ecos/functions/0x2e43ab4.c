@@ -1,0 +1,33 @@
+// 功能：功能未能确认；检查条件 param_2 == 0。
+// 名称：FUN_ram_02e43ab4
+// 地址：0x2e43ab4
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02e43ab4(uint param_1,uint param_2)
+
+{
+  int unaff_gp;
+  undefined4 local_3c;
+  undefined4 local_38;
+  uint local_30;
+
+  if ((0x18 < param_1) || (2 < param_2)) {
+    FUN_ram_02e6869e("[Disp][%s:%d] Invalid contrast range:=%d, (range should be 0~24)\n",
+                     "MID_DISP_SetContrast",0x66d,param_1);
+    FUN_ram_02e6869e("[Disp][%s:%d] Invalid display id %d, (range should be 0, 1)\n",
+                     "MID_DISP_SetContrast",0x66e,param_2);
+    return 3;
+  }
+  if (param_2 == 0) {
+    local_3c = *(undefined4 *)(unaff_gp + 0x7f8);
+  }
+  else {
+    local_3c = *(undefined4 *)(unaff_gp + -0x1ed4c);
+  }
+  FUN_ram_02e37f8c(&local_3c);
+  local_38 = 1;
+  local_30 = param_1;
+  FUN_ram_02e37c14(&local_3c);
+  return 0;
+}

@@ -1,0 +1,22 @@
+// 功能：new_allocator：在指定位置构造对象。
+// 名称：construct<Aws::Utils::Crypto::Sha256OpenSSLImpl>
+// 地址：0x35f89a
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* void
+   __gnu_cxx::new_allocator<Aws::Utils::Crypto::Sha256OpenSSLImpl>::construct<Aws::Utils::Crypto::Sha256OpenSSLImpl>(Aws::Utils::Crypto::Sha256OpenSSLImpl*)
+    */
+
+void __thiscall
+__gnu_cxx::new_allocator<Aws::Utils::Crypto::Sha256OpenSSLImpl>::
+construct<Aws::Utils::Crypto::Sha256OpenSSLImpl>
+          (new_allocator<Aws::Utils::Crypto::Sha256OpenSSLImpl> *this,Sha256OpenSSLImpl *param_1)
+
+{
+  Sha256OpenSSLImpl *this_00;
+
+  this_00 = operator_new(8,param_1);
+  Aws::Utils::Crypto::Sha256OpenSSLImpl::Sha256OpenSSLImpl(this_00);
+  return;
+}

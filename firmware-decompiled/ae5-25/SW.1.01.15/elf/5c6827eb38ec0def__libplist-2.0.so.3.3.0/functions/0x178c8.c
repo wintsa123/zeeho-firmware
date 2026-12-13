@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 plist_get_parent、plist_get_node_type 的调用。
+// 名称：plist_dict_get_item_key
+// 地址：0x178c8
+// 组件：libplist-2.0.so.3.3.0
+// 反编译器：Ghidra 12.2
+
+void plist_dict_get_item_key
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 extraout_r2;
+
+  plist_get_parent();
+  iVar1 = plist_get_node_type();
+  if (iVar1 == 5) {
+    uVar2 = FUN_00018338(param_1);
+    plist_get_key_val(uVar2,param_2,extraout_r2,param_4);
+    return;
+  }
+  return;
+}

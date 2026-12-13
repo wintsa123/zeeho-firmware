@@ -1,0 +1,14 @@
+// 功能：功能未能确认。
+// 名称：rtw_bmp_is_set
+// 地址：0x41bcc
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+bool rtw_bmp_is_set(int param_1,uint param_2,uint param_3)
+
+{
+  if (param_3 >> 3 < param_2) {
+    return ((uint)*(byte *)(param_1 + (param_3 >> 3)) & 1 << (param_3 & 7)) != 0;
+  }
+  return false;
+}

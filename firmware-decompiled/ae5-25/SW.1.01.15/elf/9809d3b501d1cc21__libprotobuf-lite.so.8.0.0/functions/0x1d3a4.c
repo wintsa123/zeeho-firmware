@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：GetEnum
+// 地址：0x1d3a4
+// 组件：libprotobuf-lite.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::internal::ExtensionSet::GetEnum(int, int) const */
+
+int __thiscall
+google::protobuf::internal::ExtensionSet::GetEnum(ExtensionSet *this,int param_1,int param_2)
+
+{
+  ExtensionSet *pEVar1;
+  ExtensionSet *pEVar2;
+  ExtensionSet *pEVar3;
+
+  if (*(ExtensionSet **)(this + 8) != (ExtensionSet *)0x0) {
+    pEVar1 = *(ExtensionSet **)(this + 8);
+    pEVar3 = this + 4;
+    do {
+      if (*(int *)(pEVar1 + 0x10) < param_1) {
+        pEVar2 = *(ExtensionSet **)(pEVar1 + 0xc);
+      }
+      else {
+        pEVar2 = *(ExtensionSet **)(pEVar1 + 8);
+        pEVar3 = pEVar1;
+      }
+      pEVar1 = pEVar2;
+    } while (pEVar2 != (ExtensionSet *)0x0);
+    if ((this + 4 != pEVar3) && (*(int *)(pEVar3 + 0x10) <= param_1)) {
+      if (-1 < (int)((uint)(byte)pEVar3[0x22] << 0x1f)) {
+        param_2 = *(int *)(pEVar3 + 0x18);
+      }
+      return param_2;
+    }
+  }
+  return param_2;
+}

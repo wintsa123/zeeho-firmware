@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见调用方 QPlatformPrinterSupportPlugin::get。
+// 名称：FUN_00011428
+// 地址：0x11428
+// 组件：libQt5PrintSupport.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_00011428(int param_1)
+
+{
+  do {
+    FUN_0001140e(param_1 + 0x10);
+    if (*(int *)(param_1 + 4) != 0) {
+      FUN_00011428();
+    }
+    param_1 = *(int *)(param_1 + 8);
+  } while (param_1 != 0);
+  return;
+}

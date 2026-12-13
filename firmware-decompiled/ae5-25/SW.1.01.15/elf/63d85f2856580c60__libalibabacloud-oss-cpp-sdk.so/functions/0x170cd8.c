@@ -1,0 +1,19 @@
+// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018d92e。
+// 名称：GetSymlink
+// 地址：0x170cd8
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* AlibabaCloud::OSS::OssClient::GetSymlink(AlibabaCloud::OSS::GetSymlinkRequest const&) const */
+
+GetSymlinkRequest * AlibabaCloud::OSS::OssClient::GetSymlink(GetSymlinkRequest *param_1)
+
+{
+  undefined4 uVar1;
+  int in_r1;
+  undefined4 in_r2;
+
+  uVar1 = FUN_0017cf3a(in_r1 + 4);
+  FUN_0018d92e(param_1,uVar1,in_r2);
+  return param_1;
+}

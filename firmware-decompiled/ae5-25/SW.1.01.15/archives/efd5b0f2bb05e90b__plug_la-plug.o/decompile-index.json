@@ -1,0 +1,117 @@
+{
+  "target_sha256": "efd5b0f2bb05e90b8a8010fb09e5b7825510281c7ce8870a2f7f193ab6e42c8b",
+  "input_sha256": "efd5b0f2bb05e90b8a8010fb09e5b7825510281c7ce8870a2f7f193ab6e42c8b",
+  "component": "plug_la-plug.o",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 3,
+    "misidentified": 7,
+    "entries": 10,
+    "functions": 3,
+    "unconfirmed": 3,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "functions": [
+    {
+      "address": "0x10000",
+      "name": "FUN_00010000",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10000.c",
+      "sha256": "e144a346db1fd4ff8edadae368d7a73b479b516a6bf36d3fadc64ffb0262aec7",
+      "unconfirmed": true,
+      "source": "section",
+      "control_flow_warning": true,
+      "status": "written",
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+    },
+    {
+      "address": "0x1003c",
+      "name": "default",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "switchD_00010056::default",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10060",
+      "name": "FUN_00010060",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10068",
+      "name": "FUN_00010068",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10070",
+      "name": "FUN_00010070",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x1007a",
+      "name": "FUN_0001007a",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10082",
+      "name": "FUN_00010082",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10090",
+      "name": "FUN_00010090",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10718",
+      "name": "FUN_00010718",
+      "block": ".text.startup",
+      "mode": "Thumb",
+      "old_status": "new",
+      "relative_path": "functions/0x10718.c",
+      "sha256": "3ac58b00aa8bdf676d5f66dfd2a5ebfb5b136339d524fc34078fb2072a299cbc",
+      "unconfirmed": true,
+      "source": "section",
+      "control_flow_warning": true,
+      "status": "written",
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+    },
+    {
+      "address": "0x10728",
+      "name": "FUN_00010728",
+      "block": ".text.exit",
+      "mode": "Thumb",
+      "old_status": "new",
+      "relative_path": "functions/0x10728.c",
+      "sha256": "52d502d54e4648a673fd101480f480f6c452b45dd3ee8b2b4ae75a320835354b",
+      "unconfirmed": true,
+      "source": "section",
+      "control_flow_warning": true,
+      "status": "written",
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+    }
+  ]
+}

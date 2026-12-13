@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 名称：GOMP_parallel_sections_start
+// 地址：0x1eb40
+// 组件：libgomp.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+void GOMP_parallel_sections_start
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  undefined4 in_cr0;
+  undefined4 in_cr13;
+
+  uVar1 = FUN_0001e4f4(param_3,param_4);
+  iVar2 = FUN_000242b4();
+  iVar3 = coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+  *(undefined4 *)(iVar2 + 0x100) = 2;
+  uVar4 = 1;
+  *(uint *)(iVar2 + 0x10c) = param_4 + 1U;
+  *(undefined4 *)(iVar2 + 0x108) = 1;
+  *(undefined4 *)(iVar2 + 0x110) = 1;
+  *(undefined4 *)(iVar2 + 0x148) = 1;
+  if (*(uint **)(iVar3 + 8) != (uint *)0x0) {
+    uVar4 = **(uint **)(iVar3 + 8);
+  }
+  *(uint *)(iVar2 + 0x104) = (uint)((param_4 + 1U | uVar4) < 0x8000);
+  FUN_000243c0(param_1,param_2,uVar1,0,iVar2,0);
+  return;
+}

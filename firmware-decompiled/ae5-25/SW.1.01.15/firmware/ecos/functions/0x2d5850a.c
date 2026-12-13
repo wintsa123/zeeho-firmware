@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见将 0 写入 iVar2 偏移 0x54 处的操作。
+// 名称：FUN_ram_02d5850a
+// 地址：0x2d5850a
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d5850a(void)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  int unaff_gp;
+
+  iVar3 = *(int *)(unaff_gp + -0x25b4);
+  uVar1 = FUN_ram_02d73ade(0x5c);
+  *(undefined4 *)(iVar3 + 0x38) = uVar1;
+  iVar3 = *(int *)(unaff_gp + -0x25b4);
+  if (*(int *)(iVar3 + 0x38) == 0) {
+    FUN_ram_02e6869e("%s(%d):%s(): error!\n","gcu/gcu_core.c",0xc50,"_DVD_GCU_LoadVMGStruct");
+  }
+  else {
+    FUN_ram_02d10b6c(*(int *)(iVar3 + 0x38),0,0x5c);
+    iVar2 = *(int *)(iVar3 + 0x38);
+    *(undefined4 *)(iVar2 + 0x54) = 0;
+    if (*(int *)(iVar3 + 0x4c) != 0) {
+      *(int *)(iVar2 + 0x54) = *(int *)(iVar3 + 0x4c);
+    }
+    iVar3 = FUN_ram_02d5fd70();
+    if (-1 < iVar3) {
+      return 0;
+    }
+    FUN_ram_02d73b5c(*(undefined4 *)(*(int *)(unaff_gp + -0x25b4) + 0x38));
+    *(undefined4 *)(*(int *)(unaff_gp + -0x25b4) + 0x38) = 0;
+    FUN_ram_02e6869e("Load VMG Failed\n");
+    FUN_ram_02e6869e("%s(%d):%s(): error!\n","gcu/gcu_core.c",0xc63,"_DVD_GCU_LoadVMGStruct");
+    FUN_ram_02d580c4(0,0);
+  }
+  return 0xffffffff;
+}

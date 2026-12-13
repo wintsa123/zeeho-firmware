@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 名称：flockfile
+// 地址：0x41da7664
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+void flockfile(_IO_FILE *param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  bool bVar4;
+  undefined4 in_cr0;
+  undefined4 in_cr13;
+
+  piVar1 = param_1->_lock;
+  iVar3 = coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+  iVar2 = piVar1[2];
+  param_1->_flags2 = param_1->_flags2 | 0x80;
+  if (iVar2 != iVar3 + -0x4c0) {
+    do {
+      ExclusiveAccess(piVar1);
+      bVar4 = *piVar1 == 0;
+      if (!bVar4) goto LAB_41da7696;
+      bVar4 = (bool)hasExclusiveAccess(piVar1);
+    } while (!bVar4);
+    *piVar1 = 1;
+    DataMemoryBarrier(0x1b);
+    bVar4 = true;
+LAB_41da7696:
+    if (!bVar4) {
+      FUN_41dc3328();
+    }
+    piVar1 = param_1->_lock;
+    piVar1[2] = iVar3 + -0x4c0;
+  }
+  piVar1[1] = piVar1[1] + 1;
+  return;
+}

@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x28 处的操作。
+// 名称：FUN_ram_02e5fa5e
+// 地址：0x2e5fa5e
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02e5fa5e(int param_1)
+
+{
+  undefined4 uVar1;
+  char *pcVar2;
+
+  if (*(int *)(param_1 + 0x20) == 0) {
+    uVar1 = FUN_ram_02dc983a(param_1,0x8a);
+    *(undefined4 *)(param_1 + 0x20) = uVar1;
+    FUN_ram_02e6869e("open dsp log file:%s, handle:%d\n",param_1,uVar1);
+    if (-1 < *(int *)(param_1 + 0x20)) {
+      *(undefined4 *)(param_1 + 0x28) = 0;
+      *(undefined4 *)(param_1 + 0x30) = 0;
+      *(undefined4 *)(param_1 + 0x34) = 0;
+      goto LAB_ram_02e5fab6;
+    }
+    pcVar2 = "[FS_Open][Err]create new file failed\n";
+  }
+  else {
+    if (-1 < *(int *)(param_1 + 0x20)) goto LAB_ram_02e5fab6;
+    pcVar2 = "Open file failed\n";
+  }
+  FUN_ram_02e6869e(pcVar2);
+LAB_ram_02e5fab6:
+  return *(undefined4 *)(param_1 + 0x20);
+}

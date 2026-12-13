@@ -1,0 +1,14 @@
+// 功能：功能未能确认；可见对 GOMP_parallel_end 的调用。
+// 名称：GOMP_parallel_loop_nonmonotonic_guided
+// 地址：0x1c060
+// 组件：libgomp.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+void GOMP_parallel_loop_nonmonotonic_guided(code *param_1,undefined4 param_2)
+
+{
+  FUN_0001ac88();
+  (*param_1)(param_2);
+  GOMP_parallel_end();
+  return;
+}

@@ -1,0 +1,164 @@
+// 功能：功能未能确认；可见对 std::string::string、operator_new__ 的调用。
+// 名称：_M_cache
+// 地址：0x273cc0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__moneypunct_cache<wchar_t, false>::_M_cache(std::locale const&) */
+
+void __thiscall
+std::__moneypunct_cache<wchar_t,false>::_M_cache
+          (__moneypunct_cache<wchar_t,false> *this,locale *param_1)
+
+{
+  moneypunct *pmVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  char *pcVar4;
+  wchar_t *pwVar5;
+  wchar_t *pwVar6;
+  wchar_t *pwVar7;
+  ctype *pcVar8;
+  __moneypunct_cache<wchar_t,false> _Var9;
+  allocator aaStack_5c [4];
+  allocator aaStack_58 [4];
+  allocator aaStack_54 [4];
+  int local_50;
+  int local_4c;
+  int local_48;
+  int local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+
+  pmVar1 = use_facet<std::moneypunct<wchar_t,false>>(param_1);
+  if (*(code **)(*(int *)pmVar1 + 8) == moneypunct<wchar_t,false>::do_decimal_point) {
+    uVar2 = *(undefined4 *)(*(int *)(pmVar1 + 8) + 0x14);
+  }
+  else {
+    uVar2 = (**(code **)(*(int *)pmVar1 + 8))();
+  }
+  *(undefined4 *)(this + 0x14) = uVar2;
+  if (*(code **)(*(int *)pmVar1 + 0xc) == moneypunct<wchar_t,false>::do_thousands_sep) {
+    uVar2 = *(undefined4 *)(*(int *)(pmVar1 + 8) + 0x18);
+  }
+  else {
+    uVar2 = (**(code **)(*(int *)pmVar1 + 0xc))(pmVar1);
+  }
+  *(undefined4 *)(this + 0x18) = uVar2;
+  if (*(code **)(*(int *)pmVar1 + 0x20) == moneypunct<wchar_t,false>::do_frac_digits) {
+    uVar2 = *(undefined4 *)(*(int *)(pmVar1 + 8) + 0x34);
+  }
+  else {
+    uVar2 = (**(code **)(*(int *)pmVar1 + 0x20))(pmVar1);
+  }
+  *(undefined4 *)(this + 0x34) = uVar2;
+  if (*(code **)(*(int *)pmVar1 + 0x10) == moneypunct<wchar_t,false>::do_grouping) {
+    std::string::string((string *)&local_50,*(char **)(*(int *)(pmVar1 + 8) + 8),
+                        (allocator *)&local_44);
+  }
+  else {
+    (**(code **)(*(int *)pmVar1 + 0x10))(&local_50,pmVar1);
+  }
+  uVar3 = *(uint *)(local_50 + -0xc);
+  *(uint *)(this + 0xc) = uVar3;
+  pcVar4 = operator_new__(uVar3);
+  std::string::copy((string *)&local_50,pcVar4,*(uint *)(this + 0xc),0);
+  _Var9 = (__moneypunct_cache<wchar_t,false>)0x0;
+  if (*(int *)(this + 0xc) != 0) {
+    if (*pcVar4 < '\x01') {
+      _Var9 = (__moneypunct_cache<wchar_t,false>)0x0;
+    }
+    else {
+      _Var9 = (__moneypunct_cache<wchar_t,false>)0x1;
+    }
+  }
+  this[0x10] = _Var9;
+  if (*(code **)(*(int *)pmVar1 + 0x14) == moneypunct<wchar_t,false>::do_curr_symbol) {
+    std::wstring::wstring
+              ((wstring *)&local_4c,*(wchar_t **)(*(int *)(pmVar1 + 8) + 0x1c),aaStack_5c);
+  }
+  else {
+    (**(code **)(*(int *)pmVar1 + 0x14))(&local_4c,pmVar1);
+  }
+  uVar3 = *(uint *)(local_4c + -0xc);
+  *(uint *)(this + 0x20) = uVar3;
+  if (0x1ffffffe < uVar3) {
+                    /* WARNING: Subroutine does not return */
+    __cxa_throw_bad_array_new_length();
+  }
+  pwVar5 = operator_new__(uVar3 << 2);
+  std::wstring::copy((wstring *)&local_4c,pwVar5,*(uint *)(this + 0x20),0);
+  if (*(code **)(*(int *)pmVar1 + 0x18) == moneypunct<wchar_t,false>::do_positive_sign) {
+    std::wstring::wstring
+              ((wstring *)&local_48,*(wchar_t **)(*(int *)(pmVar1 + 8) + 0x24),aaStack_58);
+  }
+  else {
+    (**(code **)(*(int *)pmVar1 + 0x18))(&local_48,pmVar1);
+  }
+  uVar3 = *(uint *)(local_48 + -0xc);
+  *(uint *)(this + 0x28) = uVar3;
+  if (0x1ffffffe < uVar3) {
+                    /* WARNING: Subroutine does not return */
+    __cxa_throw_bad_array_new_length();
+  }
+  pwVar6 = operator_new__(uVar3 << 2);
+  std::wstring::copy((wstring *)&local_48,pwVar6,*(uint *)(this + 0x28),0);
+  if (*(code **)(*(int *)pmVar1 + 0x1c) == moneypunct<wchar_t,false>::do_negative_sign) {
+    std::wstring::wstring
+              ((wstring *)&local_44,*(wchar_t **)(*(int *)(pmVar1 + 8) + 0x2c),aaStack_54);
+  }
+  else {
+    (**(code **)(*(int *)pmVar1 + 0x1c))(&local_44,pmVar1);
+  }
+  uVar3 = *(uint *)(local_44 + -0xc);
+  *(uint *)(this + 0x30) = uVar3;
+  if (0x1ffffffe < uVar3) {
+                    /* WARNING: Subroutine does not return */
+    __cxa_throw_bad_array_new_length();
+  }
+  pwVar7 = operator_new__(uVar3 << 2);
+  std::wstring::copy((wstring *)&local_44,pwVar7,*(uint *)(this + 0x30),0);
+  if (*(code **)(*(int *)pmVar1 + 0x24) == moneypunct<wchar_t,false>::do_pos_format) {
+    local_3c = *(undefined4 *)(*(int *)(pmVar1 + 8) + 0x38);
+    local_30 = local_3c;
+  }
+  else {
+    local_3c = (**(code **)(*(int *)pmVar1 + 0x24))(pmVar1);
+  }
+  *(undefined4 *)(this + 0x38) = local_3c;
+  local_40 = local_3c;
+  if (*(code **)(*(int *)pmVar1 + 0x28) == moneypunct<wchar_t,false>::do_neg_format) {
+    local_34 = *(undefined4 *)(*(int *)(pmVar1 + 8) + 0x3c);
+    local_2c = local_34;
+  }
+  else {
+    local_34 = (**(code **)(*(int *)pmVar1 + 0x28))(pmVar1);
+  }
+  *(undefined4 *)(this + 0x3c) = local_34;
+  local_38 = local_34;
+  pcVar8 = use_facet<std::ctype<wchar_t>>(param_1);
+  (**(code **)(*(int *)pcVar8 + 0x2c))
+            (pcVar8,money_base::_S_atoms,money_base::_S_atoms + 0xb,this + 0x40);
+  *(char **)(this + 8) = pcVar4;
+  *(wchar_t **)(this + 0x1c) = pwVar5;
+  *(wchar_t **)(this + 0x24) = pwVar6;
+  *(wchar_t **)(this + 0x2c) = pwVar7;
+  this[0x6c] = (__moneypunct_cache<wchar_t,false>)0x1;
+  if ((undefined1 *)(local_44 + -0xc) != std::wstring::_Rep::_S_empty_rep_storage) {
+    FUN_00271578((undefined1 *)(local_44 + -0xc),aaStack_54);
+  }
+  if ((undefined1 *)(local_48 + -0xc) != std::wstring::_Rep::_S_empty_rep_storage) {
+    FUN_00271578((undefined1 *)(local_48 + -0xc),aaStack_54);
+  }
+  if ((undefined1 *)(local_4c + -0xc) != std::wstring::_Rep::_S_empty_rep_storage) {
+    FUN_00271578((undefined1 *)(local_4c + -0xc),aaStack_54);
+  }
+  if ((undefined1 *)(local_50 + -0xc) != std::string::_Rep::_S_empty_rep_storage) {
+    FUN_002716b8((undefined1 *)(local_50 + -0xc),aaStack_54);
+  }
+  return;
+}

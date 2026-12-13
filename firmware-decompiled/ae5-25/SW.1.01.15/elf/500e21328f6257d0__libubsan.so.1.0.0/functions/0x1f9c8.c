@@ -1,0 +1,35 @@
+// 功能：功能未能确认；检查条件 param_3 == 0。
+// 名称：FUN_0001f9c8
+// 地址：0x1f9c8
+// 组件：libubsan.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0001f9c8(int param_1,int param_2,int param_3)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  byte *pbVar3;
+
+  if (param_3 == 0) {
+    return 0;
+  }
+  pbVar3 = (byte *)(param_1 + -1);
+  pbVar2 = (byte *)(param_2 + -1);
+  while( true ) {
+    pbVar3 = pbVar3 + 1;
+    bVar1 = *pbVar3;
+    pbVar2 = pbVar2 + 1;
+    if (bVar1 != *pbVar2) {
+      if (bVar1 < *pbVar2) {
+        return 0xffffffff;
+      }
+      return 1;
+    }
+    if (bVar1 == 0) break;
+    if (pbVar3 == (byte *)(param_3 + -1 + param_1)) {
+      return 0;
+    }
+  }
+  return 0;
+}

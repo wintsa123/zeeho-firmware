@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 std::_Hash_bytes 的调用。
+// 名称：_Hash_bytes
+// 地址：0x1626dc
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void std::_Hash_bytes(void *param_1,uint param_2,uint param_3)
+
+{
+  _Hash_bytes(param_1,param_2,param_3);
+  return;
+}

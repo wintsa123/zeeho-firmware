@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 operator_new 的调用。
+// 名称：FUN_41b4c958
+// 地址：0x41b4c958
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_41b4c958(undefined4 *param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+
+  if (param_1 == (undefined4 *)0x0) {
+    puVar1 = operator_new(8);
+    *puVar1 = 0;
+    puVar1[1] = 0;
+  }
+  else {
+    puVar1 = operator_new(8);
+    uVar2 = param_1[1];
+    *puVar1 = *param_1;
+    puVar1[1] = uVar2;
+  }
+  return puVar1;
+}

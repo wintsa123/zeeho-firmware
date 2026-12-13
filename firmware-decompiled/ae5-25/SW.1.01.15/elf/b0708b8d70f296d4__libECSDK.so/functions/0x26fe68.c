@@ -1,0 +1,43 @@
+// 功能：构造 wifstream 对象。
+// 名称：wifstream
+// 地址：0x26fe68
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wifstream::wifstream(char const*, std::_Ios_Openmode) */
+
+wifstream * __thiscall std::wifstream::wifstream(wifstream *this,undefined4 param_1,uint param_3)
+
+{
+  int iVar1;
+  wios *pwVar2;
+  ios_base *this_00;
+  wfilebuf *this_01;
+
+  this_00 = (ios_base *)(this + 0x94);
+  ios_base::ios_base(this_00);
+  *(undefined4 *)(this + 0x104) = 0;
+  *(undefined4 *)(this + 0x108) = 0;
+  this[0x10c] = (wifstream)0x0;
+  *(undefined4 *)(this + 0x110) = 0;
+  *(undefined4 *)(this + 0x114) = 0;
+  *(undefined4 *)(this + 0x118) = 0;
+  *(undefined4 *)(this + 0x11c) = 0;
+  *(undefined4 *)(this + 4) = 0;
+  *(undefined **)this = &DAT_00327c48;
+  *(undefined **)(this + 0x94) = &DAT_00327c5c;
+  wios::init((wios *)this_00,(wstreambuf *)0x0);
+  this_01 = (wfilebuf *)(this + 8);
+  *(undefined4 *)this = 0x327c80;
+  *(undefined4 *)(this + 0x94) = 0x327c94;
+  wfilebuf::wfilebuf(this_01);
+  wios::init((wios *)this_00,(wstreambuf *)this_01);
+  iVar1 = wfilebuf::open(this_01,param_1,param_3 | 8);
+  pwVar2 = (wios *)(this + *(int *)(*(int *)this + -0xc));
+  if (iVar1 == 0) {
+    wios::clear(pwVar2,*(uint *)(pwVar2 + 0x14) | 4);
+    return this;
+  }
+  wios::clear(pwVar2,0);
+  return this;
+}

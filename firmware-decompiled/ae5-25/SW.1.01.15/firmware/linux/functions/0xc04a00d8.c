@@ -1,0 +1,12 @@
+// 功能：将调用转交给 kmem_cache_free。
+// 名称：__d_free
+// 地址：0xc04a00d8
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void __d_free(int param_1)
+
+{
+  kmem_cache_free(DAT_c08009b0,param_1 + -0x80);
+  return;
+}

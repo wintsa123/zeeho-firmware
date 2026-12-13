@@ -1,0 +1,123 @@
+// 功能：功能未能确认；可见对 putc 的调用。
+// 名称：FUN_00013780
+// 地址：0x13780
+// 组件：djpeg
+// 反编译器：Ghidra 12.2
+
+void FUN_00013780(int *param_1,FILE *param_2,int param_3,int param_4)
+
+{
+  byte *pbVar1;
+  undefined4 *puVar2;
+  int *piVar3;
+  int iVar4;
+  int iVar5;
+
+  piVar3 = (int *)param_1[0x22];
+  if (piVar3 == (int *)0x0) {
+    iVar4 = 0;
+    iVar5 = 0;
+    if (param_4 == 4) {
+      do {
+        putc(iVar4,param_2);
+        putc(iVar4,param_2);
+        iVar5 = iVar4 + 1;
+        putc(iVar4,param_2);
+        putc(0,param_2);
+        iVar4 = iVar5;
+      } while (iVar5 != 0x100);
+    }
+    else {
+      do {
+        putc(iVar5,param_2);
+        putc(iVar5,param_2);
+        iVar4 = iVar5 + 1;
+        putc(iVar5,param_2);
+        iVar5 = iVar4;
+      } while (iVar4 != 0x100);
+    }
+    if (param_3 == 0x100) {
+      return;
+    }
+    iVar4 = 0x100;
+  }
+  else {
+    iVar4 = param_1[0x21];
+    if (param_1[0x1e] == 3) {
+      if (iVar4 < 1) goto LAB_0001394e;
+      iVar5 = 0;
+      if (param_4 == 4) {
+        do {
+          putc((uint)*(byte *)(piVar3[2] + iVar5),param_2);
+          putc((uint)*(byte *)(piVar3[1] + iVar5),param_2);
+          pbVar1 = (byte *)(*piVar3 + iVar5);
+          iVar5 = iVar5 + 1;
+          putc((uint)*pbVar1,param_2);
+          putc(0,param_2);
+        } while (iVar4 != iVar5);
+      }
+      else {
+        do {
+          putc((uint)*(byte *)(piVar3[2] + iVar5),param_2);
+          putc((uint)*(byte *)(piVar3[1] + iVar5),param_2);
+          pbVar1 = (byte *)(*piVar3 + iVar5);
+          iVar5 = iVar5 + 1;
+          putc((uint)*pbVar1,param_2);
+        } while (iVar4 != iVar5);
+      }
+    }
+    else {
+      if (iVar4 < 1) {
+LAB_0001394e:
+        iVar4 = 0;
+        goto LAB_000137f2;
+      }
+      iVar5 = 0;
+      if (param_4 == 4) {
+        do {
+          putc((uint)*(byte *)(*piVar3 + iVar5),param_2);
+          putc((uint)*(byte *)(*piVar3 + iVar5),param_2);
+          pbVar1 = (byte *)(*piVar3 + iVar5);
+          iVar5 = iVar5 + 1;
+          putc((uint)*pbVar1,param_2);
+          putc(0,param_2);
+        } while (iVar4 != iVar5);
+      }
+      else {
+        do {
+          putc((uint)*(byte *)(*piVar3 + iVar5),param_2);
+          putc((uint)*(byte *)(*piVar3 + iVar5),param_2);
+          pbVar1 = (byte *)(*piVar3 + iVar5);
+          iVar5 = iVar5 + 1;
+          putc((uint)*pbVar1,param_2);
+        } while (iVar4 != iVar5);
+      }
+    }
+    if (iVar4 <= param_3) goto LAB_000137f2;
+  }
+  puVar2 = (undefined4 *)*param_1;
+  puVar2[5] = 0x411;
+  puVar2[6] = iVar4;
+  (*(code *)*puVar2)(param_1);
+LAB_000137f2:
+  if (iVar4 < param_3) {
+    if (param_4 == 4) {
+      do {
+        putc(0,param_2);
+        iVar4 = iVar4 + 1;
+        putc(0,param_2);
+        putc(0,param_2);
+        putc(0,param_2);
+      } while (param_3 != iVar4);
+    }
+    else {
+      do {
+        putc(0,param_2);
+        iVar4 = iVar4 + 1;
+        putc(0,param_2);
+        putc(0,param_2);
+      } while (param_3 != iVar4);
+    }
+  }
+  return;
+}

@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_OCTET_STRING_new 的调用。
+// 名称：PKCS7_stream
+// 地址：0x12e690
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+int PKCS7_stream(uchar ***boundary,PKCS7 *p7)
+
+{
+  int iVar1;
+  ASN1_OCTET_STRING *pAVar2;
+
+  iVar1 = OBJ_obj2nid(p7->type);
+  switch(iVar1) {
+  case 0x15:
+    pAVar2 = (p7->d).data;
+    break;
+  case 0x16:
+    pAVar2 = (((p7->d).sign)->contents->d).data;
+    break;
+  case 0x17:
+    pAVar2 = (ASN1_OCTET_STRING *)(((p7->d).sign)->cert->stack).sorted;
+    if (pAVar2 != (ASN1_OCTET_STRING *)0x0) goto LAB_0012e6b4;
+    pAVar2 = ASN1_OCTET_STRING_new();
+    ((p7->d).enveloped)->enc_data->enc_data = pAVar2;
+    break;
+  case 0x18:
+    pAVar2 = (ASN1_OCTET_STRING *)((p7->d).sign)->contents->state;
+    if (pAVar2 != (ASN1_OCTET_STRING *)0x0) goto LAB_0012e6b4;
+    pAVar2 = ASN1_OCTET_STRING_new();
+    ((p7->d).enveloped[1].enc_data)->enc_data = pAVar2;
+    break;
+  default:
+    return 0;
+  }
+  if (pAVar2 == (ASN1_OCTET_STRING *)0x0) {
+    return 0;
+  }
+LAB_0012e6b4:
+  pAVar2->flags = pAVar2->flags | 0x10;
+  *boundary = &pAVar2->data;
+  return 1;
+}

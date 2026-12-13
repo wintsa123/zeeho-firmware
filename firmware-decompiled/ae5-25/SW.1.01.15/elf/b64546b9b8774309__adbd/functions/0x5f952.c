@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：FUN_0005f952
+// 地址：0x5f952
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0005f952(int *param_1,undefined4 param_2)
+
+{
+  void *__dest;
+  uint uVar1;
+  int iVar2;
+
+  if (param_1[1] == param_1[2]) {
+    if (param_1[2] == 0) {
+      uVar1 = 0x20;
+    }
+    else {
+      uVar1 = (uint)(param_1[2] * 3) >> 1;
+    }
+    __dest = (void *)FUN_00029df8(uVar1 << 2,"bn_ctx.c",0x151);
+    if (__dest == (void *)0x0) {
+      return 0;
+    }
+    if (param_1[1] != 0) {
+      memcpy(__dest,(void *)*param_1,param_1[1] << 2);
+    }
+    if (param_1[2] != 0) {
+      FUN_0002a054(*param_1);
+    }
+    *param_1 = (int)__dest;
+    param_1[2] = uVar1;
+  }
+  iVar2 = param_1[1];
+  param_1[1] = iVar2 + 1;
+  *(undefined4 *)(iVar2 * 4 + *param_1) = param_2;
+  return 1;
+}

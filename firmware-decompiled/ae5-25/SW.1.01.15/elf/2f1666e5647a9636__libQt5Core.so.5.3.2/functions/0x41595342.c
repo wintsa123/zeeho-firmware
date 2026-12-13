@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 QMapDataBase::createData、QMapDataBase::recalcMostLeftNode 的调用。
+// 名称：FUN_41595342
+// 地址：0x41595342
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41595342(int *param_1)
+
+{
+  QMapDataBase *this;
+  uint *puVar1;
+  int iVar2;
+  uint uVar3;
+
+  if (*(uint *)*param_1 < 2) {
+    return;
+  }
+  this = (QMapDataBase *)QMapDataBase::createData();
+  if (*(int *)(*param_1 + 0xc) != 0) {
+    puVar1 = (uint *)FUN_415952d2(*(int *)(*param_1 + 0xc),this);
+    uVar3 = *puVar1;
+    *(uint **)(this + 0xc) = puVar1;
+    *puVar1 = uVar3 & 3 | (uint)(this + 8);
+  }
+  iVar2 = FUN_414d5546(*param_1);
+  if (iVar2 == 0) {
+    FUN_41595066(*param_1);
+  }
+  *param_1 = (int)this;
+  QMapDataBase::recalcMostLeftNode(this);
+  return;
+}

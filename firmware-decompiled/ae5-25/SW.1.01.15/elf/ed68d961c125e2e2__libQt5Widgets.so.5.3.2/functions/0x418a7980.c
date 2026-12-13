@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 VectorSignedToFloat、QPainter::drawPixmap 的调用。
+// 名称：FUN_418a7980
+// 地址：0x418a7980
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_418a7980(QPointF *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  uint in_fpscr;
+  undefined4 local_10;
+  undefined4 local_c;
+  undefined4 uStack_8;
+
+  local_10 = VectorSignedToFloat(param_2,(byte)(in_fpscr >> 0x16) & 3);
+  local_c = VectorSignedToFloat(param_3,(byte)(in_fpscr >> 0x16) & 3);
+  uStack_8 = param_3;
+  QPainter::drawPixmap(param_1,(QPixmap *)&local_10);
+  return;
+}

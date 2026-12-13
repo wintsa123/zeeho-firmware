@@ -1,0 +1,26 @@
+// 功能：功能未能确认；函数体调用了 FUN_00019bac。
+// 名称：FUN_00019cf8
+// 地址：0x19cf8
+// 组件：libopus.so.0.5.3
+// 反编译器：Ghidra 12.2
+
+bool FUN_00019cf8(int param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  bool bVar4;
+
+  uVar2 = *(uint *)(param_1 + 0x20);
+  uVar1 = *(uint *)(param_1 + 0x1c) >> (param_2 & 0xff);
+  bVar4 = uVar1 <= uVar2;
+  if (bVar4) {
+    iVar3 = uVar2 - uVar1;
+    uVar1 = *(uint *)(param_1 + 0x1c) - uVar1;
+    *(int *)(param_1 + 0x20) = iVar3;
+  }
+  *(uint *)(param_1 + 0x1c) = uVar1;
+  FUN_00019bac();
+  return !bVar4;
+}

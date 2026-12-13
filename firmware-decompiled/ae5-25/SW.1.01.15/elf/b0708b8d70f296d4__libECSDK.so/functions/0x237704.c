@@ -1,0 +1,32 @@
+// 功能：析构 locale 对象。
+// 名称：~locale
+// 地址：0x237704
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x00237732) */
+/* std::locale::~locale() */
+
+locale * __thiscall std::locale::~locale(locale *this)
+
+{
+  bool bVar1;
+  int iVar2;
+  _Impl *this_00;
+
+  this_00 = *(_Impl **)this;
+  DataMemoryBarrier(0x1b);
+  do {
+    ExclusiveAccess(this_00);
+    iVar2 = *(int *)this_00;
+    bVar1 = (bool)hasExclusiveAccess(this_00);
+  } while (!bVar1);
+  *(int *)this_00 = iVar2 + -1;
+  DataMemoryBarrier(0x1b);
+  if (iVar2 == 1) {
+    _Impl::~_Impl(this_00);
+    operator_delete(this_00);
+    return this;
+  }
+  return this;
+}

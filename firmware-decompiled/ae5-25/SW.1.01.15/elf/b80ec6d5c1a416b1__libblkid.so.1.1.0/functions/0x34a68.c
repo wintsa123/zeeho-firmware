@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见对 __xstat64、getpid 的调用。
+// 名称：FUN_00034a68
+// 地址：0x34a68
+// 组件：libblkid.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+int FUN_00034a68(int param_1,stat64 *param_2,char *param_3)
+
+{
+  FILE *pFVar1;
+  int __fildes;
+  int *piVar2;
+  __pid_t _Var3;
+  int iVar4;
+  int local_1c;
+
+  if (param_1 == 0) {
+    __fildes = __xstat64(3,param_3,param_2);
+    pFVar1 = stderr;
+    if (DAT_0004f8a8 << 0x1d < 0) {
+      _Var3 = getpid();
+      fprintf(pFVar1,"%d: %s: %8s: ",_Var3,"ulpath","CXT");
+      FUN_0003419c("stat \'%s\' [no context, rc=%d]",param_3,__fildes);
+    }
+  }
+  else {
+    __fildes = FUN_00034574();
+    if (-1 < __fildes) {
+      if (*param_3 == '/') {
+        param_3 = param_3 + 1;
+      }
+      local_1c = __fildes;
+      __fildes = __fxstatat64(3,__fildes,param_3,param_2,0);
+      if ((((__fildes != 0) && (piVar2 = __errno_location(), *piVar2 == 2)) &&
+          (*(code **)(param_1 + 0x1018) != (code *)0x0)) &&
+         (iVar4 = (**(code **)(param_1 + 0x1018))(param_1,param_3,&local_1c), iVar4 == 0)) {
+        __fildes = __fxstatat64(3,local_1c,param_3,param_2,0);
+      }
+      pFVar1 = stderr;
+      if (DAT_0004f8a8 << 0x1d < 0) {
+        _Var3 = getpid();
+        fprintf(pFVar1,"%d: %s: %8s: ",_Var3,"ulpath","CXT");
+        FUN_00034140(param_1,"stat \'%s\' [rc=%d]",param_3,__fildes);
+        return __fildes;
+      }
+    }
+  }
+  return __fildes;
+}

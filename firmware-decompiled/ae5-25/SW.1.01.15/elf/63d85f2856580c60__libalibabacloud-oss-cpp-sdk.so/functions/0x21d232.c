@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 std::thread::_State::_State 的调用。
+// 名称：FUN_0021d232
+// 地址：0x21d232
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+_State * FUN_0021d232(_State *param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+
+  std::thread::_State::_State(param_1);
+  *(undefined ***)param_1 = &PTR_FUN_0021dd3c_1_00272308;
+  uVar1 = FUN_0021d1fc(param_2);
+  FUN_0021d212(param_1 + 4,uVar1);
+  return param_1;
+}

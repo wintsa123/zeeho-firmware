@@ -1,0 +1,31 @@
+// 功能：功能未能确认。
+// 名称：png_get_iCCP
+// 地址：0x42058784
+// 组件：libpng16.so.16.37.0
+// 反编译器：Ghidra 12.2
+
+undefined4
+png_get_iCCP(int param_1,int param_2,undefined4 *param_3,undefined4 *param_4,undefined4 *param_5,
+            int *param_6)
+
+{
+  undefined4 uVar1;
+  byte *pbVar2;
+
+  uVar1 = 0;
+  if (((param_1 != 0 && param_2 != 0) && (uVar1 = 0, (*(uint *)(param_2 + 8) & 0x1000) != 0)) &&
+     (uVar1 = 0,
+     param_6 != (int *)0x0 && (param_3 != (undefined4 *)0x0 && param_5 != (undefined4 *)0x0))) {
+    pbVar2 = *(byte **)(param_2 + 0x78);
+    *param_3 = *(undefined4 *)(param_2 + 0x74);
+    *param_5 = pbVar2;
+    uVar1 = 0x1000;
+    *param_6 = (uint)pbVar2[1] * 0x10000 + (uint)*pbVar2 * 0x1000000 + (uint)pbVar2[3] +
+               (uint)pbVar2[2] * 0x100;
+    if (param_4 != (undefined4 *)0x0) {
+      uVar1 = 0x1000;
+      *param_4 = 0;
+    }
+  }
+  return uVar1;
+}

@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x150 处的操作。
+// 名称：FUN_ram_02e09ee4
+// 地址：0x2e09ee4
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02e09ee4(int param_1,uint *param_2)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  undefined4 *in_a5;
+  undefined4 *in_stack_00000000;
+  undefined4 *in_stack_00000004;
+
+  *in_stack_00000000 = 6;
+  if ((*(char *)(param_1 + 0xc9) == '\0') && (2 < *param_2)) {
+    return 8;
+  }
+  uVar2 = 2;
+  if (*(char *)(param_1 + 200) == '\0') {
+    uVar2 = 0;
+  }
+  *(undefined4 *)(param_1 + 0x150) = 0;
+  uVar1 = *param_2;
+  if (uVar1 != 8) {
+    if (uVar1 < 9) {
+      if (uVar1 == 2) {
+        *in_stack_00000000 = 0;
+        *in_stack_00000004 = 0x10000001;
+        *in_a5 = uVar2;
+        return 0;
+      }
+      if (uVar1 != 4) {
+        return 0;
+      }
+    }
+    else if ((uVar1 != 0x10) && (uVar1 != 0x20)) {
+      return 0;
+    }
+  }
+  *in_stack_00000004 = 0;
+  *in_a5 = 2;
+  return 0;
+}

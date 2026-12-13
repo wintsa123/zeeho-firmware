@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 printk、rtw_sdio_set_irq_thd 的调用。
+// 名称：sd_sync_int_hdl
+// 地址：0x6b3a4
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void sd_sync_int_hdl(int param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_88 [128];
+
+  iVar1 = *(int *)(param_1 + 0x54);
+  if (*(int *)(iVar1 + 0xf8) == 0) {
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: %s primary adapter == NULL\n",&_LC0,&_LC0,"sd_sync_int_hdl");
+    }
+  }
+  else {
+    rtw_sdio_set_irq_thd(iVar1,*(undefined4 *)(((uint)(auStack_88 + 0x80) & 0xffffe000) + 0xc));
+    sd_int_hdl(*(undefined4 *)(iVar1 + 0xf8));
+    rtw_sdio_set_irq_thd(iVar1,0);
+  }
+  return;
+}

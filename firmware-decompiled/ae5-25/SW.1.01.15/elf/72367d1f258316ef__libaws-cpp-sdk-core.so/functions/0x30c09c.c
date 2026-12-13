@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 __gnu_cxx::__normal_iterator::base 的调用。
+// 名称：base
+// 地址：0x30c09c
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>::base
+          (__normal_iterator<char_const*,std::__cxx11::string> *this)
+
+{
+  base(this);
+  return;
+}

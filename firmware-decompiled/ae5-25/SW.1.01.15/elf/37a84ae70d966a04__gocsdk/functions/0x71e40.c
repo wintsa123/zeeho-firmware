@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见刷新流缓冲区的操作。
+// 名称：FUN_00071e40
+// 地址：0x71e40
+// 组件：gocsdk
+// 反编译器：Ghidra 12.2
+
+int FUN_00071e40(int param_1)
+
+{
+  int iVar1;
+
+  if (*(FILE **)(param_1 + 0xc) == (FILE *)0x0) {
+    return -1;
+  }
+  iVar1 = fflush(*(FILE **)(param_1 + 0xc));
+  return iVar1;
+}

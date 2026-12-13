@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 android::RefBase::weakref_type::attemptIncStrong 的调用。
+// 名称：FUN_00019112
+// 地址：0x19112
+// 组件：device_server
+// 反编译器：Ghidra 12.2
+
+int * FUN_00019112(int *param_1,int *param_2)
+
+{
+  int iVar1;
+
+  *param_1 = 0;
+  if ((*param_2 != 0) &&
+     (iVar1 = android::RefBase::weakref_type::attemptIncStrong((void *)param_2[1]), iVar1 != 0)) {
+    *param_1 = *param_2;
+  }
+  return param_1;
+}

@@ -1,0 +1,128 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：FUN_002a0c8c
+// 地址：0x2a0c8c
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_002a0c8c(int param_1,undefined4 *param_2,void *param_3,void *param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 *puVar4;
+  int iVar5;
+  undefined4 *__src;
+  undefined4 *puVar6;
+
+  __src = param_2 + 0x300;
+  memcpy(param_2,param_3,0xc00);
+  memcpy((void *)((int)param_3 + 0xc00),__src,0x400);
+  uVar1 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  uVar2 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  uVar3 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  puVar6 = param_2 + 0x100;
+  puVar4 = param_2 + 0x200;
+  *param_2 = 0;
+  param_2[1] = uVar1;
+  param_2[2] = uVar2;
+  param_2[3] = uVar3;
+  param_2[4] = 0;
+  param_2[5] = uVar1;
+  param_2[6] = uVar2;
+  param_2[7] = uVar3;
+  param_2[8] = 0;
+  param_2[9] = uVar1;
+  param_2[10] = uVar2;
+  param_2[0xb] = uVar3;
+  param_2[0xc] = 0;
+  param_2[0xd] = uVar1;
+  param_2[0xe] = uVar2;
+  param_2[0xf] = uVar3;
+  param_2[0xfc] = 0;
+  param_2[0xfd] = uVar1;
+  param_2[0xfe] = uVar2;
+  param_2[0xff] = uVar3;
+  *puVar6 = 0;
+  param_2[0x101] = uVar1;
+  param_2[0x102] = uVar2;
+  param_2[0x103] = uVar3;
+  param_2[0x104] = 0;
+  param_2[0x105] = uVar1;
+  param_2[0x106] = uVar2;
+  param_2[0x107] = uVar3;
+  param_2[0x108] = 0;
+  param_2[0x109] = uVar1;
+  param_2[0x10a] = uVar2;
+  param_2[0x10b] = uVar3;
+  param_2[0x10c] = 0;
+  param_2[0x10d] = uVar1;
+  param_2[0x10e] = uVar2;
+  param_2[0x10f] = uVar3;
+  param_2[0x1fc] = 0;
+  param_2[0x1fd] = uVar1;
+  param_2[0x1fe] = uVar2;
+  param_2[0x1ff] = uVar3;
+  *puVar4 = 0;
+  param_2[0x201] = uVar1;
+  param_2[0x202] = uVar2;
+  param_2[0x203] = uVar3;
+  param_2[0x204] = 0;
+  param_2[0x205] = uVar1;
+  param_2[0x206] = uVar2;
+  param_2[0x207] = uVar3;
+  param_2[0x208] = 0;
+  param_2[0x209] = uVar1;
+  param_2[0x20a] = uVar2;
+  param_2[0x20b] = uVar3;
+  param_2[0x20b] = 0;
+  param_2[0x20c] = uVar1;
+  param_2[0x2f9] = 0;
+  param_2[0x2fa] = uVar1;
+  param_2[0x2fb] = uVar2;
+  param_2[0x2fc] = uVar3;
+  iVar5 = param_1 + 0x108;
+  param_2[0x2fc] = 0;
+  param_2[0x2fd] = uVar1;
+  param_2[0x2fe] = uVar2;
+  param_2[0x2ff] = uVar3;
+  *__src = 0;
+  param_2[0x301] = uVar1;
+  param_2[0x302] = uVar2;
+  param_2[0x303] = uVar3;
+  param_2[0x304] = 0;
+  param_2[0x305] = uVar1;
+  param_2[0x306] = uVar2;
+  param_2[0x307] = uVar3;
+  param_2[0x308] = 0;
+  param_2[0x309] = uVar1;
+  param_2[0x30a] = uVar2;
+  param_2[0x30b] = uVar3;
+  param_2[0x30b] = 0;
+  param_2[0x30c] = uVar1;
+  param_2[0x30d] = uVar2;
+  param_2[0x30e] = uVar3;
+  param_2[0x3fb] = 0;
+  param_2[0x3fc] = uVar1;
+  param_2[0x3fd] = uVar2;
+  param_2[0x3fe] = uVar3;
+  param_2[0x3fe] = 0;
+  param_2[0x3ff] = uVar1;
+  (**(code **)(param_1 + 0x128))(iVar5,param_2);
+  (**(code **)(param_1 + 0x128))(iVar5,puVar6);
+  (**(code **)(param_1 + 0x128))(iVar5,puVar4);
+  (**(code **)(param_1 + 0x128))(iVar5,__src);
+  (**(code **)(param_1 + 300))(iVar5,param_2);
+  (**(code **)(param_1 + 300))(iVar5,puVar6);
+  (**(code **)(param_1 + 300))(iVar5,puVar4);
+  (**(code **)(param_1 + 300))(iVar5,__src);
+  FUN_0029eff4(param_2,puVar6,puVar4,__src,param_4,0x400,1);
+  (**(code **)(param_1 + 0x1a8))(param_1 + 0x188,param_4);
+  (**(code **)(param_1 + 0x1ac))(param_1 + 0x188,param_4);
+  FUN_002a0914(param_3,param_4,0x400,0x10,4,&PTR_DAT_005b4998);
+  FUN_002a0914((int)param_3 + 0x400,param_4,0x400,0x10,4,&PTR_DAT_005b4948);
+  FUN_002a0914((int)param_3 + 0x800,param_4,0x400,0xd,7,&PTR_DAT_005b48f8);
+  FUN_002a0914((void *)((int)param_3 + 0xc00),param_4,0x400,0xf,5,&PTR_DAT_005b48a8);
+  memcpy(param_2,param_4,0x1000);
+  return;
+}

@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 snprintf、readlink 的调用。
+// 名称：FUN_00057f74
+// 地址：0x57f74
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00057f74(undefined4 param_1,char *param_2)
+
+{
+  uint uVar1;
+  char *pcVar2;
+  char acStack_110 [128];
+  char acStack_90 [132];
+
+  snprintf(acStack_110,0x80,"/sys/class/net/%s/master",param_2);
+  uVar1 = readlink(acStack_110,acStack_90,0x80);
+  if (uVar1 < 0x80) {
+    acStack_90[uVar1] = '\0';
+    pcVar2 = strrchr(acStack_90,0x2f);
+    if (pcVar2 != (char *)0x0) {
+      FUN_000342de(param_1,pcVar2 + 1,0x10);
+      return 0;
+    }
+  }
+  return 0xffffffff;
+}

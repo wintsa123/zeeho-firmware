@@ -1,0 +1,26 @@
+// 功能：从输入缓冲区逐字段反序列化 DM_HCI_CHANGE_LOCAL_NAME_REQ_T 消息。
+// 名称：DM_HCI_CHANGE_LOCAL_NAME_REQ_TDes
+// 地址：0x21936c
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void * DM_HCI_CHANGE_LOCAL_NAME_REQ_TDes(undefined4 param_1)
+
+{
+  void *pvVar1;
+  undefined4 local_20;
+  int local_1c;
+
+  local_20 = 0;
+  local_1c = __stack_chk_guard;
+  pvVar1 = (void *)CsrPmemAlloc(0x24);
+  pvVar1 = memset(pvVar1,0,0x24);
+  CsrUint16Des(pvVar1,param_1,&local_20);
+  CsrUint8Des((int)pvVar1 + 2,param_1,&local_20);
+  namePartDeserialise(param_1,&local_20,(int)pvVar1 + 4);
+  if (local_1c != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return pvVar1;
+}

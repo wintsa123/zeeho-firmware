@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：DVDVR_Set_VideoAspectRatio
+// 地址：0x376c0
+// 组件：libdiscplayer_service.so
+// 反编译器：Ghidra 12.2
+
+/* spdiscplayer::DiscPlayer::DVDVR_Set_VideoAspectRatio(unsigned short) */
+
+void __thiscall
+spdiscplayer::DiscPlayer::DVDVR_Set_VideoAspectRatio(DiscPlayer *this,ushort param_1)
+
+{
+  (*(code *)&LAB_00028a50)(param_1);
+  return;
+}

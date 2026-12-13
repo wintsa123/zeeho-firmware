@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 名称：FUN_00020e90
+// 地址：0x20e90
+// 组件：libcurl.so
+// 反编译器：Ghidra 12.2
+
+char * FUN_00020e90(char *param_1,char param_2,int param_3)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+
+  if (param_3 == 0) {
+    return (char *)0x0;
+  }
+  pcVar1 = param_1 + (param_3 - 1U);
+  if (!CARRY4((uint)param_1,param_3 - 1U)) {
+    do {
+      pcVar2 = pcVar1 + -1;
+      if (*pcVar1 == param_2) {
+        return pcVar1;
+      }
+      pcVar1 = pcVar2;
+    } while (param_1 <= pcVar2);
+  }
+  return (char *)0x0;
+}

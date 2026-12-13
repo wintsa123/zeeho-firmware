@@ -1,0 +1,2234 @@
+[
+  {
+    "address": "0x34f000",
+    "name": "allocator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::allocator<char>::allocator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f004",
+    "name": "ostringstream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::ostringstream::ostringstream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f008",
+    "name": "DateTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::DateTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f00c",
+    "name": "c_str",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::c_str",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f010",
+    "name": "GeneratePresignedUrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSClient::GeneratePresignedUrl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f014",
+    "name": "swap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__exception_ptr::exception_ptr::swap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f018",
+    "name": "_Rb_tree_increment",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f01c",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ostream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f020",
+    "name": "Trim[abi:cxx11]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::StringUtils::Trim[abi:cxx11]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f024",
+    "name": "PresignRequest",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSAuthV4Signer::PresignRequest",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f028",
+    "name": "SetQueryString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::AWSEndpoint::SetQueryString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f02c",
+    "name": "ByteCursorFromArray",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Crt::ByteCursorFromArray",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f030",
+    "name": "HashString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::HashingUtils::HashString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f034",
+    "name": "RetrieveOverflow[abi:cxx11]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::EnumParseOverflowContainer::RetrieveOverflow[abi:cxx11]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f038",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::GenericClientConfiguration<true>::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f03c",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f040",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f044",
+    "name": "SetAttributeValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::SetAttributeValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f048",
+    "name": "DecodeEscapedXmlText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::DecodeEscapedXmlText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f050",
+    "name": "~stringstream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::stringstream::~stringstream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f054",
+    "name": "Base64Encode[abi:cxx11]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::HashingUtils::Base64Encode[abi:cxx11]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f058",
+    "name": "MakeRequest",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSXMLClient::MakeRequest",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f05c",
+    "name": "IsNull",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::IsNull",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f060",
+    "name": "ConvertToString[abi:cxx11]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::ConvertToString[abi:cxx11]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f068",
+    "name": "Base64Decode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::HashingUtils::Base64Decode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f06c",
+    "name": "XmlDocument",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::XmlDocument",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f070",
+    "name": "seekg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::istream::seekg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f074",
+    "name": "~JsonValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Json::JsonValue::~JsonValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f078",
+    "name": "str",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::stringstream::str",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f07c",
+    "name": "MakeRequestWithEventStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSXMLClient::MakeRequestWithEventStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f080",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f084",
+    "name": "GetRootElement",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::GetRootElement",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f090",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ostream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f098",
+    "name": "empty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::empty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f09c",
+    "name": "_M_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0a0",
+    "name": "_M_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0a4",
+    "name": "ResponseStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Stream::ResponseStream::ResponseStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0a8",
+    "name": "SetBooleanParameter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::BuiltInParameters::SetBooleanParameter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0ac",
+    "name": "GenericClientConfiguration",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::GenericClientConfiguration<true>::GenericClientConfiguration",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0b0",
+    "name": "GetLogSystem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Logging::GetLogSystem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0b4",
+    "name": "UnlockReader",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Threading::ReaderWriterLock::UnlockReader",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0bc",
+    "name": "__assert_fail",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__assert_fail",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0c0",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ostream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0c4",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0c8",
+    "name": "SetText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::SetText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0cc",
+    "name": "~future_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::future_error::~future_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0d0",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0d4",
+    "name": "terminate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::terminate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0d8",
+    "name": "AmazonWebServiceRequest",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::AmazonWebServiceRequest::AmazonWebServiceRequest",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0dc",
+    "name": "DateTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::DateTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0e0",
+    "name": "_Rb_tree_insert_and_rebalance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0e4",
+    "name": "_M_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0e8",
+    "name": "JsonValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Json::JsonValue::JsonValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0f0",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0f4",
+    "name": "~condition_variable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::condition_variable::~condition_variable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f0f8",
+    "name": "CreateFromXmlString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::CreateFromXmlString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f100",
+    "name": "AddQueryStringParameter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Http::URI::AddQueryStringParameter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f104",
+    "name": "AddSigner",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Auth::DefaultAuthSignerProvider::AddSigner",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f108",
+    "name": "Free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f10c",
+    "name": "ConvertToBool",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::StringUtils::ConvertToBool",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f110",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f114",
+    "name": "operator[]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator[]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f118",
+    "name": "XmlNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::XmlNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f11c",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f120",
+    "name": "__throw_system_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_system_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f128",
+    "name": "operator>",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::operator>",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f12c",
+    "name": "GetAdditionalCustomHeaders[abi:cxx11]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::AmazonWebServiceRequest::GetAdditionalCustomHeaders[abi:cxx11]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f134",
+    "name": "_M_local_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_local_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f138",
+    "name": "GenericClientConfiguration",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::GenericClientConfiguration<true>::GenericClientConfiguration",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f140",
+    "name": "JsonValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Json::JsonValue::JsonValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f144",
+    "name": "str",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::stringstream::str",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f148",
+    "name": "GetText[abi:cxx11]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::GetText[abi:cxx11]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f14c",
+    "name": "Reset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Event::EventStreamDecoder::Reset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f150",
+    "name": "FindErrorByName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSErrorMarshaller::FindErrorByName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f15c",
+    "name": "pthread_mutex_lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f160",
+    "name": "XmlDocument",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::XmlDocument",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f168",
+    "name": "Reset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Event::Message::Reset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f16c",
+    "name": "Split",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::StringUtils::Split",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f170",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Json::JsonValue::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f178",
+    "name": "BuildHttpRequest",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSClient::BuildHttpRequest",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f17c",
+    "name": "CalculateMD5",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::HashingUtils::CalculateMD5",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f180",
+    "name": "_Rb_tree_increment",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f184",
+    "name": "Reload",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Auth::AWSCredentialsProvider::Reload",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f190",
+    "name": "__throw_bad_function_call",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_bad_function_call",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f194",
+    "name": "WriteEventPayload",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Event::Message::WriteEventPayload",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f198",
+    "name": "URI",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Http::URI::URI",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1a0",
+    "name": "ServiceRequireUnsignedPayload",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSAuthV4Signer::ServiceRequireUnsignedPayload",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1a4",
+    "name": "__aeabi_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1a8",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1ac",
+    "name": "memmove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memmove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1b0",
+    "name": "__aeabi_l2d",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_l2d",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1b4",
+    "name": "GetNameForEventHeaderType[abi:cxx11]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Event::EventHeaderValue::GetNameForEventHeaderType[abi:cxx11]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1bc",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1c0",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Stream::ResponseStream::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1c4",
+    "name": "~string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::~string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1c8",
+    "name": "GetAllParameters",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::ClientContextParameters::GetAllParameters",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1d0",
+    "name": "LockReader",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Threading::ReaderWriterLock::LockReader",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1d8",
+    "name": "_Result_base",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__future_base::_Result_base::_Result_base",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1dc",
+    "name": "OverrideEndpoint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::BuiltInParameters::OverrideEndpoint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1e0",
+    "name": "ToGmtString[abi:cxx11]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::ToGmtString[abi:cxx11]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1e4",
+    "name": "GetPartitionsBlob",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::AWSPartitions::GetPartitionsBlob",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1e8",
+    "name": "_Rb_tree_rebalance_for_erase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_rebalance_for_erase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1ec",
+    "name": "XmlDocument",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::XmlDocument",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1f0",
+    "name": "~RAIICounter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::RAIICounter::~RAIICounter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1f4",
+    "name": "__throw_future_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_future_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1f8",
+    "name": "RuleEngine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Crt::Endpoints::RuleEngine::RuleEngine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f1fc",
+    "name": "~ResponseStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Stream::ResponseStream::~ResponseStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f200",
+    "name": "WasParseSuccessful",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::WasParseSuccessful",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f204",
+    "name": "join",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::thread::join",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f208",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f20c",
+    "name": "PresignRequest",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSAuthV4Signer::PresignRequest",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f210",
+    "name": "operator.cast.to.string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::UUID::operator.cast.to.string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f218",
+    "name": "now",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::chrono::_V2::system_clock::now",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f224",
+    "name": "MakeRequestWithUnparsedResponse",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSClient::MakeRequestWithUnparsedResponse",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f228",
+    "name": "URI",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Http::URI::URI",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f22c",
+    "name": "URI",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Http::URI::URI",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f230",
+    "name": "FindErrorByHttpResponseCode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSErrorMarshaller::FindErrorByHttpResponseCode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f234",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f240",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f244",
+    "name": "RegisterComponent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::ComponentRegistry::RegisterComponent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f24c",
+    "name": "_M_start_thread",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::thread::_M_start_thread",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f250",
+    "name": "ComputeSignerRegion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Region::ComputeSignerRegion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f254",
+    "name": "DateTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::DateTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f258",
+    "name": "Marshall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::XmlErrorMarshaller::Marshall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f25c",
+    "name": "__throw_logic_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_logic_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f260",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ostream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f264",
+    "name": "tellg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::istream::tellg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f268",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f26c",
+    "name": "pthread_once",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_once",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f270",
+    "name": "UnlockWriter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Threading::ReaderWriterLock::UnlockWriter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f274",
+    "name": "~ostringstream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::ostringstream::~ostringstream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f278",
+    "name": "LockWriter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Threading::ReaderWriterLock::LockWriter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f27c",
+    "name": "_M_futex_notify_all",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__atomic_futex_unsigned_base::_M_futex_notify_all",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f280",
+    "name": "~_Result_base",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__future_base::_Result_base::~_Result_base",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f284",
+    "name": "~allocator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::allocator<char>::~allocator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f288",
+    "name": "__throw_length_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_length_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f28c",
+    "name": "operator-",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::operator-",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f290",
+    "name": "logic_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::logic_error::logic_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f298",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f29c",
+    "name": "HasChildren",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::HasChildren",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2a0",
+    "name": "~EventStreamDecoder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Event::EventStreamDecoder::~EventStreamDecoder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2a4",
+    "name": "GetParameter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::ClientContextParameters::GetParameter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2a8",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2ac",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2bc",
+    "name": "stringstream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::stringstream::stringstream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2c0",
+    "name": "future_category",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::future_category",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2c4",
+    "name": "MakeRequest",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSXMLClient::MakeRequest",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2c8",
+    "name": "GenericClientConfiguration",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::GenericClientConfiguration<true>::GenericClientConfiguration",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2cc",
+    "name": "DefaultAuthSignerProvider",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Auth::DefaultAuthSignerProvider::DefaultAuthSignerProvider",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2d0",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2d4",
+    "name": "operator+",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::operator+",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2d8",
+    "name": "AccessAttributes",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::AWSEndpoint::AccessAttributes",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2dc",
+    "name": "_M_capacity",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_capacity",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2e0",
+    "name": "_Rb_tree_decrement",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2e4",
+    "name": "StoreOverflow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::EnumParseOverflowContainer::StoreOverflow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2e8",
+    "name": "~RuleEngine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Crt::Endpoints::RuleEngine::~RuleEngine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2ec",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2f4",
+    "name": "RAIICounter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::RAIICounter::RAIICounter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2f8",
+    "name": "~Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ios_base::Init::~Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f2fc",
+    "name": "IsTimeToRefresh",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Auth::AWSCredentialsProvider::IsTimeToRefresh",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f300",
+    "name": "substr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::substr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f304",
+    "name": "compare",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::compare",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f30c",
+    "name": "Malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f310",
+    "name": "__pthread_key_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__pthread_key_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f314",
+    "name": "GenericClientConfiguration",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::GenericClientConfiguration<true>::GenericClientConfiguration",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f318",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ostream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f31c",
+    "name": "EventStreamDecoder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Event::EventStreamDecoder::EventStreamDecoder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f320",
+    "name": "compare",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::compare",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f324",
+    "name": "~XmlDocument",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::~XmlDocument",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f328",
+    "name": "GetAllParameters",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::BuiltInParameters::GetAllParameters",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f32c",
+    "name": "ResolveEndpointDefaultImpl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::ResolveEndpointDefaultImpl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f330",
+    "name": "DeRegisterComponent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::ComponentRegistry::DeRegisterComponent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f334",
+    "name": "AddQueryStringParameter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Http::URI::AddQueryStringParameter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f338",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f33c",
+    "name": "Now",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::Now",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f340",
+    "name": "JsonValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Json::JsonValue::JsonValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f344",
+    "name": "notify_all",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::condition_variable::notify_all",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f348",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::type_info::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f34c",
+    "name": "SetFromClientConfiguration",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::BuiltInParameters::SetFromClientConfiguration",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f350",
+    "name": "exception_ptr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__exception_ptr::exception_ptr::exception_ptr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f354",
+    "name": "GenericClientConfiguration",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::GenericClientConfiguration<true>::GenericClientConfiguration",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f358",
+    "name": "LoadConfigFromEnvOrProfile",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::ClientConfiguration::LoadConfigFromEnvOrProfile",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f35c",
+    "name": "AWSXMLClient",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSXMLClient::AWSXMLClient",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f364",
+    "name": "SetFromClientConfiguration",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::BuiltInParameters::SetFromClientConfiguration",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f368",
+    "name": "operator<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::operator<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f370",
+    "name": "BuildAWSError",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSXMLClient::BuildAWSError",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f374",
+    "name": "FirstChild",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::FirstChild",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f378",
+    "name": "memcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f37c",
+    "name": "ConvertToInt32",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::StringUtils::ConvertToInt32",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f380",
+    "name": "EventDecoderStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Event::EventDecoderStream::EventDecoderStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f384",
+    "name": "AddPrefixIfMissing",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::AWSEndpoint::AddPrefixIfMissing",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f388",
+    "name": "GetXmlPayloadFromError",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::XmlErrorMarshaller::GetXmlPayloadFromError",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f38c",
+    "name": "GetBody",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::AmazonSerializableWebServiceRequest::GetBody",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f390",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f394",
+    "name": "SetFromClientConfiguration",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::BuiltInParameters::SetFromClientConfiguration",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f398",
+    "name": "find",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::find",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f39c",
+    "name": "compare",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::compare",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3a4",
+    "name": "DefaultAWSCredentialsProviderChain",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Auth::DefaultAWSCredentialsProviderChain::DefaultAWSCredentialsProviderChain",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3a8",
+    "name": "RandomUUID",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::UUID::RandomUUID",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3ac",
+    "name": "ResponseStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Stream::ResponseStream::ResponseStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3b0",
+    "name": "SetBooleanParameter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Endpoint::ClientContextParameters::SetBooleanParameter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3b4",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3b8",
+    "name": "__aeabi_ldivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_ldivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3bc",
+    "name": "GetSigner",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Auth::DefaultAuthSignerProvider::GetSigner",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3c0",
+    "name": "_M_set_length",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_set_length",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3c4",
+    "name": "reserve",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::reserve",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3c8",
+    "name": "pthread_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3d0",
+    "name": "CreateChildElement",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::CreateChildElement",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3d4",
+    "name": "ConvertToInt64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::StringUtils::ConvertToInt64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3d8",
+    "name": "~AmazonStreamingWebServiceRequest",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::AmazonStreamingWebServiceRequest::~AmazonStreamingWebServiceRequest",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3dc",
+    "name": "~exception_ptr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__exception_ptr::exception_ptr::~exception_ptr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3e0",
+    "name": "_M_set",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__future_base::_State_baseV2::_Make_ready::_M_set",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3e4",
+    "name": "CreateWithRootNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::CreateWithRootNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3ec",
+    "name": "GetName[abi:cxx11]",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::GetName[abi:cxx11]",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3f0",
+    "name": "URLEncodePath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Http::URI::URLEncodePath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3f8",
+    "name": "back",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::back",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f3fc",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f400",
+    "name": "pthread_cond_timedwait",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_cond_timedwait",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f404",
+    "name": "CreateFromXmlStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlDocument::CreateFromXmlStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f408",
+    "name": "~_State",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::thread::_State::~_State",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f40c",
+    "name": "GetEndpointContextParams",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::AmazonWebServiceRequest::GetEndpointContextParams",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f418",
+    "name": "AWSAuthV4Signer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSAuthV4Signer::AWSAuthV4Signer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f41c",
+    "name": "DateTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::DateTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f420",
+    "name": "~AWSAuthV4Signer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSAuthV4Signer::~AWSAuthV4Signer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f424",
+    "name": "__tls_get_addr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__tls_get_addr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f428",
+    "name": "data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f42c",
+    "name": "ApiAllocator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Crt::ApiAllocator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f434",
+    "name": "SetAdditionalCustomHeaderValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::AmazonWebServiceRequest::SetAdditionalCustomHeaderValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f438",
+    "name": "__once_proxy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__once_proxy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f43c",
+    "name": "SetServiceClientName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSClient::SetServiceClientName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f440",
+    "name": "GetMessageTypeForName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Event::Message::GetMessageTypeForName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f444",
+    "name": "__aeabi_uidivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_uidivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f448",
+    "name": "Millis",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::DateTime::Millis",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f450",
+    "name": "now",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::chrono::_V2::steady_clock::now",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f458",
+    "name": "GetEnumOverflowContainer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::GetEnumOverflowContainer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f45c",
+    "name": "Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ios_base::Init::Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f460",
+    "name": "insert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::insert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f464",
+    "name": "PresignRequest",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSAuthV4Signer::PresignRequest",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f468",
+    "name": "pthread_mutex_unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f46c",
+    "name": "size",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::size",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f470",
+    "name": "NextNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::NextNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f474",
+    "name": "condition_variable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::condition_variable::condition_variable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f478",
+    "name": "ReaderWriterLock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Threading::ReaderWriterLock::ReaderWriterLock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f47c",
+    "name": "_Alloc_hider",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_Alloc_hider::_Alloc_hider",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f480",
+    "name": "GetAwsErrorForEventStreamError",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Event::EventStreamErrorsMapper::GetAwsErrorForEventStreamError",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f484",
+    "name": "SignRequest",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Client::AWSAuthV4Signer::SignRequest",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f488",
+    "name": "__throw_bad_alloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_bad_alloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x34f48c",
+    "name": "GetAttributeValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Aws::Utils::Xml::XmlNode::GetAttributeValue",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

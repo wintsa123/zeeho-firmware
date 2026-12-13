@@ -1,0 +1,85 @@
+// 功能：功能未能确认；可见对 _rtw_memcpy、rtw_get_stainfo 的调用。
+// 名称：rtw_ap_rx_data_validate_hdr
+// 地址：0x54f1c
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+uint rtw_ap_rx_data_validate_hdr(int param_1,int param_2,int *param_3)
+
+{
+  ushort uVar1;
+  uint uVar2;
+  ushort *puVar3;
+  int iVar4;
+  int iVar5;
+
+  if (param_2 == 0) {
+    puVar3 = (ushort *)0x0;
+  }
+  else {
+    puVar3 = *(ushort **)(param_2 + 0xac);
+  }
+  uVar2 = *(uint *)(param_1 + 0x18) & 1;
+  if (uVar2 == 0) {
+    return 0;
+  }
+  iVar4 = param_1 + 0x13b8;
+  if (*(char *)(param_2 + 0x22) == '\x01') {
+    if ((puVar3[2] & 1) != 0) {
+      return 0;
+    }
+    _rtw_memcpy(param_2 + 0x46,puVar3 + 2,6);
+    _rtw_memcpy(param_2 + 0x40,puVar3 + 5,6);
+    _rtw_memcpy(param_2 + 0x34,puVar3 + 8,6);
+    _rtw_memcpy(param_2 + 0x3a,puVar3 + 5,6);
+    _rtw_memcpy(param_2 + 0x4c,puVar3 + 2,6);
+    iVar4 = rtw_get_stainfo(iVar4,param_2 + 0x40);
+    *param_3 = iVar4;
+  }
+  else {
+    if (*(char *)(param_2 + 0x22) != '\x03') {
+      return 2;
+    }
+    uVar1 = puVar3[2];
+    _rtw_memcpy(param_2 + 0x46,puVar3 + 2,6);
+    iVar5 = param_2 + 0x40;
+    _rtw_memcpy(iVar5,puVar3 + 5,6);
+    _rtw_memcpy(param_2 + 0x34,puVar3 + 8,6);
+    _rtw_memcpy(param_2 + 0x3a,puVar3 + 0xc,6);
+    if ((uVar1 & 1) != 0) {
+      iVar4 = rtw_get_stainfo(iVar4,iVar5);
+      *param_3 = iVar4;
+      if (iVar4 == 0) {
+        return 2;
+      }
+      goto LAB_00054fae;
+    }
+    _rtw_memcpy(param_2 + 0x4c,puVar3 + 2,6);
+    iVar4 = rtw_get_stainfo(iVar4,iVar5);
+    *param_3 = iVar4;
+  }
+  if (iVar4 == 0) {
+    if (*(char *)(*(int *)(param_1 + 0x14) + 0xafa) != '\0') {
+      return 2;
+    }
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: %s(%s) issue_deauth to %02x:%02x:%02x:%02x:%02x:%02x with reason(7), unknown TA\n"
+             ,&_LC2,&_LC2,"rtw_ap_rx_data_validate_hdr",*(undefined4 *)(param_1 + 0x46a4),
+             *(undefined1 *)(param_2 + 0x40),*(undefined1 *)(param_2 + 0x41),
+             *(undefined1 *)(param_2 + 0x42),*(undefined1 *)(param_2 + 0x43),
+             *(undefined1 *)(param_2 + 0x44),*(undefined1 *)(param_2 + 0x45));
+    }
+    issue_deauth(param_1,param_2 + 0x40,7);
+    return 2;
+  }
+LAB_00054fae:
+  process_pwrbit_data(param_1,param_2,iVar4);
+  if ((*puVar3 & 0x88) == 0x88) {
+    process_wmmps_data(param_1,param_2,*param_3);
+  }
+  if ((*puVar3 & 0x40) != 0) {
+    count_rx_stats(param_1,param_2,*param_3);
+    uVar2 = 2;
+  }
+  return uVar2;
+}

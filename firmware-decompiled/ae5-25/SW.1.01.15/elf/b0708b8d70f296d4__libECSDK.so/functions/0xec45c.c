@@ -1,0 +1,38 @@
+// 功能：ECSDKImp：设置 BuildNetCarIp。
+// 名称：setBuildNetCarIp
+// 地址：0xec45c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* CarbitECSDK::ECSDKImp::setBuildNetCarIp(char const*) */
+
+int CarbitECSDK::ECSDKImp::setBuildNetCarIp(char *param_1)
+
+{
+  int iVar1;
+  int local_50;
+  undefined1 *local_4c [2];
+  undefined1 auStack_44 [16];
+  StatisticsTool aSStack_34 [32];
+
+  local_50 = 0;
+  local_4c[0] = auStack_44;
+  FUN_000ec05c((string *)local_4c,"setBuildNetCarIp","");
+  StatisticsTool::StatisticsTool(aSStack_34,(string *)local_4c,&local_50);
+  if (local_4c[0] != auStack_44) {
+    operator_delete(local_4c[0]);
+  }
+  iVar1 = pthread_mutex_lock((pthread_mutex_t *)(param_1 + 4));
+  if (iVar1 != 0) {
+                    /* WARNING: Subroutine does not return */
+    std::__throw_system_error(iVar1);
+  }
+  iVar1 = local_50;
+  if (param_1[0x5c] == '\0') {
+    ecLog(1,3,&DAT_0029ecec,"[ECSDKImp]setBuildNetCarIp: please first initialize");
+    iVar1 = -1;
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)(param_1 + 4));
+  StatisticsTool::~StatisticsTool(aSStack_34);
+  return iVar1;
+}

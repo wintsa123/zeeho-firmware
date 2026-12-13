@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 vendor_data_read 的调用。
+// 名称：vendor_data_read
+// 地址：0x11690
+// 组件：libspvendordata.so
+// 反编译器：Ghidra 12.2
+
+void vendor_data_read(void)
+
+{
+  vendor_data_read();
+  return;
+}

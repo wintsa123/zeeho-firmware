@@ -1,0 +1,46 @@
+// 功能：功能未能确认；可见对 open64、__android_log_print 的调用。
+// 名称：rttrack_set_paramvalue_int
+// 地址：0x109e8
+// 组件：libruntimetracking.so
+// 反编译器：Ghidra 12.2
+
+undefined4 rttrack_set_paramvalue_int(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int __fd;
+  int iVar1;
+  undefined4 local_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 local_30;
+  undefined4 uStack_2c;
+  undefined4 local_28;
+  undefined4 uStack_24;
+
+  uStack_3c = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  uStack_38 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  uStack_34 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  local_40 = 0;
+  local_30 = 0;
+  local_28 = 0;
+  uStack_2c = uStack_3c;
+  uStack_24 = uStack_3c;
+  __fd = open64("/dev/sp_rt_track",2,0);
+  if (__fd < 0) {
+    __android_log_print(6,"RTTRACK","Error: Can not open %s\n","/dev/sp_rt_track");
+  }
+  else {
+    local_40 = param_1;
+    uStack_3c = param_2;
+    local_30 = param_3;
+    iVar1 = ioctl(__fd,0x40205408,&local_40);
+    if (-1 < iVar1) {
+      close(__fd);
+      return 0;
+    }
+    __android_log_print(6,"RTTRACK","Error(%d): RTTrack_SET_PARAMVALUE_INT fail!\n",0xdd);
+    close(__fd);
+  }
+  return 0xffffffff;
+}

@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见将 8 写入 _DAT_40500100 的操作。
+// 名称：entry_00105e88
+// 地址：0x105e88
+// 组件：fw_patch.bin
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void entry_00105e88(int param_1)
+
+{
+  if (param_1 - 2U < 2) {
+    _DAT_40500100 = 8;
+    _DAT_40506008 = _DAT_40506008 & 0xfffbffff | 0x20000;
+    do {
+    } while ((_DAT_40506030 & 0x22) != 2);
+  }
+  return;
+}

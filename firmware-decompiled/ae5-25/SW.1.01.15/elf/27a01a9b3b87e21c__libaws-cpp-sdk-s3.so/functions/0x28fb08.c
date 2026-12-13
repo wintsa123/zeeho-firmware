@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 名称：FUN_0028fb08
+// 地址：0x28fb08
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+_Function_base * FUN_0028fb08(_Function_base *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  _Function_base *p_Var1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 local_1c;
+  undefined4 uStack_18;
+  _Function_base *local_14;
+
+  local_1c = param_2;
+  uStack_18 = param_3;
+  local_14 = param_1;
+  std::_Function_base::_Function_base(param_1);
+  iVar2 = FUN_0029ac84(&local_1c);
+  p_Var1 = local_14;
+  if (iVar2 != 0) {
+    uVar3 = FUN_0029ac9a(&local_1c);
+    FUN_0029acb0(p_Var1,uVar3);
+    *(undefined4 *)(local_14 + 0xc) = 0x29acd5;
+    *(undefined4 *)(local_14 + 8) = 0x29acf9;
+  }
+  return local_14;
+}

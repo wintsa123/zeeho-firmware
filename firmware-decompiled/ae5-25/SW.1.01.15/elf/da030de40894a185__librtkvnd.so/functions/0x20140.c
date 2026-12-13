@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 delete_coex_from_hash 的调用。
+// 名称：flush_coex_hash
+// 地址：0x20140
+// 组件：librtkvnd.so
+// 反编译器：Ghidra 12.2
+
+void flush_coex_hash(int param_1)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int *piVar3;
+
+  pthread_mutex_lock((pthread_mutex_t *)(rtk_prof + 0x34));
+  piVar3 = (int *)**(int **)(param_1 + 0x10);
+  piVar2 = *(int **)(param_1 + 0x10);
+  while (piVar1 = piVar3, (int *)(param_1 + 0x10) != piVar2) {
+    delete_coex_from_hash();
+    piVar3 = (int *)*piVar1;
+    piVar2 = piVar1;
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)(rtk_prof + 0x34));
+  return;
+}

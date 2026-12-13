@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 sem_getvalue、sem_post 的调用。
+// 名称：GL_SemaphoreGive
+// 地址：0x11d00
+// 组件：libgsl.so
+// 反编译器：Ghidra 12.2
+
+uint GL_SemaphoreGive(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  int local_14;
+
+  local_14 = 0;
+  if ((param_1 == 0) || (*(int *)(param_1 + 0x24) == 0)) {
+    uVar2 = 1;
+  }
+  else {
+    pthread_mutex_lock((pthread_mutex_t *)(param_1 + 0x38));
+    iVar1 = sem_getvalue((sem_t *)(param_1 + 0x28),&local_14);
+    if (iVar1 < 0) {
+      uVar2 = 1;
+    }
+    else if (local_14 < *(int *)(param_1 + 0x24)) {
+      uVar2 = sem_post((sem_t *)(param_1 + 0x28));
+      uVar2 = uVar2 >> 0x1f;
+    }
+    else {
+      uVar2 = 8;
+    }
+    pthread_mutex_unlock((pthread_mutex_t *)(param_1 + 0x38));
+  }
+  return uVar2;
+}

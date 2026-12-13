@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 __uselocale、__ctype_get_mb_cur_max 的调用。
+// 名称：do_max_length
+// 地址：0x297d7c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::codecvt<wchar_t, char, __mbstate_t>::do_max_length() const */
+
+size_t __thiscall
+std::codecvt<wchar_t,char,__mbstate_t>::do_max_length(codecvt<wchar_t,char,__mbstate_t> *this)
+
+{
+  undefined4 uVar1;
+  size_t sVar2;
+
+  uVar1 = __uselocale(*(undefined4 *)(this + 8));
+  sVar2 = __ctype_get_mb_cur_max();
+  __uselocale(uVar1);
+  return sVar2;
+}

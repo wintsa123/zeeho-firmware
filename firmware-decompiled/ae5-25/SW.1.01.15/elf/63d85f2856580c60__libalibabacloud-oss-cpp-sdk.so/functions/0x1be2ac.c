@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、__assert_fail 的调用。
+// 名称：FUN_001be2ac
+// 地址：0x1be2ac
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_001be2ac(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  ostringstream aoStack_d0 [200];
+
+  if (param_2 < 0) {
+    std::__cxx11::ostringstream::ostringstream(aoStack_d0);
+    std::operator<<((ostream *)aoStack_d0,
+                    "in Json::Value::operator[](int index): index cannot be negative");
+                    /* WARNING: Subroutine does not return */
+    __assert_fail("false && oss.str().c_str()",
+                  "/home/chenjian/aliyun-oss-cpp-sdk-master/sdk/src/external/json/jsoncpp.cpp",0xdc2
+                  ,"AlibabaCloud::OSS::Json::Value& AlibabaCloud::OSS::Json::Value::operator[](int)"
+                 );
+  }
+  uVar1 = FUN_001be124(param_1,param_2);
+  return uVar1;
+}

@@ -1,0 +1,27 @@
+// 功能：功能未能确认；函数体调用了 FUN_001af598。
+// 名称：FUN_00197f84
+// 地址：0x197f84
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00197f84(int param_1,int param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+
+  piVar2 = *(int **)(param_1 + 0xcb4);
+  if (piVar2 != (int *)0x0) {
+    iVar1 = *(int *)(*piVar2 + 0x14);
+    while( true ) {
+      if (param_2 == iVar1) {
+        FUN_001af598(param_1 + 0xcb4,piVar2,0);
+        return;
+      }
+      piVar2 = (int *)piVar2[2];
+      if (piVar2 == (int *)0x0) break;
+      iVar1 = *(int *)(*piVar2 + 0x14);
+    }
+  }
+  return;
+}

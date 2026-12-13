@@ -1,0 +1,2558 @@
+[
+  {
+    "address": "0x53000",
+    "name": "DVD_IF_GetCmdPermission",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_GetCmdPermission",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53004",
+    "name": "incStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53008",
+    "name": "DVDVR_IF_Set_VideoAspectRatio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Set_VideoAspectRatio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5300c",
+    "name": "DVDVR_IF_Get_CurrentTitleElapsedTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_CurrentTitleElapsedTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53010",
+    "name": "VCD_IF_Get_AudioTotalLanguage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_AudioTotalLanguage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53014",
+    "name": "DVDVR_IF_GetResumeInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_GetResumeInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53018",
+    "name": "DVD_IF_Get_VideoStreamAttribute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_VideoStreamAttribute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5301c",
+    "name": "DVD_IF_Get_PlayerParentalLevel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_PlayerParentalLevel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53020",
+    "name": "DVDVR_IF_Get_RepeatMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_RepeatMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53024",
+    "name": "DVDVR_IF_DiscEject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_DiscEject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53028",
+    "name": "DI_IF_TrayIn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_TrayIn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5302c",
+    "name": "VCD_IF_GetCurPlayBackVideoAttribute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_GetCurPlayBackVideoAttribute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53030",
+    "name": "DVD_IF_DiscEject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_DiscEject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53034",
+    "name": "strzcmp16",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strzcmp16",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53038",
+    "name": "DVD_IF_Get_AudioStreamTotalNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_AudioStreamTotalNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5303c",
+    "name": "DVD_IF_PowerOffResume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_PowerOffResume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53040",
+    "name": "DVDVR_IF_GetCurPlayBackDiscType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_GetCurPlayBackDiscType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53044",
+    "name": "DI_IF_SetCPSInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_SetCPSInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53048",
+    "name": "VCD_IF_Get_PlaybackSpeed",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_PlaybackSpeed",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5304c",
+    "name": "DVD_IF_Set_PlayerConfigForAudio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_PlayerConfigForAudio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53050",
+    "name": "_Rb_tree_rebalance_for_erase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_rebalance_for_erase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53054",
+    "name": "CDDA_IF_PowerOffResume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_PowerOffResume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53058",
+    "name": "DVD_IF_GetCurPlayBackDiscType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_GetCurPlayBackDiscType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5305c",
+    "name": "writeInterfaceToken",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::writeInterfaceToken",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53060",
+    "name": "onFirstRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onFirstRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53064",
+    "name": "CDDA_IF_IsRipActive",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_IsRipActive",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53068",
+    "name": "DVDVR_IF_Get_CurrentAudioStreamNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_CurrentAudioStreamNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5306c",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53070",
+    "name": "DVD_IF_Get_PlaybackStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_PlaybackStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53074",
+    "name": "CDDA_GetVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_GetVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53078",
+    "name": "CDDA_IF_IsTrackIsInChkBxList",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_IsTrackIsInChkBxList",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5307c",
+    "name": "DVD_IF_Get_MenuLanguageAttribute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_MenuLanguageAttribute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53080",
+    "name": "CDDA_IF_Get_DiscElapsedTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_DiscElapsedTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53084",
+    "name": "queryLocalInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::queryLocalInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53088",
+    "name": "DVD_IF_Set_PlayAudioMixingModeForKaraoke",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_PlayAudioMixingModeForKaraoke",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5308c",
+    "name": "writeInt32",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::writeInt32",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53090",
+    "name": "DVD_IF_Get_TotalAudioChannel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_TotalAudioChannel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53094",
+    "name": "DVD_IF_Get_TitleTotalNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_TitleTotalNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53098",
+    "name": "VCD_IF_DiscInsert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_DiscInsert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530a0",
+    "name": "CDDA_IF_Get_AudioCodec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_AudioCodec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530a4",
+    "name": "DVD_IF_ResolutionNeedRsume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_ResolutionNeedRsume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530a8",
+    "name": "DVD_IF_Get_CurrentAudioStreamNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurrentAudioStreamNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530ac",
+    "name": "~Parcel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::~Parcel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530b0",
+    "name": "DVDVR_IF_Get_VideoStreamAttribute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_VideoStreamAttribute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530b4",
+    "name": "VCD_IF_CMD",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_CMD",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530b8",
+    "name": "onLastStrongRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onLastStrongRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530bc",
+    "name": "VCD_IF_Get_AudioLanguage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_AudioLanguage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530c0",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530c4",
+    "name": "VCD_IF_Get_DiscElapsedTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_DiscElapsedTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530c8",
+    "name": "DVD_IF_LoadVMGStruct",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_LoadVMGStruct",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530cc",
+    "name": "DVDVR_IF_Finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530d0",
+    "name": "CDDA_IF_CDG_Drv_Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_CDG_Drv_Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530d4",
+    "name": "DI_IF_GetDiscInsideFlg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_GetDiscInsideFlg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530d8",
+    "name": "DVD_IF_Get_ChapterTotalTimeInCurrentTitle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_ChapterTotalTimeInCurrentTitle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530dc",
+    "name": "VCD_IF_Get_CurrentTrkTotalTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_CurrentTrkTotalTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530e0",
+    "name": "DVDVR_IF_Get_Bitrate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_Bitrate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530e4",
+    "name": "VCD_IF_Get_AudioChannel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_AudioChannel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530e8",
+    "name": "DVD_IF_Get_CurrentMenuDescriptionLanguageNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurrentMenuDescriptionLanguageNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530ec",
+    "name": "VCD_IF_Get_RepeatABMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_RepeatABMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530f0",
+    "name": "fclose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fclose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530f4",
+    "name": "CDDA_IF_RipCancel_DevRemove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_RipCancel_DevRemove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530f8",
+    "name": "system",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::system",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x530fc",
+    "name": "DVD_IF_Set_ParentalLevel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_ParentalLevel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53100",
+    "name": "DVD_IF_RegisterCCCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_RegisterCCCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53104",
+    "name": "localBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::localBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53108",
+    "name": "CDDA_IF_GetTrkTextInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_GetTrkTextInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5310c",
+    "name": "DVDVR_IF_Get_CurrentTitleNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_CurrentTitleNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53110",
+    "name": "DVDVR_IF_Get_AudioStreamTotalNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_AudioStreamTotalNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53114",
+    "name": "DI_IF_GetDiscType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_GetDiscType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53118",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5311c",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53124",
+    "name": "DVD_IF_Get_SubpictureOnOffFlag",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_SubpictureOnOffFlag",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53128",
+    "name": "VCD_IF_Get_CurrentTrkElapsedTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_CurrentTrkElapsedTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5312c",
+    "name": "DVDVR_IF_Get_TitleDuration",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_TitleDuration",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53130",
+    "name": "DI_IF_GetCurSupportDiscType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_GetCurSupportDiscType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53134",
+    "name": "VCD_IF_Get_RandMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_RandMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53138",
+    "name": "VCD_IF_IS_PBCMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_IS_PBCMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5313c",
+    "name": "findObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::findObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53140",
+    "name": "DVD_IF_Set_MenuDescriptionLanguageCode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_MenuDescriptionLanguageCode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53144",
+    "name": "~IInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IInterface::~IInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53148",
+    "name": "detachObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::detachObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5314c",
+    "name": "remoteBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::remoteBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53150",
+    "name": "unlinkToDeath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::unlinkToDeath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53154",
+    "name": "VCD_IF_GetCurPlayBackVideoCodec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_GetCurPlayBackVideoCodec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53158",
+    "name": "VCD_IF_Get_AudioTotalChannel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_AudioTotalChannel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5315c",
+    "name": "DVD_IF_Get_CurrentTitleElapsedTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurrentTitleElapsedTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53160",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53164",
+    "name": "pingBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::pingBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53168",
+    "name": "DVD_IF_IsDiscEjectActive",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_IsDiscEjectActive",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5316c",
+    "name": "DVD_IF_Get_MenuLanguageTotalNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_MenuLanguageTotalNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53170",
+    "name": "VCD_IF_Get_TotalTrkNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_TotalTrkNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53174",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53178",
+    "name": "usleep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usleep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5317c",
+    "name": "__aeabi_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53180",
+    "name": "DVDVR_IF_Get_CurrentChapterTotalTimeInCurrentTitle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_CurrentChapterTotalTimeInCurrentTitle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53184",
+    "name": "DVD_IF_GetCurPlayBackVideoCodec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_GetCurPlayBackVideoCodec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53188",
+    "name": "CDDA_IF_Get_PlaybackSpeed",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_PlaybackSpeed",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5318c",
+    "name": "DVDVR_IF_Get_TitleRecordDate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_TitleRecordDate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53190",
+    "name": "CDDA_IF_RipCancel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_RipCancel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53194",
+    "name": "writeStrongBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::writeStrongBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53198",
+    "name": "read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5319c",
+    "name": "DVD_IF_CMD",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_CMD",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531a0",
+    "name": "DVDVR_IF_Get_PlaybackSpeed",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_PlaybackSpeed",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531a4",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531a8",
+    "name": "DVD_IF_GetShuffleOnOff",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_GetShuffleOnOff",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531ac",
+    "name": "VCD_IF_Initialize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Initialize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531b0",
+    "name": "onLastStrongRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onLastStrongRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531b4",
+    "name": "CDDA_IF_GetRipProgress",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_GetRipProgress",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531b8",
+    "name": "CDDA_IF_AddTrack2ChkBxList",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_AddTrack2ChkBxList",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531bc",
+    "name": "CDDA_IF_Finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531c0",
+    "name": "DVD_IF_Set_PlayerRegionCode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_PlayerRegionCode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531c4",
+    "name": "DVD_IF_Get_ChapterTotalNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_ChapterTotalNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531c8",
+    "name": "DVD_IF_Set_CountryCode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_CountryCode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531cc",
+    "name": "DI_IF_SetCurSupportDiscType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_SetCurSupportDiscType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531d0",
+    "name": "VCD_IF_DiscEject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_DiscEject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531d4",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531d8",
+    "name": "VCD_GetSerial",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_GetSerial",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531e0",
+    "name": "__android_log_print",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__android_log_print",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531e4",
+    "name": "VCD_IF_Get_OgtCurrentNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_OgtCurrentNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531e8",
+    "name": "CDDA_IF_Get_PlaybackStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_PlaybackStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531ec",
+    "name": "readInt32",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::readInt32",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531f0",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531f4",
+    "name": "~String16",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String16::~String16",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531f8",
+    "name": "VCD_IF_Set_RandMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Set_RandMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x531fc",
+    "name": "DI_IF_DiscResume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_DiscResume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53200",
+    "name": "DI_IF_DiscStandBy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_DiscStandBy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53204",
+    "name": "DVD_IF_Set_SubpictureOnOffFlag",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_SubpictureOnOffFlag",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53208",
+    "name": "CDDA_IF_Get_RepeatABMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_RepeatABMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5320c",
+    "name": "CDDA_IF_Rip_GetRipSpeed",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Rip_GetRipSpeed",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53210",
+    "name": "CDDA_IF_Get_RepeatMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_RepeatMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53214",
+    "name": "VCD_IF_Get_PlaybackStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_PlaybackStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53218",
+    "name": "_Rb_tree_insert_and_rebalance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5321c",
+    "name": "transact",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::transact",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53220",
+    "name": "DVD_IF_Set_InitialLanguageCodeExtForAudio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_InitialLanguageCodeExtForAudio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53224",
+    "name": "DVD_IF_Get_SubpictureStreamTotalNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_SubpictureStreamTotalNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53228",
+    "name": "CDDA_IF_Get_CurrentTrkElapsedTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_CurrentTrkElapsedTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5322c",
+    "name": "DI_IF_TrayOut",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_TrayOut",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53230",
+    "name": "VCD_IF_Get_OgtTotalNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_OgtTotalNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53234",
+    "name": "DVD_IF_GetCurPlayBackBitRateKbps",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_GetCurPlayBackBitRateKbps",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53238",
+    "name": "VCD_IF_PowerOffResume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_PowerOffResume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5323c",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53240",
+    "name": "DVD_IF_Get_AngleTotalNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_AngleTotalNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53244",
+    "name": "DI_IF_GetDiDataStructure",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_GetDiDataStructure",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53248",
+    "name": "onFirstRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onFirstRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5324c",
+    "name": "write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53250",
+    "name": "IInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IInterface::IInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53254",
+    "name": "linkToDeath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::linkToDeath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53258",
+    "name": "DVD_IF_Get_Bitrate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_Bitrate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5325c",
+    "name": "fopen64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fopen64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53260",
+    "name": "DVD_IF_Get_CurrentChapterNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurrentChapterNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53264",
+    "name": "decStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53268",
+    "name": "CDDA_IF_Rip_SetRipSpeed",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Rip_SetRipSpeed",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5326c",
+    "name": "CDDA_IF_StartRipping",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_StartRipping",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53270",
+    "name": "DI_IF_Close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_Close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53274",
+    "name": "String16",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String16::String16",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53278",
+    "name": "CDDA_GetSerial",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_GetSerial",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5327c",
+    "name": "VCD_IF_Get_PowerOffResumeInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_PowerOffResumeInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53280",
+    "name": "CDDA_IF_DiscInsert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_DiscInsert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53284",
+    "name": "DVDVR_IF_Get_PGCMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_PGCMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53288",
+    "name": "fgetc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fgetc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5328c",
+    "name": "attachObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::attachObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53290",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53294",
+    "name": "DVDVR_IF_Get_ChapterTotalNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_ChapterTotalNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53298",
+    "name": "DVD_IF_DiscInsert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_DiscInsert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5329c",
+    "name": "DVDVR_IF_CMD",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_CMD",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532a0",
+    "name": "VCD_IF_Get_Menu_Status",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_Menu_Status",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532a4",
+    "name": "DVD_IF_GetTVFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_GetTVFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532a8",
+    "name": "DVD_IF_Finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532ac",
+    "name": "DVDVR_IF_Get_RepeatABMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_RepeatABMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532b0",
+    "name": "DVD_IF_Get_CurrentTitlePlaybackType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurrentTitlePlaybackType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532b4",
+    "name": "BpRefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::BpRefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532b8",
+    "name": "DVD_IF_SetTouchCoordinate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_SetTouchCoordinate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532bc",
+    "name": "CDDA_IF_Initialize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Initialize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532c0",
+    "name": "DVD_IF_Set_UOPForcePermittedFlag",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_UOPForcePermittedFlag",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532c4",
+    "name": "_Rb_tree_increment",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532c8",
+    "name": "DVD_IF_Get_MenuStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_MenuStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532cc",
+    "name": "DI_IF_Initialize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_Initialize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532d0",
+    "name": "CDDA_IF_IsTextInfoExist",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_IsTextInfoExist",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532d4",
+    "name": "asBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IInterface::asBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532d8",
+    "name": "~RefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::~RefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532dc",
+    "name": "getInterfaceDescriptor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::getInterfaceDescriptor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532e0",
+    "name": "DI_IF_ReSetCPSInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_ReSetCPSInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532e4",
+    "name": "Parcel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::Parcel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532e8",
+    "name": "DVD_IF_SetShuffleOnOff",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_SetShuffleOnOff",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532ec",
+    "name": "VCD_IF_IsDiscEjectActive",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_IsDiscEjectActive",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532f0",
+    "name": "DVD_IF_Get_AudioStreamAttribute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_AudioStreamAttribute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532f4",
+    "name": "VCD_IF_Get_DiscTotalTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_DiscTotalTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532f8",
+    "name": "VCD_IF_Get_CurrentTrklNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_CurrentTrklNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x532fc",
+    "name": "remove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::remove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53304",
+    "name": "DVD_IF_Get_CurrentTitleTotalTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurrentTitleTotalTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53308",
+    "name": "DI_IF_GetDiscState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_GetDiscState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5330c",
+    "name": "DVDVR_IF_Resume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Resume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53310",
+    "name": "localBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::localBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53314",
+    "name": "malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53318",
+    "name": "DVD_IF_ResetRootDirectory",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_ResetRootDirectory",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5331c",
+    "name": "DVD_IF_Get_CurAudioChannel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurAudioChannel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53320",
+    "name": "DVDVR_IF_Get_CurrentChapterNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_CurrentChapterNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53324",
+    "name": "DI_IF_RegisterCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_RegisterCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53328",
+    "name": "RefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5332c",
+    "name": "DVD_IF_Get_PlaybackSpeed",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_PlaybackSpeed",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53330",
+    "name": "readStrongBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::readStrongBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53334",
+    "name": "CDDA_IF_IsMarkPlayState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_IsMarkPlayState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53338",
+    "name": "DVD_IF_Get_HighLightStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_HighLightStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5333c",
+    "name": "DVD_IF_Set_InitialLanguageCodeExtForSubPicture",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_InitialLanguageCodeExtForSubPicture",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53340",
+    "name": "CDDA_IF_Get_PlaybackMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_PlaybackMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53344",
+    "name": "DVD_IF_Initialize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Initialize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53348",
+    "name": "DVD_IF_Get_RepeatMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_RepeatMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5334c",
+    "name": "DVD_IF_Get_CurrentTitleNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurrentTitleNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53350",
+    "name": "DI_IF_GetDiHandle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_GetDiHandle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53354",
+    "name": "DVDVR_IF_Initialize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Initialize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53358",
+    "name": "~BBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::~BBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5335c",
+    "name": "VCD_IF_GetCurPlayBackBitRateKbps",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_GetCurPlayBackBitRateKbps",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53360",
+    "name": "VCD_IF_Get_ListHeader",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_ListHeader",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53364",
+    "name": "DVDVR_IF_GetCurPlayBackVideoCodec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_GetCurPlayBackVideoCodec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53368",
+    "name": "VCD_IF_ResetRootDirectory",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_ResetRootDirectory",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5336c",
+    "name": "DVDVR_IF_IsDiscEjectActive",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_IsDiscEjectActive",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53370",
+    "name": "onIncStrongAttempted",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onIncStrongAttempted",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53374",
+    "name": "VCD_IF_Get_DiscType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_DiscType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53378",
+    "name": "DVD_IF_Get_CurrentSubpictureStreamNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurrentSubpictureStreamNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5337c",
+    "name": "CDDA_IF_RemoveTrackFromChkBxList",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_RemoveTrackFromChkBxList",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53380",
+    "name": "_Rb_tree_decrement",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53384",
+    "name": "CDDA_IF_Get_LastTrklNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_LastTrklNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53388",
+    "name": "DVD_IF_Set_InitialLanguageCodeForAudio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_InitialLanguageCodeForAudio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5338c",
+    "name": "DVD_GetVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_GetVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53390",
+    "name": "CDDA_IF_CMD",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_CMD",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53394",
+    "name": "isBinderAlive",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::isBinderAlive",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53398",
+    "name": "DVDVR_IF_Get_TitleTotalNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_TitleTotalNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5339c",
+    "name": "onLastStrongRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onLastStrongRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533a0",
+    "name": "onIncStrongAttempted",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onIncStrongAttempted",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533a4",
+    "name": "~BpRefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::~BpRefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533a8",
+    "name": "CDDA_IF_ResetRootDirectory",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_ResetRootDirectory",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533ac",
+    "name": "DVD_IF_Get_CurrentChapterElapsedTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurrentChapterElapsedTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533b0",
+    "name": "CDDA_IF_MarkPlay",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_MarkPlay",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533b4",
+    "name": "DVD_IF_Get_RepeatABMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_RepeatABMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533b8",
+    "name": "CDDA_IF_Set_PlaybackMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Set_PlaybackMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533bc",
+    "name": "DI_IF_ChangeServoSpeed",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_ChangeServoSpeed",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533c0",
+    "name": "DVD_IF_Set_VideoAspectRatio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_VideoAspectRatio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533c4",
+    "name": "DVDVR_IF_ResetRootDirectory",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_ResetRootDirectory",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533c8",
+    "name": "CDDA_IF_IsChkBxListEmpty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_IsChkBxListEmpty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533cc",
+    "name": "DVD_IF_Get_CurrentAngleNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_CurrentAngleNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533d0",
+    "name": "checkInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::checkInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533d4",
+    "name": "VCD_IF_Finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533d8",
+    "name": "CDDA_IF_Get_PowerOffResumeInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_PowerOffResumeInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533dc",
+    "name": "DVDVR_IF_Set_VideoDisplayMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Set_VideoDisplayMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533e0",
+    "name": "DVD_GetSerial",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_GetSerial",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533e4",
+    "name": "DVDVR_IF_Get_TitleTXTInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_TitleTXTInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533e8",
+    "name": "DI_IF_DisableServoFillBuffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_DisableServoFillBuffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533ec",
+    "name": "dump",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::dump",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533f0",
+    "name": "DVDVR_IF_Get_PlaybackStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_PlaybackStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533f4",
+    "name": "DVD_IF_Get_SubpictureStreamAttribute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_SubpictureStreamAttribute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533f8",
+    "name": "CDDA_IF_Get_CurrentTrklNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_CurrentTrklNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x533fc",
+    "name": "DVDVR_IF_GetCurPlayBackVideoAttribute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_GetCurPlayBackVideoAttribute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53400",
+    "name": "DVDVR_IF_Get_CurrentTitleTotalTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_CurrentTitleTotalTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53404",
+    "name": "checkSubclass",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::checkSubclass",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53408",
+    "name": "DVD_IF_SetValue_InChangePML",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_SetValue_InChangePML",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5340c",
+    "name": "onLastWeakRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onLastWeakRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53410",
+    "name": "CDDA_IF_ResetChkBxList",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_ResetChkBxList",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53414",
+    "name": "DVDVR_IF_DiscInsert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_DiscInsert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53418",
+    "name": "onTransact",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::onTransact",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5341c",
+    "name": "VCD_IF_Get_RepeatMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_IF_Get_RepeatMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53420",
+    "name": "DVDVR_IF_GetCurPlayBackBitRateKbps",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_GetCurPlayBackBitRateKbps",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53424",
+    "name": "VCD_GetVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::VCD_GetVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53428",
+    "name": "DVDVR_IF_Get_CurrentChapterElapsedTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_CurrentChapterElapsedTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5342c",
+    "name": "DVDVR_IF_Get_AudioStreamAttribute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVDVR_IF_Get_AudioStreamAttribute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53430",
+    "name": "onFirstRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onFirstRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53434",
+    "name": "onIncStrongAttempted",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onIncStrongAttempted",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53438",
+    "name": "freeData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::freeData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5343c",
+    "name": "DVD_IF_Set_InitialLanguageCodeForSubPicture",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_InitialLanguageCodeForSubPicture",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53440",
+    "name": "DI_IF_DiscStop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_DiscStop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53444",
+    "name": "DI_IF_Finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_Finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53448",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5344c",
+    "name": "DI_IF_Open",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_Open",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53450",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53454",
+    "name": "CDDA_IF_DiscEject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_DiscEject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53458",
+    "name": "__aeabi_unwind_cpp_pr1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5345c",
+    "name": "DI_IF_Servo_GetVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_Servo_GetVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53460",
+    "name": "CDDA_IF_Get_TrkTotalTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_TrkTotalTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53464",
+    "name": "DVD_IF_GetCurPlayBackVideoAttribute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_GetCurPlayBackVideoAttribute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53468",
+    "name": "DI_IF_DiscStartUp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DI_IF_DiscStartUp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53474",
+    "name": "DVD_IF_Set_VideoDisplayMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Set_VideoDisplayMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53478",
+    "name": "DVD_IF_Get_PowerOffResumeInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DVD_IF_Get_PowerOffResumeInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5347c",
+    "name": "CDDA_IF_Get_DiscTotalTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_DiscTotalTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53480",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x53484",
+    "name": "CDDA_IF_Get_TotalTrkNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CDDA_IF_Get_TotalTrkNum",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

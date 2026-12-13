@@ -1,0 +1,67 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_new、ENGINE_finish 的调用。
+// 名称：EVP_PKEY_new_raw_public_key
+// 地址：0x10ea54
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+EVP_PKEY *
+EVP_PKEY_new_raw_public_key(int param_1,ENGINE *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  EVP_PKEY *pkey;
+  EVP_PKEY_ASN1_METHOD *pEVar1;
+  int iVar2;
+  code *pcVar3;
+  ENGINE **pe;
+  ENGINE *local_24 [2];
+
+  pkey = EVP_PKEY_new();
+  if (pkey != (EVP_PKEY *)0x0) {
+    pe = (ENGINE **)0x0;
+    if (param_2 == (ENGINE *)0x0) {
+      pe = local_24;
+    }
+    local_24[0] = param_2;
+    if (pkey->save_parameters != 0) {
+      if ((pkey->ameth != (EVP_PKEY_ASN1_METHOD *)0x0) &&
+         (pcVar3 = *(code **)(pkey->ameth + 0x58), pcVar3 != (code *)0x0)) {
+        (*pcVar3)(pkey);
+        pkey->save_parameters = 0;
+      }
+      ENGINE_finish(pkey->engine);
+      pkey->engine = (ENGINE *)0x0;
+      ENGINE_finish((ENGINE *)(pkey->pkey).rsa);
+      (pkey->pkey).ptr = (char *)0x0;
+    }
+    if ((param_1 != pkey->save_type) ||
+       (pEVar1 = pkey->ameth, pEVar1 == (EVP_PKEY_ASN1_METHOD *)0x0)) {
+      ENGINE_finish(pkey->engine);
+      pkey->engine = (ENGINE *)0x0;
+      ENGINE_finish((ENGINE *)(pkey->pkey).rsa);
+      (pkey->pkey).ptr = (char *)0x0;
+      pEVar1 = EVP_PKEY_asn1_find(pe,param_1);
+      if (pEVar1 == (EVP_PKEY_ASN1_METHOD *)0x0) {
+        ERR_put_error(6,0x9e,0x9c,"crypto/evp/p_lib.c",0xd2);
+        goto LAB_0010eafc;
+      }
+      iVar2 = *(int *)pEVar1;
+      pkey->ameth = pEVar1;
+      pkey->engine = local_24[0];
+      pkey->type = iVar2;
+      pkey->save_type = param_1;
+    }
+    if (*(code **)(pEVar1 + 0x84) == (code *)0x0) {
+      ERR_put_error(6,0xc0,0x96,"crypto/evp/p_lib.c",0x10a);
+    }
+    else {
+      iVar2 = (**(code **)(pEVar1 + 0x84))(pkey,param_3,param_4);
+      if (iVar2 != 0) {
+        return pkey;
+      }
+      ERR_put_error(6,0xc0,0xb4,"crypto/evp/p_lib.c",0x110);
+    }
+  }
+LAB_0010eafc:
+  EVP_PKEY_free(pkey);
+  return (EVP_PKEY *)0x0;
+}

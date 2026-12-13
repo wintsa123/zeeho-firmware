@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 QFont::QFont 的调用。
+// 名称：defaultFont
+// 地址：0x41b28658
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QTextDocument::defaultFont() const */
+
+void QTextDocument::defaultFont(void)
+
+{
+  QFont *in_r0;
+  int in_r1;
+
+  QFont::QFont(in_r0,(QFont *)(*(int *)(in_r1 + 4) + 0x88));
+  return;
+}

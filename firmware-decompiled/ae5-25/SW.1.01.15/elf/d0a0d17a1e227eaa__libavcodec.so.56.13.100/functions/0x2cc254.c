@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_002cc254
+// 地址：0x2cc254
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_002cc254(int *param_1,uint *param_2,uint *param_3,uint *param_4,uint *param_5,int param_6,
+                 int param_7,int param_8,int param_9,int param_10,int param_11)
+
+{
+  uint *puVar1;
+  uint *puVar2;
+  uint *puVar3;
+  uint *puVar4;
+  int iVar5;
+
+  if (0 < param_11) {
+    iVar5 = 0;
+    do {
+      iVar5 = iVar5 + 1;
+      *param_1 = (*param_3 >> 2 & 0x3f3f3f3f) + (*param_2 >> 2 & 0x3f3f3f3f) +
+                 (*param_4 >> 2 & 0x3f3f3f3f) + (*param_5 >> 2 & 0x3f3f3f3f) +
+                 ((*param_2 & 0x3030303) + (*param_3 & 0x3030303) + 0x2020202 +
+                  (*param_4 & 0x3030303) + (*param_5 & 0x3030303) >> 2 & 0xf0f0f0f);
+      puVar1 = param_2 + 1;
+      param_2 = (uint *)((int)param_2 + param_7);
+      puVar3 = param_3 + 1;
+      puVar4 = param_4 + 1;
+      param_3 = (uint *)((int)param_3 + param_8);
+      puVar2 = param_5 + 1;
+      param_5 = (uint *)((int)param_5 + param_10);
+      param_4 = (uint *)((int)param_4 + param_9);
+      param_1[1] = (*puVar3 >> 2 & 0x3f3f3f3f) + (*puVar1 >> 2 & 0x3f3f3f3f) +
+                   (*puVar4 >> 2 & 0x3f3f3f3f) + (*puVar2 >> 2 & 0x3f3f3f3f) +
+                   ((*puVar1 & 0x3030303) + (*puVar3 & 0x3030303) + 0x2020202 +
+                    (*puVar4 & 0x3030303) + (*puVar2 & 0x3030303) >> 2 & 0xf0f0f0f);
+      param_1 = (int *)((int)param_1 + param_6);
+    } while (param_11 != iVar5);
+  }
+  return;
+}

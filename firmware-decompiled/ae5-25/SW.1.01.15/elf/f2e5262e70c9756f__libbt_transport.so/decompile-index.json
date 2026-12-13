@@ -1,0 +1,472 @@
+{
+  "target_sha256": "f2e5262e70c9756f0aafd3e491eac9238709f184ce1c484c7bb0b6109c1c6c50",
+  "input_sha256": "f2e5262e70c9756f0aafd3e491eac9238709f184ce1c484c7bb0b6109c1c6c50",
+  "component": "libbt_transport.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 47,
+    "external": 19,
+    "entries": 66,
+    "functions": 47,
+    "unconfirmed": 11,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "ee6f5e3f00b1cd098ba2a1438701e5af73a1895950f7def2ad630e6ed0b95169",
+  "functions": [
+    {
+      "address": "0x10784",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10784.c",
+      "sha256": "019bb87318908a5f1186733100bc44e943bd966999331812b481e7c37874174e",
+      "status": "written"
+    },
+    {
+      "address": "0x107b0",
+      "name": "BtUart_devInit",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x107b0.c",
+      "sha256": "5cb1b9b7b8ad75d196ee3393aa70bb66c8880ad89941c1871bdbfe32a5c72c98",
+      "status": "written"
+    },
+    {
+      "address": "0x107bc",
+      "name": "BtUart_close",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x107bc.c",
+      "sha256": "a152c46c64362c611bca69e00b288217d7061892129c18d6d7c4223c4518d4bf",
+      "status": "written"
+    },
+    {
+      "address": "0x107c0",
+      "name": "BtUart_close",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x107c0.c",
+      "sha256": "7a3e27a924bc7cd1f1a838a32d6d2aa59b53ed524a4996b6640962c8bccdeec4",
+      "status": "written"
+    },
+    {
+      "address": "0x107cc",
+      "name": "BtUart_read",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x107cc.c",
+      "sha256": "849dc9793550b758f9408ad74aaf1a9cff721fb13d626f027183d3fef78ca193",
+      "status": "written"
+    },
+    {
+      "address": "0x107d8",
+      "name": "BT_GL_Free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::BT_GL_Free",
+      "relative_path": "functions/0x107d8.c",
+      "sha256": "58017f83537cee828bbeaeaf814ccea5e122dab89d9fca8db2f0d52a4cdd0e26",
+      "status": "written"
+    },
+    {
+      "address": "0x107e4",
+      "name": "read",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::read",
+      "relative_path": "functions/0x107e4.c",
+      "sha256": "e2ddb76b1f38517685bcad74e0d8bc97fa0607fbcc91345d936aa3b66893ecd5",
+      "status": "written"
+    },
+    {
+      "address": "0x107e8",
+      "name": "read",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::read",
+      "relative_path": "functions/0x107e8.c",
+      "sha256": "1f5c9dc48b7c53c1db70eb81f1ef8da3728335a6aa5cf8fbf7c9ae009f519bb1",
+      "status": "written"
+    },
+    {
+      "address": "0x107f4",
+      "name": "write",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::write",
+      "relative_path": "functions/0x107f4.c",
+      "sha256": "c0f3459d8b8cbb59788b90d695ab1c034c7ff5f1a20681c4bd865023094dc631",
+      "status": "written"
+    },
+    {
+      "address": "0x107f8",
+      "name": "write",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::write",
+      "relative_path": "functions/0x107f8.c",
+      "sha256": "a85cdb6b56ee069ed7697aebdb45e64de9c15609f1e798f238f4cc776dd3ecee",
+      "status": "written"
+    },
+    {
+      "address": "0x10804",
+      "name": "BT_GL_Malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::BT_GL_Malloc",
+      "relative_path": "functions/0x10804.c",
+      "sha256": "e3a4f0cf16928954dc0debc8a7a54840270ababb18f1a661ba3c3b9794212014",
+      "status": "written"
+    },
+    {
+      "address": "0x10810",
+      "name": "tcgetattr",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::tcgetattr",
+      "relative_path": "functions/0x10810.c",
+      "sha256": "95f42e97ec64bd70bd6477c10553bb7f6494995a947fd04880eeff18b1344098",
+      "status": "written"
+    },
+    {
+      "address": "0x1081c",
+      "name": "tcflush",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::tcflush",
+      "relative_path": "functions/0x1081c.c",
+      "sha256": "bf825b652fa767433d417c00a86b9670ba15a9fd6a075f3340e882c5c1a43538",
+      "status": "written"
+    },
+    {
+      "address": "0x10828",
+      "name": "BtUart_write",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10828.c",
+      "sha256": "ae1456d69e35c8cd5793d8a217aa19ca27bf44f32d95dfac8c21f412867fee00",
+      "status": "written"
+    },
+    {
+      "address": "0x10834",
+      "name": "printf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::printf",
+      "relative_path": "functions/0x10834.c",
+      "sha256": "fc26c75fc84a01a4242764b34b545da9bf6dc115996a70b53d33124a91e9110a",
+      "status": "written"
+    },
+    {
+      "address": "0x10840",
+      "name": "open64",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::open64",
+      "relative_path": "functions/0x10840.c",
+      "sha256": "32a4931bd9e7d7ac1f271c61e54a49909ee0e8d64811365cf78ac7956f2669a8",
+      "status": "written"
+    },
+    {
+      "address": "0x1084c",
+      "name": "close",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::close",
+      "relative_path": "functions/0x1084c.c",
+      "sha256": "2559b4c0a7043176ef0298a01703e7ac4e0801070a0aece5bbe7abb350218760",
+      "status": "written"
+    },
+    {
+      "address": "0x10850",
+      "name": "close",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::close",
+      "relative_path": "functions/0x10850.c",
+      "sha256": "80f0ea4874e50beacedbdcad881d748b3e431ea2956f7cd00c6786ee7ad53d04",
+      "status": "written"
+    },
+    {
+      "address": "0x1085c",
+      "name": "logsystem_get_level",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::logsystem_get_level",
+      "relative_path": "functions/0x1085c.c",
+      "sha256": "f77ea228760f29154b28e2827839644ee0461cfda0128cdf4dc154965ff2314a",
+      "status": "written"
+    },
+    {
+      "address": "0x10868",
+      "name": "cfsetospeed",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::cfsetospeed",
+      "relative_path": "functions/0x10868.c",
+      "sha256": "e6de170b8e2f1b5bdcd7f38bb009264bbe3985eab25bfc402564c2773c202389",
+      "status": "written"
+    },
+    {
+      "address": "0x10874",
+      "name": "puts",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::puts",
+      "relative_path": "functions/0x10874.c",
+      "sha256": "86c61a9c09548a51cca72eef737e6b5a9561e2e527aa1d0d1e29571899be2984",
+      "status": "written"
+    },
+    {
+      "address": "0x10880",
+      "name": "tcsetattr",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::tcsetattr",
+      "relative_path": "functions/0x10880.c",
+      "sha256": "368f2e3604147e1abf8af56975a735e1507b2b789ad26c3a9d69ba5b3c073a9e",
+      "status": "written"
+    },
+    {
+      "address": "0x1088c",
+      "name": "BtUart_setBaudRate",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1088c.c",
+      "sha256": "31a11aacb502b526d64773a4f5b2503750b7fa13163b0f5045b03a41884ed1c4",
+      "status": "written"
+    },
+    {
+      "address": "0x10898",
+      "name": "BtUart_devDeInit",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x10898.c",
+      "sha256": "2912f3386e9e9bfa79f82bdf7c2c3a144dd5d1aad726aa1d64536618a9f610f2",
+      "status": "written"
+    },
+    {
+      "address": "0x108a4",
+      "name": "cfsetispeed",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::cfsetispeed",
+      "relative_path": "functions/0x108a4.c",
+      "sha256": "8b9790c9bd8ef668126b6947dca394f24fdd4076868d622f080d0042aecb8111",
+      "status": "written"
+    },
+    {
+      "address": "0x108b0",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x108b0.c",
+      "sha256": "9ef41bf34f083e65f705a317bf0400133cd86acbff738364ca03875febf2baaf",
+      "status": "written"
+    },
+    {
+      "address": "0x108bc",
+      "name": "sprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sprintf",
+      "relative_path": "functions/0x108bc.c",
+      "sha256": "c4b88ec132b867f203225e24113706e41dbe4b8bd5ab425f1f6bd6caf5b33c9c",
+      "status": "written"
+    },
+    {
+      "address": "0x108c8",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x108c8.c",
+      "sha256": "dfd0d273acd52a2026581e08fb6535ac43ea9430ddad43e4bb938f377a1d6e85",
+      "status": "written"
+    },
+    {
+      "address": "0x108ec",
+      "name": "FUN_000108ec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x108ec.c",
+      "sha256": "83f4018936c6b2e0768f6d8f1f1e5d949c7a082008cb54abfbf8becfc4a52399",
+      "status": "written"
+    },
+    {
+      "address": "0x10918",
+      "name": "FUN_00010918",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10918.c",
+      "sha256": "381af6f97824f3efbd474263caaaf4774c19897ddb80cbeb2c82f24f31051c9c",
+      "status": "written"
+    },
+    {
+      "address": "0x1094c",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1094c.c",
+      "sha256": "463a21dea863d8b516cce57ea4843992598a9470b694c3cc090e3b48c38df610",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1098c",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1098c.c",
+      "sha256": "0046e3acff6711764585cb9fd8877f71dc655a710a490021926ae1a16bc1e2d4",
+      "status": "written"
+    },
+    {
+      "address": "0x10990",
+      "name": "FUN_00010990",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10990.c",
+      "sha256": "dcface7c00192bbec37afcb8188f68624de32438e04fb06c81855726558b111e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10a58",
+      "name": "BtUart_setBaudRate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10a58.c",
+      "sha256": "652ea6010bf9483974e4cb3a896322312e2198bd1eeedbbefbc4f7124c215159",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10b78",
+      "name": "BtUart_read",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10b78.c",
+      "sha256": "fe8184379409ad2a023321b58f7d6f7c9a015014df81c8da6a44e7a2767a8db2",
+      "status": "written"
+    },
+    {
+      "address": "0x10b7c",
+      "name": "BtUart_write",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10b7c.c",
+      "sha256": "7c5d2a69a12c4089badd9f39345ad553fdcf5fcff6a773621d3093d86c1a50f7",
+      "status": "written"
+    },
+    {
+      "address": "0x10b80",
+      "name": "BtUart_close",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10b80.c",
+      "sha256": "2ca0018b5d7ccc63cf3d76782eff11e752d17055337ca787e94044fc2d2a2a7f",
+      "status": "written"
+    },
+    {
+      "address": "0x10b84",
+      "name": "BtUart_devInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10b84.c",
+      "sha256": "18e3f6010cb460fd97b298fa85f74acdaa64f9b55684695c0656e849c4344980",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10d64",
+      "name": "BtUart_devDeInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d64.c",
+      "sha256": "7cf7665a7ce5aaa139a2b193a386c0f8efbf7e4b12f1a86041e89c0510c7380f",
+      "status": "written"
+    },
+    {
+      "address": "0x10d68",
+      "name": "FUN_00010d68",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d68.c",
+      "sha256": "e14d48f1a7b4966187e4ec5372100cedd00fefdf1d358b6fb02c90f74804fcf1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10dbc",
+      "name": "BtTransport_Q_printAllNode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10dbc.c",
+      "sha256": "5276be6b8fd0f2c32fdb8cd8b0e9087391752b91f14728bf09853d8092b49b10",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10dd0",
+      "name": "BtTransport_open",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10dd0.c",
+      "sha256": "c0e17e4e0f845ccef36f5191c4146466917025138898bb9682d8acc74be1ee7b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10ee8",
+      "name": "BtTransport_read",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10ee8.c",
+      "sha256": "23cb17d36b7ab976b6b36bf7fc068e09e753aa447787c0867a2309bb697539e8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10f50",
+      "name": "BtTransport_write",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10f50.c",
+      "sha256": "58b0876142fe0db928f9e2da2d9adbe0980b083d2e08c2556d4a5b7439899b0d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10fbc",
+      "name": "BtTransport_ioCtl",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10fbc.c",
+      "sha256": "040c920a0cc4cc689f289a52a6cc69823aebf9d27b9fa10299d53aeada5c279f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11040",
+      "name": "BtTransport_close",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11040.c",
+      "sha256": "f3ebedaf49ac740f5f5c0c9e8996ad47bad6fc26c735d97e00b2cff67b7a985a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11160",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x11160.c",
+      "sha256": "7dc5d8b7cb246d951004870983ce2aa64c25120e6218866ddafc36f99e7c8a53",
+      "status": "written"
+    }
+  ]
+}

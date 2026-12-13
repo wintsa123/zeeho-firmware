@@ -1,0 +1,17 @@
+// 功能：通过过程链接表转发对 std::__copy_move::__copy_m 的调用。
+// 名称：__copy_m<testing::internal::edit_distance::EditType>
+// 地址：0x9ace8
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+EditType *
+std::__copy_move<false,true,std::random_access_iterator_tag>::
+__copy_m<testing::internal::edit_distance::EditType>
+          (EditType *param_1,EditType *param_2,EditType *param_3)
+
+{
+  EditType *pEVar1;
+
+  pEVar1 = __copy_m<testing::internal::edit_distance::EditType>(param_1,param_2,param_3);
+  return pEVar1;
+}

@@ -1,0 +1,19 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x20。
+// 名称：FUN_0001b5f0
+// 地址：0x1b5f0
+// 组件：busybox
+// 反编译器：Ghidra 12.2
+
+undefined * FUN_0001b5f0(int param_1)
+
+{
+  undefined *puVar1;
+
+  if (param_1 < 0x20) {
+    if ((&DAT_000a6939)[param_1 * 7] != '\0') {
+      return &DAT_000a6939 + param_1 * 7;
+    }
+  }
+  puVar1 = (undefined *)FUN_00080724();
+  return puVar1;
+}

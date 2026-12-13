@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x2170 处的操作。
+// 名称：FUN_0001b538
+// 地址：0x1b538
+// 组件：mdnsd
+// 反编译器：Ghidra 12.2
+
+void FUN_0001b538(uint param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int *piVar1;
+  int *piVar2;
+  char *pcVar3;
+  uint uVar4;
+  uint uVar5;
+
+  *(undefined4 *)(param_1 + 0x2170) = param_2;
+  piVar2 = (int *)(param_1 + 0x2170);
+  uVar5 = param_1;
+  while (piVar1 = (int *)*piVar2, piVar1 != (int *)0x0) {
+    if (DAT_0007ad18 != 0) {
+      uVar4 = (uint)*(byte *)(piVar1 + 1);
+      pcVar3 = "Initiating  ";
+      if (uVar4 == 1) {
+        pcVar3 = "Accelerating";
+      }
+      param_2 = FUN_00034170(piVar1 + 1,piVar1[9] + 4,param_1 + 0x2f,"Accelerating",uVar5,param_2,
+                             param_3);
+      FUN_0003cd9c(3,"DeregLoop: %s deregistration for %p %02X %s",pcVar3,piVar1);
+      uVar5 = uVar4;
+    }
+    if ((char)piVar1[1] == '\x01') {
+      if (1 < *(byte *)((int)piVar1 + 0x87)) {
+        *(undefined1 *)((int)piVar1 + 0x87) = 1;
+        piVar1[0x30] = *(int *)(param_1 + 0x234) - piVar1[0x2f];
+      }
+    }
+    else {
+      FUN_00019928(param_1,piVar1,1);
+    }
+    if ((int *)*piVar2 == piVar1) {
+      *piVar2 = *piVar1;
+    }
+  }
+  return;
+}

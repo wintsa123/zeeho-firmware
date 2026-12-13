@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_00333934
+// 地址：0x333934
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_00333934(int param_1,byte *param_2,int param_3,int param_4,int param_5)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  undefined1 *puVar3;
+  byte *pbVar4;
+  int iVar5;
+
+  if ((0 < param_5) && (0 < param_4)) {
+    pbVar4 = param_2 + param_4;
+    iVar5 = 0;
+    do {
+      puVar3 = (undefined1 *)(param_1 + -1);
+      pbVar2 = param_2;
+      do {
+        bVar1 = *pbVar2;
+        pbVar2 = pbVar2 + 1;
+        puVar3 = puVar3 + 1;
+        *puVar3 = (char)((int)(((short)(ushort)*pbVar2 * 2 + (uint)bVar1) * 0x2ab + 0x2ab) >> 0xb);
+      } while (pbVar4 != pbVar2);
+      iVar5 = iVar5 + 1;
+      param_2 = param_2 + param_3;
+      param_1 = param_1 + param_3;
+      pbVar4 = pbVar4 + param_3;
+    } while (param_5 != iVar5);
+  }
+  return;
+}

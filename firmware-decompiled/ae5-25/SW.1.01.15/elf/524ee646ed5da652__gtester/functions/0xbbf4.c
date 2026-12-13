@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 g_assertion_message_cmpnum 的调用。
+// 名称：FUN_0000bbf4
+// 地址：0xbbf4
+// 组件：gtester
+// 反编译器：Ghidra 12.2
+
+void FUN_0000bbf4(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    FUN_0000c244(*param_1,0);
+    FUN_0000c244(0,0);
+    g_assertion_message_cmpnum(&DAT_0000c388,"gtester.c",0x2c3,"fixture_setup","*fix == 0");
+  }
+  *param_1 = -0x21524111;
+  return;
+}

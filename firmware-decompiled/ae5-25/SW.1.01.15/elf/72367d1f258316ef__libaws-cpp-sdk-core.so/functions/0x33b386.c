@@ -1,0 +1,20 @@
+// 功能：allocator_traits：在指定位置构造对象。
+// 名称：construct<void*,void*>
+// 地址：0x33b386
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* void std::allocator_traits<std::allocator<void*> >::construct<void*,
+   void*>(std::allocator<void*>&, void**, void*&&) */
+
+void std::allocator_traits<std::allocator<void*>>::construct<void*,void*>
+               (allocator *param_1,void **param_2,void **param_3)
+
+{
+  void **ppvVar1;
+
+  ppvVar1 = forward<void*>((type *)param_3);
+  __gnu_cxx::new_allocator<void*>::construct<void*,void*>
+            ((new_allocator<void*> *)param_1,param_2,ppvVar1);
+  return;
+}

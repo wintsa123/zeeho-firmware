@@ -1,0 +1,14 @@
+// 功能：析构 NMServiceProtocol 对象。
+// 名称：~NMServiceProtocol
+// 地址：0x15b60
+// 组件：libnetwork_common.so.1.1.2
+// 反编译器：Ghidra 12.2
+
+/* virtual thunk to network::NMServiceProtocol::~NMServiceProtocol() */
+
+void __thiscall network::NMServiceProtocol::~NMServiceProtocol(NMServiceProtocol *this)
+
+{
+  ~NMServiceProtocol(this + *(int *)(*(int *)this + -0xc));
+  return;
+}

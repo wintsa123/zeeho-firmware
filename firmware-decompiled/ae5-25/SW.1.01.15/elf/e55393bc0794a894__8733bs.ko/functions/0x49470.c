@@ -1,0 +1,178 @@
+// 功能：功能未能确认；可见对 _rtw_memcmp、printk 的调用。
+// 名称：dump_chplan_test
+// 地址：0x49470
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void dump_chplan_test(int param_1)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  undefined4 *puVar5;
+  byte *pbVar6;
+  byte *pbVar7;
+  int iVar8;
+  undefined4 *puVar9;
+  int iVar10;
+  int iVar11;
+  undefined4 *local_40;
+  byte local_2f;
+  byte local_2e;
+  undefined1 auStack_2d [2];
+  undefined1 local_2b;
+
+  puVar9 = &DAT_0011c624;
+  iVar11 = 1;
+  while (iVar10 = iVar11 + 1, iVar11 != 7) {
+    if (1 < iVar10) {
+      puVar5 = (undefined4 *)&DAT_0011c61c;
+      iVar8 = 1;
+      while( true ) {
+        uVar3 = (uint)*(byte *)*puVar9;
+        puVar5 = puVar5 + 1;
+        if ((*(byte *)*puVar5 == uVar3) &&
+           (iVar2 = _rtw_memcmp((byte *)*puVar9 + 1,(byte *)*puVar5 + 1,uVar3 + 1), iVar2 == 1)) {
+          if (param_1 == 0) {
+            if (rtw_drv_log_level != 0) {
+              printk("%s%sRTW: 2G chd:%u and %u is the same\n",&_LC1,&_LC1,iVar10,iVar8);
+            }
+          }
+          else {
+            seq_printf(param_1,"2G chd:%u and %u is the same\n",iVar10,iVar8);
+          }
+        }
+        if (iVar11 == iVar8) break;
+        iVar8 = iVar8 + 1;
+      }
+    }
+    puVar9 = puVar9 + 1;
+    iVar11 = iVar10;
+  }
+  local_40 = &DAT_0011c620;
+  iVar11 = 1;
+  do {
+    pbVar6 = (byte *)*local_40;
+    pbVar7 = pbVar6;
+    if (*pbVar6 != 0) {
+      do {
+        iVar8 = (int)pbVar7 - (int)pbVar6;
+        pbVar7 = pbVar7 + 1;
+        iVar10 = rtw_ch2freq(*pbVar7);
+        if (iVar10 == 0) {
+          if (param_1 == 0) {
+            if (rtw_drv_log_level != 0) {
+              printk("%s%sRTW: 2G invalid ch:%u at (%d,%d)\n",&_LC1,&_LC1,*pbVar7,iVar11,iVar8);
+            }
+          }
+          else {
+            seq_printf(param_1,"2G invalid ch:%u at (%d,%d)\n",*pbVar7,iVar11,iVar8);
+          }
+        }
+      } while ((int)pbVar7 - (int)pbVar6 < (int)(uint)*pbVar6);
+    }
+    iVar11 = iVar11 + 1;
+    local_40 = local_40 + 1;
+  } while (iVar11 != 8);
+  puVar9 = &DAT_0011c54c;
+  iVar11 = 1;
+  while (iVar10 = iVar11 + 1, iVar11 != 0x35) {
+    if (1 < iVar10) {
+      puVar5 = (undefined4 *)&DAT_0011c544;
+      iVar8 = 1;
+      while( true ) {
+        uVar3 = (uint)*(byte *)*puVar9;
+        puVar5 = puVar5 + 1;
+        if ((*(byte *)*puVar5 == uVar3) &&
+           (iVar2 = _rtw_memcmp((byte *)*puVar9 + 1,(byte *)*puVar5 + 1,uVar3 + 1), iVar2 == 1)) {
+          if (param_1 == 0) {
+            if (rtw_drv_log_level != 0) {
+              printk("%s%sRTW: 5G chd:%u and %u is the same\n",&_LC1,&_LC1,iVar10,iVar8);
+            }
+          }
+          else {
+            seq_printf(param_1,"5G chd:%u and %u is the same\n",iVar10,iVar8);
+          }
+        }
+        if (iVar11 == iVar8) break;
+        iVar8 = iVar8 + 1;
+      }
+    }
+    puVar9 = puVar9 + 1;
+    iVar11 = iVar10;
+  }
+  iVar11 = 1;
+  puVar9 = (undefined4 *)&DAT_0011c544;
+  do {
+    puVar9 = puVar9 + 1;
+    pbVar7 = (byte *)*puVar9;
+    if (*pbVar7 != 0) {
+      pbVar6 = pbVar7;
+      do {
+        iVar8 = (int)pbVar6 - (int)pbVar7;
+        pbVar6 = pbVar6 + 1;
+        iVar10 = rtw_ch2freq(*pbVar6);
+        if (iVar10 == 0) {
+          if (param_1 == 0) {
+            if (rtw_drv_log_level != 0) {
+              printk("%s%sRTW: 5G invalid ch:%u at (%d,%d)\n",&_LC1,&_LC1,*pbVar6,iVar11,iVar8);
+            }
+          }
+          else {
+            seq_printf(param_1,"5G invalid ch:%u at (%d,%d)\n",*pbVar6,iVar11,iVar8);
+          }
+        }
+      } while ((int)pbVar6 - (int)pbVar7 < (int)(uint)*pbVar7);
+    }
+    iVar11 = iVar11 + 1;
+  } while (puVar9 != (undefined4 *)&DAT_0011c618);
+  uVar3 = 0;
+  do {
+    iVar11 = rtw_is_channel_plan_valid(uVar3 & 0xff);
+    if ((iVar11 != 0) && (0 < (int)uVar3)) {
+      uVar4 = 0;
+      do {
+        iVar11 = rtw_is_channel_plan_valid(uVar4 & 0xff);
+        if ((iVar11 != 0) &&
+           (iVar11 = _rtw_memcmp(&_LANCHOR0 + uVar3 * 4,&_LANCHOR0 + uVar4 * 4,4), iVar11 == 1)) {
+          if (param_1 == 0) {
+            if (rtw_drv_log_level != 0) {
+              printk("%s%sRTW: channel plan 0x%02x and 0x%02x is the same\n",&_LC1,&_LC1,uVar3,uVar4
+                    );
+            }
+          }
+          else {
+            seq_printf(param_1,"channel plan 0x%02x and 0x%02x is the same\n",uVar3,uVar4);
+          }
+        }
+        uVar4 = uVar4 + 1;
+      } while (uVar4 != uVar3);
+    }
+    uVar3 = uVar3 + 1;
+  } while (uVar3 != 0x80);
+  local_2f = 0x41;
+  do {
+    local_2e = 0x41;
+    do {
+      iVar11 = rtw_get_chplan_from_country(&local_2f,auStack_2d);
+      uVar1 = local_2b;
+      if ((iVar11 != 0) && (iVar11 = rtw_is_channel_plan_valid(local_2b), iVar11 == 0)) {
+        if (param_1 == 0) {
+          if (rtw_drv_log_level != 0) {
+            printk("%s%sRTW: country \"%c%c\" has invalid chplan:0x%02X\n",&_LC1,&_LC1,local_2f,
+                   local_2e,uVar1);
+          }
+        }
+        else {
+          seq_printf(param_1,"country \"%c%c\" has invalid chplan:0x%02X\n",local_2f,local_2e,uVar1)
+          ;
+        }
+      }
+      local_2e = local_2e + 1;
+    } while (local_2e < 0x5b);
+    local_2f = local_2f + 1;
+  } while (local_2f < 0x5b);
+  return;
+}

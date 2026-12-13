@@ -1,0 +1,58 @@
+// 功能：功能未能确认；检查条件 param_4 < 0xef。
+// 名称：FUN_000201c8
+// 地址：0x201c8
+// 组件：liblzo2.so
+// 反编译器：Ghidra 12.2
+
+char * FUN_000201c8(int param_1,char *param_2,char *param_3,uint param_4)
+
+{
+  byte bVar1;
+  char *pcVar2;
+  char *pcVar4;
+  char *pcVar3;
+  char *pcVar5;
+  uint uVar6;
+
+  *(uint *)(param_1 + 0x3c) = *(int *)(param_1 + 0x3c) + param_4;
+  bVar1 = (byte)param_4;
+  if (*(char **)(param_1 + 0x28) == param_2) {
+    if (param_4 < 0xef) {
+      pcVar2 = param_2 + 1;
+      *param_2 = bVar1 + 0x11;
+      goto LAB_000201ea;
+    }
+  }
+  else {
+    if (param_4 < 4) {
+      param_2[-1] = param_2[-1] | bVar1;
+      *(int *)(param_1 + 0x68) = *(int *)(param_1 + 0x68) + 1;
+      pcVar2 = param_2;
+      goto LAB_000201ea;
+    }
+    if (param_4 < 0x13) {
+      pcVar2 = param_2 + 1;
+      *param_2 = bVar1 - 3;
+      *(int *)(param_1 + 0x6c) = *(int *)(param_1 + 0x6c) + 1;
+      goto LAB_000201ea;
+    }
+  }
+  *param_2 = '\0';
+  for (uVar6 = param_4 - 0x12; pcVar5 = param_2 + 1, 0xff < uVar6; uVar6 = uVar6 - 0xff) {
+    *pcVar5 = '\0';
+    param_2 = pcVar5;
+  }
+  pcVar2 = param_2 + 2;
+  *pcVar5 = (char)uVar6;
+  *(int *)(param_1 + 0x70) = *(int *)(param_1 + 0x70) + 1;
+LAB_000201ea:
+  pcVar5 = pcVar2 + -1;
+  pcVar4 = param_3;
+  do {
+    pcVar3 = pcVar4 + 1;
+    pcVar5 = pcVar5 + 1;
+    *pcVar5 = *pcVar4;
+    pcVar4 = pcVar3;
+  } while (pcVar3 != param_3 + param_4);
+  return pcVar2 + param_4;
+}

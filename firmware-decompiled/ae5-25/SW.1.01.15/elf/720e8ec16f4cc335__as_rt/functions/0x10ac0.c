@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：write
+// 地址：0x10ac0
+// 组件：as_rt
+// 反编译器：Ghidra 12.2
+
+/* AudioTrack::write(unsigned char*, int, bool) */
+
+void AudioTrack::write(uchar *param_1,int param_2,bool param_3)
+
+{
+  uint local_14 [2];
+
+  local_14[0] = (uint)param_3;
+  (**(code **)(*(int *)param_1 + 0x60))(param_1,param_2,local_14);
+  return;
+}

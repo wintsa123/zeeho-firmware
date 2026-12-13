@@ -1,0 +1,57 @@
+// 功能：功能未能确认；可见对 av_get_packet、av_grow_packet 的调用。
+// 名称：av_append_packet
+// 地址：0x9d2ec
+// 组件：libavformat.so.56.15.102
+// 反编译器：Ghidra 12.2
+
+int av_append_packet(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined8 uVar5;
+
+  if (*(int *)(param_2 + 0x1c) == 0) {
+    iVar4 = av_get_packet();
+    return iVar4;
+  }
+  iVar3 = *(int *)(param_2 + 0x1c);
+  uVar5 = *(undefined8 *)(param_2 + 0x40);
+  iVar4 = iVar3;
+  while( true ) {
+    iVar2 = param_3;
+    if (((5000000 < param_3) && (iVar2 = FUN_0009d104(param_1,param_3), *(int *)(param_1 + 100) < 0)
+        ) && (49999999 < iVar2)) {
+      iVar2 = 50000000;
+    }
+    iVar1 = av_grow_packet(param_2,iVar2);
+    if (iVar1 < 0) break;
+    iVar1 = avio_read(param_1,*(int *)(param_2 + 0x18) + iVar4);
+    if (iVar2 != iVar1) {
+      if (-1 < iVar1) {
+        iVar4 = iVar4 + iVar1;
+      }
+      av_shrink_packet(param_2,iVar4);
+      break;
+    }
+    param_3 = param_3 - iVar2;
+    if (param_3 < 1) goto LAB_0009d288;
+    iVar4 = *(int *)(param_2 + 0x1c);
+  }
+  if (0 < param_3) {
+    *(uint *)(param_2 + 0x24) = *(uint *)(param_2 + 0x24) | 2;
+  }
+LAB_0009d288:
+  iVar4 = *(int *)(param_2 + 0x1c);
+  *(undefined8 *)(param_2 + 0x40) = uVar5;
+  if (iVar4 == 0) {
+    av_free_packet(param_2);
+    iVar4 = *(int *)(param_2 + 0x1c);
+  }
+  if (iVar3 < iVar4) {
+    iVar1 = iVar4 - iVar3;
+  }
+  return iVar1;
+}

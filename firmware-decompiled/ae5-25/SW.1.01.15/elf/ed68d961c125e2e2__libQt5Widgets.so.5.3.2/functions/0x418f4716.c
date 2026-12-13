@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见调用方 QSplitter::childEvent。
+// 名称：FUN_418f4716
+// 地址：0x418f4716
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_418f4716(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 extraout_r2;
+  undefined4 uVar3;
+  undefined4 extraout_r2_00;
+  int extraout_r3;
+  int iVar4;
+  int iVar5;
+
+  iVar5 = 0;
+  iVar1 = FUN_418f6090(param_1 + 300);
+  iVar4 = extraout_r3;
+  uVar3 = extraout_r2;
+  while( true ) {
+    if (iVar1 <= iVar5) {
+      return 0;
+    }
+    piVar2 = (int *)FUN_418f609a(param_1 + 300,iVar5,uVar3,iVar4,param_4);
+    iVar4 = *(int *)(*piVar2 + 0x18);
+    if (iVar4 == param_2) break;
+    iVar5 = iVar5 + 1;
+    uVar3 = extraout_r2_00;
+  }
+  return *piVar2;
+}

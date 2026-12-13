@@ -1,0 +1,57 @@
+// 功能：功能未能确认；可见对 __fxstat、getsockopt 的调用。
+// 名称：FUN_00034430
+// 地址：0x34430
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+uint FUN_00034430(uint param_1,uint param_2,int param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  uint uVar3;
+  uint local_78;
+  socklen_t local_74;
+  stat sStack_70;
+
+  uVar3 = -((int)(param_2 | param_1) >> 0x1f);
+  if (uVar3 != 0) {
+    return 0xffffffea;
+  }
+  iVar1 = __fxstat(3,param_1,&sStack_70);
+  if (iVar1 < 0) goto LAB_00034496;
+  if ((sStack_70.st_mode & 0xf000) == 0xc000) {
+    if (param_2 != 0) {
+      local_74 = 4;
+      local_78 = uVar3;
+      iVar1 = getsockopt(param_1,1,3,&local_78,&local_74);
+      if (iVar1 < 0) goto LAB_00034496;
+      if (local_74 != 4) {
+        return 0xffffffea;
+      }
+      if (param_2 != local_78) goto LAB_0003445c;
+    }
+    if (param_3 < 0) {
+      uVar3 = 1;
+    }
+    else {
+      local_78 = 0;
+      local_74 = 4;
+      iVar1 = getsockopt(param_1,1,0x1e,&local_78,&local_74);
+      if (iVar1 < 0) {
+LAB_00034496:
+        piVar2 = __errno_location();
+        return -*piVar2;
+      }
+      if (local_74 != 4) {
+        return 0xffffffea;
+      }
+      uVar3 = (uint)((local_78 == 0) == (param_3 == 0));
+    }
+  }
+  else {
+LAB_0003445c:
+    uVar3 = 0;
+  }
+  return uVar3;
+}

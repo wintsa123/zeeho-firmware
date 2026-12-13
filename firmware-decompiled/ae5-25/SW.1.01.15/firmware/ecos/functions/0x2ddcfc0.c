@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见返回表达式 uVar2 / 10。
+// 名称：FUN_ram_02ddcfc0
+// 地址：0x2ddcfc0
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+uint FUN_ram_02ddcfc0(char *param_1,uint param_2)
+
+{
+  char cVar1;
+  uint uVar2;
+  char *pcVar3;
+
+  uVar2 = 0;
+  pcVar3 = param_1;
+  while (((int)pcVar3 - (int)param_1 & 0xffU) < param_2) {
+    cVar1 = *pcVar3;
+    pcVar3 = pcVar3 + 1;
+    if (9 < (byte)(cVar1 - 0x30)) break;
+    uVar2 = (uVar2 + (byte)(cVar1 - 0x30)) * 10;
+  }
+  return uVar2 / 10;
+}

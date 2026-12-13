@@ -1,0 +1,30 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
+// 名称：dbus_bus_get_unique_name
+// 地址：0x420184d8
+// 组件：libdbus-1.so.3.8.12
+// 反编译器：Ghidra 12.2
+
+undefined4 dbus_bus_get_unique_name(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  if (param_1 == 0) {
+    FUN_4202c04c(DAT_42049414,"dbus_bus_get_unique_name","connection != NULL","dbus-bus.c",0x334);
+    uVar2 = 0;
+  }
+  else {
+    iVar1 = FUN_42029ca0(6);
+    if (iVar1 == 0) {
+      return 0;
+    }
+    iVar1 = FUN_42017dcc(param_1);
+    uVar2 = 0;
+    if (iVar1 != 0) {
+      uVar2 = *(undefined4 *)(iVar1 + 4);
+    }
+    FUN_42029b98(6);
+  }
+  return uVar2;
+}

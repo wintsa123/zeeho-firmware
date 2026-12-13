@@ -1,0 +1,15 @@
+// 功能：通过过程链接表转发对 DirectFB::ISurface_Real::PreReadBuffer 的调用。
+// 名称：PreReadBuffer
+// 地址：0x324e4
+// 组件：libdirectfb-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+DirectFB::ISurface_Real::PreReadBuffer
+          (ISurface_Real *this,__DFB_CoreSurfaceBuffer *param_1,DFBRectangle *param_2,
+          __DFB_CoreSurfaceAllocation **param_3)
+
+{
+  PreReadBuffer(this,param_1,param_2,param_3);
+  return;
+}

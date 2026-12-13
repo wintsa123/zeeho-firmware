@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 get_string、syslog 的调用。
+// 名称：FUN_00011a4c
+// 地址：0x11a4c
+// 组件：libdns_sd.so.1
+// 反编译器：Ghidra 12.2
+
+void FUN_00011a4c(int param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  int local_90c;
+  undefined1 auStack_908 [256];
+  undefined1 auStack_808 [1012];
+  undefined1 auStack_414 [1012];
+
+  local_90c = param_3;
+  get_string(&local_90c,param_4,auStack_908,0x100);
+  get_string(&local_90c,param_4,auStack_808,0x3f1);
+  get_string(&local_90c,param_4,auStack_414,0x3f1);
+  if (local_90c == 0) {
+    syslog(4,"dnssd_clientstub handle_regservice_response: error reading result from daemon");
+  }
+  else {
+    (**(code **)(param_1 + 0x2c))
+              (param_1,*(undefined4 *)(param_2 + 0x1c),*(undefined4 *)(param_2 + 0x24),auStack_908,
+               auStack_808,auStack_414,*(undefined4 *)(param_1 + 0x30));
+  }
+  return;
+}

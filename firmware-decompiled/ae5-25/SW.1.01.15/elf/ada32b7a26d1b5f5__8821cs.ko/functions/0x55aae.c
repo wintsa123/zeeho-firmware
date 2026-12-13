@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 名称：rtw_get_tx_bw_bmp_of_ht_rate
+// 地址：0x55aae
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+uint rtw_get_tx_bw_bmp_of_ht_rate(int param_1,uint param_2,int param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+
+  if ((param_2 ^ 0x80) < 0x20) {
+    uVar2 = 1 << (param_2 - 0x80 & 0xff);
+    if (*(uint *)(param_1 + 0xa68) < uVar2) {
+      uVar1 = 0;
+    }
+    else {
+      uVar1 = 4;
+    }
+    if ((param_3 != 0) && (uVar2 <= *(uint *)(param_1 + 0xa6c))) {
+      uVar1 = uVar1 | 8;
+    }
+  }
+  else {
+    warn_slowpath_null("../sdk/wifi/drivers/rtl8821cs/core/rtw_xmit.c",0x2bd,param_3,param_1,param_4
+                      );
+    uVar1 = 0;
+  }
+  return uVar1;
+}

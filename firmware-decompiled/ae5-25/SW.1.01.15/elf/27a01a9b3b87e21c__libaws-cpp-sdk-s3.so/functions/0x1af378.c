@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 __gnu_cxx::new_allocator::new_allocator 的调用。
+// 名称：new_allocator
+// 地址：0x1af378
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+void __gnu_cxx::
+     new_allocator<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>::
+     new_allocator(new_allocator *param_1)
+
+{
+  new_allocator(param_1);
+  return;
+}

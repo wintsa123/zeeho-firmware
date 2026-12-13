@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 rtw_set_auth 的调用。
+// 名称：rtw_set_802_11_authentication_mode
+// 地址：0x230d4
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+bool rtw_set_802_11_authentication_mode(int param_1,uint param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+
+  *(uint *)(param_1 + 0x1e0c) = param_2;
+  uVar2 = param_2;
+  if (3 < param_2) {
+    uVar2 = 0x16f8;
+    param_3 = 2;
+  }
+  if (3 < param_2) {
+    *(undefined4 *)(param_1 + uVar2) = param_3;
+  }
+  iVar1 = rtw_set_auth();
+  return iVar1 == 1;
+}

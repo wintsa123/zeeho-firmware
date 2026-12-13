@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 _M_erase、std::__cxx11::string::_M_dispose 的调用。
+// 名称：_M_erase
+// 地址：0x18038
+// 组件：libservice_framework_2_0.so.1.0.4
+// 反编译器：Ghidra 12.2
+
+/* std::_Rb_tree<std::__cxx11::string, std::pair<std::__cxx11::string const, void* (*)()>,
+   std::_Select1st<std::pair<std::__cxx11::string const, void* (*)()> >,
+   std::less<std::__cxx11::string >, std::allocator<std::pair<std::__cxx11::string const, void*
+   (*)()> > >::_M_erase(std::_Rb_tree_node<std::pair<std::__cxx11::string const, void* (*)()> >*) */
+
+void __thiscall
+std::
+_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,void*(*)()>,std::_Select1st<std::pair<std::__cxx11::string_const,void*(*)()>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,void*(*)()>>>
+::_M_erase(_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,void*(*)()>,std::_Select1st<std::pair<std::__cxx11::string_const,void*(*)()>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,void*(*)()>>>
+           *this,_Rb_tree_node *param_1)
+
+{
+  _Rb_tree_node *p_Var1;
+
+  while (param_1 != (_Rb_tree_node *)0x0) {
+    _M_erase(this,*(_Rb_tree_node **)(param_1 + 0xc));
+    p_Var1 = *(_Rb_tree_node **)(param_1 + 8);
+    std::__cxx11::string::_M_dispose();
+    operator_delete(param_1);
+    param_1 = p_Var1;
+  }
+  return;
+}

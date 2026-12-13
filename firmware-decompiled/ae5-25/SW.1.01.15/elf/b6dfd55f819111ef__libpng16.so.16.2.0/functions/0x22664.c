@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见将 param_3 写入 param_2 偏移 0xc0 处的操作。
+// 名称：png_set_pHYs
+// 地址：0x22664
+// 组件：libpng16.so.16.2.0
+// 反编译器：Ghidra 12.2
+
+void png_set_pHYs(int param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined1 param_5)
+
+{
+  if ((param_1 != 0) && (param_2 != 0)) {
+    *(undefined4 *)(param_2 + 0xc0) = param_3;
+    *(undefined4 *)(param_2 + 0xc4) = param_4;
+    *(undefined1 *)(param_2 + 200) = param_5;
+    *(uint *)(param_2 + 8) = *(uint *)(param_2 + 8) | 0x80;
+  }
+  return;
+}

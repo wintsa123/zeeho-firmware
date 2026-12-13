@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 malloc 的调用。
+// 名称：FUN_00018038
+// 地址：0x18038
+// 组件：as_server
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00018038(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+
+  puVar1 = malloc(0x14);
+  if (puVar1 == (undefined4 *)0x0) {
+    FUN_0003a7c0("<3>[%s %s %s %d] ERR: ",&DAT_0003e11c,"src/DrvAuxiliaryAudioBuddy.cpp","writeDone"
+                 ,0x456,"malloc memory of msg failed\n");
+    uVar2 = 0xfffff830;
+  }
+  else {
+    puVar1[1] = 0;
+    puVar1[2] = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+    puVar1[3] = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+    puVar1[4] = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+    *puVar1 = param_2;
+    puVar1[2] = 5;
+    FUN_00017d4c(param_1);
+    uVar2 = 0;
+  }
+  return uVar2;
+}

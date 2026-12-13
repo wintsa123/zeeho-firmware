@@ -1,0 +1,34 @@
+// 功能：功能未能确认；函数体调用了 FUN_00074bf4。
+// 名称：FUN_00073ec4
+// 地址：0x73ec4
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+int FUN_00073ec4(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 auStack_1b4 [136];
+  char *local_12c;
+
+  if ((param_1 == 0) || (iVar1 = FUN_00074bf4(param_1,auStack_1b4), iVar1 < 0)) {
+    iVar1 = 1;
+  }
+  else {
+    iVar1 = 0;
+    if ((local_12c != (char *)0x0) && (iVar1 = 0, *local_12c != '\0')) {
+      iVar1 = 1;
+    }
+    if ((param_2 == 0) || (iVar2 = FUN_00074bf4(param_2,auStack_1b4), iVar2 < 0)) {
+      iVar1 = -1;
+    }
+    else if ((local_12c == (char *)0x0) || (*local_12c == '\0')) {
+      iVar1 = -iVar1;
+    }
+    else {
+      iVar1 = 1 - iVar1;
+    }
+  }
+  return iVar1;
+}

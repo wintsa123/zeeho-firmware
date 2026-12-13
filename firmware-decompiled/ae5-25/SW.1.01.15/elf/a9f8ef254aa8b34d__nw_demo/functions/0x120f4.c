@@ -1,0 +1,13 @@
+// 功能：调用 operator_delete 释放对象存储空间。
+// 名称：FUN_000120f4
+// 地址：0x120f4
+// 组件：nw_demo
+// 反编译器：Ghidra 12.2
+
+void * FUN_000120f4(void *param_1)
+
+{
+  FUN_000120c0();
+  operator_delete(param_1,0x14);
+  return param_1;
+}

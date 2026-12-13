@@ -1,0 +1,46 @@
+// 功能：功能未能确认；可见对 ap_get_module、CsrBtScSetSecInLevel 的调用。
+// 名称：CsrBtHidhSecurityInReqHandler
+// 地址：0x148314
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtHidhSecurityInReqHandler(int param_1)
+
+{
+  undefined2 uVar1;
+  int iVar2;
+  undefined2 uVar3;
+  int iVar4;
+  undefined2 *puVar5;
+  undefined4 uVar6;
+  int iVar7;
+
+  iVar2 = __stack_chk_guard;
+  iVar7 = *(int *)(param_1 + 0x24);
+  uVar3 = *(undefined2 *)(iVar7 + 4);
+  iVar4 = ap_get_module();
+  if (iVar4 - 0x8701U < 4) {
+    uVar6 = 100;
+  }
+  else {
+    uVar6 = 0x74;
+  }
+  uVar3 = CsrBtScSetSecInLevel(param_1 + 0x37e,uVar3,0x60,uVar6,0,7);
+  iVar4 = __stack_chk_guard;
+  if (iVar2 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  uVar1 = *(undefined2 *)(iVar7 + 2);
+  puVar5 = (undefined2 *)CsrPmemAlloc(6);
+  iVar2 = __stack_chk_guard;
+  puVar5[2] = 0x1a;
+  puVar5[1] = uVar3;
+  *puVar5 = 0x800b;
+  if (iVar4 != iVar2) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  CsrSchedMessagePut(uVar1,0x11f,puVar5);
+  return;
+}

@@ -1,0 +1,623 @@
+[
+  {
+    "address": "0x26000",
+    "name": "read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26008",
+    "name": "getDispFbAnchor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::getDispFbAnchor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2600c",
+    "name": "getContrast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::getContrast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26010",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26014",
+    "name": "~VideoDecoder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::~VideoDecoder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26018",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2601c",
+    "name": "Parameter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::Parameter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26020",
+    "name": "stall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::TransCaller::stall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26024",
+    "name": "setEndOfStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::setEndOfStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26028",
+    "name": "TransCaller",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::TransCaller::TransCaller",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2602c",
+    "name": "VideoRender",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::VideoRender",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26034",
+    "name": "init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26038",
+    "name": "getVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::getVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2603c",
+    "name": "writeByte",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::writeByte",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26040",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26044",
+    "name": "writeUint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::writeUint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26048",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2604c",
+    "name": "~VideoUiRender",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoUiRender::~VideoUiRender",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26050",
+    "name": "writeString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::writeString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26054",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2605c",
+    "name": "write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26060",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26064",
+    "name": "getHue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::getHue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26068",
+    "name": "clearOutFrame",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::clearOutFrame",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2606c",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26070",
+    "name": "getSaturation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::getSaturation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26074",
+    "name": "transform",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Callee::transform",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26078",
+    "name": "deInit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::deInit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2607c",
+    "name": "transform",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Callee::transform",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26080",
+    "name": "initCheck",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::initCheck",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26084",
+    "name": "putFrame",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::putFrame",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26088",
+    "name": "configFrameBuffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::configFrameBuffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2608c",
+    "name": "readInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::readInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26090",
+    "name": "getVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::getVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26094",
+    "name": "clearDecFrame",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::clearDecFrame",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26098",
+    "name": "getFrame",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::getFrame",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2609c",
+    "name": "init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoUiRender::init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260a0",
+    "name": "init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260a4",
+    "name": "getFrameShareBuffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoUiRender::getFrameShareBuffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260a8",
+    "name": "writeFrame",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoUiRender::writeFrame",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260ac",
+    "name": "~VideoRender",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::~VideoRender",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260b0",
+    "name": "setSrcWin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::setSrcWin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260b4",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260b8",
+    "name": "writeInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::writeInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260bc",
+    "name": "printf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::printf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260c0",
+    "name": "run",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::TransCaller::run",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260c4",
+    "name": "getInitialInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::getInitialInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260c8",
+    "name": "VideoUiRender",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoUiRender::VideoUiRender",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260d4",
+    "name": "setHue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::setHue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260d8",
+    "name": "setDispWin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::setDispWin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260dc",
+    "name": "decodeFrame",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::decodeFrame",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260e0",
+    "name": "readByte",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::readByte",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260e4",
+    "name": "setBrightness",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::setBrightness",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260e8",
+    "name": "readLongLong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Parameter::readLongLong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260ec",
+    "name": "setSaturation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::setSaturation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260f0",
+    "name": "setContrast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::setContrast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260f4",
+    "name": "getInputBuffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::getInputBuffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260f8",
+    "name": "getBrightness",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::getBrightness",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260fc",
+    "name": "LogPrint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::LogPrint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26100",
+    "name": "anchor2VirtAddr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::anchor2VirtAddr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26104",
+    "name": "initCheck",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::initCheck",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26108",
+    "name": "control",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoUiRender::control",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2610c",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26110",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26114",
+    "name": "initCheck",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoUiRender::initCheck",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2611c",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26128",
+    "name": "VideoDecoder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoDecoder::VideoDecoder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2612c",
+    "name": "getDispFbNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::VideoRender::getDispFbNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26130",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

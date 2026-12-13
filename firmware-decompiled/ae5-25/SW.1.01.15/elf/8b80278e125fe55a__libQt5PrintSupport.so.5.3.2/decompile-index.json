@@ -1,0 +1,484 @@
+{
+  "target_sha256": "8b80278e125fe55a131c59ae5f82d198c23675734f25ae0ff5f3856da28320d7",
+  "input_sha256": "8b80278e125fe55a131c59ae5f82d198c23675734f25ae0ff5f3856da28320d7",
+  "component": "libQt5PrintSupport.so.5.3.2",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 47,
+    "external": 35,
+    "entries": 82,
+    "functions": 47,
+    "unconfirmed": 11,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "1a95882387c5e397cebc34c04c81af757f0f33f2cfdb01250c89d1c066cf59d7",
+  "functions": [
+    {
+      "address": "0x10fac",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10fac.c",
+      "sha256": "f538de3eb70a1b30bfd0352a10edc434171298196f58a7dc560e6fc573ff76c1",
+      "status": "written"
+    },
+    {
+      "address": "0x10fcc",
+      "name": "~QFactoryLoader",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QFactoryLoader::~QFactoryLoader",
+      "relative_path": "functions/0x10fcc.c",
+      "sha256": "e0848f51ca945818b8e4e183cbd68640ff3b1f8224d5dd8cb0230d49c1cf62f2",
+      "status": "written"
+    },
+    {
+      "address": "0x10fd8",
+      "name": "freeData",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QMapDataBase::freeData",
+      "relative_path": "functions/0x10fd8.c",
+      "sha256": "a45e099cc2bd7a136d86af6257efb9137057e5b039c5ccfb4b8ae9ddf31c5bd4",
+      "status": "written"
+    },
+    {
+      "address": "0x10fe4",
+      "name": "qAddPostRoutine",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::qAddPostRoutine",
+      "relative_path": "functions/0x10fe4.c",
+      "sha256": "ef14244c1cabf4ebf388b5ebf200e7b89e92a8d2b42a4b946da8f72adf70f968",
+      "status": "written"
+    },
+    {
+      "address": "0x10ff0",
+      "name": "indexOf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QFactoryLoader::indexOf",
+      "relative_path": "functions/0x10ff0.c",
+      "sha256": "beac3dd55f968baaa8693ec34cc7547cae98bc305030861a572ad249a2f7b672",
+      "status": "written"
+    },
+    {
+      "address": "0x10ffc",
+      "name": "qt_metacall",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::QObject::qt_metacall",
+      "relative_path": "functions/0x10ffc.c",
+      "sha256": "2196639e2be308237e0190c4513787176ed815c8f7888b6e31032f6598c3aba4",
+      "status": "written"
+    },
+    {
+      "address": "0x11000",
+      "name": "qt_metacall",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QObject::qt_metacall",
+      "relative_path": "functions/0x11000.c",
+      "sha256": "4e7d149036fb1e9d6af51dae89449017db7d7935a59cde3015e90f5cddca3f3e",
+      "status": "written"
+    },
+    {
+      "address": "0x1101c",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x1101c.c",
+      "sha256": "ace4b82f6b85820bd8bd62765fc80b7e2a99d3ae8b0c1b7c5ba8114d79dd1acd",
+      "status": "written"
+    },
+    {
+      "address": "0x1102c",
+      "name": "__aeabi_atexit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+      "relative_path": "functions/0x1102c.c",
+      "sha256": "9dff1289264b7dc52ed164787281d83a6ee9a8725283f1c59a33385cfdfaae18",
+      "status": "written"
+    },
+    {
+      "address": "0x11038",
+      "name": "keyMap",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QFactoryLoader::keyMap",
+      "relative_path": "functions/0x11038.c",
+      "sha256": "4cd15adbbe2ae6ed32fca2e7b14fef346cfc1213e6f587021b0f5dace7770eff",
+      "status": "written"
+    },
+    {
+      "address": "0x11044",
+      "name": "qRegisterResourceData",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::qRegisterResourceData",
+      "relative_path": "functions/0x11044.c",
+      "sha256": "a373288e7a813ca45d4a83462e408940215870ed9502880f381e0118116c51d6",
+      "status": "written"
+    },
+    {
+      "address": "0x11050",
+      "name": "deallocate",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QArrayData::deallocate",
+      "relative_path": "functions/0x11050.c",
+      "sha256": "730d0e93ea10faba530a575856572345c596771c61a300ebb3c33b3116a35fef",
+      "status": "written"
+    },
+    {
+      "address": "0x1105c",
+      "name": "fromLatin1_helper",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QString::fromLatin1_helper",
+      "relative_path": "functions/0x1105c.c",
+      "sha256": "284ab79854d1df9778644c5bc71910c0be45b305eae4e26bf21c5f148291f4e7",
+      "status": "written"
+    },
+    {
+      "address": "0x11068",
+      "name": "__cxa_guard_acquire",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+      "relative_path": "functions/0x11068.c",
+      "sha256": "bb12991ef6679a0f5c2203c39e9cb7d9f9b5f8321f134af1fcbb41e29cd16191",
+      "status": "written"
+    },
+    {
+      "address": "0x11074",
+      "name": "QObject",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QObject::QObject",
+      "relative_path": "functions/0x11074.c",
+      "sha256": "840f9dbafb6c779fa03620d6819d97852d617f3cf166f69b69c427ffbf3b406a",
+      "status": "written"
+    },
+    {
+      "address": "0x11080",
+      "name": "freeTree",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QMapDataBase::freeTree",
+      "relative_path": "functions/0x11080.c",
+      "sha256": "54d7bb5ecd5c1af55d2aa7b2f0252b9f0aeb35f29377dc3fefda03cedb538239",
+      "status": "written"
+    },
+    {
+      "address": "0x1108c",
+      "name": "__cxa_guard_release",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+      "relative_path": "functions/0x1108c.c",
+      "sha256": "ab03930e76bc5c0f6b5cd64f7ac95fd7e3c2d17eea922fcbdc8866f2271a014f",
+      "status": "written"
+    },
+    {
+      "address": "0x110a8",
+      "name": "QFactoryLoader",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QFactoryLoader::QFactoryLoader",
+      "relative_path": "functions/0x110a8.c",
+      "sha256": "f03f836d5e85f1229070ff271fbf898894630ce5ad58838f161b53d88f1c8fe8",
+      "status": "written"
+    },
+    {
+      "address": "0x110b4",
+      "name": "strcmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcmp",
+      "relative_path": "functions/0x110b4.c",
+      "sha256": "de5c42ae16d159ec49d014231f8a1dc3ebcd42ded0fb7d0b10108507113bbcc3",
+      "status": "written"
+    },
+    {
+      "address": "0x110c0",
+      "name": "~QPlatformPrinterSupportPlugin",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "QPlatformPrinterSupportPlugin::~QPlatformPrinterSupportPlugin",
+      "relative_path": "functions/0x110c0.c",
+      "sha256": "8d716a0db1094284557c3a0988934e333ee45a8ce569b93de1cd58da578bb0d8",
+      "status": "written"
+    },
+    {
+      "address": "0x110cc",
+      "name": "instance",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QFactoryLoader::instance",
+      "relative_path": "functions/0x110cc.c",
+      "sha256": "c01d438748cd48aa3c233adcb1323921409d41c5fbd77b1c0b969108a1ee51a6",
+      "status": "written"
+    },
+    {
+      "address": "0x110d8",
+      "name": "~QObject",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QObject::~QObject",
+      "relative_path": "functions/0x110d8.c",
+      "sha256": "09621cf954b4b3d3a17ea9171cb57158a7634c5c8c7ffb43ac45d274bf03dfe5",
+      "status": "written"
+    },
+    {
+      "address": "0x110e4",
+      "name": "cast",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QMetaObject::cast",
+      "relative_path": "functions/0x110e4.c",
+      "sha256": "2717c2f06a9d9048d52b6da6766f153ecbce30e80482ce82dc508f7d597e415f",
+      "status": "written"
+    },
+    {
+      "address": "0x110fc",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x110fc.c",
+      "sha256": "8ebd7e24118cb8d17be5018a9af0c12985bc8bf8095a40d8e6f92e7245feb0c6",
+      "status": "written"
+    },
+    {
+      "address": "0x11108",
+      "name": "qUnregisterResourceData",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::qUnregisterResourceData",
+      "relative_path": "functions/0x11108.c",
+      "sha256": "013ae25a836ad84dea01bca781c117fac6885d159bae6669c53f64331979b038",
+      "status": "written"
+    },
+    {
+      "address": "0x11114",
+      "name": "entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11114.c",
+      "sha256": "45bda2f9a77cb1bb11757740796375a8cfb7ccf0bdc185274bbb2cdc8db72039",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1113c",
+      "name": "FUN_0001113c",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x1113c.c",
+      "sha256": "062aab2d2e88d2779944a21b6c58c7ccd0157abf54010029fb4917388772630a",
+      "status": "written"
+    },
+    {
+      "address": "0x11160",
+      "name": "FUN_00011160",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11160.c",
+      "sha256": "551515661ce0b83d972651e373e3cc075cd2c040c158ef408dc4dfed60140d91",
+      "status": "written"
+    },
+    {
+      "address": "0x1118c",
+      "name": "FUN_0001118c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1118c.c",
+      "sha256": "ed67d82cd6732450e4e491c73ba31eec05643b890996cdd8b3aa119e042c86d4",
+      "status": "written"
+    },
+    {
+      "address": "0x111c0",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x111c0.c",
+      "sha256": "23877459a6083e74b5bf3a10e4902aeae7fe683ab3e5c67d30b65eaac49b04ab",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11200",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11200.c",
+      "sha256": "cb07aea8e20bb1b058ff542d56c25e5e4e2e9682f10b4203806b74dd91777b4b",
+      "status": "written"
+    },
+    {
+      "address": "0x11214",
+      "name": "FUN_00011214",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11214.c",
+      "sha256": "4bbbd63f4aa7e80cd39b5db053fbe2bbea378cc6c5752eae28e05b88db21932d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x112a4",
+      "name": "QPlatformPrinterSupportPlugin",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QPlatformPrinterSupportPlugin::QPlatformPrinterSupportPlugin",
+      "relative_path": "functions/0x112a4.c",
+      "sha256": "2256d72d4dfa9337a4cda422d483fc737f2a08c88990b3788eda7193c1b8468f",
+      "status": "written"
+    },
+    {
+      "address": "0x112c4",
+      "name": "~QPlatformPrinterSupportPlugin",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QPlatformPrinterSupportPlugin::~QPlatformPrinterSupportPlugin",
+      "relative_path": "functions/0x112c4.c",
+      "sha256": "c0a842ec22fecc37ee65a949f38d948091cae2cd933cad9db26edd235237294a",
+      "status": "written"
+    },
+    {
+      "address": "0x112e4",
+      "name": "~QPlatformPrinterSupportPlugin",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QPlatformPrinterSupportPlugin::~QPlatformPrinterSupportPlugin",
+      "relative_path": "functions/0x112e4.c",
+      "sha256": "30335d7a66b1c9d7bb6a7ae15f0ed6dec43184e9d7fbdae9b2bf89b6a2654527",
+      "status": "written"
+    },
+    {
+      "address": "0x112f6",
+      "name": "get",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QPlatformPrinterSupportPlugin::get",
+      "relative_path": "functions/0x112f6.c",
+      "sha256": "668d2ce75dc03b9ada0d41ddcb78c797f6647491ac4e727800f69e064cf93e55",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x113c4",
+      "name": "FUN_000113c4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x113c4.c",
+      "sha256": "c6aee08c61458ded7852aa87e9ea98ce04590dcf2006857a59e3360284eb851a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x113e4",
+      "name": "FUN_000113e4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x113e4.c",
+      "sha256": "f390f41d0f13be0e5a61113ae7dd1672e109bcd72a6332b3e38c0bbee6ca0d68",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1140e",
+      "name": "FUN_0001140e",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1140e.c",
+      "sha256": "c2912d563989f11748e5c46549f6d5bd1ed5d494f7182cf5b68f88d28c8276b8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11428",
+      "name": "FUN_00011428",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11428.c",
+      "sha256": "2c0fb3bd809fe9f563715fb5e07ca9755223a40e09137fc1feb4fbeaa88b3aea",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11444",
+      "name": "FUN_00011444",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11444.c",
+      "sha256": "d2fe1ea5b61ca436b8b8f7bfe9597ec0f4ffaa47e8a703e902d87b69991a1197",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11464",
+      "name": "FUN_00011464",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11464.c",
+      "sha256": "ec84b0e0ab944795b1270e8daca2c02a50498e38654eb5dc8e66a0fbba99d88a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11484",
+      "name": "FUN_00011484",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11484.c",
+      "sha256": "c3324a86e8023c7b0e7b9fb139822e50bc8d461b9937b4b26bbc67e4ba44dd40",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11492",
+      "name": "metaObject",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QPlatformPrinterSupportPlugin::metaObject",
+      "relative_path": "functions/0x11492.c",
+      "sha256": "94db0beb571428334bf8ca78f05467650d50c349249a2ed3789c2a3a22621893",
+      "status": "written"
+    },
+    {
+      "address": "0x114b8",
+      "name": "qt_metacast",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QPlatformPrinterSupportPlugin::qt_metacast",
+      "relative_path": "functions/0x114b8.c",
+      "sha256": "e0a3484b3c0586c5cb6a0369e80597328d30560843316178e8f10d98e1176deb",
+      "status": "written"
+    },
+    {
+      "address": "0x114e4",
+      "name": "qt_metacall",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QPlatformPrinterSupportPlugin::qt_metacall",
+      "relative_path": "functions/0x114e4.c",
+      "sha256": "06d44fb93444239596e2718eb2bfd8a84fe16f31c68890a6ff66d96086f7f1b4",
+      "status": "written"
+    },
+    {
+      "address": "0x114e8",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x114e8.c",
+      "sha256": "96223ec5eafc2b2947a89cfefbf35b5275f5eb6d18124795c6f88bbc91c8bf40",
+      "status": "written"
+    }
+  ]
+}

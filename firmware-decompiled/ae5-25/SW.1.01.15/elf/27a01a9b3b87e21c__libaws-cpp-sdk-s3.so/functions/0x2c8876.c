@@ -1,0 +1,31 @@
+// 功能：构造 Outcome 对象。
+// 名称：Outcome<Aws::AmazonWebServiceResult<Aws::Utils::Stream::ResponseStream>,Aws::Client::AWSError<Aws::Client::CoreErrors>,0>
+// 地址：0x2c8876
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::Utils::Outcome<Aws::S3::Model::GetBucketPolicyResult,
+   Aws::S3::S3Error>::Outcome<Aws::AmazonWebServiceResult<Aws::Utils::Stream::ResponseStream>,
+   Aws::Client::AWSError<Aws::Client::CoreErrors>,
+   0>(Aws::Utils::Outcome<Aws::AmazonWebServiceResult<Aws::Utils::Stream::ResponseStream>,
+   Aws::Client::AWSError<Aws::Client::CoreErrors> >&&) */
+
+Outcome<Aws::S3::Model::GetBucketPolicyResult,Aws::S3::S3Error> * __thiscall
+Aws::Utils::Outcome<Aws::S3::Model::GetBucketPolicyResult,Aws::S3::S3Error>::
+Outcome<Aws::AmazonWebServiceResult<Aws::Utils::Stream::ResponseStream>,Aws::Client::AWSError<Aws::Client::CoreErrors>,0>
+          (Outcome<Aws::S3::Model::GetBucketPolicyResult,Aws::S3::S3Error> *this,Outcome *param_1)
+
+{
+  type *ptVar1;
+  type *ptVar2;
+
+  ptVar1 = std::move<Aws::AmazonWebServiceResult<Aws::Utils::Stream::ResponseStream>&>
+                     ((AmazonWebServiceResult *)param_1);
+  S3::Model::GetBucketPolicyResult::GetBucketPolicyResult
+            ((GetBucketPolicyResult *)this,(AmazonWebServiceResult *)ptVar1);
+  ptVar2 = std::move<Aws::Client::AWSError<Aws::Client::CoreErrors>&>((AWSError *)(param_1 + 0x20));
+  S3::S3Error::S3Error((S3Error *)(this + 0x1c),(AWSError *)ptVar2);
+  this[200] = *(Outcome<Aws::S3::Model::GetBucketPolicyResult,Aws::S3::S3Error> *)(param_1 + 0xcc);
+  *(undefined4 *)(this + 0xcc) = 0;
+  return this;
+}

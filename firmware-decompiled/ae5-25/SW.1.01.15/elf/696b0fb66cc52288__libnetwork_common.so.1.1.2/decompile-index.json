@@ -1,0 +1,1734 @@
+{
+  "target_sha256": "696b0fb66cc522887e262be92a46254cde4bdca27d065edfb98a2000b572e16c",
+  "input_sha256": "696b0fb66cc522887e262be92a46254cde4bdca27d065edfb98a2000b572e16c",
+  "component": "libnetwork_common.so.1.1.2",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 171,
+    "external": 22,
+    "entries": 193,
+    "functions": 171,
+    "unconfirmed": 13,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "db7da717dc63f5b325b51b41736165c4885fc603dcab7c5d4087894ec1db5874",
+  "functions": [
+    {
+      "address": "0x14c58",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x14c58.c",
+      "sha256": "5e5b260390e5bb9ff4ec3005474dabd473edfb82cc94fabae2312e366192a621",
+      "status": "written"
+    },
+    {
+      "address": "0x14c78",
+      "name": "incStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+      "relative_path": "functions/0x14c78.c",
+      "sha256": "0f2d617fce1a9f6e5f3c4819150637d5e80277946e3a3fc9ac90bc24bf6471fe",
+      "status": "written"
+    },
+    {
+      "address": "0x14c84",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceNotifyFactory>::~sp",
+      "relative_path": "functions/0x14c84.c",
+      "sha256": "85d20064b66d519b4bd1d7975d138247f78b28121beb863cef34e32b54caee99",
+      "status": "written"
+    },
+    {
+      "address": "0x14c90",
+      "name": "assign",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::assign",
+      "relative_path": "functions/0x14c90.c",
+      "sha256": "a71ef84b1e7d64a0513d1ed70afbf0672dcaef3dc7451f361e5baff34ed29d81",
+      "status": "written"
+    },
+    {
+      "address": "0x14c9c",
+      "name": "~NMServiceReply",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceReply::~NMServiceReply",
+      "relative_path": "functions/0x14c9c.c",
+      "sha256": "50f5115eae91f0457fd07d6c6652850f54cc72a7a7d7bc3b994f5f20bf685089",
+      "status": "written"
+    },
+    {
+      "address": "0x14ca8",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceReply>::~sp",
+      "relative_path": "functions/0x14ca8.c",
+      "sha256": "15f201bd739f4b066349dd1d1e08df789f89b859243a473ecf215c71dfa58d14",
+      "status": "written"
+    },
+    {
+      "address": "0x14cb4",
+      "name": "SerializationBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::SerializationBase::SerializationBase",
+      "relative_path": "functions/0x14cb4.c",
+      "sha256": "18c46a04b5de144062ff265367a605933eea390d0f1adc7e026f603c4a15013b",
+      "status": "written"
+    },
+    {
+      "address": "0x14cc4",
+      "name": "operator=",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+      "relative_path": "functions/0x14cc4.c",
+      "sha256": "8a1ef63388bc9e957af4a9f07a6cd423071e625e54de414844861e52756ac2ac",
+      "status": "written"
+    },
+    {
+      "address": "0x14cdc",
+      "name": "~NMServiceProtocol",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceProtocol::~NMServiceProtocol",
+      "relative_path": "functions/0x14cdc.c",
+      "sha256": "00aa502f07a80c9af80e5c2dd9a8a0680eba2683ab006a581e65fbda9f07c4ca",
+      "status": "written"
+    },
+    {
+      "address": "0x14ce8",
+      "name": "ServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceItem::ServiceItem",
+      "relative_path": "functions/0x14ce8.c",
+      "sha256": "e53b0d35501ea94fc5fee6681ed57e2c854be324eb98f0e95a0cd23319084a8a",
+      "status": "written"
+    },
+    {
+      "address": "0x14cf4",
+      "name": "~NMSReplyCommon",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMSReplyCommon::~NMSReplyCommon",
+      "relative_path": "functions/0x14cf4.c",
+      "sha256": "16540aa9a04ecee86b471013a6ba4f5b256c1aa0804be15b087d1e8f228a886a",
+      "status": "written"
+    },
+    {
+      "address": "0x14d00",
+      "name": "~ServiceReply",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceReply::~ServiceReply",
+      "relative_path": "functions/0x14d00.c",
+      "sha256": "29a1b1308442052f47852ec56b702c6adb5d17a405eded120341c8c119ef70ef",
+      "status": "written"
+    },
+    {
+      "address": "0x14d0c",
+      "name": "ServiceReply",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceReply::ServiceReply",
+      "relative_path": "functions/0x14d0c.c",
+      "sha256": "e000b00c8ead8934b8a67bdb1ae76435ff4220eed7518a4f2c1c76c63bcb8061",
+      "status": "written"
+    },
+    {
+      "address": "0x14d18",
+      "name": "~NMServiceNotify",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceNotify::~NMServiceNotify",
+      "relative_path": "functions/0x14d18.c",
+      "sha256": "c2f5046cec54b575b699ec94934131128a14ab9d640cbbe5e9eed7339c6c17b2",
+      "status": "written"
+    },
+    {
+      "address": "0x14d24",
+      "name": "~NMServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceItem::~NMServiceItem",
+      "relative_path": "functions/0x14d24.c",
+      "sha256": "2331c4282c3cfe28aed1b7fccc8f489bcc1463b437cf2ba42b557061e548b36c",
+      "status": "written"
+    },
+    {
+      "address": "0x14d30",
+      "name": "~NMServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceItem::~NMServiceItem",
+      "relative_path": "functions/0x14d30.c",
+      "sha256": "30063c2f1fec9d3c43bb6be82b0bb7db95411c03e98f855a397cc8a89ae0de1d",
+      "status": "written"
+    },
+    {
+      "address": "0x14d3c",
+      "name": "~NMServiceNotifyFactory",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceNotifyFactory::~NMServiceNotifyFactory",
+      "relative_path": "functions/0x14d3c.c",
+      "sha256": "23838d5514f0340a9db12cfb14ac6593e1407791eb18e8857ac61c66c08ec449",
+      "status": "written"
+    },
+    {
+      "address": "0x14d48",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceItem>::~sp",
+      "relative_path": "functions/0x14d48.c",
+      "sha256": "e78d3b73814b424332188d2a285b07950454840a3fa99b9a85cb584dd46da446",
+      "status": "written"
+    },
+    {
+      "address": "0x14d54",
+      "name": "~ServiceReply",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceReply::~ServiceReply",
+      "relative_path": "functions/0x14d54.c",
+      "sha256": "f9863cd30eee8c22c4cad0ad9dafc4e953dda0be9338292c14e88e483d9de6d9",
+      "status": "written"
+    },
+    {
+      "address": "0x14d60",
+      "name": "~ServiceNotify",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceNotify::~ServiceNotify",
+      "relative_path": "functions/0x14d60.c",
+      "sha256": "d7809b98f86b6998a43414b679dd0e17aebd242a1d6d9e003e830db6059f68c7",
+      "status": "written"
+    },
+    {
+      "address": "0x14d6c",
+      "name": "ServiceNotify",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceNotify::ServiceNotify",
+      "relative_path": "functions/0x14d6c.c",
+      "sha256": "cc4489543bd0d6ff6d895deccc4eec3e8f68a694a14b87223790d495eb06a0af",
+      "status": "written"
+    },
+    {
+      "address": "0x14d78",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceNotify>::~sp",
+      "relative_path": "functions/0x14d78.c",
+      "sha256": "f5c2bbb9376fda8a8b42a64ae244adfb89f4611901d5fe1a6282e4df9fa98d08",
+      "status": "written"
+    },
+    {
+      "address": "0x14d84",
+      "name": "NMServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceItem::NMServiceItem",
+      "relative_path": "functions/0x14d84.c",
+      "sha256": "5abeb288299ae5e905459e1448f453005a1ac82e6f1441903469039e8964f295",
+      "status": "written"
+    },
+    {
+      "address": "0x14d90",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceItemFactory>::~sp",
+      "relative_path": "functions/0x14d90.c",
+      "sha256": "8f0ad6475946730acd2f3bcbe9bfbfdf68c293f497aa9af2c660bffc84ceca09",
+      "status": "written"
+    },
+    {
+      "address": "0x14d9c",
+      "name": "~NMSItemManagerCommon",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMSItemManagerCommon::~NMSItemManagerCommon",
+      "relative_path": "functions/0x14d9c.c",
+      "sha256": "e4d34f9d84e8e807d2ce38862de0ca7a7132bc52174632b6cacbf72b11bf7fab",
+      "status": "written"
+    },
+    {
+      "address": "0x14da8",
+      "name": "NMSItemManagerCommon",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMSItemManagerCommon::NMSItemManagerCommon",
+      "relative_path": "functions/0x14da8.c",
+      "sha256": "de26ba4352b4c94da95e4633136412e86d81e3b45a512e0434378e90451a5ca8",
+      "status": "written"
+    },
+    {
+      "address": "0x14db4",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x14db4.c",
+      "sha256": "1a2ebb17e35562a8fed51766175e89f637a548d3de5b9cce47d64dc3b4092ce7",
+      "status": "written"
+    },
+    {
+      "address": "0x14dc0",
+      "name": "~NMServiceItemFactory",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceItemFactory::~NMServiceItemFactory",
+      "relative_path": "functions/0x14dc0.c",
+      "sha256": "65bf954d71854ea2045b6cbee059f04d88aa59b23651dd4bde7ede50820b6331",
+      "status": "written"
+    },
+    {
+      "address": "0x14dcc",
+      "name": "~ServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x14dcc.c",
+      "sha256": "9e15b641936bd2971fdc1885984825658f33b9ac4ff4a84723b667ea4cc090ca",
+      "status": "written"
+    },
+    {
+      "address": "0x14dd8",
+      "name": "decStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+      "relative_path": "functions/0x14dd8.c",
+      "sha256": "66f12734198e3c928d0d6e1c9ce7192bb64bd749d5430c652ead0e099155ead7",
+      "status": "written"
+    },
+    {
+      "address": "0x14de4",
+      "name": "NMSReplyCommon",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMSReplyCommon::NMSReplyCommon",
+      "relative_path": "functions/0x14de4.c",
+      "sha256": "cc45ee9766941a741f6621e22b834cc45c3096556b358358fe9a8bfbdd8ea62a",
+      "status": "written"
+    },
+    {
+      "address": "0x14df0",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x14df0.c",
+      "sha256": "6d15a359b2e078a5ca0af264e77c15e255bc40fd3bbe2b31ee9d8be5979de271",
+      "status": "written"
+    },
+    {
+      "address": "0x14dfc",
+      "name": "~NMServiceNotify",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceNotify::~NMServiceNotify",
+      "relative_path": "functions/0x14dfc.c",
+      "sha256": "f72d9cadc1c4b1da817ddb4852592c70aac2db1663f2deda5cdbe3f3505cc984",
+      "status": "written"
+    },
+    {
+      "address": "0x14e08",
+      "name": "NMServiceNotify",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceNotify::NMServiceNotify",
+      "relative_path": "functions/0x14e08.c",
+      "sha256": "fd9450bf3a036343877b111d24b3e71fbab8e5398e729379e798bbf844fbbade",
+      "status": "written"
+    },
+    {
+      "address": "0x14e14",
+      "name": "_S_copy_chars",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_S_copy_chars",
+      "relative_path": "functions/0x14e14.c",
+      "sha256": "d87017253b30f1d91f371062718d42d448d165e004451b4d8cc8e0e362399f70",
+      "status": "written"
+    },
+    {
+      "address": "0x14e20",
+      "name": "~RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::~RefBase",
+      "relative_path": "functions/0x14e20.c",
+      "sha256": "5a277a5d41040e6b67416609a787f2c794f9fc24bee8321d112c0266b070fd92",
+      "status": "written"
+    },
+    {
+      "address": "0x14e2c",
+      "name": "~ServiceNotify",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceNotify::~ServiceNotify",
+      "relative_path": "functions/0x14e2c.c",
+      "sha256": "734edf45c0428aa118c4e2e1c29beabb842ba4d4ac4a2e9810df674503fcb5de",
+      "status": "written"
+    },
+    {
+      "address": "0x14e38",
+      "name": "RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+      "relative_path": "functions/0x14e38.c",
+      "sha256": "37a59e421db3d89e42af79e662dee46f22660d49da3417839d2428f8e81d736b",
+      "status": "written"
+    },
+    {
+      "address": "0x14e44",
+      "name": "NMServiceReply",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceReply::NMServiceReply",
+      "relative_path": "functions/0x14e44.c",
+      "sha256": "68a4b9dede31fadb6302c16733f60fb940f3b42eb87a25b7996ccf0043c0c868",
+      "status": "written"
+    },
+    {
+      "address": "0x14e50",
+      "name": "NMServiceItemFactory",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceItemFactory::NMServiceItemFactory",
+      "relative_path": "functions/0x14e50.c",
+      "sha256": "ae0a6d10fb01667bde561343a76a8da77de2fe40732b29b9f980f0346d064676",
+      "status": "written"
+    },
+    {
+      "address": "0x14e5c",
+      "name": "_M_dispose",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_dispose",
+      "relative_path": "functions/0x14e5c.c",
+      "sha256": "4bfb2f9a5e362fa462a34537a2fc92d8830bacee6f2cc871984bdde0697f6bad",
+      "status": "written"
+    },
+    {
+      "address": "0x14e68",
+      "name": "~ServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x14e68.c",
+      "sha256": "f490474ce1d869f517f85875368045da4a100fbf3d8387b3dcca83a55839c2bc",
+      "status": "written"
+    },
+    {
+      "address": "0x14e74",
+      "name": "NMSNotifyManagerCommon",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMSNotifyManagerCommon::NMSNotifyManagerCommon",
+      "relative_path": "functions/0x14e74.c",
+      "sha256": "fab937f5cf567bede2cdce92d479aada30650ab67a9235aa258792662a3c57ec",
+      "status": "written"
+    },
+    {
+      "address": "0x14e80",
+      "name": "~NMServiceReply",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceReply::~NMServiceReply",
+      "relative_path": "functions/0x14e80.c",
+      "sha256": "0b6dbca75675ee2c7ff3a86f787613f3173fcbc712c4160007db366f0bcee264",
+      "status": "written"
+    },
+    {
+      "address": "0x14e8c",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x14e8c.c",
+      "sha256": "e98472a54f0a2b4a2206040fde16eb60f88db7abe75415e9554eb3118534d48f",
+      "status": "written"
+    },
+    {
+      "address": "0x14e98",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x14e98.c",
+      "sha256": "6d2720c227e1a603d7677fc1c04db22e838142fa58e55a330562dcce0baf643d",
+      "status": "written"
+    },
+    {
+      "address": "0x14ea4",
+      "name": "~NMServiceReplyFactory",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceReplyFactory::~NMServiceReplyFactory",
+      "relative_path": "functions/0x14ea4.c",
+      "sha256": "6122301ce11c813f314f06351aadddfcd6d98e4542467b1af45565df4346e358",
+      "status": "written"
+    },
+    {
+      "address": "0x14eb0",
+      "name": "NMServiceNotifyFactory",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceNotifyFactory::NMServiceNotifyFactory",
+      "relative_path": "functions/0x14eb0.c",
+      "sha256": "593e747b74419167b50645c610b8191b8e7a0bb5c25428353dd32c876c23cc8e",
+      "status": "written"
+    },
+    {
+      "address": "0x14ebc",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x14ebc.c",
+      "sha256": "61fcdd94be29242669c878836e452966b67af36754640f75315fadd41d42d21e",
+      "status": "written"
+    },
+    {
+      "address": "0x14ec8",
+      "name": "NMServiceReplyFactory",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMServiceReplyFactory::NMServiceReplyFactory",
+      "relative_path": "functions/0x14ec8.c",
+      "sha256": "70086cb0a0e65af5395bccfaab2cf2c97f16c82479e7a9347d413331122d67b7",
+      "status": "written"
+    },
+    {
+      "address": "0x14ed4",
+      "name": "~NMSNotifyManagerCommon",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::NMSNotifyManagerCommon::~NMSNotifyManagerCommon",
+      "relative_path": "functions/0x14ed4.c",
+      "sha256": "9ff9785e2b030dc626e814737abf9eea831c528008d4d75388bd1c3f621974b0",
+      "status": "written"
+    },
+    {
+      "address": "0x14ee0",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x14ee0.c",
+      "sha256": "7ad85d4f1b1b339b2431b3cfbea392afae633804cca3b4e932fae9747b344293",
+      "status": "written"
+    },
+    {
+      "address": "0x14f04",
+      "name": "FUN_00014f04",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14f04.c",
+      "sha256": "bc5827c53be96a363f8ca2b04d338871014b52db87e418101e627bb33cfcbc57",
+      "status": "written"
+    },
+    {
+      "address": "0x14f30",
+      "name": "FUN_00014f30",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14f30.c",
+      "sha256": "1006163f18c9f1523cf78917aacd465c81b55152600af53147b95aaa30a8c4aa",
+      "status": "written"
+    },
+    {
+      "address": "0x14f64",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14f64.c",
+      "sha256": "8dfbb24db533a8dc09267d1a3459bffed451f7bf4083466196d23a15c6da8b2c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14fa4",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14fa4.c",
+      "sha256": "9d4dc60c66fc07c847e1cae8d5330a052f12804e86888b14ec30c704034b8fc7",
+      "status": "written"
+    },
+    {
+      "address": "0x14fa8",
+      "name": "type",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSItemManagerCommon::type",
+      "relative_path": "functions/0x14fa8.c",
+      "sha256": "9a158e578c274bb7e5480330a1648ba21b6a4a82fcc34357d2d6c44486643c4d",
+      "status": "written"
+    },
+    {
+      "address": "0x14fac",
+      "name": "serialization",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSItemManagerCommon::serialization",
+      "relative_path": "functions/0x14fac.c",
+      "sha256": "9bed1a5006d4c9d6c07d30f55d34cd6da2c502ab843ca5e420a9690128520403",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14ff6",
+      "name": "deserialization",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSItemManagerCommon::deserialization",
+      "relative_path": "functions/0x14ff6.c",
+      "sha256": "dc7a29de0642a266f5be2357639c77121d69388c4d3f67b6b38e3a4e1066d930",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150ac",
+      "name": "~ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x150ac.c",
+      "sha256": "28076b122fde80395e555b9565107010f15fc97cb2b29e2e3830906e5f34ce50",
+      "status": "written"
+    },
+    {
+      "address": "0x150b4",
+      "name": "~ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x150b4.c",
+      "sha256": "c6fd3afa5afdd192b11ccfcfb6063e5d931db107e7c90f40c77d1a44c823147f",
+      "status": "written"
+    },
+    {
+      "address": "0x150bc",
+      "name": "~ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x150bc.c",
+      "sha256": "73d0777c77a7c837f5cb4868afd70221f331768f17de64045c54ea25d5f6158d",
+      "status": "written"
+    },
+    {
+      "address": "0x150cc",
+      "name": "~ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x150cc.c",
+      "sha256": "7db409b5c421fb36e647fe2a0b77b3f099694c7ffd527922d410cdd95ca87c5f",
+      "status": "written"
+    },
+    {
+      "address": "0x150e0",
+      "name": "~ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x150e0.c",
+      "sha256": "65a3e1d824141a282dc45bc36e3d39428ec7c930c3ce0d20a0d7a93c7f305fb0",
+      "status": "written"
+    },
+    {
+      "address": "0x1513c",
+      "name": "~NMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItem::~NMServiceItem",
+      "relative_path": "functions/0x1513c.c",
+      "sha256": "6d526489b0fcce08804c47bb136c8a2a1acf43d0beb4dd5e89a924e6d42c617f",
+      "status": "written"
+    },
+    {
+      "address": "0x15144",
+      "name": "~NMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItem::~NMServiceItem",
+      "relative_path": "functions/0x15144.c",
+      "sha256": "4401cde1348477ea23a0b7c305f7410aad04dc625b36f83f9267fbbed5fd0c06",
+      "status": "written"
+    },
+    {
+      "address": "0x1514c",
+      "name": "~NMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItem::~NMServiceItem",
+      "relative_path": "functions/0x1514c.c",
+      "sha256": "083c646825e1afde63bf9498c88fb672f2b8f9834f73b904c19a29d2f8b47711",
+      "status": "written"
+    },
+    {
+      "address": "0x1515c",
+      "name": "~NMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItem::~NMServiceItem",
+      "relative_path": "functions/0x1515c.c",
+      "sha256": "cf4729fe45e359d1e723c25caad12afc1d46c35633e0be1e645d82c70b275278",
+      "status": "written"
+    },
+    {
+      "address": "0x15170",
+      "name": "~NMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItem::~NMServiceItem",
+      "relative_path": "functions/0x15170.c",
+      "sha256": "e99f87d464a14d632e957b6b8d7aab4bce9be641dbfb0305510b2b50cfff4273",
+      "status": "written"
+    },
+    {
+      "address": "0x151ec",
+      "name": "~NMSItemManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSItemManagerCommon::~NMSItemManagerCommon",
+      "relative_path": "functions/0x151ec.c",
+      "sha256": "eddeaf2dc1b9a4eab9308dcefa91ccd1be0642fcae8bb86ff6347a3caf1994d2",
+      "status": "written"
+    },
+    {
+      "address": "0x151f4",
+      "name": "~NMSItemManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSItemManagerCommon::~NMSItemManagerCommon",
+      "relative_path": "functions/0x151f4.c",
+      "sha256": "0946e87368666051062a7edbcf9f07ac7c14bbc8406c5027f0979a5d546e0884",
+      "status": "written"
+    },
+    {
+      "address": "0x15204",
+      "name": "~NMSItemManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSItemManagerCommon::~NMSItemManagerCommon",
+      "relative_path": "functions/0x15204.c",
+      "sha256": "bbcfb6e8680023f96fb9a770888c862912c12bf95e78014d0df19532e76efb30",
+      "status": "written"
+    },
+    {
+      "address": "0x15218",
+      "name": "~NMSItemManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSItemManagerCommon::~NMSItemManagerCommon",
+      "relative_path": "functions/0x15218.c",
+      "sha256": "1990a584389716c9aabb66aa18de758ee166c1a0319785fbc356a7c1d3f95a6a",
+      "status": "written"
+    },
+    {
+      "address": "0x15228",
+      "name": "~NMSItemManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSItemManagerCommon::~NMSItemManagerCommon",
+      "relative_path": "functions/0x15228.c",
+      "sha256": "20d0a5ceb263519310f6d741df982b77b42dfdb549b38c498c796af3e2d88905",
+      "status": "written"
+    },
+    {
+      "address": "0x15230",
+      "name": "type",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSNotifyManagerCommon::type",
+      "relative_path": "functions/0x15230.c",
+      "sha256": "dc16f286fbbc1cbfff111ac9d08fab5179e4d6d47aca37157eb9c8b9535770e6",
+      "status": "written"
+    },
+    {
+      "address": "0x15234",
+      "name": "serialization",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSNotifyManagerCommon::serialization",
+      "relative_path": "functions/0x15234.c",
+      "sha256": "6fab40285a4f3b8d268999808662c75b9d1984caaf3493457761fefa998f0b14",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15266",
+      "name": "deserialization",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSNotifyManagerCommon::deserialization",
+      "relative_path": "functions/0x15266.c",
+      "sha256": "493697a1aee21833c2a75e8c8408561502629162a85992aef0261b4c76a4d4bb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x152f8",
+      "name": "~ServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceNotify::~ServiceNotify",
+      "relative_path": "functions/0x152f8.c",
+      "sha256": "9e252c99d875b442d3d940041a8ad22b2a4250e782c1c016f0916ef8930e8130",
+      "status": "written"
+    },
+    {
+      "address": "0x15300",
+      "name": "~ServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceNotify::~ServiceNotify",
+      "relative_path": "functions/0x15300.c",
+      "sha256": "588b377061184e5b59296bc6917d857487e248db439e7c4d3c1e7d13e63449b0",
+      "status": "written"
+    },
+    {
+      "address": "0x15308",
+      "name": "~ServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceNotify::~ServiceNotify",
+      "relative_path": "functions/0x15308.c",
+      "sha256": "c7c3bd9000bc3e1e8e2f2f39e215f7396fe072c9ec0fe7ae9bdd0f0c02aafd19",
+      "status": "written"
+    },
+    {
+      "address": "0x15318",
+      "name": "~ServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceNotify::~ServiceNotify",
+      "relative_path": "functions/0x15318.c",
+      "sha256": "8dc985a0b8aa46ce8141944f576c30b41a1bdc530bcc720c6f5fe152cbab91b9",
+      "status": "written"
+    },
+    {
+      "address": "0x1532c",
+      "name": "~ServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceNotify::~ServiceNotify",
+      "relative_path": "functions/0x1532c.c",
+      "sha256": "c393c75b3fbf755db10c1da49e832e233258e04c72ceb5654625cdaedfc50616",
+      "status": "written"
+    },
+    {
+      "address": "0x15388",
+      "name": "~NMServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotify::~NMServiceNotify",
+      "relative_path": "functions/0x15388.c",
+      "sha256": "920d93bad263905a8865331afe24d6eb86a1605163952c783e6b7e653fc46f23",
+      "status": "written"
+    },
+    {
+      "address": "0x15390",
+      "name": "~NMServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotify::~NMServiceNotify",
+      "relative_path": "functions/0x15390.c",
+      "sha256": "62535455a4d6b7d5f4f9b71ce1bb9762eadaf2de6399eb60fc0493a02a3718af",
+      "status": "written"
+    },
+    {
+      "address": "0x15398",
+      "name": "~NMServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotify::~NMServiceNotify",
+      "relative_path": "functions/0x15398.c",
+      "sha256": "a07a279f8acd005eedf269941707379f48ddd9c14437692e61bdf1743af0e5ca",
+      "status": "written"
+    },
+    {
+      "address": "0x153a8",
+      "name": "~NMServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotify::~NMServiceNotify",
+      "relative_path": "functions/0x153a8.c",
+      "sha256": "68d44aec58f513bbb17e44b14e509706a2e348ea1c1c3ace58e6281866aa01b6",
+      "status": "written"
+    },
+    {
+      "address": "0x153bc",
+      "name": "~NMServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotify::~NMServiceNotify",
+      "relative_path": "functions/0x153bc.c",
+      "sha256": "0ee1d3a4d4e6f1279e1b2a23a2a2c9f892cbfde32c2e155c45a81a27b52dd606",
+      "status": "written"
+    },
+    {
+      "address": "0x15438",
+      "name": "~NMSNotifyManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSNotifyManagerCommon::~NMSNotifyManagerCommon",
+      "relative_path": "functions/0x15438.c",
+      "sha256": "6397333b43368f12f66647dd6b3060cb2552bb85fafef60961ea8f0219c46743",
+      "status": "written"
+    },
+    {
+      "address": "0x15440",
+      "name": "~NMSNotifyManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSNotifyManagerCommon::~NMSNotifyManagerCommon",
+      "relative_path": "functions/0x15440.c",
+      "sha256": "f5c6c0ea3baf447bd79e3551f2f3a59309a8c95193958f9cd77dc0f54f2827cf",
+      "status": "written"
+    },
+    {
+      "address": "0x15450",
+      "name": "~NMSNotifyManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSNotifyManagerCommon::~NMSNotifyManagerCommon",
+      "relative_path": "functions/0x15450.c",
+      "sha256": "549d5c6e9e560c58ae66c76add703e5bd41ffacb5c79c776fe9e76e96c94f6ad",
+      "status": "written"
+    },
+    {
+      "address": "0x15464",
+      "name": "~NMSNotifyManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSNotifyManagerCommon::~NMSNotifyManagerCommon",
+      "relative_path": "functions/0x15464.c",
+      "sha256": "87595835a45c8dc616ff88169d9cfde9e7adadaf2cd5960da235330e30c4672c",
+      "status": "written"
+    },
+    {
+      "address": "0x15474",
+      "name": "~NMSNotifyManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSNotifyManagerCommon::~NMSNotifyManagerCommon",
+      "relative_path": "functions/0x15474.c",
+      "sha256": "31a01f075d0dc00bb99867f653c41efcb038b0d18836b2decfcfee67858aa267",
+      "status": "written"
+    },
+    {
+      "address": "0x1547c",
+      "name": "notifyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceProtocol::notifyFactory",
+      "relative_path": "functions/0x1547c.c",
+      "sha256": "c7dc3dc4e55aa228eb167b1d00486cf49c2a40b90bc58827e223d77dadf5bcec",
+      "status": "written"
+    },
+    {
+      "address": "0x15498",
+      "name": "itemFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceProtocol::itemFactory",
+      "relative_path": "functions/0x15498.c",
+      "sha256": "44adb5fa6003b61fbc273b29305a490b0e81199c67c13b5bc972a7fecc2162ee",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x154b4",
+      "name": "replyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceProtocol::replyFactory",
+      "relative_path": "functions/0x154b4.c",
+      "sha256": "11592f68d6d36ab929760950fd6604d7fb527c4bdec6e7ed83326818abc50df3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x154d0",
+      "name": "FUN_000154d0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x154d0.c",
+      "sha256": "a14e4ebfba9367305bb2d4c797d55fead5cf2a874a612f91f2780f2e081f9bee",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15540",
+      "name": "~ServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceReply::~ServiceReply",
+      "relative_path": "functions/0x15540.c",
+      "sha256": "1953f58a3d2513170bcffd60c5b86ea2264202084fcc72d297933ac28235e2d1",
+      "status": "written"
+    },
+    {
+      "address": "0x15548",
+      "name": "~ServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceReply::~ServiceReply",
+      "relative_path": "functions/0x15548.c",
+      "sha256": "197ca595e343a5e12e4878330c3506e5f6ad0a7020dda2868715d16f40b0a635",
+      "status": "written"
+    },
+    {
+      "address": "0x15550",
+      "name": "~ServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceReply::~ServiceReply",
+      "relative_path": "functions/0x15550.c",
+      "sha256": "93b4db8286688097d750eb9498902ab2f22ce3451630fd5780f94ea1c3859319",
+      "status": "written"
+    },
+    {
+      "address": "0x15560",
+      "name": "~ServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceReply::~ServiceReply",
+      "relative_path": "functions/0x15560.c",
+      "sha256": "cc558d2bfe82c30d562a0844372cfc5ede6444b52c270888a9d6fd139f757ee8",
+      "status": "written"
+    },
+    {
+      "address": "0x15574",
+      "name": "~ServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceReply::~ServiceReply",
+      "relative_path": "functions/0x15574.c",
+      "sha256": "3de95729e8fe9ec24981b3d71d9645e7d3d7667f1897da059753c8a4b9bd2336",
+      "status": "written"
+    },
+    {
+      "address": "0x15584",
+      "name": "SerializationBase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::SerializationBase::SerializationBase",
+      "relative_path": "functions/0x15584.c",
+      "sha256": "1837ae380163ceb6a939fd216e195f9bf0b2bcda8ebe48352c1b148640a4ea3b",
+      "status": "written"
+    },
+    {
+      "address": "0x15594",
+      "name": "SerializationBase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::SerializationBase::SerializationBase",
+      "relative_path": "functions/0x15594.c",
+      "sha256": "02254d010a04ba767ebda05ec7349f0d0aac452064cf5ca73010fad9faf5d35f",
+      "status": "written"
+    },
+    {
+      "address": "0x155b0",
+      "name": "ServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceNotify::ServiceNotify",
+      "relative_path": "functions/0x155b0.c",
+      "sha256": "66a092fd1dff3fb3aba5e31582bfa4b3f576c9a7005d0b81f35f5b13c0a5851d",
+      "status": "written"
+    },
+    {
+      "address": "0x155cc",
+      "name": "ServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceNotify::ServiceNotify",
+      "relative_path": "functions/0x155cc.c",
+      "sha256": "ed26aa58bcb8b580b70693ec87134bb00c28a85517ffe5b940bd1b4be5074b23",
+      "status": "written"
+    },
+    {
+      "address": "0x155fc",
+      "name": "NMServiceNotifyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotifyFactory::NMServiceNotifyFactory",
+      "relative_path": "functions/0x155fc.c",
+      "sha256": "8a37cc86b5656e358c952c50a1fbf82d4af10c02198ea8dc831502bfd4767846",
+      "status": "written"
+    },
+    {
+      "address": "0x15618",
+      "name": "NMServiceNotifyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotifyFactory::NMServiceNotifyFactory",
+      "relative_path": "functions/0x15618.c",
+      "sha256": "cd8d75554b92bb02177444272618200af7c990707e6fd0cc8c684fdc5f8c1559",
+      "status": "written"
+    },
+    {
+      "address": "0x15640",
+      "name": "NMServiceItemFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItemFactory::NMServiceItemFactory",
+      "relative_path": "functions/0x15640.c",
+      "sha256": "39929408296738fb1ee24fbaf9baec78c6d5021014c4fbdc8f76c004e4eccd57",
+      "status": "written"
+    },
+    {
+      "address": "0x1565c",
+      "name": "NMServiceItemFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItemFactory::NMServiceItemFactory",
+      "relative_path": "functions/0x1565c.c",
+      "sha256": "bca065a10a105da6af981c42f20db54145aeadffdeda01e7cb0cf59c3d93eabe",
+      "status": "written"
+    },
+    {
+      "address": "0x15684",
+      "name": "NMServiceReplyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReplyFactory::NMServiceReplyFactory",
+      "relative_path": "functions/0x15684.c",
+      "sha256": "adade44c7d9ce2d458456e5bb797145c820ff0193659d080dd93b90e58010c5b",
+      "status": "written"
+    },
+    {
+      "address": "0x156a0",
+      "name": "NMServiceReplyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReplyFactory::NMServiceReplyFactory",
+      "relative_path": "functions/0x156a0.c",
+      "sha256": "bd6c007abc032ff4b2d858c869c05874a8c08fa73e2229224208a7d303a6006a",
+      "status": "written"
+    },
+    {
+      "address": "0x156c8",
+      "name": "NMServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotify::NMServiceNotify",
+      "relative_path": "functions/0x156c8.c",
+      "sha256": "4de10a74d31488daea7decb073bb9d73f1c1c87356a046825d39393f5093fe20",
+      "status": "written"
+    },
+    {
+      "address": "0x156e4",
+      "name": "NMServiceNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotify::NMServiceNotify",
+      "relative_path": "functions/0x156e4.c",
+      "sha256": "b3924b0f7ca7b691415a9716f9991429f9ce07fa4c9a197d0f31bad3284bc828",
+      "status": "written"
+    },
+    {
+      "address": "0x15714",
+      "name": "NMSNotifyManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSNotifyManagerCommon::NMSNotifyManagerCommon",
+      "relative_path": "functions/0x15714.c",
+      "sha256": "899091fecaa4a50697da7f1fb674700098a64d8f834fb5c09d7dc5389d0ee645",
+      "status": "written"
+    },
+    {
+      "address": "0x1574c",
+      "name": "NMSNotifyManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSNotifyManagerCommon::NMSNotifyManagerCommon",
+      "relative_path": "functions/0x1574c.c",
+      "sha256": "22cb8e4fa80913e7f20ae18f0c46ae941301e310ecfad38a7a6406e6ff363e82",
+      "status": "written"
+    },
+    {
+      "address": "0x157a0",
+      "name": "ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::ServiceItem",
+      "relative_path": "functions/0x157a0.c",
+      "sha256": "d7983abd9ee098971fbb251b5e33e301c964b2ce7f5e64ffc0ee523491f6b696",
+      "status": "written"
+    },
+    {
+      "address": "0x157bc",
+      "name": "ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::ServiceItem",
+      "relative_path": "functions/0x157bc.c",
+      "sha256": "4e4181712965132915836c7601c5be339542427c619b09efc667a0ea8885feca",
+      "status": "written"
+    },
+    {
+      "address": "0x157ec",
+      "name": "NMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItem::NMServiceItem",
+      "relative_path": "functions/0x157ec.c",
+      "sha256": "24248d09bd9fa32dba3edc6497db8e8568161ea7b723cf75c2d72809ab5bd23b",
+      "status": "written"
+    },
+    {
+      "address": "0x15808",
+      "name": "NMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItem::NMServiceItem",
+      "relative_path": "functions/0x15808.c",
+      "sha256": "72da9397a45985ed581bb6246a577d38474416fa9080b5300f983a64665cc0ba",
+      "status": "written"
+    },
+    {
+      "address": "0x15838",
+      "name": "NMSItemManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSItemManagerCommon::NMSItemManagerCommon",
+      "relative_path": "functions/0x15838.c",
+      "sha256": "97fcff067d5a39dbc0ebd4dc941814c03a35095118edf59aa069fbb9558987f9",
+      "status": "written"
+    },
+    {
+      "address": "0x1587c",
+      "name": "NMSItemManagerCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSItemManagerCommon::NMSItemManagerCommon",
+      "relative_path": "functions/0x1587c.c",
+      "sha256": "aec80945224d2b02632c7cae5921be1a741d3e2984ec8d8b8d74b23a1e87cd9a",
+      "status": "written"
+    },
+    {
+      "address": "0x158dc",
+      "name": "ServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceReply::ServiceReply",
+      "relative_path": "functions/0x158dc.c",
+      "sha256": "80485d2cf375ad2650788216310d71dae74687497fb64b0f3c0c46c98244a847",
+      "status": "written"
+    },
+    {
+      "address": "0x158f8",
+      "name": "ServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceReply::ServiceReply",
+      "relative_path": "functions/0x158f8.c",
+      "sha256": "8ae821de18bcad0e47e3559755edd2d365dfd48a5c9cb6c61760b301d976cb1f",
+      "status": "written"
+    },
+    {
+      "address": "0x15928",
+      "name": "NMServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReply::NMServiceReply",
+      "relative_path": "functions/0x15928.c",
+      "sha256": "27aeea7e3615d4cc784ae89581d7beb732c0d255920d90dc98f621c8673c5570",
+      "status": "written"
+    },
+    {
+      "address": "0x15944",
+      "name": "NMServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReply::NMServiceReply",
+      "relative_path": "functions/0x15944.c",
+      "sha256": "5c3ad095f5eeb00c392f83c680a45b440bc42f32af9b8bc50ccfa76ca1dc1dae",
+      "status": "written"
+    },
+    {
+      "address": "0x159c0",
+      "name": "~NMServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReply::~NMServiceReply",
+      "relative_path": "functions/0x159c0.c",
+      "sha256": "e60126300f2eb8692e3e6d6da2a7b79498e201225372160b6facd14d802af921",
+      "status": "written"
+    },
+    {
+      "address": "0x159c8",
+      "name": "~NMServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReply::~NMServiceReply",
+      "relative_path": "functions/0x159c8.c",
+      "sha256": "07e3554c0b41845cdbcf4da79746b536c52b749332f0b5ddef498ee4de088150",
+      "status": "written"
+    },
+    {
+      "address": "0x159d0",
+      "name": "~NMServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReply::~NMServiceReply",
+      "relative_path": "functions/0x159d0.c",
+      "sha256": "937e590a4111777059d8e0aa8a02e4640613209ca1abc39b8b8df8337679bd91",
+      "status": "written"
+    },
+    {
+      "address": "0x159e0",
+      "name": "~NMServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReply::~NMServiceReply",
+      "relative_path": "functions/0x159e0.c",
+      "sha256": "9fb52d6cabcdc60ac0bc3df6469080d1aa60cdfb74fd0c2f4390d2a778582788",
+      "status": "written"
+    },
+    {
+      "address": "0x159f4",
+      "name": "~NMServiceReply",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReply::~NMServiceReply",
+      "relative_path": "functions/0x159f4.c",
+      "sha256": "9eb8a4918122e20b8d284bcac4c459d0cc1942d55923ff4179629af7a00fbe4f",
+      "status": "written"
+    },
+    {
+      "address": "0x15a04",
+      "name": "NMSReplyCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSReplyCommon::NMSReplyCommon",
+      "relative_path": "functions/0x15a04.c",
+      "sha256": "9259dc99b800486744d3bff1685d3623eacb9fe63334c6e2dc47d07a4c58150a",
+      "status": "written"
+    },
+    {
+      "address": "0x15a40",
+      "name": "NMSReplyCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSReplyCommon::NMSReplyCommon",
+      "relative_path": "functions/0x15a40.c",
+      "sha256": "04d1b4d0ee3be91df1b96609c2a4f023336ff56f3ec6dcb94956a687fe553e8a",
+      "status": "written"
+    },
+    {
+      "address": "0x15a98",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceNotifyFactory>::~sp",
+      "relative_path": "functions/0x15a98.c",
+      "sha256": "c7ea214546c66923362656bf440941aff16ec8a6ee2620c4f2857a8bdcae5931",
+      "status": "written"
+    },
+    {
+      "address": "0x15ab2",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceItemFactory>::~sp",
+      "relative_path": "functions/0x15ab2.c",
+      "sha256": "42c355fae76e78fc489282314549ccfaae25a375b3cb81a1b3df36f15602c4b5",
+      "status": "written"
+    },
+    {
+      "address": "0x15b50",
+      "name": "~NMServiceProtocol",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceProtocol::~NMServiceProtocol",
+      "relative_path": "functions/0x15b50.c",
+      "sha256": "fc7968d043975f0fefddab4851389360cdd9460009431a5f4ff516159c903591",
+      "status": "written"
+    },
+    {
+      "address": "0x15b58",
+      "name": "~NMServiceProtocol",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceProtocol::~NMServiceProtocol",
+      "relative_path": "functions/0x15b58.c",
+      "sha256": "62cf433e1397d81a46ebee128ab5ea9dd20fa410b78bdd6c15476f83e7ec66a8",
+      "status": "written"
+    },
+    {
+      "address": "0x15b60",
+      "name": "~NMServiceProtocol",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceProtocol::~NMServiceProtocol",
+      "relative_path": "functions/0x15b60.c",
+      "sha256": "300d68e61f7fb6b10c1d3becaf24fed8553bf1d1e0c35ec482e73f9ec364b5a2",
+      "status": "written"
+    },
+    {
+      "address": "0x15b72",
+      "name": "~NMServiceProtocol",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceProtocol::~NMServiceProtocol",
+      "relative_path": "functions/0x15b72.c",
+      "sha256": "e5a9c58ed5e6cf2797354a69ddd1fdff66cf90bb8543779ff0196421f189777c",
+      "status": "written"
+    },
+    {
+      "address": "0x15b86",
+      "name": "~NMServiceProtocol",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceProtocol::~NMServiceProtocol",
+      "relative_path": "functions/0x15b86.c",
+      "sha256": "05c8c7f835a3c298b740806e7a53198d1c698baa131814eb4824ead6dd2c8342",
+      "status": "written"
+    },
+    {
+      "address": "0x15cac",
+      "name": "NMServiceProtocol",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceProtocol::NMServiceProtocol",
+      "relative_path": "functions/0x15cac.c",
+      "sha256": "9dcaf2ea9898da18d3e7e20b546038c41a143bc255241ac6195403612db14340",
+      "status": "written"
+    },
+    {
+      "address": "0x15cb4",
+      "name": "NMServiceProtocol",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceProtocol::NMServiceProtocol",
+      "relative_path": "functions/0x15cb4.c",
+      "sha256": "68205ecbe71288e3c981805e42f8d2ac5b2947438a9244e0116dcb0fee19953c",
+      "status": "written"
+    },
+    {
+      "address": "0x15cbc",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceNotify>::~sp",
+      "relative_path": "functions/0x15cbc.c",
+      "sha256": "26d1517f0ee1b7e588e14c64a28c25285aa49eced16e571e211ce008dc241369",
+      "status": "written"
+    },
+    {
+      "address": "0x15cd6",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotifyFactory::create",
+      "relative_path": "functions/0x15cd6.c",
+      "sha256": "42ffe191170764ac3d0ed0bd6252fb30423e4bf6191c1e57fac2663029cf1ea9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15d38",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceItem>::~sp",
+      "relative_path": "functions/0x15d38.c",
+      "sha256": "daca6c4334303386a0d01e885cd34acc35bae38cde84ebce3b6a89487ef7f76c",
+      "status": "written"
+    },
+    {
+      "address": "0x15d52",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItemFactory::create",
+      "relative_path": "functions/0x15d52.c",
+      "sha256": "12ca0a98b8a278254c093d471b10b83c391bedfd9f7c4fcc399c94b702beee3f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15db4",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceReply>::~sp",
+      "relative_path": "functions/0x15db4.c",
+      "sha256": "414c451e1b396474fe626248b60dfca9121de69fa6b7bd11c937c4dad72c2892",
+      "status": "written"
+    },
+    {
+      "address": "0x15dce",
+      "name": "create",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReplyFactory::create",
+      "relative_path": "functions/0x15dce.c",
+      "sha256": "84b10d55dfff3dee7e64ee15dc456ea980e9fbe4ed2e20c65ef472f3412c5fb8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15e8c",
+      "name": "~NMServiceReplyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReplyFactory::~NMServiceReplyFactory",
+      "relative_path": "functions/0x15e8c.c",
+      "sha256": "49073420163d7bb0dae1df676fbd6d16675c16ba67ee27933f4ed54bc075ac4f",
+      "status": "written"
+    },
+    {
+      "address": "0x15e94",
+      "name": "~NMServiceReplyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReplyFactory::~NMServiceReplyFactory",
+      "relative_path": "functions/0x15e94.c",
+      "sha256": "c8beafd65d7749181454b40c238f2b9583c044668a6c5e9aa4b94c1b8e339ac0",
+      "status": "written"
+    },
+    {
+      "address": "0x15ea4",
+      "name": "~NMServiceReplyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReplyFactory::~NMServiceReplyFactory",
+      "relative_path": "functions/0x15ea4.c",
+      "sha256": "c5975b8fc7ef6a401c111b98cdd7186f5754e9d99af44658e492ba42d39ce7e9",
+      "status": "written"
+    },
+    {
+      "address": "0x15eb8",
+      "name": "~NMServiceReplyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReplyFactory::~NMServiceReplyFactory",
+      "relative_path": "functions/0x15eb8.c",
+      "sha256": "e0cdba805f6e16c7ff13d8f87a4ea3f6a43bebcd4d298f061eb0f8b70fc48750",
+      "status": "written"
+    },
+    {
+      "address": "0x15ec8",
+      "name": "~NMServiceReplyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceReplyFactory::~NMServiceReplyFactory",
+      "relative_path": "functions/0x15ec8.c",
+      "sha256": "d9ffc5b5823daede719adf5ae75bebbfd31eeec18be99a9d9ead28b882c42ff1",
+      "status": "written"
+    },
+    {
+      "address": "0x15f2c",
+      "name": "~NMServiceItemFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItemFactory::~NMServiceItemFactory",
+      "relative_path": "functions/0x15f2c.c",
+      "sha256": "00a5fab81f1c67fc8f4c7564161802e29108ca793aab7d77800fa2125d0ff996",
+      "status": "written"
+    },
+    {
+      "address": "0x15f34",
+      "name": "~NMServiceItemFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItemFactory::~NMServiceItemFactory",
+      "relative_path": "functions/0x15f34.c",
+      "sha256": "93ddc5806bc69ad387ef50fc42bcae2babc89b74394dbc8d9c1155e1bdaacef2",
+      "status": "written"
+    },
+    {
+      "address": "0x15f44",
+      "name": "~NMServiceItemFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItemFactory::~NMServiceItemFactory",
+      "relative_path": "functions/0x15f44.c",
+      "sha256": "c0c415030beeeed42a663fd6d55060d95192d032fecc17c8d75be4a868db854b",
+      "status": "written"
+    },
+    {
+      "address": "0x15f58",
+      "name": "~NMServiceItemFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItemFactory::~NMServiceItemFactory",
+      "relative_path": "functions/0x15f58.c",
+      "sha256": "3093d1074658dec846cb05e9ef8841a6daf007ba9e2076e005601a61802d4d5e",
+      "status": "written"
+    },
+    {
+      "address": "0x15f68",
+      "name": "~NMServiceItemFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceItemFactory::~NMServiceItemFactory",
+      "relative_path": "functions/0x15f68.c",
+      "sha256": "990a8ed6e2dde93204ec44a095d00baf0188fed21e2c07e8cb9bf8cda48f48a8",
+      "status": "written"
+    },
+    {
+      "address": "0x15fcc",
+      "name": "~NMServiceNotifyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotifyFactory::~NMServiceNotifyFactory",
+      "relative_path": "functions/0x15fcc.c",
+      "sha256": "b366a8c82a89d02e537654119808fc209ecd38820899c6b8f6e87b4ce9c854e6",
+      "status": "written"
+    },
+    {
+      "address": "0x15fd4",
+      "name": "~NMServiceNotifyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotifyFactory::~NMServiceNotifyFactory",
+      "relative_path": "functions/0x15fd4.c",
+      "sha256": "f79607d8db6b712fd2939987ac653c6db7474068cbaea8baeba7b518ea628f97",
+      "status": "written"
+    },
+    {
+      "address": "0x15fe4",
+      "name": "~NMServiceNotifyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotifyFactory::~NMServiceNotifyFactory",
+      "relative_path": "functions/0x15fe4.c",
+      "sha256": "f228dd1d2489928dbbf72d0ab7c52f7a0cfcd46461429db54011b28153344707",
+      "status": "written"
+    },
+    {
+      "address": "0x15ff8",
+      "name": "~NMServiceNotifyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotifyFactory::~NMServiceNotifyFactory",
+      "relative_path": "functions/0x15ff8.c",
+      "sha256": "07b87aed9d078860717e59d1e8babd4ac4c9e09ea3fea17d8e7b5bdf6894c6ee",
+      "status": "written"
+    },
+    {
+      "address": "0x16008",
+      "name": "~NMServiceNotifyFactory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMServiceNotifyFactory::~NMServiceNotifyFactory",
+      "relative_path": "functions/0x16008.c",
+      "sha256": "216655658958c95d3dd1afc5b42ca17133431913e9ae20174fc3155cca2190bd",
+      "status": "written"
+    },
+    {
+      "address": "0x16010",
+      "name": "type",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSReplyCommon::type",
+      "relative_path": "functions/0x16010.c",
+      "sha256": "890b3bc2d8d4bd372a48ca2ecde0838ba3b65ac7f723db409ee312d4f192d663",
+      "status": "written"
+    },
+    {
+      "address": "0x16014",
+      "name": "serialization",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSReplyCommon::serialization",
+      "relative_path": "functions/0x16014.c",
+      "sha256": "60c53c4cc27ef211cff5539ef4881529ab0e67e5381e5a5f88e87514ebb51975",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16054",
+      "name": "deserialization",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSReplyCommon::deserialization",
+      "relative_path": "functions/0x16054.c",
+      "sha256": "f888286d767d37c7f101ffa9064a047786138f26fa65791bcceb49a90a17be29",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16124",
+      "name": "~NMSReplyCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSReplyCommon::~NMSReplyCommon",
+      "relative_path": "functions/0x16124.c",
+      "sha256": "90fa7242701b9816bb854ba26121b1fea392ced64458ef0c94d420d85365379e",
+      "status": "written"
+    },
+    {
+      "address": "0x1612c",
+      "name": "~NMSReplyCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSReplyCommon::~NMSReplyCommon",
+      "relative_path": "functions/0x1612c.c",
+      "sha256": "230c92776b0176133937d20ba62cfeef6ed28c8f1ffa86505964af6418bc5eb5",
+      "status": "written"
+    },
+    {
+      "address": "0x1613c",
+      "name": "~NMSReplyCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSReplyCommon::~NMSReplyCommon",
+      "relative_path": "functions/0x1613c.c",
+      "sha256": "3a6552a773ec7e22a73049bdd4f9d47f61ebc4ed67e4fb4ed2c572a809fcc6a0",
+      "status": "written"
+    },
+    {
+      "address": "0x16150",
+      "name": "~NMSReplyCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSReplyCommon::~NMSReplyCommon",
+      "relative_path": "functions/0x16150.c",
+      "sha256": "d0d4bf1aea139df445a9a19bc0a6b473f2e9e3dbcf1903cf02627dd7f82e8bde",
+      "status": "written"
+    },
+    {
+      "address": "0x16160",
+      "name": "~NMSReplyCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::NMSReplyCommon::~NMSReplyCommon",
+      "relative_path": "functions/0x16160.c",
+      "sha256": "2f6e1094473c799c109807c8a1c138f5beec9ffac1b942dfedaf0044c5c9fbef",
+      "status": "written"
+    },
+    {
+      "address": "0x16168",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x16168.c",
+      "sha256": "9c7431523307b86530365558c23388b7626cfd46dfdadf5b5ccfb5f3e0c1a64f",
+      "status": "written"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 xmlNewDocComment、xmlAddChild 的调用。
+// 名称：xmlSAX2Comment
+// 地址：0xb870c
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+void xmlSAX2Comment(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+
+  if (param_1 == 0) {
+    return;
+  }
+  iVar3 = *(int *)(param_1 + 0x34);
+  iVar1 = xmlNewDocComment(*(undefined4 *)(param_1 + 8));
+  if (iVar1 == 0) {
+    return;
+  }
+  if ((*(int *)(param_1 + 0x118) != 0) && (*(int *)(param_1 + 0x24) != 0)) {
+    iVar2 = *(int *)(*(int *)(param_1 + 0x24) + 0x1c);
+    if (0xfffe < iVar2) {
+      iVar2 = 0xffff;
+    }
+    *(short *)(iVar1 + 0x38) = (short)iVar2;
+  }
+  if (*(int *)(param_1 + 0xd8) == 1) {
+    xmlAddChild(*(undefined4 *)(*(int *)(param_1 + 8) + 0x2c),iVar1);
+    return;
+  }
+  if (*(int *)(param_1 + 0xd8) == 2) {
+    xmlAddChild(*(undefined4 *)(*(int *)(param_1 + 8) + 0x30),iVar1);
+    return;
+  }
+  if (iVar3 == 0) {
+    xmlAddChild(*(undefined4 *)(param_1 + 8),iVar1);
+    return;
+  }
+  if (*(int *)(iVar3 + 4) == 1) {
+    xmlAddChild(iVar3,iVar1);
+    return;
+  }
+  xmlAddSibling();
+  return;
+}

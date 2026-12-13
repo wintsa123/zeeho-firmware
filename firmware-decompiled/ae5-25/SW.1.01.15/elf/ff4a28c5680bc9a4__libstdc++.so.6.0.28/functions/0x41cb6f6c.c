@@ -1,0 +1,37 @@
+// 功能：功能未能确认；检查条件 param_4 != 0。
+// 名称：do_length
+// 地址：0x41cb6f6c
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::__codecvt_utf8_base<char16_t>::do_length(__mbstate_t&, char const*, char const*, unsigned
+   int) const */
+
+int __thiscall
+std::__codecvt_utf8_base<char16_t>::do_length
+          (__codecvt_utf8_base<char16_t> *this,__mbstate_t *param_1,char *param_2,char *param_3,
+          uint param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  char *local_20;
+  char *pcStack_1c;
+
+  uVar2 = *(uint *)(this + 8);
+  local_20 = param_2;
+  pcStack_1c = param_3;
+  if (*(int *)(this + 0xc) << 0x1d < 0) {
+    FUN_41cb6de0(&local_20);
+  }
+  if (0xfffe < uVar2) {
+    uVar2 = 0xffff;
+  }
+  if (param_4 != 0) {
+    do {
+      param_4 = param_4 - 1;
+      uVar1 = FUN_41cb5d9c(&local_20,uVar2);
+    } while (param_4 != 0 && uVar1 <= uVar2);
+  }
+  return (int)local_20 - (int)param_2;
+}

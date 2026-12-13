@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 WifiControlPrivate::disable 的调用。
+// 名称：disable
+// 地址：0x2e244
+// 组件：libapis.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+void __thiscall WifiControlPrivate::disable(WifiControlPrivate *this,string *param_1)
+
+{
+  disable(this,param_1);
+  return;
+}

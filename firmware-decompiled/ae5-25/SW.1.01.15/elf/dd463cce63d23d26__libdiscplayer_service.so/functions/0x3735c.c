@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：DVD_Set_SubpictureOnOffFlag
+// 地址：0x3735c
+// 组件：libdiscplayer_service.so
+// 反编译器：Ghidra 12.2
+
+/* spdiscplayer::DiscPlayer::DVD_Set_SubpictureOnOffFlag(unsigned short) */
+
+void __thiscall
+spdiscplayer::DiscPlayer::DVD_Set_SubpictureOnOffFlag(DiscPlayer *this,ushort param_1)
+
+{
+  (*(code *)&LAB_0002917c)(param_1);
+  return;
+}

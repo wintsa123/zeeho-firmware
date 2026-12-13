@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 名称：FUN_00019b38
+// 地址：0x19b38
+// 组件：resourcemanager
+// 反编译器：Ghidra 12.2
+
+bool FUN_00019b38(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  bool bVar4;
+
+  iVar2 = param_1[2];
+  iVar3 = param_2[2];
+  bVar4 = SBORROW4(iVar2,iVar3);
+  iVar1 = iVar2 - iVar3;
+  if (iVar2 == iVar3) {
+    iVar2 = *param_1;
+    iVar3 = *param_2;
+    bVar4 = SBORROW4(iVar2,iVar3);
+    iVar1 = iVar2 - iVar3;
+    if (iVar2 == iVar3) {
+      return param_1[1] < param_2[1];
+    }
+  }
+  return iVar1 < 0 != bVar4;
+}

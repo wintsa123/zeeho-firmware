@@ -1,0 +1,90 @@
+// 功能：功能未能确认；可见对 printk、odm_set_bb_reg 的调用。
+// 名称：phydm_nhm_set
+// 地址：0xe3000
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_nhm_set(int param_1,int param_2,int param_3,int param_4,uint param_5,short param_6,
+                  undefined1 param_7,undefined1 param_8)
+
+{
+  uint uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 local_30;
+  undefined2 local_2b;
+  undefined4 local_29;
+  undefined4 local_25;
+  undefined1 local_21;
+
+  local_2b = 0;
+  local_29 = 0;
+  local_25 = 0;
+  local_21 = 0;
+  local_30 = 0x20;
+  if (((((*(uint *)(param_1 + 0x28) & 0x8000) != 0) && (3 < rtw_drv_log_level)) &&
+      (printk("%s%sRTW: [PHYDM] [%s]===>\n",&_LC1,&_LC1,"phydm_nhm_set"),
+      (*(uint *)(param_1 + 0x28) & 0x8000) != 0)) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [PHYDM] incld{tx, cca}={%d, %d}, divi_opt=%d, period=%d\n",&_LC1,&_LC1,param_2,
+           param_3,param_4,param_6);
+  }
+  uVar1 = *(uint *)(param_1 + 0x50) & 0x820e6;
+  uVar4 = 0x894;
+  if (uVar1 != 0) {
+    uVar4 = 0x990;
+  }
+  uVar3 = 0x994;
+  if (uVar1 == 0) {
+    uVar3 = 0x890;
+  }
+  if (((*(int *)(param_1 + 0x3f08) != param_2) || (*(int *)(param_1 + 0x3f0c) != param_3)) ||
+     (*(int *)(param_1 + 0x3f10) != param_4)) {
+    if ((*(uint *)(param_1 + 0x50) & 0x219) == 0) {
+      odm_set_bb_reg(param_1,uVar3,0xf00,param_2 << 2 | param_4 << 3 | param_3 << 1 | 1);
+    }
+    else {
+      odm_set_bb_reg(param_1,uVar3,0x700,param_3 << 1 | param_2 << 2 | 1);
+    }
+    *(int *)(param_1 + 0x3f08) = param_2;
+    *(int *)(param_1 + 0x3f0c) = param_3;
+    *(int *)(param_1 + 0x3f10) = param_4;
+  }
+  if (*(short *)(param_1 + 0x3f38) != param_6) {
+    odm_set_bb_reg(param_1,uVar4,0xffff0000,param_6);
+    if (((*(uint *)(param_1 + 0x28) & 0x8000) != 0) && (3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: [PHYDM] Update NHM period ((%d)) -> ((%d))\n",&_LC1,&_LC1,
+             *(undefined2 *)(param_1 + 0x3f38),param_6);
+    }
+    *(short *)(param_1 + 0x3f38) = param_6;
+  }
+  iVar2 = phydm_nhm_th_update_chk(param_1,param_5,&local_2b,&local_30,param_7,param_8);
+  if (iVar2 != 0) {
+    if (param_5 < 2) {
+      if (((*(uint *)(param_1 + 0x28) & 0x8000) != 0) && (3 < rtw_drv_log_level)) {
+        printk("%s%sRTW: [PHYDM] DIG Free Run\n",&_LC1,&_LC1);
+      }
+    }
+    else {
+      iVar2 = phydm_pause_func(param_1,0,1,1,1,&local_30);
+      if (iVar2 == 0) {
+        if ((*(uint *)(param_1 + 0x28) & 0x8000) == 0) {
+          return;
+        }
+        if (rtw_drv_log_level < 4) {
+          return;
+        }
+        printk("%s%sRTW: [PHYDM] pause DIG Fail\n",&_LC1,&_LC1);
+        return;
+      }
+      if (((*(uint *)(param_1 + 0x28) & 0x8000) != 0) && (3 < rtw_drv_log_level)) {
+        printk("%s%sRTW: [PHYDM] pause DIG=0x%x\n",&_LC1,&_LC1,local_30);
+      }
+    }
+    *(uint *)(param_1 + 0x3f04) = param_5;
+    *(char *)(param_1 + 0x3f3a) = (char)local_30;
+    odm_move_memory(param_1,param_1 + 0x3f14,&local_2b,0xb);
+    phydm_nhm_set_th_reg(param_1);
+  }
+  return;
+}

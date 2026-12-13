@@ -1,0 +1,16 @@
+// 功能：通过过程链接表转发对 std::_Rb_tree::_M_end 的调用。
+// 名称：_M_end
+// 地址：0x1bf1f4
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+std::
+_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>
+::_M_end(_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>
+         *this)
+
+{
+  _M_end(this);
+  return;
+}

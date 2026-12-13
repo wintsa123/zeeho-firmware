@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_value 的调用。
+// 名称：FUN_0015d4fc
+// 地址：0x15d4fc
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+int FUN_0015d4fc(int param_1,X509_NAME *param_2)
+
+{
+  int iVar1;
+  X509 *a;
+  X509_NAME *b;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar4 = 0;
+  iVar2 = 0;
+  while( true ) {
+    do {
+      iVar1 = OPENSSL_sk_num(*(undefined4 *)(param_1 + 0x14));
+      iVar3 = iVar2 + 1;
+      if (iVar1 <= iVar2) {
+        return iVar4;
+      }
+      a = (X509 *)OPENSSL_sk_value(*(undefined4 *)(param_1 + 0x14),iVar2);
+      b = X509_get_subject_name(a);
+      iVar1 = X509_NAME_cmp(param_2,b);
+      iVar2 = iVar3;
+    } while (iVar1 != 0);
+    if (((iVar4 == 0) && (iVar4 = OPENSSL_sk_new_null(), iVar4 == 0)) ||
+       (iVar1 = OPENSSL_sk_push(iVar4,a), iVar1 == 0)) break;
+    X509_up_ref(a);
+  }
+  OPENSSL_sk_pop_free(iVar4,X509_free + 1);
+  ERR_put_error(0xb,0x98,0x41,"crypto/x509/x509_vfy.c",0x179);
+  *(undefined4 *)(param_1 + 0x60) = 0x11;
+  return 0;
+}

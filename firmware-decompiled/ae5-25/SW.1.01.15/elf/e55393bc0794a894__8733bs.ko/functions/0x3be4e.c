@@ -1,0 +1,68 @@
+// 功能：功能未能确认；可见对 printk、rtw_get_stainfo 的调用。
+// 名称：rtw_sae_preprocess
+// 地址：0x3be4e
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_sae_preprocess(int param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  ushort uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  undefined *puVar5;
+  uint uVar6;
+  undefined4 local_30;
+  uint local_2c;
+  uint local_28;
+  char *local_24;
+
+  if (*(short *)(param_2 + 0x18) == 3) {
+    uVar6 = (uint)*(ushort *)(param_2 + 0x1a);
+    uVar1 = *(ushort *)(param_2 + 0x1c);
+    if (3 < rtw_drv_log_level) {
+      puVar5 = &_LC292;
+      local_24 = "Commit";
+      if (uVar6 != 1) {
+        local_24 = "Confirm";
+      }
+      local_30 = 3;
+      if (param_4 == 1) {
+        puVar5 = &_LC291;
+      }
+      local_2c = uVar6;
+      local_28 = (uint)uVar1;
+      printk("%s%sRTW: RTW_%s:AUTH alg:0x%04x, seq:0x%04x, status:0x%04x, mesg:%s\n",&_LC1,&_LC1,
+             puVar5);
+    }
+    uVar2 = 1;
+    if (param_4 != 0 && (uVar6 == 2 && uVar1 == 0)) {
+      iVar3 = rtw_get_stainfo(param_1 + 0x1360,param_2 + 4);
+      if (iVar3 == 0) {
+        uVar2 = 1;
+      }
+      else {
+        *(int *)(((uint)&local_30 & 0xffffe000) + 4) =
+             *(int *)(((uint)&local_30 & 0xffffe000) + 4) + 0x200;
+        if (*(int *)(iVar3 + 0xcfc) != 0) {
+          _rtw_mfree(*(int *)(iVar3 + 0xcfc),*(undefined4 *)(iVar3 + 0xd00));
+          *(undefined4 *)(iVar3 + 0xcfc) = 0;
+          *(undefined4 *)(iVar3 + 0xd00) = 0;
+        }
+        iVar4 = _rtw_zmalloc(param_3);
+        *(int *)(iVar3 + 0xcfc) = iVar4;
+        if (iVar4 != 0) {
+          _rtw_memcpy(iVar4,param_2,param_3);
+          *(undefined4 *)(iVar3 + 0xd00) = param_3;
+        }
+        __local_bh_enable_ip(0x3bf50,0x200);
+        uVar2 = 2;
+      }
+    }
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}

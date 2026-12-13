@@ -1,0 +1,18 @@
+// 功能：功能未能确认；函数体调用了 FUN_001cab20、FUN_001c6012。
+// 名称：FUN_001c819c
+// 地址：0x1c819c
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_001c819c(undefined4 param_1,int param_2,uint param_3)
+
+{
+  uint uVar1;
+
+  uVar1 = (*(int *)(param_2 + 0x20) - *(int *)(param_2 + 0x18) >> 3) * -0x33333333 - 1;
+  if (uVar1 < param_3) {
+    FUN_001cab20(param_2,param_3 - uVar1);
+  }
+  FUN_001c6012(param_1,param_2 + 0x18,param_3);
+  return param_1;
+}

@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 名称：setutent
+// 地址：0x41e2a700
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+void setutent(void)
+
+{
+  int iVar1;
+  bool bVar2;
+
+  do {
+    ExclusiveAccess(0x41e64768);
+    bVar2 = DAT_41e64768 == 0;
+    if (!bVar2) goto LAB_41e2a71c;
+    bVar2 = (bool)hasExclusiveAccess(0x41e64768);
+  } while (!bVar2);
+  DAT_41e64768 = 1;
+  DataMemoryBarrier(0x1b);
+  bVar2 = true;
+LAB_41e2a71c:
+  if (!bVar2) {
+    FUN_41dc3328();
+  }
+  (*(code *)*DAT_41e620c8)();
+  iVar1 = DAT_41e64768;
+  DataMemoryBarrier(0x1b);
+  do {
+    ExclusiveAccess(0x41e64768);
+    bVar2 = (bool)hasExclusiveAccess(0x41e64768);
+  } while (!bVar2);
+  DAT_41e64768 = 0;
+  if (iVar1 < 2) {
+    return;
+  }
+  FUN_41e2a6e4();
+  return;
+}

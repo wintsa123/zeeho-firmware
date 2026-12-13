@@ -1,0 +1,260 @@
+// 功能：功能未能确认；可见对 dbus_message_iter_get_arg_type、dbus_message_iter_recurse 的调用。
+// 名称：FUN_00011ba0
+// 地址：0x11ba0
+// 组件：dbus-send
+// 反编译器：Ghidra 12.2
+
+void FUN_00011ba0(undefined4 param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  char *pcVar2;
+  int iVar3;
+  int extraout_r1;
+  uint uVar4;
+  int iVar5;
+  byte *pbVar6;
+  int iVar7;
+  int iVar8;
+  bool bVar9;
+  byte local_61;
+  byte local_60;
+  undefined1 uStack_5f;
+  undefined2 uStack_5e;
+  undefined4 uStack_5c;
+
+  iVar8 = param_3 + 1;
+  uVar4 = (iVar8 * -3 + 0x50) / 3;
+  if (uVar4 < 8) {
+    uVar4 = 8;
+  }
+  do {
+    iVar1 = dbus_message_iter_get_arg_type(param_1);
+    if (iVar1 == 0) {
+      return;
+    }
+    iVar5 = param_3 + -1;
+    iVar7 = iVar5;
+    if (0 < param_3) {
+      do {
+        iVar7 = iVar7 + -1;
+        printf("   ");
+      } while (iVar7 != -1);
+    }
+    switch(iVar1) {
+    case 0x61:
+      dbus_message_iter_recurse(param_1,&local_60);
+      iVar1 = dbus_message_iter_get_arg_type(&local_60);
+      if (iVar1 == 0x79) {
+        bVar9 = true;
+        pcVar2 = malloc(0x65);
+        iVar1 = 0;
+        iVar7 = 100;
+        while( true ) {
+          iVar3 = dbus_message_iter_get_arg_type(&local_60);
+          if (iVar3 == 0) break;
+          dbus_message_iter_get_basic(&local_60,&local_61);
+          pcVar2[iVar1] = local_61;
+          iVar1 = iVar1 + 1;
+          if (0x5e < local_61 - 0x20) {
+            bVar9 = false;
+          }
+          if (iVar1 == iVar7) {
+            iVar7 = iVar1 * 2;
+            pcVar2 = realloc(pcVar2,iVar7 + 1);
+          }
+          dbus_message_iter_next(&local_60);
+        }
+        if (bVar9) {
+          pcVar2[iVar1] = '\0';
+          printf("array of bytes \"%s\"\n",pcVar2);
+        }
+        else {
+          puts("array of bytes [");
+          iVar7 = param_3;
+          if (0 < iVar8) {
+            do {
+              printf("   ");
+              bVar9 = iVar7 != 0;
+              iVar7 = iVar7 + -1;
+            } while (bVar9);
+          }
+          if (iVar1 != 0) {
+            pbVar6 = (byte *)(pcVar2 + -1);
+            while( true ) {
+              pbVar6 = pbVar6 + 1;
+              printf("%02x",(uint)*pbVar6);
+              if ((byte *)(pcVar2 + iVar1 + -1) == pbVar6) break;
+              FUN_000126cc(pbVar6 + (1 - (int)pcVar2),uVar4);
+              if (extraout_r1 == 0) {
+                putchar(10);
+                if (0 < iVar8) {
+                  iVar7 = param_3;
+                  do {
+                    iVar7 = iVar7 + -1;
+                    printf("   ");
+                  } while (iVar7 != -1);
+                }
+              }
+              else {
+                putchar(0x20);
+              }
+            }
+          }
+          putchar(10);
+          if (0 < param_3) {
+            do {
+              printf("   ");
+              bVar9 = iVar5 != 0;
+              iVar5 = iVar5 + -1;
+            } while (bVar9);
+          }
+          puts("]");
+        }
+        free(pcVar2);
+      }
+      else {
+        puts("array [");
+        if (iVar1 != 0) {
+          while( true ) {
+            FUN_00011ba0(&local_60,param_2,iVar8);
+            dbus_message_iter_next(&local_60);
+            iVar1 = dbus_message_iter_get_arg_type(&local_60);
+            if (iVar1 == 0) break;
+            putchar(0x2c);
+          }
+        }
+        if (0 < param_3) {
+          do {
+            printf("   ");
+            bVar9 = iVar5 != 0;
+            iVar5 = iVar5 + -1;
+          } while (bVar9);
+        }
+        puts("]");
+      }
+      break;
+    case 0x62:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      if (CONCAT22(uStack_5e,CONCAT11(uStack_5f,local_60)) == 0) {
+        pcVar2 = "false";
+      }
+      else {
+        pcVar2 = "true";
+      }
+      printf("boolean %s\n",pcVar2);
+      break;
+    default:
+      printf(" (dbus-monitor too dumb to decipher arg type \'%c\')\n",(uchar)iVar1);
+      break;
+    case 100:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      printf("double %g\n",
+             (double)CONCAT44(uStack_5c,CONCAT22(uStack_5e,CONCAT11(uStack_5f,local_60))));
+      break;
+    case 0x65:
+      dbus_message_iter_recurse(param_1,&local_60);
+      puts("dict entry(");
+      FUN_00011ba0(&local_60,param_2,iVar8);
+      dbus_message_iter_next(&local_60);
+      FUN_00011ba0(&local_60,param_2,iVar8);
+      if (0 < param_3) {
+        do {
+          printf("   ");
+          bVar9 = iVar5 != 0;
+          iVar5 = iVar5 + -1;
+        } while (bVar9);
+      }
+      puts(")");
+      break;
+    case 0x67:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      if (param_2 != 0) goto LAB_00011d04;
+      pcVar2 = "signature \"";
+      goto LAB_00011db6;
+    case 0x68:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      printf("unix fd %d\n",CONCAT22(uStack_5e,CONCAT11(uStack_5f,local_60)));
+      break;
+    case 0x69:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      printf("int32 %d\n",CONCAT22(uStack_5e,CONCAT11(uStack_5f,local_60)));
+      break;
+    case 0x6e:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      printf("int16 %d\n",(int)CONCAT11(uStack_5f,local_60));
+      break;
+    case 0x6f:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      pcVar2 = "object path \"";
+      goto joined_r0x00011d02;
+    case 0x71:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      printf("uint16 %u\n",(uint)CONCAT11(uStack_5f,local_60));
+      break;
+    case 0x72:
+      dbus_message_iter_recurse(param_1,&local_60);
+      puts("struct {");
+      while (iVar1 = dbus_message_iter_get_arg_type(&local_60), iVar1 != 0) {
+        while( true ) {
+          FUN_00011ba0(&local_60,param_2,iVar8);
+          dbus_message_iter_next(&local_60);
+          iVar1 = dbus_message_iter_get_arg_type(&local_60);
+          if (iVar1 == 0) break;
+          putchar(0x2c);
+          iVar1 = dbus_message_iter_get_arg_type(&local_60);
+          if (iVar1 == 0) goto LAB_00011d66;
+        }
+      }
+LAB_00011d66:
+      if (0 < param_3) {
+        do {
+          printf("   ");
+          bVar9 = iVar5 != 0;
+          iVar5 = iVar5 + -1;
+        } while (bVar9);
+      }
+      puts("}");
+      break;
+    case 0x73:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      pcVar2 = "string \"";
+joined_r0x00011d02:
+      if (param_2 == 0) {
+LAB_00011db6:
+        printf(pcVar2);
+        printf("%s",CONCAT22(uStack_5e,CONCAT11(uStack_5f,local_60)));
+        puts("\"");
+      }
+      else {
+LAB_00011d04:
+        printf("%s",CONCAT22(uStack_5e,CONCAT11(uStack_5f,local_60)));
+      }
+      break;
+    case 0x74:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      printf("uint64 %llu\n",CONCAT44(uStack_5c,CONCAT22(uStack_5e,CONCAT11(uStack_5f,local_60))));
+      break;
+    case 0x75:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      printf("uint32 %u\n",CONCAT22(uStack_5e,CONCAT11(uStack_5f,local_60)));
+      break;
+    case 0x76:
+      dbus_message_iter_recurse(param_1,&local_60);
+      printf("variant ");
+      FUN_00011ba0(&local_60,param_2,iVar8);
+      break;
+    case 0x78:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      printf("int64 %lld\n",CONCAT44(uStack_5c,CONCAT22(uStack_5e,CONCAT11(uStack_5f,local_60))));
+      break;
+    case 0x79:
+      dbus_message_iter_get_basic(param_1,&local_60);
+      printf("byte %d\n",(uint)local_60);
+    }
+    iVar1 = dbus_message_iter_next(param_1);
+    if (iVar1 == 0) {
+      return;
+    }
+  } while( true );
+}

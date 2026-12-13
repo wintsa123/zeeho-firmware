@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见对 xmlStrchr、xmlBufferCCat 的调用。
+// 名称：xmlBufferWriteQuotedString
+// 地址：0x455ac
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+void xmlBufferWriteQuotedString(int param_1,char *param_2)
+
+{
+  int iVar1;
+  undefined *puVar2;
+  char *pcVar3;
+
+  if ((param_1 == 0) || (*(int *)(param_1 + 0xc) == 2)) {
+    return;
+  }
+  iVar1 = xmlStrchr(param_2,0x22);
+  if (iVar1 == 0) {
+    puVar2 = &DAT_000af805;
+  }
+  else {
+    iVar1 = xmlStrchr(param_2,0x27);
+    if (iVar1 != 0) {
+      xmlBufferCCat(param_1,&DAT_000af805);
+      pcVar3 = param_2;
+      while( true ) {
+        if (*pcVar3 == '\0') break;
+        if (*pcVar3 == '\"') {
+          if (param_2 != pcVar3) {
+            xmlBufferAdd(param_1,param_2,(int)pcVar3 - (int)param_2);
+          }
+          xmlBufferAdd(param_1,"&quot;",6);
+          param_2 = pcVar3 + 1;
+        }
+        pcVar3 = pcVar3 + 1;
+      }
+      if (pcVar3 != param_2) {
+        xmlBufferAdd(param_1,param_2,(int)pcVar3 - (int)param_2);
+      }
+      puVar2 = &DAT_000af805;
+      goto LAB_000455fa;
+    }
+    puVar2 = &DAT_000b50b8;
+  }
+  xmlBufferCCat(param_1,puVar2);
+  xmlBufferCat(param_1,param_2);
+LAB_000455fa:
+  xmlBufferCCat(param_1,puVar2);
+  return;
+}

@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 QThread::QThread、DirectFBError 的调用。
+// 名称：FUN_0001c214
+// 地址：0x1c214
+// 组件：libqdirectfb.so
+// 反编译器：Ghidra 12.2
+
+QThread * FUN_0001c214(QThread *param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+
+  QThread::QThread(param_1,(QObject *)0x0);
+  *(int *)(param_1 + 8) = param_2;
+  *(undefined4 *)(param_1 + 0xc) = param_3;
+  *(undefined ***)param_1 = &PTR_LAB_0001cf66_1_00033be0;
+  *(undefined4 *)(param_1 + 0x10) = 0;
+  param_1[0x14] = (QThread)0x0;
+  *(undefined4 **)(param_1 + 0x18) = &QHashData::shared_null;
+  iVar1 = (**(code **)(param_2 + 0x44))(param_2,param_1 + 0x10);
+  if (iVar1 != 0) {
+    DirectFBError("Failed to initialise eventbuffer",iVar1);
+  }
+  return param_1;
+}

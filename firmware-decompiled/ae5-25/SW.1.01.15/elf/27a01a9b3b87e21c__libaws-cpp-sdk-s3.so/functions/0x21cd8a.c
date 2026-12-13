@@ -1,0 +1,17 @@
+// 功能：构造 ScanRange 对象。
+// 名称：ScanRange
+// 地址：0x21cd8a
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::S3::Model::ScanRange::ScanRange() */
+
+ScanRange * __thiscall Aws::S3::Model::ScanRange::ScanRange(ScanRange *this)
+
+{
+  *(undefined8 *)this = 0;
+  this[8] = (ScanRange)0x0;
+  *(undefined8 *)(this + 0x10) = 0;
+  this[0x18] = (ScanRange)0x0;
+  return this;
+}

@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 rtw_chplan_ioctl_input_mapping、rtw_set_channel_plan 的调用。
+// 名称：rtw_wx_set_channel_plan
+// 地址：0x772f2
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_wx_set_channel_plan(int param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined2 local_a;
+
+  uVar2 = *(undefined4 *)(param_1 + 0x480);
+  local_a = (undefined2)*param_3;
+  rtw_chplan_ioctl_input_mapping(&local_a,0);
+  iVar1 = rtw_set_channel_plan(uVar2,(undefined1)local_a,0xff,1);
+  uVar2 = 0;
+  if (iVar1 != 1) {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}

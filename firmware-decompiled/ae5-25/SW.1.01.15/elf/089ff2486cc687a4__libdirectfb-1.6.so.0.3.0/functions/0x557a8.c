@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 direct_free 的调用。
+// 名称：FUN_000557a8
+// 地址：0x557a8
+// 组件：libdirectfb-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+void FUN_000557a8(void)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+
+  if (0 < DAT_000c0ca0) {
+    iVar1 = 0;
+    puVar2 = &DAT_000c0ca4;
+    do {
+      iVar1 = iVar1 + 1;
+      direct_free(*puVar2);
+      puVar2 = puVar2 + 1;
+    } while (iVar1 < DAT_000c0ca0);
+  }
+  DAT_000c0cb4 = 0;
+  DAT_000c0ca0 = 0;
+  return;
+}

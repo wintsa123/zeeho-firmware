@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 phydm_ccx_hw_restart、phydm_nhm_init 的调用。
+// 名称：phydm_env_monitor_init
+// 地址：0xe627c
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_env_monitor_init(undefined4 param_1)
+
+{
+  phydm_ccx_hw_restart();
+  phydm_nhm_init(param_1);
+  phydm_clm_init(param_1);
+  phydm_fahm_init(param_1);
+  return;
+}

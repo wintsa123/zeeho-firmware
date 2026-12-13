@@ -1,0 +1,144 @@
+// 功能：功能未能确认；根据 uVar5 分派处理分支。
+// 名称：FUN_0002f618
+// 地址：0x2f618
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined1 * FUN_0002f618(int *param_1,undefined1 *param_2)
+
+{
+  int iVar1;
+  byte bVar2;
+  char *pcVar3;
+  byte *pbVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+
+  uVar7 = 0;
+  uVar5 = *(uint *)(*param_1 + 0x454);
+  if (uVar5 < 0xf) {
+    uVar5 = 0xf;
+  }
+  uVar6 = uVar5 & 0xff;
+  pbVar4 = param_2 + 2;
+  *param_2 = 0x7f;
+  param_2[1] = (char)uVar5;
+  do {
+    uVar5 = uVar7 & 0xff;
+    if (uVar6 <= uVar5) {
+      pcVar3 = param_2 + uVar6 + 1;
+      while( true ) {
+        if (uVar6 == 0) {
+          return param_2;
+        }
+        if (*pcVar3 != '\0') break;
+        uVar5 = uVar6 - 1;
+        uVar6 = uVar5 & 0xff;
+        param_2[1] = (char)uVar5;
+        pcVar3 = pcVar3 + -1;
+      }
+      return param_2 + uVar6 + 2;
+    }
+    *pbVar4 = 0;
+    switch(uVar5) {
+    case 0:
+      if (*(int *)(param_1[1] + 0x130) != 0) {
+        *pbVar4 = 1;
+      }
+      if ((*(uint *)(*param_1 + 0x438) & 0x80000000) != 0) {
+        bVar2 = *pbVar4 | 4;
+LAB_0002f6a8:
+        *pbVar4 = bVar2;
+      }
+      break;
+    case 1:
+      if (*(int *)(param_1[2] + 0x39c) != 0) {
+        *pbVar4 = 0x10;
+      }
+      if (*(int *)(param_1[2] + 0x518) != 0) {
+        bVar2 = *pbVar4 | 0x20;
+        goto LAB_0002f6a8;
+      }
+      break;
+    case 2:
+      if (*(int *)(param_1[2] + 0x2d8) != 0) {
+        *pbVar4 = 2;
+      }
+      if (*(int *)(param_1[2] + 0x2e0) != 0) {
+        bVar2 = *pbVar4 | 8;
+        goto LAB_0002f6a8;
+      }
+      break;
+    case 3:
+      if (*(int *)(param_1[2] + 0x2d0) == 2) {
+        *pbVar4 = 8;
+      }
+      if (*(int *)(param_1[2] + 0x2e4) != 0) {
+LAB_0002f6fc:
+        bVar2 = *pbVar4 | 0x80;
+        goto LAB_0002f6a8;
+      }
+      break;
+    case 4:
+      if (*(int *)(param_1[2] + 0x394) != 0) {
+        *pbVar4 = 1;
+      }
+      if (*(int *)(param_1[2] + 0x2c8) << 0x1f < 0) {
+        *pbVar4 = *pbVar4 | 0x40;
+      }
+      if (*(int *)(param_1[2] + 0x2c8) << 0x1e < 0) goto LAB_0002f6fc;
+      break;
+    case 5:
+      if (*(int *)(param_1[2] + 0x3a4) != 0) {
+        *pbVar4 = 0x40;
+      }
+      break;
+    case 6:
+      if ((int)((uint)*(byte *)(param_1[2] + 0x108) << 0x1e) < 0) {
+        *pbVar4 = 1;
+      }
+      break;
+    case 8:
+      if (*(int *)(param_1[2] + 0x4e0) == 0) {
+        bVar2 = 0;
+      }
+      else {
+        bVar2 = 0x40;
+      }
+      *pbVar4 = bVar2;
+      if (*(int *)(param_1[2] + 0x4e4) != 0) {
+        *pbVar4 = bVar2 | 0x80;
+      }
+      break;
+    case 10:
+      if (((*(int *)(param_1[2] + 0x178) != 0) && ((*(uint *)(param_1[2] + 0x180) & 0xc00) != 0)) &&
+         (iVar1 = FUN_000270e8(), iVar1 != 0)) {
+        if (iVar1 == 2) {
+          bVar2 = *pbVar4 | 6;
+        }
+        else {
+          bVar2 = *pbVar4 | 2;
+        }
+        *pbVar4 = bVar2;
+      }
+      if ((*(int *)(param_1[2] + 0x18c) != 0) && ((*(uint *)(*param_1 + 0x43c) & 0x40000000) != 0))
+      {
+        bVar2 = *pbVar4 | 0x10;
+        goto LAB_0002f6a8;
+      }
+    }
+    if (uVar7 < *(uint *)(*param_1 + 0x454)) {
+      bVar2 = *pbVar4 & ~*(byte *)(*(int *)(*param_1 + 0x450) + uVar7);
+      *pbVar4 = bVar2;
+      *pbVar4 = bVar2 | *(byte *)(*(int *)(*param_1 + 0x44c) + uVar7);
+    }
+    if (uVar5 < 0xf) {
+      bVar2 = *pbVar4 & ~*(byte *)(param_1[2] + uVar7 + 0x538);
+      *pbVar4 = bVar2;
+      *pbVar4 = bVar2 | *(byte *)(param_1[2] + uVar7 + 0x547);
+    }
+    pbVar4 = pbVar4 + 1;
+    uVar7 = uVar7 + 1;
+  } while( true );
+}

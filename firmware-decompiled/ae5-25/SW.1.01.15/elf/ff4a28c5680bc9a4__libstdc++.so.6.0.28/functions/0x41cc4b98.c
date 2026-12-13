@@ -1,0 +1,27 @@
+// 功能：功能未能确认。
+// 名称：underflow
+// 地址：0x41cc4b98
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::stringbuf::underflow() */
+
+uint __thiscall std::stringbuf::underflow(stringbuf *this)
+
+{
+  byte *pbVar1;
+  byte *pbVar2;
+
+  if (*(int *)(this + 0x20) << 0x1c < 0) {
+    pbVar2 = *(byte **)(this + 0x14);
+    pbVar1 = *(byte **)(this + 0xc);
+    if ((pbVar2 != (byte *)0x0) && (pbVar1 < pbVar2)) {
+      *(byte **)(this + 0xc) = pbVar2;
+      pbVar1 = pbVar2;
+    }
+    if (*(byte **)(this + 8) < pbVar1) {
+      return (uint)**(byte **)(this + 8);
+    }
+  }
+  return 0xffffffff;
+}

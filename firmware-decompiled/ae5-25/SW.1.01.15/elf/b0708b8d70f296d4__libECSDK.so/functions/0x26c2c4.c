@@ -1,0 +1,27 @@
+// 功能：功能未能确认。
+// 名称：_M_create_pback
+// 地址：0x26c2c4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wfilebuf::_M_create_pback() */
+
+void __thiscall std::wfilebuf::_M_create_pback(wfilebuf *this)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+
+  if (this[0x74] == (wfilebuf)0x0) {
+    uVar2 = *(undefined4 *)(this + 8);
+    uVar1 = *(undefined4 *)(this + 0xc);
+    *(wfilebuf **)(this + 4) = this + 0x68;
+    *(wfilebuf **)(this + 8) = this + 0x68;
+    *(wfilebuf **)(this + 0xc) = this + 0x6c;
+    *(undefined4 *)(this + 0x6c) = uVar2;
+    *(undefined4 *)(this + 0x70) = uVar1;
+    this[0x74] = (wfilebuf)0x1;
+    return;
+  }
+  return;
+}

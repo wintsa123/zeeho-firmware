@@ -1,0 +1,54 @@
+// 功能：功能未能确认；可见对 fusion_call_execute3、fusion_object_catch 的调用。
+// 名称：PreReadBuffer
+// 地址：0x40998
+// 组件：libdirectfb-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+/* DirectFB::ISurface_Requestor::PreReadBuffer(__DFB_CoreSurfaceBuffer*, DFBRectangle const*,
+   __DFB_CoreSurfaceAllocation**) */
+
+int __thiscall
+DirectFB::ISurface_Requestor::PreReadBuffer
+          (ISurface_Requestor *this,__DFB_CoreSurfaceBuffer *param_1,DFBRectangle *param_2,
+          __DFB_CoreSurfaceAllocation **param_3)
+
+{
+  int iVar1;
+  undefined4 local_818;
+  undefined4 local_814;
+  undefined4 uStack_810;
+  undefined4 uStack_80c;
+  undefined4 uStack_808;
+  int local_418;
+  undefined4 local_414;
+  __DFB_CoreSurfaceAllocation *local_410;
+
+  local_818 = *(undefined4 *)(param_1 + 0x14);
+  local_814 = *(undefined4 *)param_2;
+  uStack_810 = *(undefined4 *)(param_2 + 4);
+  uStack_80c = *(undefined4 *)(param_2 + 8);
+  uStack_808 = *(undefined4 *)(param_2 + 0xc);
+  iVar1 = fusion_call_execute3
+                    (*(int *)(this + 8) + 0x20c,*(undefined4 *)(dfb_config + 0x6c0),9,&local_818,
+                     0x14,&local_418,0xc,0);
+  if (iVar1 == 0) {
+    iVar1 = local_418;
+    if (local_418 == 0) {
+      iVar1 = fusion_object_catch(local_410);
+      if (iVar1 == 0) {
+        *param_3 = local_410;
+        return 0;
+      }
+      if (-1 < *direct_config << 0x1c) {
+        direct_messages_derror
+                  (iVar1,"%s: Catching allocation by ID %u failed!\n","PreReadBuffer",local_414);
+      }
+    }
+  }
+  else if (-1 < *direct_config << 0x1c) {
+    direct_messages_derror
+              (iVar1,"%s: CoreSurface_Call( CoreSurface_PreReadBuffer ) failed!\n","PreReadBuffer");
+    return iVar1;
+  }
+  return iVar1;
+}

@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 fopen、fseek 的调用。
+// 名称：FUN_00011460
+// 地址：0x11460
+// 组件：audioplayer
+// 反编译器：Ghidra 12.2
+
+size_t FUN_00011460(char *param_1,void *param_2)
+
+{
+  FILE *__stream;
+  size_t __n;
+  size_t sVar1;
+
+  printf("read_file:%s\n",param_1);
+  __stream = fopen(param_1,"rb");
+  if (__stream == (FILE *)0x0) {
+    puts("fopen error");
+    return 0xffffffff;
+  }
+  fseek(__stream,0,2);
+  __n = ftell(__stream);
+  rewind(__stream);
+  sVar1 = fread(param_2,1,__n,__stream);
+  if (__n == sVar1) {
+    printf("read result:%d\n",__n);
+    fclose(__stream);
+    return __n;
+  }
+  puts("fread error");
+  return 0xffffffff;
+}

@@ -1,0 +1,51 @@
+// 功能：功能未能确认；可见对 QHashData::detach_helper、QHashData::free_helper 的调用。
+// 名称：FUN_418b7028
+// 地址：0x418b7028
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+QHashData * FUN_418b7028(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  QHashData *pQVar4;
+  int *piVar5;
+  int local_20;
+  undefined4 *local_1c;
+
+  if (1 < *(uint *)((_func_void_Node_ptr_void_ptr *)*param_1 + 8)) {
+    iVar1 = QHashData::detach_helper
+                      ((_func_void_Node_ptr_void_ptr *)*param_1,
+                       (_func_void_Node_ptr *)&LAB_418b700e_1,(int)&LAB_418b5f0c_1,0x10);
+    iVar2 = FUN_4186e0b6(*param_1 + 8);
+    if (iVar2 == 0) {
+      QHashData::free_helper((_func_void_Node_ptr *)*param_1);
+    }
+    *param_1 = iVar1;
+  }
+  piVar3 = (int *)FUN_418b5e96(param_1,param_2,&local_20);
+  pQVar4 = (QHashData *)*piVar3;
+  if (pQVar4 == (QHashData *)*param_1) {
+    iVar1 = QHashData::willGrow(pQVar4);
+    if (iVar1 != 0) {
+      piVar3 = (int *)FUN_418b5e96(param_1,param_2,&local_20);
+    }
+    local_1c = &QHashData::shared_null;
+    piVar5 = (int *)QHashData::allocateNode(*param_1);
+    *piVar5 = *piVar3;
+    piVar5[1] = local_20;
+    pQVar4 = (QHashData *)(piVar5 + 3);
+    piVar5[2] = *param_2;
+    FUN_418b6fec(pQVar4,&local_1c);
+    iVar1 = *param_1;
+    *piVar3 = (int)piVar5;
+    *(int *)(iVar1 + 0xc) = *(int *)(iVar1 + 0xc) + 1;
+    FUN_418b5edc(&local_1c);
+  }
+  else {
+    pQVar4 = pQVar4 + 0xc;
+  }
+  return pQVar4;
+}

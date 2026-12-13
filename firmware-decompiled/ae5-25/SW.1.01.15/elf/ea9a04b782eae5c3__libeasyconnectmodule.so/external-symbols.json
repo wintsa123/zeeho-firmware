@@ -1,0 +1,1604 @@
+[
+  {
+    "address": "0x5a000",
+    "name": "setDisplayRect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DisplayControl::setDisplayRect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a004",
+    "name": "getWifiname",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::WifiControl::getWifiname",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a008",
+    "name": "get_ipc_cfgwordfun",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::get_ipc_cfgwordfun",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a00c",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DisplayControl::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a010",
+    "name": "__aeabi_unwind_cpp_pr1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a014",
+    "name": "getEcPhoneAddress",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BlueToothModule::getEcPhoneAddress",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a018",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::WifiControl::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a01c",
+    "name": "~CJsonObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::neb::CJsonObject::~CJsonObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a020",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a024",
+    "name": "socket",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::socket",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a028",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a02c",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a030",
+    "name": "_M_dispose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_dispose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a034",
+    "name": "~Connection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::Connection::~Connection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a038",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PlatformControl::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a03c",
+    "name": "toBool",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::toBool",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a040",
+    "name": "fromUtf8_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromUtf8_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a050",
+    "name": "getBtModule",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BlueToothModulePlugin::getBtModule",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a054",
+    "name": "toLocal8Bit_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::toLocal8Bit_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a058",
+    "name": "childEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::childEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a05c",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ModuleManager::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a060",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::SPVideoUiRender::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a064",
+    "name": "btPhoneDial",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BlueToothModule::btPhoneDial",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a068",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKFramework::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a06c",
+    "name": "_M_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a070",
+    "name": "toUtf8_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::toUtf8_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a074",
+    "name": "Mutex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::Mutex::Mutex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a078",
+    "name": "create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::video::SPVideoUiRender::create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a07c",
+    "name": "createVolume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::createVolume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a080",
+    "name": "setWorkSpace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKConfig::setWorkSpace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a084",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a088",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioSetting::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a08c",
+    "name": "create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioTrack::create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a090",
+    "name": "getCommonConfig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKConfig::getCommonConfig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a094",
+    "name": "timerEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::timerEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a098",
+    "name": "terminate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::terminate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a09c",
+    "name": "setVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKConfig::setVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0a0",
+    "name": "_Rb_tree_insert_and_rebalance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0a4",
+    "name": "_S_copy_chars",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_S_copy_chars",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0a8",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0ac",
+    "name": "__cxa_begin_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0b0",
+    "name": "create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spnetwork::SPWifiManager::create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0b4",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0b8",
+    "name": "~IECAudioRecorder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::IECAudioRecorder::~IECAudioRecorder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0bc",
+    "name": "create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sp_usb::SPUsbManager::create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0c4",
+    "name": "SysEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SysEvent::SysEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0c8",
+    "name": "state",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTouchEvent::TouchPoint::state",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0cc",
+    "name": "customEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::customEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0d0",
+    "name": "metaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::metaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0d4",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0d8",
+    "name": "__throw_system_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_system_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0dc",
+    "name": "__android_log_print",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__android_log_print",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0e0",
+    "name": "~IECSDKListener",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::IECSDKListener::~IECSDKListener",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0e4",
+    "name": "create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioTrack::create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0e8",
+    "name": "~IECToolKitListener",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::IECToolKitListener::~IECToolKitListener",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0ec",
+    "name": "pthread_mutex_lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0f0",
+    "name": "property_get",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::property_get",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0f8",
+    "name": "getWifiPassword",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::WifiControl::getWifiPassword",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a0fc",
+    "name": "~IECOTAManagerListener",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::IECOTAManagerListener::~IECOTAManagerListener",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a100",
+    "name": "fromAscii_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromAscii_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a104",
+    "name": "getAndRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a108",
+    "name": "pthread_cond_signal",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_cond_signal",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a10c",
+    "name": "setMainDisplayVideoBlack",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DisplayControl::setMainDisplayVideoBlack",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a110",
+    "name": "roundf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::roundf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a114",
+    "name": "close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a118",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a11c",
+    "name": "__aeabi_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a120",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKTouchKeyManager::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a124",
+    "name": "memmove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memmove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a128",
+    "name": "~QVariant",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::~QVariant",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a12c",
+    "name": "setCommonConfig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKConfig::setCommonConfig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a130",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a134",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a138",
+    "name": "ec_set_logPrintCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ec_set_logPrintCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a144",
+    "name": "setOverscanMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DisplayControl::setOverscanMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a148",
+    "name": "QObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::QObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a14c",
+    "name": "~QObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::~QObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a154",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKAPPManager::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a158",
+    "name": "QVariant",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::QVariant",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a15c",
+    "name": "btGetHfpConnectionState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BlueToothModule::btGetHfpConnectionState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a160",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKToolKit::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a168",
+    "name": "strcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a170",
+    "name": "~QTextStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::~QTextStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a174",
+    "name": "detach_grow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach_grow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a178",
+    "name": "TouchPoint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTouchEvent::TouchPoint::TouchPoint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a17c",
+    "name": "CJsonObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::neb::CJsonObject::CJsonObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a180",
+    "name": "connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a184",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a188",
+    "name": "__cxa_rethrow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a18c",
+    "name": "gettimeofday",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gettimeofday",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a190",
+    "name": "__throw_logic_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_logic_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a194",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a198",
+    "name": "~TouchPoint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTouchEvent::TouchPoint::~TouchPoint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a19c",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1a0",
+    "name": "getParameterData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SysEvent::getParameterData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1a4",
+    "name": "setCommonConfig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKConfig::setCommonConfig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1a8",
+    "name": "pthread_cond_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_cond_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1ac",
+    "name": "__throw_length_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_length_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1b0",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1b4",
+    "name": "__cxa_guard_acquire",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1b8",
+    "name": "GetInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spplfctrl::SPPlatformControl::GetInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1bc",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1c0",
+    "name": "tr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::tr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1c4",
+    "name": "startMainDisplay",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DisplayControl::startMainDisplay",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1cc",
+    "name": "deallocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::deallocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1d0",
+    "name": "qt_message_output",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qt_message_output",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1d4",
+    "name": "detach",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1d8",
+    "name": "reallocData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::reallocData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1dc",
+    "name": "_Rb_tree_decrement",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1e0",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1e8",
+    "name": "~Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ios_base::Init::~Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1ec",
+    "name": "endsWith",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::endsWith",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1f0",
+    "name": "enable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::WifiControl::enable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1f4",
+    "name": "compare",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::compare",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1f8",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKAudioManager::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a1fc",
+    "name": "__pthread_key_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__pthread_key_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a204",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a208",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKMirrorManager::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a20c",
+    "name": "debug",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::debug",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a210",
+    "name": "dispose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::dispose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a214",
+    "name": "disconnectNotify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::disconnectNotify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a218",
+    "name": "sprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a21c",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a220",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a224",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::type_info::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a228",
+    "name": "~IECVideoPlayer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::IECVideoPlayer::~IECVideoPlayer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a22c",
+    "name": "perror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::perror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a230",
+    "name": "disconnect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::disconnect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a234",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a238",
+    "name": "activate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::activate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a23c",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a240",
+    "name": "eventFilter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::eventFilter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a244",
+    "name": "setOutputSource",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::AudioControl::setOutputSource",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a248",
+    "name": "connectNotify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::connectNotify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a24c",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a250",
+    "name": "~IECAudioPlayer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::IECAudioPlayer::~IECAudioPlayer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a254",
+    "name": "checkQObjectShared",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a258",
+    "name": "debug",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::debug",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a25c",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::AudioControl::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a260",
+    "name": "event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a264",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a268",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKOTAManager::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a26c",
+    "name": "setUUID",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKConfig::setUUID",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a270",
+    "name": "_M_assign",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_assign",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a274",
+    "name": "destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::audio::SPAudioTrack::destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a278",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a27c",
+    "name": "setQObjectShared",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a280",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a284",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ServiceManager::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a288",
+    "name": "ImplicitSource",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ImplicitSource::ImplicitSource",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a28c",
+    "name": "~IECAPPManagerListener",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::IECAPPManagerListener::~IECAPPManagerListener",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a290",
+    "name": "toInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::toInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a298",
+    "name": "dynamicMetaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObjectData::dynamicMetaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a29c",
+    "name": "pthread_cond_timedwait",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_cond_timedwait",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2a0",
+    "name": "chop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::chop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2a4",
+    "name": "__cxa_end_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2a8",
+    "name": "~Mutex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::Mutex::~Mutex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2ac",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ImplicitRuleTrigger::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2b0",
+    "name": "ECSDKConfig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKConfig::ECSDKConfig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2b4",
+    "name": "setCommonConfig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKConfig::setCommonConfig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2b8",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2bc",
+    "name": "__dynamic_cast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__dynamic_cast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2c0",
+    "name": "~ECSDKConfig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::ECSDKConfig::~ECSDKConfig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2c4",
+    "name": "Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ios_base::Init::Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2c8",
+    "name": "getEventIdx",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SysEvent::getEventIdx",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2cc",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::resourcemanager::ResourceManager::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2d0",
+    "name": "getPlatformMacName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PlatformControl::getPlatformMacName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2d8",
+    "name": "__cxa_guard_release",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2dc",
+    "name": "pthread_mutex_unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2e0",
+    "name": "ModuleProperty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2e8",
+    "name": "usleep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usleep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2ec",
+    "name": "Get",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::neb::CJsonObject::Get",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2f0",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2f8",
+    "name": "pthread_mutex_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a2fc",
+    "name": "ioctl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ioctl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a300",
+    "name": "pos",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTouchEvent::TouchPoint::pos",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a304",
+    "name": "__throw_bad_alloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_bad_alloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x5a308",
+    "name": "~IECAccessDevice",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ECSDKFrameWork::IECAccessDevice::~IECAccessDevice",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

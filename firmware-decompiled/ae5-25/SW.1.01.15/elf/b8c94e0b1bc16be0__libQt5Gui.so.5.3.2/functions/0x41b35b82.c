@@ -1,0 +1,33 @@
+// 功能：功能未能确认；函数体调用了 FUN_41b35b78。
+// 名称：FUN_41b35b82
+// 地址：0x41b35b82
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int * FUN_41b35b82(int *param_1,int param_2,undefined4 param_3)
+
+{
+  int **ppiVar1;
+  int iVar2;
+  int *extraout_r2;
+  int iVar3;
+  undefined8 uVar4;
+  int *local_1c;
+  undefined4 uStack_18;
+
+  ppiVar1 = &local_1c;
+  iVar3 = param_2 - (int)param_1 >> 2;
+  uStack_18 = param_3;
+  while (0 < iVar3) {
+    local_1c = param_1;
+    uVar4 = FUN_41b35b78(ppiVar1,iVar3 >> 1);
+    iVar2 = (int)((ulonglong)uVar4 >> 0x20);
+    ppiVar1 = (int **)uVar4;
+    if (*local_1c < *extraout_r2) {
+      param_1 = local_1c + 1;
+      iVar2 = (iVar3 - iVar2) + -1;
+    }
+    iVar3 = iVar2;
+  }
+  return param_1;
+}

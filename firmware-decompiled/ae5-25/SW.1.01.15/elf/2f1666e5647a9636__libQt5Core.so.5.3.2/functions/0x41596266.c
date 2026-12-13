@@ -1,0 +1,17 @@
+// 功能：构造 QLibrary 对象。
+// 名称：QLibrary
+// 地址：0x41596266
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QLibrary::QLibrary(QObject*) */
+
+QLibrary * __thiscall QLibrary::QLibrary(QLibrary *this,QObject *param_1)
+
+{
+  QObject::QObject((QObject *)this,param_1);
+  *(undefined ***)this = &PTR_metaObject_41788f88;
+  *(undefined4 *)(this + 8) = 0;
+  this[0xc] = (QLibrary)0x0;
+  return this;
+}

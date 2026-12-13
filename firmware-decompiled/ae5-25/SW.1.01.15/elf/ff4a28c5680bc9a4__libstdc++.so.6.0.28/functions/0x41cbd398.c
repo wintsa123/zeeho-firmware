@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 名称：FUN_41cbd398
+// 地址：0x41cbd398
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x41cbd3e8) */
+
+numpunct<wchar_t> * FUN_41cbd398(numpunct<wchar_t> *param_1)
+
+{
+  bool bVar1;
+  int *piVar2;
+  int *piVar3;
+  int iVar4;
+
+  *(undefined ***)param_1 = &PTR_FUN_41cbd398_1_41d64818;
+  *(undefined4 *)(*(int *)(param_1 + 0x10) + 0xc) = 0;
+  piVar2 = *(int **)(param_1 + 0xc);
+  piVar3 = piVar2 + 1;
+  DataMemoryBarrier(0x1b);
+  do {
+    ExclusiveAccess(piVar3);
+    iVar4 = *piVar3;
+    bVar1 = (bool)hasExclusiveAccess(piVar3);
+  } while (!bVar1);
+  *piVar3 = iVar4 + -1;
+  DataMemoryBarrier(0x1b);
+  if (iVar4 == 1) {
+    (**(code **)(*piVar2 + 4))();
+  }
+  std::numpunct<wchar_t>::~numpunct(param_1);
+  return param_1;
+}

@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 4 处的操作。
+// 名称：FUN_0001f324
+// 地址：0x1f324
+// 组件：libfreetype.so.6.11.1
+// 反编译器：Ghidra 12.2
+
+int FUN_0001f324(int *param_1,undefined4 *param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 *puVar4;
+  int iVar5;
+
+  iVar1 = FUN_0001f0f0(param_1,2);
+  if (iVar1 == 0) {
+    iVar5 = *param_1;
+    uVar2 = param_2[1];
+    puVar4 = (undefined4 *)(param_1[2] + iVar5 * 8);
+    iVar3 = param_1[3];
+    *puVar4 = *param_2;
+    puVar4[1] = uVar2;
+    uVar2 = param_3[1];
+    puVar4[2] = *param_3;
+    puVar4[3] = uVar2;
+    *(undefined1 *)(iVar3 + iVar5) = 0;
+    *(undefined1 *)(iVar3 + iVar5 + 1) = 1;
+    *param_1 = *param_1 + 2;
+  }
+  *(undefined1 *)(param_1 + 4) = 0;
+  return iVar1;
+}

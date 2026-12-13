@@ -1,0 +1,17 @@
+// 功能：功能未能确认；函数体调用了 FUN_000179a4。
+// 名称：FUN_000179b8
+// 地址：0x179b8
+// 组件：libspeasyconnect.so.2.3.16
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_000179b8(undefined4 *param_1)
+
+{
+  *param_1 = &PTR_FUN_00015b4c_1_0002c490;
+  param_1[1] = std::__cxx11::string::_M_create;
+  param_1[3] = 0;
+  param_1[4] = 0;
+  param_1[5] = 0;
+  FUN_000179a4();
+  return param_1;
+}

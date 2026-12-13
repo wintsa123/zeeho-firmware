@@ -1,0 +1,25 @@
+// 功能：功能未能确认；调用 FUN_ram_02e552d2、FUN_ram_02e6869e。
+// 名称：FUN_ram_02e55352
+// 地址：0x2e55352
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_02e55352(uint param_1,int param_2)
+
+{
+  int iVar1;
+
+  iVar1 = FUN_ram_02e552d2();
+  if (iVar1 == 0) {
+    FUN_ram_02e6869e("[%s]%s:","audhw","AUDHW_Set_DAC0L_PGAGain");
+    FUN_ram_02e6869e("Do not use DAC gain cnt %d tar %d \n",param_1,param_2);
+    return;
+  }
+  do {
+  } while (-1 < (int)_DAT_ram_9c001fb8);
+  _DAT_ram_9c001f5c = _DAT_ram_9c001f5c & 0xffff00ff | param_2 << 8;
+  _DAT_ram_9c001fb8 = param_1 | 0x80000000;
+  return;
+}

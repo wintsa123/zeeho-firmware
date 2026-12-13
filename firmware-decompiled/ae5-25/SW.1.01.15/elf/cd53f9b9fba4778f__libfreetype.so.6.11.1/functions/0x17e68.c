@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 FT_Done_Memory 的调用。
+// 名称：FT_Done_Memory
+// 地址：0x17e68
+// 组件：libfreetype.so.6.11.1
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void FT_Done_Memory(void *__ptr)
+
+{
+  FT_Done_Memory(__ptr);
+  return;
+}

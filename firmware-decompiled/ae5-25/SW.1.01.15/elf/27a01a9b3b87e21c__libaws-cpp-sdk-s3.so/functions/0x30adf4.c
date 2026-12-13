@@ -1,0 +1,22 @@
+// 功能：析构 GetBucketWebsiteRequest 对象。
+// 名称：~GetBucketWebsiteRequest
+// 地址：0x30adf4
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::S3::Model::GetBucketWebsiteRequest::~GetBucketWebsiteRequest() */
+
+GetBucketWebsiteRequest * __thiscall
+Aws::S3::Model::GetBucketWebsiteRequest::~GetBucketWebsiteRequest(GetBucketWebsiteRequest *this)
+
+{
+  *(undefined ***)this = &PTR__GetBucketWebsiteRequest_00342d50;
+  std::
+  map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+  ::~map((map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+          *)(this + 0xbc));
+  std::__cxx11::string::~string((string *)(this + 0xa0));
+  std::__cxx11::string::~string((string *)(this + 0x84));
+  S3Request::~S3Request((S3Request *)this);
+  return this;
+}

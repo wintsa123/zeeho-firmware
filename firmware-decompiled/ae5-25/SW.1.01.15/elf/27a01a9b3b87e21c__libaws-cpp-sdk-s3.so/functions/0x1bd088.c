@@ -1,0 +1,15 @@
+// 功能：通过过程链接表转发对 std::_Vector_base::_Vector_base 的调用。
+// 名称：_Vector_base
+// 地址：0x1bd088
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+std::_Vector_base<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>
+::_Vector_base(_Vector_base<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>
+               *this)
+
+{
+  _Vector_base(this);
+  return;
+}

@@ -1,0 +1,16 @@
+// 功能：功能未能确认；函数体调用了 FUN_00033de6。
+// 名称：FUN_00058e8e
+// 地址：0x58e8e
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_00058e8e(undefined4 param_1,undefined1 param_2)
+
+{
+  undefined1 *puVar1;
+
+  puVar1 = (undefined1 *)FUN_00033de6(param_1,2);
+  puVar1[1] = param_2;
+  *puVar1 = 0;
+  return;
+}

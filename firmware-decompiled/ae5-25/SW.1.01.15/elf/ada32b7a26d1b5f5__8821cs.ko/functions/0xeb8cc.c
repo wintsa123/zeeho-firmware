@@ -1,0 +1,65 @@
+// 功能：功能未能确认；可见对 odm_acquire_spin_lock、odm_release_spin_lock 的调用。
+// 名称：halrf_segment_iqk_trigger
+// 地址：0xeb8cc
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void halrf_segment_iqk_trigger(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 extraout_r1;
+  byte bVar3;
+  undefined8 uVar4;
+
+  if (*(byte **)(param_1 + 0x120) == (byte *)0x0) {
+    return;
+  }
+  if (((*(char **)(param_1 + 0x6f4) != (char *)0x0) && (*(char **)(param_1 + 0x6f8) != (char *)0x0))
+     && (*(byte **)(param_1 + 0x6fc) != (byte *)0x0)) {
+    if (**(char **)(param_1 + 0x6f4) == '\0') {
+      if (**(char **)(param_1 + 0x6f8) == '\0') {
+        bVar3 = **(byte **)(param_1 + 0x6fc);
+      }
+      else {
+        bVar3 = 1;
+      }
+    }
+    else {
+      bVar3 = 1;
+    }
+    if ((**(byte **)(param_1 + 0x120) & bVar3) != 0) {
+      return;
+    }
+  }
+  if (((*(uint *)(param_1 + 0x6d4) & 2) != 0) && (*(char *)(param_1 + 0x3946) == '\0')) {
+    *(undefined1 *)(param_1 + 0x71c) = 1;
+    if (*(char *)(param_1 + 0x36fc) == '\0') {
+      odm_acquire_spin_lock(param_1,0x26);
+      *(undefined1 *)(param_1 + 0x36fc) = 1;
+      odm_release_spin_lock(param_1,0x26);
+      uVar4 = odm_get_current_time(param_1);
+      uVar1 = (undefined4)((ulonglong)uVar4 >> 0x20);
+      *(char *)(param_1 + 0x394c) = (char)param_3;
+      uVar2 = uVar1;
+      if (*(int *)(param_1 + 0x50) == 0x2000) {
+        phy_iq_calibrate_8821c(param_1,param_2,param_3);
+        uVar2 = extraout_r1;
+      }
+      uVar4 = odm_get_progressing_time(param_1,uVar2,(int)uVar4,uVar1);
+      *(undefined8 *)(param_1 + 0x38c8) = uVar4;
+      if (((*(uint *)(param_1 + 0x718) & 2) != 0) && (3 < rtw_drv_log_level)) {
+        printk("%s%sRTW: [RF] [IQK]IQK progressing_time = %lld ms\n",&_LC10,&_LC10,rtw_drv_log_level
+               ,uVar4);
+      }
+      odm_acquire_spin_lock(param_1,0x26);
+      *(undefined1 *)(param_1 + 0x36fc) = 0;
+      odm_release_spin_lock(param_1,0x26);
+    }
+    else if (((*(uint *)(param_1 + 0x718) & 2) != 0) && (3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: [RF] == Return the IQK CMD, because RFKs in Progress ==\n",&_LC10,&_LC10);
+    }
+  }
+  return;
+}

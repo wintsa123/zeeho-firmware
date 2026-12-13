@@ -1,0 +1,26 @@
+// 功能：功能未能确认；函数体调用了 FUN_0003fffc、FUN_00040188。
+// 名称：FUN_0002c028
+// 地址：0x2c028
+// 组件：libavfilter.so.5.2.103
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0002c028(undefined4 param_1)
+
+{
+  int iVar1;
+
+  iVar1 = FUN_0003fffc();
+  if (iVar1 != 0) {
+    FUN_00040188(param_1,iVar1);
+    iVar1 = FUN_0003fd80(&DAT_0007f160);
+    if (iVar1 != 0) {
+      FUN_000402b8(param_1,iVar1);
+      iVar1 = FUN_0003fff4();
+      if (iVar1 != 0) {
+        FUN_00040220(param_1,iVar1);
+        return 0;
+      }
+    }
+  }
+  return 0xfffffff4;
+}

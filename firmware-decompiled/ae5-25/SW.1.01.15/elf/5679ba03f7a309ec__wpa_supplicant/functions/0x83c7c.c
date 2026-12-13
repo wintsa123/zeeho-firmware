@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 8 处的操作。
+// 名称：FUN_00083c7c
+// 地址：0x83c7c
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void FUN_00083c7c(int param_1,int param_2)
+
+{
+  if (param_1 == 0) {
+    return;
+  }
+  *(char *)(param_1 + 0x34) = (char)param_2;
+  if (param_2 == 0) {
+    *(undefined4 *)(param_1 + 8) = 0;
+  }
+  FUN_0008310c();
+  return;
+}

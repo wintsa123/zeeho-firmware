@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 func_0x00010df8 的调用。
+// 名称：wiphy_rfkill_stop_polling
+// 地址：0x10e1c
+// 组件：cfg80211.ko
+// 反编译器：Ghidra 12.2
+
+void wiphy_rfkill_stop_polling(int param_1)
+
+{
+  if (param_1 == 0) {
+    func_0x00010df8();
+    return;
+  }
+  return;
+}

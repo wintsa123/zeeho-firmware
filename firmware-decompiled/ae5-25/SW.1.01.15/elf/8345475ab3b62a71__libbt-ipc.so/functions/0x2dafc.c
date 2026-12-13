@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 hid_kbd_set_state 的调用。
+// 名称：hid_kbd_set_state
+// 地址：0x2dafc
+// 组件：libbt-ipc.so
+// 反编译器：Ghidra 12.2
+
+void hid_kbd_set_state(void)
+
+{
+  hid_kbd_set_state();
+  return;
+}

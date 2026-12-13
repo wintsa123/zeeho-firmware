@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见对 PutObjectRequest::PutObjectRequest、shared_ptr 的调用。
+// 名称：PutObjectAsync
+// 地址：0x171992
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* AlibabaCloud::OSS::OssClient::PutObjectAsync(AlibabaCloud::OSS::PutObjectRequest const&,
+   std::function<void (AlibabaCloud::OSS::OssClient const*, AlibabaCloud::OSS::PutObjectRequest
+   const&, AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssError,
+   AlibabaCloud::OSS::PutObjectResult> const&, std::shared_ptr<AlibabaCloud::OSS::AsyncCallerContext
+   const> const&)> const&, std::shared_ptr<AlibabaCloud::OSS::AsyncCallerContext const> const&)
+   const */
+
+void __thiscall
+AlibabaCloud::OSS::OssClient::PutObjectAsync
+          (OssClient *this,PutObjectRequest *param_1,function *param_2,shared_ptr *param_3)
+
+{
+  undefined4 uVar1;
+  Runnable *pRVar2;
+  OssClient *local_1f0;
+  PutObjectRequest aPStack_1ec [200];
+  undefined1 auStack_124 [16];
+  shared_ptr<AlibabaCloud::OSS::AsyncCallerContext_const> asStack_114 [8];
+  function<void()> afStack_10c [16];
+  undefined1 auStack_fc [232];
+
+  local_1f0 = this;
+  PutObjectRequest::PutObjectRequest(aPStack_1ec,param_1);
+  FUN_0017d95e(auStack_124,param_2);
+  std::shared_ptr<AlibabaCloud::OSS::AsyncCallerContext_const>::shared_ptr(asStack_114,param_3);
+  uVar1 = FUN_0017cf3a(this + 4);
+  FUN_00171942(auStack_fc,&local_1f0);
+  FUN_00172b64(afStack_10c,auStack_fc);
+  pRVar2 = operator_new(0x10);
+  Runnable::Runnable(pRVar2,afStack_10c);
+  FUN_001877ca(uVar1,pRVar2);
+  std::function<void()>::~function(afStack_10c);
+  FUN_001718c2(auStack_fc);
+  FUN_001718c2(&local_1f0);
+  return;
+}

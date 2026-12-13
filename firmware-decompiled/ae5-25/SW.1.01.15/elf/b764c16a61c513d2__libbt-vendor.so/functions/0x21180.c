@@ -1,0 +1,118 @@
+// 功能：功能未能确认；可见对 time、localtime 的调用。
+// 名称：rtk_btsnoop_net_write
+// 地址：0x21180
+// 组件：libbt-vendor.so
+// 反编译器：Ghidra 12.2
+
+void rtk_btsnoop_net_write(int param_1,char *param_2,int param_3)
+
+{
+  int *piVar1;
+  ssize_t sVar2;
+  tm *ptVar3;
+  size_t __n;
+  size_t __n_00;
+  time_t tStack_106c;
+  longlong local_1068;
+  timeval tStack_1060;
+  sockaddr sStack_1058;
+  undefined4 local_1048;
+  short local_1044;
+  char local_1042;
+  undefined1 local_1041;
+  undefined4 local_1040;
+  undefined2 local_103c;
+  undefined2 local_103a;
+  undefined4 local_1038;
+  undefined1 local_1034;
+  undefined1 local_1033;
+  undefined1 auStack_1032 [4110];
+
+  if (DAT_000361f4 != -1) {
+    switch(param_1) {
+    case 1:
+      if (((rtkbt_h5logfilter << 0x1f < 0) && (*param_2 == -0x6c)) && (param_2[1] == -4)) {
+        return;
+      }
+    case 3:
+      __n_00 = (byte)param_2[2] + 3;
+      __n = (byte)param_2[2] + 0x19;
+      break;
+    case 2:
+      __n_00 = *(ushort *)(param_2 + 2) + 4;
+      __n = *(ushort *)(param_2 + 2) + 0x1a;
+      break;
+    case 4:
+      if ((((param_2[3] == -0x6c) && (param_2[4] == -4)) && (param_2[5] == '\0')) &&
+         (rtkbt_h5logfilter << 0x1f < 0)) {
+        return;
+      }
+      __n_00 = (byte)param_2[1] + 2;
+      __n = (byte)param_2[1] + 0x18;
+      break;
+    default:
+      __n = 0x16;
+      __n_00 = 0;
+    }
+    local_1048 = 0;
+    memset(&local_1044,0,0x101a);
+    time(&tStack_106c);
+    ptVar3 = localtime(&tStack_106c);
+    gettimeofday(&tStack_1060,(__timezone_ptr_t)0x0);
+    local_1048 = 0x2010002;
+    local_1068 = (longlong)(ptVar3->tm_sec + ptVar3->tm_hour * 0xe10 + ptVar3->tm_min * 0x3c) *
+                 1000000000 + (longlong)(tStack_1060.tv_usec * 1000);
+    local_1044 = (short)ptVar3->tm_year + 0x76c;
+    local_1042 = (char)ptVar3->tm_mon + '\x01';
+    local_103a = 0x80;
+    local_1041 = 2;
+    local_1038 = 0x814b371b;
+    local_1040 = (undefined4)local_1068;
+    local_103c = (undefined2)((ulonglong)local_1068 >> 0x20);
+    switch(param_1 + -1) {
+    case 0:
+      local_1034 = 1;
+      break;
+    case 1:
+      if (param_3 == 0) {
+        local_1034 = 2;
+      }
+      else {
+        local_1034 = 0x82;
+      }
+      break;
+    case 2:
+      if (param_3 == 0) {
+        local_1034 = 3;
+      }
+      else {
+        local_1034 = 0x83;
+      }
+      break;
+    case 3:
+      local_1034 = 0x84;
+      break;
+    default:
+      local_1034 = 0;
+    }
+    local_1033 = 0x82;
+    memcpy(auStack_1032,param_2,__n_00);
+    builtin_strncpy(sStack_1058.sa_data,"_ (\n\x03",7);
+    sStack_1058.sa_data[7] = '\0';
+    sStack_1058.sa_data[8] = '\0';
+    sStack_1058.sa_data[9] = '\0';
+    sStack_1058.sa_data[10] = '\0';
+    sStack_1058.sa_data[0xb] = '\0';
+    sStack_1058.sa_data[0xc] = '\0';
+    sStack_1058.sa_data[0xd] = '\0';
+    sStack_1058.sa_family = 2;
+    pthread_mutex_lock((pthread_mutex_t *)&DAT_0003d830);
+    do {
+      sVar2 = sendto(DAT_000361f4,&local_1048,__n,0,&sStack_1058,0x10);
+      if (sVar2 != -1) break;
+      piVar1 = __errno_location();
+    } while (*piVar1 == 4);
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003d830);
+  }
+  return;
+}

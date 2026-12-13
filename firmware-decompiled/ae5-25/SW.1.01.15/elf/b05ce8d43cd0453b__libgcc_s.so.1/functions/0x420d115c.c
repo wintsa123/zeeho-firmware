@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见计算前导零位数的操作。
+// 名称：__clzdi2
+// 地址：0x420d115c
+// 组件：libgcc_s.so.1
+// 反编译器：Ghidra 12.2
+
+int __clzdi2(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+
+  if (param_2 == 0) {
+    iVar1 = LZCOUNT(param_1) + 0x20;
+  }
+  else {
+    iVar1 = LZCOUNT(param_2);
+  }
+  return iVar1;
+}

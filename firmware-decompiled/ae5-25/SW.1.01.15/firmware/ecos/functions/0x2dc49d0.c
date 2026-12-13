@@ -1,0 +1,35 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
+// 名称：FUN_ram_02dc49d0
+// 地址：0x2dc49d0
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02dc49d0(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  if (param_1 == 0) {
+    return 0xffffffff;
+  }
+  if (param_2 == 0) {
+    return 0xffffffe8;
+  }
+  if (*(int *)(param_1 + 800) != 0) {
+    FUN_ram_02e6869e("[PE CDDA] Mount Point has already set\n");
+    return 10;
+  }
+  iVar1 = FUN_ram_02e6c108(param_2);
+  iVar1 = FUN_ram_02d1b476(iVar1 + 1);
+  *(int *)(param_1 + 800) = iVar1;
+  if (iVar1 == 0) {
+    FUN_ram_02e6869e("[%s], malloc fail\n","PE_CDDA_SetMntPnt_");
+    return 0xfffffff4;
+  }
+  iVar2 = FUN_ram_02e6c108(param_2);
+  FUN_ram_02d10b6c(iVar1,0,iVar2 + 1);
+  iVar1 = FUN_ram_02e6c108(param_2);
+  FUN_ram_02e6c14e(*(undefined4 *)(param_1 + 800),param_2,iVar1 + 1);
+  return 0;
+}

@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 rtw_halmac_get_version、printk 的调用。
+// 名称：proc_get_halmac_info
+// 地址：0x83d8e
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 proc_get_halmac_info(int param_1)
+
+{
+  undefined2 local_26;
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+
+  local_26 = 0;
+  local_24 = 0;
+  local_20 = 0;
+  local_1c = 0;
+  local_18 = 0;
+  local_14 = 0;
+  local_10 = 0;
+  local_c = 0;
+  rtw_halmac_get_version(&local_26,0x1e);
+  if (param_1 == 0) {
+    if (rtw_drv_log_level != 0) {
+      printk("%s%sRTW: version: %s\n",&_LC1,&_LC1,&local_26);
+    }
+  }
+  else {
+    seq_printf(param_1,"version: %s\n",&local_26);
+  }
+  return 0;
+}

@@ -1,0 +1,44 @@
+// 功能：功能未能确认；可见对 software_udf、__android_log_print 的调用。
+// 名称：ap_send_auto_connect_and_answer
+// 地址：0xf0618
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void ap_send_auto_connect_and_answer(void)
+
+{
+  code *pcVar1;
+  int iVar2;
+  undefined1 *puVar3;
+  int iVar4;
+
+  iVar2 = __stack_chk_guard;
+  if (0 < DAT_0047a7a4) {
+    iVar4 = 0;
+    puVar3 = arry_app_callback;
+    do {
+      if (*(code **)(puVar3 + 0x1c) == (code *)0x0) {
+        iVar2 = ap_is_log_enable();
+        if ((iVar2 == 0) || (iVar2 = get_log_level(), iVar2 < 1)) {
+          uRam00000000 = 0;
+                    /* WARNING: Does not return */
+          pcVar1 = (code *)software_udf(0xff,0xf0664);
+          (*pcVar1)();
+        }
+        __android_log_print(6,&DAT_002fd634,0x2fef10,0x2fe40c);
+        uRam00000000 = 0;
+                    /* WARNING: Does not return */
+        pcVar1 = (code *)software_udf(0xff,0xf0686);
+        (*pcVar1)();
+      }
+      (**(code **)(puVar3 + 0x1c))();
+      iVar4 = iVar4 + 1;
+      puVar3 = puVar3 + 0x1d4;
+    } while (iVar4 < DAT_0047a7a4);
+  }
+  if (iVar2 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}

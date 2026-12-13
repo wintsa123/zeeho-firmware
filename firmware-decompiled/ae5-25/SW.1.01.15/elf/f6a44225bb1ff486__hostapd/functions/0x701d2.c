@@ -1,0 +1,39 @@
+// 功能：功能未能确认；函数体调用了 FUN_00074838。
+// 名称：FUN_000701d2
+// 地址：0x701d2
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_000701d2(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+            undefined4 *param_5)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined4 uStack_18;
+
+  local_28 = 0x10;
+  local_24 = 0x10;
+  local_34 = param_1;
+  local_30 = param_2;
+  local_2c = param_3;
+  local_20 = param_4;
+  iVar1 = FUN_00074838(3,&local_34,&local_28,&local_1c);
+  if (iVar1 == 0) {
+    *param_5 = local_1c;
+    param_5[1] = uStack_18;
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}

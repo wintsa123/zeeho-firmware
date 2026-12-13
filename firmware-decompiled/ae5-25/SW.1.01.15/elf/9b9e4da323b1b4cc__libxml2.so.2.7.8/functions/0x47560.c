@@ -1,0 +1,20 @@
+// 功能：功能未能确认；函数体调用了 FUN_0004740e。
+// 名称：xmlListSearch
+// 地址：0x47560
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+undefined4 xmlListSearch(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+
+  if ((param_1 == 0) || (iVar2 = FUN_0004740e(), iVar2 == 0)) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = *(undefined4 *)(iVar2 + 8);
+  }
+  return uVar1;
+}

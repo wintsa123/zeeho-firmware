@@ -1,0 +1,16 @@
+// 功能：按模板参数保留实参的值类别并转发。
+// 名称：forward<Aws::S3::Model::CommonPrefix>
+// 地址：0x2e77d2
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* Aws::S3::Model::CommonPrefix&&
+   std::forward<Aws::S3::Model::CommonPrefix>(std::remove_reference<Aws::S3::Model::CommonPrefix>::type&)
+    */
+
+CommonPrefix * std::forward<Aws::S3::Model::CommonPrefix>(type *param_1)
+
+{
+  return (CommonPrefix *)param_1;
+}

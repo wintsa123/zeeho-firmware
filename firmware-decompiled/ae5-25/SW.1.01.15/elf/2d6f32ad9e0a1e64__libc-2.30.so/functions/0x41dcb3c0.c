@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见计算前导零位数的操作。
+// 名称：ffsl
+// 地址：0x41dcb3c0
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+int ffsl(int __i)
+
+{
+  byte bVar1;
+  byte bVar2;
+  byte bVar3;
+  byte bVar4;
+  uint uVar5;
+
+  bVar2 = (byte)__i;
+  bVar3 = (byte)((uint)__i >> 8);
+  bVar4 = (byte)((uint)__i >> 0x10);
+  bVar1 = (byte)((uint)__i >> 0x18);
+  uVar5 = (uint)(byte)((((((((bVar2 & 1) << 1 | bVar2 >> 1 & 1) << 1 | bVar2 >> 2 & 1) << 1 |
+                          bVar2 >> 3 & 1) << 1 | bVar2 >> 4 & 1) << 1 | bVar2 >> 5 & 1) << 1 |
+                       bVar2 >> 6 & 1) << 1 | bVar2 >> 7) << 0x18 |
+          (uint)(byte)((((((((bVar3 & 1) << 1 | bVar3 >> 1 & 1) << 1 | bVar3 >> 2 & 1) << 1 |
+                          bVar3 >> 3 & 1) << 1 | bVar3 >> 4 & 1) << 1 | bVar3 >> 5 & 1) << 1 |
+                       bVar3 >> 6 & 1) << 1 | bVar3 >> 7) << 0x10 |
+          (uint)(byte)((((((((bVar4 & 1) << 1 | bVar4 >> 1 & 1) << 1 | bVar4 >> 2 & 1) << 1 |
+                          bVar4 >> 3 & 1) << 1 | bVar4 >> 4 & 1) << 1 | bVar4 >> 5 & 1) << 1 |
+                       bVar4 >> 6 & 1) << 1 | bVar4 >> 7) << 8 |
+          (uint)(byte)((((((((bVar1 & 1) << 1 | bVar1 >> 1 & 1) << 1 | bVar1 >> 2 & 1) << 1 |
+                          bVar1 >> 3 & 1) << 1 | bVar1 >> 4 & 1) << 1 | bVar1 >> 5 & 1) << 1 |
+                       bVar1 >> 6 & 1) << 1 | bVar1 >> 7);
+  if (__i != 0) {
+    uVar5 = LZCOUNT(uVar5) + 1;
+  }
+  return uVar5;
+}

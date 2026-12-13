@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 dm_acl_is_ble 的调用。
+// 名称：dm_acl_find_pending_le_connection
+// 地址：0x264830
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void dm_acl_find_pending_le_connection(void)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+
+  iVar1 = __stack_chk_guard;
+  for (piVar3 = (int *)p_acl_list; piVar3 != (int *)0x0; piVar3 = (int *)*piVar3) {
+    iVar2 = dm_acl_is_ble(piVar3);
+    if ((iVar2 != 0) && (*(char *)(piVar3 + 6) == '\x02')) goto LAB_0026485e;
+  }
+  piVar3 = (int *)0x0;
+LAB_0026485e:
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(piVar3);
+  }
+  return;
+}

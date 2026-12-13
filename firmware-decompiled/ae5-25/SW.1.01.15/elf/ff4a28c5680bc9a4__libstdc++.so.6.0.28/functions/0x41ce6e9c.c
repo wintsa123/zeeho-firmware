@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 is_open、_M_terminate_output 的调用。
+// 名称：close
+// 地址：0x41ce6e9c
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::filebuf::close() */
+
+filebuf * __thiscall std::filebuf::close(filebuf *this)
+
+{
+  byte bVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  iVar2 = __basic_file<char>::is_open((__basic_file<char> *)(this + 0x38));
+  if (iVar2 != 0) {
+    bVar1 = _M_terminate_output(this);
+    bVar1 = bVar1 ^ 1;
+    *(undefined4 *)(this + 0x40) = 0;
+    this[0x70] = (filebuf)0x0;
+    _M_destroy_internal_buffer(this);
+    uVar3 = *(undefined4 *)(this + 0x5c);
+    this[0x65] = (filebuf)0x0;
+    this[0x66] = (filebuf)0x0;
+    *(undefined4 *)(this + 0x10) = 0;
+    *(undefined4 *)(this + 0x14) = 0;
+    *(undefined4 *)(this + 0x18) = 0;
+    *(undefined4 *)(this + 4) = uVar3;
+    *(undefined4 *)(this + 8) = uVar3;
+    *(undefined4 *)(this + 0xc) = uVar3;
+    *(undefined4 *)(this + 0x4c) = *(undefined4 *)(this + 0x44);
+    *(undefined4 *)(this + 0x50) = *(undefined4 *)(this + 0x48);
+    *(undefined4 *)(this + 0x54) = *(undefined4 *)(this + 0x44);
+    *(undefined4 *)(this + 0x58) = *(undefined4 *)(this + 0x48);
+    iVar2 = __basic_file<char>::close((__basic_file<char> *)(this + 0x38));
+    if (iVar2 == 0) {
+      bVar1 = bVar1 | 1;
+    }
+    if (bVar1 == 0) {
+      return this;
+    }
+  }
+  return (filebuf *)0x0;
+}

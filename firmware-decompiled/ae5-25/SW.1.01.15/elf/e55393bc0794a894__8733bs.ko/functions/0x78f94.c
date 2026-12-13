@@ -1,0 +1,31 @@
+// 功能：功能未能确认；检查条件 param_3 == 0x40。
+// 名称：cfg80211_rtw_mgmt_frame_register
+// 地址：0x78f94
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void cfg80211_rtw_mgmt_frame_register(undefined4 param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+
+  if (*(int *)(param_2 + 0x10) != 0) {
+    iVar1 = *(int *)(*(int *)(param_2 + 0x10) + 0x480);
+    if (param_3 == 0x40) {
+      if (param_4 != 0) {
+        *(uint *)(iVar1 + 0x4744) = *(uint *)(iVar1 + 0x4744) | 0x10;
+        return;
+      }
+      *(uint *)(iVar1 + 0x4744) = *(uint *)(iVar1 + 0x4744) & 0xffffffef;
+    }
+    else if (param_3 == 0xb0) {
+      if (param_4 == 0) {
+        *(uint *)(iVar1 + 0x4744) = *(uint *)(iVar1 + 0x4744) & 0xfffff7ff;
+        return;
+      }
+      *(uint *)(iVar1 + 0x4744) = *(uint *)(iVar1 + 0x4744) | 0x800;
+      return;
+    }
+  }
+  return;
+}

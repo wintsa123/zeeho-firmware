@@ -1,0 +1,191 @@
+// 功能：功能未能确认；可见对 memset 的调用。
+// 名称：FUN_0004ffe0
+// 地址：0x4ffe0
+// 组件：libfdk-aac.so.2.0.1
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_0004ffe0(undefined4 *param_1,int *param_2,undefined4 param_3,int param_4,uint param_5)
+
+{
+  undefined4 uVar1;
+  int aiStack_238 [4];
+  undefined4 local_228;
+  undefined4 local_224;
+  undefined4 local_21c;
+  undefined4 local_218;
+  undefined4 local_214;
+  undefined4 local_210;
+  undefined4 local_20c;
+  undefined4 local_200;
+  undefined4 local_1f8;
+  undefined4 local_1f4;
+  undefined4 local_1ec;
+  undefined4 local_1e8;
+  undefined4 local_1e4;
+  undefined4 local_1e0;
+  undefined4 local_1dc;
+  undefined4 local_1d0;
+  undefined4 local_1c8;
+  undefined4 local_1c4;
+  undefined4 local_1bc;
+  undefined4 local_1b8;
+  undefined4 local_1b4;
+  undefined4 local_1b0;
+  undefined4 local_1ac;
+  undefined4 local_1a0;
+  undefined4 local_198;
+  undefined4 local_194;
+  undefined4 local_18c;
+  undefined4 local_188;
+  undefined4 local_184;
+  undefined4 local_180;
+  undefined4 local_17c;
+  undefined4 local_170;
+  undefined4 local_168;
+  undefined4 uStack_164;
+  undefined4 local_15c;
+  undefined4 uStack_158;
+  undefined4 local_154;
+  undefined4 uStack_150;
+  undefined4 local_14c;
+  undefined4 local_140;
+  undefined4 local_138;
+  undefined4 uStack_134;
+  undefined4 local_12c;
+  undefined4 uStack_128;
+  undefined4 local_124;
+  undefined4 uStack_120;
+  undefined4 local_11c;
+  undefined4 local_110;
+  undefined4 local_108;
+  undefined4 uStack_104;
+  undefined4 local_fc;
+  undefined4 uStack_f8;
+  undefined4 local_f4;
+  undefined4 uStack_f0;
+  undefined4 local_ec;
+  undefined4 local_e0;
+  undefined4 local_d8;
+  undefined4 uStack_d4;
+  undefined4 local_cc;
+  undefined4 uStack_c8;
+  undefined4 local_c4;
+  undefined4 uStack_c0;
+  undefined4 local_bc;
+  undefined4 local_b0;
+  undefined4 local_a8;
+  undefined4 uStack_a4;
+  undefined4 local_9c;
+  undefined4 uStack_98;
+  undefined4 local_94;
+  undefined4 uStack_90;
+  undefined4 local_8c;
+  undefined4 local_80;
+  undefined4 local_6c;
+  undefined4 uStack_68;
+  undefined4 local_64;
+  undefined4 local_54;
+  undefined4 local_40;
+  undefined4 uStack_3c;
+  undefined4 local_38;
+  undefined4 uStack_34;
+  undefined4 local_30;
+  undefined4 uStack_2c;
+
+  memset(aiStack_238,0,0x210);
+  local_228 = 1;
+  aiStack_238[2] = 8;
+  local_200 = 8;
+  local_1c8 = 8;
+  local_194 = 8;
+  local_1f8 = 1;
+  local_1d0 = 1;
+  local_198 = 1;
+  local_224 = 3;
+  local_1f4 = 3;
+  local_1b8 = 3;
+  local_1a0 = 3;
+  local_218 = 6;
+  local_1e8 = 6;
+  local_1b0 = 6;
+  local_184 = 6;
+  local_214 = 7;
+  local_1e4 = 7;
+  local_1ac = 7;
+  local_180 = 7;
+  local_210 = 4;
+  local_1e0 = 4;
+  local_1b4 = 4;
+  local_18c = 4;
+  local_20c = 2;
+  local_1dc = 2;
+  local_1bc = 2;
+  local_21c = 5;
+  local_1ec = 5;
+  local_1c4 = 5;
+  local_188 = 5;
+  local_17c = 2;
+  local_170 = 5;
+  local_168 = 1;
+  uStack_164 = 3;
+  local_15c = 8;
+  uStack_158 = 6;
+  local_154 = 7;
+  uStack_150 = 4;
+  local_14c = 2;
+  local_140 = 5;
+  local_138 = 1;
+  uStack_134 = 3;
+  local_12c = 6;
+  uStack_128 = 8;
+  local_124 = 7;
+  uStack_120 = 4;
+  local_11c = 2;
+  local_110 = 5;
+  local_108 = 1;
+  uStack_104 = 3;
+  local_fc = 6;
+  uStack_f8 = 7;
+  local_f4 = 8;
+  uStack_f0 = 4;
+  local_ec = 2;
+  local_e0 = 3;
+  local_d8 = 1;
+  uStack_d4 = 7;
+  local_cc = 4;
+  uStack_c8 = 5;
+  local_c4 = 6;
+  uStack_c0 = 8;
+  local_bc = 2;
+  local_b0 = 1;
+  local_a8 = 7;
+  uStack_a4 = 5;
+  local_9c = 2;
+  uStack_98 = 3;
+  local_94 = 4;
+  uStack_90 = 6;
+  local_8c = 8;
+  local_80 = 1;
+  local_6c = 2;
+  uStack_68 = 3;
+  local_64 = 4;
+  local_54 = 7;
+  local_40 = 6;
+  uStack_3c = 5;
+  local_38 = 4;
+  uStack_34 = 3;
+  local_30 = 2;
+  uStack_2c = 1;
+  if (param_5 < 0xb && param_4 < 0xc) {
+    uVar1 = 0;
+    if (*param_2 < aiStack_238[param_5 * 0xc + param_4]) {
+      *param_2 = aiStack_238[param_5 * 0xc + param_4];
+      *param_1 = param_3;
+    }
+  }
+  else {
+    uVar1 = 0xfffff830;
+  }
+  return uVar1;
+}

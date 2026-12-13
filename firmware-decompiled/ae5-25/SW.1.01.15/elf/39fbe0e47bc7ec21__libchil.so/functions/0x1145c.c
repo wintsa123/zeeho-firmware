@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 CRYPTO_destroy_dynlockid 的调用。
+// 名称：CRYPTO_destroy_dynlockid
+// 地址：0x1145c
+// 组件：libchil.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void CRYPTO_destroy_dynlockid(int i)
+
+{
+  CRYPTO_destroy_dynlockid(i);
+  return;
+}

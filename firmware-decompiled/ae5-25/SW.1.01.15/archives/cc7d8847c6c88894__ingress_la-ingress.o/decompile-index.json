@@ -1,0 +1,77 @@
+{
+  "target_sha256": "cc7d8847c6c888946d9ee189eaa694504d323ae22554d0359c770816147477f8",
+  "input_sha256": "cc7d8847c6c888946d9ee189eaa694504d323ae22554d0359c770816147477f8",
+  "component": "ingress_la-ingress.o",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 3,
+    "misidentified": 2,
+    "entries": 5,
+    "functions": 3,
+    "unconfirmed": 3,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "functions": [
+    {
+      "address": "0x10000",
+      "name": "FUN_00010000",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "relative_path": "functions/0x10000.c",
+      "sha256": "84f3065dd5fe57c81118c9009db8ed1a20aff02099cf2075475e7057be5cf37c",
+      "unconfirmed": true,
+      "source": "section",
+      "control_flow_warning": true,
+      "status": "written",
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+    },
+    {
+      "address": "0x10038",
+      "name": "FUN_00010038",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x1004e",
+      "name": "FUN_0001004e",
+      "block": ".text",
+      "mode": "Thumb",
+      "status": "misidentified",
+      "reason": "无重定位信息的 ET_REL 成员中，Thumb BL 指向指令自身，属于上层函数调用点，非独立入口"
+    },
+    {
+      "address": "0x10158",
+      "name": "FUN_00010158",
+      "block": ".text.startup",
+      "mode": "Thumb",
+      "old_status": "new",
+      "relative_path": "functions/0x10158.c",
+      "sha256": "009acb366db3ac6570e5e10bbbd8d965d58ea949de64f08f91ebda9d43ca7132",
+      "unconfirmed": true,
+      "source": "section",
+      "control_flow_warning": true,
+      "status": "written",
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+    },
+    {
+      "address": "0x10168",
+      "name": "FUN_00010168",
+      "block": ".text.exit",
+      "mode": "Thumb",
+      "old_status": "new",
+      "relative_path": "functions/0x10168.c",
+      "sha256": "48bfa45dbc4d840ba0bdcf1add8076717b426aedb75d87e9f63e710662fc59b4",
+      "unconfirmed": true,
+      "source": "section",
+      "control_flow_warning": true,
+      "status": "written",
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+    }
+  ]
+}

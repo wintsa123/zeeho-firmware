@@ -1,0 +1,2892 @@
+{
+  "target_sha256": "ebd278781ca7e1b1cf061bccee2b65e8fe30d912b15087e87392b2faca473c18",
+  "input_sha256": "ebd278781ca7e1b1cf061bccee2b65e8fe30d912b15087e87392b2faca473c18",
+  "component": "libspfileplayer.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 286,
+    "external": 81,
+    "entries": 367,
+    "functions": 286,
+    "unconfirmed": 22,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "7769f063eff9f8cbd72afdc07d755f619828777fc67e303529b1eddb5dc360bd",
+  "functions": [
+    {
+      "address": "0x18830",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x18830.c",
+      "sha256": "1ae365dc39841844accf36e9a43d2d25a22b0db056c73f5d74dd30e7f42c48e6",
+      "status": "written"
+    },
+    {
+      "address": "0x18850",
+      "name": "~SPFilePlayerImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::~SPFilePlayerImpl",
+      "relative_path": "functions/0x18850.c",
+      "sha256": "300df20d8810fb96e7b297d1f48394f4d746b78be2bfa3e052c4e80687832f30",
+      "status": "written"
+    },
+    {
+      "address": "0x1885c",
+      "name": "incStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+      "relative_path": "functions/0x1885c.c",
+      "sha256": "238a85fa5a04bc1900ce1c7b8e291dfe5cbacb643b75bc7a96eb767da231a235",
+      "status": "written"
+    },
+    {
+      "address": "0x18868",
+      "name": "asInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::spfileplayer::IFilePlayer::asInterface",
+      "relative_path": "functions/0x18868.c",
+      "sha256": "5cefdfc142e559a1c1f7c06f1e13887f36269c78ce3213f418aa5a79397ae598",
+      "status": "written"
+    },
+    {
+      "address": "0x18874",
+      "name": "__cxa_get_exception_ptr",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_get_exception_ptr",
+      "relative_path": "functions/0x18874.c",
+      "sha256": "0a2b5fddf5c25f7a1a3b97c7f7ecb52b64b4169190500f3bb2b3c35f4708a024",
+      "status": "written"
+    },
+    {
+      "address": "0x18880",
+      "name": "~BnFilePlayerCallback",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::~BnFilePlayerCallback",
+      "relative_path": "functions/0x18880.c",
+      "sha256": "08e3a0320183c34fca5c7e700352040201bc173c1d5e5c53d0974c9240f1c970",
+      "status": "written"
+    },
+    {
+      "address": "0x1888c",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_erase",
+      "relative_path": "functions/0x1888c.c",
+      "sha256": "eb5d0ca905cd246ee8ba161304c37456640a2364294fafc281cc0be1eecd8cca",
+      "status": "written"
+    },
+    {
+      "address": "0x18898",
+      "name": "self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::IPCThreadState::self",
+      "relative_path": "functions/0x18898.c",
+      "sha256": "9a073df7a29ae1f777b0a9ee66b583ae8de85a52983d96a0c8b4beed7edb04df",
+      "status": "written"
+    },
+    {
+      "address": "0x188a4",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IBinder>::~sp",
+      "relative_path": "functions/0x188a4.c",
+      "sha256": "e0c1a32e0c203ccee20c288f21ddb1e4e75de4a597a878bb4143f22851fa739b",
+      "status": "written"
+    },
+    {
+      "address": "0x188b0",
+      "name": "strzcmp16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strzcmp16",
+      "relative_path": "functions/0x188b0.c",
+      "sha256": "cc052aeb87cd8cbcb97bd872d591b3d35a2386a4ca08d258aa9ef252bccaf814",
+      "status": "written"
+    },
+    {
+      "address": "0x188bc",
+      "name": "__cxa_begin_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+      "relative_path": "functions/0x188bc.c",
+      "sha256": "f0e400d0bc73c20aacbf564bd4381e69fd07e43de7ccd73bf67b574674f2600f",
+      "status": "written"
+    },
+    {
+      "address": "0x188c8",
+      "name": "BnFilePlayerCallback",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::BnFilePlayerCallback",
+      "relative_path": "functions/0x188c8.c",
+      "sha256": "1ffed17a56c1a01819fe11996b4ce1f67c52685b26d2822c3bc644e3fd41d5c5",
+      "status": "written"
+    },
+    {
+      "address": "0x188d4",
+      "name": "_Rb_tree_rebalance_for_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_rebalance_for_erase",
+      "relative_path": "functions/0x188d4.c",
+      "sha256": "beded1e813a870abe19ed53f5e60e211af735dcc4728e4d252217fbff0732020",
+      "status": "written"
+    },
+    {
+      "address": "0x188e0",
+      "name": "joinThreadPool",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::IPCThreadState::joinThreadPool",
+      "relative_path": "functions/0x188e0.c",
+      "sha256": "f16655091abac2c6a0406f3205f67c13adc6cca1fce29b2d663362c6c2e858e5",
+      "status": "written"
+    },
+    {
+      "address": "0x188ec",
+      "name": "Thread",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::Thread::Thread",
+      "relative_path": "functions/0x188ec.c",
+      "sha256": "a71c8ffa868892fc2033e4d32782ae943202b7b64b54a07b6ddcb531a05e2899",
+      "status": "written"
+    },
+    {
+      "address": "0x18904",
+      "name": "clear",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::clear",
+      "relative_path": "functions/0x18904.c",
+      "sha256": "1b0e5832d76097849f798904bc76a569a386c8772b1485ab162f43b36f891bff",
+      "status": "written"
+    },
+    {
+      "address": "0x18910",
+      "name": "sem_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_init",
+      "relative_path": "functions/0x18910.c",
+      "sha256": "a9a006afea45e739463f29cc52e8d2c5dc0072d432541bdecfa4321d876a2b32",
+      "status": "written"
+    },
+    {
+      "address": "0x1891c",
+      "name": "~BnInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface",
+      "relative_path": "functions/0x1891c.c",
+      "sha256": "98aa33d98b12df23efd3b9179b3a87f637467bee4bca70ecf4e5d6fecdd027b4",
+      "status": "written"
+    },
+    {
+      "address": "0x18928",
+      "name": "mktime",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::mktime",
+      "relative_path": "functions/0x18928.c",
+      "sha256": "9ee43a22d8ff1515e62f7af846a8ebc7eb56406abc6b0668fcb38399f4af5735",
+      "status": "written"
+    },
+    {
+      "address": "0x18934",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x18934.c",
+      "sha256": "5221f8db74d764d419eb87ff0c169b1da54379dd719f80f3b1ab469900f6430a",
+      "status": "written"
+    },
+    {
+      "address": "0x18940",
+      "name": "property_set",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::property_set",
+      "relative_path": "functions/0x18940.c",
+      "sha256": "583d6af4b5a324c7292e4bfb35b03e9cfe1a5b8e09367bad286ae3673f158f0a",
+      "status": "written"
+    },
+    {
+      "address": "0x1894c",
+      "name": "defaultServiceManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::defaultServiceManager",
+      "relative_path": "functions/0x1894c.c",
+      "sha256": "3ba6481c2d4cb0ee334e65b69f32cfbea98cf0ebe6664dd4ccf0beb4e002aaae",
+      "status": "written"
+    },
+    {
+      "address": "0x18958",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<spfileplayer::IFilePlayer>::~sp",
+      "relative_path": "functions/0x18958.c",
+      "sha256": "941f054d81eb8511422a8d0f53afa0c857f62fa8832c6ad916f7efbba1275ba6",
+      "status": "written"
+    },
+    {
+      "address": "0x18964",
+      "name": "usleep",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usleep",
+      "relative_path": "functions/0x18964.c",
+      "sha256": "a74dce9d43f33784026702cbde219a8d23a94c88423e40a8ac673f233355e384",
+      "status": "written"
+    },
+    {
+      "address": "0x18980",
+      "name": "~IFilePlayerCallback",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::spfileplayer::IFilePlayerCallback::~IFilePlayerCallback",
+      "relative_path": "functions/0x18980.c",
+      "sha256": "a1b61713e2ff3b62ebea5ab92acb654e20463f98d0d293b3a49528487ab46805",
+      "status": "written"
+    },
+    {
+      "address": "0x1898c",
+      "name": "BBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::BBinder::BBinder",
+      "relative_path": "functions/0x1898c.c",
+      "sha256": "c53ce38fe215d485d9b48b5c54e581fa5b8bb34c7245aef5e002c80b0f7d80b1",
+      "status": "written"
+    },
+    {
+      "address": "0x18998",
+      "name": "__cxa_allocate_exception",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_allocate_exception",
+      "relative_path": "functions/0x18998.c",
+      "sha256": "3af9b9fba23ba4c1db02182b268ea41718d45e18143be9473f33a51f06090045",
+      "status": "written"
+    },
+    {
+      "address": "0x189a4",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x189a4.c",
+      "sha256": "960d1a9c234815b6d7eea57be304fcc23b113fad9fcf64272450e924ba69e0df",
+      "status": "written"
+    },
+    {
+      "address": "0x189b0",
+      "name": "startThreadPool",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::startThreadPool",
+      "relative_path": "functions/0x189b0.c",
+      "sha256": "1a7e40e6014f02f1305824dd5f8735179e3b173832473c7566a98575fe35fef7",
+      "status": "written"
+    },
+    {
+      "address": "0x189bc",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x189bc.c",
+      "sha256": "2c3a69800e268a2b666a7fb9dd34426c348eb8b53ffcdbd57dbb2f3024a0d652",
+      "status": "written"
+    },
+    {
+      "address": "0x189c8",
+      "name": "~String16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String16::~String16",
+      "relative_path": "functions/0x189c8.c",
+      "sha256": "ee0748dfa18204bc9df5812e47726e6a4281f6f6e358e31a15238ffe76178fe9",
+      "status": "written"
+    },
+    {
+      "address": "0x189d4",
+      "name": "~FPCallbackThread",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::FPCallbackThread::~FPCallbackThread",
+      "relative_path": "functions/0x189d4.c",
+      "sha256": "016bab84f76bbb4840c4a6be89c59a63f4f7102934a3f46c10d60910850051b0",
+      "status": "written"
+    },
+    {
+      "address": "0x189e0",
+      "name": "_Rb_tree_insert_and_rebalance",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+      "relative_path": "functions/0x189e0.c",
+      "sha256": "0f566a6cd58c1cba86b977d722ec67c258972fb465364b19b4d84d071238d8fe",
+      "status": "written"
+    },
+    {
+      "address": "0x189ec",
+      "name": "property_get",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::property_get",
+      "relative_path": "functions/0x189ec.c",
+      "sha256": "8edb75efe421eea7046904603f51ad5a856ef451a35357b24b504ebce619bae0",
+      "status": "written"
+    },
+    {
+      "address": "0x189f8",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<spfileplayer::IFilePlayerCallback>::~sp",
+      "relative_path": "functions/0x189f8.c",
+      "sha256": "f8e16a45a1d678fc51d93e160b91d4f09ccc062241831ac896c6b051a2c9ca0c",
+      "status": "written"
+    },
+    {
+      "address": "0x18a04",
+      "name": "__cxa_throw",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_throw",
+      "relative_path": "functions/0x18a04.c",
+      "sha256": "409479e8bee6d1a420eb5d5e1e615ca2e4c199a1176a8b186a32e4b3ebe8b503",
+      "status": "written"
+    },
+    {
+      "address": "0x18a10",
+      "name": "IFilePlayerCallback",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::spfileplayer::IFilePlayerCallback::IFilePlayerCallback",
+      "relative_path": "functions/0x18a10.c",
+      "sha256": "4a9c97b9986fa25144938235e9226cc29194b36eb3ace144d68ed63696fdd236",
+      "status": "written"
+    },
+    {
+      "address": "0x18a1c",
+      "name": "decStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+      "relative_path": "functions/0x18a1c.c",
+      "sha256": "2e1311125fc5eb9ea4da30ca6d7ac4ccfab82e4eba648f96d409e11abefd197d",
+      "status": "written"
+    },
+    {
+      "address": "0x18a28",
+      "name": "String16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String16::String16",
+      "relative_path": "functions/0x18a28.c",
+      "sha256": "e751ee75df9378f67ff8729a1e96593650c8e53e47bfef909fd58f4aee93fadf",
+      "status": "written"
+    },
+    {
+      "address": "0x18a34",
+      "name": "erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::erase",
+      "relative_path": "functions/0x18a34.c",
+      "sha256": "645a71d5540cbf9cb89b82ee793b39080a1a8028a73fdeae3c0fa77b8f565217",
+      "status": "written"
+    },
+    {
+      "address": "0x18a40",
+      "name": "sem_post",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_post",
+      "relative_path": "functions/0x18a40.c",
+      "sha256": "403a043773ec23f6e3d6e72f5c3d97f1d790fb1124c55e2cbe0fcebb0d1df213",
+      "status": "written"
+    },
+    {
+      "address": "0x18a4c",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x18a4c.c",
+      "sha256": "59cceb7c3ab7a525aeef93b9d022fe9c8d42ab2952d566390ae0a141e79db969",
+      "status": "written"
+    },
+    {
+      "address": "0x18a58",
+      "name": "~Thread",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::Thread::~Thread",
+      "relative_path": "functions/0x18a58.c",
+      "sha256": "7b6644e528dd2a42008fe0f77e6e95701b1751a63e24cbff0529aba2cee5584f",
+      "status": "written"
+    },
+    {
+      "address": "0x18a64",
+      "name": "getFilePlayerService",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::getFilePlayerService",
+      "relative_path": "functions/0x18a64.c",
+      "sha256": "f9c0ee3ad01579ffaa49366bc7277d57216431955c60757ad074400143744290",
+      "status": "written"
+    },
+    {
+      "address": "0x18a70",
+      "name": "_Rb_tree_increment",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+      "relative_path": "functions/0x18a70.c",
+      "sha256": "b1ab0843968bfec60c860a02a6dd5448162882464771c76781e0abdb9562e298",
+      "status": "written"
+    },
+    {
+      "address": "0x18a7c",
+      "name": "~FilePlayerCallback",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::FilePlayerCallback::~FilePlayerCallback",
+      "relative_path": "functions/0x18a7c.c",
+      "sha256": "c190fd444939d5bfabbff9a7d041360acf8d456e52f5f2ee61866c0baa6aa73f",
+      "status": "written"
+    },
+    {
+      "address": "0x18a88",
+      "name": "__cxa_end_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+      "relative_path": "functions/0x18a88.c",
+      "sha256": "5617a1fede44613d48d98dbf349ba1310faf9eb6a7964ed2610507b3548616ae",
+      "status": "written"
+    },
+    {
+      "address": "0x18a94",
+      "name": "~RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::~RefBase",
+      "relative_path": "functions/0x18a94.c",
+      "sha256": "3e2542a6670066289e44a0765bd6171edde07e70f2f6f1eca1f217fc4ddf4912",
+      "status": "written"
+    },
+    {
+      "address": "0x18aa0",
+      "name": "find",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::find",
+      "relative_path": "functions/0x18aa0.c",
+      "sha256": "9bc3b4c2dd6bb08419891872215f0fa9691f2252cc9e15377c96cafcf052b3e5",
+      "status": "written"
+    },
+    {
+      "address": "0x18aac",
+      "name": "getCallbackObject",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::getCallbackObject",
+      "relative_path": "functions/0x18aac.c",
+      "sha256": "d8de4988215f6d37110f56841f44cf698b31fb02c8593fc420c7e28aaac18c85",
+      "status": "written"
+    },
+    {
+      "address": "0x18ab8",
+      "name": "time",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::time",
+      "relative_path": "functions/0x18ab8.c",
+      "sha256": "67dae48ca162194a77e779d504b4fe37d137fa9373222c8f79a60c7b3c6298cf",
+      "status": "written"
+    },
+    {
+      "address": "0x18ac4",
+      "name": "~BnFilePlayerCallback",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::~BnFilePlayerCallback",
+      "relative_path": "functions/0x18ac4.c",
+      "sha256": "5416240a395788e05ed83e851fc76a72877501546016324ca3c7d9c26e07694f",
+      "status": "written"
+    },
+    {
+      "address": "0x18ad0",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x18ad0.c",
+      "sha256": "26b87ce42b48aa25f18312d48bdd57f1e28222297f197f7a39a47412b5ca1786",
+      "status": "written"
+    },
+    {
+      "address": "0x18adc",
+      "name": "Init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::ios_base::Init::Init",
+      "relative_path": "functions/0x18adc.c",
+      "sha256": "172b7effb0076e6c1921fee2a0599f1db02e1b9d03bf736bf028729ae4dba68b",
+      "status": "written"
+    },
+    {
+      "address": "0x18ae8",
+      "name": "RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+      "relative_path": "functions/0x18ae8.c",
+      "sha256": "f53171811ecb47bfe802442a889ec6edbf5bf4b97a5f99e3f1dff217b2c498f0",
+      "status": "written"
+    },
+    {
+      "address": "0x18af4",
+      "name": "establishCallback",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::establishCallback",
+      "relative_path": "functions/0x18af4.c",
+      "sha256": "1e67771538ce9ee84675fd496d71001bb78fa72bca2b558ce53fe53ec71b9c07",
+      "status": "written"
+    },
+    {
+      "address": "0x18b00",
+      "name": "__dynamic_cast",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__dynamic_cast",
+      "relative_path": "functions/0x18b00.c",
+      "sha256": "10a0c6d12cad59b13a322789efc5900e562ab63acfdb09e85dc8872d2dd566de",
+      "status": "written"
+    },
+    {
+      "address": "0x18b0c",
+      "name": "~BBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::BBinder::~BBinder",
+      "relative_path": "functions/0x18b0c.c",
+      "sha256": "b54fc856fe5b0f9fb07c3fcfe15ead0ca19ebb4adeac1213cf897411605a36e4",
+      "status": "written"
+    },
+    {
+      "address": "0x18b18",
+      "name": "prepareFPCallbackThread",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::prepareFPCallbackThread",
+      "relative_path": "functions/0x18b18.c",
+      "sha256": "24398ccf71d253d5da594b31e7795f5fbf1466a8d76cadac86070649996a6f01",
+      "status": "written"
+    },
+    {
+      "address": "0x18b24",
+      "name": "_Rb_tree_decrement",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+      "relative_path": "functions/0x18b24.c",
+      "sha256": "3c219b2fb0797d8875322e65b772fb08bd10226c71122fc41b473bd92473b31b",
+      "status": "written"
+    },
+    {
+      "address": "0x18b30",
+      "name": "~BnInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface",
+      "relative_path": "functions/0x18b30.c",
+      "sha256": "ac2278f6d6e4b690c91a1741c03d1e2a38d230a9af2f27f185b9e3083b469799",
+      "status": "written"
+    },
+    {
+      "address": "0x18b3c",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x18b3c.c",
+      "sha256": "ddda1ea7eb68cb0ab98d84c004875ec61ed2f8284ca535de73f9ad65ce1c1aa2",
+      "status": "written"
+    },
+    {
+      "address": "0x18b48",
+      "name": "BnInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::BnInterface",
+      "relative_path": "functions/0x18b48.c",
+      "sha256": "f06550bac47bd8730c570552e0e2b33eef0d359f1aac97d94b7e9c5a147f6acb",
+      "status": "written"
+    },
+    {
+      "address": "0x18b54",
+      "name": "getInterfaceDescriptor",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::spfileplayer::IFilePlayerCallback::getInterfaceDescriptor",
+      "relative_path": "functions/0x18b54.c",
+      "sha256": "a35a9b961e4e852674c153cdfdcdf38b5ba1a7091487420051178c9e4305576d",
+      "status": "written"
+    },
+    {
+      "address": "0x18b58",
+      "name": "getInterfaceDescriptor",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::spfileplayer::IFilePlayerCallback::getInterfaceDescriptor",
+      "relative_path": "functions/0x18b58.c",
+      "sha256": "561b8990d426aa6f4f9d88c27a6c3c8bde8cd6f2c116c0bc6d267afedbc3ed2f",
+      "status": "written"
+    },
+    {
+      "address": "0x18b64",
+      "name": "SPFilePlayerImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::SPFilePlayerImpl",
+      "relative_path": "functions/0x18b64.c",
+      "sha256": "8d3f749d6c428db5333d4694885ddade451a34b122919c5bd05aede6497a6c50",
+      "status": "written"
+    },
+    {
+      "address": "0x18b70",
+      "name": "FPCallbackThread",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::FPCallbackThread::FPCallbackThread",
+      "relative_path": "functions/0x18b70.c",
+      "sha256": "798926d9956fb69277aec28cf7d7b7eb9a40ea1bc6f7cb637966c21fa4a25e43",
+      "status": "written"
+    },
+    {
+      "address": "0x18b7c",
+      "name": "self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::self",
+      "relative_path": "functions/0x18b7c.c",
+      "sha256": "6699a0dd6aea8c37c297e7d215f528b3eb3aae166c96f1c54304442279a6df65",
+      "status": "written"
+    },
+    {
+      "address": "0x18b88",
+      "name": "FilePlayerCallback",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spfileplayer::FilePlayerCallback::FilePlayerCallback",
+      "relative_path": "functions/0x18b88.c",
+      "sha256": "610dde777009bf1409920e75137278028929c43e7eea5b8b8c23fe376da5a17c",
+      "status": "written"
+    },
+    {
+      "address": "0x18b94",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IServiceManager>::~sp",
+      "relative_path": "functions/0x18b94.c",
+      "sha256": "800b2a5d4a5466242c113c4a6383083b8277a87486d36ffc0472790d82407e05",
+      "status": "written"
+    },
+    {
+      "address": "0x18ba0",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x18ba0.c",
+      "sha256": "4d3b4fc0b30c9f466f29fc7f7812c6372dd715e229e30174fe996a15d3e7c837",
+      "status": "written"
+    },
+    {
+      "address": "0x18bac",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x18bac.c",
+      "sha256": "245edf1bcf9c39c75e8c28f48bd7825400803fce7e92e0f20eb1692395e37b9e",
+      "status": "written"
+    },
+    {
+      "address": "0x18bb8",
+      "name": "sem_wait",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_wait",
+      "relative_path": "functions/0x18bb8.c",
+      "sha256": "47df5a1874a7ae61f303d8fed7b668c37d0cc4a5afc5e0a4465901905f36f4f5",
+      "status": "written"
+    },
+    {
+      "address": "0x18bc4",
+      "name": "strcmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcmp",
+      "relative_path": "functions/0x18bc4.c",
+      "sha256": "77dd045aa5eb0e8c2a7ec085102b28a4de543069cf44f2388980df19c2fafafd",
+      "status": "written"
+    },
+    {
+      "address": "0x18bd0",
+      "name": "difftime",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::difftime",
+      "relative_path": "functions/0x18bd0.c",
+      "sha256": "c1c3c51191c29baf1fcc365e15eff8b70317c3b40b014f0e1d04e86587e3840b",
+      "status": "written"
+    },
+    {
+      "address": "0x18bdc",
+      "name": "_M_emplace_unique<std::pair<int,SPCallbackBase*>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>",
+      "relative_path": "functions/0x18bdc.c",
+      "sha256": "ae328ed8c22af25f760bda80ba4a20adc7a0c9fda3fb8aca987ab1bcaa495104",
+      "status": "written"
+    },
+    {
+      "address": "0x18be8",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x18be8.c",
+      "sha256": "76b33dd729fc8cc29a56ed1d33b8200fa027b03a08db21f9a311363d85f0098b",
+      "status": "written"
+    },
+    {
+      "address": "0x18bf4",
+      "name": "entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18bf4.c",
+      "sha256": "e07ec990ead4368f556d9dffe82daee356b13b20add11875d6988c0a54970624",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18c2c",
+      "name": "FUN_00018c2c",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x18c2c.c",
+      "sha256": "b95bc1bfdf7318f32c53855cf1d2aeb1cc2cb2bb3f7910b1f20a8bcaea976847",
+      "status": "written"
+    },
+    {
+      "address": "0x18c50",
+      "name": "FUN_00018c50",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18c50.c",
+      "sha256": "12b639764930664898447d9bd3f1eed39ebb565b4fa20dee6a33698d8e2624d5",
+      "status": "written"
+    },
+    {
+      "address": "0x18c7c",
+      "name": "FUN_00018c7c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18c7c.c",
+      "sha256": "9408bd408c8d2d297b18307db09a517e9d2538d4495ecef2c197f7ddca0d6036",
+      "status": "written"
+    },
+    {
+      "address": "0x18cb0",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18cb0.c",
+      "sha256": "1d0430fa3cf9b24deeb6c76fe1e77d3c30f846df25c82dbdc7797f8bca86ed3f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18cf0",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18cf0.c",
+      "sha256": "fa9a6cda09b15a4a816f6324c7cdaa2aceb3d5b175df799b849af8960fe3265a",
+      "status": "written"
+    },
+    {
+      "address": "0x18cf4",
+      "name": "readyToRun",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::readyToRun",
+      "relative_path": "functions/0x18cf4.c",
+      "sha256": "a0a6cb0a56ecd080932d17c942ce4c91197c0d3b093b551fac4f52ae7a5e9658",
+      "status": "written"
+    },
+    {
+      "address": "0x18cf8",
+      "name": "PE_Open",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Open",
+      "relative_path": "functions/0x18cf8.c",
+      "sha256": "2122c966177053ef1c4c7946304d33108c6d166463d5629920e2031e294578be",
+      "status": "written"
+    },
+    {
+      "address": "0x18d00",
+      "name": "PE_Play",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Play",
+      "relative_path": "functions/0x18d00.c",
+      "sha256": "cfad6704bcc240d9dd563252b5f549a9f123d00fdd411b04c46cb13704e60d42",
+      "status": "written"
+    },
+    {
+      "address": "0x18d08",
+      "name": "PE_Stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Stop",
+      "relative_path": "functions/0x18d08.c",
+      "sha256": "7e0e8a987a023683462e8c13398ec16551e1699a07a077dd3080972fb27e067b",
+      "status": "written"
+    },
+    {
+      "address": "0x18d10",
+      "name": "PE_Pause",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Pause",
+      "relative_path": "functions/0x18d10.c",
+      "sha256": "b2dc41c8fe4911ef7e550003244a5fdd7b84ae4474020ff199853112a6867ca0",
+      "status": "written"
+    },
+    {
+      "address": "0x18d18",
+      "name": "PE_FastForward",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FastForward",
+      "relative_path": "functions/0x18d18.c",
+      "sha256": "6ee02faeb89c0aa3b7a752d7980d465b46aeb030fe1434320935a5325e6be813",
+      "status": "written"
+    },
+    {
+      "address": "0x18d20",
+      "name": "PE_FastBackward",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FastBackward",
+      "relative_path": "functions/0x18d20.c",
+      "sha256": "af6a66db78c023eeef72e894e2f144623d5da7a5d95350578574caaef9caaad1",
+      "status": "written"
+    },
+    {
+      "address": "0x18d28",
+      "name": "PE_SlowForward",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SlowForward",
+      "relative_path": "functions/0x18d28.c",
+      "sha256": "04d465a2fc1bec28fac2fd3405169d812b11f131109155020d41ab1091f0fc3f",
+      "status": "written"
+    },
+    {
+      "address": "0x18d30",
+      "name": "PE_SlowBackward",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SlowBackward",
+      "relative_path": "functions/0x18d30.c",
+      "sha256": "81c367eea86d6c46799f44f76378b4f336e87eab16707776b177c76569ca2bc3",
+      "status": "written"
+    },
+    {
+      "address": "0x18d38",
+      "name": "PE_Close",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Close",
+      "relative_path": "functions/0x18d38.c",
+      "sha256": "11e015bb24f802b7dd93b439620368cf28e00b93e9ce4cd7082085f3fba81dcf",
+      "status": "written"
+    },
+    {
+      "address": "0x18d40",
+      "name": "PE_WaitPEAVDIdle",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_WaitPEAVDIdle",
+      "relative_path": "functions/0x18d40.c",
+      "sha256": "c11340aa19b0ed8a4d1ba2003e51728e95ef7e9c0da59114f1a7e884c3ca1608",
+      "status": "written"
+    },
+    {
+      "address": "0x18d48",
+      "name": "PE_WaitPEIdleStop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_WaitPEIdleStop",
+      "relative_path": "functions/0x18d48.c",
+      "sha256": "33deaa19ff2f269ef80937d5903be811e2e4fe638edd5d29d039cdeb9149bc16",
+      "status": "written"
+    },
+    {
+      "address": "0x18d50",
+      "name": "PE_PreparePEOpenReady",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_PreparePEOpenReady",
+      "relative_path": "functions/0x18d50.c",
+      "sha256": "42f9245a77bd2ed70d3f7602b9a48d62e6b9dd0330c42619a3e89ff6ecd070bb",
+      "status": "written"
+    },
+    {
+      "address": "0x18d58",
+      "name": "PE_WaitAVDReady",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_WaitAVDReady",
+      "relative_path": "functions/0x18d58.c",
+      "sha256": "6be4f578ac9bf043fe61eac49a1fb16bcf9bbd88cab870cac2723ff45a213527",
+      "status": "written"
+    },
+    {
+      "address": "0x18d60",
+      "name": "PE_SetMpgAudioOnly",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SetMpgAudioOnly",
+      "relative_path": "functions/0x18d60.c",
+      "sha256": "9d3021ffb5aefd623ccacf096d02e43a81705ba1371bbe9c5dfd37d1a009423f",
+      "status": "written"
+    },
+    {
+      "address": "0x18d68",
+      "name": "PE_Set1SegMediaMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Set1SegMediaMode",
+      "relative_path": "functions/0x18d68.c",
+      "sha256": "38de826fcd0b52bdabeb0f6ec426c962767305e5e4639398a1426f4ce551ee5c",
+      "status": "written"
+    },
+    {
+      "address": "0x18d70",
+      "name": "PE_AudEnableWaitI",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_AudEnableWaitI",
+      "relative_path": "functions/0x18d70.c",
+      "sha256": "8171df4832f95542425b5f46f5ce368dbaeeee3062dd302ca562b4e2cdf9694e",
+      "status": "written"
+    },
+    {
+      "address": "0x18d78",
+      "name": "PE_Enable1stVideo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Enable1stVideo",
+      "relative_path": "functions/0x18d78.c",
+      "sha256": "b461135ee2a8cac0abcc97a28a0abd5758e22f0537dca7490859633d826f876a",
+      "status": "written"
+    },
+    {
+      "address": "0x18d80",
+      "name": "PE_SetOutputMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SetOutputMode",
+      "relative_path": "functions/0x18d80.c",
+      "sha256": "622c4ba4f110983407683654d2c22a83267185c727c91f561810edce40499d44",
+      "status": "written"
+    },
+    {
+      "address": "0x18d88",
+      "name": "PE_SetIsSounDataExist",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SetIsSounDataExist",
+      "relative_path": "functions/0x18d88.c",
+      "sha256": "7f5ec5af2d9403b7a03b01b14947c16bfc99129268fdf07ec2da40d02d1a1b6b",
+      "status": "written"
+    },
+    {
+      "address": "0x18d90",
+      "name": "PE_NoMorePlaybackObject",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_NoMorePlaybackObject",
+      "relative_path": "functions/0x18d90.c",
+      "sha256": "fb5be7db264b1cd581dfd648e6dfb227657760b65d99c5dc0fb8f655953db8a8",
+      "status": "written"
+    },
+    {
+      "address": "0x18d98",
+      "name": "PE_NonSeamlessPlaybackObject",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_NonSeamlessPlaybackObject",
+      "relative_path": "functions/0x18d98.c",
+      "sha256": "a3139565629497fd26c0edee13465e881f6827b7b8e1e301b8b0e53e79d5b4e0",
+      "status": "written"
+    },
+    {
+      "address": "0x18da0",
+      "name": "PE_GetState",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetState",
+      "relative_path": "functions/0x18da0.c",
+      "sha256": "f128875cb7e959bdc760f1039306094b0728aa980fb33022e307c925704f2bee",
+      "status": "written"
+    },
+    {
+      "address": "0x18da8",
+      "name": "PE_GetTrickModeFactor",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetTrickModeFactor",
+      "relative_path": "functions/0x18da8.c",
+      "sha256": "096521c8607fec32171e52b040e4ab5750669c91d02dcc53265d0a62ec7c3b40",
+      "status": "written"
+    },
+    {
+      "address": "0x18db0",
+      "name": "PE_Get_PlaybackTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_PlaybackTime",
+      "relative_path": "functions/0x18db0.c",
+      "sha256": "59a2924e5b771f4363bc4c94433c4706be505d51f13207ecdeda935394190f8b",
+      "status": "written"
+    },
+    {
+      "address": "0x18dba",
+      "name": "PE_GetHighPrecisionElapsedTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetHighPrecisionElapsedTime",
+      "relative_path": "functions/0x18dba.c",
+      "sha256": "9b8487c4aab81cb27ab47c2fa41521d61941f32b3e5b6eb87ef8923cbc040737",
+      "status": "written"
+    },
+    {
+      "address": "0x18dc4",
+      "name": "PE_ClearFrameBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_ClearFrameBuffer",
+      "relative_path": "functions/0x18dc4.c",
+      "sha256": "4d98580abf80d9e571469f1f6dd1f94f2a298317172b30292b0202b62a4c38d1",
+      "status": "written"
+    },
+    {
+      "address": "0x18dce",
+      "name": "PE_GetTotalAudioChannel",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetTotalAudioChannel",
+      "relative_path": "functions/0x18dce.c",
+      "sha256": "5b4400f76dedfa7ad1b7033e281626af02d99bd4c5e9a1c00acc47c7d6a24342",
+      "status": "written"
+    },
+    {
+      "address": "0x18dd8",
+      "name": "PE_GetCurAudioChannel",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetCurAudioChannel",
+      "relative_path": "functions/0x18dd8.c",
+      "sha256": "c231618249f28c636d9697d6c9799025b0b25e329d01d12c5b49ae46a2919268",
+      "status": "written"
+    },
+    {
+      "address": "0x18de2",
+      "name": "PE_SetAudioChannel",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SetAudioChannel",
+      "relative_path": "functions/0x18de2.c",
+      "sha256": "e8006c96c89433c403a2976784febbec85ad03b8137a9ba97107f2ceeb0b9c8e",
+      "status": "written"
+    },
+    {
+      "address": "0x18dec",
+      "name": "PE_Set_PrimarySTCPE",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Set_PrimarySTCPE",
+      "relative_path": "functions/0x18dec.c",
+      "sha256": "5b087f7cf0cefe0630c0609b65cb98b30be8959306a3eb0702dc5518753c35fd",
+      "status": "written"
+    },
+    {
+      "address": "0x18df6",
+      "name": "PE_Set_SecondarySTCPE",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Set_SecondarySTCPE",
+      "relative_path": "functions/0x18df6.c",
+      "sha256": "8440ccb27f5f16315c4dd972e8f5b91f3ff8efeae380d08784776694682b3be8",
+      "status": "written"
+    },
+    {
+      "address": "0x18e00",
+      "name": "PE_Get_CurPrimaryPESTC",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_CurPrimaryPESTC",
+      "relative_path": "functions/0x18e00.c",
+      "sha256": "2b9d52aec0f3fed05090f43017919e866508f70f0b75fef31ab07192828c3f40",
+      "status": "written"
+    },
+    {
+      "address": "0x18e0a",
+      "name": "PE_Get_CurPrimaryPESTCNonBlock",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_CurPrimaryPESTCNonBlock",
+      "relative_path": "functions/0x18e0a.c",
+      "sha256": "342147a34fe81d1015f6628abe3fa44021f63800b59b8c2849791f3bcbee0052",
+      "status": "written"
+    },
+    {
+      "address": "0x18e14",
+      "name": "PE_Get_PlayBackBitrate",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_PlayBackBitrate",
+      "relative_path": "functions/0x18e14.c",
+      "sha256": "76b932a4e4f4df5d8380bc9860614296a216cac60990063fd943629424c61849",
+      "status": "written"
+    },
+    {
+      "address": "0x18e1e",
+      "name": "PE_GetCurTimeInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_GetCurTimeInfo",
+      "relative_path": "functions/0x18e1e.c",
+      "sha256": "a82350dde4226aec2fa8d40d7e7f1ec9e9b5a12a1c874e2a5c54409d27f517ad",
+      "status": "written"
+    },
+    {
+      "address": "0x18e28",
+      "name": "PE_SetVideoSrcToDisplay",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_SetVideoSrcToDisplay",
+      "relative_path": "functions/0x18e28.c",
+      "sha256": "847f2472dd2f185fd8ad8008245a5e83c7410307fd205d10b5c7820c519acb30",
+      "status": "written"
+    },
+    {
+      "address": "0x18e32",
+      "name": "PE_FILE_GetTrickPlayFlag",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetTrickPlayFlag",
+      "relative_path": "functions/0x18e32.c",
+      "sha256": "e3401376cf85467c6db4f1e4bb0769e1df5351b38ccc8fa8da676bf000ad8995",
+      "status": "written"
+    },
+    {
+      "address": "0x18e3c",
+      "name": "PE_FILE_Set2xFastMute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_Set2xFastMute",
+      "relative_path": "functions/0x18e3c.c",
+      "sha256": "50f1a0853ff44a88ffb2fca1141ec5f286c72ba80ba555c220ff1c3e51379acf",
+      "status": "written"
+    },
+    {
+      "address": "0x18e46",
+      "name": "PE_FILE_GetFileTotalTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileTotalTime",
+      "relative_path": "functions/0x18e46.c",
+      "sha256": "f3b592eeeac25bc04b42a3825ef07c879d779d5d3d8425c931c976d79bc1995b",
+      "status": "written"
+    },
+    {
+      "address": "0x18e50",
+      "name": "PE_FILE_GetFileVideoAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileVideoAttribute",
+      "relative_path": "functions/0x18e50.c",
+      "sha256": "4dd1f943fcc23d19d29d7143ca13daf865e9323939d9fe94839d09cc124a4795",
+      "status": "written"
+    },
+    {
+      "address": "0x18e5a",
+      "name": "PE_FILE_OpenFile",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenFile",
+      "relative_path": "functions/0x18e5a.c",
+      "sha256": "b31d6253a36d6979b64fd5ad44bf9312320841f41d9abd4e4ffa742e3e30671f",
+      "status": "written"
+    },
+    {
+      "address": "0x18e64",
+      "name": "PE_FILE_CloseFile",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseFile",
+      "relative_path": "functions/0x18e64.c",
+      "sha256": "f812f41ab60a619e6814ac51851c108bd9264c1b80ad88fb30b79aff08aee9c4",
+      "status": "written"
+    },
+    {
+      "address": "0x18e6e",
+      "name": "PE_FILE_OpenRomImage",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenRomImage",
+      "relative_path": "functions/0x18e6e.c",
+      "sha256": "81238c77676859ce884e8b6023c5d88d9df77b4d2d7d04591d5a222a1e8cdefc",
+      "status": "written"
+    },
+    {
+      "address": "0x18e78",
+      "name": "PE_FILE_CloseRomImage",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseRomImage",
+      "relative_path": "functions/0x18e78.c",
+      "sha256": "923de299b1d36dcf4f42edcc42c7f80d76279ccd7da3fbb3af27eb3eec386e9c",
+      "status": "written"
+    },
+    {
+      "address": "0x18e82",
+      "name": "PE_FILE_MP3_GetID3Info",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_MP3_GetID3Info",
+      "relative_path": "functions/0x18e82.c",
+      "sha256": "305f39ec91547fb8ec9e2e3ad192f9519bd95b5fc0d5e1faca9550fdc329b583",
+      "status": "written"
+    },
+    {
+      "address": "0x18e8c",
+      "name": "PE_FILE_MP3_GetID3Pic",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_MP3_GetID3Pic",
+      "relative_path": "functions/0x18e8c.c",
+      "sha256": "16f5bd8ad1550dd4198ebc25ca129d97876bcfde36b32fe0d9432bbbb5a05554",
+      "status": "written"
+    },
+    {
+      "address": "0x18e9e",
+      "name": "PE_FILE_MP3_GetLyricInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_MP3_GetLyricInfo",
+      "relative_path": "functions/0x18e9e.c",
+      "sha256": "f89597fa9a363172d2abaf2cfce7a43d2dc0c9294a06584c55f8f036f331ff12",
+      "status": "written"
+    },
+    {
+      "address": "0x18ea8",
+      "name": "PE_FILE_ChangeAudioStream",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ChangeAudioStream",
+      "relative_path": "functions/0x18ea8.c",
+      "sha256": "b2f254afdcbe6fcb4129fa5046ae122ffaac579b52908f7e62dd677d4a95e2fc",
+      "status": "written"
+    },
+    {
+      "address": "0x18eb2",
+      "name": "PE_FILE_ChangeSupicStream",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ChangeSupicStream",
+      "relative_path": "functions/0x18eb2.c",
+      "sha256": "e3d5d7af30353a2371510520ba50ac4f5420cc178f6152e021c64bb50bb4d626",
+      "status": "written"
+    },
+    {
+      "address": "0x18ebc",
+      "name": "PE_FILE_SupportPreStop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SupportPreStop",
+      "relative_path": "functions/0x18ebc.c",
+      "sha256": "63229593faa576fddf821249ddec141f8cb27809b929feca1eb0e7b1177c7503",
+      "status": "written"
+    },
+    {
+      "address": "0x18ec6",
+      "name": "PE_FILE_GetRepeatABState",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetRepeatABState",
+      "relative_path": "functions/0x18ec6.c",
+      "sha256": "60a7d91bbc8583acd9fe1898f7bd82d4dc9a6e0569c5b4457354594c678f221d",
+      "status": "written"
+    },
+    {
+      "address": "0x18ed0",
+      "name": "PE_FILE_ResetRepeatABState",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ResetRepeatABState",
+      "relative_path": "functions/0x18ed0.c",
+      "sha256": "359f003bf38ebc004121648768dacc1baf3f7fab9ec7548d7f805623c5cc2652",
+      "status": "written"
+    },
+    {
+      "address": "0x18eda",
+      "name": "PE_FILE_GetTotalAudioNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetTotalAudioNum",
+      "relative_path": "functions/0x18eda.c",
+      "sha256": "a948caa44da1f4390f8eaa37bb9c31007baf61185ada8c476b039abc64da8b9a",
+      "status": "written"
+    },
+    {
+      "address": "0x18ee4",
+      "name": "PE_FILE_GetCurrentAudioNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetCurrentAudioNum",
+      "relative_path": "functions/0x18ee4.c",
+      "sha256": "4069abfc5f054cfd9024399699a98268bbcfdbad8a6be05e6a0d04939c4467ec",
+      "status": "written"
+    },
+    {
+      "address": "0x18eee",
+      "name": "PE_FILE_GetTotalSupicNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetTotalSupicNum",
+      "relative_path": "functions/0x18eee.c",
+      "sha256": "1960292601162b010787e8a68358b5b1805e7fb56ee58ae77d480b203fd7bdfc",
+      "status": "written"
+    },
+    {
+      "address": "0x18ef8",
+      "name": "PE_FILE_GetCurrentSupicNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetCurrentSupicNum",
+      "relative_path": "functions/0x18ef8.c",
+      "sha256": "bb77c97fc184ca58b201c4ca47f8bd65e975b4a0be29c91f8e45717c91fc663d",
+      "status": "written"
+    },
+    {
+      "address": "0x18f02",
+      "name": "PE_FILE_GetFileSubtitleAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileSubtitleAttribute",
+      "relative_path": "functions/0x18f02.c",
+      "sha256": "226761ec5a5bd47a426fdd5e51668b4fd6641e6b2b7536c147919117e9e3e837",
+      "status": "written"
+    },
+    {
+      "address": "0x18f14",
+      "name": "PE_FILE_GetFileAudioAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileAudioAttribute",
+      "relative_path": "functions/0x18f14.c",
+      "sha256": "66d7419bf27e32e0832687fa63a34fab2cbf3218bd30a553eefe84e4aab18973",
+      "status": "written"
+    },
+    {
+      "address": "0x18f26",
+      "name": "PE_FILE_GetFileAVCodecID",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileAVCodecID",
+      "relative_path": "functions/0x18f26.c",
+      "sha256": "2aba1d3223e1107e6564bfc717cca9f8542dc8779bd4a577173b3c030784003d",
+      "status": "written"
+    },
+    {
+      "address": "0x18f30",
+      "name": "PE_FILE_GetFileTypeID",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileTypeID",
+      "relative_path": "functions/0x18f30.c",
+      "sha256": "7beb187ba2d80b869094343c9198cefe85c9371f2876d2881ae83545b99256c7",
+      "status": "written"
+    },
+    {
+      "address": "0x18f3a",
+      "name": "PE_FILE_SetSupic_OnOff",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSupic_OnOff",
+      "relative_path": "functions/0x18f3a.c",
+      "sha256": "4cafce1d571db7b9dbde296ee4bbb64def3d01a82ab1c1994033a8644dd25308",
+      "status": "written"
+    },
+    {
+      "address": "0x18f44",
+      "name": "PE_FILE_GetSupic_OnOff",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetSupic_OnOff",
+      "relative_path": "functions/0x18f44.c",
+      "sha256": "6b3b50505c9c79e50b73e8c7dac72890082b1c019abbd71b7c345d67ce37a9e5",
+      "status": "written"
+    },
+    {
+      "address": "0x18f4e",
+      "name": "PE_FILE_OpenMetaDataFile",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenMetaDataFile",
+      "relative_path": "functions/0x18f4e.c",
+      "sha256": "04cfc3785ffa55055595a03c8f5f2d9e87faba87c4f5acb12ae4d7ffc60195f4",
+      "status": "written"
+    },
+    {
+      "address": "0x18f58",
+      "name": "PE_FILE_CloseMetaDataFile",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseMetaDataFile",
+      "relative_path": "functions/0x18f58.c",
+      "sha256": "516414a3249511241d08f12b65bb2add1cffbc3b470a823c319f77023da3119d",
+      "status": "written"
+    },
+    {
+      "address": "0x18f62",
+      "name": "PE_FILE_SetResumeSaveAnchor",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetResumeSaveAnchor",
+      "relative_path": "functions/0x18f62.c",
+      "sha256": "9144a5c64fd2aada9e923f1fc103cba0f39cb113e23552dd15ec6a532c5228cb",
+      "status": "written"
+    },
+    {
+      "address": "0x18f74",
+      "name": "PE_FILE_OpenSubPathFile",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenSubPathFile",
+      "relative_path": "functions/0x18f74.c",
+      "sha256": "bbe021a94397ece465a0b8521570dd848ac8aa6fafe4394ab2ff9e1cee2ae5b3",
+      "status": "written"
+    },
+    {
+      "address": "0x18f7e",
+      "name": "PE_FILE_CloseSubPathFile",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseSubPathFile",
+      "relative_path": "functions/0x18f7e.c",
+      "sha256": "9b2b598afba1ae2574d876ccf79e5623f0d3d47e9690fa482f89907e4bd57b1b",
+      "status": "written"
+    },
+    {
+      "address": "0x18f88",
+      "name": "PE_FILE_SetSubtitleData",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubtitleData",
+      "relative_path": "functions/0x18f88.c",
+      "sha256": "e26a2e8631fdddbc27888b630b3e7f8162ec0bafcaa74ffcecb98c7ebdd91a02",
+      "status": "written"
+    },
+    {
+      "address": "0x18f92",
+      "name": "PE_FILE_SetSubTOSD_FontSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSD_FontSize",
+      "relative_path": "functions/0x18f92.c",
+      "sha256": "a195ce242f416e4c3e979041fa573da1839dfd003265044dca19abc73156ed15",
+      "status": "written"
+    },
+    {
+      "address": "0x18f9c",
+      "name": "PE_FILE_SetSubTOSD_FontColor",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSD_FontColor",
+      "relative_path": "functions/0x18f9c.c",
+      "sha256": "698f3e0cdc3f2963f02d3704a6340b3e096a930da39a96fc48a9ffc64fc8d4a3",
+      "status": "written"
+    },
+    {
+      "address": "0x18fa6",
+      "name": "PE_FILE_SetSubTOSD_PosY",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSD_PosY",
+      "relative_path": "functions/0x18fa6.c",
+      "sha256": "84f00d7833c4916590d93731bbc5d6c2b1d2041275a45ac8d21f8aad76e8fe0c",
+      "status": "written"
+    },
+    {
+      "address": "0x18fb0",
+      "name": "PE_FILE_SetSubTOSD_CodePage",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSD_CodePage",
+      "relative_path": "functions/0x18fb0.c",
+      "sha256": "42ceaaa9cb9317ddfa971b3f4f9b269552d042aa372f810a60c6c7651ff5c27b",
+      "status": "written"
+    },
+    {
+      "address": "0x18fba",
+      "name": "PE_FILE_SetSubTTimeShift",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTTimeShift",
+      "relative_path": "functions/0x18fba.c",
+      "sha256": "e8a9b1a965110f4f6496673f018d19ed2e479d6206dc23b15b1830ed8e40cf08",
+      "status": "written"
+    },
+    {
+      "address": "0x18fc4",
+      "name": "PE_FILE_SetSubPreference",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubPreference",
+      "relative_path": "functions/0x18fc4.c",
+      "sha256": "949bb535dcd76c12dd293777c4e083ea8670abba3202144b6a71d091fc581de2",
+      "status": "written"
+    },
+    {
+      "address": "0x18fce",
+      "name": "PE_FILE_SetSubTOSDLineSpacing",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSDLineSpacing",
+      "relative_path": "functions/0x18fce.c",
+      "sha256": "f09ed250d9a61d782f3b5ddaecd2521ca3db5ce583f161f97952a146797fcf44",
+      "status": "written"
+    },
+    {
+      "address": "0x18fd8",
+      "name": "PE_FILE_SetSubTOSDCharSpacing",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSDCharSpacing",
+      "relative_path": "functions/0x18fd8.c",
+      "sha256": "3d30b46d94d9f07aacf616d557767af97cd490594569f5b76d7ea302d56b98a9",
+      "status": "written"
+    },
+    {
+      "address": "0x18fe2",
+      "name": "PE_FILE_SetTSPLDRVInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetTSPLDRVInfo",
+      "relative_path": "functions/0x18fe2.c",
+      "sha256": "fe298f076726b98af1fc2acdcb62808e00e0e0572e80e6620f331d14b2c4a823",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18ff4",
+      "name": "PE_FILE_SetTSPLFileType",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetTSPLFileType",
+      "relative_path": "functions/0x18ff4.c",
+      "sha256": "ecfbee2a5b64697c9dcca73d8a6eb677f6f0c380addbbdd197e041f0cfea5aca",
+      "status": "written"
+    },
+    {
+      "address": "0x18ffe",
+      "name": "PE_FILE_ReachTSPLEOF",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ReachTSPLEOF",
+      "relative_path": "functions/0x18ffe.c",
+      "sha256": "2ad7113cf2fb067d907b9b6a316c80fe812f54bba636c2faf98d7dd209696fac",
+      "status": "written"
+    },
+    {
+      "address": "0x19008",
+      "name": "PE_FILE_SwitchTSPL2Offline",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SwitchTSPL2Offline",
+      "relative_path": "functions/0x19008.c",
+      "sha256": "816133d4b7f623766dbdd74e76b010908ec072f3c34dd872012ebb04340c31f8",
+      "status": "written"
+    },
+    {
+      "address": "0x19012",
+      "name": "PE_FILE_DeliverPsiTable",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_DeliverPsiTable",
+      "relative_path": "functions/0x19012.c",
+      "sha256": "7e9c1d2f69a4d91fcd344dbf029b4bd959b5812804e19e1b152d7e434ef3310c",
+      "status": "written"
+    },
+    {
+      "address": "0x1901c",
+      "name": "PE_FILE_SetTsDescCtrl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetTsDescCtrl",
+      "relative_path": "functions/0x1901c.c",
+      "sha256": "574ee4cb7576711240a08d22eef93e68c137db9234741f7e8f1c1a0515e15650",
+      "status": "written"
+    },
+    {
+      "address": "0x19026",
+      "name": "PE_FILE_DeliverCIInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_DeliverCIInfo",
+      "relative_path": "functions/0x19026.c",
+      "sha256": "c6e03143812617dc3137131c55000f81c6ff1b23f39c9388828b6eb271b9b96b",
+      "status": "written"
+    },
+    {
+      "address": "0x19030",
+      "name": "PE_FILE_GetTSProgamNumber",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetTSProgamNumber",
+      "relative_path": "functions/0x19030.c",
+      "sha256": "842b6f217f6508a3cac8d95425b3c9258b7076bf5c0f4e836c700f98ffbd88fe",
+      "status": "written"
+    },
+    {
+      "address": "0x1903a",
+      "name": "PE_FILE_GetTSID",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetTSID",
+      "relative_path": "functions/0x1903a.c",
+      "sha256": "68d97ebc57a823272e4fba594a2546d01d9e3c8b97133feb056b1408b6c52a46",
+      "status": "written"
+    },
+    {
+      "address": "0x19044",
+      "name": "PE_FILE_ReleaseSection",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ReleaseSection",
+      "relative_path": "functions/0x19044.c",
+      "sha256": "9004ebcade7be854d293679e1a09890b95afc22bb1a1cc473c81a961d234e363",
+      "status": "written"
+    },
+    {
+      "address": "0x1904e",
+      "name": "PE_FILE_GetAudioChangeRet",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetAudioChangeRet",
+      "relative_path": "functions/0x1904e.c",
+      "sha256": "e47462627a16a34d43faff5bc89dd4e832256a7a7b546d303b9ce478093aeb16",
+      "status": "written"
+    },
+    {
+      "address": "0x19058",
+      "name": "PE_FILE_SetPlaybackMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetPlaybackMode",
+      "relative_path": "functions/0x19058.c",
+      "sha256": "d1f1d26dbf98d950f912da19dab15eaee492cc086a6c3c135beeea6b98451eaf",
+      "status": "written"
+    },
+    {
+      "address": "0x19062",
+      "name": "PE_FILE_SetPreloadBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetPreloadBuffer",
+      "relative_path": "functions/0x19062.c",
+      "sha256": "04cb5439e2473d9ed4874301c1c1e90e97bb6f1b2b60a83d34d665d879c97af8",
+      "status": "written"
+    },
+    {
+      "address": "0x19074",
+      "name": "PE_FILE_FreePreloadBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_FreePreloadBuffer",
+      "relative_path": "functions/0x19074.c",
+      "sha256": "5dd5972588aa05ad4744083da7da74a6f48a5245df611159878fc7f4db4c8f4b",
+      "status": "written"
+    },
+    {
+      "address": "0x1907e",
+      "name": "PE_FILE_GetCurOffset",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetCurOffset",
+      "relative_path": "functions/0x1907e.c",
+      "sha256": "2a5b164b0d6737886e1aac66b0a3fec82b3f0871b4ad5b4085ecc192a1fa6129",
+      "status": "written"
+    },
+    {
+      "address": "0x19088",
+      "name": "PE_FILE_GetFileSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetFileSize",
+      "relative_path": "functions/0x19088.c",
+      "sha256": "8924abf7e5b2085f7b77768d86f81977dac49585d453a3e41c2cbe5bb1849de2",
+      "status": "written"
+    },
+    {
+      "address": "0x19092",
+      "name": "PE_FILE_SetFilter",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetFilter",
+      "relative_path": "functions/0x19092.c",
+      "sha256": "0a094d7f4254833040fbb959d934e7494bb17cee915952d9d86bd25fed3be6c9",
+      "status": "written"
+    },
+    {
+      "address": "0x190a4",
+      "name": "PE_FILE_ProgramZap",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ProgramZap",
+      "relative_path": "functions/0x190a4.c",
+      "sha256": "665a304fbf6938aa4e0fd23a6d16c26cfa8d35f54821c8a98feaf7e3935de8e7",
+      "status": "written"
+    },
+    {
+      "address": "0x190ae",
+      "name": "PE_FILE_SetTypeFilterList",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetTypeFilterList",
+      "relative_path": "functions/0x190ae.c",
+      "sha256": "48d3252402774f781ed305a217f8ddf4870237a77ac90e794e0de06a36e41c1b",
+      "status": "written"
+    },
+    {
+      "address": "0x190c0",
+      "name": "PE_Get_Playback_Size_Info",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_Playback_Size_Info",
+      "relative_path": "functions/0x190c0.c",
+      "sha256": "ec2094a9c2085a7039079f17d1a46c131a1f96f7aa6c270f2892bb177641b5f5",
+      "status": "written"
+    },
+    {
+      "address": "0x190d2",
+      "name": "PE_Get_PlaybackStc",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Get_PlaybackStc",
+      "relative_path": "functions/0x190d2.c",
+      "sha256": "88c7e0792ddc60821974c83caba0e99e49f0ef06df23484f33c0cc6f4c9167db",
+      "status": "written"
+    },
+    {
+      "address": "0x190dc",
+      "name": "PE_Goto",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Goto",
+      "relative_path": "functions/0x190dc.c",
+      "sha256": "350d134c9994384d540f7654b7f199a90d533260e594d13e4c7dc842ccf5ed61",
+      "status": "written"
+    },
+    {
+      "address": "0x190e6",
+      "name": "PE_RepeatAB",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_RepeatAB",
+      "relative_path": "functions/0x190e6.c",
+      "sha256": "d383fc9996a74f245955787e2235b6bd50ac3bfa5f4903afce3138379efd5a9c",
+      "status": "written"
+    },
+    {
+      "address": "0x190f0",
+      "name": "PE_ResumeGoto",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_ResumeGoto",
+      "relative_path": "functions/0x190f0.c",
+      "sha256": "c646bf3bdc8f232b57427ee3ccc9b317623e0bf279a2fcb73a58538971e9f580",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19102",
+      "name": "PE_Set_Playback_Mode",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_Set_Playback_Mode",
+      "relative_path": "functions/0x19102.c",
+      "sha256": "737bc8f7f721ae94b361e4e66a01d8af9e38a84642a6b234b83b21a81b918eb9",
+      "status": "written"
+    },
+    {
+      "address": "0x1910c",
+      "name": "PE_FILE_GetSubTOSD_CodePage",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetSubTOSD_CodePage",
+      "relative_path": "functions/0x1910c.c",
+      "sha256": "65a1760a7de8369cdb58b33b29de728379ef52533ffcbd3c1412a59c3a012bf4",
+      "status": "written"
+    },
+    {
+      "address": "0x19116",
+      "name": "PE_FILE_GetResumeSaveInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetResumeSaveInfo",
+      "relative_path": "functions/0x19116.c",
+      "sha256": "4159256e1cb2a76e11e02409627483fe315cdc3bd467d549632d307047459e90",
+      "status": "written"
+    },
+    {
+      "address": "0x19120",
+      "name": "TriggerCallbackFunction",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::TriggerCallbackFunction",
+      "relative_path": "functions/0x19120.c",
+      "sha256": "be58ea72d25b7b3e3b8cdcc8e824aa0a8eb2e32b8806b6ec27d8bc81ec8183d8",
+      "status": "written"
+    },
+    {
+      "address": "0x1912a",
+      "name": "GetServerMsg",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::GetServerMsg",
+      "relative_path": "functions/0x1912a.c",
+      "sha256": "42a2f02e74b74d23ae05f506d602b1a4b8094b83e2e0ee8fbaff533942d355a0",
+      "status": "written"
+    },
+    {
+      "address": "0x19134",
+      "name": "SetUnitTestFlowOnOff",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::SetUnitTestFlowOnOff",
+      "relative_path": "functions/0x19134.c",
+      "sha256": "b2451460db40ff696e3e2e7bbbefdb68ce887625c92af340218f1b8a9595adf6",
+      "status": "written"
+    },
+    {
+      "address": "0x1913e",
+      "name": "onAsBinder",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::onAsBinder",
+      "relative_path": "functions/0x1913e.c",
+      "sha256": "ec9fe053038eb3f90f59530c775631de050a0abdea153f747029612a033eca6e",
+      "status": "written"
+    },
+    {
+      "address": "0x19144",
+      "name": "RegisterCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::RegisterCallback",
+      "relative_path": "functions/0x19144.c",
+      "sha256": "f7fc1e89772f9e8d11defa0437cebb70f1be823fee5d2941d728f9c7f43634ae",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19170",
+      "name": "RegisterCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::RegisterCallback",
+      "relative_path": "functions/0x19170.c",
+      "sha256": "48bf3f4e79b07844b117fb93722ef499ec4d1c32f1513e71c379f4f58c302617",
+      "status": "written"
+    },
+    {
+      "address": "0x19178",
+      "name": "getInterfaceDescriptor",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::getInterfaceDescriptor",
+      "relative_path": "functions/0x19178.c",
+      "sha256": "e571f820197696dd514a7f82d4df2941afec030a68db2fd8450949dcce4796aa",
+      "status": "written"
+    },
+    {
+      "address": "0x1917c",
+      "name": "getInterfaceDescriptor",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::getInterfaceDescriptor",
+      "relative_path": "functions/0x1917c.c",
+      "sha256": "255eec33fbbda65dfd4655a9272a1a8d9c544431169fa7fee1b869db054cf4bf",
+      "status": "written"
+    },
+    {
+      "address": "0x19182",
+      "name": "FUN_00019182",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x19182.c",
+      "sha256": "a31ff94fd86e32be09cdd2d1b959834d8cfd8ac5753a99e344466ff870ead3bf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x191c6",
+      "name": "readyToRun",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::readyToRun",
+      "relative_path": "functions/0x191c6.c",
+      "sha256": "9056931b8b8c111d7f235f1c7d14d3416ce8ef91656debad24677b5ee8a96a31",
+      "status": "written"
+    },
+    {
+      "address": "0x191cc",
+      "name": "queryLocalInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::queryLocalInterface",
+      "relative_path": "functions/0x191cc.c",
+      "sha256": "0c320bc5fd99240225a2314c435433ecda0d53b2f3ff90421117124856d58c13",
+      "status": "written"
+    },
+    {
+      "address": "0x19224",
+      "name": "queryLocalInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::queryLocalInterface",
+      "relative_path": "functions/0x19224.c",
+      "sha256": "1dc4c09ceb226f0e9559356c6400f2c618cc48b42504fea563c65f7197c55483",
+      "status": "written"
+    },
+    {
+      "address": "0x1922c",
+      "name": "FPCallbackThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::FPCallbackThread",
+      "relative_path": "functions/0x1922c.c",
+      "sha256": "a58d230ede57026939d7c5198a87b6579c147cc74ef8d12b1e64d8fd37c65288",
+      "status": "written"
+    },
+    {
+      "address": "0x19248",
+      "name": "FPCallbackThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::FPCallbackThread",
+      "relative_path": "functions/0x19248.c",
+      "sha256": "e7914724fd85d35459117f618a1bffc8cc6c2255c41069c69c7b74ebbfd306c5",
+      "status": "written"
+    },
+    {
+      "address": "0x1929c",
+      "name": "ReleaseInstance",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayer::ReleaseInstance",
+      "relative_path": "functions/0x1929c.c",
+      "sha256": "e53dcb5b8f1d22e86625eb46f6a14e116f037bfc1610c6fcc1bcd231e53a4e9e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19304",
+      "name": "prepareFPCallbackThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::prepareFPCallbackThread",
+      "relative_path": "functions/0x19304.c",
+      "sha256": "c94aea0adb2175975d4be6a0473b05ca996b6e303ab7456ed172bfc82295b235",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19378",
+      "name": "BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::BnInterface",
+      "relative_path": "functions/0x19378.c",
+      "sha256": "7bc12562beeff21cddf28dfe749057dd61710d94b309ad0d1993a7fbcaa6291f",
+      "status": "written"
+    },
+    {
+      "address": "0x193b4",
+      "name": "BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::BnInterface",
+      "relative_path": "functions/0x193b4.c",
+      "sha256": "63920330972551d0ee19b26e10a5124ab6677d16261138ac06c9e19d317e5acd",
+      "status": "written"
+    },
+    {
+      "address": "0x19404",
+      "name": "BnFilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::BnFilePlayerCallback",
+      "relative_path": "functions/0x19404.c",
+      "sha256": "e36249d9ae57fc32b2deb9e2de6a28d9117ef06f32f1ee1374a3785c2d64dca2",
+      "status": "written"
+    },
+    {
+      "address": "0x19424",
+      "name": "BnFilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::BnFilePlayerCallback",
+      "relative_path": "functions/0x19424.c",
+      "sha256": "8a1f1c395fc49dd7378c5e6499056001b94f1a15169a1ab148d26f279a2d3150",
+      "status": "written"
+    },
+    {
+      "address": "0x1945c",
+      "name": "FilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::FilePlayerCallback",
+      "relative_path": "functions/0x1945c.c",
+      "sha256": "24af609e174d33ac31261f714056dee311053c94b180b3e76b1ab47cf3d4006a",
+      "status": "written"
+    },
+    {
+      "address": "0x1947c",
+      "name": "FilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::FilePlayerCallback",
+      "relative_path": "functions/0x1947c.c",
+      "sha256": "58df472847275bd62f4852a257f82893ec647ef6beaa33446648aae4315b2d01",
+      "status": "written"
+    },
+    {
+      "address": "0x194cc",
+      "name": "establishCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::establishCallback",
+      "relative_path": "functions/0x194cc.c",
+      "sha256": "d7a92e74b277d4d754bcdf513a9140c2f03939c68a6559920b687820d898490a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19560",
+      "name": "bringupFilePlayerServer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::bringupFilePlayerServer",
+      "relative_path": "functions/0x19560.c",
+      "sha256": "09aac66cf06394a2391b4f7c026b8cd010b3fcc7ff5ba88d6dce6c252b6ed71f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1962c",
+      "name": "PE_FILE_OpenFileStream",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenFileStream",
+      "relative_path": "functions/0x1962c.c",
+      "sha256": "e729b0be0b1f8add89d427b677f8b1c667eb85b59365ed04c9c65cb88cc7925a",
+      "status": "written"
+    },
+    {
+      "address": "0x19636",
+      "name": "PE_FILE_MP3_GetID3Info_EXT",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_MP3_GetID3Info_EXT",
+      "relative_path": "functions/0x19636.c",
+      "sha256": "9c1aace8b5d5eaa5998fec0481a54800e630d4da6018bc0711f499dcc902ac7c",
+      "status": "written"
+    },
+    {
+      "address": "0x19640",
+      "name": "PE_FILE_Debug",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_Debug",
+      "relative_path": "functions/0x19640.c",
+      "sha256": "69737bcfcd2871ff458059fabf9be365080482980f46df112bed6a878008b780",
+      "status": "written"
+    },
+    {
+      "address": "0x1964a",
+      "name": "PE_FILE_SetTSPLPlaybackInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetTSPLPlaybackInfo",
+      "relative_path": "functions/0x1964a.c",
+      "sha256": "631ac072bd47e0db7689ccd0f20fe69b89ecffb4b1db796a59007152e98f0318",
+      "status": "written"
+    },
+    {
+      "address": "0x1965c",
+      "name": "PE_FILE_OpenSubChan",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenSubChan",
+      "relative_path": "functions/0x1965c.c",
+      "sha256": "bb4a2d74a013ea2901466e7238297b94b516881fd7f6004f39129f407e6f958b",
+      "status": "written"
+    },
+    {
+      "address": "0x1966e",
+      "name": "PE_FILE_CloseSubChan",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseSubChan",
+      "relative_path": "functions/0x1966e.c",
+      "sha256": "7174a8507884e2a692d9c3a6179822bc505abcec2a5b7b674a285a666c6f3163",
+      "status": "written"
+    },
+    {
+      "address": "0x19678",
+      "name": "PE_FILE_OpenPSIMonitor",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenPSIMonitor",
+      "relative_path": "functions/0x19678.c",
+      "sha256": "4faeac7af6b3cc81296e1ba7eed9040210b06af47cc18a6bbf0e2285e76b146f",
+      "status": "written"
+    },
+    {
+      "address": "0x19682",
+      "name": "PE_FILE_ClosePSIMonitor",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ClosePSIMonitor",
+      "relative_path": "functions/0x19682.c",
+      "sha256": "fdc6a405440bd224c124b75739ef0f1fb966476d6d3eee4659718cc711c26a38",
+      "status": "written"
+    },
+    {
+      "address": "0x1968c",
+      "name": "PE_FILE_OpenTtxChan",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_OpenTtxChan",
+      "relative_path": "functions/0x1968c.c",
+      "sha256": "13b355eb47216e5c7dbd1b925cfd11b00870098a06ef8999d5ffb5fe2f5ec505",
+      "status": "written"
+    },
+    {
+      "address": "0x1969e",
+      "name": "PE_FILE_CloseTtxChan",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_CloseTtxChan",
+      "relative_path": "functions/0x1969e.c",
+      "sha256": "a99176a31c5d52b90e94777085bcd5d24f73f447c4f0c8bf34131a8f6049f328",
+      "status": "written"
+    },
+    {
+      "address": "0x196a8",
+      "name": "PE_FILE_GetStrmBufUsage",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetStrmBufUsage",
+      "relative_path": "functions/0x196a8.c",
+      "sha256": "e936c76464ed52db5c99780f9382c583e1ece0c2fb9c48d6e2a5d96a8da85f0e",
+      "status": "written"
+    },
+    {
+      "address": "0x196b2",
+      "name": "PE_FILE_GetLoadingProgress",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_GetLoadingProgress",
+      "relative_path": "functions/0x196b2.c",
+      "sha256": "d6d76a853c0d6828230c2326a7710ec2a14747b8939360dbb3ef11fb70279b4c",
+      "status": "written"
+    },
+    {
+      "address": "0x196bc",
+      "name": "PE_FILE_ADSwitchOnOff",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_ADSwitchOnOff",
+      "relative_path": "functions/0x196bc.c",
+      "sha256": "3a20c0b1af872b0ba9811e7575c301608dc799cad1f29595263117dd10f880a8",
+      "status": "written"
+    },
+    {
+      "address": "0x196c8",
+      "name": "FPCBK_AddTranCtlFlg",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCBK_AddTranCtlFlg::FPCBK_AddTranCtlFlg",
+      "relative_path": "functions/0x196c8.c",
+      "sha256": "92ec87e85145ffc58e84863008a4861ebbc8da8b1b41a87879cd4908645f4ac2",
+      "status": "written"
+    },
+    {
+      "address": "0x19700",
+      "name": "FPCBK_RmTranCtlFlg",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCBK_RmTranCtlFlg::FPCBK_RmTranCtlFlg",
+      "relative_path": "functions/0x19700.c",
+      "sha256": "74599c98790d9b1ac3fb5780ef4780b0c78e50d2a6372499b7d0ed5570392236",
+      "status": "written"
+    },
+    {
+      "address": "0x19738",
+      "name": "FPCBK_NavQueue",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCBK_NavQueue::FPCBK_NavQueue",
+      "relative_path": "functions/0x19738.c",
+      "sha256": "254cf04164320a0a2abc848b075a539f50f1d41ae750683b2453066740a7998c",
+      "status": "written"
+    },
+    {
+      "address": "0x19770",
+      "name": "FPCBK_ProgQueue",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCBK_ProgQueue::FPCBK_ProgQueue",
+      "relative_path": "functions/0x19770.c",
+      "sha256": "b84bd607d2f25b27a877704a96c04b772ebcf41661fdedf6bb97e19e10581669",
+      "status": "written"
+    },
+    {
+      "address": "0x197a8",
+      "name": "FPCBK_Subtitle",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCBK_Subtitle::FPCBK_Subtitle",
+      "relative_path": "functions/0x197a8.c",
+      "sha256": "fd6f5aae782278f0d935c06b47deb8ea1a7fbde89d3ba24fa098ce1356299efe",
+      "status": "written"
+    },
+    {
+      "address": "0x197e0",
+      "name": "UTCBK_FunctionName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::UTCBK_FunctionName::UTCBK_FunctionName",
+      "relative_path": "functions/0x197e0.c",
+      "sha256": "2b890692a272ce2919bde3ae2e1392241b1dd15f987a9e872563de80bcbe3f31",
+      "status": "written"
+    },
+    {
+      "address": "0x19818",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x19818.c",
+      "sha256": "9e7a58dbb52f93d095b8ddbbba1fa290e37eae2c7e00e31bdfa5ec722e3da7f4",
+      "status": "written"
+    },
+    {
+      "address": "0x19832",
+      "name": "threadLoop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::threadLoop",
+      "relative_path": "functions/0x19832.c",
+      "sha256": "0e5aee306e679d89c2be0df4931bc0a7f357c675620d0b32ff93e4dc50f86789",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19864",
+      "name": "threadLoop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::threadLoop",
+      "relative_path": "functions/0x19864.c",
+      "sha256": "294b13590bcf256ac7855c65fb363e45293d0cea97ac43a3f755b68de2bbf703",
+      "status": "written"
+    },
+    {
+      "address": "0x19876",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IServiceManager>::~sp",
+      "relative_path": "functions/0x19876.c",
+      "sha256": "646afc7cbcc885112c696ca6a134188bc157aa4818b614a0982e960003fcf168",
+      "status": "written"
+    },
+    {
+      "address": "0x19890",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IBinder>::~sp",
+      "relative_path": "functions/0x19890.c",
+      "sha256": "ece8b11dbce6126d1130a89cfd593af8028a024999115c666eaf1a7a37194ca5",
+      "status": "written"
+    },
+    {
+      "address": "0x198aa",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<spfileplayer::IFilePlayer>::~sp",
+      "relative_path": "functions/0x198aa.c",
+      "sha256": "625276e69560e5e5c12eadb64dab2c5ec954185f1bbf2354f7bb0aecc42b3914",
+      "status": "written"
+    },
+    {
+      "address": "0x198c4",
+      "name": "getFilePlayerService",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::getFilePlayerService",
+      "relative_path": "functions/0x198c4.c",
+      "sha256": "56857ce3e382f6a2ff4953166d8cfd44bd76c9c778de7dc7531c75cb0aaf4331",
+      "status": "written"
+    },
+    {
+      "address": "0x19a54",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<spfileplayer::IFilePlayerCallback>::~sp",
+      "relative_path": "functions/0x19a54.c",
+      "sha256": "d888c84172c85112b878080c0f91c8a1c18e8fc0283f7f61f0333792797bddd5",
+      "status": "written"
+    },
+    {
+      "address": "0x19a6e",
+      "name": "find",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::find",
+      "relative_path": "functions/0x19a6e.c",
+      "sha256": "0f603bf14d244e91d61bbaa0c3122b176b7adffa8a0d324a597d4de452a8831a",
+      "status": "written"
+    },
+    {
+      "address": "0x19a98",
+      "name": "getCallbackObject",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::getCallbackObject",
+      "relative_path": "functions/0x19a98.c",
+      "sha256": "4179b67ca110fa42e8d2f1e5a8e7ee48e7508e96a57b437d7d906e7f97da1871",
+      "status": "written"
+    },
+    {
+      "address": "0x19aec",
+      "name": "_M_emplace_unique<std::pair<int,SPCallbackBase*>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>",
+      "relative_path": "functions/0x19aec.c",
+      "sha256": "b5b7c038f4e2970a723f8f6e874c012749b45e73dbddf75c01d8f298d0ca78af",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19b84",
+      "name": "RegisterCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::RegisterCallback",
+      "relative_path": "functions/0x19b84.c",
+      "sha256": "a991c6458e37e5a93b83215b92e57a2ac4d102488e0af1ed402c371b4896a71b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19c28",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_erase",
+      "relative_path": "functions/0x19c28.c",
+      "sha256": "7b50b4f5d1f2b7c5db27c1730c3f1ee466077c85fa3fa5b0b5fe055e19937cd9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19c46",
+      "name": "clear",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::clear",
+      "relative_path": "functions/0x19c46.c",
+      "sha256": "328991fc05e0640722d5ef15e3bee31d568194302e615682b271dbb922790b44",
+      "status": "written"
+    },
+    {
+      "address": "0x19c60",
+      "name": "SPFilePlayerImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::SPFilePlayerImpl",
+      "relative_path": "functions/0x19c60.c",
+      "sha256": "64acdb82de562d4a1b5ea9be3e94b00d6713e02f64cab24f78c347f5090be859",
+      "status": "written"
+    },
+    {
+      "address": "0x19d94",
+      "name": "GetInstance",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayer::GetInstance",
+      "relative_path": "functions/0x19d94.c",
+      "sha256": "1075844cbcf5c92d51779c781b5126e2f00c48f5087b0ba7fcf7524d16e9add6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19e34",
+      "name": "~SPFilePlayerImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::~SPFilePlayerImpl",
+      "relative_path": "functions/0x19e34.c",
+      "sha256": "450c97a662573317309b937962ea663428c7b338cbd8435b15e87252032a2d02",
+      "status": "written"
+    },
+    {
+      "address": "0x19ee8",
+      "name": "~SPFilePlayerImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::~SPFilePlayerImpl",
+      "relative_path": "functions/0x19ee8.c",
+      "sha256": "21e6a1f5d9c6aa7b0063d481f6723fde2d6ce7d3adbc12663ae8ee91637fd5cd",
+      "status": "written"
+    },
+    {
+      "address": "0x19efc",
+      "name": "erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::erase",
+      "relative_path": "functions/0x19efc.c",
+      "sha256": "dc704222fb33f962c8c6da35f954d8e89992aa4ca3c1d8a41739a22d36ac3c1b",
+      "status": "written"
+    },
+    {
+      "address": "0x19f8c",
+      "name": "UnregisterCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::UnregisterCallback",
+      "relative_path": "functions/0x19f8c.c",
+      "sha256": "dcc0703ae984e62c72abed3e2575d803f241c7d170a9e51124fb6e6be128f751",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a040",
+      "name": "UnregisterCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::SPFilePlayerImpl::UnregisterCallback",
+      "relative_path": "functions/0x1a040.c",
+      "sha256": "8dc73880eb581d00f06c8e054d09655174ba60bb24b406670bfebe0a358489c7",
+      "status": "written"
+    },
+    {
+      "address": "0x1a0b4",
+      "name": "~FPCallbackThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::~FPCallbackThread",
+      "relative_path": "functions/0x1a0b4.c",
+      "sha256": "54bd013f5ffabe079b872c69d3d6b802dedf36307e40f4f3bc3674c719688cdb",
+      "status": "written"
+    },
+    {
+      "address": "0x1a0bc",
+      "name": "~FPCallbackThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::~FPCallbackThread",
+      "relative_path": "functions/0x1a0bc.c",
+      "sha256": "ae9153c87d465edb2eec79e296002805cf8b242f854723c4f8b41ea7465c0e17",
+      "status": "written"
+    },
+    {
+      "address": "0x1a0cc",
+      "name": "~FPCallbackThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::~FPCallbackThread",
+      "relative_path": "functions/0x1a0cc.c",
+      "sha256": "750bc7ac135061b9c87d35d19805c1e995a5e7b91da26fb478a5fc2107b0c32e",
+      "status": "written"
+    },
+    {
+      "address": "0x1a0dc",
+      "name": "~FPCallbackThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::~FPCallbackThread",
+      "relative_path": "functions/0x1a0dc.c",
+      "sha256": "daa417745ed0afe9bb153be214fa45d8bac0d6aa5191bc40ecd45fa9bae837bc",
+      "status": "written"
+    },
+    {
+      "address": "0x1a0f0",
+      "name": "~FPCallbackThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::~FPCallbackThread",
+      "relative_path": "functions/0x1a0f0.c",
+      "sha256": "0c18d0861c45555a8ad4ce04dbae1b51fb9d82bbf4b7ed94882d3b35573d041c",
+      "status": "written"
+    },
+    {
+      "address": "0x1a100",
+      "name": "~FPCallbackThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::~FPCallbackThread",
+      "relative_path": "functions/0x1a100.c",
+      "sha256": "aae66a1aa58c84fa4bc354d305131c171917f5c72322ceb418cc347bb5a77dba",
+      "status": "written"
+    },
+    {
+      "address": "0x1a110",
+      "name": "~FPCallbackThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FPCallbackThread::~FPCallbackThread",
+      "relative_path": "functions/0x1a110.c",
+      "sha256": "a0ac9aa1db92e5766bf2357ce243e74b60812ebb966cd6908f78c83ccaee6275",
+      "status": "written"
+    },
+    {
+      "address": "0x1a118",
+      "name": "FPAddTranCtlFlgCbk",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::FPAddTranCtlFlgCbk",
+      "relative_path": "functions/0x1a118.c",
+      "sha256": "5118c9090b60a1340f8630ef383ca42b0cf768fd485b62b03e2cb6d3d9f57ddc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a1b0",
+      "name": "FPRmTranCtlFlgCbk",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::FPRmTranCtlFlgCbk",
+      "relative_path": "functions/0x1a1b0.c",
+      "sha256": "3b6e553dfea45c953259a178594b58f3c5e7294b41c69fa10d117aaca3e33725",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a248",
+      "name": "FPNavQueueCbk",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::FPNavQueueCbk",
+      "relative_path": "functions/0x1a248.c",
+      "sha256": "822a989f82ae85c9d864e3ffc37b0af6b97c05ade60cd4c310b6df8125d21e95",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a2f4",
+      "name": "FPProgQueueCbk",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::FPProgQueueCbk",
+      "relative_path": "functions/0x1a2f4.c",
+      "sha256": "db77b99e9657adb68ac9958761021e69aac5ab868b92cd4ab4f50e414d715f49",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a38c",
+      "name": "FPSubtitleCbk",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::FPSubtitleCbk",
+      "relative_path": "functions/0x1a38c.c",
+      "sha256": "ac559eb8dca81f5db4d7feab7fe497f5ddbe9fdf2d870e20b6ce3d6fb1205e01",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a430",
+      "name": "UTFunctionNameCbk",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::UTFunctionNameCbk",
+      "relative_path": "functions/0x1a430.c",
+      "sha256": "257b358054614140092f90cb3f6492e24ffb3f7a7abd99ed7fbb292f2d77153c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a540",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface",
+      "relative_path": "functions/0x1a540.c",
+      "sha256": "74b4aba8e1bd119128f52e19a9d025d42567beeb392232a3a0348f9f9149adac",
+      "status": "written"
+    },
+    {
+      "address": "0x1a548",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface",
+      "relative_path": "functions/0x1a548.c",
+      "sha256": "453362f0f9485208534005e8625586add76babfb6dc9e7125dd8cb4aa0289fa1",
+      "status": "written"
+    },
+    {
+      "address": "0x1a550",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface",
+      "relative_path": "functions/0x1a550.c",
+      "sha256": "a78ea3efc947c7c0975c2c4a505d2c2637db6a4cc64d2eededb76add8609ba75",
+      "status": "written"
+    },
+    {
+      "address": "0x1a556",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface",
+      "relative_path": "functions/0x1a556.c",
+      "sha256": "ea21bee86d38a875fe6c72f4d33db2283cdc008ab525c4bbb7f24667c2a4c667",
+      "status": "written"
+    },
+    {
+      "address": "0x1a566",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface",
+      "relative_path": "functions/0x1a566.c",
+      "sha256": "4e33003fada8ad3178842af00b3b392d2b014aa9def2502c0aad655d442b900e",
+      "status": "written"
+    },
+    {
+      "address": "0x1a57a",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface",
+      "relative_path": "functions/0x1a57a.c",
+      "sha256": "e4df0f0f32d94d79b00d717fe03bbae3ddad8785acc868686286fac828be8e73",
+      "status": "written"
+    },
+    {
+      "address": "0x1a580",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface",
+      "relative_path": "functions/0x1a580.c",
+      "sha256": "d9bc3f615bbd4695a097de176965024e4f15f4b91a96c428eb4404cd628e7564",
+      "status": "written"
+    },
+    {
+      "address": "0x1a5e8",
+      "name": "~BnFilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::~BnFilePlayerCallback",
+      "relative_path": "functions/0x1a5e8.c",
+      "sha256": "5ddbe39fa836adb76b3770a229659746fde6517de2fa5aa5923593cc3e76a27c",
+      "status": "written"
+    },
+    {
+      "address": "0x1a5f0",
+      "name": "~BnFilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::~BnFilePlayerCallback",
+      "relative_path": "functions/0x1a5f0.c",
+      "sha256": "2aa8c66eb721916df6042d42f74134b572ef00db5dad8f65f9b31d84eea2d55a",
+      "status": "written"
+    },
+    {
+      "address": "0x1a5f8",
+      "name": "~BnFilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::~BnFilePlayerCallback",
+      "relative_path": "functions/0x1a5f8.c",
+      "sha256": "89feba8a990724a8f8d46c004fbf823063efbf9dcbf42075775ecaa9a7451ee2",
+      "status": "written"
+    },
+    {
+      "address": "0x1a5fe",
+      "name": "~BnFilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::~BnFilePlayerCallback",
+      "relative_path": "functions/0x1a5fe.c",
+      "sha256": "ebc49559a6ed6c4445ba2daf12d8d9318381a5628b440657399df8a1d5803cb8",
+      "status": "written"
+    },
+    {
+      "address": "0x1a60e",
+      "name": "~BnFilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::~BnFilePlayerCallback",
+      "relative_path": "functions/0x1a60e.c",
+      "sha256": "a10f2b652bc509ad3915aaa2d6bd988672cf02d62d5e55bdeeec0f9f5d540eb2",
+      "status": "written"
+    },
+    {
+      "address": "0x1a622",
+      "name": "~BnFilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::~BnFilePlayerCallback",
+      "relative_path": "functions/0x1a622.c",
+      "sha256": "200e943b9d9ba06580ba210ac89eceb9323837777e149226bc6990599c56c673",
+      "status": "written"
+    },
+    {
+      "address": "0x1a628",
+      "name": "~BnFilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::BnFilePlayerCallback::~BnFilePlayerCallback",
+      "relative_path": "functions/0x1a628.c",
+      "sha256": "286ddde93d33323b97bc1ea8d1037ef03f2a5a7fe2c93f4080a87653aad6e0a9",
+      "status": "written"
+    },
+    {
+      "address": "0x1a6a0",
+      "name": "~FilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::~FilePlayerCallback",
+      "relative_path": "functions/0x1a6a0.c",
+      "sha256": "89fa2e0a1da0195c77a8f55f1cf92af2251fa3c14cf523dffdf5f9702131aa45",
+      "status": "written"
+    },
+    {
+      "address": "0x1a6a8",
+      "name": "~FilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::~FilePlayerCallback",
+      "relative_path": "functions/0x1a6a8.c",
+      "sha256": "789819b5c6049364a788987006b28a1974c888d243016ebe0d49debd5e5c7673",
+      "status": "written"
+    },
+    {
+      "address": "0x1a6ae",
+      "name": "~FilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::~FilePlayerCallback",
+      "relative_path": "functions/0x1a6ae.c",
+      "sha256": "fa4a38bdabfa6420c4da9a005068cc301fdc925ce3a886a179268db44f989deb",
+      "status": "written"
+    },
+    {
+      "address": "0x1a6be",
+      "name": "~FilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::~FilePlayerCallback",
+      "relative_path": "functions/0x1a6be.c",
+      "sha256": "ab4b1d28b15d78afc0984573ce20a9586705ef5fb7ca4ffa948b6f3eeffd88f2",
+      "status": "written"
+    },
+    {
+      "address": "0x1a6d2",
+      "name": "~FilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::~FilePlayerCallback",
+      "relative_path": "functions/0x1a6d2.c",
+      "sha256": "8ccc959df9af82056aa7f7c4b5b7589bab2f833f5d36176063eac680dd21731b",
+      "status": "written"
+    },
+    {
+      "address": "0x1a6d8",
+      "name": "~FilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::~FilePlayerCallback",
+      "relative_path": "functions/0x1a6d8.c",
+      "sha256": "7d5d2e3e2b04c1020106616f2b2d5fc7a224303e0b664321f81258eaf702ece2",
+      "status": "written"
+    },
+    {
+      "address": "0x1a6e8",
+      "name": "~FilePlayerCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spfileplayer::FilePlayerCallback::~FilePlayerCallback",
+      "relative_path": "functions/0x1a6e8.c",
+      "sha256": "b858c7181a4eeece6a2559cf87a81fd3653a2cf4639851c9a4b44063bbe16d32",
+      "status": "written"
+    },
+    {
+      "address": "0x1a6f0",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x1a6f0.c",
+      "sha256": "4af90e2b9707e0db96514e8234c69266cdfdc55144b2d8b01476aede9dc57ecf",
+      "status": "written"
+    }
+  ]
+}

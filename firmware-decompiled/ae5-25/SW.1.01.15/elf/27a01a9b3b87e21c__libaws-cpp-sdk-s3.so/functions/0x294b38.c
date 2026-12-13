@@ -1,0 +1,15 @@
+// 功能：功能未能确认；函数体调用了 FUN_00294b22、FUN_0029fd4a。
+// 名称：FUN_00294b38
+// 地址：0x294b38
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00294b38(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = FUN_00294b22(param_2);
+  FUN_0029fd4a(param_1,uVar1);
+  return;
+}

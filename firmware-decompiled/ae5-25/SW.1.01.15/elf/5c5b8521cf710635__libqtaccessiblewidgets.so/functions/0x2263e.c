@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 QTableView::verticalHeader 的调用。
+// 名称：FUN_0002263e
+// 地址：0x2263e
+// 组件：libqtaccessiblewidgets.so
+// 反编译器：Ghidra 12.2
+
+void FUN_0002263e(int param_1)
+
+{
+  int iVar1;
+
+  FUN_0001e79c(param_1 + 0xc);
+  iVar1 = FUN_000240e8();
+  if (iVar1 == 0) {
+    return;
+  }
+  QTableView::verticalHeader();
+  return;
+}

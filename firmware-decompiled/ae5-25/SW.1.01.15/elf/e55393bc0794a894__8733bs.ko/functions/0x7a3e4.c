@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 printk、del_timer 的调用。
+// 名称：cfg80211_rtw_cancel_remain_on_channel
+// 地址：0x7a3e4
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4
+cfg80211_rtw_cancel_remain_on_channel
+          (undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 extraout_r1;
+  undefined *puVar2;
+  int iVar3;
+
+  if (*(int *)(param_2 + 0x10) == 0) {
+    uVar1 = 0xffffffea;
+  }
+  else {
+    iVar3 = *(int *)(*(int *)(param_2 + 0x10) + 0x480);
+    if (3 < rtw_drv_log_level) {
+      puVar2 = &_LC51;
+      if (param_2 != 0) {
+        puVar2 = &_LC1;
+      }
+      printk("%s%sRTW: %s(%s)%s cookie:0x%llx\n",&_LC1,&_LC1,"cfg80211_rtw_cancel_remain_on_channel"
+             ,*(undefined4 *)(iVar3 + 0x463c),puVar2,param_3,param_4);
+    }
+    uVar1 = 0;
+    if (*(char *)(iVar3 + 0x4078) != '\0') {
+      del_timer(iVar3 + 0x4010);
+      rtw_cancel_roch_cmd(iVar3,extraout_r1,param_3,param_4,param_2,2);
+      uVar1 = 0;
+    }
+  }
+  return uVar1;
+}

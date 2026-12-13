@@ -1,0 +1,12 @@
+// 功能：功能未能确认。
+// 名称：FUN_ram_02e0f308
+// 地址：0x2e0f308
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+uint FUN_ram_02e0f308(uint param_1)
+
+{
+  return (param_1 >> 8 & 0xff) << 0x10 | param_1 << 0x18 | param_1 << 0x18 |
+         (param_1 >> 0x10 & 0xff) << 8;
+}

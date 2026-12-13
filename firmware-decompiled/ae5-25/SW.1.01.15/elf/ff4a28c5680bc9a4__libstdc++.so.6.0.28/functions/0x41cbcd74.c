@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 名称：FUN_41cbcd74
+// 地址：0x41cbcd74
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x41cbcdd0) */
+
+moneypunct<wchar_t,false> * FUN_41cbcd74(moneypunct<wchar_t,false> *param_1)
+
+{
+  bool bVar1;
+  int *piVar2;
+  int iVar3;
+  int *piVar4;
+
+  iVar3 = *(int *)(param_1 + 0x10);
+  *(undefined ***)param_1 = &PTR_LAB_41cbd95c_1_41d648a4;
+  *(undefined4 *)(iVar3 + 0xc) = 0;
+  *(undefined4 *)(iVar3 + 0x20) = 0;
+  *(undefined4 *)(iVar3 + 0x28) = 0;
+  *(undefined4 *)(iVar3 + 0x30) = 0;
+  piVar2 = *(int **)(param_1 + 0xc);
+  piVar4 = piVar2 + 1;
+  DataMemoryBarrier(0x1b);
+  do {
+    ExclusiveAccess(piVar4);
+    iVar3 = *piVar4;
+    bVar1 = (bool)hasExclusiveAccess(piVar4);
+  } while (!bVar1);
+  *piVar4 = iVar3 + -1;
+  DataMemoryBarrier(0x1b);
+  if (iVar3 == 1) {
+    (**(code **)(*piVar2 + 4))();
+  }
+  std::moneypunct<wchar_t,false>::~moneypunct(param_1);
+  operator_delete(param_1);
+  return param_1;
+}

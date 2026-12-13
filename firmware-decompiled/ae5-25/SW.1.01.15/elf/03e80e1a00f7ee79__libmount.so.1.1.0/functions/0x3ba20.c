@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 ioctl、getpid 的调用。
+// 名称：FUN_0003ba20
+// 地址：0x3ba20
+// 组件：libmount.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+int FUN_0003ba20(undefined4 param_1)
+
+{
+  FILE *param0;
+  int iVar1;
+  __pid_t _Var2;
+  int *piVar3;
+
+  iVar1 = FUN_0003972c();
+  if (iVar1 < 0) {
+    iVar1 = -0x16;
+  }
+  else {
+    iVar1 = ioctl(iVar1,0x4c01,0);
+    param0 = stderr;
+    if (iVar1 < 0) {
+      if ((int)(DAT_00058af4 << 0x1d) < 0) {
+        _Var2 = getpid();
+        fprintf(param0,"%d: %s: %8s: ",_Var2,"loopdev","CXT");
+        FUN_00038f9c(param_1,"LOOP_CLR_FD failed: %m");
+      }
+      piVar3 = __errno_location();
+      return -*piVar3;
+    }
+    iVar1 = 0;
+    if ((DAT_00058af4 & 4) != 0) {
+      _Var2 = getpid();
+      fprintf(param0,"%d: %s: %8s: ",_Var2,"loopdev","CXT");
+      FUN_00038f9c(param_1,"device removed");
+      return 0;
+    }
+  }
+  return iVar1;
+}

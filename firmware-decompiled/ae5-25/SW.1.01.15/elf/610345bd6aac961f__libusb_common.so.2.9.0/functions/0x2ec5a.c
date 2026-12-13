@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 android::RefBase::weakref_type::decWeak 的调用。
+// 名称：do_destroy
+// 地址：0x2ec5a
+// 组件：libusb_common.so.2.9.0
+// 反编译器：Ghidra 12.2
+
+/* android::SortedVector<android::wp<usb::UsbHostNotifierItf> >::do_destroy(void*, unsigned int)
+   const */
+
+SortedVector<android::wp<usb::UsbHostNotifierItf>> * __thiscall
+android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_destroy
+          (SortedVector<android::wp<usb::UsbHostNotifierItf>> *this,void *param_1,uint param_2)
+
+{
+  bool bVar1;
+
+  while (bVar1 = param_2 != 0, param_2 = param_2 - 1, bVar1) {
+    if (*(int *)param_1 != 0) {
+      this = (SortedVector<android::wp<usb::UsbHostNotifierItf>> *)
+             android::RefBase::weakref_type::decWeak(*(void **)((int)param_1 + 4));
+    }
+    param_1 = (void *)((int)param_1 + 8);
+  }
+  return this;
+}

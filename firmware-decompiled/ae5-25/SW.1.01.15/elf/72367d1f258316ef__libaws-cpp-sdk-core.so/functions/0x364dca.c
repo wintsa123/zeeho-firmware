@@ -1,0 +1,17 @@
+// 功能：析构 pair 对象。
+// 名称：~pair
+// 地址：0x364dca
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* std::pair<std::__cxx11::string const, Aws::Utils::Event::EventHeaderValue>::~pair() */
+
+pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue> * __thiscall
+std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>::~pair
+          (pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue> *this)
+
+{
+  Aws::Utils::Event::EventHeaderValue::~EventHeaderValue((EventHeaderValue *)(this + 0x18));
+  std::__cxx11::string::~string((string *)this);
+  return this;
+}

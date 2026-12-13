@@ -1,0 +1,52 @@
+// 功能：功能未能确认；可见对 QRinput_estimateBitsModeNum、QRinput_estimateBitsModeAn 的调用。
+// 名称：FUN_41ea8da4
+// 地址：0x41ea8da4
+// 组件：libcomviews.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+int FUN_41ea8da4(undefined4 *param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+
+  if (param_2 == 0) {
+    param_2 = 1;
+  }
+  switch(*param_1) {
+  case 0:
+    iVar2 = QRinput_estimateBitsModeNum(param_1[1]);
+    break;
+  case 1:
+    iVar2 = QRinput_estimateBitsModeAn(param_1[1]);
+    break;
+  case 2:
+    iVar2 = QRinput_estimateBitsMode8(param_1[1]);
+    break;
+  case 3:
+    iVar2 = QRinput_estimateBitsModeKanji(param_1[1]);
+    break;
+  case 4:
+    return 0x14;
+  case 5:
+    iVar2 = QRinput_estimateBitsModeECI(param_1[2]);
+    break;
+  case 6:
+    return 4;
+  case 7:
+    return 0xc;
+  default:
+    return 0;
+  }
+  if (param_3 == 0) {
+    uVar3 = QRspec_lengthIndicator(*param_1,param_2);
+    iVar1 = __aeabi_idiv(param_1[1] + (1 << (uVar3 & 0xff)) + -1);
+    iVar1 = (uVar3 + 4) * iVar1;
+  }
+  else {
+    iVar1 = QRspec_lengthIndicator(*param_1,param_2);
+    iVar1 = iVar1 + param_2 + -1;
+  }
+  return iVar1 + iVar2;
+}

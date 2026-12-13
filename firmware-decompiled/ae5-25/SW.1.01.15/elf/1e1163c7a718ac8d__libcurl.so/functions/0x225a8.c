@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见创建线程的操作。
+// 名称：FUN_000225a8
+// 地址：0x225a8
+// 组件：libcurl.so
+// 反编译器：Ghidra 12.2
+
+pthread_t * FUN_000225a8(undefined4 param_1,undefined4 param_2)
+
+{
+  pthread_t *__newthread;
+  undefined4 *__arg;
+  int iVar1;
+
+  __newthread = (pthread_t *)(*DAT_00075870)(4);
+  __arg = (undefined4 *)(*DAT_00075870)(8);
+  if (__arg != (undefined4 *)0x0 && __newthread != (pthread_t *)0x0) {
+    *__arg = param_1;
+    __arg[1] = param_2;
+    iVar1 = pthread_create(__newthread,(pthread_attr_t *)0x0,(__start_routine *)&LAB_00022584_1,
+                           __arg);
+    if (iVar1 == 0) {
+      return __newthread;
+    }
+  }
+  (*DAT_00075874)(__newthread);
+  (*DAT_00075874)(__arg);
+  return (pthread_t *)0x0;
+}

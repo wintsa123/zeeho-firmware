@@ -1,0 +1,57 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：FUN_00063988
+// 地址：0x63988
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00063988(undefined4 param_1,undefined4 param_2,void *param_3,size_t *param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  char *pcVar5;
+  void *__src;
+  size_t __n;
+  undefined4 uVar6;
+  size_t *psVar7;
+
+  uVar6 = 0;
+  *param_4 = 0;
+  psVar7 = param_4;
+  uVar1 = FUN_00076698();
+  iVar2 = FUN_00075ef8(uVar1,param_1);
+  if (iVar2 == 0) {
+    FUN_000337a0(5,"DPP: crypto_ecdh_init2() failed");
+    return 0xffffffff;
+  }
+  iVar3 = FUN_000763b0(param_2,0);
+  if (iVar3 == 0) {
+    FUN_000337a0(5,"DPP: crypto_ec_key_get_pubkey_point() failed");
+    iVar4 = 0;
+  }
+  else {
+    iVar4 = FUN_00075bfc(iVar2,1,*(undefined4 *)(iVar3 + 8),*(undefined4 *)(iVar3 + 4),psVar7);
+    if (iVar4 == 0) {
+      pcVar5 = "DPP: crypto_ecdh_set_peerkey() failed";
+    }
+    else {
+      __n = *(size_t *)(iVar4 + 4);
+      if (__n < 0x43) {
+        __src = *(void **)(iVar4 + 8);
+        *param_4 = __n;
+        memcpy(param_3,__src,__n);
+        goto LAB_000639d2;
+      }
+      pcVar5 = "DPP: ECDH secret longer than expected";
+    }
+    FUN_000337a0(5,pcVar5);
+  }
+  uVar6 = 0xffffffff;
+LAB_000639d2:
+  FUN_00033dca(iVar4);
+  FUN_00033dac(iVar3);
+  FUN_00075e04(iVar2);
+  return uVar6;
+}

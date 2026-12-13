@@ -1,0 +1,119 @@
+[
+  {
+    "address": "0x22000",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2200c",
+    "name": "puts",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::puts",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22010",
+    "name": "abort",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::abort",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22014",
+    "name": "nl_cli_alloc_socket",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nl_cli_alloc_socket",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22018",
+    "name": "getopt_long",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getopt_long",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2201c",
+    "name": "nl_cli_parse_dumptype",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nl_cli_parse_dumptype",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22020",
+    "name": "nl_cli_connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nl_cli_connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22024",
+    "name": "exit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::exit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22028",
+    "name": "__libc_start_main",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__libc_start_main",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2202c",
+    "name": "nl_cli_alloc_cache",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nl_cli_alloc_cache",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22030",
+    "name": "nl_cli_print_version",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nl_cli_print_version",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22034",
+    "name": "nl_cache_dump",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nl_cache_dump",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x22038",
+    "name": "genl_ctrl_alloc_cache",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::genl_ctrl_alloc_cache",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见调用方 QBezier::addToPolygon。
+// 名称：FUN_41b56f48
+// 地址：0x41b56f48
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41b56f48(int *param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  undefined4 *puVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  uint *puVar9;
+
+  puVar9 = (uint *)*param_1;
+  uVar8 = *param_2;
+  uVar7 = param_2[1];
+  uVar3 = puVar9[2] & 0x7fffffff;
+  uVar1 = puVar9[1] + 1;
+  if (*puVar9 < 2) {
+    if (uVar1 <= uVar3) goto LAB_41b56f66;
+    uVar6 = 8;
+  }
+  else if (uVar3 < uVar1) {
+    uVar6 = 8;
+  }
+  else {
+    uVar6 = 0;
+  }
+  if (uVar3 < uVar1) {
+    uVar3 = uVar1;
+  }
+  FUN_41b22b20(param_1,puVar9[1],uVar3,uVar6,param_4);
+LAB_41b56f66:
+  iVar4 = *param_1;
+  iVar2 = *(int *)(iVar4 + 4);
+  puVar5 = (undefined4 *)(*(int *)(iVar4 + 0xc) + iVar2 * 8 + iVar4);
+  *puVar5 = uVar8;
+  puVar5[1] = uVar7;
+  *(int *)(iVar4 + 4) = iVar2 + 1;
+  return;
+}

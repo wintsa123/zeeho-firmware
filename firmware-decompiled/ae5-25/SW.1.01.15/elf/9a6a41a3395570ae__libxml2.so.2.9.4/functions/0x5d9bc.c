@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：htmlEntityValueLookup
+// 地址：0x5d9bc
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+undefined * htmlEntityValueLookup(uint param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint *puVar3;
+
+  iVar2 = 0;
+  uVar1 = 0x22;
+  puVar3 = &DAT_000f3c4c;
+  while (uVar1 < param_1) {
+    iVar2 = iVar2 + 1;
+    if (iVar2 == 0xfd) {
+      return (undefined *)0x0;
+    }
+    uVar1 = *puVar3;
+    puVar3 = puVar3 + 3;
+  }
+  if (param_1 < uVar1) {
+    return (undefined *)0x0;
+  }
+  return &DAT_000f3c40 + iVar2 * 0xc;
+}

@@ -1,0 +1,34 @@
+// 功能：功能未能确认；检查条件 param_1 == 1。
+// 名称：FUN_ram_02e4b40c
+// 地址：0x2e4b40c
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02e4b40c(int param_1,undefined2 *param_2)
+
+{
+  undefined2 uVar1;
+  undefined4 uVar2;
+  int unaff_gp;
+
+  FUN_ram_02d1adfc(*(undefined4 *)(unaff_gp + 0x1088),0xffffffff);
+  if (param_1 == 1) {
+    uVar2 = 0xe9;
+  }
+  else if (param_1 == 0) {
+    uVar2 = 0xe8;
+  }
+  else {
+    if (param_1 != 2) {
+      FUN_ram_02e6869e("[%s]%s:w:",&DAT_ram_02e77010,"AUD_HW_GetSignalEnergy");
+      FUN_ram_02e6869e("invalid hw type id, cannot get hw energy\n");
+      FUN_ram_02d1adb8(*(undefined4 *)(unaff_gp + 0x1088));
+      return 0xfffffff8;
+    }
+    uVar2 = 0xea;
+  }
+  uVar1 = FUN_ram_02e5e4a0(uVar2);
+  *param_2 = uVar1;
+  FUN_ram_02d1adb8(*(undefined4 *)(unaff_gp + 0x1088));
+  return 0;
+}

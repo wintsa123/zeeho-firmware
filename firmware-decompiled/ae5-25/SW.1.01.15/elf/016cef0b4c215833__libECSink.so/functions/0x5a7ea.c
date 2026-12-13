@@ -1,0 +1,22 @@
+// 功能：构造 __shared_ptr 对象。
+// 名称：__shared_ptr<AudioSessionECReport,void>
+// 地址：0x5a7ea
+// 组件：libECSink.so
+// 反编译器：Ghidra 12.2
+
+/* std::__shared_ptr<ECReportEvent, (__gnu_cxx::_Lock_policy)2>::__shared_ptr<AudioSessionECReport,
+   void>(AudioSessionECReport*) */
+
+__shared_ptr<ECReportEvent,(__gnu_cxx::_Lock_policy)2> * __thiscall
+std::__shared_ptr<ECReportEvent,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<AudioSessionECReport,void>
+          (__shared_ptr<ECReportEvent,(__gnu_cxx::_Lock_policy)2> *this,
+          AudioSessionECReport *param_1)
+
+{
+  *(AudioSessionECReport **)this = param_1;
+  __shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<AudioSessionECReport*>
+            (this + 4,param_1);
+  _M_enable_shared_from_this_with<AudioSessionECReport,AudioSessionECReport>
+            ((AudioSessionECReport *)this);
+  return this;
+}

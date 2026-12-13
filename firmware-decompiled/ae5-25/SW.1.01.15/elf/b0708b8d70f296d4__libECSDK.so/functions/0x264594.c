@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见对 strerror、std::__throw_logic_error 的调用。
+// 名称：FUN_00264594
+// 地址：0x264594
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+string * FUN_00264594(string *param_1,undefined4 param_2,int param_3)
+
+{
+  string *__s;
+  size_t __n;
+  string *__dest;
+  size_t local_1c [2];
+
+  __dest = param_1 + 8;
+  __s = (string *)strerror(param_3);
+  *(string **)param_1 = __dest;
+  if (__s == (string *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    std::__throw_logic_error("basic_string::_M_construct null not valid");
+  }
+  __n = strlen((char *)__s);
+  local_1c[0] = __n;
+  if (__n < 0x10) {
+    if (__n == 1) {
+      param_1[8] = *__s;
+      goto LAB_002645be;
+    }
+    if (__n == 0) goto LAB_002645be;
+  }
+  else {
+    __dest = (string *)std::__cxx11::string::_M_create(param_1,local_1c,0);
+    *(string **)param_1 = __dest;
+    *(size_t *)(param_1 + 8) = local_1c[0];
+  }
+  memcpy(__dest,__s,__n);
+  __dest = *(string **)param_1;
+LAB_002645be:
+  *(size_t *)(param_1 + 4) = local_1c[0];
+  __dest[local_1c[0]] = (string)0x0;
+  return param_1;
+}

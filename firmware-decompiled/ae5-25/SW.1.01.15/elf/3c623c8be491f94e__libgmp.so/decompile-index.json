@@ -1,0 +1,104 @@
+{
+  "target_sha256": "3c623c8be491f94ef77f136d0250058b0397fd63ba6619ef6cb4ffc3156c13db",
+  "input_sha256": "3c623c8be491f94ef77f136d0250058b0397fd63ba6619ef6cb4ffc3156c13db",
+  "component": "libgmp.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 9,
+    "external": 6,
+    "entries": 15,
+    "functions": 9,
+    "unconfirmed": 3,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "a705372d2af1815e88f2e1c4027ee737e91ccd394260cf6ac0d3fc49db810fac",
+  "functions": [
+    {
+      "address": "0x104c4",
+      "name": "_init",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x104c4.c",
+      "sha256": "ad68e6d8e3a75474d7f70039c28cc746b4318a533c465684b434d0f9c36740ac",
+      "status": "written"
+    },
+    {
+      "address": "0x104f0",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x104f0.c",
+      "sha256": "35e7e6dbe25f5ee69847627e676b21484ade0c5894734d38a85d814f5f314fd9",
+      "status": "written"
+    },
+    {
+      "address": "0x104fc",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x104fc.c",
+      "sha256": "655ef9890eeb63d814f2004f4f2fa3ac880dd0001cdbe90423b3f622c7dcf98e",
+      "status": "written"
+    },
+    {
+      "address": "0x10520",
+      "name": "FUN_00010520",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10520.c",
+      "sha256": "cf4d4f38c9eacc16959b29167a151e6e185c2537acdd7fdcb68239db5bc35726",
+      "status": "written"
+    },
+    {
+      "address": "0x105d0",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x105d0.c",
+      "sha256": "999890ae6894ab7356ddb2d6c373f99f77c6ee0c6d5da36a9bf56cd69bb8b18a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10638",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10638.c",
+      "sha256": "5d7b4e87f131ce84e512461684203383ea86557355900979b288c722c4125dec",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10680",
+      "name": "v_check",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10680.c",
+      "sha256": "0ce9eebdfbc164aaf60dd8a3ebbb45c9d24507aea49a5038e224140e4e170d4f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10690",
+      "name": "bind_engine",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10690.c",
+      "sha256": "c9d68b6dd9dc2cd88077cc2eb3ce98a462e8c7fe920da041b4e8101f62b605ba",
+      "status": "written"
+    },
+    {
+      "address": "0x10698",
+      "name": "_fini",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x10698.c",
+      "sha256": "7655aafb4047137e389be9860b5b1b65cafc4e5fa45cbbcbfc87bd6e6955a502",
+      "status": "written"
+    }
+  ]
+}

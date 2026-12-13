@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 base 的调用。
+// 名称：operator-
+// 地址：0x2e7376
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* __gnu_cxx::__normal_iterator<Aws::S3::Model::MultipartUpload*,
+   std::vector<Aws::S3::Model::MultipartUpload, std::allocator<Aws::S3::Model::MultipartUpload> >
+   >::difference_type
+   __gnu_cxx::TEMPNAMEPLACEHOLDERVALUE(__gnu_cxx::__normal_iterator<Aws::S3::Model::MultipartUpload*,
+   std::vector<Aws::S3::Model::MultipartUpload, std::allocator<Aws::S3::Model::MultipartUpload> > >
+   const&, __gnu_cxx::__normal_iterator<Aws::S3::Model::MultipartUpload*,
+   std::vector<Aws::S3::Model::MultipartUpload, std::allocator<Aws::S3::Model::MultipartUpload> > >
+   const&) */
+
+int __gnu_cxx::operator-(__normal_iterator *param_1,__normal_iterator *param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+
+  piVar1 = (int *)__normal_iterator<Aws::S3::Model::MultipartUpload*,std::vector<Aws::S3::Model::MultipartUpload,std::allocator<Aws::S3::Model::MultipartUpload>>>
+                  ::base((__normal_iterator<Aws::S3::Model::MultipartUpload*,std::vector<Aws::S3::Model::MultipartUpload,std::allocator<Aws::S3::Model::MultipartUpload>>>
+                          *)param_1);
+  iVar2 = *piVar1;
+  piVar1 = (int *)__normal_iterator<Aws::S3::Model::MultipartUpload*,std::vector<Aws::S3::Model::MultipartUpload,std::allocator<Aws::S3::Model::MultipartUpload>>>
+                  ::base((__normal_iterator<Aws::S3::Model::MultipartUpload*,std::vector<Aws::S3::Model::MultipartUpload,std::allocator<Aws::S3::Model::MultipartUpload>>>
+                          *)param_2);
+  return (iVar2 - *piVar1 >> 3) * 0x684bda13;
+}

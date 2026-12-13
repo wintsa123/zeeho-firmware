@@ -1,0 +1,317 @@
+[
+  {
+    "address": "0x25000",
+    "name": "FT_Set_Transform",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_Set_Transform",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25004",
+    "name": "dfb_surface_lock_buffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_surface_lock_buffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25008",
+    "name": "FT_Set_Char_Size",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_Set_Char_Size",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2500c",
+    "name": "FT_Select_Charmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_Select_Charmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25010",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25014",
+    "name": "FT_Load_Glyph",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_Load_Glyph",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25018",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2501c",
+    "name": "FT_Done_FreeType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_Done_FreeType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25020",
+    "name": "dfb_surface_unlock_buffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_surface_unlock_buffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25024",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25028",
+    "name": "direct_messages_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_messages_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2502c",
+    "name": "direct_messages_derror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_messages_derror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25030",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25034",
+    "name": "DirectUnregisterInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DirectUnregisterInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25038",
+    "name": "IDirectFBFont_Destruct",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IDirectFBFont_Destruct",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2503c",
+    "name": "pthread_mutex_unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25040",
+    "name": "pthread_mutex_lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25044",
+    "name": "FT_Get_Kerning",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_Get_Kerning",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25048",
+    "name": "dfb_font_register_encoding",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_font_register_encoding",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2504c",
+    "name": "FT_Init_FreeType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_Init_FreeType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25050",
+    "name": "raise",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::raise",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25054",
+    "name": "direct_calloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_calloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25058",
+    "name": "sincosf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sincosf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2505c",
+    "name": "direct_messages_warn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_messages_warn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25064",
+    "name": "FT_New_Memory_Face",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_New_Memory_Face",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25068",
+    "name": "IDirectFBFont_Construct",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IDirectFBFont_Construct",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2506c",
+    "name": "DirectRegisterInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DirectRegisterInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25070",
+    "name": "dfb_font_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_font_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25074",
+    "name": "FT_Get_Char_Index",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_Get_Char_Index",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2507c",
+    "name": "FT_Done_Face",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_Done_Face",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25080",
+    "name": "direct_messages_unimplemented",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_messages_unimplemented",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25088",
+    "name": "FT_Render_Glyph",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::FT_Render_Glyph",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2508c",
+    "name": "__aeabi_unwind_cpp_pr1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25090",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25094",
+    "name": "direct_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_free",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

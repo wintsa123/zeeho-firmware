@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 phydm_set_kfree_to_rf_8814a、phydm_set_kfree_to_rf_8821c 的调用。
+// 名称：phydm_set_kfree_to_rf
+// 地址：0xf62d8
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_set_kfree_to_rf(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  if ((*(uint *)(param_1 + 0x50) & 0x20) != 0) {
+    phydm_set_kfree_to_rf_8814a();
+  }
+  if ((*(uint *)(param_1 + 0x50) & 0x2000) != 0) {
+    if (**(char **)(param_1 + 0xbc) == '\0') {
+      phydm_set_kfree_to_rf_8821c(param_1,param_2,1,param_3);
+    }
+    else {
+      phydm_set_kfree_to_rf_8821c(param_1,param_2,0,param_3);
+    }
+  }
+  if ((*(uint *)(param_1 + 0x50) & 0x80) != 0) {
+    phydm_set_kfree_to_rf_8822b(param_1,param_2,param_3);
+  }
+  if ((*(uint *)(param_1 + 0x50) & 0x10000) != 0) {
+    phydm_set_kfree_to_rf_8710b(param_1,param_2,param_3);
+  }
+  if ((*(uint *)(param_1 + 0x50) & 0x8000) != 0) {
+    phydm_set_kfree_to_rf_8198f(param_1,param_2,param_3);
+  }
+  return;
+}

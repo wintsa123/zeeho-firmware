@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：DVD_Get_SubpictureStreamAttribute
+// 地址：0x3734e
+// 组件：libdiscplayer_service.so
+// 反编译器：Ghidra 12.2
+
+/* spdiscplayer::DiscPlayer::DVD_Get_SubpictureStreamAttribute(unsigned int,
+   spdiscplayer::DVDIF_SubPicture_Stream_Attribute_*) */
+
+void __thiscall
+spdiscplayer::DiscPlayer::DVD_Get_SubpictureStreamAttribute
+          (DiscPlayer *this,uint param_1,DVDIF_SubPicture_Stream_Attribute_ *param_2)
+
+{
+  (*(code *)&LAB_000298ec)(param_1,param_2);
+  return;
+}

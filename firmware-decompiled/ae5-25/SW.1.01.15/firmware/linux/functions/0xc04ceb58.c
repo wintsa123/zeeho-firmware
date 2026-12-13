@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 kernfs_create_empty_dir、sysfs_warn_dup 的调用。
+// 名称：sysfs_create_mount_point
+// 地址：0xc04ceb58
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+uint sysfs_create_mount_point(int param_1,undefined4 param_2)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+
+  uVar2 = *(undefined4 *)(param_1 + 0x18);
+  uVar1 = kernfs_create_empty_dir(uVar2);
+  if (uVar1 < 0xfffff001) {
+    uVar1 = 0;
+  }
+  else if (uVar1 == 0xffffffef) {
+    sysfs_warn_dup(uVar2,param_2);
+  }
+  return uVar1;
+}

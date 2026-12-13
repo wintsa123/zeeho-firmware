@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 名称：FUN_410111f0
+// 地址：0x410111f0
+// 组件：ld-2.30.so
+// 反编译器：Ghidra 12.2
+
+uint FUN_410111f0(uint param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+
+  if (((DAT_41029938 == 0) || (DAT_41029918 != 0)) && (iVar2 = FUN_41011198(0), iVar2 < 0)) {
+    return 0xffffffff;
+  }
+  uVar1 = DAT_41029938;
+  if (param_1 == 0) {
+    return DAT_41029938;
+  }
+  if ((int)param_1 < 1) {
+    if (DAT_41029938 < -param_1) {
+      DAT_41029954 = 0xc;
+      return 0xffffffff;
+    }
+  }
+  else if (CARRY4(DAT_41029938,param_1)) {
+    DAT_41029954 = 0xc;
+    return 0xffffffff;
+  }
+  iVar2 = FUN_41011198(DAT_41029938 + param_1);
+  if (iVar2 < 0) {
+    return 0xffffffff;
+  }
+  return uVar1;
+}

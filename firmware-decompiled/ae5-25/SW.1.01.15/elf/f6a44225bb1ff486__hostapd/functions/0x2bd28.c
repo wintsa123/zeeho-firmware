@@ -1,0 +1,30 @@
+// 功能：功能未能确认；函数体调用了 FUN_0003380c、FUN_0002ef34。
+// 名称：FUN_0002bd28
+// 地址：0x2bd28
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+int FUN_0002bd28(int *param_1,undefined4 param_2,uint param_3,undefined4 param_4,undefined4 param_5)
+
+{
+  int iVar1;
+
+  if (((param_1 == (int *)0x0) || (param_1[0xa5] != 2)) || (*(int *)(*param_1 + 0x84) != 0)) {
+    iVar1 = -1;
+  }
+  else {
+    if ((param_1[0xa7] & 0x12a0000U) == 0) {
+      if (0x1f < param_3) {
+        param_3 = 0x20;
+      }
+    }
+    else if (0x2f < param_3) {
+      param_3 = 0x30;
+    }
+    FUN_0003380c(2,"RSN: Cache PMK",param_2,param_3);
+    iVar1 = FUN_0002ef34(*(undefined4 *)(*param_1 + 0x620),param_2,param_3,0,param_1 + 0x3d,
+                         param_1[0x7d],*param_1 + 0x618,param_1 + 2,param_4,param_5,param_1[0xa7]);
+    iVar1 = -(uint)(iVar1 == 0);
+  }
+  return iVar1;
+}

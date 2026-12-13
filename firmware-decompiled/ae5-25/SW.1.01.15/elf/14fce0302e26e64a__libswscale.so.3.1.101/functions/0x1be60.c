@@ -1,0 +1,45 @@
+// 功能：功能未能确认；检查条件 param_2 < 1。
+// 名称：FUN_0001be60
+// 地址：0x1be60
+// 组件：libswscale.so.3.1.101
+// 反编译器：Ghidra 12.2
+
+void FUN_0001be60(int param_1,int param_2,int *param_3,int param_4,int param_5)
+
+{
+  int *piVar2;
+  int *piVar1;
+  ushort uVar3;
+  int iVar4;
+  int iVar5;
+  short *psVar6;
+
+  if (0 < param_5) {
+    iVar5 = 0;
+    do {
+      if (param_2 < 1) {
+        uVar3 = 0;
+      }
+      else {
+        psVar6 = (short *)(param_1 + -2);
+        iVar4 = 0x20000;
+        piVar1 = param_3;
+        do {
+          piVar2 = piVar1 + 1;
+          psVar6 = psVar6 + 1;
+          iVar4 = (int)*(short *)(*piVar1 + iVar5) * (int)*psVar6 + iVar4;
+          piVar1 = piVar2;
+        } while (piVar2 != param_3 + param_2);
+        if ((iVar4 >> 0x12 & 0xfffffe00U) == 0) {
+          uVar3 = (ushort)(iVar4 >> 0x12);
+        }
+        else {
+          uVar3 = (ushort)(-(iVar4 >> 0x12) >> 0x1f) & 0x1ff;
+        }
+      }
+      *(ushort *)(param_4 + iVar5) = uVar3;
+      iVar5 = iVar5 + 2;
+    } while (param_5 * 2 != iVar5);
+  }
+  return;
+}

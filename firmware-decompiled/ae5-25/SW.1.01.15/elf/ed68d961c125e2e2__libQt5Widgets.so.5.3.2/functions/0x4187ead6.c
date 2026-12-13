@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 QListData::detach_grow、QListData::dispose 的调用。
+// 名称：FUN_4187ead6
+// 地址：0x4187ead6
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_4187ead6(int *param_1,int param_2,int param_3)
+
+{
+  Data *pDVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int *piVar5;
+  int local_1c;
+  int iStack_18;
+
+  iVar4 = *param_1 + 0x10 + *(int *)(*param_1 + 8) * 4;
+  piVar5 = param_1;
+  local_1c = param_2;
+  iStack_18 = param_3;
+  pDVar1 = (Data *)QListData::detach_grow(param_1,(int)&local_1c);
+  iVar3 = *param_1 + 0x10;
+  iVar2 = *(int *)(*param_1 + 8);
+  FUN_4187e0cc(iVar3 + iVar2 * 4,iVar3 + (local_1c + iVar2) * 4,iVar4,iVar3,piVar5);
+  iVar2 = *param_1;
+  FUN_4187e0cc(iVar2 + 0x10 + (param_3 + local_1c + *(int *)(iVar2 + 8)) * 4,
+               iVar2 + 0x10 + *(int *)(iVar2 + 0xc) * 4,iVar4 + local_1c * 4);
+  iVar2 = FUN_4186e0b6(pDVar1);
+  if (iVar2 == 0) {
+    QListData::dispose(pDVar1);
+  }
+  return *param_1 + 0x10 + (local_1c + *(int *)(*param_1 + 8)) * 4;
+}

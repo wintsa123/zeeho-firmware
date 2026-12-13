@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 printk、_rtw_zmalloc 的调用。
+// 名称：bcn_control_cmd
+// 地址：0x11c68
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined1 bcn_control_cmd(int param_1,int param_2)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  undefined1 *puVar3;
+  char *pcVar4;
+
+  if (3 < rtw_drv_log_level) {
+    pcVar4 = "resume";
+    if (param_2 == 0) {
+      pcVar4 = "stop";
+    }
+    printk("%s%sRTW: %s(%s) : %s beacon\n",&_LC0,&_LC0,"bcn_control_cmd",
+           *(undefined4 *)(param_1 + 0x463c),pcVar4);
+  }
+  iVar2 = _rtw_zmalloc(0x28);
+  if (iVar2 == 0) {
+    uVar1 = 0;
+  }
+  else {
+    puVar3 = (undefined1 *)_rtw_zmalloc(1);
+    if (puVar3 == (undefined1 *)0x0) {
+      _rtw_mfree(iVar2,0x28);
+      uVar1 = 0;
+    }
+    else {
+      *puVar3 = (char)param_2;
+      _rtw_init_listhead(iVar2 + 0x20);
+      *(undefined2 *)(iVar2 + 4) = 0x1a;
+      *(undefined1 **)(iVar2 + 8) = puVar3;
+      *(undefined4 *)(iVar2 + 0xc) = 1;
+      *(undefined4 *)(iVar2 + 0x10) = 0;
+      *(undefined4 *)(iVar2 + 0x14) = 0;
+      uVar1 = rtw_enqueue_cmd(param_1 + 0xf70,iVar2);
+    }
+  }
+  return uVar1;
+}

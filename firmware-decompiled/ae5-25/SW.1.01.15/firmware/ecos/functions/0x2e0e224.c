@@ -1,0 +1,43 @@
+// 功能：功能未能确认；调用 FUN_ram_02d1b476、FUN_ram_02e6869e。
+// 名称：FUN_ram_02e0e224
+// 地址：0x2e0e224
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_ram_02e0e224(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8,
+                undefined4 param_9,undefined4 param_10)
+
+{
+  undefined4 *puVar1;
+
+  puVar1 = (undefined4 *)FUN_ram_02d1b476(0x1e0);
+  if (puVar1 == (undefined4 *)0x0) {
+    FUN_ram_02e6869e("[%s], malloc fail\n","CT_APE_Initialize");
+    return 0xffffffff;
+  }
+  *param_1 = puVar1;
+  FUN_ram_02d10b6c(puVar1,0,0x1e0);
+  puVar1[0x20] = param_7;
+  *puVar1 = 0;
+  puVar1[0x31] = param_10;
+  puVar1[0x1d] = 0xffffffff;
+  puVar1[0x1e] = 0xffffffff;
+  puVar1[0x68] = 0;
+  puVar1[1] = param_2;
+  puVar1[2] = param_3;
+  puVar1[3] = param_4;
+  puVar1[4] = param_5;
+  puVar1[5] = param_6;
+  puVar1[8] = param_3;
+  puVar1[9] = param_4;
+  puVar1[0x14] = 0;
+  puVar1[0x15] = 0;
+  puVar1[0x69] = 0;
+  FUN_ram_02d87942(0);
+  puVar1[0x13] = 0x200;
+  puVar1[0x16] = 0xffff;
+  puVar1[0x12] = 0;
+  return 0;
+}

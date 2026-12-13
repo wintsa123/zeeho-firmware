@@ -1,0 +1,26 @@
+// 功能：功能未能确认；函数体调用了 FUN_0008451a。
+// 名称：FUN_00085478
+// 地址：0x85478
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00085478(int param_1,undefined4 *param_2)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+
+  puVar1 = (undefined4 *)FUN_0008451a();
+  uVar2 = 0;
+  if (puVar1 != (undefined4 *)0x0) {
+    if ((int)((uint)*(byte *)(param_1 + 0xe0) << 0x1c) < 0) {
+      uVar2 = puVar1[6];
+      *param_2 = puVar1[7];
+    }
+    else {
+      uVar2 = *puVar1;
+      *param_2 = puVar1[1];
+    }
+  }
+  return uVar2;
+}

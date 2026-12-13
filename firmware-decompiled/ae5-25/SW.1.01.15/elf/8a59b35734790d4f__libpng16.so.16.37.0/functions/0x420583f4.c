@@ -1,0 +1,62 @@
+// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 名称：png_get_cHRM
+// 地址：0x420583f4
+// 组件：libpng16.so.16.37.0
+// 反编译器：Ghidra 12.2
+
+ushort png_get_cHRM(int param_1,int param_2,double *param_3,double *param_4,double *param_5,
+                   double *param_6,double *param_7,double *param_8,double *param_9,double *param_10)
+
+{
+  ushort uVar1;
+  uint in_fpscr;
+  double dVar2;
+
+  uVar1 = 0;
+  if ((param_1 != 0 && param_2 != 0) &&
+     (uVar1 = *(ushort *)(param_2 + 0x72) & 2, (*(ushort *)(param_2 + 0x72) & 2) != 0)) {
+    if (param_3 != (double *)0x0) {
+      dVar2 = (double)VectorSignedToFloat(*(undefined4 *)(param_2 + 0x44),
+                                          (byte)(in_fpscr >> 0x16) & 3);
+      *param_3 = dVar2 * 1e-05;
+    }
+    if (param_4 != (double *)0x0) {
+      dVar2 = (double)VectorSignedToFloat(*(undefined4 *)(param_2 + 0x48),
+                                          (byte)(in_fpscr >> 0x16) & 3);
+      *param_4 = dVar2 * 1e-05;
+    }
+    if (param_5 != (double *)0x0) {
+      dVar2 = (double)VectorSignedToFloat(*(undefined4 *)(param_2 + 0x2c),
+                                          (byte)(in_fpscr >> 0x16) & 3);
+      *param_5 = dVar2 * 1e-05;
+    }
+    if (param_6 != (double *)0x0) {
+      dVar2 = (double)VectorSignedToFloat(*(undefined4 *)(param_2 + 0x30),
+                                          (byte)(in_fpscr >> 0x16) & 3);
+      *param_6 = dVar2 * 1e-05;
+    }
+    if (param_7 != (double *)0x0) {
+      dVar2 = (double)VectorSignedToFloat(*(undefined4 *)(param_2 + 0x34),
+                                          (byte)(in_fpscr >> 0x16) & 3);
+      *param_7 = dVar2 * 1e-05;
+    }
+    if (param_8 != (double *)0x0) {
+      dVar2 = (double)VectorSignedToFloat(*(undefined4 *)(param_2 + 0x38),
+                                          (byte)(in_fpscr >> 0x16) & 3);
+      *param_8 = dVar2 * 1e-05;
+    }
+    if (param_9 != (double *)0x0) {
+      dVar2 = (double)VectorSignedToFloat(*(undefined4 *)(param_2 + 0x3c),
+                                          (byte)(in_fpscr >> 0x16) & 3);
+      *param_9 = dVar2 * 1e-05;
+    }
+    uVar1 = 4;
+    if (param_10 != (double *)0x0) {
+      uVar1 = 4;
+      dVar2 = (double)VectorSignedToFloat(*(undefined4 *)(param_2 + 0x40),
+                                          (byte)(in_fpscr >> 0x16) & 3);
+      *param_10 = dVar2 * 1e-05;
+    }
+  }
+  return uVar1;
+}

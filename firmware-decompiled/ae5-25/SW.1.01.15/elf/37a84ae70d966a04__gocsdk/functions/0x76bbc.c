@@ -1,0 +1,150 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_00076bbc
+// 地址：0x76bbc
+// 组件：gocsdk
+// 反编译器：Ghidra 12.2
+
+void FUN_00076bbc(uint param_1,float *param_2,float *param_3)
+
+{
+  float *pfVar1;
+  float *pfVar2;
+  float *pfVar3;
+  float *pfVar4;
+  float *pfVar5;
+  float *pfVar6;
+  float *pfVar7;
+  uint uVar8;
+  float fVar9;
+  float fVar10;
+  float fVar11;
+  float fVar12;
+  float fVar13;
+  float fVar14;
+  float fVar15;
+  float fVar16;
+  float fVar17;
+  float fVar18;
+  float fVar19;
+  float fVar20;
+  float fVar21;
+  float fVar22;
+  float fVar23;
+  float fVar24;
+  float fVar25;
+
+  fVar23 = param_2[5] + param_2[7];
+  fVar24 = param_2[4] + param_2[6];
+  fVar9 = *param_2 + param_2[2];
+  fVar10 = param_2[1] + param_2[3];
+  fVar16 = *param_2 - param_2[2];
+  fVar14 = param_2[4] - param_2[6];
+  fVar17 = param_2[1] - param_2[3];
+  fVar11 = param_2[5] - param_2[7];
+  fVar21 = param_2[8] - param_2[10];
+  fVar19 = param_2[0xc] - param_2[0xe];
+  fVar22 = param_2[9] - param_2[0xb];
+  fVar13 = param_2[0xd] - param_2[0xf];
+  fVar15 = fVar21 - fVar13;
+  fVar12 = fVar22 + fVar19;
+  fVar13 = fVar13 + fVar21;
+  fVar19 = fVar19 - fVar22;
+  param_2[7] = fVar17 - fVar14;
+  fVar18 = param_2[8] + param_2[10];
+  fVar21 = param_2[0xc] + param_2[0xe];
+  fVar22 = param_2[9] + param_2[0xb];
+  fVar20 = param_2[0xd] + param_2[0xf];
+  *param_2 = fVar9 + fVar24;
+  param_2[4] = fVar9 - fVar24;
+  param_2[1] = fVar10 + fVar23;
+  param_2[5] = fVar10 - fVar23;
+  param_2[2] = fVar16 - fVar11;
+  param_2[6] = fVar16 + fVar11;
+  param_2[3] = fVar17 + fVar14;
+  fVar9 = param_3[2];
+  param_2[8] = fVar18 + fVar21;
+  param_2[0xd] = fVar18 - fVar21;
+  param_2[9] = fVar22 + fVar20;
+  param_2[0xc] = fVar20 - fVar22;
+  param_2[10] = (fVar15 - fVar12) * fVar9;
+  param_2[0xb] = (fVar15 + fVar12) * fVar9;
+  param_2[0xe] = (fVar19 - fVar13) * fVar9;
+  param_2[0xf] = (fVar19 + fVar13) * fVar9;
+  if (0x10 < param_1) {
+    uVar8 = 0x10;
+    pfVar1 = param_2;
+    pfVar2 = param_2 + 0x16;
+    pfVar3 = param_2 + 0x14;
+    pfVar4 = param_2 + 0x13;
+    pfVar5 = param_2 + 0x11;
+    pfVar6 = param_2 + 0x12;
+    pfVar7 = param_3;
+    do {
+      param_2 = param_2 + 0x10;
+      uVar8 = uVar8 + 0x10;
+      fVar10 = *pfVar3 + *pfVar2;
+      fVar11 = pfVar1[0x15] + pfVar1[0x17];
+      fVar9 = *pfVar3 - *pfVar2;
+      fVar14 = *pfVar5 + *pfVar4;
+      fVar16 = param_3[3];
+      fVar18 = pfVar7[5];
+      fVar22 = *pfVar5 - *pfVar4;
+      fVar24 = fVar14 - fVar11;
+      fVar13 = *param_2 + *pfVar6;
+      fVar12 = pfVar7[4];
+      fVar17 = *param_2 - *pfVar6;
+      fVar21 = pfVar1[0x15] - pfVar1[0x17];
+      fVar19 = fVar22 + fVar9;
+      fVar22 = fVar22 - fVar9;
+      fVar25 = fVar13 - fVar10;
+      fVar20 = param_3[2];
+      fVar15 = fVar12 * (fVar16 + fVar16) - fVar18;
+      fVar23 = fVar17 - fVar21;
+      fVar9 = fVar12 - (fVar16 + fVar16) * fVar18;
+      *param_2 = fVar13 + fVar10;
+      fVar17 = fVar17 + fVar21;
+      *pfVar5 = fVar14 + fVar11;
+      *pfVar3 = fVar20 * fVar25 - fVar16 * fVar24;
+      pfVar1[0x15] = fVar16 * fVar25 + fVar20 * fVar24;
+      *pfVar6 = fVar12 * fVar23 - fVar18 * fVar19;
+      *pfVar4 = fVar18 * fVar23 + fVar12 * fVar19;
+      *pfVar2 = fVar9 * fVar17 - fVar15 * fVar22;
+      pfVar1[0x17] = fVar15 * fVar17 + fVar9 * fVar22;
+      fVar13 = pfVar1[0x19] + pfVar1[0x1b];
+      fVar22 = pfVar1[0x19] - pfVar1[0x1b];
+      fVar12 = pfVar7[6];
+      fVar11 = pfVar1[0x1c] + pfVar1[0x1e];
+      fVar9 = pfVar1[0x1c] - pfVar1[0x1e];
+      fVar19 = pfVar7[7];
+      fVar25 = fVar22 + fVar9;
+      fVar22 = fVar22 - fVar9;
+      fVar10 = pfVar1[0x1d] + pfVar1[0x1f];
+      fVar15 = pfVar1[0x1d] - pfVar1[0x1f];
+      fVar14 = pfVar1[0x18] + pfVar1[0x1a];
+      fVar21 = pfVar1[0x18] - pfVar1[0x1a];
+      fVar18 = fVar12 - (fVar20 + fVar20) * fVar19;
+      fVar17 = fVar12 * (fVar20 + fVar20) - fVar19;
+      fVar9 = fVar21 - fVar15;
+      fVar23 = fVar13 - fVar10;
+      fVar24 = fVar14 - fVar11;
+      fVar21 = fVar21 + fVar15;
+      pfVar1[0x19] = fVar13 + fVar10;
+      pfVar1[0x1c] = -fVar16 * fVar24 - fVar20 * fVar23;
+      pfVar1[0x18] = fVar14 + fVar11;
+      pfVar1[0x1d] = fVar20 * fVar24 + fVar23 * -fVar16;
+      pfVar1[0x1a] = fVar12 * fVar9 - fVar19 * fVar25;
+      pfVar1[0x1b] = fVar19 * fVar9 + fVar12 * fVar25;
+      pfVar1[0x1e] = fVar18 * fVar21 - fVar17 * fVar22;
+      pfVar1[0x1f] = fVar17 * fVar21 + fVar18 * fVar22;
+      param_3 = param_3 + 2;
+      pfVar1 = pfVar1 + 0x10;
+      pfVar2 = pfVar2 + 0x10;
+      pfVar3 = pfVar3 + 0x10;
+      pfVar4 = pfVar4 + 0x10;
+      pfVar5 = pfVar5 + 0x10;
+      pfVar6 = pfVar6 + 0x10;
+      pfVar7 = pfVar7 + 4;
+    } while (uVar8 < param_1);
+  }
+  return;
+}

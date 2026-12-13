@@ -1,0 +1,18 @@
+// 功能：功能未能确认；调用 FUN_ram_02d1c7a8。
+// 名称：FUN_ram_02d1c06c
+// 地址：0x2d1c06c
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+uint FUN_ram_02d1c06c(uint param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+
+  piVar1 = (int *)((param_1 * 0x10 + 0x2700000b) * 4);
+  iVar2 = *piVar1;
+  *piVar1 = 0x10001 << (param_1 & 0xf);
+  FUN_ram_02d1c7a8();
+  return iVar2 >> (param_1 & 0xf) & 1;
+}

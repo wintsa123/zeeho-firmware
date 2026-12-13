@@ -1,0 +1,16 @@
+// 功能：功能未能确认；函数体调用了 FUN_000123f8。
+// 名称：_FINI_0
+// 地址：0x12458
+// 组件：libmxml.so.1.6
+// 反编译器：Ghidra 12.2
+
+void _FINI_0(void)
+
+{
+  if (DAT_0002710c == '\0') {
+    __cxa_finalize(DAT_00027104);
+    FUN_000123f8();
+    DAT_0002710c = '\x01';
+  }
+  return;
+}

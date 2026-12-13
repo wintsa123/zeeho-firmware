@@ -1,0 +1,19 @@
+// 功能：功能未能确认。
+// 名称：do_put
+// 地址：0x2758f0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::num_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> >
+   >::do_put(std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> >, std::ios_base&, wchar_t,
+   unsigned long) const */
+
+undefined4
+std::num_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::do_put
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+          undefined4 param_5,undefined4 param_6,undefined4 param_7)
+
+{
+  _M_insert_int<unsigned_long>(param_1,param_2,param_3,param_4,param_5,param_6,param_7);
+  return param_1;
+}

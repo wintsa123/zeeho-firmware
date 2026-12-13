@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 QDBusArgument::endMapEntry 的调用。
+// 名称：endMapEntry
+// 地址：0x214f8
+// 组件：libQt5DBus.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void __thiscall QDBusArgument::endMapEntry(QDBusArgument *this)
+
+{
+  endMapEntry(this);
+  return;
+}

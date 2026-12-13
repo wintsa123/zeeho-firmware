@@ -1,0 +1,33 @@
+// 功能：析构 UploadPartRequest 对象。
+// 名称：~UploadPartRequest
+// 地址：0x31aa0
+// 组件：libvehiclesignalmodule.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::S3::Model::UploadPartRequest::~UploadPartRequest() */
+
+UploadPartRequest * __thiscall
+Aws::S3::Model::UploadPartRequest::~UploadPartRequest(UploadPartRequest *this)
+
+{
+  *(undefined **)this = &__cxxabiv1::__si_class_type_info::vtable;
+  std::
+  _Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+  ::~_Rb_tree((_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+               *)(this + 0x218));
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  std::__cxx11::string::_M_dispose();
+  Aws::AmazonStreamingWebServiceRequest::~AmazonStreamingWebServiceRequest
+            ((AmazonStreamingWebServiceRequest *)this);
+  return this;
+}

@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 std::__timepunct_cache::~__timepunct_cache 的调用。
+// 名称：~__timepunct_cache
+// 地址：0x41c96470
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+void __thiscall std::__timepunct_cache<char>::~__timepunct_cache(__timepunct_cache<char> *this)
+
+{
+  ~__timepunct_cache(this);
+  return;
+}

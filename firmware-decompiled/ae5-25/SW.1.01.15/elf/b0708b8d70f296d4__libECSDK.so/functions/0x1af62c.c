@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0xc 处的操作。
+// 名称：FUN_001af62c
+// 地址：0x1af62c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void FUN_001af62c(int param_1,int param_2)
+
+{
+  if (*(int *)(param_2 + 0xc) != 0) {
+    (**(code **)(param_1 + 0xc))(*(int *)(param_2 + 0xc));
+    *(undefined4 *)(param_2 + 0xc) = 0;
+  }
+  *(undefined4 *)(param_2 + 0x10) = 0;
+  (*DAT_003624e0)(param_2);
+  return;
+}

@@ -1,0 +1,14 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：accOn_batteryVoltageLevelNormal
+// 地址：0x16b44
+// 组件：libpowermanagermodule.so
+// 反编译器：Ghidra 12.2
+
+/* PowerManagerModule::accOn_batteryVoltageLevelNormal() */
+
+void __thiscall PowerManagerModule::accOn_batteryVoltageLevelNormal(PowerManagerModule *this)
+
+{
+  (*(code *)&LAB_00013bc8)(this,&staticMetaObject,4,0);
+  return;
+}

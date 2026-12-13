@@ -1,0 +1,16 @@
+// 功能：功能未能确认；函数体调用了 FUN_002cc418、FUN_002cf084。
+// 名称：FUN_002cf31c
+// 地址：0x2cf31c
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_002cf31c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 extraout_r3;
+  undefined1 auStack_58 [76];
+
+  FUN_002cc418(auStack_58,param_2,8,param_3,9);
+  FUN_002cf084(param_1,auStack_58,extraout_r3);
+  return;
+}

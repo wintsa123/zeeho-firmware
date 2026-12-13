@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 名称：btRfcommMgr_sendData
+// 地址：0x396c4
+// 组件：libbluetooth_service.so
+// 反编译器：Ghidra 12.2
+
+/* spbt::BlueTooth::btRfcommMgr_sendData(spbt::_BTAddr*, int, char*, unsigned short) */
+
+undefined4
+spbt::BlueTooth::btRfcommMgr_sendData(_BTAddr *param_1,int param_2,char *param_3,ushort param_4)
+
+{
+  __android_log_print(6,"BlueToothImpl","[%s:%d] %s\n","btRfcommMgr_sendData",0x6ff,
+                      "bt lib interface is underfined.",param_3);
+  return 1;
+}

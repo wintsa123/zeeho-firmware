@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 pthread_setspecific、pthread_mutex_destroy 的调用。
+// 名称：FUN_00011f5c
+// 地址：0x11f5c
+// 组件：libgsl.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00011f5c(void *param_1)
+
+{
+  int iVar1;
+
+  if (param_1 == (void *)0x0) {
+    return;
+  }
+  puts("[gsl]to run thread cleanup");
+  iVar1 = pthread_setspecific(DAT_000230f8,(void *)0x0);
+  if (iVar1 != 0) {
+    printf("[gsl][gsl]Err-%s(),line=%d: pthread_setspecific,err=%d\n\n","_gl_thread_cleanup",0xaa,
+           iVar1);
+  }
+  iVar1 = pthread_mutex_destroy((pthread_mutex_t *)((int)param_1 + 0x54));
+  if (iVar1 != 0) {
+    printf("[gsl][gsl]Err-%s(),line=%d: pthread_mutex_destroy,err=%d\n\n","_gl_thread_cleanup",0xaf,
+           iVar1);
+  }
+  iVar1 = pthread_cond_destroy((pthread_cond_t *)((int)param_1 + 0x70));
+  if (iVar1 != 0) {
+    printf("[gsl][gsl]Err-%s(),line=%d: pthread_cond_destroy,err=%d\n\n","_gl_thread_cleanup",0xb4,
+           iVar1);
+  }
+  iVar1 = pthread_mutex_destroy((pthread_mutex_t *)((int)param_1 + 0x3c));
+  if (iVar1 != 0) {
+    printf("[gsl][gsl]Err-%s(),line=%d: pthread_mutex_destroy,err=%d\n\n","_gl_thread_cleanup",0xb9,
+           iVar1);
+  }
+  free(param_1);
+  return;
+}

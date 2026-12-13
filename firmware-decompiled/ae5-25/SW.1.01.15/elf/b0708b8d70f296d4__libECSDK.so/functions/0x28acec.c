@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：sungetc
+// 地址：0x28acec
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::streambuf::sungetc() */
+
+uint __thiscall std::streambuf::sungetc(streambuf *this)
+
+{
+  uint uVar1;
+
+  uVar1 = *(uint *)(this + 8);
+  if (*(uint *)(this + 4) < uVar1) {
+    *(uint *)(this + 8) = uVar1 - 1;
+    uVar1 = (uint)*(byte *)(uVar1 - 1);
+  }
+  else {
+    if (*(code **)(*(int *)this + 0x2c) != pbackfail) {
+                    /* WARNING: Could not recover jumptable at 0x0028ad22. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      uVar1 = (**(code **)(*(int *)this + 0x2c))(this,0xffffffff);
+      return uVar1;
+    }
+    uVar1 = 0xffffffff;
+  }
+  return uVar1;
+}

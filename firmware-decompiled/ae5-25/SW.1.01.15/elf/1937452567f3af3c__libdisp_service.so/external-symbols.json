@@ -1,0 +1,1307 @@
+[
+  {
+    "address": "0x36000",
+    "name": "MID_DISP_SetDmixPlane",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetDmixPlane",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36004",
+    "name": "incStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36008",
+    "name": "MID_DISP_SetSharpness",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetSharpness",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3600c",
+    "name": "MID_DISP_Panel_Tool_WRITE",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Panel_Tool_WRITE",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36010",
+    "name": "strzcmp16",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strzcmp16",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36014",
+    "name": "MID_DISP_SDBG_CMD_READ",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SDBG_CMD_READ",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36018",
+    "name": "MID_DISP_Gamma_Change",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Gamma_Change",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3601c",
+    "name": "MID_DISP_Get_Osd_Crop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Get_Osd_Crop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36020",
+    "name": "writeInterfaceToken",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::writeInterfaceToken",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36024",
+    "name": "onFirstRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onFirstRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36028",
+    "name": "MID_DISP_Set_Osd_Crop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_Osd_Crop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3602c",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libgcc_s.so.1::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36030",
+    "name": "MID_DISP_GetATGFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetATGFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36034",
+    "name": "queryLocalInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::queryLocalInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36038",
+    "name": "writeInt32",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::writeInt32",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3603c",
+    "name": "MID_TVD_SetBrightness",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_TVD_SetBrightness",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36044",
+    "name": "~Parcel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::~Parcel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36048",
+    "name": "onLastStrongRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onLastStrongRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3604c",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36050",
+    "name": "MID_DISP_Get_ClosedCaptionEnable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Get_ClosedCaptionEnable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36054",
+    "name": "MID_DISP_GetDispWin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetDispWin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36058",
+    "name": "MID_DISP_GetDispAspect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetDispAspect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3605c",
+    "name": "MID_TVD_SetHue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_TVD_SetHue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36060",
+    "name": "MID_DISP_Set_DisplayModeBgc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_DisplayModeBgc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36064",
+    "name": "localBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::localBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36068",
+    "name": "MID_DISP_GetDispFrmRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetDispFrmRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3606c",
+    "name": "MID_DISP_GetSrcPlaneEnable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetSrcPlaneEnable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36070",
+    "name": "MID_DISP_GetCodecSize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetCodecSize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36078",
+    "name": "MID_DISP_Set_HomeUIEnable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_HomeUIEnable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3607c",
+    "name": "MID_DISP_SetExtScanInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetExtScanInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36080",
+    "name": "MID_DISP_SetSrcWin_and_SetDispWin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetSrcWin_and_SetDispWin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36084",
+    "name": "findObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::findObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36088",
+    "name": "MID_DISP_SetBrightness",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetBrightness",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3608c",
+    "name": "MID_DISP_SetHue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetHue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36090",
+    "name": "~IInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IInterface::~IInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36094",
+    "name": "detachObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::detachObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36098",
+    "name": "MID_DISP_GetExtScanInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetExtScanInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3609c",
+    "name": "remoteBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::remoteBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360a0",
+    "name": "unlinkToDeath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::unlinkToDeath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360a4",
+    "name": "MID_DISP_Set_CVBS_DAC_Switch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_CVBS_DAC_Switch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360a8",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360ac",
+    "name": "MID_DISP_Get_DisplayModeBgc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Get_DisplayModeBgc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360b0",
+    "name": "pingBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::pingBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360b4",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360b8",
+    "name": "__aeabi_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360bc",
+    "name": "MID_DISP_Set_DisplayMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_DisplayMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360c0",
+    "name": "read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360c4",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360c8",
+    "name": "MID_DISP_Set_Video_Luma",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_Video_Luma",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360cc",
+    "name": "MID_DISP_GetBrightness",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetBrightness",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360d0",
+    "name": "onLastStrongRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onLastStrongRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360d4",
+    "name": "MID_DISP_GetDTGFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetDTGFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360d8",
+    "name": "BBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::BBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360dc",
+    "name": "MID_DISP_UpdateScaling",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_UpdateScaling",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360e0",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360e8",
+    "name": "__android_log_print",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__android_log_print",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360ec",
+    "name": "readInt32",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::readInt32",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360f0",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360f4",
+    "name": "~String16",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String16::~String16",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360f8",
+    "name": "MID_DISP_SetSupFrontPanelLayerOFF",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetSupFrontPanelLayerOFF",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x360fc",
+    "name": "MID_DISP_Get_Video_FCA",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Get_Video_FCA",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36100",
+    "name": "transact",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::transact",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36104",
+    "name": "MID_DISP_PQ_Disable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_PQ_Disable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36108",
+    "name": "MID_DISP_SetDispDisableDirectly",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetDispDisableDirectly",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3610c",
+    "name": "MID_DISP_GetContrast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetContrast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36110",
+    "name": "onFirstRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onFirstRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36114",
+    "name": "write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36118",
+    "name": "MID_DISP_Panel_Tool_READ",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Panel_Tool_READ",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3611c",
+    "name": "MID_TVD_SetSaturation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_TVD_SetSaturation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36120",
+    "name": "IInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IInterface::IInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36124",
+    "name": "linkToDeath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::linkToDeath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36128",
+    "name": "MID_DISP_GetSrcWin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetSrcWin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3612c",
+    "name": "MID_DISP_GetSaturation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetSaturation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36130",
+    "name": "decStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36134",
+    "name": "MID_DISP_SetContrast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetContrast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36138",
+    "name": "String16",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::String16::String16",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3613c",
+    "name": "MID_DISP_SDBG_CMD_WRITE",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SDBG_CMD_WRITE",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36140",
+    "name": "MID_DISP_SetColortemp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetColortemp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36144",
+    "name": "MID_DISP_SetVideoSrcToDispWithRatio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetVideoSrcToDispWithRatio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36148",
+    "name": "attachObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::attachObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3614c",
+    "name": "MID_DISP_GetDmixPlane",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetDmixPlane",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36150",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36154",
+    "name": "MID_DISP_Get_DispOutputRatio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Get_DispOutputRatio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36158",
+    "name": "MID_DISP_Scene_Select",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Scene_Select",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3615c",
+    "name": "MID_DISP_Set_ClosedCaptionEnable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_ClosedCaptionEnable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36160",
+    "name": "MID_DISP_SetSupFrontPanelLayerON",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetSupFrontPanelLayerON",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36164",
+    "name": "MID_DISP_SetSaturation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetSaturation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36168",
+    "name": "BpRefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::BpRefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3616c",
+    "name": "MID_DISP_GetDispEnableEx",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetDispEnableEx",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36170",
+    "name": "MID_DISP_Set_Osd_Luma",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_Osd_Luma",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36174",
+    "name": "~RefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::~RefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36178",
+    "name": "MID_DISP_Set_VppBlackScreenAfterClose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_VppBlackScreenAfterClose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3617c",
+    "name": "getInterfaceDescriptor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::getInterfaceDescriptor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36180",
+    "name": "MID_DISP_GetSrcMemInfoEx",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetSrcMemInfoEx",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36184",
+    "name": "MID_DISP_DisableOsdScaling",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_DisableOsdScaling",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36188",
+    "name": "MID_DISP_Get_Osd_Luma",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Get_Osd_Luma",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3618c",
+    "name": "Parcel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::Parcel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36190",
+    "name": "MID_DISP_GetHue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetHue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36194",
+    "name": "MID_TVD_SetContrast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_TVD_SetContrast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3619c",
+    "name": "MID_DISP_Set_System_NP_Format",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_System_NP_Format",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361a0",
+    "name": "MID_DISP_PQ_Tool_READ",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_PQ_Tool_READ",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361a4",
+    "name": "localBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::localBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361a8",
+    "name": "MID_DISP_SetDispFrmRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetDispFrmRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361ac",
+    "name": "malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361b0",
+    "name": "RefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361b4",
+    "name": "MID_DISP_SetVideoSrcToDisp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetVideoSrcToDisp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361b8",
+    "name": "MID_DISP_SetSpreadSpectrum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetSpreadSpectrum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361bc",
+    "name": "MID_DISP_SetMaskSel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetMaskSel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361c0",
+    "name": "~BBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::~BBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361c4",
+    "name": "onIncStrongAttempted",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onIncStrongAttempted",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361c8",
+    "name": "isBinderAlive",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::isBinderAlive",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361cc",
+    "name": "MID_DISP_EnableOsdScaling",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_EnableOsdScaling",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361d0",
+    "name": "onLastStrongRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onLastStrongRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361d4",
+    "name": "onIncStrongAttempted",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onIncStrongAttempted",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361d8",
+    "name": "~BpRefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::~BpRefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361dc",
+    "name": "MID_DISP_SetSrcWin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetSrcWin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361e0",
+    "name": "MID_DISP_SetSrcPlaneEnable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetSrcPlaneEnable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361e4",
+    "name": "checkInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::Parcel::checkInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361e8",
+    "name": "MID_DISP_SetDispSpanMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetDispSpanMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361ec",
+    "name": "MID_DISP_PQ_Tool_WRITE",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_PQ_Tool_WRITE",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361f0",
+    "name": "MID_DISP_Get_DisplayMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Get_DisplayMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361f4",
+    "name": "MID_DISP_SetOverscanMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetOverscanMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361f8",
+    "name": "dump",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::dump",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x361fc",
+    "name": "MID_DISP_Set_OSD_Window_Scaling",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_OSD_Window_Scaling",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36200",
+    "name": "MID_DISP_Black_Panel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Black_Panel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36204",
+    "name": "MID_DISP_SetForceDispMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetForceDispMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36208",
+    "name": "checkSubclass",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::checkSubclass",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3620c",
+    "name": "MID_DISP_SetDispEnableEx",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetDispEnableEx",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36210",
+    "name": "onLastWeakRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onLastWeakRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36214",
+    "name": "MID_DISP_SetDispWin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetDispWin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36218",
+    "name": "onTransact",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::onTransact",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3621c",
+    "name": "MID_DISP_Get_Video_Luma",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Get_Video_Luma",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36220",
+    "name": "MID_DISP_GetActivePlane",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetActivePlane",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36224",
+    "name": "MID_DISP_Set_DispOutputRatio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_DispOutputRatio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36228",
+    "name": "MID_DISP_SetBgColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetBgColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3622c",
+    "name": "onFirstRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BpRefBase::onFirstRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36230",
+    "name": "onIncStrongAttempted",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onIncStrongAttempted",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36234",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36238",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3623c",
+    "name": "__aeabi_unwind_cpp_pr1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libgcc_s.so.1::__aeabi_unwind_cpp_pr1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36240",
+    "name": "MID_DISP_GetDispSpanMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetDispSpanMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36244",
+    "name": "MID_DISP_SetDispAspect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_SetDispAspect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36250",
+    "name": "MID_DISP_GetVideoSrcToDisp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_GetVideoSrcToDisp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36254",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x36258",
+    "name": "MID_DISP_Set_Video_FCA",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MID_DISP_Set_Video_FCA",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

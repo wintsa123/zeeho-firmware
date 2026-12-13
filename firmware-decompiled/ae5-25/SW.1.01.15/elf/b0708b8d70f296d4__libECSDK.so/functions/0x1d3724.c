@@ -1,0 +1,64 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_asn1_find、ENGINE_finish 的调用。
+// 名称：EVP_PKEY_set_type
+// 地址：0x1d3724
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int EVP_PKEY_set_type(EVP_PKEY *pkey,int type)
+
+{
+  EVP_PKEY_ASN1_METHOD *pEVar1;
+  int iVar2;
+  code *pcVar3;
+  ENGINE *local_14;
+
+  local_14 = (ENGINE *)0x0;
+  if (pkey == (EVP_PKEY *)0x0) {
+    pEVar1 = EVP_PKEY_asn1_find(&local_14,type);
+    if (local_14 != (ENGINE *)0x0) {
+      ENGINE_finish(local_14);
+    }
+    if (pEVar1 != (EVP_PKEY_ASN1_METHOD *)0x0) {
+      return 1;
+    }
+    goto LAB_001d37a8;
+  }
+  if ((pkey->pkey).ptr == (char *)0x0) {
+    if (type == pkey->save_type) goto LAB_001d37a0;
+LAB_001d3778:
+    if (pkey->engine != (ENGINE *)0x0) {
+      ENGINE_finish(pkey->engine);
+      pkey->engine = (ENGINE *)0x0;
+    }
+  }
+  else {
+    if ((pkey->ameth != (EVP_PKEY_ASN1_METHOD *)0x0) &&
+       (pcVar3 = *(code **)(pkey->ameth + 0x54), pcVar3 != (code *)0x0)) {
+      (*pcVar3)();
+      (pkey->pkey).ptr = (char *)0x0;
+    }
+    if (pkey->engine != (ENGINE *)0x0) {
+      ENGINE_finish(pkey->engine);
+      pkey->engine = (ENGINE *)0x0;
+    }
+    if (type == pkey->save_type) {
+LAB_001d37a0:
+      if (pkey->ameth != (EVP_PKEY_ASN1_METHOD *)0x0) {
+        return 1;
+      }
+      goto LAB_001d3778;
+    }
+  }
+  pEVar1 = EVP_PKEY_asn1_find(&local_14,type);
+  if (pEVar1 != (EVP_PKEY_ASN1_METHOD *)0x0) {
+    iVar2 = *(int *)pEVar1;
+    pkey->ameth = pEVar1;
+    pkey->type = iVar2;
+    pkey->save_type = type;
+    pkey->engine = local_14;
+    return 1;
+  }
+LAB_001d37a8:
+  ERR_put_error(6,0x9e,0x9c,"p_lib.c",0xef);
+  return 0;
+}

@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 VectorUnsignedToFloat 的调用。
+// 名称：FUN_003e8650
+// 地址：0x3e8650
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+undefined8 FUN_003e8650(float param_1)
+
+{
+  int iVar1;
+  uint in_fpscr;
+  double dVar2;
+
+  dVar2 = (double)param_1 * 2.3283064365386963e-10;
+  iVar1 = (uint)(0.0 < dVar2) * (int)(longlong)dVar2;
+  dVar2 = (double)VectorUnsignedToFloat(iVar1,(byte)(in_fpscr >> 0x16) & 3);
+  dVar2 = (double)param_1 - dVar2 * 4294967296.0;
+  return CONCAT44(iVar1,(uint)(0.0 < dVar2) * (int)(longlong)dVar2);
+}

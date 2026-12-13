@@ -1,0 +1,22 @@
+// 功能：功能未能确认；函数体调用了 FUN_000d7bcc。
+// 名称：__asan_load4
+// 地址：0xd8c48
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void __asan_load4(uint param_1)
+
+{
+  char cVar1;
+
+  cVar1 = *(char *)((param_1 >> 3) + 0x20000000);
+  if ((cVar1 == '\0') || ((int)((param_1 & 7) + 3) < (int)cVar1)) {
+    return;
+  }
+  if (__asan_test_only_reported_buggy_pointer == (uint *)0x0) {
+    FUN_000d7bcc();
+    return;
+  }
+  *__asan_test_only_reported_buggy_pointer = param_1;
+  return;
+}

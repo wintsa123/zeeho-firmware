@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 BIO_new_fp、ERR_put_error 的调用。
+// 名称：NCONF_dump_fp
+// 地址：0x215d0c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int NCONF_dump_fp(CONF *conf,FILE *out)
+
+{
+  BIO *out_00;
+  int iVar1;
+
+  out_00 = BIO_new_fp(out,0);
+  if (out_00 == (BIO *)0x0) {
+    ERR_put_error(0xe,0x6a,7,"conf_lib.c",0x166);
+    return 0;
+  }
+  iVar1 = NCONF_dump_bio(conf,out_00);
+  BIO_free(out_00);
+  return iVar1;
+}

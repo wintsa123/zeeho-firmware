@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 QHashData::willGrow、QHashData::allocateNode 的调用。
+// 名称：FUN_4198823c
+// 地址：0x4198823c
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_4198823c(int *param_1,int *param_2,undefined4 param_3)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  int *piVar4;
+  int iVar5;
+  int *local_1c;
+  undefined4 uStack_18;
+
+  local_1c = param_2;
+  uStack_18 = param_3;
+  FUN_419881a8();
+  piVar2 = (int *)FUN_419881f8(param_1,param_2,&local_1c);
+  if ((QHashData *)*piVar2 == (QHashData *)*param_1) {
+    iVar3 = QHashData::willGrow((QHashData *)*piVar2);
+    if (iVar3 != 0) {
+      piVar2 = (int *)FUN_419881f8(param_1,param_2,&local_1c);
+    }
+    piVar1 = local_1c;
+    piVar4 = (int *)QHashData::allocateNode(*param_1);
+    iVar3 = *param_1;
+    *piVar4 = *piVar2;
+    piVar4[1] = (int)piVar1;
+    piVar4[2] = *param_2;
+    iVar5 = *(int *)(iVar3 + 0xc);
+    *piVar2 = (int)piVar4;
+    *(int *)(iVar3 + 0xc) = iVar5 + 1;
+  }
+  return;
+}

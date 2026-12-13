@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见调用方 trie_retrieve。
+// 名称：FUN_00010e08
+// 地址：0x10e08
+// 组件：libdatrie.so.1.0.2
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00010e08(int *param_1,int param_2)
+
+{
+  undefined4 uVar1;
+
+  if (param_2 < *param_1) {
+    uVar1 = *(undefined4 *)(param_1[1] + param_2 * 8);
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}

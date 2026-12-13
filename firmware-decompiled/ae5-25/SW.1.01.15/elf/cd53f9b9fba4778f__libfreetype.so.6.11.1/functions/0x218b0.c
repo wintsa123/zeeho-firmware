@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 FT_MulDiv 的调用。
+// 名称：FUN_000218b0
+// 地址：0x218b0
+// 组件：libfreetype.so.6.11.1
+// 反编译器：Ghidra 12.2
+
+void FUN_000218b0(int param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  short sVar1;
+  int iVar2;
+  int iVar3;
+
+  if (*(short *)(param_1 + 0x12a) == 0) {
+    sVar1 = *(short *)(param_1 + 300);
+  }
+  else {
+    iVar2 = FT_MulDiv(param_4,(int)*(short *)(param_1 + 0x12a),*(undefined4 *)(param_1 + 0x234));
+    sVar1 = *(short *)(param_1 + 300);
+    *(int *)(*(int *)(param_2 + 0xc) + param_3 * 8) =
+         *(int *)(*(int *)(param_2 + 0xc) + param_3 * 8) + iVar2;
+  }
+  if (sVar1 == 0) {
+    return;
+  }
+  iVar2 = FT_MulDiv(param_4,(int)sVar1,*(undefined4 *)(param_1 + 0x234));
+  iVar3 = *(int *)(param_2 + 0xc) + param_3 * 8;
+  *(int *)(iVar3 + 4) = *(int *)(iVar3 + 4) + iVar2;
+  return;
+}

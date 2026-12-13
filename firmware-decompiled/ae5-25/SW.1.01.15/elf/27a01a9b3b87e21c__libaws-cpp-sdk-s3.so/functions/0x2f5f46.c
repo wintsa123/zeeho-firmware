@@ -1,0 +1,20 @@
+// 功能：原样返回传入的 param_1。
+// 名称：__to_address<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>
+// 地址：0x2f5f46
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::__detail::_Hash_node<std::pair<std::__cxx11::string const, std::__cxx11::string >, true>*
+   std::__to_address<std::__detail::_Hash_node<std::pair<std::__cxx11::string const,
+   std::__cxx11::string >, true> >(std::__detail::_Hash_node<std::pair<std::__cxx11::string const,
+   std::__cxx11::string >, true>*) */
+
+_Hash_node *
+std::
+__to_address<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>
+          (_Hash_node *param_1)
+
+{
+  return param_1;
+}

@@ -1,0 +1,16 @@
+// 功能：通过过程链接表转发对 getgrgid_r 的调用。
+// 名称：getgrgid_r
+// 地址：0x128c0
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int getgrgid_r(__gid_t __gid,group *__resultbuf,char *__buffer,size_t __buflen,group **__result)
+
+{
+  int iVar1;
+
+  iVar1 = getgrgid_r(__gid,__resultbuf,__buffer,__buflen,__result);
+  return iVar1;
+}

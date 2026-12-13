@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 rtw_get_bw_offset_by_op_class_ch、rtw_rfctl_get_oper_txpwr_max_mbm 的调用。
+// 名称：rtw_get_oper_txpwr_max_mbm
+// 地址：0x5591c
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_get_oper_txpwr_max_mbm(int param_1,undefined4 param_2)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined1 local_12;
+  undefined1 local_11;
+
+  uVar1 = *(undefined1 *)(param_1 + 0xa4b);
+  iVar2 = rtw_get_bw_offset_by_op_class_ch
+                    (*(undefined1 *)(param_1 + 0xa4a),uVar1,&local_11,&local_12);
+  if (iVar2 == 0) {
+    uVar3 = 0xffffd8f0;
+  }
+  else {
+    uVar3 = rtw_rfctl_get_oper_txpwr_max_mbm(param_1 + 0x668,uVar1,local_11,local_12,0,0,param_2);
+  }
+  return uVar3;
+}

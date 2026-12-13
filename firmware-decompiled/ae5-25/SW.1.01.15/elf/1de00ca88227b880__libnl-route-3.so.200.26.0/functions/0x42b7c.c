@@ -1,0 +1,21 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
+// 名称：rtnl_netconf_get_mc_forwarding
+// 地址：0x42b7c
+// 组件：libnl-route-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+undefined4 rtnl_netconf_get_mc_forwarding(int param_1,undefined4 *param_2)
+
+{
+  if (param_1 == 0) {
+    return 0xfffffff9;
+  }
+  if ((*(uint *)(param_1 + 0x20) & 0x10) == 0) {
+    return 0xfffffff2;
+  }
+  if (param_2 == (undefined4 *)0x0) {
+    return 0;
+  }
+  *param_2 = *(undefined4 *)(param_1 + 0x38);
+  return 0;
+}

@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign 的调用。
+// 名称：FUN_00018570
+// 地址：0x18570
+// 组件：libspeasyconnect.so.2.3.16
+// 反编译器：Ghidra 12.2
+
+int FUN_00018570(int param_1,int param_2)
+
+{
+  *(undefined4 *)(param_1 + 8) = *(undefined4 *)(param_2 + 8);
+  *(undefined4 *)(param_1 + 0x10) = *(undefined4 *)(param_2 + 0x10);
+  std::__cxx11::string::_M_assign((string *)(param_1 + 0x18));
+  std::__cxx11::string::_M_assign((string *)(param_1 + 0x34));
+  *(undefined4 *)(param_1 + 0x50) = *(undefined4 *)(param_2 + 0x50);
+  return param_1;
+}

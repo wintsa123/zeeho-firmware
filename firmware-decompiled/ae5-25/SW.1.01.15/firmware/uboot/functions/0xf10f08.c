@@ -1,0 +1,32 @@
+// 功能：功能未能确认；检查 param_3 与掩码 0x3fffffff 按位与的结果是否为零。
+// 名称：FUN_00f10f08
+// 地址：0xf10f08
+// 组件：U-Boot
+// 反编译器：Ghidra 12.2
+
+void FUN_00f10f08(undefined4 param_1,undefined4 param_2,uint param_3,uint param_4)
+
+{
+  char *pcVar1;
+
+  if ((param_3 & 0x3fffffff) == 0) {
+    param_3 = param_3 >> 0x1e | param_4 << 2;
+    pcVar1 = "%llug";
+    param_4 = param_4 >> 0x1e;
+  }
+  else if ((param_3 & 0xfffff) == 0) {
+    param_3 = param_3 >> 0x14 | param_4 << 0xc;
+    pcVar1 = "%llum";
+    param_4 = param_4 >> 0x14;
+  }
+  else if ((param_3 & 0x3ff) == 0) {
+    param_3 = param_3 >> 10 | param_4 << 0x16;
+    pcVar1 = "%lluk";
+    param_4 = param_4 >> 10;
+  }
+  else {
+    pcVar1 = "%llu";
+  }
+  FUN_00f58d88(param_1,pcVar1,param_3,param_4);
+  return;
+}

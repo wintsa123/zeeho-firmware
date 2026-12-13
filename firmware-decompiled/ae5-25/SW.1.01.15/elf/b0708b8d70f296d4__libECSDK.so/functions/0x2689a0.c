@@ -1,0 +1,44 @@
+// 功能：功能未能确认；可见对 sentry::sentry、__throw_bad_cast 的调用。
+// 名称：_M_extract<bool>
+// 地址：0x2689a0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wistream& std::wistream::_M_extract<bool>(bool&) */
+
+wistream * __thiscall std::wistream::_M_extract<bool>(wistream *this,bool *param_1)
+
+{
+  int *piVar1;
+  wistream *pwVar2;
+  sentry local_30 [4];
+  uint local_2c;
+  undefined1 auStack_28 [8];
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined4 uStack_14;
+
+  sentry::sentry(local_30,this,false);
+  if (local_30[0] != (sentry)0x0) {
+    local_2c = 0;
+    pwVar2 = this + *(int *)(*(int *)this + -0xc);
+    piVar1 = *(int **)(pwVar2 + 0x88);
+    if (piVar1 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      __throw_bad_cast();
+    }
+    local_18 = 0;
+    uStack_14 = 0xffffffff;
+    local_1c = 0xffffffff;
+    local_20 = *(undefined4 *)(pwVar2 + 0x7c);
+    (**(code **)(*piVar1 + 8))
+              (auStack_28,piVar1,local_20,0xffffffff,0,0xffffffff,pwVar2,&local_2c,param_1);
+    if (local_2c != 0) {
+      wios::clear((wios *)(this + *(int *)(*(int *)this + -0xc)),
+                  *(uint *)((wios *)(this + *(int *)(*(int *)this + -0xc)) + 0x14) | local_2c);
+      return this;
+    }
+  }
+  return this;
+}

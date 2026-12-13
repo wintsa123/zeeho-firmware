@@ -1,0 +1,20 @@
+// 功能：功能未能确认。
+// 名称：FUN_41b67bde
+// 地址：0x41b67bde
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_41b67bde(int param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+
+  if (param_1 * 2 < param_3) {
+    iVar1 = param_2 * param_1 * 2;
+  }
+  else {
+    iVar1 = param_4 * param_3 + (param_3 - param_1) * (param_4 - param_2) * -2;
+  }
+  iVar1 = param_2 * (0xff - param_3) + param_1 * (0xff - param_4) + iVar1;
+  return iVar1 + (iVar1 >> 8) + 0x80 >> 8;
+}

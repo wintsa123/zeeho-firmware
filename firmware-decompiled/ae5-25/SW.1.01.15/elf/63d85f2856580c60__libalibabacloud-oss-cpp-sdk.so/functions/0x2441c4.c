@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 _S_whichbit 的调用。
+// 名称：_S_maskbit
+// 地址：0x2441c4
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Base_bitset<8u>::_S_maskbit(unsigned int) */
+
+int std::_Base_bitset<8u>::_S_maskbit(uint param_1)
+
+{
+  uint uVar1;
+
+  uVar1 = _S_whichbit(param_1);
+  return 1 << (uVar1 & 0xff);
+}

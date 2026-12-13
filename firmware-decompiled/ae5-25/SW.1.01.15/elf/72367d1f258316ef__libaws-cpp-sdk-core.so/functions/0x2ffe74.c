@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 Aws::Crt::Optional::Optional 的调用。
+// 名称：Optional
+// 地址：0x2ffe74
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+Aws::Crt::Optional<Aws::Crt::Endpoints::ResolutionOutcome>::Optional
+          (Optional<Aws::Crt::Endpoints::ResolutionOutcome> *this)
+
+{
+  Optional(this);
+  return;
+}

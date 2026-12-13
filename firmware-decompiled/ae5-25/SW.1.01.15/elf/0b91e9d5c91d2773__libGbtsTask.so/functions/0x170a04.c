@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtResetPendingMsg、CsrPmemAlloc 的调用。
+// 名称：CsrBtAvrcpCtSetBrowsedPlayerCmdSend
+// 地址：0x170a04
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtAvrcpCtSetBrowsedPlayerCmdSend(int param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = CsrBtAvrcpCtResetPendingMsg(param_1 + 0x3c,param_2,&DAT_000f4240);
+  if (iVar2 != 0) {
+    iVar3 = CsrPmemAlloc(8);
+    CsrBtAvrcpDataInsertBrowsingHeader(iVar3,*(undefined1 *)(param_2 + 8),0,0x70,2);
+    *(char *)(iVar3 + 7) = (char)param_3;
+    *(char *)(iVar3 + 6) = (char)((uint)param_3 >> 8);
+    CsrBtAvrcpBrowsingDataSend(param_1,8,iVar3);
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(iVar2 != 0);
+  }
+  return;
+}

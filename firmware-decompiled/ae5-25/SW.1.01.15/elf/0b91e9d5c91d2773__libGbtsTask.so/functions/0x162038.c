@@ -1,0 +1,44 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x54 处的操作。
+// 名称：ObexUtilUpdateCountHeader
+// 地址：0x162038
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x0016206c) */
+
+void ObexUtilUpdateCountHeader(int param_1,undefined4 param_2)
+
+{
+  byte bVar1;
+  int iVar2;
+  char *pcVar3;
+  uint uVar4;
+
+  if (param_1 == 0) {
+    return;
+  }
+  *(undefined4 *)(param_1 + 0x54) = param_2;
+  iVar2 = __stack_chk_guard;
+  bVar1 = *(byte *)(param_1 + 0xb0);
+  uVar4 = (uint)bVar1;
+  if (uVar4 == 0) {
+    return;
+  }
+  if (*(char *)(param_1 + 0xb1) != '\x19') {
+    pcVar3 = (char *)(param_1 + 0xb1);
+    do {
+      if (pcVar3 == (char *)((uVar4 - 1 & 0xff) + 0xb1 + param_1)) {
+        *(undefined1 *)(param_1 + uVar4 + 0xb1) = 0x19;
+        *(byte *)(param_1 + 0xb0) = bVar1 + 1;
+        break;
+      }
+      pcVar3 = pcVar3 + 1;
+    } while (*pcVar3 != '\x19');
+  }
+  if (iVar2 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  FUN_0015c830(param_1,0);
+  return;
+}

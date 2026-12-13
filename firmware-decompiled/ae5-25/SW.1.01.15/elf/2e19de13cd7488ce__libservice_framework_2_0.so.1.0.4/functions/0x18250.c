@@ -1,0 +1,73 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::_M_dispose 的调用。
+// 名称：FUN_00018250
+// 地址：0x18250
+// 组件：libservice_framework_2_0.so.1.0.4
+// 反编译器：Ghidra 12.2
+
+undefined4 *
+FUN_00018250(undefined4 *param_1,int param_2,string *param_3,undefined4 param_4,undefined4 param_5)
+
+{
+  bool bVar1;
+  undefined4 uVar2;
+  void *pvVar3;
+  int iVar4;
+  undefined1 auStack_68 [4];
+  int local_64;
+  undefined4 *local_60;
+  void *local_5c;
+  undefined1 auStack_58 [24];
+  int *local_40;
+  undefined4 local_3c;
+
+  FUN_0001631c(auStack_58,"[ServiceFramework]","Discoverer_Binder","bindTo",0);
+  uVar2 = FUN_00018f64();
+  std::__cxx11::string::string((string *)&local_40,param_3);
+  FUN_000192b0(auStack_68,uVar2,(string *)&local_40);
+  std::__cxx11::string::_M_dispose();
+  if (local_64 == 0) {
+    __android_log_print(4,"[ServiceFramework][Discoverer_Binder]","create service proxy,service[%s]"
+                        ,*(undefined4 *)param_3);
+    std::__cxx11::string::string((string *)&local_40,param_3);
+    pvVar3 = operator_new(0xcc);
+    FUN_00018d28(pvVar3,(string *)&local_40,param_4);
+    local_5c = pvVar3;
+    local_60 = operator_new(4);
+    *local_60 = 1;
+    FUN_0001820e(auStack_68,&local_60);
+    FUN_0001823e(&local_60);
+    std::__cxx11::string::_M_dispose();
+    iVar4 = FUN_000188a0(local_64);
+    if (iVar4 == 0) {
+      __android_log_print(4,"[ServiceFramework][Discoverer_Binder]",
+                          "create service proxy failed,connect faild[%s]",*(undefined4 *)param_3);
+      FUN_00017fa8(param_1,0);
+      goto LAB_00018316;
+    }
+    uVar2 = FUN_00018f64();
+    FUN_000190fc(uVar2,param_3,auStack_68);
+  }
+  if (*(char *)(param_2 + 4) == '\0') {
+    *(undefined1 *)(param_2 + 4) = 1;
+    FUN_00017fd8(param_2);
+  }
+  pvVar3 = operator_new(0xc);
+  FUN_000175f8(pvVar3,local_64 + 4,param_5);
+  FUN_00017fa8((string *)&local_40,pvVar3);
+  param_1[1] = local_3c;
+  *param_1 = local_40;
+  if (local_40 != (int *)0x0) {
+    DataMemoryBarrier(0x1b);
+    do {
+      ExclusiveAccess(local_40);
+      bVar1 = (bool)hasExclusiveAccess(local_40);
+    } while (!bVar1);
+    *local_40 = *local_40 + 1;
+    DataMemoryBarrier(0x1b);
+  }
+  FUN_00017a7e((string *)&local_40);
+LAB_00018316:
+  FUN_0001823e(auStack_68);
+  FUN_000163f4(auStack_58);
+  return param_1;
+}

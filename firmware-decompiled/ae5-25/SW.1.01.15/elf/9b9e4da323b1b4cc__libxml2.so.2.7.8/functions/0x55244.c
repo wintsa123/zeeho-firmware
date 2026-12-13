@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 xmlInitParser、htmlCreateFileParserCtxt 的调用。
+// 名称：htmlSAXParseFile
+// 地址：0x55244
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+int htmlSAXParseFile(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+
+  xmlInitParser();
+  piVar1 = (int *)htmlCreateFileParserCtxt(param_1,param_2);
+  iVar2 = 0;
+  if (piVar1 != (int *)0x0) {
+    if (param_3 == 0) {
+      iVar3 = 0;
+    }
+    else {
+      iVar3 = *piVar1;
+      *piVar1 = param_3;
+      piVar1[1] = param_4;
+    }
+    htmlParseDocument(piVar1);
+    iVar2 = piVar1[2];
+    if (param_3 != 0) {
+      *piVar1 = iVar3;
+      piVar1[1] = 0;
+    }
+    xmlFreeParserCtxt(piVar1);
+  }
+  return iVar2;
+}

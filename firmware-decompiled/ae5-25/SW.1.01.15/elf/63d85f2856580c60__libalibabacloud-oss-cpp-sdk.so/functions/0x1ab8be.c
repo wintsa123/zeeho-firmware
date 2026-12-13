@@ -1,0 +1,18 @@
+// 功能：构造 pair 对象。
+// 名称：pair
+// 地址：0x1ab8be
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::pair<std::__cxx11::string, std::__cxx11::string >::pair(std::pair<std::__cxx11::string,
+   std::__cxx11::string >&&) */
+
+pair<std::__cxx11::string,std::__cxx11::string> * __thiscall
+std::pair<std::__cxx11::string,std::__cxx11::string>::pair
+          (pair<std::__cxx11::string,std::__cxx11::string> *this,pair *param_1)
+
+{
+  std::__cxx11::string::string((string *)this,(string *)param_1);
+  std::__cxx11::string::string((string *)(this + 0x18),(string *)(param_1 + 0x18));
+  return this;
+}

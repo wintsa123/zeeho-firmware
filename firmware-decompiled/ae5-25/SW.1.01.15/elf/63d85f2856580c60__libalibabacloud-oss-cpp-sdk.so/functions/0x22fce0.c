@@ -1,0 +1,18 @@
+// 功能：析构 shared_ptr 对象。
+// 名称：~shared_ptr
+// 地址：0x22fce0
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::shared_ptr<std::__detail::_NFA<std::__cxx11::regex_traits<char> > const>::~shared_ptr() */
+
+shared_ptr<std::__detail::_NFA<std::__cxx11::regex_traits<char>>const> * __thiscall
+std::shared_ptr<std::__detail::_NFA<std::__cxx11::regex_traits<char>>const>::~shared_ptr
+          (shared_ptr<std::__detail::_NFA<std::__cxx11::regex_traits<char>>const> *this)
+
+{
+  __shared_ptr<std::__detail::_NFA<std::__cxx11::regex_traits<char>>const,(__gnu_cxx::_Lock_policy)2>
+  ::~__shared_ptr((__shared_ptr<std::__detail::_NFA<std::__cxx11::regex_traits<char>>const,(__gnu_cxx::_Lock_policy)2>
+                   *)this);
+  return this;
+}

@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 xmlCharInRange 的调用。
+// 名称：FUN_0004c48c
+// 地址：0x4c48c
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+bool FUN_0004c48c(int param_1,uint param_2)
+
+{
+  int iVar1;
+
+  if ((param_1 == 0) || (-1 < *(int *)(param_1 + 0x5c) << 0x1d)) {
+    if (((0x19 < (param_2 & 0xffffffdf) - 0x41) &&
+        (((param_2 != 0x5f && (param_2 != 0x3a)) && (0x16 < param_2 - 0xc0)))) &&
+       (((((0x1e < param_2 - 0xd8 && (0x207 < param_2 - 0xf8)) && (0xd < param_2 - 0x370)) &&
+         ((0x1c80 < param_2 - 0x37f && (1 < param_2 - 0x200c)))) &&
+        ((0x11f < param_2 - 0x2070 &&
+         ((((0x3ef < param_2 - 0x2c00 && (0xa7fe < param_2 - 0x3001)) && (0x4cf < param_2 - 0xf900))
+          && ((0x20d < param_2 - 0xfdf0 && (0xdffff < param_2 - 0x10000)))))))))) {
+      return false;
+    }
+  }
+  else if ((int)param_2 < 0x100) {
+    if ((((0x19 < (param_2 & 0xffffffdf) - 0x41) && (0x16 < param_2 - 0xc0)) &&
+        (0x1e < param_2 - 0xd8)) && (((int)param_2 < 0xf8 && (param_2 != 0x5f)))) {
+LAB_0004c58c:
+      return param_2 == 0x3a;
+    }
+  }
+  else {
+    iVar1 = xmlCharInRange(param_2,xmlIsBaseCharGroup,0x270,xmlIsBaseCharGroup,param_1,
+                           xmlIsBaseCharGroup);
+    if (((iVar1 == 0) && (0x51a5 < param_2 - 0x4e00)) &&
+       ((param_2 != 0x3007 && (8 < param_2 - 0x3021)))) goto LAB_0004c58c;
+  }
+  return true;
+}

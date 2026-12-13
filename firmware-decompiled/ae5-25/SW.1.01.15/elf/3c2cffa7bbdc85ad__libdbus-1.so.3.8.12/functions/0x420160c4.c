@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 dbus_free 的调用。
+// 名称：dbus_address_entries_free
+// 地址：0x420160c4
+// 组件：libdbus-1.so.3.8.12
+// 反编译器：Ghidra 12.2
+
+void dbus_address_entries_free
+               (int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 extraout_r1;
+  undefined4 extraout_r2;
+  int *piVar1;
+
+  if (*param_1 != 0) {
+    piVar1 = param_1;
+    do {
+      FUN_42015e60();
+      piVar1 = piVar1 + 1;
+      param_2 = extraout_r1;
+      param_3 = extraout_r2;
+    } while (*piVar1 != 0);
+  }
+  dbus_free(param_1,param_2,param_3,param_4);
+  return;
+}

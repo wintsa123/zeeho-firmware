@@ -1,0 +1,840 @@
+{
+  "target_sha256": "74a0d9d9514dca48cc74730b2917a59292873251856f27e08bd0dba648fdaae9",
+  "input_sha256": "74a0d9d9514dca48cc74730b2917a59292873251856f27e08bd0dba648fdaae9",
+  "component": "libQt5Concurrent.so.5.3.2",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 82,
+    "external": 42,
+    "entries": 124,
+    "functions": 82,
+    "unconfirmed": 26,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "5cd060e5d764c0e22585a391fc287a06cbb7df2c5210de4df1d4e0cc57a44eb6",
+  "functions": [
+    {
+      "address": "0x1173c",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x1173c.c",
+      "sha256": "7dd45e917a28164c5c29b7a2e928ee9b1be753195c5d537e0af7c5175bd8f3f0",
+      "status": "written"
+    },
+    {
+      "address": "0x1176c",
+      "name": "startThreads",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::startThreads",
+      "relative_path": "functions/0x1176c.c",
+      "sha256": "399aca74d2563b65ebf636515e9e24c4f5d7bb36043854862826ac5f4c28dd7a",
+      "status": "written"
+    },
+    {
+      "address": "0x11788",
+      "name": "QSemaphore",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QSemaphore::QSemaphore",
+      "relative_path": "functions/0x11788.c",
+      "sha256": "5d388739857db72be9e2c7945893fcb71795d0ec11c30e746d52170f322a19d5",
+      "status": "written"
+    },
+    {
+      "address": "0x11794",
+      "name": "__cxa_rethrow",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+      "relative_path": "functions/0x11794.c",
+      "sha256": "d21f7d7eb54a009cca534efd1b4723d7e7e478278abcd1d8811d586326454399",
+      "status": "written"
+    },
+    {
+      "address": "0x117a0",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x117a0.c",
+      "sha256": "f9af6f5336eee01c27b8f2864a9581fb879b74f8b874020fb56dfa6dcc64c992",
+      "status": "written"
+    },
+    {
+      "address": "0x117ac",
+      "name": "threadExit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::threadExit",
+      "relative_path": "functions/0x117ac.c",
+      "sha256": "01bc3e5ee4951bb84a3cf2f3e36a251f3d4a0de9e75054947011b2ef512ef629",
+      "status": "written"
+    },
+    {
+      "address": "0x117b8",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x117b8.c",
+      "sha256": "fcc5b906c3bda87c53dc514bc0da98feed6b46b16cffe426928db517470ac2c5",
+      "status": "written"
+    },
+    {
+      "address": "0x117c4",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x117c4.c",
+      "sha256": "616bd94cb7329a8a41db8212071fa67bba5300215169c9c847db693982ec49da",
+      "status": "written"
+    },
+    {
+      "address": "0x117d4",
+      "name": "isPaused",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QFutureInterfaceBase::isPaused",
+      "relative_path": "functions/0x117d4.c",
+      "sha256": "4371ca98abe2586e6d050b9973c0c8802ffd3e358f3e6133975d496af9a9df2e",
+      "status": "written"
+    },
+    {
+      "address": "0x11800",
+      "name": "~QSemaphore",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QSemaphore::~QSemaphore",
+      "relative_path": "functions/0x11800.c",
+      "sha256": "6ed1ff2b0c3fb7d64eb58fb694e2090df04641fd9e15e7d16b7238f1a1ce8c15",
+      "status": "written"
+    },
+    {
+      "address": "0x1180c",
+      "name": "threadThrottleExit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::threadThrottleExit",
+      "relative_path": "functions/0x1180c.c",
+      "sha256": "bf6358e8e87c711d5ba4e05543647c7382fade5c99e48c379e5ba8be432d935f",
+      "status": "written"
+    },
+    {
+      "address": "0x11818",
+      "name": "handleException",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::handleException",
+      "relative_path": "functions/0x11818.c",
+      "sha256": "feae141cd91087365bd9468bd7ca8046f7d77d271302548aaf9b4e41517aca56",
+      "status": "written"
+    },
+    {
+      "address": "0x11824",
+      "name": "release",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QSemaphore::release",
+      "relative_path": "functions/0x11824.c",
+      "sha256": "0d2a7d20c76c801bc55edd7b991d9b85738f0973a5761262be1c6ebdab4f778d",
+      "status": "written"
+    },
+    {
+      "address": "0x11830",
+      "name": "memmove",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memmove",
+      "relative_path": "functions/0x11830.c",
+      "sha256": "3a0f0a5fdac05c6616da76b25d0903bc4246fa64fb7a19e906339013e88a2e86",
+      "status": "written"
+    },
+    {
+      "address": "0x1183c",
+      "name": "maxThreadCount",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QThreadPool::maxThreadCount",
+      "relative_path": "functions/0x1183c.c",
+      "sha256": "385b7bbe092aceeaba7a288f190c468b679d48f79c8ab2f934eb7fd98f018070",
+      "status": "written"
+    },
+    {
+      "address": "0x11848",
+      "name": "isCanceled",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::isCanceled",
+      "relative_path": "functions/0x11848.c",
+      "sha256": "336e9e303939ed44cfe2ea292148ae9ef97b17de19edb917575b1a0bd5283a5f",
+      "status": "written"
+    },
+    {
+      "address": "0x11854",
+      "name": "clock_gettime",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::clock_gettime",
+      "relative_path": "functions/0x11854.c",
+      "sha256": "9fec2a02a917eba0d082d58ef7318a1f3587d01b31c314872b2352efce088fb9",
+      "status": "written"
+    },
+    {
+      "address": "0x11860",
+      "name": "qBadAlloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::qBadAlloc",
+      "relative_path": "functions/0x11860.c",
+      "sha256": "1612f57b95e8926bd5c3318e94cd6989cb4329580f22e20e9ec85a43d61bbdc1",
+      "status": "written"
+    },
+    {
+      "address": "0x1186c",
+      "name": "tryStart",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QThreadPool::tryStart",
+      "relative_path": "functions/0x1186c.c",
+      "sha256": "60dd7c6a82b13f442975e9ab90feb0a3585fb85d23501313b04fc6c2e7f860b3",
+      "status": "written"
+    },
+    {
+      "address": "0x11878",
+      "name": "throwPossibleException",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QtPrivate::ExceptionStore::throwPossibleException",
+      "relative_path": "functions/0x11878.c",
+      "sha256": "2bb7b63b0916aea955608060f3caa4809d2708fc525415d4f29e910878a2e183",
+      "status": "written"
+    },
+    {
+      "address": "0x11884",
+      "name": "__aeabi_idivmod",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_idivmod",
+      "relative_path": "functions/0x11884.c",
+      "sha256": "50af4396b584cd968adb93bda38fc34e57f1f9f1b53eb8302793fd91ca92562d",
+      "status": "written"
+    },
+    {
+      "address": "0x11890",
+      "name": "__cxa_begin_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+      "relative_path": "functions/0x11890.c",
+      "sha256": "958da7cf23ba24e4c5661c187998f80cc8c0a0355fc5f89eff9ca7e6152cfb61",
+      "status": "written"
+    },
+    {
+      "address": "0x1189c",
+      "name": "~ThreadEngineBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::~ThreadEngineBase",
+      "relative_path": "functions/0x1189c.c",
+      "sha256": "94a2c74c5b568c42a970df0e1da9274028818a395823df8a1d37f1bfc9cb0b29",
+      "status": "written"
+    },
+    {
+      "address": "0x118a8",
+      "name": "sysconf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sysconf",
+      "relative_path": "functions/0x118a8.c",
+      "sha256": "c0718f8f809ff30e06bbce5de9bd948c49156e7bb7d6ceac3d0cf6f2f60d405c",
+      "status": "written"
+    },
+    {
+      "address": "0x118b4",
+      "name": "__aeabi_idiv",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_idiv",
+      "relative_path": "functions/0x118b4.c",
+      "sha256": "c11f9e0f15aee2ae6a640ef362958b28032ae5dbb00d41c77887b47b1e84381e",
+      "status": "written"
+    },
+    {
+      "address": "0x118c0",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x118c0.c",
+      "sha256": "5c43b907d8c6c210708b4c9fcbb247397d80a4a798d38fce968eb983e85031c8",
+      "status": "written"
+    },
+    {
+      "address": "0x118dc",
+      "name": "__cxa_end_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+      "relative_path": "functions/0x118dc.c",
+      "sha256": "69e5592cf995fe617cc2119090c13314465bb0e4107dc423d084d546cfb342ac",
+      "status": "written"
+    },
+    {
+      "address": "0x118e8",
+      "name": "ExceptionHolder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QtPrivate::ExceptionHolder::ExceptionHolder",
+      "relative_path": "functions/0x118e8.c",
+      "sha256": "06caec45b4cce4edc7119d02137cc6f66783a126fd42e2b2afb7926218287288",
+      "status": "written"
+    },
+    {
+      "address": "0x11904",
+      "name": "__aeabi_l2d",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_l2d",
+      "relative_path": "functions/0x11904.c",
+      "sha256": "a14a475b28d0a9f22d80a5a761b3ce5bd7dc2635cb0779397e8c6ac301bd41e4",
+      "status": "written"
+    },
+    {
+      "address": "0x11920",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x11920.c",
+      "sha256": "8ac2d8699dd9a5b28b6fe9e33ff06dd23631b2113bc949211e215349f623909d",
+      "status": "written"
+    },
+    {
+      "address": "0x1192c",
+      "name": "startThreadInternal",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::startThreadInternal",
+      "relative_path": "functions/0x1192c.c",
+      "sha256": "1684bd68706af25cc761aa161ed39f63c2b1e7c0e8e18770fffc9530b3778664",
+      "status": "written"
+    },
+    {
+      "address": "0x11930",
+      "name": "startThreadInternal",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::startThreadInternal",
+      "relative_path": "functions/0x11930.c",
+      "sha256": "e8bd4685dc1dc9abccc71072b96c86c8375a89367a4010bdda159916c415d557",
+      "status": "written"
+    },
+    {
+      "address": "0x1193c",
+      "name": "~exception",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::exception::~exception",
+      "relative_path": "functions/0x1193c.c",
+      "sha256": "2572c66d8f2464cbfca1b7d5879dfe1bf060217b5eac94b340688e810e6016e5",
+      "status": "written"
+    },
+    {
+      "address": "0x11954",
+      "name": "globalInstance",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QThreadPool::globalInstance",
+      "relative_path": "functions/0x11954.c",
+      "sha256": "74cac2b0403ea24b09caf54128f9742fc03aa952d8b07323d4979a0d7278bd29",
+      "status": "written"
+    },
+    {
+      "address": "0x11960",
+      "name": "~ExceptionHolder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::QtPrivate::ExceptionHolder::~ExceptionHolder",
+      "relative_path": "functions/0x11960.c",
+      "sha256": "db9ff00cf85c8f5fbe02ae2590fef66d1b954f2703e577d35be6e1eea2cd51c4",
+      "status": "written"
+    },
+    {
+      "address": "0x1196c",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x1196c.c",
+      "sha256": "13da85b7123e819875b61d7563f755d9383ff281afb1392c65c9de436eae61b9",
+      "status": "written"
+    },
+    {
+      "address": "0x11998",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x11998.c",
+      "sha256": "ee2fd3b966ee84f3f7b46549d4594901f51fd9c8714fb2bbd6ac33bc1053d71b",
+      "status": "written"
+    },
+    {
+      "address": "0x119bc",
+      "name": "FUN_000119bc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x119bc.c",
+      "sha256": "3044005d67cd52499820e79ccf9703a0aa955eee22c3dbe4ee5552c4fbfa73ef",
+      "status": "written"
+    },
+    {
+      "address": "0x119e8",
+      "name": "FUN_000119e8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x119e8.c",
+      "sha256": "e396e302002eeb794a1896766b1b7af1b101a69c354ac62ddbdbd59e4d7f5ca1",
+      "status": "written"
+    },
+    {
+      "address": "0x11a1c",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11a1c.c",
+      "sha256": "868bd3c5ffb294a8a8232842ffecc1d960bf2e02929e0b417903f61176cc408e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11a5c",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11a5c.c",
+      "sha256": "56179b8f0173b3488f7b598dc851016909b2480a6753c9270194cbc3bedc59b2",
+      "status": "written"
+    },
+    {
+      "address": "0x11a60",
+      "name": "FUN_00011a60",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11a60.c",
+      "sha256": "0ac68010491ac9ccc057f93a590f25d8fac5bb89a9d7ccdfe1be2b7339eb7178",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11a76",
+      "name": "ThreadEngineBase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::ThreadEngineBase",
+      "relative_path": "functions/0x11a76.c",
+      "sha256": "7753d02144e7ac156e15b201607d46a3dbbf411c47e152f8fd37480fc57b24da",
+      "status": "written"
+    },
+    {
+      "address": "0x11ac4",
+      "name": "~ThreadEngineBase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::~ThreadEngineBase",
+      "relative_path": "functions/0x11ac4.c",
+      "sha256": "910921e6742d420a860728a6f33ff2028120f38ea89125446fbe74470332f0e5",
+      "status": "written"
+    },
+    {
+      "address": "0x11af0",
+      "name": "~ThreadEngineBase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::~ThreadEngineBase",
+      "relative_path": "functions/0x11af0.c",
+      "sha256": "e911fcfe5c1af0eeed80f3602a48bc2d2939433e4bc1da2cbef5fc8b445a3559",
+      "status": "written"
+    },
+    {
+      "address": "0x11b02",
+      "name": "startSingleThreaded",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::startSingleThreaded",
+      "relative_path": "functions/0x11b02.c",
+      "sha256": "e8181d6a3924fddf115ecff32bedfc869d5fbc118ba960d579e5dc832b4ab02f",
+      "status": "written"
+    },
+    {
+      "address": "0x11b24",
+      "name": "isCanceled",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::isCanceled",
+      "relative_path": "functions/0x11b24.c",
+      "sha256": "5a5ca4e4196c89022b562e6a182d29fa325f84b31adca8738a47bea6c5b702db",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11b2e",
+      "name": "waitForResume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::waitForResume",
+      "relative_path": "functions/0x11b2e.c",
+      "sha256": "43dd435de1d5c5d48dea772a99892392856d4056b4bd6064e4d0088c9a4653e3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11b38",
+      "name": "isProgressReportingEnabled",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::isProgressReportingEnabled",
+      "relative_path": "functions/0x11b38.c",
+      "sha256": "67d6f8c1b567fb7bbd2b9e0723009a7c8cdfcc16cda7cf40baafde4db7e44c9d",
+      "status": "written"
+    },
+    {
+      "address": "0x11b42",
+      "name": "setProgressValue",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::setProgressValue",
+      "relative_path": "functions/0x11b42.c",
+      "sha256": "aacc7f4c5c52317d3f6a568d873bdaa35877ce63cc3be20f361e18b95f04bf49",
+      "status": "written"
+    },
+    {
+      "address": "0x11b4c",
+      "name": "setProgressRange",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::setProgressRange",
+      "relative_path": "functions/0x11b4c.c",
+      "sha256": "076c4e154b211f7b26f9dd4d233f7e102b0b16b0049b7fcec08b030d3c17f1b2",
+      "status": "written"
+    },
+    {
+      "address": "0x11b56",
+      "name": "handleException",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::handleException",
+      "relative_path": "functions/0x11b56.c",
+      "sha256": "d06866cab75055537a89a71b2813fb76ae45bafdba6c98f232249a3019f8fcc7",
+      "status": "written"
+    },
+    {
+      "address": "0x11b68",
+      "name": "FUN_00011b68",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11b68.c",
+      "sha256": "aeb663deef2d71a1cf1b72cb012629ae654ea0d3cef4b0beacf32b04f4ff2e44",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11b84",
+      "name": "acquireBarrierSemaphore",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::acquireBarrierSemaphore",
+      "relative_path": "functions/0x11b84.c",
+      "sha256": "6321e8cabdcbbba3a0f1b77d943f8ca3beb9d49f420581f4a8fbafb9bfdb43a3",
+      "status": "written"
+    },
+    {
+      "address": "0x11b88",
+      "name": "FUN_00011b88",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11b88.c",
+      "sha256": "0529f317531c4f7133f9567d06f030d40a11fe8e5d2244bfe769b007e1f18e63",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11bd6",
+      "name": "startThreadInternal",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::startThreadInternal",
+      "relative_path": "functions/0x11bd6.c",
+      "sha256": "55dcf0ec03889449a0340739cb1bd91d352a5632c12242a87b767431660a29da",
+      "status": "written"
+    },
+    {
+      "address": "0x11c04",
+      "name": "startThread",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::startThread",
+      "relative_path": "functions/0x11c04.c",
+      "sha256": "2e5114deb9c5c8ccfe1fbf2a7a34d1d97dbec031589aa4d6cfeb67d4db76294c",
+      "status": "written"
+    },
+    {
+      "address": "0x11c08",
+      "name": "startThreads",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::startThreads",
+      "relative_path": "functions/0x11c08.c",
+      "sha256": "8cf1e0db6e9a1736f3512f847bef569aaed24910fa84e25c6222fdf416fbccb9",
+      "status": "written"
+    },
+    {
+      "address": "0x11c22",
+      "name": "threadExit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::threadExit",
+      "relative_path": "functions/0x11c22.c",
+      "sha256": "17732f06bd89711753c0f14cb706e602530d03f3b9c2876eba1368c1d1a5d700",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11c40",
+      "name": "FUN_00011c40",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11c40.c",
+      "sha256": "ed7df3e1c9c44924f38e20436cbd1f6ee3174408d4e3bc19b122dafb107bced9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11c90",
+      "name": "threadThrottleExit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::threadThrottleExit",
+      "relative_path": "functions/0x11c90.c",
+      "sha256": "b85a787adaf63ce27da09511c3c81fa28bf7304fdde5001ddc957d4e54da645b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11c94",
+      "name": "startBlocking",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::startBlocking",
+      "relative_path": "functions/0x11c94.c",
+      "sha256": "2cd3e57842826bc2ad8696402fedda078b0233381da447dbfab27b879575983b",
+      "status": "written"
+    },
+    {
+      "address": "0x11d48",
+      "name": "run",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::ThreadEngineBase::run",
+      "relative_path": "functions/0x11d48.c",
+      "sha256": "9e9a6f99e7be32d789ac4fcbc2631f3fce4646bd2b5eaf729a87838a692cc678",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11e0c",
+      "name": "FUN_00011e0c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11e0c.c",
+      "sha256": "d037a5a175c10cfda114562ae8d938751c7953743f02cb55dfd247ae53713049",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11e30",
+      "name": "FUN_00011e30",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11e30.c",
+      "sha256": "b8d94f4aab8bfecde4cbfbc66844213c0728ccba36699da9f66727ba6ab52c86",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11e80",
+      "name": "blockSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::BlockSizeManager::blockSize",
+      "relative_path": "functions/0x11e80.c",
+      "sha256": "4191ddb3a286bd8d91eb271d409f950b68d5e402590489de34640a8aa9c3bb5d",
+      "status": "written"
+    },
+    {
+      "address": "0x11e84",
+      "name": "BlockSizeManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::BlockSizeManager::BlockSizeManager",
+      "relative_path": "functions/0x11e84.c",
+      "sha256": "9e22709dcdfb0a6426592ddc5efa746a360f4917c1008d9de68c26cdfb776743",
+      "status": "written"
+    },
+    {
+      "address": "0x11ed2",
+      "name": "timeBeforeUser",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::BlockSizeManager::timeBeforeUser",
+      "relative_path": "functions/0x11ed2.c",
+      "sha256": "ccc327dab4dbdcd65dcd967db2d4a0055129f0cd3ca2ae78cfa6d0e566f7442b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11f0a",
+      "name": "timeAfterUser",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "QtConcurrent::BlockSizeManager::timeAfterUser",
+      "relative_path": "functions/0x11f0a.c",
+      "sha256": "b1b3c67ad3cc5b2538a21bcf09b2cb31e85fd6dc4cdf44f0173386b1c30ee0f1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11fa0",
+      "name": "FUN_00011fa0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11fa0.c",
+      "sha256": "33ad0665bb6cc78d2ff08c1770bc6b13153329a0204c13f024162e6ad23ce87b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11fca",
+      "name": "FUN_00011fca",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11fca.c",
+      "sha256": "a6dd389f7810cff1bb2e2cf025c564890b108fb3d9c7ad07428fe5cf242830ec",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11fd2",
+      "name": "FUN_00011fd2",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11fd2.c",
+      "sha256": "72a9dd6eba4722ccc0eab3f47dfece4241b634a6713c1b1a709cac2d13217cdf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11fe8",
+      "name": "FUN_00011fe8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11fe8.c",
+      "sha256": "d430d267ff7e7d20afb0ee6164c47206cc98e4c97d85cbf7429f177dddd86d65",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x120d4",
+      "name": "FUN_000120d4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x120d4.c",
+      "sha256": "87a24f419441780aebfd017aea5ec5c2d18e4ebd8f5d7cef217edbc1934675cb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12104",
+      "name": "FUN_00012104",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12104.c",
+      "sha256": "59579bc6fefcdcef536b342e0efe2caed5b06c61e43921f3788914d4dc0a16c6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12144",
+      "name": "FUN_00012144",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12144.c",
+      "sha256": "79ba4743f253aff2d88c26357be7693ca40bffee2ec98745bb1cf20353b0ebb7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1217a",
+      "name": "FUN_0001217a",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1217a.c",
+      "sha256": "00b1a80ca6ba90b46773ec587a36f5f20007b4b4f6d01225e71c33b81090d126",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x121f0",
+      "name": "FUN_000121f0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x121f0.c",
+      "sha256": "08a1b5d6898fb9e45f8ec683e0c1c0a91ab0bdf15a00e1501dcd87fa84f9de2e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12220",
+      "name": "FUN_00012220",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12220.c",
+      "sha256": "24240ec6c457e620541202accc779e8221ca970c060415cee1881a1f0c9fad56",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x122a4",
+      "name": "FUN_000122a4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x122a4.c",
+      "sha256": "9117fb5db3b7bf6ba3ce13660787d27602a5312874479839a28c5d0669da21b0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12352",
+      "name": "FUN_00012352",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12352.c",
+      "sha256": "1068afbc21f84310e290ae35f7f4391ccff0d5583af25cf6614e675ef3eece37",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12578",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x12578.c",
+      "sha256": "9d684e47d1f4ce9a68de149b8996372292915fca1590c6cdc668a4a1c8467d91",
+      "status": "written"
+    }
+  ]
+}

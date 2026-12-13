@@ -1,0 +1,30 @@
+// 功能：功能未能确认；函数体调用了 FUN_000d9ddc、FUN_00064aa0。
+// 名称：__isoc99_vsscanf
+// 地址：0x65718
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+int __isoc99_vsscanf(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  char *local_20;
+  undefined4 local_1c;
+
+  local_20 = "__isoc99_vsscanf";
+  if (DAT_0015ea00 == '\0') {
+    if (DAT_0015e9ec == 0) {
+      FUN_000d9ddc();
+    }
+    local_1c = param_3;
+    iVar1 = (*DAT_0015b26c)(param_1,param_2,param_3);
+    if (0 < iVar1) {
+      FUN_00064aa0(&local_20,iVar1,0,param_2,local_1c);
+      return iVar1;
+    }
+  }
+  else {
+    iVar1 = (*DAT_0015b26c)();
+  }
+  return iVar1;
+}

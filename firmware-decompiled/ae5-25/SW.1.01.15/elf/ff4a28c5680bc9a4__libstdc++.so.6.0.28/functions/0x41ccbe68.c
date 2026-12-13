@@ -1,0 +1,36 @@
+// 功能：string：查找 first_not_of。
+// 名称：find_first_not_of
+// 地址：0x41ccbe68
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::string::find_first_not_of(char const*, unsigned int, unsigned int) const */
+
+byte * __thiscall
+std::string::find_first_not_of(string *this,char *param_1,uint param_2,uint param_3)
+
+{
+  void *pvVar1;
+  uint uVar2;
+  byte *pbVar3;
+  byte *pbVar4;
+  byte *pbVar5;
+
+  uVar2 = *(uint *)(*(int *)this + -0xc);
+  if (param_2 < uVar2) {
+    pbVar5 = (byte *)(*(int *)this + param_2);
+    if (param_3 == 0) {
+      return (byte *)param_2;
+    }
+    pbVar3 = pbVar5;
+    do {
+      pbVar4 = pbVar3 + 1;
+      pvVar1 = memchr(param_1,(uint)*pbVar3,param_3);
+      if (pvVar1 == (void *)0x0) {
+        return pbVar3 + (param_2 - (int)pbVar5);
+      }
+      pbVar3 = pbVar4;
+    } while (pbVar4 != pbVar5 + (uVar2 - param_2));
+  }
+  return (byte *)0xffffffff;
+}

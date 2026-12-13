@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 Core_Resource_GetClient 的调用。
+// 名称：Core_Resource_AddSurface
+// 地址：0x46bc0
+// 组件：libdirectfb-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+undefined4 Core_Resource_AddSurface(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  uVar2 = 0;
+  if (*(int *)(param_1 + 0x18) != 0) {
+    if ((*(int *)(param_1 + 0x18) == *(int *)(core_dfb + 8)) || (*(int *)(core_dfb + 0x2c) == 0)) {
+      return 0;
+    }
+    iVar1 = Core_Resource_GetClient();
+    if (iVar1 != 0) {
+                    /* WARNING: Could not recover jumptable at 0x00046bea. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      uVar2 = (**(code **)(iVar1 + 0x1c))(iVar1,param_1);
+      return uVar2;
+    }
+    uVar2 = 0x192fa3ac;
+  }
+  return uVar2;
+}

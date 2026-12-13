@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 __strtod_l 的调用。
+// 名称：__convert_to_v<double>
+// 地址：0x2384b0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* void std::__convert_to_v<double>(char const*, double&, std::_Ios_Iostate&, __locale_struct*
+   const&) */
+
+void std::__convert_to_v<double>
+               (char *param_1,double *param_2,_Ios_Iostate *param_3,__locale_struct **param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 extraout_s1;
+  double dVar2;
+  double dVar3;
+  char *local_14;
+
+  uVar1 = __strtod_l(param_1,&local_14,*param_4);
+  dVar2 = (double)CONCAT44(extraout_s1,uVar1);
+  *param_2 = dVar2;
+  if ((local_14 == param_1) || (*local_14 != '\0')) {
+    *(undefined4 *)param_2 = 0;
+    *(undefined4 *)((int)param_2 + 4) = 0;
+    *(undefined4 *)param_3 = 4;
+  }
+  else {
+    dVar3 = 1.79769313486232e+308;
+    if ((1.79769313486232e+308 < dVar2) ||
+       (dVar3 = -1.79769313486232e+308, dVar2 < -1.79769313486232e+308)) {
+      *param_2 = dVar3;
+      *(undefined4 *)param_3 = 4;
+      return;
+    }
+  }
+  return;
+}

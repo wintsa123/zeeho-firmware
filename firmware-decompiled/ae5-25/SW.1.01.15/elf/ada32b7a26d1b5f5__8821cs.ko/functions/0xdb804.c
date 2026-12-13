@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 phydm_cnvrt_2_sign 的调用。
+// 名称：phydm_get_cfo_hz
+// 地址：0xdb804
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+int phydm_get_cfo_hz(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+
+  iVar1 = phydm_cnvrt_2_sign(param_2,param_3);
+  if (param_4 == 10) {
+    iVar1 = iVar1 * 0x131;
+  }
+  else if (param_4 == 0xb) {
+    iVar1 = iVar1 * 0x98;
+  }
+  else if (param_4 == 0xc) {
+    iVar1 = iVar1 * 0x4c;
+  }
+  return iVar1;
+}

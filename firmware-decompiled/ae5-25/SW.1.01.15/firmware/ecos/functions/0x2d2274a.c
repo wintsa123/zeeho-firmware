@@ -1,0 +1,15 @@
+// 功能：功能未能确认；调用 FUN_ram_02d7a990。
+// 名称：FUN_ram_02d2274a
+// 地址：0x2d2274a
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d2274a(int param_1)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = FUN_ram_02d7a990(*(undefined4 *)(param_1 + 8),param_1 + 0xc);
+  *(undefined4 *)(param_1 + 4) = uVar1;
+  return 0;
+}

@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 getpid 的调用。
+// 名称：FUN_000194f8
+// 地址：0x194f8
+// 组件：libblkid.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+void FUN_000194f8(undefined4 *param_1)
+
+{
+  FILE *param0;
+  void *__ptr;
+  __pid_t param2;
+  int iVar1;
+  int *piVar2;
+
+  if (param_1 == (undefined4 *)0x0) {
+    return;
+  }
+  iVar1 = param_1[4];
+  piVar2 = (int *)param_1[5];
+  __ptr = (void *)param_1[1];
+  *(int **)(iVar1 + 4) = piVar2;
+  *piVar2 = iVar1;
+  free(__ptr);
+  param0 = stderr;
+  if (DAT_0004f5b4 << 0x17 < 0) {
+    param2 = getpid();
+    fprintf(param0,"%d: %s: %8s: ",param2,"libblkid","LOWPROBE");
+    FUN_00019368(" free value %s",*param_1);
+  }
+  free(param_1);
+  return;
+}

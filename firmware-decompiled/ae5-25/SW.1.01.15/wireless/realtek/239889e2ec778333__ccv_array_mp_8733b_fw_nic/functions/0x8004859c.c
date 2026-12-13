@@ -1,0 +1,12 @@
+// 功能：将 1 写入 DAT_802071f5。
+// 名称：FUN_8004859c
+// 地址：0x8004859c
+// 组件：ccv_array_mp_8733b_fw_nic
+// 反编译器：Ghidra 12.2
+
+void FUN_8004859c(void)
+
+{
+  DAT_802071f5 = 1;
+  return;
+}

@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_00035dec
+// 地址：0x35dec
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00035dec(byte *param_1,int param_2,uint param_3)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+
+  uVar1 = 0;
+  if (param_1 != (byte *)0x0) {
+    if ((param_2 == 0) || (uVar4 = (*param_1 & 0xf) + 1, param_1 + param_2 < param_1 + uVar4)) {
+      uVar1 = 0;
+    }
+    else {
+      uVar5 = 0;
+      uVar2 = 0;
+      if (3 < uVar4) {
+        uVar4 = 4;
+      }
+      do {
+        uVar3 = uVar2 + 1;
+        uVar5 = uVar5 | (uint)param_1[uVar2] << ((uVar2 & 0x1f) << 3);
+        uVar2 = uVar3;
+      } while (uVar4 != uVar3);
+      if ((1 << (param_3 & 0xff) & uVar5) == 0) {
+        uVar1 = 0;
+      }
+      else {
+        uVar1 = 1;
+      }
+    }
+  }
+  return uVar1;
+}

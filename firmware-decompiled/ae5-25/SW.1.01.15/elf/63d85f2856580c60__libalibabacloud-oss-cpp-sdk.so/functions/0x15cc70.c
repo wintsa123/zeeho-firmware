@@ -1,0 +1,15 @@
+// 功能：通过过程链接表转发对 __gnu_cxx::new_allocator::construct 的调用。
+// 名称：construct<std::__detail::_State<char>,std::__detail::_State<char>>
+// 地址：0x15cc70
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+__gnu_cxx::new_allocator<std::__detail::_State<char>>::
+construct<std::__detail::_State<char>,std::__detail::_State<char>>
+          (new_allocator<std::__detail::_State<char>> *this,_State *param_1,_State *param_2)
+
+{
+  construct<std::__detail::_State<char>,std::__detail::_State<char>>(this,param_1,param_2);
+  return;
+}

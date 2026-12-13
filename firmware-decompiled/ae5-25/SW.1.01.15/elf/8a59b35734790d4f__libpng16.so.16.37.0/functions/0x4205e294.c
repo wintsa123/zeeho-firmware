@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 png_error 的调用。
+// 名称：png_set_gamma
+// 地址：0x4205e294
+// 组件：libpng16.so.16.37.0
+// 反编译器：Ghidra 12.2
+
+void png_set_gamma(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 unaff_r4;
+  undefined4 unaff_r5;
+
+  iVar2 = FUN_4205d788();
+  iVar3 = FUN_4205d788(param_1);
+  iVar1 = FUN_4205d740(param_1,0,iVar3,param_4,unaff_r4,unaff_r5);
+  if (iVar1 != 0) {
+    if (iVar2 == -100000 || iVar2 == -1) {
+      iVar2 = 220000;
+      *(uint *)(param_1 + 0x1c0) = *(uint *)(param_1 + 0x1c0) | 0x1000;
+    }
+    else if (iVar2 == -2 || iVar2 == -50000) {
+      iVar2 = 0x250ac;
+    }
+    if (iVar3 == -100000 || iVar3 == -1) {
+      iVar3 = 0xb18f;
+      *(uint *)(param_1 + 0x1c0) = *(uint *)(param_1 + 0x1c0) | 0x1000;
+    }
+    else if (iVar3 == -2 || iVar3 == -50000) {
+      iVar3 = 0x10175;
+    }
+    else if (iVar3 < 1) {
+                    /* WARNING: Subroutine does not return */
+      png_error(param_1,"invalid file gamma in png_set_gamma");
+    }
+    if (iVar2 < 1) {
+                    /* WARNING: Subroutine does not return */
+      png_error(param_1,"invalid screen gamma in png_set_gamma");
+    }
+    *(int *)(param_1 + 0x410) = iVar3;
+    *(int *)(param_1 + 0x2d0) = iVar2;
+    *(ushort *)(param_1 + 0x45a) = *(ushort *)(param_1 + 0x45a) | 1;
+  }
+  return;
+}

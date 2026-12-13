@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 rtnl_link_af_data、rtnl_link_is_bridge 的调用。
+// 名称：rtnl_link_bridge_unset_flags
+// 地址：0x30514
+// 组件：libnl-route-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+undefined4 rtnl_link_bridge_unset_flags(undefined4 param_1,uint param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = rtnl_link_af_data(param_1,&DAT_000712f4);
+  iVar2 = rtnl_link_is_bridge(param_1);
+  if (iVar2 == 0) {
+    fprintf(stderr,"APPLICATION BUG: %s:%d:%s: %s\n","lib/route/link/bridge.c",0x2b9,
+            "rtnl_link_bridge_unset_flags","A function was expecting a link object of type bridge.")
+    ;
+                    /* WARNING: Subroutine does not return */
+    __assert_fail("0","lib/route/link/bridge.c",0x2b9,"rtnl_link_bridge_unset_flags");
+  }
+  *(uint *)(iVar1 + 0xc) = *(uint *)(iVar1 + 0xc) & ~param_2;
+  *(uint *)(iVar1 + 0x10) = *(uint *)(iVar1 + 0x10) | param_2;
+  *(uint *)(iVar1 + 0x14) = *(uint *)(iVar1 + 0x14) | 8;
+  return 0;
+}

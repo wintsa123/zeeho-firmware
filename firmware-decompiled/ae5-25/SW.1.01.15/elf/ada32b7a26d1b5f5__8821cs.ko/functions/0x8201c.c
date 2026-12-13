@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 memcpy、cfg80211_get_bss 的调用。
+// 名称：rtw_cfg80211_unlink_bss
+// 地址：0x8201c
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_cfg80211_unlink_bss(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined1 auStack_3a4 [4];
+  undefined1 auStack_3a0 [8];
+  undefined4 local_398;
+  undefined1 auStack_394 [68];
+  int local_350;
+  int local_338;
+
+  uVar3 = **(undefined4 **)(param_1 + 0x4744);
+  memcpy(auStack_3a4,(void *)(param_2 + 0x69),0x394);
+  if (local_338 == 1) {
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = 2;
+  }
+  iVar1 = cfg80211_get_bss(uVar3,0,auStack_3a0,auStack_394,local_398,uVar2,local_350 == 0);
+  if (iVar1 != 0) {
+    cfg80211_unlink_bss(uVar3,iVar1);
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: %s(): cfg80211_unlink %s!!\n",&_LC1,&_LC1,"rtw_cfg80211_unlink_bss",
+             auStack_394);
+    }
+    cfg80211_put_bss(**(undefined4 **)(param_1 + 0x4744),iVar1);
+  }
+  return;
+}

@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 qBadAlloc 的调用。
+// 名称：FUN_415140ae
+// 地址：0x415140ae
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_415140ae(undefined4 *param_1,size_t param_2)
+
+{
+  void *pvVar1;
+  undefined4 uVar2;
+
+  param_1[1] = param_2;
+  if ((int)param_2 < 0x101) {
+    param_1[2] = param_1 + 4;
+    uVar2 = 0x100;
+  }
+  else {
+    pvVar1 = malloc(param_2);
+    param_1[2] = pvVar1;
+    if (pvVar1 == (void *)0x0) {
+      qBadAlloc();
+    }
+    uVar2 = param_1[1];
+  }
+  *param_1 = uVar2;
+  return param_1;
+}

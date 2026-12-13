@@ -1,0 +1,59 @@
+// 功能：功能未能确认；可见对 LogPrint、SystemTime::getUs 的调用。
+// 名称：notify
+// 地址：0x15980
+// 组件：libxosal.so
+// 反编译器：Ghidra 12.2
+
+/* XOSAL::Listener::notify(void*, unsigned int, unsigned int) */
+
+ssize_t __thiscall XOSAL::Listener::notify(Listener *this,void *param_1,uint param_2,uint param_3)
+
+{
+  ssize_t sVar1;
+  int *piVar2;
+  char *pcVar3;
+  undefined4 local_30;
+  undefined4 local_2c;
+  uint local_28;
+  undefined4 local_24;
+  undefined8 uStack_20;
+  uint local_18;
+  undefined4 uStack_14;
+
+  if (*(int *)(this + 8) == 0) {
+    sVar1 = -1;
+    LogPrint("<3>[   xosal  ][%s %s %s %d] ERR: ","","src/Listener.cpp","notify",0x2fb,
+             "skt is null\n");
+  }
+  else if (param_1 == (void *)0x0) {
+    sVar1 = -2;
+    LogPrint("<3>[   xosal  ][%s %s %s %d] ERR: ","","src/Listener.cpp","notify",0x300,
+             "opaque is null\n");
+  }
+  else {
+    uStack_20._0_4_ = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+    uStack_20._4_4_ = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+    local_24 = 0;
+    local_2c = 0;
+    local_18 = 0;
+    local_30 = 0x112233;
+    local_28 = param_2;
+    uStack_14 = (undefined4)uStack_20;
+    uStack_20 = SystemTime::getUs();
+    local_18 = param_3;
+    Mutex::lock(*(Mutex **)((int)param_1 + 0x84));
+    sVar1 = send(*(int *)param_1,&local_30,0x20,0);
+    if (sVar1 < 0) {
+      piVar2 = __errno_location();
+      sVar1 = -3;
+      pcVar3 = strerror(*piVar2);
+      LogPrint("<3>[   xosal  ][%s %s %s %d] ERR: ","","src/Listener.cpp","notify",0x30e,
+               "send error: %s\n",pcVar3);
+      Mutex::unlock(*(Mutex **)((int)param_1 + 0x84));
+    }
+    else {
+      Mutex::unlock(*(Mutex **)((int)param_1 + 0x84));
+    }
+  }
+  return sVar1;
+}

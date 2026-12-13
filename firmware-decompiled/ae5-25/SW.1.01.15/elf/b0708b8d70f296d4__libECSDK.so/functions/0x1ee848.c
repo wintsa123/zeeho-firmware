@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 X509_EXTENSION_get_object、OBJ_obj2nid 的调用。
+// 名称：X509_supported_extension
+// 地址：0x1ee848
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int X509_supported_extension(X509_EXTENSION *ex)
+
+{
+  ASN1_OBJECT *o;
+  void *pvVar1;
+  int iVar2;
+  int local_c;
+
+  o = X509_EXTENSION_get_object(ex);
+  local_c = OBJ_obj2nid(o);
+  iVar2 = 0;
+  if (local_c != 0) {
+    pvVar1 = OBJ_bsearch_(&local_c,&DAT_002e0f48,0xc,4,(cmp *)&LAB_001ee1d8_1);
+    iVar2 = 0;
+    if (pvVar1 != (void *)0x0) {
+      iVar2 = 1;
+    }
+  }
+  return iVar2;
+}

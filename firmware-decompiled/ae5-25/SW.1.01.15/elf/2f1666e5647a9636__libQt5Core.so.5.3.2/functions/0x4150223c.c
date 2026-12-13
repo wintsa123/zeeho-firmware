@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 QListData::detach 的调用。
+// 名称：FUN_4150223c
+// 地址：0x4150223c
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_4150223c(QListData *param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar2 = *(int *)param_1;
+  iVar3 = *(int *)(iVar2 + 8);
+  uVar1 = QListData::detach(param_1,param_2);
+  iVar4 = *(int *)param_1;
+  FUN_415021a6(param_1,iVar4 + 0x10 + *(int *)(iVar4 + 8) * 4,
+               iVar4 + 0x10 + *(int *)(iVar4 + 0xc) * 4,iVar2 + 0x10 + iVar3 * 4);
+  iVar2 = FUN_414d5546(uVar1);
+  if (iVar2 == 0) {
+    FUN_414feff0(uVar1);
+    return;
+  }
+  return;
+}

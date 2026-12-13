@@ -1,0 +1,46 @@
+// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x30 处的操作。
+// 名称：FUN_0004f5f8
+// 地址：0x4f5f8
+// 组件：libnl-route-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+void FUN_0004f5f8(int param_1)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined1 *puVar4;
+  int iVar5;
+  undefined4 *puVar6;
+  undefined4 uVar7;
+
+  if (*(int *)(param_1 + 0x14) == 0) {
+    return;
+  }
+  iVar2 = *(int *)(*(int *)(param_1 + 0x14) + *(int *)(param_1 + 0xc) * 4);
+  if (iVar2 != 0) {
+    FUN_0004f5b4(iVar2,param_1);
+    iVar2 = *(int *)(param_1 + 0x14);
+    iVar5 = *(int *)(param_1 + 0xc);
+    *(undefined4 *)(iVar2 + iVar5 * 4) = 0;
+    if (iVar5 != 0) {
+      *(int *)(param_1 + 0xc) = iVar5 + -1;
+    }
+    if ((iVar2 != 0) &&
+       (puVar6 = *(undefined4 **)(iVar2 + *(int *)(param_1 + 0xc) * 4), puVar6 != (undefined4 *)0x0)
+       ) {
+      puVar4 = (undefined1 *)puVar6[2];
+      uVar3 = puVar6[4];
+      uVar7 = *puVar6;
+      *(undefined1 **)(param_1 + 0x24) = puVar4;
+      *(undefined4 *)(param_1 + 0x1c) = uVar3;
+      *(undefined1 **)(param_1 + 0x50) = puVar4;
+      *(undefined4 *)(param_1 + 4) = uVar7;
+      uVar1 = *puVar4;
+      *(undefined4 *)(param_1 + 0x30) = 1;
+      *(undefined1 *)(param_1 + 0x18) = uVar1;
+    }
+  }
+  return;
+}

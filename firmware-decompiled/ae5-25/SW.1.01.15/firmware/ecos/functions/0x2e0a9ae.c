@@ -1,0 +1,35 @@
+// 功能：功能未能确认；调用 FUN_ram_02d10d20、FUN_ram_02d114ec。
+// 名称：FUN_ram_02e0a9ae
+// 地址：0x2e0a9ae
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02e0a9ae(int param_1,undefined4 param_2,uint param_3,int param_4,int *param_5)
+
+{
+  ulonglong uVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  uint uVar5;
+
+  uVar5 = *(uint *)(param_1 + 0x130);
+  if ((uVar5 == 0) || (param_4 < 0)) {
+    return 0xffffffff;
+  }
+  uVar2 = FUN_ram_02d10d20(param_3 + 45000,param_4 + (uint)(param_3 + 45000 < param_3),90000,0);
+  uVar3 = FUN_ram_02d114ec(*(undefined4 *)(param_1 + 8),*(undefined4 *)(param_1 + 0xc),uVar5,0);
+  if (uVar3 < uVar2) {
+    return 0xffffffee;
+  }
+  uVar1 = (ulonglong)uVar2 * (ulonglong)uVar5 & 0xfffffe00000001ff;
+  uVar5 = (uint)((ulonglong)uVar2 * (ulonglong)uVar5) >> 9;
+  uVar2 = (uint)(uVar1 >> 0x20) | uVar5 << 0x17;
+  iVar4 = uVar5 << 9;
+  *(int *)(param_1 + 0x14c) = (int)uVar1;
+  *param_5 = iVar4;
+  param_5[1] = uVar2;
+  *(int *)(param_1 + 0x158) = iVar4;
+  *(uint *)(param_1 + 0x15c) = uVar2;
+  return 0;
+}

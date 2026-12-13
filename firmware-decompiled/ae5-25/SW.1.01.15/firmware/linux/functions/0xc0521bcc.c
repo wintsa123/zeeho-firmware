@@ -1,0 +1,13 @@
+// 功能：功能未能确认；可见对 blk_mq_freeze_queue_start、blk_mq_freeze_queue_wait 的调用。
+// 名称：blk_freeze_queue
+// 地址：0xc0521bcc
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void blk_freeze_queue(undefined4 param_1)
+
+{
+  blk_mq_freeze_queue_start();
+  blk_mq_freeze_queue_wait(param_1);
+  return;
+}

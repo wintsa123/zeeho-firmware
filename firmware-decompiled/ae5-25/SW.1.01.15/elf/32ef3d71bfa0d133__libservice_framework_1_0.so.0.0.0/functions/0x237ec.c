@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：do_construct
+// 地址：0x237ec
+// 组件：libservice_framework_1_0.so.0.0.0
+// 反编译器：Ghidra 12.2
+
+/* android::SortedVector<android::key_value_pair_t<int, android::sp<accessory::INotifierShell> >
+   >::do_construct(void*, unsigned int) const */
+
+SortedVector<android::key_value_pair_t<int,android::sp<accessory::INotifierShell>>> * __thiscall
+android::SortedVector<android::key_value_pair_t<int,android::sp<accessory::INotifierShell>>>::
+do_construct(SortedVector<android::key_value_pair_t<int,android::sp<accessory::INotifierShell>>>
+             *this,void *param_1,uint param_2)
+
+{
+  bool bVar1;
+
+  while (bVar1 = param_2 != 0, param_2 = param_2 - 1, bVar1) {
+    *(undefined4 *)((int)param_1 + 4) = 0;
+    param_1 = (void *)((int)param_1 + 8);
+  }
+  return this;
+}

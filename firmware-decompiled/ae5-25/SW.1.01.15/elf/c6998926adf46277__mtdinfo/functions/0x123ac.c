@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 strlen、sprintf 的调用。
+// 名称：FUN_000123ac
+// 地址：0x123ac
+// 组件：mtdinfo
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000123ac(char *param_1,undefined4 param_2,uint *param_3)
+
+{
+  char *__s;
+  int iVar1;
+  size_t sVar2;
+  int iVar3;
+  int *piVar4;
+  undefined4 uVar5;
+  uint auStack_38 [4];
+  uint local_28;
+  int iStack_24;
+
+  sVar2 = strlen(param_1);
+  iVar1 = -(sVar2 + 0x39 & 0xfffffff8);
+  __s = (char *)((int)auStack_38 + iVar1 + 0x10);
+  sprintf(__s,param_1,param_2);
+  iVar3 = FUN_000121fc(__s,&local_28);
+  if (iVar3 == 0) {
+    if (iStack_24 < (int)(uint)(local_28 < 0x80000000)) {
+      *param_3 = local_28;
+      uVar5 = 0;
+    }
+    else {
+      *(char **)((int)auStack_38 + iVar1 + 8) = __s;
+      *(uint *)((int)auStack_38 + iVar1) = local_28;
+      *(int *)((int)auStack_38 + iVar1 + 4) = iStack_24;
+      fprintf(stderr,"%s: error!: value %lld read from file \"%s\" is out of range\n","libmtd",
+              *(longlong *)((int)auStack_38 + iVar1),*(char **)((int)auStack_38 + iVar1 + 8));
+      piVar4 = __errno_location();
+      uVar5 = 0xffffffff;
+      *piVar4 = 0x16;
+    }
+  }
+  else {
+    uVar5 = 0xffffffff;
+  }
+  return uVar5;
+}

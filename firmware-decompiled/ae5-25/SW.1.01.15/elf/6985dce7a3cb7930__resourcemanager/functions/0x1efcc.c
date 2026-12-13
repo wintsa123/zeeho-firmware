@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 android::VectorImpl::clear、android::String8::clear 的调用。
+// 名称：FUN_0001efcc
+// 地址：0x1efcc
+// 组件：resourcemanager
+// 反编译器：Ghidra 12.2
+
+void FUN_0001efcc(int param_1,undefined4 *param_2)
+
+{
+  *(undefined4 *)(param_1 + 0x14) = *param_2;
+  *(undefined4 *)(param_1 + 0x18) = param_2[1];
+  *(undefined4 *)(param_1 + 0x1c) = param_2[2];
+  if (*(int *)(param_1 + 0x2c) << 0x1b < 0) {
+    android::VectorImpl::clear();
+  }
+  if (*(int *)(param_1 + 0x2c) << 0x1f < 0) {
+    *(undefined4 *)(param_1 + 0x94) = 0xffffffff;
+    *(undefined4 *)(param_1 + 0x8c) = 0;
+    *(undefined4 *)(param_1 + 0x90) = 0xffffffff;
+    android::String8::clear();
+    return;
+  }
+  return;
+}

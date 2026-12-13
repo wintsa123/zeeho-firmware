@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 _rtw_memset、_rtw_spinlock_init 的调用。
+// 名称：_rtw_init_sta_xmit_priv
+// 地址：0x54efc
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void _rtw_init_sta_xmit_priv(int param_1)
+
+{
+  _rtw_memset(param_1,0,0x9c);
+  _rtw_spinlock_init(param_1);
+  FUN_00054e54(param_1 + 8);
+  FUN_00054e54(param_1 + 0x1c);
+  FUN_00054e54(param_1 + 0x30);
+  FUN_00054e54(param_1 + 0x44);
+  FUN_00054e54(param_1 + 0x58);
+  _rtw_init_listhead(param_1 + 0x6c);
+  _rtw_init_listhead(param_1 + 0x74);
+  return;
+}

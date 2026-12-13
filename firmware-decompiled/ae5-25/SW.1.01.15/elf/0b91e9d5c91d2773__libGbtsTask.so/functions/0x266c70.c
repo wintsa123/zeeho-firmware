@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy_to_bd_addr 的调用。
+// 名称：FUN_00266c70
+// 地址：0x266c70
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00266c70(undefined4 param_1,undefined1 param_2)
+
+{
+  int iVar1;
+  undefined2 *puVar2;
+
+  iVar1 = __stack_chk_guard;
+  puVar2 = (undefined2 *)CsrPmemAlloc(0x10);
+  *(undefined1 *)(puVar2 + 6) = param_2;
+  *puVar2 = 0x3c8;
+  tbdaddr_copy_to_bd_addr(puVar2 + 2,param_1);
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  send_dm_sm_common(puVar2,0);
+  return;
+}

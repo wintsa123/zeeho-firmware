@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 xmlDictLookup 的调用。
+// 名称：xmlExpNewAtom
+// 地址：0x89c34
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+undefined4 xmlExpNewAtom(undefined4 *param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  bool bVar3;
+
+  bVar3 = param_1 == (undefined4 *)0x0 || param_2 == 0;
+  if ((param_1 == (undefined4 *)0x0 || param_2 == 0) ||
+     (iVar1 = xmlDictLookup(*param_1), iVar1 == 0)) {
+    return 0;
+  }
+  uVar2 = FUN_00088b40(param_1,2,0,0,iVar1,bVar3,bVar3);
+  return uVar2;
+}

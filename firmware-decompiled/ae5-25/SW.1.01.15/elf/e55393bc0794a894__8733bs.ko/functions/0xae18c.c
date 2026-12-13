@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 Init_ODM_ComInfo、odm_cmn_info_init 的调用。
+// 名称：rtl8733b_phy_init_dm_priv
+// 地址：0xae18c
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtl8733b_phy_init_dm_priv(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar2 = *(int *)(param_1 + 0x44f0);
+  iVar1 = iVar2 + 0x3e98;
+  Init_ODM_ComInfo();
+  odm_cmn_info_init(iVar1,0xd,*(undefined1 *)(iVar2 + 0x69),0);
+  odm_cmn_info_init(iVar1,4,0x1000000,0);
+  if (3 < rtw_drv_log_level) {
+    printk("%s%sRTW: %s: Fv=%d Cv=%d\n",&_LC1,&_LC1,"init_phydm_cominfo",
+           *(undefined4 *)(iVar2 + 0xc),*(undefined4 *)(iVar2 + 8));
+  }
+  odm_cmn_info_init(iVar1,6,*(undefined4 *)(iVar2 + 0xc),0);
+  odm_cmn_info_init(iVar1,5,*(undefined4 *)(iVar2 + 8),0);
+  odm_cmn_info_init(iVar1,0x30,*(char *)(iVar2 + 0x38f8) == '\x01',0);
+  odm_init_all_timers(iVar1);
+  return;
+}

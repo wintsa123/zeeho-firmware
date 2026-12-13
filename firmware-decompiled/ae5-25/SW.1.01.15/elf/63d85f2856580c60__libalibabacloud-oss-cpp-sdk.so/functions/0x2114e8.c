@@ -1,0 +1,34 @@
+// 功能：构造 UploadPartCopyRequest 对象。
+// 名称：UploadPartCopyRequest
+// 地址：0x2114e8
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* AlibabaCloud::OSS::UploadPartCopyRequest::UploadPartCopyRequest(std::__cxx11::string const&,
+   std::__cxx11::string const&, std::__cxx11::string const&, std::__cxx11::string const&,
+   std::__cxx11::string const&, int) */
+
+UploadPartCopyRequest * __thiscall
+AlibabaCloud::OSS::UploadPartCopyRequest::UploadPartCopyRequest
+          (UploadPartCopyRequest *this,string *param_1,string *param_2,string *param_3,
+          string *param_4,string *param_5,int param_6)
+
+{
+  OssObjectRequest::OssObjectRequest((OssObjectRequest *)this,param_1,param_2);
+  *(undefined ***)this = &PTR__UploadPartCopyRequest_00274b90;
+  std::__cxx11::string::string((string *)(this + 0x90),param_5);
+  std::__cxx11::string::string((string *)(this + 0xa8),param_3);
+  std::__cxx11::string::string((string *)(this + 0xc0),param_4);
+  *(int *)(this + 0xd8) = param_6;
+  this[0xf0] = (UploadPartCopyRequest)0x0;
+  std::__cxx11::string::string((string *)(this + 0xf4));
+  this[0x10c] = (UploadPartCopyRequest)0x0;
+  std::__cxx11::string::string((string *)(this + 0x110));
+  this[0x128] = (UploadPartCopyRequest)0x0;
+  std::__cxx11::string::string((string *)(this + 300));
+  this[0x144] = (UploadPartCopyRequest)0x0;
+  std::__cxx11::string::string((string *)(this + 0x148));
+  this[0x160] = (UploadPartCopyRequest)0x0;
+  *(undefined8 *)(this + 0x168) = 0;
+  return this;
+}

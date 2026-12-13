@@ -1,0 +1,17 @@
+// 功能：析构 _Vector_impl 对象。
+// 名称：~_Vector_impl
+// 地址：0x36388c
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Vector_base<unsigned char, std::allocator<unsigned char> >::_Vector_impl::~_Vector_impl()
+    */
+
+_Vector_impl * __thiscall
+std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_Vector_impl::~_Vector_impl
+          (_Vector_impl *this)
+
+{
+  allocator<unsigned_char>::~allocator((allocator<unsigned_char> *)this);
+  return this;
+}

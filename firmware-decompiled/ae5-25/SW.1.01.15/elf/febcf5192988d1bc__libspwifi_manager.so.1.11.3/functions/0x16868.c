@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、std::__cxx11::string::_M_dispose 的调用。
+// 名称：getVersion
+// 地址：0x16868
+// 组件：libspwifi_manager.so.1.11.3
+// 反编译器：Ghidra 12.2
+
+/* spnetwork::SPWifiManagerImpl::getVersion(std::__cxx11::string&, std::__cxx11::string&) */
+
+void __thiscall
+spnetwork::SPWifiManagerImpl::getVersion(SPWifiManagerImpl *this,string *param_1,string *param_2)
+
+{
+  undefined1 auStack_48 [24];
+  undefined1 auStack_30 [28];
+
+  FUN_00015e20(auStack_48,"SPWifiManagerImpl","SPWifiManagerImpl","getVersion",0);
+  std::__cxx11::string::operator=(param_1,"1.11");
+  (**(code **)(**(int **)(this + 0x10) + 0x20))(auStack_30);
+  std::__cxx11::string::_M_assign(param_2);
+  std::__cxx11::string::_M_dispose();
+  FUN_00015f04(auStack_48);
+  return;
+}

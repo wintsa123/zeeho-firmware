@@ -1,0 +1,22 @@
+// 功能：功能未能确认；函数体调用了 FUN_00056fac。
+// 名称：FUN_00057004
+// 地址：0x57004
+// 组件：libsqlite3.so.0.8.6
+// 反编译器：Ghidra 12.2
+
+int FUN_00057004(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+
+  if (*(int *)(param_1 + 0x34) == 0) {
+    return 0;
+  }
+  do {
+    if ((param_2 - *(int *)(param_1 + 0x28)) + param_3 <= *(int *)(param_1 + 0x30)) {
+      return 0;
+    }
+    iVar1 = FUN_00056fac(param_1);
+  } while (*(int *)(param_1 + 0x34) != 0 && iVar1 == 0);
+  return iVar1;
+}

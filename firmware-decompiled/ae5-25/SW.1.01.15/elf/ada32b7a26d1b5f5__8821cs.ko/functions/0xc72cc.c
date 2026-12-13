@@ -1,0 +1,67 @@
+// 功能：功能未能确认；可见对 cnv_to_sdio_bus_offset_88xx 的调用。
+// 名称：sdio_reg_rn_88xx
+// 地址：0xc72cc
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+int sdio_reg_rn_88xx(int param_1,uint param_2,uint param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  uint local_24;
+
+  local_24 = param_2;
+  if ((param_2 & 0xffff0000) == 0) {
+    (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+              (*(undefined4 *)(param_1 + 0x120),0,1,"[ERR]offset 0x%x\n",param_2);
+    iVar1 = 0x17;
+  }
+  else {
+    iVar2 = *(int *)(param_1 + 0x21c);
+    iVar1 = cnv_to_sdio_bus_offset_88xx(param_1,&local_24);
+    if (iVar1 == 0) {
+      if ((*(char *)(param_1 + 0x23c) == '\x01') || (*(int *)(param_1 + 0x1cc) == 0)) {
+        (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+                  (*(undefined4 *)(param_1 + 0x120),0,1,"[ERR]power off\n");
+        iVar1 = 0x17;
+      }
+      else if ((iVar2 - 1U < 2) && ((param_3 & 3) != 0)) {
+        if (*(char *)(param_1 + 0x234) == '\x01') {
+          (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+                    (*(undefined4 *)(param_1 + 0x120),0,2,"[WARN]reg_rn !align,addr 0x%x,siz %d\n",
+                     local_24,param_3);
+          *(int *)(param_1 + 0x24c) = *(int *)(param_1 + 0x24c) + 1;
+        }
+        iVar3 = (param_3 & 0xfffffffc) + 4;
+        iVar2 = (**(code **)(*(int *)(param_1 + 300) + 0x4c))
+                          (*(undefined4 *)(param_1 + 0x120),iVar3);
+        if (iVar2 == 0) {
+          (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+                    (*(undefined4 *)(param_1 + 0x120),0,1,"[ERR]malloc!!\n");
+          iVar1 = 4;
+        }
+        else {
+          (**(code **)(*(int *)(param_1 + 300) + 0x54))
+                    (*(undefined4 *)(param_1 + 0x120),iVar2,0,iVar3);
+          (**(code **)(*(int *)(param_1 + 300) + 0x10))
+                    (*(undefined4 *)(param_1 + 0x120),local_24,iVar3,iVar2);
+          (**(code **)(*(int *)(param_1 + 300) + 0x50))
+                    (*(undefined4 *)(param_1 + 0x120),param_4,iVar2,param_3);
+          (**(code **)(*(int *)(param_1 + 300) + 0x48))
+                    (*(undefined4 *)(param_1 + 0x120),iVar2,iVar3);
+        }
+      }
+      else {
+        (**(code **)(*(int *)(param_1 + 300) + 0x10))
+                  (*(undefined4 *)(param_1 + 0x120),local_24,param_3,param_4);
+      }
+    }
+    else {
+      (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+                (*(undefined4 *)(param_1 + 0x120),0,1,"[ERR]convert offset\n");
+    }
+  }
+  return iVar1;
+}

@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 ostream::flush 的调用。
+// 名称：flush<char,std::char_traits<char>>
+// 地址：0x285330
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::ostream& std::flush<char, std::char_traits<char> >(std::ostream&) */
+
+ostream * std::flush<char,std::char_traits<char>>(ostream *param_1)
+
+{
+  ostream *poVar1;
+
+  poVar1 = (ostream *)ostream::flush(param_1);
+  return poVar1;
+}

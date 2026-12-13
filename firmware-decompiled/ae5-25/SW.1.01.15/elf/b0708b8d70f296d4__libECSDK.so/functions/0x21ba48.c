@@ -1,0 +1,11 @@
+// 功能：功能未能确认。
+// 名称：CMAC_CTX_get0_cipher_ctx
+// 地址：0x21ba48
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+EVP_CIPHER_CTX * CMAC_CTX_get0_cipher_ctx(CMAC_CTX *ctx)
+
+{
+  return (EVP_CIPHER_CTX *)ctx;
+}

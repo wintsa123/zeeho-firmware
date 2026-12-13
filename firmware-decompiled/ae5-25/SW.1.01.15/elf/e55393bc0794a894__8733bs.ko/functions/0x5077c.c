@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 printk 的调用。
+// 名称：rtw_ap_set_wep_key
+// 地址：0x5077c
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_ap_set_wep_key(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,
+                       undefined1 param_5)
+
+{
+  undefined4 uVar1;
+
+  if (param_3 == 5) {
+    uVar1 = 1;
+  }
+  else if (param_3 == 0xd) {
+    uVar1 = 5;
+  }
+  else {
+    uVar1 = 0;
+  }
+  if (3 < rtw_drv_log_level) {
+    printk("%s%sRTW: %s\n",&_LC2,&_LC2,"rtw_ap_set_wep_key");
+  }
+  FUN_0004ed5a(param_1,param_2,uVar1,param_4,param_5);
+  return;
+}

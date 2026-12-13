@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 VectorUnsignedToFloat 的调用。
+// 名称：FUN_00018940
+// 地址：0x18940
+// 组件：libplist-2.0.so.3.3.0
+// 反编译器：Ghidra 12.2
+
+undefined8 FUN_00018940(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  uint in_fpscr;
+  double dVar2;
+
+  dVar2 = (double)CONCAT44(param_2,param_1) * 2.3283064365386963e-10;
+  iVar1 = (uint)(0.0 < dVar2) * (int)(longlong)dVar2;
+  dVar2 = (double)VectorUnsignedToFloat(iVar1,(byte)(in_fpscr >> 0x16) & 3);
+  dVar2 = (double)CONCAT44(param_2,param_1) - dVar2 * 4294967296.0;
+  return CONCAT44(iVar1,(uint)(0.0 < dVar2) * (int)(longlong)dVar2);
+}

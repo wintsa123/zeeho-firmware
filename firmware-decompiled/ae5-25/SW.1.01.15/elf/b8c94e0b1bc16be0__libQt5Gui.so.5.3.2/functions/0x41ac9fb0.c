@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 QWaitCondition::wait 的调用。
+// 名称：wait
+// 地址：0x41ac9fb0
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void QWaitCondition::wait(QMutex *param_1,ulong param_2)
+
+{
+  wait(param_1,param_2);
+  return;
+}

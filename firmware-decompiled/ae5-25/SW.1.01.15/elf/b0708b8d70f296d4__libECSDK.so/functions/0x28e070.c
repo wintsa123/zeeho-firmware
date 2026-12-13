@@ -1,0 +1,18 @@
+// 功能：构造 wstring 对象。
+// 名称：wstring<wchar_t*,void>
+// 地址：0x28e070
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::wstring::wstring<wchar_t*, void>(wchar_t*, wchar_t*, std::allocator<wchar_t>
+   const&) */
+
+wstring * __thiscall
+std::__cxx11::wstring::wstring<wchar_t*,void>
+          (wstring *this,wchar_t *param_1,wchar_t *param_2,allocator *param_3)
+
+{
+  *(wstring **)this = this + 8;
+  _M_construct<wchar_t*>();
+  return this;
+}

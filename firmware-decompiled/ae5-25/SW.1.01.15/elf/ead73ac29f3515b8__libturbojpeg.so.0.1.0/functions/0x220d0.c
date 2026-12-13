@@ -1,0 +1,61 @@
+// 功能：功能未能确认；可见将 0x3e0000000c 写入 puVar2 偏移 5 处的操作。
+// 名称：FUN_000220d0
+// 地址：0x220d0
+// 组件：libturbojpeg.so.0.1.0
+// 反编译器：Ghidra 12.2
+
+void FUN_000220d0(int *param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  void *__s;
+  undefined4 *puVar2;
+  int iVar3;
+  int iVar4;
+
+  param_1[1] = 0;
+  if (param_2 != 0x3e) {
+    puVar2 = (undefined4 *)*param_1;
+    *(undefined8 *)(puVar2 + 5) = 0x3e0000000c;
+    puVar2[7] = param_2;
+    (*(code *)*puVar2)();
+  }
+  if (param_3 != 0x1d0) {
+    puVar2 = (undefined4 *)*param_1;
+    *(undefined8 *)(puVar2 + 5) = 0x1d000000015;
+    puVar2[7] = param_3;
+    (*(code *)*puVar2)(param_1);
+  }
+  iVar4 = *param_1;
+  iVar3 = param_1[3];
+  memset(param_1,0,0x1d0);
+  param_1[4] = 1;
+  *param_1 = iVar4;
+  param_1[3] = iVar3;
+  FUN_0003ca8c(param_1);
+  iVar3 = *(int *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  iVar4 = *(int *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  iVar1 = *(int *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  param_1[2] = 0;
+  param_1[6] = 0;
+  param_1[0x29] = 0;
+  param_1[0x2a] = iVar3;
+  param_1[0x2b] = iVar4;
+  param_1[0x2c] = iVar1;
+  param_1[0x2d] = 0;
+  param_1[0x2e] = iVar3;
+  param_1[0x2f] = iVar4;
+  param_1[0x30] = iVar1;
+  param_1[0x31] = 0;
+  param_1[0x32] = iVar3;
+  param_1[0x33] = iVar4;
+  param_1[0x34] = iVar1;
+  param_1[0x4c] = 0;
+  FUN_0002c004(param_1);
+  FUN_0002a230(param_1);
+  param_1[5] = 200;
+  __s = (void *)(**(code **)param_1[1])(param_1,0,0x48);
+  param_1[0x69] = (int)__s;
+  memset(__s,0,0x48);
+  return;
+}

@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 _rtw_memset、printk 的调用。
+// 名称：rtw_halmac_rx_agg_switch
+// 地址：0xb6d22
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+int rtw_halmac_rx_agg_switch(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 local_20;
+  undefined1 local_1c;
+  undefined1 local_1b;
+  undefined1 local_1a;
+  undefined1 local_19;
+
+  iVar3 = *(int *)(*(int *)(param_1 + 0xf8) + 0x44f0);
+  iVar1 = *(int *)(param_1 + 0xd3c);
+  iVar2 = *(int *)(iVar1 + 0x104);
+  _rtw_memset(&local_20,0);
+  local_20 = 0;
+  local_19 = 1;
+  if (param_2 == 1) {
+    local_20 = 1;
+    local_1c = 0;
+    if (*(short *)(iVar3 + 0xa320) != 0) {
+      local_1c = 1;
+      local_1b = *(undefined1 *)(iVar3 + 0xa321);
+      local_1a = *(undefined1 *)(iVar3 + 0xa320);
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: %s: RX aggregation threshold: timeout=%u size=%u\n",&_LC1,&_LC1,
+               "rtw_halmac_rx_agg_switch",local_1b,local_1a);
+      }
+    }
+  }
+  iVar1 = (**(code **)(iVar2 + 0x34))(iVar1,&local_20);
+  return -(uint)(iVar1 != 0);
+}

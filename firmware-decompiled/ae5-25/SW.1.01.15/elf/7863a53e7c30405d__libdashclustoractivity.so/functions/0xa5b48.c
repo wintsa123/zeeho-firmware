@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 BaseTheme::getUnlockNotify 的调用。
+// 名称：getUnlockNotify
+// 地址：0xa5b48
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+void BaseTheme::getUnlockNotify(void)
+
+{
+  getUnlockNotify();
+  return;
+}

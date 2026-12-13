@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 QWidget::update 的调用。
+// 名称：slots_MoveTimeout
+// 地址：0x1488f0
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+/* ProblemFeedback::slots_MoveTimeout() */
+
+void __thiscall ProblemFeedback::slots_MoveTimeout(ProblemFeedback *this)
+
+{
+  int iVar1;
+
+  if (*(int *)(this + 0xf4) < 1) {
+    if ((*(int *)(this + 0xf4) == 0) || (*(int *)(this + 0xf0) < 1)) goto LAB_0014890a;
+    iVar1 = *(int *)(this + 0xf0) + -1;
+  }
+  else {
+    if (*(int *)(this + 0x110) <= *(int *)(this + 0xf0)) goto LAB_0014890a;
+    iVar1 = *(int *)(this + 0xf0) + 1;
+  }
+  *(int *)(this + 0xf0) = iVar1;
+LAB_0014890a:
+  QWidget::update();
+  return;
+}

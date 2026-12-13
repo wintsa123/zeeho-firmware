@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 std::string::string 的调用。
+// 名称：do_positive_sign
+// 地址：0x23d1e4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::moneypunct<char, true>::do_positive_sign() const */
+
+void std::moneypunct<char,true>::do_positive_sign(void)
+
+{
+  string *in_r0;
+  int in_r1;
+  allocator aaStack_c [4];
+
+  std::string::string(in_r0,*(char **)(*(int *)(in_r1 + 8) + 0x1c),aaStack_c);
+  return;
+}

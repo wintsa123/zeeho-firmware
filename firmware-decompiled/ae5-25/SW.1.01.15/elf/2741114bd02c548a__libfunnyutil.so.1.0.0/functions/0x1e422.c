@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 QString::toUtf8_helper、QTextCodec::codecForName 的调用。
+// 名称：FUN_0001e422
+// 地址：0x1e422
+// 组件：libfunnyutil.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+QString * FUN_0001e422(QString *param_1,char *param_2)
+
+{
+  int iVar1;
+  QString *pQStack_20;
+  char *pcStack_1c;
+
+  pQStack_20 = param_1;
+  pcStack_1c = param_2;
+  QString::toUtf8_helper((QString *)&pcStack_1c);
+  iVar1 = QTextCodec::codecForName((QByteArray *)&pcStack_1c);
+  QByteArray::~QByteArray((QByteArray *)&pcStack_1c);
+  if (iVar1 == 0) {
+    QString::QString(param_1,param_2);
+  }
+  else {
+    QTextCodec::toUnicode((char *)&pQStack_20);
+    QString::toUtf8_helper((QString *)&pcStack_1c);
+    QString::fromUtf8(param_1,(QByteArray *)&pcStack_1c);
+    QByteArray::~QByteArray((QByteArray *)&pcStack_1c);
+    QString::~QString((QString *)&pQStack_20);
+  }
+  return param_1;
+}

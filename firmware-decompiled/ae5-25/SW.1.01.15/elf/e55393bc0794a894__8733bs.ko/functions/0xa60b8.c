@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 printk、odm_cmn_info_update 的调用。
+// 名称：rtw_phydm_update_ap_vendor_ie
+// 地址：0xa60b8
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_phydm_update_ap_vendor_ie(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+
+  iVar3 = *(int *)(param_1 + 0x44f0) + 0x3e98;
+  if (*(char *)(*(int *)(param_1 + 0x14) + 0xfc) == '\0') {
+    uVar2 = 0;
+  }
+  else {
+    iVar1 = *(int *)(*(int *)(param_1 + 0x14) + 0xf8);
+    uVar2 = 0;
+    if (iVar1 != 0) {
+      if (*(char *)(iVar1 + 0xac6) == '\x05') {
+        uVar2 = 1;
+      }
+      else {
+        uVar2 = 0;
+      }
+    }
+  }
+  if (3 < rtw_drv_log_level) {
+    printk("%s%sRTW: %s ODM_CMNINFO_HUAWEI_HWID:%d ATHEROS_HWID:%d\n",&_LC2,&_LC2,
+           "rtw_phydm_update_ap_vendor_ie",uVar2,uVar2);
+  }
+  odm_cmn_info_update(iVar3,0x2e,uVar2,0);
+  odm_cmn_info_update(iVar3,0x2f,uVar2,0);
+  return;
+}

@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 ASN1_item_sign_ctx 的调用。
+// 名称：X509_sign_ctx
+// 地址：0x1e7c3c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int X509_sign_ctx(X509 *x,EVP_MD_CTX *ctx)
+
+{
+  int iVar1;
+  X509_CINF *asn;
+
+  asn = x->cert_info;
+  (asn->enc).modified = 1;
+  iVar1 = ASN1_item_sign_ctx((ASN1_ITEM *)X509_CINF_it,asn->signature,x->sig_alg,x->signature,asn,
+                             ctx);
+  return iVar1;
+}

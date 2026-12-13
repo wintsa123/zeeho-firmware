@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 strrchr 的调用。
+// 名称：FUN_00013bb0
+// 地址：0x13bb0
+// 组件：hostapd_cli
+// 反编译器：Ghidra 12.2
+
+int FUN_00013bb0(char *param_1,int param_2)
+
+{
+  char *pcVar1;
+  int iVar2;
+
+  iVar2 = 0;
+LAB_00013bba:
+  do {
+    for (; *param_1 == ' '; param_1 = param_1 + 1) {
+    }
+    if (*param_1 == '\0') {
+      return iVar2;
+    }
+    *(char **)(param_2 + iVar2 * 4) = param_1;
+    iVar2 = iVar2 + 1;
+    if (iVar2 == 10) {
+      return 10;
+    }
+    if ((*param_1 == '\"') && (pcVar1 = strrchr(param_1,0x22), pcVar1 != (char *)0x0)) {
+      param_1 = pcVar1 + 1;
+    }
+    do {
+      pcVar1 = param_1;
+      param_1 = pcVar1;
+      if (*pcVar1 == '\0') goto LAB_00013bba;
+      param_1 = pcVar1 + 1;
+    } while (*pcVar1 != ' ');
+    *pcVar1 = '\0';
+  } while( true );
+}

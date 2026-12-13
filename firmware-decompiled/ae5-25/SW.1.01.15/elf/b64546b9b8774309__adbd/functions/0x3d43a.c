@@ -1,0 +1,45 @@
+// 功能：功能未能确认；检查条件 param_1[1] == 0。
+// 名称：FUN_0003d43a
+// 地址：0x3d43a
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+uint FUN_0003d43a(uint *param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint local_18;
+  uint local_c;
+
+  if (*param_1 < param_2) {
+    if (param_1[2] < param_2) {
+      uVar1 = (param_2 + 3) / 3 << 2;
+      if (param_1[1] == 0) {
+        local_c = FUN_00029df8(uVar1,"buffer.c",0x6e);
+      }
+      else {
+        local_c = FUN_00029ee4(param_1[1],uVar1,"buffer.c",0x70);
+      }
+      if (local_c == 0) {
+        FUN_00020326(7,100,0x41,"buffer.c",0x73);
+        local_18 = 0;
+      }
+      else {
+        param_1[1] = local_c;
+        param_1[2] = uVar1;
+        memset((void *)(param_1[1] + *param_1),0,param_2 - *param_1);
+        *param_1 = param_2;
+        local_18 = param_2;
+      }
+      param_2 = local_18;
+    }
+    else {
+      memset((void *)(param_1[1] + *param_1),0,param_2 - *param_1);
+      *param_1 = param_2;
+    }
+  }
+  else {
+    *param_1 = param_2;
+  }
+  return param_2;
+}

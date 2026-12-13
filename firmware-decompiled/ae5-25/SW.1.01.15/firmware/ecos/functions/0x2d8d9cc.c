@@ -1,0 +1,12 @@
+// 功能：功能未能确认。
+// 名称：FUN_ram_02d8d9cc
+// 地址：0x2d8d9cc
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02d8d9cc(int param_1)
+
+{
+  *(undefined1 *)(*(int *)(param_1 + 0x10) + 0x2d333) = 1;
+  return;
+}

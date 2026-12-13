@@ -1,0 +1,21 @@
+// 功能：功能未能确认；函数体调用了 FUN_000986e0、FUN_000986b4。
+// 名称：FUN_00095192
+// 地址：0x95192
+// 组件：busybox
+// 反编译器：Ghidra 12.2
+
+int FUN_00095192(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+
+  do {
+    iVar1 = FUN_000986e0(param_1,0x406,param_2 + 1);
+    if (-1 < iVar1) {
+      return iVar1;
+    }
+    piVar2 = (int *)FUN_000986b4();
+  } while ((*piVar2 == 0x10) || (*piVar2 == 4));
+  return iVar1;
+}

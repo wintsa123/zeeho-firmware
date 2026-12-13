@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 名称：rtw_sptime_set
+// 地址：0x67740
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_sptime_set(longlong *param_1,undefined4 param_2,uint param_3,int param_4,undefined4 param_5
+                   )
+
+{
+  longlong lVar1;
+
+  if ((int)((2 - param_4) - (uint)(0x25c17d03 < param_3)) < 0 ==
+      (SBORROW4(2,param_4) != SBORROW4(2 - param_4,(uint)(0x25c17d03 < param_3)))) {
+    lVar1 = (ulonglong)param_3 * 1000000000 + CONCAT44(param_4 * 1000000000,param_5);
+  }
+  else {
+    lVar1 = 0x7fffffffffffffff;
+  }
+  *param_1 = lVar1;
+  return;
+}

@@ -1,0 +1,42 @@
+// 功能：功能未能确认；函数体调用了 FUN_000976be、FUN_0009d060。
+// 名称：FUN_0006136c
+// 地址：0x6136c
+// 组件：busybox
+// 反编译器：Ghidra 12.2
+
+void FUN_0006136c(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  undefined4 uVar5;
+  undefined4 uStack_4c;
+  undefined4 uStack_48;
+  undefined1 auStack_44 [44];
+
+  if (DAT_000d9be0 != 0) {
+    return;
+  }
+  DAT_000d9be0 = FUN_000976be(0x1008);
+  puVar1 = (undefined4 *)(DAT_000d9be0 + 8);
+  *puVar1 = "unknown";
+  FUN_0009d060(auStack_44,"/etc/iproute2/rt_%s","realms");
+  iVar2 = FUN_00090b98(auStack_44,0x804c5);
+  do {
+    iVar3 = FUN_0001d8e8(iVar2,&uStack_4c,0x470202,&DAT_000aa7bc);
+    if (iVar3 == 0) {
+LAB_0006124c:
+      FUN_00090b6e(iVar2);
+      return;
+    }
+    uVar4 = FUN_00096e28(uStack_4c,0);
+    if (0x3ff < uVar4) {
+      FUN_000974ac("database %s is corrupted at line %d","realms",*(undefined4 *)(iVar2 + 0x18));
+      goto LAB_0006124c;
+    }
+    uVar5 = FUN_00097514(uStack_48);
+    puVar1[uVar4] = uVar5;
+  } while( true );
+}

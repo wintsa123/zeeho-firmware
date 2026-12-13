@@ -1,0 +1,17 @@
+// 功能：功能未能确认。
+// 名称：FUN_ram_02de8de2
+// 地址：0x2de8de2
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02de8de2(undefined4 *param_1,undefined4 *param_2)
+
+{
+  if (param_1 != (undefined4 *)0x0) {
+    *param_1 = 1;
+  }
+  if (param_2 != (undefined4 *)0x0) {
+    *param_2 = 0;
+  }
+  return 0;
+}

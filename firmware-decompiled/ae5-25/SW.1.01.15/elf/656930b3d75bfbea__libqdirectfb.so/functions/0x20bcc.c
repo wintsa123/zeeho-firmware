@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 init 的调用。
+// 名称：init
+// 地址：0x20bcc
+// 组件：libqdirectfb.so
+// 反编译器：Ghidra 12.2
+
+/* QFontEngineFT::init(QFontEngine::FaceId, bool, QFontEngine::GlyphFormat, QByteArray const&) */
+
+undefined4 __thiscall
+QFontEngineFT::init(QFontEngineFT *this,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                   undefined4 param_5)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_28 [16];
+
+  FUN_0002166a(auStack_28);
+  uVar1 = FUN_00020934(param_2,param_5);
+  uVar1 = init(this,auStack_28,param_3,param_4,uVar1);
+  FUN_0001dba4(auStack_28);
+  return uVar1;
+}

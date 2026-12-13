@@ -1,0 +1,28 @@
+// 功能：构造 wstring 对象。
+// 名称：wstring
+// 地址：0x28e0ec
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::wstring::wstring(std::__cxx11::wstring const&, unsigned int,
+   std::allocator<wchar_t> const&) */
+
+wstring * __thiscall
+std::__cxx11::wstring::wstring(wstring *this,wstring *param_1,uint param_2,allocator *param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+
+  uVar2 = *(uint *)(param_1 + 4);
+  *(wstring **)this = this + 8;
+  if (uVar2 < param_2) {
+                    /* WARNING: Subroutine does not return */
+    __throw_out_of_range_fmt
+              ("%s: __pos (which is %zu) > this->size() (which is %zu)","basic_string::basic_string"
+              );
+  }
+  iVar1 = *(int *)param_1 + param_2 * 4;
+  _M_construct<wchar_t_const*>(this,iVar1,iVar1 + (uVar2 - param_2) * 4,0);
+  return this;
+}

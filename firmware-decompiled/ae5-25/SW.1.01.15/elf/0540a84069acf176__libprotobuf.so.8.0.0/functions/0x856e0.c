@@ -1,0 +1,69 @@
+// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 名称：SetRepeatedInt32
+// 地址：0x856e0
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::internal::GeneratedMessageReflection::SetRepeatedInt32(google::protobuf::Message*,
+   google::protobuf::FieldDescriptor const*, int, int) const */
+
+void __thiscall
+google::protobuf::internal::GeneratedMessageReflection::SetRepeatedInt32
+          (GeneratedMessageReflection *this,Message *param_1,FieldDescriptor *param_2,int param_3,
+          int param_4)
+
+{
+  LogMessage *pLVar1;
+  Message *pMVar2;
+  Message *pMVar3;
+  Message *pMVar4;
+  Message *pMVar5;
+  LogFinisher aLStack_40 [4];
+  LogMessage aLStack_3c [28];
+
+  if (*(int *)(this + 4) != *(int *)(param_2 + 0x24)) {
+    FUN_00083f14(*(int *)(this + 4),param_2,"SetRepeatedInt32","Field does not match message type.")
+    ;
+  }
+  if (*(int *)(param_2 + 0x1c) != 3) {
+    FUN_00083f14(*(undefined4 *)(this + 4),param_2,"SetRepeatedInt32",
+                 "Field is singular; the method requires a repeated field.");
+  }
+  if (*(int *)(FieldDescriptor::kTypeToCppTypeMap + *(int *)(param_2 + 0x18) * 4) != 1) {
+    FUN_00084040(*(undefined4 *)(this + 4),param_2,"SetRepeatedInt32",1);
+  }
+  if (param_2[0x20] == (FieldDescriptor)0x0) {
+    *(int *)(*(int *)(param_1 +
+                     *(int *)(*(int *)(this + 0xc) +
+                             ((int)param_2 - *(int *)(*(int *)(param_2 + 0x24) + 0x1c) >> 3) *
+                             -0x1c71c71c)) + param_3 * 4) = param_4;
+    return;
+  }
+  pMVar5 = param_1 + *(int *)(this + 0x18) + 4;
+  if (*(Message **)(param_1 + *(int *)(this + 0x18) + 8) != (Message *)0x0) {
+    pMVar2 = *(Message **)(param_1 + *(int *)(this + 0x18) + 8);
+    pMVar4 = pMVar5;
+    do {
+      if (*(int *)(pMVar2 + 0x10) < *(int *)(param_2 + 0x14)) {
+        pMVar3 = *(Message **)(pMVar2 + 0xc);
+      }
+      else {
+        pMVar3 = *(Message **)(pMVar2 + 8);
+        pMVar4 = pMVar2;
+      }
+      pMVar2 = pMVar3;
+    } while (pMVar3 != (Message *)0x0);
+    if ((pMVar5 != pMVar4) && (*(int *)(pMVar4 + 0x10) <= *(int *)(param_2 + 0x14)))
+    goto LAB_00055e58;
+  }
+  LogMessage::LogMessage(aLStack_3c,3,"google/protobuf/extension_set.cc",0x129);
+  pLVar1 = (LogMessage *)
+           LogMessage::operator<<(aLStack_3c,"CHECK failed: iter != extensions_.end(): ");
+  pLVar1 = (LogMessage *)LogMessage::operator<<(pLVar1,"Index out-of-bounds (field is empty).");
+  LogFinisher::operator=(aLStack_40,pLVar1);
+  LogMessage::~LogMessage(aLStack_3c);
+  pMVar4 = pMVar5;
+LAB_00055e58:
+  *(int *)(**(int **)(pMVar4 + 0x18) + param_3 * 4) = param_4;
+  return;
+}

@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 std::string::_S_construct 的调用。
+// 名称：_S_construct
+// 地址：0xe5a1c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void std::string::_S_construct(uint param_1,char param_2,allocator *param_3)
+
+{
+  _S_construct(param_1,param_2,param_3);
+  return;
+}

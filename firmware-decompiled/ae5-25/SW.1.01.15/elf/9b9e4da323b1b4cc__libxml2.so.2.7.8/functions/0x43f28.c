@@ -1,0 +1,98 @@
+// 功能：功能未能确认；可见对 xmlUnlinkNode、xmlStrdup 的调用。
+// 名称：xmlAddPrevSibling
+// 地址：0x43f28
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+int xmlAddPrevSibling(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 unaff_r4;
+  undefined4 unaff_r5;
+  undefined4 unaff_r6;
+  undefined4 unaff_r7;
+  undefined4 unaff_lr;
+
+  if (param_1 == 0) {
+    return 0;
+  }
+  if (param_2 == 0) {
+    return 0;
+  }
+  if (param_1 == param_2) {
+    return 0;
+  }
+  xmlUnlinkNode(param_2);
+  if (*(int *)(param_2 + 4) == 3) {
+    if (*(int *)(param_1 + 4) == 3) {
+      uVar2 = xmlStrdup(*(undefined4 *)(param_2 + 0x28));
+      uVar2 = xmlStrcat(uVar2,*(undefined4 *)(param_1 + 0x28));
+      xmlNodeSetContent(param_1,uVar2);
+      (*xmlFree)(uVar2);
+      xmlFreeNode(param_2);
+      return param_1;
+    }
+    iVar3 = *(int *)(param_1 + 0x1c);
+    if (((iVar3 != 0) && (*(int *)(iVar3 + 4) == 3)) &&
+       (*(int *)(param_1 + 8) == *(int *)(iVar3 + 8))) {
+      xmlNodeAddContent(iVar3,*(undefined4 *)(param_2 + 0x28));
+      xmlFreeNode(param_2);
+      return *(int *)(param_1 + 0x1c);
+    }
+LAB_00043fac:
+    if (*(int *)(param_2 + 0x20) != *(int *)(param_1 + 0x20)) {
+      xmlSetTreeDoc(param_2);
+    }
+    iVar3 = *(int *)(param_1 + 0x14);
+    *(undefined4 *)(param_2 + 0x1c) = *(undefined4 *)(param_1 + 0x1c);
+    *(int *)(param_2 + 0x14) = iVar3;
+    *(int *)(param_2 + 0x18) = param_1;
+    *(int *)(param_1 + 0x1c) = param_2;
+    if (*(int *)(param_2 + 0x1c) != 0) {
+      *(int *)(*(int *)(param_2 + 0x1c) + 0x18) = param_2;
+    }
+    if ((iVar3 != 0) && (*(int *)(iVar3 + 0xc) == param_1)) {
+      *(int *)(iVar3 + 0xc) = param_2;
+    }
+    return param_2;
+  }
+  if (*(int *)(param_2 + 4) != 2) goto LAB_00043fac;
+  iVar3 = *(int *)(param_1 + 0x1c);
+  if (*(int *)(param_1 + 4) != 2) {
+    return 0;
+  }
+  uVar2 = 0;
+  if (*(int *)(param_2 + 0x24) != 0) {
+    uVar2 = *(undefined4 *)(*(int *)(param_2 + 0x24) + 8);
+  }
+  iVar1 = xmlHasNsProp(*(undefined4 *)(param_1 + 0x14),*(undefined4 *)(param_2 + 8),uVar2,2,param_4,
+                       unaff_r4,unaff_r5,unaff_r6,unaff_r7,unaff_lr);
+  if (*(int *)(param_2 + 0x20) != *(int *)(param_1 + 0x20)) {
+    xmlSetTreeDoc(param_2);
+  }
+  iVar4 = *(int *)(param_1 + 0x14);
+  *(int *)(param_2 + 0x1c) = iVar3;
+  *(int *)(param_2 + 0x14) = iVar4;
+  if (iVar3 == 0) {
+    *(int *)(param_2 + 0x18) = param_1;
+    *(int *)(param_1 + 0x1c) = param_2;
+  }
+  else {
+    *(undefined4 *)(param_2 + 0x18) = *(undefined4 *)(iVar3 + 0x18);
+    *(int *)(iVar3 + 0x18) = param_2;
+    if (*(int *)(param_2 + 0x18) == 0) goto LAB_000435c2;
+    *(int *)(*(int *)(param_2 + 0x18) + 0x1c) = param_2;
+  }
+  if ((*(int *)(param_2 + 0x1c) == 0) && (iVar4 != 0)) {
+    *(int *)(iVar4 + 0x2c) = param_2;
+  }
+LAB_000435c2:
+  if ((iVar1 != 0) && (*(int *)(iVar1 + 4) != 0x10)) {
+    xmlRemoveProp(iVar1);
+  }
+  return param_2;
+}

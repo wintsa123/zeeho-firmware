@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x1c 处的操作。
+// 名称：FUN_00f4a3c8
+// 地址：0xf4a3c8
+// 组件：U-Boot
+// 反编译器：Ghidra 12.2
+
+void FUN_00f4a3c8(int param_1)
+
+{
+  int *piVar1;
+  code *pcVar2;
+  undefined4 uVar3;
+  int iVar4;
+
+  iVar4 = *(int *)(param_1 + 8);
+  FUN_00f52308();
+  uVar3 = *(undefined4 *)(param_1 + 0x1c);
+  FUN_00f51f8c(uVar3);
+  if ((iVar4 != 0) && (pcVar2 = *(code **)(iVar4 + 0x68), pcVar2 != (code *)0x0)) {
+    (*pcVar2)(param_1);
+  }
+  piVar1 = *(int **)(param_1 + 0x24);
+  iVar4 = *(int *)(param_1 + 0x20);
+  *(int **)(iVar4 + 4) = piVar1;
+  *piVar1 = iVar4;
+  *(int *)(param_1 + 0x20) = param_1 + 0x20;
+  *(int *)(param_1 + 0x24) = param_1 + 0x20;
+  *(undefined4 *)(param_1 + 0x1c) = 0;
+  FUN_00f51f8c(uVar3);
+  return;
+}

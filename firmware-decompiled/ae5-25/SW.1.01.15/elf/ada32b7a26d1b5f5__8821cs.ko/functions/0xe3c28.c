@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 odm_set_bb_reg、printk 的调用。
+// 名称：phydm_clm_setting
+// 地址：0xe3c28
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_clm_setting(int param_1,uint param_2)
+
+{
+  if (*(ushort *)(param_1 + 0x3f54) != param_2) {
+    if ((*(uint *)(param_1 + 0x50) & 0x820e6) == 0) {
+      if ((*(uint *)(param_1 + 0x50) & 0xc31f19) != 0) {
+        odm_set_bb_reg(param_1,0x894,0xffff,param_2);
+      }
+    }
+    else {
+      odm_set_bb_reg(param_1,0x990,0xffff,param_2);
+    }
+    *(short *)(param_1 + 0x3f54) = (short)param_2;
+    if ((*(uint *)(param_1 + 0x28) & 0x8000) == 0) {
+      return;
+    }
+    if (rtw_drv_log_level < 4) {
+      return;
+    }
+    printk("%s%sRTW: [PHYDM] Update CLM period ((%d)) -> ((%d))\n",&_LC1,&_LC1,param_2,param_2);
+  }
+  if (((*(uint *)(param_1 + 0x28) & 0x8000) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [PHYDM] Set CLM period=%d * 4us\n",&_LC1,&_LC1,
+           *(undefined2 *)(param_1 + 0x3f54));
+  }
+  return;
+}

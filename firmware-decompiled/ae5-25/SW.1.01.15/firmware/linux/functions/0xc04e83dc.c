@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 dput、d_invalidate 的调用。
+// 名称：fuse_ctl_remove_conn
+// 地址：0xc04e83dc
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void fuse_ctl_remove_conn(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+
+  if (_DAT_c0845d54 == 0) {
+    return;
+  }
+  iVar3 = *(int *)(param_1 + 0x218) + -1;
+  if (-1 < iVar3) {
+    piVar2 = (int *)(param_1 + (*(int *)(param_1 + 0x218) + 0x80) * 4);
+    while( true ) {
+      iVar1 = *piVar2;
+      *(undefined4 *)(*(int *)(iVar1 + 0x28) + 0x120) = 0;
+      if (iVar3 == 0) break;
+      dput(iVar1);
+      iVar3 = iVar3 + -1;
+      piVar2 = piVar2 + -1;
+    }
+    d_invalidate();
+    dput(iVar1);
+  }
+  drop_nlink(*(undefined4 *)(*(int *)(_DAT_c0845d54 + 0x40) + 0x28));
+  return;
+}

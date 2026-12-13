@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 android::RefBase::RefBase、android::BBinder::BBinder 的调用。
+// 名称：FUN_0001b4b0
+// 地址：0x1b4b0
+// 组件：libservice_framework_2_0.so.1.0.4
+// 反编译器：Ghidra 12.2
+
+BBinder * FUN_0001b4b0(BBinder *param_1,undefined4 param_2)
+
+{
+  android::RefBase::RefBase((RefBase *)(param_1 + 0x10));
+  android::BBinder::BBinder(param_1);
+  *(undefined ***)param_1 = &PTR_queryLocalInterface_0002ee34;
+  *(undefined4 *)(param_1 + 0xc) = param_2;
+  *(undefined ***)(param_1 + 0x10) = &PTR_LAB_0001b994_1_0002ee94;
+  return param_1;
+}

@@ -1,0 +1,39 @@
+// 功能：功能未能确认；函数体调用了 FUN_0007fba0、FUN_0007fcac。
+// 名称：FUN_00080aa8
+// 地址：0x80aa8
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+int FUN_00080aa8(int param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  int local_18;
+  int local_14;
+  undefined4 uStack_10;
+
+  if ((((*(uint *)(param_1 + 0x438) & 4) != 0) ||
+      (iVar1 = 0, *(int *)(*(int *)(param_1 + 0xc) + 0x7c) != 0)) &&
+     (iVar1 = 0, *(int **)(param_1 + 0x464) != (int *)0x0)) {
+    if (**(int **)(param_1 + 0x464) == 2) {
+      local_18 = param_1;
+      local_14 = param_2;
+      uStack_10 = param_3;
+      iVar1 = FUN_0007fba0(param_1,&local_14);
+      if (iVar1 != -1) {
+        uVar2 = FUN_0007fcac(*(undefined4 *)(param_1 + 0xc),&local_18);
+        uVar3 = *(undefined4 *)(param_1 + 0x464);
+        iVar1 = FUN_0007fcf2(uVar3,iVar1,uVar2);
+        if (((iVar1 == 0) && (-1 < local_14)) && (0 < local_18)) {
+          iVar1 = FUN_0007fcf2(uVar3);
+        }
+      }
+    }
+    else {
+      iVar1 = 0;
+    }
+  }
+  return iVar1;
+}

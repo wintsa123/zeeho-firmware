@@ -1,0 +1,25 @@
+// 功能：功能未能确认；函数体调用了 FUN_0002bf8a、FUN_00020326。
+// 名称：FUN_0007e8b4
+// 地址：0x7e8b4
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_0007e8b4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+            undefined4 param_5)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  iVar1 = FUN_0002bf8a(param_2);
+  if (iVar1 == 0) {
+    FUN_00020326(0xb,0x72,0x6d,"x509name.c",0x12f);
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = FUN_0007e90e(param_1,iVar1,param_3,param_4,param_5);
+    FUN_00022b3a(iVar1);
+  }
+  return uVar2;
+}

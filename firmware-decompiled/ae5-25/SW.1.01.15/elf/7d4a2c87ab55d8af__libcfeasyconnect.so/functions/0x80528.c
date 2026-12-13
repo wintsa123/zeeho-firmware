@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 名称：speedFourWheel
+// 地址：0x80528
+// 组件：libcfeasyconnect.so
+// 反编译器：Ghidra 12.2
+
+/* BaseWidget::speedFourWheel(int) */
+
+int __thiscall BaseWidget::speedFourWheel(BaseWidget *this,int param_1)
+
+{
+  uint in_fpscr;
+  double dVar1;
+
+  if (param_1 < 0x15f) {
+    dVar1 = (double)VectorSignedToFloat(param_1,(byte)(in_fpscr >> 0x16) & 3);
+    return (int)(longlong)(dVar1 * 1.1);
+  }
+  return param_1 + 4;
+}

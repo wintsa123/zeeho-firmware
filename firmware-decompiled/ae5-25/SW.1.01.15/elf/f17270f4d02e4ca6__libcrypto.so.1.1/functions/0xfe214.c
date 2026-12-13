@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_md_data、SHA1_Update 的调用。
+// 名称：FUN_000fe214
+// 地址：0xfe214
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+void FUN_000fe214(undefined4 param_1,void *param_2,size_t param_3)
+
+{
+  SHA_CTX *c;
+
+  c = (SHA_CTX *)EVP_MD_CTX_md_data();
+  SHA1_Update(c,param_2,param_3);
+  return;
+}

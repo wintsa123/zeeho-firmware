@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 名称：diagnostics_relay_sleep
+// 地址：0x1ab74
+// 组件：libimobiledevice.so
+// 反编译器：Ghidra 12.2
+
+undefined4 diagnostics_relay_sleep(int param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int local_14;
+  undefined4 uStack_10;
+
+  if (param_1 == 0) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    local_14 = param_2;
+    uStack_10 = param_3;
+    iVar1 = plist_new_dict();
+    local_14 = iVar1;
+    uVar2 = plist_new_string("Sleep");
+    plist_dict_set_item(iVar1,"Request",uVar2);
+    FUN_0001a8d8(param_1,local_14);
+    plist_free(local_14);
+    local_14 = 0;
+    FUN_0001a994(param_1,&local_14);
+    if (local_14 == 0) {
+      uVar2 = 0xfffffffe;
+    }
+    else {
+      iVar1 = FUN_0001a8f4();
+      uVar2 = 0;
+      if (iVar1 != 0) {
+        if (iVar1 == 2) {
+          uVar2 = 0xfffffffc;
+        }
+        else {
+          uVar2 = 0xffffff00;
+        }
+      }
+      plist_free(local_14);
+    }
+  }
+  return uVar2;
+}

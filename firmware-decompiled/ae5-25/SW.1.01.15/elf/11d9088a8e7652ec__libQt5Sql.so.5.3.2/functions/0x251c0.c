@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 QSqlRecord::count、QSqlRecord::isGenerated 的调用。
+// 名称：FUN_000251c0
+// 地址：0x251c0
+// 组件：libQt5Sql.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_000251c0(int param_1,int param_2)
+
+{
+  int iVar1;
+
+  if (-1 < param_2) {
+    iVar1 = QSqlRecord::count((QSqlRecord *)(param_1 + 0x7c));
+    if (((param_2 < iVar1) &&
+        (iVar1 = QSqlRecord::isGenerated((QSqlRecord *)(param_1 + 0x7c),param_2), iVar1 != 0)) &&
+       (param_2 < *(int *)(param_1 + 0x8c))) {
+      return param_2 - *(int *)(*(int *)(param_1 + 0x90) + param_2 * 4);
+    }
+  }
+  return -1;
+}

@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 platformCleanUp 的调用。
+// 名称：cleanUp
+// 地址：0x41b4fe56
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QRawFontPrivate::cleanUp() */
+
+void __thiscall QRawFontPrivate::cleanUp(QRawFontPrivate *this)
+
+{
+  int iVar1;
+
+  platformCleanUp();
+  if (*(int *)this != 0) {
+    iVar1 = FUN_41ad7834(*(int *)this + 8);
+    if ((iVar1 == 0) && (*(int **)this != (int *)0x0)) {
+      (**(code **)(**(int **)this + 4))();
+    }
+    *(undefined4 *)this = 0;
+  }
+  *(undefined4 *)(this + 4) = 0;
+  return;
+}

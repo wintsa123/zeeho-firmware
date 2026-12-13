@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 sentry::sentry、wios::clear 的调用。
+// 名称：operator<<
+// 地址：0x286888
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wostream::TEMPNAMEPLACEHOLDERVALUE(std::wstreambuf*) */
+
+wostream * __thiscall std::wostream::operator<<(wostream *this,wstreambuf *param_1)
+
+{
+  wios *pwVar1;
+  int iVar2;
+  bool bStack_19;
+  sentry local_18 [8];
+
+  sentry::sentry(local_18,this);
+  if (local_18[0] == (sentry)0x0) {
+    if (param_1 == (wstreambuf *)0x0) {
+      pwVar1 = (wios *)(this + *(int *)(*(int *)this + -0xc));
+      goto LAB_002868e8;
+    }
+  }
+  else {
+    pwVar1 = (wios *)(this + *(int *)(*(int *)this + -0xc));
+    if (param_1 == (wstreambuf *)0x0) {
+LAB_002868e8:
+      wios::clear(pwVar1,*(uint *)(pwVar1 + 0x14) | 1);
+      sentry::~sentry(local_18);
+      return this;
+    }
+    iVar2 = __copy_streambufs_eof<wchar_t,std::char_traits<wchar_t>>
+                      (param_1,*(wstreambuf **)(pwVar1 + 0x7c),&bStack_19);
+    if (iVar2 == 0) {
+      wios::clear((wios *)(this + *(int *)(*(int *)this + -0xc)),
+                  *(uint *)((wios *)(this + *(int *)(*(int *)this + -0xc)) + 0x14) | 4);
+    }
+  }
+  sentry::~sentry(local_18);
+  return this;
+}

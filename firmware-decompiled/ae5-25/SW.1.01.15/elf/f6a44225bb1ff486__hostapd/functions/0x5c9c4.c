@@ -1,0 +1,29 @@
+// 功能：功能未能确认；函数体调用了 FUN_0005c88c。
+// 名称：FUN_0005c9c4
+// 地址：0x5c9c4
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0005c9c4(int param_1)
+
+{
+  undefined4 uVar1;
+  int extraout_r2;
+  undefined8 uVar2;
+
+  uVar1 = 0;
+  if ((*(int *)(param_1 + 0x20) != 0) &&
+     (((uVar2 = FUN_0005c88c(*(undefined4 *)(param_1 + 0x28)), (int)uVar2 == 0 ||
+       (*(int *)(extraout_r2 + 0x38) != 0)) || (uVar1 = 0, *(int *)(extraout_r2 + 0x5c) != 0)))) {
+    if ((int)((ulonglong)uVar2 >> 0x20) - 3U < 4) {
+      uVar1 = 0;
+      if (*(int *)(extraout_r2 + 0x38) != 0) {
+        uVar1 = 1;
+      }
+    }
+    else {
+      uVar1 = 1;
+    }
+  }
+  return uVar1;
+}

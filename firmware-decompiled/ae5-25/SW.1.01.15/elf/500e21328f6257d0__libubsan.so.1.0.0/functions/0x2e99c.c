@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见调用方 __asan_cplus_demangle_type。
+// 名称：FUN_0002e99c
+// 地址：0x2e99c
+// 组件：libubsan.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+int FUN_0002e99c(undefined4 *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  byte *pbVar3;
+  byte *pbVar4;
+  uint uVar5;
+  int iVar6;
+
+  pbVar3 = (byte *)*param_1;
+  uVar5 = (uint)*pbVar3;
+  if (uVar5 == 0x6e) {
+    pbVar4 = pbVar3 + 1;
+    *param_1 = pbVar4;
+    uVar5 = (uint)pbVar3[1];
+    if (9 < uVar5 - 0x30) {
+      return 0;
+    }
+    bVar1 = true;
+  }
+  else {
+    if (9 < uVar5 - 0x30) {
+      return 0;
+    }
+    bVar1 = false;
+    pbVar4 = pbVar3;
+  }
+  iVar2 = 0;
+  do {
+    pbVar4 = pbVar4 + 1;
+    *param_1 = pbVar4;
+    iVar6 = iVar2 * 10 + uVar5;
+    uVar5 = (uint)*pbVar4;
+    iVar2 = iVar6 + -0x30;
+    if (9 < (uVar5 - 0x30 & 0xff)) {
+      if (bVar1) {
+        iVar2 = 0x30 - iVar6;
+      }
+      return iVar2;
+    }
+  } while (iVar2 <= (int)((0x7fffffff - (uVar5 - 0x30)) / 10));
+  return -1;
+}

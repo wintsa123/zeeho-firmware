@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见调用方 __asan_backtrace_dwarf_add。
+// 名称：FUN_000f20e8
+// 地址：0xf20e8
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+undefined8 FUN_000f20e8(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  undefined8 *puVar4;
+  undefined8 uVar5;
+
+  puVar4 = *(undefined8 **)(param_1 + 8);
+  if (*(uint *)(param_1 + 0xc) < 8) {
+    iVar1 = FUN_000f2098();
+    uVar3 = 0;
+    uVar2 = 0;
+    if (iVar1 == 0) goto LAB_000f210e;
+    iVar1 = *(int *)(param_1 + 0x10);
+    uVar5 = *puVar4;
+  }
+  else {
+    *(undefined8 **)(param_1 + 8) = puVar4 + 1;
+    *(uint *)(param_1 + 0xc) = *(uint *)(param_1 + 0xc) - 8;
+    iVar1 = *(int *)(param_1 + 0x10);
+    uVar5 = *puVar4;
+  }
+  if (iVar1 == 0) {
+    return uVar5;
+  }
+  uVar3 = (uint)((ulonglong)uVar5 >> 0x20);
+  uVar2 = (uint)uVar5;
+  uVar3 = uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 | uVar3 >> 0x18;
+  uVar2 = uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 | uVar2 >> 0x18;
+LAB_000f210e:
+  return CONCAT44(uVar2,uVar3);
+}

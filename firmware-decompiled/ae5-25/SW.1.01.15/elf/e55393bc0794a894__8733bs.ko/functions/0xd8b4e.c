@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 printk 的调用。
+// 名称：phydm_edcca_abort
+// 地址：0xd8b4e
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 phydm_edcca_abort(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+
+  if ((*(uint *)(param_1 + 0x18) & 0x2000) == 0) {
+    if ((*(uint *)(param_1 + 0x28) & 0x2000) == 0) {
+      uVar1 = 1;
+    }
+    else if (rtw_drv_log_level < 4) {
+      uVar1 = 1;
+    }
+    else {
+      printk("%s%sRTW: [PHYDM] adaptivity disable\n",&_LC0,&_LC0,rtw_drv_log_level,param_4);
+      uVar1 = 1;
+    }
+  }
+  else if ((*(uint *)(param_1 + 0x20) & 0x2000) == 0) {
+    uVar1 = 0;
+  }
+  else if ((*(uint *)(param_1 + 0x28) & 0x2000) == 0) {
+    uVar1 = 1;
+  }
+  else if (rtw_drv_log_level < 4) {
+    uVar1 = 1;
+  }
+  else {
+    printk("%s%sRTW: [PHYDM] Return: Pause ADPTVTY in LV=%d\n",&_LC0,&_LC0,
+           (int)*(char *)(param_1 + 0x63e3),param_4);
+    uVar1 = 1;
+  }
+  return uVar1;
+}

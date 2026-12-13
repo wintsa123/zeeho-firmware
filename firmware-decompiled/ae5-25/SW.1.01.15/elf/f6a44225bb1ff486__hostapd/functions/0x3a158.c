@@ -1,0 +1,66 @@
+// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
+// 名称：FUN_0003a158
+// 地址：0x3a158
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_0003a158(undefined4 *param_1,undefined4 *param_2)
+
+{
+  undefined4 *__ptr;
+  int iVar1;
+  char *pcVar2;
+
+  __ptr = (undefined4 *)FUN_000342d6(0x5c);
+  if (__ptr == (undefined4 *)0x0) {
+    return (undefined4 *)0x0;
+  }
+  *__ptr = *param_1;
+  __ptr[8] = param_1[8];
+  __ptr[1] = param_1[1];
+  __ptr[2] = param_1[2];
+  free((void *)__ptr[4]);
+  if (param_1[4] == 0) {
+    __ptr[4] = 0;
+    __ptr[5] = 0;
+LAB_0003a192:
+    free((void *)__ptr[7]);
+    if ((char *)param_1[7] == (char *)0x0) {
+      __ptr[7] = 0;
+    }
+    else {
+      pcVar2 = strdup((char *)param_1[7]);
+      __ptr[7] = pcVar2;
+      if (pcVar2 == (char *)0x0) {
+        free((void *)__ptr[4]);
+        free((void *)__ptr[7]);
+        goto LAB_0003a1b0;
+      }
+    }
+    __ptr[6] = param_1[6];
+    __ptr[9] = *param_2;
+    __ptr[10] = param_2[1];
+    __ptr[0xb] = param_2[2];
+    __ptr[0xc] = param_2[3];
+    __ptr[0xd] = param_2[4];
+    __ptr[0xe] = param_2[5];
+    __ptr[0xf] = param_2[6];
+    __ptr[0x10] = param_2[7];
+    __ptr[0x11] = param_2[8];
+    __ptr[0x12] = param_2[9];
+    __ptr[0x13] = param_2[10];
+    __ptr[0x14] = param_2[0xb];
+  }
+  else {
+    iVar1 = FUN_00034330(param_1[4],param_1[5]);
+    __ptr[4] = iVar1;
+    if (iVar1 != 0) {
+      __ptr[5] = param_1[5];
+      goto LAB_0003a192;
+    }
+LAB_0003a1b0:
+    free(__ptr);
+    __ptr = (undefined4 *)0x0;
+  }
+  return __ptr;
+}

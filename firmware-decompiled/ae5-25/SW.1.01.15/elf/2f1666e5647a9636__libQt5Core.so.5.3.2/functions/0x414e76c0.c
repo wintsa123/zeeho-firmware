@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 QString::reallocData 的调用。
+// 名称：FUN_414e76c0
+// 地址：0x414e76c0
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+QString * FUN_414e76c0(QString *param_1,undefined2 param_2)
+
+{
+  int iVar1;
+  uint *puVar2;
+  int iVar3;
+  int iVar4;
+
+  puVar2 = *(uint **)param_1;
+  if ((1 < *puVar2) || ((puVar2[2] & 0x7fffffff) < puVar2[1] + 2)) {
+    QString::reallocData(param_1,puVar2[1] + 2,true);
+  }
+  iVar4 = *(int *)param_1;
+  iVar1 = *(int *)(iVar4 + 4);
+  iVar3 = *(int *)(iVar4 + 0xc);
+  *(int *)(iVar4 + 4) = iVar1 + 1;
+  iVar4 = iVar4 + iVar1 * 2;
+  *(undefined2 *)(iVar4 + iVar3) = param_2;
+  *(undefined2 *)(iVar4 + iVar3 + 2) = 0;
+  return param_1;
+}

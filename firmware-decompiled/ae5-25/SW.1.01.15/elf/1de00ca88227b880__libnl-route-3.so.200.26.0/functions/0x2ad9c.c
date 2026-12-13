@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 rtnl_ematch_tree_alloc 的调用。
+// 名称：rtnl_ematch_tree_clone
+// 地址：0x2ad9c
+// 组件：libnl-route-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+int rtnl_ematch_tree_clone(undefined2 *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = 0;
+  if ((param_1 != (undefined2 *)0x0) && (iVar1 = rtnl_ematch_tree_alloc(*param_1), iVar1 != 0)) {
+    FUN_0002ab40(iVar1 + 4,param_1 + 2);
+  }
+  return iVar1;
+}

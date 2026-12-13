@@ -1,0 +1,22 @@
+// 功能：功能未能确认。
+// 名称：do_max_length
+// 地址：0x2690e0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__codecvt_utf16_base<char16_t>::do_max_length() const */
+
+undefined4 __thiscall
+std::__codecvt_utf16_base<char16_t>::do_max_length(__codecvt_utf16_base<char16_t> *this)
+
+{
+  undefined4 uVar1;
+
+  if ((*(uint *)(this + 0xc) & 4) == 0) {
+    uVar1 = 2;
+  }
+  else {
+    uVar1 = 4;
+  }
+  return uVar1;
+}

@@ -1,0 +1,30 @@
+// 功能：功能未能确认；函数体调用了 FUN_000d9ddc、FUN_00064aa0。
+// 名称：vscanf
+// 地址：0x65384
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+int vscanf(char *__format,__gnuc_va_list __arg)
+
+{
+  int iVar1;
+  char *local_20;
+  __gnuc_va_list local_1c;
+
+  local_20 = "vscanf";
+  if (DAT_0015ea00 == '\0') {
+    if (DAT_0015e9ec == 0) {
+      FUN_000d9ddc();
+    }
+    local_1c = __arg;
+    iVar1 = (*DAT_0015b25c)(__format,__arg);
+    if (0 < iVar1) {
+      FUN_00064aa0(&local_20,iVar1,1,__format,local_1c);
+      return iVar1;
+    }
+  }
+  else {
+    iVar1 = (*DAT_0015b25c)();
+  }
+  return iVar1;
+}

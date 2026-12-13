@@ -1,0 +1,44 @@
+// 功能：功能未能确认；可见对 plist_dict_get_item、plist_get_node_type 的调用。
+// 名称：FUN_0001d434
+// 地址：0x1d434
+// 组件：libimobiledevice-1.0.so.6.0.1
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0001d434(undefined4 param_1,char *param_2)
+
+{
+  char *pcVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  char *local_14;
+
+  local_14 = (char *)0x0;
+  iVar2 = plist_dict_get_item(param_1,"Error");
+  if ((iVar2 != 0) && (iVar3 = plist_get_node_type(), iVar3 == 3)) {
+    plist_get_string_val(iVar2,&local_14);
+  }
+  pcVar1 = local_14;
+  if (local_14 != (char *)0x0) {
+    iVar2 = strcmp(local_14,"DeviceLocked");
+    if (iVar2 == 0) {
+      uVar4 = 0xfffffffb;
+    }
+    else {
+      uVar4 = 0xfffffffc;
+    }
+    free(pcVar1);
+    return uVar4;
+  }
+  iVar2 = plist_dict_get_item(param_1,"Status");
+  if ((iVar2 != 0) && (iVar3 = plist_get_node_type(), iVar3 == 3)) {
+    plist_get_string_val(iVar2,&local_14);
+  }
+  pcVar1 = local_14;
+  uVar4 = 0xfffffffc;
+  if ((local_14 != (char *)0x0) && (iVar2 = strcmp(local_14,param_2), uVar4 = 0, iVar2 != 0)) {
+    uVar4 = 0xfffffffc;
+  }
+  free(pcVar1);
+  return uVar4;
+}

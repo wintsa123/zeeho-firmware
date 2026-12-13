@@ -1,0 +1,26 @@
+// 功能：__gnu_cxx：比较两个值是否相等。
+// 名称：operator==
+// 地址：0x219a6e
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* bool __gnu_cxx::TEMPNAMEPLACEHOLDERVALUE(__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Part*,
+   std::vector<AlibabaCloud::OSS::Part, std::allocator<AlibabaCloud::OSS::Part> > > const&,
+   __gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Part*, std::vector<AlibabaCloud::OSS::Part,
+   std::allocator<AlibabaCloud::OSS::Part> > > const&) */
+
+bool __gnu_cxx::operator==(__normal_iterator *param_1,__normal_iterator *param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+
+  piVar1 = (int *)__normal_iterator<AlibabaCloud::OSS::Part*,std::vector<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>>
+                  ::base((__normal_iterator<AlibabaCloud::OSS::Part*,std::vector<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>>
+                          *)param_1);
+  iVar2 = *piVar1;
+  piVar1 = (int *)__normal_iterator<AlibabaCloud::OSS::Part*,std::vector<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>>
+                  ::base((__normal_iterator<AlibabaCloud::OSS::Part*,std::vector<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>>
+                          *)param_2);
+  return iVar2 == *piVar1;
+}

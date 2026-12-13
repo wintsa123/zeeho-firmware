@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 printk、rtw_mi_scan_abort 的调用。
+// 名称：cfg80211_rtw_start_ap
+// 地址：0x801c4
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 cfg80211_rtw_start_ap(undefined4 param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+
+  iVar3 = *(int *)(param_2 + 0x480);
+  if (3 < rtw_drv_log_level) {
+    printk("%s%sRTW: %s(%s) hidden_ssid:%d, auth_type:%d\n",&_LC1,&_LC1,"cfg80211_rtw_start_ap",
+           param_2,*(undefined4 *)(param_3 + 0x50),*(undefined4 *)(param_3 + 0x94));
+  }
+  iVar1 = FUN_000800ea(iVar3);
+  if (iVar1 == 1) {
+    if (*(char *)(*(int *)(iVar3 + 0x14) + 0xd29) == '\0') {
+      *(undefined1 *)(iVar3 + 0xf84) = 1;
+    }
+    rtw_mi_scan_abort(iVar3,1);
+    rtw_mi_buddy_set_scan_deny(iVar3,300);
+    *(char *)(iVar3 + 0xb21) = (char)*(undefined4 *)(param_3 + 0x50);
+    uVar2 = FUN_0007de24(iVar3,*(undefined4 *)(param_3 + 0x10),*(undefined4 *)(param_3 + 0x28),
+                         *(undefined4 *)(param_3 + 0x14),*(undefined4 *)(param_3 + 0x2c));
+    if ((*(int *)(param_3 + 0x20) != 0) && (*(int *)(param_3 + 0x38) != 0)) {
+      FUN_0007b4a8(param_2);
+    }
+    if ((*(int *)(param_3 + 0x48) != 0) && (*(int *)(param_3 + 0x4c) != 0)) {
+      _rtw_memcpy(iVar3 + 0x115);
+      *(undefined4 *)(iVar3 + 0x111) = *(undefined4 *)(param_3 + 0x4c);
+      _rtw_memcpy(iVar3 + 0xb96,*(undefined4 *)(param_3 + 0x48),*(undefined4 *)(param_3 + 0x4c));
+      *(undefined4 *)(iVar3 + 0xb92) = *(undefined4 *)(param_3 + 0x4c);
+    }
+  }
+  else {
+    uVar2 = 0xfffffdf4;
+  }
+  return uVar2;
+}

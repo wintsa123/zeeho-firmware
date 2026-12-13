@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 av_fifo_size、av_fifo_generic_read 的调用。
+// 名称：FUN_00021d8c
+// 地址：0x21d8c
+// 组件：libavfilter.so.5.2.103
+// 反编译器：Ghidra 12.2
+
+void FUN_00021d8c(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 auStack_14 [8];
+
+  iVar2 = *(int *)(param_1 + 0x2c);
+  while ((*(int *)(iVar2 + 4) != 0 && (iVar1 = av_fifo_size(), iVar1 != 0))) {
+    av_fifo_generic_read(*(undefined4 *)(iVar2 + 4),auStack_14,4,0);
+    av_frame_free(auStack_14);
+  }
+  av_fifo_freep(iVar2 + 4);
+  return;
+}

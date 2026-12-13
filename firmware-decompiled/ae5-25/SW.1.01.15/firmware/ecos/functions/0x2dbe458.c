@@ -1,0 +1,22 @@
+// 功能：功能未能确认；调用 FUN_ram_02e6869e。
+// 名称：FUN_ram_02dbe458
+// 地址：0x2dbe458
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02dbe458(int param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  iVar1 = *(int *)(param_1 + 0x5c4);
+  if (iVar1 == 0) {
+    FUN_ram_02e6869e("\t%s@%d: pTSPLLocalVar = NULL\n","PE_FILE_TSPL_GetUintAccmPTS",0x132);
+    return 0xffffffff;
+  }
+  uVar2 = *(undefined4 *)(iVar1 + 600);
+  *param_2 = *(undefined4 *)(iVar1 + 0x254);
+  param_2[1] = uVar2;
+  return 0;
+}

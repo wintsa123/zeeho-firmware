@@ -1,0 +1,54 @@
+# AE5i 原厂 SW.1.01.15 反编译
+
+输入：`images/GEMINI_PACK..BIN`，SHA-256 `a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1`。这里只统计原厂包；不含修改版固件的分析结果。原厂包名是输入标识，不要求仓库包含该 BIN。
+
+- [组件与摘要清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)
+- [应用、系统库和驱动](ae5-25/SW.1.01.15/elf/) · [静态库成员](ae5-25/SW.1.01.15/archives/) · [AIC](ae5-25/SW.1.01.15/wireless/aicbt/) · [Realtek](ae5-25/SW.1.01.15/wireless/realtek/)
+- [U-Boot](ae5-25/SW.1.01.15/firmware/uboot/decompile-index.json) · [eCos](ae5-25/SW.1.01.15/firmware/ecos/decompile-index.json) · [Linux](ae5-25/SW.1.01.15/firmware/linux/decompile-index.json) · [GD32](ae5-25/SW.1.01.15/firmware/gd32/decompile-index.json) · [FLASH_DRIVER](ae5-25/SW.1.01.15/firmware/flash-driver/decompile-index.json)
+
+## 怎样查找函数
+
+按原路径搜索总清单的 `source_paths`，打开 `index_file`，按地址或符号查 `functions`。每个 `relative_path` 相对于组件目录，文件名为十六进制入口地址。`external-symbols.json` 只列无本地实现的外部符号。`target_sha256` 标识原件或成员；`input_sha256` 标识实际导入的分析输入，重新封装、切片或解码后两者可以不同。总清单和诊断表的当前路径相对于本目录；`source_paths` 和 `mapping` 下的源路径标识原厂解包内容，不是仓库链接。此分支不附带解包文件。
+
+| 复查入口 | 示例 |
+| --- | --- |
+| 启动与仪表 | [Launcher 主函数](ae5-25/SW.1.01.15/elf/742cb7fe2dd7f94e__Launcher/functions/0x14c90.c) · [车速](ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xede88.c) · [按键设置](ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0x10e870.c) |
+| 车辆与电池 | [车辆里程](ae5-25/SW.1.01.15/elf/a61f742ae43a2b13__libvehiclesignalmodule.so/functions/0x3fe48.c) · [续航单位](ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xeddf4.c) · [动力电池报文](ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/functions/0x4796c.c) |
+| 连接与 MCU | [蓝牙配对](ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0x108220.c) · [投屏显示](ae5-25/SW.1.01.15/elf/ea9a04b782eae5c3__libeasyconnectmodule.so/functions/0x25aa4.c) · [GD32 复位](ae5-25/SW.1.01.15/firmware/gd32/functions/0x80112dc.c) |
+
+## 去重后的结果
+
+451 条 ELF 路径对应 440 个不同 SHA-256，加上 5 个主固件、10 个静态库成员和 9 个无线组件，共 **464 个组件**。下表各行以组件内唯一地址计数；截断正文是已写文件的子集。
+
+| 组件 | 已写正文 | 其中截断 | 无有效正文 | 外部符号 | 误识别 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| ELF | 324,820 | 239 | 117 | 38,034 | 6 |
+| 主固件 | 29,989 | 62 | 24 | 0 | 8 |
+| 静态库 | 31 | 2 | 0 | 0 | 99 |
+| AIC | 454 | 0 | 0 | 0 | 0 |
+| Realtek | 2,124 | 104 | 24 | 0 | 0 |
+| 合计 | 357,418 | 407 | 165 | 38,034 | 113 |
+
+全部 **357,418** 份正文有简体中文功能注释（100%），其中 **164,489** 份明确标注“功能未能确认”。包含 **3,398** 个只读区候选（`candidate`，其中 203 个截断），可能属于嵌入载荷；扣除候选，剩 **354,020** 份非候选正文，仍可能有控制流警告。注释根据符号、字符串、调用关系和正文推断；`reviewed` 标记重点复核样本，不表示全部经人工确认。
+
+索引的 `entries` 包含全部 395,730 条记录。`functions` 计数与 `written` 都指已写正文；`failed` 指没有可用正文的 165 项，其中 164 项仅有停止占位，另 1 项是反编译器失败。`truncated` 共 571 项，是 407 份含 `halt_baddata()` 或 `halt_unimplemented()` 的正文与 164 个无有效正文的截断项之和，不能与 `failed` 直接相加。`flow_warnings` 只统计标出的指令重叠、未恢复跳转等情况，不含所有警告。
+
+## 旧版异常逐项对照
+
+历史基线：`f16936b46c241d3fcb02391d39fa68552c0e0eba` 的 `firmware-decompiled/`。`legacy_outputs` 和 `legacy_path` 只用于在该提交中追溯文件，不是当前链接。原有 475 个输出路径合计 400,270 条记录，含重复二进制。以下按旧路径和入口地址计数，不与上表直接相减。
+
+| 旧状态 | 恢复正文且无显式截断 | 部分恢复 | 仍有截断正文 | 外部符号 | 误识别 | 无有效正文 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 失败 80 | 3 | 50 | 24 | 0 | 2 | 1 |
+| 截断 39,603 | 87 | 2 | 383 | 38,947 | 20 | 164 |
+
+诊断表共 39,846 行数据，除上述 39,683 项，还记录新增、误识别及回退。`recovered` 只说明已得到正文且未发现上述截断或待复核的控制流问题，不保证参数或类型正确。`partial` 表示控制流、重定位或替代分析仍有限制。`truncated` 表示有正文但显式截断。`failed`、`external`、`misidentified` 不生成函数文件。`component_dir` 指向当前组件。eCos `0x2e4c0d8` 的指令和字符串指向音频响度设置，但未能可靠导出正文。
+
+新旧入口按摘要和地址对照。正文来源 `fresh`（索引缺省）为新工程，`relaxed` 为提高坏指令阈值重试，`independent` 为独立导入复查，`thumb` 为校正模式，`section` 为静态库节入口，`raw` 为 eCos 裸载荷复核，`angr` 为替代反编译。35 个 `legacy` 入口的新结果缺失或退化，保留相同原件摘要及入口下更完整的历史正文。`comparison` 在去重后区分新增、相同、变化、回退等情况，正文比较忽略行尾空白和新增文件头。
+
+## 分析边界
+
+- 重新提取 18 个非空分区、3 个 SquashFS 及 17 个 PART 成员，核对原始摘要。U-Boot 使用厂商 `0x5a` 封装，标准 uImage CRC 计算值与存储值不符，与历史清单一致，未验证厂商算法。
+- 使用 Ghidra 12.2 全新分析，REA 交叉检查 Launcher；`bfifo.so`、`libasan.so.5.0.0` 的两个入口使用 angr 9.2.213 部分恢复。Linux 以 `0xc0408000` 映射，恢复 19,758 条 kallsyms；ARM/Thumb 模式部分依据指令推断。eCos 以 `0x02d00040` 映射为 NDS32。GD32 使用复位向量，FLASH_DRIVER 使用推断入口。
+- 静态库成员缺少重定位信息，指向调用指令自身的 Thumb BL 不当作独立函数。AIC 使用补丁表或指令推断；Realtek 使用 MIPS16 回调指针及栈序言推断。原始二进制加载器的 `image_base` 可为零，实际分段地址见总清单 `mapping.blocks`。
+- 仅做静态分析，未执行目标、修改可执行固件或刷写实车。伪代码不能直接作为原始源码编译；符号、函数边界、参数、间接跳转和注释均可能有误。

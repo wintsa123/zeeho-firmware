@@ -1,0 +1,16 @@
+// 功能：析构 EventDecoderStream 对象。
+// 名称：~EventDecoderStream
+// 地址：0x36358c
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::Utils::Event::EventDecoderStream::~EventDecoderStream() */
+
+EventDecoderStream * __thiscall
+Aws::Utils::Event::EventDecoderStream::~EventDecoderStream(EventDecoderStream *this)
+
+{
+  ~EventDecoderStream(this);
+  operator_delete(this);
+  return this;
+}

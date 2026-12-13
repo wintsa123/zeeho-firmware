@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：getLocationLineAndColumn
+// 地址：0x1728ac
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* Json::Reader::getLocationLineAndColumn(char const*, int&, int&) const */
+
+void __thiscall
+Json::Reader::getLocationLineAndColumn(Reader *this,char *param_1,int *param_2,int *param_3)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+  char *pcVar3;
+  char *pcVar4;
+
+  pcVar3 = *(char **)(this + 0x68);
+  *param_2 = 0;
+  if (pcVar3 < param_1) {
+    pcVar4 = *(char **)(this + 0x6c);
+    pcVar1 = pcVar3;
+    do {
+      if (pcVar1 == pcVar4) break;
+      pcVar2 = pcVar1 + 1;
+      if (*pcVar1 == '\r') {
+        if (pcVar1[1] == '\n') {
+          pcVar2 = pcVar1 + 2;
+        }
+        *param_2 = *param_2 + 1;
+        pcVar3 = pcVar2;
+      }
+      else if (*pcVar1 == '\n') {
+        *param_2 = *param_2 + 1;
+        pcVar3 = pcVar2;
+      }
+      pcVar1 = pcVar2;
+    } while (pcVar2 < param_1);
+  }
+  *param_3 = (int)(param_1 + (1 - (int)pcVar3));
+  *param_2 = *param_2 + 1;
+  return;
+}

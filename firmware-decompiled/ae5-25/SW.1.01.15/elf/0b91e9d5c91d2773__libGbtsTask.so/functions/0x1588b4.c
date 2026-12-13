@@ -1,0 +1,224 @@
+// 功能：功能未能确认；可见调用方 md5_append。
+// 名称：FUN_001588b4
+// 地址：0x1588b4
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x00159056) */
+/* WARNING: Removing unreachable block (ram,0x0015905c) */
+/* WARNING: Removing unreachable block (ram,0x00159082) */
+
+void FUN_001588b4(int param_1,int *param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  int *piVar5;
+  int iVar6;
+  uint uVar7;
+  int iVar8;
+  int iVar9;
+  uint uVar10;
+  int iVar11;
+  int iVar12;
+  uint uVar13;
+  int iVar14;
+  int iVar15;
+  int *piVar16;
+  int *piVar17;
+  int iVar18;
+  uint uVar19;
+  int iVar20;
+  int iVar21;
+  int iVar22;
+  int iVar23;
+  int *piVar24;
+  uint uVar25;
+  uint uVar26;
+  int iVar27;
+  int iVar28;
+  int iVar29;
+  int iVar30;
+  uint uVar31;
+  int local_6c [16];
+  int local_2c;
+
+  iVar12 = *(int *)(param_1 + 8);
+  uVar31 = *(uint *)(param_1 + 0xc);
+  uVar1 = *(uint *)(param_1 + 0x10);
+  local_2c = __stack_chk_guard;
+  uVar2 = *(uint *)(param_1 + 0x14);
+  piVar5 = param_2;
+  if (((uint)param_2 & 3) != 0) {
+    piVar5 = local_6c;
+    piVar16 = param_2;
+    piVar24 = piVar5;
+    do {
+      piVar17 = piVar16 + 4;
+      iVar6 = piVar16[1];
+      iVar3 = piVar16[2];
+      iVar4 = piVar16[3];
+      *piVar24 = *piVar16;
+      piVar24[1] = iVar6;
+      piVar24[2] = iVar3;
+      piVar24[3] = iVar4;
+      piVar16 = piVar17;
+      piVar24 = piVar24 + 4;
+    } while (piVar17 != param_2 + 0x10);
+  }
+  iVar6 = __stack_chk_guard;
+  iVar30 = *piVar5;
+  iVar28 = piVar5[0xc];
+  iVar9 = piVar5[1];
+  uVar13 = iVar12 + -0x28955b88 + (uVar1 & uVar31 | uVar2 & ~uVar31) + iVar30;
+  iVar18 = piVar5[2];
+  uVar7 = uVar31 + (uVar13 >> 0x19 | uVar13 * 0x80);
+  iVar14 = piVar5[3];
+  uVar13 = (uVar1 & ~uVar7 | uVar7 & uVar31) + uVar2 + 0xe8c7b756 + iVar9;
+  uVar19 = uVar7 + (uVar13 >> 0x14 | uVar13 * 0x1000);
+  uVar13 = (uVar19 & uVar7 | uVar31 & ~uVar19) + uVar1 + 0x242070db + iVar18;
+  iVar3 = piVar5[4];
+  uVar10 = uVar19 + (uVar13 >> 0xf | uVar13 * 0x20000);
+  uVar13 = (uVar10 & uVar19 | uVar7 & ~uVar10) + uVar31 + 0xc1bdceee + iVar14;
+  uVar13 = uVar10 + (uVar13 >> 10 | uVar13 * 0x400000);
+  iVar8 = piVar5[5];
+  uVar7 = (uVar13 & uVar10 | uVar19 & ~uVar13) + iVar3 + -0xa83f051 + uVar7;
+  uVar7 = uVar13 + (uVar7 >> 0x19 | uVar7 * 0x80);
+  iVar20 = piVar5[6];
+  uVar19 = (uVar10 & ~uVar7 | uVar7 & uVar13) + iVar8 + 0x4787c62a + uVar19;
+  iVar11 = piVar5[7];
+  uVar19 = uVar7 + (uVar19 >> 0x14 | uVar19 * 0x1000);
+  uVar10 = (uVar19 & uVar7 | uVar13 & ~uVar19) + iVar20 + -0x57cfb9ed + uVar10;
+  uVar10 = uVar19 + (uVar10 >> 0xf | uVar10 * 0x20000);
+  iVar4 = piVar5[8];
+  uVar13 = (uVar10 & uVar19 | uVar7 & ~uVar10) + iVar11 + -0x2b96aff + uVar13;
+  uVar13 = uVar10 + (uVar13 >> 10 | uVar13 * 0x400000);
+  iVar22 = piVar5[9];
+  uVar7 = uVar7 + iVar4 + 0x698098d8 + (uVar13 & uVar10 | uVar19 & ~uVar13);
+  uVar7 = uVar13 + (uVar7 >> 0x19 | uVar7 * 0x80);
+  iVar21 = piVar5[10];
+  iVar15 = piVar5[0xb];
+  uVar19 = (uVar10 & ~uVar7 | uVar7 & uVar13) + iVar22 + -0x74bb0851 + uVar19;
+  uVar19 = uVar7 + (uVar19 >> 0x14 | uVar19 * 0x1000);
+  uVar10 = (uVar19 & uVar7 | uVar13 & ~uVar19) + iVar21 + -0xa44f + uVar10;
+  uVar10 = uVar19 + (uVar10 >> 0xf | uVar10 * 0x20000);
+  iVar23 = piVar5[0xd];
+  uVar13 = uVar13 + iVar15 + -0x76a32842 + (uVar7 & ~uVar10 | uVar10 & uVar19);
+  iVar29 = piVar5[0xe];
+  uVar13 = uVar10 + (uVar13 >> 10 | uVar13 * 0x400000);
+  iVar27 = piVar5[0xf];
+  uVar7 = (uVar19 & ~uVar13 | uVar13 & uVar10) + uVar7 + iVar28 + 0x6b901122;
+  uVar25 = uVar13 + (uVar7 >> 0x19 | uVar7 * 0x80);
+  uVar7 = uVar19 + iVar23 + -0x2678e6d + (uVar25 & uVar13 | uVar10 & ~uVar25);
+  uVar19 = uVar25 + (uVar7 >> 0x14 | uVar7 * 0x1000);
+  uVar7 = (uVar19 & uVar25 | ~uVar19 & uVar13) + uVar10 + iVar29 + -0x5986bc72;
+  uVar10 = uVar19 + (uVar7 >> 0xf | uVar7 * 0x20000);
+  uVar13 = (~uVar10 & uVar25 | uVar10 & uVar19) + iVar27 + 0x49b40821 + uVar13;
+  uVar7 = uVar10 + (uVar13 >> 10 | uVar13 * 0x400000);
+  uVar13 = (uVar7 & uVar19 | ~uVar19 & uVar10) + uVar25 + iVar9 + -0x9e1da9e;
+  uVar13 = uVar7 + (uVar13 >> 0x1b | uVar13 * 0x20);
+  uVar19 = uVar19 + iVar20 + -0x3fbf4cc0 + (~uVar10 & uVar7 | uVar13 & uVar10);
+  uVar19 = uVar13 + (uVar19 >> 0x17 | uVar19 * 0x200);
+  uVar10 = uVar10 + iVar15 + 0x265e5a51 + (uVar13 & ~uVar7 | uVar19 & uVar7);
+  uVar10 = uVar19 + (uVar10 >> 0x12 | uVar10 * 0x4000);
+  uVar7 = (uVar10 & uVar13 | uVar19 & ~uVar13) + uVar7 + iVar30 + -0x16493856;
+  uVar7 = uVar10 + (uVar7 >> 0xc | uVar7 * 0x100000);
+  uVar13 = (uVar7 & uVar19 | uVar10 & ~uVar19) + uVar13 + iVar8 + -0x29d0efa3;
+  uVar26 = uVar7 + (uVar13 >> 0x1b | uVar13 * 0x20);
+  uVar13 = (uVar26 & uVar10 | uVar7 & ~uVar10) + uVar19 + iVar21 + 0x2441453;
+  uVar25 = uVar26 + (uVar13 >> 0x17 | uVar13 * 0x200);
+  uVar13 = (uVar25 & uVar7 | uVar26 & ~uVar7) + uVar10 + iVar27 + -0x275e197f;
+  uVar10 = uVar25 + (uVar13 >> 0x12 | uVar13 * 0x4000);
+  uVar13 = (uVar10 & uVar26 | uVar25 & ~uVar26) + uVar7 + iVar3 + -0x182c0438;
+  uVar19 = uVar10 + (uVar13 >> 0xc | uVar13 * 0x100000);
+  uVar13 = (uVar19 & uVar25 | uVar10 & ~uVar25) + uVar26 + iVar22 + 0x21e1cde6;
+  uVar13 = uVar19 + (uVar13 >> 0x1b | uVar13 * 0x20);
+  uVar7 = (uVar13 & uVar10 | uVar19 & ~uVar10) + uVar25 + iVar29 + -0x3cc8f82a;
+  uVar7 = uVar13 + (uVar7 >> 0x17 | uVar7 * 0x200);
+  uVar10 = (uVar7 & uVar19 | uVar13 & ~uVar19) + uVar10 + iVar14 + -0xb2af279;
+  uVar10 = uVar7 + (uVar10 >> 0x12 | uVar10 * 0x4000);
+  uVar19 = (uVar10 & uVar13 | uVar7 & ~uVar13) + uVar19 + iVar4 + 0x455a14ed;
+  uVar19 = uVar10 + (uVar19 >> 0xc | uVar19 * 0x100000);
+  uVar13 = uVar13 + iVar23 + -0x561c16fb + (uVar10 & ~uVar7 | uVar19 & uVar7);
+  uVar13 = uVar19 + (uVar13 >> 0x1b | uVar13 * 0x20);
+  uVar7 = uVar7 + iVar18 + -0x3105c08 + (uVar19 & ~uVar10 | uVar13 & uVar10);
+  uVar7 = uVar13 + (uVar7 >> 0x17 | uVar7 * 0x200);
+  uVar10 = uVar10 + iVar11 + 0x676f02d9 + (uVar13 & ~uVar19 | uVar7 & uVar19);
+  uVar10 = uVar7 + (uVar10 >> 0x12 | uVar10 * 0x4000);
+  uVar19 = uVar19 + iVar28 + -0x72d5b376 + (uVar7 & ~uVar13 | uVar10 & uVar13);
+  uVar19 = uVar10 + (uVar19 >> 0xc | uVar19 * 0x100000);
+  uVar13 = uVar13 + iVar8 + -0x5c6be + (uVar10 ^ uVar7 ^ uVar19);
+  uVar13 = uVar19 + (uVar13 >> 0x1c | uVar13 * 0x10);
+  uVar7 = uVar7 + iVar4 + -0x788e097f + (uVar19 ^ uVar10 ^ uVar13);
+  uVar7 = uVar13 + (uVar7 >> 0x15 | uVar7 * 0x800);
+  uVar10 = uVar10 + iVar15 + 0x6d9d6122 + (uVar13 ^ uVar19 ^ uVar7);
+  uVar10 = uVar7 + (uVar10 >> 0x10 | uVar10 * 0x10000);
+  uVar19 = uVar19 + iVar29 + -0x21ac7f4 + (uVar7 ^ uVar13 ^ uVar10);
+  uVar25 = uVar10 + (uVar19 >> 9 | uVar19 * 0x800000);
+  uVar13 = uVar13 + iVar9 + -0x5b4115bc + (uVar10 ^ uVar7 ^ uVar25);
+  uVar13 = uVar25 + (uVar13 >> 0x1c | uVar13 * 0x10);
+  uVar7 = uVar7 + iVar3 + 0x4bdecfa9 + (uVar25 ^ uVar10 ^ uVar13);
+  uVar19 = uVar13 + (uVar7 >> 0x15 | uVar7 * 0x800);
+  uVar7 = (uVar13 ^ uVar25 ^ uVar19) + uVar10 + iVar11 + -0x944b4a0;
+  uVar7 = uVar19 + (uVar7 >> 0x10 | uVar7 * 0x10000);
+  uVar10 = uVar25 + iVar21 + -0x41404390 + (uVar19 ^ uVar13 ^ uVar7);
+  uVar25 = uVar7 + (uVar10 >> 9 | uVar10 * 0x800000);
+  uVar13 = (uVar7 ^ uVar19 ^ uVar25) + uVar13 + iVar23 + 0x289b7ec6;
+  uVar10 = uVar25 + (uVar13 >> 0x1c | uVar13 * 0x10);
+  uVar13 = uVar19 + iVar30 + -0x155ed806 + (uVar25 ^ uVar7 ^ uVar10);
+  uVar13 = uVar10 + (uVar13 >> 0x15 | uVar13 * 0x800);
+  uVar7 = uVar7 + iVar14 + -0x2b10cf7b + (uVar10 ^ uVar25 ^ uVar13);
+  uVar19 = uVar13 + (uVar7 >> 0x10 | uVar7 * 0x10000);
+  uVar7 = uVar25 + iVar20 + 0x4881d05 + (uVar13 ^ uVar10 ^ uVar19);
+  uVar7 = uVar19 + (uVar7 >> 9 | uVar7 * 0x800000);
+  uVar10 = (uVar19 ^ uVar13 ^ uVar7) + uVar10 + iVar22 + -0x262b2fc7;
+  uVar10 = uVar7 + (uVar10 >> 0x1c | uVar10 * 0x10);
+  uVar13 = uVar13 + iVar28 + -0x1924661b + (uVar7 ^ uVar19 ^ uVar10);
+  uVar13 = uVar10 + (uVar13 >> 0x15 | uVar13 * 0x800);
+  uVar19 = (uVar10 ^ uVar7 ^ uVar13) + uVar19 + iVar27 + 0x1fa27cf8;
+  uVar19 = uVar13 + (uVar19 >> 0x10 | uVar19 * 0x10000);
+  uVar7 = uVar7 + iVar18 + -0x3b53a99b + (uVar13 ^ uVar10 ^ uVar19);
+  uVar7 = uVar19 + (uVar7 >> 9 | uVar7 * 0x800000);
+  uVar10 = uVar10 + iVar30 + -0xbd6ddbc + ((uVar7 | ~uVar13) ^ uVar19);
+  uVar10 = uVar7 + (uVar10 >> 0x1a | uVar10 * 0x40);
+  uVar13 = uVar13 + iVar11 + 0x432aff97 + ((uVar10 | ~uVar19) ^ uVar7);
+  uVar13 = uVar10 + (uVar13 >> 0x16 | uVar13 * 0x400);
+  uVar19 = uVar19 + iVar29 + -0x546bdc59 + ((uVar13 | ~uVar7) ^ uVar10);
+  uVar19 = uVar13 + (uVar19 >> 0x11 | uVar19 * 0x8000);
+  uVar7 = ((uVar19 | ~uVar10) ^ uVar13) + uVar7 + iVar8 + -0x36c5fc7;
+  uVar26 = uVar19 + (uVar7 >> 0xb | uVar7 * 0x200000);
+  uVar7 = uVar10 + iVar28 + 0x655b59c3 + ((uVar26 | ~uVar13) ^ uVar19);
+  uVar10 = uVar26 + (uVar7 >> 0x1a | uVar7 * 0x40);
+  uVar13 = ((uVar10 | ~uVar19) ^ uVar26) + iVar14 + -0x70f3336e + uVar13;
+  uVar25 = uVar10 + (uVar13 >> 0x16 | uVar13 * 0x400);
+  uVar13 = iVar21 + -0x100b83 + uVar19 + ((uVar25 | ~uVar26) ^ uVar10);
+  uVar19 = uVar25 + (uVar13 >> 0x11 | uVar13 * 0x8000);
+  uVar13 = iVar9 + -0x7a7ba22f + uVar26 + ((uVar19 | ~uVar10) ^ uVar25);
+  uVar7 = uVar19 + (uVar13 >> 0xb | uVar13 * 0x200000);
+  uVar13 = iVar4 + 0x6fa87e4f + uVar10 + ((uVar7 | ~uVar25) ^ uVar19);
+  uVar10 = uVar7 + (uVar13 >> 0x1a | uVar13 * 0x40);
+  uVar13 = iVar27 + -0x1d31920 + uVar25 + ((uVar10 | ~uVar19) ^ uVar7);
+  uVar13 = uVar10 + (uVar13 >> 0x16 | uVar13 * 0x400);
+  uVar19 = iVar20 + -0x5cfebcec + uVar19 + ((uVar13 | ~uVar7) ^ uVar10);
+  uVar19 = uVar13 + (uVar19 >> 0x11 | uVar19 * 0x8000);
+  uVar7 = ((uVar19 | ~uVar10) ^ uVar13) + iVar23 + 0x4e0811a1 + uVar7;
+  uVar7 = uVar19 + (uVar7 >> 0xb | uVar7 * 0x200000);
+  uVar10 = iVar3 + -0x8ac817e + uVar10 + ((uVar7 | ~uVar13) ^ uVar19);
+  uVar10 = uVar7 + (uVar10 >> 0x1a | uVar10 * 0x40);
+  uVar13 = iVar15 + -0x42c50dcb + uVar13 + ((uVar10 | ~uVar19) ^ uVar7);
+  *(uint *)(param_1 + 8) = uVar10 + iVar12;
+  uVar13 = uVar10 + (uVar13 >> 0x16 | uVar13 * 0x400);
+  uVar19 = iVar18 + 0x2ad7d2bb + uVar19 + ((uVar13 | ~uVar7) ^ uVar10);
+  uVar19 = uVar13 + (uVar19 >> 0x11 | uVar19 * 0x8000);
+  *(uint *)(param_1 + 0x14) = uVar13 + uVar2;
+  uVar2 = iVar22 + -0x14792c6f + uVar7 + (uVar13 ^ (uVar19 | ~uVar10));
+  *(uint *)(param_1 + 0x10) = uVar19 + uVar1;
+  *(uint *)(param_1 + 0xc) = uVar31 + uVar19 + (uVar2 >> 0xb | uVar2 * 0x200000);
+  if (local_2c != iVar6) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}

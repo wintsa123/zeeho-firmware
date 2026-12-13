@@ -1,0 +1,30 @@
+// 功能：功能未能确认；函数体调用了 FUN_4158da94、FUN_4158dbce。
+// 名称：FUN_4158dc30
+// 地址：0x4158dc30
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_4158dc30(uint param_1,int param_2,int param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+
+  uVar1 = param_1;
+  uVar4 = param_1;
+  iVar3 = param_2;
+  while (iVar2 = param_2 - uVar1, 0x30 < iVar2) {
+    FUN_4158da94(uVar1,uVar1 + 0x38,0,iVar2,uVar4,iVar3);
+    uVar1 = uVar1 + 0x38;
+  }
+  FUN_4158da94(uVar1,param_2,0,iVar2,uVar4,iVar3);
+  for (iVar3 = 7; iVar3 < (int)(param_2 - param_1) >> 3; iVar3 = iVar3 << 2) {
+    uVar4 = uVar4 & 0xffffff00;
+    FUN_4158dbce(param_1,param_2,param_3,iVar3,uVar4);
+    uVar4 = uVar4 & 0xffffff00;
+    FUN_4158dbce(param_3,(param_2 - param_1) + param_3,param_1,iVar3 << 1,uVar4);
+  }
+  return;
+}

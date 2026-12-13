@@ -1,0 +1,49 @@
+// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 名称：cfg_mac_addr_88xx
+// 地址：0xbb378
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 cfg_mac_addr_88xx(int param_1,uint param_2,undefined4 *param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar3 = *(int *)(param_1 + 0x128);
+  (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+            (*(undefined4 *)(param_1 + 0x120),0,3,"[TRACE]%s ===>\n","cfg_mac_addr_88xx");
+  if (param_2 < 5) {
+    switch(param_2) {
+    case 0:
+      iVar2 = 0x610;
+      break;
+    case 1:
+      iVar2 = 0x700;
+      break;
+    case 2:
+      iVar2 = 0x1620;
+      break;
+    case 3:
+      iVar2 = 0x1630;
+      break;
+    case 4:
+      iVar2 = 0x1640;
+      break;
+    default:
+      return 8;
+    }
+    (**(code **)(iVar3 + 0xdc))(param_1,iVar2,*param_3);
+    (**(code **)(iVar3 + 0xd4))(param_1,iVar2 + 4,*(undefined2 *)(param_3 + 1));
+    (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+              (*(undefined4 *)(param_1 + 0x120),0,3,"[TRACE]%s <===\n","cfg_mac_addr_88xx");
+    uVar1 = 0;
+  }
+  else {
+    (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+              (*(undefined4 *)(param_1 + 0x120),0,1,"[ERR]port index >= 5\n");
+    uVar1 = 8;
+  }
+  return uVar1;
+}

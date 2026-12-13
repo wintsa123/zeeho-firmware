@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 名称：_M_construct_node<char_const(&)[18],Aws::Client::AWSError<Aws::Client::CoreErrors>>
+// 地址：0x3cc8e0
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* void std::_Rb_tree<std::__cxx11::string, std::pair<std::__cxx11::string const,
+   Aws::Client::AWSError<Aws::Client::CoreErrors> >, std::_Select1st<std::pair<std::__cxx11::string
+   const, Aws::Client::AWSError<Aws::Client::CoreErrors> > >, std::less<std::__cxx11::string >,
+   std::allocator<std::pair<std::__cxx11::string const,
+   Aws::Client::AWSError<Aws::Client::CoreErrors> > > >::_M_construct_node<char const (&) [18],
+   Aws::Client::AWSError<Aws::Client::CoreErrors>
+   >(std::_Rb_tree_node<std::pair<std::__cxx11::string const,
+   Aws::Client::AWSError<Aws::Client::CoreErrors> > >*, char const (&) [18],
+   Aws::Client::AWSError<Aws::Client::CoreErrors>&&) */
+
+void __thiscall
+std::
+_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>>>
+::_M_construct_node<char_const(&)[18],Aws::Client::AWSError<Aws::Client::CoreErrors>>
+          (_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>>>
+           *this,_Rb_tree_node *param_1,char *param_2,AWSError *param_3)
+
+{
+  char cVar1;
+  allocator *paVar2;
+  pair *ppVar3;
+  AWSError *pAVar4;
+
+  operator_new(0xd4,param_1);
+  paVar2 = (allocator *)_M_get_Node_allocator(this);
+  ppVar3 = (pair *)_Rb_tree_node<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>>
+                   ::_M_valptr((_Rb_tree_node<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>>
+                                *)param_1);
+  cVar1 = ::const((_func_forward_type_ptr_conflict24 **)param_2);
+  pAVar4 = forward<Aws::Client::AWSError<Aws::Client::CoreErrors>>((type *)param_3);
+  allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>>>>
+  ::
+  construct<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>,char_const(&)[18],Aws::Client::AWSError<Aws::Client::CoreErrors>>
+            (paVar2,ppVar3,(char *)(int)cVar1,pAVar4);
+  return;
+}

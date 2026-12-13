@@ -1,0 +1,236 @@
+// 功能：构造 DashTheme01 对象。
+// 名称：DashTheme01
+// 地址：0x4f1c8
+// 组件：libcfeasyconnect.so
+// 反编译器：Ghidra 12.2
+
+/* DashTheme01::DashTheme01(QWidget*) */
+
+DashTheme01 * __thiscall DashTheme01::DashTheme01(DashTheme01 *this,QWidget *param_1)
+
+{
+  QTimer QVar1;
+  QGraphicsTextItem *this_00;
+  BoardTopBar *pBVar2;
+  BoardBottomBar *pBVar3;
+  QGraphicsScene *this_01;
+  QGraphicsView *this_02;
+  QTimer *pQVar4;
+  DashTheme01DoubleClickDelegate *pDVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  QString *pQVar8;
+  Connection aCStack_a8 [4];
+  Connection aCStack_a4 [4];
+  Connection aCStack_a0 [4];
+  Connection aCStack_9c [4];
+  Connection aCStack_98 [4];
+  Connection aCStack_94 [4];
+  QGraphicsTextItem *local_90;
+  QObject *local_8c;
+  code *local_88;
+  undefined4 local_84;
+  code *local_80;
+  undefined4 uStack_7c;
+  code *local_78;
+  undefined4 local_74;
+  code *local_70;
+  undefined4 uStack_6c;
+  code *local_68;
+  undefined4 local_64;
+  code *local_60;
+  undefined4 uStack_5c;
+  code *local_58;
+  undefined4 local_54;
+  code *local_50;
+  undefined4 uStack_4c;
+  code *local_48;
+  undefined4 local_44;
+  code *local_40;
+  undefined4 uStack_3c;
+  code *local_38;
+  undefined4 local_34;
+  code *local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_24;
+
+  BaseTheme::BaseTheme((BaseTheme *)this,param_1);
+  *(undefined4 *)(this + 0x1e0) = 0;
+  *(undefined4 *)(this + 0x1e4) = 0;
+  *(undefined ***)(this + 8) = &PTR__DashTheme01_000ccc88;
+  *(undefined ***)this = &PTR_metaObject_000cc778;
+  *(undefined4 *)(this + 0x1e8) = 0;
+  *(undefined4 *)(this + 0x1ec) = 0;
+  *(undefined4 *)(this + 0x1f0) = 0;
+  *(undefined4 *)(this + 500) = 0;
+  *(undefined4 *)(this + 0x1f8) = 0;
+  *(undefined4 *)(this + 0x1fc) = 0;
+  *(undefined4 *)(this + 0x200) = 0;
+  *(undefined4 *)(this + 0x204) = 0;
+  *(undefined4 *)(this + 0x208) = 0;
+  *(undefined4 *)(this + 0x20c) = 0;
+  *(undefined4 *)(this + 0x210) = 0;
+  *(undefined4 *)(this + 0x214) = 0;
+  *(undefined4 *)(this + 0x218) = 0;
+  *(undefined4 *)(this + 0x21c) = 0;
+  *(undefined2 *)(this + 0x220) = 0;
+  *(undefined4 *)(this + 0x22c) = 0;
+  *(undefined4 *)(this + 0x230) = 0;
+  *(undefined4 *)(this + 0x234) = 0;
+  *(undefined4 *)(this + 0x238) = 0;
+  *(undefined4 **)(this + 0x224) = &QListData::shared_null;
+  *(undefined4 *)(this + 0x228) = 0;
+  *(undefined4 *)(this + 0x23c) = 0;
+  *(undefined4 *)(this + 0x240) = 0;
+  *(undefined4 *)(this + 0x244) = 0xffffffff;
+  *(undefined4 *)(this + 0x248) = 0xffffffff;
+  QTimer::QTimer((QTimer *)(this + 0x24c),(QObject *)0x0);
+  this[0x264] = (DashTheme01)0x0;
+  QWidget::setWindowFlags(this,0x800);
+  QWidget::setAttribute(this,0x78,1);
+  this_00 = operator_new(0x14);
+  QGraphicsTextItem::QGraphicsTextItem(this_00,(QGraphicsItem *)0x0);
+  local_90 = this_00;
+  local_8c = operator_new(0x10);
+  *(QGraphicsTextItem **)(local_8c + 0xc) = this_00;
+  *(code **)(local_8c + 8) =
+       QtSharedPointer::
+       ExternalRefCountWithCustomDeleter<QGraphicsTextItem,QtSharedPointer::NormalDeleter>::deleter;
+  *(undefined4 *)local_8c = 1;
+  *(undefined4 *)(local_8c + 4) = 1;
+  QtSharedPointer::ExternalRefCountData::setQObjectShared(local_8c,SUB41(this_00,0));
+  uVar6 = *(undefined4 *)(this + 0x1e4);
+  *(QObject **)(this + 0x1e4) = local_8c;
+  uVar7 = *(undefined4 *)(this + 0x1e0);
+  *(QGraphicsTextItem **)(this + 0x1e0) = local_90;
+  local_90 = (QGraphicsTextItem *)uVar7;
+  local_8c = (QObject *)uVar6;
+  QSharedPointer<QGraphicsTextItem>::~QSharedPointer((QSharedPointer<QGraphicsTextItem> *)&local_90)
+  ;
+  local_30 = (code *)0x0;
+  local_2c = 0;
+  local_28 = 0x3ff;
+  local_24 = 0x37;
+  pBVar2 = operator_new(0x28);
+  BoardTopBar::BoardTopBar(pBVar2,local_30,local_2c,local_28,local_24,this);
+  QWidget::show();
+  local_30 = (code *)0x0;
+  local_2c = 0x220;
+  local_28 = 0x3ff;
+  local_24 = 599;
+  pBVar3 = operator_new(0x28);
+  BoardBottomBar::BoardBottomBar(pBVar3,local_30,local_2c,local_28,local_24,this);
+  QWidget::show();
+  this_01 = operator_new(8);
+  QGraphicsScene::QGraphicsScene(this_01,(QObject *)this);
+  *(QGraphicsScene **)(this + 0x228) = this_01;
+  this_02 = operator_new(0x18);
+  QGraphicsView::QGraphicsView(this_02,(QWidget *)this);
+  *(QGraphicsView **)(this + 0x22c) = this_02;
+  QGraphicsView::setScene((QGraphicsScene *)this_02);
+  QGraphicsView::setViewportUpdateMode(*(undefined4 *)(this + 0x22c),1);
+  QAbstractScrollArea::setVerticalScrollBarPolicy(*(undefined4 *)(this + 0x22c),1);
+  QAbstractScrollArea::setHorizontalScrollBarPolicy(*(undefined4 *)(this + 0x22c),1);
+  local_30 = (code *)0x0;
+  local_2c = 0x38;
+  local_28 = 0x3ff;
+  local_24 = 0x221;
+  QWidget::setGeometry(*(QRect **)(this + 0x22c));
+  local_30 = (code *)0x0;
+  local_2c = 0x42600000;
+  local_28 = 0x44800000;
+  local_24 = 0x43f50000;
+  QGraphicsView::setSceneRect(*(QRectF **)(this + 0x22c));
+  pQVar8 = *(QString **)(this + 0x22c);
+  QString::QString((QString *)&local_30,"background: transparent;");
+  QWidget::setStyleSheet(pQVar8);
+  QString::~QString((QString *)&local_30);
+  InitConfigList(this);
+  CallNewList();
+  pQVar4 = operator_new(0x18);
+  QTimer::QTimer(pQVar4,(QObject *)0x0);
+  QVar1 = pQVar4[0x14];
+  *(QTimer **)(this + 0x240) = pQVar4;
+  pQVar4[0x14] = (QTimer)((byte)QVar1 | 1);
+  local_84 = 0;
+  local_88 = QTimer::timeout;
+  local_80 = slot_debugtimer;
+  uStack_7c = 0;
+  QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(DashTheme01::*)()>
+            (aCStack_a8,pQVar4,QTimer::timeout,0,this,slot_debugtimer,0,0);
+  QMetaObject::Connection::~Connection(aCStack_a8);
+  pDVar5 = operator_new(0x24);
+  DashTheme01DoubleClickDelegate::DashTheme01DoubleClickDelegate(pDVar5,(QObject *)this);
+  *(DashTheme01DoubleClickDelegate **)(this + 0x234) = pDVar5;
+  *(DashTheme01 **)(pDVar5 + 8) = this;
+  *(code **)(pDVar5 + 0xc) = SingleUpClick;
+  *(undefined4 *)(pDVar5 + 0x10) = 0;
+  *(code **)(pDVar5 + 0x14) = DoubleUpClick;
+  *(undefined4 *)(pDVar5 + 0x18) = 0;
+  pDVar5 = operator_new(0x24);
+  DashTheme01DoubleClickDelegate::DashTheme01DoubleClickDelegate(pDVar5,(QObject *)this);
+  *(DashTheme01DoubleClickDelegate **)(this + 0x238) = pDVar5;
+  *(DashTheme01 **)(pDVar5 + 8) = this;
+  *(code **)(pDVar5 + 0xc) = SingleDownClick;
+  *(undefined4 *)(pDVar5 + 0x10) = 0;
+  *(code **)(pDVar5 + 0x14) = DoubleDownClick;
+  *(undefined4 *)(pDVar5 + 0x18) = 0;
+  pDVar5 = operator_new(0x24);
+  DashTheme01DoubleClickDelegate::DashTheme01DoubleClickDelegate(pDVar5,(QObject *)this);
+  *(DashTheme01DoubleClickDelegate **)(this + 0x23c) = pDVar5;
+  *(DashTheme01 **)(pDVar5 + 8) = this;
+  *(code **)(pDVar5 + 0xc) = SingleBackClick;
+  *(undefined4 *)(pDVar5 + 0x10) = 0;
+  *(code **)(pDVar5 + 0x14) = DoubleBackClick;
+  *(undefined4 *)(pDVar5 + 0x18) = 0;
+  pQVar4 = operator_new(0x18);
+  QTimer::QTimer(pQVar4,(QObject *)this);
+  local_78 = QTimer::timeout;
+  local_74 = 0;
+  *(QTimer **)(this + 0x210) = pQVar4;
+  local_70 = slot_volumeTimeout;
+  uStack_6c = 0;
+  QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(DashTheme01::*)()>
+            (aCStack_a4,pQVar4,QTimer::timeout,0,this,slot_volumeTimeout,0,0);
+  QMetaObject::Connection::~Connection(aCStack_a4);
+  pQVar4 = operator_new(0x18);
+  QTimer::QTimer(pQVar4,(QObject *)this);
+  *(QTimer **)(this + 0x214) = pQVar4;
+  pQVar4 = operator_new(0x18);
+  QTimer::QTimer(pQVar4,(QObject *)this);
+  *(QTimer **)(this + 0x218) = pQVar4;
+  local_68 = QTimer::timeout;
+  local_64 = 0;
+  local_60 = slot_AddVolume;
+  uStack_5c = 0;
+  QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(DashTheme01::*)()>
+            (aCStack_a0,*(undefined4 *)(this + 0x214),QTimer::timeout,0,this,slot_AddVolume,0,0);
+  QMetaObject::Connection::~Connection(aCStack_a0);
+  local_58 = QTimer::timeout;
+  local_54 = 0;
+  local_50 = slot_DecVolume;
+  uStack_4c = 0;
+  QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(DashTheme01::*)()>
+            (aCStack_9c,*(undefined4 *)(this + 0x218),QTimer::timeout,0,this,slot_DecVolume,0,0);
+  QMetaObject::Connection::~Connection(aCStack_9c);
+  pQVar4 = operator_new(0x18);
+  QTimer::QTimer(pQVar4,(QObject *)this);
+  local_48 = QTimer::timeout;
+  local_44 = 0;
+  *(QTimer **)(this + 0x21c) = pQVar4;
+  local_40 = slot_contactTimerFunc;
+  uStack_3c = 0;
+  QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(DashTheme01::*)()>
+            (aCStack_98,pQVar4,QTimer::timeout,0,this,slot_contactTimerFunc,0,0);
+  QMetaObject::Connection::~Connection(aCStack_98);
+  local_38 = QTimer::timeout;
+  this[0x260] = (DashTheme01)((byte)this[0x260] | 1);
+  local_34 = 0;
+  local_30 = slot_updateViewGear;
+  local_2c = 0;
+  QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(DashTheme01::*)()>
+            (aCStack_94,(QTimer *)(this + 0x24c),QTimer::timeout,0,this,slot_updateViewGear,0,0);
+  QMetaObject::Connection::~Connection(aCStack_94);
+  return this;
+}

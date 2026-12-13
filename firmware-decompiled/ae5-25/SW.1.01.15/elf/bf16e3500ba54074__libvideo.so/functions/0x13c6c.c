@@ -1,0 +1,41 @@
+// 功能：ClientRender：读取 Contrast。
+// 名称：getContrast
+// 地址：0x13c6c
+// 组件：libvideo.so
+// 反编译器：Ghidra 12.2
+
+/* video::ClientRender::getContrast(unsigned char*) */
+
+undefined4 video::ClientRender::getContrast(uchar *param_1)
+
+{
+  Parameter **ppPVar1;
+  int iVar2;
+  undefined4 local_20;
+
+  local_20 = 0;
+  XOSAL::Mutex::lock();
+  XOSAL::Mutex::unlock();
+  ppPVar1 = (Parameter **)XOSAL::RemoteCall::allocParameter(*(int *)(param_1 + 4));
+  if (ppPVar1 == (Parameter **)0x0) {
+    LogPrint("<4>[video][%s %s %s %d] BUG: ","","ClientRender.cpp","getContrast",0x200,
+             "NULL != in\n");
+                    /* WARNING: Subroutine does not return */
+    exit(-1);
+  }
+  Parameter::writeInt((int)ppPVar1);
+  iVar2 = XOSAL::RemoteCall::trigger(*(Parameter **)(param_1 + 4),ppPVar1,true);
+  if (iVar2 == 0) {
+    Parameter::readInt((int *)0x0);
+    Parameter::readByte((uchar *)0x0);
+    XOSAL::RemoteCall::freeParameter(*(Parameter **)(param_1 + 4));
+    XOSAL::RemoteCall::freeParameter(*(Parameter **)(param_1 + 4));
+  }
+  else {
+    XOSAL::RemoteCall::freeParameter(*(Parameter **)(param_1 + 4));
+    LogPrint("<3>[video][%s %s %s %d] ERR: ","","ClientRender.cpp","getContrast",0x20f,
+             "trigger remote call failed\n");
+    local_20 = 0xffffffff;
+  }
+  return local_20;
+}

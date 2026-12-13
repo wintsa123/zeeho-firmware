@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见释放内存的操作。
+// 名称：CsrBtGattScanReqPrimFree
+// 地址：0x2d9a40
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtGattScanReqPrimFree(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+
+  iVar2 = __stack_chk_guard;
+  if (*(int *)(param_1 + 0xc) != 0) {
+    CsrPmemFree();
+    *(undefined4 *)(param_1 + 0xc) = 0;
+  }
+  iVar3 = *(int *)(param_1 + 0x14);
+  if (iVar3 != 0) {
+    if (*(char *)(param_1 + 0x10) != '\0') {
+      uVar4 = 0;
+      do {
+        iVar1 = uVar4 * 8;
+        uVar4 = uVar4 + 1 & 0xff;
+        CsrPmemFree(*(undefined4 *)(iVar3 + iVar1 + 4));
+        iVar3 = *(int *)(param_1 + 0x14);
+      } while (uVar4 < *(byte *)(param_1 + 0x10));
+    }
+    CsrPmemFree();
+    *(undefined4 *)(param_1 + 0x14) = 0;
+  }
+  if (iVar2 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}

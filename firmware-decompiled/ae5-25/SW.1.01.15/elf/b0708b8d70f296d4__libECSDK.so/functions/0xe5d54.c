@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 Json::Value::asInt64 的调用。
+// 名称：asInt64
+// 地址：0xe5d54
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall Json::Value::asInt64(Value *this)
+
+{
+  asInt64(this);
+  return;
+}

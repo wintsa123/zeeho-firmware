@@ -1,0 +1,61 @@
+// 功能：功能未能确认；可见对 strrchr、__isoc99_sscanf 的调用。
+// 名称：FUN_0003baf8
+// 地址：0x3baf8
+// 组件：libmount.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+uint FUN_0003baf8(int param_1)
+
+{
+  FILE *pFVar1;
+  char *pcVar2;
+  int iVar3;
+  __pid_t _Var4;
+  uint uVar5;
+  uint uVar6;
+  int local_1c;
+
+  local_1c = -1;
+  pcVar2 = (char *)FUN_0003971c();
+  if (pcVar2 != (char *)0x0) {
+    if (-1 < *(int *)(param_1 + 0x98) << 0x17) {
+      uVar6 = 0xffffffda;
+      goto LAB_0003bb84;
+    }
+    pcVar2 = strrchr(pcVar2,0x2f);
+    if (pcVar2 != (char *)0x0) {
+      iVar3 = __isoc99_sscanf(pcVar2,"/loop%d",&local_1c);
+      if (((iVar3 == 1) || (iVar3 = __isoc99_sscanf(pcVar2,&DAT_00046ef0,&local_1c), iVar3 == 1)) &&
+         (-1 < local_1c)) {
+        iVar3 = open64("/dev/loop-control",0x80002);
+        pFVar1 = stderr;
+        if (iVar3 < 0) {
+          uVar5 = 0;
+          uVar6 = 0xffffffea;
+        }
+        else {
+          if (DAT_00058af4 << 0x1d < 0) {
+            _Var4 = getpid();
+            fprintf(pFVar1,"%d: %s: %8s: ",_Var4,"loopdev","CXT");
+            FUN_00038f9c(param_1,"add_device %d",local_1c);
+          }
+          uVar6 = ioctl(iVar3,0x4c80,local_1c);
+          close(iVar3);
+          uVar5 = ~uVar6 >> 0x1f;
+        }
+        *(byte *)(param_1 + 0x9c) = *(byte *)(param_1 + 0x9c) & 0xf7 | (byte)(uVar5 << 3);
+        goto LAB_0003bb84;
+      }
+    }
+  }
+  uVar6 = 0xffffffea;
+LAB_0003bb84:
+  pFVar1 = stderr;
+  if (DAT_00058af4 << 0x1d < 0) {
+    _Var4 = getpid();
+    fprintf(pFVar1,"%d: %s: %8s: ",_Var4,"loopdev","CXT");
+    FUN_00038f9c(param_1,"add_device done [rc=%d]",uVar6);
+    return uVar6;
+  }
+  return uVar6;
+}

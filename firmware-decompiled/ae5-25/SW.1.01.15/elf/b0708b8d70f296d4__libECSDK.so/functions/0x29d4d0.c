@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 wstring::wstring、wstring::append 的调用。
+// 名称：operator+
+// 地址：0x29d4d0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::wstring std::TEMPNAMEPLACEHOLDERVALUE(std::wstring const&, std::wstring const&) */
+
+wstring * std::operator+(wstring *param_1,wstring *param_2)
+
+{
+  wstring *in_r2;
+
+  wstring::wstring(param_1,param_2);
+  wstring::append(param_1,in_r2);
+  return param_1;
+}

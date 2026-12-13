@@ -1,0 +1,16 @@
+// 功能：功能未能确认。
+// 名称：FUN_00260bd4
+// 地址：0x260bd4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_00260bd4(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
+            ,undefined4 param_6,undefined4 param_7,undefined4 param_8,undefined4 param_9)
+
+{
+  std::__facet_shims::__time_get<wchar_t>
+            (param_1,0,*(undefined4 *)(param_2 + 8),param_3,param_4,param_5,param_6,param_7,param_8,
+             param_9,100);
+  return param_1;
+}

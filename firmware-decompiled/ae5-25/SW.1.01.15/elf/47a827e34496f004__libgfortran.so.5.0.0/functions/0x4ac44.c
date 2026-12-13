@@ -1,0 +1,228 @@
+// 功能：功能未能确认；可见对 _gfortran_runtime_error 的调用。
+// 名称：_gfortran_sum_c4
+// 地址：0x4ac44
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void _gfortran_sum_c4(int *param_1,int *param_2,int *param_3)
+
+{
+  float *pfVar1;
+  int *piVar2;
+  char cVar3;
+  int *piVar4;
+  float *pfVar5;
+  int iVar6;
+  int *piVar7;
+  int iVar8;
+  int *piVar9;
+  float *pfVar10;
+  int iVar11;
+  float *pfVar12;
+  int iVar13;
+  int *piVar14;
+  int iVar15;
+  int iVar16;
+  int iVar17;
+  uint uVar18;
+  int iVar19;
+  float fVar20;
+  float fVar21;
+  float fVar22;
+  int aiStack_2e4 [130];
+  int local_dc [14];
+  int aiStack_a4 [15];
+  int iStack_68;
+  int local_64 [16];
+
+  iVar11 = *param_3;
+  cVar3 = (char)param_2[4];
+  iVar8 = (int)cVar3;
+  iVar6 = iVar11 + -1;
+  if (iVar8 < iVar11 || iVar6 < 0) {
+                    /* WARNING: Subroutine does not return */
+    _gfortran_runtime_error
+              ("Dim argument incorrect in SUM intrinsic: is %ld, should be between 1 and %ld",iVar11
+              );
+  }
+  iVar15 = iVar8 + -1;
+  iVar16 = param_2[iVar6 * 3 + 8];
+  iVar13 = param_2[iVar6 * 3 + 6];
+  iVar19 = param_2[iVar6 * 3 + 7];
+  if (iVar6 != 0) {
+    piVar4 = aiStack_a4;
+    piVar7 = param_2;
+    piVar14 = local_dc;
+    do {
+      piVar9 = piVar7 + 7;
+      piVar2 = piVar7 + 8;
+      iVar17 = piVar7[6];
+      piVar7 = piVar7 + 3;
+      iVar6 = (*piVar2 + 1) - *piVar9;
+      if (iVar6 < 0) {
+        *piVar14 = 0;
+      }
+      else {
+        *piVar14 = iVar6;
+      }
+      piVar4 = piVar4 + 1;
+      *piVar4 = iVar17;
+      piVar14 = piVar14 + 1;
+    } while (param_2 + iVar11 * 3 + -3 != piVar7);
+  }
+  if (iVar11 < iVar8) {
+    piVar4 = aiStack_a4 + iVar11 + 0x3fffffff;
+    piVar7 = param_2 + iVar11 * 3;
+    piVar14 = local_dc + iVar11 + 0x3fffffff;
+    do {
+      piVar9 = piVar7 + 3;
+      iVar11 = piVar7[6];
+      iVar6 = (piVar7[8] + 1) - piVar7[7];
+      if (iVar6 < 0) {
+        *piVar14 = 0;
+      }
+      else {
+        *piVar14 = iVar6;
+      }
+      piVar4 = piVar4 + 1;
+      *piVar4 = iVar11;
+      piVar7 = piVar9;
+      piVar14 = piVar14 + 1;
+    } while (param_2 + (short)cVar3 * 3 != piVar9);
+  }
+  if (*param_1 == 0) {
+    if (iVar15 < 1) {
+      *(char *)(param_1 + 4) = (char)iVar15;
+      param_1[1] = 0;
+      iVar11 = local_dc[iVar8 + -2];
+      iVar6 = param_1[(iVar8 + -2) * 3 + 6];
+      pfVar10 = (float *)FUN_000229a8(iVar11 * iVar6,8);
+      *param_1 = (int)pfVar10;
+      if (iVar11 * iVar6 != 0) goto LAB_0004ad5c;
+LAB_0004aec0:
+      param_1[7] = 0;
+      param_1[8] = -1;
+      param_1[6] = 1;
+      return;
+    }
+    piVar4 = aiStack_2e4 + 0x81;
+    iVar6 = 1;
+    piVar7 = param_1;
+    while( true ) {
+      piVar4 = piVar4 + 1;
+      iVar11 = *piVar4;
+      piVar7[6] = iVar6;
+      piVar7[7] = 0;
+      piVar7[8] = iVar11 + -1;
+      if (param_1 + (short)cVar3 * 3 + -3 == piVar7 + 3) break;
+      iVar6 = iVar6 * iVar11;
+      piVar7 = piVar7 + 3;
+    }
+    *(char *)(param_1 + 4) = (char)iVar15;
+    param_1[1] = 0;
+    iVar11 = local_dc[iVar8 + -2];
+    iVar8 = param_1[(iVar8 + -2) * 3 + 6];
+    iVar6 = FUN_000229a8(iVar8 * iVar11,8);
+    *param_1 = iVar6;
+    if (iVar8 * iVar11 == 0) goto LAB_0004aec0;
+  }
+  else {
+    if ((char)param_1[4] != iVar15) {
+                    /* WARNING: Subroutine does not return */
+      _gfortran_runtime_error
+                ("rank of return array incorrect in SUM intrinsic: is %ld, should be %ld",
+                 (int)(char)param_1[4],iVar15);
+    }
+    if (DAT_000c49cc != 0) {
+      FUN_000223fc(param_1,local_dc,"return value",&DAT_000acc80);
+    }
+    if (iVar15 < 1) {
+      pfVar10 = (float *)*param_1;
+      goto LAB_0004ad5c;
+    }
+  }
+  piVar7 = aiStack_2e4 + 0x81;
+  iVar6 = 0;
+  piVar14 = aiStack_2e4 + 0x72;
+  piVar4 = &iStack_68;
+  piVar9 = param_1;
+  do {
+    piVar7 = piVar7 + 1;
+    iVar11 = *piVar7;
+    iVar8 = piVar9[6];
+    piVar14 = piVar14 + 1;
+    *piVar14 = 0;
+    piVar4 = piVar4 + 1;
+    *piVar4 = iVar8;
+    if (iVar11 < 1) {
+      return;
+    }
+    iVar6 = iVar6 + 1;
+    piVar9 = piVar9 + 3;
+  } while (iVar6 < iVar15);
+  pfVar10 = (float *)*param_1;
+LAB_0004ad5c:
+  uVar18 = (iVar16 + 1) - iVar19;
+  pfVar5 = (float *)*param_2;
+  aiStack_2e4[0x72] = uVar18 & ~((int)uVar18 >> 0x1f);
+LAB_0004adaa:
+  if (0 < (int)uVar18) goto LAB_0004ae2a;
+  do {
+    *pfVar10 = 0.0;
+    pfVar10[1] = 0.0;
+    while( true ) {
+      aiStack_2e4[0x73] = aiStack_2e4[0x73] + 1;
+      pfVar5 = pfVar5 + aiStack_a4[1] * 2;
+      pfVar10 = pfVar10 + local_64[0] * 2;
+      if (aiStack_2e4[0x73] != local_dc[0]) goto LAB_0004adaa;
+      pfVar5 = pfVar5 + local_dc[0] * aiStack_a4[1] * -2;
+      pfVar10 = pfVar10 + local_dc[0] * local_64[0] * -2;
+      if (iVar15 < 2) {
+        return;
+      }
+      piVar4 = local_64;
+      piVar7 = local_dc;
+      iVar6 = 1;
+      piVar14 = aiStack_2e4 + 0x74;
+      piVar9 = aiStack_a4 + 2;
+      while( true ) {
+        piVar4 = piVar4 + 1;
+        piVar7 = piVar7 + 1;
+        iVar19 = *piVar7;
+        iVar11 = *piVar14 + 1;
+        iVar8 = *piVar9;
+        iVar16 = *piVar4;
+        *piVar14 = iVar11;
+        pfVar5 = pfVar5 + iVar8 * 2;
+        pfVar10 = pfVar10 + iVar16 * 2;
+        if (iVar11 != iVar19) break;
+        iVar6 = iVar6 + 1;
+        *piVar14 = 0;
+        pfVar5 = pfVar5 + iVar11 * iVar8 * -2;
+        pfVar10 = pfVar10 + iVar11 * iVar16 * -2;
+        piVar14 = piVar14 + 1;
+        piVar9 = piVar9 + 1;
+        if (iVar6 == iVar15) {
+          return;
+        }
+      }
+      aiStack_2e4[0x73] = 0;
+      if ((int)uVar18 < 1) break;
+LAB_0004ae2a:
+      fVar21 = 0.0;
+      iVar6 = 0;
+      pfVar12 = pfVar5;
+      fVar22 = fVar21;
+      do {
+        fVar20 = *pfVar12;
+        iVar6 = iVar6 + 1;
+        pfVar1 = pfVar12 + 1;
+        pfVar12 = pfVar12 + iVar13 * 2;
+        fVar21 = fVar21 + fVar20;
+        fVar22 = fVar22 + *pfVar1;
+      } while (iVar6 < aiStack_2e4[0x72]);
+      *pfVar10 = fVar21;
+      pfVar10[1] = fVar22;
+    }
+  } while( true );
+}

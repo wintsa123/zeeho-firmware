@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 ApiAllocator、aws_json_value_new_array 的调用。
+// 名称：NewArray
+// 地址：0x3e9136
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::Crt::JsonObject::NewArray(std::vector<Aws::Crt::JsonObject,
+   Aws::Crt::StlAllocator<Aws::Crt::JsonObject> >&&) */
+
+undefined4 Aws::Crt::JsonObject::NewArray(vector *param_1)
+
+{
+  bool bVar1;
+  undefined4 uVar2;
+  undefined4 local_1c;
+  undefined4 local_18;
+  int *local_14;
+  vector<Aws::Crt::JsonObject,Aws::Crt::StlAllocator<Aws::Crt::JsonObject>> *local_10;
+  undefined4 local_c;
+
+  uVar2 = ApiAllocator();
+  local_c = aws_json_value_new_array(uVar2);
+  local_10 = (vector<Aws::Crt::JsonObject,Aws::Crt::StlAllocator<Aws::Crt::JsonObject>> *)param_1;
+  local_18 = std::vector<Aws::Crt::JsonObject,Aws::Crt::StlAllocator<Aws::Crt::JsonObject>>::begin
+                       ((vector<Aws::Crt::JsonObject,Aws::Crt::StlAllocator<Aws::Crt::JsonObject>> *
+                        )param_1);
+  local_1c = std::vector<Aws::Crt::JsonObject,Aws::Crt::StlAllocator<Aws::Crt::JsonObject>>::end
+                       (local_10);
+  while (bVar1 = __gnu_cxx::operator!=
+                           ((__normal_iterator *)&local_18,(__normal_iterator *)&local_1c), bVar1) {
+    local_14 = (int *)__gnu_cxx::
+                      __normal_iterator<Aws::Crt::JsonObject*,std::vector<Aws::Crt::JsonObject,Aws::Crt::StlAllocator<Aws::Crt::JsonObject>>>
+                      ::operator*((__normal_iterator<Aws::Crt::JsonObject*,std::vector<Aws::Crt::JsonObject,Aws::Crt::StlAllocator<Aws::Crt::JsonObject>>>
+                                   *)&local_18);
+    if (*local_14 != 0) {
+      aws_json_value_add_array_element(local_c,*local_14);
+      *local_14 = 0;
+    }
+    __gnu_cxx::
+    __normal_iterator<Aws::Crt::JsonObject*,std::vector<Aws::Crt::JsonObject,Aws::Crt::StlAllocator<Aws::Crt::JsonObject>>>
+    ::operator++((__normal_iterator<Aws::Crt::JsonObject*,std::vector<Aws::Crt::JsonObject,Aws::Crt::StlAllocator<Aws::Crt::JsonObject>>>
+                  *)&local_18);
+  }
+  return local_c;
+}

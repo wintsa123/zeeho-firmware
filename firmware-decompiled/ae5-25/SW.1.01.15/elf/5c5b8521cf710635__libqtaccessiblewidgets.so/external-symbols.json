@@ -1,0 +1,3035 @@
+[
+  {
+    "address": "0x39000",
+    "name": "realloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::realloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39004",
+    "name": "childCount",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::childCount",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39008",
+    "name": "lineAt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextLayout::lineAt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3900c",
+    "name": "validator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::validator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39010",
+    "name": "QVariant",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::QVariant",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39014",
+    "name": "isReadOnly",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextEdit::isReadOnly",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3901c",
+    "name": "activate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAction::activate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39020",
+    "name": "doAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::doAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39024",
+    "name": "header",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTreeView::header",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39028",
+    "name": "minimum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProgressBar::minimum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3902c",
+    "name": "textAfterOffset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleTextInterface::textAfterOffset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39030",
+    "name": "position",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextBlock::position",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39038",
+    "name": "echoMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::echoMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39040",
+    "name": "text",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractSpinBox::text",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39044",
+    "name": "setTextCursor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextEdit::setTextCursor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39048",
+    "name": "popupMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QToolButton::popupMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3904c",
+    "name": "document",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlainTextEdit::document",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39050",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39054",
+    "name": "eventFilter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::eventFilter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39058",
+    "name": "cursorToX",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextLine::cursorToX",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3905c",
+    "name": "interface_cast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::interface_cast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39060",
+    "name": "childEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::childEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39064",
+    "name": "textCursor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlainTextEdit::textCursor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39068",
+    "name": "remove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::remove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3906c",
+    "name": "intersects",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QRect::intersects",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39070",
+    "name": "selectionEnd",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::selectionEnd",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39078",
+    "name": "foregroundColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::foregroundColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3907c",
+    "name": "isReadOnly",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::isReadOnly",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39080",
+    "name": "documentLayout",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextDocument::documentLayout",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39084",
+    "name": "freeData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::freeData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39088",
+    "name": "charFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::charFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3908c",
+    "name": "allocateNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::allocateNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39094",
+    "name": "cursorRect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextEdit::cursorRect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39098",
+    "name": "isChecked",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGroupBox::isChecked",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3909c",
+    "name": "toggle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractButton::toggle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390a0",
+    "name": "currentWidget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QStackedWidget::currentWidget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390a4",
+    "name": "selectedText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::selectedText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390a8",
+    "name": "focusChild",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::focusChild",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390ac",
+    "name": "setActiveAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMenuBar::setActiveAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390b0",
+    "name": "actionAt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMenu::actionAt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390b4",
+    "name": "toString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::toString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390b8",
+    "name": "isExpanded",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTreeView::isExpanded",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390bc",
+    "name": "isSeparator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAction::isSeparator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390c0",
+    "name": "view",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QComboBox::view",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390c4",
+    "name": "selectionModel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractItemView::selectionModel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390c8",
+    "name": "parent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::parent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390cc",
+    "name": "actionNames",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::actionNames",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390d0",
+    "name": "toInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::toInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390d4",
+    "name": "setCurrentIndex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTabBar::setCurrentIndex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390d8",
+    "name": "isValid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextBlock::isValid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390dc",
+    "name": "clearSelection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::clearSelection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390e0",
+    "name": "actionNames",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::actionNames",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390e4",
+    "name": "hasSelection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::hasSelection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390e8",
+    "name": "maximum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractSlider::maximum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390ec",
+    "name": "minimum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractSlider::minimum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390f0",
+    "name": "reallocData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::reallocData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390f4",
+    "name": "clearSelection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractItemView::clearSelection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390f8",
+    "name": "__aeabi_uidivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_uidivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x390fc",
+    "name": "accessibleName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::accessibleName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39100",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39104",
+    "name": "arg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::arg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3910c",
+    "name": "menu",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPushButton::menu",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39110",
+    "name": "movePosition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::movePosition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39118",
+    "name": "operator<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3911c",
+    "name": "dynamicMetaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObjectData::dynamicMetaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39124",
+    "name": "horizontalHeader",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTableView::horizontalHeader",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39128",
+    "name": "value",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDoubleSpinBox::value",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3912c",
+    "name": "count",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTabBar::count",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39130",
+    "name": "disconnectNotify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::disconnectNotify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39134",
+    "name": "QAccessiblePlugin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessiblePlugin::QAccessiblePlugin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39138",
+    "name": "textFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::textFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3913c",
+    "name": "rect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::rect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39144",
+    "name": "pixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::pixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39148",
+    "name": "activeAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMenu::activeAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3914c",
+    "name": "doAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::doAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39150",
+    "name": "warning",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::warning",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39154",
+    "name": "isCheckable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGroupBox::isCheckable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39158",
+    "name": "focusChild",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleInterface::focusChild",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3915c",
+    "name": "detach",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39160",
+    "name": "singleStep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractSlider::singleStep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39164",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessiblePlugin::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39168",
+    "name": "QTextDocument",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextDocument::QTextDocument",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3916c",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39170",
+    "name": "document",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextEdit::document",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39178",
+    "name": "role",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::role",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3917c",
+    "name": "~QTextFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextFormat::~QTextFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39180",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextFormat::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39184",
+    "name": "~QVariant",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::~QVariant",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39188",
+    "name": "text",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAction::text",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3918c",
+    "name": "fromAscii_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromAscii_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39190",
+    "name": "isCheckable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractButton::isCheckable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39194",
+    "name": "menu",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAction::menu",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3919c",
+    "name": "relations",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleInterface::relations",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391a0",
+    "name": "pos",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::pos",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391a8",
+    "name": "currentIndex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QStackedWidget::currentIndex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391ac",
+    "name": "cursorPosition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::cursorPosition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391b0",
+    "name": "currentIndex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTabBar::currentIndex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391b4",
+    "name": "QFontMetrics",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFontMetrics::QFontMetrics",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391b8",
+    "name": "child",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::child",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391bc",
+    "name": "customEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::customEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391c0",
+    "name": "blockFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::blockFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391c4",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391c8",
+    "name": "replace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::replace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391cc",
+    "name": "object",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleObject::object",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391d0",
+    "name": "setProperty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::setProperty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391d4",
+    "name": "isSelected",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QItemSelectionModel::isSelected",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391d8",
+    "name": "position",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextLayout::position",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391dc",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391e0",
+    "name": "__aeabi_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391e4",
+    "name": "isNavigationBarVisible",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QCalendarWidget::isNavigationBarVisible",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391e8",
+    "name": "queryAccessibleInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessible::queryAccessibleInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391ec",
+    "name": "foregroundColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleInterface::foregroundColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391f4",
+    "name": "textCursor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextEdit::textCursor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391f8",
+    "name": "isChecked",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAction::isChecked",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x391fc",
+    "name": "QTextBlockFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextBlockFormat::QTextBlockFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39204",
+    "name": "~QFont",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFont::~QFont",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39208",
+    "name": "timerEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::timerEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3920c",
+    "name": "deallocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::deallocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39210",
+    "name": "~QTextStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::~QTextStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39218",
+    "name": "setText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextEdit::setText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3921c",
+    "name": "widget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QStackedWidget::widget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39220",
+    "name": "height",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFontMetrics::height",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39224",
+    "name": "insert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::insert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39228",
+    "name": "rehash",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::rehash",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3922c",
+    "name": "QVariant",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::QVariant",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39238",
+    "name": "selectionBehavior",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractItemView::selectionBehavior",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3923c",
+    "name": "QTextCharFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCharFormat::QTextCharFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39240",
+    "name": "nextNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::nextNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39244",
+    "name": "frameGeometry",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::frameGeometry",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39248",
+    "name": "qt_accHotKey",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qt_accHotKey",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39250",
+    "name": "value",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProgressBar::value",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39254",
+    "name": "sectionSize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHeaderView::sectionSize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39258",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessiblePlugin::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39260",
+    "name": "recalcMostLeftNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::recalcMostLeftNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39264",
+    "name": "layoutDirection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::layoutDirection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39268",
+    "name": "~QAccessibleWidget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::~QAccessibleWidget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3926c",
+    "name": "cornerWidget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractScrollArea::cornerWidget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39270",
+    "name": "maximum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProgressBar::maximum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39274",
+    "name": "setHtml",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextDocument::setHtml",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39278",
+    "name": "property",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::property",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3927c",
+    "name": "showMenu",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QToolButton::showMenu",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39280",
+    "name": "state",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::state",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39284",
+    "name": "isEnabled",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAction::isEnabled",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3928c",
+    "name": "mid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::mid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39290",
+    "name": "~QAccessiblePlugin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessiblePlugin::~QAccessiblePlugin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39294",
+    "name": "objectName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::objectName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39298",
+    "name": "QItemSelection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QItemSelection::QItemSelection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3929c",
+    "name": "addControllingSignal",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::addControllingSignal",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392a0",
+    "name": "setDown",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractButton::setDown",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392a4",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392ac",
+    "name": "chop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::chop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392b0",
+    "name": "qt_accStripAmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qt_accStripAmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392b8",
+    "name": "isVisible",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAction::isVisible",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392bc",
+    "name": "~QFontMetrics",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFontMetrics::~QFontMetrics",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392c0",
+    "name": "testAttribute_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::testAttribute_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392c4",
+    "name": "model",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractItemView::model",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392c8",
+    "name": "associatedWidgets",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAction::associatedWidgets",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392cc",
+    "name": "qt_message_output",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qt_message_output",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392d0",
+    "name": "warning",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::warning",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392d4",
+    "name": "backgroundColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleInterface::backgroundColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392d8",
+    "name": "indexOf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QStackedWidget::indexOf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392e0",
+    "name": "blue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::blue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392e4",
+    "name": "registerAccessibleInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessible::registerAccessibleInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392e8",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392ec",
+    "name": "fromLatin1_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromLatin1_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392f0",
+    "name": "getTextMargins",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::getTextMargins",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392f4",
+    "name": "verticalHeader",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTableView::verticalHeader",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392f8",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x392fc",
+    "name": "text",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::text",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39300",
+    "name": "viewport",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractScrollArea::viewport",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39304",
+    "name": "currentMessage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QStatusBar::currentMessage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3930c",
+    "name": "uniqueId",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessible::uniqueId",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39310",
+    "name": "actionGeometry",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMenu::actionGeometry",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39314",
+    "name": "size",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::size",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39318",
+    "name": "lineEdit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QComboBox::lineEdit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3931c",
+    "name": "isReadOnly",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlainTextEdit::isReadOnly",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39320",
+    "name": "selectionStart",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::selectionStart",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39324",
+    "name": "viewIndex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTreeViewPrivate::viewIndex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39328",
+    "name": "menuAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMenu::menuAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3932c",
+    "name": "showMenu",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPushButton::showMenu",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39330",
+    "name": "mapFromGlobal",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::mapFromGlobal",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39334",
+    "name": "QAccessibleWidget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::QAccessibleWidget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39338",
+    "name": "keyBindingsForAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::keyBindingsForAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3933c",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextFormat::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39340",
+    "name": "insertText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::insertText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39344",
+    "name": "relations",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::relations",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39348",
+    "name": "animateClick",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractButton::animateClick",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3934c",
+    "name": "isChecked",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractButton::isChecked",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39350",
+    "name": "textAtOffset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleTextInterface::textAtOffset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39354",
+    "name": "rootIndex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractItemView::rootIndex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39358",
+    "name": "font",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCharFormat::font",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3935c",
+    "name": "currentIndex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QItemSelectionModel::currentIndex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39360",
+    "name": "tr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::tr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39364",
+    "name": "mapToGlobal",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::mapToGlobal",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3936c",
+    "name": "style",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFont::style",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39370",
+    "name": "widget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::widget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39378",
+    "name": "~QAccessibleInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleInterface::~QAccessibleInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3937c",
+    "name": "__cxa_guard_acquire",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39380",
+    "name": "deselect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::deselect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39384",
+    "name": "selectionStart",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::selectionStart",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39388",
+    "name": "QAccessibleWidget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::QAccessibleWidget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3938c",
+    "name": "y",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextLine::y",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39390",
+    "name": "setActiveAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMenu::setActiveAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39394",
+    "name": "selectionMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractItemView::selectionMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39398",
+    "name": "qstrcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qstrcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3939c",
+    "name": "~QTextDocument",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextDocument::~QTextDocument",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393a0",
+    "name": "toggleAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleActionInterface::toggleAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393a4",
+    "name": "QAccessibleObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleObject::QAccessibleObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393a8",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393ac",
+    "name": "removeSelectedText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::removeSelectedText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393b0",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393b4",
+    "name": "mapTo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::mapTo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393b8",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393bc",
+    "name": "dispose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::dispose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393c0",
+    "name": "menu",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QToolButton::menu",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393c4",
+    "name": "invokeMethod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::invokeMethod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393c8",
+    "name": "setValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractSlider::setValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393cc",
+    "name": "free_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::free_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393d0",
+    "name": "actionGeometry",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMenuBar::actionGeometry",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393d4",
+    "name": "__aeabi_idivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_idivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393d8",
+    "name": "contains",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QRect::contains",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393dc",
+    "name": "toPlainText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextEdit::toPlainText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393e0",
+    "name": "endsWith",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::endsWith",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393e8",
+    "name": "text",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::text",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393ec",
+    "name": "isDefault",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPushButton::isDefault",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393f4",
+    "name": "indexOfChild",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::indexOfChild",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393f8",
+    "name": "selectedText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::selectedText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x393fc",
+    "name": "replace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::replace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39400",
+    "name": "freeTree",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::freeTree",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39404",
+    "name": "fromUtf8_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromUtf8_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39408",
+    "name": "window",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::window",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3940c",
+    "name": "~QPersistentModelIndex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPersistentModelIndex::~QPersistentModelIndex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39410",
+    "name": "~QBrush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QBrush::~QBrush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39414",
+    "name": "backgroundColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::backgroundColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39418",
+    "name": "setPlainText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlainTextEdit::setPlainText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3941c",
+    "name": "~QAccessibleObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleObject::~QAccessibleObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39424",
+    "name": "actions",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::actions",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39428",
+    "name": "__aeabi_idiv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_idiv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39430",
+    "name": "accessibleDescription",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::accessibleDescription",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39434",
+    "name": "red",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::red",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39438",
+    "name": "count",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QStackedWidget::count",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3943c",
+    "name": "setPosition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::setPosition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39440",
+    "name": "title",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGroupBox::title",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39444",
+    "name": "setText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleObject::setText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39448",
+    "name": "selectedColumns",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QItemSelectionModel::selectedColumns",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3944c",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39450",
+    "name": "deleteAccessibleInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessible::deleteAccessibleInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39454",
+    "name": "childAt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleObject::childAt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39458",
+    "name": "isValid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::isValid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39460",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39464",
+    "name": "position",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::position",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39468",
+    "name": "__cxa_guard_release",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3946c",
+    "name": "localizedActionDescription",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleActionInterface::localizedActionDescription",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39470",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39478",
+    "name": "findBlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextDocument::findBlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3947c",
+    "name": "cursorPositionAt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::cursorPositionAt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39480",
+    "name": "isRowSelected",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QItemSelectionModel::isRowSelected",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39484",
+    "name": "isDown",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractButton::isDown",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39488",
+    "name": "setChecked",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGroupBox::setChecked",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3948c",
+    "name": "tabRect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTabBar::tabRect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39490",
+    "name": "allocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::allocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39494",
+    "name": "pressAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleActionInterface::pressAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39498",
+    "name": "window",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleInterface::window",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3949c",
+    "name": "sliderPosition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractSlider::sliderPosition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394a0",
+    "name": "text",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractButton::text",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394a4",
+    "name": "brushProperty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextFormat::brushProperty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394a8",
+    "name": "isEditable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QComboBox::isEditable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394ac",
+    "name": "width",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFontMetrics::width",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394b0",
+    "name": "type",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::type",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394b4",
+    "name": "containedWindow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWindowContainer::containedWindow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394b8",
+    "name": "text",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::text",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394bc",
+    "name": "stringProperty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextFormat::stringProperty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394c0",
+    "name": "tabText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTabBar::tabText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394c4",
+    "name": "insert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::insert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394cc",
+    "name": "green",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::green",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394d0",
+    "name": "replace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::replace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394d4",
+    "name": "intProperty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextFormat::intProperty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394d8",
+    "name": "layout",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextBlock::layout",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394dc",
+    "name": "qAccessibleTextBoundaryHelper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessible::qAccessibleTextBoundaryHelper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394e0",
+    "name": "layout",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::layout",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394e4",
+    "name": "horizontalScrollBar",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractScrollArea::horizontalScrollBar",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394e8",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394ec",
+    "name": "prepend",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::prepend",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394f0",
+    "name": "createNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::createNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x394f4",
+    "name": "currentText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QComboBox::currentText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39500",
+    "name": "QVariant",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::QVariant",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39504",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39508",
+    "name": "hasSelectedText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::hasSelectedText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3950c",
+    "name": "nextNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapNodeBase::nextNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39510",
+    "name": "lineForTextPosition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextLayout::lineForTextPosition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39518",
+    "name": "value",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractSlider::value",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3951c",
+    "name": "~QTextCursor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::~QTextCursor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39520",
+    "name": "autoRaise",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QToolButton::autoRaise",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39524",
+    "name": "setCursorPosition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::setCursorPosition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39528",
+    "name": "titleBarWidget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDockWidget::titleBarWidget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3952c",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39530",
+    "name": "isColumnSelected",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QItemSelectionModel::isColumnSelected",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39534",
+    "name": "showMenuAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleActionInterface::showMenuAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39538",
+    "name": "checkState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QCheckBox::checkState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3953c",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39540",
+    "name": "underline",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFont::underline",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39544",
+    "name": "selectedRows",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QItemSelectionModel::selectedRows",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39548",
+    "name": "mightBeRichText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Qt::mightBeRichText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3954c",
+    "name": "keyBindingsForAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleWidget::keyBindingsForAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39550",
+    "name": "setSelection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::setSelection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39554",
+    "name": "localizedActionName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleActionInterface::localizedActionName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39558",
+    "name": "connectNotify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::connectNotify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3955c",
+    "name": "activeAction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMenuBar::activeAction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39560",
+    "name": "virtual_hook",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleInterface::virtual_hook",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39568",
+    "name": "widget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDockWidget::widget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3956c",
+    "name": "event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39570",
+    "name": "detach_grow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach_grow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39574",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39578",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3957c",
+    "name": "accessibleInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessible::accessibleInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39580",
+    "name": "textBeforeOffset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAccessibleTextInterface::textBeforeOffset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39584",
+    "name": "cast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::cast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39588",
+    "name": "selectedIndexes",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QItemSelectionModel::selectedIndexes",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3958c",
+    "name": "hide",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::hide",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39590",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39594",
+    "name": "toPlainText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextDocument::toPlainText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x39598",
+    "name": "number",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::number",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3959c",
+    "name": "detach_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::detach_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395a0",
+    "name": "verticalScrollBar",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractScrollArea::verticalScrollBar",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395a8",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395ac",
+    "name": "windowTitle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::windowTitle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395b0",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395b4",
+    "name": "movie",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::movie",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395b8",
+    "name": "createData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::createData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395bc",
+    "name": "setText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLineEdit::setText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395c0",
+    "name": "setTextCursor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlainTextEdit::setTextCursor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395c4",
+    "name": "sectionPosition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHeaderView::sectionPosition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395c8",
+    "name": "click",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractButton::click",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395cc",
+    "name": "className",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::className",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395d0",
+    "name": "getAndRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395d4",
+    "name": "style",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::style",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x395d8",
+    "name": "doubleProperty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextFormat::doubleProperty",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

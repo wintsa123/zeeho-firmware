@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 free 的调用。
+// 名称：FUN_000a77f8
+// 地址：0xa77f8
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void FUN_000a77f8(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 *__ptr;
+  void *pvVar1;
+
+  FUN_000257a0(&LAB_000a71c4_1,param_1,0,param_4,param_4);
+  FUN_000257a0(0xa7157,param_1,0);
+  FUN_000ab104(param_1[0x3e]);
+  free((void *)param_1[0x40]);
+  free((void *)param_1[0x3a]);
+  __ptr = (void *)*param_1;
+  while (__ptr != (void *)0x0) {
+    pvVar1 = (void *)*__ptr;
+    free(__ptr);
+    __ptr = pvVar1;
+  }
+  free(param_1);
+  return;
+}

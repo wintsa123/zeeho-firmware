@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0xb 处的操作。
+// 名称：FUN_00012290
+// 地址：0x12290
+// 组件：libuchardet.so.0.0.7
+// 反编译器：Ghidra 12.2
+
+void FUN_00012290(undefined4 *param_1,int param_2,uint param_3)
+
+{
+  int local_1c;
+  int local_18;
+  uint local_14;
+
+  if (*(char *)(param_1 + 0xb) == '\0') {
+    local_14 = param_1[10];
+    while (local_14 < param_3) {
+      local_18 = (**(code **)*param_1)(param_1,param_2 + local_14,&local_1c);
+      local_14 = local_1c + local_14;
+      if (param_3 < local_14) {
+        param_1[10] = local_14 - param_3;
+        param_1[9] = 0xffffffff;
+      }
+      else {
+        if ((local_18 != -1) && (param_1[9] != -1)) {
+          param_1[7] = param_1[7] + 1;
+          if (1000 < (uint)param_1[7]) {
+            *(undefined1 *)(param_1 + 0xb) = 1;
+            return;
+          }
+          param_1[(byte)(&DAT_000214dc)[local_18 + param_1[9] * 0x53] + 1] =
+               param_1[(byte)(&DAT_000214dc)[local_18 + param_1[9] * 0x53] + 1] + 1;
+        }
+        param_1[9] = local_18;
+      }
+    }
+  }
+  return;
+}

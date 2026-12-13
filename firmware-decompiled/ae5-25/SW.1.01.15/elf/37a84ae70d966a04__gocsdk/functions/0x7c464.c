@@ -1,0 +1,19 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
+// 名称：FUN_0007c464
+// 地址：0x7c464
+// 组件：gocsdk
+// 反编译器：Ghidra 12.2
+
+int FUN_0007c464(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  if (param_1 == 0) {
+    return 0;
+  }
+  iVar2 = *(int *)(param_1 + 8);
+  iVar1 = FUN_0007c434();
+  return iVar2 - iVar1;
+}

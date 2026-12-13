@@ -1,0 +1,13 @@
+// 功能：功能未能确认；调用 FUN_ram_02e71650。
+// 名称：FUN_ram_02e6a016
+// 地址：0x2e6a016
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02e6a016(undefined4 param_1,undefined4 param_2,undefined4 *param_3,undefined4 param_4)
+
+{
+  FUN_ram_02e71650(param_4,param_1,param_2,8);
+  *param_3 = param_4;
+  return;
+}

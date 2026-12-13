@@ -1,0 +1,34 @@
+// 功能：功能未能确认；检查 uVar1 与掩码 0x10 按位与的结果是否为零。
+// 名称：FUN_00067470
+// 地址：0x67470
+// 组件：libdirectfb-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00067470(uint *param_1,uint *param_2)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+
+  uVar1 = *param_2;
+  if ((uVar1 & ~*param_1) == 0) {
+    if ((int)(uVar1 << 0x1f) < 0) {
+      param_1[1] = param_2[1];
+    }
+    if ((int)(uVar1 << 0x1e) < 0) {
+      param_1[2] = param_2[2];
+    }
+    if ((int)(uVar1 << 0x1d) < 0) {
+      param_1[3] = param_2[3];
+    }
+    uVar2 = 0;
+    if ((uVar1 & 0x10) != 0) {
+      param_1[4] = param_2[4];
+      return 0;
+    }
+  }
+  else {
+    uVar2 = 0x192fa3ad;
+  }
+  return uVar2;
+}

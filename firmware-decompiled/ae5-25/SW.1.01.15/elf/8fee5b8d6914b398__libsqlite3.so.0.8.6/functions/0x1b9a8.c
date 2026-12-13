@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 名称：FUN_0001b9a8
+// 地址：0x1b9a8
+// 组件：libsqlite3.so.0.8.6
+// 反编译器：Ghidra 12.2
+
+int FUN_0001b9a8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  int iVar2;
+
+  do {
+    iVar2 = (*DAT_0009958c)(param_1,DAT_0009958c,param_3,param_4);
+    if (-1 < iVar2) {
+      return iVar2;
+    }
+    piVar1 = __errno_location();
+  } while (*piVar1 == 4);
+  return iVar2;
+}

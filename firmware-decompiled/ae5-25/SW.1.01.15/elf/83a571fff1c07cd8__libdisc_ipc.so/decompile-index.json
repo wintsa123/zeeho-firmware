@@ -1,0 +1,2253 @@
+{
+  "target_sha256": "83a571fff1c07cd8e0c8983854ca941e6e0e2b811a747ad86c6fa12b3a7338a1",
+  "input_sha256": "83a571fff1c07cd8e0c8983854ca941e6e0e2b811a747ad86c6fa12b3a7338a1",
+  "component": "libdisc_ipc.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 224,
+    "external": 14,
+    "entries": 238,
+    "functions": 224,
+    "unconfirmed": 207,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "6ef2c8d9d3edcef314072ba10ffe3b857420d8c0d63c8ceeac82ecbd6237fb10",
+  "functions": [
+    {
+      "address": "0x134f0",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x134f0.c",
+      "sha256": "86ba9936c1167d2328daf0744f2d5c8a6f35c91c2f63ed93e5871b1fce618ddb",
+      "status": "written"
+    },
+    {
+      "address": "0x1351c",
+      "name": "strncpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strncpy",
+      "relative_path": "functions/0x1351c.c",
+      "sha256": "b4440075b5b28b355e84f0ffc8de0553bac83d0d7f57a660edc6cab745c74149",
+      "status": "written"
+    },
+    {
+      "address": "0x13528",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x13528.c",
+      "sha256": "b52861b135014073fb99dfc0c5ab706e276061efb275fcb2f551955d6b613612",
+      "status": "written"
+    },
+    {
+      "address": "0x13534",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x13534.c",
+      "sha256": "171fb0e47e2d5c895ec0ee1ad395f6da183d6f4e9c98833b920df28475765d2b",
+      "status": "written"
+    },
+    {
+      "address": "0x13540",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x13540.c",
+      "sha256": "28eb6fb15387fa69e8eea58bfcfa2187c37412afa768e270ee3cfdc17f2c2b8d",
+      "status": "written"
+    },
+    {
+      "address": "0x1354c",
+      "name": "strlen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strlen",
+      "relative_path": "functions/0x1354c.c",
+      "sha256": "ed03d7f30dd761c4eaf8420fe342671a6331acc60f10ca8bac7b4e8ed7846807",
+      "status": "written"
+    },
+    {
+      "address": "0x13558",
+      "name": "IPC_FunctionCall_timeout",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::IPC_FunctionCall_timeout",
+      "relative_path": "functions/0x13558.c",
+      "sha256": "aeb1d642a5107b8278e2bc42145799386244b09a75bfb7ba8bf620bbb17d6bf4",
+      "status": "written"
+    },
+    {
+      "address": "0x13564",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x13564.c",
+      "sha256": "6c966428b84b5e1424474b2a4da2818390e6f6d41f541f09a18b768871ea484b",
+      "status": "written"
+    },
+    {
+      "address": "0x13570",
+      "name": "IPC_FunctionCall",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::IPC_FunctionCall",
+      "relative_path": "functions/0x13570.c",
+      "sha256": "2fb126c8f1290609065ce6a8c84ab64a2bcda75f17e8f780647cfe93af322792",
+      "status": "written"
+    },
+    {
+      "address": "0x1357c",
+      "name": "strcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcpy",
+      "relative_path": "functions/0x1357c.c",
+      "sha256": "18dc18893f0f335200c57a0f30d937256684f7710806796de5112596fa59b551",
+      "status": "written"
+    },
+    {
+      "address": "0x13588",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x13588.c",
+      "sha256": "c5a2898d702e8f2f444c88564f3899645a91b81ad363ffc0614fc04d3decb546",
+      "status": "written"
+    },
+    {
+      "address": "0x13594",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x13594.c",
+      "sha256": "1fe98fa3605ce4175db1e6188c642c6a407cf314ba5d936e74fe71607d68fd70",
+      "status": "written"
+    },
+    {
+      "address": "0x135a0",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x135a0.c",
+      "sha256": "15afeb22c742deecdaab88264411ed6c30778b4cbdc85d2e5e2af8017c598383",
+      "status": "written"
+    },
+    {
+      "address": "0x135c4",
+      "name": "FUN_000135c4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x135c4.c",
+      "sha256": "3703072b37d463b28dc77b7c61dc4cf568dd3aa0981a269a01f71c4431cbd498",
+      "status": "written"
+    },
+    {
+      "address": "0x135f0",
+      "name": "FUN_000135f0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x135f0.c",
+      "sha256": "1b8b6954f47b02561d4ad5420be5beda1b5534a8e20291bbbc9dcbcb2171302b",
+      "status": "written"
+    },
+    {
+      "address": "0x13624",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13624.c",
+      "sha256": "d65c5bfb3fcafacae8d9110bdc47fc4c10d32b4288521801955eb77def8080ab",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13664",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13664.c",
+      "sha256": "af8495d2e86783186612173fe0605e77ad228b678e40d1be0a2e66c546a69f45",
+      "status": "written"
+    },
+    {
+      "address": "0x13668",
+      "name": "DI_IF_Initialize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13668.c",
+      "sha256": "77f42d469004e46f24900500aa1da200a907dc86a8d89634bb4f76cc3b4cb826",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13690",
+      "name": "DI_IF_Open",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13690.c",
+      "sha256": "325476da12eb5526b59c54af47e857cda1fac3b9f66d07dc369e598bb8b1262c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x136d0",
+      "name": "DI_IF_TrayOut",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x136d0.c",
+      "sha256": "2205f5c79c8ac85f925bd8e146a087cddcaa74007948150ebabe810228a7f6ed",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x136fa",
+      "name": "DI_IF_TrayIn",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x136fa.c",
+      "sha256": "a3f2fb7fafb210fbfc03159f479b185930cb1d216ccad290d6482f69288f75b9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13724",
+      "name": "DI_IF_DiscStandBy",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13724.c",
+      "sha256": "e66c4cf4b081a2c7b0fc4f7c341c3f5013c3ac06ee2ec2508ece313953255b83",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1374e",
+      "name": "DI_IF_DiscResume",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1374e.c",
+      "sha256": "6e26b2a804232e6eee45107e47642d9325c678f52b09fbb12dad7ee220809220",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13778",
+      "name": "DI_IF_Close",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13778.c",
+      "sha256": "a6baa510882729dfa8fefd870aee510f3d7b338b00564a5042fdc4ff0fff96fe",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x137a2",
+      "name": "DI_IF_Finalize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x137a2.c",
+      "sha256": "80b05824ba7ad4b10cd5e64a3cc34f9e1c4a793e6f2a9d91606b19bd5b6bce9e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x137ca",
+      "name": "DI_IF_SetCPSInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x137ca.c",
+      "sha256": "9149e7dc963131c8132128b5d8b7e8029736b5bf0546685f115fd41b6441d2f3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x137f4",
+      "name": "DI_IF_ReSetCPSInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x137f4.c",
+      "sha256": "8589e79e61be8ca08b27378ec25abff16295a6236268a5c801bfa8254f1c2ea0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1381e",
+      "name": "DI_IF_DiscStop",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1381e.c",
+      "sha256": "7a3215a52bd870e13060b5dff4c9113796bf02fc1c869253eadcbbd76e9bf05d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13848",
+      "name": "DI_IF_Servo_GetVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13848.c",
+      "sha256": "3b90e728d034ccc9f07722b9f8a7aaf32968dbe86b0ef82e431a29a426250cd9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1387e",
+      "name": "DI_IF_ChangeServoSpeed",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1387e.c",
+      "sha256": "57b42d8b9b50774149f71f39a8c8afcf6da764c271338094c818d2ab1bac5b74",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x138aa",
+      "name": "DI_IF_GetCurSupportDiscType",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x138aa.c",
+      "sha256": "d1c32b2c97fbbf5c0b11678afc17f1c8d3cc3b765d4fcffe26078f6ee52a807b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x138e2",
+      "name": "DI_IF_SetCurSupportDiscType",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x138e2.c",
+      "sha256": "4423a00d7d278551e42f68e9791c2a13ff314d113a088d41bc0583c843973cbe",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1390c",
+      "name": "DI_IF_DiscStartUp",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1390c.c",
+      "sha256": "2b0d5b71f72de9b932d2fa56a30413cd4c2ab12cb8e2f5ddd30424ce2e13923b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13934",
+      "name": "DI_IF_RegisterCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13934.c",
+      "sha256": "5d6ca55cf94b54b13d745849dc1771335ebd4dc3a800877c64c57681c38aebb3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13962",
+      "name": "DI_IF_GetDiDataStructure",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13962.c",
+      "sha256": "d8e0d3c493adf7f8b7517c2db26136a75fde6ea0b5aefff0278c9b8ea033a5ac",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x139dc",
+      "name": "DI_IF_GetDiscType",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x139dc.c",
+      "sha256": "4e37de07ca285fb213bb2a16e970e2c8708bf11f98273d4a19a78ee00f472955",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13a14",
+      "name": "DI_IF_GetDiHandle",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13a14.c",
+      "sha256": "8b9562ba168982bb3b53839e1eab6b89dbbbf3ceddb3acce05b264d9a3c5af7a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13a4c",
+      "name": "DI_IF_GetDiscState",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13a4c.c",
+      "sha256": "c97fad1033ea108cc1d2779adff24af6023339341f284c0c5053c5e8e3f704d4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13a84",
+      "name": "DI_IF_GetDiscInsideFlg",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13a84.c",
+      "sha256": "1c2b2814e6f782faaa2eee0832ff9ae1feb47894145190aff9cf4f1b087d63dc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13abc",
+      "name": "DI_IF_DisableServoFillBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13abc.c",
+      "sha256": "8d5c90be6714a636efc97467a9957c933a5f6fad6f2c0c8a071537a988760aa7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13ae4",
+      "name": "DVD_IF_LoadVMGStruct",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13ae4.c",
+      "sha256": "41f0013b5119eb7f60e22f970ab8f7f7891e61e2608f7be72b65906172fff4d0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13b0c",
+      "name": "DVD_IF_Initialize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13b0c.c",
+      "sha256": "b9e6d1ec1ead5f6f2febee5aa9fa0c3e31af10eac867eb91adb17b8eaabbc397",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13b60",
+      "name": "DVD_IF_Finalize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13b60.c",
+      "sha256": "5f48d399517b9e10338d4cf9bd89aebdbe05cbde84944606bbc62179a63610af",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13b88",
+      "name": "DVD_IF_DiscInsert",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13b88.c",
+      "sha256": "b700300ec26a46c7c811410b7a4059395d38361d9560363f0bec4cc53b4aee4b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13bb0",
+      "name": "DVD_IF_DiscEject",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13bb0.c",
+      "sha256": "00695039f08308f2e0f3f59d2872c091b4c02be2ccb17ad2555fdc621c3d5bcb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13bd8",
+      "name": "DVD_IF_CMD",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13bd8.c",
+      "sha256": "ebeefb98aa522a711636a45e002310795a46d30e4ff5c44e83bfdd9dbc7fd29d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13c18",
+      "name": "DVD_IF_PowerOffResume",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13c18.c",
+      "sha256": "09433dd8a5ca8fa58ec2baf0505a3ff9d7a6c0119f767051bea80feed342dc0e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13c4c",
+      "name": "DVD_IF_GetCmdPermission",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13c4c.c",
+      "sha256": "98f6e4c12a69f6051deacc599ec2396d1f437c01600e2ae44f7231e5c5afa58e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13c8c",
+      "name": "DVD_IF_Get_TitleTotalNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13c8c.c",
+      "sha256": "f85cfb512cce4e001b7653e9d13c91ab4042e1f620f858b514a5a774ae6780ac",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13cc4",
+      "name": "DVD_IF_Get_CurrentTitleNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13cc4.c",
+      "sha256": "c3fb12e82133aa3c35b1d09e73816f4f58dbe96cd962ea87409684dcca89a917",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13cfc",
+      "name": "DVD_IF_Get_ChapterTotalNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13cfc.c",
+      "sha256": "42bb17bb4794eafeaa5b38445d46550068f7d3212a3af4a9892142ab453c3d6f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13d3a",
+      "name": "DVD_IF_Get_CurrentChapterNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13d3a.c",
+      "sha256": "3a4bea221a466a9ff19ae34c0e904916185a5455a84994499ba357923db9ba51",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13d72",
+      "name": "DVD_IF_Get_CurrentTitleTotalTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13d72.c",
+      "sha256": "318eba756aed9a3ef4288d5d1752312ff976625efb694a68224d77a40a1aee42",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13daa",
+      "name": "DVD_IF_Get_CurrentTitleElapsedTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13daa.c",
+      "sha256": "af0e12aff25cc031834a26b2b34ea9cd8bbb2198ccd99635e23d91ac354ad7e8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13de2",
+      "name": "DVD_IF_Get_ChapterTotalTimeInCurrentTitle",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13de2.c",
+      "sha256": "11fbf2c446539492228422fec0b61474068f183ba76fe052e1544c7cb97ce4dc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13e20",
+      "name": "DVD_IF_Get_CurrentChapterElapsedTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13e20.c",
+      "sha256": "726fbedfc0405d51e8cebb98d0c8649117438edd6da4112a1707abc1739f2e8b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13e58",
+      "name": "DVD_IF_Get_AngleTotalNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13e58.c",
+      "sha256": "756b04dd8a604bfe76e030d1dc1eba3ee87a8d191fc108b35d2e18546c7eb7d2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13e90",
+      "name": "DVD_IF_Get_CurrentAngleNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13e90.c",
+      "sha256": "8b9accc4983d3d21206a9e7459116271cd242ea778f09c69b4bc8d86498e8a50",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13ec8",
+      "name": "DVD_IF_Get_VideoStreamAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13ec8.c",
+      "sha256": "0ff9f26926218bd1551cc3fa3b47352811729b52a10b31fe6cc7c4620bd3dc35",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13f0a",
+      "name": "DVD_IF_Get_AudioStreamTotalNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13f0a.c",
+      "sha256": "2b2596c7f22a097ca973e9b7ff6a959c8c44a2af4249ed3427ab1a999ba02ebd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13f42",
+      "name": "DVD_IF_Get_CurrentAudioStreamNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13f42.c",
+      "sha256": "4b8fc523408bc9a979415b38ef5e8725b84775f0d0f3cc0bf79dc66844a8019b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13f86",
+      "name": "DVD_IF_Get_AudioStreamAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13f86.c",
+      "sha256": "ad7ce84dd9e346b5483ac275eecab247faa9ecf3335e6a936093ebaee1c58fb6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13fce",
+      "name": "DVD_IF_Get_SubpictureStreamTotalNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13fce.c",
+      "sha256": "43d851faf1512d4187d3edd35769d8ea02e0bf36a2f90bc6947f9f0d4a4caa8d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14006",
+      "name": "DVD_IF_Get_CurrentSubpictureStreamNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14006.c",
+      "sha256": "6abb0f9f22cc6be55684402d94d961c806cbd17f2fdeea1a177436a30da23225",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1403e",
+      "name": "DVD_IF_Get_SubpictureStreamAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1403e.c",
+      "sha256": "9ab1711fcf7919989adc1eae71ae64b79731425e7b205a33f4f357f4c5796060",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14082",
+      "name": "DVD_IF_Get_SubpictureOnOffFlag",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14082.c",
+      "sha256": "f56cbeb7e801ae8235b87c9aad9a8f403207be4c3fd0c7581897f2443b5abe9a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x140bc",
+      "name": "DVD_IF_Set_SubpictureOnOffFlag",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x140bc.c",
+      "sha256": "387d4a91294d662cb91af4515d20ad1d9d918214e111ec16c2f178b0466c4fdf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x140ec",
+      "name": "DVD_IF_Get_MenuLanguageTotalNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x140ec.c",
+      "sha256": "0ce6644141f8daafb748e9c394b1a7e9199bdd44d6b4e7a2c35acc20be3a427b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14124",
+      "name": "DVD_IF_Get_CurrentMenuDescriptionLanguageNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14124.c",
+      "sha256": "924e3a6ae7b148476239da42849c490e709f304f81d74c581b4edbb70dc8b4a1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1415c",
+      "name": "DVD_IF_Get_MenuLanguageAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1415c.c",
+      "sha256": "048f994fbb9acd19ad8be587bd66536b50c42c9674d045a4f0bf50ac8f82367a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x141a2",
+      "name": "DVD_IF_Get_RepeatMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x141a2.c",
+      "sha256": "cd6350496a45be939c39f5699b087f1386fef0ddda4419f171ac43f7da00b06f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x141da",
+      "name": "DVD_IF_Get_RepeatABMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x141da.c",
+      "sha256": "0b946c60530713f4dca8a424474cf68c6f768d2f1c93265904690d48df4e78c3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14212",
+      "name": "DVD_IF_Get_PlaybackSpeed",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14212.c",
+      "sha256": "5d706d14a7c09569765a2c37cb890a6954df6e39acf7f98eb24e89c5d8ea95f1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1424a",
+      "name": "DVD_IF_Get_PlaybackStatus",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1424a.c",
+      "sha256": "2a63a1ce50353077eaf561a56cc9d152209775ff7fb2746f5ad0eae78b209fba",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14282",
+      "name": "DVD_IF_Get_Bitrate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14282.c",
+      "sha256": "3c9182e7adcaf985418eeef1ac32bdc71a042e8a18b6ff56fbf3926c890f9c7c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x142ba",
+      "name": "DVD_IF_Get_CurrentTitlePlaybackType",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x142ba.c",
+      "sha256": "c3fe7598f8e3c1d96e2e69ed49d9b9cb849bd8967ef68b670838053be578c254",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x142f2",
+      "name": "DVD_IF_Get_PlayerParentalLevel",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x142f2.c",
+      "sha256": "23f4fd525414a6b6781b5875073a8320af8d9170d0a2a4902a92006a50f7b24e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1432a",
+      "name": "DVD_IF_Get_PowerOffResumeInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1432a.c",
+      "sha256": "bf3271aea7c861b0a2a7191bcf3855a2c3ccfeedebf419fe397192bec08d15c4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1436c",
+      "name": "DVD_IF_Get_HighLightStatus",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1436c.c",
+      "sha256": "bc9bba929d09b986bed455fc8952bf601a42c08c1dcba656b1e490373d2bc27f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x143a6",
+      "name": "DVD_IF_Get_MenuStatus",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x143a6.c",
+      "sha256": "61a18e0a3f7854f78bec01f504f7ff7961041234b540da87a5f4e8cc705e5b39",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x143e0",
+      "name": "DVD_GetVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x143e0.c",
+      "sha256": "b43b1292f5449c3257d1244a9bb67e7987c6fab9ecb58f5414d0fa38a1f2cbaa",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14430",
+      "name": "DVD_GetSerial",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14430.c",
+      "sha256": "d6912b3cf6cb06cffc31683e91eed61925f0d75db708859977821f893cdf9a6e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14480",
+      "name": "DVD_IF_Get_TotalAudioChannel",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14480.c",
+      "sha256": "e36634bea29baeabe9337f2e7d66a1b7333a9f9fd037b6e543d5bf6b892816f6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x144b8",
+      "name": "DVD_IF_Get_CurAudioChannel",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x144b8.c",
+      "sha256": "4d626fd3efb8536338eefd697ceb9885282b2d28d70e1449f5c16b3a34550bca",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x144f0",
+      "name": "DVD_IF_GetCurPlayBackVideoAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x144f0.c",
+      "sha256": "954299407f5608a02006821c15dd1c938c26b7d8603503ecddcd52c8036a1dc2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14538",
+      "name": "DVD_IF_GetCurPlayBackBitRateKbps",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14538.c",
+      "sha256": "3c203a70687b5e79bdab33522c7b2c2959913c461d0f43c98eb752c776b4141b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14570",
+      "name": "DVD_IF_GetCurPlayBackVideoCodec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14570.c",
+      "sha256": "5db0cef9da55218ad5f5468eb42b95f9b7ef3f328dc0ca442f7a667e618fdff9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x145a8",
+      "name": "DVD_IF_GetCurPlayBackDiscType",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x145a8.c",
+      "sha256": "e47eb71ac550aa643dd078c45653ec7033d40b01102562fb6be45c1f92a3e903",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x145e0",
+      "name": "DVD_IF_Set_MenuDescriptionLanguageCode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x145e0.c",
+      "sha256": "4e2e9eebeaaf88145fc402a7f4397c3b922749e5468500d68f05add52f89953d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14610",
+      "name": "DVD_IF_Set_PlayAudioMixingModeForKaraoke",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14610.c",
+      "sha256": "6e3626155ff92c17b040e8aa0085c1bfc2359b9891e72dc258291005a7393a75",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14640",
+      "name": "DVD_IF_Set_CountryCode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14640.c",
+      "sha256": "e3034591d7df94d429a56350a59ebb1158be382993d993176cb9df153994f616",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14670",
+      "name": "DVD_IF_Set_ParentalLevel",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14670.c",
+      "sha256": "2150a57e5ffc14651affe91c0aaa58c6e1120277c72f928a69fc561f6f0319f8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x146a0",
+      "name": "DVD_IF_Set_VideoAspectRatio",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x146a0.c",
+      "sha256": "cd692ba01dcb4b8c8c0816fdd60a84b431a80cf768c0cac86a1c5a80044d5b0d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x146d0",
+      "name": "DVD_IF_Set_VideoDisplayMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x146d0.c",
+      "sha256": "f0ace93f305fd3646945b28d02d273357c5ffd1569a58c3520b76587e1cbc50e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14700",
+      "name": "DVD_IF_Set_PlayerConfigForAudio",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14700.c",
+      "sha256": "5095b9498bfdceaa28c70648fd492b62f688df118bf3b42c0f374dc3d62408ff",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14730",
+      "name": "DVD_IF_Set_InitialLanguageCodeForAudio",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14730.c",
+      "sha256": "a57c578e265bd6df93e570f31c347723c247cecec1c71290bb25297dc694fd67",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14760",
+      "name": "DVD_IF_Set_InitialLanguageCodeExtForAudio",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14760.c",
+      "sha256": "14bf7ebb32d66c4af5d89f2884dd79ff4b905e4d247dba428894c86770a2d0e8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14790",
+      "name": "DVD_IF_Set_InitialLanguageCodeForSubPicture",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14790.c",
+      "sha256": "c2c03236d786bbd477c27c8f7260795debaae16a60beb655a16cb4a60c97fa3b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x147c0",
+      "name": "DVD_IF_Set_InitialLanguageCodeExtForSubPicture",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x147c0.c",
+      "sha256": "b7b0740233950220aa129cdecb19f1a12235fbe55f776d754596ab354d96b19d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x147f0",
+      "name": "DVD_IF_Set_PlayerRegionCode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x147f0.c",
+      "sha256": "7093e3a4e641e55ae7fbb76d79c1f566f46938956f0dd52f28de2b06f6d27f7c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14820",
+      "name": "DVD_IF_SetValue_InChangePML",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14820.c",
+      "sha256": "c1191b3a1558c270d99741eff9d23f6ffd6fc013ed164a17154ccf1603d0b17b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14850",
+      "name": "DVD_IF_ResetRootDirectory",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14850.c",
+      "sha256": "f43fb10783a1603f9307d04153f36464c51aefc3631b7d33f18dd9f8bf84a758",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x148c0",
+      "name": "DVD_IF_IsDiscEjectActive",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x148c0.c",
+      "sha256": "5d5368ebea49fa5e1442e94ae6bd15313403ee9379c8b6a895a74e6260e13956",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x148e8",
+      "name": "DVD_IF_ResolutionNeedRsume",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x148e8.c",
+      "sha256": "d2bd6f751f5a035a7900ea50de44fb6a12bf24c9c6b03a6575a01a350441e203",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14910",
+      "name": "DVD_IF_SetTouchCoordinate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14910.c",
+      "sha256": "d5214d096f8ba166626efba45bc6a2ea6c8b84ad2003106a85322aa75d3b6b27",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14948",
+      "name": "DVD_IF_Set_UOPForcePermittedFlag",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14948.c",
+      "sha256": "e4d31b565075631c1db2f6abb91b1177df1b0ba53d446901a76317d878f27de2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14972",
+      "name": "DVD_IF_RegisterCCCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14972.c",
+      "sha256": "e8947a36402aeb275194237dc694c515882f6b2d59926232c42011824f44f797",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1499c",
+      "name": "DVD_IF_SetShuffleOnOff",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1499c.c",
+      "sha256": "23bc703ba5b9a2b071c45f3f7dba3e79c457a69e2954ae2c50726babf4a39bc8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x149cc",
+      "name": "DVD_IF_GetShuffleOnOff",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x149cc.c",
+      "sha256": "d3847d2d868bfe4c5d258e177e5bbb2880b9ce6b2549cfb8e24a8c598810bd2b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14a06",
+      "name": "DVD_IF_GetTVFormat",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14a06.c",
+      "sha256": "759871d980360e535221275e0a96719c6be85b1223295f97ba204fcbb2503678",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14a3e",
+      "name": "CDDA_IF_Initialize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14a3e.c",
+      "sha256": "7a28d799d68f811126f0a8a1ab6f3886b0f2a0b530c73342331448a13db4e0bb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14a74",
+      "name": "CDDA_IF_Finalize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14a74.c",
+      "sha256": "5b8e3d136bec08be0c732da31a13cb68f3ced9813c110f92318d26600af41044",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14a9c",
+      "name": "CDDA_IF_DiscInsert",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14a9c.c",
+      "sha256": "6a6907eb1802ad3251b0b63b1597e6cffa1af178787594903afb2e3544643ea7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14ae2",
+      "name": "CDDA_IF_DiscEject",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14ae2.c",
+      "sha256": "72b460411cfbf2e8572386ac0e4a50c9bca150a83a05ebabc22fe40a39b9f51f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14b0a",
+      "name": "CDDA_IF_CMD",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14b0a.c",
+      "sha256": "0dd3da0c39357a2d07beedd6aeab622a322bb8188a2a70b82a914e50d92310a0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14b36",
+      "name": "CDDA_IF_CDG_Drv_Init",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14b36.c",
+      "sha256": "f852fde8363d30d19153abdbc2761583c4a5259f52754751e11ce1baf85cb92e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14b5e",
+      "name": "CDDA_IF_Get_TotalTrkNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14b5e.c",
+      "sha256": "e4972652f13b6bde442f2d2ad5770b431770bf4fb81030effbcb7fdd77923a66",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14b96",
+      "name": "CDDA_IF_Get_LastTrklNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14b96.c",
+      "sha256": "8fa11b832d8df2315d5ca47cc111a21b255533fa4cac40f6d744fc9248530327",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14bce",
+      "name": "CDDA_IF_Get_CurrentTrklNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14bce.c",
+      "sha256": "f47f5fb49c39f418a9c50742f2f0f0b2a2a55aba2da84b8d3d9acd2596ed8f0a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14c06",
+      "name": "CDDA_IF_Get_CurrentTrkElapsedTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14c06.c",
+      "sha256": "7c9734d5425c188aaf9f49ea041364d3e05aac440a1334cf905a2b1604e5ce49",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14c3e",
+      "name": "CDDA_IF_Get_TrkTotalTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14c3e.c",
+      "sha256": "21c63fc7cd0cb1d54358a9021ec95a8462d04f068eb48c15b7d7b9b09e5d5103",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14c7c",
+      "name": "CDDA_IF_Get_DiscTotalTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14c7c.c",
+      "sha256": "7a9991b13aa9495c1c2f874ecda226fb928eed5e60afa6b0fbeb0a0eb3cd0e93",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14cb4",
+      "name": "CDDA_IF_Get_DiscElapsedTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14cb4.c",
+      "sha256": "060bf3755550ae3985f88a844f06ba11e1ac4df072551196f42d07333eeeec59",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14cec",
+      "name": "CDDA_IF_Get_RepeatMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14cec.c",
+      "sha256": "1fe269d8dd54e7d4807756d3d812660242f0e2da9ce5c3a21226e558c4ba9b3a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14d24",
+      "name": "CDDA_IF_Get_RepeatABMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14d24.c",
+      "sha256": "337e7236f0538191a3cb00820225eb18ccdc75275b133bd3bfa8b7b6a4c1fdbf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14d5c",
+      "name": "CDDA_IF_Get_PlaybackSpeed",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14d5c.c",
+      "sha256": "2a9129eb8d26cb64037095d7f2988adeace17bbc6945e4f0a14db6bf5e75dea5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14d94",
+      "name": "CDDA_IF_Get_PlaybackStatus",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14d94.c",
+      "sha256": "57dea98ae4cc8f11d7fff735c065fc2e1bf39d1bfba1193c1aa834d0ebf91020",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14dcc",
+      "name": "CDDA_IF_Set_PlaybackMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14dcc.c",
+      "sha256": "1884c37dfcda5f111fc3eb978c5ca74c7e52257e1c09b0e008b523e27b896418",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14df6",
+      "name": "CDDA_IF_Get_PlaybackMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14df6.c",
+      "sha256": "96f08105f4b81df548d9ed39485d97f239647908ff99ebb761a8e82af38d542c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14e2e",
+      "name": "CDDA_IF_Get_PowerOffResumeInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14e2e.c",
+      "sha256": "dd9644f49fc9be4b9fe8ab7f09229a5bb47d05f2c526600abf9a481069ef183a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14e74",
+      "name": "CDDA_IF_PowerOffResume",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14e74.c",
+      "sha256": "84201900e59eec35b5333c7b94d990f457e84705119d91a6db5733d8d73ea5fa",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14ec8",
+      "name": "CDDA_GetVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14ec8.c",
+      "sha256": "7066be291b6cd75a72142ba5c1906294dc00b99f906b948cf44e37aab01e9e87",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14f18",
+      "name": "CDDA_GetSerial",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14f18.c",
+      "sha256": "8ee0431ca342b2d7cc7c2d7000ccfe1f369ca451c8e5ce51e6f232ff77212ceb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14f68",
+      "name": "CDDA_IF_GetTrkTextInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14f68.c",
+      "sha256": "402d424d6226dccd218d1ab3858ca518c598592cd68be5ec62bb5532d6d4548c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14fce",
+      "name": "CDDA_IF_IsTextInfoExist",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14fce.c",
+      "sha256": "2fa12369b7cdb0d4c13053fe72d479e72300746f02171f01e0d0e3d363e3d666",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15008",
+      "name": "CDDA_IF_AddTrack2ChkBxList",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15008.c",
+      "sha256": "ec660e65705318f57632e0cb2b13be8dcc3db6116ffd3872cdd67be393f54102",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15038",
+      "name": "CDDA_IF_RemoveTrackFromChkBxList",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15038.c",
+      "sha256": "edab27d0eecf822c8de80a0c98c6c1af04188e26cea1a638a49e861d8e2ee48c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15068",
+      "name": "CDDA_IF_IsTrackIsInChkBxList",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15068.c",
+      "sha256": "ee02f95a9729327dbc7eabeea7758ea700e18c297d4c3d2aa667a5bda6a121b8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15098",
+      "name": "CDDA_IF_IsChkBxListEmpty",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15098.c",
+      "sha256": "2a5d0560ee16537579ac9d505c42f8f7ebab38de94e1564f58b392570429dced",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150c0",
+      "name": "CDDA_IF_ResetChkBxList",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x150c0.c",
+      "sha256": "c7c20c88e3b82c59fa71c1e61ad44d8a12ae0418b2a439afcd0fa535b1dc0afd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x150e8",
+      "name": "CDDA_IF_MarkPlay",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x150e8.c",
+      "sha256": "1aaccdefc8bda27d897e36c4dfbba4abf782ee83ca9b2208e4aeba7aaed18cbc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15110",
+      "name": "CDDA_IF_IsMarkPlayState",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15110.c",
+      "sha256": "06862f945963a2ad3dd47fd48a849498beda8ddbe7e37dd301ee0f6b9ff1da23",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15138",
+      "name": "CDDA_IF_StartRipping",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15138.c",
+      "sha256": "58eeabdbbc1885fb7753cff773b978994cf2fe08963485cffb8ec42fe5d2a491",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15170",
+      "name": "CDDA_IF_RipCancel",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15170.c",
+      "sha256": "5c6331109c1d6153c93c712454396b4277cd0beb0ee6cba159a443fc1402d366",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15198",
+      "name": "CDDA_IF_IsRipActive",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15198.c",
+      "sha256": "7e487a20da0c3782ccf3330bce1510231804580a4d0ff634be92e84af8b76b86",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x151c0",
+      "name": "CDDA_IF_GetRipProgress",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x151c0.c",
+      "sha256": "94d71fa5bdc9d04cf53febd3a1a30b0a8d6c840fba582215ede4a33e3de13076",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15204",
+      "name": "CDDA_IF_Rip_GetRipSpeed",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15204.c",
+      "sha256": "5729445e2d0eea9eaeb2c6c1cb09a0e14a435b36f8faefb86c26023fa72500fe",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1523c",
+      "name": "CDDA_IF_Rip_SetRipSpeed",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1523c.c",
+      "sha256": "0483991d2639a2742ed649bcb9e8ecb2f85ce7c7c00c4c5cbd43dabfa670617f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15266",
+      "name": "CDDA_IF_RipCancel_DevRemove",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15266.c",
+      "sha256": "7e661c32ad70b0806a6697f01e7c95f544f68d3ca489d46d038b27b404b8bbbc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15290",
+      "name": "CDDA_IF_ResetRootDirectory",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15290.c",
+      "sha256": "0ccb587d3b3fc9ca348d12b72106744b01d2629a0833980219d7941defe17a2c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15300",
+      "name": "CDDA_IF_Get_AudioCodec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15300.c",
+      "sha256": "067f7a114c45551ab24cc113e005a649e9ad818eb9e19dea8e5e4c6b4ac91e1a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15338",
+      "name": "VCD_IF_Initialize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15338.c",
+      "sha256": "ef0f62b798b59338401a38947873cb23461351e7fbea582febe0793a434b75fa",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1536c",
+      "name": "VCD_IF_Finalize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1536c.c",
+      "sha256": "eb13730ffef20d574749f1a9bcda763cd3202f9a9eaf9d68ae799dd7b2fde6fd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15394",
+      "name": "VCD_IF_DiscInsert",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15394.c",
+      "sha256": "58349b747055a2d103d53fbf9317c64fba80782e8823b7000fc735a397081174",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x153da",
+      "name": "VCD_IF_DiscEject",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x153da.c",
+      "sha256": "ad63508e085e7240e16bead90e08c158fa6609b8115892be2fbb41ee4465f051",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15402",
+      "name": "VCD_IF_CMD",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15402.c",
+      "sha256": "88ac23a72c40db90ec4e1417a30525af5def28accf1877cacf29b82b2b90a6fd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15430",
+      "name": "VCD_IF_ResetRootDirectory",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15430.c",
+      "sha256": "6c77f6145f04c5a3f025be0f06230ae6de12aea2670cb3989e6c2547d5a49aa0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x154a0",
+      "name": "VCD_IF_Get_TotalTrkNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x154a0.c",
+      "sha256": "47f1912ae6cebd1fd360783fa50d6a7e219bbc3ca8cdf2795e120ebd1c691159",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x154d8",
+      "name": "VCD_IF_Get_CurrentTrklNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x154d8.c",
+      "sha256": "a67d0bb6ba55703f12c562fdb89b968cee33972a0c87d253f00c607f5de22175",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15510",
+      "name": "VCD_IF_Get_CurrentTrkElapsedTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15510.c",
+      "sha256": "a70cced988bedb91857c23d37fe7594f48b2b3371b6016e537f2e08cedbbe123",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15548",
+      "name": "VCD_IF_Get_CurrentTrkTotalTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15548.c",
+      "sha256": "793323cb9e1c156074ea7f2139a207c27c400fb32b090d8cc88f3a2e96469be9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15580",
+      "name": "VCD_IF_Get_DiscTotalTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15580.c",
+      "sha256": "3799b79c2dc33161b4d6f36a16c6816f206b695edc01e64c1f610312679eba0f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x155b8",
+      "name": "VCD_IF_Get_DiscElapsedTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x155b8.c",
+      "sha256": "ce9f1bfbee9af917df268e14c440488eb69fc1027ac0afffaca43dda7e2fb0c2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x155f0",
+      "name": "VCD_IF_Get_RepeatMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x155f0.c",
+      "sha256": "fdecfabe34525f16bd0bd6c01d123611a643f47e7a55fa7e97e6ef1116163493",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15628",
+      "name": "VCD_IF_Get_RepeatABMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15628.c",
+      "sha256": "633a10014c2daab8d3cad0360d1e4f1fe2bdc16b5f2743d7a558f23d23fdc83a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15660",
+      "name": "VCD_IF_Get_AudioChannel",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15660.c",
+      "sha256": "4ed072063c9a66a33ef84dffbb075642116f42a392c38ddc880bfe06890ee8cc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15698",
+      "name": "VCD_IF_Get_PlaybackSpeed",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15698.c",
+      "sha256": "1ff1c38d8f627f3da79bbc2bf6a8c6a6dee310ec9917a7a600a97c3564ad7167",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x156d0",
+      "name": "VCD_IF_Get_PlaybackStatus",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x156d0.c",
+      "sha256": "c8e52ad429141e99e7faf47122ab8e85a3b914ed98df7fe95fbaba653d016326",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15708",
+      "name": "VCD_IF_Get_PowerOffResumeInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15708.c",
+      "sha256": "ae7023c1bb1188986ac53d9dc316af31361b2f9b3b1f95f483f9c5c84b96a4a7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15756",
+      "name": "VCD_IF_PowerOffResume",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15756.c",
+      "sha256": "5d3891b94310b2c34be1809107ba93b7b9caef0f65616cd3ad1a7ab3a285db5b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x157ac",
+      "name": "VCD_GetVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x157ac.c",
+      "sha256": "a7d04a300829b546e6b9701308af5b2c09cb5ece8afad38c7799215dff2a58b1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x157fc",
+      "name": "VCD_GetSerial",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x157fc.c",
+      "sha256": "490cbb6d44d2e220d734b7330716a3d6e8622f9364a326b840f853f941597106",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1584c",
+      "name": "VCD_IF_Get_DiscType",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1584c.c",
+      "sha256": "342bc71ee9aa83a7ccd5dca1959ca9d93dbc1f47a35ced0169a66417cbfa48c0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15884",
+      "name": "VCD_IF_GetCurPlayBackVideoAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15884.c",
+      "sha256": "0d4d6787a105720764b64840046a9731bef4a7654c8daeb1443934682a1763c7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x158cc",
+      "name": "VCD_IF_GetCurPlayBackVideoCodec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x158cc.c",
+      "sha256": "5e7c7de609a54ed62b1cbf62165602dc7cba797ebadc70fd5108411b201582cf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15904",
+      "name": "VCD_IF_GetCurPlayBackBitRateKbps",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15904.c",
+      "sha256": "cbada6340c353387508d25fd2f97870c4b74224bb830efbd07bec945a3e7007c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1593c",
+      "name": "VCD_IF_Get_RandMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1593c.c",
+      "sha256": "2bb0a92498b3719908846a21d0c2cf3ee8893b773ef15b97791b59bf69b3b23a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15974",
+      "name": "VCD_IF_Set_RandMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15974.c",
+      "sha256": "c3bd49ebf379843b081b1f730e87347779e854095f0ecdee1a30f15b569842ce",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1599e",
+      "name": "VCD_IF_Get_AudioLanguage",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1599e.c",
+      "sha256": "f6c2a5645c51dc0addeca9c1f39f910b7d27a71aa4928ead603c988c5accd589",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x159d6",
+      "name": "VCD_IF_Get_AudioTotalLanguage",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x159d6.c",
+      "sha256": "c1ba0c0bf939856ccf77bbaab68197af7b51fb5061a201ba5b2e322fb9762687",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15a0e",
+      "name": "VCD_IF_Get_AudioTotalChannel",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15a0e.c",
+      "sha256": "2e92157c99b40a6be9128a5269d8073657b372e7f7dd974a5a30fad4c79a8d66",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15a46",
+      "name": "VCD_IF_Get_OgtCurrentNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15a46.c",
+      "sha256": "9ebc9730a493f07ae5fa3bdc6952c076893e4b39d3512391b2040c68d11dbee8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15a7e",
+      "name": "VCD_IF_Get_OgtTotalNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15a7e.c",
+      "sha256": "ecc6441545de5fd177efdbae55dbdf7c6f7c926a2c34cd0cbe79b160faf2c60a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15ab6",
+      "name": "VCD_IF_IS_PBCMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15ab6.c",
+      "sha256": "aa92656abbfc144a5936ceda6c277d12dbbe9e50fd555c000c828d2008649056",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15aee",
+      "name": "VCD_IF_Get_ListHeader",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15aee.c",
+      "sha256": "4ebcaefbcf7cee14cfe6e0a2a20326451fb696d38d7cfc977243c71bf54ca1db",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15b26",
+      "name": "VCD_IF_Get_Menu_Status",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15b26.c",
+      "sha256": "db029c7146919c00d86247370e573a647f7e10fe47962dbaa70e8c64e8133fbd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15b60",
+      "name": "VCD_IF_IsDiscEjectActive",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15b60.c",
+      "sha256": "2fcaf7140b900965851b084c0e68964709210771449e9bface8a29371fab1e8d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15b88",
+      "name": "DVDVR_IF_Initialize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15b88.c",
+      "sha256": "64e1f040b3d3a3bc9e55bbcf2f4c12884b5cc7d38f4ba021c47dfb4b9ac47377",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15bbc",
+      "name": "DVDVR_IF_Finalize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15bbc.c",
+      "sha256": "92d76cce5deb272cff2bcc6ae8135fbc242f728a7887af83d6928a8ab4127b10",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15be4",
+      "name": "DVDVR_IF_DiscInsert",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15be4.c",
+      "sha256": "a31a0d0e60e6049b1f06fc077d6a1968bef70ada516cdd0811ede68797f0b10c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15c0c",
+      "name": "DVDVR_IF_DiscEject",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15c0c.c",
+      "sha256": "a6297d161349e339c80de51e81096d8f328b807740e986adb003f723549cbe09",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15c34",
+      "name": "DVDVR_IF_CMD",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15c34.c",
+      "sha256": "66e8055071cadafc858b433f6022d0e7d1aabaa9769f3faf28200490f92ee9dc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15c64",
+      "name": "DVDVR_IF_Get_TitleTotalNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15c64.c",
+      "sha256": "85226d95072a0c81d79f39ac1037b43c1173a45f1d9416ea3aee4fb28d1115e5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15ca4",
+      "name": "DVDVR_IF_Get_CurrentTitleNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15ca4.c",
+      "sha256": "d6742b20b69462053806a850bb477a8cc717fcfc1ee6c15db0a78a769befb9d0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15cdc",
+      "name": "DVDVR_IF_Get_ChapterTotalNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15cdc.c",
+      "sha256": "aa5886914496a7e245d69266ee43ffb4e9349fb233cb1d45c8d6c2750cf56706",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15d1e",
+      "name": "DVDVR_IF_Get_CurrentChapterNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15d1e.c",
+      "sha256": "9b6ad69163a23ab249ddea4b2bd510c8ba3d15108b37e27c2b6def20bb5b0624",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15d56",
+      "name": "DVDVR_IF_Get_CurrentTitleTotalTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15d56.c",
+      "sha256": "7126a00762459d066b9d716eb9b5c758b5a08d8a27c3230c7e9a4e07c5c55e39",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15d8e",
+      "name": "DVDVR_IF_Get_CurrentTitleElapsedTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15d8e.c",
+      "sha256": "1b7fe79a4caf4234dda66f3e2c9440da6ff24c0aa7a4b5cf2cac13ba362b04ba",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15dc6",
+      "name": "DVDVR_IF_Get_CurrentChapterTotalTimeInCurrentTitle",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15dc6.c",
+      "sha256": "ee4b100071df151a3dc89c1ae31c0b021b50ede32f1a5e23841eff859cf4c398",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15dfe",
+      "name": "DVDVR_IF_Get_CurrentChapterElapsedTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15dfe.c",
+      "sha256": "5105f61e41bac41b9c059647f44c5816d1e41ebbd7e496ed414d3f24d8e5af58",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15e36",
+      "name": "DVDVR_IF_Get_TitleDuration",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15e36.c",
+      "sha256": "fdd32225562e2bf251d0e437e29c261f7f6e3aa90ef69a1212e3a7065d342369",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15e7a",
+      "name": "DVDVR_IF_Get_TitleTXTInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15e7a.c",
+      "sha256": "93ba96a8346ba56023491af9b6c072c25b1f6e3d331551917e28fed8f611eb49",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15ec2",
+      "name": "DVDVR_IF_Get_TitleRecordDate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15ec2.c",
+      "sha256": "b721e34b3ae78cdcc5cf5aa433d5511eaa9cc17edbc5f507ea448b6fb6048c9a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15f0e",
+      "name": "DVDVR_IF_Get_VideoStreamAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15f0e.c",
+      "sha256": "d22e81a8b97548588eac93669bd2dadd663245d9dbd8b59a7c4279dd19e902a3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15f56",
+      "name": "DVDVR_IF_Get_AudioStreamTotalNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15f56.c",
+      "sha256": "06c8c8e446b3cfb2fab4ed9cbefbf7d17a6f86b7bd6b4caa674bf3537822bf65",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15f8e",
+      "name": "DVDVR_IF_Get_CurrentAudioStreamNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15f8e.c",
+      "sha256": "05c3b9214110bcb1129147a79b1f7d308367701ad9f5abb7ecd75640d0dc32f2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15fc6",
+      "name": "DVDVR_IF_Get_AudioStreamAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15fc6.c",
+      "sha256": "985523d4fc016618b289820921c59482841b04a337062144e1bd7972b1e66495",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1601a",
+      "name": "DVDVR_IF_Get_RepeatMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1601a.c",
+      "sha256": "169bf672cb4e57800b93ba9cc2b0e414680b64634bceb365870b290b1c3c94ab",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16052",
+      "name": "DVDVR_IF_Get_RepeatABMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16052.c",
+      "sha256": "34da5dec028fea821e130a143a7c733787a0fae548bd0cb7572b5757ca592604",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1608a",
+      "name": "DVDVR_IF_Get_PlaybackSpeed",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1608a.c",
+      "sha256": "3f2190cf23eb74386165beb2c00126dbe48036bee599bfab4e3483252750c06b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x160c2",
+      "name": "DVDVR_IF_Get_PlaybackStatus",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x160c2.c",
+      "sha256": "5c5e7952bfd0a8c933687e076ee587ab4e5814aad6cf8a31ff14291c334d0424",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x160fa",
+      "name": "DVDVR_IF_Get_Bitrate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x160fa.c",
+      "sha256": "5c7ea3c4aa20b592807d958da06f406a44fe9fc90b9094ab2a6f9b9a4a77eb6a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16132",
+      "name": "DVDVR_IF_Get_PGCMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16132.c",
+      "sha256": "d69dc353a06b031819a74b3cf8db7b51228085feeb2a41bdba2e851b50d04fc3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1616a",
+      "name": "DVDVR_IF_Set_VideoAspectRatio",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1616a.c",
+      "sha256": "d86ad39f9a3a2f320c93c4d379a621640d4ba09f5ac0b2e27c58ed5900278e3f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1619a",
+      "name": "DVDVR_IF_Set_VideoDisplayMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1619a.c",
+      "sha256": "8e0ccaa5bfa074a0842f4190fcb0c751cc80945efaef53dac0aa3d5f0e0ed466",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x161ca",
+      "name": "DVDVR_IF_GetResumeInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x161ca.c",
+      "sha256": "dc928be98a9bb933db56f7293eab4080ff455a09cfdfeb4f5ea51f10b42f9a68",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1620c",
+      "name": "DVDVR_IF_GetCurPlayBackVideoAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1620c.c",
+      "sha256": "0fe4b52658a9805d4bb86728ab8a85225f6c13651c5b54bc100ec3abc8b2c2b5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16254",
+      "name": "DVDVR_IF_GetCurPlayBackVideoCodec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16254.c",
+      "sha256": "9494f0152861c729556b58724cf7b8494218651f1f9d1184a2a575682b10735c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1628c",
+      "name": "DVDVR_IF_GetCurPlayBackBitRateKbps",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1628c.c",
+      "sha256": "21ae5385bdd5183aa198f892499cdcc925e0c034de0a435e1adf7fca433c0d6f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x162c4",
+      "name": "DVDVR_IF_GetCurPlayBackDiscType",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x162c4.c",
+      "sha256": "12a50b06dcd652c486fb47ecca00066f52395d77fa0cc8aa927b8d513d8de76a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x162fc",
+      "name": "DVDVR_IF_Resume",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x162fc.c",
+      "sha256": "6f7d12a60b84ce8d108cdf49c9ee10106abf40c3451d9a1318e4e21ab321e210",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1632c",
+      "name": "DVDVR_IF_ResetRootDirectory",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1632c.c",
+      "sha256": "703d8ced99bb2e20b7914e1d131faf69633426378d5d94ab286460c1fbe8ebb8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1639c",
+      "name": "DVDVR_IF_IsDiscEjectActive",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1639c.c",
+      "sha256": "9360e166a0f2a5c74520ddb0582dd7f7f974d876ec4b93799a7ba99b3ed64c6e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x163d8",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x163d8.c",
+      "sha256": "591928f3724a4ce98aaf306951b63561ea933dd59acd972910f0abe5c148e905",
+      "status": "written"
+    }
+  ]
+}

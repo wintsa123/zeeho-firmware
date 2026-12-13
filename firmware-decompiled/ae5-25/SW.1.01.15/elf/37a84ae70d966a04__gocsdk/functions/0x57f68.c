@@ -1,0 +1,137 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_00057f68
+// 地址：0x57f68
+// 组件：gocsdk
+// 反编译器：Ghidra 12.2
+
+void FUN_00057f68(float *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  float *pfVar3;
+  float *pfVar4;
+  float *pfVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  float fVar10;
+  float fVar11;
+  float fVar12;
+  float fVar13;
+  float fVar14;
+  float fVar15;
+  float fVar16;
+  float fVar17;
+  float fVar18;
+  float fVar19;
+  float fVar20;
+  float fVar21;
+  float fVar22;
+  float fVar23;
+
+  fVar17 = param_1[8] - param_1[10];
+  fVar9 = param_1[0xc] - param_1[0xe];
+  fVar11 = param_1[9] - param_1[0xb];
+  fVar18 = param_1[0xd] - param_1[0xf];
+  fVar6 = fVar17 - fVar18;
+  fVar18 = fVar18 + fVar17;
+  fVar23 = fVar11 + fVar9;
+  fVar9 = fVar9 - fVar11;
+  fVar22 = param_1[4] + param_1[6];
+  fVar10 = *param_1 + param_1[2];
+  fVar7 = param_1[8] + param_1[10];
+  fVar17 = *param_1 - param_1[2];
+  fVar15 = param_1[5] - param_1[7];
+  fVar11 = param_1[4] - param_1[6];
+  fVar12 = param_1[1] + param_1[3];
+  fVar13 = param_1[1] - param_1[3];
+  fVar14 = param_1[0xc] + param_1[0xe];
+  fVar20 = param_1[5] + param_1[7];
+  fVar8 = param_1[9] + param_1[0xb];
+  fVar16 = param_1[0xd] + param_1[0xf];
+  *param_1 = fVar10 + fVar22;
+  param_1[4] = fVar10 - fVar22;
+  param_1[1] = fVar12 + fVar20;
+  param_1[5] = fVar12 - fVar20;
+  param_1[2] = fVar17 - fVar15;
+  param_1[6] = fVar17 + fVar15;
+  param_1[3] = fVar13 + fVar11;
+  param_1[7] = fVar13 - fVar11;
+  param_1[8] = fVar7 + fVar14;
+  param_1[0xd] = fVar7 - fVar14;
+  param_1[9] = fVar8 + fVar16;
+  param_1[0xc] = fVar16 - fVar8;
+  param_1[10] = (fVar6 - fVar23) * 0.70710677;
+  param_1[0xb] = (fVar6 + fVar23) * 0.70710677;
+  param_1[0xe] = (fVar9 - fVar18) * 0.70710677;
+  param_1[0xf] = (fVar9 + fVar18) * 0.70710677;
+  iVar1 = 0;
+  pfVar3 = (float *)rdft_w;
+  pfVar4 = param_1;
+  pfVar5 = param_1 + 0x12;
+  do {
+    param_1 = param_1 + 0x10;
+    iVar2 = iVar1 + 8;
+    fVar17 = pfVar4[0x14] + pfVar4[0x16];
+    fVar9 = pfVar4[0x11] + pfVar4[0x13];
+    fVar11 = pfVar4[0x14] - pfVar4[0x16];
+    fVar15 = pfVar4[0x11] - pfVar4[0x13];
+    fVar7 = pfVar4[0x15] + pfVar4[0x17];
+    fVar8 = *param_1 + *pfVar5;
+    fVar6 = pfVar4[0x15] - pfVar4[0x17];
+    fVar14 = *param_1 - *pfVar5;
+    fVar10 = pfVar3[5];
+    fVar18 = fVar15 + fVar11;
+    fVar13 = *(float *)(rdft_w + iVar1 + 0xc);
+    fVar23 = fVar9 - fVar7;
+    fVar12 = *(float *)(rdft_wk3ri_first + iVar1 + 0xc);
+    fVar20 = fVar8 - fVar17;
+    fVar15 = fVar15 - fVar11;
+    fVar11 = fVar14 - fVar6;
+    fVar14 = fVar14 + fVar6;
+    fVar16 = pfVar3[4];
+    fVar22 = *(float *)(rdft_w + iVar1 + 8);
+    fVar6 = *(float *)(rdft_wk3ri_first + iVar1 + 8);
+    *param_1 = fVar8 + fVar17;
+    pfVar4[0x14] = fVar22 * fVar20 - fVar13 * fVar23;
+    pfVar4[0x15] = fVar13 * fVar20 + fVar22 * fVar23;
+    pfVar4[0x11] = fVar9 + fVar7;
+    *pfVar5 = fVar16 * fVar11 - fVar10 * fVar18;
+    pfVar4[0x16] = fVar6 * fVar14 - fVar12 * fVar15;
+    pfVar4[0x13] = fVar10 * fVar11 + fVar16 * fVar18;
+    pfVar4[0x17] = fVar12 * fVar14 + fVar6 * fVar15;
+    fVar11 = pfVar3[6];
+    fVar14 = pfVar3[7];
+    fVar17 = *(float *)(rdft_wk3ri_second + iVar1 + 8);
+    fVar15 = *(float *)(rdft_wk3ri_second + iVar1 + 0xc);
+    fVar9 = pfVar4[0x18] + pfVar4[0x1a];
+    fVar7 = pfVar4[0x1c] + pfVar4[0x1e];
+    fVar16 = pfVar4[0x18] - pfVar4[0x1a];
+    fVar12 = pfVar4[0x1c] - pfVar4[0x1e];
+    fVar8 = pfVar4[0x1d] + pfVar4[0x1f];
+    fVar10 = pfVar4[0x19] + pfVar4[0x1b];
+    fVar20 = pfVar4[0x19] - pfVar4[0x1b];
+    fVar18 = pfVar4[0x1d] - pfVar4[0x1f];
+    fVar19 = fVar9 - fVar7;
+    fVar23 = fVar10 - fVar8;
+    fVar6 = fVar20 + fVar12;
+    fVar21 = fVar16 - fVar18;
+    fVar20 = fVar20 - fVar12;
+    fVar16 = fVar16 + fVar18;
+    pfVar4[0x18] = fVar9 + fVar7;
+    pfVar4[0x1c] = -fVar13 * fVar19 - fVar22 * fVar23;
+    pfVar4[0x1d] = fVar22 * fVar19 + fVar23 * -fVar13;
+    pfVar4[0x19] = fVar10 + fVar8;
+    pfVar4[0x1a] = fVar11 * fVar21 - fVar14 * fVar6;
+    pfVar4[0x1b] = fVar14 * fVar21 + fVar11 * fVar6;
+    pfVar4[0x1e] = fVar17 * fVar16 - fVar15 * fVar20;
+    pfVar4[0x1f] = fVar15 * fVar16 + fVar17 * fVar20;
+    iVar1 = iVar2;
+    pfVar3 = pfVar3 + 4;
+    pfVar4 = pfVar4 + 0x10;
+    pfVar5 = pfVar5 + 0x10;
+  } while (iVar2 != 0x38);
+  return;
+}

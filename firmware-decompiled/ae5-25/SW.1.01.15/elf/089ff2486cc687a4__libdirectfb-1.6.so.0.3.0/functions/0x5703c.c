@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 名称：dfb_state_set_src_colormatrix
+// 地址：0x5703c
+// 组件：libdirectfb-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+void dfb_state_set_src_colormatrix(int param_1,void *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+
+  iVar1 = memcmp((void *)(param_1 + 0x2c8),param_2,0x30);
+  if (iVar1 != 0) {
+    (*direct_memcpy)((void *)(param_1 + 0x2c8),param_2,0x30,direct_memcpy,param_4);
+    *(uint *)(param_1 + 0x2c) = *(uint *)(param_1 + 0x2c) | 0x8000;
+  }
+  return;
+}

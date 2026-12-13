@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 aws_fatal_assert、s_resolve_md_102 的调用。
+// 名称：FUN_00546786
+// 地址：0x546786
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00546786(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+
+  switch(param_1) {
+  case 0:
+                    /* WARNING: Subroutine does not return */
+    aws_fatal_assert("!\"Attempted to resolve invalid libcrypto MD API version AWS_LIBCRYPTO_NONE\""
+                     ,
+                     "/home/chenjian/11/downloadSDK/aws-sdk-cpp/crt/aws-crt-cpp/crt/aws-c-cal/source/unix/openssl_platform_init.c"
+                     ,0x1da);
+  case 1:
+    iVar1 = s_resolve_md_102(param_2);
+    if (iVar1 == 0) {
+      param_1 = 0;
+    }
+    break;
+  case 2:
+    iVar1 = s_resolve_md_111(param_2);
+    if (iVar1 == 0) {
+      param_1 = 0;
+    }
+    break;
+  case 3:
+    iVar1 = s_resolve_md_lc(param_2);
+    if (iVar1 == 0) {
+      param_1 = 0;
+    }
+    break;
+  case 4:
+    iVar1 = s_resolve_md_boringssl(param_2);
+    if (iVar1 == 0) {
+      param_1 = 0;
+    }
+    break;
+  default:
+    param_1 = 0;
+  }
+  return param_1;
+}

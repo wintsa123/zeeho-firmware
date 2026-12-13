@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 名称：Destruct
+// 地址：0x185da
+// 组件：libnipcmodule.so
+// 反编译器：Ghidra 12.2
+
+/* QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int, std::allocator<int> >,
+   true>::Destruct(void*) */
+
+void QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Destruct
+               (void *param_1)
+
+{
+  if (*(void **)param_1 == (void *)0x0) {
+    return;
+  }
+  operator_delete(*(void **)param_1);
+  return;
+}

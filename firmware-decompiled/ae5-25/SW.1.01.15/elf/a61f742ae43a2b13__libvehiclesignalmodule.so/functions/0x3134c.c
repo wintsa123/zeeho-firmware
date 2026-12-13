@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 swap、_Function_base 的调用。
+// 名称：SetDataSentEventHandler
+// 地址：0x3134c
+// 组件：libvehiclesignalmodule.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::AmazonWebServiceRequest::SetDataSentEventHandler(std::function<void (Aws::Http::HttpRequest
+   const*, long long)> const&) */
+
+void Aws::AmazonWebServiceRequest::SetDataSentEventHandler(function *param_1)
+
+{
+  int in_r1;
+  undefined4 in_r3;
+  function *apfStack_20 [2];
+  undefined4 local_18;
+  undefined4 local_14;
+
+  local_18 = 0;
+  apfStack_20[0] = param_1;
+  local_14 = in_r3;
+  if (*(code **)(in_r1 + 8) != (code *)0x0) {
+    (**(code **)(in_r1 + 8))
+              ((function<void(Aws::Http::HttpRequest_const*,long_long)> *)apfStack_20,in_r1,2);
+    local_14 = *(undefined4 *)(in_r1 + 0xc);
+    local_18 = *(undefined4 *)(in_r1 + 8);
+  }
+  std::function<void(Aws::Http::HttpRequest_const*,long_long)>::swap
+            ((function<void(Aws::Http::HttpRequest_const*,long_long)> *)apfStack_20,param_1 + 0x3c);
+  std::_Function_base::~_Function_base((_Function_base *)apfStack_20);
+  return;
+}

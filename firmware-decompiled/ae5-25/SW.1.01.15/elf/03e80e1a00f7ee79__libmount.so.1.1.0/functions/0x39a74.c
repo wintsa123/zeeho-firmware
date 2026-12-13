@@ -1,0 +1,54 @@
+// 功能：功能未能确认；可见对 __errno_location、ioctl 的调用。
+// 名称：FUN_00039a74
+// 地址：0x39a74
+// 组件：libmount.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+uint FUN_00039a74(int param_1)
+
+{
+  byte bVar1;
+  FILE *pFVar2;
+  uint *puVar3;
+  int iVar4;
+  int iVar5;
+  __pid_t _Var6;
+  int *piVar7;
+
+  if ((param_1 == 0) || (bVar1 = *(byte *)(param_1 + 0x9c), (bVar1 & 4) != 0)) {
+    piVar7 = __errno_location();
+    *piVar7 = 0x16;
+    return 0;
+  }
+  puVar3 = (uint *)__errno_location();
+  *puVar3 = bVar1 & 4;
+  bVar1 = *(byte *)(param_1 + 0x9c);
+  if ((bVar1 & 1) == 0) {
+    iVar4 = FUN_0003972c(param_1);
+    if (iVar4 < 0) {
+      return 0;
+    }
+    iVar5 = ioctl(iVar4,0x4c05,param_1 + 0xa8U);
+    iVar4 = DAT_00058af4;
+    if (iVar5 != 0) {
+      *(byte *)(param_1 + 0x9c) = *(byte *)(param_1 + 0x9c) | 4;
+      pFVar2 = stderr;
+      if (DAT_00058af4 << 0x1d < 0) {
+        _Var6 = getpid();
+        fprintf(pFVar2,"%d: %s: %8s: ",_Var6,"loopdev","CXT");
+        FUN_00038f9c(param_1,"reading loop_info64 FAILED");
+        return bVar1 & 1;
+      }
+      return 0;
+    }
+    *(byte *)(param_1 + 0x9c) = *(byte *)(param_1 + 0x9c) & 0xfa | 1;
+    pFVar2 = stderr;
+    if (iVar4 << 0x1d < 0) {
+      _Var6 = getpid();
+      fprintf(pFVar2,"%d: %s: %8s: ",_Var6,"loopdev","CXT");
+      FUN_00038f9c(param_1,"reading loop_info64 OK");
+      return param_1 + 0xa8U;
+    }
+  }
+  return param_1 + 0xa8;
+}

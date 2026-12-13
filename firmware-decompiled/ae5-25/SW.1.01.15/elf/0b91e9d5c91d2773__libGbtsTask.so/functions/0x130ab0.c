@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。
+// 名称：FUN_00130ab0
+// 地址：0x130ab0
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00130ab0(undefined4 param_1,undefined2 *param_2,int param_3)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  if (*(code **)(param_3 + 0x38) == (code *)0x0) {
+    CsrGeneralExceptionWithInfo
+              ("CSR_BT_GAP_SC",0,*param_2,"csrBtScRebondIndFunc Event function not defined\n",
+               "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG450_LINUX/profile/jni/applications/gap/csr_bt_gap_app_sc_event_handler.c"
+               ,0xde);
+  }
+  else {
+    (**(code **)(param_3 + 0x38))
+              (param_1,param_2[2],param_2[1],*(undefined4 *)(param_2 + 4),
+               *(undefined4 *)(param_2 + 6),*(undefined4 *)(param_2 + 8),
+               *(undefined1 *)(param_2 + 10));
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}

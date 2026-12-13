@@ -1,0 +1,16 @@
+// 功能：构造 underflow_error 对象。
+// 名称：underflow_error
+// 地址：0x289d08
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::underflow_error::underflow_error(char const*) */
+
+underflow_error * __thiscall
+std::underflow_error::underflow_error(underflow_error *this,char *param_1)
+
+{
+  runtime_error::runtime_error((runtime_error *)this,param_1);
+  *(undefined ***)this = &PTR__underflow_error_00328c68;
+  return this;
+}

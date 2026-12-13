@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、send_to_hci 的调用。
+// 名称：dm_sm_handle_read_local_oob_data_req
+// 地址：0x265050
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void dm_sm_handle_read_local_oob_data_req(int param_1)
+
+{
+  int iVar1;
+  void *__s;
+  undefined2 *puVar2;
+  int iVar3;
+
+  iVar1 = __stack_chk_guard;
+  iVar3 = *(int *)(param_1 + 4);
+  if (iVar3 == 0) {
+    puVar2 = (undefined2 *)CsrPmemAlloc(4);
+    *puVar2 = 0xc57;
+    *(undefined1 *)(puVar2 + 1) = 1;
+    send_to_hci();
+    iVar3 = *(int *)(param_1 + 4);
+  }
+  if (iVar3 == 1) {
+    __s = (void *)CsrPmemAlloc(0x14);
+    puVar2 = memset(__s,0,0x14);
+    iVar3 = __stack_chk_guard;
+    *(undefined4 *)(puVar2 + 2) = 1;
+    *puVar2 = 0x3e1;
+    *(undefined1 *)(puVar2 + 4) = 0xc2;
+    if (iVar1 == iVar3) {
+      DM_SendMessageAMphandle();
+      return;
+    }
+  }
+  else if (iVar1 == __stack_chk_guard) {
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  __stack_chk_fail();
+}

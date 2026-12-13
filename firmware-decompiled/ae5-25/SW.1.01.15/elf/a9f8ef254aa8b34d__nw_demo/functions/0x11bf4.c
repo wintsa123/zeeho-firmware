@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::_M_dispose 的调用。
+// 名称：FUN_00011bf4
+// 地址：0x11bf4
+// 组件：nw_demo
+// 反编译器：Ghidra 12.2
+
+void FUN_00011bf4(undefined4 param_1,int param_2,int param_3,int param_4)
+
+{
+  string *psVar1;
+  string *psVar2;
+  bool bVar3;
+
+  psVar1 = (string *)(param_4 * 0x1c + param_3);
+  psVar2 = (string *)(param_2 + param_4 * 0x1c);
+  while (bVar3 = param_4 != 0, param_4 = param_4 + -1, bVar3) {
+    std::__cxx11::string::string(psVar2 + -0x1c,psVar1 + -0x1c);
+    *(undefined4 *)(psVar2 + -4) = *(undefined4 *)(psVar1 + -4);
+    std::__cxx11::string::_M_dispose();
+    psVar1 = psVar1 + -0x1c;
+    psVar2 = psVar2 + -0x1c;
+  }
+  return;
+}

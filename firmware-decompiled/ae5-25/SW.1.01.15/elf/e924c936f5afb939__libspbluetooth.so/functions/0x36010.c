@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 名称：BLEGattMgr_StartDiscovery
+// 地址：0x36010
+// 组件：libspbluetooth.so
+// 反编译器：Ghidra 12.2
+
+/* spbt::SPBlueToothImpl::BLEGattMgr_StartDiscovery(unsigned int) */
+
+undefined4 __thiscall
+spbt::SPBlueToothImpl::BLEGattMgr_StartDiscovery(SPBlueToothImpl *this,uint param_1)
+
+{
+  int *piVar1;
+  undefined4 uVar2;
+  AutoCheckApiTime aAStack_4c [56];
+
+  AutoCheckApiTime::AutoCheckApiTime(aAStack_4c,"BLEGattMgr_StartDiscovery",0xbc3,0,20000000);
+  piVar1 = *(int **)(this + 8);
+  if (piVar1 == (int *)0x0) {
+    __android_log_print(6,"SPBlueTooth","[%s][%s][line is %d] CHECK NULL ptr.So abort!!!\n\n",
+                        "SPBlueTooth.cpp","BLEGattMgr_StartDiscovery",0xbc4);
+                    /* WARNING: Subroutine does not return */
+    abort();
+  }
+  uVar2 = (**(code **)(*piVar1 + 700))(piVar1,param_1);
+  AutoCheckApiTime::~AutoCheckApiTime(aAStack_4c);
+  return uVar2;
+}

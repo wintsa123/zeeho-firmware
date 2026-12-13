@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：FUN_00022a50
+// 地址：0x22a50
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+uint FUN_00022a50(void *param_1,uint param_2,void *param_3,uint param_4)
+
+{
+  if (param_4 < param_2) {
+    memcpy(param_1,param_3,param_4);
+    memset((void *)((int)param_1 + param_4),0x20,param_2 - param_4);
+    return param_4;
+  }
+  memcpy(param_1,param_3,param_2);
+  return param_2;
+}

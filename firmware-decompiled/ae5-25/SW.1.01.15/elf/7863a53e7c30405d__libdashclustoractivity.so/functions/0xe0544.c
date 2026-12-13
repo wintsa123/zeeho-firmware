@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 名称：slot_timeout_keyFnLong
+// 地址：0xe0544
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+/* KeyDelegate::slot_timeout_keyFnLong() */
+
+void __thiscall KeyDelegate::slot_timeout_keyFnLong(KeyDelegate *this)
+
+{
+  QDebug *pQVar1;
+  QDebug aQStack_28 [4];
+  undefined4 local_24;
+  undefined4 uStack_20;
+  char *local_1c;
+  char *local_18;
+  char *local_14;
+
+  local_24 = 1;
+  uStack_20 = 0x80;
+  local_1c = "dashclustorview/app_ipc/src/password_vertify/keydelegate.cpp";
+  local_18 = "void KeyDelegate::slot_timeout_keyFnLong()";
+  local_14 = "default";
+  QMessageLogger::debug();
+  pQVar1 = (QDebug *)QDebug::operator<<(aQStack_28,"slot_timeout_keyFnLong");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,0x80);
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"KeyDelegate");
+  QDebug::operator<<(pQVar1,"keylong03s:");
+  QDebug::~QDebug(aQStack_28);
+  this[0xbc] = (KeyDelegate)0x1;
+  QTimer::stop();
+  signal_3sClick(this,4);
+  return;
+}

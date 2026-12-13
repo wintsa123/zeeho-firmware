@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 rtw_ht_mcsset_to_nss、printk 的调用。
+// 名称：rtw_get_sta_tx_nss
+// 地址：0x3d7bc
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+int rtw_get_sta_tx_nss(int param_1,int param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar3 = 1;
+  if (param_2 != 0) {
+    iVar3 = (int)*(char *)(*(int *)(param_1 + 0x44f0) + 99);
+    if (*(char *)(param_2 + 0xb60) != '\0') {
+      iVar2 = rtw_ht_mcsset_to_nss(param_2 + 0xb7a);
+      if (iVar2 < iVar3) {
+        cVar1 = rtw_ht_mcsset_to_nss(param_2 + 0xb7a);
+        iVar3 = (int)cVar1;
+      }
+    }
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: %s: %d SS\n",&_LC2,&_LC2,"rtw_get_sta_tx_nss",iVar3);
+    }
+  }
+  return iVar3;
+}

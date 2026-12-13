@@ -1,0 +1,18 @@
+// 功能：功能未能确认；函数体调用了 FUN_42056d84、FUN_42055688。
+// 名称：png_set_sRGB
+// 地址：0x4206533c
+// 组件：libpng16.so.16.37.0
+// 反编译器：Ghidra 12.2
+
+void png_set_sRGB(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 extraout_r2;
+
+  if (param_2 == 0 || param_1 == 0) {
+    return;
+  }
+  FUN_42056d84(param_1,param_2 + 0x28);
+  FUN_42055688(param_1,param_2,extraout_r2,param_4);
+  return;
+}

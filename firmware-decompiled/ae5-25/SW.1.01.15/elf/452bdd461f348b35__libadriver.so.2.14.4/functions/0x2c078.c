@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 audioPrint、ioctl 的调用。
+// 名称：flush
+// 地址：0x2c078
+// 组件：libadriver.so.2.14.4
+// 反编译器：Ghidra 12.2
+
+/* ShareMemory::flush(unsigned char*, int) */
+
+undefined4 __thiscall ShareMemory::flush(ShareMemory *this,uchar *param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uchar *local_18;
+  int iStack_14;
+
+  if (*this == (ShareMemory)0x0) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    if (*(int *)(this + 0x30) < 0) {
+      audioPrint("<3>[%s %s %s %d] ERR: ","","linux/ShareMemory.cpp","cache_clean",0x4a,
+                 "invalid gCachefd\n");
+      return 0;
+    }
+    local_18 = param_1;
+    iStack_14 = param_2;
+    iVar1 = ioctl(*(int *)(this + 0x30),0x40084303,&local_18);
+    if (iVar1 != 0) {
+      audioPrint("<3>[%s %s %s %d] ERR: ","","linux/ShareMemory.cpp","cache_clean",0x52,
+                 "cache clean failed(%d)\n",iVar1);
+    }
+    uVar2 = 0;
+  }
+  return uVar2;
+}

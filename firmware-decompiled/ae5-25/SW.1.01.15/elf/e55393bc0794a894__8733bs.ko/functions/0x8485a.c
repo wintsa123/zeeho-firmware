@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 名称：proc_get_backop_flags_ap
+// 地址：0x8485a
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 proc_get_backop_flags_ap(int param_1)
+
+{
+  int iVar1;
+
+  iVar1 = *(int *)(*(int *)(param_1 + 0x48) + 0x480);
+  if (param_1 == 0) {
+    if (rtw_drv_log_level != 0) {
+      printk("%s%sRTW: 0x%02x\n",&_LC1,&_LC1,*(undefined1 *)(iVar1 + 0x71d));
+    }
+  }
+  else {
+    seq_printf(param_1,"0x%02x\n",*(undefined1 *)(iVar1 + 0x71d));
+  }
+  return 0;
+}

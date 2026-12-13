@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 名称：X509_NAME_get_entry
+// 地址：0x1e6208
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+X509_NAME_ENTRY * X509_NAME_get_entry(X509_NAME *name,int loc)
+
+{
+  X509_NAME_ENTRY *pXVar1;
+  int iVar2;
+
+  if (name == (X509_NAME *)0x0) {
+    return (X509_NAME_ENTRY *)0x0;
+  }
+  iVar2 = sk_num(&name->entries->stack);
+  if (loc < iVar2 && -1 < loc) {
+    pXVar1 = sk_value(&name->entries->stack,loc);
+    return pXVar1;
+  }
+  return (X509_NAME_ENTRY *)0x0;
+}

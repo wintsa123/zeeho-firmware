@@ -1,0 +1,22 @@
+// 功能：功能未能确认；通过 *piVar1 + 4 处的函数指针间接调用。
+// 名称：FUN_00013d28
+// 地址：0x13d28
+// 组件：libuchardet.so.0.0.7
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_00013d28(undefined4 *param_1)
+
+{
+  int *piVar1;
+  uint local_c;
+
+  *param_1 = &PTR_FUN_00013d28_1_00048d64;
+  for (local_c = 0; local_c < 7; local_c = local_c + 1) {
+    piVar1 = (int *)param_1[local_c + 2];
+    if (piVar1 != (int *)0x0) {
+      (**(code **)(*piVar1 + 4))(piVar1);
+    }
+  }
+  FUN_00012864(param_1);
+  return param_1;
+}

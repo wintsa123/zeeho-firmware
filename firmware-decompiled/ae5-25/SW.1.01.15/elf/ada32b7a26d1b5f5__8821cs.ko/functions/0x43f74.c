@@ -1,0 +1,76 @@
+// 功能：功能未能确认；可见对 rtw_btcoex_IsBtControlLps、rtw_btcoex_IsLpsOn 的调用。
+// 名称：rtw_set_ps_mode
+// 地址：0x43f74
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_set_ps_mode(int param_1,uint param_2,undefined1 param_3,undefined1 param_4,
+                    undefined4 param_5)
+
+{
+  int iVar1;
+  int iVar2;
+
+  if (10 < param_2) {
+    return;
+  }
+  iVar2 = *(int *)(param_1 + 0x14);
+  if (*(byte *)(iVar2 + 0xb91) != param_2 || param_2 != 0) {
+    if (param_2 == 0) {
+      iVar1 = rtw_btcoex_IsBtControlLps();
+      if (((iVar1 == 0) && (*(char *)(param_1 + 0x4516) == '\0')) ||
+         ((iVar1 = rtw_btcoex_IsBtControlLps(param_1), iVar1 == 1 &&
+          (iVar1 = rtw_btcoex_IsLpsOn(param_1), iVar1 == 0)))) {
+        if (3 < rtw_drv_log_level) {
+          printk("%s%sRTW: %s(%s) Leave 802.11 power save - %s\n",&_LC0,&_LC0,"rtw_set_ps_mode",
+                 *(undefined4 *)(param_1 + 0x46a4),param_5);
+        }
+        if (*(int *)(iVar2 + 0xbd0) == -1) {
+          iVar1 = 0;
+        }
+        else {
+          iVar1 = *(int *)(iVar2 + 0xbd0) + 1;
+        }
+        *(int *)(iVar2 + 0xbd0) = iVar1;
+        *(undefined1 *)(iVar2 + 0xb91) = 0;
+        rtw_set_rpwm(param_1,0xc);
+        rtw_exec_lps(param_1,0);
+        *(undefined1 *)(iVar2 + 0xbee) = 0;
+        rtw_btcoex_LpsNotify(param_1,0);
+      }
+    }
+    else {
+      iVar1 = PS_RDY_CHECK();
+      if (((iVar1 != 0) && ((*(uint *)(param_1 + 0x18) & 1) != 0)) ||
+         ((iVar1 = rtw_btcoex_IsBtControlLps(param_1), iVar1 == 1 &&
+          (iVar1 = rtw_btcoex_IsLpsOn(param_1), iVar1 == 1)))) {
+        if (3 < rtw_drv_log_level) {
+          printk("%s%sRTW: %s(%s) Enter 802.11 power save - %s\n",&_LC0,&_LC0,"rtw_set_ps_mode",
+                 *(undefined4 *)(param_1 + 0x46a4),param_5);
+        }
+        if (*(int *)(iVar2 + 0xbcc) == -1) {
+          iVar1 = 0;
+        }
+        else {
+          iVar1 = *(int *)(iVar2 + 0xbcc) + 1;
+        }
+        *(int *)(iVar2 + 0xbcc) = iVar1;
+        rtw_btcoex_LpsNotify(param_1,param_2);
+        *(undefined1 *)(iVar2 + 0xbee) = 1;
+        *(char *)(iVar2 + 0xb91) = (char)param_2;
+        *(undefined1 *)(iVar2 + 0xb92) = param_3;
+        *(undefined1 *)(iVar2 + 0xb93) = param_4;
+        rtw_exec_lps(param_1,param_2);
+        if (*(char *)(param_1 + 0x4516) == '\x01') {
+          p2p_ps_wk_cmd(param_1,1,0);
+        }
+        iVar2 = rtw_btcoex_IsBtDisabled(param_1);
+        if ((iVar2 == 0) && (iVar2 = rtw_btcoex_IsBtControlLps(param_1), iVar2 == 1)) {
+          rtw_btcoex_LpsVal(param_1);
+        }
+        rtw_set_rpwm(param_1,2);
+      }
+    }
+  }
+  return;
+}

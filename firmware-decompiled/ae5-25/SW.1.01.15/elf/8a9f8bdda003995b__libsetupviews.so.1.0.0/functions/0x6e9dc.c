@@ -1,0 +1,172 @@
+// 功能：构造 SetupSysLanguage 对象。
+// 名称：SetupSysLanguage
+// 地址：0x6e9dc
+// 组件：libsetupviews.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+/* SetupSysLanguage::SetupSysLanguage() */
+
+SetupSysLanguage * __thiscall SetupSysLanguage::SetupSysLanguage(SetupSysLanguage *this)
+
+{
+  QList *pQVar1;
+  SetupItem *pSVar2;
+  undefined4 in_r1;
+  undefined4 uVar3;
+  RefCount *pRVar4;
+  QList<QSharedPointer<SetupItem>> *pQVar5;
+  RefCount *local_20;
+  undefined4 local_1c;
+
+  local_20 = SetupStrIdConst::setupSysLang;
+  local_1c = in_r1;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupSysLang);
+  SetupItem::SetupItem((SetupItem *)this,&local_20,3);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)this = &PTR__SetupSysLanguage_001872a4;
+  QSharedPointer<QList<QSharedPointer<SetupItem>>>::clear
+            ((QSharedPointer<QList<QSharedPointer<SetupItem>>> *)(this + 4));
+  pQVar1 = operator_new(4);
+  *(undefined4 **)pQVar1 = &QListData::shared_null;
+  QSharedPointer<QList<QSharedPointer<SetupItem>>>::QSharedPointer
+            ((QSharedPointer<QList<QSharedPointer<SetupItem>>> *)&local_20,pQVar1);
+  uVar3 = *(undefined4 *)(this + 8);
+  *(undefined4 *)(this + 8) = local_1c;
+  pRVar4 = *(RefCount **)(this + 4);
+  *(RefCount **)(this + 4) = local_20;
+  local_20 = pRVar4;
+  local_1c = uVar3;
+  QSharedPointer<QList<QSharedPointer<SetupItem>>>::~QSharedPointer
+            ((QSharedPointer<QList<QSharedPointer<SetupItem>>> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangEnglish;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangEnglish);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageEn_001870f0;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangChinese;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangChinese);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageCh_00187104;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangChinese_cs;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangChinese_cs);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageChcs_00187118;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangJapanese;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangJapanese);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageJap_0018712c;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangDutch;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangDutch);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageDutch_00187140;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangFrench;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangFrench);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageFrench_00187154;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangItalian;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangItalian);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageItalian_00187168;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangKorean;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangKorean);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageKorean_0018717c;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangPortuguese;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangPortuguese);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguagePortuguese_00187190;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangRussian;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangRussian);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageRussian_001871a4;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangSpanish;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangSpanish);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageSpanish_001871b8;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangThai;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangThai);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageThai_001871cc;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  pQVar5 = *(QList<QSharedPointer<SetupItem>> **)(this + 4);
+  pSVar2 = operator_new(0x14);
+  local_20 = SetupStrIdConst::setupLangGerman;
+  QtPrivate::RefCount::ref(SetupStrIdConst::setupLangGerman);
+  SetupItem::SetupItem(pSVar2,&local_20,9);
+  QString::~QString((QString *)&local_20);
+  *(undefined ***)pSVar2 = &PTR__SysLanguageGerman_001871e0;
+  QSharedPointer<SetupItem>::QSharedPointer((QSharedPointer<SetupItem> *)&local_20,pSVar2);
+  QList<QSharedPointer<SetupItem>>::append(pQVar5,(QSharedPointer *)&local_20);
+  QSharedPointer<SetupItem>::~QSharedPointer((QSharedPointer<SetupItem> *)&local_20);
+  return this;
+}

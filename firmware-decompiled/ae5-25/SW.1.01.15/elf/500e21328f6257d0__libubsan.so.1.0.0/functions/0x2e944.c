@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xff 处的操作。
+// 名称：FUN_0002e944
+// 地址：0x2e944
+// 组件：libubsan.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_0002e944(int param_1,int param_2,int param_3)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  int iVar3;
+  undefined1 *puVar4;
+
+  if (param_3 == 0) {
+    return;
+  }
+  puVar4 = (undefined1 *)(param_2 + -1);
+  iVar3 = *(int *)(param_1 + 0x100);
+  do {
+    puVar4 = puVar4 + 1;
+    uVar1 = *puVar4;
+    if (iVar3 == 0xff) {
+      *(undefined1 *)(param_1 + 0xff) = 0;
+      (**(code **)(param_1 + 0x108))(param_1,0xff,*(undefined4 *)(param_1 + 0x10c));
+      iVar3 = 0;
+      iVar2 = 1;
+      *(int *)(param_1 + 0x128) = *(int *)(param_1 + 0x128) + 1;
+    }
+    else {
+      iVar2 = iVar3 + 1;
+    }
+    *(int *)(param_1 + 0x100) = iVar2;
+    *(undefined1 *)(param_1 + iVar3) = uVar1;
+    *(undefined1 *)(param_1 + 0x104) = uVar1;
+    iVar3 = iVar2;
+  } while (puVar4 != (undefined1 *)(param_3 + param_2 + -1));
+  return;
+}

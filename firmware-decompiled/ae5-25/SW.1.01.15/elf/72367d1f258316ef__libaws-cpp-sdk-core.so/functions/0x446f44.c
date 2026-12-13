@@ -1,0 +1,123 @@
+// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str 的调用。
+// 名称：FUN_00446f44
+// 地址：0x446f44
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00446f44(undefined4 param_1)
+
+{
+  undefined4 local_20;
+  undefined4 uStack_1c;
+  undefined4 local_14;
+
+  local_14 = param_1;
+  aws_byte_cursor_from_c_str(&local_20,":method");
+  DAT_006895f0 = local_20;
+  DAT_006895f4 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,":scheme");
+  DAT_006895f8 = local_20;
+  DAT_006895fc = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,":authority");
+  DAT_00689600 = local_20;
+  DAT_00689604 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,":path");
+  DAT_00689608 = local_20;
+  DAT_0068960c = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,":status");
+  DAT_00689610 = local_20;
+  DAT_00689614 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"cookie");
+  DAT_00689638 = local_20;
+  DAT_0068963c = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"set-cookie");
+  DAT_00689640 = local_20;
+  DAT_00689644 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,&DAT_005b02f4);
+  DAT_00689648 = local_20;
+  DAT_0068964c = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"connection");
+  DAT_00689618 = local_20;
+  DAT_0068961c = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"content-length");
+  DAT_00689620 = local_20;
+  DAT_00689624 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"expect");
+  DAT_00689628 = local_20;
+  DAT_0068962c = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"transfer-encoding");
+  DAT_00689630 = local_20;
+  DAT_00689634 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"cache-control");
+  DAT_00689650 = local_20;
+  DAT_00689654 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"max-forwards");
+  DAT_00689658 = local_20;
+  DAT_0068965c = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"pragma");
+  DAT_00689660 = local_20;
+  DAT_00689664 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"range");
+  DAT_00689668 = local_20;
+  DAT_0068966c = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,&DAT_005b0364);
+  DAT_00689670 = local_20;
+  DAT_00689674 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"content-encoding");
+  DAT_00689678 = local_20;
+  DAT_0068967c = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"content-type");
+  DAT_00689680 = local_20;
+  DAT_00689684 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"content-range");
+  DAT_00689688 = local_20;
+  DAT_0068968c = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"trailer");
+  DAT_00689690 = local_20;
+  DAT_00689694 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"www-authenticate");
+  DAT_00689698 = local_20;
+  DAT_0068969c = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"authorization");
+  DAT_006896a0 = local_20;
+  DAT_006896a4 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"proxy-authenticate");
+  DAT_006896a8 = local_20;
+  DAT_006896ac = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"proxy-authorization");
+  DAT_006896b0 = local_20;
+  DAT_006896b4 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,&DAT_005b03f0);
+  DAT_006896b8 = local_20;
+  DAT_006896bc = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"expires");
+  DAT_006896c0 = local_20;
+  DAT_006896c4 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,&DAT_005b03fc);
+  DAT_006896c8 = local_20;
+  DAT_006896cc = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"location");
+  DAT_006896d0 = local_20;
+  DAT_006896d4 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"retry-after");
+  DAT_006896d8 = local_20;
+  DAT_006896dc = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,&DAT_005b041c);
+  DAT_006896e0 = local_20;
+  DAT_006896e4 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"warning");
+  DAT_006896e8 = local_20;
+  DAT_006896ec = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"upgrade");
+  DAT_006896f0 = local_20;
+  DAT_006896f4 = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"keep-alive");
+  DAT_006896f8 = local_20;
+  DAT_006896fc = uStack_1c;
+  aws_byte_cursor_from_c_str(&local_20,"proxy-connection");
+  DAT_00689700 = local_20;
+  DAT_00689704 = uStack_1c;
+  FUN_00446bc8(&DAT_006895e0,local_14,&DAT_006895e8,1,0x24,1);
+  FUN_00446bc8(&DAT_006895e4,local_14,&DAT_006895e8,1,0x24,0);
+  return;
+}

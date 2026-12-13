@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 QBezier::bounds 的调用。
+// 名称：FUN_41b8f6ac
+// 地址：0x41b8f6ac
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_41b8f6ac(float param_1,float param_2,float param_3,undefined4 param_4,int param_5)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  float extraout_s0;
+  float extraout_s1;
+  float extraout_s2;
+  float extraout_s3;
+  undefined1 auStack_68 [32];
+  undefined1 auStack_48 [36];
+
+  QBezier::bounds();
+  if ((((param_1 < extraout_s1) || (extraout_s1 + extraout_s3 <= param_1)) ||
+      (extraout_s2 + extraout_s0 < param_2)) || (param_3 <= extraout_s0)) {
+    uVar2 = 0;
+  }
+  else {
+    if ((param_5 != 0x20) && ((0.01 <= extraout_s2 || (0.01 <= extraout_s3)))) {
+      FUN_41b56d90(param_4,auStack_68,auStack_48);
+      iVar1 = FUN_41b8f6ac(param_1,param_2,param_3,auStack_68,param_5 + 1);
+      if ((iVar1 == 0) &&
+         (iVar1 = FUN_41b8f6ac(param_1,param_2,param_3,auStack_48,param_5 + 1), iVar1 == 0)) {
+        return 0;
+      }
+    }
+    uVar2 = 1;
+  }
+  return uVar2;
+}

@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见将 0xffffffc8 写入 param_1 偏移 4 处的操作。
+// 名称：IPC_MwCallBk_AddTranCtlFunc_Handler
+// 地址：0x174e4
+// 组件：libpregine.so
+// 反编译器：Ghidra 12.2
+
+undefined4 IPC_MwCallBk_AddTranCtlFunc_Handler(int param_1)
+
+{
+  if (*(code **)(param_1 + 0x14) == (code *)0x0) {
+    *(undefined4 *)(param_1 + 4) = 0xffffffc8;
+    return 0;
+  }
+  (**(code **)(param_1 + 0x14))(*(undefined4 *)(param_1 + 0x18));
+  *(undefined4 *)(param_1 + 4) = 0;
+  return 0;
+}

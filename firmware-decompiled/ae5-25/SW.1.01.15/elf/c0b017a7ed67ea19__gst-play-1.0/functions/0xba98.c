@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 gst_uri_has_protocol、g_strdup 的调用。
+// 名称：FUN_0000ba98
+// 地址：0xba98
+// 组件：gst-play-1.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0000ba98(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 local_c;
+
+  iVar1 = gst_uri_has_protocol(param_2,&DAT_0000fda0);
+  if (iVar1 == 0) {
+    iVar1 = gst_uri_has_protocol(param_2,"pushfile");
+    if (iVar1 == 0) {
+      local_c = g_strdup(param_2);
+    }
+    else {
+      local_c = g_filename_from_uri(param_2 + 4,0,0,param_2 + 4,param_2,param_1);
+    }
+  }
+  else {
+    local_c = g_filename_from_uri(param_2,0,0,iVar1,param_2,param_1);
+  }
+  return local_c;
+}

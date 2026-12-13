@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x30 处的操作。
+// 名称：FUN_0015c1e0
+// 地址：0x15c1e0
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void FUN_0015c1e0(int param_1,int param_2)
+
+{
+  int iVar1;
+  bool bVar2;
+
+  iVar1 = __stack_chk_guard;
+  if ((((*(byte *)(param_1 + 0xe) & 0xfd) == 5) && (*(int *)(param_1 + 0x28) == 0)) &&
+     (param_2 == 0 && *(short *)(param_1 + 0x30) == 0x202)) {
+    if (*(int *)(param_1 + 0x24) != 0) {
+      FUN_0015c190();
+    }
+    bVar2 = false;
+    *(undefined1 *)(param_1 + 0x30) = 0;
+  }
+  else {
+    *(char *)(param_1 + 0x30) = (char)param_2;
+    bVar2 = param_2 == 3;
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(bVar2);
+  }
+  return;
+}

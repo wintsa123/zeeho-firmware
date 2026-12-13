@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 android::String8::String8、String8 的调用。
+// 名称：FUN_0001f270
+// 地址：0x1f270
+// 组件：resourcemanager
+// 反编译器：Ghidra 12.2
+
+void FUN_0001f270(int param_1,int *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iStack_28;
+  int *local_24;
+  undefined4 uStack_20;
+
+  iVar2 = *(int *)(param_1 + 0x4c);
+  iStack_28 = param_1;
+  local_24 = param_2;
+  uStack_20 = param_3;
+  for (iVar1 = 0; iVar1 != iVar2; iVar1 = iVar1 + 1) {
+    android::String8::String8
+              ((String8 *)&iStack_28,(String8 *)(*(int *)(param_1 + 0x48) + iVar1 * 4));
+    FUN_0001f028(&local_24,param_1,&iStack_28);
+    (**(code **)(*local_24 + 0x20))(local_24,param_1 + 4,param_2);
+    FUN_0001f128(&local_24);
+    android::String8::~String8((String8 *)&iStack_28);
+  }
+  return;
+}

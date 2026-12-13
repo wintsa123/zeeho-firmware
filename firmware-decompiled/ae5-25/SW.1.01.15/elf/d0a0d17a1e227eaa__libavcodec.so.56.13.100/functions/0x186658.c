@@ -1,0 +1,42 @@
+// 功能：功能未能确认；函数体调用了 FUN_0017afc4、FUN_001863e4。
+// 名称：FUN_00186658
+// 地址：0x186658
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_00186658(int *param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  uint local_4c;
+  uint local_48;
+  uint uStack_44;
+  uint local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 uStack_2c;
+  undefined4 local_28;
+  undefined4 local_24;
+
+  FUN_0017afc4(&local_4c,param_2 + param_3,4,param_3);
+  iVar2 = param_3 * -2 + 2;
+  iVar1 = param_2 + iVar2;
+  iVar3 = iVar1 + param_3 * 2;
+  local_3c = *(undefined4 *)(param_2 + iVar2);
+  iVar2 = iVar3 + param_3 * 2;
+  local_38 = *(undefined4 *)(iVar1 + param_3);
+  local_34 = *(undefined4 *)(iVar1 + param_3 * 2);
+  local_28 = *(undefined4 *)(iVar2 + param_3);
+  local_24 = *(undefined4 *)(iVar2 + param_3 * 2);
+  uStack_2c = *(undefined4 *)(iVar3 + param_3 * 2);
+  local_30 = *(undefined4 *)(iVar3 + param_3);
+  FUN_001863e4(&uStack_44,&local_34,4);
+  *param_1 = (local_4c | uStack_44) - ((local_4c ^ uStack_44) >> 1 & 0x7fff7fff);
+  *(uint *)((int)param_1 + param_3) =
+       (local_48 | local_40) - ((local_48 ^ local_40) >> 1 & 0x7fff7fff);
+  return;
+}

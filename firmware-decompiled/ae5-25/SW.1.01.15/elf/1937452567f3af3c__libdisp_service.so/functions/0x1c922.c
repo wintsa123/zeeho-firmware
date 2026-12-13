@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 名称：Set_TVD_Brightness
+// 地址：0x1c922
+// 组件：libdisp_service.so
+// 反编译器：Ghidra 12.2
+
+/* BpDispControl::Set_TVD_Brightness(unsigned char) */
+
+undefined4 __thiscall BpDispControl::Set_TVD_Brightness(BpDispControl *this,uchar param_1)
+
+{
+  undefined4 uVar1;
+  uchar local_71;
+  Parcel aPStack_70 [48];
+  Parcel aPStack_40 [48];
+
+  local_71 = param_1;
+  android::Parcel::Parcel(aPStack_70);
+  android::Parcel::Parcel(aPStack_40);
+  dispctrl::IDispControl::getInterfaceDescriptor();
+  android::Parcel::writeInterfaceToken((String16 *)aPStack_70);
+  android::Parcel::write(aPStack_70,(uint)&local_71);
+  (**(code **)(**(int **)(this + 8) + 0x14))(*(int **)(this + 8),0x27,aPStack_70,aPStack_40,0);
+  uVar1 = android::Parcel::readInt32();
+  android::Parcel::~Parcel(aPStack_40);
+  android::Parcel::~Parcel(aPStack_70);
+  return uVar1;
+}

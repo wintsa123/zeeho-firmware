@@ -1,0 +1,15 @@
+// 功能：取得对象地址。
+// 名称：__addressof<Aws::S3::Model::TargetGrant>
+// 地址：0x2f7a80
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* Aws::S3::Model::TargetGrant*
+   std::__addressof<Aws::S3::Model::TargetGrant>(Aws::S3::Model::TargetGrant&) */
+
+TargetGrant * std::__addressof<Aws::S3::Model::TargetGrant>(TargetGrant *param_1)
+
+{
+  return param_1;
+}

@@ -1,0 +1,21 @@
+// 功能：功能未能确认；函数体调用了 FUN_00019d2c、FUN_0003cdc0。
+// 名称：FUN_00043ebc
+// 地址：0x43ebc
+// 组件：libcurl.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00043ebc(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar2 = *(int *)(param_1 + 0xc);
+  iVar1 = FUN_00019d2c(param_3);
+  if (iVar1 == 0) {
+    FUN_0003cdc0(param_1,iVar2 + 0x248,"AUTH %s",param_2);
+    return;
+  }
+  FUN_0003cdc0(param_1,iVar2 + 0x248,"AUTH %s %s",param_2,iVar1);
+  return;
+}

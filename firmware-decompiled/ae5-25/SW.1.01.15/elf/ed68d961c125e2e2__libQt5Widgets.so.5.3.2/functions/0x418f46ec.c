@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见调用方 QSplitter::moveSplitter。
+// 名称：FUN_418f46ec
+// 地址：0x418f46ec
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_418f46ec(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 uVar3;
+
+  iVar1 = FUN_418f6090(param_1 + 300);
+  if (param_2 < iVar1) {
+    puVar2 = (undefined4 *)FUN_418f609a(param_1 + 300,param_2);
+    uVar3 = FUN_418f4248(param_1,*puVar2);
+    return uVar3;
+  }
+  return 1;
+}

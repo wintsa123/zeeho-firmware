@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 std::string::string、DataMemoryBarrier 的调用。
+// 名称：__collate_transform<char>
+// 地址：0x262550
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x002625be) */
+/* void std::__facet_shims::__collate_transform<char>(std::integral_constant<bool, false>,
+   std::locale::facet const*, std::__facet_shims::__any_string&, char const*, char const*) */
+
+void std::__facet_shims::__collate_transform<char>
+               (undefined4 param_1,int *param_2,string *param_3,undefined4 param_4,
+               undefined4 param_5)
+
+{
+  allocator *paVar1;
+  bool bVar2;
+  int *piVar3;
+  int iVar4;
+  undefined4 uVar5;
+  int local_14;
+
+  (**(code **)(*param_2 + 0xc))((string *)&local_14,param_2,param_4,param_5);
+  if (*(code **)(param_3 + 0x18) != (code *)0x0) {
+    (**(code **)(param_3 + 0x18))(param_3);
+  }
+  std::string::string(param_3,(string *)&local_14);
+  paVar1 = (allocator *)(local_14 + -0xc);
+  uVar5 = *(undefined4 *)paVar1;
+  *(undefined4 *)(param_3 + 0x18) = 0x261ea5;
+  *(undefined4 *)(param_3 + 4) = uVar5;
+  if (paVar1 != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar3 = (int *)(local_14 + -4);
+    DataMemoryBarrier(0x1b);
+    do {
+      ExclusiveAccess(piVar3);
+      iVar4 = *piVar3;
+      bVar2 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar2);
+    *piVar3 = iVar4 + -1;
+    DataMemoryBarrier(0x1b);
+    if (iVar4 < 1) {
+      std::string::_Rep::_M_destroy(paVar1);
+    }
+  }
+  return;
+}

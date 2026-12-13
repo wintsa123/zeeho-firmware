@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 android::RefBase::weakref_type::attemptIncStrong 的调用。
+// 名称：promote
+// 地址：0x1fee4
+// 组件：libdevice_common.so.2.0.6
+// 反编译器：Ghidra 12.2
+
+/* android::wp<device::DeviceManagerNotifierItf>::promote() const */
+
+void android::wp<device::DeviceManagerNotifierItf>::promote(void)
+
+{
+  int *in_r0;
+  int iVar1;
+  int *in_r1;
+
+  *in_r0 = 0;
+  if ((*in_r1 != 0) &&
+     (iVar1 = android::RefBase::weakref_type::attemptIncStrong((void *)in_r1[1]), iVar1 != 0)) {
+    *in_r0 = *in_r1;
+  }
+  return;
+}

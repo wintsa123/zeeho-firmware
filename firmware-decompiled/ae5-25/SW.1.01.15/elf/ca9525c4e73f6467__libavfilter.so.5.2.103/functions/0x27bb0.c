@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：FUN_00027bb0
+// 地址：0x27bb0
+// 组件：libavfilter.so.5.2.103
+// 反编译器：Ghidra 12.2
+
+void FUN_00027bb0(uint *param_1,uint param_2,undefined8 *param_3,undefined8 *param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  undefined8 *puVar4;
+  uint uVar5;
+
+  uVar5 = param_1[3];
+  if (param_2 != 0) {
+    uVar1 = param_1[1];
+    do {
+      while (uVar3 = *param_1, uVar1 < uVar3) {
+        uVar2 = uVar3 - uVar1;
+        if (param_2 <= uVar3 - uVar1) {
+          uVar2 = param_2;
+        }
+        param_2 = param_2 - uVar2;
+        memcpy((void *)(uVar5 + uVar1 * 8),param_3,uVar2 * 8);
+        memset(param_4,0,uVar2 * 8);
+        param_4 = param_4 + uVar2;
+        uVar1 = param_1[1] + uVar2;
+        param_1[1] = uVar1;
+        param_3 = param_3 + uVar2;
+        if (param_2 == 0) {
+          return;
+        }
+      }
+      param_2 = param_2 - 1;
+      uVar2 = param_1[2] + 1;
+      puVar4 = (undefined8 *)(uVar5 + param_1[2] * 8);
+      if (uVar3 <= uVar2) {
+        uVar2 = 0;
+      }
+      *param_4 = *puVar4;
+      param_4 = param_4 + 1;
+      *puVar4 = *param_3;
+      param_1[2] = uVar2;
+      param_3 = param_3 + 1;
+    } while (param_2 != 0);
+  }
+  return;
+}

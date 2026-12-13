@@ -1,0 +1,109 @@
+// 功能：功能未能确认；可见对 Aws::Config::ProfilePropertyAccessFunctions_const、lambda 的调用。
+// 名称：__find_if<Aws::Config::ProfilePropertyAccessFunctions_const*,__gnu_cxx::__ops::_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>>
+// 地址：0x3cd17c
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* Aws::Config::ProfilePropertyAccessFunctions const*
+   std::__find_if<Aws::Config::ProfilePropertyAccessFunctions const*,
+   __gnu_cxx::__ops::_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,
+   10u>(Aws::Config::ProfilePropertyAccessFunctions const (&) [10u], std::__cxx11::string
+   const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions const&)#1}>
+   >(Aws::Config::ProfilePropertyAccessFunctions const*, Aws::Config::ProfilePropertyAccessFunctions
+   const*,
+   __gnu_cxx::__ops::_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,
+   10u>(Aws::Config::ProfilePropertyAccessFunctions const (&) [10u], std::__cxx11::string
+   const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions const&)#1}>,
+   std::random_access_iterator_tag) */
+
+ProfilePropertyAccessFunctions *
+std::
+__find_if<Aws::Config::ProfilePropertyAccessFunctions_const*,__gnu_cxx::__ops::_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::_lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)_1_>>
+          (ProfilePropertyAccessFunctions *param_1,ProfilePropertyAccessFunctions *param_2,
+          undefined4 param_3)
+
+{
+  bool bVar1;
+  int iVar2;
+  undefined4 local_1c;
+  ProfilePropertyAccessFunctions *local_18;
+  ProfilePropertyAccessFunctions *local_14;
+  int local_c;
+
+  local_1c = param_3;
+  local_18 = param_2;
+  local_14 = param_1;
+  for (local_c = ((int)param_2 - (int)param_1 >> 2) * 0x38e38e39 >> 2; 0 < local_c;
+      local_c = local_c + -1) {
+    bVar1 = __gnu_cxx::__ops::
+            _Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>
+            ::operator()((_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::_lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)_1_>
+                          *)&local_1c,local_14);
+    if (bVar1) {
+      return local_14;
+    }
+    local_14 = local_14 + 0x24;
+    bVar1 = __gnu_cxx::__ops::
+            _Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>
+            ::operator()((_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::_lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)_1_>
+                          *)&local_1c,local_14);
+    if (bVar1) {
+      return local_14;
+    }
+    local_14 = local_14 + 0x24;
+    bVar1 = __gnu_cxx::__ops::
+            _Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>
+            ::operator()((_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::_lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)_1_>
+                          *)&local_1c,local_14);
+    if (bVar1) {
+      return local_14;
+    }
+    local_14 = local_14 + 0x24;
+    bVar1 = __gnu_cxx::__ops::
+            _Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>
+            ::operator()((_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::_lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)_1_>
+                          *)&local_1c,local_14);
+    if (bVar1) {
+      return local_14;
+    }
+    local_14 = local_14 + 0x24;
+  }
+  iVar2 = ((int)local_18 - (int)local_14 >> 2) * 0x38e38e39;
+  if (iVar2 == 3) {
+    bVar1 = __gnu_cxx::__ops::
+            _Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>
+            ::operator()((_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::_lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)_1_>
+                          *)&local_1c,local_14);
+    if (bVar1) {
+      return local_14;
+    }
+    local_14 = local_14 + 0x24;
+  }
+  else {
+    if (3 < iVar2) {
+      return local_18;
+    }
+    if (iVar2 == 1) goto LAB_003cd272;
+    if (iVar2 != 2) {
+      return local_18;
+    }
+  }
+  bVar1 = __gnu_cxx::__ops::
+          _Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>
+          ::operator()((_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::_lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)_1_>
+                        *)&local_1c,local_14);
+  if (bVar1) {
+    return local_14;
+  }
+  local_14 = local_14 + 0x24;
+LAB_003cd272:
+  bVar1 = __gnu_cxx::__ops::
+          _Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>
+          ::operator()((_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::_lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)_1_>
+                        *)&local_1c,local_14);
+  if (bVar1) {
+    return local_14;
+  }
+  return local_18;
+}

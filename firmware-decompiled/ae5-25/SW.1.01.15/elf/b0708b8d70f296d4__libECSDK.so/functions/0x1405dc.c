@@ -1,0 +1,68 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 名称：_M_clear
+// 地址：0x1405dc
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x0014062a) */
+/* WARNING: Removing unreachable block (ram,0x00140636) */
+/* std::__cxx11::_List_base<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,
+   std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult> > >::_M_clear() */
+
+void __thiscall
+std::__cxx11::
+_List_base<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>>
+::_M_clear(_List_base<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>>
+           *this)
+
+{
+  bool bVar1;
+  _List_base<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>>
+  *p_Var2;
+  int iVar3;
+  int *piVar4;
+  int *piVar5;
+  _List_base<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>>
+  *p_Var6;
+
+  p_Var2 = *(_List_base<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>>
+             **)this;
+  do {
+    while( true ) {
+      if (p_Var2 == this) {
+        return;
+      }
+      piVar5 = *(int **)(p_Var2 + 0xc);
+      p_Var6 = *(_List_base<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>>
+                 **)p_Var2;
+      if (piVar5 != (int *)0x0) break;
+LAB_0014060c:
+      operator_delete(p_Var2);
+      p_Var2 = p_Var6;
+    }
+    piVar4 = piVar5 + 1;
+    DataMemoryBarrier(0x1b);
+    do {
+      ExclusiveAccess(piVar4);
+      iVar3 = *piVar4;
+      bVar1 = (bool)hasExclusiveAccess(piVar4);
+    } while (!bVar1);
+    *piVar4 = iVar3 + -1;
+    DataMemoryBarrier(0x1b);
+    if (iVar3 != 1) goto LAB_0014060c;
+    (**(code **)(*piVar5 + 8))(piVar5);
+    DataMemoryBarrier(0x1b);
+    piVar4 = piVar5 + 2;
+    do {
+      ExclusiveAccess(piVar4);
+      iVar3 = *piVar4;
+      bVar1 = (bool)hasExclusiveAccess(piVar4);
+    } while (!bVar1);
+    *piVar4 = iVar3 + -1;
+    DataMemoryBarrier(0x1b);
+    if (iVar3 != 1) goto LAB_0014060c;
+    (**(code **)(*piVar5 + 0xc))(piVar5);
+    operator_delete(p_Var2);
+    p_Var2 = p_Var6;
+  } while( true );
+}

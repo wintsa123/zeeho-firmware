@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 dm_acl_callback_closed、CsrPmemFree 的调用。
+// 名称：dm_acl_init
+// 地址：0x2642fc
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void dm_acl_init(void)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar3 = __stack_chk_guard;
+  while (iVar2 = __stack_chk_guard, piVar1 = p_acl_list, p_acl_list != (int *)0x0) {
+    *(undefined2 *)(p_acl_list + 7) = 0;
+    p_acl_list = (int *)*p_acl_list;
+    dm_acl_callback_closed(piVar1,0x16);
+    CsrPmemFree(piVar1);
+  }
+  if (iVar3 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  while (DAT_0047f39c != (int *)0x0) {
+    iVar3 = *DAT_0047f39c;
+    CsrPmemFree();
+    DAT_0047f39c = (int *)iVar3;
+  }
+  if (iVar2 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}

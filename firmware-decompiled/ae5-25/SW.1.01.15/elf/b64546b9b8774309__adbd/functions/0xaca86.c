@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 sigaction、__sysv_signal 的调用。
+// 名称：FUN_000aca86
+// 地址：0xaca86
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+void FUN_000aca86(void)
+
+{
+  _union_1051 local_98 [35];
+  int local_c;
+
+  memset(local_98,0,0x8c);
+  local_98[0].sa_handler = (__sighandler_t)&LAB_000acb62_1;
+  for (local_c = 1; local_c < 0x20; local_c = local_c + 1) {
+    if (((local_c != 10) && (local_c != 0xc)) && (local_c != 9)) {
+      sigaction(local_c,(sigaction *)local_98,(sigaction *)(local_c * 0x8c + 0xe52cc));
+    }
+  }
+  __sysv_signal(0x1c,(__sighandler_t)0x0);
+  return;
+}

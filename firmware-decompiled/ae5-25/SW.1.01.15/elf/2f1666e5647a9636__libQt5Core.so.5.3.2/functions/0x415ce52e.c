@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 QListData::detach_grow 的调用。
+// 名称：FUN_415ce52e
+// 地址：0x415ce52e
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_415ce52e(QListData *param_1,int param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  QListData *pQVar5;
+  int local_1c;
+  int iStack_18;
+
+  iVar4 = *(int *)param_1 + 0x10 + *(int *)(*(int *)param_1 + 8) * 4;
+  pQVar5 = param_1;
+  local_1c = param_2;
+  iStack_18 = param_3;
+  uVar1 = QListData::detach_grow(param_1,&local_1c,param_3);
+  iVar3 = *(int *)param_1 + 0x10;
+  iVar2 = *(int *)(*(int *)param_1 + 8);
+  FUN_415ce4be(param_1,iVar3 + iVar2 * 4,iVar3 + (local_1c + iVar2) * 4,iVar4,pQVar5);
+  iVar2 = *(int *)param_1;
+  FUN_415ce4be(param_1,iVar2 + 0x10 + (param_3 + local_1c + *(int *)(iVar2 + 8)) * 4,
+               iVar2 + 0x10 + *(int *)(iVar2 + 0xc) * 4,iVar4 + local_1c * 4);
+  iVar2 = FUN_414d5546(uVar1);
+  if (iVar2 == 0) {
+    FUN_415cdc70(uVar1);
+  }
+  return *(int *)param_1 + 0x10 + (local_1c + *(int *)(*(int *)param_1 + 8)) * 4;
+}

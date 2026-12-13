@@ -1,0 +1,61 @@
+// 功能：功能未能确认；检查 uVar8 与掩码 0xffff 按位与的结果是否为零。
+// 名称：FUN_001bc704
+// 地址：0x1bc704
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+uint FUN_001bc704(int param_1)
+
+{
+  byte bVar1;
+  sbyte sVar2;
+  byte bVar3;
+  byte bVar4;
+  uint uVar5;
+  uint uVar6;
+  byte *pbVar7;
+  uint uVar8;
+  int iVar9;
+  uint uVar10;
+  uint uVar11;
+  byte *pbVar12;
+  bool bVar13;
+
+  pbVar7 = *(byte **)(param_1 + 0x88);
+  uVar5 = *(uint *)(pbVar7 + 0xe4) -
+          (uint)(byte)(&DAT_00a5c4c0)[(uint)*pbVar7 + (*(uint *)(pbVar7 + 0xe4) & 0xc0) * 2];
+  uVar11 = uVar5 * 0x20000;
+  iVar9 = uVar11 - *(int *)(pbVar7 + 0xe0);
+  uVar10 = iVar9 >> 0x1f;
+  uVar8 = *pbVar7 ^ uVar10;
+  uVar6 = (uint)(byte)(&DAT_00a5c4c0)[(uint)*pbVar7 + (*(uint *)(pbVar7 + 0xe4) & 0xc0) * 2];
+  if (-1 < iVar9) {
+    uVar6 = uVar5;
+  }
+  iVar9 = *(int *)(pbVar7 + 0xe0) - (uVar11 & uVar10);
+  *(uint *)(pbVar7 + 0xe4) = uVar6;
+  uVar5 = uVar8 & 1;
+  *(int *)(pbVar7 + 0xe0) = iVar9;
+  *pbVar7 = (&DAT_00a5c740)[uVar8];
+  sVar2 = (&DAT_00a5c2c0)[uVar6];
+  uVar8 = iVar9 << sVar2;
+  *(uint *)(pbVar7 + 0xe0) = uVar8;
+  *(uint *)(pbVar7 + 0xe4) = uVar6 << sVar2;
+  if ((uVar8 & 0xffff) != 0) {
+    return uVar5;
+  }
+  pbVar12 = *(byte **)(pbVar7 + 0xf0);
+  bVar1 = pbVar12[1];
+  bVar4 = *pbVar12;
+  bVar13 = pbVar12 < *(byte **)(pbVar7 + 0xf4);
+  bVar3 = (&DAT_00a5c2c0)[(int)(uVar8 - 1 ^ uVar8) >> 0xf];
+  if (bVar13) {
+    pbVar12 = pbVar12 + 2;
+  }
+  if (bVar13) {
+    *(byte **)(pbVar7 + 0xf0) = pbVar12;
+  }
+  *(uint *)(pbVar7 + 0xe0) =
+       uVar8 + ((uint)bVar1 * 2 + (uint)bVar4 * 0x200 + -0xffff << (7 - bVar3 & 0xff));
+  return uVar5;
+}

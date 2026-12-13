@@ -1,0 +1,15 @@
+// 功能：通过过程链接表转发对 __gnu_cxx::__ops::_Iter_pred::_Iter_pred 的调用。
+// 名称：_Iter_pred
+// 地址：0x30db48
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+__gnu_cxx::__ops::
+_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>
+::_Iter_pred(void)
+
+{
+  _Iter_pred();
+  return;
+}

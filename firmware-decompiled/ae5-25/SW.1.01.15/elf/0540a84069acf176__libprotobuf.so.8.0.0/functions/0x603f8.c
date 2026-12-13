@@ -1,0 +1,57 @@
+// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 名称：FindEnumTypeByName
+// 地址：0x603f8
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::FileDescriptor::FindEnumTypeByName(std::__cxx11::string const&) const */
+
+undefined4 __thiscall
+google::protobuf::FileDescriptor::FindEnumTypeByName(FileDescriptor *this,string *param_1)
+
+{
+  uint uVar1;
+  int *piVar2;
+  byte *pbVar3;
+  undefined4 extraout_r1;
+  undefined4 uVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  FileDescriptor *local_18;
+  byte *local_14;
+
+  local_14 = *(byte **)param_1;
+  iVar7 = *(int *)(this + 0x48);
+  iVar6 = (int)this * 0xffff;
+  uVar1 = (uint)*local_14;
+  if (uVar1 != 0) {
+    iVar5 = 0;
+    pbVar3 = local_14;
+    do {
+      iVar5 = iVar5 * 5 + uVar1;
+      pbVar3 = pbVar3 + 1;
+      uVar1 = (uint)*pbVar3;
+    } while (uVar1 != 0);
+    iVar6 = iVar6 + iVar5;
+  }
+  local_18 = this;
+  __aeabi_uidivmod(iVar6,*(undefined4 *)(iVar7 + 4));
+  piVar2 = (int *)FUN_0005eeb4(iVar7,extraout_r1,&local_18,iVar6);
+  if ((piVar2 == (int *)0x0) || (iVar6 = *piVar2, iVar6 == 0)) {
+    uVar4 = DAT_000c1364;
+    iVar7 = DAT_000c1360;
+  }
+  else {
+    iVar7 = *(int *)(iVar6 + 0xc);
+    uVar4 = *(undefined4 *)(iVar6 + 0x10);
+  }
+  if (iVar7 == 3) {
+    return uVar4;
+  }
+  uVar4 = DAT_000c1364;
+  if (DAT_000c1360 == 0) {
+    uVar4 = 0;
+  }
+  return uVar4;
+}

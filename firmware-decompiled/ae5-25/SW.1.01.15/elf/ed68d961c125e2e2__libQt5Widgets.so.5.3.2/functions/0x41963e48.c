@@ -1,0 +1,21 @@
+// 功能：构造 QGraphicsLinearLayout 对象。
+// 名称：QGraphicsLinearLayout
+// 地址：0x41963e48
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QGraphicsLinearLayout::QGraphicsLinearLayout(QGraphicsLayoutItem*) */
+
+QGraphicsLinearLayout * __thiscall
+QGraphicsLinearLayout::QGraphicsLinearLayout
+          (QGraphicsLinearLayout *this,QGraphicsLayoutItem *param_1)
+
+{
+  QGraphicsLayoutPrivate *pQVar1;
+
+  pQVar1 = operator_new(0x164);
+  FUN_419642cc(pQVar1,1);
+  QGraphicsLayout::QGraphicsLayout((QGraphicsLayout *)this,pQVar1,param_1);
+  *(undefined ***)this = &PTR__QGraphicsLinearLayout_41a2f130;
+  return this;
+}

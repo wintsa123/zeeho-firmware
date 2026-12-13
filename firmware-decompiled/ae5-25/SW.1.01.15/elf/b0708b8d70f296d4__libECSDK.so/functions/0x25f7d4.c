@@ -1,0 +1,17 @@
+// 功能：通过表中偏移 0x10 处的函数指针转发调用。
+// 名称：__messages_close<char>
+// 地址：0x25f7d4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* void std::__facet_shims::__messages_close<char>(std::integral_constant<bool, true>,
+   std::locale::facet const*, int) */
+
+void std::__facet_shims::__messages_close<char>(undefined4 param_1,int *param_2,undefined4 param_3)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0025f7dc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*param_2 + 0x10))(param_2,param_3);
+  return;
+}

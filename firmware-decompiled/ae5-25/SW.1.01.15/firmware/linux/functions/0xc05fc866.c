@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 sg_next 的调用。
+// 名称：sp_aes_gcm_is_zc_valid
+// 地址：0xc05fc866
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+undefined4 sp_aes_gcm_is_zc_valid(int param_1)
+
+{
+  undefined4 uVar1;
+  int iStack_10;
+  int iStack_c;
+
+  if (*(uint *)(param_1 + 0x1c) < 0x10) {
+    uVar1 = 0;
+  }
+  else {
+    if (*(int *)(param_1 + 0x18) == 0) {
+      iStack_c = *(int *)(param_1 + 0x24);
+      iStack_10 = *(int *)(param_1 + 0x28);
+    }
+    else {
+      iStack_c = sg_next(*(undefined4 *)(param_1 + 0x24));
+      iStack_10 = sg_next(*(undefined4 *)(param_1 + 0x28));
+    }
+    if ((iStack_c == 0) || ((*(uint *)(iStack_c + 4) & 0x1f) != 0)) {
+      uVar1 = 0;
+    }
+    else if ((iStack_10 == 0) || ((*(uint *)(iStack_10 + 4) & 0x1f) != 0)) {
+      uVar1 = 0;
+    }
+    else {
+      uVar1 = 1;
+    }
+  }
+  return uVar1;
+}

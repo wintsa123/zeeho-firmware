@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 rtw_hal_write_bbreg、printk 的调用。
+// 名称：odm_set_bb_reg
+// 地址：0xcd880
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void odm_set_bb_reg(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = param_4;
+  rtw_hal_write_bbreg(*param_1);
+  if (*(char *)(param_1 + 0x4ac) != '\0') {
+    printk("BB:addr=0x%x, mask=0x%x, data=0x%x\n",param_2,param_3,param_4,uVar1);
+  }
+  return;
+}

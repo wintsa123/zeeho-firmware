@@ -1,0 +1,17 @@
+// 功能：功能未能确认。
+// 名称：FUN_0003cfcc
+// 地址：0x3cfcc
+// 组件：mdnsd
+// 反编译器：Ghidra 12.2
+
+int FUN_0003cfcc(int param_1)
+
+{
+  int iVar1;
+
+  iVar1 = *(int *)(param_1 + 4);
+  if (iVar1 != 0) {
+    iVar1 = iVar1 + param_1;
+  }
+  return iVar1;
+}

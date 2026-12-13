@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 is_open、fdopen 的调用。
+// 名称：sys_open
+// 地址：0x29aa60
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__basic_file<char>::sys_open(int, std::_Ios_Openmode) */
+
+__basic_file<char> * __thiscall
+std::__basic_file<char>::sys_open(__basic_file<char> *this,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  FILE *__stream;
+  int __fd;
+  undefined8 uVar2;
+
+  uVar2 = FUN_0029a908(param_3);
+  __fd = (int)((ulonglong)uVar2 >> 0x20);
+  if (((char *)uVar2 != (char *)0x0) && (iVar1 = is_open(this), iVar1 == 0)) {
+    __stream = fdopen(__fd,(char *)uVar2);
+    *(FILE **)this = __stream;
+    if (__stream != (FILE *)0x0) {
+      this[4] = (__basic_file<char>)0x1;
+      if (__fd == 0) {
+        setvbuf(__stream,(char *)0x0,2,0);
+        return this;
+      }
+      return this;
+    }
+  }
+  return (__basic_file<char> *)0x0;
+}

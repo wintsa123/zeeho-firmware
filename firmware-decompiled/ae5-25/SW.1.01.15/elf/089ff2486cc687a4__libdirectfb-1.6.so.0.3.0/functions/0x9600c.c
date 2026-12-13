@@ -1,0 +1,46 @@
+// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 名称：FUN_0009600c
+// 地址：0x9600c
+// 组件：libdirectfb-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+void FUN_0009600c(int param_1)
+
+{
+  void *pvVar1;
+  void *pvVar2;
+  size_t sVar3;
+
+  pvVar2 = *(void **)(param_1 + 0xe4);
+  pvVar1 = *(void **)(param_1 + 0xd8);
+  sVar3 = *(size_t *)(param_1 + 0x80);
+  if (((pvVar2 < pvVar1) && ((void *)((int)pvVar2 + sVar3) < pvVar1)) ||
+     ((void *)((int)pvVar1 + sVar3) < pvVar2)) {
+    (*direct_memcpy)();
+  }
+  else {
+    memmove(pvVar1,pvVar2,sVar3);
+  }
+  pvVar1 = *(void **)(param_1 + 0xdc);
+  pvVar2 = *(void **)(param_1 + 0xe8);
+  sVar3 = *(size_t *)(param_1 + 0x80);
+  if (((pvVar2 < pvVar1) && ((void *)((int)pvVar2 + sVar3) < pvVar1)) ||
+     ((void *)((int)pvVar1 + sVar3) < pvVar2)) {
+    (*direct_memcpy)();
+  }
+  else {
+    memmove(pvVar1,pvVar2,sVar3);
+  }
+  pvVar1 = *(void **)(param_1 + 0xe0);
+  pvVar2 = *(void **)(param_1 + 0xec);
+  sVar3 = *(size_t *)(param_1 + 0x80);
+  if (((pvVar2 < pvVar1) && ((void *)((int)pvVar2 + sVar3) < pvVar1)) ||
+     ((void *)((int)pvVar1 + sVar3) < pvVar2)) {
+                    /* WARNING: Could not recover jumptable at 0x00096082. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*direct_memcpy)();
+    return;
+  }
+  memmove(pvVar1,pvVar2,sVar3);
+  return;
+}

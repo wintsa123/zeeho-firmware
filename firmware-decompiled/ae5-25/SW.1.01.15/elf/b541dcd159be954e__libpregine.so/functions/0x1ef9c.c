@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 名称：IPC_REQ_ExeSobj2PeCallBackFunc
+// 地址：0x1ef9c
+// 组件：libpregine.so
+// 反编译器：Ghidra 12.2
+
+undefined4
+IPC_REQ_ExeSobj2PeCallBackFunc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+
+  if (param_1 == 0) {
+    __android_log_print(6,"StreamObject","eCOS -> Linux IPC Arg is Null Ptr !\n",param_4,param_4);
+  }
+  iVar1 = *(int *)(param_1 + 0xc);
+  if (0x43 < iVar1 - 1U) {
+    __android_log_print(6,"StreamObject","CallBack Function is out of range.\n",iVar1 - 1U,param_4);
+    iVar1 = *(int *)(param_1 + 0xc);
+  }
+  (*(code *)(&IPC_SobjCallBk_FunTable)[iVar1])(param_1);
+  return 0;
+}

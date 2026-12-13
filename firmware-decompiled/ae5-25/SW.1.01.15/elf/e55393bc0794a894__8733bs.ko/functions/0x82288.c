@@ -1,0 +1,48 @@
+// 功能：功能未能确认；可见对 printk、rtw_cfgvendor_attach 的调用。
+// 名称：rtw_wiphy_register
+// 地址：0x82288
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+int rtw_wiphy_register(int param_1)
+
+{
+  code *pcVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 local_14 [2];
+
+  if (3 < rtw_drv_log_level) {
+    iVar2 = *(int *)(param_1 + 0x104);
+    if (iVar2 == 0) {
+      iVar2 = *(int *)(param_1 + 0xe0);
+    }
+    printk("%s%sRTW: %s(%s)\n",&_LC1,&_LC1,"rtw_wiphy_register",iVar2);
+  }
+  rtw_cfgvendor_attach(param_1);
+  iVar2 = wiphy_register(param_1);
+  if (iVar2 == 0) {
+    if (param_1 == 0) {
+                    /* WARNING: Does not return */
+      pcVar1 = (code *)software_udf(2,0x82342);
+      (*pcVar1)();
+    }
+    rtw_chset_hook_os_channels(*(int *)(param_1 + 0x260) + 0x668);
+    iVar3 = rtw_get_chplan_cmd(*(undefined4 *)(*(int *)(param_1 + 0x260) + 0xf8),1,local_14);
+    if (iVar3 == 1) {
+      rtw_regd_change_complete_sync(param_1,local_14[0],1);
+    }
+    else {
+      warn_slowpath_null("../sdk/wifi/drivers/rtl8733bs/os_dep/linux/ioctl_cfg80211.c",0x2b05);
+    }
+  }
+  else if (3 < rtw_drv_log_level) {
+    iVar3 = *(int *)(param_1 + 0x104);
+    if (iVar3 == 0) {
+      iVar3 = *(int *)(param_1 + 0xe0);
+    }
+    printk("%s%sRTW: %s(%s) wiphy_register() return %d\n",&_LC1,&_LC1,"rtw_wiphy_register",iVar3,
+           iVar2);
+  }
+  return iVar2;
+}

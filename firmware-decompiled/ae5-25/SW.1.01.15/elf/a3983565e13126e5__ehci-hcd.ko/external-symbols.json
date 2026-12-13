@@ -1,0 +1,902 @@
+[
+  {
+    "address": "0x1b004",
+    "name": "usb_for_each_dev",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_for_each_dev",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b008",
+    "name": "dma_pool_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dma_pool_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b010",
+    "name": "usb_hcd_resume_root_hub",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_hcd_resume_root_hub",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b014",
+    "name": "_clear_bit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_clear_bit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b018",
+    "name": "usb_hcd_unlink_urb_from_ep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_hcd_unlink_urb_from_ep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b01c",
+    "name": "usb_hcd_start_port_resume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_hcd_start_port_resume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b020",
+    "name": "platform_driver_unregister",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::platform_driver_unregister",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b024",
+    "name": "usb_hc_died",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_hc_died",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b02c",
+    "name": "platform_get_irq",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::platform_get_irq",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b030",
+    "name": "ctrl_rx_squelch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ctrl_rx_squelch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b034",
+    "name": "complete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::complete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b038",
+    "name": "_set_bit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_set_bit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b040",
+    "name": "dev_warn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dev_warn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b044",
+    "name": "finish_wait",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::finish_wait",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b04c",
+    "name": "usb_switch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_switch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b050",
+    "name": "scnprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::scnprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b054",
+    "name": "up",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::up",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b058",
+    "name": "iounmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::iounmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b05c",
+    "name": "hrtimer_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::hrtimer_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b060",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b064",
+    "name": "kstrtouint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::kstrtouint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b068",
+    "name": "kfree",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::kfree",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b06c",
+    "name": "enable_irq",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::enable_irq",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b070",
+    "name": "warn_slowpath_fmt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::warn_slowpath_fmt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b074",
+    "name": "usb_disabled",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_disabled",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b078",
+    "name": "gpio_set_first",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gpio_set_first",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b07c",
+    "name": "prepare_to_wait_event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::prepare_to_wait_event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b080",
+    "name": "kthread_should_stop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::kthread_should_stop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b084",
+    "name": "__wake_up",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__wake_up",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b088",
+    "name": "msleep_interruptible",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::msleep_interruptible",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b08c",
+    "name": "__release_region",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__release_region",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b090",
+    "name": "wake_up_process",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::wake_up_process",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b094",
+    "name": "dma_pool_alloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dma_pool_alloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b098",
+    "name": "schedule",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::schedule",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0a0",
+    "name": "usleep_range",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usleep_range",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0a8",
+    "name": "kmem_cache_alloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::kmem_cache_alloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0ac",
+    "name": "_dev_info",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_dev_info",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0b4",
+    "name": "usb_psu_handle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_psu_handle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0b8",
+    "name": "usb_hcd_check_unlink_urb",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_hcd_check_unlink_urb",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0bc",
+    "name": "usb_unregister_notify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_unregister_notify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0c0",
+    "name": "device_create_file",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::device_create_file",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0c8",
+    "name": "synchronize_irq",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::synchronize_irq",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0cc",
+    "name": "dma_alloc_from_coherent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dma_alloc_from_coherent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0d0",
+    "name": "kobject_uevent_env",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::kobject_uevent_env",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0d4",
+    "name": "init_wait_entry",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::init_wait_entry",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0d8",
+    "name": "__aeabi_idiv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_idiv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0dc",
+    "name": "down_write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::down_write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0e0",
+    "name": "up_write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::up_write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0e4",
+    "name": "usb_hcd_end_port_resume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_hcd_end_port_resume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0ec",
+    "name": "dma_release_from_coherent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dma_release_from_coherent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0f4",
+    "name": "dma_pool_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dma_pool_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b0fc",
+    "name": "mod_timer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::mod_timer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b100",
+    "name": "tasklet_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::tasklet_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b104",
+    "name": "reset_usb_powerx",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::reset_usb_powerx",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b108",
+    "name": "platform_get_resource",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::platform_get_resource",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b10c",
+    "name": "down",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::down",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b110",
+    "name": "usb_calc_bus_time",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_calc_bus_time",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b114",
+    "name": "warn_slowpath_null",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::warn_slowpath_null",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b11c",
+    "name": "gpio_set_oe",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gpio_set_oe",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b124",
+    "name": "__tasklet_schedule",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__tasklet_schedule",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b128",
+    "name": "ioremap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ioremap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b12c",
+    "name": "sscanf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sscanf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b130",
+    "name": "printk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::printk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b134",
+    "name": "dev_err",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dev_err",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b138",
+    "name": "usb_hcd_link_urb_to_ep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_hcd_link_urb_to_ep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b13c",
+    "name": "gpio_set_out",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gpio_set_out",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b140",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b144",
+    "name": "hrtimer_start_range_ns",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::hrtimer_start_range_ns",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b148",
+    "name": "__memzero",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__memzero",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b14c",
+    "name": "__aeabi_uidiv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_uidiv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b150",
+    "name": "gpio_set_master",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gpio_set_master",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b154",
+    "name": "__init_waitqueue_head",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__init_waitqueue_head",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b15c",
+    "name": "usb_put_hcd",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_put_hcd",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b160",
+    "name": "usb_hub_clear_tt_buffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_hub_clear_tt_buffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b168",
+    "name": "__platform_driver_register",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__platform_driver_register",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b16c",
+    "name": "kthread_create_on_node",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::kthread_create_on_node",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b170",
+    "name": "sprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b174",
+    "name": "dma_pool_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dma_pool_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b178",
+    "name": "usb_hcd_giveback_urb",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_hcd_giveback_urb",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b184",
+    "name": "sg_next",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sg_next",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b188",
+    "name": "ktime_get",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ktime_get",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b18c",
+    "name": "_find_next_bit_le",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_find_next_bit_le",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b190",
+    "name": "__aeabi_uidivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_uidivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b194",
+    "name": "usb_hcd_poll_rh_status",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_hcd_poll_rh_status",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b198",
+    "name": "hrtimer_cancel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::hrtimer_cancel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b19c",
+    "name": "usb_create_hcd",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_create_hcd",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1a4",
+    "name": "usb_register_notify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_register_notify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1a8",
+    "name": "schedule_timeout_uninterruptible",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::schedule_timeout_uninterruptible",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1ac",
+    "name": "usb_remove_hcd",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_remove_hcd",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1c0",
+    "name": "usb_add_hcd",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_add_hcd",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1c4",
+    "name": "__aeabi_idivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_idivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1c8",
+    "name": "msleep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::msleep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1cc",
+    "name": "ktime_get_with_offset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ktime_get_with_offset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1d0",
+    "name": "__kmalloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__kmalloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1d8",
+    "name": "detech_start",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::detech_start",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1dc",
+    "name": "__request_region",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__request_region",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1e0",
+    "name": "device_remove_file",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::device_remove_file",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1e4",
+    "name": "usb_root_hub_lost_power",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::usb_root_hub_lost_power",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1e8",
+    "name": "disable_irq",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::disable_irq",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1b1ec",
+    "name": "_find_first_bit_le",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_find_first_bit_le",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

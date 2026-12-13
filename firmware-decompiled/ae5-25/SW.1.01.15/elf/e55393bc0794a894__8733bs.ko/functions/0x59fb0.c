@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 printk、rtw_sctx_done_err 的调用。
+// 名称：rtw_free_xmitbuf
+// 地址：0x59fb0
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_free_xmitbuf(int param_1,int *param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+
+  if (param_2 == (int *)0x0) {
+    return 0;
+  }
+  if (param_2[9] != 0) {
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: %s pxmitbuf->sctx is not NULL\n",&_LC1,&_LC1,"rtw_free_xmitbuf");
+    }
+    rtw_sctx_done_err(param_2 + 9,4);
+  }
+  if ((short)param_2[6] != 2) {
+    if ((short)param_2[6] == 1) {
+      rtw_free_xmitbuf_ext(param_1,param_2);
+    }
+    else {
+      disableIRQinterrupts();
+      piVar2 = (int *)param_2[1];
+      iVar1 = *param_2;
+      *(int **)(iVar1 + 4) = piVar2;
+      *piVar2 = iVar1;
+      *param_2 = (int)param_2;
+      param_2[1] = (int)param_2;
+      rtw_list_insert_tail(param_2,param_1 + 0xb0);
+      *(int *)(param_1 + 200) = *(int *)(param_1 + 200) + 1;
+    }
+  }
+  return 1;
+}

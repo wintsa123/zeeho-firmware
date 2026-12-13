@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 __errno_location、errx 的调用。
+// 名称：FUN_0002d4dc
+// 地址：0x2d4dc
+// 组件：libblkid.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+void FUN_0002d4dc(char *param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  char *local_1c [2];
+
+  local_1c[0] = (char *)0x0;
+  piVar1 = __errno_location();
+  *piVar1 = 0;
+  if ((param_1 != (char *)0x0) && (*param_1 != '\0')) goto LAB_0002d508;
+  do {
+    while( true ) {
+      piVar1 = (int *)errx(DAT_0004f5a4,"%s: \'%s\'",param_2,param_1);
+LAB_0002d508:
+      strtol(param_1,local_1c,10);
+      if (*piVar1 == 0) break;
+      if (*piVar1 == 0x22) {
+                    /* WARNING: Subroutine does not return */
+        err(DAT_0004f5a4,"%s: \'%s\'",param_2,param_1);
+      }
+    }
+  } while ((local_1c[0] == param_1) || ((local_1c[0] != (char *)0x0 && (*local_1c[0] != '\0'))));
+  return;
+}

@@ -1,0 +1,53 @@
+// 功能：功能未能确认；根据 *param_2 分派处理分支。
+// 名称：FUN_0028e8e4
+// 地址：0x28e8e4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int * FUN_0028e8e4(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  undefined4 extraout_r2;
+
+  if (param_2 == (undefined4 *)0x0) {
+    return (int *)0x0;
+  }
+  do {
+    switch(*param_2) {
+    case 0:
+    case 6:
+    case 0x18:
+    case 0x27:
+    case 0x2c:
+    case 0x31:
+    case 0x40:
+    case 0x41:
+    case 0x45:
+    case 0x46:
+    case 0x47:
+    case 0x4a:
+    case 0x4b:
+      goto LAB_0028e956;
+    case 5:
+      piVar1 = (int *)FUN_0028e8c4(param_1,param_2 + 2,param_3,*param_2,param_4);
+      if ((piVar1 != (int *)0x0) && (*piVar1 == 0x2f)) {
+        return piVar1;
+      }
+      goto LAB_0028e956;
+    case 7:
+    case 8:
+    case 0x32:
+      goto switchD_0028e8f4_caseD_7;
+    }
+    piVar1 = (int *)FUN_0028e8e4(param_1,param_2[2]);
+    param_3 = extraout_r2;
+    if (piVar1 != (int *)0x0) {
+      return piVar1;
+    }
+switchD_0028e8f4_caseD_7:
+    param_2 = (undefined4 *)param_2[3];
+  } while (param_2 != (undefined4 *)0x0);
+LAB_0028e956:
+  return (int *)0x0;
+}

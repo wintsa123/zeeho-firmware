@@ -1,0 +1,104 @@
+{
+  "target_sha256": "eee2fa9d76373fbf79a7c883c9d56660c517bdddc7549e06e22cdfaff7853753",
+  "input_sha256": "eee2fa9d76373fbf79a7c883c9d56660c517bdddc7549e06e22cdfaff7853753",
+  "component": "libcapi.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 9,
+    "external": 6,
+    "entries": 15,
+    "functions": 9,
+    "unconfirmed": 3,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "a705372d2af1815e88f2e1c4027ee737e91ccd394260cf6ac0d3fc49db810fac",
+  "functions": [
+    {
+      "address": "0x104c4",
+      "name": "_init",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x104c4.c",
+      "sha256": "850a4e4b7f8c6b490faf8387d2ef518c45e85647bbf62daa94fbe7057d2d285f",
+      "status": "written"
+    },
+    {
+      "address": "0x104f0",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x104f0.c",
+      "sha256": "693f8a85ced99890a513d901b8e65be76797180ae6c9342bff474700c5bb2b38",
+      "status": "written"
+    },
+    {
+      "address": "0x104fc",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x104fc.c",
+      "sha256": "43d61dea6099fcde2f9387c6bf8a980c7d716c78486e3301b78aabd841da1672",
+      "status": "written"
+    },
+    {
+      "address": "0x10520",
+      "name": "FUN_00010520",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10520.c",
+      "sha256": "47be877bc3560ab59d5c84e3af1df508bbc4edcd49a01caaae3e57fd8c6887c4",
+      "status": "written"
+    },
+    {
+      "address": "0x105d0",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x105d0.c",
+      "sha256": "fd55deaa53e206e01f93bfaee038dcb7e1628ae40a552d5cb969433851d818a6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10638",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10638.c",
+      "sha256": "84b07eb04dafbe75fdb484b2439531aef12f2b2a8ed275c0548e08d7683ffaa6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10680",
+      "name": "bind_engine",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10680.c",
+      "sha256": "314e00030da6bdf378f47dd103960313c68a9985dc91e4387fbe0b903caa76a0",
+      "status": "written"
+    },
+    {
+      "address": "0x10688",
+      "name": "v_check",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10688.c",
+      "sha256": "040cf8b40eb83f18cd84837d6449a123d1f608a05ac13df6dbbaa366d8f9a812",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10698",
+      "name": "_fini",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x10698.c",
+      "sha256": "1f0b6e03005483e04498ac6b1421bb754f1c485bfd962f4ed847c6d83dd2a3f0",
+      "status": "written"
+    }
+  ]
+}

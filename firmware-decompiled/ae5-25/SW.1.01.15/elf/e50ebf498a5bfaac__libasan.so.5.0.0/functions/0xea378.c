@@ -1,0 +1,38 @@
+// 功能：功能未能确认；函数体调用了 FUN_000ed6e4。
+// 名称：FUN_000ea378
+// 地址：0xea378
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000ea378(int param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  uint uVar1;
+  int *piVar2;
+  uint uVar3;
+  int iVar4;
+  bool bVar5;
+
+  uVar1 = *(uint *)(param_1 + 0xc);
+  if (uVar1 != 0) {
+    piVar2 = (int *)(*(int *)(param_1 + 4) + -8);
+    uVar3 = 1;
+    iVar4 = 0;
+    while( true ) {
+      if (piVar2[3] == param_4 && piVar2[2] == param_3) {
+        return 1;
+      }
+      if (uVar1 <= uVar3) break;
+      bVar5 = 0xfffffffe < uVar3;
+      if (iVar4 == 0 && uVar3 == uVar1) {
+                    /* WARNING: Subroutine does not return */
+        FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_common.h"
+                     ,0x1ba,"((i)) < ((size_))",iVar4,uVar3,iVar4,uVar3,iVar4);
+      }
+      piVar2 = piVar2 + 2;
+      uVar3 = uVar3 + 1;
+      iVar4 = iVar4 + (uint)bVar5;
+    }
+  }
+  return 0;
+}

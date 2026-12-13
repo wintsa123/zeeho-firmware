@@ -1,0 +1,141 @@
+// 功能：ifstream：交换对象内容。
+// 名称：swap
+// 地址：0x26be14
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::ifstream::swap(std::ifstream&) */
+
+void std::ifstream::swap(ifstream *param_1)
+
+{
+  ifstream iVar1;
+  ifstream iVar2;
+  ios_base iVar3;
+  int iVar4;
+  int *in_r1;
+  int iVar5;
+  undefined4 uVar6;
+  int iVar7;
+  ios_base *this;
+  ios_base *this_00;
+  int iVar8;
+  locale alStack_20 [12];
+
+  this_00 = (ios_base *)(param_1 + *(int *)(*(int *)param_1 + -0xc));
+  this = (ios_base *)(*(int *)(*in_r1 + -0xc) + (int)in_r1);
+  ios_base::_M_swap(this_00,this);
+  ios::_M_cache_locale((ios *)this_00,(locale *)(this_00 + 0x6c));
+  ios::_M_cache_locale((ios *)this,(locale *)(this + 0x6c));
+  uVar6 = *(undefined4 *)(this_00 + 0x70);
+  *(undefined4 *)(this_00 + 0x70) = *(undefined4 *)(this + 0x70);
+  *(undefined4 *)(this + 0x70) = uVar6;
+  iVar3 = this_00[0x74];
+  this_00[0x74] = this[0x74];
+  this[0x74] = iVar3;
+  iVar7 = *(int *)(param_1 + 4);
+  iVar3 = this_00[0x75];
+  this_00[0x75] = this[0x75];
+  iVar5 = in_r1[1];
+  this[0x75] = iVar3;
+  *(int *)(param_1 + 4) = iVar5;
+  in_r1[1] = iVar7;
+  iVar5 = *(int *)(param_1 + 0xc);
+  *(int *)(param_1 + 0xc) = in_r1[3];
+  in_r1[3] = iVar5;
+  iVar5 = *(int *)(param_1 + 0x10);
+  *(int *)(param_1 + 0x10) = in_r1[4];
+  in_r1[4] = iVar5;
+  iVar5 = *(int *)(param_1 + 0x14);
+  *(int *)(param_1 + 0x14) = in_r1[5];
+  in_r1[5] = iVar5;
+  iVar5 = *(int *)(param_1 + 0x18);
+  *(int *)(param_1 + 0x18) = in_r1[6];
+  in_r1[6] = iVar5;
+  iVar5 = *(int *)(param_1 + 0x1c);
+  *(int *)(param_1 + 0x1c) = in_r1[7];
+  in_r1[7] = iVar5;
+  iVar5 = *(int *)(param_1 + 0x20);
+  *(int *)(param_1 + 0x20) = in_r1[8];
+  in_r1[8] = iVar5;
+  locale::locale(alStack_20,(locale *)(param_1 + 0x24));
+  locale::operator=((locale *)(param_1 + 0x24),(locale *)(in_r1 + 9));
+  locale::operator=((locale *)(in_r1 + 9),alStack_20);
+  locale::~locale(alStack_20);
+  iVar5 = *(int *)(param_1 + 0x40);
+  iVar1 = param_1[0x44];
+  iVar2 = *(ifstream *)(in_r1 + 0x11);
+  *(int *)(param_1 + 0x40) = in_r1[0x10];
+  iVar7 = *(int *)(param_1 + 0x48);
+  in_r1[0x10] = iVar5;
+  iVar5 = in_r1[0x12];
+  param_1[0x44] = iVar2;
+  *(ifstream *)(in_r1 + 0x11) = iVar1;
+  *(int *)(param_1 + 0x48) = iVar5;
+  in_r1[0x12] = iVar7;
+  iVar5 = *(int *)(param_1 + 0x4c);
+  iVar7 = *(int *)(param_1 + 0x50);
+  iVar4 = in_r1[0x14];
+  *(int *)(param_1 + 0x4c) = in_r1[0x13];
+  *(int *)(param_1 + 0x50) = iVar4;
+  in_r1[0x13] = iVar5;
+  in_r1[0x14] = iVar7;
+  iVar5 = *(int *)(param_1 + 0x54);
+  iVar7 = *(int *)(param_1 + 0x58);
+  iVar4 = in_r1[0x16];
+  *(int *)(param_1 + 0x54) = in_r1[0x15];
+  *(int *)(param_1 + 0x58) = iVar4;
+  in_r1[0x15] = iVar5;
+  in_r1[0x16] = iVar7;
+  iVar5 = *(int *)(param_1 + 0x5c);
+  iVar7 = *(int *)(param_1 + 0x60);
+  iVar4 = in_r1[0x18];
+  *(int *)(param_1 + 0x5c) = in_r1[0x17];
+  *(int *)(param_1 + 0x60) = iVar4;
+  in_r1[0x17] = iVar5;
+  in_r1[0x18] = iVar7;
+  iVar7 = *(int *)(param_1 + 100);
+  iVar4 = *(int *)(param_1 + 0x68);
+  iVar8 = in_r1[0x1a];
+  iVar1 = param_1[0x6c];
+  *(int *)(param_1 + 100) = in_r1[0x19];
+  iVar2 = *(ifstream *)(in_r1 + 0x1b);
+  iVar5 = in_r1[0x20];
+  in_r1[0x19] = iVar7;
+  iVar7 = *(int *)(param_1 + 0x80);
+  *(int *)(param_1 + 0x68) = iVar8;
+  in_r1[0x1a] = iVar4;
+  param_1[0x6c] = iVar2;
+  *(ifstream *)(in_r1 + 0x1b) = iVar1;
+  *(int *)(param_1 + 0x80) = iVar5;
+  in_r1[0x20] = iVar7;
+  iVar7 = *(int *)(param_1 + 0x84);
+  iVar4 = *(int *)(param_1 + 0x88);
+  iVar5 = in_r1[0x22];
+  *(int *)(param_1 + 0x84) = in_r1[0x21];
+  iVar1 = param_1[0x6d];
+  in_r1[0x21] = iVar7;
+  iVar2 = *(ifstream *)((int)in_r1 + 0x6d);
+  *(int *)(param_1 + 0x88) = iVar5;
+  in_r1[0x22] = iVar4;
+  iVar5 = *(int *)(param_1 + 0x8c);
+  *(int *)(param_1 + 0x8c) = in_r1[0x23];
+  in_r1[0x23] = iVar5;
+  iVar7 = in_r1[0x1c];
+  param_1[0x6d] = iVar2;
+  iVar5 = *(int *)(param_1 + 0x70);
+  *(ifstream *)((int)in_r1 + 0x6d) = iVar1;
+  iVar1 = param_1[0x6e];
+  param_1[0x6e] = *(ifstream *)((int)in_r1 + 0x6e);
+  *(ifstream *)((int)in_r1 + 0x6e) = iVar1;
+  iVar1 = *(ifstream *)(in_r1 + 0x1e);
+  *(int *)(param_1 + 0x70) = iVar7;
+  iVar2 = param_1[0x78];
+  in_r1[0x1c] = iVar5;
+  iVar5 = *(int *)(param_1 + 0x74);
+  *(int *)(param_1 + 0x74) = in_r1[0x1d];
+  in_r1[0x1d] = iVar5;
+  param_1[0x78] = iVar1;
+  *(ifstream *)(in_r1 + 0x1e) = iVar2;
+  return;
+}

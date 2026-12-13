@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 名称：_ITM_memmoveRnWtaR
+// 地址：0x14e14
+// 组件：libitm.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+void _ITM_memmoveRnWtaR(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 in_cr0;
+  undefined4 in_cr13;
+
+  iVar2 = coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+  uVar1 = FUN_0001451c();
+  (**(code **)(**(int **)(iVar2 + 4) + 0x130))
+            (*(int **)(iVar2 + 4),param_1,param_2,param_3,uVar1,6,0);
+  return;
+}

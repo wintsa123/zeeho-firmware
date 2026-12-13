@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 名称：FUN_00043dc0
+// 地址：0x43dc0
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_00043dc0(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  undefined2 uVar2;
+
+  FUN_000337a0(2,
+               "SAE: PWE derivation - addr1=%02x:%02x:%02x:%02x:%02x:%02x addr2=%02x:%02x:%02x:%02x:%02x:%02x"
+               ,*(undefined1 *)param_1,*(undefined1 *)((int)param_1 + 1),
+               *(undefined1 *)((int)param_1 + 2),*(undefined1 *)((int)param_1 + 3),
+               *(undefined1 *)(param_1 + 1),*(undefined1 *)((int)param_1 + 5),*(undefined1 *)param_2
+               ,*(undefined1 *)((int)param_2 + 1),*(undefined1 *)((int)param_2 + 2),
+               *(undefined1 *)((int)param_2 + 3),*(undefined1 *)(param_2 + 1),
+               *(undefined1 *)((int)param_2 + 5));
+  iVar1 = memcmp(param_1,param_2,6);
+  if (iVar1 < 1) {
+    *param_3 = *param_2;
+    *(undefined2 *)(param_3 + 1) = *(undefined2 *)(param_2 + 1);
+    *(undefined4 *)((int)param_3 + 6) = *param_1;
+    uVar2 = *(undefined2 *)(param_1 + 1);
+  }
+  else {
+    *param_3 = *param_1;
+    *(undefined2 *)(param_3 + 1) = *(undefined2 *)(param_1 + 1);
+    *(undefined4 *)((int)param_3 + 6) = *param_2;
+    uVar2 = *(undefined2 *)(param_2 + 1);
+  }
+  *(undefined2 *)((int)param_3 + 10) = uVar2;
+  return;
+}

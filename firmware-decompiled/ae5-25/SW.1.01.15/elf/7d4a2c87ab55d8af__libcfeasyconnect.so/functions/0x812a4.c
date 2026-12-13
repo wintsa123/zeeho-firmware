@@ -1,0 +1,14 @@
+// 功能：发出 ecUnactivatedView 的 returnSignal 信号。
+// 名称：returnSignal
+// 地址：0x812a4
+// 组件：libcfeasyconnect.so
+// 反编译器：Ghidra 12.2
+
+/* ecUnactivatedView::returnSignal() */
+
+void __thiscall ecUnactivatedView::returnSignal(ecUnactivatedView *this)
+
+{
+  QMetaObject::activate((QObject *)this,(QMetaObject *)&staticMetaObject,0,(void **)0x0);
+  return;
+}

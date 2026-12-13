@@ -1,0 +1,32 @@
+// 功能：功能未能确认；检查条件 param_1[0xb7] != 0。
+// 名称：FUN_00019680
+// 地址：0x19680
+// 组件：mmc_core.ko
+// 反编译器：Ghidra 12.2
+
+void FUN_00019680(int *param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar3 = 0;
+  param_1[0xc5] = 0;
+  if ((-1 < *(int *)(*param_1 + 0x174) << 0x1c) || (*(int *)(*param_1 + 0x234) != 1)) {
+    return;
+  }
+  if (param_1[0xb7] != 0) {
+    piVar1 = param_1 + 0xbe;
+    do {
+      iVar2 = *piVar1;
+      iVar3 = iVar3 + 1;
+      if ((iVar2 != 0) && (*(int *)(iVar2 + 0x140) != 0)) {
+        param_1[0xc5] = iVar2;
+        return;
+      }
+      piVar1 = piVar1 + 1;
+    } while (iVar3 != param_1[0xb7]);
+  }
+  return;
+}

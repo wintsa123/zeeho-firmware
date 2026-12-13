@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 _M_detach_single、_Safe_sequence_base::_M_attach_single 的调用。
+// 名称：_M_attach_single
+// 地址：0x41cb9254
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* __gnu_debug::_Safe_iterator_base::_M_attach_single(__gnu_debug::_Safe_sequence_base*, bool) */
+
+void __thiscall
+__gnu_debug::_Safe_iterator_base::_M_attach_single
+          (_Safe_iterator_base *this,_Safe_sequence_base *param_1,bool param_2)
+
+{
+  undefined4 uVar1;
+
+  _M_detach_single(this);
+  if (param_1 == (_Safe_sequence_base *)0x0) {
+    return;
+  }
+  uVar1 = *(undefined4 *)(param_1 + 8);
+  *(_Safe_sequence_base **)this = param_1;
+  *(undefined4 *)(this + 4) = uVar1;
+  _Safe_sequence_base::_M_attach_single(param_1,this,param_2);
+  return;
+}

@@ -1,0 +1,28 @@
+// 功能：功能未能确认；通过 param_1[0x42] + 0x6c 处的函数指针间接调用。
+// 名称：rqpn_parser_87xx
+// 地址：0xc2064
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rqpn_parser_87xx(int *param_1,int param_2,int *param_3)
+
+{
+  int *piVar1;
+
+  piVar1 = param_3 + 0x2a;
+  do {
+    if (*param_3 == param_2) {
+      *param_1 = param_3[1];
+      param_1[1] = param_3[2];
+      param_1[2] = param_3[3];
+      param_1[3] = param_3[4];
+      param_1[4] = param_3[5];
+      param_1[5] = param_3[6];
+      (**(code **)(param_1[0x42] + 0x6c))(param_1[0x3f],0,3,"[TRACE]%s done\n","rqpn_parser_87xx");
+      return 0;
+    }
+    param_3 = param_3 + 7;
+  } while (param_3 != piVar1);
+  (**(code **)(param_1[0x42] + 0x6c))(param_1[0x3f],0,1,"[ERR]trx mdoe!!\n");
+  return 0x16;
+}

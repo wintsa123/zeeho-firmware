@@ -1,0 +1,27 @@
+// 功能：功能未能确认。
+// 名称：__relocate_a<Aws::S3::Model::Grant*,Aws::S3::Model::Grant*,std::allocator<Aws::S3::Model::Grant>>
+// 地址：0x2f7028
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* Aws::S3::Model::Grant* std::__relocate_a<Aws::S3::Model::Grant*, Aws::S3::Model::Grant*,
+   std::allocator<Aws::S3::Model::Grant> >(Aws::S3::Model::Grant*, Aws::S3::Model::Grant*,
+   Aws::S3::Model::Grant*, std::allocator<Aws::S3::Model::Grant>&) */
+
+Grant * std::
+        __relocate_a<Aws::S3::Model::Grant*,Aws::S3::Model::Grant*,std::allocator<Aws::S3::Model::Grant>>
+                  (Grant *param_1,Grant *param_2,Grant *param_3,allocator *param_4)
+
+{
+  Grant *pGVar1;
+  Grant *pGVar2;
+  Grant *pGVar3;
+
+  pGVar1 = __niter_base<Aws::S3::Model::Grant*>(param_1);
+  pGVar2 = __niter_base<Aws::S3::Model::Grant*>(param_2);
+  pGVar3 = __niter_base<Aws::S3::Model::Grant*>(param_3);
+  pGVar1 = __relocate_a_1<Aws::S3::Model::Grant*,Aws::S3::Model::Grant*,std::allocator<Aws::S3::Model::Grant>>
+                     (pGVar1,pGVar2,pGVar3,param_4);
+  return pGVar1;
+}

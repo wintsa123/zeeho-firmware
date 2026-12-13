@@ -1,0 +1,64 @@
+// 功能：功能未能确认；检查条件 param_1[1] == 0。
+// 名称：FUN_415701c6
+// 地址：0x415701c6
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_415701c6(int *param_1,undefined4 param_2,void *param_3,int param_4)
+
+{
+  int *piVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int *piVar6;
+  undefined4 local_34;
+  void *pvStack_30;
+  int local_2c;
+  undefined4 uStack_28;
+  undefined4 local_24;
+
+  piVar6 = param_1 + 2;
+  FUN_4156ffcc(piVar6);
+  piVar1 = (int *)FUN_4157001c(piVar6,param_2,0);
+  if (param_1[2] != *piVar1) {
+    FUN_41570178(param_1,*piVar1 + 0xc);
+  }
+  iVar4 = param_1[3];
+  if (iVar4 < param_4) {
+    uVar2 = 0;
+    if (param_3 != (void *)0x0) {
+      FUN_4156ccec(param_3);
+      operator_delete(param_3);
+      uVar2 = 0;
+    }
+  }
+  else {
+    iVar3 = param_1[1];
+    while ((iVar3 != 0 && (iVar4 - param_4 < param_1[4]))) {
+      iVar3 = *(int *)(iVar3 + 0xc);
+      FUN_41570178(param_1);
+    }
+    local_34 = 0;
+    uStack_28 = 0;
+    local_24 = 0;
+    pvStack_30 = param_3;
+    local_2c = param_4;
+    iVar4 = FUN_41570076(piVar6,param_2,&local_34);
+    param_1[4] = param_1[4] + param_4;
+    *(int *)(iVar4 + 0xc) = iVar4 + 8;
+    iVar3 = *param_1;
+    iVar5 = iVar4 + 0xc;
+    if (iVar3 != 0) {
+      *(int *)(iVar3 + 0xc) = iVar5;
+    }
+    *(int *)(iVar4 + 0x1c) = iVar3;
+    *param_1 = iVar5;
+    if (param_1[1] == 0) {
+      param_1[1] = iVar5;
+    }
+    uVar2 = 1;
+  }
+  return uVar2;
+}

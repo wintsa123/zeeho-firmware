@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 QDBusArgument::QDBusArgument 的调用。
+// 名称：FUN_0002a844
+// 地址：0x2a844
+// 组件：libQt5DBus.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+QDBusArgument * FUN_0002a844(QDBusArgument *param_1,QDBusArgument *param_2)
+
+{
+  if (param_2 == (QDBusArgument *)0x0) {
+    QDBusArgument::QDBusArgument(param_1);
+  }
+  else {
+    QDBusArgument::QDBusArgument(param_1,param_2);
+  }
+  return param_1;
+}

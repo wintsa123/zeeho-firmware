@@ -1,0 +1,346 @@
+{
+  "target_sha256": "cc4424c08acab886dc638e387d8e8f0797f0360288b0e0fab336cfd54e5756f6",
+  "input_sha256": "cc4424c08acab886dc638e387d8e8f0797f0360288b0e0fab336cfd54e5756f6",
+  "component": "libspaccessory_manager.so.2.20.4",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 33,
+    "external": 17,
+    "entries": 50,
+    "functions": 33,
+    "unconfirmed": 4,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "a46aee97c44b2d558fc0c6cd3604d3d19cf2f1474eb0f93bb1cbdaa1f3fe2e0f",
+  "functions": [
+    {
+      "address": "0x10e68",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10e68.c",
+      "sha256": "bbcc78c7ed0b5987e81c1df8eefcb5bfe7aee32eb6f16828a06fac43863afc74",
+      "status": "written"
+    },
+    {
+      "address": "0x10e88",
+      "name": "SPAccessoryManagerImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spaccessorymanager::SPAccessoryManagerImpl::SPAccessoryManagerImpl",
+      "relative_path": "functions/0x10e88.c",
+      "sha256": "2e00afd3721c6c4b2579a613d6591e2ba8ce7ce54abfc647d12bd0dd698c5112",
+      "status": "written"
+    },
+    {
+      "address": "0x10e94",
+      "name": "incStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+      "relative_path": "functions/0x10e94.c",
+      "sha256": "f41729395da425b0d578f631f2a4ba865e36fe61e9880509569ebb7f9becc3ad",
+      "status": "written"
+    },
+    {
+      "address": "0x10ea0",
+      "name": "~SPAccessoryManagerImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "spaccessorymanager::SPAccessoryManagerImpl::~SPAccessoryManagerImpl",
+      "relative_path": "functions/0x10ea0.c",
+      "sha256": "641f0a74b1641a77eff1fb13f78ffa896517898b25a1facc5ecd70ef2bba2c40",
+      "status": "written"
+    },
+    {
+      "address": "0x10eac",
+      "name": "AccessoryManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::accessory::AccessoryManager::AccessoryManager",
+      "relative_path": "functions/0x10eac.c",
+      "sha256": "3f75986ffe3fae051e17e8837fd73933fb47f74c356de81177b56912ccf3f998",
+      "status": "written"
+    },
+    {
+      "address": "0x10ec4",
+      "name": "__assert_fail",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__assert_fail",
+      "relative_path": "functions/0x10ec4.c",
+      "sha256": "6010fc73335d7e86eebe76733daea60e6af9cf35d600f8a39280fe583782d535",
+      "status": "written"
+    },
+    {
+      "address": "0x10ed0",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x10ed0.c",
+      "sha256": "684c49766725b396d3a2abc2973b7c77093b2c37a57ce7dc1ba28a1b760e583d",
+      "status": "written"
+    },
+    {
+      "address": "0x10edc",
+      "name": "startThreadPool",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::startThreadPool",
+      "relative_path": "functions/0x10edc.c",
+      "sha256": "ad4a052399f25d76eef84625620a82ce76844211984f22178f0b31785b6c56b3",
+      "status": "written"
+    },
+    {
+      "address": "0x10ee8",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x10ee8.c",
+      "sha256": "752a0beba1c7eaef839021cbff0bd58aac0e745bed7536f6284c56d98ad88230",
+      "status": "written"
+    },
+    {
+      "address": "0x10ef4",
+      "name": "decStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+      "relative_path": "functions/0x10ef4.c",
+      "sha256": "7a3a4d4480eb4aa530c11b1c000bdaa87268f2a281f5fc3038c6ee30ff9105d3",
+      "status": "written"
+    },
+    {
+      "address": "0x10f00",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x10f00.c",
+      "sha256": "c09da1d72e0f524dc36a5bbc64b4c05802820615e8e5e77d9dc8a04b61cc1dff",
+      "status": "written"
+    },
+    {
+      "address": "0x10f0c",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::AccessoryManagerItf>::~sp",
+      "relative_path": "functions/0x10f0c.c",
+      "sha256": "4408688f404dfe7b7bdc7b4a3ec2641deead48618cff2e508fbd73ff38f8d1d9",
+      "status": "written"
+    },
+    {
+      "address": "0x10f18",
+      "name": "__dynamic_cast",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__dynamic_cast",
+      "relative_path": "functions/0x10f18.c",
+      "sha256": "9ab5ceba21859f9e6d4f2b7a7556bd0e8d43660a194c42700a0d0eeae308deb9",
+      "status": "written"
+    },
+    {
+      "address": "0x10f24",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x10f24.c",
+      "sha256": "89f8a39bea82cc086d29eb96d173dd4e4c961d43a4424ebe7fb09aa1e3398874",
+      "status": "written"
+    },
+    {
+      "address": "0x10f30",
+      "name": "self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::self",
+      "relative_path": "functions/0x10f30.c",
+      "sha256": "a37f3d735bc3b8a4e2403affa492a20cbfa3fbccd955f1aca97cabf69159a36a",
+      "status": "written"
+    },
+    {
+      "address": "0x10f3c",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x10f3c.c",
+      "sha256": "d1298a19e1f10de3e5f02d7a6924be50b07969f68e6eb9e01118f1f487281533",
+      "status": "written"
+    },
+    {
+      "address": "0x10f48",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x10f48.c",
+      "sha256": "c429958f8c361193da03efff2cd0b0465fe0e78a214a8ea7cbc0d28d9a6810cd",
+      "status": "written"
+    },
+    {
+      "address": "0x10f54",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x10f54.c",
+      "sha256": "2dae580a4f700e0e37c0fdb3f717670b3c6ad49cdb50d1b1ff5360dd30db350c",
+      "status": "written"
+    },
+    {
+      "address": "0x10f60",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10f60.c",
+      "sha256": "8f0c6a4dffd9f445e032df24778aa34f04512fec6eeb0bf742c69c87238485a7",
+      "status": "written"
+    },
+    {
+      "address": "0x10f84",
+      "name": "FUN_00010f84",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10f84.c",
+      "sha256": "06c5c8af8e1c1e8ae7025999796a6a10374d6d7ee5a686331608758693052271",
+      "status": "written"
+    },
+    {
+      "address": "0x10fb0",
+      "name": "FUN_00010fb0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10fb0.c",
+      "sha256": "474f78abed66f24c65d1e8e2d0f0653dbef404cd41af89e57b9d3e3e13baeff6",
+      "status": "written"
+    },
+    {
+      "address": "0x10fe4",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10fe4.c",
+      "sha256": "8adae685322b03ec32d80e49e141a82f6ba039b95cb2ebd0a9b1508984c4ba96",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11024",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11024.c",
+      "sha256": "94ec9fd3d25156d0c7099bf7aba9853cca97e61fb3494e41d967db2d6e96479d",
+      "status": "written"
+    },
+    {
+      "address": "0x11028",
+      "name": "getDeviceCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount",
+      "relative_path": "functions/0x11028.c",
+      "sha256": "a75eea526c4d00666c329d5109e2cd683041cd4287d02f89254aae081a8576b2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11030",
+      "name": "getFeature",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spaccessorymanager::SPAccessoryManagerImpl::getFeature",
+      "relative_path": "functions/0x11030.c",
+      "sha256": "a9f44fc6d887d087c7550d22ddba88ff4c93957f42afd3433206ac3cef294df8",
+      "status": "written"
+    },
+    {
+      "address": "0x11038",
+      "name": "ReleaseInstance",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spaccessorymanager::SPAccessoryManager::ReleaseInstance",
+      "relative_path": "functions/0x11038.c",
+      "sha256": "ee3fcce39b319477cb58c2170cc923c8ade5ca3dad5b15a6f217ffe05bfbe41b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x110f8",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x110f8.c",
+      "sha256": "6669421bc57463e450e0c0e412df8f9ceb6e5d75325b4e946ac353443737678a",
+      "status": "written"
+    },
+    {
+      "address": "0x11112",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::AccessoryManagerItf>::~sp",
+      "relative_path": "functions/0x11112.c",
+      "sha256": "3990fb21a14835969ce0f2ab950d7875170f72401e54e5235d813f1c8207f80f",
+      "status": "written"
+    },
+    {
+      "address": "0x1112c",
+      "name": "SPAccessoryManagerImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spaccessorymanager::SPAccessoryManagerImpl::SPAccessoryManagerImpl",
+      "relative_path": "functions/0x1112c.c",
+      "sha256": "858258eab77cd6289e27e21bb60afb0fce78317e28741e77155a25e89203b775",
+      "status": "written"
+    },
+    {
+      "address": "0x111a4",
+      "name": "GetInstance",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spaccessorymanager::SPAccessoryManager::GetInstance",
+      "relative_path": "functions/0x111a4.c",
+      "sha256": "7e5f533735f17158756a9ce3935278d6ca039f5e1aee4e04fab3caa4743210ef",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x111fc",
+      "name": "~SPAccessoryManagerImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spaccessorymanager::SPAccessoryManagerImpl::~SPAccessoryManagerImpl",
+      "relative_path": "functions/0x111fc.c",
+      "sha256": "8b0514dae9741a3458400ca2c44b7ddac0990195becbfba990c97e9c8ac819c3",
+      "status": "written"
+    },
+    {
+      "address": "0x11238",
+      "name": "~SPAccessoryManagerImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spaccessorymanager::SPAccessoryManagerImpl::~SPAccessoryManagerImpl",
+      "relative_path": "functions/0x11238.c",
+      "sha256": "b309c385e23e6aae5d597c411ff007c760aaef94d6496c04cf56959089c9cd4b",
+      "status": "written"
+    },
+    {
+      "address": "0x1124c",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x1124c.c",
+      "sha256": "7e43c43f2ce1b2648ad87d888facec9e2fb0aef4c493a3b48efa4b0dd5ea9dee",
+      "status": "written"
+    }
+  ]
+}

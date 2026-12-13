@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 名称：CsrBtHfXStateHfCallListReqHandler
+// 地址：0x17ad28
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtHfXStateHfCallListReqHandler(undefined2 *param_1)
+
+{
+  int iVar1;
+  undefined2 *puVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 uVar5;
+
+  iVar1 = __stack_chk_guard;
+  iVar4 = *(int *)(param_1 + 8);
+  if (((*(char *)(param_1 + 6) != '\x01') ||
+      (iVar3 = *(int *)(param_1 + 0x10) + *(int *)(param_1 + 0x14) * 0xe8,
+      *(char *)(iVar3 + 0xf) != '\x01')) || (1 < *(byte *)(iVar3 + 4) - 2)) {
+    puVar2 = (undefined2 *)CsrPmemAlloc(0xc);
+    iVar3 = __stack_chk_guard;
+    uVar5 = *(undefined4 *)(iVar4 + 4);
+    *puVar2 = 0x8014;
+    puVar2[4] = 3;
+    *(undefined4 *)(puVar2 + 2) = uVar5;
+    if (iVar1 != iVar3) {
+                    /* WARNING: Subroutine does not return */
+      __stack_chk_fail();
+    }
+    CsrSchedMessagePut(*param_1,0x10e);
+    return;
+  }
+  uVar5 = CsrStrDup("AT+CLCC\r");
+  iVar4 = *(int *)(param_1 + 0x10) + *(int *)(param_1 + 0x14) * 0xe8;
+  if (*(int *)(iVar4 + 0x88) == 0) {
+    *(undefined4 *)(iVar4 + 0x88) = 0xc;
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  CsrBtHfHsSendCmDataReq(param_1,8,uVar5);
+  return;
+}

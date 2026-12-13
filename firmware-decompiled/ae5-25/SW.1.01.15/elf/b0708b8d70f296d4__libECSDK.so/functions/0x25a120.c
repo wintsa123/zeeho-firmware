@@ -1,0 +1,19 @@
+// 功能：功能未能确认。
+// 名称：_M_convert_from_char
+// 地址：0x25a120
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::messages<char>::_M_convert_from_char(char*) const */
+
+void std::__cxx11::messages<char>::_M_convert_from_char(char *param_1)
+
+{
+  *(char **)param_1 = param_1 + 8;
+  param_1[4] = '\0';
+  param_1[5] = '\0';
+  param_1[6] = '\0';
+  param_1[7] = '\0';
+  param_1[8] = '\0';
+  return;
+}

@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 xdr_replymsg 的调用。
+// 名称：FUN_41e204b0
+// 地址：0x41e204b0
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_41e204b0(undefined4 param_1,rpc_msg *param_2)
+
+{
+  int iVar1;
+  bool_t bVar2;
+  XDR *__xdrs;
+
+  iVar1 = FUN_41e25938();
+  iVar1 = *(int *)(iVar1 + 0xb8);
+  if (iVar1 != 0) {
+    __xdrs = (XDR *)(iVar1 + 0x2394);
+    *(undefined4 *)(iVar1 + 0x2394) = 0;
+    (**(code **)(*(int *)(iVar1 + 0x2398) + 0x14))(__xdrs);
+    bVar2 = xdr_replymsg(__xdrs,param_2);
+    if (bVar2 != 0) {
+      (**(code **)(*(int *)(iVar1 + 0x2398) + 0x10))(__xdrs);
+      return 1;
+    }
+  }
+  return 0;
+}

@@ -1,0 +1,26 @@
+// 功能：功能未能确认；调用 FUN_ram_02d2989c。
+// 名称：FUN_ram_02dceca2
+// 地址：0x2dceca2
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02dceca2(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  int *piVar4;
+
+  piVar4 = (int *)(param_1 + 0x23c);
+  iVar3 = param_1 + 0xc;
+  for (uVar2 = 0; uVar2 < *(uint *)(param_1 + 8); uVar2 = uVar2 + 1) {
+    iVar1 = *piVar4;
+    piVar4 = piVar4 + 1;
+    if (iVar1 != 0) {
+      FUN_ram_02d2989c(iVar3,1);
+    }
+    iVar3 = iVar3 + 0x14;
+  }
+  return;
+}

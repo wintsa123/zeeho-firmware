@@ -1,0 +1,13 @@
+// 功能：通过过程链接表转发对 std::codecvt::~codecvt 的调用。
+// 名称：~codecvt
+// 地址：0xe9914
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+std::codecvt<wchar_t,char,__mbstate_t>::~codecvt(codecvt<wchar_t,char,__mbstate_t> *this)
+
+{
+  ~codecvt(this);
+  return;
+}

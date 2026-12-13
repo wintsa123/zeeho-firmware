@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见调整已分配内存的大小的操作。
+// 名称：FUN_00033358
+// 地址：0x33358
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_00033358(undefined4 *param_1,int param_2)
+
+{
+  void *pvVar1;
+  int iVar2;
+  int iVar3;
+  size_t __size;
+
+  pvVar1 = (void *)*param_1;
+  for (iVar3 = 0; (pvVar1 != (void *)0x0 && (iVar2 = *(int *)((int)pvVar1 + iVar3 * 4), iVar2 != 0))
+      ; iVar3 = iVar3 + 1) {
+    if (iVar2 == param_2) {
+      return;
+    }
+  }
+  if (iVar3 + 2U >> 0x1e == 0) {
+    __size = (iVar3 + 2U) * 4;
+    pvVar1 = realloc(pvVar1,__size);
+    if (pvVar1 != (void *)0x0) {
+      *(int *)((int)pvVar1 + (__size - 8)) = param_2;
+      *(undefined4 *)((int)pvVar1 + (__size - 4)) = 0;
+      *param_1 = pvVar1;
+      return;
+    }
+  }
+  free((void *)*param_1);
+  *param_1 = 0;
+  return;
+}

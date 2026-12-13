@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 a2dp_get_playing_addr 的调用。
+// 名称：a2dp_get_playing_addr
+// 地址：0xe5bf4
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void a2dp_get_playing_addr(void)
+
+{
+  a2dp_get_playing_addr();
+  return;
+}

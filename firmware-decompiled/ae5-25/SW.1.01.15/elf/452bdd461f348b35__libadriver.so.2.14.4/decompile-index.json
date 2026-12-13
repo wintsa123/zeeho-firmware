@@ -1,0 +1,5154 @@
+{
+  "target_sha256": "452bdd461f348b35ea7846b7d53ad5d3bbed0d095057f2338d797c73b1ef737f",
+  "input_sha256": "452bdd461f348b35ea7846b7d53ad5d3bbed0d095057f2338d797c73b1ef737f",
+  "component": "libadriver.so.2.14.4",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 514,
+    "external": 79,
+    "entries": 593,
+    "functions": 514,
+    "unconfirmed": 170,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "c98df2b26220465527a1ba8aee6f72680fce423c0e953c0dd585d6ffcf734825",
+  "functions": [
+    {
+      "address": "0x17e28",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x17e28.c",
+      "sha256": "25baee7688277cddbe3f2feaaefe3af7a6cf0d350e8b10d1a0c12f3040dbc4a4",
+      "status": "written"
+    },
+    {
+      "address": "0x17e48",
+      "name": "open",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::open",
+      "relative_path": "functions/0x17e48.c",
+      "sha256": "15d8c7b56f66eebcf9108a62477ce5d7213af2b0301c0588a0538546d3d83273",
+      "status": "written"
+    },
+    {
+      "address": "0x17e54",
+      "name": "AudioFile_Read",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17e54.c",
+      "sha256": "31b9b5fc41ac2930c10a9a8e221aeeb67401e489f7cb6995be559f08df127e86",
+      "status": "written"
+    },
+    {
+      "address": "0x17e60",
+      "name": "resume",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::resume",
+      "relative_path": "functions/0x17e60.c",
+      "sha256": "d244b771aba2bbdd41f57659eb05fa25bddd770c6d255ceb56848208e827f697",
+      "status": "written"
+    },
+    {
+      "address": "0x17e6c",
+      "name": "PerformanceChecker",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "PerformanceChecker::PerformanceChecker",
+      "relative_path": "functions/0x17e6c.c",
+      "sha256": "104488cd8334118513c66177d732e7590dce0d04faf8a0e5c8849d909323c30e",
+      "status": "written"
+    },
+    {
+      "address": "0x17e88",
+      "name": "strerror",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strerror",
+      "relative_path": "functions/0x17e88.c",
+      "sha256": "faf8118ae6779f7afbb3183719ad25a0cf58d73930d4a30e169b5e31719f17fd",
+      "status": "written"
+    },
+    {
+      "address": "0x17e94",
+      "name": "_findDumpInfo",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::_findDumpInfo",
+      "relative_path": "functions/0x17e94.c",
+      "sha256": "2eb212e9472e0d517e0423797e811d9c749395d3c1b26ecc195cedc594ade4e8",
+      "status": "written"
+    },
+    {
+      "address": "0x17ea0",
+      "name": "~SpHandsfree",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpHandsfree::~SpHandsfree",
+      "relative_path": "functions/0x17ea0.c",
+      "sha256": "9d4bd5ffe79117ebdf0a2b951c03be263b2ad1a3daf62591ec093852e9f34a1d",
+      "status": "written"
+    },
+    {
+      "address": "0x17eac",
+      "name": "powf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::powf",
+      "relative_path": "functions/0x17eac.c",
+      "sha256": "d92398e8d0db102277b16cfbb2664a5919b648c293c7f9b6208263b11d952cf8",
+      "status": "written"
+    },
+    {
+      "address": "0x17eb8",
+      "name": "mmap",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::mmap",
+      "relative_path": "functions/0x17eb8.c",
+      "sha256": "04373b247fd4b1cc92b74fd65bd502b097fad08d4e5d3704822f140d1b8c317d",
+      "status": "written"
+    },
+    {
+      "address": "0x17ec4",
+      "name": "AudioFile_Open",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17ec4.c",
+      "sha256": "3dee7fb65bf732bc7b820c52f9842b2d9936c86cba290d3a1b9284fc2f650df4",
+      "status": "written"
+    },
+    {
+      "address": "0x17ed0",
+      "name": "operator.new[]",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new[]",
+      "relative_path": "functions/0x17ed0.c",
+      "sha256": "1c487aac4f8bdf731fe6af2fa58919a68f5eaa3163cf875be22dc89553323f95",
+      "status": "written"
+    },
+    {
+      "address": "0x17edc",
+      "name": "AUDIF_HW_Init",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17edc.c",
+      "sha256": "1ba90335b3731f7359849b01a221abc68b1e1c3bcac443aeb0cf2d74ff4189b6",
+      "status": "written"
+    },
+    {
+      "address": "0x17ee8",
+      "name": "AUDTrkMgr_Track_Destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17ee8.c",
+      "sha256": "6ffe65c0384e242e4e066e41ece5a9debac1065cf724e91cbbabba7611be2bc8",
+      "status": "written"
+    },
+    {
+      "address": "0x17ef4",
+      "name": "asGetBitDepth",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17ef4.c",
+      "sha256": "05164344d50405f18e2f5476bd33703db6271a5b05dcdf8df14f76dab9615930",
+      "status": "written"
+    },
+    {
+      "address": "0x17f00",
+      "name": "_clearDumpInfoList",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::_clearDumpInfoList",
+      "relative_path": "functions/0x17f00.c",
+      "sha256": "663730bbbb7d933513605992dbdebc9aa2712579f2a9cccaf8fd9d00d87f2c62",
+      "status": "written"
+    },
+    {
+      "address": "0x17f0c",
+      "name": "AudioGetSysTimeMs",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17f0c.c",
+      "sha256": "4a3760a00b9a48f78f93fa03fcdc2e6fccc987fd7d7cf05267042c8e5d7b8206",
+      "status": "written"
+    },
+    {
+      "address": "0x17f18",
+      "name": "~AudioAutoDump",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::~AudioAutoDump",
+      "relative_path": "functions/0x17f18.c",
+      "sha256": "34160f0cf4d0b54e82548d0c2bd9aa64c1ba93fda75777708fff40b9ac24b876",
+      "status": "written"
+    },
+    {
+      "address": "0x17f24",
+      "name": "operator.delete[]",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete[]",
+      "relative_path": "functions/0x17f24.c",
+      "sha256": "27c896fd99ed3b7092405d2d983a7a9139dd0af4d6521aa8eb8ce3c3c7faa8c8",
+      "status": "written"
+    },
+    {
+      "address": "0x17f30",
+      "name": "AUDTrkMgr_Track_Create",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17f30.c",
+      "sha256": "e2278d4f10ed426838d42775d89ce193c622d774e2d8bb09f38d7b8c69f86ecb",
+      "status": "written"
+    },
+    {
+      "address": "0x17f3c",
+      "name": "SpSnd",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpSnd::SpSnd",
+      "relative_path": "functions/0x17f3c.c",
+      "sha256": "823f6df5c341d7f0dda22a815c025afebe4dc2f454df31de8b32c1b0d3d25a7f",
+      "status": "written"
+    },
+    {
+      "address": "0x17f48",
+      "name": "clock_gettime",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::clock_gettime",
+      "relative_path": "functions/0x17f48.c",
+      "sha256": "609352debc45b21446d994cf89d56723a45f409b3f3b1c1addb4d981ea77e5e9",
+      "status": "written"
+    },
+    {
+      "address": "0x17f54",
+      "name": "AUDIF_SoundEffectCmd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17f54.c",
+      "sha256": "802bfb624bfae3d2dc8a2d6ce7a499cf568aea52b09daafae3167521aceba603",
+      "status": "written"
+    },
+    {
+      "address": "0x17f60",
+      "name": "AUDIF_Set_DumpPtr",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17f60.c",
+      "sha256": "80b3ec735a05f68ffeac1eb9741ecf7663e14c4128228cea48cadb0b87bc3108",
+      "status": "written"
+    },
+    {
+      "address": "0x17f6c",
+      "name": "pthread_attr_setschedpolicy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_setschedpolicy",
+      "relative_path": "functions/0x17f6c.c",
+      "sha256": "7af5ab3d724d0513278da0b0f82d93abb279ee061b45a1208e44b8ca1a17d693",
+      "status": "written"
+    },
+    {
+      "address": "0x17f84",
+      "name": "plf_mem_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17f84.c",
+      "sha256": "e4933b1a280cf7f0720d2732d79f88d1b2a47487d10ce4d23322d0daccda4e04",
+      "status": "written"
+    },
+    {
+      "address": "0x17f90",
+      "name": "write",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::write",
+      "relative_path": "functions/0x17f90.c",
+      "sha256": "62c22b435b955c6e8727c3573b20fc41efd71add41d37a7040c7d0c74f5c4f8a",
+      "status": "written"
+    },
+    {
+      "address": "0x17f9c",
+      "name": "AudioSleep",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17f9c.c",
+      "sha256": "15f8508c1a510b423ccadcda29b963ac2a11d8bb45e1c3a38f75a2f0e02b17c7",
+      "status": "written"
+    },
+    {
+      "address": "0x17fa8",
+      "name": "SpMediaStream",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpMediaStream::SpMediaStream",
+      "relative_path": "functions/0x17fa8.c",
+      "sha256": "f4649b06afd9948dd756e07fc2190b403a84728194be6039eac53002e7e2cf56",
+      "status": "written"
+    },
+    {
+      "address": "0x17fb4",
+      "name": "FS_Write",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17fb4.c",
+      "sha256": "6b4f9684e573f31710fdc0b6259ff7ce0a851ba1be828eceb43d78c7e2bf4c76",
+      "status": "written"
+    },
+    {
+      "address": "0x17fd0",
+      "name": "plf_mem_alloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17fd0.c",
+      "sha256": "9b5ac6343abec91e9c29d586657489ee4b6c322d4a9601feb1c014ae930f90a2",
+      "status": "written"
+    },
+    {
+      "address": "0x17fdc",
+      "name": "_M_unhook",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__detail::_List_node_base::_M_unhook",
+      "relative_path": "functions/0x17fdc.c",
+      "sha256": "3aff4ccf5faf60cf954d7b4335bdcd7084a8d8079c21bd12b70a88cce13e118f",
+      "status": "written"
+    },
+    {
+      "address": "0x17fe8",
+      "name": "AUDIF_Free_Bsbuf_Virt",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x17fe8.c",
+      "sha256": "35afa6b0dd5808f71849f0fdf1a4090489e15a9c957b7502eb1cfd34f04f01d4",
+      "status": "written"
+    },
+    {
+      "address": "0x17ff4",
+      "name": "vsnprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::vsnprintf",
+      "relative_path": "functions/0x17ff4.c",
+      "sha256": "bad89e60f8823b427be5bd48545719ad9ee14ed847cc77601536c74750ee6584",
+      "status": "written"
+    },
+    {
+      "address": "0x18000",
+      "name": "ShareMemory",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ShareMemory::ShareMemory",
+      "relative_path": "functions/0x18000.c",
+      "sha256": "ce66329115b51b879b236406988e8f713590d23d6a8ad1791ef047a690e8c62a",
+      "status": "written"
+    },
+    {
+      "address": "0x1800c",
+      "name": "~SpAdcWithAec",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAdcWithAec::~SpAdcWithAec",
+      "relative_path": "functions/0x1800c.c",
+      "sha256": "6b5ed1837fd27e4f97e22ddfcdbbb00ae0b59ca775077b0e8ed0da9f996854f8",
+      "status": "written"
+    },
+    {
+      "address": "0x18018",
+      "name": "AUDIF_AppCmd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18018.c",
+      "sha256": "cdee4e6cce019a635ba3ec8b2254939a3e32146581f1dedd8ee9b80330bfce36",
+      "status": "written"
+    },
+    {
+      "address": "0x18024",
+      "name": "SpAdcWithRt",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAdcWithRt::SpAdcWithRt",
+      "relative_path": "functions/0x18024.c",
+      "sha256": "0842effbb6179fed173306e3fc73f00e6b4963a7043c70d93b1b5638e977e5d1",
+      "status": "written"
+    },
+    {
+      "address": "0x18030",
+      "name": "strncpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strncpy",
+      "relative_path": "functions/0x18030.c",
+      "sha256": "aac69d52a4cce5cce54dc6cf8e71d8217e60aba9ca251f1fdd8ba5642f7026c6",
+      "status": "written"
+    },
+    {
+      "address": "0x18040",
+      "name": "fclose",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fclose",
+      "relative_path": "functions/0x18040.c",
+      "sha256": "70fef28b09568b3a39f7e4f4079ae085c33bb1e373749ede618582e7dd682df8",
+      "status": "written"
+    },
+    {
+      "address": "0x1804c",
+      "name": "fgets",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fgets",
+      "relative_path": "functions/0x1804c.c",
+      "sha256": "3475e58afc8d7d3a114544bd430e68177f00db87747a642c5d9b26c2383cc5ad",
+      "status": "written"
+    },
+    {
+      "address": "0x18058",
+      "name": "getenv",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::getenv",
+      "relative_path": "functions/0x18058.c",
+      "sha256": "69555fd7b1538a9fda797811ae3853a479fc2ac3c26959588b18fce2995ae43c",
+      "status": "written"
+    },
+    {
+      "address": "0x18064",
+      "name": "strchr",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strchr",
+      "relative_path": "functions/0x18064.c",
+      "sha256": "97ceaf82ce1bd9eb7ef5c4cb71ec47838336e70dcd5154e2beaee02ae7384b95",
+      "status": "written"
+    },
+    {
+      "address": "0x18070",
+      "name": "putchar",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::putchar",
+      "relative_path": "functions/0x18070.c",
+      "sha256": "c1f4745df74743f0d563fdf72591f7d9d8a4c59c5fb7e4ef36fc83ae6869de42",
+      "status": "written"
+    },
+    {
+      "address": "0x18080",
+      "name": "AUDIF_Get_Bsbuf_Free",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18080.c",
+      "sha256": "f9c5857384c4be3edb4dcafcd0083432fd7752b6220ccf3815bbda2919f3043e",
+      "status": "written"
+    },
+    {
+      "address": "0x1808c",
+      "name": "GetFileSize64",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1808c.c",
+      "sha256": "3d7b1958e11ee015517f1c785ae2de32d583a93fb71856cbb4b2f654f07f8d4a",
+      "status": "written"
+    },
+    {
+      "address": "0x18098",
+      "name": "AUDIF_Get_Bsbuf_Size",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18098.c",
+      "sha256": "85c77cd2e1b725423a6e6469f166f046df0ecb5808e4963863f0e7a436e51a76",
+      "status": "written"
+    },
+    {
+      "address": "0x180a4",
+      "name": "AUDIF_GET_MPADDR",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x180a4.c",
+      "sha256": "c1888cffac880e58c3fff2282e3384244e0a908525adeda949ba662493510a6a",
+      "status": "written"
+    },
+    {
+      "address": "0x180b0",
+      "name": "suspend",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::suspend",
+      "relative_path": "functions/0x180b0.c",
+      "sha256": "207b89e4b981ec3b60f0a28aa38b65c6952043341399592eb977b7950df95ae4",
+      "status": "written"
+    },
+    {
+      "address": "0x180bc",
+      "name": "convertSource",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAudSysController::convertSource",
+      "relative_path": "functions/0x180bc.c",
+      "sha256": "22358b2bd13468a231e376738cc9376a90709ddd0bb6560a8e877554c9770e66",
+      "status": "written"
+    },
+    {
+      "address": "0x180c8",
+      "name": "calloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::calloc",
+      "relative_path": "functions/0x180c8.c",
+      "sha256": "100ae09eda4a8bc6f1b7f42bf4eed6ae9b7aed9518e4887ded02775cff130cce",
+      "status": "written"
+    },
+    {
+      "address": "0x180d8",
+      "name": "AUDIF_Get_Bsbuf_Used",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x180d8.c",
+      "sha256": "3779f1671696760d12e425d9d97cc9d42f2cc738d806be10b062fd927cc42aa2",
+      "status": "written"
+    },
+    {
+      "address": "0x180e4",
+      "name": "convertChannelIdx",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAudSysController::convertChannelIdx",
+      "relative_path": "functions/0x180e4.c",
+      "sha256": "2c5b5013a941529374ca53233d586228d4c51348b37a299e9b51266d22c9c4a3",
+      "status": "written"
+    },
+    {
+      "address": "0x180f0",
+      "name": "fopen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fopen",
+      "relative_path": "functions/0x180f0.c",
+      "sha256": "55d812898515f617473f9c895615428459d2628a0627e3c0b68a73ceb433ecf9",
+      "status": "written"
+    },
+    {
+      "address": "0x1810c",
+      "name": "shmat",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::shmat",
+      "relative_path": "functions/0x1810c.c",
+      "sha256": "33e71dcf1c117d15791a5787e37bc123670d618ff7526357304c29882fb5c151",
+      "status": "written"
+    },
+    {
+      "address": "0x18118",
+      "name": "sched_get_priority_max",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sched_get_priority_max",
+      "relative_path": "functions/0x18118.c",
+      "sha256": "fbb763ccc02f34337eaa18adaa31afbd78575a7e00aff160a5c6cb3641d8e5c1",
+      "status": "written"
+    },
+    {
+      "address": "0x18124",
+      "name": "AudioFile_Seek",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18124.c",
+      "sha256": "6fc4e433ff709649b294d6e937087e4ec7eaa635a00f79bd56f2d44269f5bac9",
+      "status": "written"
+    },
+    {
+      "address": "0x18130",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x18130.c",
+      "sha256": "5509daea1112b5c23c0e823ca740ffbf6ee0e06d7f0693f456c5e4d5f9ff7bd3",
+      "status": "written"
+    },
+    {
+      "address": "0x1813c",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x1813c.c",
+      "sha256": "4a1af528351ecc21c6ce5541e3b19aff53c9713a26da3a9e399845836af4f0bf",
+      "status": "written"
+    },
+    {
+      "address": "0x1814c",
+      "name": "plf_mem_free_virt",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1814c.c",
+      "sha256": "b87da6a0e744a5607a06097517d176f5eefc27953a76a568cc7670e2684eea5f",
+      "status": "written"
+    },
+    {
+      "address": "0x18158",
+      "name": "~SpRiscSound",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpRiscSound::~SpRiscSound",
+      "relative_path": "functions/0x18158.c",
+      "sha256": "a891ad1fdc626ffeec1bf4db0be61ef5b9402ad90e4ee6ac09b4fa127a97dbca",
+      "status": "written"
+    },
+    {
+      "address": "0x18164",
+      "name": "IPC_RegFunc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::IPC_RegFunc",
+      "relative_path": "functions/0x18164.c",
+      "sha256": "c3ff6552881ee9d69d36645f8c9c819e26937cbf49997d79be6e2b4276b66d7d",
+      "status": "written"
+    },
+    {
+      "address": "0x18170",
+      "name": "~SpMainAudio",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpMainAudio::~SpMainAudio",
+      "relative_path": "functions/0x18170.c",
+      "sha256": "361385704dd2cae57bc215771e101c6ae6c5430bda86da66f5d7f37ca6e488cd",
+      "status": "written"
+    },
+    {
+      "address": "0x1817c",
+      "name": "AUDIF_CmdProcess",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1817c.c",
+      "sha256": "48af6119903d68f2d70a052e0a75b9da3ccb27e9b4eccde970467ba4d64d6a0e",
+      "status": "written"
+    },
+    {
+      "address": "0x18188",
+      "name": "~SpRiscFifo",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpRiscFifo::~SpRiscFifo",
+      "relative_path": "functions/0x18188.c",
+      "sha256": "60aac89c10000deb6b4f8fc9cfe2ab41f9751b733748fa409ab4b0b7c8946930",
+      "status": "written"
+    },
+    {
+      "address": "0x18194",
+      "name": "getBsAvg",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpMediaStream::getBsAvg",
+      "relative_path": "functions/0x18194.c",
+      "sha256": "50817b3c0cbadf7c4e7413204a2c8e44f1c03bf8721ddf87fde96dbf35f9982d",
+      "status": "written"
+    },
+    {
+      "address": "0x181a0",
+      "name": "AUDIF_GetRiscSoundShareBufferPhys",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x181a0.c",
+      "sha256": "503c9a62afca4afda1062acddaac4d09cb3ae7a8f0412af0ad5e69713168f32c",
+      "status": "written"
+    },
+    {
+      "address": "0x181ac",
+      "name": "data",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ShareMemory::data",
+      "relative_path": "functions/0x181ac.c",
+      "sha256": "0158cb0a0f1978b353a5a27d28c8565f794c2dae17de3dd835b8bf19979512dc",
+      "status": "written"
+    },
+    {
+      "address": "0x181b8",
+      "name": "fsync",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fsync",
+      "relative_path": "functions/0x181b8.c",
+      "sha256": "5571521fd678d138a201e3bf9cd8c017c868c9e5b266e2ad2d309179ab6672e6",
+      "status": "written"
+    },
+    {
+      "address": "0x181c4",
+      "name": "SpRiscFifo",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpRiscFifo::SpRiscFifo",
+      "relative_path": "functions/0x181c4.c",
+      "sha256": "6d32096003148858d2f16c979c25c59e4524cb55f6effafd609df3d6d54b21b9",
+      "status": "written"
+    },
+    {
+      "address": "0x181d0",
+      "name": "pthread_attr_setschedparam",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_setschedparam",
+      "relative_path": "functions/0x181d0.c",
+      "sha256": "911c666b023647adaf7cddcdf122e5734c474710e4dcf59f58e3f3ab054501f2",
+      "status": "written"
+    },
+    {
+      "address": "0x181dc",
+      "name": "_checkTagType",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::_checkTagType",
+      "relative_path": "functions/0x181dc.c",
+      "sha256": "7ce6b6cf4743be37c9ca18c7b0c98d56d2ac3d213935468458cb395791200c69",
+      "status": "written"
+    },
+    {
+      "address": "0x181e8",
+      "name": "~ShareMemory",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ShareMemory::~ShareMemory",
+      "relative_path": "functions/0x181e8.c",
+      "sha256": "31460ebaa2b07d003951a5f4afb36387e870a84aff2e0910bc4dc184a6045ed2",
+      "status": "written"
+    },
+    {
+      "address": "0x181f4",
+      "name": "plf_cache_invalidate",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x181f4.c",
+      "sha256": "7b04e8406ee47b87d9bdb127e5458cd49fb8a863bc74662af266cfff58cede22",
+      "status": "written"
+    },
+    {
+      "address": "0x18200",
+      "name": "AUDIF_Clean_Audio_Buf",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18200.c",
+      "sha256": "0d59edf76fd089dfc61ad4b619018ab421cc35f18cf9856cd1ae6aeb6bd1b59d",
+      "status": "written"
+    },
+    {
+      "address": "0x1820c",
+      "name": "AUDIF_Set_BarrierPtr",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1820c.c",
+      "sha256": "28812c57fe366f15b5124ef9a0eff5afda9d36acc35e6fac2a57d5eff5ea556c",
+      "status": "written"
+    },
+    {
+      "address": "0x18218",
+      "name": "shmdt",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::shmdt",
+      "relative_path": "functions/0x18218.c",
+      "sha256": "426ab513c7b614e75c418f89eac4c0140c6566fa869dd3cb413910d214a29cff",
+      "status": "written"
+    },
+    {
+      "address": "0x18238",
+      "name": "__aeabi_atexit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+      "relative_path": "functions/0x18238.c",
+      "sha256": "8dacd2f7906916dc63a8e02379e53c6d910b71393a184b886a5c7546fc319ca9",
+      "status": "written"
+    },
+    {
+      "address": "0x18254",
+      "name": "_FS_OpenFileHandle",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18254.c",
+      "sha256": "45b3db26e465a2e153f083f0c8926003663380d4e4a08832b13bed72f3ab2851",
+      "status": "written"
+    },
+    {
+      "address": "0x18270",
+      "name": "convertDbToUint32",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAudSysController::convertDbToUint32",
+      "relative_path": "functions/0x18270.c",
+      "sha256": "f008a8710871ba583aa9a139dddbefc7ce796186a1d220220c1a62fa810ecffb",
+      "status": "written"
+    },
+    {
+      "address": "0x18280",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x18280.c",
+      "sha256": "02dbca0101eed2e3c9ca4310a78f26b37538b6830119d55aa9db9c8ed4a95276",
+      "status": "written"
+    },
+    {
+      "address": "0x1828c",
+      "name": "read",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::read",
+      "relative_path": "functions/0x1828c.c",
+      "sha256": "ae51006866d237c3a7780e841c167287c95938de2094b7735f821b8ded282685",
+      "status": "written"
+    },
+    {
+      "address": "0x1829c",
+      "name": "write",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::write",
+      "relative_path": "functions/0x1829c.c",
+      "sha256": "ea2105c33221721d897879a6d22aea20770a6e67338abe2133a40b255d0ef9ac",
+      "status": "written"
+    },
+    {
+      "address": "0x182a8",
+      "name": "_storeDumpInfoList",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::_storeDumpInfoList",
+      "relative_path": "functions/0x182a8.c",
+      "sha256": "d8b0f419def7d94a59e1b464d2699686842df4e8055950cdee58509ec06e3ed9",
+      "status": "written"
+    },
+    {
+      "address": "0x182b4",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x182b4.c",
+      "sha256": "f3eca4fd0edb092ca5d71b5ebbb4f92377cff5fa0e4fb300a0d410c8c0568c85",
+      "status": "written"
+    },
+    {
+      "address": "0x182c0",
+      "name": "audioPrint",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x182c0.c",
+      "sha256": "ffa5e85ce92c348cc7fcb584a9767697af5d72120fa025b61008d5d73d24ddf1",
+      "status": "written"
+    },
+    {
+      "address": "0x182cc",
+      "name": "AUDIF_Get_Bsbuf_Phys",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x182cc.c",
+      "sha256": "5861489df0f6faf1d6764ad226456826fb04fe9d1ea4e3986d171395f1006f59",
+      "status": "written"
+    },
+    {
+      "address": "0x182d8",
+      "name": "AUDIF_Get_DumpPtr",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x182d8.c",
+      "sha256": "ce6977fc9b815ae9ffe2cc97cf45630d454039eae7f8258a714b1fe626c0b7f4",
+      "status": "written"
+    },
+    {
+      "address": "0x182e4",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x182e4.c",
+      "sha256": "2a8ff20854cd74840430077994015d9e3c6376f8ee603cc896c47ebe6663ad3b",
+      "status": "written"
+    },
+    {
+      "address": "0x182f4",
+      "name": "pthread_mutex_unlock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+      "relative_path": "functions/0x182f4.c",
+      "sha256": "9a97624a05739c5955ea2bc2c4e556e10dded8048cc0dd976e2d936732ea1bd4",
+      "status": "written"
+    },
+    {
+      "address": "0x18300",
+      "name": "AudioAutoDump",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::AudioAutoDump",
+      "relative_path": "functions/0x18300.c",
+      "sha256": "b4095ca48a0f51fe9e896947f3ff5e0259155b43cc205fd943d0738d82053550",
+      "status": "written"
+    },
+    {
+      "address": "0x1830c",
+      "name": "FS_Fstat",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1830c.c",
+      "sha256": "803763b61293180e4e033da72a93a32b84d3e7fc9ad453a209ff8154276276fd",
+      "status": "written"
+    },
+    {
+      "address": "0x18318",
+      "name": "AUDIF_MixerCmd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18318.c",
+      "sha256": "81e1e32c17d02925bcf67b66da1a0bc6f0eb48321df10d63a696d87bc9bcd09d",
+      "status": "written"
+    },
+    {
+      "address": "0x18324",
+      "name": "fflush",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fflush",
+      "relative_path": "functions/0x18324.c",
+      "sha256": "c4b1c99ea941439d46fc0e20d200d18f7f85ef02837b92819897cdc98e816487",
+      "status": "written"
+    },
+    {
+      "address": "0x18340",
+      "name": "convertLinearToDb",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "VolumeMapper::convertLinearToDb",
+      "relative_path": "functions/0x18340.c",
+      "sha256": "35f3ab8a419fae4bf835df0475f4c4e2cfc59a53b4fa0f2b18db12d5328049a5",
+      "status": "written"
+    },
+    {
+      "address": "0x1834c",
+      "name": "AUDIF_AcodecCmd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1834c.c",
+      "sha256": "69f98c94616924ba28d20c01a560f635182794659b971b2ee8b7caecc9e4e8ce",
+      "status": "written"
+    },
+    {
+      "address": "0x18358",
+      "name": "ioctl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ioctl",
+      "relative_path": "functions/0x18358.c",
+      "sha256": "bc0d69b1585cecc05b09d4416242784d31ddfa61f31ce8a81d640706f238a910",
+      "status": "written"
+    },
+    {
+      "address": "0x18364",
+      "name": "IPC_Init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::IPC_Init",
+      "relative_path": "functions/0x18364.c",
+      "sha256": "86ed94926e57fcb1a5de66cc5feec2222867022f2e2f6452e3e73b12a7044ab6",
+      "status": "written"
+    },
+    {
+      "address": "0x18370",
+      "name": "pthread_mutex_lock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+      "relative_path": "functions/0x18370.c",
+      "sha256": "730bc8053840837b85029f906389142ecf0d61bb753ea1ff17c65df10d8e96b9",
+      "status": "written"
+    },
+    {
+      "address": "0x1837c",
+      "name": "strlen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strlen",
+      "relative_path": "functions/0x1837c.c",
+      "sha256": "529f48ea3ed1c68f04e5050109f30babd12f43a7d4ae1ee781b1533281e32026",
+      "status": "written"
+    },
+    {
+      "address": "0x18388",
+      "name": "SpRiscSound",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpRiscSound::SpRiscSound",
+      "relative_path": "functions/0x18388.c",
+      "sha256": "e4d68490effdb3d5024ea243773737a5c8f3422910a325781790592316878a80",
+      "status": "written"
+    },
+    {
+      "address": "0x18394",
+      "name": "AUDIF_DpsCmd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18394.c",
+      "sha256": "219ecc5817a9489ba2705a881aebfab1ef703a7f8d2d47feb814bd3ce94b0ddf",
+      "status": "written"
+    },
+    {
+      "address": "0x183a0",
+      "name": "plf_mem_noncache_alloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x183a0.c",
+      "sha256": "9b083d73861d4f7f459e30f592fb0f91d69a97e203c925db0f1939b152da40c1",
+      "status": "written"
+    },
+    {
+      "address": "0x183ac",
+      "name": "FS_Seek",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x183ac.c",
+      "sha256": "e20020ed77a6d19caecd15adb137fbdb16da855f2d0c4d46f717aa4888019c5d",
+      "status": "written"
+    },
+    {
+      "address": "0x183b8",
+      "name": "AudioFile_Write",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x183b8.c",
+      "sha256": "74fa1dd1c9adb63ac61193c9b778c57994ff4c5761b01154c9d9f3eebb18d3ae",
+      "status": "written"
+    },
+    {
+      "address": "0x183c4",
+      "name": "pthread_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_create",
+      "relative_path": "functions/0x183c4.c",
+      "sha256": "f407ff2e89cf6c2c5ce437941bcbc7ab00a0b65a032652c1c1f2c3b362070600",
+      "status": "written"
+    },
+    {
+      "address": "0x183d0",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x183d0.c",
+      "sha256": "6964b572fc80c8e6feb496ee4cbaa45885158644e1241c58d689b2eb742042ad",
+      "status": "written"
+    },
+    {
+      "address": "0x183dc",
+      "name": "~PerformanceChecker",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "PerformanceChecker::~PerformanceChecker",
+      "relative_path": "functions/0x183dc.c",
+      "sha256": "7c896c3a4718558db518a6a27737b9eaf397906809e1e157565662fbfcaeb07f",
+      "status": "written"
+    },
+    {
+      "address": "0x183e8",
+      "name": "feof",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::feof",
+      "relative_path": "functions/0x183e8.c",
+      "sha256": "c7e3e1e3ac199e2090484c5fbab7c6d33d52bb2e78d669ca271e5e05dc1f7eb0",
+      "status": "written"
+    },
+    {
+      "address": "0x183f4",
+      "name": "IPC_FunctionCall",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::IPC_FunctionCall",
+      "relative_path": "functions/0x183f4.c",
+      "sha256": "d16f937f81ec3730f2b219f90e0da765c92712fb3c46fc05bc333782fe5e63f9",
+      "status": "written"
+    },
+    {
+      "address": "0x18400",
+      "name": "pthread_attr_setinheritsched",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_setinheritsched",
+      "relative_path": "functions/0x18400.c",
+      "sha256": "2e33395ba5e89b6054b90eaa6f482f1aa3151c761b1d30da2c33ebdb3ca4be17",
+      "status": "written"
+    },
+    {
+      "address": "0x1840c",
+      "name": "strtol",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strtol",
+      "relative_path": "functions/0x1840c.c",
+      "sha256": "edddcc158c8c022b5af6d1134b9f9a30d8967595f6579a86939634dd9feaa3f6",
+      "status": "written"
+    },
+    {
+      "address": "0x18418",
+      "name": "strcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcpy",
+      "relative_path": "functions/0x18418.c",
+      "sha256": "40edb3814fec03ab14b37fa9e4a44bf7166d4c65d78e15d2929c86e13c24c59d",
+      "status": "written"
+    },
+    {
+      "address": "0x18424",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x18424.c",
+      "sha256": "04dc0a456cacbfa1f18a6f20c74438fa00d55d0670661d248a1d0ce798f37756",
+      "status": "written"
+    },
+    {
+      "address": "0x18430",
+      "name": "~SpMediaStream",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpMediaStream::~SpMediaStream",
+      "relative_path": "functions/0x18430.c",
+      "sha256": "26bf9e224406476a3e22dd852c21472d4cc6c75d7584c0d2362848bfcd4a3b59",
+      "status": "written"
+    },
+    {
+      "address": "0x1843c",
+      "name": "_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::_init",
+      "relative_path": "functions/0x1843c.c",
+      "sha256": "8489d7006584374ef0ce9d826ac45d31021da1587a9151a0a5ff5bc776ac62e2",
+      "status": "written"
+    },
+    {
+      "address": "0x18448",
+      "name": "FS_Read",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18448.c",
+      "sha256": "f5225cf1a05edaf034417825e93b934fe8f07aeb7753955b0f963e276f3d6161",
+      "status": "written"
+    },
+    {
+      "address": "0x18454",
+      "name": "FS_Open",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18454.c",
+      "sha256": "51a162f7014838954aecaa67044c64521244c1da42a0bb9462611292aaab5ed0",
+      "status": "written"
+    },
+    {
+      "address": "0x18460",
+      "name": "pthread_mutex_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+      "relative_path": "functions/0x18460.c",
+      "sha256": "b6deb088c494562650a043735f397a34d2d7cde6a6a3981a2e67903140275f29",
+      "status": "written"
+    },
+    {
+      "address": "0x1846c",
+      "name": "printf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::printf",
+      "relative_path": "functions/0x1846c.c",
+      "sha256": "eafe36ab29038d02099fa9ccba774912f712d6b90929495bec25601d0560524a",
+      "status": "written"
+    },
+    {
+      "address": "0x18478",
+      "name": "~SpAdcWithRt",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAdcWithRt::~SpAdcWithRt",
+      "relative_path": "functions/0x18478.c",
+      "sha256": "a7d8ca1369b30358fd3b97d99acb1d82ec5c185a460d2ca9261eedef42c9867c",
+      "status": "written"
+    },
+    {
+      "address": "0x18484",
+      "name": "~VolumeMapper",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "VolumeMapper::~VolumeMapper",
+      "relative_path": "functions/0x18484.c",
+      "sha256": "54e7c81f313e2ac668b03d59e74b78f69d60327bde4a925d528de301fb7e1b06",
+      "status": "written"
+    },
+    {
+      "address": "0x18490",
+      "name": "pthread_mutex_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+      "relative_path": "functions/0x18490.c",
+      "sha256": "24f3e4912c8dabe3f792cf455a9df29de78d4aa8f2c96bca70d65e705d2ce7df",
+      "status": "written"
+    },
+    {
+      "address": "0x1849c",
+      "name": "AUDTrkMgr_CmdProcess",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1849c.c",
+      "sha256": "223d752bc1c6e9ce555b4c1d4718674ae4c7c2493e97d28a9e68077c18fd7d7b",
+      "status": "written"
+    },
+    {
+      "address": "0x184ac",
+      "name": "close",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::close",
+      "relative_path": "functions/0x184ac.c",
+      "sha256": "48d295db11911c49b318e105ba133c535477cb620cc50fca512d523887f02f6b",
+      "status": "written"
+    },
+    {
+      "address": "0x184b8",
+      "name": "fwrite",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fwrite",
+      "relative_path": "functions/0x184b8.c",
+      "sha256": "96451c42d411203922cdaa7eb3cee33826fe8ee4e3968025d9682a9c00d96a5d",
+      "status": "written"
+    },
+    {
+      "address": "0x184c4",
+      "name": "SpAdc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAdc::SpAdc",
+      "relative_path": "functions/0x184c4.c",
+      "sha256": "1639c5e4aa1fddc067501e63d5d69de01cdeebd938515f00a47a6942b16dd030",
+      "status": "written"
+    },
+    {
+      "address": "0x184d0",
+      "name": "getBsAvg",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpMainAudio::getBsAvg",
+      "relative_path": "functions/0x184d0.c",
+      "sha256": "eb3ee2e5a272178336a2ac545219b4f2d33e15a4d1949715903a4a4753493046",
+      "status": "written"
+    },
+    {
+      "address": "0x184dc",
+      "name": "size",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ShareMemory::size",
+      "relative_path": "functions/0x184dc.c",
+      "sha256": "d74f80c4c2cb20241e821a759bcdc0fddca1a0394f9cb70d059459448b8488d8",
+      "status": "written"
+    },
+    {
+      "address": "0x184e8",
+      "name": "AudioFile_Close",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x184e8.c",
+      "sha256": "9c0c82eaf272cc480af65b173a246b4515459324397c69e558cb6f17120126c4",
+      "status": "written"
+    },
+    {
+      "address": "0x184f4",
+      "name": "_FS_GetFileTempReadBuffer",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x184f4.c",
+      "sha256": "c05a231896c867a58890c4aa7ff60180e59e189cbd5c0dc1da80ec6123f4fe4f",
+      "status": "written"
+    },
+    {
+      "address": "0x18500",
+      "name": "asGetChannelNumber",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18500.c",
+      "sha256": "57ce0a7d3f8a314572d9362463f1fddc5d595c7eef187f52acf153d1882c1b60",
+      "status": "written"
+    },
+    {
+      "address": "0x1850c",
+      "name": "AUDIF_DspInfoCmd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1850c.c",
+      "sha256": "8c804e29ef4c74fa77dea12666318c7767da2ab67d2ebfa887ec837add001d4c",
+      "status": "written"
+    },
+    {
+      "address": "0x18518",
+      "name": "strdup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strdup",
+      "relative_path": "functions/0x18518.c",
+      "sha256": "30804e12ef73a379fe98432aee71b4c2fc11de141f67482110b65841c9681d1f",
+      "status": "written"
+    },
+    {
+      "address": "0x18524",
+      "name": "SpMainAudio",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpMainAudio::SpMainAudio",
+      "relative_path": "functions/0x18524.c",
+      "sha256": "85f136df7d557b74196a79e64e4e281de06dbdfcafddc1d35df12ad961c1cb84",
+      "status": "written"
+    },
+    {
+      "address": "0x18530",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x18530.c",
+      "sha256": "1fe0ebe6c9e903ddea647dd1ab37f40077cb67f0aec999b1c7d8ca3f8e437d90",
+      "status": "written"
+    },
+    {
+      "address": "0x1853c",
+      "name": "plf_mem_free",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1853c.c",
+      "sha256": "18f8062868190e6296622f78b5b924235e70e79d139a22ce34ac851aefd26cbf",
+      "status": "written"
+    },
+    {
+      "address": "0x18548",
+      "name": "convertSeat",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAudSysController::convertSeat",
+      "relative_path": "functions/0x18548.c",
+      "sha256": "48f9c1a0272c183b4bda74875c4b177b87b37916e7b31d97d40ff0fd03298ff5",
+      "status": "written"
+    },
+    {
+      "address": "0x18564",
+      "name": "pthread_attr_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_init",
+      "relative_path": "functions/0x18564.c",
+      "sha256": "59db208ddacf752a8e950672f3bda6a073de2b1d2003ce9134e18beb66e79df9",
+      "status": "written"
+    },
+    {
+      "address": "0x18570",
+      "name": "_M_hook",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__detail::_List_node_base::_M_hook",
+      "relative_path": "functions/0x18570.c",
+      "sha256": "885958a029333022c7737cf91eb404fbd0e81f1fb7f6933fe1f6607f019a9612",
+      "status": "written"
+    },
+    {
+      "address": "0x1857c",
+      "name": "__aeabi_uldivmod",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_uldivmod",
+      "relative_path": "functions/0x1857c.c",
+      "sha256": "81ce1b32ee320c355f0d0c190cd72257c26b447e8c0662b6ad7eec246b2b2cdf",
+      "status": "written"
+    },
+    {
+      "address": "0x18588",
+      "name": "audioLog",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18588.c",
+      "sha256": "73b5dfd2404fc4d6e826c245df940a51e97375fb7e535e641818d112946ddd09",
+      "status": "written"
+    },
+    {
+      "address": "0x18594",
+      "name": "sleep",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sleep",
+      "relative_path": "functions/0x18594.c",
+      "sha256": "fee9e7e326d2cb9c8c2f9acb1558e56c59724208fde23e5715214f6f0d917412",
+      "status": "written"
+    },
+    {
+      "address": "0x185b0",
+      "name": "convertDbToLinear",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "VolumeMapper::convertDbToLinear",
+      "relative_path": "functions/0x185b0.c",
+      "sha256": "dd2204d42fce663f3d02520e7418de021b4998def7f4a74ce0f6c2885b2eeb69",
+      "status": "written"
+    },
+    {
+      "address": "0x185cc",
+      "name": "AUDIF_Get_BarrierPtr",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x185cc.c",
+      "sha256": "84b199afbff8174afa77a1064e97c6349ed588ea20a23ee7311e95c91be647c4",
+      "status": "written"
+    },
+    {
+      "address": "0x185d8",
+      "name": "AUDIF_VolumeCmd",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x185d8.c",
+      "sha256": "27ca4cd9073150912ff9f77fd14236d498212e1e144b51b77db8289ce47d656c",
+      "status": "written"
+    },
+    {
+      "address": "0x185e4",
+      "name": "convertState",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAudSysController::convertState",
+      "relative_path": "functions/0x185e4.c",
+      "sha256": "ee046ea86fe627912065304019f465e9964f462aebf8fd042f3d8329522a8d67",
+      "status": "written"
+    },
+    {
+      "address": "0x185f0",
+      "name": "AUDIF_Get_Bsbuf_Base",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x185f0.c",
+      "sha256": "14d9da852ded1c58853c60d3e2e4e0450c7833c3e1e871f5a881429e5c356427",
+      "status": "written"
+    },
+    {
+      "address": "0x18610",
+      "name": "puts",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::puts",
+      "relative_path": "functions/0x18610.c",
+      "sha256": "60b4cdecf81dded34da78ad20024403043d482150aeb21994badae4eb0ce280e",
+      "status": "written"
+    },
+    {
+      "address": "0x1861c",
+      "name": "~SpAdc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAdc::~SpAdc",
+      "relative_path": "functions/0x1861c.c",
+      "sha256": "a5af822aa013be2e8165511c9b9f0abb8006d01c5ef38915d25dae51c4af0d51",
+      "status": "written"
+    },
+    {
+      "address": "0x18628",
+      "name": "FS_Close",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18628.c",
+      "sha256": "fcc586a094f6d894266890507f292aacdf09af99d399f6495ffa5d2052a75b5b",
+      "status": "written"
+    },
+    {
+      "address": "0x18634",
+      "name": "shmctl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::shmctl",
+      "relative_path": "functions/0x18634.c",
+      "sha256": "f32855982fff22f7503def4bbeacfa0c8e0cefcad962f512f84c9d46c89a4e0c",
+      "status": "written"
+    },
+    {
+      "address": "0x18640",
+      "name": "_FS_CloseFileHandle",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18640.c",
+      "sha256": "b72e07dd9b71579764486455ab73ed7015fa23ca0621d9eb7f4f7557d3214579",
+      "status": "written"
+    },
+    {
+      "address": "0x1864c",
+      "name": "pthread_attr_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_destroy",
+      "relative_path": "functions/0x1864c.c",
+      "sha256": "e3592b738b723a7b0f9ae8710c9c8a44542b019fdadc54e46c8c10b17508b2dd",
+      "status": "written"
+    },
+    {
+      "address": "0x18658",
+      "name": "lseek",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::lseek",
+      "relative_path": "functions/0x18658.c",
+      "sha256": "4cbaa7eaefb47dd04689397f92392a1285d30be249ea90ff2a4d5f7ffb649c7b",
+      "status": "written"
+    },
+    {
+      "address": "0x18664",
+      "name": "munmap",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::munmap",
+      "relative_path": "functions/0x18664.c",
+      "sha256": "1056f1844f7afdec1aedb78e7c50d3f7e1bf6d2c73ceca7b496065eea4a06849",
+      "status": "written"
+    },
+    {
+      "address": "0x18670",
+      "name": "__fxstat",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__fxstat",
+      "relative_path": "functions/0x18670.c",
+      "sha256": "7e124e596e99601d4e6ea6de395d4cbd3dca74b0ce6fab2bbe867a7da20ae47c",
+      "status": "written"
+    },
+    {
+      "address": "0x1867c",
+      "name": "_deinit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::_deinit",
+      "relative_path": "functions/0x1867c.c",
+      "sha256": "331753479f1d6fd0c03f448a7e3b041cbc05106319c93116eeb7a6f14cf87537",
+      "status": "written"
+    },
+    {
+      "address": "0x18688",
+      "name": "SpHandsfree",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpHandsfree::SpHandsfree",
+      "relative_path": "functions/0x18688.c",
+      "sha256": "5503cb0928878c25d2487dc7b24d424687471467152d99d5fb5f8e1c3dbfdce8",
+      "status": "written"
+    },
+    {
+      "address": "0x18694",
+      "name": "updateShareBuffer",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpMainAudio::updateShareBuffer",
+      "relative_path": "functions/0x18694.c",
+      "sha256": "9d1284402502a0a9dc47ce146f334aafa11446c0cc9cdd6bcbcf9289beb0b248",
+      "status": "written"
+    },
+    {
+      "address": "0x186b0",
+      "name": "plf_mem_phys2virt",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x186b0.c",
+      "sha256": "cfac7c4a7574b46cc601cb9465aa3caffbf1e1b883cb0b4e21f04d0fc1906c0e",
+      "status": "written"
+    },
+    {
+      "address": "0x186bc",
+      "name": "_updateDumpConfigFile",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "AudioAutoDump::_updateDumpConfigFile",
+      "relative_path": "functions/0x186bc.c",
+      "sha256": "5b91d089b6ae7247c9c3350c42b36c7afcdc29e58f473a90f0fdd38637b64696",
+      "status": "written"
+    },
+    {
+      "address": "0x186d8",
+      "name": "snprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::snprintf",
+      "relative_path": "functions/0x186d8.c",
+      "sha256": "cc0f489b8d0110665f50846ec19dbfdb8ba8d4ea3030a1498296f00247ff359d",
+      "status": "written"
+    },
+    {
+      "address": "0x186e4",
+      "name": "strncmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strncmp",
+      "relative_path": "functions/0x186e4.c",
+      "sha256": "fcbefc4458155956fe8687c8386b2e9f892ef44fa53dac183fb1435ec938cedc",
+      "status": "written"
+    },
+    {
+      "address": "0x186f0",
+      "name": "regs0_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x186f0.c",
+      "sha256": "b3d68b09d447911a520e69084ad86a4403a4a662e5653ecc02c38642a6e55744",
+      "status": "written"
+    },
+    {
+      "address": "0x186fc",
+      "name": "AUDIF_GetRiscSoundShareBufferUnCache",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x186fc.c",
+      "sha256": "ac802a1be3a313e30a220c26eccd45b105262804e6471dc775100eec271f7f57",
+      "status": "written"
+    },
+    {
+      "address": "0x18708",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x18708.c",
+      "sha256": "ca5808c5e137edd649c71d85ce7778e15e4d33b0a5a3ced3f0a067366ef1dd27",
+      "status": "written"
+    },
+    {
+      "address": "0x18714",
+      "name": "convertFifoIdx",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpAudSysController::convertFifoIdx",
+      "relative_path": "functions/0x18714.c",
+      "sha256": "bfc95fe1b4299dfbb5cf4cfca8df77a7dc27824ba6bd70514a7b7db0cdac4e7b",
+      "status": "written"
+    },
+    {
+      "address": "0x18720",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x18720.c",
+      "sha256": "ae300d791b6f1f006c108c85054dea22ece2ff5586067efaaf77627cb6cdd745",
+      "status": "written"
+    },
+    {
+      "address": "0x1872c",
+      "name": "AUDTrkMgr_Set_DumpPtr",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1872c.c",
+      "sha256": "fbeca93b2b38001b64f33dd503ad45ef03b640fe6e34157cb53eb2e3515fc723",
+      "status": "written"
+    },
+    {
+      "address": "0x18738",
+      "name": "strcmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcmp",
+      "relative_path": "functions/0x18738.c",
+      "sha256": "d9adfc6dc1e1cd58351b5d6c759e470e21d2cd7b1ea5b123b2e0ed4e96b9a5f7",
+      "status": "written"
+    },
+    {
+      "address": "0x18744",
+      "name": "exit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::exit",
+      "relative_path": "functions/0x18744.c",
+      "sha256": "3ce2bffe71a59619c9973682516feb10e549e9f9be804c755714c51980ae6153",
+      "status": "written"
+    },
+    {
+      "address": "0x18750",
+      "name": "AUDIF_GET_MPSIZE",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18750.c",
+      "sha256": "14cf271ff5e4afd7d73038424f5a336e6d84413184854f9696d387741fb21956",
+      "status": "written"
+    },
+    {
+      "address": "0x1875c",
+      "name": "plf_cache_clean",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1875c.c",
+      "sha256": "b62bd66edd3878ce2dd0052bbc7bf67a58d8a3c332eb0a8e2f6b072d055b911c",
+      "status": "written"
+    },
+    {
+      "address": "0x18768",
+      "name": "__errno_location",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__errno_location",
+      "relative_path": "functions/0x18768.c",
+      "sha256": "356ff433a2cd86aa8ffe2721cb151f367576f444599976872cb7f90b18c27baa",
+      "status": "written"
+    },
+    {
+      "address": "0x18774",
+      "name": "GetFileSize",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18774.c",
+      "sha256": "984e549c2f70780bf2f11ce661cc9d5ffaf25e99192d84f8ed2c431fb9554448",
+      "status": "written"
+    },
+    {
+      "address": "0x18780",
+      "name": "AUDIF_GetRiscSoundShareBufferSize",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x18780.c",
+      "sha256": "b291014ce00d97041d61c72efc6a61b99a9a3f43170de5b3db1ff1bf7b26f033",
+      "status": "written"
+    },
+    {
+      "address": "0x1878c",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x1878c.c",
+      "sha256": "885087320eaa55345d8e2f938ffd5853c7f0278b6d41d85e08ff03f566dd09d1",
+      "status": "written"
+    },
+    {
+      "address": "0x18798",
+      "name": "~SpSnd",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "SpSnd::~SpSnd",
+      "relative_path": "functions/0x18798.c",
+      "sha256": "5872dd19ff407cc1186617aacbf34522f1c303489a54b597ab09e9139448a551",
+      "status": "written"
+    },
+    {
+      "address": "0x187a4",
+      "name": "getpagesize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::getpagesize",
+      "relative_path": "functions/0x187a4.c",
+      "sha256": "b146a38eb96fffc698f1a3eefd28068d52eb5ab6ce7506801978d801d1782ec1",
+      "status": "written"
+    },
+    {
+      "address": "0x187b0",
+      "name": "shmget",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::shmget",
+      "relative_path": "functions/0x187b0.c",
+      "sha256": "27e392c28b36abcfdf1145220f48d3d8582b8ea5e31897b91e6909a6ff9f80c4",
+      "status": "written"
+    },
+    {
+      "address": "0x187bc",
+      "name": "_FS_GetOneFromPool",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x187bc.c",
+      "sha256": "5be7ca17f13cde8ff372c9827fc82a030107d01836204b3ac9b7d9c7f623908d",
+      "status": "written"
+    },
+    {
+      "address": "0x187c8",
+      "name": "entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x187c8.c",
+      "sha256": "068d2d4a2af022eaa90a3f3c55c0781c2f5c69d43e869935d4767844bf9a416a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x187fc",
+      "name": "_INIT_2",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x187fc.c",
+      "sha256": "b8befe7c01c59956aefc0dc4433f394ba0dc39b6a2ca376b7e4e822aefb919ce",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18830",
+      "name": "_INIT_3",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18830.c",
+      "sha256": "406c422d3cf6839181a4226542b9a9cb307af9080db9f53f2b78f3ebcf492a58",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18864",
+      "name": "_INIT_4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18864.c",
+      "sha256": "8dfa78fdd34c44d3acc9d1f2d8980f6d78a63df57e7883551597aa3990e1c5b3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18898",
+      "name": "_INIT_5",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18898.c",
+      "sha256": "192a1ea1956d5f6df1b437db0381e71e10c2b083194357b9aac032ee72a8a3a9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x188cc",
+      "name": "_INIT_6",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x188cc.c",
+      "sha256": "a285a82a75879d33db04e19fea529e1afe37769176e6a887d69e0b8883a355c6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18900",
+      "name": "_INIT_7",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18900.c",
+      "sha256": "95115d0865839ba678ee7a0188269c0a6b8bcc6ed5d45ac10524920bb4082113",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18934",
+      "name": "_INIT_8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18934.c",
+      "sha256": "ca76405e6fa55289a396b6f35334c5e8153a9c9e96725a6aea8b2cea22b3e99b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18968",
+      "name": "_INIT_9",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18968.c",
+      "sha256": "8d813e18b170b350b6b1552e68004cd0dabe89a7295b782c1f049e51be604c1e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1899c",
+      "name": "_INIT_10",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1899c.c",
+      "sha256": "d77fe94eef6175264713c870c0f9482c976321d2586f10dafe5b23450888b683",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x189f0",
+      "name": "FUN_000189f0",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x189f0.c",
+      "sha256": "0cb8bfcb6732f51208bbe59f7f24a9a4974bc1636d743dd486150c66a11321fa",
+      "status": "written"
+    },
+    {
+      "address": "0x18a14",
+      "name": "FUN_00018a14",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18a14.c",
+      "sha256": "d7ad98ec0eed59ee6dd1f546157e3e5449e0ae949a7028ee57c6b2ca14c5d483",
+      "status": "written"
+    },
+    {
+      "address": "0x18a40",
+      "name": "FUN_00018a40",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18a40.c",
+      "sha256": "97fbd3cae77fb9ba55e15e4d1a0dcdf80a80f234a5ee0e602fb3f14bfd90d3ab",
+      "status": "written"
+    },
+    {
+      "address": "0x18a74",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18a74.c",
+      "sha256": "3cf3e01f87d1918d3a5f1d69938d7e9da1d6ab69ff1a6868c4e75e8dd2f75cba",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18ab4",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18ab4.c",
+      "sha256": "34483297d30edd15a32631fa559e473cf22d490005f6425123a0915ba57fa473",
+      "status": "written"
+    },
+    {
+      "address": "0x18ab8",
+      "name": "getOutTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::getOutTotalSize",
+      "relative_path": "functions/0x18ab8.c",
+      "sha256": "0afdc903d34f899de5755cffd6ff0cc8763a691c09aebdf277f8f7504b519a2a",
+      "status": "written"
+    },
+    {
+      "address": "0x18abc",
+      "name": "getInTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::getInTotalSize",
+      "relative_path": "functions/0x18abc.c",
+      "sha256": "714bc99183330cef1c92d61dcc8ff48c44a95f546f6d78e7adf29d098cc3afab",
+      "status": "written"
+    },
+    {
+      "address": "0x18ac0",
+      "name": "~SpAdc",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::~SpAdc",
+      "relative_path": "functions/0x18ac0.c",
+      "sha256": "890bf35ac05353d27ecaf3afd5f20fcd87a2020bcdc1817572dba6a2df05aca4",
+      "status": "written"
+    },
+    {
+      "address": "0x18b18",
+      "name": "~SpAdc",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::~SpAdc",
+      "relative_path": "functions/0x18b18.c",
+      "sha256": "194451d4eeed40c0505ed2c6215a4f3edf2fafec7bdfd80f93a9a4558c2aef7b",
+      "status": "written"
+    },
+    {
+      "address": "0x18b2c",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::init",
+      "relative_path": "functions/0x18b2c.c",
+      "sha256": "dc21e612fe3624f6940c5f51cc80ae6c3450a745c6b190174f65c2b106896906",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18b48",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::unInit",
+      "relative_path": "functions/0x18b48.c",
+      "sha256": "5479e0c13bbf8f53e41357d8da14b98628654443b067840b7ad6cfd50b08f06e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18b68",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::write",
+      "relative_path": "functions/0x18b68.c",
+      "sha256": "5e5cb5e2615c12857fe2a446f47ca59686e52e8d7d5892ece207846fa1c1db1e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18ba8",
+      "name": "getInFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::getInFreeSize",
+      "relative_path": "functions/0x18ba8.c",
+      "sha256": "59397b0b66cb3815202a3f574082b2db7563e9f118a9169ef1f873c6adbb83b2",
+      "status": "written"
+    },
+    {
+      "address": "0x18bb0",
+      "name": "getInUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::getInUsedSize",
+      "relative_path": "functions/0x18bb0.c",
+      "sha256": "6e905b187faaf7d1ce74f97595db302a81e77fa414e675464b83d6568a945a78",
+      "status": "written"
+    },
+    {
+      "address": "0x18bb8",
+      "name": "control",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::control",
+      "relative_path": "functions/0x18bb8.c",
+      "sha256": "d646c025f30d7efba8b9bfe9e179ff17d9d798610072aca77ac98351da14fe23",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18bc4",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::read",
+      "relative_path": "functions/0x18bc4.c",
+      "sha256": "296dabdcb18a8b2b06b9ef494d73705bbb36058d16e4a36add64f6257cf77cfa",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18d14",
+      "name": "getConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::getConfig",
+      "relative_path": "functions/0x18d14.c",
+      "sha256": "aec98e9ac10b9feb7ae8e9e4a12ff8805914cac00e9f9681357ba544064b821d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18d74",
+      "name": "SpAdc",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdc::SpAdc",
+      "relative_path": "functions/0x18d74.c",
+      "sha256": "006b60c0be22a5a43f0a0c52534a94a17dc8ee4bb48db402d2f2844c27233b5a",
+      "status": "written"
+    },
+    {
+      "address": "0x18da4",
+      "name": "loadAdcDriver",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18da4.c",
+      "sha256": "b56feb724cfe89c4c29f7118cb384461fdbb097363e182ebdcae39211dbe1804",
+      "status": "written"
+    },
+    {
+      "address": "0x18e60",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::init",
+      "relative_path": "functions/0x18e60.c",
+      "sha256": "ed21b065bf28f43f7f3fee9c84ba11ab7947589b9e70fab7ebecbcc88e3465a4",
+      "status": "written"
+    },
+    {
+      "address": "0x18e68",
+      "name": "getShareBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::getShareBuffer",
+      "relative_path": "functions/0x18e68.c",
+      "sha256": "8b41f186c6f6f8c4d630a24bae23f9bfea5de1591f867e25280fd03a0bac6593",
+      "status": "written"
+    },
+    {
+      "address": "0x18e6c",
+      "name": "getUsedBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::getUsedBuffer",
+      "relative_path": "functions/0x18e6c.c",
+      "sha256": "49994b67019da9cd96f2bb8fd9a90c9945a12bb39f7a653fd86b0a28691f2873",
+      "status": "written"
+    },
+    {
+      "address": "0x18e70",
+      "name": "getFreeBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::getFreeBuffer",
+      "relative_path": "functions/0x18e70.c",
+      "sha256": "f73cf61b377768f4b4036a1c6685f14bfbdc081b33b4e06090b10c475c03960d",
+      "status": "written"
+    },
+    {
+      "address": "0x18e74",
+      "name": "getFillBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::getFillBuffer",
+      "relative_path": "functions/0x18e74.c",
+      "sha256": "6b2355d5827747a6439faaf1444ab781042f7670e729cbcb5d53222157bdfbf5",
+      "status": "written"
+    },
+    {
+      "address": "0x18e78",
+      "name": "flush",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::flush",
+      "relative_path": "functions/0x18e78.c",
+      "sha256": "f0937d96bbcd889e12c924c5d1983bb1a48fa988b3c12ceba47899a68839729e",
+      "status": "written"
+    },
+    {
+      "address": "0x18e7c",
+      "name": "stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::stop",
+      "relative_path": "functions/0x18e7c.c",
+      "sha256": "37350dad68eee6d5388e58797b434c74efe75a8332e97658836705b0eaf8d020",
+      "status": "written"
+    },
+    {
+      "address": "0x18e80",
+      "name": "getSharedMem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::getSharedMem",
+      "relative_path": "functions/0x18e80.c",
+      "sha256": "283d8d69ac0fe28c86c2115e999242b41ed3512081b481482a848873e06d42dd",
+      "status": "written"
+    },
+    {
+      "address": "0x18e84",
+      "name": "setInBarPtr",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::setInBarPtr",
+      "relative_path": "functions/0x18e84.c",
+      "sha256": "2eeae00d82970c93002722fa6b4b2abb92c14a62f1ed93f491606aa75ade7ee1",
+      "status": "written"
+    },
+    {
+      "address": "0x18e88",
+      "name": "dumpDataStart",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::dumpDataStart",
+      "relative_path": "functions/0x18e88.c",
+      "sha256": "c870a30aa927464c34c2bac1b0ef8f083d6da4a118ae46e5e15adddf90a7bff0",
+      "status": "written"
+    },
+    {
+      "address": "0x18e8c",
+      "name": "dumpDataStop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::dumpDataStop",
+      "relative_path": "functions/0x18e8c.c",
+      "sha256": "6d5612ac2d0ccbcc0e1861f3a5c9d525247d55bba66e747be33623d4d3068682",
+      "status": "written"
+    },
+    {
+      "address": "0x18e90",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::init",
+      "relative_path": "functions/0x18e90.c",
+      "sha256": "674d958242f3ca2997ee19f24dd9c6447996bf4055d16c5b14ace5d6502bf7d2",
+      "status": "written"
+    },
+    {
+      "address": "0x18e94",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::unInit",
+      "relative_path": "functions/0x18e94.c",
+      "sha256": "9978685815047d01f3c2986c57197029d72473414fffcb437eac64c7ac7d3acb",
+      "status": "written"
+    },
+    {
+      "address": "0x18e98",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::write",
+      "relative_path": "functions/0x18e98.c",
+      "sha256": "f5ea91d14f832c4a6b491a18d86e1cc9a1a9e2250fd30813845e3fc73aebe6ea",
+      "status": "written"
+    },
+    {
+      "address": "0x18e9c",
+      "name": "getFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::getFreeSize",
+      "relative_path": "functions/0x18e9c.c",
+      "sha256": "5437d5862901d2ce63f9f6a89e1a6795b0feef76ba4d6797325b4cec8caa0e1e",
+      "status": "written"
+    },
+    {
+      "address": "0x18ea0",
+      "name": "configMixer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioDriver::configMixer",
+      "relative_path": "functions/0x18ea0.c",
+      "sha256": "16502a875bb04dd5ac0ae778aa445d75ec596fb976eea6439ab5e07785464dda",
+      "status": "written"
+    },
+    {
+      "address": "0x18ea4",
+      "name": "~AudioMutex",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioMutex::~AudioMutex",
+      "relative_path": "functions/0x18ea4.c",
+      "sha256": "54a084e704465b407727af167aae247b6841dc88a067dcc94e54118947aee573",
+      "status": "written"
+    },
+    {
+      "address": "0x18eb0",
+      "name": "getOutTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::getOutTotalSize",
+      "relative_path": "functions/0x18eb0.c",
+      "sha256": "3c811445facfb12091480a97a0b8066e141b73194f840780c1167cccca5ecc90",
+      "status": "written"
+    },
+    {
+      "address": "0x18eb4",
+      "name": "getInTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::getInTotalSize",
+      "relative_path": "functions/0x18eb4.c",
+      "sha256": "40c285b00917d684244b96308870ab68bd50b1b18ef70e5ba5d39a3adb9e903d",
+      "status": "written"
+    },
+    {
+      "address": "0x18eb8",
+      "name": "~SpAdcWithAec",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::~SpAdcWithAec",
+      "relative_path": "functions/0x18eb8.c",
+      "sha256": "dc698c982326153c877e3d342963fb2cc9a774ea31259e6bdb899df0e51c9491",
+      "status": "written"
+    },
+    {
+      "address": "0x18efc",
+      "name": "~SpAdcWithAec",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::~SpAdcWithAec",
+      "relative_path": "functions/0x18efc.c",
+      "sha256": "ea76b01f76d7cd99f2776f12bd6983ac4130d79a7895d32debe7c8402c8d1482",
+      "status": "written"
+    },
+    {
+      "address": "0x18f10",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::init",
+      "relative_path": "functions/0x18f10.c",
+      "sha256": "3707cb68fad02a4645aa898132b9489857b56e0bc6cf5e9f4b5dc8ecfe12682b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19168",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::unInit",
+      "relative_path": "functions/0x19168.c",
+      "sha256": "e8244cc9ca551e223f4f03403225f33ea81da5d669ae92ef7b6e3c9938ecb60e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x191c4",
+      "name": "getInFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::getInFreeSize",
+      "relative_path": "functions/0x191c4.c",
+      "sha256": "0367e2a020c10fde3ed8725a9afb49d16e60317a10eb45dbc07cb6fd4a5cdda0",
+      "status": "written"
+    },
+    {
+      "address": "0x191cc",
+      "name": "getOutUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::getOutUsedSize",
+      "relative_path": "functions/0x191cc.c",
+      "sha256": "c9b78842fa8b925cef11db48a37215745290253aeba698368fa52f2a2b1f69aa",
+      "status": "written"
+    },
+    {
+      "address": "0x191d4",
+      "name": "getInUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::getInUsedSize",
+      "relative_path": "functions/0x191d4.c",
+      "sha256": "7e1601aed2a8cdbf2af34145a471893797231daf91bf83ab1afbf8ac8e3d2b4e",
+      "status": "written"
+    },
+    {
+      "address": "0x191dc",
+      "name": "control",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::control",
+      "relative_path": "functions/0x191dc.c",
+      "sha256": "a1a8a454f126c07b5467b5f777a7f428883d0dfbaa85809f4b781520470cd421",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x191e8",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::write",
+      "relative_path": "functions/0x191e8.c",
+      "sha256": "522b146336eb6f93178fcf5e62ead3c69ad8c278a41af57c459c9abb4080702d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x192e0",
+      "name": "getConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::getConfig",
+      "relative_path": "functions/0x192e0.c",
+      "sha256": "676312d5a44563e8fab61f6ec93da3a915abc18cfe7e3f1cdd4d750b27585165",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19358",
+      "name": "getOutFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::getOutFreeSize",
+      "relative_path": "functions/0x19358.c",
+      "sha256": "2de64b0fd83d14135dd507620b53015e5bce87c04b96d2dab4683ed40581c0fa",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19374",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::read",
+      "relative_path": "functions/0x19374.c",
+      "sha256": "9f28a1bae09f2520b46dd5319b51686780be2c0b998066ead20b22ff856861d3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1950c",
+      "name": "SpAdcWithAec",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithAec::SpAdcWithAec",
+      "relative_path": "functions/0x1950c.c",
+      "sha256": "201a02ea5f1d1e1ad60ec271bc6e52d2c0ba225c016bc1949bf0bc84c1091edd",
+      "status": "written"
+    },
+    {
+      "address": "0x1953c",
+      "name": "loadAdcWithAecDriver",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1953c.c",
+      "sha256": "a0f61aa85f8e1e40ff925094485f0b586132306e418280dacde6a8d019ff95b0",
+      "status": "written"
+    },
+    {
+      "address": "0x19540",
+      "name": "getInTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::getInTotalSize",
+      "relative_path": "functions/0x19540.c",
+      "sha256": "19136b72b44b048884714ec019a4030376c1cc699b16d8eacbfa527b446df539",
+      "status": "written"
+    },
+    {
+      "address": "0x19544",
+      "name": "getSharedMem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::getSharedMem",
+      "relative_path": "functions/0x19544.c",
+      "sha256": "13faaccda6a73c27d2a699b4cf6dcfee93d2b4309e65eb9a14ce4a26402422a9",
+      "status": "written"
+    },
+    {
+      "address": "0x19558",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::write",
+      "relative_path": "functions/0x19558.c",
+      "sha256": "44057375f8b5ef0994996d40f342f547cf03756d15efa5e134fdcda64b2ae0ba",
+      "status": "written"
+    },
+    {
+      "address": "0x1955c",
+      "name": "control",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::control",
+      "relative_path": "functions/0x1955c.c",
+      "sha256": "b063757526e0afb9d11c683175ac3a32ce3a51a736f191636f847275f0427024",
+      "status": "written"
+    },
+    {
+      "address": "0x19560",
+      "name": "~SpAdcWithRt",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::~SpAdcWithRt",
+      "relative_path": "functions/0x19560.c",
+      "sha256": "721d9e3cf7fb5a6d35ffd9925b2452e9794a2b5c417db7e838029e5b5122aeeb",
+      "status": "written"
+    },
+    {
+      "address": "0x195a4",
+      "name": "~SpAdcWithRt",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::~SpAdcWithRt",
+      "relative_path": "functions/0x195a4.c",
+      "sha256": "ad9278a058c647a7d2d5166f8f2e810a75312ce466596525d68cb49f84892dba",
+      "status": "written"
+    },
+    {
+      "address": "0x195b8",
+      "name": "getInUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::getInUsedSize",
+      "relative_path": "functions/0x195b8.c",
+      "sha256": "c9baf196c33b1edc0f1256ddd414821565f6336c87f35b4450a45a308c3d3f66",
+      "status": "written"
+    },
+    {
+      "address": "0x195c0",
+      "name": "getInFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::getInFreeSize",
+      "relative_path": "functions/0x195c0.c",
+      "sha256": "d696436cda8a7eff847e8b855b6f62eb16b74120cbdeb0d00482298859f27479",
+      "status": "written"
+    },
+    {
+      "address": "0x195c8",
+      "name": "setInBarPtr",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::setInBarPtr",
+      "relative_path": "functions/0x195c8.c",
+      "sha256": "0da28a177456bcaa10480e0388bea8e3e0869d95394739ca29cac3ec2dcf382c",
+      "status": "written"
+    },
+    {
+      "address": "0x195d8",
+      "name": "stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::stop",
+      "relative_path": "functions/0x195d8.c",
+      "sha256": "2873ee5d0e32e0b9fc802788b31bbe25d2e26179b4a510cd73149942d96cc95b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1962c",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::init",
+      "relative_path": "functions/0x1962c.c",
+      "sha256": "8eb5e8c20edb4e470f76ea324f2e0d8f62e6227d36c9f6b2982acb1cd0c8e710",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19be8",
+      "name": "flush",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::flush",
+      "relative_path": "functions/0x19be8.c",
+      "sha256": "5c41164522a2d447a06c0b14dab4ba101d3d4add0ead172f8ecd87b8ac18db7a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19d1c",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::unInit",
+      "relative_path": "functions/0x19d1c.c",
+      "sha256": "984225215d41ce0d97d807ea6e157a0fd324a7d1ba18b6e3a3ecd02f015af184",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19d84",
+      "name": "getConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::getConfig",
+      "relative_path": "functions/0x19d84.c",
+      "sha256": "6549d226943c7acd38700f9fa8b9116616c8466a4acfc36821dd477ced614b39",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19dfc",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::read",
+      "relative_path": "functions/0x19dfc.c",
+      "sha256": "80b3f10ba2ca4f88fa6f769f65a15428be7b67bad792e3309f5e742a77061c83",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a188",
+      "name": "SpAdcWithRt",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::SpAdcWithRt",
+      "relative_path": "functions/0x1a188.c",
+      "sha256": "be4248c1fc09df17da3500f23e493ddb06ba5d5f02067657e59c8ad64b2d2eb0",
+      "status": "written"
+    },
+    {
+      "address": "0x1a208",
+      "name": "loadAdcWithRtDriver",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1a208.c",
+      "sha256": "2608c2ba55100efb06f4c1dfaddd9dc89401394b2289a1150f690e6f0c4f635e",
+      "status": "written"
+    },
+    {
+      "address": "0x1a260",
+      "name": "getOutTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::getOutTotalSize",
+      "relative_path": "functions/0x1a260.c",
+      "sha256": "a8be9e9d9471739a5b330aee3d69c0b445ad53c12e8b921efe4e4588eb619b3c",
+      "status": "written"
+    },
+    {
+      "address": "0x1a264",
+      "name": "getOutFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::getOutFreeSize",
+      "relative_path": "functions/0x1a264.c",
+      "sha256": "1d880a1013097ab15367dde4a8b0cc5ed2abe47407d4be79b78de3b55778068b",
+      "status": "written"
+    },
+    {
+      "address": "0x1a268",
+      "name": "getOutUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAdcWithRt::getOutUsedSize",
+      "relative_path": "functions/0x1a268.c",
+      "sha256": "e05684d7aa9978c56e81d5f23a10b385e0411501915f4a5d48cdc94e2ecb1067",
+      "status": "written"
+    },
+    {
+      "address": "0x1a270",
+      "name": "convertChannelIdx",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAudSysController::convertChannelIdx",
+      "relative_path": "functions/0x1a270.c",
+      "sha256": "553172d83eaecb96c15151e604fe5a1e80ceb0605f9a020e3f88d5e8cc83f87c",
+      "status": "written"
+    },
+    {
+      "address": "0x1a2b4",
+      "name": "convertSeat",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAudSysController::convertSeat",
+      "relative_path": "functions/0x1a2b4.c",
+      "sha256": "e10fcbfd2786263d5614bebd92f91b1c6bd2f323afa4d2627672a8a600eaf7c0",
+      "status": "written"
+    },
+    {
+      "address": "0x1a2c0",
+      "name": "convertState",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAudSysController::convertState",
+      "relative_path": "functions/0x1a2c0.c",
+      "sha256": "f037da96199df17f9d58f120a7223bf436ddc1a87b23df7585563ca854820457",
+      "status": "written"
+    },
+    {
+      "address": "0x1a2cc",
+      "name": "convertSource",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAudSysController::convertSource",
+      "relative_path": "functions/0x1a2cc.c",
+      "sha256": "2f0ac0aba023a143c58c1a497c6e7c081f1aba33c635062094c70f52f4beb03e",
+      "status": "written"
+    },
+    {
+      "address": "0x1a2e8",
+      "name": "convertFifoIdx",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAudSysController::convertFifoIdx",
+      "relative_path": "functions/0x1a2e8.c",
+      "sha256": "363d62e2b0c1f9c16b9627e69a8c3ae1bb2b19565b19d35821d7c587463a410f",
+      "status": "written"
+    },
+    {
+      "address": "0x1a2f4",
+      "name": "convertDbToUint32",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAudSysController::convertDbToUint32",
+      "relative_path": "functions/0x1a2f4.c",
+      "sha256": "38a3f620ffd5a348cc7734a610902f36e49f43c1dba47847607259143498f2b1",
+      "status": "written"
+    },
+    {
+      "address": "0x1a320",
+      "name": "control",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAudSysController::control",
+      "relative_path": "functions/0x1a320.c",
+      "sha256": "ed7ae3cfd7bda3a517651dea10d3da977cbab97c67ff98ab0a11627b9bb9c530",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x23c90",
+      "name": "SpAudSysController",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAudSysController::SpAudSysController",
+      "relative_path": "functions/0x23c90.c",
+      "sha256": "0405e1fce95553b034cb0efa9814b463db003d01e2bffb8f81847b40f9fc85b9",
+      "status": "written"
+    },
+    {
+      "address": "0x23cd0",
+      "name": "~SpAudSysController",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpAudSysController::~SpAudSysController",
+      "relative_path": "functions/0x23cd0.c",
+      "sha256": "148c96f246bf6365df69611d6daa71b88c8c9393895ad6201fec07a0fd295c0d",
+      "status": "written"
+    },
+    {
+      "address": "0x23d10",
+      "name": "getOutTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::getOutTotalSize",
+      "relative_path": "functions/0x23d10.c",
+      "sha256": "b3fe5b035994b91ea51b0a20aa6e02237e8cc2d4a35e87d3d798471a611150d8",
+      "status": "written"
+    },
+    {
+      "address": "0x23d14",
+      "name": "getInTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::getInTotalSize",
+      "relative_path": "functions/0x23d14.c",
+      "sha256": "69b9312fb34e8315d22f6d6aedf1e46a1b5ad4c10ac6bd978cf90900551fce59",
+      "status": "written"
+    },
+    {
+      "address": "0x23d18",
+      "name": "~SpHandsfree",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::~SpHandsfree",
+      "relative_path": "functions/0x23d18.c",
+      "sha256": "33269281a00506ac28486cb04e7dd4af91dff2c9b31b6142ba4a6fb6e804488a",
+      "status": "written"
+    },
+    {
+      "address": "0x23d5c",
+      "name": "~SpHandsfree",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::~SpHandsfree",
+      "relative_path": "functions/0x23d5c.c",
+      "sha256": "3e155a7016d90610d80c3f4e44aa69c571ec845862544b34fcda98e8b0ea4ad5",
+      "status": "written"
+    },
+    {
+      "address": "0x23d70",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::init",
+      "relative_path": "functions/0x23d70.c",
+      "sha256": "e22c706dfad680e544c8c7c475f4a33fc3a011bf49352aceafe2b52913d380d8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x23f48",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::unInit",
+      "relative_path": "functions/0x23f48.c",
+      "sha256": "0001de83d053e07b3bd1065c59ca682cb44d81a14301a7cffb21d99636d8b7a2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x23f9c",
+      "name": "getInFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::getInFreeSize",
+      "relative_path": "functions/0x23f9c.c",
+      "sha256": "39fc00f6dfefa1833657dd545945e4b7c3534b39b393b6a2a9344db603edec9a",
+      "status": "written"
+    },
+    {
+      "address": "0x23fa4",
+      "name": "getOutUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::getOutUsedSize",
+      "relative_path": "functions/0x23fa4.c",
+      "sha256": "25350099d6d4c7e01ace9c8fc9f4fd229226b895247da83f3380c9482cc6fd3a",
+      "status": "written"
+    },
+    {
+      "address": "0x23fac",
+      "name": "getInUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::getInUsedSize",
+      "relative_path": "functions/0x23fac.c",
+      "sha256": "0b102bf1d6cd7a7d6d6f298635ce5b0780108b495006a3fc4a2e9285e9d8962e",
+      "status": "written"
+    },
+    {
+      "address": "0x23fb4",
+      "name": "control",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::control",
+      "relative_path": "functions/0x23fb4.c",
+      "sha256": "b29cfc866537233eb00e6288b3b9dcfdc2c33ca4cdbdabb233199089cd1fff25",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x23fc0",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::read",
+      "relative_path": "functions/0x23fc0.c",
+      "sha256": "5a49d8028b1cc822e11d2e00b97a03c57ea421d27c95643a902486312c551231",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x24078",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::write",
+      "relative_path": "functions/0x24078.c",
+      "sha256": "ed1e933ecdaa25a344f7b5b900ac8c562ad65fd67dffcaa3d806188a0044783a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x24170",
+      "name": "getConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::getConfig",
+      "relative_path": "functions/0x24170.c",
+      "sha256": "4deaa67c1643fbb9d2e3192f40bfbe845016bd9e4a6e9e62369508f28025501d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x241e8",
+      "name": "getOutFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::getOutFreeSize",
+      "relative_path": "functions/0x241e8.c",
+      "sha256": "9a076f0a7db4267a22c8fcdb069b73cdd68c93f1c43acf02a1b5519a863e6500",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x24204",
+      "name": "SpHandsfree",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpHandsfree::SpHandsfree",
+      "relative_path": "functions/0x24204.c",
+      "sha256": "408aa0682ad2d0621cd699528d2719b75aef3613b8201dc219305377c523371d",
+      "status": "written"
+    },
+    {
+      "address": "0x24234",
+      "name": "loadVoiceDriver",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x24234.c",
+      "sha256": "edfcb5daf76d15258c78b2745bb654d6c51135e77526735c11dc94e76a5826bc",
+      "status": "written"
+    },
+    {
+      "address": "0x2428c",
+      "name": "getOutTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::getOutTotalSize",
+      "relative_path": "functions/0x2428c.c",
+      "sha256": "813550e8fbae412a6e85d137286dc2e5d099991b0e4b93ca708a8ec500301ba4",
+      "status": "written"
+    },
+    {
+      "address": "0x24290",
+      "name": "getInUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::getInUsedSize",
+      "relative_path": "functions/0x24290.c",
+      "sha256": "f3152287ab9d537c0315c0d6bd827b6de338a728c9357694c9de9bbf2bfad8f5",
+      "status": "written"
+    },
+    {
+      "address": "0x24294",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::read",
+      "relative_path": "functions/0x24294.c",
+      "sha256": "87a6781d3f8dbcae75508355c4b8906af26272df32ce3006995a90e64d70f0b6",
+      "status": "written"
+    },
+    {
+      "address": "0x24298",
+      "name": "getShareBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::getShareBuffer",
+      "relative_path": "functions/0x24298.c",
+      "sha256": "4bcb5142f920086c9de1e74265a4cc778137328e1377fa3835b86032d2df3dae",
+      "status": "written"
+    },
+    {
+      "address": "0x242a0",
+      "name": "getUsedBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::getUsedBuffer",
+      "relative_path": "functions/0x242a0.c",
+      "sha256": "f9de52aac60f44cfb04ceccb2ca2bd2a3749aa98cda3d32201939e7c845d6322",
+      "status": "written"
+    },
+    {
+      "address": "0x242a8",
+      "name": "getFillBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::getFillBuffer",
+      "relative_path": "functions/0x242a8.c",
+      "sha256": "f07f85cb488b1030e17cbf5052e229b9302150fe8458c735a888503f49693807",
+      "status": "written"
+    },
+    {
+      "address": "0x242d4",
+      "name": "~SpMainAudio",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::~SpMainAudio",
+      "relative_path": "functions/0x242d4.c",
+      "sha256": "eda21fe78ecc5b11bc14badc201ccd7c73c4709ea05772309320e41e30801697",
+      "status": "written"
+    },
+    {
+      "address": "0x24348",
+      "name": "~SpMainAudio",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::~SpMainAudio",
+      "relative_path": "functions/0x24348.c",
+      "sha256": "d42a1c15b3d6bd12724f4f679089f14a14d88095e6fd3903714e62bd7b462442",
+      "status": "written"
+    },
+    {
+      "address": "0x2435c",
+      "name": "dumpDataStop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::dumpDataStop",
+      "relative_path": "functions/0x2435c.c",
+      "sha256": "74ddd396e9d695572a6b32eead4cae05edbcc7fc95b928ff4fbb78b854613d7e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x243b4",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::init",
+      "relative_path": "functions/0x243b4.c",
+      "sha256": "b57da5230ed5ac20e3d4ca5542a6cdcb63de7a3ee27dc87384499a41c221d8e4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2463c",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::init",
+      "relative_path": "functions/0x2463c.c",
+      "sha256": "6dc84a8b91f7b8751a32162f057e8615ec0359a4e1105c412d0327c75cf374d0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x24b44",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::unInit",
+      "relative_path": "functions/0x24b44.c",
+      "sha256": "91deed8ecbbb882a9923d4dc3ce62ad0d152e8bdab0845e9bc872be92cf67221",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x24c3c",
+      "name": "flush",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::flush",
+      "relative_path": "functions/0x24c3c.c",
+      "sha256": "fc4661f196fe856e279671ea8a9551a03112055c4776ba26fc5d43574dbf12b1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x24e90",
+      "name": "getOutUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::getOutUsedSize",
+      "relative_path": "functions/0x24e90.c",
+      "sha256": "1546e3d4c05c0edd35e782ae9e71f9e707c09c6168ede42a7408f65d78de2f51",
+      "status": "written"
+    },
+    {
+      "address": "0x24e98",
+      "name": "control",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::control",
+      "relative_path": "functions/0x24e98.c",
+      "sha256": "09676f9172a00bb6422e4d8ee8f2bb8d15f6d3f5f61ff148951f7cdb558173bd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x24ea4",
+      "name": "getFreeBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::getFreeBuffer",
+      "relative_path": "functions/0x24ea4.c",
+      "sha256": "45d867498aa6e197da08da0d308957cffc0dc6cf8b1479d950b99571a5156d32",
+      "status": "written"
+    },
+    {
+      "address": "0x24ed0",
+      "name": "dumpDataStart",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::dumpDataStart",
+      "relative_path": "functions/0x24ed0.c",
+      "sha256": "fea951a095640db37ef95b706c1e52ad6cb19cb969185a2ded42c34a9354c8d9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x24f6c",
+      "name": "getConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::getConfig",
+      "relative_path": "functions/0x24f6c.c",
+      "sha256": "6f86f511e62976c68192843daed23188f5b212fadda182ac6ef88d05b2cf3c67",
+      "status": "written"
+    },
+    {
+      "address": "0x24fd4",
+      "name": "getOutFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::getOutFreeSize",
+      "relative_path": "functions/0x24fd4.c",
+      "sha256": "d27b5a33b5b411f719ceec70d8283371d846ff5428be15a1fa1d055162b6c306",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x24ff4",
+      "name": "SpMainAudio",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::SpMainAudio",
+      "relative_path": "functions/0x24ff4.c",
+      "sha256": "ca22f945a66a2701aa6946fff3e01d3c122fbfb4a73d1756b4188c4f5f3fb097",
+      "status": "written"
+    },
+    {
+      "address": "0x250a8",
+      "name": "updateShareBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::updateShareBuffer",
+      "relative_path": "functions/0x250a8.c",
+      "sha256": "d30d64cb6cd6a255c989066bb4cbd7ad05b3818e339c2cfc0f278e71765f616a",
+      "status": "written"
+    },
+    {
+      "address": "0x2515c",
+      "name": "getBsAvg",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::getBsAvg",
+      "relative_path": "functions/0x2515c.c",
+      "sha256": "db8567ddf1d201fef9228ae95f89fd791ee592f5ae0f8f7c3c7b741191eb6ce3",
+      "status": "written"
+    },
+    {
+      "address": "0x25184",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMainAudio::write",
+      "relative_path": "functions/0x25184.c",
+      "sha256": "46d7189f68643ff11ad5bcaae25dfea03b8d1fb61a8512b49c430caf7f2d4fe8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x25530",
+      "name": "loadMainAudioDriver",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x25530.c",
+      "sha256": "9a0015421bd4cd095cf3fbe48d9692d5cfa3cbf733ee634860835de3fd48cb1e",
+      "status": "written"
+    },
+    {
+      "address": "0x25588",
+      "name": "getOutTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::getOutTotalSize",
+      "relative_path": "functions/0x25588.c",
+      "sha256": "fdc6607ed6666cada3159d5b7c801820d4b229b4f78f3d312ae472bb6f02a3b9",
+      "status": "written"
+    },
+    {
+      "address": "0x2558c",
+      "name": "getInFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::getInFreeSize",
+      "relative_path": "functions/0x2558c.c",
+      "sha256": "239d7128c0b6f90ce01c82a8864dbe6a4344ab7fd1819e41dca280f163bf162f",
+      "status": "written"
+    },
+    {
+      "address": "0x25590",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::read",
+      "relative_path": "functions/0x25590.c",
+      "sha256": "43e1a0bb88d52611043aeba3d49d4375fcb2964ca79fad4eb2af60e1daa100b7",
+      "status": "written"
+    },
+    {
+      "address": "0x25594",
+      "name": "~SpMediaStream",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::~SpMediaStream",
+      "relative_path": "functions/0x25594.c",
+      "sha256": "638ee605ee4329c85490b062883790cf430e0df6a846fd04822b90838c23f29d",
+      "status": "written"
+    },
+    {
+      "address": "0x255d8",
+      "name": "~SpMediaStream",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::~SpMediaStream",
+      "relative_path": "functions/0x255d8.c",
+      "sha256": "d7347887209b9beb685fc481da7e281b557f6c68ae7101cf43613077a12f59ff",
+      "status": "written"
+    },
+    {
+      "address": "0x255ec",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::init",
+      "relative_path": "functions/0x255ec.c",
+      "sha256": "b1bc0a4796f5d1fc194a91faa91d3abb0feb8d5bf54efbefd69eb08f9e8266d6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x25894",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::unInit",
+      "relative_path": "functions/0x25894.c",
+      "sha256": "539e73e765177872d1cfbe86c9bc0b0974cb7885f33b98374485776dab68a3e2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x25928",
+      "name": "getOutUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::getOutUsedSize",
+      "relative_path": "functions/0x25928.c",
+      "sha256": "a82e8492aa5b2f93c41df8fd4d402e3b23b50841d596b063cdc20d5bf9a38cad",
+      "status": "written"
+    },
+    {
+      "address": "0x25930",
+      "name": "control",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::control",
+      "relative_path": "functions/0x25930.c",
+      "sha256": "c1b8892f77c6173e44fbee7414480b883ef1093f4ba1f4c38efdfbbffed736ed",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2593c",
+      "name": "getConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::getConfig",
+      "relative_path": "functions/0x2593c.c",
+      "sha256": "5cca63f4e6ab7e8ebea8e9c6a90ca85055bcc606e466d9e03ae7d4c8a0bf8f47",
+      "status": "written"
+    },
+    {
+      "address": "0x2599c",
+      "name": "getOutFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::getOutFreeSize",
+      "relative_path": "functions/0x2599c.c",
+      "sha256": "b587b020033cebc48c322a35eb5c4579f20cb8c7c8a7fa396705e28479035d9d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x259b8",
+      "name": "SpMediaStream",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::SpMediaStream",
+      "relative_path": "functions/0x259b8.c",
+      "sha256": "1c354a300348a3012fe693c9ac672bda5d2b51cbb603ee9710a30be5d8580875",
+      "status": "written"
+    },
+    {
+      "address": "0x25a3c",
+      "name": "getBsAvg",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::getBsAvg",
+      "relative_path": "functions/0x25a3c.c",
+      "sha256": "a49d3c78b26e9b58a39300557dbbdf967f8c70837036def257d0eda15dd26cde",
+      "status": "written"
+    },
+    {
+      "address": "0x25a64",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpMediaStream::write",
+      "relative_path": "functions/0x25a64.c",
+      "sha256": "1cacad12f5ff6dc2a18ca71f67822b2d9946e3a9107b32f6c2f0de5b19cbbd2d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x25d44",
+      "name": "loadMusicDriver",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x25d44.c",
+      "sha256": "7434552ba6df87d69ba37d59dc217685c24a7f32d03c9a4a1827d51090df1925",
+      "status": "written"
+    },
+    {
+      "address": "0x25d9c",
+      "name": "getOutTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::getOutTotalSize",
+      "relative_path": "functions/0x25d9c.c",
+      "sha256": "0da32d1ca207c759deb6ee4c23091b58589bad591cc3b2e19c52597cffdcc741",
+      "status": "written"
+    },
+    {
+      "address": "0x25da0",
+      "name": "getInUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::getInUsedSize",
+      "relative_path": "functions/0x25da0.c",
+      "sha256": "9cfd84cb5aa04a4262f442a71eb459ae589c6c7e9a2e79e33f7b2b90a3318c06",
+      "status": "written"
+    },
+    {
+      "address": "0x25da4",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::read",
+      "relative_path": "functions/0x25da4.c",
+      "sha256": "d4ca77cf63662ddaf3186af6fcbebf238a1ec5396836dd2a38eab33696fa23ec",
+      "status": "written"
+    },
+    {
+      "address": "0x25da8",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::unInit",
+      "relative_path": "functions/0x25da8.c",
+      "sha256": "57048930a78b500d88c7ee1f55d9fa1df91feb86414c808d6cde087b3872fbb4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x25de8",
+      "name": "~SpRiscFifo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::~SpRiscFifo",
+      "relative_path": "functions/0x25de8.c",
+      "sha256": "4243939b404dfbb963d4f35a7381f138ca478558b27212f8b5794f97cb6b1c1e",
+      "status": "written"
+    },
+    {
+      "address": "0x25e44",
+      "name": "~SpRiscFifo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::~SpRiscFifo",
+      "relative_path": "functions/0x25e44.c",
+      "sha256": "b2b42870351a73b4cc35c49ddd210ade4593126f3e034c8f3612fac4ddd997d1",
+      "status": "written"
+    },
+    {
+      "address": "0x25e58",
+      "name": "getOutFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::getOutFreeSize",
+      "relative_path": "functions/0x25e58.c",
+      "sha256": "3e613925e497039f9da85316a9a8c8f2ff84e31f531d251699e053192a6baa5b",
+      "status": "written"
+    },
+    {
+      "address": "0x25e6c",
+      "name": "getOutUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::getOutUsedSize",
+      "relative_path": "functions/0x25e6c.c",
+      "sha256": "1e7d075231963ffbcbd570e99eb2b3cf005fd63c01d669acdde742bfcc841731",
+      "status": "written"
+    },
+    {
+      "address": "0x25e84",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::init",
+      "relative_path": "functions/0x25e84.c",
+      "sha256": "2e6ceada55ab2fca26ca6c16089b7d600af8949803deff717f5c1ae70684b83a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x25f60",
+      "name": "control",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::control",
+      "relative_path": "functions/0x25f60.c",
+      "sha256": "12523ef3c8b0b695dce26cedc9f5e557cf7613330dbbd3626adc1ed127d44538",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x25f6c",
+      "name": "dumpDataStart",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::dumpDataStart",
+      "relative_path": "functions/0x25f6c.c",
+      "sha256": "ca8e84c50f891b68bfb19d64ab3852339d92b1f26ea684540dc5666954f9c811",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x25fb0",
+      "name": "dumpDataStop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::dumpDataStop",
+      "relative_path": "functions/0x25fb0.c",
+      "sha256": "e592d406c6c3a0b38e09d3287affc279efd1ec6ac87e20cf1f767595e1fae3aa",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x25ff4",
+      "name": "getConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::getConfig",
+      "relative_path": "functions/0x25ff4.c",
+      "sha256": "3d5f3b86de34baedb5a37a4fc538f26315314b27efa272831c6212c7dbc2b4db",
+      "status": "written"
+    },
+    {
+      "address": "0x26054",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::write",
+      "relative_path": "functions/0x26054.c",
+      "sha256": "4be4451becbafe062860568a17647a910dbc3beadd115c03bf9cd08ddfc07a7b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x260d4",
+      "name": "SpRiscFifo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscFifo::SpRiscFifo",
+      "relative_path": "functions/0x260d4.c",
+      "sha256": "bf8a5c5d573d2017d22f073dce000f2015f3b4a1aed389be9a12bba538354b7a",
+      "status": "written"
+    },
+    {
+      "address": "0x26154",
+      "name": "loadRiscFifoDriver",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x26154.c",
+      "sha256": "61776626dfb18aa7cffc89e5ba5b395e908e12444463f5702ac79e3c08b13cbd",
+      "status": "written"
+    },
+    {
+      "address": "0x261ac",
+      "name": "~SpRiscSound",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::~SpRiscSound",
+      "relative_path": "functions/0x261ac.c",
+      "sha256": "3126eccb52bed9815accb019ba4385826d2a909da27aa00a60576dc7b9d7d348",
+      "status": "written"
+    },
+    {
+      "address": "0x261b0",
+      "name": "getOutTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::getOutTotalSize",
+      "relative_path": "functions/0x261b0.c",
+      "sha256": "e25b6df3b1ec6086d03db1d2bce4c02f7a3e41a3cc825700ec49762ccf30100a",
+      "status": "written"
+    },
+    {
+      "address": "0x261b4",
+      "name": "getInTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::getInTotalSize",
+      "relative_path": "functions/0x261b4.c",
+      "sha256": "6dddfd0d60ac751156d1e666397cbd2ffe3f22fe459f34534f4d2813670e80fb",
+      "status": "written"
+    },
+    {
+      "address": "0x261b8",
+      "name": "~SpRiscSound",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::~SpRiscSound",
+      "relative_path": "functions/0x261b8.c",
+      "sha256": "d11ec40f339c386ccc5c404c7629f38977d4c34a3f254f99e5dd0c94d5256595",
+      "status": "written"
+    },
+    {
+      "address": "0x261cc",
+      "name": "getOutFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::getOutFreeSize",
+      "relative_path": "functions/0x261cc.c",
+      "sha256": "30739d55b72307f6598af414c0fa0cc070fd54a90a36d914ed61211b1e022af3",
+      "status": "written"
+    },
+    {
+      "address": "0x261e0",
+      "name": "getOutUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::getOutUsedSize",
+      "relative_path": "functions/0x261e0.c",
+      "sha256": "e7dfdfebce2bb13421f99583c5c8729a71b95e63cb54ceed9368d796ce81af92",
+      "status": "written"
+    },
+    {
+      "address": "0x261f8",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::init",
+      "relative_path": "functions/0x261f8.c",
+      "sha256": "062596eafda4ed3a023fe315f56326e74e313e1a48ed5943e18955f4b1afa7c5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x262ec",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::unInit",
+      "relative_path": "functions/0x262ec.c",
+      "sha256": "4872a8154f62fa5b9d10ed223f7d2bb9ea4b3ec1ef30669c1f3b74889a3e8937",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2630c",
+      "name": "getInFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::getInFreeSize",
+      "relative_path": "functions/0x2630c.c",
+      "sha256": "3b1232b981d52cb04ac5b097a4485544007ed7c2ab50e903ba8cd27ee8205b63",
+      "status": "written"
+    },
+    {
+      "address": "0x26314",
+      "name": "getInUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::getInUsedSize",
+      "relative_path": "functions/0x26314.c",
+      "sha256": "57f0ce6f4eb7e51b8d19c68d70eeede4312b0400d8b7572d84326478e12a9d5e",
+      "status": "written"
+    },
+    {
+      "address": "0x2631c",
+      "name": "control",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::control",
+      "relative_path": "functions/0x2631c.c",
+      "sha256": "bd435db06549a6cf9fd90e4b39045f71589f97c2b5103b1705897cdfc7a8e36f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26328",
+      "name": "getConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::getConfig",
+      "relative_path": "functions/0x26328.c",
+      "sha256": "ffef4858ea3263cad1dae1bfa30d2a4b37a2183ed0264163f3d86d38b3d52640",
+      "status": "written"
+    },
+    {
+      "address": "0x26384",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::write",
+      "relative_path": "functions/0x26384.c",
+      "sha256": "afd3daa82c3eb4ebda574a2f2549fe130e057a855c452b289260ca986bee508d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26400",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::read",
+      "relative_path": "functions/0x26400.c",
+      "sha256": "8b1ac2d392ffeb48daa2132962d95c397014bb7ca432e9fb9ae0166d62c755c8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26568",
+      "name": "SpRiscSound",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpRiscSound::SpRiscSound",
+      "relative_path": "functions/0x26568.c",
+      "sha256": "b5a3ed2e76baaed5408f2835ca547e513d47c3207c48ab9311195262d91fba0f",
+      "status": "written"
+    },
+    {
+      "address": "0x26598",
+      "name": "loadDriver",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x26598.c",
+      "sha256": "4d46709bbc37a8506a88318552480ad320a9c1cb65a06dcd397eae5743893b35",
+      "status": "written"
+    },
+    {
+      "address": "0x26710",
+      "name": "getOutTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::getOutTotalSize",
+      "relative_path": "functions/0x26710.c",
+      "sha256": "6342eb5df8e3f850b111b7b05a27a05d8f1fab823512b5f96248be128aac14e6",
+      "status": "written"
+    },
+    {
+      "address": "0x26714",
+      "name": "getInTotalSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::getInTotalSize",
+      "relative_path": "functions/0x26714.c",
+      "sha256": "43d3f24975430488a174ecbae41716935005658c53cde16ac3cebe36c83d3c11",
+      "status": "written"
+    },
+    {
+      "address": "0x26718",
+      "name": "configMixer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::configMixer",
+      "relative_path": "functions/0x26718.c",
+      "sha256": "37d587f0b26afc358310ad45c7927fbf71b9c0360c72ef480524ee0af2cfe7b2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26724",
+      "name": "~SpSnd",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::~SpSnd",
+      "relative_path": "functions/0x26724.c",
+      "sha256": "dda2932e5ca20c2d8cb9ab5ab98e1948edc0b1214dd1f31f59c0e4487dba1fb9",
+      "status": "written"
+    },
+    {
+      "address": "0x26784",
+      "name": "~SpSnd",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::~SpSnd",
+      "relative_path": "functions/0x26784.c",
+      "sha256": "a6aafa7c29739a8c7aeb49ee2d4386bfb99f3182a1c2aa46ef45ec82d2f37c1e",
+      "status": "written"
+    },
+    {
+      "address": "0x26798",
+      "name": "read",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::read",
+      "relative_path": "functions/0x26798.c",
+      "sha256": "51d095d69293ab9d2c0991215e255a0fbf8abffea98120bf59cd4a22c929a34f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x267fc",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::init",
+      "relative_path": "functions/0x267fc.c",
+      "sha256": "b10d6a093ba66e3628e77ca6889a1e7fdefbe92808c4fe36779c9ac009cb5193",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x268ec",
+      "name": "getOutUsedSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::getOutUsedSize",
+      "relative_path": "functions/0x268ec.c",
+      "sha256": "3625156805e7db2b282caed0588ed0d05c888ec3450cc1e6bc88e78ec2a22708",
+      "status": "written"
+    },
+    {
+      "address": "0x268f4",
+      "name": "control",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::control",
+      "relative_path": "functions/0x268f4.c",
+      "sha256": "24540d1477bfe68a6987b04c994e83aee54cbd17c0744890ff37f88ae62425a4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26900",
+      "name": "init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::init",
+      "relative_path": "functions/0x26900.c",
+      "sha256": "3dc342595adbb0ef348db75ca438777059b5a9b0eb21af5755afbd1768dfaa35",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26b7c",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::write",
+      "relative_path": "functions/0x26b7c.c",
+      "sha256": "f669afbf3ecd3d9d51b2f57797145162ceef51f9fd6f0622767456390ca2df7b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26b8c",
+      "name": "getFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::getFreeSize",
+      "relative_path": "functions/0x26b8c.c",
+      "sha256": "b849c745bb3125cec0c243a53a6f5002761f7bfe266e3f97e8090cc5dca1610a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26b94",
+      "name": "dumpDataStart",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::dumpDataStart",
+      "relative_path": "functions/0x26b94.c",
+      "sha256": "ebde252ff58fcdb54f2f30c2ac63d9197f6f308f482a441cc18b68424f52c1e1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26bdc",
+      "name": "dumpDataStop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::dumpDataStop",
+      "relative_path": "functions/0x26bdc.c",
+      "sha256": "63b1db3e955b8102ed06c3c66dd344d3386a3b80b7f55fd2b695e902d5115a9e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26c24",
+      "name": "getConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::getConfig",
+      "relative_path": "functions/0x26c24.c",
+      "sha256": "54a429ede843a4a30d4de91c5f4ddb3dc871a1ce8a2e796e91749737c36715bb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26c84",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::unInit",
+      "relative_path": "functions/0x26c84.c",
+      "sha256": "e7bba8b877cefb02b0fc5d99ab052aa4242de63046916f566532704eba224388",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26d18",
+      "name": "getOutFreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::getOutFreeSize",
+      "relative_path": "functions/0x26d18.c",
+      "sha256": "142f8ae0cfee322149fe4162cd1909223f107337cde97f74dab9882dd1bda859",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26d34",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::write",
+      "relative_path": "functions/0x26d34.c",
+      "sha256": "6b6919a866c9f0ef087b7bf470b0a1e44334e4160d60d76395ea60c2f6a92fb9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26e4c",
+      "name": "unInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::unInit",
+      "relative_path": "functions/0x26e4c.c",
+      "sha256": "c9d1bd53960868ca26f3fcb113174da3bab8000885cef01bfe325955b0955d3f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x26eb0",
+      "name": "SpSnd",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "SpSnd::SpSnd",
+      "relative_path": "functions/0x26eb0.c",
+      "sha256": "036dfac121141a862f50374bb6e35e24d01af1a4324f31b11435386b098475ed",
+      "status": "written"
+    },
+    {
+      "address": "0x26ef8",
+      "name": "loadSndDriver",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x26ef8.c",
+      "sha256": "3f5340f391dc66782bd42de8034b0d84b0275a3e5261aa40c5199bc1369b7594",
+      "status": "written"
+    },
+    {
+      "address": "0x26fb4",
+      "name": "plf_mem_alloc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x26fb4.c",
+      "sha256": "e4368768010617c36b8ce14e94bfaa475e39fdc3bc0eb506e4b60db481724d6d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27078",
+      "name": "plf_mem_noncache_alloc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27078.c",
+      "sha256": "9407a1b273681838c17714b40dd6007c359852156a8691ce28e31a8028939f18",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2713c",
+      "name": "plf_mem_free",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2713c.c",
+      "sha256": "eb04535599a94db263b646aff4168e7d2adcd43ead103de58a6b848e8bd8d181",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x271b4",
+      "name": "plf_mem_init",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x271b4.c",
+      "sha256": "6d53d33d374864034352984381e0a73232bcf044f33142d52e3f78784252fa09",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x272d0",
+      "name": "plf_mem_deinit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x272d0.c",
+      "sha256": "a3548eff48f313209a5347066d4092a914195733b7292828bb6b2e4a833f3add",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27320",
+      "name": "plf_mem_phys2virt",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27320.c",
+      "sha256": "fb83a0b77bb203a59008b58db3e2fb7db78e5add692a1bd62ed5c0c9c2e1eb56",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27364",
+      "name": "plf_mem_free_virt",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27364.c",
+      "sha256": "860eb1d36a6de7431d924ec0a41d08eca4df39a957f89757f4c8772c67929503",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x273d0",
+      "name": "plf_cache_clean",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x273d0.c",
+      "sha256": "95bad067683e0dbe57dab398b0a696d96f6204b30e2f9e120d7cfc5eb82d426e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2746c",
+      "name": "plf_cache_invalidate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2746c.c",
+      "sha256": "82a85efb53e2a35b1b47308da252c92df3eb10ad73f29096a36216bd4ace5888",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27508",
+      "name": "IPC_FS_BeginHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27508.c",
+      "sha256": "bb921b661c35d7cbfcb398cdc0e5da230e3b983e87a3b971d123897505aa174a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2751c",
+      "name": "IPC_FS_ioctlHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2751c.c",
+      "sha256": "cff274287af6cd30ba546cf2633cb626ffab9d993f440b59c3d5fe49cb83f485",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27544",
+      "name": "IPC_FS_EndHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27544.c",
+      "sha256": "e9320e01ede4a2e3814be27d5173c07df97c3136e55fbe0a6fdccbfc3b2260e0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27558",
+      "name": "_FS_GetOneFromPool",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27558.c",
+      "sha256": "a32758b0b2541e30a94c719c9a88450f1e286001208339ff0e38f80a37aa3fef",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x275b4",
+      "name": "_FS_OpenFileHandle",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x275b4.c",
+      "sha256": "48a17c9eed7a955340af5601bd9981582aa02c99716e77ec8c8267efdd90a594",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27618",
+      "name": "_FS_CloseFileHandle",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27618.c",
+      "sha256": "ff8849fedf5e8afb13f7ebc514dde96dc4e81e852bb6ecb27d6fefb0edca83fd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27678",
+      "name": "_FS_GetFileTempReadBuffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27678.c",
+      "sha256": "24e1fc57ca9d0230265a99150becace808a860b98affadc328dd6430d9da1379",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27714",
+      "name": "FS_Open",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27714.c",
+      "sha256": "15ef87d498a6e2fed50c8313e2b982d69cf392d52720d682cfdff57f172a46d0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27804",
+      "name": "IPC_FS_OpenHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27804.c",
+      "sha256": "f60ae414dcc301a484ce40419b8491a5be9b4a5a650ccebc65240ea435e0c2fc",
+      "status": "written"
+    },
+    {
+      "address": "0x27830",
+      "name": "FS_Seek",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27830.c",
+      "sha256": "f7a8868fe16a5d1627354ebf8f3f6065a81c7e59831c18d1ec32a952029650e7",
+      "status": "written"
+    },
+    {
+      "address": "0x27840",
+      "name": "IPC_FS_SeekHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27840.c",
+      "sha256": "7a991b8434f1c9d9fba7a7a4151d66095bfad3c639b16733259feced7979918a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27890",
+      "name": "FS_Read",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27890.c",
+      "sha256": "315a799fc42e809f5e4720345a8bd302e4093960db28b57da6caf6efb7b824d2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x278ec",
+      "name": "IPC_FS_ReadHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x278ec.c",
+      "sha256": "a7aeb35432745f071fda31cd128ea1f66237fe04f4eaaea83ef9b9564614fcfc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27934",
+      "name": "FS_Close",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27934.c",
+      "sha256": "9cff9f5c7b0eac5d424b3875c296716c9e3e181597614f23f06e6a62f5a32121",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2794c",
+      "name": "IPC_FS_CloseHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2794c.c",
+      "sha256": "efc63d6c612f8bd1c4cf9a8ec99866ad9116fbde9f53b9aff7850f2eafe659a3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2798c",
+      "name": "FS_Fstat",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2798c.c",
+      "sha256": "e01c381dce3ff3312ad907f6eb4b82e37fc05031af3af6e5be7f4946a31489d0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x279b8",
+      "name": "IPC_FS_GetFileStatSizeHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x279b8.c",
+      "sha256": "b20e8ff15c00736b58471ae7e4805a56a3e4f3130e5cc3d34eaa88da5816e59f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x279f8",
+      "name": "FS_Write",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x279f8.c",
+      "sha256": "c81786be4f44cecf333f08b4612ded2f709d2735eef3c168cf2d74aba8aabf37",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27a14",
+      "name": "IPC_FS_WriteHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27a14.c",
+      "sha256": "566a34faaf160c5f9e8efa3516f0f3ed9ee6de3912fc61028108906652a6bee5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27a64",
+      "name": "GetFileSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27a64.c",
+      "sha256": "b5a253ed46a1f386abf014fe720169ffdfe59a523db9edc225efb37e21fe3438",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27a90",
+      "name": "IPC_FS_GetFileSizeHandler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27a90.c",
+      "sha256": "6c44bd3950b2287c38d33b2a97fea63d260cdbcf2f77a1cbbd76f820e9e7e0ca",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27ac8",
+      "name": "GetFileSize64",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27ac8.c",
+      "sha256": "4ed130bb8a29d7e947d2e430bca05ca4fdf5a1293c9ad7c101a3cd4ddd1ce890",
+      "status": "written"
+    },
+    {
+      "address": "0x27af8",
+      "name": "IPC_FS_GetFileSize64Handler",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27af8.c",
+      "sha256": "9e696c8d07ef677c71f0a7fbb2f08f564331c66b645c3309108bbc16f85ccd5b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27b40",
+      "name": "IPC_REQ_FS_FUNC",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27b40.c",
+      "sha256": "652badc6325381e1840f22d3f2493281d625bdb467d8bd903bea2fd318daa626",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27b8c",
+      "name": "AUDIF_HW_Init",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27b8c.c",
+      "sha256": "77f2bb5cdf6d8f381e9dff92d3d90250b3ca3449824a90d38e98e25dd715d9b5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27c0c",
+      "name": "AUDIF_GetRiscSoundShareBufferUnCache",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27c0c.c",
+      "sha256": "5bd05a53c5c1a7f2a839c1db3634736af81ac44596c8efbb3f12a183c17b4e07",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27c4c",
+      "name": "AUDIF_GetRiscSoundShareBufferPhys",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27c4c.c",
+      "sha256": "cd958d5ebc3281fb46bd647b6a475c98566507e05a93059a4bc91b5e2596e34c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27c8c",
+      "name": "AUDIF_GetRiscSoundShareBufferSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27c8c.c",
+      "sha256": "f93f64968851033654d02edfe62a066262c7dc5605e0bc4378ad0c1fedaad655",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27ccc",
+      "name": "AUDIF_ResetDsp",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27ccc.c",
+      "sha256": "4ce21d453df26cd70157de3559b2a7909ddb45a2c79c2b40b9508e39ed5c87eb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x27d38",
+      "name": "AUDIF_CmdProcess",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x27d38.c",
+      "sha256": "fa32c2a3870f05a2318e470a79a150d9169e48d60c9a4f20531365db6202eb0d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x28334",
+      "name": "AUDIF_SoundEffectCmd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x28334.c",
+      "sha256": "6e995fe10ec587a312ef8dfbda9b9a81c10be6fe4d14b51cc53e5f15b21cf64e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x28410",
+      "name": "AUDIF_AppCmd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x28410.c",
+      "sha256": "95e5a99976fdada0324a08247a200b60166e7c94cfe8ff4d395a588de67b842e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29108",
+      "name": "AUDIF_AcodecCmd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29108.c",
+      "sha256": "207941db284172a1347a95a3cc25bba9b70b9c53a07a3c3f3ebfc093306ec7c1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29234",
+      "name": "AUDIF_DspInfoCmd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29234.c",
+      "sha256": "4a37beaedf7f47f0a9b15680cea0acfd5189d666c730390b9508c9b2c6f0c22b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29350",
+      "name": "AUDIF_MixerCmd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29350.c",
+      "sha256": "2187c83845cbb7b3e9614604518227c9663655bfe44e7eab6100e843a4ae06b3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2950c",
+      "name": "AUDIF_VolumeCmd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2950c.c",
+      "sha256": "19ffffc832378ff2a67e8b59ab2c7fd8182494840c7147cc76341484d63475ea",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29808",
+      "name": "AUDIF_DpsCmd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29808.c",
+      "sha256": "f0ea1d80dea1aa2c108171081ddf6338c2e7a4d3eaa646c1c951dce3b1ec3314",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2989c",
+      "name": "AUDIF_Get_DumpPtr",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2989c.c",
+      "sha256": "b8c037cf2df79b5b613c9edb04503422bdd3b976658143f8e06a00edc0a256b2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2990c",
+      "name": "AUDIF_Get_BarrierPtr",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2990c.c",
+      "sha256": "969ed33977ca277f39be2109b4ce844dad975a8571cf7ae49b32d8e692a031fe",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2997c",
+      "name": "AUDIF_Set_DumpPtr",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2997c.c",
+      "sha256": "ec2b14fbe24f47ce5f68d234a6eb4cb31328e74ae9432485ca2351f7c48c357c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x299f0",
+      "name": "AUDIF_Set_BarrierPtr",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x299f0.c",
+      "sha256": "ab58a16ceee934c19db91442061729ba07701620359825231cabe684c18e20ed",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29a64",
+      "name": "AUDIF_Get_Bsbuf_Free",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29a64.c",
+      "sha256": "442983e76dfe900c07b0e5e067c15c13b9934bb883110404720e20df34d345e1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29ad4",
+      "name": "AUDIF_Get_Bsbuf_Used",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29ad4.c",
+      "sha256": "cf5d66b9a25472538b31bd1e4bbaa557a4b8ca94ad47f364cdf888acfc358114",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29b44",
+      "name": "AUDIF_Get_Bsbuf_Base",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29b44.c",
+      "sha256": "29fbdd187324f7c18a78aa2d2d9668ef2d451a0be871d4737421346e3df74305",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29bf0",
+      "name": "AUDIF_Get_Bsbuf_Phys",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29bf0.c",
+      "sha256": "c4467b23f505010a1e75e3fc34294316fb001d1bae7b84105eb58773594b3d7f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29c60",
+      "name": "AUDIF_Free_Bsbuf_Virt",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29c60.c",
+      "sha256": "83a14d0dacfc50c6f5a8e86e32d09e3f2842b0fecd6504cb306b6daee3efa71c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29ca8",
+      "name": "AUDIF_Get_Bsbuf_Size",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29ca8.c",
+      "sha256": "58cd57cb4620eb477d852c5df31970fc174f28b4a3e11ccbb79cd5b8344d9fae",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29d18",
+      "name": "AUDIF_Clean_Audio_Buf",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29d18.c",
+      "sha256": "aa9d2daf0b0c61ef09d094643067e2172e59f9c02136259f19c6cbbb6f5417f7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29d88",
+      "name": "AUDIF_GET_MPADDR",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29d88.c",
+      "sha256": "00eaa0c345c5b4c71b73e7b65a6464e6942f8e2256074a62f463cca1ac335c71",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29e3c",
+      "name": "AUDIF_GET_MPSIZE",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29e3c.c",
+      "sha256": "8a73dd2b2f55727cbca012146bd52ab9f24676b1f7e8941a42f0a888186cb5ab",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x29eac",
+      "name": "AUDTrkMgr_CmdProcess",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29eac.c",
+      "sha256": "d6f2dd56995fb69b9541c7a4a7921130fdfdf911099e9f4ffc08312343bcd016",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a384",
+      "name": "AUDTrkMgr_Track_Create",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a384.c",
+      "sha256": "4be757fbd8115c046571b3d051f0b9625f6305988102bacb2d017e98cbe5c8a6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a41c",
+      "name": "AUDTrkMgr_Track_Destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a41c.c",
+      "sha256": "ecbc785ec7df384b98f40946a71a4318c2621b7e259b4811147871dc1d284e20",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a488",
+      "name": "AUDTrkMgr_Set_DumpPtr",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a488.c",
+      "sha256": "aa4de207e9a9a17bfcc7eac529f9102ef1826e9e8dec740ae88031ca41ccee40",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a4f8",
+      "name": "AUDTrkMgr_Get_BarrierPtr",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a4f8.c",
+      "sha256": "341af10b5b008b110c01dd947c117bec7d1228a0da00ff320aeef08c29ba7a60",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a564",
+      "name": "AUDTrkMgr_Get_FreeSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a564.c",
+      "sha256": "c64f5125ff5a33bd600516aa13d129ebccca5a662bef6b80bb2d0a466c69964c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a5d0",
+      "name": "regs0_init",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a5d0.c",
+      "sha256": "356ec6ead0e04a649c2228adefdaa55ea58cf6b4c026f9db759e3e164e362700",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a634",
+      "name": "regs0_deinit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a634.c",
+      "sha256": "02577a55054e04ae3f7e710827c075d8cbce4f4186451b84e38490e5d1221fa7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a658",
+      "name": "AudioFile_Open",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a658.c",
+      "sha256": "212b2d38f620c05995ea4c1670b9fc2ed054d37f9fb683728124e333ed180624",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a748",
+      "name": "AudioFile_Seek",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a748.c",
+      "sha256": "ea2088baef423a1a96f39c05a3fb2952246bba7f8bf9611805aab95db94c4ef6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a79c",
+      "name": "AudioFile_Read",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a79c.c",
+      "sha256": "71abf89a81f466bac03ee73b83c554febd215ec56116fb558b788d07e0b92d89",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a834",
+      "name": "AudioFile_Write",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a834.c",
+      "sha256": "4685d9d84e8d3c1436bbab8ffcf44a3d1ef8a0ce74bf04188d11da28b9881582",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a8cc",
+      "name": "AudioFile_Close",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a8cc.c",
+      "sha256": "4cd21365555baef675e5796aeeb000035a275f8ced36c8e04076b4a0810b9dbc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a970",
+      "name": "FUN_0002a970",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a970.c",
+      "sha256": "3fe53e1e31b8f21fca4f1a14894705b15d8722d72217d2d435828b6c37554fed",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2a9b0",
+      "name": "FUN_0002a9b0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a9b0.c",
+      "sha256": "2be5a16f6b418e209553f63fc542f71f0f610f04ff5a465ce7e24f8a303d7d7b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2ab94",
+      "name": "FUN_0002ab94",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ab94.c",
+      "sha256": "209fad1ec6a57c9a33e88eeadf2e0f46a5df9ca9e7b5f63a5250c1fe05691a21",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2ace4",
+      "name": "AudioFileIPCFunction",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ace4.c",
+      "sha256": "f5d3c7da40d67ec559c3af68066e138609718d387df3f5d056533b9b1d60406f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2ad74",
+      "name": "AudioAutoDump",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::AudioAutoDump",
+      "relative_path": "functions/0x2ad74.c",
+      "sha256": "31837586a78413207293471ead1df34926a791b348b24069ae5fa81ee5f21dee",
+      "status": "written"
+    },
+    {
+      "address": "0x2ae48",
+      "name": "suspend",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::suspend",
+      "relative_path": "functions/0x2ae48.c",
+      "sha256": "829828cd0b61cb749b67af1ced08c232bfcc03d67d023a6a5b363f0562c879ab",
+      "status": "written"
+    },
+    {
+      "address": "0x2ae64",
+      "name": "resume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::resume",
+      "relative_path": "functions/0x2ae64.c",
+      "sha256": "64faaf375dd16fb361d903a1a18cf7e2ad75c6ca4a709b445b1d340876a98073",
+      "status": "written"
+    },
+    {
+      "address": "0x2ae88",
+      "name": "write",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::write",
+      "relative_path": "functions/0x2ae88.c",
+      "sha256": "bec231e4304db8645c332a13076b3f3a8e8888a410d653f9ffd94cf96afdfdcb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2aec0",
+      "name": "_deinit",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::_deinit",
+      "relative_path": "functions/0x2aec0.c",
+      "sha256": "dd054687fdba8eed4ea2b79055b750dc5d162a558ff6cf72ee6e990df7c1b70d",
+      "status": "written"
+    },
+    {
+      "address": "0x2aec4",
+      "name": "~AudioAutoDump",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::~AudioAutoDump",
+      "relative_path": "functions/0x2aec4.c",
+      "sha256": "53badccefcca425babeab512494fea5fdb9904f37360f98ff89ddeb81ea4e5d2",
+      "status": "written"
+    },
+    {
+      "address": "0x2af0c",
+      "name": "_checkTagType",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::_checkTagType",
+      "relative_path": "functions/0x2af0c.c",
+      "sha256": "ccd0272a7d988e42cc91b4b82dbdd16aeed542f3f6a9aa80a0d9620c86d63b4a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2af60",
+      "name": "_findDumpInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::_findDumpInfo",
+      "relative_path": "functions/0x2af60.c",
+      "sha256": "e9a9f3df73e4c055fc274f234f9496f3073edff26ddedaf25cf1d00f4ac8242f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2afac",
+      "name": "_storeDumpInfoList",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::_storeDumpInfoList",
+      "relative_path": "functions/0x2afac.c",
+      "sha256": "92a2785af3b3020d355dfc9583a67d11bc4d630b11cf835be230c3f039a20754",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b130",
+      "name": "_clearDumpInfoList",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::_clearDumpInfoList",
+      "relative_path": "functions/0x2b130.c",
+      "sha256": "8773d48fea4a75d22b7ccea20f4afac9fb77fe273972991676d00da18f2a5846",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b170",
+      "name": "_init",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::_init",
+      "relative_path": "functions/0x2b170.c",
+      "sha256": "d573c75f61d5588a203b4288a4c55acebaa436fd20fd5955fbca37f122ae5342",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b238",
+      "name": "AudioAutoDump",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::AudioAutoDump",
+      "relative_path": "functions/0x2b238.c",
+      "sha256": "9d4b99ccc831145e73c68a0eae0a4c5481bf9dc0a0a6b5746e33b7254eddeb6b",
+      "status": "written"
+    },
+    {
+      "address": "0x2b324",
+      "name": "_updateDumpConfigFile",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::_updateDumpConfigFile",
+      "relative_path": "functions/0x2b324.c",
+      "sha256": "9edb4bf5b055855c64697aac24cffd922cdf30da53dc2f27f88b74daace9539f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b450",
+      "name": "clearDumpInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::clearDumpInfo",
+      "relative_path": "functions/0x2b450.c",
+      "sha256": "bc775e3dd8dc46ff9f8036d29eef0f0dba3ee5c00669e3612ea690d72f6d1cbd",
+      "status": "written"
+    },
+    {
+      "address": "0x2b484",
+      "name": "removeDumpInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::removeDumpInfo",
+      "relative_path": "functions/0x2b484.c",
+      "sha256": "52bf9e2dbec6bcf2f16730e4e42d7df121bbc68784131a7594b10aaf0eded9ef",
+      "status": "written"
+    },
+    {
+      "address": "0x2b538",
+      "name": "addDumpInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "AudioAutoDump::addDumpInfo",
+      "relative_path": "functions/0x2b538.c",
+      "sha256": "6ce97d5ebe3279db9a4ea99c1087be1f30e7e2f6ae350b06f60da55e11f3d4e3",
+      "status": "written"
+    },
+    {
+      "address": "0x2b5f0",
+      "name": "~list",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::__cxx11::list<AudioDumpInfo*,std::allocator<AudioDumpInfo*>>::~list",
+      "relative_path": "functions/0x2b5f0.c",
+      "sha256": "34e9ddd188384d66e61416b24650217621fbd5540a60a86148e1bb2fff034060",
+      "status": "written"
+    },
+    {
+      "address": "0x2b60c",
+      "name": "FUN_0002b60c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2b60c.c",
+      "sha256": "75651c294a4a1d13bac7942f406a8b737afb63d83629f59321ebfbe1172a20bc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b634",
+      "name": "AudioLogInit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2b634.c",
+      "sha256": "b19af54982059740fbfc1d6ef2e07e5b88d156256811084b543f2062a4b2999b",
+      "status": "written"
+    },
+    {
+      "address": "0x2b638",
+      "name": "audioLog",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2b638.c",
+      "sha256": "fd2bc7bb060865655dc11c13822593985e71bccb48072dbd31ecd9cbd4dbb3bf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b67c",
+      "name": "audioPrint",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2b67c.c",
+      "sha256": "71c764862ca628f3d281d71b9496f5f85594c91cf78c376a33e9e7eb14b433d7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b778",
+      "name": "AudioSleep",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2b778.c",
+      "sha256": "804d53b734482625a158b4b0ed48b37c7c604720ba24672f138a10dc71ac638a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b7b4",
+      "name": "AudioGetSysTimeMs",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2b7b4.c",
+      "sha256": "31fde4d3bf8feed525a519af452e462ca44f6794171f0b6800e8586c84bfe625",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b82c",
+      "name": "AudioGetSysTimeUs",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2b82c.c",
+      "sha256": "57daf8fac659e5d1a40c2ff2881f247671908c4e58a39a0c5cc950ffe7ef57e6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b8a8",
+      "name": "AudioGetTime",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2b8a8.c",
+      "sha256": "8da424eeff8dadc1b6982843bda8d31204eb8b37105384b6b5f5f44e6e9dd340",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2b90c",
+      "name": "ShareMemory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::ShareMemory",
+      "relative_path": "functions/0x2b90c.c",
+      "sha256": "03111916a7fc74c9b1d867b01f6fe0da8a6b804b8509a85c997acb62161991d4",
+      "status": "written"
+    },
+    {
+      "address": "0x2ba9c",
+      "name": "ShareMemory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::ShareMemory",
+      "relative_path": "functions/0x2ba9c.c",
+      "sha256": "7b715439980ff4e78ae8735097e9595c2346ec62f21c9abdcc7cc947925d28f9",
+      "status": "written"
+    },
+    {
+      "address": "0x2bc48",
+      "name": "ShareMemory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::ShareMemory",
+      "relative_path": "functions/0x2bc48.c",
+      "sha256": "4162904fa4f814b4dfb19f95b87d35e33a0d07577a3b62ebe492a6f79232d4d1",
+      "status": "written"
+    },
+    {
+      "address": "0x2be90",
+      "name": "~ShareMemory",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::~ShareMemory",
+      "relative_path": "functions/0x2be90.c",
+      "sha256": "c644456589f382074bfa4e5f1176b63d5547cbcbd86bdac77bee2c0cab7da4b3",
+      "status": "written"
+    },
+    {
+      "address": "0x2c06c",
+      "name": "isCached",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::isCached",
+      "relative_path": "functions/0x2c06c.c",
+      "sha256": "27990b5586eed4e9a22dc3f554e6550f1d53220d9b84c7683aa97ab66e53ae3d",
+      "status": "written"
+    },
+    {
+      "address": "0x2c070",
+      "name": "data",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::data",
+      "relative_path": "functions/0x2c070.c",
+      "sha256": "f980271b3ae0d8a50cb701d4a716a410e65f6ea40ae4393b7dcbd7539180c89a",
+      "status": "written"
+    },
+    {
+      "address": "0x2c074",
+      "name": "size",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::size",
+      "relative_path": "functions/0x2c074.c",
+      "sha256": "5664c02cc433c8635f858ba8a95b968972ab9d8080ab14193d6bc47b565aca1a",
+      "status": "written"
+    },
+    {
+      "address": "0x2c078",
+      "name": "flush",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::flush",
+      "relative_path": "functions/0x2c078.c",
+      "sha256": "dd61372cd7210061df0b2dc4414f17a8debc47cd19d9675f2f33dab5b943929b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2c11c",
+      "name": "invalid",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::invalid",
+      "relative_path": "functions/0x2c11c.c",
+      "sha256": "54f62b75497193211090e12d7150b60a4af6af2b6b7feaadf909f751714ba9a9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2c1c0",
+      "name": "cacheSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::cacheSize",
+      "relative_path": "functions/0x2c1c0.c",
+      "sha256": "dd0502893f500928f10948bbb05a9b3b7bfb0e06a307753776503b32331cb322",
+      "status": "written"
+    },
+    {
+      "address": "0x2c1c4",
+      "name": "info",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ShareMemory::info",
+      "relative_path": "functions/0x2c1c4.c",
+      "sha256": "e8679d276cffa18148473efa8e6c073877fb96baed7c83ab9f6c74fccfd97dfd",
+      "status": "written"
+    },
+    {
+      "address": "0x2c1c8",
+      "name": "asGetBitDepth",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2c1c8.c",
+      "sha256": "102bb3ba9029d8685bc2ffad0f7b8d0efb94e6324c83e120586f60b931b3d93f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2c1e0",
+      "name": "asGetChannelNumber",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2c1e0.c",
+      "sha256": "d6def66f1643a1acce69a284d82ad44cbb5c2ffc75f5cbd82ed4fa2090257f57",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2c1f8",
+      "name": "PerformanceChecker",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "PerformanceChecker::PerformanceChecker",
+      "relative_path": "functions/0x2c1f8.c",
+      "sha256": "39073c5b7195d94e03ba4707a15e83e7940209d188bbd5b3b6a8baa3d5cc7aaa",
+      "status": "written"
+    },
+    {
+      "address": "0x2c218",
+      "name": "~PerformanceChecker",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "PerformanceChecker::~PerformanceChecker",
+      "relative_path": "functions/0x2c218.c",
+      "sha256": "04d23e41bfcc2b9d71281fb9a517936172158730a5d771d19b7f9a48ace2ae75",
+      "status": "written"
+    },
+    {
+      "address": "0x2c294",
+      "name": "~VolumeMapper",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::~VolumeMapper",
+      "relative_path": "functions/0x2c294.c",
+      "sha256": "a54b5608c77c3cc8a9a99b3ef8a9d9a121aee26d9ce954b68b1af4bc8662dcd6",
+      "status": "written"
+    },
+    {
+      "address": "0x2c320",
+      "name": "~VolumeMapper",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::~VolumeMapper",
+      "relative_path": "functions/0x2c320.c",
+      "sha256": "391169d5a4402502f15144ce2bc9017114d1614d34085eb358b17dc4aab98dc3",
+      "status": "written"
+    },
+    {
+      "address": "0x2c334",
+      "name": "VolumeMapper",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::VolumeMapper",
+      "relative_path": "functions/0x2c334.c",
+      "sha256": "f703f02fa001a8c6470e6f2c0b1036b45eadb14c7174719258e08a33d724986a",
+      "status": "written"
+    },
+    {
+      "address": "0x2c384",
+      "name": "getGain",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::getGain",
+      "relative_path": "functions/0x2c384.c",
+      "sha256": "50ef36b438bf85d88d51e776fc3ae91a42013e99d0a489dc80569868fc3270f2",
+      "status": "written"
+    },
+    {
+      "address": "0x2c3e8",
+      "name": "getGainWithoutDefaultVal",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::getGainWithoutDefaultVal",
+      "relative_path": "functions/0x2c3e8.c",
+      "sha256": "10549b89dd7220e39d5c96b0b8b9bd4933fe79e5fb4109d8c843e085d2066446",
+      "status": "written"
+    },
+    {
+      "address": "0x2c444",
+      "name": "getVolumeWithDefaultVal",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::getVolumeWithDefaultVal",
+      "relative_path": "functions/0x2c444.c",
+      "sha256": "63af13fc15881ce53b247b80eb0f613b16c23722cf30e6a9a05ec4d6a3e43baa",
+      "status": "written"
+    },
+    {
+      "address": "0x2c488",
+      "name": "getVolumeWithoutDefaultVal",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::getVolumeWithoutDefaultVal",
+      "relative_path": "functions/0x2c488.c",
+      "sha256": "b6e6dc688c87d1d5809c5bf17b1aa5e2920dc8496b7c7450870a08429fe601aa",
+      "status": "written"
+    },
+    {
+      "address": "0x2c4e4",
+      "name": "convertDb2FloatLinear",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::convertDb2FloatLinear",
+      "relative_path": "functions/0x2c4e4.c",
+      "sha256": "8dd08063f9a746650b84eae91d3667800f2bbee585e3a08e83da5ae7fa0bf81c",
+      "status": "written"
+    },
+    {
+      "address": "0x2c518",
+      "name": "convertFloatLinear2Db",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::convertFloatLinear2Db",
+      "relative_path": "functions/0x2c518.c",
+      "sha256": "386a688769129a7b601d73e57d1c9d350b2f35c799c8ef8c14cefab071583f88",
+      "status": "written"
+    },
+    {
+      "address": "0x2c548",
+      "name": "convertDbToLinear",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::convertDbToLinear",
+      "relative_path": "functions/0x2c548.c",
+      "sha256": "8316bfbaa3148d45ca3380b15f2e760bb453938389d7758b097c1bd94d6760c1",
+      "status": "written"
+    },
+    {
+      "address": "0x2c5d4",
+      "name": "updateVolumeGain",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::updateVolumeGain",
+      "relative_path": "functions/0x2c5d4.c",
+      "sha256": "6ca8684c76dd07add683f92d924432511a32c812ac89a3dad8ef1cb2f355c684",
+      "status": "written"
+    },
+    {
+      "address": "0x2c680",
+      "name": "updateSourceLevel",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::updateSourceLevel",
+      "relative_path": "functions/0x2c680.c",
+      "sha256": "c7e023685429a0bbacf4508c26bbe452c943ae8a8f46df157cc5fd073f9e619f",
+      "status": "written"
+    },
+    {
+      "address": "0x2c7ac",
+      "name": "convertLinearToDb",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::convertLinearToDb",
+      "relative_path": "functions/0x2c7ac.c",
+      "sha256": "18f4ed5aac26490d98d4cb8260dce8bbf737587209209f7c9acb281445606f6c",
+      "status": "written"
+    },
+    {
+      "address": "0x2c7c8",
+      "name": "updateVolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VolumeMapper::updateVolume",
+      "relative_path": "functions/0x2c7c8.c",
+      "sha256": "3749531bc1694d76853d01e3eff8a097c55826408f174e81f2e94f087027bca5",
+      "status": "written"
+    },
+    {
+      "address": "0x2c864",
+      "name": "audioMathLog10Extend",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2c864.c",
+      "sha256": "a29daf3cd54a0e53301937c85ffa7f7f6f7d63bcfc1a6633ea78478a322ca86d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2c918",
+      "name": "audioMathPow10Extend",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2c918.c",
+      "sha256": "fe947c7c7a604ed78528ce892f269ea6baef990161c6deb2e846c312c610e729",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x2c940",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x2c940.c",
+      "sha256": "c109cbd443eb3923af969295c78b99a767daa7ec738375a6d6022bb9327c1e31",
+      "status": "written"
+    }
+  ]
+}

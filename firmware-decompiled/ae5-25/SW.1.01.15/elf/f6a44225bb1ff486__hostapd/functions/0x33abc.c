@@ -1,0 +1,31 @@
+// 功能：功能未能确认；检查函数指针 DAT_000d02e0 是否为空。
+// 名称：FUN_00033abc
+// 地址：0x33abc
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_00033abc(undefined4 param_1,undefined4 param_2,char *param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  char *__s;
+  size_t __size;
+  undefined4 uStack_4;
+
+  uStack_4 = param_4;
+  iVar1 = vsnprintf((char *)0x0,0,param_3,&uStack_4);
+  __size = iVar1 + 1;
+  __s = malloc(__size);
+  if (__s == (char *)0x0) {
+    FUN_000337a0(5,"wpa_msg_no_global: Failed to allocate message buffer");
+  }
+  else {
+    iVar1 = vsnprintf(__s,__size,param_3,&uStack_4);
+    FUN_000337a0(param_2,"%s",__s);
+    if (DAT_000d02e0 != (code *)0x0) {
+      (*DAT_000d02e0)(param_1,param_2,2,__s,iVar1);
+    }
+    FUN_00033632(__s,__size);
+  }
+  return;
+}

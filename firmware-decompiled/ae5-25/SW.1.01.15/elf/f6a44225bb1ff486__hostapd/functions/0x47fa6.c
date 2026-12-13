@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 名称：FUN_00047fa6
+// 地址：0x47fa6
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00047fa6(int param_1,void *param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+
+  piVar2 = *(int **)(param_1 + 4);
+  while( true ) {
+    if (piVar2 + -1 == (int *)param_1) {
+      return 0;
+    }
+    iVar1 = memcmp(param_2,(void *)(piVar2[0xc6] + 0x3b),6);
+    if (iVar1 == 0) break;
+    piVar2 = (int *)*piVar2;
+  }
+  return 1;
+}

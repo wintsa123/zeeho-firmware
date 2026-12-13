@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 std::swap 的调用。
+// 名称：swap<Aws::Client::RetryStrategy*>
+// 地址：0x1baebc
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void std::swap<Aws::Client::RetryStrategy*>(RetryStrategy **param_1,RetryStrategy **param_2)
+
+{
+  swap<Aws::Client::RetryStrategy*>(param_1,param_2);
+  return;
+}

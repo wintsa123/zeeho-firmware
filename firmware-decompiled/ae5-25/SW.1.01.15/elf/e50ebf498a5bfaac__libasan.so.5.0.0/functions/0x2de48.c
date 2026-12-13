@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 vasprintf 的调用。
+// 名称：vasprintf
+// 地址：0x2de48
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+int vasprintf(char **__ptr,char *__f,__gnuc_va_list __arg)
+
+{
+  int iVar1;
+
+  iVar1 = vasprintf(__ptr,__f,__arg);
+  return iVar1;
+}

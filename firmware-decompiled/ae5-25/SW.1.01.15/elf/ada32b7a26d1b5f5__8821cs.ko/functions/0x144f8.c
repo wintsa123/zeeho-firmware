@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 rtw_end_of_queue_search、session_tracker_chk_for_sta 的调用。
+// 名称：session_tracker_chk_for_adapter
+// 地址：0x144f8
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void session_tracker_chk_for_adapter(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  uint uVar3;
+  int *piVar4;
+  undefined1 auStack_a0 [128];
+
+  *(int *)(((uint)(auStack_a0 + 0x80) & 0xffffe000) + 4) =
+       *(int *)(((uint)(auStack_a0 + 0x80) & 0xffffe000) + 4) + 0x200;
+  piVar4 = (int *)(param_1 + 0x13c8);
+  uVar3 = 0;
+  do {
+    piVar2 = (int *)*piVar4;
+    while (iVar1 = rtw_end_of_queue_search(piVar4,piVar2), iVar1 == 0) {
+      iVar1 = *piVar2;
+      session_tracker_chk_for_sta(param_1,piVar2 + -2);
+      uVar3 = uVar3 | *(byte *)(piVar2 + 0x348);
+      piVar2 = (int *)iVar1;
+    }
+    piVar4 = piVar4 + 2;
+  } while (piVar4 != (int *)(param_1 + 0x14c8));
+  __local_bh_enable_ip(0x14554,0x200);
+  *(byte *)(param_1 + 0x4550) = (byte)((uVar3 & 3) >> 1) | (byte)((uVar3 & 1) << 1);
+  return;
+}

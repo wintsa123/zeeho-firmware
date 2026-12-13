@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier 的调用。
+// 名称：audio_track_impl_start
+// 地址：0x15968
+// 组件：libbt_extra.so
+// 反编译器：Ghidra 12.2
+
+undefined4 audio_track_impl_start(ImplAudioPlayerAdapter *param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  uint uVar3;
+  sem_t *local_1c;
+
+  uVar3 = (uint)(byte)BtAudioAdapterWaitSem::GetInstance()::mObject;
+  DataMemoryBarrier(0x1b);
+  if ((((byte)BtAudioAdapterWaitSem::GetInstance()::mObject & 1) == 0) &&
+     (iVar2 = __cxa_guard_acquire(&BtAudioAdapterWaitSem::GetInstance()::mObject), iVar2 != 0)) {
+    iVar2 = sem_init((sem_t *)BtAudioAdapterWaitSem::GetInstance()::mObject,uVar3 & 1,1);
+    if (iVar2 != 0) {
+      printf("[%s][line is %d] AssertEqual is not successfully .So abort!!!\n\n",
+             "BtAudioAdapterWaitSem",0x53);
+      goto LAB_000159dc;
+    }
+    __cxa_guard_release(&BtAudioAdapterWaitSem::GetInstance()::mObject);
+  }
+  BtAudioAdapterSemWaitAndPost::BtAudioAdapterSemWaitAndPost
+            ((BtAudioAdapterSemWaitAndPost *)&local_1c,
+             (sem_t *)BtAudioAdapterWaitSem::GetInstance()::mObject,
+             "bt_audio_mw/audio_track_impl.cpp","audio_track_impl_start",0x8f);
+  if (param_1 == (ImplAudioPlayerAdapter *)0x0) {
+    printf("[%s][%s][line is %d] CHECK_API is not successfully.So abort.\n\n",
+           "bt_audio_mw/audio_track_impl.cpp","audio_track_impl_start",0x90);
+  }
+  else {
+    uVar1 = ImplAudioPlayerAdapter::start(param_1);
+    iVar2 = sem_post(local_1c);
+    if (iVar2 == 0) {
+      return uVar1;
+    }
+    printf("[%s][line is %d] AssertEqual is not successfully .So abort!!!\n\n",
+           "~BtAudioAdapterSemWaitAndPost",0x7a);
+  }
+LAB_000159dc:
+                    /* WARNING: Subroutine does not return */
+  abort();
+}

@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x60 处的操作。
+// 名称：FUN_ram_02e02f52
+// 地址：0x2e02f52
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02e02f52(int param_1)
+
+{
+  int iVar1;
+  char *pcVar2;
+  undefined4 uVar3;
+
+  iVar1 = FUN_ram_02e04764(*(undefined4 *)(param_1 + 0x17c));
+  uVar3 = 0xfffffff9;
+  if (iVar1 != 0) {
+    *(undefined4 *)(param_1 + 0x60) = 1;
+    *(uint *)(param_1 + 0x218) = (uint)*(ushort *)(iVar1 + 0x16);
+    *(uint *)(param_1 + 0x4c) = *(uint *)(param_1 + 0x4c) | 2;
+    iVar1 = FUN_ram_02d9a726(*(undefined4 *)(iVar1 + 0x44),*(undefined4 *)(iVar1 + 0x40),
+                             param_1 + 0x23c);
+    if (iVar1 == 0) {
+      if ((*(int *)(param_1 + 0x24c) == 0x52563330) || (*(int *)(param_1 + 0x24c) == 0x52563430)) {
+        iVar1 = FUN_ram_02ddbee4(0x26);
+        if (iVar1 != 0) {
+          *(uint *)(param_1 + 0x4c) = *(uint *)(param_1 + 0x4c) | 0x20;
+          return 0;
+        }
+        pcVar2 = "RV bounding check, REALVIDEO can\'t play!!\n";
+      }
+      else {
+        pcVar2 = "RV codec version check, REALVIDEO can\'t play!!\n";
+      }
+    }
+    else {
+      pcVar2 = "RV codec opaque preparse, REALVIDEO can\'t play!!\n";
+    }
+    FUN_ram_02e6869e(pcVar2);
+    uVar3 = 0xfffffffc;
+  }
+  return uVar3;
+}

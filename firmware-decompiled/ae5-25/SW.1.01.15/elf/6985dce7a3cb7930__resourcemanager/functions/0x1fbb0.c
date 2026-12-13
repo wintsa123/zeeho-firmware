@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 android::String8::clear 的调用。
+// 名称：FUN_0001fbb0
+// 地址：0x1fbb0
+// 组件：resourcemanager
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0001fbb0(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int *local_28;
+  undefined1 auStack_24 [16];
+
+  FUN_000145a8(auStack_24,*(undefined4 *)(param_1 + 4),"childUnborrow",1);
+  FUN_0001fb74(param_1 + 0xa0,param_2);
+  if (*(int *)(param_1 + 0xa8) == 0) {
+    if (*(int *)(param_1 + 8) != 0) {
+      FUN_0001f87c(param_1);
+    }
+    if ((*(int *)(param_1 + 0x2c) << 0x1f < 0) &&
+       (iVar1 = FUN_0001ec30(param_1 + 0x8c,param_3), iVar1 != 0)) {
+      if (*(int *)(param_1 + 0x80) != 0) {
+        FUN_0001f01c(&local_28,param_1,param_1 + 0x98);
+        (**(code **)(*local_28 + 0x14))(local_28,param_1 + 4,param_3);
+        FUN_0001f128(&local_28);
+      }
+      *(undefined4 *)(param_1 + 0x8c) = 0;
+      *(undefined4 *)(param_1 + 0x90) = 0xffffffff;
+      *(undefined4 *)(param_1 + 0x94) = 0xffffffff;
+      android::String8::clear();
+    }
+  }
+  FUN_00014600(auStack_24);
+  return 1;
+}

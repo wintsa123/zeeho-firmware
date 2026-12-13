@@ -1,0 +1,15 @@
+// 功能：功能未能确认；函数体调用了 FUN_0003c092。
+// 名称：rtw_mi_check_mlmeinfo_state
+// 地址：0x3d04e
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_mi_check_mlmeinfo_state(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 local_c [2];
+
+  local_c[0] = param_2;
+  FUN_0003c092(param_1,0,local_c,_rtw_mi_check_mlmeinfo_state);
+  return;
+}

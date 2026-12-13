@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：smart_malloc_88xx
+// 地址：0xbf3ec
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+int smart_malloc_88xx(int param_1,uint param_2,uint *param_3)
+
+{
+  int iVar1;
+  char cVar2;
+
+  cVar2 = '\x05';
+  do {
+    iVar1 = (**(code **)(*(int *)(param_1 + 300) + 0x4c))(*(undefined4 *)(param_1 + 0x120),param_2);
+    if (iVar1 != 0) {
+      *param_3 = param_2;
+      return iVar1;
+    }
+    param_2 = param_2 >> 1;
+  } while ((param_2 != 0) && (cVar2 = cVar2 + -1, cVar2 != '\0'));
+  (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+            (*(undefined4 *)(param_1 + 0x120),0,1,"[ERR]adptive malloc!!\n");
+  return 0;
+}

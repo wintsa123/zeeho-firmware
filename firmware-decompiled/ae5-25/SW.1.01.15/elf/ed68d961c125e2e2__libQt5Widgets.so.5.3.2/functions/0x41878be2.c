@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 QWidget::style、QLayout::spacing 的调用。
+// 名称：verticalSpacing
+// 地址：0x41878be2
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QFormLayout::verticalSpacing() const */
+
+int __thiscall QFormLayout::verticalSpacing(QFormLayout *this)
+
+{
+  int *piVar1;
+  int iVar2;
+  QLayout *this_00;
+
+  if (-1 < *(int *)(*(int *)(this + 4) + 0xd0)) {
+    return *(int *)(*(int *)(this + 4) + 0xd0);
+  }
+  this_00 = *(QLayout **)(*(int *)(this + 4) + 8);
+  if (this_00 == (QLayout *)0x0) {
+    return -1;
+  }
+  if ((int)((uint)*(byte *)(*(int *)(this_00 + 4) + 0x10) << 0x1f) < 0) {
+    piVar1 = (int *)QWidget::style((QWidget *)this_00);
+                    /* WARNING: Could not recover jumptable at 0x4187e406. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    iVar2 = (**(code **)(*piVar1 + 0x70))(piVar1,0x53,0,this_00);
+    return iVar2;
+  }
+  iVar2 = QLayout::spacing(this_00);
+  return iVar2;
+}

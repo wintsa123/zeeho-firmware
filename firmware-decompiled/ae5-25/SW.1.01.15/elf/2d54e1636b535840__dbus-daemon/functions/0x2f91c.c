@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_0005984c 的操作。
+// 名称：FUN_0002f91c
+// 地址：0x2f91c
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+void FUN_0002f91c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 extraout_r1;
+  undefined4 extraout_r2;
+  undefined4 extraout_r2_00;
+  undefined8 uVar1;
+
+  FUN_0002d130(0);
+  uVar1 = FUN_00030758(DAT_0005984c,param_1);
+  if ((int)uVar1 == 0) {
+    FUN_0002d028(0,(int)((ulonglong)uVar1 >> 0x20),extraout_r2,param_4);
+    return;
+  }
+  FUN_000306b4(DAT_0005984c);
+  DAT_0005984c = 0;
+  FUN_0002d028(0,extraout_r1,extraout_r2_00,param_4);
+  return;
+}

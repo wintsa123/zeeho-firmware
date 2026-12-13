@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见在给定长度内比较字符串的操作。
+// 名称：FUN_00158278
+// 地址：0x158278
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00158278(uint param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  char *__s1;
+
+  iVar1 = __stack_chk_guard;
+  __s1 = (char *)*param_2;
+  iVar2 = strncmp(__s1,"telecom",7);
+  if (iVar2 == 0) {
+    param_1 = param_1 | 2;
+    *param_2 = __s1 + 7;
+  }
+  else {
+    iVar2 = strncmp(__s1,"..",2);
+    if (iVar2 == 0) {
+      *param_2 = __s1 + 2;
+      param_1 = param_1 & 0xfffe;
+    }
+    else {
+      param_1 = 0xffff;
+    }
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(param_1);
+  }
+  return;
+}

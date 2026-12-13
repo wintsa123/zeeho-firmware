@@ -1,0 +1,27 @@
+// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 名称：FUN_80051600
+// 地址：0x80051600
+// 组件：array_mp_8733b_fw_nic
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Instruction at (ram,0x80051624) overlaps instruction at (ram,0x80051620)
+    */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_80051600(uint param_1)
+
+{
+  int iVar1;
+
+  param_1 = param_1 & 0xff;
+  iVar1 = param_1 + 0x1518;
+  FUN_8005062c();
+  *(undefined2 *)(iVar1 * 2 + -0x7fdfaee0) = 0;
+  *(undefined2 *)((param_1 + 0x1528) * 2 + -0x7fdfaee0) = 0;
+  *(undefined2 *)((param_1 + 0x1508) * 2 + -0x7fdfaee0) = 0;
+  *(undefined2 *)((param_1 + 0x14f8) * 2 + -0x7fdfaee0) = 0;
+  *(undefined1 *)(param_1 + 0x80207b90) = 0;
+  *(undefined1 *)(param_1 + 0x80207ba0) = 0;
+                    /* WARNING: Treating indirect jump as return */
+  return;
+}

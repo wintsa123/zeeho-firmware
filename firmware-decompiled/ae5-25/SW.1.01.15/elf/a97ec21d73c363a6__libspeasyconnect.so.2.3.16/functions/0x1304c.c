@@ -1,0 +1,20 @@
+// 功能：功能未能确认；函数体调用了 FUN_00015764、FUN_00012d9e。
+// 名称：FUN_0001304c
+// 地址：0x1304c
+// 组件：libspeasyconnect.so.2.3.16
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0001304c(int param_1)
+
+{
+  undefined1 auStack_28 [8];
+  undefined **local_20;
+  undefined1 auStack_1c [12];
+
+  FUN_00015764(&local_20);
+  (**(code **)(**(int **)(param_1 + 8) + 8))(auStack_28,*(int **)(param_1 + 8),&local_20);
+  FUN_00012d9e(auStack_28);
+  local_20 = &PTR_FUN_00015abc_1_0002c830;
+  FUN_00012d8e(auStack_1c);
+  return 0;
+}

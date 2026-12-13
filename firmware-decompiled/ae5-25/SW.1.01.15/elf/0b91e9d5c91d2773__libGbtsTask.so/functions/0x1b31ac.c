@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEq 的调用。
+// 名称：CsrBtCmRfcFindRfcConnElementFromDeviceAddrState1OrState2
+// 地址：0x1b31ac
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtCmRfcFindRfcConnElementFromDeviceAddrState1OrState2
+               (int param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+
+  iVar1 = __stack_chk_guard;
+  for (piVar3 = *(int **)(param_1 + 0x5d8); piVar3 != (int *)0x0; piVar3 = (int *)*piVar3) {
+    if (((piVar3[3] != 0) && (iVar2 = CsrBtBdAddrEq(param_2,piVar3[3] + 0x10), iVar2 != 0)) &&
+       (*(int *)(piVar3[3] + 0x24) == param_4 || *(int *)(piVar3[3] + 0x24) == param_3))
+    goto LAB_001b31ee;
+  }
+  piVar3 = (int *)0x0;
+LAB_001b31ee:
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(piVar3);
+  }
+  return;
+}

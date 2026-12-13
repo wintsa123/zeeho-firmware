@@ -1,0 +1,20 @@
+// 功能：通过过程链接表转发对 std::__get_helper 的调用。
+// 名称：__get_helper<1u,std::default_delete<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>>>
+// 地址：0x2f1bc4
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+default_delete *
+std::
+__get_helper<1u,std::default_delete<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>>>
+          (_Tuple_impl *param_1)
+
+{
+  default_delete *pdVar1;
+
+  pdVar1 = __get_helper<1u,std::default_delete<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>>>
+                     (param_1);
+  return pdVar1;
+}

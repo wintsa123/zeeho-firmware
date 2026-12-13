@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 rtw_free_recvframe 的调用。
+// 名称：recv_frame_monitor
+// 地址：0x4ce4c
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 recv_frame_monitor(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_2 == 0) {
+    return 1;
+  }
+  rtw_free_recvframe(param_2,param_1 + 0x1234,param_3,param_2,param_4);
+  return 1;
+}

@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_set_type 的调用。
+// 名称：EVP_PKEY_assign
+// 地址：0x1d3878
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int EVP_PKEY_assign(EVP_PKEY *pkey,int type,void *key)
+
+{
+  int iVar1;
+
+  if (pkey == (EVP_PKEY *)0x0) {
+    return 0;
+  }
+  iVar1 = EVP_PKEY_set_type(pkey,type);
+  if (iVar1 == 0) {
+    return 0;
+  }
+  (pkey->pkey).ptr = key;
+  return (uint)(key != (void *)0x0);
+}

@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 printk、odm_set_rf_reg 的调用。
+// 名称：phydm_set_kfree_to_rf_8198f
+// 地址：0xf1bcc
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_set_kfree_to_rf_8198f(int param_1,int param_2)
+
+{
+  char cVar1;
+  char cVar2;
+  char cVar3;
+  int iVar4;
+
+  if (((*(uint *)(param_1 + 0x718) & 0x20000000) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [RF] [kfree] %s:Set kfree to rf 0x33\n",&_LC1,&_LC1,
+           "phydm_set_kfree_to_rf_8198f");
+  }
+  odm_set_rf_reg(param_1,param_2,0x55,0x20,1);
+  odm_set_rf_reg(param_1,param_2,0xf5,0x40000,1);
+  odm_set_rf_reg(param_1,param_2,0xdf,0x80,0);
+  odm_set_rf_reg(param_1,param_2,0xef,0x80,1);
+  iVar4 = param_1 + 0x3fa8 + param_2;
+  cVar1 = *(char *)(iVar4 + 3);
+  cVar2 = *(char *)(iVar4 + 7);
+  cVar3 = *(char *)(iVar4 + 0xb);
+  odm_set_rf_reg(param_1,param_2,0x33,0x70000,0);
+  odm_set_rf_reg(param_1,param_2,0x33,0x3f,(int)cVar1);
+  odm_set_rf_reg(param_1,param_2,0x33,0x70000,1);
+  odm_set_rf_reg(param_1,param_2,0x33,0x3f,(int)cVar1);
+  odm_set_rf_reg(param_1,param_2,0x33,0x70000,2);
+  odm_set_rf_reg(param_1,param_2,0x33,0x3f,(int)cVar2);
+  odm_set_rf_reg(param_1,param_2,0x33,0x70000,3);
+  odm_set_rf_reg(param_1,param_2,0x33,0x3f,(int)cVar2);
+  odm_set_rf_reg(param_1,param_2,0x33,0x70000,4);
+  odm_set_rf_reg(param_1,param_2,0x33,0x3f,(int)cVar3);
+  odm_set_rf_reg(param_1,param_2,0x33,0x70000,5);
+  odm_set_rf_reg(param_1,param_2,0x33,0x3f,(int)cVar3);
+  odm_set_rf_reg(param_1,param_2,0xef,0x80,0);
+  return;
+}

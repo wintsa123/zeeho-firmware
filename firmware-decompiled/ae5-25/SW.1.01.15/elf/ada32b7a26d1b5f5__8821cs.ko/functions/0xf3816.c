@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 printk、odm_efuse_one_byte_read 的调用。
+// 名称：phydm_get_set_pa_bias_offset_8195b
+// 地址：0xf3816
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_get_set_pa_bias_offset_8195b(int param_1)
+
+{
+  byte local_9;
+
+  local_9 = 0xff;
+  if (((*(uint *)(param_1 + 0x718) & 0x20000000) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [RF] ======>%s\n",&_LC1,&_LC1,"phydm_get_set_pa_bias_offset_8195b");
+  }
+  odm_efuse_one_byte_read(param_1,0x1d6,&local_9,0);
+  if (local_9 == 0xff) {
+    if (((*(uint *)(param_1 + 0x718) & 0x20000000) != 0) && (3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: [RF] [kfree] 8195b 2G tx pa bias no pg\n",&_LC1,&_LC1);
+    }
+  }
+  else {
+    odm_efuse_one_byte_read(param_1,0x1d6,&local_9,0);
+    local_9 = local_9 & 0xf;
+    if (((*(uint *)(param_1 + 0x718) & 0x20000000) != 0) && (3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: [RF] [kfree] 2G pa_bias=0x%x\n",&_LC1,&_LC1);
+    }
+    odm_set_rf_reg(param_1,0,0x60,0xf000,local_9);
+  }
+  local_9 = 0xff;
+  odm_efuse_one_byte_read(param_1,0x1d8,&local_9,0);
+  if (local_9 == 0xff) {
+    if (((*(uint *)(param_1 + 0x718) & 0x20000000) != 0) && (3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: [RF] [kfree] 8195b 5G tx pa bias no pg\n",&_LC1,&_LC1);
+    }
+  }
+  else {
+    odm_efuse_one_byte_read(param_1,0x1d8,&local_9,0);
+    local_9 = local_9 & 0xf;
+    if (((*(uint *)(param_1 + 0x718) & 0x20000000) != 0) && (3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: [RF] [kfree] 5G pa_bias=0x%x\n",&_LC1,&_LC1);
+    }
+    odm_set_rf_reg(param_1,0,0x60,0xf0000,local_9);
+    *(byte *)(param_1 + 0x3fa9) = *(byte *)(param_1 + 0x3fa9) | 0x10;
+  }
+  return;
+}

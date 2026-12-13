@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 QMetaType::convert 的调用。
+// 名称：toDouble
+// 地址：0x415b2f34
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QVariant::toDouble(bool*) const */
+
+undefined4 QVariant::toDouble(bool *param_1)
+
+{
+  int iVar1;
+  undefined1 *in_r1;
+  uint uVar2;
+  undefined4 local_20;
+  undefined4 uStack_1c;
+
+  if (in_r1 != (undefined1 *)0x0) {
+    *in_r1 = 1;
+  }
+  if ((*(uint *)(param_1 + 8) & 0x3fffffff) == 6) {
+    local_20 = (undefined4)*(undefined8 *)param_1;
+  }
+  else {
+    uVar2 = *(uint *)(param_1 + 8) & 0x3fffffff;
+    local_20 = 0;
+    uStack_1c = 0;
+    if ((uVar2 < 0x400) || (iVar1 = QMetaType::convert(param_1,uVar2,&local_20,6), iVar1 == 0)) {
+      iVar1 = FUN_415b1d30(*(uint *)(param_1 + 8) & 0x3fffffff);
+      iVar1 = (**(code **)(iVar1 + 0x18))(param_1,6,&local_20);
+      if ((iVar1 == 0) && (in_r1 != (undefined1 *)0x0)) {
+        *in_r1 = 0;
+      }
+    }
+  }
+  return local_20;
+}

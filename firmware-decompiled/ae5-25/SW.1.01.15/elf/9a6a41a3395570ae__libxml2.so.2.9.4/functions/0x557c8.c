@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 __xmlRaiseError 的调用。
+// 名称：FUN_000557c8
+// 地址：0x557c8
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+void FUN_000557c8(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5,undefined4 param_6,undefined4 param_7)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+
+  if (param_1 == (int *)0x0) {
+    iVar1 = 0;
+    iVar3 = 0;
+    iVar2 = 0;
+  }
+  else {
+    iVar3 = param_1[2];
+    iVar1 = *param_1;
+    if (param_1[7] + 0x5432edccU < 2) {
+      iVar2 = iVar1;
+      if (0xf8 < (uint)((int)param_1 + (-1 - iVar1))) {
+        iVar2 = 0;
+      }
+    }
+    else {
+      iVar2 = 0;
+    }
+  }
+  __xmlRaiseError(0,iVar3,iVar1,iVar2,param_2,0x17,param_3,1,0,0,param_5,param_5,param_7,0,0,param_4
+                  ,param_5,param_6,param_7);
+  return;
+}

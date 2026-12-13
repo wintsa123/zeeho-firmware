@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 ERR_get_state 的调用。
+// 名称：ERR_peek_last_error_line
+// 地址：0x100914
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+ulong ERR_peek_last_error_line(char **file,int *line)
+
+{
+  ERR_STATE *pEVar1;
+  ulong uVar2;
+  int iVar3;
+
+  pEVar1 = ERR_get_state();
+  uVar2 = 0;
+  if (pEVar1 != (ERR_STATE *)0x0) {
+    iVar3 = pEVar1->err_line[0xe];
+    if (pEVar1->err_line[0xf] == iVar3) {
+      uVar2 = 0;
+    }
+    else {
+      uVar2 = pEVar1->err_flags[iVar3 + 0xe];
+      if (file != (char **)0x0 && line != (int *)0x0) {
+        if ((char *)pEVar1->err_data_flags[iVar3 + 0xe] == (char *)0x0) {
+          *file = "NA";
+          *line = 0;
+          return uVar2;
+        }
+        *file = (char *)pEVar1->err_data_flags[iVar3 + 0xe];
+        *line = (int)pEVar1->err_file[iVar3 + 0xe];
+      }
+    }
+  }
+  return uVar2;
+}

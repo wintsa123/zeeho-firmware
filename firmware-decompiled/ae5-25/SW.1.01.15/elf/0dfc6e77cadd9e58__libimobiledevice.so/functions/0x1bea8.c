@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 名称：afc_truncate
+// 地址：0x1bea8
+// 组件：libimobiledevice.so
+// 反编译器：Ghidra 12.2
+
+undefined4 afc_truncate(int *param_1,char *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  size_t sVar1;
+  undefined4 *__ptr;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 local_24;
+
+  if ((((param_1 == (int *)0x0) || (param_2 == (char *)0x0)) || (param_1[1] == 0)) ||
+     (*param_1 == 0)) {
+    uVar3 = 7;
+  }
+  else {
+    sVar1 = strlen(param_2);
+    __ptr = malloc(sVar1 + 9);
+    local_24 = 0;
+    FUN_0001aee0(param_1);
+    *__ptr = param_3;
+    __ptr[1] = param_4;
+    sVar1 = strlen(param_2);
+    memcpy(__ptr + 2,param_2,sVar1 + 1);
+    strlen(param_2);
+    iVar2 = FUN_0001af10(param_1);
+    free(__ptr);
+    if (iVar2 == 0) {
+      uVar3 = FUN_0001b044(param_1,0,&local_24);
+      FUN_0001b3ec(param_1);
+    }
+    else {
+      uVar3 = 0x20;
+      FUN_0001b3ec(param_1);
+    }
+  }
+  return uVar3;
+}

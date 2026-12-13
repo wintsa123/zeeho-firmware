@@ -1,0 +1,158 @@
+// 功能：功能未能确认；可见对 __throw_concurrence_lock_error、pthread_key_create 的调用。
+// 名称：_M_initialize
+// 地址：0x41ca6c90
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x41ca6dc0) */
+/* WARNING: Removing unreachable block (ram,0x41ca6dc6) */
+/* WARNING: Removing unreachable block (ram,0x41ca6dce) */
+/* WARNING: Removing unreachable block (ram,0x41ca6dee) */
+/* WARNING: Removing unreachable block (ram,0x41ca6dcc) */
+/* __gnu_cxx::__pool<true>::_M_initialize() */
+
+void __thiscall __gnu_cxx::__pool<true>::_M_initialize(__pool<true> *this)
+
+{
+  uint uVar1;
+  short *psVar2;
+  short *psVar3;
+  void *pvVar4;
+  int *piVar5;
+  pthread_mutex_t *__mutex;
+  undefined4 *puVar6;
+  short sVar7;
+  uint uVar8;
+  int *piVar9;
+  int iVar10;
+  uint uVar11;
+  undefined4 *puVar12;
+  uint uVar13;
+  int iVar14;
+  int iVar15;
+
+  if (this[0x18] == (__pool<true>)0x0) {
+    uVar1 = *(uint *)(this + 4);
+    uVar8 = *(uint *)(this + 8);
+    if (uVar8 < uVar1) {
+      iVar10 = *(int *)(this + 0x28);
+      do {
+        iVar10 = iVar10 + 1;
+        uVar8 = uVar8 << 1;
+      } while (uVar8 < uVar1);
+      *(int *)(this + 0x28) = iVar10;
+    }
+    psVar2 = operator_new((uVar1 + 1) * 2);
+    uVar8 = 0;
+    uVar1 = (uint)*(ushort *)(this + 8);
+    sVar7 = 0;
+    uVar13 = *(uint *)(this + 4);
+    *(short **)(this + 0x1c) = psVar2;
+    while( true ) {
+      psVar3 = psVar2 + 1;
+      *psVar2 = sVar7;
+      uVar8 = uVar8 + 1 & 0xffff;
+      if (uVar13 < uVar8) break;
+      psVar2 = psVar3;
+      if (uVar1 < uVar8) {
+        sVar7 = sVar7 + 1;
+        uVar1 = (uVar1 & 0x7fff) << 1;
+      }
+    }
+    pvVar4 = operator_new(*(int *)(this + 0x28) * 0x14);
+    *(void **)(this + 0x24) = pvVar4;
+    piVar5 = (int *)FUN_41ca6794();
+    __mutex = (pthread_mutex_t *)FUN_41ca67e0();
+    iVar10 = pthread_mutex_lock(__mutex);
+    if (iVar10 != 0) {
+                    /* WARNING: Subroutine does not return */
+      __throw_concurrence_lock_error();
+    }
+    if ((piVar5[1] == 0) || ((uint)piVar5[2] < *(uint *)(this + 0x10))) {
+      puVar6 = operator_new(*(uint *)(this + 0x10) << 3);
+      uVar1 = *(uint *)(this + 0x10);
+      *(undefined4 **)(this + 0x2c) = puVar6;
+      if (uVar1 < 2) {
+        uVar1 = 1;
+        puVar12 = puVar6;
+      }
+      else {
+        uVar8 = 1;
+        puVar12 = puVar6;
+        do {
+          puVar12[1] = uVar8;
+          uVar8 = uVar8 + 1;
+          *puVar12 = puVar12 + 2;
+          puVar12 = puVar12 + 2;
+        } while (uVar8 != uVar1);
+        puVar12 = puVar6 + (uVar1 + 0x1fffffff) * 2;
+      }
+      pvVar4 = (void *)piVar5[1];
+      puVar12[1] = uVar1;
+      *puVar12 = 0;
+      if (pvVar4 == (void *)0x0) {
+        pthread_key_create((pthread_key_t *)(piVar5 + 3),FUN_41ca6824 + 1);
+        iVar10 = *(int *)(this + 0x2c);
+        *piVar5 = iVar10;
+      }
+      else {
+        piVar9 = (int *)*piVar5;
+        *piVar5 = ((int)piVar9 - (int)pvVar4) + (int)puVar6;
+        for (; piVar9 != (int *)0x0; piVar9 = (int *)*piVar9) {
+          if (*piVar9 == 0) {
+            iVar10 = piVar5[2];
+          }
+          else {
+            iVar10 = *piVar9 - (int)pvVar4 >> 3;
+          }
+          puVar6[(piVar9[1] + 0x1fffffff) * 2] = puVar6 + iVar10 * 2;
+        }
+        operator_delete(pvVar4);
+        iVar10 = *(int *)(this + 0x2c);
+      }
+      iVar14 = *(int *)(this + 0x10);
+      piVar5[1] = iVar10;
+      piVar5[2] = iVar14;
+    }
+    iVar10 = pthread_mutex_unlock(__mutex);
+    if (iVar10 != 0) {
+      puVar6 = (undefined4 *)__cxa_allocate_exception(4);
+      *puVar6 = &PTR____concurrence_unlock_error_41d632f0;
+                    /* WARNING: Subroutine does not return */
+      __cxa_throw(puVar6,&__concurrence_unlock_error::typeinfo,
+                  __concurrence_unlock_error::~__concurrence_unlock_error);
+    }
+    uVar8 = (*(int *)(this + 0x10) + 1) * 4;
+    uVar13 = (*(int *)(this + 0x10) + 1) * 8;
+    uVar1 = 0;
+    if (*(int *)(this + 0x28) != 0) {
+      do {
+        iVar14 = uVar1 * 0x14;
+        iVar15 = *(int *)(this + 0x24);
+        pvVar4 = operator_new(uVar8);
+        uVar1 = uVar1 + 1;
+        iVar10 = iVar15 + iVar14;
+        memset(pvVar4,0,uVar8);
+        *(void **)(iVar15 + iVar14) = pvVar4;
+        *(undefined4 *)(iVar10 + 4) = 0;
+        pvVar4 = operator_new(uVar8);
+        memset(pvVar4,0,uVar8);
+        *(void **)(iVar10 + 8) = pvVar4;
+        pvVar4 = operator_new(uVar13);
+        memset(pvVar4,0,uVar13);
+        *(void **)(iVar10 + 0xc) = pvVar4;
+        puVar6 = operator_new(0x18);
+        uVar11 = *(uint *)(this + 0x28);
+        *(undefined4 **)(iVar10 + 0x10) = puVar6;
+        *puVar6 = 0;
+        puVar6[1] = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+        puVar6[2] = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+        puVar6[3] = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+        puVar6[4] = 0;
+        puVar6[5] = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+      } while (uVar1 < uVar11);
+    }
+  }
+  this[0x20] = (__pool<true>)0x1;
+  return;
+}

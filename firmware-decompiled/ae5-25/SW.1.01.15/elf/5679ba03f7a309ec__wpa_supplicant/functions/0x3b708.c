@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 strcmp、atoi 的调用。
+// 名称：FUN_0003b708
+// 地址：0x3b708
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0003b708(int param_1,char *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  iVar1 = strcmp(param_2,(char *)((int)&DAT_0010bf59 + 1));
+  if (((iVar1 == 0) || (iVar1 = atoi(param_2), iVar1 == 1)) &&
+     (*(void **)(param_1 + 0xfd0) != (void *)0x0)) {
+    free(*(void **)(param_1 + 0xfd0));
+    *(undefined4 *)(param_1 + 0xfd0) = 0;
+    free(*(void **)(param_1 + 0xfd4));
+    *(undefined4 *)(param_1 + 0xfd4) = 0;
+    free(*(void **)(param_1 + 0xfd8));
+    *(undefined4 *)(param_1 + 0xfd8) = 0;
+    *(undefined4 *)(param_1 + 0xfcc) = 0;
+    FUN_00035f34(*(undefined4 *)(param_1 + 0xfc8));
+    uVar2 = 0;
+    *(undefined4 *)(param_1 + 0xfc8) = 0;
+  }
+  else {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}

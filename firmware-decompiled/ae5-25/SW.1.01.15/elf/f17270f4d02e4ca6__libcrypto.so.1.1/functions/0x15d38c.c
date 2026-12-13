@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 ASN1_OBJECT_free、OBJ_dup 的调用。
+// 名称：X509_EXTENSION_set_object
+// 地址：0x15d38c
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+int X509_EXTENSION_set_object(X509_EXTENSION *ex,ASN1_OBJECT *obj)
+
+{
+  ASN1_OBJECT *pAVar1;
+
+  if (obj == (ASN1_OBJECT *)0x0 || ex == (X509_EXTENSION *)0x0) {
+    return 0;
+  }
+  ASN1_OBJECT_free(ex->object);
+  pAVar1 = OBJ_dup(obj);
+  ex->object = pAVar1;
+  return (uint)(pAVar1 != (ASN1_OBJECT *)0x0);
+}

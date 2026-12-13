@@ -1,0 +1,46 @@
+// 功能：功能未能确认；可见对 strtol、audioPrint 的调用。
+// 名称：FUN_00013128
+// 地址：0x13128
+// 组件：as_pctool_server
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00013128(int param_1,undefined4 *param_2,int param_3,undefined4 *param_4)
+
+{
+  long lVar1;
+  int *piVar2;
+  int iVar3;
+
+  if (param_3 == 1) {
+    lVar1 = strtol((char *)*param_2,(char **)0x0,10);
+    if (lVar1 == 1) {
+      piVar2 = *(int **)(*(int *)(param_1 + 4) + 0x18);
+      iVar3 = (**(code **)(*piVar2 + 0x40))(piVar2,0xffff,3);
+      if (iVar3 == 0) {
+LAB_00013192:
+        *param_4 = 0x5d6b6f5b;
+        *(undefined1 *)(param_4 + 1) = 0;
+        return 5;
+      }
+      audioPrint("<3>[%s %s %s %d] ERR: ","","AudioCommand.cpp","exec_i",0x392,
+                 "setMainAudioSpeakerTestPattern failed\n");
+    }
+    else if (lVar1 == 0) {
+      piVar2 = *(int **)(*(int *)(param_1 + 4) + 0x18);
+      iVar3 = (**(code **)(*piVar2 + 0x40))(piVar2,0xffff,0);
+      if (iVar3 == 0) goto LAB_00013192;
+      audioPrint("<3>[%s %s %s %d] ERR: ","","AudioCommand.cpp","exec_i",0x39a,
+                 "setMainAudioSpeakerTestPattern failed\n");
+    }
+    else {
+      audioPrint("<3>[%s %s %s %d] ERR: ","","AudioCommand.cpp","exec_i",0x3a0,"bad parameter\n");
+    }
+  }
+  else {
+    audioPrint("<3>[%s %s %s %d] ERR: ","","AudioCommand.cpp","exec_i",0x389,"bad argc number\n");
+  }
+  *param_4 = 0x6961665b;
+  *(undefined2 *)(param_4 + 1) = 0x5d6c;
+  *(undefined1 *)((int)param_4 + 6) = 0;
+  return 7;
+}

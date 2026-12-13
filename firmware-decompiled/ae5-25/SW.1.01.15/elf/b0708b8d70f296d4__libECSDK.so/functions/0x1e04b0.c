@@ -1,0 +1,11 @@
+// 功能：功能未能确认。
+// 名称：EVP_PKEY_get0_asn1
+// 地址：0x1e04b0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+EVP_PKEY_ASN1_METHOD * EVP_PKEY_get0_asn1(EVP_PKEY *pkey)
+
+{
+  return pkey->ameth;
+}

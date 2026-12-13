@@ -1,0 +1,52 @@
+// 功能：功能未能确认；函数体调用了 FUN_00038a1c。
+// 名称：FUN_0002366c
+// 地址：0x2366c
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0002366c(int *param_1)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 extraout_r2;
+  code *pcVar5;
+  int iVar6;
+  undefined4 in_stack_00000000;
+  byte in_stack_00000004;
+  undefined4 in_stack_00000008;
+  undefined4 in_stack_0000000c;
+  undefined4 in_stack_00000010;
+  undefined4 in_stack_00000014;
+  undefined4 in_stack_00000018;
+  undefined4 in_stack_0000001c;
+  undefined4 in_stack_00000020;
+  undefined1 auStack_40 [52];
+
+  iVar6 = *(int *)(*param_1 + 0x464);
+  if (iVar6 == 0) {
+    uVar1 = 0;
+    iVar6 = 0;
+  }
+  else {
+    uVar1 = *(undefined4 *)(iVar6 + 0x28);
+    iVar6 = iVar6 + 0xac;
+  }
+  uVar2 = (uint)in_stack_00000004;
+  iVar3 = FUN_00038a1c(auStack_40);
+  if (iVar3 == 0) {
+    uVar4 = 0;
+    if ((param_1[0x147] != 0) && (pcVar5 = *(code **)(param_1[0x147] + 0xd8), pcVar5 != (code *)0x0)
+       ) {
+      uVar4 = (*pcVar5)(param_1[0x148],auStack_40,extraout_r2,pcVar5,in_stack_00000000,uVar2,
+                        in_stack_00000008,in_stack_0000000c,in_stack_00000010,in_stack_00000014,
+                        in_stack_00000018,in_stack_0000001c,in_stack_00000020,uVar1,iVar6);
+    }
+  }
+  else {
+    uVar4 = 0xffffffff;
+  }
+  return uVar4;
+}

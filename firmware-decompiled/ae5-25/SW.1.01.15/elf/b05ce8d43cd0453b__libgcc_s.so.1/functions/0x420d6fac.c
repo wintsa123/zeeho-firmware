@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 名称：__gnu_satfractdiqq
+// 地址：0x420d6fac
+// 组件：libgcc_s.so.1
+// 反编译器：Ghidra 12.2
+
+uint __gnu_satfractdiqq(uint param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+
+  uVar2 = (uint)((int)param_2 < 0) * -0x80 | (uint)((int)param_2 >> 0x1f) >> 0x19;
+  uVar1 = ((int)param_2 >> 0x1f) << 7 | param_2 >> 0x19;
+  if ((int)uVar2 < (int)(uint)(uVar1 == 0)) {
+    uVar3 = param_2 << 7 | param_1 >> 0x19;
+    param_1 = param_1 << 7;
+    if (uVar3 == 0 && param_1 < 0x80 || (uVar1 != 0 || uVar2 != 0)) {
+      if (((int)((uVar2 + 1) - (uint)(uVar1 != 0xffffffff)) < 0 ==
+           (SBORROW4(uVar2,-1) != SBORROW4(uVar2 + 1,(uint)(uVar1 != 0xffffffff)))) &&
+         ((uVar1 & uVar2) != 0xffffffff || uVar3 == 0xffffffff && 0xffffff7f < param_1)) {
+        return param_1;
+      }
+      return 0xffffff80;
+    }
+  }
+  return 0x7f;
+}

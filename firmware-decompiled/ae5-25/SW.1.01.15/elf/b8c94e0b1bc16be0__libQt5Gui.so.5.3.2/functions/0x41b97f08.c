@@ -1,0 +1,19 @@
+// 功能：功能未能确认；检查条件 param_2 < 0。
+// 名称：FUN_41b97f08
+// 地址：0x41b97f08
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_41b97f08(int param_1,int param_2)
+
+{
+  int iVar1;
+
+  if (param_2 < 0) {
+    iVar1 = 0;
+  }
+  else {
+    iVar1 = param_2 * 0xc + *(int *)(param_1 + 0x14);
+  }
+  return iVar1;
+}

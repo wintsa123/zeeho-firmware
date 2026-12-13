@@ -1,0 +1,1011 @@
+{
+  "target_sha256": "1b49107796f1dd9fc494e58b3a7692318400db1235a3b035e87e55c23bf7cdf8",
+  "input_sha256": "1b49107796f1dd9fc494e58b3a7692318400db1235a3b035e87e55c23bf7cdf8",
+  "component": "dns-sd",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 100,
+    "external": 55,
+    "entries": 155,
+    "functions": 100,
+    "unconfirmed": 38,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "c8c521d07686e41e597aadc0c5c4d5174173fbc21bca9a483dcc7a97cd907d86",
+  "functions": [
+    {
+      "address": "0x10e10",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10e10.c",
+      "sha256": "3f7a261f6c742827a559339902561caa1b5cd6e1049286a5c22eee8dedf8973f",
+      "status": "written"
+    },
+    {
+      "address": "0x10e30",
+      "name": "gmtime_r",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::gmtime_r",
+      "relative_path": "functions/0x10e30.c",
+      "sha256": "de044352032cd11dd942c582c16e804227c6c84f2bc742ba4cf71909f206c8c0",
+      "status": "written"
+    },
+    {
+      "address": "0x10e3c",
+      "name": "strcmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcmp",
+      "relative_path": "functions/0x10e3c.c",
+      "sha256": "ec6847b37214be6b04300e761c6cc6a2569b5e9e88a3b2ebb9c68b0d23c1c92c",
+      "status": "written"
+    },
+    {
+      "address": "0x10e48",
+      "name": "DNSServiceRemoveRecord",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceRemoveRecord",
+      "relative_path": "functions/0x10e48.c",
+      "sha256": "a0b1793a5e0f0f78f81765803da79d065fc2c5ac23284fc6e66cccfa216d0069",
+      "status": "written"
+    },
+    {
+      "address": "0x10e54",
+      "name": "printf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::printf",
+      "relative_path": "functions/0x10e54.c",
+      "sha256": "713992c95444c6403190174c6bdadcce0de556a6edc3d9d8e6e65c8eb40a0f81",
+      "status": "written"
+    },
+    {
+      "address": "0x10e60",
+      "name": "DNSServiceUpdateRecord",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceUpdateRecord",
+      "relative_path": "functions/0x10e60.c",
+      "sha256": "c543b518ab96718764586e4d6a128fd6153472e5cce7d2010fb1a9bcd5377d6a",
+      "status": "written"
+    },
+    {
+      "address": "0x10e6c",
+      "name": "fflush",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fflush",
+      "relative_path": "functions/0x10e6c.c",
+      "sha256": "7ef362c73b166e750cb9f3cee1b3d32ddda8f78c236c8fcff5246a2d8e9826f6",
+      "status": "written"
+    },
+    {
+      "address": "0x10e78",
+      "name": "if_indextoname",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::if_indextoname",
+      "relative_path": "functions/0x10e78.c",
+      "sha256": "13d23c8832342457faadc52cc4541a71c1fb7b8bbeaadd9b6c261e9905fba890",
+      "status": "written"
+    },
+    {
+      "address": "0x10e84",
+      "name": "DNSServiceGetAddrInfo",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceGetAddrInfo",
+      "relative_path": "functions/0x10e84.c",
+      "sha256": "8b7598f4cefcf9e816aab75b11bd06f30f6d596504c928e509e659248c846b3c",
+      "status": "written"
+    },
+    {
+      "address": "0x10e90",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x10e90.c",
+      "sha256": "de30b6862d32934cf8677eaceea163910eee90cab3a4ddd89654fd7fe6ae5c0e",
+      "status": "written"
+    },
+    {
+      "address": "0x10e9c",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x10e9c.c",
+      "sha256": "bf934df68277636a15026433c70fc6c9a9bc3d93835b3f733a6eb8bab06df576",
+      "status": "written"
+    },
+    {
+      "address": "0x10ea8",
+      "name": "select",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::select",
+      "relative_path": "functions/0x10ea8.c",
+      "sha256": "08563f301d7ebaf1f7e00d8e2d57615d346b8c77efdea3eb22143104610712bb",
+      "status": "written"
+    },
+    {
+      "address": "0x10eb4",
+      "name": "DNSServiceBrowse",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceBrowse",
+      "relative_path": "functions/0x10eb4.c",
+      "sha256": "d63ff85198138743b8c7d96bc37834d02411dc6b5204887194a41e8ef7656a37",
+      "status": "written"
+    },
+    {
+      "address": "0x10ec0",
+      "name": "DNSServiceRefSockFD",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceRefSockFD",
+      "relative_path": "functions/0x10ec0.c",
+      "sha256": "bc66c7e449376a25e0535beba5eec5124237098f91de710f5b99cfed77cdc021",
+      "status": "written"
+    },
+    {
+      "address": "0x10ecc",
+      "name": "localtime_r",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::localtime_r",
+      "relative_path": "functions/0x10ecc.c",
+      "sha256": "470c855f0ce1846d92b7a66df48a0b94aa7d4e8c0700ca13fef1c56235c9e9ee",
+      "status": "written"
+    },
+    {
+      "address": "0x10ed8",
+      "name": "strcasecmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcasecmp",
+      "relative_path": "functions/0x10ed8.c",
+      "sha256": "61b187474e6111931ae4a8c72e9cd6f8f9664224ee99f49772b039784fabec26",
+      "status": "written"
+    },
+    {
+      "address": "0x10ee4",
+      "name": "DNSServiceGetProperty",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceGetProperty",
+      "relative_path": "functions/0x10ee4.c",
+      "sha256": "26493cb9091cf2efc2fa539369aa37fc1c26479ca05ca7289cfabed06bb06956",
+      "status": "written"
+    },
+    {
+      "address": "0x10ef0",
+      "name": "DNSServiceAddRecord",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceAddRecord",
+      "relative_path": "functions/0x10ef0.c",
+      "sha256": "0d1bb43129df615161428b26d6d00629e24328c1c36df06146800d1cb15dc49c",
+      "status": "written"
+    },
+    {
+      "address": "0x10efc",
+      "name": "gettimeofday",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::gettimeofday",
+      "relative_path": "functions/0x10efc.c",
+      "sha256": "01fa5a39753aaafd5e2d98ff612d92e28ca0bed82be8217513165e210678d90e",
+      "status": "written"
+    },
+    {
+      "address": "0x10f08",
+      "name": "DNSServiceReconfirmRecord",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceReconfirmRecord",
+      "relative_path": "functions/0x10f08.c",
+      "sha256": "bb7274aeeb9c7f1ed3831b8b099b84f3f4b6357425d217b0496e9130b6cdc64d",
+      "status": "written"
+    },
+    {
+      "address": "0x10f14",
+      "name": "DNSServiceProcessResult",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceProcessResult",
+      "relative_path": "functions/0x10f14.c",
+      "sha256": "75fc0dff07b9f83542ec713b507582f9de7c15f1a32d206ab148718c4356e862",
+      "status": "written"
+    },
+    {
+      "address": "0x10f20",
+      "name": "puts",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::puts",
+      "relative_path": "functions/0x10f20.c",
+      "sha256": "9c6b3713c7bc9f4b1edd433b670eefeeda8dfa636709170c766df738b70b9080",
+      "status": "written"
+    },
+    {
+      "address": "0x10f2c",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x10f2c.c",
+      "sha256": "f5509d26a38588ff5718adc81dc06a47fd6b97fd0082e97b4e61a5b3e0fcbbcd",
+      "status": "written"
+    },
+    {
+      "address": "0x10f38",
+      "name": "__libc_start_main",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__libc_start_main",
+      "relative_path": "functions/0x10f38.c",
+      "sha256": "09513b554496e74a597dc1166c726f70bb7295cac10b868182561bb92daafbaf",
+      "status": "written"
+    },
+    {
+      "address": "0x10f44",
+      "name": "strerror",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strerror",
+      "relative_path": "functions/0x10f44.c",
+      "sha256": "85bf4965d8f93d84ac0158f18e28756795fcfab4c826494c3b18c99e085000f8",
+      "status": "written"
+    },
+    {
+      "address": "0x10f50",
+      "name": "strftime",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strftime",
+      "relative_path": "functions/0x10f50.c",
+      "sha256": "52d8c28658fbb06cc039c7e3264ec1cfead714155725969573ebcc0a2da56a3d",
+      "status": "written"
+    },
+    {
+      "address": "0x10f68",
+      "name": "DNSServiceRegisterRecord",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceRegisterRecord",
+      "relative_path": "functions/0x10f68.c",
+      "sha256": "18c8fc25da09285d2a0615028f30f5694cf766681e87580685d6ff95f75ca872",
+      "status": "written"
+    },
+    {
+      "address": "0x10f74",
+      "name": "DNSServiceEnumerateDomains",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceEnumerateDomains",
+      "relative_path": "functions/0x10f74.c",
+      "sha256": "0e168c690f7daef847fc2aeecc1ce8365e8e1162cffdb523c335cdad68d27f0d",
+      "status": "written"
+    },
+    {
+      "address": "0x10f80",
+      "name": "ntohl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ntohl",
+      "relative_path": "functions/0x10f80.c",
+      "sha256": "b26550872e291352cb13af6ae517b58b6bbdb2f6c6a27315ffed9c3c4d4fd225",
+      "status": "written"
+    },
+    {
+      "address": "0x10f8c",
+      "name": "__ctype_b_loc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__ctype_b_loc",
+      "relative_path": "functions/0x10f8c.c",
+      "sha256": "4ec5f20d1c3389f17b62f8c40f2bd7088b64a648743a1910ea8e92a77dc18adc",
+      "status": "written"
+    },
+    {
+      "address": "0x10f98",
+      "name": "getpid",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::getpid",
+      "relative_path": "functions/0x10f98.c",
+      "sha256": "8bc13e5f367fc71a387310d98348dff428b6969b6775ac3b5ee81b7afa8888a1",
+      "status": "written"
+    },
+    {
+      "address": "0x10fa4",
+      "name": "exit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::exit",
+      "relative_path": "functions/0x10fa4.c",
+      "sha256": "f3de47882b070a74a56a9fb5d34d489c96e075d2d1ef74a6255ea88da3f7a7ad",
+      "status": "written"
+    },
+    {
+      "address": "0x10fb0",
+      "name": "strchr",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strchr",
+      "relative_path": "functions/0x10fb0.c",
+      "sha256": "7cf0aed895ffc4fe937592e88ea884455ed9bb7fc8290bbede135687f809d359",
+      "status": "written"
+    },
+    {
+      "address": "0x10fbc",
+      "name": "getopt",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::getopt",
+      "relative_path": "functions/0x10fbc.c",
+      "sha256": "e101d15851f4a2891e755b192f949ee4b28ee16eb34a840b343b7ff37e101543",
+      "status": "written"
+    },
+    {
+      "address": "0x10fc8",
+      "name": "fprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fprintf",
+      "relative_path": "functions/0x10fc8.c",
+      "sha256": "03b6153a9a0763df84ff63ed074695746a3f31413f35e85e2cf31e51efeed656",
+      "status": "written"
+    },
+    {
+      "address": "0x10fd4",
+      "name": "__errno_location",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__errno_location",
+      "relative_path": "functions/0x10fd4.c",
+      "sha256": "1c41db934894ca1c68ff4ce4f7f22cae80ad7c818e340f822b647188b27e8e34",
+      "status": "written"
+    },
+    {
+      "address": "0x10fe0",
+      "name": "snprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::snprintf",
+      "relative_path": "functions/0x10fe0.c",
+      "sha256": "b62f1f719287d4a36a279c8a5af6a0ec4acce993a41acecb6672828e7c17ffec",
+      "status": "written"
+    },
+    {
+      "address": "0x10fec",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x10fec.c",
+      "sha256": "8a9ac38b5ebe23b14f4e79bfcc582691fddfa04e38d11b911c50f4b120ca8fb2",
+      "status": "written"
+    },
+    {
+      "address": "0x10ff8",
+      "name": "putchar",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::putchar",
+      "relative_path": "functions/0x10ff8.c",
+      "sha256": "258d72d3706731e12231cf7fca93acfdd4dad048d0a2d4afe30662490eea64b4",
+      "status": "written"
+    },
+    {
+      "address": "0x11004",
+      "name": "strncpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strncpy",
+      "relative_path": "functions/0x11004.c",
+      "sha256": "554e57d78e832d937a3bdce6350081bb167d24184c9c7d865c61b79154fdb80f",
+      "status": "written"
+    },
+    {
+      "address": "0x11010",
+      "name": "DNSServiceResolve",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceResolve",
+      "relative_path": "functions/0x11010.c",
+      "sha256": "235b30d2748f789ec8961e50632722b8f805e6d6f6db087c1f0dd5b9390b2a2a",
+      "status": "written"
+    },
+    {
+      "address": "0x1101c",
+      "name": "DNSServiceNATPortMappingCreate",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceNATPortMappingCreate",
+      "relative_path": "functions/0x1101c.c",
+      "sha256": "9941805ed59b3e033c65263cae7de754753dc75266a52b3e6083057068792239",
+      "status": "written"
+    },
+    {
+      "address": "0x11028",
+      "name": "DNSServiceRegister",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceRegister",
+      "relative_path": "functions/0x11028.c",
+      "sha256": "ecb3a0067131f96a62fc865288f2cb404e33051ed3480e4323253a4a9a855c91",
+      "status": "written"
+    },
+    {
+      "address": "0x11034",
+      "name": "strrchr",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strrchr",
+      "relative_path": "functions/0x11034.c",
+      "sha256": "4c10312debd1e85b2109b80daabec3d210c12daaf8e7955b32cef61b2d44a769",
+      "status": "written"
+    },
+    {
+      "address": "0x11040",
+      "name": "ntohs",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ntohs",
+      "relative_path": "functions/0x11040.c",
+      "sha256": "4da4bb5fee7a45dfae1aaade234c211068c1c669c6f942e98c9fa9820ca637d9",
+      "status": "written"
+    },
+    {
+      "address": "0x1104c",
+      "name": "fputc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fputc",
+      "relative_path": "functions/0x1104c.c",
+      "sha256": "38bf8a8c70566ba58d3d3af0d03719a8f07974b88c7deed858e6163c5fe1e799",
+      "status": "written"
+    },
+    {
+      "address": "0x11058",
+      "name": "DNSServiceRefDeallocate",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceRefDeallocate",
+      "relative_path": "functions/0x11058.c",
+      "sha256": "ba5ef6253edc6f58a082f9b186e22d267b3b59530866dd9f88c568861492f003",
+      "status": "written"
+    },
+    {
+      "address": "0x11064",
+      "name": "DNSServiceQueryRecord",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceQueryRecord",
+      "relative_path": "functions/0x11064.c",
+      "sha256": "26c4f2d506e05f49b16b48f839bca67d781716f6ed9d011aab56d3f297ec4bc6",
+      "status": "written"
+    },
+    {
+      "address": "0x11070",
+      "name": "atoi",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atoi",
+      "relative_path": "functions/0x11070.c",
+      "sha256": "aa2fd2262da3359be944dfad52c1285e45feec4365dcdcfd6ef1a273cadeae0d",
+      "status": "written"
+    },
+    {
+      "address": "0x1107c",
+      "name": "freeaddrinfo",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::freeaddrinfo",
+      "relative_path": "functions/0x1107c.c",
+      "sha256": "eb7c5962f297dfdac87e9e3171b80d3098ca296f736fb65f61383091228d30e8",
+      "status": "written"
+    },
+    {
+      "address": "0x11088",
+      "name": "getaddrinfo",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::getaddrinfo",
+      "relative_path": "functions/0x11088.c",
+      "sha256": "598f522f78cb29c4fc69525eb2dfd7e6c588a18cc31113309d285cdaaf98eb59",
+      "status": "written"
+    },
+    {
+      "address": "0x11094",
+      "name": "if_nametoindex",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::if_nametoindex",
+      "relative_path": "functions/0x11094.c",
+      "sha256": "95ae1b324586c3aad4f395e15d0bf70470f5c1b2af5ff9f5dca98737547adc34",
+      "status": "written"
+    },
+    {
+      "address": "0x110a0",
+      "name": "strncmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strncmp",
+      "relative_path": "functions/0x110a0.c",
+      "sha256": "c6e1947fae3dfb66cf7bfd36001026afcfb81ab9b4b5296daafc52c84caa39a1",
+      "status": "written"
+    },
+    {
+      "address": "0x110ac",
+      "name": "abort",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::abort",
+      "relative_path": "functions/0x110ac.c",
+      "sha256": "a193a9feadb31df8848188ba1a7a6a3cfd441184f6c19bcb75a62311276faba4",
+      "status": "written"
+    },
+    {
+      "address": "0x110b8",
+      "name": "DNSServiceCreateConnection",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::DNSServiceCreateConnection",
+      "relative_path": "functions/0x110b8.c",
+      "sha256": "d701baa8bc07f034e688f8c5bd719df19c0c0548e2f3b9d7770441b0e86f57d2",
+      "status": "written"
+    },
+    {
+      "address": "0x110c4",
+      "name": "entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x110c4.c",
+      "sha256": "6967d08d70f6a15903a86d4373101b7ecf085c67b57f57776d6c70e0b54ccc85",
+      "status": "written"
+    },
+    {
+      "address": "0x110f4",
+      "name": "FUN_000110f4",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x110f4.c",
+      "sha256": "19dd2140385eab2d208fd06fa58d9c7bd5e18c6962e15358984cd0d35b8a54ba",
+      "status": "written"
+    },
+    {
+      "address": "0x11118",
+      "name": "FUN_00011118",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11118.c",
+      "sha256": "dca6691d1b3567ed10bad361885bbcddd0e6658491da2a697b207bd270231872",
+      "status": "written"
+    },
+    {
+      "address": "0x1113c",
+      "name": "FUN_0001113c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1113c.c",
+      "sha256": "94f616fb3d4a5d47d3567a9ffac4b48403dbde35188c311064355dcb98ae8661",
+      "status": "written"
+    },
+    {
+      "address": "0x11168",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11168.c",
+      "sha256": "68e253326d2ec22abe919a48e1528688bfa79f5d9e9b7df33166ce57a15a8d9e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11180",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11180.c",
+      "sha256": "5cc752155fa79f1e76805dc113c4575964c5158f9415144b5f5f001cc4b96eb4",
+      "status": "written"
+    },
+    {
+      "address": "0x11184",
+      "name": "FUN_00011184",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11184.c",
+      "sha256": "08ba5fe00b4c443450c971e22699665a684fcc2074ee67111f083aba70599ad3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x111b6",
+      "name": "FUN_000111b6",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x111b6.c",
+      "sha256": "63d6af7a919452cbeb5755162b36f2611a22f2be4685a0ceb94aecd70170e0a0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x116b0",
+      "name": "FUN_000116b0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x116b0.c",
+      "sha256": "6f45edb773843617a67ca5e5ce0db19420c066e606b9cb3c88593b093649f78f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11d70",
+      "name": "FUN_00011d70",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11d70.c",
+      "sha256": "8dae0c6445f513eda3784b4f4386ff97787aed9f6637655eb3ab9861fb065376",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11da0",
+      "name": "FUN_00011da0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11da0.c",
+      "sha256": "7f828a5edfeb07970abde8922fa947a4b4b33e55002539632ac5f82ea53bf2df",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11dda",
+      "name": "FUN_00011dda",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11dda.c",
+      "sha256": "c177e6872657864f2c48881ad79cd503e06ac5a2179c7117e378f9f2aa1fc79f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11e3e",
+      "name": "FUN_00011e3e",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11e3e.c",
+      "sha256": "75fa368b3755c51a0eb6873a424ff3b5b387c6bfa373f1e6cae1cb0d5a671a9c",
+      "status": "written"
+    },
+    {
+      "address": "0x11e6c",
+      "name": "FUN_00011e6c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11e6c.c",
+      "sha256": "4f7113a420fa5cadd527b7dfba5aa307e8efeaff6b03368d3f3f07c93e56d51b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11f44",
+      "name": "FUN_00011f44",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11f44.c",
+      "sha256": "c02f35100c78b5d56660c78922f83372c07268887b0675fdd61c1ac81d87c1e0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12006",
+      "name": "FUN_00012006",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12006.c",
+      "sha256": "d4ca7ee134dc097404e621f64771fdcf9cd8bcff36b13411ae2dc2538a2472e7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12042",
+      "name": "FUN_00012042",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12042.c",
+      "sha256": "0331f3683d69f306f1da568dfbbfac9938e1f98006c6a914913e8ed86c705e5b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12464",
+      "name": "FUN_00012464",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12464.c",
+      "sha256": "4aae327114074a6098ca21c6748043cd8a1d23229652daa1772ada3ac59ba584",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1279e",
+      "name": "FUN_0001279e",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1279e.c",
+      "sha256": "df7f397132103661e66ad48bc781ebaa6a851bdbcb5d1344b14391720307fc62",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1283c",
+      "name": "FUN_0001283c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1283c.c",
+      "sha256": "248f8568c71ac4dd297e8997a246fcca588ac70a87546986c652191e6e1041b8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12a80",
+      "name": "FUN_00012a80",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12a80.c",
+      "sha256": "d541f19ca304b13c3a30cb7f0e50c7ff6607e32ad9044028cafb62857967835a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12af4",
+      "name": "FUN_00012af4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12af4.c",
+      "sha256": "9aa196fddbbf0f55610d77d10d44914fa6becc7956cf3bca7b4a07d06b8ab088",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12bc4",
+      "name": "FUN_00012bc4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12bc4.c",
+      "sha256": "5ee97494a56ccef518ee6ea6cbe152d2f35401abae27484c0a65bc195ab262a7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12c90",
+      "name": "FUN_00012c90",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12c90.c",
+      "sha256": "3f3b6856a6582c10d6e85af56a2b85bfd1ced346f84d01f03f6af08c78b1e570",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12d6c",
+      "name": "FUN_00012d6c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12d6c.c",
+      "sha256": "b8226c9e78d7def391b8a4b5328f895d813069aaf0d0e7a3252a7f0ad3d8880f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12fe6",
+      "name": "FUN_00012fe6",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12fe6.c",
+      "sha256": "9aefbbde3ced907a7a07dab5ac57e894956ddd62cddd565f7c9901a4cc0b686e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x130ca",
+      "name": "FUN_000130ca",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x130ca.c",
+      "sha256": "1b7b5b04bec5b14b3fa160c81bcf17891fe472dbc7ef605a44c703d2d7a5cff1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1314a",
+      "name": "FUN_0001314a",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1314a.c",
+      "sha256": "0b6c25195fc1d8c29ce36d02a9b9f0c7b15d601124016dcd5936c07d9dd9c24d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x135bc",
+      "name": "FUN_000135bc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x135bc.c",
+      "sha256": "655c159ed249c0a4e2f1c25c54e893fbb9b8a165fe7ef1a50a1ab9da26b07235",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13d98",
+      "name": "FUN_00013d98",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13d98.c",
+      "sha256": "67ff974d6faeeb19df27cf79469f2aebf9fa8ea8a71047fa860349e520e67fe3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13f10",
+      "name": "FUN_00013f10",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13f10.c",
+      "sha256": "68750f480caba506aa199de09e00b14d67ad31017fd78d5e06d5ecf7f558250b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14352",
+      "name": "FUN_00014352",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14352.c",
+      "sha256": "95216cc83a78c3bb9ee2e956e58600a7febce330779efbe9178c7a65d96dac7e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1464a",
+      "name": "FUN_0001464a",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1464a.c",
+      "sha256": "b60f5c361b1a04ff9fcfee004584bdda7fa6ab39a9734f17717990325af837a7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1467c",
+      "name": "FUN_0001467c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1467c.c",
+      "sha256": "63078f1c0a927db6fde4fc88e0660a49b8c9007cb64c42a6111b2f726c01b09a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14714",
+      "name": "FUN_00014714",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14714.c",
+      "sha256": "e0f9cd62138daa7aa3edcd1c8046606df606b07c33ac164f0afc5cf327071fbe",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14786",
+      "name": "FUN_00014786",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14786.c",
+      "sha256": "29a7b772db8543eddf930f5a3f171173ea311ae7e0bb2c6875db4e654045872a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14868",
+      "name": "FUN_00014868",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14868.c",
+      "sha256": "bcc3cd8c2923190a4576b811f829805d96a3db27b48e22a12bc45a6097dc5f14",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14c9a",
+      "name": "FUN_00014c9a",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14c9a.c",
+      "sha256": "fa07f5098486ca27769a32568219538223d66233ea549310dac1ee9185a4fbfc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14cfc",
+      "name": "FUN_00014cfc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14cfc.c",
+      "sha256": "4b89acd6f53972c669e5c31e22918a12e466f4b93a5b45006cd900cce11bdf32",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14ed8",
+      "name": "FUN_00014ed8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14ed8.c",
+      "sha256": "6ceed7fe53a13bd9d6f4069284544100eb180c4bede79b6c72bace01ff5411c8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1524a",
+      "name": "FUN_0001524a",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1524a.c",
+      "sha256": "a8ed6ab2dbf1bdc6ccc266f360b3c10649a417b7fb8a729e5766894a7a5d7ce8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15270",
+      "name": "FUN_00015270",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15270.c",
+      "sha256": "1ec60e4d90ec156e1d36522d3fac662a91d831db9f3872f09aa632f62d2729fb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16a44",
+      "name": "FUN_00016a44",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16a44.c",
+      "sha256": "49975b169d3eb33619b3ddaac0af9f7acf0152ae3bab5f4873338777ec796223",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16b74",
+      "name": "FUN_00016b74",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16b74.c",
+      "sha256": "5eefc101be442cd478c0b134cc475974ff19c6364b1ed4a6f3dbeb86a49e4001",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16bb8",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x16bb8.c",
+      "sha256": "18f9ed3d166aead2c6ab38d1ab8220ea3b8801e6791487f872b33a3a3e997000",
+      "status": "written"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+// 功能：功能未能确认；函数体调用了 FUN_00294ec4。
+// 名称：__kfifo_in
+// 地址：0x2951a0
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void __kfifo_in(int *param_1,undefined4 param_2,uint param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  bool bVar3;
+
+  iVar1 = __stack_chk_guard;
+  uVar2 = (param_1[1] + param_1[2] + 1) - *param_1;
+  if (param_3 <= uVar2) {
+    uVar2 = param_3;
+  }
+  FUN_00294ec4(param_1,param_2,uVar2);
+  bVar3 = iVar1 != __stack_chk_guard;
+  *param_1 = uVar2 + *param_1;
+  if (bVar3) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}

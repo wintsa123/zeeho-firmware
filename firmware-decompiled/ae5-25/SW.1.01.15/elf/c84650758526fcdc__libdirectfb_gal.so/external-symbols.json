@@ -1,0 +1,848 @@
+[
+  {
+    "address": "0x2f000",
+    "name": "gco2D_SetGenericTarget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetGenericTarget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f004",
+    "name": "strstr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strstr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f008",
+    "name": "dfb_surface_pool_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_surface_pool_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f00c",
+    "name": "fusion_call_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fusion_call_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f010",
+    "name": "raise",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::raise",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f014",
+    "name": "gco2D_LoadPalette",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_LoadPalette",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f018",
+    "name": "gco2D_SetClipping",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetClipping",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f01c",
+    "name": "gco2D_BatchBlit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_BatchBlit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f020",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f024",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f028",
+    "name": "gcoHAL_GetHardwareType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoHAL_GetHardwareType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f02c",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f030",
+    "name": "gcoOS_Construct",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoOS_Construct",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f034",
+    "name": "direct_hash_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_hash_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f038",
+    "name": "dfb_core_is_master",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_core_is_master",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f03c",
+    "name": "fopen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fopen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f040",
+    "name": "gco2D_Blit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_Blit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f044",
+    "name": "dfb_surface_pool_initialize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_surface_pool_initialize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f048",
+    "name": "gcoSURF_Lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoSURF_Lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f04c",
+    "name": "direct_hash_iterate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_hash_iterate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f050",
+    "name": "gco2D_Flush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_Flush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f054",
+    "name": "fgets",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fgets",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f058",
+    "name": "gco2D_SetTarget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetTarget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f05c",
+    "name": "gco2D_FilterBlit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_FilterBlit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f060",
+    "name": "dfb_core_world",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_core_world",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f064",
+    "name": "gcsRECT_Height",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcsRECT_Height",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f068",
+    "name": "gcoSURF_Unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoSURF_Unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f06c",
+    "name": "gcoSURF_Construct",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoSURF_Construct",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f070",
+    "name": "direct_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f074",
+    "name": "dfb_gfxcard_get_driver_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_gfxcard_get_driver_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f078",
+    "name": "gco2D_UnSet2DEngine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_UnSet2DEngine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f07c",
+    "name": "gco2D_SetSourceGlobalColorAdvanced",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetSourceGlobalColorAdvanced",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f080",
+    "name": "gco2D_DisableAlphaBlend",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_DisableAlphaBlend",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f084",
+    "name": "gco2D_Clear",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_Clear",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f088",
+    "name": "gcoHAL_MapUserMemory",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoHAL_MapUserMemory",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f08c",
+    "name": "gcoHAL_Destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoHAL_Destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f090",
+    "name": "gco2D_SetKernelSize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetKernelSize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f094",
+    "name": "gco2D_SetROP",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetROP",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f098",
+    "name": "gco2D_SetPixelMultiplyModeAdvanced",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetPixelMultiplyModeAdvanced",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f09c",
+    "name": "gco2D_SetColorSource",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetColorSource",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0a0",
+    "name": "direct_messages_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_messages_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0a4",
+    "name": "direct_messages_bug",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_messages_bug",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0a8",
+    "name": "gco2D_Destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_Destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0ac",
+    "name": "gco2D_QueryU32",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_QueryU32",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0b0",
+    "name": "gcoHAL_SetHardwareType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoHAL_SetHardwareType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0b4",
+    "name": "gcoOS_Destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoOS_Destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0b8",
+    "name": "gco2D_SetBitBlitMirror",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetBitBlitMirror",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0bc",
+    "name": "gcoOS_GetBaseAddress",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoOS_GetBaseAddress",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0c0",
+    "name": "gco2D_SetColorSourceAdvanced",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetColorSourceAdvanced",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0c4",
+    "name": "getenv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getenv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0cc",
+    "name": "direct_modules_unregister",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_modules_unregister",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0d0",
+    "name": "gco2D_StretchBlit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_StretchBlit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0d4",
+    "name": "gcoSURF_MapUserSurface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoSURF_MapUserSurface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0d8",
+    "name": "fusion_id",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fusion_id",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0dc",
+    "name": "fusion_call_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fusion_call_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0e0",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0e4",
+    "name": "gcoSURF_GetAlignedSize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoSURF_GetAlignedSize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0e8",
+    "name": "gco2D_SetStretchFactors",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetStretchFactors",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0ec",
+    "name": "gco2D_SetSourceColorKeyAdvanced",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetSourceColorKeyAdvanced",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0f0",
+    "name": "strchr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strchr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0f4",
+    "name": "gco2D_Commit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_Commit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0f8",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f0fc",
+    "name": "strncpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strncpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f100",
+    "name": "gco2D_Set2DEngine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_Set2DEngine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f104",
+    "name": "gcoHAL_Commit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoHAL_Commit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f108",
+    "name": "gcoHAL_IsFeatureAvailable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoHAL_IsFeatureAvailable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f10c",
+    "name": "gcoHAL_QueryChipIdentity",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoHAL_QueryChipIdentity",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f114",
+    "name": "dfb_surface_pool_join",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_surface_pool_join",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f118",
+    "name": "gco2D_ColorLine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_ColorLine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f11c",
+    "name": "fclose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fclose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f120",
+    "name": "direct_trim",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_trim",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f124",
+    "name": "gco2D_SetCurrentSourceIndex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetCurrentSourceIndex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f128",
+    "name": "fusion_call_execute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fusion_call_execute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f12c",
+    "name": "direct_hash_lookup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_hash_lookup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f130",
+    "name": "dfb_pixel_from_color",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_pixel_from_color",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f134",
+    "name": "gco2D_Construct",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_Construct",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f138",
+    "name": "gco2D_SetTargetColorKeyAdvanced",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetTargetColorKeyAdvanced",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f13c",
+    "name": "direct_hash_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_hash_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f140",
+    "name": "gco2D_SetTransparencyAdvanced",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetTransparencyAdvanced",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f144",
+    "name": "gcsRECT_Width",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcsRECT_Width",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f148",
+    "name": "gco2D_MultiSourceBlit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_MultiSourceBlit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f14c",
+    "name": "gco2D_LoadSolidBrush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_LoadSolidBrush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f150",
+    "name": "gcoHAL_Construct",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoHAL_Construct",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f154",
+    "name": "gco2D_EnableAlphaBlend",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_EnableAlphaBlend",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f158",
+    "name": "direct_modules_register",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_modules_register",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f15c",
+    "name": "gcoHAL_UnmapUserMemory",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoHAL_UnmapUserMemory",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f160",
+    "name": "gco2D_EnableAlphaBlendAdvanced",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_EnableAlphaBlendAdvanced",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f164",
+    "name": "direct_hash_insert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_hash_insert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f168",
+    "name": "direct_calloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_calloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f16c",
+    "name": "direct_messages_info",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_messages_info",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f170",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f174",
+    "name": "direct_messages_warn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_messages_warn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f178",
+    "name": "gco2D_SetSource",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gco2D_SetSource",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2f17c",
+    "name": "gcoSURF_Destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "libGAL.so::gcoSURF_Destroy",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

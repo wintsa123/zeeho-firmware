@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_0001d74c
+// 地址：0x1d74c
+// 组件：device_server
+// 反编译器：Ghidra 12.2
+
+int FUN_0001d74c(int param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar3 = param_1 + 4;
+  iVar1 = iVar3;
+  iVar2 = *(int *)(param_1 + 8);
+  while (iVar2 != 0) {
+    if (*(int *)(iVar2 + 0x10) < *param_2) {
+      iVar2 = *(int *)(iVar2 + 0xc);
+    }
+    else {
+      iVar1 = iVar2;
+      iVar2 = *(int *)(iVar2 + 8);
+    }
+  }
+  if ((iVar3 != iVar1) && (*param_2 < *(int *)(iVar1 + 0x10))) {
+    iVar1 = iVar3;
+  }
+  return iVar1;
+}

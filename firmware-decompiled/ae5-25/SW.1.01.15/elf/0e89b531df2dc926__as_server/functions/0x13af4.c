@@ -1,0 +1,66 @@
+// 功能：功能未能确认；可见对 sigaction、perror 的调用。
+// 名称：FUN_00013af4
+// 地址：0x13af4
+// 组件：as_server
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00013af4(int param_1,int param_2)
+
+{
+  int iVar1;
+  _union_1051 local_9c;
+  undefined1 auStack_98 [128];
+  undefined4 local_18;
+
+  memset(auStack_98,0,0x88);
+  local_9c.sa_handler = (__sighandler_t)&DAT_0002026d;
+  local_18 = 4;
+  iVar1 = sigaction(0xb,(sigaction *)&local_9c,(sigaction *)0x0);
+  if (iVar1 < 0) {
+    perror("SIGSEGV");
+  }
+  else {
+    iVar1 = sigaction(2,(sigaction *)&local_9c,(sigaction *)0x0);
+    if (iVar1 < 0) {
+      perror("SIGINT");
+    }
+    else {
+      iVar1 = sigaction(3,(sigaction *)&local_9c,(sigaction *)0x0);
+      if (iVar1 < 0) {
+        perror("SIGQUIT");
+      }
+      else {
+        iVar1 = sigaction(6,(sigaction *)&local_9c,(sigaction *)0x0);
+        if (iVar1 < 0) {
+          perror("SIGABRT");
+        }
+        else {
+          iVar1 = sigaction(7,(sigaction *)&local_9c,(sigaction *)0x0);
+          if (iVar1 < 0) {
+            perror("SIGBUS");
+          }
+          else {
+            signal(0xd,(__sighandler_t)0x1);
+            FUN_0003a778("/media/sda1/AudioServiceServer.log");
+            FUN_0003a7c0("<1>[%s %s %s %d] INF: ",&DAT_0003e11c,"src/Main.cpp",&DAT_0003d15c,0xb9,
+                         "instantiate audio.service\n");
+            if (param_1 == 1) {
+              FUN_00015524(0);
+            }
+            else if ((param_1 == 2) &&
+                    (iVar1 = strcmp(*(char **)(param_2 + 4),"seperated_alternative_audio"),
+                    iVar1 == 0)) {
+              FUN_00015524(1);
+            }
+            else {
+              puts(
+                  "usage:\n\n\tas_server [seperated_alternative_audio]\n\tseperated_alternative_audio: alternative audio will ouput by sperated FIFO"
+                  );
+            }
+          }
+        }
+      }
+    }
+  }
+  return 0;
+}

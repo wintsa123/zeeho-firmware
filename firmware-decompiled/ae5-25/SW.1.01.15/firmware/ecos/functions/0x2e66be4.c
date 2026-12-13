@@ -1,0 +1,25 @@
+// 功能：功能未能确认；检查条件 param_2 != 0x281。
+// 名称：FUN_ram_02e66be4
+// 地址：0x2e66be4
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02e66be4(int param_1,int param_2,undefined4 *param_3,int *param_4)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+
+  puVar1 = *(undefined4 **)(param_1 + 0x14);
+  if (param_2 != 0x281) {
+    uVar2 = FUN_ram_02e67faa(puVar1[2]);
+    return uVar2;
+  }
+  if (*param_4 == 8) {
+    uVar2 = param_3[1];
+    *puVar1 = *param_3;
+    puVar1[1] = uVar2;
+    return 0;
+  }
+  return 0xffffffea;
+}

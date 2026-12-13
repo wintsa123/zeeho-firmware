@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 QThread::sleep 的调用。
+// 名称：sleep
+// 地址：0x2f0ec
+// 组件：libapis.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void QThread::sleep(ulong param_1)
+
+{
+  sleep(param_1);
+  return;
+}

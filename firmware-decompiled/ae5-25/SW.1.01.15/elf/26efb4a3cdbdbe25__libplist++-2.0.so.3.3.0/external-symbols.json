@@ -1,0 +1,677 @@
+[
+  {
+    "address": "0x2a000",
+    "name": "plist_new_real",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_real",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a004",
+    "name": "plist_array_next_item",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_array_next_item",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a008",
+    "name": "plist_dict_get_size",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_dict_get_size",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a00c",
+    "name": "__cxa_begin_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a010",
+    "name": "memcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a014",
+    "name": "_Rb_tree_rebalance_for_erase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_rebalance_for_erase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a018",
+    "name": "plist_dict_set_item",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_dict_set_item",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a01c",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a020",
+    "name": "__throw_out_of_range_fmt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_out_of_range_fmt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a024",
+    "name": "plist_from_xml",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_from_xml",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a028",
+    "name": "plist_get_key_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_key_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a02c",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a030",
+    "name": "plist_new_dict",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_dict",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a034",
+    "name": "plist_get_real_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_real_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a038",
+    "name": "plist_dict_get_item_key",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_dict_get_item_key",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a03c",
+    "name": "plist_set_uid_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_set_uid_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a040",
+    "name": "plist_set_string_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_set_string_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a044",
+    "name": "__throw_length_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_length_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a048",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a04c",
+    "name": "plist_get_bool_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_bool_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a050",
+    "name": "plist_set_real_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_set_real_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a054",
+    "name": "plist_dict_remove_item",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_dict_remove_item",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a058",
+    "name": "plist_dict_new_iter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_dict_new_iter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a05c",
+    "name": "plist_new_bool",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_bool",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a060",
+    "name": "plist_array_remove_item",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_array_remove_item",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a064",
+    "name": "plist_set_uint_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_set_uint_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a068",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a06c",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a070",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a074",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a078",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a07c",
+    "name": "plist_set_key_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_set_key_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a080",
+    "name": "_Rb_tree_insert_and_rebalance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a084",
+    "name": "plist_get_node_type",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_node_type",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a088",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a08c",
+    "name": "plist_new_uid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_uid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a090",
+    "name": "plist_new_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a094",
+    "name": "plist_new_date",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_date",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a098",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a09c",
+    "name": "plist_to_bin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_to_bin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0a0",
+    "name": "plist_to_xml",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_to_xml",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0a4",
+    "name": "__throw_bad_alloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_bad_alloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0a8",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0ac",
+    "name": "plist_array_insert_item",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_array_insert_item",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0b0",
+    "name": "plist_array_get_size",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_array_get_size",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0b4",
+    "name": "_Rb_tree_increment",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0b8",
+    "name": "plist_get_date_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_date_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0bc",
+    "name": "_M_replace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_replace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0c0",
+    "name": "plist_dict_next_item",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_dict_next_item",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0c4",
+    "name": "__cxa_end_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0c8",
+    "name": "plist_get_string_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_string_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0cc",
+    "name": "plist_new_array",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_array",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0d4",
+    "name": "plist_get_uint_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_uint_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0d8",
+    "name": "plist_array_new_iter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_array_new_iter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0dc",
+    "name": "plist_new_uint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_uint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0e0",
+    "name": "plist_set_data_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_set_data_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0e4",
+    "name": "plist_array_append_item",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_array_append_item",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0e8",
+    "name": "plist_new_string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_new_string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0ec",
+    "name": "__throw_logic_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_logic_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0f0",
+    "name": "_Rb_tree_increment",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0f4",
+    "name": "plist_set_bool_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_set_bool_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0f8",
+    "name": "memmove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memmove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0fc",
+    "name": "_Rb_tree_decrement",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a100",
+    "name": "plist_get_data_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_data_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a104",
+    "name": "plist_from_bin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_from_bin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a108",
+    "name": "plist_array_get_item_index",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_array_get_item_index",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a10c",
+    "name": "plist_copy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_copy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a110",
+    "name": "plist_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a114",
+    "name": "_M_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a118",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a11c",
+    "name": "__cxa_rethrow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a120",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a128",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a12c",
+    "name": "plist_set_date_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_set_date_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a130",
+    "name": "plist_get_uid_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::plist_get_uid_val",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

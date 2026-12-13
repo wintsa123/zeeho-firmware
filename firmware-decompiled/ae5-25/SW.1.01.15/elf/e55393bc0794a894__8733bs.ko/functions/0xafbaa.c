@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 _rtw_read32、printk 的调用。
+// 名称：linked_status_check
+// 地址：0xafbaa
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void linked_status_check(int param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+
+  iVar3 = *(int *)(param_1 + 0x44f0);
+  iVar1 = _rtw_read32(param_1,0x288);
+  if (iVar1 != 0) {
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: %s REG_RXDMA_STATUS:0x%08x\n",&_LC0,&_LC0,"linked_status_check",iVar1);
+    }
+    uVar2 = *(uint *)(iVar3 + 0xa378);
+    *(uint *)(iVar3 + 0xa378) = uVar2 + 1;
+    *(uint *)(iVar3 + 0xa37c) = *(int *)(iVar3 + 0xa37c) + (uint)(0xfffffffe < uVar2);
+    *(undefined1 *)(iVar3 + 0xa382) = 5;
+  }
+  if (*(char *)(iVar3 + 0xa381) != '\0') {
+    *(undefined1 *)(iVar3 + 0xa382) = 3;
+  }
+  if (*(int *)(iVar3 + 0xa350) == 2) {
+    *(undefined4 *)(iVar3 + 0xa350) = 0;
+    rtw_hal_sreset_reset(param_1);
+  }
+  return;
+}

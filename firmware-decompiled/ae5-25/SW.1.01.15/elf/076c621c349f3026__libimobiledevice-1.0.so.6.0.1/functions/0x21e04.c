@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 service_client_new 的调用。
+// 名称：syslog_relay_client_new
+// 地址：0x21e04
+// 组件：libimobiledevice-1.0.so.6.0.1
+// 反编译器：Ghidra 12.2
+
+int syslog_relay_client_new(int param_1,short *param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  uint *puVar2;
+  uint local_14 [2];
+
+  local_14[0] = (uint)(param_2 == (short *)0x0);
+  if (param_1 == 0) {
+    local_14[0] = 1;
+  }
+  *param_3 = 0;
+  if ((local_14[0] == 0) && (*param_2 != 0)) {
+    iVar1 = service_client_new(param_1,param_2,local_14);
+    if (iVar1 + 7U < 8) {
+      iVar1 = *(int *)(&DAT_000266d4 + (iVar1 + 7U) * 4);
+      if (iVar1 == 0) {
+        puVar2 = malloc(8);
+        puVar2[1] = 0;
+        *param_3 = puVar2;
+        *puVar2 = local_14[0];
+      }
+    }
+    else {
+      iVar1 = -0x100;
+    }
+  }
+  else {
+    iVar1 = -1;
+  }
+  return iVar1;
+}

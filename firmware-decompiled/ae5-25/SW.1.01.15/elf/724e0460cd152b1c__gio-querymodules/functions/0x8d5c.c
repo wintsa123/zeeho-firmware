@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 g_str_has_prefix、g_str_has_suffix 的调用。
+// 名称：FUN_00008d5c
+// 地址：0x8d5c
+// 组件：gio-querymodules
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00008d5c(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  iVar1 = g_str_has_prefix(param_1,&DAT_000091b0);
+  if ((iVar1 == 0) || (iVar1 = g_str_has_suffix(param_1,&DAT_000091b4), iVar1 == 0)) {
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = 1;
+  }
+  return uVar2;
+}

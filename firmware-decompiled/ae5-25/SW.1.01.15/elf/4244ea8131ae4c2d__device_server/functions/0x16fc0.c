@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 android::Parcel::readString8 的调用。
+// 名称：readString8
+// 地址：0x16fc0
+// 组件：device_server
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void android::Parcel::readString8(void)
+
+{
+  readString8();
+  return;
+}

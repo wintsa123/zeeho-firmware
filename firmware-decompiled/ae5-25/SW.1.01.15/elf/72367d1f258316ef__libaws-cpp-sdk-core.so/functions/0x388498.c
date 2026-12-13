@@ -1,0 +1,46 @@
+// 功能：功能未能确认；可见对 XMLNode::FirstChild、XMLNode::Value 的调用。
+// 名称：QueryIntText
+// 地址：0x388498
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::External::tinyxml2::XMLElement::QueryIntText(int*) const */
+
+undefined4 __thiscall
+Aws::External::tinyxml2::XMLElement::QueryIntText(XMLElement *this,int *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  int *piVar3;
+  XMLNode *this_00;
+  char *pcVar4;
+  undefined4 uVar5;
+
+  iVar2 = XMLNode::FirstChild((XMLNode *)this);
+  if (iVar2 != 0) {
+    piVar3 = (int *)XMLNode::FirstChild((XMLNode *)this);
+    iVar2 = (**(code **)(*piVar3 + 0x1c))(piVar3);
+    if (iVar2 != 0) {
+      bVar1 = true;
+      goto LAB_003884d0;
+    }
+  }
+  bVar1 = false;
+LAB_003884d0:
+  if (bVar1) {
+    this_00 = (XMLNode *)XMLNode::FirstChild((XMLNode *)this);
+    pcVar4 = (char *)XMLNode::Value(this_00);
+    iVar2 = XMLUtil::ToInt(pcVar4,param_1);
+    if (iVar2 == 0) {
+      uVar5 = 0x12;
+    }
+    else {
+      uVar5 = 0;
+    }
+  }
+  else {
+    uVar5 = 0x13;
+  }
+  return uVar5;
+}

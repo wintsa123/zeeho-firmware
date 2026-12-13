@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 printk、phydm_pause_func 的调用。
+// 名称：phydm_fahm_racing_release
+// 地址：0xe4b92
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_fahm_racing_release(int param_1)
+
+{
+  undefined4 local_c;
+
+  local_c = 0;
+  if (((*(uint *)(param_1 + 0x28) & 0x8000) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [PHYDM] fahm_racing_release : lv:(%d)->(0)\n",&_LC1,&_LC1,
+           *(undefined1 *)(param_1 + 0x3fa0));
+  }
+  *(undefined1 *)(param_1 + 0x3f70) = 0;
+  *(undefined1 *)(param_1 + 0x3fa0) = 0;
+  if (1 < *(uint *)(param_1 + 0x3f6c)) {
+    phydm_pause_func(param_1,0,3,1,1,&local_c);
+  }
+  *(undefined4 *)(param_1 + 0x3f6c) = 0;
+  return;
+}

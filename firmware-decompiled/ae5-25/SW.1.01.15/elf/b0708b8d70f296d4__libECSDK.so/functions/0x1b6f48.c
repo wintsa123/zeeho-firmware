@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、lh_retrieve 的调用。
+// 名称：FUN_001b6f48
+// 地址：0x1b6f48
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void * FUN_001b6f48(void *param_1)
+
+{
+  _LHASH *lh;
+  void *pvVar1;
+
+  if (DAT_00371218 == (undefined **)0x0) {
+    CRYPTO_lock(9,1,"err.c",0x129);
+    if (DAT_00371218 == (undefined **)0x0) {
+      DAT_00371218 = &PTR_LAB_001b6e7c_1_003183d0;
+    }
+    CRYPTO_lock(10,1,"err.c",300);
+  }
+  lh = (_LHASH *)(*(code *)*DAT_00371218)(0);
+  pvVar1 = (void *)0x0;
+  if (lh != (_LHASH *)0x0) {
+    CRYPTO_lock(5,1,"err.c",0x18b);
+    pvVar1 = lh_retrieve(lh,param_1);
+    CRYPTO_lock(6,1,"err.c",0x18d);
+  }
+  return pvVar1;
+}

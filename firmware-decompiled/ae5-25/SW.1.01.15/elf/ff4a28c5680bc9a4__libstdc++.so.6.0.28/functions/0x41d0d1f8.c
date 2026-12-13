@@ -1,0 +1,14 @@
+// 功能：功能未能确认；通过 *param_2 + LCHAR 处的函数指针间接调用。
+// 名称：transform
+// 地址：0x41d0d1f8
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::collate<wchar_t>::transform(wchar_t const*, wchar_t const*) const */
+
+wchar_t * std::collate<wchar_t>::transform(wchar_t *param_1,wchar_t *param_2)
+
+{
+  (**(code **)(*param_2 + L'\f'))();
+  return param_1;
+}

@@ -1,0 +1,21 @@
+// 功能：功能未能确认；函数体调用了 FUN_00045d9c、FUN_000337a0。
+// 名称：FUN_0007985c
+// 地址：0x7985c
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_0007985c(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+
+  uVar1 = FUN_00045d9c(**(undefined4 **)(param_1 + 0x124));
+  uVar2 = FUN_00045d9c(param_2);
+  FUN_000337a0(2,"SAE: State %s -> %s for peer %02x:%02x:%02x:%02x:%02x:%02x (%s)",uVar1,uVar2,
+               *(undefined1 *)(param_1 + 8),*(undefined1 *)(param_1 + 9),
+               *(undefined1 *)(param_1 + 10),*(undefined1 *)(param_1 + 0xb),
+               *(undefined1 *)(param_1 + 0xc),*(undefined1 *)(param_1 + 0xd),param_3);
+  **(undefined4 **)(param_1 + 0x124) = param_2;
+  return;
+}

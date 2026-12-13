@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 名称：FUN_0015076c
+// 地址：0x15076c
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_0015076c(char *param_1,undefined4 param_2)
+
+{
+  undefined4 *puVar1;
+  char *pcVar2;
+
+  puVar1 = (undefined4 *)CRYPTO_zalloc(0xc,"crypto/store/store_lib.c",0xec);
+  if (puVar1 == (undefined4 *)0x0) {
+    ERR_put_error(0x2c,0x7b,0x41,"crypto/store/store_lib.c",0x25f);
+  }
+  else {
+    puVar1[1] = param_2;
+    *puVar1 = 0xffffffff;
+    if (param_1 == (char *)0x0) {
+      puVar1[2] = 0;
+      return puVar1;
+    }
+    pcVar2 = CRYPTO_strdup(param_1,"crypto/store/store_lib.c",0x266);
+    puVar1[2] = pcVar2;
+    if (pcVar2 == (char *)0x0) {
+      ERR_put_error(0x2c,0x7b,0x41,"crypto/store/store_lib.c",0x269);
+      OSSL_STORE_INFO_free(puVar1);
+      puVar1 = (undefined4 *)0x0;
+    }
+  }
+  return puVar1;
+}

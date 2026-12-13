@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 devm_gpiod_get_index、gpiod_set_debounce 的调用。
+// 名称：mmc_gpiod_request_ro
+// 地址：0x19b78
+// 组件：mmc_core.ko
+// 反编译器：Ghidra 12.2
+
+uint mmc_gpiod_request_ro
+               (undefined4 *param_1,uint param_2,undefined4 param_3,undefined1 param_4,int param_5,
+               int param_6)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  uint *puVar4;
+
+  puVar4 = (uint *)param_1[0x8a];
+  if (param_2 == 0) {
+    param_2 = puVar4[4];
+  }
+  uVar1 = devm_gpiod_get_index(*param_1,param_2,param_3,1);
+  uVar3 = uVar1;
+  if ((uVar1 < 0xfffff001) &&
+     ((param_5 == 0 || (uVar3 = gpiod_set_debounce(uVar1,param_5), -1 < (int)uVar3)))) {
+    if (param_6 != 0) {
+      iVar2 = gpiod_is_active_low(uVar1);
+      *(bool *)param_6 = iVar2 == 0;
+    }
+    uVar3 = 0;
+    *(undefined1 *)(puVar4 + 2) = param_4;
+    *puVar4 = uVar1;
+  }
+  return uVar3;
+}

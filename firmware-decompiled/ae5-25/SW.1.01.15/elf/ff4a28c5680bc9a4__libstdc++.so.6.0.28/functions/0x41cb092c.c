@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 get_catalogs、Catalogs::_M_get 的调用。
+// 名称：do_get
+// 地址：0x41cb092c
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::messages<char>::do_get(int, int, int, std::string const&) const */
+
+int std::messages<char>::do_get(int param_1,int param_2,int param_3,string *param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  char *pcVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  string *in_stack_00000004;
+  allocator aaStack_1c [4];
+
+  if ((-1 < param_3) && (*(int *)(*(int *)in_stack_00000004 + -0xc) != 0)) {
+    iVar1 = get_catalogs();
+    iVar1 = Catalogs::_M_get(iVar1);
+    if (iVar1 != 0) {
+      uVar4 = *(undefined4 *)(iVar1 + 4);
+      uVar5 = *(undefined4 *)in_stack_00000004;
+      uVar2 = __uselocale(*(undefined4 *)(param_2 + 8));
+      pcVar3 = (char *)dgettext(uVar4,uVar5);
+      __uselocale(uVar2);
+      std::string::string((string *)param_1,pcVar3,aaStack_1c);
+      return param_1;
+    }
+  }
+  std::string::string((string *)param_1,in_stack_00000004);
+  return param_1;
+}

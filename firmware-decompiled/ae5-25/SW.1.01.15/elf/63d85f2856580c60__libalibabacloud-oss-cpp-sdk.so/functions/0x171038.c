@@ -1,0 +1,16 @@
+// 功能：功能未能确认。
+// 名称：FUN_00171038
+// 地址：0x171038
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+string * FUN_00171038(string *param_1,_Ios_Openmode *param_2)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = std::operator|(0x10,8);
+  std::operator|(uVar1,0x20);
+  std::make_shared<std::fstream,std::__cxx11::string_const&,std::_Ios_Openmode>(param_1,param_2);
+  return param_1;
+}

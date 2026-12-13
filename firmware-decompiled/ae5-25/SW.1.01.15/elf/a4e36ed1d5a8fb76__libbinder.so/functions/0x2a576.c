@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 dataSize、dataPosition 的调用。
+// 名称：dataAvail
+// 地址：0x2a576
+// 组件：libbinder.so
+// 反编译器：Ghidra 12.2
+
+/* android::Parcel::dataAvail() const */
+
+int __thiscall android::Parcel::dataAvail(Parcel *this)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = dataSize(this);
+  iVar2 = dataPosition(this);
+  return iVar1 - iVar2;
+}

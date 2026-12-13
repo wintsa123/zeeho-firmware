@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 lambda、operator_cast_to_function_pointer 的调用。
+// 名称：operator.cast.to.function.pointer
+// 地址：0x2bb9fc
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* std::call_once<void
+   (std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,
+   std::__future_base::_Result_base::_Deleter> ()>*, bool*), std::__future_base::_State_baseV2*,
+   std::function<std::unique_ptr<std::__future_base::_Result_base,
+   std::__future_base::_Result_base::_Deleter> ()>*, bool*>(std::once_flag&, void
+   (std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,
+   std::__future_base::_Result_base::_Deleter> ()>*, bool*), std::__future_base::_State_baseV2*&&,
+   std::function<std::unique_ptr<std::__future_base::_Result_base,
+   std::__future_base::_Result_base::_Deleter> ()>*&&, bool*&&)::{lambda()#2}::operator void (*)()()
+   const */
+
+_func_void * __thiscall
+std::
+call_once(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function*,bool*),std::__future_base::_State_baseV2*&&,std::function*&&,bool*&&)
+::{lambda()#2}::operator_cast_to_function_pointer(_lambda___2_ *this)
+
+{
+  return call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)
+         ::{lambda()#2}::_FUN;
+}

@@ -1,0 +1,44 @@
+// 功能：功能未能确认；可见对 StatisticsTool::StatisticsTool、std::__throw_system_error 的调用。
+// 名称：uploadOdometer
+// 地址：0xed184
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* CarbitECSDK::ECSDKImp::uploadOdometer(float, int) */
+
+int __thiscall CarbitECSDK::ECSDKImp::uploadOdometer(ECSDKImp *this,float param_1,int param_2)
+
+{
+  int iVar1;
+  int local_60;
+  undefined1 *local_5c [2];
+  undefined1 auStack_54 [16];
+  StatisticsTool aSStack_44 [32];
+
+  local_60 = 0;
+  local_5c[0] = auStack_54;
+  FUN_000ec05c((string *)local_5c,"uploadOdometer","");
+  StatisticsTool::StatisticsTool(aSStack_44,(string *)local_5c,&local_60);
+  if (local_5c[0] != auStack_54) {
+    operator_delete(local_5c[0]);
+  }
+  iVar1 = pthread_mutex_lock((pthread_mutex_t *)(this + 0x1c));
+  if (iVar1 != 0) {
+                    /* WARNING: Subroutine does not return */
+    std::__throw_system_error(iVar1);
+  }
+  if (*(PXC **)(this + 0x58) == (PXC *)0x0) {
+    ecLog(1,4,"ERROR","[ECSDKImp]uploadOdometer: pxc not initialized yet");
+    local_60 = -3;
+  }
+  else {
+    local_60 = PXC::sendOdometer(*(PXC **)(this + 0x58),param_1,param_2);
+    if (local_60 != 0) {
+      ecLog(1,4,"ERROR","[ECSDKImp]uploadOdometer: sendOdometer failed, ret=%d",local_60);
+    }
+  }
+  iVar1 = local_60;
+  pthread_mutex_unlock((pthread_mutex_t *)(this + 0x1c));
+  StatisticsTool::~StatisticsTool(aSStack_44);
+  return iVar1;
+}

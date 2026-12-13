@@ -1,0 +1,38 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
+// 名称：FUN_ram_02d714a4
+// 地址：0x2d714a4
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d714a4(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  byte local_19;
+
+  iVar1 = FUN_ram_02d6cba2();
+  iVar2 = FUN_ram_02d6cbbe();
+  local_19 = 0;
+  if (iVar1 == 0) {
+    FUN_ram_02e6869e("%s(%d):%s(): error!\n","dvdvr_uop.c",0x9bf,
+                     "DVDVR_UO_Get_CurrentChapterElapsedTime");
+    return 0xfffffffd;
+  }
+  if (iVar2 == 0) {
+    FUN_ram_02e6869e("%s(%d):%s(): error!\n","dvdvr_uop.c",0x9c5,
+                     "DVDVR_UO_Get_CurrentChapterElapsedTime");
+    return 2;
+  }
+  if (param_1 == 0) {
+    FUN_ram_02e6869e("%s(%d):%s(): error!\n","dvdvr_uop.c",0x9cb,
+                     "DVDVR_UO_Get_CurrentChapterElapsedTime");
+    return 3;
+  }
+  FUN_ram_02d6cbce(&local_19);
+  if (local_19 - 4 < 2) {
+    FUN_ram_02d6d9fa(param_1);
+    return 0;
+  }
+  return 1;
+}

@@ -1,0 +1,19 @@
+// 功能：功能未能确认。
+// 名称：operator<<
+// 地址：0x41505f94
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* TEMPNAMEPLACEHOLDERVALUE(QDataStream&, QRectF const&) */
+
+QDataStream * operator<<(QDataStream *param_1,QRectF *param_2)
+
+{
+  QDataStream *pQVar1;
+
+  pQVar1 = (QDataStream *)QDataStream::operator<<(param_1,(double)*(float *)param_2);
+  pQVar1 = (QDataStream *)QDataStream::operator<<(pQVar1,(double)*(float *)(param_2 + 4));
+  pQVar1 = (QDataStream *)QDataStream::operator<<(pQVar1,(double)*(float *)(param_2 + 8));
+  QDataStream::operator<<(pQVar1,(double)*(float *)(param_2 + 0xc));
+  return param_1;
+}

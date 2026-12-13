@@ -1,0 +1,27 @@
+// 功能：功能未能确认；函数体调用了 FUN_00029aca。
+// 名称：index
+// 地址：0x2382a
+// 组件：libQt5Xml.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QXmlAttributes::index(QLatin1String) const */
+
+int QXmlAttributes::index(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  QString *pQVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar3 = 0;
+  while( true ) {
+    if (*(int *)(*(int *)(param_1 + 4) + 0xc) - *(int *)(*(int *)(param_1 + 4) + 8) <= iVar3) {
+      return -1;
+    }
+    pQVar1 = (QString *)FUN_00029aca(param_1 + 4,iVar3);
+    iVar2 = QString::operator==(pQVar1,param_2,param_3);
+    if (iVar2 != 0) break;
+    iVar3 = iVar3 + 1;
+  }
+  return iVar3;
+}

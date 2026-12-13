@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：FUN_000221ac
+// 地址：0x221ac
+// 组件：libjpeg.so.62.2.0
+// 反编译器：Ghidra 12.2
+
+void FUN_000221ac(int param_1,int param_2,int param_3,int param_4,int param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  undefined4 *puVar4;
+  int *local_2c;
+
+  if (0 < *(int *)(param_1 + 0x3c)) {
+    piVar3 = (int *)(param_2 + -4);
+    puVar4 = (undefined4 *)(*(int *)(param_1 + 0x164) + 8);
+    iVar2 = 0;
+    local_2c = (int *)(param_4 + -4);
+    iVar1 = *(int *)(param_1 + 0x44);
+    do {
+      puVar4 = puVar4 + 1;
+      iVar2 = iVar2 + 1;
+      local_2c = local_2c + 1;
+      piVar3 = piVar3 + 1;
+      (*(code *)*puVar4)(param_1,iVar1,*piVar3 + param_3 * 4,
+                         *local_2c + *(int *)(iVar1 + 0xc) * param_5 * 4);
+      iVar1 = iVar1 + 0x54;
+    } while (iVar2 < *(int *)(param_1 + 0x3c));
+  }
+  return;
+}

@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见释放内存的操作。
+// 名称：ObexUtilServGetResponse
+// 地址：0x161efc
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void ObexUtilServGetResponse
+               (undefined4 param_1,undefined4 param_2,undefined4 *param_3,undefined4 param_4,
+               undefined1 param_5)
+
+{
+  undefined4 uVar1;
+  undefined1 local_25;
+  int local_24;
+
+  local_25 = 0x12;
+  local_24 = __stack_chk_guard;
+  CsrPmemFree(0);
+  if (param_3 == (undefined4 *)0x0) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = *param_3;
+    *param_3 = 0;
+  }
+  FUN_00161c20(param_1,param_2,0,1,&local_25,0,0,0,0,0,0,0,0,uVar1,param_4,param_5);
+  if (local_24 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}

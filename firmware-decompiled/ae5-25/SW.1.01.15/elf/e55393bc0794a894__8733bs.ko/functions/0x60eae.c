@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 rtw_rfctl_get_dfs_domain、odm_cmn_info_init 的调用。
+// 名称：rtw_odm_update_dfs_region
+// 地址：0x60eae
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_odm_update_dfs_region(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+
+  iVar4 = *(int *)(*(int *)(param_1 + 0xf8) + 0x44f0);
+  uVar1 = rtw_rfctl_get_dfs_domain(param_1 + 0x668);
+  if (uVar1 < 4) {
+    iVar2 = rtw_rfctl_get_dfs_domain(param_1 + 0x668);
+    uVar3 = *(undefined4 *)(&_LANCHOR0 + iVar2 * 4);
+  }
+  else {
+    uVar3 = 0;
+  }
+  odm_cmn_info_init(iVar4 + 0x3e98,0x6f,uVar3,0,param_4);
+  return;
+}

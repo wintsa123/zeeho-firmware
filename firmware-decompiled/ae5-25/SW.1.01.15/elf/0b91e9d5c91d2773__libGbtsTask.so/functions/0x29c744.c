@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 CsrUtf8StringSerLen 的调用。
+// 名称：CsrAppBacklogReqSizeof
+// 地址：0x29c744
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrAppBacklogReqSizeof(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar1 = __stack_chk_guard;
+  iVar4 = 0;
+  if (param_1 != 0) {
+    iVar2 = CsrUtf8StringSerLen(*(undefined4 *)(param_1 + 4));
+    iVar3 = CsrUtf8StringSerLen(*(undefined4 *)(param_1 + 8));
+    iVar4 = CsrUtf8StringSerLen(*(undefined4 *)(param_1 + 0xc));
+    iVar4 = iVar4 + iVar2 + iVar3 + 0x14;
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(iVar4);
+  }
+  return;
+}

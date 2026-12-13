@@ -1,0 +1,22 @@
+// 功能：功能未能确认；通过 *piVar1 + 0x14 处的函数指针间接调用。
+// 名称：event
+// 地址：0x418a8b0c
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QProxyStyle::event(QEvent*) */
+
+void __thiscall QProxyStyle::event(QProxyStyle *this,QEvent *param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+
+  iVar2 = *(int *)(this + 4);
+  FUN_418a8644(iVar2);
+  piVar1 = (int *)FUN_4186e0fe(iVar2 + 0x88);
+                    /* WARNING: Could not recover jumptable at 0x418a8b2a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*piVar1 + 0x14))(piVar1,param_1);
+  return;
+}

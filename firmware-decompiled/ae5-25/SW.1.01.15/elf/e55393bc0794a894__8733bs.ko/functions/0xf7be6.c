@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 odm_efuse_one_byte_read、odm_set_rf_reg 的调用。
+// 名称：phydm_get_set_thermal_trim_offset_8822c
+// 地址：0xf7be6
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_get_set_thermal_trim_offset_8822c(int param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  byte local_19 [5];
+
+  local_19[0] = 0xff;
+  odm_efuse_one_byte_read(param_1,0x1ef,local_19,0);
+  uVar1 = (uint)local_19[0];
+  if (uVar1 == 0xff) {
+    uVar2 = 0;
+    uVar1 = uVar2;
+  }
+  else {
+    local_19[0] = local_19[0] & 0x1f;
+    uVar1 = (uVar1 & 1) << 3 | (uVar1 & 0xf) >> 1;
+    odm_set_rf_reg(param_1,0,0x43,0xf0000,uVar1);
+    odm_efuse_one_byte_read(param_1,0x1b0,local_19,0);
+    uVar2 = (uint)local_19[0];
+    local_19[0] = local_19[0] & 0x1f;
+    uVar2 = (uVar2 & 1) << 3 | (uVar2 & 0xf) >> 1;
+    odm_set_rf_reg(param_1,1,0x43,0xf0000,uVar2);
+    *(byte *)(param_1 + 0x6220) = *(byte *)(param_1 + 0x6220) | 2;
+  }
+  if (((((*(uint *)(param_1 + 0x27c8) & 0x20000000) != 0) && (3 < rtw_drv_log_level)) &&
+      (printk("%s%sRTW: [RF] [kfree] 8822c thermal trim flag:0x%02x\n",&_LC1,&_LC1,
+              *(undefined1 *)(param_1 + 0x6220)), (*(byte *)(param_1 + 0x6220) & 2) != 0)) &&
+     (((*(uint *)(param_1 + 0x27c8) & 0x20000000) != 0 && (3 < rtw_drv_log_level)))) {
+    printk("%s%sRTW: [RF] [kfree] 8822c thermalA:%d thermalB:%d\n",&_LC1,&_LC1,uVar1,uVar2);
+  }
+  return;
+}

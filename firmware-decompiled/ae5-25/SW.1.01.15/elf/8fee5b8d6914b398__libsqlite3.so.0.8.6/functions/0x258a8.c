@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 sqlite3_free 的调用。
+// 名称：FUN_000258a8
+// 地址：0x258a8
+// 组件：libsqlite3.so.0.8.6
+// 反编译器：Ghidra 12.2
+
+void FUN_000258a8(int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+
+  if ((param_1 != (int *)0x0) && (0 < *param_1)) {
+    iVar2 = 0;
+    iVar3 = 0;
+    do {
+      iVar3 = iVar3 + 1;
+      iVar1 = param_1[3] + iVar2;
+      iVar2 = iVar2 + 0x38;
+      FUN_00025864(iVar1);
+    } while (iVar3 < *param_1);
+  }
+  sqlite3_free(param_1);
+  return;
+}

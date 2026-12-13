@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：FUN_4155a02e
+// 地址：0x4155a02e
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined8 FUN_4155a02e(int param_1,void *param_2)
+
+{
+  size_t sVar1;
+  int iVar2;
+  void *__src;
+  code *pcVar3;
+  size_t *psVar4;
+  size_t local_20;
+  int iStack_1c;
+
+  psVar4 = &local_20;
+  __src = (void *)(**(code **)(**(int **)(param_1 + 8) + 0x30))();
+  iVar2 = iStack_1c;
+  sVar1 = local_20;
+  if (iStack_1c != -1 || local_20 != 0xffffffff) {
+    memcpy(param_2,__src,local_20);
+    pcVar3 = *(code **)(**(int **)(param_1 + 8) + 0x34);
+    (*pcVar3)(*(int **)(param_1 + 8),pcVar3,sVar1,iVar2,psVar4);
+  }
+  return CONCAT44(iStack_1c,local_20);
+}

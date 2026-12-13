@@ -1,0 +1,14 @@
+// 功能：功能未能确认；检查条件 *param_1 != 0。
+// 名称：FUN_00022d64
+// 地址：0x22d64
+// 组件：resourcemanager
+// 反编译器：Ghidra 12.2
+
+int * FUN_00022d64(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    FUN_00022d20();
+  }
+  return param_1;
+}

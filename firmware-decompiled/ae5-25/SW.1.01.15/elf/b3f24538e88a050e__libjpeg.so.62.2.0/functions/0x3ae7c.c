@@ -1,0 +1,68 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_0003ae7c
+// 地址：0x3ae7c
+// 组件：libjpeg.so.62.2.0
+// 反编译器：Ghidra 12.2
+
+void FUN_0003ae7c(int param_1,undefined4 *param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 *puVar5;
+  uint uVar6;
+  byte *pbVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  char *pcVar11;
+  char *pcVar12;
+  char *pcVar13;
+  int iVar14;
+  int iVar15;
+  int iVar16;
+  uint local_40;
+  undefined4 *local_3c;
+  undefined4 *local_34;
+
+  iVar8 = *(int *)(param_1 + 0x1cc);
+  iVar1 = *(int *)(param_1 + 0x70);
+  piVar2 = *(int **)(iVar8 + 0x18);
+  iVar9 = *piVar2;
+  iVar10 = piVar2[1];
+  iVar3 = piVar2[2];
+  if (0 < param_4) {
+    local_40 = *(uint *)(iVar8 + 0x30);
+    local_34 = (undefined4 *)(param_3 + -4);
+    local_3c = param_2;
+    do {
+      puVar5 = local_3c + 1;
+      local_34 = local_34 + 1;
+      pcVar11 = (char *)*local_34;
+      iVar16 = *(int *)(iVar8 + 0x34);
+      iVar14 = *(int *)(iVar8 + 0x38);
+      iVar15 = *(int *)(iVar8 + 0x3c);
+      if (iVar1 != 0) {
+        uVar6 = 0;
+        pcVar12 = pcVar11;
+        pbVar7 = (byte *)*local_3c;
+        do {
+          iVar4 = local_40 * 0x40 + uVar6 * 4;
+          uVar6 = uVar6 + 1 & 0xf;
+          pcVar13 = pcVar12 + 1;
+          *pcVar12 = *(char *)((uint)*pbVar7 + iVar9 + *(int *)(iVar16 + iVar4)) +
+                     *(char *)((uint)pbVar7[1] + iVar10 + *(int *)(iVar14 + iVar4)) +
+                     *(char *)((uint)pbVar7[2] + iVar3 + *(int *)(iVar15 + iVar4));
+          pcVar12 = pcVar13;
+          pbVar7 = pbVar7 + 3;
+        } while (pcVar13 != pcVar11 + iVar1);
+      }
+      local_40 = local_40 + 1 & 0xf;
+      *(uint *)(iVar8 + 0x30) = local_40;
+      local_3c = puVar5;
+    } while (param_2 + param_4 != puVar5);
+  }
+  return;
+}

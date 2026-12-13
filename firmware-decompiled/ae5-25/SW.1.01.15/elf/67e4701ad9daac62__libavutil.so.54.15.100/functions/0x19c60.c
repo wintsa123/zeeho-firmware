@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 strspn、strcspn 的调用。
+// 名称：av_strtok
+// 地址：0x19c60
+// 组件：libavutil.so.54.15.100
+// 反编译器：Ghidra 12.2
+
+char * av_strtok(char *param_1,char *param_2,int *param_3)
+
+{
+  size_t sVar1;
+  char *__s;
+  char *pcVar2;
+
+  if ((param_1 == (char *)0x0) && (param_1 = (char *)*param_3, param_1 == (char *)0x0)) {
+    pcVar2 = (char *)0x0;
+  }
+  else {
+    sVar1 = strspn(param_1,param_2);
+    pcVar2 = param_1 + sVar1;
+    if (param_1[sVar1] == '\0') {
+      *param_3 = 0;
+      return (char *)0x0;
+    }
+    __s = pcVar2 + 1;
+    sVar1 = strcspn(__s,param_2);
+    if (__s[sVar1] != '\0') {
+      __s[sVar1] = '\0';
+      *param_3 = (int)(__s + sVar1 + 1);
+      return pcVar2;
+    }
+    *param_3 = 0;
+  }
+  return pcVar2;
+}

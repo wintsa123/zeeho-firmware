@@ -1,0 +1,24 @@
+// 功能：功能未能确认；函数体调用了 FUN_0003cc40、FUN_0003cd94。
+// 名称：FUN_0003cc80
+// 地址：0x3cc80
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+bool FUN_0003cc80(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  bool bVar2;
+
+  if (*(int *)(param_1 + 0x50) != 0) {
+    FUN_0003cc40(param_1);
+  }
+  uVar1 = FUN_0003cd94(param_1,param_2);
+  *(undefined4 *)(param_1 + 0x50) = uVar1;
+  bVar2 = *(int *)(param_1 + 0x50) != 0;
+  if (bVar2) {
+    *(uint *)(param_1 + 0x3c) = *(uint *)(param_1 + 0x3c) | 8;
+    *(uint *)(param_1 + 0x3c) = *(uint *)(param_1 + 0x3c) & 0xffffff7f;
+  }
+  return bVar2;
+}

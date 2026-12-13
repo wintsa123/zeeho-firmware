@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 software_udf 的调用。
+// 名称：FUN_4197f756
+// 地址：0x4197f756
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_4197f756(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  code *pcVar2;
+  int *piVar3;
+  undefined4 uVar4;
+  int *local_28;
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+
+  iVar1 = param_1[0x2d];
+  local_28 = param_1;
+  local_24 = param_2;
+  local_20 = param_3;
+  local_1c = param_4;
+  if (iVar1 == 0) {
+                    /* WARNING: Does not return */
+    pcVar2 = (code *)software_udf(0xff,0x4197f7a2);
+    (*pcVar2)();
+  }
+  pcVar2 = *(code **)(*(int *)(iVar1 + -8) + 0x30);
+  piVar3 = (int *)FUN_41980c18(iVar1);
+  uVar4 = FUN_41980c24(iVar1);
+  local_20 = (**(code **)(*param_1 + 0x2c))(param_1);
+  local_1c = 0;
+  local_28 = piVar3;
+  local_24 = uVar4;
+  (*pcVar2)(iVar1 + -8,&local_28);
+  return;
+}

@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 _dl_catch_exception 的调用。
+// 名称：_dl_catch_error
+// 地址：0x41010f1c
+// 组件：ld-2.30.so
+// 反编译器：Ghidra 12.2
+
+void _dl_catch_error(undefined4 *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
+                    undefined4 param_5)
+
+{
+  undefined4 local_1c;
+  int iStack_18;
+  int local_14;
+
+  _dl_catch_exception(&local_1c,param_4,param_5);
+  *param_1 = local_1c;
+  *param_2 = iStack_18;
+  *(bool *)param_3 = local_14 == iStack_18;
+  return;
+}

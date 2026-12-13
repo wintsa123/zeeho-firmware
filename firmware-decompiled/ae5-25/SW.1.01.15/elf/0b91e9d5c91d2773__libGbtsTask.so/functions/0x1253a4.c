@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 __android_log_print、CsrBtBdAddrEq 的调用。
+// 名称：hfp_get_connection
+// 地址：0x1253a4
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void hfp_get_connection(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+
+  iVar1 = __stack_chk_guard;
+  if (hfAppInstData == 0 || param_1 == 0) {
+    iVar3 = ap_is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,&DAT_002fd634,"hf stack not start");
+    }
+  }
+  else {
+    uVar4 = 0;
+    iVar3 = hfAppInstData + 8;
+    do {
+      if ((*(char *)(iVar3 + -3) == '\x01') && (iVar2 = CsrBtBdAddrEq(iVar3,param_1), iVar2 != 0)) {
+        uVar4 = uVar4 & 0xff;
+        goto LAB_001253e0;
+      }
+      uVar4 = uVar4 + 1;
+      iVar3 = iVar3 + 0x3b0;
+    } while (uVar4 != 3);
+  }
+  uVar4 = 0xff;
+LAB_001253e0:
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}

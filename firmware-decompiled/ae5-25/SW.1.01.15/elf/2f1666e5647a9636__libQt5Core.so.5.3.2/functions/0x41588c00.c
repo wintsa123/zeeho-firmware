@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见调用方 QSortFilterProxyModel::sort。
+// 名称：FUN_41588c00
+// 地址：0x41588c00
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+bool FUN_41588c00(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 local_20;
+  undefined4 uStack_1c;
+  undefined4 local_18;
+  undefined4 uStack_14;
+
+  iVar3 = *(int *)(param_1 + 0x60);
+  if (*(int *)(param_1 + 100) != -1) {
+    local_20 = 0xffffffff;
+    uStack_1c = 0xffffffff;
+    local_18 = 0;
+    uStack_14 = 0;
+    iVar1 = FUN_41588aba(param_1,&local_20);
+    iVar1 = *(int *)(*(int *)(iVar1 + 0x18) + 4);
+    if (*(int *)(param_1 + 100) < *(int *)(iVar1 + 4)) {
+      uVar2 = *(undefined4 *)(iVar1 + *(int *)(param_1 + 100) * 4 + *(int *)(iVar1 + 0xc));
+      goto LAB_41588c12;
+    }
+  }
+  uVar2 = 0xffffffff;
+LAB_41588c12:
+  *(undefined4 *)(param_1 + 0x60) = uVar2;
+  return *(int *)(param_1 + 0x60) != iVar3;
+}

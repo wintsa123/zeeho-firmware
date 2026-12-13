@@ -1,0 +1,33 @@
+// 功能：功能未能确认；检查条件 param_6[3] != 0。
+// 名称：FUN_0003de30
+// 地址：0x3de30
+// 组件：libswscale.so.3.1.101
+// 反编译器：Ghidra 12.2
+
+int FUN_0003de30(int param_1,undefined4 *param_2,undefined4 *param_3,int param_4,int param_5,
+                int *param_6,int *param_7)
+
+{
+  void *pvVar1;
+  int iVar2;
+  int iVar3;
+  size_t __n;
+
+  (*DAT_000611cc)(param_4 * *param_7 + *param_6,param_6[1] + (param_4 * param_7[1]) / 2,
+                  param_6[2] + (param_7[2] * param_4) / 2,*param_2,*(undefined4 *)(param_1 + 8),
+                  param_5,*param_7,param_7[1],*param_3);
+  if (param_6[3] != 0) {
+    iVar3 = param_7[3];
+    __n = *(size_t *)(param_1 + 8);
+    pvVar1 = (void *)(param_4 * iVar3 + param_6[3]);
+    if (0 < param_5) {
+      iVar2 = 0;
+      do {
+        iVar2 = iVar2 + 1;
+        pvVar1 = memset(pvVar1,0xff,__n);
+        pvVar1 = (void *)((int)pvVar1 + iVar3);
+      } while (param_5 != iVar2);
+    }
+  }
+  return param_5;
+}

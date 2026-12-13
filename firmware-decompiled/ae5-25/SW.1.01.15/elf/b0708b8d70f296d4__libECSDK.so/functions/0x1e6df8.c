@@ -1,0 +1,46 @@
+// 功能：功能未能确认；可见对 X509_ATTRIBUTE_new、ERR_put_error 的调用。
+// 名称：X509_ATTRIBUTE_create_by_OBJ
+// 地址：0x1e6df8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+X509_ATTRIBUTE *
+X509_ATTRIBUTE_create_by_OBJ(X509_ATTRIBUTE **attr,ASN1_OBJECT *obj,int atrtype,void *data,int len)
+
+{
+  int iVar1;
+  X509_ATTRIBUTE *attr_00;
+
+  if ((attr == (X509_ATTRIBUTE **)0x0) || (attr_00 = *attr, attr_00 == (X509_ATTRIBUTE *)0x0)) {
+    attr_00 = X509_ATTRIBUTE_new();
+    if (attr_00 == (X509_ATTRIBUTE *)0x0) {
+      ERR_put_error(0xb,0x89,0x41,"x509_att.c",0xf7);
+      return (X509_ATTRIBUTE *)0x0;
+    }
+    iVar1 = X509_ATTRIBUTE_set1_object(attr_00,obj);
+    if ((iVar1 != 0) && (iVar1 = X509_ATTRIBUTE_set1_data(attr_00,atrtype,data,len), iVar1 != 0)) {
+      if (attr == (X509_ATTRIBUTE **)0x0) {
+        return attr_00;
+      }
+      goto LAB_001e6e54;
+    }
+    if (attr == (X509_ATTRIBUTE **)0x0) goto LAB_001e6e1e;
+  }
+  else {
+    iVar1 = X509_ATTRIBUTE_set1_object(attr_00,obj);
+    if ((iVar1 != 0) && (iVar1 = X509_ATTRIBUTE_set1_data(attr_00,atrtype,data,len), iVar1 != 0)) {
+LAB_001e6e54:
+      if (*attr == (X509_ATTRIBUTE *)0x0) {
+        *attr = attr_00;
+        return attr_00;
+      }
+      return attr_00;
+    }
+  }
+  if (*attr == attr_00) {
+    return (X509_ATTRIBUTE *)0x0;
+  }
+LAB_001e6e1e:
+  X509_ATTRIBUTE_free(attr_00);
+  return (X509_ATTRIBUTE *)0x0;
+}

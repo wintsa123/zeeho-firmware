@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 名称：FUN_00010f78
+// 地址：0x10f78
+// 组件：sys_watchdog
+// 反编译器：Ghidra 12.2
+
+void FUN_00010f78(int param_1,int param_2,int param_3)
+
+{
+  char *__assertion;
+  uint __line;
+  int iVar1;
+
+  if (param_2 == 0) {
+    __line = 0x94;
+    __assertion = "raw_data";
+  }
+  else {
+    if (param_1 != 0) {
+      for (iVar1 = 0; iVar1 < param_3; iVar1 = iVar1 + 1) {
+        *(byte *)(param_2 + iVar1) = *(byte *)(param_1 + iVar1) ^ 0x24;
+      }
+      return;
+    }
+    __line = 0x95;
+    __assertion = "crypt_data";
+  }
+                    /* WARNING: Subroutine does not return */
+  __assert_fail(__assertion,"src/config_table.c",__line,"cfg_tbl_decrypt");
+}

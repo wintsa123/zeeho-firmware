@@ -1,0 +1,58 @@
+// 功能：功能未能确认；函数体调用了 FUN_002697d4、FUN_00269318。
+// 名称：do_in
+// 地址：0x269948
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__codecvt_utf16_base<char16_t>::do_in(__mbstate_t&, char const*, char const*, char const*&,
+   char16_t*, char16_t*, char16_t*&) const */
+
+undefined4 __thiscall
+std::__codecvt_utf16_base<char16_t>::do_in
+          (__codecvt_utf16_base<char16_t> *this,__mbstate_t *param_1,char *param_2,char *param_3,
+          char **param_4,wchar16 *param_5,wchar16 *param_6,wchar16 **param_7)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  uint uVar3;
+  undefined4 local_2c;
+  char *local_28;
+  char *local_24;
+
+  local_2c = *(undefined4 *)(this + 0xc);
+  uVar3 = *(uint *)(this + 8);
+  local_28 = param_2;
+  local_24 = param_3;
+  FUN_002697d4(&local_28,&local_2c);
+  if (0xfffe < uVar3) {
+    uVar3 = 0xffff;
+  }
+  uVar2 = (int)local_24 - (int)local_28;
+  while( true ) {
+    if (uVar2 < 2) {
+      *param_4 = local_28;
+      if (param_3 == local_28) {
+        uVar1 = 0;
+      }
+      else {
+        uVar1 = 2;
+      }
+      *param_7 = param_5;
+      return uVar1;
+    }
+    if (param_5 == param_6) break;
+    uVar2 = FUN_00269318(&local_28,uVar3,local_2c);
+    if (uVar3 < uVar2 || uVar2 == 0xfffffffe) {
+      *param_4 = local_28;
+      *param_7 = param_5;
+      return 2;
+    }
+    *param_5 = (wchar16)uVar2;
+    uVar2 = (int)local_24 - (int)local_28;
+    param_5 = param_5 + 1;
+  }
+  *param_4 = local_28;
+  *param_7 = param_5;
+  return 1;
+}

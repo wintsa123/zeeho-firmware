@@ -1,0 +1,2936 @@
+[
+  {
+    "address": "0x78000",
+    "name": "BIO_meth_set_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_meth_set_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78004",
+    "name": "SSL_CTX_set_srp_username",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_srp_username",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78008",
+    "name": "OCSP_response_get1_basic",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_response_get1_basic",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7800c",
+    "name": "OPENSSL_sk_value",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OPENSSL_sk_value",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78010",
+    "name": "freeifaddrs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::freeifaddrs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78014",
+    "name": "ENGINE_get_id",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_get_id",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78018",
+    "name": "if_nametoindex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::if_nametoindex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7801c",
+    "name": "EVP_DigestInit_ex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_DigestInit_ex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78020",
+    "name": "BIO_meth_set_write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_meth_set_write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78024",
+    "name": "BIO_printf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_printf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78028",
+    "name": "qsort",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qsort",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7802c",
+    "name": "MD4_Update",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MD4_Update",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78030",
+    "name": "SSL_SESSION_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_SESSION_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78034",
+    "name": "fileno",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fileno",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78038",
+    "name": "inet_ntop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::inet_ntop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7803c",
+    "name": "OCSP_CERTID_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_CERTID_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78040",
+    "name": "geteuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::geteuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78044",
+    "name": "OCSP_response_status",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_response_status",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78048",
+    "name": "connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7804c",
+    "name": "EVP_PKEY_get0_RSA",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_PKEY_get0_RSA",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78050",
+    "name": "getsockname",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getsockname",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78054",
+    "name": "TLS_client_method",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::TLS_client_method",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78058",
+    "name": "SSL_CTX_set_cipher_list",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_cipher_list",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7805c",
+    "name": "ERR_get_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ERR_get_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78060",
+    "name": "SSL_CTX_set_default_passwd_cb_userdata",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_default_passwd_cb_userdata",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78064",
+    "name": "memcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78068",
+    "name": "SSL_CTX_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7806c",
+    "name": "UI_method_set_reader",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_method_set_reader",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78070",
+    "name": "X509_load_crl_file",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_load_crl_file",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78074",
+    "name": "X509_get_issuer_name",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get_issuer_name",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78078",
+    "name": "UI_create_method",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_create_method",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7807c",
+    "name": "clock_gettime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::clock_gettime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78080",
+    "name": "SSL_CTX_use_certificate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_use_certificate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78084",
+    "name": "SSL_CTX_sess_set_new_cb",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_sess_set_new_cb",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78088",
+    "name": "X509_EXTENSION_get_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_EXTENSION_get_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7808c",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78090",
+    "name": "SSL_get_current_cipher",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get_current_cipher",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78094",
+    "name": "GENERAL_NAMES_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::GENERAL_NAMES_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78098",
+    "name": "DH_get0_key",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DH_get0_key",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7809c",
+    "name": "sched_yield",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sched_yield",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780a0",
+    "name": "ASN1_TIME_print",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ASN1_TIME_print",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780a4",
+    "name": "MD4_Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MD4_Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780a8",
+    "name": "X509_get_X509_PUBKEY",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get_X509_PUBKEY",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780ac",
+    "name": "__isoc99_sscanf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__isoc99_sscanf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780b0",
+    "name": "SSL_get_privatekey",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get_privatekey",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780b4",
+    "name": "ERR_clear_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ERR_clear_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780b8",
+    "name": "socketpair",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::socketpair",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780bc",
+    "name": "rename",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::rename",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780c0",
+    "name": "strncpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strncpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780c4",
+    "name": "fclose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fclose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780c8",
+    "name": "fgets",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fgets",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780cc",
+    "name": "recv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::recv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780d0",
+    "name": "SSL_CTX_add_client_CA",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_add_client_CA",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780d4",
+    "name": "getenv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getenv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780d8",
+    "name": "SSL_CTX_set_ciphersuites",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_ciphersuites",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780dc",
+    "name": "ERR_error_string_n",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ERR_error_string_n",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780e0",
+    "name": "X509_get_pubkey",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get_pubkey",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780e4",
+    "name": "strchr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strchr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780e8",
+    "name": "PEM_X509_INFO_read_bio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PEM_X509_INFO_read_bio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780ec",
+    "name": "OPENSSL_sk_pop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OPENSSL_sk_pop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780f0",
+    "name": "UI_method_set_closer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_method_set_closer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780f4",
+    "name": "X509_INFO_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_INFO_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780f8",
+    "name": "listen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::listen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x780fc",
+    "name": "calloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::calloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78100",
+    "name": "SSL_CTX_set_default_passwd_cb",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_default_passwd_cb",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78104",
+    "name": "SSL_write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78108",
+    "name": "ENGINE_get_first",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_get_first",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7810c",
+    "name": "sendto",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sendto",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78110",
+    "name": "i2a_ASN1_OBJECT",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::i2a_ASN1_OBJECT",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78114",
+    "name": "X509_EXTENSION_get_object",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_EXTENSION_get_object",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78118",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7811c",
+    "name": "SSL_set0_rbio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_set0_rbio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78120",
+    "name": "BIO_puts",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_puts",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78124",
+    "name": "SSL_CTX_use_certificate_file",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_use_certificate_file",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78128",
+    "name": "X509V3_EXT_print",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509V3_EXT_print",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7812c",
+    "name": "UI_method_get_opener",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_method_get_opener",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78130",
+    "name": "UI_get0_user_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_get0_user_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78134",
+    "name": "freeaddrinfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::freeaddrinfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78138",
+    "name": "EVP_PKEY_id",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_PKEY_id",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7813c",
+    "name": "strrchr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strrchr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78140",
+    "name": "PEM_write_bio_X509",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PEM_write_bio_X509",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78144",
+    "name": "ENGINE_ctrl_cmd",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_ctrl_cmd",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78148",
+    "name": "SSL_get0_alpn_selected",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get0_alpn_selected",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7814c",
+    "name": "UI_set_result",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_set_result",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78150",
+    "name": "X509_NAME_get_entry",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_NAME_get_entry",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78154",
+    "name": "OCSP_resp_find_status",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_resp_find_status",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78158",
+    "name": "BN_num_bits",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BN_num_bits",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7815c",
+    "name": "SSL_get_shutdown",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get_shutdown",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78160",
+    "name": "X509_NAME_ENTRY_get_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_NAME_ENTRY_get_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78164",
+    "name": "SSL_CTX_ctrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_ctrl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78168",
+    "name": "strtoll",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtoll",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7816c",
+    "name": "UI_destroy_method",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_destroy_method",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78170",
+    "name": "__fxstat64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__fxstat64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78174",
+    "name": "CRYPTO_malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CRYPTO_malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78178",
+    "name": "ASN1_STRING_get0_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ASN1_STRING_get0_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7817c",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78180",
+    "name": "EVP_DigestUpdate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_DigestUpdate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78184",
+    "name": "UI_get_string_type",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_get_string_type",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78188",
+    "name": "SSL_CIPHER_get_name",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CIPHER_get_name",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7818c",
+    "name": "OpenSSL_version_num",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OpenSSL_version_num",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78190",
+    "name": "ENGINE_load_private_key",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_load_private_key",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78194",
+    "name": "UI_method_get_closer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_method_get_closer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78198",
+    "name": "DSA_get0_key",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DSA_get0_key",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7819c",
+    "name": "BIO_s_file",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_s_file",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781a0",
+    "name": "X509_LOOKUP_file",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_LOOKUP_file",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781a4",
+    "name": "UI_get_input_flags",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_get_input_flags",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781a8",
+    "name": "CRYPTO_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CRYPTO_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781ac",
+    "name": "X509_get_version",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get_version",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781b0",
+    "name": "free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781b4",
+    "name": "read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781b8",
+    "name": "write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781bc",
+    "name": "i2d_X509_PUBKEY",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::i2d_X509_PUBKEY",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781c0",
+    "name": "SSL_new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781c4",
+    "name": "EVP_DigestFinal_ex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_DigestFinal_ex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781c8",
+    "name": "access",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::access",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781cc",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781d0",
+    "name": "inet_pton",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::inet_pton",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781d4",
+    "name": "BIO_get_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_get_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781d8",
+    "name": "gettimeofday",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gettimeofday",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781dc",
+    "name": "fseek",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fseek",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781e0",
+    "name": "SSL_CTX_set_cert_store",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_cert_store",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781e4",
+    "name": "accept",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::accept",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781e8",
+    "name": "ASN1_STRING_print",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ASN1_STRING_print",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781ec",
+    "name": "pthread_mutex_unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781f0",
+    "name": "MD5_Final",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MD5_Final",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781f4",
+    "name": "SSL_read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781f8",
+    "name": "MD5_Update",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MD5_Update",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x781fc",
+    "name": "__xpg_strerror_r",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__xpg_strerror_r",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78200",
+    "name": "BIO_new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78204",
+    "name": "socket",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::socket",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78208",
+    "name": "execl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::execl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7820c",
+    "name": "DES_ecb_encrypt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DES_ecb_encrypt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78210",
+    "name": "getaddrinfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getaddrinfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78214",
+    "name": "fflush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fflush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78218",
+    "name": "SSL_CTX_use_PrivateKey",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_use_PrivateKey",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7821c",
+    "name": "X509_get0_signature",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get0_signature",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78220",
+    "name": "ENGINE_ctrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_ctrl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78224",
+    "name": "SSL_CTX_get_cert_store",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_get_cert_store",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78228",
+    "name": "BIO_meth_set_read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_meth_set_read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7822c",
+    "name": "EVP_PKEY_get0_DSA",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_PKEY_get0_DSA",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78230",
+    "name": "X509_get0_extensions",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get0_extensions",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78234",
+    "name": "pthread_mutex_lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78238",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7823c",
+    "name": "PEM_read_bio_PrivateKey",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PEM_read_bio_PrivateKey",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78240",
+    "name": "DES_set_key_unchecked",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DES_set_key_unchecked",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78244",
+    "name": "unlink",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::unlink",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78248",
+    "name": "SSL_set_session",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_set_session",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7824c",
+    "name": "UI_method_set_opener",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_method_set_opener",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78250",
+    "name": "strtoul",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtoul",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78254",
+    "name": "pthread_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78258",
+    "name": "X509_STORE_add_crl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_STORE_add_crl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7825c",
+    "name": "SSL_CTX_set_post_handshake_auth",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_post_handshake_auth",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78260",
+    "name": "__xpg_basename",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__xpg_basename",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78264",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78268",
+    "name": "fopen64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fopen64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7826c",
+    "name": "BIO_set_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_set_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78270",
+    "name": "d2i_OCSP_RESPONSE",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::d2i_OCSP_RESPONSE",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78274",
+    "name": "ASN1_STRING_to_UTF8",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ASN1_STRING_to_UTF8",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78278",
+    "name": "SSL_CTX_use_certificate_chain_file",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_use_certificate_chain_file",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7827c",
+    "name": "i2t_ASN1_OBJECT",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::i2t_ASN1_OBJECT",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78280",
+    "name": "EVP_MD_CTX_new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_MD_CTX_new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78284",
+    "name": "BIO_s_mem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_s_mem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78288",
+    "name": "feof",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::feof",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7828c",
+    "name": "BIO_new_mem_buf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_new_mem_buf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78290",
+    "name": "ftell",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ftell",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78294",
+    "name": "SSL_CTX_set_options",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_options",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78298",
+    "name": "SSL_alert_desc_string_long",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_alert_desc_string_long",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7829c",
+    "name": "OCSP_cert_status_str",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_cert_status_str",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782a0",
+    "name": "BIO_meth_set_ctrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_meth_set_ctrl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782a4",
+    "name": "strtol",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtol",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782a8",
+    "name": "strcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782ac",
+    "name": "waitpid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::waitpid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782b0",
+    "name": "OCSP_crl_reason_str",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_crl_reason_str",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782b4",
+    "name": "X509_STORE_add_cert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_STORE_add_cert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782b8",
+    "name": "OCSP_BASICRESP_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_BASICRESP_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782bc",
+    "name": "pthread_mutex_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782c0",
+    "name": "SSL_connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782c4",
+    "name": "open64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::open64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782c8",
+    "name": "raise",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::raise",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782cc",
+    "name": "X509_PUBKEY_get0_param",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_PUBKEY_get0_param",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782d0",
+    "name": "EVP_sha1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_sha1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782d4",
+    "name": "SSL_CTX_set_keylog_callback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_keylog_callback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782d8",
+    "name": "fcntl64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fcntl64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782dc",
+    "name": "PKCS12_PBE_add",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PKCS12_PBE_add",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782e0",
+    "name": "X509_get_serialNumber",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get_serialNumber",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782e4",
+    "name": "BIO_meth_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_meth_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782e8",
+    "name": "pthread_mutex_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782ec",
+    "name": "bind",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::bind",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782f0",
+    "name": "fdopen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fdopen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782f4",
+    "name": "strstr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strstr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782f8",
+    "name": "SSL_CTX_use_PrivateKey_file",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_use_PrivateKey_file",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x782fc",
+    "name": "close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78300",
+    "name": "X509_STORE_set_flags",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_STORE_set_flags",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78304",
+    "name": "X509_STORE_add_lookup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_STORE_add_lookup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78308",
+    "name": "SSL_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7830c",
+    "name": "fwrite",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fwrite",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78310",
+    "name": "X509_get0_notBefore",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get0_notBefore",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78314",
+    "name": "DES_set_odd_parity",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DES_set_odd_parity",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78318",
+    "name": "ENGINE_finish",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_finish",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7831c",
+    "name": "ENGINE_set_default",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_set_default",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78320",
+    "name": "ERR_peek_last_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ERR_peek_last_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78324",
+    "name": "ENGINE_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78328",
+    "name": "PEM_read_bio_X509_AUX",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PEM_read_bio_X509_AUX",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7832c",
+    "name": "time",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::time",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78330",
+    "name": "X509_STORE_up_ref",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_STORE_up_ref",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78334",
+    "name": "SSL_get_peer_cert_chain",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get_peer_cert_chain",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78338",
+    "name": "ERR_peek_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ERR_peek_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7833c",
+    "name": "setvbuf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::setvbuf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78340",
+    "name": "__xstat64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__xstat64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78344",
+    "name": "OCSP_check_validity",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_check_validity",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78348",
+    "name": "strdup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strdup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7834c",
+    "name": "lseek64",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::lseek64",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78350",
+    "name": "malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78354",
+    "name": "BIO_meth_new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_meth_new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78358",
+    "name": "d2i_X509_bio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::d2i_X509_bio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7835c",
+    "name": "BIO_set_shutdown",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_set_shutdown",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78360",
+    "name": "gethostname",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gethostname",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78364",
+    "name": "sigaction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sigaction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78368",
+    "name": "X509_NAME_get_index_by_NID",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_NAME_get_index_by_NID",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7836c",
+    "name": "gmtime_r",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::gmtime_r",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78370",
+    "name": "UI_method_set_writer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_method_set_writer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78374",
+    "name": "X509_check_issued",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_check_issued",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78378",
+    "name": "poll",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::poll",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7837c",
+    "name": "BIO_clear_flags",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_clear_flags",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78380",
+    "name": "SSL_CTX_check_private_key",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_check_private_key",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78384",
+    "name": "SSL_get_peer_certificate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get_peer_certificate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78388",
+    "name": "BIO_get_shutdown",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_get_shutdown",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7838c",
+    "name": "OCSP_RESPONSE_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_RESPONSE_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78390",
+    "name": "SSL_get_verify_result",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get_verify_result",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78394",
+    "name": "fputc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fputc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7839c",
+    "name": "MD4_Final",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MD4_Final",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783a0",
+    "name": "OPENSSL_init_ssl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OPENSSL_init_ssl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783a4",
+    "name": "ENGINE_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783a8",
+    "name": "strtok_r",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strtok_r",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783ac",
+    "name": "MD5_Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MD5_Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783b0",
+    "name": "UI_method_get_reader",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_method_get_reader",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783b4",
+    "name": "BN_print",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BN_print",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783b8",
+    "name": "OCSP_cert_to_id",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_cert_to_id",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783bc",
+    "name": "X509_STORE_load_locations",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_STORE_load_locations",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783c0",
+    "name": "send",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::send",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783c4",
+    "name": "SSL_shutdown",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_shutdown",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783c8",
+    "name": "EVP_PKEY_get0_DH",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_PKEY_get0_DH",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783cc",
+    "name": "memmove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memmove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783d0",
+    "name": "fnmatch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fnmatch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783d4",
+    "name": "BIO_set_flags",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_set_flags",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783d8",
+    "name": "getifaddrs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getifaddrs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783dc",
+    "name": "OCSP_response_status_str",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_response_status_str",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783e0",
+    "name": "X509_get0_notAfter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get0_notAfter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783e4",
+    "name": "BIO_up_ref",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_up_ref",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783e8",
+    "name": "DSA_get0_pqg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DSA_get0_pqg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783ec",
+    "name": "X509_verify_cert_error_string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_verify_cert_error_string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783f0",
+    "name": "BIO_meth_set_destroy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_meth_set_destroy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783f4",
+    "name": "dup2",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dup2",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783f8",
+    "name": "X509_get_subject_name",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get_subject_name",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x783fc",
+    "name": "strftime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strftime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78400",
+    "name": "EVP_MD_CTX_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_MD_CTX_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78404",
+    "name": "SSL_pending",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_pending",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7840c",
+    "name": "getpid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getpid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78410",
+    "name": "RAND_bytes",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::RAND_bytes",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78414",
+    "name": "SSL_CTX_set_alpn_protos",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_alpn_protos",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78418",
+    "name": "ENGINE_by_id",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_by_id",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7841c",
+    "name": "OCSP_basic_verify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OCSP_basic_verify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78420",
+    "name": "SSL_get_certificate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get_certificate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78424",
+    "name": "SSL_CTX_set_msg_callback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_msg_callback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78428",
+    "name": "EVP_PKEY_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_PKEY_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7842c",
+    "name": "UI_method_get_writer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_method_get_writer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78430",
+    "name": "d2i_PrivateKey_bio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::d2i_PrivateKey_bio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78434",
+    "name": "fork",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fork",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78438",
+    "name": "PEM_read_bio_X509",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PEM_read_bio_X509",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7843c",
+    "name": "SSL_ctrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_ctrl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78440",
+    "name": "SSL_CTX_set_srp_password",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_srp_password",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78444",
+    "name": "SSL_CTX_new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7844c",
+    "name": "X509_STORE_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_STORE_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78450",
+    "name": "BIO_set_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_set_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78454",
+    "name": "SSL_set_connect_state",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_set_connect_state",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78458",
+    "name": "strspn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strspn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7845c",
+    "name": "UI_OpenSSL",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::UI_OpenSSL",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78460",
+    "name": "RSA_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::RSA_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78464",
+    "name": "OPENSSL_sk_pop_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OPENSSL_sk_pop_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78468",
+    "name": "X509_get_ext_d2i",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_get_ext_d2i",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7846c",
+    "name": "ASN1_STRING_type",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ASN1_STRING_type",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78470",
+    "name": "BIO_ctrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_ctrl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78474",
+    "name": "RSA_flags",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::RSA_flags",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78478",
+    "name": "ENGINE_get_next",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ENGINE_get_next",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7847c",
+    "name": "BIO_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BIO_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78480",
+    "name": "OPENSSL_sk_num",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::OPENSSL_sk_num",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78484",
+    "name": "snprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::snprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78488",
+    "name": "RAND_status",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::RAND_status",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7848c",
+    "name": "EVP_sha256",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_sha256",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78490",
+    "name": "EVP_DigestInit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_DigestInit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78494",
+    "name": "strcspn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcspn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78498",
+    "name": "fread",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fread",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7849c",
+    "name": "EVP_PKEY_get1_RSA",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_PKEY_get1_RSA",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784a0",
+    "name": "X509_NAME_print_ex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_NAME_print_ex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784a4",
+    "name": "strncmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strncmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784a8",
+    "name": "kill",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::kill",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784ac",
+    "name": "SSL_get_ex_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get_ex_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784b0",
+    "name": "getpeername",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getpeername",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784b4",
+    "name": "pthread_detach",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_detach",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784b8",
+    "name": "realloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::realloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784bc",
+    "name": "recvfrom",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::recvfrom",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784c0",
+    "name": "X509_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::X509_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784c4",
+    "name": "getsockopt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getsockopt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784c8",
+    "name": "setsockopt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::setsockopt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784cc",
+    "name": "strpbrk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strpbrk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784d0",
+    "name": "SSL_get_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784d4",
+    "name": "SSL_get_version",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_get_version",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784d8",
+    "name": "memchr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memchr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784dc",
+    "name": "fchmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fchmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784e0",
+    "name": "PKCS12_parse",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PKCS12_parse",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784e4",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784e8",
+    "name": "getpwuid_r",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::getpwuid_r",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784ec",
+    "name": "exit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::exit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784f0",
+    "name": "d2i_PKCS12_bio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::d2i_PKCS12_bio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784f4",
+    "name": "SSL_set_ex_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_set_ex_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784f8",
+    "name": "__errno_location",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__errno_location",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x784fc",
+    "name": "EVP_PKEY_copy_parameters",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::EVP_PKEY_copy_parameters",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78500",
+    "name": "RSA_get0_key",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::RSA_get0_key",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78504",
+    "name": "PKCS12_free",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::PKCS12_free",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78508",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7850c",
+    "name": "pthread_join",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::pthread_join",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78510",
+    "name": "SSL_CTX_set_verify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_CTX_set_verify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78514",
+    "name": "DH_get0_pqg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DH_get0_pqg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78518",
+    "name": "fputs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fputs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x7851c",
+    "name": "ASN1_STRING_length",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ASN1_STRING_length",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x78520",
+    "name": "SSL_set0_wbio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::SSL_set0_wbio",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

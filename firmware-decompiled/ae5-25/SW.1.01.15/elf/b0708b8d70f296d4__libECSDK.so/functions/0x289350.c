@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 _Rep::_S_create、memcpy 的调用。
+// 名称：_S_construct<__gnu_cxx::__normal_iterator<char*,std::string>>
+// 地址：0x289350
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* char* std::string::_S_construct<__gnu_cxx::__normal_iterator<char*, std::string >
+   >(__gnu_cxx::__normal_iterator<char*, std::string >, __gnu_cxx::__normal_iterator<char*,
+   std::string >, std::allocator<char> const&, std::forward_iterator_tag) */
+
+char * std::string::_S_construct<__gnu_cxx::__normal_iterator<char*,std::string>>
+                 (undefined1 *param_1,undefined1 *param_2,allocator *param_3)
+
+{
+  uint *puVar1;
+  uint *__dest;
+  uint __n;
+
+  if (param_2 == param_1) {
+    return _Rep::_S_empty_rep_storage + 0xc;
+  }
+  __n = (int)param_2 - (int)param_1;
+  puVar1 = (uint *)_Rep::_S_create(__n,0,param_3);
+  __dest = puVar1 + 3;
+  if (__n == 1) {
+    *(undefined1 *)(puVar1 + 3) = *param_1;
+  }
+  else if (__n != 0) {
+    __dest = memcpy(__dest,param_1,__n);
+  }
+  if (puVar1 != (uint *)_Rep::_S_empty_rep_storage) {
+    *puVar1 = __n;
+    puVar1[2] = 0;
+    *(undefined1 *)((int)puVar1 + __n + 0xc) = 0;
+  }
+  return (char *)__dest;
+}

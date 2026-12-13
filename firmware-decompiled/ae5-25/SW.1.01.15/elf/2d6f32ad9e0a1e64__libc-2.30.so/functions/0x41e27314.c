@@ -1,0 +1,40 @@
+// 功能：功能未能确认。
+// 名称：xdr_int64_t
+// 地址：0x41e27314
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+bool_t xdr_int64_t(XDR *__xdrs,int64_t *__ip)
+
+{
+  bool_t bVar1;
+  xdr_op xVar2;
+  int32_t local_18;
+  int32_t local_14;
+
+  xVar2 = __xdrs->x_op;
+  if (xVar2 == XDR_DECODE) {
+    bVar1 = (*__xdrs->x_ops->x_getint32)(__xdrs,&local_18);
+    if ((bVar1 != 0) && (bVar1 = (*__xdrs->x_ops->x_getint32)(__xdrs,&local_14), bVar1 != 0)) {
+      *(int32_t *)__ip = local_14;
+      *(int32_t *)((int)__ip + 4) = local_18;
+      return 1;
+    }
+  }
+  else {
+    if (xVar2 == XDR_FREE) {
+      return 1;
+    }
+    if (xVar2 == XDR_ENCODE) {
+      local_14 = (int32_t)*__ip;
+      local_18 = *(int32_t *)((int)__ip + 4);
+      bVar1 = (*__xdrs->x_ops->x_putint32)(__xdrs,&local_18);
+      if (bVar1 == 0) {
+        return 0;
+      }
+      bVar1 = (*__xdrs->x_ops->x_putint32)(__xdrs,&local_14);
+      return (uint)(bVar1 != 0);
+    }
+  }
+  return 0;
+}

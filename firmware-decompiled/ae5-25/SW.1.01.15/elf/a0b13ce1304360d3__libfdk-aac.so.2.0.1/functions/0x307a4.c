@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见将 0 写入 param_4 偏移 0x168 处的操作。
+// 名称：FUN_000307a4
+// 地址：0x307a4
+// 组件：libfdk-aac.so.2.0.1
+// 反编译器：Ghidra 12.2
+
+void FUN_000307a4(int param_1,int param_2,int param_3,int param_4,int param_5,undefined4 *param_6)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  int iVar4;
+
+  if ((*(int *)(param_2 + 0x9c) != 0) && (0 < param_1)) {
+    iVar3 = param_4 + param_1 * 4;
+    piVar2 = (int *)(param_3 + 0x168);
+    piVar1 = (int *)(param_5 + -4);
+    do {
+      piVar1 = piVar1 + 1;
+      if (*piVar1 == 0) {
+LAB_00030804:
+        if ((*piVar2 != 0) && (*(int *)(param_4 + 0x168) != 0)) {
+          iVar4 = *(int *)(param_2 + 0x98);
+LAB_000307de:
+          if (iVar4 < piVar2[-0x3c]) {
+            *piVar1 = 1;
+            *param_6 = 1;
+          }
+        }
+      }
+      else {
+        if ((*piVar2 != 0) && (*(int *)(param_4 + 0x168) != 0)) {
+          iVar4 = *(int *)(param_2 + 0x98);
+          if (piVar2[-0x3c] <= iVar4) {
+            *piVar1 = 0;
+            *param_6 = 1;
+            goto LAB_00030804;
+          }
+          goto LAB_000307de;
+        }
+        *piVar2 = 0;
+        *(undefined4 *)(param_4 + 0x168) = 0;
+      }
+      param_4 = param_4 + 4;
+      piVar2 = piVar2 + 1;
+    } while (param_4 != iVar3);
+  }
+  return;
+}

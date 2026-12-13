@@ -1,0 +1,52 @@
+// 功能：功能未能确认；可见释放内存的操作。
+// 名称：FUN_00270654
+// 地址：0x270654
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00270654(undefined4 *param_1,ushort param_2,int param_3)
+
+{
+  int iVar1;
+  ushort uVar2;
+  ushort *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  puVar3 = (ushort *)*param_1;
+  if (puVar3 != (ushort *)0x0) {
+    if (param_3 == 0) {
+      param_2 = param_2 & 0xffa6;
+    }
+    else {
+      param_2 = param_2 & 0xffc9;
+    }
+    uVar2 = *puVar3 & ~param_2;
+    *puVar3 = uVar2;
+    if ((uVar2 & 4) == 0) {
+      CsrPmemFree(*(undefined4 *)(puVar3 + 8));
+      uVar2 = *puVar3;
+      puVar3[8] = 0;
+      puVar3[9] = 0;
+    }
+    if ((uVar2 & 8) == 0) {
+      CsrPmemFree(*(undefined4 *)(puVar3 + 10));
+      uVar2 = *puVar3;
+      puVar3[10] = 0;
+      puVar3[0xb] = 0;
+    }
+    if ((uVar2 & 0x20) == 0) {
+      CsrPmemFree(*(undefined4 *)(puVar3 + 0xe));
+      puVar3[0xe] = 0;
+      puVar3[0xf] = 0;
+      if (*puVar3 == 0) {
+        CsrPmemFree(puVar3);
+        *param_1 = 0;
+      }
+    }
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}

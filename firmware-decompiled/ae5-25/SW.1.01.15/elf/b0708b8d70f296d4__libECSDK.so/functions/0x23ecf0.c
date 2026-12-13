@@ -1,0 +1,25 @@
+// 功能：构造 codecvt_byname 对象。
+// 名称：codecvt_byname
+// 地址：0x23ecf0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::codecvt_byname<char, char, __mbstate_t>::codecvt_byname(char const*, unsigned int) */
+
+codecvt_byname<char,char,__mbstate_t> * __thiscall
+std::codecvt_byname<char,char,__mbstate_t>::codecvt_byname
+          (codecvt_byname<char,char,__mbstate_t> *this,char *param_1,uint param_2)
+
+{
+  int iVar1;
+
+  codecvt<char,char,__mbstate_t>::codecvt((codecvt<char,char,__mbstate_t> *)this,param_2);
+  *(undefined ***)this = &PTR__codecvt_byname_003263c8;
+  iVar1 = strcmp(param_1,"C");
+  if ((iVar1 == 0) || (iVar1 = strcmp(param_1,"POSIX"), iVar1 == 0)) {
+    return this;
+  }
+  locale::facet::_S_destroy_c_locale((__locale_struct **)(this + 8));
+  locale::facet::_S_create_c_locale((__locale_struct **)(this + 8),param_1,(__locale_struct *)0x0);
+  return this;
+}

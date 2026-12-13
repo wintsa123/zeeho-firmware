@@ -1,0 +1,14 @@
+// 功能：原样返回传入的 param_1。
+// 名称：__miter_base<unsigned_int*>
+// 地址：0x245384
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* unsigned int* std::__miter_base<unsigned int*>(unsigned int*) */
+
+uint * std::__miter_base<unsigned_int*>(uint *param_1)
+
+{
+  return param_1;
+}

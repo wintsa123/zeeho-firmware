@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 std::wstring::wstring 的调用。
+// 名称：do_curr_symbol
+// 地址：0x271310
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::moneypunct<wchar_t, true>::do_curr_symbol() const */
+
+void std::moneypunct<wchar_t,true>::do_curr_symbol(void)
+
+{
+  wstring *in_r0;
+  int in_r1;
+  allocator aaStack_c [4];
+
+  std::wstring::wstring(in_r0,*(wchar_t **)(*(int *)(in_r1 + 8) + 0x1c),aaStack_c);
+  return;
+}

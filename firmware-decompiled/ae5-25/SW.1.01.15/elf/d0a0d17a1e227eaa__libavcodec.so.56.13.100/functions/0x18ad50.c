@@ -1,0 +1,22 @@
+// 功能：功能未能确认；函数体调用了 FUN_00174f68、FUN_0018a988。
+// 名称：FUN_0018ad50
+// 地址：0x18ad50
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_0018ad50(int *param_1,int param_2,int param_3)
+
+{
+  uint local_68;
+  uint local_64;
+  uint uStack_60;
+  uint local_5c;
+  undefined1 auStack_58 [60];
+
+  FUN_00174f68(&local_68,param_2 + param_3,4,param_3);
+  FUN_0018a988(&uStack_60,auStack_58,param_2,4,param_3);
+  *param_1 = (local_68 | uStack_60) - ((local_68 ^ uStack_60) >> 1 & 0x7fff7fff);
+  *(uint *)((int)param_1 + param_3) =
+       (local_64 | local_5c) - ((local_64 ^ local_5c) >> 1 & 0x7fff7fff);
+  return;
+}

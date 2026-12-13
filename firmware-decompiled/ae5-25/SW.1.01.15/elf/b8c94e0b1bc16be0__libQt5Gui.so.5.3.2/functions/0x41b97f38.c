@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见调整已分配内存的大小的操作。
+// 名称：FUN_41b97f38
+// 地址：0x41b97f38
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41b97f38(int *param_1,undefined4 *param_2)
+
+{
+  void *pvVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 *puVar6;
+
+  if (*param_1 < param_1[1] + 1) {
+    if (*param_1 == 0) {
+      *param_1 = 1;
+    }
+    while (iVar2 = *param_1, iVar2 < param_1[1] + 1) {
+      *param_1 = iVar2 << 1;
+    }
+    pvVar1 = realloc((void *)param_1[2],iVar2 << 4);
+    param_1[2] = (int)pvVar1;
+  }
+  uVar3 = param_2[1];
+  uVar4 = param_2[2];
+  uVar5 = param_2[3];
+  iVar2 = param_1[1];
+  puVar6 = (undefined4 *)(param_1[2] + iVar2 * 0x10);
+  *puVar6 = *param_2;
+  puVar6[1] = uVar3;
+  puVar6[2] = uVar4;
+  puVar6[3] = uVar5;
+  param_1[1] = iVar2 + 1;
+  return;
+}

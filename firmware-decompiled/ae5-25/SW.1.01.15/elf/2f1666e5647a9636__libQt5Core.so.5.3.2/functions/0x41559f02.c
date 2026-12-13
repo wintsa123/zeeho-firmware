@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 名称：FUN_41559f02
+// 地址：0x41559f02
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+bool FUN_41559f02(int *param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  bool bVar4;
+  undefined8 uVar5;
+
+  uVar2 = param_1[4];
+  iVar3 = param_1[5];
+  uVar5 = (**(code **)(*param_1 + 0x40))();
+  iVar1 = (int)((ulonglong)uVar5 >> 0x20);
+  bVar4 = uVar2 < (uint)uVar5;
+  return (int)((iVar3 - iVar1) - (uint)bVar4) < 0 ==
+         (SBORROW4(iVar3,iVar1) != SBORROW4(iVar3 - iVar1,(uint)bVar4));
+}

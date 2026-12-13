@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 SSL_CTX_set_srp_password 的调用。
+// 名称：SSL_CTX_set_srp_password
+// 地址：0x17ea8
+// 组件：libcurl.so
+// 反编译器：Ghidra 12.2
+
+void SSL_CTX_set_srp_password(void)
+
+{
+  SSL_CTX_set_srp_password();
+  return;
+}

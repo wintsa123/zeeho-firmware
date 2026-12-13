@@ -1,0 +1,14 @@
+// 功能：功能未能确认。
+// 名称：png_get_color_type
+// 地址：0x17856
+// 组件：libpng16.so.16.2.0
+// 反编译器：Ghidra 12.2
+
+undefined1 png_get_color_type(int param_1,int param_2)
+
+{
+  if ((param_1 == 0) || (param_2 == 0)) {
+    return 0;
+  }
+  return *(undefined1 *)(param_2 + 0x19);
+}

@@ -1,0 +1,56 @@
+// 功能：功能未能确认；可见对 _rtw_zmalloc、_rtw_init_listhead 的调用。
+// 名称：rtw_stop_ap_cmd
+// 地址：0x11138
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+char rtw_stop_ap_cmd(int param_1,byte param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined1 auStack_30 [8];
+  int local_28;
+
+  if ((param_2 & 1) == 0) {
+    puVar3 = (undefined4 *)_rtw_zmalloc(0x10);
+    cVar1 = '\0';
+    if (puVar3 != (undefined4 *)0x0) {
+      *puVar3 = 0x22;
+      puVar3[1] = 0;
+      puVar3[2] = 0;
+      puVar3[3] = 0;
+      iVar2 = _rtw_zmalloc(0x28);
+      if (iVar2 != 0) {
+        _rtw_init_listhead(iVar2 + 0x20);
+        *(undefined2 *)(iVar2 + 4) = 0xc;
+        *(undefined4 **)(iVar2 + 8) = puVar3;
+        *(undefined4 *)(iVar2 + 0xc) = 0x10;
+        *(undefined4 *)(iVar2 + 0x10) = 0;
+        *(undefined4 *)(iVar2 + 0x14) = 0;
+        if ((param_2 & 2) == 0) {
+          cVar1 = rtw_enqueue_cmd(param_1 + 0xf70,iVar2);
+        }
+        else {
+          *(undefined1 **)(iVar2 + 0x18) = auStack_30;
+          rtw_sctx_init(auStack_30,2000);
+          cVar1 = rtw_enqueue_cmd(param_1 + 0xf70,iVar2);
+          if (cVar1 == '\x01') {
+            rtw_sctx_wait(auStack_30,"rtw_stop_ap_cmd");
+            mutex_lock_interruptible(param_1 + 0xfb8);
+            if (local_28 == -1) {
+              *(undefined4 *)(iVar2 + 0x18) = 0;
+            }
+            mutex_unlock(param_1 + 0xfb8);
+          }
+        }
+      }
+    }
+  }
+  else {
+    iVar2 = stop_ap_hdl();
+    cVar1 = iVar2 == 0;
+  }
+  return cVar1;
+}

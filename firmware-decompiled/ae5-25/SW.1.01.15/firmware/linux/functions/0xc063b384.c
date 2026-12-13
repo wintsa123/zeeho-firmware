@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 rtnl_trylock、speed_show_part_0 的调用。
+// 名称：ifalias_show
+// 地址：0xc063b384
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+int ifalias_show(int param_1,undefined4 param_2,char *param_3)
+
+{
+  int iVar1;
+
+  iVar1 = rtnl_trylock();
+  if (iVar1 == 0) {
+    iVar1 = speed_show_part_0();
+    return iVar1;
+  }
+  iVar1 = 0;
+  if (*(char **)(param_1 + -0x2b0) != (char *)0x0) {
+    iVar1 = sprintf(param_3,"%s\n",*(char **)(param_1 + -0x2b0));
+  }
+  rtnl_unlock();
+  return iVar1;
+}

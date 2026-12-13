@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见刷新流缓冲区的操作。
+// 名称：FUN_00098d18
+// 地址：0x98d18
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_00098d18(int param_1)
+
+{
+  FILE *__stream;
+  int iVar1;
+
+  iVar1 = *(int *)(param_1 + 0x30);
+  if (iVar1 == 0) {
+    __stream = stdin;
+  }
+  else if (iVar1 == 1) {
+    __stream = stdout;
+  }
+  else {
+    if (iVar1 != 2) {
+      return;
+    }
+    __stream = stderr;
+  }
+  fflush(__stream);
+  return;
+}

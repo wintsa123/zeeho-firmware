@@ -1,0 +1,14 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_c08480ac 的操作。
+// 名称：calibrate_delay_is_known
+// 地址：0xc052ce08
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 calibrate_delay_is_known(void)
+
+{
+  DAT_c08480ac = 1;
+  return _DAT_c083603c;
+}

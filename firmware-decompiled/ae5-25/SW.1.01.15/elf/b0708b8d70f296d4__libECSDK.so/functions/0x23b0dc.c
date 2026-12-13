@@ -1,0 +1,13 @@
+// 功能：string：比较两个值并返回比较结果。
+// 名称：_S_compare
+// 地址：0x23b0dc
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::string::_S_compare(unsigned int, unsigned int) */
+
+int std::__cxx11::string::_S_compare(uint param_1,uint param_2)
+
+{
+  return param_1 - param_2;
+}

@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 QVector::~QVector 的调用。
+// 名称：~QVector
+// 地址：0x4516c
+// 组件：libcfeasyconnect.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall QVector<unsigned_int>::~QVector(QVector<unsigned_int> *this)
+
+{
+  ~QVector(this);
+  return;
+}

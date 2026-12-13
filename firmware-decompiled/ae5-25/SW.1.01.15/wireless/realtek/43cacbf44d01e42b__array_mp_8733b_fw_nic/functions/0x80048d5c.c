@@ -1,0 +1,16 @@
+// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 名称：FUN_80048d5c
+// 地址：0x80048d5c
+// 组件：array_mp_8733b_fw_nic
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Instruction at (ram,0x80048d72) overlaps instruction at (ram,0x80048d6e)
+    */
+
+void FUN_80048d5c(void)
+
+{
+  FUN_8004fcb0();
+                    /* WARNING: Treating indirect jump as return */
+  return;
+}

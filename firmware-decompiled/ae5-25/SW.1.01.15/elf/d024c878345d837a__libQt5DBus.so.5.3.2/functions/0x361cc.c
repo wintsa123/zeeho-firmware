@@ -1,0 +1,20 @@
+// 功能：功能未能确认；函数体调用了 FUN_0003616c。
+// 名称：FUN_000361cc
+// 地址：0x361cc
+// 组件：libQt5DBus.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_000361cc(int *param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+
+  iVar1 = param_1[1];
+  if (iVar1 == *param_1) {
+    FUN_0003616c(param_1,iVar1,iVar1 << 1,*param_1,param_4);
+  }
+  iVar1 = param_1[1];
+  param_1[1] = iVar1 + 1;
+  *(undefined4 *)(param_1[2] + iVar1 * 4) = *param_2;
+  return;
+}

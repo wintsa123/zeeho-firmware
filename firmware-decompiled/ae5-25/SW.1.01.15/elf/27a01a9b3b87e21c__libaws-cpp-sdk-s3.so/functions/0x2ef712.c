@@ -1,0 +1,25 @@
+// 功能：功能未能确认。
+// 名称：__uninitialized_copy_a<std::move_iterator<Aws::S3::Model::Tag*>,Aws::S3::Model::Tag*,Aws::S3::Model::Tag>
+// 地址：0x2ef712
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Heritage AFTER dead removal. Example location: r0 : 0x002ef726 */
+/* WARNING: Restarted to delay deadcode elimination for space: register */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* Aws::S3::Model::Tag* std::__uninitialized_copy_a<std::move_iterator<Aws::S3::Model::Tag*>,
+   Aws::S3::Model::Tag*, Aws::S3::Model::Tag>(std::move_iterator<Aws::S3::Model::Tag*>,
+   std::move_iterator<Aws::S3::Model::Tag*>, Aws::S3::Model::Tag*,
+   std::allocator<Aws::S3::Model::Tag>&) */
+
+Tag * std::
+      __uninitialized_copy_a<std::move_iterator<Aws::S3::Model::Tag*>,Aws::S3::Model::Tag*,Aws::S3::Model::Tag>
+                (undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  Tag *pTVar1;
+
+  pTVar1 = uninitialized_copy<std::move_iterator<Aws::S3::Model::Tag*>,Aws::S3::Model::Tag*>
+                     (param_1,param_2,param_3);
+  return pTVar1;
+}

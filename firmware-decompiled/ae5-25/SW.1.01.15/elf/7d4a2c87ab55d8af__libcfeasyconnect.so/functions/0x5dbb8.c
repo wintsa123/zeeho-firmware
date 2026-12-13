@@ -1,0 +1,59 @@
+// 功能：功能未能确认；可见对 QGraphicsItem::isVisible、QGraphicsItem::show 的调用。
+// 名称：viewShowDiatanceLight
+// 地址：0x5dbb8
+// 组件：libcfeasyconnect.so
+// 反编译器：Ghidra 12.2
+
+/* BaseTheme::viewShowDiatanceLight() */
+
+void __thiscall BaseTheme::viewShowDiatanceLight(BaseTheme *this)
+
+{
+  int iVar1;
+  QDebug *pQVar2;
+  QDebug aQStack_4c [4];
+  QDateTime aQStack_48 [4];
+  QDebug aQStack_44 [4];
+  QDebug aQStack_40 [4];
+  QString aQStack_3c [4];
+  undefined4 local_38;
+  undefined4 uStack_34;
+  char *local_30;
+  char *local_2c;
+  char *local_28;
+
+  if (*(int *)(this + 0x34) != 0) {
+    DAT_000d070c = 1;
+    iVar1 = QGraphicsItem::isVisible();
+    if (iVar1 == 0) {
+      QGraphicsItem::show((QGraphicsItem *)(*(int *)(this + 0x34) + 8));
+    }
+    iVar1 = *(int *)(this + 0x34);
+    QString::QString(aQStack_3c,&DAT_00087d6a);
+    QPixmap::QPixmap((QPixmap *)&local_38,aQStack_3c,0);
+    QGraphicsPixmapItem::setPixmap((QPixmap *)(iVar1 + 8));
+    QPixmap::~QPixmap((QPixmap *)&local_38);
+    QString::~QString(aQStack_3c);
+    local_38 = 1;
+    uStack_34 = 0x1bb;
+    local_30 = "../../../baseview/basetheme.cpp";
+    local_2c = "virtual void BaseTheme::viewShowDiatanceLight()";
+    local_28 = "default";
+    QMessageLogger::debug();
+    pQVar2 = (QDebug *)QDebug::operator<<(aQStack_4c,"[BaseTheme]");
+    QDebug::QDebug(aQStack_44,pQVar2);
+    QDateTime::currentDateTime();
+    operator<<(aQStack_40,aQStack_44,aQStack_48);
+    pQVar2 = (QDebug *)QDebug::operator<<(aQStack_40,"viewShowDiatanceLight");
+    pQVar2 = (QDebug *)QDebug::operator<<(pQVar2,0x1bb);
+    QString::QString(aQStack_3c,"===|viewShowDiatanceLight");
+    pQVar2 = (QDebug *)QDebug::operator<<(pQVar2,aQStack_3c);
+    QDebug::operator<<(pQVar2,endl);
+    QString::~QString(aQStack_3c);
+    QDebug::~QDebug(aQStack_40);
+    QDateTime::~QDateTime(aQStack_48);
+    QDebug::~QDebug(aQStack_44);
+    QDebug::~QDebug(aQStack_4c);
+  }
+  return;
+}

@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 __cxx11::string::reserve、__cxx11::string::_M_replace_aux 的调用。
+// 名称：operator+
+// 地址：0x23c804
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::__cxx11::string std::TEMPNAMEPLACEHOLDERVALUE(char, std::__cxx11::string const&) */
+
+string * std::operator+(char param_1,string *param_2)
+
+{
+  string *this;
+  undefined4 *in_r2;
+
+  this = (string *)(int)param_1;
+  *(string **)this = this + 8;
+  *(undefined4 *)(this + 4) = 0;
+  this[8] = (string)0x0;
+  __cxx11::string::reserve(this,in_r2[1] + 1);
+  __cxx11::string::_M_replace_aux(this,*(uint *)(this + 4),0,1,(char)param_2);
+  __cxx11::string::_M_append(this,(char *)*in_r2,in_r2[1]);
+  return this;
+}

@@ -1,0 +1,12 @@
+// 功能：功能未能确认。
+// 名称：FUN_00018df8
+// 地址：0x18df8
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+void FUN_00018df8(int param_1)
+
+{
+  *(int *)(param_1 + 0x20) = *(int *)(param_1 + 0x20) + 1;
+  return;
+}

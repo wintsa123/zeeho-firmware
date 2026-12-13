@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 CRYPTO_free 的调用。
+// 名称：EC_EX_DATA_free_data
+// 地址：0x1fe0e8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void EC_EX_DATA_free_data(int *param_1,int param_2,code *param_3,int param_4)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+
+  if (param_1 == (int *)0x0) {
+    return;
+  }
+  piVar2 = (int *)*param_1;
+  while( true ) {
+    piVar1 = piVar2;
+    if (piVar1 == (int *)0x0) {
+      return;
+    }
+    if (((piVar1[2] == param_2) && ((code *)piVar1[3] == param_3)) && (piVar1[4] == param_4)) break;
+    piVar2 = (int *)*piVar1;
+    param_1 = piVar1;
+  }
+  iVar3 = *piVar1;
+  (*param_3)(piVar1[1]);
+  CRYPTO_free((void *)*param_1);
+  *param_1 = iVar3;
+  return;
+}

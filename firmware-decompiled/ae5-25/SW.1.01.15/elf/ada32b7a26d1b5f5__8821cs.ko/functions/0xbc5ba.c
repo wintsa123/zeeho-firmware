@@ -1,0 +1,38 @@
+// 功能：功能未能确认；根据 *param_2 分派处理分支。
+// 名称：fast_edca_cfg_88xx
+// 地址：0xbc5ba
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 fast_edca_cfg_88xx(int param_1,undefined4 *param_2)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  iVar2 = *(int *)(param_1 + 0x128);
+  (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+            (*(undefined4 *)(param_1 + 0x120),0,3,"[TRACE]%s ===>\n","fast_edca_cfg_88xx");
+  switch(*param_2) {
+  case 0:
+    uVar3 = 0x1448;
+    break;
+  case 1:
+    uVar3 = 0x144a;
+    break;
+  case 2:
+    uVar3 = 0x144c;
+    break;
+  case 3:
+    uVar3 = 0x144e;
+    break;
+  default:
+    return 0x50;
+  }
+  uVar1 = (**(code **)(iVar2 + 0xd0))(param_1,uVar3);
+  (**(code **)(iVar2 + 0xd4))(param_1,uVar3,CONCAT11(*(undefined1 *)(param_2 + 1),uVar1));
+  (**(code **)(*(int *)(param_1 + 300) + 0x6c))
+            (*(undefined4 *)(param_1 + 0x120),0,3,"[TRACE]%s <===\n","fast_edca_cfg_88xx");
+  return 0;
+}

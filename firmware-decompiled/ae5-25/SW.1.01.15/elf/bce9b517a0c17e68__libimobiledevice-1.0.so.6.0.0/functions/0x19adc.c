@@ -1,0 +1,13 @@
+// 功能：将调用转交给 FUN_00019418。
+// 名称：lockdownd_pair_with_options
+// 地址：0x19adc
+// 组件：libimobiledevice-1.0.so.6.0.0
+// 反编译器：Ghidra 12.2
+
+void lockdownd_pair_with_options
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  FUN_00019418(param_1,param_2,"Pair",param_3,param_4);
+  return;
+}

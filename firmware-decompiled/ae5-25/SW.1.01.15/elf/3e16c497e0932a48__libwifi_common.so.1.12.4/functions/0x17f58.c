@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 WMSItemCommon::WMSItemCommon、android::RefBase::incStrong 的调用。
+// 名称：create
+// 地址：0x17f58
+// 组件：libwifi_common.so.1.12.4
+// 反编译器：Ghidra 12.2
+
+/* network::WMServiceItemFactory::create(int) */
+
+int network::WMServiceItemFactory::create(int param_1)
+
+{
+  WMSItemCommon *this;
+  WMSItemConfig *this_00;
+  int in_r2;
+  WMSItemCommon *local_14;
+
+  if (in_r2 == 2) {
+    this = operator_new(0x88);
+    WMSItemCommon::WMSItemCommon(this);
+    local_14 = this;
+    android::RefBase::incStrong(this + *(int *)(*(int *)this + -0xc));
+    android::sp<accessory::ServiceItem>::sp((sp<accessory::ServiceItem> *)param_1,(sp *)&local_14);
+  }
+  else {
+    if (in_r2 != 3) {
+      *(undefined4 *)param_1 = 0;
+      return param_1;
+    }
+    this_00 = operator_new(0x134);
+    WMSItemConfig::WMSItemConfig(this_00);
+    local_14 = (WMSItemCommon *)this_00;
+    android::RefBase::incStrong(this_00 + *(int *)(*(int *)this_00 + -0xc));
+    android::sp<accessory::ServiceItem>::sp((sp<accessory::ServiceItem> *)param_1,(sp *)&local_14);
+  }
+  android::sp<accessory::ServiceItem>::~sp((sp<accessory::ServiceItem> *)&local_14);
+  return param_1;
+}

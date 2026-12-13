@@ -1,0 +1,24 @@
+// 功能：调用 strlen 计算字符串长度。
+// 名称：operator+
+// 地址：0x1b216
+// 组件：networkmanager
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::__cxx11::string std::TEMPNAMEPLACEHOLDERVALUE(char const*, std::__cxx11::string const&) */
+
+char * std::operator+(char *param_1,string *param_2)
+
+{
+  strlen((char *)param_2);
+  *(char **)param_1 = param_1 + 8;
+  param_1[4] = '\0';
+  param_1[5] = '\0';
+  param_1[6] = '\0';
+  param_1[7] = '\0';
+  param_1[8] = '\0';
+  std::__cxx11::string::reserve((uint)param_1);
+  std::__cxx11::string::append(param_1,(uint)param_2);
+  std::__cxx11::string::append((string *)param_1);
+  return param_1;
+}

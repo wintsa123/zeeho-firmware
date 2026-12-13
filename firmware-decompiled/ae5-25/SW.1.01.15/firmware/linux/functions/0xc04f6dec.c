@@ -1,0 +1,91 @@
+// 功能：功能未能确认。
+// 名称：yaffs_do_endian_oh
+// 地址：0xc04f6dec
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void yaffs_do_endian_oh(int param_1,uint *param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+
+  if (*(int *)(param_1 + 0xf0) == 0) {
+    return;
+  }
+  uVar4 = *param_2;
+  uVar3 = param_2[1];
+  uVar1 = param_2[0x43];
+  uVar6 = param_2[0x45];
+  uVar5 = param_2[0x44];
+  uVar2 = param_2[0x46];
+  param_2[1] = uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 |
+               uVar3 >> 0x18;
+  uVar3 = param_2[0x47];
+  *param_2 = uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 |
+             uVar4 >> 0x18;
+  param_2[0x43] =
+       uVar1 << 0x18 | (uVar1 >> 8 & 0xff) << 0x10 | (uVar1 >> 0x10 & 0xff) << 8 | uVar1 >> 0x18;
+  uVar7 = param_2[0x48];
+  uVar4 = param_2[0x49];
+  param_2[0x44] =
+       uVar5 << 0x18 | (uVar5 >> 8 & 0xff) << 0x10 | (uVar5 >> 0x10 & 0xff) << 8 | uVar5 >> 0x18;
+  uVar5 = param_2[0x4a];
+  param_2[0x45] =
+       uVar6 << 0x18 | (uVar6 >> 8 & 0xff) << 0x10 | (uVar6 >> 0x10 & 0xff) << 8 | uVar6 >> 0x18;
+  param_2[0x46] =
+       uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 | uVar2 >> 0x18;
+  uVar6 = param_2[0x73];
+  uVar1 = param_2[0x74];
+  param_2[0x47] =
+       uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 | uVar3 >> 0x18;
+  param_2[0x48] =
+       uVar7 << 0x18 | (uVar7 >> 8 & 0xff) << 0x10 | (uVar7 >> 0x10 & 0xff) << 8 | uVar7 >> 0x18;
+  uVar7 = param_2[0x75];
+  uVar2 = param_2[0x76];
+  param_2[0x49] =
+       uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 | uVar4 >> 0x18;
+  uVar3 = param_2[0x77];
+  param_2[0x4a] =
+       uVar5 << 0x18 | (uVar5 >> 8 & 0xff) << 0x10 | (uVar5 >> 0x10 & 0xff) << 8 | uVar5 >> 0x18;
+  uVar4 = param_2[0x78];
+  param_2[0x74] =
+       uVar1 << 0x18 | (uVar1 >> 8 & 0xff) << 0x10 | (uVar1 >> 0x10 & 0xff) << 8 | uVar1 >> 0x18;
+  param_2[0x75] =
+       uVar7 << 0x18 | (uVar7 >> 8 & 0xff) << 0x10 | (uVar7 >> 0x10 & 0xff) << 8 | uVar7 >> 0x18;
+  param_2[0x76] =
+       uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 | uVar2 >> 0x18;
+  param_2[0x77] =
+       uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 | uVar3 >> 0x18;
+  param_2[0x73] =
+       uVar6 << 0x18 | (uVar6 >> 8 & 0xff) << 0x10 | (uVar6 >> 0x10 & 0xff) << 8 | uVar6 >> 0x18;
+  param_2[0x78] =
+       uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 | uVar4 >> 0x18;
+  uVar2 = param_2[0x79];
+  uVar3 = param_2[0x7a];
+  uVar5 = param_2[0x7b];
+  uVar4 = param_2[0x7c];
+  uVar1 = param_2[0x7d];
+  param_2[0x79] =
+       uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 | uVar2 >> 0x18;
+  uVar2 = param_2[0x7e];
+  param_2[0x7a] =
+       uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 | uVar3 >> 0x18;
+  uVar3 = param_2[0x7f];
+  param_2[0x7b] =
+       uVar5 << 0x18 | (uVar5 >> 8 & 0xff) << 0x10 | (uVar5 >> 0x10 & 0xff) << 8 | uVar5 >> 0x18;
+  param_2[0x7c] =
+       uVar4 << 0x18 | (uVar4 >> 8 & 0xff) << 0x10 | (uVar4 >> 0x10 & 0xff) << 8 | uVar4 >> 0x18;
+  param_2[0x7d] =
+       uVar1 << 0x18 | (uVar1 >> 8 & 0xff) << 0x10 | (uVar1 >> 0x10 & 0xff) << 8 | uVar1 >> 0x18;
+  param_2[0x7e] =
+       uVar2 << 0x18 | (uVar2 >> 8 & 0xff) << 0x10 | (uVar2 >> 0x10 & 0xff) << 8 | uVar2 >> 0x18;
+  param_2[0x7f] =
+       uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 | uVar3 >> 0x18;
+  return;
+}

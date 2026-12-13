@@ -1,0 +1,22 @@
+// 功能：功能未能确认。
+// 名称：X509_EXTENSION_get_critical
+// 地址：0x1e6a5c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int X509_EXTENSION_get_critical(X509_EXTENSION *ex)
+
+{
+  int iVar1;
+
+  iVar1 = 0;
+  if (ex != (X509_EXTENSION *)0x0) {
+    if (ex->critical < 1) {
+      iVar1 = 0;
+    }
+    else {
+      iVar1 = 1;
+    }
+  }
+  return iVar1;
+}

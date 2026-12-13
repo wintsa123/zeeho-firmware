@@ -1,0 +1,15 @@
+// 功能：将调用转交给 _M_replace_aux。
+// 名称：replace
+// 地址：0x2887f0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::string::replace(__gnu_cxx::__normal_iterator<char*, std::string >,
+   __gnu_cxx::__normal_iterator<char*, std::string >, unsigned int, char) */
+
+void std::string::replace(string *param_1,int param_2,int param_3,uint param_4,char param_5)
+
+{
+  _M_replace_aux(param_1,param_2 - *(int *)param_1,param_3 - param_2,param_4,param_5);
+  return;
+}

@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 名称：FUN_0044c3b4
+// 地址：0x44c3b4
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+int * FUN_0044c3b4(int param_1,int param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+
+  if ((param_1 == 0) || (param_2 == 0)) {
+    FUN_0044a998(0x22);
+    piVar2 = (int *)0x0;
+  }
+  else {
+    piVar2 = (int *)aws_mem_calloc(param_2,1,0x24);
+    if (piVar2 == (int *)0x0) {
+      piVar2 = (int *)0x0;
+    }
+    else {
+      *piVar2 = param_2;
+      piVar2[7] = (int)piVar2;
+      aws_ref_count_init(piVar2 + 4,piVar2 + 4,0x44c37f);
+      piVar2[8] = (int)&PTR_FUN_0044c2a4_1_00673860;
+      iVar1 = aws_http_proxy_strategy_acquire(param_1);
+      piVar2[1] = iVar1;
+      piVar2 = piVar2 + 4;
+    }
+  }
+  return piVar2;
+}

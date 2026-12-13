@@ -1,0 +1,94 @@
+// 功能：功能未能确认；根据 *(undefined1 *)(uVar1 + param_1 + 0x4c) 分派处理分支。
+// 名称：FUN_0001da1c
+// 地址：0x1da1c
+// 组件：libexpat.so.1.6.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0001da1c(int param_1,int param_2,byte *param_3,undefined4 *param_4)
+
+{
+  uint uVar1;
+  byte bVar2;
+  byte *pbVar3;
+  byte *pbVar4;
+
+  pbVar3 = (byte *)(param_2 + 2);
+  if (pbVar3 == param_3) {
+    return 0xffffffff;
+  }
+  bVar2 = *(byte *)(param_2 + 3);
+  uVar1 = (uint)*(byte *)(param_2 + 2);
+LAB_0001da28:
+  pbVar4 = pbVar3;
+  if (bVar2 != 0) goto LAB_0001da68;
+LAB_0001da2a:
+  pbVar3 = pbVar4;
+  switch(*(undefined1 *)(uVar1 + param_1 + 0x4c)) {
+  case 0:
+  case 1:
+  case 8:
+switchD_0001da34_caseD_0:
+    *param_4 = pbVar3;
+    return 0;
+  case 5:
+    if ((int)param_3 - (int)pbVar4 < 2) {
+      return 0xfffffffe;
+    }
+  default:
+switchD_0001da34_caseD_2:
+    do {
+      pbVar3 = pbVar4 + 2;
+LAB_0001da5c:
+      while( true ) {
+        if (param_3 == pbVar3) {
+          return 0xffffffff;
+        }
+        bVar2 = pbVar3[1];
+        uVar1 = (uint)*pbVar3;
+        pbVar4 = pbVar3;
+        if (bVar2 == 0) goto LAB_0001da2a;
+LAB_0001da68:
+        pbVar4 = pbVar3;
+        if (0xdf < bVar2) break;
+        if (0xdb < bVar2) goto switchD_0001da34_caseD_0;
+        if (3 < (byte)(bVar2 + 0x28)) goto switchD_0001da34_caseD_2;
+switchD_0001da34_caseD_7:
+        if ((int)param_3 - (int)pbVar3 < 4) {
+          return 0xfffffffe;
+        }
+        pbVar3 = pbVar3 + 4;
+      }
+      if ((bVar2 == 0xff) && (uVar1 - 0xfe < 2)) goto switchD_0001da34_caseD_0;
+    } while( true );
+  case 6:
+    if ((int)param_3 - (int)pbVar4 < 3) {
+      return 0xfffffffe;
+    }
+    pbVar3 = pbVar4 + 3;
+    goto LAB_0001da5c;
+  case 7:
+    goto switchD_0001da34_caseD_7;
+  case 0x1b:
+    break;
+  }
+  pbVar3 = pbVar4 + 2;
+  if (param_3 == pbVar3) {
+    return 0xffffffff;
+  }
+  bVar2 = pbVar4[3];
+  uVar1 = (uint)pbVar4[2];
+  if (bVar2 != 0) goto LAB_0001da28;
+  if (uVar1 == 0x2d) {
+    if (param_3 == pbVar4 + 4) {
+      return 0xffffffff;
+    }
+    if ((pbVar4[5] == 0) && (pbVar4[4] == 0x3e)) {
+      *param_4 = pbVar4 + 6;
+      return 0xd;
+    }
+    *param_4 = pbVar4 + 4;
+    return 0;
+  }
+  pbVar4 = pbVar3;
+  goto LAB_0001da2a;
+}

@@ -1,0 +1,44 @@
+// 功能：功能未能确认；可见对 dfb_rectangle_intersect、direct_messages_derror 的调用。
+// 名称：dfb_surface_pool_read
+// 地址：0x5be28
+// 组件：libdirectfb-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+int dfb_surface_pool_read(int param_1,int param_2,undefined4 param_3,undefined4 param_4,int param_5)
+
+{
+  code *pcVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 local_38;
+  undefined4 uStack_34;
+  undefined4 local_30;
+  undefined4 uStack_2c;
+
+  iVar3 = *(int *)(param_1 + 0x20);
+  iVar2 = *(int *)(&DAT_000c0cf8 + iVar3 * 4);
+  pcVar1 = *(code **)(iVar2 + 0x30);
+  if (pcVar1 == (code *)0x0) {
+    return 0x192fa3ad;
+  }
+  local_38 = 0;
+  uStack_34 = 0;
+  local_30 = *(undefined4 *)(*(int *)(param_2 + 0xc4) + 0xd0);
+  uStack_2c = *(undefined4 *)(*(int *)(param_2 + 0xc4) + 0xd4);
+  if (param_5 != 0) {
+    iVar3 = dfb_rectangle_intersect(&local_38);
+    if (iVar3 == 0) {
+      return 0x192fa3b0;
+    }
+    pcVar1 = *(code **)(iVar2 + 0x30);
+    iVar3 = *(int *)(param_1 + 0x20);
+  }
+  iVar2 = (*pcVar1)(param_1,*(undefined4 *)(param_1 + 0xcc),
+                    *(undefined4 *)(&DAT_000c0cb8 + iVar3 * 4),param_2,
+                    *(undefined4 *)(param_2 + 0xcc),param_3,param_4,&local_38);
+  if ((iVar2 == 0) || (*direct_config << 0x1c < 0)) {
+    return iVar2;
+  }
+  direct_messages_derror(iVar2,"Core/SurfacePool: Could not read from allocation!\n");
+  return iVar2;
+}

@@ -1,0 +1,984 @@
+{
+  "target_sha256": "6cb99927476098232644b75df666cdf4860a03adf83b114ac4f211e349872292",
+  "input_sha256": "6cb99927476098232644b75df666cdf4860a03adf83b114ac4f211e349872292",
+  "component": "libvolume_client.so.2.4.1",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 97,
+    "external": 40,
+    "entries": 137,
+    "functions": 97,
+    "unconfirmed": 4,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "b99cf161c8eae07d57ea622bc99c099fe77100824d01a655734e3b4847d5ccd2",
+  "functions": [
+    {
+      "address": "0x12564",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x12564.c",
+      "sha256": "7f590f0bba9ff17cb2c2a8130694387e3e1811c2318fb7deb79f7598ea1eba26",
+      "status": "written"
+    },
+    {
+      "address": "0x12584",
+      "name": "incStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+      "relative_path": "functions/0x12584.c",
+      "sha256": "51769df64f9c28892b299eb07cc92230039dfa3e7ebd4e58b215dd9ca79a60a6",
+      "status": "written"
+    },
+    {
+      "address": "0x12590",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<volume::IVolumeManager>::~sp",
+      "relative_path": "functions/0x12590.c",
+      "sha256": "ab98d165ee81faec0106dcf4ddec0ac71ad4149ca71363c5e7f96064a5ab7945",
+      "status": "written"
+    },
+    {
+      "address": "0x1259c",
+      "name": "operator=",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<volume::VolumeManagerNotifierProxy>::operator=",
+      "relative_path": "functions/0x1259c.c",
+      "sha256": "d4a513b857aee1a3c8301aa59e247791b36b14d1cb44944ba58a2db66f70236f",
+      "status": "written"
+    },
+    {
+      "address": "0x125a8",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IBinder>::~sp",
+      "relative_path": "functions/0x125a8.c",
+      "sha256": "3b181cc99a8e82dd4b5e23899620cea95943f628cdda66dbb75f366327576b14",
+      "status": "written"
+    },
+    {
+      "address": "0x125b4",
+      "name": "wp<volume::VolumeManagerDeathNotifier>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::wp<android::IBinder::DeathRecipient>::wp<volume::VolumeManagerDeathNotifier>",
+      "relative_path": "functions/0x125b4.c",
+      "sha256": "d129e16b63c8b5a43b6ae9b4be419b92b6037dcae7bb5d21dd0f80cf87dbfd9b",
+      "status": "written"
+    },
+    {
+      "address": "0x125c0",
+      "name": "createWeak",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::createWeak",
+      "relative_path": "functions/0x125c0.c",
+      "sha256": "47e39e7cca7c9a8385bae123b295c410298200dc81446960cb693d80ee0c7bed",
+      "status": "written"
+    },
+    {
+      "address": "0x125cc",
+      "name": "setProcessName",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::setProcessName",
+      "relative_path": "functions/0x125cc.c",
+      "sha256": "63ecb91adcffc2f2669ad7298a83605ab275cd99c0a359f951711f1d8253a729",
+      "status": "written"
+    },
+    {
+      "address": "0x125e4",
+      "name": "BnVolumeManagerNotifier",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::volume::BnVolumeManagerNotifier::BnVolumeManagerNotifier",
+      "relative_path": "functions/0x125e4.c",
+      "sha256": "90a3464c31a96553d7c8bd8ff5020993061463eba2139711abe670ea4c619da9",
+      "status": "written"
+    },
+    {
+      "address": "0x125f0",
+      "name": "~VolumeManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "volume::VolumeManager::~VolumeManager",
+      "relative_path": "functions/0x125f0.c",
+      "sha256": "f8c9ad1ee08f7bee171282c9342e2fae5b9b4cdaa3676b5f4cea9f3d3fb23f18",
+      "status": "written"
+    },
+    {
+      "address": "0x125fc",
+      "name": "defaultServiceManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::defaultServiceManager",
+      "relative_path": "functions/0x125fc.c",
+      "sha256": "f93c1ef5a8f4caf7fac23a2d1d6319721681fffce89a76473b6f211efae86528",
+      "status": "written"
+    },
+    {
+      "address": "0x12608",
+      "name": "__assert_fail",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__assert_fail",
+      "relative_path": "functions/0x12608.c",
+      "sha256": "bd25a618e8ad0ed8bc7848ace47da352212e5850e6b514bab5349161e9331f7e",
+      "status": "written"
+    },
+    {
+      "address": "0x12614",
+      "name": "asInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::volume::IVolumeManager::asInterface",
+      "relative_path": "functions/0x12614.c",
+      "sha256": "c1361afec363b2d006949becdfe5d326c3b292edcb305a0f82d05b3a7aca84dc",
+      "status": "written"
+    },
+    {
+      "address": "0x12620",
+      "name": "VolumeManagerNotifierProxy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::volume::VolumeManagerNotifierProxy::VolumeManagerNotifierProxy",
+      "relative_path": "functions/0x12620.c",
+      "sha256": "3e6fbad655f1b9c725502ea4a490acff676fcc73ac22f8828e7b89477d12e452",
+      "status": "written"
+    },
+    {
+      "address": "0x1262c",
+      "name": "usleep",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usleep",
+      "relative_path": "functions/0x1262c.c",
+      "sha256": "9bcc0f4d2c1de115d329d01c6f6a5879d3c7f70b2966dc8348810eacff2e7064",
+      "status": "written"
+    },
+    {
+      "address": "0x1263c",
+      "name": "__aeabi_atexit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+      "relative_path": "functions/0x1263c.c",
+      "sha256": "6105fab79f94fa0339954615c7b890ab03b7fbf30d1578d630a2ee775bf9ba98",
+      "status": "written"
+    },
+    {
+      "address": "0x12648",
+      "name": "~VolumeManagerDeathNotifier",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier",
+      "relative_path": "functions/0x12648.c",
+      "sha256": "b0a1c2459ec367448f8893e71a143896c8b7d9f6784208ff7c0c1e1c7159a4c7",
+      "status": "written"
+    },
+    {
+      "address": "0x12654",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x12654.c",
+      "sha256": "79a7779850d7f0b32e6fd6b8de3419eaa2c8274994034a86b2b180ddaca1ad16",
+      "status": "written"
+    },
+    {
+      "address": "0x12660",
+      "name": "startThreadPool",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::startThreadPool",
+      "relative_path": "functions/0x12660.c",
+      "sha256": "a9007a88d05269a2a4d20013100986570f43c855d863e5229e4de3e5dc5044ce",
+      "status": "written"
+    },
+    {
+      "address": "0x1266c",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x1266c.c",
+      "sha256": "3bc31e7832e807b7cbe9e0b243ac885b65c3ce690b7b72c8f6d18c5ab5b2f108",
+      "status": "written"
+    },
+    {
+      "address": "0x12678",
+      "name": "pthread_mutex_unlock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+      "relative_path": "functions/0x12678.c",
+      "sha256": "2cb3cf49d7601144457cfe884ae06dc5674f5edd94628351636f7346318c6887",
+      "status": "written"
+    },
+    {
+      "address": "0x12684",
+      "name": "~String16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String16::~String16",
+      "relative_path": "functions/0x12684.c",
+      "sha256": "6ca9392e989f71283e08172f9736a089ec8bb62560321900ac123abb68bfbec1",
+      "status": "written"
+    },
+    {
+      "address": "0x12690",
+      "name": "pthread_mutex_lock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+      "relative_path": "functions/0x12690.c",
+      "sha256": "8d8525bd9a6c4d193f3743a8299ce2f45c439cc1a23c9dfccc77df9972560cce",
+      "status": "written"
+    },
+    {
+      "address": "0x1269c",
+      "name": "decStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+      "relative_path": "functions/0x1269c.c",
+      "sha256": "b5259a761d3c5dd09eb488c008a6ae877b9132af5c58bb1d1bf16451def84fd0",
+      "status": "written"
+    },
+    {
+      "address": "0x126a8",
+      "name": "String16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String16::String16",
+      "relative_path": "functions/0x126a8.c",
+      "sha256": "5eb060e1137a6b463c7b7d330da3a1372d7e6e741f5acb300972cf60e71c89f3",
+      "status": "written"
+    },
+    {
+      "address": "0x126b4",
+      "name": "wp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::wp<volume::VolumeManagerNotifierItf>::wp",
+      "relative_path": "functions/0x126b4.c",
+      "sha256": "a84e9f48eda80833a8bcc4f001ce3a9f5fe253218ea7c9c3b039b68c093113c0",
+      "status": "written"
+    },
+    {
+      "address": "0x126c0",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x126c0.c",
+      "sha256": "0bb04a5cdbc9aea01e32205e675aeddc2af0a5b440943622ddb08f0d6bfc022c",
+      "status": "written"
+    },
+    {
+      "address": "0x126cc",
+      "name": "pthread_mutex_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+      "relative_path": "functions/0x126cc.c",
+      "sha256": "b4a1c96677e917af64b12a52459d0b27c8dd622c04dde89c38c7d0cfe13a9cb9",
+      "status": "written"
+    },
+    {
+      "address": "0x126d8",
+      "name": "pthread_mutex_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+      "relative_path": "functions/0x126d8.c",
+      "sha256": "daef380ea224babc8dc30dcd836a7b7905f4de937387372aacd1399a3a645007",
+      "status": "written"
+    },
+    {
+      "address": "0x126e4",
+      "name": "asBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::IInterface::asBinder",
+      "relative_path": "functions/0x126e4.c",
+      "sha256": "4832267f9575e7cc884f9332959d50825f37e08755d075bde818c49891f00431",
+      "status": "written"
+    },
+    {
+      "address": "0x126f0",
+      "name": "~RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::~RefBase",
+      "relative_path": "functions/0x126f0.c",
+      "sha256": "d289fed39340fd5411f55c9834144f9182e6354f12070e568f01cc95a4825700",
+      "status": "written"
+    },
+    {
+      "address": "0x126fc",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IBinder::DeathRecipient>::~sp",
+      "relative_path": "functions/0x126fc.c",
+      "sha256": "43b3d553aa5c1fd5ef8f95526d92f5fc058d6d5cfa21ae4983d7b12efc52d880",
+      "status": "written"
+    },
+    {
+      "address": "0x12708",
+      "name": "RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+      "relative_path": "functions/0x12708.c",
+      "sha256": "56293fb0d543f4bc8ac71a0d139829a60435d72e15bdaa1616211c957253dc39",
+      "status": "written"
+    },
+    {
+      "address": "0x12714",
+      "name": "~wp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::wp<volume::VolumeManagerNotifierItf>::~wp",
+      "relative_path": "functions/0x12714.c",
+      "sha256": "a554c3f2ae9793a618cc4d8c277844d3af0bd292fd54e66ca37ca11a1347b2d8",
+      "status": "written"
+    },
+    {
+      "address": "0x12720",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x12720.c",
+      "sha256": "f214bda9c1c1a950d2a02b006b1dad571d342a5820f08264945ceaca06c638ba",
+      "status": "written"
+    },
+    {
+      "address": "0x1272c",
+      "name": "decWeak",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::weakref_type::decWeak",
+      "relative_path": "functions/0x1272c.c",
+      "sha256": "a00ea4fbc2f4c488e5d0a7403ee1d3227b76f44609e58fcde9d493adc4bcee41",
+      "status": "written"
+    },
+    {
+      "address": "0x12738",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<volume::VolumeManagerNotifierItf>::~sp",
+      "relative_path": "functions/0x12738.c",
+      "sha256": "3ea4a6b2a99c25531109e3b5d0e716bfd89c504ba88178f956e882254c4bba3c",
+      "status": "written"
+    },
+    {
+      "address": "0x12744",
+      "name": "self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::self",
+      "relative_path": "functions/0x12744.c",
+      "sha256": "a31644df6719ee64ca19f35d7f90b0c0db8180bfc2792d90e2cf8d67a67efbfc",
+      "status": "written"
+    },
+    {
+      "address": "0x12750",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IServiceManager>::~sp",
+      "relative_path": "functions/0x12750.c",
+      "sha256": "ea8ad097700440e4017f52cfd849a9e16f629025741eccdf12aa319294cb0e52",
+      "status": "written"
+    },
+    {
+      "address": "0x1275c",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x1275c.c",
+      "sha256": "f4c932a6f71f18cf599d5de7d3294b6a8ffa2ef21d66223db1e6703e4fcbfe9f",
+      "status": "written"
+    },
+    {
+      "address": "0x12768",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x12768.c",
+      "sha256": "a4b9c8a326432a0c70dfaa8f709b347fe76f18de115d0292f215d5f1cd24a9b4",
+      "status": "written"
+    },
+    {
+      "address": "0x12774",
+      "name": "exit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::exit",
+      "relative_path": "functions/0x12774.c",
+      "sha256": "8a12b44c18fafc19975e8cbed7f9ca320fa99297bc98e4a105f6d508b1368a41",
+      "status": "written"
+    },
+    {
+      "address": "0x12780",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x12780.c",
+      "sha256": "2425b766a88795591f5895cc38899e23b635c07aaeaf804c88b90789fd7d6758",
+      "status": "written"
+    },
+    {
+      "address": "0x1278c",
+      "name": "VolumeManagerDeathNotifier",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "volume::VolumeManagerDeathNotifier::VolumeManagerDeathNotifier",
+      "relative_path": "functions/0x1278c.c",
+      "sha256": "69c31148fb4102e264cd150a063ceac8ea777945d2d872c6a4b66da374ec8248",
+      "status": "written"
+    },
+    {
+      "address": "0x12798",
+      "name": "entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12798.c",
+      "sha256": "5e0d44855a122f76855dca5469969626a8b719d10cc91ed9925acdf2c7233fac",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12848",
+      "name": "FUN_00012848",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x12848.c",
+      "sha256": "643177bb1a016c1efb5cfc7989354c9466779291d9c2db77b8e8028669954d31",
+      "status": "written"
+    },
+    {
+      "address": "0x1286c",
+      "name": "FUN_0001286c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1286c.c",
+      "sha256": "1e8ba5f49d5b307179a27f3a57789c42252c802ba497777752527ddeb7199369",
+      "status": "written"
+    },
+    {
+      "address": "0x12898",
+      "name": "FUN_00012898",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12898.c",
+      "sha256": "31ffe8e7c4fa81f86f39caaf10547b50d03d39ad689e78620c94e1767dcee721",
+      "status": "written"
+    },
+    {
+      "address": "0x128cc",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x128cc.c",
+      "sha256": "e90a742ec19bfa00988d1e965cf8499e374963ab1dd0e9e4cf1a2efb6ce488d4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1290c",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1290c.c",
+      "sha256": "d8e5257b2d1f60ab895fe1dd8f60110a2f95f3805073fd78b5fed73fe0c0429f",
+      "status": "written"
+    },
+    {
+      "address": "0x12910",
+      "name": "startup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::startup",
+      "relative_path": "functions/0x12910.c",
+      "sha256": "456a0ca52f42b958206a110c16a762cc76ec80b65035301f50255cbd0d47cb29",
+      "status": "written"
+    },
+    {
+      "address": "0x12920",
+      "name": "startup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::startup",
+      "relative_path": "functions/0x12920.c",
+      "sha256": "9132a74ca3c4528ccc5651b185552ba1dfbb1581885728a85515a3d2be51668c",
+      "status": "written"
+    },
+    {
+      "address": "0x12934",
+      "name": "shutdown",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::shutdown",
+      "relative_path": "functions/0x12934.c",
+      "sha256": "9595e207cd13dae49db7fbf38ce38eefe6a4fe821e68c05bacbf02737e996d06",
+      "status": "written"
+    },
+    {
+      "address": "0x12944",
+      "name": "shutdown",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::shutdown",
+      "relative_path": "functions/0x12944.c",
+      "sha256": "f4463af6e73dbb1d0e806691260e7d2c23ebd8933c962559783e10055e6d28e5",
+      "status": "written"
+    },
+    {
+      "address": "0x12958",
+      "name": "getVolumeCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::getVolumeCount",
+      "relative_path": "functions/0x12958.c",
+      "sha256": "d8d4c47cb7059d7f46b11a7485dd73847160f7dbeb4d8f30c5bd55be63b56995",
+      "status": "written"
+    },
+    {
+      "address": "0x12968",
+      "name": "getVolumeCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::getVolumeCount",
+      "relative_path": "functions/0x12968.c",
+      "sha256": "b0adc36cdcf2e0aee80485e1750497eb7f6891696dc6735ae8dc67a5fef14255",
+      "status": "written"
+    },
+    {
+      "address": "0x1297c",
+      "name": "getVolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::getVolume",
+      "relative_path": "functions/0x1297c.c",
+      "sha256": "41b167c03a55e518a158a046473de5972891cb09d559bc63553a1358b810553e",
+      "status": "written"
+    },
+    {
+      "address": "0x12994",
+      "name": "getVolume",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::getVolume",
+      "relative_path": "functions/0x12994.c",
+      "sha256": "eab19cd47a6b8490516830ba0a68970a389c221df76e847c71be4493c0193d9e",
+      "status": "written"
+    },
+    {
+      "address": "0x129a8",
+      "name": "setConfigFile",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::setConfigFile",
+      "relative_path": "functions/0x129a8.c",
+      "sha256": "d31df9f10f5db44b18e62d16f75b5316a49a41f1f4869cc5b0f8ffc025784f64",
+      "status": "written"
+    },
+    {
+      "address": "0x129b8",
+      "name": "setConfigFile",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::setConfigFile",
+      "relative_path": "functions/0x129b8.c",
+      "sha256": "70a1acde903bb41a1628956191e8140509a0ed65de32b698b928d5659dd24522",
+      "status": "written"
+    },
+    {
+      "address": "0x129cc",
+      "name": "getServerVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::getServerVersion",
+      "relative_path": "functions/0x129cc.c",
+      "sha256": "57f67c5d57cf3ebe7e50d353b8b25f324d022f4d89b8ca8b895189b58f5f0482",
+      "status": "written"
+    },
+    {
+      "address": "0x129e4",
+      "name": "getServerVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::getServerVersion",
+      "relative_path": "functions/0x129e4.c",
+      "sha256": "af583e68eeaef468315db9bd4f4e7eb2c15bcc684137458a9a05b15cc9bc871b",
+      "status": "written"
+    },
+    {
+      "address": "0x129f6",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<volume::IVolumeManager>::~sp",
+      "relative_path": "functions/0x129f6.c",
+      "sha256": "4053ca7f09b164752674e8dbc395d1914f3e304c12d703045a5f758e29450539",
+      "status": "written"
+    },
+    {
+      "address": "0x12a10",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<volume::VolumeManagerDeathNotifier>::~sp",
+      "relative_path": "functions/0x12a10.c",
+      "sha256": "6198394136c039158b150b022a5dc0c1b599d91657eadcd9ebe92d96fc2c04d8",
+      "status": "written"
+    },
+    {
+      "address": "0x12a2a",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<volume::VolumeManagerNotifierProxy>::~sp",
+      "relative_path": "functions/0x12a2a.c",
+      "sha256": "eef3a8eb64f7d34caed344d40c448463e6733dca72e44d4ff1c802a64f8dc958",
+      "status": "written"
+    },
+    {
+      "address": "0x12a44",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<volume::IVolumeManagerNotifier>::~sp",
+      "relative_path": "functions/0x12a44.c",
+      "sha256": "65a84eec1bf643c545884317cde88e260a67ce3d65e6540f2040b2cd8e4528c1",
+      "status": "written"
+    },
+    {
+      "address": "0x12a60",
+      "name": "binderDied",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManagerDeathNotifier::binderDied",
+      "relative_path": "functions/0x12a60.c",
+      "sha256": "effbd4a3a1c1c82f230331cbc8358dade76547f91cda7d89bc34962ae203f621",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12a80",
+      "name": "~Mutex",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::Mutex::~Mutex",
+      "relative_path": "functions/0x12a80.c",
+      "sha256": "889c2aa0cf6a4742f412d1a077d5a1354c37957104a34eaf52f6d14b3fb2749d",
+      "status": "written"
+    },
+    {
+      "address": "0x12a8c",
+      "name": "VolumeManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManagerDeathNotifier::VolumeManagerDeathNotifier",
+      "relative_path": "functions/0x12a8c.c",
+      "sha256": "21d897d40775f92ae95ff4d227496eed5be8a9051073b2d84b68ed5f6d9b494f",
+      "status": "written"
+    },
+    {
+      "address": "0x12aa8",
+      "name": "VolumeManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManagerDeathNotifier::VolumeManagerDeathNotifier",
+      "relative_path": "functions/0x12aa8.c",
+      "sha256": "4492219932a500d7c1381c048ec65058d92acc0a91dde5053cf23f7bd5a66897",
+      "status": "written"
+    },
+    {
+      "address": "0x12ad0",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IBinder>::~sp",
+      "relative_path": "functions/0x12ad0.c",
+      "sha256": "7b30fb35bdc4919f3ef8ff686c3cb4c26bd3d74e1b65ee6ca506d4389a3907f5",
+      "status": "written"
+    },
+    {
+      "address": "0x12aea",
+      "name": "wp<volume::VolumeManagerDeathNotifier>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::wp<android::IBinder::DeathRecipient>::wp<volume::VolumeManagerDeathNotifier>",
+      "relative_path": "functions/0x12aea.c",
+      "sha256": "a72ffa10bc74bae23bc5f37e87ce2e16fbb3344de82f7184e861bb7d9d58f5c9",
+      "status": "written"
+    },
+    {
+      "address": "0x12bc4",
+      "name": "~VolumeManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier",
+      "relative_path": "functions/0x12bc4.c",
+      "sha256": "a18fdf3a8fec7ec455253b984a95f011a8f2a58a015dd7bf51102c29880ad437",
+      "status": "written"
+    },
+    {
+      "address": "0x12bcc",
+      "name": "~VolumeManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier",
+      "relative_path": "functions/0x12bcc.c",
+      "sha256": "46a69685d27ae242696b27e7b304e997001ed271acf23d1d0fa5c313cdca7ad0",
+      "status": "written"
+    },
+    {
+      "address": "0x12bd4",
+      "name": "~VolumeManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier",
+      "relative_path": "functions/0x12bd4.c",
+      "sha256": "67eb937eafc66d2cdade948c94d5a9506c961a1d6bb7f277397dfeb93fc275ac",
+      "status": "written"
+    },
+    {
+      "address": "0x12be4",
+      "name": "~VolumeManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier",
+      "relative_path": "functions/0x12be4.c",
+      "sha256": "2856ac734f23e8d0954ae71db34e69a3271f92dae8f444571f45897f9f536617",
+      "status": "written"
+    },
+    {
+      "address": "0x12bf8",
+      "name": "~VolumeManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier",
+      "relative_path": "functions/0x12bf8.c",
+      "sha256": "8a5afd24e6db03182c661b6adfd917f7551658ee2d111f2fd65d43a8d03a94ae",
+      "status": "written"
+    },
+    {
+      "address": "0x12c08",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IServiceManager>::~sp",
+      "relative_path": "functions/0x12c08.c",
+      "sha256": "2dacac53e170997e6314d6ac083157f607b5d594786a11800312425fc82a3894",
+      "status": "written"
+    },
+    {
+      "address": "0x12c22",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IBinder::DeathRecipient>::~sp",
+      "relative_path": "functions/0x12c22.c",
+      "sha256": "ddec5ad9fb2fc5cd71de8f6d07141d11b25737c8bb1456a2edc0b66470488f6d",
+      "status": "written"
+    },
+    {
+      "address": "0x12c3c",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x12c3c.c",
+      "sha256": "8e05e30dc3049d154fae50797b47d0044b4c5bbc7e3a253aa63e8988505ee33e",
+      "status": "written"
+    },
+    {
+      "address": "0x12c58",
+      "name": "FUN_00012c58",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12c58.c",
+      "sha256": "eb26ef049f5f6fb12a3e27cab0cefc3908afba9365b7a1aadff6ec51003f9e0b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12ee4",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<volume::VolumeManagerNotifierItf>::~sp",
+      "relative_path": "functions/0x12ee4.c",
+      "sha256": "6bbd9fd47ae2f1aac43a1a691e86a86ba19b9e956992c6d535df543fa59e37b4",
+      "status": "written"
+    },
+    {
+      "address": "0x12f00",
+      "name": "VolumeManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::VolumeManager",
+      "relative_path": "functions/0x12f00.c",
+      "sha256": "a747d1e9851fa7cc9863f4de8815099eb26c950bdeb97ea09f19d53386711547",
+      "status": "written"
+    },
+    {
+      "address": "0x12f90",
+      "name": "VolumeManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::VolumeManager",
+      "relative_path": "functions/0x12f90.c",
+      "sha256": "f980dd462c1dc7a295e236a63d6f027f4ae648a5a23b5879747966d52f18008f",
+      "status": "written"
+    },
+    {
+      "address": "0x12ffc",
+      "name": "wp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::wp<volume::VolumeManagerNotifierItf>::wp",
+      "relative_path": "functions/0x12ffc.c",
+      "sha256": "7ec14b281e45239d9199788cbecdf120f975c57ff8ae963391fe4dcc34107566",
+      "status": "written"
+    },
+    {
+      "address": "0x1301e",
+      "name": "~wp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::wp<volume::VolumeManagerNotifierItf>::~wp",
+      "relative_path": "functions/0x1301e.c",
+      "sha256": "94349ff8d66566e22e6978bd857cb2f047331dd620a6e6f5b417ae86c4d2c1d5",
+      "status": "written"
+    },
+    {
+      "address": "0x13032",
+      "name": "operator=",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<volume::VolumeManagerNotifierProxy>::operator=",
+      "relative_path": "functions/0x13032.c",
+      "sha256": "0fae730b6138378411daf57dbc6e540e32078fbbb8152e0b953e74905420147c",
+      "status": "written"
+    },
+    {
+      "address": "0x1319c",
+      "name": "~VolumeManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::~VolumeManager",
+      "relative_path": "functions/0x1319c.c",
+      "sha256": "b4b577e29928f3b766cb9d5838ff4bf7651e72f41d5e8073bcfab4b02f5db667",
+      "status": "written"
+    },
+    {
+      "address": "0x131a4",
+      "name": "~VolumeManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::~VolumeManager",
+      "relative_path": "functions/0x131a4.c",
+      "sha256": "bcee5032ea152b03d49710493a9bf95be171bef31cfc4c905a9eef45eb24a767",
+      "status": "written"
+    },
+    {
+      "address": "0x131ac",
+      "name": "~VolumeManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::~VolumeManager",
+      "relative_path": "functions/0x131ac.c",
+      "sha256": "62c2f3f9a2e6ed881a6f7c1ce862575aee174fcc8204d8cfb603e5b4cb2e5ba5",
+      "status": "written"
+    },
+    {
+      "address": "0x131be",
+      "name": "~VolumeManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::~VolumeManager",
+      "relative_path": "functions/0x131be.c",
+      "sha256": "d52e14d1ac3aece3c4d94299599772034567a629b8d69c31466f1102a9fe6830",
+      "status": "written"
+    },
+    {
+      "address": "0x131d0",
+      "name": "~VolumeManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::~VolumeManager",
+      "relative_path": "functions/0x131d0.c",
+      "sha256": "44ca3bc2eb30981b182ed27ad46df22990486e61f16ac09e3cf40aec485249c0",
+      "status": "written"
+    },
+    {
+      "address": "0x131e4",
+      "name": "~VolumeManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::~VolumeManager",
+      "relative_path": "functions/0x131e4.c",
+      "sha256": "3ea047eda41ea15fbe5e06ea3d7332d329cd9c619dacab2c477a4b745c8edc34",
+      "status": "written"
+    },
+    {
+      "address": "0x131f6",
+      "name": "~VolumeManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::~VolumeManager",
+      "relative_path": "functions/0x131f6.c",
+      "sha256": "dd1b96639bfb20cd69b88c29f28756b8dbff8db12a0b54e4e67edb64f7f4acf0",
+      "status": "written"
+    },
+    {
+      "address": "0x13208",
+      "name": "setNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::setNotifier",
+      "relative_path": "functions/0x13208.c",
+      "sha256": "608bfe46c79703f8164acf7d15b2afe2fed1b0a295d0b3b8ae4e550ed9c645e8",
+      "status": "written"
+    },
+    {
+      "address": "0x1335c",
+      "name": "setNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "volume::VolumeManager::setNotifier",
+      "relative_path": "functions/0x1335c.c",
+      "sha256": "7d4bfc4e2a9b80d462615ef746cf1173c1ad88dd34fd794d73201beb934be6d1",
+      "status": "written"
+    },
+    {
+      "address": "0x13370",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x13370.c",
+      "sha256": "3438898b967fd9ab5183c745e68eaaec656d9b02c1997fd1622ee5fd4bc905d1",
+      "status": "written"
+    }
+  ]
+}

@@ -1,0 +1,3539 @@
+[
+  {
+    "address": "0x37000",
+    "name": "btPhoneMgr_isCallProgressing",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_isCallProgressing",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37004",
+    "name": "btSrv_stopAutoConnection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_stopAutoConnection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37008",
+    "name": "BleGattMgr_regGattCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_regGattCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3700c",
+    "name": "incStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37010",
+    "name": "btSrv_getBondedDeviceByIndex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getBondedDeviceByIndex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37014",
+    "name": "btPhoneMgr_BTPhone_getIncomingCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getIncomingCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37018",
+    "name": "BleStopAdv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleStopAdv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3701c",
+    "name": "bleGattMgr_addPrimaryService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_addPrimaryService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37020",
+    "name": "bleGattMgr_addDescripService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_addDescripService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37024",
+    "name": "onTransact",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BnBlueTooth::onTransact",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37028",
+    "name": "btSrv_getLocalOobData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getLocalOobData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3702c",
+    "name": "btPhoneMgr_setSpkVol",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_setSpkVol",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37030",
+    "name": "btSrv_isBtOffToTurnON",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_isBtOffToTurnON",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37038",
+    "name": "btPhoneMgr_isHistoryDownloading",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_isHistoryDownloading",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3703c",
+    "name": "BTAudioMgr_listPlayerSettingValidValues",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_listPlayerSettingValidValues",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37040",
+    "name": "BTPhoneMgr_BTPhone_activateVoiceRecognition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_activateVoiceRecognition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37044",
+    "name": "bleInit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleInit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37048",
+    "name": "btHidMgr_regDesc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btHidMgr_regDesc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3704c",
+    "name": "BTAudioMgr_allowAudioIn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_allowAudioIn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37050",
+    "name": "abort",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::abort",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37054",
+    "name": "btHidMgr_unregDesc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btHidMgr_unregDesc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37058",
+    "name": "BleGattMgr_SetAdvertiseStart",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_SetAdvertiseStart",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3705c",
+    "name": "strzcmp16",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strzcmp16",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37060",
+    "name": "btHidMgr_regDesc_ex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btHidMgr_regDesc_ex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37064",
+    "name": "btSrvTest_setHop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_setHop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37068",
+    "name": "BTSrv_setBondedDevice",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_setBondedDevice",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3706c",
+    "name": "BTSrv_GetPhoneCurrentTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_GetPhoneCurrentTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37070",
+    "name": "btSrv_startDiscovery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_startDiscovery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37074",
+    "name": "BTPhoneMgr_BTPhone_hangupCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_hangupCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37078",
+    "name": "unregisterBTCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::unregisterBTCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3707c",
+    "name": "BTSrv_GattSetEventMask",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_GattSetEventMask",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37080",
+    "name": "BTAudioMgr_isDeviceAudioOccupied",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_isDeviceAudioOccupied",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37084",
+    "name": "BTPhoneMgr_BTPhone_holdCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_holdCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37088",
+    "name": "btPhoneMgr_getIncomingCallNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_getIncomingCallNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3708c",
+    "name": "BleSetParam",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleSetParam",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37090",
+    "name": "btSrv_setPairingConfirmation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setPairingConfirmation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37094",
+    "name": "btSrvTest_setTxPowerLeavel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_setTxPowerLeavel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37098",
+    "name": "BleGattMgr_Connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_Connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3709c",
+    "name": "btSrv_setDenyConnection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setDenyConnection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370a0",
+    "name": "btPhoneMgr_BTPhone_dial",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_dial",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370a4",
+    "name": "btSppMgr_sendData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSppMgr_sendData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370a8",
+    "name": "BTPhoneMgr_BTPhone_deactivateVoiceRecognition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_deactivateVoiceRecognition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370ac",
+    "name": "btPhoneMgr_BTPhone_getOutgoingCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getOutgoingCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370b0",
+    "name": "onFirstRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onFirstRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370b4",
+    "name": "btPhoneMgr_getIncomingCallPhone",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_getIncomingCallPhone",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370b8",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370bc",
+    "name": "btSrv_getState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370c0",
+    "name": "btAudioMgr_SendCmd_doSearchSong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doSearchSong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370c4",
+    "name": "btPhoneMgr_pbap_test_getPhoneBook",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_getPhoneBook",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370c8",
+    "name": "btSrv_isDiscovering",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_isDiscovering",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370cc",
+    "name": "btPhoneMgr_isMicMute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_isMicMute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370d0",
+    "name": "btRfcommMgr_connectReceiver",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_connectReceiver",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370d4",
+    "name": "queryLocalInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::queryLocalInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370d8",
+    "name": "BTPhoneMgr_getOutgoingCallNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_getOutgoingCallNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370dc",
+    "name": "BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370e0",
+    "name": "btSrv_regSdpRfcommUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_regSdpRfcommUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370e8",
+    "name": "btPhoneMgr_pbap_test_deinit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_deinit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370ec",
+    "name": "btSrv_enable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_enable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370f0",
+    "name": "btPhoneMgr_disallowHfpAudio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_disallowHfpAudio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370f4",
+    "name": "btSrv_getAutoConnConfig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getAutoConnConfig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370f8",
+    "name": "btSrvTest_micLoopback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_micLoopback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x370fc",
+    "name": "bleGattMgr_CancelDiscovery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_CancelDiscovery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37100",
+    "name": "BleGattMgr_CancelDiscovery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_CancelDiscovery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37104",
+    "name": "BTSrv_regSdpRfcommUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_regSdpRfcommUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37108",
+    "name": "BTPhoneMgr_BTPhone_acceptCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_acceptCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3710c",
+    "name": "btSrv_getRemoteDevice",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getRemoteDevice",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37110",
+    "name": "BleGattMgr_addDescripService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_addDescripService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37114",
+    "name": "bleStartAdvScanResponse",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleStartAdvScanResponse",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37118",
+    "name": "btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3711c",
+    "name": "btPhoneMgr_pbap_test_setFeature",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_setFeature",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37120",
+    "name": "btSrv_isA2dpInOn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_isA2dpInOn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37124",
+    "name": "BTPhoneMgr_BTPhone_toggleHandsfree",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_toggleHandsfree",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37128",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3712c",
+    "name": "BTPhoneMgr_allowHfpAudio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_allowHfpAudio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37130",
+    "name": "btSrv_setPairMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setPairMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37134",
+    "name": "btRfcommMgr_unregService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_unregService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37138",
+    "name": "BTSppMgr_sendData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSppMgr_sendData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3713c",
+    "name": "btSrv_disable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_disable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37140",
+    "name": "BTSrv_userReset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_userReset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37144",
+    "name": "BleGattMgr_getConnectionState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_getConnectionState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37148",
+    "name": "btAudioMgr_getAvrcpVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_getAvrcpVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3714c",
+    "name": "BTPhoneDataCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BTPhoneDataCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37150",
+    "name": "BTSrv_setDutMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_setDutMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37154",
+    "name": "btSrv_userReset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_userReset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37158",
+    "name": "BleGattMgr_SetEventMask",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_SetEventMask",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3715c",
+    "name": "BTHidMgr_regDesc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTHidMgr_regDesc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37160",
+    "name": "bleGattMgr_regGattUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_regGattUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37164",
+    "name": "getInterfaceDescriptor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::IBlueTooth::getInterfaceDescriptor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37168",
+    "name": "btPhoneMgr_setRingtone",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_setRingtone",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3716c",
+    "name": "btSrvTest_sendPackagedCmd",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_sendPackagedCmd",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37170",
+    "name": "btAudioMgr_SendCmd_setCurrentPlayer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_setCurrentPlayer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37174",
+    "name": "bleGattMgr_getConnectionState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_getConnectionState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37178",
+    "name": "btSrvTest_setTransMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_setTransMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3717c",
+    "name": "BTSrv_regBTServiceCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_regBTServiceCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37180",
+    "name": "BTAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37184",
+    "name": "postEventBTServiceCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::postEventBTServiceCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37188",
+    "name": "btAudioMgr_allowAudioIn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_allowAudioIn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3718c",
+    "name": "bleGattMgr_server_send_response",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_server_send_response",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37190",
+    "name": "btAudioMgr_listPlayerSettingValidValues",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_listPlayerSettingValidValues",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37194",
+    "name": "localBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::localBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37198",
+    "name": "BTAudioMgr_SendCmd_setAbsoluteVolume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_setAbsoluteVolume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3719c",
+    "name": "btPhoneMgr_BTPhone_hangupCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_hangupCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371a0",
+    "name": "BTAudioMgr_SendCmd_doFolderDown",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_doFolderDown",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371a4",
+    "name": "BleGattMgr_addPrimaryService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_addPrimaryService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371a8",
+    "name": "bleGattMgr_SetAdvertiseStop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_SetAdvertiseStop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371ac",
+    "name": "BTRfcommMgr_connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTRfcommMgr_connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371b0",
+    "name": "btRfcommMgr_disconnect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_disconnect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371b4",
+    "name": "BTAudioMgr_getAvrcpVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_getAvrcpVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371b8",
+    "name": "BTRfcommCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BTRfcommCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371bc",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371c4",
+    "name": "btSrv_setBondedDevice",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setBondedDevice",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371c8",
+    "name": "BTPhoneMgr_BTPhonebook_unregPhonebookCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhonebook_unregPhonebookCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371cc",
+    "name": "btPhoneMgr_setPlayRingtoneMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_setPlayRingtoneMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371d0",
+    "name": "btSrvTest_pcInit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_pcInit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371d4",
+    "name": "btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371d8",
+    "name": "btHidMgr_sendHidData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btHidMgr_sendHidData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371dc",
+    "name": "BTConnectionCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BTConnectionCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371e0",
+    "name": "findObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::findObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371e4",
+    "name": "bleDeinit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleDeinit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371e8",
+    "name": "btSrv_startAutoConnectionAddr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_startAutoConnectionAddr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371ec",
+    "name": "btSrv_setLocalUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setLocalUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371f0",
+    "name": "bleGattMgr_SetEventMask",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_SetEventMask",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371f4",
+    "name": "btSrv_GattDisconnect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_GattDisconnect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371f8",
+    "name": "btSrv_deinitBTService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_deinitBTService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x371fc",
+    "name": "detachObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::detachObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37200",
+    "name": "BTPhoneMgr_isHistoryDownloading",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_isHistoryDownloading",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37204",
+    "name": "remoteBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::remoteBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37208",
+    "name": "BTRfcommMgr_regRfcommCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTRfcommMgr_regRfcommCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3720c",
+    "name": "unlinkToDeath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::unlinkToDeath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37210",
+    "name": "btPhoneMgr_BTPhonebook_loadHistoryLogData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37214",
+    "name": "BTSrv_setPairMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_setPairMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37218",
+    "name": "btSrv_isRemoteDeviceAclConnected",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_isRemoteDeviceAclConnected",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3721c",
+    "name": "btSrv_getLocalPin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getLocalPin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37220",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37224",
+    "name": "pingBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::pingBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37228",
+    "name": "onTransact",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BnBlueTooth::onTransact",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3722c",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37230",
+    "name": "btSrv_GattaddAllService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_GattaddAllService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37234",
+    "name": "btRfcommMgr_connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37238",
+    "name": "bleGattMgr_addAllService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_addAllService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3723c",
+    "name": "BTPhoneMgr_clearRingtone",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_clearRingtone",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37240",
+    "name": "btSrv_isA2dpOutOn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_isA2dpOutOn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37244",
+    "name": "registerBTCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::registerBTCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37248",
+    "name": "BTAudioMgr_SendCmd_getAvrcpMusicInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_getAvrcpMusicInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3724c",
+    "name": "btAudioMgr_SendCmd_getFolderInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getFolderInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37250",
+    "name": "BTSrv_GattregGattUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_GattregGattUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37254",
+    "name": "BTPhoneMgr_BTPhonebook_cancelReloadPhonebook",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhonebook_cancelReloadPhonebook",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37258",
+    "name": "btSrv_getPhoneCurrentTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getPhoneCurrentTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3725c",
+    "name": "bleGattMgr_WriteData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_WriteData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37260",
+    "name": "btPhoneMgr_BTPhonebook_pullVcardList",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhonebook_pullVcardList",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37264",
+    "name": "btPhoneMgr_BTPhone_rejectCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_rejectCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37268",
+    "name": "onLastStrongRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onLastStrongRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3726c",
+    "name": "BTAudioMgr_SendCmd_doAddMediaToNowPlayingList",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_doAddMediaToNowPlayingList",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37270",
+    "name": "BTAudioMgr_SetAVRCPCoverPath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SetAVRCPCoverPath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37274",
+    "name": "BTPhoneMgr_BTPhonebook_regPhonebookCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhonebook_regPhonebookCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37278",
+    "name": "BTAudioMgr_disallowAudioIn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_disallowAudioIn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3727c",
+    "name": "BTAudioMgr_SendCmd_doPlayMedia",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_doPlayMedia",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37280",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37288",
+    "name": "BTAudioMgr_SendCmd_doSearchSong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_doSearchSong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3728c",
+    "name": "BTHidMgr_unregHidDataCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTHidMgr_unregHidDataCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37290",
+    "name": "btPhoneMgr_BTPhone_deactivateVoiceRecognition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37294",
+    "name": "btSrv_GattWriteData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_GattWriteData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37298",
+    "name": "__android_log_print",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__android_log_print",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3729c",
+    "name": "BTPhoneMgr_getOutgoingCallPhone",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_getOutgoingCallPhone",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372a0",
+    "name": "releaseCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::releaseCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372a4",
+    "name": "btSrv_clearDenyConnection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_clearDenyConnection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372a8",
+    "name": "BTSrv_GattDisconnect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_GattDisconnect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372ac",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372b0",
+    "name": "btAudioMgr_SendCmd_doNextGroup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doNextGroup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372b4",
+    "name": "BTPhoneBookCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BTPhoneBookCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372b8",
+    "name": "BleGattMgr_unregGattUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_unregGattUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372bc",
+    "name": "BTHidCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BTHidCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372c4",
+    "name": "BTAudioCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BTAudioCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372c8",
+    "name": "btPhoneMgr_BTPhone_toggleHandsfree",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_toggleHandsfree",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372cc",
+    "name": "btAudioMgr_SendCmd_doPlayMedia",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doPlayMedia",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372d0",
+    "name": "bleGattMgr_SetAdvertiseParam",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_SetAdvertiseParam",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372d4",
+    "name": "bleStartAdv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleStartAdv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372d8",
+    "name": "BlueTooth",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BlueTooth",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372dc",
+    "name": "btSrvTest_reset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_reset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372e0",
+    "name": "btSrv_setPinReply",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setPinReply",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372e4",
+    "name": "transact",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::transact",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372e8",
+    "name": "BTServiceCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BTServiceCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372ec",
+    "name": "BTPhoneMgr_getIncomingCallNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_getIncomingCallNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372f0",
+    "name": "BTPhoneMgr_getIncomingCallPhone",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_getIncomingCallPhone",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372f4",
+    "name": "btSrv_GattregGattUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_GattregGattUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372f8",
+    "name": "btRfcommMgr_regService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_regService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x372fc",
+    "name": "BTSrv_unregSdpRfcommUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_unregSdpRfcommUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37300",
+    "name": "btSrv_unregSdpRfcommUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_unregSdpRfcommUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37304",
+    "name": "btSrv_GattaddCharacService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_GattaddCharacService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37308",
+    "name": "btSrv_initBTService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_initBTService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3730c",
+    "name": "BleGattMgr_StartDiscovery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_StartDiscovery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37310",
+    "name": "btSrv_GattaddDescripService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_GattaddDescripService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37314",
+    "name": "btSrv_GattaddPrimaryService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_GattaddPrimaryService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37318",
+    "name": "linkToDeath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::linkToDeath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3731c",
+    "name": "BTPhoneMgr_BTPhone_PressDtmf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_PressDtmf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37320",
+    "name": "BTPhoneMgr_BTPhone_getScoSamplingRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_getScoSamplingRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37324",
+    "name": "btSrvTest_setTxPackageType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_setTxPackageType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37328",
+    "name": "BTPhoneMgr_BTPhone_getVRStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_getVRStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3732c",
+    "name": "BTSrv_unregBTServiceCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_unregBTServiceCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37334",
+    "name": "BleGattMgr_regGattUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_regGattUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37338",
+    "name": "btSrv_enable_ex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_enable_ex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3733c",
+    "name": "btAudioMgr_isAvrcp14BrowsingChanelSupported",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37340",
+    "name": "BTHidMgr_unregDesc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTHidMgr_unregDesc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37344",
+    "name": "decStrong",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37348",
+    "name": "BleGattMgr_SetAdvertiseData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_SetAdvertiseData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3734c",
+    "name": "btSrv_disconnect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_disconnect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37350",
+    "name": "btSrv_removeBond",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_removeBond",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37354",
+    "name": "btRfcommMgr_isRfcommDeviceHandleConnected",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37358",
+    "name": "btPhoneMgr_BTPhone_acceptCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_acceptCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3735c",
+    "name": "btSrv_getLocalBtAddr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getLocalBtAddr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37360",
+    "name": "btPhoneMgr_BTPhonebook_cancelReloadPhonebook",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37364",
+    "name": "BleDeinit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleDeinit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37368",
+    "name": "BTPhoneMgr_isPhonebookDownloading",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_isPhonebookDownloading",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3736c",
+    "name": "bleGattMgr_Disconnect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_Disconnect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37370",
+    "name": "BTRfcommMgr_unregService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTRfcommMgr_unregService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37374",
+    "name": "BTSrv_setPairingConfirmation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_setPairingConfirmation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37378",
+    "name": "btSrv_getScanMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getScanMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3737c",
+    "name": "btSrv_setAutoConnConfig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setAutoConnConfig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37380",
+    "name": "attachObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::attachObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37384",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37388",
+    "name": "btAudioMgr_SendCmd_doFolderDown",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doFolderDown",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3738c",
+    "name": "bleGattMgr_StartDiscovery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_StartDiscovery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37390",
+    "name": "BTPhoneMgr_isCallProgressing",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_isCallProgressing",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37394",
+    "name": "btAudioMgr_SendCmd_sendAvrcpPassThroughCommand",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3739c",
+    "name": "btSrv_createBond",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_createBond",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373a0",
+    "name": "BTPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373a4",
+    "name": "btPhoneMgr_pbap_test_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373a8",
+    "name": "BleGattMgr_SetAdvertiseParam",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_SetAdvertiseParam",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373ac",
+    "name": "bleStopAdv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleStopAdv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373b0",
+    "name": "btAudioMgr_SendCmd_doPreviousGroup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doPreviousGroup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373b4",
+    "name": "BTPhoneMgr_BTPhone_getProgressingCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_getProgressingCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373b8",
+    "name": "btSrv_setDropAutoConnectionSwitch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setDropAutoConnectionSwitch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373bc",
+    "name": "BTHidMgr_regHidDataCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTHidMgr_regHidDataCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373c0",
+    "name": "btPhoneMgr_BTPhone_getVRStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getVRStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373c4",
+    "name": "bleGattMgr_Connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_Connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373c8",
+    "name": "btSrv_GattSetEventMask",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_GattSetEventMask",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373cc",
+    "name": "establishCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::establishCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373d0",
+    "name": "btAudioMgr_getA2dpSampleRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_getA2dpSampleRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373d4",
+    "name": "BTAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373d8",
+    "name": "btSrv_setLocalBtAddr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setLocalBtAddr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373dc",
+    "name": "bleGetAdvPower",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGetAdvPower",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373e0",
+    "name": "BTAudioMgr_SendCmd_getFolderInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_getFolderInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373e4",
+    "name": "BTAudioMgr_SendCmd_doFolderUp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_doFolderUp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373e8",
+    "name": "BTSrv_factoryReset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_factoryReset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373ec",
+    "name": "BTPhoneMgr_BTPhone_getIncomingCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_getIncomingCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373f0",
+    "name": "BTSrv_setLocalPin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_setLocalPin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373f4",
+    "name": "bleGattMgr_addCharacService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_addCharacService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373f8",
+    "name": "btAudioMgr_SendCmd_doAddMediaToNowPlayingList",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x373fc",
+    "name": "~RefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::~RefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37400",
+    "name": "BTSrv_GattaddPrimaryService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_GattaddPrimaryService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37404",
+    "name": "getInterfaceDescriptor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::getInterfaceDescriptor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37408",
+    "name": "btSrvTest_vcoSwitchHop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_vcoSwitchHop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3740c",
+    "name": "BTSppMgr_unregSppCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSppMgr_unregSppCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37414",
+    "name": "BTPhoneMgr_BTPhone_rejectCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_rejectCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37418",
+    "name": "btAudioMgr_SendCmd_getPlayerInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getPlayerInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3741c",
+    "name": "BTSrv_setLocalUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_setLocalUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37420",
+    "name": "btAudioMgr_SendCmd_setAbsoluteVolume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37424",
+    "name": "BTSrv_GattaddDescripService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_GattaddDescripService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37428",
+    "name": "BTPhoneMgr_BTPhone_regPhoneCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_regPhoneCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3742c",
+    "name": "BTAudioMgr_isAvrcp14BrowsingChanelSupported",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_isAvrcp14BrowsingChanelSupported",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37430",
+    "name": "btSrv_getBondedDevicesNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getBondedDevicesNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37434",
+    "name": "bleGattMgr_SetAdvertiseStart",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_SetAdvertiseStart",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37438",
+    "name": "BleGattMgr_Disconnect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_Disconnect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3743c",
+    "name": "BTPhoneMgr_BTPhonebook_loadHistoryLogData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhonebook_loadHistoryLogData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37440",
+    "name": "btRfcommMgr_bondCallBack",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_bondCallBack",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37448",
+    "name": "btPhoneMgr_getOutgoingCallNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_getOutgoingCallNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37450",
+    "name": "BTHidMgr_sendHidData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTHidMgr_sendHidData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37454",
+    "name": "BTAudioMgr_getA2dpSampleRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_getA2dpSampleRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37458",
+    "name": "BTRfcommMgr_regService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTRfcommMgr_regService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3745c",
+    "name": "localBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::localBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37460",
+    "name": "btAudioMgr_setAVRCPCoverPath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_setAVRCPCoverPath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37464",
+    "name": "btAudioMgr_isDeviceAudioOccupied",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_isDeviceAudioOccupied",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37468",
+    "name": "btSrv_cancelDiscovery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_cancelDiscovery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3746c",
+    "name": "btSrv_factoryReset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_factoryReset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37470",
+    "name": "btSrv_removeBond_lib",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_removeBond_lib",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37474",
+    "name": "RefBase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37478",
+    "name": "btPhoneMgr_SendATCmd_ClCC",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_SendATCmd_ClCC",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3747c",
+    "name": "BTSrv_GattaddAllService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_GattaddAllService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37480",
+    "name": "BTAudioMgr_SendCmd_getAvrcpPlayStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_getAvrcpPlayStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37484",
+    "name": "btSrvTest_txInit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_txInit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37488",
+    "name": "BTSrv_isA2dpOutOn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_isA2dpOutOn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3748c",
+    "name": "btSrv_setLocalPin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setLocalPin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37490",
+    "name": "btSrv_setDutMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setDutMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37494",
+    "name": "BleGattMgr_SetAdvertiseStop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_SetAdvertiseStop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37498",
+    "name": "BTAudioMgr_SendCmd_doNextGroup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_doNextGroup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3749c",
+    "name": "btSrv_startAutoConnection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_startAutoConnection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374a0",
+    "name": "BTSrv_regBTConnectionCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_regBTConnectionCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374a4",
+    "name": "BTAudioMgr_getAudioStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_getAudioStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374a8",
+    "name": "btPhoneMgr_getOutgoingCallPhone",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_getOutgoingCallPhone",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374ac",
+    "name": "BleStartAdv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleStartAdv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374b0",
+    "name": "btSrv_isScoAudioOn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_isScoAudioOn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374b4",
+    "name": "btPhoneMgr_muteMic",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_muteMic",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374b8",
+    "name": "btSrv_getRemoteDevicesNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getRemoteDevicesNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374bc",
+    "name": "btSrv_setScanMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setScanMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374c0",
+    "name": "btSrv_getDeviceUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getDeviceUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374c4",
+    "name": "btPhoneMgr_BTPhone_PressDtmf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_PressDtmf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374c8",
+    "name": "BTPhoneMgr_BTPhone_getOutgoingCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_getOutgoingCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374cc",
+    "name": "btAudioMgr_disallowAudioIn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_disallowAudioIn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374d0",
+    "name": "btRfcommMgr_getLocalProtocolVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_getLocalProtocolVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374d4",
+    "name": "btPhoneMgr_BTPhone_getScoSamplingRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374d8",
+    "name": "~BBinder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::~BBinder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374dc",
+    "name": "BTPhoneMgr_BTPhone_dial",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_dial",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374e0",
+    "name": "btSrv_getVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374e4",
+    "name": "btAudioMgr_getAudioStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_getAudioStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374e8",
+    "name": "btRfcommMgr_getUUidByHandle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_getUUidByHandle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374ec",
+    "name": "BTSrv_isScoAudioOn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_isScoAudioOn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374f0",
+    "name": "btPhoneMgr_pbap_test_disconnect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_disconnect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374f4",
+    "name": "isBinderAlive",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::isBinderAlive",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374f8",
+    "name": "btSrv_clearDenyConnection_lib",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_clearDenyConnection_lib",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x374fc",
+    "name": "btSrv_getConnectionState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getConnectionState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37500",
+    "name": "btSrvTest_rxInit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_rxInit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37504",
+    "name": "btPhoneMgr_BTPhone_getProgressingCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getProgressingCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37508",
+    "name": "BTSrv_isA2dpInOn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_isA2dpInOn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3750c",
+    "name": "btSrvTest_setPattern",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_setPattern",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37514",
+    "name": "BTSrv_startAutoConnectionAddr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_startAutoConnectionAddr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37518",
+    "name": "BTPhoneMgr_BTPhone_getHoldCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_getHoldCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3751c",
+    "name": "btSrv_getBtModuleName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getBtModuleName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37520",
+    "name": "BTAudioMgr_SendCmd_doPreviousGroup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_doPreviousGroup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37524",
+    "name": "BTSrv_getDeviceUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_getDeviceUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37528",
+    "name": "BTRfcommMgr_sendData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTRfcommMgr_sendData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3752c",
+    "name": "bleGattMgr_unregGattUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_unregGattUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37530",
+    "name": "btSrv_getDiscoverableTimeout",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getDiscoverableTimeout",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37534",
+    "name": "BTAudioMgr_SendCmd_setCurrentPlayer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_setCurrentPlayer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37538",
+    "name": "btPhoneMgr_allowHfpAudio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_allowHfpAudio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3753c",
+    "name": "btSrv_getLocalBtName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getLocalBtName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37540",
+    "name": "btSrv_isEnabled",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_isEnabled",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37544",
+    "name": "BTSrv_GattaddCharacService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_GattaddCharacService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37548",
+    "name": "btSrv_connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3754c",
+    "name": "btSrv_getRemoteDeviceByIndex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getRemoteDeviceByIndex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37550",
+    "name": "BleGattMgr_WriteData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_WriteData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37554",
+    "name": "btPhoneMgr_BTPhone_holdCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_holdCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37558",
+    "name": "btAudioMgr_SendCmd_doFolderUp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doFolderUp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3755c",
+    "name": "btRfcommMgr_isRfcommDeviceHandleConnected",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37560",
+    "name": "btSrvTest_setPower",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_setPower",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37564",
+    "name": "BTSrv_GattunregGattUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_GattunregGattUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37568",
+    "name": "bleStartAdvEx",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleStartAdvEx",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3756c",
+    "name": "BTPhoneMgr_getProgressCallPhone",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_getProgressCallPhone",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37570",
+    "name": "dump",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::dump",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37574",
+    "name": "btAudioMgr_SendCmd_getNowPlayingInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37578",
+    "name": "btSrv_GattunregGattUuid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_GattunregGattUuid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3757c",
+    "name": "BTRfcommMgr_unregRfcommCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTRfcommMgr_unregRfcommCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37580",
+    "name": "btSrv_getDeviceState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getDeviceState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37584",
+    "name": "btSrvTest_pcDeinit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_pcDeinit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37588",
+    "name": "BTGattCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BTGattCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3758c",
+    "name": "BTPhoneMgr_BTPhone_unregPhoneCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_BTPhone_unregPhoneCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37590",
+    "name": "btSrv_stopDroppedAutoConnection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_stopDroppedAutoConnection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37594",
+    "name": "checkSubclass",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::IBinder::checkSubclass",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37598",
+    "name": "btRfcommMgr_disconnectReceiver",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_disconnectReceiver",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3759c",
+    "name": "onLastWeakRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onLastWeakRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375a0",
+    "name": "BTSrv_GattWriteData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_GattWriteData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375a4",
+    "name": "onTransact",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::BBinder::onTransact",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375a8",
+    "name": "btPhoneMgr_isPhonebookDownloading",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_isPhonebookDownloading",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375ac",
+    "name": "btPhoneMgr_getProgressCallPhone",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_getProgressCallPhone",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375b0",
+    "name": "btPhoneMgr_BTPhone_activateVoiceRecognition",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375b4",
+    "name": "BleGetAdvPower",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGetAdvPower",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375b8",
+    "name": "btSrvTest_setEdrType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_setEdrType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375bc",
+    "name": "BTRfcommMgr_disconnect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTRfcommMgr_disconnect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375c0",
+    "name": "BleGattMgr_addAllService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_addAllService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375c4",
+    "name": "BTPhoneCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BTPhoneCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375c8",
+    "name": "BTAudioMgr_SendCmd_getPlayerInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_getPlayerInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375cc",
+    "name": "btPhoneMgr_clearRingtone",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_clearRingtone",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375d0",
+    "name": "bleSetParam",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleSetParam",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375d4",
+    "name": "onIncStrongAttempted",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::android::RefBase::onIncStrongAttempted",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375d8",
+    "name": "BTSrv_setPinReply",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_setPinReply",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375dc",
+    "name": "BTSppMgr_regSppCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSppMgr_regSppCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375e0",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375e4",
+    "name": "btSrv_getDenyConnection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_getDenyConnection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375e8",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375ec",
+    "name": "btSrv_setDiscoverableTimeout",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setDiscoverableTimeout",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375f0",
+    "name": "BTSrv_getLocalPin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_getLocalPin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375f4",
+    "name": "bleGattMgr_SetAdvertiseData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::bleGattMgr_SetAdvertiseData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x375fc",
+    "name": "btPhoneMgr_BTPhone_getHoldCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getHoldCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37600",
+    "name": "BTPhoneMgr_disallowHfpAudio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTPhoneMgr_disallowHfpAudio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37604",
+    "name": "btAudioMgr_SendCmd_getAvrcpMusicInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37608",
+    "name": "BTAudioMgr_SendCmd_getNowPlayingInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_SendCmd_getNowPlayingInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3760c",
+    "name": "BTAudioMgr_unregAudioCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_unregAudioCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37610",
+    "name": "BTSppCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::BTSppCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37614",
+    "name": "BTSrv_unregBTConnectionCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_unregBTConnectionCallback",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37618",
+    "name": "btSrv_setDroppedDeviceStopProfileFlag",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setDroppedDeviceStopProfileFlag",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37624",
+    "name": "btAudioMgr_SendCmd_getAvrcpPlayStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37628",
+    "name": "BTSrv_getLocalOobData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_getLocalOobData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3762c",
+    "name": "btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37630",
+    "name": "btRfcommMgr_unbondCallBack",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_unbondCallBack",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37634",
+    "name": "BleGattMgr_addCharacService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleGattMgr_addCharacService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37638",
+    "name": "btPhoneMgr_pbap_test_connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3763c",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37640",
+    "name": "BleInit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleInit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37644",
+    "name": "btSrv_setLocalBtName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrv_setLocalBtName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37648",
+    "name": "BTSrv_getVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTSrv_getVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3764c",
+    "name": "~IBlueTooth",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::IBlueTooth::~IBlueTooth",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37650",
+    "name": "btSrvTest_vcoInit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btSrvTest_vcoInit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37654",
+    "name": "btRfcommMgr_sendData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_sendData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x37658",
+    "name": "BTAudioMgr_regAudioCallback",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BTAudioMgr_regAudioCallback",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

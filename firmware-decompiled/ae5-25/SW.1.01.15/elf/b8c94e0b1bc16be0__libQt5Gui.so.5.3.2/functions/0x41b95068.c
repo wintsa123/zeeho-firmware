@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见调用方 QPathClipper::handleCrossingEdges。
+// 名称：FUN_41b95068
+// 地址：0x41b95068
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41b95068(undefined4 param_1,int param_2,int param_3)
+
+{
+  uint *puVar1;
+  uint uVar2;
+  int local_38;
+  int iStack_34;
+  undefined4 uStack_30;
+  int local_24;
+  int local_20;
+  undefined4 local_1c;
+
+  local_1c = 0;
+  local_24 = param_2;
+  local_20 = param_3;
+  do {
+    puVar1 = (uint *)FUN_41b97ed8(param_1,local_24);
+    if (local_20 == 1) {
+      uVar2 = *puVar1 | 1;
+    }
+    else {
+      uVar2 = *puVar1 | 2;
+    }
+    *puVar1 = uVar2;
+    FUN_41b94fc8(&local_38,param_1,&local_24);
+    local_24 = local_38;
+    local_20 = iStack_34;
+    local_1c = uStack_30;
+  } while (local_38 != param_2);
+  return;
+}

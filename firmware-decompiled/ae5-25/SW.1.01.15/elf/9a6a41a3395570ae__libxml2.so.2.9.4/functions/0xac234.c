@@ -1,0 +1,48 @@
+// 功能：功能未能确认；可见对 xmlSchemaGetPredefinedType、xmlSchemaValPredefTypeNode 的调用。
+// 名称：FUN_000ac234
+// 地址：0xac234
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+uint FUN_000ac234(undefined4 param_1,int param_2,int param_3,undefined4 param_4,int param_5,
+                 int param_6,undefined4 param_7)
+
+{
+  int iVar1;
+  int iVar2;
+  int local_20;
+  undefined4 local_1c;
+
+  local_20 = 0;
+  local_1c = 0;
+  if ((param_2 != 0 && (param_3 != 0 && param_6 != 0)) &&
+     (iVar1 = xmlSchemaGetPredefinedType(param_2,"http://www.w3.org/2001/XMLSchema"), iVar1 != 0)) {
+    if (param_5 == 0) {
+      iVar2 = xmlSchemaValPredefTypeNode(iVar1,param_3,&local_20,param_4);
+      if (iVar2 != 0) {
+        return 0xffffffff;
+      }
+      if (local_20 == 0) {
+        return 0xffffffff;
+      }
+    }
+    else {
+      local_20 = param_5;
+    }
+    iVar1 = xmlSchemaValPredefTypeNode(iVar1,param_6,&local_1c,param_7);
+    if (iVar1 == 0) {
+      iVar1 = xmlSchemaCompareValues(local_20,local_1c);
+      if (local_20 != param_5) {
+        xmlSchemaFreeValue(local_20);
+      }
+      xmlSchemaFreeValue(local_1c);
+      if (iVar1 != -2) {
+        return (uint)(iVar1 == 0);
+      }
+    }
+    else if (local_20 != param_5) {
+      xmlSchemaFreeValue();
+    }
+  }
+  return 0xffffffff;
+}

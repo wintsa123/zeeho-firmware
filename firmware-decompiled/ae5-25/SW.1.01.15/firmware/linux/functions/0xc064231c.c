@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 名称：fifo_set_limit
+// 地址：0xc064231c
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 fifo_set_limit(int param_1,undefined4 param_2)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  iVar2 = *(int *)(param_1 + 0x10);
+  if ((((*(char *)(iVar2 + 9) == 'f') && (*(char *)(iVar2 + 10) == 'i')) &&
+      (*(char *)(iVar2 + 0xb) == 'f')) && (*(char *)(iVar2 + 0xc) == 'o')) {
+    puVar1 = (undefined4 *)kmem_cache_alloc(_DAT_c08424ac,0x24000c0);
+    if (puVar1 != (undefined4 *)0x0) {
+      iVar2 = *(int *)(param_1 + 0x10);
+      puVar1[1] = param_2;
+      *puVar1 = 0x240008;
+      uVar3 = (**(code **)(iVar2 + 0x34))(param_1,puVar1);
+      kfree(puVar1);
+      return uVar3;
+    }
+    uVar3 = 0xfffffff4;
+  }
+  else {
+    uVar3 = 0;
+  }
+  return uVar3;
+}

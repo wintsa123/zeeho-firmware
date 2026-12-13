@@ -1,0 +1,14 @@
+// 功能：调用 PEM_ASN1_read 并返回其结果。
+// 名称：PEM_read_PKCS7
+// 地址：0x1ba2c8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+PKCS7 * PEM_read_PKCS7(FILE *fp,PKCS7 **x,undefined1 *cb,void *u)
+
+{
+  PKCS7 *pPVar1;
+
+  pPVar1 = PEM_ASN1_read(d2i_PKCS7,"PKCS7",fp,x,cb,u);
+  return pPVar1;
+}

@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 rtk_vendor_cmd_to_fw 的调用。
+// 名称：rtk_set_bt_on
+// 地址：0x20338
+// 组件：librtkvnd.so
+// 反编译器：Ghidra 12.2
+
+void rtk_set_bt_on(int param_1)
+
+{
+  undefined1 local_14 [4];
+
+  FUN_0001f620("bt stack is init");
+  pthread_mutex_lock((pthread_mutex_t *)(rtk_prof + 0x34));
+  rtk_prof[0xd1] = (undefined1)param_1;
+  pthread_mutex_unlock((pthread_mutex_t *)(rtk_prof + 0x34));
+  if (param_1 != 0) {
+    local_14[0] = 1;
+    rtk_vendor_cmd_to_fw(0xfc1b,1,local_14,0);
+  }
+  return;
+}

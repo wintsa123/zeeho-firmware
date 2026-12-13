@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0xa7 处的操作。
+// 名称：FUN_4194f5b8
+// 地址：0x4194f5b8
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_4194f5b8(undefined4 *param_1)
+
+{
+  FUN_41923e6a();
+  *(undefined1 *)(param_1 + 0xa7) = 1;
+  param_1[0xa8] = 1;
+  *param_1 = &PTR_FUN_4193c150_1_41a2d3a0;
+  param_1[0xa9] = 0xffffffff;
+  param_1[0xaa] = 0xffffffff;
+  param_1[0xab] = 0;
+  param_1[0xac] = 0;
+  param_1[0xaf] = 0;
+  param_1[0xb0] = 0;
+  *(undefined2 *)(param_1 + 0xb2) = 0;
+  param_1[0xb3] = 0;
+  param_1[0xb4] = 0;
+  param_1[0xad] = &QListData::shared_null;
+  param_1[0xae] = &QListData::shared_null;
+  param_1[0xb5] = &QLinkedListData::shared_null;
+  *(undefined1 *)((int)param_1 + 0x291) = 1;
+  *(undefined1 *)(param_1 + 0x85) = 1;
+  param_1[0xb6] = &QMapDataBase::shared_null;
+  return param_1;
+}

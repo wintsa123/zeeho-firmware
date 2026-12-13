@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：decimal_point
+// 地址：0x41cd3744
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::numpunct<char>::decimal_point() const */
+
+uint __thiscall std::__cxx11::numpunct<char>::decimal_point(numpunct<char> *this)
+
+{
+  uint uVar1;
+
+  if (*(code **)(*(int *)this + 8) == do_decimal_point) {
+    return (uint)*(byte *)(*(int *)(this + 8) + 0x24);
+  }
+                    /* WARNING: Could not recover jumptable at 0x41cd3766. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar1 = (**(code **)(*(int *)this + 8))();
+  return uVar1;
+}

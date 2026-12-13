@@ -1,0 +1,14 @@
+// 功能：调用 FUN_0006e724 并返回其结果。
+// 名称：FUN_0006e760
+// 地址：0x6e760
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0006e760(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = FUN_0006e724(param_1,param_2);
+  return uVar1;
+}

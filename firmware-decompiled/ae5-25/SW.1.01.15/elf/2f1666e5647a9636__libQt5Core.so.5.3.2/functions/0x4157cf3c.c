@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 QAbstractItemModel::hasIndex 的调用。
+// 名称：index
+// 地址：0x4157cf3c
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QAbstractListModel::index(int, int, QModelIndex const&) const */
+
+int QAbstractListModel::index(int param_1,int param_2,QModelIndex *param_3)
+
+{
+  int iVar1;
+  int in_r3;
+  QModelIndex *in_stack_00000000;
+
+  iVar1 = QAbstractItemModel::hasIndex
+                    ((QAbstractItemModel *)param_2,(int)param_3,in_r3,in_stack_00000000);
+  if (iVar1 == 0) {
+    *(undefined4 *)(param_1 + 8) = 0;
+    *(undefined4 *)(param_1 + 0xc) = 0;
+    *(undefined4 *)param_1 = 0xffffffff;
+    *(undefined4 *)(param_1 + 4) = 0xffffffff;
+  }
+  else {
+    *(QModelIndex **)param_1 = param_3;
+    *(int *)(param_1 + 4) = in_r3;
+    *(undefined4 *)(param_1 + 8) = 0;
+    *(int *)(param_1 + 0xc) = param_2;
+  }
+  return param_1;
+}

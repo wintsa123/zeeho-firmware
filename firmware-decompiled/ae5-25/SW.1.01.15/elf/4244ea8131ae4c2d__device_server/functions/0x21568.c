@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 sp 的调用。
+// 名称：do_destroy
+// 地址：0x21568
+// 组件：device_server
+// 反编译器：Ghidra 12.2
+
+/* android::SortedVector<android::sp<usb::UsbInterface> >::do_destroy(void*, unsigned int) const */
+
+SortedVector<android::sp<usb::UsbInterface>> * __thiscall
+android::SortedVector<android::sp<usb::UsbInterface>>::do_destroy
+          (SortedVector<android::sp<usb::UsbInterface>> *this,void *param_1,uint param_2)
+
+{
+  bool bVar1;
+
+  while (bVar1 = param_2 != 0, param_2 = param_2 - 1, bVar1) {
+    this = (SortedVector<android::sp<usb::UsbInterface>> *)sp<usb::UsbInterface>::~sp(param_1);
+    param_1 = (sp<usb::UsbInterface> *)((int)param_1 + 4);
+  }
+  return this;
+}

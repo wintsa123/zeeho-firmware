@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_00014a98
+// 地址：0x14a98
+// 组件：mount.exfat-fuse
+// 反编译器：Ghidra 12.2
+
+uint FUN_00014a98(int param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+
+  iVar2 = 0;
+  uVar1 = 0;
+  do {
+    if (1 < iVar2 - 2U) {
+      uVar1 = (uint)*(byte *)(param_1 + iVar2) + (uVar1 >> 1 | uVar1 << 0xf) & 0xffff;
+    }
+    iVar2 = iVar2 + 1;
+  } while (iVar2 != 0x20);
+  return uVar1;
+}

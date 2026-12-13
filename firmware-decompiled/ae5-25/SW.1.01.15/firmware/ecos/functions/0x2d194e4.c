@@ -1,0 +1,24 @@
+// 功能：功能未能确认；调用 FUN_ram_02d16bb0、FUN_ram_02e6869e。
+// 名称：FUN_ram_02d194e4
+// 地址：0x2d194e4
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d194e4(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int local_1c;
+
+  FUN_ram_02d16bb0(param_1 + 4,&local_1c);
+  iVar1 = 0;
+  do {
+    iVar2 = iVar1 + 1;
+    FUN_ram_02e6869e("Group %3d, reg %2d = 0x%04X (%d)\n",local_1c,iVar1,
+                     *(undefined4 *)(&DAT_ram_9c000000 + (iVar1 + local_1c * 0x20) * 4),
+                     *(undefined4 *)(&DAT_ram_9c000000 + (iVar1 + local_1c * 0x20) * 4));
+    iVar1 = iVar2;
+  } while (iVar2 != 0x20);
+  return 0;
+}

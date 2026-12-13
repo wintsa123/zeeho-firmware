@@ -1,0 +1,27 @@
+// 功能：功能未能确认；调用 FUN_ram_02db240e、FUN_ram_02d1adfc。
+// 名称：FUN_ram_02db5bec
+// 地址：0x2db5bec
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+int FUN_ram_02db5bec(undefined4 param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+
+  piVar1 = (int *)FUN_ram_02db240e();
+  if (piVar1 == (int *)0x0) {
+    return -1;
+  }
+  if (*piVar1 != 5) {
+    return -5;
+  }
+  FUN_ram_02d1adfc(piVar1[0x22],0xffffffff);
+  iVar2 = FUN_ram_02dc6014(piVar1,param_2);
+  if (-1 < iVar2) {
+    FUN_ram_02db24a0(piVar1,8);
+  }
+  FUN_ram_02d1adb8(piVar1[0x22]);
+  return iVar2;
+}

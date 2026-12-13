@@ -1,0 +1,18 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c5c7c、FUN_001c5d54。
+// 名称：FUN_001c45b8
+// 地址：0x1c45b8
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+void FUN_001c45b8(undefined4 param_1)
+
+{
+  undefined4 local_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 local_c;
+
+  FUN_001c5c7c(&local_18,param_1);
+  FUN_001c5d54(param_1,local_18,uStack_14,uStack_10,local_c);
+  return;
+}

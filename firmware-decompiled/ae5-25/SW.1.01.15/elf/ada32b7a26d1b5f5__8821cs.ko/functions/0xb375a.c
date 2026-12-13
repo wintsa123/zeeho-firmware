@@ -1,0 +1,19 @@
+// 功能：功能未能确认。
+// 名称：fill_txdesc_force_bmc_camid
+// 地址：0xb375a
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void fill_txdesc_force_bmc_camid(int param_1,int param_2)
+
+{
+  uint uVar1;
+
+  if (((*(char *)(param_1 + 0x19) != '\0') && (*(char *)(param_1 + 2) == '\0')) &&
+     (*(char *)(param_1 + 0x1a) != -1)) {
+    uVar1 = *(uint *)(param_2 + 4);
+    *(uint *)(param_2 + 4) = uVar1 | 0x200000;
+    *(uint *)(param_2 + 4) = *(byte *)(param_1 + 0x1a) & 0x7f | uVar1 & 0xffffff80 | 0x200000;
+  }
+  return;
+}

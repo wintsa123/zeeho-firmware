@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 名称：FUN_000ed8a0
+// 地址：0xed8a0
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_000ed8a0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  code *UNRECOVERED_JUMPTABLE;
+
+  if ((char)param_1[0x1a] != '\0') {
+                    /* WARNING: Subroutine does not return */
+    FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_thread_registry.cc"
+                 ,0x38,"((false)) == ((detached))",param_4,0,1,0);
+  }
+  if (param_1[0x19] != 3) {
+                    /* WARNING: Subroutine does not return */
+    FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_thread_registry.cc"
+                 ,0x39,"((ThreadStatusFinished)) == ((status))",0,3,0,param_1[0x19],0);
+  }
+  param_1[8] = 0;
+  UNRECOVERED_JUMPTABLE = *(code **)(*param_1 + 4);
+  param_1[0x19] = 4;
+  if (UNRECOVERED_JUMPTABLE == (code *)&LAB_000dc0a4_1) {
+    return;
+  }
+                    /* WARNING: Could not recover jumptable at 0x000ed8d4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)();
+  return;
+}

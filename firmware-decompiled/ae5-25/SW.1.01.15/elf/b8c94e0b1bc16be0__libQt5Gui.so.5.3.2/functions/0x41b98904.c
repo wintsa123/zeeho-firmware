@@ -1,0 +1,26 @@
+// 功能：功能未能确认。
+// 名称：color
+// 地址：0x41b98904
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QPen::color() const */
+
+void QPen::color(void)
+
+{
+  undefined4 *in_r0;
+  int *in_r1;
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  iVar2 = *(int *)(*in_r1 + 8);
+  *in_r0 = *(undefined4 *)(iVar2 + 8);
+  uVar1 = *(undefined4 *)(iVar2 + 0x10);
+  uVar3 = *(undefined4 *)(iVar2 + 0x14);
+  in_r0[1] = *(undefined4 *)(iVar2 + 0xc);
+  in_r0[2] = uVar1;
+  *(short *)(in_r0 + 3) = (short)uVar3;
+  return;
+}

@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、screenNumber 的调用。
+// 名称：screenGeometry
+// 地址：0x41890fbc
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QDesktopWidget::screenGeometry(QWidget const*) const */
+
+QWidget * QDesktopWidget::screenGeometry(QWidget *param_1)
+
+{
+  QDesktopWidget *in_r1;
+  QWidget *in_r2;
+  int local_2c;
+  int local_28;
+  char *local_24;
+  char *local_20;
+  char *local_1c;
+
+  if (in_r2 == (QWidget *)0x0) {
+    local_2c = 1;
+    local_28 = 0x33;
+    local_24 =
+    "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qtbase/src/widgets/kernel/qdesktopwidget.cpp";
+    local_20 = "const QRect QDesktopWidget::screenGeometry(const QWidget*) const";
+    local_1c = "default";
+    QMessageLogger::warning
+              ((char *)&local_2c,
+               "QDesktopWidget::screenGeometry(): Attempt to get the screen geometry of a null widget"
+              );
+    *(undefined4 *)param_1 = 0;
+    *(undefined4 *)(param_1 + 4) = 0;
+    *(undefined4 *)(param_1 + 8) = 0xffffffff;
+    *(undefined4 *)(param_1 + 0xc) = 0xffffffff;
+  }
+  else {
+    FUN_41891138(&local_2c);
+    if ((local_24 == (char *)(local_2c + -1)) && (local_20 == (char *)(local_28 + -1))) {
+      screenNumber(in_r1,in_r2);
+      screenGeometry((int)param_1);
+    }
+    else {
+      *(int *)param_1 = local_2c;
+      *(int *)(param_1 + 4) = local_28;
+      *(char **)(param_1 + 8) = local_24;
+      *(char **)(param_1 + 0xc) = local_20;
+    }
+  }
+  return param_1;
+}

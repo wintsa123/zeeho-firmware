@@ -1,0 +1,81 @@
+// 功能：功能未能确认；可见返回表达式 pbVar1 == pbVar8。
+// 名称：FUN_00031484
+// 地址：0x31484
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+bool FUN_00031484(int *param_1,int param_2,int param_3)
+
+{
+  byte *pbVar1;
+  byte *pbVar3;
+  byte *pbVar2;
+  int iVar4;
+  uint uVar5;
+  uint uVar6;
+  byte *pbVar7;
+  byte *pbVar8;
+  int iVar9;
+
+  if (param_1[1] - param_2 < param_3) {
+    return false;
+  }
+  pbVar8 = (byte *)(*param_1 + param_2) + param_3;
+  pbVar7 = (byte *)(*param_1 + param_2);
+joined_r0x0003149a:
+  do {
+    while( true ) {
+      pbVar1 = pbVar7;
+      if ((pbVar8 <= pbVar1) || (uVar6 = (uint)*pbVar1, uVar6 == 0)) goto LAB_000314de;
+      if ((int)(uVar6 << 0x18) < 0) break;
+      pbVar7 = pbVar1 + 1;
+    }
+    if ((uVar6 & 0xe0) == 0xc0) {
+      iVar9 = 2;
+      uVar5 = 0x1f;
+    }
+    else if ((uVar6 & 0xf0) == 0xe0) {
+      iVar9 = 3;
+      uVar5 = 0xf;
+    }
+    else if ((uVar6 & 0xf8) == 0xf0) {
+      iVar9 = 4;
+      uVar5 = 7;
+    }
+    else if ((uVar6 & 0xfc) == 0xf8) {
+      iVar9 = 5;
+      uVar5 = 3;
+    }
+    else {
+      if ((uVar6 & 0xfe) != 0xfc) {
+LAB_000314de:
+        return pbVar1 == pbVar8;
+      }
+      iVar9 = 6;
+      uVar5 = 1;
+    }
+    if ((int)pbVar8 - (int)pbVar1 < iVar9) goto LAB_000314de;
+    uVar6 = uVar6 & uVar5;
+    pbVar7 = pbVar1 + iVar9;
+    pbVar3 = pbVar1 + 1;
+    do {
+      pbVar2 = pbVar3 + 1;
+      uVar5 = uVar6 << 6;
+      uVar6 = *pbVar3 & 0x3f | uVar5;
+      if ((*pbVar3 & 0xc0) != 0x80) goto LAB_000314de;
+      pbVar3 = pbVar2;
+    } while (pbVar7 != pbVar2);
+    if (uVar6 < 0x80) goto LAB_000314de;
+    if (uVar6 < 0x800) {
+      iVar4 = 2;
+    }
+    else {
+      if (0xffff < uVar6) {
+        if ((0x1fffff < uVar6) || (0x10ffff < uVar6 || iVar9 != 4)) goto LAB_000314de;
+        goto joined_r0x0003149a;
+      }
+      iVar4 = 3;
+    }
+    if ((iVar4 != iVar9 || 0x10ffff < uVar6) || ((uVar5 & 0xfffff800) == 0xd800)) goto LAB_000314de;
+  } while( true );
+}

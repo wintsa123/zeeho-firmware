@@ -1,0 +1,83 @@
+// 功能：功能未能确认；可见对 wistream::putback、__throw_bad_cast 的调用。
+// 名称：operator>>
+// 地址：0x41ca8380
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::wistream& std::TEMPNAMEPLACEHOLDERVALUE(std::wistream&, std::complex<double>&) */
+
+wistream * std::operator>>(wistream *param_1,complex *param_2)
+
+{
+  wistream *pwVar1;
+  int *piVar2;
+  wchar_t wVar3;
+  wchar_t wVar4;
+  wchar_t local_2c;
+  undefined4 local_28;
+  undefined4 uStack_24;
+  undefined4 local_20;
+  undefined4 uStack_1c;
+
+  pwVar1 = operator>>(param_1,&local_2c);
+  if ((*(uint *)(pwVar1 + *(int *)(*(int *)pwVar1 + -0xc) + 0x14) & 5) == 0) {
+    piVar2 = *(int **)(param_1 + *(int *)(*(int *)param_1 + -0xc) + 0x80);
+    if (piVar2 == (int *)0x0) goto LAB_41ca84b6;
+    wVar3 = (**(code **)(*piVar2 + 0x28))(piVar2,0x28);
+    if (wVar3 == local_2c) {
+      pwVar1 = wistream::_M_extract<double>(param_1,(double *)&local_28);
+      pwVar1 = operator>>(pwVar1,&local_2c);
+      if ((*(uint *)(pwVar1 + *(int *)(*(int *)pwVar1 + -0xc) + 0x14) & 5) == 0) {
+        piVar2 = *(int **)(param_1 + *(int *)(*(int *)param_1 + -0xc) + 0x80);
+        if (piVar2 != (int *)0x0) {
+          wVar3 = (**(code **)(*piVar2 + 0x28))(piVar2,0x29);
+          if (local_2c == wVar3) {
+            *(undefined4 *)(param_2 + 8) = 0;
+            *(undefined4 *)(param_2 + 0xc) = 0;
+            *(undefined4 *)param_2 = local_28;
+            *(undefined4 *)(param_2 + 4) = uStack_24;
+            return param_1;
+          }
+          piVar2 = *(int **)(param_1 + *(int *)(*(int *)param_1 + -0xc) + 0x80);
+          if (piVar2 != (int *)0x0) {
+            wVar4 = (**(code **)(*piVar2 + 0x28))(piVar2,0x2c);
+            if (local_2c == wVar4) {
+              pwVar1 = wistream::_M_extract<double>(param_1,(double *)&local_20);
+              pwVar1 = operator>>(pwVar1,&local_2c);
+              if ((*(uint *)(pwVar1 + *(int *)(*(int *)pwVar1 + -0xc) + 0x14) & 5) != 0)
+              goto LAB_41ca8456;
+              if (local_2c == wVar3) {
+                *(undefined4 *)(param_2 + 8) = local_20;
+                *(undefined4 *)(param_2 + 0xc) = uStack_1c;
+                *(undefined4 *)param_2 = local_28;
+                *(undefined4 *)(param_2 + 4) = uStack_24;
+                return param_1;
+              }
+            }
+            wistream::putback(param_1,local_2c);
+            goto LAB_41ca8456;
+          }
+        }
+LAB_41ca84b6:
+                    /* WARNING: Subroutine does not return */
+        __throw_bad_cast();
+      }
+    }
+    else {
+      wistream::putback(param_1,local_2c);
+      pwVar1 = wistream::_M_extract<double>(param_1,(double *)&local_20);
+      if ((*(uint *)(pwVar1 + *(int *)(*(int *)pwVar1 + -0xc) + 0x14) & 5) == 0) {
+        *(undefined4 *)(param_2 + 8) = 0;
+        *(undefined4 *)(param_2 + 0xc) = 0;
+        *(undefined4 *)param_2 = local_20;
+        *(undefined4 *)(param_2 + 4) = uStack_1c;
+        return param_1;
+      }
+    }
+  }
+LAB_41ca8456:
+  wios::clear((wios *)(param_1 + *(int *)(*(int *)param_1 + -0xc)),
+              *(uint *)((wios *)(param_1 + *(int *)(*(int *)param_1 + -0xc)) + 0x14) | 4);
+  return param_1;
+}

@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_mod_mul_montgomery 的调用。
+// 名称：FUN_000cdd00
+// 地址：0xcdd00
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+int FUN_000cdd00(int param_1,BIGNUM *param_2,BIGNUM *param_3,BN_CTX *param_4)
+
+{
+  int iVar1;
+
+  if (*(BN_MONT_CTX **)(param_1 + 0x4c) == (BN_MONT_CTX *)0x0) {
+    ERR_put_error(0x10,0x84,0x6f,"crypto/ec/ecp_mont.c",0xca);
+    return 0;
+  }
+  iVar1 = BN_mod_mul_montgomery(param_2,param_3,param_3,*(BN_MONT_CTX **)(param_1 + 0x4c),param_4);
+  return iVar1;
+}

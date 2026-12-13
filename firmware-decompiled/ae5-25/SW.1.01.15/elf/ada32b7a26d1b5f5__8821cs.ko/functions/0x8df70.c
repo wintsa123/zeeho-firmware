@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 hal_mpt_query_phytxok、_rtw_memset 的调用。
+// 名称：rtw_mp_trx_query
+// 地址：0x8df70
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_mp_trx_query(int param_1,undefined4 param_2,int param_3,char *param_4)
+
+{
+  size_t sVar1;
+  int param2;
+  int param4;
+  int iVar2;
+  int param5;
+
+  iVar2 = *(int *)(param_1 + 0x480);
+  if ((*(uint *)(iVar2 + 0x3798) & 1) == 0) {
+    param2 = *(int *)(iVar2 + 0x3090);
+  }
+  else {
+    param2 = hal_mpt_query_phytxok(iVar2);
+  }
+  param4 = *(int *)(iVar2 + 0x31a0);
+  param5 = *(int *)(iVar2 + 0x31a8);
+  iVar2 = *(int *)(iVar2 + 0x31a4);
+  _rtw_memset(param_4,0,0x80);
+  sprintf(param_4,"Tx OK:%d, Tx Fail:%d, Rx OK:%d, CRC error:%d ,Rx Filter out:%d\n",param2,0,param4
+          ,param5,iVar2);
+  sVar1 = strlen(param_4);
+  *(short *)(param_3 + 4) = (short)sVar1 + 1;
+  return 0;
+}

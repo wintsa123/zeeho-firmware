@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 xmlStrdup 的调用。
+// 名称：xmlCreateEnumeration
+// 地址：0x5775c
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+undefined8 * xmlCreateEnumeration(int param_1)
+
+{
+  undefined8 *puVar1;
+  undefined4 uVar2;
+
+  puVar1 = (undefined8 *)(*xmlMalloc)(8);
+  if (puVar1 == (undefined8 *)0x0) {
+    FUN_00055320(0,"malloc failed");
+  }
+  else {
+    *puVar1 = 0;
+    if (param_1 != 0) {
+      uVar2 = xmlStrdup(param_1);
+      *(undefined4 *)((int)puVar1 + 4) = uVar2;
+    }
+  }
+  return puVar1;
+}

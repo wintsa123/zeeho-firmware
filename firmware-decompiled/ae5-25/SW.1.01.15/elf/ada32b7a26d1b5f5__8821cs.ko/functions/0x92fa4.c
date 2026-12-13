@@ -1,0 +1,12 @@
+// 功能：通过表中偏移 0x4588 处的函数指针转发调用。
+// 名称：rtw_hal_init_xmit_priv
+// 地址：0x92fa4
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_hal_init_xmit_priv(int param_1)
+
+{
+  (**(code **)(param_1 + 0x4588))();
+  return;
+}

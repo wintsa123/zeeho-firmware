@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 std::wfilebuf::wfilebuf 的调用。
+// 名称：wfilebuf
+// 地址：0xe3cd8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall std::wfilebuf::wfilebuf(wfilebuf *this,wfilebuf *param_1)
+
+{
+  wfilebuf(this,param_1);
+  return;
+}

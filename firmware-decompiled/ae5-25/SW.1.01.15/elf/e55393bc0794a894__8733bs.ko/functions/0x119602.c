@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 _rtw_write16、printk 的调用。
+// 名称：SetPacketRx
+// 地址：0x119602
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void SetPacketRx(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+
+  iVar1 = *(int *)(param_1 + 0x44f0);
+  if (param_2 == 0) {
+    *(undefined4 *)(iVar1 + 0x54) = 0;
+    _rtw_write16(param_1,0x6a0,0xffff);
+  }
+  else {
+    *(undefined4 *)(iVar1 + 0x54) = 0x70006107;
+    if (*(char *)(param_1 + 0x35a0) == '\x01') {
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: %s: pmppriv->network_macaddr=%02x:%02x:%02x:%02x:%02x:%02x\n",&_LC85,&_LC85
+               ,"SetPacketRx",*(undefined1 *)(param_1 + 0x3584),*(undefined1 *)(param_1 + 0x3585),
+               *(undefined1 *)(param_1 + 0x3586),*(undefined1 *)(param_1 + 0x3587),
+               *(undefined1 *)(param_1 + 0x3588),*(undefined1 *)(param_1 + 0x3589));
+      }
+      *(undefined4 *)(iVar1 + 0x54) = 0x100020ce;
+      _rtw_write16(param_1,0x6a0,0xffef);
+      *(undefined1 *)(param_1 + 0x3164) = 1;
+    }
+    else {
+      *(undefined4 *)(iVar1 + 0x54) = 0x70006907;
+      _rtw_write16(param_1,0x6a4,0xffff);
+    }
+    if (param_3 != 0) {
+      *(uint *)(iVar1 + 0x54) = *(uint *)(iVar1 + 0x54) | 8;
+    }
+  }
+  _rtw_write32(param_1,0x608,*(undefined4 *)(iVar1 + 0x54));
+  return;
+}

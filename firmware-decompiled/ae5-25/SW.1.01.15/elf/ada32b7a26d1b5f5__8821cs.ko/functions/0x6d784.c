@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见对 devobj_init、sdio_init 的调用。
+// 名称：rtw_drv_init
+// 地址：0x6d784
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_drv_init(int param_1,int param_2)
+
+{
+  char cVar1;
+  char *pcVar2;
+  int iVar3;
+  int iVar4;
+
+  pcVar2 = (char *)devobj_init();
+  if (pcVar2 != (char *)0x0) {
+    *(undefined1 **)(pcVar2 + 0xd18) = &_LANCHOR1;
+    *(char **)(param_1 + 0x54) = pcVar2;
+    *(int *)(pcVar2 + 0xd04) = param_1;
+    iVar3 = sdio_init();
+    if (iVar3 == 1) {
+      pcVar2[2] = '\x04';
+      cVar1 = *(char *)(param_2 + 8);
+      *pcVar2 = cVar1;
+      if ((cVar1 == '\f') && (pcVar2[1] = '%', 3 < rtw_drv_log_level)) {
+        printk("%s%sRTW: CHIP TYPE: RTL8821C\n",&_LC0,&_LC0);
+      }
+      rtw_reset_continual_io_error(pcVar2);
+      iVar3 = rtw_sdio_primary_adapter_init(pcVar2);
+      if (iVar3 == 0) {
+        if (3 < rtw_drv_log_level) {
+          printk("%s%sRTW: rtw_init_primary_adapter Failed!\n",&_LC0,&_LC0);
+        }
+      }
+      else {
+        iVar4 = rtw_os_ndevs_init(pcVar2);
+        if (iVar4 == 1) {
+          return 0;
+        }
+        FUN_0006cbb0(iVar3);
+      }
+      FUN_0006d4c0(param_1);
+      return 0xffffffed;
+    }
+    *(undefined4 *)(param_1 + 0x54) = 0;
+    devobj_deinit(pcVar2);
+  }
+  return 0xffffffed;
+}

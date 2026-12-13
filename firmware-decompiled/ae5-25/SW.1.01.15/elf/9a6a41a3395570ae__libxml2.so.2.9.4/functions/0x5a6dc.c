@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 xmlHashScan 的调用。
+// 名称：xmlValidateDocumentFinal
+// 地址：0x5a6dc
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+undefined4 xmlValidateDocumentFinal(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+
+  uVar1 = 0;
+  if (param_1 != 0) {
+    if (param_2 == 0) {
+      FUN_0005544c(param_1,0x209,"xmlValidateDocumentFinal: doc == NULL\n",0);
+      return 0;
+    }
+    uVar1 = *(undefined4 *)(param_2 + 0x44);
+    uVar2 = *(undefined4 *)(param_1 + 0x1c);
+    *(undefined4 *)(param_1 + 0x1c) = 0;
+    *(int *)(param_1 + 0x20) = param_2;
+    *(undefined4 *)(param_1 + 0x24) = 1;
+    xmlHashScan(uVar1,&LAB_000562b0_1,param_1);
+    uVar1 = *(undefined4 *)(param_1 + 0x24);
+    *(undefined4 *)(param_1 + 0x1c) = uVar2;
+  }
+  return uVar1;
+}

@@ -1,0 +1,109 @@
+// 功能：功能未能确认；可见对 rtw_rfctl_is_tx_blocked_by_ch_waiting、_alloc_mgtxmitframe 的调用。
+// 名称：issue_auth
+// 地址：0x326e8
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void issue_auth(int param_1,int param_2,int param_3)
+
+{
+  ushort uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  bool bVar8;
+  ushort local_2e;
+  uint local_2c [2];
+
+  iVar2 = rtw_rfctl_is_tx_blocked_by_ch_waiting(*(int *)(param_1 + 0x14) + 0x670);
+  if ((iVar2 == 0) && (iVar2 = _alloc_mgtxmitframe(param_1 + 0x1098,0), iVar2 != 0)) {
+    update_mgntframe_attrib(param_1,iVar2 + 8);
+    _rtw_memset(*(undefined4 *)(iVar2 + 0xd8),0,0x70);
+    iVar5 = *(int *)(iVar2 + 0xd8);
+    *(undefined2 *)(iVar5 + 0x30) = 0;
+    *(ushort *)(iVar5 + 0x46) = *(ushort *)(iVar5 + 0x46) & 0xf | *(short *)(param_1 + 0x70c) << 4;
+    *(short *)(param_1 + 0x70c) = *(short *)(param_1 + 0x70c) + 1;
+    *(ushort *)(iVar5 + 0x30) = *(ushort *)(iVar5 + 0x30) & 0xff03 | 0xb0;
+    iVar7 = iVar5 + 0x48;
+    *(undefined4 *)(iVar2 + 0x18) = 0x18;
+    if (param_2 == 0) {
+      uVar3 = get_my_bssid(param_1 + 0xb86);
+      _rtw_memcpy(iVar5 + 0x34,uVar3,6);
+      _rtw_memcpy(iVar5 + 0x3a,param_1 + 0x47c8,6);
+      uVar3 = get_my_bssid(param_1 + 0xb86);
+      _rtw_memcpy(iVar5 + 0x40,uVar3,6);
+      bVar8 = *(int *)(param_1 + 0xa70) == 1;
+      uVar4 = (uint)bVar8;
+      local_2e = (ushort)bVar8;
+      if ((*(int *)(param_1 + 0xa6c) == 3) &&
+         ((uVar4 & (*(uint *)(param_1 + 0xa5c) & 0x3ff) >> 9) != 0)) {
+        local_2c[0] = *(uint *)(param_1 + 0xa84);
+        *(uint *)(param_1 + 0xa84) = local_2c[0] + 1;
+        local_2c[0] = local_2c[0] | *(int *)(param_1 + 0xa80) << 0x1e;
+        iVar7 = rtw_set_fixed_ie(iVar7,4,local_2c,iVar2 + 0x18);
+        *(undefined1 *)(iVar2 + 0x23) = 4;
+      }
+      iVar6 = iVar2 + 0x18;
+      uVar3 = rtw_set_fixed_ie(iVar7,2,&local_2e,iVar6);
+      local_2e = (ushort)*(undefined4 *)(param_1 + 0xa6c);
+      uVar3 = rtw_set_fixed_ie(uVar3,2,&local_2e,iVar6);
+      local_2e = (ushort)param_3;
+      uVar3 = rtw_set_fixed_ie(uVar3,2,&local_2e,iVar6);
+      if ((*(int *)(param_1 + 0xa6c) == 3) &&
+         ((uVar4 & (*(uint *)(param_1 + 0xa5c) & 0x3ff) >> 9) != 0)) {
+        rtw_set_ie(uVar3,0x10,0x80,param_1 + 0xa88,iVar6);
+        *(ushort *)(iVar5 + 0x30) = *(ushort *)(iVar5 + 0x30) | 0x4000;
+        *(undefined2 *)(iVar2 + 0x14) = 0x18;
+        *(undefined1 *)(iVar2 + 0x21) = 1;
+        *(undefined1 *)(iVar2 + 0x24) = 4;
+        *(int *)(iVar2 + 0x18) = *(int *)(iVar2 + 0x18) + 4;
+      }
+    }
+    else {
+      _rtw_memcpy(iVar5 + 0x34,param_2 + 0x21,6);
+      _rtw_memcpy(iVar5 + 0x3a,param_1 + 0x47c8,6);
+      _rtw_memcpy(iVar5 + 0x40,param_1 + 0x47c8,6);
+      uVar1 = *(ushort *)(param_2 + 0xbf8);
+      if (param_3 == 0) {
+        iVar6 = iVar2 + 0x18;
+        local_2e = uVar1;
+        uVar3 = rtw_set_fixed_ie(iVar7,2,&local_2e,iVar6);
+        local_2e = (ushort)*(undefined4 *)(param_2 + 0xbf4);
+        uVar3 = rtw_set_fixed_ie(uVar3,2,&local_2e,iVar6);
+        local_2e = 0;
+        uVar3 = rtw_set_fixed_ie(uVar3,2,&local_2e,iVar6);
+        if (*(int *)(param_2 + 0xbf4) == 2) {
+          uVar4 = (*(uint *)(param_2 + 0x200) & 0x3ff) >> 9;
+          if (uVar1 == 0) {
+            uVar4 = 0;
+          }
+          if (uVar4 != 0) {
+            rtw_set_ie(uVar3,0x10,0x80,param_2 + 0xbfc,iVar6);
+          }
+        }
+      }
+      else {
+        local_2e = 0;
+        iVar6 = iVar2 + 0x18;
+        uVar3 = rtw_set_fixed_ie(iVar7,2,&local_2e,iVar6);
+        local_2e = (ushort)*(undefined4 *)(param_2 + 0xbf4);
+        uVar3 = rtw_set_fixed_ie(uVar3,2,&local_2e,iVar6);
+        local_2e = (ushort)param_3;
+        rtw_set_fixed_ie(uVar3,2,&local_2e,iVar6);
+      }
+    }
+    *(undefined4 *)(iVar2 + 0x1c) = *(undefined4 *)(iVar2 + 0x18);
+    rtw_wep_encrypt(param_1,iVar2);
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: %s to %02x:%02x:%02x:%02x:%02x:%02x status:%u\n",&_LC1,&_LC1,"issue_auth",
+             *(undefined1 *)(iVar5 + 0x34),*(undefined1 *)(iVar5 + 0x35),
+             *(undefined1 *)(iVar5 + 0x36),*(undefined1 *)(iVar5 + 0x37),
+             *(undefined1 *)(iVar5 + 0x38),*(undefined1 *)(iVar5 + 0x39),param_3);
+    }
+    dump_mgntframe(param_1,iVar2);
+  }
+  return;
+}

@@ -1,0 +1,123 @@
+// 功能：功能未能确认；函数体调用了 FUN_000e784c。
+// 名称：FUN_000e79e8
+// 地址：0xe79e8
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_000e79e8(void)
+
+{
+  float *pfVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  float fVar10;
+  float fVar11;
+  float fVar12;
+  float fVar13;
+  float fVar14;
+  float fVar15;
+  float fVar16;
+  float fVar17;
+  float fVar18;
+  float fVar19;
+  float fVar20;
+  float fVar21;
+  float fVar22;
+  float fVar23;
+  float fVar24;
+  float fVar25;
+
+  fVar11 = DAT_00a7f24c;
+  fVar13 = DAT_00a7f244;
+  pfVar1 = (float *)FUN_000e784c();
+  fVar3 = pfVar1[0x15];
+  fVar6 = pfVar1[0x17];
+  fVar23 = pfVar1[0x11] + pfVar1[0x13];
+  fVar9 = pfVar1[0x1e];
+  fVar15 = pfVar1[0x16];
+  fVar14 = pfVar1[0x14];
+  fVar12 = pfVar1[0x1c];
+  fVar2 = pfVar1[0x1d];
+  fVar4 = pfVar1[0x11] - pfVar1[0x13];
+  fVar5 = pfVar1[0x1f];
+  fVar25 = pfVar1[0x18] + pfVar1[0x1a];
+  fVar24 = pfVar1[0x10] + pfVar1[0x12];
+  fVar22 = pfVar1[0x19] + pfVar1[0x1b];
+  fVar19 = pfVar1[0x19] - pfVar1[0x1b];
+  fVar10 = (fVar15 - fVar14) + fVar4;
+  fVar16 = pfVar1[0x10] - pfVar1[0x12];
+  fVar7 = (fVar23 - (fVar3 + fVar6)) * 0.70710677;
+  fVar21 = fVar24 - (fVar15 + fVar14);
+  fVar17 = pfVar1[0x18] - pfVar1[0x1a];
+  fVar8 = (fVar9 - fVar12) + fVar19;
+  fVar4 = (fVar14 - fVar15) + fVar4;
+  fVar24 = fVar24 + fVar15 + fVar14;
+  fVar18 = (fVar3 - fVar6) + fVar16;
+  fVar14 = fVar25 + fVar9 + fVar12;
+  fVar19 = (fVar12 - fVar9) + fVar19;
+  fVar25 = (fVar25 - (fVar9 + fVar12)) * 0.70710677;
+  fVar20 = fVar7 + fVar21 * 0.70710677;
+  fVar12 = (fVar22 - (fVar2 + fVar5)) * 0.70710677;
+  fVar15 = fVar13 * fVar10 - fVar11 * fVar18;
+  fVar9 = fVar11 * fVar10 + fVar13 * fVar18;
+  fVar10 = (fVar5 - fVar2) + fVar17;
+  fVar16 = (fVar6 - fVar3) + fVar16;
+  fVar17 = (fVar2 - fVar5) + fVar17;
+  fVar22 = fVar22 + fVar2 + fVar5;
+  fVar23 = fVar23 + fVar3 + fVar6;
+  fVar2 = fVar13 * fVar8 + fVar11 * fVar17;
+  fVar3 = fVar13 * fVar4 + fVar11 * fVar16;
+  fVar18 = fVar11 * fVar10;
+  fVar8 = fVar11 * fVar8;
+  fVar5 = fVar11 * fVar19 + fVar13 * fVar10;
+  pfVar1[0x10] = *pfVar1 - (fVar14 + fVar24);
+  fVar10 = fVar11 * fVar4 - fVar13 * fVar16;
+  fVar17 = fVar13 * fVar17;
+  fVar13 = fVar13 * fVar19;
+  pfVar1[0x18] = (fVar22 - fVar23) + pfVar1[8];
+  pfVar1[8] = (fVar23 - fVar22) + pfVar1[8];
+  fVar7 = fVar7 + fVar21 * -0.70710677;
+  pfVar1[0x11] = pfVar1[1] - (fVar22 + fVar23);
+  fVar6 = fVar20 + (fVar25 - fVar12);
+  *pfVar1 = *pfVar1 + fVar14 + fVar24;
+  pfVar1[0x19] = (fVar24 - fVar14) + pfVar1[9];
+  pfVar1[9] = (fVar14 - fVar24) + pfVar1[9];
+  pfVar1[1] = pfVar1[1] + fVar22 + fVar23;
+  fVar4 = fVar25 + fVar12;
+  pfVar1[0x14] = pfVar1[4] - fVar6;
+  fVar11 = pfVar1[0xd];
+  fVar16 = fVar17 - fVar8;
+  pfVar1[4] = pfVar1[4] + fVar6;
+  pfVar1[0xd] = ((fVar25 - fVar12) - fVar20) + fVar11;
+  pfVar1[0x1d] = (fVar12 - fVar25) + fVar20 + fVar11;
+  pfVar1[0x1c] = (fVar4 - fVar7) + pfVar1[0xc];
+  pfVar1[0xc] = (fVar7 - fVar4) + pfVar1[0xc];
+  pfVar1[0x15] = pfVar1[5] - (fVar7 + fVar4);
+  fVar14 = fVar9 + fVar16;
+  fVar11 = fVar18 - fVar13;
+  pfVar1[0x12] = pfVar1[2] - fVar14;
+  fVar23 = fVar3 + fVar11;
+  pfVar1[0x13] = pfVar1[3] - (fVar15 + fVar2);
+  pfVar1[0x1f] = (fVar13 - fVar18) + fVar3 + pfVar1[0xf];
+  pfVar1[0x16] = pfVar1[6] - fVar23;
+  pfVar1[2] = pfVar1[2] + fVar14;
+  pfVar1[0x1b] = (fVar8 - fVar17) + fVar9 + pfVar1[0xb];
+  pfVar1[0xb] = (fVar16 - fVar9) + pfVar1[0xb];
+  pfVar1[0x1a] = (fVar2 - fVar15) + pfVar1[10];
+  pfVar1[10] = (fVar15 - fVar2) + pfVar1[10];
+  pfVar1[6] = pfVar1[6] + fVar23;
+  pfVar1[0xf] = (fVar11 - fVar3) + pfVar1[0xf];
+  pfVar1[0x1e] = (fVar5 - fVar10) + pfVar1[0xe];
+  pfVar1[5] = pfVar1[5] + fVar7 + fVar4;
+  pfVar1[3] = pfVar1[3] + fVar15 + fVar2;
+  pfVar1[0xe] = (fVar10 - fVar5) + pfVar1[0xe];
+  pfVar1[0x17] = pfVar1[7] - (fVar10 + fVar5);
+  pfVar1[7] = pfVar1[7] + fVar10 + fVar5;
+  return;
+}

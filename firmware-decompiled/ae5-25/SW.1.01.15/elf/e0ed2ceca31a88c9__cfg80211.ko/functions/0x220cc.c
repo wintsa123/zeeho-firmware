@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 software_udf、__alloc_skb 的调用。
+// 名称：cfg80211_new_sta
+// 地址：0x220cc
+// 组件：cfg80211.ko
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void cfg80211_new_sta(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  code *pcVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar4 = **(int **)(param_1 + 0x1cc);
+  if (iVar4 == 0) {
+                    /* WARNING: Does not return */
+    pcVar1 = (code *)software_udf(2,0x22172);
+    (*pcVar1)();
+  }
+  iVar3 = __alloc_skb(0xf40,param_4,0,0xffffffff);
+  if (iVar3 != 0) {
+    iVar4 = FUN_00021850(iVar3,0x13,0,0,0,iVar4 + -0x140,param_1,param_2,param_3);
+    uVar2 = ___netdev_alloc_skb;
+    if (iVar4 < 0) {
+      kfree_skb(iVar3);
+    }
+    else if (DAT_0003540c < 4) {
+      if (_LANCHOR1 == '\0') {
+        _LANCHOR1 = '\x01';
+        warn_slowpath_null("include/net/genetlink.h",0x126);
+      }
+    }
+    else {
+      iVar4 = DAT_00035410 + 3;
+      *(int *)(iVar3 + 0x28) = iVar4;
+      netlink_broadcast(uVar2,iVar3,0,iVar4,param_4);
+    }
+  }
+  return;
+}

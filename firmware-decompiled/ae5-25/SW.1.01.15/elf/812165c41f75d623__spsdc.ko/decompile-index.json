@@ -1,0 +1,410 @@
+{
+  "target_sha256": "812165c41f75d6232c27ecd219c406d016a2403cc47ef753c89d7ba1e22d66c5",
+  "input_sha256": "812165c41f75d6232c27ecd219c406d016a2403cc47ef753c89d7ba1e22d66c5",
+  "component": "spsdc.ko",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 40,
+    "external": 55,
+    "entries": 95,
+    "functions": 40,
+    "unconfirmed": 31,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "9deea47bcc15f372b17d14b87b50cfb70ce5a3164c1cb5fef181a811b504e66b",
+  "functions": [
+    {
+      "address": "0x10024",
+      "name": "spsdc_enable_sdio_irq",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10024.c",
+      "sha256": "03dd7045750134a01e0b81d19de9f716d4a3faec1a8cf06be653b0d337ddcb64",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1005c",
+      "name": "spsdc_drv_resume",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1005c.c",
+      "sha256": "98893418d6d7410e276e17cba3f6ac0c880f41fea5d1b17c813538cf90418c14",
+      "status": "written"
+    },
+    {
+      "address": "0x10060",
+      "name": "spsdc_irq",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10060.c",
+      "sha256": "ef9cf16b8052d325e9f3899cf0de6f6594968d1eea9c9d85a66c00b830b9d1fc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x100e0",
+      "name": "FUN_000100e0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x100e0.c",
+      "sha256": "620db0cca314cd03f237076b7d5e096ad0f4647a6c68c84b7afd8d1202d56393",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10248",
+      "name": "FUN_00010248",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10248.c",
+      "sha256": "74dc3a713aad2c61d12f0548f2c54cc2986ee5b0dd222eb1cf157f22cac570f2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10320",
+      "name": "FUN_00010320",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10320.c",
+      "sha256": "cf7245d021048596e590d949fbf6d7d13fd5c5f58781e7e55e8d347b6bac9509",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x103a8",
+      "name": "FUN_000103a8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x103a8.c",
+      "sha256": "f57dc1d870f48912cffcfa0ea1a80820c64d1d9535f0eec1b9442e928a47d8f2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10650",
+      "name": "spsdc_drv_suspend",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10650.c",
+      "sha256": "8cac8f09d701bb8f086d783c4029d6593cce49203cd5684384c3667cb974cda1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10668",
+      "name": "spsdc_drv_remove",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10668.c",
+      "sha256": "6b18a4813d1f67f10f85627d46f7c282e9ae926303c0ce42b95b3482e3ca57d2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x106e4",
+      "name": "config_bus_clock_store",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x106e4.c",
+      "sha256": "081cc52fc390d3c88c86d925c33046d97f826020487292e2c4cf146799f3ca23",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10720",
+      "name": "config_dma_int_threshold_store",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10720.c",
+      "sha256": "a70d258948d5cad9e04953fb54dc226d214b8cd003fc1bc301443dab64059b17",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10740",
+      "name": "config_timeout_factor_store",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10740.c",
+      "sha256": "f19e0aea9a28f526c092e3ff44198c07f3e780f9b0bf80b6c979c0f4b4f5c3cf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10764",
+      "name": "loglevel_store",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10764.c",
+      "sha256": "80978db4ba917b41667c3d15ad16c9385348ae40102052af99c513cbd4637693",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1079c",
+      "name": "loglevel_show",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1079c.c",
+      "sha256": "4be30d6bf55477406740f53c621346adc2827d443799d54947b0541a56df7a67",
+      "status": "written"
+    },
+    {
+      "address": "0x107b8",
+      "name": "config_timeout_factor_show",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x107b8.c",
+      "sha256": "8b785d8d62506c0cd34c84c275a469ec823baadbaae8d5ffeb7e492f074cf362",
+      "status": "written"
+    },
+    {
+      "address": "0x107d0",
+      "name": "config_timeout_counter_show",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x107d0.c",
+      "sha256": "2a444f0d9ec25098e710aae0012ed0aeb6d72db1eb6568fe2adfa6ba39ff8170",
+      "status": "written"
+    },
+    {
+      "address": "0x107ec",
+      "name": "config_dma_int_threshold_show",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x107ec.c",
+      "sha256": "6ec018d43ffe652929789f0d2c2b1ffaef87d1ac63107377cbb8dae603c2aea4",
+      "status": "written"
+    },
+    {
+      "address": "0x10800",
+      "name": "config_dmapio_mode_show",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10800.c",
+      "sha256": "c5b4b4d1d3d60495798ab2e914cff4e2d6ea6a644e7854e1fa781775493fe131",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1083c",
+      "name": "config_bus_width_show",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1083c.c",
+      "sha256": "8fe9ae9608885cc773418d8e34aa40cdf87c0305e9826c79558176d7c6138997",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10868",
+      "name": "config_mode_show",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10868.c",
+      "sha256": "4eec2de1468c4f9ea17f8f7e81e87025da6afeba2caac21c29742fde90143b77",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10890",
+      "name": "config_bus_clock_show",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10890.c",
+      "sha256": "6080cc8aee94c0e104ff55ad792576a40b4d0f3f70b2d08a43e98312b9957a92",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x108cc",
+      "name": "config_controller_clock_show",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x108cc.c",
+      "sha256": "a5309337b7318000b8208be2ada453dbc2521d774a46c991f9a39844c8ed10af",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x108e8",
+      "name": "FUN_000108e8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x108e8.c",
+      "sha256": "9ec826653cb677293218f21e20c4bec7b0feaea80197f33ee2ec3abe98d93ddb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10a20",
+      "name": "config_show",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10a20.c",
+      "sha256": "2cbf48bea67718ee74b66a5ac9520c9a8265680f8ddbdd36d717bb38d2a7f9a4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10b24",
+      "name": "config_store",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10b24.c",
+      "sha256": "f4ded58bbb75e682c5efddce01689bda7d8754dada3ab8a2ca6032cd3b706353",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10c9c",
+      "name": "FUN_00010c9c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10c9c.c",
+      "sha256": "30ab12d164b21c86780c40da847321963de605d643304c3c9b840f39faa32edb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10d74",
+      "name": "tsklet_func_finish_req",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d74.c",
+      "sha256": "8673a263932dd21aa28f5e68f93d419dbd299221631a7304a876f2ad757eca41",
+      "status": "written"
+    },
+    {
+      "address": "0x10d80",
+      "name": "spsdc_get_cd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d80.c",
+      "sha256": "7ca75b067dc54d907828eb5933b1fc53e0cdb3358f09d5d71f2a0735e845b607",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10d94",
+      "name": "spsdc_request",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d94.c",
+      "sha256": "6970b733f087fc94525aebb682b3d0880b4389c2968d22e44b0a3f9933614af6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1131c",
+      "name": "config_bus_width_store",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1131c.c",
+      "sha256": "31319ca215b37eff49e056565c3be97060131d99ce8fdd58c22fd09fafb45cc8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11398",
+      "name": "timeout_timer_func",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11398.c",
+      "sha256": "bffee42ecff241ea9651ea21d9483274a09f9bb65b4ca4902c221531ac9b4794",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11514",
+      "name": "config_dmapio_mode_store",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11514.c",
+      "sha256": "81ac6d036ab0fe0ec62972eacc6605c2dd1bdf367bfc8cb214803a604b8508b1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11548",
+      "name": "config_mode_store",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11548.c",
+      "sha256": "c7ed88916168879b2e572ce0b8a3db2c0707818d4cf73742e2ceb05bdb85fdd1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x115a8",
+      "name": "spsdc_pm_runtime_resume",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x115a8.c",
+      "sha256": "cb72d71f5d6375ae85ab243d892ca2ea0d84b3aaca8de0099fbbae5b55523749",
+      "status": "written"
+    },
+    {
+      "address": "0x115ac",
+      "name": "spsdc_pm_runtime_suspend",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x115ac.c",
+      "sha256": "d3b646678399dec7ad84f4609479e626cc1464db70d65ab7186d18781d657b9b",
+      "status": "written"
+    },
+    {
+      "address": "0x115b0",
+      "name": "FUN_000115b0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x115b0.c",
+      "sha256": "f1c43ed4b3b40dfac213d9b0eb94a86adff2b3c628495e29c2ee7cae688283bd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1163c",
+      "name": "spsdc_set_ios",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1163c.c",
+      "sha256": "223a2fdb7983bf6492ea15c58e97824b865a4e47a055a216c1cd3da2e2820afb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x118b4",
+      "name": "spsdc_drv_probe",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x118b4.c",
+      "sha256": "4484c79bb621a9bcfcae1fe6568e534af815f72c30b3fa26a33ca30e4d4178be",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11b00",
+      "name": "init_module",
+      "block": ".init.text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11b00.c",
+      "sha256": "5531f3793041a6955bfd57094c8931f2e6c4ca18c5d26b5e53450ea652d8d188",
+      "status": "written"
+    },
+    {
+      "address": "0x11bd0",
+      "name": "cleanup_module",
+      "block": ".exit.text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11bd0.c",
+      "sha256": "786a6308183146825c027a0406ad97cc08910e3f36a4f96c077ada2aae9f756e",
+      "unconfirmed": true,
+      "status": "written"
+    }
+  ]
+}

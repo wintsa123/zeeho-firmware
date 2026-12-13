@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 2 处的操作。
+// 名称：FUN_00052078
+// 地址：0x52078
+// 组件：gocsdk
+// 反编译器：Ghidra 12.2
+
+void FUN_00052078(undefined4 *param_1,undefined4 param_2)
+
+{
+  param_1[1] = param_2;
+  param_1[3] = 1;
+  *(undefined1 *)(param_1 + 2) = 0;
+  *param_1 = &PTR_LAB_000af638;
+  param_1[4] = 0;
+  param_1[5] = 0;
+  param_1[6] = 0;
+  return;
+}

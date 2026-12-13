@@ -1,0 +1,113 @@
+// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 名称：rtw_sta_media_status_rpt
+// 地址：0x2b180
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_sta_media_status_rpt(int param_1,int param_2,int param_3)
+
+{
+  byte bVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  uint uVar5;
+  undefined4 uVar6;
+
+  if (param_2 == 0) {
+    if (rtw_drv_log_level != 0) {
+      printk("%s%sRTW: %s(%s) sta is NULL\n",&_LC0,&_LC0,"rtw_sta_media_status_rpt",
+             *(undefined4 *)(param_1 + 0x463c));
+    }
+    warn_slowpath_null("../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme.c",0xb88);
+    return;
+  }
+  if (*(byte *)(*(int *)(param_1 + 0x14) + 0x134) <= *(byte *)(param_2 + 0x20)) {
+    if (rtw_drv_log_level != 0) {
+      printk("%s%sRTW: %s(%s) invalid macid:%u\n",&_LC0,&_LC0,"rtw_sta_media_status_rpt",
+             *(undefined4 *)(param_1 + 0x463c),*(byte *)(param_2 + 0x20));
+    }
+    warn_slowpath_null("../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme.c",0xb8f);
+    return;
+  }
+  iVar4 = *(int *)(param_1 + 0x14) + 0x134;
+  iVar2 = rtw_macid_is_used(iVar4);
+  if (iVar2 == 0) {
+    if (rtw_drv_log_level != 0) {
+      printk("%s%sRTW: %s(%s) macid:%u not is used, set connected to 0\n",&_LC0,&_LC0,
+             "rtw_sta_media_status_rpt",*(undefined4 *)(param_1 + 0x463c),
+             *(undefined1 *)(param_2 + 0x20));
+    }
+    warn_slowpath_null("../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme.c",0xb97);
+    uVar6 = 0;
+    uVar5 = 0;
+    iVar4 = 0;
+    param_3 = 0;
+  }
+  else if (param_3 == 0) {
+    uVar6 = 0;
+    uVar5 = 0;
+    iVar4 = 0;
+  }
+  else {
+    iVar2 = rtw_macid_is_bmc(iVar4,*(undefined1 *)(param_2 + 0x20));
+    if (iVar2 == 0) {
+      bVar1 = *(byte *)(param_2 + 0xcf8);
+      if (bVar1 == 0) {
+        uVar5 = 0;
+        iVar4 = 0;
+      }
+      else {
+        iVar4 = is_miracast_enabled(param_1);
+        if (iVar4 == 0) {
+          uVar5 = 0;
+        }
+        else {
+          uVar5 = (bVar1 & 3) >> 1;
+        }
+      }
+      uVar3 = *(uint *)(param_1 + 0x18);
+      if ((uVar3 & 8) == 0) {
+        if ((uVar3 & 0x10) == 0) {
+          if ((uVar3 & 0x60) == 0) {
+            if ((uVar3 & 0x200) == 0) {
+              uVar6 = 0;
+            }
+            else {
+              uVar6 = 7;
+            }
+          }
+          else {
+            uVar6 = 6;
+          }
+          goto LAB_0002b254;
+        }
+        if (*(int *)(param_1 + 0x4374) != 3) {
+          uVar6 = 1;
+          goto LAB_0002b254;
+        }
+        uVar6 = 3;
+      }
+      else {
+        if (*(int *)(param_1 + 0x4374) != 2) {
+          uVar6 = 2;
+          goto LAB_0002b254;
+        }
+        uVar6 = 4;
+      }
+      if ((*(int *)(param_1 + 0x44d0) != 0) || (*(short *)(param_1 + 0x44d4) != 0)) {
+        rtw_st_ctl_register(param_2 + 0xd10,0,&_LANCHOR1);
+      }
+    }
+    else {
+      uVar6 = 0;
+      uVar5 = 0;
+      iVar4 = 0;
+      param_3 = iVar2;
+    }
+  }
+LAB_0002b254:
+  rtw_hal_set_FwMediaStatusRpt_single_cmd
+            (param_1,param_3,iVar4,uVar5,uVar6,*(undefined1 *)(param_2 + 0x20));
+  return;
+}

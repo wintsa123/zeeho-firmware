@@ -1,0 +1,5510 @@
+[
+  {
+    "address": "0xd1000",
+    "name": "pos",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::pos",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1008",
+    "name": "setFont",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsTextItem::setFont",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd100c",
+    "name": "setOpacity",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::setOpacity",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1010",
+    "name": "_M_dispose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_dispose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1014",
+    "name": "dragMoveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::dragMoveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1018",
+    "name": "mouseReleaseEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::mouseReleaseEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd101c",
+    "name": "setGraphicsEffect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setGraphicsEffect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1020",
+    "name": "QPen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPen::QPen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1024",
+    "name": "TouchPoint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTouchEvent::TouchPoint::TouchPoint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1028",
+    "name": "resizeEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::resizeEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd102c",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::WifiControl::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1030",
+    "name": "setItemIndexMethod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsScene::setItemIndexMethod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1034",
+    "name": "QGraphicsLineItem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsLineItem::QGraphicsLineItem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1038",
+    "name": "mouseDoubleClickEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::mouseDoubleClickEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd103c",
+    "name": "getPriority",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityProperty::getPriority",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1040",
+    "name": "api_btphone_AcceptCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::api_btphone_AcceptCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1044",
+    "name": "mcucom_get_PowerONandOFFStatus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_PowerONandOFFStatus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd104c",
+    "name": "toString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDateTime::toString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1050",
+    "name": "focusInEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::focusInEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1054",
+    "name": "setVisible",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::setVisible",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1058",
+    "name": "metric",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::metric",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd105c",
+    "name": "dragMoveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::dragMoveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1060",
+    "name": "toLocal8Bit_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::toLocal8Bit_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1064",
+    "name": "focusOutEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::focusOutEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1068",
+    "name": "setX",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::setX",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd106c",
+    "name": "heightForWidth",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::heightForWidth",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1074",
+    "name": "get_ipc_setItem3",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::get_ipc_setItem3",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1078",
+    "name": "setLetterSpacing",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFont::setLetterSpacing",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd107c",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1084",
+    "name": "QColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::QColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1088",
+    "name": "QTranslator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTranslator::QTranslator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd108c",
+    "name": "arg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::arg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1094",
+    "name": "mouseMoveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::mouseMoveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1098",
+    "name": "setZValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::setZValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd109c",
+    "name": "toUtf8_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::toUtf8_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10a0",
+    "name": "update",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::update",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10a4",
+    "name": "activate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::activate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10a8",
+    "name": "drawPixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::drawPixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10ac",
+    "name": "sizeHint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::sizeHint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10b0",
+    "name": "QTextOption",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextOption::QTextOption",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10b4",
+    "name": "drawForeground",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::drawForeground",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10bc",
+    "name": "tabletEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::tabletEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10c0",
+    "name": "resize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::resize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10c4",
+    "name": "setRenderHints",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::setRenderHints",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10c8",
+    "name": "split",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::split",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10cc",
+    "name": "eventFilter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::eventFilter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10d0",
+    "name": "paint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::paint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10d4",
+    "name": "setWeight",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFont::setWeight",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10d8",
+    "name": "childEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::childEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10dc",
+    "name": "mcucom_get_TripInfo_2",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_TripInfo_2",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10e0",
+    "name": "get_ipc_setItem6",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::get_ipc_setItem6",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10e4",
+    "name": "mouseMoveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::mouseMoveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10e8",
+    "name": "_S_copy_chars",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_S_copy_chars",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10ec",
+    "name": "setColorAt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGradient::setColorAt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10f0",
+    "name": "installTranslator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QCoreApplication::installTranslator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10f4",
+    "name": "QFont",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFont::QFont",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10f8",
+    "name": "__system_properties_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__system_properties_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd10fc",
+    "name": "QGraphicsPixmapItem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::QGraphicsPixmapItem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1100",
+    "name": "setQObjectShared",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1104",
+    "name": "day",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDate::day",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1108",
+    "name": "m_signal_callprogress",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::m_signal_callprogress",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd110c",
+    "name": "playNextSig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::playNextSig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1110",
+    "name": "~QDateTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDateTime::~QDateTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1114",
+    "name": "slots_getFrontWheelInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::slots_getFrontWheelInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1118",
+    "name": "mcucom_get_vehicle_info3",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info3",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd111c",
+    "name": "freeData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::freeData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1120",
+    "name": "paintEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::paintEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1124",
+    "name": "arg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::arg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1128",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ImplicitRuleManager::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd112c",
+    "name": "QGraphicsObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsObject::QGraphicsObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1134",
+    "name": "getCbk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityProperty::getCbk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1138",
+    "name": "minimumSizeHint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::minimumSizeHint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd113c",
+    "name": "raise",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::raise",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1140",
+    "name": "slots_getRearTirePressureFastLoss",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::slots_getRearTirePressureFastLoss",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1144",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1148",
+    "name": "slots_battery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseWidget::slots_battery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd114c",
+    "name": "viewportEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::viewportEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1150",
+    "name": "moveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::moveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1154",
+    "name": "get_save_wifi_info",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::WifiControl::get_save_wifi_info",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1158",
+    "name": "mcucom_get_TripInfo_total",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_TripInfo_total",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd115c",
+    "name": "replace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::replace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1160",
+    "name": "getBtPhoneState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::getBtPhoneState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1164",
+    "name": "api_btphone_RejectCall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::api_btphone_RejectCall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1168",
+    "name": "getInfoModule",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::InfoModulePlugin::getInfoModule",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd116c",
+    "name": "processEvents",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QCoreApplication::processEvents",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1170",
+    "name": "getLockAndCharge",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::getLockAndCharge",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1174",
+    "name": "getBlackLightLv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DisplayControl::getBlackLightLv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1178",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd117c",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1180",
+    "name": "setMessage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ComDialog::setMessage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1184",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1188",
+    "name": "setSystemVolume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::setSystemVolume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd118c",
+    "name": "metaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::metaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1190",
+    "name": "dropEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::dropEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1194",
+    "name": "setUiObj",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityProperty::setUiObj",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1198",
+    "name": "dragEnterEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::dragEnterEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd119c",
+    "name": "state",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTouchEvent::TouchPoint::state",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11a0",
+    "name": "time",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDateTime::time",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11a4",
+    "name": "__cxa_rethrow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11a8",
+    "name": "~QLabel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::~QLabel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11ac",
+    "name": "km_to_mile",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::swap::km_to_mile",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11b0",
+    "name": "dashclustorModule_getBtDeviceInfo960",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DashClustorModule::dashclustorModule_getBtDeviceInfo960",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11b4",
+    "name": "setCompositionMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::setCompositionMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11b8",
+    "name": "~QGraphicsPixmapItem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::~QGraphicsPixmapItem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11bc",
+    "name": "name",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::name",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11c0",
+    "name": "mcucom_get_tireInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_tireInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11c4",
+    "name": "__gxx_personality_v0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11c8",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtDevice::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11cc",
+    "name": "__aeabi_uidivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_uidivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11d0",
+    "name": "~QGraphicsItem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::~QGraphicsItem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11d4",
+    "name": "closeEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::closeEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11d8",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11e0",
+    "name": "setPixelSize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFont::setPixelSize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11e4",
+    "name": "currentTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTime::currentTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11e8",
+    "name": "~QTimer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTimer::~QTimer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11ec",
+    "name": "keyPressEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseView::keyPressEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11f0",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11f4",
+    "name": "inputMethodEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::inputMethodEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11f8",
+    "name": "arg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::arg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd11fc",
+    "name": "dragLeaveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::dragLeaveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1200",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ServiceManager::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1204",
+    "name": "get_ipc_setItem4",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::get_ipc_setItem4",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1208",
+    "name": "QGraphicsDropShadowEffect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsDropShadowEffect::QGraphicsDropShadowEffect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd120c",
+    "name": "setFocus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setFocus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1210",
+    "name": "number",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::number",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1214",
+    "name": "event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1218",
+    "name": "currentDateTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDateTime::currentDateTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd121c",
+    "name": "~QPalette",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPalette::~QPalette",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1220",
+    "name": "debug",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::debug",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1224",
+    "name": "get_ipc_cfgwordfun",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::get_ipc_cfgwordfun",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1228",
+    "name": "ceilf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ceilf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd122c",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1230",
+    "name": "setTransformationMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::setTransformationMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1234",
+    "name": "Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ios_base::Init::Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1238",
+    "name": "operator<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd123c",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1240",
+    "name": "dynamicMetaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObjectData::dynamicMetaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1244",
+    "name": "slot_setItem3_updata",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseWidget::slot_setItem3_updata",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1248",
+    "name": "QColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::QColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd124c",
+    "name": "QProgressBar",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProgressBar::QProgressBar",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1250",
+    "name": "minusCurrentVolume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::minusCurrentVolume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1254",
+    "name": "disconnectNotify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::disconnectNotify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1258",
+    "name": "registerNormalizedTypedef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaType::registerNormalizedTypedef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd125c",
+    "name": "setFont",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::setFont",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1260",
+    "name": "toInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::toInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1264",
+    "name": "~QTextOption",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextOption::~QTextOption",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1268",
+    "name": "sizeHint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::sizeHint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd126c",
+    "name": "drawLines",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::drawLines",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1270",
+    "name": "inputMethodQuery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::inputMethodQuery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1274",
+    "name": "drawBackground",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::drawBackground",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1278",
+    "name": "get_btphone_BtPairingReqInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::get_btphone_BtPairingReqInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd127c",
+    "name": "rotation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::rotation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1284",
+    "name": "pixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::pixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1288",
+    "name": "~TouchPoint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTouchEvent::TouchPoint::~TouchPoint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd128c",
+    "name": "setupViewport",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::setupViewport",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1290",
+    "name": "left",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::left",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1294",
+    "name": "keyReleaseEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::keyReleaseEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1298",
+    "name": "focusPolicy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::focusPolicy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd129c",
+    "name": "mcucom_get_pilotlight_and_pop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_pilotlight_and_pop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12a0",
+    "name": "drawText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::drawText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12a4",
+    "name": "detach",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12a8",
+    "name": "__throw_bad_alloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_bad_alloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12ac",
+    "name": "isVisible",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::isVisible",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12b0",
+    "name": "QPalette",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPalette::QPalette",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12b4",
+    "name": "mouseReleaseEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::mouseReleaseEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12b8",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleControl::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12bc",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12c0",
+    "name": "fromLocal8Bit_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromLocal8Bit_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12c4",
+    "name": "restore",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::restore",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12c8",
+    "name": "month",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDate::month",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12cc",
+    "name": "keyReleaseEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseView::keyReleaseEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12d0",
+    "name": "disconnectImpl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::disconnectImpl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12d4",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12d8",
+    "name": "keyReleaseEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::keyReleaseEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12dc",
+    "name": "~QTextFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextFormat::~QTextFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12e0",
+    "name": "setText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::setText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12e4",
+    "name": "isModuleReady",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::InfoModule::isModuleReady",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12e8",
+    "name": "~QProcessEnvironment",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProcessEnvironment::~QProcessEnvironment",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12ec",
+    "name": "setBrush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::setBrush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12f0",
+    "name": "atoi",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::atoi",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12f4",
+    "name": "~QVariant",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::~QVariant",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12f8",
+    "name": "redirected",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::redirected",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd12fc",
+    "name": "registerConverterFunction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaType::registerConverterFunction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1300",
+    "name": "enterEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::enterEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1304",
+    "name": "fromAscii_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromAscii_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1308",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd130c",
+    "name": "unregisterConverterFunction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaType::unregisterConverterFunction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1310",
+    "name": "button_long_click_down_1s",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseWidget::button_long_click_down_1s",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1314",
+    "name": "~QGraphicsView",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::~QGraphicsView",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1318",
+    "name": "setRgb",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::setRgb",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd131c",
+    "name": "setPen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::setPen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1320",
+    "name": "QFontMetrics",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFontMetrics::QFontMetrics",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1324",
+    "name": "setStart",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLinearGradient::setStart",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1328",
+    "name": "setGeometry",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setGeometry",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd132c",
+    "name": "debug",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::debug",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1334",
+    "name": "customEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::customEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1338",
+    "name": "blockFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::blockFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd133c",
+    "name": "get_ipc_vehData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::get_ipc_vehData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1340",
+    "name": "type",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::type",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1344",
+    "name": "sizeHint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::sizeHint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1348",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd134c",
+    "name": "setPen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsLineItem::setPen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1350",
+    "name": "setPointSize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFont::setPointSize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1354",
+    "name": "setHorizontalScrollBarPolicy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractScrollArea::setHorizontalScrollBarPolicy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1358",
+    "name": "clear",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::clear",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd135c",
+    "name": "setPlainText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsTextItem::setPlainText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1360",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1364",
+    "name": "setBlurRadius",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsDropShadowEffect::setBlurRadius",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1368",
+    "name": "contains",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::contains",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd136c",
+    "name": "__aeabi_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1370",
+    "name": "C_to_F",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::swap::C_to_F",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1374",
+    "name": "QGraphicsTextItem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsTextItem::QGraphicsTextItem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1378",
+    "name": "playStartSig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::playStartSig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd137c",
+    "name": "collidesWithItem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::collidesWithItem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1380",
+    "name": "api_getCalltime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::api_getCalltime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1384",
+    "name": "nativeEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseView::nativeEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1388",
+    "name": "actionEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::actionEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd138c",
+    "name": "setExtension",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::setExtension",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1390",
+    "name": "focusInEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::focusInEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1394",
+    "name": "isActiveWindow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::isActiveWindow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1398",
+    "name": "hideEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::hideEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd139c",
+    "name": "scale",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::scale",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13a0",
+    "name": "initPainter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::initPainter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13a4",
+    "name": "slots_CustomDialog",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::slots_CustomDialog",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13a8",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13ac",
+    "name": "~QFont",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFont::~QFont",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13b0",
+    "name": "qRegisterResourceData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qRegisterResourceData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13b4",
+    "name": "ipc_set_camera",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::ipc_set_camera",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13b8",
+    "name": "setPos",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::setPos",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13bc",
+    "name": "mcucom_get_weather_festival",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_weather_festival",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13c0",
+    "name": "timerEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::timerEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13c4",
+    "name": "QGraphicsView",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::QGraphicsView",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13c8",
+    "name": "deallocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::deallocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13cc",
+    "name": "getAnmType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityProperty::getAnmType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13d0",
+    "name": "QPushButton",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPushButton::QPushButton",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13d4",
+    "name": "leaveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::leaveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13d8",
+    "name": "QLabel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::QLabel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13dc",
+    "name": "~QTextStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::~QTextStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13e0",
+    "name": "fill",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::fill",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13e8",
+    "name": "getUiObj",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityProperty::getUiObj",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13ec",
+    "name": "setValue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProgressBar::setValue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13f0",
+    "name": "dragEnterEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::dragEnterEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13f4",
+    "name": "needPowerResume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityProperty::needPowerResume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13f8",
+    "name": "isNull",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::isNull",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd13fc",
+    "name": "setColorTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::setColorTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1400",
+    "name": "boundingRect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFontMetrics::boundingRect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1404",
+    "name": "hasHeightForWidth",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::hasHeightForWidth",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1408",
+    "name": "QPixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::QPixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1414",
+    "name": "mouseDoubleClickEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::mouseDoubleClickEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1418",
+    "name": "getIpcModule",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModulePlugin::getIpcModule",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd141c",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1420",
+    "name": "mousePressEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::mousePressEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1424",
+    "name": "collidesWithPath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::collidesWithPath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1428",
+    "name": "inputMethodQuery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::inputMethodQuery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd142c",
+    "name": "setOffset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsDropShadowEffect::setOffset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1430",
+    "name": "mcucom_get_vehicle_info2",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info2",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1434",
+    "name": "drawItems",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::drawItems",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1438",
+    "name": "setViewportUpdateMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::setViewportUpdateMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1440",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DisplayControl::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1444",
+    "name": "sharedPainter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::sharedPainter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1448",
+    "name": "heightForWidth",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::heightForWidth",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd144c",
+    "name": "recalcMostLeftNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::recalcMostLeftNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1450",
+    "name": "mcucom_get_BatteryType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_BatteryType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1454",
+    "name": "resizeEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::resizeEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1458",
+    "name": "extension",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::extension",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd145c",
+    "name": "setWordWrap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::setWordWrap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1460",
+    "name": "memmove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memmove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1464",
+    "name": "get_ipc_setItem1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::get_ipc_setItem1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1468",
+    "name": "getDashClustorModule",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DashClustorPlugin::getDashClustorModule",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd146c",
+    "name": "mcucom_set_resetMaintanceODO",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_set_resetMaintanceODO",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1470",
+    "name": "keyPressEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::keyPressEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1474",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1478",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseView::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd147c",
+    "name": "dashclustorModule_getBtDeviceVersion",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DashClustorModule::dashclustorModule_getBtDeviceVersion",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1480",
+    "name": "paintEngine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::paintEngine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1484",
+    "name": "elidedText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFontMetrics::elidedText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd148c",
+    "name": "__throw_out_of_range_fmt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_out_of_range_fmt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1490",
+    "name": "setVisible",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setVisible",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1494",
+    "name": "devType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::devType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1498",
+    "name": "QTimer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTimer::QTimer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd149c",
+    "name": "terminate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::terminate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14a0",
+    "name": "contextMenuEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::contextMenuEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14a4",
+    "name": "setFinalStop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLinearGradient::setFinalStop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14a8",
+    "name": "clock_gettime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::clock_gettime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14ac",
+    "name": "detach",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::detach",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14b0",
+    "name": "system",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::system",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14b4",
+    "name": "setPalette",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setPalette",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14b8",
+    "name": "mid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::mid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14bc",
+    "name": "signalRearWheelLeakage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleControl::signalRearWheelLeakage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14c0",
+    "name": "nativeEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::nativeEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14c8",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14cc",
+    "name": "~QLabel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::~QLabel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14d0",
+    "name": "chop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::chop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14d4",
+    "name": "m_signal_callidle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::m_signal_callidle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14d8",
+    "name": "api_btphone_confirm_btPair",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::api_btphone_confirm_btPair",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14dc",
+    "name": "QPainter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::QPainter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14e4",
+    "name": "hasRegisteredConverterFunction",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaType::hasRegisteredConverterFunction",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14e8",
+    "name": "setFamily",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFont::setFamily",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14ec",
+    "name": "addItem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsScene::addItem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14f0",
+    "name": "~QFontMetrics",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFontMetrics::~QFontMetrics",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14f4",
+    "name": "BaseView",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseView::BaseView",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14f8",
+    "name": "customEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseView::customEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd14fc",
+    "name": "mcucom_tx_soundeffect_play",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_tx_soundeffect_play",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1500",
+    "name": "setAlignment",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::setAlignment",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1504",
+    "name": "advance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::advance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1508",
+    "name": "qt_message_output",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qt_message_output",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd150c",
+    "name": "focusOutEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::focusOutEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1510",
+    "name": "warning",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::warning",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1514",
+    "name": "focusInEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::focusInEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1518",
+    "name": "devType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::devType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd151c",
+    "name": "pos",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTouchEvent::TouchPoint::pos",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1520",
+    "name": "qBadAlloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qBadAlloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1524",
+    "name": "mcucom_get_indicator_lamp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_indicator_lamp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1528",
+    "name": "ActivityProperty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityProperty::ActivityProperty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd152c",
+    "name": "drawRoundedRect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::drawRoundedRect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1530",
+    "name": "endsWith",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::endsWith",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1534",
+    "name": "showEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::showEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1538",
+    "name": "clickHideFault",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::clickHideFault",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd153c",
+    "name": "blue",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::blue",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1540",
+    "name": "setExtension",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::setExtension",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1544",
+    "name": "metaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::metaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1548",
+    "name": "mcucom_get_cruise_shock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_cruise_shock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd154c",
+    "name": "focusInEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::focusInEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1550",
+    "name": "~QGraphicsObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsObject::~QGraphicsObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1554",
+    "name": "dragLeaveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::dragLeaveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1558",
+    "name": "fromLatin1_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromLatin1_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd155c",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1560",
+    "name": "QLabel",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::QLabel",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1564",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1568",
+    "name": "changeEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::changeEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd156c",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1574",
+    "name": "tboxUpMessage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseWidget::tboxUpMessage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd157c",
+    "name": "endl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::endl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1580",
+    "name": "metaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::metaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1584",
+    "name": "minute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTime::minute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1588",
+    "name": "keyPressEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::keyPressEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd158c",
+    "name": "isObscuredBy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::isObscuredBy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1590",
+    "name": "paintEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::paintEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1594",
+    "name": "hoverMoveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::hoverMoveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1598",
+    "name": "connectImpl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::connectImpl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd159c",
+    "name": "update",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::update",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15a0",
+    "name": "viewportSizeHint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractScrollArea::viewportSizeHint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15a4",
+    "name": "focusOutEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::focusOutEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15a8",
+    "name": "arg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::arg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15ac",
+    "name": "setStyle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPen::setStyle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15b0",
+    "name": "boundingRect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::boundingRect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15b4",
+    "name": "dragMoveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::dragMoveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15b8",
+    "name": "deleteLater",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::deleteLater",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15bc",
+    "name": "mouseReleaseEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::mouseReleaseEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15c0",
+    "name": "close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15c4",
+    "name": "sharedPainter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::sharedPainter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15cc",
+    "name": "opaqueArea",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::opaqueArea",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15d0",
+    "name": "setColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsDropShadowEffect::setColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15d4",
+    "name": "QGraphicsScene",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsScene::QGraphicsScene",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15d8",
+    "name": "sceneEventFilter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::sceneEventFilter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15dc",
+    "name": "QGraphicsPixmapItem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::QGraphicsPixmapItem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15e0",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15e4",
+    "name": "changeEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::changeEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15e8",
+    "name": "focusNextPrevChild",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::focusNextPrevChild",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15ec",
+    "name": "_S_copy_chars",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_S_copy_chars",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15f0",
+    "name": "move",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::move",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15f4",
+    "name": "tr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::tr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15f8",
+    "name": "year",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDate::year",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd15fc",
+    "name": "QPixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::QPixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1600",
+    "name": "playPauseSig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::playPauseSig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1608",
+    "name": "shape",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::shape",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1614",
+    "name": "save",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::save",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1618",
+    "name": "get_dashclutorModule_btdeviceInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DashClustorModule::get_dashclutorModule_btdeviceInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd161c",
+    "name": "__cxa_guard_acquire",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1620",
+    "name": "systemEnvironment",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProcessEnvironment::systemEnvironment",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1624",
+    "name": "setRotation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::setRotation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1628",
+    "name": "m_signal_setItem2",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::m_signal_setItem2",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd162c",
+    "name": "signalFrontWheelLeakage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BleControl::signalFrontWheelLeakage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1630",
+    "name": "getCurrentVolume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::getCurrentVolume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1634",
+    "name": "kPa_to_Psi",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::swap::kPa_to_Psi",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1638",
+    "name": "ImplicitRule",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ImplicitRule::ImplicitRule",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd163c",
+    "name": "~Init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::ios_base::Init::~Init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1640",
+    "name": "hoverEnterEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::hoverEnterEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1644",
+    "name": "mcucom_get_sport_camera_info",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_sport_camera_info",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1648",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd164c",
+    "name": "checkQObjectShared",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1650",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1654",
+    "name": "stop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTimer::stop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1658",
+    "name": "typeName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaType::typeName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1660",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1664",
+    "name": "event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1668",
+    "name": "dispose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::dispose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd166c",
+    "name": "QVariant",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::QVariant",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1670",
+    "name": "opaqueArea",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::opaqueArea",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1674",
+    "name": "setPixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::setPixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1678",
+    "name": "roundf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::roundf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd167c",
+    "name": "QWidget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::QWidget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1680",
+    "name": "signalsShowDialog",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::signalsShowDialog",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1684",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1688",
+    "name": "paintEngine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::paintEngine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd168c",
+    "name": "metaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsObject::metaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1690",
+    "name": "property_set",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::property_set",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1694",
+    "name": "QLinearGradient",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLinearGradient::QLinearGradient",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1698",
+    "name": "slots_operatorFailed",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::slots_operatorFailed",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd169c",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16a0",
+    "name": "isObscuredBy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::isObscuredBy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16a4",
+    "name": "__aeabi_idivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_idivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16a8",
+    "name": "value",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProcessEnvironment::value",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16ac",
+    "name": "mcucom_get_cfride",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_cfride",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16b0",
+    "name": "installEventFilter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::installEventFilter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16b4",
+    "name": "getDeskTopRect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::UIManager::getDeskTopRect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16b8",
+    "name": "mousePressEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::mousePressEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16bc",
+    "name": "signalsHideDialog",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::signalsHideDialog",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16c0",
+    "name": "endsWith",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::endsWith",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16c4",
+    "name": "getAndSetBtPhoneFlag",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::getAndSetBtPhoneFlag",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16c8",
+    "name": "m_signal_btphone_callcomming",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::m_signal_btphone_callcomming",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16cc",
+    "name": "__cxa_begin_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16d0",
+    "name": "focusNextPrevChild",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::focusNextPrevChild",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16d4",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsObject::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16d8",
+    "name": "mcucom_set_system_send",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_set_system_send",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16dc",
+    "name": "activateWindow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::activateWindow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16e0",
+    "name": "property_get",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::property_get",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16e4",
+    "name": "text",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::text",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16e8",
+    "name": "~QPen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPen::~QPen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16ec",
+    "name": "setFocusPolicy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setFocusPolicy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16f4",
+    "name": "keyPressEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::keyPressEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16f8",
+    "name": "paintEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::paintEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd16fc",
+    "name": "QObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::QObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1700",
+    "name": "second",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTime::second",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1704",
+    "name": "hasFocus",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::hasFocus",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1708",
+    "name": "setPen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::setPen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd170c",
+    "name": "drawPolygon",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::drawPolygon",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1710",
+    "name": "mcucom_get_vehicle_info1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1714",
+    "name": "mcucom_get_pop_up",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_pop_up",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1718",
+    "name": "freeTree",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::freeTree",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1720",
+    "name": "mcucom_get_power_on_passwd",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_power_on_passwd",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1724",
+    "name": "fromUtf8_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromUtf8_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1728",
+    "name": "sig_CustomKey",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::sig_CustomKey",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd172c",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityManager::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1730",
+    "name": "mouseDoubleClickEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::mouseDoubleClickEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1734",
+    "name": "mouseReleaseEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::mouseReleaseEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1738",
+    "name": "start",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTimer::start",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd173c",
+    "name": "connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1740",
+    "name": "event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsObject::event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1744",
+    "name": "~QBrush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QBrush::~QBrush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1748",
+    "name": "redirected",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::redirected",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd174c",
+    "name": "supportsExtension",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::supportsExtension",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1750",
+    "name": "getActivitySpecialInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityProperty::getActivitySpecialInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1754",
+    "name": "mcucom_set_trip1_clean",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_set_trip1_clean",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1758",
+    "name": "QGraphicsItem",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::QGraphicsItem",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd175c",
+    "name": "__aeabi_idiv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_idiv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1760",
+    "name": "mcucom_get_car_Settings",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_car_Settings",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1764",
+    "name": "mcucom_get_tire_fault_popup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_tire_fault_popup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd176c",
+    "name": "red",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::red",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1770",
+    "name": "dragLeaveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::dragLeaveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1774",
+    "name": "setColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPen::setColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1778",
+    "name": "m_signal_btphone_outgoing",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::m_signal_btphone_outgoing",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd177c",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1780",
+    "name": "focusNextPrevChild",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::focusNextPrevChild",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1784",
+    "name": "__cxa_end_catch",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1788",
+    "name": "slots_getDeviceIdLearn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::slots_getDeviceIdLearn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd178c",
+    "name": "Lkm_to_MPG",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::swap::Lkm_to_MPG",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1790",
+    "name": "get_ipc_setItem2",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::get_ipc_setItem2",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1794",
+    "name": "ComDialog",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::ComDialog::ComDialog",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1798",
+    "name": "__cxa_guard_release",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd179c",
+    "name": "setOrientation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProgressBar::setOrientation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17a0",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17a4",
+    "name": "getInstance",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::getInstance",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17a8",
+    "name": "getBaseWidgetTheme",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::getBaseWidgetTheme",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17ac",
+    "name": "drawPixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::drawPixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17b0",
+    "name": "setScale",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::setScale",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17b4",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17b8",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17bc",
+    "name": "setWidth",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPen::setWidth",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17c0",
+    "name": "hoverLeaveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::hoverLeaveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17c4",
+    "name": "mcucom_get_fault_list",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_fault_list",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17c8",
+    "name": "event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17cc",
+    "name": "allocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::allocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17d0",
+    "name": "QBrush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QBrush::QBrush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17d4",
+    "name": "drawRects",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::drawRects",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17d8",
+    "name": "~ActivityProperty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityProperty::~ActivityProperty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17e0",
+    "name": "setText",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractButton::setText",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17e4",
+    "name": "mcucom_get_sysState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_sysState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17e8",
+    "name": "colorTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::colorTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17ec",
+    "name": "show",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::show",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17f0",
+    "name": "scrollContentsBy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::scrollContentsBy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17f4",
+    "name": "mouseMoveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::mouseMoveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17f8",
+    "name": "mcucom_get_TripInfo_1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_TripInfo_1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd17fc",
+    "name": "showEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::showEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1800",
+    "name": "setNamedColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::setNamedColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1804",
+    "name": "setLine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsLineItem::setLine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1808",
+    "name": "setSceneRect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::setSceneRect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd180c",
+    "name": "keyReleaseEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::keyReleaseEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1810",
+    "name": "width",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFontMetrics::width",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1814",
+    "name": "mcucom_set_trip2_clean",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_set_trip2_clean",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1818",
+    "name": "setScene",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::setScene",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd181c",
+    "name": "floorf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::floorf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1820",
+    "name": "toUInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QVariant::toUInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1824",
+    "name": "__aeabi_unwind_cpp_pr1",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr1",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1828",
+    "name": "setPriority",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ActivityProperty::setPriority",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd182c",
+    "name": "setParent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setParent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1830",
+    "name": "~QPainter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::~QPainter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1834",
+    "name": "wheelEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::wheelEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1838",
+    "name": "compare_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::compare_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd183c",
+    "name": "m_signal_btphone_touch_BtPairingReq",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::m_signal_btphone_touch_BtPairingReq",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1840",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseView::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1844",
+    "name": "sceneEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::sceneEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1848",
+    "name": "__dynamic_cast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__dynamic_cast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd184c",
+    "name": "addCurrentVolume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::addCurrentVolume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1850",
+    "name": "normalizedType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::normalizedType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1858",
+    "name": "green",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::green",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd185c",
+    "name": "getUIHerarchy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::UIManager::getUIHerarchy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1860",
+    "name": "right",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::right",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1864",
+    "name": "bindMcuModule",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::bindMcuModule",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1868",
+    "name": "opacity",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::opacity",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd186c",
+    "name": "registerNormalizedType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaType::registerNormalizedType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1870",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1874",
+    "name": "createNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::createNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1878",
+    "name": "setCapStyle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPen::setCapStyle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd187c",
+    "name": "~QWidget",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::~QWidget",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1880",
+    "name": "__throw_length_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_length_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1884",
+    "name": "translate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QCoreApplication::translate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1888",
+    "name": "contains",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::contains",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd188c",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1894",
+    "name": "playPrevSig",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::playPrevSig",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1898",
+    "name": "type",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::type",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd189c",
+    "name": "ipc_set_setItem2",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::ipc_set_setItem2",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18a0",
+    "name": "changeEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFrame::changeEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18a4",
+    "name": "QBrush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QBrush::QBrush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18ac",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsObject::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18b0",
+    "name": "_M_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18b4",
+    "name": "QBrush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QBrush::QBrush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18b8",
+    "name": "mouseMoveEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::mouseMoveEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18bc",
+    "name": "setStyleSheet",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setStyleSheet",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18c0",
+    "name": "~QTextCursor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCursor::~QTextCursor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18c4",
+    "name": "setVerticalScrollBarPolicy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractScrollArea::setVerticalScrollBarPolicy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18c8",
+    "name": "hour",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTime::hour",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18cc",
+    "name": "removeTranslator",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QCoreApplication::removeTranslator",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18d0",
+    "name": "mcucom_get_power_battery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::MCUCOMModule::mcucom_get_power_battery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18d4",
+    "name": "~QPixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::~QPixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18d8",
+    "name": "load",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTranslator::load",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18dc",
+    "name": "slots_setConfigWord",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::slots_setConfigWord",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18e0",
+    "name": "minimumSizeHint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractScrollArea::minimumSizeHint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18e4",
+    "name": "fillRect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::fillRect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18e8",
+    "name": "~QObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::~QObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18ec",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18f0",
+    "name": "itemChange",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::itemChange",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18f4",
+    "name": "setAttribute",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setAttribute",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18f8",
+    "name": "invalidate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::invalidate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd18fc",
+    "name": "msleep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QThread::msleep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1900",
+    "name": "dragEnterEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::dragEnterEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1904",
+    "name": "slots_getFrontTirePressureFastLoss",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::slots_getFrontTirePressureFastLoss",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1908",
+    "name": "setFont",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setFont",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd190c",
+    "name": "keyPressEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::keyPressEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1910",
+    "name": "inputMethodQuery",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::inputMethodQuery",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1914",
+    "name": "setWindowFlags",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setWindowFlags",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1918",
+    "name": "__aeabi_unwind_cpp_pr0",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_unwind_cpp_pr0",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd191c",
+    "name": "connectNotify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::connectNotify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1920",
+    "name": "setRenderHint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::setRenderHint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1924",
+    "name": "dropEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::dropEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1928",
+    "name": "__cxa_end_cleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd192c",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1930",
+    "name": "dashclutorModule_setBtDeviceOTA960",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DashClustorModule::dashclutorModule_setBtDeviceOTA960",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1934",
+    "name": "timeout",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTimer::timeout",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1938",
+    "name": "eventFilter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractScrollArea::eventFilter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd193c",
+    "name": "date",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDateTime::date",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1940",
+    "name": "reallocData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::reallocData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1944",
+    "name": "shape",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::shape",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1948",
+    "name": "metaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::metaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd194c",
+    "name": "setDefaultTextColor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsTextItem::setDefaultTextColor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1950",
+    "name": "supportsExtension",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::supportsExtension",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1954",
+    "name": "event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1958",
+    "name": "QByteArray",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::QByteArray",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd195c",
+    "name": "initPainter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::initPainter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1960",
+    "name": "detach_grow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach_grow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1964",
+    "name": "~Connection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::Connection::~Connection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1968",
+    "name": "inputMethodEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::inputMethodEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd196c",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1970",
+    "name": "extension",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::extension",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1974",
+    "name": "m_signal_get_keyword",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::IpcModule::m_signal_get_keyword",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1978",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd197c",
+    "name": "__throw_logic_error",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::std::__throw_logic_error",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1980",
+    "name": "m_signal_btphone_finish_history",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::Api_BtPhone::m_signal_btphone_finish_history",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1984",
+    "name": "setFixedWidth",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setFixedWidth",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1988",
+    "name": "metric",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::metric",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd198c",
+    "name": "hide",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::hide",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1990",
+    "name": "dashclustorModule_getBtDeviceAddr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DashClustorModule::dashclustorModule_getBtDeviceAddr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1998",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd199c",
+    "name": "QPixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::QPixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19a0",
+    "name": "dropEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsItem::dropEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19a4",
+    "name": "number",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::number",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19a8",
+    "name": "mousePressEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QLabel::mousePressEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19ac",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19b0",
+    "name": "setAutoFillBackground",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::setAutoFillBackground",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19b4",
+    "name": "setTextVisible",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProgressBar::setTextVisible",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19b8",
+    "name": "button_long_click_up_1s",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::BaseWidget::button_long_click_up_1s",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19bc",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19c0",
+    "name": "qUnregisterResourceData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qUnregisterResourceData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19c4",
+    "name": "setPen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPainter::setPen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19cc",
+    "name": "createData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::createData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19d0",
+    "name": "mousePressEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::mousePressEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19d4",
+    "name": "setProperty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextFormat::setProperty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19d8",
+    "name": "setPixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsPixmapItem::setPixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19dc",
+    "name": "textCursor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsTextItem::textCursor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19e0",
+    "name": "vsnprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::vsnprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19e4",
+    "name": "slots_getRearWheelInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DialogControl::slots_getRearWheelInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19e8",
+    "name": "minimumSizeHint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::minimumSizeHint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19ec",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QColor::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19f0",
+    "name": "load",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPixmap::load",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19f4",
+    "name": "QGraphicsView",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::QGraphicsView",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19f8",
+    "name": "className",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::className",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd19fc",
+    "name": "getAndRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1a00",
+    "name": "focusOutEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGraphicsView::focusOutEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1a04",
+    "name": "self",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::spappframework::ModuleManager::self",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1a08",
+    "name": "inputMethodEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWidget::inputMethodEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1a0c",
+    "name": "QPen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPen::QPen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0xd1a10",
+    "name": "setRange",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QProgressBar::setRange",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

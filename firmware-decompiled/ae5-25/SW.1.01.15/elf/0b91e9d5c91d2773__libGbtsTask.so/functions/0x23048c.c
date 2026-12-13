@@ -1,0 +1,25 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtLslDataRes 消息。
+// 名称：CsrBtLslDataResDes
+// 地址：0x23048c
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+undefined1 * CsrBtLslDataResDes(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 local_20;
+  int local_1c;
+
+  local_20 = 0;
+  local_1c = __stack_chk_guard;
+  puVar1 = (undefined1 *)CsrPmemAlloc(2);
+  *puVar1 = 0;
+  puVar1[1] = 0;
+  CsrUint16Des(puVar1,param_1,&local_20);
+  if (local_1c != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return puVar1;
+}

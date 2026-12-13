@@ -1,0 +1,15 @@
+// 功能：通过过程链接表转发对 std::map::emplace 的调用。
+// 名称：emplace<char_const(&)[26],Aws::Client::AWSError<Aws::Client::CoreErrors>>
+// 地址：0x3091a0
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+void std::
+     map<std::__cxx11::string,Aws::Client::AWSError<Aws::Client::CoreErrors>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>>>
+     ::emplace<char_const(&)[26],Aws::Client::AWSError<Aws::Client::CoreErrors>>
+               (char *param_1,AWSError *param_2)
+
+{
+  emplace<char_const(&)[26],Aws::Client::AWSError<Aws::Client::CoreErrors>>(param_1,param_2);
+  return;
+}

@@ -1,0 +1,120 @@
+// 功能：功能未能确认。
+// 名称：FUN_0039ad30
+// 地址：0x39ad30
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_0039ad30(short *param_1,short *param_2)
+
+{
+  short sVar1;
+  short sVar2;
+  short sVar3;
+  short sVar4;
+  short sVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+  int iVar13;
+  int iVar14;
+  int iVar15;
+  int iVar16;
+  int iVar17;
+  int iVar18;
+  int iVar19;
+  int iVar20;
+  int iVar21;
+  int iVar22;
+  int iVar23;
+  int iVar24;
+  int iVar25;
+
+  sVar1 = param_2[2];
+  sVar2 = param_2[1];
+  sVar3 = param_2[3];
+  param_2[0] = 0;
+  param_2[1] = 0;
+  param_2[2] = 0;
+  param_2[3] = 0;
+  iVar17 = ((int)sVar1 + (int)*param_2) * 0x5a82;
+  iVar6 = ((int)*param_2 - (int)sVar1) * 0x5a82;
+  iVar7 = ((int)param_2[8] + (int)param_2[10]) * 0x5a82;
+  iVar9 = sVar3 * 0x30fc + sVar2 * 0x7642;
+  iVar21 = ((int)param_2[8] - (int)param_2[10]) * 0x5a82;
+  iVar13 = param_2[9] * 0x7642 + param_2[0xb] * 0x30fc;
+  iVar8 = (iVar9 + iVar17) * 4 >> 0x10;
+  iVar22 = ((int)param_2[0xc] + (int)param_2[0xe]) * 0x5a82;
+  iVar16 = param_2[0xd] * 0x7642 + param_2[0xf] * 0x30fc;
+  iVar10 = (iVar17 - iVar9) * 4 >> 0x10;
+  iVar11 = (iVar7 + iVar13) * 4 >> 0x10;
+  iVar23 = ((int)param_2[4] + (int)param_2[6]) * 0x5a82;
+  iVar19 = ((int)param_2[4] - (int)param_2[6]) * 0x5a82;
+  iVar24 = param_2[5] * 0x7642 + param_2[7] * 0x30fc;
+  iVar15 = sVar3 * -0x7642 + sVar2 * 0x30fc;
+  iVar17 = param_2[5] * 0x30fc + param_2[7] * -0x7642;
+  iVar14 = param_2[9] * 0x30fc + param_2[0xb] * -0x7642;
+  iVar9 = (iVar6 - iVar15) * 4 >> 0x10;
+  iVar18 = ((int)param_2[0xc] - (int)param_2[0xe]) * 0x5a82;
+  iVar12 = param_2[0xd] * 0x30fc + param_2[0xf] * -0x7642;
+  iVar20 = (iVar7 - iVar13) * 4 >> 0x10;
+  iVar25 = (iVar21 + iVar14) * 4 >> 0x10;
+  iVar13 = (iVar21 - iVar14) * 4 >> 0x10;
+  iVar7 = (iVar15 + iVar6) * 4 >> 0x10;
+  sVar2 = (short)((uint)((iVar23 + iVar24) * 4) >> 0x10);
+  sVar3 = (short)((uint)((iVar19 + iVar17) * 4) >> 0x10);
+  sVar4 = (short)((uint)((iVar19 - iVar17) * 4) >> 0x10);
+  sVar5 = (short)((uint)((iVar22 - iVar16) * 4) >> 0x10);
+  iVar19 = (iVar11 + iVar8) * 0x5a82;
+  iVar6 = (iVar8 - iVar11) * 0x5a82;
+  sVar1 = (short)((uint)((iVar22 + iVar16) * 4) >> 0x10);
+  iVar17 = sVar1 * 0x30fc + sVar2 * 0x7642;
+  iVar21 = sVar1 * -0x7642 + sVar2 * 0x30fc;
+  iVar16 = (iVar7 - iVar25) * 0x5a82;
+  iVar22 = (iVar25 + iVar7) * 0x5a82;
+  sVar1 = (short)((uint)((iVar18 + iVar12) * 4) >> 0x10);
+  iVar14 = sVar1 * 0x30fc + sVar3 * 0x7642;
+  iVar15 = sVar1 * -0x7642 + sVar3 * 0x30fc;
+  sVar1 = (short)((uint)((iVar18 - iVar12) * 4) >> 0x10);
+  iVar7 = sVar1 * 0x30fc + sVar4 * 0x7642;
+  iVar18 = sVar1 * -0x7642 + sVar4 * 0x30fc;
+  sVar1 = (short)((uint)((iVar23 - iVar24) * 4) >> 0x10);
+  iVar8 = sVar1 * 0x30fc + sVar5 * -0x7642;
+  iVar23 = sVar1 * 0x7642 + sVar5 * 0x30fc;
+  iVar12 = (iVar9 - iVar13) * 0x5a82;
+  iVar13 = (iVar13 + iVar9) * 0x5a82;
+  iVar11 = (iVar10 + iVar20) * 0x5a82;
+  iVar9 = (iVar10 - iVar20) * 0x5a82;
+  param_1[0x40] = (short)(iVar21 + iVar6 + 0x20000 >> 0x12);
+  param_1[0x80] = (short)((iVar6 - iVar21) + 0x20000 >> 0x12);
+  *param_1 = (short)(iVar17 + iVar19 + 0x20000 >> 0x12);
+  param_1[0xc0] = (short)((iVar19 - iVar17) + 0x20000 >> 0x12);
+  param_2[4] = 0;
+  param_2[5] = 0;
+  param_2[6] = 0;
+  param_2[7] = 0;
+  param_1[0x10] = (short)(iVar14 + iVar22 + 0x20000 >> 0x12);
+  param_1[0xd0] = (short)((iVar22 - iVar14) + 0x20000 >> 0x12);
+  param_1[0x50] = (short)(iVar15 + iVar16 + 0x20000 >> 0x12);
+  param_1[0x90] = (short)((iVar16 - iVar15) + 0x20000 >> 0x12);
+  param_2[8] = 0;
+  param_2[9] = 0;
+  param_2[10] = 0;
+  param_2[0xb] = 0;
+  param_1[0x20] = (short)(iVar7 + iVar13 + 0x20000 >> 0x12);
+  param_1[0xe0] = (short)((iVar13 - iVar7) + 0x20000 >> 0x12);
+  param_1[0x60] = (short)(iVar18 + iVar12 + 0x20000 >> 0x12);
+  param_1[0xa0] = (short)((iVar12 - iVar18) + 0x20000 >> 0x12);
+  param_2[0xc] = 0;
+  param_2[0xd] = 0;
+  param_2[0xe] = 0;
+  param_2[0xf] = 0;
+  param_1[0x30] = (short)(iVar11 + iVar23 + 0x20000 >> 0x12);
+  param_1[0xf0] = (short)((iVar11 - iVar23) + 0x20000 >> 0x12);
+  param_1[0x70] = (short)(iVar9 + iVar8 + 0x20000 >> 0x12);
+  param_1[0xb0] = (short)((iVar9 - iVar8) + 0x20000 >> 0x12);
+  return;
+}

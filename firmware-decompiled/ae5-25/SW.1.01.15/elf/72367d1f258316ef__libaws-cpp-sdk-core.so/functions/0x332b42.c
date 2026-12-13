@@ -1,0 +1,37 @@
+// 功能：构造 unique_ptr 对象。
+// 名称：unique_ptr<Aws::Client::XmlErrorMarshaller,Aws::Deleter<Aws::Client::XmlErrorMarshaller>,void>
+// 地址：0x332b42
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* std::unique_ptr<Aws::Client::AWSErrorMarshaller, Aws::Deleter<Aws::Client::AWSErrorMarshaller>
+   >::unique_ptr<Aws::Client::XmlErrorMarshaller, Aws::Deleter<Aws::Client::XmlErrorMarshaller>,
+   void>(std::unique_ptr<Aws::Client::XmlErrorMarshaller,
+   Aws::Deleter<Aws::Client::XmlErrorMarshaller> >&&) */
+
+unique_ptr<Aws::Client::AWSErrorMarshaller,Aws::Deleter<Aws::Client::AWSErrorMarshaller>> *
+__thiscall
+std::unique_ptr<Aws::Client::AWSErrorMarshaller,Aws::Deleter<Aws::Client::AWSErrorMarshaller>>::
+unique_ptr<Aws::Client::XmlErrorMarshaller,Aws::Deleter<Aws::Client::XmlErrorMarshaller>,void>
+          (unique_ptr<Aws::Client::AWSErrorMarshaller,Aws::Deleter<Aws::Client::AWSErrorMarshaller>>
+           *this,unique_ptr *param_1)
+
+{
+  AWSErrorMarshaller *pAVar1;
+  type *ptVar2;
+  Deleter *pDVar3;
+
+  pAVar1 = (AWSErrorMarshaller *)
+           unique_ptr<Aws::Client::XmlErrorMarshaller,Aws::Deleter<Aws::Client::XmlErrorMarshaller>>
+           ::release((unique_ptr<Aws::Client::XmlErrorMarshaller,Aws::Deleter<Aws::Client::XmlErrorMarshaller>>
+                      *)param_1);
+  ptVar2 = (type *)unique_ptr<Aws::Client::XmlErrorMarshaller,Aws::Deleter<Aws::Client::XmlErrorMarshaller>>
+                   ::get_deleter((unique_ptr<Aws::Client::XmlErrorMarshaller,Aws::Deleter<Aws::Client::XmlErrorMarshaller>>
+                                  *)param_1);
+  pDVar3 = forward<Aws::Deleter<Aws::Client::XmlErrorMarshaller>>(ptVar2);
+  __uniq_ptr_impl<Aws::Client::AWSErrorMarshaller,Aws::Deleter<Aws::Client::AWSErrorMarshaller>>::
+  __uniq_ptr_impl<Aws::Deleter<Aws::Client::XmlErrorMarshaller>>
+            ((__uniq_ptr_impl<Aws::Client::AWSErrorMarshaller,Aws::Deleter<Aws::Client::AWSErrorMarshaller>>
+              *)this,pAVar1,pDVar3);
+  return this;
+}

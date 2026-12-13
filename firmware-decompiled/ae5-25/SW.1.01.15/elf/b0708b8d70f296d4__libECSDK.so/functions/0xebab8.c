@@ -1,0 +1,38 @@
+// 功能：功能未能确认。
+// 名称：_INIT_8
+// 地址：0xebab8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void _INIT_8(void)
+
+{
+  if (-1 < std::__cxx11::moneypunct<char,false>::id << 0x1f) {
+    std::__cxx11::moneypunct<char,false>::id = 1;
+  }
+  if (-1 < std::__cxx11::moneypunct<char,true>::id << 0x1f) {
+    std::__cxx11::moneypunct<char,true>::id = 1;
+  }
+  if (-1 < std::__cxx11::money_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::id
+           << 0x1f) {
+    std::__cxx11::money_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::id = 1;
+  }
+  if (-1 < std::__cxx11::money_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::id
+           << 0x1f) {
+    std::__cxx11::money_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::id = 1;
+  }
+  if (-1 < std::__cxx11::numpunct<char>::id << 0x1f) {
+    std::__cxx11::numpunct<char>::id = 1;
+  }
+  if (-1 < std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::id <<
+           0x1f) {
+    std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::id = 1;
+  }
+  if (-1 < std::__cxx11::messages<char>::id << 0x1f) {
+    std::__cxx11::messages<char>::id = 1;
+  }
+  if (-1 < std::__cxx11::collate<char>::id << 0x1f) {
+    std::__cxx11::collate<char>::id = 1;
+  }
+  return;
+}

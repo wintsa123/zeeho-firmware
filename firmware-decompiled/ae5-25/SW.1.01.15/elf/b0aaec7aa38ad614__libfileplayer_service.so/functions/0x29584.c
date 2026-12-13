@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 名称：FILE_OpenSubPathFile
+// 地址：0x29584
+// 组件：libfileplayer_service.so
+// 反编译器：Ghidra 12.2
+
+/* BpFilePlayer::FILE_OpenSubPathFile(unsigned int, char*) */
+
+undefined4 __thiscall
+BpFilePlayer::FILE_OpenSubPathFile(BpFilePlayer *this,uint param_1,char *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  Parcel aPStack_80 [48];
+  Parcel aPStack_50 [52];
+
+  android::Parcel::Parcel(aPStack_80);
+  android::Parcel::Parcel(aPStack_50);
+  if ((param_2 == (char *)0x0) || (*param_2 == '\0')) {
+    __android_log_print(6,"FilePlayerServer",
+                        "[%s:%d] Invalid input parameter to be NULL/empty string!\n",
+                        "FILE_OpenSubPathFile",0x783);
+    uVar2 = 0xffffffe8;
+  }
+  else {
+    strlen(param_2);
+    spfileplayer::IFilePlayer::getInterfaceDescriptor();
+    android::Parcel::writeInterfaceToken((String16 *)aPStack_80);
+    android::Parcel::writeInt32((int)aPStack_80);
+    android::Parcel::writeInt32((int)aPStack_80);
+    android::Parcel::write(aPStack_80,(uint)param_2);
+    iVar1 = (**(code **)(**(int **)(this + 8) + 0x14))
+                      (*(int **)(this + 8),0x54,aPStack_80,aPStack_50,0);
+    if (iVar1 == 0) {
+      uVar2 = android::Parcel::readInt32();
+    }
+    else {
+      __android_log_print(6,"FilePlayerServer","[%s][%d] client->server binder transact fail\n",
+                          "FILE_OpenSubPathFile",0x791);
+      uVar2 = 0xffffffba;
+    }
+  }
+  android::Parcel::~Parcel(aPStack_50);
+  android::Parcel::~Parcel(aPStack_80);
+  return uVar2;
+}

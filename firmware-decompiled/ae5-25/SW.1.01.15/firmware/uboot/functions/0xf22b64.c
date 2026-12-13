@@ -1,0 +1,15 @@
+// 功能：功能未能确认。
+// 名称：FUN_00f22b64
+// 地址：0xf22b64
+// 组件：U-Boot
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00f22b64(uint param_1,uint param_2)
+
+{
+  _DAT_9c0078e4 = _DAT_9c0078e4 & 0xffffe000 | param_1 & 0x1fff;
+  _DAT_9c0078e8 = _DAT_9c0078e8 & 0xffffe000 | param_2 & 0x1fff;
+  return;
+}

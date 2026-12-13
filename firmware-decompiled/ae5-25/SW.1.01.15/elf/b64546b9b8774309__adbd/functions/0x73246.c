@@ -1,0 +1,29 @@
+// 功能：功能未能确认；通过 *param_1 + 0x1c 处的函数指针间接调用。
+// 名称：FUN_00073246
+// 地址：0x73246
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+int FUN_00073246(int *param_1)
+
+{
+  int iVar1;
+
+  if (((param_1 == (int *)0x0) || (*param_1 == 0)) || (*(int *)(*param_1 + 0x20) == 0)) {
+    FUN_00020326(6,0x93,0x96,"pmeth_gn.c",0x79);
+    iVar1 = -2;
+  }
+  else {
+    param_1[4] = 4;
+    if (*(int *)(*param_1 + 0x1c) == 0) {
+      iVar1 = 1;
+    }
+    else {
+      iVar1 = (**(code **)(*param_1 + 0x1c))(param_1);
+      if (iVar1 < 1) {
+        param_1[4] = 0;
+      }
+    }
+  }
+  return iVar1;
+}

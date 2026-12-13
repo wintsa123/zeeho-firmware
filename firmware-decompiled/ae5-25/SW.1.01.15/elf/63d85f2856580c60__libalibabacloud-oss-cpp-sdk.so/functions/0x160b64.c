@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 std::deque::deque 的调用。
+// 名称：deque
+// 地址：0x160b64
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall std::deque<long,std::allocator<long>>::deque(deque<long,std::allocator<long>> *this)
+
+{
+  deque(this);
+  return;
+}

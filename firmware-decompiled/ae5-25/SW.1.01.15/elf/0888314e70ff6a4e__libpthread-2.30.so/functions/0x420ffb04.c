@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 pthread_cond_init 的调用。
+// 名称：cnd_init
+// 地址：0x420ffb04
+// 组件：libpthread-2.30.so
+// 反编译器：Ghidra 12.2
+
+undefined4 cnd_init(pthread_cond_t *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  iVar1 = pthread_cond_init(param_1,(pthread_condattr_t *)0x0);
+  if (iVar1 == 0x10) {
+    uVar2 = 1;
+  }
+  else {
+    if (0x10 < iVar1) {
+      if (iVar1 == 0x6e) {
+        uVar2 = 4;
+      }
+      else {
+        uVar2 = 2;
+      }
+      return uVar2;
+    }
+    uVar2 = 0;
+    if (iVar1 != 0) {
+      if (iVar1 == 0xc) {
+        uVar2 = 3;
+      }
+      else {
+        uVar2 = 2;
+      }
+    }
+  }
+  return uVar2;
+}

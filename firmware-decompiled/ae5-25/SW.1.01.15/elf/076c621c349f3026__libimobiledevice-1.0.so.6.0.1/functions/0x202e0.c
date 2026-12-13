@@ -1,0 +1,62 @@
+// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 名称：diagnostics_relay_query_ioregistry_plane
+// 地址：0x202e0
+// 组件：libimobiledevice-1.0.so.6.0.1
+// 反编译器：Ghidra 12.2
+
+undefined4 diagnostics_relay_query_ioregistry_plane(int param_1,int param_2,undefined4 *param_3)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  uint uVar4;
+  uint local_1c;
+
+  uVar4 = (uint)(param_3 == (undefined4 *)0x0);
+  if (param_2 == 0) {
+    uVar4 = 1;
+  }
+  if (param_1 == 0) {
+    uVar4 = 1;
+  }
+  if (uVar4 == 0) {
+    uVar1 = plist_new_dict();
+    local_1c = uVar1;
+    uVar2 = plist_new_string(param_2);
+    plist_dict_set_item(uVar1,"CurrentPlane",uVar2);
+    uVar1 = local_1c;
+    uVar2 = plist_new_string("IORegistry");
+    plist_dict_set_item(uVar1,"Request",uVar2);
+    FUN_0001fd60(param_1,local_1c);
+    plist_free(local_1c);
+    local_1c = uVar4;
+    FUN_0001fe04(param_1,&local_1c);
+    if (local_1c == 0) {
+      uVar2 = 0xfffffffe;
+    }
+    else {
+      iVar3 = FUN_0001fd80();
+      if (iVar3 == 0) {
+        iVar3 = plist_dict_get_item(local_1c,"Diagnostics");
+        if (iVar3 != 0) {
+          uVar2 = plist_copy();
+          *param_3 = uVar2;
+        }
+        plist_free(local_1c);
+        return 0;
+      }
+      if (iVar3 == 2) {
+        uVar2 = 0xfffffffc;
+      }
+      else {
+        uVar2 = 0xffffff00;
+      }
+      plist_free(local_1c);
+    }
+  }
+  else {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}

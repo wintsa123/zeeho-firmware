@@ -1,0 +1,69 @@
+// 功能：功能未能确认；可见对 xmlStrdup、xmlSchemaFreeValue 的调用。
+// 名称：xmlSchemaCopyValue
+// 地址：0x8dadc
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+int xmlSchemaCopyValue(undefined4 *param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar3 = 0;
+  iVar4 = 0;
+  for (; param_1 != (undefined4 *)0x0; param_1 = (undefined4 *)param_1[1]) {
+    switch(*param_1) {
+    case 1:
+    case 2:
+    case 0x10:
+    case 0x11:
+    case 0x12:
+    case 0x14:
+    case 0x16:
+    case 0x17:
+    case 0x18:
+    case 0x1a:
+    case 0x1d:
+    case 0x2b:
+    case 0x2c:
+    case 0x2e:
+      iVar2 = FUN_00089d12(param_1);
+      if (param_1[2] != 0) {
+        uVar1 = xmlStrdup();
+        *(undefined4 *)(iVar2 + 8) = uVar1;
+      }
+      break;
+    default:
+      iVar2 = FUN_00089d12(param_1);
+      break;
+    case 0x13:
+    case 0x19:
+    case 0x1b:
+    case 0x2d:
+      xmlSchemaFreeValue(iVar3);
+      return 0;
+    case 0x15:
+    case 0x1c:
+      iVar2 = FUN_00089d12(param_1);
+      if (param_1[2] != 0) {
+        uVar1 = xmlStrdup();
+        *(undefined4 *)(iVar2 + 8) = uVar1;
+      }
+      if (param_1[3] != 0) {
+        uVar1 = xmlStrdup();
+        *(undefined4 *)(iVar2 + 0xc) = uVar1;
+      }
+    }
+    if (iVar3 == 0) {
+      iVar3 = iVar2;
+    }
+    else {
+      *(int *)(iVar4 + 4) = iVar2;
+    }
+    iVar4 = iVar2;
+  }
+  return iVar3;
+}

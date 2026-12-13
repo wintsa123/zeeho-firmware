@@ -1,0 +1,23 @@
+// 功能：功能未能确认；通过 param_1 + 0x58 处的函数指针间接调用。
+// 名称：direct_stream_peek
+// 地址：0x1e248
+// 组件：libdirect-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+undefined4 direct_stream_peek(int param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 uVar1;
+
+  if ((-1 < *(int *)(param_1 + 0x18)) &&
+     (*(int *)(param_1 + 0x18) <= *(int *)(param_1 + 0x14) + param_3)) {
+    return 0x192fa3c8;
+  }
+  if (*(code **)(param_1 + 0x58) == (code *)0x0) {
+    return 0x192fa3ad;
+  }
+                    /* WARNING: Could not recover jumptable at 0x0001e264. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar1 = (**(code **)(param_1 + 0x58))();
+  return uVar1;
+}

@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见调用方 aacDecoder_GetLibInfo。
+// 名称：FUN_00099cc4
+// 地址：0x99cc4
+// 组件：libfdk-aac.so.2.0.1
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00099cc4(undefined4 *param_1)
+
+{
+  undefined4 *puVar1;
+
+  if (param_1 != (undefined4 *)0x0) {
+    puVar1 = param_1;
+    do {
+      if (puVar1[3] == 0) {
+        puVar1[3] = 0x1f;
+        puVar1[4] = 0x3000000;
+        FUN_000a8a8c(puVar1 + 6,"%d.%d.%d",3,0,0);
+        puVar1[1] = "Nov 26 2021";
+        puVar1[2] = "17:34:30";
+        *puVar1 = "PCM Downmix Lib";
+        puVar1[5] = 0x7f;
+        FUN_0009a390(param_1);
+        return 0;
+      }
+      puVar1 = puVar1 + 0xe;
+    } while (param_1 + 0x222 != puVar1);
+  }
+  return 6;
+}

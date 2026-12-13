@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 getwc 的调用。
+// 名称：uflow
+// 地址：0x28bdd0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* __gnu_cxx::stdio_sync_filebuf<wchar_t, std::char_traits<wchar_t> >::uflow() */
+
+void __thiscall
+__gnu_cxx::stdio_sync_filebuf<wchar_t,std::char_traits<wchar_t>>::uflow
+          (stdio_sync_filebuf<wchar_t,std::char_traits<wchar_t>> *this)
+
+{
+  wint_t wVar1;
+
+  wVar1 = getwc(*(__FILE **)(this + 0x20));
+  *(wint_t *)(this + 0x24) = wVar1;
+  return;
+}

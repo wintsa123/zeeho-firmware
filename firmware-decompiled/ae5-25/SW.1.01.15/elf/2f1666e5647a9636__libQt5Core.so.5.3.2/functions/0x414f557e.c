@@ -1,0 +1,14 @@
+// 功能：功能未能确认；可见调用方 QString::arg。
+// 名称：FUN_414f557e
+// 地址：0x414f557e
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_414f557e(undefined4 *param_1)
+
+{
+  if (((QTextStream *)*param_1)[0x14] != (QTextStream)0x0) {
+    QTextStream::operator<<((QTextStream *)*param_1,' ');
+  }
+  return param_1;
+}

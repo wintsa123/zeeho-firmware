@@ -1,0 +1,15 @@
+// 功能：构造 new_allocator 对象。
+// 名称：new_allocator
+// 地址：0x3f0608
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* __gnu_cxx::new_allocator<aws_cognito_identity_provider_token_pair>::new_allocator() */
+
+new_allocator<aws_cognito_identity_provider_token_pair> * __thiscall
+__gnu_cxx::new_allocator<aws_cognito_identity_provider_token_pair>::new_allocator
+          (new_allocator<aws_cognito_identity_provider_token_pair> *this)
+
+{
+  return this;
+}

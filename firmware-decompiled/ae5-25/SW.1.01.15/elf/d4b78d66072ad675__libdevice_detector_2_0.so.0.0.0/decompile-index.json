@@ -1,0 +1,980 @@
+{
+  "target_sha256": "d4b78d66072ad675d49b48286e339b0fd9ea916bdcb36dac35ccdd3b619b85f2",
+  "input_sha256": "d4b78d66072ad675d49b48286e339b0fd9ea916bdcb36dac35ccdd3b619b85f2",
+  "component": "libdevice_detector_2_0.so.0.0.0",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 95,
+    "external": 33,
+    "entries": 128,
+    "functions": 95,
+    "unconfirmed": 20,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "8a1bb4cf78920f0f28cc7f4f73fa74adc09ec015f410371e2ff97bb216e7ef96",
+  "functions": [
+    {
+      "address": "0x12390",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x12390.c",
+      "sha256": "d5a5d2e008005ba9a6ffeff3bd4fc708e90cb4151d794c7096e75c99868d3eb8",
+      "status": "written"
+    },
+    {
+      "address": "0x123b0",
+      "name": "string",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+      "relative_path": "functions/0x123b0.c",
+      "sha256": "0f08dc4c47ce46b73fe4254369214c950e2ed7d869a138d8863c6aa72b7fa4d9",
+      "status": "written"
+    },
+    {
+      "address": "0x123bc",
+      "name": "putRef",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>::putRef",
+      "relative_path": "functions/0x123bc.c",
+      "sha256": "6b339246b91a2994edfa31b32ce2f3209480f7e4d7853e0f8fab2352a0ee31c6",
+      "status": "written"
+    },
+    {
+      "address": "0x123c8",
+      "name": "append",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::append",
+      "relative_path": "functions/0x123c8.c",
+      "sha256": "904934a78dd28999c4a0c5431bffdfdbd118353d17547b05caae62115873953f",
+      "status": "written"
+    },
+    {
+      "address": "0x123d4",
+      "name": "__cxa_begin_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+      "relative_path": "functions/0x123d4.c",
+      "sha256": "d2334fbc4a66ab304a015946c85d23d50141402072480b47126f8717e199e17d",
+      "status": "written"
+    },
+    {
+      "address": "0x123e0",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_erase",
+      "relative_path": "functions/0x123e0.c",
+      "sha256": "b533705dd0898504c85680eb8320c274351a8e05a222488c9c664ffc1bbebc00",
+      "status": "written"
+    },
+    {
+      "address": "0x123ec",
+      "name": "_Rb_tree_rebalance_for_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_rebalance_for_erase",
+      "relative_path": "functions/0x123ec.c",
+      "sha256": "6427f2a13d60fcfab58593becb41ec6a81bca53c4f497e30f012385dc7bc0a66",
+      "status": "written"
+    },
+    {
+      "address": "0x123f8",
+      "name": "_M_copy<std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_Alloc_node>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_Alloc_node>",
+      "relative_path": "functions/0x123f8.c",
+      "sha256": "96d5c0c2aa9be91a246b9ed9f02bdfa87e2b0f1c42fed3e972f532992d0e6305",
+      "status": "written"
+    },
+    {
+      "address": "0x12404",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<splus_detector::DeviceDetector::Notifier*,std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>,std::_Select1st<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>,std::less<splus_detector::DeviceDetector::Notifier*>,std::allocator<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>>::_M_erase",
+      "relative_path": "functions/0x12404.c",
+      "sha256": "0f850be847320e9ced8a7d19569af8854767fa70d5dc79a7d31c9ce128de855d",
+      "status": "written"
+    },
+    {
+      "address": "0x1241c",
+      "name": "getBusNum",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::SubscriberNotifier::getBusNum",
+      "relative_path": "functions/0x1241c.c",
+      "sha256": "3371070808b4e36d20360f85e76a864ff3e725971cddc6adfc12a7b716f58c58",
+      "status": "written"
+    },
+    {
+      "address": "0x12428",
+      "name": "string",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+      "relative_path": "functions/0x12428.c",
+      "sha256": "f256a8f5de36a4a7358dc947318b6fc5b2d9b92ae0d1ae5c3e715e5b64ce6a6e",
+      "status": "written"
+    },
+    {
+      "address": "0x12434",
+      "name": "compare",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::compare",
+      "relative_path": "functions/0x12434.c",
+      "sha256": "caa1055b0fc958d7eb7de85c7ed77775187d3d31b41ff60b8f70315449c986b0",
+      "status": "written"
+    },
+    {
+      "address": "0x12440",
+      "name": "find",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::find",
+      "relative_path": "functions/0x12440.c",
+      "sha256": "94b6ad31be06d24fbf9d54a9d7bb804673428ed4f065997d8196f98a280ab23d",
+      "status": "written"
+    },
+    {
+      "address": "0x1244c",
+      "name": "getItfNum",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::SubscriberNotifier::getItfNum",
+      "relative_path": "functions/0x1244c.c",
+      "sha256": "2d52ca89d1b6670646443777a826ddd99310f410f0743bbcb8433c0cbdba8c9b",
+      "status": "written"
+    },
+    {
+      "address": "0x12458",
+      "name": "__cxa_guard_release",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+      "relative_path": "functions/0x12458.c",
+      "sha256": "92eb4a6822ec8b3baaa5afa1a5a76d5e47d5dc0ed14ef34135090207d7e29f18",
+      "status": "written"
+    },
+    {
+      "address": "0x12464",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x12464.c",
+      "sha256": "daa3ef4f4e6b7aa607551459493a1646f0a626fd332827f8abec178a1a3949c3",
+      "status": "written"
+    },
+    {
+      "address": "0x12470",
+      "name": "self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::splus_pps::Subscriber::self",
+      "relative_path": "functions/0x12470.c",
+      "sha256": "3288742bc0fff46acd311298fce848ce70893ec3124771a88847c07d32962442",
+      "status": "written"
+    },
+    {
+      "address": "0x1247c",
+      "name": "find",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::find",
+      "relative_path": "functions/0x1247c.c",
+      "sha256": "4cf31c85d895aaa8e7544319a89b32bed3f36953f5cbd28933713ff48c42215f",
+      "status": "written"
+    },
+    {
+      "address": "0x12488",
+      "name": "_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbInterface>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbInterface>>",
+      "relative_path": "functions/0x12488.c",
+      "sha256": "40d2764d0962fd8d8ef41c5f13d92085fa34d4cf350c07e89fdb8c9a75f252a6",
+      "status": "written"
+    },
+    {
+      "address": "0x12494",
+      "name": "__aeabi_atexit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+      "relative_path": "functions/0x12494.c",
+      "sha256": "1d2c38bbf169c07aebc28bbf51916e5cd25b5bab08278a03db8217a8094b2aab",
+      "status": "written"
+    },
+    {
+      "address": "0x124a0",
+      "name": "dec",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_shared_ptr::reference_count::dec",
+      "relative_path": "functions/0x124a0.c",
+      "sha256": "2042ea5b1322c4f6a00beea96aa328e805db5b78ac1600047aac6d1442a66d43",
+      "status": "written"
+    },
+    {
+      "address": "0x124ac",
+      "name": "UsbDevice",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetector::UsbDevice::UsbDevice",
+      "relative_path": "functions/0x124ac.c",
+      "sha256": "f8790a833be426320de202e745745adfcb1d631a936acd1959ac70e2fad735ea",
+      "status": "written"
+    },
+    {
+      "address": "0x124b8",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x124b8.c",
+      "sha256": "32fb659a12a1c2f6d7ebe84ae4eef06405f47a7dcac3609fdc5569bdd3c91ae5",
+      "status": "written"
+    },
+    {
+      "address": "0x124c4",
+      "name": "_Rb_tree_insert_and_rebalance",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+      "relative_path": "functions/0x124c4.c",
+      "sha256": "90021b69efee8fda65a62406eff6e8697776949fd73c5d54d092a9085087cdca",
+      "status": "written"
+    },
+    {
+      "address": "0x124d0",
+      "name": "strlen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strlen",
+      "relative_path": "functions/0x124d0.c",
+      "sha256": "f070a5af519bcfc5777e64d89c08ce2aaf7936951ae5a666531f31fd329d22f4",
+      "status": "written"
+    },
+    {
+      "address": "0x124dc",
+      "name": "__cxa_guard_abort",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_abort",
+      "relative_path": "functions/0x124dc.c",
+      "sha256": "b2d161b097b55d89e90f52d4b9448872d1506133ab55a31b716b6702da636751",
+      "status": "written"
+    },
+    {
+      "address": "0x124e8",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x124e8.c",
+      "sha256": "f2b0fc57e2522e0c3527d77bb41c3888cdf0591ec8d46128f8a72fc730edc17a",
+      "status": "written"
+    },
+    {
+      "address": "0x124f4",
+      "name": "detach",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::detach",
+      "relative_path": "functions/0x124f4.c",
+      "sha256": "b7980d63f4f004d12bc729fdaeed9680b6f5178ba5c38a57025610778b398342",
+      "status": "written"
+    },
+    {
+      "address": "0x12500",
+      "name": "atoi",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atoi",
+      "relative_path": "functions/0x12500.c",
+      "sha256": "9efb1f7e75b19ccc317ef668b9ec80923dabffac33c4dccdb52a67b8f81255a3",
+      "status": "written"
+    },
+    {
+      "address": "0x1250c",
+      "name": "_Rb_tree_increment",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+      "relative_path": "functions/0x1250c.c",
+      "sha256": "603bc80b3d76f9dedac8b107cfdc1d8c7d0178e422629de3d53e5b273b1751ab",
+      "status": "written"
+    },
+    {
+      "address": "0x12518",
+      "name": "__cxa_end_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+      "relative_path": "functions/0x12518.c",
+      "sha256": "bedbd63c39651b839a1fe27eb299ff1b6fd533bf4729acf4231ccebf4b2c52ab",
+      "status": "written"
+    },
+    {
+      "address": "0x12524",
+      "name": "__cxa_guard_acquire",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+      "relative_path": "functions/0x12524.c",
+      "sha256": "c97f8ae0c3dbd915e4af4820401b772ba42da8a70dda59c6aee81a646352218a",
+      "status": "written"
+    },
+    {
+      "address": "0x12530",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::_M_erase",
+      "relative_path": "functions/0x12530.c",
+      "sha256": "e29333457880eff63679d6c382fcf89208b1276bbe4ee71ef8f7f440cf88e298",
+      "status": "written"
+    },
+    {
+      "address": "0x1253c",
+      "name": "detach",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::detach",
+      "relative_path": "functions/0x1253c.c",
+      "sha256": "400f556c5f960c11ca9a78a3e3905c475f51722efc6ace4e3a99719aa36735c7",
+      "status": "written"
+    },
+    {
+      "address": "0x12548",
+      "name": "putRef",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef",
+      "relative_path": "functions/0x12548.c",
+      "sha256": "7a596e4d8607e0379a40a947e9e302dfd47e1d1b352f95ea00361755107fb772",
+      "status": "written"
+    },
+    {
+      "address": "0x12554",
+      "name": "attach",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::attach",
+      "relative_path": "functions/0x12554.c",
+      "sha256": "94b67dba115128fc17f3f729666e4e1fd23665c4ed225773d464512e31e8ed53",
+      "status": "written"
+    },
+    {
+      "address": "0x12560",
+      "name": "erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::erase",
+      "relative_path": "functions/0x12560.c",
+      "sha256": "819e4bb70aaba59a344a56c6d0e9f94fbebac9f33a748c58f463f8d5f2798b88",
+      "status": "written"
+    },
+    {
+      "address": "0x1256c",
+      "name": "_Rb_tree_increment",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+      "relative_path": "functions/0x1256c.c",
+      "sha256": "e05d990d8d5c7f6ff142c52dcf903940543d11b8841f012a40854df3113153ea",
+      "status": "written"
+    },
+    {
+      "address": "0x12578",
+      "name": "_Rb_tree_decrement",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+      "relative_path": "functions/0x12578.c",
+      "sha256": "c9f576c66887649f73d6278152abdb989c47bba2e45ef86201f085d62ce9da2d",
+      "status": "written"
+    },
+    {
+      "address": "0x12584",
+      "name": "_M_dispose",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_dispose",
+      "relative_path": "functions/0x12584.c",
+      "sha256": "56bd105b6dc50f3413c50786f62c17a80700a4965073944a00b51ec28834f1ea",
+      "status": "written"
+    },
+    {
+      "address": "0x12590",
+      "name": "_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbDevice>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbDevice>>",
+      "relative_path": "functions/0x12590.c",
+      "sha256": "afb5337cac545f3984784748b08c08dee282692c7c7144388d0ccdd076b6c67c",
+      "status": "written"
+    },
+    {
+      "address": "0x1259c",
+      "name": "~UsbDevice",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetector::UsbDevice::~UsbDevice",
+      "relative_path": "functions/0x1259c.c",
+      "sha256": "2510591185cc4372f54d97c28baad369e39c4dd55a32d4ab6fe645122c9e8394",
+      "status": "written"
+    },
+    {
+      "address": "0x125a8",
+      "name": "UsbInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetector::UsbInterface::UsbInterface",
+      "relative_path": "functions/0x125a8.c",
+      "sha256": "6b4fb2ea6b725dd5827eefe08c4e8531db4e36b23f851b937d63c04c9ed96119",
+      "status": "written"
+    },
+    {
+      "address": "0x125b4",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x125b4.c",
+      "sha256": "51d3c15dd9164c3795ae4b15ccd8d51814be1889771ccbdf4b429dafe9bb5527",
+      "status": "written"
+    },
+    {
+      "address": "0x125c0",
+      "name": "__cxa_rethrow",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+      "relative_path": "functions/0x125c0.c",
+      "sha256": "9050ed0de022a66250328521277d1250dea6beeea342ff14e88bc756f3a57cd2",
+      "status": "written"
+    },
+    {
+      "address": "0x125cc",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x125cc.c",
+      "sha256": "4433fee85d5665fbfdfe15c290500b36264de953d66c355278c10fc4ba7b16fa",
+      "status": "written"
+    },
+    {
+      "address": "0x125d8",
+      "name": "DeviceDetectorImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::DeviceDetectorImpl",
+      "relative_path": "functions/0x125d8.c",
+      "sha256": "d43bb5c56e7911bcec69f7322c82566c56ba3974ec493a53f58742366e85ed87",
+      "status": "written"
+    },
+    {
+      "address": "0x125e4",
+      "name": "_M_assign",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_assign",
+      "relative_path": "functions/0x125e4.c",
+      "sha256": "5b8c9852d28f7cb9948e4e9dca66b262743e7a4d2e6ba9bde613430f696c0ef0",
+      "status": "written"
+    },
+    {
+      "address": "0x125f0",
+      "name": "append",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::append",
+      "relative_path": "functions/0x125f0.c",
+      "sha256": "0930ba236fa168b6c86f21ae6a3ab9400ae76193bbd56de13ab2d442c460b544",
+      "status": "written"
+    },
+    {
+      "address": "0x125fc",
+      "name": "attach",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::attach",
+      "relative_path": "functions/0x125fc.c",
+      "sha256": "0a70aae546837244760ae08443cc9f8b781d0f21328055fe9db99da753b50fb3",
+      "status": "written"
+    },
+    {
+      "address": "0x12608",
+      "name": "_M_emplace_unique<std::pair<splus_detector::DeviceDetector::Notifier*,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<splus_detector::DeviceDetector::Notifier*,std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>,std::_Select1st<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>,std::less<splus_detector::DeviceDetector::Notifier*>,std::allocator<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>>::_M_emplace_unique<std::pair<splus_detector::DeviceDetector::Notifier*,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>",
+      "relative_path": "functions/0x12608.c",
+      "sha256": "94664c1b28b1563dc57a9d90bf3daf0149afc287d53b087923f5d4d27535542e",
+      "status": "written"
+    },
+    {
+      "address": "0x12614",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x12614.c",
+      "sha256": "15857a7764014299ef1fe778904d86537f95b9b50d1885fe641c242384ee05d1",
+      "status": "written"
+    },
+    {
+      "address": "0x12620",
+      "name": "erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::erase",
+      "relative_path": "functions/0x12620.c",
+      "sha256": "258261c15470ab56e15bb0260904f0b669cbe602b90e9a4f114cdbd28fd94848",
+      "status": "written"
+    },
+    {
+      "address": "0x1262c",
+      "name": "~UsbInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_detector::DeviceDetector::UsbInterface::~UsbInterface",
+      "relative_path": "functions/0x1262c.c",
+      "sha256": "08ec6136430895a17a3941143ffab691ad3fa8a94c01b176088859592b97b844",
+      "status": "written"
+    },
+    {
+      "address": "0x12638",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x12638.c",
+      "sha256": "e0dcf8f70386fca8effeba85e701da381eb17ea232fcc2b91f05891c3fa68bd4",
+      "status": "written"
+    },
+    {
+      "address": "0x1265c",
+      "name": "FUN_0001265c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1265c.c",
+      "sha256": "b3f117c0445a27a55f2d6eba40737ff98678984f4bfc9623853274c977a23c80",
+      "status": "written"
+    },
+    {
+      "address": "0x12688",
+      "name": "FUN_00012688",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12688.c",
+      "sha256": "9870ee18a71e5173e8e7e116383a6bfdc4826f36c8e99a7231271dba81552e2b",
+      "status": "written"
+    },
+    {
+      "address": "0x126bc",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x126bc.c",
+      "sha256": "619f92df8b7a0f0ab7592ab1f7142e29dca0af9816a88bd98eae40580aa73d9f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x126fc",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x126fc.c",
+      "sha256": "40cc12d04345f19d70e9a87f14c14a7f4a8785cb757514c04759bca7169a7dee",
+      "status": "written"
+    },
+    {
+      "address": "0x12700",
+      "name": "~SubscriberNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::SubscriberNotifier::~SubscriberNotifier",
+      "relative_path": "functions/0x12700.c",
+      "sha256": "198214492f3da9300a88357fe2df2404990f8c1db2fdd7f8039e64fd4c57e305",
+      "status": "written"
+    },
+    {
+      "address": "0x12702",
+      "name": "stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::stop",
+      "relative_path": "functions/0x12702.c",
+      "sha256": "25502f9535378c6ee06713dd659a7f55aaf8af33daf8280e9efc59bda8e032fb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12712",
+      "name": "start",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::start",
+      "relative_path": "functions/0x12712.c",
+      "sha256": "cc54500d4afd438c6cd5f66922bacea8158cf47eb152d5e5e078bf166a7b4bed",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12722",
+      "name": "~SubscriberNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::SubscriberNotifier::~SubscriberNotifier",
+      "relative_path": "functions/0x12722.c",
+      "sha256": "d718f4b47954a0d2809e4d7d047b7d2ac6dda7a6811e62861aa2aab8e12ff1d8",
+      "status": "written"
+    },
+    {
+      "address": "0x12730",
+      "name": "FUN_00012730",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12730.c",
+      "sha256": "f6e7a8f3ed185e18aa371c6c2fdefc35ee028fba6aa65f71d835733296a1811b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12744",
+      "name": "dec",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_shared_ptr::reference_count::dec",
+      "relative_path": "functions/0x12744.c",
+      "sha256": "c7ad998b3c253e7052e2f5f35176f81fcb1d2826210b48a9068af84a6ceaa5b2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1276e",
+      "name": "~UsbInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetector::UsbInterface::~UsbInterface",
+      "relative_path": "functions/0x1276e.c",
+      "sha256": "c6703a41ee506eabffaf1bda77493bcc58e8e485f5420140499f7865e306a76b",
+      "status": "written"
+    },
+    {
+      "address": "0x12782",
+      "name": "getBusNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::SubscriberNotifier::getBusNum",
+      "relative_path": "functions/0x12782.c",
+      "sha256": "e2eeb17ed5f351c4aad78d70b722dceda533f8bb237fc5f016d1c8c2d6f40176",
+      "status": "written"
+    },
+    {
+      "address": "0x127f2",
+      "name": "getItfNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::SubscriberNotifier::getItfNum",
+      "relative_path": "functions/0x127f2.c",
+      "sha256": "b7bb01ad78b77b485e98ca0ec9c5d5c0128b71b149e0266483b0af2df2dd4775",
+      "status": "written"
+    },
+    {
+      "address": "0x1284c",
+      "name": "UsbInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetector::UsbInterface::UsbInterface",
+      "relative_path": "functions/0x1284c.c",
+      "sha256": "5b05890f12a18583a05acf591f882c4958491bf441172e2c8fe0e547d2f1ea89",
+      "status": "written"
+    },
+    {
+      "address": "0x12876",
+      "name": "FUN_00012876",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12876.c",
+      "sha256": "79f733aeba34d019c9f98ff284d5b6a5cd9bba1d26cb68fac01146556fef00cb",
+      "status": "written"
+    },
+    {
+      "address": "0x128b6",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_erase",
+      "relative_path": "functions/0x128b6.c",
+      "sha256": "236e96dbfad46e14cc4c6ed76130ed1d26551e6b8f50ed38985d7e5d2fbcdba6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x128dc",
+      "name": "~UsbDevice",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetector::UsbDevice::~UsbDevice",
+      "relative_path": "functions/0x128dc.c",
+      "sha256": "fff91f29f82fe2260a22fa3cfc3c1a9ae2babde89e2246ca92acc938f1811559",
+      "status": "written"
+    },
+    {
+      "address": "0x12902",
+      "name": "putRef",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>::putRef",
+      "relative_path": "functions/0x12902.c",
+      "sha256": "4951101811eb023f9eb913ecdf1b5630798ad2b0ae6508622b07a3d0cd343b86",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12938",
+      "name": "_M_emplace_unique<std::pair<splus_detector::DeviceDetector::Notifier*,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<splus_detector::DeviceDetector::Notifier*,std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>,std::_Select1st<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>,std::less<splus_detector::DeviceDetector::Notifier*>,std::allocator<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>>::_M_emplace_unique<std::pair<splus_detector::DeviceDetector::Notifier*,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>",
+      "relative_path": "functions/0x12938.c",
+      "sha256": "e3b3ef71425d55d496f3a4a852dc48e55f3239c735e2bdc938c6bfa282be2a03",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x129e0",
+      "name": "registerNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::registerNotifier",
+      "relative_path": "functions/0x129e0.c",
+      "sha256": "4892e349cf2f00b44c7abc9d1a0b63104e77c76d36032549d344b84ad6609112",
+      "status": "written"
+    },
+    {
+      "address": "0x12a16",
+      "name": "putRef",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef",
+      "relative_path": "functions/0x12a16.c",
+      "sha256": "85bc04caf97b4fece2e74bf7611f8e89f8c832f3b176b2dd6bbee19e17e450fc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12a4c",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<splus_detector::DeviceDetector::Notifier*,std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>,std::_Select1st<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>,std::less<splus_detector::DeviceDetector::Notifier*>,std::allocator<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>>::_M_erase",
+      "relative_path": "functions/0x12a4c.c",
+      "sha256": "fb598cd0203dfee0acc08f6998823cb25cbf41f7b18299170cc471286a0d09ab",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12a72",
+      "name": "unregisterNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::unregisterNotifier",
+      "relative_path": "functions/0x12a72.c",
+      "sha256": "4d9d61fe5deae9c7cafacf04b35a40d55d1f7125b00a4220493a0ec8c146c1fe",
+      "status": "written"
+    },
+    {
+      "address": "0x12b16",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::_M_erase",
+      "relative_path": "functions/0x12b16.c",
+      "sha256": "74792647ea5b292fcf4e5b263aae5ee930868b2720c198db9ad4e09ba989655c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12b3c",
+      "name": "DeviceDetectorImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::DeviceDetectorImpl",
+      "relative_path": "functions/0x12b3c.c",
+      "sha256": "3fb347e1be0dbcb8f8c5c110be1363ddff2d6a3d8d57be9ec61e0f1524b4cac0",
+      "status": "written"
+    },
+    {
+      "address": "0x12c08",
+      "name": "self",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetector::self",
+      "relative_path": "functions/0x12c08.c",
+      "sha256": "eb11dd1bb3f267e45d5e31f65417a8bfbcce31a93f9115b165a2c77e7bcda1e6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12c80",
+      "name": "~DeviceDetectorImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::~DeviceDetectorImpl",
+      "relative_path": "functions/0x12c80.c",
+      "sha256": "2e05e9c17d6dca10630a996728c94ab8d5342c3ae66adbc57956d118a9f48083",
+      "status": "written"
+    },
+    {
+      "address": "0x12cd0",
+      "name": "find",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::find",
+      "relative_path": "functions/0x12cd0.c",
+      "sha256": "d3d0022a2fec5bfad7bc55666502ead34460cfc784a0aad88f49d022e52c4bc8",
+      "status": "written"
+    },
+    {
+      "address": "0x12cfa",
+      "name": "_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbDevice>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbDevice>>",
+      "relative_path": "functions/0x12cfa.c",
+      "sha256": "8cf609c5d8075794f74ee6e956903fa5e9bec571c38197b75b169b5f37a4138f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12df4",
+      "name": "_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbInterface>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbInterface>>",
+      "relative_path": "functions/0x12df4.c",
+      "sha256": "f665f6adee90fd76f77fe6d958eb76739e3a2b537242aa17f4f60c676185eb6b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12eac",
+      "name": "erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::erase",
+      "relative_path": "functions/0x12eac.c",
+      "sha256": "0dbda187e49a6cc9630d566e7b858bb8c50e39ed9aa67ab049bf03c8842ea841",
+      "status": "written"
+    },
+    {
+      "address": "0x12f58",
+      "name": "erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::erase",
+      "relative_path": "functions/0x12f58.c",
+      "sha256": "f5da6b88945df8ba31bc600184430fba96545ca9ec6291a83b87c7868014156b",
+      "status": "written"
+    },
+    {
+      "address": "0x13004",
+      "name": "_M_copy<std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_Alloc_node>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_Alloc_node>",
+      "relative_path": "functions/0x13004.c",
+      "sha256": "277550d2f7d5244ccc33b99140efe41a264a92cc03c77fe3128366741333fd71",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13074",
+      "name": "UsbDevice",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetector::UsbDevice::UsbDevice",
+      "relative_path": "functions/0x13074.c",
+      "sha256": "733d418937d97df2a29b0222ad3cc75fde4072a7fe239ee957550f41c799f833",
+      "status": "written"
+    },
+    {
+      "address": "0x130fc",
+      "name": "attach",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::attach",
+      "relative_path": "functions/0x130fc.c",
+      "sha256": "c35ab0677e52c1432e2b8da3d0bee604249082adc6b26d0b77ddc97e321b4343",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13212",
+      "name": "detach",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::detach",
+      "relative_path": "functions/0x13212.c",
+      "sha256": "8910efd7f9bf96db9a461b7fc1793e133c41ef46fb613af54d5aa1bc244752a9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x132d2",
+      "name": "attach",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::attach",
+      "relative_path": "functions/0x132d2.c",
+      "sha256": "e583aa0cc0a4137875232c37d54c3c93b0e13e7a9e8feac3e0ec24ae4cc04fc0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x133c2",
+      "name": "detach",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::detach",
+      "relative_path": "functions/0x133c2.c",
+      "sha256": "1f00120822380de64cb43e324378510bd5f0db0993ccce10469cee701bf1b254",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13478",
+      "name": "notify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_detector::DeviceDetectorImpl::SubscriberNotifier::notify",
+      "relative_path": "functions/0x13478.c",
+      "sha256": "2212522d62f68728229c28a213cba4dbef6b558cdf070b538d01d3e7950acc92",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x136a4",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x136a4.c",
+      "sha256": "fe93f76c6c4a949d175f5d60a74a5f211799de8fa6a29ea565967ec03ee800f9",
+      "status": "written"
+    }
+  ]
+}

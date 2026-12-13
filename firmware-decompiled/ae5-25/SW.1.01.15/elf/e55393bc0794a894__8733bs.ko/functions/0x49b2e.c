@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 rtw_st_ctl_rx、parsing_eapol_packet 的调用。
+// 名称：FUN_00049b2e
+// 地址：0x49b2e
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00049b2e(int param_1,int param_2)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar4 = *(int *)(param_1 + 0xc);
+  if (*(int *)(param_1 + 0xc0) != 0) {
+    rtw_st_ctl_rx();
+  }
+  if ((ushort)(*(ushort *)(param_2 + 0xc) << 8 | *(ushort *)(param_2 + 0xc) >> 8) == 0x888e) {
+    uVar1 = parsing_eapol_packet(iVar4,param_2 + 0xe,*(undefined4 *)(param_1 + 0xc0),0);
+    if (((uVar1 & 0xfffffffd) == 9) && (*(char *)(param_1 + 0x2f) == '\0')) {
+      iVar3 = *(int *)(param_1 + 0xc0);
+      uVar2 = _rtw_get_current_time();
+      *(undefined4 *)(iVar3 + 0x22c) = uVar2;
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: Receive unencrypted eapol key\n",&_LC0,&_LC0);
+      }
+    }
+  }
+  if (*(short *)(iVar4 + 0x1358) != 0) {
+    rtw_sink_rtp_seq_dbg(iVar4,param_2);
+  }
+  return 1;
+}

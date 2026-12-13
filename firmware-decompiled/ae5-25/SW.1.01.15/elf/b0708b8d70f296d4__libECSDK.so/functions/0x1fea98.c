@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 名称：EC_POINT_invert
+// 地址：0x1fea98
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int EC_POINT_invert(EC_GROUP *group,EC_POINT *a,BN_CTX *ctx)
+
+{
+  int iVar1;
+  code *UNRECOVERED_JUMPTABLE;
+
+  UNRECOVERED_JUMPTABLE = *(code **)(*(int *)group + 0x60);
+  if (UNRECOVERED_JUMPTABLE == (code *)0x0) {
+    ERR_put_error(0x10,0xd2,0x42,"ec_lib.c",0x42d);
+    return 0;
+  }
+  if (*(int *)group == *(int *)a) {
+                    /* WARNING: Could not recover jumptable at 0x001feab0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    iVar1 = (*UNRECOVERED_JUMPTABLE)();
+    return iVar1;
+  }
+  ERR_put_error(0x10,0xd2,0x65,"ec_lib.c",0x431);
+  return 0;
+}

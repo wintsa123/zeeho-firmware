@@ -1,0 +1,75 @@
+// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、allocator 的调用。
+// 名称：AddToNode
+// 地址：0x2176c4
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::S3::Model::Redirect::AddToNode(Aws::Utils::Xml::XmlNode&) const */
+
+void Aws::S3::Model::Redirect::AddToNode(XmlNode *param_1)
+
+{
+  string asStack_1a4 [8];
+  string asStack_19c [8];
+  string asStack_194 [8];
+  string asStack_18c [8];
+  string asStack_184 [8];
+  stringstream asStack_17c [208];
+  string asStack_ac [24];
+  allocator aaStack_94 [4];
+  string asStack_90 [24];
+  allocator aaStack_78 [4];
+  string asStack_74 [24];
+  allocator aaStack_5c [4];
+  ProtocolMapper aPStack_58 [24];
+  string asStack_40 [24];
+  allocator aaStack_28 [4];
+  string asStack_24 [24];
+  allocator aaStack_c [4];
+
+  std::__cxx11::stringstream::stringstream(asStack_17c);
+  if (param_1[0x18] != (XmlNode)0x0) {
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_ac,"HostName",aaStack_94);
+    Aws::Utils::Xml::XmlNode::CreateChildElement(asStack_184);
+    std::__cxx11::string::~string(asStack_ac);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_94);
+    Aws::Utils::Xml::XmlNode::SetText(asStack_184);
+  }
+  if (param_1[0x34] != (XmlNode)0x0) {
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_90,"HttpRedirectCode",aaStack_78);
+    Aws::Utils::Xml::XmlNode::CreateChildElement(asStack_18c);
+    std::__cxx11::string::~string(asStack_90);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_78);
+    Aws::Utils::Xml::XmlNode::SetText(asStack_18c);
+  }
+  if (param_1[0x3c] != (XmlNode)0x0) {
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_74,"Protocol",aaStack_5c);
+    Aws::Utils::Xml::XmlNode::CreateChildElement(asStack_194);
+    std::__cxx11::string::~string(asStack_74);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_5c);
+    ProtocolMapper::GetNameForProtocol_abi_cxx11_(aPStack_58,*(undefined4 *)(param_1 + 0x38));
+    Aws::Utils::Xml::XmlNode::SetText(asStack_194);
+    std::__cxx11::string::~string((string *)aPStack_58);
+  }
+  if (param_1[0x58] != (XmlNode)0x0) {
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_40,"ReplaceKeyPrefixWith",aaStack_28);
+    Aws::Utils::Xml::XmlNode::CreateChildElement(asStack_19c);
+    std::__cxx11::string::~string(asStack_40);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_28);
+    Aws::Utils::Xml::XmlNode::SetText(asStack_19c);
+  }
+  if (param_1[0x74] != (XmlNode)0x0) {
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_24,"ReplaceKeyWith",aaStack_c);
+    Aws::Utils::Xml::XmlNode::CreateChildElement(asStack_1a4);
+    std::__cxx11::string::~string(asStack_24);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_c);
+    Aws::Utils::Xml::XmlNode::SetText(asStack_1a4);
+  }
+  std::__cxx11::stringstream::~stringstream(asStack_17c);
+  return;
+}

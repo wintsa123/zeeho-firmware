@@ -1,0 +1,58 @@
+// 功能：功能未能确认；可见对 ttyname_r、memchr 的调用。
+// 名称：FUN_00010a8c
+// 地址：0x10a8c
+// 组件：libutil-2.30.so
+// 反编译器：Ghidra 12.2
+
+int FUN_00010a8c(int param_1,int *param_2)
+
+{
+  int iVar1;
+  void *pvVar2;
+  undefined4 *puVar3;
+  size_t __size;
+  size_t __buflen;
+  char *__buf;
+  char *__ptr;
+  undefined4 in_cr0;
+  undefined4 in_cr13;
+
+  __buf = (char *)*param_2;
+  __buflen = 0x1020;
+  do {
+    iVar1 = ttyname_r(param_1,__buf,__buflen);
+    __ptr = __buf;
+    if (iVar1 != 0) {
+LAB_00010af8:
+      if (__ptr == (char *)*param_2) {
+        return iVar1;
+      }
+      free(__ptr);
+      return iVar1;
+    }
+    __size = __buflen << 1;
+    pvVar2 = memchr(__buf,0,__buflen);
+    if (pvVar2 != (void *)0x0) {
+      *param_2 = (int)__buf;
+      return 0;
+    }
+    while( true ) {
+      if (__ptr == (char *)*param_2) {
+        __buf = malloc(__size);
+      }
+      else {
+        __buf = realloc(__ptr,__size);
+      }
+      if (__buf == (char *)0x0) {
+        puVar3 = (undefined4 *)coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+        iVar1 = -1;
+        *puVar3 = 0xc;
+        goto LAB_00010af8;
+      }
+      __buflen = __size;
+      if (__size != 0) break;
+      __size = 0x80;
+      __ptr = __buf;
+    }
+  } while( true );
+}

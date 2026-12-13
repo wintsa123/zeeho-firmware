@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 strcmp、std::_Rb_tree_increment 的调用。
+// 名称：FUN_00015cc4
+// 地址：0x15cc4
+// 组件：as_server
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00015cc4(int *param_1,char *param_2,uint param_3)
+
+{
+  int iVar1;
+  _Rb_tree_node_base *p_Var2;
+  _Rb_tree_node_base *p_Var3;
+  byte local_21;
+
+  p_Var3 = (_Rb_tree_node_base *)(param_1 + 0x4b);
+  p_Var2 = (_Rb_tree_node_base *)param_1[0x4d];
+  if (p_Var2 != p_Var3) {
+    do {
+      while (iVar1 = strcmp(param_2,*(char **)(p_Var2 + 0x28)), iVar1 == 0) {
+        local_21 = 0;
+        iVar1 = FUN_0003895c(param_1 + 0x3c,*(undefined4 *)(p_Var2 + 0x10),&local_21);
+        if ((iVar1 == 0) && (local_21 == param_3)) break;
+        (**(code **)(*param_1 + 0x40))(param_1,*(undefined4 *)(p_Var2 + 0x10),param_3);
+        p_Var2 = (_Rb_tree_node_base *)std::_Rb_tree_increment(p_Var2);
+        if (p_Var3 == p_Var2) {
+          return 0;
+        }
+      }
+      p_Var2 = (_Rb_tree_node_base *)std::_Rb_tree_increment(p_Var2);
+    } while (p_Var3 != p_Var2);
+  }
+  return 0;
+}

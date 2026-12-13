@@ -1,0 +1,46 @@
+// 功能：功能未能确认；函数体调用了 FUN_414f55f2、FUN_414e29cc。
+// 名称：operator<<
+// 地址：0x414fc7de
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* TEMPNAMEPLACEHOLDERVALUE(QDebug, QLine const&) */
+
+int * operator<<(int *param_1,int *param_2,undefined4 *param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  int local_40;
+  undefined1 auStack_3c [4];
+  int local_38;
+  undefined1 auStack_34 [4];
+  undefined4 local_30;
+  undefined4 uStack_2c;
+  undefined4 local_28;
+  undefined4 uStack_24;
+
+  piVar1 = (int *)FUN_414f55f2(param_2,"QLine(");
+  local_40 = *piVar1;
+  local_30 = *param_3;
+  uStack_2c = param_3[1];
+  *(int *)(local_40 + 0xc) = *(int *)(local_40 + 0xc) + 1;
+  operator<<(auStack_3c,&local_40);
+  piVar1 = (int *)FUN_414e29cc(auStack_3c,0x2c);
+  local_38 = *piVar1;
+  local_28 = param_3[2];
+  uStack_24 = param_3[3];
+  *(int *)(local_38 + 0xc) = *(int *)(local_38 + 0xc) + 1;
+  operator<<(auStack_34,&local_38);
+  FUN_414e29cc(auStack_34,0x29);
+  FUN_414fc978(auStack_34);
+  FUN_414fc978(&local_38);
+  FUN_414fc978(auStack_3c);
+  FUN_414fc978(&local_40);
+  iVar3 = *param_2;
+  iVar2 = *(int *)(iVar3 + 0xc);
+  *param_1 = iVar3;
+  *(int *)(iVar3 + 0xc) = iVar2 + 1;
+  return param_1;
+}

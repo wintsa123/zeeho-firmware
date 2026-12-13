@@ -1,0 +1,136 @@
+// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 名称：_nss_files_init
+// 地址：0x158b8
+// 组件：libnss_files-2.30.so
+// 反编译器：Ghidra 12.2
+
+void _nss_files_init(code *UNRECOVERED_JUMPTABLE)
+
+{
+  DAT_0002c2e4 = 0;
+  DAT_0002c2fc = 0;
+  DAT_0002d2f8 = "passwd";
+  DAT_0002c2f8 = 0x6374652f;
+  DAT_0002d2fc._0_1_ = '/';
+  DAT_0002d2fc._1_1_ = 'e';
+  DAT_0002d2fc._2_1_ = 't';
+  DAT_0002d2fc._3_1_ = 'c';
+  DAT_0002d300._0_1_ = '/';
+  DAT_0002d300._1_1_ = 'p';
+  DAT_0002d300._2_1_ = 'a';
+  DAT_0002d300._3_1_ = 's';
+  DAT_0002d304._0_1_ = 's';
+  DAT_0002d304._1_1_ = 'w';
+  DAT_0002d304._2_1_ = 'd';
+  DAT_0002d304._3_1_ = '\0';
+  DAT_0002c2ec = 0;
+  DAT_0002c2f0 = 0xffffffff;
+  DAT_0002c2f4 = 0xffffffff;
+  (*UNRECOVERED_JUMPTABLE)(0,&DAT_0002c2e4);
+  DAT_0002c2d4 = "group";
+  DAT_0002b2d4 = 0x6374652f;
+  DAT_0002b2c0 = 0;
+  DAT_0002c2d8._0_1_ = '/';
+  DAT_0002c2d8._1_1_ = 'e';
+  DAT_0002c2d8._2_1_ = 't';
+  DAT_0002c2d8._3_1_ = 'c';
+  DAT_0002c2dc._0_1_ = '/';
+  DAT_0002c2dc._1_1_ = 'g';
+  DAT_0002c2dc._2_1_ = 'r';
+  DAT_0002c2dc._3_1_ = 'o';
+  DAT_0002c2e0 = 0x7075;
+  DAT_0002b2cc = 0xffffffff;
+  DAT_0002b2d0 = 0xffffffff;
+  DAT_0002b2d8 = 0;
+  DAT_0002b2c8 = 0;
+  DAT_0002c2e2 = 0;
+  (*UNRECOVERED_JUMPTABLE)(1,&DAT_0002b2c0);
+  DAT_0002b2b0 = "hosts";
+  DAT_0002a2b0 = 0x6374652f;
+  DAT_0002a29c = 0;
+  DAT_0002b2b4._0_1_ = '/';
+  DAT_0002b2b4._1_1_ = 'e';
+  DAT_0002b2b4._2_1_ = 't';
+  DAT_0002b2b4._3_1_ = 'c';
+  DAT_0002b2b8._0_1_ = '/';
+  DAT_0002b2b8._1_1_ = 'h';
+  DAT_0002b2b8._2_1_ = 'o';
+  DAT_0002b2b8._3_1_ = 's';
+  DAT_0002b2bc = 0x7374;
+  DAT_0002b2be = 0;
+  DAT_0002a2a8 = 0xffffffff;
+  DAT_0002a2ac = 0xffffffff;
+  DAT_0002a2b4 = 0;
+  DAT_0002a2a4 = 0;
+  (*UNRECOVERED_JUMPTABLE)(2,&DAT_0002a29c);
+  DAT_00029284 = 0x6374652f;
+  DAT_0002a288._0_1_ = '/';
+  DAT_0002a288._1_1_ = 'e';
+  DAT_0002a288._2_1_ = 't';
+  DAT_0002a288._3_1_ = 'c';
+  DAT_0002a28c._0_1_ = '/';
+  DAT_0002a28c._1_1_ = 'r';
+  DAT_0002a28c._2_1_ = 'e';
+  DAT_0002a28c._3_1_ = 's';
+  DAT_0002a290._0_1_ = 'o';
+  DAT_0002a290._1_1_ = 'l';
+  DAT_0002a290._2_1_ = 'v';
+  DAT_0002a290._3_1_ = '.';
+  DAT_0002a294._0_1_ = 'c';
+  DAT_0002a294._1_1_ = 'o';
+  DAT_0002a294._2_1_ = 'n';
+  DAT_0002a294._3_1_ = 'f';
+  DAT_00029270 = 0;
+  DAT_0002927c = 0xffffffff;
+  DAT_00029280 = 0xffffffff;
+  DAT_00029288 = 0;
+  DAT_0002a284 = "resolv.conf";
+  DAT_00029278 = 1;
+  DAT_0002a298 = 0;
+  (*UNRECOVERED_JUMPTABLE)(2,&DAT_00029270);
+  DAT_0002925c = "services";
+  DAT_0002825c = 0x6374652f;
+  DAT_00028248 = 0;
+  DAT_00029260._0_1_ = '/';
+  DAT_00029260._1_1_ = 'e';
+  DAT_00029260._2_1_ = 't';
+  DAT_00029260._3_1_ = 'c';
+  DAT_00029264._0_1_ = '/';
+  DAT_00029264._1_1_ = 's';
+  DAT_00029264._2_1_ = 'e';
+  DAT_00029264._3_1_ = 'r';
+  DAT_00029268._0_1_ = 'v';
+  DAT_00029268._1_1_ = 'i';
+  DAT_00029268._2_1_ = 'c';
+  DAT_00029268._3_1_ = 'e';
+  DAT_00028254 = 0xffffffff;
+  DAT_00028258 = 0xffffffff;
+  DAT_00028260 = 0;
+  DAT_00028250 = 0;
+  DAT_0002926c = 0x73;
+  (*UNRECOVERED_JUMPTABLE)(3,&DAT_00028248);
+  DAT_00027234 = 0x6374652f;
+  DAT_00027220 = 0;
+  DAT_0002722c = 0xffffffff;
+  DAT_00027230 = 0xffffffff;
+  DAT_00028238._0_1_ = '/';
+  DAT_00028238._1_1_ = 'e';
+  DAT_00028238._2_1_ = 't';
+  DAT_00028238._3_1_ = 'c';
+  DAT_0002823c._0_1_ = '/';
+  DAT_0002823c._1_1_ = 'n';
+  DAT_0002823c._2_1_ = 'e';
+  DAT_0002823c._3_1_ = 't';
+  DAT_00028240._0_1_ = 'g';
+  DAT_00028240._1_1_ = 'r';
+  DAT_00028240._2_1_ = 'o';
+  DAT_00028240._3_1_ = 'u';
+  DAT_00028244 = 0x70;
+  DAT_00027238 = 0;
+  DAT_00027228 = 0;
+  DAT_00028234 = "netgroup";
+                    /* WARNING: Could not recover jumptable at 0x00015a18. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)(4,&DAT_00027220);
+  return;
+}

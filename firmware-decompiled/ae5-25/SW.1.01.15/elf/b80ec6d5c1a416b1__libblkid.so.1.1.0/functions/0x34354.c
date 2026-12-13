@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 __assert_fail、strdup 的调用。
+// 名称：FUN_00034354
+// 地址：0x34354
+// 组件：libblkid.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00034354(int *param_1,char *param_2)
+
+{
+  FILE *param0;
+  char *pcVar1;
+  __pid_t param2;
+  undefined4 uVar2;
+
+  if (-1 < *param_1) {
+                    /* WARNING: Subroutine does not return */
+    __assert_fail("pc->dir_fd < 0","lib/path.c",0x6d,"ul_path_set_prefix");
+  }
+  pcVar1 = (char *)0x0;
+  if ((param_2 == (char *)0x0) || (pcVar1 = strdup(param_2), pcVar1 != (char *)0x0)) {
+    free((void *)param_1[3]);
+    param_1[3] = (int)pcVar1;
+    param0 = stderr;
+    uVar2 = 0;
+    if ((DAT_0004f8a8 & 4) != 0) {
+      param2 = getpid();
+      fprintf(param0,"%d: %s: %8s: ",param2,"ulpath","CXT");
+      FUN_00034140(param_1,"new prefix: \'%s\'",pcVar1);
+      return 0;
+    }
+  }
+  else {
+    uVar2 = 0xfffffff4;
+  }
+  return uVar2;
+}

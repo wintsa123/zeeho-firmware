@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见向文件流写入数据的操作。
+// 名称：FUN_00074bc6
+// 地址：0x74bc6
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00074bc6(FILE *param_1,void *param_2,size_t param_3)
+
+{
+  size_t sVar1;
+  undefined4 uVar2;
+
+  if (param_1 == (FILE *)0x0) {
+    uVar2 = 1;
+  }
+  else {
+    sVar1 = fwrite(param_2,1,param_3,param_1);
+    if (sVar1 == param_3) {
+      uVar2 = 1;
+    }
+    else {
+      uVar2 = 0;
+    }
+  }
+  return uVar2;
+}

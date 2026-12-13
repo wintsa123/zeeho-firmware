@@ -1,0 +1,205 @@
+// 功能：功能未能确认；根据 param_5 分派处理分支。
+// 名称：FUN_00080650
+// 地址：0x80650
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+int FUN_00080650(int param_1,int param_2,undefined4 param_3,undefined4 param_4,int param_5,
+                int param_6,undefined4 param_7)
+
+{
+  short sVar1;
+  undefined1 uVar2;
+  undefined1 uVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  short *psVar7;
+  int iVar8;
+  int iVar9;
+  undefined *puVar10;
+  int iVar11;
+  uint uVar12;
+  int iVar13;
+  undefined *puVar14;
+  undefined1 local_ce;
+  undefined1 local_cd;
+  short *local_cc;
+  undefined4 local_c8;
+  int local_c4;
+  undefined1 auStack_c0 [156];
+
+  FUN_000338a0(*(undefined4 *)(**(int **)(param_1 + 0x28) + 0x528),3,
+               "DFS-RADAR-DETECTED freq=%d ht_enabled=%d chan_offset=%d chan_width=%d cf1=%d cf2=%d"
+               ,param_2,param_3,param_4,param_5,param_6,param_7);
+  if ((*(uint *)(param_1 + 0x438) & 4) != 0) {
+    return 0;
+  }
+  if (*(int *)(*(int *)(param_1 + 0xc) + 0x7c) == 0) {
+    return 0;
+  }
+  iVar4 = FUN_0007fda8(param_1,param_2,param_5,param_6,param_7,0x200);
+  if (iVar4 == 0) {
+    return 0;
+  }
+  iVar9 = *(int *)(param_1 + 0x464);
+  iVar4 = FUN_0007fba0(param_1,&local_c8);
+  iVar5 = FUN_0007fcac(*(undefined4 *)(param_1 + 0xc),&local_c4);
+  iVar6 = FUN_0007fcf2(*(undefined4 *)(param_1 + 0x464),iVar4,iVar5);
+  if (iVar6 == 0) {
+    return 0;
+  }
+  switch(param_5) {
+  case 0:
+  case 1:
+    if (param_2 == 0) {
+      param_2 = param_6;
+    }
+    goto LAB_000806f6;
+  case 2:
+    param_2 = param_6 + -10;
+    break;
+  case 3:
+    param_2 = param_6 + -0x1e;
+    param_5 = 4;
+    break;
+  default:
+    FUN_000337a0(3,"DFS chan_width %d not supported",param_5);
+LAB_000806f6:
+    param_5 = 1;
+    break;
+  case 5:
+    param_2 = param_6 + -0x46;
+    param_5 = 8;
+  }
+  FUN_000352e4(param_2,&local_cc);
+  iVar4 = iVar4 * 0x68;
+  iVar6 = 0;
+  for (iVar13 = 0; iVar13 < iVar5; iVar13 = iVar13 + 1) {
+    psVar7 = (short *)(*(int *)(iVar9 + 8) + iVar4);
+    if (*(int *)(psVar7 + 4) << 0x1c < 0) {
+      iVar11 = 0;
+      do {
+        FUN_000337a0(2,"checking our: %d, radar: %d",(int)*psVar7,
+                     ((uint)local_cc & 0xff) + iVar11 * 4);
+        iVar8 = iVar11 * 4;
+        iVar11 = iVar11 + 1;
+        if ((int)*psVar7 == ((uint)local_cc & 0xff) + iVar8) {
+          iVar6 = iVar6 + 1;
+        }
+      } while (iVar11 != param_5);
+    }
+    iVar4 = iVar4 + 0x68;
+  }
+  FUN_000337a0(2,"overlapped: %d",iVar6);
+  if (iVar6 == 0) {
+    return 0;
+  }
+  local_cc = (short *)0x1;
+  uVar2 = *(undefined1 *)(*(int *)(param_1 + 0xc) + 0x140);
+  puVar10 = &DAT_000bbaf1;
+  iVar4 = *(int *)(param_1 + 0x464);
+  if ((*(byte *)(param_1 + 0x2c) & 2) == 0) {
+    puVar14 = &DAT_000bbaf5;
+  }
+  else {
+    puVar14 = &DAT_000bbaf1;
+  }
+  iVar5 = FUN_00020d74(param_1);
+  if (iVar5 == 0) {
+    puVar10 = &DAT_000bbaf5;
+  }
+  FUN_000337a0(2,"%s called (CAC active: %s, CSA active: %s)","hostapd_dfs_start_channel_switch",
+               puVar14,puVar10);
+  iVar5 = FUN_00020d74(param_1);
+  if (iVar5 != 0) {
+    return 0;
+  }
+  if ((int)((uint)*(byte *)(param_1 + 0x2c) << 0x1e) < 0) {
+    local_ce = 0;
+    local_cd = 0;
+    *(byte *)(param_1 + 0x2c) = *(byte *)(param_1 + 0x2c) & 0xfd;
+    local_c4 = iVar5;
+    psVar7 = (short *)FUN_000800cc(param_1,&local_c8,&local_ce,&local_cd,0);
+    if ((psVar7 == (short *)0x0) &&
+       (psVar7 = (short *)FUN_00080288(param_1,&local_c8,&local_ce,&local_cd,&local_c4),
+       psVar7 == (short *)0x0)) {
+      FUN_000337a0(5,"No valid channel available");
+      return 1;
+    }
+    FUN_000337a0(2,"DFS will switch to a new channel %d",(int)*psVar7);
+    FUN_000338a0(*(undefined4 *)(**(int **)(param_1 + 0x28) + 0x528),3,
+                 "DFS-NEW-CHANNEL freq=%d chan=%d sec_chan=%d",*(undefined4 *)(psVar7 + 2),
+                 (int)*psVar7,local_c8);
+    sVar1 = *psVar7;
+    *(undefined4 *)(param_1 + 0x474) = *(undefined4 *)(psVar7 + 2);
+    iVar4 = *(int *)(param_1 + 0xc);
+    *(char *)(iVar4 + 0x19) = (char)sVar1;
+    *(undefined4 *)(iVar4 + 0x124) = local_c8;
+    *(undefined1 *)(iVar4 + 0x141) = local_ce;
+    *(undefined1 *)(*(int *)(param_1 + 0xc) + 0x142) = local_cd;
+    FUN_0001fc70(param_1,0);
+    return 0;
+  }
+  if (*(char *)(param_1 + 0x4f8) == '\x02') {
+    local_cc = (short *)0x0;
+  }
+  psVar7 = (short *)FUN_000800cc(param_1,&local_c8,&local_ce,&local_cd,local_cc);
+  if (psVar7 == (short *)0x0) {
+    local_cc = psVar7;
+    psVar7 = (short *)FUN_00080288(param_1,&local_c8,&local_ce,&local_cd,&local_cc);
+    if (psVar7 == (short *)0x0) goto LAB_000808ce;
+    if (local_cc != (short *)0x0) goto LAB_00080934;
+    sVar1 = *psVar7;
+    *(undefined4 *)(param_1 + 0x474) = *(undefined4 *)(psVar7 + 2);
+    iVar4 = *(int *)(param_1 + 0xc);
+    *(char *)(iVar4 + 0x19) = (char)sVar1;
+    *(undefined4 *)(iVar4 + 0x124) = local_c8;
+  }
+  else {
+LAB_00080934:
+    FUN_000337a0(2,"DFS will switch to a new channel %d",(int)*psVar7);
+    FUN_000338a0(*(undefined4 *)(**(int **)(param_1 + 0x28) + 0x528),3,
+                 "DFS-NEW-CHANNEL freq=%d chan=%d sec_chan=%d",*(undefined4 *)(psVar7 + 2),
+                 (int)*psVar7,local_c8);
+    uVar3 = *(undefined1 *)(*(int *)(param_1 + 0xc) + 0x140);
+    *(undefined1 *)(*(int *)(param_1 + 0xc) + 0x140) = uVar2;
+    memset(&local_c4,0,0x9c);
+    local_c4 = CONCAT22(local_c4._2_2_,0x105);
+    iVar5 = *(int *)(param_1 + 0xc);
+    iVar4 = FUN_00038a1c(auStack_c0,*(undefined4 *)(iVar5 + 0x40),*(undefined4 *)(psVar7 + 2),
+                         (int)*psVar7,*(undefined4 *)(iVar5 + 0x1c),*(undefined1 *)(iVar5 + 0x20),
+                         *(undefined4 *)(iVar5 + 0x120),*(undefined4 *)(iVar5 + 0x138),
+                         *(undefined4 *)(iVar5 + 0x180),local_c8,uVar3,local_ce,local_cd,
+                         *(undefined4 *)(iVar4 + 0x28),iVar4 + 0xac);
+    if (iVar4 != 0) {
+      FUN_000337a0(5,"DFS failed to calculate CSA freq params");
+      FUN_00020dd0(param_1);
+      return iVar4;
+    }
+    uVar12 = 0;
+    while( true ) {
+      if (*(uint *)(param_1 + 0x24) <= uVar12) {
+        FUN_000337a0(2,"DFS waiting channel switch event");
+        return 0;
+      }
+      iVar4 = FUN_00020ef4(*(undefined4 *)(*(int *)(param_1 + 0x28) + uVar12 * 4),&local_c4);
+      if (iVar4 != 0) break;
+      uVar12 = uVar12 + 1;
+    }
+    FUN_000337a0(4,"DFS failed to schedule CSA (%d) - trying fallback");
+    sVar1 = *psVar7;
+    *(undefined4 *)(param_1 + 0x474) = *(undefined4 *)(psVar7 + 2);
+    iVar4 = *(int *)(param_1 + 0xc);
+    *(char *)(iVar4 + 0x19) = (char)sVar1;
+    *(undefined1 *)(iVar4 + 0x140) = uVar3;
+    *(undefined4 *)(iVar4 + 0x124) = local_c8;
+    iVar4 = *(int *)(param_1 + 0xc);
+  }
+  *(undefined1 *)(iVar4 + 0x141) = local_ce;
+  *(undefined1 *)(*(int *)(param_1 + 0xc) + 0x142) = local_cd;
+LAB_000808ce:
+  FUN_00020dd0(param_1);
+  FUN_000202d8(param_1);
+  return 0;
+}

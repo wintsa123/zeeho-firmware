@@ -1,0 +1,87 @@
+// 功能：功能未能确认；根据 *(undefined1 *)(param_1 + uVar3 + 0x4c) 分派处理分支。
+// 名称：FUN_00019598
+// 地址：0x19598
+// 组件：libexpat.so.1.6.0
+// 反编译器：Ghidra 12.2
+
+int FUN_00019598(int param_1,byte *param_2,byte *param_3,undefined4 *param_4)
+
+{
+  byte bVar1;
+  uint uVar2;
+  uint uVar3;
+
+  if (param_2 == param_3) {
+    return -1;
+  }
+  uVar2 = (uint)param_2[1];
+  uVar3 = (uint)*param_2;
+  if (uVar2 == 0) {
+    switch(*(undefined1 *)(param_1 + uVar3 + 0x4c)) {
+    case 5:
+      if ((int)param_3 - (int)param_2 < 2) {
+        return -2;
+      }
+      break;
+    case 6:
+      if ((int)param_3 - (int)param_2 < 3) {
+        return -2;
+      }
+      break;
+    case 7:
+switchD_000195da_caseD_7:
+      if ((int)param_3 - (int)param_2 < 4) {
+        return -2;
+      }
+      break;
+    case 9:
+    case 10:
+    case 0x15:
+    case 0x1e:
+      *param_4 = param_2;
+      return 0x16;
+    case 0x16:
+    case 0x18:
+      goto switchD_000195da_caseD_16;
+    case 0x1d:
+      goto switchD_000195da_caseD_1d;
+    }
+  }
+  else {
+    if (uVar2 < 0xe0) {
+      if (0xdb < uVar2) goto switchD_000195da_caseD_8;
+      if ((uVar2 + 0x28 & 0xff) < 4) goto switchD_000195da_caseD_7;
+    }
+    else if ((uVar2 == 0xff) && (uVar3 - 0xfe < 2)) goto switchD_000195da_caseD_8;
+switchD_000195da_caseD_1d:
+    if ((1 << (uVar3 & 0x1f) &
+        *(uint *)(&DAT_00024430 +
+                 ((uint)(*param_2 >> 5) + (uint)(byte)(&DAT_00024a30)[uVar2] * 8) * 4)) == 0)
+    goto switchD_000195da_caseD_8;
+switchD_000195da_caseD_16:
+    do {
+      param_2 = param_2 + 2;
+      if (param_3 == param_2) {
+        return -1;
+      }
+      uVar2 = (uint)param_2[1];
+      if (uVar2 == 0) {
+        if (*(byte *)(param_1 + (uint)*param_2 + 0x4c) - 5 < 0x19) {
+          return param_1;
+        }
+        break;
+      }
+      bVar1 = *param_2;
+      if (uVar2 < 0xe0) {
+        if (0xdb < uVar2) break;
+        if ((uVar2 + 0x28 & 0xff) < 4) goto switchD_000195da_caseD_7;
+      }
+      else if ((uVar2 == 0xff) && (bVar1 - 0xfe < 2)) break;
+    } while ((1 << (bVar1 & 0x1f) &
+             *(uint *)(&DAT_00024430 +
+                      ((uint)(bVar1 >> 5) + (uint)(byte)(&DAT_00024930)[uVar2] * 8) * 4)) != 0);
+  }
+switchD_000195da_caseD_8:
+  *param_4 = param_2;
+  return 0;
+}

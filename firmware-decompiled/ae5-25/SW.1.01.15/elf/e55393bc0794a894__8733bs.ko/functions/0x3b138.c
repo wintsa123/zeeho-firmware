@@ -1,0 +1,51 @@
+// 功能：功能未能确认；可见对 warn_slowpath_null、printk 的调用。
+// 名称：rtw_chk_start_clnt_join
+// 地址：0x3b138
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4
+rtw_chk_start_clnt_join(int param_1,char *param_2,undefined1 *param_3,undefined1 *param_4)
+
+{
+  char cVar1;
+  undefined1 uVar2;
+  undefined1 uVar3;
+  undefined4 uVar4;
+
+  if (param_2 == (char *)0x0 || (param_3 == (undefined1 *)0x0 || param_4 == (undefined1 *)0x0)) {
+    warn_slowpath_null("../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme_ext.c",0x40d6);
+    uVar4 = 0;
+  }
+  else {
+    cVar1 = *(char *)(param_1 + 0x6c8);
+    if (cVar1 == '\0') {
+      if (1 < rtw_drv_log_level) {
+        printk("%s%sRTW: ERROR %s(%s) cur_ch:%u\n",&_LC1,&_LC1,"rtw_chk_start_clnt_join",
+               *(undefined4 *)(param_1 + 0x463c),0);
+      }
+      warn_slowpath_null("../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme_ext.c",0x40de);
+      uVar4 = 0;
+    }
+    else {
+      uVar2 = *(undefined1 *)(param_1 + 0x6c9);
+      uVar3 = *(undefined1 *)(param_1 + 0x6ca);
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: %s(%s) req: %u,%u,%u\n",&_LC1,&_LC1,"rtw_chk_start_clnt_join",
+               *(undefined4 *)(param_1 + 0x463c),cVar1,uVar2,uVar3);
+      }
+      rtw_dfs_rd_en_decision(param_1,6,0);
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: %s(%s) union: %u,%u,%u\n",&_LC1,&_LC1,"rtw_chk_start_clnt_join",
+               *(undefined4 *)(param_1 + 0x463c),cVar1,uVar2,uVar3);
+      }
+      rtw_mi_update_union_chan_inf(param_1,cVar1,uVar3,uVar2);
+      *param_2 = cVar1;
+      *param_3 = uVar2;
+      *param_4 = uVar3;
+      uVar4 = 1;
+      rtw_cfg80211_ch_switch_notify(param_1,cVar1,uVar2,uVar3,*(undefined1 *)(param_1 + 0x57c),1);
+    }
+  }
+  return uVar4;
+}

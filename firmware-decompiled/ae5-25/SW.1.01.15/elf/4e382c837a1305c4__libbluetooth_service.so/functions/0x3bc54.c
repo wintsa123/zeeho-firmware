@@ -1,0 +1,14 @@
+// 功能：析构 BnBlueTooth 对象。
+// 名称：~BnBlueTooth
+// 地址：0x3bc54
+// 组件：libbluetooth_service.so
+// 反编译器：Ghidra 12.2
+
+/* non-virtual thunk to spbt::BnBlueTooth::~BnBlueTooth() */
+
+void __thiscall spbt::BnBlueTooth::~BnBlueTooth(BnBlueTooth *this)
+
+{
+  ~BnBlueTooth(this + -4);
+  return;
+}

@@ -1,0 +1,84 @@
+// 功能：功能未能确认；检查条件 param_3 == 0。
+// 名称：_gfortran_mmaxloc2_4_s4
+// 地址：0x7bc4c
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+int _gfortran_mmaxloc2_4_s4(int *param_1,undefined4 *param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  char *pcVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  int iVar11;
+  bool bVar12;
+  bool bVar13;
+  bool bVar14;
+
+  iVar8 = (param_1[8] + 1) - param_1[7];
+  if (0 < iVar8) {
+    iVar10 = param_2[2];
+    iVar4 = param_1[6];
+    uVar2 = iVar10 - 4U & 0xfffffffb;
+    pcVar7 = (char *)*param_2;
+    bVar12 = uVar2 == 0;
+    bVar13 = iVar10 != 2;
+    bVar14 = iVar10 != 1;
+    if (bVar12 || (!bVar14 || !bVar13)) {
+      uVar2 = 1;
+    }
+    if (!bVar12 && (bVar14 && bVar13)) {
+      uVar2 = 0;
+    }
+    if ((bVar12 || bVar14) && (!bVar12 && bVar13)) {
+                    /* WARNING: Subroutine does not return */
+      FUN_00023b80(uVar2,"Funny sized logical array");
+    }
+    iVar3 = param_2[6];
+    iVar5 = 0;
+    do {
+      if (*pcVar7 != '\0') {
+        if (iVar8 == iVar5) {
+          return 0;
+        }
+        iVar6 = iVar5 + 1;
+        iVar5 = *param_1 + iVar5 * iVar4 * param_4 * 4;
+        if (iVar8 < iVar6) {
+          return iVar6;
+        }
+        iVar9 = iVar6;
+        iVar11 = iVar5;
+        do {
+          if (*pcVar7 != '\0') {
+            if (param_3 == 0) {
+              iVar1 = FUN_000a0344(iVar5,iVar11);
+              uVar2 = (uint)(0 < iVar1);
+            }
+            else {
+              uVar2 = FUN_000a0344(iVar5,iVar11);
+              uVar2 = ~uVar2 >> 0x1f;
+            }
+            if (uVar2 != 0) {
+              iVar6 = iVar9;
+              iVar11 = iVar5;
+            }
+          }
+          iVar9 = iVar9 + 1;
+          iVar5 = iVar5 + iVar4 * param_4 * 4;
+          pcVar7 = pcVar7 + iVar3 * iVar10;
+        } while (iVar9 != iVar8 + 1);
+        return iVar6;
+      }
+      iVar5 = iVar5 + 1;
+      pcVar7 = pcVar7 + iVar3 * iVar10;
+    } while (iVar8 != iVar5);
+  }
+  return 0;
+}

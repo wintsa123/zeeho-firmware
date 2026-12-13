@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 名称：doneLTEWakeupTask
+// 地址：0x159f4
+// 组件：libpowermanagermodule.so
+// 反编译器：Ghidra 12.2
+
+/* PowerManagerModule::doneLTEWakeupTask() */
+
+void __thiscall PowerManagerModule::doneLTEWakeupTask(PowerManagerModule *this)
+
+{
+  QDebug *pQVar1;
+  QDebug aQStack_28 [4];
+  undefined4 local_24;
+  undefined4 uStack_20;
+  char *local_1c;
+  char *local_18;
+  char *local_14;
+
+  local_24 = 1;
+  uStack_20 = 0x16a;
+  local_1c = "powermanagermodule.cpp";
+  local_18 = "void PowerManagerModule::doneLTEWakeupTask()";
+  local_14 = "default";
+  QMessageLogger::debug();
+  pQVar1 = (QDebug *)QDebug::operator<<(aQStack_28,"[QT]");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"[PowerManagerModule]");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"doneLTEWakeupTask");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"line:");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,0x16a);
+  QDebug::operator<<(pQVar1,"run");
+  QDebug::~QDebug(aQStack_28);
+  if (*(int *)(this + 0x4c) == 2) {
+    shutDown(this);
+  }
+  return;
+}

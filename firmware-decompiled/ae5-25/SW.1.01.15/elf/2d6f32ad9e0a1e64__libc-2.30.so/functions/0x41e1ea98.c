@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 __nss_database_lookup2、__nss_lookup 的调用。
+// 名称：__nss_group_lookup2
+// 地址：0x41e1ea98
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+undefined4
+__nss_group_lookup2(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+
+  if ((DAT_41e63fe0 == 0) &&
+     (iVar2 = __nss_database_lookup2("group",0,"files",&DAT_41e63fe0), iVar2 < 0)) {
+    return 0xffffffff;
+  }
+  *param_1 = DAT_41e63fe0;
+  uVar1 = __nss_lookup(param_1,param_2,param_3,param_4);
+  return uVar1;
+}

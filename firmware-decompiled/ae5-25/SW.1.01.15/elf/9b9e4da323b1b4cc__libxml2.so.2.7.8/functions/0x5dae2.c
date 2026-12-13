@@ -1,0 +1,54 @@
+// 功能：功能未能确认；可见对 xmlXPathErr、xmlXPathStringFunction 的调用。
+// 名称：xmlXPathSubstringAfterFunction
+// 地址：0x5dae2
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+void xmlXPathSubstringAfterFunction(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 uVar6;
+  int iVar7;
+  undefined4 uVar8;
+
+  if (param_1 == 0) {
+    return;
+  }
+  if (param_2 != 2) {
+    xmlXPathErr(param_1,0xc,param_3,param_4);
+    return;
+  }
+  if ((*(int **)(param_1 + 0x10) != (int *)0x0) && (**(int **)(param_1 + 0x10) != 4)) {
+    xmlXPathStringFunction(param_1,1);
+  }
+  iVar1 = valuePop(param_1);
+  if ((*(int **)(param_1 + 0x10) != (int *)0x0) && (**(int **)(param_1 + 0x10) != 4)) {
+    xmlXPathStringFunction(param_1,1);
+  }
+  iVar2 = valuePop(param_1);
+  iVar3 = xmlBufferCreate();
+  if (iVar3 != 0) {
+    iVar4 = xmlStrstr(*(undefined4 *)(iVar2 + 0x18),*(undefined4 *)(iVar1 + 0x18));
+    if (iVar4 != 0) {
+      iVar7 = *(int *)(iVar2 + 0x18);
+      iVar5 = xmlStrlen(*(undefined4 *)(iVar1 + 0x18));
+      iVar5 = (iVar4 - iVar7) + iVar5;
+      iVar4 = *(int *)(iVar2 + 0x18);
+      iVar7 = xmlStrlen();
+      xmlBufferAdd(iVar3,iVar4 + iVar5,iVar7 - iVar5);
+    }
+    uVar8 = *(undefined4 *)(param_1 + 0xc);
+    uVar6 = xmlBufferContent(iVar3);
+    uVar6 = FUN_0005cdb8(uVar8,uVar6);
+    valuePush(param_1,uVar6);
+    xmlBufferFree(iVar3);
+  }
+  FUN_0005c024(*(undefined4 *)(param_1 + 0xc),iVar2);
+  FUN_0005c024(*(undefined4 *)(param_1 + 0xc),iVar1);
+  return;
+}

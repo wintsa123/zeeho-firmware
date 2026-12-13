@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 名称：seteuid
+// 地址：0x41e03de8
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+int seteuid(__uid_t __uid)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint extraout_r2;
+  undefined4 in_cr0;
+  undefined4 in_cr13;
+  undefined4 local_20;
+  undefined4 local_1c;
+  __uid_t local_18;
+  undefined4 local_14;
+
+  if (__uid == 0xffffffff) {
+    iVar2 = coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+    *(undefined4 *)((undefined *)0x8 + iVar2) = 0x16;
+    return -1;
+  }
+  if (DAT_41e6467c == 0) {
+    uVar1 = FUN_41d88d10(0xffffffff,__uid,0xffffffff);
+    if (0xfffff000 < uVar1) {
+      iVar2 = coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+      *(uint *)((undefined *)0x8 + iVar2) = -uVar1;
+      uVar1 = extraout_r2;
+    }
+  }
+  else {
+    local_1c = 0xffffffff;
+    local_14 = 0xffffffff;
+    local_20 = 0xd0;
+    local_18 = __uid;
+    uVar1 = (*(code *)(DAT_41e64674 ^ __pointer_chk_guard))(&local_20);
+  }
+  return uVar1;
+}

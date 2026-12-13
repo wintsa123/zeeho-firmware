@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 IPC_FunctionCall 的调用。
+// 名称：VCD_IF_IsDiscEjectActive
+// 地址：0x15b60
+// 组件：libdisc_ipc.so
+// 反编译器：Ghidra 12.2
+
+undefined4 VCD_IF_IsDiscEjectActive(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 local_10;
+  undefined4 local_c;
+  undefined4 uStack_8;
+
+  local_10 = 0x4024;
+  local_c = 0;
+  uStack_8 = param_3;
+  iVar1 = IPC_FunctionCall(0x15,&local_10,8);
+  if (iVar1 < 0) {
+    local_c = 0xffffffc5;
+  }
+  return local_c;
+}

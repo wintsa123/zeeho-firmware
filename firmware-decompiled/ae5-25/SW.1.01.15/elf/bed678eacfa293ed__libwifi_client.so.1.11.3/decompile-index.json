@@ -1,0 +1,1853 @@
+{
+  "target_sha256": "bed678eacfa293ed95179c191b778a54519885e8ee20c197c0f18eeafa8b521b",
+  "input_sha256": "bed678eacfa293ed95179c191b778a54519885e8ee20c197c0f18eeafa8b521b",
+  "component": "libwifi_client.so.1.11.3",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 183,
+    "external": 36,
+    "entries": 219,
+    "functions": 183,
+    "unconfirmed": 15,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "1c9e6598ea5327963cac25023e78bb17b31bb7ef805a9160c405d301c859945f",
+  "functions": [
+    {
+      "address": "0x15380",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x15380.c",
+      "sha256": "e3c17547bd0e586c05deadb87afb28e1c270e9c7bbcf0ae113177d91062f1839",
+      "status": "written"
+    },
+    {
+      "address": "0x153a0",
+      "name": "incStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+      "relative_path": "functions/0x153a0.c",
+      "sha256": "02ef2d31dce7974de56e6dd649c84a2fba81d14ded17c6471417115ecabbe382",
+      "status": "written"
+    },
+    {
+      "address": "0x153ac",
+      "name": "string",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+      "relative_path": "functions/0x153ac.c",
+      "sha256": "b0b8936b015ebbfd47b0257d4016f61d7ba04884e9e8c49cb807ab9a08381811",
+      "status": "written"
+    },
+    {
+      "address": "0x153b8",
+      "name": "~String8",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String8::~String8",
+      "relative_path": "functions/0x153b8.c",
+      "sha256": "5466c56c1a4fc0ac224e285402281d9e8469ea6dcdbc8ed3718b97b7de8df424",
+      "status": "written"
+    },
+    {
+      "address": "0x153c4",
+      "name": "__cxa_begin_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+      "relative_path": "functions/0x153c4.c",
+      "sha256": "6041c8526a70bef0af8368e47630ebab1077efd7b4c269e7373bf354706a54d6",
+      "status": "written"
+    },
+    {
+      "address": "0x153d0",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceReply>::~sp",
+      "relative_path": "functions/0x153d0.c",
+      "sha256": "5a5533cb50da939965c9575283928e66d0b0e19f6433cbcff37e34e115acd306",
+      "status": "written"
+    },
+    {
+      "address": "0x153dc",
+      "name": "WMServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WMServiceItem::WMServiceItem",
+      "relative_path": "functions/0x153dc.c",
+      "sha256": "134911d8aa706bf96578416c6063ba290b0540f9b890e6f0ff2e83e9bf0b2974",
+      "status": "written"
+    },
+    {
+      "address": "0x153e8",
+      "name": "sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<network::WMSItemCommon>::sp",
+      "relative_path": "functions/0x153e8.c",
+      "sha256": "ec32548b6cfc9bcc9f54234848dfd194f4a97bc567ab743efddfeea545400fcc",
+      "status": "written"
+    },
+    {
+      "address": "0x15400",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceClient>::~sp",
+      "relative_path": "functions/0x15400.c",
+      "sha256": "c83a58f44b78e36ddf57fa26312b69d5757c8cf94761cbfc384203b769f8e44f",
+      "status": "written"
+    },
+    {
+      "address": "0x1540c",
+      "name": "WMSItemConfig",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WMSItemConfig::WMSItemConfig",
+      "relative_path": "functions/0x1540c.c",
+      "sha256": "cb7d1f366daf80ed70992ef2d107e166bd243625d9e80d0422d7a9feaa5ca8d3",
+      "status": "written"
+    },
+    {
+      "address": "0x15418",
+      "name": "~WifiStaEventDetail",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WifiStaEventDetail::~WifiStaEventDetail",
+      "relative_path": "functions/0x15418.c",
+      "sha256": "947be35e8fc822bd53bd87a32d407b02e314eb91fb82d8a85eabe011fce7fe5b",
+      "status": "written"
+    },
+    {
+      "address": "0x15424",
+      "name": "bindTo",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::accessory::ServiceDiscoverer::bindTo",
+      "relative_path": "functions/0x15424.c",
+      "sha256": "7285b4945c51a4bab923941716ec9a1a60eb772a63bf793552327ffbeb0f6355",
+      "status": "written"
+    },
+    {
+      "address": "0x15430",
+      "name": "ServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceItem::ServiceItem",
+      "relative_path": "functions/0x15430.c",
+      "sha256": "3a76e84046d781a07143a48987270bcc0dba493801be2256857034c6d4638467",
+      "status": "written"
+    },
+    {
+      "address": "0x1543c",
+      "name": "~WifiManagerItf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WifiManagerItf::~WifiManagerItf",
+      "relative_path": "functions/0x1543c.c",
+      "sha256": "35bdd3d61093d0a53ea239e7a924970c72a56b81cdd3d7f69aa2cf7eb7a2fd3f",
+      "status": "written"
+    },
+    {
+      "address": "0x15448",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x15448.c",
+      "sha256": "351affc3f72ad735733a834d82b73ef6e73b036c81e0dcc5d86cb593bd831265",
+      "status": "written"
+    },
+    {
+      "address": "0x15454",
+      "name": "self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::accessory::ServiceDiscoverer::self",
+      "relative_path": "functions/0x15454.c",
+      "sha256": "e9782f9c4466b14291434409d2b6599be74348cc51165466e586bf6face42e16",
+      "status": "written"
+    },
+    {
+      "address": "0x15460",
+      "name": "__assert_fail",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__assert_fail",
+      "relative_path": "functions/0x15460.c",
+      "sha256": "4d10d8f1fb0b136b1e82c938a7b6304a76629a4780d55b6f6742d35303af6ccd",
+      "status": "written"
+    },
+    {
+      "address": "0x1546c",
+      "name": "~WifiServiceInfo",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WifiServiceInfo::~WifiServiceInfo",
+      "relative_path": "functions/0x1546c.c",
+      "sha256": "ab85ba140b3ae08f60d7c688ccbfcece1f4f0f9fbb31ea5929673255f70e2adb",
+      "status": "written"
+    },
+    {
+      "address": "0x15478",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceItem>::~sp",
+      "relative_path": "functions/0x15478.c",
+      "sha256": "51de971117d2ad175e350d54ae5f6e7312a83dafce37550a9674856bc5fe4347",
+      "status": "written"
+    },
+    {
+      "address": "0x15494",
+      "name": "gettimeofday",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::gettimeofday",
+      "relative_path": "functions/0x15494.c",
+      "sha256": "9a6cc6c1106887c55a7252083570cc6ef069eb7de3836c108fb73c8d5de71cef",
+      "status": "written"
+    },
+    {
+      "address": "0x154a0",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x154a0.c",
+      "sha256": "03ee16ea509bdd99a6af7811f8086a3abeafb25e21fbd6411e42b975e2d03d9c",
+      "status": "written"
+    },
+    {
+      "address": "0x154ac",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x154ac.c",
+      "sha256": "2d0685252aada0f3a99ef767615760c85488ed8b2181c0e2659ef7a066211c26",
+      "status": "written"
+    },
+    {
+      "address": "0x154b8",
+      "name": "~WifiManagerNotifyListener",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WifiManagerNotifyListener::~WifiManagerNotifyListener",
+      "relative_path": "functions/0x154b8.c",
+      "sha256": "833095c754541d96a1e37709af287a786a24a6479e6440cad73efa64dbc7cc4b",
+      "status": "written"
+    },
+    {
+      "address": "0x154c4",
+      "name": "~WMServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WMServiceItem::~WMServiceItem",
+      "relative_path": "functions/0x154c4.c",
+      "sha256": "cd44a785e5460b1187ae792e8a8efac65910665bcfe4a55302961af00b33a30a",
+      "status": "written"
+    },
+    {
+      "address": "0x154d0",
+      "name": "~ServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x154d0.c",
+      "sha256": "61c1ccf9b035949b31c90b9a444756fb91e0f992b83eb54d6877f56ccfb2edb5",
+      "status": "written"
+    },
+    {
+      "address": "0x154dc",
+      "name": "SoftapConfig",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::SoftapConfig::SoftapConfig",
+      "relative_path": "functions/0x154dc.c",
+      "sha256": "7aa90772fe016772409cd4ac7c0ff8e47d9af270966d7717e57272313948f081",
+      "status": "written"
+    },
+    {
+      "address": "0x154e8",
+      "name": "decStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+      "relative_path": "functions/0x154e8.c",
+      "sha256": "93f195ee4c071efe0964609c05180bc7d5c1ea899ac8dd6b7d39c388c1052367",
+      "status": "written"
+    },
+    {
+      "address": "0x154f4",
+      "name": "__throw_bad_alloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__throw_bad_alloc",
+      "relative_path": "functions/0x154f4.c",
+      "sha256": "fa65044ad936d8a7978cfd2dce2d2871f1ecf94012eb9e902a5445a608f50072",
+      "status": "written"
+    },
+    {
+      "address": "0x15500",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x15500.c",
+      "sha256": "137734af310c27f5cab64041943dd5195a1ef52c0f979ce9f1d7042e5b6db160",
+      "status": "written"
+    },
+    {
+      "address": "0x1550c",
+      "name": "__cxa_end_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+      "relative_path": "functions/0x1550c.c",
+      "sha256": "ee4b47e88272aaf5a2fe5f26116815b1436d243e0adc554297c7805fb2d1b8fd",
+      "status": "written"
+    },
+    {
+      "address": "0x15518",
+      "name": "_S_copy_chars",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_S_copy_chars",
+      "relative_path": "functions/0x15518.c",
+      "sha256": "8a7abbd415b57189c5627bad02cd921b3f705fc3f24a5ea24e50b566248340f0",
+      "status": "written"
+    },
+    {
+      "address": "0x15524",
+      "name": "~RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::~RefBase",
+      "relative_path": "functions/0x15524.c",
+      "sha256": "39d855e12d78f4ca1f91118f3a38eb81984c5ff83eeb6fafb530a8fb5f460116",
+      "status": "written"
+    },
+    {
+      "address": "0x15530",
+      "name": "WifiManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WifiManager::WifiManager",
+      "relative_path": "functions/0x15530.c",
+      "sha256": "56908c5fca6dc6d0aff5ad272bc2d5f529e977701fcc7a7f63f91274589ad1c2",
+      "status": "written"
+    },
+    {
+      "address": "0x1553c",
+      "name": "~WifiManagerItf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WifiManagerItf::~WifiManagerItf",
+      "relative_path": "functions/0x1553c.c",
+      "sha256": "35d85ec557c0eb663daf67372efc638e369cb5ce4c567a384a286247f80ffea6",
+      "status": "written"
+    },
+    {
+      "address": "0x15548",
+      "name": "WifiManagerNotifyListener",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WifiManagerNotifyListener::WifiManagerNotifyListener",
+      "relative_path": "functions/0x15548.c",
+      "sha256": "4a79f195a20b51c590b01d26f56cf4e46fa2fa8a8cba129b43f48e2b61bcaf18",
+      "status": "written"
+    },
+    {
+      "address": "0x15554",
+      "name": "RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+      "relative_path": "functions/0x15554.c",
+      "sha256": "4167f51bff9ee4a50bb57e2251ca7e50c6d2f03a2b2eda782b4a9a1aad104f6c",
+      "status": "written"
+    },
+    {
+      "address": "0x15560",
+      "name": "_M_dispose",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_dispose",
+      "relative_path": "functions/0x15560.c",
+      "sha256": "e708e1421efce219df779d7978333c0418b4fd19677cb691fa98743f88227e12",
+      "status": "written"
+    },
+    {
+      "address": "0x1556c",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<network::WifiEventListenerItf>::~sp",
+      "relative_path": "functions/0x1556c.c",
+      "sha256": "809ada7f7d4680278d7a2ce761cfe1de5d00bc2cf19f24af3e2ebba6f5af4581",
+      "status": "written"
+    },
+    {
+      "address": "0x15578",
+      "name": "~ServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x15578.c",
+      "sha256": "ce727c7d1125ecca55a7a3f1cbc1ce82edf3301dbb5c8b2c7d3bff77504b7cc1",
+      "status": "written"
+    },
+    {
+      "address": "0x15584",
+      "name": "WMSItemCommon",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WMSItemCommon::WMSItemCommon",
+      "relative_path": "functions/0x15584.c",
+      "sha256": "cdb3cbb9f7451ec95d7791bc7c9eea80b10a401572262df31c55fb814e364074",
+      "status": "written"
+    },
+    {
+      "address": "0x15590",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceInfo>::~sp",
+      "relative_path": "functions/0x15590.c",
+      "sha256": "8a44d70a2c2c36308cf5b010b74e7148c67ee01aa1e2564f22dc4c295b901745",
+      "status": "written"
+    },
+    {
+      "address": "0x1559c",
+      "name": "~WMServiceItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WMServiceItem::~WMServiceItem",
+      "relative_path": "functions/0x1559c.c",
+      "sha256": "381a824bf6a94b43edc67cf119d9b19ceb0e5ea095abadb7ee7b49ac92803fcb",
+      "status": "written"
+    },
+    {
+      "address": "0x155a8",
+      "name": "String8",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String8::String8",
+      "relative_path": "functions/0x155a8.c",
+      "sha256": "7dcedf9999fd0533f13f7de48a3a2d0d7a1bb1ee0c2345d0b434379382bcbc62",
+      "status": "written"
+    },
+    {
+      "address": "0x155b4",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceNotifyListener>::~sp",
+      "relative_path": "functions/0x155b4.c",
+      "sha256": "e8bd69c9e16de9cf8017bc70ea485c4ede85a509f4bf169b1a066502e3e84220",
+      "status": "written"
+    },
+    {
+      "address": "0x155c0",
+      "name": "WMServiceProtocol",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::network::WMServiceProtocol::WMServiceProtocol",
+      "relative_path": "functions/0x155c0.c",
+      "sha256": "73779e94844a7a8681f9a3577320616c0a28e57391bed5b4c3961557c1c2a193",
+      "status": "written"
+    },
+    {
+      "address": "0x155cc",
+      "name": "~WifiManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WifiManager::~WifiManager",
+      "relative_path": "functions/0x155cc.c",
+      "sha256": "7b6592a95a9c8348608cf438d3e81945196aedc5714147c452ea3bc1d4885d0f",
+      "status": "written"
+    },
+    {
+      "address": "0x155d8",
+      "name": "sp<network::WMSItemCommon>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<accessory::ServiceItem>::sp<network::WMSItemCommon>",
+      "relative_path": "functions/0x155d8.c",
+      "sha256": "172990f8cf7addde326ba392c9ddd2da5948a9b030964dadfd5241dc62c4be8f",
+      "status": "written"
+    },
+    {
+      "address": "0x155e4",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<network::WMSItemCommon>::~sp",
+      "relative_path": "functions/0x155e4.c",
+      "sha256": "2f389432707974e7220fb88721f8bc0d15755d0f25bb37816fd447a7e35259f5",
+      "status": "written"
+    },
+    {
+      "address": "0x155f0",
+      "name": "WifiServiceInfo",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WifiServiceInfo::WifiServiceInfo",
+      "relative_path": "functions/0x155f0.c",
+      "sha256": "2992da7134b9a1710b42285e6a08e68731cfee197d0f3484de65ecf3c4b968cd",
+      "status": "written"
+    },
+    {
+      "address": "0x155fc",
+      "name": "WifiManagerItf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "network::WifiManagerItf::WifiManagerItf",
+      "relative_path": "functions/0x155fc.c",
+      "sha256": "76fa54f045d876a0e90227d68796098767ae616985937eb436c5624313269a8a",
+      "status": "written"
+    },
+    {
+      "address": "0x15608",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x15608.c",
+      "sha256": "9197b7e348afe0845b92860b490ce670fcddf1379adffe497e4747e69961c7eb",
+      "status": "written"
+    },
+    {
+      "address": "0x15614",
+      "name": "__cxa_rethrow",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+      "relative_path": "functions/0x15614.c",
+      "sha256": "2a785b89739e6351e2d9aad5c3a3069c3098245dee8c752508baa62d63dbe8f5",
+      "status": "written"
+    },
+    {
+      "address": "0x15620",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x15620.c",
+      "sha256": "226e23968351387694348bd3fc52692acfe3b1bb6e02ad0fb4e02e0d3502b0da",
+      "status": "written"
+    },
+    {
+      "address": "0x1562c",
+      "name": "_M_assign",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_assign",
+      "relative_path": "functions/0x1562c.c",
+      "sha256": "a8b8e882a81a7c272e2f27e06728d83f8843c3f6f309e62c01e09754ba8f33e2",
+      "status": "written"
+    },
+    {
+      "address": "0x15638",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x15638.c",
+      "sha256": "eea9df4f7ed59acc4894a7f7798741eb851312f62e35bb9913720f36a9a06700",
+      "status": "written"
+    },
+    {
+      "address": "0x15644",
+      "name": "vector",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::vector<network::SubElement,std::allocator<network::SubElement>>::vector",
+      "relative_path": "functions/0x15644.c",
+      "sha256": "e4f6d63059b2a78f520335e4ad168effb59d1960ba02b63b8ce007d5e86564a3",
+      "status": "written"
+    },
+    {
+      "address": "0x15650",
+      "name": "entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15650.c",
+      "sha256": "ebe4fe28e2535cf0764e8b84f062e8399f43a90d19afc6cc5a10a1c9be90af44",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15680",
+      "name": "FUN_00015680",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x15680.c",
+      "sha256": "8f1ca320092d95bb4683c7ef5a4eb7f2e5d639b0da45b48142b985bc0039ae7e",
+      "status": "written"
+    },
+    {
+      "address": "0x156a4",
+      "name": "FUN_000156a4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x156a4.c",
+      "sha256": "ded5f8fabe50d0d59416a95c9c4ca45a40f3b9a20398f53d2fb187d907dc0732",
+      "status": "written"
+    },
+    {
+      "address": "0x156d0",
+      "name": "FUN_000156d0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x156d0.c",
+      "sha256": "d9cd56a63f19c8687b396f59f7e5a01dd5df26d391a091d17a552436b0cf48ed",
+      "status": "written"
+    },
+    {
+      "address": "0x15704",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15704.c",
+      "sha256": "505424283c82d69bff8a823e73ec7d1f227bc8d337d68c4b5c61ef86cacaeaba",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15744",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15744.c",
+      "sha256": "ba3e5e25178b45994f995e212da3d00322ada59e04e6f9e568fad24bc9a75cda",
+      "status": "written"
+    },
+    {
+      "address": "0x15748",
+      "name": "servicename",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiServiceInfo::servicename",
+      "relative_path": "functions/0x15748.c",
+      "sha256": "016cd812424e8be2596d802b241abcc39ab92058dc96bcc8b07b75979fe4834a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15754",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<network::WifiManager>::~sp",
+      "relative_path": "functions/0x15754.c",
+      "sha256": "f0662bf1982aefb8067aa57c953ccfd80d20ff21698f9aa1081c86a4e2191fc8",
+      "status": "written"
+    },
+    {
+      "address": "0x1576e",
+      "name": "protocol",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiServiceInfo::protocol",
+      "relative_path": "functions/0x1576e.c",
+      "sha256": "6c72587bcf7f3e5cf7f040f46f12714a4c918127ab938783ecf1154c9d45306d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1578c",
+      "name": "FUN_0001578c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1578c.c",
+      "sha256": "9852d2424e3f6a612a4a5d2ae9f91973abb832a9119522ebb3676de9591cc49a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x157fc",
+      "name": "~ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x157fc.c",
+      "sha256": "303924c6afe8f1769a94032d3b504faca4eaca4f5b5868eb5580d4b6f1930149",
+      "status": "written"
+    },
+    {
+      "address": "0x15804",
+      "name": "~ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x15804.c",
+      "sha256": "40557592cd81455266beac3fc66729cd7bd17b2e5f28cf0db364c48d5cc93249",
+      "status": "written"
+    },
+    {
+      "address": "0x1580c",
+      "name": "~ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x1580c.c",
+      "sha256": "7cddf0b5670c895a9fac1cac35c4de82208a29d330bae0f1b7b672cf45a4ef78",
+      "status": "written"
+    },
+    {
+      "address": "0x1581c",
+      "name": "~ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x1581c.c",
+      "sha256": "a69c155825ee89efa50f361028e4c8ed9b7ffabf5067c26ed946f5cf97c81dc3",
+      "status": "written"
+    },
+    {
+      "address": "0x15830",
+      "name": "~ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::~ServiceItem",
+      "relative_path": "functions/0x15830.c",
+      "sha256": "cc26e1222c3a5dfbf57c86bf75e096b5115d7bd80a9615aa35dd4bc5af260582",
+      "status": "written"
+    },
+    {
+      "address": "0x158b4",
+      "name": "~WifiManagerItf",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerItf::~WifiManagerItf",
+      "relative_path": "functions/0x158b4.c",
+      "sha256": "eb18b9f8eb4d851c735f54ee18a19abe6259342e4f24a64e65748909145d4647",
+      "status": "written"
+    },
+    {
+      "address": "0x158bc",
+      "name": "~WifiManagerItf",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerItf::~WifiManagerItf",
+      "relative_path": "functions/0x158bc.c",
+      "sha256": "52f42c49555f0450d05b4be969ecfae50f1f690dc09bdba7063b97be0ca5b44a",
+      "status": "written"
+    },
+    {
+      "address": "0x158c4",
+      "name": "~WifiManagerItf",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerItf::~WifiManagerItf",
+      "relative_path": "functions/0x158c4.c",
+      "sha256": "57a057cfc007311d99966ac990a2e72abaa6e9f5488e91b798005c404432e5ae",
+      "status": "written"
+    },
+    {
+      "address": "0x158d4",
+      "name": "~WifiManagerItf",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerItf::~WifiManagerItf",
+      "relative_path": "functions/0x158d4.c",
+      "sha256": "f986774224a88a42708487f86bc9edca580c7d66b8e3dda66547a04337dfd73f",
+      "status": "written"
+    },
+    {
+      "address": "0x158e8",
+      "name": "~WifiManagerItf",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerItf::~WifiManagerItf",
+      "relative_path": "functions/0x158e8.c",
+      "sha256": "e1bdc72c7f3c8efcedebc39d5e40c452dfecd2aaf0c969c38eaf95f6d3969a5e",
+      "status": "written"
+    },
+    {
+      "address": "0x158f8",
+      "name": "ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::ServiceItem",
+      "relative_path": "functions/0x158f8.c",
+      "sha256": "bbf1eaaadc44fdbeac961db733aee8fa131ae669d08436f2e9cb404781d5817d",
+      "status": "written"
+    },
+    {
+      "address": "0x15914",
+      "name": "ServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "accessory::ServiceItem::ServiceItem",
+      "relative_path": "functions/0x15914.c",
+      "sha256": "7837812ddb804a8391e2d11534ede4655c9c0d0ed9c03af2ba2bc347476fad15",
+      "status": "written"
+    },
+    {
+      "address": "0x15930",
+      "name": "WMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMServiceItem::WMServiceItem",
+      "relative_path": "functions/0x15930.c",
+      "sha256": "4ecfb080780e95ea6f2f3923aad33fcb07af329e5e032d5319bce01dce6e806b",
+      "status": "written"
+    },
+    {
+      "address": "0x1594c",
+      "name": "WMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMServiceItem::WMServiceItem",
+      "relative_path": "functions/0x1594c.c",
+      "sha256": "3afdcf4ac9d65a5104a72d2619c9582136977f05850caedb5ca236ab3d813d7f",
+      "status": "written"
+    },
+    {
+      "address": "0x159c8",
+      "name": "~WMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMServiceItem::~WMServiceItem",
+      "relative_path": "functions/0x159c8.c",
+      "sha256": "421d29a00669ab52c23bdfc8c73c72effe8fe9cfb2b5076cb0efd574e6054d59",
+      "status": "written"
+    },
+    {
+      "address": "0x15a6c",
+      "name": "~WMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMServiceItem::~WMServiceItem",
+      "relative_path": "functions/0x15a6c.c",
+      "sha256": "6fec8b30e40289c403112280f3f0ac9c209f58192465889abeab405da576714d",
+      "status": "written"
+    },
+    {
+      "address": "0x15a74",
+      "name": "~WMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMServiceItem::~WMServiceItem",
+      "relative_path": "functions/0x15a74.c",
+      "sha256": "dab062b1e2a77f4195fb59460e91e7359b090080eb3cdb06cc3018dfc0a91dad",
+      "status": "written"
+    },
+    {
+      "address": "0x15a84",
+      "name": "~WMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMServiceItem::~WMServiceItem",
+      "relative_path": "functions/0x15a84.c",
+      "sha256": "f99c66149feecf3f281f8f69d614b9561db00f0d374182b09f6b41370d8e94ea",
+      "status": "written"
+    },
+    {
+      "address": "0x15a98",
+      "name": "~WMServiceItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMServiceItem::~WMServiceItem",
+      "relative_path": "functions/0x15a98.c",
+      "sha256": "3f20e7517ec0f64b508e45f3b8abdf84a8d2e1a4865f241aec14863e2ae36916",
+      "status": "written"
+    },
+    {
+      "address": "0x15aa8",
+      "name": "WMSItemCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMSItemCommon::WMSItemCommon",
+      "relative_path": "functions/0x15aa8.c",
+      "sha256": "1e581221fb96a237f80dc5405b042743b96376a79dbbe4abbe3fc317aa960b0c",
+      "status": "written"
+    },
+    {
+      "address": "0x15ab2",
+      "name": "WMSItemCommon",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMSItemCommon::WMSItemCommon",
+      "relative_path": "functions/0x15ab2.c",
+      "sha256": "22c381a20539d46a6329e8585b410e606655bc8e328c468a9fa55c265c8b872f",
+      "status": "written"
+    },
+    {
+      "address": "0x15abc",
+      "name": "WifiServiceInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiServiceInfo::WifiServiceInfo",
+      "relative_path": "functions/0x15abc.c",
+      "sha256": "3ac217c173fd59a837bdb3f8913234d8000f1fb04448faee547a9d1a1d5d1f17",
+      "status": "written"
+    },
+    {
+      "address": "0x15b18",
+      "name": "WifiServiceInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiServiceInfo::WifiServiceInfo",
+      "relative_path": "functions/0x15b18.c",
+      "sha256": "2d55dc13acfcc98eb6b832d46773763de845008c2ff36695a864f369d5aa0125",
+      "status": "written"
+    },
+    {
+      "address": "0x15b90",
+      "name": "FUN_00015b90",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15b90.c",
+      "sha256": "a54dab0bd83cf489d9da644118ce226fb2449ffe30e0cc699616babe23cce21b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15c74",
+      "name": "FUN_00015c74",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15c74.c",
+      "sha256": "ec7bca4a9c3e87c4b2351576d45f366a766ffa032f4bbb934c8f3f7e96a8fe42",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15cd0",
+      "name": "setWifiEventListener",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setWifiEventListener",
+      "relative_path": "functions/0x15cd0.c",
+      "sha256": "ab373eaffeca95891ea91a20a09a5292a1182bff89b69e1cc7c66c388dfd80c0",
+      "status": "written"
+    },
+    {
+      "address": "0x15d58",
+      "name": "setWifiEventListener",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setWifiEventListener",
+      "relative_path": "functions/0x15d58.c",
+      "sha256": "c4a5a138b2e6539fd2f479cad45c8537ff143000f431ec70526ef35025b92164",
+      "status": "written"
+    },
+    {
+      "address": "0x15d6a",
+      "name": "WifiManagerNotifyListener",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerNotifyListener::WifiManagerNotifyListener",
+      "relative_path": "functions/0x15d6a.c",
+      "sha256": "2314ee05635f328f2f021f48f05046841f08d3966bc9097a417accdc4c325969",
+      "status": "written"
+    },
+    {
+      "address": "0x15d88",
+      "name": "WifiManagerNotifyListener",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerNotifyListener::WifiManagerNotifyListener",
+      "relative_path": "functions/0x15d88.c",
+      "sha256": "13d72170e097b974ddb279236819badae9a436d8de214eead1a2903d7f47c77f",
+      "status": "written"
+    },
+    {
+      "address": "0x15db4",
+      "name": "~WifiStaEventDetail",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiStaEventDetail::~WifiStaEventDetail",
+      "relative_path": "functions/0x15db4.c",
+      "sha256": "184cbbded0a4602994afdeed519ee7e19c2113d0689a85873f8d9a744290fabc",
+      "status": "written"
+    },
+    {
+      "address": "0x15dd0",
+      "name": "onNotify",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerNotifyListener::onNotify",
+      "relative_path": "functions/0x15dd0.c",
+      "sha256": "a1addcd3e502a1f545cd12271ce993fe0d2234a1394ffd41394cef1cf669ef23",
+      "status": "written"
+    },
+    {
+      "address": "0x15ff8",
+      "name": "WifiManagerItf",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerItf::WifiManagerItf",
+      "relative_path": "functions/0x15ff8.c",
+      "sha256": "95defee1d77f8133aeaf05de7526255a4d60c9465a4a6ed5b4cc61cc26cfb867",
+      "status": "written"
+    },
+    {
+      "address": "0x16024",
+      "name": "WifiManagerItf",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerItf::WifiManagerItf",
+      "relative_path": "functions/0x16024.c",
+      "sha256": "47d15949082558eec903754510038784c74fdb13985165a1c35ca336b673e511",
+      "status": "written"
+    },
+    {
+      "address": "0x16050",
+      "name": "vector",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::vector<network::SubElement,std::allocator<network::SubElement>>::vector",
+      "relative_path": "functions/0x16050.c",
+      "sha256": "f09ea142c1c1fea3384c1dff3fc1f594d01ee5dd8d99c5e98e0603d34199f0c2",
+      "status": "written"
+    },
+    {
+      "address": "0x160ee",
+      "name": "SoftapConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::SoftapConfig::SoftapConfig",
+      "relative_path": "functions/0x160ee.c",
+      "sha256": "21a369a1a0abe8ee44b904d04801b868227997ddd3acf3b47f6f58f154cfe457",
+      "status": "written"
+    },
+    {
+      "address": "0x161bc",
+      "name": "WMSItemConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMSItemConfig::WMSItemConfig",
+      "relative_path": "functions/0x161bc.c",
+      "sha256": "0768128df1dd01c02352c2cfbd4fcbd29838e13f822db12778d07c3d9726030a",
+      "status": "written"
+    },
+    {
+      "address": "0x16228",
+      "name": "WMSItemConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WMSItemConfig::WMSItemConfig",
+      "relative_path": "functions/0x16228.c",
+      "sha256": "05b90e99a9132b1380dacf4a6d70272d5df912fffca9b695e5524e5c5698a431",
+      "status": "written"
+    },
+    {
+      "address": "0x1626a",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceClient>::~sp",
+      "relative_path": "functions/0x1626a.c",
+      "sha256": "d8793f08fd9caac1301d74bbad8766adb71235ddb9696a00d272e63e62817654",
+      "status": "written"
+    },
+    {
+      "address": "0x16284",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<network::WifiEventListenerItf>::~sp",
+      "relative_path": "functions/0x16284.c",
+      "sha256": "438c8f491a72aca0269859412823e6f8000f0a4dc1d2128279d99164dc2c617a",
+      "status": "written"
+    },
+    {
+      "address": "0x1629e",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceNotifyListener>::~sp",
+      "relative_path": "functions/0x1629e.c",
+      "sha256": "39431d148339481c68f8a16522ef736b977912865c98ad5cdae9dd257c503fb0",
+      "status": "written"
+    },
+    {
+      "address": "0x163c4",
+      "name": "~WifiManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::~WifiManager",
+      "relative_path": "functions/0x163c4.c",
+      "sha256": "db5be61227abcd4d615589b2ea0e3ec4588029b98a2b5eba6731b4a0b3ecad1b",
+      "status": "written"
+    },
+    {
+      "address": "0x163cc",
+      "name": "~WifiManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::~WifiManager",
+      "relative_path": "functions/0x163cc.c",
+      "sha256": "fa45cc9e6d916aa7962f3d8e22b45602f3d31f5e8d3d7df0fd75cc57e67e9bff",
+      "status": "written"
+    },
+    {
+      "address": "0x163d4",
+      "name": "~WifiManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::~WifiManager",
+      "relative_path": "functions/0x163d4.c",
+      "sha256": "d6e0178499ac78badb435fe2eb4d9d79d846cc7c7f112306d05da430d05e8669",
+      "status": "written"
+    },
+    {
+      "address": "0x163e6",
+      "name": "~WifiManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::~WifiManager",
+      "relative_path": "functions/0x163e6.c",
+      "sha256": "0766f17d59affa10266e35fb7c7ba55e6c88901705c9fd9c4c5bb66fa5e967f4",
+      "status": "written"
+    },
+    {
+      "address": "0x163fa",
+      "name": "~WifiManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::~WifiManager",
+      "relative_path": "functions/0x163fa.c",
+      "sha256": "084211bf35eba02568d0e011d4afaedb66c0d94e371eaa80c3a1ef45a6ddef73",
+      "status": "written"
+    },
+    {
+      "address": "0x1640c",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceInfo>::~sp",
+      "relative_path": "functions/0x1640c.c",
+      "sha256": "74cc55da83616b71feb7dba66dc47be12117605c88373c1ddfdd10caba54a48a",
+      "status": "written"
+    },
+    {
+      "address": "0x1664c",
+      "name": "WifiManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::WifiManager",
+      "relative_path": "functions/0x1664c.c",
+      "sha256": "517bb4669bce13061cde3e467eff54920be5199dbeed081867365fe804f1c0c9",
+      "status": "written"
+    },
+    {
+      "address": "0x16654",
+      "name": "WifiManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::WifiManager",
+      "relative_path": "functions/0x16654.c",
+      "sha256": "ea4ecf70d5b313578140b14cca1a62a169862c7e84d2d0a8d4dd4dcaa3db0dcc",
+      "status": "written"
+    },
+    {
+      "address": "0x1665c",
+      "name": "self",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::self",
+      "relative_path": "functions/0x1665c.c",
+      "sha256": "a35d4190a4cf75813ed8c844b56b57be3f168b97ad8d0bcff68b3c5b55378484",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x166c8",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceItem>::~sp",
+      "relative_path": "functions/0x166c8.c",
+      "sha256": "3beff2ea71967a5408b383885c8b14e85a31ac37f4205ca98e8514be9eee3f38",
+      "status": "written"
+    },
+    {
+      "address": "0x166e2",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceReply>::~sp",
+      "relative_path": "functions/0x166e2.c",
+      "sha256": "4ea708909a4ad94b1a0dfa9f41a3f667defd3e0a6d188d1e07c6040c6ba442ec",
+      "status": "written"
+    },
+    {
+      "address": "0x166fc",
+      "name": "getVersion[abi:cxx11]",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::getVersion[abi:cxx11]",
+      "relative_path": "functions/0x166fc.c",
+      "sha256": "f72fad5a1ae7b8383bbd58dd41198319f93a18b470c98536d9d1943361d31d4c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x167e8",
+      "name": "getVersion[abi:cxx11]",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::getVersion[abi:cxx11]",
+      "relative_path": "functions/0x167e8.c",
+      "sha256": "84b83ba6e716d5629398006995095e570ee0b590ab0c5cee7e773a95e008fea9",
+      "status": "written"
+    },
+    {
+      "address": "0x167fc",
+      "name": "setWifiApConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setWifiApConfig",
+      "relative_path": "functions/0x167fc.c",
+      "sha256": "a7963a03ae7527eb6bc91bebcf3ed240d820812ca741d1c3f771274ae46aaa82",
+      "status": "written"
+    },
+    {
+      "address": "0x168dc",
+      "name": "setWifiApConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setWifiApConfig",
+      "relative_path": "functions/0x168dc.c",
+      "sha256": "20a990901a56f6f64af09f60240e8fb483493a053c5f63e5eea89a51a5eaa5b9",
+      "status": "written"
+    },
+    {
+      "address": "0x168ee",
+      "name": "sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<network::WMSItemCommon>::sp",
+      "relative_path": "functions/0x168ee.c",
+      "sha256": "6494375f46229748d7ab076bdf8b11c7f4bf47ade8280ada7238475c834919f8",
+      "status": "written"
+    },
+    {
+      "address": "0x1690a",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<network::WMSItemCommon>::~sp",
+      "relative_path": "functions/0x1690a.c",
+      "sha256": "309a72163afb92db972be64df9e96aed49d7d08e21b4d66b6591f0dddd45e6c4",
+      "status": "written"
+    },
+    {
+      "address": "0x16924",
+      "name": "sp<network::WMSItemCommon>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<accessory::ServiceItem>::sp<network::WMSItemCommon>",
+      "relative_path": "functions/0x16924.c",
+      "sha256": "02fa5cdbb9d6d40dc0ccba0c76c1dddb453f9f795e48b433412fc6bccb875852",
+      "status": "written"
+    },
+    {
+      "address": "0x16940",
+      "name": "getWifiState",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::getWifiState",
+      "relative_path": "functions/0x16940.c",
+      "sha256": "7b0357d39271f90d60f57271793162b9ce916a4379a2db5a229f88526ee9321e",
+      "status": "written"
+    },
+    {
+      "address": "0x16a3c",
+      "name": "getWifiState",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::getWifiState",
+      "relative_path": "functions/0x16a3c.c",
+      "sha256": "0f5dde8391dd81c7bd71d72640c187aab6955f331774ef17d9bc85544d70c62a",
+      "status": "written"
+    },
+    {
+      "address": "0x16a50",
+      "name": "setWifiApAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setWifiApAttribute",
+      "relative_path": "functions/0x16a50.c",
+      "sha256": "4385c39b7617d62dd00632f614c5143ef1281ec3aaefb6bc80dfd40e1cc0c256",
+      "status": "written"
+    },
+    {
+      "address": "0x16b58",
+      "name": "setWifiApAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setWifiApAttribute",
+      "relative_path": "functions/0x16b58.c",
+      "sha256": "bdc7e56d34405bc6544522e76d9c143bae4167dc98255af4f66f4a2f6fe2b728",
+      "status": "written"
+    },
+    {
+      "address": "0x16b6c",
+      "name": "getWifiApAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::getWifiApAttribute",
+      "relative_path": "functions/0x16b6c.c",
+      "sha256": "abec64713b2e1ee4d8283b347cca7e24c3682ac05ace74759734039e001c8de5",
+      "status": "written"
+    },
+    {
+      "address": "0x16c78",
+      "name": "getWifiApAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::getWifiApAttribute",
+      "relative_path": "functions/0x16c78.c",
+      "sha256": "6134118c724c9b4a8d7c67561f9de258483be40b41f7b45451bfe3e6b8ad6d33",
+      "status": "written"
+    },
+    {
+      "address": "0x16c8c",
+      "name": "clearWifiApConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::clearWifiApConfig",
+      "relative_path": "functions/0x16c8c.c",
+      "sha256": "59ed5e8bbe9c2615a863c37a7eff8301f2e7da672332864efbe4b847c407faa2",
+      "status": "written"
+    },
+    {
+      "address": "0x16d7c",
+      "name": "clearWifiApConfig",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::clearWifiApConfig",
+      "relative_path": "functions/0x16d7c.c",
+      "sha256": "f4bec1b2a07889f1f08e62f97a041006533b316a93c61c6661c05654220ce9f1",
+      "status": "written"
+    },
+    {
+      "address": "0x16d90",
+      "name": "enableWifiAp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::enableWifiAp",
+      "relative_path": "functions/0x16d90.c",
+      "sha256": "4e4f8bf822efc6c69eac5b2d46ada868746d9da1334795c1402e6117621ec780",
+      "status": "written"
+    },
+    {
+      "address": "0x16e8c",
+      "name": "enableWifiAp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::enableWifiAp",
+      "relative_path": "functions/0x16e8c.c",
+      "sha256": "6834d6f4e1f8f167dd73f16ef5d3c4b027908ebd656a2e983c0b940ed995ec5e",
+      "status": "written"
+    },
+    {
+      "address": "0x16ea0",
+      "name": "disableWifiAp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::disableWifiAp",
+      "relative_path": "functions/0x16ea0.c",
+      "sha256": "23341d24ad63a8184ee48754287cfcc51821df435980ec5cc9c542373dce094a",
+      "status": "written"
+    },
+    {
+      "address": "0x16f9c",
+      "name": "disableWifiAp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::disableWifiAp",
+      "relative_path": "functions/0x16f9c.c",
+      "sha256": "a0150641fbbd372c227ec0b7755a19acbe32dee4226a77275975062a284f5d8a",
+      "status": "written"
+    },
+    {
+      "address": "0x16fb0",
+      "name": "enableWifiSta",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::enableWifiSta",
+      "relative_path": "functions/0x16fb0.c",
+      "sha256": "8b396c7242ae06c3bfe3193cab63773e3ed9607b8f633379b64775bb3cebece2",
+      "status": "written"
+    },
+    {
+      "address": "0x170b0",
+      "name": "enableWifiSta",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::enableWifiSta",
+      "relative_path": "functions/0x170b0.c",
+      "sha256": "93cfbf54d442b9643ba5bc6fb30972efb8c9598289609bc7b0e9a5a68560eb73",
+      "status": "written"
+    },
+    {
+      "address": "0x170c4",
+      "name": "disableWifiSta",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::disableWifiSta",
+      "relative_path": "functions/0x170c4.c",
+      "sha256": "d03c19e9b2a7d2b33950bfefc7e85d770d212e0dfd3f08be541ddb45d4fca2c3",
+      "status": "written"
+    },
+    {
+      "address": "0x171c4",
+      "name": "disableWifiSta",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::disableWifiSta",
+      "relative_path": "functions/0x171c4.c",
+      "sha256": "0faf87e11b5a1bb6bfa7ace7363cd2951d292ee65b0a7f66b6f06535b1ac6b7b",
+      "status": "written"
+    },
+    {
+      "address": "0x171d8",
+      "name": "staScan",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::staScan",
+      "relative_path": "functions/0x171d8.c",
+      "sha256": "a04bb620bf54632a4e8a82f46fa476f166ac4a81377996e8547e451ae1835e7d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x172d8",
+      "name": "staScan",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::staScan",
+      "relative_path": "functions/0x172d8.c",
+      "sha256": "911b4c78bc61e494156c86adf776f4fb423bde955ebe5375e60ec150b212e948",
+      "status": "written"
+    },
+    {
+      "address": "0x172ec",
+      "name": "staConnect",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::staConnect",
+      "relative_path": "functions/0x172ec.c",
+      "sha256": "57665bcc09e1200fd4829cedc31482419375533ebcc70312236a70ae35bd5124",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17410",
+      "name": "staConnect",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::staConnect",
+      "relative_path": "functions/0x17410.c",
+      "sha256": "c56006208b1fd0fa9edcfb343bafdbc40dc3f804e03d3d06ee8dcfc1fe13b5bb",
+      "status": "written"
+    },
+    {
+      "address": "0x17424",
+      "name": "staDisconnect",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::staDisconnect",
+      "relative_path": "functions/0x17424.c",
+      "sha256": "e09759221b13bdb3cb37d182b5956babbb15beffd2d3d28f892ba74dc033d019",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17524",
+      "name": "staDisconnect",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::staDisconnect",
+      "relative_path": "functions/0x17524.c",
+      "sha256": "e14df7a2801ac3d326a21131095d617c3740770d1f12e7dd4e9cf18cbf3c8317",
+      "status": "written"
+    },
+    {
+      "address": "0x17538",
+      "name": "staIgnoreNetwork",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::staIgnoreNetwork",
+      "relative_path": "functions/0x17538.c",
+      "sha256": "2a2c54bcf2c9eefd8304336f962a5a02a38d0a8842a287dd219af4cccb5dfc97",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17644",
+      "name": "staIgnoreNetwork",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::staIgnoreNetwork",
+      "relative_path": "functions/0x17644.c",
+      "sha256": "64e90a71d85f6e2c7fabc108d5a6c3ac76d52fdea53954b7f12e29132f8f951f",
+      "status": "written"
+    },
+    {
+      "address": "0x17658",
+      "name": "setP2pDeviceName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setP2pDeviceName",
+      "relative_path": "functions/0x17658.c",
+      "sha256": "5b8ece1ad54376604f15564a991f5e74f2af8179a450eacb2da625d0065d13d9",
+      "status": "written"
+    },
+    {
+      "address": "0x17758",
+      "name": "setP2pDeviceName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setP2pDeviceName",
+      "relative_path": "functions/0x17758.c",
+      "sha256": "595275e9ddbf311228be0925bfbf772335bf118016d7e1ec4353738e2cf35aaa",
+      "status": "written"
+    },
+    {
+      "address": "0x1776c",
+      "name": "setMiraCastPort",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setMiraCastPort",
+      "relative_path": "functions/0x1776c.c",
+      "sha256": "af58c0f07b84d618038faf2989fc7ad00e7494edbb4148d94972fedc6aa0d3cd",
+      "status": "written"
+    },
+    {
+      "address": "0x17868",
+      "name": "setMiraCastPort",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setMiraCastPort",
+      "relative_path": "functions/0x17868.c",
+      "sha256": "52ab807752824e8ddf8307796636370b9324c60274d3cd27f32ccb623a65a44e",
+      "status": "written"
+    },
+    {
+      "address": "0x1787c",
+      "name": "setMiraCastDeviceType",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setMiraCastDeviceType",
+      "relative_path": "functions/0x1787c.c",
+      "sha256": "c808de2c6231396f3fdcc6151e572fa4c048303f749af72e9620501003508826",
+      "status": "written"
+    },
+    {
+      "address": "0x17978",
+      "name": "setMiraCastDeviceType",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::setMiraCastDeviceType",
+      "relative_path": "functions/0x17978.c",
+      "sha256": "1d74baa77a61caaa4ae5ab43f424a6dfc940aec58f71fef9e39faa86affd8727",
+      "status": "written"
+    },
+    {
+      "address": "0x1798c",
+      "name": "enableWifiP2p",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::enableWifiP2p",
+      "relative_path": "functions/0x1798c.c",
+      "sha256": "28909c747ee70316edef3dce85a61f81105b27d66ede9a0b2bc6f8ece38490d6",
+      "status": "written"
+    },
+    {
+      "address": "0x17a8c",
+      "name": "enableWifiP2p",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::enableWifiP2p",
+      "relative_path": "functions/0x17a8c.c",
+      "sha256": "91f1b17d5db037d86b1df217eb14325bb05c0ac4cf90baf8b4424ef92d28b893",
+      "status": "written"
+    },
+    {
+      "address": "0x17aa0",
+      "name": "disableWifiP2p",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::disableWifiP2p",
+      "relative_path": "functions/0x17aa0.c",
+      "sha256": "1e376fb7f314b21e1b0a43ac65c99e3e77ac423476554595208e3977709f394a",
+      "status": "written"
+    },
+    {
+      "address": "0x17ba0",
+      "name": "disableWifiP2p",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::disableWifiP2p",
+      "relative_path": "functions/0x17ba0.c",
+      "sha256": "9f78fc2940f4fa789389da6b2137c7a1d018ea31154d2b3dac427e5d72cf3f0a",
+      "status": "written"
+    },
+    {
+      "address": "0x17bb4",
+      "name": "startP2pGroup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::startP2pGroup",
+      "relative_path": "functions/0x17bb4.c",
+      "sha256": "b0ca82ab32d4cba8ecee75caa9d9141df557eab1033bf6a2ea7ba29d6ddc4f78",
+      "status": "written"
+    },
+    {
+      "address": "0x17cbc",
+      "name": "startP2pGroup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::startP2pGroup",
+      "relative_path": "functions/0x17cbc.c",
+      "sha256": "01df4c289410d565891a30c2111f54cfeba126092bb58620fad589027bae9351",
+      "status": "written"
+    },
+    {
+      "address": "0x17cd0",
+      "name": "stopP2pGroup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::stopP2pGroup",
+      "relative_path": "functions/0x17cd0.c",
+      "sha256": "3a87d77239c1d8fa0b5aeca21cc985213cb7b561247bb88d274852ab15b21d3f",
+      "status": "written"
+    },
+    {
+      "address": "0x17dd0",
+      "name": "stopP2pGroup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::stopP2pGroup",
+      "relative_path": "functions/0x17dd0.c",
+      "sha256": "018f6c759a114cebbb159542e36dc461ccf043072f9b438f48dd188b86708dcc",
+      "status": "written"
+    },
+    {
+      "address": "0x17de4",
+      "name": "startP2pListen",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::startP2pListen",
+      "relative_path": "functions/0x17de4.c",
+      "sha256": "bef0c3cbcc81e0053d95536f4208a73b153f3bd90004d581a686aa26739f2025",
+      "status": "written"
+    },
+    {
+      "address": "0x17eec",
+      "name": "startP2pListen",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::startP2pListen",
+      "relative_path": "functions/0x17eec.c",
+      "sha256": "6d35dcbee7bf0687c04b6ac4213469f93c830228add2e65a11aa6281ba555c5a",
+      "status": "written"
+    },
+    {
+      "address": "0x17f00",
+      "name": "stopP2pListen",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::stopP2pListen",
+      "relative_path": "functions/0x17f00.c",
+      "sha256": "dedd2ce886bc2105680dd310ace0519066a59ba13667c5182f7254ed7fc1a7e5",
+      "status": "written"
+    },
+    {
+      "address": "0x18000",
+      "name": "stopP2pListen",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::stopP2pListen",
+      "relative_path": "functions/0x18000.c",
+      "sha256": "48a7f12eb2bafbb022e3e7d2811bfb94f5d96e6cce06a2eeae881a91851bd1a0",
+      "status": "written"
+    },
+    {
+      "address": "0x18014",
+      "name": "p2pConnect",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::p2pConnect",
+      "relative_path": "functions/0x18014.c",
+      "sha256": "f05be7e46982147bfb91fee089e99d571c0fbc0cb44864f1d6d6f017bb49bf63",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18120",
+      "name": "p2pConnect",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::p2pConnect",
+      "relative_path": "functions/0x18120.c",
+      "sha256": "0286de9aa6391219bed11dade87fd5e1b42a4ef6bb62945e601d3fc4aed1ac2e",
+      "status": "written"
+    },
+    {
+      "address": "0x18134",
+      "name": "p2pDisconnect",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::p2pDisconnect",
+      "relative_path": "functions/0x18134.c",
+      "sha256": "87ed749c13b06c2863bf72fc21d9cc0c607bbc15409c7b43d1447c0a40eafcdf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18234",
+      "name": "p2pDisconnect",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::p2pDisconnect",
+      "relative_path": "functions/0x18234.c",
+      "sha256": "45c133baf56fa67322921f4d86ee6cc63706fcdc6cfa01739d22af14ec701819",
+      "status": "written"
+    },
+    {
+      "address": "0x18248",
+      "name": "getP2pGoInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::getP2pGoInfo",
+      "relative_path": "functions/0x18248.c",
+      "sha256": "50164aef2c0500fb10d1a7fd03c055fc86178d68d59390e16f3a13fa9dc8ee42",
+      "status": "written"
+    },
+    {
+      "address": "0x18364",
+      "name": "getP2pGoInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManager::getP2pGoInfo",
+      "relative_path": "functions/0x18364.c",
+      "sha256": "9bbaf049dc1200b0dab8abf0ebfcdb51ad154cf651245a92bb1a9f5fa5334f12",
+      "status": "written"
+    },
+    {
+      "address": "0x183d4",
+      "name": "~WifiManagerNotifyListener",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerNotifyListener::~WifiManagerNotifyListener",
+      "relative_path": "functions/0x183d4.c",
+      "sha256": "38c4865f4ea256d10daaffb595126b3aba77fef589005b58aeef8b6fd403f2eb",
+      "status": "written"
+    },
+    {
+      "address": "0x183dc",
+      "name": "~WifiManagerNotifyListener",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerNotifyListener::~WifiManagerNotifyListener",
+      "relative_path": "functions/0x183dc.c",
+      "sha256": "22669bbd6bbc99221d37eee4db634a4ca09be2aab51be6b13a70ddcea8400ee7",
+      "status": "written"
+    },
+    {
+      "address": "0x183ec",
+      "name": "~WifiManagerNotifyListener",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerNotifyListener::~WifiManagerNotifyListener",
+      "relative_path": "functions/0x183ec.c",
+      "sha256": "4b80f2f898c2594b713f163f5e08ee7e27698eaef87831395fd48d553661dd98",
+      "status": "written"
+    },
+    {
+      "address": "0x18400",
+      "name": "~WifiManagerNotifyListener",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerNotifyListener::~WifiManagerNotifyListener",
+      "relative_path": "functions/0x18400.c",
+      "sha256": "c0b84773a6ecbf83f7ecb767fc7805e6a400883d275c05a3b1d4ca07fb5cf442",
+      "status": "written"
+    },
+    {
+      "address": "0x18410",
+      "name": "~WifiManagerNotifyListener",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiManagerNotifyListener::~WifiManagerNotifyListener",
+      "relative_path": "functions/0x18410.c",
+      "sha256": "0ef44aae152d0214f84762b2cd02736fe6b7035ebb5ffead38dc679a86560efd",
+      "status": "written"
+    },
+    {
+      "address": "0x1848c",
+      "name": "~WifiServiceInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiServiceInfo::~WifiServiceInfo",
+      "relative_path": "functions/0x1848c.c",
+      "sha256": "e3f3c7caf22ec1b999b2fc3fd1b1f821bd457040496d471fa008b529887a8b52",
+      "status": "written"
+    },
+    {
+      "address": "0x18494",
+      "name": "~WifiServiceInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiServiceInfo::~WifiServiceInfo",
+      "relative_path": "functions/0x18494.c",
+      "sha256": "c82ac28c07594600589556a927ccee2c580c5a1d9181009e2760e0ffdedc7d43",
+      "status": "written"
+    },
+    {
+      "address": "0x184a4",
+      "name": "~WifiServiceInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiServiceInfo::~WifiServiceInfo",
+      "relative_path": "functions/0x184a4.c",
+      "sha256": "5f31ac781cab7eafe2a973c9dcc271b493e705ec8e653dd7b81f80dd7c0a0402",
+      "status": "written"
+    },
+    {
+      "address": "0x184b8",
+      "name": "~WifiServiceInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiServiceInfo::~WifiServiceInfo",
+      "relative_path": "functions/0x184b8.c",
+      "sha256": "9977fab99dc4c69f3700f17ca52e56685ffb4ea8f285fb79fbefaa6aedf2d56a",
+      "status": "written"
+    },
+    {
+      "address": "0x184c8",
+      "name": "~WifiServiceInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "network::WifiServiceInfo::~WifiServiceInfo",
+      "relative_path": "functions/0x184c8.c",
+      "sha256": "6a34557fcac71552607fd2cd4a44a47912a611cf1133687b3a75ff2844737c07",
+      "status": "written"
+    },
+    {
+      "address": "0x184d0",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x184d0.c",
+      "sha256": "f4f67c9586a96bf1fe9966eb9444e50bdb3c1979b35ade4a606f730b0be1d2d8",
+      "status": "written"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：futex_top_waiter
+// 地址：0xc044fcec
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+int * futex_top_waiter(int param_1,int *param_2)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int *piVar3;
+
+  piVar1 = (int *)(param_1 + 4);
+  piVar3 = (int *)*piVar1;
+  while( true ) {
+    if (piVar1 == piVar3) {
+      return (int *)0x0;
+    }
+    piVar2 = piVar3 + -3;
+    if (piVar2 != (int *)&DAT_ffffffe4) break;
+    piVar3 = (int *)*piVar3;
+  }
+  if (piVar3[4] == *param_2) goto LAB_c044fd22;
+  do {
+    do {
+      piVar3 = (int *)piVar2[3];
+      piVar2 = piVar3 + -3;
+      if (piVar1 == piVar3) {
+        return (int *)0x0;
+      }
+    } while ((piVar3 == (int *)0xfffffff0) || (piVar3[4] != *param_2));
+LAB_c044fd22:
+  } while ((piVar2[8] != param_2[1]) || (piVar2[9] != param_2[2]));
+  return piVar2;
+}

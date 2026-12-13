@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 __libc_fatal 的调用。
+// 名称：FUN_420fcfa4
+// 地址：0x420fcfa4
+// 组件：libpthread-2.30.so
+// 反编译器：Ghidra 12.2
+
+int FUN_420fcfa4(int param_1)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+
+  uVar2 = *(uint *)(param_1 + 4);
+  uVar1 = FUN_420fd9d0();
+  uVar2 = FUN_420ffc30(param_1,uVar2 ^ 0x189,1);
+  if (uVar2 < 0xfffff001) {
+    FUN_420fda40(uVar1);
+    return 0;
+  }
+  FUN_420fda40(uVar1);
+  if (((uVar2 != 0xfffffff5) && (uVar2 != 0xfffffffc)) && (uVar2 != 0xffffff92)) {
+                    /* WARNING: Subroutine does not return */
+    __libc_fatal("The futex facility returned an unexpected error code.\n");
+  }
+  return -uVar2;
+}

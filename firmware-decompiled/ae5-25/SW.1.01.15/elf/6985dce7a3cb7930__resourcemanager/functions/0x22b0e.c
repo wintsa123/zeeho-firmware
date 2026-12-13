@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x10 处的操作。
+// 名称：FUN_00022b0e
+// 地址：0x22b0e
+// 组件：resourcemanager
+// 反编译器：Ghidra 12.2
+
+int FUN_00022b0e(int param_1)
+
+{
+  *(int *)(param_1 + 0xc) = param_1 + 0x14;
+  *(undefined4 *)(param_1 + 0x10) = 0;
+  *(undefined1 *)(param_1 + 0x14) = 0;
+  *(undefined4 *)(param_1 + 0x24) = 0;
+  *(undefined4 *)(param_1 + 0x28) = 0;
+  *(undefined4 *)(param_1 + 0x2c) = 0;
+  *(undefined4 *)(param_1 + 0x30) = 0;
+  *(undefined4 *)(param_1 + 0x34) = 0;
+  *(undefined4 *)(param_1 + 0x38) = 0;
+  FUN_00022aca();
+  return param_1;
+}

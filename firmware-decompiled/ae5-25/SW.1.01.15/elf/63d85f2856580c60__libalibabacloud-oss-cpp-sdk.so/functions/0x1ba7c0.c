@@ -1,0 +1,22 @@
+// 功能：功能未能确认。
+// 名称：FUN_001ba7c0
+// 地址：0x1ba7c0
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined1 FUN_001ba7c0(int param_1)
+
+{
+  undefined1 uVar1;
+  undefined1 *puVar2;
+
+  if (*(int *)(param_1 + 0x70) == *(int *)(param_1 + 0x6c)) {
+    uVar1 = 0;
+  }
+  else {
+    puVar2 = *(undefined1 **)(param_1 + 0x70);
+    *(undefined1 **)(param_1 + 0x70) = puVar2 + 1;
+    uVar1 = *puVar2;
+  }
+  return uVar1;
+}

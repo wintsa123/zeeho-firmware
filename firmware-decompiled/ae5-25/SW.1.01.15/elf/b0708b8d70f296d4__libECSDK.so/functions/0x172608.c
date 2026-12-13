@@ -1,0 +1,23 @@
+// 功能：Reader：读取 CStyleComment。
+// 名称：readCStyleComment
+// 地址：0x172608
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* Json::Reader::readCStyleComment() */
+
+bool __thiscall Json::Reader::readCStyleComment(Reader *this)
+
+{
+  int iVar1;
+  char *pcVar2;
+
+  pcVar2 = *(char **)(this + 0x70);
+  do {
+    if (*(char **)(this + 0x6c) <= pcVar2 + 1) break;
+    iVar1 = getNextChar(this);
+    pcVar2 = *(char **)(this + 0x70);
+  } while ((iVar1 != 0x2a) || (*pcVar2 != '/'));
+  iVar1 = getNextChar(this);
+  return iVar1 == 0x2f;
+}

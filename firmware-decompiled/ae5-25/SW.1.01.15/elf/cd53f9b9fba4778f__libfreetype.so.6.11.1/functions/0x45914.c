@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 ft_mem_free 的调用。
+// 名称：FUN_00045914
+// 地址：0x45914
+// 组件：libfreetype.so.6.11.1
+// 反编译器：Ghidra 12.2
+
+void FUN_00045914(undefined4 *param_1,undefined4 param_2)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+
+  iVar2 = param_1[1];
+  puVar1 = (undefined4 *)param_1[2];
+  if (iVar2 != 0) {
+    do {
+      ft_mem_free(param_2,puVar1[2]);
+      iVar2 = iVar2 + -1;
+      puVar1[2] = 0;
+      *puVar1 = 0;
+      puVar1[1] = 0;
+      puVar1[3] = 0;
+      puVar1 = puVar1 + 4;
+    } while (iVar2 != 0);
+    puVar1 = (undefined4 *)param_1[2];
+  }
+  ft_mem_free(param_2,puVar1);
+  param_1[2] = 0;
+  *param_1 = 0;
+  param_1[1] = 0;
+  return;
+}

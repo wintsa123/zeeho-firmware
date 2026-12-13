@@ -1,0 +1,27 @@
+// 功能：功能未能确认。
+// 名称：_Destroy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier*,std::vector<AlibabaCloud::OSS::ObjectIdentifier,std::allocator<AlibabaCloud::OSS::ObjectIdentifier>>>>
+// 地址：0x1e2f4e
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* void std::_Destroy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier*,
+   std::vector<AlibabaCloud::OSS::ObjectIdentifier,
+   std::allocator<AlibabaCloud::OSS::ObjectIdentifier> > >
+   >(__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier*,
+   std::vector<AlibabaCloud::OSS::ObjectIdentifier,
+   std::allocator<AlibabaCloud::OSS::ObjectIdentifier> > >,
+   __gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier*,
+   std::vector<AlibabaCloud::OSS::ObjectIdentifier,
+   std::allocator<AlibabaCloud::OSS::ObjectIdentifier> > >) */
+
+void std::
+     _Destroy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier*,std::vector<AlibabaCloud::OSS::ObjectIdentifier,std::allocator<AlibabaCloud::OSS::ObjectIdentifier>>>>
+               (undefined4 param_1,undefined4 param_2)
+
+{
+  _Destroy_aux<false>::
+  __destroy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier*,std::vector<AlibabaCloud::OSS::ObjectIdentifier,std::allocator<AlibabaCloud::OSS::ObjectIdentifier>>>>
+            (param_1,param_2);
+  return;
+}

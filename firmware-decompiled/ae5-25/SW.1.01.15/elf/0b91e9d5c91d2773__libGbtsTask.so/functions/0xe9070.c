@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 default_setting_get_autoanswer_enable 的调用。
+// 名称：default_setting_get_autoanswer_enable
+// 地址：0xe9070
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void default_setting_get_autoanswer_enable(void)
+
+{
+  default_setting_get_autoanswer_enable();
+  return;
+}

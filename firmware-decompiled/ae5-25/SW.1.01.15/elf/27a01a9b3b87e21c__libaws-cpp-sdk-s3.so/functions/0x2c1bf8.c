@@ -1,0 +1,29 @@
+// 功能：构造 shared_ptr 对象。
+// 名称：shared_ptr<Aws::S3::Endpoint::S3EndpointProvider,void>
+// 地址：0x2c1bf8
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* std::shared_ptr<Aws::Endpoint::EndpointProviderBase<Aws::S3::S3ClientConfiguration,
+   Aws::S3::Endpoint::S3BuiltInParameters, Aws::S3::Endpoint::S3ClientContextParameters>
+   >::shared_ptr<Aws::S3::Endpoint::S3EndpointProvider,
+   void>(std::shared_ptr<Aws::S3::Endpoint::S3EndpointProvider>&&) */
+
+shared_ptr<Aws::Endpoint::EndpointProviderBase<Aws::S3::S3ClientConfiguration,Aws::S3::Endpoint::S3BuiltInParameters,Aws::S3::Endpoint::S3ClientContextParameters>>
+* __thiscall
+std::
+shared_ptr<Aws::Endpoint::EndpointProviderBase<Aws::S3::S3ClientConfiguration,Aws::S3::Endpoint::S3BuiltInParameters,Aws::S3::Endpoint::S3ClientContextParameters>>
+::shared_ptr<Aws::S3::Endpoint::S3EndpointProvider,void>
+          (shared_ptr<Aws::Endpoint::EndpointProviderBase<Aws::S3::S3ClientConfiguration,Aws::S3::Endpoint::S3BuiltInParameters,Aws::S3::Endpoint::S3ClientContextParameters>>
+           *this,shared_ptr *param_1)
+
+{
+  type *ptVar1;
+
+  ptVar1 = move<std::shared_ptr<Aws::S3::Endpoint::S3EndpointProvider>&>(param_1);
+  __shared_ptr<Aws::Endpoint::EndpointProviderBase<Aws::S3::S3ClientConfiguration,Aws::S3::Endpoint::S3BuiltInParameters,Aws::S3::Endpoint::S3ClientContextParameters>,(__gnu_cxx::_Lock_policy)2>
+  ::__shared_ptr<Aws::S3::Endpoint::S3EndpointProvider,void>
+            ((__shared_ptr<Aws::Endpoint::EndpointProviderBase<Aws::S3::S3ClientConfiguration,Aws::S3::Endpoint::S3BuiltInParameters,Aws::S3::Endpoint::S3ClientContextParameters>,(__gnu_cxx::_Lock_policy)2>
+              *)this,(__shared_ptr *)ptVar1);
+  return this;
+}

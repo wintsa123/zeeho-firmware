@@ -1,0 +1,30 @@
+// 功能：功能未能确认。
+// 名称：FUN_00012ec2
+// 地址：0x12ec2
+// 组件：libqgif.so
+// 反编译器：Ghidra 12.2
+
+uint FUN_00012ec2(int param_1,int param_2)
+
+{
+  int *piVar1;
+  uint uVar2;
+
+  if (*(int *)(param_1 + 0x48) < param_2) {
+    uVar2 = 0xffffff;
+  }
+  else {
+    piVar1 = (int *)(param_1 + 8);
+    if (*(char *)(param_1 + 0x50) == '\0') {
+      piVar1 = (int *)(param_1 + 4);
+    }
+    uVar2 = 0;
+    if (*piVar1 != 0) {
+      uVar2 = *(uint *)(*piVar1 + param_2 * 4);
+    }
+    if (param_2 == *(int *)(param_1 + 0x7c)) {
+      uVar2 = uVar2 & 0xffffff;
+    }
+  }
+  return uVar2;
+}

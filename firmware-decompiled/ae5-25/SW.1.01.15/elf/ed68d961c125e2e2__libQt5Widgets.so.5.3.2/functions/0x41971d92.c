@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 QListData::remove 的调用。
+// 名称：FUN_41971d92
+// 地址：0x41971d92
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_41971d92(int *param_1,int *param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  int *piVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+
+  iVar4 = *param_1;
+  iVar2 = *(int *)(iVar4 + 8);
+  iVar6 = *(int *)(iVar4 + 0xc) - iVar2;
+  if (0 < iVar6) {
+    iVar5 = iVar4 + 0x10;
+    piVar1 = (int *)(iVar5 + iVar2 * 4);
+    do {
+      piVar3 = piVar1;
+      if ((int *)(iVar5 + *(int *)(iVar4 + 0xc) * 4) == piVar3) {
+        return 0;
+      }
+      piVar1 = piVar3 + 1;
+    } while (*piVar3 != *param_2);
+    iVar2 = (int)piVar3 - (iVar5 + iVar2 * 4);
+    if (iVar2 != -4) {
+      if ((-1 < iVar2) && (iVar2 >> 2 < iVar6)) {
+        FUN_41971d82(param_1);
+        QListData::remove((int)param_1);
+      }
+      return 1;
+    }
+  }
+  return 0;
+}

@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 halrf_supportability_init、halrf_supportability_init_mp 的调用。
+// 名称：halrf_set_rfsupportability
+// 地址：0xebc92
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void halrf_set_rfsupportability(int param_1)
+
+{
+  int iVar1;
+
+  if (*(char **)(param_1 + 0x120) != (char *)0x0) {
+    if ((*(int **)(param_1 + 0x70c) == (int *)0x0) ||
+       (iVar1 = **(int **)(param_1 + 0x70c), iVar1 == -1)) {
+      if (**(char **)(param_1 + 0x120) == '\0') {
+        halrf_supportability_init();
+      }
+      else {
+        halrf_supportability_init_mp();
+      }
+    }
+    else {
+      *(int *)(param_1 + 0x6d4) = iVar1;
+    }
+  }
+  return;
+}

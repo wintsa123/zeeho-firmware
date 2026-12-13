@@ -1,0 +1,22 @@
+// 功能：功能未能确认；函数体调用了 FUN_00022b3a、FUN_0002cc08。
+// 名称：FUN_0007f452
+// 地址：0x7f452
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0007f452(undefined4 *param_1,int param_2)
+
+{
+  undefined4 uVar1;
+
+  if ((param_1 == (undefined4 *)0x0) || (param_2 == 0)) {
+    uVar1 = 0;
+  }
+  else {
+    FUN_00022b3a(*param_1);
+    uVar1 = FUN_0002cc08(param_2);
+    *param_1 = uVar1;
+    uVar1 = 1;
+  }
+  return uVar1;
+}

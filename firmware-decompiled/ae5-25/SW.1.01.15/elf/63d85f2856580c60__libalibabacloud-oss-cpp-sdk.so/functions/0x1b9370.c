@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见返回表达式 iVar2 == 0x2f。
+// 名称：FUN_001b9370
+// 地址：0x1b9370
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+bool FUN_001b9370(int param_1)
+
+{
+  char cVar1;
+  int iVar2;
+
+  do {
+    if (*(uint *)(param_1 + 0x6c) <= *(int *)(param_1 + 0x70) + 1U) break;
+    cVar1 = FUN_001ba7c0(param_1);
+  } while ((cVar1 != '*') || (**(char **)(param_1 + 0x70) != '/'));
+  iVar2 = FUN_001ba7c0(param_1);
+  return iVar2 == 0x2f;
+}

@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：os_strlen
+// 地址：0x66ccc
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+int os_strlen(char *param_1)
+
+{
+  char *pcVar1;
+
+  pcVar1 = param_1;
+  if (*param_1 != '\0') {
+    do {
+      pcVar1 = pcVar1 + 1;
+    } while (*pcVar1 != '\0');
+  }
+  return (int)pcVar1 - (int)param_1;
+}

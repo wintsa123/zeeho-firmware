@@ -1,0 +1,48 @@
+// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 名称：FUN_000434f8
+// 地址：0x434f8
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+int FUN_000434f8(int param_1,char *param_2,uint param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  char *pcVar3;
+  char *pcVar4;
+  int *piVar5;
+  int local_28 [2];
+
+  if ((*(int *)(param_1 + 0x54c) == 0) ||
+     (iVar1 = *(int *)(*(int *)(param_1 + 0x54c) + 0x620), iVar1 == 0)) {
+    return 0;
+  }
+  FUN_00033fae(local_28);
+  uVar2 = snprintf(param_2,param_3,"Index / SPA / PMKID / expiration (in seconds) / opportunistic\n"
+                  );
+  if (((int)uVar2 < 0) || (param_3 <= uVar2)) {
+    iVar1 = 0;
+  }
+  else {
+    pcVar4 = param_2 + uVar2;
+    for (piVar5 = *(int **)(iVar1 + 0x200); piVar5 != (int *)0x0; piVar5 = (int *)*piVar5) {
+      pcVar3 = (char *)snprintf(pcVar4,(size_t)(param_2 + (param_3 - (int)pcVar4)),
+                                "%d %02x:%02x:%02x:%02x:%02x:%02x ",0,(uint)*(byte *)(piVar5 + 0x19)
+                                ,(uint)*(byte *)((int)piVar5 + 0x65),
+                                (uint)*(byte *)((int)piVar5 + 0x66),
+                                (uint)*(byte *)((int)piVar5 + 0x67),(uint)*(byte *)(piVar5 + 0x1a),
+                                (uint)*(byte *)((int)piVar5 + 0x69));
+      if (((int)pcVar3 < 0) || (param_2 + (param_3 - (int)pcVar4) <= pcVar3)) break;
+      pcVar4 = pcVar4 + (int)pcVar3;
+      iVar1 = FUN_00032dd8(pcVar4,param_2 + (param_3 - (int)pcVar4),piVar5 + 2,0x10);
+      pcVar4 = pcVar4 + iVar1;
+      pcVar3 = (char *)snprintf(pcVar4,(size_t)(param_2 + (param_3 - (int)pcVar4))," %d %d\n",
+                                piVar5[0x17] - local_28[0],piVar5[0x22]);
+      if (((int)pcVar3 < 0) || (param_2 + (param_3 - (int)pcVar4) <= pcVar3)) break;
+      pcVar4 = pcVar4 + (int)pcVar3;
+    }
+    iVar1 = (int)pcVar4 - (int)param_2;
+  }
+  return iVar1;
+}

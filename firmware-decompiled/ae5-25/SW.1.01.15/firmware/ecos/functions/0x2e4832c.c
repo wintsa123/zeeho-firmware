@@ -1,0 +1,43 @@
+// 功能：功能未能确认；检查条件 param_1 == 1。
+// 名称：FUN_ram_02e4832c
+// 地址：0x2e4832c
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02e4832c(int param_1,uint *param_2)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int unaff_gp;
+
+  if (param_1 == 1) {
+    iVar5 = *(int *)(unaff_gp + 0x20860);
+    uVar1 = FUN_ram_02e5e4a0(0x26);
+    uVar2 = 0x27;
+  }
+  else {
+    if (param_1 != 2) {
+      uVar1 = FUN_ram_02e5e4a0(0x66);
+      iVar3 = FUN_ram_02e5e4a0(0x67);
+      iVar5 = *(int *)(unaff_gp + 0x207e8);
+      goto LAB_ram_02e48380;
+    }
+    iVar5 = *(int *)(unaff_gp + 0x207e8);
+    uVar1 = FUN_ram_02e5e4a0(0x46);
+    uVar2 = 0x47;
+  }
+  iVar3 = FUN_ram_02e5e4a0(uVar2);
+LAB_ram_02e48380:
+  iVar4 = FUN_ram_02e5c528(param_1);
+  if (((iVar5 == 0x20) || (iVar5 == 0x40)) || (iVar5 == 0x80)) {
+    *param_2 = uVar1 | iVar3 << 0x10;
+  }
+  else {
+    *param_2 = *(uint *)(iVar4 + 0x10);
+  }
+  return 0;
+}

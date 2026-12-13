@@ -1,0 +1,12 @@
+// 功能：将调用转交给 sprintf。
+// 名称：bDeviceClass_show
+// 地址：0xc05df1f4
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void bDeviceClass_show(undefined4 param_1,undefined4 param_2,char *param_3)
+
+{
+  sprintf(param_3,"%d\n",(uint)DAT_c082ab48);
+  return;
+}

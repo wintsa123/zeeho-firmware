@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 printk、phydm_write_dig_reg_c50 的调用。
+// 名称：phydm_write_dig_reg
+// 地址：0xd5b58
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_write_dig_reg(int param_1,uint param_2)
+
+{
+  uint uVar1;
+  undefined1 uVar2;
+
+  if (((*(uint *)(param_1 + 0x28) & 1) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [PHYDM] %s===>\n",&_LC0,&_LC0,"phydm_write_dig_reg");
+  }
+  phydm_write_dig_reg_c50(param_1,param_2);
+  uVar1 = (uint)*(byte *)(param_1 + 0x3d53);
+  if (uVar1 == param_2) {
+    *(undefined1 *)(param_1 + 0x3d55) = 0;
+  }
+  else {
+    if (uVar1 < param_2) {
+      uVar2 = 1;
+    }
+    else {
+      uVar2 = 2;
+    }
+    *(undefined1 *)(param_1 + 0x3d55) = uVar2;
+  }
+  if (((*(uint *)(param_1 + 0x28) & 1) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [PHYDM] Update IGI:0x%x -> 0x%x\n",&_LC0,&_LC0,uVar1,param_2);
+  }
+  *(char *)(param_1 + 0x3d53) = (char)param_2;
+  return;
+}

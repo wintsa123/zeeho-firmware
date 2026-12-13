@@ -1,0 +1,21 @@
+// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d1adfc。
+// 名称：FUN_ram_02d7560c
+// 地址：0x2d7560c
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d7560c(undefined1 *param_1)
+
+{
+  int unaff_gp;
+
+  *param_1 = 0;
+  if (*(int *)(unaff_gp + -0x1cd4) == 0) {
+    FUN_ram_02e6869e("%s(%d):%s(): error!\n","cdda_core.c",0x2de,"_CDDA_NAV_Get_TransitionState");
+    return 0xfd;
+  }
+  FUN_ram_02d1adfc(*(undefined4 *)(*(int *)(unaff_gp + -0x1cd4) + 0x14),0xffffffff);
+  *param_1 = *(undefined1 *)(*(int *)(unaff_gp + -0x1cd4) + 0x4e);
+  FUN_ram_02d1adb8(*(undefined4 *)(*(int *)(unaff_gp + -0x1cd4) + 0x14));
+  return 0;
+}

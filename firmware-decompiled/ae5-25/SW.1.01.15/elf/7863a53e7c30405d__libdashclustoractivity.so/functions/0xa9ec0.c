@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 QVector::QVector 的调用。
+// 名称：QVector
+// 地址：0xa9ec0
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+void QVector<QPoint>::QVector(QVector *param_1)
+
+{
+  QVector(param_1);
+  return;
+}

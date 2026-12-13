@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 名称：GenerateSerializedSizeCode
+// 地址：0x53ed4
+// 组件：libprotoc.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::compiler::java::RepeatedEnumFieldGenerator::GenerateSerializedSizeCode(google::protobuf::io::Printer*)
+   const */
+
+void __thiscall
+google::protobuf::compiler::java::RepeatedEnumFieldGenerator::GenerateSerializedSizeCode
+          (RepeatedEnumFieldGenerator *this,Printer *param_1)
+
+{
+  char cVar1;
+  RepeatedEnumFieldGenerator *pRVar2;
+
+  pRVar2 = this + 8;
+  google::protobuf::io::Printer::Print((map *)param_1,(char *)pRVar2);
+  google::protobuf::io::Printer::Indent();
+  google::protobuf::io::Printer::Print((map *)param_1,(char *)pRVar2);
+  google::protobuf::io::Printer::Print((char *)param_1);
+  if (*(char *)(*(int *)(*(int *)(this + 4) + 0x38) + 0x24) == '\0') {
+    google::protobuf::io::Printer::Print((map *)param_1,(char *)pRVar2);
+    cVar1 = *(char *)(*(int *)(*(int *)(this + 4) + 0x38) + 0x24);
+  }
+  else {
+    google::protobuf::io::Printer::Print((map *)param_1,(char *)pRVar2);
+    cVar1 = *(char *)(*(int *)(*(int *)(this + 4) + 0x38) + 0x24);
+  }
+  if (cVar1 != '\0') {
+    google::protobuf::io::Printer::Print((map *)param_1,(char *)pRVar2);
+  }
+  google::protobuf::io::Printer::Outdent();
+  google::protobuf::io::Printer::Print((char *)param_1);
+  return;
+}

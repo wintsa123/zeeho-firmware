@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 strrchr 的调用。
+// 名称：FUN_00033134
+// 地址：0x33134
+// 组件：libmount.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+char * FUN_00033134(char *param_1)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+
+  pcVar2 = (char *)0x0;
+  if ((param_1 != (char *)0x0) &&
+     (pcVar1 = strrchr(param_1,0x2f), pcVar2 = pcVar1, pcVar1 != (char *)0x0)) {
+    pcVar2 = pcVar1 + 1;
+    *pcVar1 = '\0';
+  }
+  return pcVar2;
+}

@@ -1,0 +1,54 @@
+// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、allocator 的调用。
+// 名称：AddToNode
+// 地址：0x1dfdb0
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::S3::Model::Encryption::AddToNode(Aws::Utils::Xml::XmlNode&) const */
+
+void Aws::S3::Model::Encryption::AddToNode(XmlNode *param_1)
+
+{
+  string asStack_15c [8];
+  string asStack_154 [8];
+  string asStack_14c [8];
+  stringstream asStack_144 [208];
+  string asStack_74 [24];
+  allocator aaStack_5c [4];
+  ServerSideEncryptionMapper aSStack_58 [24];
+  string asStack_40 [24];
+  allocator aaStack_28 [4];
+  string asStack_24 [24];
+  allocator aaStack_c [4];
+
+  std::__cxx11::stringstream::stringstream(asStack_144);
+  if (param_1[4] != (XmlNode)0x0) {
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_74,"EncryptionType",aaStack_5c);
+    Aws::Utils::Xml::XmlNode::CreateChildElement(asStack_14c);
+    std::__cxx11::string::~string(asStack_74);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_5c);
+    ServerSideEncryptionMapper::GetNameForServerSideEncryption_abi_cxx11_
+              (aSStack_58,*(undefined4 *)param_1);
+    Aws::Utils::Xml::XmlNode::SetText(asStack_14c);
+    std::__cxx11::string::~string((string *)aSStack_58);
+  }
+  if (param_1[0x20] != (XmlNode)0x0) {
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_40,"KMSKeyId",aaStack_28);
+    Aws::Utils::Xml::XmlNode::CreateChildElement(asStack_154);
+    std::__cxx11::string::~string(asStack_40);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_28);
+    Aws::Utils::Xml::XmlNode::SetText(asStack_154);
+  }
+  if (param_1[0x3c] != (XmlNode)0x0) {
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_24,"KMSContext",aaStack_c);
+    Aws::Utils::Xml::XmlNode::CreateChildElement(asStack_15c);
+    std::__cxx11::string::~string(asStack_24);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_c);
+    Aws::Utils::Xml::XmlNode::SetText(asStack_15c);
+  }
+  std::__cxx11::stringstream::~stringstream(asStack_144);
+  return;
+}

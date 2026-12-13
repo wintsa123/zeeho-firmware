@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 名称：FUN_0001a570
+// 地址：0x1a570
+// 组件：libqdirectfb.so
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_0001a570(undefined4 *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  int *piVar3;
+
+  piVar3 = (int *)*param_1;
+  if (*piVar3 != 0) {
+    if (*piVar3 == -1) {
+      return param_1;
+    }
+    do {
+      ExclusiveAccess(piVar3);
+      iVar2 = *piVar3;
+      bVar1 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar1);
+    *piVar3 = iVar2 + -1;
+    if (iVar2 + -1 != 0) {
+      return param_1;
+    }
+  }
+  QArrayData::deallocate((QArrayData *)*param_1,0x10,4);
+  return param_1;
+}

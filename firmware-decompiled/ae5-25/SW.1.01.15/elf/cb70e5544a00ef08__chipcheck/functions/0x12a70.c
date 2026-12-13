@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 exit 的调用。
+// 名称：FUN_00012a70
+// 地址：0x12a70
+// 组件：chipcheck
+// 反编译器：Ghidra 12.2
+
+void FUN_00012a70(undefined4 param_1)
+
+{
+  undefined2 local_1c;
+  undefined1 local_1a;
+  int local_18;
+  int local_14;
+
+  local_1c = 0xfc6d;
+  local_1a = 0;
+  local_14 = FUN_00011714(&DAT_0002417c,&local_1c,3,1);
+  if (local_14 == 0) {
+    printf("%s ERROR: Alloc eversion cmd skb buff error\n","Feasycom");
+                    /* WARNING: Subroutine does not return */
+    exit(1);
+  }
+  DAT_000241e0 = 0xfc6d;
+  DAT_000241e2 = 0;
+  local_18 = FUN_00012440(param_1,local_14,0x100fc6d,500,3);
+  FUN_0001129c(local_14);
+  if (local_18 < 0) {
+    printf("%s ERROR: OP_ROM_VER Transmit error\n","Feasycom");
+  }
+  return;
+}

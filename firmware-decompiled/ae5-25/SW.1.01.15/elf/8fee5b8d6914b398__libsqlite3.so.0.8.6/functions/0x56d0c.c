@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 sqlite3_blob_close、sqlite3_free 的调用。
+// 名称：FUN_00056d0c
+// 地址：0x56d0c
+// 组件：libsqlite3.so.0.8.6
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00056d0c(int *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = *(int *)(*param_1 + 0xc);
+  sqlite3_blob_close(*(undefined4 *)(iVar1 + 0xf4));
+  *(undefined4 *)(iVar1 + 0xf4) = 0;
+  FUN_000569d8(param_1 + 1);
+  sqlite3_free(param_1[0xf]);
+  sqlite3_free(param_1[0x13]);
+  sqlite3_free(param_1[0x1c]);
+  sqlite3_free(param_1);
+  return 0;
+}

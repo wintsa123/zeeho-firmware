@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 readlink、__errno_location 的调用。
+// 名称：FUN_0003dc54
+// 地址：0x3dc54
+// 组件：libmount.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+int FUN_0003dc54(undefined4 param_1,char *param_2,size_t param_3,char *param_4)
+
+{
+  int iVar1;
+  char *__path;
+  int *piVar2;
+
+  if (param_4 == (char *)0x0) {
+    __path = (char *)FUN_0003ce70();
+    if (__path != (char *)0x0) {
+      iVar1 = readlink(__path,param_2,param_3);
+      return iVar1;
+    }
+    piVar2 = __errno_location();
+    iVar1 = -*piVar2;
+  }
+  else {
+    iVar1 = FUN_0003d1c4();
+    if (-1 < iVar1) {
+      if (*param_4 == '/') {
+        param_4 = param_4 + 1;
+      }
+      iVar1 = readlinkat(iVar1,param_4,param_2,param_3);
+      return iVar1;
+    }
+  }
+  return iVar1;
+}

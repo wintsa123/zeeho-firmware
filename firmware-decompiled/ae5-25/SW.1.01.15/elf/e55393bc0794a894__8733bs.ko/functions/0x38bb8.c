@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 rtw_hal_set_hwreg、rtw_btcoex_MediaStatusNotify 的调用。
+// 名称：setopmode_hdl
+// 地址：0x38bb8
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 setopmode_hdl(int param_1,byte *param_2)
+
+{
+  byte bVar1;
+  undefined1 local_11 [5];
+
+  bVar1 = *param_2;
+  if ((bVar1 & 0xfd) == 4) {
+    *(undefined4 *)(param_1 + 0xa14) = 3;
+    local_11[0] = 3;
+  }
+  else if (bVar1 == 1) {
+    *(uint *)(param_1 + 0xa14) = *(uint *)(param_1 + 0xa14) & 0xfffffffc | 2;
+    local_11[0] = 2;
+  }
+  else if (bVar1 == 0) {
+    local_11[0] = 1;
+  }
+  else if (bVar1 == 5) {
+    local_11[0] = 4;
+  }
+  else {
+    local_11[0] = 0;
+  }
+  rtw_hal_set_hwreg(param_1,1,local_11);
+  if ((byte)(*param_2 - 4) < 3) {
+    rtw_btcoex_MediaStatusNotify(param_1,1);
+  }
+  return 0;
+}

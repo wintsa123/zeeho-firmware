@@ -1,0 +1,25 @@
+// 功能：功能未能确认；函数体调用了 FUN_00f59074。
+// 名称：FUN_00f24230
+// 地址：0xf24230
+// 组件：U-Boot
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00f24230(void)
+
+{
+  uint uVar1;
+
+  uVar1 = FUN_00f59074(_DAT_9c007a84 & 0xff00,_DAT_9c007a84 & 0xff);
+  _DAT_9c007a90 = _DAT_9c007a90 & 0xfffff800 | uVar1 & 0x7ff;
+  uVar1 = FUN_00f59074((((_DAT_9c007a88 & 0xffff) >> 8) - ((_DAT_9c007a84 & 0xffff) >> 8)) * 0x100,
+                       (_DAT_9c007a88 & 0xff) - (_DAT_9c007a84 & 0xff));
+  _DAT_9c007a94 = _DAT_9c007a94 & 0xfffff800 | uVar1 & 0x7ff;
+  uVar1 = FUN_00f59074((((_DAT_9c007a8c & 0xffff) >> 8) - ((_DAT_9c007a88 & 0xffff) >> 8)) * 0x100,
+                       (_DAT_9c007a8c & 0xff) - (_DAT_9c007a88 & 0xff));
+  _DAT_9c007a98 = _DAT_9c007a98 & 0xfffff800 | uVar1 & 0x7ff;
+  uVar1 = FUN_00f59074(~_DAT_9c007a8c & 0xff00,0xff - (_DAT_9c007a8c & 0xff));
+  _DAT_9c007a9c = _DAT_9c007a9c & 0xfffff800 | uVar1 & 0x7ff;
+  return;
+}

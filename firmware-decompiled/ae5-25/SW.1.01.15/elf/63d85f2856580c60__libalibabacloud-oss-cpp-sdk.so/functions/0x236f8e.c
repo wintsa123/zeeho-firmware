@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 _AnyMatcher、_M_insert_matcher 的调用。
+// 名称：_M_insert_any_matcher_posix<false,false>
+// 地址：0x236f8e
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* void std::__detail::_Compiler<std::__cxx11::regex_traits<char>
+   >::_M_insert_any_matcher_posix<false, false>() */
+
+void __thiscall
+std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_insert_any_matcher_posix<false,false>
+          (_Compiler<std::__cxx11::regex_traits<char>> *this)
+
+{
+  _NFA *p_Var1;
+  _NFA<std::__cxx11::regex_traits<char>> *p_Var2;
+  long lVar3;
+  _StateSeq<std::__cxx11::regex_traits<char>> a_Stack_38 [12];
+  function<bool(char)> afStack_2c [16];
+  regex_traits local_1c [8];
+
+  p_Var1 = (_NFA *)__shared_ptr_access<std::__detail::_NFA<std::__cxx11::regex_traits<char>>,(__gnu_cxx::_Lock_policy)2,false,false>
+                   ::operator*((__shared_ptr_access<std::__detail::_NFA<std::__cxx11::regex_traits<char>>,(__gnu_cxx::_Lock_policy)2,false,false>
+                                *)(this + 0xc4));
+  p_Var2 = (_NFA<std::__cxx11::regex_traits<char>> *)
+           __shared_ptr_access<std::__detail::_NFA<std::__cxx11::regex_traits<char>>,(__gnu_cxx::_Lock_policy)2,false,false>
+           ::operator->((__shared_ptr_access<std::__detail::_NFA<std::__cxx11::regex_traits<char>>,(__gnu_cxx::_Lock_policy)2,false,false>
+                         *)(this + 0xc4));
+  _AnyMatcher<std::__cxx11::regex_traits<char>,false,false,false>::_AnyMatcher(local_1c);
+  function<bool(char)>::
+  function<std::__detail::_AnyMatcher<std::__cxx11::regex_traits<char>,false,false,false>,void,void>
+            (afStack_2c,local_1c[0]);
+  lVar3 = _NFA<std::__cxx11::regex_traits<char>>::_M_insert_matcher(p_Var2,afStack_2c);
+  _StateSeq<std::__cxx11::regex_traits<char>>::_StateSeq(a_Stack_38,p_Var1,lVar3);
+  stack<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>,std::deque<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>,std::allocator<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>>>>
+  ::push((stack<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>,std::deque<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>,std::allocator<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>>>>
+          *)(this + 0xe4),(_StateSeq *)a_Stack_38);
+  function<bool(char)>::~function(afStack_2c);
+  return;
+}

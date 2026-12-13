@@ -1,0 +1,42 @@
+// 功能：构造 shared_ptr 对象。
+// 名称：shared_ptr<std::allocator<Aws::Auth::S3ExpressSignerProvider>,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>,std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>,char_const(&)[3],std::__cxx11::string,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy_const&,bool>
+// 地址：0x2eca64
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* std::shared_ptr<Aws::Auth::S3ExpressSignerProvider>::shared_ptr<std::allocator<Aws::Auth::S3ExpressSignerProvider>,
+   std::shared_ptr<Aws::Auth::AWSCredentialsProvider>,
+   std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>, char const (&) [3], std::__cxx11::string,
+   Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy const&,
+   bool>(std::_Sp_alloc_shared_tag<std::allocator<Aws::Auth::S3ExpressSignerProvider> >,
+   std::shared_ptr<Aws::Auth::AWSCredentialsProvider>&&,
+   std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>&&, char const (&) [3],
+   std::__cxx11::string&&, Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy const&, bool&&) */
+
+shared_ptr<Aws::Auth::S3ExpressSignerProvider> * __thiscall
+std::shared_ptr<Aws::Auth::S3ExpressSignerProvider>::
+shared_ptr<std::allocator<Aws::Auth::S3ExpressSignerProvider>,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>,std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>,char_const(&)[3],std::__cxx11::string,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy_const&,bool>
+          (shared_ptr<Aws::Auth::S3ExpressSignerProvider> *this,undefined4 param_2,type *param_3,
+          type *param_4,_func_forward_type_ptr_conflict43 **param_5,type *param_6,type *param_7,
+          type *param_8)
+
+{
+  char cVar1;
+  shared_ptr *psVar2;
+  shared_ptr *psVar3;
+  string *psVar4;
+  PayloadSigningPolicy *pPVar5;
+  bool *pbVar6;
+
+  psVar2 = forward<std::shared_ptr<Aws::Auth::AWSCredentialsProvider>>(param_3);
+  psVar3 = forward<std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>>(param_4);
+  cVar1 = ::const(param_5);
+  psVar4 = forward<std::__cxx11::string>(param_6);
+  pPVar5 = forward<Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy_const&>(param_7);
+  pbVar6 = forward<bool>(param_8);
+  __shared_ptr<Aws::Auth::S3ExpressSignerProvider,(__gnu_cxx::_Lock_policy)2>::
+  __shared_ptr<std::allocator<Aws::Auth::S3ExpressSignerProvider>,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>,std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>,char_const(&)[3],std::__cxx11::string,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy_const&,bool>
+            ((__shared_ptr<Aws::Auth::S3ExpressSignerProvider,(__gnu_cxx::_Lock_policy)2> *)this,
+             param_2,psVar2,psVar3,(int)cVar1,psVar4,pPVar5,pbVar6);
+  return this;
+}

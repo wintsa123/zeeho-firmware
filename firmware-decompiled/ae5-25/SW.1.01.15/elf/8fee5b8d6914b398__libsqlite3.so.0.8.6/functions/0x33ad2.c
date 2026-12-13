@@ -1,0 +1,78 @@
+// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 名称：FUN_00033ad2
+// 地址：0x33ad2
+// 组件：libsqlite3.so.0.8.6
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00033ad2(int param_1,int param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  undefined4 local_40 [2];
+  longlong local_38;
+  undefined8 local_30;
+
+  FUN_00017a50();
+  iVar3 = *(int *)(param_1 + 8);
+  if (1 < *(byte *)(param_1 + 0x10)) {
+    if (param_2 == 1) {
+      local_40[0] = 0;
+      local_30 = 0x1fe;
+      local_38 = (longlong)(DAT_00099410 + 2);
+      iVar1 = FUN_0001e908(param_1,local_40);
+      if (iVar1 != 0) {
+        piVar2 = __errno_location();
+        *(int *)(param_1 + 0x14) = *piVar2;
+        FUN_00017a6c();
+        return 0x90a;
+      }
+    }
+    local_40[0] = 2;
+    local_30 = 2;
+    local_38 = (longlong)DAT_00099410;
+    iVar1 = FUN_0001e908(param_1,local_40);
+    if (iVar1 != 0) {
+      piVar2 = __errno_location();
+      *(int *)(param_1 + 0x14) = *piVar2;
+      FUN_00017a6c();
+      return 0x80a;
+    }
+    *(undefined1 *)(iVar3 + 0x14) = 1;
+  }
+  if (param_2 == 0) {
+    iVar1 = *(int *)(iVar3 + 0x10) + -1;
+    *(int *)(iVar3 + 0x10) = iVar1;
+    if (iVar1 == 0) {
+      local_40[0] = 2;
+      local_30 = 0;
+      local_38 = 0;
+      iVar1 = FUN_0001e908(param_1,local_40);
+      if (iVar1 != 0) {
+        piVar2 = __errno_location();
+        *(int *)(param_1 + 0x14) = *piVar2;
+        *(undefined1 *)(iVar3 + 0x14) = 0;
+        *(undefined1 *)(param_1 + 0x10) = 0;
+        iVar1 = *(int *)(iVar3 + 0x20) + -1;
+        *(int *)(iVar3 + 0x20) = iVar1;
+        if (iVar1 == 0) {
+          FUN_00033a84(param_1);
+          FUN_00017a6c();
+          return 0x80a;
+        }
+        FUN_00017a6c();
+        return 0x80a;
+      }
+      *(undefined1 *)(iVar3 + 0x14) = 0;
+    }
+    iVar1 = *(int *)(iVar3 + 0x20) + -1;
+    *(int *)(iVar3 + 0x20) = iVar1;
+    if (iVar1 == 0) {
+      FUN_00033a84(param_1);
+    }
+  }
+  FUN_00017a6c();
+  *(char *)(param_1 + 0x10) = (char)param_2;
+  return 0;
+}

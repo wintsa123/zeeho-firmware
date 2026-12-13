@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 xmlSchemaFreeValue、xmlRegFreeRegexp 的调用。
+// 名称：xmlSchemaFreeFacet
+// 地址：0x93f8c
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+void xmlSchemaFreeFacet(int param_1)
+
+{
+  if (param_1 == 0) {
+    return;
+  }
+  if (*(int *)(param_1 + 0x20) != 0) {
+    xmlSchemaFreeValue();
+  }
+  if (*(int *)(param_1 + 0x24) != 0) {
+    xmlRegFreeRegexp();
+  }
+  if (*(int *)(param_1 + 0x10) != 0) {
+    FUN_0008b58c();
+  }
+  (*xmlFree)(param_1);
+  return;
+}

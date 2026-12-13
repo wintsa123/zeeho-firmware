@@ -1,0 +1,100 @@
+// 功能：功能未能确认；可见对 pthread_attr_init、pthread_self 的调用。
+// 名称：FUN_000e4d00
+// 地址：0xe4d00
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Enum "__rlimit_resource": Some values do not have unique names */
+
+void FUN_000e4d00(rlim_t param_1,int *param_2,rlim_t *param_3,undefined4 param_4)
+
+{
+  bool bVar1;
+  int iVar2;
+  pthread_t __th;
+  undefined4 uVar3;
+  uint uVar4;
+  rlimit local_68;
+  rlim_t local_60 [4];
+  undefined1 local_50 [44];
+  undefined4 local_24;
+
+  if (param_2 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_linux_libcdep.cc"
+                 ,0x5b,"((stack_top)) != (0)",param_4,0,0);
+  }
+  if (param_3 == (rlim_t *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_linux_libcdep.cc"
+                 ,0x5c,"((stack_bottom)) != (0)",param_4,0,0);
+  }
+  if (param_1 == 0) {
+    local_68.rlim_cur = param_1;
+    local_60[0] = param_1;
+    pthread_attr_init((pthread_attr_t *)local_50);
+    __th = pthread_self();
+    iVar2 = pthread_getattr_np(__th,(pthread_attr_t *)local_50);
+    VectorShiftRight(CONCAT44(iVar2,iVar2),0x20);
+    if (iVar2 != 0) {
+                    /* WARNING: Subroutine does not return */
+      FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_linux_libcdep.cc"
+                   ,0x88,"((pthread_getattr_np(pthread_self(), &attr))) == ((0))");
+    }
+    FUN_000e64c0((pthread_attr_t *)local_50,local_60,&local_68);
+    pthread_attr_destroy((pthread_attr_t *)local_50);
+    *param_2 = local_68.rlim_cur + local_60[0];
+    *param_3 = local_60[0];
+    return;
+  }
+  iVar2 = getrlimit(RLIMIT_STACK,&local_68);
+  VectorShiftRight(CONCAT44(iVar2,iVar2),0x20);
+  if (iVar2 != 0) {
+                    /* WARNING: Subroutine does not return */
+    FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_linux_libcdep.cc"
+                 ,0x60,"((getrlimit(RLIMIT_STACK, &rl))) == ((0))");
+  }
+  FUN_000e716c(local_60,1);
+  local_50[0xc] = '\0';
+  local_50[0xd] = '\0';
+  local_50[0xe] = '\0';
+  local_50[0xf] = '\0';
+  local_50[0x10] = '\0';
+  local_50[0x11] = '\0';
+  local_50[0x12] = '\0';
+  local_50[0x13] = '\0';
+  local_24 = 0;
+  uVar3 = (rlimit *)0x0;
+  do {
+    iVar2 = FUN_000e7620(local_60,local_50);
+    if (iVar2 == 0) {
+      if (((uint)local_50._0_4_ <= &local_68) &&
+         (local_50._0_4_ = local_50._4_4_, &local_68 < (uint)local_50._4_4_)) {
+LAB_000e4dc8:
+        uVar4 = local_50._4_4_ - uVar3;
+        *param_2 = local_50._4_4_;
+        if (0x3fffffff < local_68.rlim_cur) {
+          local_68.rlim_cur = 0x40000000;
+        }
+        if (local_68.rlim_cur < uVar4) {
+          uVar4 = local_68.rlim_cur;
+        }
+        *param_3 = local_50._4_4_ - uVar4;
+        FUN_000e7084(local_60);
+        return;
+      }
+LAB_000e4d66:
+                    /* WARNING: Subroutine does not return */
+      FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_linux_libcdep.cc"
+                   ,0x6a,"(((uptr)&rl >= segment.start && (uptr)&rl < segment.end)) != (0)",
+                   local_50._0_4_,0,0);
+    }
+    if (&local_68 < (uint)local_50._4_4_) {
+      bVar1 = (uint)local_50._0_4_ <= &local_68;
+      local_50._0_4_ = local_50._4_4_;
+      if (bVar1) goto LAB_000e4dc8;
+      goto LAB_000e4d66;
+    }
+    uVar3 = local_50._4_4_;
+  } while( true );
+}

@@ -1,0 +1,1001 @@
+[
+  {
+    "address": "0x3e000",
+    "name": "simplified",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::simplified",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e004",
+    "name": "indexOf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::indexOf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e008",
+    "name": "isLetter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QXmlUtils::isLetter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e00c",
+    "name": "read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e010",
+    "name": "isChar",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QXmlUtils::isChar",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e014",
+    "name": "truncate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::truncate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e018",
+    "name": "toUtf8_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::toUtf8_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e01c",
+    "name": "__cxa_pure_virtual",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e020",
+    "name": "clear",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::clear",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e024",
+    "name": "resize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::resize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e028",
+    "name": "replace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::replace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e02c",
+    "name": "remove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::remove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e030",
+    "name": "freeData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::freeData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e034",
+    "name": "arg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::arg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e038",
+    "name": "allocateNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::allocateNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e040",
+    "name": "appendLatin1To",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractConcatenable::appendLatin1To",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e044",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e048",
+    "name": "setTextModeEnabled",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::setTextModeEnabled",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e04c",
+    "name": "codecForMib",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCodec::codecForMib",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e050",
+    "name": "isNameChar",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QXmlUtils::isNameChar",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e054",
+    "name": "setNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::setNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e058",
+    "name": "reallocData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::reallocData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e05c",
+    "name": "__aeabi_uidivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_uidivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e060",
+    "name": "remove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::remove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e064",
+    "name": "arg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::arg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e068",
+    "name": "~QRegExp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QRegExp::~QRegExp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e06c",
+    "name": "operator<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e070",
+    "name": "left",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::left",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e074",
+    "name": "warning",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::warning",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e078",
+    "name": "detach",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e07c",
+    "name": "replace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::replace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e080",
+    "name": "QTextStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::QTextStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e084",
+    "name": "isOpen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::isOpen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e088",
+    "name": "freeNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::freeNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e08c",
+    "name": "makeDecoder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCodec::makeDecoder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e090",
+    "name": "indexOf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::indexOf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e094",
+    "name": "setCodec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::setCodec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e098",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e09c",
+    "name": "memset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0a0",
+    "name": "setNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::setNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0a4",
+    "name": "startsWith",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::startsWith",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0a8",
+    "name": "toUnicode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextDecoder::toUnicode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0ac",
+    "name": "deallocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::deallocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0b0",
+    "name": "~QTextStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::~QTextStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0b4",
+    "name": "rehash",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::rehash",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0bc",
+    "name": "toLatin1_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::toLatin1_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0c0",
+    "name": "nextNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::nextNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0c4",
+    "name": "cap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QRegExp::cap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0cc",
+    "name": "recalcMostLeftNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::recalcMostLeftNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0d0",
+    "name": "resize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::resize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0d4",
+    "name": "setData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QBuffer::setData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0d8",
+    "name": "mid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::mid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0dc",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0e0",
+    "name": "QString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::QString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0e4",
+    "name": "QString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::QString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0e8",
+    "name": "fromLatin1_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromLatin1_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0ec",
+    "name": "setNum",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::setNum",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0f0",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0f4",
+    "name": "endl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::endl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0f8",
+    "name": "string",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::string",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e0fc",
+    "name": "~QBuffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QBuffer::~QBuffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e100",
+    "name": "previousNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::previousNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e104",
+    "name": "codecForName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCodec::codecForName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e108",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e110",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e114",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e118",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e11c",
+    "name": "dispose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::dispose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e120",
+    "name": "free_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::free_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e124",
+    "name": "QStringList_contains",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtPrivate::QStringList_contains",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e128",
+    "name": "endsWith",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::endsWith",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e12c",
+    "name": "isPublicID",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QXmlUtils::isPublicID",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e134",
+    "name": "replace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::replace",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e138",
+    "name": "freeTree",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::freeTree",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e13c",
+    "name": "toLower",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::toLower",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e144",
+    "name": "qHash",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qHash",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e148",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e14c",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e150",
+    "name": "toUInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::toUInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e154",
+    "name": "codec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::codec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e158",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e15c",
+    "name": "canEncode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextCodec::canEncode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e160",
+    "name": "category",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QChar::category",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e164",
+    "name": "allocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::allocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e168",
+    "name": "~QTextDecoder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextDecoder::~QTextDecoder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e16c",
+    "name": "insert",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::insert",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e174",
+    "name": "startsWith",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::startsWith",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e178",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e17c",
+    "name": "createNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::createNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e180",
+    "name": "device",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::device",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e184",
+    "name": "nextNode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapNodeBase::nextNode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e188",
+    "name": "qsnprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qsnprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e18c",
+    "name": "QBuffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QBuffer::QBuffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e190",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e194",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e198",
+    "name": "QRegExp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QRegExp::QRegExp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e19c",
+    "name": "reallocData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::reallocData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1a0",
+    "name": "QByteArray",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::QByteArray",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1a4",
+    "name": "detach_grow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach_grow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1a8",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1ac",
+    "name": "indexOf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::indexOf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1b0",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1b4",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1b8",
+    "name": "number",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::number",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1bc",
+    "name": "detach_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QHashData::detach_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1c0",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1c4",
+    "name": "indexIn",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QRegExp::indexIn",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1c8",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1cc",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1d0",
+    "name": "createData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMapDataBase::createData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x3e1d4",
+    "name": "replace",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::replace",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

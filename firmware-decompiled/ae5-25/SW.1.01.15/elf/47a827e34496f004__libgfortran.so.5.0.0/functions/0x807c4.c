@@ -1,0 +1,215 @@
+// 功能：功能未能确认；可见对 _gfortran_runtime_error 的调用。
+// 名称：_gfortran_sfindloc0_i4
+// 地址：0x807c4
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void _gfortran_sfindloc0_i4(undefined4 *param_1,int *param_2,int param_3,int *param_4,int param_5)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  int iVar4;
+  int *piVar5;
+  int iVar6;
+  int iVar7;
+  int *piVar8;
+  undefined4 *puVar9;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+  int *piVar13;
+  int *piVar14;
+  int *piVar15;
+  bool bVar16;
+  int aiStack_e0 [15];
+  int iStack_a4;
+  int aiStack_a0 [14];
+  int iStack_68;
+  int aiStack_64 [19];
+
+  if ((param_4 != (int *)0x0) && (*param_4 == 0)) {
+    iVar11 = (int)(char)param_2[4];
+    if (iVar11 < 1) {
+                    /* WARNING: Subroutine does not return */
+      FUN_00023b80(0,"Rank of array needs to be > 0");
+    }
+    puVar9 = (undefined4 *)*param_1;
+    if (puVar9 == (undefined4 *)0x0) {
+      param_1[7] = 0;
+      param_1[1] = 0;
+      param_1[8] = iVar11 + -1;
+      param_1[6] = 1;
+      *(undefined1 *)(param_1 + 4) = 1;
+      puVar9 = (undefined4 *)FUN_000229a8(iVar11,4);
+      *param_1 = puVar9;
+    }
+    else if (DAT_000c49cc != 0) {
+      FUN_000223d8(param_1,param_2,"FINDLOC");
+      puVar9 = (undefined4 *)*param_1;
+    }
+    iVar4 = param_1[6];
+    iVar10 = 0;
+    do {
+      iVar10 = iVar10 + 1;
+      *puVar9 = 0;
+      puVar9 = puVar9 + iVar4;
+    } while (iVar11 != iVar10);
+    return;
+  }
+  iVar11 = (int)(char)param_2[4];
+  if (iVar11 < 1) {
+                    /* WARNING: Subroutine does not return */
+    _gfortran_runtime_error("Rank of array needs to be > 0");
+  }
+  piVar5 = (int *)*param_1;
+  if (piVar5 == (int *)0x0) {
+    param_1[7] = 0;
+    param_1[1] = 0;
+    param_1[8] = iVar11 + -1;
+    param_1[6] = 1;
+    *(undefined1 *)(param_1 + 4) = 1;
+    piVar5 = (int *)FUN_000229a8(iVar11,4);
+    *param_1 = piVar5;
+  }
+  else if (DAT_000c49cc != 0) {
+    FUN_000223d8(param_1,param_2,"FINDLOC");
+    piVar5 = (int *)*param_1;
+  }
+  iVar4 = param_1[6];
+  piVar8 = piVar5;
+  iVar10 = 0;
+  do {
+    iVar6 = iVar10;
+    *piVar8 = 0;
+    piVar8 = piVar8 + iVar4;
+    iVar10 = iVar6 + 1;
+  } while (iVar11 != iVar6 + 1);
+  piVar2 = &iStack_68;
+  piVar8 = &iStack_a4;
+  iVar7 = 1;
+  iVar10 = 0;
+  piVar13 = param_2;
+  do {
+    iVar3 = (piVar13[8] + 1) - piVar13[7];
+    iVar1 = piVar13[6];
+    piVar8 = piVar8 + 1;
+    *piVar8 = iVar3;
+    iVar7 = iVar3 * iVar7;
+    piVar2 = piVar2 + 1;
+    *piVar2 = iVar1;
+    if (iVar3 < 1) {
+      return;
+    }
+    bVar16 = iVar6 != iVar10;
+    piVar13 = piVar13 + 3;
+    iVar10 = iVar10 + 1;
+  } while (bVar16);
+  piVar8 = aiStack_e0;
+  piVar13 = piVar8 + iVar11;
+  piVar2 = aiStack_e0 + 1;
+  do {
+    piVar8 = piVar8 + 1;
+    *piVar8 = 0;
+  } while (piVar8 != piVar13);
+  if (param_5 == 0) {
+    param_2 = (int *)*param_2;
+    do {
+      bVar16 = false;
+      iVar10 = aiStack_e0[1];
+      do {
+        if (*param_2 == param_3) {
+          if (!bVar16) {
+            iVar10 = aiStack_e0[1];
+          }
+          piVar8 = aiStack_e0 + 2;
+          while( true ) {
+            *piVar5 = iVar10 + 1;
+            piVar5 = piVar5 + iVar4;
+            if (piVar2 + iVar11 == piVar8) break;
+            iVar10 = *piVar8;
+            piVar8 = piVar8 + 1;
+          }
+          return;
+        }
+        iVar10 = iVar10 + 1;
+        param_2 = param_2 + aiStack_64[0];
+        bVar16 = true;
+      } while (iVar10 != aiStack_a0[0]);
+      piVar8 = aiStack_64;
+      iVar1 = 0;
+      aiStack_e0[1] = aiStack_a0[0];
+      iVar10 = aiStack_a0[0];
+      iVar7 = aiStack_64[0];
+      piVar13 = piVar2;
+      do {
+        piVar8 = piVar8 + 1;
+        bVar16 = iVar1 == iVar6;
+        iVar3 = iVar10 * iVar7;
+        iVar1 = iVar1 + 1;
+        piVar14 = piVar13 + 1;
+        *piVar13 = 0;
+        if (bVar16) {
+          return;
+        }
+        iVar7 = *piVar8;
+        iVar12 = *piVar14;
+        iVar10 = aiStack_a0[iVar1];
+        *piVar14 = iVar12 + 1;
+        param_2 = param_2 + (iVar7 - iVar3);
+        piVar13 = piVar14;
+      } while (iVar12 + 1 == iVar10);
+    } while( true );
+  }
+  piVar8 = (int *)(*param_2 + (iVar7 + -1) * 4);
+  do {
+    bVar16 = false;
+    iVar10 = aiStack_e0[1];
+    do {
+      if (*piVar8 == param_3) {
+        if (!bVar16) {
+          iVar10 = aiStack_e0[1];
+        }
+        piVar8 = aiStack_a0;
+        piVar2 = aiStack_e0 + 2;
+        while( true ) {
+          piVar8 = piVar8 + 1;
+          *piVar5 = aiStack_a0[0] - iVar10;
+          piVar5 = piVar5 + iVar4;
+          if (aiStack_a0 + iVar11 == piVar8) break;
+          aiStack_a0[0] = *piVar8;
+          iVar10 = *piVar2;
+          piVar2 = piVar2 + 1;
+        }
+        return;
+      }
+      iVar10 = iVar10 + 1;
+      piVar8 = piVar8 + -aiStack_64[0];
+      bVar16 = true;
+    } while (iVar10 != aiStack_a0[0]);
+    piVar13 = aiStack_64;
+    iVar1 = 0;
+    aiStack_e0[1] = aiStack_a0[0];
+    iVar10 = aiStack_a0[0];
+    iVar7 = aiStack_64[0];
+    piVar14 = piVar2;
+    do {
+      piVar13 = piVar13 + 1;
+      bVar16 = iVar1 == iVar6;
+      iVar3 = iVar10 * iVar7;
+      iVar1 = iVar1 + 1;
+      piVar15 = piVar14 + 1;
+      *piVar14 = 0;
+      if (bVar16) {
+        return;
+      }
+      iVar7 = *piVar13;
+      iVar12 = *piVar15;
+      iVar10 = aiStack_a0[iVar1];
+      *piVar15 = iVar12 + 1;
+      piVar8 = piVar8 + (iVar3 - iVar7);
+      piVar14 = piVar15;
+    } while (iVar12 + 1 == iVar10);
+  } while( true );
+}

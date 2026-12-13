@@ -1,0 +1,24 @@
+// 功能：功能未能确认；函数体调用了 FUN_0015b01c。
+// 名称：FUN_0015b754
+// 地址：0x15b754
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_0015b754(undefined4 *param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = FUN_0015b01c();
+  iVar2 = param_2 + 4;
+  *param_1 = 0x80808080;
+  *(undefined4 *)((int)param_1 + param_2) = 0x80808080;
+  *(undefined4 *)((int)param_1 + param_2 * 2) = 0x80808080;
+  *(undefined4 *)(iVar1 + param_2 * 3) = 0x80808080;
+  param_1[1] = 0x80808080;
+  *(undefined4 *)((int)param_1 + iVar2) = 0x80808080;
+  *(undefined4 *)((int)param_1 + param_2 + iVar2) = 0x80808080;
+  *(undefined4 *)((int)param_1 + param_2 * 2 + iVar2) = 0x80808080;
+  return;
+}

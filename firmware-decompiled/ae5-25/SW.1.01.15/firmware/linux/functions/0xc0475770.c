@@ -1,0 +1,14 @@
+// 功能：功能未能确认。
+// 名称：unuse_mm
+// 地址：0xc0475770
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void unuse_mm(void)
+
+{
+  undefined1 uStack00000000;
+
+  *(undefined4 *)(*(int *)(((uint)&uStack00000000 & 0xffffe01f) + 0xc) + 0x178) = 0;
+  return;
+}

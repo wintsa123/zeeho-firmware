@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 tty_unthrottle 的调用。
+// 名称：__tty_perform_flush
+// 地址：0xc05570d4
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+undefined4 __tty_perform_flush(int param_1,int param_2)
+
+{
+  int *piVar1;
+  code *pcVar2;
+
+  piVar1 = *(int **)(param_1 + 0x30);
+  if (param_2 != 1) {
+    if (param_2 != 2) {
+      if (param_2 != 0) {
+        return 0xffffffea;
+      }
+      if (piVar1 == (int *)0x0) {
+        return 0;
+      }
+      if (*(code **)(*piVar1 + 0x18) == (code *)0x0) {
+        return 0;
+      }
+      (**(code **)(*piVar1 + 0x18))();
+      tty_unthrottle(param_1);
+      return 0;
+    }
+    if ((piVar1 != (int *)0x0) && (*(code **)(*piVar1 + 0x18) != (code *)0x0)) {
+      (**(code **)(*piVar1 + 0x18))();
+      tty_unthrottle(param_1);
+    }
+  }
+  pcVar2 = *(code **)(*(int *)(param_1 + 0x10) + 0x54);
+  if (pcVar2 != (code *)0x0) {
+    (*pcVar2)(param_1);
+  }
+  return 0;
+}

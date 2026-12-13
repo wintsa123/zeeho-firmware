@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 QVariant::toString、QVariant 的调用。
+// 名称：html
+// 地址：0x415a9470
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QMimeData::html() const */
+
+void QMimeData::html(void)
+
+{
+  int in_r1;
+  undefined4 uVar1;
+  undefined1 auStack_34 [4];
+  undefined4 local_30;
+  undefined4 uStack_2c;
+  QVariant aQStack_28 [20];
+
+  uVar1 = *(undefined4 *)(in_r1 + 4);
+  FUN_414dabe4(&local_30,"text/html");
+  FUN_414f8bc8(auStack_34,local_30,uStack_2c);
+  FUN_415a8e30(aQStack_28,uVar1,auStack_34,10);
+  FUN_414d7bdc(auStack_34);
+  ::QVariant::toString();
+  ::QVariant::~QVariant(aQStack_28);
+  return;
+}

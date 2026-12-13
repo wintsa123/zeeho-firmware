@@ -1,0 +1,22 @@
+// 功能：功能未能确认；函数体调用了 FUN_0001f790。
+// 名称：FUN_0001f7bc
+// 地址：0x1f7bc
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+uint FUN_0001f7bc(undefined1 *param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined8 uVar3;
+
+  iVar1 = FUN_0001f790(*param_1);
+  if ((iVar1 < 0) || (uVar3 = FUN_0001f790(param_1[1]), (int)(uint)uVar3 < 0)) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    uVar2 = (uint)uVar3 | (int)((ulonglong)uVar3 >> 0x20) << 4;
+  }
+  return uVar2;
+}

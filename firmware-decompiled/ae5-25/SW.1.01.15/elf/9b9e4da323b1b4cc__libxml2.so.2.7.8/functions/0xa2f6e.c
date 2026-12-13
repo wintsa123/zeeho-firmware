@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 xmlFindCharEncodingHandler、xmlOutputBufferCreateBuffer 的调用。
+// 名称：xmlSaveToBuffer
+// 地址：0xa2f6e
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+int xmlSaveToBuffer(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar1 = FUN_000a2bc4(param_2,param_3,param_3,param_4,param_4);
+  if (iVar1 != 0) {
+    iVar2 = 0;
+    if ((param_2 != 0) && (iVar2 = xmlFindCharEncodingHandler(param_2), iVar2 == 0)) {
+      (*xmlFree)(iVar1);
+      return 0;
+    }
+    iVar3 = xmlOutputBufferCreateBuffer(param_1,iVar2);
+    if (iVar3 != 0) {
+      *(int *)(iVar1 + 0x18) = iVar3;
+      return iVar1;
+    }
+    (*xmlFree)(iVar1);
+    if (iVar2 != 0) {
+      xmlCharEncCloseFunc(iVar2);
+    }
+  }
+  return 0;
+}

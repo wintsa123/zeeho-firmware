@@ -1,0 +1,84 @@
+// 功能：功能未能确认；可见对 sched_setscheduler、kernel_sigaction 的调用。
+// 名称：rtw_recv_thread
+// 地址：0x4d708
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_recv_thread(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  char *pcVar3;
+  undefined4 local_30;
+  char *local_2c;
+  char *local_28;
+  sched_param local_1c [2];
+
+  local_1c[0].__sched_priority = 1;
+  sched_setscheduler(*(__pid_t *)(((uint)&local_30 & 0xffffe000) + 0xc),1,local_1c);
+  kernel_sigaction(0xf,2);
+  if (3 < rtw_drv_log_level) {
+    local_30 = *(undefined4 *)(param_1 + 0x46a4);
+    printk("%s%sRTW: %s(%s) enter\n",&_LC0,&_LC0,"rtw_recv_thread");
+  }
+LAB_0004d866:
+  do {
+    iVar1 = _rtw_down_sema(param_1 + 0x1228);
+    if (iVar1 == 0) {
+      if (1 < rtw_drv_log_level) {
+        local_30 = *(undefined4 *)(param_1 + 0x46a4);
+        printk("%s%sRTW: ERROR %s(%s) down recv_sema fail!\n",&_LC0,&_LC0,"rtw_recv_thread");
+      }
+      goto LAB_0004d7a6;
+    }
+    iVar1 = ATOMIC_READ(*(int *)(param_1 + 0x14) + 4);
+    if ((iVar1 == 1) || (iVar1 = ATOMIC_READ(*(int *)(param_1 + 0x14) + 8), iVar1 == 1)) {
+      if (4 < rtw_drv_log_level) {
+        uVar2 = *(undefined4 *)(param_1 + 0x46a4);
+        iVar1 = ATOMIC_READ(*(int *)(param_1 + 0x14) + 8);
+        if (iVar1 == 1) {
+          pcVar3 = "True";
+        }
+        else {
+          pcVar3 = "False";
+        }
+        iVar1 = ATOMIC_READ(*(int *)(param_1 + 0x14) + 4);
+        local_28 = "True";
+        if (iVar1 != 1) {
+          local_28 = "False";
+        }
+        local_30 = uVar2;
+        local_2c = pcVar3;
+        printk("%s%sRTW: %s(%s)- bDriverStopped(%s) bSurpriseRemoved(%s)\n",&_LC0,&_LC0,
+               "rtw_recv_thread");
+      }
+      goto LAB_0004d7a6;
+    }
+    iVar1 = rtw_hal_recv_hdl(param_1);
+    if (iVar1 - 3U < 2) {
+      rtw_msleep_os(1);
+      _rtw_up_sema(param_1 + 0x1228);
+      if ((**(uint **)(*(int *)(((uint)&local_30 & 0xffffe000) + 0xc) + 4) & 1) == 0)
+      goto LAB_0004d866;
+LAB_0004d85e:
+      flush_signals();
+    }
+    else if ((**(uint **)(*(int *)(((uint)&local_30 & 0xffffe000) + 0xc) + 4) & 1) != 0)
+    goto LAB_0004d85e;
+    if (iVar1 == 0) {
+LAB_0004d7a6:
+      if (3 < rtw_drv_log_level) {
+        local_30 = *(undefined4 *)(param_1 + 0x46a4);
+        printk("%s%sRTW: %s(%s) Exit\n",&_LC0,&_LC0,"rtw_recv_thread");
+      }
+      **(undefined4 **)(((uint)&local_30 & 0xffffe000) + 0xc) = 1;
+      while (iVar1 = kthread_should_stop(), iVar1 == 0) {
+        schedule();
+        **(undefined4 **)(((uint)&local_30 & 0xffffe000) + 0xc) = 1;
+      }
+      **(undefined4 **)(((uint)&local_30 & 0xffffe000) + 0xc) = 0;
+      return;
+    }
+  } while( true );
+}

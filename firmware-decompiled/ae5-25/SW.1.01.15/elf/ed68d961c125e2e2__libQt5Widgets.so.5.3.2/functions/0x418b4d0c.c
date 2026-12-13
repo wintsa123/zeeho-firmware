@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 QStyleOptionComplex::QStyleOptionComplex 的调用。
+// 名称：FUN_418b4d0c
+// 地址：0x418b4d0c
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+QStyleOptionComplex * FUN_418b4d0c(QStyleOptionComplex *param_1,int param_2)
+
+{
+  QStyleOptionComplex::QStyleOptionComplex(param_1,1,0xf0002);
+  *(undefined4 *)(param_1 + 0x3c) = 0;
+  FUN_418b4c9c(param_1,param_2);
+  *(undefined4 *)(param_1 + 0x38) = *(undefined4 *)(param_2 + 0x38);
+  *(undefined4 *)(param_1 + 0x3c) = *(undefined4 *)(param_2 + 0x3c);
+  param_1[0x40] = *(QStyleOptionComplex *)(param_2 + 0x40);
+  return param_1;
+}

@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 pthread_mutex_init、__aeabi_atexit 的调用。
+// 名称：_INIT_5
+// 地址：0x18898
+// 组件：libadriver.so.2.14.4
+// 反编译器：Ghidra 12.2
+
+void _INIT_5(void)
+
+{
+  undefined4 in_r3;
+
+  pthread_mutex_init((pthread_mutex_t *)&DAT_000435dc,(pthread_mutexattr_t *)0x0);
+  __aeabi_atexit(&DAT_000435dc,AudioMutex::~AudioMutex,&DAT_00043370,in_r3);
+  return;
+}

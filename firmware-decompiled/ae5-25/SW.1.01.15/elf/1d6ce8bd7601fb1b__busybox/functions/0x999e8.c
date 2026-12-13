@@ -1,0 +1,33 @@
+// 功能：功能未能确认；检查条件 param_2 == 0。
+// 名称：FUN_000999e8
+// 地址：0x999e8
+// 组件：busybox
+// 反编译器：Ghidra 12.2
+
+uint FUN_000999e8(byte *param_1,uint param_2,int *param_3)
+
+{
+  int iVar1;
+  uint local_c;
+
+  if (param_2 == 0) {
+    *param_3 = 0;
+  }
+  else if ((char)*param_1 < 0) {
+    local_c = param_2;
+    iVar1 = FUN_00086b34(&local_c,param_1,param_2,(int)(char)*param_1,param_1);
+    if (iVar1 < 0) {
+      param_2 = 0xffffffff;
+      *param_3 = 1;
+    }
+    else {
+      *param_3 = iVar1;
+      param_2 = local_c;
+    }
+  }
+  else {
+    *param_3 = 1;
+    param_2 = (uint)*param_1;
+  }
+  return param_2;
+}

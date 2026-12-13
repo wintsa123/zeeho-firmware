@@ -1,0 +1,91 @@
+// 功能：功能未能确认；可见对 vsnprintf、av_realloc 的调用。
+// 名称：av_vbprintf
+// 地址：0x1adac
+// 组件：libavutil.so.54.15.100
+// 反编译器：Ghidra 12.2
+
+void av_vbprintf(int *param_1,char *param_2,__gnuc_va_list param_3)
+
+{
+  void *__dest;
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  int *piVar6;
+
+  uVar4 = param_1[2];
+  do {
+    uVar1 = param_1[1];
+    if (uVar4 < uVar1) {
+      uVar4 = 0;
+    }
+    else {
+      uVar4 = uVar4 - uVar1;
+    }
+    if (uVar4 == 0) {
+      uVar1 = vsnprintf((char *)0x0,0,param_2,param_3);
+      if ((int)uVar1 < 1) {
+        return;
+      }
+    }
+    else {
+      uVar1 = vsnprintf((char *)(uVar1 + *param_1),uVar4,param_2,param_3);
+      if ((int)uVar1 < 1) {
+        return;
+      }
+      if (uVar1 < uVar4) {
+LAB_0001ae66:
+        uVar4 = param_1[1];
+        uVar5 = param_1[2];
+LAB_0001ae6a:
+        uVar3 = -uVar4 - 6;
+        if (uVar1 < uVar3) {
+          uVar3 = uVar1;
+        }
+        uVar4 = uVar4 + uVar3;
+        param_1[1] = uVar4;
+        if (uVar5 != 0) {
+          if (uVar5 - 1 <= uVar4) {
+            uVar4 = uVar5 - 1;
+          }
+          *(undefined1 *)(*param_1 + uVar4) = 0;
+        }
+        return;
+      }
+    }
+    uVar5 = param_1[2];
+    uVar3 = param_1[3];
+    uVar4 = param_1[1];
+    if ((uVar5 == uVar3) || (uVar5 <= uVar4)) goto LAB_0001ae6a;
+    uVar2 = -uVar4 - 2;
+    if (uVar1 < uVar2) {
+      uVar2 = uVar1;
+    }
+    uVar2 = uVar4 + 1 + uVar2;
+    if (uVar3 >> 1 < uVar5) {
+      uVar4 = uVar3;
+    }
+    else {
+      uVar4 = uVar5 << 1;
+    }
+    if ((uVar4 < uVar2) && (uVar4 = uVar3, uVar2 <= uVar3)) {
+      uVar4 = uVar2;
+    }
+    piVar6 = (int *)*param_1;
+    if (piVar6 == param_1 + 4) {
+      __dest = (void *)av_realloc(0,uVar4);
+      if (__dest == (void *)0x0) goto LAB_0001ae66;
+LAB_0001ae56:
+      __dest = memcpy(__dest,(void *)*param_1,param_1[1] + 1);
+    }
+    else {
+      __dest = (void *)av_realloc(piVar6,uVar4);
+      if (__dest == (void *)0x0) goto LAB_0001ae66;
+      if (piVar6 == (int *)0x0) goto LAB_0001ae56;
+    }
+    *param_1 = (int)__dest;
+    param_1[2] = uVar4;
+  } while( true );
+}

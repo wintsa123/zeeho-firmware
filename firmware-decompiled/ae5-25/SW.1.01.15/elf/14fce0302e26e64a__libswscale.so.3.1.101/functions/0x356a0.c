@@ -1,0 +1,26 @@
+// 功能：功能未能确认；检查条件 param_3 < 1。
+// 名称：FUN_000356a0
+// 地址：0x356a0
+// 组件：libswscale.so.3.1.101
+// 反编译器：Ghidra 12.2
+
+void FUN_000356a0(byte *param_1,int param_2,int param_3,int param_4)
+
+{
+  byte *pbVar1;
+  byte *pbVar2;
+  uint *puVar3;
+
+  if (param_3 < 1) {
+    return;
+  }
+  puVar3 = (uint *)(param_2 + -4);
+  pbVar1 = param_1;
+  do {
+    pbVar2 = pbVar1 + 2;
+    puVar3 = puVar3 + 1;
+    *puVar3 = *(uint *)(param_4 + (uint)*pbVar1 * 4) | (uint)pbVar1[1];
+    pbVar1 = pbVar2;
+  } while (param_1 + param_3 * 2 != pbVar2);
+  return;
+}

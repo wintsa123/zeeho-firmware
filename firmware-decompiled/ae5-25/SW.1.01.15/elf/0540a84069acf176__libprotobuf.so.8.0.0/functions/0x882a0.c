@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 ExtensionSet::GetString 的调用。
+// 名称：GetString[abi:cxx11]
+// 地址：0x882a0
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::internal::GeneratedMessageReflection::GetString[abi:cxx11](google::protobuf::Message
+   const&, google::protobuf::FieldDescriptor const*) const */
+
+Message * google::protobuf::internal::GeneratedMessageReflection::GetString_abi_cxx11_
+                    (Message *param_1,FieldDescriptor *param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  int in_r2;
+  int in_r3;
+
+  if (*(int *)(param_2 + 4) != *(int *)(in_r3 + 0x24)) {
+    FUN_00083f14(*(int *)(param_2 + 4));
+  }
+  if (*(int *)(in_r3 + 0x1c) == 3) {
+    FUN_00083f14(*(undefined4 *)(param_2 + 4));
+  }
+  if (*(int *)(FieldDescriptor::kTypeToCppTypeMap + *(int *)(in_r3 + 0x18) * 4) != 9) {
+    FUN_00084040(*(undefined4 *)(param_2 + 4));
+  }
+  if (*(char *)(in_r3 + 0x20) == '\0') {
+    piVar1 = *(int **)(in_r2 + *(int *)(*(int *)(param_2 + 0xc) +
+                                       (in_r3 - *(int *)(*(int *)(in_r3 + 0x24) + 0x1c) >> 3) *
+                                       -0x1c71c71c));
+    *(Message **)param_1 = param_1 + 8;
+    iVar2 = *piVar1;
+    std::__cxx11::string::_M_construct<char*>(param_1,iVar2,piVar1[1] + iVar2,0);
+    return param_1;
+  }
+  piVar1 = (int *)ExtensionSet::GetString
+                            ((ExtensionSet *)(*(int *)(param_2 + 0x18) + in_r2),
+                             *(int *)(in_r3 + 0x14),*(string **)(in_r3 + 0x40));
+  *(Message **)param_1 = param_1 + 8;
+  std::__cxx11::string::_M_construct<char*>(param_1,*piVar1,piVar1[1] + *piVar1,0);
+  return param_1;
+}

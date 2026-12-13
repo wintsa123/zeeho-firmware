@@ -1,0 +1,65 @@
+// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 名称：rtw_dump_dft_phy_cap
+// 地址：0x1e742
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_dump_dft_phy_cap(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined *puVar1;
+
+  if (param_1 == 0) {
+    if (rtw_drv_log_level != 0) {
+      puVar1 = &_LC623;
+      if ((*(byte *)(param_2 + 0x58f) & 2) != 0) {
+        puVar1 = &_LC622;
+      }
+      printk("%s%sRTW: [DFT CAP] HT STBC Tx : %s\n",&_LC1,&_LC1,puVar1,param_4);
+      if (rtw_drv_log_level != 0) {
+        puVar1 = &_LC623;
+        if ((*(byte *)(param_2 + 0x58f) & 1) != 0) {
+          puVar1 = &_LC622;
+        }
+        printk("%s%sRTW: [DFT CAP] HT STBC Rx : %s\n\n",&_LC1,&_LC1,puVar1);
+        if (rtw_drv_log_level != 0) {
+          puVar1 = &_LC623;
+          if ((*(byte *)(param_2 + 0x58e) & 2) != 0) {
+            puVar1 = &_LC622;
+          }
+          printk("%s%sRTW: [DFT CAP] HT LDPC Tx : %s\n",&_LC1,&_LC1,puVar1);
+          if (rtw_drv_log_level != 0) {
+            puVar1 = &_LC623;
+            if ((*(byte *)(param_2 + 0x58e) & 1) != 0) {
+              puVar1 = &_LC622;
+            }
+            printk("%s%sRTW: [DFT CAP] HT LDPC Rx : %s\n\n",&_LC1,&_LC1,puVar1);
+          }
+        }
+      }
+    }
+  }
+  else {
+    puVar1 = &_LC622;
+    if ((*(byte *)(param_2 + 0x58f) & 2) == 0) {
+      puVar1 = &_LC623;
+    }
+    seq_printf(param_1,"[DFT CAP] HT STBC Tx : %s\n",puVar1);
+    puVar1 = &_LC622;
+    if ((*(byte *)(param_2 + 0x58f) & 1) == 0) {
+      puVar1 = &_LC623;
+    }
+    seq_printf(param_1,"[DFT CAP] HT STBC Rx : %s\n\n",puVar1);
+    puVar1 = &_LC622;
+    if ((*(byte *)(param_2 + 0x58e) & 2) == 0) {
+      puVar1 = &_LC623;
+    }
+    seq_printf(param_1,"[DFT CAP] HT LDPC Tx : %s\n",puVar1);
+    puVar1 = &_LC622;
+    if ((*(byte *)(param_2 + 0x58e) & 1) == 0) {
+      puVar1 = &_LC623;
+    }
+    seq_printf(param_1,"[DFT CAP] HT LDPC Rx : %s\n\n",puVar1);
+  }
+  return;
+}

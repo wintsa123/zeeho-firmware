@@ -1,0 +1,91 @@
+// 功能：功能未能确认；可见对 lockdownd_stop_session、plist_new_dict 的调用。
+// 名称：lockdownd_start_session
+// 地址：0x19c10
+// 组件：libimobiledevice-1.0.so.6.0.0
+// 反编译器：Ghidra 12.2
+
+int lockdownd_start_session(undefined4 *param_1,int param_2,undefined4 *param_3,uint *param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  char *pcVar5;
+  uint uVar6;
+  byte local_21;
+  int local_20;
+  void *local_1c;
+
+  local_20 = 0;
+  if (param_1[2] != 0) {
+    lockdownd_stop_session(param_1,param_1[2]);
+  }
+  local_20 = plist_new_dict();
+  FUN_00018ebc(local_20,param_1[4]);
+  iVar2 = local_20;
+  uVar1 = plist_new_string("StartSession");
+  plist_dict_set_item(iVar2,"Request",uVar1);
+  iVar2 = local_20;
+  if (param_2 != 0) {
+    uVar1 = plist_new_string(param_2);
+    plist_dict_set_item(iVar2,"HostID",uVar1);
+  }
+  local_1c = (void *)0x0;
+  userpref_read_system_buid(&local_1c);
+  iVar2 = local_20;
+  if (local_1c != (void *)0x0) {
+    uVar1 = plist_new_string();
+    plist_dict_set_item(iVar2,"SystemBUID",uVar1);
+    if (local_1c != (void *)0x0) {
+      free(local_1c);
+      local_1c = (void *)0x0;
+    }
+  }
+  iVar2 = lockdownd_send(param_1,local_20);
+  plist_free(local_20);
+  local_20 = 0;
+  if (iVar2 == 0) {
+    lockdownd_receive(param_1,&local_20);
+    if (local_20 != 0) {
+      iVar2 = FUN_00018ddc(local_20,"StartSession");
+      if (iVar2 == 0) {
+        local_21 = 0;
+        iVar3 = plist_dict_get_item(local_20,"EnableSessionSSL");
+        if ((iVar3 != 0) && (iVar4 = plist_get_node_type(), iVar4 == 0)) {
+          plist_get_bool_val(iVar3,&local_21);
+        }
+        if (param_4 != (uint *)0x0) {
+          *param_4 = (uint)local_21;
+        }
+        iVar3 = plist_dict_get_item(local_20,"SessionID");
+        if ((iVar3 != 0) && (iVar4 = plist_get_node_type(), iVar4 == 3)) {
+          plist_get_string_val(iVar3,param_1 + 2);
+        }
+        if ((char *)param_1[2] != (char *)0x0 && param_3 != (undefined4 *)0x0) {
+          pcVar5 = strdup((char *)param_1[2]);
+          *param_3 = pcVar5;
+        }
+        if (local_21 == 0) {
+          param_1[1] = 0;
+        }
+        else {
+          iVar2 = property_list_service_enable_ssl(*param_1);
+          if (iVar2 + 5U < 6) {
+            iVar2 = *(int *)(&DAT_00024a20 + (iVar2 + 5U) * 4);
+            uVar6 = (uint)(iVar2 == 0);
+          }
+          else {
+            iVar2 = -0x100;
+            uVar6 = 0;
+          }
+          param_1[1] = uVar6;
+        }
+      }
+      plist_free(local_20);
+      return iVar2;
+    }
+    iVar2 = -3;
+  }
+  return iVar2;
+}

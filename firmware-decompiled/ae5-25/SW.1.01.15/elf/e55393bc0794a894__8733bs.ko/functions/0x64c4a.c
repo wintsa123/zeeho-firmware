@@ -1,0 +1,15 @@
+// 功能：功能未能确认。
+// 名称：FUN_00064c4a
+// 地址：0x64c4a
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void FUN_00064c4a(uint *param_1,uint *param_2)
+
+{
+  *param_1 = *param_1 ^ *param_2;
+  param_1[1] = param_1[1] ^ param_2[1];
+  param_1[2] = param_1[2] ^ param_2[2];
+  param_1[3] = param_1[3] ^ param_2[3];
+  return;
+}

@@ -1,0 +1,72 @@
+// 功能：功能未能确认；可见对 QListData::detach 的调用。
+// 名称：FUN_000128b8
+// 地址：0x128b8
+// 组件：libqevdevmouseplugin.so
+// 反编译器：Ghidra 12.2
+
+int FUN_000128b8(int *param_1,QString *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  int iVar4;
+  uint *puVar5;
+  QString *pQVar6;
+  QString *pQVar7;
+  int iVar8;
+  int *piVar9;
+  QString *local_1c;
+
+  iVar4 = *param_1;
+  iVar8 = *(int *)(iVar4 + 0xc);
+  if (0 < iVar8 - *(int *)(iVar4 + 8)) {
+    pQVar6 = (QString *)(iVar4 + 0x10 + (*(int *)(iVar4 + 8) + -1) * 4);
+    piVar9 = param_1;
+    local_1c = param_2;
+    do {
+      pQVar6 = pQVar6 + 4;
+      if ((QString *)(iVar4 + 0x10 + iVar8 * 4) == pQVar6) {
+        return 0;
+      }
+      iVar1 = operator==(pQVar6,param_2);
+    } while (iVar1 == 0);
+    iVar4 = (int)pQVar6 - (*param_1 + 0x10 + *(int *)(*param_1 + 8) * 4);
+    if (iVar4 != -4) {
+      local_1c = *(QString **)param_2;
+      FUN_00012790();
+      puVar5 = (uint *)*param_1;
+      if (1 < *puVar5) {
+        uVar3 = puVar5[2];
+        uVar2 = QListData::detach((int)param_1);
+        iVar8 = *param_1;
+        FUN_000121e4(iVar8 + 0x10 + *(int *)(iVar8 + 8) * 4,iVar8 + 0x10 + *(int *)(iVar8 + 0xc) * 4
+                     ,puVar5 + uVar3 + 4,*(int *)(iVar8 + 8),piVar9);
+        iVar8 = FUN_000127ce(uVar2);
+        if (iVar8 == 0) {
+          FUN_00012200(uVar2);
+        }
+      }
+      iVar8 = *param_1;
+      iVar1 = *(int *)(iVar8 + 0xc);
+      pQVar7 = (QString *)(iVar8 + 0x10 + (*(int *)(iVar8 + 8) + (iVar4 >> 2)) * 4);
+      FUN_000127f8(pQVar7);
+      pQVar6 = pQVar7;
+      while (pQVar7 = pQVar7 + 4, pQVar7 != (QString *)(iVar8 + 0x10 + iVar1 * 4)) {
+        iVar4 = operator==(pQVar7,(QString *)&local_1c);
+        if (iVar4 == 0) {
+          *(undefined4 *)pQVar6 = *(undefined4 *)pQVar7;
+          pQVar6 = pQVar6 + 4;
+        }
+        else {
+          FUN_000127f8(pQVar7);
+        }
+      }
+      iVar4 = (int)pQVar7 - (int)pQVar6 >> 2;
+      *(int *)(*param_1 + 0xc) = *(int *)(*param_1 + 0xc) - iVar4;
+      FUN_000127f8((QString *)&local_1c);
+      return iVar4;
+    }
+  }
+  return 0;
+}

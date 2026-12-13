@@ -1,0 +1,17 @@
+// 功能：功能未能确认。
+// 名称：RtbRemoveHead
+// 地址：0x1c0e0
+// 组件：librtkvnd.so
+// 反编译器：Ghidra 12.2
+
+undefined4 RtbRemoveHead(int param_1,uint param_2)
+
+{
+  if (*(uint *)(param_1 + 0x18) < param_2) {
+    return 0;
+  }
+  *(uint *)(param_1 + 0x18) = *(uint *)(param_1 + 0x18) - param_2;
+  *(uint *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + param_2;
+  *(uint *)(param_1 + 0x1c) = param_2 + *(int *)(param_1 + 0x1c);
+  return 1;
+}

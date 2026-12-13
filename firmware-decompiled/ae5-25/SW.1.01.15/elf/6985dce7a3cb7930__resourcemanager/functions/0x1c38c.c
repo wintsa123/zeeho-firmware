@@ -1,0 +1,125 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 名称：FUN_0001c38c
+// 地址：0x1c38c
+// 组件：resourcemanager
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_0001c38c(undefined4 *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  undefined4 *puVar5;
+  undefined1 auStack_40 [28];
+
+  FUN_0001a154(auStack_40);
+  FUN_00024494(param_1,auStack_40);
+  std::__cxx11::string::_M_dispose();
+  *param_1 = &PTR_FUN_0001b010_1_0003e5d0;
+  FUN_00022384(param_1 + 5,1,0);
+  FUN_00022384(param_1 + 7,1,0);
+  param_1[9] = 0;
+  param_1[10] = 0;
+  param_1[0xb] = 0;
+  param_1[0xc] = 0;
+  puVar4 = param_1 + 9;
+  param_1[0xd] = 0;
+  param_1[0xe] = 0;
+  puVar5 = param_1 + 0xb;
+  param_1[0xf] = 0;
+  param_1[0x10] = 0;
+  puVar3 = param_1 + 0xd;
+  param_1[0x11] = 0;
+  param_1[0x12] = 0;
+  puVar2 = param_1 + 0x11;
+  param_1[0x13] = 0;
+  param_1[0x14] = 0;
+  param_1[0x15] = 0;
+  param_1[0x16] = 0;
+  param_1[0x17] = 0;
+  param_1[0x18] = 0;
+  param_1[0x19] = 0;
+  param_1[0x1a] = 0;
+  param_1[0x1b] = 0;
+  param_1[0x1c] = 0;
+  param_1[0x1d] = 0;
+  param_1[0x1e] = 0;
+  param_1[0x1f] = 0;
+  param_1[0x20] = 0;
+  param_1[0x21] = 0;
+  param_1[0x22] = 0;
+  param_1[0x23] = 0;
+  param_1[0x24] = 0;
+  param_1[0x25] = 0;
+  param_1[0x26] = 0;
+  param_1[0x27] = 0;
+  param_1[0x28] = 0;
+  param_1[0x29] = 0;
+  param_1[0x2a] = 0;
+  param_1[0x2b] = 0;
+  param_1[0x2c] = 0;
+  param_1[0x2d] = 0;
+  param_1[0x2e] = 0;
+  param_1[0x2f] = param_3;
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c2c_1_0003e470;
+  puVar1[1] = param_1;
+  FUN_0001bf98(puVar4,puVar1);
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c2e_1_0003e490;
+  puVar1[1] = param_1;
+  FUN_0001bff4(puVar5,puVar1);
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c30_1_0003e4b0;
+  puVar1[1] = param_1;
+  FUN_0001c050(puVar3,puVar1);
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c32_1_0003e4d0;
+  puVar1[1] = param_1;
+  FUN_0001c0ac(param_1 + 0xf,puVar1);
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c34_1_0003e4f0;
+  puVar1[1] = param_1;
+  FUN_0001c108(puVar2,puVar1);
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c36_1_0003e510;
+  puVar1[1] = param_1;
+  FUN_0001c164(param_1 + 0x13,puVar1);
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c38_1_0003e530;
+  puVar1[1] = param_1;
+  FUN_0001c1c0(param_1 + 0x15,puVar1);
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c3a_1_0003e550;
+  puVar1[1] = param_1;
+  FUN_0001c21c(param_1 + 0x17,puVar1);
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c3c_1_0003e570;
+  puVar1[1] = param_1;
+  FUN_0001c278(param_1 + 0x1b,puVar1);
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c3e_1_0003e590;
+  puVar1[1] = param_1;
+  FUN_0001c2d4(param_1 + 0x1d,puVar1);
+  puVar1 = operator_new(8);
+  *puVar1 = &PTR_LAB_00019c40_1_0003e5b0;
+  puVar1[1] = param_1;
+  FUN_0001c330(param_1 + 0x19,puVar1);
+  FUN_000245b0(param_1,puVar4);
+  FUN_00024630(param_1,puVar5,puVar4);
+  FUN_00024630(param_1,puVar3,puVar4);
+  FUN_00024630(param_1,param_1 + 0xf,puVar3);
+  FUN_00024630(param_1,puVar2,puVar3);
+  FUN_00024630(param_1,param_1 + 0x13,puVar3);
+  FUN_00024630(param_1,param_1 + 0x15,puVar3);
+  FUN_00024630(param_1,param_1 + 0x17,puVar2);
+  FUN_00024630(param_1,param_1 + 0x1b,puVar2);
+  FUN_00024630(param_1,param_1 + 0x1d,puVar2);
+  FUN_00024630(param_1,param_1 + 0x19,puVar2);
+  FUN_00022c0c(param_1,puVar5);
+  FUN_00021e70(param_1 + 5);
+  FUN_00021e70(param_1 + 7);
+  return param_1;
+}

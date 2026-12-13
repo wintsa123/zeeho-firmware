@@ -1,0 +1,66 @@
+// 功能：功能未能确认；可见对 lseek、__errno_location 的调用。
+// 名称：FUN_00013600
+// 地址：0x13600
+// 组件：nanddump
+// 反编译器：Ghidra 12.2
+
+int FUN_00013600(int *param_1,int param_2,int param_3,int param_4,int param_5,int param_6)
+
+{
+  __off_t _Var1;
+  ssize_t sVar2;
+  int *piVar3;
+  char *param5;
+  int iVar4;
+  FILE *param0;
+  int __errnum;
+
+  if ((param_3 < param_1[0x38] && -1 < param_3) ||
+     (iVar4 = FUN_0001235c(*param_1,param_1[0x38]), iVar4 == 0)) {
+    if (param_4 < 0) {
+      iVar4 = param_1[0x39];
+    }
+    else {
+      iVar4 = param_1[0x39];
+      if (param_4 + param_6 <= iVar4) {
+        iVar4 = param_3 * iVar4 + param_4;
+        _Var1 = lseek(param_2,iVar4,0);
+        if (_Var1 != iVar4) {
+          piVar3 = __errno_location();
+          __errnum = *piVar3;
+          fprintf(stderr,"%s: error!: cannot seek mtd%d to offset %lld\n","libmtd",*param_1,
+                  (longlong)iVar4);
+          param0 = stderr;
+          param5 = strerror(__errnum);
+LAB_000136a8:
+          fprintf(param0,"%*serror %d (%s)\n",8,"",__errnum,param5);
+          return -1;
+        }
+        if (0 < param_6) {
+          iVar4 = 0;
+          do {
+            sVar2 = read(param_2,(void *)(param_5 + iVar4),param_6 - iVar4);
+            if (sVar2 < 0) {
+              piVar3 = __errno_location();
+              __errnum = *piVar3;
+              fprintf(stderr,
+                      "%s: error!: cannot read %d bytes from mtd%d (eraseblock %d, offset %d)\n",
+                      "libmtd",param_6 - iVar4,*param_1,param_3,iVar4 + param_4);
+              param0 = stderr;
+              param5 = strerror(__errnum);
+              goto LAB_000136a8;
+            }
+            iVar4 = iVar4 + sVar2;
+          } while (iVar4 < param_6);
+        }
+        return 0;
+      }
+    }
+    fprintf(stderr,"%s: error!: bad offset %d or length %d, mtd%d eraseblock size is %d\n","libmtd",
+            param_4,param_6,*param_1,iVar4);
+    piVar3 = __errno_location();
+    iVar4 = -1;
+    *piVar3 = 0x16;
+  }
+  return iVar4;
+}

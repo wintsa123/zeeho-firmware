@@ -1,0 +1,17 @@
+// 功能：功能未能确认。
+// 名称：png_get_valid
+// 地址：0x42057fd4
+// 组件：libpng16.so.16.37.0
+// 反编译器：Ghidra 12.2
+
+uint png_get_valid(int param_1,int param_2,uint param_3)
+
+{
+  uint uVar1;
+
+  uVar1 = 0;
+  if (param_1 != 0 && param_2 != 0) {
+    uVar1 = *(uint *)(param_2 + 8) & param_3;
+  }
+  return uVar1;
+}

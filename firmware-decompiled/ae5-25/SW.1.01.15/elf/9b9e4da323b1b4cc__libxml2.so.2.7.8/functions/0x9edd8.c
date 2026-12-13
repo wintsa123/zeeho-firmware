@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 xmlListFront、xmlLinkGetData 的调用。
+// 名称：xmlTextWriterEndDTDElement
+// 地址：0x9edd8
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+int xmlTextWriterEndDTDElement
+              (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 extraout_r2;
+  undefined4 extraout_r2_00;
+  uint uVar2;
+  int iVar3;
+
+  if ((((param_1 == (undefined4 *)0x0) || (iVar3 = xmlListFront(param_1[1]), iVar3 == 0)) ||
+      (iVar3 = xmlLinkGetData(), iVar3 == 0)) ||
+     ((uVar2 = *(int *)(iVar3 + 4) - 9, 1 < uVar2 ||
+      (iVar3 = xmlOutputBufferWriteString(*param_1,&DAT_000b10a2,extraout_r2,uVar2,param_4),
+      iVar3 < 0)))) {
+LAB_0009edde:
+    iVar3 = -1;
+  }
+  else {
+    if (param_1[4] != 0) {
+      iVar1 = xmlOutputBufferWriteString(*param_1,"\n",extraout_r2_00,param_1[4],param_4);
+      if (iVar1 < 0) goto LAB_0009edde;
+      iVar3 = iVar3 + iVar1;
+    }
+    xmlListPopFront(param_1[1]);
+  }
+  return iVar3;
+}

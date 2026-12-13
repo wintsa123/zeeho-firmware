@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 nla_len、nla_data 的调用。
+// 名称：nla_get_s64
+// 地址：0x179a8
+// 组件：libnl-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+undefined8 nla_get_s64(int param_1)
+
+{
+  uint uVar1;
+  undefined8 *puVar2;
+
+  if ((param_1 == 0) || (uVar1 = nla_len(), uVar1 < 8)) {
+    return 0;
+  }
+  puVar2 = (undefined8 *)nla_data(param_1);
+  return *puVar2;
+}

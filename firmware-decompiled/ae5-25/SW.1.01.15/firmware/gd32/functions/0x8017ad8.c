@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见将 8 写入 param_3 偏移 1 处的操作。
+// 名称：FUN_08017ad8
+// 地址：0x8017ad8
+// 组件：GD32_APP
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined1 FUN_08017ad8(undefined2 *param_1,int param_2,int *param_3)
+
+{
+  int *piVar1;
+  undefined1 uVar2;
+  uint uVar3;
+
+  piVar1 = _DAT_20000bb0;
+  if (*(char *)(param_1 + 9) == '\x01') {
+    uVar3 = (uint)*(ushort *)(param_3 + 1);
+    if (uVar3 < 8) {
+      do {
+        *(undefined1 *)(*param_3 + uVar3) = *(undefined1 *)(*piVar1 + 0x10);
+        uVar3 = uVar3 + 1;
+      } while (uVar3 != 8);
+    }
+    *(undefined2 *)(param_3 + 1) = 8;
+  }
+  *(uint *)(param_2 + 0xc) = (uint)(ushort)param_1[4];
+  *(undefined1 *)(param_2 + 0xb) = 1;
+  uVar2 = FUN_0802f11c(*param_1);
+  return uVar2;
+}

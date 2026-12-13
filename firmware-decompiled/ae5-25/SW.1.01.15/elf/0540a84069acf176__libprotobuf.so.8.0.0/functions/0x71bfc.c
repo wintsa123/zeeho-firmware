@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：IsInitialized
+// 地址：0x71bfc
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::MethodDescriptorProto::IsInitialized() const */
+
+undefined4 __thiscall
+google::protobuf::MethodDescriptorProto::IsInitialized(MethodDescriptorProto *this)
+
+{
+  undefined4 uVar1;
+
+  if (-1 < *(int *)(this + 0x1c) << 0x1c) {
+    return 1;
+  }
+  if (*(int **)(this + 0x14) == (int *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x00071c20. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar1 = (**(code **)(**(int **)(default_instance_ + 0x14) + 0x14))();
+    return uVar1;
+  }
+                    /* WARNING: Could not recover jumptable at 0x00071c0e. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar1 = (**(code **)(**(int **)(this + 0x14) + 0x14))();
+  return uVar1;
+}

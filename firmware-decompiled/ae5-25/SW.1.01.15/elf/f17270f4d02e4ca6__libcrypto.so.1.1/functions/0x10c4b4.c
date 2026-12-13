@@ -1,0 +1,17 @@
+// 功能：功能未能确认。
+// 名称：EVP_MD_CTX_md
+// 地址：0x10c4b4
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+EVP_MD * EVP_MD_CTX_md(EVP_MD_CTX *ctx)
+
+{
+  EVP_MD *pEVar1;
+
+  pEVar1 = (EVP_MD *)0x0;
+  if (ctx != (EVP_MD_CTX *)0x0) {
+    pEVar1 = ctx->digest;
+  }
+  return pEVar1;
+}

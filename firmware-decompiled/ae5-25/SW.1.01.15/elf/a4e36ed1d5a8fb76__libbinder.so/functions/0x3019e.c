@@ -1,0 +1,20 @@
+// 功能：析构 sp 对象。
+// 名称：~sp
+// 地址：0x3019e
+// 组件：libbinder.so
+// 反编译器：Ghidra 12.2
+
+/* android::sp<android::HeapCache>::~sp() */
+
+sp<android::HeapCache> * __thiscall
+android::sp<android::HeapCache>::~sp(sp<android::HeapCache> *this)
+
+{
+  int *piVar1;
+
+  piVar1 = *(int **)this;
+  if (piVar1 != (int *)0x0) {
+    android::RefBase::decStrong((void *)(*(int *)(*piVar1 + -0xc) + (int)piVar1));
+  }
+  return this;
+}

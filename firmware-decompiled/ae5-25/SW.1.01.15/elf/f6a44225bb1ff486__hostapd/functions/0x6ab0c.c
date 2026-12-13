@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 strstr、atoi 的调用。
+// 名称：FUN_0006ab0c
+// 地址：0x6ab0c
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0006ab0c(undefined4 *param_1,char *param_2)
+
+{
+  char *pcVar1;
+  int iVar2;
+  int iVar3;
+
+  pcVar1 = strstr(param_2," own=");
+  if (pcVar1 != (char *)0x0) {
+    iVar2 = atoi(pcVar1 + 5);
+    iVar2 = FUN_0005fa80(*(undefined4 *)(*(int *)*param_1 + 0x44),iVar2);
+    if ((iVar2 != 0) && (pcVar1 = strstr(param_2," uri="), pcVar1 != (char *)0x0)) {
+      iVar3 = FUN_0005f8d6(*(undefined4 *)(*(int *)*param_1 + 0x44),pcVar1 + 5);
+      if (iVar3 == 0) {
+        pcVar1 = "DPP: Failed to parse URI from NFC Handover Select";
+      }
+      else {
+        if (*(int *)(iVar3 + 0xf0) == *(int *)(iVar2 + 0xf0)) {
+          return *(undefined4 *)(iVar3 + 8);
+        }
+        pcVar1 = "DPP: Peer (NFC Handover Selector) used different curve";
+      }
+      FUN_000337a0(3,pcVar1);
+    }
+  }
+  return 0xffffffff;
+}

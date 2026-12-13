@@ -1,0 +1,1172 @@
+[
+  {
+    "address": "0x26008",
+    "name": "cursor",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::cursor",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2600c",
+    "name": "~QPlatformFontDatabase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::~QPlatformFontDatabase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26010",
+    "name": "toLocal8Bit_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::toLocal8Bit_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26014",
+    "name": "possibleKeys",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::possibleKeys",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26018",
+    "name": "createPlatformTheme",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::createPlatformTheme",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2601c",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26020",
+    "name": "eventFilter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::eventFilter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26024",
+    "name": "childEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::childEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26028",
+    "name": "virtualSiblings",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::virtualSiblings",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2602c",
+    "name": "createPlatformSharedGraphicsCache",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::createPlatformSharedGraphicsCache",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26030",
+    "name": "nativeOrientation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::nativeOrientation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26034",
+    "name": "topLevelAt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::topLevelAt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26038",
+    "name": "createPlatformPixmap",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::createPlatformPixmap",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2603c",
+    "name": "standardSizes",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::standardSizes",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26040",
+    "name": "scroll",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformBackingStore::scroll",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26044",
+    "name": "endPaint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformBackingStore::endPaint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26048",
+    "name": "initialize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::initialize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2604c",
+    "name": "primaryScreen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QGuiApplication::primaryScreen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26050",
+    "name": "physicalSize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::physicalSize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26054",
+    "name": "qEnvironmentVariableIsSet",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qEnvironmentVariableIsSet",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26058",
+    "name": "arg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::arg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2605c",
+    "name": "logicalDpi",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::logicalDpi",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26060",
+    "name": "dynamicMetaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObjectData::dynamicMetaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26064",
+    "name": "~QImage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QImage::~QImage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26068",
+    "name": "disconnectNotify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::disconnectNotify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26070",
+    "name": "windowSystemEventsQueued",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWindowSystemInterface::windowSystemEventsQueued",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26074",
+    "name": "registerTimer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::registerTimer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26078",
+    "name": "orientation",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::orientation",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2607c",
+    "name": "detach",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26080",
+    "name": "resolveFontFamilyAlias",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::resolveFontFamilyAlias",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26084",
+    "name": "themeNames",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::themeNames",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2608c",
+    "name": "fontDir",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::fontDir",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26090",
+    "name": "createImagePaintEngine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::createImagePaintEngine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26094",
+    "name": "fromAscii_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromAscii_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26098",
+    "name": "styleHint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::styleHint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2609c",
+    "name": "populateFamily",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::populateFamily",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260a0",
+    "name": "debug",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::debug",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260a4",
+    "name": "fontsAlwaysScalable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::fontsAlwaysScalable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260a8",
+    "name": "customEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::customEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260ac",
+    "name": "setOrientationUpdateMask",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::setOrientationUpdateMask",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260b0",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260b4",
+    "name": "__aeabi_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260bc",
+    "name": "accessibility",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::accessibility",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260c0",
+    "name": "fontDatabase",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::fontDatabase",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260c4",
+    "name": "QPlatformBackingStore",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformBackingStore::QPlatformBackingStore",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260c8",
+    "name": "~QPlatformScreen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::~QPlatformScreen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260cc",
+    "name": "timerEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::timerEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260d0",
+    "name": "deallocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::deallocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260d4",
+    "name": "save",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QImage::save",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260d8",
+    "name": "~QTextStream",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::~QTextStream",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260dc",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260e0",
+    "name": "nativeInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::nativeInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260e8",
+    "name": "createPlatformOffscreenSurface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::createPlatformOffscreenSurface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260ec",
+    "name": "~QPlatformBackingStore",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformBackingStore::~QPlatformBackingStore",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260f0",
+    "name": "handle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QScreen::handle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260f4",
+    "name": "unregisterTimers",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::unregisterTimers",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260f8",
+    "name": "pageFlipper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::pageFlipper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x260fc",
+    "name": "drag",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::drag",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26100",
+    "name": "QPlatformIntegrationPlugin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegrationPlugin::QPlatformIntegrationPlugin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26104",
+    "name": "queryKeyboardModifiers",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::queryKeyboardModifiers",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26108",
+    "name": "processEvents",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::processEvents",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2610c",
+    "name": "chop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::chop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26110",
+    "name": "registerSocketNotifier",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::registerSocketNotifier",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26114",
+    "name": "size",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QImage::size",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26118",
+    "name": "qt_message_output",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qt_message_output",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2611c",
+    "name": "addApplicationFont",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::addApplicationFont",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26120",
+    "name": "invalidate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::invalidate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26124",
+    "name": "sendWindowSystemEvents",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QWindowSystemInterface::sendWindowSystemEvents",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26128",
+    "name": "requestActivateWindow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformWindow::requestActivateWindow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2612c",
+    "name": "closingDown",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractEventDispatcher::closingDown",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26134",
+    "name": "grabWindow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::grabWindow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26138",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2613c",
+    "name": "hasCapability",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::hasCapability",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26140",
+    "name": "sync",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::sync",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26144",
+    "name": "refreshRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::refreshRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26148",
+    "name": "sendPostedEvents",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QCoreApplication::sendPostedEvents",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2614c",
+    "name": "QEventDispatcherUNIX",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::QEventDispatcherUNIX",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26150",
+    "name": "~QPlatformIntegrationPlugin",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegrationPlugin::~QPlatformIntegrationPlugin",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26154",
+    "name": "fontEngineMulti",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::fontEngineMulti",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26158",
+    "name": "wakeUp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::wakeUp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2615c",
+    "name": "unregisterSocketNotifier",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::unregisterSocketNotifier",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26160",
+    "name": "__cxa_guard_acquire",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26164",
+    "name": "services",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::services",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26168",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2616c",
+    "name": "beginPaint",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformBackingStore::beginPaint",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26170",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26174",
+    "name": "dispose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::dispose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26178",
+    "name": "select",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::select",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2617c",
+    "name": "isPrivateFontFamily",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::isPrivateFontFamily",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26180",
+    "name": "defaultWindowState",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::defaultWindowState",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26188",
+    "name": "endsWith",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::endsWith",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2618c",
+    "name": "QImage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QImage::QImage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26198",
+    "name": "fromUtf8_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromUtf8_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2619c",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261a0",
+    "name": "__cxa_guard_release",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261a4",
+    "name": "~QEventDispatcherUNIX",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::~QEventDispatcherUNIX",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261a8",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261ac",
+    "name": "qgetenv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qgetenv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261b0",
+    "name": "QPlatformWindow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformWindow::QPlatformWindow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261b4",
+    "name": "createPlatformSessionManager",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::createPlatformSessionManager",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261b8",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegrationPlugin::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261bc",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegrationPlugin::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261c0",
+    "name": "operator<<",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QTextStream::operator<<",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261c4",
+    "name": "qGlobalPostedEventsCount",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qGlobalPostedEventsCount",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261c8",
+    "name": "QImage",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QImage::QImage",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261d0",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261d4",
+    "name": "defaultFont",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::defaultFont",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261d8",
+    "name": "devicePixelRatio",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::devicePixelRatio",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261dc",
+    "name": "inputContext",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::inputContext",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261e0",
+    "name": "remainingTime",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::remainingTime",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261e4",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261e8",
+    "name": "compare",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::compare",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261ec",
+    "name": "startingUp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAbstractEventDispatcher::startingUp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261f0",
+    "name": "fallbacksForFamily",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::fallbacksForFamily",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261f4",
+    "name": "connectNotify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::connectNotify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261f8",
+    "name": "screenAdded",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegration::screenAdded",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x261fc",
+    "name": "interrupt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::interrupt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26200",
+    "name": "event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26204",
+    "name": "fontEngine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::fontEngine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26208",
+    "name": "toInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::toInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2620c",
+    "name": "fontEngine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::fontEngine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26210",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26214",
+    "name": "releaseHandle",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformFontDatabase::releaseHandle",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26218",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2621c",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26220",
+    "name": "unregisterTimer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::unregisterTimer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26224",
+    "name": "registeredTimers",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QEventDispatcherUNIX::registeredTimers",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2622c",
+    "name": "QPlatformScreen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformScreen::QPlatformScreen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26230",
+    "name": "getAndRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x26234",
+    "name": "create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QPlatformIntegrationPlugin::create",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

@@ -1,0 +1,33 @@
+// 功能：功能未能确认；通过 param_1 + 0x38 处的函数指针间接调用。
+// 名称：FUN_0002edf8
+// 地址：0x2edf8
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+void FUN_0002edf8(int param_1,int *param_2,int *param_3)
+
+{
+  int *piVar1;
+  int *piVar2;
+
+  piVar2 = (int *)*param_2;
+  if ((int *)*param_2 == param_3) {
+    *param_2 = *param_3;
+  }
+  else {
+    do {
+      piVar1 = piVar2;
+      piVar2 = (int *)*piVar1;
+    } while (piVar2 != param_3);
+    *piVar1 = *param_3;
+  }
+  *(int *)(param_1 + 0x1c) = *(int *)(param_1 + 0x1c) + -1;
+  if (*(code **)(param_1 + 0x38) != (code *)0x0) {
+    (**(code **)(param_1 + 0x38))(param_3[1]);
+  }
+  if (*(code **)(param_1 + 0x3c) != (code *)0x0) {
+    (**(code **)(param_1 + 0x3c))(param_3[2]);
+  }
+  FUN_00030758(*(undefined4 *)(param_1 + 0x40),param_3);
+  return;
+}

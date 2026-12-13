@@ -1,0 +1,28 @@
+// 功能：功能未能确认；检查条件 param_2 == 6。
+// 名称：FUN_00097a76
+// 地址：0x97a76
+// 组件：busybox
+// 反编译器：Ghidra 12.2
+
+int FUN_00097a76(undefined4 param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+
+  if (param_2 == 6) {
+    iVar1 = 0x10000;
+  }
+  else if (param_2 == 0x11) {
+    iVar1 = 0x2260;
+  }
+  else {
+    iVar1 = 9000;
+  }
+  if (param_3 == 0) {
+    return iVar1;
+  }
+  if (0x3ffff < param_3) {
+    param_3 = 0x40000;
+  }
+  return param_3;
+}

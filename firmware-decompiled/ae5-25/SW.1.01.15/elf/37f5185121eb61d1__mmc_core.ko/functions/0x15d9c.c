@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 __pm_runtime_disable、__pm_runtime_set_status 的调用。
+// 名称：mmc_sd_suspend
+// 地址：0x15d9c
+// 组件：mmc_core.ko
+// 反编译器：Ghidra 12.2
+
+int mmc_sd_suspend(int param_1)
+
+{
+  int iVar1;
+
+  iVar1 = FUN_00015d0c();
+  if (iVar1 == 0) {
+    __pm_runtime_disable(*(int *)(param_1 + 0x1dc) + 8,1);
+    __pm_runtime_set_status(*(int *)(param_1 + 0x1dc) + 8,2);
+    return 0;
+  }
+  return iVar1;
+}

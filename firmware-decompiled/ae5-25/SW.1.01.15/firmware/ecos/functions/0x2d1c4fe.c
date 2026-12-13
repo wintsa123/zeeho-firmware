@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 setgie、dsb 的调用。
+// 名称：FUN_ram_02d1c4fe
+// 地址：0x2d1c4fe
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d1c4fe(void)
+
+{
+  int iVar1;
+  int unaff_gp;
+
+  iVar1 = FUN_ram_02e6dc20();
+  *(int *)(unaff_gp + -0x20e10) = iVar1;
+  if (iVar1 == 0) {
+    FUN_ram_02e6869e("uninit ua base!\n");
+    return 0;
+  }
+  FUN_ram_02e6869e("\n!!! Limitation Warning: Buffered UART may drop log !!!\n\n");
+  setgie(0);
+  dsb();
+  if (*(int *)(unaff_gp + -0x1ac0c) != 1) {
+    *(undefined4 *)(unaff_gp + -0x1ac0c) = 1;
+    iVar1 = DAT_ram_02d108c4;
+    *(undefined4 *)(unaff_gp + -0x1ac14) = *(undefined4 *)(DAT_ram_02d108c4 + 0xc);
+    *(code **)(iVar1 + 0xc) = FUN_ram_02d1c3b6;
+  }
+  dsb();
+  return 1;
+}

@@ -1,0 +1,12 @@
+// 功能：功能未能确认；函数体调用了 FUN_0009d99a。
+// 名称：FUN_0009f40c
+// 地址：0x9f40c
+// 组件：busybox
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0009f40c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  FUN_0009d99a(param_1 + 8,param_2,0x80,param_4,param_4);
+  return 0;
+}

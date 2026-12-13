@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 AppendPartialToString 的调用。
+// 名称：SerializePartialToString
+// 地址：0x5a6c8
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::MessageLite::SerializePartialToString(std::__cxx11::string*) const */
+
+void __thiscall
+google::protobuf::MessageLite::SerializePartialToString(MessageLite *this,string *param_1)
+
+{
+  *(undefined4 *)(param_1 + 4) = 0;
+  **(undefined1 **)param_1 = 0;
+  AppendPartialToString(this,param_1);
+  return;
+}

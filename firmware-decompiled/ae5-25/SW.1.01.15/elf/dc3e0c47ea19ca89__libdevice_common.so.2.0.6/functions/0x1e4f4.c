@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 sp 的调用。
+// 名称：do_destroy
+// 地址：0x1e4f4
+// 组件：libdevice_common.so.2.0.6
+// 反编译器：Ghidra 12.2
+
+/* android::SortedVector<android::key_value_pair_t<unsigned int,
+   android::sp<device::DeviceManagerNotifierWapper> > >::do_destroy(void*, unsigned int) const */
+
+SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>
+* __thiscall
+android::
+SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>
+::do_destroy(SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>
+             *this,void *param_1,uint param_2)
+
+{
+  sp<device::DeviceManagerNotifierWapper> *this_00;
+  bool bVar1;
+
+  while (bVar1 = param_2 != 0, param_2 = param_2 - 1, bVar1) {
+    this_00 = (sp<device::DeviceManagerNotifierWapper> *)((int)param_1 + 4);
+    param_1 = (void *)((int)param_1 + 8);
+    this = (SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>
+            *)sp<device::DeviceManagerNotifierWapper>::~sp(this_00);
+  }
+  return this;
+}

@@ -1,0 +1,20 @@
+// 功能：构造 moneypunct 对象。
+// 名称：moneypunct
+// 地址：0x248c28
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::moneypunct<wchar_t, true>::moneypunct(__locale_struct*, char const*, unsigned int)
+    */
+
+moneypunct<wchar_t,true> * __thiscall
+std::__cxx11::moneypunct<wchar_t,true>::moneypunct
+          (moneypunct<wchar_t,true> *this,__locale_struct *param_1,char *param_2,uint param_3)
+
+{
+  *(uint *)(this + 4) = (uint)(param_3 != 0);
+  *(undefined4 *)(this + 8) = 0;
+  *(undefined ***)this = &PTR__moneypunct_003267c0;
+  _M_initialize_moneypunct((__locale_struct *)this,(char *)param_1);
+  return this;
+}

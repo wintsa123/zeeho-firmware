@@ -1,0 +1,15 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
+// 名称：count
+// 地址：0xbe2da
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+/* std::chrono::duration<long long, std::ratio<1ll, 1ll> >::count() const */
+
+undefined8 __thiscall
+std::chrono::duration<long_long,std::ratio<1ll,1ll>>::count
+          (duration<long_long,std::ratio<1ll,1ll>> *this)
+
+{
+  return *(undefined8 *)this;
+}

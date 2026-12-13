@@ -1,0 +1,80 @@
+// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 名称：putc
+// 地址：0x41dbdd38
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+int putc(int __c,_IO_FILE *__fp)
+
+{
+  int *piVar1;
+  char *pcVar2;
+  int iVar3;
+  uint uVar4;
+  bool bVar5;
+  undefined4 in_cr0;
+  undefined4 in_cr13;
+
+  if (__fp->_flags2 << 0x18 < 0) {
+    if (-1 < __fp->_flags << 0x10) {
+      piVar1 = __fp->_lock;
+      iVar3 = coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+      if (piVar1[2] != iVar3 + -0x4c0) {
+        do {
+          ExclusiveAccess(piVar1);
+          bVar5 = *piVar1 == 0;
+          if (!bVar5) goto LAB_41dbdd70;
+          bVar5 = (bool)hasExclusiveAccess(piVar1);
+        } while (!bVar5);
+        *piVar1 = 1;
+        DataMemoryBarrier(0x1b);
+        bVar5 = true;
+LAB_41dbdd70:
+        if (!bVar5) {
+          FUN_41dc3328();
+        }
+        piVar1 = __fp->_lock;
+        piVar1[2] = iVar3 + -0x4c0;
+      }
+      piVar1[1] = piVar1[1] + 1;
+    }
+    pcVar2 = __fp->_IO_write_ptr;
+    if (pcVar2 < __fp->_IO_write_end) {
+      uVar4 = __c & 0xff;
+      __fp->_IO_write_ptr = pcVar2 + 1;
+      *pcVar2 = (char)__c;
+    }
+    else {
+      uVar4 = __overflow(__fp,__c & 0xff);
+    }
+    if (-1 < __fp->_flags << 0x10) {
+      piVar1 = __fp->_lock;
+      iVar3 = piVar1[1];
+      piVar1[1] = iVar3 + -1;
+      if (iVar3 + -1 == 0) {
+        piVar1[2] = 0;
+        DataMemoryBarrier(0x1b);
+        do {
+          ExclusiveAccess(piVar1);
+          iVar3 = *piVar1;
+          bVar5 = (bool)hasExclusiveAccess(piVar1);
+        } while (!bVar5);
+        *piVar1 = 0;
+        if (1 < iVar3) {
+          FUN_41d88d10(piVar1,0x81,1);
+        }
+      }
+    }
+  }
+  else {
+    pcVar2 = __fp->_IO_write_ptr;
+    if (__fp->_IO_write_end <= pcVar2) {
+      iVar3 = __overflow(__fp,__c & 0xff);
+      return iVar3;
+    }
+    uVar4 = __c & 0xff;
+    __fp->_IO_write_ptr = pcVar2 + 1;
+    *pcVar2 = (char)__c;
+  }
+  return uVar4;
+}

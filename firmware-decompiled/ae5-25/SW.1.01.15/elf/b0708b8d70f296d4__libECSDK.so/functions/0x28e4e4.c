@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 4 处的操作。
+// 名称：FUN_0028e4e4
+// 地址：0x28e4e4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int FUN_0028e4e4(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar2 = *(int *)(param_1 + 0x14);
+  if (iVar2 < *(int *)(param_1 + 0x18)) {
+    iVar4 = *(int *)(param_1 + 0x10);
+    iVar3 = iVar4 + iVar2 * 0x10;
+    *(undefined4 *)(iVar3 + 4) = 0;
+    *(int *)(param_1 + 0x14) = iVar2 + 1;
+    *(undefined4 *)(iVar4 + iVar2 * 0x10) = 0x41;
+    uVar1 = FUN_0028e488(param_1 + 0xc);
+    *(undefined4 *)(iVar3 + 8) = uVar1;
+  }
+  else {
+    iVar3 = 0;
+  }
+  return iVar3;
+}

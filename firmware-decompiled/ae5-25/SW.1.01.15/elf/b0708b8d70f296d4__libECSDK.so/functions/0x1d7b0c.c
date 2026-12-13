@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_new、ERR_put_error 的调用。
+// 名称：i2d_DSA_PUBKEY
+// 地址：0x1d7b0c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int i2d_DSA_PUBKEY(DSA *a,uchar **pp)
+
+{
+  EVP_PKEY *pkey;
+  int iVar1;
+
+  iVar1 = 0;
+  if (a != (DSA *)0x0) {
+    pkey = EVP_PKEY_new();
+    if (pkey == (EVP_PKEY *)0x0) {
+      ERR_put_error(0xd,0xa1,0x41,"x_pubkey.c",0x126);
+      return 0;
+    }
+    EVP_PKEY_set1_DSA(pkey,a);
+    iVar1 = i2d_PUBKEY(pkey,pp);
+    EVP_PKEY_free(pkey);
+  }
+  return iVar1;
+}

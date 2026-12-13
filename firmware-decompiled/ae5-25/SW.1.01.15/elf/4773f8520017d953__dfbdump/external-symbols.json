@@ -1,0 +1,371 @@
+[
+  {
+    "address": "0x25000",
+    "name": "_mcleanup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_mcleanup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2500c",
+    "name": "direct_thread_sleep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_thread_sleep",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25010",
+    "name": "malloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::malloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25014",
+    "name": "fusion_ref_down",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fusion_ref_down",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25018",
+    "name": "fputs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fputs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2501c",
+    "name": "dfb_layer_get_level",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_layer_get_level",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25020",
+    "name": "fflush",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fflush",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25024",
+    "name": "dfb_surface_pool_enumerate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_surface_pool_enumerate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25028",
+    "name": "printf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::printf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2502c",
+    "name": "dfb_core_enum_layer_contexts",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_core_enum_layer_contexts",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25030",
+    "name": "setvbuf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::setvbuf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25034",
+    "name": "direct_clock_get_millis",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::direct_clock_get_millis",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25038",
+    "name": "dfb_layer_id",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_layer_id",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2503c",
+    "name": "__libc_start_main",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__libc_start_main",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25040",
+    "name": "dfb_layer_region_get_surface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_layer_region_get_surface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25044",
+    "name": "__monstartup",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__monstartup",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25048",
+    "name": "fprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2504c",
+    "name": "abort",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::abort",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25050",
+    "name": "dfb_layers_enumerate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_layers_enumerate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25054",
+    "name": "dfb_surface_pools_enumerate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_surface_pools_enumerate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25058",
+    "name": "putchar",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::putchar",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2505c",
+    "name": "dfb_windowstack_unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_windowstack_unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25060",
+    "name": "__cxa_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25064",
+    "name": "DirectFBCreate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DirectFBCreate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25068",
+    "name": "putc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::putc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2506c",
+    "name": "dfb_surface_dump_buffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_surface_dump_buffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25070",
+    "name": "CoreLayer_GetPrimaryContext",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::CoreLayer_GetPrimaryContext",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25074",
+    "name": "dfb_layer_context_windowstack",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_layer_context_windowstack",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25078",
+    "name": "raise",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::raise",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2507c",
+    "name": "dfb_wm_enum_windows",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_wm_enum_windows",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25080",
+    "name": "dfb_core_enum_surfaces",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_core_enum_surfaces",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25084",
+    "name": "fputc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fputc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25088",
+    "name": "DirectFBError",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DirectFBError",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2508c",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25090",
+    "name": "dfb_windowstack_lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_windowstack_lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25094",
+    "name": "dfb_layer_context_get_primary_region",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::dfb_layer_context_get_primary_region",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x25098",
+    "name": "fusion_ref_stat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::fusion_ref_stat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2509c",
+    "name": "snprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::snprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x250a0",
+    "name": "puts",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::puts",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x250a4",
+    "name": "__gnu_mcount_nc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gnu_mcount_nc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x250a8",
+    "name": "DirectFBInit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::DirectFBInit",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

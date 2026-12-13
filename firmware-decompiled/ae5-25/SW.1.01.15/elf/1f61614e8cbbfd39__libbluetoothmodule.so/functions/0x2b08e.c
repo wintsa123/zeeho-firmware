@@ -1,0 +1,17 @@
+// 功能：功能未能确认。
+// 名称：Construct
+// 地址：0x2b08e
+// 组件：libbluetoothmodule.so
+// 反编译器：Ghidra 12.2
+
+/* QtMetaTypePrivate::QMetaTypeFunctionHelper<BtProfileType, true>::Construct(void*, void const*) */
+
+void QtMetaTypePrivate::QMetaTypeFunctionHelper<BtProfileType,true>::Construct
+               (void *param_1,void *param_2)
+
+{
+  if (param_2 != (void *)0x0) {
+    *(undefined4 *)param_1 = *(undefined4 *)param_2;
+  }
+  return;
+}

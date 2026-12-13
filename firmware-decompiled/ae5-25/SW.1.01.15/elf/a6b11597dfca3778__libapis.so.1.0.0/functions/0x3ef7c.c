@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 scaleDown10ToUp 的调用。
+// 名称：speedTurn
+// 地址：0x3ef7c
+// 组件：libapis.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+/* swap::speedTurn(int, int) */
+
+int swap::speedTurn(int param_1,int param_2)
+
+{
+  int iVar1;
+
+  if (param_1 < 4) {
+    iVar1 = 0;
+  }
+  else if (param_1 < 0x15f) {
+    iVar1 = param_1 + param_1 / 10;
+  }
+  else if (param_1 < 0x579) {
+    iVar1 = param_1 + 0x28;
+  }
+  else if (param_1 < 0x709) {
+    iVar1 = param_1 + 0x3c;
+  }
+  else if (param_1 < 0xb4b) {
+    iVar1 = param_1 + 100;
+  }
+  else {
+    iVar1 = 3000;
+  }
+  if (param_2 == 0) {
+    iVar1 = scaleDown10ToUp(iVar1);
+    if (0x12a < iVar1) {
+      iVar1 = 299;
+    }
+  }
+  else {
+    iVar1 = scaleDown10ToUp((uint)(iVar1 * 0x26d) / 1000);
+    if (0xb9 < iVar1) {
+      iVar1 = 0xba;
+    }
+  }
+  return iVar1;
+}

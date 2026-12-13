@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 sqlite3_malloc 的调用。
+// 名称：FUN_00029a98
+// 地址：0x29a98
+// 组件：libsqlite3.so.0.8.6
+// 反编译器：Ghidra 12.2
+
+int * FUN_00029a98(int *param_1,int param_2)
+
+{
+  int *__s;
+
+  __s = (int *)sqlite3_malloc(*param_1 + 0x20);
+  if (__s != (int *)0x0) {
+    memset(__s,0,*param_1 + 0x20);
+    *__s = param_2;
+    __s[6] = (int)(__s + 8);
+    __s[4] = 1;
+    __s[5] = 1;
+    if (param_2 != 0) {
+      *(int *)(param_2 + 0x10) = *(int *)(param_2 + 0x10) + 1;
+    }
+  }
+  return __s;
+}

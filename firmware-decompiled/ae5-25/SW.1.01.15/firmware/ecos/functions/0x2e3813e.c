@@ -1,0 +1,25 @@
+// 功能：功能未能确认；调用 FUN_ram_02d2787a、FUN_ram_02e6869e。
+// 名称：FUN_ram_02e3813e
+// 地址：0x2e3813e
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02e3813e(uint param_1)
+
+{
+  int iVar1;
+  int unaff_gp;
+
+  if ((param_1 < 3) && (iVar1 = unaff_gp + -0x1ed48, *(int *)(iVar1 + param_1 * 4) != -1)) {
+    *(int *)(iVar1 + param_1 * 4) = *(int *)(iVar1 + param_1 * 4) + 1;
+    if (*(int *)(iVar1 + param_1 * 4) == 1) {
+      FUN_ram_02d2787a(param_1 + 0x2c);
+      return;
+    }
+    if (100 < *(int *)(iVar1 + param_1 * 4)) {
+      FUN_ram_02e6869e("[Disp][%s:%d] Maybe you forgot to run pm_put? (count %d)\n",
+                       "DRV_TGEN_pm_get",0xa5,*(undefined4 *)(iVar1 + param_1 * 4));
+    }
+  }
+  return;
+}

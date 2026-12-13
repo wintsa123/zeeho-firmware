@@ -1,0 +1,90 @@
+// 功能：功能未能确认；可见对 BN_new 的调用。
+// 名称：FUN_00045030
+// 地址：0x45030
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+int FUN_00045030(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                int param_5)
+
+{
+  BIGNUM *pBVar1;
+  BIGNUM *pBVar2;
+  undefined4 uVar3;
+  int iVar4;
+  undefined4 unaff_r4;
+  undefined4 unaff_r5;
+  int iVar5;
+  undefined4 unaff_r6;
+  undefined4 unaff_lr;
+
+  if (((*(int *)(param_5 + 0x4c) == 0) ||
+      ((*(int *)(*(int *)(param_5 + 0x4c) + 100) != 0 &&
+       (iVar5 = FUN_00044380(param_5,param_1,param_2,param_3,param_4,param_2), iVar5 < 0)))) ||
+     ((*(int *)(*(int *)(param_5 + 0x4c) + 0x70) != 0 &&
+      (iVar5 = FUN_00043fe4(param_5,param_1,param_2,param_3,param_4), iVar5 < 0)))) {
+    return -1;
+  }
+  *(byte *)(param_5 + 0x4a) = *(byte *)(param_5 + 0x4a) & 0xfc;
+  pBVar1 = BN_new();
+  iVar5 = *(int *)(param_5 + 0x4c);
+  if (*(int *)(iVar5 + 0x60) == 0) {
+    pBVar2 = BN_new();
+    *(BIGNUM **)(iVar5 + 0x60) = pBVar2;
+  }
+  iVar5 = *(int *)(param_5 + 0x4c);
+  if (*(int *)(iVar5 + 0x44) == 0) {
+    pBVar2 = BN_new();
+    *(BIGNUM **)(iVar5 + 0x44) = pBVar2;
+  }
+  if (pBVar1 != (BIGNUM *)0x0) {
+    iVar5 = *(int *)(param_5 + 0x4c);
+    if (((*(int *)(iVar5 + 0x60) != 0) && (*(int *)(iVar5 + 0x44) != 0)) &&
+       (iVar5 = FUN_00070034(*(undefined4 *)(iVar5 + 0x78),*(int *)(iVar5 + 0x60),pBVar1,
+                             *(int *)(iVar5 + 0x44),unaff_r4,unaff_r5,unaff_r6,unaff_lr), -1 < iVar5
+       )) {
+      iVar5 = *(int *)(param_5 + 0x4c);
+      if (*(int *)(iVar5 + 100) == 0) {
+LAB_00044300:
+        iVar5 = *(int *)(param_5 + 0x4c);
+        if (*(int *)(iVar5 + 0x70) != 0) {
+          if (*(int *)(iVar5 + 0x48) == 0) {
+            pBVar2 = BN_new();
+            iVar4 = *(int *)(param_5 + 0x4c);
+            *(BIGNUM **)(iVar5 + 0x48) = pBVar2;
+            if (*(int *)(iVar4 + 0x48) == 0) goto LAB_00044294;
+          }
+          iVar5 = *(int *)(param_5 + 0x4c);
+          iVar5 = FUN_00075502(*(undefined4 *)(iVar5 + 0x5c),pBVar1,*(undefined4 *)(iVar5 + 0x74),
+                               *(undefined4 *)(iVar5 + 0x48));
+          if ((iVar5 < 0) ||
+             (iVar5 = FUN_00075544(*(undefined4 *)(*(int *)(param_5 + 0x4c) + 0x48),
+                                   *(undefined4 *)(*(int *)(param_5 + 0x4c) + 0x74)), iVar5 < 0))
+          goto LAB_000442d8;
+        }
+        iVar5 = 0;
+        goto LAB_00044296;
+      }
+      if (*(int *)(iVar5 + 0x4c) == 0) {
+        uVar3 = FUN_00075834();
+        iVar4 = *(int *)(param_5 + 0x4c);
+        *(undefined4 *)(iVar5 + 0x4c) = uVar3;
+        if (*(int *)(iVar4 + 0x4c) == 0) goto LAB_00044294;
+      }
+      iVar5 = *(int *)(param_5 + 0x4c);
+      iVar5 = FUN_000759cc(*(undefined4 *)(iVar5 + 100),*(undefined4 *)(iVar5 + 0x58),pBVar1,
+                           *(undefined4 *)(iVar5 + 0x4c));
+      if ((-1 < iVar5) &&
+         (iVar5 = FUN_000759ee(*(undefined4 *)(*(int *)(param_5 + 0x4c) + 100),
+                               *(undefined4 *)(*(int *)(param_5 + 0x4c) + 0x4c)), -1 < iVar5))
+      goto LAB_00044300;
+LAB_000442d8:
+      FUN_000337a0(2,"SAE: Could not compute commit-element");
+    }
+  }
+LAB_00044294:
+  iVar5 = 1;
+LAB_00044296:
+  FUN_00075458(pBVar1,1);
+  return -iVar5;
+}

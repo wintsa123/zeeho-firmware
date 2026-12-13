@@ -1,0 +1,15 @@
+// 功能：析构 BnInterface 对象。
+// 名称：~BnInterface
+// 地址：0x1761c
+// 组件：libsplog.so
+// 反编译器：Ghidra 12.2
+
+/* non-virtual thunk to android::BnInterface<splog::ILogService>::~BnInterface() */
+
+void __thiscall
+android::BnInterface<splog::ILogService>::~BnInterface(BnInterface<splog::ILogService> *this)
+
+{
+  ~BnInterface(this + -4);
+  return;
+}

@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 malloc 的调用。
+// 名称：syslog_relay_start_capture
+// 地址：0x21e34
+// 组件：libimobiledevice-1.0.so.6.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4 syslog_relay_start_capture(int param_1,int param_2,int param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+
+  if (param_2 == 0 || param_1 == 0) {
+    return 0xffffffff;
+  }
+  if ((*(int *)(param_1 + 4) == 0) && (piVar1 = malloc(0x10), piVar1 != (int *)0x0)) {
+    *piVar1 = param_1;
+    piVar1[1] = param_2;
+    piVar1[2] = param_3;
+    piVar1[3] = 0;
+    iVar2 = FUN_00022ba8(param_1 + 4,&LAB_00021db8_1);
+    if (iVar2 == 0) {
+      return 0;
+    }
+  }
+  return 0xffffff00;
+}

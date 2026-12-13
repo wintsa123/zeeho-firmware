@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：_S_copy_chars
+// 地址：0x287954
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::string::_S_copy_chars(char*, char*, char*) */
+
+void std::string::_S_copy_chars(char *param_1,char *param_2,char *param_3)
+
+{
+  size_t __n;
+
+  __n = (int)param_3 - (int)param_2;
+  if (__n == 1) {
+    *param_1 = *param_2;
+    return;
+  }
+  if (__n == 0) {
+    return;
+  }
+  memcpy(param_1,param_2,__n);
+  return;
+}

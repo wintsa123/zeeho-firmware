@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 snprintf、property_set 的调用。
+// 名称：FUN_00012f58
+// 地址：0x12f58
+// 组件：atrace
+// 反编译器：Ghidra 12.2
+
+bool FUN_00012f58(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  char acStack_50 [68];
+
+  snprintf(acStack_50,0x40,"%#llx",CONCAT44(param_2,param_1));
+  iVar1 = property_set(DAT_000261ec,acStack_50);
+  if (-1 >= iVar1) {
+    fputs("error setting trace tags system property\n",stderr);
+  }
+  return -1 < iVar1;
+}

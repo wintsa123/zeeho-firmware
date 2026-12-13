@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 strerror 的调用。
+// 名称：FUN_0004fa86
+// 地址：0x4fa86
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+int FUN_0004fa86(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  char *pcVar3;
+  int iVar4;
+
+  uVar1 = FUN_0004b368(param_1,0,0x2c);
+  iVar2 = FUN_0004975e(param_1,uVar1,*(undefined4 *)(param_1 + 0x31c));
+  if (iVar2 == 0) {
+    FUN_000337a0(2,"nl80211: Leave IBSS request sent successfully");
+  }
+  else {
+    pcVar3 = strerror(-iVar2);
+    FUN_000337a0(2,"nl80211: Leave IBSS failed: ret=%d (%s)",iVar2,pcVar3);
+  }
+  if ((param_2 != 0) && (iVar4 = FUN_0004fa80(*(undefined4 *)(param_1 + 0x31c),2), iVar4 != 0)) {
+    FUN_000337a0(3,"nl80211: Failed to set interface into station mode");
+  }
+  return iVar2;
+}

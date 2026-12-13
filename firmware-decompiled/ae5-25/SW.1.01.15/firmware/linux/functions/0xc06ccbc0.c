@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 pfkey_exit_proc、software_udf 的调用。
+// 名称：pfkey_net_exit
+// 地址：0xc06ccbc0
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void pfkey_net_exit(int param_1)
+
+{
+  code *pcVar1;
+  int *piVar2;
+
+  piVar2 = *(int **)(*(int *)(param_1 + 0x6c0) + 8);
+  pfkey_exit_proc();
+  if (*piVar2 != 0) {
+                    /* WARNING: Does not return */
+    pcVar1 = (code *)software_udf(2,0xc06ccbe0);
+    (*pcVar1)();
+  }
+  return;
+}

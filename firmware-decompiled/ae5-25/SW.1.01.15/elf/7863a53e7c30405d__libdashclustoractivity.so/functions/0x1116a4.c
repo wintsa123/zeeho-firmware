@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：FUN_001116a4
+// 地址：0x1116a4
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+void FUN_001116a4(void *param_1,int param_2,void *param_3)
+
+{
+  if ((param_3 == param_1) || (param_2 - (int)param_1 < 1)) {
+    return;
+  }
+  memcpy(param_1,param_3,param_2 - (int)param_1);
+  return;
+}

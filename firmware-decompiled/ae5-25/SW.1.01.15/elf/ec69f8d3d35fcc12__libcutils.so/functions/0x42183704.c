@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 android_memory_barrier、ExclusiveAccess 的调用。
+// 名称：android_atomic_add
+// 地址：0x42183704
+// 组件：libcutils.so
+// 反编译器：Ghidra 12.2
+
+void android_atomic_add(int param_1,int *param_2)
+
+{
+  bool bVar1;
+
+  android_memory_barrier();
+  do {
+    ExclusiveAccess(param_2);
+    bVar1 = (bool)hasExclusiveAccess(param_2);
+  } while (!bVar1);
+  *param_2 = *param_2 + param_1;
+  return;
+}

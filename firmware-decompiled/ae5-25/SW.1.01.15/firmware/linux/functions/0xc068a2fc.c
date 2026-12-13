@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 dst_destroy、__dst_free 的调用。
+// 名称：xfrm_bundle_flo_delete
+// 地址：0xc068a2fc
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void xfrm_bundle_flo_delete(int param_1)
+
+{
+  int iVar1;
+
+  if (*(short *)(param_1 + -0xaa) < 1) {
+    if ((*(int *)(param_1 + -0xa0) != 0) || (iVar1 = dst_destroy(param_1 + -0xe0), iVar1 != 0)) {
+      __dst_free();
+      return;
+    }
+  }
+  return;
+}

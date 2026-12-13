@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 avio_seek、SBORROW4 的调用。
+// 名称：FUN_00036090
+// 地址：0x36090
+// 组件：libavformat.so.56.15.102
+// 反编译器：Ghidra 12.2
+
+int FUN_00036090(int param_1,int param_2)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  undefined8 uVar5;
+
+  uVar3 = **(uint **)(param_1 + 0xc);
+  uVar4 = (*(uint **)(param_1 + 0xc))[1];
+  uVar5 = avio_seek(*(undefined4 *)(param_1 + 0x10),param_2,0,0,1);
+  uVar1 = uVar3 - (uint)uVar5;
+  iVar2 = (uVar4 - (int)((ulonglong)uVar5 >> 0x20)) - (uint)(uVar3 < (uint)uVar5);
+  if ((int)(-(uint)(0x400 < uVar1) - iVar2) < 0 ==
+      (SBORROW4(0,iVar2) != SBORROW4(-iVar2,(uint)(0x400 < uVar1)))) {
+    uVar3 = uVar1;
+  }
+  else {
+    uVar3 = 0x400;
+  }
+  if (iVar2 < (int)(uint)(uVar1 == 0)) {
+    iVar2 = -0x20464f45;
+  }
+  else {
+    iVar2 = av_get_packet(*(undefined4 *)(param_1 + 0x10),param_2,uVar3);
+    if (-1 < iVar2) {
+      *(undefined4 *)(param_2 + 0x20) = 0;
+    }
+  }
+  return iVar2;
+}

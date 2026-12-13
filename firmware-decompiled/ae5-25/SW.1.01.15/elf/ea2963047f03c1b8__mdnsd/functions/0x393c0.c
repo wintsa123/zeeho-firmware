@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 free 的调用。
+// 名称：FUN_000393c0
+// 地址：0x393c0
+// 组件：mdnsd
+// 反编译器：Ghidra 12.2
+
+void FUN_000393c0(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int *__ptr;
+  int *piVar2;
+
+  piVar2 = &DAT_00084e70;
+  while (*piVar2 != 0) {
+    iVar1 = FUN_00030fde(*piVar2 + 8,param_2);
+    if ((iVar1 != 0) && (((int *)*piVar2)[1] == param_1)) break;
+    piVar2 = (int *)*piVar2;
+  }
+  __ptr = (int *)*piVar2;
+  if (__ptr == (int *)0x0) {
+    FUN_0003cd9c(0,"RmvAutoBrowseDomain: Got remove event for domain %##s not in list",param_2);
+    return;
+  }
+  *piVar2 = *__ptr;
+  FUN_0003928c(__ptr,0);
+  free(__ptr);
+  return;
+}

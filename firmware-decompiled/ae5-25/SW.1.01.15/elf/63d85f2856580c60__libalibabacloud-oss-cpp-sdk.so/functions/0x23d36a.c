@@ -1,0 +1,15 @@
+// 功能：_Vector_base：取得元素分配器。
+// 名称：_M_get_Tp_allocator
+// 地址：0x23d36a
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Vector_base<char, std::allocator<char> >::_M_get_Tp_allocator() */
+
+_Vector_base<char,std::allocator<char>> * __thiscall
+std::_Vector_base<char,std::allocator<char>>::_M_get_Tp_allocator
+          (_Vector_base<char,std::allocator<char>> *this)
+
+{
+  return this;
+}

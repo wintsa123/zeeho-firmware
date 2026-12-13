@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 名称：BTSppMgr_sendData
+// 地址：0x273bc
+// 组件：libbt-ipc.so
+// 反编译器：Ghidra 12.2
+
+void BTSppMgr_sendData(BTAddr_ *param_1,void *param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s data len = %d","BTSppMgr_sendData",param_3);
+  }
+  spp_socket_write(param_1,0xffffffff,param_2,param_3);
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(0);
+  }
+  return;
+}

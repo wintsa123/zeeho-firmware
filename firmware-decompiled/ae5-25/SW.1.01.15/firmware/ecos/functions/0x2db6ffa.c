@@ -1,0 +1,42 @@
+// 功能：功能未能确认；检查 uVar3 与掩码 0xfffffffb 按位与的结果是否为零。
+// 名称：FUN_ram_02db6ffa
+// 地址：0x2db6ffa
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02db6ffa(undefined4 param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  uint uVar3;
+  undefined4 uVar4;
+
+  piVar1 = (int *)FUN_ram_02db240e();
+  if (piVar1 == (int *)0x0) {
+    return 0xffffffff;
+  }
+  FUN_ram_02d1adfc(piVar1[0x22],0xffffffff);
+  iVar2 = FUN_ram_02db21dc(piVar1,1);
+  if (iVar2 != 0) {
+    if ((*piVar1 != 1) && (uVar4 = 0xfffffffe, *piVar1 != 8)) goto LAB_ram_02db7076;
+    if ((piVar1[0x170] != 0) &&
+       ((iVar2 = *(int *)(piVar1[0x170] + 100),
+        FUN_ram_02e6869e("[PE_FILE_SetSubTOSD_CodePage], SubNum = %d\n",iVar2), iVar2 != 0 &&
+        ((**(byte **)(piVar1[0x170] + 0x80) >> 2 & 1) != 0)))) {
+      uVar3 = *(uint *)(piVar1[0x170] + 0x84);
+      uVar4 = 0;
+      if (uVar3 - 1 < 2) {
+        uVar4 = 0xfffffffb;
+      }
+      if ((uVar3 & 0xfffffffb) == 0) {
+        uVar4 = FUN_ram_02e170e4(param_2);
+      }
+      goto LAB_ram_02db7076;
+    }
+  }
+  uVar4 = 0xfffffffb;
+LAB_ram_02db7076:
+  FUN_ram_02d1adb8(piVar1[0x22]);
+  return uVar4;
+}

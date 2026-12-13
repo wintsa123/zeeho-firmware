@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 android::BBinder::transact 的调用。
+// 名称：transact
+// 地址：0x139b8
+// 组件：resourcemanager
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void android::BBinder::transact(uint param_1,Parcel *param_2,Parcel *param_3,uint param_4)
+
+{
+  transact(param_1,param_2,param_3,param_4);
+  return;
+}

@@ -1,0 +1,16 @@
+// 功能：将调用转交给 aws_mem_release。
+// 名称：deallocate
+// 地址：0x3e259a
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char, std::char_traits<char> >
+   >::deallocate(Aws::Crt::basic_string_view<char, std::char_traits<char> >*, unsigned int) */
+
+void Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>::deallocate
+               (basic_string_view *param_1,uint param_2)
+
+{
+  aws_mem_release(*(undefined4 *)param_1,param_2);
+  return;
+}

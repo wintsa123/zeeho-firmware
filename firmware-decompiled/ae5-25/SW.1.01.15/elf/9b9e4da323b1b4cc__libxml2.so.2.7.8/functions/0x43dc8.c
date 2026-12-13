@@ -1,0 +1,63 @@
+// 功能：功能未能确认；可见对 xmlDictOwns、xmlFreeNodeList 的调用。
+// 名称：xmlNodeSetContent
+// 地址：0x43dc8
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+void xmlNodeSetContent(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+
+  if (param_1 == 0) {
+    return;
+  }
+  uVar3 = *(uint *)(param_1 + 4);
+  if (uVar3 < 9) {
+    if (2 < uVar3) {
+      if (((*(int *)(param_1 + 0x28) != 0) && (*(int *)(param_1 + 0x28) != param_1 + 0x2c)) &&
+         ((*(int *)(param_1 + 0x20) == 0 ||
+          ((*(int *)(*(int *)(param_1 + 0x20) + 0x50) == 0 || (iVar1 = xmlDictOwns(), iVar1 == 0))))
+         )) {
+        (*xmlFree)(*(undefined4 *)(param_1 + 0x28));
+      }
+      if (*(int *)(param_1 + 0xc) != 0) {
+        xmlFreeNodeList();
+      }
+      *(undefined4 *)(param_1 + 0xc) = 0;
+      *(undefined4 *)(param_1 + 0x10) = 0;
+      if (param_2 == 0) {
+        *(undefined4 *)(param_1 + 0x28) = 0;
+      }
+      else {
+        uVar2 = xmlStrdup(param_2);
+        *(undefined4 *)(param_1 + 0x28) = uVar2;
+      }
+      *(undefined4 *)(param_1 + 0x2c) = 0;
+      *(undefined4 *)(param_1 + 0x30) = 0;
+      return;
+    }
+    if (1 < uVar3 - 1) {
+      return;
+    }
+  }
+  else if (uVar3 != 0xb) {
+    return;
+  }
+  if (*(int *)(param_1 + 0xc) != 0) {
+    xmlFreeNodeList();
+  }
+  iVar1 = xmlStringGetNodeList(*(undefined4 *)(param_1 + 0x20),param_2);
+  *(int *)(param_1 + 0xc) = iVar1;
+  if (iVar1 != 0) {
+    while( true ) {
+      *(int *)(iVar1 + 0x14) = param_1;
+      if (*(int *)(iVar1 + 0x18) == 0) break;
+      iVar1 = *(int *)(iVar1 + 0x18);
+    }
+  }
+  *(int *)(param_1 + 0x10) = iVar1;
+  return;
+}

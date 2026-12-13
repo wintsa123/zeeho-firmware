@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_dup、ERR_put_error 的调用。
+// 名称：TS_ACCURACY_set_millis
+// 地址：0x153ca4
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+undefined4 TS_ACCURACY_set_millis(int param_1,ASN1_STRING *param_2)
+
+{
+  ASN1_STRING *a;
+  ASN1_STRING *pAVar1;
+
+  a = *(ASN1_STRING **)(param_1 + 4);
+  if (a != param_2) {
+    pAVar1 = (ASN1_STRING *)0x0;
+    if (param_2 != (ASN1_STRING *)0x0) {
+      pAVar1 = ASN1_INTEGER_dup(param_2);
+      if (pAVar1 == (ASN1_STRING *)0x0) {
+        ERR_put_error(0x2f,0x74,0x41,"crypto/ts/ts_rsp_utils.c",0xcb);
+        return 0;
+      }
+      a = *(ASN1_STRING **)(param_1 + 4);
+    }
+    ASN1_INTEGER_free(a);
+    *(ASN1_STRING **)(param_1 + 4) = pAVar1;
+  }
+  return 1;
+}

@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 dump_txpwr_total_dbm_title、dump_txpwr_total_dbm_by_rs 的调用。
+// 名称：dump_txpwr_total_dbm
+// 地址：0xa3f6a
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void dump_txpwr_total_dbm
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+               undefined1 param_5)
+
+{
+  uint uVar1;
+
+  dump_txpwr_total_dbm_title();
+  uVar1 = 0;
+  do {
+    dump_txpwr_total_dbm_by_rs(param_1,param_2,uVar1 & 0xff,param_3,param_4,param_5);
+    uVar1 = uVar1 + 1;
+  } while (uVar1 != 10);
+  return;
+}

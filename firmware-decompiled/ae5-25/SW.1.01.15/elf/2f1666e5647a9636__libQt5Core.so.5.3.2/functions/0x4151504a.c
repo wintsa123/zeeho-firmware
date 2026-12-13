@@ -1,0 +1,36 @@
+// 功能：功能未能确认；函数体调用了 FUN_41516a0a、FUN_41516fc4。
+// 名称：availableTimeZoneIds
+// 地址：0x4151504a
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QTimeZone::availableTimeZoneIds() */
+
+QTimeZone * __thiscall QTimeZone::availableTimeZoneIds(QTimeZone *this)
+
+{
+  undefined4 *puVar1;
+  undefined1 auStack_48 [4];
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38 [8];
+
+  FUN_41516a0a(local_38);
+  FUN_41516fc4(&local_40,local_38);
+  puVar1 = (undefined4 *)FUN_415149fe();
+  FUN_414f57de();
+  (**(code **)(*(int *)*puVar1 + 0x4c))(&local_3c);
+  FUN_41515c94(auStack_48,&local_40,&local_3c);
+  FUN_415155b0(&local_3c);
+  FUN_415155b0(&local_40);
+  FUN_41516248(local_38);
+  FUN_41515970(this,auStack_48);
+  FUN_41515932(&local_44,this);
+  FUN_41515950(&local_40,this);
+  local_3c = local_44;
+  local_38[0] = local_40;
+  FUN_41514fd8(&local_3c,local_38);
+  FUN_415155b0(auStack_48);
+  return this;
+}

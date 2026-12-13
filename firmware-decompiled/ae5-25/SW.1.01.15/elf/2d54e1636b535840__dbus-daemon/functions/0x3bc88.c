@@ -1,0 +1,53 @@
+// 功能：功能未能确认；函数体调用了 FUN_0003093c、FUN_00030ce8。
+// 名称：FUN_0003bc88
+// 地址：0x3bc88
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_0003bc88(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+
+  uVar2 = param_1[1];
+  uVar3 = param_1[2];
+  uVar4 = param_1[3];
+  *param_2 = *param_1;
+  param_2[1] = uVar2;
+  param_2[2] = uVar3;
+  param_2[3] = uVar4;
+  uVar2 = param_1[5];
+  uVar3 = param_1[6];
+  uVar4 = param_1[7];
+  param_2[4] = param_1[4];
+  param_2[5] = uVar2;
+  param_2[6] = uVar3;
+  param_2[7] = uVar4;
+  uVar2 = param_1[9];
+  uVar3 = param_1[10];
+  uVar4 = param_1[0xb];
+  param_2[8] = param_1[8];
+  param_2[9] = uVar2;
+  param_2[10] = uVar3;
+  param_2[0xb] = uVar4;
+  uVar2 = param_1[0xd];
+  uVar3 = param_1[0xe];
+  param_2[0xc] = param_1[0xc];
+  param_2[0xd] = uVar2;
+  param_2[0xe] = uVar3;
+  iVar1 = FUN_0003093c(param_2,param_1[1],uVar3,uVar4,param_4);
+  if (iVar1 == 0) {
+    return 0;
+  }
+  iVar1 = FUN_00030ce8(param_1,0,param_2);
+  if (iVar1 == 0) {
+    FUN_000309b0(param_2);
+    return 0;
+  }
+  FUN_0003bc0c(param_2,0);
+  return 1;
+}

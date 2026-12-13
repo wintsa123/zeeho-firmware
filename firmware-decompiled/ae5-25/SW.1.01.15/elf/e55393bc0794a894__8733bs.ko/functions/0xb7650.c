@@ -1,0 +1,51 @@
+// 功能：功能未能确认；根据 param_2[1] 分派处理分支。
+// 名称：rtw_halmac_p2pps
+// 地址：0xb7650
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+int rtw_halmac_p2pps(int param_1,undefined1 *param_2)
+
+{
+  int iVar1;
+  undefined1 local_28;
+  undefined1 local_27;
+  undefined1 local_26;
+  undefined1 local_25;
+  undefined1 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined4 local_14;
+
+  local_28 = *param_2;
+  switch(param_2[1]) {
+  case 0:
+    local_27 = 0;
+    break;
+  case 1:
+    local_27 = 1;
+    break;
+  case 2:
+    local_27 = 2;
+    break;
+  case 3:
+    local_27 = 3;
+    break;
+  case 4:
+    local_27 = 4;
+    break;
+  default:
+    local_27 = 5;
+  }
+  local_26 = param_2[2];
+  local_25 = param_2[3];
+  local_24 = param_2[4];
+  local_20 = *(undefined4 *)(param_2 + 8);
+  local_1c = *(undefined4 *)(param_2 + 0xc);
+  local_18 = *(undefined4 *)(param_2 + 0x10);
+  local_14 = *(undefined4 *)(param_2 + 0x14);
+  iVar1 = (**(code **)(*(int *)(*(int *)(param_1 + 0xd3c) + 0x104) + 0x15c))
+                    (*(int *)(param_1 + 0xd3c),&local_28);
+  return -(uint)(iVar1 != 0);
+}

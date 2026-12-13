@@ -1,0 +1,134 @@
+// 功能：功能未能确认；可见对 rtw_hal_write_bbreg、printk 的调用。
+// 名称：mpt_SetRFPath_819X
+// 地址：0xab100
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void mpt_SetRFPath_819X(int param_1)
+
+{
+  byte bVar1;
+  bool bVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 local_20;
+  byte local_19;
+
+  iVar4 = *(int *)(param_1 + 0x44f0);
+  local_19 = 0;
+  iVar3 = *(int *)(iVar4 + 0x3e6c);
+  iVar5 = *(int *)(iVar4 + 0x3e70);
+  local_20 = 0x21300;
+  if (iVar3 == 8) {
+    local_20 = 0x1121311;
+    local_19 = 0x80;
+    rtw_hal_write_bbreg(param_1,0x824,0xe,2);
+    rtw_hal_write_bbreg(param_1,0x82c,0xe,1);
+    if (*(char *)(iVar4 + 0x60) == '\x02') {
+      rtw_hal_write_bbreg(param_1,0x870,0x400,0);
+      rtw_hal_write_bbreg(param_1,0x870,0x4000000,1);
+      rtw_hal_write_bbreg(param_1,0x864,0x400,0);
+      rtw_hal_write_bbreg(param_1,0x878,2,1);
+      rtw_hal_write_bbreg(param_1,0x878,0x20000,0);
+    }
+    *(undefined4 *)(param_1 + 0x35f4) = 0;
+    uVar7 = 3;
+LAB_000ab1bc:
+    if (iVar5 == 8) {
+      bVar2 = true;
+      goto LAB_000ab38a;
+    }
+    if (iVar5 == 0xc) {
+      bVar2 = true;
+LAB_000ab3f4:
+      local_19 = local_19 | 1;
+      uVar6 = 3;
+    }
+    else {
+      if (iVar5 != 4) {
+        return;
+      }
+      bVar2 = true;
+LAB_000ab3d6:
+      local_19 = local_19 | 5;
+      uVar6 = 2;
+    }
+  }
+  else {
+    if (iVar3 == 0xc) {
+      local_20 = 0x3321333;
+      local_19 = 0xc0;
+      rtw_hal_write_bbreg(param_1,0x824,0xe,2);
+      rtw_hal_write_bbreg(param_1,0x82c,0xe,2);
+      if (*(char *)(iVar4 + 0x60) == '\x02') {
+        rtw_hal_write_bbreg(param_1,0x870,0x400,0);
+        rtw_hal_write_bbreg(param_1,0x870,0x4000000,0);
+        rtw_hal_write_bbreg(param_1,0x878,2,1);
+        rtw_hal_write_bbreg(param_1,0x878,0x20000,1);
+      }
+      *(undefined4 *)(param_1 + 0x35f4) = 0x16;
+      uVar7 = 3;
+      goto LAB_000ab1bc;
+    }
+    if (iVar3 == 4) {
+      local_20 = 0x2221322;
+      local_19 = 0x40;
+      rtw_hal_write_bbreg(param_1,0x824,0xe,1);
+      rtw_hal_write_bbreg(param_1,0x82c,0xe,2);
+      if ((byte)(*(char *)(iVar4 + 0x60) - 1U) < 2) {
+        rtw_hal_write_bbreg(param_1,0x870,0x400,1);
+        rtw_hal_write_bbreg(param_1,0x860,0x400,0);
+        rtw_hal_write_bbreg(param_1,0x870,0x4000000,0);
+        rtw_hal_write_bbreg(param_1,0x878,2,0);
+        rtw_hal_write_bbreg(param_1,0x878,0x20000,1);
+      }
+      *(undefined4 *)(param_1 + 0x35f4) = 1;
+      uVar7 = 2;
+      goto LAB_000ab1bc;
+    }
+    if (iVar5 != 8) {
+      if (iVar5 == 0xc) {
+        uVar7 = 0;
+        bVar2 = false;
+        goto LAB_000ab3f4;
+      }
+      if (iVar5 != 4) {
+        return;
+      }
+      uVar7 = 0;
+      bVar2 = false;
+      goto LAB_000ab3d6;
+    }
+    uVar7 = 0;
+    bVar2 = false;
+LAB_000ab38a:
+    uVar6 = 1;
+  }
+  if (!bVar2) {
+    return;
+  }
+  bVar1 = *(byte *)(iVar4 + 0x5e);
+  if (bVar1 < 3) {
+    if (bVar1 != 0) {
+LAB_000ab40e:
+      rtw_hal_write_bbreg(param_1,0x90c,0x7fffffff,local_20);
+      rtw_hal_write_bbreg(param_1,0x804,0xf,uVar7);
+      rtw_hal_write_bbreg(param_1,0xc04,0xf,uVar6);
+      rtw_hal_write_bbreg(param_1,0xd04,0xf,uVar6);
+      if ((byte)(*(char *)(*(int *)(param_1 + 0x14) + 1) - 3U) < 3) {
+        rtw_hal_write_bbreg(param_1,0xc04,0xf0,uVar6);
+        rtw_hal_write_bbreg(param_1,0xd04,0xf0,uVar6);
+      }
+      rtw_hal_write_bbreg(param_1,0xa04,0xff000000,local_19);
+      return;
+    }
+  }
+  else if (bVar1 == 4) goto LAB_000ab40e;
+  if (3 < rtw_drv_log_level) {
+    printk("%s%sRTW: Unsupported RFChipID for switching antenna.\n",&_LC0,&_LC0);
+  }
+  return;
+}

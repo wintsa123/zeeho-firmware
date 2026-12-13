@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 std::filebuf::close()::__close_sentry::~__close_sentry 的调用。
+// 名称：~__close_sentry
+// 地址：0xdf88c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall std::filebuf::close()::__close_sentry::~__close_sentry(__close_sentry *this)
+
+{
+  ~__close_sentry(this);
+  return;
+}

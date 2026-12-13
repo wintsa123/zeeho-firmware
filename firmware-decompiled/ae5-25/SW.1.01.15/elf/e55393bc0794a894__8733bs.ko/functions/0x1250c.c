@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 _rtw_zmalloc、rtw_roch_wk_cmd 的调用。
+// 名称：rtw_cancel_roch_cmd
+// 地址：0x1250c
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4
+rtw_cancel_roch_cmd(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                   undefined4 param_5,undefined1 param_6)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+
+  puVar1 = (undefined4 *)_rtw_zmalloc(0x48);
+  if (puVar1 == (undefined4 *)0x0) {
+    uVar2 = 0;
+  }
+  else {
+    *puVar1 = param_3;
+    puVar1[1] = param_4;
+    puVar1[2] = param_5;
+    uVar2 = rtw_roch_wk_cmd(param_1,1,puVar1,param_6);
+  }
+  return uVar2;
+}

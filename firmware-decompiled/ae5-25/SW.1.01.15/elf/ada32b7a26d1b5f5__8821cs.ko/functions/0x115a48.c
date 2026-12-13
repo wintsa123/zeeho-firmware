@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 rtw_indicate_disconnect、rtw_get_stainfo 的调用。
+// 名称：mp_stop_test
+// 地址：0x115a48
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void mp_stop_test(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uStack_10;
+
+  if (*(int *)(param_1 + 0x3060) == 1) {
+    *(undefined1 *)(param_1 + 0x31e1) = 0;
+    *(int *)(((uint)&uStack_10 & 0xffffe000) + 4) =
+         *(int *)(((uint)&uStack_10 & 0xffffe000) + 4) + 0x200;
+    uStack_10 = param_4;
+    if ((*(uint *)(param_1 + 0x18) & 0x10000) != 0) {
+      rtw_indicate_disconnect(param_1,0);
+      iVar1 = rtw_get_stainfo(param_1 + 0x13b8,param_1 + 0x109);
+      if (iVar1 != 0) {
+        rtw_free_stainfo(param_1,iVar1);
+      }
+      *(undefined4 *)(param_1 + 0x18) = *(undefined4 *)(param_1 + 0x3064);
+      rtw_mi_update_iface_status(param_1 + 0x18);
+      _rtw_memset(param_1 + 0x9c,0,0x400);
+      *(uint *)(param_1 + 0x18) = *(uint *)(param_1 + 0x18) & 0xfffeffff;
+      rtw_mi_update_iface_status(param_1 + 0x18,0x10000);
+      *(undefined4 *)(param_1 + 0xa5c) = 0;
+    }
+    __local_bh_enable_ip(0x115a7e,0x200);
+  }
+  return;
+}

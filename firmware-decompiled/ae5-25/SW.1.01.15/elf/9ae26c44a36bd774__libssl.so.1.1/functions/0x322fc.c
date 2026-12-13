@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 X509_STORE_new、X509_STORE_load_locations 的调用。
+// 名称：FUN_000322fc
+// 地址：0x322fc
+// 组件：libssl.so.1.1
+// 反编译器：Ghidra 12.2
+
+bool FUN_000322fc(int param_1,char *param_2)
+
+{
+  X509_STORE *ctx;
+  int iVar1;
+
+  if (*(int *)(param_1 + 0xc) == 0) {
+    if (*(int *)(param_1 + 0x10) == 0) {
+      return true;
+    }
+    iVar1 = *(int *)(*(int *)(param_1 + 0x10) + 0x404);
+    ctx = *(X509_STORE **)(iVar1 + 0xf0);
+  }
+  else {
+    iVar1 = *(int *)(*(int *)(param_1 + 0xc) + 0xbc);
+    ctx = *(X509_STORE **)(iVar1 + 0xf0);
+  }
+  if (ctx == (X509_STORE *)0x0) {
+    ctx = X509_STORE_new();
+    *(X509_STORE **)(iVar1 + 0xf0) = ctx;
+    if (ctx == (X509_STORE *)0x0) {
+      return false;
+    }
+  }
+  iVar1 = X509_STORE_load_locations(ctx,param_2,(char *)0x0);
+  return 0 < iVar1;
+}

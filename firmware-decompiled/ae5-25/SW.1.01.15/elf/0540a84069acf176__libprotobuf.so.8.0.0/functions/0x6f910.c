@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：IsInitialized
+// 地址：0x6f910
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::FileDescriptorSet::IsInitialized() const */
+
+undefined4 __thiscall google::protobuf::FileDescriptorSet::IsInitialized(FileDescriptorSet *this)
+
+{
+  int iVar1;
+  int iVar2;
+
+  if (0 < *(int *)(this + 0xc)) {
+    iVar2 = 0;
+    do {
+      iVar1 = iVar2 * 4;
+      iVar2 = iVar2 + 1;
+      iVar1 = (**(code **)(**(int **)(*(int *)(this + 8) + iVar1) + 0x14))();
+      if (iVar1 == 0) {
+        return 0;
+      }
+    } while (iVar2 < *(int *)(this + 0xc));
+  }
+  return 1;
+}

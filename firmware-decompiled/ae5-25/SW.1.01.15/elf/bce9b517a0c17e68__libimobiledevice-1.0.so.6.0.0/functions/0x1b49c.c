@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 property_list_service_client_new 的调用。
+// 名称：file_relay_client_new
+// 地址：0x1b49c
+// 组件：libimobiledevice-1.0.so.6.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4 file_relay_client_new(int param_1,short *param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  int local_14 [2];
+
+  if (((param_2 == (short *)0x0 || param_1 == 0) || (param_3 == (int *)0x0 || *param_2 == 0)) ||
+     (local_14[0] = *param_3, local_14[0] != 0)) {
+    uVar3 = 0xffffffff;
+  }
+  else {
+    iVar1 = property_list_service_client_new(param_1,param_2,local_14);
+    if (iVar1 == 0) {
+      piVar2 = malloc(4);
+      *param_3 = (int)piVar2;
+      *piVar2 = local_14[0];
+      uVar3 = 0;
+    }
+    else {
+      uVar3 = 0xfffffffd;
+    }
+  }
+  return uVar3;
+}

@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_2000073c 的操作。
+// 名称：FUN_08013e44
+// 地址：0x8013e44
+// 组件：GD32_APP
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_08013e44(void)
+
+{
+  if (DAT_20000738 == '\x02') {
+    DAT_2000073c = 0;
+    _DAT_20000740 = 0;
+    DAT_20000744 = 0xf;
+    return 0;
+  }
+  return 1;
+}

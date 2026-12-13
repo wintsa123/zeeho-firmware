@@ -1,0 +1,13 @@
+// 功能：string：按下标访问元素。
+// 名称：operator[]
+// 地址：0x287a58
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::string::operator[](unsigned int) const */
+
+int __thiscall std::string::operator[](string *this,uint param_1)
+
+{
+  return *(int *)this + param_1;
+}

@@ -1,0 +1,74 @@
+// 功能：功能未能确认；可见对 xmlListFront、xmlLinkGetData 的调用。
+// 名称：xmlTextWriterStartComment
+// 地址：0xb9fc0
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+int xmlTextWriterStartComment
+              (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  int iVar4;
+
+  if (param_1 == (undefined4 *)0x0) {
+    FUN_000b951c(1,"xmlTextWriterStartComment : invalid writer!\n",param_3,param_4,param_4);
+    return -1;
+  }
+  iVar1 = xmlListFront(param_1[1]);
+  if ((iVar1 != 0) && (iVar1 = xmlLinkGetData(), iVar1 != 0)) {
+    iVar3 = *(int *)(iVar1 + 4);
+    if (iVar3 == 1) {
+      iVar4 = FUN_000b9f38(param_1);
+      if (iVar4 < 0) {
+        return -1;
+      }
+      iVar3 = xmlOutputBufferWriteString(*param_1,&DAT_000cf9e0);
+      if (iVar3 < 0) {
+        return -1;
+      }
+      iVar4 = iVar4 + iVar3;
+      if (param_1[4] != 0) {
+        iVar3 = xmlOutputBufferWriteString(*param_1,"\n");
+        if (iVar3 < 0) {
+          return -1;
+        }
+        iVar4 = iVar4 + iVar3;
+      }
+      *(undefined4 *)(iVar1 + 4) = 3;
+      goto LAB_000b9ff0;
+    }
+    if (iVar3 != 3) {
+      iVar4 = 0;
+      if (iVar3 != 0) {
+        return -1;
+      }
+      goto LAB_000b9ff0;
+    }
+  }
+  iVar4 = 0;
+LAB_000b9ff0:
+  puVar2 = (undefined4 *)(*xmlMalloc)(8);
+  if (puVar2 == (undefined4 *)0x0) {
+    FUN_000b9558(param_1,2,"xmlTextWriterStartElement : out of memory!\n");
+  }
+  else {
+    puVar2[1] = 0x10;
+    *puVar2 = 0;
+    xmlListPushFront(param_1[1],puVar2);
+    if (param_1[4] != 0) {
+      iVar1 = FUN_000b949c(param_1);
+      if (iVar1 < 0) {
+        return -1;
+      }
+      iVar4 = iVar4 + iVar1;
+    }
+    iVar1 = xmlOutputBufferWriteString(*param_1,&DAT_000cddb8);
+    if (-1 < iVar1) {
+      return iVar1 + iVar4;
+    }
+  }
+  return -1;
+}

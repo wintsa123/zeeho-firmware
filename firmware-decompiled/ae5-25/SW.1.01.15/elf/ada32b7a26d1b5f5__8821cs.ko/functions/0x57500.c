@@ -1,0 +1,26 @@
+// 功能：功能未能确认。
+// 名称：rtw_put_snap
+// 地址：0x57500
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_put_snap(undefined1 *param_1,uint param_2)
+
+{
+  undefined1 *puVar1;
+
+  *param_1 = 0xaa;
+  param_1[1] = 0xaa;
+  param_1[2] = 3;
+  if (param_2 == 0x80f3 || param_2 == 0x8137) {
+    puVar1 = &_LANCHOR2;
+  }
+  else {
+    puVar1 = &_LANCHOR1;
+  }
+  param_1[3] = *puVar1;
+  param_1[4] = puVar1[1];
+  param_1[5] = puVar1[2];
+  *(ushort *)(param_1 + 6) = (ushort)((param_2 & 0xff) << 8) | (ushort)(param_2 >> 8) & 0xff;
+  return 8;
+}

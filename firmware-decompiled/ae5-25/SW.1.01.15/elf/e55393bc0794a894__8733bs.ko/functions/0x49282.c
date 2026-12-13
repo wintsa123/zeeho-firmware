@@ -1,0 +1,54 @@
+// 功能：功能未能确认；可见对 rtw_is_channel_plan_valid、printk 的调用。
+// 名称：dump_chplan_id_list
+// 地址：0x49282
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void dump_chplan_id_list(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  bool bVar1;
+  int iVar2;
+  uint uVar3;
+
+  uVar3 = 0;
+  bVar1 = true;
+  do {
+    iVar2 = rtw_is_channel_plan_valid(uVar3 & 0xff);
+    if (iVar2 != 0) {
+      if (bVar1) {
+        if (param_1 == 0) {
+          bVar1 = false;
+          if (rtw_drv_log_level != 0) {
+            printk("%s%sRTW: 0x%02X ",&_LC1,&_LC1,uVar3,param_4);
+            bVar1 = false;
+          }
+        }
+        else {
+          seq_printf(param_1,"0x%02X ",uVar3);
+          bVar1 = false;
+        }
+      }
+      else if (param_1 == 0) {
+        if (rtw_drv_log_level != 0) {
+          printk(&_LC44,uVar3);
+        }
+      }
+      else {
+        seq_printf(param_1,"0x%02X ",uVar3);
+      }
+    }
+    uVar3 = uVar3 + 1;
+  } while (uVar3 != 0x80);
+  if (!bVar1) {
+    if (param_1 == 0) {
+      if (rtw_drv_log_level != 0) {
+        printk(&_LC36);
+      }
+    }
+    else {
+      seq_printf(param_1,&_LC35);
+    }
+  }
+  return;
+}

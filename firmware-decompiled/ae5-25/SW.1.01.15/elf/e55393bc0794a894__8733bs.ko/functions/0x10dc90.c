@@ -1,0 +1,73 @@
+// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 名称：FUN_0010dc90
+// 地址：0x10dc90
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void FUN_0010dc90(int param_1,int param_2)
+
+{
+  byte bVar1;
+  int extraout_r1;
+  uint uVar2;
+  undefined2 local_14;
+  ushort local_12;
+
+  local_12 = 100;
+  local_14 = 0x10b;
+  (**(code **)(param_1 + 0x3c4))(param_1,0x2f,&local_12);
+  snprintf(gl_btc_trace_buf,100,"[BTCoex], tbtt_interval = %d\n",(uint)local_12);
+  if (((GLBtcDbgType & 0x10) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: %s",&_LC4,&_LC4,gl_btc_trace_buf);
+  }
+  if ((param_2 == 3) && (99 < local_12)) {
+    if (*(char *)(param_1 + 0x118) == '\x03') {
+      return;
+    }
+    local_14._1_1_ = (char)(local_12 / 0x32) - 1U | 0xc0;
+    *(undefined1 *)(param_1 + 0x118) = 3;
+  }
+  else {
+    uVar2 = (uint)local_12;
+    if ((uVar2 - 1 & 0xffff) < 0x4f) {
+      if (*(char *)(param_1 + 0x118) == '\x02') {
+        return;
+      }
+      bVar1 = __aeabi_idiv(100,uVar2);
+      __aeabi_idivmod(100,uVar2);
+      if (extraout_r1 == 0) {
+        local_14._1_1_ = bVar1;
+      }
+      else {
+        local_14._1_1_ = bVar1 + 1;
+      }
+      local_14._1_1_ = local_14._1_1_ & 0x3f;
+      *(undefined1 *)(param_1 + 0x118) = 2;
+    }
+    else if (uVar2 < 0xb4) {
+      if (*(char *)(param_1 + 0x118) == '\0') {
+        return;
+      }
+      local_14._1_1_ = 1;
+      *(undefined1 *)(param_1 + 0x118) = 0;
+    }
+    else {
+      if (*(char *)(param_1 + 0x118) == '\x01') {
+        return;
+      }
+      bVar1 = (byte)(uVar2 / 100);
+      if (uVar2 % 100 < 0x51) {
+        bVar1 = bVar1 - 1;
+      }
+      local_14._1_1_ = bVar1 & 0x3f | 0x80;
+      *(undefined1 *)(param_1 + 0x118) = 1;
+    }
+  }
+  (**(code **)(param_1 + 0x3bc))(param_1,0x69,2,&local_14);
+  snprintf(gl_btc_trace_buf,100,"[BTCoex], %s(): h2c_0x69 = 0x%x\n","rtw_btc_set_tdma_timer_base",
+           (uint)local_14._1_1_);
+  if (((GLBtcDbgType & 0x10) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: %s",&_LC4,&_LC4,gl_btc_trace_buf);
+  }
+  return;
+}

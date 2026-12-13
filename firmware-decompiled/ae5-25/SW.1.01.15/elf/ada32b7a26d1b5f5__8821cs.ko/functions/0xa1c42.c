@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 名称：rtw_get_phy_file_path
+// 地址：0xa1c42
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_get_phy_file_path(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+
+  if (param_2 == 0) {
+    return 0;
+  }
+  iVar1 = snprintf(&rtw_phy_para_file_path,0x1000,"%s",rtw_phy_file_path);
+  snprintf(&rtw_phy_para_file_path + iVar1,0x1000 - iVar1,"%s",param_2);
+  return 1;
+}

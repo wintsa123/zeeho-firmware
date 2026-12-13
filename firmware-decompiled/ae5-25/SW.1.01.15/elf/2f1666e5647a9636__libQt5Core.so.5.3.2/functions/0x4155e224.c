@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、atEnd 的调用。
+// 名称：operator>>
+// 地址：0x4155e224
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QTextStream::TEMPNAMEPLACEHOLDERVALUE(short&) */
+
+QTextStream * __thiscall QTextStream::operator>>(QTextStream *this,short *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int *piVar3;
+  short local_28 [4];
+  char *local_20;
+  char *local_1c;
+  char *local_18;
+
+  piVar3 = *(int **)(this + 4);
+  if ((piVar3[4] == 0) && (*piVar3 == 0)) {
+    local_28[0] = 1;
+    local_28[1] = 0;
+    local_28[2] = 0x7ca;
+    local_28[3] = 0;
+    local_20 =
+    "/home4/r.zhou/codebase/xu/prebuilt_new/prebuiltsrc/qt/qtbase/src/corelib/io/qtextstream.cpp";
+    local_1c = "QTextStream& QTextStream::operator>>(short int&)";
+    local_18 = "default";
+    QMessageLogger::warning((char *)local_28,"QTextStream: No device");
+  }
+  else {
+    iVar1 = FUN_4155de50(piVar3,local_28);
+    if (iVar1 == 0) {
+      *param_1 = local_28[0];
+    }
+    else if (iVar1 - 1U < 2) {
+      *param_1 = 0;
+      iVar1 = atEnd(this);
+      if (iVar1 == 0) {
+        uVar2 = 2;
+      }
+      else {
+        uVar2 = 1;
+      }
+      setStatus(this,uVar2);
+    }
+  }
+  return this;
+}

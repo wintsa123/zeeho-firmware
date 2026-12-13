@@ -1,0 +1,12 @@
+// 功能：功能未能确认。
+// 名称：FUN_001c0990
+// 地址：0x1c0990
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_001c0990(undefined4 *param_1)
+
+{
+  *param_1 = &DAT_00273538;
+  return param_1;
+}

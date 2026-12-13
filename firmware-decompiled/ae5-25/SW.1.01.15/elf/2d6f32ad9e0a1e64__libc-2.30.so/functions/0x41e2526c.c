@@ -1,0 +1,31 @@
+// 功能：功能未能确认；函数体调用了 FUN_41e250f4。
+// 名称：key_decryptsession
+// 地址：0x41e2526c
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+int key_decryptsession(char *param_1,des_block *param_2)
+
+{
+  int iVar1;
+  char *local_20;
+  u_int32_t local_1c;
+  u_int32_t uStack_18;
+  int local_14;
+  u_int32_t uStack_10;
+  u_int32_t uStack_c;
+
+  local_1c = (param_2->key).high;
+  uStack_18 = (param_2->key).low;
+  local_20 = param_1;
+  iVar1 = FUN_41e250f4(3,0x41e217d9,&local_20,0x41e21829,&local_14);
+  if ((iVar1 == 0) || (local_14 != 0)) {
+    iVar1 = -1;
+  }
+  else {
+    (param_2->key).high = uStack_10;
+    (param_2->key).low = uStack_c;
+    iVar1 = 0;
+  }
+  return iVar1;
+}

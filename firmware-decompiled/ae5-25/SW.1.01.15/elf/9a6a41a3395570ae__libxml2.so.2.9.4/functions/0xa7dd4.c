@@ -1,0 +1,62 @@
+// 功能：功能未能确认；可见对 xmlValidatePopElement、xmlStrdup 的调用。
+// 名称：FUN_000a7dd4
+// 地址：0xa7dd4
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+void FUN_000a7dd4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar3 = *(int *)(param_1 + 8);
+  iVar4 = *(int *)(param_1 + 0x40);
+  if (iVar3 == 1) {
+    iVar3 = *(int *)(param_1 + 0x14);
+    if (iVar3 == 0) {
+      return;
+    }
+    if (*(int *)(iVar3 + 0x68) != 1) {
+      return;
+    }
+    if ((*(int *)(iVar4 + 0x24) == 0) || (*(int *)(*(int *)(iVar4 + 0x24) + 0xc) == 0)) {
+      uVar2 = xmlValidatePopElement
+                        (iVar3 + 0x6c,*(undefined4 *)(iVar3 + 8),iVar4,*(undefined4 *)(iVar4 + 8),
+                         param_4);
+      iVar3 = *(int *)(param_1 + 8);
+      *(uint *)(*(int *)(param_1 + 0x14) + 100) = *(uint *)(*(int *)(param_1 + 0x14) + 100) & uVar2;
+    }
+    else {
+      uVar1 = xmlStrdup();
+      uVar1 = xmlStrcat(uVar1,":");
+      iVar3 = xmlStrcat(uVar1,*(undefined4 *)(iVar4 + 8));
+      uVar2 = xmlValidatePopElement
+                        (*(int *)(param_1 + 0x14) + 0x6c,
+                         *(undefined4 *)(*(int *)(param_1 + 0x14) + 8),iVar4,iVar3);
+      *(uint *)(*(int *)(param_1 + 0x14) + 100) = *(uint *)(*(int *)(param_1 + 0x14) + 100) & uVar2;
+      if (iVar3 != 0) {
+        (*xmlFree)(iVar3);
+      }
+      iVar3 = *(int *)(param_1 + 8);
+    }
+  }
+  if ((iVar3 != 2) || (*(int *)(param_1 + 0x78) == 0)) {
+    return;
+  }
+  if (*(int *)(param_1 + 0x84) == 0) {
+    iVar3 = xmlRelaxNGValidatePopElement
+                      (*(int *)(param_1 + 0x78),*(undefined4 *)(*(int *)(param_1 + 0x14) + 8),iVar4)
+    ;
+    if (iVar3 != 1) {
+      *(int *)(param_1 + 0x80) = *(int *)(param_1 + 0x80) + 1;
+    }
+    return;
+  }
+  if (*(int *)(param_1 + 0x84) == iVar4) {
+    *(undefined4 *)(param_1 + 0x84) = 0;
+  }
+  return;
+}

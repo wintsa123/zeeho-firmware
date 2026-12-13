@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见调用方 __sanitizer_set_report_path。
+// 名称：FUN_000e2b5c
+// 地址：0xe2b5c
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000e2b5c(byte *param_1,byte *param_2)
+
+{
+  undefined4 uVar1;
+  byte bVar2;
+  byte bVar3;
+
+  bVar3 = *param_1;
+  bVar2 = *param_2;
+  if (bVar2 == bVar3) {
+    do {
+      if (bVar3 == 0) {
+        return 0;
+      }
+      param_1 = param_1 + 1;
+      bVar3 = *param_1;
+      param_2 = param_2 + 1;
+      bVar2 = *param_2;
+    } while (bVar3 == bVar2);
+  }
+  if (bVar3 < bVar2) {
+    uVar1 = 0xffffffff;
+  }
+  else {
+    uVar1 = 1;
+  }
+  return uVar1;
+}

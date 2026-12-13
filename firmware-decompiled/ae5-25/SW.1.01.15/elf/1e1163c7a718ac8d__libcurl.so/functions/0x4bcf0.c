@@ -1,0 +1,14 @@
+// 功能：功能未能确认。
+// 名称：FUN_0004bcf0
+// 地址：0x4bcf0
+// 组件：libcurl.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0004bcf0(int param_1)
+
+{
+  if (param_1 - 5U < 4) {
+    return *(undefined4 *)(&DAT_000614a8 + (param_1 - 5U) * 4);
+  }
+  return 3;
+}

@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 rtw_ps_deny、LeaveAllPowerSaveModeDirect 的调用。
+// 名称：rtw_hal_phydm_cal_trigger
+// 地址：0xa43ba
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_hal_phydm_cal_trigger(undefined4 param_1)
+
+{
+  rtw_ps_deny(param_1,5);
+  LeaveAllPowerSaveModeDirect(param_1);
+  rtw_phydm_iqk_trigger_all(param_1);
+  rtw_ps_deny_cancel(param_1,5);
+  return;
+}

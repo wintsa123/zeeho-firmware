@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 名称：FUN_0004cb40
+// 地址：0x4cb40
+// 组件：libnl-route-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0004cb40(int *param_1)
+
+{
+  void *__s;
+  int *piVar1;
+  int iVar2;
+
+  if (param_1 == (int *)0x0) {
+    piVar1 = __errno_location();
+    *piVar1 = 0x16;
+    return 1;
+  }
+  __s = malloc(0x60);
+  *param_1 = (int)__s;
+  if (__s == (void *)0x0) {
+    piVar1 = __errno_location();
+    *piVar1 = 0xc;
+    return 1;
+  }
+  memset(__s,0,0x60);
+  iVar2 = *param_1;
+  *(undefined4 *)(iVar2 + 0x14) = 0;
+  *(undefined4 *)(iVar2 + 0xc) = 0;
+  *(undefined4 *)(iVar2 + 0x10) = 0;
+  *(undefined4 *)(iVar2 + 0x24) = 0;
+  *(undefined4 *)(iVar2 + 0x28) = 0;
+  *(undefined4 *)(iVar2 + 0x2c) = 0;
+  *(undefined4 *)(iVar2 + 0x34) = 0;
+  *(undefined4 *)(iVar2 + 0x38) = 0;
+  *(undefined4 *)(iVar2 + 0x3c) = 0;
+  *(undefined4 *)(iVar2 + 4) = 0;
+  *(undefined4 *)(iVar2 + 8) = 0;
+  return 0;
+}

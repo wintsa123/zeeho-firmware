@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见对 char_for_nibble 的调用。
+// 名称：uuid128_to_str
+// 地址：0x1373f8
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void uuid128_to_str(int param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  undefined1 uVar3;
+  int iVar4;
+  uint uVar5;
+  byte *pbVar6;
+  int iVar7;
+
+  iVar2 = __stack_chk_guard;
+  pbVar6 = (byte *)(param_1 + -1);
+  uVar5 = 0;
+  iVar4 = 0;
+  do {
+    pbVar6 = pbVar6 + 1;
+    iVar7 = iVar4 + 2;
+    uVar3 = char_for_nibble(*pbVar6 >> 4);
+    (&DAT_0047db20)[iVar4] = uVar3;
+    uVar3 = char_for_nibble(*pbVar6 & 0xf);
+    uVar1 = uVar5 & 0xff;
+    uVar5 = uVar5 + 1;
+    (&DAT_0047db21)[iVar4] = uVar3;
+    if ((0x2a8 >> uVar1) << 0x1f < 0) {
+      iVar7 = iVar4 + 3;
+      (&DAT_0047db22)[iVar4] = 0x2d;
+    }
+    iVar4 = iVar7;
+  } while (uVar5 != 0x10);
+  if (iVar2 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(&DAT_0047db20);
+  }
+  return;
+}

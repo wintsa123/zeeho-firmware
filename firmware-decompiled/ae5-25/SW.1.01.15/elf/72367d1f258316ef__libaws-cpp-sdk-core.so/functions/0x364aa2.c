@@ -1,0 +1,24 @@
+// 功能：功能未能确认。
+// 名称：__relocate_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>
+// 地址：0x364aa2
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* unsigned char* std::__relocate_a<unsigned char*, unsigned char*, std::allocator<unsigned char>
+   >(unsigned char*, unsigned char*, unsigned char*, std::allocator<unsigned char>&) */
+
+uchar * std::__relocate_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>
+                  (uchar *param_1,uchar *param_2,uchar *param_3,allocator *param_4)
+
+{
+  uchar *puVar1;
+  uchar *puVar2;
+  uchar *puVar3;
+
+  puVar1 = __niter_base<unsigned_char*>(param_1);
+  puVar2 = __niter_base<unsigned_char*>(param_2);
+  puVar3 = __niter_base<unsigned_char*>(param_3);
+  puVar1 = (uchar *)__relocate_a_1<unsigned_char,unsigned_char>(puVar1,puVar2,puVar3,param_4);
+  return puVar1;
+}

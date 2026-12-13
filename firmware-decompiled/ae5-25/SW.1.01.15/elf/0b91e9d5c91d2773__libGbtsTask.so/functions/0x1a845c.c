@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 名称：CsrBtCmPropagateA2DPBitRateEvents
+// 地址：0x1a845c
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtCmPropagateA2DPBitRateEvents(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined1 uVar1;
+  undefined1 uVar2;
+  undefined2 uVar3;
+  int iVar4;
+  int iVar5;
+  undefined2 *puVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+
+  iVar4 = __stack_chk_guard;
+  uVar1 = *(undefined1 *)(param_3 + 0xc);
+  uVar7 = *(undefined4 *)(param_3 + 0x10);
+  uVar8 = *(undefined4 *)(param_3 + 4);
+  uVar2 = *(undefined1 *)(param_3 + 8);
+  uVar3 = *(undefined2 *)(param_3 + 10);
+  puVar6 = (undefined2 *)CsrPmemAlloc(0x14);
+  iVar5 = __stack_chk_guard;
+  *(undefined1 *)(puVar6 + 6) = uVar1;
+  *(undefined4 *)(puVar6 + 2) = uVar8;
+  *(undefined1 *)(puVar6 + 4) = uVar2;
+  puVar6[5] = uVar3;
+  *(undefined4 *)(puVar6 + 8) = uVar7;
+  *puVar6 = 0x8734;
+  if (iVar4 != iVar5) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  CsrSchedMessagePut(param_2,0x104,puVar6);
+  return;
+}

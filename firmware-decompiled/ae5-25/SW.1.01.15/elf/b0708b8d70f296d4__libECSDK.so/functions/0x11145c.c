@@ -1,0 +1,186 @@
+// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 名称：talkieLoop
+// 地址：0x11145c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x0011168a) */
+/* WARNING: Removing unreachable block (ram,0x0011169c) */
+/* WARNING: Removing unreachable block (ram,0x001116ac) */
+/* WARNING: Removing unreachable block (ram,0x001116e2) */
+/* WARNING: Removing unreachable block (ram,0x001116f0) */
+/* CarbitECSDK::P2CService::talkieLoop(void*) */
+
+void CarbitECSDK::P2CService::talkieLoop(void *param_1)
+
+{
+  char cVar1;
+  bool bVar2;
+  int iVar3;
+  undefined4 *puVar4;
+  int *piVar5;
+  uint uVar6;
+  int *piVar7;
+  uint *puVar8;
+  int iVar9;
+  int *piVar10;
+  uint local_40;
+  int iStack_3c;
+  pthread_mutex_t *local_38;
+  char local_34;
+  timespec local_30;
+
+  ecLog(1,1,"DEBUG","[P2CService]IMLoop: begin");
+LAB_0011148c:
+  DataMemoryBarrier(0x1b);
+  cVar1 = *(char *)((int)param_1 + 0x5c);
+  DataMemoryBarrier(0x1b);
+  do {
+    if (cVar1 == '\0') {
+LAB_001115fc:
+      ecLog(1,1,"DEBUG","[P2CService]IMLoop: end");
+      return;
+    }
+    std::call_once<void(&)()>
+              ((once_flag *)&Singleton<CarbitECSDK::ECContext>::sOnceFlag,
+               Singleton<CarbitECSDK::ECContext>::createInstance);
+    iVar3 = ECContext::getTransportLoop(Singleton<CarbitECSDK::ECContext>::sInstance);
+    if (iVar3 == 0) goto LAB_001115fc;
+    local_38 = (pthread_mutex_t *)((int)param_1 + 0x230);
+    local_34 = 0;
+    if (local_38 == (pthread_mutex_t *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      std::__throw_system_error(1);
+    }
+    iVar3 = pthread_mutex_lock(local_38);
+    if (iVar3 != 0) {
+                    /* WARNING: Subroutine does not return */
+      std::__throw_system_error(iVar3);
+    }
+    puVar4 = *(undefined4 **)((int)param_1 + 0x90);
+    local_34 = '\x01';
+    if (puVar4 == *(undefined4 **)((int)param_1 + 0xa0)) {
+      std::chrono::_V2::system_clock::now((system_clock *)&local_40);
+      iVar3 = local_40 + 1000000000;
+      iVar9 = iStack_3c + (uint)(0xc46535ff < local_40);
+      local_30.tv_sec = __aeabi_ldivmod(iVar3,iVar9,1000000000,0);
+      __aeabi_ldivmod(iVar3,iVar9,1000000000,0);
+      pthread_cond_timedwait((pthread_cond_t *)((int)param_1 + 0x158),local_38,&local_30);
+      std::chrono::_V2::system_clock::now((system_clock *)&local_40);
+    }
+    else {
+      puVar8 = (uint *)*puVar4;
+      piVar7 = (int *)puVar4[1];
+      if (piVar7 == (int *)0x0) {
+        if (puVar4 != (undefined4 *)(*(int *)((int)param_1 + 0x98) + -8)) goto LAB_00111556;
+LAB_001116d8:
+        std::
+        deque<std::shared_ptr<CarbitECSDK::AudioUnit>,std::allocator<std::shared_ptr<CarbitECSDK::AudioUnit>>>
+        ::_M_pop_front_aux((deque<std::shared_ptr<CarbitECSDK::AudioUnit>,std::allocator<std::shared_ptr<CarbitECSDK::AudioUnit>>>
+                            *)((int)param_1 + 0x88));
+      }
+      else {
+        piVar10 = piVar7 + 1;
+        DataMemoryBarrier(0x1b);
+        do {
+          ExclusiveAccess(piVar10);
+          bVar2 = (bool)hasExclusiveAccess(piVar10);
+        } while (!bVar2);
+        *piVar10 = *piVar10 + 1;
+        DataMemoryBarrier(0x1b);
+        puVar4 = *(undefined4 **)((int)param_1 + 0x90);
+        if (puVar4 == (undefined4 *)(*(int *)((int)param_1 + 0x98) + -8)) goto LAB_001116d8;
+        piVar10 = (int *)puVar4[1];
+        if (piVar10 != (int *)0x0) {
+          piVar5 = piVar10 + 1;
+          DataMemoryBarrier(0x1b);
+          do {
+            ExclusiveAccess(piVar5);
+            iVar3 = *piVar5;
+            bVar2 = (bool)hasExclusiveAccess(piVar5);
+          } while (!bVar2);
+          *piVar5 = iVar3 + -1;
+          DataMemoryBarrier(0x1b);
+          if (iVar3 == 1) {
+            (**(code **)(*piVar10 + 8))(piVar10);
+            DataMemoryBarrier(0x1b);
+            piVar5 = piVar10 + 2;
+            do {
+              ExclusiveAccess(piVar5);
+              iVar3 = *piVar5;
+              bVar2 = (bool)hasExclusiveAccess(piVar5);
+            } while (!bVar2);
+            *piVar5 = iVar3 + -1;
+            DataMemoryBarrier(0x1b);
+            if (iVar3 == 1) {
+              (**(code **)(*piVar10 + 0xc))(piVar10);
+            }
+          }
+          puVar4 = *(undefined4 **)((int)param_1 + 0x90);
+        }
+LAB_00111556:
+        *(undefined4 **)((int)param_1 + 0x90) = puVar4 + 2;
+      }
+      if (local_34 == '\0') {
+                    /* WARNING: Subroutine does not return */
+        std::__throw_system_error(1);
+      }
+      if (local_38 != (pthread_mutex_t *)0x0) {
+        pthread_mutex_unlock(local_38);
+        local_34 = '\0';
+      }
+      uVar6 = *puVar8;
+      if (uVar6 == 0x200d0) {
+        (**(code **)(**(int **)((int)param_1 + 0x44) + 0x2c))(*(int **)((int)param_1 + 0x44),3);
+      }
+      else if (uVar6 < 0x200d1) {
+        if (uVar6 == 0x20090) {
+          (**(code **)(**(int **)((int)param_1 + 0x44) + 0x20))
+                    (*(int **)((int)param_1 + 0x44),3,puVar8[4]);
+        }
+        else if (uVar6 == 0x200a0) {
+          (**(code **)(**(int **)((int)param_1 + 0x44) + 0x28))
+                    (*(int **)((int)param_1 + 0x44),3,*(undefined4 *)puVar8[4]);
+        }
+      }
+      else if (uVar6 == 0x200e0) {
+        (**(code **)(**(int **)((int)param_1 + 0x44) + 0x30))(*(int **)((int)param_1 + 0x44),3);
+      }
+      else if (uVar6 == 0x60000020) {
+        (**(code **)(**(int **)((int)param_1 + 0x44) + 0x24))
+                  (*(int **)((int)param_1 + 0x44),3,puVar8[4],puVar8[2]);
+      }
+      if (piVar7 != (int *)0x0) {
+        piVar10 = piVar7 + 1;
+        DataMemoryBarrier(0x1b);
+        do {
+          ExclusiveAccess(piVar10);
+          iVar3 = *piVar10;
+          bVar2 = (bool)hasExclusiveAccess(piVar10);
+        } while (!bVar2);
+        *piVar10 = iVar3 + -1;
+        DataMemoryBarrier(0x1b);
+        if (iVar3 == 1) {
+          (**(code **)(*piVar7 + 8))(piVar7);
+          DataMemoryBarrier(0x1b);
+          piVar10 = piVar7 + 2;
+          do {
+            ExclusiveAccess(piVar10);
+            iVar3 = *piVar10;
+            bVar2 = (bool)hasExclusiveAccess(piVar10);
+          } while (!bVar2);
+          *piVar10 = iVar3 + -1;
+          DataMemoryBarrier(0x1b);
+          if (iVar3 == 1) {
+            (**(code **)(*piVar7 + 0xc))(piVar7);
+          }
+        }
+      }
+    }
+    if ((local_34 == '\0') || (local_38 == (pthread_mutex_t *)0x0)) goto LAB_0011148c;
+    pthread_mutex_unlock(local_38);
+    DataMemoryBarrier(0x1b);
+    cVar1 = *(char *)((int)param_1 + 0x5c);
+    DataMemoryBarrier(0x1b);
+  } while( true );
+}

@@ -1,0 +1,1721 @@
+[
+  {
+    "address": "0x2a000",
+    "name": "fileName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::fileName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a004",
+    "name": "waitForReadyRead",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::waitForReadyRead",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a008",
+    "name": "close",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileDevice::close",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a00c",
+    "name": "read",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::read",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a014",
+    "name": "remove",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::remove",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a018",
+    "name": "activate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::activate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a01c",
+    "name": "~QFile",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::~QFile",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a024",
+    "name": "eventFilter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::eventFilter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a028",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaRecorderControl::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a02c",
+    "name": "QAudioInputSelectorControl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInputSelectorControl::QAudioInputSelectorControl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a030",
+    "name": "childEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::childEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a034",
+    "name": "arg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::arg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a038",
+    "name": "QMediaContainerControl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaContainerControl::QMediaContainerControl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a03c",
+    "name": "fromRawData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QByteArray::fromRawData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a040",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a044",
+    "name": "write",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::write",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a048",
+    "name": "~QAudioFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::~QAudioFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a04c",
+    "name": "QMediaRecorderControl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaRecorderControl::QMediaRecorderControl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a050",
+    "name": "metaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::metaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a054",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a058",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioDeviceInfo::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a05c",
+    "name": "availableDevices",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioDeviceInfo::availableDevices",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a060",
+    "name": "setBitRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::setBitRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a064",
+    "name": "resume",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInput::resume",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a068",
+    "name": "setByteOrder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::setByteOrder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a06c",
+    "name": "QMutex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMutex::QMutex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a070",
+    "name": "QFileInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileInfo::QFileInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a074",
+    "name": "~QMediaRecorderControl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaRecorderControl::~QMediaRecorderControl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a078",
+    "name": "codec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::codec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a07c",
+    "name": "midRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::midRef",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a080",
+    "name": "arg",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::arg",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a084",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a088",
+    "name": "isRelative",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::isRelative",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a090",
+    "name": "isRelative",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileInfo::isRelative",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a094",
+    "name": "dynamicMetaObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObjectData::dynamicMetaObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a098",
+    "name": "disconnectNotify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::disconnectNotify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a09c",
+    "name": "~QAudioEncoderSettingsControl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettingsControl::~QAudioEncoderSettingsControl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0a0",
+    "name": "codec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::codec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0a8",
+    "name": "homePath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDir::homePath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0ac",
+    "name": "warning",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMessageLogger::warning",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0b0",
+    "name": "channelCount",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::channelCount",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0b4",
+    "name": "detach",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0b8",
+    "name": "setFileName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::setFileName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0bc",
+    "name": "isWritable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileInfo::isWritable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0c0",
+    "name": "readData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileDevice::readData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0c4",
+    "name": "~QAudioInputSelectorControl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInputSelectorControl::~QAudioInputSelectorControl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0c8",
+    "name": "QUrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::QUrl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0cc",
+    "name": "~QUrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::~QUrl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0d0",
+    "name": "byteOrder",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::byteOrder",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0d4",
+    "name": "setPermissions",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::setPermissions",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0d8",
+    "name": "quality",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::quality",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0dc",
+    "name": "setSampleSize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::setSampleSize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0e0",
+    "name": "fromAscii_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromAscii_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0f4",
+    "name": "customEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::customEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0f8",
+    "name": "permissions",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::permissions",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a0fc",
+    "name": "setChannelCount",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::setChannelCount",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a100",
+    "name": "operator.delete",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.delete",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a104",
+    "name": "encodingMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::encodingMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a108",
+    "name": "__aeabi_atexit",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a110",
+    "name": "QAudioInput",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInput::QAudioInput",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a114",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a118",
+    "name": "resize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::resize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a11c",
+    "name": "readLineData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileDevice::readLineData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a120",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettingsControl::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a124",
+    "name": "channelCount",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::channelCount",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a128",
+    "name": "processedUSecs",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInput::processedUSecs",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a12c",
+    "name": "QMediaAudioProbeControl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaAudioProbeControl::QMediaAudioProbeControl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a130",
+    "name": "timerEvent",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::timerEvent",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a134",
+    "name": "deallocate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QArrayData::deallocate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a138",
+    "name": "~QMediaService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaService::~QMediaService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a13c",
+    "name": "reset",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::reset",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a144",
+    "name": "setEncodingMode",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::setEncodingMode",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a148",
+    "name": "setSampleRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::setSampleRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a14c",
+    "name": "writeData",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileDevice::writeData",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a150",
+    "name": "QAudioEncoderSettingsControl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettingsControl::QAudioEncoderSettingsControl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a158",
+    "name": "isNull",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioDeviceInfo::isNull",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a15c",
+    "name": "isLocalFile",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::isLocalFile",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a160",
+    "name": "absoluteFilePath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDir::absoluteFilePath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a164",
+    "name": "setSampleType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::setSampleType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a168",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaServiceProviderPlugin::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a16c",
+    "name": "~QAudioDeviceInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioDeviceInfo::~QAudioDeviceInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a170",
+    "name": "QAudioBuffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioBuffer::QAudioBuffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a174",
+    "name": "QFile",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::QFile",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a178",
+    "name": "suspend",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInput::suspend",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a17c",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a180",
+    "name": "currentPath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDir::currentPath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a188",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInputSelectorControl::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a18c",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaAudioProbeControl::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a194",
+    "name": "pos",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileDevice::pos",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a198",
+    "name": "endsWith",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::endsWith",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a19c",
+    "name": "QAudioDeviceInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioDeviceInfo::QAudioDeviceInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1a0",
+    "name": "fromLatin1_helper",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::fromLatin1_helper",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1a4",
+    "name": "bytesToWrite",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::bytesToWrite",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1a8",
+    "name": "size",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::size",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1ac",
+    "name": "filePath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDir::filePath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1b0",
+    "name": "nearestFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioDeviceInfo::nearestFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1b4",
+    "name": "atEnd",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileDevice::atEnd",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1b8",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaServiceProviderPlugin::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1bc",
+    "name": "toString",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::toString",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1c0",
+    "name": "preferredFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioDeviceInfo::preferredFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1c4",
+    "name": "__aeabi_ldivmod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_ldivmod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1c8",
+    "name": "tempPath",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDir::tempPath",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1cc",
+    "name": "activeInputChanged",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInputSelectorControl::activeInputChanged",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1d0",
+    "name": "tr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::tr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1d8",
+    "name": "setSampleRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::setSampleRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1dc",
+    "name": "~QMutex",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMutex::~QMutex",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1e0",
+    "name": "QAudioFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::QAudioFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1e4",
+    "name": "__cxa_guard_acquire",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1e8",
+    "name": "bitRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::bitRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1ec",
+    "name": "~QFileInfo",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileInfo::~QFileInfo",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1f0",
+    "name": "stop",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInput::stop",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a1f8",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaService::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a204",
+    "name": "supportedSampleRates",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioDeviceInfo::supportedSampleRates",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a208",
+    "name": "qstrcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::qstrcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a20c",
+    "name": "isValid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::isValid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a210",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a218",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a21c",
+    "name": "operator.new",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator.new",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a220",
+    "name": "toLocalFile",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::toLocalFile",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a224",
+    "name": "dispose",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::dispose",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a228",
+    "name": "isValid",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::isValid",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a22c",
+    "name": "invokeMethod",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::invokeMethod",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a230",
+    "name": "QStringList_contains",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtPrivate::QStringList_contains",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a234",
+    "name": "isEmpty",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::isEmpty",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a238",
+    "name": "isSequential",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileDevice::isSequential",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a23c",
+    "name": "lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMutex::lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a240",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaContainerControl::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a248",
+    "name": "QObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::QObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a24c",
+    "name": "~QMediaServiceProviderFactoryInterface",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaServiceProviderFactoryInterface::~QMediaServiceProviderFactoryInterface",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a254",
+    "name": "connect",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::connect",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a258",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaRecorderControl::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a25c",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaAudioProbeControl::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a260",
+    "name": "QAudioEncoderSettings",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::QAudioEncoderSettings",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a264",
+    "name": "seek",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileDevice::seek",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a268",
+    "name": "compare",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::compare",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a26c",
+    "name": "toInt",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QStringRef::toInt",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a270",
+    "name": "deviceName",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioDeviceInfo::deviceName",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a274",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a278",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a27c",
+    "name": "__cxa_guard_release",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a280",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a284",
+    "name": "strlen",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strlen",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a28c",
+    "name": "sampleRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::sampleRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a294",
+    "name": "waitForBytesWritten",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::waitForBytesWritten",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a298",
+    "name": "setCodec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::setCodec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a29c",
+    "name": "sampleSize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::sampleSize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2a0",
+    "name": "bytesAvailable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::bytesAvailable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2a4",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettingsControl::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2a8",
+    "name": "normalizedType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::normalizedType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2ac",
+    "name": "unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMutex::unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2b0",
+    "name": "~QMediaContainerControl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaContainerControl::~QMediaContainerControl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2b4",
+    "name": "registerNormalizedType",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaType::registerNormalizedType",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2b8",
+    "name": "fromLocalFile",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::fromLocalFile",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2bc",
+    "name": "QDir",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDir::QDir",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2c0",
+    "name": "exists",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDir::exists",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2c4",
+    "name": "strcmp",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::strcmp",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2c8",
+    "name": "start",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInput::start",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2cc",
+    "name": "entryList",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDir::entryList",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2d0",
+    "name": "setChannelCount",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::setChannelCount",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2d4",
+    "name": "~QObject",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::~QObject",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2d8",
+    "name": "_ITM_deregisterTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2dc",
+    "name": "compare",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QString::compare",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2e0",
+    "name": "operator!=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::operator!=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2e4",
+    "name": "~QAudioBuffer",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioBuffer::~QAudioBuffer",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2e8",
+    "name": "QMediaService",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaService::QMediaService",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2ec",
+    "name": "canReadLine",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QIODevice::canReadLine",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2f0",
+    "name": "connectNotify",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::connectNotify",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2f4",
+    "name": "defaultInputDevice",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioDeviceInfo::defaultInputDevice",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2f8",
+    "name": "event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QObject::event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a2fc",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaContainerControl::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a300",
+    "name": "~QMediaAudioProbeControl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaAudioProbeControl::~QMediaAudioProbeControl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a304",
+    "name": "QAudioFormat",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::QAudioFormat",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a308",
+    "name": "detach_grow",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::detach_grow",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a30c",
+    "name": "~Connection",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::Connection::~Connection",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a310",
+    "name": "append",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QListData::append",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a314",
+    "name": "operator==",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::operator==",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a318",
+    "name": "setCodec",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::setCodec",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a31c",
+    "name": "cast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMetaObject::cast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a320",
+    "name": "~QDir",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDir::~QDir",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a324",
+    "name": "__gmon_start__",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__gmon_start__",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a328",
+    "name": "QDir",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QDir::QDir",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a32c",
+    "name": "_ITM_registerTMCloneTable",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_ITM_registerTMCloneTable",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a330",
+    "name": "qt_metacall",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioInputSelectorControl::qt_metacall",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a334",
+    "name": "isDir",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFileInfo::isDir",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a338",
+    "name": "__cxa_finalize",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__cxa_finalize",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a33c",
+    "name": "QUrl",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QUrl::QUrl",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a340",
+    "name": "open",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QFile::open",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a344",
+    "name": "qt_metacast",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QMediaService::qt_metacast",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a348",
+    "name": "operator=",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioFormat::operator=",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a34c",
+    "name": "sampleRate",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QAudioEncoderSettings::sampleRate",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x2a350",
+    "name": "getAndRef",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 rtw_btcoex_LPS_Enter 的调用。
+// 名称：halbtcoutsrc_EnterLps
+// 地址：0xa700a
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void halbtcoutsrc_EnterLps(int param_1)
+
+{
+  if (*(char *)(param_1 + 0x30f) == '\0') {
+    *(undefined1 *)(param_1 + 0x3e) = 1;
+    *(undefined1 *)(param_1 + 0x3f) = 1;
+    rtw_btcoex_LPS_Enter(*(undefined4 *)(param_1 + 4));
+  }
+  return;
+}

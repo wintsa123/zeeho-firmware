@@ -1,0 +1,46 @@
+// 功能：功能未能确认；可见对 __xmlIndentTreeOutput、xmlOutputBufferWrite 的调用。
+// 名称：FUN_000c0e20
+// 地址：0xc0e20
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+void FUN_000c0e20(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  if (param_2 == 0) {
+    return;
+  }
+  uVar3 = *(undefined4 *)(param_1 + 0x18);
+  do {
+    while (((*(int *)(param_1 + 0x28) == 1 &&
+            (piVar1 = (int *)__xmlIndentTreeOutput(), *piVar1 != 0)) && (*(int *)(param_2 + 4) == 1)
+           )) {
+      iVar2 = *(int *)(param_1 + 0x24);
+      if (*(int *)(param_1 + 0x6c) <= *(int *)(param_1 + 0x24)) {
+        iVar2 = *(int *)(param_1 + 0x6c);
+      }
+      xmlOutputBufferWrite
+                (uVar3,*(int *)(param_1 + 0x70) * iVar2,param_1 + 0x2c,*(int *)(param_1 + 0x70),
+                 param_4);
+      FUN_000c02c4(param_1,param_2);
+      if (*(int *)(param_1 + 0x28) == 1) goto LAB_000c0e88;
+LAB_000c0e48:
+      param_2 = *(int *)(param_2 + 0x18);
+      if (param_2 == 0) {
+        return;
+      }
+    }
+    FUN_000c02c4(param_1,param_2);
+    if (*(int *)(param_1 + 0x28) != 1) goto LAB_000c0e48;
+LAB_000c0e88:
+    xmlOutputBufferWrite(uVar3,1,"\n");
+    param_2 = *(int *)(param_2 + 0x18);
+    if (param_2 == 0) {
+      return;
+    }
+  } while( true );
+}

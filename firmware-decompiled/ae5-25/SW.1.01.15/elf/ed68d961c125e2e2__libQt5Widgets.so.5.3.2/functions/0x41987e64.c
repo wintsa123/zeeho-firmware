@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 QHashData::previousNode 的调用。
+// 名称：FUN_41987e64
+// 地址：0x41987e64
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+Node * FUN_41987e64(Node *param_1,Node *param_2,undefined4 param_3)
+
+{
+  Node *pNVar1;
+  Node *local_20;
+  Node *local_1c;
+  undefined4 uStack_18;
+
+  local_20 = param_1;
+  local_1c = param_2;
+  uStack_18 = param_3;
+  FUN_41987550(&local_20);
+  pNVar1 = local_20;
+  while( true ) {
+    FUN_41986b2a(&local_1c,&local_20);
+    if (local_1c == pNVar1) break;
+    pNVar1 = (Node *)QHashData::previousNode(pNVar1);
+    FUN_41987e00(&local_1c,param_1,pNVar1 + 8);
+  }
+  FUN_41986784(&local_20);
+  return param_1;
+}

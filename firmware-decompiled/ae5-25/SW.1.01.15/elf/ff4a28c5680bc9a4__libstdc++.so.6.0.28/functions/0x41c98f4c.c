@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 std::exception::what 的调用。
+// 名称：what
+// 地址：0x41c98f4c
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+void std::exception::what(void)
+
+{
+  what();
+  return;
+}

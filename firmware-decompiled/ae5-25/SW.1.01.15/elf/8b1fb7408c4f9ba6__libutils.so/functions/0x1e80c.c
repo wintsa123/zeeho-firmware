@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 RefBase::decStrong 的调用。
+// 名称：threadDestructor
+// 地址：0x1e80c
+// 组件：libutils.so
+// 反编译器：Ghidra 12.2
+
+/* android::Looper::threadDestructor(void*) */
+
+void android::Looper::threadDestructor(void *param_1)
+
+{
+  if (param_1 == (void *)0x0) {
+    return;
+  }
+  RefBase::decStrong(param_1,threadDestructor);
+  return;
+}

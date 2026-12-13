@@ -1,0 +1,103 @@
+// 功能：功能未能确认；可见复制指定字节数的内存、逐字节比较两段内存的操作。
+// 名称：FUN_001652d0
+// 地址：0x1652d0
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+int FUN_001652d0(int *param_1,undefined4 *param_2)
+
+{
+  byte *pbVar1;
+  int iVar2;
+  undefined1 *puVar3;
+  undefined1 *puVar4;
+  int iVar5;
+  int iVar6;
+  uint uVar7;
+  int *piVar8;
+  uint *puVar9;
+  undefined1 auStack_38 [15];
+  byte abStack_29 [21];
+
+  param_1 = (int *)*param_1;
+  puVar4 = auStack_38;
+  puVar3 = auStack_38;
+  piVar8 = (int *)*param_2;
+  if (*param_1 == 0) {
+    puVar9 = (uint *)param_1[1];
+    uVar7 = *puVar9;
+    if (uVar7 < 5) {
+      if (uVar7 != 0) {
+        puVar3 = memcpy(auStack_38,(void *)puVar9[2],uVar7);
+        if ((puVar9[3] & 7) != 0) {
+          puVar3[uVar7 - 1] = puVar3[uVar7 - 1] & ~(byte)(0xff >> (8 - (puVar9[3] & 7) & 0xff));
+        }
+      }
+      memset(puVar3 + uVar7,0,4 - uVar7);
+      iVar5 = *piVar8;
+      iVar6 = uVar7 * 8 - (puVar9[3] & 7);
+      goto joined_r0x00165374;
+    }
+LAB_001652f0:
+    iVar2 = -1;
+  }
+  else {
+    if (*param_1 == 1) {
+      puVar9 = *(uint **)param_1[1];
+      uVar7 = *puVar9;
+      if (4 < uVar7) goto LAB_001652f0;
+      if (uVar7 != 0) {
+        puVar4 = memcpy(auStack_38,(void *)puVar9[2],uVar7);
+        if ((puVar9[3] & 7) != 0) {
+          puVar4[uVar7 - 1] = puVar4[uVar7 - 1] & ~(byte)(0xff >> (8 - (puVar9[3] & 7) & 0xff));
+        }
+      }
+      iVar6 = 0x20;
+      memset(puVar4 + uVar7,0,4 - uVar7);
+    }
+    else {
+      iVar6 = 0;
+    }
+    iVar5 = *piVar8;
+joined_r0x00165374:
+    if (iVar5 == 0) {
+      puVar9 = (uint *)piVar8[1];
+      uVar7 = *puVar9;
+      if (4 < uVar7) goto LAB_001652f0;
+      pbVar1 = abStack_29 + 1;
+      if (uVar7 != 0) {
+        memcpy(pbVar1,(void *)puVar9[2],uVar7);
+        if ((puVar9[3] & 7) != 0) {
+          pbVar1[uVar7 - 1] = pbVar1[uVar7 - 1] & ~(byte)(0xff >> (8 - (puVar9[3] & 7) & 0xff));
+        }
+      }
+      memset(pbVar1 + uVar7,0,4 - uVar7);
+      iVar5 = uVar7 * 8 - (puVar9[3] & 7);
+      iVar2 = memcmp(auStack_38,pbVar1,4);
+    }
+    else {
+      if (iVar5 == 1) {
+        puVar9 = *(uint **)piVar8[1];
+        uVar7 = *puVar9;
+        if (4 < uVar7) goto LAB_001652f0;
+        pbVar1 = abStack_29 + 1;
+        if (uVar7 != 0) {
+          memcpy(pbVar1,(void *)puVar9[2],uVar7);
+          if ((puVar9[3] & 7) != 0) {
+            pbVar1[uVar7 - 1] = pbVar1[uVar7 - 1] & ~(byte)(0xff >> (8 - (puVar9[3] & 7) & 0xff));
+          }
+        }
+        iVar5 = 0x20;
+        memset(pbVar1 + uVar7,0,4 - uVar7);
+      }
+      else {
+        iVar5 = 0;
+      }
+      iVar2 = memcmp(auStack_38,abStack_29 + 1,4);
+    }
+    if (iVar2 == 0) {
+      return iVar6 - iVar5;
+    }
+  }
+  return iVar2;
+}

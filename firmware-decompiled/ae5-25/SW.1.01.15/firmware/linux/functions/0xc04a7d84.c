@@ -1,0 +1,16 @@
+// 功能：功能未能确认。
+// 名称：single_next
+// 地址：0xc04a7d84
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void single_next(undefined4 param_1,undefined4 param_2,uint *param_3)
+
+{
+  uint uVar1;
+
+  uVar1 = *param_3;
+  *param_3 = uVar1 + 1;
+  param_3[1] = param_3[1] + (uint)(0xfffffffe < uVar1);
+  return;
+}

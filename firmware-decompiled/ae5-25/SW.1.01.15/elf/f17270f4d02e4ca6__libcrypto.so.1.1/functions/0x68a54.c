@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 CRYPTO_free 的调用。
+// 名称：ASN1_OBJECT_free
+// 地址：0x68a54
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+void ASN1_OBJECT_free(ASN1_OBJECT *a)
+
+{
+  int iVar1;
+
+  if (a == (ASN1_OBJECT *)0x0) {
+    return;
+  }
+  iVar1 = a->flags;
+  if (iVar1 << 0x1d < 0) {
+    CRYPTO_free(a->sn);
+    CRYPTO_free(a->ln);
+    iVar1 = a->flags;
+    a->sn = (char *)0x0;
+    a->ln = (char **)0x0;
+  }
+  if (iVar1 << 0x1c < 0) {
+    CRYPTO_free(a->data);
+    iVar1 = a->flags;
+    a->length = 0;
+    a->data = (uchar *)0x0;
+  }
+  if (iVar1 << 0x1f < 0) {
+    CRYPTO_free(a);
+    return;
+  }
+  return;
+}

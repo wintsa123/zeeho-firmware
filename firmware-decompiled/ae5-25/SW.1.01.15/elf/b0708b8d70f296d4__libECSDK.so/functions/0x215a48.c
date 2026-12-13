@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 BIO_new_fp、ERR_put_error 的调用。
+// 名称：CONF_load_fp
+// 地址：0x215a48
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+lhash_st_CONF_VALUE * CONF_load_fp(lhash_st_CONF_VALUE *conf,FILE *fp,long *eline)
+
+{
+  BIO *bp;
+  lhash_st_CONF_VALUE *plVar1;
+
+  bp = BIO_new_fp(fp,0);
+  if (bp == (BIO *)0x0) {
+    ERR_put_error(0xe,0x67,7,"conf_lib.c",0x7a);
+    plVar1 = (lhash_st_CONF_VALUE *)0x0;
+  }
+  else {
+    plVar1 = CONF_load_bio(conf,bp,eline);
+    BIO_free(bp);
+  }
+  return plVar1;
+}

@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 android::FdPrinter::~FdPrinter 的调用。
+// 名称：~FdPrinter
+// 地址：0x1ad58
+// 组件：libutils.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall android::FdPrinter::~FdPrinter(FdPrinter *this)
+
+{
+  ~FdPrinter(this);
+  return;
+}

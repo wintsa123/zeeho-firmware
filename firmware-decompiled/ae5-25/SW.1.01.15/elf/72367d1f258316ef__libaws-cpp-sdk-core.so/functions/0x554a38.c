@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见调用方 aws_is_ipv6。
+// 名称：FUN_00554a38
+// 地址：0x554a38
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+undefined1 FUN_00554a38(int param_1,char *param_2,char param_3)
+
+{
+  undefined1 uVar1;
+
+  if ((param_1 == 0) || (param_3 != *param_2)) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 1;
+  }
+  return uVar1;
+}

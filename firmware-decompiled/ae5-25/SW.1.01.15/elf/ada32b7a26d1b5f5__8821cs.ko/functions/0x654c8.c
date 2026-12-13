@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见调用方 aes_gcm_ae。
+// 名称：FUN_000654c8
+// 地址：0x654c8
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void FUN_000654c8(int param_1)
+
+{
+  int iVar1;
+
+  iVar1 = ((uint)*(byte *)(param_1 + 0xd) << 0x10 | (uint)*(byte *)(param_1 + 0xc) << 0x18 |
+           (uint)*(byte *)(param_1 + 0xf) | (uint)*(byte *)(param_1 + 0xe) << 8) + 1;
+  *(char *)(param_1 + 0xc) = (char)((uint)iVar1 >> 0x18);
+  *(char *)(param_1 + 0xd) = (char)((uint)iVar1 >> 0x10);
+  *(char *)(param_1 + 0xe) = (char)((uint)iVar1 >> 8);
+  *(char *)(param_1 + 0xf) = (char)iVar1;
+  return;
+}

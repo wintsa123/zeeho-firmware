@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 QArrayData::allocate 的调用。
+// 名称：FUN_418a82b8
+// 地址：0x418a82b8
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_418a82b8(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint *puVar2;
+
+  puVar2 = (uint *)*param_1;
+  if (1 < *puVar2) {
+    if ((puVar2[2] & 0x7fffffff) == 0) {
+      iVar1 = QArrayData::allocate(8,4,0,2);
+      *param_1 = iVar1;
+    }
+    else {
+      FUN_4189ae40(param_1,puVar2[1],puVar2[2] & 0x7fffffff,0,param_4);
+    }
+  }
+  return *(int *)(*param_1 + 0xc) + *param_1;
+}

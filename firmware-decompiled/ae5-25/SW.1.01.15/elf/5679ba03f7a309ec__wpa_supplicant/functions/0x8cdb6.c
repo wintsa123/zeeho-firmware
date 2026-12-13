@@ -1,0 +1,14 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x568 处的操作。
+// 名称：FUN_0008cdb6
+// 地址：0x8cdb6
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void FUN_0008cdb6(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)(param_1 + 0x568) = 0;
+  FUN_0008cda0(param_1,0,param_3,param_4,param_1,param_2,param_3);
+  FUN_00020d64(param_1,0,1,2,"TKIP countermeasures ended");
+  return;
+}

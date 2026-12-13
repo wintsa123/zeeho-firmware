@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 std::logic_error::~logic_error 的调用。
+// 名称：~logic_error
+// 地址：0xe3628
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall std::logic_error::~logic_error(logic_error *this)
+
+{
+  ~logic_error(this);
+  return;
+}

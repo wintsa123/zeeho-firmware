@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 BIO_new_fp、ERR_put_error 的调用。
+// 名称：i2d_PKCS8PrivateKey_fp
+// 地址：0x1e35f8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int i2d_PKCS8PrivateKey_fp
+              (FILE *fp,EVP_PKEY *x,EVP_CIPHER *enc,char *kstr,int klen,undefined1 *cb,void *u)
+
+{
+  BIO *a;
+  int iVar1;
+
+  a = BIO_new_fp(fp,0);
+  if (a == (BIO *)0x0) {
+    ERR_put_error(9,0x7d,7,"pem_pk8.c",0xe8);
+    return 0;
+  }
+  iVar1 = FUN_001e3350(a,x,1,0xffffffff,enc,kstr,klen,cb,u);
+  BIO_free(a);
+  return iVar1;
+}

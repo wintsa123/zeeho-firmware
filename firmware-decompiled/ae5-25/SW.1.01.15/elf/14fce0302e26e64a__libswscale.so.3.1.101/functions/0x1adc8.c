@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_log 的调用。
+// 名称：FUN_0001adc8
+// 地址：0x1adc8
+// 组件：libswscale.so.3.1.101
+// 反编译器：Ghidra 12.2
+
+void FUN_0001adc8(ushort *param_1,ushort *param_2,undefined4 param_3,undefined4 param_4,int param_5,
+                 int *param_6)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  ushort *puVar6;
+  ushort *puVar7;
+
+  iVar3 = *param_6;
+  iVar4 = param_6[1];
+  iVar5 = param_6[2];
+  if (0 < param_5) {
+    puVar6 = param_1;
+    do {
+      iVar1 = av_pix_fmt_desc_get(0x2f);
+      if (iVar1 == 0) {
+        av_log(0,0,"Assertion %s failed at %s:%d\n",&DAT_00045f10,"libswscale/swscale_internal.h",
+               0x283);
+                    /* WARNING: Subroutine does not return */
+        abort();
+      }
+      if ((int)((uint)*(byte *)(iVar1 + 7) << 0x1f) < 0) {
+        uVar2 = (*param_2 & 0xff) << 8 | (uint)(*param_2 >> 8);
+      }
+      else {
+        uVar2 = (uint)*param_2;
+      }
+      puVar7 = puVar6 + 1;
+      *puVar6 = (ushort)(iVar5 * (uVar2 & 0xf800) +
+                         iVar3 * 0x800 * (uVar2 & 0x1f) + iVar4 * 0x20 * (uVar2 & 0x7e0) + 0x8010000
+                        >> 0x11);
+      puVar6 = puVar7;
+      param_2 = param_2 + 1;
+    } while (param_1 + param_5 != puVar7);
+  }
+  return;
+}

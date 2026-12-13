@@ -1,0 +1,43 @@
+// 功能：功能未能确认。
+// 名称：FUN_00035638
+// 地址：0x35638
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00035638(int param_1,int param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+
+  if ((param_2 == 0) || (param_3 == 0)) {
+    if (param_1 - 0x148cU < 0x3d) {
+LAB_00035692:
+      uVar1 = 1;
+    }
+    else if (param_1 - 0x157cU < 0xc9) {
+      uVar1 = 1;
+    }
+    else {
+      uVar1 = 0;
+    }
+  }
+  else {
+    iVar2 = 0;
+    iVar3 = 0;
+    while( true ) {
+      for (; iVar4 = iVar2 * 0x19c + param_2, iVar3 < *(int *)(iVar4 + 4); iVar3 = iVar3 + 1) {
+        iVar4 = iVar3 * 0x68 + *(int *)(iVar4 + 8);
+        if ((*(int *)(iVar4 + 4) == param_1) && (*(int *)(iVar4 + 8) << 0x1c < 0))
+        goto LAB_00035692;
+      }
+      iVar2 = iVar2 + 1;
+      if (param_3 <= iVar2) break;
+      iVar3 = 0;
+    }
+    uVar1 = 0;
+  }
+  return uVar1;
+}

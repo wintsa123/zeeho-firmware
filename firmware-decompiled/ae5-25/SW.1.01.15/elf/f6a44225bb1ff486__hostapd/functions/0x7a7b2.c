@@ -1,0 +1,78 @@
+// 功能：功能未能确认；函数体调用了 FUN_000270e8。
+// 名称：FUN_0007a7b2
+// 地址：0x7a7b2
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+byte * FUN_0007a7b2(int *param_1,byte *param_2)
+
+{
+  int iVar1;
+  byte bVar2;
+  int iVar3;
+  byte *pbVar4;
+  byte *pbVar5;
+  int iVar6;
+  bool bVar7;
+
+  if (*(int *)(*param_1 + 0x46c) != 0) {
+    *param_2 = 1;
+    iVar6 = *(int *)(*param_1 + 0x468);
+    iVar3 = param_1[1];
+    if ((*(int *)(iVar3 + 0x120) != 0) && (*(int *)(iVar3 + 300) != 0)) {
+      iVar6 = iVar6 + 1;
+    }
+    if ((*(int *)(iVar3 + 0x138) != 0) && (*(int *)(iVar3 + 0x13c) != 0)) {
+      iVar6 = iVar6 + 1;
+    }
+    if (((*(int *)(param_1[2] + 0x44c) == 1) || (iVar3 = FUN_000270e8(), iVar3 == 2)) &&
+       (*(int *)(param_1[2] + 0x44c) != 3)) {
+      bVar7 = (*(uint *)(param_1[2] + 0x180) & 0xc00) != 0;
+      if (bVar7) {
+        iVar6 = iVar6 + 1;
+      }
+    }
+    else {
+      bVar7 = false;
+    }
+    iVar3 = 0;
+    if (7 < iVar6) {
+      iVar6 = 8;
+    }
+    param_2[1] = (byte)iVar6;
+    pbVar4 = param_2 + 2;
+    while( true ) {
+      pbVar5 = pbVar4;
+      if ((*(int *)(*param_1 + 0x468) <= iVar3) || (iVar6 <= iVar3)) break;
+      bVar2 = (byte)(*(int *)(*(int *)(*param_1 + 0x46c) + iVar3 * 8) / 5);
+      *pbVar5 = bVar2;
+      iVar1 = iVar3 * 8;
+      iVar3 = iVar3 + 1;
+      pbVar4 = pbVar5 + 1;
+      if (*(int *)(*(int *)(*param_1 + 0x46c) + iVar1 + 4) << 0x1f < 0) {
+        *pbVar5 = bVar2 | 0x80;
+      }
+    }
+    pbVar4 = pbVar5;
+    if (((*(int *)(param_1[1] + 0x120) != 0) && (*(int *)(param_1[1] + 300) != 0)) && (iVar3 < 8)) {
+      iVar3 = iVar3 + 1;
+      pbVar4 = pbVar5 + 1;
+      *pbVar5 = 0xff;
+    }
+    pbVar5 = pbVar4;
+    if ((*(int *)(param_1[1] + 0x138) != 0) && (*(int *)(param_1[1] + 0x13c) != 0)) {
+      if (7 < iVar3) {
+        return pbVar4;
+      }
+      iVar3 = iVar3 + 1;
+      pbVar5 = pbVar4 + 1;
+      *pbVar4 = 0xfe;
+    }
+    param_2 = pbVar5;
+    if ((bVar7) && (iVar3 < 8)) {
+      param_2 = pbVar5 + 1;
+      *pbVar5 = 0xfb;
+    }
+  }
+  return param_2;
+}

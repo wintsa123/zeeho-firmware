@@ -1,0 +1,22 @@
+// 功能：解引用 _Rb_tree_iterator 以访问所指对象。
+// 名称：operator*
+// 地址：0x3bdfda
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Rb_tree_iterator<std::pair<std::__cxx11::string const, Aws::Config::Profile::SsoSession>
+   >::TEMPNAMEPLACEHOLDERVALUE() const */
+
+undefined4 __thiscall
+std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,Aws::Config::Profile::SsoSession>>::
+operator*(_Rb_tree_iterator<std::pair<std::__cxx11::string_const,Aws::Config::Profile::SsoSession>>
+          *this)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = _Rb_tree_node<std::pair<std::__cxx11::string_const,Aws::Config::Profile::SsoSession>>::
+          _M_valptr(*(_Rb_tree_node<std::pair<std::__cxx11::string_const,Aws::Config::Profile::SsoSession>>
+                      **)this);
+  return uVar1;
+}

@@ -1,0 +1,116 @@
+// 功能：功能未能确认；遇到未实现或无法解码的指令，控制流截断。
+// 名称：FUN_8005704c
+// 地址：0x8005704c
+// 组件：array_mp_8733b_fw_nic
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Instruction at (ram,0x8005720c) overlaps instruction at (ram,0x8005720a)
+    */
+/* WARNING: Control flow encountered bad instruction data */
+
+code * FUN_8005704c(byte *param_1)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  char *pcVar3;
+  code *pcVar4;
+  int iVar5;
+  undefined *puVar6;
+  int extraout_v1;
+  byte bVar7;
+
+  pbVar2 = DAT_80201a88;
+  bVar1 = *DAT_80201a88;
+  iVar5 = (*DAT_80200178)(&DAT_802051b6,param_1,1);
+  **(byte **)(iVar5 + 0x1a8c) = **(byte **)(iVar5 + 0x1a8c) & 0xf8;
+  pcVar3 = DAT_80201a90;
+  *DAT_80201a90 = '\x02';
+  *DAT_80201a94 = 0;
+  *DAT_80201a98 = 0x10;
+  *DAT_80201a9c = *pcVar3 * '\x10' + '\x01';
+  if ((*param_1 & 2) == 0) {
+    if ((DAT_802051b6 & 1) == 0) {
+      *pbVar2 = DAT_802051b6 & 1;
+      FUN_80043ac0(0,1,0);
+      FUN_8004fed4();
+                    /* WARNING: Bad instruction - Truncating control flow here */
+      halt_baddata();
+    }
+    (*DAT_802001b0)(1,0xc0);
+    bVar7 = bVar1 | 0x20;
+    **(byte **)(extraout_v1 + 0x1aa4) = **(byte **)(extraout_v1 + 0x1aa4) | 1;
+    if ((DAT_802051b6 & 4) == 0) {
+      puVar6 = (undefined *)(*DAT_802001b4)(1,0x8000);
+    }
+    else {
+      *DAT_80201aa0 = *DAT_80201aa0;
+      puVar6 = &DAT_80200000;
+      (*DAT_802001b0)(&DAT_80200000,0x8000);
+      **(byte **)(puVar6 + 0x1aa4) = **(byte **)(puVar6 + 0x1aa4) | 2;
+      puVar6 = &DAT_80200000;
+    }
+    pbVar2 = DAT_80201a88;
+    if ((puVar6[0x51b6] & 8) != 0) {
+      bVar7 = bVar1 | 0x22;
+    }
+    if ((DAT_802051b6 & 0x10) != 0) {
+      bVar7 = bVar7 | 4;
+    }
+    *DAT_80201a88 = bVar7;
+    if ((DAT_802051b6 & 0x40) == 0) {
+      *pbVar2 = *pbVar2 | 0x40;
+      if (DAT_80206ba6 == '\x02') {
+        iVar5 = FUN_80041a68();
+        (**(code **)(iVar5 + 0x3c4))();
+      }
+      else {
+        DAT_80206ba6 = DAT_80206d97;
+      }
+    }
+  }
+  else {
+    if ((DAT_802051b6 & 1) == 0) {
+      *pbVar2 = DAT_802051b6 & 1;
+      if ((code *)(uint)DAT_80206ba5 == (code *)0x4) {
+        return DAT_80200444;
+      }
+      return (code *)(uint)DAT_80206ba5;
+    }
+    iVar5 = (*DAT_802001b0)(1,0xc0);
+    bVar7 = bVar1 | 0x20;
+    if ((*(byte *)(iVar5 + 0x96) & 4) == 0) {
+      DAT_80206ba4 = DAT_80206ba4 & 0xfc;
+      puVar6 = (undefined *)(*DAT_802001b4)(1,0x8000);
+    }
+    else {
+      *DAT_80201aa0 = *DAT_80201aa0;
+      iVar5 = (*DAT_802001b0)(1,0x8000);
+      **(byte **)(iVar5 + 0x1aa4) = **(byte **)(iVar5 + 0x1aa4) | 2;
+      puVar6 = &DAT_80200000;
+    }
+    if ((puVar6[0x51b6] & 8) != 0) {
+      bVar7 = bVar1 | 0x22;
+      *DAT_80201aa4 = *DAT_80201aa4 | 1;
+    }
+    if ((DAT_802051b6 & 0x10) != 0) {
+      bVar7 = bVar7 | 4;
+      *DAT_80201aa4 = *DAT_80201aa4 | 1;
+    }
+    if ((DAT_802051b6 & 0x20) != 0) {
+      bVar7 = bVar7 | 0x80;
+    }
+    if ((DAT_802051b6 & 0x40) == 0) {
+      bVar7 = bVar7 | 0x40;
+    }
+    *DAT_80201a88 = bVar7;
+    iVar5 = (*DAT_80200444)(1);
+    if (((*(byte *)(iVar5 + 0x51b6) & 0x40) == 0) && (DAT_802003c4 != (code *)0x0)) {
+      (*DAT_802003c4)();
+    }
+  }
+  pcVar4 = DAT_80201aa8;
+  *DAT_80201aa8 = (code)0x22;
+                    /* WARNING: Treating indirect jump as return */
+  return pcVar4;
+}

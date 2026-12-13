@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x3830 处的操作。
+// 名称：FUN_00080fa0
+// 地址：0x80fa0
+// 组件：libfdk-aac.so.2.0.1
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00080fa0(int param_1)
+
+{
+  FUN_0007480c(param_1 + 0x8c0);
+  if (*(int *)(param_1 + 0x3830) != 0) {
+    FUN_0009d990();
+    *(undefined4 *)(param_1 + 0x3830) = 0;
+  }
+  FUN_0009d990(*(undefined4 *)(param_1 + 0x3838));
+  *(undefined4 *)(param_1 + 0x3838) = 0;
+  if (*(int *)(param_1 + 0x3648) != 0) {
+    FUN_0007af58();
+  }
+  if (*(int *)(param_1 + 0x383c) != 0) {
+    FUN_0009d990();
+    *(undefined4 *)(param_1 + 0x383c) = 0;
+  }
+  if (*(int *)(param_1 + 0x3840) != 0) {
+    FUN_0009d990();
+    *(int *)(param_1 + 0x3840) = 0;
+  }
+  return 0;
+}

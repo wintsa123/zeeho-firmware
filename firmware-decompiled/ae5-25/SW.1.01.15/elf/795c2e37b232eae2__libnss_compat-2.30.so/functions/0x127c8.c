@@ -1,0 +1,55 @@
+// 功能：功能未能确认；检查函数指针 DAT_000251f4 是否为空。
+// 名称：FUN_000127c8
+// 地址：0x127c8
+// 组件：libnss_compat-2.30.so
+// 反编译器：Ghidra 12.2
+
+int FUN_000127c8(undefined2 *param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  FILE *pFVar2;
+  int *piVar3;
+  int iVar4;
+  undefined4 in_cr0;
+  undefined4 in_cr13;
+
+  *param_1 = 0x100;
+  *(undefined1 *)(param_1 + 1) = 0;
+  if (*(undefined1 **)(param_1 + 6) == (undefined1 *)0x0) {
+    *(undefined4 *)(param_1 + 8) = 0;
+  }
+  else {
+    *(undefined4 *)(param_1 + 8) = 1;
+    **(undefined1 **)(param_1 + 6) = 0x7c;
+    *(undefined1 *)(*(int *)(param_1 + 6) + 1) = 0;
+  }
+  if (*(FILE **)(param_1 + 4) == (FILE *)0x0) {
+    pFVar2 = fopen("/etc/shadow","rme");
+    *(FILE **)(param_1 + 4) = pFVar2;
+    if (pFVar2 == (FILE *)0x0) {
+      piVar3 = (int *)coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+      if (*piVar3 == 0xb) {
+        iVar4 = -2;
+      }
+      else {
+        iVar4 = -1;
+      }
+      FUN_0001279c(param_1 + 0xc);
+      return iVar4;
+    }
+    pFVar2->_flags = pFVar2->_flags | 0x8000;
+  }
+  else {
+    rewind(*(FILE **)(param_1 + 4));
+  }
+  FUN_0001279c(param_1 + 0xc);
+  if (param_3 == 0) {
+    return 1;
+  }
+  if (DAT_000251f4 != (code *)0x0) {
+    uVar1 = (*DAT_000251f4)(param_2);
+    *(undefined4 *)(param_1 + 2) = uVar1;
+  }
+  return param_3;
+}

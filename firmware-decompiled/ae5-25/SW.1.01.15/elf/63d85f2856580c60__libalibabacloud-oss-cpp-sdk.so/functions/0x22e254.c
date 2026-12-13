@@ -1,0 +1,21 @@
+// 功能：功能未能确认。
+// 名称：_M_has_alt
+// 地址：0x22e254
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::__detail::_State_base::_M_has_alt() */
+
+undefined4 __thiscall std::__detail::_State_base::_M_has_alt(_State_base *this)
+
+{
+  undefined4 uVar1;
+
+  if (((*(int *)this == 1) || (*(int *)this == 2)) || (*(int *)this == 7)) {
+    uVar1 = 1;
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}

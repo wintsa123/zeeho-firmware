@@ -1,0 +1,77 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_value 的调用。
+// 名称：FUN_0016a5c4
+// 地址：0x16a5c4
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+void FUN_0016a5c4(BIO *param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  int iVar4;
+  ASN1_INTEGER *aint;
+  char *pcVar5;
+  int iVar6;
+  int *piVar7;
+
+  iVar6 = 0;
+  do {
+    iVar1 = OPENSSL_sk_num(param_2);
+    if (iVar1 <= iVar6) {
+      return;
+    }
+    puVar2 = (undefined4 *)OPENSSL_sk_value(param_2,iVar6);
+    iVar1 = OBJ_obj2nid((ASN1_OBJECT *)*puVar2);
+    if (iVar1 == 0xa4) {
+      BIO_printf(param_1,"%*sCPS: %s\n",param_3,"",*(char **)(puVar2[1] + 8));
+    }
+    else if (iVar1 == 0xa5) {
+      iVar1 = param_3 + 2;
+      BIO_printf(param_1,"%*sUser Notice:\n",param_3,"");
+      puVar2 = (undefined4 *)puVar2[1];
+      piVar7 = (int *)*puVar2;
+      if (piVar7 != (int *)0x0) {
+        BIO_printf(param_1,"%*sOrganization: %s\n",iVar1,"",*(char **)(*piVar7 + 8));
+        iVar3 = OPENSSL_sk_num(piVar7[1]);
+        if (iVar3 < 2) {
+          pcVar5 = "";
+        }
+        else {
+          pcVar5 = "s";
+        }
+        BIO_printf(param_1,"%*sNumber%s: ",iVar1,"",pcVar5);
+        for (iVar3 = 0; iVar4 = OPENSSL_sk_num(piVar7[1]), iVar3 < iVar4; iVar3 = iVar3 + 1) {
+          aint = (ASN1_INTEGER *)OPENSSL_sk_value(piVar7[1],iVar3);
+          if (iVar3 == 0) {
+            if (aint != (ASN1_INTEGER *)0x0) goto LAB_0016a6ac;
+LAB_0016a6f8:
+            BIO_puts(param_1,"(null)");
+          }
+          else {
+            BIO_puts(param_1,", ");
+            if (aint == (ASN1_INTEGER *)0x0) goto LAB_0016a6f8;
+LAB_0016a6ac:
+            pcVar5 = i2s_ASN1_INTEGER((X509V3_EXT_METHOD *)0x0,aint);
+            if (pcVar5 == (char *)0x0) goto LAB_0016a610;
+            BIO_puts(param_1,pcVar5);
+            CRYPTO_free(pcVar5);
+          }
+        }
+        BIO_puts(param_1,"\n");
+      }
+      iVar3 = puVar2[1];
+      if (iVar3 != 0) {
+        BIO_printf(param_1,"%*sExplicit Text: %s\n",iVar1,"",*(char **)(iVar3 + 8));
+      }
+    }
+    else {
+      BIO_printf(param_1,"%*sUnknown Qualifier: ",param_3 + 2,"");
+      i2a_ASN1_OBJECT(param_1,(ASN1_OBJECT *)*puVar2);
+      BIO_puts(param_1,"\n");
+    }
+LAB_0016a610:
+    iVar6 = iVar6 + 1;
+  } while( true );
+}

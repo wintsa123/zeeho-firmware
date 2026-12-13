@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见对 pthread_attr_init、pthread_attr_setdetachstate 的调用。
+// 名称：FUN_00011134
+// 地址：0x11134
+// 组件：libanl-2.30.so
+// 反编译器：Ghidra 12.2
+
+int FUN_00011134(undefined4 *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 *__arg;
+  undefined4 uVar2;
+  pthread_attr_t *__attr;
+  pthread_t pStack_40;
+  pthread_attr_t pStack_3c;
+
+  if (param_1[2] == 2) {
+    __attr = (pthread_attr_t *)param_1[4];
+    if (__attr == (pthread_attr_t *)0x0) {
+      __attr = &pStack_3c;
+      pthread_attr_init(__attr);
+      pthread_attr_setdetachstate(__attr,1);
+    }
+    __arg = malloc(8);
+    if (__arg == (undefined4 *)0x0) {
+      return -1;
+    }
+    uVar2 = *param_1;
+    *__arg = param_1[3];
+    __arg[1] = uVar2;
+    iVar1 = pthread_create(&pStack_40,__attr,FUN_000110ec + 1,__arg);
+    if (iVar1 < 0) {
+      free(__arg);
+      return -1;
+    }
+  }
+  else if (param_1[2] == 0) {
+    iVar1 = __gai_sigqueue(param_1[1],*param_1,param_2);
+    return iVar1 >> 0x1f;
+  }
+  return 0;
+}

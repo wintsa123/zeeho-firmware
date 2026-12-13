@@ -1,0 +1,20 @@
+// 功能：功能未能确认；函数体调用了 FUN_0009d888。
+// 名称：_gfortran_cshift0_8
+// 地址：0x9de6c
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void _gfortran_cshift0_8(undefined4 param_1,int param_2,undefined4 *param_3,undefined4 *param_4)
+
+{
+  undefined4 uVar1;
+
+  if (param_4 == (undefined4 *)0x0) {
+    uVar1 = 1;
+  }
+  else {
+    uVar1 = *param_4;
+  }
+  FUN_0009d888(param_1,param_2,*param_3,uVar1,*(undefined4 *)(param_2 + 8));
+  return;
+}

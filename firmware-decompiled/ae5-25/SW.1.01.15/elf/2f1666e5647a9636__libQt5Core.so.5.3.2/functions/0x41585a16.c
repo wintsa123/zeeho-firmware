@@ -1,0 +1,48 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex::QPersistentModelIndex 的调用。
+// 名称：FUN_41585a16
+// 地址：0x41585a16
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int * FUN_41585a16(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  QPersistentModelIndex *pQVar2;
+  int iVar3;
+  int iVar4;
+  QPersistentModelIndex *pQVar5;
+  QPersistentModelIndex *this;
+
+  iVar1 = FUN_414d5462(*param_2);
+  iVar3 = *param_2;
+  if (iVar1 == 0) {
+    if (*(char *)(iVar3 + 0xb) < '\0') {
+      iVar1 = FUN_41585a0a(*(uint *)(iVar3 + 8) & 0x7fffffff,0);
+      *param_1 = iVar1;
+      *(byte *)(iVar1 + 0xb) = *(byte *)(iVar1 + 0xb) | 0x80;
+    }
+    else {
+      iVar1 = FUN_41585a0a(*(undefined4 *)(iVar3 + 4),0);
+      *param_1 = iVar1;
+    }
+    iVar1 = *param_1;
+    if ((*(uint *)(iVar1 + 8) & 0x7fffffff) != 0) {
+      iVar3 = *param_2;
+      iVar4 = *(int *)(iVar3 + 0xc);
+      pQVar2 = (QPersistentModelIndex *)FUN_41581e0c();
+      this = (QPersistentModelIndex *)(iVar1 + *(int *)(iVar1 + 0xc));
+      for (pQVar5 = (QPersistentModelIndex *)(iVar4 + iVar3); pQVar5 != pQVar2; pQVar5 = pQVar5 + 8)
+      {
+        QPersistentModelIndex::QPersistentModelIndex(this,pQVar5);
+        *(undefined4 *)(this + 4) = *(undefined4 *)(pQVar5 + 4);
+        this = this + 8;
+      }
+      *(undefined4 *)(*param_1 + 4) = *(undefined4 *)(*param_2 + 4);
+    }
+  }
+  else {
+    *param_1 = iVar3;
+  }
+  return param_1;
+}

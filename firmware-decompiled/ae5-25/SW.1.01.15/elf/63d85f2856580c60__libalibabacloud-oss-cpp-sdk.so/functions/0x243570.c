@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 _M_translate 的调用。
+// 名称：_M_apply
+// 地址：0x243570
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::__detail::_AnyMatcher<std::__cxx11::regex_traits<char>, true, false, false>::_M_apply(char,
+   std::integral_constant<bool, true>) const */
+
+undefined4
+std::__detail::_AnyMatcher<std::__cxx11::regex_traits<char>,true,false,false>::_M_apply
+          (_RegexTranslator<std::__cxx11::regex_traits<char>,false,false> *param_1,char param_2)
+
+{
+  char cVar1;
+  char cVar2;
+  char cVar3;
+  undefined4 uVar4;
+
+  cVar1 = _RegexTranslator<std::__cxx11::regex_traits<char>,false,false>::_M_translate
+                    (param_1,param_2);
+  cVar2 = _RegexTranslator<std::__cxx11::regex_traits<char>,false,false>::_M_translate(param_1,'\n')
+  ;
+  cVar3 = _RegexTranslator<std::__cxx11::regex_traits<char>,false,false>::_M_translate(param_1,'\r')
+  ;
+  if ((cVar1 == cVar2) || (cVar1 == cVar3)) {
+    uVar4 = 0;
+  }
+  else {
+    uVar4 = 1;
+  }
+  return uVar4;
+}

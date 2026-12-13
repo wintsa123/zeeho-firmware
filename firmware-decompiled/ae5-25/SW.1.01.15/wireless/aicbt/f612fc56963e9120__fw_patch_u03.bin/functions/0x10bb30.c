@@ -1,0 +1,71 @@
+// 功能：功能未能确认；可见对 func_0x000d68b0、func_0x000ab848 的调用。
+// 名称：FUN_0010bb30
+// 地址：0x10bb30
+// 组件：fw_patch_u03.bin
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0010bb30(uint param_1)
+
+{
+  int iVar1;
+  uint uVar2;
+  char cVar3;
+  ushort *puVar4;
+  int iVar5;
+  short *psVar6;
+
+  iVar5 = (&DAT_0010e4f0)[param_1];
+  if (iVar5 == 0) {
+    (*_DAT_00161994)(param_1,0,0,0);
+  }
+  else {
+    if (*(char *)(iVar5 + 0xa9) == '\0') {
+      (*_DAT_00161990)(0,0,0);
+    }
+    cVar3 = *(char *)(iVar5 + 0xa9) + -1;
+    *(char *)(iVar5 + 0xa9) = cVar3;
+    if ((*(byte *)(iVar5 + 0xa0) - 2 < 2) && (cVar3 == '\0')) {
+      func_0x000d68b0(iVar5,1);
+      *(undefined1 *)(iVar5 + 0xa0) = 2;
+      FUN_0010b394();
+      if (*(short *)(&DAT_40616990 + (uint)DAT_0016a4ca * 0xe) < 0) {
+        puVar4 = (ushort *)((uint)DAT_0016a4ca * 0xe + 0x40616992);
+        if (*puVar4 >> 0xb != param_1) {
+          (*_DAT_00161994)(param_1,*puVar4 >> 0xb,0,0);
+        }
+        *(ushort *)(&DAT_40616990 + (uint)DAT_0016a4ca * 0xe) =
+             *(ushort *)(&DAT_40616990 + (uint)DAT_0016a4ca * 0xe) & 0x7fff;
+        uVar2 = DAT_0016a4ca + 1 & 3;
+        DAT_0016a4ca = (byte)uVar2;
+        if (uVar2 * 0xe + 0x6990 != (_DAT_4060042c & 0x7fff)) {
+          (*_DAT_00161990)(0,0,0);
+        }
+        psVar6 = (short *)&DAT_40616990;
+        iVar5 = 0;
+        do {
+          if (*psVar6 < 0) {
+            (*_DAT_00161994)(DAT_0016a4ca,iVar5,0,0);
+          }
+          iVar5 = iVar5 + 1;
+          psVar6 = psVar6 + 7;
+        } while (iVar5 != 4);
+      }
+    }
+    else {
+      iVar1 = func_0x000ab848();
+      FUN_0010b2d0(param_1,iVar1);
+      if (*(char *)(iVar5 + 0xa9) == '\0') {
+        func_0x000d68b0(iVar5,1);
+        *(int *)(iVar5 + 4) = iVar1 + 2;
+        FUN_0010bb0c(param_1,0);
+        FUN_0010027c(iVar5);
+      }
+      else {
+        (*_DAT_00161990)(0,0,0);
+      }
+    }
+  }
+  return;
+}

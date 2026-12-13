@@ -1,0 +1,44 @@
+// 功能：功能未能确认；可见对 __xmlRaiseError 的调用。
+// 名称：FUN_0004bec4
+// 地址：0x4bec4
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+void FUN_0004bec4(int *param_1,undefined4 param_2,char *param_3,char *param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  char *pcVar4;
+
+  if (param_1 == (int *)0x0) {
+    iVar1 = 0;
+    iVar2 = 0;
+    iVar3 = 0;
+  }
+  else {
+    iVar2 = *param_1;
+    iVar1 = param_1[1];
+    if (param_1[7] + 0x5432edccU < 2) {
+      if ((uint)((int)param_1 + (-1 - iVar2)) < 0xf9) {
+        iVar3 = iVar2;
+      }
+      else {
+        iVar3 = 0;
+      }
+    }
+    else {
+      iVar3 = 0;
+    }
+  }
+  if (param_4 == (char *)0x0) {
+    pcVar4 = "%s";
+  }
+  else {
+    pcVar4 = param_3;
+    param_3 = param_4;
+  }
+  __xmlRaiseError(0,iVar1,iVar2,iVar3,0,0x17,param_2,2,0,0,param_4,0,0,0,0,pcVar4,param_3);
+  return;
+}

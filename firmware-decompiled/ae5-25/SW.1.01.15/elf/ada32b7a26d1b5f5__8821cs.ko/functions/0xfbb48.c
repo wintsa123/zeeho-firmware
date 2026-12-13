@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 _iqk_indirect_write_reg、_iqk_set_gnt_wl_high 的调用。
+// 名称：_iqk_set_gnt_wl_gnt_bt
+// 地址：0xfbb48
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void _iqk_set_gnt_wl_gnt_bt(int param_1,int param_2)
+
+{
+  if (param_2 == 0) {
+    _iqk_indirect_write_reg(param_1,0x38,0xffffffff,*(undefined4 *)(param_1 + 0x3b20));
+  }
+  else {
+    _iqk_set_gnt_wl_high();
+    _iqk_set_gnt_bt_low(param_1);
+  }
+  return;
+}

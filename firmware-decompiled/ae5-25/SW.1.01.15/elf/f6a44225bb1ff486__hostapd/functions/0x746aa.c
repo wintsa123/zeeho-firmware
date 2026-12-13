@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 EVP_md4 的调用。
+// 名称：FUN_000746aa
+// 地址：0x746aa
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_000746aa(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  EVP_MD *pEVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+
+  uVar2 = param_2;
+  uVar3 = param_3;
+  pEVar1 = EVP_md4();
+  FUN_0007457c(pEVar1,param_1,param_2,param_3,param_4,uVar2,uVar3);
+  return;
+}

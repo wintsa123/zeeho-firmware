@@ -1,0 +1,17 @@
+// 功能：功能未能确认；函数体调用了 FUN_0802a958。
+// 名称：FUN_0802af38
+// 地址：0x802af38
+// 组件：GD32_APP
+// 反编译器：Ghidra 12.2
+
+void FUN_0802af38(undefined4 param_1)
+
+{
+  undefined1 local_c;
+  undefined1 local_b;
+
+  local_c = 0;
+  local_b = 1;
+  FUN_0802a958(param_1,&local_c,0,0);
+  return;
+}

@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 rtw_xmitframe_enqueue、_rtw_up_sema 的调用。
+// 名称：rtl8821cs_hal_xmit_enqueue
+// 地址：0xb5ae8
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+bool rtl8821cs_hal_xmit_enqueue(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+
+  iVar1 = rtw_xmitframe_enqueue();
+  if (iVar1 == 1) {
+    _rtw_up_sema(param_1 + 0x1130);
+  }
+  else {
+    rtw_free_xmitframe(param_1 + 0x1098,param_2);
+    uVar2 = *(uint *)(param_1 + 0x1110);
+    *(uint *)(param_1 + 0x1110) = uVar2 + 1;
+    *(uint *)(param_1 + 0x1114) = *(int *)(param_1 + 0x1114) + (uint)(0xfffffffe < uVar2);
+  }
+  return iVar1 == 1;
+}

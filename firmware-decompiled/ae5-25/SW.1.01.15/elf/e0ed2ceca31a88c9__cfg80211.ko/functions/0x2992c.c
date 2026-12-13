@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 software_udf、queue_work_on 的调用。
+// 名称：cfg80211_sme_abandon_assoc
+// 地址：0x2992c
+// 组件：cfg80211.ko
+// 反编译器：Ghidra 12.2
+
+void cfg80211_sme_abandon_assoc
+               (int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  code *pcVar1;
+  undefined4 uVar2;
+  int iVar3;
+
+  uVar2 = system_wq;
+  iVar3 = *param_1;
+  if (iVar3 == 0) {
+                    /* WARNING: Does not return */
+    pcVar1 = (code *)software_udf(2,0x29950);
+    (*pcVar1)();
+  }
+  if (param_1[0x17] != 0) {
+    *(undefined4 *)(param_1[0x17] + 0xd8) = 9;
+    queue_work_on(1,uVar2,iVar3 + -0x80,&system_wq,param_4);
+  }
+  return;
+}

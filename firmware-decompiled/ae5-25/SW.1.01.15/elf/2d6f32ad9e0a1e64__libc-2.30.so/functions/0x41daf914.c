@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_41daf914
+// 地址：0x41daf914
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+void FUN_41daf914(undefined4 *param_1)
+
+{
+  byte bVar1;
+  uint uVar2;
+  int iVar3;
+  byte *pbVar4;
+  byte *pbVar5;
+  int iVar6;
+
+  pbVar5 = (byte *)*param_1;
+  pbVar4 = pbVar5 + 1;
+  iVar3 = *pbVar5 - 0x30;
+  *param_1 = pbVar4;
+  bVar1 = pbVar5[1];
+  while (uVar2 = bVar1 - 0x30, uVar2 < 10) {
+    if (-1 < iVar3) {
+      iVar6 = iVar3 * 10;
+      if (iVar3 < 0xccccccd) {
+        iVar3 = -1;
+        if (iVar6 <= (int)(0x7fffffff - uVar2)) {
+          iVar3 = iVar6 + uVar2;
+        }
+      }
+      else {
+        iVar3 = -1;
+      }
+    }
+    pbVar4 = pbVar4 + 1;
+    *param_1 = pbVar4;
+    bVar1 = *pbVar4;
+  }
+  return;
+}

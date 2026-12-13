@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 std::__distance 的调用。
+// 名称：__distance<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>
+// 地址：0x167ecc
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+void std::__distance<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>(void)
+
+{
+  __distance<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>();
+  return;
+}

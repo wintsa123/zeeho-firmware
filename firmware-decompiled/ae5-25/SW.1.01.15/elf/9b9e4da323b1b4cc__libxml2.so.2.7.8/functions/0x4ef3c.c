@@ -1,0 +1,99 @@
+// 功能：功能未能确认；可见对 xmlStrEqual、xmlGetDtdElementDesc 的调用。
+// 名称：xmlValidateElementDecl
+// 地址：0x4ef3c
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+undefined4 xmlValidateElementDecl(undefined4 param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  int *piVar4;
+  undefined4 uVar5;
+  int *piVar6;
+
+  if (param_2 == 0) {
+    uVar5 = 0;
+  }
+  else if ((*(int *)(param_2 + 0x2c) != 0) || (uVar5 = 0, *(int *)(param_2 + 0x30) != 0)) {
+    if (param_3 == 0) {
+      uVar5 = 1;
+    }
+    else {
+      if (*(int *)(param_3 + 0x24) == 3) {
+        uVar5 = 1;
+        for (piVar6 = *(int **)(param_3 + 0x28);
+            ((piVar6 != (int *)0x0 && (*piVar6 == 4)) &&
+            (piVar3 = (int *)piVar6[3], piVar3 != (int *)0x0)); piVar6 = (int *)piVar6[4]) {
+          if (*piVar3 == 2) {
+            iVar1 = piVar3[2];
+            for (piVar3 = (int *)piVar6[4]; piVar3 != (int *)0x0; piVar3 = (int *)piVar3[4]) {
+              if (*piVar3 == 2) {
+                iVar2 = xmlStrEqual(piVar3[2],iVar1);
+                if ((iVar2 != 0) &&
+                   (iVar2 = xmlStrEqual(piVar3[6],*(undefined4 *)(piVar6[3] + 0x18)), iVar2 != 0)) {
+                  if (*(int *)(piVar6[3] + 0x18) == 0) {
+                    FUN_0004bf50(param_1,param_3,0x1f7,
+                                 "Definition of %s has duplicate references of %s\n",
+                                 *(undefined4 *)(param_3 + 8),iVar1,0);
+                    uVar5 = 0;
+                  }
+                  else {
+                    uVar5 = 0;
+                    FUN_0004bf50(param_1,param_3,0x1f7,
+                                 "Definition of %s has duplicate references of %s:%s\n",
+                                 *(undefined4 *)(param_3 + 8),*(int *)(piVar6[3] + 0x18),iVar1);
+                  }
+                }
+                break;
+              }
+              piVar4 = (int *)piVar3[3];
+              if ((piVar4 == (int *)0x0) || (*piVar4 != 2)) break;
+              iVar2 = xmlStrEqual(piVar4[2],iVar1);
+              if ((iVar2 != 0) &&
+                 (iVar2 = xmlStrEqual(*(undefined4 *)(piVar3[3] + 0x18),
+                                      *(undefined4 *)(piVar6[3] + 0x18)), iVar2 != 0)) {
+                if (*(int *)(piVar6[3] + 0x18) == 0) {
+                  FUN_0004bf50(param_1,param_3,0x1f7,
+                               "Definition of %s has duplicate references to %s\n",
+                               *(undefined4 *)(param_3 + 8),iVar1,0);
+                  uVar5 = 0;
+                }
+                else {
+                  FUN_0004bf50(param_1,param_3,0x1f7,
+                               "Definition of %s has duplicate references to %s:%s\n",
+                               *(undefined4 *)(param_3 + 8),*(int *)(piVar6[3] + 0x18),iVar1);
+                  uVar5 = 0;
+                }
+              }
+            }
+          }
+        }
+      }
+      else {
+        uVar5 = 1;
+      }
+      iVar1 = xmlGetDtdElementDesc(*(undefined4 *)(param_2 + 0x2c),*(undefined4 *)(param_3 + 8));
+      if ((iVar1 != 0) && (param_3 != iVar1)) {
+        if (((*(int *)(iVar1 + 0x30) == *(int *)(param_3 + 0x30)) ||
+            (iVar2 = xmlStrEqual(), iVar2 != 0)) && (*(int *)(iVar1 + 0x24) != 0)) {
+          uVar5 = 0;
+          FUN_0004bf50(param_1,param_3,0x1fd,"Redefinition of element %s\n",
+                       *(undefined4 *)(param_3 + 8),0,0);
+        }
+      }
+      iVar1 = xmlGetDtdElementDesc(*(undefined4 *)(param_2 + 0x30),*(undefined4 *)(param_3 + 8));
+      if ((iVar1 != 0) && (param_3 != iVar1)) {
+        if (((*(int *)(iVar1 + 0x30) == *(int *)(param_3 + 0x30)) ||
+            (iVar2 = xmlStrEqual(), iVar2 != 0)) && (*(int *)(iVar1 + 0x24) != 0)) {
+          uVar5 = 0;
+          FUN_0004bf50(param_1,param_3,0x1fd,"Redefinition of element %s\n",
+                       *(undefined4 *)(param_3 + 8),0,0);
+        }
+      }
+    }
+  }
+  return uVar5;
+}

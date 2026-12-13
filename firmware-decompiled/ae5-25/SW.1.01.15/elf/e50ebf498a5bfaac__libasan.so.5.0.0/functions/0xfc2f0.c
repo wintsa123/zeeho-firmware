@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 __asan_internal_strlen、__asan_backtrace_alloc 的调用。
+// 名称：FUN_000fc2f0
+// 地址：0xfc2f0
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_000fc2f0(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5,
+            undefined4 param_6,undefined4 param_7,undefined4 param_8)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  int iVar5;
+  undefined1 auStack_2c [8];
+
+  iVar1 = __asan_internal_strlen(param_6);
+  iVar4 = param_3 + param_5 + iVar1;
+  iVar5 = iVar4 + 1;
+  iVar2 = __asan_backtrace_alloc(param_1,iVar5,param_7,param_8);
+  if (iVar2 == 0) {
+    uVar3 = 0xffffffff;
+  }
+  else {
+    __asan_internal_memcpy(iVar2,param_2,param_3);
+    __asan_internal_memcpy(iVar2 + param_3,param_4,param_5);
+    __asan_internal_memcpy(iVar2 + param_3 + param_5,param_6,iVar1);
+    *(undefined1 *)(iVar2 + iVar4) = 0;
+    uVar3 = __asan_backtrace_open(iVar2,param_7,param_8,auStack_2c);
+    __asan_backtrace_free(param_1,iVar2,iVar5,param_7,param_8);
+  }
+  return uVar3;
+}

@@ -1,0 +1,18 @@
+// 功能：功能未能确认；函数体调用了 FUN_00025858、FUN_000637f4。
+// 名称：FUN_00063824
+// 地址：0x63824
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void FUN_00063824(int param_1)
+
+{
+  int iVar1;
+
+  if (((int)((uint)*(byte *)(param_1 + 0xd19) << 0x1f) < 0) &&
+     (iVar1 = FUN_00025858(&LAB_00063154_1,param_1,0), iVar1 == 0)) {
+    FUN_000637f4(param_1);
+    return;
+  }
+  return;
+}

@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 nanosleep、__errno_location 的调用。
+// 名称：ms_delay
+// 地址：0x1c44c
+// 组件：librtkvnd.so
+// 反编译器：Ghidra 12.2
+
+void ms_delay(uint param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  timespec local_18;
+
+  if (param_1 == 0) {
+    return;
+  }
+  local_18.tv_sec = param_1 / 1000;
+  local_18.tv_nsec = (param_1 % 1000) * 1000000;
+  do {
+    iVar2 = nanosleep(&local_18,&local_18);
+    if (-1 < iVar2) {
+      return;
+    }
+    piVar1 = __errno_location();
+  } while (*piVar1 == 4);
+  return;
+}

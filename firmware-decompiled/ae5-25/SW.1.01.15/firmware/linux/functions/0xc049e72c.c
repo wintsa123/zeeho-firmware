@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 schedule_hrtimeout_range 的调用。
+// 名称：poll_schedule_timeout
+// 地址：0xc049e72c
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+undefined4
+poll_schedule_timeout(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int aiStack_18 [3];
+
+  **(undefined4 **)(((uint)aiStack_18 & 0xffffe000) + 0xc) = param_2;
+  aiStack_18[0] = *(int *)(param_1 + 0x10);
+  if (aiStack_18[0] == 0) {
+    uVar1 = schedule_hrtimeout_range(param_3,param_2,param_4);
+  }
+  else {
+    uVar1 = 0xfffffffc;
+  }
+  **(undefined4 **)(((uint)aiStack_18 & 0xffffe000) + 0xc) = 0;
+  *(undefined4 *)(param_1 + 0x10) = 0;
+  return uVar1;
+}

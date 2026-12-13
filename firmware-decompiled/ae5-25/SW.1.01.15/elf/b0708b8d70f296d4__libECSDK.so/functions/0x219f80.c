@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 名称：CMS_RecipientInfo_set0_key
+// 地址：0x219f80
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int CMS_RecipientInfo_set0_key(CMS_RecipientInfo *ri,uchar *key,size_t keylen)
+
+{
+  int iVar1;
+
+  if (*(int *)ri == 2) {
+    iVar1 = *(int *)(ri + 4);
+    *(uchar **)(iVar1 + 0x10) = key;
+    *(size_t *)(iVar1 + 0x14) = keylen;
+    return 1;
+  }
+  ERR_put_error(0x2e,0x90,0x7b,"cms_env.c",0x2ab);
+  return 0;
+}

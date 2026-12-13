@@ -1,0 +1,51 @@
+// 功能：功能未能确认；可见对 timer_create 的调用。
+// 名称：h5_alloc_data_retrans_timer
+// 地址：0x19744
+// 组件：libbt-vendor.so
+// 反编译器：Ghidra 12.2
+
+undefined4 h5_alloc_data_retrans_timer(void)
+
+{
+  int iVar1;
+  timer_t local_54;
+  sigval_t local_50;
+  undefined4 local_4c;
+  undefined4 uStack_48;
+  undefined1 *local_44;
+  undefined4 uStack_40;
+  undefined4 local_3c;
+  undefined4 uStack_38;
+  undefined4 local_34;
+  undefined4 uStack_30;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  undefined4 local_24;
+  undefined4 uStack_20;
+  undefined4 local_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+
+  uStack_38 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  uStack_40 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  local_50.sival_int = (int)&local_54;
+  local_4c = 0;
+  local_1c = 0;
+  local_44 = &LAB_00019718_1;
+  local_3c = 0;
+  uStack_48 = 2;
+  local_34 = 0;
+  local_2c = 0;
+  local_24 = 0;
+  uStack_18 = 0;
+  uStack_30 = uStack_38;
+  uStack_28 = uStack_38;
+  uStack_20 = uStack_38;
+  uStack_14 = uStack_38;
+  iVar1 = timer_create(0,(sigevent *)&local_50,local_50.sival_ptr);
+  if (iVar1 != 0) {
+    local_54 = (timer_t)0xffffffff;
+  }
+  DAT_0003d2d0 = local_54;
+  return 0;
+}

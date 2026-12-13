@@ -1,0 +1,1140 @@
+{
+  "target_sha256": "2615e619dbfe095fb4641c60773b8b627ffc2d63014a6b3b2f9d522a814df803",
+  "input_sha256": "2615e619dbfe095fb4641c60773b8b627ffc2d63014a6b3b2f9d522a814df803",
+  "component": "libidirectfbimageprovider_mpeg2.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 117,
+    "external": 26,
+    "entries": 143,
+    "functions": 117,
+    "unconfirmed": 49,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "777de4105d555e1b2bba25bb94b2d41b8b01236e784ce8b36214c054d4c326ce",
+  "functions": [
+    {
+      "address": "0x11560",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x11560.c",
+      "sha256": "64c0774904ad4fc073004ba01ee12924ab8570e1795134be4084a0a95216e0db",
+      "status": "written"
+    },
+    {
+      "address": "0x11580",
+      "name": "MPEG2_next_start_code",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11580.c",
+      "sha256": "2e60c87df5d523316f49f49dd4127a3bb6d1f2c771c37bffcb0be35f7f76dc35",
+      "status": "written"
+    },
+    {
+      "address": "0x1158c",
+      "name": "MPEG2_Show_Bits",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1158c.c",
+      "sha256": "b1dd8019a1d1e574791531f536b13f8c8829449c63d10f81ce6f32274681e1ba",
+      "status": "written"
+    },
+    {
+      "address": "0x11598",
+      "name": "MPEG2_Flush_Buffer32",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11598.c",
+      "sha256": "b171a354b3f0a4acf9cf2463b372cc35e80648f5dad5f09274f4811d21063304",
+      "status": "written"
+    },
+    {
+      "address": "0x115a4",
+      "name": "dfb_surface_lock_buffer",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::dfb_surface_lock_buffer",
+      "relative_path": "functions/0x115a4.c",
+      "sha256": "e580d64b783d713a12ab891e447a7649f1458f9ca1e65380045a0bdbb6f803b2",
+      "status": "written"
+    },
+    {
+      "address": "0x115bc",
+      "name": "MPEG2_Fill_Buffer",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x115bc.c",
+      "sha256": "c05a9f5a2d18822f64b7517139482e4e3e511e7bd469eed550ee1c45c1c3d20d",
+      "status": "written"
+    },
+    {
+      "address": "0x115c8",
+      "name": "MPEG2_Get_Chroma_DC_dct_diff",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x115c8.c",
+      "sha256": "4f440c3056ff8dbf2c5654581ef7f3eb6bd29685be1d7d0ef8e736ddbc7a8cbb",
+      "status": "written"
+    },
+    {
+      "address": "0x115d4",
+      "name": "MPEG2_Reference_IDCT",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x115d4.c",
+      "sha256": "2582d68c41757d9e9246ba38eaac424f12919f8a400e5ad09e160834bb7c6be0",
+      "status": "written"
+    },
+    {
+      "address": "0x115e0",
+      "name": "dfb_primary_layer_pixelformat",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::dfb_primary_layer_pixelformat",
+      "relative_path": "functions/0x115e0.c",
+      "sha256": "6c986008118cb26b02956ed1a8b737e84dd1850b8fc0f52b1fa873fd29a231b7",
+      "status": "written"
+    },
+    {
+      "address": "0x115ec",
+      "name": "MPEG2_Initialize_Fast_IDCT",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x115ec.c",
+      "sha256": "92e2ce9e6067699c0bee4e636feea00ab8b3be11f913fdd6a89eca3441a2a0ba",
+      "status": "written"
+    },
+    {
+      "address": "0x115f8",
+      "name": "calloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::calloc",
+      "relative_path": "functions/0x115f8.c",
+      "sha256": "635d535c3a75e1daec18c89f719b0b1e0f366134f43b602b16f050fb447fa938",
+      "status": "written"
+    },
+    {
+      "address": "0x11604",
+      "name": "MPEG2_Decode_MPEG2_Non_Intra_Block",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11604.c",
+      "sha256": "c6a4d61c5b9acf7dde6bab139d72148aa425a0060d37fdc32740d67c9b43bde8",
+      "status": "written"
+    },
+    {
+      "address": "0x11610",
+      "name": "MPEG2_Fast_IDCT",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11610.c",
+      "sha256": "c548b203c913d386a5f3781161f6b65dfe7fa40728a7704723301b06780c0396",
+      "status": "written"
+    },
+    {
+      "address": "0x11620",
+      "name": "MPEG2_motion_vector",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11620.c",
+      "sha256": "4a9a01dda5743c831598bdde3b71380031a3e79d5475bed8f98698eb77fcc173",
+      "status": "written"
+    },
+    {
+      "address": "0x1162c",
+      "name": "MPEG2_Initialize_Reference_IDCT",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1162c.c",
+      "sha256": "f0b505a74e39fec29402c796ee1a2235d53673690f73a80c7e3353af8043a3f4",
+      "status": "written"
+    },
+    {
+      "address": "0x11638",
+      "name": "MPEG2_Error",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11638.c",
+      "sha256": "615a2425d7f8711dafe692c2aceee0827c97aadd1714c317f506c30ceb6b0282",
+      "status": "written"
+    },
+    {
+      "address": "0x11644",
+      "name": "floor",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::floor",
+      "relative_path": "functions/0x11644.c",
+      "sha256": "ac3bb59a08dcdd70f602270c24b7f3c9e5911e3e6d5cab5d30d75cd66d14abed",
+      "status": "written"
+    },
+    {
+      "address": "0x11650",
+      "name": "dfb_surface_unlock_buffer",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::dfb_surface_unlock_buffer",
+      "relative_path": "functions/0x11650.c",
+      "sha256": "25ee86587605ed6d00a12a8082b0b67be3979c3c3245b227ba7fba95cb99de15",
+      "status": "written"
+    },
+    {
+      "address": "0x1165c",
+      "name": "MPEG2_Get_macroblock_address_increment",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1165c.c",
+      "sha256": "7b0196b95f3dbb3b9585e5187f6994e22ea6a75c84019754070bc870db521777",
+      "status": "written"
+    },
+    {
+      "address": "0x11668",
+      "name": "MPEG2_Get_coded_block_pattern",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11668.c",
+      "sha256": "c2d79b076a523381e56bfc52ab46d61889b618a790cd2bf6d11b8cad089728cb",
+      "status": "written"
+    },
+    {
+      "address": "0x11674",
+      "name": "MPEG2_Close",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11674.c",
+      "sha256": "a4af21826fa648fa9654d11b135e555f05c45c914d8ee6998b7d957963081846",
+      "status": "written"
+    },
+    {
+      "address": "0x11680",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x11680.c",
+      "sha256": "67b1d2e654279e1d924f244b471de97a436edae0fa1f39f27316045e723ae1b0",
+      "status": "written"
+    },
+    {
+      "address": "0x1168c",
+      "name": "MPEG2_motion_vectors",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1168c.c",
+      "sha256": "fd4d509ef3ab179e853b198d56b073b17b004c435326958f388a4bed48f20bda",
+      "status": "written"
+    },
+    {
+      "address": "0x11698",
+      "name": "MPEG2_Get_macroblock_type",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11698.c",
+      "sha256": "df8c2ba676b80b75d4b02c9c28b3d57b75ed828aaad6386235975130a194f845",
+      "status": "written"
+    },
+    {
+      "address": "0x116b4",
+      "name": "MPEG2_Get_Bits1",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x116b4.c",
+      "sha256": "4506ff3573ec6d01d3aa23bba2fb057671eee2dbef32d70d67b8d5e561645156",
+      "status": "written"
+    },
+    {
+      "address": "0x116c0",
+      "name": "dfb_scale_linear_32",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::dfb_scale_linear_32",
+      "relative_path": "functions/0x116c0.c",
+      "sha256": "e4af1c3e596c84fa6e2d005c402348f97d66117b59cb5a0439c998ac8d6054e9",
+      "status": "written"
+    },
+    {
+      "address": "0x116cc",
+      "name": "cos",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::cos",
+      "relative_path": "functions/0x116cc.c",
+      "sha256": "9389705c622ec7130691f00b9550e5461dbc3cca993ebc3a1f6772929b51f999",
+      "status": "written"
+    },
+    {
+      "address": "0x116d8",
+      "name": "MPEG2_Initialize_Buffer",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x116d8.c",
+      "sha256": "d41ca34b3606ed78ea31768451b2ecfd73633cd7ddcea3094f8beca204109b72",
+      "status": "written"
+    },
+    {
+      "address": "0x116e4",
+      "name": "MPEG2_Output_Last_Frame_of_Sequence",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x116e4.c",
+      "sha256": "4032f9fde94e6e294228e3a2d038f781d4b8022ba10ec381a3c0737c67311ad4",
+      "status": "written"
+    },
+    {
+      "address": "0x116f0",
+      "name": "MPEG2_Init",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x116f0.c",
+      "sha256": "4eec9acab1a394a26ad74e876057ca88009f02da0e2beb3aa84c63893647dce9",
+      "status": "written"
+    },
+    {
+      "address": "0x116fc",
+      "name": "printf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::printf",
+      "relative_path": "functions/0x116fc.c",
+      "sha256": "8045bfb95eaaf2e0a5c9cd465f02a03daa728caa9f4ae95ce6a6f52a491ea3d6",
+      "status": "written"
+    },
+    {
+      "address": "0x11708",
+      "name": "raise",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::raise",
+      "relative_path": "functions/0x11708.c",
+      "sha256": "f491d9fb7afad84864b76e9a65bb4b5862da6cd9a20a4ce269a36542b9226db8",
+      "status": "written"
+    },
+    {
+      "address": "0x11714",
+      "name": "direct_calloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::direct_calloc",
+      "relative_path": "functions/0x11714.c",
+      "sha256": "6028ff18dafb43420eead24278343191110d7aa14bf46f942cba50ac3e15e009",
+      "status": "written"
+    },
+    {
+      "address": "0x11720",
+      "name": "direct_messages_warn",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::direct_messages_warn",
+      "relative_path": "functions/0x11720.c",
+      "sha256": "4e09ab05a8b235bc75ded61c2f2b01bd3547296be2efd61af028427ba60766c2",
+      "status": "written"
+    },
+    {
+      "address": "0x1172c",
+      "name": "MPEG2_Get_motion_code",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1172c.c",
+      "sha256": "c2d31e51d5c693e24e5a8fa31be3374dc2aafde61cf4f1c8c33a0d760fa224ba",
+      "status": "written"
+    },
+    {
+      "address": "0x11738",
+      "name": "MPEG2_Get_Hdr",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11738.c",
+      "sha256": "461e00a45b400c8f18c38dc4e402383c96e2a3da4c81e47b159ad5052af9a867",
+      "status": "written"
+    },
+    {
+      "address": "0x11744",
+      "name": "MPEG2_Decode_MPEG1_Non_Intra_Block",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11744.c",
+      "sha256": "e5dc5e3500dc8a3f70a1ccf41d6f85dfdac1ed831e3a33ea1a34ad1493fe3b87",
+      "status": "written"
+    },
+    {
+      "address": "0x11750",
+      "name": "fwrite",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fwrite",
+      "relative_path": "functions/0x11750.c",
+      "sha256": "194137a8db43626ebc1881079abd2b2795f35612687fcdac2c9739ddfcae8f52",
+      "status": "written"
+    },
+    {
+      "address": "0x11760",
+      "name": "fprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fprintf",
+      "relative_path": "functions/0x11760.c",
+      "sha256": "9dc070a49efc80fcddff91c2d43914858eb7d1b8f76b3c6489983b32d7314fc5",
+      "status": "written"
+    },
+    {
+      "address": "0x11770",
+      "name": "MPEG2_Get_Bits",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11770.c",
+      "sha256": "fcfd1d6a964787370e2395cbc5df9459aa8671d9f54d64d5f1599399c65c63d5",
+      "status": "written"
+    },
+    {
+      "address": "0x1177c",
+      "name": "MPEG2_slice_header",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1177c.c",
+      "sha256": "30dcac6fbee54e203e5d374fa0458932eb3666648f1e2068a11b26d65248abfc",
+      "status": "written"
+    },
+    {
+      "address": "0x11788",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x11788.c",
+      "sha256": "ffa7e465df0dec971e8aff6687604a04f37f31e57d961b98a80e6b41a90a6741",
+      "status": "written"
+    },
+    {
+      "address": "0x11794",
+      "name": "MPEG2_Decode_Picture",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11794.c",
+      "sha256": "6fbce202cb311a076d9528e74f7fa83ceb4c4a8b16bce442715af29cf34f5c37",
+      "status": "written"
+    },
+    {
+      "address": "0x117b0",
+      "name": "MPEG2_Decode_MPEG1_Intra_Block",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x117b0.c",
+      "sha256": "abf85e8f34524c74e8aba19e4ccef6abbe6b517995de8ba26ffb1913b4873102",
+      "status": "written"
+    },
+    {
+      "address": "0x117c0",
+      "name": "puts",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::puts",
+      "relative_path": "functions/0x117c0.c",
+      "sha256": "6c36d2af7d62357a97d1cab2b7bd0db39a2a35be2b91922ef0dfb92fd4d0cc8a",
+      "status": "written"
+    },
+    {
+      "address": "0x117d0",
+      "name": "MPEG2_Flush_Buffer",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x117d0.c",
+      "sha256": "b64d55917b39b99fcc8e99dea2bcdd4ea05abf637f73a1d7ac173cd024b1d39d",
+      "status": "written"
+    },
+    {
+      "address": "0x117dc",
+      "name": "MPEG2_Dual_Prime_Arithmetic",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x117dc.c",
+      "sha256": "6d59ea2bfe4b0cc30b1a7beffa8570d0a028c9354ff0ac7bb92498c17d9378f6",
+      "status": "written"
+    },
+    {
+      "address": "0x117e8",
+      "name": "MPEG2_Decode_MPEG2_Intra_Block",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x117e8.c",
+      "sha256": "47ec482d3b7d87930b9db4c6f63e050a41963975f5674df0548fe31fffd9a262",
+      "status": "written"
+    },
+    {
+      "address": "0x117f4",
+      "name": "MPEG2_Get_Luma_DC_dct_diff",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x117f4.c",
+      "sha256": "b2e335d7b843e91913ab50a5ce880c4ab10216dd6f6de712f46aea0499d128c2",
+      "status": "written"
+    },
+    {
+      "address": "0x11800",
+      "name": "MPEG2_Decode",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11800.c",
+      "sha256": "e9a3a4998478e6752bbd93074e8b1b180e5589494009b642dabc15142142eaf6",
+      "status": "written"
+    },
+    {
+      "address": "0x1180c",
+      "name": "MPEG2_Get_dmvector",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1180c.c",
+      "sha256": "faf900526c93f5781904aa245bc67b5223053136ac9600d835af133218589edc",
+      "status": "written"
+    },
+    {
+      "address": "0x11818",
+      "name": "MPEG2_marker_bit",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11818.c",
+      "sha256": "223e3cf891575ef7b28169cad41d389e8b64050fc718034cb086e77ab4f6489f",
+      "status": "written"
+    },
+    {
+      "address": "0x11828",
+      "name": "MPEG2_Write_Frame",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11828.c",
+      "sha256": "27ba16ea14e7dfd652d28ff992e70c0b3d21f49cba3c6e02f9ccf302050b5804",
+      "status": "written"
+    },
+    {
+      "address": "0x11834",
+      "name": "direct_malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::direct_malloc",
+      "relative_path": "functions/0x11834.c",
+      "sha256": "31d15d67a96c12b17757f99c931fafe73b48ee189251a3228aa6ee234cdfd7fa",
+      "status": "written"
+    },
+    {
+      "address": "0x11840",
+      "name": "MPEG2_Get_Bits32",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x11840.c",
+      "sha256": "73a3d9a70075177465b72d38e91f7fad7d182153e7e2611578c39ac14e616a92",
+      "status": "written"
+    },
+    {
+      "address": "0x1184c",
+      "name": "MPEG2_form_predictions",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1184c.c",
+      "sha256": "5f66c815fe63497ea38923778f0958621ad83ea3b8a0760a56818c844e33c011",
+      "status": "written"
+    },
+    {
+      "address": "0x11858",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x11858.c",
+      "sha256": "29cfad6debd5c6050c288248951ea84d6d8ec38b30f9513c6932099e225686e4",
+      "status": "written"
+    },
+    {
+      "address": "0x11868",
+      "name": "direct_free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::direct_free",
+      "relative_path": "functions/0x11868.c",
+      "sha256": "c66ca449c92de7197371a25eaf7180017b4ff72601267d80f14ed3be9c54925f",
+      "status": "written"
+    },
+    {
+      "address": "0x11878",
+      "name": "IDirectFBImageProvider_MPEG2_dtor",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11878.c",
+      "sha256": "869a83611ad68cae9172fbb2c1fd071b338d38a328fc69199cb5c2e61177d353",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11884",
+      "name": "IDirectFBImageProvider_MPEG2_ctor",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11884.c",
+      "sha256": "4ede59ebcbca6ba87d48c81837cf9dd7b977a819da6f4a4b44cfefc8b9f5485a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11890",
+      "name": "FUN_00011890",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x11890.c",
+      "sha256": "a42aeee2aa9fab29f3b9e00fbfa776f7c8473d7bda9c95f10faedb61131772ef",
+      "status": "written"
+    },
+    {
+      "address": "0x118b4",
+      "name": "FUN_000118b4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x118b4.c",
+      "sha256": "40c22fa7834e99e7d4d01a95ae8cd643694279b7dbf967cc4dd26c27ee6b1013",
+      "status": "written"
+    },
+    {
+      "address": "0x118e0",
+      "name": "FUN_000118e0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x118e0.c",
+      "sha256": "287bc6d561d75c46c67b2218c19b3b0256c7831eeac8b04b3293c5bdd574eea0",
+      "status": "written"
+    },
+    {
+      "address": "0x11914",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11914.c",
+      "sha256": "cff3cb4b8e56ee5b98659538c07fb525092fe31db81e6dbef1dce990635f8e51",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11954",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11954.c",
+      "sha256": "ea8ee02cbb9a29e760952d6cd0359a6c5f84c084c76223c57a8d8f738285db8b",
+      "status": "written"
+    },
+    {
+      "address": "0x119a8",
+      "name": "FUN_000119a8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x119a8.c",
+      "sha256": "6b54d7c0423513301e38132d0d06cba40021b52292d23c397b8f9aad50e9b71f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x119d4",
+      "name": "FUN_000119d4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x119d4.c",
+      "sha256": "7b471e0f5f01644dfeb3241fb4dd8862dfc0b6999d60233e93bbf713a6fe73f7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11b28",
+      "name": "FUN_00011b28",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11b28.c",
+      "sha256": "e84a0e9d1af17af13963e69853f67ef31f6bace5efc4ea688fca0cffc11a6277",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11ce4",
+      "name": "MPEG2_Fill_Buffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11ce4.c",
+      "sha256": "72e0de38c1b73e4b1a00aeb03ce0e68559fc29d9a2374368df087e2781760d03",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11d58",
+      "name": "MPEG2_Show_Bits",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11d58.c",
+      "sha256": "d2c768dfb2f498e8eea02b794aebaed477779fdf902eaa5ee083a5be9acd0231",
+      "status": "written"
+    },
+    {
+      "address": "0x11d64",
+      "name": "MPEG2_Flush_Buffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11d64.c",
+      "sha256": "7bdacbce59951348eedd0d8319778b2875b10e2c2cd18316f62a68573a4c6474",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11e10",
+      "name": "MPEG2_Initialize_Buffer",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11e10.c",
+      "sha256": "a3df7790b7cd40062ad129109badbb712b8721e6a61e170505df100e8b8b9a3e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11e2c",
+      "name": "MPEG2_Get_Bits",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11e2c.c",
+      "sha256": "36ec76a497ba0deba3ffc4b5399127362e713ff5a7bdf72e28dd8956b584ae5e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11e44",
+      "name": "MPEG2_Get_Bits1",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11e44.c",
+      "sha256": "db65bbeeaf240e737c1803b00408a2285aead6022bbe065966ecd21fa9eb7d19",
+      "status": "written"
+    },
+    {
+      "address": "0x11e4c",
+      "name": "MPEG2_Decode_MPEG1_Intra_Block",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11e4c.c",
+      "sha256": "1a00ec68b34903e7a82f7995299a45da1524a9fb0d3cdec55b1dac516b700f6b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x120ac",
+      "name": "MPEG2_Decode_MPEG1_Non_Intra_Block",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x120ac.c",
+      "sha256": "0f0fe596844fb1c0329ef3ced1782d99b2379deabe740cabd3222fb18c9b3f77",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x122c4",
+      "name": "MPEG2_Decode_MPEG2_Intra_Block",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x122c4.c",
+      "sha256": "c63264d81493af89e6d5599ec9fe6455e112dd25ecd5b3426c7a9dd8c6df4076",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12534",
+      "name": "MPEG2_Decode_MPEG2_Non_Intra_Block",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12534.c",
+      "sha256": "07b4d50dcd9d8a57ad85abc3821ee52123c6012545129a2d18d798a95293416e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12748",
+      "name": "FUN_00012748",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12748.c",
+      "sha256": "1d7ebc467280d9d4051f6281657778b0ace9b621309ff3366a2cdd70958eb122",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1276c",
+      "name": "MPEG2_next_start_code",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1276c.c",
+      "sha256": "1d2ddb420c97760eaeb96c876ddd9c4a055b9309259d5d16068735ed57e36ecb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12798",
+      "name": "MPEG2_slice_header",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12798.c",
+      "sha256": "f7d0b8cf2222fbc2ae21d46228411043b4f093b248e3297fca09fdae80fa45de",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1282c",
+      "name": "MPEG2_marker_bit",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1282c.c",
+      "sha256": "e6657c89fd521659c8b4265cfc10ca11b4ebd0e8bc07fc4e6698a317f8a927b4",
+      "status": "written"
+    },
+    {
+      "address": "0x12834",
+      "name": "FUN_00012834",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12834.c",
+      "sha256": "be74f288277f18ee1a0303def22357395b1a3bcb345da5571a0a6f96ae478056",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12dcc",
+      "name": "MPEG2_Get_Hdr",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12dcc.c",
+      "sha256": "5d3aa47ead4bf5a9c6202cf94b84a1d5e7d2b33589629f5c40f81257fdde1313",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13074",
+      "name": "MPEG2_Decode_Picture",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13074.c",
+      "sha256": "391be8a6f947b9790b8b7f4639d5cb3590d7846f844adace352d1319b737405c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13990",
+      "name": "MPEG2_Output_Last_Frame_of_Sequence",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13990.c",
+      "sha256": "24c635fa2a1c8ddf7c757a28ea72c4d375bdfd0612e16319d8a9d7f7ea6884e9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x139ac",
+      "name": "MPEG2_Get_macroblock_type",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x139ac.c",
+      "sha256": "ad4ed6a8c72f337cba0968f488ee31ec7fb01324f7ef9bc60abe9f7550b0d0a8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13ae0",
+      "name": "MPEG2_Get_motion_code",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13ae0.c",
+      "sha256": "621f9faa0264dd71761bd0e8cc188ce4b2d45b73c5163bb8408313b3d92447e5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13bc4",
+      "name": "MPEG2_Get_dmvector",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13bc4.c",
+      "sha256": "e8d7d30d6d1deadf852e1230f81f950555ee9c705045e8560d922d8f1a1a89e6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13be8",
+      "name": "MPEG2_Get_coded_block_pattern",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13be8.c",
+      "sha256": "106c3771888e2b8481a1498059ab05df651f1d695dc4108a174b19b39990bdf5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13c84",
+      "name": "MPEG2_Get_macroblock_address_increment",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13c84.c",
+      "sha256": "629f34560805b68473ae5b4849b3570c98395a74132f8d044efcc85a20d6d3d6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13d2c",
+      "name": "MPEG2_Get_Luma_DC_dct_diff",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13d2c.c",
+      "sha256": "f528bfabd647e54e4fe84585be9493c482c1764cf1d5ceb7861d136519f2c147",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13db4",
+      "name": "MPEG2_Get_Chroma_DC_dct_diff",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13db4.c",
+      "sha256": "1c4dc9961ee088435beeb07ca54ef5b761464ceddcfd9b53e3948717c35e3a64",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13e34",
+      "name": "MPEG2_Fast_IDCT",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13e34.c",
+      "sha256": "3a7619446521bc3b1ee86a7cbaf3e5373fe2c9597aa4a27ccdf9f314edb28023",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14144",
+      "name": "MPEG2_Initialize_Fast_IDCT",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14144.c",
+      "sha256": "30b641f0fc5a57528e84f2bf8db28c233dabd28a7edde45e9e7ef367c49328a0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x141a0",
+      "name": "MPEG2_Initialize_Reference_IDCT",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x141a0.c",
+      "sha256": "a79599a86ad0233ffd8fe1d757f18d2243738f3ff240da5b27b99b5eac8a9384",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14234",
+      "name": "MPEG2_Reference_IDCT",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14234.c",
+      "sha256": "b8bcca18b24700ed1f2097ee742e227d67868ed86aecc9ea6228b1973e970364",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14324",
+      "name": "FUN_00014324",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14324.c",
+      "sha256": "53e95bf4f8c1442a3fbd04bdc77db9c8021225e2c4d6ec6f81eefa9d82665cb5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14370",
+      "name": "MPEG2_motion_vector",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14370.c",
+      "sha256": "4ed1b934688d53df228fa00ff002d6682d6802bd3680cb3422baa94af5cbea13",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14450",
+      "name": "MPEG2_motion_vectors",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14450.c",
+      "sha256": "c5ed5e92e01fa628244c8f4188dab213d02356f7d5fe65213646cc94530d9b26",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14520",
+      "name": "MPEG2_Dual_Prime_Arithmetic",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14520.c",
+      "sha256": "aac3380f9f3bd6011b60a67f40e31035c55829415e79832e093266191d8736e9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x145ec",
+      "name": "MPEG2_Init",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x145ec.c",
+      "sha256": "be1f0b4aafc17993637acdd417c706baa74dcf520f0badd2d1ffc68c201f8584",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1469c",
+      "name": "MPEG2_Close",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1469c.c",
+      "sha256": "b1fbf4b878aefebd49ec13f51c424628bedf18f43339526678ce3d3c36ec0de6",
+      "status": "written"
+    },
+    {
+      "address": "0x146a0",
+      "name": "MPEG2_Error",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x146a0.c",
+      "sha256": "33cf1a07e0452525d93c97b8089168aba09847e05a2080646761f62773f59355",
+      "status": "written"
+    },
+    {
+      "address": "0x146c0",
+      "name": "MPEG2_Decode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x146c0.c",
+      "sha256": "187ff90fb4b9ef304d7474a472254d3f6473af6d7e1dfd3d55daedfd572b0739",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14880",
+      "name": "FUN_00014880",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14880.c",
+      "sha256": "7b0de51147ca8e23e406b973215067c46cd126942d92eb053924448af45b2430",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14b40",
+      "name": "FUN_00014b40",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14b40.c",
+      "sha256": "a2a2d46f06c5c83d9c80d4b59c698625b4a9189c36e84c72e022084954e43806",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14c3c",
+      "name": "MPEG2_form_predictions",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14c3c.c",
+      "sha256": "031fcfb27d0dea60b518afc8f16032eedd7957356b5dca870269a50b32bb0cb2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15308",
+      "name": "FUN_00015308",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15308.c",
+      "sha256": "b41f3ea2db6ee5d606ae4b3efe0bc99b4f689ff4f8decf38d975b350be5dc4dc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1556c",
+      "name": "FUN_0001556c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1556c.c",
+      "sha256": "6382795c9119a12230e5657baac47a1d1ca1bf07566a7fd545e573231e54c402",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x159c8",
+      "name": "MPEG2_Write_Frame",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x159c8.c",
+      "sha256": "f189b6c9f50f3c3456f1525277dc37b37ffc990672e341110c2a93297b2fface",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15c5c",
+      "name": "MPEG2_Flush_Buffer32",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15c5c.c",
+      "sha256": "e31424ec1c9e37d66bdfe7fdcf0765a4231e785737638856ebd27560881b006e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15cc4",
+      "name": "MPEG2_Get_Bits32",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15cc4.c",
+      "sha256": "5d63d77064a2089a4e248b0f4fa16cb74e8e287d518a05b6c2e59fc568a9ff71",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15ce0",
+      "name": "FUN_00015ce0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15ce0.c",
+      "sha256": "0185edecceef74b8fc3c60b8b7e63c9283e77b34d4b46aedef3e157094b56670",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15ce6",
+      "name": "FUN_00015ce6",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15ce6.c",
+      "sha256": "28e44166f0e6967ab93bbd51b3f6bf712cfb7721f40a8b7617318cda77d60fb5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15f74",
+      "name": "FUN_00015f74",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x15f74.c",
+      "sha256": "6d0f4b8ca5fd086eea302b0ee92ab6b9ba8c040caf9a6d1c71ae50e4ccffc7b9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x15f9c",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x15f9c.c",
+      "sha256": "f7760815b221763362cf24decc3217ff67b2a281947174aece3c2738a3811dd3",
+      "status": "written"
+    }
+  ]
+}

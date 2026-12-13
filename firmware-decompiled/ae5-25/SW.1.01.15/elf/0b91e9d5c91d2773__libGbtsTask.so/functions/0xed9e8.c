@@ -1,0 +1,25 @@
+// 功能：读取 scoplace。
+// 名称：read_scoplace
+// 地址：0xed9e8
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void read_scoplace(int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar1 = __stack_chk_guard;
+  iVar3 = config_read_int("scoplace",0xffffffff);
+  iVar2 = __stack_chk_guard;
+  if (iVar3 != -1) {
+    *param_1 = iVar3;
+  }
+  if (iVar1 != iVar2) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(iVar3 != -1);
+  }
+  return;
+}

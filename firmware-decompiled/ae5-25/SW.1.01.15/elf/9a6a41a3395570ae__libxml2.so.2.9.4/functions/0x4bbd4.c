@@ -1,0 +1,55 @@
+// 功能：功能未能确认；可见对 xmlNewDocNode 的调用。
+// 名称：xmlNewChild
+// 地址：0x4bbd4
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+int xmlNewChild(int param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  uint uVar4;
+
+  if (param_3 == 0 || param_1 == 0) {
+    return 0;
+  }
+  uVar4 = *(uint *)(param_1 + 4);
+  if (uVar4 == 1) {
+    if (param_2 == 0) {
+      iVar1 = xmlNewDocNode(*(undefined4 *)(param_1 + 0x20),*(undefined4 *)(param_1 + 0x24),param_3,
+                            param_4,param_4);
+      goto LAB_0004bbfe;
+    }
+  }
+  else {
+    if ((uVar4 & 0xfffffffb) == 9) {
+      iVar1 = xmlNewDocNode();
+      goto LAB_0004bbfe;
+    }
+    if (uVar4 != 0xb) {
+      return 0;
+    }
+  }
+  iVar1 = xmlNewDocNode(*(undefined4 *)(param_1 + 0x20),param_2,param_3,param_4,param_4);
+LAB_0004bbfe:
+  if (iVar1 == 0) {
+    return 0;
+  }
+  uVar2 = *(undefined4 *)(param_1 + 0x20);
+  iVar3 = *(int *)(param_1 + 0xc);
+  *(int *)(iVar1 + 0x14) = param_1;
+  *(undefined4 *)(iVar1 + 0x20) = uVar2;
+  *(undefined4 *)(iVar1 + 4) = 1;
+  if (iVar3 == 0) {
+    *(int *)(param_1 + 0xc) = iVar1;
+    *(int *)(param_1 + 0x10) = iVar1;
+    return iVar1;
+  }
+  iVar3 = *(int *)(param_1 + 0x10);
+  *(int *)(iVar3 + 0x18) = iVar1;
+  *(int *)(iVar1 + 0x1c) = iVar3;
+  *(int *)(param_1 + 0x10) = iVar1;
+  return iVar1;
+}

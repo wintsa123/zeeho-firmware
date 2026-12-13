@@ -1,0 +1,55 @@
+// 功能：功能未能确认；可见对 __android_log_print、strstr 的调用。
+// 名称：config_read
+// 地址：0xef460
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void config_read(char *param_1,void *param_2,int param_3)
+
+{
+  int iVar1;
+  char *pcVar2;
+  int iVar3;
+  size_t __n;
+  char *__haystack;
+
+  iVar1 = __stack_chk_guard;
+  __n = 0;
+  if (param_1 != (char *)0x0 && (param_3 != 0 && param_2 != (void *)0x0)) {
+    __haystack = &DAT_00478808;
+    pthread_mutex_lock((pthread_mutex_t *)&DAT_004787f0);
+    iVar3 = 0;
+    do {
+      if (*__haystack == '\0') {
+        iVar3 = ap_is_log_enable();
+        if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+          __android_log_print(6,&DAT_002fd634,0x2fe170,0x2fe0ec,param_1);
+        }
+        __n = 0;
+        pthread_mutex_unlock((pthread_mutex_t *)&DAT_004787f0);
+        goto LAB_000ef48c;
+      }
+      pcVar2 = strstr(__haystack,param_1);
+      if (pcVar2 != (char *)0x0) {
+        __n = strlen(&DAT_0047886d + iVar3 * 0xca);
+        if (param_3 <= (int)__n) {
+          __n = param_3 - 1;
+        }
+        memcpy(param_2,&DAT_0047886d + iVar3 * 0xca,__n);
+        *(undefined1 *)((int)param_2 + __n) = 0;
+        goto LAB_000ef508;
+      }
+      iVar3 = iVar3 + 1;
+      __haystack = __haystack + 0xca;
+    } while (iVar3 != 0x28);
+    __n = 0;
+LAB_000ef508:
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_004787f0);
+  }
+LAB_000ef48c:
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(__n);
+  }
+  return;
+}

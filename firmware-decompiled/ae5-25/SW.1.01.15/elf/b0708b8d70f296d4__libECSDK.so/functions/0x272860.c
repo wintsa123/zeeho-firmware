@@ -1,0 +1,23 @@
+// 功能：功能未能确认。
+// 名称：_M_days
+// 地址：0x272860
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__timepunct<wchar_t>::_M_days(wchar_t const**) const */
+
+void __thiscall std::__timepunct<wchar_t>::_M_days(__timepunct<wchar_t> *this,wchar_t **param_1)
+
+{
+  int iVar1;
+
+  iVar1 = *(int *)(this + 8);
+  *param_1 = *(wchar_t **)(iVar1 + 0x2c);
+  param_1[1] = *(wchar_t **)(iVar1 + 0x30);
+  param_1[2] = *(wchar_t **)(iVar1 + 0x34);
+  param_1[3] = *(wchar_t **)(iVar1 + 0x38);
+  param_1[4] = *(wchar_t **)(iVar1 + 0x3c);
+  param_1[5] = *(wchar_t **)(iVar1 + 0x40);
+  param_1[6] = *(wchar_t **)(iVar1 + 0x44);
+  return;
+}

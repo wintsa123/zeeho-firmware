@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 sp 的调用。
+// 名称：do_destroy
+// 地址：0x2b110
+// 组件：libusb_common.so.2.9.0
+// 反编译器：Ghidra 12.2
+
+/* android::SortedVector<android::key_value_pair_t<unsigned int,
+   android::sp<usb::UsbManagerNotifierWapper> > >::do_destroy(void*, unsigned int) const */
+
+SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>> *
+__thiscall
+android::
+SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::
+do_destroy(SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>
+           *this,void *param_1,uint param_2)
+
+{
+  sp<usb::UsbManagerNotifierWapper> *this_00;
+  bool bVar1;
+
+  while (bVar1 = param_2 != 0, param_2 = param_2 - 1, bVar1) {
+    this_00 = (sp<usb::UsbManagerNotifierWapper> *)((int)param_1 + 4);
+    param_1 = (void *)((int)param_1 + 8);
+    this = (SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>
+            *)sp<usb::UsbManagerNotifierWapper>::~sp(this_00);
+  }
+  return this;
+}

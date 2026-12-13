@@ -1,0 +1,29 @@
+// 功能：new_allocator：在指定位置构造对象。
+// 名称：construct<Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL,Aws::Utils::CryptoBuffer&,Aws::Utils::CryptoBuffer&>
+// 地址：0x35fadc
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* void
+   __gnu_cxx::new_allocator<Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL>::construct<Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL,
+   Aws::Utils::CryptoBuffer&,
+   Aws::Utils::CryptoBuffer&>(Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL*,
+   Aws::Utils::CryptoBuffer&, Aws::Utils::CryptoBuffer&) */
+
+void __thiscall
+__gnu_cxx::new_allocator<Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL>::
+construct<Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL,Aws::Utils::CryptoBuffer&,Aws::Utils::CryptoBuffer&>
+          (new_allocator<Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL> *this,
+          AES_CBC_Cipher_OpenSSL *param_1,CryptoBuffer *param_2,CryptoBuffer *param_3)
+
+{
+  CryptoBuffer *pCVar1;
+  CryptoBuffer *pCVar2;
+  AES_CBC_Cipher_OpenSSL *this_00;
+
+  pCVar1 = std::forward<Aws::Utils::CryptoBuffer&>((type *)param_2);
+  pCVar2 = std::forward<Aws::Utils::CryptoBuffer&>((type *)param_3);
+  this_00 = operator_new(0x38,param_1);
+  Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL::AES_CBC_Cipher_OpenSSL(this_00,pCVar1,pCVar2);
+  return;
+}

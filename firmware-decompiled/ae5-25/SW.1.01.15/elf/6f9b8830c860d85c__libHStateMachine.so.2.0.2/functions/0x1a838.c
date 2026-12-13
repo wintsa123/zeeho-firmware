@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 putRef 的调用。
+// 名称：__destroy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>
+// 地址：0x1a838
+// 组件：libHStateMachine.so.2.0.2
+// 反编译器：Ghidra 12.2
+
+/* void
+   std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>(HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*,
+   HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*) */
+
+void std::_Destroy_aux<false>::
+     __destroy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>
+               (shared_ptr *param_1,shared_ptr *param_2)
+
+{
+  for (; param_1 != param_2; param_1 = param_1 + 8) {
+    HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::putRef();
+  }
+  return;
+}

@@ -1,0 +1,32 @@
+// 功能：功能未能确认；函数体调用了 FUN_000e3aa8。
+// 名称：FUN_000edda4
+// 地址：0xedda4
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+int FUN_000edda4(int param_1,code *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+
+  FUN_000e3aa8(param_1 + 0x10);
+  uVar4 = *(uint *)(param_1 + 0x40);
+  if (uVar4 != 0) {
+    uVar2 = 0;
+    do {
+      iVar3 = *(int *)(*(int *)(param_1 + 0x5c) + uVar2 * 4);
+      if (iVar3 != 0) {
+        iVar1 = (*param_2)(iVar3,param_3);
+        if (iVar1 != 0) {
+          return iVar3;
+        }
+        uVar4 = *(uint *)(param_1 + 0x40);
+      }
+      uVar2 = uVar2 + 1;
+    } while (uVar2 < uVar4);
+  }
+  return 0;
+}

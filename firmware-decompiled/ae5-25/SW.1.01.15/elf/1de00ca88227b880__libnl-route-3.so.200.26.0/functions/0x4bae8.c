@@ -1,0 +1,17 @@
+// 功能：功能未能确认。
+// 名称：rtnl_tc_get_kind
+// 地址：0x4bae8
+// 组件：libnl-route-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+int rtnl_tc_get_kind(int param_1)
+
+{
+  if ((*(uint *)(param_1 + 0x20) & 8) == 0) {
+    param_1 = 0;
+  }
+  else {
+    param_1 = param_1 + 0x4c;
+  }
+  return param_1;
+}

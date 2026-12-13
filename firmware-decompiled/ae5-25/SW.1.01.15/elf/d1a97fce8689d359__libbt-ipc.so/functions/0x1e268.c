@@ -1,0 +1,87 @@
+// 功能：功能未能确认；可见对 BTAddr_t_to_str、is_log_enable 的调用。
+// 名称：BTSrv_setPairingConfirmation
+// 地址：0x1e268
+// 组件：libbt-ipc.so
+// 反编译器：Ghidra 12.2
+
+void BTSrv_setPairingConfirmation(BTAddr_ *param_1,int param_2)
+
+{
+  int iVar1;
+  char local_64 [16];
+  char local_54 [48];
+  int local_24;
+
+  local_54[0] = '\0';
+  local_54[1] = '\0';
+  local_54[2] = '\0';
+  local_54[3] = '\0';
+  local_54[4] = '\0';
+  local_54[5] = '\0';
+  local_54[6] = '\0';
+  local_54[7] = '\0';
+  local_24 = __stack_chk_guard;
+  local_54[8] = '\0';
+  local_54[9] = '\0';
+  local_54[10] = '\0';
+  local_54[0xb] = '\0';
+  local_54[0xc] = '\0';
+  local_54[0xd] = '\0';
+  local_54[0xe] = '\0';
+  local_54[0xf] = '\0';
+  local_54[0x10] = '\0';
+  local_54[0x11] = '\0';
+  local_54[0x12] = '\0';
+  local_54[0x13] = '\0';
+  local_54[0x14] = '\0';
+  local_54[0x15] = '\0';
+  local_54[0x16] = '\0';
+  local_54[0x17] = '\0';
+  local_54[0x18] = '\0';
+  local_54[0x19] = '\0';
+  local_54[0x1a] = '\0';
+  local_54[0x1b] = '\0';
+  local_54[0x1c] = '\0';
+  local_54[0x1d] = '\0';
+  local_54[0x1e] = '\0';
+  local_54[0x1f] = '\0';
+  local_54[0x20] = '\0';
+  local_54[0x21] = '\0';
+  local_54[0x22] = '\0';
+  local_54[0x23] = '\0';
+  local_54[0x24] = '\0';
+  local_54[0x25] = '\0';
+  local_54[0x26] = '\0';
+  local_54[0x27] = '\0';
+  local_54[0x28] = '\0';
+  local_54[0x29] = '\0';
+  local_54[0x2a] = '\0';
+  local_54[0x2b] = '\0';
+  local_54[0x2c] = 0;
+  local_64[0] = '\0';
+  local_64[1] = '\0';
+  local_64[2] = '\0';
+  local_64[3] = '\0';
+  local_64[4] = '\0';
+  local_64[5] = '\0';
+  local_64[6] = '\0';
+  local_64[7] = '\0';
+  local_64[8] = '\0';
+  local_64[9] = '\0';
+  local_64[10] = '\0';
+  local_64[0xb] = '\0';
+  local_64[0xc] = 0;
+  BTAddr_t_to_str(param_1,local_64);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s addr:%s op:%d","BTSrv_setPairingConfirmation",local_64,
+                        param_2);
+  }
+  sprintf(local_54,"%d%s",(uint)(param_2 == 1),local_64);
+  cmd_write(param_1,"AP",local_54);
+  if (local_24 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(0);
+  }
+  return;
+}

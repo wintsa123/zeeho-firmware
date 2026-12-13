@@ -1,0 +1,72 @@
+// 功能：功能未能确认；可见对 rtw_get_op_class_by_chbw、rtw_is_chbw_grouped 的调用。
+// 名称：rtw_rfctl_update_op_mode
+// 地址：0x2c6da
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_rfctl_update_op_mode(int param_1,uint param_2,int param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  char cVar4;
+  undefined1 local_20;
+  undefined1 local_1f;
+  char local_1e;
+  undefined1 local_1d;
+  undefined1 local_1c;
+  char local_1b;
+  char local_1a;
+  undefined1 local_19;
+
+  local_19 = 0;
+  local_1a = '\0';
+  local_1e = '\0';
+  if ((*(char *)(param_1 + -0x56c) != '\0') && (iVar3 = *(int *)(param_1 + -0x570), iVar3 != 0)) {
+    if ((param_2 & 1) == 0) {
+      if (((*(uint *)(iVar3 + 0x18) & 1) == 0) || ((*(uint *)(iVar3 + 0x18) & 0x800000) != 0))
+      goto LAB_0002c764;
+    }
+    else if (param_3 == 0) goto LAB_0002c764;
+    local_1b = *(char *)(iVar3 + 0x6c8);
+    local_1c = *(undefined1 *)(iVar3 + 0x6c9);
+    local_1d = *(undefined1 *)(iVar3 + 0x6ca);
+    iVar3 = rtw_get_op_class_by_chbw();
+    local_19 = (undefined1)iVar3;
+    local_1a = '\0';
+    if (iVar3 != 0) {
+      local_1a = local_1b;
+    }
+    if (local_1e == '\0') {
+      local_1e = local_1b;
+      local_1f = local_1c;
+      local_20 = local_1d;
+    }
+    else {
+      iVar3 = rtw_is_chbw_grouped(local_1e,local_1f,local_20,local_1b,local_1c,local_1d);
+      if (iVar3 == 0) {
+        warn_slowpath_null("../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme_ext.c",0x28b);
+      }
+      rtw_sync_chbw(&local_1b,&local_1c,&local_1d,&local_1e,&local_1f,&local_20);
+    }
+  }
+LAB_0002c764:
+  uVar1 = rtw_get_op_class_by_chbw(local_1e,local_1f,local_20);
+  cVar4 = local_1e;
+  if (uVar1 == 0) {
+    cVar4 = '\0';
+  }
+  iVar3 = rtw_rfctl_get_oper_txpwr_max_mbm(param_1,local_1e,local_1f,local_20,param_2,param_3,1);
+  if ((((*(byte *)(param_1 + 0x3e2) == uVar1) && (*(char *)(param_1 + 0x3e3) == cVar4)) &&
+      (*(short *)(param_1 + 0x3e4) == iVar3)) &&
+     (iVar2 = _rtw_memcmp(&local_19,param_1 + 0x3e6,1), iVar2 != 0)) {
+    _rtw_memcmp(&local_1a,param_1 + 999,1);
+  }
+  *(char *)(param_1 + 0x3e2) = (char)uVar1;
+  *(char *)(param_1 + 0x3e3) = cVar4;
+  *(short *)(param_1 + 0x3e4) = (short)iVar3;
+  _rtw_memcpy(param_1 + 0x3e6,&local_19,1);
+  _rtw_memcpy(param_1 + 999,&local_1a,1);
+  return;
+}

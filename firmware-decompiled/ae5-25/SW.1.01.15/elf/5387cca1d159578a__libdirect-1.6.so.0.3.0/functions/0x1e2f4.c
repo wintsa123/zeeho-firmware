@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 direct_futex、direct_messages_derror 的调用。
+// 名称：direct_futex_wait
+// 地址：0x1e2f4
+// 组件：libdirect-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+int direct_futex_wait(int *param_1,int param_2)
+
+{
+  int iVar1;
+
+  if (*param_1 == param_2) {
+    do {
+      iVar1 = direct_futex(param_1,0,param_2,0,0,0);
+      if ((iVar1 == 0) || (iVar1 == 0x192fa3b8)) goto LAB_0001e354;
+    } while (iVar1 == 0x192fa3cc);
+    if (-1 < *direct_config << 0x1c) {
+      direct_messages_derror(iVar1,"Direct/Futex: FUTEX_WAIT (%p, %d) failed!\n",param_1,param_2);
+    }
+  }
+  else {
+LAB_0001e354:
+    iVar1 = 0;
+  }
+  return iVar1;
+}

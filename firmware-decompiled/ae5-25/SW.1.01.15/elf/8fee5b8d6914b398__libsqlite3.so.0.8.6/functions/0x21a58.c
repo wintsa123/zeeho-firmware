@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 sqlite3_busy_handler 的调用。
+// 名称：sqlite3_busy_timeout
+// 地址：0x21a58
+// 组件：libsqlite3.so.0.8.6
+// 反编译器：Ghidra 12.2
+
+undefined4 sqlite3_busy_timeout(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_2 < 1) {
+    sqlite3_busy_handler(param_1,0,0,param_4,param_4);
+    return 0;
+  }
+  sqlite3_busy_handler(param_1,&LAB_000196fc_1,param_1,param_4,param_4);
+  *(int *)(param_1 + 0x1ac) = param_2;
+  return 0;
+}

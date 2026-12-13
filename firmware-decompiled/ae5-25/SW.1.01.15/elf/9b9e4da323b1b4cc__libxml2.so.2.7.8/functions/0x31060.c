@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 __xmlRaiseError 的调用。
+// 名称：FUN_00031060
+// 地址：0x31060
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+void FUN_00031060(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  if (param_1 != 0) {
+    if ((*(int *)(param_1 + 0xd4) != 0) && (*(int *)(param_1 + 0xac) == -1)) {
+      return;
+    }
+    *(undefined4 *)(param_1 + 0x54) = 9;
+  }
+  __xmlRaiseError(0,0,0,param_1,0,1,9,3,0,0,0,0,0,param_3,0,param_2,param_3);
+  if ((param_1 != 0) && (*(undefined4 *)(param_1 + 0xc) = 0, *(int *)(param_1 + 0x120) == 0)) {
+    *(undefined4 *)(param_1 + 0xd4) = 1;
+  }
+  return;
+}

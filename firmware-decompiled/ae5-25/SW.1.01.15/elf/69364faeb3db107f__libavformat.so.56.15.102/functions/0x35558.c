@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：FUN_00035558
+// 地址：0x35558
+// 组件：libavformat.so.56.15.102
+// 反编译器：Ghidra 12.2
+
+size_t FUN_00035558(int param_1,void *param_2,uint param_3)
+
+{
+  uint uVar1;
+  uint __n;
+  int *piVar2;
+
+  piVar2 = *(int **)(param_1 + 8);
+  uVar1 = piVar2[3];
+  if (uVar1 < (uint)piVar2[2]) {
+    __n = piVar2[2] - uVar1;
+    if (param_3 <= __n) {
+      __n = param_3;
+    }
+    memcpy(param_2,(void *)(uVar1 + *piVar2),__n);
+    piVar2[3] = piVar2[3] + __n;
+  }
+  else {
+    __n = 0xdfb9b0bb;
+  }
+  return __n;
+}

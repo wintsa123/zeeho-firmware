@@ -1,0 +1,12 @@
+// 功能：功能未能确认；可见对 usb_stor_control_msg 的调用。
+// 名称：usb_stor_euscsi_init
+// 地址：0xc05ce46c
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+undefined4 usb_stor_euscsi_init(int param_1)
+
+{
+  usb_stor_control_msg(param_1,*(undefined4 *)(param_1 + 0x28),0xc,0x41,1,0,0,0,500);
+  return 0;
+}

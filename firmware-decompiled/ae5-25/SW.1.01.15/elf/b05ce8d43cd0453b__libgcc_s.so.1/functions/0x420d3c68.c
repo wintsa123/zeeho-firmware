@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见调用方 __gnu_ssashldq3。
+// 名称：FUN_420d3c68
+// 地址：0x420d3c68
+// 组件：libgcc_s.so.1
+// 反编译器：Ghidra 12.2
+
+void FUN_420d3c68(int *param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = *param_1;
+  iVar2 = param_1[1];
+  if ((int)(uint)(iVar1 == 0) <= iVar2) {
+LAB_420d3c74:
+    param_1[0] = 0;
+    param_1[1] = 0;
+    *param_2 = 0xffffffff;
+    param_2[1] = 0x7fffffff;
+    return;
+  }
+  if (iVar1 == 0 && iVar2 == 0) {
+    if ((int)param_2[1] < 0) goto LAB_420d3c74;
+  }
+  else if ((iVar2 != -1 || iVar1 != -1) || (-1 < (int)param_2[1])) {
+    param_1[0] = 0xff;
+    param_1[1] = 0;
+    *param_2 = 0;
+    param_2[1] = 0x80000000;
+    return;
+  }
+  return;
+}

@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 _BracketMatcher 的调用。
+// 名称：_M_clone
+// 地址：0x241a4c
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Function_base::_Base_manager<std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,
+   true, false> >::_M_clone(std::_Any_data&, std::_Any_data const&, std::integral_constant<bool,
+   false>) */
+
+void std::_Function_base::
+     _Base_manager<std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,false>>::
+     _M_clone(_Any_data *param_1,_Any_data *param_2)
+
+{
+  _BracketMatcher **pp_Var1;
+  _BracketMatcher<std::__cxx11::regex_traits<char>,true,false> *this;
+  _BracketMatcher *p_Var2;
+
+  pp_Var1 = _Any_data::
+            _M_access<std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,false>const*>
+                      (param_2);
+  p_Var2 = *pp_Var1;
+  this = operator_new(0x60);
+  __detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,false>::_BracketMatcher
+            (this,p_Var2);
+  pp_Var1 = _Any_data::
+            _M_access<std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,false>*>
+                      (param_1);
+  *pp_Var1 = (_BracketMatcher *)this;
+  return;
+}

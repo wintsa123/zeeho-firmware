@@ -1,0 +1,19 @@
+// 功能：功能未能确认；函数体调用了 FUN_0002275c。
+// 名称：FUN_00023684
+// 地址：0x23684
+// 组件：libQt5Xml.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_00023684(int param_1,undefined2 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+
+  if (*(int *)(param_1 + 0x6c0) == 0x100) {
+    FUN_0002275c(param_1 + 0x6bc,param_1 + 0x4bc,param_1 + 0x6c0,param_1 + 0x6c4,param_4);
+  }
+  iVar1 = *(int *)(param_1 + 0x6c0);
+  *(int *)(param_1 + 0x6c0) = iVar1 + 1;
+  *(undefined2 *)(param_1 + iVar1 * 2 + 0x4bc) = param_2;
+  return;
+}

@@ -1,0 +1,2723 @@
+{
+  "target_sha256": "48b863e989879f0539176e680169fe811ee2f7db7972bd119fdb9f785932d0da",
+  "input_sha256": "48b863e989879f0539176e680169fe811ee2f7db7972bd119fdb9f785932d0da",
+  "component": "libmedialibrary.so.2.20.4",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 270,
+    "external": 60,
+    "entries": 330,
+    "functions": 270,
+    "unconfirmed": 62,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "81142a08c98dafa27e3b0d7605b7ec858eb5c0106feb5653d7102994b6c818a8",
+  "functions": [
+    {
+      "address": "0x167d4",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x167d4.c",
+      "sha256": "dcde8cf6ce28373b8e1a47b26d09f3588448e9af485d503a3c13e2d58d690d33",
+      "status": "written"
+    },
+    {
+      "address": "0x167f4",
+      "name": "addPlaylistImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::addPlaylistImpl",
+      "relative_path": "functions/0x167f4.c",
+      "sha256": "298cbe2637d75a3eb5312c0bcd0ea08726a6efe04f844857e0c10fc6a5f90773",
+      "status": "written"
+    },
+    {
+      "address": "0x16800",
+      "name": "db_update_item",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16800.c",
+      "sha256": "641ebbdab09b2d6f46ca1ab0db66b12e3218fd19256c05f1b9e5a2623933cc0c",
+      "status": "written"
+    },
+    {
+      "address": "0x1681c",
+      "name": "db_get_version",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1681c.c",
+      "sha256": "83b5fe1ea71d0fa00d9108a21fd83921feab92320344d8feddbb5a2bd7a8b73d",
+      "status": "written"
+    },
+    {
+      "address": "0x16828",
+      "name": "~iAP2PlaylistGroupImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::~iAP2PlaylistGroupImpl",
+      "relative_path": "functions/0x16828.c",
+      "sha256": "37ed3f05428794a9647d8745a1952b192f5d885e8f3d487fd2c2ac26112705ef",
+      "status": "written"
+    },
+    {
+      "address": "0x16834",
+      "name": "string",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+      "relative_path": "functions/0x16834.c",
+      "sha256": "d8d20d36802956c30f1c1346902f71f383e479328eeda176fe4852d377406aff",
+      "status": "written"
+    },
+    {
+      "address": "0x16840",
+      "name": "__cxa_begin_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+      "relative_path": "functions/0x16840.c",
+      "sha256": "53034121eaf08ddf247fcbdb527600f95b9e08f1569f2cfbd884552dc7479c04",
+      "status": "written"
+    },
+    {
+      "address": "0x1684c",
+      "name": "opendir",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::opendir",
+      "relative_path": "functions/0x1684c.c",
+      "sha256": "1e1c9d7e6c734b8a8cb0da28dcbcd45d294a876ccfa185519bfbb52f6652d464",
+      "status": "written"
+    },
+    {
+      "address": "0x16858",
+      "name": "_Rb_tree_rebalance_for_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_rebalance_for_erase",
+      "relative_path": "functions/0x16858.c",
+      "sha256": "4881a0d0ebba23123732284e3e1dd5ae941490b22f69e96b1bca9d313a657b13",
+      "status": "written"
+    },
+    {
+      "address": "0x16868",
+      "name": "operator=",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+      "relative_path": "functions/0x16868.c",
+      "sha256": "beca801b36fbb03d709bff310932db4896b405677aa3e2cdc7373425ef766c4b",
+      "status": "written"
+    },
+    {
+      "address": "0x16874",
+      "name": "~PlaylistImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::PlaylistImpl::~PlaylistImpl",
+      "relative_path": "functions/0x16874.c",
+      "sha256": "79d1fca0dbabf78cf5cbf9d88951bd66e5315d55ec9190e6a10f86c457fc5f2b",
+      "status": "written"
+    },
+    {
+      "address": "0x1688c",
+      "name": "string",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+      "relative_path": "functions/0x1688c.c",
+      "sha256": "92ee7f4dc533146c5212dac7e7b0a4be0e89f793998f682ee27664b422a95d34",
+      "status": "written"
+    },
+    {
+      "address": "0x16898",
+      "name": "strncpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strncpy",
+      "relative_path": "functions/0x16898.c",
+      "sha256": "897bdd00c097d27edc6d217468e994fd62efad7c93200b1ba25edee89f0d77a7",
+      "status": "written"
+    },
+    {
+      "address": "0x168a4",
+      "name": "MediaLibDBImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::MediaLibDBImpl::MediaLibDBImpl",
+      "relative_path": "functions/0x168a4.c",
+      "sha256": "abd8b970b375ef62a3f630f2e3289cadcce7a24e56ab1c820805bdefafed34f6",
+      "status": "written"
+    },
+    {
+      "address": "0x168b0",
+      "name": "db_scan",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x168b0.c",
+      "sha256": "8aa1fb8f885d170ddd9ba00239c6707c5d3631eea5bd2a43e7e40f2f4956073a",
+      "status": "written"
+    },
+    {
+      "address": "0x168c0",
+      "name": "db_set_version",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x168c0.c",
+      "sha256": "569baf675fb60fb75c7bdba7b94a616b554c18ff13cb561b36c8a79bfa8b307d",
+      "status": "written"
+    },
+    {
+      "address": "0x168cc",
+      "name": "sqlite3_exec",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sqlite3_exec",
+      "relative_path": "functions/0x168cc.c",
+      "sha256": "e2496c507f36e15bcfcce5c6bf1e56ad3d61c24de9c06e7fe916a757b4035be6",
+      "status": "written"
+    },
+    {
+      "address": "0x168d8",
+      "name": "_M_insert_unique<std::pair<unsigned_int_const,std::__cxx11::string>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_insert_unique<std::pair<unsigned_int_const,std::__cxx11::string>>",
+      "relative_path": "functions/0x168d8.c",
+      "sha256": "fe7d36c025304eb62b5cf45277dbd5c77479ddf1cbec7b872c9622da6f619715",
+      "status": "written"
+    },
+    {
+      "address": "0x168e4",
+      "name": "equal_range",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::equal_range",
+      "relative_path": "functions/0x168e4.c",
+      "sha256": "6c2fcc9152df74f3a6cc292b93fe52ca9ffe58604ea216a07df65cd3ff156404",
+      "status": "written"
+    },
+    {
+      "address": "0x168f0",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x168f0.c",
+      "sha256": "65686054c6976e745c223062d289999bf57b527bb25b37224a87b10c9ffa81f6",
+      "status": "written"
+    },
+    {
+      "address": "0x168f4",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x168f4.c",
+      "sha256": "b24c9849a8ffe756a36172d02c498aac734fe7ff99eccb81dd9ca27024049c7c",
+      "status": "written"
+    },
+    {
+      "address": "0x16900",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x16900.c",
+      "sha256": "3094cf37d32155e2a5174b59032ed4053428c493764625776619fa76699ae4fe",
+      "status": "written"
+    },
+    {
+      "address": "0x1690c",
+      "name": "MediaLibDBManagerImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::MediaLibDBManagerImpl::MediaLibDBManagerImpl",
+      "relative_path": "functions/0x1690c.c",
+      "sha256": "b592a95b45ecd3b10f3dd935dc8633c2e9bfc4298fda067ae4db8063b5ded207",
+      "status": "written"
+    },
+    {
+      "address": "0x16918",
+      "name": "db_playlist_scan",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16918.c",
+      "sha256": "3d39035d74d079097a80f963be30af91b68a26646d4701388a506811f1c899db",
+      "status": "written"
+    },
+    {
+      "address": "0x16924",
+      "name": "iAP2MediaItemGroupImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl",
+      "relative_path": "functions/0x16924.c",
+      "sha256": "ad806d8bb1a9f52c93875ee513ef26deec7c8208534b758d08fa7e1d586e512a",
+      "status": "written"
+    },
+    {
+      "address": "0x16930",
+      "name": "_M_erase_aux",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase_aux",
+      "relative_path": "functions/0x16930.c",
+      "sha256": "9ae9f3746400be9d57d71e1dc69ef6c55ceb09932846d166db25f9750035b8a0",
+      "status": "written"
+    },
+    {
+      "address": "0x1693c",
+      "name": "db_attr_get_file_size",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x1693c.c",
+      "sha256": "401b8d4a79a9d806bd10c9000ee8c3ad8d403672efc95a22b3e415774987d5a1",
+      "status": "written"
+    },
+    {
+      "address": "0x16948",
+      "name": "sqlite3_free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sqlite3_free",
+      "relative_path": "functions/0x16948.c",
+      "sha256": "6ae6d5beea1dca262a0150fb3b2d63eedfe7ffd1afefa932db5f28917ec86a13",
+      "status": "written"
+    },
+    {
+      "address": "0x16954",
+      "name": "__assert_fail",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__assert_fail",
+      "relative_path": "functions/0x16954.c",
+      "sha256": "434cf4dcaa7802752d48ea541a167cb90ad6a2d8437a46314fb4a0ccf626ba42",
+      "status": "written"
+    },
+    {
+      "address": "0x16970",
+      "name": "strtoull",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strtoull",
+      "relative_path": "functions/0x16970.c",
+      "sha256": "d62828af9768dc6d586da6e4073b71ad59cbcd37b89009df27303f71e1660b78",
+      "status": "written"
+    },
+    {
+      "address": "0x1697c",
+      "name": "~MediaLibDBManagerImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::MediaLibDBManagerImpl::~MediaLibDBManagerImpl",
+      "relative_path": "functions/0x1697c.c",
+      "sha256": "023cad64a3c85d435b110ee81a65ca3c58cf15970fcd4620a8bc55743e04b90f",
+      "status": "written"
+    },
+    {
+      "address": "0x16988",
+      "name": "~MediaCollectionGroupImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::MediaCollectionGroupImpl::~MediaCollectionGroupImpl",
+      "relative_path": "functions/0x16988.c",
+      "sha256": "ea8fff00af4d36056cdb2e238947d5972f7dd2c9ac85d2711ff081d2be406af4",
+      "status": "written"
+    },
+    {
+      "address": "0x16994",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x16994.c",
+      "sha256": "310bf720fd167d8b5d1f14913c3adfa79c63d42ca108f2fc22ec11ec85c7c3cf",
+      "status": "written"
+    },
+    {
+      "address": "0x169a0",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x169a0.c",
+      "sha256": "3648933a5d7b14a294d0589004237cc8af3f869b3cd37d538c5523d67e82378a",
+      "status": "written"
+    },
+    {
+      "address": "0x169ac",
+      "name": "compare",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::compare",
+      "relative_path": "functions/0x169ac.c",
+      "sha256": "a48ee785ce35a02cb0507f5f16d34ed1e78fb627533365a805be1d9166201ed6",
+      "status": "written"
+    },
+    {
+      "address": "0x169b8",
+      "name": "sqlite3_free_table",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sqlite3_free_table",
+      "relative_path": "functions/0x169b8.c",
+      "sha256": "0ab712c4437edd255d521fb99fa80dccb0f7ddc6af12fe782d9d0982682bf901",
+      "status": "written"
+    },
+    {
+      "address": "0x169c4",
+      "name": "addMediaItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::iAP2MediaItemGroupImpl::addMediaItem",
+      "relative_path": "functions/0x169c4.c",
+      "sha256": "b1b7dda028b68be4e443fd93c4d089ce12f9c3593d7e2d4153845b5976a436ff",
+      "status": "written"
+    },
+    {
+      "address": "0x169d0",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x169d0.c",
+      "sha256": "22208c822ed62f79b89c3301e5f33b11f4c6602619cd9d31d83a7e8f242aa6be",
+      "status": "written"
+    },
+    {
+      "address": "0x169dc",
+      "name": "db_playlist_create_table",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x169dc.c",
+      "sha256": "8864bd2abf9d994884b68c3aef0e3432659fdad84de741c7aa9462c2cc029c53",
+      "status": "written"
+    },
+    {
+      "address": "0x169e8",
+      "name": "_Rb_tree_insert_and_rebalance",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+      "relative_path": "functions/0x169e8.c",
+      "sha256": "22bbdf9d45525d5eeb6b101c630873185600c613f233db6f458ce97bdd040195",
+      "status": "written"
+    },
+    {
+      "address": "0x169f4",
+      "name": "db_playlist_update",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x169f4.c",
+      "sha256": "21450f930bc0269c307463496a63e1f069e02fb4bab8194f755cb44138cd95d6",
+      "status": "written"
+    },
+    {
+      "address": "0x16a10",
+      "name": "strlen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strlen",
+      "relative_path": "functions/0x16a10.c",
+      "sha256": "29081263510cfc7675d0310301170cffa8c0a628b3d419c3602db55eb7f6c9aa",
+      "status": "written"
+    },
+    {
+      "address": "0x16a1c",
+      "name": "~iAP2MediaItemGroupImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::iAP2MediaItemGroupImpl::~iAP2MediaItemGroupImpl",
+      "relative_path": "functions/0x16a1c.c",
+      "sha256": "0e6ebacc953ddbafb40c9ef7a36841d746a5bb9ee99899ce736079d19e4d5760",
+      "status": "written"
+    },
+    {
+      "address": "0x16a28",
+      "name": "MediaItemImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::MediaItemImpl::MediaItemImpl",
+      "relative_path": "functions/0x16a28.c",
+      "sha256": "aef38f1ca22770b156281162ed3989b11b66fe47ae44a726af50c992cd55c424",
+      "status": "written"
+    },
+    {
+      "address": "0x16a34",
+      "name": "db_attr_get_file_count",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16a34.c",
+      "sha256": "300f186691cc1be1dfbce2c7102a9143a4e424d2e0e8289dc1288aecd5da3b08",
+      "status": "written"
+    },
+    {
+      "address": "0x16a40",
+      "name": "db_playlist_select",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16a40.c",
+      "sha256": "babefe73a4d07128a02803fb7a2c60c48091aaba6f88def5d5f2184400bc0f97",
+      "status": "written"
+    },
+    {
+      "address": "0x16a4c",
+      "name": "db_playlist_get_count",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16a4c.c",
+      "sha256": "5e9666286bc8f9028b0b0d3b15b1f13817ebaf0bd7e3ca7e0a0222b7a1591fc5",
+      "status": "written"
+    },
+    {
+      "address": "0x16a58",
+      "name": "sqlite3_mprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sqlite3_mprintf",
+      "relative_path": "functions/0x16a58.c",
+      "sha256": "1503e57378c2abecdb085995c7904d024735e2672e801f05e6c5099fc932de4a",
+      "status": "written"
+    },
+    {
+      "address": "0x16a64",
+      "name": "db_add_item",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16a64.c",
+      "sha256": "51cbe0591bdae945f1f93c9a956d38c8e904b1be7f611b7e3221db39d95892fc",
+      "status": "written"
+    },
+    {
+      "address": "0x16a70",
+      "name": "strcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcpy",
+      "relative_path": "functions/0x16a70.c",
+      "sha256": "714fb6a42bdf232e077285b88d56de1f4e61fcdf06b9d1ea5d21f0b6761d67cf",
+      "status": "written"
+    },
+    {
+      "address": "0x16a7c",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x16a7c.c",
+      "sha256": "c76c7609160458179ca2ed3fa82f7cd35e7ad1ec4b788a42d0870594ac24be5d",
+      "status": "written"
+    },
+    {
+      "address": "0x16a88",
+      "name": "strncat",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strncat",
+      "relative_path": "functions/0x16a88.c",
+      "sha256": "828b079417113ec7abada3a4ed74f8df628bb432aabcddac96ccdc18dc81cb12",
+      "status": "written"
+    },
+    {
+      "address": "0x16a94",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_erase",
+      "relative_path": "functions/0x16a94.c",
+      "sha256": "f23ae2f5804880e3033f878412f8b90dd41e5586e61fff434b2bab11070a6073",
+      "status": "written"
+    },
+    {
+      "address": "0x16aa0",
+      "name": "__shared_count<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,char**&>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,char**&>",
+      "relative_path": "functions/0x16aa0.c",
+      "sha256": "8dd759f5629e57b49e5d76349b0c9800a5ba4b6356a421c12778c8efe20613d6",
+      "status": "written"
+    },
+    {
+      "address": "0x16aac",
+      "name": "atoi",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::atoi",
+      "relative_path": "functions/0x16aac.c",
+      "sha256": "9db496d84b23c8b250d4dc4acee737a880dd7eb3f143e7004587e5af19e6fa99",
+      "status": "written"
+    },
+    {
+      "address": "0x16ab8",
+      "name": "_Rb_tree_increment",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+      "relative_path": "functions/0x16ab8.c",
+      "sha256": "824d04f18e2b46c8f3e13c260a7f767555c230c0cce54e84d455769428921d8b",
+      "status": "written"
+    },
+    {
+      "address": "0x16ac4",
+      "name": "__cxa_end_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+      "relative_path": "functions/0x16ac4.c",
+      "sha256": "c071399b06b916c7c91e042d7f36b4b73f0b3b7a9ae3c51870b12001844f353b",
+      "status": "written"
+    },
+    {
+      "address": "0x16ad0",
+      "name": "_S_copy_chars",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_S_copy_chars",
+      "relative_path": "functions/0x16ad0.c",
+      "sha256": "04859eb9a826a44c49c67ea080984dc9089f25d1a9ae39a1d9a3663106f43bf8",
+      "status": "written"
+    },
+    {
+      "address": "0x16adc",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase",
+      "relative_path": "functions/0x16adc.c",
+      "sha256": "6c46710a72b431ef2c4e44fe02ed02771984a594c458b30f0947b8c567b2d1d1",
+      "status": "written"
+    },
+    {
+      "address": "0x16ae8",
+      "name": "strstr",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strstr",
+      "relative_path": "functions/0x16ae8.c",
+      "sha256": "505cfd2698c16982335862f8200e62752b170d3dfef460cfcd2d3f4fbc8954e5",
+      "status": "written"
+    },
+    {
+      "address": "0x16af4",
+      "name": "addMediaItemGroup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::MediaCollectionGroupImpl::addMediaItemGroup",
+      "relative_path": "functions/0x16af4.c",
+      "sha256": "2e998959eaf968dad7c34775fd39d664e67fdd0074d4b476dd27ab1d422dec9b",
+      "status": "written"
+    },
+    {
+      "address": "0x16b00",
+      "name": "closedir",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::closedir",
+      "relative_path": "functions/0x16b00.c",
+      "sha256": "f0773f8f90ea476bd22d7d7924793266f774619f0b3124d0d241c93d3839145a",
+      "status": "written"
+    },
+    {
+      "address": "0x16b0c",
+      "name": "operator==",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::type_info::operator==",
+      "relative_path": "functions/0x16b0c.c",
+      "sha256": "95dc3ce4c35e45b264a9ccb64448bb6e705beddcdceded4eba986edda5a67d3d",
+      "status": "written"
+    },
+    {
+      "address": "0x16b18",
+      "name": "sqlite3_extended_result_codes",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sqlite3_extended_result_codes",
+      "relative_path": "functions/0x16b18.c",
+      "sha256": "82824a72c70727720fea7a5093b71bd1ccbb2ba9f46cf6e61c7d8f3077319e5c",
+      "status": "written"
+    },
+    {
+      "address": "0x16b34",
+      "name": "operator<",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::operator<",
+      "relative_path": "functions/0x16b34.c",
+      "sha256": "1632d40c458afa9089deeda6638a1395488902d7c10034e44168a591e6664a35",
+      "status": "written"
+    },
+    {
+      "address": "0x16b40",
+      "name": "find",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::find",
+      "relative_path": "functions/0x16b40.c",
+      "sha256": "0ff2d91254c9a95735aa087a7833206444a3fa5ef9d1614e6a4ec24702e8d266",
+      "status": "written"
+    },
+    {
+      "address": "0x16b4c",
+      "name": "find",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::find",
+      "relative_path": "functions/0x16b4c.c",
+      "sha256": "1323b658166da59389423a77d85605bd3948f6d704418a13b5aab13bc10d8dfa",
+      "status": "written"
+    },
+    {
+      "address": "0x16b58",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x16b58.c",
+      "sha256": "1487d0f1ffcf21c0b164f7485c7cf230cf144a7629c3c4d3236ecd280ab13dc7",
+      "status": "written"
+    },
+    {
+      "address": "0x16b64",
+      "name": "Init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::ios_base::Init::Init",
+      "relative_path": "functions/0x16b64.c",
+      "sha256": "95ff9336756e162b4df9f936435d3655cd01ee9b1e8104b7376b2dd330517ef1",
+      "status": "written"
+    },
+    {
+      "address": "0x16b70",
+      "name": "_M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>",
+      "relative_path": "functions/0x16b70.c",
+      "sha256": "895dde4354db28dc144f9aefd74a670a114fb7007abc9216c99d0697e93a073c",
+      "status": "written"
+    },
+    {
+      "address": "0x16b7c",
+      "name": "~__shared_count",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count",
+      "relative_path": "functions/0x16b7c.c",
+      "sha256": "2a1fe80c3c984f7076843abe0e77c00b19225d48fdba6721c4834b3b35f4fdbb",
+      "status": "written"
+    },
+    {
+      "address": "0x16b88",
+      "name": "db_select",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16b88.c",
+      "sha256": "1e1f36c85fa2e3ecf80b5307938c4ffda41181a8163fc4431ad07626ff9b7cb7",
+      "status": "written"
+    },
+    {
+      "address": "0x16b94",
+      "name": "__dynamic_cast",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__dynamic_cast",
+      "relative_path": "functions/0x16b94.c",
+      "sha256": "dde8218f56a22118b791f1c9e50d430622649ec405942622266f4ab75d0c4279",
+      "status": "written"
+    },
+    {
+      "address": "0x16ba0",
+      "name": "__throw_logic_error",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__throw_logic_error",
+      "relative_path": "functions/0x16ba0.c",
+      "sha256": "2c4580f00510098679700c4896d95d9ea3682e50fd8140256f0ae0a08d34d9ce",
+      "status": "written"
+    },
+    {
+      "address": "0x16bac",
+      "name": "db_select_by_Id",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16bac.c",
+      "sha256": "897f5b8dcb4523331de4cf9127ada5dce751856bc984e65e6619ce8ffdea7bd1",
+      "status": "written"
+    },
+    {
+      "address": "0x16bb8",
+      "name": "_Rb_tree_increment",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+      "relative_path": "functions/0x16bb8.c",
+      "sha256": "371c77131ff90e1efd2a9805308e6dade2973fc0e251d17c18aa10f2ed79d548",
+      "status": "written"
+    },
+    {
+      "address": "0x16bc4",
+      "name": "strcat",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcat",
+      "relative_path": "functions/0x16bc4.c",
+      "sha256": "d6929b9599ec1ba8bfcb7f620c7caac620ec231e4edc988adbc3e9ece62b7f7c",
+      "status": "written"
+    },
+    {
+      "address": "0x16bd0",
+      "name": "_Rb_tree_decrement",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+      "relative_path": "functions/0x16bd0.c",
+      "sha256": "8c63850e91e25303ec4c8f4e3969ef234faf7fafb188472391614ce1bf48cee7",
+      "status": "written"
+    },
+    {
+      "address": "0x16bdc",
+      "name": "_M_dispose",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_dispose",
+      "relative_path": "functions/0x16bdc.c",
+      "sha256": "60e505bcad8f320038324ef739694ae085f85190c2265a82254973e1035596e6",
+      "status": "written"
+    },
+    {
+      "address": "0x16be8",
+      "name": "getPath",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::MediaLibDBImpl::getPath",
+      "relative_path": "functions/0x16be8.c",
+      "sha256": "c9d3cfe113d02ad762ab2eb36f65a9856d0eeb12511b004773c5fff4ce9ae67d",
+      "status": "written"
+    },
+    {
+      "address": "0x16bf4",
+      "name": "db_select_by_collection_type",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16bf4.c",
+      "sha256": "0942f520c864720fa0ec3c4c203fd4957947f5001c14400280449f5e05908e6b",
+      "status": "written"
+    },
+    {
+      "address": "0x16c00",
+      "name": "sqlite3_get_table",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sqlite3_get_table",
+      "relative_path": "functions/0x16c00.c",
+      "sha256": "26208e1e50119766ba69ddd5932929f4378847fc440c3eab0a6b695606c5446b",
+      "status": "written"
+    },
+    {
+      "address": "0x16c0c",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_erase",
+      "relative_path": "functions/0x16c0c.c",
+      "sha256": "d0d8eb5f476a346682828baf50ad9f49e44c472c97e868e3e40f7efcb385d37e",
+      "status": "written"
+    },
+    {
+      "address": "0x16c18",
+      "name": "iAP2MediaPlaylistImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::iAP2MediaPlaylistImpl",
+      "relative_path": "functions/0x16c18.c",
+      "sha256": "434d0c2b167f97c82ac425c83007b805754c2c20c948b8fea678cae7a8034ddf",
+      "status": "written"
+    },
+    {
+      "address": "0x16c24",
+      "name": "db_playlist_remove",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16c24.c",
+      "sha256": "57cb0235a85330c8645ffd85106017ed41fca579b1b691bebe02a581de9d3c1d",
+      "status": "written"
+    },
+    {
+      "address": "0x16c30",
+      "name": "iAP2PlaylistGroupImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl",
+      "relative_path": "functions/0x16c30.c",
+      "sha256": "bdc336b96541df77787b985453ac9aa7b697fb7a5a498aba25f9ea82fc7e69cd",
+      "status": "written"
+    },
+    {
+      "address": "0x16c3c",
+      "name": "readdir64",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::readdir64",
+      "relative_path": "functions/0x16c3c.c",
+      "sha256": "12d382f1045db0e62120639dccdff3fe7b76faecea53642446eb517cd7cca115",
+      "status": "written"
+    },
+    {
+      "address": "0x16c48",
+      "name": "snprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::snprintf",
+      "relative_path": "functions/0x16c48.c",
+      "sha256": "d548804d31c4c83e715786d5f60e73ed2f632b2730a0857813e34afb3f9faa1f",
+      "status": "written"
+    },
+    {
+      "address": "0x16c54",
+      "name": "_M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>",
+      "relative_path": "functions/0x16c54.c",
+      "sha256": "35a8602f1ae454cef6b70013e146c14830c9871166df05dc1dfcb3c5baefa177",
+      "status": "written"
+    },
+    {
+      "address": "0x16c60",
+      "name": "db_remove_item",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16c60.c",
+      "sha256": "18dbc60fbd82119d677705dd3ee0c49edf8dfbf9017d6f312fee28f48ab15cee",
+      "status": "written"
+    },
+    {
+      "address": "0x16c6c",
+      "name": "_M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>",
+      "relative_path": "functions/0x16c6c.c",
+      "sha256": "73f262d7fc080938525322a0972c3778fdff19b78c1476c6b70e28ca848a78c0",
+      "status": "written"
+    },
+    {
+      "address": "0x16c78",
+      "name": "db_get_item_count",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16c78.c",
+      "sha256": "0ceb0d1b024b0eb2986077e08bbbc930f25c8948e4048c52797043cc1890ce64",
+      "status": "written"
+    },
+    {
+      "address": "0x16c84",
+      "name": "_M_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_create",
+      "relative_path": "functions/0x16c84.c",
+      "sha256": "d9c69bc8999aec85f29c6ec2d9c17fce60d5d8adec28682e430de43ff54ad46e",
+      "status": "written"
+    },
+    {
+      "address": "0x16c90",
+      "name": "__cxa_rethrow",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+      "relative_path": "functions/0x16c90.c",
+      "sha256": "1fbbbbe7f0e9ba93689636499ee7f4d1420c93dd1a4372f14a9db2ee681ecbe5",
+      "status": "written"
+    },
+    {
+      "address": "0x16c9c",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::_M_erase",
+      "relative_path": "functions/0x16c9c.c",
+      "sha256": "7c061f3a92d910a3beac465aeab0b8006df89d501b08f59dc49622b8bb1baf0f",
+      "status": "written"
+    },
+    {
+      "address": "0x16ca8",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x16ca8.c",
+      "sha256": "2f2c0afa899e45b61e961ab6609d79abcd8222485fc0deae8ee4f1c26a888913",
+      "status": "written"
+    },
+    {
+      "address": "0x16cb4",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_erase",
+      "relative_path": "functions/0x16cb4.c",
+      "sha256": "f64b640efa3638a95e094fe346a62b6b3ce07436c3222427fbea55e4e5df0e0c",
+      "status": "written"
+    },
+    {
+      "address": "0x16cc0",
+      "name": "PlaylistImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::PlaylistImpl::PlaylistImpl",
+      "relative_path": "functions/0x16cc0.c",
+      "sha256": "60ceca9c3379c3e1f9c6c8e269ea49b5038dc51bfbdbe6bc7df7d6da8cda2df7",
+      "status": "written"
+    },
+    {
+      "address": "0x16ccc",
+      "name": "strcmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcmp",
+      "relative_path": "functions/0x16ccc.c",
+      "sha256": "933b2b36fff6f9efe2eac7b7391f948d414503e9f74671f8135bb806cf89adaf",
+      "status": "written"
+    },
+    {
+      "address": "0x16cd8",
+      "name": "MediaCollectionGroupImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::MediaCollectionGroupImpl::MediaCollectionGroupImpl",
+      "relative_path": "functions/0x16cd8.c",
+      "sha256": "de8d8424a146367458eaf5772e74bcf9b3166f39eeca5b50bff61b5b0f48ebd5",
+      "status": "written"
+    },
+    {
+      "address": "0x16ce4",
+      "name": "sqlite3_open",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sqlite3_open",
+      "relative_path": "functions/0x16ce4.c",
+      "sha256": "aee1b6c6862cbcb5a0d42789fecc9a088fa3a71d5be609f3f40a2adfb7f4c391",
+      "status": "written"
+    },
+    {
+      "address": "0x16cf0",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x16cf0.c",
+      "sha256": "903b2be2e54cd0ceed74ebd88c1301ed71f16b88dff6e77acb716f3638093207",
+      "status": "written"
+    },
+    {
+      "address": "0x16cfc",
+      "name": "db_open",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16cfc.c",
+      "sha256": "c3e5a3f8feeaa69dfb7a6dcd1a0752a0426b721609f62b34e3992732f0c6c893",
+      "status": "written"
+    },
+    {
+      "address": "0x16d08",
+      "name": "sprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sprintf",
+      "relative_path": "functions/0x16d08.c",
+      "sha256": "e229a5f1ff32ac6174c6acb02454e5877eb41cac54ffe81c2c0a771c898e9bce",
+      "status": "written"
+    },
+    {
+      "address": "0x16d14",
+      "name": "~MediaLibDBImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "media_library::MediaLibDBImpl::~MediaLibDBImpl",
+      "relative_path": "functions/0x16d14.c",
+      "sha256": "19f8b1246144695bb247c5d7138234ecd4f70112db22471bdcb43ea96bc0b9b6",
+      "status": "written"
+    },
+    {
+      "address": "0x16d20",
+      "name": "db_playlist_add_or_update",
+      "block": ".plt",
+      "mode": "ARM",
+      "relative_path": "functions/0x16d20.c",
+      "sha256": "16f34b647c6b33f05badd98f2401651f9f9181706a36a948608640ebe2bd2b1a",
+      "status": "written"
+    },
+    {
+      "address": "0x16d2c",
+      "name": "entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16d2c.c",
+      "sha256": "5df0973f0c0456fbc6b5de7ee78ac2e497a265154695229e147194eb043bc3e8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16d64",
+      "name": "FUN_00016d64",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x16d64.c",
+      "sha256": "a4ad67a480513a977913d579ca80562d45c8a7684cef5b4e39c0e47e0d56a392",
+      "status": "written"
+    },
+    {
+      "address": "0x16d88",
+      "name": "FUN_00016d88",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16d88.c",
+      "sha256": "2daeefffa631ad0d777dcce8a9fe2a6a3413af300c94d926f72e4a22f74c98ac",
+      "status": "written"
+    },
+    {
+      "address": "0x16db4",
+      "name": "FUN_00016db4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16db4.c",
+      "sha256": "f006576ade1dc0e2fe1e1a596e60ba5e2df61479297cdb20db572ae9637df0a5",
+      "status": "written"
+    },
+    {
+      "address": "0x16de8",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16de8.c",
+      "sha256": "990590470a2a2f676a38c4199eff330a2d2a1653b613787823857c133f663b56",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16e28",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16e28.c",
+      "sha256": "b275c3e17e4bf7938922352f859861f7cfbe05b65e6cfb95462369ddd89244f2",
+      "status": "written"
+    },
+    {
+      "address": "0x16e2c",
+      "name": "FUN_00016e2c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16e2c.c",
+      "sha256": "602e8fe8ebb63e27010873623fe714ee0c3e51e32df154f930f14d64fd66d647",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16e3c",
+      "name": "FUN_00016e3c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16e3c.c",
+      "sha256": "75f2f4b7e8b9100a5487554088c8df059c6bea10f17eac71eda6dedd40b597c0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16e6c",
+      "name": "db_close",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16e6c.c",
+      "sha256": "4aa4fefe6ba4377416080062577c1f26a3d70a2e69ec96cc9fc1936b92d7092b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16e98",
+      "name": "db_get_version",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16e98.c",
+      "sha256": "b4a58b78c0fa4a8f644b3c50f1f47cb65b0d1dc6df4d5c94dc98a5b229a561e7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x16f60",
+      "name": "db_set_version",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x16f60.c",
+      "sha256": "6f09885d0b0298a0991a0cc45de39e53aa092abd8ddfa0e3504a6936644efaf1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17048",
+      "name": "db_open",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17048.c",
+      "sha256": "19c3194e5d37899f3022e09def831941b6c86f40a2ad6b5b043fe815da560cce",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x172d4",
+      "name": "db_add_item",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x172d4.c",
+      "sha256": "b2a568dbbca72d34b5d5377a2862742d9dc92bb2fb5a16198e6ecd5d99873f88",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x174cc",
+      "name": "db_remove_item",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x174cc.c",
+      "sha256": "602f22ee433fdcf5028de2551203c25b8f1833ae1d0caae18fe8eaa95b1093af",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x175a4",
+      "name": "db_update_item",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x175a4.c",
+      "sha256": "3aded3f2b3ea6f0842f29c2233ed7b4cc3722bf2849162ed31d32a610ebc0c8d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17778",
+      "name": "db_select_by_collection_type",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17778.c",
+      "sha256": "f74572f608f0f4a726170590977f1bd256793aae3c221ad5dbd149892196d805",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x179d0",
+      "name": "db_select",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x179d0.c",
+      "sha256": "de04a3d70f4b96e0a152200da31854b01eb04d7c8f114f355eaa999e659ceb9e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17e88",
+      "name": "db_select_by_media_type",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17e88.c",
+      "sha256": "100fca73f220431d0323a35340c798ce55f0063d5651580bd42227d8268f014c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x17f5c",
+      "name": "db_select_by_Id",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x17f5c.c",
+      "sha256": "25802a08c44bc12af5f10860bc048521294734b1275288951b6fa13d824b8a91",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18048",
+      "name": "db_scan",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18048.c",
+      "sha256": "6b61747a3932bc8768857c78bd2c624d29a4d08da0a20eafa283cdc446f7ef88",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x181f4",
+      "name": "db_get_item_count",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x181f4.c",
+      "sha256": "7a60f18ce53270eae2b12e916cdc90007b45aec09c48e7ef9fda32b19495a448",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x182d0",
+      "name": "db_attr_get_file_count",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x182d0.c",
+      "sha256": "4e833213fdfa0f3e53b1676efe099b90be067663baa9111ab9932125fbf5a9af",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18344",
+      "name": "db_attr_get_file_size",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18344.c",
+      "sha256": "90d3a0273c755eb129ecef6500b1d98f3df405f2e8e18e4635b7af59a97666aa",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18384",
+      "name": "FUN_00018384",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18384.c",
+      "sha256": "59481e72b1196a44961051cd2caf206606a92fb44966d80333c2e183560935af",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18394",
+      "name": "db_playlist_create_table",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18394.c",
+      "sha256": "4cc873e14b7c85c27e800908e3f3a392c0a7c05882eeaf650b75017614006303",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18480",
+      "name": "db_playlist_remove",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18480.c",
+      "sha256": "62a9e0a06132a7ca74737835a316faeb994e57910c55a8041276553563c13c00",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18550",
+      "name": "db_playlist_update",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18550.c",
+      "sha256": "d4284c05a5bd153c49d32c5797e468f1333d8fd7edae1a151ff457ad26a4a9dd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1881c",
+      "name": "db_playlist_add_or_update",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1881c.c",
+      "sha256": "c8232a70147c07e5ba9c6dc015b3cce1cc1f495869365f478bd89b7d82cbada3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18ae8",
+      "name": "db_playlist_select",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18ae8.c",
+      "sha256": "e76b3842e1619ff64c37618ab2b1b38eaa494981dcbf156c14e2a0d17ce2a914",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18bb4",
+      "name": "db_playlist_scan",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18bb4.c",
+      "sha256": "b0ad4e272c1eae0109db5c60b00cc61ee6ac083550854a911f3502e570e7a3f6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18c9c",
+      "name": "db_playlist_get_count",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18c9c.c",
+      "sha256": "bc8161aa3b8eed2afb201de5c5187a995e865be9b4c27c7ae34989b6ee0062ce",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18d74",
+      "name": "~MediaItemImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::~MediaItemImpl",
+      "relative_path": "functions/0x18d74.c",
+      "sha256": "9ebf15a7a17200348d3575849d3d612c016699b0777863cc0f3f5d2b6bbe6945",
+      "status": "written"
+    },
+    {
+      "address": "0x18d76",
+      "name": "getMask",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getMask",
+      "relative_path": "functions/0x18d76.c",
+      "sha256": "20330e9c9c3e4e3f2483a7d2540b79e3cb8369d949f5ab1e9a5e051b4986ec7c",
+      "status": "written"
+    },
+    {
+      "address": "0x18d7a",
+      "name": "getId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getId",
+      "relative_path": "functions/0x18d7a.c",
+      "sha256": "fca4eacd05c14d880589d9a20992f078f6d49e1a6793af7371a201a7422226bc",
+      "status": "written"
+    },
+    {
+      "address": "0x18d80",
+      "name": "getTitle",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getTitle",
+      "relative_path": "functions/0x18d80.c",
+      "sha256": "911a4b818c7861be8e5d82e0706a5d017dc856abe40b3b5061a8cdb9c16c0b32",
+      "status": "written"
+    },
+    {
+      "address": "0x18d84",
+      "name": "getMediaType",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getMediaType",
+      "relative_path": "functions/0x18d84.c",
+      "sha256": "f43b50420a6810cf92b53e993978c114ed783cba171bd20bb5b6ce23f6125a15",
+      "status": "written"
+    },
+    {
+      "address": "0x18d8a",
+      "name": "getRating",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getRating",
+      "relative_path": "functions/0x18d8a.c",
+      "sha256": "8c61455861e57fc59862b89158c9963b1b59064341bdfb42e61bc1321d8cab67",
+      "status": "written"
+    },
+    {
+      "address": "0x18d90",
+      "name": "getPlaybackDuration",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getPlaybackDuration",
+      "relative_path": "functions/0x18d90.c",
+      "sha256": "fd0111d0f10049e66e0bd3ad670fd6ecebc8471d3bdfb954d14fdaad1ec6f270",
+      "status": "written"
+    },
+    {
+      "address": "0x18d96",
+      "name": "getAlbumId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getAlbumId",
+      "relative_path": "functions/0x18d96.c",
+      "sha256": "bdeb0c8add7867006e2c2fd9145fd933d0810052345b0a6062c8fee773d9eaaf",
+      "status": "written"
+    },
+    {
+      "address": "0x18d9c",
+      "name": "getAlbumTitle",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getAlbumTitle",
+      "relative_path": "functions/0x18d9c.c",
+      "sha256": "b6df0fe3893c0723441c099cba6ff47e0bf167f2274ec2f806f187ca14563201",
+      "status": "written"
+    },
+    {
+      "address": "0x18da2",
+      "name": "getAlbumTrackNumber",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getAlbumTrackNumber",
+      "relative_path": "functions/0x18da2.c",
+      "sha256": "cde1752f73a870f62e08decd3da733f280096aa4d9171c6effd5c63a36790c65",
+      "status": "written"
+    },
+    {
+      "address": "0x18da8",
+      "name": "getAlbumTrackCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getAlbumTrackCount",
+      "relative_path": "functions/0x18da8.c",
+      "sha256": "67009a545b0d4515c42569bf147f70b9f240f9bcd1bc108fc149ae60bc7c3f49",
+      "status": "written"
+    },
+    {
+      "address": "0x18dae",
+      "name": "getAlbumDiscNumber",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getAlbumDiscNumber",
+      "relative_path": "functions/0x18dae.c",
+      "sha256": "582aade601d75db178068269e0fe549401cbb02997d95f31b2bf35c433859e2d",
+      "status": "written"
+    },
+    {
+      "address": "0x18db4",
+      "name": "getAlbumDiscCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getAlbumDiscCount",
+      "relative_path": "functions/0x18db4.c",
+      "sha256": "1e4867027de01ed84a98d17e13d4bca764676d19f09c82c329472aff51840e35",
+      "status": "written"
+    },
+    {
+      "address": "0x18dba",
+      "name": "getArtistId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getArtistId",
+      "relative_path": "functions/0x18dba.c",
+      "sha256": "5c5d96ff750ee3e11a1949c73ee44c776148da8b0335048a9cec9b8260005e77",
+      "status": "written"
+    },
+    {
+      "address": "0x18dc0",
+      "name": "getArtist",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getArtist",
+      "relative_path": "functions/0x18dc0.c",
+      "sha256": "0114b2764e42d4d8367c45006dd0da776e42e4a85fba5594e84a162f10064d86",
+      "status": "written"
+    },
+    {
+      "address": "0x18dc6",
+      "name": "getAlbumArtistId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getAlbumArtistId",
+      "relative_path": "functions/0x18dc6.c",
+      "sha256": "f5516dbe0a5cb34520544fd69786d6745dbae9b51102a7c7c437ea2e7b2d3c22",
+      "status": "written"
+    },
+    {
+      "address": "0x18dcc",
+      "name": "getAlbumArtist",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getAlbumArtist",
+      "relative_path": "functions/0x18dcc.c",
+      "sha256": "e6d63a33d4a5230fb4b9da009ebcc1f5d8be570d9b5e1049dbb9f2c05a7a8c62",
+      "status": "written"
+    },
+    {
+      "address": "0x18dd2",
+      "name": "getGenreId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getGenreId",
+      "relative_path": "functions/0x18dd2.c",
+      "sha256": "c2a978a44d75de94ae237bb377e4d64cc849c0d353ed43b90612954bfad44457",
+      "status": "written"
+    },
+    {
+      "address": "0x18ddc",
+      "name": "getGenre",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getGenre",
+      "relative_path": "functions/0x18ddc.c",
+      "sha256": "758bac3a124619ae73fa38c4f7e7af5464bd16f6a1a2f9d87a135c78f59bc82f",
+      "status": "written"
+    },
+    {
+      "address": "0x18de2",
+      "name": "getComposerId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getComposerId",
+      "relative_path": "functions/0x18de2.c",
+      "sha256": "2ca0dd5d36e5619768063ee36f3ca51ede5646254efdbe9c2d2713e503f1b0db",
+      "status": "written"
+    },
+    {
+      "address": "0x18dec",
+      "name": "getComposer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getComposer",
+      "relative_path": "functions/0x18dec.c",
+      "sha256": "4e6b54bfdbe018c377f82c98db9a7088208d6c1a41010d79799562e0c19f39d9",
+      "status": "written"
+    },
+    {
+      "address": "0x18df2",
+      "name": "getIsPartOfCompilation",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getIsPartOfCompilation",
+      "relative_path": "functions/0x18df2.c",
+      "sha256": "939ec03f6d0f975d2e452792fe0053abab3aba4a55cab6eb8dfbd58376ab5982",
+      "status": "written"
+    },
+    {
+      "address": "0x18df8",
+      "name": "getIsLikeSupport",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getIsLikeSupport",
+      "relative_path": "functions/0x18df8.c",
+      "sha256": "66f3aab3e492c5bda6c72b7bb5face85904a20cdca36c393de2a62580c997b7e",
+      "status": "written"
+    },
+    {
+      "address": "0x18dfe",
+      "name": "getIsBanSupport",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getIsBanSupport",
+      "relative_path": "functions/0x18dfe.c",
+      "sha256": "53c0fd26adfcbf1d1a7b737d1607f45c1a1558a09b57576f2488d6239586ca6d",
+      "status": "written"
+    },
+    {
+      "address": "0x18e04",
+      "name": "getIsLiked",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getIsLiked",
+      "relative_path": "functions/0x18e04.c",
+      "sha256": "21eafa4e802e327ff6727ec61bb049247fb9926d935dda43b9cf3515ff5ea519",
+      "status": "written"
+    },
+    {
+      "address": "0x18e0a",
+      "name": "getIsBanned",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getIsBanned",
+      "relative_path": "functions/0x18e0a.c",
+      "sha256": "d30c479784d9739f32d13ba3fb00f520641d20eb1b1d450cc39ef609f3590f5e",
+      "status": "written"
+    },
+    {
+      "address": "0x18e10",
+      "name": "getIsResidenOnDevice",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getIsResidenOnDevice",
+      "relative_path": "functions/0x18e10.c",
+      "sha256": "ccc6bf4b420df059efc8a0fee94b3c334b72beb64a562ac862dc5d2f2e8edd20",
+      "status": "written"
+    },
+    {
+      "address": "0x18e16",
+      "name": "getArtworkFileTransferId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getArtworkFileTransferId",
+      "relative_path": "functions/0x18e16.c",
+      "sha256": "98c3e309e2bd168bb4a9749fbfbeec15ca24a6005b1b10fdb7fa978be7953d35",
+      "status": "written"
+    },
+    {
+      "address": "0x18e1c",
+      "name": "getChapterCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::getChapterCount",
+      "relative_path": "functions/0x18e1c.c",
+      "sha256": "5e663f47e9c15bdc29e2cd566c1d0b9516051fd067a2fb61429676d5592959bd",
+      "status": "written"
+    },
+    {
+      "address": "0x18e22",
+      "name": "getCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaCollectionGroupImpl::getCount",
+      "relative_path": "functions/0x18e22.c",
+      "sha256": "be7e41c5d0574586ec54a0926e819ac90ceafa377925ce14dfc6b0e57d995d3a",
+      "status": "written"
+    },
+    {
+      "address": "0x18e26",
+      "name": "~iAP2MediaPlaylistImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::~iAP2MediaPlaylistImpl",
+      "relative_path": "functions/0x18e26.c",
+      "sha256": "bb5d68c3dd023003d86dfe989062ffb4d9101974782f7e15b68a2fb79b9c5a37",
+      "status": "written"
+    },
+    {
+      "address": "0x18e28",
+      "name": "getMask",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::getMask",
+      "relative_path": "functions/0x18e28.c",
+      "sha256": "6ce37dd52086287aa98e2a73e7c528ef7f574d597a2926aa4935581c644d7881",
+      "status": "written"
+    },
+    {
+      "address": "0x18e2c",
+      "name": "getId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::getId",
+      "relative_path": "functions/0x18e2c.c",
+      "sha256": "463072310d81d22f63840c89b3ee0e4da02d2cd561985c23ebc05602399697d9",
+      "status": "written"
+    },
+    {
+      "address": "0x18e32",
+      "name": "getName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::getName",
+      "relative_path": "functions/0x18e32.c",
+      "sha256": "65a9d4714580fc55f704a9a6a1e34886dc71f1142a950e33dfffce1134652966",
+      "status": "written"
+    },
+    {
+      "address": "0x18e36",
+      "name": "getParentId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::getParentId",
+      "relative_path": "functions/0x18e36.c",
+      "sha256": "f8e1f39e9b260908c7bd2fbbd4bf44a1cb6d30ada401ff14fbc4f2dd21a68b59",
+      "status": "written"
+    },
+    {
+      "address": "0x18e3c",
+      "name": "getIsGeniusMix",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::getIsGeniusMix",
+      "relative_path": "functions/0x18e3c.c",
+      "sha256": "05d3e81d1b42db2184e2ac3cc83bb8621909dd09e14873ef8a6434a896d2132d",
+      "status": "written"
+    },
+    {
+      "address": "0x18e42",
+      "name": "getIsFolder",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::getIsFolder",
+      "relative_path": "functions/0x18e42.c",
+      "sha256": "062c6d7590a6754e8f17d45695b9a6655c88f94526abf2084b7cf3595e52c994",
+      "status": "written"
+    },
+    {
+      "address": "0x18e48",
+      "name": "getContainedMediaItems",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::getContainedMediaItems",
+      "relative_path": "functions/0x18e48.c",
+      "sha256": "15fc8c08580542b9e80b77246117b1efb75e34eea71f94580c042e882de6423a",
+      "status": "written"
+    },
+    {
+      "address": "0x18e4e",
+      "name": "getIsiTunesRadioStation",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::getIsiTunesRadioStation",
+      "relative_path": "functions/0x18e4e.c",
+      "sha256": "de3884bbe6912d8338bc0bf0801ab31ccaf075888f8e5ea7ae7dff4f02596396",
+      "status": "written"
+    },
+    {
+      "address": "0x18e54",
+      "name": "getCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::getCount",
+      "relative_path": "functions/0x18e54.c",
+      "sha256": "650ba96f9ead10260122389920fe9952ec63d504d5dc9745bd2da6e0c6c9038e",
+      "status": "written"
+    },
+    {
+      "address": "0x18e58",
+      "name": "getCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaItemGroupImpl::getCount",
+      "relative_path": "functions/0x18e58.c",
+      "sha256": "cf63792d3fea0f2ba7d7bf406e28252e026156a1fbaaf61b77b715b9ebede522",
+      "status": "written"
+    },
+    {
+      "address": "0x18e5c",
+      "name": "~MediaLibDBImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::~MediaLibDBImpl",
+      "relative_path": "functions/0x18e5c.c",
+      "sha256": "828d534b0779656d32b29cb4b7a812e41667dc2a67f56e084cf4e6b70aaaaba2",
+      "status": "written"
+    },
+    {
+      "address": "0x18e5e",
+      "name": "FUN_00018e5e",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18e5e.c",
+      "sha256": "9af7e2bb045d101014ed9deb47a6ef7ee52e31489803d7728af485ece0cce7d0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18e86",
+      "name": "FUN_00018e86",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18e86.c",
+      "sha256": "04a854b042eeb83304b6ccfb04d9f34cf96e003c86957ca3e050f58cd32822fe",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x18eae",
+      "name": "~_Sp_counted_ptr_inplace",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace",
+      "relative_path": "functions/0x18eae.c",
+      "sha256": "07ae32accad0dfb8b75d9323a662379788012a2dc01c43d7016ea1fe8ac4ae09",
+      "status": "written"
+    },
+    {
+      "address": "0x18eb0",
+      "name": "~MediaItemImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::~MediaItemImpl",
+      "relative_path": "functions/0x18eb0.c",
+      "sha256": "f266e5a88cbcd71bd22bd3bc74fc52c0f727151c114bd8ce6a3d0b4673df5be4",
+      "status": "written"
+    },
+    {
+      "address": "0x18ebc",
+      "name": "~iAP2MediaPlaylistImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::~iAP2MediaPlaylistImpl",
+      "relative_path": "functions/0x18ebc.c",
+      "sha256": "b2959f62d2c8e2388d3d9c34bf4d54573c05d9830e10998ba15a6d038ccb98d6",
+      "status": "written"
+    },
+    {
+      "address": "0x18ec8",
+      "name": "~MediaLibDBImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::~MediaLibDBImpl",
+      "relative_path": "functions/0x18ec8.c",
+      "sha256": "67e59cf2bfb9953e1f1d935cc26d12ad8b6bfbae0d146dbcfb42a0afe4bf3928",
+      "status": "written"
+    },
+    {
+      "address": "0x18eda",
+      "name": "~_Sp_counted_ptr_inplace",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace",
+      "relative_path": "functions/0x18eda.c",
+      "sha256": "ca6cd89ff205f55893b3c1615ece0d4cf6b5a51927a5468b782b23e055054b7e",
+      "status": "written"
+    },
+    {
+      "address": "0x18ee8",
+      "name": "_M_get_deleter",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter",
+      "relative_path": "functions/0x18ee8.c",
+      "sha256": "355cca80a5789e91716eb25f54b27f8c66e419a74b70047caf6a7ca88e06c6b4",
+      "status": "written"
+    },
+    {
+      "address": "0x18f20",
+      "name": "setImpactOfFileSizeConditions",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBManagerImpl::setImpactOfFileSizeConditions",
+      "relative_path": "functions/0x18f20.c",
+      "sha256": "e43488a54123cc58981260211243cf85811e00ee7c7c2f85ae2552c34c2ae8be",
+      "status": "written"
+    },
+    {
+      "address": "0x190cc",
+      "name": "open",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::open",
+      "relative_path": "functions/0x190cc.c",
+      "sha256": "98d96430b27ca7ae8f021f48aa913aaf3854287d1cc1d8419c1bfbfcb08c7266",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19128",
+      "name": "close",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::close",
+      "relative_path": "functions/0x19128.c",
+      "sha256": "9103e045b7b22409de9df1b3a80aaf07b16abf7e396e036675898d21cd31402f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19130",
+      "name": "getVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::getVersion",
+      "relative_path": "functions/0x19130.c",
+      "sha256": "297d73c75ffab77fa642cafc02a2ac7240936d836c8719144727e7fdb526bddc",
+      "status": "written"
+    },
+    {
+      "address": "0x1914a",
+      "name": "setVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::setVersion",
+      "relative_path": "functions/0x1914a.c",
+      "sha256": "329e6e5ad5f840c855339478947d26dbd3cca81c19558ab33e5eea0679974f62",
+      "status": "written"
+    },
+    {
+      "address": "0x19154",
+      "name": "addMediaItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::addMediaItem",
+      "relative_path": "functions/0x19154.c",
+      "sha256": "63a17cbd88999bd252784639a9f82308066a1e7a05e0fa8b087b066a44b31003",
+      "status": "written"
+    },
+    {
+      "address": "0x191b8",
+      "name": "removeMediaItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::removeMediaItem",
+      "relative_path": "functions/0x191b8.c",
+      "sha256": "e5c2330dc08ffaed46f0796032f2c5ab081e285cc154a3c4b480beb76646516b",
+      "status": "written"
+    },
+    {
+      "address": "0x19204",
+      "name": "updateMediaItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::updateMediaItem",
+      "relative_path": "functions/0x19204.c",
+      "sha256": "f8c1875661cbcf810767953a09095333f5bdf6f7cc58854d07a4af852c22cefc",
+      "status": "written"
+    },
+    {
+      "address": "0x19234",
+      "name": "addPlaylist",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::addPlaylist",
+      "relative_path": "functions/0x19234.c",
+      "sha256": "23ff896aea7d71fdc797da33c57b4f6ef7fae9a8c83b54a0c9380ee259fdf918",
+      "status": "written"
+    },
+    {
+      "address": "0x19328",
+      "name": "removePlaylist",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::removePlaylist",
+      "relative_path": "functions/0x19328.c",
+      "sha256": "47d1ac96efb2ce8ce52e06d76e199dfd93d20787937f8d4ed760206d5870c2c2",
+      "status": "written"
+    },
+    {
+      "address": "0x19350",
+      "name": "updatePlaylist",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::updatePlaylist",
+      "relative_path": "functions/0x19350.c",
+      "sha256": "af59400b0fef58c40393209c73129d088c36ede6944cf850305e315ccd2bdc7d",
+      "status": "written"
+    },
+    {
+      "address": "0x19390",
+      "name": "setDBFileMaxNum",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBManagerImpl::setDBFileMaxNum",
+      "relative_path": "functions/0x19390.c",
+      "sha256": "b5c011721137779a48f6501e8c885722630fcfea1d24b4cd854c5a41c5b9bc2a",
+      "status": "written"
+    },
+    {
+      "address": "0x193c4",
+      "name": "setDBFileMaxSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBManagerImpl::setDBFileMaxSize",
+      "relative_path": "functions/0x193c4.c",
+      "sha256": "7190a3dc4958a97beabca02d6553b076dccaae2ee6c7966b5982ce8c45ea71b2",
+      "status": "written"
+    },
+    {
+      "address": "0x193f8",
+      "name": "destoryMediaItemGroup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::destoryMediaItemGroup",
+      "relative_path": "functions/0x193f8.c",
+      "sha256": "2e49319c4f94b17bcb9fbe36a4e24412eb87dbf7ffd6ba59470a4a88b604b8db",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19454",
+      "name": "destoryMediaItemCollectionGroup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::destoryMediaItemCollectionGroup",
+      "relative_path": "functions/0x19454.c",
+      "sha256": "8202f04aac26084caca4615d9adf5e0375830d3ddcb6b361f4f3caca1fdfba27",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x194b0",
+      "name": "destoryPlaylistGroup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::destoryPlaylistGroup",
+      "relative_path": "functions/0x194b0.c",
+      "sha256": "aec186df628186a35caa0f998160ae456b30f39a1cc6df9c1534cd9778faafb1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19510",
+      "name": "setDBDirPath",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBManagerImpl::setDBDirPath",
+      "relative_path": "functions/0x19510.c",
+      "sha256": "fbeeaaa856fcfafcc143be3720ade3c6de1ba997dd427819e67f6ac46f1168ef",
+      "status": "written"
+    },
+    {
+      "address": "0x19540",
+      "name": "FUN_00019540",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x19540.c",
+      "sha256": "05ba1b2d5d4e7272b18637cd138d2c715e63e135b0d7791dbf6d57c752af6d75",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19594",
+      "name": "getMediaItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaItemGroupImpl::getMediaItem",
+      "relative_path": "functions/0x19594.c",
+      "sha256": "b0ed93eed6df7a707b8145fab5a90374682d33001a2d5a29a3161cc4c17cfe8f",
+      "status": "written"
+    },
+    {
+      "address": "0x195bc",
+      "name": "getCollectionName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaCollectionGroupImpl::getCollectionName",
+      "relative_path": "functions/0x195bc.c",
+      "sha256": "e170b12eddd425973c37b1648f3e172cb83c31fde5b7c43650bf837aaa74ed89",
+      "status": "written"
+    },
+    {
+      "address": "0x195e4",
+      "name": "getCollectionNameId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaCollectionGroupImpl::getCollectionNameId",
+      "relative_path": "functions/0x195e4.c",
+      "sha256": "b242a242ed32a7cd17a0757d935ce0139636608ff5e2e42642a13419028d8595",
+      "status": "written"
+    },
+    {
+      "address": "0x19612",
+      "name": "_M_dispose",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_dispose",
+      "relative_path": "functions/0x19612.c",
+      "sha256": "2e7a009cf401d7dffd9cd2ae5a05469d3da0b0bca24e3cf0302e7a416fb8817d",
+      "status": "written"
+    },
+    {
+      "address": "0x1961c",
+      "name": "FUN_0001961c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1961c.c",
+      "sha256": "304be154f4ad61637e78f36fdf99b87fab0307fa27069c91abed5fdce1d61a5f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x196ec",
+      "name": "playlistValueToStringCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::playlistValueToStringCallback",
+      "relative_path": "functions/0x196ec.c",
+      "sha256": "05279ad189893d6fee96c2ddb977ff0a526c5c15d9a55f9cf06f19a5284f4496",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x198b0",
+      "name": "valueToString",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::valueToString",
+      "relative_path": "functions/0x198b0.c",
+      "sha256": "5f713f82c1991e0ac99d8775d678178bcc60c4a11c75f8cd5f4bf44a7bc9702d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19b0c",
+      "name": "_M_destroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_destroy",
+      "relative_path": "functions/0x19b0c.c",
+      "sha256": "9c5bc79bd12db83e2e5c706ba104bb7a53e66a42640caf49e37b2fdfe30b4766",
+      "status": "written"
+    },
+    {
+      "address": "0x19b10",
+      "name": "PlaylistImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::PlaylistImpl::PlaylistImpl",
+      "relative_path": "functions/0x19b10.c",
+      "sha256": "f46a23a7c5c0c03d21f8a6094c672c145f0a10d33264af1bf75de74d7ee803b9",
+      "status": "written"
+    },
+    {
+      "address": "0x19be8",
+      "name": "iAP2MediaItemGroupImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl",
+      "relative_path": "functions/0x19be8.c",
+      "sha256": "bb3f901649780b0897a71d8910205ce5a7aa0db48ffd0adeec3f329d51f883e3",
+      "status": "written"
+    },
+    {
+      "address": "0x19c14",
+      "name": "selectMediaItemByCollectionType",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::selectMediaItemByCollectionType",
+      "relative_path": "functions/0x19c14.c",
+      "sha256": "f4cb7681c2cf5f40c9f74b3ea5be321780d5c225d8d6f8ffe40b0bcb46b97f0e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19c94",
+      "name": "selectMediaItemByCollectionType",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::selectMediaItemByCollectionType",
+      "relative_path": "functions/0x19c94.c",
+      "sha256": "f7f78cf08afa5baed79faa4ae0b0016020d5df7c05d18a9837c595cd509b11f3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19d0c",
+      "name": "selectMediaItemByMediaType",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::selectMediaItemByMediaType",
+      "relative_path": "functions/0x19d0c.c",
+      "sha256": "bed2bef57f703a90ec4c1dbd7c29832bc5ea4fd6687b743cb54ae294a586efcb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19d80",
+      "name": "selectMediaItemByMediaItemId",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::selectMediaItemByMediaItemId",
+      "relative_path": "functions/0x19d80.c",
+      "sha256": "809e90062a5459a21e4d4ffbf8675b1996c4fca24822094bb87ee84afea7d2b8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x19df8",
+      "name": "scanMediaItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::scanMediaItem",
+      "relative_path": "functions/0x19df8.c",
+      "sha256": "8c03936118edd48e58f82c2e3c0b863cfcde78b4de3e34098382575a01e4b95c",
+      "status": "written"
+    },
+    {
+      "address": "0x19e40",
+      "name": "MediaCollectionGroupImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaCollectionGroupImpl::MediaCollectionGroupImpl",
+      "relative_path": "functions/0x19e40.c",
+      "sha256": "fc85bc770dc6d78a2f509f8873aa442f19e250f31899f5945688fc062adda523",
+      "status": "written"
+    },
+    {
+      "address": "0x19e78",
+      "name": "MediaItemImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaItemImpl::MediaItemImpl",
+      "relative_path": "functions/0x19e78.c",
+      "sha256": "2f5f857845080feb7fc9e41f32e4b11c0a5bef45919a342a28a214f54bb7b415",
+      "status": "written"
+    },
+    {
+      "address": "0x19fe0",
+      "name": "iAP2MediaPlaylistImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaPlaylistImpl::iAP2MediaPlaylistImpl",
+      "relative_path": "functions/0x19fe0.c",
+      "sha256": "9ca1d2fa6d244768f6761b45e4dd4cd6967f1723f50891da391fc31c08b5a930",
+      "status": "written"
+    },
+    {
+      "address": "0x1a050",
+      "name": "iAP2PlaylistGroupImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl",
+      "relative_path": "functions/0x1a050.c",
+      "sha256": "41490b8e12ce49d468a199ed78ff37eb259865e40d1c4d3ff6d6329c61410775",
+      "status": "written"
+    },
+    {
+      "address": "0x1a07c",
+      "name": "selectPlaylist",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::selectPlaylist",
+      "relative_path": "functions/0x1a07c.c",
+      "sha256": "94173f02d661040044662ec7d2b616aa30eaf8446f23dfd46d46e0e2f115054f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a0d4",
+      "name": "scanPlaylist",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::scanPlaylist",
+      "relative_path": "functions/0x1a0d4.c",
+      "sha256": "fb8d6544dcfe78a1121b2220b561331ff51457484b27301bb9eca3f62f508929",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a120",
+      "name": "addPlaylistImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::addPlaylistImpl",
+      "relative_path": "functions/0x1a120.c",
+      "sha256": "642ad521c359a8f1658a6f1c503a71a6ef27ec101da23117d84c9b2cc6cf2fe9",
+      "status": "written"
+    },
+    {
+      "address": "0x1a1f8",
+      "name": "MediaLibDBImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::MediaLibDBImpl",
+      "relative_path": "functions/0x1a1f8.c",
+      "sha256": "099ad093755dd7e63cc14f0d018954bd2c7f007e1eb9c209e00679c92314bb62",
+      "status": "written"
+    },
+    {
+      "address": "0x1a294",
+      "name": "getPath",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::getPath",
+      "relative_path": "functions/0x1a294.c",
+      "sha256": "b4237da864ab286486f3867fca2bfa489bc89bdb5ef223b73117911a5805e8af",
+      "status": "written"
+    },
+    {
+      "address": "0x1a298",
+      "name": "~__shared_count",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count",
+      "relative_path": "functions/0x1a298.c",
+      "sha256": "33c42468be68a10f2e14cc3a69cba77a4729eee67ebd08a048457cf77cf19b2b",
+      "status": "written"
+    },
+    {
+      "address": "0x1a314",
+      "name": "~PlaylistImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::PlaylistImpl::~PlaylistImpl",
+      "relative_path": "functions/0x1a314.c",
+      "sha256": "472278c044bc72d2e42245e768c86170dc1bb3aba3a6c17221e619dc83726294",
+      "status": "written"
+    },
+    {
+      "address": "0x1a32e",
+      "name": "_M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>",
+      "relative_path": "functions/0x1a32e.c",
+      "sha256": "58d5fb0a6a8c2f8680225f9a4237b0593b78e34bf19f307f018de17982a8247a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a3c4",
+      "name": "addMediaItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaItemGroupImpl::addMediaItem",
+      "relative_path": "functions/0x1a3c4.c",
+      "sha256": "8e969d125abeee5f92b70e06727961c9f8920d06cd32db44f24d6a7bc429e826",
+      "status": "written"
+    },
+    {
+      "address": "0x1a434",
+      "name": "selectCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::selectCallback",
+      "relative_path": "functions/0x1a434.c",
+      "sha256": "84312cc4d7eb2aa58b6846b23d67cfb15fbbae46cb4599a6a682cf8665dd4482",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a488",
+      "name": "scanTable",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::scanTable",
+      "relative_path": "functions/0x1a488.c",
+      "sha256": "c0b476c395e61f5f5b2b32094dd1d699b7ae63f0cba29753a6e171581d565dfc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a4f0",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_erase",
+      "relative_path": "functions/0x1a4f0.c",
+      "sha256": "311f8e3a6440a6be67a15e980b922d535d31c6cf797d458fffbe6a81c2382695",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a510",
+      "name": "~iAP2MediaItemGroupImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaItemGroupImpl::~iAP2MediaItemGroupImpl",
+      "relative_path": "functions/0x1a510.c",
+      "sha256": "36b444c00cf46426ad4af532ed44ae8d000aeeab054053a7b9b766400fe40925",
+      "status": "written"
+    },
+    {
+      "address": "0x1a570",
+      "name": "~iAP2MediaItemGroupImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2MediaItemGroupImpl::~iAP2MediaItemGroupImpl",
+      "relative_path": "functions/0x1a570.c",
+      "sha256": "a6d703d0a39a97ec17906c73af1f57a1880a7189b5930488e6b2cad70b9defc8",
+      "status": "written"
+    },
+    {
+      "address": "0x1a582",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_erase",
+      "relative_path": "functions/0x1a582.c",
+      "sha256": "9075447123b06654e15a13aa8a2a89d9a08968f2f59d76f36332ca1713516e17",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a5a8",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_erase",
+      "relative_path": "functions/0x1a5a8.c",
+      "sha256": "22e890a8982484be5c7a6d518b53c386e6dced0f7d3330cbc4ba8946178066de",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a5c8",
+      "name": "~MediaCollectionGroupImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaCollectionGroupImpl::~MediaCollectionGroupImpl",
+      "relative_path": "functions/0x1a5c8.c",
+      "sha256": "1b86b847a019a620162652c885d50b9439df3fd09cccf00549c3a9b44b0262b5",
+      "status": "written"
+    },
+    {
+      "address": "0x1a5f8",
+      "name": "~MediaCollectionGroupImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaCollectionGroupImpl::~MediaCollectionGroupImpl",
+      "relative_path": "functions/0x1a5f8.c",
+      "sha256": "962315a42a90687f1ada263a420d1c825953130efdaf7b2f892409150de890a0",
+      "status": "written"
+    },
+    {
+      "address": "0x1a60a",
+      "name": "_M_insert_unique<std::pair<unsigned_int_const,std::__cxx11::string>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_insert_unique<std::pair<unsigned_int_const,std::__cxx11::string>>",
+      "relative_path": "functions/0x1a60a.c",
+      "sha256": "6f32c1760c4e8476ad97b558d6d6f02f25b7885c64c8ec3dde95254acc51a9e8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a6a6",
+      "name": "_M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>",
+      "relative_path": "functions/0x1a6a6.c",
+      "sha256": "aaf9fdaad3e9cf882d86d1431305f1f18997efd1827d56eab0715c44bba444b0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1a740",
+      "name": "addMediaItemGroup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaCollectionGroupImpl::addMediaItemGroup",
+      "relative_path": "functions/0x1a740.c",
+      "sha256": "a1df24e23c105f1aa02a37e390d6ce02f3c3d0040a0b7aeb9cb89723db69f5ef",
+      "status": "written"
+    },
+    {
+      "address": "0x1a7f0",
+      "name": "selectMediaItemCollection",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBImpl::selectMediaItemCollection",
+      "relative_path": "functions/0x1a7f0.c",
+      "sha256": "31676d838a09b4c0c1f03da811703d0d261855c95e5a846117189a3356c827b3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1ab60",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::_M_erase",
+      "relative_path": "functions/0x1ab60.c",
+      "sha256": "4ae7ca04ce7c4398b11b8ad2a0d43e375af9ad36285e15a212256d5043a54767",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1ab80",
+      "name": "~iAP2PlaylistGroupImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::~iAP2PlaylistGroupImpl",
+      "relative_path": "functions/0x1ab80.c",
+      "sha256": "e9447873f3d5796409940b3bf377cd12f3e57dc9e6ce51290b55050c2892c4f4",
+      "status": "written"
+    },
+    {
+      "address": "0x1abe8",
+      "name": "~iAP2PlaylistGroupImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::~iAP2PlaylistGroupImpl",
+      "relative_path": "functions/0x1abe8.c",
+      "sha256": "a58e508ce17d0e164183047022cd9559e4241e4a613bad611cfbaee8c9831345",
+      "status": "written"
+    },
+    {
+      "address": "0x1abfa",
+      "name": "find",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::find",
+      "relative_path": "functions/0x1abfa.c",
+      "sha256": "4ae70f8b0dcd2bb89b2d6dc4d1d005ad77050d725f676953336777811d86ec49",
+      "status": "written"
+    },
+    {
+      "address": "0x1ac24",
+      "name": "getPlaylist",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::getPlaylist",
+      "relative_path": "functions/0x1ac24.c",
+      "sha256": "5f0614fccef11242f30196db8f1016f2e4314600c08cf7fff6ddb8e8bb280ef8",
+      "status": "written"
+    },
+    {
+      "address": "0x1ac42",
+      "name": "getItemIdCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::getItemIdCount",
+      "relative_path": "functions/0x1ac42.c",
+      "sha256": "04541951424e0fe2c7d21e970bf5b243dabaa57d8762e70e51cc7c5c1d5c428d",
+      "status": "written"
+    },
+    {
+      "address": "0x1ac60",
+      "name": "getItemIds",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::iAP2PlaylistGroupImpl::getItemIds",
+      "relative_path": "functions/0x1ac60.c",
+      "sha256": "1e8be0b11eb55d2e7aa497ddaec38ce7c0bc9c112364f7a988cee376b8f72a83",
+      "status": "written"
+    },
+    {
+      "address": "0x1ac7e",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase",
+      "relative_path": "functions/0x1ac7e.c",
+      "sha256": "ed4be4f2a184a0f5ec4c406e099572e0789f553359ca9f6ccfcbf09658a81fcb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1aca4",
+      "name": "MediaLibDBManagerImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBManagerImpl::MediaLibDBManagerImpl",
+      "relative_path": "functions/0x1aca4.c",
+      "sha256": "acadc7a81a756febe25b0fea43ff0a2ed417cdeb77ceaa18f19bcce5dea09762",
+      "status": "written"
+    },
+    {
+      "address": "0x1ad34",
+      "name": "GetInstance",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBManager::GetInstance",
+      "relative_path": "functions/0x1ad34.c",
+      "sha256": "cf72206709731b87aa3b2929c01695e635225428323359192e6302d755840c85",
+      "status": "written"
+    },
+    {
+      "address": "0x1ad52",
+      "name": "_M_erase_aux",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase_aux",
+      "relative_path": "functions/0x1ad52.c",
+      "sha256": "2d1839922886dfbd2cd7591ed25c24775ae698dc0da44e89a7874771fec96ae1",
+      "status": "written"
+    },
+    {
+      "address": "0x1ad74",
+      "name": "~MediaLibDBManagerImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBManagerImpl::~MediaLibDBManagerImpl",
+      "relative_path": "functions/0x1ad74.c",
+      "sha256": "c1049376c461f66619bd6661651fa4a2e40e56429a9ddda429eab0981d8b5c94",
+      "status": "written"
+    },
+    {
+      "address": "0x1add0",
+      "name": "ReleaseInstance",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBManager::ReleaseInstance",
+      "relative_path": "functions/0x1add0.c",
+      "sha256": "ac4ee262c52213818442602f47ae78aa8bbf59bfaaf379c4cbd05ab29af70f7a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1ae4c",
+      "name": "operator<",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::operator<",
+      "relative_path": "functions/0x1ae4c.c",
+      "sha256": "c379edc6b3022c5ca4e7a628ffa22e5017d98b12b86d42080781f1ff6aa741cb",
+      "status": "written"
+    },
+    {
+      "address": "0x1ae56",
+      "name": "equal_range",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::equal_range",
+      "relative_path": "functions/0x1ae56.c",
+      "sha256": "f0fdc8ff83a9fe609a631328b24baae7f6cfd65be0ee82861de32335fb18f2d0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1aed4",
+      "name": "_M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>",
+      "relative_path": "functions/0x1aed4.c",
+      "sha256": "895b276cc844b9683eec99b50e58ae071f2b74722b2455f661c28f7df415fad7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1af96",
+      "name": "find",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::find",
+      "relative_path": "functions/0x1af96.c",
+      "sha256": "d65730bbc8600a81dcd3bbf402fd96fb8a54a4fdb8ca964d8afebaa5ac54b0ff",
+      "status": "written"
+    },
+    {
+      "address": "0x1afd0",
+      "name": "releaseDBInstance",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBManagerImpl::releaseDBInstance",
+      "relative_path": "functions/0x1afd0.c",
+      "sha256": "2f6cb52ab74a18431b285db7375d702e434b9fdc2f36b35cc2c9dda2d6537c0a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1b0bc",
+      "name": "getDBInstance",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::MediaLibDBManagerImpl::getDBInstance",
+      "relative_path": "functions/0x1b0bc.c",
+      "sha256": "e45bf10bb98f4a507978f35ad17c214b18369e5b64436eb37b628fd116823f60",
+      "status": "written"
+    },
+    {
+      "address": "0x1b260",
+      "name": "__shared_count<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,char**&>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,char**&>",
+      "relative_path": "functions/0x1b260.c",
+      "sha256": "eb90bf0a8efe6f361038717dca3a8e32602d300f0ababeb1a3d956dddbe6f4bd",
+      "status": "written"
+    },
+    {
+      "address": "0x1b2b4",
+      "name": "playlistSelectCallback",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::playlistSelectCallback",
+      "relative_path": "functions/0x1b2b4.c",
+      "sha256": "05a9e4bc06cf84a075a0dfb46f60db66d10bad76afd664d07d56a39ff9589402",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1b344",
+      "name": "scanPlaylistTable",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "media_library::scanPlaylistTable",
+      "relative_path": "functions/0x1b344.c",
+      "sha256": "0d2051224c45b6e90c735d45ed429024e3260f1c7d0b357e1e7d00a49e35e099",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1b3ec",
+      "name": "FUN_0001b3ec",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1b3ec.c",
+      "sha256": "3fc5304798b6f39216bb06616cc7b47f9a551c7ba58f228cd2f5c967b1f23dde",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1b3f8",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x1b3f8.c",
+      "sha256": "315bb9768df4853b7e72a69e9c86f0e2b6d69e3e238f7b88eb381afb21f37f65",
+      "status": "written"
+    }
+  ]
+}

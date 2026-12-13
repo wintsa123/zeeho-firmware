@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 QCursor、QListData::erase 的调用。
+// 名称：FUN_41ae4012
+// 地址：0x41ae4012
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41ae4012(void **param_1,int param_2,undefined4 param_3)
+
+{
+  void **ppvVar1;
+  uint *puVar2;
+  uint uVar3;
+  QCursor *this;
+  void **local_18;
+  int local_14;
+  undefined4 uStack_10;
+
+  local_18 = param_1;
+  local_14 = param_2;
+  uStack_10 = param_3;
+  FUN_41ae3fb8(&local_18,param_1);
+  ppvVar1 = local_18;
+  puVar2 = *param_1;
+  if (1 < *puVar2) {
+    uVar3 = puVar2[2];
+    FUN_41ae3fb8(&local_14,param_1);
+    local_18 = (void **)((int)ppvVar1 + (local_14 - (int)(puVar2 + uVar3 + 4)));
+  }
+  this = *local_18;
+  if (this != (QCursor *)0x0) {
+    QCursor::~QCursor(this);
+    operator_delete(this);
+  }
+  QListData::erase(param_1);
+  return;
+}

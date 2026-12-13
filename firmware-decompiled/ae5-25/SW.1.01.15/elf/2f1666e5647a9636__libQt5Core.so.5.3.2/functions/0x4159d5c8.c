@@ -1,0 +1,27 @@
+// 功能：功能未能确认；函数体调用了 FUN_4159f14c、FUN_4159f15a。
+// 名称：getParameterTypes
+// 地址：0x4159d5c8
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QMetaMethod::getParameterTypes(int*) const */
+
+void __thiscall QMetaMethod::getParameterTypes(QMetaMethod *this,int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+
+  if (*(int *)this != 0) {
+    iVar1 = FUN_4159f14c();
+    iVar2 = FUN_4159f15a(this);
+    iVar1 = iVar1 << 2;
+    for (iVar4 = 0; iVar1 = iVar1 + 4, iVar4 < iVar2; iVar4 = iVar4 + 1) {
+      iVar3 = FUN_4159c856(*(int *)this,*(undefined4 *)(*(int *)(*(int *)this + 8) + iVar1));
+      param_1[iVar4] = iVar3;
+    }
+  }
+  return;
+}

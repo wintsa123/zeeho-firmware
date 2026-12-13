@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。
+// 名称：DescribeTo
+// 地址：0xd5af4
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+/* testing::internal::MatcherBase<std::__cxx11::string >::DescribeTo(std::ostream*) const */
+
+void __thiscall
+testing::internal::MatcherBase<std::__cxx11::string>::DescribeTo
+          (MatcherBase<std::__cxx11::string> *this,ostream *param_1)
+
+{
+  int iVar1;
+  ostream *poVar2;
+  GTestLog aGStack_c [4];
+
+  iVar1 = IsTrue(*(int *)(this + 4) != 0);
+  if (iVar1 == 0) {
+    GTestLog::GTestLog(aGStack_c,3,
+                       "/home/chenjian/11/downloadSDK/aws-sdk-cpp/tests/testing-resources/include/aws/external/gtest/gtest-matchers.h"
+                       ,0x11a);
+    poVar2 = (ostream *)GTestLog::GetStream();
+    std::operator<<(poVar2,"Condition vtable_ != nullptr failed. ");
+    GTestLog::~GTestLog(aGStack_c);
+  }
+  (**(code **)(*(int *)(this + 4) + 4))(this,param_1,0);
+  return;
+}

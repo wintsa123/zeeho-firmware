@@ -1,0 +1,16 @@
+// 功能：功能未能确认。
+// 名称：FUN_00f41528
+// 地址：0xf41528
+// 组件：U-Boot
+// 反编译器：Ghidra 12.2
+
+void FUN_00f41528(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+
+  for (iVar1 = 0; iVar1 != param_3; iVar1 = iVar1 + 1) {
+    *(undefined1 *)(param_1 + iVar1) = *(undefined1 *)(param_2 + iVar1);
+  }
+  return;
+}

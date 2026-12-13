@@ -1,0 +1,15 @@
+// 功能：返回表达式 *(undefined4 *)this 的值。
+// 名称：_M_next
+// 地址：0xca3f2
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+/* std::__detail::_Hash_node<std::__cxx11::string, true>::_M_next() const */
+
+undefined4 __thiscall
+std::__detail::_Hash_node<std::__cxx11::string,true>::_M_next
+          (_Hash_node<std::__cxx11::string,true> *this)
+
+{
+  return *(undefined4 *)this;
+}

@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 名称：FUN_000e39e4
+// 地址：0xe39e4
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+undefined8 FUN_000e39e4(int *param_1)
+
+{
+  bool bVar1;
+  undefined4 uVar2;
+  int iVar3;
+
+  iVar3 = param_1[10];
+  if (iVar3 != 0) {
+                    /* WARNING: Subroutine does not return */
+    FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_linux.cc"
+                 ,0x298,"((owner_)) == ((0))",iVar3,iVar3,0,0);
+  }
+  do {
+    ExclusiveAccess(param_1);
+    iVar3 = *param_1;
+    bVar1 = (bool)hasExclusiveAccess(param_1);
+  } while (!bVar1);
+  *param_1 = 1;
+  DataMemoryBarrier(0x1b);
+  uVar2 = 0;
+  if (iVar3 != 0) {
+    while( true ) {
+      do {
+        ExclusiveAccess(param_1);
+        iVar3 = *param_1;
+        bVar1 = (bool)hasExclusiveAccess(param_1);
+      } while (!bVar1);
+      *param_1 = 2;
+      DataMemoryBarrier(0x1b);
+      if (iVar3 == 0) break;
+      uVar2 = 0x80;
+      software_interrupt(0);
+    }
+  }
+  return CONCAT44(uVar2,param_1);
+}

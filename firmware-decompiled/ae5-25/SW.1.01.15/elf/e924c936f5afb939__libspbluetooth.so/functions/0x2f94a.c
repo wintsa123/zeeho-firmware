@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 time、mktime 的调用。
+// 名称：FUN_0002f94a
+// 地址：0x2f94a
+// 组件：libspbluetooth.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0002f94a(void)
+
+{
+  time_t __time0;
+  double dVar1;
+  time_t local_40;
+  tm local_3c;
+
+  local_3c.tm_min = *(int *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  local_3c.tm_hour = *(int *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  local_3c.tm_isdst = 0;
+  local_3c.tm_sec = 0;
+  local_3c.tm_mday = 1;
+  local_3c.tm_mon = 0;
+  local_3c.tm_wday = 0;
+  local_3c.tm_gmtoff = 0;
+  local_3c.tm_year = local_3c.tm_min;
+  local_3c.tm_yday = local_3c.tm_min;
+  local_3c.tm_zone = (char *)local_3c.tm_min;
+  time(&local_40);
+  __time0 = mktime(&local_3c);
+  dVar1 = difftime(local_40,__time0);
+  return (int)(longlong)dVar1;
+}

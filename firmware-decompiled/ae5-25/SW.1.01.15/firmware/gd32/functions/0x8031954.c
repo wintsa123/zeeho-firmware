@@ -1,0 +1,26 @@
+// 功能：功能未能确认；函数体调用了 FUN_080206f0。
+// 名称：FUN_08031954
+// 地址：0x8031954
+// 组件：GD32_APP
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_08031954(int param_1)
+
+{
+  int *piVar1;
+
+  FUN_080206f0(2,"NO_TAG",
+               "E:/VigoSVN/2R/CFMOTO/AE4I/source_code/branches/cym/CF_AE5IMA12261-2607OTA/CODE/Application/src/middleware/ODO_CALCULATE/odo_cal.c"
+               ,0x2d0,"PowerConsume100KM_table_init:%d",param_1);
+  if (param_1 + 1U < 2) {
+    param_1 = 0x118;
+  }
+  piVar1 = (int *)&DAT_20006e44;
+  do {
+    piVar1 = piVar1 + 1;
+    *piVar1 = param_1;
+  } while (piVar1 != (int *)&DAT_20006fd4);
+  return;
+}

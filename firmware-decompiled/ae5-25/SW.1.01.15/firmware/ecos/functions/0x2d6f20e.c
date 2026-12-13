@@ -1,0 +1,18 @@
+// 功能：功能未能确认；调用 FUN_ram_02d6cba2、FUN_ram_02e6869e。
+// 名称：FUN_ram_02d6f20e
+// 地址：0x2d6f20e
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+uint FUN_ram_02d6f20e(void)
+
+{
+  int iVar1;
+
+  iVar1 = FUN_ram_02d6cba2();
+  if (iVar1 == 0) {
+    FUN_ram_02e6869e("[-VR/UOP]Error! Navigation not initial\n");
+    return 0xfffffffd;
+  }
+  return *(uint *)(iVar1 + 100) & 1;
+}

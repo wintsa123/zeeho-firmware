@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 time_since_epoch 的调用。
+// 名称：operator-
+// 地址：0x1d8fda
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::common_type<std::chrono::duration<long long, std::ratio<1ll, 1000000000ll> >,
+   std::chrono::duration<long long, std::ratio<1ll, 1ll> > >::type
+   std::chrono::TEMPNAMEPLACEHOLDERVALUE(std::chrono::time_point<std::chrono::_V2::system_clock,
+   std::chrono::duration<long long, std::ratio<1ll, 1000000000ll> > > const&,
+   std::chrono::time_point<std::chrono::_V2::system_clock, std::chrono::duration<long long,
+   std::ratio<1ll, 1ll> > > const&) */
+
+time_point_conflict *
+std::chrono::operator-(time_point_conflict *param_1,time_point_conflict *param_2)
+
+{
+  duration adStack_18 [8];
+  duration adStack_10 [8];
+
+  time_point<std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>
+  ::time_since_epoch();
+  time_point<std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1ll>>>::
+  time_since_epoch();
+  operator-((chrono *)param_1,adStack_18,adStack_10);
+  return param_1;
+}

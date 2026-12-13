@@ -1,0 +1,41 @@
+// 功能：MenuSet：根据类型名转换 Qt 对象指针。
+// 名称：qt_metacast
+// 地址：0x181df0
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+/* MenuSet::qt_metacast(char const*) */
+
+MenuSet * __thiscall MenuSet::qt_metacast(MenuSet *this,char *param_1)
+
+{
+  MenuSet *pMVar1;
+  int iVar2;
+
+  pMVar1 = (MenuSet *)0x0;
+  if (param_1 != (char *)0x0) {
+    iVar2 = strcmp(param_1,"MenuSet");
+    if (iVar2 != 0) {
+      pMVar1 = (MenuSet *)0x0;
+      if (param_1 != (char *)0x0) {
+        iVar2 = strcmp(param_1,"FirstBaseWidget");
+        if (iVar2 != 0) {
+          pMVar1 = (MenuSet *)0x0;
+          if (param_1 != (char *)0x0) {
+            iVar2 = strcmp(param_1,"OperatorWidget");
+            if (iVar2 != 0) {
+              pMVar1 = (MenuSet *)QWidget::qt_metacast((char *)this);
+              return pMVar1;
+            }
+            pMVar1 = this;
+          }
+          return pMVar1;
+        }
+        pMVar1 = this;
+      }
+      return pMVar1;
+    }
+    pMVar1 = this;
+  }
+  return pMVar1;
+}

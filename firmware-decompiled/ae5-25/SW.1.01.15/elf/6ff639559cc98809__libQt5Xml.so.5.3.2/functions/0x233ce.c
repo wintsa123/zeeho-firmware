@@ -1,0 +1,21 @@
+// 功能：功能未能确认；函数体调用了 FUN_00021b1a、FUN_00021b64。
+// 名称：type
+// 地址：0x233ce
+// 组件：libQt5Xml.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QXmlAttributes::type(int) const */
+
+int QXmlAttributes::type(int param_1)
+
+{
+  undefined4 in_r1;
+  int local_18;
+  undefined4 uStack_14;
+
+  local_18 = param_1;
+  uStack_14 = in_r1;
+  FUN_00021b1a(&local_18,"CDATA");
+  FUN_00021b64(param_1,local_18,uStack_14);
+  return param_1;
+}

@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 png_free_data、png_free 的调用。
+// 名称：png_destroy_info_struct
+// 地址：0x15010
+// 组件：libpng16.so.16.2.0
+// 反编译器：Ghidra 12.2
+
+void png_destroy_info_struct(int param_1,undefined4 *param_2)
+
+{
+  void *__s;
+
+  if (((param_1 == 0) || (param_2 == (undefined4 *)0x0)) ||
+     (__s = (void *)*param_2, __s == (void *)0x0)) {
+    return;
+  }
+  *param_2 = 0;
+  png_free_data(param_1,__s,0x7fff,0xffffffff);
+  memset(__s,0,0x10c);
+  png_free(param_1,__s);
+  return;
+}

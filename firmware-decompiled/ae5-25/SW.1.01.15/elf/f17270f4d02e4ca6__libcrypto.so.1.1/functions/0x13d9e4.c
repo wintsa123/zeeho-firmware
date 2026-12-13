@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 名称：RSA_verify
+// 地址：0x13d9e4
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+int RSA_verify(int type,uchar *m,uint m_length,uchar *sigbuf,uint siglen,RSA *rsa)
+
+{
+  int iVar1;
+  _func_1769 *UNRECOVERED_JUMPTABLE;
+
+  UNRECOVERED_JUMPTABLE = rsa->meth->rsa_verify;
+  if (UNRECOVERED_JUMPTABLE == (_func_1769 *)0x0) {
+    iVar1 = FUN_0013d75c();
+    return iVar1;
+  }
+                    /* WARNING: Could not recover jumptable at 0x0013d9fa. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = (*UNRECOVERED_JUMPTABLE)(type,m,m_length,sigbuf,siglen,rsa);
+  return iVar1;
+}

@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 abort、_Unwind_GetRegionStart 的调用。
+// 名称：FUN_420d97f4
+// 地址：0x420d97f4
+// 组件：libgcc_s.so.1
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_420d97f4(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+
+  if (param_1 == 0xff) {
+    return 0;
+  }
+  uVar2 = param_1 & 0x70;
+  if (uVar2 == 0x30) {
+_Unwind_GetDataRelBase:
+                    /* WARNING: Subroutine does not return */
+    abort();
+  }
+  if (uVar2 < 0x31) {
+    if (uVar2 == 0x20) goto _Unwind_GetDataRelBase;
+    if ((uVar2 < 0x21) && ((param_1 & 0x60) == 0)) {
+      return 0;
+    }
+  }
+  else {
+    if (uVar2 == 0x40) {
+      uVar1 = _Unwind_GetRegionStart(param_2,param_2,0x40,param_4);
+      return uVar1;
+    }
+    if (uVar2 == 0x50) {
+      return 0;
+    }
+  }
+                    /* WARNING: Subroutine does not return */
+  abort();
+}

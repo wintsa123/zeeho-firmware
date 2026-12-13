@@ -1,0 +1,112 @@
+// 功能：功能未能确认；调用 FUN_ram_02db2476。
+// 名称：FUN_ram_02dba168
+// 地址：0x2dba168
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+int FUN_ram_02dba168(int param_1,uint *param_2)
+
+{
+  int iVar1;
+  code *pcVar2;
+  undefined4 uVar3;
+  int iVar4;
+  int unaff_gp;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_24;
+
+  local_38 = 0;
+  local_34 = 0;
+  local_30 = 0;
+  local_2c = 0;
+  local_28 = 0;
+  local_24 = 0;
+  if ((*(char *)(*(int *)(param_1 + 0x5c0) + 0xc9) == '\0') || (0x20 < *param_2)) {
+LAB_ram_02dba18c:
+    iVar4 = 8;
+  }
+  else {
+    iVar4 = FUN_ram_02db2476(param_1,4);
+    if (iVar4 == 0) {
+      iVar4 = FUN_ram_02db2476(param_1,2);
+      if (iVar4 == 0) {
+        uVar3 = 0x1b9e;
+      }
+      else {
+        iVar4 = FUN_ram_02db9712(param_1);
+        if (iVar4 != 1) goto LAB_ram_02dba18c;
+        if (1 < *param_2) {
+          if (*(char *)(unaff_gp + -0xb60) == '\0') {
+            *(int *)(unaff_gp + -0xb50) = param_1;
+            iVar4 = FUN_ram_02db240e(param_1);
+            if (iVar4 == 0) {
+              return 0;
+            }
+            FUN_ram_02d1adb8(*(undefined4 *)(iVar4 + 0x88));
+            iVar1 = FUN_ram_02d80282(*(undefined4 *)(param_1 + 0x44),2,2);
+            if (iVar1 < 0) {
+              FUN_ram_02e6869e("\tFastForword pause\n");
+            }
+            FUN_ram_02db4064(*(undefined4 *)(unaff_gp + -0xb50),unaff_gp + -0xb58);
+            FUN_ram_02db4896(*(undefined4 *)(unaff_gp + -0xb50),unaff_gp + -0xb54);
+            FUN_ram_02d1adfc(*(undefined4 *)(iVar4 + 0x88),0xffffffff);
+            *(undefined1 *)(unaff_gp + -0xb5e) = 0x10;
+            *(uint *)(unaff_gp + -0xb5c) = *param_2;
+            *(undefined1 *)(unaff_gp + -0xb60) = 1;
+            return 0;
+          }
+          if (*(char *)(unaff_gp + -0xb60) == '\x02') {
+            iVar4 = FUN_ram_02d80282(*(undefined4 *)(param_1 + 0x44),2,2);
+            if (iVar4 < 0) {
+              FUN_ram_02e6869e("\tFastForword pause\n");
+            }
+            *(undefined1 *)(unaff_gp + -0xb60) = 1;
+          }
+          *(uint *)(unaff_gp + -0xb5c) = *param_2;
+          if (*(char *)(unaff_gp + -0xb5e) == '\x10') {
+            return 0;
+          }
+          *(undefined1 *)(unaff_gp + -0xb5f) = 0;
+          *(undefined1 *)(unaff_gp + -0xb5e) = 0x10;
+          return 0;
+        }
+        iVar4 = (**(code **)(*(int *)(param_1 + 0x5bc) + 0x3c))
+                          (*(undefined4 *)(param_1 + 0x5c0),param_2,&local_38,&local_34,&local_30,
+                           &local_2c,&local_28,&local_24,2);
+        if (iVar4 != 0) {
+          FUN_ram_02e6869e("[PE FILE ERR] %s() line %d.\n","PE_FILE_FastBackward",0x1b98);
+          return iVar4;
+        }
+        iVar4 = FUN_ram_02d80464(*(undefined4 *)(param_1 + 0x44),*param_2,0,0,0,local_2c,local_28,
+                                 local_24);
+        if (-1 < iVar4) {
+          return 0;
+        }
+        uVar3 = 0x1b92;
+      }
+      FUN_ram_02e6869e("[PE FILE ERR] %s() line %d.\n","PE_FILE_FastBackward",uVar3);
+    }
+    else {
+      iVar4 = (**(code **)(*(int *)(param_1 + 0x5bc) + 0x3c))
+                        (*(undefined4 *)(param_1 + 0x5c0),param_2,&local_38,&local_34,&local_30,
+                         &local_2c,&local_28,&local_24,1);
+      if (iVar4 != 0) {
+        FUN_ram_02e6869e("[PE FILE ERR] %s() line %d.\n","PE_FILE_FastBackward",0x1b3e);
+        return iVar4;
+      }
+      iVar4 = FUN_ram_02d80464(*(undefined4 *)(param_1 + 0x44),*param_2,local_38,local_34,local_30,
+                               local_2c,local_28,local_24);
+      if (-1 < iVar4) {
+        pcVar2 = *(code **)(*(int *)(param_1 + 0x5bc) + 0x4c);
+        (*pcVar2)(*(undefined4 *)(param_1 + 0x5c0),0,pcVar2);
+        return 0;
+      }
+    }
+    iVar4 = -9;
+  }
+  return iVar4;
+}

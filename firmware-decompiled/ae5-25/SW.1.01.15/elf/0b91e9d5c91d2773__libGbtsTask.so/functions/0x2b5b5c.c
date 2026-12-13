@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 CsrMblkPmallocNew、memcpy 的调用。
+// 名称：CsrMblkDataCreateMeta
+// 地址：0x2b5b5c
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrMblkDataCreateMeta
+               (int param_1,undefined4 param_2,undefined4 param_3,void *param_4,ushort param_5)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = 0;
+  if ((param_1 != 0) &&
+     (iVar2 = CsrMblkPmallocNew(param_3,(uint)param_5,param_2,param_1), iVar2 != 0)) {
+    memcpy((void *)(iVar2 + 0x18),param_4,(uint)param_5);
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(iVar2);
+  }
+  return;
+}

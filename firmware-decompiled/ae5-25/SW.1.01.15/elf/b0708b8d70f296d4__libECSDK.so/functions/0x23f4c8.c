@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 locale::id::_M_id、__throw_bad_cast 的调用。
+// 名称：use_facet<std::numpunct<char>>
+// 地址：0x23f4c8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::numpunct<char> const& std::use_facet<std::numpunct<char> >(std::locale const&) */
+
+numpunct * std::use_facet<std::numpunct<char>>(locale *param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  numpunct *pnVar3;
+
+  uVar1 = locale::id::_M_id((id *)&numpunct<char>::id);
+  if ((*(uint *)(*(int *)param_1 + 8) <= uVar1) ||
+     (iVar2 = *(int *)(*(int *)(*(int *)param_1 + 4) + uVar1 * 4), iVar2 == 0)) {
+                    /* WARNING: Subroutine does not return */
+    __throw_bad_cast();
+  }
+  pnVar3 = (numpunct *)__dynamic_cast(iVar2,&locale::facet::typeinfo,&numpunct<char>::typeinfo,0);
+  if (pnVar3 == (numpunct *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    __cxa_bad_cast();
+  }
+  return pnVar3;
+}

@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 getpid 的调用。
+// 名称：FUN_0003a580
+// 地址：0x3a580
+// 组件：libmount.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+int FUN_0003a580(undefined4 param_1)
+
+{
+  FILE *param0;
+  int iVar1;
+  __pid_t param2;
+
+  iVar1 = FUN_00039a74();
+  param0 = stderr;
+  if (iVar1 == 0) {
+    iVar1 = 0;
+    if (DAT_00058af4 << 0x1d < 0) {
+      param2 = getpid();
+      fprintf(param0,"%d: %s: %8s: ",param2,"loopdev","CXT");
+      FUN_00038f9c(param_1,"get_crypt_name failed");
+      return 0;
+    }
+  }
+  else {
+    iVar1 = iVar1 + 0x78;
+  }
+  return iVar1;
+}

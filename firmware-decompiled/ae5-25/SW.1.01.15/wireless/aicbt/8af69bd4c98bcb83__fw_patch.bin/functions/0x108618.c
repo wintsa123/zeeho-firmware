@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 func_0x000841b0 的调用。
+// 名称：FUN_00108618
+// 地址：0x108618
+// 组件：fw_patch.bin
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_00108618(uint param_1,undefined2 param_2)
+
+{
+  undefined4 uVar1;
+
+  if (param_1 < 0x3fd) {
+    uVar1 = 0x11;
+  }
+  else {
+    uVar1 = 0;
+    _DAT_00162a4a = param_2;
+  }
+  func_0x000841b0("status %x\r\n",uVar1);
+  return uVar1;
+}

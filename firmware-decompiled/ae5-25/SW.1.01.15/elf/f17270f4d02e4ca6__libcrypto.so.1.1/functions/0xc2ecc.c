@@ -1,0 +1,138 @@
+// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 名称：FUN_000c2ecc
+// 地址：0xc2ecc
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+void FUN_000c2ecc(uint *param_1,uint *param_2,uint *param_3)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  uint uVar10;
+  uint uVar11;
+  uint uVar12;
+  uint uVar13;
+  uint uVar14;
+  uint uVar15;
+  uint uVar16;
+  uint uVar17;
+  uint uVar18;
+  uint uVar19;
+
+  uVar19 = *param_2 - *param_3;
+  uVar3 = -(uint)(*param_2 < *param_3);
+  *param_1 = uVar19;
+  uVar2 = uVar3 + param_2[1];
+  uVar16 = uVar2 - param_3[1];
+  uVar2 = (((int)uVar3 >> 0x1f) + (uint)CARRY4(uVar3,param_2[1])) - (uint)(uVar2 < param_3[1]);
+  param_1[1] = uVar16;
+  uVar3 = uVar2 + param_2[2];
+  uVar4 = uVar3 - param_3[2];
+  uVar2 = (((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar2,param_2[2])) - (uint)(uVar3 < param_3[2]);
+  param_1[2] = uVar4;
+  uVar3 = uVar2 + param_2[3];
+  uVar18 = uVar3 - param_3[3];
+  uVar2 = (((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar2,param_2[3])) - (uint)(uVar3 < param_3[3]);
+  param_1[3] = uVar18;
+  uVar3 = uVar2 + param_2[4];
+  uVar5 = uVar3 - param_3[4];
+  uVar2 = (((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar2,param_2[4])) - (uint)(uVar3 < param_3[4]);
+  param_1[4] = uVar5;
+  uVar3 = uVar2 + param_2[5];
+  uVar6 = uVar3 - param_3[5];
+  uVar15 = (((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar2,param_2[5])) - (uint)(uVar3 < param_3[5]);
+  param_1[5] = uVar6;
+  uVar7 = param_2[6];
+  uVar3 = param_3[6];
+  uVar2 = uVar15 + uVar7;
+  uVar8 = uVar2 - uVar3;
+  param_1[6] = uVar8;
+  uVar15 = (((int)uVar15 >> 0x1f) + (uint)CARRY4(uVar15,uVar7)) - (uint)(uVar2 < uVar3);
+  uVar7 = param_2[7];
+  uVar3 = param_3[7];
+  uVar2 = uVar15 + uVar7;
+  uVar9 = uVar2 - uVar3;
+  param_1[7] = uVar9;
+  uVar15 = (((int)uVar15 >> 0x1f) + (uint)CARRY4(uVar15,uVar7)) - (uint)(uVar2 < uVar3);
+  uVar7 = param_2[8];
+  uVar3 = param_3[8];
+  uVar2 = uVar15 + uVar7;
+  uVar10 = uVar2 - uVar3;
+  param_1[8] = uVar10;
+  uVar15 = (((int)uVar15 >> 0x1f) + (uint)CARRY4(uVar15,uVar7)) - (uint)(uVar2 < uVar3);
+  uVar7 = param_2[9];
+  uVar3 = param_3[9];
+  uVar2 = uVar15 + uVar7;
+  uVar11 = uVar2 - uVar3;
+  param_1[9] = uVar11;
+  uVar15 = (((int)uVar15 >> 0x1f) + (uint)CARRY4(uVar15,uVar7)) - (uint)(uVar2 < uVar3);
+  uVar7 = param_2[10];
+  uVar3 = param_3[10];
+  uVar2 = uVar15 + uVar7;
+  uVar12 = uVar2 - uVar3;
+  param_1[10] = uVar12;
+  uVar15 = (((int)uVar15 >> 0x1f) + (uint)CARRY4(uVar15,uVar7)) - (uint)(uVar2 < uVar3);
+  uVar7 = param_2[0xb];
+  uVar3 = param_3[0xb];
+  uVar2 = uVar15 + uVar7;
+  uVar13 = uVar2 - uVar3;
+  param_1[0xb] = uVar13;
+  uVar15 = (((int)uVar15 >> 0x1f) + (uint)CARRY4(uVar15,uVar7)) - (uint)(uVar2 < uVar3);
+  uVar7 = param_2[0xc];
+  uVar3 = param_3[0xc];
+  uVar2 = uVar15 + uVar7;
+  uVar14 = uVar2 - uVar3;
+  param_1[0xc] = uVar14;
+  uVar3 = (((int)uVar15 >> 0x1f) + (uint)CARRY4(uVar15,uVar7)) - (uint)(uVar2 < uVar3);
+  uVar2 = param_3[0xd];
+  uVar7 = uVar3 + param_2[0xd];
+  uVar1 = (((int)uVar3 >> 0x1f) + (uint)CARRY4(uVar3,param_2[0xd])) - (uint)(uVar7 < uVar2);
+  uVar3 = (uint)CARRY4(uVar19,uVar1 & 0xab5844f3);
+  uVar15 = uVar3 + uVar16;
+  uVar3 = (uint)CARRY4(uVar3,uVar16) + (uint)CARRY4(uVar15,uVar1 & 0x2378c292);
+  uVar16 = uVar3 + uVar4;
+  uVar3 = (uint)CARRY4(uVar3,uVar4) + (uint)CARRY4(uVar16,uVar1 & 0x8dc58f55);
+  uVar17 = uVar3 + uVar18;
+  uVar4 = (uint)CARRY4(uVar3,uVar18) + (uint)CARRY4(uVar17,uVar1 & 0x216cc272);
+  uVar3 = uVar4 + uVar5;
+  uVar5 = (uint)CARRY4(uVar4,uVar5) + (uint)CARRY4(uVar3,uVar1 & 0xaed63690);
+  uVar4 = uVar5 + uVar6;
+  uVar6 = (uint)CARRY4(uVar5,uVar6) + (uint)CARRY4(uVar4,uVar1 & 0xc44edb49);
+  uVar5 = uVar6 + uVar8;
+  uVar6 = (uint)CARRY4(uVar6,uVar8) + (uint)CARRY4(uVar5,uVar1 & 0x7cca23e9);
+  *param_1 = (uVar1 & 0xab5844f3) + uVar19;
+  param_1[1] = uVar15 + (uVar1 & 0x2378c292);
+  uVar15 = uVar6 + uVar9;
+  param_1[6] = uVar5 + (uVar1 & 0x7cca23e9);
+  param_1[7] = uVar15 + uVar1;
+  uVar15 = (uint)CARRY4(uVar6,uVar9) + (uint)CARRY4(uVar15,uVar1);
+  param_1[2] = uVar16 + (uVar1 & 0x8dc58f55);
+  param_1[3] = uVar17 + (uVar1 & 0x216cc272);
+  param_1[4] = uVar3 + (uVar1 & 0xaed63690);
+  param_1[5] = uVar4 + (uVar1 & 0xc44edb49);
+  uVar3 = uVar15 + uVar10;
+  uVar15 = (uint)CARRY4(uVar15,uVar10) + (uint)CARRY4(uVar3,uVar1);
+  param_1[8] = uVar3 + uVar1;
+  uVar3 = uVar15 + uVar11;
+  uVar15 = (uint)CARRY4(uVar15,uVar11) + (uint)CARRY4(uVar3,uVar1);
+  param_1[9] = uVar3 + uVar1;
+  uVar3 = uVar15 + uVar12;
+  uVar15 = (uint)CARRY4(uVar15,uVar12) + (uint)CARRY4(uVar3,uVar1);
+  param_1[10] = uVar3 + uVar1;
+  uVar3 = uVar15 + uVar13;
+  uVar15 = (uint)CARRY4(uVar15,uVar13) + (uint)CARRY4(uVar3,uVar1);
+  param_1[0xb] = uVar3 + uVar1;
+  uVar3 = uVar15 + uVar14;
+  param_1[0xc] = uVar1 + uVar3;
+  param_1[0xd] = (uint)CARRY4(uVar15,uVar14) + (uint)CARRY4(uVar1,uVar3) + (uVar7 - uVar2) +
+                 (uVar1 & 0x3fffffff);
+  return;
+}

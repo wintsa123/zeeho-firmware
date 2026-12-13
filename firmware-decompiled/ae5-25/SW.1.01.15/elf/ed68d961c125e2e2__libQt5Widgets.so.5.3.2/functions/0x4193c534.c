@@ -1,0 +1,21 @@
+// 功能：功能未能确认；函数体调用了 FUN_4193c4a8、FUN_4193bd78。
+// 名称：FUN_4193c534
+// 地址：0x4193c534
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_4193c534(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  FUN_4193c4a8();
+  iVar2 = *param_1;
+  iVar1 = *(int *)(iVar2 + 0xc);
+  if (((iVar1 == 0) || (iVar1 = FUN_4193bd78(iVar1,param_2), iVar1 == 0)) ||
+     (*param_2 < *(int *)(iVar1 + 0xc))) {
+    iVar1 = iVar2 + 8;
+  }
+  return iVar1;
+}

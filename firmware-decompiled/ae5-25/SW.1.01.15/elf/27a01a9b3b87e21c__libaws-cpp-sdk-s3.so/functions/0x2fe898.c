@@ -1,0 +1,27 @@
+// 功能：构造 _Head_base 对象。
+// 名称：_Head_base<std::chrono::duration<long_long,std::ratio<60ll,1ll>>>
+// 地址：0x2fe898
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Head_base<2u, std::chrono::duration<long long, std::ratio<60ll, 1ll> >,
+   false>::_Head_base<std::chrono::duration<long long, std::ratio<60ll, 1ll> >
+   >(std::chrono::duration<long long, std::ratio<60ll, 1ll> >&&) */
+
+_Head_base<2u,std::chrono::duration<long_long,std::ratio<60ll,1ll>>,false> * __thiscall
+std::_Head_base<2u,std::chrono::duration<long_long,std::ratio<60ll,1ll>>,false>::
+_Head_base<std::chrono::duration<long_long,std::ratio<60ll,1ll>>>
+          (_Head_base<2u,std::chrono::duration<long_long,std::ratio<60ll,1ll>>,false> *this,
+          duration *param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+
+  puVar1 = (undefined4 *)
+           forward<std::chrono::duration<long_long,std::ratio<60ll,1ll>>>((type *)param_1);
+  uVar2 = puVar1[1];
+  *(undefined4 *)this = *puVar1;
+  *(undefined4 *)(this + 4) = uVar2;
+  return this;
+}

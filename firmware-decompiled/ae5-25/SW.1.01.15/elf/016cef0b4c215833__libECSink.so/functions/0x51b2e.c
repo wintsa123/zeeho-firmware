@@ -1,0 +1,22 @@
+// 功能：std：比较两个值是否相等。
+// 名称：operator==
+// 地址：0x51b2e
+// 组件：libECSink.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* bool std::TEMPNAMEPLACEHOLDERVALUE(std::move_iterator<std::shared_ptr<OALServiceBase>*> const&,
+   std::move_iterator<std::shared_ptr<OALServiceBase>*> const&) */
+
+bool std::operator==(move_iterator *param_1,move_iterator *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = move_iterator<std::shared_ptr<OALServiceBase>*>::base
+                    ((move_iterator<std::shared_ptr<OALServiceBase>*> *)param_1);
+  iVar2 = move_iterator<std::shared_ptr<OALServiceBase>*>::base
+                    ((move_iterator<std::shared_ptr<OALServiceBase>*> *)param_2);
+  return iVar1 == iVar2;
+}

@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 spnetwork::SPWifiManager::create、std::__cxx11::string::_M_dispose 的调用。
+// 名称：FUN_000124cc
+// 地址：0x124cc
+// 组件：nw_demo
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000124cc(void)
+
+{
+  undefined4 uVar1;
+  string asStack_28 [28];
+
+  FUN_000122c0(asStack_28,&DAT_00013a5d);
+  uVar1 = spnetwork::SPWifiManager::create(asStack_28);
+  std::__cxx11::string::_M_dispose();
+  return uVar1;
+}

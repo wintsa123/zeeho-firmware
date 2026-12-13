@@ -1,0 +1,53 @@
+// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 名称：proc_set_rsvd_page_info
+// 地址：0x874e0
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+uint proc_set_rsvd_page_info
+               (undefined4 param_1,uint param_2,uint param_3,undefined4 param_4,int param_5)
+
+{
+  int iVar1;
+  char *pcVar2;
+  uint uVar3;
+  int iVar4;
+  undefined1 auStack_38 [6];
+  uchar local_32;
+  uchar local_31;
+  char acStack_30 [36];
+
+  if (param_3 < 2) {
+    return 0xfffffff2;
+  }
+  if (0x20 < param_3) {
+    warn_slowpath_null("../sdk/wifi/drivers/rtl8821cs/os_dep/linux/rtw_proc.c",0xf97);
+    return 0xfffffff2;
+  }
+  if (param_2 != 0) {
+    uVar3 = *(uint *)(((uint)auStack_38 & 0xffffe000) + 8);
+    if (!CARRY4(param_2,param_3) && param_2 + param_3 <= uVar3) {
+      uVar3 = 0;
+    }
+    if (uVar3 == 0) {
+      iVar4 = *(int *)(param_5 + 0x480);
+      uVar3 = arm_copy_from_user(acStack_30,param_2,param_3);
+      if (uVar3 == 0) {
+        iVar1 = sscanf(acStack_30,"%hhu %hhu",&local_31,&local_32);
+        if (iVar1 < 2) {
+          return 0xffffffea;
+        }
+        *(uchar *)(iVar4 + 0x4868) = local_31;
+        *(uchar *)(iVar4 + 0x4869) = local_32;
+        return param_3;
+      }
+      pcVar2 = acStack_30 + (param_3 - uVar3);
+    }
+    else {
+      pcVar2 = acStack_30;
+      uVar3 = param_3;
+    }
+    __memzero(pcVar2,uVar3);
+  }
+  return param_3;
+}

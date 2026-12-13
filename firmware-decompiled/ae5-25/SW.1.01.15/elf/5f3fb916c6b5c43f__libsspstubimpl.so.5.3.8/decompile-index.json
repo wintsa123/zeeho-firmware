@@ -1,0 +1,396 @@
+{
+  "target_sha256": "5f3fb916c6b5c43fe51ab36219b553ebc88a89e66a0b03666f2c69dc7f602e6d",
+  "input_sha256": "5f3fb916c6b5c43fe51ab36219b553ebc88a89e66a0b03666f2c69dc7f602e6d",
+  "component": "libsspstubimpl.so.5.3.8",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 38,
+    "external": 19,
+    "entries": 57,
+    "functions": 38,
+    "unconfirmed": 7,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "f8b96710eb01f29660066b81d909a4c4baa145a5a6e4adad8249e507f33f5a0e",
+  "functions": [
+    {
+      "address": "0x10e6c",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x10e6c.c",
+      "sha256": "d6445f045de2bda36739e0b1040c965defa6759d6e3755d0176b42127ccc3c2e",
+      "status": "written"
+    },
+    {
+      "address": "0x10e8c",
+      "name": "string",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+      "relative_path": "functions/0x10e8c.c",
+      "sha256": "846b94fd5dcc31f10d221d94a1452a89299e5c55d5df4eaf4a98ed43961bf1ac",
+      "status": "written"
+    },
+    {
+      "address": "0x10e98",
+      "name": "~CarPlayAutoTrace",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "CarPlayAutoTrace::~CarPlayAutoTrace",
+      "relative_path": "functions/0x10e98.c",
+      "sha256": "6e7abd47d618bdd07f68cc052a5ad3a858e4c8aa5d998061fc2b2fff62c598f1",
+      "status": "written"
+    },
+    {
+      "address": "0x10ea4",
+      "name": "~ScreenStreamPlayerStubImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ScreenStreamPlayerStubImpl::~ScreenStreamPlayerStubImpl",
+      "relative_path": "functions/0x10ea4.c",
+      "sha256": "65a163d7515038c594ca61b00cb61fe1ce20bd935c0f249228cf5ba72582861b",
+      "status": "written"
+    },
+    {
+      "address": "0x10ebc",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x10ebc.c",
+      "sha256": "4552a7e2d95739e928c0e16d33d403730656fa99acb707e9d99688fae964c68c",
+      "status": "written"
+    },
+    {
+      "address": "0x10ec8",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x10ec8.c",
+      "sha256": "bfba94341b82de959ec2aa12d560a3e35d682177648d681b3e1438793a2bf559",
+      "status": "written"
+    },
+    {
+      "address": "0x10ed4",
+      "name": "ScreenStreamPlayerStubImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "ScreenStreamPlayerStubImpl::ScreenStreamPlayerStubImpl",
+      "relative_path": "functions/0x10ed4.c",
+      "sha256": "db7de7fb80535c9892fd57195d9e3ad37f2ce99f09169b77e4818f8e2abdd16d",
+      "status": "written"
+    },
+    {
+      "address": "0x10ee0",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x10ee0.c",
+      "sha256": "5ff027c370384f9702bfd53449150c25e7f8fc6c1bf1e7b3b10ab53eefec9cd5",
+      "status": "written"
+    },
+    {
+      "address": "0x10eec",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x10eec.c",
+      "sha256": "0eb0df2d2a29bf8a82f7b5413732744852b31938d919fd4aead6fdf6d6dadbde",
+      "status": "written"
+    },
+    {
+      "address": "0x10ef8",
+      "name": "destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::SPVideoUiRender::destroy",
+      "relative_path": "functions/0x10ef8.c",
+      "sha256": "7ace37b82fcbaebe20038374848cdcfe04be111a5aee444c27a44ef8bf84136b",
+      "status": "written"
+    },
+    {
+      "address": "0x10f04",
+      "name": "strlen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strlen",
+      "relative_path": "functions/0x10f04.c",
+      "sha256": "e7d2bdc8038404ced522cb395f36f77581f5261fcd851db8a366b43e8f9ace52",
+      "status": "written"
+    },
+    {
+      "address": "0x10f10",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x10f10.c",
+      "sha256": "21c455b51a69f4208a3e02a63a2bdc6a352870512e0afc9036e425ca035df95f",
+      "status": "written"
+    },
+    {
+      "address": "0x10f1c",
+      "name": "_S_copy_chars",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_S_copy_chars",
+      "relative_path": "functions/0x10f1c.c",
+      "sha256": "2e30edce9f95fade3bcac2b0989b2c80a97ebb00003b4857d47d4345f07dad42",
+      "status": "written"
+    },
+    {
+      "address": "0x10f28",
+      "name": "CarPlayAutoTrace",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "CarPlayAutoTrace::CarPlayAutoTrace",
+      "relative_path": "functions/0x10f28.c",
+      "sha256": "5660332554a971a995ef18230b1dcaa18aaaacbc3a6e576dc676b4957f074be9",
+      "status": "written"
+    },
+    {
+      "address": "0x10f34",
+      "name": "_M_dispose",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_dispose",
+      "relative_path": "functions/0x10f34.c",
+      "sha256": "c1c9609a2056c8e5f91ccaf4391b6377e4aa0ea968dcb9687d7b14ccfe8d3ba8",
+      "status": "written"
+    },
+    {
+      "address": "0x10f40",
+      "name": "_M_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_create",
+      "relative_path": "functions/0x10f40.c",
+      "sha256": "c3875476e847d670bcef18b1eb45309e33a3c7dda8491571bb533695aded8258",
+      "status": "written"
+    },
+    {
+      "address": "0x10f4c",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x10f4c.c",
+      "sha256": "22eebb3a3963a883429d818b16c35fce9898b1ecf9bc2fad4875f9d4f290ff47",
+      "status": "written"
+    },
+    {
+      "address": "0x10f58",
+      "name": "create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::SPVideoUiRender::create",
+      "relative_path": "functions/0x10f58.c",
+      "sha256": "a188dbf7e063f5779cadd6f0bc2d913a63bfdf5b68c58fbe1ba1f54534f74445",
+      "status": "written"
+    },
+    {
+      "address": "0x10f64",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x10f64.c",
+      "sha256": "ab71e0edf6607811fe9d1069cd966fd539740ea6657e05c6b5cc233a92bc2945",
+      "status": "written"
+    },
+    {
+      "address": "0x10f70",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x10f70.c",
+      "sha256": "a57aac134f9f4f5da0a9dead26ac7c04ea6b280ba9d8fda406b3a0578778e65f",
+      "status": "written"
+    },
+    {
+      "address": "0x10f94",
+      "name": "FUN_00010f94",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10f94.c",
+      "sha256": "34590b5238e0abcbf43abdbe31262a7402027ac84ba793af0651b4ff26fd406f",
+      "status": "written"
+    },
+    {
+      "address": "0x10fc0",
+      "name": "FUN_00010fc0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10fc0.c",
+      "sha256": "88d6f2ce8c4e4125dbcca66f7d471222b906324828a0e985fea196aa4c7827a3",
+      "status": "written"
+    },
+    {
+      "address": "0x10ff4",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10ff4.c",
+      "sha256": "24f35db144ef7018ca17dfcae20ab5bb632f8bae281257b015b84a90e0da63fb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11034",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11034.c",
+      "sha256": "abfd7c46bac25873cd688c5eea6b958b7d67c83b8606782b7e68e03febdb8331",
+      "status": "written"
+    },
+    {
+      "address": "0x11038",
+      "name": "processFrame",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ScreenStreamPlayerStubImpl::processFrame",
+      "relative_path": "functions/0x11038.c",
+      "sha256": "69f7e0b7cd23ce77495e16baee8803e08a9b677490007f9b462f2da61c5876c9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11080",
+      "name": "FUN_00011080",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11080.c",
+      "sha256": "7eaf2ac6e077e4f6610100342a83a615a2800b036d2950fca40edff7f5fb675d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x110c8",
+      "name": "updatePCRTicks",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ScreenStreamPlayerStubImpl::updatePCRTicks",
+      "relative_path": "functions/0x110c8.c",
+      "sha256": "ab4c6af565552f58e8ea4e7c7187026511dabea103334904e41a6629db9dde65",
+      "status": "written"
+    },
+    {
+      "address": "0x110f0",
+      "name": "CarPlayAutoTrace",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "CarPlayAutoTrace::CarPlayAutoTrace",
+      "relative_path": "functions/0x110f0.c",
+      "sha256": "6253bb0917d07d27bd3cee4c8cf7ed13f69028c04bffe09fe248ffb4a558dc1e",
+      "status": "written"
+    },
+    {
+      "address": "0x11140",
+      "name": "~CarPlayAutoTrace",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "CarPlayAutoTrace::~CarPlayAutoTrace",
+      "relative_path": "functions/0x11140.c",
+      "sha256": "52f1879a6c70333ca333fe76a9256e3a6b21c96b5f9cf78e012e2f5617a8dedb",
+      "status": "written"
+    },
+    {
+      "address": "0x11170",
+      "name": "~ScreenStreamPlayerStubImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ScreenStreamPlayerStubImpl::~ScreenStreamPlayerStubImpl",
+      "relative_path": "functions/0x11170.c",
+      "sha256": "e28b5a0d6b39325dddea89593bd262f1a161b34c983ab8bc6a855ff94b80401a",
+      "status": "written"
+    },
+    {
+      "address": "0x111e4",
+      "name": "~ScreenStreamPlayerStubImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ScreenStreamPlayerStubImpl::~ScreenStreamPlayerStubImpl",
+      "relative_path": "functions/0x111e4.c",
+      "sha256": "c6a1330c72c355852bbb38fe8820a167922c8312cd287f9fe38f7e26564b66d0",
+      "status": "written"
+    },
+    {
+      "address": "0x111f8",
+      "name": "start",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ScreenStreamPlayerStubImpl::start",
+      "relative_path": "functions/0x111f8.c",
+      "sha256": "114711230038e10b4f8275172d30cead9bccbe64190af18f35ba2114d9b21c5e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1125c",
+      "name": "stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ScreenStreamPlayerStubImpl::stop",
+      "relative_path": "functions/0x1125c.c",
+      "sha256": "612f6e7fae466152be89d3de72117246b983a5507e10f2c38bf6132e30c1bc16",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x112c0",
+      "name": "setPlayerParams",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ScreenStreamPlayerStubImpl::setPlayerParams",
+      "relative_path": "functions/0x112c0.c",
+      "sha256": "c811f0d31d060a6a0168ece2b9afcd653c43350ea8e6b7e902824fddbe125856",
+      "status": "written"
+    },
+    {
+      "address": "0x113c4",
+      "name": "ScreenStreamPlayerStubImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "ScreenStreamPlayerStubImpl::ScreenStreamPlayerStubImpl",
+      "relative_path": "functions/0x113c4.c",
+      "sha256": "dc1f9297f0a8374d04f2edb9c872ff2f12c253438a8f7a1c4b562fc0684af98b",
+      "status": "written"
+    },
+    {
+      "address": "0x11444",
+      "name": "videoPlayerCreate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11444.c",
+      "sha256": "573657b7096183d1427fd628e0859cd7b922ad15e33c8dfc174dfba3dfdc7233",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x114c4",
+      "name": "videoPlayerDestroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x114c4.c",
+      "sha256": "8e5999d3a5d7a9492008aa0e035bf0dd992f4ae373236b01b79e39583089a5d3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11530",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x11530.c",
+      "sha256": "4df184f0b493d6af2aa4f5d97865ea8d6afbb0bb9ab8d27302f5fe25bf649894",
+      "status": "written"
+    }
+  ]
+}

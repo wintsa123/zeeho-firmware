@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 std::_Sp_make_shared_tag::_S_ti 的调用。
+// 名称：FUN_00186ce0
+// 地址：0x186ce0
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00186ce0(undefined4 param_1,type_info *param_2)
+
+{
+  bool bVar1;
+  undefined4 uVar2;
+  type_info *ptVar3;
+  int iVar4;
+
+  uVar2 = FUN_00182432(param_1);
+  ptVar3 = (type_info *)std::_Sp_make_shared_tag::_S_ti();
+  if ((param_2 == ptVar3) ||
+     (iVar4 = std::type_info::operator==(param_2,(type_info *)&std::_Sp_make_shared_tag::typeinfo),
+     iVar4 != 0)) {
+    bVar1 = true;
+  }
+  else {
+    bVar1 = false;
+  }
+  if (!bVar1) {
+    uVar2 = 0;
+  }
+  return uVar2;
+}

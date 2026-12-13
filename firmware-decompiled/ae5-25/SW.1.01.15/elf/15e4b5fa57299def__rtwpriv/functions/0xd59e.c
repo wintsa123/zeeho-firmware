@@ -1,0 +1,29 @@
+// 功能：功能未能确认；检查条件 param_3 == 0。
+// 名称：FUN_0000d59e
+// 地址：0xd59e
+// 组件：rtwpriv
+// 反编译器：Ghidra 12.2
+
+int FUN_0000d59e(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+
+  if (param_3 == 0) {
+    return 0;
+  }
+  iVar1 = 0;
+  while( true ) {
+    uVar2 = (uint)*(byte *)(param_1 + iVar1);
+    if (uVar2 != *(byte *)(param_2 + iVar1)) {
+      return uVar2 - *(byte *)(param_2 + iVar1);
+    }
+    if (uVar2 == 0) break;
+    iVar1 = iVar1 + 1;
+    if (param_3 == iVar1) {
+      return 0;
+    }
+  }
+  return 0;
+}

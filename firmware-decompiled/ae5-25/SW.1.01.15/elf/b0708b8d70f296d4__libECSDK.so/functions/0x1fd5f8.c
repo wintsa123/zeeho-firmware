@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 bn_sqr_fixed_top 的调用。
+// 名称：BN_sqr
+// 地址：0x1fd5f8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int BN_sqr(BIGNUM *r,BIGNUM *a,BN_CTX *ctx)
+
+{
+  int iVar1;
+  ulong *puVar2;
+  int iVar3;
+
+  iVar1 = bn_sqr_fixed_top();
+  iVar3 = r->top;
+  if (0 < iVar3) {
+    puVar2 = r->d + iVar3 + 0x3fffffff;
+    do {
+      if (*puVar2 != 0) break;
+      iVar3 = iVar3 + -1;
+      puVar2 = puVar2 + -1;
+    } while (iVar3 != 0);
+    r->top = iVar3;
+  }
+  if (iVar3 == 0) {
+    r->neg = 0;
+  }
+  return iVar1;
+}

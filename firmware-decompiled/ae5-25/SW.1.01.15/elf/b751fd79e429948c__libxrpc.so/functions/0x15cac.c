@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 XOSAL::Mutex::lock、LogPrint 的调用。
+// 名称：notify
+// 地址：0x15cac
+// 组件：libxrpc.so
+// 反编译器：Ghidra 12.2
+
+/* TransNotifier::notify(unsigned int, unsigned int) */
+
+undefined4 __thiscall TransNotifier::notify(TransNotifier *this,uint param_1,uint param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  XOSAL::Mutex::lock();
+  if (*(uint *)(this + 4) == 0) {
+    LogPrint("<2>[xrpc-serve][%s %s %s %d] WRN: ","","src/TransNotifier.cpp","notify",0x23,
+             "notify client failed because pClient is null\n");
+    uVar2 = 0xffffffff;
+  }
+  else {
+    iVar1 = XOSAL::Listener::notify(*(void **)(this + 8),*(uint *)(this + 4),param_1);
+    if (iVar1 < 1) {
+      LogPrint("<2>[xrpc-serve][%s %s %s %d] WRN: ","","src/TransNotifier.cpp","notify",0x29,
+               "notify client(0x%x) failed: msg=%d value=%d\n",*(undefined4 *)(this + 4),param_1,
+               param_2);
+      uVar2 = 0xfffffffe;
+    }
+    else {
+      uVar2 = 0;
+    }
+  }
+  XOSAL::Mutex::unlock();
+  return uVar2;
+}

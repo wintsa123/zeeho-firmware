@@ -1,0 +1,55 @@
+// 功能：功能未能确认；检查 uVar7 与掩码 0xfffffe00 按位与的结果是否为零。
+// 名称：FUN_0018ae64
+// 地址：0x18ae64
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_0018ae64(undefined2 *param_1,ushort *param_2,uint param_3)
+
+{
+  ushort uVar1;
+  ushort uVar2;
+  ushort uVar3;
+  ushort uVar4;
+  ushort uVar5;
+  ushort uVar6;
+  uint uVar7;
+
+  uVar3 = *param_2;
+  uVar4 = param_2[2];
+  uVar6 = param_2[-2];
+  uVar5 = param_2[4];
+  uVar1 = param_2[6];
+  uVar2 = param_2[8];
+  uVar7 = (int)(((uint)uVar5 + (uint)uVar6) * -5 + ((uint)uVar4 + (uint)uVar3) * 0x14 +
+                (uint)param_2[-4] + (uint)uVar1 + 0x10) >> 5;
+  if ((uVar7 & 0xfffffe00) != 0) {
+    uVar7 = (int)-uVar7 >> 0x1f & 0x1ff;
+  }
+  *param_1 = (short)uVar7;
+  uVar7 = (int)(((uint)uVar1 + (uint)uVar3) * -5 + ((uint)uVar4 + (uint)uVar5) * 0x14 +
+                (uint)uVar2 + (uint)uVar6 + 0x10) >> 5;
+  if ((uVar7 & 0xfffffe00) != 0) {
+    uVar7 = (int)-uVar7 >> 0x1f & 0x1ff;
+  }
+  param_1[(int)param_3 >> 1] = (short)uVar7;
+  uVar6 = param_2[-1];
+  uVar1 = param_2[5];
+  uVar2 = param_2[1];
+  uVar3 = param_2[3];
+  uVar4 = param_2[7];
+  uVar5 = param_2[9];
+  uVar7 = (int)((uint)param_2[-3] + (uint)uVar4 +
+                ((uint)uVar2 + (uint)uVar3) * 0x14 + ((uint)uVar6 + (uint)uVar1) * -5 + 0x10) >> 5;
+  if ((uVar7 & 0xfffffe00) != 0) {
+    uVar7 = (int)-uVar7 >> 0x1f & 0x1ff;
+  }
+  param_1[1] = (short)uVar7;
+  uVar7 = (int)(((uint)uVar3 + (uint)uVar1) * 0x14 + ((uint)uVar2 + (uint)uVar4) * -5 +
+                (uint)uVar6 + (uint)uVar5 + 0x10) >> 5;
+  if ((uVar7 & 0xfffffe00) != 0) {
+    uVar7 = (int)-uVar7 >> 0x1f & 0x1ff;
+  }
+  *(short *)((int)param_1 + (param_3 & 0xfffffffe) + 2) = (short)uVar7;
+  return;
+}

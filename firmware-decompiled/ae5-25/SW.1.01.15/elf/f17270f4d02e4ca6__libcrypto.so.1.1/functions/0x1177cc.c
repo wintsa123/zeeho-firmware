@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 CRYPTO_secure_allocated、CRYPTO_free 的调用。
+// 名称：CRYPTO_secure_free
+// 地址：0x1177cc
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+void CRYPTO_secure_free(void *param_1)
+
+{
+  int iVar1;
+  size_t len;
+
+  if (param_1 == (void *)0x0) {
+    return;
+  }
+  iVar1 = CRYPTO_secure_allocated();
+  if (iVar1 == 0) {
+    CRYPTO_free(param_1);
+    return;
+  }
+  CRYPTO_THREAD_write_lock(DAT_001de17c);
+  len = FUN_00116c60(param_1);
+  OPENSSL_cleanse(param_1,len);
+  DAT_001de180 = DAT_001de180 - len;
+  FUN_00116d28(param_1);
+  CRYPTO_THREAD_unlock(DAT_001de17c);
+  return;
+}

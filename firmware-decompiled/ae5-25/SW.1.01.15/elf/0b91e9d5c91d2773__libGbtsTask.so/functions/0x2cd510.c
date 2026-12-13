@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 CsrBtGattDiscoverServicesReq_struct、CsrSchedMessagePut 的调用。
+// 名称：CsrBtRsccAppStartReadUuid
+// 地址：0x2cd510
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtRsccAppStartReadUuid(int param_1,undefined4 param_2)
+
+{
+  undefined3 uVar1;
+  undefined4 uVar2;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 local_28;
+  undefined4 uStack_24;
+  undefined1 uStack_20;
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  memset((void *)((int)&uStack_30 + 1),0,0x10);
+  uVar1 = CONCAT21(uStack_30._2_2_,(char)param_2);
+  uStack_30._0_3_ = CONCAT12((char)((uint)param_2 >> 8),(short)uVar1 << 8);
+  uStack_30 = CONCAT31(uStack_30._1_3_,2);
+  uVar2 = CsrBtGattDiscoverServicesReq_struct
+                    (*(undefined4 *)(param_1 + 0x18),*(undefined4 *)(param_1 + 0x38),uStack_30,
+                     uStack_2c,local_28,uStack_24,uStack_20);
+  if (local_1c != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  CsrSchedMessagePut(CSR_BT_GATT_IFACEQUEUE,0x131,uVar2);
+  return;
+}

@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 名称：FUN_0001586c
+// 地址：0x1586c
+// 组件：as_server
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0001586c(int param_1)
+
+{
+  int *piVar1;
+  undefined4 uVar2;
+  int *piVar3;
+  int iVar4;
+
+  pthread_mutex_lock((pthread_mutex_t *)(param_1 + 0xc4));
+  piVar1 = (int *)(param_1 + 0xb8);
+  piVar3 = (int *)*piVar1;
+  if (piVar3 != piVar1) {
+    iVar4 = 0;
+    do {
+      uVar2 = (**(code **)(*(int *)piVar3[2] + 8))();
+      FUN_0003a7c0("<1>[%s %s %s %d] INF: ",&DAT_0003e11c,"src/DrvAlternativeAudioBuddy.cpp",
+                   "dumpCalleeList",0xb5,"%dth %s\n",iVar4,uVar2);
+      piVar3 = (int *)*piVar3;
+      iVar4 = iVar4 + 1;
+    } while (piVar3 != piVar1);
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)(param_1 + 0xc4));
+  return 0;
+}

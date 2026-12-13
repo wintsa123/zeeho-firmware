@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见将 8 写入 iVar1 偏移 0x14 处的操作。
+// 名称：FUN_00018574
+// 地址：0x18574
+// 组件：libcurl.so
+// 反编译器：Ghidra 12.2
+
+int FUN_00018574(void)
+
+{
+  int iVar1;
+
+  iVar1 = (*DAT_00075880)(0x18,1);
+  if (iVar1 != 0) {
+    FUN_000350f0(iVar1 + 4,0);
+    *(undefined4 *)(iVar1 + 0x14) = 8;
+  }
+  return iVar1;
+}

@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：FUN_00091e3a
+// 地址：0x91e3a
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void * FUN_00091e3a(undefined4 param_1,void *param_2,uint param_3)
+
+{
+  void *__src;
+  size_t __n;
+
+  __src = (void *)FUN_00091e18(param_1,0x30);
+  if ((__src != (void *)0x0) && (__n = *(byte *)((int)__src + 1) + 2, __n <= param_3)) {
+    memcpy(param_2,__src,__n);
+    param_2 = (void *)((int)param_2 + *(byte *)((int)__src + 1) + 2);
+  }
+  return param_2;
+}

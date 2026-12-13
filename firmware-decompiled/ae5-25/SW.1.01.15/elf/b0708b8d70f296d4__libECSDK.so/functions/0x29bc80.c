@@ -1,0 +1,13 @@
+// 功能：直接返回，伪代码中未见其他操作。
+// 名称：get_allocator
+// 地址：0x29bc80
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wstring::get_allocator() const */
+
+void std::wstring::get_allocator(void)
+
+{
+  return;
+}

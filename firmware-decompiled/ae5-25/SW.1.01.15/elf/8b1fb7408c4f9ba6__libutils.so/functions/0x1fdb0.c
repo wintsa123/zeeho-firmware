@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 String8::String8、String8Printer::String8Printer 的调用。
+// 名称：toString
+// 地址：0x1fdb0
+// 组件：libutils.so
+// 反编译器：Ghidra 12.2
+
+/* android::CallStack::toString(char const*) const */
+
+char * android::CallStack::toString(char *param_1)
+
+{
+  CallStack *in_r1;
+  char *in_r2;
+  undefined **local_24 [3];
+
+  String8::String8((String8 *)param_1);
+  String8Printer::String8Printer((String8Printer *)local_24,(String8 *)param_1,in_r2);
+  print(in_r1,(Printer *)local_24);
+  local_24[0] = &PTR_printLine_00032a90;
+  Printer::~Printer((Printer *)local_24);
+  return param_1;
+}

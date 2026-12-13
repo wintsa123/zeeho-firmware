@@ -1,0 +1,52 @@
+// 功能：功能未能确认；可见对 png_chunk_error、png_set_tIME 的调用。
+// 名称：FUN_00020d60
+// 地址：0x20d60
+// 组件：libpng16.so.16.2.0
+// 反编译器：Ghidra 12.2
+
+void FUN_00020d60(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  char *pcVar2;
+  uint uVar3;
+  undefined1 local_20 [2];
+  undefined2 local_1e;
+  undefined2 local_1c;
+  undefined1 local_1a;
+  undefined1 local_18 [2];
+  undefined2 local_16;
+  undefined2 local_14;
+  undefined1 local_12;
+
+  uVar3 = *(uint *)(param_1 + 0x1bc);
+  if (-1 < (int)(uVar3 << 0x1f)) {
+                    /* WARNING: Subroutine does not return */
+    png_chunk_error(param_1,"missing IHDR");
+  }
+  if ((param_2 == 0) || (-1 < *(int *)(param_2 + 8) << 0x16)) {
+    if ((int)(uVar3 << 0x1d) < 0) {
+      *(uint *)(param_1 + 0x1bc) = uVar3 | 8;
+    }
+    if (param_3 == 7) {
+      FUN_0001f890(param_1,local_20,7);
+      iVar1 = FUN_0001f9ce(param_1,0);
+      if (iVar1 == 0) {
+        local_16 = local_1e;
+        local_12 = local_1a;
+        local_14 = local_1c;
+        png_set_tIME(param_1,param_2,local_18);
+        return;
+      }
+      return;
+    }
+    FUN_0001f9ce(param_1);
+    pcVar2 = "invalid";
+  }
+  else {
+    FUN_0001f9ce();
+    pcVar2 = "duplicate";
+  }
+  png_chunk_benign_error(param_1,pcVar2);
+  return;
+}

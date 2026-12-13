@@ -1,0 +1,16 @@
+// 功能：直接返回，伪代码中未见其他操作。
+// 名称：__do_alloc_on_swap<std::allocator<std::__cxx11::string>>
+// 地址：0xce350
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* void std::__do_alloc_on_swap<std::allocator<std::__cxx11::string >
+   >(std::allocator<std::__cxx11::string >&, std::allocator<std::__cxx11::string >&,
+   std::integral_constant<bool, false>) */
+
+void std::__do_alloc_on_swap<std::allocator<std::__cxx11::string>>(void)
+
+{
+  return;
+}

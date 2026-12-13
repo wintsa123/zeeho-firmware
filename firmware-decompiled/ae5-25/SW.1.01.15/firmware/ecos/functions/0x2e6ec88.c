@@ -1,0 +1,17 @@
+// 功能：功能未能确认；调用 FUN_ram_02e6eba4。
+// 名称：FUN_ram_02e6ec88
+// 地址：0x2e6ec88
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02e6ec88(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 local_18;
+  undefined4 local_14;
+
+  local_18 = param_2;
+  local_14 = param_3;
+  FUN_ram_02e6eba4(param_1,&local_18,1,1);
+  return;
+}

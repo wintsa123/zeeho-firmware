@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：FUN_0003cb6c
+// 地址：0x3cb6c
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_0003cb6c(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,undefined4 param_5
+            )
+
+{
+  undefined4 uVar1;
+
+  uVar1 = (**(code **)(*(int *)(param_4 + 8) + 4))(param_1,param_2,param_3,param_4,param_5);
+  return uVar1;
+}

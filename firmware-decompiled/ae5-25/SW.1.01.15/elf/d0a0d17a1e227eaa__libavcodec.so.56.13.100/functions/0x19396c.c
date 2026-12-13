@@ -1,0 +1,75 @@
+// 功能：功能未能确认；函数体调用了 FUN_00173588、FUN_001739f0。
+// 名称：FUN_0019396c
+// 地址：0x19396c
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_0019396c(int *param_1,int param_2,int param_3)
+
+{
+  uint local_178;
+  uint local_174;
+  uint local_170;
+  uint local_16c;
+  uint local_168;
+  uint local_164;
+  uint local_160;
+  uint local_15c;
+  uint local_158;
+  uint local_154;
+  uint local_150;
+  uint local_14c;
+  uint local_148;
+  uint local_144;
+  uint local_140;
+  uint local_13c;
+  uint local_138;
+  uint local_134;
+  uint local_130;
+  uint local_12c;
+  uint local_128;
+  uint local_124;
+  uint local_120;
+  uint local_11c;
+  uint local_118;
+  uint local_114;
+  uint local_110;
+  uint local_10c;
+  uint local_108;
+  uint local_104;
+  uint local_100;
+  uint uStack_fc;
+  undefined1 auStack_f8 [212];
+
+  FUN_00173588(&local_178,param_2 + param_3,8,param_3);
+  FUN_001739f0(&local_138,auStack_f8,param_2,8,8,param_3);
+  *param_1 = (local_138 | local_178) - ((local_138 ^ local_178) >> 1 & 0x7f7f7f7f);
+  param_1[1] = (local_134 | local_174) - ((local_134 ^ local_174) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3) =
+       (local_130 | local_170) - ((local_130 ^ local_170) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 + 4) =
+       (local_16c | local_12c) - ((local_16c ^ local_12c) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 * 2) =
+       (local_168 | local_128) - ((local_168 ^ local_128) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 * 2 + 4) =
+       (local_164 | local_124) - ((local_164 ^ local_124) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 * 3) =
+       (local_160 | local_120) - ((local_160 ^ local_120) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 * 3 + 4) =
+       (local_15c | local_11c) - ((local_15c ^ local_11c) >> 1 & 0x7f7f7f7f);
+  param_1[param_3] = (local_158 | local_118) - ((local_158 ^ local_118) >> 1 & 0x7f7f7f7f);
+  param_1[param_3 + 1] = (local_154 | local_114) - ((local_154 ^ local_114) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 * 5) =
+       (local_150 | local_110) - ((local_150 ^ local_110) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 * 5 + 4) =
+       (local_14c | local_10c) - ((local_14c ^ local_10c) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 * 6) =
+       (local_148 | local_108) - ((local_148 ^ local_108) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 * 6 + 4) =
+       (local_144 | local_104) - ((local_144 ^ local_104) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 * 7) =
+       (local_140 | local_100) - ((local_140 ^ local_100) >> 1 & 0x7f7f7f7f);
+  *(uint *)((int)param_1 + param_3 * 7 + 4) =
+       (uStack_fc | local_13c) - ((local_13c ^ uStack_fc) >> 1 & 0x7f7f7f7f);
+  return;
+}

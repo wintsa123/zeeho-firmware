@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 printk 的调用。
+// 名称：phydm_nhm_cal_nhm_env
+// 地址：0xe279c
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+char phydm_nhm_cal_nhm_env(int param_1)
+
+{
+  char *pcVar1;
+  uint uVar2;
+  uint uVar3;
+  char cVar4;
+
+  cVar4 = *(char *)(param_1 + 0x6160);
+  pcVar1 = (char *)(param_1 + 0x613e);
+  uVar2 = 0;
+  do {
+    uVar3 = uVar2 & 0xff;
+    pcVar1 = pcVar1 + 1;
+    if (*pcVar1 != '\0') break;
+    uVar2 = uVar2 + 1;
+    uVar3 = 0;
+  } while (uVar2 != 0xc);
+  uVar2 = uVar3;
+  do {
+    if (((int)uVar2 < 0xc) && (*(byte *)(param_1 + 0x614b + uVar2) < 0x3d)) {
+      cVar4 = cVar4 - *(char *)(param_1 + 0x613f + uVar2);
+    }
+    uVar2 = uVar2 + 1;
+  } while (uVar2 != uVar3 + 4);
+  if (0x3c < *(byte *)(param_1 + 0x614b)) {
+    cVar4 = cVar4 - *(char *)(param_1 + 0x613f);
+  }
+  if (((*(uint *)(param_1 + 0x28) & 0x8000) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [PHYDM] cal nhm_env: first_idx=%d, nhm_env=%d\n",&_LC3,&_LC3,uVar3,cVar4);
+  }
+  return cVar4;
+}

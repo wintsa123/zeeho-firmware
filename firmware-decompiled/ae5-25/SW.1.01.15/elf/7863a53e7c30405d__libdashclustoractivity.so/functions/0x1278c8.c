@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 SUB41、QMessageLogger::debug 的调用。
+// 名称：slot_setItem1_updata
+// 地址：0x1278c8
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+/* CurrentDataInfo::slot_setItem1_updata(_tStrInfo_SetIt1) */
+
+void __thiscall CurrentDataInfo::slot_setItem1_updata(CurrentDataInfo *this,undefined4 param_2)
+
+{
+  QDebug *pQVar1;
+  CurrentDataInfo CStack_31;
+  QDebug aQStack_28 [4];
+  undefined4 local_24;
+  undefined4 uStack_20;
+  char *local_1c;
+  char *local_18;
+  char *local_14;
+
+  CStack_31 = SUB41((uint)param_2 >> 0x18,0);
+  if (this[0xac] != CStack_31) {
+    this[0xac] = CStack_31;
+    local_24 = 1;
+    uStack_20 = 0xf0;
+    local_1c = "../Menu/ZeehoSet/CurrentDataInfo.cpp";
+    local_18 = "void CurrentDataInfo::slot_setItem1_updata(_tStrInfo_SetIt1)";
+    local_14 = "default";
+    QMessageLogger::debug();
+    pQVar1 = (QDebug *)
+             QDebug::operator<<(aQStack_28,
+                                "[LOG]:[MENU]:[LIULE]:*******************************************************"
+                               );
+    pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"CurrentDataInfo");
+    pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"unit_metric=");
+    pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,(uint)(byte)this[0xac]);
+    pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"slot_setItem1_updata");
+    QDebug::operator<<(pQVar1,0xf0);
+    QDebug::~QDebug(aQStack_28);
+    QWidget::update();
+  }
+  return;
+}

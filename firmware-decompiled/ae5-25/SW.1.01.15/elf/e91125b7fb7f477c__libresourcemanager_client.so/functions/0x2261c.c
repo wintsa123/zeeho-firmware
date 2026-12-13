@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。
+// 名称：disassociate
+// 地址：0x2261c
+// 组件：libresourcemanager_client.so
+// 反编译器：Ghidra 12.2
+
+/* resourcemanager::CResourceManager::disassociate(std::shared_ptr<resourcemanager::ResourceHolder>&)
+    */
+
+bool __thiscall
+resourcemanager::CResourceManager::disassociate(CResourceManager *this,shared_ptr *param_1)
+
+{
+  int iVar1;
+  Mutex *local_98;
+  undefined4 local_94;
+  undefined4 local_90;
+  AutoTrace aAStack_8c [12];
+  Parcel aPStack_80 [48];
+  Parcel aPStack_50 [52];
+
+  AutoTrace::AutoTrace(aAStack_8c,"CResourceManager","disassociate",true);
+  local_98 = (Mutex *)(this + 0x10);
+  android::Mutex::lock(local_98);
+  android::Parcel::Parcel(aPStack_80);
+  android::Parcel::Parcel(aPStack_50);
+  android::Parcel::writeInt32((int)aPStack_80);
+  android::Parcel::writeInt32((int)aPStack_80);
+  iVar1 = *(int *)param_1;
+  if (iVar1 != 0) {
+    iVar1 = iVar1 + -0x10;
+  }
+  local_94 = *(undefined4 *)(iVar1 + 4);
+  local_90 = *(undefined4 *)(iVar1 + 8);
+  android::Parcel::writeInt32((int)aPStack_80);
+  android::Parcel::writeInt32((int)aPStack_80);
+  (**(code **)(**(int **)(this + 0xc) + 8))(*(int **)(this + 0xc),aPStack_80,aPStack_50);
+  iVar1 = android::Parcel::readInt32();
+  if (iVar1 != 0) {
+    RMTLogInfo("CResourceManager","disassociate fail");
+  }
+  else {
+    removeResourceHolder(this,(MetaData *)&local_94);
+  }
+  android::Parcel::~Parcel(aPStack_50);
+  android::Parcel::~Parcel(aPStack_80);
+  android::Mutex::Autolock::~Autolock((Autolock *)&local_98);
+  AutoTrace::~AutoTrace(aAStack_8c);
+  return iVar1 == 0;
+}

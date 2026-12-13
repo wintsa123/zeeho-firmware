@@ -1,0 +1,21 @@
+// 功能：功能未能确认；通过 param_1 + 0xc 处的函数指针间接调用。
+// 名称：FUN_0001f858
+// 地址：0x1f858
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+void FUN_0001f858(int param_1)
+
+{
+  int iVar1;
+
+  iVar1 = FUN_00031e08();
+  if (iVar1 != 1) {
+    return;
+  }
+  if (*(code **)(param_1 + 0xc) != (code *)0x0) {
+    (**(code **)(param_1 + 0xc))(*(undefined4 *)(param_1 + 8));
+  }
+  FUN_000305a8(param_1);
+  return;
+}

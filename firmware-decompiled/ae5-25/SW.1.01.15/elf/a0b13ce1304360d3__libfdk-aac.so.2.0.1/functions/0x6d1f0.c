@@ -1,0 +1,20 @@
+// 功能：功能未能确认；检查条件 param_2 < 2。
+// 名称：FUN_0006d1f0
+// 地址：0x6d1f0
+// 组件：libfdk-aac.so.2.0.1
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0006d1f0(uint *param_1,uint param_2)
+
+{
+  undefined4 uVar1;
+
+  if (param_2 < 2) {
+    *param_1 = param_2;
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 0x800002;
+  }
+  return uVar1;
+}

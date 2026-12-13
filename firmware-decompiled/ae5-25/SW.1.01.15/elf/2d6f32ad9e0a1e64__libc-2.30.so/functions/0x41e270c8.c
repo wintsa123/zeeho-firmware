@@ -1,0 +1,36 @@
+// 功能：功能未能确认。
+// 名称：xdr_bool
+// 地址：0x41e270c8
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+bool_t xdr_bool(XDR *__xdrs,bool_t *__bp)
+
+{
+  bool_t bVar1;
+  bool_t bVar2;
+  xdr_op xVar3;
+  uint local_14 [2];
+
+  xVar3 = __xdrs->x_op;
+  if (xVar3 == XDR_DECODE) {
+    bVar2 = (*__xdrs->x_ops->x_getlong)(__xdrs,(long *)local_14);
+    bVar1 = 0;
+    if (bVar2 != 0) {
+      *__bp = (uint)(local_14[0] != 0);
+      return 1;
+    }
+  }
+  else if (xVar3 == XDR_FREE) {
+    bVar1 = 1;
+  }
+  else {
+    if (xVar3 == XDR_ENCODE) {
+      local_14[0] = (uint)(*__bp != 0);
+      bVar1 = (*__xdrs->x_ops->x_putlong)(__xdrs,(long *)local_14);
+      return bVar1;
+    }
+    bVar1 = 0;
+  }
+  return bVar1;
+}

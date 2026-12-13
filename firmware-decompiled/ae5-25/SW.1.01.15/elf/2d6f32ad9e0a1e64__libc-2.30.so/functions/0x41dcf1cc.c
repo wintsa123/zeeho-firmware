@@ -1,0 +1,24 @@
+// 功能：功能未能确认。
+// 名称：__strpbrk_c2
+// 地址：0x41dcf1cc
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+byte * __strpbrk_c2(byte *param_1,uint param_2,uint param_3)
+
+{
+  byte bVar1;
+  uint uVar2;
+
+  bVar1 = *param_1;
+  while( true ) {
+    uVar2 = (uint)bVar1;
+    if (uVar2 == 0) {
+      return (byte *)0x0;
+    }
+    if (uVar2 == param_2 || uVar2 == param_3) break;
+    param_1 = param_1 + 1;
+    bVar1 = *param_1;
+  }
+  return param_1;
+}

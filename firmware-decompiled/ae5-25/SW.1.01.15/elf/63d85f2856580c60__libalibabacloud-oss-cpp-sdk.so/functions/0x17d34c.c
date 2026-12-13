@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 AlibabaCloud::OSS::OssError::OssError、AlibabaCloud::OSS::GetObjectResult::GetObjectResult 的调用。
+// 名称：FUN_0017d34c
+// 地址：0x17d34c
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined1 * FUN_0017d34c(undefined1 *param_1,undefined1 *param_2)
+
+{
+  type *ptVar1;
+  type *ptVar2;
+
+  *param_1 = *param_2;
+  ptVar1 = std::move<AlibabaCloud::OSS::OssError&>((OssError *)(param_2 + 4));
+  AlibabaCloud::OSS::OssError::OssError((OssError *)(param_1 + 4),(OssError *)ptVar1);
+  ptVar2 = std::move<AlibabaCloud::OSS::GetObjectResult&>((GetObjectResult *)(param_2 + 100));
+  AlibabaCloud::OSS::GetObjectResult::GetObjectResult
+            ((GetObjectResult *)(param_1 + 100),(GetObjectResult *)ptVar2);
+  return param_1;
+}

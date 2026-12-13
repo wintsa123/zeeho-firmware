@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见查找字符串中的字符、计算字符串长度的操作。
+// 名称：FUN_0005be98
+// 地址：0x5be98
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0005be98(int param_1,char *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  char *pcVar2;
+  size_t sVar3;
+  void *__dest;
+  uint uVar4;
+  byte *pbVar5;
+
+  if (param_2 == (char *)0x0) {
+LAB_0005bea0:
+    uVar1 = 0;
+  }
+  else {
+    pcVar2 = strchr(param_2,0x3b);
+    if (pcVar2 == (char *)0x0) {
+      sVar3 = strlen(param_2);
+      pcVar2 = param_2 + sVar3;
+    }
+    sVar3 = (int)pcVar2 - (int)param_2;
+    __dest = malloc(sVar3 + 1);
+    *(void **)(param_1 + 0x20) = __dest;
+    if (__dest != (void *)0x0) {
+      memcpy(__dest,param_2,sVar3);
+      *(undefined1 *)((int)__dest + sVar3) = 0;
+      FUN_000337a0(2,"DPP: URI(information): %s",__dest,0,param_4);
+      pbVar5 = (byte *)(*(int *)(param_1 + 0x20) + -1);
+      do {
+        pbVar5 = pbVar5 + 1;
+        uVar4 = (uint)*pbVar5;
+        if (uVar4 == 0) goto LAB_0005bea0;
+      } while ((uVar4 - 0x20 < 0x5f) && (uVar4 != 0x3b));
+      FUN_000337a0(2,"DPP: Invalid URI information payload");
+    }
+    uVar1 = 0xffffffff;
+  }
+  return uVar1;
+}

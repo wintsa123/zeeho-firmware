@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 rtw_dev_get_feature_set、__cfg80211_alloc_reply_skb 的调用。
+// 名称：rtw_cfgvendor_get_feature_set
+// 地址：0x827d2
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+int rtw_cfgvendor_get_feature_set(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 local_14;
+
+  uVar2 = *(undefined4 *)(param_2 + 0x10);
+  local_14 = rtw_dev_get_feature_set(uVar2);
+  iVar1 = __cfg80211_alloc_reply_skb(param_1,0x67,0xc5,4);
+  if (iVar1 == 0) {
+    if (rtw_drv_log_level < 2) {
+      return -0xc;
+    }
+    printk("%s%sRTW: ERROR %s(%s) skb alloc failed",&_LC0,&_LC0,"rtw_cfgvendor_send_cmd_reply",uVar2
+          );
+    iVar1 = -0xc;
+  }
+  else {
+    nla_put_nohdr(iVar1,4,&local_14);
+    iVar1 = cfg80211_vendor_cmd_reply(iVar1);
+    if (iVar1 == 0) {
+      return 0;
+    }
+  }
+  if (1 < rtw_drv_log_level) {
+    printk("%s%sRTW: ERROR %s(%s) Vendor Command reply failed ret:%d\n",&_LC0,&_LC0,
+           "rtw_cfgvendor_get_feature_set",*(undefined4 *)(param_2 + 0x10),iVar1);
+  }
+  return iVar1;
+}

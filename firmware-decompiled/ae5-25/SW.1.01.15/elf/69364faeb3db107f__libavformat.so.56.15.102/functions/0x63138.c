@@ -1,0 +1,47 @@
+// 功能：功能未能确认；检查条件 param_2 < 4。
+// 名称：FUN_00063138
+// 地址：0x63138
+// 组件：libavformat.so.56.15.102
+// 反编译器：Ghidra 12.2
+
+longlong FUN_00063138(int param_1,int param_2)
+
+{
+  char *pcVar1;
+  uint extraout_r1;
+  char *pcVar2;
+  char *pcVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int aiStack_348 [204];
+
+  memset(aiStack_348,0,0x2f0);
+  if (param_2 < 4) {
+    return (ulonglong)extraout_r1 << 0x20;
+  }
+  iVar6 = 0;
+  pcVar2 = (char *)(param_2 + -4 + param_1);
+  iVar7 = 0;
+  pcVar3 = (char *)(param_1 + -1);
+  do {
+    while( true ) {
+      pcVar1 = pcVar3 + 1;
+      if (((*pcVar1 != 'G') || (pcVar3[2] < '\0')) || (pcVar3[4] == 'G')) break;
+      iVar7 = iVar7 + 1;
+      iVar5 = aiStack_348[(uint)(pcVar3 + (1 - param_1)) % 0xbc] + 1;
+      aiStack_348[(uint)(pcVar3 + (1 - param_1)) % 0xbc] = iVar5;
+      if (iVar6 < iVar5) {
+        iVar6 = iVar5;
+      }
+      pcVar3 = pcVar1;
+      if (pcVar2 == pcVar1) goto LAB_000631b2;
+    }
+    pcVar3 = pcVar1;
+  } while (pcVar2 != pcVar1);
+LAB_000631b2:
+  uVar4 = iVar6 * -10 + iVar7;
+  uVar4 = uVar4 & ~((int)uVar4 >> 0x1f);
+  return CONCAT44(uVar4 * 0x66666667,iVar6 - (int)uVar4 / 10);
+}

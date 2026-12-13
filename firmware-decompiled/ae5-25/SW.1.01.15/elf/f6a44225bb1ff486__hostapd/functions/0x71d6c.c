@@ -1,0 +1,61 @@
+// 功能：功能未能确认；可见对 X509_get_subject_name、X509_NAME_oneline 的调用。
+// 名称：FUN_00071d6c
+// 地址：0x71d6c
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_00071d6c(undefined4 param_1,X509 *param_2)
+
+{
+  X509_NAME *a;
+  ASN1_INTEGER *x;
+  undefined4 uVar1;
+  int iVar2;
+  EVP_PKEY *pkey;
+  char *pcVar3;
+  undefined1 local_198 [128];
+  char acStack_118 [256];
+
+  a = X509_get_subject_name(param_2);
+  X509_NAME_oneline(a,acStack_118,0x100);
+  x = X509_get_serialNumber(param_2);
+  if (x == (ASN1_INTEGER *)0x0) {
+    local_198[0] = 0;
+  }
+  else {
+    uVar1 = ASN1_STRING_get0_data();
+    iVar2 = ASN1_STRING_length(x);
+    FUN_00032de6(local_198,0x80,uVar1,iVar2);
+  }
+  pkey = X509_get_pubkey(param_2);
+  if (pkey == (EVP_PKEY *)0x0) {
+    pcVar3 = "NULL";
+  }
+  else {
+    iVar2 = EVP_PKEY_id(pkey);
+    iVar2 = EVP_PKEY_type(iVar2);
+    if (iVar2 == 0x74) {
+      pcVar3 = "DSA";
+    }
+    else if (iVar2 < 0x75) {
+      if (iVar2 == 6) {
+        pcVar3 = "RSA";
+      }
+      else if (iVar2 == 0x1c) {
+        pcVar3 = "DH";
+      }
+      else {
+        pcVar3 = "?";
+      }
+    }
+    else if (iVar2 == 0x198) {
+      pcVar3 = "EC";
+    }
+    else {
+      pcVar3 = "?";
+    }
+  }
+  FUN_000337a0(2,"%d: %s (%s) %s",param_1,acStack_118,pcVar3,local_198);
+  EVP_PKEY_free(pkey);
+  return;
+}

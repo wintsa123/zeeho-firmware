@@ -1,0 +1,55 @@
+// 功能：功能未能确认；可见对 getpid、__xstat64 的调用。
+// 名称：FUN_000397fc
+// 地址：0x397fc
+// 组件：libmount.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+int FUN_000397fc(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  FILE *param0;
+  int iVar2;
+  __pid_t param2;
+  bool bVar3;
+  stat64 sStack_80;
+
+  param0 = stderr;
+  if (param_1 == 0) {
+    return -0x16;
+  }
+  iVar2 = param_1;
+  if (DAT_00058af4 << 0x1c < 0) {
+    param2 = getpid();
+    fprintf(param0,"%d: %s: %8s: ",param2,"loopdev","ITER");
+    iVar2 = FUN_00038f9c((undefined4 *)(param_1 + 400),"initialize");
+  }
+  uVar1 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  *(undefined4 *)(param_1 + 400) = 0;
+  *(undefined4 *)(param_1 + 0x194) = uVar1;
+  *(undefined4 *)(param_1 + 0x198) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  *(undefined4 *)(param_1 + 0x19c) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  *(undefined4 *)(param_1 + 0x1a0) = 0;
+  *(undefined4 *)(param_1 + 0x1a4) = uVar1;
+  *(undefined4 *)(param_1 + 0x1a8) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  *(undefined4 *)(param_1 + 0x1ac) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  *(undefined4 *)(param_1 + 0x1ac) = 0;
+  *(undefined4 *)(param_1 + 0x1b0) = uVar1;
+  bVar3 = (int)((uint)*(byte *)(param_1 + 0x9c) << 0x1e) < 0;
+  *(undefined4 *)(param_1 + 0x1b0) = param_2;
+  *(undefined4 *)(param_1 + 0x198) = 0xffffffff;
+  if (bVar3) {
+    iVar2 = 0;
+  }
+  *(byte *)(param_1 + 0x1ac) = *(byte *)(param_1 + 0x1ac) | 2;
+  if (!bVar3) {
+    if (((-1 < *(int *)(param_1 + 0x98) << 0x18) &&
+        (iVar2 = __xstat64(3,"/dev/loop",&sStack_80), iVar2 == 0)) &&
+       ((sStack_80.st_mode & 0xf000) == 0x4000)) {
+      *(uint *)(param_1 + 0x98) = *(uint *)(param_1 + 0x98) | 0x80;
+    }
+    iVar2 = 0;
+    *(byte *)(param_1 + 0x9c) = *(byte *)(param_1 + 0x9c) | 2;
+  }
+  return iVar2;
+}

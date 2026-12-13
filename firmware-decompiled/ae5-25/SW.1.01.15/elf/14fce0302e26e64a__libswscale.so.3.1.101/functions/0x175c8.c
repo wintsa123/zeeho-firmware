@@ -1,0 +1,48 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_000175c8
+// 地址：0x175c8
+// 组件：libswscale.so.3.1.101
+// 反编译器：Ghidra 12.2
+
+void FUN_000175c8(undefined2 *param_1,int param_2,undefined4 param_3,byte *param_4,
+                 undefined4 param_5,int param_6,int param_7)
+
+{
+  byte bVar1;
+  byte bVar2;
+  byte bVar3;
+  undefined2 *puVar4;
+  undefined2 *puVar5;
+  undefined2 *puVar6;
+  int iVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+
+  iVar7 = *(int *)(param_7 + 0xc);
+  iVar8 = *(int *)(param_7 + 0x10);
+  iVar11 = *(int *)(param_7 + 0x14);
+  iVar12 = *(int *)(param_7 + 0x18);
+  iVar9 = *(int *)(param_7 + 0x1c);
+  iVar10 = *(int *)(param_7 + 0x20);
+  if (0 < param_6) {
+    puVar6 = (undefined2 *)(param_2 + -2);
+    puVar4 = param_1;
+    do {
+      bVar1 = param_4[1];
+      bVar2 = param_4[2];
+      bVar3 = *param_4;
+      puVar5 = puVar4 + 1;
+      *puVar4 = (short)((int)((uint)bVar3 * iVar11 + (uint)bVar2 * iVar7 + (uint)bVar1 * iVar8 +
+                             0x400100) >> 9);
+      puVar6 = puVar6 + 1;
+      *puVar6 = (short)((int)((uint)bVar3 * iVar10 + (uint)bVar2 * iVar12 + (uint)bVar1 * iVar9 +
+                             0x400100) >> 9);
+      puVar4 = puVar5;
+      param_4 = param_4 + 3;
+    } while (param_1 + param_6 != puVar5);
+  }
+  return;
+}

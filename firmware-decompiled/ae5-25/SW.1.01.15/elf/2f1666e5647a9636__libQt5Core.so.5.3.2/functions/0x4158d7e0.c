@@ -1,0 +1,30 @@
+// 功能：功能未能确认；函数体调用了 FUN_4158d7e0、FUN_4158d080。
+// 名称：FUN_4158d7e0
+// 地址：0x4158d7e0
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_4158d7e0(int param_1,int param_2,undefined4 param_3,int param_4,undefined4 param_5,
+                 undefined4 param_6,undefined4 param_7,undefined4 param_8,undefined4 param_9,
+                 undefined4 param_10,undefined4 param_11)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = ((param_2 - param_1 >> 2) + 1) / 2;
+  iVar2 = param_1 + iVar1 * 4;
+  if (param_4 < iVar1) {
+    FUN_4158d7e0(param_1,iVar2,param_3,param_4,param_5,param_6,param_7,param_8,param_9,param_10,
+                 param_11);
+    FUN_4158d7e0(iVar2,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9,param_10,
+                 param_11);
+  }
+  else {
+    FUN_4158d080(param_1,iVar2,param_3,param_5,param_6,param_7,param_8,param_9,param_10,param_11);
+    FUN_4158d080(iVar2,param_2,param_3,param_5,param_6,param_7,param_8,param_9,param_10,param_11);
+  }
+  FUN_4158d5ba(param_1,iVar2,param_2,(iVar1 << 2) >> 2,param_2 - iVar2 >> 2,param_3,param_4,param_5,
+               param_6,param_7,param_8,param_9,param_10,param_11);
+  return;
+}

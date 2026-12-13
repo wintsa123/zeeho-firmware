@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：decimal_point
+// 地址：0x2722ec
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::numpunct<wchar_t>::decimal_point() const */
+
+undefined4 __thiscall std::numpunct<wchar_t>::decimal_point(numpunct<wchar_t> *this)
+
+{
+  undefined4 uVar1;
+
+  if (*(code **)(*(int *)this + 8) == do_decimal_point) {
+    return *(undefined4 *)(*(int *)(this + 8) + 0x24);
+  }
+                    /* WARNING: Could not recover jumptable at 0x0027230e. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar1 = (**(code **)(*(int *)this + 8))();
+  return uVar1;
+}

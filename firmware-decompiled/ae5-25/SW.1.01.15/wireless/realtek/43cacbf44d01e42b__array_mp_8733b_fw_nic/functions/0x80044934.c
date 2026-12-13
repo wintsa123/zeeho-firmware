@@ -1,0 +1,99 @@
+// 功能：功能未能确认；遇到未实现或无法解码的指令，控制流截断。
+// 名称：FUN_80044934
+// 地址：0x80044934
+// 组件：array_mp_8733b_fw_nic
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_80044934(uint param_1)
+
+{
+  ushort uVar1;
+  int iVar2;
+  uint uVar3;
+  undefined *puVar4;
+  uint uVar5;
+  undefined4 local_28;
+  undefined4 local_24;
+  undefined2 local_20;
+  uint local_18;
+
+  local_28 = DAT_80200e7c;
+  local_24 = DAT_80200e80;
+  local_20 = DAT_80200e84;
+  param_1 = param_1 & 0xff;
+  uVar5 = (uint)DAT_80200488 ^ 1;
+  (*DAT_80200488)(DAT_802051d4);
+  if ((uVar5 != 0) || ((DAT_802051b7 & 0x7f) == 0)) goto LAB_80044bcc;
+  _DAT_80206de8 = DAT_80200590;
+  (*DAT_80200590)(param_1,0);
+  if (*DAT_80201800 == -1) {
+    _DAT_80206e36 = 0xc00;
+  }
+  else {
+    _DAT_80206e36 = *DAT_80201800 * 8 + 0xe0;
+  }
+  if ((DAT_802051b8 & 0xf) == 1) {
+    uVar1 = *(ushort *)((int)&local_28 + param_1 * 2);
+    if (((uVar1 & 0xff00) == 0x1000) || ((uVar1 & 0xff00) == 0)) {
+      uVar5 = *(uint *)((uint)*(ushort *)((int)&local_28 + param_1 * 2) + DAT_80201408);
+    }
+    else {
+      uVar5 = *(uint *)((uint)uVar1 + DAT_8020140c);
+    }
+    if (((uVar5 & 0x2000) != 0) &&
+       (DAT_80206d9f = (byte)(uVar5 >> 0x18), (uVar5 >> 0x10 & 0xff) != 0)) {
+      DAT_80206d9e = (byte)(uVar5 >> 0x10);
+    }
+    if (DAT_80206d9f == 0) {
+      DAT_80206d9f = DAT_80206d9e;
+    }
+  }
+  if (DAT_80206e4d != '\0') {
+    DAT_80206e4d = '\0';
+  }
+  DAT_80206da1 = 0;
+  DAT_80206da2 = 0;
+  _DAT_80207024 = _DAT_80207024 + 1;
+  iVar2 = FUN_80044794(5);
+  **(undefined1 **)(iVar2 + 0x17f0) = 0;
+  *DAT_802017f4 = 2;
+  DAT_80206d99 = DAT_80206d99 & 0xed;
+  if (((DAT_802051b6 & 1) == 0) && ((DAT_80206ba8 & 1) == 0)) {
+    FUN_8004463c(param_1);
+  }
+  if ((DAT_80206d94 & 0x40) == 0) {
+LAB_80044bb2:
+    puVar4 = &DAT_80200000;
+  }
+  else {
+    if ((DAT_80206d95 & 0x10) == 0) {
+      if (DAT_80206d9f == DAT_80206d9e) {
+        DAT_80206d95 = DAT_80206d95 | 0x10;
+        FUN_8004af88(param_1);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+        halt_baddata();
+      }
+      goto LAB_80044bb2;
+    }
+    if (((DAT_802051b8 & 0xf) != 1) || (uVar5 = (uint)DAT_80206d9f, DAT_80206d9e == uVar5))
+    goto LAB_80044bb2;
+    local_18 = uVar5;
+    uVar3 = FUN_8004af5c(param_1);
+    if ((uVar3 == uVar5) || ((DAT_80206d94 & 0x20) == 0)) goto LAB_80044bb2;
+    DAT_80206d95 = DAT_80206d95 & 0xef;
+    iVar2 = (*DAT_802001cc)(param_1);
+    iVar2 = (**(code **)(iVar2 + 0x1c0))(param_1);
+    puVar4 = (undefined *)(**(code **)(iVar2 + 0x1c8))(param_1);
+  }
+  puVar4[0x6da5] = 1;
+  puVar4[0x6d94] = puVar4[0x6d94] | 0x20;
+LAB_80044bcc:
+  if (((DAT_802051b6 & 2) == 0) || ((DAT_80206ba8 & 2) == 0)) {
+    DAT_80206d94 = DAT_80206d94 | 0x20;
+  }
+                    /* WARNING: Treating indirect jump as return */
+  return;
+}

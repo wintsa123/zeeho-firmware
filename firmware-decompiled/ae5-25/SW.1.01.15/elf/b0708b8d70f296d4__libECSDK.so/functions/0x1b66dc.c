@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：BIO_find_type
+// 地址：0x1b66dc
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+BIO * BIO_find_type(BIO *b,int bio_type)
+
+{
+  BIO *pBVar1;
+
+  if (b != (BIO *)0x0) {
+    pBVar1 = b;
+    if ((bio_type & 0xffU) == 0) {
+      do {
+        if ((pBVar1->method != (BIO_METHOD *)0x0) && ((bio_type & pBVar1->method->type) != 0)) {
+          return pBVar1;
+        }
+        pBVar1 = pBVar1->next_bio;
+        b = (BIO *)0x0;
+      } while (pBVar1 != (bio_st *)0x0);
+    }
+    else {
+      while ((b->method == (BIO_METHOD *)0x0 || (bio_type != b->method->type))) {
+        b = b->next_bio;
+        if (b == (bio_st *)0x0) {
+          return (BIO *)0x0;
+        }
+      }
+    }
+  }
+  return b;
+}

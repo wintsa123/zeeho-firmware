@@ -1,0 +1,55 @@
+// 功能：功能未能确认；函数体调用了 FUN_000e2be0、FUN_000ed6e4。
+// 名称：FUN_000de1e8
+// 地址：0xde1e8
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_000de1e8(char *param_1)
+
+{
+  uint uVar1;
+  char cVar2;
+  char *pcVar3;
+  char *pcVar4;
+  uint uVar5;
+  bool bVar6;
+
+  if (param_1 == (char *)0x0) {
+    return;
+  }
+  cVar2 = *param_1;
+  pcVar4 = param_1;
+  if (cVar2 == '\0') {
+LAB_000de232:
+    *pcVar4 = '\0';
+    return;
+  }
+  do {
+    if ((cVar2 == '\x1b') && (param_1[1] == '[')) {
+      param_1 = (char *)FUN_000e2be0(param_1,0x6d);
+      pcVar3 = pcVar4;
+      if (*param_1 == '\0') goto LAB_000de232;
+    }
+    else {
+      pcVar3 = pcVar4 + 1;
+      if (pcVar4 != param_1) {
+        *pcVar4 = cVar2;
+      }
+    }
+    cVar2 = param_1[1];
+    param_1 = param_1 + 1;
+    pcVar4 = pcVar3;
+    if (cVar2 == '\0') goto LAB_000de232;
+    uVar5 = (int)param_1 >> 0x1f;
+    uVar1 = (int)pcVar3 >> 0x1f;
+    bVar6 = uVar1 <= uVar5;
+    if (uVar5 == uVar1) {
+      bVar6 = pcVar3 <= param_1;
+    }
+    if (!bVar6) {
+                    /* WARNING: Subroutine does not return */
+      FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_common.cc"
+                   ,0x68,"((s)) >= ((z))",cVar2,param_1,uVar5,pcVar3,uVar1);
+    }
+  } while( true );
+}

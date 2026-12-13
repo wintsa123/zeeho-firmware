@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x40c 处的操作。
+// 名称：FUN_000e8344
+// 地址：0xe8344
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_000e8344(int param_1,undefined4 param_2,uint param_3,int param_4)
+
+{
+  uint uVar1;
+
+  uVar1 = param_3;
+  if (param_4 != 0) {
+    uVar1 = param_3 + 1;
+  }
+  *(uint *)(param_1 + 4) = uVar1;
+  if (0x100 < uVar1) {
+                    /* WARNING: Subroutine does not return */
+    FUN_000ed6e4("/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libsanitizer/sanitizer_common/sanitizer_stacktrace.cc"
+                 ,0x22,"((size)) <= ((kStackTraceMax))",0,uVar1,0,0x100,0);
+  }
+  FUN_000e29fc(param_1 + 0xc,param_2,param_3 << 2);
+  if (param_4 != 0) {
+    *(int *)(param_1 + param_3 * 4 + 0xc) = param_4;
+  }
+  *(undefined4 *)(param_1 + 0x40c) = 0;
+  return;
+}

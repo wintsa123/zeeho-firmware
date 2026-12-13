@@ -1,0 +1,27 @@
+// 功能：功能未能确认；函数体调用了 FUN_0002bd04、FUN_00039d08。
+// 名称：FUN_00025694
+// 地址：0x25694
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_00025694(int param_1,int param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+
+  uVar2 = (*(uint *)(param_2 + 0x20) & 0x1ff) >> 8;
+  if (*(int *)(param_2 + 0x9c) != 0) {
+    iVar1 = FUN_0002bd04();
+    if (iVar1 == 0) {
+      uVar2 = uVar2 | 4;
+    }
+    else {
+      uVar2 = uVar2 | 0xc;
+    }
+  }
+  FUN_00039d08(*(undefined4 *)(param_1 + 0x550),param_2 + 8,uVar2,*(undefined4 *)(param_2 + 0xf4),
+               *(undefined4 *)(param_2 + 0xf8),param_2,*(undefined4 *)(param_2 + 0xb4),
+               *(undefined4 *)(param_2 + 0xb8));
+  return;
+}

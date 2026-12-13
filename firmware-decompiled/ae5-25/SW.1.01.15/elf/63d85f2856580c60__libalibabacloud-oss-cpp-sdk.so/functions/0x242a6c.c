@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 名称：_M_lower_bound
+// 地址：0x242a6c
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Rb_tree<long, std::pair<long const, long>, std::_Select1st<std::pair<long const, long> >,
+   std::less<long>, std::allocator<std::pair<long const, long> >
+   >::_M_lower_bound(std::_Rb_tree_node<std::pair<long const, long> > const*,
+   std::_Rb_tree_node_base const*, long const&) const */
+
+undefined4 __thiscall
+std::
+_Rb_tree<long,std::pair<long_const,long>,std::_Select1st<std::pair<long_const,long>>,std::less<long>,std::allocator<std::pair<long_const,long>>>
+::_M_lower_bound(_Rb_tree<long,std::pair<long_const,long>,std::_Select1st<std::pair<long_const,long>>,std::less<long>,std::allocator<std::pair<long_const,long>>>
+                 *this,_Rb_tree_node *param_1,_Rb_tree_node_base *param_2,long *param_3)
+
+{
+  char cVar1;
+  long *plVar2;
+  _Rb_tree_node_base *local_24;
+  _Rb_tree_node *local_20;
+  undefined4 local_14 [2];
+
+  local_24 = param_2;
+  local_20 = param_1;
+  while (local_20 != (_Rb_tree_node *)0x0) {
+    plVar2 = (long *)_S_key(local_20);
+    cVar1 = less<long>::operator()((less<long> *)this,plVar2,param_3);
+    if (cVar1 == '\x01') {
+      local_20 = (_Rb_tree_node *)_S_right((_Rb_tree_node_base *)local_20);
+    }
+    else {
+      local_24 = (_Rb_tree_node_base *)local_20;
+      local_20 = (_Rb_tree_node *)_S_left((_Rb_tree_node_base *)local_20);
+    }
+  }
+  _Rb_tree_const_iterator<std::pair<long_const,long>>::_Rb_tree_const_iterator
+            ((_Rb_tree_const_iterator<std::pair<long_const,long>> *)local_14,local_24);
+  return local_14[0];
+}

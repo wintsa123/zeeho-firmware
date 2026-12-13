@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 mutex_lock_interruptible、mutex_unlock 的调用。
+// 名称：sitesurvey_set_offch_state
+// 地址：0x39328
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void sitesurvey_set_offch_state(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+
+  iVar1 = *(int *)(param_1 + 0x14);
+  mutex_lock_interruptible(iVar1 + 0xa50);
+  switch(param_2) {
+  case 0:
+  case 6:
+    *(undefined1 *)(iVar1 + 0xa5c) = 0;
+    break;
+  case 1:
+  case 7:
+    *(undefined1 *)(iVar1 + 0xa5c) = 1;
+    break;
+  case 3:
+  case 8:
+    *(undefined1 *)(iVar1 + 0xa5c) = 2;
+    break;
+  case 5:
+  case 0xc:
+    *(undefined1 *)(iVar1 + 0xa5c) = 3;
+  }
+  mutex_unlock(iVar1 + 0xa50);
+  return;
+}

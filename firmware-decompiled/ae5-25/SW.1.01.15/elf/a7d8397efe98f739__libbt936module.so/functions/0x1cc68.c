@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 _Vector_base 的调用。
+// 名称：Delete
+// 地址：0x1cc68
+// 组件：libbt936module.so
+// 反编译器：Ghidra 12.2
+
+/* QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<_Pair_List, std::allocator<_Pair_List> >,
+   true>::Delete(void*) */
+
+void QtMetaTypePrivate::
+     QMetaTypeFunctionHelper<std::vector<_Pair_List,std::allocator<_Pair_List>>,true>::Delete
+               (void *param_1)
+
+{
+  if (param_1 == (void *)0x0) {
+    return;
+  }
+  std::_Vector_base<_Pair_List,std::allocator<_Pair_List>>::~_Vector_base(param_1);
+  operator_delete(param_1);
+  return;
+}

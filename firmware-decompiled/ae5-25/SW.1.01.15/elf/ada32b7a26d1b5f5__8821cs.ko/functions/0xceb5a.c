@@ -1,0 +1,80 @@
+// 功能：功能未能确认；可见对 sscanf、strcmp 的调用。
+// 名称：phydm_show_rx_rate
+// 地址：0xceb5a
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_show_rx_rate(int param_1,int param_2,uint *param_3,int param_4,uint *param_5)
+
+{
+  int iVar1;
+  char *__s;
+  int *piVar2;
+  uint uVar3;
+  uint uVar4;
+  char local_53 [3];
+  int local_50 [11];
+
+  uVar3 = *param_3;
+  uVar4 = *param_5;
+  memset(local_50,0,0x28);
+  local_53[0] = '-';
+  local_53[1] = 'h';
+  local_53[2] = 0;
+  piVar2 = local_50;
+  __s = (char *)(param_2 + 0x10);
+  do {
+    sscanf(__s,"%x",piVar2);
+    __s = __s + 0x10;
+    piVar2 = piVar2 + 1;
+  } while (__s != (char *)(param_2 + 0x60));
+  iVar1 = strcmp((char *)(param_2 + 0x10),local_53);
+  if (iVar1 == 0) {
+    if (uVar3 < uVar4) {
+      iVar1 = snprintf((char *)(param_4 + uVar3),uVar4 - uVar3,
+                       "{1: show Rx rate, 0:reset counter}\n");
+      uVar3 = uVar3 + iVar1;
+    }
+    *param_3 = uVar3;
+    *param_5 = uVar4;
+  }
+  else if (local_50[0] == 0) {
+    phydm_reset_rx_rate_distribution(param_1);
+    *param_3 = uVar3;
+    *param_5 = uVar4;
+  }
+  else {
+    if (uVar3 < uVar4) {
+      iVar1 = snprintf((char *)(param_4 + uVar3),uVar4 - uVar3,"=====Rx SU rate Statistics=====\n");
+      uVar3 = uVar3 + iVar1;
+      if (uVar3 < uVar4) {
+        iVar1 = snprintf((char *)(param_4 + uVar3),uVar4 - uVar3,
+                         "[SU][1SS] {%d, %d, %d, %d | %d, %d, %d, %d | %d, %d}\n",
+                         (uint)*(ushort *)(param_1 + 0x5e0),(uint)*(ushort *)(param_1 + 0x5e2),
+                         (uint)*(ushort *)(param_1 + 0x5e4),(uint)*(ushort *)(param_1 + 0x5e6),
+                         (uint)*(ushort *)(param_1 + 0x5e8),(uint)*(ushort *)(param_1 + 0x5ea),
+                         (uint)*(ushort *)(param_1 + 0x5ec),(uint)*(ushort *)(param_1 + 0x5ee),
+                         (uint)*(ushort *)(param_1 + 0x5f0),(uint)*(ushort *)(param_1 + 0x5f2));
+        uVar3 = uVar3 + iVar1;
+        if (uVar3 < uVar4) {
+          iVar1 = snprintf((char *)(param_4 + uVar3),uVar4 - uVar3,
+                           "=====Rx MU rate Statistics=====\n");
+          uVar3 = uVar3 + iVar1;
+          if (uVar3 < uVar4) {
+            iVar1 = snprintf((char *)(param_4 + uVar3),uVar4 - uVar3,
+                             "[MU][1SS] {%d, %d, %d, %d | %d, %d, %d, %d | %d, %d}\n",
+                             (uint)*(ushort *)(param_1 + 0x56c),(uint)*(ushort *)(param_1 + 0x56e),
+                             (uint)*(ushort *)(param_1 + 0x570),(uint)*(ushort *)(param_1 + 0x572),
+                             (uint)*(ushort *)(param_1 + 0x574),(uint)*(ushort *)(param_1 + 0x576),
+                             (uint)*(ushort *)(param_1 + 0x578),(uint)*(ushort *)(param_1 + 0x57a),
+                             (uint)*(ushort *)(param_1 + 0x57c),(uint)*(ushort *)(param_1 + 0x57e));
+            uVar3 = uVar3 + iVar1;
+          }
+        }
+      }
+    }
+    *param_3 = uVar3;
+    *param_5 = uVar4;
+  }
+  return;
+}

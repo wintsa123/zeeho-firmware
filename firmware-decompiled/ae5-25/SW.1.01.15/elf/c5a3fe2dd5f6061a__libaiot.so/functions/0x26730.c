@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见调用方 mbedtls_ssl_write_record。
+// 名称：FUN_00026730
+// 地址：0x26730
+// 组件：libaiot.so
+// 反编译器：Ghidra 12.2
+
+int FUN_00026730(int param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+
+  uVar1 = (uint)*(ushort *)(param_1 + 0xbc);
+  if ((*(int *)(param_1 + 0x30) != 0) &&
+     (uVar3 = (uint)*(ushort *)(*(int *)(param_1 + 0x30) + 0x9c), uVar3 != 0)) {
+    if (uVar1 == 0) {
+      uVar1 = uVar3;
+    }
+    else if (uVar3 <= uVar1) {
+      uVar1 = uVar3;
+    }
+  }
+  if (0x414b < uVar1 - 1) {
+    uVar1 = 0x414d;
+  }
+  if (uVar1 < *(uint *)(param_1 + 0xb0)) {
+    iVar2 = -0x6c00;
+  }
+  else {
+    iVar2 = uVar1 - *(uint *)(param_1 + 0xb0);
+  }
+  return iVar2;
+}

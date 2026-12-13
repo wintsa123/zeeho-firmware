@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见调用方 mnt_context_do_mount。
+// 名称：FUN_00025510
+// 地址：0x25510
+// 组件：libmount.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+void FUN_00025510(int *param_1)
+
+{
+  void *__ptr;
+  int *piVar1;
+
+  if (param_1 == (int *)0x0) {
+    return;
+  }
+  __ptr = (void *)*param_1;
+  if (__ptr != (void *)0x0) {
+    piVar1 = param_1;
+    do {
+      free(__ptr);
+      piVar1 = piVar1 + 1;
+      __ptr = (void *)*piVar1;
+    } while (__ptr != (void *)0x0);
+  }
+  free(param_1);
+  return;
+}

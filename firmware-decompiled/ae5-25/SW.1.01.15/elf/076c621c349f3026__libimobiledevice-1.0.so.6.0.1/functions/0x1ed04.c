@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 property_list_service_receive_plist、plist_free 的调用。
+// 名称：house_arrest_get_result
+// 地址：0x1ed04
+// 组件：libimobiledevice-1.0.so.6.0.1
+// 反编译器：Ghidra 12.2
+
+int house_arrest_get_result(int *param_1,int *param_2)
+
+{
+  int iVar1;
+
+  if ((param_1 == (int *)0x0) || (*param_1 == 0)) {
+    iVar1 = -1;
+  }
+  else if (param_1[1] == 0) {
+    iVar1 = property_list_service_receive_plist();
+    if (iVar1 + 3U < 4) {
+      if (iVar1 == 0) {
+        return 0;
+      }
+    }
+    else {
+      iVar1 = -0x100;
+    }
+    if (*param_2 != 0) {
+      plist_free();
+      *param_2 = 0;
+    }
+  }
+  else {
+    iVar1 = -4;
+  }
+  return iVar1;
+}

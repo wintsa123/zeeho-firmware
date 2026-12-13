@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 wmemcpy 的调用。
+// 名称：_S_copy_chars
+// 地址：0x29bab8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wstring::_S_copy_chars(wchar_t*, wchar_t const*, wchar_t const*) */
+
+void std::wstring::_S_copy_chars(wchar_t *param_1,wchar_t *param_2,wchar_t *param_3)
+
+{
+  size_t __n;
+
+  __n = (int)param_3 - (int)param_2 >> 2;
+  if (__n == 1) {
+    *param_1 = *param_2;
+    return;
+  }
+  if (__n == 0) {
+    return;
+  }
+  wmemcpy(param_1,param_2,__n);
+  return;
+}

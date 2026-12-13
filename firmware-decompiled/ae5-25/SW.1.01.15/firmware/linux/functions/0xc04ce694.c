@@ -1,0 +1,70 @@
+// 功能：功能未能确认；可见对 __memzero、__print_symbol 的调用。
+// 名称：sysfs_kf_seq_show
+// 地址：0xc04ce694
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+int sysfs_kf_seq_show(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  code *pcVar1;
+  uint uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  uint uVar5;
+  int iVar6;
+  undefined4 *puVar7;
+  int iVar8;
+  int *piVar9;
+
+  piVar9 = (int *)param_1[0x12];
+  iVar3 = *(int *)(*piVar9 + 8);
+  iVar8 = *(int *)(iVar3 + 0x40);
+  iVar6 = *(int *)(iVar8 + 0x14);
+  puVar7 = (undefined4 *)0x0;
+  if (iVar6 != 0) {
+    puVar7 = *(undefined4 **)(iVar6 + 4);
+  }
+  uVar5 = param_1[3];
+  uVar2 = param_1[1];
+  if (uVar2 < uVar5) goto LAB_c04ce70a;
+  if (uVar5 < uVar2) {
+    iVar6 = *param_1 + uVar5;
+  }
+  else {
+    iVar6 = 0;
+  }
+  if (uVar2 - uVar5 < 0x1000) {
+    param_1[3] = uVar2;
+    return 0;
+  }
+  __memzero(iVar6,0x1000,param_3,iVar3,param_4);
+  if ((code *)*puVar7 == (code *)0x0) {
+    uVar4 = 0;
+    if ((int)(uVar2 - uVar5) < 0x1000) {
+      param_1[3] = param_1[1];
+      return 0;
+    }
+LAB_c04ce70c:
+    __print_symbol("fill_read_buffer: %s returned bad count\n",uVar4);
+    iVar3 = 0xfff;
+  }
+  else {
+    iVar3 = (*(code *)*puVar7)(iVar8,*(undefined4 *)(*piVar9 + 0x40),iVar6);
+    if (iVar3 < 0) {
+      return iVar3;
+    }
+    if (0xfff < iVar3) {
+      uVar4 = *puVar7;
+      goto LAB_c04ce70c;
+    }
+  }
+  if ((uint)(iVar3 + param_1[3]) <= (uint)param_1[1]) {
+    param_1[3] = iVar3 + param_1[3];
+    return 0;
+  }
+LAB_c04ce70a:
+                    /* WARNING: Does not return */
+  pcVar1 = (code *)software_udf(2,0xc04ce70a);
+  (*pcVar1)();
+}

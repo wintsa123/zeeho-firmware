@@ -1,0 +1,62 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_0002b72c
+// 地址：0x2b72c
+// 组件：libavutil.so.54.15.100
+// 反编译器：Ghidra 12.2
+
+int FUN_0002b72c(byte *param_1,int param_2,byte *param_3,int param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  byte *pbVar3;
+  byte *pbVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+
+  iVar9 = 8;
+  iVar5 = 0;
+  do {
+    iVar10 = (uint)*param_1 - (uint)*param_3;
+    pbVar3 = param_1 + 2;
+    iVar7 = (uint)param_1[1] - (uint)param_3[1];
+    if (iVar10 < 0) {
+      iVar10 = -iVar10;
+    }
+    if (iVar7 < 0) {
+      iVar7 = -iVar7;
+    }
+    iVar12 = (uint)param_1[3] - (uint)param_3[3];
+    uVar1 = (int)((uint)*pbVar3 - (uint)param_3[2]) >> 0x1f;
+    iVar11 = (uint)param_1[4] - (uint)param_3[4];
+    if (iVar12 < 0) {
+      iVar12 = -iVar12;
+    }
+    if (iVar11 < 0) {
+      iVar11 = -iVar11;
+    }
+    iVar8 = (uint)param_1[5] - (uint)param_3[5];
+    pbVar4 = param_1 + 7;
+    iVar6 = (uint)param_1[6] - (uint)param_3[6];
+    if (iVar8 < 0) {
+      iVar8 = -iVar8;
+    }
+    if (iVar6 < 0) {
+      iVar6 = -iVar6;
+    }
+    iVar9 = iVar9 + -1;
+    uVar2 = (int)((uint)*pbVar4 - (uint)param_3[7]) >> 0x1f;
+    param_1 = param_1 + param_2;
+    iVar5 = (((uint)*pbVar4 - (uint)param_3[7] ^ uVar2) - uVar2) +
+            iVar8 + iVar11 + iVar12 + (((uint)*pbVar3 - (uint)param_3[2] ^ uVar1) - uVar1) +
+                                      iVar5 + iVar10 + iVar7 + iVar6;
+    param_3 = param_3 + param_4;
+  } while (iVar9 != 0);
+  return iVar5;
+}

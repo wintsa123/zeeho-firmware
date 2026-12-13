@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 __errno_location、inet_ntop 的调用。
+// 名称：FUN_00011bc0
+// 地址：0x11bc0
+// 组件：iproxy
+// 反编译器：Ghidra 12.2
+
+char * FUN_00011bc0(ushort *param_1,char *param_2,socklen_t param_3)
+
+{
+  uint __af;
+  char *pcVar1;
+  char *pcVar2;
+  int *piVar3;
+
+  __af = (uint)*param_1;
+  if (__af == 2) {
+    param_1 = param_1 + 2;
+  }
+  else {
+    if (__af != 10) {
+      piVar3 = __errno_location();
+      *piVar3 = 0x61;
+      return (char *)0x0;
+    }
+    param_1 = param_1 + 4;
+  }
+  pcVar1 = inet_ntop(__af,param_1,param_2,param_3);
+  pcVar2 = (char *)0x0;
+  if (pcVar1 != (char *)0x0) {
+    pcVar2 = param_2;
+  }
+  return pcVar2;
+}

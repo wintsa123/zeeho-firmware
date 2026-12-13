@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 AlibabaCloud::OSS::OssError::OssError、AlibabaCloud::OSS::ListPartsResult::ListPartsResult 的调用。
+// 名称：FUN_00196b9c
+// 地址：0x196b9c
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined1 * FUN_00196b9c(undefined1 *param_1,type *param_2)
+
+{
+  ListPartsResult *pLVar1;
+
+  *param_1 = 1;
+  AlibabaCloud::OSS::OssError::OssError((OssError *)(param_1 + 4));
+  pLVar1 = std::forward<AlibabaCloud::OSS::ListPartsResult>(param_2);
+  AlibabaCloud::OSS::ListPartsResult::ListPartsResult((ListPartsResult *)(param_1 + 100),pLVar1);
+  return param_1;
+}

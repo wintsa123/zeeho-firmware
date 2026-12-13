@@ -1,0 +1,66 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、putchar 的调用。
+// 名称：FUN_000336c0
+// 地址：0x336c0
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_000336c0(int param_1,char *param_2,byte *param_3,ulong param_4,int param_5)
+
+{
+  char *__format;
+  ushort **ppuVar1;
+  uint uVar2;
+  byte *pbVar3;
+  uint uVar4;
+  byte *pbVar5;
+  byte *pbVar6;
+
+  if ((param_1 < DAT_000cf808) || (FUN_00033698(), DAT_000d02d8 != 0)) {
+    return;
+  }
+  if (param_5 == 0) {
+    __format = "%s - hexdump_ascii(len=%lu): [REMOVED]\n";
+  }
+  else {
+    if (param_3 != (byte *)0x0) {
+      printf("%s - hexdump_ascii(len=%lu):\n",param_2,param_4);
+      for (; param_4 != 0; param_4 = param_4 - uVar4) {
+        uVar4 = param_4;
+        if (0xf < param_4) {
+          uVar4 = 0x10;
+        }
+        printf("    ");
+        pbVar5 = param_3 + uVar4;
+        pbVar3 = param_3;
+        do {
+          pbVar6 = pbVar3 + 1;
+          printf(" %02x",(uint)*pbVar3);
+          pbVar3 = pbVar6;
+        } while (pbVar5 != pbVar6);
+        for (uVar2 = uVar4; uVar2 != 0x10; uVar2 = uVar2 + 1) {
+          printf("   ");
+        }
+        printf("   ");
+        ppuVar1 = __ctype_b_loc();
+        do {
+          pbVar3 = param_3 + 1;
+          uVar2 = (uint)*param_3;
+          if (-1 < (int)((uint)(*ppuVar1)[uVar2] << 0x11)) {
+            uVar2 = 0x5f;
+          }
+          putchar(uVar2);
+          param_3 = pbVar3;
+        } while (pbVar5 != pbVar3);
+        for (uVar2 = uVar4; uVar2 != 0x10; uVar2 = uVar2 + 1) {
+          putchar(0x20);
+        }
+        putchar(10);
+        param_3 = pbVar5;
+      }
+      return;
+    }
+    __format = "%s - hexdump_ascii(len=%lu): [NULL]\n";
+  }
+  printf(__format,param_2,param_4,param_4);
+  return;
+}

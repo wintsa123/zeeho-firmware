@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 QString::reallocData、SUB41 的调用。
+// 名称：FUN_00022d44
+// 地址：0x22d44
+// 组件：libQt5Sql.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int * FUN_00022d44(int *param_1,undefined2 param_2)
+
+{
+  int iVar1;
+  uint *puVar2;
+  int iVar3;
+  int iVar4;
+
+  puVar2 = (uint *)*param_1;
+  if ((1 < *puVar2) || ((puVar2[2] & 0x7fffffff) < puVar2[1] + 2)) {
+    QString::reallocData((uint)param_1,SUB41(puVar2[1] + 2,0));
+  }
+  iVar4 = *param_1;
+  iVar1 = *(int *)(iVar4 + 4);
+  iVar3 = *(int *)(iVar4 + 0xc);
+  *(int *)(iVar4 + 4) = iVar1 + 1;
+  iVar4 = iVar4 + iVar1 * 2;
+  *(undefined2 *)(iVar4 + iVar3) = param_2;
+  *(undefined2 *)(iVar4 + iVar3 + 2) = 0;
+  return param_1;
+}

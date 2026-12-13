@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 X509_get_issuer_name、X509_NAME_cmp 的调用。
+// 名称：cms_SignerIdentifier_cert_cmp
+// 地址：0x2189c4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int cms_SignerIdentifier_cert_cmp(int *param_1,X509 *param_2)
+
+{
+  ASN1_STRING *a;
+  undefined4 *puVar1;
+  X509_NAME *b;
+  int iVar2;
+  ASN1_INTEGER *y;
+  ASN1_INTEGER *x;
+  X509_NAME *a_00;
+
+  if (*param_1 == 0) {
+    puVar1 = (undefined4 *)param_1[1];
+    a_00 = (X509_NAME *)*puVar1;
+    b = X509_get_issuer_name(param_2);
+    iVar2 = X509_NAME_cmp(a_00,b);
+    if (iVar2 == 0) {
+      x = (ASN1_INTEGER *)puVar1[1];
+      y = X509_get_serialNumber(param_2);
+      iVar2 = ASN1_INTEGER_cmp(x,y);
+      return iVar2;
+    }
+    return iVar2;
+  }
+  if (*param_1 != 1) {
+    return -1;
+  }
+  a = (ASN1_STRING *)param_1[1];
+  X509_check_purpose(param_2,-1,-1);
+  if (param_2->skid == (ASN1_STRING *)0x0) {
+    return -1;
+  }
+  iVar2 = ASN1_OCTET_STRING_cmp(a,param_2->skid);
+  return iVar2;
+}

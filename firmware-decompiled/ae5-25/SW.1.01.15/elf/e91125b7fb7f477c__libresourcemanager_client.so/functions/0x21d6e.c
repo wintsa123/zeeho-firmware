@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 android::SortedVectorImpl::indexOf、__shared_count 的调用。
+// 名称：indexOfKey
+// 地址：0x21d6e
+// 组件：libresourcemanager_client.so
+// 反编译器：Ghidra 12.2
+
+/* android::KeyedVector<resourcemanager::MetaData, std::shared_ptr<resourcemanager::ResourceHolder>
+   >::indexOfKey(resourcemanager::MetaData const&) const */
+
+undefined4
+android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::
+indexOfKey(MetaData *param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 auStack_14 [2];
+
+  auStack_14[0] = 0;
+  uVar1 = android::SortedVectorImpl::indexOf(param_1);
+  std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count
+            ((__shared_count<(__gnu_cxx::_Lock_policy)2> *)auStack_14);
+  return uVar1;
+}

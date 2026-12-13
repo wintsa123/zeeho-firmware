@@ -1,0 +1,17 @@
+// 功能：功能未能确认。
+// 名称：SwapResponseStreamOwnership
+// 地址：0x3abc96
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::Http::Standard::StandardHttpResponse::SwapResponseStreamOwnership() */
+
+type * __thiscall
+Aws::Http::Standard::StandardHttpResponse::SwapResponseStreamOwnership(StandardHttpResponse *this)
+
+{
+  type *ptVar1;
+
+  ptVar1 = std::move<Aws::Utils::Stream::ResponseStream&>((ResponseStream *)(this + 0x48));
+  return ptVar1;
+}

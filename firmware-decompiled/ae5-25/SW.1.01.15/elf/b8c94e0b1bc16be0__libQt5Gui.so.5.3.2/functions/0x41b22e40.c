@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 QVariant、QArrayData::deallocate 的调用。
+// 名称：FUN_41b22e40
+// 地址：0x41b22e40
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41b22e40(QArrayData *param_1)
+
+{
+  QArrayData *pQVar1;
+  int iVar2;
+  QArrayData *pQVar3;
+
+  iVar2 = *(int *)(param_1 + 0xc);
+  pQVar1 = (QArrayData *)FUN_41b22de2();
+  for (pQVar3 = param_1 + iVar2; pQVar1 != pQVar3; pQVar3 = pQVar3 + 0x18) {
+    QVariant::~QVariant((QVariant *)(pQVar3 + 8));
+  }
+  QArrayData::deallocate(param_1,0x18,8);
+  return;
+}

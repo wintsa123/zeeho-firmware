@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 名称：X509_LOOKUP_by_alias
+// 地址：0x1e72a8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int X509_LOOKUP_by_alias(X509_LOOKUP *ctx,int type,char *str,int len,X509_OBJECT *ret)
+
+{
+  int iVar1;
+  _func_1984 *UNRECOVERED_JUMPTABLE;
+
+  if ((ctx->method == (X509_LOOKUP_METHOD *)0x0) ||
+     (UNRECOVERED_JUMPTABLE = ctx->method->get_by_alias, UNRECOVERED_JUMPTABLE == (_func_1984 *)0x0)
+     ) {
+    return 0;
+  }
+                    /* WARNING: Could not recover jumptable at 0x001e72b8. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = (*UNRECOVERED_JUMPTABLE)(ctx,type,str,len,ret);
+  return iVar1;
+}

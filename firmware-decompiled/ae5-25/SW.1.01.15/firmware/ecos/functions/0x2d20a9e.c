@@ -1,0 +1,17 @@
+// 功能：功能未能确认；调用 FUN_ram_02d29aba。
+// 名称：FUN_ram_02d20a9e
+// 地址：0x2d20a9e
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d20a9e(int param_1)
+
+{
+  int unaff_gp;
+
+  if (*(int *)(unaff_gp + -0x6bbc) != 0) {
+    FUN_ram_02d29aba(param_1 != 0);
+  }
+  *(int *)(unaff_gp + -0x6b98) = param_1;
+  return 0;
+}

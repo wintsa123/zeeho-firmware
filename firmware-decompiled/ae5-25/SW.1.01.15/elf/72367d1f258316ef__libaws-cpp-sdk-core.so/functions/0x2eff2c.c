@@ -1,0 +1,16 @@
+// 功能：通过过程链接表转发对 std::shared_ptr::shared_ptr 的调用。
+// 名称：shared_ptr<Aws::Crt::Auth::CredentialsProvider,Aws::Crt::MakeShared<Aws::Crt::Auth::CredentialsProvider,aws_credentials_provider*&,aws_allocator*&>(aws_allocator*,aws_credentials_provider*&,aws_allocator*&)::{lambda(Aws::Crt::Auth::CredentialsProvider*)#1},void>
+// 地址：0x2eff2c
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+std::shared_ptr<Aws::Crt::Auth::CredentialsProvider>::
+shared_ptr<Aws::Crt::Auth::CredentialsProvider,Aws::Crt::MakeShared<Aws::Crt::Auth::CredentialsProvider,aws_credentials_provider*&,aws_allocator*&>(aws_allocator*,aws_credentials_provider*&,aws_allocator*&)::_lambda(Aws::Crt::Auth::CredentialsProvider*)_1_,void>
+          (void)
+
+{
+  shared_ptr<Aws::Crt::Auth::CredentialsProvider,Aws::Crt::MakeShared<Aws::Crt::Auth::CredentialsProvider,aws_credentials_provider*&,aws_allocator*&>(aws_allocator*,aws_credentials_provider*&,aws_allocator*&)::_lambda(Aws::Crt::Auth::CredentialsProvider*)_1_,void>
+            ();
+  return;
+}

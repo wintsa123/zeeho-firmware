@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 std::allocator_traits::construct 的调用。
+// 名称：construct<std::__cxx11::string,std::__cxx11::string_const&>
+// 地址：0x9a40c
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+void std::allocator_traits<std::allocator<std::_Rb_tree_node<std::__cxx11::string>>>::
+     construct<std::__cxx11::string,std::__cxx11::string_const&>
+               (allocator *param_1,string *param_2,string *param_3)
+
+{
+  construct<std::__cxx11::string,std::__cxx11::string_const&>(param_1,param_2,param_3);
+  return;
+}

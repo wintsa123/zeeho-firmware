@@ -1,0 +1,11 @@
+// 功能：功能未能确认。
+// 名称：FUN_00030778
+// 地址：0x30778
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+uint FUN_00030778(uint *param_1)
+
+{
+  return ~*param_1 >> 0x1f;
+}

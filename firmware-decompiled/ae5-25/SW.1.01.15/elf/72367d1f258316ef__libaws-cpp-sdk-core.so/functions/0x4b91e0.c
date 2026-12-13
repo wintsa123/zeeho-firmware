@@ -1,0 +1,35 @@
+// 功能：功能未能确认；函数体调用了 FUN_004d7fc6、FUN_004ae658。
+// 名称：FUN_004b91e0
+// 地址：0x4b91e0
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_004b91e0(int param_1,undefined4 param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  if ((*(int *)(param_1 + 0x620) == *(int *)(param_1 + 0x61c)) ||
+     (iVar2 = FUN_004d7fc6(param_1,param_2), -1 < iVar2)) {
+    uVar3 = FUN_004ae658(param_1,0x16,param_2);
+    cVar1 = FUN_004fbab4(uVar3);
+    if (cVar1 == '\x01') {
+      iVar2 = FUN_00482b7a(param_1 + 0x60c);
+      if (iVar2 < 0) {
+        uVar3 = 0xffffffff;
+      }
+      else {
+        uVar3 = 0;
+      }
+    }
+    else {
+      uVar3 = 0xffffffff;
+    }
+  }
+  else {
+    uVar3 = 0xffffffff;
+  }
+  return uVar3;
+}

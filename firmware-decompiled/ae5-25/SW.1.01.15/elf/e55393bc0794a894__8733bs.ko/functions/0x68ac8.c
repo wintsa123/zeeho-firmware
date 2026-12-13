@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 rtw_chplan_ioctl_input_mapping 的调用。
+// 名称：rtw_regsty_load_chplan
+// 地址：0x68ac8
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_regsty_load_chplan(int param_1)
+
+{
+  undefined2 local_c;
+  undefined2 local_a;
+
+  local_c = 0xff;
+  local_a = (undefined2)rtw_channel_plan;
+  rtw_chplan_ioctl_input_mapping(&local_a,&local_c);
+  *(char *)(param_1 + 0x433) = (char)local_a;
+  return;
+}

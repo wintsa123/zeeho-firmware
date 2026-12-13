@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 snprintf、__errno_location 的调用。
+// 名称：FUN_0003ce70
+// 地址：0x3ce70
+// 组件：libmount.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+char * FUN_0003ce70(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  char *param4;
+  char *param3;
+  char *param0;
+
+  param3 = *(char **)(param_1 + 0xc);
+  if (param3 == (char *)0x0) {
+    return *(char **)(param_1 + 4);
+  }
+  param4 = *(char **)(param_1 + 4);
+  param0 = param3;
+  if (param4 != (char *)0x0) {
+    param0 = (char *)(param_1 + 0x10);
+    if (*param4 == '/') {
+      param4 = param4 + 1;
+    }
+    iVar1 = snprintf(param0,0x1000,"%s/%s",param3,param4);
+    if (iVar1 < 0) {
+      param0 = (char *)0x0;
+    }
+    else if (0xfff < iVar1) {
+      piVar2 = __errno_location();
+      *piVar2 = 0x24;
+      return (char *)0x0;
+    }
+  }
+  return param0;
+}

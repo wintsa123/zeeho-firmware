@@ -1,0 +1,11 @@
+// 功能：直接返回，伪代码中未见其他操作。
+// 名称：halrf_iqk_dbg_cfir_reload
+// 地址：0xeb1e6
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void halrf_iqk_dbg_cfir_reload(void)
+
+{
+  return;
+}

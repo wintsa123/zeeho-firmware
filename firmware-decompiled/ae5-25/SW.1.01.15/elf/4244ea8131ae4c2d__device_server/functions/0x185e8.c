@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 android::String8::String8、android::String8::setTo 的调用。
+// 名称：FUN_000185e8
+// 地址：0x185e8
+// 组件：device_server
+// 反编译器：Ghidra 12.2
+
+String8 * FUN_000185e8(String8 *param_1,undefined4 param_2,uint param_3,uint param_4)
+
+{
+  char *pcVar1;
+  uint uVar2;
+  uint uVar3;
+
+  uVar3 = param_3;
+  android::String8::String8(param_1,"unknown");
+  if (param_3 == 1) {
+    if (param_4 < 2) {
+LAB_0001860c:
+      android::String8::setTo((char *)param_1);
+      return param_1;
+    }
+    uVar2 = 2;
+    pcVar1 = "unknown usb controller id[%d], must 0 <= id < %zd";
+    param_3 = param_4;
+  }
+  else if (param_3 == 2) {
+    if (param_4 == 0) goto LAB_0001860c;
+    pcVar1 = "unknown card controller id[%d], must 0 <= id < %zd";
+    param_3 = param_4;
+    uVar2 = 1;
+  }
+  else {
+    pcVar1 = "unknown type[%d] id[%d]";
+    uVar2 = param_4;
+  }
+  __android_log_print(6,"DeviceManagerImpl",pcVar1,param_3,uVar2,param_2,uVar3);
+  return param_1;
+}

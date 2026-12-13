@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 gpiod_set_array_value_complex 的调用。
+// 名称：gpiod_set_array_value_cansleep
+// 地址：0xc054826c
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void gpiod_set_array_value_cansleep(undefined4 param_1,int param_2,undefined4 param_3)
+
+{
+  if (param_2 == 0) {
+    return;
+  }
+  gpiod_set_array_value_complex(0,1,param_1,param_2,param_3);
+  return;
+}

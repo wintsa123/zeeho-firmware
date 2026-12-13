@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 internal::RepeatedPtrFieldBase::Swap、internal::ExtensionSet::Swap 的调用。
+// 名称：Swap
+// 地址：0x763e0
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::EnumOptions::Swap(google::protobuf::EnumOptions*) */
+
+void __thiscall google::protobuf::EnumOptions::Swap(EnumOptions *this,EnumOptions *param_1)
+
+{
+  EnumOptions EVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+
+  if (param_1 == this) {
+    return;
+  }
+  EVar1 = this[0x30];
+  this[0x30] = param_1[0x30];
+  param_1[0x30] = EVar1;
+  internal::RepeatedPtrFieldBase::Swap
+            ((RepeatedPtrFieldBase *)(this + 0x20),(RepeatedPtrFieldBase *)(param_1 + 0x20));
+  uVar3 = *(undefined4 *)(this + 0x38);
+  uVar2 = *(undefined4 *)(param_1 + 0x1c);
+  uVar5 = *(undefined4 *)(this + 0x1c);
+  *(undefined4 *)(this + 0x38) = *(undefined4 *)(param_1 + 0x38);
+  *(undefined4 *)(param_1 + 0x38) = uVar3;
+  uVar3 = *(undefined4 *)(param_1 + 0x34);
+  uVar4 = *(undefined4 *)(this + 0x34);
+  *(undefined4 *)(this + 0x1c) = uVar2;
+  *(undefined4 *)(param_1 + 0x1c) = uVar5;
+  *(undefined4 *)(this + 0x34) = uVar3;
+  *(undefined4 *)(param_1 + 0x34) = uVar4;
+  internal::ExtensionSet::Swap((ExtensionSet *)(this + 4),(ExtensionSet *)(param_1 + 4));
+  return;
+}

@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 operator.new[] 的调用。
+// 名称：operator.new[]
+// 地址：0xe3af8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void * operator_new__(uint param_1,nothrow_t *param_2)
+
+{
+  void *pvVar1;
+
+  pvVar1 = operator_new__(param_1,param_2);
+  return pvVar1;
+}

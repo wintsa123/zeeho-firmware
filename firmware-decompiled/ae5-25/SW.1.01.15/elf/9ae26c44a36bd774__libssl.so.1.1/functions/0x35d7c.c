@@ -1,0 +1,17 @@
+// 功能：功能未能确认。
+// 名称：SSL_get_psk_identity
+// 地址：0x35d7c
+// 组件：libssl.so.1.1
+// 反编译器：Ghidra 12.2
+
+char * SSL_get_psk_identity(SSL *s)
+
+{
+  char *pcVar1;
+
+  pcVar1 = (char *)0x0;
+  if ((s != (SSL *)0x0) && (pcVar1 = (char *)0x0, s[2].tlsext_ticket_expected != 0)) {
+    pcVar1 = *(char **)(s[2].tlsext_ticket_expected + 0xd4);
+  }
+  return pcVar1;
+}

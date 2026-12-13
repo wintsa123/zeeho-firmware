@@ -1,0 +1,16 @@
+// 功能：vector：按下标访问元素。
+// 名称：operator[]
+// 地址：0x32c1ec
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* std::vector<std::__cxx11::string, std::allocator<std::__cxx11::string > >::operator[](unsigned
+   int) */
+
+int __thiscall
+std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::operator[]
+          (vector<std::__cxx11::string,std::allocator<std::__cxx11::string>> *this,uint param_1)
+
+{
+  return param_1 * 0x18 + *(int *)this;
+}

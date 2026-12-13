@@ -1,0 +1,72 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_free、memcpy 的调用。
+// 名称：FUN_00065274
+// 地址：0x65274
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+int * FUN_00065274(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined2 uVar1;
+  int *piVar2;
+  EVP_PKEY *pkey;
+  int iVar3;
+  undefined4 uVar4;
+  int iVar5;
+  undefined1 *puVar6;
+  char *pcVar7;
+  void *__dest;
+  void *__src;
+  size_t __n;
+
+  piVar2 = (int *)FUN_000342d6(0x10);
+  if (piVar2 == (int *)0x0) {
+    return (int *)0x0;
+  }
+  pkey = (EVP_PKEY *)FUN_00063748(piVar2 + 1,param_1,param_2);
+  if (pkey == (EVP_PKEY *)0x0) {
+    FUN_000337a0(5,"DPP: Failed to parse own netAccessKey");
+    iVar3 = 0;
+  }
+  else {
+    EVP_PKEY_free(pkey);
+    iVar3 = FUN_00075e22(*(undefined2 *)(piVar2[1] + 0x18));
+    *piVar2 = iVar3;
+    if (iVar3 != 0) {
+      uVar4 = FUN_00075b10(iVar3,0);
+      iVar3 = FUN_00033eb0(uVar4,*(undefined4 *)(piVar2[1] + 0x10));
+      if (iVar3 != 0) {
+        iVar5 = FUN_00033cfc(*(int *)(iVar3 + 4) + 5);
+        piVar2[2] = iVar5;
+        if (iVar5 != 0) {
+          puVar6 = (undefined1 *)FUN_00033de6(iVar5,1);
+          *puVar6 = 0xff;
+          uVar4 = *(undefined4 *)(iVar3 + 4);
+          pcVar7 = (char *)FUN_00033de6(piVar2[2],1);
+          *pcVar7 = (char)uVar4 + '\x03';
+          puVar6 = (undefined1 *)FUN_00033de6(piVar2[2],1);
+          *puVar6 = 0x20;
+          uVar1 = *(undefined2 *)(piVar2[1] + 0x18);
+          puVar6 = (undefined1 *)FUN_00033de6(piVar2[2],2);
+          *puVar6 = (char)uVar1;
+          puVar6[1] = (char)((ushort)uVar1 >> 8);
+          __src = *(void **)(iVar3 + 8);
+          if (__src != (void *)0x0) {
+            __n = *(size_t *)(iVar3 + 4);
+            __dest = (void *)FUN_00033de6(piVar2[2],__n);
+            memcpy(__dest,__src,__n);
+          }
+          FUN_00033dac(iVar3);
+          FUN_00063478("DPP: Diffie-Hellman Parameter element",piVar2[2]);
+          return piVar2;
+        }
+        goto LAB_0006529c;
+      }
+    }
+    iVar3 = 0;
+  }
+LAB_0006529c:
+  FUN_00033dac(iVar3);
+  FUN_00065250(piVar2);
+  return (int *)0x0;
+}

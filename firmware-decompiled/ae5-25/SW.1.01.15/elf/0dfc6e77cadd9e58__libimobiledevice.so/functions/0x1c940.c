@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 plist_get_node_type、plist_array_get_size 的调用。
+// 名称：FUN_0001c940
+// 地址：0x1c940
+// 组件：libimobiledevice.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0001c940(undefined4 param_1,undefined4 *param_2)
+
+{
+  char *__s1;
+  int iVar1;
+  int iVar2;
+  size_t sVar3;
+  char *local_14;
+
+  local_14 = (char *)0x0;
+  iVar1 = plist_get_node_type();
+  if ((((iVar1 == 4) && (iVar1 = plist_array_get_size(param_1), iVar1 != 0)) &&
+      (iVar1 = plist_array_get_item(param_1,0), iVar1 != 0)) &&
+     ((iVar2 = plist_get_node_type(), iVar2 == 3 &&
+      (plist_get_string_val(iVar1,&local_14), __s1 = local_14, local_14 != (char *)0x0)))) {
+    sVar3 = strlen(local_14);
+    if ((8 < sVar3) && (iVar1 = strncmp(__s1,"DL",2), iVar1 == 0)) {
+      if (param_2 != (undefined4 *)0x0) {
+        *param_2 = __s1;
+      }
+      return 1;
+    }
+    free(__s1);
+  }
+  return 0;
+}

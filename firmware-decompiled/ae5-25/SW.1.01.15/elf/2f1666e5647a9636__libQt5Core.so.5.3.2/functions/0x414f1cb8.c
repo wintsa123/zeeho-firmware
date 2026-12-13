@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 isValid、__aeabi_idivmod 的调用。
+// 名称：msec
+// 地址：0x414f1cb8
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QTime::msec() const */
+
+undefined4 __thiscall QTime::msec(QTime *this)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 extraout_r1;
+
+  iVar1 = isValid(this);
+  if (iVar1 == 0) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    iVar1 = *(int *)this;
+    if (iVar1 == -1) {
+      iVar1 = 0;
+    }
+    __aeabi_idivmod(iVar1,1000);
+    uVar2 = extraout_r1;
+  }
+  return uVar2;
+}

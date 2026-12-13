@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 hid_open_report、hid_connect 的调用。
+// 名称：acc_hid_probe
+// 地址：0xc05df5b4
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+int acc_hid_probe(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = hid_open_report();
+  if (((iVar1 == 0) && (iVar1 = (*(code *)**(undefined4 **)(param_1 + 0xdc4))(param_1), iVar1 == 0))
+     && (iVar2 = hid_connect(param_1,0x2d), iVar1 = 0, iVar2 != 0)) {
+    (**(code **)(*(int *)(param_1 + 0xdc4) + 4))(param_1);
+    return iVar2;
+  }
+  return iVar1;
+}

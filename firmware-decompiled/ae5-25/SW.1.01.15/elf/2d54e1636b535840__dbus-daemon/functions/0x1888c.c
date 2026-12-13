@@ -1,0 +1,27 @@
+// 功能：功能未能确认；函数体调用了 FUN_0002fb48。
+// 名称：FUN_0001888c
+// 地址：0x1888c
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0001888c(int param_1,code *param_2,undefined4 param_3)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar2 = FUN_0002fb48(param_1 + 4);
+  do {
+    if (iVar2 == 0) {
+      return 1;
+    }
+    puVar1 = (undefined4 *)(iVar2 + 8);
+    iVar2 = *(int *)(iVar2 + 4);
+    if (iVar2 == *(int *)(param_1 + 4)) {
+      iVar2 = 0;
+    }
+    iVar3 = (*param_2)(*puVar1,param_3);
+  } while (iVar3 != 0);
+  return 0;
+}

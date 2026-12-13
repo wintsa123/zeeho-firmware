@@ -1,0 +1,36 @@
+// 功能：功能未能确认；检查条件 param_2 == 0。
+// 名称：FUN_ram_02e53fa2
+// 地址：0x2e53fa2
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02e53fa2(int param_1,int param_2)
+
+{
+  ushort uVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  int unaff_gp;
+
+  FUN_ram_02d1adfc(*(undefined4 *)(unaff_gp + 0x1088),0xffffffff);
+  uVar1 = FUN_ram_02e4b240(*(undefined2 *)(unaff_gp + 0x20868));
+  if (param_2 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = 0x8000 / (((uint)uVar1 * param_2) / 1000);
+  }
+  if (param_1 == 1) {
+    FUN_ram_02e5cf44(3,10,0,uVar2);
+    uVar3 = 0;
+  }
+  else {
+    FUN_ram_02e6869e("[%s]%s:w:",&DAT_ram_02e77010,"AUD_Set_RampUp_Counter");
+    FUN_ram_02e6869e("NOT support rear seat audio yet\n");
+    uVar3 = 0xfffffff8;
+  }
+  FUN_ram_02e6869e("[%s]%s:",&DAT_ram_02e77010,"AUD_Set_RampUp_Counter");
+  FUN_ram_02e6869e("duration(0x%x), rampDelta(0x%x)\n",param_2,uVar2);
+  FUN_ram_02d1adb8(*(undefined4 *)(unaff_gp + 0x1088));
+  return uVar3;
+}

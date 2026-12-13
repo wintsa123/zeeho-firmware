@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见比较两个字符串的操作。
+// 名称：FUN_0001b508
+// 地址：0x1b508
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0001b508(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  uint local_38;
+  char *local_34;
+  undefined1 auStack_30 [20];
+
+  uVar1 = FUN_00018e50();
+  iVar2 = FUN_000274f8(param_3,param_4,0x73,&local_34,0);
+  uVar4 = 0;
+  if (iVar2 != 0) {
+    iVar2 = strcmp(local_34,"org.freedesktop.DBus");
+    if (iVar2 == 0) {
+      local_38 = 1;
+      iVar2 = FUN_000291b8(param_3);
+    }
+    else {
+      FUN_00030994(auStack_30,local_34);
+      iVar2 = FUN_0001d4d4(uVar1,auStack_30);
+      local_38 = (uint)(iVar2 != 0);
+      iVar2 = FUN_000291b8(param_3);
+    }
+    if (iVar2 == 0) {
+      FUN_0002410c(param_4,"org.freedesktop.DBus.Error.NoMemory",
+                   "Memory allocation failure in message bus");
+      return 0;
+    }
+    iVar3 = FUN_00028570(iVar2,0x62,&local_38,0);
+    if ((iVar3 == 0) || (iVar3 = FUN_000193fc(param_2,param_1,iVar2), iVar3 == 0)) {
+      uVar4 = 0;
+      FUN_0002410c(param_4,"org.freedesktop.DBus.Error.NoMemory",
+                   "Memory allocation failure in message bus");
+    }
+    else {
+      uVar4 = 1;
+    }
+    FUN_00026440(iVar2);
+  }
+  return uVar4;
+}

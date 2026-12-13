@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 RestoreObjectResult 的调用。
+// 名称：FUN_0018d9e0
+// 地址：0x18d9e0
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0018d9e0(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  map *pmVar3;
+  undefined1 auStack_e4 [164];
+  RestoreObjectResult aRStack_40 [56];
+
+  FUN_00189188(auStack_e4,param_2,param_3,2);
+  iVar1 = FUN_0019334c(auStack_e4);
+  if (iVar1 == 0) {
+    uVar2 = FUN_001934f2(auStack_e4);
+    FUN_00195e82(param_1,uVar2);
+  }
+  else {
+    uVar2 = FUN_00193364(auStack_e4);
+    pmVar3 = (map *)FUN_001919aa(uVar2);
+    AlibabaCloud::OSS::RestoreObjectResult::RestoreObjectResult(aRStack_40,pmVar3);
+    FUN_00195e48(param_1,aRStack_40);
+    AlibabaCloud::OSS::RestoreObjectResult::~RestoreObjectResult(aRStack_40);
+  }
+  FUN_00192780(auStack_e4);
+  return param_1;
+}

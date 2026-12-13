@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 rtw_os_free_recvframe、rtw_list_insert_tail 的调用。
+// 名称：rtw_free_recvframe
+// 地址：0x49d8c
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_free_recvframe(int *param_1,int param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  undefined1 auStack_90 [128];
+
+  iVar3 = param_1[3];
+  rtw_os_free_recvframe();
+  *(int *)(((uint)(auStack_90 + 0x80) & 0xffffe000) + 4) =
+       *(int *)(((uint)(auStack_90 + 0x80) & 0xffffe000) + 4) + 0x200;
+  piVar2 = (int *)param_1[1];
+  iVar1 = *param_1;
+  *(int **)(iVar1 + 4) = piVar2;
+  *piVar2 = iVar1;
+  *param_1 = (int)param_1;
+  param_1[1] = (int)param_1;
+  param_1[0x29] = 0;
+  *(undefined1 *)(param_1 + 0x1b) = 0;
+  rtw_list_insert_tail(param_1,param_2);
+  if ((iVar3 != 0) && (param_2 == iVar3 + 0x1234)) {
+    *(int *)(iVar3 + 0x1254) = *(int *)(iVar3 + 0x1254) + 1;
+  }
+  __local_bh_enable_ip(0x49dd4,0x200);
+  return 1;
+}

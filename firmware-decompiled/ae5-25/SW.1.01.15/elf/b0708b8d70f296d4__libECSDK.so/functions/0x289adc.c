@@ -1,0 +1,13 @@
+// 功能：返回表达式 *(undefined1 *)(*(int *)(this + 0x14) + param_1 * 4) 的值。
+// 名称：do_tolower
+// 地址：0x289adc
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::ctype<char>::do_tolower(char) const */
+
+undefined1 __thiscall std::ctype<char>::do_tolower(ctype<char> *this,char param_1)
+
+{
+  return *(undefined1 *)(*(int *)(this + 0x14) + param_1 * 4);
+}

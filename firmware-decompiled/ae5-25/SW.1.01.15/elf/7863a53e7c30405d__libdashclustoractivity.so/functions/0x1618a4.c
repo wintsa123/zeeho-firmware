@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 名称：slot_appPrepareTransfer
+// 地址：0x1618a4
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+/* Upgrade::slot_appPrepareTransfer(int) */
+
+void __thiscall Upgrade::slot_appPrepareTransfer(Upgrade *this,int param_1)
+
+{
+  QDebug *pQVar1;
+  int iVar2;
+  QDebug aQStack_28 [4];
+  undefined4 local_24;
+  undefined4 uStack_20;
+  char *local_1c;
+  char *local_18;
+  char *local_14;
+
+  local_24 = 1;
+  uStack_20 = 0x197;
+  local_1c = "../Menu/Upgrade/upgrade.cpp";
+  local_18 = "void Upgrade::slot_appPrepareTransfer(int)";
+  local_14 = "default";
+  QMessageLogger::debug();
+  pQVar1 = (QDebug *)QDebug::operator<<(aQStack_28,"Upgrade");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,param_1);
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,(bool)this[0xcc]);
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"slot_appPrepareTransfer");
+  QDebug::operator<<(pQVar1,0x197);
+  QDebug::~QDebug(aQStack_28);
+  iVar2 = QWidget::isVisible((QWidget *)this);
+  if (iVar2 != 0) {
+    if (param_1 == 1) {
+      if (this[0xcc] != (Upgrade)0x0) {
+        *(undefined4 *)(this + 0xa0) = 2;
+        transferProgress(this,0);
+        QWidget::update();
+      }
+    }
+    else {
+      slot_transferFailed(this);
+    }
+  }
+  return;
+}

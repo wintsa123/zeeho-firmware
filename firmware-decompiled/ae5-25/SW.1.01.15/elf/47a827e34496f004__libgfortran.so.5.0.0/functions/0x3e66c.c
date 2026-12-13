@@ -1,0 +1,283 @@
+// 功能：功能未能确认；可见对 _gfortran_runtime_error、CARRY4 的调用。
+// 名称：_gfortran_minloc1_8_r4
+// 地址：0x3e66c
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void _gfortran_minloc1_8_r4(int *param_1,int *param_2,int *param_3,int param_4)
+
+{
+  char cVar1;
+  int iVar2;
+  int *piVar3;
+  int *piVar4;
+  int *piVar5;
+  int iVar6;
+  int iVar7;
+  int *piVar8;
+  uint *puVar9;
+  int iVar10;
+  uint uVar11;
+  float *pfVar12;
+  int iVar13;
+  int iVar14;
+  float *pfVar15;
+  int iVar16;
+  uint uVar17;
+  uint uVar18;
+  int iVar19;
+  uint uVar20;
+  uint uVar21;
+  uint uVar22;
+  bool bVar23;
+  float fVar24;
+  float fVar25;
+  int aiStack_2e4 [130];
+  int local_dc [14];
+  int aiStack_a4 [15];
+  int iStack_68;
+  int local_64 [16];
+
+  iVar14 = *param_3;
+  cVar1 = (char)param_2[4];
+  iVar7 = (int)cVar1;
+  iVar16 = iVar14 + -1;
+  if (iVar7 < iVar14 || iVar16 < 0) {
+                    /* WARNING: Subroutine does not return */
+    _gfortran_runtime_error
+              ("Dim argument incorrect in MINLOC intrinsic: is %ld, should be between 1 and %ld",
+               iVar14);
+  }
+  iVar13 = iVar7 + -1;
+  iVar2 = param_2[iVar16 * 3 + 8];
+  iVar6 = param_2[iVar16 * 3 + 6];
+  iVar19 = param_2[iVar16 * 3 + 7];
+  if (iVar16 != 0) {
+    piVar4 = aiStack_a4;
+    piVar3 = param_2;
+    piVar5 = local_dc;
+    do {
+      piVar8 = piVar3 + 3;
+      iVar16 = piVar3[6];
+      iVar10 = (piVar3[8] + 1) - piVar3[7];
+      if (iVar10 < 0) {
+        *piVar5 = 0;
+      }
+      else {
+        *piVar5 = iVar10;
+      }
+      piVar4 = piVar4 + 1;
+      *piVar4 = iVar16;
+      piVar3 = piVar8;
+      piVar5 = piVar5 + 1;
+    } while (param_2 + iVar14 * 3 + -3 != piVar8);
+  }
+  if (iVar14 < iVar7) {
+    piVar4 = aiStack_a4 + iVar14 + 0x3fffffff;
+    piVar3 = local_dc + iVar14 + 0x3fffffff;
+    piVar5 = param_2 + iVar14 * 3;
+    do {
+      piVar8 = piVar5 + 3;
+      iVar14 = piVar5[6];
+      iVar16 = (piVar5[8] + 1) - piVar5[7];
+      if (iVar16 < 0) {
+        *piVar3 = 0;
+      }
+      else {
+        *piVar3 = iVar16;
+      }
+      piVar4 = piVar4 + 1;
+      *piVar4 = iVar14;
+      piVar3 = piVar3 + 1;
+      piVar5 = piVar8;
+    } while (piVar8 != param_2 + (short)cVar1 * 3);
+  }
+  if (*param_1 == 0) {
+    if (iVar13 < 1) {
+      *(char *)(param_1 + 4) = (char)iVar13;
+      param_1[1] = 0;
+      iVar14 = local_dc[iVar7 + -2];
+      iVar7 = param_1[(iVar7 + -2) * 3 + 6];
+      puVar9 = (uint *)FUN_000229a8(iVar14 * iVar7,8);
+      *param_1 = (int)puVar9;
+      if (iVar14 * iVar7 != 0) goto LAB_0003e78e;
+LAB_0003e9b2:
+      param_1[7] = 0;
+      param_1[8] = -1;
+      param_1[6] = 1;
+      return;
+    }
+    piVar4 = aiStack_2e4 + 0x81;
+    iVar14 = 1;
+    piVar3 = param_1;
+    while( true ) {
+      piVar4 = piVar4 + 1;
+      iVar16 = *piVar4;
+      piVar3[6] = iVar14;
+      piVar3[7] = 0;
+      piVar3[8] = iVar16 + -1;
+      if (param_1 + (short)cVar1 * 3 + -3 == piVar3 + 3) break;
+      iVar14 = iVar14 * iVar16;
+      piVar3 = piVar3 + 3;
+    }
+    *(char *)(param_1 + 4) = (char)iVar13;
+    param_1[1] = 0;
+    iVar14 = local_dc[iVar7 + -2];
+    iVar16 = param_1[(iVar7 + -2) * 3 + 6];
+    iVar7 = FUN_000229a8(iVar16 * iVar14,8);
+    *param_1 = iVar7;
+    if (iVar16 * iVar14 == 0) goto LAB_0003e9b2;
+  }
+  else {
+    if ((char)param_1[4] != iVar13) {
+                    /* WARNING: Subroutine does not return */
+      _gfortran_runtime_error
+                ("rank of return array incorrect in MINLOC intrinsic: is %ld, should be %ld",
+                 (int)(char)param_1[4],iVar13);
+    }
+    if (DAT_000c49cc != 0) {
+      FUN_000223fc(param_1,local_dc,"return value","MINLOC");
+    }
+    if (iVar13 < 1) {
+      puVar9 = (uint *)*param_1;
+      goto LAB_0003e78e;
+    }
+  }
+  piVar5 = aiStack_2e4 + 0x81;
+  iVar7 = 0;
+  piVar4 = aiStack_2e4 + 0x72;
+  piVar3 = &iStack_68;
+  piVar8 = param_1;
+  do {
+    piVar5 = piVar5 + 1;
+    iVar14 = *piVar5;
+    iVar16 = piVar8[6];
+    piVar4 = piVar4 + 1;
+    *piVar4 = 0;
+    piVar3 = piVar3 + 1;
+    *piVar3 = iVar16;
+    if (iVar14 < 1) {
+      return;
+    }
+    iVar7 = iVar7 + 1;
+    piVar8 = piVar8 + 3;
+  } while (iVar7 < iVar13);
+  puVar9 = (uint *)*param_1;
+LAB_0003e78e:
+  uVar11 = (iVar2 + 1) - iVar19;
+  uVar17 = uVar11 & ~((int)uVar11 >> 0x1f);
+  pfVar15 = (float *)*param_2;
+  aiStack_2e4[0x72] = uVar17 - 1;
+LAB_0003e7e4:
+  if ((int)uVar11 < 1) {
+    puVar9[0] = 0;
+    puVar9[1] = 0;
+    goto LAB_0003e7f0;
+  }
+LAB_0003e86a:
+  uVar22 = 0;
+  pfVar12 = pfVar15;
+  do {
+    fVar25 = *pfVar12;
+    if (fVar25 <= INFINITY) {
+      iVar7 = (int)uVar22 >> 0x1f;
+      uVar20 = uVar22 + 1;
+      uVar21 = iVar7 + (uint)(0xfffffffe < uVar22);
+      if (param_4 == 0) {
+        if ((int)uVar22 < (int)uVar17) {
+          fVar24 = *pfVar12;
+          uVar18 = uVar20 + (aiStack_2e4[0x72] - uVar22);
+          iVar14 = uVar21 + CARRY4(uVar20,aiStack_2e4[0x72] - uVar22);
+          if (fVar24 < fVar25) goto LAB_0003e93e;
+          while( true ) {
+            bVar23 = 0xfffffffe < uVar22;
+            uVar22 = uVar22 + 1;
+            pfVar12 = pfVar12 + iVar6;
+            iVar7 = iVar7 + (uint)bVar23;
+            if (iVar14 == iVar7 && uVar18 == uVar22) break;
+            fVar24 = *pfVar12;
+            if (fVar24 < fVar25) {
+LAB_0003e93e:
+              uVar20 = uVar22 + 1;
+              uVar21 = iVar7 + (uint)(0xfffffffe < uVar22);
+              fVar25 = fVar24;
+            }
+          }
+        }
+        goto LAB_0003e8ea;
+      }
+      if ((int)uVar17 <= (int)uVar22) goto LAB_0003e8ea;
+      uVar18 = uVar22 + (aiStack_2e4[0x72] - uVar22);
+      iVar14 = iVar7 + (uint)CARRY4(uVar22,aiStack_2e4[0x72] - uVar22);
+      fVar24 = fVar25;
+      goto LAB_0003e8ca;
+    }
+    uVar22 = uVar22 + 1;
+    pfVar12 = pfVar12 + iVar6;
+  } while ((int)uVar22 < (int)uVar17);
+  *puVar9 = 1;
+  puVar9[1] = 0;
+  goto LAB_0003e7f0;
+LAB_0003e8ca:
+  if (fVar24 < fVar25) {
+    if (iVar14 == iVar7 && uVar18 == uVar22) goto LAB_0003e8ea;
+  }
+  else {
+    uVar20 = uVar22 + 1;
+    uVar21 = iVar7 + (uint)(0xfffffffe < uVar22);
+    fVar24 = fVar25;
+    if (iVar14 == iVar7 && uVar18 == uVar22) goto LAB_0003e8ea;
+  }
+  pfVar12 = pfVar12 + iVar6;
+  fVar25 = *pfVar12;
+  bVar23 = 0xfffffffe < uVar22;
+  uVar22 = uVar22 + 1;
+  iVar7 = iVar7 + (uint)bVar23;
+  goto LAB_0003e8ca;
+LAB_0003e8ea:
+  *puVar9 = uVar20;
+  puVar9[1] = uVar21;
+LAB_0003e7f0:
+  while( true ) {
+    aiStack_2e4[0x73] = aiStack_2e4[0x73] + 1;
+    pfVar15 = pfVar15 + aiStack_a4[1];
+    puVar9 = puVar9 + local_64[0] * 2;
+    if (aiStack_2e4[0x73] != local_dc[0]) goto LAB_0003e7e4;
+    pfVar15 = pfVar15 + -(local_dc[0] * aiStack_a4[1]);
+    puVar9 = puVar9 + local_dc[0] * local_64[0] * -2;
+    if (iVar13 < 2) {
+      return;
+    }
+    piVar4 = local_64;
+    piVar3 = local_dc;
+    iVar7 = 1;
+    piVar5 = aiStack_2e4 + 0x74;
+    piVar8 = aiStack_a4 + 2;
+    while( true ) {
+      piVar4 = piVar4 + 1;
+      piVar3 = piVar3 + 1;
+      iVar19 = *piVar3;
+      iVar16 = *piVar5 + 1;
+      iVar14 = *piVar8;
+      iVar2 = *piVar4;
+      *piVar5 = iVar16;
+      pfVar15 = pfVar15 + iVar14;
+      puVar9 = puVar9 + iVar2 * 2;
+      if (iVar16 != iVar19) break;
+      iVar7 = iVar7 + 1;
+      *piVar5 = 0;
+      pfVar15 = pfVar15 + -(iVar16 * iVar14);
+      puVar9 = puVar9 + iVar16 * iVar2 * -2;
+      piVar5 = piVar5 + 1;
+      piVar8 = piVar8 + 1;
+      if (iVar7 == iVar13) {
+        return;
+      }
+    }
+    aiStack_2e4[0x73] = 0;
+    if (0 < (int)uVar11) break;
+    puVar9[0] = 0;
+    puVar9[1] = 0;
+  }
+  goto LAB_0003e86a;
+}

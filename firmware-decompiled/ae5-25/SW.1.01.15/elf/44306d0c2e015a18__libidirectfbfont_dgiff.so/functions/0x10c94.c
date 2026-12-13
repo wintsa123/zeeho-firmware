@@ -1,0 +1,250 @@
+// 功能：功能未能确认；可见对 open、__errno_location 的调用。
+// 名称：FUN_00010c94
+// 地址：0x10c94
+// 组件：libidirectfbfont_dgiff.so
+// 反编译器：Ghidra 12.2
+
+int FUN_00010c94(int *param_1,undefined4 param_2,undefined4 *param_3,uint *param_4)
+
+{
+  code *pcVar1;
+  int iVar2;
+  int iVar3;
+  void *__addr;
+  int iVar4;
+  undefined4 uVar5;
+  int iVar6;
+  uint uVar7;
+  uint uVar8;
+  int iVar9;
+  int iVar10;
+  int *piVar11;
+  int *piVar12;
+  undefined4 *puVar13;
+  char *__file;
+  uint uVar14;
+  int local_12c;
+  stat sStack_128;
+  undefined4 local_cc;
+  int local_c8;
+  int local_c4;
+  int local_c0;
+
+  local_12c = 0;
+  if ((*param_4 & 0x200) != 0) {
+    return 0x192fa3ad;
+  }
+  __file = (char *)*param_3;
+  iVar2 = open(__file,0);
+  if (iVar2 < 0) {
+    piVar12 = __errno_location();
+    iVar2 = errno2result(*piVar12);
+    if ((int)(*direct_config << 0x1c) < 0) {
+      return iVar2;
+    }
+    direct_messages_perror(*piVar12,"Font/DGIFF: Failure during open() of \'%s\'!\n",__file);
+    return iVar2;
+  }
+  iVar3 = __fxstat(3,iVar2,&sStack_128);
+  if (iVar3 < 0) {
+    piVar12 = __errno_location();
+    iVar3 = errno2result(*piVar12);
+    if (-1 < (int)(*direct_config << 0x1c)) {
+      direct_messages_perror(*piVar12,"Font/DGIFF: Failure during fstat() of \'%s\'!\n",__file);
+    }
+  }
+  else {
+    __addr = mmap((void *)0x0,sStack_128.st_size,1,1,iVar2,0);
+    if (__addr != (void *)0xffffffff) {
+      piVar12 = (int *)((int)__addr + 0x10);
+      if ((int)(*param_4 << 0x1e) < 0) {
+        if (*(int *)((int)__addr + 8) != 0) {
+          iVar3 = 0;
+          do {
+            if (piVar12[1] == param_4[2]) goto LAB_00010d26;
+            iVar3 = iVar3 + 1;
+            piVar12 = (int *)((int)piVar12 + *piVar12);
+          } while (*(int *)((int)__addr + 8) != iVar3);
+        }
+        if ((*direct_config & 8) == 0) {
+          iVar3 = 0x192fa3ad;
+          direct_messages_error
+                    ("Font/DGIFF: Requested size %d not found in \'%s\'!\n",param_4[2],__file);
+          puVar13 = (undefined4 *)0x0;
+        }
+        else {
+          puVar13 = (undefined4 *)0x0;
+          iVar3 = 0x192fa3ad;
+        }
+      }
+      else {
+LAB_00010d26:
+        iVar9 = piVar12[7];
+        iVar3 = dfb_font_create(param_2,param_4,__file,&local_12c);
+        puVar13 = (undefined4 *)0x0;
+        if (iVar3 == 0) {
+          iVar3 = piVar12[2];
+          *(int *)(local_12c + 0x458) = piVar12[3];
+          iVar10 = piVar12[4];
+          iVar6 = piVar12[5];
+          *(int *)(local_12c + 0x454) = iVar3;
+          *(int *)(local_12c + 0x450) = iVar10;
+          *(undefined4 *)(local_12c + 0x460) = 0;
+          iVar3 = piVar12[6];
+          *(undefined4 *)(local_12c + 0x464) = 0xbf800000;
+          *(int *)(local_12c + 0x45c) = iVar6;
+          *(int *)(local_12c + 0x3c) = iVar3;
+          *(undefined4 *)(local_12c + 0x40) = 0;
+          *(undefined4 *)(local_12c + 0x490) = 1;
+          puVar13 = (undefined4 *)direct_calloc(1,0x10);
+          if (puVar13 == (undefined4 *)0x0) {
+            iVar3 = 0x192fa3b2;
+            direct_messages_warn("Construct","idirectfbfont_dgiff.c",0x105,"out of memory");
+          }
+          else {
+            iVar3 = piVar12[8];
+            iVar6 = piVar12[9];
+            puVar13[3] = iVar3;
+            if (iVar6 != 0) {
+              *(int *)(local_12c + 0x38) = iVar6;
+            }
+            iVar3 = direct_calloc(iVar3,4);
+            puVar13[2] = iVar3;
+            if (iVar3 == 0) {
+              iVar3 = 0x192fa3b2;
+              direct_messages_warn("Construct","idirectfbfont_dgiff.c",0x113,"out of memory");
+            }
+            else {
+              local_c0 = piVar12[6];
+              local_cc = 3;
+              if (piVar12[8] == 0) {
+LAB_00010f7c:
+                uVar14 = 0;
+                piVar11 = piVar12;
+                if (piVar12[7] != 0) {
+                  do {
+                    iVar3 = direct_calloc(1,0x44);
+                    if (iVar3 == 0) {
+                      iVar3 = 0x192fa3b2;
+                      direct_messages_warn
+                                ("Construct","idirectfbfont_dgiff.c",0x14c,"out of memory");
+                      goto LAB_00010d3c;
+                    }
+                    uVar14 = uVar14 + 1;
+                    uVar5 = *(undefined4 *)(*(int *)(puVar13[2] + piVar11[0xb] * 4) + 4);
+                    *(int *)(iVar3 + 0x1c) = piVar11[0xc];
+                    iVar9 = piVar11[0xd];
+                    *(undefined4 *)(iVar3 + 0x18) = uVar5;
+                    uVar5 = *(undefined4 *)(local_12c + 0x48);
+                    *(int *)(iVar3 + 0x20) = iVar9;
+                    *(int *)(iVar3 + 0x24) = piVar11[0xe];
+                    *(int *)(iVar3 + 0x28) = piVar11[0xf];
+                    *(int *)(iVar3 + 0x2c) = piVar11[0x10];
+                    iVar9 = piVar11[0x11];
+                    *(undefined4 *)(iVar3 + 0x34) = 0;
+                    *(int *)(iVar3 + 0x30) = iVar9 << 8;
+                    direct_hash_insert(uVar5,piVar11[10],iVar3);
+                    uVar7 = piVar11[10];
+                    uVar8 = uVar7;
+                    if (uVar7 < 0x80) {
+                      uVar8 = local_12c + uVar7 * 4;
+                    }
+                    if (uVar7 < 0x80) {
+                      *(int *)(uVar8 + 0x4c) = iVar3;
+                    }
+                    piVar11 = piVar11 + 8;
+                  } while (uVar14 < (uint)piVar12[7]);
+                }
+                *puVar13 = __addr;
+                puVar13[1] = sStack_128.st_size;
+                *(undefined4 **)(local_12c + 0x474) = puVar13;
+                close(iVar2);
+                IDirectFBFont_Construct(param_1,local_12c);
+                param_1[4] = (int)&LAB_00010c4c_1;
+                return 0;
+              }
+              piVar11 = piVar12 + iVar9 * 8 + 10;
+              uVar14 = 0;
+              while( true ) {
+                uVar5 = direct_calloc(1,0x14);
+                iVar9 = puVar13[2];
+                iVar6 = uVar14 * 4;
+                *(undefined4 *)(iVar3 + uVar14 * 4) = uVar5;
+                iVar3 = *(int *)(iVar9 + uVar14 * 4);
+                if (iVar3 == 0) break;
+                local_c8 = *piVar11;
+                local_c4 = piVar11[1];
+                iVar3 = CoreDFB_CreateSurface(param_2,&local_cc,0,local_c4,0,0,iVar3 + 4);
+                if (iVar3 != 0) {
+                  if (-1 < (int)(*direct_config << 0x1c)) {
+                    uVar5 = dfb_pixelformat_name(piVar12[6]);
+                    direct_messages_derror
+                              (iVar3,
+                               "DGIFF/Font: Could not create preallocated %s %dx%d glyph row surface!\n"
+                               ,uVar5,*piVar11,piVar11[1]);
+                  }
+                  goto LAB_00010d3c;
+                }
+                uVar14 = uVar14 + 1;
+                dfb_surface_write_buffer
+                          (*(undefined4 *)(*(int *)(puVar13[2] + iVar6) + 4),1,piVar11 + 4,
+                           piVar11[2],0);
+                piVar11 = (int *)((int)piVar11 + piVar11[1] * piVar11[2] + 0x10);
+                if ((uint)piVar12[8] <= uVar14) goto LAB_00010f7c;
+                iVar3 = puVar13[2];
+              }
+              iVar3 = 0x192fa3b2;
+              direct_messages_warn("Construct","idirectfbfont_dgiff.c",0x127,"out of memory");
+            }
+          }
+        }
+      }
+LAB_00010d3c:
+      if (local_12c != 0) {
+        iVar9 = puVar13[2];
+        if (iVar9 != 0) {
+          iVar6 = puVar13[3];
+          if (0 < iVar6) {
+            iVar10 = 0;
+            do {
+              iVar4 = *(int *)(iVar9 + iVar10 * 4);
+              if (iVar4 != 0) {
+                if (*(int *)(iVar4 + 4) != 0) {
+                  fusion_ref_down(*(int *)(iVar4 + 4) + 0x20,0);
+                  iVar4 = *(int *)(puVar13[2] + iVar10 * 4);
+                }
+                direct_free(iVar4);
+                iVar9 = puVar13[2];
+                iVar6 = puVar13[3];
+              }
+              iVar10 = iVar10 + 1;
+            } while (iVar10 < iVar6);
+          }
+          direct_free(iVar9);
+          puVar13[2] = 0;
+        }
+        dfb_font_destroy(local_12c);
+      }
+      munmap(__addr,sStack_128.st_size);
+      goto LAB_00010d8c;
+    }
+    piVar12 = __errno_location();
+    iVar3 = errno2result(*piVar12);
+    if (-1 < (int)(*direct_config << 0x1c)) {
+      direct_messages_perror(*piVar12,"Font/DGIFF: Failure during mmap() of \'%s\'!\n",__file);
+    }
+  }
+  if (local_12c != 0) {
+                    /* WARNING: Does not return */
+    pcVar1 = (code *)software_udf(0xff,0x10f32);
+    (*pcVar1)();
+  }
+LAB_00010d8c:
+  close(iVar2);
+  if (*param_1 != 0) {
+    direct_free();
+    *param_1 = 0;
+  }
+  direct_free(param_1);
+  return iVar3;
+}

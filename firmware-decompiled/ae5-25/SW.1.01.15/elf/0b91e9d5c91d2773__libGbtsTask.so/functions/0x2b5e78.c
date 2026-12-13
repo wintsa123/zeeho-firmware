@@ -1,0 +1,23 @@
+// 功能：功能未能确认。
+// 名称：CsrQueueMsgPop
+// 地址：0x2b5e78
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrQueueMsgPop(int *param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+
+  iVar1 = __stack_chk_guard;
+  piVar2 = (int *)*param_1;
+  if (piVar2 != (int *)0x0) {
+    *param_1 = *piVar2;
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(piVar2);
+  }
+  return;
+}

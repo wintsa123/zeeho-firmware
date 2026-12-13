@@ -1,0 +1,23 @@
+// 功能：new_allocator：在指定位置构造对象。
+// 名称：construct<void*,void*>
+// 地址：0x33b9aa
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* void __gnu_cxx::new_allocator<void*>::construct<void*, void*>(void**, void*&&) */
+
+void __thiscall
+__gnu_cxx::new_allocator<void*>::construct<void*,void*>
+          (new_allocator<void*> *this,void **param_1,void **param_2)
+
+{
+  void **ppvVar1;
+  undefined4 *puVar2;
+  void *pvVar3;
+
+  ppvVar1 = std::forward<void*>((type *)param_2);
+  pvVar3 = *ppvVar1;
+  puVar2 = operator_new(4,param_1);
+  *puVar2 = pvVar3;
+  return;
+}

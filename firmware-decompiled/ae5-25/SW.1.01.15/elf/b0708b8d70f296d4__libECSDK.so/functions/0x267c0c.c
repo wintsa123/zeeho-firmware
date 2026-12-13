@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 sentry::sentry、wios::clear 的调用。
+// 名称：read
+// 地址：0x267c0c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wistream::read(wchar_t*, int) */
+
+wistream * __thiscall std::wistream::read(wistream *this,wchar_t *param_1,int param_2)
+
+{
+  int iVar1;
+  sentry local_14 [4];
+
+  *(undefined4 *)(this + 4) = 0;
+  sentry::sentry(local_14,this,true);
+  if (local_14[0] != (sentry)0x0) {
+    iVar1 = (**(code **)(**(int **)(this + *(int *)(*(int *)this + -0xc) + 0x7c) + 0x20))
+                      (*(int **)(this + *(int *)(*(int *)this + -0xc) + 0x7c),param_1,param_2);
+    *(int *)(this + 4) = iVar1;
+    if (param_2 != iVar1) {
+      wios::clear((wios *)(this + *(int *)(*(int *)this + -0xc)),
+                  *(uint *)((wios *)(this + *(int *)(*(int *)this + -0xc)) + 0x14) | 6);
+      return this;
+    }
+  }
+  return this;
+}

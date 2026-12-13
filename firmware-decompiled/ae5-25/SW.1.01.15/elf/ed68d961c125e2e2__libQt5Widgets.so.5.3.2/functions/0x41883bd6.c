@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 QHashData::freeNode 的调用。
+// 名称：FUN_41883bd6
+// 地址：0x41883bd6
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_41883bd6(int *param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  void *pvVar5;
+  bool bVar6;
+
+  FUN_4188b0b4();
+  iVar4 = *(int *)(*param_1 + 0xc);
+  piVar1 = (int *)FUN_41874712(param_1,param_2,0);
+  if (*piVar1 != *param_1) {
+    do {
+      pvVar5 = *(void **)*piVar1;
+      if (pvVar5 == (void *)*param_1) {
+        bVar6 = false;
+      }
+      else {
+        bVar6 = *(int *)((int)pvVar5 + 8) == ((undefined4 *)*piVar1)[2];
+      }
+      QHashData::freeNode((void *)*param_1);
+      *piVar1 = (int)pvVar5;
+      iVar2 = *param_1;
+      iVar3 = *(int *)(iVar2 + 0xc) + -1;
+      *(int *)(iVar2 + 0xc) = iVar3;
+    } while (bVar6);
+    if (iVar3 <= *(int *)(iVar2 + 0x18) >> 3) {
+      FUN_418803f4();
+    }
+  }
+  return iVar4 - *(int *)(*param_1 + 0xc);
+}

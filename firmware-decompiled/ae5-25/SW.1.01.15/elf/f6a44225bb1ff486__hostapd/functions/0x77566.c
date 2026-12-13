@@ -1,0 +1,15 @@
+// 功能：功能未能确认；函数体调用了 FUN_0007754e。
+// 名称：FUN_00077566
+// 地址：0x77566
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_00077566(undefined4 param_1,int param_2)
+
+{
+  if (*(int *)(param_2 + 8) == 0) {
+    return;
+  }
+  FUN_0007754e(param_1,*(int *)(param_2 + 8),*(undefined4 *)(param_2 + 4));
+  return;
+}

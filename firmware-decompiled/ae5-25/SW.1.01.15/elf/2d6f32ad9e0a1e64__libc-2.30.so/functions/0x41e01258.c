@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 名称：FUN_41e01258
+// 地址：0x41e01258
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+void * FUN_41e01258(undefined4 param_1,uint param_2,void *param_3,size_t param_4)
+
+{
+  void *pvVar1;
+  void *pvVar2;
+
+  if ((param_2 & 8) == 0) {
+    pvVar1 = malloc(param_4 + 0xbf);
+    if (pvVar1 == (void *)0x0) {
+      return (void *)0x0;
+    }
+    pvVar2 = memcpy((void *)((int)pvVar1 + 0x48),param_3,param_4);
+    *(undefined1 *)((int)pvVar1 + param_4 + 0x48) = 0;
+    *(size_t *)((int)pvVar1 + 0x44) = (int)pvVar2 + param_4 + 9 & 0xfffffff8;
+  }
+  else {
+    pvVar1 = malloc(param_4 + 0x50);
+    if (pvVar1 == (void *)0x0) {
+      return (void *)0x0;
+    }
+    memcpy((void *)((int)pvVar1 + 0x48),param_3,param_4);
+    *(undefined1 *)((int)pvVar1 + param_4 + 0x48) = 0;
+  }
+  *(short *)((int)pvVar1 + 0x26) = (short)param_4;
+  *(undefined4 *)((int)pvVar1 + 0x18) = param_1;
+  *(undefined4 *)((int)pvVar1 + 0x1c) = 0;
+  *(undefined4 *)((int)pvVar1 + 0xc) = 0;
+  *(undefined4 *)((int)pvVar1 + 0x10) = 0;
+  *(undefined4 *)((int)pvVar1 + 0x40) = 0x30000;
+  return pvVar1;
+}

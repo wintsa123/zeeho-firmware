@@ -1,0 +1,47 @@
+// 功能：功能未能确认；可见对 r_indir_sdio_87xx、cnv_to_sdio_bus_offset_87xx 的调用。
+// 名称：reg_r16_sdio_8733b
+// 地址：0xc60a4
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+uint reg_r16_sdio_8733b(int param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint local_14;
+
+  local_14 = param_2;
+  if ((param_2 & 0xffff0000) == 0) {
+    if (*(int *)(param_1 + 0x1a8) == 0) {
+      uVar1 = r_indir_sdio_87xx(param_1,param_2,0);
+      uVar2 = r_indir_sdio_87xx(param_1,local_14 + 1,0);
+      return uVar1 & 0xff | (uVar2 & 0xff) << 8;
+    }
+    local_14 = param_2 | 0x10260000;
+  }
+  else if (*(int *)(param_1 + 0x1a8) == 0) {
+    uVar1 = (*(code *)**(undefined4 **)(param_1 + 0x108))(*(undefined4 *)(param_1 + 0xfc));
+    uVar2 = (*(code *)**(undefined4 **)(param_1 + 0x108))
+                      (*(undefined4 *)(param_1 + 0xfc),local_14 + 1);
+    return uVar1 & 0xff | (uVar2 & 0xff) << 8;
+  }
+  uVar1 = cnv_to_sdio_bus_offset_87xx(param_1,&local_14);
+  if (uVar1 == 0) {
+    if (((local_14 & 1) == 0) && (1 < *(int *)(param_1 + 0x1f8) - 1U)) {
+      uVar1 = (**(code **)(*(int *)(param_1 + 0x108) + 8))(*(undefined4 *)(param_1 + 0xfc));
+    }
+    else {
+      uVar1 = (**(code **)(*(int *)(param_1 + 0x108) + 0xc))(*(undefined4 *)(param_1 + 0xfc));
+      uVar2 = (**(code **)(*(int *)(param_1 + 0x108) + 0xc))
+                        (*(undefined4 *)(param_1 + 0xfc),local_14 + 1);
+      uVar1 = uVar1 & 0xff | (uVar2 & 0xff) << 8;
+    }
+  }
+  else {
+    (**(code **)(*(int *)(param_1 + 0x108) + 0x6c))
+              (*(undefined4 *)(param_1 + 0xfc),0,1,"[ERR]convert offset\n");
+    uVar1 = uVar1 & 0xffff;
+  }
+  return uVar1;
+}

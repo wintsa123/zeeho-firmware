@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见调用方 QTextEngine::formatIndex。
+// 名称：FUN_41b1da8e
+// 地址：0x41b1da8e
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41b1da8e(undefined4 *param_1,uint param_2,int param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  int *piVar3;
+
+  piVar3 = (int *)*param_1;
+  iVar1 = *piVar3;
+  while( true ) {
+    while( true ) {
+      if (iVar1 == 0) {
+        return;
+      }
+      if ((uint)piVar3[iVar1 * 8 + param_3 + 4] <= param_2) break;
+      iVar1 = piVar3[iVar1 * 8 + 1];
+    }
+    uVar2 = piVar3[iVar1 * 8 + param_3 + 4] + piVar3[iVar1 * 8 + param_3 + 5];
+    if (param_2 < uVar2) break;
+    iVar1 = piVar3[iVar1 * 8 + 2];
+    param_2 = param_2 - uVar2;
+  }
+  return;
+}

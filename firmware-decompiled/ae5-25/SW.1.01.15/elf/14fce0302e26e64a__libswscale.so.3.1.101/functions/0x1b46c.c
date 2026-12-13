@@ -1,0 +1,80 @@
+// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_log 的调用。
+// 名称：FUN_0001b46c
+// 地址：0x1b46c
+// 组件：libswscale.so.3.1.101
+// 反编译器：Ghidra 12.2
+
+void FUN_0001b46c(undefined2 *param_1,int param_2,undefined4 param_3,int param_4,undefined4 param_5,
+                 int param_6,int param_7)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  uint uVar6;
+  uint uVar7;
+  undefined2 *puVar8;
+  undefined2 *puVar9;
+  int iVar10;
+  undefined2 *puVar11;
+  int iVar12;
+  ushort *puVar13;
+  uint uVar14;
+  bool bVar15;
+
+  iVar1 = *(int *)(param_7 + 0xc);
+  iVar12 = *(int *)(param_7 + 0x10);
+  iVar10 = *(int *)(param_7 + 0x1c);
+  iVar2 = *(int *)(param_7 + 0x14);
+  iVar3 = *(int *)(param_7 + 0x18);
+  iVar4 = *(int *)(param_7 + 0x20);
+  if (0 < param_6) {
+    puVar11 = (undefined2 *)(param_2 + -2);
+    puVar8 = param_1;
+    puVar13 = (ushort *)(param_4 + 2);
+    do {
+      iVar5 = av_pix_fmt_desc_get(0x41);
+      if (iVar5 == 0) {
+LAB_0001b560:
+        av_log(0,0,"Assertion %s failed at %s:%d\n",&DAT_00045f10,"libswscale/swscale_internal.h",
+               0x283);
+                    /* WARNING: Subroutine does not return */
+        abort();
+      }
+      if ((int)((uint)*(byte *)(iVar5 + 7) << 0x1f) < 0) {
+        uVar14 = (puVar13[-1] & 0xff) << 8 | (uint)(puVar13[-1] >> 8);
+      }
+      else {
+        uVar14 = (uint)puVar13[-1];
+      }
+      iVar5 = av_pix_fmt_desc_get(0x41);
+      if (iVar5 == 0) goto LAB_0001b560;
+      bVar15 = (int)((uint)*(byte *)(iVar5 + 7) << 0x1f) < 0;
+      if (bVar15) {
+        uVar7 = (uint)*puVar13 << 8 | (uint)(*puVar13 >> 8);
+      }
+      else {
+        uVar7 = (uint)*puVar13;
+      }
+      if (bVar15) {
+        uVar7 = uVar7 & 0xffff;
+      }
+      uVar6 = (uVar14 & 0xfffff0f0) + (uVar7 & 0xfffff0f0);
+      uVar14 = (uVar14 + uVar7) - uVar6;
+      uVar6 = uVar6 & 0x1f0;
+      uVar7 = uVar14 & 0x1f;
+      uVar14 = uVar14 & 0x1f00;
+      puVar9 = puVar8 + 1;
+      *puVar8 = (short)(uVar14 * iVar2 + uVar7 * iVar1 * 0x100 + uVar6 * iVar12 * 0x10 + 0x8002000
+                       >> 0xe);
+      puVar11 = puVar11 + 1;
+      *puVar11 = (short)(uVar14 * iVar4 + uVar7 * iVar3 * 0x100 + uVar6 * iVar10 * 0x10 + 0x8002000
+                        >> 0xe);
+      puVar8 = puVar9;
+      puVar13 = puVar13 + 2;
+    } while (param_1 + param_6 != puVar9);
+  }
+  return;
+}

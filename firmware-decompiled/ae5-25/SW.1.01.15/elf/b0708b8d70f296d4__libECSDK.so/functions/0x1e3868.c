@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 i2d_X509_NAME、EVP_sha1 的调用。
+// 名称：X509_NAME_hash
+// 地址：0x1e3868
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+ulong X509_NAME_hash(X509_NAME *x)
+
+{
+  EVP_MD *type;
+  int iVar1;
+  ulong uVar2;
+  size_t count;
+  uchar *data;
+  ulong local_24 [6];
+
+  i2d_X509_NAME(x,(uchar **)0x0);
+  data = x->canon_enc;
+  count = x->canon_enclen;
+  type = EVP_sha1();
+  iVar1 = EVP_Digest(data,count,(uchar *)local_24,(uint *)0x0,type,(ENGINE *)0x0);
+  uVar2 = 0;
+  if (iVar1 != 0) {
+    uVar2 = local_24[0];
+  }
+  return uVar2;
+}

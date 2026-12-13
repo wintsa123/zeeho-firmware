@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见对 ECPKPARAMETERS_new、ERR_put_error 的调用。
+// 名称：i2d_ECPKParameters
+// 地址：0x1c7db4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int i2d_ECPKParameters(EC_GROUP *param_1,uchar **out)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  ASN1_OBJECT *pAVar3;
+
+  puVar1 = (undefined4 *)ECPKPARAMETERS_new();
+  if (puVar1 == (undefined4 *)0x0) {
+    ERR_put_error(0x10,0x9c,0x41,"ec_asn1.c",0x292);
+    goto LAB_001c7e10;
+  }
+  iVar2 = EC_GROUP_get_asn1_flag(param_1);
+  if (iVar2 == 0) {
+    *puVar1 = 1;
+    pAVar3 = (ASN1_OBJECT *)FUN_001c74dc(param_1);
+    puVar1[1] = pAVar3;
+joined_r0x001c7e08:
+    if (pAVar3 != (ASN1_OBJECT *)0x0) {
+      iVar2 = i2d_ECPKPARAMETERS(puVar1,out);
+      if (iVar2 == 0) {
+        ERR_put_error(0x10,0xbf,0x79,"ec_asn1.c",0x443);
+        ECPKPARAMETERS_free(puVar1);
+        return 0;
+      }
+      ECPKPARAMETERS_free(puVar1);
+      return iVar2;
+    }
+  }
+  else {
+    iVar2 = EC_GROUP_get_curve_name(param_1);
+    if (iVar2 != 0) {
+      *puVar1 = 0;
+      pAVar3 = OBJ_nid2obj(iVar2);
+      puVar1[1] = pAVar3;
+      goto joined_r0x001c7e08;
+    }
+  }
+  ECPKPARAMETERS_free(puVar1);
+LAB_001c7e10:
+  ERR_put_error(0x10,0xbf,0x78,"ec_asn1.c",0x43f);
+  return 0;
+}

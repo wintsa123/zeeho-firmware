@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见将 param_3 写入 param_2 偏移 0xc 处的操作。
+// 名称：xmlBufSetInputBaseCur
+// 地址：0x82fa4
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+undefined4 xmlBufSetInputBaseCur(int *param_1,int param_2,int param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  uint uVar3;
+  bool bVar4;
+
+  if (param_1 == (int *)0x0 || param_2 == 0) {
+    return 0xffffffff;
+  }
+  if (param_1[8] == 0) {
+    uVar2 = param_1[2];
+    bVar4 = uVar2 <= (uint)param_1[6];
+    if (param_1[6] != uVar2) {
+      bVar4 = 0x7ffffffe < uVar2;
+    }
+    if (!bVar4) {
+      param_1[6] = uVar2;
+    }
+    uVar3 = param_1[1];
+    uVar2 = param_1[5];
+    bVar4 = uVar3 <= uVar2;
+    if (uVar2 != uVar3) {
+      bVar4 = 0x7ffffffe < uVar3;
+    }
+    if (!bVar4) {
+      param_1[5] = uVar3;
+    }
+    if (!bVar4) {
+      uVar2 = uVar3;
+    }
+    param_3 = param_3 + *param_1;
+    *(uint *)(param_2 + 0x14) = *param_1 + uVar2;
+    *(int *)(param_2 + 0xc) = param_3;
+    *(int *)(param_2 + 0x10) = param_4 + param_3;
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 0xffffffff;
+  }
+  return uVar1;
+}

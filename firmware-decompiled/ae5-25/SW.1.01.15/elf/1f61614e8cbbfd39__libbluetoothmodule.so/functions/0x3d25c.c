@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 名称：BTPhoneIMPL_getIncomingCallPhone
+// 地址：0x3d25c
+// 组件：libbluetoothmodule.so
+// 反编译器：Ghidra 12.2
+
+/* BlueToothModuleImpl::BTPhoneIMPL_getIncomingCallPhone() */
+
+undefined4 __thiscall
+BlueToothModuleImpl::BTPhoneIMPL_getIncomingCallPhone(BlueToothModuleImpl *this)
+
+{
+  QDebug *pQVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  QDebug aQStack_28 [4];
+  undefined4 local_24;
+  undefined4 uStack_20;
+  char *local_1c;
+  char *local_18;
+  char *local_14;
+
+  local_24 = 1;
+  uStack_20 = 0x9ba;
+  local_1c = "bluetoothmoduleimpl/bluetoothmoduleimpl.cpp";
+  local_18 = "BtAddr* BlueToothModuleImpl::BTPhoneIMPL_getIncomingCallPhone()";
+  local_14 = "default";
+  QMessageLogger::debug();
+  pQVar1 = (QDebug *)QDebug::operator<<(aQStack_28,"[QT]");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"[BlueToothModuleImpl]");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"BTPhoneIMPL_getIncomingCallPhone");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,"line:");
+  pQVar1 = (QDebug *)QDebug::operator<<(pQVar1,0x9ba);
+  QDebug::operator<<(pQVar1,"run");
+  QDebug::~QDebug(aQStack_28);
+  (**(code **)(*spbluetooth + 0x148))(spbluetooth,*(undefined4 *)(this + 0x58));
+  puVar2 = *(undefined4 **)(this + 0x5c);
+  *puVar2 = 0;
+  *(undefined2 *)(puVar2 + 1) = 0;
+  puVar2 = *(undefined4 **)(this + 0x58);
+  puVar3 = *(undefined4 **)(this + 0x5c);
+  *puVar3 = *puVar2;
+  *(undefined2 *)(puVar3 + 1) = *(undefined2 *)(puVar2 + 1);
+  return *(undefined4 *)(this + 0x5c);
+}

@@ -1,0 +1,15 @@
+// 功能：按模板参数保留实参的值类别并转发。
+// 名称：forward<Aws::Client::AWSError<Aws::S3::S3Errors>>
+// 地址：0x2dc9da
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* Aws::Client::AWSError<Aws::S3::S3Errors>&& std::forward<Aws::Client::AWSError<Aws::S3::S3Errors>
+   >(std::remove_reference<Aws::Client::AWSError<Aws::S3::S3Errors> >::type&) */
+
+AWSError * std::forward<Aws::Client::AWSError<Aws::S3::S3Errors>>(type *param_1)
+
+{
+  return (AWSError *)param_1;
+}

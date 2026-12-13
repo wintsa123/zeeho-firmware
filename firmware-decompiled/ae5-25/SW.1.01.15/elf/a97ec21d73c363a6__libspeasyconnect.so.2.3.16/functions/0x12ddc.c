@@ -1,0 +1,28 @@
+// 功能：功能未能确认；函数体调用了 FUN_00016e48、FUN_00012d9e。
+// 名称：FUN_00012ddc
+// 地址：0x12ddc
+// 组件：libspeasyconnect.so.2.3.16
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00012ddc(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_38 [8];
+  undefined **local_30 [2];
+  undefined4 local_28;
+  undefined1 auStack_24 [12];
+
+  FUN_00016e48(local_30);
+  local_28 = 0;
+  (**(code **)(**(int **)(param_1 + 8) + 8))(auStack_38,*(int **)(param_1 + 8),local_30);
+  FUN_00012d9e(auStack_38);
+  FUN_00012d24(param_1 + 0x14);
+  uVar1 = param_2[1];
+  *(undefined4 *)(param_1 + 0x14) = *param_2;
+  *(undefined4 *)(param_1 + 0x18) = uVar1;
+  FUN_00012d56();
+  local_30[0] = &PTR_FUN_00015dbc_1_0002c4b0;
+  FUN_00012d8e(auStack_24);
+  return 0;
+}

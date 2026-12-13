@@ -1,0 +1,51 @@
+// 功能：功能未能确认；可见对 png_warning 的调用。
+// 名称：png_set_crc_action
+// 地址：0x1bdec
+// 组件：libpng16.so.16.2.0
+// 反编译器：Ghidra 12.2
+
+void png_set_crc_action(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+
+  if (param_1 == 0) {
+    return;
+  }
+  switch(param_2) {
+  case 2:
+    png_warning(param_1,"Can\'t discard critical data on CRC error",param_3,param_4,param_4);
+  default:
+    uVar1 = *(uint *)(param_1 + 0x1c0) & 0xfffff3ff;
+    break;
+  case 3:
+    uVar1 = *(uint *)(param_1 + 0x1c0) & 0xfffff3ff | 0x400;
+    break;
+  case 4:
+    uVar1 = *(uint *)(param_1 + 0x1c0) | 0xc00;
+    break;
+  case 5:
+    goto switchD_0001be18_switchD;
+  }
+  *(uint *)(param_1 + 0x1c0) = uVar1;
+switchD_0001be18_switchD:
+  switch(param_3) {
+  case 1:
+    uVar1 = *(uint *)(param_1 + 0x1c0) & 0xfffffcff | 0x200;
+    break;
+  default:
+    uVar1 = *(uint *)(param_1 + 0x1c0) & 0xfffffcff;
+    break;
+  case 3:
+    uVar1 = *(uint *)(param_1 + 0x1c0) & 0xfffffcff | 0x100;
+    break;
+  case 4:
+    uVar1 = *(uint *)(param_1 + 0x1c0) | 0x300;
+    break;
+  case 5:
+    goto switchD_0001be18_caseD_5;
+  }
+  *(uint *)(param_1 + 0x1c0) = uVar1;
+switchD_0001be18_caseD_5:
+  return;
+}

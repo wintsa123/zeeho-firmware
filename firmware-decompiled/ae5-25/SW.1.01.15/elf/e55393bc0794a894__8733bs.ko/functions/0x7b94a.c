@@ -1,0 +1,81 @@
+// 功能：功能未能确认；可见对 rtw_desc_rate_to_bitrate 的调用。
+// 名称：FUN_0007b94a
+// 地址：0x7b94a
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void FUN_0007b94a(undefined4 param_1,byte *param_2,int param_3,int param_4,char param_5)
+
+{
+  undefined2 uVar1;
+  uint uVar2;
+  uint uVar3;
+  byte bVar4;
+  uint uVar5;
+  byte bVar6;
+  byte bVar7;
+
+  *param_2 = 0;
+  uVar2 = param_3 - 0xcU & 0xff;
+  if (uVar2 < 0x20) {
+    if (param_4 != 0) {
+      uVar3 = 0;
+      goto LAB_0007b99e;
+    }
+LAB_0007b9dc:
+    if (uVar2 == 0) {
+      uVar1 = rtw_desc_rate_to_bitrate(0);
+      *(undefined2 *)(param_2 + 2) = uVar1;
+    }
+    else {
+      *param_2 = *param_2 | 1;
+      bVar7 = 0;
+      if (param_5 != '\0') {
+        bVar7 = 3;
+      }
+      param_2[5] = bVar7;
+      param_2[1] = (byte)uVar2;
+    }
+  }
+  else {
+    if ((param_3 - 0x2cU & 0xff) < 0x28) {
+      uVar3 = (param_3 + -0x2c) % 10;
+      uVar2 = uVar3 & 0xff;
+      bVar7 = (byte)uVar3;
+      uVar5 = (param_3 + -0x2c) / 10 + 1;
+      uVar3 = uVar5 & 0xff;
+      bVar4 = (byte)uVar5;
+      if (param_4 != 0) goto LAB_0007b99e;
+    }
+    else {
+      uVar2 = 0;
+      uVar3 = 0;
+      if (param_4 == 0) {
+        uVar2 = 0;
+        goto LAB_0007b9dc;
+      }
+LAB_0007b99e:
+      bVar7 = (byte)uVar2;
+      bVar4 = (byte)uVar3;
+      *param_2 = 4;
+      if (uVar3 == 0) goto LAB_0007b9dc;
+    }
+    *param_2 = *param_2 | 2;
+    if (param_5 == '\x03') {
+      bVar6 = 5;
+    }
+    else if (param_5 == '\x02') {
+      bVar6 = 4;
+    }
+    else if (param_5 == '\x01') {
+      bVar6 = 3;
+    }
+    else {
+      bVar6 = 0;
+    }
+    param_2[5] = bVar6;
+    param_2[4] = bVar4;
+    param_2[1] = bVar7;
+  }
+  return;
+}

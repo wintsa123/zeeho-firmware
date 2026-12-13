@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 xmlHashCreate 的调用。
+// 名称：xmlNewCatalog
+// 地址：0x6c9cc
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+int xmlNewCatalog(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  if (param_1 == 0) {
+    iVar1 = FUN_0006a542(1,DAT_000d6508);
+    return iVar1;
+  }
+  iVar1 = FUN_0006a542(2,DAT_000d6508);
+  if ((iVar1 != 0) && (*(int *)(iVar1 + 0x34) == 0)) {
+    uVar2 = xmlHashCreate(10);
+    *(undefined4 *)(iVar1 + 0x34) = uVar2;
+  }
+  return iVar1;
+}

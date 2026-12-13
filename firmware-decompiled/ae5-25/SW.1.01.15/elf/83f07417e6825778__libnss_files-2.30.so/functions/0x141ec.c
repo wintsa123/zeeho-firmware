@@ -1,0 +1,73 @@
+// 功能：功能未能确认；可见对 __libc_readline_unlocked、coprocessor_movefromRt 的调用。
+// 名称：FUN_000141ec
+// 地址：0x141ec
+// 组件：libnss_files-2.30.so
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_000141ec(undefined4 param_1,undefined4 param_2,byte *param_3,uint param_4,int *param_5)
+
+{
+  byte *pbVar1;
+  int iVar2;
+  ushort **ppuVar3;
+  uint uVar4;
+  int *piVar5;
+  byte *pbVar6;
+  undefined4 uVar7;
+  undefined4 in_cr0;
+  undefined4 in_cr13;
+  undefined8 uVar8;
+
+  if (param_4 < 2) {
+    uVar7 = 0xfffffffe;
+    *param_5 = 0x22;
+  }
+  else {
+    do {
+      do {
+        iVar2 = __libc_readline_unlocked(param_1,param_3,param_4);
+        if (iVar2 < 0) {
+          piVar5 = (int *)coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+          iVar2 = *piVar5;
+          *param_5 = iVar2;
+          if (iVar2 == 0x22) {
+            return 0xfffffffe;
+          }
+          return 0xffffffff;
+        }
+        if (iVar2 == 0) {
+          return 0;
+        }
+        ppuVar3 = __ctype_b_loc();
+        pbVar1 = param_3;
+        do {
+          pbVar6 = pbVar1;
+          uVar4 = (uint)*pbVar6;
+          pbVar1 = pbVar6 + 1;
+        } while ((int)((uint)(*ppuVar3)[uVar4] << 0x12) < 0);
+      } while (uVar4 == 0x23 || uVar4 == 0);
+      *param_5 = 0x16;
+      uVar8 = _nss_files_parse_spent(pbVar6,param_2,param_3,param_4,param_5);
+      if ((int)uVar8 == -1) {
+        if (*param_5 != 0x22) {
+          return 0xfffffffe;
+        }
+        iVar2 = __fseeko64(param_1,(int)((ulonglong)uVar8 >> 0x20),-iVar2,-iVar2 >> 0x1f,1);
+        if (iVar2 == 0) {
+          return 0xfffffffe;
+        }
+        piVar5 = (int *)coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+        if (*piVar5 == 0x22) {
+          *param_5 = 0x16;
+        }
+        else {
+          *param_5 = *piVar5;
+        }
+        return 0xffffffff;
+      }
+    } while ((int)uVar8 == 0);
+    uVar7 = 1;
+  }
+  return uVar7;
+}

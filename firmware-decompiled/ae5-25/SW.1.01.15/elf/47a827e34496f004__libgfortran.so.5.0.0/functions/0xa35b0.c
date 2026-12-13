@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 time、localtime_r 的调用。
+// 名称：FUN_000a35b0
+// 地址：0xa35b0
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_000a35b0(int *param_1)
+
+{
+  time_t local_38;
+  tm tStack_34;
+
+  local_38 = time((time_t *)0x0);
+  if (local_38 != -1) {
+    localtime_r(&local_38,&tStack_34);
+    *param_1 = tStack_34.tm_mday;
+    param_1[1] = tStack_34.tm_mon + 1;
+    param_1[2] = tStack_34.tm_year + 0x76c;
+  }
+  return;
+}

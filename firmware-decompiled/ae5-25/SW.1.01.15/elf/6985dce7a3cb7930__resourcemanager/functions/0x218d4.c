@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 RefBase 的调用。
+// 名称：FUN_000218d4
+// 地址：0x218d4
+// 组件：resourcemanager
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x00021882) */
+/* WARNING: Removing unreachable block (ram,0x00021888) */
+
+undefined4 * FUN_000218d4(undefined4 *param_1)
+
+{
+  *param_1 = &PTR_FUN_00021314_1_0003f418;
+  param_1[2] = &PTR_LAB_000218dc_1_0003f444;
+  *param_1 = &PTR___cxa_pure_virtual_0003f3b8;
+  param_1[2] = &DAT_0003f3e4;
+  android::RefBase::~RefBase((RefBase *)(param_1 + 2));
+  return param_1;
+}

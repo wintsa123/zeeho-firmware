@@ -1,0 +1,86 @@
+// 功能：功能未能确认；可见对 dl_iterate_phdr、DataMemoryBarrier 的调用。
+// 名称：FUN_000aafc8
+// 地址：0xaafc8
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_000aafc8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
+            ,undefined4 *param_6)
+
+{
+  bool bVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int local_54;
+  undefined1 auStack_50 [4];
+  undefined4 *local_4c;
+  int local_48;
+  undefined4 uStack_44;
+  undefined4 local_40;
+  undefined4 **ppuStack_3c;
+  int *local_38;
+  undefined1 *puStack_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+
+  local_4c = &DAT_000a8b8d;
+  iVar2 = FUN_000a9f0c();
+  if (iVar2 == 0) {
+    return 0;
+  }
+  if (-1 < iVar2) {
+    param_3 = 0xffffffff;
+  }
+  local_40 = param_5;
+  local_48 = param_1;
+  uStack_44 = param_4;
+  ppuStack_3c = &local_4c;
+  local_38 = &local_54;
+  puStack_34 = auStack_50;
+  local_30 = param_2;
+  local_2c = param_3;
+  dl_iterate_phdr(0xaaeb1,&local_48);
+  if (*(int *)(param_1 + 4) == 0) {
+    if (local_54 == 0) {
+      if (*(int *)(param_1 + 0x14) == 0) {
+        *(undefined1 **)(param_1 + 0x14) = &LAB_000a8ba4_1;
+      }
+    }
+    else {
+      *(undefined1 **)(param_1 + 0x14) = &LAB_000a8ea4_1;
+    }
+  }
+  else {
+    if (local_54 == 0) {
+      piVar4 = (int *)(param_1 + 0x14);
+      DataMemoryBarrier(0x1b);
+      do {
+        ExclusiveAccess(piVar4);
+        if (*piVar4 != 0) goto LAB_000ab08e;
+        bVar1 = (bool)hasExclusiveAccess(piVar4);
+      } while (!bVar1);
+      *piVar4 = (int)&LAB_000a8ba4_1;
+LAB_000ab08e:
+      DataMemoryBarrier(0x1b);
+    }
+    else {
+      DataMemoryBarrier(0x1b);
+      *(undefined1 **)(param_1 + 0x14) = &LAB_000a8ea4_1;
+    }
+    if (*(int *)(param_1 + 4) != 0) {
+      puVar3 = *(undefined4 **)(param_1 + 0xc);
+      DataMemoryBarrier(0x1b);
+      *param_6 = puVar3;
+      goto LAB_000ab050;
+    }
+  }
+  puVar3 = *(undefined4 **)(param_1 + 0xc);
+  *param_6 = puVar3;
+LAB_000ab050:
+  if (puVar3 == (undefined4 *)0x0 || puVar3 == &DAT_000a8b8d) {
+    *param_6 = local_4c;
+  }
+  return 1;
+}

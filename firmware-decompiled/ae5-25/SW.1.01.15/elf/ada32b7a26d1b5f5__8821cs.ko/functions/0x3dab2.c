@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 rtw_hal_set_hwreg 的调用。
+// 名称：Set_MSR
+// 地址：0x3dab2
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void Set_MSR(undefined4 param_1,undefined1 param_2)
+
+{
+  undefined1 local_9 [5];
+
+  local_9[0] = param_2;
+  rtw_hal_set_hwreg(param_1,0,local_9);
+  return;
+}

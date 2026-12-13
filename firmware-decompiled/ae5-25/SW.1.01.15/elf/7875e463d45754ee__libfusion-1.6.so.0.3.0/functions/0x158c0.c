@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 direct_recursive_mutex_init、pthread_cond_init 的调用。
+// 名称：fusion_ref_init
+// 地址：0x158c0
+// 组件：libfusion-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+void fusion_ref_init(undefined4 *param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+
+  direct_recursive_mutex_init(param_1 + 0xe);
+  iVar1 = pthread_cond_init((pthread_cond_t *)(param_1 + 2),(pthread_condattr_t *)0x0);
+  if (iVar1 != 0) {
+    piVar2 = __errno_location();
+    errno2result(*piVar2);
+  }
+  *param_1 = 0;
+  *(undefined1 *)(param_1 + 0x14) = 0;
+  param_1[0x15] = 0;
+  return;
+}

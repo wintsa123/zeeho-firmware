@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 memcpy、sem_post 的调用。
+// 名称：FUN_00014c2c
+// 地址：0x14c2c
+// 组件：libvideofunction.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00014c2c(int param_1)
+
+{
+  char *param3;
+  int iVar1;
+  pthread_mutex_t *__mutex;
+
+  if ((param_1 == 0) || (iVar1 = *(int *)(param_1 + 0x14), iVar1 == 0)) {
+    iVar1 = 0x49;
+    param3 = "eipc or ds is null\n";
+  }
+  else {
+    __mutex = (pthread_mutex_t *)(iVar1 + 0x10);
+    pthread_mutex_lock(__mutex);
+    if (*(int *)(param_1 + 0x10) == 0xe19c) {
+      if ((*(void **)(iVar1 + 0x254) == (void *)0x0) ||
+         (*(size_t *)(iVar1 + 600) != *(size_t *)(iVar1 + 0x50))) {
+        printf("[ES][ERR]:%s-%d:%s","eipc_ipc_func_async_call_has_done",0x5f,"plz check it!!\n");
+      }
+      else {
+        memcpy(*(void **)(iVar1 + 0x254),(void *)(param_1 + 0x1c),*(size_t *)(iVar1 + 600));
+      }
+      *(undefined4 *)(iVar1 + 0x254) = 0;
+      *(undefined4 *)(iVar1 + 600) = 0;
+      pthread_mutex_unlock(__mutex);
+      sem_post((sem_t *)(iVar1 + 0x28));
+      return 0;
+    }
+    pthread_mutex_unlock(__mutex);
+    iVar1 = 0x54;
+    param3 = "bad command\n";
+  }
+  printf("[ES][ERR]:%s-%d:%s","eipc_ipc_func_async_call_has_done",iVar1,param3);
+  return 0xffffffff;
+}

@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 QGraphicsItemPrivate::extraItemCache 的调用。
+// 名称：update
+// 地址：0x4195a770
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QGraphicsItem::update(QRectF const&) */
+
+void __thiscall QGraphicsItem::update(QGraphicsItem *this,QRectF *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  if (((0.0 < *(float *)(param_1 + 8)) && (0.0 < *(float *)(param_1 + 0xc))) ||
+     (iVar1 = FUN_4195f6d2(param_1), iVar1 != 0)) {
+    QGraphicsItemPrivate::invalidateParentGraphicsEffectsRecursively
+              (*(QGraphicsItemPrivate **)(this + 4));
+    if (((byte)(*(QGraphicsItemPrivate **)(this + 4))[0xa6] & 0x30) != 0) {
+      iVar1 = QGraphicsItemPrivate::extraItemCache(*(QGraphicsItemPrivate **)(this + 4));
+      if (*(char *)(iVar1 + 0x24) == '\0') {
+        iVar2 = FUN_4195f6d2(param_1);
+        if (iVar2 == 0) {
+          FUN_41960ce8(iVar1 + 0x20,param_1);
+        }
+        else {
+          *(undefined1 *)(iVar1 + 0x24) = 1;
+          FUN_41960dbc();
+        }
+      }
+      if ((int)((uint)*(byte *)(*(int *)(this + 4) + 0xa7) << 0x19) < 0) {
+        return;
+      }
+    }
+    if (*(int *)(*(int *)(this + 4) + 0x3c) != 0) {
+      FUN_4196816c(*(undefined4 *)(*(int *)(*(int *)(this + 4) + 0x3c) + 4),this,param_1,0,0,0,0,0);
+    }
+  }
+  return;
+}

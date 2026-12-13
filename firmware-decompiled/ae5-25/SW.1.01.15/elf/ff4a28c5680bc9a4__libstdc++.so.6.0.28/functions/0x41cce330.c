@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 __throw_out_of_range_fmt、wcslen 的调用。
+// 名称：compare
+// 地址：0x41cce330
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::wstring::compare(unsigned int, unsigned int, wchar_t const*) const */
+
+int __thiscall std::wstring::compare(wstring *this,uint param_1,uint param_2,wchar_t *param_3)
+
+{
+  size_t sVar1;
+  size_t __n;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+
+  iVar4 = *(int *)this;
+  uVar2 = *(uint *)(iVar4 + -0xc);
+  if (uVar2 < param_1) {
+                    /* WARNING: Subroutine does not return */
+    __throw_out_of_range_fmt
+              ("%s: __pos (which is %zu) > this->size() (which is %zu)","basic_string::compare",
+               param_1,uVar2);
+  }
+  uVar3 = uVar2 - param_1;
+  if (param_2 <= uVar2 - param_1) {
+    uVar3 = param_2;
+  }
+  sVar1 = wcslen(param_3);
+  __n = sVar1;
+  if (uVar3 <= sVar1) {
+    __n = uVar3;
+  }
+  if ((__n == 0) || (iVar4 = wmemcmp((wchar_t *)(iVar4 + param_1 * 4),param_3,__n), iVar4 == 0)) {
+    iVar4 = uVar3 - sVar1;
+  }
+  return iVar4;
+}

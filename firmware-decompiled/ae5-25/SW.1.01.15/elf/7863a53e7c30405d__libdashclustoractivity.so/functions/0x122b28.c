@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 名称：detach_helper
+// 地址：0x122b28
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+/* QList<BtPhonebookRecord>::detach_helper(int) */
+
+void QList<BtPhonebookRecord>::detach_helper(int param_1)
+
+{
+  RefCount *this;
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  RefCount *pRVar4;
+
+  iVar1 = *(int *)param_1;
+  iVar2 = *(int *)(iVar1 + 8);
+  this = (RefCount *)QListData::detach(param_1);
+  iVar3 = *(int *)param_1;
+  node_copy((QList<BtPhonebookRecord> *)param_1,(Node *)(iVar3 + 0x10 + *(int *)(iVar3 + 8) * 4),
+            (Node *)(iVar3 + 0x10 + *(int *)(iVar3 + 0xc) * 4),(Node *)(iVar1 + 0x10 + iVar2 * 4));
+  iVar1 = QtPrivate::RefCount::deref(this);
+  if (iVar1 != 0) {
+    return;
+  }
+  iVar1 = *(int *)(this + 8);
+  pRVar4 = this + *(int *)(this + 0xc) * 4 + 0x10;
+  while (this + iVar1 * 4 + 0x10 != pRVar4) {
+    pRVar4 = pRVar4 + -4;
+    if (*(void **)pRVar4 != (void *)0x0) {
+      operator_delete(*(void **)pRVar4,300);
+    }
+  }
+  QListData::dispose((Data *)this);
+  return;
+}

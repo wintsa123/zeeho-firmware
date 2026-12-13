@@ -1,0 +1,23 @@
+// 功能：功能未能确认；函数体调用了 FUN_002cc140。
+// 名称：FUN_002ef7c8
+// 地址：0x2ef7c8
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_002ef7c8(int param_1,int *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar4 = param_2[2];
+  iVar1 = param_2[3];
+  iVar3 = param_2[1];
+  iVar2 = *param_2;
+  FUN_002cc140(param_1,iVar2,iVar3,iVar4,iVar1,param_3,param_3,param_3,param_3,param_3,param_4);
+  FUN_002cc140(param_1 + 8,iVar2 + 8,iVar3 + 8,iVar4 + 8,iVar1 + 8,param_3,param_3,param_3,param_3,
+               param_3,param_4);
+  return;
+}

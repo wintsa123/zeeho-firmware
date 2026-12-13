@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：OPENSSL_LH_doall
+// 地址：0x11530c
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+void OPENSSL_LH_doall(int *param_1,code *param_2)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  bool bVar4;
+
+  if (param_1 == (int *)0x0) {
+    return;
+  }
+  iVar3 = param_1[3] + -1;
+  if (-1 < iVar3) {
+    do {
+      puVar1 = *(undefined4 **)(*param_1 + iVar3 * 4);
+      while (puVar1 != (undefined4 *)0x0) {
+        puVar2 = (undefined4 *)puVar1[1];
+        (*param_2)(*puVar1);
+        puVar1 = puVar2;
+      }
+      bVar4 = iVar3 != 0;
+      iVar3 = iVar3 + -1;
+    } while (bVar4);
+  }
+  return;
+}

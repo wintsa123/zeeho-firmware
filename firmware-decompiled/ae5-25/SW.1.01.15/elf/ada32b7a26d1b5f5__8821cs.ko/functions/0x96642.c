@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 rtw_hal_get_hwreg、rtw_hal_set_hwreg 的调用。
+// 名称：rtw_hal_rcr_add
+// 地址：0x96642
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_hal_rcr_add(int param_1,uint param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  uint local_14;
+
+  iVar2 = *(int *)(param_1 + 0x4558);
+  rtw_hal_get_hwreg(param_1,10,&local_14);
+  local_14 = local_14 | param_2;
+  if (local_14 == *(uint *)(iVar2 + 0x54)) {
+    uVar1 = 1;
+  }
+  else {
+    uVar1 = rtw_hal_set_hwreg(param_1,10,&local_14);
+  }
+  return uVar1;
+}

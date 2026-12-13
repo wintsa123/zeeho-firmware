@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 __xmlSimpleError、xmlURIUnescapeString 的调用。
+// 名称：xmlNanoFTPNewCtxt
+// 地址：0x79d5c
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+void * xmlNanoFTPNewCtxt(int param_1)
+
+{
+  void *__s;
+  int iVar1;
+
+  __s = (void *)(*xmlMalloc)(0x4bc);
+  if (__s == (void *)0x0) {
+    __xmlSimpleError(9,2,0,0,"allocating FTP context");
+  }
+  else {
+    memset(__s,0,0x4bc);
+    *(undefined4 *)((int)__s + 8) = 0x15;
+    *(undefined4 *)((int)__s + 0x98) = 1;
+    *(undefined4 *)((int)__s + 0x9c) = 0xffffffff;
+    *(undefined4 *)((int)__s + 0xa8) = 0;
+    *(undefined4 *)((int)__s + 0x4b0) = 0;
+    *(undefined4 *)((int)__s + 0x4b4) = 0;
+    iVar1 = xmlURIUnescapeString(param_1,0);
+    if (iVar1 == 0) {
+      if (param_1 != 0) {
+        FUN_000797a0(__s,param_1);
+        return __s;
+      }
+    }
+    else {
+      FUN_000797a0(__s,iVar1);
+      (*xmlFree)(iVar1);
+    }
+  }
+  return __s;
+}

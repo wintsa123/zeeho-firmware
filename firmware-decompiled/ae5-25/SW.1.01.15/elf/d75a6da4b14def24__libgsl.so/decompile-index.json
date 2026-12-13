@@ -1,0 +1,936 @@
+{
+  "target_sha256": "d75a6da4b14def248fe670cb52d7fd5ecd92254067cd7f0d9fc1e5535022c2ec",
+  "input_sha256": "d75a6da4b14def248fe670cb52d7fd5ecd92254067cd7f0d9fc1e5535022c2ec",
+  "component": "libgsl.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 93,
+    "external": 55,
+    "entries": 148,
+    "functions": 93,
+    "unconfirmed": 28,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "c5b7e6cb5e6463d661faab91884a4f2e24c7c8a52e9cf1a256fe4371b14f0160",
+  "functions": [
+    {
+      "address": "0x1128c",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x1128c.c",
+      "sha256": "2f413e1211235a4f57d54e0905dc621b7fdafc22bf24cae59f906af08b2fae24",
+      "status": "written"
+    },
+    {
+      "address": "0x112ac",
+      "name": "strerror",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strerror",
+      "relative_path": "functions/0x112ac.c",
+      "sha256": "bd5cdc679ddd141be86f3969b6da4e696285b033191e160d15228865dac8a92e",
+      "status": "written"
+    },
+    {
+      "address": "0x112b8",
+      "name": "__sigsetjmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__sigsetjmp",
+      "relative_path": "functions/0x112b8.c",
+      "sha256": "6d0c77b9c0986cd80fc6cc657b1b5e49bcb63507cd95a7d23ffac68054402c7b",
+      "status": "written"
+    },
+    {
+      "address": "0x112c4",
+      "name": "pthread_attr_setdetachstate",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_setdetachstate",
+      "relative_path": "functions/0x112c4.c",
+      "sha256": "e0f8e9f513a62ccbc72731e242cb6767e844544191ff110d67334a58cb58ba72",
+      "status": "written"
+    },
+    {
+      "address": "0x112d0",
+      "name": "pthread_exit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_exit",
+      "relative_path": "functions/0x112d0.c",
+      "sha256": "35f5a73c806e7a77dc4790b54fd8bffc7914ea0fcfeedeca4f78c52c83df45b1",
+      "status": "written"
+    },
+    {
+      "address": "0x112dc",
+      "name": "clock_gettime",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::clock_gettime",
+      "relative_path": "functions/0x112dc.c",
+      "sha256": "c483dbc841f7e70ff34281b7c5864ca878f15d2c2327cda9a1fbed220e47f18f",
+      "status": "written"
+    },
+    {
+      "address": "0x112e8",
+      "name": "pthread_attr_setschedpolicy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_setschedpolicy",
+      "relative_path": "functions/0x112e8.c",
+      "sha256": "e2332d364d87d7263fe73f3b7db3252a7579c0e7110b583c7229441bc33719b5",
+      "status": "written"
+    },
+    {
+      "address": "0x11300",
+      "name": "timer_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::timer_create",
+      "relative_path": "functions/0x11300.c",
+      "sha256": "d250242e030f4ad9e7a180d6c5cbd8efa9d8510f411dc8c0608a30bf7fc438cc",
+      "status": "written"
+    },
+    {
+      "address": "0x1130c",
+      "name": "strncpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strncpy",
+      "relative_path": "functions/0x1130c.c",
+      "sha256": "cfcf2325681ddf92b7919301d7b475a61a3486a0e221ab6f1de3a2eedfc14890",
+      "status": "written"
+    },
+    {
+      "address": "0x11318",
+      "name": "sem_getvalue",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_getvalue",
+      "relative_path": "functions/0x11318.c",
+      "sha256": "e6f4889384ba2c8524e96c9f47de6b721458725bb7191596542704b3f0d94d6b",
+      "status": "written"
+    },
+    {
+      "address": "0x11324",
+      "name": "pthread_cond_wait",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_cond_wait",
+      "relative_path": "functions/0x11324.c",
+      "sha256": "f5d51511f9b18cbec58c9a4f6251091ab76bb499a5a159061491fff154283b1b",
+      "status": "written"
+    },
+    {
+      "address": "0x11330",
+      "name": "sem_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_init",
+      "relative_path": "functions/0x11330.c",
+      "sha256": "b32dafaa43948ccbaf2c7b0f5a89351c7bfbed465544c143b2f8eced13dea441",
+      "status": "written"
+    },
+    {
+      "address": "0x1133c",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x1133c.c",
+      "sha256": "c83507d55145074bf87ab92e7b379e6581d8c736250bd9220498fbe1779d37a2",
+      "status": "written"
+    },
+    {
+      "address": "0x11348",
+      "name": "sem_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_destroy",
+      "relative_path": "functions/0x11348.c",
+      "sha256": "1c61a9692baf6b68e8676c91d5b89f3b53695b54b9c73fda483c0d2186571364",
+      "status": "written"
+    },
+    {
+      "address": "0x11354",
+      "name": "pthread_attr_setschedparam",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_setschedparam",
+      "relative_path": "functions/0x11354.c",
+      "sha256": "a8191b65e32b988aea49f73c6cbc464d14b82df98da81de9e012ccc0c44c9d26",
+      "status": "written"
+    },
+    {
+      "address": "0x11364",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x11364.c",
+      "sha256": "a116ee386c7a394ab1d476643c3f8d57f4ba9f085921f24b22bb7a4c5b4ff34e",
+      "status": "written"
+    },
+    {
+      "address": "0x11380",
+      "name": "timer_settime",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::timer_settime",
+      "relative_path": "functions/0x11380.c",
+      "sha256": "ef3d31814cca11a68e401b4878ad923075a30d9d5cd26ed485861354dfd1641c",
+      "status": "written"
+    },
+    {
+      "address": "0x1138c",
+      "name": "sem_trywait",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_trywait",
+      "relative_path": "functions/0x1138c.c",
+      "sha256": "57ee7c86180ee9915d53395735f02bdd089bad6df6120ddb4f0c3d38378c43af",
+      "status": "written"
+    },
+    {
+      "address": "0x1139c",
+      "name": "pthread_mutex_unlock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+      "relative_path": "functions/0x1139c.c",
+      "sha256": "8891d6d6e374938ef22517765cfec35fed14f11c730e3a3a32695877bdde7ca9",
+      "status": "written"
+    },
+    {
+      "address": "0x113ac",
+      "name": "pthread_mutex_lock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+      "relative_path": "functions/0x113ac.c",
+      "sha256": "ac4c86c1be247a0a81d8d9ce721c3e699bce4a9f635642f5a4540656b4be5731",
+      "status": "written"
+    },
+    {
+      "address": "0x113b8",
+      "name": "pthread_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_create",
+      "relative_path": "functions/0x113b8.c",
+      "sha256": "8007d7d1c1a9cecdcc0a2d4df776b59ca97593e61547652da625192a5d847d36",
+      "status": "written"
+    },
+    {
+      "address": "0x113c4",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x113c4.c",
+      "sha256": "2130335be5e129b9018649c2c487f7648e62308f4976b3fca35a4d35167e56a9",
+      "status": "written"
+    },
+    {
+      "address": "0x113e0",
+      "name": "sem_post",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_post",
+      "relative_path": "functions/0x113e0.c",
+      "sha256": "9bbde0d112a28a9ed2922319eaf3c459ef13a35879a1632e80ec1cc3e1b68ec5",
+      "status": "written"
+    },
+    {
+      "address": "0x113ec",
+      "name": "pthread_cond_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_cond_destroy",
+      "relative_path": "functions/0x113ec.c",
+      "sha256": "280fb1343bf2192bae27432224ff5cd75d152d5e990cb6418914d4b6bc439e1a",
+      "status": "written"
+    },
+    {
+      "address": "0x113f8",
+      "name": "pthread_mutex_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+      "relative_path": "functions/0x113f8.c",
+      "sha256": "b8da00b513eb7c5b7648a1bce23b485fbd77fbb7162aaf856f999432955d1708",
+      "status": "written"
+    },
+    {
+      "address": "0x11408",
+      "name": "printf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::printf",
+      "relative_path": "functions/0x11408.c",
+      "sha256": "92e763dc2d3c2cb32d588632c1f906a85de8858fd16566ada2d082248f604d7a",
+      "status": "written"
+    },
+    {
+      "address": "0x11414",
+      "name": "pthread_mutex_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+      "relative_path": "functions/0x11414.c",
+      "sha256": "e130b3869b9c145ffab0d2b08234a08f99991060e9876410adb1f10eda03a6ab",
+      "status": "written"
+    },
+    {
+      "address": "0x11420",
+      "name": "gettid",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::gettid",
+      "relative_path": "functions/0x11420.c",
+      "sha256": "ca70edd98a8073f83700e846a9c3c3fd89678ec66a5ad371f94a8d9b70a3e341",
+      "status": "written"
+    },
+    {
+      "address": "0x11424",
+      "name": "gettid",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::gettid",
+      "relative_path": "functions/0x11424.c",
+      "sha256": "e49a784e5909ce70b9e464aadc37ab3d0ccb6f1dcf9ea75e14c8d45e33598d6e",
+      "status": "written"
+    },
+    {
+      "address": "0x11430",
+      "name": "pthread_setspecific",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_setspecific",
+      "relative_path": "functions/0x11430.c",
+      "sha256": "ad99bdb7e9bd3a3b13658262c493672fd62894cbf49e97f933bfc0b3216dfaad",
+      "status": "written"
+    },
+    {
+      "address": "0x1143c",
+      "name": "pthread_attr_setstacksize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_setstacksize",
+      "relative_path": "functions/0x1143c.c",
+      "sha256": "f8b98b5d1c992749f0eed4c9db0f78c3bd0fe2d67dd52237d6a5433371d8f267",
+      "status": "written"
+    },
+    {
+      "address": "0x11448",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x11448.c",
+      "sha256": "a48cd3f2f2f3e0ef6e7e4ed578ae5cd646cfe7fb6d2d65e2e2e2830090ae00fc",
+      "status": "written"
+    },
+    {
+      "address": "0x11454",
+      "name": "sched_get_priority_min",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sched_get_priority_min",
+      "relative_path": "functions/0x11454.c",
+      "sha256": "a6a3db90b0ce0846119e01cf571d649e2d544763424249a69700d7544248e669",
+      "status": "written"
+    },
+    {
+      "address": "0x11460",
+      "name": "sem_timedwait",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_timedwait",
+      "relative_path": "functions/0x11460.c",
+      "sha256": "01204e573fd56f71ef64e66b79b98c8f917c056307fb1b6ce498ce43f6d2b767",
+      "status": "written"
+    },
+    {
+      "address": "0x1146c",
+      "name": "pthread_attr_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_init",
+      "relative_path": "functions/0x1146c.c",
+      "sha256": "8051e67eb86ed9b56be303d18bd488124bc6936fd58766f6cded980dfa3984f8",
+      "status": "written"
+    },
+    {
+      "address": "0x11478",
+      "name": "timer_delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::timer_delete",
+      "relative_path": "functions/0x11478.c",
+      "sha256": "16c2bca51d51b1592c862d64560570240aa6e0bbae9aad897d9831133613ec1c",
+      "status": "written"
+    },
+    {
+      "address": "0x11484",
+      "name": "puts",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::puts",
+      "relative_path": "functions/0x11484.c",
+      "sha256": "d8a5d45fa197238ef64648a6937dff2823ed948bac5d50d3b7f7c47cc5635562",
+      "status": "written"
+    },
+    {
+      "address": "0x11490",
+      "name": "getpid",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::getpid",
+      "relative_path": "functions/0x11490.c",
+      "sha256": "0dd09e59a2053a11694d32da588acf4cd6795b6c5c9f3408edbaf71aa2755573",
+      "status": "written"
+    },
+    {
+      "address": "0x11494",
+      "name": "getpid",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::getpid",
+      "relative_path": "functions/0x11494.c",
+      "sha256": "b4a71a79b4dbdc706da91bf692e4314beb6e985841b70adf0e40ce857d3eed13",
+      "status": "written"
+    },
+    {
+      "address": "0x114a0",
+      "name": "prctl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::prctl",
+      "relative_path": "functions/0x114a0.c",
+      "sha256": "7f04c2dd59e13713e3e81b06afbfc7e393fce66ff8f749228e06431022ec0a97",
+      "status": "written"
+    },
+    {
+      "address": "0x114ac",
+      "name": "pthread_attr_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_attr_destroy",
+      "relative_path": "functions/0x114ac.c",
+      "sha256": "9c0d459f3f0164c225bebea3cd15153276091b0b14957dad4f82ed68149e5bb0",
+      "status": "written"
+    },
+    {
+      "address": "0x114b8",
+      "name": "__pthread_register_cancel",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__pthread_register_cancel",
+      "relative_path": "functions/0x114b8.c",
+      "sha256": "986dfe69b3891a8ef72a75fa1f0ded22d582817f42300d7d987adcd39e8976b1",
+      "status": "written"
+    },
+    {
+      "address": "0x114c4",
+      "name": "__pthread_unregister_cancel",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__pthread_unregister_cancel",
+      "relative_path": "functions/0x114c4.c",
+      "sha256": "05d5bf1a034f51a3af5d1057aa7fb999d0b42975b5d2ccd7399552c0fbd5b73f",
+      "status": "written"
+    },
+    {
+      "address": "0x114d0",
+      "name": "pthread_cond_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_cond_init",
+      "relative_path": "functions/0x114d0.c",
+      "sha256": "7a9aa1988fb739eeb47ec913fb30ed51af546459740459cf290d40fd2c2777a9",
+      "status": "written"
+    },
+    {
+      "address": "0x114dc",
+      "name": "nanosleep",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::nanosleep",
+      "relative_path": "functions/0x114dc.c",
+      "sha256": "ed35d53d45eb147b8390de16af8e931adcb68ae327dbc018a7d0ac098719361b",
+      "status": "written"
+    },
+    {
+      "address": "0x114e8",
+      "name": "pthread_detach",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_detach",
+      "relative_path": "functions/0x114e8.c",
+      "sha256": "dd6814146658954bd164b18d32fd20006d7064fb80fa3c06b930320834c1a457",
+      "status": "written"
+    },
+    {
+      "address": "0x114f4",
+      "name": "sem_wait",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sem_wait",
+      "relative_path": "functions/0x114f4.c",
+      "sha256": "fc4a3cd7f754d401291e398d7a2a1cbc64964caa07a6f7bdf82c4f4d5c6fd08f",
+      "status": "written"
+    },
+    {
+      "address": "0x11500",
+      "name": "__pthread_unwind_next",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__pthread_unwind_next",
+      "relative_path": "functions/0x11500.c",
+      "sha256": "1eb7c18ca1510db0116efb6684472ac01c70513f7fafeb136ff26cca609618c6",
+      "status": "written"
+    },
+    {
+      "address": "0x1150c",
+      "name": "__errno_location",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__errno_location",
+      "relative_path": "functions/0x1150c.c",
+      "sha256": "0e6ed5f2b2c008c020666c48e073f7200d98611d8f31de793c57a6c0a78eeab8",
+      "status": "written"
+    },
+    {
+      "address": "0x11518",
+      "name": "pthread_self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_self",
+      "relative_path": "functions/0x11518.c",
+      "sha256": "b5f62b63403f7f6fd2143f7641c4bf573a3298fb46908144b4e81dc0921824f6",
+      "status": "written"
+    },
+    {
+      "address": "0x11524",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x11524.c",
+      "sha256": "8485c662c5c93a739f68a233f30628d9c32297babab89dd2b944cfd4b5b16380",
+      "status": "written"
+    },
+    {
+      "address": "0x11530",
+      "name": "pthread_key_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_key_create",
+      "relative_path": "functions/0x11530.c",
+      "sha256": "2fb1ac8bc116630dd3e4e1a2a7e4f5998d55c5b444ac39bcb8f4b5e6af48093d",
+      "status": "written"
+    },
+    {
+      "address": "0x1153c",
+      "name": "pthread_once",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_once",
+      "relative_path": "functions/0x1153c.c",
+      "sha256": "874703a28ea1fe594e25f0f1c6da1bc08cc6c7781aa738020d68fc3f73f76ca6",
+      "status": "written"
+    },
+    {
+      "address": "0x11548",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x11548.c",
+      "sha256": "614cd000d4404a048cba7bfe1ef0ed5661ba2b260588cadbf77c62a3ff3659c3",
+      "status": "written"
+    },
+    {
+      "address": "0x1156c",
+      "name": "FUN_0001156c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1156c.c",
+      "sha256": "2de9ec23c3584ccf2dccfcc3f0a0bc28534d00079acd4babaca967f0dd0f4145",
+      "status": "written"
+    },
+    {
+      "address": "0x11598",
+      "name": "FUN_00011598",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11598.c",
+      "sha256": "f68aa47f3954c7724786e2cbaa54f4ee82def7ed8fda5cac93de57c73adf0c1b",
+      "status": "written"
+    },
+    {
+      "address": "0x115cc",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x115cc.c",
+      "sha256": "76eb487750d3c20173d0090f0a1a37552d1bcd606f215d28fbb18c14d5f65e0e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1160c",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1160c.c",
+      "sha256": "b00cc42fe8c4b473e14d2ff4b4748542f0a340bcbaa1d42ccef0e841fbf51eb4",
+      "status": "written"
+    },
+    {
+      "address": "0x11610",
+      "name": "GL_MutexCreate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11610.c",
+      "sha256": "b596559679701c81a2a0fbd292d74b072293cf2b228226b86334af0a161df96c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1167c",
+      "name": "GL_MutexCreateRecursive",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1167c.c",
+      "sha256": "40c2578de5b1392784fe4b5117eb5f532f56ba41078a8238a680d134c272942e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x116ec",
+      "name": "GL_MutexDelete",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x116ec.c",
+      "sha256": "9a8a7acdfddfe0fa35486a4a7e07d4ecbea499c14a4149eef52fbf8384f8a940",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11770",
+      "name": "GL_MutexLock",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11770.c",
+      "sha256": "a1884209dc2069bd680e0f4bbff91759cf5d4378bfa91d1670312ce13964becf",
+      "status": "written"
+    },
+    {
+      "address": "0x11774",
+      "name": "GL_MutexUnlock",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11774.c",
+      "sha256": "109e1482f7449cf4ff4716eb1eb119a1100b22a4b88c855425498b613a3f8114",
+      "status": "written"
+    },
+    {
+      "address": "0x11778",
+      "name": "GL_QueueCreate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11778.c",
+      "sha256": "a0bac7904aaf71115d954b4eb832cf1d385aed1bcabd058b8d35e1a55cda7bf6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11842",
+      "name": "GL_QueueDelete",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11842.c",
+      "sha256": "670d3ce8b90591b6a488cddb1e099130ceb1478d2f530f23d6aa570cd894b228",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1187c",
+      "name": "GL_QueueSend",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1187c.c",
+      "sha256": "58bdd4abce9674cedec8254d43835d69eea8a5643b1813bf5def0f223109ce21",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1196c",
+      "name": "GL_QueueSendUrgent",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1196c.c",
+      "sha256": "62ed01b1039469bc1c03432c9e6e8e7db843082cae9f2788f7d8739ef320b956",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11a60",
+      "name": "GL_QueueReceive",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11a60.c",
+      "sha256": "54a741b5083fcd6126bdde0925d7e63a1619a7d28745f3c5c4a00468cdf1d173",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11b90",
+      "name": "GL_QueueFlush",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11b90.c",
+      "sha256": "1b9d187a17b515377ddb4e2f18a5abd8ddef85529f4fe163a1655389f0651a9b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11bc8",
+      "name": "GL_QueueGetUsedList",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11bc8.c",
+      "sha256": "f5d812ce23ebf9d6c6fe962583cc6e48ecb85a3ac9c2856f11965fc2a80a7346",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11c08",
+      "name": "GL_Queue_Lock",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11c08.c",
+      "sha256": "6ee6400946928f4b08913bca358e19a264872c279adb5d68b886a877dd3df25c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11c28",
+      "name": "GL_Queue_Unlock",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11c28.c",
+      "sha256": "7c82ae35dd987002adc5c5c360e350382396b49d300ff4b99984fd5eaeea786d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11c48",
+      "name": "GL_SemaphoreCreate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11c48.c",
+      "sha256": "30a05d42b3da8ce4e3c4fde1489f90943cf8f730da9df6d3d7e3dd4d482c1a07",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11cba",
+      "name": "GL_SemaphoreDelete",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11cba.c",
+      "sha256": "30689bd935c8d7345d27222a1537c8d936644c646b0d1885f878d191e0277b94",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11d00",
+      "name": "GL_SemaphoreGive",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11d00.c",
+      "sha256": "ab19cf2f404145a6e62b7b0cfbd08ef26ba667a192c2e4448cef6ebd6cf59635",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11d50",
+      "name": "GL_SemaphoreTake",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11d50.c",
+      "sha256": "34d907343c1a15d3fbcebc17853b5b60488098b4adea3efcb97e53aa830244fa",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11df4",
+      "name": "FUN_00011df4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11df4.c",
+      "sha256": "894df9d4e356e14bbd54c10291488915019946f500adbe17961edcaf07f01bdf",
+      "status": "written"
+    },
+    {
+      "address": "0x11f5c",
+      "name": "FUN_00011f5c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11f5c.c",
+      "sha256": "2023bff1d773c0d20032906737d793e7cd36e6631320b892108a271e3c1b795e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1200c",
+      "name": "GL_TaskCreate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1200c.c",
+      "sha256": "ca780f825668b1a854063b5afdaeaa72829a10fac91b88508f7af9f8c35b0842",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12220",
+      "name": "GL_TaskSelfDelete",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12220.c",
+      "sha256": "a164bf2d66bc600606e502cf494ff7eaa40ebd78ff4561217562103183905952",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12228",
+      "name": "GL_TaskDestroy",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12228.c",
+      "sha256": "bb911dfb966163a7ecd340f1aa6f2c9c4351f49483c01f2f6dbbc19e8293e054",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12254",
+      "name": "GL_TaskSleep",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12254.c",
+      "sha256": "45ebc227f09ad25585b0302f7a9d32e905e16ab8d496465a7bb26d7b3293c923",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12294",
+      "name": "GL_CurrentTask",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12294.c",
+      "sha256": "e5c7c2ba5c265018dd8169b78c7319df9e317fb83b64454d4ddb246f278cf5cc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x122a4",
+      "name": "GL_raise_TaskPriority",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x122a4.c",
+      "sha256": "f724414372535975458bd31e81b30f194a385dc649edbae395da0bf3daa40ee0",
+      "status": "written"
+    },
+    {
+      "address": "0x122a6",
+      "name": "GL_getPid",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x122a6.c",
+      "sha256": "d67a2f074f2227d5971d1abd213d11be235fac3f22a30571b3603c8de2a019d3",
+      "status": "written"
+    },
+    {
+      "address": "0x122aa",
+      "name": "GL_getTid",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x122aa.c",
+      "sha256": "2f1082838a90abf971605a6f8ff9967ce4e9c976ac7068b3b2a6846032d00b63",
+      "status": "written"
+    },
+    {
+      "address": "0x122ae",
+      "name": "FUN_000122ae",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x122ae.c",
+      "sha256": "2a265c92d99f56f5c08edde1bfdeb89a871d5dd740693115c43cb885d75cfe19",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x122dc",
+      "name": "GL_TimerCreate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x122dc.c",
+      "sha256": "5a5b43202073ae982236b212f91933c7c55d6d1b14e836671f05612e86a833f2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12414",
+      "name": "GL_TimerDelete",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12414.c",
+      "sha256": "df22ed7ab826443c111f3950a291724ff9a59f247c92b2208b5aefba932f6f3c",
+      "status": "written"
+    },
+    {
+      "address": "0x124f4",
+      "name": "GL_TimerDisable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x124f4.c",
+      "sha256": "ae19d41782bb7a8ae6f75920e0f56affe0d32f2b0fa1231f10c344ef673da8f4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12550",
+      "name": "GL_TimerEnable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12550.c",
+      "sha256": "62853e6f4e63eb4014f50ddae8d142aba90949ccf17f510ba53af39f80bcbd3c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x125d8",
+      "name": "GL_TimerReschedule",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x125d8.c",
+      "sha256": "bf6ab96e657fcf4d52588cb612f5bee80982b3126369ca76f0282305bc1cd09f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12664",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x12664.c",
+      "sha256": "1a6f244c2bfc4187825c6408299fc18f1d47246a071ae4383fa94daa190ab51d",
+      "status": "written"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 d2i_EC_PRIVATEKEY 的调用。
+// 名称：d2i_EC_PRIVATEKEY
+// 地址：0xe7d20
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void d2i_EC_PRIVATEKEY(void)
+
+{
+  d2i_EC_PRIVATEKEY();
+  return;
+}

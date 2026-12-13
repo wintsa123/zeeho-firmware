@@ -1,0 +1,54 @@
+// 功能：功能未能确认；可见对 dbus_error_has_name、dbus_error_free 的调用。
+// 名称：dbus_connection_register_fallback
+// 地址：0x4201c830
+// 组件：libdbus-1.so.3.8.12
+// 反编译器：Ghidra 12.2
+
+undefined4
+dbus_connection_register_fallback(int param_1,char *param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 local_28;
+  undefined4 uStack_24;
+  uint local_20;
+  undefined4 uStack_1c;
+
+  uStack_24 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  uStack_1c = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  local_28 = 0;
+  local_20 = *(uint *)((undefined1  [16])0x0 + (undefined1  [16])0x8) | 1;
+  if (param_1 == 0) {
+    FUN_4202c04c(DAT_42049414,"dbus_connection_register_fallback","connection != NULL",
+                 "dbus-connection.c",0x1696);
+    uVar1 = 0;
+  }
+  else if (param_2 == (char *)0x0) {
+    FUN_4202c04c(DAT_42049414,"dbus_connection_register_fallback","path != NULL","dbus-connection.c"
+                 ,0x1697);
+    uVar1 = 0;
+  }
+  else {
+    if (*param_2 != '/') {
+      FUN_4202c04c(DAT_42049414,"dbus_connection_register_fallback","path[0] == \'/\'",
+                   "dbus-connection.c",0x1698);
+      return 0;
+    }
+    if (param_3 == 0) {
+      FUN_4202c04c(DAT_42049414,"dbus_connection_register_fallback","vtable != NULL",
+                   "dbus-connection.c",0x1699);
+      uVar1 = 0;
+    }
+    else {
+      uVar1 = FUN_420191cc(param_1,1,param_2,param_3,param_4,&local_28,param_1);
+      iVar2 = dbus_error_has_name(&local_28,"org.freedesktop.DBus.Error.ObjectPathInUse");
+      if (iVar2 != 0) {
+        uVar1 = 0;
+        FUN_4202bff8("%s\n",uStack_24);
+        dbus_error_free(&local_28);
+      }
+    }
+  }
+  return uVar1;
+}

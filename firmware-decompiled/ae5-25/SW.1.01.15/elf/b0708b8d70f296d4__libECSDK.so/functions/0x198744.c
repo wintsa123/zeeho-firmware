@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见将 1 写入 puVar1 偏移 0x1e 处的操作。
+// 名称：FUN_00198744
+// 地址：0x198744
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_00198744(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+
+  puVar1 = (undefined4 *)(*DAT_003624ec)(1,0xcc);
+  if (puVar1 == (undefined4 *)0x0) {
+    return (undefined4 *)0x0;
+  }
+  *puVar1 = "IwESaIwEE7replaceEN9__gnu_cxx17__normal_iteratorIPwS2_EES6_S5_S5_";
+  iVar2 = FUN_001a26f0(puVar1 + 0x11);
+  if (((iVar2 == 0) &&
+      (iVar2 = FUN_001af6b0(puVar1 + 0x18,param_1,0x197f75,&LAB_00197f64_1,&LAB_00197f50_1),
+      iVar2 == 0)) && (iVar2 = FUN_0019d4e0(puVar1 + 0x1f,param_2), iVar2 == 0)) {
+    FUN_001af540(puVar1 + 5,0);
+    FUN_001af540(puVar1 + 9,0);
+    *(undefined1 *)(puVar1 + 0x1e) = 1;
+    puVar1[0x2a] = 0xffffffff;
+    return puVar1;
+  }
+  FUN_001af854(puVar1 + 0x18);
+  FUN_001af854(puVar1 + 0x11);
+  FUN_0019d540(puVar1 + 0x1f);
+  FUN_001af5a4(puVar1 + 5,0);
+  FUN_001af5a4(puVar1 + 9,0);
+  (*DAT_003624e0)(puVar1);
+  return (undefined4 *)0x0;
+}

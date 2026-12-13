@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 readToken 的调用。
+// 名称：skipCommentTokens
+// 地址：0x172888
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* Json::Reader::skipCommentTokens(Json::Reader::Token&) */
+
+void __thiscall Json::Reader::skipCommentTokens(Reader *this,Token *param_1)
+
+{
+  if (this[0x94] == (Reader)0x0) {
+    readToken(this,param_1);
+    return;
+  }
+  do {
+    readToken(this,param_1);
+  } while (*(int *)param_1 == 0xc);
+  return;
+}

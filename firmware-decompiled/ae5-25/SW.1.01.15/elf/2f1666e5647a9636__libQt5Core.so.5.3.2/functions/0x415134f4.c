@@ -1,0 +1,27 @@
+// 功能：功能未能确认；函数体调用了 FUN_415133f8、FUN_414d7bdc。
+// 名称：FUN_415134f4
+// 地址：0x415134f4
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_415134f4(undefined4 *param_1,int *param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  undefined1 *local_1c;
+  undefined4 *local_18;
+  undefined4 local_14 [2];
+
+  param_3 = (undefined4 *)*param_3;
+  local_14[0] = *param_3;
+  local_18 = (undefined4 *)*param_1;
+  *param_3 = QArrayData::shared_null;
+  local_1c = QArrayData::shared_null;
+  *param_3 = *local_18;
+  iVar1 = *param_2;
+  *local_18 = QArrayData::shared_null;
+  FUN_415133f8(&local_18,0,iVar1 - (int)local_18 >> 2,local_14,0);
+  FUN_414d7bdc(local_14);
+  FUN_414d7bdc(&local_1c);
+  return;
+}

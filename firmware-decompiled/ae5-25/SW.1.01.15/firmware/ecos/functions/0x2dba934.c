@@ -1,0 +1,15 @@
+// 功能：功能未能确认；调用 FUN_ram_02e1fb1e。
+// 名称：FUN_ram_02dba934
+// 地址：0x2dba934
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02dba934(int param_1)
+
+{
+  if ((*(int *)(param_1 + 0x590) == 9) || (*(int *)(param_1 + 0x590) - 0xcU < 2)) {
+    FUN_ram_02e1fb1e(*(undefined4 *)(param_1 + 0x5c0));
+    return 0;
+  }
+  return 0xfffffffb;
+}

@@ -1,0 +1,136 @@
+// 功能：功能未能确认；可见对 SUB84、__asan_region_is_poisoned 的调用。
+// 名称：modf
+// 地址：0x47494
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+double modf(double __x,double *__iptr)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  int iVar5;
+  undefined4 uVar6;
+  undefined4 extraout_s1;
+  double dVar7;
+  undefined4 extraout_s1_00;
+  double local_450;
+  double local_448;
+  double local_440;
+  undefined1 *local_438;
+  int local_434;
+  int local_430;
+  undefined1 auStack_42c [1024];
+  int local_2c;
+
+  if (DAT_0015ea00 != '\0') {
+                    /* WARNING: Could not recover jumptable at 0x000474a8. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar6 = (*DAT_0015b04c)();
+    return (double)CONCAT44(extraout_s1_00,uVar6);
+  }
+  local_440 = (double)CONCAT44(local_440._4_4_,&DAT_0015e9ec);
+  if (DAT_0015e9ec == 0) {
+    local_448 = __x;
+    FUN_000d9ddc();
+    __x = local_448;
+  }
+  uVar6 = (*DAT_0015b04c)(SUB84(__x,0),__iptr);
+  local_448 = (double)CONCAT44(extraout_s1,uVar6);
+  if (__iptr == (double *)0x0) {
+    return local_448;
+  }
+  if (__iptr < (double *)0xfffffff8) {
+    cVar1 = *(char *)(((uint)__iptr >> 3) + 0x20000000);
+  }
+  else {
+    local_438 = auStack_42c;
+    local_434 = 0;
+    local_430 = 0;
+    local_2c = 0;
+    uVar6 = FUN_000e833c();
+    cVar1 = DAT_001899b9;
+    local_434 = 0;
+    if (*local_440._0_4_ != 0) {
+      iVar5 = FUN_000dbd74();
+      if (iVar5 == 0) {
+        if (cVar1 == '\0') {
+          FUN_000e88fc(&local_438,0x100,uVar6,&local_450,0,0,0,0);
+        }
+      }
+      else if (*(char *)(iVar5 + 0x6d90) == '\0') {
+        local_450 = local_448;
+        uVar4 = FUN_000dab68();
+        local_448 = (double)CONCAT44(local_448._4_4_,uVar4);
+        uVar4 = FUN_000dab9c(iVar5);
+        *(undefined1 *)(iVar5 + 0x6d90) = 1;
+        FUN_000e88fc(&local_438,0x100,uVar6,&local_450,0,local_448._0_4_,uVar4,cVar1);
+        *(undefined1 *)(iVar5 + 0x6d90) = 0;
+        local_448 = local_450;
+      }
+    }
+    FUN_000d7844(__iptr,8,&local_438);
+    cVar1 = *(char *)(((uint)__iptr >> 3) + 0x20000000);
+  }
+  if ((cVar1 == 0) || ((int)((uint)__iptr & 7) < (int)cVar1)) {
+    iVar5 = (int)*(char *)(((int)__iptr + 7U >> 3) + 0x20000000);
+    if ((iVar5 == 0) || ((int)((int)__iptr + 7U & 7) < iVar5)) {
+      iVar5 = (int)*(char *)(((int)__iptr + 4U >> 3) + 0x20000000);
+      if (iVar5 == 0) {
+        return local_448;
+      }
+      if ((int)((int)__iptr + 4U & 7) < iVar5) {
+        return local_448;
+      }
+    }
+  }
+  iVar5 = __asan_region_is_poisoned(__iptr,8);
+  if ((iVar5 != 0) && (iVar2 = FUN_000da72c(&DAT_001037c4), iVar2 == 0)) {
+    iVar3 = FUN_000da774();
+    dVar7 = local_448;
+    if (iVar3 != 0) {
+      local_438 = auStack_42c;
+      local_434 = iVar2;
+      local_430 = iVar2;
+      local_2c = iVar2;
+      uVar6 = FUN_000e833c();
+      cVar1 = DAT_001899b9;
+      iVar3 = *local_440._0_4_;
+      local_440 = local_448;
+      local_434 = iVar2;
+      if (iVar3 != 0) {
+        iVar2 = FUN_000dbd74();
+        if (iVar2 == 0) {
+          if (cVar1 == '\0') {
+            FUN_000e88fc(&local_438,0x100,uVar6,&local_450,0,0,0,0);
+          }
+        }
+        else {
+          local_440 = local_440;
+          if (*(char *)(iVar2 + 0x6d90) == '\0') {
+            local_448 = local_440;
+            uVar4 = FUN_000dab68();
+            local_440 = (double)CONCAT44(local_440._4_4_,uVar4);
+            uVar4 = FUN_000dab9c(iVar2);
+            *(undefined1 *)(iVar2 + 0x6d90) = 1;
+            FUN_000e88fc(&local_438,0x100,uVar6,&local_450,0,local_440._0_4_,uVar4,cVar1);
+            *(undefined1 *)(iVar2 + 0x6d90) = 0;
+            local_440 = local_448;
+          }
+        }
+      }
+      iVar2 = FUN_000da818(&local_438);
+      dVar7 = local_440;
+      if (iVar2 != 0) {
+        return local_440;
+      }
+    }
+    local_440 = dVar7;
+    uVar6 = FUN_000e833c();
+    FUN_000d7bcc(uVar6,&local_450,&local_438,iVar5,1,8,0,0);
+    local_448 = local_440;
+  }
+  return local_448;
+}

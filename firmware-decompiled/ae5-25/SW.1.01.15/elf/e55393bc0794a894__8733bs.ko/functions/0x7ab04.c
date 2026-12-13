@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 rtw_ieee802_11_parse_elems、rtw_rsne_info_parse 的调用。
+// 名称：FUN_0007ab04
+// 地址：0x7ab04
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0007ab04(int param_1)
+
+{
+  int iVar1;
+  void *__s1;
+  uint uVar2;
+  undefined4 local_11c;
+  undefined1 auStack_118 [12];
+  ushort local_10c;
+  void *local_108;
+  undefined1 auStack_f0 [88];
+  int local_98;
+  byte local_94;
+
+  local_11c = 0x8ac0f00;
+  if ((((*(int *)(param_1 + 0x18) == 1) &&
+       (iVar1 = rtw_ieee802_11_parse_elems
+                          (*(undefined4 *)(param_1 + 0x1c),*(undefined4 *)(param_1 + 0x20),
+                           auStack_f0,0), iVar1 != -1)) && (local_98 != 0)) &&
+     ((iVar1 = rtw_rsne_info_parse(local_98 + -2,local_94 + 2,auStack_118), iVar1 != 0 &&
+      (local_10c != 0)))) {
+    uVar2 = 0;
+    __s1 = local_108;
+    do {
+      iVar1 = memcmp(__s1,&local_11c,4);
+      if (iVar1 == 0) {
+        return 1;
+      }
+      uVar2 = uVar2 + 1;
+      __s1 = (void *)((int)__s1 + 4);
+    } while (uVar2 != local_10c);
+  }
+  return 0;
+}

@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 xmlStrPrintf、xmlStrdup 的调用。
+// 名称：FUN_000672d0
+// 地址：0x672d0
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+void FUN_000672d0(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_d8 [204];
+
+  if (param_1 == 0) {
+    FUN_00067294(param_2,param_2,param_3,param_2);
+    return;
+  }
+  xmlStrPrintf(auStack_d8,200,"Memory allocation failed : %s\n");
+  uVar1 = xmlStrdup(auStack_d8);
+  *(undefined4 *)(param_1 + 0x88) = 0xc;
+  *(undefined4 *)(param_1 + 0x8c) = 2;
+  *(undefined4 *)(param_1 + 0x90) = uVar1;
+  if (*(code **)(param_1 + 0x84) != (code *)0x0) {
+    (**(code **)(param_1 + 0x84))(*(undefined4 *)(param_1 + 0x80),param_1 + 0x88);
+  }
+  return;
+}

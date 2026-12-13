@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 Api_VeData::api_logic_tbox_config_list 的调用。
+// 名称：api_logic_tbox_config_list
+// 地址：0x17d60
+// 组件：libnipcmodule.so
+// 反编译器：Ghidra 12.2
+
+void Api_VeData::api_logic_tbox_config_list(void)
+
+{
+  api_logic_tbox_config_list();
+  return;
+}

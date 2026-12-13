@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 名称：FUN_000140d8
+// 地址：0x140d8
+// 组件：libspeasyconnect.so.2.3.16
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000140d8(int param_1,char *param_2)
+
+{
+  undefined1 auStack_4c [8];
+  undefined **local_44;
+  undefined *local_40;
+  string asStack_3c [24];
+  undefined1 auStack_24 [16];
+
+  FUN_00018e8c(&local_44);
+  std::__cxx11::string::operator=(asStack_3c,param_2);
+  (**(code **)(**(int **)(param_1 + 0x10) + 8))(auStack_4c,*(int **)(param_1 + 0x10),&local_44);
+  FUN_00012d9e(auStack_4c);
+  local_44 = &PTR_FUN_00019704_1_0002c9d8;
+  FUN_00012d8e(auStack_24);
+  local_40 = &__cxxabiv1::__class_type_info::vtable;
+  std::__cxx11::string::_M_dispose();
+  return 0;
+}

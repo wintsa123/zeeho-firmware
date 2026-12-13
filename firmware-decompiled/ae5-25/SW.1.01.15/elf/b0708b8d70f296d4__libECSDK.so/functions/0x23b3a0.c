@@ -1,0 +1,13 @@
+// 功能：string：返回起始迭代器。
+// 名称：begin
+// 地址：0x23b3a0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::string::begin() */
+
+undefined4 __thiscall std::__cxx11::string::begin(string *this)
+
+{
+  return *(undefined4 *)this;
+}

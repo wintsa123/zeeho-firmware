@@ -1,0 +1,919 @@
+{
+  "target_sha256": "767b7019d3548cbfc0e33911acf0a11f86256e850ddc3feb444606452bd64878",
+  "input_sha256": "767b7019d3548cbfc0e33911acf0a11f86256e850ddc3feb444606452bd64878",
+  "component": "libvideoservice.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 90,
+    "external": 69,
+    "entries": 159,
+    "functions": 90,
+    "unconfirmed": 7,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "459ca5cb53d7d640c9904755d5676e62185a40d594fb32b1b38b2b7d4b0da9f5",
+  "functions": [
+    {
+      "address": "0x12c28",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x12c28.c",
+      "sha256": "044c1661f69d018eb779616e5b984a17d04a22d02e585a70cf567d99376188bf",
+      "status": "written"
+    },
+    {
+      "address": "0x12c48",
+      "name": "read",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::Parameter::read",
+      "relative_path": "functions/0x12c48.c",
+      "sha256": "a9b84b03b54cc9d25c87093bd4d904a6b2bbb4b493fc77b669e7cfc1ee5dd05b",
+      "status": "written"
+    },
+    {
+      "address": "0x12c54",
+      "name": "~VideoDecoder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoDecoder::~VideoDecoder",
+      "relative_path": "functions/0x12c54.c",
+      "sha256": "8cb5ebcf67a42b4330140aecad53559106438bd3e966e5b8a7a0f91a0a314c7b",
+      "status": "written"
+    },
+    {
+      "address": "0x12c6c",
+      "name": "ServerDecoder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "video::ServerDecoder::ServerDecoder",
+      "relative_path": "functions/0x12c6c.c",
+      "sha256": "ec5eb52ad02e69011931914e1de433eab1f00b9c5a0a5865ad7a50bf2472849a",
+      "status": "written"
+    },
+    {
+      "address": "0x12c78",
+      "name": "Parameter",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::Parameter::Parameter",
+      "relative_path": "functions/0x12c78.c",
+      "sha256": "041ae7ff0361faac389aa6c7c0fa8a95e3fe4fd6c53f47abdccdf8d845656664",
+      "status": "written"
+    },
+    {
+      "address": "0x12c84",
+      "name": "stall",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::TransCaller::stall",
+      "relative_path": "functions/0x12c84.c",
+      "sha256": "88a75a0f8f669408c631830588f3657cfdadcc470a81e3b02bec4ebd08073d32",
+      "status": "written"
+    },
+    {
+      "address": "0x12c90",
+      "name": "~VideoUiRenderService",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "VideoUiRenderService::~VideoUiRenderService",
+      "relative_path": "functions/0x12c90.c",
+      "sha256": "55a129f642fd36791ebccf25aa049c21913236e5922abf2de54f62f24bdc4687",
+      "status": "written"
+    },
+    {
+      "address": "0x12c9c",
+      "name": "TransCaller",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::TransCaller::TransCaller",
+      "relative_path": "functions/0x12c9c.c",
+      "sha256": "1b12d559e5ff0d6a998d72316ada0949340b240cc9adea422fa74ab3720af8ce",
+      "status": "written"
+    },
+    {
+      "address": "0x12ca8",
+      "name": "VideoRender",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoRender::VideoRender",
+      "relative_path": "functions/0x12ca8.c",
+      "sha256": "e0e70bc07dccd5e0e252b36640b1f34a40dc59e95cb38ed297d3beed229dc451",
+      "status": "written"
+    },
+    {
+      "address": "0x12cb4",
+      "name": "init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoRender::init",
+      "relative_path": "functions/0x12cb4.c",
+      "sha256": "3162e34dc9a8371e4cba4bcb7225b0774c3cb055c7079a471c20d1be89cafae1",
+      "status": "written"
+    },
+    {
+      "address": "0x12cc0",
+      "name": "writeByte",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::Parameter::writeByte",
+      "relative_path": "functions/0x12cc0.c",
+      "sha256": "71e3dc1bbdf008fb61c4221095eb641347212fccff5994369387c900d9c6932a",
+      "status": "written"
+    },
+    {
+      "address": "0x12ccc",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x12ccc.c",
+      "sha256": "8bde34ef684c253ae6c494c3ebe5247198212cc38138ab47d0d9b2fdcb837747",
+      "status": "written"
+    },
+    {
+      "address": "0x12cd8",
+      "name": "writeUint",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::Parameter::writeUint",
+      "relative_path": "functions/0x12cd8.c",
+      "sha256": "d3a5841b39373f3f2cdcbd46985cca5a1c10b18a3174797dc09f9bc5838d5905",
+      "status": "written"
+    },
+    {
+      "address": "0x12ce4",
+      "name": "~ServerDecoder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "video::ServerDecoder::~ServerDecoder",
+      "relative_path": "functions/0x12ce4.c",
+      "sha256": "2a56f986590dbb93bffe1eb13286cec19b9651ad8784cf21143d3df3b51a53f1",
+      "status": "written"
+    },
+    {
+      "address": "0x12cf0",
+      "name": "~VideoUiRender",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoUiRender::~VideoUiRender",
+      "relative_path": "functions/0x12cf0.c",
+      "sha256": "6ee4f5bcb6b0c6e3531e7a9f471e9880a377d3c30a3aaabbe8990f04351197b3",
+      "status": "written"
+    },
+    {
+      "address": "0x12cfc",
+      "name": "writeString",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::Parameter::writeString",
+      "relative_path": "functions/0x12cfc.c",
+      "sha256": "df240677a9c04fd3ae4a1c43ff73da83d0e01292e41ffbba7f03ffd1a9890e68",
+      "status": "written"
+    },
+    {
+      "address": "0x12d08",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x12d08.c",
+      "sha256": "42e5eb1923be62baeb825bc041df489b5e05c926a8840ba982a6c8644a127b00",
+      "status": "written"
+    },
+    {
+      "address": "0x12d14",
+      "name": "ServerUiRender",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "video::ServerUiRender::ServerUiRender",
+      "relative_path": "functions/0x12d14.c",
+      "sha256": "cb0f7d49907111658159089140dce4fe4499767c0bcda42d8f06b931bffcf1b0",
+      "status": "written"
+    },
+    {
+      "address": "0x12d20",
+      "name": "write",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::Parameter::write",
+      "relative_path": "functions/0x12d20.c",
+      "sha256": "8e951611df834c5f87cf883700e2eec4461b50d82c4ba0b54660562e9280e3a5",
+      "status": "written"
+    },
+    {
+      "address": "0x12d2c",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x12d2c.c",
+      "sha256": "18d49b0393db9bff5b4ba94870a4ca90a74f235ebc861158bdccb012a6fadd52",
+      "status": "written"
+    },
+    {
+      "address": "0x12d38",
+      "name": "deInit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoRender::deInit",
+      "relative_path": "functions/0x12d38.c",
+      "sha256": "438b51e7ac9559c400d3351773ea77ceabde59f1148a315e28cdf9a1b5ef977f",
+      "status": "written"
+    },
+    {
+      "address": "0x12d44",
+      "name": "~ServerUiRender",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "video::ServerUiRender::~ServerUiRender",
+      "relative_path": "functions/0x12d44.c",
+      "sha256": "57627818ff0821e6ceab4ff45b9a53da125ca3fddca53b6f61810776de1727b4",
+      "status": "written"
+    },
+    {
+      "address": "0x12d50",
+      "name": "initCheck",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoRender::initCheck",
+      "relative_path": "functions/0x12d50.c",
+      "sha256": "5808e3ed6dbb613e9d7bdcb6f79df7412f0195c99d73ba62140f74a66a01c572",
+      "status": "written"
+    },
+    {
+      "address": "0x12d5c",
+      "name": "readInt",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::Parameter::readInt",
+      "relative_path": "functions/0x12d5c.c",
+      "sha256": "ea5c269c76f67e9bf1488ab2ab9f769de88206c12d466ad160ef2a447d461b63",
+      "status": "written"
+    },
+    {
+      "address": "0x12d68",
+      "name": "ServerRender",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "video::ServerRender::ServerRender",
+      "relative_path": "functions/0x12d68.c",
+      "sha256": "cd2dca64b15ecd78b3f0aadce271935cfb1e479aa026075b8924a7c5a77d8675",
+      "status": "written"
+    },
+    {
+      "address": "0x12d74",
+      "name": "init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoUiRender::init",
+      "relative_path": "functions/0x12d74.c",
+      "sha256": "ffde0ecbd5f70bf31ecd5bd45d6124927e3e05de80792785f1bd22c2f18c36b9",
+      "status": "written"
+    },
+    {
+      "address": "0x12d80",
+      "name": "init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoDecoder::init",
+      "relative_path": "functions/0x12d80.c",
+      "sha256": "6f696c1face63e74f9bf5c636d31c359a193a101d8869b3f3ca21752885f1d91",
+      "status": "written"
+    },
+    {
+      "address": "0x12d8c",
+      "name": "~VideoRender",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoRender::~VideoRender",
+      "relative_path": "functions/0x12d8c.c",
+      "sha256": "2fb5c2899380f17605176ca87c5c3b027d39dab4f6695fd679511f86ab6d5616",
+      "status": "written"
+    },
+    {
+      "address": "0x12d98",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x12d98.c",
+      "sha256": "784e631366691e5a403279bd86fa8618b39adae60011e6605228db501c8241ac",
+      "status": "written"
+    },
+    {
+      "address": "0x12da4",
+      "name": "writeInt",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::Parameter::writeInt",
+      "relative_path": "functions/0x12da4.c",
+      "sha256": "224c7e4b4842ce0e4f5e8d048a5f80796673e94e2e914000c37bd5cd192b54ad",
+      "status": "written"
+    },
+    {
+      "address": "0x12db0",
+      "name": "printf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::printf",
+      "relative_path": "functions/0x12db0.c",
+      "sha256": "adc7e23b3313de6eaf77a3a58b9a90b32e1ba0583896fbbef7cef1b0e56abebf",
+      "status": "written"
+    },
+    {
+      "address": "0x12dbc",
+      "name": "run",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::TransCaller::run",
+      "relative_path": "functions/0x12dbc.c",
+      "sha256": "fe48c6214ebabdf619d2015b4f10e778ae0a05031d88f610893a8c95c613f72c",
+      "status": "written"
+    },
+    {
+      "address": "0x12dc8",
+      "name": "VideoUiRender",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoUiRender::VideoUiRender",
+      "relative_path": "functions/0x12dc8.c",
+      "sha256": "3622879d30b439daf195868dae589bd6c64af32143e72007d827427859f2d018",
+      "status": "written"
+    },
+    {
+      "address": "0x12dd4",
+      "name": "~VideoRenderService",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "VideoRenderService::~VideoRenderService",
+      "relative_path": "functions/0x12dd4.c",
+      "sha256": "5ddb061aab5c8d97545b6a8c369ee52bffebadcce428e649729bf4e0c536797e",
+      "status": "written"
+    },
+    {
+      "address": "0x12de0",
+      "name": "readByte",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::Parameter::readByte",
+      "relative_path": "functions/0x12de0.c",
+      "sha256": "c6d8c6df3f3824cd3eb8e7798cbbd8bc35f1b3a401fc2b4d44e16e35bb298466",
+      "status": "written"
+    },
+    {
+      "address": "0x12dec",
+      "name": "~ServerRender",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "video::ServerRender::~ServerRender",
+      "relative_path": "functions/0x12dec.c",
+      "sha256": "56962f11577528a3cd8e0427fed0c0658e758b2caf372ca7d604ff8917fd2dad",
+      "status": "written"
+    },
+    {
+      "address": "0x12df8",
+      "name": "readLongLong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::Parameter::readLongLong",
+      "relative_path": "functions/0x12df8.c",
+      "sha256": "e1fb322f130486b1c5a3a641ded916adc7da3f4b43b371ebfb3c5ffe38a8d4c4",
+      "status": "written"
+    },
+    {
+      "address": "0x12e04",
+      "name": "LogPrint",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::LogPrint",
+      "relative_path": "functions/0x12e04.c",
+      "sha256": "ae53c1864f52b77bd5d9296a98de528f8fb89bcf41b36305edb0e33c4ad89642",
+      "status": "written"
+    },
+    {
+      "address": "0x12e10",
+      "name": "initCheck",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoDecoder::initCheck",
+      "relative_path": "functions/0x12e10.c",
+      "sha256": "4911f6ec5b64576d34b585801056a8876ef5aa32d0fd575ab26d512abcff6c75",
+      "status": "written"
+    },
+    {
+      "address": "0x12e1c",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x12e1c.c",
+      "sha256": "2df0b5a4de3be94875fb4915a770b8ce88e85e7dc74bfe3e5a6e00b42879847d",
+      "status": "written"
+    },
+    {
+      "address": "0x12e28",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x12e28.c",
+      "sha256": "e09fa0cd2c0d7c3db7dc1b9c7901a7af7b520ae297d2db5da2e25305fac2894d",
+      "status": "written"
+    },
+    {
+      "address": "0x12e34",
+      "name": "~VideoDecoderService",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "VideoDecoderService::~VideoDecoderService",
+      "relative_path": "functions/0x12e34.c",
+      "sha256": "e8ca43598fc0663842efafe49d6acdf8129478dfeea06e5d28b92b141af7a153",
+      "status": "written"
+    },
+    {
+      "address": "0x12e40",
+      "name": "initCheck",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoUiRender::initCheck",
+      "relative_path": "functions/0x12e40.c",
+      "sha256": "05f6dd0d640d78819c4835c6e615738568b1edc051b7dcc94ead5634b700d663",
+      "status": "written"
+    },
+    {
+      "address": "0x12e4c",
+      "name": "strcmp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strcmp",
+      "relative_path": "functions/0x12e4c.c",
+      "sha256": "9759db0dab9c4335bc11f44ae8891f997f85b1a26a911653b1e253f0318d1e1c",
+      "status": "written"
+    },
+    {
+      "address": "0x12e58",
+      "name": "VideoDecoder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::video::VideoDecoder::VideoDecoder",
+      "relative_path": "functions/0x12e58.c",
+      "sha256": "43d91d5fe4a6446eee82d9105e4fb416aaa9b7acef275fc574c84a9b3c2730ce",
+      "status": "written"
+    },
+    {
+      "address": "0x12e64",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x12e64.c",
+      "sha256": "845eb91f2c2ca5020b6a934b102fb9678f5e556ec5c5a378432e3cff6684cb63",
+      "status": "written"
+    },
+    {
+      "address": "0x12e70",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x12e70.c",
+      "sha256": "6008076a8df5e3d1c8f4c602a2414c5a1e2dbe31f08a23d8ffc0956d5b0c28a4",
+      "status": "written"
+    },
+    {
+      "address": "0x12e94",
+      "name": "FUN_00012e94",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12e94.c",
+      "sha256": "d1f039b1c67c673bd741c71cb7e134d4c6e6be9d364b02524a0bbdfa72298250",
+      "status": "written"
+    },
+    {
+      "address": "0x12ec0",
+      "name": "FUN_00012ec0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12ec0.c",
+      "sha256": "9e7a0d4cc2ac939916ceb50d5be2e4e940a3be5a640d09de79eaf349f86139ec",
+      "status": "written"
+    },
+    {
+      "address": "0x12ef4",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12ef4.c",
+      "sha256": "32b996dc7b3f789f659dc00269b00167859f6d5531c7cca96e49d5bb560b5835",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12f34",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12f34.c",
+      "sha256": "b051d0bc0180b3e9caca55ce3ed2dd64e2de05f69ed95cc96a8230b0dda798d6",
+      "status": "written"
+    },
+    {
+      "address": "0x12f38",
+      "name": "~ServerDecoder",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerDecoder::~ServerDecoder",
+      "relative_path": "functions/0x12f38.c",
+      "sha256": "c659999ea5ac217b1dc90ed6a489a7ba70be6961255c8712507acb28d3f40dd4",
+      "status": "written"
+    },
+    {
+      "address": "0x12f64",
+      "name": "~ServerDecoder",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerDecoder::~ServerDecoder",
+      "relative_path": "functions/0x12f64.c",
+      "sha256": "305331cc21d69d89b514de238d2215dfbeeca0129ff99078f1fd4a78ca7698b9",
+      "status": "written"
+    },
+    {
+      "address": "0x12f6c",
+      "name": "~ServerDecoder",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerDecoder::~ServerDecoder",
+      "relative_path": "functions/0x12f6c.c",
+      "sha256": "35a50c25d1d47490f2f9fb4960e4178ecff1751629aaf1631c34d16913fb2fa1",
+      "status": "written"
+    },
+    {
+      "address": "0x12f80",
+      "name": "~ServerDecoder",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerDecoder::~ServerDecoder",
+      "relative_path": "functions/0x12f80.c",
+      "sha256": "cd66a3a823475815ac727f7962234e0a57a15dfefc695d1dab205f7d77935944",
+      "status": "written"
+    },
+    {
+      "address": "0x12f88",
+      "name": "transform",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerDecoder::transform",
+      "relative_path": "functions/0x12f88.c",
+      "sha256": "2249b8a7f52c97991b25dac31a90e21a60939a87b6c80f8a0849b379e0eee881",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13280",
+      "name": "ServerDecoder",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerDecoder::ServerDecoder",
+      "relative_path": "functions/0x13280.c",
+      "sha256": "50570f1ec4660cd863d604fddf9f8f43ce33eca5177719432d9f4e5e7b9f5dea",
+      "status": "written"
+    },
+    {
+      "address": "0x132bc",
+      "name": "~ServerRender",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerRender::~ServerRender",
+      "relative_path": "functions/0x132bc.c",
+      "sha256": "244459f9e4bef42e5e9de1d8eaf9d2c01377219d0bdab3f596c5c00ace6ab775",
+      "status": "written"
+    },
+    {
+      "address": "0x132dc",
+      "name": "~ServerRender",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerRender::~ServerRender",
+      "relative_path": "functions/0x132dc.c",
+      "sha256": "3f5782ba8b3665819f816df92fb3dd07e9e64a235d31c17b7973bad23f188f2c",
+      "status": "written"
+    },
+    {
+      "address": "0x132e4",
+      "name": "~ServerRender",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerRender::~ServerRender",
+      "relative_path": "functions/0x132e4.c",
+      "sha256": "28834f7236362365e7f4bfe60e98b48bdc0ca7d12db0462dd778b9650071b1b5",
+      "status": "written"
+    },
+    {
+      "address": "0x132f8",
+      "name": "~ServerRender",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerRender::~ServerRender",
+      "relative_path": "functions/0x132f8.c",
+      "sha256": "3a936f92c90a24396519309625f442b34cf3ebaa6f9aa92987507442a2b084e9",
+      "status": "written"
+    },
+    {
+      "address": "0x13300",
+      "name": "transform",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerRender::transform",
+      "relative_path": "functions/0x13300.c",
+      "sha256": "5f590a3f26776b0a3d7a68fa63258c3f394afc19f91b51ce745cdb28fe2d707b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13928",
+      "name": "transform",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerRender::transform",
+      "relative_path": "functions/0x13928.c",
+      "sha256": "ae0a93abe06f90142f4293756d596373617c88fd2527a577f7df6f9e3b6d22ed",
+      "status": "written"
+    },
+    {
+      "address": "0x13930",
+      "name": "ServerRender",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerRender::ServerRender",
+      "relative_path": "functions/0x13930.c",
+      "sha256": "82e71547fe308a19afe6937521d55d2d389c43279f1aa11f1f044a3809d52073",
+      "status": "written"
+    },
+    {
+      "address": "0x13960",
+      "name": "~ServerUiRender",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerUiRender::~ServerUiRender",
+      "relative_path": "functions/0x13960.c",
+      "sha256": "15fd4ddeeaaf41e06e5e89b25dcf266cf7433a6c2e8113988a32f25fe69cf0b7",
+      "status": "written"
+    },
+    {
+      "address": "0x13980",
+      "name": "~ServerUiRender",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerUiRender::~ServerUiRender",
+      "relative_path": "functions/0x13980.c",
+      "sha256": "311521788fa504b2f114ba64afe9557983f718172fd35b8242a09d29035bf402",
+      "status": "written"
+    },
+    {
+      "address": "0x13988",
+      "name": "~ServerUiRender",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerUiRender::~ServerUiRender",
+      "relative_path": "functions/0x13988.c",
+      "sha256": "b6973279c696d269b62539fe19b9b24275da7efcb6d981cb48c1d7e6ff99fd5b",
+      "status": "written"
+    },
+    {
+      "address": "0x1399c",
+      "name": "~ServerUiRender",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerUiRender::~ServerUiRender",
+      "relative_path": "functions/0x1399c.c",
+      "sha256": "41239b58108eaa92288d02a191b8105930245a0f699a94975920ce0c512ec899",
+      "status": "written"
+    },
+    {
+      "address": "0x139a4",
+      "name": "transform",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerUiRender::transform",
+      "relative_path": "functions/0x139a4.c",
+      "sha256": "59dbdb3e36080f5a23769185ca13e4fc28e347a990dde0b187a7daa0f21645e3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13c84",
+      "name": "transform",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerUiRender::transform",
+      "relative_path": "functions/0x13c84.c",
+      "sha256": "b37b9b437f53c12d9d056a8096185e6a2f42a91e43bf879b8a73f0a402e66ecc",
+      "status": "written"
+    },
+    {
+      "address": "0x13c8c",
+      "name": "ServerUiRender",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "video::ServerUiRender::ServerUiRender",
+      "relative_path": "functions/0x13c8c.c",
+      "sha256": "1d362ce9dfeec0a4619d11bab4f244afd4996fe97472d8a99eb92547105ca289",
+      "status": "written"
+    },
+    {
+      "address": "0x13cbc",
+      "name": "name",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoDecoderService::name",
+      "relative_path": "functions/0x13cbc.c",
+      "sha256": "32b87cfd81b0111c30cc1e1ef1eb7c8458b906585bdc66b0094339c1af16ca1d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13cc8",
+      "name": "~VideoDecoderService",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoDecoderService::~VideoDecoderService",
+      "relative_path": "functions/0x13cc8.c",
+      "sha256": "9de1aeca64c281eba710dfabf9e626a7f8c71af64cb8bf290cc69f26f7ff7da3",
+      "status": "written"
+    },
+    {
+      "address": "0x13cf4",
+      "name": "~VideoDecoderService",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoDecoderService::~VideoDecoderService",
+      "relative_path": "functions/0x13cf4.c",
+      "sha256": "a97938da987ed608575c0cd264b8196dbb3c66999b72fe65446b3ed370a95bb5",
+      "status": "written"
+    },
+    {
+      "address": "0x13d08",
+      "name": "destroyCallee",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoDecoderService::destroyCallee",
+      "relative_path": "functions/0x13d08.c",
+      "sha256": "b821b0a955f4ce36b0d5bf708785fc0f87d4a3af7305ed68eaa5632db2efd737",
+      "status": "written"
+    },
+    {
+      "address": "0x13d54",
+      "name": "createCallee",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoDecoderService::createCallee",
+      "relative_path": "functions/0x13d54.c",
+      "sha256": "e9d35629ed19be3cff5dddc95e3de4123f30ad02fdf623c4a3ece3a456bdb38c",
+      "status": "written"
+    },
+    {
+      "address": "0x13e6c",
+      "name": "VideoDecoderService",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoDecoderService::VideoDecoderService",
+      "relative_path": "functions/0x13e6c.c",
+      "sha256": "559a33bfef998ed0ff0db9f86c4dac182a7daceeccfed02165b237a4ef9e6378",
+      "status": "written"
+    },
+    {
+      "address": "0x13eb4",
+      "name": "name",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoRenderService::name",
+      "relative_path": "functions/0x13eb4.c",
+      "sha256": "6e37d4cae362be5bab472695c37c8d8e200810c71c8dcd7f27d4e17564ae239f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13ec0",
+      "name": "destroyCallee",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoRenderService::destroyCallee",
+      "relative_path": "functions/0x13ec0.c",
+      "sha256": "295b6f646bbe82421cadee6eb22126b357ad2f8b6e7ec808a634ec809fa0cb98",
+      "status": "written"
+    },
+    {
+      "address": "0x13ecc",
+      "name": "~VideoRenderService",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoRenderService::~VideoRenderService",
+      "relative_path": "functions/0x13ecc.c",
+      "sha256": "866b91363c5f5b821127eee67468ebb8a7827b1eeb418a84fade91aca85d69d9",
+      "status": "written"
+    },
+    {
+      "address": "0x13efc",
+      "name": "~VideoRenderService",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoRenderService::~VideoRenderService",
+      "relative_path": "functions/0x13efc.c",
+      "sha256": "0afebe769aae5d722683b74ea516617645e8353780136e36e5154cae44648a55",
+      "status": "written"
+    },
+    {
+      "address": "0x13f10",
+      "name": "createCallee",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoRenderService::createCallee",
+      "relative_path": "functions/0x13f10.c",
+      "sha256": "70885ec4b675464f78284f16b4fdb4ad3b8c1a7dec146bfd6bb23285277bfa51",
+      "status": "written"
+    },
+    {
+      "address": "0x14074",
+      "name": "VideoRenderService",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoRenderService::VideoRenderService",
+      "relative_path": "functions/0x14074.c",
+      "sha256": "5cd06d17757304f8a2ca6d65271064c1af3a1d712eea0b657dfe4d119300bfd1",
+      "status": "written"
+    },
+    {
+      "address": "0x140bc",
+      "name": "name",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoUiRenderService::name",
+      "relative_path": "functions/0x140bc.c",
+      "sha256": "32dc580b97426f616c231a9cece43c6dc92043def9539e5550137cb0d0ea05ed",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x140c8",
+      "name": "destroyCallee",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoUiRenderService::destroyCallee",
+      "relative_path": "functions/0x140c8.c",
+      "sha256": "34d5c903e42df8305a2c3a219fba8093f1c6a90935929e85a6d2b21b8ac33e9f",
+      "status": "written"
+    },
+    {
+      "address": "0x140d4",
+      "name": "~VideoUiRenderService",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoUiRenderService::~VideoUiRenderService",
+      "relative_path": "functions/0x140d4.c",
+      "sha256": "d741eea9ee91d1616e322b558e7638f179da989ecee4b9a01d10f674503ae53b",
+      "status": "written"
+    },
+    {
+      "address": "0x14100",
+      "name": "~VideoUiRenderService",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoUiRenderService::~VideoUiRenderService",
+      "relative_path": "functions/0x14100.c",
+      "sha256": "4cb3ce63341309ffdb1ed8fb6bec2392031367ec444390a038fbf11c0ef7d740",
+      "status": "written"
+    },
+    {
+      "address": "0x14114",
+      "name": "createCallee",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoUiRenderService::createCallee",
+      "relative_path": "functions/0x14114.c",
+      "sha256": "026d677da83174eeb668c2cfdff550ce16b6dab10b1c39e9c0543c9c8bbc9d0b",
+      "status": "written"
+    },
+    {
+      "address": "0x1421c",
+      "name": "VideoUiRenderService",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "VideoUiRenderService::VideoUiRenderService",
+      "relative_path": "functions/0x1421c.c",
+      "sha256": "f5f7c5374a66c86faf8690a7ef15311d2f5901022bc9d8766ae82a209d537c97",
+      "status": "written"
+    },
+    {
+      "address": "0x14264",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x14264.c",
+      "sha256": "bfdc08b7ed76df0a15bcf59c216fd36e069ff94307f63d512e6b7a4aef021416",
+      "status": "written"
+    }
+  ]
+}

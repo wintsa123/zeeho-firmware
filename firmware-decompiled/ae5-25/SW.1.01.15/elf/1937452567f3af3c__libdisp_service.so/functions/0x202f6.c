@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 MID_DISP_SetBgColor 的调用。
+// 名称：SetBgColor
+// 地址：0x202f6
+// 组件：libdisp_service.so
+// 反编译器：Ghidra 12.2
+
+/* dispctrl::DispControl::SetBgColor(unsigned char, unsigned char, unsigned char) */
+
+int __thiscall
+dispctrl::DispControl::SetBgColor(DispControl *this,uchar param_1,uchar param_2,uchar param_3)
+
+{
+  int iVar1;
+
+  iVar1 = MID_DISP_SetBgColor(param_1,param_2,param_3,param_3,param_3);
+  return -(uint)(iVar1 != 0);
+}

@@ -1,0 +1,66 @@
+// 功能：功能未能确认。
+// 名称：hsiphash_2u32
+// 地址：0xc06cb7d8
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+uint hsiphash_2u32(uint param_1,uint param_2,uint *param_3)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+
+  uVar3 = param_3[1];
+  uVar2 = uVar3 ^ param_1 ^ 0x74656462;
+  uVar1 = (*param_3 ^ 0x6c796765) + uVar2;
+  uVar5 = *param_3 + uVar3;
+  uVar2 = uVar1 ^ (uVar2 >> 0x18 | uVar2 << 8);
+  uVar3 = uVar5 ^ (uVar3 >> 0x1b | uVar3 << 5);
+  uVar6 = uVar2 + (uVar5 >> 0x10 | uVar5 * 0x10000);
+  uVar1 = uVar1 + uVar3;
+  uVar5 = uVar1 ^ (uVar3 >> 0x13 | uVar3 << 0xd);
+  uVar3 = uVar6 ^ (uVar2 >> 0x19 | uVar2 << 7) ^ param_2;
+  uVar2 = uVar3 + (uVar1 >> 0x10 | uVar1 * 0x10000);
+  uVar1 = (param_1 ^ uVar6) + uVar5;
+  uVar3 = uVar2 ^ (uVar3 >> 0x18 | uVar3 << 8);
+  uVar5 = uVar1 ^ (uVar5 >> 0x1b | uVar5 << 5);
+  uVar2 = uVar2 + uVar5;
+  uVar1 = uVar3 + (uVar1 >> 0x10 | uVar1 * 0x10000);
+  uVar4 = uVar2 ^ (uVar5 >> 0x13 | uVar5 << 0xd);
+  uVar5 = uVar1 ^ (uVar3 >> 0x19 | uVar3 << 7);
+  uVar6 = uVar5 ^ 0x8000000;
+  uVar1 = (param_2 ^ uVar1) + uVar4;
+  uVar3 = uVar6 + (uVar2 >> 0x10 | uVar2 * 0x10000);
+  uVar4 = uVar1 ^ (uVar4 >> 0x1b | uVar4 << 5);
+  uVar2 = uVar3 ^ (uVar6 >> 0x18 | uVar5 << 8);
+  uVar3 = uVar3 + uVar4;
+  uVar1 = uVar2 + (uVar1 >> 0x10 | uVar1 * 0x10000);
+  uVar6 = uVar1 ^ (uVar2 >> 0x19 | uVar2 << 7);
+  uVar5 = uVar3 ^ (uVar4 >> 0x13 | uVar4 << 0xd);
+  uVar2 = (uVar1 ^ 0x8000000) + uVar5;
+  uVar1 = ((uVar3 >> 0x10 | uVar3 * 0x10000) ^ 0xff) + uVar6;
+  uVar3 = uVar2 ^ (uVar5 >> 0x1b | uVar5 << 5);
+  uVar5 = uVar1 ^ (uVar6 >> 0x18 | uVar6 << 8);
+  uVar1 = uVar1 + uVar3;
+  uVar2 = uVar5 + (uVar2 >> 0x10 | uVar2 * 0x10000);
+  uVar3 = uVar1 ^ (uVar3 >> 0x13 | uVar3 << 0xd);
+  uVar5 = uVar2 ^ (uVar5 >> 0x19 | uVar5 << 7);
+  uVar2 = uVar2 + uVar3;
+  uVar1 = uVar5 + (uVar1 >> 0x10 | uVar1 * 0x10000);
+  uVar3 = uVar2 ^ (uVar3 >> 0x1b | uVar3 << 5);
+  uVar5 = uVar1 ^ (uVar5 >> 0x18 | uVar5 << 8);
+  uVar1 = uVar1 + uVar3;
+  uVar2 = uVar5 + (uVar2 >> 0x10 | uVar2 * 0x10000);
+  uVar3 = uVar1 ^ (uVar3 >> 0x13 | uVar3 << 0xd);
+  uVar5 = uVar2 ^ (uVar5 >> 0x19 | uVar5 << 7);
+  uVar2 = uVar2 + uVar3;
+  uVar1 = uVar5 + (uVar1 >> 0x10 | uVar1 * 0x10000);
+  uVar3 = uVar2 ^ (uVar3 >> 0x1b | uVar3 << 5);
+  uVar5 = uVar1 ^ (uVar5 >> 0x18 | uVar5 << 8);
+  return uVar5 + (uVar2 >> 0x10 | uVar2 * 0x10000) ^ (uVar5 >> 0x19 | uVar5 << 7) ^ uVar3 + uVar1 ^
+         (uVar3 >> 0x13 | uVar3 << 0xd);
+}

@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 free 的调用。
+// 名称：globfree
+// 地址：0x41de8ee0
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+void globfree(glob_t *__pglob)
+
+{
+  char **__ptr;
+  int iVar1;
+  uint uVar2;
+
+  __ptr = __pglob->gl_pathv;
+  if (__ptr != (char **)0x0) {
+    if (__pglob->gl_pathc != 0) {
+      uVar2 = 0;
+      do {
+        iVar1 = __pglob->gl_offs + uVar2;
+        uVar2 = uVar2 + 1;
+        free(__ptr[iVar1]);
+        __ptr = __pglob->gl_pathv;
+      } while (uVar2 < __pglob->gl_pathc);
+    }
+    free(__ptr);
+    __pglob->gl_pathv = (char **)0x0;
+  }
+  return;
+}

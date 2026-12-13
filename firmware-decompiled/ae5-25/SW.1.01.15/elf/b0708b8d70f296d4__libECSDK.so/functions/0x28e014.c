@@ -1,0 +1,18 @@
+// 功能：构造 wstring 对象。
+// 名称：wstring
+// 地址：0x28e014
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::wstring::wstring(std::__cxx11::wstring const&) */
+
+wstring * __thiscall std::__cxx11::wstring::wstring(wstring *this,wstring *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = *(int *)(param_1 + 4);
+  *(wstring **)this = this + 8;
+  _M_construct<wchar_t*>(this,*(int *)param_1,*(int *)param_1 + iVar1 * 4,0);
+  return this;
+}

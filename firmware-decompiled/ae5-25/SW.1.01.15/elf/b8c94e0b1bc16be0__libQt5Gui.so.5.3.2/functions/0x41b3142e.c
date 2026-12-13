@@ -1,0 +1,19 @@
+// 功能：功能未能确认；检查条件 param_2 != 0。
+// 名称：FUN_41b3142e
+// 地址：0x41b3142e
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_41b3142e(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  uVar2 = 0;
+  if (param_2 != 0) {
+    iVar1 = FUN_41b34418();
+    uVar2 = *(undefined4 *)(iVar1 + 0x84);
+  }
+  return uVar2;
+}

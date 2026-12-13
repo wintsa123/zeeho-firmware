@@ -1,0 +1,114 @@
+// 功能：功能未能确认；可见对 rtw_hal_read_rfreg、printk 的调用。
+// 名称：rtw_rf_set_tx_gain_offset
+// 地址：0x47e9c
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_rf_set_tx_gain_offset(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  undefined1 *puVar2;
+  int iVar3;
+
+  puVar2 = *(undefined1 **)(param_1 + 0x14);
+  iVar3 = param_2;
+  if (2 < (byte)(puVar2[1] - 0x20)) {
+    if (3 < rtw_drv_log_level) {
+      uVar1 = rtw_hal_read_rfreg(param_1,param_2,0x55,0xffffffff);
+      printk("%s%sRTW: kfree gain_offset 0x55:0x%x ",&_LC0,&_LC0,uVar1);
+      goto LAB_00047f08;
+    }
+    switch(*puVar2) {
+    case 6:
+    case 10:
+    case 0xc:
+    case 0xe:
+    case 0xf:
+    case 0x11:
+      goto switchD_00047f86_caseD_6;
+    default:
+switchD_00047f12_caseD_7:
+      warn_slowpath_null("../sdk/wifi/drivers/rtl8733bs/core/rtw_rf.c",0x9ac);
+      goto LAB_00047ffe;
+    }
+  }
+  if (param_2 == 0) {
+    if (rtw_drv_log_level < 4) {
+      switch(*puVar2) {
+      case 6:
+      case 10:
+      case 0xc:
+      case 0xe:
+      case 0xf:
+      case 0x11:
+        goto switchD_00047ec8_caseD_6;
+      default:
+        goto switchD_00047f12_caseD_7;
+      }
+    }
+    uVar1 = rtw_hal_read_rfreg(param_1,0,0x55,0xffffffff);
+    printk("%s%sRTW: kfree gain_offset 0x55:0x%x ",&_LC0,&_LC0,uVar1);
+    goto LAB_00047f08;
+  }
+  if (param_2 == 1) {
+    if (3 < rtw_drv_log_level) {
+      uVar1 = rtw_hal_read_rfreg(param_1,0,0x65,0xffffffff);
+      printk("%s%sRTW: kfree gain_offset 0x65:0x%x ",&_LC0,&_LC0,uVar1);
+      iVar3 = 0;
+      goto LAB_00047f08;
+    }
+    switch(*puVar2) {
+    case 6:
+    case 10:
+    case 0xc:
+    case 0xe:
+    case 0xf:
+    case 0x11:
+      iVar3 = 0;
+      break;
+    default:
+      iVar3 = 0;
+      goto switchD_00047f12_caseD_7;
+    }
+  }
+  else {
+    iVar3 = 0;
+LAB_00047f08:
+    switch(**(undefined1 **)(param_1 + 0x14)) {
+    case 6:
+    case 10:
+    case 0xc:
+    case 0xe:
+    case 0xf:
+    case 0x11:
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: \nkfree by PhyDM on the sw CH. path %d\n",&_LC0,&_LC0,param_2);
+      }
+      break;
+    default:
+      goto switchD_00047f12_caseD_7;
+    }
+LAB_00047ffe:
+    if (2 < (byte)(*(char *)(*(int *)(param_1 + 0x14) + 1) - 0x20U)) {
+      param_2 = iVar3;
+switchD_00047f86_caseD_6:
+      uVar1 = rtw_hal_read_rfreg(param_1,param_2,0x55,0xffffffff);
+      goto LAB_00048014;
+    }
+    if (param_2 == 0) goto switchD_00047ec8_caseD_6;
+    if (param_2 != 1) {
+      uVar1 = 0;
+      goto LAB_00048014;
+    }
+  }
+  uVar1 = rtw_hal_read_rfreg(param_1,iVar3,0x65,0xffffffff);
+LAB_00048014:
+  if (3 < rtw_drv_log_level) {
+    printk("%s%sRTW:  after :0x%x\n",&_LC0,&_LC0,uVar1);
+  }
+  return;
+switchD_00047ec8_caseD_6:
+  uVar1 = rtw_hal_read_rfreg(param_1,iVar3,0x55,0xffffffff);
+  goto LAB_00048014;
+}

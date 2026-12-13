@@ -1,0 +1,202 @@
+// 功能：功能未能确认；检查条件 param_2 == 0。
+// 名称：FUN_00161c04
+// 地址：0x161c04
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_00161c04(undefined2 *param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined2 uVar5;
+  int iVar6;
+  uint uVar7;
+  int iVar8;
+  uint uVar9;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+  uint uVar13;
+  int iVar14;
+  uint uVar15;
+  int iVar16;
+  uint uVar17;
+  int iVar18;
+  uint uVar19;
+  uint uVar20;
+  uint uVar21;
+  uint uVar22;
+  uint uVar23;
+  uint uVar24;
+  uint uVar25;
+  int iVar26;
+  uint uVar27;
+  uint uVar28;
+  int iVar29;
+  int iVar30;
+  uint local_78;
+  uint local_70;
+  uint local_6c;
+  uint local_68;
+  uint local_60;
+  int local_4c;
+  int local_48;
+  int local_44;
+  int local_40;
+  int local_3c;
+
+  uVar9 = param_4 >> 1;
+  if (param_2 == 0) {
+    uVar7 = (uint)(ushort)param_1[-uVar9];
+    uVar15 = uVar7;
+  }
+  else {
+    uVar7 = (uint)(ushort)param_1[-uVar9];
+    uVar15 = (uint)(ushort)param_1[~uVar9];
+  }
+  uVar19 = (uint)(ushort)param_1[1 - uVar9];
+  uVar24 = (uint)(ushort)param_1[3 - uVar9];
+  uVar21 = (uint)(ushort)param_1[2 - uVar9];
+  uVar17 = (uint)(ushort)param_1[4 - uVar9];
+  uVar27 = (uint)(ushort)param_1[5 - uVar9];
+  uVar22 = (uint)(ushort)param_1[6 - uVar9];
+  uVar13 = (uint)(ushort)param_1[7 - uVar9];
+  iVar2 = (int)(uVar21 + uVar24 * 2 + uVar17 + 2) >> 2;
+  iVar10 = (int)(uVar7 + uVar19 * 2 + uVar21 + 2) >> 2;
+  iVar11 = (int)(uVar19 + uVar21 * 2 + uVar24 + 2) >> 2;
+  iVar3 = (int)(uVar24 + uVar17 * 2 + uVar27 + 2) >> 2;
+  iVar4 = (int)(uVar17 + uVar27 * 2 + uVar22 + 2) >> 2;
+  iVar12 = (int)(uVar27 + uVar22 * 2 + uVar13 + 2) >> 2;
+  if (param_3 == 0) {
+    iVar16 = uVar13 * 2;
+    iVar8 = uVar13 * 3;
+    uVar17 = uVar13;
+    uVar21 = uVar13;
+    iVar1 = iVar8;
+    local_78 = uVar13;
+    local_70 = uVar13;
+    local_6c = uVar13;
+    local_68 = uVar13;
+    local_60 = uVar13;
+    local_4c = iVar8;
+    local_48 = iVar8;
+    local_44 = iVar8;
+    local_40 = iVar8;
+    local_3c = iVar8;
+  }
+  else {
+    uVar23 = (uint)(ushort)param_1[0xb - uVar9];
+    uVar28 = (uint)(ushort)param_1[9 - uVar9];
+    uVar27 = (uint)(ushort)param_1[8 - uVar9];
+    uVar25 = (uint)(ushort)param_1[0xc - uVar9];
+    uVar21 = (uint)(ushort)param_1[10 - uVar9];
+    iVar1 = uVar13 * 2;
+    uVar24 = (uint)(ushort)param_1[0xd - uVar9];
+    uVar20 = (uint)(ushort)param_1[0xe - uVar9];
+    uVar17 = (int)(uVar21 + uVar27 + uVar28 * 2 + 2) >> 2;
+    local_78 = (int)(uVar21 + uVar23 * 2 + uVar25 + 2) >> 2;
+    local_68 = (int)(uVar28 + uVar21 * 2 + uVar23 + 2) >> 2;
+    uVar21 = (int)(uVar25 + uVar24 * 2 + uVar20 + 2) >> 2;
+    local_70 = (int)(uVar24 + uVar23 + uVar25 * 2 + 2) >> 2;
+    uVar13 = (int)(uVar28 + uVar13 + uVar27 * 2 + 2) >> 2;
+    local_6c = (int)(uVar24 + uVar20 * 2 + (uint)(ushort)param_1[0xf - uVar9] + 2) >> 2;
+    iVar16 = uVar13 << 1;
+    iVar8 = uVar13 + uVar17 * 2;
+    iVar1 = uVar27 + iVar1;
+    local_60 = (int)(uVar20 + (uint)(ushort)param_1[0xf - uVar9] * 3 + 2) >> 2;
+    local_4c = uVar17 + local_68 * 2;
+    local_48 = local_68 + local_78 * 2;
+    local_44 = local_78 + local_70 * 2;
+    local_40 = local_70 + uVar21 * 2;
+    local_3c = uVar21 + local_6c * 2;
+  }
+  iVar29 = (int)(iVar1 + uVar22 + 2) >> 2;
+  iVar18 = uVar9 + 1;
+  iVar26 = uVar9 * 6;
+  iVar30 = uVar9 * 2;
+  iVar14 = uVar9 * 4;
+  iVar1 = uVar9 * 3;
+  iVar6 = uVar9 * 5;
+  *param_1 = (short)(((int)(uVar15 + uVar7 * 2 + uVar19 + 2) >> 2) + iVar10 * 2 + iVar11 + 2 >> 2);
+  uVar5 = (undefined2)((iVar10 + iVar11 * 2 + iVar2 + 2U & 0x3ffff) >> 2);
+  param_1[1] = uVar5;
+  param_1[uVar9] = uVar5;
+  uVar5 = (undefined2)((iVar11 + iVar2 * 2 + iVar3 + 2U & 0x3ffff) >> 2);
+  param_1[2] = uVar5;
+  param_1[iVar18] = uVar5;
+  param_1[uVar9 * 2] = uVar5;
+  iVar10 = uVar9 * 7;
+  uVar5 = (undefined2)((iVar2 + iVar3 * 2 + iVar4 + 2U & 0x3ffff) >> 2);
+  param_1[3] = uVar5;
+  param_1[uVar9 + 2] = uVar5;
+  param_1[iVar30 + 1] = uVar5;
+  param_1[uVar9 * 3] = uVar5;
+  uVar5 = (undefined2)((iVar3 + iVar4 * 2 + iVar12 + 2U & 0x3ffff) >> 2);
+  param_1[4] = uVar5;
+  param_1[uVar9 + 3] = uVar5;
+  param_1[iVar18 * 2] = uVar5;
+  param_1[iVar1 + 1] = uVar5;
+  param_1[uVar9 * 4] = uVar5;
+  uVar5 = (undefined2)((iVar4 + iVar12 * 2 + iVar29 + 2U & 0x3ffff) >> 2);
+  param_1[5] = uVar5;
+  param_1[uVar9 + 4] = uVar5;
+  param_1[iVar30 + 3] = uVar5;
+  param_1[iVar1 + 2] = uVar5;
+  param_1[iVar14 + 1] = uVar5;
+  param_1[uVar9 * 5] = uVar5;
+  uVar5 = (undefined2)((iVar12 + iVar29 * 2 + uVar13 + 2 & 0x3ffff) >> 2);
+  param_1[6] = uVar5;
+  param_1[uVar9 + 5] = uVar5;
+  param_1[iVar18 * 2 + 2] = uVar5;
+  param_1[iVar18 * 3] = uVar5;
+  param_1[iVar14 + 2] = uVar5;
+  param_1[iVar6 + 1] = uVar5;
+  param_1[uVar9 * 6] = uVar5;
+  uVar5 = (undefined2)((iVar16 + iVar29 + uVar17 + 2 & 0x3ffff) >> 2);
+  param_1[7] = uVar5;
+  param_1[uVar9 + 6] = uVar5;
+  param_1[iVar30 + 5] = uVar5;
+  param_1[iVar1 + 4] = uVar5;
+  param_1[iVar14 + 3] = uVar5;
+  param_1[iVar6 + 2] = uVar5;
+  param_1[iVar26 + 1] = uVar5;
+  param_1[uVar9 * 7] = uVar5;
+  uVar5 = (undefined2)((local_68 + iVar8 + 2 & 0x3ffff) >> 2);
+  param_1[uVar9 + 7] = uVar5;
+  param_1[iVar18 * 2 + 4] = uVar5;
+  param_1[iVar1 + 5] = uVar5;
+  param_1[iVar18 * 4] = uVar5;
+  param_1[iVar6 + 3] = uVar5;
+  param_1[iVar26 + 2] = uVar5;
+  param_1[iVar10 + 1] = uVar5;
+  uVar5 = (undefined2)((local_78 + local_4c + 2 & 0x3ffff) >> 2);
+  param_1[iVar30 + 7] = uVar5;
+  param_1[iVar18 * 3 + 3] = uVar5;
+  param_1[iVar14 + 5] = uVar5;
+  param_1[iVar6 + 4] = uVar5;
+  param_1[iVar26 + 3] = uVar5;
+  param_1[iVar10 + 2] = uVar5;
+  uVar5 = (undefined2)((local_70 + local_48 + 2 & 0x3ffff) >> 2);
+  param_1[iVar1 + 7] = uVar5;
+  param_1[iVar14 + 6] = uVar5;
+  param_1[iVar18 * 5] = uVar5;
+  param_1[iVar26 + 4] = uVar5;
+  param_1[iVar10 + 3] = uVar5;
+  uVar5 = (undefined2)((uVar21 + local_44 + 2 & 0x3ffff) >> 2);
+  param_1[iVar14 + 7] = uVar5;
+  param_1[iVar6 + 6] = uVar5;
+  param_1[iVar26 + 5] = uVar5;
+  param_1[iVar10 + 4] = uVar5;
+  uVar5 = (undefined2)((local_40 + local_6c + 2 & 0x3ffff) >> 2);
+  param_1[iVar6 + 7] = uVar5;
+  param_1[iVar18 * 6] = uVar5;
+  param_1[iVar10 + 5] = uVar5;
+  uVar5 = (undefined2)((local_3c + local_60 + 2 & 0x3ffff) >> 2);
+  param_1[iVar26 + 7] = uVar5;
+  param_1[iVar10 + 6] = uVar5;
+  param_1[iVar18 * 7] = (short)((int)(local_60 * 3 + local_6c + 2) >> 2);
+  return;
+}

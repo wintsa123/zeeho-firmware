@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 inflateReset 的调用。
+// 名称：png_reset_zstream
+// 地址：0x153dc
+// 组件：libpng16.so.16.2.0
+// 反编译器：Ghidra 12.2
+
+undefined4 png_reset_zstream(int param_1)
+
+{
+  undefined4 uVar1;
+
+  if (param_1 == 0) {
+    return 0xfffffffe;
+  }
+  uVar1 = inflateReset(param_1 + 0x1cc);
+  return uVar1;
+}

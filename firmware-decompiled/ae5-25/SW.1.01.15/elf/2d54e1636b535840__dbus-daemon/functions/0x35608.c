@@ -1,0 +1,18 @@
+// 功能：功能未能确认；函数体调用了 FUN_0002f9f0、FUN_0001ff4c。
+// 名称：FUN_00035608
+// 地址：0x35608
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00035608(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+
+  iVar1 = FUN_0002f9f0(param_1 + 0x20);
+  if (iVar1 == 0) {
+    return 0;
+  }
+  FUN_0001ff4c(param_2);
+  return 1;
+}

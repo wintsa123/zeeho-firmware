@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 _rtw_read8、_rtw_write8 的调用。
+// 名称：halwifionly_bitmaskwrite1byte
+// 地址：0xa8e74
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void halwifionly_bitmaskwrite1byte(undefined4 *param_1,undefined4 param_2,uint param_3,uint param_4)
+
+{
+  char cVar1;
+  uint uVar2;
+  uint uVar3;
+  undefined4 uVar4;
+
+  uVar4 = *param_1;
+  if (param_3 != 0xff) {
+    cVar1 = _rtw_read8(uVar4);
+    if ((param_3 & 1) == 0) {
+      uVar3 = 1;
+      do {
+        uVar2 = uVar3 & 0xff;
+        if (((int)param_3 >> (uVar3 & 0xff) & 1U) != 0) break;
+        uVar2 = uVar2 + 1 & 0xff;
+        uVar3 = uVar3 + 1;
+      } while (uVar3 != 8);
+    }
+    else {
+      uVar2 = 0;
+    }
+    param_4 = ((int)cVar1 ^ (param_4 << uVar2 ^ (int)cVar1) & param_3) & 0xff;
+  }
+  _rtw_write8(uVar4,param_2,param_4);
+  return;
+}

@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 operator_new 的调用。
+// 名称：FUN_0001a060
+// 地址：0x1a060
+// 组件：libqlinuxfb.so
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_0001a060(undefined4 *param_1,undefined4 param_2)
+
+{
+  undefined4 *puVar1;
+  void *pvVar2;
+
+  *param_1 = &PTR_FUN_0001a0c8_1_000337dc;
+  puVar1 = operator_new(4);
+  param_1[3] = puVar1;
+  *puVar1 = &PTR_FUN_0001d148_1_00033b50;
+  puVar1 = operator_new(0xc);
+  *puVar1 = &PTR_FUN_00021e4c_1_0003375c;
+  param_1[4] = puVar1;
+  puVar1[1] = &QArrayData::shared_null;
+  puVar1[2] = &QArrayData::shared_null;
+  param_1[5] = 0;
+  pvVar2 = operator_new(0x9c);
+  FUN_0001a2b2(pvVar2,param_2);
+  param_1[1] = pvVar2;
+  return param_1;
+}

@@ -1,0 +1,18 @@
+// 功能：析构 _List_impl 对象。
+// 名称：~_List_impl
+// 地址：0x17d018
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::_List_base<AlibabaCloud::OSS::CORSRule, std::allocator<AlibabaCloud::OSS::CORSRule>
+   >::_List_impl::~_List_impl() */
+
+_List_impl * __thiscall
+std::__cxx11::_List_base<AlibabaCloud::OSS::CORSRule,std::allocator<AlibabaCloud::OSS::CORSRule>>::
+_List_impl::~_List_impl(_List_impl *this)
+
+{
+  allocator<std::_List_node<AlibabaCloud::OSS::CORSRule>>::~allocator
+            ((allocator<std::_List_node<AlibabaCloud::OSS::CORSRule>> *)this);
+  return this;
+}

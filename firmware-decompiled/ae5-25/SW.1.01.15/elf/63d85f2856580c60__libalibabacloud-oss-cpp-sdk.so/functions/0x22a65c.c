@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、string 的调用。
+// 名称：FUN_0022a65c
+// 地址：0x22a65c
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0022a65c(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  string asStack_20 [24];
+
+  FUN_0022a5ba(asStack_20,param_2);
+  uVar1 = std::__cxx11::string::c_str();
+  FUN_0022a510(param_1,uVar1);
+  std::__cxx11::string::~string(asStack_20);
+  return param_1;
+}

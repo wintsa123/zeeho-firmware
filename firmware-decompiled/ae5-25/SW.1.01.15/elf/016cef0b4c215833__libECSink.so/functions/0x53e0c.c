@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 __deque_buf_size、allocate 的调用。
+// 名称：_M_allocate_node
+// 地址：0x53e0c
+// 组件：libECSink.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Deque_base<std::shared_ptr<OALWorkItem>, std::allocator<std::shared_ptr<OALWorkItem> >
+   >::_M_allocate_node() */
+
+undefined4 __thiscall
+std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::
+_M_allocate_node(_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>
+                 *this)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+
+  uVar1 = __deque_buf_size(8);
+  uVar2 = allocator_traits<std::allocator<std::shared_ptr<OALWorkItem>>>::allocate
+                    ((allocator *)this,uVar1);
+  return uVar2;
+}

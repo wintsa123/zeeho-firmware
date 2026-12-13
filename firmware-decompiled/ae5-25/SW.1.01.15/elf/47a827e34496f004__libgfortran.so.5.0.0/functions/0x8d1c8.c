@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见将 300 写入 param_1 偏移 0xd8 处的操作。
+// 名称：FUN_0008d1c8
+// 地址：0x8d1c8
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_0008d1c8(int param_1,undefined1 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined1 *puVar2;
+  int iVar3;
+
+  iVar1 = *(int *)(param_1 + 0xe4);
+  if (iVar1 == 0) {
+    puVar2 = (undefined1 *)FUN_000229f8(300,1,param_3,param_4,param_4);
+    *(undefined4 *)(param_1 + 0xd8) = 300;
+    *(undefined4 *)(param_1 + 0xdc) = 1;
+    *(undefined1 **)(param_1 + 0xe4) = puVar2;
+    *puVar2 = param_2;
+    return;
+  }
+  iVar3 = *(int *)(param_1 + 0xdc);
+  if (*(int *)(param_1 + 0xd8) <= iVar3) {
+    *(int *)(param_1 + 0xd8) = *(int *)(param_1 + 0xd8) << 1;
+    iVar1 = FUN_00022a1c();
+    iVar3 = *(int *)(param_1 + 0xdc);
+    *(int *)(param_1 + 0xe4) = iVar1;
+  }
+  *(int *)(param_1 + 0xdc) = iVar3 + 1;
+  *(undefined1 *)(iVar1 + iVar3) = param_2;
+  return;
+}

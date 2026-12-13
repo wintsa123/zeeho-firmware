@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 strncpy、IPC_FunctionCall 的调用。
+// 名称：PFC_Get_Key_Priv
+// 地址：0x21c8c
+// 组件：libpfc_service.so
+// 反编译器：Ghidra 12.2
+
+undefined4 PFC_Get_Key_Priv(char *param_1)
+
+{
+  undefined4 uVar1;
+  undefined2 local_2c [2];
+  int local_28;
+  char acStack_20 [16];
+
+  local_2c[0] = 0x6005;
+  local_28 = 0;
+  strncpy(acStack_20,param_1,0x10);
+  uVar1 = IPC_FunctionCall(0xf,local_2c,0x1c);
+  if (local_28 == 0) {
+    strncpy(param_1,acStack_20,0x10);
+  }
+  return uVar1;
+}

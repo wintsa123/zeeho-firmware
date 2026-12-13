@@ -1,0 +1,67 @@
+// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 名称：FUN_ram_02e4a7cc
+// 地址：0x2e4a7cc
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+int FUN_ram_02e4a7cc(int param_1)
+
+{
+  char *pcVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int unaff_gp;
+
+  FUN_ram_02d1adfc(*(undefined4 *)(unaff_gp + 0x1088),0xffffffff);
+  FUN_ram_02e6869e("[%s]%s:",&DAT_ram_02e77010,"AUD_Set_Pause");
+  FUN_ram_02e6869e("mediaType ID: %d\n",param_1);
+  if (9 < param_1 - 1U) {
+    FUN_ram_02e6869e("[%s]%s:w:",&DAT_ram_02e77010,"AUD_Set_Pause");
+    pcVar1 = "invalid mediaType: %d\n";
+    goto LAB_ram_02e4a910;
+  }
+  FUN_ram_02e48ad0();
+  iVar3 = 0;
+  if (param_1 - 1U < 2) {
+    iVar3 = FUN_ram_02e5cc40(param_1);
+    iVar3 = -(uint)(iVar3 != 0);
+LAB_ram_02e4a88c:
+    switch(param_1) {
+    case 1:
+      uVar2 = 0x5e;
+      break;
+    case 2:
+      uVar2 = 0x6e;
+      break;
+    case 3:
+      uVar2 = 0x8e;
+      break;
+    case 4:
+    case 5:
+    case 6:
+      goto switchD_ram_02e4a8a0_caseD_4;
+    default:
+      FUN_ram_02e6869e("[%s]%s:w:",&DAT_ram_02e77010,"AUD_Set_Pause");
+      pcVar1 = "Error Codec ID %d for FF_RATIO";
+LAB_ram_02e4a910:
+      FUN_ram_02e6869e(pcVar1,param_1);
+      FUN_ram_02d1adb8(*(undefined4 *)(unaff_gp + 0x1088));
+      return -10;
+    }
+    FUN_ram_02e5e2d4(uVar2,0);
+  }
+  else {
+    if (param_1 != 6) goto LAB_ram_02e4a88c;
+    FUN_ram_02e6869e("[%s]%s:",&DAT_ram_02e77010,"AUD_Set_Pause");
+    FUN_ram_02e6869e("pause HF codec & ASR \n");
+    FUN_ram_02e5cc40(3);
+    FUN_ram_02e5cc40(6);
+    iVar3 = 0;
+switchD_ram_02e4a8a0_caseD_4:
+    FUN_ram_02e6869e("[%s]%s:w:",&DAT_ram_02e77010,"AUD_Set_Pause");
+    FUN_ram_02e6869e("Encoder did not re-initialize FF ratio\n");
+  }
+  FUN_ram_02e5cf44(5,2,0,0);
+  FUN_ram_02d1adb8(*(undefined4 *)(unaff_gp + 0x1088));
+  return iVar3;
+}

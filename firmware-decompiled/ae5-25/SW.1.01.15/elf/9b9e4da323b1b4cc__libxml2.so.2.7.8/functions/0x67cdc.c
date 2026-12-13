@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见调用方 xmlNanoHTTPMethodRedir。
+// 名称：FUN_00067cdc
+// 地址：0x67cdc
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00067cdc(int param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+  char *pcVar4;
+  char *pcVar5;
+  char local_1018 [4095];
+  undefined1 local_19;
+
+  pcVar5 = local_1018;
+  do {
+    if (*(int *)(param_1 + 0x30) == *(int *)(param_1 + 0x2c)) {
+      iVar2 = FUN_00067b80(param_1);
+      if (iVar2 == 0) {
+        if (pcVar5 == local_1018) {
+          return 0;
+        }
+        *pcVar5 = '\0';
+        goto LAB_00067d1c;
+      }
+      if (iVar2 == -1) {
+        return 0;
+      }
+    }
+    pcVar4 = *(char **)(param_1 + 0x30);
+    *(char **)(param_1 + 0x30) = pcVar4 + 1;
+    cVar1 = *pcVar4;
+    *pcVar5 = cVar1;
+    if (cVar1 == '\n') {
+      *pcVar5 = '\0';
+      goto LAB_00067d1c;
+    }
+    if (cVar1 != '\r') {
+      pcVar5 = pcVar5 + 1;
+    }
+  } while ((int)pcVar5 - (int)local_1018 < 0xfff);
+  local_19 = 0;
+LAB_00067d1c:
+  uVar3 = (*xmlMemStrdup)(local_1018);
+  return uVar3;
+}

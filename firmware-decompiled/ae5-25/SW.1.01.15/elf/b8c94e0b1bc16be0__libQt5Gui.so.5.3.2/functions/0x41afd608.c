@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见对 QListData::realloc、QListData::detach 的调用。
+// 名称：FUN_41afd608
+// 地址：0x41afd608
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int * FUN_41afd608(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  Node *pNVar2;
+  undefined4 *puVar3;
+  Key *this;
+  int iVar4;
+  int iVar5;
+
+  iVar4 = *param_2;
+  *param_1 = (int)&QListData::shared_null;
+  if (_operator>> < *(int *)(iVar4 + 0xc)) {
+    if (QListData::shared_null < 2) {
+      QListData::realloc((int)param_1);
+    }
+    else {
+      iVar4 = _intersect * 4;
+      uVar1 = QListData::detach((int)param_1);
+      iVar5 = *param_1;
+      FUN_41afc540(iVar5 + 0x10 + *(int *)(iVar5 + 8) * 4,iVar5 + 0x10 + *(int *)(iVar5 + 0xc) * 4,
+                   operator_new + iVar4,*(int *)(iVar5 + 8),param_4);
+      iVar4 = FUN_41ad6ab4(uVar1);
+      if (iVar4 == 0) {
+        FUN_41afc57e(uVar1);
+      }
+    }
+  }
+  for (pNVar2 = (Node *)QHashData::firstNode((QHashData *)*param_2); (Node *)*param_2 != pNVar2;
+      pNVar2 = (Node *)QHashData::nextNode(pNVar2)) {
+    if (*(uint *)*param_1 < 2) {
+      puVar3 = (undefined4 *)QListData::append();
+    }
+    else {
+      puVar3 = (undefined4 *)FUN_41afd590(param_1,0x7fffffff,1);
+    }
+    this = operator_new(4);
+    QPixmapCache::Key::Key(this,(Key *)(pNVar2 + 8));
+    *puVar3 = this;
+  }
+  return param_1;
+}

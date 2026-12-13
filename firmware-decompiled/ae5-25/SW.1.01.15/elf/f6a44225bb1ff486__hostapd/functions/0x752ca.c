@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 strlen、PKCS5_PBKDF2_HMAC_SHA1 的调用。
+// 名称：FUN_000752ca
+// 地址：0x752ca
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_000752ca(char *param_1,uchar *param_2,int param_3,int param_4,uchar *param_5,int param_6)
+
+{
+  size_t passlen;
+  int iVar1;
+  undefined4 uVar2;
+
+  passlen = strlen(param_1);
+  iVar1 = PKCS5_PBKDF2_HMAC_SHA1(param_1,passlen,param_2,param_3,param_4,param_6,param_5);
+  uVar2 = 0;
+  if (iVar1 != 1) {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}

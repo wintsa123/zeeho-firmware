@@ -1,0 +1,17 @@
+// 功能：通过过程链接表转发对 std::__uninitialized_default_n_1::__uninit_default_n 的调用。
+// 名称：__uninit_default_n<std::pair<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>*,unsigned_int>
+// 地址：0x15ed94
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+pair * std::__uninitialized_default_n_1<false>::
+       __uninit_default_n<std::pair<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>*,unsigned_int>
+                 (pair *param_1,uint param_2)
+
+{
+  pair *ppVar1;
+
+  ppVar1 = __uninit_default_n<std::pair<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>*,unsigned_int>
+                     (param_1,param_2);
+  return ppVar1;
+}

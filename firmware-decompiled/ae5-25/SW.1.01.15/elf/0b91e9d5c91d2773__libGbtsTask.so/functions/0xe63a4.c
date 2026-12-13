@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 Send_HCI_Reject_Connection 的调用。
+// 名称：Send_HCI_Reject_Connection
+// 地址：0xe63a4
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void Send_HCI_Reject_Connection(void)
+
+{
+  Send_HCI_Reject_Connection();
+  return;
+}

@@ -1,0 +1,70 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_00020188
+// 地址：0x20188
+// 组件：libswscale.so.3.1.101
+// 反编译器：Ghidra 12.2
+
+void FUN_00020188(int param_1,undefined4 *param_2,int *param_3,int *param_4,undefined4 param_5,
+                 int param_6,int param_7,int param_8,int param_9,uint param_10)
+
+{
+  byte bVar1;
+  byte bVar2;
+  byte bVar3;
+  byte bVar4;
+  int iVar5;
+  int iVar6;
+  short *psVar7;
+  short *psVar8;
+  short *psVar9;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+  int iVar13;
+  short *psVar14;
+  short *psVar15;
+  short *local_58;
+  short *local_54;
+  short *local_50;
+  short *local_4c;
+
+  psVar7 = (short *)*param_2;
+  iVar10 = param_7 + 1 >> 1;
+  if (0 < iVar10) {
+    local_54 = (short *)(*param_4 + -2);
+    psVar15 = (short *)(*param_3 + -2);
+    psVar14 = (short *)(param_4[1] + -2);
+    bVar3 = (&DAT_000465f0)[(~param_10 & 3) * 8];
+    local_50 = (short *)(param_3[1] + -2);
+    bVar1 = (&DAT_000465f1)[(~param_10 & 3) * 8];
+    bVar4 = (&DAT_000465f0)[(param_10 & 3) * 8];
+    bVar2 = (&DAT_000465f1)[(param_10 & 3) * 8];
+    psVar8 = psVar7;
+    local_58 = (short *)(param_2[1] + 2);
+    local_4c = (short *)(param_6 + 2);
+    do {
+      psVar9 = psVar8 + 2;
+      psVar14 = psVar14 + 1;
+      local_50 = local_50 + 1;
+      local_54 = local_54 + 1;
+      psVar15 = psVar15 + 1;
+      iVar5 = param_1 + ((0x1000 - param_9) * (int)*local_54 + param_9 * *psVar14 >> 0x13) * 4;
+      iVar11 = param_1 + ((0x1000 - param_9) * (int)*psVar15 + param_9 * *local_50 >> 0x13) * 4;
+      iVar6 = *(int *)(iVar5 + 0xd20) + *(int *)(iVar11 + 0x2520);
+      iVar12 = *(int *)(iVar11 + 0x3120);
+      iVar11 = (0x1000 - param_8) * (int)*psVar8 + param_8 * local_58[-1] >> 0x13;
+      iVar13 = *(int *)(iVar5 + 0x1920);
+      iVar5 = (0x1000 - param_8) * (int)psVar8[1] + param_8 * *local_58 >> 0x13;
+      local_4c[-1] = *(short *)(iVar13 + (iVar11 + (uint)bVar4) * 2) +
+                     *(short *)(iVar6 + (iVar11 + (uint)bVar2) * 2) +
+                     *(short *)(iVar12 + (iVar11 + (uint)bVar3) * 2);
+      *local_4c = *(short *)(iVar13 + (iVar5 + (uint)bVar2) * 2) +
+                  *(short *)(iVar6 + (iVar5 + (uint)bVar4) * 2) +
+                  *(short *)(iVar12 + (iVar5 + (uint)bVar1) * 2);
+      psVar8 = psVar9;
+      local_58 = local_58 + 2;
+      local_4c = local_4c + 2;
+    } while (psVar7 + iVar10 * 2 != psVar9);
+  }
+  return;
+}

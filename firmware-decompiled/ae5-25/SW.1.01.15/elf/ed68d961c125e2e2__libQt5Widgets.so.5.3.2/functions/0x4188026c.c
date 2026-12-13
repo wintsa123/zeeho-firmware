@@ -1,0 +1,14 @@
+// 功能：功能未能确认。
+// 名称：keyReleaseEvent
+// 地址：0x4188026c
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QWidget::keyReleaseEvent(QKeyEvent*) */
+
+QWidget * __thiscall QWidget::keyReleaseEvent(QWidget *this,QKeyEvent *param_1)
+
+{
+  param_1[10] = (QKeyEvent)((byte)param_1[10] & 0xfb);
+  return this;
+}

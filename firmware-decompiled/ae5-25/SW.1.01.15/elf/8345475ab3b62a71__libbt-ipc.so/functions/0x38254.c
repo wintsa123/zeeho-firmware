@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 名称：BleGattMgr_addDescripService
+// 地址：0x38254
+// 组件：libbt-ipc.so
+// 反编译器：Ghidra 12.2
+
+undefined4
+BleGattMgr_addDescripService
+          (undefined4 param_1,int param_2,int param_3,undefined4 param_4,byte *param_5,
+          ushort param_6)
+
+{
+  byte *pbVar1;
+  byte *pbVar2;
+
+  bw_debug("[IF]\t","%s gattId %d sdUuidLen %d property 0x%x","BleGattMgr_addDescripService",param_1
+           ,param_3,param_4);
+  if (0 < param_3) {
+    pbVar1 = (byte *)(param_2 + -1);
+    pbVar2 = pbVar1 + param_3;
+    do {
+      pbVar1 = pbVar1 + 1;
+      printf("0x%02x ",(uint)*pbVar1);
+    } while (pbVar1 != pbVar2);
+  }
+  puts("\r");
+  if (param_6 != 0) {
+    pbVar1 = param_5;
+    do {
+      pbVar2 = pbVar1 + 1;
+      printf("0x%02x ",(uint)*pbVar1);
+      pbVar1 = pbVar2;
+    } while (param_5 + param_6 != pbVar2);
+  }
+  puts("\r");
+  return 0;
+}

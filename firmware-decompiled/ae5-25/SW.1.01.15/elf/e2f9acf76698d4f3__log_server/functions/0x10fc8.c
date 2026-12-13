@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 android::CallStack::dump 的调用。
+// 名称：dump
+// 地址：0x10fc8
+// 组件：log_server
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void android::CallStack::dump(int param_1,int param_2,char *param_3)
+
+{
+  dump(param_1,param_2,param_3);
+  return;
+}

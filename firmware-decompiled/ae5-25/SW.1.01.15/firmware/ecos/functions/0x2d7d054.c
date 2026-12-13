@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x60 处的操作。
+// 名称：FUN_ram_02d7d054
+// 地址：0x2d7d054
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d7d054(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int unaff_gp;
+
+  if ((param_1 - 1U < 0xfffffffe) && (param_1 != 0)) {
+    iVar1 = FUN_ram_02d7cbbe(param_1,5000);
+    if (iVar1 == 0) {
+      *(undefined4 *)(param_1 + 0x60) = 0;
+      *(undefined2 *)(param_1 + 100) = 0;
+      *(undefined2 *)(param_1 + 0x66) = 0;
+      *(undefined4 *)(param_1 + 0x68) = 0;
+      *(undefined1 *)(param_1 + 0x5d) = 1;
+      *(undefined1 *)(param_1 + 0x5f) = 1;
+      *(undefined1 *)(param_1 + 0x89) = 1;
+      *(byte *)(param_1 + 0x5c) = *(byte *)(param_1 + 0x5c) | 1;
+      *(undefined4 *)(param_1 + 0x84) = 0x7000000;
+      *(byte *)(param_1 + 0x88) = *(byte *)(param_1 + 0x88) | 1;
+      *(undefined4 *)(param_1 + 0xb0) = 0x7000000;
+      *(undefined4 *)(param_1 + 0x78) = 0;
+      *(undefined2 *)(param_1 + 0x7c) = 0;
+      *(undefined2 *)(param_1 + 0x7e) = 0;
+      *(undefined4 *)(param_1 + 0x80) = 0;
+      *(undefined4 *)(param_1 + 0x8c) = 0;
+      *(undefined2 *)(param_1 + 0x90) = 0;
+      *(undefined2 *)(param_1 + 0x92) = 0;
+      *(undefined4 *)(param_1 + 0x94) = 0;
+      FUN_ram_02d7c9e0(param_1,0xffffffff,&DAT_ram_02e9b290,2,param_2);
+      FUN_ram_02d7cc1c(param_1,0);
+      *(undefined1 *)(unaff_gp + -0x1e321) = 0;
+      uVar2 = 0;
+    }
+    else {
+      uVar2 = 0xfffffff3;
+    }
+  }
+  else {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}

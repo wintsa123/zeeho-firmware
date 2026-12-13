@@ -1,0 +1,28 @@
+// 功能：功能未能确认；通过 iVar1 + 0x108 处的函数指针间接调用。
+// 名称：FUN_ram_02d1920a
+// 地址：0x2d1920a
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02d1920a(int param_1)
+
+{
+  int iVar1;
+  char local_29;
+  int local_28;
+  uint local_24;
+
+  iVar1 = FUN_ram_02e34840();
+  local_28 = 0;
+  local_24 = 0;
+  FUN_ram_02d16bb0(param_1 + 3,&local_28);
+  (**(code **)(iVar1 + 0x108))(&local_24,*(code **)(iVar1 + 0x108));
+  (**(code **)(iVar1 + 0x124))(local_24 & 0xff,local_28 != 0,local_28,0,0,0);
+  (**(code **)(iVar1 + 0x118))(&local_29,*(code **)(iVar1 + 0x118));
+  if (local_29 == '\x06') {
+    FUN_ram_02e28b3e();
+  }
+  (**(code **)(iVar1 + 0x1e0))(*(code **)(iVar1 + 0x1e0));
+  (**(code **)(iVar1 + 0x150))(*(code **)(iVar1 + 0x150));
+  return 0;
+}

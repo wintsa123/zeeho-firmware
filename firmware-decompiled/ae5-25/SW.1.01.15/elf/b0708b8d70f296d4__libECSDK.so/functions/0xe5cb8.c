@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 std::__cow_string::__cow_string 的调用。
+// 名称：__cow_string
+// 地址：0xe5cb8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall std::__cow_string::__cow_string(__cow_string *this,string *param_1)
+
+{
+  __cow_string(this,param_1);
+  return;
+}

@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 rtnl_tc_data、nl_data_alloc 的调用。
+// 名称：rtnl_u32_set_cls_terminal
+// 地址：0x2c53c
+// 组件：libnl-route-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+undefined4 rtnl_u32_set_cls_terminal(void)
+
+{
+  int iVar1;
+  int iVar2;
+  byte *pbVar3;
+
+  iVar1 = rtnl_tc_data();
+  if (iVar1 != 0) {
+    iVar2 = *(int *)(iVar1 + 0x14);
+    if (iVar2 == 0) {
+      iVar2 = nl_data_alloc(0,0x10);
+      *(int *)(iVar1 + 0x14) = iVar2;
+    }
+    pbVar3 = *(byte **)(iVar2 + 4);
+    if (pbVar3 != (byte *)0x0) {
+      *pbVar3 = *pbVar3 | 1;
+      return 0;
+    }
+  }
+  return 0xfffffffb;
+}

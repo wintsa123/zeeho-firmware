@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x14 处的操作。
+// 名称：FUN_00013a90
+// 地址：0x13a90
+// 组件：libuuid.so.1.3.0
+// 反编译器：Ghidra 12.2
+
+void FUN_00013a90(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 auStack_74 [96];
+
+  FUN_00013914(auStack_74);
+  if (param_3 != 0) {
+    iVar1 = param_2;
+    do {
+      iVar2 = iVar1 + 1;
+      FUN_00013950(auStack_74,iVar1);
+      iVar1 = iVar2;
+    } while (iVar2 != param_3 + param_2);
+  }
+  FUN_000139e0(param_1,auStack_74);
+  *(undefined1 *)(param_1 + 0x14) = 0;
+  return;
+}

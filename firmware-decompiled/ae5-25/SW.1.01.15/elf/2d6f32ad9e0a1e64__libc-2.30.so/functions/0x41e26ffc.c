@@ -1,0 +1,40 @@
+// 功能：功能未能确认。
+// 名称：xdr_longlong_t
+// 地址：0x41e26ffc
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+bool_t xdr_longlong_t(XDR *__xdrs,quad_t *__llp)
+
+{
+  uint uVar1;
+  bool_t bVar2;
+  xdr_op xVar3;
+  long lStack_18;
+  long lStack_14;
+
+  xVar3 = __xdrs->x_op;
+  if (xVar3 == XDR_ENCODE) {
+    lStack_14 = (long)*__llp;
+    lStack_18 = *(long *)((int)__llp + 4);
+    bVar2 = (*__xdrs->x_ops->x_putlong)(__xdrs,&lStack_18);
+    uVar1 = 0;
+    if (bVar2 != 0) {
+      bVar2 = (*__xdrs->x_ops->x_putlong)(__xdrs,&lStack_14);
+      return (uint)(bVar2 != 0);
+    }
+  }
+  else if (xVar3 == XDR_DECODE) {
+    bVar2 = (*__xdrs->x_ops->x_getlong)(__xdrs,&lStack_18);
+    if ((bVar2 == 0) || (bVar2 = (*__xdrs->x_ops->x_getlong)(__xdrs,&lStack_14), bVar2 == 0)) {
+      return 0;
+    }
+    *(long *)__llp = lStack_14;
+    *(long *)((int)__llp + 4) = lStack_18;
+    uVar1 = 1;
+  }
+  else {
+    uVar1 = (uint)(xVar3 == XDR_FREE);
+  }
+  return uVar1;
+}

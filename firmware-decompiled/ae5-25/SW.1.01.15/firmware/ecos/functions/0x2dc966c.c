@@ -1,0 +1,24 @@
+// 功能：功能未能确认；调用 FUN_ram_02d10b6c、FUN_ram_02d24fc2。
+// 名称：FUN_ram_02dc966c
+// 地址：0x2dc966c
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02dc966c(undefined4 param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_20 [4];
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined4 local_14;
+
+  FUN_ram_02d10b6c(auStack_20,0,0x10);
+  local_14 = 0x37;
+  local_18 = param_1;
+  iVar1 = FUN_ram_02d24fc2(3,auStack_20,0x10);
+  if (iVar1 < 0) {
+    return 0xfffffff2;
+  }
+  return local_1c;
+}

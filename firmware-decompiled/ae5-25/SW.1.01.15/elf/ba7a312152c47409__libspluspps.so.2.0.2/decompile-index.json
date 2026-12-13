@@ -1,0 +1,1527 @@
+{
+  "target_sha256": "ba7a312152c47409175bfba44f32c374adc0263253fd8e2f322219560195e09a",
+  "input_sha256": "ba7a312152c47409175bfba44f32c374adc0263253fd8e2f322219560195e09a",
+  "component": "libspluspps.so.2.0.2",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 149,
+    "external": 66,
+    "entries": 215,
+    "functions": 149,
+    "unconfirmed": 31,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "94686a92cb33a3bac56f15812861981feab97baefee9ab9596348a307cc7c138",
+  "functions": [
+    {
+      "address": "0x12ce4",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x12ce4.c",
+      "sha256": "9fbca8340a53cfb490ce1b1e1a6b5360e9d4e599c4330d9085de7772f272705d",
+      "status": "written"
+    },
+    {
+      "address": "0x12d04",
+      "name": "string",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+      "relative_path": "functions/0x12d04.c",
+      "sha256": "8a6cddbf7d3f607906223839e9f1d39dc3ba81e6204177e11f0d4f2ac7b48129",
+      "status": "written"
+    },
+    {
+      "address": "0x12d10",
+      "name": "append",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::append",
+      "relative_path": "functions/0x12d10.c",
+      "sha256": "4a9ff1ad806febeedcfb4d2a805880e93c7100449a2f8f8c90ca33aed5a6b4ef",
+      "status": "written"
+    },
+    {
+      "address": "0x12d1c",
+      "name": "~String8",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String8::~String8",
+      "relative_path": "functions/0x12d1c.c",
+      "sha256": "cf7b1e840a5c852ccce2aad080bd48409f4cd97053be46f94f31041bab86dc90",
+      "status": "written"
+    },
+    {
+      "address": "0x12d28",
+      "name": "__cxa_begin_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_begin_catch",
+      "relative_path": "functions/0x12d28.c",
+      "sha256": "55e817fd81dc3b580c8e5bbf1d4a5da84f87305a5af3c5726c29c8738284a371",
+      "status": "written"
+    },
+    {
+      "address": "0x12d34",
+      "name": "SubscriptionItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriptionItem::SubscriptionItem",
+      "relative_path": "functions/0x12d34.c",
+      "sha256": "ec6909dfcf41ce18b3b4d6d5dbf0c14496f803d3caec4ebbcb916e442fe395e0",
+      "status": "written"
+    },
+    {
+      "address": "0x12d40",
+      "name": "start",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriberImpl::start",
+      "relative_path": "functions/0x12d40.c",
+      "sha256": "7efe1cea6f4ba14ffc5521e615c53c9bdb65978f2e3ee6402b4c7a8199b7f103",
+      "status": "written"
+    },
+    {
+      "address": "0x12d4c",
+      "name": "_Rb_tree_rebalance_for_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_rebalance_for_erase",
+      "relative_path": "functions/0x12d4c.c",
+      "sha256": "16b9a2ed63b51a9ee0092d16889e92b5e1d69853e71e0d18b0aa6cdaea2c960c",
+      "status": "written"
+    },
+    {
+      "address": "0x12d58",
+      "name": "~AutoLock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriberImpl::AutoLock::~AutoLock",
+      "relative_path": "functions/0x12d58.c",
+      "sha256": "e2d57224c6a5741bd3568558baf1c3b823b34b74c698072790604a18c02d4f0b",
+      "status": "written"
+    },
+    {
+      "address": "0x12d74",
+      "name": "operator=",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+      "relative_path": "functions/0x12d74.c",
+      "sha256": "37d3bcaff6cad6245d8b751057fef9c5789b884c4e21cdc9c8ad5d0ab8e58374",
+      "status": "written"
+    },
+    {
+      "address": "0x12d8c",
+      "name": "parseNotification",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriberImpl::parseNotification",
+      "relative_path": "functions/0x12d8c.c",
+      "sha256": "d8b8ad44753dad94914998ca72ebf9c70dea4b3651104d80e1aa08c0bef689ce",
+      "status": "written"
+    },
+    {
+      "address": "0x12d98",
+      "name": "string",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::string",
+      "relative_path": "functions/0x12d98.c",
+      "sha256": "0cf839adab7099101136584b5aa72eaa8e36876dba68c733bf768d48c8ebc4cf",
+      "status": "written"
+    },
+    {
+      "address": "0x12da4",
+      "name": "system",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::system",
+      "relative_path": "functions/0x12da4.c",
+      "sha256": "9ae7639da25cd119c03d9cf99a828d57dcc26dc4e00498643666ffa56668868b",
+      "status": "written"
+    },
+    {
+      "address": "0x12db0",
+      "name": "__throw_length_error",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__throw_length_error",
+      "relative_path": "functions/0x12db0.c",
+      "sha256": "04d25b4a54793b8d9680475b5e1e2ab6be6547ab391de31a09bbd83f480ebcc7",
+      "status": "written"
+    },
+    {
+      "address": "0x12dbc",
+      "name": "__cxa_guard_release",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_release",
+      "relative_path": "functions/0x12dbc.c",
+      "sha256": "166a9ab868d6ad1d8abf7ec15a4d14ca20d642e3de6ecb57fad82036ac59c4e5",
+      "status": "written"
+    },
+    {
+      "address": "0x12dcc",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x12dcc.c",
+      "sha256": "d1731f794ba967c123c953163391173fffa43efabeffb81c9e4d23ccbd97cfc7",
+      "status": "written"
+    },
+    {
+      "address": "0x12dd8",
+      "name": "memset",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memset",
+      "relative_path": "functions/0x12dd8.c",
+      "sha256": "2c87521c5086447b32f009860eb01bc9542b855e796fe63c5805dcfcc6a8ae66",
+      "status": "written"
+    },
+    {
+      "address": "0x12de4",
+      "name": "handleInotifyEvent",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriberImpl::handleInotifyEvent",
+      "relative_path": "functions/0x12de4.c",
+      "sha256": "5c556aa952b6c552f0f1ff59aae584d7dd4aed68a28c4c24d222ec5a7f41f84f",
+      "status": "written"
+    },
+    {
+      "address": "0x12df0",
+      "name": "__assert_fail",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__assert_fail",
+      "relative_path": "functions/0x12df0.c",
+      "sha256": "1ae568a739d0d282a3c6e04ff14968324ac544d426f7bf76dc2e70b03208396c",
+      "status": "written"
+    },
+    {
+      "address": "0x12dfc",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::_M_erase",
+      "relative_path": "functions/0x12dfc.c",
+      "sha256": "0729ba0382240b2e43d6a54d17d302f34a07ae7ab2c1b640e3b6732e846a5688",
+      "status": "written"
+    },
+    {
+      "address": "0x12e08",
+      "name": "__aeabi_atexit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+      "relative_path": "functions/0x12e08.c",
+      "sha256": "6ca535cd3b2517244369280e2a21d881f2337040d4ddbee6752a466d52ee815b",
+      "status": "written"
+    },
+    {
+      "address": "0x12e14",
+      "name": "find",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::find",
+      "relative_path": "functions/0x12e14.c",
+      "sha256": "ef6d248ca1f165298e8c2d089045ba9f5cd0cf95afa06ca449fffb4e846e02b3",
+      "status": "written"
+    },
+    {
+      "address": "0x12e20",
+      "name": "_M_realloc_insert<splus_pps::PPSAttribute_const&>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::vector<splus_pps::PPSAttribute,std::allocator<splus_pps::PPSAttribute>>::_M_realloc_insert<splus_pps::PPSAttribute_const&>",
+      "relative_path": "functions/0x12e20.c",
+      "sha256": "97e452e43687272126b6ad97c81d245f084e336c3452213a41fc04079a0e446d",
+      "status": "written"
+    },
+    {
+      "address": "0x12e2c",
+      "name": "_M_emplace_unique<std::pair<std::__cxx11::string,int>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::_M_emplace_unique<std::pair<std::__cxx11::string,int>>",
+      "relative_path": "functions/0x12e2c.c",
+      "sha256": "7c3d15418368b6b55af9650e87fed0347754259ea0df7270d5b0b56cffe69878",
+      "status": "written"
+    },
+    {
+      "address": "0x12e38",
+      "name": "free",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::free",
+      "relative_path": "functions/0x12e38.c",
+      "sha256": "ec68ae839edb706230a7cbda6d9811d51b9b8d9b7d184a72044eb865ebd52951",
+      "status": "written"
+    },
+    {
+      "address": "0x12e44",
+      "name": "read",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::read",
+      "relative_path": "functions/0x12e44.c",
+      "sha256": "578b130b3f2b1eb71054df7b1c3049a2fb14439f01f1af683ec19d175ee2ac1c",
+      "status": "written"
+    },
+    {
+      "address": "0x12e50",
+      "name": "write",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::write",
+      "relative_path": "functions/0x12e50.c",
+      "sha256": "57fc77f1c420092ccde31971b9a6198bd97c18b5de52e3597187a5138ba5ebea",
+      "status": "written"
+    },
+    {
+      "address": "0x12e5c",
+      "name": "access",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::access",
+      "relative_path": "functions/0x12e5c.c",
+      "sha256": "f61cd7a1c41fb83f1b7d01dea25e3dedf2f67784bdce93b9a793d635f3cee745",
+      "status": "written"
+    },
+    {
+      "address": "0x12e68",
+      "name": "~SubscriptionItem",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriptionItem::~SubscriptionItem",
+      "relative_path": "functions/0x12e68.c",
+      "sha256": "411b3e17a2cf599192c163cfd42b9a518865f26b1c053c07661356b87dccd5fa",
+      "status": "written"
+    },
+    {
+      "address": "0x12e74",
+      "name": "gettimeofday",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::gettimeofday",
+      "relative_path": "functions/0x12e74.c",
+      "sha256": "c18cbba15a62788ff58ed9fa5d611400b6fb55587a270c892c2f214d434bdb21",
+      "status": "written"
+    },
+    {
+      "address": "0x12e80",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x12e80.c",
+      "sha256": "f25b7c3019001419e4331f6ae1a8e0400df11e3459fd5ecf4bbc28d170ebe12c",
+      "status": "written"
+    },
+    {
+      "address": "0x12e8c",
+      "name": "compare",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::compare",
+      "relative_path": "functions/0x12e8c.c",
+      "sha256": "978c7ea8f5c11154d50cb4eca6c0fdb16ec7c08dcf895878cb58bc14800271cf",
+      "status": "written"
+    },
+    {
+      "address": "0x12e98",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x12e98.c",
+      "sha256": "884a2a9970ff448a56683642a9ba12d1c287d7cac6099d116520121ea4380bfa",
+      "status": "written"
+    },
+    {
+      "address": "0x12ea4",
+      "name": "pthread_mutex_unlock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+      "relative_path": "functions/0x12ea4.c",
+      "sha256": "e18457eca65ff2f5895446235167e73d58b78d645811935ad0577219d9cb6306",
+      "status": "written"
+    },
+    {
+      "address": "0x12eb0",
+      "name": "_Rb_tree_insert_and_rebalance",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_insert_and_rebalance",
+      "relative_path": "functions/0x12eb0.c",
+      "sha256": "de5370ffde3989ff1c434ff43bf38d25668d22262a53d5e82433bd93a09b6f52",
+      "status": "written"
+    },
+    {
+      "address": "0x12ebc",
+      "name": "PPSAttribute",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::PPSAttribute::PPSAttribute",
+      "relative_path": "functions/0x12ebc.c",
+      "sha256": "4d62e8c2317b4f0e54882f9994e078e9346dc819da0760bce751b414e5eff5b8",
+      "status": "written"
+    },
+    {
+      "address": "0x12ec8",
+      "name": "operator=",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::operator=",
+      "relative_path": "functions/0x12ec8.c",
+      "sha256": "b63f92ae953daa0a2312980ad8ec7ded4ff57f048be2316131a83a72503f4c5e",
+      "status": "written"
+    },
+    {
+      "address": "0x12ed4",
+      "name": "__uninit_copy<__gnu_cxx::__normal_iterator<splus_pps::SubscriptionItem_const*,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,splus_pps::SubscriptionItem*>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<splus_pps::SubscriptionItem_const*,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,splus_pps::SubscriptionItem*>",
+      "relative_path": "functions/0x12ed4.c",
+      "sha256": "e36665e5b79d3a6b8ca8bd89d496d5e515ec2f49ab1307f60afe2eb2c7f09cdb",
+      "status": "written"
+    },
+    {
+      "address": "0x12ee0",
+      "name": "pthread_mutex_lock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+      "relative_path": "functions/0x12ee0.c",
+      "sha256": "7958a023bf4cbcf8097c2471dff990c311bb356267649c01f3251183cd2b9c83",
+      "status": "written"
+    },
+    {
+      "address": "0x12eec",
+      "name": "strlen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strlen",
+      "relative_path": "functions/0x12eec.c",
+      "sha256": "be48b1e50ad62f8dba1a66622635a32244a5825184867f110c68300405e17227",
+      "status": "written"
+    },
+    {
+      "address": "0x12ef8",
+      "name": "stop",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriberImpl::stop",
+      "relative_path": "functions/0x12ef8.c",
+      "sha256": "2fd142a4eabed10aa4c6e421ca61c6a4e92d0d34957d9181fbc3e78364871369",
+      "status": "written"
+    },
+    {
+      "address": "0x12f04",
+      "name": "unlink",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::unlink",
+      "relative_path": "functions/0x12f04.c",
+      "sha256": "09c13bc6fae069675cc94309f696da725e89eaef2a599cfa8b2321aac2714cf8",
+      "status": "written"
+    },
+    {
+      "address": "0x12f10",
+      "name": "pthread_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_create",
+      "relative_path": "functions/0x12f10.c",
+      "sha256": "d4a14657a49f02437b3f66ebeb7c89d446ab447a8fc3f4fd46b50bc5b15915d5",
+      "status": "written"
+    },
+    {
+      "address": "0x12f1c",
+      "name": "__uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>",
+      "relative_path": "functions/0x12f1c.c",
+      "sha256": "3cc1da7f1ff6dfc314f120fbad75c45c00d4706c24c22a92622bccda2b504fc3",
+      "status": "written"
+    },
+    {
+      "address": "0x12f28",
+      "name": "__cxa_guard_abort",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_abort",
+      "relative_path": "functions/0x12f28.c",
+      "sha256": "50eef53aab6a92313c339f3d9aa8c4a9f73ef58552cf131aabc2f31240d580c3",
+      "status": "written"
+    },
+    {
+      "address": "0x12f34",
+      "name": "PublisherImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::PublisherImpl::PublisherImpl",
+      "relative_path": "functions/0x12f34.c",
+      "sha256": "580f79da0d6b5c9334464877ce773ea000082310c65e6c0d3f80737f96cded1a",
+      "status": "written"
+    },
+    {
+      "address": "0x12f40",
+      "name": "__throw_bad_alloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__throw_bad_alloc",
+      "relative_path": "functions/0x12f40.c",
+      "sha256": "0a0e748a45875b01b1d6a0cd34aeca6773ddfb3100081119f07a7cb4dc340cc7",
+      "status": "written"
+    },
+    {
+      "address": "0x12f4c",
+      "name": "~vector",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::~vector",
+      "relative_path": "functions/0x12f4c.c",
+      "sha256": "c9be900d91b8dab05aab37f65f8f3516f60feb062d510d32205f6f7cba538d51",
+      "status": "written"
+    },
+    {
+      "address": "0x12f58",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x12f58.c",
+      "sha256": "433047636f91fe265197673366222cad1fddfb378eb3edef4ad095d50ec794a7",
+      "status": "written"
+    },
+    {
+      "address": "0x12f64",
+      "name": "pthread_mutex_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+      "relative_path": "functions/0x12f64.c",
+      "sha256": "48ae771e708bec4148f0ad2835a4806a3a41dba1a78114f8300abe043641d472",
+      "status": "written"
+    },
+    {
+      "address": "0x12f70",
+      "name": "open64",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::open64",
+      "relative_path": "functions/0x12f70.c",
+      "sha256": "483e66c0f202356f512f560a82de8ffd341bf2e078635bef404d0b63d3c81298",
+      "status": "written"
+    },
+    {
+      "address": "0x12f7c",
+      "name": "pthread_mutex_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+      "relative_path": "functions/0x12f7c.c",
+      "sha256": "37f8845bd77a57e3886c4f6f96e83d3fd03dd00d75cec8313d842c5d58b5b1ec",
+      "status": "written"
+    },
+    {
+      "address": "0x12f88",
+      "name": "publish_priv",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::PublisherImpl::publish_priv",
+      "relative_path": "functions/0x12f88.c",
+      "sha256": "80e8e9e05ed542d8ab486348e4086061104aeba2a9b07275f4023481505d060f",
+      "status": "written"
+    },
+    {
+      "address": "0x12f94",
+      "name": "__cxa_end_catch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_catch",
+      "relative_path": "functions/0x12f94.c",
+      "sha256": "08ca7e2663bd233f3c9104b289bffb41bb8b615ef239bb3b4691d3a0d29e4790",
+      "status": "written"
+    },
+    {
+      "address": "0x12fa0",
+      "name": "__cxa_guard_acquire",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_guard_acquire",
+      "relative_path": "functions/0x12fa0.c",
+      "sha256": "b6f22d94896407aa98c511583205406d411e317dec65416c624f4da2e95326b0",
+      "status": "written"
+    },
+    {
+      "address": "0x12fac",
+      "name": "_S_copy_chars",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_S_copy_chars",
+      "relative_path": "functions/0x12fac.c",
+      "sha256": "4b87888f1557697074e27b8085a8c5a2e2b27a2baed1502d616214062b824e92",
+      "status": "written"
+    },
+    {
+      "address": "0x12fb8",
+      "name": "close",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::close",
+      "relative_path": "functions/0x12fb8.c",
+      "sha256": "ce2f012e7d77f48889fe79c466ec1c55fa871256db18f614a6372dd9d974ad4e",
+      "status": "written"
+    },
+    {
+      "address": "0x12fc4",
+      "name": "_M_emplace_unique<std::pair<int,splus_pps::SubscriptionItem>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_pps::SubscriptionItem>,std::_Select1st<std::pair<int_const,splus_pps::SubscriptionItem>>,std::less<int>,std::allocator<std::pair<int_const,splus_pps::SubscriptionItem>>>::_M_emplace_unique<std::pair<int,splus_pps::SubscriptionItem>>",
+      "relative_path": "functions/0x12fc4.c",
+      "sha256": "8b70bbcd206788f3aa81b950a18780f39b29f2767f4dc5182e5de1755104cc1c",
+      "status": "written"
+    },
+    {
+      "address": "0x12fd0",
+      "name": "remove",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::remove",
+      "relative_path": "functions/0x12fd0.c",
+      "sha256": "b25401188ce03d3d8de2e0c22684fb8e761cf14f47871ce78d9e2ac9c6d58d8c",
+      "status": "written"
+    },
+    {
+      "address": "0x12fdc",
+      "name": "push_back",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::push_back",
+      "relative_path": "functions/0x12fdc.c",
+      "sha256": "4d84be05354c6600dfe2582be686e2419680f637a8ac41740df8763e2587bb89",
+      "status": "written"
+    },
+    {
+      "address": "0x12ff8",
+      "name": "inotifyAdd",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriberImpl::inotifyAdd",
+      "relative_path": "functions/0x12ff8.c",
+      "sha256": "e3ed73c5c3d6c5acb92a2cf7b495e2b12371efe2d57db28477db08b36a1157dd",
+      "status": "written"
+    },
+    {
+      "address": "0x13004",
+      "name": "malloc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::malloc",
+      "relative_path": "functions/0x13004.c",
+      "sha256": "8d87a5dc43384ce3c12d74fd663cf53b9981665c417501cc0eb2220652b17709",
+      "status": "written"
+    },
+    {
+      "address": "0x13010",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::_M_erase",
+      "relative_path": "functions/0x13010.c",
+      "sha256": "60e74abb1ca4e51af3232ab844a45155f7d1659311edb0cb4b773072dee58b20",
+      "status": "written"
+    },
+    {
+      "address": "0x1301c",
+      "name": "~PPSAttribute",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::PPSAttribute::~PPSAttribute",
+      "relative_path": "functions/0x1301c.c",
+      "sha256": "d6a63d7baa8433d44e20300ab3525b597dfea41bd19b4c844ef3ca4927029256",
+      "status": "written"
+    },
+    {
+      "address": "0x13028",
+      "name": "poll",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::poll",
+      "relative_path": "functions/0x13028.c",
+      "sha256": "29eb00544284a3f5c8a44ed4a1e4350625cd02fe167b19cca1b550037c2069ba",
+      "status": "written"
+    },
+    {
+      "address": "0x13034",
+      "name": "putRef",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef",
+      "relative_path": "functions/0x13034.c",
+      "sha256": "a427eba5a178a7921b4759eb2d651aac1487ddaa78dacc778c51702525797707",
+      "status": "written"
+    },
+    {
+      "address": "0x13040",
+      "name": "inotify_rm_watch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::inotify_rm_watch",
+      "relative_path": "functions/0x13040.c",
+      "sha256": "d5cbe8e24030dff24c0b10827222badc6ef66c2befc1dbcde3a878d80386d5e5",
+      "status": "written"
+    },
+    {
+      "address": "0x1304c",
+      "name": "__throw_logic_error",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__throw_logic_error",
+      "relative_path": "functions/0x1304c.c",
+      "sha256": "f7a5c9f45b318cf4d774c5fafe4242cfd44cc4e1614b477038aa01d2d0306297",
+      "status": "written"
+    },
+    {
+      "address": "0x13058",
+      "name": "_Rb_tree_increment",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_increment",
+      "relative_path": "functions/0x13058.c",
+      "sha256": "0b2d439adb04440225c7bded40d0872ca6deca2791b079b58fc733c655b10d7f",
+      "status": "written"
+    },
+    {
+      "address": "0x13064",
+      "name": "_M_erase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_pps::SubscriptionItem>,std::_Select1st<std::pair<int_const,splus_pps::SubscriptionItem>>,std::less<int>,std::allocator<std::pair<int_const,splus_pps::SubscriptionItem>>>::_M_erase",
+      "relative_path": "functions/0x13064.c",
+      "sha256": "4e08ccf667d8a8c78a961ccc0132ca9648600a48eae782025a51be5e79484aad",
+      "status": "written"
+    },
+    {
+      "address": "0x13070",
+      "name": "find",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::find",
+      "relative_path": "functions/0x13070.c",
+      "sha256": "0235e09b05406887a108574db0343d1e6764a38ffb3a000e5aa326b2ae3ad25b",
+      "status": "written"
+    },
+    {
+      "address": "0x1307c",
+      "name": "~PPSObject",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::PPSObject::~PPSObject",
+      "relative_path": "functions/0x1307c.c",
+      "sha256": "0685945e2b00a97eeee256f9f40063b9da16f514b729edc4346b43663452cb2f",
+      "status": "written"
+    },
+    {
+      "address": "0x13088",
+      "name": "_Rb_tree_decrement",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::_Rb_tree_decrement",
+      "relative_path": "functions/0x13088.c",
+      "sha256": "d7c6e26d6d03504bf8764d9526aeafe756c1d36f3d68a2e2543af89b5bdc2748",
+      "status": "written"
+    },
+    {
+      "address": "0x13094",
+      "name": "_M_dispose",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_dispose",
+      "relative_path": "functions/0x13094.c",
+      "sha256": "e148203843934d0a0c058b75746c14ccc5329118c128a49945077e81a52a7110",
+      "status": "written"
+    },
+    {
+      "address": "0x130a0",
+      "name": "inotifyClear",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriberImpl::inotifyClear",
+      "relative_path": "functions/0x130a0.c",
+      "sha256": "5201d837f16f6c7a88bb334fc64430a404e9c5da67390d253bfc392ba7daa889",
+      "status": "written"
+    },
+    {
+      "address": "0x130ac",
+      "name": "inotify_add_watch",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::inotify_add_watch",
+      "relative_path": "functions/0x130ac.c",
+      "sha256": "9cb1a4e808be5b4fffac430a920dcfd043d3fc52fb9d61a0534fc0d3a406014e",
+      "status": "written"
+    },
+    {
+      "address": "0x130b8",
+      "name": "operator=",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::operator=",
+      "relative_path": "functions/0x130b8.c",
+      "sha256": "e1ec7ddf51d9501e2fb8a8555611c887f4c712e730c88104c46c2f2d7bd243c5",
+      "status": "written"
+    },
+    {
+      "address": "0x130c4",
+      "name": "String8",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String8::String8",
+      "relative_path": "functions/0x130c4.c",
+      "sha256": "e305d07ae92a91932c3da448267ec03265c503e57441e7621ed25425e1258c30",
+      "status": "written"
+    },
+    {
+      "address": "0x130d0",
+      "name": "SubscriberImpl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriberImpl::SubscriberImpl",
+      "relative_path": "functions/0x130d0.c",
+      "sha256": "9be7ee1de817aa19617834359bb3e403148da83380c7428f4c5edb7a8670fc52",
+      "status": "written"
+    },
+    {
+      "address": "0x130dc",
+      "name": "link",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::link",
+      "relative_path": "functions/0x130dc.c",
+      "sha256": "b2c6da6659dbbf44443d70ede56d34a719dc1977b91b44ac1cacad2286fd3203",
+      "status": "written"
+    },
+    {
+      "address": "0x130e8",
+      "name": "_M_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_create",
+      "relative_path": "functions/0x130e8.c",
+      "sha256": "f3a0e9a0a53c87135ce24bb8d1b1b86005f0ace070288f28017dca4b75630c70",
+      "status": "written"
+    },
+    {
+      "address": "0x130f4",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x130f4.c",
+      "sha256": "97b081c0ec0e32ba0e04d20d40bb2a06a06780d1893739f683c2e15bcfe649b2",
+      "status": "written"
+    },
+    {
+      "address": "0x13100",
+      "name": "__cxa_rethrow",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_rethrow",
+      "relative_path": "functions/0x13100.c",
+      "sha256": "e7bd051eec14690dd5ccf07f16496e5f53ba49f4a9b33305d36dbb63a5b603b2",
+      "status": "written"
+    },
+    {
+      "address": "0x13110",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x13110.c",
+      "sha256": "ff28bb0251219b7794c0d4e946e1d7893a5bdae8cd9ffb3e43ddd7891246325f",
+      "status": "written"
+    },
+    {
+      "address": "0x1311c",
+      "name": "inotify_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::inotify_init",
+      "relative_path": "functions/0x1311c.c",
+      "sha256": "2f10121789d8adff09505bd5850209191ab0e8be5c20e9769223dd70ba92cf67",
+      "status": "written"
+    },
+    {
+      "address": "0x13128",
+      "name": "_M_assign",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::_M_assign",
+      "relative_path": "functions/0x13128.c",
+      "sha256": "2f6950753a9541aa6bf0b1525c31136d93ac0051b2bc3784954639d692ce7122",
+      "status": "written"
+    },
+    {
+      "address": "0x13134",
+      "name": "_M_emplace_unique<std::pair<int,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::_M_emplace_unique<std::pair<int,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>",
+      "relative_path": "functions/0x13134.c",
+      "sha256": "7cc37c89f180539fbe0a5aecfb38d0b2128784e5c7fa0060993e56096b7516db",
+      "status": "written"
+    },
+    {
+      "address": "0x13140",
+      "name": "append",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::std::__cxx11::string::append",
+      "relative_path": "functions/0x13140.c",
+      "sha256": "842571463749fe0eb2d810e1bb2c325d7c33c3e69b561018e7fb3d6028479ae3",
+      "status": "written"
+    },
+    {
+      "address": "0x1314c",
+      "name": "operator=",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::operator=",
+      "relative_path": "functions/0x1314c.c",
+      "sha256": "5ff50bdd2d19d9cff12a3f13126cb881e4592c09006bb768255ba16914d24bd0",
+      "status": "written"
+    },
+    {
+      "address": "0x13158",
+      "name": "__destroy<splus_pps::SubscriptionItem*>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "std::_Destroy_aux<false>::__destroy<splus_pps::SubscriptionItem*>",
+      "relative_path": "functions/0x13158.c",
+      "sha256": "4a8303ee1daf85da1ea988264b918fd49210c0eaeafd471f518348a7055f7248",
+      "status": "written"
+    },
+    {
+      "address": "0x13164",
+      "name": "inotifyRm",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "splus_pps::SubscriberImpl::inotifyRm",
+      "relative_path": "functions/0x13164.c",
+      "sha256": "574aef60ffabca2b3697072a2f85ad079bb6e3684342b56c26db9bfe77aea93e",
+      "status": "written"
+    },
+    {
+      "address": "0x13170",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x13170.c",
+      "sha256": "fe20b722bccaf448425bb74749f54c48cebc79419f3ed8145830af91700e10d2",
+      "status": "written"
+    },
+    {
+      "address": "0x1317c",
+      "name": "sprintf",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::sprintf",
+      "relative_path": "functions/0x1317c.c",
+      "sha256": "60d064a2b20f08e571ef9384c0ea275aef95bfee99a797fc62815cae8153063c",
+      "status": "written"
+    },
+    {
+      "address": "0x13188",
+      "name": "pthread_join",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_join",
+      "relative_path": "functions/0x13188.c",
+      "sha256": "96778fbcef65b9acaa2aac1017313095415e965c9eb06c8f58aafec191204fb5",
+      "status": "written"
+    },
+    {
+      "address": "0x13194",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x13194.c",
+      "sha256": "21e7f6b447a09d68b104861fe121f465b3629ed2b2911a4a897cc773a9bbab9b",
+      "status": "written"
+    },
+    {
+      "address": "0x131b8",
+      "name": "FUN_000131b8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x131b8.c",
+      "sha256": "a5b72148c24365b273c67ec37eb285fa4de66466219812db335edb77c671dd0c",
+      "status": "written"
+    },
+    {
+      "address": "0x131e4",
+      "name": "FUN_000131e4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x131e4.c",
+      "sha256": "d6b38927a6e9dad62237fb0d758bf41134d6c171a97fef3e12ec7c167e3ac4ee",
+      "status": "written"
+    },
+    {
+      "address": "0x13218",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13218.c",
+      "sha256": "d958d6ed907824d27e00418f1a2a27d0c92f8bd20b4365ba4a8186de4d882dc0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13258",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13258.c",
+      "sha256": "6832e3e1bed8a37b04db3ebf2df045a96fc918482c260f10c14c60e831fe215a",
+      "status": "written"
+    },
+    {
+      "address": "0x1325c",
+      "name": "publish_priv",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::PublisherImpl::publish_priv",
+      "relative_path": "functions/0x1325c.c",
+      "sha256": "e598c2456d5461a0c6e7ffb994b2b7d09b64c5b33179a2bb3cd4118dd4e03a70",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x133ac",
+      "name": "publish",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::PublisherImpl::publish",
+      "relative_path": "functions/0x133ac.c",
+      "sha256": "bb530f9dbd6d1aaa2ce608b855df4d5b911700fa109457d569489b2be15ac6cb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x133f8",
+      "name": "publish",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::PublisherImpl::publish",
+      "relative_path": "functions/0x133f8.c",
+      "sha256": "e3e48563c3ab1392a94db674c62fe4021040348c61dba9c1fb45496550a40e92",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13490",
+      "name": "PublisherImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::PublisherImpl::PublisherImpl",
+      "relative_path": "functions/0x13490.c",
+      "sha256": "3beb514f13a85f6b9da862d4fff96938a93c669ddf40ac506a80c9366645a17a",
+      "status": "written"
+    },
+    {
+      "address": "0x13504",
+      "name": "self",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::Publisher::self",
+      "relative_path": "functions/0x13504.c",
+      "sha256": "d7829c3a179793207ed1a0bad0b88488301cc63fa43d8bf27a6a01faf820ffd4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13550",
+      "name": "FUN_00013550",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13550.c",
+      "sha256": "d19b193dd843fd48be2d05dd9a9b2a869d832775f4c77183883120ad45ce0039",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13564",
+      "name": "FUN_00013564",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13564.c",
+      "sha256": "fa5a618aca4cfe63ab1b3528a26845b79f48a2ed248b62a0523838eb878b741f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1356c",
+      "name": "FUN_0001356c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1356c.c",
+      "sha256": "efd755aabf523cd22d881feb9d588f21925f255bfdefaab4159da972ebf2d931",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x135c0",
+      "name": "FUN_000135c0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x135c0.c",
+      "sha256": "286bd8ef31ff892a74c92d094d742d3ac7289b24c6e6a628b18c633d11dcd8a5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x135dc",
+      "name": "FUN_000135dc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x135dc.c",
+      "sha256": "b0805492cfffe44528f05c254f3648302ded7e4d67ac3c75b8a822523f9b48eb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13650",
+      "name": "~AutoLock",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::AutoLock::~AutoLock",
+      "relative_path": "functions/0x13650.c",
+      "sha256": "65613266487154346946176558c25d526076906ea71731517edb91419fd28792",
+      "status": "written"
+    },
+    {
+      "address": "0x1365e",
+      "name": "~PPSAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::PPSAttribute::~PPSAttribute",
+      "relative_path": "functions/0x1365e.c",
+      "sha256": "b0b69e619253d8eaf3db7250ab63a8fed244548992bbb8a4efc6628aab687838",
+      "status": "written"
+    },
+    {
+      "address": "0x13672",
+      "name": "~PPSObject",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::PPSObject::~PPSObject",
+      "relative_path": "functions/0x13672.c",
+      "sha256": "aaa7f9b09b177d729dad404a227d5d0da6644bcb577d39cdfdf61870792af639",
+      "status": "written"
+    },
+    {
+      "address": "0x1369a",
+      "name": "SubscriptionItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriptionItem::SubscriptionItem",
+      "relative_path": "functions/0x1369a.c",
+      "sha256": "3c2439c729f070a878a993eea707ab1db0338aff46b65501bf3512b851f5fc4c",
+      "status": "written"
+    },
+    {
+      "address": "0x136b8",
+      "name": "putRef",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef",
+      "relative_path": "functions/0x136b8.c",
+      "sha256": "03988f5a5b9e47c2e70b318b01794da32ce118df05869d2103ad7ba8317cf038",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13704",
+      "name": "operator=",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::operator=",
+      "relative_path": "functions/0x13704.c",
+      "sha256": "f7c2821ee619f25445be8768d22e2500d5508f378e688b02e77c58717b0a3126",
+      "status": "written"
+    },
+    {
+      "address": "0x1371e",
+      "name": "~SubscriptionItem",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriptionItem::~SubscriptionItem",
+      "relative_path": "functions/0x1371e.c",
+      "sha256": "5bf567bb750559681dc026db21b0b8833e252c1a501a7abb988c85cd2ab49efc",
+      "status": "written"
+    },
+    {
+      "address": "0x13732",
+      "name": "_M_emplace_unique<std::pair<int,splus_pps::SubscriptionItem>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_pps::SubscriptionItem>,std::_Select1st<std::pair<int_const,splus_pps::SubscriptionItem>>,std::less<int>,std::allocator<std::pair<int_const,splus_pps::SubscriptionItem>>>::_M_emplace_unique<std::pair<int,splus_pps::SubscriptionItem>>",
+      "relative_path": "functions/0x13732.c",
+      "sha256": "2be0fe2c1ca27b3a23f7fe39938fe2fe66c7d1f35dd62200d9fdd8456a5924e7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x137ea",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_pps::SubscriptionItem>,std::_Select1st<std::pair<int_const,splus_pps::SubscriptionItem>>,std::less<int>,std::allocator<std::pair<int_const,splus_pps::SubscriptionItem>>>::_M_erase",
+      "relative_path": "functions/0x137ea.c",
+      "sha256": "68797c45b0b42882bd7af8e90ced40ccd8dd844995648a56efca55d2fb5db559",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13810",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::_M_erase",
+      "relative_path": "functions/0x13810.c",
+      "sha256": "d49a8da18d0535244e268201f5dd563a38f3ff2fa03e8881da54e4df0bc415c3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13836",
+      "name": "find",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::find",
+      "relative_path": "functions/0x13836.c",
+      "sha256": "6f1689a9372deda270eed66628085d1f66b9ec1607ee00cc530cfdc02db429bb",
+      "status": "written"
+    },
+    {
+      "address": "0x13872",
+      "name": "_M_emplace_unique<std::pair<std::__cxx11::string,int>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::_M_emplace_unique<std::pair<std::__cxx11::string,int>>",
+      "relative_path": "functions/0x13872.c",
+      "sha256": "6c3f7a26a2a97f7c9ac6629992abab1a9dba9041d5082e00f238318bc4185e17",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1392c",
+      "name": "find",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::find",
+      "relative_path": "functions/0x1392c.c",
+      "sha256": "1ab04aaefffcb82ed4406679763e67504d56484ea92e1ec6faa87a2f21aa8f50",
+      "status": "written"
+    },
+    {
+      "address": "0x13956",
+      "name": "PPSAttribute",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::PPSAttribute::PPSAttribute",
+      "relative_path": "functions/0x13956.c",
+      "sha256": "2718d9227223f0ea10eda20e76dedbd8bf5a6368b1fb6119766f1aab5f143aac",
+      "status": "written"
+    },
+    {
+      "address": "0x1397c",
+      "name": "_M_realloc_insert<splus_pps::PPSAttribute_const&>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::vector<splus_pps::PPSAttribute,std::allocator<splus_pps::PPSAttribute>>::_M_realloc_insert<splus_pps::PPSAttribute_const&>",
+      "relative_path": "functions/0x1397c.c",
+      "sha256": "d867d7bce967efbd208335a910935dddf87829a0d16d2bdef1a823acc5337f93",
+      "status": "written"
+    },
+    {
+      "address": "0x13ac0",
+      "name": "parseNotification",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::parseNotification",
+      "relative_path": "functions/0x13ac0.c",
+      "sha256": "350a35f306cf1a7ba0badff4c7e67dd9938177f21ddff810fbf0ccedf6efbed9",
+      "status": "written"
+    },
+    {
+      "address": "0x13cc4",
+      "name": "__destroy<splus_pps::SubscriptionItem*>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Destroy_aux<false>::__destroy<splus_pps::SubscriptionItem*>",
+      "relative_path": "functions/0x13cc4.c",
+      "sha256": "e6c2951eb2e531309caafd7fbc48acebc1bba54ead4e03a8a4005e0b015d898a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13cda",
+      "name": "~vector",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::~vector",
+      "relative_path": "functions/0x13cda.c",
+      "sha256": "639c167711ea39d055c8b12957591ed23702a0fb0685e0585b4d306aae396076",
+      "status": "written"
+    },
+    {
+      "address": "0x13cf0",
+      "name": "_M_emplace_unique<std::pair<int,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::_M_emplace_unique<std::pair<int,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>",
+      "relative_path": "functions/0x13cf0.c",
+      "sha256": "9d0c8f40a4b972d6653154b00c2b040c21effef543b15fefe79b8a5a84765378",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13d9e",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::_M_erase",
+      "relative_path": "functions/0x13d9e.c",
+      "sha256": "32527f42cc3204a884f09deed038e4838c4b54feb0d2710d19dbee69d75aa18e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13dc4",
+      "name": "inotifyClear",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::inotifyClear",
+      "relative_path": "functions/0x13dc4.c",
+      "sha256": "b2bf1cf2a58ceca60a3c2d660252ab64e525928dbe62e4aa7ef42eed3e7592e7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13e24",
+      "name": "stop",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::stop",
+      "relative_path": "functions/0x13e24.c",
+      "sha256": "40d48f6083ef7763e00fe032ce62911eb35d1abb39ef16a7d64996a12a6911b5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13e70",
+      "name": "~SubscriberImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::~SubscriberImpl",
+      "relative_path": "functions/0x13e70.c",
+      "sha256": "0606a2a667f49babc52d5f996b3717ea55943c598d640ae95e482e63e985c711",
+      "status": "written"
+    },
+    {
+      "address": "0x13ebc",
+      "name": "inotifyRm",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::inotifyRm",
+      "relative_path": "functions/0x13ebc.c",
+      "sha256": "242eafb44d70d45378a7d36d0bd1706135546a1baf65da41165e06e642601795",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13fd8",
+      "name": "unsubscribe",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::unsubscribe",
+      "relative_path": "functions/0x13fd8.c",
+      "sha256": "41851e206a8ee96fec93fbed4af57e049f7d956ccab615d6d5069e6019960775",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14048",
+      "name": "__uninit_copy<__gnu_cxx::__normal_iterator<splus_pps::SubscriptionItem_const*,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,splus_pps::SubscriptionItem*>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<splus_pps::SubscriptionItem_const*,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,splus_pps::SubscriptionItem*>",
+      "relative_path": "functions/0x14048.c",
+      "sha256": "7c9b90fba62fe1d8a276bac744d68dc39963f2d3e154181bdc1f2773b3f89321",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14080",
+      "name": "operator=",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::operator=",
+      "relative_path": "functions/0x14080.c",
+      "sha256": "16c24d0d026d96559b782de0841fba8b089b5aee9e7a1e66e44297f443b22c98",
+      "status": "written"
+    },
+    {
+      "address": "0x141c4",
+      "name": "handleInotifyEvent",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::handleInotifyEvent",
+      "relative_path": "functions/0x141c4.c",
+      "sha256": "fc367e7f2c799e286372951537836d24effc406e50967ffb2f101d8dacc0766c",
+      "status": "written"
+    },
+    {
+      "address": "0x14358",
+      "name": "listener",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::listener",
+      "relative_path": "functions/0x14358.c",
+      "sha256": "75418dc0740e9aacd96a87b08d47efc22e66ac0af85844cf79e2ed697e215dbe",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x143ca",
+      "name": "__uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>",
+      "relative_path": "functions/0x143ca.c",
+      "sha256": "9fd3ae6e3b271f3854a015d1a97c5e6c9c51b75d453c075752397538c756cfdd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14404",
+      "name": "_M_realloc_insert<splus_pps::SubscriptionItem_const&>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::_M_realloc_insert<splus_pps::SubscriptionItem_const&>",
+      "relative_path": "functions/0x14404.c",
+      "sha256": "f38d51d5271561d08ecf020ad05080f6c9729daf66d601cca2c72a4368665b20",
+      "status": "written"
+    },
+    {
+      "address": "0x144d4",
+      "name": "push_back",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::push_back",
+      "relative_path": "functions/0x144d4.c",
+      "sha256": "327e02690b70650b01bd728671c5ed2116a7abcf7ded1bee9f3f30cb3deb7b25",
+      "status": "written"
+    },
+    {
+      "address": "0x144fc",
+      "name": "inotifyAdd",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::inotifyAdd",
+      "relative_path": "functions/0x144fc.c",
+      "sha256": "4b12e7aeeccba73ff691a994237ecff7df7cd7165e0b56f304b750d9f7fe5ebd",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14614",
+      "name": "subscribe",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::subscribe",
+      "relative_path": "functions/0x14614.c",
+      "sha256": "55c6ecc9b79b3ed4cc18d7163405a25addb1110200503b09631f2aad3c88c98f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14764",
+      "name": "subscribe",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::subscribe",
+      "relative_path": "functions/0x14764.c",
+      "sha256": "2dbd76934d196531acd9c166bd407752ca586b25a8f92ee16a048af3ef2f10ff",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14864",
+      "name": "start",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::start",
+      "relative_path": "functions/0x14864.c",
+      "sha256": "431172de9ff75cd00051814ed85105b8580994fc8996c9d536486ceec7053561",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x148d8",
+      "name": "SubscriberImpl",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::SubscriberImpl::SubscriberImpl",
+      "relative_path": "functions/0x148d8.c",
+      "sha256": "f0c754f9418ff1d440c6b2b893ff3ec45d6b7ff6f23ba34d12d71c5e1aaa4f5a",
+      "status": "written"
+    },
+    {
+      "address": "0x149c8",
+      "name": "self",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "splus_pps::Subscriber::self",
+      "relative_path": "functions/0x149c8.c",
+      "sha256": "e5bc70098c80c42e18737b3625be6ce53842e9bff83dce95f2419c613f2cb21f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14a40",
+      "name": "FUN_00014a40",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14a40.c",
+      "sha256": "15a7499489dfe4038244b68a5596f453a301d401e26a56db955e11eae5522dbb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14a4c",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x14a4c.c",
+      "sha256": "b19cdfa151e3d1a969dcbb964b5f5253aa899e46e856763f8ce4fca32a453812",
+      "status": "written"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+// 功能：功能未能确认；函数体调用了 FUN_00158044、FUN_00157b5c。
+// 名称：FUN_001581cc
+// 地址：0x1581cc
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_001581cc(int param_1,int param_2,int param_3,undefined4 param_4,int param_5)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  cVar1 = *(char *)(param_5 + 0xc);
+  iVar2 = 0;
+  uVar3 = param_4;
+  while( true ) {
+    if (cVar1 != '\0') {
+      if ((cVar1 == '\x01') && (*(int *)(param_3 + iVar2 * 0x40) != 0)) {
+        FUN_00158044(*(int *)(param_2 + iVar2 * 4) + param_1,param_3 + iVar2 * 0x40,param_4,
+                     iVar2 * 0x40,uVar3);
+      }
+      else {
+        FUN_00157b5c(*(int *)(param_2 + iVar2 * 4) + param_1);
+      }
+    }
+    if (iVar2 + 4 == 0x10) break;
+    cVar1 = *(char *)(param_5 + (uint)(byte)(&DAT_00446bd4)[iVar2]);
+    iVar2 = iVar2 + 4;
+  }
+  return;
+}

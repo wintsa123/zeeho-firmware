@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 __errno_location、read 的调用。
+// 名称：FUN_00031c7c
+// 地址：0x31c7c
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+ssize_t FUN_00031c7c(int param_1,int param_2,size_t param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  void *__buf;
+  int *piVar2;
+  ssize_t sVar3;
+  int iVar4;
+
+  iVar4 = *(int *)(param_2 + 4);
+  iVar1 = FUN_00030b08(param_2,param_3,param_3,param_4,param_4);
+  if (iVar1 == 0) {
+    piVar2 = __errno_location();
+    sVar3 = -1;
+    *piVar2 = 0xc;
+  }
+  else {
+    __buf = (void *)FUN_00030a18(param_2,iVar4,param_3);
+    while (sVar3 = read(param_1,__buf,param_3), sVar3 < 0) {
+      piVar2 = __errno_location();
+      if (*piVar2 != 4) {
+        thunk_FUN_000307cc(param_2,iVar4);
+        return -1;
+      }
+    }
+    thunk_FUN_000307cc(param_2,iVar4 + sVar3);
+  }
+  return sVar3;
+}

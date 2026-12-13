@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 Json::ValueConstIterator::ValueConstIterator 的调用。
+// 名称：ValueConstIterator
+// 地址：0xe27f0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall Json::ValueConstIterator::ValueConstIterator(ValueConstIterator *this)
+
+{
+  ValueConstIterator(this);
+  return;
+}

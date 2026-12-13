@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 warn_slowpath_null、mutex_lock 的调用。
+// 名称：cfg80211_ibss_wext_giwfreq
+// 地址：0x28d38
+// 组件：cfg80211.ko
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x00028d74) */
+
+undefined4 cfg80211_ibss_wext_giwfreq(int param_1,undefined4 param_2,uint *param_3)
+
+{
+  ushort uVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar2 = *(int *)(param_1 + 0x1cc);
+  if (*(int *)(iVar2 + 4) != 1) {
+    warn_slowpath_null("net/wireless/ibss.c",0x178);
+    return 0xffffffea;
+  }
+  mutex_lock(iVar2 + 0x20);
+  if (*(int *)(iVar2 + 0x8c) == 0) {
+    iVar3 = *(int *)(iVar2 + 0xd8);
+  }
+  else {
+    iVar3 = *(int *)(*(int *)(iVar2 + 0x8c) + 0x48);
+  }
+  mutex_unlock(iVar2 + 0x20);
+  if (iVar3 == 0) {
+    return 0xffffffea;
+  }
+  uVar1 = *(ushort *)(iVar3 + 4);
+  *(undefined2 *)(param_3 + 1) = 6;
+  *param_3 = (uint)uVar1;
+  return 0;
+}

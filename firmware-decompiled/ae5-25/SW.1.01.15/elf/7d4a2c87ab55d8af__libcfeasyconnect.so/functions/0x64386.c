@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见停止 Qt 定时器、启动 Qt 定时器的操作。
+// 名称：slots_keyUpLong
+// 地址：0x64386
+// 组件：libcfeasyconnect.so
+// 反编译器：Ghidra 12.2
+
+/* BaseWidget::slots_keyUpLong() */
+
+void __thiscall BaseWidget::slots_keyUpLong(BaseWidget *this)
+
+{
+  this[0x1ba] = (BaseWidget)0x1;
+  *(undefined4 *)(this + 0x214) = 1;
+  if (-1 < *(int *)(*(int *)(this + 0x204) + 8)) {
+    QTimer::stop();
+  }
+  if (*(int *)(*(int *)(this + 0x1fc) + 8) < 0) {
+    QTimer::start(*(int *)(this + 0x1fc));
+    return;
+  }
+  return;
+}

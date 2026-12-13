@@ -1,0 +1,14 @@
+// 功能：功能未能确认；函数体调用了 FUN_00f59bc8。
+// 名称：FUN_00f59c48
+// 地址：0xf59c48
+// 组件：U-Boot
+// 反编译器：Ghidra 12.2
+
+bool FUN_00f59c48(void)
+
+{
+  undefined1 in_CY;
+
+  FUN_00f59bc8();
+  return !(bool)in_CY;
+}

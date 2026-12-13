@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 QDBusArgument::beginArray、QDBusArgument::endArray 的调用。
+// 名称：FUN_0003bf56
+// 地址：0x3bf56
+// 组件：libQt5DBus.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_0003bf56(QDBusArgument *param_1,int *param_2)
+
+{
+  int iVar1;
+  uint *puVar2;
+  int iVar3;
+
+  QDBusArgument::beginArray(param_1,3);
+  iVar1 = *param_2;
+  iVar3 = *(int *)(iVar1 + 0xc);
+  for (puVar2 = (uint *)(iVar1 + 0x10 + *(int *)(iVar1 + 8) * 4);
+      (uint *)(iVar1 + 0x10 + iVar3 * 4) != puVar2; puVar2 = puVar2 + 1) {
+    QDBusArgument::operator<<(param_1,*puVar2);
+  }
+  QDBusArgument::endArray(param_1);
+  return;
+}

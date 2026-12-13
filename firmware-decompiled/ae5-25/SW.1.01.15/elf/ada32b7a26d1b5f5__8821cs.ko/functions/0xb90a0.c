@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 printk 的调用。
+// 名称：rtw_halmac_write_bt_physical_efuse
+// 地址：0xb90a0
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_halmac_write_bt_physical_efuse(int param_1,int param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  undefined1 *puVar2;
+  undefined1 *puVar3;
+  int iVar4;
+  undefined1 *puVar5;
+  int iVar6;
+
+  iVar4 = *(int *)(param_1 + 0xcdc);
+  iVar6 = *(int *)(iVar4 + 0x128);
+  if (param_3 != 0) {
+    puVar3 = (undefined1 *)(param_4 + -1);
+    puVar5 = puVar3 + param_3;
+    do {
+      puVar2 = puVar3 + ((param_2 + 1) - param_4);
+      puVar3 = puVar3 + 1;
+      iVar1 = (**(code **)(iVar6 + 0x84))(iVar4,puVar2,*puVar3,1);
+      if (iVar1 != 0) {
+        printk("%s: halmac_write_efuse_bt status = %d\n","rtw_halmac_write_bt_physical_efuse",iVar1)
+        ;
+        return 0xffffffff;
+      }
+    } while (puVar3 != puVar5);
+  }
+  printk("%s: halmac_write_efuse_bt status = HALMAC_RET_SUCCESS %d\n",
+         "rtw_halmac_write_bt_physical_efuse",0);
+  return 0;
+}

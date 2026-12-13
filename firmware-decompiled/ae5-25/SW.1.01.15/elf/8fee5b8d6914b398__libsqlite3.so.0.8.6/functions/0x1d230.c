@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x158 处的操作。
+// 名称：FUN_0001d230
+// 地址：0x1d230
+// 组件：libsqlite3.so.0.8.6
+// 反编译器：Ghidra 12.2
+
+void FUN_0001d230(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar2 = *(int *)(param_1 + 0x158);
+  *(undefined4 *)(param_1 + 0x158) = 0;
+  if (iVar2 != 0) {
+    for (iVar1 = *(int *)(param_1 + 4); iVar1 != 0; iVar1 = *(int *)(iVar1 + 8)) {
+      *(byte *)(iVar1 + 0x90) = *(byte *)(iVar1 + 0x90) | 1;
+    }
+    do {
+      iVar1 = *(int *)(iVar2 + 0x18);
+      FUN_0001d20c(iVar2);
+      iVar2 = iVar1;
+    } while (iVar1 != 0);
+  }
+  return;
+}

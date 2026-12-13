@@ -1,0 +1,48 @@
+// 功能：功能未能确认；可见对 xmlBufferCreate、xmlDumpEntityDecl 的调用。
+// 名称：xmlBufDumpEntityDecl
+// 地址：0xbfd00
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+undefined4 xmlBufDumpEntityDecl(int param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  uint uVar3;
+  bool bVar4;
+
+  piVar2 = (int *)xmlBufferCreate();
+  if (piVar2 == (int *)0x0) {
+    return 0;
+  }
+  xmlDumpEntityDecl(piVar2,param_2);
+  if ((param_1 == 0) || (*(int *)(param_1 + 0x20) != 0)) {
+    uVar1 = 0xffffffff;
+    xmlBufferFree(piVar2);
+  }
+  else {
+    uVar3 = *(uint *)(param_1 + 8);
+    bVar4 = uVar3 <= *(uint *)(param_1 + 0x18);
+    if (*(uint *)(param_1 + 0x18) != uVar3) {
+      bVar4 = 0x7ffffffe < uVar3;
+    }
+    if (!bVar4) {
+      *(uint *)(param_1 + 0x18) = uVar3;
+    }
+    uVar3 = *(uint *)(param_1 + 4);
+    bVar4 = uVar3 <= *(uint *)(param_1 + 0x14);
+    if (*(uint *)(param_1 + 0x14) != uVar3) {
+      bVar4 = 0x7ffffffe < uVar3;
+    }
+    if (!bVar4) {
+      *(uint *)(param_1 + 0x14) = uVar3;
+    }
+    uVar1 = 0;
+    if (((piVar2 != (int *)0x0) && (*piVar2 != 0)) && (piVar2[1] != 0)) {
+      uVar1 = xmlBufAdd();
+    }
+    xmlBufferFree(piVar2);
+  }
+  return uVar1;
+}

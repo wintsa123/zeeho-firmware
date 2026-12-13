@@ -1,0 +1,60 @@
+// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 名称：FUN_001040ea
+// 地址：0x1040ea
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void FUN_001040ea(int param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+
+  snprintf(gl_btc_trace_buf,100,"[BTCoex], %s()!\n","halbtc8821c1ant_init_hw_config");
+  if (((GLBtcDbgType & 0x10) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: %s",&_LC1,&_LC1,gl_btc_trace_buf);
+  }
+  (**(code **)(param_1 + 0x3c4))(param_1,0x20,0);
+  *(undefined2 *)(param_1 + 0x524) = 0xffff;
+  *(undefined2 *)(param_1 + 0x526) = 0xffff;
+  *(undefined1 *)(param_1 + 0x4dc) = 0xf;
+  *(undefined4 *)(param_1 + 0x38) = 0;
+  iVar1 = (**(code **)(param_1 + 0x370))(param_1,0xf1);
+  *(char *)(param_1 + 0x4de) = (char)(iVar1 >> 4);
+  (**(code **)(param_1 + 0x378))(param_1,0x550,8,1);
+  (**(code **)(param_1 + 0x374))(param_1,0x790,5);
+  (**(code **)(param_1 + 0x374))(param_1,0x778,1);
+  (**(code **)(param_1 + 0x378))(param_1,0x40,0x20,1);
+  (**(code **)(param_1 + 0x378))(param_1,0x41,2,1);
+  (**(code **)(param_1 + 0x378))(param_1,0x4c6,0x30,1);
+  (**(code **)(param_1 + 0x378))(param_1,0x763,0x10,1);
+  (**(code **)(param_1 + 0x378))(param_1,0x6cf,8,1);
+  FUN_001022ea(param_1,1);
+  if (*(char *)(param_1 + 0x36d) == '\0') {
+    if (param_3 == 0) {
+      *(undefined1 *)(param_1 + 0x4d9) = 1;
+      (**(code **)(param_1 + 0x3b0))(param_1,0,1,2,0);
+      FUN_00103a12(param_1,4,1,0);
+      FUN_00102868(param_1,3,1);
+      *(undefined1 *)(param_1 + 0x309) = 0;
+    }
+    else {
+      *(undefined1 *)(param_1 + 0x4d9) = 0;
+      FUN_00103a12(param_1,0,1);
+      FUN_00102868(param_1,3,1);
+      *(undefined1 *)(param_1 + 0x309) = 1;
+    }
+  }
+  else {
+    FUN_00103a12(param_1,4,1,2);
+    FUN_00102868(param_1,0xffff,0);
+    *(undefined1 *)(param_1 + 0x309) = 1;
+    snprintf(gl_btc_trace_buf,100,"[BTCoex], %s: RF Off\n","halbtc8821c1ant_init_hw_config");
+    if (((GLBtcDbgType & 0x10) != 0) && (3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: %s",&_LC1,&_LC1,gl_btc_trace_buf);
+    }
+  }
+  FUN_001024b4(param_1,1,0);
+  FUN_00103184(param_1,1,0,8);
+  FUN_00102adc(param_1);
+  return;
+}

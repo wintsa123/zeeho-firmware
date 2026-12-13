@@ -1,0 +1,60 @@
+// 功能：功能未能确认；可见对 rtw_ssmps_wk_hdl、_rtw_zmalloc 的调用。
+// 名称：rtw_ssmps_wk_cmd
+// 地址：0x11e14
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined1 rtw_ssmps_wk_cmd(int param_1,undefined4 param_2,undefined1 param_3,int param_4)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  undefined4 local_20;
+  undefined1 local_1c;
+
+  if (param_4 == 0) {
+    local_20 = param_2;
+    local_1c = param_3;
+    rtw_ssmps_wk_hdl(param_1,&local_20);
+    uVar1 = 1;
+  }
+  else {
+    iVar2 = _rtw_zmalloc(0x28);
+    if (iVar2 == 0) {
+      uVar1 = 0;
+    }
+    else {
+      puVar3 = (undefined4 *)_rtw_zmalloc(0x10);
+      if (puVar3 == (undefined4 *)0x0) {
+        _rtw_mfree(iVar2,0x28);
+        uVar1 = 0;
+      }
+      else {
+        puVar4 = (undefined4 *)_rtw_zmalloc(8);
+        if (puVar4 == (undefined4 *)0x0) {
+          _rtw_mfree(iVar2,0x28);
+          _rtw_mfree(puVar3,0x10);
+          uVar1 = 0;
+        }
+        else {
+          *(undefined1 *)(puVar4 + 1) = param_3;
+          *puVar4 = param_2;
+          *puVar3 = 0x20;
+          puVar3[1] = 0;
+          puVar3[2] = 8;
+          puVar3[3] = puVar4;
+          _rtw_init_listhead(iVar2 + 0x20);
+          *(undefined2 *)(iVar2 + 4) = 0xc;
+          *(undefined4 **)(iVar2 + 8) = puVar3;
+          *(undefined4 *)(iVar2 + 0xc) = 0x10;
+          *(undefined4 *)(iVar2 + 0x10) = 0;
+          *(undefined4 *)(iVar2 + 0x14) = 0;
+          uVar1 = rtw_enqueue_cmd(param_1 + 0xf70,iVar2);
+        }
+      }
+    }
+  }
+  return uVar1;
+}

@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 xmlTextWriterWriteComment 的调用。
+// 名称：xmlTextWriterWriteVFormatComment
+// 地址：0x9e228
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+undefined4 xmlTextWriterWriteVFormatComment(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+
+  if (param_1 == 0) {
+    FUN_0009d138(1,"xmlTextWriterWriteVFormatComment : invalid writer!\n");
+  }
+  else {
+    iVar1 = FUN_0009d1c0(param_2,param_3);
+    if (iVar1 != 0) {
+      uVar2 = xmlTextWriterWriteComment(param_1,iVar1);
+      (*xmlFree)(iVar1);
+      return uVar2;
+    }
+  }
+  return 0xffffffff;
+}

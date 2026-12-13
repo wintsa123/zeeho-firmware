@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_get_local、CRYPTO_THREAD_set_local 的调用。
+// 名称：FUN_00132e0c
+// 地址：0x132e0c
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+void FUN_00132e0c(void)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = CRYPTO_THREAD_get_local(&DAT_001de1b8);
+  CRYPTO_THREAD_set_local(&DAT_001de1b8,0);
+  RAND_DRBG_free(uVar1);
+  uVar1 = CRYPTO_THREAD_get_local(&DAT_001de1b4);
+  CRYPTO_THREAD_set_local(&DAT_001de1b4,0);
+  RAND_DRBG_free(uVar1);
+  return;
+}

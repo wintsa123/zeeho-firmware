@@ -1,0 +1,1646 @@
+{
+  "target_sha256": "8de8b326862f990578741a84364e413325f22254347a64648172a7f75d72c31e",
+  "input_sha256": "8de8b326862f990578741a84364e413325f22254347a64648172a7f75d72c31e",
+  "component": "libusb_client.so.2.9.0",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 163,
+    "external": 42,
+    "entries": 205,
+    "functions": 163,
+    "unconfirmed": 6,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "8e4beff14fce374adc8f5561e454ef14a4dfffe52f1867e38c2c58846f40200e",
+  "functions": [
+    {
+      "address": "0x13c34",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x13c34.c",
+      "sha256": "bf2e13e0b76a1dd762643b7ac812b85994c007c471e29e7d0a047b917d2addbd",
+      "status": "written"
+    },
+    {
+      "address": "0x13c54",
+      "name": "incStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+      "relative_path": "functions/0x13c54.c",
+      "sha256": "db982f8f5cdf31ed3c15e8bc9731d8a048ad249cbfd0c98d0790e77e46202ac1",
+      "status": "written"
+    },
+    {
+      "address": "0x13c60",
+      "name": "wp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::wp<usb::UsbManagerNotifierItf>::wp",
+      "relative_path": "functions/0x13c60.c",
+      "sha256": "34179a2b29c4bc72d66ee59820f036260b34c298351a739c323b448db567c638",
+      "status": "written"
+    },
+    {
+      "address": "0x13c6c",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IBinder>::~sp",
+      "relative_path": "functions/0x13c6c.c",
+      "sha256": "005c3c70e9fad625ee231e578abc367d8504f72bb69d6af0f948026faa8a442e",
+      "status": "written"
+    },
+    {
+      "address": "0x13c78",
+      "name": "asInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usb::IUsbManager::asInterface",
+      "relative_path": "functions/0x13c78.c",
+      "sha256": "cc578da9ce349559248139d7b131d6da7010513062a25179f47124c54ac1a206",
+      "status": "written"
+    },
+    {
+      "address": "0x13c84",
+      "name": "createWeak",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::createWeak",
+      "relative_path": "functions/0x13c84.c",
+      "sha256": "2846c6dfe1231b2a230bb09ddf98dd611ce462d73afe6b07fb4f65b638e3fbc5",
+      "status": "written"
+    },
+    {
+      "address": "0x13c90",
+      "name": "setProcessName",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::setProcessName",
+      "relative_path": "functions/0x13c90.c",
+      "sha256": "22bbb9dd3e529213f74c8b8c8ae9c0cccbb0d601e8353fe0725cb47cc439128f",
+      "status": "written"
+    },
+    {
+      "address": "0x13ca8",
+      "name": "wp<usb::UsbManagerDeathNotifier>",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::wp<android::IBinder::DeathRecipient>::wp<usb::UsbManagerDeathNotifier>",
+      "relative_path": "functions/0x13ca8.c",
+      "sha256": "fec119006d4ee96fc0ccf86aa5741c587e0102aab97dc2cd2ba883a9f8742830",
+      "status": "written"
+    },
+    {
+      "address": "0x13cb4",
+      "name": "~UsbManagerDeathNotifier",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier",
+      "relative_path": "functions/0x13cb4.c",
+      "sha256": "fa4133ad4ea9b3a574c8eb9cc90ffe0dc408d6979c1be0b094383d60f9224e0b",
+      "status": "written"
+    },
+    {
+      "address": "0x13cc0",
+      "name": "defaultServiceManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::defaultServiceManager",
+      "relative_path": "functions/0x13cc0.c",
+      "sha256": "ac83ccdd4cb5f31fa1b01d497999c7828823badc5a4aca360ad5ffc6a35d5d0b",
+      "status": "written"
+    },
+    {
+      "address": "0x13ccc",
+      "name": "__assert_fail",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__assert_fail",
+      "relative_path": "functions/0x13ccc.c",
+      "sha256": "0e261c82676b6bf066eaa6f502e2fa52ad8f736143f47ae18170b530ae6285bd",
+      "status": "written"
+    },
+    {
+      "address": "0x13cd8",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<usb::UsbHostNotifierItf>::~sp",
+      "relative_path": "functions/0x13cd8.c",
+      "sha256": "446376fbf183d19357844589cb40041bd7305ba4b2db5a5ebc4627cfe5e37bf9",
+      "status": "written"
+    },
+    {
+      "address": "0x13ce4",
+      "name": "usleep",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usleep",
+      "relative_path": "functions/0x13ce4.c",
+      "sha256": "7504de36e1dcf5fd523c52b54a702ee78a933fc96d4cd4ede18f0a19e725d370",
+      "status": "written"
+    },
+    {
+      "address": "0x13cf4",
+      "name": "__aeabi_atexit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__aeabi_atexit",
+      "relative_path": "functions/0x13cf4.c",
+      "sha256": "7c606922cd74f136182667e825b07c31dcd063d7fc3e3c6ec323b9bb30c269cd",
+      "status": "written"
+    },
+    {
+      "address": "0x13d00",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x13d00.c",
+      "sha256": "8b86169b9b0f2a427f33e9a13af0fe73398f7c93ecd6bc5933499c6ce8f40af2",
+      "status": "written"
+    },
+    {
+      "address": "0x13d0c",
+      "name": "startThreadPool",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::startThreadPool",
+      "relative_path": "functions/0x13d0c.c",
+      "sha256": "79859b069334bf5a531c66b73431cf9c6ab027fbbe00eaa33ca36c7af7a98c41",
+      "status": "written"
+    },
+    {
+      "address": "0x13d18",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x13d18.c",
+      "sha256": "2e5e102367deef618ebfac137171226bb26818a625ae81bef14e0c71abff317b",
+      "status": "written"
+    },
+    {
+      "address": "0x13d24",
+      "name": "pthread_mutex_unlock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_unlock",
+      "relative_path": "functions/0x13d24.c",
+      "sha256": "3e76202d61088b57d01c1c02857aba9551d5dffdeb9e511ea0bc93b22e5a0176",
+      "status": "written"
+    },
+    {
+      "address": "0x13d30",
+      "name": "~String16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String16::~String16",
+      "relative_path": "functions/0x13d30.c",
+      "sha256": "b88108aaaf6232155ec7b45f520267f8a5851f6b7a4a795104241e0370f43203",
+      "status": "written"
+    },
+    {
+      "address": "0x13d3c",
+      "name": "UsbHostNotifierProxy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usb::UsbHostNotifierProxy::UsbHostNotifierProxy",
+      "relative_path": "functions/0x13d3c.c",
+      "sha256": "02d65713d18781287fdc74e979d174f69433bf9fe692ed130dd0ec38bc00dc9d",
+      "status": "written"
+    },
+    {
+      "address": "0x13d48",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<usb::UsbManagerNotifierItf>::~sp",
+      "relative_path": "functions/0x13d48.c",
+      "sha256": "85bf7d29b4d40f197268f7ba8f503da2dca14358936bd09441daeb34abc87d60",
+      "status": "written"
+    },
+    {
+      "address": "0x13d54",
+      "name": "pthread_mutex_lock",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_lock",
+      "relative_path": "functions/0x13d54.c",
+      "sha256": "8f7423f01d04f4f08fdebbd7d5d25ad21d87c1b6da903fe22f86011f5884ce6c",
+      "status": "written"
+    },
+    {
+      "address": "0x13d60",
+      "name": "operator=",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<usb::UsbManagerNotifierProxy>::operator=",
+      "relative_path": "functions/0x13d60.c",
+      "sha256": "75411ef9893c786d4139209fcd9d3b8ab8c0abe6cdcbf53d8d5128c8e24215ea",
+      "status": "written"
+    },
+    {
+      "address": "0x13d6c",
+      "name": "decStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+      "relative_path": "functions/0x13d6c.c",
+      "sha256": "53eeb2816d0f169d46fa784fab89bf9b62407b00ad091416665664be0887383e",
+      "status": "written"
+    },
+    {
+      "address": "0x13d78",
+      "name": "String16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String16::String16",
+      "relative_path": "functions/0x13d78.c",
+      "sha256": "eb842bc7af4f3356afaeb0e866d32291b1b56f91f921df3775e32fea47ff06e8",
+      "status": "written"
+    },
+    {
+      "address": "0x13d84",
+      "name": "~wp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::wp<usb::UsbManagerNotifierItf>::~wp",
+      "relative_path": "functions/0x13d84.c",
+      "sha256": "59bfd078fef4d9a7921618ffa3536f5de3254c11ab7b728f3e2cebf5e14418a2",
+      "status": "written"
+    },
+    {
+      "address": "0x13d90",
+      "name": "__cxa_end_cleanup",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_end_cleanup",
+      "relative_path": "functions/0x13d90.c",
+      "sha256": "b619198cd40bf5af9572d785b68f342be80847eec99e7ac047c04f7a136084e7",
+      "status": "written"
+    },
+    {
+      "address": "0x13d9c",
+      "name": "pthread_mutex_destroy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_destroy",
+      "relative_path": "functions/0x13d9c.c",
+      "sha256": "f46cd105ce70276ae707d239fc7ca5f486c7d24a4b98d8f59ed38346c081d56c",
+      "status": "written"
+    },
+    {
+      "address": "0x13da8",
+      "name": "pthread_mutex_init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_mutex_init",
+      "relative_path": "functions/0x13da8.c",
+      "sha256": "251ddca1c08f095d62f7b3bfcf8b12b0445b8bcc108b498183b13e7a11380019",
+      "status": "written"
+    },
+    {
+      "address": "0x13db4",
+      "name": "asBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::IInterface::asBinder",
+      "relative_path": "functions/0x13db4.c",
+      "sha256": "ae2a0d18e2592a004bcd5877b6a05f4d5df59c5308dba4803120e2df0553ffa2",
+      "status": "written"
+    },
+    {
+      "address": "0x13dc0",
+      "name": "~RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::~RefBase",
+      "relative_path": "functions/0x13dc0.c",
+      "sha256": "b3b02d9d4c46668312f75bda4486b0c556f14f5fb6808cded79e08c40c562c9a",
+      "status": "written"
+    },
+    {
+      "address": "0x13dcc",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IBinder::DeathRecipient>::~sp",
+      "relative_path": "functions/0x13dcc.c",
+      "sha256": "fbed4f77fa9bd030743427560bf4fa0c4baae5469528e54368adb27eac93be7e",
+      "status": "written"
+    },
+    {
+      "address": "0x13dd8",
+      "name": "RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+      "relative_path": "functions/0x13dd8.c",
+      "sha256": "996817b15f88aaf63750cb4c48f014d20ada13e5cc876727235ecbee7e77a6d9",
+      "status": "written"
+    },
+    {
+      "address": "0x13de4",
+      "name": "UsbManagerDeathNotifier",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "usb::UsbManagerDeathNotifier::UsbManagerDeathNotifier",
+      "relative_path": "functions/0x13de4.c",
+      "sha256": "02ce8b6fea15dc9ed448d34b6a9dd3400269eef955868dbded2d3b9bba4d02cf",
+      "status": "written"
+    },
+    {
+      "address": "0x13df0",
+      "name": "BnUsbManagerNotifier",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usb::BnUsbManagerNotifier::BnUsbManagerNotifier",
+      "relative_path": "functions/0x13df0.c",
+      "sha256": "85dfad3aad1501908a60fba94583611d13c2834ac5c62f659025530b7902b8bf",
+      "status": "written"
+    },
+    {
+      "address": "0x13dfc",
+      "name": "~UsbManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "usb::UsbManager::~UsbManager",
+      "relative_path": "functions/0x13dfc.c",
+      "sha256": "07c19dddad57651a07d7f287c4a6ac031d3c94fdb58b0f189e7aefcfd79992b0",
+      "status": "written"
+    },
+    {
+      "address": "0x13e08",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x13e08.c",
+      "sha256": "323b68d5ea741346d1e89ca224dc5e72ecb1733deac18a682414c8f0fc24dc93",
+      "status": "written"
+    },
+    {
+      "address": "0x13e14",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<usb::IUsbManager>::~sp",
+      "relative_path": "functions/0x13e14.c",
+      "sha256": "0cb91aca290f7c264789b812ec8e5dc048b00d397c97efdaa2d67c589c3e5f8a",
+      "status": "written"
+    },
+    {
+      "address": "0x13e20",
+      "name": "decWeak",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::weakref_type::decWeak",
+      "relative_path": "functions/0x13e20.c",
+      "sha256": "1bbfd991590be6669c328633005268f54165f6206a3a28c94dba534d0cb9bf7a",
+      "status": "written"
+    },
+    {
+      "address": "0x13e2c",
+      "name": "UsbManagerNotifierProxy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usb::UsbManagerNotifierProxy::UsbManagerNotifierProxy",
+      "relative_path": "functions/0x13e2c.c",
+      "sha256": "bc62a1c218cd573ba9f494b8cb1d6222b95a92cc5c6eba65b198638bfc958864",
+      "status": "written"
+    },
+    {
+      "address": "0x13e38",
+      "name": "BnUsbHostNotifier",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usb::BnUsbHostNotifier::BnUsbHostNotifier",
+      "relative_path": "functions/0x13e38.c",
+      "sha256": "b634bde8249013a2364da379f595dae59660b4a897e1a0cd319c391b85013f6b",
+      "status": "written"
+    },
+    {
+      "address": "0x13e44",
+      "name": "self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::ProcessState::self",
+      "relative_path": "functions/0x13e44.c",
+      "sha256": "b13b89409d6ba562f88a37c7d4226e941be2c7f912fb5f61b77bddbb06162e15",
+      "status": "written"
+    },
+    {
+      "address": "0x13e50",
+      "name": "~sp",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "android::sp<android::IServiceManager>::~sp",
+      "relative_path": "functions/0x13e50.c",
+      "sha256": "224e5e9b427ed50665cf9406b65cd95fb647ba3dd8f2df44c9db5926d05b4107",
+      "status": "written"
+    },
+    {
+      "address": "0x13e5c",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x13e5c.c",
+      "sha256": "4f339e0e52c68487bc8660329c26a48302bc840a2c270ad2115295241b7b430a",
+      "status": "written"
+    },
+    {
+      "address": "0x13e68",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x13e68.c",
+      "sha256": "566bcf6c7a9ffbac187a01b6d3c6e8dc42ea70546698fc40607214a15443a400",
+      "status": "written"
+    },
+    {
+      "address": "0x13e74",
+      "name": "exit",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::exit",
+      "relative_path": "functions/0x13e74.c",
+      "sha256": "03ae72385623d24e7de93bb473cab15b02b0a262dacd586126f86aeb2b56aba4",
+      "status": "written"
+    },
+    {
+      "address": "0x13e80",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x13e80.c",
+      "sha256": "34eac7807021bedb4eabb266c67c6f1b1f160cc90089a6d7c00e9745977fff14",
+      "status": "written"
+    },
+    {
+      "address": "0x13e8c",
+      "name": "entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13e8c.c",
+      "sha256": "e81bc8e0c13fd56568e013eabfea21e5b776604d76bcbb57b8188f5a4407c1cf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13fac",
+      "name": "FUN_00013fac",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x13fac.c",
+      "sha256": "f9ae305a306fd63616048cfbb8c3ed468251983640d6c38138a7406f4f077785",
+      "status": "written"
+    },
+    {
+      "address": "0x13fd0",
+      "name": "FUN_00013fd0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13fd0.c",
+      "sha256": "92132ae49f77d301cbb9cd98669e38d39710bac28bfd8eb525da175f24afca5d",
+      "status": "written"
+    },
+    {
+      "address": "0x13ffc",
+      "name": "FUN_00013ffc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13ffc.c",
+      "sha256": "d5722db8137b244b8a11149868e1001f5e80cd9e016f08ae2178287bc8d29aaa",
+      "status": "written"
+    },
+    {
+      "address": "0x14030",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14030.c",
+      "sha256": "24cf0b98ac45f8e8d0144de4b061f90ff61a0e2d46da207db150a61f70b4b822",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14070",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x14070.c",
+      "sha256": "3f84561ea05a8e8ef7c48ca0306627e759a64d3d58c43fd132464998f538f223",
+      "status": "written"
+    },
+    {
+      "address": "0x14074",
+      "name": "startup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::startup",
+      "relative_path": "functions/0x14074.c",
+      "sha256": "4d0abe5e0b0b2332f6fdac05555ca4a93501ce6eebf058a011bd18b80d8f201b",
+      "status": "written"
+    },
+    {
+      "address": "0x14084",
+      "name": "startup",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::startup",
+      "relative_path": "functions/0x14084.c",
+      "sha256": "297fc99a74f5af29bc9c2a363f86a9c0601613c8acf1c2425456d6dc405cc1cd",
+      "status": "written"
+    },
+    {
+      "address": "0x14098",
+      "name": "shutdown",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::shutdown",
+      "relative_path": "functions/0x14098.c",
+      "sha256": "2a23085c5449f980b36d5802edf08580163f85396335821ec16986ced08b7fbd",
+      "status": "written"
+    },
+    {
+      "address": "0x140a8",
+      "name": "shutdown",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::shutdown",
+      "relative_path": "functions/0x140a8.c",
+      "sha256": "8b2c033eaece156b509323c66db664b7288b7a41f0e943fb84c5ce92e2746b3d",
+      "status": "written"
+    },
+    {
+      "address": "0x140bc",
+      "name": "configUsbEnumerateScheme",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configUsbEnumerateScheme",
+      "relative_path": "functions/0x140bc.c",
+      "sha256": "781895ccfb01707e183b94e67b56fbc3dce9e941e51c2e2b1cf41db2a1f1887b",
+      "status": "written"
+    },
+    {
+      "address": "0x140cc",
+      "name": "configUsbEnumerateScheme",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configUsbEnumerateScheme",
+      "relative_path": "functions/0x140cc.c",
+      "sha256": "66d3f0ea735c45a549509e9ef0c3cb2fa7f5a80ee1a716a43783174af93c4a4f",
+      "status": "written"
+    },
+    {
+      "address": "0x140e0",
+      "name": "configHostEnumFeature",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configHostEnumFeature",
+      "relative_path": "functions/0x140e0.c",
+      "sha256": "5ba265a3fe19b4950e0b9e4eb8fa3ff10745fbddbaba82cc245a6e4581c146f4",
+      "status": "written"
+    },
+    {
+      "address": "0x140f0",
+      "name": "configHostEnumFeature",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configHostEnumFeature",
+      "relative_path": "functions/0x140f0.c",
+      "sha256": "c70cec3f93b2e6b4df1e45a6970bcb3ce9053c182c583db175c31ab936012485",
+      "status": "written"
+    },
+    {
+      "address": "0x14104",
+      "name": "checkAoaModeSupport",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::checkAoaModeSupport",
+      "relative_path": "functions/0x14104.c",
+      "sha256": "67ed63364ce6f2bc8d93bb29a65585e902c252455d27f63e96af80b044469546",
+      "status": "written"
+    },
+    {
+      "address": "0x14114",
+      "name": "checkAoaModeSupport",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::checkAoaModeSupport",
+      "relative_path": "functions/0x14114.c",
+      "sha256": "a689c7fb9f9261ec6c0fbe786443812cec5bb7a0ccc76d2fcc0390baf3a215fb",
+      "status": "written"
+    },
+    {
+      "address": "0x14128",
+      "name": "configAoaFeature",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAoaFeature",
+      "relative_path": "functions/0x14128.c",
+      "sha256": "36d38b67b0d8e033d065692a78480abe656d76c09b22a0b330aee04ac21c45e3",
+      "status": "written"
+    },
+    {
+      "address": "0x14138",
+      "name": "configAoaFeature",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAoaFeature",
+      "relative_path": "functions/0x14138.c",
+      "sha256": "986467b7e58e647696352885450256b2c8e1d17c59197b28518e287fbf3461de",
+      "status": "written"
+    },
+    {
+      "address": "0x1414c",
+      "name": "aoaModeSwitchFilter",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::aoaModeSwitchFilter",
+      "relative_path": "functions/0x1414c.c",
+      "sha256": "75d5f2393e365740f74f848b13cb6f74bae476fd31a15964f2439c80d03602c8",
+      "status": "written"
+    },
+    {
+      "address": "0x1415c",
+      "name": "aoaModeSwitchFilter",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::aoaModeSwitchFilter",
+      "relative_path": "functions/0x1415c.c",
+      "sha256": "11a405f462dcb720d2f4e8d304982ae848ff9d10c08739c9a322797e094f6b8a",
+      "status": "written"
+    },
+    {
+      "address": "0x14170",
+      "name": "configAoaTimeoutAction",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAoaTimeoutAction",
+      "relative_path": "functions/0x14170.c",
+      "sha256": "3532f6f6e208c9cec70fdd6a7c2f5a57f14eb84ed6aaabb177eb83952e7aec7c",
+      "status": "written"
+    },
+    {
+      "address": "0x14180",
+      "name": "configAoaTimeoutAction",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAoaTimeoutAction",
+      "relative_path": "functions/0x14180.c",
+      "sha256": "2a229e80aa9ec7058762850bbcdec3986453d69fdc34a4690811659d54328b47",
+      "status": "written"
+    },
+    {
+      "address": "0x14194",
+      "name": "configAoaEnable",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAoaEnable",
+      "relative_path": "functions/0x14194.c",
+      "sha256": "9cb541a38f473b3698443fd6d112640d010780f9faf895ded90b44791b50b9ee",
+      "status": "written"
+    },
+    {
+      "address": "0x141a4",
+      "name": "configAoaEnable",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAoaEnable",
+      "relative_path": "functions/0x141a4.c",
+      "sha256": "ea1688c79838d4c20e134f27f4fdfa4cb9ef0b39a793e2d773205654a7050420",
+      "status": "written"
+    },
+    {
+      "address": "0x141b8",
+      "name": "configAppleFunction",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAppleFunction",
+      "relative_path": "functions/0x141b8.c",
+      "sha256": "a0774b8e14ed25ede1b6124c5f3c706b466bedeb60f4cbaaae1410fd999f1e6d",
+      "status": "written"
+    },
+    {
+      "address": "0x141c8",
+      "name": "configAppleFunction",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAppleFunction",
+      "relative_path": "functions/0x141c8.c",
+      "sha256": "fb6eef2fe5857d4a70267e31c781fb2fb700c8569e4100a23fb4c81a96712fff",
+      "status": "written"
+    },
+    {
+      "address": "0x141dc",
+      "name": "configUsbFunction",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configUsbFunction",
+      "relative_path": "functions/0x141dc.c",
+      "sha256": "3c4fa3a789dc9ffde6a6d2a3b1fe9590935a61dee962945fd0020f985ae91f30",
+      "status": "written"
+    },
+    {
+      "address": "0x141ec",
+      "name": "configUsbFunction",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configUsbFunction",
+      "relative_path": "functions/0x141ec.c",
+      "sha256": "cc3718aced443b2bd49dfe296c9867d4d0aa879e5cdbe38e9fa06db4638ade7d",
+      "status": "written"
+    },
+    {
+      "address": "0x14200",
+      "name": "configAppleIapNodeName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAppleIapNodeName",
+      "relative_path": "functions/0x14200.c",
+      "sha256": "c5fbc5a3437ba5804b547fc2910f55f30dd339fed7be372219dafb1ac7ac69e8",
+      "status": "written"
+    },
+    {
+      "address": "0x14210",
+      "name": "configAppleIapNodeName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAppleIapNodeName",
+      "relative_path": "functions/0x14210.c",
+      "sha256": "9bd2ad0a9f69977c2f2072478852b45e7556b582deaecc748721b61e673948bb",
+      "status": "written"
+    },
+    {
+      "address": "0x14224",
+      "name": "configAppleEanNodeName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAppleEanNodeName",
+      "relative_path": "functions/0x14224.c",
+      "sha256": "d2ebbdbf673fde536b81f8f91cfce1933a18bebb9bca47fe03221bc06fc9647f",
+      "status": "written"
+    },
+    {
+      "address": "0x14234",
+      "name": "configAppleEanNodeName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAppleEanNodeName",
+      "relative_path": "functions/0x14234.c",
+      "sha256": "31e063198afdd78f4f36366656587ea4eeff72ee85fcb9d367fc0e48827a9d13",
+      "status": "written"
+    },
+    {
+      "address": "0x14248",
+      "name": "configAppleEanStringName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAppleEanStringName",
+      "relative_path": "functions/0x14248.c",
+      "sha256": "25f5dd34425b1ab2fec279261aaedfab42759178b2b865ad6a9017f04273419b",
+      "status": "written"
+    },
+    {
+      "address": "0x14258",
+      "name": "configAppleEanStringName",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configAppleEanStringName",
+      "relative_path": "functions/0x14258.c",
+      "sha256": "3b1743d04398934a7abcf206330fc4f0c56b4be619bbfd4e33641b67e67fd1fd",
+      "status": "written"
+    },
+    {
+      "address": "0x1426c",
+      "name": "setAutoAppleRoleSwitch",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setAutoAppleRoleSwitch",
+      "relative_path": "functions/0x1426c.c",
+      "sha256": "39a81e156c9d74cc9300d5802257818df24b84258df8585f010b94a1564f307d",
+      "status": "written"
+    },
+    {
+      "address": "0x1427c",
+      "name": "setAutoAppleRoleSwitch",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setAutoAppleRoleSwitch",
+      "relative_path": "functions/0x1427c.c",
+      "sha256": "ec26f547b9598cabbb0416c686d40fe1e099e0485b7c8913b55ee65a99743a22",
+      "status": "written"
+    },
+    {
+      "address": "0x14290",
+      "name": "appleRoleSwitch",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::appleRoleSwitch",
+      "relative_path": "functions/0x14290.c",
+      "sha256": "975dafa0165fb83b02fba82aeb4710191c549d785ad5c64dd918b16cceca00ce",
+      "status": "written"
+    },
+    {
+      "address": "0x142a0",
+      "name": "appleRoleSwitch",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::appleRoleSwitch",
+      "relative_path": "functions/0x142a0.c",
+      "sha256": "68c4c9075f255bd08f6b70ea2eb0507d7526d56be1d6257977ce37c4022d9884",
+      "status": "written"
+    },
+    {
+      "address": "0x142b4",
+      "name": "isAppleCarplaySupport",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::isAppleCarplaySupport",
+      "relative_path": "functions/0x142b4.c",
+      "sha256": "250be48f1dea1ea66c061bfac2e612f704422e4cebaaeaea325899137d020add",
+      "status": "written"
+    },
+    {
+      "address": "0x142c4",
+      "name": "isAppleCarplaySupport",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::isAppleCarplaySupport",
+      "relative_path": "functions/0x142c4.c",
+      "sha256": "503eb297612dc09898fe9fd6557b96bffe69ca99325543427d408f6b9b9ad988",
+      "status": "written"
+    },
+    {
+      "address": "0x142d8",
+      "name": "requestHiCarNcmSwitch",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::requestHiCarNcmSwitch",
+      "relative_path": "functions/0x142d8.c",
+      "sha256": "7221c5c7bd247191176d586af8f4de8c072d8789f33d59756c86a11036592eda",
+      "status": "written"
+    },
+    {
+      "address": "0x142f0",
+      "name": "requestHiCarNcmSwitch",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::requestHiCarNcmSwitch",
+      "relative_path": "functions/0x142f0.c",
+      "sha256": "fe4dbd47d88412aca1f22b3083e236d9c903099fd9b89463a5a1d04ba0016a38",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14304",
+      "name": "getUsbSerialNumber[abi:cxx11]",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getUsbSerialNumber[abi:cxx11]",
+      "relative_path": "functions/0x14304.c",
+      "sha256": "0ce94f6ef0a5a3f8f14ce9325df20bd58c948bf0671400008c06fa7c281cc49c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1431c",
+      "name": "getUsbSerialNumber[abi:cxx11]",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getUsbSerialNumber[abi:cxx11]",
+      "relative_path": "functions/0x1431c.c",
+      "sha256": "f5f7723a0b25e8ee91cbe7b8efbf6821fadcc1006605cd0d465c124bab839192",
+      "status": "written"
+    },
+    {
+      "address": "0x14330",
+      "name": "reset",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::reset",
+      "relative_path": "functions/0x14330.c",
+      "sha256": "6b951c9578ef1c66942be1d7dd8c4915edbdd20bbe2d4441ac6d8d1462bc0b6f",
+      "status": "written"
+    },
+    {
+      "address": "0x14340",
+      "name": "reset",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::reset",
+      "relative_path": "functions/0x14340.c",
+      "sha256": "ab3c5e092c74c4eb4567e3dcca9978b07e2f7112aabe5ab27c4fcdccdde6f85a",
+      "status": "written"
+    },
+    {
+      "address": "0x14354",
+      "name": "power",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::power",
+      "relative_path": "functions/0x14354.c",
+      "sha256": "fb81a78db63bb4b17973e8abf8a2a83a95bac452b493cd82618a3ca295c1ba70",
+      "status": "written"
+    },
+    {
+      "address": "0x14364",
+      "name": "power",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::power",
+      "relative_path": "functions/0x14364.c",
+      "sha256": "0ae90196d6dfeeff8c0bea59550b8b8c72b62f5ab229aeac8aa6dd36740930c3",
+      "status": "written"
+    },
+    {
+      "address": "0x14378",
+      "name": "getUsbDeviceCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getUsbDeviceCount",
+      "relative_path": "functions/0x14378.c",
+      "sha256": "e6781a91e3f33708cb20a6251020d529c2293e9a98f28696e0c8890b3c9ae08f",
+      "status": "written"
+    },
+    {
+      "address": "0x14388",
+      "name": "getUsbDeviceCount",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getUsbDeviceCount",
+      "relative_path": "functions/0x14388.c",
+      "sha256": "4d51cad64054a8e66e979da6a4994d81b755c7f2b0537dbd3b490d047ab8d8cd",
+      "status": "written"
+    },
+    {
+      "address": "0x1439c",
+      "name": "getUsbDevice",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getUsbDevice",
+      "relative_path": "functions/0x1439c.c",
+      "sha256": "99a9aff795ff6ad79a40e39f930ed55d442c34733f80dc2fd3d374a7fd7247a0",
+      "status": "written"
+    },
+    {
+      "address": "0x143b4",
+      "name": "getUsbDevice",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getUsbDevice",
+      "relative_path": "functions/0x143b4.c",
+      "sha256": "f8942e644acf62b95ef45bcdf301bac77a52b1567d2a3c0cfc85ef307f8156d3",
+      "status": "written"
+    },
+    {
+      "address": "0x143c8",
+      "name": "usbDeviceIsActived",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::usbDeviceIsActived",
+      "relative_path": "functions/0x143c8.c",
+      "sha256": "3ea5b8bfaed695309e0b10d5c187b4f7b0aa7a94ab1af530cebb7432672b0fbc",
+      "status": "written"
+    },
+    {
+      "address": "0x143d8",
+      "name": "usbDeviceIsActived",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::usbDeviceIsActived",
+      "relative_path": "functions/0x143d8.c",
+      "sha256": "77b352b99439488c0609071fa22318485f50d84a69ead257e70fd2bb1e9e7346",
+      "status": "written"
+    },
+    {
+      "address": "0x143ec",
+      "name": "getServerVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getServerVersion",
+      "relative_path": "functions/0x143ec.c",
+      "sha256": "8501ea7d74dfda4f78d76257637b1b7abedc348e4657203f814dbbb99143b3a6",
+      "status": "written"
+    },
+    {
+      "address": "0x14408",
+      "name": "getServerVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getServerVersion",
+      "relative_path": "functions/0x14408.c",
+      "sha256": "4bb0fcaf385b8c9ff33247dda82418ac1f102debcbda14e74a01d9d0fccf4e22",
+      "status": "written"
+    },
+    {
+      "address": "0x1441c",
+      "name": "configMessageEvent",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configMessageEvent",
+      "relative_path": "functions/0x1441c.c",
+      "sha256": "dcbbf4c9c3c1a35f77b07892b90edb3ca453e500ad71bcd63df4b89a5ffb3281",
+      "status": "written"
+    },
+    {
+      "address": "0x14430",
+      "name": "configMessageEvent",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::configMessageEvent",
+      "relative_path": "functions/0x14430.c",
+      "sha256": "fa99125bf1b884ef9ceaa804b7fa4d2fed5863af94f563158960e3e3de16fe4e",
+      "status": "written"
+    },
+    {
+      "address": "0x14444",
+      "name": "setUsbTestMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setUsbTestMode",
+      "relative_path": "functions/0x14444.c",
+      "sha256": "a660d2d158978668d075ddf302a081c2789cc85441360a920756a0d76539d7e1",
+      "status": "written"
+    },
+    {
+      "address": "0x14458",
+      "name": "setUsbTestMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setUsbTestMode",
+      "relative_path": "functions/0x14458.c",
+      "sha256": "fd11c98b67ee61246cfd4178337f8349084c41afd0eed69239fa306ead4420f8",
+      "status": "written"
+    },
+    {
+      "address": "0x1446c",
+      "name": "setUsbBcMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setUsbBcMode",
+      "relative_path": "functions/0x1446c.c",
+      "sha256": "e27e2e2f5090a0083565e27e9d1391d1db45c048963cdcf0327b68e11cbf0c0e",
+      "status": "written"
+    },
+    {
+      "address": "0x14480",
+      "name": "setUsbBcMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setUsbBcMode",
+      "relative_path": "functions/0x14480.c",
+      "sha256": "33701f1f68311f84e58b515e1d2c056ce47f53d25cfaa0771926986b92dc78c6",
+      "status": "written"
+    },
+    {
+      "address": "0x14494",
+      "name": "getUsbBcMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getUsbBcMode",
+      "relative_path": "functions/0x14494.c",
+      "sha256": "8a57c3722cc13d6b9744b9a250bc7cdfe82675f0e4b41908f8688629fee021e6",
+      "status": "written"
+    },
+    {
+      "address": "0x144a8",
+      "name": "getUsbBcMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getUsbBcMode",
+      "relative_path": "functions/0x144a8.c",
+      "sha256": "1600c6f208495fc8bd55c001da4ad32633b952b5fc6596b82ea8506b1da87083",
+      "status": "written"
+    },
+    {
+      "address": "0x144bc",
+      "name": "setMaxHubTier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setMaxHubTier",
+      "relative_path": "functions/0x144bc.c",
+      "sha256": "96e544dda63290a61002471b20507239db4913073285b7024ceb5dbdde9c787d",
+      "status": "written"
+    },
+    {
+      "address": "0x144d0",
+      "name": "setMaxHubTier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setMaxHubTier",
+      "relative_path": "functions/0x144d0.c",
+      "sha256": "aef61f6e0aa4ca8dca3cf012ddf835ba17a6304f75229bbb51ab596cef7e32de",
+      "status": "written"
+    },
+    {
+      "address": "0x144e4",
+      "name": "addSupportClass",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::addSupportClass",
+      "relative_path": "functions/0x144e4.c",
+      "sha256": "b052a003969a2679b71f6e4578925628fbbae39c65554ac5152bd8410398085f",
+      "status": "written"
+    },
+    {
+      "address": "0x144f8",
+      "name": "addSupportClass",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::addSupportClass",
+      "relative_path": "functions/0x144f8.c",
+      "sha256": "ae15b4f17d5ce8f34c2cef407c0ec555b1b35c028b6b367dc1cb335b28c01437",
+      "status": "written"
+    },
+    {
+      "address": "0x1450c",
+      "name": "removeSupportClass",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::removeSupportClass",
+      "relative_path": "functions/0x1450c.c",
+      "sha256": "9ec81832050dbb31ce40772e9f681d35258d31760ac6e7a4fa02681e125fe1a2",
+      "status": "written"
+    },
+    {
+      "address": "0x14520",
+      "name": "removeSupportClass",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::removeSupportClass",
+      "relative_path": "functions/0x14520.c",
+      "sha256": "df9c22ce1492f085bb53f72e2b0daeea547642bb2b16ef641af67d07ce1aae21",
+      "status": "written"
+    },
+    {
+      "address": "0x14534",
+      "name": "setUsbCertification",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setUsbCertification",
+      "relative_path": "functions/0x14534.c",
+      "sha256": "37a1a4cff085f0dbacad92a8c36151b2bf3c2bb335c6ef23858980919035907e",
+      "status": "written"
+    },
+    {
+      "address": "0x14548",
+      "name": "setUsbCertification",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setUsbCertification",
+      "relative_path": "functions/0x14548.c",
+      "sha256": "875cb3e796382ae50d5d24d2525c1ef286891ce134ca0ef485b4f112de1a151f",
+      "status": "written"
+    },
+    {
+      "address": "0x1455c",
+      "name": "getUsbCertificationSetting",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getUsbCertificationSetting",
+      "relative_path": "functions/0x1455c.c",
+      "sha256": "811b5cc0830599cee1e836a344ba7a6144bad1fdfd8fec278425170d0a5ed05f",
+      "status": "written"
+    },
+    {
+      "address": "0x14570",
+      "name": "getUsbCertificationSetting",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::getUsbCertificationSetting",
+      "relative_path": "functions/0x14570.c",
+      "sha256": "a0680a93ac9cab1d689032153ef4079d323ed2c44eb3a9ca313885dc41a116b6",
+      "status": "written"
+    },
+    {
+      "address": "0x14582",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::IUsbManager>::~sp",
+      "relative_path": "functions/0x14582.c",
+      "sha256": "51f15a3241d58aba49e9c5738b8474074aa39a747d589f69a11952746358ee3e",
+      "status": "written"
+    },
+    {
+      "address": "0x1459c",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::UsbManagerDeathNotifier>::~sp",
+      "relative_path": "functions/0x1459c.c",
+      "sha256": "df49e02d8cb6e4e8cc702722b1c0a9c4fbb9c7384fbc6dc333a532cb262ea815",
+      "status": "written"
+    },
+    {
+      "address": "0x145b6",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::UsbDeviceNotifierProxy>::~sp",
+      "relative_path": "functions/0x145b6.c",
+      "sha256": "f3a10533a040409a9c6186b2c4bdad90c92fb7752eaa522468cc98ba71567523",
+      "status": "written"
+    },
+    {
+      "address": "0x145d0",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::IUsbDeviceNotifier>::~sp",
+      "relative_path": "functions/0x145d0.c",
+      "sha256": "ba3c415af897778511e5483d9d8bcb084aa87ef96a827baa0307c0094a13291a",
+      "status": "written"
+    },
+    {
+      "address": "0x145ea",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::UsbHostNotifierProxy>::~sp",
+      "relative_path": "functions/0x145ea.c",
+      "sha256": "dbe4a51a6f3a99e74da6fb076c1d6d0d63a205ceb4d1e5f40cb4bdc937f2398f",
+      "status": "written"
+    },
+    {
+      "address": "0x14604",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::IUsbHostNotifier>::~sp",
+      "relative_path": "functions/0x14604.c",
+      "sha256": "fe219fe65ace1e1336b955eb022a94b5e5645f6e2269ab788d287a0b038c5614",
+      "status": "written"
+    },
+    {
+      "address": "0x1461e",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::UsbManagerNotifierProxy>::~sp",
+      "relative_path": "functions/0x1461e.c",
+      "sha256": "a282e1dcd016818d2d64cdedc07820a5afb919bf068f3e6a946c6bb056777f5c",
+      "status": "written"
+    },
+    {
+      "address": "0x14638",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::IUsbManagerNotifier>::~sp",
+      "relative_path": "functions/0x14638.c",
+      "sha256": "770f099ddcfc6860a490987ffc1571aa6e5bac203647f0190c9a8a0a06cc180a",
+      "status": "written"
+    },
+    {
+      "address": "0x14654",
+      "name": "binderDied",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManagerDeathNotifier::binderDied",
+      "relative_path": "functions/0x14654.c",
+      "sha256": "70da557b41492bb0f9280325a88ce7a50f271892e77eb30698a05852b011c2da",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14674",
+      "name": "~Mutex",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::Mutex::~Mutex",
+      "relative_path": "functions/0x14674.c",
+      "sha256": "742a0cb0b7b3df7589f5b3a93b3ddadec80ef2c46d1fc1cbd9a721853180c390",
+      "status": "written"
+    },
+    {
+      "address": "0x14680",
+      "name": "UsbManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManagerDeathNotifier::UsbManagerDeathNotifier",
+      "relative_path": "functions/0x14680.c",
+      "sha256": "6d9b7490d7a322c0f3661df3c547a04624544d0afbd2096d3c8bdcfe1cde1ceb",
+      "status": "written"
+    },
+    {
+      "address": "0x1469c",
+      "name": "UsbManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManagerDeathNotifier::UsbManagerDeathNotifier",
+      "relative_path": "functions/0x1469c.c",
+      "sha256": "ae6eebbb909e516440e284707419deb830e13cf700aafecf4a25a4e71bdb4684",
+      "status": "written"
+    },
+    {
+      "address": "0x146c4",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IBinder>::~sp",
+      "relative_path": "functions/0x146c4.c",
+      "sha256": "4befa447302d99130fadea3a0597c135aef7d08219c21ec748311691d7a6ac3d",
+      "status": "written"
+    },
+    {
+      "address": "0x146de",
+      "name": "wp<usb::UsbManagerDeathNotifier>",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::wp<android::IBinder::DeathRecipient>::wp<usb::UsbManagerDeathNotifier>",
+      "relative_path": "functions/0x146de.c",
+      "sha256": "b9e7ba22bb63d4267ccc99cd3fd3b0f26de389b851b26afd5166fc5c89bb7a66",
+      "status": "written"
+    },
+    {
+      "address": "0x147b8",
+      "name": "~UsbManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier",
+      "relative_path": "functions/0x147b8.c",
+      "sha256": "1eaf5a38b9980599914664a124f35298e1c853da73876d4e18331a965fc21311",
+      "status": "written"
+    },
+    {
+      "address": "0x147c0",
+      "name": "~UsbManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier",
+      "relative_path": "functions/0x147c0.c",
+      "sha256": "174bfdff1833569762ad2d4df965878e1ecad19141b1cf4c54be02b9f55aef07",
+      "status": "written"
+    },
+    {
+      "address": "0x147c8",
+      "name": "~UsbManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier",
+      "relative_path": "functions/0x147c8.c",
+      "sha256": "73f7f566cf09b1bd8b3cfe7f4dbee7c23fe03b466b07fea798a7f0867f6f2644",
+      "status": "written"
+    },
+    {
+      "address": "0x147d8",
+      "name": "~UsbManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier",
+      "relative_path": "functions/0x147d8.c",
+      "sha256": "e54466138b83c78b7be059eb75ee55334f5806897891efebcd13f8548fa48961",
+      "status": "written"
+    },
+    {
+      "address": "0x147ec",
+      "name": "~UsbManagerDeathNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier",
+      "relative_path": "functions/0x147ec.c",
+      "sha256": "c66948c6bcb3eaa09a35ba0ce76e0fba85209eab952494f36916dea0ec34d779",
+      "status": "written"
+    },
+    {
+      "address": "0x147fc",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IServiceManager>::~sp",
+      "relative_path": "functions/0x147fc.c",
+      "sha256": "c215c7349acf1cd6082ff8c3c2f0e6c54ca497f4b06007f5883fc22d8f8858cc",
+      "status": "written"
+    },
+    {
+      "address": "0x14816",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IBinder::DeathRecipient>::~sp",
+      "relative_path": "functions/0x14816.c",
+      "sha256": "e6d1e618b6582741c9c4b7c04b996d144127053084603e8b1df7bc9b19ae3326",
+      "status": "written"
+    },
+    {
+      "address": "0x14830",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x14830.c",
+      "sha256": "eeda12b12f3e90bb5cf7c2fe3dc60e179252658569a06bba34c7a17ff0348997",
+      "status": "written"
+    },
+    {
+      "address": "0x1484c",
+      "name": "FUN_0001484c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1484c.c",
+      "sha256": "ba5a6d9d719e2a5189a4c4f79653d4928d0fbed465bcde2f84b695a016eaf530",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x14ad8",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::UsbManagerNotifierItf>::~sp",
+      "relative_path": "functions/0x14ad8.c",
+      "sha256": "4a5d124e0df6ae8fd1d865fdd1adc68ea95c1b94e11ac843e1003b0c525e53bd",
+      "status": "written"
+    },
+    {
+      "address": "0x14af2",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::UsbHostNotifierItf>::~sp",
+      "relative_path": "functions/0x14af2.c",
+      "sha256": "c39428c9b69b6b648331fc87d21ce3142d053ead6b65253121129d79e3d622e9",
+      "status": "written"
+    },
+    {
+      "address": "0x14b0c",
+      "name": "UsbManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::UsbManager",
+      "relative_path": "functions/0x14b0c.c",
+      "sha256": "6a21f7032cf929b8b6963c20fe48cff9cc59166d713071e3bcc476901c3d4058",
+      "status": "written"
+    },
+    {
+      "address": "0x14ba8",
+      "name": "setHostNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setHostNotifier",
+      "relative_path": "functions/0x14ba8.c",
+      "sha256": "c099573c0a27abfdd62a94b214651381a5a3ad7b3c1071f13c1884bbf39655ca",
+      "status": "written"
+    },
+    {
+      "address": "0x14d44",
+      "name": "setHostNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setHostNotifier",
+      "relative_path": "functions/0x14d44.c",
+      "sha256": "5517d87d9f5ee150612d63fc56b4ebf8e530101623402eabf89da9328635851e",
+      "status": "written"
+    },
+    {
+      "address": "0x14d58",
+      "name": "UsbManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::UsbManager",
+      "relative_path": "functions/0x14d58.c",
+      "sha256": "45a16d6eb5a90416ac6a7f178d9350b7086e194b4e04d139bc095273b4f5fdc0",
+      "status": "written"
+    },
+    {
+      "address": "0x14dcc",
+      "name": "wp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::wp<usb::UsbManagerNotifierItf>::wp",
+      "relative_path": "functions/0x14dcc.c",
+      "sha256": "cfc4a3f146749c0658ffe1fa0d6b9a5850ab010b553dd56e68354fa130664419",
+      "status": "written"
+    },
+    {
+      "address": "0x14dee",
+      "name": "~wp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::wp<usb::UsbManagerNotifierItf>::~wp",
+      "relative_path": "functions/0x14dee.c",
+      "sha256": "39071c12480212cc7dffcb7b6034cb77e14c268365ee9c89479bec7f257e3635",
+      "status": "written"
+    },
+    {
+      "address": "0x14e02",
+      "name": "operator=",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<usb::UsbManagerNotifierProxy>::operator=",
+      "relative_path": "functions/0x14e02.c",
+      "sha256": "1c9d7cde3b07d44a2d40cfd778ee1ad1a9f0f5a5220c414bb859c2a374586fc2",
+      "status": "written"
+    },
+    {
+      "address": "0x14f78",
+      "name": "~UsbManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::~UsbManager",
+      "relative_path": "functions/0x14f78.c",
+      "sha256": "9dd98a6a5bb5f8287a7204dc4e3fdfea44ab001547b26b48ca2c6ae4d99bfb84",
+      "status": "written"
+    },
+    {
+      "address": "0x14f80",
+      "name": "~UsbManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::~UsbManager",
+      "relative_path": "functions/0x14f80.c",
+      "sha256": "e504856533cffe05127de5136c2490f0d86be6ab3bae14898018778dfe341bd7",
+      "status": "written"
+    },
+    {
+      "address": "0x14f88",
+      "name": "~UsbManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::~UsbManager",
+      "relative_path": "functions/0x14f88.c",
+      "sha256": "31fc77c969d43b88e101489fff384d45c89ec9a1926f366c429487392e38929f",
+      "status": "written"
+    },
+    {
+      "address": "0x14f9a",
+      "name": "~UsbManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::~UsbManager",
+      "relative_path": "functions/0x14f9a.c",
+      "sha256": "05462a22706608781396bbb21dd683698c66cf395da57dce0d29cf85654ea8cf",
+      "status": "written"
+    },
+    {
+      "address": "0x14fac",
+      "name": "~UsbManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::~UsbManager",
+      "relative_path": "functions/0x14fac.c",
+      "sha256": "ee393dff08856fb2dc7a355d27d2e40586aba35b7b05c8f5fbcf949cce3b73ca",
+      "status": "written"
+    },
+    {
+      "address": "0x14fc0",
+      "name": "~UsbManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::~UsbManager",
+      "relative_path": "functions/0x14fc0.c",
+      "sha256": "bd0b61181c0d19db30bdc71f04308c618caee5ae4a779728a21c80eefb0fcdc5",
+      "status": "written"
+    },
+    {
+      "address": "0x14fd2",
+      "name": "~UsbManager",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::~UsbManager",
+      "relative_path": "functions/0x14fd2.c",
+      "sha256": "800771056ea28081deb0ec3d1d0c7749b76a9d2939d86d7a308368a2cc3e4d75",
+      "status": "written"
+    },
+    {
+      "address": "0x14fe4",
+      "name": "setNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setNotifier",
+      "relative_path": "functions/0x14fe4.c",
+      "sha256": "22257410ca431446279354bd09a16a827c4c7b68541ae436dfacab49e2e0cc0c",
+      "status": "written"
+    },
+    {
+      "address": "0x15138",
+      "name": "setNotifier",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "usb::UsbManager::setNotifier",
+      "relative_path": "functions/0x15138.c",
+      "sha256": "e6ce206a29414913e006e6d3ac45532e574ae981429504d1d1ec85b57ea7b715",
+      "status": "written"
+    },
+    {
+      "address": "0x1514c",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x1514c.c",
+      "sha256": "a9f5d5edeb648467c8988ca48761a61f7d05ad6bb277187f5d63821e041ef95c",
+      "status": "written"
+    }
+  ]
+}

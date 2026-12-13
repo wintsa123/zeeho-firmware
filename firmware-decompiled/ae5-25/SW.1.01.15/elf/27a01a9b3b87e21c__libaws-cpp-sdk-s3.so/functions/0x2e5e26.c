@@ -1,0 +1,19 @@
+// 功能：原样返回传入的 this。
+// 名称：base
+// 地址：0x2e5e26
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* __gnu_cxx::__normal_iterator<Aws::S3::Model::ObjectPart*, std::vector<Aws::S3::Model::ObjectPart,
+   std::allocator<Aws::S3::Model::ObjectPart> > >::base() const */
+
+__normal_iterator<Aws::S3::Model::ObjectPart*,std::vector<Aws::S3::Model::ObjectPart,std::allocator<Aws::S3::Model::ObjectPart>>>
+* __thiscall
+__gnu_cxx::
+__normal_iterator<Aws::S3::Model::ObjectPart*,std::vector<Aws::S3::Model::ObjectPart,std::allocator<Aws::S3::Model::ObjectPart>>>
+::base(__normal_iterator<Aws::S3::Model::ObjectPart*,std::vector<Aws::S3::Model::ObjectPart,std::allocator<Aws::S3::Model::ObjectPart>>>
+       *this)
+
+{
+  return this;
+}

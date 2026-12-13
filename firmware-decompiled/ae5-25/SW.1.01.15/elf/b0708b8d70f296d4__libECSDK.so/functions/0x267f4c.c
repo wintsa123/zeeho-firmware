@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 sentry::sentry、wios::clear 的调用。
+// 名称：sync
+// 地址：0x267f4c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::wistream::sync() */
+
+undefined4 __thiscall std::wistream::sync(wistream *this)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  sentry local_14 [8];
+
+  sentry::sentry(local_14,this,true);
+  if ((local_14[0] == (sentry)0x0) ||
+     (*(int **)(this + *(int *)(*(int *)this + -0xc) + 0x7c) == (int *)0x0)) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    iVar1 = (**(code **)(**(int **)(this + *(int *)(*(int *)this + -0xc) + 0x7c) + 0x18))();
+    if (iVar1 == -1) {
+      wios::clear((wios *)(this + *(int *)(*(int *)this + -0xc)),
+                  *(uint *)((wios *)(this + *(int *)(*(int *)this + -0xc)) + 0x14) | 1);
+      uVar2 = 0xffffffff;
+    }
+    else {
+      uVar2 = 0;
+    }
+  }
+  return uVar2;
+}

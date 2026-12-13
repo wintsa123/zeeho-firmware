@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 fusion_hash_size 的调用。
+// 名称：fusion_hash_size
+// 地址：0x13380
+// 组件：libfusion-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+void fusion_hash_size(void)
+
+{
+  fusion_hash_size();
+  return;
+}

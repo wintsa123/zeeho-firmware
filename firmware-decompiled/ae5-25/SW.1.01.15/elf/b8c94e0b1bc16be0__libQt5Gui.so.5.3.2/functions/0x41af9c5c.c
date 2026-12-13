@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、QString::fromLatin1_helper 的调用。
+// 名称：FUN_41af9c5c
+// 地址：0x41af9c5c
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined * FUN_41af9c5c(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined *puVar1;
+  int iVar2;
+  undefined4 local_14;
+
+  if (DAT_41bfaad4 < -1) {
+    puVar1 = (undefined *)0x0;
+  }
+  else {
+    DataMemoryBarrier(0x1b);
+    if (((int)((uint)DAT_41bfaad8 << 0x1f) < 0) ||
+       (local_14 = param_2, iVar2 = __cxa_guard_acquire(&DAT_41bfaad8), iVar2 == 0)) {
+      puVar1 = &DAT_41bfaacc;
+    }
+    else {
+      local_14 = QString::fromLatin1_helper("/imageformats",0xd);
+      QFactoryLoader::QFactoryLoader
+                ((QFactoryLoader *)&DAT_41bfaacc,"org.qt-project.Qt.QImageIOHandlerFactoryInterface"
+                 ,&local_14,1,param_1);
+      FUN_41ad6ade(&local_14);
+      DAT_41bfaad4 = -1;
+      __cxa_guard_release(&DAT_41bfaad8);
+      __aeabi_atexit(&DAT_41bfaacc,0x41afa4d1,&DAT_41bf7cf4);
+      puVar1 = &DAT_41bfaacc;
+    }
+  }
+  return puVar1;
+}

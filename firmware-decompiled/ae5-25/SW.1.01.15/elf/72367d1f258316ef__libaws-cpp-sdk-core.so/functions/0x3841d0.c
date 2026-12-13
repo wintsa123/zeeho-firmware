@@ -1,0 +1,12 @@
+// 功能：功能未能确认；可见对 Aws::Endpoint::EndpointParameter::EndpointParameter 的调用。
+// 名称：FUN_003841d0
+// 地址：0x3841d0
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+EndpointParameter * FUN_003841d0(EndpointParameter *param_1,EndpointParameter *param_2)
+
+{
+  Aws::Endpoint::EndpointParameter::EndpointParameter(param_1,param_2);
+  return param_1;
+}

@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 QListData::erase 的调用。
+// 名称：FUN_0002b602
+// 地址：0x2b602
+// 组件：libQt5DBus.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_0002b602(undefined4 *param_1,void **param_2,int *param_3)
+
+{
+  undefined4 uVar1;
+  uint *puVar2;
+  uint uVar3;
+  int iVar4;
+  void **local_1c;
+  int *piStack_18;
+
+  puVar2 = *param_2;
+  local_1c = param_2;
+  piStack_18 = param_3;
+  if (1 < *puVar2) {
+    uVar3 = puVar2[2];
+    iVar4 = *param_3;
+    FUN_0002b5e4(&local_1c);
+    *param_3 = (int)local_1c + (iVar4 - (int)(puVar2 + uVar3 + 4));
+  }
+  if (*(void **)*param_3 != (void *)0x0) {
+    operator_delete(*(void **)*param_3);
+  }
+  uVar1 = QListData::erase(param_2);
+  *param_1 = uVar1;
+  return param_1;
+}

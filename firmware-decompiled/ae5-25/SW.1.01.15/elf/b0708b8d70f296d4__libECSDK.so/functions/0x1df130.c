@@ -1,0 +1,11 @@
+// 功能：功能未能确认。
+// 名称：ASN1_PCTX_get_str_flags
+// 地址：0x1df130
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+ulong ASN1_PCTX_get_str_flags(ASN1_PCTX *p)
+
+{
+  return *(ulong *)(p + 0x10);
+}

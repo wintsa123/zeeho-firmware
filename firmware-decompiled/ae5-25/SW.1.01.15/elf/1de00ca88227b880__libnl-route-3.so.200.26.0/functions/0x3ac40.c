@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 名称：rtnl_link_sit_get_ip6rd_prefixlen
+// 地址：0x3ac40
+// 组件：libnl-route-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+undefined4 rtnl_link_sit_get_ip6rd_prefixlen(int param_1,undefined2 *param_2)
+
+{
+  undefined4 uVar1;
+
+  if ((param_1 == 0) || (*(int *)(param_1 + 0x2c4) != 0x71a88)) {
+    fprintf(stderr,"APPLICATION BUG: %s:%d:%s: %s\n","lib/route/link/sit.c",0x2dd,
+            "rtnl_link_sit_get_ip6rd_prefixlen","Link is not a sit link. set type \"sit\" first.");
+                    /* WARNING: Subroutine does not return */
+    __assert_fail("0","lib/route/link/sit.c",0x2dd,"rtnl_link_sit_get_ip6rd_prefixlen");
+  }
+  if (*(int *)(*(int *)(param_1 + 0x37c) + 0x2c) << 0x15 < 0) {
+    uVar1 = 0;
+    if (param_2 != (undefined2 *)0x0) {
+      uVar1 = 0;
+      *param_2 = *(undefined2 *)(*(int *)(param_1 + 0x37c) + 0x28);
+    }
+  }
+  else {
+    uVar1 = 0xfffffff3;
+  }
+  return uVar1;
+}

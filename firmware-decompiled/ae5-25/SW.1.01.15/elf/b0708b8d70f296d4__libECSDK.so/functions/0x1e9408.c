@@ -1,0 +1,17 @@
+// 功能：功能未能确认；可见对 sk_pop_free 的调用。
+// 名称：X509_VERIFY_PARAM_table_cleanup
+// 地址：0x1e9408
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void X509_VERIFY_PARAM_table_cleanup(void)
+
+{
+  if (DAT_00372c24 != (_STACK *)0x0) {
+    sk_pop_free(DAT_00372c24,X509_VERIFY_PARAM_free);
+  }
+  DAT_00372c24 = (_STACK *)0x0;
+  return;
+}

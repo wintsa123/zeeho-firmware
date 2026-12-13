@@ -1,0 +1,22 @@
+// 功能：功能未能确认；函数体调用了 FUN_41af4e70。
+// 名称：FUN_41b6d854
+// 地址：0x41b6d854
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_41b6d854(int param_1,int param_2,int param_3,int param_4,int param_5)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined2 *puVar3;
+
+  puVar3 = (undefined2 *)
+           (*(int *)(param_2 + 0x28) + *(int *)(param_2 + 0x20) * param_4 + param_3 * 2);
+  for (iVar2 = 0; iVar2 < param_5; iVar2 = iVar2 + 1) {
+    uVar1 = FUN_41af4e70(*puVar3);
+    *(undefined4 *)(param_1 + iVar2 * 4) = uVar1;
+    puVar3 = puVar3 + 1;
+  }
+  return param_1;
+}

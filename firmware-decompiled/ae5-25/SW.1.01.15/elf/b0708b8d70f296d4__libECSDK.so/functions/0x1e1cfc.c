@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见对 OPENSSL_cleanse 的调用。
+// 名称：FUN_001e1cfc
+// 地址：0x1e1cfc
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_001e1cfc(undefined4 param_1,int *param_2)
+
+{
+  int *piVar1;
+  size_t *psVar2;
+
+  piVar1 = *(int **)(*param_2 + 0xc);
+  if (((piVar1 != (int *)0x0) && (*piVar1 == 4)) &&
+     (psVar2 = (size_t *)piVar1[1], psVar2 != (size_t *)0x0)) {
+    OPENSSL_cleanse((void *)psVar2[2],*psVar2);
+  }
+  return 1;
+}

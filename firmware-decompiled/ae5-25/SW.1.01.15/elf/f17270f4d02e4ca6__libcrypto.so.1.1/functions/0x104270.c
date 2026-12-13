@@ -1,0 +1,64 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_get_cipher_data、EVP_CIPHER_CTX_test_flags 的调用。
+// 名称：FUN_00104270
+// 地址：0x104270
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00104270(EVP_CIPHER_CTX *param_1,int param_2,int param_3,uint param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  int iVar6;
+  int iVar7;
+  int local_38;
+  undefined4 local_2c [2];
+
+  iVar1 = EVP_CIPHER_CTX_get_cipher_data();
+  iVar2 = EVP_CIPHER_CTX_test_flags(param_1,0x2000);
+  local_38 = param_3;
+  if (iVar2 == 0) {
+    if (param_4 < 0x10000000) {
+    }
+    else {
+      local_38 = (param_4 + 0xf0000000 & 0xf0000000) + 0x10000000;
+      iVar7 = param_2 + local_38;
+      iVar2 = param_3;
+      do {
+        local_2c[0] = EVP_CIPHER_CTX_num(param_1);
+        uVar3 = EVP_CIPHER_CTX_iv_noconst(param_1);
+        uVar4 = EVP_CIPHER_CTX_encrypting(param_1);
+        iVar6 = param_2 + 0x10000000;
+        CRYPTO_cfb128_1_encrypt
+                  (iVar2,param_2,0x80000000,iVar1,uVar3,local_2c,uVar4,*(undefined4 *)(iVar1 + 0xf8)
+                  );
+        iVar2 = iVar2 + 0x10000000;
+        EVP_CIPHER_CTX_set_num(param_1,local_2c[0]);
+        param_2 = iVar6;
+      } while (iVar6 != iVar7);
+      param_4 = param_4 & 0xfffffff;
+      local_38 = param_3 + local_38;
+      param_2 = iVar7;
+    }
+    if (param_4 == 0) {
+      return 1;
+    }
+    local_2c[0] = EVP_CIPHER_CTX_num(param_1);
+    uVar3 = EVP_CIPHER_CTX_iv_noconst(param_1);
+    uVar4 = EVP_CIPHER_CTX_encrypting(param_1);
+    uVar5 = *(undefined4 *)(iVar1 + 0xf8);
+    param_4 = param_4 << 3;
+  }
+  else {
+    local_2c[0] = EVP_CIPHER_CTX_num(param_1);
+    uVar3 = EVP_CIPHER_CTX_iv_noconst(param_1);
+    uVar4 = EVP_CIPHER_CTX_encrypting(param_1);
+    uVar5 = *(undefined4 *)(iVar1 + 0xf8);
+  }
+  CRYPTO_cfb128_1_encrypt(local_38,param_2,param_4,iVar1,uVar3,local_2c,uVar4,uVar5);
+  EVP_CIPHER_CTX_set_num(param_1,local_2c[0]);
+  return 1;
+}

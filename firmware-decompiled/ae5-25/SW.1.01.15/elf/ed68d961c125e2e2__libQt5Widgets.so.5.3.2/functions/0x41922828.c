@@ -1,0 +1,44 @@
+// 功能：功能未能确认；可见对 QListData::detach_grow、QFileInfo::QFileInfo 的调用。
+// 名称：FUN_41922828
+// 地址：0x41922828
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_41922828(int *param_1,int param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  QFileInfo *pQVar4;
+  QFileInfo *this;
+  int iVar5;
+  QFileInfo *pQVar6;
+  int local_24;
+
+  pQVar4 = (QFileInfo *)(*param_1 + 0x10 + *(int *)(*param_1 + 8) * 4);
+  local_24 = param_2;
+  uVar1 = QListData::detach_grow(param_1,(int)&local_24);
+  iVar3 = *param_1 + 0x10;
+  iVar2 = *(int *)(*param_1 + 8);
+  iVar5 = iVar2 + local_24;
+  pQVar6 = pQVar4;
+  for (this = (QFileInfo *)(iVar3 + iVar2 * 4); (QFileInfo *)(iVar3 + iVar5 * 4) != this;
+      this = this + 4) {
+    QFileInfo::QFileInfo(this,pQVar6);
+    pQVar6 = pQVar6 + 4;
+  }
+  iVar2 = *param_1;
+  iVar3 = *(int *)(iVar2 + 0xc);
+  pQVar4 = pQVar4 + local_24 * 4;
+  for (pQVar6 = (QFileInfo *)(iVar2 + 0x10 + (param_3 + local_24 + *(int *)(iVar2 + 8)) * 4);
+      (QFileInfo *)(iVar2 + 0x10 + iVar3 * 4) != pQVar6; pQVar6 = pQVar6 + 4) {
+    QFileInfo::QFileInfo(pQVar6,pQVar4);
+    pQVar4 = pQVar4 + 4;
+  }
+  iVar2 = FUN_4186e0b6(uVar1);
+  if (iVar2 == 0) {
+    FUN_41921a9c(uVar1);
+  }
+  return *param_1 + 0x10 + (local_24 + *(int *)(*param_1 + 8)) * 4;
+}

@@ -1,0 +1,16 @@
+// 功能：功能未能确认。
+// 名称：_M_disjunct
+// 地址：0x28c628
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::wstring::_M_disjunct(wchar_t const*) const */
+
+bool __thiscall std::__cxx11::wstring::_M_disjunct(wstring *this,wchar_t *param_1)
+
+{
+  if (param_1 < *(wchar_t **)this) {
+    return true;
+  }
+  return *(wchar_t **)this + *(int *)(this + 4) < param_1;
+}

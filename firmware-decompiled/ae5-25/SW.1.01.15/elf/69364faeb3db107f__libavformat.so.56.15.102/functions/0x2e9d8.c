@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 avio_rl16 的调用。
+// 名称：avio_rl32
+// 地址：0x2e9d8
+// 组件：libavformat.so.56.15.102
+// 反编译器：Ghidra 12.2
+
+uint avio_rl32(undefined4 param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+
+  uVar1 = avio_rl16();
+  iVar2 = avio_rl16(param_1);
+  return uVar1 | iVar2 << 0x10;
+}

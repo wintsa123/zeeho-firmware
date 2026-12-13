@@ -1,0 +1,61 @@
+// 功能：功能未能确认；可见对 rtw_hal_get_hwreg、rtw_halmac_set_rts_full_bw 的调用。
+// 名称：FUN_000b7298
+// 地址：0xb7298
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+int FUN_000b7298(int param_1)
+
+{
+  byte bVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  int iVar5;
+
+  iVar4 = *(int *)(param_1 + 0xd3c);
+  iVar5 = *(int *)(iVar4 + 0x104);
+  iVar2 = FUN_000b4fd8();
+  if (iVar2 == 0) {
+    if (*(char *)(*(int *)(param_1 + 0xf8) + 0x2e82) == '\0') {
+      uVar3 = 0;
+    }
+    else {
+      uVar3 = 2;
+    }
+    iVar2 = (**(code **)(iVar5 + 0x50))(iVar4,uVar3);
+    if (iVar2 == 0) {
+      rtw_hal_get_hwreg(*(undefined4 *)(param_1 + 0xf8),10,0);
+      iVar2 = rtw_halmac_set_rts_full_bw(param_1,1);
+      if ((iVar2 != 0) && (2 < rtw_drv_log_level)) {
+        printk("%s%sRTW: WARN %s: Fail to set RTS FULL BW mode\n",&_LC1,&_LC1,"init_mac_flow");
+      }
+      iVar2 = rtw_halmac_rx_agg_switch(param_1,1);
+      if (iVar2 == 0) {
+        bVar1 = *(byte *)(*(int *)(param_1 + 0xf8) + 0x2a82);
+        if ((bVar1 & 0x40) == 0) {
+          if ((bVar1 & 0x18) == 0) {
+            iVar2 = (**(code **)(iVar5 + 0x40))(iVar4,(bVar1 & 6) != 0);
+          }
+          else {
+            iVar2 = (**(code **)(iVar5 + 0x40))(iVar4,2);
+          }
+        }
+        else {
+          iVar2 = (**(code **)(iVar5 + 0x40))(iVar4,3);
+        }
+        iVar2 = -(uint)(iVar2 != 0);
+      }
+      else {
+        iVar2 = -1;
+      }
+    }
+    else {
+      iVar2 = -1;
+    }
+  }
+  else {
+    iVar2 = -1;
+  }
+  return iVar2;
+}

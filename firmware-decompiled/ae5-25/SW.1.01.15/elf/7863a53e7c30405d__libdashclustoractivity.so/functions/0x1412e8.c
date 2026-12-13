@@ -1,0 +1,57 @@
+// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 名称：impl
+// 地址：0x1412e8
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+/* QtPrivate::QSlotObject<void (LanguageSet::*)(_tStrInfo_SetIt1),
+   QtPrivate::List<_tStrInfo_SetIt1>, void>::impl(int, QtPrivate::QSlotObjectBase*, QObject*,
+   void**, bool*) */
+
+void QtPrivate::
+     QSlotObject<void(LanguageSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::
+     impl(int param_1,QSlotObjectBase *param_2,QObject *param_3,void **param_4,bool *param_5)
+
+{
+  undefined4 *puVar1;
+  bool bVar2;
+  code *UNRECOVERED_JUMPTABLE;
+  int iVar3;
+
+  if (param_1 == 1) {
+    UNRECOVERED_JUMPTABLE = *(code **)(param_2 + 8);
+    iVar3 = *(int *)(param_2 + 0xc) >> 1;
+    if (*(int *)(param_2 + 0xc) << 0x1f < 0) {
+      UNRECOVERED_JUMPTABLE = *(code **)(UNRECOVERED_JUMPTABLE + *(int *)(param_3 + iVar3));
+    }
+    puVar1 = param_4[1];
+                    /* WARNING: Could not recover jumptable at 0x00141332. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*UNRECOVERED_JUMPTABLE)(param_3 + iVar3,*puVar1,puVar1[1],(uint)*(uint3 *)(puVar1 + 2));
+    return;
+  }
+  if (param_1 != 2) {
+    if (param_1 != 0) {
+      return;
+    }
+    if (param_2 == (QSlotObjectBase *)0x0) {
+      return;
+    }
+    operator_delete(param_2,0x10);
+    return;
+  }
+  if (*param_4 == *(void **)(param_2 + 8)) {
+    if (param_4[1] == *(void **)(param_2 + 0xc)) {
+      bVar2 = true;
+      goto LAB_00141350;
+    }
+    if (*param_4 == (void *)0x0) {
+      bVar2 = (bool)(((byte)*(void **)(param_2 + 0xc) | (byte)param_4[1]) & 1 ^ 1);
+      goto LAB_00141350;
+    }
+  }
+  bVar2 = false;
+LAB_00141350:
+  *param_5 = bVar2;
+  return;
+}

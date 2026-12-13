@@ -1,0 +1,14 @@
+// 功能：析构 BpServiceShell 对象。
+// 名称：~BpServiceShell
+// 地址：0x22e6a
+// 组件：libservice_framework_1_0.so.0.0.0
+// 反编译器：Ghidra 12.2
+
+/* non-virtual thunk to accessory::BpServiceShell::~BpServiceShell() */
+
+void __thiscall accessory::BpServiceShell::~BpServiceShell(BpServiceShell *this)
+
+{
+  ~BpServiceShell(this + -4);
+  return;
+}

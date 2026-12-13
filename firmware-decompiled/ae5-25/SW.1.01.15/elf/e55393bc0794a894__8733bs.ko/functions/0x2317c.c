@@ -1,0 +1,78 @@
+// 功能：功能未能确认；可见对 rtw_get_stainfo、rtw_get_tx_bw_mode 的调用。
+// 名称：rtw_get_cur_max_rate
+// 地址：0x2317c
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+uint rtw_get_cur_max_rate(int param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  byte *pbVar5;
+  byte *pbVar4;
+  byte *pbVar6;
+  uint uVar7;
+  byte abStack_29 [13];
+  int local_1c [2];
+
+  local_1c[0] = 0;
+  if ((*(char *)(param_1 + 0x2a9d) == '\x01') && ((*(uint *)(param_1 + 0x18) & 0x10000) != 0)) {
+    uVar1 = 0;
+  }
+  else if ((*(uint *)(param_1 + 0x18) & 0x41) == 0) {
+    uVar1 = 0;
+  }
+  else {
+    iVar2 = rtw_get_stainfo(param_1 + 0x1360,param_1 + 0x109);
+    if (iVar2 == 0) {
+      uVar1 = 0;
+    }
+    else {
+      uVar3 = rtw_get_tx_bw_mode(param_1,iVar2);
+      uVar3 = query_ra_short_GI(iVar2,uVar3);
+      if ((*(byte *)(iVar2 + 0x2e3) & 0x18) == 0) {
+        if ((*(uint *)(param_1 + 0x18) & 8) != 0) {
+          get_rate_set(param_1,abStack_29,local_1c);
+        }
+        uVar1 = (uint)*(byte *)(param_1 + 0x175);
+        if ((uVar1 - 1 & 0xff) < 0xfe) {
+          pbVar6 = (byte *)(param_1 + 0x175);
+          uVar7 = 0;
+          do {
+            uVar1 = uVar1 & 0x7f;
+            if ((*(uint *)(param_1 + 0x18) & 8) == 0) {
+              if (uVar7 < uVar1) {
+                uVar7 = uVar1;
+              }
+            }
+            else if (0 < local_1c[0]) {
+              pbVar5 = abStack_29;
+              do {
+                pbVar4 = pbVar5 + 1;
+                if ((*pbVar5 | 0x80) == (uVar1 | 0x80)) {
+                  if (uVar7 < uVar1) {
+                    uVar7 = uVar1;
+                  }
+                  break;
+                }
+                pbVar5 = pbVar4;
+              } while (pbVar4 != abStack_29 + local_1c[0]);
+            }
+            pbVar6 = pbVar6 + 1;
+            uVar1 = (uint)*pbVar6;
+          } while ((uVar1 - 1 & 0xff) < 0xfe);
+        }
+        else {
+          uVar7 = 0;
+        }
+        uVar1 = uVar7 * 0x50000 >> 0x10;
+      }
+      else {
+        uVar1 = rtw_ht_mcs_rate(*(int *)(iVar2 + 0x1c) == 1,uVar3,iVar2 + 0xb7a);
+      }
+    }
+  }
+  return uVar1;
+}

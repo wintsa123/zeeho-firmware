@@ -1,0 +1,23 @@
+// 功能：功能未能确认。
+// 名称：FUN_000359d0
+// 地址：0x359d0
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+byte * FUN_000359d0(byte *param_1,int param_2,uint param_3)
+
+{
+  byte *pbVar1;
+
+  pbVar1 = param_1;
+  if (param_1 != (byte *)0x0) {
+    for (; (1 < (int)(param_1 + (param_2 - (int)pbVar1)) &&
+           ((int)(pbVar1[1] + 1) < (int)(param_1 + (param_2 - (int)pbVar1))));
+        pbVar1 = pbVar1 + pbVar1[1] + 2) {
+      if (*pbVar1 == param_3) {
+        return pbVar1;
+      }
+    }
+  }
+  return (byte *)0x0;
+}

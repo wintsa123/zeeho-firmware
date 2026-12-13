@@ -1,0 +1,57 @@
+// 功能：功能未能确认；可见对 if_nametoindex 的调用。
+// 名称：FUN_0004f500
+// 地址：0x4f500
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+int FUN_0004f500(int *param_1,char *param_2,int param_3,int param_4,undefined4 param_5,
+                undefined4 param_6,undefined4 param_7,int param_8)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+
+  uVar3 = param_5;
+  uVar4 = param_6;
+  uVar5 = param_7;
+  iVar1 = FUN_0004f058();
+  if (iVar1 == -0x17) {
+    uVar2 = if_nametoindex(param_2);
+    if (uVar2 == 0) {
+      return -0x17;
+    }
+    if (param_8 != 0) {
+      FUN_000337a0(2,"nl80211: Continue using existing interface %s",param_2,param_8,uVar3,uVar4,
+                   uVar5);
+      if (param_4 == 0) {
+        return -0x17;
+      }
+      if (param_3 == 6) {
+        return -0x17;
+      }
+      iVar1 = FUN_00057d6c(*(undefined4 *)(*param_1 + 0x30),param_2,param_4);
+      if (-1 < iVar1) {
+        return -0x17;
+      }
+      iVar1 = FUN_00057bb0(*(undefined4 *)(*param_1 + 0x30),param_2,0);
+      if (((iVar1 < 0) ||
+          (iVar1 = FUN_00057d6c(*(undefined4 *)(*param_1 + 0x30),param_2,param_4), iVar1 < 0)) ||
+         (iVar1 = FUN_00057bb0(*(undefined4 *)(*param_1 + 0x30),param_2,1), iVar1 < 0)) {
+        return -1;
+      }
+      return -0x17;
+    }
+    FUN_000337a0(3,"Try to remove and re-create %s",param_2,0,uVar3,uVar4,uVar5);
+    uVar2 = if_nametoindex(param_2);
+    FUN_0004ee14(param_1,uVar2);
+    iVar1 = FUN_0004f058(param_1,param_2,param_3,param_4,param_5,param_6,param_7);
+  }
+  if ((-1 < iVar1) && (param_3 - 8U < 2)) {
+    FUN_000337a0(2,"nl80211: Interface %s created for P2P - disable 11b rates",param_2);
+    FUN_0004986e(param_1,iVar1,1);
+  }
+  return iVar1;
+}

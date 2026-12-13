@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 android::RefBase::RefBase、std::__cxx11::string::string 的调用。
+// 名称：FUN_0001b458
+// 地址：0x1b458
+// 组件：libservice_framework_2_0.so.1.0.4
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_0001b458(undefined4 *param_1,string *param_2,undefined4 param_3)
+
+{
+  android::RefBase::RefBase((RefBase *)(param_1 + 8));
+  *param_1 = &PTR_FUN_0001b3c0_1_0002ece4;
+  param_1[8] = &PTR_LAB_0001ba40_1_0002ed0c;
+  std::__cxx11::string::string((string *)(param_1 + 1),param_2);
+  param_1[7] = param_3;
+  return param_1;
+}

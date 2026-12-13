@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 BN_num_bits、CRYPTO_malloc 的调用。
+// 名称：BN_GF2m_mod_exp
+// 地址：0x21ec8c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int BN_GF2m_mod_exp(undefined4 param_1,undefined4 param_2,undefined4 param_3,BIGNUM *param_4,
+                   undefined4 param_5)
+
+{
+  int iVar1;
+  void *ptr;
+  int iVar2;
+
+  iVar1 = BN_num_bits(param_4);
+  iVar1 = iVar1 + 1;
+  ptr = CRYPTO_malloc(iVar1 * 4,"bn_gf2m.c",0x40f);
+  if (ptr == (void *)0x0) {
+    return 0;
+  }
+  iVar2 = BN_GF2m_poly2arr(param_4,ptr,iVar1);
+  if (iVar2 == 0 || iVar1 < iVar2) {
+    ERR_put_error(3,0x84,0x6a,"bn_gf2m.c",0x413);
+  }
+  else {
+    iVar2 = BN_GF2m_mod_exp_arr(param_1,param_2,param_3,ptr,param_5);
+  }
+  CRYPTO_free(ptr);
+  return iVar2;
+}

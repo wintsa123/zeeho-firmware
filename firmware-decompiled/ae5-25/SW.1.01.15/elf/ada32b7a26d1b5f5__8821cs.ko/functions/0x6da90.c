@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 ATOMIC_READ、_sd_read 的调用。
+// 名称：sd_read
+// 地址：0x6da90
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 sd_read(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 uVar4;
+
+  iVar3 = param_1[1];
+  iVar1 = ATOMIC_READ(*(int *)(*param_1 + 0x14) + 4);
+  if (iVar1 == 1) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    uVar4 = *(undefined4 *)(iVar3 + 0xd04);
+    iVar1 = FUN_0006d95c(uVar4);
+    if (iVar1 == 0) {
+      uVar2 = _sd_read(param_1,param_2,param_3,param_4);
+    }
+    else {
+      sdio_claim_host(uVar4);
+      uVar2 = _sd_read(param_1,param_2,param_3,param_4);
+      sdio_release_host(uVar4);
+    }
+  }
+  return uVar2;
+}

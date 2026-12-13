@@ -1,0 +1,20 @@
+// 功能：功能未能确认；函数体调用了 FUN_000a7324、FUN_000a7514。
+// 名称：FilterMatchesTest
+// 地址：0xa7646
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+/* testing::internal::UnitTestOptions::FilterMatchesTest(std::__cxx11::string const&,
+   std::__cxx11::string const&) */
+
+undefined4 testing::internal::UnitTestOptions::FilterMatchesTest(string *param_1,string *param_2)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_60 [84];
+
+  FUN_000a7324(auStack_60,FLAGS_gtest_filter_abi_cxx11_);
+  uVar1 = FUN_000a7514(auStack_60,param_1,param_2);
+  FUN_000a7622(auStack_60);
+  return uVar1;
+}

@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：__strsep_2c
+// 地址：0x41dcf04c
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+void __strsep_2c(undefined4 *param_1,uint param_2,uint param_3)
+
+{
+  byte *pbVar1;
+  uint uVar2;
+  byte *pbVar3;
+
+  pbVar1 = (byte *)*param_1;
+  if (pbVar1 != (byte *)0x0) {
+    uVar2 = (uint)*pbVar1;
+    if (uVar2 != 0) {
+      do {
+        if (param_2 == uVar2 || param_3 == uVar2) {
+          pbVar3 = pbVar1 + 1;
+          *pbVar1 = 0;
+          goto LAB_41dcf070;
+        }
+        pbVar1 = pbVar1 + 1;
+        uVar2 = (uint)*pbVar1;
+      } while (uVar2 != 0);
+    }
+    pbVar3 = (byte *)0x0;
+LAB_41dcf070:
+    *param_1 = pbVar3;
+  }
+  return;
+}

@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 名称：_toupper
+// 地址：0x41d92a44
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+int _toupper(int param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 in_cr0;
+  undefined4 in_cr13;
+
+  puVar1 = (undefined4 *)coprocessor_movefromRt(0xf,0,3,in_cr13,in_cr0);
+  return *(int *)(*(int *)(*(int *)*puVar1 + 0x28) + (param_1 + 0x80) * 4);
+}

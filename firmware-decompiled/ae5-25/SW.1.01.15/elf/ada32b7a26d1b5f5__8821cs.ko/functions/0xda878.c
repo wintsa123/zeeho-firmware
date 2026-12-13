@@ -1,0 +1,56 @@
+// 功能：功能未能确认；可见对 phydm_masked_rrsr_set_register、phydm_rate_order_compute 的调用。
+// 名称：phydm_rrsr_mask
+// 地址：0xda878
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_rrsr_mask(int param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  ushort *puVar3;
+  undefined4 *puVar4;
+  char cVar5;
+  byte bVar6;
+  uint uVar7;
+
+  if (*(char *)(param_1 + 0x3dc8) == '\0') {
+    return;
+  }
+  if (*(char *)(param_1 + 0x13c) == '\0') {
+    phydm_masked_rrsr_set_register(param_1,*(undefined4 *)(param_1 + 0x3dc0));
+  }
+  else {
+    puVar4 = (undefined4 *)(param_1 + 0x26c);
+    cVar5 = '\0';
+    bVar6 = 0;
+    uVar7 = 0xff;
+    do {
+      puVar4 = puVar4 + 1;
+      puVar3 = (ushort *)*puVar4;
+      if ((puVar3 != (ushort *)0x0) && ((*puVar3 & 1) != 0)) {
+        cVar5 = cVar5 + '\x01';
+        bVar6 = (byte)puVar3[0x16] & 0x7f;
+        uVar1 = phydm_rate_order_compute(param_1,bVar6);
+        if (uVar7 <= uVar1) {
+          uVar1 = uVar7;
+        }
+        uVar7 = uVar1 & 0xff;
+        if (*(char *)(param_1 + 0x159) == cVar5) break;
+      }
+    } while (puVar4 != (undefined4 *)(param_1 + 0x2ec));
+    uVar1 = 0x1f;
+    if (uVar7 != 0) {
+      iVar2 = phydm_gen_bitmask(uVar7);
+      uVar1 = iVar2 << 4 | 0xf;
+    }
+    phydm_masked_rrsr_set_register(param_1,*(uint *)(param_1 + 0x3dc0) & uVar1);
+    if (((*(uint *)(param_1 + 0x28) & 0x1000) != 0) && (3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: [PHYDM] tx{rate, rate_order_min}={0x%x, %d}, rrsr_init=0x%x, ofdm_rrsr_mask=0x%x, rrsr_val=0x%x\n"
+             ,&_LC8,&_LC8,bVar6,uVar7,*(undefined4 *)(param_1 + 0x3dc0),uVar1,
+             *(undefined4 *)(param_1 + 0x3dc4));
+    }
+  }
+  return;
+}

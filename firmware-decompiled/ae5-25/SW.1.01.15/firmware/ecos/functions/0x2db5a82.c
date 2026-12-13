@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见将 0 写入 piVar1 偏移 0x84 处的操作。
+// 名称：FUN_ram_02db5a82
+// 地址：0x2db5a82
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+int FUN_ram_02db5a82(void)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+
+  piVar1 = (int *)FUN_ram_02db240e();
+  if (piVar1 == (int *)0x0) {
+    return -1;
+  }
+  if (*piVar1 != 3) {
+    return -5;
+  }
+  FUN_ram_02d1adfc(piVar1[0x22],0xffffffff);
+  iVar2 = FUN_ram_02db2476(piVar1,1);
+  iVar3 = -7;
+  if (iVar2 != 0) {
+    iVar2 = FUN_ram_02db22da(piVar1,1);
+    iVar3 = -8;
+    if ((-1 < iVar2) && (iVar3 = FUN_ram_02dc26da(piVar1), -1 < iVar3)) {
+      FUN_ram_02db24c6(piVar1,1);
+      piVar1[1] = 1;
+    }
+  }
+  FUN_ram_02d1adb8(piVar1[0x22]);
+  *(undefined1 *)(piVar1 + 0x84) = 0;
+  return iVar3;
+}

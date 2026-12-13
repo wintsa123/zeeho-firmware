@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见调用方 QTextLine::cursorToX。
+// 名称：FUN_41b22822
+// 地址：0x41b22822
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+bool FUN_41b22822(int param_1)
+
+{
+  bool bVar1;
+
+  if ((int)((uint)*(byte *)(param_1 + 0x54) << 0x1b) < 0) {
+    bVar1 = true;
+  }
+  else {
+    bVar1 = false;
+    if (*(int *)(param_1 + 0x28) != 0) {
+      return *(int *)(*(int *)(param_1 + 0x28) + 0xd0) == 1;
+    }
+  }
+  return bVar1;
+}

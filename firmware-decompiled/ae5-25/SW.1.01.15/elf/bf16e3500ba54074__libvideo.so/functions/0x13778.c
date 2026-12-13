@@ -1,0 +1,68 @@
+// 功能：功能未能确认；可见对 open64、LogPrint 的调用。
+// 名称：anchor2VirtAddr
+// 地址：0x13778
+// 组件：libvideo.so
+// 反编译器：Ghidra 12.2
+
+/* video::ClientRender::anchor2VirtAddr(unsigned int, int, unsigned char**) */
+
+undefined4 __thiscall
+video::ClientRender::anchor2VirtAddr(ClientRender *this,uint param_1,int param_2,uchar **param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  void *pvVar3;
+  uint *puVar4;
+  _List_node_base *p_Var5;
+  undefined4 uVar6;
+  ClientRender *pCVar7;
+  uchar *puVar8;
+  uint uVar9;
+
+  pCVar7 = *(ClientRender **)(this + 8);
+  while( true ) {
+    if (pCVar7 == this + 8) {
+      iVar1 = open64("/dev/mem",2);
+      if (iVar1 < 0) {
+        LogPrint("<3>[video][%s %s %s %d] ERR: ","","ClientRender.cpp","anchor2VirtAddr",0x144,
+                 "open %s failed\n","/dev/mem");
+        uVar6 = 0xffffffff;
+      }
+      else {
+        iVar2 = getpagesize();
+        uVar9 = param_1 & iVar2 - 1U;
+        pvVar3 = mmap64((void *)0x0,param_2 + (iVar2 - 1U) + uVar9 & -iVar2,3,1,iVar1,
+                        (ulonglong)(-iVar2 & param_1));
+        iVar1 = close(iVar1);
+        if (iVar1 < 0) {
+          LogPrint("<3>[video][%s %s %s %d] ERR: ","","ClientRender.cpp","anchor2VirtAddr",0x156,
+                   "close fd error\n");
+        }
+        if (pvVar3 == (void *)0xffffffff) {
+          LogPrint("<3>[video][%s %s %s %d] ERR: ","","ClientRender.cpp","anchor2VirtAddr",0x15b,
+                   "map anchor=0x%x size=%d failed\n",param_1,param_2);
+          uVar6 = 0xffffffff;
+        }
+        else {
+          puVar8 = (uchar *)((int)pvVar3 + uVar9);
+          *param_3 = puVar8;
+          puVar4 = operator_new(0xc);
+          *puVar4 = param_1;
+          puVar4[1] = (uint)puVar8;
+          puVar4[2] = param_2;
+          p_Var5 = operator_new(0xc);
+          *(uint **)(p_Var5 + 8) = puVar4;
+          std::__detail::_List_node_base::_M_hook(p_Var5);
+          uVar6 = 0;
+          *(int *)(this + 0x10) = *(int *)(this + 0x10) + 1;
+        }
+      }
+      return uVar6;
+    }
+    if (**(uint **)(pCVar7 + 8) == param_1) break;
+    pCVar7 = *(ClientRender **)pCVar7;
+  }
+  *param_3 = (uchar *)(*(uint **)(pCVar7 + 8))[1];
+  return 0;
+}

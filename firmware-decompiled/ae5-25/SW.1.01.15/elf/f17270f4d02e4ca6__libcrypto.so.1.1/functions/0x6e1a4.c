@@ -1,0 +1,54 @@
+// 功能：功能未能确认；可见对 CRYPTO_strdup、CRYPTO_malloc 的调用。
+// 名称：FUN_0006e1a4
+// 地址：0x6e1a4
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0006e1a4(undefined4 *param_1,char *param_2,char *param_3)
+
+{
+  char cVar1;
+  char *ptr;
+  char *pcVar2;
+  undefined4 *ptr_00;
+  int iVar3;
+
+  ptr = (char *)0x0;
+  if (param_2 != (char *)0x0) {
+    ptr = CRYPTO_strdup(param_2,"crypto/asn1/asn_mime.c",0x33e);
+    if (ptr == (char *)0x0) {
+      ptr_00 = (undefined4 *)0x0;
+      pcVar2 = (char *)0x0;
+      goto LAB_0006e210;
+    }
+    if (*ptr != '\0') {
+      pcVar2 = ptr;
+      do {
+        cVar1 = FUN_000a5134();
+        *pcVar2 = cVar1;
+        pcVar2 = pcVar2 + 1;
+      } while (*pcVar2 != '\0');
+    }
+  }
+  pcVar2 = (char *)0x0;
+  if ((param_3 == (char *)0x0) ||
+     (pcVar2 = CRYPTO_strdup(param_3,"crypto/asn1/asn_mime.c",0x345), pcVar2 != (char *)0x0)) {
+    ptr_00 = CRYPTO_malloc(8,"crypto/asn1/asn_mime.c",0x34a);
+    if (ptr_00 != (undefined4 *)0x0) {
+      *ptr_00 = ptr;
+      ptr_00[1] = pcVar2;
+      iVar3 = OPENSSL_sk_push(*param_1,ptr_00);
+      if (iVar3 != 0) {
+        return 1;
+      }
+    }
+  }
+  else {
+    ptr_00 = (undefined4 *)0x0;
+  }
+LAB_0006e210:
+  CRYPTO_free(ptr);
+  CRYPTO_free(pcVar2);
+  CRYPTO_free(ptr_00);
+  return 0;
+}

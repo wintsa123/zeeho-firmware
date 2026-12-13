@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign 的调用。
+// 名称：FUN_00014bb6
+// 地址：0x14bb6
+// 组件：ec_manager_service
+// 反编译器：Ghidra 12.2
+
+int FUN_00014bb6(int param_1,int param_2)
+
+{
+  *(undefined4 *)(param_1 + 8) = *(undefined4 *)(param_2 + 0x34);
+  *(undefined4 *)(param_1 + 0x10) = *(undefined4 *)(param_2 + 0x30);
+  std::__cxx11::string::_M_assign((string *)(param_1 + 0x18));
+  std::__cxx11::string::_M_assign((string *)(param_1 + 0x34));
+  *(undefined4 *)(param_1 + 0x50) = *(undefined4 *)(param_2 + 0x38);
+  return param_1;
+}

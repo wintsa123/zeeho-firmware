@@ -1,0 +1,46 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_00025fe0
+// 地址：0x25fe0
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00025fe0(int *param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  byte *pbVar3;
+  byte *pbVar4;
+  uint uVar5;
+  bool bVar6;
+  bool bVar7;
+
+  if (param_3 <= param_1[1] - param_2 && (param_3 < 0x100 && param_3 != 0)) {
+    iVar1 = *param_1 + param_2;
+    uVar5 = (uint)*(byte *)(*param_1 + param_2);
+    uVar2 = (uVar5 & 0xffffffdf) - 0x41;
+    bVar6 = 0x5e < uVar5;
+    if (uVar5 != 0x5f) {
+      bVar6 = 0x18 < uVar2;
+    }
+    if (!bVar6 || (uVar5 == 0x5f || uVar2 == 0x19)) {
+      pbVar3 = (byte *)(iVar1 + 1);
+      do {
+        if ((byte *)(param_3 + iVar1) == pbVar3) {
+          return 1;
+        }
+        pbVar4 = pbVar3 + 1;
+        uVar2 = (uint)*pbVar3;
+        uVar5 = (uVar2 & 0xffffffdf) - 0x41;
+        bVar7 = 0x18 < uVar5;
+        bVar6 = uVar5 == 0x19;
+        if (0x19 < uVar5) {
+          bVar7 = 8 < uVar2 - 0x30;
+          bVar6 = uVar2 - 0x30 == 9;
+        }
+        pbVar3 = pbVar4;
+      } while ((!bVar7 || bVar6) || (uVar2 == 0x5f));
+    }
+  }
+  return 0;
+}

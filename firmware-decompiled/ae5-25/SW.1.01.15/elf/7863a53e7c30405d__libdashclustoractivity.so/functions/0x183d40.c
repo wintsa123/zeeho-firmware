@@ -1,0 +1,14 @@
+// 功能：LightSet：按调用类型和索引分派 Qt 元对象请求。
+// 名称：qt_metacall
+// 地址：0x183d40
+// 组件：libdashclustoractivity.so
+// 反编译器：Ghidra 12.2
+
+/* LightSet::qt_metacall(QMetaObject::Call, int, void**) */
+
+void LightSet::qt_metacall(void)
+
+{
+  FirstBaseWidget::qt_metacall();
+  return;
+}

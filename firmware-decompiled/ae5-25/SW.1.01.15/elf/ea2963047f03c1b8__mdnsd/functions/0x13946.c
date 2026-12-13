@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见将 1 写入 param_2 偏移 0x84 处的操作。
+// 名称：FUN_00013946
+// 地址：0x13946
+// 组件：mdnsd
+// 反编译器：Ghidra 12.2
+
+void FUN_00013946(int param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+
+  if (*(int *)(param_2 + 0x40) != 0) {
+    *(undefined1 *)(param_2 + 0x84) = 1;
+    iVar1 = *(int *)(param_1 + 0x28) + 1;
+    *(int *)(param_1 + 0x28) = iVar1;
+    iVar2 = param_1;
+    iVar3 = param_2;
+    if (iVar1 != *(int *)(param_1 + 0x24)) {
+      FUN_0003cd9c(0,"%s: Locking Failure! mDNS_busy (%ld) != mDNS_reentrancy (%ld)",
+                   "AcknowledgeRecord",*(int *)(param_1 + 0x24),iVar1,param_2,param_3);
+      iVar2 = iVar1;
+    }
+    (**(code **)(param_2 + 0x40))(param_1,param_2,0,*(code **)(param_2 + 0x40),iVar2);
+    if (*(int *)(param_1 + 0x24) != *(int *)(param_1 + 0x28)) {
+      FUN_0003cd9c(0,"%s: Unlocking Failure! mDNS_busy (%ld) != mDNS_reentrancy (%ld)",
+                   "AcknowledgeRecord",*(int *)(param_1 + 0x24),*(int *)(param_1 + 0x28),iVar3,
+                   param_3);
+    }
+    *(int *)(param_1 + 0x28) = *(int *)(param_1 + 0x28) + -1;
+  }
+  return;
+}

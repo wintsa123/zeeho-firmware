@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 _rtl8733b_set_FwPwrMode_cmd 的调用。
+// 名称：rtl8733b_set_FwPwrMode_rfon_ctrl_cmd
+// 地址：0xadac6
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtl8733b_set_FwPwrMode_rfon_ctrl_cmd
+               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  _rtl8733b_set_FwPwrMode_cmd
+            (param_1,*(undefined1 *)(*(int *)(param_1 + 0x14) + 0xc20),param_2,
+             *(int *)(param_1 + 0x14),param_4);
+  return;
+}

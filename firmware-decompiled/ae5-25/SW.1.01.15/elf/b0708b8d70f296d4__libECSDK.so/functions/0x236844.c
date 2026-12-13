@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 名称：__cxa_guard_abort
+// 地址：0x236844
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Removing unreachable block (ram,0x0023686a) */
+
+void __cxa_guard_abort(int *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+
+  DataMemoryBarrier(0x1b);
+  do {
+    ExclusiveAccess(param_1);
+    iVar2 = *param_1;
+    bVar1 = (bool)hasExclusiveAccess(param_1);
+  } while (!bVar1);
+  *param_1 = 0;
+  DataMemoryBarrier(0x1b);
+  if (iVar2 << 0xf < 0) {
+    syscall(0xf0,param_1,1,0x7fffffff);
+    return;
+  }
+  return;
+}

@@ -1,0 +1,20 @@
+// 功能：调用 _S_do_relocate 并返回其结果。
+// 名称：_S_relocate
+// 地址：0x3261ca
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* std::vector<std::__cxx11::string, std::allocator<std::__cxx11::string >
+   >::_S_relocate(std::__cxx11::string*, std::__cxx11::string*, std::__cxx11::string*,
+   std::allocator<std::__cxx11::string >&) */
+
+undefined4
+std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_relocate
+          (string *param_1,string *param_2,string *param_3,allocator *param_4)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = _S_do_relocate(param_1,param_2,param_3,param_4);
+  return uVar1;
+}

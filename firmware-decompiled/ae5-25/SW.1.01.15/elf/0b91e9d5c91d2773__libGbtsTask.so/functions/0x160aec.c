@@ -1,0 +1,46 @@
+// 功能：功能未能确认；可见将 4 写入 param_1 偏移 0xcf 处的操作。
+// 名称：FUN_00160aec
+// 地址：0x160aec
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00160aec(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  if (((*(byte *)(param_1 + 0x58) & 0x7f) != 0x10) && (*(char *)(param_1 + 0xcf) != '\x01')) {
+    if (*(char *)(param_1 + 0xcf) != -1) {
+      *(undefined1 *)(param_1 + 0xcf) = 4;
+    }
+    *(undefined1 *)(param_1 + 0xd0) = 4;
+  }
+  FUN_0015a2bc(param_1,param_4,param_2,param_3);
+  FUN_0015c830(param_1,0);
+  if (*(char *)(param_1 + 0xe) == '\x12') {
+    iVar2 = *(int *)(param_1 + 0x78);
+    (**(code **)(*(int *)(param_1 + 0xc4) + 0x40))
+              (*(undefined4 *)(param_1 + 4),*(undefined4 *)(param_1 + 0x14),
+               *(undefined4 *)(param_1 + 0x18),*(undefined1 *)(iVar2 + 0x18),
+               *(undefined2 *)(iVar2 + 0x20),*(undefined4 *)(iVar2 + 0x1c));
+    *(undefined4 *)(*(int *)(param_1 + 0x78) + 0x1c) = 0;
+  }
+  else {
+    if (*(char *)(param_1 + 0xc) == '\0') {
+      if (iVar1 == __stack_chk_guard) {
+        FUN_0015ed1c(param_1);
+        return;
+      }
+      goto LAB_00160b8e;
+    }
+    *(undefined1 *)(param_1 + 0xd) = 0;
+  }
+  if (iVar1 == __stack_chk_guard) {
+    return;
+  }
+LAB_00160b8e:
+                    /* WARNING: Subroutine does not return */
+  __stack_chk_fail();
+}

@@ -1,0 +1,21 @@
+// 功能：功能未能确认；通过 iVar2 + 8 处的函数指针间接调用。
+// 名称：xfrm6_esp_err
+// 地址：0xc06bbc70
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void xfrm6_esp_err(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                  undefined4 param_5,undefined4 param_6)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar2 = DAT_c08031ac;
+  while ((iVar2 != 0 &&
+         (iVar1 = (**(code **)(iVar2 + 8))(param_1,param_2,param_3,param_4,param_5,param_6),
+         iVar1 != 0))) {
+    iVar2 = *(int *)(iVar2 + 0xc);
+  }
+  return;
+}

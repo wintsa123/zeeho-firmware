@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：do_scan_is
+// 地址：0x41cc3d3c
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::ctype<wchar_t>::do_scan_is(unsigned short, wchar_t const*, wchar_t const*) const */
+
+wchar_t * __thiscall
+std::ctype<wchar_t>::do_scan_is
+          (ctype<wchar_t> *this,ushort param_1,wchar_t *param_2,wchar_t *param_3)
+
+{
+  int iVar1;
+  wchar_t *pwVar2;
+  wchar_t *pwVar3;
+
+  pwVar3 = param_3;
+  if (param_2 < param_3) {
+    do {
+      pwVar2 = param_2 + 1;
+      iVar1 = (**(code **)(*(int *)this + 8))
+                        (this,param_1,*param_2,*(code **)(*(int *)this + 8),pwVar3);
+      if (iVar1 != 0) {
+        return param_2;
+      }
+      param_2 = pwVar2;
+    } while (pwVar2 < param_3);
+  }
+  return param_2;
+}

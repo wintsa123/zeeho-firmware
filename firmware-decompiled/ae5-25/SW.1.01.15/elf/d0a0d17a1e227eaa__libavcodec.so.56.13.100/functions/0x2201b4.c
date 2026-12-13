@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 av_log 的调用。
+// 名称：FUN_002201b4
+// 地址：0x2201b4
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_002201b4(undefined4 *param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+
+  iVar2 = param_1[0x40] - *param_2;
+  if (iVar2 < 0) {
+    av_log(*param_1,0x10,"motion offset < 0 (%d)\n");
+    uVar1 = 0xbebbb1b7;
+  }
+  else if ((int)param_1[0x43] < iVar2) {
+    av_log(*param_1,0x10,"motion offset above limit (%d >= %d)\n",iVar2,param_1[0x43]);
+    uVar1 = 0xbebbb1b7;
+  }
+  else if (*(int *)param_1[0x36] == 0) {
+    av_log(*param_1,0x10,"Invalid decode type, corrupted header?\n");
+    uVar1 = 0xffffffea;
+  }
+  else {
+    (*(code *)param_1[(uint)(param_1[0x39] == 0) * 4 + 1])
+              (param_1[0x40],*(int *)param_1[0x36] + iVar2,param_2[8],8);
+    uVar1 = 0;
+  }
+  return uVar1;
+}

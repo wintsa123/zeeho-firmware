@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 0x14 处的操作。
+// 名称：operator<<
+// 地址：0x415051aa
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* TEMPNAMEPLACEHOLDERVALUE(QDebug, QMarginsF const&) */
+
+int * operator<<(int *param_1,int *param_2,undefined4 *param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 *puVar2;
+  QTextStream *this;
+  int iVar3;
+  int iVar4;
+
+  iVar3 = *param_2;
+  *(undefined1 *)(iVar3 + 0x14) = 0;
+  FUN_414f55f2(param_2,"QMarginsF(",0,iVar3,param_4);
+  uVar1 = FUN_41505240(*param_3);
+  FUN_414f55f2(uVar1,", ");
+  uVar1 = FUN_41505240(param_3[1]);
+  FUN_414f55f2(uVar1,", ");
+  uVar1 = FUN_41505240(param_3[2]);
+  FUN_414f55f2(uVar1,", ");
+  puVar2 = (undefined4 *)FUN_41505240(param_3[3]);
+  QTextStream::operator<<((QTextStream *)*puVar2,')');
+  FUN_414f557e(puVar2);
+  this = (QTextStream *)*param_2;
+  this[0x14] = (QTextStream)0x1;
+  QTextStream::operator<<(this,' ');
+  iVar4 = *param_2;
+  iVar3 = *(int *)(iVar4 + 0xc);
+  *param_1 = iVar4;
+  *(int *)(iVar4 + 0xc) = iVar3 + 1;
+  return param_1;
+}

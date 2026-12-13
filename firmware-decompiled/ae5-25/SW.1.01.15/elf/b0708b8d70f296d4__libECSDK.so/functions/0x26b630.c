@@ -1,0 +1,55 @@
+// 功能：功能未能确认；可见对 __throw_bad_cast、xsputn 的调用。
+// 名称：_M_terminate_output
+// 地址：0x26b630
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::filebuf::_M_terminate_output() */
+
+int __thiscall std::filebuf::_M_terminate_output(filebuf *this)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  int local_ac;
+  undefined1 auStack_a8 [128];
+  undefined1 auStack_28 [4];
+
+  if (*(uint *)(this + 0x10) < *(uint *)(this + 0x14)) {
+    iVar1 = (**(code **)(*(int *)this + 0x34))(this,0xffffffff);
+    iVar4 = 0;
+    if (iVar1 != -1) {
+      iVar4 = 1;
+    }
+  }
+  else {
+    iVar4 = 1;
+  }
+  if (this[0x66] != (filebuf)0x0) {
+    if (*(int **)(this + 0x74) == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      __throw_bad_cast();
+    }
+    iVar1 = (**(code **)(**(int **)(this + 0x74) + 0x18))();
+    if ((iVar1 == 0) && (iVar4 != 0)) {
+      do {
+        uVar2 = (**(code **)(**(int **)(this + 0x74) + 0xc))
+                          (*(int **)(this + 0x74),this + 0x4c,auStack_a8,auStack_28,&local_ac);
+        iVar4 = 0;
+        if (uVar2 == 2) goto LAB_0026b6aa;
+        if ((1 < uVar2) || (iVar1 = local_ac - (int)auStack_a8, iVar1 < 1)) break;
+        iVar3 = __basic_file<char>::xsputn((char *)(this + 0x38),(int)auStack_a8);
+        if (iVar1 != iVar3) goto LAB_0026b6aa;
+      } while (uVar2 == 1);
+      iVar1 = (**(code **)(*(int *)this + 0x34))(this,0xffffffff);
+      iVar4 = 0;
+      if (iVar1 != -1) {
+        iVar4 = 1;
+      }
+    }
+  }
+LAB_0026b6aa:
+  return iVar4;
+}

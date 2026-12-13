@@ -1,0 +1,67 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_CTX_new、EVP_PKEY_sign_init 的调用。
+// 名称：EVP_DigestSignInit
+// 地址：0x1d5fe4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int EVP_DigestSignInit(EVP_MD_CTX *ctx,EVP_PKEY_CTX **pctx,EVP_MD *type,ENGINE *e,EVP_PKEY *pkey)
+
+{
+  EVP_PKEY_CTX *pEVar1;
+  int iVar2;
+  char *name;
+  int local_1c [2];
+
+  pEVar1 = ctx->pctx;
+  if (pEVar1 == (EVP_PKEY_CTX *)0x0) {
+    pEVar1 = EVP_PKEY_CTX_new(pkey,e);
+    ctx->pctx = pEVar1;
+    if (pEVar1 == (EVP_PKEY_CTX *)0x0) {
+      return 0;
+    }
+  }
+  if (((uint)(type == (EVP_MD *)0x0) & (*(uint *)(*(int *)pEVar1 + 4) ^ 4) >> 2) == 0) {
+LAB_001d600a:
+    if (*(code **)(*(int *)pEVar1 + 0x3c) == (code *)0x0) {
+      iVar2 = EVP_PKEY_sign_init(pEVar1);
+      if (iVar2 < 1) {
+        return 0;
+      }
+      pEVar1 = ctx->pctx;
+    }
+    else {
+      iVar2 = (**(code **)(*(int *)pEVar1 + 0x3c))(pEVar1,ctx);
+      if (iVar2 < 1) {
+        return 0;
+      }
+      pEVar1 = ctx->pctx;
+      *(undefined4 *)(pEVar1 + 0x10) = 0x40;
+    }
+    iVar2 = EVP_PKEY_CTX_ctrl(pEVar1,-1,0xf8,1,0,type);
+    if (0 < iVar2) {
+      pEVar1 = ctx->pctx;
+      if (pctx != (EVP_PKEY_CTX **)0x0) {
+        *pctx = pEVar1;
+        pEVar1 = ctx->pctx;
+      }
+      if (*(int *)(*(int *)pEVar1 + 4) << 0x1d < 0) {
+        return 1;
+      }
+      iVar2 = EVP_DigestInit_ex(ctx,type,e);
+      return (uint)(iVar2 != 0);
+    }
+  }
+  else {
+    iVar2 = EVP_PKEY_get_default_digest_nid(pkey,local_1c);
+    if (0 < iVar2) {
+      name = OBJ_nid2sn(local_1c[0]);
+      type = EVP_get_digestbyname(name);
+      if (type != (EVP_MD *)0x0) {
+        pEVar1 = ctx->pctx;
+        goto LAB_001d600a;
+      }
+    }
+    ERR_put_error(6,0xa1,0x9e,"m_sigver.c",0x55);
+  }
+  return 0;
+}

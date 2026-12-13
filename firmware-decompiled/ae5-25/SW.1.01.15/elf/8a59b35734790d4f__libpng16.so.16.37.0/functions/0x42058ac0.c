@@ -1,0 +1,30 @@
+// 功能：功能未能确认。
+// 名称：png_get_pHYs
+// 地址：0x42058ac0
+// 组件：libpng16.so.16.37.0
+// 反编译器：Ghidra 12.2
+
+undefined4
+png_get_pHYs(int param_1,int param_2,undefined4 *param_3,undefined4 *param_4,uint *param_5)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = 0;
+  if ((param_1 != 0 && param_2 != 0) && (uVar1 = 0, (*(uint *)(param_2 + 8) & 0x80) != 0)) {
+    uVar1 = 0;
+    if (param_3 != (undefined4 *)0x0) {
+      uVar1 = 0x80;
+      *param_3 = *(undefined4 *)(param_2 + 0xc0);
+    }
+    if (param_4 != (undefined4 *)0x0) {
+      uVar1 = 0x80;
+      *param_4 = *(undefined4 *)(param_2 + 0xc4);
+    }
+    if (param_5 != (uint *)0x0) {
+      uVar1 = 0x80;
+      *param_5 = (uint)*(byte *)(param_2 + 200);
+    }
+  }
+  return uVar1;
+}

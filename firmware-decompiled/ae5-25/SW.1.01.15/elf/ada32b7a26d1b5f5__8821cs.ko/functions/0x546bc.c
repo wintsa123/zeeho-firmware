@@ -1,0 +1,215 @@
+// 功能：功能未能确认；可见对 _rtw_memset、rtw_parse_wpa_ie 的调用。
+// 名称：rtw_ap_parse_sta_security_ie
+// 地址：0x546bc
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_ap_parse_sta_security_ie(int param_1,int param_2,int param_3)
+
+{
+  byte bVar1;
+  byte bVar2;
+  int iVar3;
+  undefined4 uVar4;
+  uint uVar5;
+  uint uVar6;
+  int iVar7;
+  uint uVar8;
+  bool bVar9;
+  char local_33;
+  undefined1 local_32;
+  byte local_31;
+  uint local_30;
+  int local_2c;
+  uint local_28;
+  uint local_24 [2];
+
+  local_24[0] = 0;
+  local_28 = 0;
+  local_2c = 0;
+  local_30 = 0;
+  local_31 = 0;
+  local_32 = 0;
+  *(undefined4 *)(param_2 + 0xc80) = 0;
+  *(undefined4 *)(param_2 + 0xc84) = 0;
+  *(undefined4 *)(param_2 + 0xc88) = 0;
+  *(undefined4 *)(param_2 + 0xc8c) = 0;
+  *(undefined4 *)(param_2 + 0xc90) = 0;
+  *(undefined4 *)(param_2 + 0xc94) = 0;
+  _rtw_memset(param_2 + 0xc9c,0,0x20);
+  if (((*(uint *)(param_1 + 0x1b94) & 2) == 0) || (iVar7 = *(int *)(param_3 + 0x58), iVar7 == 0)) {
+    if ((*(uint *)(param_1 + 0x1b94) & 1) == 0) {
+      uVar8 = 0;
+      iVar7 = 0;
+    }
+    else {
+      iVar7 = *(int *)(param_3 + 0x50);
+      if (iVar7 == 0) {
+        uVar8 = 0;
+      }
+      else {
+        uVar8 = (uint)*(byte *)(param_3 + 0x54);
+        iVar3 = rtw_parse_wpa_ie(iVar7 + -2,uVar8 + 2,local_24,&local_28,0);
+        if (iVar3 != 1) {
+          return 0x28;
+        }
+        *(undefined4 *)(param_2 + 0xc80) = 1;
+        *(uint *)(param_2 + 0xc84) = *(uint *)(param_2 + 0xc84) | 1;
+        uVar6 = *(uint *)(param_1 + 0x1b98) & local_24[0];
+        *(uint *)(param_2 + 0xc88) = uVar6;
+        uVar5 = *(uint *)(param_1 + 0x1ba0) & local_28;
+        *(uint *)(param_2 + 0xc90) = uVar5;
+        if (uVar6 == 0) {
+          return 0x29;
+        }
+        if (uVar5 == 0) {
+          return 0x2a;
+        }
+      }
+    }
+  }
+  else {
+    uVar8 = (uint)*(byte *)(param_3 + 0x5c);
+    iVar3 = rtw_parse_wpa2_ie(iVar7 + -2,uVar8 + 2,local_24,&local_28,&local_2c,&local_30,&local_31,
+                              &local_32);
+    if (iVar3 != 1) {
+      return 0x28;
+    }
+    *(undefined4 *)(param_2 + 0xc80) = 1;
+    *(uint *)(param_2 + 0xc84) = *(uint *)(param_2 + 0xc84) | 2;
+    uVar5 = local_24[0] & *(uint *)(param_1 + 0x1b9c);
+    *(uint *)(param_2 + 0xc8c) = uVar5;
+    uVar6 = *(uint *)(param_1 + 0x1ba4) & local_28;
+    *(uint *)(param_2 + 0xc94) = uVar6;
+    *(uint *)(param_2 + 0xc98) = local_30;
+    if ((*(uint *)(param_1 + 0x18) & 0x10) != 0) {
+      if (((local_30 & 0x80) != 0) && (local_31 == 0)) {
+        return 0x1f;
+      }
+      if ((local_30 & *(uint *)(param_1 + 0x1ba8)) == 0) {
+        return 0x2b;
+      }
+    }
+    if (uVar5 == 0) {
+      return 0x29;
+    }
+    if (uVar6 == 0) {
+      return 0x2a;
+    }
+  }
+  if ((*(int *)(param_1 + 0x1754) != 0) &&
+     (iVar3 = rtw_check_amsdu_disable(*(undefined1 *)(param_1 + 0x2fc1),local_32), iVar3 == 1)) {
+    *(uint *)(param_2 + 0xbdc) = *(uint *)(param_2 + 0xbdc) | 0x20000;
+  }
+  bVar1 = *(byte *)(param_1 + 0x1bac);
+  if (bVar1 == 3) {
+    if (local_31 < 2) {
+      return 0x1f;
+    }
+  }
+  else {
+    bVar9 = bVar1 == 1;
+    if (bVar1 < 2) {
+      bVar9 = local_31 == 3;
+    }
+    if (bVar9) {
+      return 0x1f;
+    }
+    bVar2 = local_31;
+    if (1 < local_31) {
+      bVar2 = bVar1;
+    }
+    if (bVar2 < 2) goto LAB_0005485a;
+  }
+  *(uint *)(param_2 + 0xbdc) = *(uint *)(param_2 + 0xbdc) | 0x400;
+  if ((1 < *(byte *)(param_1 + 0x1bac)) &&
+     (iVar3 = security_type_bip_to_gmcs(*(undefined4 *)(param_1 + 0x1ab8)), iVar3 != local_2c)) {
+    return 0x2e;
+  }
+LAB_0005485a:
+  if ((*(uint *)(param_1 + 0x18) & 0x10) == 0) {
+    return 0;
+  }
+  if (((*(char *)(param_1 + 0x1e56) == '\x04') && ((*(uint *)(param_2 + 0xc98) & 0x80) != 0)) &&
+     (*(int *)(param_2 + 0xbf8) == 0)) {
+    iVar3 = rtw_cached_pmkid(param_1,param_2 + 0x21);
+    if (iVar3 == -1) {
+      if (rtw_drv_log_level < 4) {
+        return 0x35;
+      }
+      printk("%s%sRTW: SAE: No PMKSA cache entry found\n",&_LC2,&_LC2);
+      return 0x35;
+    }
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: SAE: PMKSA cache entry found\n",&_LC2,&_LC2);
+    }
+    if ((*(uint *)(param_1 + 0x18) & 0x10) == 0) {
+      return 0;
+    }
+  }
+  *(uint *)(param_2 + 0xbdc) = *(uint *)(param_2 + 0xbdc) & 0xffffcfff;
+  if (iVar7 == 0) {
+    if (*(int *)(param_3 + 0x70) == 0) {
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: STA did not include WPA/RSN IE in (Re)Association Request - possible WPS use\n"
+               ,&_LC2,&_LC2);
+      }
+      *(uint *)(param_2 + 0xbdc) = *(uint *)(param_2 + 0xbdc) | 0x2000;
+    }
+    else {
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: STA included WPS IE in (Re)Association Request - assume WPS is used\n",
+               &_LC2,&_LC2);
+      }
+      *(uint *)(param_2 + 0xbdc) = *(uint *)(param_2 + 0xbdc) | 0x1000;
+    }
+    uVar4 = 0;
+    if ((*(int *)(param_1 + 0x1b94) != 0) && (uVar4 = 0, (*(uint *)(param_2 + 0xbdc) & 0x3000) != 0)
+       ) {
+      if (*(int *)(param_1 + 0x67c) == 0) {
+        uVar4 = 0;
+      }
+      else {
+        local_33 = '\0';
+        rtw_get_wps_attr_content
+                  (*(int *)(param_1 + 0x67c),*(undefined4 *)(param_1 + 0x680),0x1041,&local_33,0);
+        uVar4 = 0;
+        if (local_33 == '\0') {
+          if (3 < rtw_drv_log_level) {
+            printk("%s%sRTW: selected_registrar is _FALSE , or AP is not ready to do WPS\n",&_LC2,
+                   &_LC2);
+          }
+          uVar4 = 0x11;
+        }
+      }
+    }
+  }
+  else if (*(int *)(param_1 + 0x1b94) == 0) {
+    if (rtw_drv_log_level < 4) {
+      uVar4 = 0x28;
+    }
+    else {
+      printk("%s%sRTW: STA %02x:%02x:%02x:%02x:%02x:%02x: WPA/RSN IE in association request, but AP don\'t support WPA/RSN\n"
+             ,&_LC2,&_LC2,*(undefined1 *)(param_2 + 0x21),*(undefined1 *)(param_2 + 0x22),
+             *(undefined1 *)(param_2 + 0x23),*(undefined1 *)(param_2 + 0x24),
+             *(undefined1 *)(param_2 + 0x25),*(undefined1 *)(param_2 + 0x26));
+      uVar4 = 0x28;
+    }
+  }
+  else if (*(int *)(param_3 + 0x70) == 0) {
+    uVar8 = uVar8 + 2;
+    if (0x1f < uVar8) {
+      uVar8 = 0x20;
+    }
+    _rtw_memcpy(param_2 + 0xc9c,iVar7 + -2,uVar8);
+    uVar4 = 0;
+  }
+  else {
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: STA included WPS IE in (Re)Association Request - WPS is used\n",&_LC2,&_LC2);
+    }
+    *(uint *)(param_2 + 0xbdc) = *(uint *)(param_2 + 0xbdc) | 0x1000;
+    uVar4 = 0;
+  }
+  return uVar4;
+}

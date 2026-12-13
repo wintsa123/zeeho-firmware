@@ -1,0 +1,12 @@
+// 功能：将 *param_1 + param_2 * 4 写入 *param_1。
+// 名称：FUN_000a50c4
+// 地址：0xa50c4
+// 组件：libsetupviews.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_000a50c4(int *param_1,int param_2)
+
+{
+  *param_1 = *param_1 + param_2 * 4;
+  return;
+}

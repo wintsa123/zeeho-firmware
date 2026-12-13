@@ -1,0 +1,24 @@
+// 功能：功能未能确认；检查条件 param_1 == 1。
+// 名称：FUN_ram_02e4e176
+// 地址：0x2e4e176
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02e4e176(int param_1,undefined2 param_2)
+
+{
+  int unaff_gp;
+
+  if (param_1 == 1) {
+    *(undefined2 *)(unaff_gp + 0x20882) = param_2;
+  }
+  else {
+    if (param_1 != 2) {
+      FUN_ram_02e6869e("[%s]%s:w:",&DAT_ram_02e77010,"AUD_Set_Decoder_OPT");
+      FUN_ram_02e6869e("mediaType:%d\n",param_1);
+      return 0xfffffff2;
+    }
+    *(undefined2 *)(unaff_gp + 0x2080a) = param_2;
+  }
+  return 0;
+}

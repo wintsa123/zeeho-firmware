@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 xmlValidateDocument、xmlParseDTD 的调用。
+// 名称：xmlShellValidate
+// 地址：0x6497c
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+undefined4 xmlShellValidate(int param_1,char *param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 local_50;
+  code *local_4c;
+  code *pcStack_48;
+
+  if ((param_1 != 0) && (*(int *)(param_1 + 4) != 0)) {
+    local_50 = stderr;
+    local_4c = fprintf;
+    pcStack_48 = fprintf;
+    if ((param_2 == (char *)0x0) || (*param_2 == '\0')) {
+      uVar1 = xmlValidateDocument(&local_50,*(int *)(param_1 + 4));
+      return uVar1;
+    }
+    iVar2 = xmlParseDTD(0);
+    if (iVar2 != 0) {
+      uVar1 = xmlValidateDtd(&local_50,*(undefined4 *)(param_1 + 4),iVar2);
+      xmlFreeDtd(iVar2);
+      return uVar1;
+    }
+  }
+  return 0xffffffff;
+}

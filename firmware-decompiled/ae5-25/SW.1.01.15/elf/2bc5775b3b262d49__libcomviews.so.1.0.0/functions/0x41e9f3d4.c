@@ -1,0 +1,36 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars 的调用。
+// 名称：__to_xstring<std::__cxx11::string,char>
+// 地址：0x41e9f3d4
+// 组件：libcomviews.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::string __gnu_cxx::__to_xstring<std::__cxx11::string, char>(int (*)(char*, unsigned
+   int, char const*, std::__va_list), unsigned int, char const*, ...) */
+
+__gnu_cxx * __thiscall
+__gnu_cxx::__to_xstring<std::__cxx11::string,char>
+          (__gnu_cxx *this,_func_int_char_ptr_uint_char_ptr___va_list *param_1,uint param_2,
+          char *param_3,...)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  char acStack_a0 [128];
+  uint local_1c;
+
+  iVar1 = -(param_2 + 7 & 0xfffffff8);
+  local_1c = (*param_1)(acStack_a0 + iVar1 + 0x80,param_2,param_3,0);
+  *(__gnu_cxx **)this = this + 8;
+  iVar2 = local_1c + iVar1;
+  if (0xf < local_1c) {
+    uVar3 = std::__cxx11::string::_M_create((uint *)this,(uint)&local_1c);
+    *(uint *)(this + 8) = local_1c;
+    *(undefined4 *)this = uVar3;
+  }
+  std::__cxx11::string::_S_copy_chars
+            (*(char **)this,acStack_a0 + iVar1 + 0x80,acStack_a0 + iVar2 + 0x80);
+  *(uint *)(this + 4) = local_1c;
+  *(undefined1 *)(*(int *)this + local_1c) = 0;
+  return this;
+}

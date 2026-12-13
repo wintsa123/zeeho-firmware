@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 testing::internal::TestFactoryBase::TestFactoryBase 的调用。
+// 名称：TestFactoryBase
+// 地址：0x94f00
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall testing::internal::TestFactoryBase::TestFactoryBase(TestFactoryBase *this)
+
+{
+  TestFactoryBase(this);
+  return;
+}

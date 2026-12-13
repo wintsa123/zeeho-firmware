@@ -1,0 +1,13 @@
+// 功能：功能未能确认；可见对 _rtw_get_bcn_keys 的调用。
+// 名称：rtw_get_bcn_keys
+// 地址：0x40c2a
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_get_bcn_keys(int param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  _rtw_get_bcn_keys(param_2 + 0x22,param_3 + -0x22,*(undefined1 *)(param_1 + 0x710),param_1,param_4)
+  ;
+  return;
+}

@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见调用方 xmlAutomataNewTransition。
+// 名称：FUN_0006ff7c
+// 地址：0x6ff7c
+// 组件：libxml2.so.2.7.8
+// 反编译器：Ghidra 12.2
+
+void * FUN_0006ff7c(undefined4 param_1,undefined4 param_2)
+
+{
+  void *__s;
+
+  __s = (void *)(*xmlMalloc)(0x40);
+  if (__s == (void *)0x0) {
+    FUN_0006fe58(param_1,"allocating atom");
+  }
+  else {
+    memset(__s,0,0x40);
+    *(undefined4 *)((int)__s + 4) = param_2;
+    *(undefined4 *)((int)__s + 8) = 2;
+    *(undefined4 *)((int)__s + 0xc) = 0;
+    *(undefined4 *)((int)__s + 0x10) = 0;
+  }
+  return __s;
+}

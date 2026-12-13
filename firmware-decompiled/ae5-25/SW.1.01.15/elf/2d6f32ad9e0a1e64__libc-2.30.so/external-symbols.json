@@ -1,0 +1,56 @@
+[
+  {
+    "address": "0x41e65000",
+    "name": "__libpthread_freeres",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__libpthread_freeres",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x41e6500c",
+    "name": "__tls_get_addr",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__tls_get_addr",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x41e65010",
+    "name": "_dl_exception_create",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_dl_exception_create",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x41e6501c",
+    "name": "__tunable_get_val",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__tunable_get_val",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x41e65020",
+    "name": "_dl_find_dso_for_object",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::_dl_find_dso_for_object",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x41e65028",
+    "name": "__libdl_freeres",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__libdl_freeres",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 名称：proc_set_wait_hiq_empty
+// 地址：0x1c7d8
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+uint proc_set_wait_hiq_empty(undefined4 param_1,uint param_2,uint param_3)
+
+{
+  char *pcVar1;
+  uint uVar2;
+  char acStack_28 [32];
+
+  if (param_3 == 0) {
+    return 0xfffffff2;
+  }
+  pcVar1 = acStack_28;
+  if (0x20 < param_3) {
+    warn_slowpath_null("../sdk/wifi/drivers/rtl8821cs/core/rtw_debug.c",0xc26);
+    return 0xfffffff2;
+  }
+  if (param_2 != 0) {
+    uVar2 = *(uint *)(((uint)acStack_28 & 0xffffe000) + 8);
+    if (!CARRY4(param_2,param_3) && param_2 + param_3 <= uVar2) {
+      uVar2 = 0;
+    }
+    if (uVar2 == 0) {
+      uVar2 = arm_copy_from_user(acStack_28,param_2,param_3);
+      if (uVar2 == 0) {
+        sscanf(acStack_28,"%u",&DAT_001c2cb4);
+        return param_3;
+      }
+      pcVar1 = acStack_28 + (param_3 - uVar2);
+    }
+    else {
+      uVar2 = param_3;
+    }
+    __memzero(pcVar1,uVar2);
+  }
+  return param_3;
+}

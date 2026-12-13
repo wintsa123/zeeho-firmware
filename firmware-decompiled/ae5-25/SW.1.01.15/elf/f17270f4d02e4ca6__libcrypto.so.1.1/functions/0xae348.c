@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 ASN1_bn_print 的调用。
+// 名称：FUN_000ae348
+// 地址：0xae348
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+bool FUN_000ae348(BIO *param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  bool bVar3;
+
+  iVar2 = *(int *)(param_2 + 0x18);
+  iVar1 = ASN1_bn_print(param_1,"priv:",(BIGNUM *)0x0,(uchar *)0x0,param_3);
+  if ((((iVar1 == 0) ||
+       (iVar1 = ASN1_bn_print(param_1,"pub: ",(BIGNUM *)0x0,(uchar *)0x0,param_3), iVar1 == 0)) ||
+      (iVar1 = ASN1_bn_print(param_1,"P:   ",*(BIGNUM **)(iVar2 + 8),(uchar *)0x0,param_3),
+      iVar1 == 0)) ||
+     (iVar1 = ASN1_bn_print(param_1,"Q:   ",*(BIGNUM **)(iVar2 + 0xc),(uchar *)0x0,param_3),
+     iVar1 == 0)) {
+    bVar3 = false;
+  }
+  else {
+    iVar1 = ASN1_bn_print(param_1,"G:   ",*(BIGNUM **)(iVar2 + 0x10),(uchar *)0x0,param_3);
+    bVar3 = iVar1 != 0;
+  }
+  return bVar3;
+}

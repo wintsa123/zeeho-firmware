@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 halbtcoutsrc_WaitLIndirectReg_Ready、halbtcoutsrc_Write4Byte 的调用。
+// 名称：halbtcoutsrc_ReadLIndirectReg
+// 地址：0xa839a
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4
+halbtcoutsrc_ReadLIndirectReg(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+
+  if (*(char *)(*(int *)(param_1 + 0x2f4) + 0x1e) == '\0') {
+    uVar2 = 0;
+  }
+  else {
+    halbtcoutsrc_WaitLIndirectReg_Ready();
+    cVar1 = *(char *)(*(int *)(param_1 + 0x2f4) + 0x20);
+    if (cVar1 == '\0') {
+      halbtcoutsrc_Write4Byte(param_1,0x1700,param_2 | 0x800f0000,0,param_4);
+      uVar2 = halbtcoutsrc_Read4Byte(param_1,0x1708);
+    }
+    else if (cVar1 == '\x01') {
+      halbtcoutsrc_Write4Byte(param_1,0x7c0,param_2 | 0x800f0000,1,param_4);
+      uVar2 = halbtcoutsrc_Read4Byte(param_1,0x7c8);
+    }
+    else {
+      uVar2 = 0;
+    }
+  }
+  return uVar2;
+}

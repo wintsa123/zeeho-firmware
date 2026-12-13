@@ -1,0 +1,15 @@
+// 功能：功能未能确认；函数体调用了 FUN_001786dc、FUN_001757da。
+// 名称：FUN_00177f72
+// 地址：0x177f72
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00177f72(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+
+  uVar1 = FUN_001786dc(param_2 + 0x18);
+  FUN_001757da(param_1,uVar1,param_2 + 0x18);
+  return param_1;
+}

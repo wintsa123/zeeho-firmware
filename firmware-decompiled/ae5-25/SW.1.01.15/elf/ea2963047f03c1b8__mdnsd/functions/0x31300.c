@@ -1,0 +1,23 @@
+// 功能：功能未能确认。
+// 名称：FUN_00031300
+// 地址：0x31300
+// 组件：mdnsd
+// 反编译器：Ghidra 12.2
+
+bool FUN_00031300(char *param_1,char *param_2)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+
+  pcVar1 = param_2;
+  pcVar2 = param_1;
+  while( true ) {
+    pcVar2 = pcVar2 + 1;
+    if ((*pcVar1 == '\0') || (pcVar1 + 1 == param_2 + 0x40)) break;
+    *pcVar2 = *pcVar1;
+    pcVar1 = pcVar1 + 1;
+  }
+  *param_1 = ((char)pcVar2 - (char)param_1) + -1;
+  return *pcVar1 == '\0';
+}

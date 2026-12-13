@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 IPC_FunctionCall 的调用。
+// 名称：DVDVR_IF_Get_ChapterTotalNum
+// 地址：0x15cdc
+// 组件：libdisc_ipc.so
+// 反编译器：Ghidra 12.2
+
+int DVDVR_IF_Get_ChapterTotalNum(undefined4 param_1,undefined4 *param_2,undefined1 param_3)
+
+{
+  int iVar1;
+  undefined4 local_1c;
+  int local_18;
+  undefined4 uStack_14;
+  undefined4 local_10;
+  undefined1 local_c;
+  undefined3 uStack_b;
+
+  local_10 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  local_18 = 0;
+  _local_c = CONCAT31((int3)((uint)*(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc) >>
+                            8),param_3);
+  local_1c = 0x5008;
+  uStack_14 = param_1;
+  iVar1 = IPC_FunctionCall(0x15,&local_1c,0x14);
+  if (iVar1 < 0) {
+    local_18 = -0x3b;
+  }
+  else if (local_18 == 0) {
+    *param_2 = local_10;
+  }
+  return local_18;
+}

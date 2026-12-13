@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 malloc、free 的调用。
+// 名称：FUN_0006d2bc
+// 地址：0x6d2bc
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void * FUN_0006d2bc(undefined4 param_1,undefined4 param_2,size_t param_3,undefined4 param_4)
+
+{
+  void *__ptr;
+  int iVar1;
+  void *pvVar2;
+
+  __ptr = malloc(param_3);
+  pvVar2 = __ptr;
+  if ((__ptr != (void *)0x0) &&
+     (iVar1 = FUN_000aec56(param_1,param_2,__ptr,param_3,param_4), iVar1 != 0)) {
+    pvVar2 = (void *)0x0;
+    free(__ptr);
+  }
+  return pvVar2;
+}

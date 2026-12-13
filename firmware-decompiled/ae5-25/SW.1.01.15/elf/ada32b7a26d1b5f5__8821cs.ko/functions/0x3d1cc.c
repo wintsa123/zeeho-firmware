@@ -1,0 +1,13 @@
+// 功能：将调用转交给 FUN_0003c092。
+// 名称：rtw_mi_report_survey_event
+// 地址：0x3d1cc
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_mi_report_survey_event
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  FUN_0003c092(param_1,0,param_2,_rtw_mi_report_survey_event,param_4);
+  return;
+}

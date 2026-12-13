@@ -1,0 +1,162 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：chacha20_block
+// 地址：0xc06c8ac4
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void chacha20_block(int param_1,int param_2)
+
+{
+  uint uVar1;
+  uint *puVar2;
+  uint *puVar3;
+  uint uVar4;
+  uint *puVar5;
+  uint *puVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  uint uVar10;
+  uint uVar11;
+  int *piVar12;
+  uint uVar13;
+  uint uVar14;
+  uint uVar15;
+  uint uVar16;
+  uint uVar17;
+  uint uVar18;
+  uint uVar19;
+  uint uStack_90;
+  uint uStack_8c;
+  uint uStack_88;
+  uint uStack_84;
+  int iStack_7c;
+  uint auStack_68 [16];
+  uint uStack_28;
+
+  puVar2 = (uint *)(param_1 + -4);
+  puVar3 = puVar2;
+  puVar5 = auStack_68;
+  do {
+    puVar3 = puVar3 + 1;
+    puVar6 = puVar5 + 1;
+    *puVar5 = *puVar3;
+    puVar5 = puVar6;
+  } while (&uStack_28 != puVar6);
+  uStack_90 = auStack_68[10];
+  iStack_7c = 10;
+  uStack_8c = auStack_68[9];
+  uStack_88 = auStack_68[0xc];
+  uStack_84 = auStack_68[4];
+  do {
+    uVar9 = auStack_68[1] + auStack_68[5] ^ auStack_68[0xd];
+    uVar11 = auStack_68[2] + auStack_68[6] ^ auStack_68[0xe];
+    uVar9 = uVar9 >> 0x10 | uVar9 << 0x10;
+    uStack_8c = uStack_8c + uVar9;
+    uStack_88 = auStack_68[0] + uStack_84 ^ uStack_88;
+    uVar1 = auStack_68[3] + auStack_68[7] ^ auStack_68[0xf];
+    uVar11 = uVar11 >> 0x10 | uVar11 << 0x10;
+    uVar7 = uStack_88 >> 0x10 | uStack_88 << 0x10;
+    uVar1 = uVar1 >> 0x10 | uVar1 << 0x10;
+    uStack_90 = uStack_90 + uVar11;
+    uVar19 = auStack_68[8] + uVar7;
+    uVar13 = auStack_68[0xb] + uVar1;
+    uVar14 = uVar19 ^ uStack_84;
+    uVar4 = auStack_68[5] ^ uStack_8c;
+    uVar10 = auStack_68[6] ^ uStack_90;
+    uVar4 = uVar4 >> 0x14 | uVar4 << 0xc;
+    uVar8 = auStack_68[7] ^ uVar13;
+    uVar14 = uVar14 >> 0x14 | uVar14 << 0xc;
+    uVar16 = auStack_68[1] + auStack_68[5] + uVar4;
+    uVar8 = uVar8 >> 0x14 | uVar8 << 0xc;
+    uVar18 = auStack_68[3] + auStack_68[7] + uVar8;
+    uVar9 = uVar16 ^ uVar9;
+    uVar17 = auStack_68[0] + uStack_84 + uVar14;
+    uVar1 = uVar18 ^ uVar1;
+    uVar10 = uVar10 >> 0x14 | uVar10 << 0xc;
+    uVar7 = uVar17 ^ uVar7;
+    uVar9 = uVar9 >> 0x18 | uVar9 << 8;
+    uVar15 = auStack_68[2] + auStack_68[6] + uVar10;
+    uStack_8c = uStack_8c + uVar9;
+    uVar1 = uVar1 >> 0x18 | uVar1 << 8;
+    uVar11 = uVar15 ^ uVar11;
+    uVar7 = uVar7 >> 0x18 | uVar7 << 8;
+    uVar19 = uVar19 + uVar7;
+    uVar11 = uVar11 >> 0x18 | uVar11 << 8;
+    uStack_90 = uStack_90 + uVar11;
+    uVar10 = uStack_90 ^ uVar10;
+    uVar13 = uVar13 + uVar1;
+    uVar10 = uVar10 >> 0x19 | uVar10 << 7;
+    uVar8 = uVar13 ^ uVar8;
+    uVar14 = uVar14 ^ uVar19;
+    uVar16 = uVar16 + uVar10;
+    uVar7 = uVar16 ^ uVar7;
+    uVar8 = uVar8 >> 0x19 | uVar8 << 7;
+    uVar14 = uVar14 >> 0x19 | uVar14 << 7;
+    uVar7 = uVar7 >> 0x10 | uVar7 << 0x10;
+    uVar18 = uVar18 + uVar14;
+    uVar4 = uVar4 ^ uStack_8c;
+    uVar11 = uVar18 ^ uVar11;
+    uVar15 = uVar15 + uVar8;
+    uVar11 = uVar11 >> 0x10 | uVar11 << 0x10;
+    uVar9 = uVar15 ^ uVar9;
+    uVar4 = uVar4 >> 0x19 | uVar4 << 7;
+    uStack_8c = uStack_8c + uVar11;
+    uVar9 = uVar9 >> 0x10 | uVar9 << 0x10;
+    uVar17 = uVar17 + uVar4;
+    uVar13 = uVar13 + uVar7;
+    uVar1 = uVar17 ^ uVar1;
+    uVar10 = uVar13 ^ uVar10;
+    uVar19 = uVar19 + uVar9;
+    uVar1 = uVar1 >> 0x10 | uVar1 << 0x10;
+    uStack_90 = uStack_90 + uVar1;
+    uVar10 = uVar10 >> 0x14 | uVar10 << 0xc;
+    uVar14 = uVar14 ^ uStack_8c;
+    uVar4 = uStack_90 ^ uVar4;
+    auStack_68[1] = uVar16 + uVar10;
+    uVar8 = uVar8 ^ uVar19;
+    uVar14 = uVar14 >> 0x14 | uVar14 << 0xc;
+    uVar4 = uVar4 >> 0x14 | uVar4 << 0xc;
+    auStack_68[3] = uVar18 + uVar14;
+    uVar7 = auStack_68[1] ^ uVar7;
+    uVar11 = auStack_68[3] ^ uVar11;
+    auStack_68[0] = uVar17 + uVar4;
+    uStack_88 = uVar7 >> 0x18 | uVar7 << 8;
+    uVar1 = auStack_68[0] ^ uVar1;
+    auStack_68[0xe] = uVar11 >> 0x18 | uVar11 << 8;
+    uVar11 = uVar8 >> 0x14 | uVar8 << 0xc;
+    uStack_8c = uStack_8c + auStack_68[0xe];
+    auStack_68[0xf] = uVar1 >> 0x18 | uVar1 << 8;
+    uStack_90 = uStack_90 + auStack_68[0xf];
+    auStack_68[0xb] = uVar13 + uStack_88;
+    auStack_68[2] = uVar15 + uVar11;
+    uVar10 = auStack_68[0xb] ^ uVar10;
+    uVar9 = auStack_68[2] ^ uVar9;
+    auStack_68[0xd] = uVar9 >> 0x18 | uVar9 << 8;
+    auStack_68[6] = uVar10 >> 0x19 | uVar10 << 7;
+    uVar14 = uVar14 ^ uStack_8c;
+    auStack_68[8] = uVar19 + auStack_68[0xd];
+    uVar4 = uVar4 ^ uStack_90;
+    uStack_84 = uVar14 >> 0x19 | uVar14 << 7;
+    uVar11 = auStack_68[8] ^ uVar11;
+    auStack_68[5] = uVar4 >> 0x19 | uVar4 << 7;
+    auStack_68[7] = uVar11 >> 0x19 | uVar11 << 7;
+    iStack_7c = iStack_7c + -1;
+  } while (iStack_7c != 0);
+  auStack_68[0xc] = uStack_88;
+  piVar12 = (int *)(param_2 + -4);
+  auStack_68[4] = uStack_84;
+  puVar3 = auStack_68;
+  auStack_68[9] = uStack_8c;
+  auStack_68[10] = uStack_90;
+  while( true ) {
+    puVar3 = puVar3 + 1;
+    puVar2 = puVar2 + 1;
+    piVar12 = piVar12 + 1;
+    *piVar12 = *puVar2 + auStack_68[0];
+    if (&uStack_28 == puVar3) break;
+    auStack_68[0] = *puVar3;
+  }
+  *(int *)(param_1 + 0x30) = *(int *)(param_1 + 0x30) + 1;
+  return;
+}

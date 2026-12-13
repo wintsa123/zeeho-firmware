@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 名称：FUN_000283f0
+// 地址：0x283f0
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+int FUN_000283f0(int param_1,int param_2,undefined4 param_3)
+
+{
+  void *__s1;
+  int iVar1;
+  int *piVar2;
+  int local_14;
+  undefined4 uStack_10;
+
+  iVar1 = *(int *)(param_1 + 8);
+  local_14 = param_2;
+  uStack_10 = param_3;
+  __s1 = (void *)FUN_0002bc98(*(undefined4 *)(param_2 + 0x9c),&local_14,param_3,param_2,param_1);
+  if ((__s1 != (void *)0x0) && (local_14 == 0x20)) {
+    for (piVar2 = *(int **)(iVar1 + 0x120); piVar2 != (int *)0x0; piVar2 = (int *)*piVar2) {
+      iVar1 = memcmp(__s1,piVar2 + 0xb,0x20);
+      if (iVar1 == 0) {
+        if (*(char *)(piVar2 + 2) == '\0') {
+          return 0;
+        }
+        return (int)(piVar2 + 2);
+      }
+    }
+  }
+  return 0;
+}

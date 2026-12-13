@@ -1,0 +1,84 @@
+// 功能：功能未能确认；可见对 std::__throw_bad_alloc、__aeabi_uidivmod 的调用。
+// 名称：_M_rehash
+// 地址：0x4e70c
+// 组件：libprotoc.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* std::_Hashtable<google::protobuf::Descriptor const*, google::protobuf::Descriptor const*,
+   std::allocator<google::protobuf::Descriptor const*>, std::__detail::_Identity,
+   std::equal_to<google::protobuf::Descriptor const*>,
+   google::protobuf::hash<google::protobuf::Descriptor const*>, std::__detail::_Mod_range_hashing,
+   std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy,
+   std::__detail::_Hashtable_traits<true, true, true> >::_M_rehash(unsigned int, unsigned int
+   const&) */
+
+void __thiscall
+std::
+_Hashtable<google::protobuf::Descriptor_const*,google::protobuf::Descriptor_const*,std::allocator<google::protobuf::Descriptor_const*>,std::__detail::_Identity,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>
+::_M_rehash(_Hashtable<google::protobuf::Descriptor_const*,google::protobuf::Descriptor_const*,std::allocator<google::protobuf::Descriptor_const*>,std::__detail::_Identity,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>
+            *this,uint param_1,uint *param_2)
+
+{
+  _Hashtable<google::protobuf::Descriptor_const*,google::protobuf::Descriptor_const*,std::allocator<google::protobuf::Descriptor_const*>,std::__detail::_Identity,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>
+  *__s;
+  int extraout_r1;
+  int iVar1;
+  int *piVar2;
+  int *piVar3;
+
+  if (param_1 == 1) {
+    __s = this + 0x18;
+    *(undefined4 *)__s = 0;
+  }
+  else {
+    if (0x1fffffff < param_1) {
+      std::__throw_bad_alloc();
+      __cxa_begin_catch();
+      *(uint *)(this + 0x14) = *param_2;
+      __cxa_rethrow();
+      __cxa_end_catch();
+                    /* WARNING: Subroutine does not return */
+      __cxa_end_cleanup();
+    }
+    __s = operator_new(param_1 << 2);
+    memset(__s,0,param_1 << 2);
+  }
+  piVar2 = *(int **)(this + 8);
+  *(undefined4 *)(this + 8) = 0;
+  if (piVar2 != (int *)0x0) {
+    iVar1 = 0;
+    do {
+      while( true ) {
+        __aeabi_uidivmod(piVar2[2],param_1);
+        piVar3 = (int *)*piVar2;
+        if (*(int **)(__s + extraout_r1 * 4) == (int *)0x0) break;
+        *piVar2 = **(int **)(__s + extraout_r1 * 4);
+        **(undefined4 **)(__s + extraout_r1 * 4) = piVar2;
+joined_r0x0004e7aa:
+        piVar2 = piVar3;
+        if (piVar3 == (int *)0x0) goto LAB_0004e780;
+      }
+      *piVar2 = *(int *)(this + 8);
+      *(int **)(this + 8) = piVar2;
+      *(_Hashtable<google::protobuf::Descriptor_const*,google::protobuf::Descriptor_const*,std::allocator<google::protobuf::Descriptor_const*>,std::__detail::_Identity,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>
+        **)(__s + extraout_r1 * 4) = this + 8;
+      if (*piVar2 != 0) {
+        *(int **)(__s + iVar1 * 4) = piVar2;
+        iVar1 = extraout_r1;
+        goto joined_r0x0004e7aa;
+      }
+      iVar1 = extraout_r1;
+      piVar2 = piVar3;
+    } while (piVar3 != (int *)0x0);
+  }
+LAB_0004e780:
+  if (*(_Hashtable<google::protobuf::Descriptor_const*,google::protobuf::Descriptor_const*,std::allocator<google::protobuf::Descriptor_const*>,std::__detail::_Identity,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>
+        **)this != this + 0x18) {
+    operator_delete(*(_Hashtable<google::protobuf::Descriptor_const*,google::protobuf::Descriptor_const*,std::allocator<google::protobuf::Descriptor_const*>,std::__detail::_Identity,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>
+                      **)this);
+  }
+  *(_Hashtable<google::protobuf::Descriptor_const*,google::protobuf::Descriptor_const*,std::allocator<google::protobuf::Descriptor_const*>,std::__detail::_Identity,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>
+    **)this = __s;
+  *(uint *)(this + 4) = param_1;
+  return;
+}

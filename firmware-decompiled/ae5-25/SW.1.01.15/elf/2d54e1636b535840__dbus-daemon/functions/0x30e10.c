@@ -1,0 +1,51 @@
+// 功能：功能未能确认；可见循环处理逻辑。
+// 名称：FUN_00030e10
+// 地址：0x30e10
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00030e10(int *param_1,int param_2,int *param_3,undefined4 *param_4)
+
+{
+  char *pcVar1;
+  int iVar2;
+
+  iVar2 = param_1[1];
+  if (param_2 < iVar2) {
+    pcVar1 = (char *)(param_2 + -1 + *param_1);
+    do {
+      pcVar1 = pcVar1 + 1;
+      if (*pcVar1 == '\r') {
+        if ((param_2 + 1 < iVar2) && (*(char *)(*param_1 + param_2 + 1) == '\n')) {
+          if (param_3 != (int *)0x0) {
+            *param_3 = param_2;
+          }
+          if (param_4 == (undefined4 *)0x0) {
+            return 1;
+          }
+          *param_4 = 2;
+          return 1;
+        }
+LAB_00030e40:
+        if (param_3 != (int *)0x0) {
+          *param_3 = param_2;
+        }
+        if (param_4 == (undefined4 *)0x0) {
+          return 1;
+        }
+        *param_4 = 1;
+        return 1;
+      }
+      if (*pcVar1 == '\n') goto LAB_00030e40;
+      param_2 = param_2 + 1;
+    } while (iVar2 != param_2);
+  }
+  if (param_3 != (int *)0x0) {
+    *param_3 = iVar2;
+  }
+  if (param_4 == (undefined4 *)0x0) {
+    return 0;
+  }
+  *param_4 = 0;
+  return 0;
+}

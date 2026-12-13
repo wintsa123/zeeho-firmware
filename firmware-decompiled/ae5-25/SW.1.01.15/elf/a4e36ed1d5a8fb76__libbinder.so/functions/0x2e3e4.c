@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。
+// 名称：asInterface
+// 地址：0x2e3e4
+// 组件：libbinder.so
+// 反编译器：Ghidra 12.2
+
+/* android::IServiceManager::asInterface(android::sp<android::IBinder> const&) */
+
+IServiceManager * __thiscall
+android::IServiceManager::asInterface(IServiceManager *this,sp *param_1)
+
+{
+  BpServiceManager *this_00;
+  undefined4 *puVar1;
+  int *piVar2;
+  int *local_1c [2];
+
+  puVar1 = *(undefined4 **)param_1;
+  *(undefined4 *)this = 0;
+  if (puVar1 != (undefined4 *)0x0) {
+    (**(code **)*puVar1)((sp<android::IInterface> *)local_1c,puVar1,&descriptor);
+    if (local_1c[0] != (int *)0x0) {
+      android::RefBase::incStrong((void *)(*(int *)(*local_1c[0] + -0xc) + (int)local_1c[0]));
+    }
+    piVar2 = *(int **)this;
+    if (piVar2 != (int *)0x0) {
+      android::RefBase::decStrong((void *)(*(int *)(*piVar2 + -0xc) + (int)piVar2));
+    }
+    *(int **)this = local_1c[0];
+    sp<android::IInterface>::~sp((sp<android::IInterface> *)local_1c);
+    if (*(int *)this == 0) {
+      this_00 = operator_new(0x1c);
+      BpServiceManager::BpServiceManager(this_00,param_1);
+      android::RefBase::incStrong(this_00 + *(int *)(*(int *)this_00 + -0xc));
+      piVar2 = *(int **)this;
+      if (piVar2 != (int *)0x0) {
+        android::RefBase::decStrong((void *)(*(int *)(*piVar2 + -0xc) + (int)piVar2));
+      }
+      *(BpServiceManager **)this = this_00;
+    }
+  }
+  return this;
+}

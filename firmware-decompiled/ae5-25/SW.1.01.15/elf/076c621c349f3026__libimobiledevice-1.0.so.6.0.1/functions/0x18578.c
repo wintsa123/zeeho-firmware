@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 idevice_connect、service_enable_ssl 的调用。
+// 名称：service_client_new
+// 地址：0x18578
+// 组件：libimobiledevice-1.0.so.6.0.1
+// 反编译器：Ghidra 12.2
+
+undefined4 service_client_new(int param_1,short *param_2,int *param_3)
+
+{
+  short sVar1;
+  int iVar2;
+  int *piVar3;
+  undefined4 uVar4;
+  int local_1c [2];
+
+  if (((param_2 == (short *)0x0 || param_1 == 0) || (param_3 == (int *)0x0 || *param_2 == 0)) ||
+     (local_1c[0] = *param_3, local_1c[0] != 0)) {
+    uVar4 = 0xffffffff;
+  }
+  else {
+    iVar2 = idevice_connect(param_1,*param_2,local_1c);
+    if (iVar2 == 0) {
+      piVar3 = malloc(4);
+      sVar1 = param_2[1];
+      *piVar3 = local_1c[0];
+      if ((char)sVar1 == '\x01') {
+        service_enable_ssl();
+      }
+      *param_3 = (int)piVar3;
+      uVar4 = 0;
+    }
+    else {
+      uVar4 = 0xfffffffd;
+    }
+  }
+  return uVar4;
+}

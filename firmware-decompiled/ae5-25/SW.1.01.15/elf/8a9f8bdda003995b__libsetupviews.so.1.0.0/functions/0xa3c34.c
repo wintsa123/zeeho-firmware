@@ -1,0 +1,12 @@
+// 功能：功能未能确认；可见对 qCleanupResources_setupres 的调用。
+// 名称：FUN_000a3c34
+// 地址：0xa3c34
+// 组件：libsetupviews.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000a3c34(undefined4 param_1)
+
+{
+  qCleanupResources_setupres();
+  return param_1;
+}

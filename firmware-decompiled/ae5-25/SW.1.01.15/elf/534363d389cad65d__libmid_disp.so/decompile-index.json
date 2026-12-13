@@ -1,0 +1,1162 @@
+{
+  "target_sha256": "534363d389cad65d892599ac971276c93c46b83eb3c1055106da1210836864b7",
+  "input_sha256": "534363d389cad65d892599ac971276c93c46b83eb3c1055106da1210836864b7",
+  "component": "libmid_disp.so",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 115,
+    "external": 10,
+    "entries": 125,
+    "functions": 115,
+    "unconfirmed": 101,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "9be707ebfe22812047cefead5fa2074e518837957d586758e35e7cc0e817ed04",
+  "functions": [
+    {
+      "address": "0x11b48",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x11b48.c",
+      "sha256": "a16586877b91b89fcad18128969695538d76832b0d0e95acd62a9b4eea13b1c9",
+      "status": "written"
+    },
+    {
+      "address": "0x11b84",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x11b84.c",
+      "sha256": "d7b74fec3e518616cac06d3da1240466df031bea81b8ab557e389d07ca2c0db4",
+      "status": "written"
+    },
+    {
+      "address": "0x11b90",
+      "name": "ioctl",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::ioctl",
+      "relative_path": "functions/0x11b90.c",
+      "sha256": "6325d4e753bc91cefd8a8dfb9a4d10f9285a0afa497e2705849a7509abc34e1c",
+      "status": "written"
+    },
+    {
+      "address": "0x11b9c",
+      "name": "memcpy",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::memcpy",
+      "relative_path": "functions/0x11b9c.c",
+      "sha256": "c94bb3abe12e48cd30ef5386cde3eeb22d9727d08a29aba967abc696171d1469",
+      "status": "written"
+    },
+    {
+      "address": "0x11ba8",
+      "name": "IPC_FunctionCall",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::IPC_FunctionCall",
+      "relative_path": "functions/0x11ba8.c",
+      "sha256": "adc57eadfe97049f561f6e57c405d1ab5910fe4454717e8942a1c7eb908b2b8d",
+      "status": "written"
+    },
+    {
+      "address": "0x11bb4",
+      "name": "open64",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::open64",
+      "relative_path": "functions/0x11bb4.c",
+      "sha256": "8a5de0c6faa2b48ba05fce4978130f51a5e7b575dc2fd4600e7bb33d8746230c",
+      "status": "written"
+    },
+    {
+      "address": "0x11bd0",
+      "name": "close",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::close",
+      "relative_path": "functions/0x11bd0.c",
+      "sha256": "02b2526764a73317361231a49c27645dc333647dbff2a7177fd702cceea4bd12",
+      "status": "written"
+    },
+    {
+      "address": "0x11bec",
+      "name": "__cxa_finalize",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_finalize",
+      "relative_path": "functions/0x11bec.c",
+      "sha256": "8c45566449577b3818b6357db537fbe7316a0902724d876e35ac8cacfb4c9a96",
+      "status": "written"
+    },
+    {
+      "address": "0x11bf8",
+      "name": "entry",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x11bf8.c",
+      "sha256": "573127a632d45d8d47fb0afce79ad23c377861bd46928deb61db43fc350fc697",
+      "status": "written"
+    },
+    {
+      "address": "0x11c1c",
+      "name": "FUN_00011c1c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11c1c.c",
+      "sha256": "6f3b03344a80df8c880b677ebc874ba53a978120b7e6888241aff8b3deda2780",
+      "status": "written"
+    },
+    {
+      "address": "0x11c48",
+      "name": "FUN_00011c48",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11c48.c",
+      "sha256": "501bdda75c49c2433bdca0aa5b909b9e9177af158450ea485d4247c4ed912d67",
+      "status": "written"
+    },
+    {
+      "address": "0x11c7c",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11c7c.c",
+      "sha256": "faab936170baa2cd68d460c362208398466bca5d1956063f7591aea4887bd91c",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11cbc",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11cbc.c",
+      "sha256": "ec865af59e3f27cf8f09b563a3cd9c3775164aa387dfc5a8f6dcc8f526d886a5",
+      "status": "written"
+    },
+    {
+      "address": "0x11cc0",
+      "name": "MID_DISP_SetDispSpanMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11cc0.c",
+      "sha256": "cfa575591987115afd2f7045dc3ecaa23d0de254c5696d24cdcf55bfd3bad749",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11d1c",
+      "name": "MID_DISP_GetDispSpanMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11d1c.c",
+      "sha256": "cb2595c1f7ac89e696be79b5071402bb99ee7b305410ac6e84cc427a2cfb2085",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11d90",
+      "name": "MID_DISP_GetSrcAfd",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11d90.c",
+      "sha256": "fe4da208d3b582ace4b962187ac3d35ec13d5f5e3a1d4bc009de6b775114bfe6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11dd4",
+      "name": "MID_DISP_SetDispAspect",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11dd4.c",
+      "sha256": "149bca38c602b258437d1f02201edd4c60d998b811cd848801f624b46649c4df",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11e5c",
+      "name": "MID_DISP_GetDispAspect",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11e5c.c",
+      "sha256": "a10b7e4944ff8164248d4640728f81a4ab5b0923e34489a8d5a0ffead315f6d7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11eac",
+      "name": "MID_DISP_SetSrcWin",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11eac.c",
+      "sha256": "7f55a40ece11158779d7f166b6473d0a8cfce53b1055e50954edfcfe929c3e05",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11f38",
+      "name": "MID_DISP_GetSrcWin",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11f38.c",
+      "sha256": "685f2a867633bb7440c235121ac665d6efc69049a815494cc0d0f2d1c281bc1d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11f98",
+      "name": "MID_DISP_GetCodecSize",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11f98.c",
+      "sha256": "d63fd2c682341f824c90eaaf656523d81dc720d9bc620075e7ceec6daf86aa02",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11fe0",
+      "name": "MID_DISP_GetSrcMemInfoEx",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11fe0.c",
+      "sha256": "118360de063cea87a9a759c20deec8941137027b705b85cf4cfe7a06c86d57d3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12034",
+      "name": "MID_DISP_GetSrcMemInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12034.c",
+      "sha256": "d9bbf2fdc2faec3e4a119526e8bb6a8bb05e7fce1c637b48d332b79c810248e2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12040",
+      "name": "MID_DISP_SetExtScanInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12040.c",
+      "sha256": "206b23e72ffc15d71e10a137a26140fa57ad5ad1f53e359397f78e4c66a18459",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12108",
+      "name": "MID_DISP_GetExtScanInfo",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12108.c",
+      "sha256": "73a22be4497c998093400c324508205e4fcf9d6dddd2444179bf410d41c725b4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12160",
+      "name": "MID_DISP_SetDispWin",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12160.c",
+      "sha256": "3fb8cb2fbcdf044c9a1e385e7be1f5a9d700d63aecbbbf0f6abf345074334494",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x121ec",
+      "name": "MID_DISP_GetDispWin",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x121ec.c",
+      "sha256": "3a5998451db9d04d24154072c2f5c406cc9317fde4263230fa3cd815e21fcc89",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12250",
+      "name": "MID_DISP_SetSrcWin_and_SetDispWin",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12250.c",
+      "sha256": "77e9409ecde4adaf1b0e75380e3d0ef8d4bc272dcd6e78cc9dfd65f79840a997",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12314",
+      "name": "MID_DISP_SetDmixPlane",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12314.c",
+      "sha256": "a6945d4253c218bccebbd4a8ec1ae43dece00cc0467e66c94067007b83de3c00",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12394",
+      "name": "MID_DISP_GetDmixPlane",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12394.c",
+      "sha256": "42d89f5396d934a76d8bbf591dd011c6a0f94fd7155e4e9c22de5953417634cf",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x123f8",
+      "name": "MID_DISP_EnableOsdScaling",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x123f8.c",
+      "sha256": "b1384e26feba260bd37de42b78081ca17388d8294b6e1412b00ea617bee52a11",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12488",
+      "name": "MID_DISP_DisableOsdScaling",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12488.c",
+      "sha256": "b6035e916f60ab03742b250e7a692f23b1c4ab4b3829ef92f2d06d0abe684768",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x124d8",
+      "name": "MID_DISP_UpdateScaling",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x124d8.c",
+      "sha256": "da2c5a3a076ffeb160ab123ba992295bc96569a773ca6ebf162e66d748b8f371",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12534",
+      "name": "MID_DISP_SetDispFrmRate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12534.c",
+      "sha256": "6ea0cc034000e75b9db39a1a88ac3ccd8b4fe08ed07c686cf674df88a5799702",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1257c",
+      "name": "MID_DISP_GetDispFrmRate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1257c.c",
+      "sha256": "60098a4bd47d323a4d2bc037268c67c7aebea8fec6714988526bf1364c80874f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x125b8",
+      "name": "MID_DISP_SetHue",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x125b8.c",
+      "sha256": "1dae419f502e599e9422b59b2277e6b08df347d321e51f7daf9acedf593c40c7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12600",
+      "name": "MID_DISP_GetHue",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12600.c",
+      "sha256": "22cff4f32cab7be0be526b4b9db1e6ca7b1d1fb3fd47cdfefd1fe9d8cdb82556",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1265c",
+      "name": "MID_DISP_SetSaturation",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1265c.c",
+      "sha256": "c4b72bc63b6a3e8789e8311954f44a9c13ad41792345134b668adefd0b1b4411",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x126b8",
+      "name": "MID_DISP_GetSaturation",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x126b8.c",
+      "sha256": "4950c3c79423ceb2d8c00e3c028e94a5201430967b22c2feec9a44431f408b4a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12728",
+      "name": "MID_DISP_SetContrast",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12728.c",
+      "sha256": "bb4efc5c9e4154fc64cdf819654c58c6a9d1a188b8b9c482435fd7eb4a55f95f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1277c",
+      "name": "MID_DISP_GetContrast",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1277c.c",
+      "sha256": "1c593e86dee167ca84896dd4bcfe43704a65f509e72631b3cc608351ce1503b2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x127d8",
+      "name": "MID_DISP_SetBrightness",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x127d8.c",
+      "sha256": "2bd038ff76b79d9ad49867a0408cb64501cbcf0362f2618b336059d4d70355d7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1282c",
+      "name": "MID_DISP_GetBrightness",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1282c.c",
+      "sha256": "011d3dc3456073d8612770f0c8694776824b0a5d48efe3c035e356b5124bab4b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12888",
+      "name": "MID_DISP_SetBgColor",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12888.c",
+      "sha256": "79c2d6a23e127fafd147084e14f3d4d983a1013b8b227412def0ac005ab2b6e4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x128e4",
+      "name": "MID_DISP_SetBleEnable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x128e4.c",
+      "sha256": "277392ed2c853b1dc395d88ad31b4b6d171e9ceb00d13053c90561120f9a7b4e",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12924",
+      "name": "MID_DISP_SetSrcPlaneEnableEx",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12924.c",
+      "sha256": "4c4ef1b8d2539ed2b324e504169c2462c6ad1c2ae09cba0d454cb510a6065033",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12964",
+      "name": "MID_DISP_SetSrcPlaneEnable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12964.c",
+      "sha256": "599c848fbabd216696d500b61c1e91908555762783121c150cd38acc695582e2",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1298c",
+      "name": "MID_DISP_GetSrcPlaneEnableEx",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1298c.c",
+      "sha256": "0a6734c853083d3236023e37e95ce3b97f7350fe8be9c42e169ba9fb5f1f2802",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x129d4",
+      "name": "MID_DISP_GetSrcPlaneEnable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x129d4.c",
+      "sha256": "8e3b5459e77a9ca970900da9ab7744fbc8e8128ee1738e882e9e776de6bba8ed",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x129dc",
+      "name": "MID_DISP_SetDacOutputPath",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x129dc.c",
+      "sha256": "0254cd0e76ff56983e51168718f17517d6d8ef19cb34138141aefc5190d89400",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12a10",
+      "name": "MID_DISP_GetVersion",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12a10.c",
+      "sha256": "b9d83588e5005539f61ae8a4c2489adcff01cb880cb5547a64fabc120d50653e",
+      "status": "written"
+    },
+    {
+      "address": "0x12a18",
+      "name": "MID_DISP_SetMaskSel",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12a18.c",
+      "sha256": "ef7c65f4fe841337be58d97ff9a754e8eeff1faf41236877965f689552b47b74",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12a68",
+      "name": "MID_DISP_SetForceDispMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12a68.c",
+      "sha256": "ec97c0c683e7af401260115bda6b8428a79cc9bc1f05ce3ce39a1780252f18eb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12aac",
+      "name": "MID_DISP_SetDispEnableEx",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12aac.c",
+      "sha256": "e8c403c152ecf25d29a9dc72d14bb78d3efc595e5e8c414c4274f7310f4bf3e1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12b14",
+      "name": "MID_DISP_GetDispEnableEx",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12b14.c",
+      "sha256": "394c48d08a06a7fd167c2215fc05f84e0f7bef3445b291eb7578af215c6ed42a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12b54",
+      "name": "MID_DISP_DirectFlipBufferEx",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12b54.c",
+      "sha256": "afdc71221166dbd20e8664b3400429781952009e4514441afb6b377d7a6f7e29",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12b98",
+      "name": "MID_DISP_GetActivePlane",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12b98.c",
+      "sha256": "5c7010cb54fe4cfa8bb8a6114f5a46a545ed12b6ea980cf52babf742f5e5fa33",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12bd4",
+      "name": "MID_DISP_GetATGFormat",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12bd4.c",
+      "sha256": "e9cb9a9614fc038f66b563ffbc7471fa11b1aacba580866d457d712dad28f0d8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12c48",
+      "name": "MID_DISP_GetDTGFormat",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12c48.c",
+      "sha256": "a975c8438d7d25f250621fae103c06a30ae6a1865268ef43aa0219af21e37a60",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12cf0",
+      "name": "MID_DISP_SetVpp2BackgroundLayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12cf0.c",
+      "sha256": "91d4af44649209164139aaf84d4304dbf3c749eda69b98fe9b53c30b991a8da3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12d24",
+      "name": "MID_DISP_GetVpp2BackgroundLayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12d24.c",
+      "sha256": "ab578037444ca9abbd92db894608f62118abee37bd608313ca3a1a5a01557a26",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12d64",
+      "name": "MID_DISP_SetG2dBackgroundLayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12d64.c",
+      "sha256": "4b175f711e43c542caf39e3ad562099e236615ba62b6918cc49ef66ee2c3eaf4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12d98",
+      "name": "MID_DISP_GetG2dBackgroundLayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12d98.c",
+      "sha256": "6be48e41af561674b719e472c3aa2ea208684df9eca550cf9c79eecb77c08311",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12dd8",
+      "name": "MID_DISP_SetDispDisableDirectly",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12dd8.c",
+      "sha256": "1631b1e17a9729ac4d31faa02ad4b1a1ed18b83dab7e7f9806818363041ad7e0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12e1c",
+      "name": "MID_DISP_GetDeintEnable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12e1c.c",
+      "sha256": "36dbac0bc68b1b696f857b92ba6f5e8861ecf1042432b3b0e25e900420ed87b8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12e24",
+      "name": "MID_PQ_Entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12e24.c",
+      "sha256": "23e8a985f1288d1f935f1904cf94aa363e39272f81cc3356f55a56e6422700cc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12e94",
+      "name": "MID_DISP_SetSysMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12e94.c",
+      "sha256": "e506dba14424c8c208eeeac2ce67bef6f79fe842b09254d487ef5dda35269041",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12ec8",
+      "name": "MID_DISP_GetSysMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12ec8.c",
+      "sha256": "b545ad82b906fa777a9bfd212d51dcf0db275f01b4709257ae3aaf85c6e43101",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12f04",
+      "name": "MID_DISP_SetVideoSrcToDisp",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12f04.c",
+      "sha256": "4af321117da4d3a217f7557063b70b3878c460b85714257adf291464b73c0272",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12f38",
+      "name": "MID_DISP_SetVideoSrcToDispWithRatio",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12f38.c",
+      "sha256": "6e4ad046cb7d395ad5cb235cb921fe4a9c0ac92c4377f63267ebf99be422b0a9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12f70",
+      "name": "MID_DISP_GetVideoSrcToDisp",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12f70.c",
+      "sha256": "c59472434996d045d38809b8330c45afd9f4d06532463ef7024610a2178f9c22",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12fac",
+      "name": "MID_DISP_Set_Video_Luma",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12fac.c",
+      "sha256": "e12aa7735f5dfb22a35d9ff467441f0305829108a67f011a1f3eeae8bc636ce5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13010",
+      "name": "MID_DISP_Get_Video_Luma",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13010.c",
+      "sha256": "dbfb88dcb37b8d50e160c764d2a09ecc104aad14e64955c93efe107e19da629f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1307c",
+      "name": "MID_DISP_Set_Osd_Luma",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1307c.c",
+      "sha256": "e1c28019b9a3402af57743ffc16cdeebb6acbe8f859d5bb347c3c27b76c08847",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x130e0",
+      "name": "MID_DISP_Get_Osd_Luma",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x130e0.c",
+      "sha256": "aab92f59f16655f19f6dcd4135225d73a5c5d806d943938d954ad112681b517b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1314c",
+      "name": "MID_TVD_SetContrast",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1314c.c",
+      "sha256": "4fc6e1c911b362d7ace39c4787435fff7135033f35fa4cdba1bf4414c7c51f27",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1319c",
+      "name": "MID_TVD_SetBrightness",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1319c.c",
+      "sha256": "7764bd42bbb9983f24959334a42a3d14ed5383dac8140fa4dc3ebebb511e3306",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x131ec",
+      "name": "MID_TVD_SetSaturation",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x131ec.c",
+      "sha256": "daa0dc6dbfe460956a310c0f4c01071e9774f227cdb2c917a5f6d07255e3e983",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1323c",
+      "name": "MID_TVD_SetHue",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1323c.c",
+      "sha256": "a638785c8bd179e0d160bc2f8dd0cc741f6caaadb3238aec4eb5bba62ecd44e0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1328c",
+      "name": "MID_DISP_Set_Video_FCA",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1328c.c",
+      "sha256": "8dfeaa95bef04df65e4ff9ca5ae2887705054f444ea51a1c9fa57e2c7d6cb83f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13338",
+      "name": "MID_DISP_Get_Video_FCA",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13338.c",
+      "sha256": "dab6bd94fc695725d786a348ee3acec818690caa9c11aca6aab63d9367c7deff",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x133f0",
+      "name": "MID_DISP_Dump_Vpp_Buf",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x133f0.c",
+      "sha256": "1978f48032f7a0074def49d1c7c3c6eb50d9eb49f68eb8323201b7e4e486f277",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13424",
+      "name": "MID_DISP_SetOverscanMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13424.c",
+      "sha256": "07175f19e2e7f659b82a62ebcb990a1cf81c3f4aba7fe9c3f4775acbf6a0303d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13458",
+      "name": "MID_DISP_GetOverscanMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13458.c",
+      "sha256": "3ca75f6c7cb7a6fd887bd7895bace8a3d0d89d600cbef759f064f7b57a556fb7",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13494",
+      "name": "MID_DISP_Scene_Select",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13494.c",
+      "sha256": "4b9f0bef85505a144302eab326382f5e07803fd746b382646e0cb849e80b2c88",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x134c8",
+      "name": "MID_DISP_Gamma_Change",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x134c8.c",
+      "sha256": "e258828a1dbbc4a5e11232a615767cf17be10484534072b9c5858b97503372aa",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1350c",
+      "name": "MID_DISP_PQ_Disable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1350c.c",
+      "sha256": "bc1734bddbff385fc533628f8a19f0d668f370c80adfcc218f920452b8bc3694",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13550",
+      "name": "MID_DISP_Black_Panel",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13550.c",
+      "sha256": "006f884d85b9beb439fe5af719864affca9338b48c425df5e89f28135d736f99",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13584",
+      "name": "MID_DISP_Set_VppBlackScreenAfterClose",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13584.c",
+      "sha256": "015fbef0fab63885c62805d296cbca541b13983a4344a91d3fa0888f4c62d9c9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x135b8",
+      "name": "MID_DISP_SetSupFrontPanelLayerON",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x135b8.c",
+      "sha256": "a8c7a12297fb162fa97b872cd37da51fe1acb2b72db81e40bac1ac489181e95d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x135ec",
+      "name": "MID_DISP_SetSupFrontPanelLayerOFF",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x135ec.c",
+      "sha256": "81d75b652dbb1b2d6391763b5c5188443054ac8d7b0d5f8aedd8f4e856a9c9ec",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13620",
+      "name": "MID_DISP_Set_HomeUIEnable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13620.c",
+      "sha256": "063f8eea59e0d3a85a8ce462f11ce87cca4d709466e90eb3200e6c85890cb1c4",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13654",
+      "name": "MID_DISP_Set_DisplayModeBgc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13654.c",
+      "sha256": "616e0e95e35d891f7662d0db1844a152b0e9a16c6cecaae1e4b457730736d519",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1368c",
+      "name": "MID_DISP_Set_DisplayMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1368c.c",
+      "sha256": "6c6971d5033b80be3ad28ae8ebb09e8cdbd922e75654d7c274d8d4e46ad82057",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x136c0",
+      "name": "MID_DISP_Get_DisplayModeBgc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x136c0.c",
+      "sha256": "dff40cf68c3b4c1534585a0af347c417192b3eaaaf591d8f9adab25222679801",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13714",
+      "name": "MID_DISP_Get_DisplayMode",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13714.c",
+      "sha256": "06ddc976fef20a38c5509c3c6eefa4706ea6db7498e41f9b595a8d1da63554a6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13750",
+      "name": "MID_DISP_Set_DispOutputRatio",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13750.c",
+      "sha256": "6b2cf4e0028009a6a87816e811bd118affdb6c9348626464c5b69ca225f322f1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1379c",
+      "name": "MID_DISP_Get_DispOutputRatio",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1379c.c",
+      "sha256": "df0a42e60329d0cd1dd37aab4dcbd119bc1af5fd7a0f13675a92a41c3af3e625",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x137dc",
+      "name": "MID_DISP_Set_ClosedCaptionEnable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x137dc.c",
+      "sha256": "8cd014652c52d0a14ad6d8bd4f5ece9c9bbeb4410028182609bf3c2f85372a50",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13810",
+      "name": "MID_DISP_Get_ClosedCaptionEnable",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13810.c",
+      "sha256": "4f004c258f58be973ea9646b2470ccb1a5a1b74c607e30c72cce9e63f949f6f3",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1384c",
+      "name": "MID_DISP_Set_CVBS_DAC_Switch",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1384c.c",
+      "sha256": "43f802f9c14bb17783bee8aed1fde8f747877ad896522f7b4ed6ef32ae0b54d9",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1386a",
+      "name": "MID_DISP_Set_System_NP_Format",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1386a.c",
+      "sha256": "54c7cea95bf470288ce71ddb3f179a032d7ff6702da973234eeda48bddd188f0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13888",
+      "name": "MID_DISP_Panel_Tool_READ",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13888.c",
+      "sha256": "4b4c10a591ea17ce2d39b0b63825a794015ab8a73ecce73e493c5781ad11812b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13998",
+      "name": "MID_DISP_Panel_Tool_WRITE",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13998.c",
+      "sha256": "1d38b97093ffe529c0422b4fcfc020e58b69dca754dbffcedd5c4911e5db8a95",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13a94",
+      "name": "MID_DISP_PQ_Tool_READ",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13a94.c",
+      "sha256": "f31bb76c829d0c21fd05b98707d371c9fcb56fce673b559ad66908790e73f435",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13ba8",
+      "name": "MID_DISP_PQ_Tool_WRITE",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13ba8.c",
+      "sha256": "5d4785f09b5cebd277c3179b76c8dd6f2e542e223298a03613692fc7e2a81912",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13ca0",
+      "name": "MID_DISP_SDBG_CMD_READ",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13ca0.c",
+      "sha256": "70d4abb0445cf1eef677654686af11251d969c63803f2e3f41f9bc8013578954",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13cd0",
+      "name": "MID_DISP_SDBG_CMD_WRITE",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13cd0.c",
+      "sha256": "7796b81368be3e482f1e2617133b9cb8eb93642ea4f27bf6c6bcece334b16722",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13cd4",
+      "name": "MID_DISP_SetSharpness",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13cd4.c",
+      "sha256": "fb021c588ca5331d68d86b8563f8e87753c71e7f79f3ba0f32c78e21be6d8a41",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13d24",
+      "name": "MID_DISP_Set_Osd_Crop",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13d24.c",
+      "sha256": "ea37fd03ba43f67e11fb84c058d9a231d612625a14f00d29377d96c2e933b52b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13dac",
+      "name": "MID_DISP_Get_Osd_Crop",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13dac.c",
+      "sha256": "7146d4f512ad145fa9e1cf38c7e76bc20325603ba6872f01bb951741a3e087fc",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13e58",
+      "name": "MID_DISP_SetSpreadSpectrum",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13e58.c",
+      "sha256": "400f1191cc1c095e9dbcb64f6e51567f15a0aef0bbf3ad860e3d64b6e47f2046",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13eb4",
+      "name": "MID_DISP_SetColortemp",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13eb4.c",
+      "sha256": "283b768813f054286a78f4499736cf7398d86e0ed6ea72077409720fbf276b55",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13f18",
+      "name": "MID_DISP_Set_OSD_Window_Scaling",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13f18.c",
+      "sha256": "27c4c0d0315c083e80049185c172091635d98f555afccaa6c17626a9766a81f5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x13fbc",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x13fbc.c",
+      "sha256": "fd632d6c45f35b09ff2b10af37937973289d2da6f315fc0c04fcdd2d7dd0a143",
+      "status": "written"
+    }
+  ]
+}

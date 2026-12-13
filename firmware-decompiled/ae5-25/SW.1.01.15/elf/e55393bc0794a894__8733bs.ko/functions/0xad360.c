@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 rtw_halmac_get_tx_desc_size、printk 的调用。
+// 名称：rtl8733b_get_tx_desc_size
+// 地址：0xad360
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtl8733b_get_tx_desc_size(int param_1)
+
+{
+  int iVar1;
+  undefined4 local_14 [2];
+
+  local_14[0] = 0x30;
+  iVar1 = rtw_halmac_get_tx_desc_size(*(undefined4 *)(param_1 + 0x14),local_14);
+  if (iVar1 != 0) {
+    if (2 < rtw_drv_log_level) {
+      printk("%s%sRTW: WARN %s(%s): Fail to get TX Descriptor size!!(err=%d)\n",&_LC2,&_LC2,
+             "rtl8733b_get_tx_desc_size",*(undefined4 *)(param_1 + 0x463c),iVar1);
+    }
+    local_14[0] = 0x30;
+  }
+  return local_14[0];
+}

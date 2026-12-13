@@ -1,0 +1,42 @@
+// 功能：功能未能确认；可见对 _S_key、AlibabaCloud::OSS::caseInsensitiveLess::operator 的调用。
+// 名称：_M_lower_bound
+// 地址：0x19a536
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Rb_tree<std::__cxx11::string, std::pair<std::__cxx11::string const, std::__cxx11::string >,
+   std::_Select1st<std::pair<std::__cxx11::string const, std::__cxx11::string > >,
+   AlibabaCloud::OSS::caseInsensitiveLess, std::allocator<std::pair<std::__cxx11::string const,
+   std::__cxx11::string > > >::_M_lower_bound(std::_Rb_tree_node<std::pair<std::__cxx11::string
+   const, std::__cxx11::string > >*, std::_Rb_tree_node_base*, std::__cxx11::string const&) */
+
+undefined4
+std::
+_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,AlibabaCloud::OSS::caseInsensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+::_M_lower_bound(_Rb_tree_node *param_1,_Rb_tree_node_base *param_2,string *param_3)
+
+{
+  char cVar1;
+  string *psVar2;
+  _Rb_tree_node_base *local_24;
+  _Rb_tree_node *local_20;
+  undefined4 local_14 [2];
+
+  local_24 = (_Rb_tree_node_base *)param_3;
+  local_20 = (_Rb_tree_node *)param_2;
+  while (local_20 != (_Rb_tree_node *)0x0) {
+    psVar2 = (string *)_S_key(local_20);
+    cVar1 = AlibabaCloud::OSS::caseInsensitiveLess::operator()((string *)param_1,psVar2);
+    if (cVar1 == '\x01') {
+      local_20 = (_Rb_tree_node *)_S_right((_Rb_tree_node_base *)local_20);
+    }
+    else {
+      local_24 = (_Rb_tree_node_base *)local_20;
+      local_20 = (_Rb_tree_node *)_S_left((_Rb_tree_node_base *)local_20);
+    }
+  }
+  _Rb_tree_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::_Rb_tree_iterator
+            ((_Rb_tree_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>> *)
+             local_14,local_24);
+  return local_14[0];
+}

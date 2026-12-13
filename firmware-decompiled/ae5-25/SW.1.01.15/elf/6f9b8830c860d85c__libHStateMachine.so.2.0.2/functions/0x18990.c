@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 HierarchicalStateMachine::LogRec::LogRec 的调用。
+// 名称：LogRec
+// 地址：0x18990
+// 组件：libHStateMachine.so.2.0.2
+// 反编译器：Ghidra 12.2
+
+void __thiscall HierarchicalStateMachine::LogRec::LogRec(LogRec *this)
+
+{
+  LogRec(this);
+  return;
+}

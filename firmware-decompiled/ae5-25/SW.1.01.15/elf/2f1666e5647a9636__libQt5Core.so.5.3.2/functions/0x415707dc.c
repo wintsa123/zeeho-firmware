@@ -1,0 +1,39 @@
+// 功能：功能未能确认；可见对 QMapDataBase::createNode 的调用。
+// 名称：FUN_415707dc
+// 地址：0x415707dc
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+uint FUN_415707dc(uint *param_1,QMapDataBase *param_2)
+
+{
+  uint uVar1;
+  uint *puVar2;
+  uint uVar3;
+
+  uVar1 = QMapDataBase::createNode(param_2,0x14,4,(QMapNodeBase *)0x0,false);
+  *(uint *)(uVar1 + 0xc) = param_1[3];
+  FUN_414d5462();
+  *(uint *)(uVar1 + 0x10) = param_1[4];
+  FUN_414d5462();
+  FUN_4156ad68(uVar1,*param_1 & 1);
+  if (param_1[1] == 0) {
+    *(undefined4 *)(uVar1 + 4) = 0;
+  }
+  else {
+    puVar2 = (uint *)FUN_415707dc(param_1[1],param_2);
+    uVar3 = *puVar2;
+    *(uint **)(uVar1 + 4) = puVar2;
+    *puVar2 = uVar3 & 3 | uVar1;
+  }
+  if (param_1[2] == 0) {
+    *(undefined4 *)(uVar1 + 8) = 0;
+  }
+  else {
+    puVar2 = (uint *)FUN_415707dc(param_1[2],param_2);
+    uVar3 = *puVar2;
+    *(uint **)(uVar1 + 8) = puVar2;
+    *puVar2 = uVar3 & 3 | uVar1;
+  }
+  return uVar1;
+}

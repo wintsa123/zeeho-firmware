@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：pubsync
+// 地址：0x28ab48
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::streambuf::pubsync() */
+
+undefined4 __thiscall std::streambuf::pubsync(streambuf *this)
+
+{
+  undefined4 uVar1;
+
+  if (*(code **)(*(int *)this + 0x18) == sync) {
+    return 0;
+  }
+                    /* WARNING: Could not recover jumptable at 0x0028ab5c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar1 = (**(code **)(*(int *)this + 0x18))();
+  return uVar1;
+}

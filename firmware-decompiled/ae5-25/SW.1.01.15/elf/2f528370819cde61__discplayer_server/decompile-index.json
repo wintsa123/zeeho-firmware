@@ -1,0 +1,983 @@
+{
+  "target_sha256": "2f528370819cde61fd798961ae017a2ac88b4dd9bd3bba0a4072f14546922ed4",
+  "input_sha256": "2f528370819cde61fd798961ae017a2ac88b4dd9bd3bba0a4072f14546922ed4",
+  "component": "discplayer_server",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 97,
+    "external": 63,
+    "entries": 160,
+    "functions": 97,
+    "unconfirmed": 10,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "9379798d02c2dd0e068409ae5959082a9636789749fd64332f03cdbd9248e64a",
+  "functions": [
+    {
+      "address": "0x1227c",
+      "name": "_DT_INIT",
+      "block": ".init",
+      "mode": "ARM",
+      "relative_path": "functions/0x1227c.c",
+      "sha256": "4b32aab6e0fe3f6e8573d596c5b9837c8fd54c3b4819658779bfffbda8ccaaa4",
+      "status": "written"
+    },
+    {
+      "address": "0x1229c",
+      "name": "incStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::incStrong",
+      "relative_path": "functions/0x1229c.c",
+      "sha256": "919980374dfde44b0054918b8219566544ce517a13206591263ec7595678749e",
+      "status": "written"
+    },
+    {
+      "address": "0x122a8",
+      "name": "IDiscPlayer",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::spdiscplayer::IDiscPlayer::IDiscPlayer",
+      "relative_path": "functions/0x122a8.c",
+      "sha256": "0845b85df20ec1c9d1e5c8ee989635081de86ea03cc7b8f7cee4c990fdf2de05",
+      "status": "written"
+    },
+    {
+      "address": "0x122b4",
+      "name": "self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::IPCThreadState::self",
+      "relative_path": "functions/0x122b4.c",
+      "sha256": "1b054b9e4f49fe3c1d4536b70362c4f6980cd2bc6a6e2436085685d8e323cc64",
+      "status": "written"
+    },
+    {
+      "address": "0x122c0",
+      "name": "abort",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::abort",
+      "relative_path": "functions/0x122c0.c",
+      "sha256": "524c1b4743dcd83e5dc5fed1fbbdda109f70711e35f67933bbb79c283f74be3b",
+      "status": "written"
+    },
+    {
+      "address": "0x122cc",
+      "name": "strzcmp16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::strzcmp16",
+      "relative_path": "functions/0x122cc.c",
+      "sha256": "2aceefbbe40bc6981dbed0bd820d6e0b589f1b4fc26a51b0c315a59c6f269e8b",
+      "status": "written"
+    },
+    {
+      "address": "0x122d8",
+      "name": "onFirstRef",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::onFirstRef",
+      "relative_path": "functions/0x122d8.c",
+      "sha256": "0b42289848e69953621662f52d42d7c427de21b93282cfd1bee193f42f7ea694",
+      "status": "written"
+    },
+    {
+      "address": "0x122e4",
+      "name": "joinThreadPool",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::IPCThreadState::joinThreadPool",
+      "relative_path": "functions/0x122e4.c",
+      "sha256": "bf4977f698b11bc8862b56bb349c52bde7faa23615e7d74c1096aea2b26c0cd3",
+      "status": "written"
+    },
+    {
+      "address": "0x122f0",
+      "name": "__libc_start_main",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__libc_start_main",
+      "relative_path": "functions/0x122f0.c",
+      "sha256": "e4d6492b27c5ee55382efbdecf29e7002b0a980cd3cfb0a0cbd842203718168e",
+      "status": "written"
+    },
+    {
+      "address": "0x122fc",
+      "name": "IPC_ServerIsReady",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::IPC_ServerIsReady",
+      "relative_path": "functions/0x122fc.c",
+      "sha256": "b2f5ec6472da2f974dc2cf84b3de0a997bea489e1c3696e176cae91eac1e7447",
+      "status": "written"
+    },
+    {
+      "address": "0x12308",
+      "name": "queryLocalInterface",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::IBinder::queryLocalInterface",
+      "relative_path": "functions/0x12308.c",
+      "sha256": "e85070e54d06580d14e133bde50770ad2cd1bebeb8fbfa70c77cb611886e4c76",
+      "status": "written"
+    },
+    {
+      "address": "0x12320",
+      "name": "pclose",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pclose",
+      "relative_path": "functions/0x12320.c",
+      "sha256": "1888b067279e786fd04f3f185d1336e39dc477e6df6c33bead8f2a73bfd1db59",
+      "status": "written"
+    },
+    {
+      "address": "0x1232c",
+      "name": "localBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::localBinder",
+      "relative_path": "functions/0x1232c.c",
+      "sha256": "813c271aa65da0dd98749884cc970cd1599220ffecfb6fee76b8cf34f06ffb8a",
+      "status": "written"
+    },
+    {
+      "address": "0x12338",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x12338.c",
+      "sha256": "0091c97ae9afe34af4522e60cd5cc2d7a28f522a398f21b65b032016a020e98c",
+      "status": "written"
+    },
+    {
+      "address": "0x12344",
+      "name": "IPC_RegFunc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::IPC_RegFunc",
+      "relative_path": "functions/0x12344.c",
+      "sha256": "f1e9f9d972662320bd964644aada7e387f03c7c940b0c8db3e6ead363306337c",
+      "status": "written"
+    },
+    {
+      "address": "0x12350",
+      "name": "findObject",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::findObject",
+      "relative_path": "functions/0x12350.c",
+      "sha256": "be1bf18c39c9872eae066afa57a229b4e856075e8db6bce0c75979bf1ab4134f",
+      "status": "written"
+    },
+    {
+      "address": "0x1235c",
+      "name": "perror",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::perror",
+      "relative_path": "functions/0x1235c.c",
+      "sha256": "36410577f199674e98104343247b3bad30009ba89a111077422be222eaeea50c",
+      "status": "written"
+    },
+    {
+      "address": "0x12368",
+      "name": "defaultServiceManager",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::defaultServiceManager",
+      "relative_path": "functions/0x12368.c",
+      "sha256": "b430b031e6662fd3b0a2dc990d172289033b8f7b30b4499275854b1705a15f83",
+      "status": "written"
+    },
+    {
+      "address": "0x12374",
+      "name": "detachObject",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::detachObject",
+      "relative_path": "functions/0x12374.c",
+      "sha256": "27503779e83b32f50186ab13caea1a22275401b8b2ef1aca5b40193eb3cd26ee",
+      "status": "written"
+    },
+    {
+      "address": "0x12380",
+      "name": "remoteBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::IBinder::remoteBinder",
+      "relative_path": "functions/0x12380.c",
+      "sha256": "421b8c54150ce58fd4fde4dca393dff817f130046fd6e1eee5aab7ff4402dd1a",
+      "status": "written"
+    },
+    {
+      "address": "0x1238c",
+      "name": "unlinkToDeath",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::unlinkToDeath",
+      "relative_path": "functions/0x1238c.c",
+      "sha256": "45323af25f65eccfba91a4c4738ed2aeb0a0c98a2f3fe3084191a1c91d4821f2",
+      "status": "written"
+    },
+    {
+      "address": "0x12398",
+      "name": "pingBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::pingBinder",
+      "relative_path": "functions/0x12398.c",
+      "sha256": "ff1e49d848ea6762b0ac1280722fffcdc77677e54b06da9745833f86fc56bbc0",
+      "status": "written"
+    },
+    {
+      "address": "0x123a4",
+      "name": "__cxa_pure_virtual",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__cxa_pure_virtual",
+      "relative_path": "functions/0x123a4.c",
+      "sha256": "69b3de90f1f7e60c5dc185afc698e0c26ba23d735c8ede78cc0a12e77fee8880",
+      "status": "written"
+    },
+    {
+      "address": "0x123b0",
+      "name": "usleep",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::usleep",
+      "relative_path": "functions/0x123b0.c",
+      "sha256": "bf452137afe87464532393fd12ff417eeec13ad2e572d01fecad322a3685b216",
+      "status": "written"
+    },
+    {
+      "address": "0x123bc",
+      "name": "onLastStrongRef",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::onLastStrongRef",
+      "relative_path": "functions/0x123bc.c",
+      "sha256": "11347a02bd0f25c0aaca1c844247e1d08fd34c91fd04384ea3578a31c8730e5c",
+      "status": "written"
+    },
+    {
+      "address": "0x123c8",
+      "name": "BBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::BBinder",
+      "relative_path": "functions/0x123c8.c",
+      "sha256": "7022630ac61f297ab23d63ee3064685b9e3facaf4f551abe2bb8aed0fa535a9c",
+      "status": "written"
+    },
+    {
+      "address": "0x123d4",
+      "name": "__android_log_print",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__android_log_print",
+      "relative_path": "functions/0x123d4.c",
+      "sha256": "72115bf692e3de5256ecdba02965788af3ff2efe07a615c3e9c7dd210ee41496",
+      "status": "written"
+    },
+    {
+      "address": "0x123e0",
+      "name": "startThreadPool",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::ProcessState::startThreadPool",
+      "relative_path": "functions/0x123e0.c",
+      "sha256": "dc634b5eda593c841a484e65ee53b332cf47845d1bed16e29dbd98a27d95c163",
+      "status": "written"
+    },
+    {
+      "address": "0x123ec",
+      "name": "__gxx_personality_v0",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::__gxx_personality_v0",
+      "relative_path": "functions/0x123ec.c",
+      "sha256": "934fe0f5732d81b765d31ad75f4bf242a92598b08c90f9d33f547aabc5d8e48b",
+      "status": "written"
+    },
+    {
+      "address": "0x123f8",
+      "name": "~String16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String16::~String16",
+      "relative_path": "functions/0x123f8.c",
+      "sha256": "b6d96d0c617f87ad0e1c1decb420b5875b4b9eba1df5a9bd4b8792838529fb86",
+      "status": "written"
+    },
+    {
+      "address": "0x12404",
+      "name": "~IDiscPlayer",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::spdiscplayer::IDiscPlayer::~IDiscPlayer",
+      "relative_path": "functions/0x12404.c",
+      "sha256": "a2110a2471e5e039f4f857e77f5cc559d34a74191e7cbd0bd57056dc5f2992b9",
+      "status": "written"
+    },
+    {
+      "address": "0x12410",
+      "name": "transact",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::transact",
+      "relative_path": "functions/0x12410.c",
+      "sha256": "70e06e917b1005cf6e8483cdc75406961a84f48818e22994111f48fd08df4983",
+      "status": "written"
+    },
+    {
+      "address": "0x1241c",
+      "name": "getODDdrv_fd",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::getODDdrv_fd",
+      "relative_path": "functions/0x1241c.c",
+      "sha256": "c70494b3f295000f42b42baf85d9a4f164f19e95b3c955bbc6e9603fed125fa6",
+      "status": "written"
+    },
+    {
+      "address": "0x12428",
+      "name": "IPC_Init",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::IPC_Init",
+      "relative_path": "functions/0x12428.c",
+      "sha256": "62467265bb120c4550f7e7b4bcfc21230373bb2077e1d077549ac91fc8efa324",
+      "status": "written"
+    },
+    {
+      "address": "0x12434",
+      "name": "pthread_create",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::pthread_create",
+      "relative_path": "functions/0x12434.c",
+      "sha256": "fadbaee4eb4536ad9bc4f6b4ce686424e60a977ecc05e406467e141757b69a82",
+      "status": "written"
+    },
+    {
+      "address": "0x12440",
+      "name": "linkToDeath",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::linkToDeath",
+      "relative_path": "functions/0x12440.c",
+      "sha256": "6b81e270786425a9430c354529dc63a430efe7e865a4f2beb153b332f90c53e6",
+      "status": "written"
+    },
+    {
+      "address": "0x1244c",
+      "name": "decStrong",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::decStrong",
+      "relative_path": "functions/0x1244c.c",
+      "sha256": "72f81efc2d5439ccccd090a8bd00d3c32379b86db0e67ec3b7c704d601a0567b",
+      "status": "written"
+    },
+    {
+      "address": "0x12458",
+      "name": "String16",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::String16::String16",
+      "relative_path": "functions/0x12458.c",
+      "sha256": "8947272b6f8d7384f53c314af7aca00b78c7c808ceda21d7b7aadcb40cf4484c",
+      "status": "written"
+    },
+    {
+      "address": "0x12464",
+      "name": "fgetc",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fgetc",
+      "relative_path": "functions/0x12464.c",
+      "sha256": "2a7891fd23603c9c589213a1c6271736976ff20a3a1d98f88b6c4d2ae868d87e",
+      "status": "written"
+    },
+    {
+      "address": "0x12470",
+      "name": "attachObject",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::attachObject",
+      "relative_path": "functions/0x12470.c",
+      "sha256": "8b22d153863039153205c866b393b64e4268c6e1684a6cf079cde47d22e0e394",
+      "status": "written"
+    },
+    {
+      "address": "0x12494",
+      "name": "getInterfaceDescriptor",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::getInterfaceDescriptor",
+      "relative_path": "functions/0x12494.c",
+      "sha256": "7c07ab20109fb6b78ff8a817114b54b3a83d1dcda4ee785177e80ff1b6054d84",
+      "status": "written"
+    },
+    {
+      "address": "0x124a0",
+      "name": "localBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::IBinder::localBinder",
+      "relative_path": "functions/0x124a0.c",
+      "sha256": "f2afbd9c024a9c7da021c44d7c44d18386193516aa524d3af82196c8503037b5",
+      "status": "written"
+    },
+    {
+      "address": "0x124ac",
+      "name": "RefBase",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::RefBase",
+      "relative_path": "functions/0x124ac.c",
+      "sha256": "216fd65259012bbf8b0e76def9e800bae577dfb6261c5902d6041095db36cde8",
+      "status": "written"
+    },
+    {
+      "address": "0x124b8",
+      "name": "~BBinder",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::~BBinder",
+      "relative_path": "functions/0x124b8.c",
+      "sha256": "5c3ebf70b1eef4bbfa68dba488ff8286bd6ab24892fda31db368e8f4b60b454c",
+      "status": "written"
+    },
+    {
+      "address": "0x124c4",
+      "name": "popen",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::popen",
+      "relative_path": "functions/0x124c4.c",
+      "sha256": "55d320035be15c3884f24150ff03e82ce0c9e9539146b983c3c20dff04db9298",
+      "status": "written"
+    },
+    {
+      "address": "0x124d0",
+      "name": "isBinderAlive",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::isBinderAlive",
+      "relative_path": "functions/0x124d0.c",
+      "sha256": "75ad83dff2f90b27543d402e622db0fd1b7ee378c96c610f979d2f5886b0e182",
+      "status": "written"
+    },
+    {
+      "address": "0x124dc",
+      "name": "getpid",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::getpid",
+      "relative_path": "functions/0x124dc.c",
+      "sha256": "49ba33fe88bc46e76a2e2fcfafc990080785c2f9826410bf0ccd3e4b3e1015ea",
+      "status": "written"
+    },
+    {
+      "address": "0x124e8",
+      "name": "dump",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::dump",
+      "relative_path": "functions/0x124e8.c",
+      "sha256": "6ac2b4b344a049a207ea57b75455aa207b2d815ebf0a16178674f8439024e2f5",
+      "status": "written"
+    },
+    {
+      "address": "0x124f4",
+      "name": "checkSubclass",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::IBinder::checkSubclass",
+      "relative_path": "functions/0x124f4.c",
+      "sha256": "9c9574b0414f185a836c05fce582abf487de7e6dcf4f819989133af21747b728",
+      "status": "written"
+    },
+    {
+      "address": "0x12500",
+      "name": "onLastWeakRef",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::onLastWeakRef",
+      "relative_path": "functions/0x12500.c",
+      "sha256": "2f38ec59309de98930ade04e3e217ec9b5b128ce5d004d0dd7ca0a8a3176751c",
+      "status": "written"
+    },
+    {
+      "address": "0x1250c",
+      "name": "self",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::ProcessState::self",
+      "relative_path": "functions/0x1250c.c",
+      "sha256": "97a9851c6ba59774b3a90e78fe5ee9923d6fd5822e6f9edb48d0987c0c5cb4e3",
+      "status": "written"
+    },
+    {
+      "address": "0x12518",
+      "name": "onTransact",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "libbinder.so::android::BBinder::onTransact",
+      "relative_path": "functions/0x12518.c",
+      "sha256": "f54908493eb2f62b9722072d8d3d3456d30fdcab8590d8f9fa202280fbdafa42",
+      "status": "written"
+    },
+    {
+      "address": "0x12524",
+      "name": "getInterfaceDescriptor",
+      "block": ".plt",
+      "mode": "Thumb",
+      "qualified_name": "<EXTERNAL>::spdiscplayer::IDiscPlayer::getInterfaceDescriptor",
+      "relative_path": "functions/0x12524.c",
+      "sha256": "344423a5dbb5c07bc1393b5d0cd8a6c43f5c2ab1d122a0d98e3cfd1e05865a20",
+      "status": "written"
+    },
+    {
+      "address": "0x12528",
+      "name": "getInterfaceDescriptor",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::spdiscplayer::IDiscPlayer::getInterfaceDescriptor",
+      "relative_path": "functions/0x12528.c",
+      "sha256": "7bac216cbf2e6f23cec7deafa8e9bfb2c7da61d15658f656f822c1925b328cfc",
+      "status": "written"
+    },
+    {
+      "address": "0x12534",
+      "name": "onIncStrongAttempted",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::android::RefBase::onIncStrongAttempted",
+      "relative_path": "functions/0x12534.c",
+      "sha256": "472dbaffb74939f4f02ca3be685bd5f5393d1c58a29de79c9c03b2ae451e60e3",
+      "status": "written"
+    },
+    {
+      "address": "0x12540",
+      "name": "operator.delete",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.delete",
+      "relative_path": "functions/0x12540.c",
+      "sha256": "b3af2c0e9a039b089140b62ee895e4f5154cdcfe71839cb05b533ab5090a1d7a",
+      "status": "written"
+    },
+    {
+      "address": "0x1254c",
+      "name": "operator.new",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::operator.new",
+      "relative_path": "functions/0x1254c.c",
+      "sha256": "b4f772a83fa9f8af2c8f9038edd402f79340e400b483f7a2a82d95d99c25d7d9",
+      "status": "written"
+    },
+    {
+      "address": "0x12558",
+      "name": "CleanUpDiStructure",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::spdiscplayer::DiscPlayer::CleanUpDiStructure",
+      "relative_path": "functions/0x12558.c",
+      "sha256": "931f3add131ab6b1d59affc4b4951a71c2ba55fa2e2d8b58043a0ce9ad50a13f",
+      "status": "written"
+    },
+    {
+      "address": "0x12564",
+      "name": "fputs",
+      "block": ".plt",
+      "mode": "ARM",
+      "qualified_name": "<EXTERNAL>::fputs",
+      "relative_path": "functions/0x12564.c",
+      "sha256": "e7139b1dc2cd21b6fbdd5d6df8314f99cde1f1bcb7f2d949a30a7d8e84fd00ff",
+      "status": "written"
+    },
+    {
+      "address": "0x12570",
+      "name": "FUN_00012570",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12570.c",
+      "sha256": "7470f61b1bd4201ee86405a4a947b3d77d25ecf844744c730f84906df803d3aa",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1276c",
+      "name": "entry",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1276c.c",
+      "sha256": "c2ce895c4e64d4892548f1ea8225025e96524d23a0199a7117abf93c3e8aa284",
+      "status": "written"
+    },
+    {
+      "address": "0x1279c",
+      "name": "FUN_0001279c",
+      "block": ".text",
+      "mode": "ARM",
+      "relative_path": "functions/0x1279c.c",
+      "sha256": "636fe8325d897825732bace98a7da92cb8dc3053a2d1f6ef71fc46726d4ad481",
+      "status": "written"
+    },
+    {
+      "address": "0x127c0",
+      "name": "FUN_000127c0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x127c0.c",
+      "sha256": "5e79ada52b5df6c20f7b64f78d800f13f1b93fd476b63a28eed89018394995df",
+      "status": "written"
+    },
+    {
+      "address": "0x127e4",
+      "name": "FUN_000127e4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x127e4.c",
+      "sha256": "257f4072fce8084a76d17af47352f5f8a6af007bdedcbc9454676505e226a144",
+      "status": "written"
+    },
+    {
+      "address": "0x12810",
+      "name": "_FINI_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12810.c",
+      "sha256": "f45d94bc0bb716300a9a2bc8c450239068a8afa1e2b4ba787ed0eab20a14df30",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12828",
+      "name": "_INIT_0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12828.c",
+      "sha256": "9c704da31f1f4ccb03767b449df2b11236107e861c5d745ddc5d304f263bb7c1",
+      "status": "written"
+    },
+    {
+      "address": "0x1282c",
+      "name": "onAsBinder",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::onAsBinder",
+      "relative_path": "functions/0x1282c.c",
+      "sha256": "c91ade9bfc26bdc44b5e97d6d96f1a1339da8d49712cdd166c8a5db0dd032540",
+      "status": "written"
+    },
+    {
+      "address": "0x12830",
+      "name": "FUN_00012830",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12830.c",
+      "sha256": "03f75edd5564de0b408b808151ade61444e4af86ef4429672619313f444c17a1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1283a",
+      "name": "getInterfaceDescriptor",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::getInterfaceDescriptor",
+      "relative_path": "functions/0x1283a.c",
+      "sha256": "9ac3d84e982040aab9da04fd76a0012fd01c203dc0d935f6b644b915e1ec243a",
+      "status": "written"
+    },
+    {
+      "address": "0x1283e",
+      "name": "getInterfaceDescriptor",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::getInterfaceDescriptor",
+      "relative_path": "functions/0x1283e.c",
+      "sha256": "07a9119c2f4b2ba7bcff4c3dac54ff0e2a9584060497f7eabccd170668368fee",
+      "status": "written"
+    },
+    {
+      "address": "0x12844",
+      "name": "queryLocalInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::queryLocalInterface",
+      "relative_path": "functions/0x12844.c",
+      "sha256": "3841fb6d10a051f280a2f243f40834b1151156203eea2217cedd4d4ab1450ba2",
+      "status": "written"
+    },
+    {
+      "address": "0x1289c",
+      "name": "queryLocalInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::queryLocalInterface",
+      "relative_path": "functions/0x1289c.c",
+      "sha256": "07991bccaba6697546f3accab4a1e110a235b8e251e8736d05675be21e20e9f3",
+      "status": "written"
+    },
+    {
+      "address": "0x128a4",
+      "name": "FUN_000128a4",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x128a4.c",
+      "sha256": "e4d96418d9abfc1786a95eddc39c3a2a12828e1517c5e80e394e8416452f12f5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x128e0",
+      "name": "FUN_000128e0",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x128e0.c",
+      "sha256": "7db707802147cf6fc4650081b1e49e57ec7aad979442498c6422495decc0bb13",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x129a8",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface",
+      "relative_path": "functions/0x129a8.c",
+      "sha256": "b3cd0d7f6225633251d600592288d8be678fbb86ef30bc804dbb128dfd25de8e",
+      "status": "written"
+    },
+    {
+      "address": "0x129b0",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface",
+      "relative_path": "functions/0x129b0.c",
+      "sha256": "980c55cb4d39e3a48539f0207405da862d240774302754e8ab5e6f7ad1d30590",
+      "status": "written"
+    },
+    {
+      "address": "0x129b8",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface",
+      "relative_path": "functions/0x129b8.c",
+      "sha256": "7107cf631a54d9202be4035e5bb86f1ae1dcd961e6dbdf44ef6b4d82eeeed7dd",
+      "status": "written"
+    },
+    {
+      "address": "0x129c8",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface",
+      "relative_path": "functions/0x129c8.c",
+      "sha256": "e514a5ad7944cf7381e092300784b2935676511f253b1c7b00c6c8d6be8a9e0a",
+      "status": "written"
+    },
+    {
+      "address": "0x129ce",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface",
+      "relative_path": "functions/0x129ce.c",
+      "sha256": "17cca9a610a973e31e1e751cb93201ceaaa03d718e70c0b54232249f06f17b62",
+      "status": "written"
+    },
+    {
+      "address": "0x129e2",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface",
+      "relative_path": "functions/0x129e2.c",
+      "sha256": "f3bb817e249d189a2fa67be4d2239271a87f527244958262e7d655b2caa205cc",
+      "status": "written"
+    },
+    {
+      "address": "0x129f2",
+      "name": "~BnInterface",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface",
+      "relative_path": "functions/0x129f2.c",
+      "sha256": "7d14a620febeba4121d0e387d6c1bdacfb0b30b75f8142c5643127cbe83726b7",
+      "status": "written"
+    },
+    {
+      "address": "0x129f8",
+      "name": "FUN_000129f8",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x129f8.c",
+      "sha256": "2d57aec9a24337fb89be2efb93661300ed042781e8a68569de1a73ba4b53b23b",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12a18",
+      "name": "FUN_00012a18",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12a18.c",
+      "sha256": "234242401abf9a09480256372df45d5f29cf2dd8517401b177297015d06656db",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12aac",
+      "name": "~BnDiscPlayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spdiscplayer::BnDiscPlayer::~BnDiscPlayer",
+      "relative_path": "functions/0x12aac.c",
+      "sha256": "48759595e0ab68923afd5095abc2d79f329581a28b180a8ab6b4d1bf2d026ba5",
+      "status": "written"
+    },
+    {
+      "address": "0x12ab4",
+      "name": "~BnDiscPlayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spdiscplayer::BnDiscPlayer::~BnDiscPlayer",
+      "relative_path": "functions/0x12ab4.c",
+      "sha256": "1c135ff1b1962de5b5a58270bfd0989a68ed9cfd2a7816ef9bae01f5e5db34ef",
+      "status": "written"
+    },
+    {
+      "address": "0x12abc",
+      "name": "~BnDiscPlayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spdiscplayer::BnDiscPlayer::~BnDiscPlayer",
+      "relative_path": "functions/0x12abc.c",
+      "sha256": "5d0659944a37cd78a96b28635909803944feb7082962966c714ddf9ffe24659b",
+      "status": "written"
+    },
+    {
+      "address": "0x12acc",
+      "name": "~BnDiscPlayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spdiscplayer::BnDiscPlayer::~BnDiscPlayer",
+      "relative_path": "functions/0x12acc.c",
+      "sha256": "38c7881e748173531547f9f291a2fa4c358897f8f419da72cbbe56b4ee1d7000",
+      "status": "written"
+    },
+    {
+      "address": "0x12ad2",
+      "name": "~BnDiscPlayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spdiscplayer::BnDiscPlayer::~BnDiscPlayer",
+      "relative_path": "functions/0x12ad2.c",
+      "sha256": "a60537eabc5c3e5cab3a85d1fe62b873c38809e2d422c24d931d79ec6962b38b",
+      "status": "written"
+    },
+    {
+      "address": "0x12ae6",
+      "name": "~BnDiscPlayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spdiscplayer::BnDiscPlayer::~BnDiscPlayer",
+      "relative_path": "functions/0x12ae6.c",
+      "sha256": "02725ac7372f092667cca2d153c3823b44fd863d75c411d34686d2a444cfb4fa",
+      "status": "written"
+    },
+    {
+      "address": "0x12af6",
+      "name": "~BnDiscPlayer",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "spdiscplayer::BnDiscPlayer::~BnDiscPlayer",
+      "relative_path": "functions/0x12af6.c",
+      "sha256": "07d7f513dc598f839dfccf043d1fb3bddfbd78ec2caadc34527bd9475fd50629",
+      "status": "written"
+    },
+    {
+      "address": "0x12afc",
+      "name": "FUN_00012afc",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12afc.c",
+      "sha256": "fd08e647b7cba0045e6e49230ba28f6287d0b8367515535bdaffee64b03d8d61",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12bb4",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IServiceManager>::~sp",
+      "relative_path": "functions/0x12bb4.c",
+      "sha256": "b3b2b1c00950aa62c33045964db57feaf77874d3f3bd40fa7717822f8d9e7d62",
+      "status": "written"
+    },
+    {
+      "address": "0x12bce",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::IBinder>::~sp",
+      "relative_path": "functions/0x12bce.c",
+      "sha256": "8fde1d0e134986077a878a4e7baf60839593da35c159294001e83d6adc6f4a2b",
+      "status": "written"
+    },
+    {
+      "address": "0x12be8",
+      "name": "~sp",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "android::sp<android::ProcessState>::~sp",
+      "relative_path": "functions/0x12be8.c",
+      "sha256": "ef33e91a25559475c652a952f923b2cf0ce62e05f6cd1ddc347ac79c07f8e701",
+      "status": "written"
+    },
+    {
+      "address": "0x12c02",
+      "name": "_M_erase",
+      "block": ".text",
+      "mode": "Thumb",
+      "qualified_name": "std::_Rb_tree<spdiscplayer::DPCallbackType,std::pair<spdiscplayer::DPCallbackType_const,int>,std::_Select1st<std::pair<spdiscplayer::DPCallbackType_const,int>>,std::less<spdiscplayer::DPCallbackType>,std::allocator<std::pair<spdiscplayer::DPCallbackType_const,int>>>::_M_erase",
+      "relative_path": "functions/0x12c02.c",
+      "sha256": "8de332c2e3d534a27442312a2bbb68b00a4b32c7ac4904578ce993e24700dd9d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12d10",
+      "name": "FUN_00012d10",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x12d10.c",
+      "sha256": "35fef6e75b7bad0e75433a4303282276bff037accaf271cbf715fddc7fdfec0d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x12d64",
+      "name": "_DT_FINI",
+      "block": ".fini",
+      "mode": "ARM",
+      "relative_path": "functions/0x12d64.c",
+      "sha256": "533d4343d94d92e4f691c161a923c3d5fd8758f14122197640e87750460e15c3",
+      "status": "written"
+    }
+  ]
+}

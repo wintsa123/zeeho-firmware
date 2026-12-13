@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 printk 的调用。
+// 名称：FUN_000b435e
+// 地址：0xb435e
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000b435e(int param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+
+  iVar2 = *(int *)(*(int *)(param_1 + 0xd3c) + 0x104);
+  if (param_3 == 0) {
+    iVar2 = (**(code **)(iVar2 + 0x210))();
+    if (iVar2 == 0) {
+      uVar1 = 0;
+    }
+    else if (rtw_drv_log_level < 2) {
+      uVar1 = 0xffffffff;
+    }
+    else {
+      printk("%s%sRTW: ERROR %s: pinmux free GPIO(%d) fail!(0x%x)\n",&_LC1,&_LC1,"_gpio_cfg",param_2
+             ,iVar2);
+      uVar1 = 0xffffffff;
+    }
+  }
+  else {
+    iVar2 = (**(code **)(iVar2 + 0x20c))();
+    if (iVar2 == 0) {
+      uVar1 = 0;
+    }
+    else if (rtw_drv_log_level < 2) {
+      uVar1 = 0xffffffff;
+    }
+    else {
+      printk("%s%sRTW: ERROR %s: pinmux set GPIO(%d) fail!(0x%x)\n",&_LC1,&_LC1,"_gpio_cfg",param_2,
+             iVar2);
+      uVar1 = 0xffffffff;
+    }
+  }
+  return uVar1;
+}

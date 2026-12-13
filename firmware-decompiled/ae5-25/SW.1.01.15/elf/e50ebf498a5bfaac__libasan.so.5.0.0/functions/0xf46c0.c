@@ -1,0 +1,97 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、getpid 的调用。
+// 名称：FUN_000f46c0
+// 地址：0xf46c0
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_000f46c0(int *param_1,code *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  __pid_t param3;
+  undefined4 uVar2;
+  int iVar3;
+  char *param0;
+  int local_70;
+  int local_6c;
+  char acStack_68 [68];
+
+  if (param_1[1] == 0) {
+    if (param_1[7] != 0) {
+LAB_000f46e2:
+      (*param_2)(param_3,"failed to read executable information",0xffffffff);
+      return 0;
+    }
+  }
+  else {
+    DataMemoryBarrier(0x1b);
+    if (param_1[7] != 0) goto LAB_000f46e2;
+    if (param_1[1] != 0) {
+      iVar3 = param_1[3];
+      DataMemoryBarrier(0x1b);
+      goto joined_r0x000f4712;
+    }
+  }
+  iVar3 = param_1[3];
+joined_r0x000f4712:
+  uVar2 = 1;
+  if (iVar3 == 0) {
+    iVar3 = 0;
+    local_70 = 0;
+    do {
+      switch(iVar3) {
+      case 1:
+        goto switchD_000f472c_caseD_1;
+      case 2:
+        param0 = "/proc/self/exe";
+        break;
+      case 3:
+        param0 = "/proc/curproc/file";
+        break;
+      case 4:
+        param3 = getpid();
+        param0 = acStack_68;
+        snprintf(param0,0x40,"/proc/%ld/object/a.out",param3);
+        break;
+      default:
+        param0 = (char *)*param_1;
+        if (param0 != (char *)0x0) break;
+        goto switchD_000f472c_caseD_1;
+      }
+      iVar1 = __asan_backtrace_open(param0,param_2,param_3,&local_6c);
+      if (-1 < iVar1) {
+        iVar3 = __asan_backtrace_initialize(param_1,param0,iVar1,param_2,param_3,&local_70);
+        if (iVar3 != 0) {
+          if (param_1[1] == 0) {
+            param_1[3] = local_70;
+            return 1;
+          }
+          DataMemoryBarrier(0x1b);
+          param_1[3] = local_70;
+          return 1;
+        }
+        goto LAB_000f4750;
+      }
+      if (local_6c == 0) goto LAB_000f4750;
+switchD_000f472c_caseD_1:
+      iVar3 = iVar3 + 1;
+    } while (iVar3 != 5);
+    if (*param_1 == 0) {
+      (*param_2)(param_3,"libbacktrace could not find executable to open",0);
+    }
+    else {
+      (*param_2)(param_3,*param_1,2);
+    }
+LAB_000f4750:
+    if (param_1[1] == 0) {
+      param_1[7] = 1;
+      uVar2 = 0;
+    }
+    else {
+      DataMemoryBarrier(0x1b);
+      uVar2 = 0;
+      param_1[7] = 1;
+    }
+  }
+  return uVar2;
+}

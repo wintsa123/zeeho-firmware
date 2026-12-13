@@ -1,0 +1,37 @@
+// 功能：allocator_traits：在指定位置构造对象。
+// 名称：construct<std::pair<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>const,Aws::Crt::JsonView>,std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>,Aws::Crt::JsonView>
+// 地址：0x3ec080
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* decltype (_S_construct({parm#1}, {parm#2}, (forward<std::__cxx11::basic_string<char,
+   std::char_traits<char>, Aws::Crt::StlAllocator<char> > >)({parm#3}),
+   (forward<Aws::Crt::JsonView>)({parm#3})))
+   std::allocator_traits<Aws::Crt::StlAllocator<std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char,
+   std::char_traits<char>, Aws::Crt::StlAllocator<char> > const, Aws::Crt::JsonView> > >
+   >::construct<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>,
+   Aws::Crt::StlAllocator<char> > const, Aws::Crt::JsonView>, std::__cxx11::basic_string<char,
+   std::char_traits<char>, Aws::Crt::StlAllocator<char> >,
+   Aws::Crt::JsonView>(Aws::Crt::StlAllocator<std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char,
+   std::char_traits<char>, Aws::Crt::StlAllocator<char> > const, Aws::Crt::JsonView> > >&,
+   std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, Aws::Crt::StlAllocator<char> >
+   const, Aws::Crt::JsonView>*, std::__cxx11::basic_string<char, std::char_traits<char>,
+   Aws::Crt::StlAllocator<char> >&&, Aws::Crt::JsonView&&) */
+
+void std::
+     allocator_traits<Aws::Crt::StlAllocator<std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>const,Aws::Crt::JsonView>>>>
+     ::
+     construct<std::pair<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>const,Aws::Crt::JsonView>,std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>,Aws::Crt::JsonView>
+               (StlAllocator *param_1,pair *param_2,basic_string *param_3,JsonView *param_4)
+
+{
+  basic_string *pbVar1;
+  JsonView *pJVar2;
+
+  pbVar1 = forward<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>>
+                     ((type *)param_3);
+  pJVar2 = forward<Aws::Crt::JsonView>((type *)param_4);
+  _S_construct<std::pair<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>const,Aws::Crt::JsonView>,std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>,Aws::Crt::JsonView>
+            (param_1,param_2,pbVar1,pJVar2);
+  return;
+}

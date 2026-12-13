@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x606 处的操作。
+// 名称：FUN_00053d14
+// 地址：0x53d14
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void FUN_00053d14(int param_1,int param_2)
+
+{
+  int iVar1;
+
+  if (((param_2 != 0) && (param_1 != 0)) && (iVar1 = FUN_00053cd6(), iVar1 != 0)) {
+    *(undefined2 *)(iVar1 + 0x606) = 0;
+  }
+  return;
+}

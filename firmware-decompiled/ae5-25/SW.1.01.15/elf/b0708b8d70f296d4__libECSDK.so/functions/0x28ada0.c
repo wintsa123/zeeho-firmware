@@ -1,0 +1,13 @@
+// 功能：读取并返回 this 偏移 4 处的字段。
+// 名称：eback
+// 地址：0x28ada0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::streambuf::eback() const */
+
+undefined4 __thiscall std::streambuf::eback(streambuf *this)
+
+{
+  return *(undefined4 *)(this + 4);
+}

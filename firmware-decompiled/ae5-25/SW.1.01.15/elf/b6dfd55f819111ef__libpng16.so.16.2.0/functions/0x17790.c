@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 _setjmp、png_image_free 的调用。
+// 名称：FUN_00017790
+// 地址：0x17790
+// 组件：libpng16.so.16.2.0
+// 反编译器：Ghidra 12.2
+
+uint FUN_00017790(int *param_1,code *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint local_198;
+  __jmp_buf_tag a_Stack_190 [2];
+
+  uVar2 = *(undefined4 *)(*param_1 + 8);
+  iVar1 = _setjmp(a_Stack_190);
+  local_198 = (uint)(iVar1 == 0);
+  if (local_198 != 0) {
+    *(__jmp_buf_tag **)(*param_1 + 8) = a_Stack_190;
+    local_198 = (*param_2)(param_3);
+  }
+  *(undefined4 *)(*param_1 + 8) = uVar2;
+  if (local_198 == 0) {
+    png_image_free(param_1);
+  }
+  return local_198;
+}

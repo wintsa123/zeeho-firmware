@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 rtnl_tc_handle2str、nl_dump 的调用。
+// 名称：FUN_0002be52
+// 地址：0x2be52
+// 组件：libnl-route-3.so.200.26.0
+// 反编译器：Ghidra 12.2
+
+void FUN_0002be52(undefined4 param_1,undefined4 *param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_28 [32];
+
+  uVar1 = rtnl_tc_handle2str(*param_2,auStack_28,0x20);
+  nl_dump(param_3," target %s",uVar1);
+  return;
+}

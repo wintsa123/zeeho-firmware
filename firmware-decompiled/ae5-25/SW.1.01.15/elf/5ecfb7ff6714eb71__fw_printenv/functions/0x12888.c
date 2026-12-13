@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 名称：FUN_00012888
+// 地址：0x12888
+// 组件：fw_printenv
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00012888(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 extraout_r2;
+  bool bVar3;
+
+  if (*(int *)(param_2 + 8) != 0) {
+    iVar1 = FUN_000126bc(*(undefined4 *)(param_2 + 4));
+    bVar3 = iVar1 != 0;
+    iVar1 = 0;
+    if (bVar3) {
+      iVar1 = param_1 + -3;
+    }
+    if ((bVar3 && param_1 != 3) && iVar1 < 0 == (bVar3 && SBORROW4(param_1,3))) {
+      printf("## Error: too many parameters for setting \"%s\"\n",*(char **)(param_2 + 4));
+      return 0xffffffff;
+    }
+    if (*(int *)(param_2 + 8) != 0) {
+      uVar2 = FUN_00012708(*(undefined4 *)(param_2 + 4),*(int *)(param_2 + 8),extraout_r2,param_4);
+      return uVar2;
+    }
+  }
+  return 0;
+}

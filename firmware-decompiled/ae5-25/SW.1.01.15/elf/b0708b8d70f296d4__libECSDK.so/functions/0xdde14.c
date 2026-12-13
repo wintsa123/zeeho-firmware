@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 CarbitECSDK::PXCService::~PXCService 的调用。
+// 名称：~PXCService
+// 地址：0xdde14
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall CarbitECSDK::PXCService::~PXCService(PXCService *this)
+
+{
+  ~PXCService(this);
+  return;
+}

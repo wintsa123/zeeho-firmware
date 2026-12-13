@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 gettimeofday、localtime_r 的调用。
+// 名称：FUN_000373ec
+// 地址：0x373ec
+// 组件：libmount.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+int FUN_000373ec(time_t *param_1,timeval *param_2,int param_3,char *param_4,size_t param_5)
+
+{
+  size_t sVar1;
+  int iVar2;
+  uint uVar3;
+  tm tStack_70;
+  tm tStack_44;
+
+  if (param_2->tv_sec == 0) {
+    gettimeofday(param_2,(__timezone_ptr_t)0x0);
+  }
+  localtime_r(param_1,&tStack_70);
+  localtime_r(&param_2->tv_sec,&tStack_44);
+  if (tStack_44.tm_yday == tStack_70.tm_yday) {
+    if (tStack_70.tm_year == tStack_44.tm_year) {
+      uVar3 = snprintf(param_4,param_5,"%02d:%02d",tStack_70.tm_hour,tStack_70.tm_min);
+      return -((uint)(param_5 < uVar3) | uVar3 >> 0x1f);
+    }
+  }
+  else if (tStack_70.tm_year == tStack_44.tm_year) {
+    if (param_3 << 0x1e < 0) {
+      sVar1 = strftime(param_4,param_5,"%b%d/%H:%M",&tStack_70);
+    }
+    else {
+      sVar1 = strftime(param_4,param_5,"%b%d",&tStack_70);
+    }
+    goto LAB_00037432;
+  }
+  sVar1 = strftime(param_4,param_5,"%Y-%b%d",&tStack_70);
+LAB_00037432:
+  iVar2 = -1;
+  if (0 < (int)sVar1) {
+    iVar2 = 0;
+  }
+  return iVar2;
+}

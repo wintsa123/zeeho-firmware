@@ -1,0 +1,119 @@
+// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str 的调用。
+// 名称：AddQueryStringParameters
+// 地址：0x223f20
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::S3::Model::UploadPartCopyRequest::AddQueryStringParameters(Aws::Http::URI&) const */
+
+void __thiscall
+Aws::S3::Model::UploadPartCopyRequest::AddQueryStringParameters
+          (UploadPartCopyRequest *this,URI *param_1)
+
+{
+  bool bVar1;
+  char cVar2;
+  bool bVar3;
+  int iVar4;
+  undefined4 local_190;
+  undefined4 local_18c;
+  map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+  amStack_188 [24];
+  stringstream asStack_170 [8];
+  ostream aoStack_168 [200];
+  string asStack_a0 [24];
+  string asStack_88 [24];
+  allocator aaStack_70 [4];
+  string asStack_6c [24];
+  string asStack_54 [24];
+  allocator aaStack_3c [4];
+  string asStack_38 [24];
+  string asStack_20 [8];
+  uint local_18;
+  map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+  *local_14;
+
+  std::__cxx11::stringstream::stringstream(asStack_170);
+  if (this[0x158] != (UploadPartCopyRequest)0x0) {
+    std::ostream::operator<<(aoStack_168,*(int *)(this + 0x154));
+    std::__cxx11::stringstream::str();
+    Aws::Http::URI::AddQueryStringParameter((char *)param_1,(string *)"partNumber");
+    std::__cxx11::string::~string(asStack_a0);
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_88,"",aaStack_70);
+    std::__cxx11::stringstream::str((string *)asStack_170);
+    std::__cxx11::string::~string(asStack_88);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_70);
+  }
+  if (this[0x174] != (UploadPartCopyRequest)0x0) {
+    std::operator<<(aoStack_168,(string *)(this + 0x15c));
+    std::__cxx11::stringstream::str();
+    Aws::Http::URI::AddQueryStringParameter((char *)param_1,(string *)"uploadId");
+    std::__cxx11::string::~string(asStack_6c);
+    std::allocator<char>::allocator();
+    std::__cxx11::string::string(asStack_54,"",aaStack_3c);
+    std::__cxx11::stringstream::str((string *)asStack_170);
+    std::__cxx11::string::~string(asStack_54);
+    std::allocator<char>::~allocator((allocator<char> *)aaStack_3c);
+  }
+  cVar2 = std::
+          map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+          ::empty((map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+                   *)(this + 0x260));
+  if (cVar2 != '\x01') {
+    std::
+    map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+    ::map(amStack_188);
+    local_14 = (map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+                *)(this + 0x260);
+    local_18c = std::
+                map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+                ::begin(local_14);
+    local_190 = std::
+                map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+                ::end(local_14);
+    while (iVar4 = std::operator!=((_Rb_tree_const_iterator *)&local_18c,
+                                   (_Rb_tree_const_iterator *)&local_190), iVar4 != 0) {
+      local_18 = std::
+                 _Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>
+                 ::operator*((_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>
+                              *)&local_18c);
+      bVar1 = false;
+      cVar2 = std::__cxx11::string::empty();
+      if ((cVar2 == '\x01') || (cVar2 = std::__cxx11::string::empty(), cVar2 == '\x01')) {
+LAB_00224122:
+        bVar3 = false;
+      }
+      else {
+        std::__cxx11::string::substr((uint)asStack_38,local_18);
+        bVar1 = true;
+        bVar3 = std::operator==(asStack_38,"x-");
+        if (!bVar3) goto LAB_00224122;
+        bVar3 = true;
+      }
+      if (bVar1) {
+        std::__cxx11::string::~string(asStack_38);
+      }
+      if (bVar3) {
+        std::
+        map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+        ::emplace<std::__cxx11::string_const&,std::__cxx11::string_const&>
+                  (asStack_20,(string *)amStack_188);
+      }
+      std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::
+      operator++((_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>
+                  *)&local_18c);
+    }
+    cVar2 = std::
+            map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+            ::empty(amStack_188);
+    if (cVar2 != '\x01') {
+      Aws::Http::URI::AddQueryStringParameter((map *)param_1);
+    }
+    std::
+    map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
+    ::~map(amStack_188);
+  }
+  std::__cxx11::stringstream::~stringstream(asStack_170);
+  return;
+}

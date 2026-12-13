@@ -1,0 +1,33 @@
+// 功能：功能未能确认；检查 uVar2 与掩码 0x8000 按位与的结果是否为零。
+// 名称：__ethtool_get_flags
+// 地址：0xc062a3c4
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+uint __ethtool_get_flags(int param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+
+  uVar2 = *(uint *)(param_1 + 0x88);
+  if ((uVar2 & 0x8000) == 0) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 0x8000;
+  }
+  if ((uVar2 & 0x100) != 0) {
+    uVar1 = uVar1 | 0x100;
+  }
+  if ((uVar2 & 0x80) != 0) {
+    uVar1 = uVar1 | 0x80;
+  }
+  if ((*(uint *)(param_1 + 0x8c) & 8) != 0) {
+    uVar1 = uVar1 | 0x8000000;
+  }
+  if ((*(uint *)(param_1 + 0x8c) & 0x10) != 0) {
+    uVar1 = uVar1 | 0x10000000;
+  }
+  return uVar1;
+}

@@ -1,0 +1,41 @@
+// 功能：功能未能确认；可见对 __android_log_print、CsrPmemAlloc 的调用。
+// 名称：GocSendCommandReq
+// 地址：0xefa5c
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void GocSendCommandReq(int param_1)
+
+{
+  int iVar1;
+  undefined2 *puVar2;
+  undefined4 uVar3;
+  int iVar4;
+
+  iVar1 = __stack_chk_guard;
+  if (param_1 == 0) {
+    iVar4 = ap_is_log_enable();
+    if ((iVar4 == 0) || (iVar4 = get_log_level(), iVar4 < 1)) {
+      if (iVar1 == __stack_chk_guard) {
+        return;
+      }
+    }
+    else if (iVar1 == __stack_chk_guard) {
+      __android_log_print(6,&DAT_002fd634,0x2fe210,0x2fe1c4);
+      return;
+    }
+  }
+  else {
+    puVar2 = (undefined2 *)CsrPmemAlloc(8);
+    *puVar2 = 1;
+    uVar3 = CsrStrDup(param_1);
+    iVar4 = __stack_chk_guard;
+    *(undefined4 *)(puVar2 + 2) = uVar3;
+    if (iVar1 == iVar4) {
+      CsrSchedMessagePut(GOC_APP_QUEUE,0x1035,puVar2);
+      return;
+    }
+  }
+                    /* WARNING: Subroutine does not return */
+  __stack_chk_fail();
+}

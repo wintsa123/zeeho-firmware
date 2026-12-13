@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 4 处的操作。
+// 名称：FUN_420256f8
+// 地址：0x420256f8
+// 组件：libdbus-1.so.3.8.12
+// 反编译器：Ghidra 12.2
+
+void FUN_420256f8(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar2 = *(int *)(param_2 + 0x18);
+  while (0 < iVar2) {
+    iVar1 = *(int *)(*(int *)(param_2 + 0x14) + (iVar2 + 0x3fffffff) * 4);
+    *(undefined4 *)(*(int *)(param_2 + 0x14) + (iVar2 + 0x3fffffff) * 4) = 0;
+    *(int *)(param_2 + 0x18) = *(int *)(param_2 + 0x18) + -1;
+    *(undefined4 *)(iVar1 + 4) = 0;
+    FUN_420256f8(param_1);
+    iVar2 = *(int *)(param_2 + 0x18);
+  }
+  if (*(code **)(param_2 + 8) != (code *)0x0) {
+    (**(code **)(param_2 + 8))(param_1,*(undefined4 *)(param_2 + 0x10));
+  }
+  *(undefined4 *)(param_2 + 8) = 0;
+  *(undefined4 *)(param_2 + 0xc) = 0;
+  *(undefined4 *)(param_2 + 0x10) = 0;
+  FUN_420256d8(param_2);
+  return;
+}

@@ -1,0 +1,110 @@
+// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 名称：FUN_0007f3c6
+// 地址：0x7f3c6
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0007f3c6(int param_1)
+
+{
+  undefined1 uVar1;
+  short sVar2;
+  int iVar3;
+  undefined4 *puVar4;
+  uint uVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  int iVar8;
+  undefined *puVar9;
+  char *param3;
+  uint uVar10;
+  int iVar11;
+  int iVar12;
+  int iVar13;
+  uint uVar14;
+  undefined1 local_2d;
+  ushort local_2c;
+  undefined2 local_2a [3];
+
+  iVar11 = **(int **)(param_1 + 0x28);
+  iVar3 = FUN_0002381e(iVar11);
+  if (iVar3 == 0) {
+    puVar4 = (undefined4 *)FUN_000237e8(iVar11,&local_2c,local_2a,&local_2d);
+    if (puVar4 != (undefined4 *)0x0) {
+      *(undefined2 *)(param_1 + 0x478) = local_2a[0];
+      *(undefined1 *)(param_1 + 0x4f8) = local_2d;
+      FUN_0007f394(*(undefined4 *)(param_1 + 0x45c),*(undefined4 *)(param_1 + 0x460));
+      *(undefined4 **)(param_1 + 0x45c) = puVar4;
+      *(uint *)(param_1 + 0x460) = (uint)local_2c;
+      iVar3 = 0;
+      do {
+        if ((int)(uint)local_2c <= iVar3) {
+          return 0;
+        }
+        uVar10 = 0;
+        if (*(int *)(*(int *)(iVar11 + 4) + 0x7c) != 0) {
+          uVar10 = *(uint *)(param_1 + 0x438) >> 0x1c & 1;
+        }
+        for (iVar12 = 0; iVar12 < (int)puVar4[1]; iVar12 = iVar12 + 1) {
+          iVar13 = puVar4[2];
+          iVar8 = iVar12 * 0x68 + iVar13;
+          uVar14 = *(uint *)(iVar8 + 8);
+          if ((uVar14 & 8) == 0) {
+LAB_0007f4a2:
+            uVar5 = 0;
+            if ((uVar14 & 2) != 0) {
+LAB_0007f4a8:
+              *(uint *)(iVar8 + 8) = uVar14 | 1;
+              uVar5 = 0;
+            }
+          }
+          else {
+            if (uVar10 == 0) {
+              if ((*(uint *)(param_1 + 0x438) & 4) != 0) goto LAB_0007f4a2;
+              goto LAB_0007f4a8;
+            }
+            uVar5 = uVar10;
+          }
+          if (-1 < (int)(*(uint *)(iVar8 + 8) << 0x1f)) {
+            uVar6 = *puVar4;
+            sVar2 = *(short *)(iVar13 + iVar12 * 0x68);
+            uVar7 = *(undefined4 *)(iVar8 + 4);
+            uVar1 = *(undefined1 *)(iVar8 + 0x10);
+            if (uVar5 == 0) {
+LAB_0007f4e0:
+              puVar9 = &DAT_0009d9c4;
+            }
+            else {
+              uVar14 = *(uint *)(iVar8 + 8) & 0x300;
+              if (uVar14 == 0x200) {
+                param3 = "unavailable";
+              }
+              else if (uVar14 < 0x201) {
+                if (uVar14 == 0) {
+                  param3 = "unknown";
+                }
+                else {
+                  if (uVar14 != 0x100) goto LAB_0007f4e0;
+                  param3 = "usable";
+                }
+              }
+              else {
+                if (uVar14 != 0x300) goto LAB_0007f4e0;
+                param3 = "available";
+              }
+              snprintf(&DAT_000d03d8,0x100," (DFS state = %s)",param3);
+              DAT_000d04d7 = 0;
+              puVar9 = &DAT_000d03d8;
+            }
+            FUN_000337a0(1,"Allowed channel: mode=%d chan=%d freq=%d MHz max_tx_power=%d dBm%s",
+                         uVar6,(int)sVar2,uVar7,uVar1,puVar9);
+          }
+        }
+        iVar3 = iVar3 + 1;
+        puVar4 = puVar4 + 0x67;
+      } while( true );
+    }
+    FUN_00033bd0(iVar11,0,1,1,"Fetching hardware channel/rate support not supported.");
+  }
+  return 0xffffffff;
+}

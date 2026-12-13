@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 QPageSize::sizePoints 的调用。
+// 名称：FUN_41b76a3c
+// 地址：0x41b76a3c
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_41b76a3c(undefined4 param_1,int param_2)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  undefined4 local_28;
+  undefined4 uStack_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined4 local_14;
+
+  puVar2 = &local_18;
+  if (*(int *)(param_2 + 8) == 1) {
+    local_28 = 0;
+    uStack_24 = 0;
+    QPageSize::sizePoints();
+    local_20 = local_14;
+    local_1c = local_18;
+    puVar1 = &local_28;
+    puVar2 = &local_20;
+  }
+  else {
+    local_20 = 0;
+    local_1c = 0;
+    QPageSize::sizePoints();
+    puVar1 = &local_20;
+  }
+  FUN_41b7757a(param_1,puVar1,puVar2);
+  return param_1;
+}

@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 __aeabi_uidivmod、exit 的调用。
+// 名称：FUN_00037eb0
+// 地址：0x37eb0
+// 组件：as_server
+// 反编译器：Ghidra 12.2
+
+void FUN_00037eb0(undefined4 *param_1,int param_2)
+
+{
+  int extraout_r1;
+  undefined4 extraout_r1_00;
+  undefined4 uVar1;
+  int *piVar2;
+
+  uVar1 = *param_1;
+  pthread_mutex_lock((pthread_mutex_t *)(param_1 + 10));
+  if (*(char *)(param_1 + 4) == '\0') {
+    __aeabi_uidivmod(param_1[3] + param_2,uVar1);
+    param_1[3] = extraout_r1_00;
+  }
+  else {
+    if (*(int *)param_1[9] != param_1[5]) {
+      FUN_0003a7c0("<4>[%s %s %s %d] BUG: ",&DAT_0003e11c,"src/AudioRingBuffer.cpp","updateReadSize"
+                   ,0xb4,"*pShareSize == mShareSize\n");
+                    /* WARNING: Subroutine does not return */
+      exit(-1);
+    }
+    piVar2 = (int *)param_1[8];
+    __aeabi_uidivmod(*piVar2 + param_2);
+    param_1[3] = extraout_r1;
+    *piVar2 = extraout_r1;
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)(param_1 + 10));
+  return;
+}

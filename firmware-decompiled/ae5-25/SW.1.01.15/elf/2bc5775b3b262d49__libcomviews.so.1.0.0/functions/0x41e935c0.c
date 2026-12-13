@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 ComVolumeView::updateMuteIcon 的调用。
+// 名称：updateMuteIcon
+// 地址：0x41e935c0
+// 组件：libcomviews.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+void __thiscall ComVolumeView::updateMuteIcon(ComVolumeView *this,bool param_1)
+
+{
+  updateMuteIcon(this,param_1);
+  return;
+}

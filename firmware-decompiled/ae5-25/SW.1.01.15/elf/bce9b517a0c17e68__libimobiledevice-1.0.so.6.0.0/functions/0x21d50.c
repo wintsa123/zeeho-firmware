@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 service_receive_with_timeout 的调用。
+// 名称：syslog_relay_receive_with_timeout
+// 地址：0x21d50
+// 组件：libimobiledevice-1.0.so.6.0.0
+// 反编译器：Ghidra 12.2
+
+undefined4
+syslog_relay_receive_with_timeout
+          (undefined4 *param_1,int param_2,int param_3,undefined4 *param_4,undefined4 param_5)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 local_14 [2];
+
+  local_14[0] = 0;
+  if (param_1 == (undefined4 *)0x0 || (param_2 == 0 || param_3 == 0)) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    iVar1 = service_receive_with_timeout(*param_1,param_2,param_3,local_14,param_5);
+    if (iVar1 + 7U < 8) {
+      uVar2 = *(undefined4 *)(&DAT_00026044 + (iVar1 + 7U) * 4);
+    }
+    else {
+      uVar2 = 0xffffff00;
+    }
+    if (param_4 != (undefined4 *)0x0) {
+      *param_4 = local_14[0];
+    }
+  }
+  return uVar2;
+}

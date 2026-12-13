@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见将 0xffffffff 写入 iVar3 偏移 0x2c 处的操作。
+// 名称：FUN_ram_02de6824
+// 地址：0x2de6824
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_ram_02de6824(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+
+  iVar3 = *(int *)(param_1 + 0xc);
+  iVar1 = FUN_ram_02d7f906(param_2);
+  if (iVar1 == 0) {
+    *(undefined4 *)(iVar3 + 0x2c) = 0xffffffff;
+    return 0;
+  }
+  if (iVar1 == 1) {
+    *(undefined4 *)(iVar3 + 0x30) = 0xffffffff;
+    uVar2 = FUN_ram_02d8b10e(param_1,param_2);
+    return uVar2;
+  }
+  return 0;
+}

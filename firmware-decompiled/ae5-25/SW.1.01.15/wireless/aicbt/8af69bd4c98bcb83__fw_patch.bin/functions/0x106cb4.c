@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 func_0x000ac4bc 的调用。
+// 名称：FUN_00106cb4
+// 地址：0x106cb4
+// 组件：fw_patch.bin
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_00106cb4(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+
+  iVar1 = 0xc;
+  if ((DAT_00169ee8 == '\x01') && (iVar1 = func_0x000ac4bc(), iVar1 != 0)) {
+    (*_DAT_00161990)(0,0,0);
+  }
+  FUN_00105f84(param_2,iVar1);
+  return 0;
+}

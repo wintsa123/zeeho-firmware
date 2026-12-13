@@ -1,0 +1,23 @@
+// 功能：功能未能确认；可见对 splus_pps::SubscriptionItem::SubscriptionItem 的调用。
+// 名称：__uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>
+// 地址：0x143ca
+// 组件：libspluspps.so.2.0.2
+// 反编译器：Ghidra 12.2
+
+/* splus_pps::SubscriptionItem*
+   std::__uninitialized_copy<false>::__uninit_copy<splus_pps::SubscriptionItem const*,
+   splus_pps::SubscriptionItem*>(splus_pps::SubscriptionItem const*, splus_pps::SubscriptionItem
+   const*, splus_pps::SubscriptionItem*) */
+
+SubscriptionItem *
+std::__uninitialized_copy<false>::
+__uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>
+          (SubscriptionItem *param_1,SubscriptionItem *param_2,SubscriptionItem *param_3)
+
+{
+  for (; param_1 != param_2; param_1 = param_1 + 0x24) {
+    splus_pps::SubscriptionItem::SubscriptionItem(param_3,param_1);
+    param_3 = param_3 + 0x24;
+  }
+  return param_3;
+}

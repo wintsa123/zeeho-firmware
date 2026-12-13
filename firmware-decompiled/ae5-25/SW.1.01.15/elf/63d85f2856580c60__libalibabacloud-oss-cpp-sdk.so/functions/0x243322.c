@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见对 base 的调用。
+// 名称：__miter_base<unsigned_int*>
+// 地址：0x243322
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* decltype (__miter_base(({parm#1}.base)())) std::__miter_base<unsigned
+   int*>(std::move_iterator<unsigned int*>) */
+
+uint * std::__miter_base<unsigned_int*>(undefined4 param_1)
+
+{
+  uint *puVar1;
+  undefined4 local_c;
+
+  local_c = param_1;
+  puVar1 = (uint *)move_iterator<unsigned_int*>::base((move_iterator<unsigned_int*> *)&local_c);
+  puVar1 = __miter_base<unsigned_int*>(puVar1);
+  return puVar1;
+}

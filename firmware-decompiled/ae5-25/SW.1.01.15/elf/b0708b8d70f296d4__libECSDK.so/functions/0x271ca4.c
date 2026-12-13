@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：thousands_sep
+// 地址：0x271ca4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* std::moneypunct<wchar_t, true>::thousands_sep() const */
+
+undefined4 __thiscall std::moneypunct<wchar_t,true>::thousands_sep(moneypunct<wchar_t,true> *this)
+
+{
+  undefined4 uVar1;
+
+  if (*(code **)(*(int *)this + 0xc) == do_thousands_sep) {
+    return *(undefined4 *)(*(int *)(this + 8) + 0x18);
+  }
+                    /* WARNING: Could not recover jumptable at 0x00271cc6. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar1 = (**(code **)(*(int *)this + 0xc))();
+  return uVar1;
+}

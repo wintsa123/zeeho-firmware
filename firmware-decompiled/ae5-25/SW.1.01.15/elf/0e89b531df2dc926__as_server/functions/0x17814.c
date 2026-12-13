@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见比较两个字符串的操作。
+// 名称：FUN_00017814
+// 地址：0x17814
+// 组件：as_server
+// 反编译器：Ghidra 12.2
+
+int * FUN_00017814(int param_1,char *param_2)
+
+{
+  char *__s1;
+  int iVar1;
+  int *piVar2;
+  int *piVar3;
+
+  piVar2 = *(int **)(param_1 + 0x74);
+  while( true ) {
+    if (piVar2 == (int *)(param_1 + 0x74)) {
+      return (int *)0x0;
+    }
+    piVar3 = (int *)piVar2[2];
+    __s1 = (char *)(**(code **)(*piVar3 + 8))(piVar3);
+    iVar1 = strcmp(__s1,param_2);
+    if (iVar1 == 0) break;
+    piVar2 = (int *)*piVar2;
+  }
+  return piVar3;
+}

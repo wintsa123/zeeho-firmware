@@ -1,0 +1,17 @@
+// 功能：功能未能确认；检查条件 param_2 == 0。
+// 名称：X509_check_ip
+// 地址：0x170f38
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+undefined4 X509_check_ip(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+
+  if (param_2 == 0) {
+    return 0xfffffffe;
+  }
+  uVar1 = FUN_001701cc();
+  return uVar1;
+}

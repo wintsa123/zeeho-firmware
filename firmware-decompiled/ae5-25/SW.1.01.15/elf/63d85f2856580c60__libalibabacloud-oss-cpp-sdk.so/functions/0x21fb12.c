@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 AlibabaCloud::OSS::OssError::OssError、AlibabaCloud::OSS::GetObjectResult::GetObjectResult 的调用。
+// 名称：FUN_0021fb12
+// 地址：0x21fb12
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined1 * FUN_0021fb12(undefined1 *param_1,undefined1 *param_2)
+
+{
+  *param_1 = *param_2;
+  AlibabaCloud::OSS::OssError::OssError((OssError *)(param_1 + 4),(OssError *)(param_2 + 4));
+  AlibabaCloud::OSS::GetObjectResult::GetObjectResult
+            ((GetObjectResult *)(param_1 + 100),(GetObjectResult *)(param_2 + 100));
+  return param_1;
+}

@@ -1,0 +1,34 @@
+// 功能：功能未能确认；可见对 QListData::detach_grow、QListData::dispose 的调用。
+// 名称：FUN_414d5678
+// 地址：0x414d5678
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_414d5678(QListData *param_1,int param_2,int param_3)
+
+{
+  Data *pDVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  QListData *pQVar5;
+  int local_1c;
+  int iStack_18;
+
+  iVar4 = *(int *)param_1 + 0x10 + *(int *)(*(int *)param_1 + 8) * 4;
+  pQVar5 = param_1;
+  local_1c = param_2;
+  iStack_18 = param_3;
+  pDVar1 = (Data *)QListData::detach_grow(param_1,&local_1c,param_3);
+  iVar3 = *(int *)param_1 + 0x10;
+  iVar2 = *(int *)(*(int *)param_1 + 8);
+  FUN_414d3af2(iVar3 + iVar2 * 4,iVar3 + (local_1c + iVar2) * 4,iVar4,iVar3,pQVar5);
+  iVar2 = *(int *)param_1;
+  FUN_414d3af2(iVar2 + 0x10 + (param_3 + local_1c + *(int *)(iVar2 + 8)) * 4,
+               iVar2 + 0x10 + *(int *)(iVar2 + 0xc) * 4,iVar4 + local_1c * 4);
+  iVar2 = FUN_414d5546(pDVar1);
+  if (iVar2 == 0) {
+    QListData::dispose(pDVar1);
+  }
+  return *(int *)param_1 + 0x10 + (local_1c + *(int *)(*(int *)param_1 + 8)) * 4;
+}

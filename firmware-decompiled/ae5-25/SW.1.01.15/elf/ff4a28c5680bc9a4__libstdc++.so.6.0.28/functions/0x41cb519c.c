@@ -1,0 +1,71 @@
+// 功能：功能未能确认；可见对 __gnu_cxx::__throw_concurrence_lock_error、locale 的调用。
+// 名称：_M_erase
+// 地址：0x41cb519c
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::Catalogs::_M_erase(int) */
+
+void std::Catalogs::_M_erase(int param_1)
+
+{
+  int iVar1;
+  int in_r1;
+  undefined4 *__src;
+  undefined4 *puVar2;
+  int iVar3;
+  undefined4 *puVar4;
+  int *piVar5;
+
+  iVar1 = pthread_mutex_lock((pthread_mutex_t *)param_1);
+  if (iVar1 != 0) {
+                    /* WARNING: Subroutine does not return */
+    __gnu_cxx::__throw_concurrence_lock_error();
+  }
+  puVar4 = *(undefined4 **)(param_1 + 0x1c);
+  iVar1 = (int)*(undefined4 **)(param_1 + 0x20) - (int)puVar4 >> 2;
+  while (iVar3 = iVar1, 0 < iVar3) {
+    while( true ) {
+      iVar1 = iVar3 >> 1;
+      if (in_r1 <= *(int *)puVar4[iVar1]) break;
+      puVar4 = puVar4 + iVar1 + 1;
+      iVar3 = (iVar3 - iVar1) + -1;
+      if (iVar3 < 1) goto LAB_41cb51e2;
+    }
+  }
+LAB_41cb51e2:
+  if ((puVar4 == *(undefined4 **)(param_1 + 0x20)) || (piVar5 = (int *)*puVar4, *piVar5 != in_r1)) {
+    iVar1 = pthread_mutex_unlock((pthread_mutex_t *)param_1);
+    if (iVar1 != 0) {
+      puVar4 = (undefined4 *)__cxa_allocate_exception(4);
+      *puVar4 = &PTR____concurrence_unlock_error_41d632f0;
+                    /* WARNING: Subroutine does not return */
+      __cxa_throw(puVar4,&__gnu_cxx::__concurrence_unlock_error::typeinfo,
+                  __gnu_cxx::__concurrence_unlock_error::~__concurrence_unlock_error);
+    }
+  }
+  else {
+    free((void *)piVar5[1]);
+    locale::~locale((locale *)(piVar5 + 2));
+    operator_delete(piVar5);
+    puVar2 = *(undefined4 **)(param_1 + 0x20);
+    __src = puVar4 + 1;
+    if (__src != puVar2) {
+      memmove(puVar4,__src,(int)puVar2 - (int)__src);
+      puVar2 = *(undefined4 **)(param_1 + 0x20);
+    }
+    *(undefined4 **)(param_1 + 0x20) = puVar2 + -1;
+    if (*(int *)(param_1 + 0x18) + -1 == in_r1) {
+      *(int *)(param_1 + 0x18) = in_r1;
+    }
+    iVar1 = pthread_mutex_unlock((pthread_mutex_t *)param_1);
+    if (iVar1 != 0) {
+      puVar4 = (undefined4 *)__cxa_allocate_exception(4);
+      *puVar4 = &PTR____concurrence_unlock_error_41d632f0;
+                    /* WARNING: Subroutine does not return */
+      __cxa_throw(puVar4,&__gnu_cxx::__concurrence_unlock_error::typeinfo,
+                  __gnu_cxx::__concurrence_unlock_error::~__concurrence_unlock_error);
+    }
+  }
+  return;
+}

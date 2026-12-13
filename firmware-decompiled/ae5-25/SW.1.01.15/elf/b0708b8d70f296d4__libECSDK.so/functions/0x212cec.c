@@ -1,0 +1,60 @@
+// 功能：功能未能确认；可见对 strtoul、ERR_put_error 的调用。
+// 名称：FUN_00212cec
+// 地址：0x212cec
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00212cec(char *param_1,int param_2,ulong *param_3,undefined4 *param_4)
+
+{
+  ulong uVar1;
+  undefined4 uVar2;
+  char local_20 [4];
+  char *local_1c [2];
+
+  uVar1 = strtoul(param_1,local_1c,10);
+  if (local_1c[0] == (char *)0x0) {
+    if ((int)uVar1 < 0) goto LAB_00212d56;
+    *param_3 = uVar1;
+    goto switchD_00212d24_caseD_43;
+  }
+  if ((*local_1c[0] != '\0') && (param_1 + param_2 < local_1c[0])) {
+    return 0;
+  }
+  if ((int)uVar1 < 0) {
+LAB_00212d56:
+    ERR_put_error(0xd,0xb6,0xbb,"asn1_gen.c",0x19c);
+    return 0;
+  }
+  *param_3 = uVar1;
+  if (param_2 == (int)local_1c[0] - (int)param_1) {
+switchD_00212d24_caseD_43:
+    uVar2 = 1;
+    *param_4 = 0x80;
+  }
+  else {
+    local_20[0] = *local_1c[0];
+    switch(local_20[0]) {
+    case 'A':
+      uVar2 = 1;
+      *param_4 = 0x40;
+      break;
+    default:
+      local_20[1] = 0;
+      ERR_put_error(0xd,0xb6,0xba,"asn1_gen.c",0x1bb);
+      ERR_add_error_data(2,"Char=",local_20);
+      uVar2 = 0;
+      break;
+    case 'C':
+      goto switchD_00212d24_caseD_43;
+    case 'P':
+      uVar2 = 1;
+      *param_4 = 0xc0;
+      break;
+    case 'U':
+      uVar2 = 1;
+      *param_4 = 0;
+    }
+  }
+  return uVar2;
+}

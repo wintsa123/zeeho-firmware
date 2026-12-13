@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0xb0 处的操作。
+// 名称：FUN_0009be78
+// 地址：0x9be78
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_0009be78(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  void *__ptr;
+  void *__ptr_00;
+  undefined4 uVar2;
+  uint local_358;
+  uint local_354;
+  undefined4 local_350;
+  undefined1 auStack_34c [36];
+  undefined1 auStack_328 [384];
+  undefined1 auStack_1a8 [388];
+
+  uVar2 = *(undefined4 *)(param_1 + 0xb0);
+  *(undefined4 *)(param_1 + 0xb0) = 1;
+  FUN_00099ab8(param_1,auStack_34c);
+  uVar1 = FUN_00099e58(param_1,auStack_34c,param_2,param_3);
+  __ptr = (void *)FUN_00099c28(param_1,auStack_34c,auStack_1a8,&local_354,param_3);
+  __ptr_00 = (void *)FUN_00099c64(param_1,auStack_34c,uVar1,auStack_328,&local_358,param_3);
+  FUN_0009acb0(param_1,auStack_34c,param_2,param_3,1,__ptr_00,uVar1,local_358,__ptr,&local_350);
+  FUN_00099714(param_1,__ptr,local_350);
+  *(undefined4 *)(param_1 + 0xb0) = uVar2;
+  if (0x180 < local_358) {
+    free(__ptr_00);
+  }
+  if (local_354 < 0x181) {
+    return;
+  }
+  free(__ptr);
+  return;
+}

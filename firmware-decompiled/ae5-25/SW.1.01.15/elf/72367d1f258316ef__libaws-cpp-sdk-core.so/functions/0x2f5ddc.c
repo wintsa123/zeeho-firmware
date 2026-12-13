@@ -1,0 +1,15 @@
+// 功能：通过过程链接表转发对 std::_Rb_tree_const_iterator::_M_const_cast 的调用。
+// 名称：_M_const_cast
+// 地址：0x2f5ddc
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall
+std::_Rb_tree_const_iterator<std::pair<int_const,Aws::Monitoring::HttpClientMetricsType>>::
+_M_const_cast(_Rb_tree_const_iterator<std::pair<int_const,Aws::Monitoring::HttpClientMetricsType>>
+              *this)
+
+{
+  _M_const_cast(this);
+  return;
+}

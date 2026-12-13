@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 printk、rtw_mi_netif_caroff_qstop 的调用。
+// 名称：rtw_suspend_normal
+// 地址：0x6ad80
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_suspend_normal(int param_1)
+
+{
+  int iVar1;
+
+  if (3 < rtw_drv_log_level) {
+    printk("%s%sRTW: ==> %s(%s) entry....\n",&_LC0,&_LC0,"rtw_suspend_normal",
+           *(undefined4 *)(param_1 + 0x463c));
+  }
+  rtw_mi_netif_caroff_qstop(param_1);
+  rtw_mi_suspend_free_assoc_resource(param_1);
+  rtw_btcoex_SuspendNotify(param_1,1);
+  iVar1 = rtw_hal_check_ips_status(param_1);
+  if (((iVar1 == 1) || (*(int *)(*(int *)(param_1 + 0x14) + 0xc64) == 2)) &&
+     (rtw_drv_log_level != 0)) {
+    printk("%s%sRTW: %s: ### ERROR #### driver in IPS ####ERROR###!!!\n",&_LC0,&_LC0,
+           "rtw_suspend_normal");
+  }
+  rtw_dev_unload(param_1);
+  sdio_deinit(*(undefined4 *)(param_1 + 0x14));
+  sdio_free_irq(*(undefined4 *)(param_1 + 0x14));
+  if (3 < rtw_drv_log_level) {
+    printk("%s%sRTW: <== %s(%s) exit....\n",&_LC0,&_LC0,"rtw_suspend_normal",
+           *(undefined4 *)(param_1 + 0x463c));
+  }
+  return 1;
+}

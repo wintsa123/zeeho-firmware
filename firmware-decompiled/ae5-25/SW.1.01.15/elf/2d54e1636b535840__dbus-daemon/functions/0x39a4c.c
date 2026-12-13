@@ -1,0 +1,16 @@
+// 功能：功能未能确认。
+// 名称：FUN_00039a4c
+// 地址：0x39a4c
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00039a4c(int param_1,int *param_2)
+
+{
+  *param_2 = 0;
+  if (*(int *)(param_1 + 0x1c) == 0) {
+    return 0;
+  }
+  *param_2 = param_1 + 0x18;
+  return 1;
+}

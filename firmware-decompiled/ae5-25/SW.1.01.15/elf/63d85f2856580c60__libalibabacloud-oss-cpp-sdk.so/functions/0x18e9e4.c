@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见对 OssError、AlibabaCloud::OSS::HttpMessage::Headers_abi_cxx11_ 的调用。
+// 名称：FUN_0018e9e4
+// 地址：0x18e9e4
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0018e9e4(undefined4 param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  __shared_ptr_access<AlibabaCloud::OSS::HttpResponse,(__gnu_cxx::_Lock_policy)2,false,false>
+  *p_Var2;
+  HttpMessage *pHVar3;
+  map *pmVar4;
+  shared_ptr *psVar5;
+  undefined4 uVar6;
+  undefined1 auStack_128 [88];
+  PutObjectResult aPStack_d0 [96];
+  OssError aOStack_70 [100];
+
+  FUN_0019fd10(auStack_128,param_2,param_2 + 0x120,param_3,3);
+  iVar1 = FUN_001932ca(auStack_128);
+  if (iVar1 == 0) {
+    uVar6 = FUN_00193334(auStack_128);
+    FUN_00188c44(aOStack_70,param_2,uVar6);
+    FUN_00196542(param_1,aOStack_70);
+    AlibabaCloud::OSS::OssError::~OssError(aOStack_70);
+  }
+  else {
+    p_Var2 = (__shared_ptr_access<AlibabaCloud::OSS::HttpResponse,(__gnu_cxx::_Lock_policy)2,false,false>
+              *)FUN_001932e2(auStack_128);
+    pHVar3 = (HttpMessage *)
+             std::
+             __shared_ptr_access<AlibabaCloud::OSS::HttpResponse,(__gnu_cxx::_Lock_policy)2,false,false>
+             ::operator->(p_Var2);
+    pmVar4 = (map *)AlibabaCloud::OSS::HttpMessage::Headers_abi_cxx11_(pHVar3);
+    p_Var2 = (__shared_ptr_access<AlibabaCloud::OSS::HttpResponse,(__gnu_cxx::_Lock_policy)2,false,false>
+              *)FUN_001932e2(auStack_128);
+    pHVar3 = (HttpMessage *)
+             std::
+             __shared_ptr_access<AlibabaCloud::OSS::HttpResponse,(__gnu_cxx::_Lock_policy)2,false,false>
+             ::operator->(p_Var2);
+    psVar5 = (shared_ptr *)AlibabaCloud::OSS::HttpMessage::Body(pHVar3);
+    AlibabaCloud::OSS::PutObjectResult::PutObjectResult(aPStack_d0,pmVar4,psVar5);
+    FUN_001955b8(param_1,aPStack_d0);
+    AlibabaCloud::OSS::PutObjectResult::~PutObjectResult(aPStack_d0);
+  }
+  FUN_0019280c(auStack_128);
+  return param_1;
+}

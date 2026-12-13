@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见对 kobject_get、mutex_lock 的调用。
+// 名称：class_interface_register
+// 地址：0xc0586198
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+undefined4 class_interface_register(int *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int *piVar3;
+  int iVar4;
+  undefined1 auStack_1c [8];
+  undefined4 uStack_14;
+
+  if (param_1 == (int *)0x0) {
+    return 0xffffffed;
+  }
+  iVar4 = param_1[2];
+  if (iVar4 == 0) {
+    uVar2 = 0xffffffed;
+  }
+  else {
+    iVar1 = 0;
+    if (*(int *)(iVar4 + 0x3c) != 0) {
+      kobject_get(*(int *)(iVar4 + 0x3c) + 8);
+      iVar1 = *(int *)(iVar4 + 0x3c);
+    }
+    mutex_lock(iVar1 + 0x3c);
+    iVar1 = *(int *)(iVar4 + 0x3c);
+    piVar3 = *(int **)(iVar1 + 0x38);
+    *(int **)(iVar1 + 0x38) = param_1;
+    *param_1 = iVar1 + 0x34;
+    param_1[1] = (int)piVar3;
+    *piVar3 = (int)param_1;
+    if (param_1[3] != 0) {
+      klist_iter_init_node(*(int *)(iVar4 + 0x3c) + 0x4c,auStack_1c,0);
+      uStack_14 = 0;
+      while (iVar1 = class_dev_iter_next(auStack_1c), iVar1 != 0) {
+        (*(code *)param_1[3])(iVar1,param_1);
+      }
+      klist_iter_exit(auStack_1c);
+    }
+    mutex_unlock(*(int *)(iVar4 + 0x3c) + 0x3c);
+    uVar2 = 0;
+  }
+  return uVar2;
+}

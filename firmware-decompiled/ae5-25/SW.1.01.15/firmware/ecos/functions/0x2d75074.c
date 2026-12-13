@@ -1,0 +1,20 @@
+// 功能：功能未能确认；调用 FUN_ram_02d74caa。
+// 名称：FUN_ram_02d75074
+// 地址：0x2d75074
+// 组件：eCos
+// 反编译器：Ghidra 12.2
+
+void FUN_ram_02d75074(int param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined1 auStack_1c [12];
+
+  iVar1 = 9;
+  do {
+    auStack_1c[iVar1] = *(undefined1 *)(param_2 + (uint)(byte)(&DAT_ram_02e982d0)[iVar1]);
+    iVar1 = iVar1 + -1;
+  } while (iVar1 != -1);
+  FUN_ram_02d74caa((&DAT_ram_02e982b0)[param_1],auStack_1c,param_3);
+  return;
+}

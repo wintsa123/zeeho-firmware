@@ -1,0 +1,16 @@
+// 功能：构造 allocator 对象。
+// 名称：allocator
+// 地址：0xc3cf2
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+/* std::allocator<testing::TestPartResult>::allocator() */
+
+allocator<testing::TestPartResult> * __thiscall
+std::allocator<testing::TestPartResult>::allocator(allocator<testing::TestPartResult> *this)
+
+{
+  __gnu_cxx::new_allocator<testing::TestPartResult>::new_allocator
+            ((new_allocator<testing::TestPartResult> *)this);
+  return this;
+}

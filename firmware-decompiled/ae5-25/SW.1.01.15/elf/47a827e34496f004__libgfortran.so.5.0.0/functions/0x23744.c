@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见调用方 _INIT_2。
+// 名称：FUN_00023744
+// 地址：0x23744
+// 组件：libgfortran.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_00023744(void)
+
+{
+  int iVar1;
+  int *piVar2;
+
+  piVar2 = &DAT_000c45ec;
+  iVar1 = DAT_000c45ec;
+  while (iVar1 != 0) {
+    if ((int *)piVar2[2] != (int *)0x0) {
+      *(int *)piVar2[2] = piVar2[1];
+    }
+    (*(code *)piVar2[3])(piVar2);
+    piVar2 = piVar2 + 4;
+    iVar1 = *piVar2;
+  }
+  return;
+}

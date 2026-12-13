@@ -1,0 +1,20 @@
+// 功能：通过过程链接表转发对 std::__to_address 的调用。
+// 名称：__to_address<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>
+// 地址：0x1ba790
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+_Hash_node *
+std::
+__to_address<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>
+          (_Hash_node *param_1)
+
+{
+  _Hash_node *p_Var1;
+
+  p_Var1 = __to_address<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>
+                     (param_1);
+  return p_Var1;
+}

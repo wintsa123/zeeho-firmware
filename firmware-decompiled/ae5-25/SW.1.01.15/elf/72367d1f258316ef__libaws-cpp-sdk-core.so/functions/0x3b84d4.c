@@ -1,0 +1,15 @@
+// 功能：构造 MeterProvider 对象。
+// 名称：MeterProvider
+// 地址：0x3b84d4
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* smithy::components::tracing::MeterProvider::MeterProvider() */
+
+MeterProvider * __thiscall
+smithy::components::tracing::MeterProvider::MeterProvider(MeterProvider *this)
+
+{
+  *(undefined **)this = &DAT_0065fd9c;
+  return this;
+}

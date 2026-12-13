@@ -1,0 +1,54 @@
+// 功能：功能未能确认；可见对 dbg_rtw_malloc、_rtw_memset 的调用。
+// 名称：ccmp_decrypt
+// 地址：0x6612c
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+int ccmp_decrypt(undefined4 param_1,undefined4 param_2,int param_3,int param_4,uint param_5,
+                int *param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 local_58;
+  undefined1 auStack_53 [13];
+  undefined1 auStack_46 [34];
+
+  if (param_5 < 0x10) {
+    iVar2 = 0;
+  }
+  else {
+    iVar2 = dbg_rtw_malloc(param_5 + 0x10,1,"ccmp_decrypt",0x95);
+    if (iVar2 != 0) {
+      iVar3 = param_5 - 0x10;
+      _rtw_memset(auStack_46,0,0x1e);
+      FUN_00066014(param_1,param_3,param_4,auStack_46,&local_58,auStack_53);
+      wpa_hexdump(0,"CCMP AAD",auStack_46,local_58);
+      wpa_hexdump(0,"CCMP nonce",auStack_53,0xd);
+      iVar1 = aes_ccm_ad(param_2,0x10,auStack_53,8,param_4 + 8,iVar3,auStack_46,local_58,
+                         (param_5 - 8) + param_4,iVar2);
+      if (iVar1 < 0) {
+        wpa_printf(3,
+                   "Invalid CCMP MIC in frame: A1=%02x:%02x:%02x:%02x:%02x:%02x A2=%02x:%02x:%02x:%02x:%02x:%02x A3=%02x:%02x:%02x:%02x:%02x:%02x seq=%u frag=%u"
+                   ,*(undefined1 *)(param_3 + 4),*(undefined1 *)(param_3 + 5),
+                   *(undefined1 *)(param_3 + 6),*(undefined1 *)(param_3 + 7),
+                   *(undefined1 *)(param_3 + 8),*(undefined1 *)(param_3 + 9),
+                   *(undefined1 *)(param_3 + 10),*(undefined1 *)(param_3 + 0xb),
+                   *(undefined1 *)(param_3 + 0xc),*(undefined1 *)(param_3 + 0xd),
+                   *(undefined1 *)(param_3 + 0xe),*(undefined1 *)(param_3 + 0xf),
+                   *(undefined1 *)(param_3 + 0x10),*(undefined1 *)(param_3 + 0x11),
+                   *(undefined1 *)(param_3 + 0x12),*(undefined1 *)(param_3 + 0x13),
+                   *(undefined1 *)(param_3 + 0x14),*(undefined1 *)(param_3 + 0x15),
+                   *(ushort *)(param_3 + 0x16) & 0xfff0,*(ushort *)(param_3 + 0x16) & 0xf);
+        dbg_rtw_mfree(iVar2,param_5 + 0x10,1,"ccmp_decrypt",0xa9);
+        iVar2 = 0;
+      }
+      else {
+        wpa_hexdump(0,"CCMP decrypted",iVar2,iVar3);
+        *param_6 = iVar3;
+      }
+    }
+  }
+  return iVar2;
+}

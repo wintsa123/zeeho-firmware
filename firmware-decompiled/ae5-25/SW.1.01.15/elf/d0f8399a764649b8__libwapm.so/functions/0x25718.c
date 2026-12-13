@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 std::__insertion_sort 的调用。
+// 名称：__insertion_sort<double*,__gnu_cxx::__ops::_Iter_less_iter>
+// 地址：0x25718
+// 组件：libwapm.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void std::__insertion_sort<double*,__gnu_cxx::__ops::_Iter_less_iter>(void)
+
+{
+  __insertion_sort<double*,__gnu_cxx::__ops::_Iter_less_iter>();
+  return;
+}

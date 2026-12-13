@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 DH_new、BN_dup 的调用。
+// 名称：DH_get_2048_256
+// 地址：0x20bc74
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+DH * DH_get_2048_256(void)
+
+{
+  DH *dh;
+  BIGNUM *pBVar1;
+  DH *pDVar2;
+
+  dh = DH_new();
+  pDVar2 = dh;
+  if (dh != (DH *)0x0) {
+    pBVar1 = BN_dup((BIGNUM *)&DAT_0031ffb4);
+    dh->p = pBVar1;
+    pBVar1 = BN_dup((BIGNUM *)&DAT_0031ffc8);
+    dh->g = pBVar1;
+    pBVar1 = BN_dup((BIGNUM *)&DAT_0031ffdc);
+    dh->q = pBVar1;
+    if ((pBVar1 == (BIGNUM *)0x0 || dh->p == (BIGNUM *)0x0) || (dh->g == (BIGNUM *)0x0)) {
+      pDVar2 = (DH *)0x0;
+      DH_free(dh);
+    }
+  }
+  return pDVar2;
+}

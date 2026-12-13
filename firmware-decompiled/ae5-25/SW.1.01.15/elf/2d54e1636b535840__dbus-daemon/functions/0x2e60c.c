@@ -1,0 +1,45 @@
+// 功能：功能未能确认；可见比较两个字符串的操作。
+// 名称：FUN_0002e60c
+// 地址：0x2e60c
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0002e60c(undefined4 param_1,int *param_2,undefined4 param_3)
+
+{
+  char *__s1;
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int iVar5;
+
+  __s1 = (char *)FUN_00038028();
+  iVar1 = strcmp(__s1,"tcp");
+  iVar2 = strcmp(__s1,"nonce-tcp");
+  uVar3 = 0;
+  if (iVar1 == 0 || iVar2 == 0) {
+    uVar3 = FUN_0003802c(param_1,&DAT_00045690);
+    iVar1 = FUN_0003802c(param_1,&DAT_000456a0);
+    uVar4 = FUN_0003802c(param_1,"family");
+    iVar5 = FUN_0003802c(param_1,"noncefile");
+    if ((iVar5 != 0) != (iVar2 == 0)) {
+      FUN_00037f44(param_3,__s1,"noncefile",0);
+      return 2;
+    }
+    if (iVar1 != 0) {
+      iVar1 = FUN_0002e4cc(uVar3,iVar1,uVar4,iVar5,param_3);
+      *param_2 = iVar1;
+      if (iVar1 == 0) {
+        uVar3 = 3;
+      }
+      else {
+        uVar3 = 1;
+      }
+      return uVar3;
+    }
+    FUN_00037f44(param_3,__s1,&DAT_000456a0,0);
+    uVar3 = 2;
+  }
+  return uVar3;
+}

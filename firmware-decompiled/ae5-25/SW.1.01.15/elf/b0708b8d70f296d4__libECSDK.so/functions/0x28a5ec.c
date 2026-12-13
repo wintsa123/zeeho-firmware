@@ -1,0 +1,15 @@
+// 功能：析构 underflow_error 对象。
+// 名称：~underflow_error
+// 地址：0x28a5ec
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* ~underflow_error() */
+
+void __thiscall std::underflow_error::~underflow_error(underflow_error *this)
+
+{
+  ~underflow_error(this);
+  delete(this);
+  return;
+}

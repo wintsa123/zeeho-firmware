@@ -1,0 +1,26 @@
+// 功能：功能未能确认；检查条件 param_2 != 0。
+// 名称：FUN_00078ef0
+// 地址：0x78ef0
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+void FUN_00078ef0(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 *puVar1;
+  undefined4 extraout_r2;
+  undefined4 uVar2;
+  undefined4 extraout_r3;
+  undefined4 unaff_r4;
+  undefined4 unaff_lr;
+
+  uVar2 = 0;
+  if (param_2 != 0) {
+    FUN_00033eec(param_1,"\"%s\":",param_2);
+    uVar2 = extraout_r2;
+    param_4 = extraout_r3;
+  }
+  puVar1 = (undefined1 *)FUN_00033de6(param_1,1,uVar2,param_4,unaff_r4,unaff_lr);
+  *puVar1 = 0x7b;
+  return;
+}

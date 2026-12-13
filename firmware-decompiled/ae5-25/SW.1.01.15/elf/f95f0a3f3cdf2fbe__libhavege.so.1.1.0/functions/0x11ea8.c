@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 fopen、fgets 的调用。
+// 名称：FUN_00011ea8
+// 地址：0x11ea8
+// 组件：libhavege.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+int FUN_00011ea8(undefined4 param_1,char *param_2,code *param_3)
+
+{
+  FILE *__stream;
+  char *pcVar1;
+  int iVar2;
+  char acStack_118 [256];
+
+  iVar2 = -1;
+  __stream = fopen(param_2,"rb");
+  if (__stream != (FILE *)0x0) {
+    iVar2 = -1;
+    do {
+      pcVar1 = fgets(acStack_118,0x100,__stream);
+      if (pcVar1 == (char *)0x0) break;
+      iVar2 = (*param_3)(param_1,acStack_118);
+    } while (iVar2 == 0);
+    fclose(__stream);
+  }
+  return iVar2;
+}

@@ -1,0 +1,14 @@
+// 功能：功能未能确认。
+// 名称：png_set_invalid
+// 地址：0x22f90
+// 组件：libpng16.so.16.2.0
+// 反编译器：Ghidra 12.2
+
+void png_set_invalid(int param_1,int param_2,uint param_3)
+
+{
+  if ((param_1 != 0) && (param_2 != 0)) {
+    *(uint *)(param_2 + 8) = *(uint *)(param_2 + 8) & ~param_3;
+  }
+  return;
+}

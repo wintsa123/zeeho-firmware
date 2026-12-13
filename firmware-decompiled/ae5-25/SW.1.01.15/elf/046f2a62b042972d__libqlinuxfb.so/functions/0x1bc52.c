@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 QListData::detach、QListData::dispose 的调用。
+// 名称：FUN_0001bc52
+// 地址：0x1bc52
+// 组件：libqlinuxfb.so
+// 反编译器：Ghidra 12.2
+
+void FUN_0001bc52(int *param_1)
+
+{
+  Data *pDVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+
+  if (*(uint *)*param_1 < 2) {
+    return;
+  }
+  iVar3 = *param_1;
+  iVar2 = *(int *)(iVar3 + 8);
+  pDVar1 = (Data *)QListData::detach((int)param_1);
+  iVar4 = *param_1;
+  FUN_0001b0c0(iVar4 + 0x10 + *(int *)(iVar4 + 8) * 4,iVar4 + 0x10 + *(int *)(iVar4 + 0xc) * 4,
+               iVar3 + 0x10 + iVar2 * 4);
+  iVar2 = FUN_0001acb6(pDVar1);
+  if (iVar2 == 0) {
+    QListData::dispose(pDVar1);
+    return;
+  }
+  return;
+}

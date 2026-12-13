@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 nulTerminated、QLocaleData::bytearrayToUnsLongLong 的调用。
+// 名称：toUInt
+// 地址：0x414e3850
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QByteArray::toUInt(bool*, int) const */
+
+undefined4 __thiscall QByteArray::toUInt(QByteArray *this,bool *param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  bool *local_1c;
+  int iStack_18;
+
+  local_1c = param_1;
+  iStack_18 = param_2;
+  nulTerminated();
+  uVar2 = QLocaleData::bytearrayToUnsLongLong(local_1c + *(int *)(local_1c + 0xc),param_2,param_1);
+  uVar1 = (undefined4)uVar2;
+  if ((int)((ulonglong)uVar2 >> 0x20) != 0) {
+    if (param_1 != (bool *)0x0) {
+      *param_1 = false;
+    }
+    uVar1 = 0;
+  }
+  FUN_414d7bbc(&local_1c);
+  return uVar1;
+}

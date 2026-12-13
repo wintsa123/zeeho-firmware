@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 CsrBtAvStopStreamTimer、CsrBtAvReconfigureCfmSend 的调用。
+// 名称：FUN_00165f10
+// 地址：0x165f10
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void FUN_00165f10(int param_1,uint param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  byte *pbVar5;
+
+  iVar1 = __stack_chk_guard;
+  iVar4 = *(int *)(param_1 + 0x774);
+  uVar3 = 0;
+  iVar2 = param_1;
+  while ((*(byte *)(iVar2 + 0x1b3) != param_2 ||
+         (*(byte *)(iVar2 + 0x1ae) != **(byte **)(iVar4 + 0xc) >> 4))) {
+    uVar3 = uVar3 + 1;
+    iVar2 = iVar2 + 0x1bc;
+    if (uVar3 == 4) {
+LAB_00165f44:
+      if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+        __stack_chk_fail();
+      }
+      return;
+    }
+  }
+  iVar2 = CsrBtAvStopStreamTimer(param_1,uVar3 & 0xff);
+  if (iVar2 != 0) {
+    pbVar5 = *(byte **)(iVar4 + 0xc);
+    CsrBtAvReconfigureCfmSend(param_1,*pbVar5 >> 4,uVar3 & 0xff,pbVar5[2],pbVar5[3],0x27);
+    *(undefined1 *)(param_1 + uVar3 * 0x1bc + 0x1ae) = 0xff;
+  }
+  goto LAB_00165f44;
+}

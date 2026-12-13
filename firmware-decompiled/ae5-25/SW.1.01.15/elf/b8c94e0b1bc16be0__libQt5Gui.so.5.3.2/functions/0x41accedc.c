@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 QPainter::fillRect 的调用。
+// 名称：fillRect
+// 地址：0x41accedc
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void __thiscall QPainter::fillRect(QPainter *this,QRect *param_1,QBrush *param_2)
+
+{
+  fillRect(this,param_1,param_2);
+  return;
+}

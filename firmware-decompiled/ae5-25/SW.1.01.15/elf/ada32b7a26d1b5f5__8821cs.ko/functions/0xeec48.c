@@ -1,0 +1,385 @@
+// 功能：功能未能确认；可见对 configure_txpower_track、printk 的调用。
+// 名称：odm_txpowertracking_callback_thermal_meter
+// 地址：0xeec48
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void odm_txpowertracking_callback_thermal_meter(int param_1)
+
+{
+  char cVar1;
+  char cVar2;
+  char cVar3;
+  byte bVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  uint uVar9;
+  byte *pbVar11;
+  byte *pbVar10;
+  undefined1 *puVar13;
+  undefined1 *puVar12;
+  int iVar14;
+  byte bVar15;
+  uint uVar16;
+  byte bVar17;
+  undefined1 auStack_54 [2];
+  byte local_52;
+  byte local_50;
+  byte local_4f;
+  undefined4 local_4c;
+  code *local_48;
+  code *local_44;
+  code *local_40;
+  code *local_2c;
+
+  cVar1 = *(char *)(param_1 + 0x714);
+  memset(auStack_54,0,0x2c);
+  configure_txpower_track(param_1,auStack_54);
+  *(int *)(param_1 + 0x12c4) = *(int *)(param_1 + 0x12c4) + 1;
+  *(undefined1 *)(param_1 + 0x127d) = 1;
+  if ((((((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) &&
+       (printk("%s%sRTW: [RF] \n\n\n===>%s bbsw_idx_cck_base=%d\n",&_LC0,&_LC0,
+               "odm_txpowertracking_callback_thermal_meter",*(undefined1 *)(param_1 + 0x36b8)),
+       (*(uint *)(param_1 + 0x718) & 1) != 0)) &&
+      ((3 < rtw_drv_log_level &&
+       (printk("%s%sRTW: [RF] bbsw_idx_ofdm_base[A]=%d default_ofdm_idx=%d\n",&_LC0,&_LC0,
+               *(undefined1 *)(param_1 + 14000),*(undefined1 *)(param_1 + 0x36b9)),
+       (*(uint *)(param_1 + 0x718) & 1) != 0)))) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [RF] cali_info->txpowertrack_control=%d, rf->eeprom_thermal %d\n",&_LC0,&_LC0,
+           *(undefined1 *)(param_1 + 0x127f),*(undefined1 *)(param_1 + 0x6d9));
+  }
+  cVar2 = odm_get_rf_reg(param_1,0,local_4c,0xfc00);
+  cVar3 = phydm_get_thermal_offset(param_1);
+  bVar4 = cVar3 + cVar2;
+  iVar14 = (int)(char)bVar4;
+  if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+    uVar5 = phydm_get_thermal_offset(param_1);
+    printk("%s%sRTW: [RF] thermal_value_temp(%d) = ther_value(%d) + pwr_trim_ther(%d)\n",&_LC0,&_LC0
+           ,iVar14,cVar2,uVar5);
+  }
+  if (iVar14 < 0x40) {
+    if (iVar14 < 0) {
+      bVar4 = 0;
+    }
+  }
+  else {
+    bVar4 = 0x3f;
+  }
+  if ((*(uint *)(param_1 + 0x50) & 0x10800) != 0) {
+    uVar5 = odm_get_bb_reg(param_1,0xc80,0xffffffff);
+    uVar6 = odm_get_bb_reg(param_1,0xcd0,0xffffffff);
+    uVar7 = odm_get_bb_reg(param_1,0xcd4,0xffffffff);
+    uVar8 = odm_get_bb_reg(param_1,0xab4,0x7ff);
+    if (((*(uint *)(param_1 + 0x718) & 2) != 0) && (3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: [RF] 0xc80 = 0x%x 0xcd0 = 0x%x 0xcd4 = 0x%x 0xab4 = 0x%x\n",&_LC0,&_LC0,uVar5
+             ,uVar6,uVar7,uVar8);
+    }
+  }
+  if (*(char *)(param_1 + 0x127f) == '\0') {
+    return;
+  }
+  if (*(char *)(param_1 + 0x6d9) == -1) {
+    if ((*(uint *)(param_1 + 0x718) & 1) == 0) {
+      return;
+    }
+    if (rtw_drv_log_level < 4) {
+      return;
+    }
+    printk("%s%sRTW: [RF] no pg, hal_data->eeprom_thermal_meter = 0x%x\n",&_LC0,&_LC0,0xff);
+    return;
+  }
+  if (((*(char *)(param_1 + 0x12c0) != '\0') && ((*(uint *)(param_1 + 0x718) & 1) != 0)) &&
+     (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [RF] reload ofdm index for band switch\n",&_LC0,&_LC0);
+  }
+  bVar17 = *(byte *)(param_1 + 0x12b6);
+  *(byte *)(param_1 + (uint)bVar17 + 0x128e) = bVar4;
+  uVar9 = bVar17 + 1;
+  *(char *)(param_1 + 0x12b6) = (char)uVar9;
+  uVar16 = (uint)local_50;
+  if ((uVar9 & 0xff) == uVar16) {
+    *(undefined1 *)(param_1 + 0x12b6) = 0;
+  }
+  if (uVar16 != 0) {
+    iVar14 = 0;
+    cVar2 = '\0';
+    pbVar11 = (byte *)(param_1 + 0x128e);
+    do {
+      pbVar10 = pbVar11 + 1;
+      if (*pbVar11 != 0) {
+        iVar14 = iVar14 + (uint)*pbVar11;
+        cVar2 = cVar2 + '\x01';
+      }
+      pbVar11 = pbVar10;
+    } while (pbVar10 != (byte *)((uVar16 - 1 & 0xff) + 0x128f + param_1));
+    if (cVar2 != '\0') {
+      bVar4 = __aeabi_uidiv(iVar14);
+      *(byte *)(param_1 + 0x128c) = bVar4 - *(char *)(param_1 + 0x6d9);
+      if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+        printk("%s%sRTW: [RF] AVG Thermal Meter = 0x%X, EFUSE Thermal base = 0x%X\n",&_LC0,&_LC0,
+               bVar4,*(char *)(param_1 + 0x6d9));
+      }
+    }
+  }
+  bVar17 = *(byte *)(param_1 + 0x1285);
+  if (bVar17 < bVar4) {
+    cVar2 = bVar4 - bVar17;
+  }
+  else {
+    cVar2 = bVar17 - bVar4;
+  }
+  bVar17 = *(byte *)(param_1 + 0x128a);
+  if (bVar17 < bVar4) {
+    bVar17 = bVar4 - bVar17;
+  }
+  else {
+    bVar17 = bVar17 - bVar4;
+  }
+  bVar15 = *(byte *)(param_1 + 0x128b);
+  if (bVar15 < bVar4) {
+    bVar15 = bVar4 - bVar15;
+  }
+  else {
+    bVar15 = bVar15 - bVar4;
+  }
+  if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [RF] (delta, delta_lck, delta_iqk) = (%d, %d, %d)\n",&_LC0,&_LC0,cVar2,bVar17,
+           bVar15);
+  }
+  if (((**(char **)(param_1 + 0xd0) == '\0') && (*(char *)(param_1 + 0x3946) == '\0')) &&
+     (local_52 <= bVar17)) {
+    if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+      printk("%s%sRTW: [RF] delta_lck(%d) >= threshold_iqk(%d)\n",&_LC0,&_LC0,bVar17,local_52);
+    }
+    *(byte *)(param_1 + 0x128a) = bVar4;
+    if (((*(uint *)(param_1 + 0x50) & 0xa4) != 0) || (local_40 == (code *)0x0)) goto LAB_000ef090;
+    (*local_40)(param_1);
+    if ((*(uint *)(param_1 + 0x718) & 1) != 0) {
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: [RF] do pwrtrk lck\n",&_LC0,&_LC0);
+        goto LAB_000ef090;
+      }
+      if (cVar2 == '\0') goto LAB_000ef0b0;
+      if (*(char *)(param_1 + 0x127f) != '\0') goto LAB_000ef154;
+      goto LAB_000ef0a0;
+    }
+    if ((cVar2 == '\0') || (*(char *)(param_1 + 0x127f) == '\0')) goto LAB_000ef0b0;
+LAB_000ef154:
+    bVar17 = *(byte *)(param_1 + 0x6d9);
+    if (bVar17 < bVar4) {
+      bVar17 = bVar4 - bVar17;
+    }
+    else {
+      bVar17 = bVar17 - bVar4;
+    }
+    if (0x1c < bVar17) {
+      bVar17 = 0x1d;
+    }
+    odm_get_tracking_table(param_1,bVar4,bVar17);
+    if (local_4f != 0) {
+      bVar17 = 0;
+      do {
+        if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+          printk("%s%sRTW: [RF] \n[path-%d] Calculate pwr_idx_offset\n",&_LC0,&_LC0,bVar17);
+        }
+        iVar14 = param_1 + 0x1268 + (uint)bVar17;
+        cVar2 = *(char *)(iVar14 + 0x6a);
+        cVar3 = *(char *)(iVar14 + 0x6e);
+        if ((int)cVar2 == (int)cVar3) {
+          iVar14 = 0;
+        }
+        else {
+          iVar14 = (int)(char)(cVar2 - cVar3);
+        }
+        *(char *)(param_1 + 0x1268 + (uint)bVar17 + 0x66) = (char)iVar14;
+        if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+          printk("%s%sRTW: [RF] path-%d pwridx_diff%d=pwr_idx%d - last_idx%d\n",&_LC0,&_LC0,
+                 (uint)bVar17,iVar14,(int)cVar2,(int)cVar3);
+        }
+        bVar17 = bVar17 + 1;
+      } while (bVar17 < local_4f);
+    }
+  }
+  else {
+LAB_000ef090:
+    if ((cVar2 != '\0') && (*(char *)(param_1 + 0x127f) != '\0')) goto LAB_000ef154;
+    if ((*(uint *)(param_1 + 0x718) & 1) != 0) {
+LAB_000ef0a0:
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: [RF] Thermal is unchanged thermal=%d last_thermal=%d\n",&_LC0,&_LC0,bVar4,
+               *(undefined1 *)(param_1 + 0x1285));
+      }
+    }
+LAB_000ef0b0:
+    if (local_4f != 0) {
+      puVar13 = (undefined1 *)(param_1 + 0x12ce);
+      do {
+        puVar12 = puVar13 + 1;
+        *puVar13 = 0;
+        puVar13 = puVar12;
+      } while (puVar12 != (undefined1 *)((byte)(local_4f - 1) + 0x12cf + param_1));
+    }
+  }
+  if ((*(uint *)(param_1 + 0x50) & 0x20) == 0) {
+    if ((*(short *)(param_1 + 0x12ce) != 0) || (*(short *)(param_1 + 0x12d0) != 0)) {
+      bVar17 = *(byte *)(param_1 + 0x6d9);
+      if (bVar17 < bVar4) {
+        if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+          printk("%s%sRTW: [RF] Temperature(%d) higher than PG value(%d)\n",&_LC0,&_LC0,bVar4,bVar17
+                );
+        }
+        odm_pwrtrk_method(param_1);
+      }
+      else {
+        if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+          printk("%s%sRTW: [RF] Temperature(%d) lower than PG value(%d)\n",&_LC0,&_LC0,bVar4,bVar17)
+          ;
+        }
+        odm_pwrtrk_method(param_1);
+      }
+      if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+        printk("%s%sRTW: [RF] cali_info->thermal_value = %d thermal_value= %d\n",&_LC0,&_LC0,
+               *(undefined1 *)(param_1 + 0x1285),bVar4);
+      }
+    }
+  }
+  else {
+    if ((*(uint *)(param_1 + 0x718) & 1) == 0) {
+      if (cVar1 == '\0') goto LAB_000ef28e;
+      if (cVar1 != '\x01') goto LAB_000ef6b0;
+    }
+    else {
+      if (rtw_drv_log_level < 4) {
+        if (cVar1 == '\0') goto LAB_000ef28e;
+        if (cVar1 != '\x01') goto LAB_000ef6b0;
+      }
+      else {
+        printk("%s%sRTW: [RF] power_tracking_type=%d\n",&_LC0,&_LC0,cVar1);
+        if (cVar1 == '\0') {
+          if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+            printk("%s%sRTW: [RF] ***Enter PwrTrk MIX_MODE***\n",&_LC0,&_LC0);
+          }
+LAB_000ef28e:
+          if (local_4f != 0) {
+            bVar17 = 0;
+            do {
+              (*local_48)(param_1,2,bVar17,0);
+              bVar17 = bVar17 + 1;
+            } while (bVar17 < local_4f);
+          }
+          goto LAB_000ef2bc;
+        }
+        if (cVar1 != '\x01') {
+LAB_000ef6b0:
+          if (cVar1 == '\x02') {
+            if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+              printk("%s%sRTW: [RF] ***Enter PwrTrk MIX(5G) TSSI(2G)MODE***\n",&_LC0,&_LC0);
+            }
+            if (local_4f != 0) {
+              bVar17 = 0;
+              do {
+                (*local_48)(param_1,5,bVar17,0);
+                bVar17 = bVar17 + 1;
+              } while (bVar17 < local_4f);
+            }
+          }
+          else if (cVar1 == '\x03') {
+            if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+              printk("%s%sRTW: [RF] ***Enter PwrTrk TSSI MODE***\n",&_LC0,&_LC0);
+            }
+            if (local_4f != 0) {
+              bVar17 = 0;
+              do {
+                (*local_48)(param_1,3,bVar17,0);
+                bVar17 = bVar17 + 1;
+              } while (bVar17 < local_4f);
+            }
+          }
+          goto LAB_000ef2bc;
+        }
+        if ((*(uint *)(param_1 + 0x718) & 1) == 0) goto LAB_000ef114;
+      }
+      if (3 < rtw_drv_log_level) {
+        printk("%s%sRTW: [RF] ***Enter PwrTrk MIX(2G) TSSI(5G) MODE***\n",&_LC0,&_LC0);
+      }
+    }
+LAB_000ef114:
+    if (local_4f != 0) {
+      bVar17 = 0;
+      do {
+        (*local_48)(param_1,4,bVar17,0);
+        bVar17 = bVar17 + 1;
+      } while (bVar17 < local_4f);
+    }
+  }
+LAB_000ef2bc:
+  *(byte *)(param_1 + 0x1285) = bVar4;
+  if ((*(uint *)(param_1 + 0x50) & 0x30900) == 0) {
+LAB_000ef608:
+    if ((**(char **)(param_1 + 0xd0) == '\0') && (*(char *)(param_1 + 0x3946) == '\0')) {
+LAB_000ef352:
+      if ((((*(char *)(param_1 + 0x36fc) == '\0') && (*(char *)(param_1 + 0x13c) != '\0')) &&
+          ((*(uint *)(param_1 + 0x50) & 0x10) == 0)) && (local_52 <= bVar15)) {
+        *(byte *)(param_1 + 0x128b) = bVar4;
+        if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+          printk("%s%sRTW: [RF] delta_iqk(%d) >= threshold_iqk(%d)\n",&_LC0,&_LC0,bVar15,local_52);
+        }
+        (*local_44)(param_1,bVar15,bVar4,8);
+        if (((*(uint *)(param_1 + 0x718) & 1) == 0) || (rtw_drv_log_level < 4)) goto LAB_000ef638;
+        printk("%s%sRTW: [RF] do pwrtrk iqk\n",&_LC0,&_LC0);
+      }
+    }
+    if ((*(uint *)(param_1 + 0x718) & 1) == 0) goto LAB_000ef638;
+  }
+  else {
+    if (((*(char *)(param_1 + 0x12dd) != '\0') && (*(char *)(param_1 + 0x127f) != '\0')) &&
+       (bVar17 = *(byte *)(param_1 + 0x6d9), bVar17 != 0xff)) {
+      if ((*(uint *)(param_1 + 0x718) & 1) == 0) {
+        if (bVar17 < bVar4) goto LAB_000ef314;
+LAB_000ef5ce:
+        (*local_2c)(param_1);
+      }
+      else {
+        if (rtw_drv_log_level < 4) {
+          if (bVar4 <= bVar17) goto LAB_000ef5c0;
+        }
+        else {
+          printk("%s%sRTW: [RF] **********Enter Xtal Tracking**********\n",&_LC0,&_LC0);
+          bVar17 = *(byte *)(param_1 + 0x6d9);
+          if (bVar4 <= bVar17) {
+            if ((*(uint *)(param_1 + 0x718) & 1) == 0) goto LAB_000ef5ce;
+LAB_000ef5c0:
+            if (3 < rtw_drv_log_level) {
+              printk("%s%sRTW: [RF] Temperature(%d) lower than PG (%d)\n",&_LC0,&_LC0,bVar4,bVar17);
+            }
+            goto LAB_000ef5ce;
+          }
+          if (((*(uint *)(param_1 + 0x718) & 1) != 0) && (3 < rtw_drv_log_level)) {
+            printk("%s%sRTW: [RF] Temperature(%d) higher than PG (%d)\n",&_LC0,&_LC0,bVar4,bVar17);
+          }
+        }
+LAB_000ef314:
+        (*local_2c)(param_1);
+      }
+    }
+    if ((*(uint *)(param_1 + 0x718) & 1) == 0) {
+      if ((**(char **)(param_1 + 0xd0) != '\0') || (*(char *)(param_1 + 0x3946) != '\0'))
+      goto LAB_000ef638;
+      goto LAB_000ef352;
+    }
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: [RF] **********End Xtal Tracking**********\n",&_LC0,&_LC0);
+      goto LAB_000ef608;
+    }
+    if (**(char **)(param_1 + 0xd0) != '\0') goto LAB_000ef638;
+    if (*(char *)(param_1 + 0x3946) == '\0') goto LAB_000ef352;
+  }
+  if (3 < rtw_drv_log_level) {
+    printk("%s%sRTW: [RF] <===%s\n",&_LC0,&_LC0,"odm_txpowertracking_callback_thermal_meter");
+  }
+LAB_000ef638:
+  *(undefined1 *)(param_1 + 0x127c) = 0;
+  return;
+}

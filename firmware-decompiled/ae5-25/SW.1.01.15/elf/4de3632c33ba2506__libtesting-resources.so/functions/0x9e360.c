@@ -1,0 +1,16 @@
+// 功能：析构 BaseTestMemorySystem 对象。
+// 名称：~BaseTestMemorySystem
+// 地址：0x9e360
+// 组件：libtesting-resources.so
+// 反编译器：Ghidra 12.2
+
+/* BaseTestMemorySystem::~BaseTestMemorySystem() */
+
+BaseTestMemorySystem * __thiscall
+BaseTestMemorySystem::~BaseTestMemorySystem(BaseTestMemorySystem *this)
+
+{
+  ~BaseTestMemorySystem(this);
+  operator_delete(this);
+  return this;
+}

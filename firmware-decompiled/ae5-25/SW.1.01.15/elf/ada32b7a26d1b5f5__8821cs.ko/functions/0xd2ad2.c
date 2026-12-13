@@ -1,0 +1,77 @@
+// 功能：功能未能确认；可见对 printk 的调用。
+// 名称：phydm_iot_patch_id_update
+// 地址：0xd2ad2
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_iot_patch_id_update(int param_1,uint param_2,undefined4 param_3)
+
+{
+  undefined1 uVar1;
+
+  if (((*(uint *)(param_1 + 0x28) & 0x40000000) != 0) && (3 < rtw_drv_log_level)) {
+    printk("%s%sRTW: [PHYDM] [IOT] 0x%x = %d\n",&_LC0,&_LC0,param_2,param_3);
+  }
+  uVar1 = (undefined1)param_3;
+  if (param_2 == 0x100f0401) {
+    *(undefined1 *)(param_1 + 0x402) = uVar1;
+    if ((*(uint *)(param_1 + 0x28) & 0x40000000) == 0) {
+      return;
+    }
+    if (rtw_drv_log_level < 4) {
+      return;
+    }
+    printk("%s%sRTW: [PHYDM] [IOT] patch_id_100f0401 = %d\n",&_LC0,&_LC0,param_3);
+    return;
+  }
+  if (param_2 < 0x100f0402) {
+    if (param_2 == 0x11f0500) {
+      *(undefined1 *)(param_1 + 0x406) = uVar1;
+      if ((*(uint *)(param_1 + 0x28) & 0x40000000) == 0) {
+        return;
+      }
+      if (rtw_drv_log_level < 4) {
+        return;
+      }
+      printk("%s%sRTW: [PHYDM] [IOT] patch_id_011f0500 = %d\n",&_LC0,&_LC0,param_3);
+      return;
+    }
+    if (param_2 == 0x21f0800) {
+      *(undefined1 *)(param_1 + 0x405) = uVar1;
+      if ((*(uint *)(param_1 + 0x28) & 0x40000000) == 0) {
+        return;
+      }
+      if (rtw_drv_log_level < 4) {
+        return;
+      }
+      printk("%s%sRTW: [PHYDM] [IOT] patch_id_021f0800 = %d\n",&_LC0,&_LC0,param_3);
+      return;
+    }
+  }
+  else {
+    if (param_2 == 0x10120200) {
+      *(undefined1 *)(param_1 + 0x403) = uVar1;
+      if ((*(uint *)(param_1 + 0x28) & 0x40000000) == 0) {
+        return;
+      }
+      if (rtw_drv_log_level < 4) {
+        return;
+      }
+      printk("%s%sRTW: [PHYDM] [IOT] patch_id_10120200 = %d\n",&_LC0,&_LC0,param_3);
+      return;
+    }
+    if (param_2 == 0x40010700) {
+      *(undefined1 *)(param_1 + 0x404) = uVar1;
+      if ((*(uint *)(param_1 + 0x28) & 0x40000000) == 0) {
+        return;
+      }
+      if (rtw_drv_log_level < 4) {
+        return;
+      }
+      printk("%s%sRTW: [PHYDM] [IOT] patch_id_40010700 = %d\n",&_LC0,&_LC0,param_3);
+      return;
+    }
+  }
+  printk("[%s] warning!\n","phydm_iot_patch_id_update");
+  return;
+}

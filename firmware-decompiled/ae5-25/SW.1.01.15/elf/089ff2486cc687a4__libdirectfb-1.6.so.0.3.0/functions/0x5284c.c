@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_skirmish_dismiss 的调用。
+// 名称：dfb_layer_resume
+// 地址：0x5284c
+// 组件：libdirectfb-1.6.so.0.3.0
+// 反编译器：Ghidra 12.2
+
+undefined4 dfb_layer_resume(int *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+
+  iVar3 = *param_1;
+  iVar4 = iVar3 + 0x7c;
+  iVar1 = fusion_skirmish_prevail(iVar4);
+  if (iVar1 != 0) {
+    return 0x192fa3be;
+  }
+  if (*(char *)(iVar3 + 0xb4) == '\0') {
+    fusion_skirmish_dismiss(iVar4);
+    return 0;
+  }
+  if (((-1 < *(int *)(iVar3 + 0xac)) &&
+      (iVar1 = dfb_layer_context_activate
+                         (*(undefined4 *)(*(int *)(iVar3 + 0x9c) + *(int *)(iVar3 + 0xac) * 4)),
+      iVar1 != 0)) && (-1 < *direct_config << 0x1c)) {
+    uVar2 = DirectFBErrorString();
+    direct_messages_error
+              ("DirectFB/Core/layer: Could not activate current context of \'%s\'! (%s)\n",
+               iVar3 + 0xc,uVar2);
+  }
+  *(undefined1 *)(iVar3 + 0xb4) = 0;
+  fusion_skirmish_dismiss(iVar4);
+  return 0;
+}

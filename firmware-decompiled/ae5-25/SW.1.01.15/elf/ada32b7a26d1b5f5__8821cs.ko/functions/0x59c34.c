@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 rtw_list_insert_tail、__local_bh_enable_ip 的调用。
+// 名称：enqueue_pending_xmitbuf
+// 地址：0x59c34
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void enqueue_pending_xmitbuf(int param_1,int *param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  int iVar3;
+  undefined1 auStack_88 [128];
+
+  iVar3 = *(int *)(param_1 + 0x60);
+  *(int *)(((uint)(auStack_88 + 0x80) & 0xffffe000) + 4) =
+       *(int *)(((uint)(auStack_88 + 0x80) & 0xffffe000) + 4) + 0x200;
+  piVar2 = (int *)param_2[1];
+  iVar1 = *param_2;
+  *(int **)(iVar1 + 4) = piVar2;
+  *piVar2 = iVar1;
+  *param_2 = (int)param_2;
+  param_2[1] = (int)param_2;
+  rtw_list_insert_tail(param_2,param_1 + 0xac);
+  __local_bh_enable_ip(0x59c62,0x200);
+  _rtw_up_sema(iVar3 + 0x1098);
+  return;
+}

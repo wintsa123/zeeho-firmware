@@ -1,0 +1,28 @@
+// 功能：功能未能确认。
+// 名称：FUN_41af78c4
+// 地址：0x41af78c4
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+uint FUN_41af78c4(uint param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+
+  uVar1 = param_1 >> 0x18;
+  if (uVar1 == 0xff) {
+    uVar2 = param_1;
+  }
+  else {
+    uVar2 = 0;
+    if (uVar1 != 0) {
+      iVar3 = *(int *)(qt_inv_premul_factor + uVar1 * 4);
+      uVar2 = iVar3 * ((param_1 & 0xffff) >> 8) + 0x8000 >> 8 & 0xff00 |
+              iVar3 * ((param_1 & 0xffffff) >> 0x10) + 0x8000 & 0xff0000 |
+              (iVar3 * (param_1 & 0xff) + 0x8000 & 0xffffff) >> 0x10 | uVar1 << 0x18;
+    }
+  }
+  return uVar2;
+}

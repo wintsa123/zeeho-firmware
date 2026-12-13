@@ -1,0 +1,54 @@
+// 功能：功能未能确认；可见对 xmlXPathNodeSetCreate、xmlHashCreate 的调用。
+// 名称：xmlXPathDistinctSorted
+// 地址：0x6b2a4
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+int * xmlXPathDistinctSorted(int *param_1)
+
+{
+  int *piVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 uVar6;
+  int iVar7;
+
+  if (((param_1 == (int *)0x0) || (*param_1 == 0)) || (param_1[2] == 0)) {
+    return param_1;
+  }
+  piVar1 = (int *)xmlXPathNodeSetCreate(0);
+  if (piVar1 != (int *)0x0) {
+    iVar7 = *param_1;
+    uVar2 = xmlHashCreate(iVar7);
+    if (0 < iVar7) {
+      iVar5 = 0;
+      do {
+        uVar6 = 0;
+        if (iVar5 < *param_1) {
+          uVar6 = *(undefined4 *)(param_1[2] + iVar5 * 4);
+        }
+        iVar5 = iVar5 + 1;
+        iVar3 = xmlNodeGetContent(uVar6);
+        if (iVar3 == 0) {
+          iVar3 = FUN_00067d50();
+          iVar4 = xmlHashLookup(uVar2,iVar3);
+          if (iVar4 == 0) goto LAB_0006a512;
+LAB_0006a4d6:
+          (*xmlFree)(iVar3);
+        }
+        else {
+          iVar4 = xmlHashLookup(uVar2,iVar3);
+          if (iVar4 != 0) goto LAB_0006a4d6;
+LAB_0006a512:
+          xmlHashAddEntry(uVar2,iVar3,iVar3);
+          iVar3 = xmlXPathNodeSetAddUnique(piVar1,uVar6);
+          if (iVar3 < 0) break;
+        }
+      } while (iVar7 != iVar5);
+    }
+    xmlHashFree(uVar2,xmlFree);
+  }
+  return piVar1;
+}

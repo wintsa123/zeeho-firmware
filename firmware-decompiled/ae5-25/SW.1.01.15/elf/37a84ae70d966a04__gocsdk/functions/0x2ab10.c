@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 addr_to_str、strcpy 的调用。
+// 名称：FUN_0002ab10
+// 地址：0x2ab10
+// 组件：gocsdk
+// 反编译器：Ghidra 12.2
+
+void FUN_0002ab10(undefined4 param_1)
+
+{
+  undefined4 __src;
+  undefined1 auStack_83c [20];
+  char acStack_828 [2052];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  addr_to_str(auStack_83c,param_1);
+  __src = indicates._176_4_;
+  if ((indicates._176_4_ != 0) && (*(char *)indicates._176_4_ != '\0')) {
+    memset(acStack_828,0,0x802);
+    strcpy(acStack_828,(char *)__src);
+    FUN_00023adc(acStack_828,&DAT_0008b2c4,auStack_83c);
+    FUN_00021644(acStack_828);
+    FUN_00024ccc(param_1);
+  }
+  if (local_24 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}

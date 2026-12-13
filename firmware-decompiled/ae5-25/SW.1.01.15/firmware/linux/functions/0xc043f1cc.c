@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 名称：irq_forced_secondary_handler
+// 地址：0xc043f1cc
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+undefined4
+irq_forced_secondary_handler
+          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  warn_slowpath_fmt("kernel/irq/manage.c",0x2ef,"Secondary action handler called for irq %d\n",
+                    param_1,param_4);
+  return 0;
+}

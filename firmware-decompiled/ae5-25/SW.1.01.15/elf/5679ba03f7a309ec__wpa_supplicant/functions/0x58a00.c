@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 vsnprintf 的调用。
+// 名称：FUN_00058a00
+// 地址：0x58a00
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void FUN_00058a00(int *param_1,char *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 *__arg;
+  char acStack_20c [499];
+  undefined1 local_19;
+  undefined4 uStack_8;
+  undefined4 uStack_4;
+
+  if (*(int *)(*param_1 + 0x8b0) != 0) {
+    __arg = &uStack_8;
+    uStack_8 = param_3;
+    uStack_4 = param_4;
+    vsnprintf(acStack_20c,500,param_2,__arg);
+    local_19 = 0;
+    iVar1 = *param_1;
+    (**(code **)(iVar1 + 0x8b0))(*(undefined4 *)(iVar1 + 0x8ac),3,acStack_20c,iVar1,__arg);
+  }
+  return;
+}

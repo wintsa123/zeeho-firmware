@@ -1,0 +1,22 @@
+// 功能：功能未能确认；函数体调用了 FUN_0005a5d0、FUN_00020f7a。
+// 名称：FUN_0005a6c8
+// 地址：0x5a6c8
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void FUN_0005a6c8(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined1 *puVar1;
+
+  FUN_0005a5d0(param_1,0x7f);
+  puVar1 = (undefined1 *)FUN_00020f7a(param_1,4);
+  *puVar1 = 0x50;
+  puVar1[1] = 0x6f;
+  puVar1[2] = 0x9a;
+  puVar1[3] = 9;
+  FUN_0005a5d0(param_1,param_2);
+  FUN_0005a5d0(param_1,param_3);
+  FUN_000204c8(2,"P2P: * Dialog Token: %d",param_3);
+  return;
+}

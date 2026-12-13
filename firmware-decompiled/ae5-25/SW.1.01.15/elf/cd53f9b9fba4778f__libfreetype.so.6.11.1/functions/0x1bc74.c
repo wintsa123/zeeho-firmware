@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 ft_mem_qalloc、memcpy 的调用。
+// 名称：ft_mem_dup
+// 地址：0x1bc74
+// 组件：libfreetype.so.6.11.1
+// 反编译器：Ghidra 12.2
+
+void * ft_mem_dup(undefined4 param_1,void *param_2,size_t param_3,int *param_4)
+
+{
+  void *__dest;
+  int local_1c;
+
+  __dest = (void *)ft_mem_qalloc(param_1,param_3,&local_1c);
+  if (param_2 == (void *)0x0 || local_1c != 0) {
+    *param_4 = local_1c;
+    return __dest;
+  }
+  memcpy(__dest,param_2,param_3);
+  *param_4 = local_1c;
+  return __dest;
+}

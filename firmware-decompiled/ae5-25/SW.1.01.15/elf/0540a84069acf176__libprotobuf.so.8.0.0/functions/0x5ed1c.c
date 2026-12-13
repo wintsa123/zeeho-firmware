@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 名称：FUN_0005ed1c
+// 地址：0x5ed1c
+// 组件：libprotobuf.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+int * FUN_0005ed1c(int *param_1,int param_2,int *param_3,int param_4)
+
+{
+  int extraout_r1;
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  int *piVar4;
+
+  piVar4 = *(int **)(*param_1 + param_2 * 4);
+  if (piVar4 != (int *)0x0) {
+    iVar3 = ((int *)*piVar4)[4];
+    piVar1 = (int *)*piVar4;
+    do {
+      piVar2 = piVar1;
+      if (((iVar3 == param_4) && (piVar2[1] == *param_3)) && (param_3[1] == piVar2[2])) {
+        return piVar4;
+      }
+      piVar1 = (int *)*piVar2;
+      if (piVar1 == (int *)0x0) {
+        return (int *)0x0;
+      }
+      iVar3 = piVar1[4];
+      __aeabi_uidivmod(iVar3,param_1[1]);
+      piVar4 = piVar2;
+    } while (param_2 == extraout_r1);
+  }
+  return (int *)0x0;
+}

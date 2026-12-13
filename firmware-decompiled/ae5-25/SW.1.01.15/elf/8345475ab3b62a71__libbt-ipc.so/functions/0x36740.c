@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 bw_debug、hfp_sink_get_state 的调用。
+// 名称：BTPhoneMgr_getIncomingCallNum
+// 地址：0x36740
+// 组件：libbt-ipc.so
+// 反编译器：Ghidra 12.2
+
+undefined4 BTPhoneMgr_getIncomingCallNum(undefined4 param_1,void *param_2,int param_3)
+
+{
+  int iVar1;
+  char *__s;
+  uint uVar2;
+
+  bw_debug("[IF]\t","%s","BTPhoneMgr_getIncomingCallNum");
+  iVar1 = hfp_sink_get_state();
+  if ((iVar1 != 5) || (__s = (char *)hfp_sink_get_clcc_str(), __s == (char *)0x0)) {
+    return 1;
+  }
+  uVar2 = strlen(__s);
+  if (param_3 - 1U <= uVar2) {
+    uVar2 = param_3 - 1U;
+  }
+  memcpy(param_2,__s,uVar2 & 0xffff);
+  *(undefined1 *)((int)param_2 + (uVar2 & 0xffff)) = 0;
+  return 0;
+}

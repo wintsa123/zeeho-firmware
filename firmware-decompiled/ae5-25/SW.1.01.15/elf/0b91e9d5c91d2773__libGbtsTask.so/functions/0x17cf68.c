@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtHfHsSendCmDataReq 的调用。
+// 名称：CsrBtHfSendAtBcc
+// 地址：0x17cf68
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+void CsrBtHfSendAtBcc(int param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  int iVar3;
+
+  iVar1 = __stack_chk_guard;
+  puVar2 = (undefined4 *)CsrPmemAlloc(7);
+  *puVar2 = 0x422b5441;
+  *(undefined2 *)(puVar2 + 1) = 0x4343;
+  *(undefined1 *)((int)puVar2 + 6) = 0xd;
+  iVar3 = *(int *)(param_1 + 0x20) + *(int *)(param_1 + 0x28) * 0xe8;
+  if (*(int *)(iVar3 + 0x88) == 0) {
+    *(undefined4 *)(iVar3 + 0x88) = 0x1e;
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  CsrBtHfHsSendCmDataReq(param_1,7);
+  return;
+}

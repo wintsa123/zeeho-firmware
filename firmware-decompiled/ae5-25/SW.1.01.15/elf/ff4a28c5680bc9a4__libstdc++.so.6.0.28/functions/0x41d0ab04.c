@@ -1,0 +1,37 @@
+// 功能：功能未能确认；可见对 __throw_out_of_range_fmt、memcmp 的调用。
+// 名称：compare
+// 地址：0x41d0ab04
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::__cxx11::string::compare(unsigned int, unsigned int, char const*, unsigned int) const */
+
+int __thiscall
+std::__cxx11::string::compare(string *this,uint param_1,uint param_2,char *param_3,uint param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+
+  uVar2 = *(uint *)(this + 4);
+  if (uVar2 < param_1) {
+                    /* WARNING: Subroutine does not return */
+    __throw_out_of_range_fmt
+              ("%s: __pos (which is %zu) > this->size() (which is %zu)","basic_string::compare",
+               param_1,uVar2);
+  }
+  uVar3 = uVar2 - param_1;
+  if (param_2 <= uVar2 - param_1) {
+    uVar3 = param_2;
+  }
+  uVar2 = uVar3;
+  if (param_4 <= uVar3) {
+    uVar2 = param_4;
+  }
+  if ((uVar2 == 0) || (iVar1 = memcmp((void *)(*(int *)this + param_1),param_3,uVar2), iVar1 == 0))
+  {
+    iVar1 = uVar3 - param_4;
+  }
+  return iVar1;
+}

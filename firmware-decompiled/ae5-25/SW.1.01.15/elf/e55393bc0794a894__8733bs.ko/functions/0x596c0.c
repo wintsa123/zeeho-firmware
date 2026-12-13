@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 rtw_list_insert_head、__local_bh_enable_ip 的调用。
+// 名称：enqueue_pending_xmitbuf_to_head
+// 地址：0x596c0
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void enqueue_pending_xmitbuf_to_head(int param_1,int *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 uStack_8;
+
+  *(int *)(((uint)&uStack_8 & 0xffffe000) + 4) =
+       *(int *)(((uint)&uStack_8 & 0xffffe000) + 4) + 0x200;
+  piVar2 = (int *)param_2[1];
+  iVar1 = *param_2;
+  *(int **)(iVar1 + 4) = piVar2;
+  *piVar2 = iVar1;
+  *param_2 = (int)param_2;
+  param_2[1] = (int)param_2;
+  uStack_8 = param_4;
+  rtw_list_insert_head(param_2,param_1 + 0xb8);
+  __local_bh_enable_ip(0x596ec,0x200);
+  return;
+}

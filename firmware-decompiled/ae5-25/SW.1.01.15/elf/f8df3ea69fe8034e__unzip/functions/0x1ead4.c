@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 malloc、free 的调用。
+// 名称：FUN_0001ead4
+// 地址：0x1ead4
+// 组件：unzip
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0001ead4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  void *__ptr;
+
+  iVar1 = FUN_0001ce48(param_1,0,0,param_4,param_4);
+  if (iVar1 == -1) {
+    __ptr = (void *)0x0;
+  }
+  else {
+    __ptr = malloc((iVar1 + 1) * 4);
+    if (__ptr != (void *)0x0) {
+      FUN_0001ce48(param_1,__ptr,iVar1 + 1);
+    }
+  }
+  uVar2 = FUN_0001e9cc(__ptr,param_2);
+  free(__ptr);
+  return uVar2;
+}

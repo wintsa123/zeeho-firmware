@@ -1,0 +1,55 @@
+// 功能：功能未能确认；可见对 printk 的调用。
+// 名称：rtw_halmac_read_logical_efuse_map
+// 地址：0xb6a4c
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4
+rtw_halmac_read_logical_efuse_map
+          (int param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 local_30;
+  undefined4 local_2c;
+  int local_28;
+  int local_24;
+
+  iVar3 = *(int *)(param_1 + 0xd3c);
+  iVar4 = *(int *)(iVar3 + 0x104);
+  iVar1 = FUN_000b50a8(param_1,2,param_2,param_3,1000);
+  if (iVar1 == 0) {
+    iVar1 = (**(code **)(iVar4 + 0x94))(iVar3,1);
+    if (iVar1 == 0) {
+      iVar1 = FUN_000b5148(param_1,2);
+      if (iVar1 == 0) {
+        uVar2 = 0;
+        if (param_4 != 0 && param_5 != 0) {
+          local_24 = param_5;
+          local_30 = param_2;
+          local_2c = param_3;
+          local_28 = param_4;
+          iVar1 = (**(code **)(iVar4 + 0xac))(iVar3,&local_30);
+          if ((iVar1 != 0) && (2 < rtw_drv_log_level)) {
+            printk("%s%sRTW: WARN %s: mask logical efuse FAIL!\n",&_LC1,&_LC1,
+                   "rtw_halmac_read_logical_efuse_map");
+          }
+        }
+      }
+      else {
+        uVar2 = 0xffffffff;
+      }
+    }
+    else {
+      FUN_000b4bd2(param_1,2);
+      uVar2 = 0xffffffff;
+    }
+  }
+  else {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}

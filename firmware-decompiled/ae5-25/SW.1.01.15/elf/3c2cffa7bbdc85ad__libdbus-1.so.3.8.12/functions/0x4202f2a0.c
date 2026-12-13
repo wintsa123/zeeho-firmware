@@ -1,0 +1,24 @@
+// 功能：功能未能确认；可见对 close、__errno_location 的调用。
+// 名称：FUN_4202f2a0
+// 地址：0x4202f2a0
+// 组件：libdbus-1.so.3.8.12
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_4202f2a0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  do {
+    iVar2 = close(param_1);
+    if (-1 < iVar2) {
+      return 1;
+    }
+    piVar1 = __errno_location();
+  } while (*piVar1 == 4);
+  uVar3 = FUN_42031990();
+  dbus_set_error(param_2,uVar3,"Could not close fd %d",param_1,param_4);
+  return 0;
+}

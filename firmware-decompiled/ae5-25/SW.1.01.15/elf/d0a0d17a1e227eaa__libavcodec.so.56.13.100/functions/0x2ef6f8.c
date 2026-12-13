@@ -1,0 +1,18 @@
+// 功能：功能未能确认；函数体调用了 FUN_002cc060。
+// 名称：FUN_002ef6f8
+// 地址：0x2ef6f8
+// 组件：libavcodec.so.56.13.100
+// 反编译器：Ghidra 12.2
+
+void FUN_002ef6f8(int param_1,int *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = *param_2;
+  iVar2 = param_2[1];
+  FUN_002cc060(param_1,iVar1,iVar2,param_3,param_3,param_3,param_4);
+  FUN_002cc060(param_1 + 8,iVar1 + 8,iVar2 + 8);
+  return;
+}

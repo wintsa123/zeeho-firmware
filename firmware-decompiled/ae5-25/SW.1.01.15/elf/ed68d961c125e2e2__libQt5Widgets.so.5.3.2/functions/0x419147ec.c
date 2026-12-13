@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见对 QWidgetTextControl::document、QTextDocument::defaultTextOption 的调用。
+// 名称：FUN_419147ec
+// 地址：0x419147ec
+// 组件：libQt5Widgets.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_419147ec(int param_1)
+
+{
+  QTextOption *pQVar1;
+  uint uVar2;
+  uint uVar3;
+  QTextOption QStack_24;
+  byte local_23;
+
+  pQVar1 = (QTextOption *)QWidgetTextControl::document(*(QWidgetTextControl **)(param_1 + 0x18c));
+  QTextDocument::defaultTextOption();
+  uVar2 = (uint)local_23;
+  uVar3 = 0;
+  if (*(int *)(param_1 + 0x1a0) != 0) {
+    uVar3 = *(uint *)(param_1 + 0x1a4) & 0xf;
+  }
+  local_23 = local_23 & 0xf0 | (byte)uVar3;
+  if ((uVar2 & 0xf) != uVar3) {
+    QTextDocument::setDefaultTextOption(pQVar1);
+  }
+  QTextOption::~QTextOption(&QStack_24);
+  return;
+}

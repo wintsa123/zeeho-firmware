@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 __throw_bad_cast 的调用。
+// 名称：fill
+// 地址：0x41ceafa4
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* std::wios::fill(wchar_t) */
+
+undefined4 std::wios::fill(wchar_t param_1)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  undefined4 in_r1;
+
+  if (*(char *)(param_1 + L'x') != '\0') {
+    uVar1 = *(undefined4 *)(param_1 + L't');
+    *(undefined4 *)(param_1 + L't') = in_r1;
+    return uVar1;
+  }
+  piVar2 = *(int **)(param_1 + L'\x80');
+  if (piVar2 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    __throw_bad_cast();
+  }
+  uVar1 = (**(code **)(*piVar2 + 0x28))(piVar2,0x20);
+  *(undefined4 *)(param_1 + L't') = in_r1;
+  *(undefined1 *)(param_1 + L'x') = 1;
+  return uVar1;
+}

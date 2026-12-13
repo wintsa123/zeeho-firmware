@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 ASN1_add_oid_module、ASN1_add_stable_module 的调用。
+// 名称：OPENSSL_load_builtin_modules
+// 地址：0xa26b0
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void OPENSSL_load_builtin_modules(void)
+
+{
+  ASN1_add_oid_module();
+  ASN1_add_stable_module();
+  ENGINE_add_conf_module();
+  EVP_add_alg_module();
+  CONF_module_add("ssl_conf",FUN_000a2fe0 + 1,&LAB_000a2fd0_1);
+  return;
+}

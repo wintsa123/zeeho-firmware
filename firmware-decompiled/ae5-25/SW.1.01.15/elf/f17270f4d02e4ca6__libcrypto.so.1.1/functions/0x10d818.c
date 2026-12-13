@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 OPENSSL_init_crypto、OBJ_NAME_do_all 的调用。
+// 名称：EVP_MD_do_all
+// 地址：0x10d818
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+void EVP_MD_do_all(fn *fn,void *arg)
+
+{
+  void *local_18;
+  fn *pfStack_14;
+
+  OPENSSL_init_crypto(8,0,0);
+  local_18 = arg;
+  pfStack_14 = fn;
+  OBJ_NAME_do_all(1,(fn *)&LAB_0010d6a4_1,&local_18);
+  return;
+}

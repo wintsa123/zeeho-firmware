@@ -1,0 +1,15 @@
+// 功能：构造 CRTLogSystemInterface 对象。
+// 名称：CRTLogSystemInterface
+// 地址：0x3ad4e0
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::Utils::Logging::CRTLogSystemInterface::CRTLogSystemInterface() */
+
+CRTLogSystemInterface * __thiscall
+Aws::Utils::Logging::CRTLogSystemInterface::CRTLogSystemInterface(CRTLogSystemInterface *this)
+
+{
+  *(undefined **)this = &DAT_0065f928;
+  return this;
+}

@@ -1,0 +1,33 @@
+// 功能：功能未能确认；可见对 odm_efuse_one_byte_read、printk 的调用。
+// 名称：phydm_get_thermal_trim_offset_8195b
+// 地址：0xf33a8
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_get_thermal_trim_offset_8195b(int param_1)
+
+{
+  char cVar1;
+  uint uVar2;
+  byte local_11 [5];
+
+  local_11[0] = 0xff;
+  odm_efuse_one_byte_read(param_1,0x1ef,local_11,0);
+  if (local_11[0] != 0xff) {
+    uVar2 = local_11[0] & 0x1f;
+    cVar1 = (char)(uVar2 >> 1);
+    if ((local_11[0] & 1) == 0) {
+      cVar1 = -cVar1;
+    }
+    *(char *)(param_1 + 0x401b) = cVar1;
+    *(byte *)(param_1 + 0x3fa8) = *(byte *)(param_1 + 0x3fa8) | 2;
+    local_11[0] = (byte)uVar2;
+  }
+  if (((((*(uint *)(param_1 + 0x718) & 0x20000000) != 0) && (3 < rtw_drv_log_level)) &&
+      (printk("%s%sRTW: [RF] [kfree] 8195b thermal trim flag:0x%02x\n",&_LC1,&_LC1,
+              *(undefined1 *)(param_1 + 0x3fa8)), (*(byte *)(param_1 + 0x3fa8) & 2) != 0)) &&
+     (((*(uint *)(param_1 + 0x718) & 0x20000000) != 0 && (3 < rtw_drv_log_level)))) {
+    printk("%s%sRTW: [RF] [kfree] 8195b thermal:%d\n",&_LC1,&_LC1,(int)*(char *)(param_1 + 0x401b));
+  }
+  return;
+}

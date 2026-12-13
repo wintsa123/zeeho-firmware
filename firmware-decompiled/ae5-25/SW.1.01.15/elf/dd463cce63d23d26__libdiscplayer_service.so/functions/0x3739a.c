@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见函数指针操作。
+// 名称：DVD_Get_PlayerParentalLevel
+// 地址：0x3739a
+// 组件：libdiscplayer_service.so
+// 反编译器：Ghidra 12.2
+
+/* spdiscplayer::DiscPlayer::DVD_Get_PlayerParentalLevel(unsigned int*) */
+
+void __thiscall
+spdiscplayer::DiscPlayer::DVD_Get_PlayerParentalLevel(DiscPlayer *this,uint *param_1)
+
+{
+  (*(code *)&LAB_00028aac)(param_1);
+  return;
+}

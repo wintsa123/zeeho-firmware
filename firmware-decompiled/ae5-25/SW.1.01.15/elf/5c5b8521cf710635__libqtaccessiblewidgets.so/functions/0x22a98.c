@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见对 QAbstractItemView::model、QVariant::toString 的调用。
+// 名称：FUN_00022a98
+// 地址：0x22a98
+// 组件：libqtaccessiblewidgets.so
+// 反编译器：Ghidra 12.2
+
+int * FUN_00022a98(int *param_1,int param_2,int param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+  int local_34;
+  QVariant aQStack_30 [20];
+
+  FUN_0001e79c(param_2 + 0xc);
+  piVar1 = (int *)QAbstractItemView::model();
+  *param_1 = (int)&QArrayData::shared_null;
+  if (param_3 == 0) {
+    (**(code **)(*piVar1 + 0x48))(aQStack_30,piVar1,param_2 + 0x14,0xb);
+    QVariant::toString();
+    iVar2 = *param_1;
+    *param_1 = local_34;
+    local_34 = iVar2;
+    FUN_0001b912(&local_34);
+    QVariant::~QVariant(aQStack_30);
+    if (*(int *)(*param_1 + 4) != 0) {
+      return param_1;
+    }
+    (**(code **)(*piVar1 + 0x48))(aQStack_30,piVar1,param_2 + 0x14);
+    QVariant::toString();
+    iVar2 = *param_1;
+    *param_1 = local_34;
+    local_34 = iVar2;
+    FUN_0001b912(&local_34);
+  }
+  else {
+    if (param_3 != 1) {
+      return param_1;
+    }
+    (**(code **)(*piVar1 + 0x48))(aQStack_30,piVar1,param_2 + 0x14,0xc);
+    QVariant::toString();
+    iVar2 = *param_1;
+    *param_1 = local_34;
+    local_34 = iVar2;
+    FUN_0001b912(&local_34);
+  }
+  QVariant::~QVariant(aQStack_30);
+  return param_1;
+}

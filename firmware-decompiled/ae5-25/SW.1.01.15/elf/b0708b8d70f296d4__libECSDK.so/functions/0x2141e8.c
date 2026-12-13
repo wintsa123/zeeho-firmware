@@ -1,0 +1,13 @@
+// 功能：功能未能确认。
+// 名称：X509_get_default_cert_dir_env
+// 地址：0x2141e8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+char * X509_get_default_cert_dir_env(void)
+
+{
+  return "SSL_CERT_DIR";
+}

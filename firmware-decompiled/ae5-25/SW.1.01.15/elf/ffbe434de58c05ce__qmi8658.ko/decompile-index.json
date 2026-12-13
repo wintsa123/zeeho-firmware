@@ -1,0 +1,421 @@
+{
+  "target_sha256": "ffbe434de58c05ced8de63032749ea482d41b494dfe0a21869be012c344d566d",
+  "input_sha256": "ffbe434de58c05ced8de63032749ea482d41b494dfe0a21869be012c344d566d",
+  "component": "qmi8658.ko",
+  "language": "ARM:LE:32:v8",
+  "image_base": "00010000",
+  "function_counts": {
+    "written": 41,
+    "external": 39,
+    "entries": 80,
+    "functions": 41,
+    "unconfirmed": 33,
+    "truncated": 0
+  },
+  "external_index": "external-symbols.json",
+  "external_sha256": "658b3f411c81b05feae40be71371e68be68ffb1847ac7b6b5f478d628a11f830",
+  "functions": [
+    {
+      "address": "0x10024",
+      "name": "qmi8658_read_reg",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10024.c",
+      "sha256": "f4af1f98bce8431d013796a1cb619f9ab0a2d6fddcebfa514e6708f46954d7ff",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1007c",
+      "name": "FUN_0001007c",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1007c.c",
+      "sha256": "d8d64563e2b3921980ade314bc9a956cb12db669e7cd5a320aeecf7d66d5fd78",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x100bc",
+      "name": "qmi8658_read_accel_xyz",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x100bc.c",
+      "sha256": "23af7f4709f84721a99d0ce308d38331eeab0de57902e9ddba11c3a4bb051257",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10160",
+      "name": "qmi8658_read_gyro_xyz",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10160.c",
+      "sha256": "eba0f3d1f46c63bf51ab3948ba1756cb6674263e2888944aceb031412a8f7fa8",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10228",
+      "name": "show_sensordata_value",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10228.c",
+      "sha256": "ed0d99a2eed4f2c1f5c5666ad452f62068d0d55c8d969b3f8c0d7387675335a2",
+      "status": "written"
+    },
+    {
+      "address": "0x10270",
+      "name": "show_chipinfo_value",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10270.c",
+      "sha256": "b14c6ffedc8048f662eca1e7eb8cd45d255181292598c401e0f9e90b5d21e30d",
+      "status": "written"
+    },
+    {
+      "address": "0x10288",
+      "name": "qmi8658_acc_calibrate",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10288.c",
+      "sha256": "ac631c48adbb9c51cc7a656e30b2b74f366eaa3f6f13aa1ca1a1c4f4029dfacb",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x103d4",
+      "name": "qmi8658_enable_sensors",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x103d4.c",
+      "sha256": "40e992ddc378c982d00bbffe9b177ec7d402da6733823e6fb8303e8d49082354",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10510",
+      "name": "qmi8658_set_layout",
+      "block": ".text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10510.c",
+      "sha256": "476bde0967c1858015f7e564c062cc06ec7997234da07e51e84e4f9fe2522d73",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x105fc",
+      "name": "qmi8658_release",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x105fc.c",
+      "sha256": "fecba95f74ba046305f3d18dcb63203e4ddf840062d3474a82d5d6e80f157177",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1061a",
+      "name": "qmi8658_unlocked_ioctl",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1061a.c",
+      "sha256": "1ac1da0a483a48532440aa94af62d3951209cb29d216761524a98edac0c8cdee",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x106cc",
+      "name": "qmi8658_write_reg",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x106cc.c",
+      "sha256": "c4e9acaeddfe64abc40a0500208f32b30968dbefade3c395b1f05b6155cd2ea1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10702",
+      "name": "FUN_00010702",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10702.c",
+      "sha256": "3e88301b75525016bb7d4634a9344ad8f16f39ee94d021a1a4c21c2d4227b8e0",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x107bc",
+      "name": "qmi8658_setreg",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x107bc.c",
+      "sha256": "0546a0435d1f7d3657c1782fa68085a0ace9d42040cd9436c919576fc9756f1d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10854",
+      "name": "qmi8658_getreg",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10854.c",
+      "sha256": "243ca37a155e191da7099423af76c7789ac454e0bdf34ca7b941487f6b990ff5",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x1089c",
+      "name": "qmi8658_delay_show",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1089c.c",
+      "sha256": "ad9087d24282b6b04283ce96770907b3736a398390295753c034348f6e171a49",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x108d0",
+      "name": "qmi8658_enable_show",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x108d0.c",
+      "sha256": "bb4b5b839b3864f9a99bbf80c4b5651be80a883884047d1f2e4f8a15567f3c6d",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10904",
+      "name": "show_layout_value",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10904.c",
+      "sha256": "4968b101d8231142fa8e26a419f1ee6a808c30cbc76be9f979ecae7da878be49",
+      "status": "written"
+    },
+    {
+      "address": "0x10938",
+      "name": "FUN_00010938",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10938.c",
+      "sha256": "043294ea2487141ec1396417ddbdb873214c06fd8c9b3c4572ec9771e781e033",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x109c0",
+      "name": "qmi8658_delay_store",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x109c0.c",
+      "sha256": "4dadc1055cf00dd242a7eb256ae87695b38956b90f352cb63b8ccb90be22d49a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10a34",
+      "name": "qmi8658_gyro_delay_set",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10a34.c",
+      "sha256": "1a20bae4e842946ceeb6a7e693013902970abf3885147aa77bae015c13740d65",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10a40",
+      "name": "qmi8658_acc_delay_set",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10a40.c",
+      "sha256": "0c341f6cdeedd2f2769315645ed3c15e11d9206087e18e67cf417857015e8817",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10a4c",
+      "name": "show_dumpallreg_value",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10a4c.c",
+      "sha256": "bb07cbbd0882db7e711bd52b28d325bb90cbda81a24d2562184db39c00a464fe",
+      "status": "written"
+    },
+    {
+      "address": "0x10af8",
+      "name": "qmi8658_acc_write_cal_params",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10af8.c",
+      "sha256": "fd22ad570b41a781ff2bf0cb6694f5602fa3de67638d4066834d9216965caa5f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10b64",
+      "name": "qmi8658_open",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10b64.c",
+      "sha256": "191dc0fbcc75d105a49ddbf5198782285ded370655e124b798fe80295453e281",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10bbc",
+      "name": "FUN_00010bbc",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10bbc.c",
+      "sha256": "10b83b7ff071e5d3c98384cdf4cb5dd1d5e1672d0e80b3f76342f976d6b49411",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10c00",
+      "name": "acc_work_func",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10c00.c",
+      "sha256": "68e38fcc18756b6add28422e54e94b4549ef16b6bfeb7c53a24d82aa61488ba6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10d0c",
+      "name": "gyro_work_func",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10d0c.c",
+      "sha256": "dd3dfadfce3a858dd4b636a4c420cbaf47dcf67dc90bb065b09b33da148eeada",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10e18",
+      "name": "qmi8658_i2c_remove",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10e18.c",
+      "sha256": "4855394a906404f85d1e9efea621350092dc59d0108ea52d99c88b555227eba1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10e6c",
+      "name": "FUN_00010e6c",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10e6c.c",
+      "sha256": "3ca41417471af44be6049c8d1f4883a1009e5f62cf14eed6245a17cf0f8334af",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10f1e",
+      "name": "FUN_00010f1e",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10f1e.c",
+      "sha256": "88ab71620c93e1b45e51ceb5013ced86902090bcd5705bf618a81b2e38cf57d1",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x10f9e",
+      "name": "FUN_00010f9e",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x10f9e.c",
+      "sha256": "b84771d090616cdea460d0e4bc6b2eb57e62c0d6e4cb98fa299e6f73cd1a467f",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11074",
+      "name": "qmi8658_enable_store",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11074.c",
+      "sha256": "a9331f1f7bc50448b34447a8e3aba7d183b69325906546fa3d9d2fa076debb32",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x110dc",
+      "name": "qmi8658_gyro_enable_set",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x110dc.c",
+      "sha256": "f658e115c0c95ddf95da7d612889b6198006af55f0b0e7d7f9d3b33f7c4c83ac",
+      "status": "written"
+    },
+    {
+      "address": "0x110e6",
+      "name": "qmi8658_acc_enable_set",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x110e6.c",
+      "sha256": "19dfd8fb3a206c853efac7767094b219c33d7806c816862b47bbe8c7bcb39d50",
+      "status": "written"
+    },
+    {
+      "address": "0x110f0",
+      "name": "store_layout_value",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x110f0.c",
+      "sha256": "5641f2c5bb27a4eb34c6248423d44c6b6d20a0f9fc9130497e50e08d1b9fc524",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x11154",
+      "name": "qmi8658_initialize",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11154.c",
+      "sha256": "a4831295ddfa436fa04b473a818061d390ac3cdf93326b7b603abdca4c85eb7a",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x111ac",
+      "name": "show_init_imu_value",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x111ac.c",
+      "sha256": "25e907dc9f481f176b23ada2e197365afba92d0e3283346d80ca9876bb44631f",
+      "status": "written"
+    },
+    {
+      "address": "0x11218",
+      "name": "qmi8658_i2c_probe",
+      "block": ".text.unlikely",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11218.c",
+      "sha256": "ce5ef61c85b69ed2bffc6cab608e3e9287841848f2b703284ddb352f62bd59c6",
+      "unconfirmed": true,
+      "status": "written"
+    },
+    {
+      "address": "0x116d4",
+      "name": "init_module",
+      "block": ".init.text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x116d4.c",
+      "sha256": "9c1eab40b84d59e86e8fe5506e62f4d578f188a250a0f069665fdd8b1d7cfb04",
+      "status": "written"
+    },
+    {
+      "address": "0x11750",
+      "name": "cleanup_module",
+      "block": ".exit.text",
+      "mode": "Thumb",
+      "relative_path": "functions/0x11750.c",
+      "sha256": "6f67c01bf1796b68892d2121318db2e1656c11c6aa4824cc4cde530d869a400c",
+      "unconfirmed": true,
+      "status": "written"
+    }
+  ]
+}

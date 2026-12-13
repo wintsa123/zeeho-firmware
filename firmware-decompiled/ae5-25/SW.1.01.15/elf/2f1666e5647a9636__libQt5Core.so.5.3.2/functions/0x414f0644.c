@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x20 处的操作。
+// 名称：FUN_414f0644
+// 地址：0x414f0644
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_414f0644(int param_1,int param_2)
+
+{
+  undefined1 *puVar2;
+  undefined1 *puVar1;
+  uint uVar3;
+  int iVar4;
+
+  if ((param_1 == 0) || (param_2 == 0)) {
+    iVar4 = 1;
+  }
+  else {
+    iVar4 = *(int *)(param_1 + 0x70);
+    if (iVar4 == 0) {
+      if (*(int *)(param_1 + 0x6c) == 0) {
+        iVar4 = FUN_414ee6b8(param_1,0x80,0x1c,0,0);
+        puVar2 = (undefined1 *)(iVar4 + 0x2a);
+        do {
+          puVar1 = puVar2 + 1;
+          *puVar2 = 0;
+          puVar2 = puVar1;
+        } while (puVar1 != (undefined1 *)(iVar4 + 0x6a));
+        *(undefined4 *)(param_1 + 0x20) = 0;
+        *(undefined4 *)(param_1 + 0x24) = 0;
+        *(undefined4 *)(param_1 + 0x6c) = 1;
+      }
+      uVar3 = 0;
+      do {
+        *(char *)(param_2 + uVar3) =
+             (char)(*(uint *)(param_1 + ((int)uVar3 >> 2) * 4) >> ((~uVar3 & 3) << 3));
+        uVar3 = uVar3 + 1;
+      } while (uVar3 != 0x1c);
+      return 0;
+    }
+  }
+  return iVar4;
+}

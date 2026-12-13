@@ -1,0 +1,20 @@
+// 功能：取得对象地址。
+// 名称：__addressof<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>
+// 地址：0x305738
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::__detail::_Hash_node<std::pair<std::__cxx11::string const, std::__cxx11::string >, true>*
+   std::__addressof<std::__detail::_Hash_node<std::pair<std::__cxx11::string const,
+   std::__cxx11::string >, true> >(std::__detail::_Hash_node<std::pair<std::__cxx11::string const,
+   std::__cxx11::string >, true>&) */
+
+_Hash_node *
+std::
+__addressof<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>
+          (_Hash_node *param_1)
+
+{
+  return param_1;
+}

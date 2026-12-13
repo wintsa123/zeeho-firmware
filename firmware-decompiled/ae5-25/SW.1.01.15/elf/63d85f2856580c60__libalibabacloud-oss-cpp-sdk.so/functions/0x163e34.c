@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 AlibabaCloud::OSS::LifecycleRule::setPrefix 的调用。
+// 名称：setPrefix
+// 地址：0x163e34
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+void __thiscall AlibabaCloud::OSS::LifecycleRule::setPrefix(LifecycleRule *this,string *param_1)
+
+{
+  setPrefix(this,param_1);
+  return;
+}

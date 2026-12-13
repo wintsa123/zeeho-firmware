@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 __throw_bad_cast 的调用。
+// 名称：operator<<
+// 地址：0x41cffcdc
+// 组件：libstdc++.so.6.0.28
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::wostream& std::TEMPNAMEPLACEHOLDERVALUE(std::wostream&, std::_Setfill<wchar_t>) */
+
+wostream * std::operator<<(wostream *param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+
+  iVar2 = *(int *)(*(int *)param_1 + -0xc);
+  if (param_1[iVar2 + 0x78] == (wostream)0x0) {
+    piVar1 = *(int **)(param_1 + iVar2 + 0x80);
+    if (piVar1 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      __throw_bad_cast();
+    }
+    (**(code **)(*piVar1 + 0x28))(piVar1,0x20);
+    param_1[iVar2 + 0x78] = (wostream)0x1;
+  }
+  *(undefined4 *)(param_1 + iVar2 + 0x74) = param_2;
+  return param_1;
+}

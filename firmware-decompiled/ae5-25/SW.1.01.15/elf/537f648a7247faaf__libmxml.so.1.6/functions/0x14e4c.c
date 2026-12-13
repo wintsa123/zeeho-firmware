@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
+// 名称：mxmlSetElement
+// 地址：0x14e4c
+// 组件：libmxml.so.1.6
+// 反编译器：Ghidra 12.2
+
+undefined4 mxmlSetElement(int *param_1,char *param_2)
+
+{
+  char *pcVar1;
+  undefined4 uVar2;
+
+  if (((param_1 == (int *)0x0) || (*param_1 != 0)) || (param_2 == (char *)0x0)) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    if ((void *)param_1[6] != (void *)0x0) {
+      free((void *)param_1[6]);
+    }
+    pcVar1 = strdup(param_2);
+    param_1[6] = (int)pcVar1;
+    uVar2 = 0;
+  }
+  return uVar2;
+}

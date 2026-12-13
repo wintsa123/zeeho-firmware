@@ -1,0 +1,43 @@
+// 功能：功能未能确认；可见对 getpid 的调用。
+// 名称：FUN_000303a8
+// 地址：0x303a8
+// 组件：libblkid.so.1.1.0
+// 反编译器：Ghidra 12.2
+
+int FUN_000303a8(char *param_1)
+
+{
+  FILE *pFVar1;
+  __pid_t _Var2;
+  int iVar3;
+  longlong lVar4;
+
+  if (((param_1 == (char *)0x0) || (*param_1 == '\0')) || (*(int *)(param_1 + 0x98) << 0x1a < 0)) {
+    return 0;
+  }
+  iVar3 = *(int *)(param_1 + 0xa0);
+  if (iVar3 == 0) {
+    lVar4 = FUN_00036f54();
+    pFVar1 = stderr;
+    if (lVar4 == 0) {
+      if (-1 < DAT_0004f8a4 << 0x1d) {
+        return 0;
+      }
+      _Var2 = getpid();
+      fprintf(pFVar1,"%d: %s: %8s: ",_Var2,"loopdev","CXT");
+      FUN_0003034c(param_1,"sysfs: failed devname to devno");
+    }
+    else {
+      iVar3 = FUN_000363a4((int)lVar4,(int)((ulonglong)lVar4 >> 0x20),0,0);
+      *(int *)(param_1 + 0xa0) = iVar3;
+      pFVar1 = stderr;
+      if ((iVar3 == 0) && (DAT_0004f8a4 << 0x1d < 0)) {
+        _Var2 = getpid();
+        fprintf(pFVar1,"%d: %s: %8s: ",_Var2,"loopdev","CXT");
+        FUN_0003034c(param_1,"sysfs: init failed");
+        iVar3 = *(int *)(param_1 + 0xa0);
+      }
+    }
+  }
+  return iVar3;
+}

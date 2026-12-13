@@ -1,0 +1,19 @@
+// 功能：构造 QPageLayout 对象。
+// 名称：QPageLayout
+// 地址：0x41b76eb8
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+/* QPageLayout::QPageLayout() */
+
+QPageLayout * __thiscall QPageLayout::QPageLayout(QPageLayout *this)
+
+{
+  void *pvVar1;
+
+  pvVar1 = operator_new(0x4c);
+  FUN_41b76668();
+  *(void **)this = pvVar1;
+  FUN_41ade9bc(pvVar1);
+  return this;
+}

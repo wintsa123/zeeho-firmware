@@ -1,0 +1,17 @@
+// 功能：析构 weak_ptr 对象。
+// 名称：~weak_ptr
+// 地址：0x2b140a
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* std::weak_ptr<std::__future_base::_State_baseV2>::~weak_ptr() */
+
+weak_ptr<std::__future_base::_State_baseV2> * __thiscall
+std::weak_ptr<std::__future_base::_State_baseV2>::~weak_ptr
+          (weak_ptr<std::__future_base::_State_baseV2> *this)
+
+{
+  __weak_ptr<std::__future_base::_State_baseV2,(__gnu_cxx::_Lock_policy)2>::~__weak_ptr
+            ((__weak_ptr<std::__future_base::_State_baseV2,(__gnu_cxx::_Lock_policy)2> *)this);
+  return this;
+}

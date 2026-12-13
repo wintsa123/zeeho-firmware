@@ -1,0 +1,353 @@
+[
+  {
+    "address": "0x14000",
+    "name": "input_allocate_device",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::input_allocate_device",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14004",
+    "name": "misc_deregister",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::misc_deregister",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14008",
+    "name": "i2c_new_device",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::i2c_new_device",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1400c",
+    "name": "i2c_get_adapter",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::i2c_get_adapter",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14010",
+    "name": "__msecs_to_jiffies",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__msecs_to_jiffies",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14014",
+    "name": "snprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::snprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1401c",
+    "name": "scnprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::scnprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14020",
+    "name": "input_unregister_device",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::input_unregister_device",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14024",
+    "name": "memcpy",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::memcpy",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14028",
+    "name": "kfree",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::kfree",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1402c",
+    "name": "input_free_device",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::input_free_device",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14030",
+    "name": "input_register_device",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::input_register_device",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14034",
+    "name": "queue_delayed_work_on",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::queue_delayed_work_on",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14038",
+    "name": "kmem_cache_alloc",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::kmem_cache_alloc",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1403c",
+    "name": "i2c_register_driver",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::i2c_register_driver",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14040",
+    "name": "__aeabi_idiv",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__aeabi_idiv",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14048",
+    "name": "mutex_lock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::mutex_lock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1404c",
+    "name": "input_set_capability",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::input_set_capability",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14050",
+    "name": "sysfs_create_group",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sysfs_create_group",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14054",
+    "name": "sscanf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sscanf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14058",
+    "name": "printk",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::printk",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1405c",
+    "name": "__mutex_init",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__mutex_init",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14060",
+    "name": "__memzero",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::__memzero",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14064",
+    "name": "misc_register",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::misc_register",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14068",
+    "name": "input_event",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::input_event",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1406c",
+    "name": "input_set_abs_params",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::input_set_abs_params",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14070",
+    "name": "sensors_classdev_register",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sensors_classdev_register",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14074",
+    "name": "nonseekable_open",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::nonseekable_open",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14078",
+    "name": "sysfs_remove_group",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sysfs_remove_group",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1407c",
+    "name": "sprintf",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sprintf",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14080",
+    "name": "mutex_unlock",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::mutex_unlock",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14084",
+    "name": "cancel_delayed_work_sync",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::cancel_delayed_work_sync",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14088",
+    "name": "init_timer_key",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::init_timer_key",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1408c",
+    "name": "sensors_classdev_unregister",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::sensors_classdev_unregister",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14094",
+    "name": "i2c_smbus_write_byte_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::i2c_smbus_write_byte_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x14098",
+    "name": "i2c_smbus_read_i2c_block_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::i2c_smbus_read_i2c_block_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x1409c",
+    "name": "i2c_del_driver",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::i2c_del_driver",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x140a4",
+    "name": "i2c_smbus_read_byte_data",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::i2c_smbus_read_byte_data",
+    "old_status": "truncated",
+    "status": "external"
+  },
+  {
+    "address": "0x140a8",
+    "name": "msleep",
+    "block": "EXTERNAL",
+    "mode": "ARM",
+    "qualified_name": "<EXTERNAL>::msleep",
+    "old_status": "truncated",
+    "status": "external"
+  }
+]

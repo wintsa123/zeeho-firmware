@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 QMapDataBase::createData、QMapDataBase::recalcMostLeftNode 的调用。
+// 名称：FUN_00013078
+// 地址：0x13078
+// 组件：libqnmbearer.so
+// 反编译器：Ghidra 12.2
+
+int * FUN_00013078(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  uint *puVar3;
+  int iVar4;
+
+  iVar1 = FUN_00012f78(*param_2);
+  if (iVar1 == 0) {
+    iVar1 = QMapDataBase::createData();
+    iVar4 = *param_2;
+    *param_1 = iVar1;
+    if (*(int *)(iVar4 + 0xc) != 0) {
+      uVar2 = FUN_00013000(*(int *)(iVar4 + 0xc),iVar1);
+      *(undefined4 *)(iVar1 + 0xc) = uVar2;
+      puVar3 = *(uint **)(*param_1 + 0xc);
+      *puVar3 = *puVar3 & 3 | *param_1 + 8U;
+      QMapDataBase::recalcMostLeftNode();
+    }
+  }
+  else {
+    *param_1 = *param_2;
+  }
+  return param_1;
+}

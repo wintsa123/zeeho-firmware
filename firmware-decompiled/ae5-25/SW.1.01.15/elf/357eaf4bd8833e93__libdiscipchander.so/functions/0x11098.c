@@ -1,0 +1,20 @@
+// 功能：功能未能确认；可见将 0xffffffc5 写入 param_1 偏移 4 处的操作。
+// 名称：IPC_DiscCallBk_DICallBkFunc_Handler
+// 地址：0x11098
+// 组件：libdiscipchander.so
+// 反编译器：Ghidra 12.2
+
+undefined4 IPC_DiscCallBk_DICallBkFunc_Handler(int param_1)
+
+{
+  undefined4 uVar1;
+
+  if (*(code **)(param_1 + 8) == (code *)0x0) {
+    *(undefined4 *)(param_1 + 4) = 0xffffffc5;
+  }
+  else {
+    uVar1 = (**(code **)(param_1 + 8))(*(undefined4 *)(param_1 + 0xc));
+    *(undefined4 *)(param_1 + 4) = uVar1;
+  }
+  return 0;
+}

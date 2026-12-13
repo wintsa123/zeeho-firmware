@@ -1,0 +1,95 @@
+// 功能：功能未能确认；检查条件 param_1 < 0xc2。
+// 名称：FUN_41592f5a
+// 地址：0x41592f5a
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_41592f5a(uint param_1,undefined4 *param_2,undefined4 *param_3,int param_4)
+
+{
+  int iVar1;
+  uint *puVar2;
+  uint uVar3;
+  byte *pbVar4;
+  uint uVar5;
+
+  if (-1 < (int)(param_1 << 0x18)) {
+    puVar2 = (uint *)*param_2;
+    *param_2 = puVar2 + 1;
+    *puVar2 = param_1;
+    return 1;
+  }
+  if (param_1 < 0xc2) {
+    return -1;
+  }
+  if (param_1 < 0xe0) {
+    param_1 = param_1 & 0x1f;
+    uVar5 = 0x80;
+    iVar1 = 2;
+  }
+  else if (param_1 < 0xf0) {
+    param_1 = param_1 & 0xf;
+    uVar5 = 0x800;
+    iVar1 = 3;
+  }
+  else {
+    if (0xf4 < param_1) {
+      return -1;
+    }
+    param_1 = param_1 & 7;
+    uVar5 = 0x10000;
+    iVar1 = 4;
+  }
+  pbVar4 = (byte *)*param_3;
+  param_4 = param_4 - (int)pbVar4;
+  if (param_4 < iVar1 + -1) {
+    if ((0 < param_4) && ((*pbVar4 & 0xc0) != 0x80)) {
+      return -1;
+    }
+    if (param_4 != 2) {
+      return -2;
+    }
+    if ((pbVar4[1] & 0xc0) == 0x80) {
+      return -2;
+    }
+    return -1;
+  }
+  if ((*pbVar4 & 0xc0) != 0x80) {
+    return -1;
+  }
+  uVar3 = *pbVar4 & 0x3f | param_1 << 6;
+  if (iVar1 == 2) {
+    if (uVar3 < uVar5) {
+      return -1;
+    }
+  }
+  else {
+    if ((pbVar4[1] & 0xc0) != 0x80) {
+      return -1;
+    }
+    uVar3 = pbVar4[1] & 0x3f | uVar3 << 6;
+    if (iVar1 == 4) {
+      if ((pbVar4[2] & 0xc0) != 0x80) {
+        return -1;
+      }
+      uVar3 = pbVar4[2] & 0x3f | uVar3 << 6;
+    }
+    if (uVar3 < uVar5) {
+      return -1;
+    }
+    if (uVar3 - 0xd800 < 0x800) {
+      return -1;
+    }
+    if (0x10ffff < uVar3) {
+      return -1;
+    }
+    puVar2 = (uint *)*param_2;
+    if (0xffff < uVar3) goto LAB_41593034;
+  }
+  puVar2 = (uint *)*param_2;
+LAB_41593034:
+  *param_2 = puVar2 + 1;
+  *puVar2 = uVar3;
+  *param_3 = pbVar4 + iVar1 + -1;
+  return iVar1;
+}

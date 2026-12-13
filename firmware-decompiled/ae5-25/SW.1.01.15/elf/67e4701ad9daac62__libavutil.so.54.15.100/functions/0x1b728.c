@@ -1,0 +1,35 @@
+// 功能：功能未能确认；可见对 av_mallocz、DataMemoryBarrier 的调用。
+// 名称：av_buffer_ref
+// 地址：0x1b728
+// 组件：libavutil.so.54.15.100
+// 反编译器：Ghidra 12.2
+
+int * av_buffer_ref(int *param_1)
+
+{
+  bool bVar1;
+  int *piVar2;
+  int iVar3;
+  int *piVar4;
+  int iVar5;
+  int iVar6;
+
+  piVar2 = (int *)av_mallocz(0xc);
+  if (piVar2 != (int *)0x0) {
+    iVar3 = *param_1;
+    iVar5 = param_1[1];
+    iVar6 = param_1[2];
+    *piVar2 = iVar3;
+    piVar2[1] = iVar5;
+    piVar2[2] = iVar6;
+    DataMemoryBarrier(0x1b);
+    piVar4 = (int *)(iVar3 + 8);
+    do {
+      ExclusiveAccess(piVar4);
+      bVar1 = (bool)hasExclusiveAccess(piVar4);
+    } while (!bVar1);
+    *piVar4 = *piVar4 + 1;
+    DataMemoryBarrier(0x1b);
+  }
+  return piVar2;
+}

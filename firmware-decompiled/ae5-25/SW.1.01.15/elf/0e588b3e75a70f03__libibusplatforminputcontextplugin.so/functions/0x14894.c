@@ -1,0 +1,14 @@
+// 功能：功能未能确认；函数体调用了 FUN_000147b4。
+// 名称：FUN_00014894
+// 地址：0x14894
+// 组件：libibusplatforminputcontextplugin.so
+// 反编译器：Ghidra 12.2
+
+int FUN_00014894(int param_1)
+
+{
+  FUN_000147b4(param_1 + 0x10);
+  FUN_000147b4(param_1 + 8);
+  FUN_000147b4(param_1 + 4);
+  return param_1;
+}

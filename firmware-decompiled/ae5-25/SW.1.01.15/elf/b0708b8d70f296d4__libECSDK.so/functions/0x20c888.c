@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 ENGINE_get_ciphers、ERR_put_error 的调用。
+// 名称：ENGINE_get_cipher
+// 地址：0x20c888
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+EVP_CIPHER * ENGINE_get_cipher(ENGINE *e,int nid)
+
+{
+  ENGINE_CIPHERS_PTR pEVar1;
+  int iVar2;
+  EVP_CIPHER *local_14;
+
+  pEVar1 = ENGINE_get_ciphers(e);
+  if ((pEVar1 == (ENGINE_CIPHERS_PTR)0x0) ||
+     (iVar2 = (*pEVar1)(e,&local_14,(int **)0x0,nid), iVar2 == 0)) {
+    ERR_put_error(0x26,0xb9,0x92,"tb_cipher.c",0x7e);
+    local_14 = (EVP_CIPHER *)0x0;
+  }
+  return local_14;
+}

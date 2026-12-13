@@ -1,0 +1,31 @@
+// 功能：功能未能确认；函数体调用了 FUN_00024694、FUN_00025848。
+// 名称：FUN_00025bfc
+// 地址：0x25bfc
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+int FUN_00025bfc(undefined4 param_1,undefined4 param_2,undefined4 param_3,int *param_4,int *param_5,
+                int param_6,int param_7)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint local_40;
+  undefined1 auStack_3c [32];
+
+  FUN_00024694(auStack_3c,param_1,param_2);
+  local_40 = *param_5 + param_6;
+  uVar2 = param_7 + local_40;
+  iVar1 = FUN_00025848(auStack_3c,param_3,1,0,local_40,uVar2,&local_40);
+  if (iVar1 == 0) {
+    if (param_4 == (int *)0x0) {
+      iVar1 = 0;
+      if (local_40 < uVar2) {
+        iVar1 = 0xc;
+      }
+      return iVar1;
+    }
+    *param_4 = uVar2 - local_40;
+  }
+  return iVar1;
+}

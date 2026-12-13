@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 QCoreApplication::removeTranslator 的调用。
+// 名称：removeTranslator
+// 地址：0x42128ad4
+// 组件：libsysset.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void QCoreApplication::removeTranslator(QTranslator *param_1)
+
+{
+  removeTranslator(param_1);
+  return;
+}

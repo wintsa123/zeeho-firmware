@@ -1,0 +1,85 @@
+// 功能：功能未能确认；可见对 QArrayData::allocate 的调用。
+// 名称：FUN_41b4ddfc
+// 地址：0x41b4ddfc
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41b4ddfc(int *param_1,uint param_2,uint param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  undefined4 *puVar4;
+  uint *puVar5;
+  uint uVar6;
+  undefined4 *puVar7;
+  int iVar8;
+
+  if (param_3 == 0) {
+    puVar5 = &QArrayData::shared_null;
+  }
+  else {
+    puVar5 = (uint *)*param_1;
+    if (((puVar5[2] & 0x7fffffff) == param_3) && (*puVar5 < 2)) {
+      puVar7 = (undefined4 *)(puVar5[1] * 0x14 + puVar5[3] + (int)puVar5);
+      puVar4 = (undefined4 *)((int)puVar5 + param_2 * 0x14 + puVar5[3]);
+      if ((int)puVar5[1] < (int)param_2) {
+        for (; puVar4 != puVar7; puVar7 = puVar7 + 5) {
+          *puVar7 = &QArrayData::shared_null;
+          puVar7[3] = &QArrayData::shared_null;
+          puVar7[4] = 0;
+          puVar7[1] = &QListData::shared_null;
+          puVar7[2] = &QArrayData::shared_null;
+        }
+      }
+      else {
+        for (; puVar4 != puVar7; puVar4 = puVar4 + 5) {
+          FUN_41b4ce60();
+        }
+      }
+      puVar5[1] = param_2;
+    }
+    else {
+      puVar5 = (uint *)QArrayData::allocate(0x14,4,param_3,param_4,param_1,param_2,param_3);
+      iVar3 = *param_1;
+      iVar1 = *(int *)(iVar3 + 0xc);
+      iVar8 = iVar3 + iVar1;
+      puVar5[1] = param_2;
+      uVar2 = *(uint *)(iVar3 + 4);
+      if ((int)param_2 <= (int)uVar2) {
+        uVar2 = param_2;
+      }
+      iVar3 = uVar2 * 0x14 + iVar1 + iVar3;
+      uVar2 = puVar5[3];
+      for (iVar1 = iVar8; iVar3 != iVar1; iVar1 = iVar1 + 0x14) {
+        FUN_41b4cb50();
+      }
+      iVar1 = *param_1;
+      puVar4 = (undefined4 *)
+               ((int)puVar5 + (((uint)(iVar3 - iVar8) >> 2) * 0xccccccd & 0x3fffffff) * 0x14 + uVar2
+               );
+      if (*(int *)(iVar1 + 4) < (int)param_2) {
+        uVar2 = puVar5[1];
+        uVar6 = puVar5[3];
+        for (; puVar4 != (undefined4 *)(uVar2 * 0x14 + uVar6 + (int)puVar5); puVar4 = puVar4 + 5) {
+          *puVar4 = &QArrayData::shared_null;
+          puVar4[3] = &QArrayData::shared_null;
+          puVar4[4] = 0;
+          puVar4[1] = &QListData::shared_null;
+          puVar4[2] = &QArrayData::shared_null;
+        }
+      }
+      *(byte *)((int)puVar5 + 0xb) =
+           *(byte *)((int)puVar5 + 0xb) & 0x7f | *(byte *)(iVar1 + 0xb) & 0x80;
+    }
+  }
+  if ((uint *)*param_1 != puVar5) {
+    iVar1 = FUN_41ad6ab4();
+    if (iVar1 == 0) {
+      FUN_41b4830c(*param_1);
+    }
+    *param_1 = (int)puVar5;
+  }
+  return;
+}

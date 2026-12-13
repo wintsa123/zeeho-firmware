@@ -1,0 +1,14 @@
+// 功能：功能未能确认；可见对 rtw_odm_adaptivity_ver_msg、rtw_odm_adaptivity_en_msg 的调用。
+// 名称：rtw_odm_adaptivity_config_msg
+// 地址：0x60bf4
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_odm_adaptivity_config_msg(undefined4 param_1,undefined4 param_2)
+
+{
+  rtw_odm_adaptivity_ver_msg();
+  rtw_odm_adaptivity_en_msg(param_1,param_2);
+  rtw_odm_adaptivity_mode_msg(param_1,param_2);
+  return;
+}

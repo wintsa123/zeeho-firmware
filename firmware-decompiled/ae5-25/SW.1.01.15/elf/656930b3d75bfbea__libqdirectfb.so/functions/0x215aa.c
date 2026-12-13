@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 strlen、QString::fromLocal8Bit_helper 的调用。
+// 名称：FUN_000215aa
+// 地址：0x215aa
+// 组件：libqdirectfb.so
+// 反编译器：Ghidra 12.2
+
+char * FUN_000215aa(char *param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  char *__s;
+
+  iVar2 = *param_2;
+  __s = (char *)(iVar2 + *(int *)(iVar2 + 0xc));
+  if (__s == (char *)0x0) {
+    iVar1 = 0;
+  }
+  else {
+    for (iVar1 = 0; (*(int *)(iVar2 + 4) != iVar1 && (__s[iVar1] != '\0')); iVar1 = iVar1 + 1) {
+    }
+  }
+  if ((__s != (char *)0x0) && (iVar1 == -1)) {
+    strlen(__s);
+  }
+  QString::fromLocal8Bit_helper(param_1,(int)__s);
+  return param_1;
+}

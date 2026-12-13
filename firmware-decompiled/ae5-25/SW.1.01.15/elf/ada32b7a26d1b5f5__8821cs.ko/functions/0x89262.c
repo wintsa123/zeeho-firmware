@@ -1,0 +1,14 @@
+// 功能：功能未能确认；可见对 rtw_pm_set_lps 的调用。
+// 名称：FUN_00089262
+// 地址：0x89262
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void FUN_00089262(int param_1)
+
+{
+  *(undefined1 *)(*(int *)(param_1 + 0x14) + 0xd28) = 0;
+  rtw_pm_set_lps(param_1,*(undefined1 *)(param_1 + 0x2ae6));
+  FUN_000891bc(param_1,*(undefined1 *)(param_1 + 0x2eb4));
+  return;
+}

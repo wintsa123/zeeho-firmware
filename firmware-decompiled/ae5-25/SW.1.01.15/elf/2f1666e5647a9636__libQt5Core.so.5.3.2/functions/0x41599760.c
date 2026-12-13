@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、QMutex::QMutex 的调用。
+// 名称：FUN_41599760
+// 地址：0x41599760
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined * FUN_41599760(void)
+
+{
+  undefined *puVar1;
+  int iVar2;
+
+  if (DAT_4178d850 < -1) {
+    puVar1 = (undefined *)0x0;
+  }
+  else {
+    DataMemoryBarrier(0x1b);
+    if (((int)((uint)DAT_4178d854 << 0x1f) < 0) ||
+       (iVar2 = __cxa_guard_acquire(&DAT_4178d854), iVar2 == 0)) {
+      puVar1 = &DAT_4178d84c;
+    }
+    else {
+      QMutex::QMutex((QMutex *)&DAT_4178d84c,1);
+      DAT_4178d850 = -1;
+      __cxa_guard_release(&DAT_4178d854);
+      __aeabi_atexit(&DAT_4178d84c,0x4159987d,&DAT_4178cbf0);
+      puVar1 = &DAT_4178d84c;
+    }
+  }
+  return puVar1;
+}

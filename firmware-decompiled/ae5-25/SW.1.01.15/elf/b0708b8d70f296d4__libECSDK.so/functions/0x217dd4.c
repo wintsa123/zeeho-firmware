@@ -1,0 +1,17 @@
+// 功能：功能未能确认。
+// 名称：UI_method_get_closer
+// 地址：0x217dd4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int UI_method_get_closer(UI *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = 0;
+  if (param_1 != (UI *)0x0) {
+    iVar1 = *(int *)(param_1 + 0x14);
+  }
+  return iVar1;
+}

@@ -1,0 +1,25 @@
+// 功能：功能未能确认；函数体调用了 FUN_00070140、FUN_000746aa。
+// 名称：FUN_0007020c
+// 地址：0x7020c
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0007020c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined1 local_210 [4];
+  int local_20c;
+  undefined1 auStack_208 [512];
+
+  iVar1 = FUN_00070140(param_1,param_2,auStack_208,&local_20c);
+  if (iVar1 < 0) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    local_20c = local_20c << 1;
+    uVar2 = FUN_000746aa(1,local_210,&local_20c,param_3);
+  }
+  return uVar2;
+}

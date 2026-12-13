@@ -1,0 +1,36 @@
+// 功能：功能未能确认；函数体调用了 FUN_41bba66a、FUN_41bbf090。
+// 名称：FUN_41bbf244
+// 地址：0x41bbf244
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+void FUN_41bbf244(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3,undefined4 *param_4,
+                 undefined4 *param_5)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+
+  while ((param_1 != param_2 && (param_3 != param_4))) {
+    iVar1 = FUN_41bba66a(*param_3,*param_1);
+    if (iVar1 == 0) {
+      uVar2 = *param_1;
+      uVar3 = param_1[1];
+      param_1 = param_1 + 2;
+      *param_5 = uVar2;
+      param_5[1] = uVar3;
+    }
+    else {
+      uVar2 = *param_3;
+      uVar3 = param_3[1];
+      param_3 = param_3 + 2;
+      *param_5 = uVar2;
+      param_5[1] = uVar3;
+    }
+    param_5 = param_5 + 2;
+  }
+  uVar2 = FUN_41bbf090(param_1,param_2,param_5);
+  FUN_41bbf090(param_3,param_4,uVar2);
+  return;
+}

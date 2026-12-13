@@ -1,0 +1,24 @@
+// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_00020e90。
+// 名称：FUN_00074b14
+// 地址：0x74b14
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+int FUN_00074b14(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+
+  FUN_000204c8(2,"WPS: Building Message WSC_ACK",param_3,param_4,param_1,param_2,param_3);
+  iVar1 = FUN_00020e90(1000);
+  if ((iVar1 != 0) &&
+     ((((iVar2 = FUN_0007568c(), iVar2 != 0 || (iVar2 = FUN_0007583c(iVar1,0xd), iVar2 != 0)) ||
+       (iVar2 = FUN_00075870(param_1,iVar1), iVar2 != 0)) ||
+      ((iVar2 = FUN_000758a4(param_1,iVar1), iVar2 != 0 ||
+       (iVar2 = FUN_000756cc(iVar1,0,0,0,0), iVar2 != 0)))))) {
+    FUN_00020f40(iVar1);
+    iVar1 = 0;
+  }
+  return iVar1;
+}

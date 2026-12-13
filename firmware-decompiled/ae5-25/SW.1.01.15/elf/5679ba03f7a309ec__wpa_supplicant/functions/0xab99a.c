@@ -1,0 +1,22 @@
+// 功能：功能未能确认；函数体调用了 FUN_000ab7d4、FUN_000ab822。
+// 名称：FUN_000ab99a
+// 地址：0xab99a
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+int FUN_000ab99a(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined1 auStack_20 [20];
+
+  iVar1 = FUN_000ab7d4(param_2,param_3,auStack_20);
+  if (iVar1 == 0) {
+    iVar1 = FUN_000ab822(param_1,auStack_20,param_4);
+    iVar1 = -(uint)(iVar1 != 0);
+  }
+  else {
+    iVar1 = -1;
+  }
+  return iVar1;
+}

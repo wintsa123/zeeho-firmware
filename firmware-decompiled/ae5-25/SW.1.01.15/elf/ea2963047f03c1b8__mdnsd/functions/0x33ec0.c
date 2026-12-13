@@ -1,0 +1,24 @@
+// 功能：功能未能确认；函数体调用了 FUN_00031a66、FUN_00033c5c。
+// 名称：FUN_00033ec0
+// 地址：0x33ec0
+// 组件：mdnsd
+// 反编译器：Ghidra 12.2
+
+int FUN_00033ec0(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined1 auStack_39c [4];
+  undefined1 auStack_398 [4];
+  undefined2 local_394;
+  undefined4 local_38c;
+
+  FUN_00031a66(auStack_39c,0,0,0x29,0x1194,0x20,0,0,0);
+  local_394 = 0x1000;
+  local_38c = 0;
+  iVar1 = FUN_00033c5c(param_1,param_2,param_1 + 10,auStack_398,0x8000,param_3);
+  if (iVar1 == 0) {
+    FUN_0003cd9c(0,"ERROR: putDNSSECOption - PutResourceRecordTTLWithLimit");
+  }
+  return iVar1;
+}

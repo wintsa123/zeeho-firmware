@@ -1,0 +1,67 @@
+// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、__assert_fail 的调用。
+// 名称：FUN_001bd654
+// 地址：0x1bd654
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+undefined8 FUN_001bd654(char *param_1)
+
+{
+  char cVar1;
+  undefined8 uVar2;
+  ostringstream aoStack_d0 [200];
+
+  switch(param_1[8]) {
+  case '\0':
+    uVar2 = 0;
+    break;
+  case '\x01':
+    uVar2 = *(undefined8 *)param_1;
+    break;
+  case '\x02':
+    cVar1 = FUN_001bf308(param_1);
+    if (cVar1 != '\x01') {
+      std::__cxx11::ostringstream::ostringstream(aoStack_d0);
+      std::operator<<((ostream *)aoStack_d0,"LargestUInt out of Int64 range");
+                    /* WARNING: Subroutine does not return */
+      __assert_fail("false && oss.str().c_str()",
+                    "/home/chenjian/aliyun-oss-cpp-sdk-master/sdk/src/external/json/jsoncpp.cpp",
+                    0xcd7,
+                    "AlibabaCloud::OSS::Json::Value::Int64 AlibabaCloud::OSS::Json::Value::asInt64() const"
+                   );
+    }
+    uVar2 = *(undefined8 *)param_1;
+    break;
+  case '\x03':
+    cVar1 = FUN_001c3c42((int)*(undefined8 *)param_1,0,0x80000000,0xffffffff,0x7fffffff);
+    if (cVar1 != '\x01') {
+      std::__cxx11::ostringstream::ostringstream(aoStack_d0);
+      std::operator<<((ostream *)aoStack_d0,"double out of Int64 range");
+                    /* WARNING: Subroutine does not return */
+      __assert_fail("false && oss.str().c_str()",
+                    "/home/chenjian/aliyun-oss-cpp-sdk-master/sdk/src/external/json/jsoncpp.cpp",
+                    0xcda,
+                    "AlibabaCloud::OSS::Json::Value::Int64 AlibabaCloud::OSS::Json::Value::asInt64() const"
+                   );
+    }
+    uVar2 = __aeabi_d2lz(*(undefined4 *)param_1,*(undefined4 *)(param_1 + 4));
+    break;
+  default:
+    std::__cxx11::ostringstream::ostringstream(aoStack_d0);
+    std::operator<<((ostream *)aoStack_d0,"Value is not convertible to Int64.");
+                    /* WARNING: Subroutine does not return */
+    __assert_fail("false && oss.str().c_str()",
+                  "/home/chenjian/aliyun-oss-cpp-sdk-master/sdk/src/external/json/jsoncpp.cpp",0xce4
+                  ,
+                  "AlibabaCloud::OSS::Json::Value::Int64 AlibabaCloud::OSS::Json::Value::asInt64() const"
+                 );
+  case '\x05':
+    if (*param_1 == '\0') {
+      uVar2 = 0;
+    }
+    else {
+      uVar2 = 1;
+    }
+  }
+  return uVar2;
+}

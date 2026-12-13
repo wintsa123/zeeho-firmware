@@ -1,0 +1,42 @@
+// 功能：功能未能确认；函数体调用了 FUN_000e9ed4、FUN_000e3ad8。
+// 名称：FUN_000e9fa8
+// 地址：0xe9fa8
+// 组件：libasan.so.5.0.0
+// 反编译器：Ghidra 12.2
+
+void FUN_000e9fa8(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  uint uVar4;
+  undefined4 local_2c [2];
+
+  if (*(int *)(param_1 + 0x10) == 0) {
+    return;
+  }
+  uVar4 = 0;
+  do {
+    while( true ) {
+      uVar1 = FUN_000e9ed4(param_1 + 4,uVar4);
+      uVar2 = FUN_000e3ad8(0x11,uVar1,0);
+      iVar3 = FUN_000e3604(uVar2,local_2c);
+      if (iVar3 == 0) break;
+      if (DAT_00189984 == 0) goto LAB_000e9fe2;
+      uVar4 = uVar4 + 1;
+      FUN_000e6f10("Could not detach from thread %d (errno %d).\n",uVar1,local_2c[0]);
+      if (*(uint *)(param_1 + 0x10) <= uVar4) {
+        return;
+      }
+    }
+    if (1 < DAT_00189984) {
+      FUN_000e6f10("Detached from thread %d.\n",uVar1);
+    }
+LAB_000e9fe2:
+    uVar4 = uVar4 + 1;
+    if (*(uint *)(param_1 + 0x10) <= uVar4) {
+      return;
+    }
+  } while( true );
+}

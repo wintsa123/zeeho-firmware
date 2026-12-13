@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 _rtw_write8、printk 的调用。
+// 名称：FUN_000b1c98
+// 地址：0xb1c98
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void FUN_000b1c98(int param_1,uint param_2)
+
+{
+  if (param_2 < 5) {
+    _rtw_write8(param_1,*(undefined4 *)(&DAT_001219d8 + param_2 * 0x2c));
+  }
+  else {
+    if (1 < rtw_drv_log_level) {
+      printk("%s%sRTW: ERROR %s(%s) HW Port(%d) invalid\n",&_LC0,&_LC0,"hw_bcn_ctrl_set",
+             *(undefined4 *)(param_1 + 0x46a4),param_2);
+    }
+    warn_slowpath_null("../sdk/wifi/drivers/rtl8821cs/hal/rtl8821c/rtl8821c_ops.c",0x329);
+  }
+  return;
+}

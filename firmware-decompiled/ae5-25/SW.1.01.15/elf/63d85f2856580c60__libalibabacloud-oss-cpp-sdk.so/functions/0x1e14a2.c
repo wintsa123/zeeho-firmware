@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 base 的调用。
+// 名称：__niter_base<AlibabaCloud::OSS::Tag*,std::vector<AlibabaCloud::OSS::Tag,std::allocator<AlibabaCloud::OSS::Tag>>>
+// 地址：0x1e14a2
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* AlibabaCloud::OSS::Tag* std::__niter_base<AlibabaCloud::OSS::Tag*,
+   std::vector<AlibabaCloud::OSS::Tag, std::allocator<AlibabaCloud::OSS::Tag> >
+   >(__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Tag*, std::vector<AlibabaCloud::OSS::Tag,
+   std::allocator<AlibabaCloud::OSS::Tag> > >) */
+
+Tag * std::
+      __niter_base<AlibabaCloud::OSS::Tag*,std::vector<AlibabaCloud::OSS::Tag,std::allocator<AlibabaCloud::OSS::Tag>>>
+                (undefined4 param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 local_c;
+
+  local_c = param_1;
+  puVar1 = (undefined4 *)
+           __gnu_cxx::
+           __normal_iterator<AlibabaCloud::OSS::Tag*,std::vector<AlibabaCloud::OSS::Tag,std::allocator<AlibabaCloud::OSS::Tag>>>
+           ::base((__normal_iterator<AlibabaCloud::OSS::Tag*,std::vector<AlibabaCloud::OSS::Tag,std::allocator<AlibabaCloud::OSS::Tag>>>
+                   *)&local_c);
+  return (Tag *)*puVar1;
+}

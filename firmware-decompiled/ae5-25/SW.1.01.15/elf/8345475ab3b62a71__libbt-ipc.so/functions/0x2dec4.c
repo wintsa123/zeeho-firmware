@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 AT_INDICATE_HFP_VOICE_RECOGNITION_STATE 的调用。
+// 名称：AT_INDICATE_HFP_VOICE_RECOGNITION_STATE
+// 地址：0x2dec4
+// 组件：libbt-ipc.so
+// 反编译器：Ghidra 12.2
+
+void AT_INDICATE_HFP_VOICE_RECOGNITION_STATE(void)
+
+{
+  AT_INDICATE_HFP_VOICE_RECOGNITION_STATE();
+  return;
+}

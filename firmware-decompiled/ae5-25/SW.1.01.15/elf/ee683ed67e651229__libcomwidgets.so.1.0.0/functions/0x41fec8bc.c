@@ -1,0 +1,19 @@
+// 功能：发出 SpHomeIcon 的 itemClick 信号。
+// 名称：itemClick
+// 地址：0x41fec8bc
+// 组件：libcomwidgets.so.1.0.0
+// 反编译器：Ghidra 12.2
+
+/* SpHomeIcon::itemClick(QString) */
+
+void __thiscall SpHomeIcon::itemClick(SpHomeIcon *this,undefined4 param_2)
+
+{
+  void *local_10;
+  undefined4 uStack_c;
+
+  local_10 = (void *)0x0;
+  uStack_c = param_2;
+  QMetaObject::activate((QObject *)this,(QMetaObject *)&staticMetaObject,3,&local_10);
+  return;
+}

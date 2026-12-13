@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 sk_new、CRYPTO_malloc 的调用。
+// 名称：EVP_PBE_alg_add_type
+// 地址：0x1d475c
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int EVP_PBE_alg_add_type(int pbe_type,int pbe_nid,int cipher_nid,int md_nid,undefined1 *keygen)
+
+{
+  int *data;
+
+  if (((DAT_00372c14 == (_STACK *)0x0) &&
+      (DAT_00372c14 = sk_new((cmp *)&LAB_001d473c_1), DAT_00372c14 == (_STACK *)0x0)) ||
+     (data = CRYPTO_malloc(0x14,"evp_pbe.c",0xee), data == (int *)0x0)) {
+    ERR_put_error(6,0xa0,0x41,"evp_pbe.c",0xfb);
+    return 0;
+  }
+  *data = pbe_type;
+  data[1] = pbe_nid;
+  data[2] = cipher_nid;
+  data[3] = md_nid;
+  data[4] = (int)keygen;
+  sk_push(DAT_00372c14,data);
+  return 1;
+}

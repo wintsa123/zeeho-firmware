@@ -1,0 +1,13 @@
+// 功能：调用 printf 向标准输出写入格式化内容。
+// 名称：SetLogStatus
+// 地址：0x16c5c8
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+void SetLogStatus(int param_1)
+
+{
+  printf("mdns SetLogStatus=%d \n",param_1);
+  mDNS_DebugMode = param_1;
+  return;
+}

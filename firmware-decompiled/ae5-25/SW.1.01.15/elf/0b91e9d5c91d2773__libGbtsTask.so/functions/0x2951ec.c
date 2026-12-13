@@ -1,0 +1,24 @@
+// 功能：功能未能确认；函数体调用了 FUN_00294f38。
+// 名称：__kfifo_out_peek
+// 地址：0x2951ec
+// 组件：libGbtsTask.so
+// 反编译器：Ghidra 12.2
+
+uint __kfifo_out_peek(int *param_1,undefined4 param_2,uint param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+
+  iVar1 = __stack_chk_guard;
+  uVar2 = *param_1 - param_1[1];
+  if (param_3 <= uVar2) {
+    uVar2 = param_3;
+  }
+  FUN_00294f38(param_1,param_2,uVar2,param_1[1]);
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return uVar2;
+}

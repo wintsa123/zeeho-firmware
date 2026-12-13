@@ -1,0 +1,14 @@
+// 功能：通过过程链接表转发对 std::allocator_traits::construct 的调用。
+// 名称：construct<aws_host_address,aws_host_address_const&>
+// 地址：0x2fd6b4
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+void std::allocator_traits<Aws::Crt::StlAllocator<aws_host_address>>::
+     construct<aws_host_address,aws_host_address_const&>
+               (StlAllocator *param_1,aws_host_address *param_2,aws_host_address *param_3)
+
+{
+  construct<aws_host_address,aws_host_address_const&>(param_1,param_2,param_3);
+  return;
+}

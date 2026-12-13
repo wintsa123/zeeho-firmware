@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见对 printk、rtw_sctx_done_err 的调用。
+// 名称：rtw_ack_tx_done
+// 地址：0x5a074
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_ack_tx_done(int param_1)
+
+{
+  int local_c [2];
+
+  local_c[0] = param_1 + 0x174;
+  if (*(int *)(param_1 + 0x164) == 0) {
+    if (3 < rtw_drv_log_level) {
+      printk("%s%sRTW: %s ack_tx not set\n",&_LC1,&_LC1,"rtw_ack_tx_done");
+    }
+  }
+  else {
+    rtw_sctx_done_err(local_c);
+  }
+  return;
+}

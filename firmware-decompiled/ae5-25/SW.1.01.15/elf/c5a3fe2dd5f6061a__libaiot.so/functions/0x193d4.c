@@ -1,0 +1,12 @@
+// 功能：通过过程链接表转发对 mbedtls_pk_sign 的调用。
+// 名称：mbedtls_pk_sign
+// 地址：0x193d4
+// 组件：libaiot.so
+// 反编译器：Ghidra 12.2
+
+void mbedtls_pk_sign(void)
+
+{
+  mbedtls_pk_sign();
+  return;
+}

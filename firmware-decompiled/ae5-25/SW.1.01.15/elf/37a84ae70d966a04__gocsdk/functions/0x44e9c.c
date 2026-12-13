@@ -1,0 +1,32 @@
+// 功能：功能未能确认；可见对 operator_new 的调用。
+// 名称：FUN_00044e9c
+// 地址：0x44e9c
+// 组件：gocsdk
+// 反编译器：Ghidra 12.2
+
+void FUN_00044e9c(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = FUN_00044c5c();
+  if ((iVar2 == param_1 + 4) ||
+     (puVar3 = *(undefined1 **)(*(int *)(iVar2 + 0x14) + 4), puVar3 == (undefined1 *)0x0)) {
+    if (((webrtc::Config::default_value<webrtc::ExperimentalNs>()::def & 1) == 0) &&
+       (iVar2 = __cxa_guard_acquire(&webrtc::Config::default_value<webrtc::ExperimentalNs>()::def),
+       iVar2 != 0)) {
+      webrtc::Config::default_value<webrtc::ExperimentalNs>()::def = operator_new(1);
+      *webrtc::Config::default_value<webrtc::ExperimentalNs>()::def = 0;
+      __cxa_guard_release(&webrtc::Config::default_value<webrtc::ExperimentalNs>()::def);
+    }
+    puVar3 = webrtc::Config::default_value<webrtc::ExperimentalNs>()::def;
+  }
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(puVar3);
+  }
+  return;
+}

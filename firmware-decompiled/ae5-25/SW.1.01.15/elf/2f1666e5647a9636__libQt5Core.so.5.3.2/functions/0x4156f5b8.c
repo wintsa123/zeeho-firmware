@@ -1,0 +1,49 @@
+// 功能：功能未能确认；可见对 QHashData::detach_helper、QHashData::free_helper 的调用。
+// 名称：FUN_4156f5b8
+// 地址：0x4156f5b8
+// 组件：libQt5Core.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int * FUN_4156f5b8(int *param_1,int *param_2,QString *param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  QHashData *this;
+  int *piVar4;
+  int local_24 [2];
+
+  if (1 < *(uint *)((QHashData *)*param_1 + 8)) {
+    iVar1 = QHashData::detach_helper
+                      ((QHashData *)*param_1,(_func_void_Node_ptr_void_ptr *)&LAB_4156f12e_1,
+                       (_func_void_Node_ptr *)&LAB_4156f1d4_1,0x10,4);
+    iVar2 = FUN_414d5546(*param_1 + 8);
+    if (iVar2 == 0) {
+      QHashData::free_helper((QHashData *)*param_1,(_func_void_Node_ptr *)&LAB_4156f1d4_1);
+    }
+    *param_1 = iVar1;
+  }
+  piVar3 = (int *)FUN_4156f534(param_1,param_2,local_24);
+  this = (QHashData *)*piVar3;
+  if (this == (QHashData *)*param_1) {
+    iVar1 = QHashData::willGrow(this);
+    if (iVar1 != 0) {
+      piVar3 = (int *)FUN_4156f534(param_1,param_2,local_24);
+    }
+    piVar4 = (int *)QHashData::allocateNode((QHashData *)*param_1,4);
+    *piVar4 = *piVar3;
+    piVar4[1] = local_24[0];
+    piVar4[2] = *param_2;
+    piVar4[3] = *(int *)param_3;
+    FUN_414d5462();
+    iVar1 = *param_1;
+    *piVar3 = (int)piVar4;
+    *(int *)(iVar1 + 0xc) = *(int *)(iVar1 + 0xc) + 1;
+  }
+  else {
+    QString::operator=((QString *)(this + 0xc),param_3);
+    piVar4 = (int *)*piVar3;
+  }
+  return piVar4;
+}

@@ -1,0 +1,29 @@
+// 功能：功能未能确认；可见计算字符串长度的操作。
+// 名称：FUN_000436b0
+// 地址：0x436b0
+// 组件：hostapd
+// 反编译器：Ghidra 12.2
+
+undefined4
+FUN_000436b0(int param_1,undefined4 param_2,undefined4 param_3,char *param_4,undefined4 param_5,
+            undefined4 param_6)
+
+{
+  size_t sVar1;
+  undefined4 uVar2;
+
+  sVar1 = strlen(param_4);
+  if (param_1 == 0x20) {
+    uVar2 = FUN_000770f8(param_2,param_3,0,param_4,sVar1,param_5,param_6);
+  }
+  else if (param_1 == 0x30) {
+    uVar2 = FUN_000771c8(param_2,param_3,0,param_4,sVar1,param_5,param_6);
+  }
+  else if (param_1 == 0x40) {
+    uVar2 = FUN_00077298(param_2,param_3,0,param_4,sVar1,param_5,param_6);
+  }
+  else {
+    uVar2 = 0xffffffff;
+  }
+  return uVar2;
+}

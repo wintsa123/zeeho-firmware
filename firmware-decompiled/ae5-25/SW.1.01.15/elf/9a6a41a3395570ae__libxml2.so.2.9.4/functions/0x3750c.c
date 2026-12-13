@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见对 __xmlRaiseError 的调用。
+// 名称：FUN_0003750c
+// 地址：0x3750c
+// 组件：libxml2.so.2.9.4
+// 反编译器：Ghidra 12.2
+
+void FUN_0003750c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5)
+
+{
+  if (((param_1 == 0) || (*(int *)(param_1 + 0xd4) == 0)) || (*(int *)(param_1 + 0xac) != -1)) {
+    __xmlRaiseError(0,0,0,param_1,0,3,100,1,0,0,param_4,param_5,0,0,0,param_3,param_4,param_5,0);
+  }
+  return;
+}

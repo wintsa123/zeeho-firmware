@@ -1,0 +1,13 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1a4 处的操作。
+// 名称：av_stream_set_r_frame_rate
+// 地址：0x9cfa4
+// 组件：libavformat.so.56.15.102
+// 反编译器：Ghidra 12.2
+
+void av_stream_set_r_frame_rate(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *(undefined4 *)(param_1 + 0x1a4) = param_2;
+  *(undefined4 *)(param_1 + 0x1a8) = param_3;
+  return;
+}

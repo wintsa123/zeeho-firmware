@@ -1,0 +1,13 @@
+// 功能：功能未能确认；可见对 device_destroy、watchdog_cdev_unregister 的调用。
+// 名称：watchdog_dev_unregister
+// 地址：0xc05f0514
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void watchdog_dev_unregister(int param_1)
+
+{
+  device_destroy(&DAT_c082c0ac,*(undefined4 *)(*(int *)(param_1 + 0x50) + 0x38));
+  watchdog_cdev_unregister(param_1);
+  return;
+}

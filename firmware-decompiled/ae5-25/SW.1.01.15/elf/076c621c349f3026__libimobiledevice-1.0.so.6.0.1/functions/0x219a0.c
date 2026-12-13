@@ -1,0 +1,30 @@
+// 功能：功能未能确认；可见对 property_list_service_receive_plist_with_timeout、plist_free 的调用。
+// 名称：companion_proxy_receive
+// 地址：0x219a0
+// 组件：libimobiledevice-1.0.so.6.0.1
+// 反编译器：Ghidra 12.2
+
+int companion_proxy_receive(undefined4 *param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 local_14 [2];
+
+  local_14[0] = 0;
+  iVar1 = property_list_service_receive_plist_with_timeout(*param_1,local_14,10000);
+  if (iVar1 + 6U < 7) {
+    iVar1 = *(int *)(&DAT_000266a0 + (iVar1 + 6U) * 4);
+    if (iVar1 == 0 || iVar1 == -6) {
+      if (iVar1 == 0) {
+        *param_2 = local_14[0];
+        return 0;
+      }
+      return iVar1;
+    }
+  }
+  else {
+    iVar1 = -0x100;
+  }
+  plist_free(local_14[0]);
+  return iVar1;
+}

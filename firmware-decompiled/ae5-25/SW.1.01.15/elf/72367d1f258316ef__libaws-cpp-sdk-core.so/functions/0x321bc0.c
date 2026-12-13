@@ -1,0 +1,19 @@
+// 功能：读取并返回 param_1 偏移 8 处的字段。
+// 名称：_S_left
+// 地址：0x321bc0
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* std::_Rb_tree<std::__cxx11::string, std::pair<std::__cxx11::string const, long long>,
+   std::_Select1st<std::pair<std::__cxx11::string const, long long> >,
+   std::less<std::__cxx11::string >, std::allocator<std::pair<std::__cxx11::string const, long long>
+   > >::_S_left(std::_Rb_tree_node_base*) */
+
+undefined4
+std::
+_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,long_long>,std::_Select1st<std::pair<std::__cxx11::string_const,long_long>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,long_long>>>
+::_S_left(_Rb_tree_node_base *param_1)
+
+{
+  return *(undefined4 *)(param_1 + 8);
+}

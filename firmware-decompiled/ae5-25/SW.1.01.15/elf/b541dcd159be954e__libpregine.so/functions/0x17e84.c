@@ -1,0 +1,26 @@
+// 功能：功能未能确认；可见对 IPC_FunctionCall 的调用。
+// 名称：PE_Open
+// 地址：0x17e84
+// 组件：libpregine.so
+// 反编译器：Ghidra 12.2
+
+int PE_Open(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 local_24;
+  int local_20;
+  undefined4 local_10;
+  undefined4 local_c;
+
+  local_24 = 0x1001;
+  local_10 = param_1;
+  iVar1 = IPC_FunctionCall(1,&local_24,0x1c);
+  if (iVar1 < 0) {
+    local_20 = -0x38;
+  }
+  else if (-1 < local_20) {
+    *param_2 = local_c;
+  }
+  return local_20;
+}

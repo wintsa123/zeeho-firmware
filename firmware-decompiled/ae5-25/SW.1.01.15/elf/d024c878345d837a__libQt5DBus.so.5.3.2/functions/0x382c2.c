@@ -1,0 +1,21 @@
+// 功能：功能未能确认；可见对 dbus_message_iter_get_arg_type、dbus_message_iter_get_element_type 的调用。
+// 名称：FUN_000382c2
+// 地址：0x382c2
+// 组件：libQt5DBus.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 * FUN_000382c2(undefined4 *param_1,int param_2)
+
+{
+  int iVar1;
+
+  iVar1 = dbus_message_iter_get_arg_type(param_2 + 0x10);
+  if ((iVar1 == 0x61) && (iVar1 = dbus_message_iter_get_element_type(param_2 + 0x10), iVar1 == 0x79)
+     ) {
+    FUN_0003828e(param_1,param_2);
+  }
+  else {
+    *param_1 = &QArrayData::shared_null;
+  }
+  return param_1;
+}

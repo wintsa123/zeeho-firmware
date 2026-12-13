@@ -1,0 +1,20 @@
+// 功能：功能未能确认；检查条件 param_2 < 1。
+// 名称：__vsyslog_chk
+// 地址：0x41e05ff4
+// 组件：libc-2.30.so
+// 反编译器：Ghidra 12.2
+
+void __vsyslog_chk(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+
+  if (param_2 < 1) {
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 2;
+  }
+  FUN_41e05bb0(param_1,param_3,param_4,uVar1);
+  return;
+}

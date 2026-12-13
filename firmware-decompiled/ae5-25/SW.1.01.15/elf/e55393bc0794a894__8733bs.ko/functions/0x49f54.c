@@ -1,0 +1,25 @@
+// 功能：功能未能确认；可见对 rtw_list_insert_tail、__local_bh_enable_ip 的调用。
+// 名称：rtw_enqueue_recvbuf
+// 地址：0x49f54
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_enqueue_recvbuf(int *param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  undefined1 auStack_88 [128];
+
+  *(int *)(((uint)(auStack_88 + 0x80) & 0xffffe000) + 4) =
+       *(int *)(((uint)(auStack_88 + 0x80) & 0xffffe000) + 4) + 0x200;
+  piVar1 = (int *)param_1[1];
+  iVar2 = *param_1;
+  *(int **)(iVar2 + 4) = piVar1;
+  *piVar1 = iVar2;
+  *param_1 = (int)param_1;
+  param_1[1] = (int)param_1;
+  rtw_list_insert_tail();
+  __local_bh_enable_ip(0x49f78,0x200);
+  return 1;
+}

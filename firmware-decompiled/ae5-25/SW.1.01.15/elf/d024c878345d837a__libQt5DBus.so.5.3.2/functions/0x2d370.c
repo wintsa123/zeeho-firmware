@@ -1,0 +1,44 @@
+// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QDBusError::QDBusError 的调用。
+// 名称：FUN_0002d370
+// 地址：0x2d370
+// 组件：libQt5DBus.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_0002d370(QString *param_1,int param_2,QDBusError *param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+  int local_34;
+  int local_30;
+  char *pcStack_2c;
+  QDBusError aQStack_28 [16];
+
+  if (*(int *)(*(int *)param_1 + 4) == 0) {
+    if (param_2 != 0) {
+      piVar1 = &local_34;
+      FUN_0002421c(&local_30,"Object path cannot be empty");
+      local_34 = QString::fromLatin1_helper(pcStack_2c,local_30);
+      QDBusError::QDBusError(aQStack_28,0x19,piVar1);
+      QDBusError::operator=(param_3,aQStack_28);
+      FUN_00022f22(aQStack_28);
+LAB_0002d3be:
+      FUN_00022f08(piVar1);
+      return 0;
+    }
+  }
+  else {
+    iVar2 = QDBusUtil::isValidObjectPath(param_1);
+    if (iVar2 == 0) {
+      piVar1 = &local_30;
+      FUN_0002a962(piVar1,"Invalid object path: %1",0xffffffff);
+      QString::arg(&local_34,piVar1,param_1,0,0x20);
+      QDBusError::QDBusError(aQStack_28,0x19,&local_34);
+      QDBusError::operator=(param_3,aQStack_28);
+      FUN_00022f22(aQStack_28);
+      FUN_00022f08(&local_34);
+      goto LAB_0002d3be;
+    }
+  }
+  return 1;
+}

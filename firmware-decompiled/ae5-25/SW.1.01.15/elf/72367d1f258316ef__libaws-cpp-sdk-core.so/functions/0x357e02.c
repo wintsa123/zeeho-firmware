@@ -1,0 +1,28 @@
+// 功能：功能未能确认。
+// 名称：allocate_shared<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL,std::allocator<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL>,Aws::Utils::CryptoBuffer_const&>
+// 地址：0x357e02
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+/* std::shared_ptr<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL>
+   std::allocate_shared<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL,
+   std::allocator<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL>, Aws::Utils::CryptoBuffer
+   const&>(std::allocator<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL> const&,
+   Aws::Utils::CryptoBuffer const&) */
+
+allocator *
+std::
+allocate_shared<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL,std::allocator<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL>,Aws::Utils::CryptoBuffer_const&>
+          (allocator *param_1,CryptoBuffer *param_2)
+
+{
+  CryptoBuffer *pCVar1;
+  type *in_r2;
+
+  pCVar1 = forward<Aws::Utils::CryptoBuffer_const&>(in_r2);
+  shared_ptr<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL>::
+  shared_ptr<std::allocator<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL>,Aws::Utils::CryptoBuffer_const&>
+            ((shared_ptr<Aws::Utils::Crypto::AES_KeyWrap_Cipher_OpenSSL> *)param_1,param_2,pCVar1);
+  return param_1;
+}

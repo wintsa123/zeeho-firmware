@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xc 处的操作。
+// 名称：FUN_00071a0e
+// 地址：0x71a0e
+// 组件：adbd
+// 反编译器：Ghidra 12.2
+
+bool FUN_00071a0e(int param_1)
+
+{
+  int iVar1;
+
+  iVar1 = FUN_00040c1c();
+  if (iVar1 != 0) {
+    *(undefined4 *)(param_1 + 0xc) = 0;
+    *(int *)(param_1 + 0x20) = iVar1;
+    *(undefined4 *)(param_1 + 0x14) = 0;
+  }
+  return iVar1 != 0;
+}

@@ -1,0 +1,27 @@
+// 功能：功能未能确认；可见对 warn_slowpath_null、__local_bh_enable_ip 的调用。
+// 名称：rtw_camid_set
+// 地址：0x3e7e4
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_camid_set(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  undefined4 uStack_8;
+
+  iVar1 = *(int *)(param_1 + 0x14);
+  *(int *)(((uint)&uStack_8 & 0xffffe000) + 4) =
+       *(int *)(((uint)&uStack_8 & 0xffffe000) + 4) + 0x200;
+  uStack_8 = param_4;
+  if (param_2 < *(byte *)(iVar1 + 0x34c)) {
+    if (param_2 < 0x20) {
+      *(uint *)(iVar1 + 0x350) = *(uint *)(iVar1 + 0x350) | 1 << (param_2 & 0xff);
+    }
+    else {
+      warn_slowpath_null("../sdk/wifi/drivers/rtl8733bs/core/rtw_wlan_util.c",0x363);
+    }
+  }
+  __local_bh_enable_ip(0x3e816,0x200);
+  return;
+}

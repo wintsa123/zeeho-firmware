@@ -1,0 +1,11 @@
+// 功能：功能未能确认。
+// 名称：EC_KEY_get0_group
+// 地址：0x1c8bb0
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+EC_GROUP * EC_KEY_get0_group(EC_KEY *key)
+
+{
+  return *(EC_GROUP **)(key + 4);
+}

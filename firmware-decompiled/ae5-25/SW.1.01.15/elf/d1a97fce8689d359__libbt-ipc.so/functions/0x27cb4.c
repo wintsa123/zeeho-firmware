@@ -1,0 +1,92 @@
+// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 名称：str_to_uuid
+// 地址：0x27cb4
+// 组件：libbt-ipc.so
+// 反编译器：Ghidra 12.2
+
+/* str_to_uuid(unsigned char*, char const*) */
+
+void str_to_uuid(uchar *param_1,char *param_2)
+
+{
+  int iVar1;
+  uchar uVar2;
+  size_t sVar3;
+  int iVar4;
+  undefined4 uVar5;
+
+  iVar1 = __stack_chk_guard;
+  if (param_2 == (char *)0x0) {
+    iVar4 = is_log_enable();
+    if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","str_to_uuid:str==NULL\n");
+      uVar5 = 0;
+      goto LAB_00027cec;
+    }
+  }
+  else {
+    if (((param_1 == (uchar *)0x0) && (iVar4 = is_log_enable(), iVar4 != 0)) &&
+       (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","str_to_uuid:uuid128==NULL\n");
+    }
+    sVar3 = strlen(param_2);
+    if (sVar3 == 0x24) {
+      uVar2 = str_to_int(param_2,2);
+      *param_1 = uVar2;
+      uVar2 = str_to_int(param_2 + 2,2);
+      param_1[1] = uVar2;
+      uVar2 = str_to_int(param_2 + 4,2);
+      param_1[2] = uVar2;
+      uVar2 = str_to_int(param_2 + 6,2);
+      param_1[3] = uVar2;
+      uVar2 = str_to_int(param_2 + 9,2);
+      param_1[4] = uVar2;
+      uVar2 = str_to_int(param_2 + 0xb,2);
+      param_1[5] = uVar2;
+      uVar2 = str_to_int(param_2 + 0xe,2);
+      param_1[6] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x10,2);
+      param_1[7] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x13,2);
+      param_1[8] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x15,2);
+      param_1[9] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x18,2);
+      param_1[10] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x1a,2);
+      param_1[0xb] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x1c,2);
+      param_1[0xc] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x1e,2);
+      param_1[0xd] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x20,2);
+      param_1[0xe] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x22,2);
+      param_1[0xf] = uVar2;
+      iVar4 = is_log_enable();
+      if ((iVar4 == 0) || (iVar4 = get_log_level(), iVar4 < 2)) {
+        uVar5 = 1;
+      }
+      else {
+        __android_log_print(4,"goc-ipc",
+                            "%02x%02x%02x%02x-%02x%02x-%02x%02x-%02x%02x-%02x%02x%02x%02x%02x%02x",
+                            *param_1,param_1[1],param_1[2],param_1[3],param_1[4],param_1[5],
+                            param_1[6],param_1[7],param_1[8],param_1[9],param_1[10],param_1[0xb],
+                            param_1[0xc],param_1[0xd],param_1[0xe],param_1[0xf]);
+        uVar5 = 1;
+      }
+      goto LAB_00027cec;
+    }
+    iVar4 = is_log_enable();
+    if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","str_to_uuid:str:%s invalid\n",param_2);
+    }
+  }
+  uVar5 = 0;
+LAB_00027cec:
+  if (iVar1 != __stack_chk_guard) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail(uVar5);
+  }
+  return;
+}

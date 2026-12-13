@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 std::__throw_bad_alloc 的调用。
+// 名称：FUN_000340b0
+// 地址：0x340b0
+// 组件：libvehiclesignalmodule.so
+// 反编译器：Ghidra 12.2
+
+void * FUN_000340b0(uint param_1)
+
+{
+  void *__s;
+
+  if (0x1fffffff < param_1) {
+    param_1 = std::__throw_bad_alloc();
+  }
+  __s = operator_new(param_1 << 2);
+  memset(__s,0,param_1 << 2);
+  return __s;
+}

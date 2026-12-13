@@ -1,0 +1,60 @@
+// 功能：功能未能确认；可见对 google::protobuf::internal::RepeatedPtrFieldBase::Reserve、CodeGeneratorResponse_File::CodeGeneratorResponse_File 的调用。
+// 名称：Open
+// 地址：0x3d808
+// 组件：libprotoc.so.8.0.0
+// 反编译器：Ghidra 12.2
+
+/* google::protobuf::compiler::GeneratorResponseContext::Open(std::__cxx11::string const&) */
+
+StringOutputStream * google::protobuf::compiler::GeneratorResponseContext::Open(string *param_1)
+
+{
+  string *psVar1;
+  StringOutputStream *this;
+  int iVar2;
+  int iVar3;
+  CodeGeneratorResponse_File *this_00;
+  int iVar4;
+
+  iVar4 = *(int *)(param_1 + 4);
+  iVar2 = *(int *)(iVar4 + 0x10);
+  iVar3 = *(int *)(iVar4 + 0x14);
+  if (iVar2 < iVar3) {
+    *(int *)(iVar4 + 0x10) = iVar2 + 1;
+    this_00 = *(CodeGeneratorResponse_File **)(*(int *)(iVar4 + 0xc) + iVar2 * 4);
+  }
+  else {
+    if (iVar3 == *(int *)(iVar4 + 0x18)) {
+      google::protobuf::internal::RepeatedPtrFieldBase::Reserve(iVar4 + 0xc);
+      iVar3 = *(int *)(iVar4 + 0x14);
+    }
+    *(int *)(iVar4 + 0x14) = iVar3 + 1;
+    this_00 = operator_new(0x1c);
+    CodeGeneratorResponse_File::CodeGeneratorResponse_File(this_00);
+    iVar2 = *(int *)(iVar4 + 0x10);
+    *(int *)(iVar4 + 0x10) = iVar2 + 1;
+    *(CodeGeneratorResponse_File **)(*(int *)(iVar4 + 0xc) + iVar2 * 4) = this_00;
+  }
+  *(uint *)(this_00 + 0x18) = *(uint *)(this_00 + 0x18) | 1;
+  psVar1 = *(string **)(this_00 + 8);
+  if (psVar1 == (string *)&internal::kEmptyString_abi_cxx11_) {
+    psVar1 = operator_new(0x18);
+    *(string **)psVar1 = psVar1 + 8;
+    *(undefined4 *)(psVar1 + 4) = 0;
+    psVar1[8] = (string)0x0;
+    *(string **)(this_00 + 8) = psVar1;
+  }
+  std::__cxx11::string::_M_assign(psVar1);
+  psVar1 = *(string **)(this_00 + 0x10);
+  *(uint *)(this_00 + 0x18) = *(uint *)(this_00 + 0x18) | 4;
+  if (psVar1 == (string *)&internal::kEmptyString_abi_cxx11_) {
+    psVar1 = operator_new(0x18);
+    psVar1[8] = (string)0x0;
+    *(string **)psVar1 = psVar1 + 8;
+    *(int *)(psVar1 + 4) = 0;
+    *(string **)(this_00 + 0x10) = psVar1;
+  }
+  this = operator_new(8);
+  google::protobuf::io::StringOutputStream::StringOutputStream(this,psVar1);
+  return this;
+}

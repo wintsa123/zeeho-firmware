@@ -1,0 +1,22 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x1c 处的操作。
+// 名称：FUN_00036f6c
+// 地址：0x36f6c
+// 组件：dbus-daemon
+// 反编译器：Ghidra 12.2
+
+void FUN_00036f6c(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x1c) != 0) {
+    FUN_0002eb20(*(undefined4 *)(param_1 + 0x18));
+    FUN_0002e754(*(undefined4 *)(param_1 + 0x1c));
+    FUN_0002eaa4(*(undefined4 *)(param_1 + 0x1c));
+    *(undefined4 *)(param_1 + 0x1c) = 0;
+  }
+  if (*(int *)(param_1 + 0xc) < 0) {
+    return;
+  }
+  thunk_FUN_00032730(*(int *)(param_1 + 0xc),0);
+  *(undefined4 *)(param_1 + 0xc) = 0xffffffff;
+  return;
+}

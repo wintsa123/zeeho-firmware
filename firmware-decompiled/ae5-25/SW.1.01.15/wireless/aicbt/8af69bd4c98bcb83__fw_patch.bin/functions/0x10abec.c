@@ -1,0 +1,25 @@
+// 功能：功能未能确认。
+// 名称：FUN_0010abec
+// 地址：0x10abec
+// 组件：fw_patch.bin
+// 反编译器：Ghidra 12.2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0010abec(int param_1)
+
+{
+  int iVar1;
+
+  iVar1 = (&DAT_0010c368)[param_1];
+  if (iVar1 == 0) {
+    (*_DAT_00161994)(param_1,0,0,0);
+  }
+  else {
+    if (*(char *)(iVar1 + 0xa9) == '\0') {
+      (*_DAT_00161990)(0,0,0);
+    }
+    *(char *)(iVar1 + 0xa9) = *(char *)(iVar1 + 0xa9) + -1;
+  }
+  return;
+}

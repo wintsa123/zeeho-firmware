@@ -1,0 +1,16 @@
+// 功能：通过过程链接表转发对 std::_Rb_tree::_M_emplace_unique 的调用。
+// 名称：_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,int>>
+// 地址：0x36594
+// 组件：libbluetooth_service.so
+// 反编译器：Ghidra 12.2
+
+void std::
+     _Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>
+     ::_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,int>>
+               (pair_conflict *param_1)
+
+{
+  _M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,int>>
+            (param_1);
+  return;
+}

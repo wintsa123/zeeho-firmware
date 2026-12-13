@@ -1,0 +1,16 @@
+// 功能：析构 CORSConfiguration 对象。
+// 名称：~CORSConfiguration
+// 地址：0x2b575c
+// 组件：libaws-cpp-sdk-s3.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::S3::Model::CORSConfiguration::~CORSConfiguration() */
+
+CORSConfiguration * __thiscall
+Aws::S3::Model::CORSConfiguration::~CORSConfiguration(CORSConfiguration *this)
+
+{
+  std::vector<Aws::S3::Model::CORSRule,std::allocator<Aws::S3::Model::CORSRule>>::~vector
+            ((vector<Aws::S3::Model::CORSRule,std::allocator<Aws::S3::Model::CORSRule>> *)this);
+  return this;
+}

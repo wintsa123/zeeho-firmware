@@ -1,0 +1,87 @@
+// 功能：功能未能确认；可见对 _rtw_memcpy、_rtw_malloc 的调用。
+// 名称：rtw_add_bcn_ie
+// 地址：0x4f02a
+// 组件：8733bs.ko
+// 反编译器：Ghidra 12.2
+
+void rtw_add_bcn_ie(undefined4 param_1,int param_2,uint param_3,undefined4 param_4,byte param_5)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  undefined1 *puVar6;
+  int iVar7;
+  uint uVar8;
+  int iVar9;
+  undefined1 *puVar10;
+  uint uVar11;
+
+  uVar11 = (uint)param_5;
+  uVar8 = *(uint *)(param_2 + 0x88);
+  if (uVar8 < 0xd) {
+    return;
+  }
+  iVar7 = param_2 + 0x8c;
+  uVar3 = 0;
+  uVar5 = 0xc;
+  puVar10 = (undefined1 *)0x0;
+  do {
+    puVar6 = (undefined1 *)(iVar7 + uVar5);
+    uVar4 = (uint)*(byte *)(iVar7 + uVar5);
+    if (param_3 <= uVar4 && uVar4 != param_3) break;
+    if (uVar4 == param_3) {
+      if (puVar6 == (undefined1 *)0x0 || (byte)puVar6[1] == 0) {
+        return;
+      }
+      iVar9 = (byte)puVar6[1] + 2;
+      puVar10 = puVar6 + iVar9;
+      iVar9 = (uVar8 - iVar9) - uVar5;
+      goto LAB_0004f07a;
+    }
+    uVar3 = (uint)(byte)puVar6[1];
+    uVar5 = uVar5 + uVar3 + 2;
+    puVar10 = puVar6;
+  } while (uVar5 < uVar8);
+  if (puVar10 == (undefined1 *)0x0 || uVar3 == 0) {
+    return;
+  }
+  iVar9 = (uVar8 - (uVar3 + 2)) - ((int)puVar10 - iVar7);
+  puVar6 = puVar10 + uVar3 + 2;
+  if (puVar6 == (undefined1 *)0x0) {
+    return;
+  }
+  puVar10 = puVar6;
+LAB_0004f07a:
+  uVar1 = (undefined1)param_3;
+  if (iVar9 == 0) {
+    *puVar6 = uVar1;
+    puVar6[1] = param_5;
+    _rtw_memcpy(puVar6 + 2,param_4,uVar11);
+    puVar10 = puVar6 + 2 + uVar11;
+  }
+  else {
+    iVar2 = _rtw_malloc(iVar9);
+    if (iVar2 == 0 || puVar10 == (undefined1 *)0x0) {
+      *puVar6 = uVar1;
+      puVar6[1] = param_5;
+      _rtw_memcpy(puVar6 + 2,param_4,uVar11);
+      puVar10 = puVar6 + 2 + uVar11;
+      if (iVar2 == 0) goto LAB_0004f0ea;
+    }
+    else {
+      _rtw_memcpy(iVar2,puVar10,iVar9);
+      *puVar6 = uVar1;
+      puVar6[1] = param_5;
+      _rtw_memcpy(puVar6 + 2,param_4,uVar11);
+      puVar10 = puVar6 + 2 + uVar11;
+    }
+    _rtw_memcpy(puVar10,iVar2,iVar9);
+    _rtw_mfree(iVar2,iVar9);
+  }
+LAB_0004f0ea:
+  *(undefined1 **)(param_2 + 0x88) = puVar10 + (iVar9 - iVar7);
+  return;
+}

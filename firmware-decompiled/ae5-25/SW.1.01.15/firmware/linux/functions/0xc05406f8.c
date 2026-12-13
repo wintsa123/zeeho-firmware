@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见对 devres_find、kstrdup_const 的调用。
+// 名称：devm_gen_pool_create
+// 地址：0xc05406f8
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+int devm_gen_pool_create(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+
+  piVar1 = (int *)devres_find(param_1,0xc05406f1,0xc0540665);
+  if ((piVar1 == (int *)0x0) || (*piVar1 == 0)) {
+    iVar2 = 0;
+    if ((param_4 == 0) || (iVar2 = kstrdup_const(param_4,0x24000c0), iVar2 != 0)) {
+      piVar1 = (int *)devres_alloc_node(0xc05406f1,4,0x24000c0,0xffffffff);
+      if (piVar1 != (int *)0x0) {
+        iVar3 = gen_pool_create(param_2,param_3);
+        if (iVar3 != 0) {
+          *piVar1 = iVar3;
+          *(int *)(iVar3 + 0x14) = iVar2;
+          devres_add(param_1,piVar1);
+          return iVar3;
+        }
+        devres_free(piVar1);
+      }
+      iVar3 = -0xc;
+      kfree_const(iVar2);
+    }
+    else {
+      iVar3 = -0xc;
+    }
+  }
+  else {
+    iVar3 = -0x16;
+  }
+  return iVar3;
+}

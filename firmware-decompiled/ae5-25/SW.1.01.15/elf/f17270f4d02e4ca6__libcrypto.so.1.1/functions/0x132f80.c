@@ -1,0 +1,38 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、CRYPTO_THREAD_get_local 的调用。
+// 名称：RAND_DRBG_get0_public
+// 地址：0x132f80
+// 组件：libcrypto.so.1.1
+// 反编译器：Ghidra 12.2
+
+int RAND_DRBG_get0_public(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = CRYPTO_THREAD_run_once(&DAT_001de1c4,&LAB_00132d30_1);
+  if ((iVar1 == 0) || (DAT_001de1c0 == 0)) {
+    return 0;
+  }
+  iVar1 = CRYPTO_THREAD_get_local(&DAT_001de1b8);
+  if (iVar1 == 0) {
+    iVar1 = FUN_001138fc(4,0);
+    iVar2 = DAT_001de1bc;
+    if (iVar1 == 0) {
+      return 0;
+    }
+    iVar1 = RAND_DRBG_secure_new(DAT_001dc0e0,DAT_001de1b0,DAT_001de1bc);
+    if (iVar1 != 0) {
+      if ((iVar2 == 0) && (iVar2 = FUN_00132cb0(), iVar2 == 0)) {
+        RAND_DRBG_free(iVar1);
+        iVar1 = 0;
+      }
+      else {
+        *(undefined4 *)(iVar1 + 0x4c) = 1;
+        RAND_DRBG_instantiate(iVar1,"OpenSSL NIST SP 800-90A DRBG",0x1c);
+      }
+    }
+    CRYPTO_THREAD_set_local(&DAT_001de1b8,iVar1);
+  }
+  return iVar1;
+}

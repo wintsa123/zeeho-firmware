@@ -1,0 +1,28 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock 的调用。
+// 名称：ERR_func_error_string
+// 地址：0x1b7a50
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+char * ERR_func_error_string(ulong e)
+
+{
+  int iVar1;
+  char *pcVar2;
+  uint local_18 [3];
+
+  if (DAT_00371218 == (undefined **)0x0) {
+    CRYPTO_lock(9,1,"err.c",0x129);
+    if (DAT_00371218 == (undefined **)0x0) {
+      DAT_00371218 = &PTR_LAB_001b6e7c_1_003183d0;
+    }
+    CRYPTO_lock(10,1,"err.c",300);
+  }
+  local_18[0] = e & 0xfffff000;
+  iVar1 = (*(code *)DAT_00371218[2])(local_18);
+  pcVar2 = (char *)0x0;
+  if (iVar1 != 0) {
+    pcVar2 = *(char **)(iVar1 + 4);
+  }
+  return pcVar2;
+}

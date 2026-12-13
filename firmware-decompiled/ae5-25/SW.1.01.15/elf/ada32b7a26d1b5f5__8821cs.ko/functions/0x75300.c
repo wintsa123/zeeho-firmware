@@ -1,0 +1,16 @@
+// 功能：功能未能确认；可见对 rtw_hal_read_rfreg、sprintf 的调用。
+// 名称：rtw_wx_read_rf
+// 地址：0x75300
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+undefined4 rtw_wx_read_rf(int param_1,undefined4 param_2,undefined4 param_3,char *param_4)
+
+{
+  uint param2;
+
+  param2 = rtw_hal_read_rfreg(*(undefined4 *)(param_1 + 0x480),*(undefined4 *)param_4,
+                              *(undefined4 *)(param_4 + 4),0xfffff);
+  sprintf(param_4,"0x%05x",param2);
+  return 0;
+}

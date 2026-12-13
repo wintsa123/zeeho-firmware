@@ -1,0 +1,19 @@
+// 功能：功能未能确认；可见调用方 deflate。
+// 名称：FUN_00012174
+// 地址：0x12174
+// 组件：libz.so.1.2.8
+// 反编译器：Ghidra 12.2
+
+void FUN_00012174(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+
+  iVar1 = *(int *)(param_1 + 0x14);
+  *(int *)(param_1 + 0x14) = iVar1 + 1;
+  *(char *)(*(int *)(param_1 + 8) + iVar1) = (char)((uint)param_2 >> 8);
+  iVar1 = *(int *)(param_1 + 0x14);
+  *(int *)(param_1 + 0x14) = iVar1 + 1;
+  *(char *)(*(int *)(param_1 + 8) + iVar1) = (char)param_2;
+  return;
+}

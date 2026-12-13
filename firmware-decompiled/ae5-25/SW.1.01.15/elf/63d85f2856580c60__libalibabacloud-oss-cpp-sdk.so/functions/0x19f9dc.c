@@ -1,0 +1,15 @@
+// 功能：构造 CredentialsProvider 对象。
+// 名称：CredentialsProvider
+// 地址：0x19f9dc
+// 组件：libalibabacloud-oss-cpp-sdk.so
+// 反编译器：Ghidra 12.2
+
+/* AlibabaCloud::OSS::CredentialsProvider::CredentialsProvider() */
+
+CredentialsProvider * __thiscall
+AlibabaCloud::OSS::CredentialsProvider::CredentialsProvider(CredentialsProvider *this)
+
+{
+  *(undefined **)this = &DAT_002730d8;
+  return this;
+}

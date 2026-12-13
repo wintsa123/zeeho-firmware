@@ -1,0 +1,40 @@
+// 功能：功能未能确认；可见将 param_2 写入 uVar4 偏移 8 处的操作。
+// 名称：rb_replace_node
+// 地址：0xc053252c
+// 组件：Linux
+// 反编译器：Ghidra 12.2
+
+void rb_replace_node(uint *param_1,uint *param_2,undefined4 *param_3)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint *puVar3;
+  uint uVar4;
+
+  uVar1 = param_1[1];
+  uVar2 = param_1[2];
+  uVar4 = *param_1 & 0xfffffffc;
+  *param_2 = *param_1;
+  param_2[1] = uVar1;
+  param_2[2] = uVar2;
+  puVar3 = (uint *)param_1[2];
+  if (puVar3 != (uint *)0x0) {
+    *puVar3 = *puVar3 & 1 | (uint)param_2;
+  }
+  puVar3 = (uint *)param_1[1];
+  if (puVar3 != (uint *)0x0) {
+    *puVar3 = *puVar3 & 1 | (uint)param_2;
+  }
+  if (uVar4 == 0) {
+    *param_3 = param_2;
+    return;
+  }
+  if (param_1 == *(uint **)(uVar4 + 8)) {
+    *(uint **)(uVar4 + 8) = param_2;
+  }
+  else {
+    *(uint **)(uVar4 + 4) = param_2;
+  }
+  return;
+}

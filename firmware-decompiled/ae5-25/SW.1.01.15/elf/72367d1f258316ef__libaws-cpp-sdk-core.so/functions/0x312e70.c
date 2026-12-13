@@ -1,0 +1,18 @@
+// 功能：功能未能确认。
+// 名称：SetDataSentEventHandler
+// 地址：0x312e70
+// 组件：libaws-cpp-sdk-core.so
+// 反编译器：Ghidra 12.2
+
+/* Aws::AmazonWebServiceRequest::SetDataSentEventHandler(std::function<void (Aws::Http::HttpRequest
+   const*, long long)> const&) */
+
+void __thiscall
+Aws::AmazonWebServiceRequest::SetDataSentEventHandler
+          (AmazonWebServiceRequest *this,function *param_1)
+
+{
+  std::function<void(Aws::Http::HttpRequest_const*,long_long)>::operator=
+            ((function<void(Aws::Http::HttpRequest_const*,long_long)> *)(this + 0x3c),param_1);
+  return;
+}

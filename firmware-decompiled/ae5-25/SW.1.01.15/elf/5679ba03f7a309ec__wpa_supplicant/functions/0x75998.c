@@ -1,0 +1,27 @@
+// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_000b12d4。
+// 名称：FUN_00075998
+// 地址：0x75998
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+undefined4 FUN_00075998(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined1 auStack_30 [32];
+
+  FUN_000204c8(2,"WPS:  * Key Wrap Authenticator");
+  iVar1 = FUN_000b12d4(param_1 + 0xe4,0x20,*(undefined4 *)(param_2 + 8),*(undefined4 *)(param_2 + 4)
+                       ,auStack_30);
+  if (iVar1 < 0) {
+    uVar2 = 0xffffffff;
+  }
+  else {
+    FUN_00075350(param_2,0x101e);
+    FUN_00075350(param_2,8);
+    FUN_00075370(param_2,auStack_30,8);
+    uVar2 = 0;
+  }
+  return uVar2;
+}

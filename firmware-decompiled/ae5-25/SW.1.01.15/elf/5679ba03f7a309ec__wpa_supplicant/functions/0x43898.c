@@ -1,0 +1,21 @@
+// 功能：功能未能确认；检查条件 param_1 != 0。
+// 名称：FUN_00043898
+// 地址：0x43898
+// 组件：wpa_supplicant
+// 反编译器：Ghidra 12.2
+
+void FUN_00043898(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+
+  if (param_1 != 0) {
+    FUN_00020f5e(*(undefined4 *)(param_1 + 0x634));
+    uVar1 = 0;
+    if (param_2 != 0) {
+      uVar1 = FUN_00020fc0(param_2);
+    }
+    *(undefined4 *)(param_1 + 0x634) = uVar1;
+  }
+  return;
+}

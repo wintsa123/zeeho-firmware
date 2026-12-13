@@ -1,0 +1,31 @@
+// 功能：功能未能确认；可见对 printk、odm_set_mac_reg 的调用。
+// 名称：phydm_ra_dynamic_retry_count
+// 地址：0xd85e8
+// 组件：8821cs.ko
+// 反编译器：Ghidra 12.2
+
+void phydm_ra_dynamic_retry_count(int param_1)
+
+{
+  if ((*(uint *)(param_1 + 0x18) & 0x1000) == 0) {
+    return;
+  }
+  if (*(char *)(param_1 + 0x266) != *(char *)(param_1 + 0x265)) {
+    if (*(char *)(param_1 + 0x265) == '\0') {
+      if (((*(uint *)(param_1 + 0x28) & 0x1000) != 0) && (3 < rtw_drv_log_level)) {
+        printk("%s%sRTW: [PHYDM] Clean Env. RA fallback\n",&_LC8,&_LC8);
+      }
+      odm_set_mac_reg(param_1,0x430,0xffffffff,0x1000000);
+      odm_set_mac_reg(param_1,0x434,0xffffffff,0x6050402);
+    }
+    else {
+      if (((*(uint *)(param_1 + 0x28) & 0x1000) != 0) && (3 < rtw_drv_log_level)) {
+        printk("%s%sRTW: [PHYDM] Noisy Env. RA fallback\n",&_LC8,&_LC8);
+      }
+      odm_set_mac_reg(param_1,0x430,0xffffffff,0);
+      odm_set_mac_reg(param_1,0x434,0xffffffff,0x4030201);
+    }
+    *(undefined1 *)(param_1 + 0x266) = *(undefined1 *)(param_1 + 0x265);
+  }
+  return;
+}

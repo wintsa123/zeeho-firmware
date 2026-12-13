@@ -1,0 +1,15 @@
+// 功能：功能未能确认；可见调用方 QStandardItem::child。
+// 名称：FUN_41bbda28
+// 地址：0x41bbda28
+// 组件：libQt5Gui.so.5.3.2
+// 反编译器：Ghidra 12.2
+
+int FUN_41bbda28(int param_1,int param_2,int param_3)
+
+{
+  if ((((param_2 < 0) || (param_3 < 0)) || (*(int *)(param_1 + 0x14) <= param_2)) ||
+     (*(int *)(param_1 + 0x18) <= param_3)) {
+    return -1;
+  }
+  return *(int *)(param_1 + 0x18) * param_2 + param_3;
+}

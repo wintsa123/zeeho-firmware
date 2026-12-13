@@ -1,0 +1,18 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_from_montgomery 的调用。
+// 名称：ec_GFp_mont_field_decode
+// 地址：0x21f1a4
+// 组件：libECSDK.so
+// 反编译器：Ghidra 12.2
+
+int ec_GFp_mont_field_decode(int param_1,BIGNUM *param_2,BIGNUM *param_3,BN_CTX *param_4)
+
+{
+  int iVar1;
+
+  if (*(BN_MONT_CTX **)(param_1 + 0xa0) == (BN_MONT_CTX *)0x0) {
+    ERR_put_error(0x10,0x85,0x6f,"ecp_mont.c",0x124);
+    return 0;
+  }
+  iVar1 = BN_from_montgomery(param_2,param_3,*(BN_MONT_CTX **)(param_1 + 0xa0),param_4);
+  return iVar1;
+}
