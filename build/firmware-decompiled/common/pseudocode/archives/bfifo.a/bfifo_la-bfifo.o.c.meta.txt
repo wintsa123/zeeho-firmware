@@ -1,6 +1,0 @@
-source=../../../../work/aux-input/archives/bfifo.a/bfifo_la-bfifo.o
-program=bfifo_la-bfifo.o
-language=ARM:LE:32:v8
-functions=6
-decompiled=6
-failed=0

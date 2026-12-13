@@ -1,6 +1,0 @@
-source=../../../../work/aux-input/archives/basic.a/basic_la-basic.o
-program=basic_la-basic.o
-language=ARM:LE:32:v8
-functions=10
-decompiled=10
-failed=0

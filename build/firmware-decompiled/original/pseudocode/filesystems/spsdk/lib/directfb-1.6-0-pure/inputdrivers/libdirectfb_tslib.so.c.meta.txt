@@ -1,1 +1,0 @@
-/vol1/1000/project/ae5-firmware/build/GEMINI_PACK.BIN-original-decompiled/filesystems/spsdk/lib/directfb-1.6-0-pure/inputdrivers/libdirectfb_tslib.so.c.meta.txt

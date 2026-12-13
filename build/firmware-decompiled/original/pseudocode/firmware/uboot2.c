@@ -1,1 +1,0 @@
-../../../common/pseudocode/firmware/uboot2.c

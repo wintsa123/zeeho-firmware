@@ -1,6 +1,0 @@
-source=../../../work/realtek-code/array_mp_8821c_fw_spic.IMEM.bin
-program=array_mp_8821c_fw_spic.IMEM.bin
-language=MIPS:LE:32:16e
-functions=140
-decompiled=138
-failed=2

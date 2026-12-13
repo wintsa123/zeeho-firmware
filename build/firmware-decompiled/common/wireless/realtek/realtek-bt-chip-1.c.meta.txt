@@ -1,6 +1,0 @@
-source=../../../work/realtek-code/realtek-bt-chip-1.IMEM.bin
-program=realtek-bt-chip-1.IMEM.bin
-language=MIPS:LE:32:16e
-functions=68
-decompiled=68
-failed=0

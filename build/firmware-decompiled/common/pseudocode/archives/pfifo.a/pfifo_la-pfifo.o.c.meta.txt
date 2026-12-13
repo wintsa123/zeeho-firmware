@@ -1,6 +1,0 @@
-source=../../../../work/aux-input/archives/pfifo.a/pfifo_la-pfifo.o
-program=pfifo_la-pfifo.o
-language=ARM:LE:32:v8
-functions=5
-decompiled=5
-failed=0
